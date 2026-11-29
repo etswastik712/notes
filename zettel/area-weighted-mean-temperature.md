@@ -18,6 +18,7 @@ $$\overline{T} = \frac{\sum_i T_i A_i}{\sum_i A_i}$$
 Source: climate_intro_notes, pp. 17–23
 
 <!-- kurooto:seen -->
+- used-in:: [[zettel/stommel-diagram]] — Area-weighted mean temperature integrates observations across spatial grid boxes up to global scales, matching the planetary-scale spatial dimensions classified in a Stommel diagram
 ## Seen in
 - [[introduction-to-climate-science/2026-08-05-lectures-1-2-intro-and-global-mean-temperature|climate_intro_notes]] pp. 17–23
 - [[introduction-to-climate-science/2026-08-21-lecture-6-planetary-energy-balance-with-ghgs|climate_intro_notes_L1_L6]] pp. 17–24
