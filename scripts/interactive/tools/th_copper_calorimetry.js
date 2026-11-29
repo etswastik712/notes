@@ -25,5 +25,6 @@ function draw() {
     '\nInitial copper temperature: ' + initial.toFixed(1) + ' °C.';
 }
 
+ui.onresize(draw);
 draw();
 ui.note('Water starts at 25 °C. The model assumes an insulated cup with negligible heat capacity and constant specific heats.');

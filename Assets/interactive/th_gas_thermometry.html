@@ -126,6 +126,7 @@ function draw() {
     (intercept + 5 * slopeB.value).toFixed(3) + ' (B) kJ/mol.';
 }
 
+ui.onresize(draw);
 draw();
 ui.note('Illustrative first-order pressure dependence near the dilute limit. The slopes are chosen model parameters.');
 
