@@ -80,6 +80,9 @@ For a macroscopic observable all three give the same number, because its relativ
 
 ## 2. Random variables, cumulants and Wick's theorem
 
+> [!intuition] Cumulants separate independent contributions
+> Independent characteristic functions multiply. Taking their logarithm turns multiplication into addition, which is why cumulants of a sum are easy to assemble.
+
 Let $x$ be a random variable with density $p(x)$. Two generating functions package all its moments.
 
 **Moment generating function** and **cumulant generating function** (the convention of the probability course, [[Moment Generating Function]]):
@@ -147,6 +150,9 @@ $N$ independent two-state objects (spins, molecules in left/right half, bits) ha
 
 ## 4. Sums of random variables and the central limit theorem
 
+> [!intuition] What the Gaussian approximation actually tracks
+> Adding independent fluctuations can make the rescaled centre of a distribution Gaussian under the stated hypotheses. The exact tails and discrete support can still differ.
+
 ### 4.1 The cumulant proof
 Let $X=\sum_{i=1}^Nx_i$ with the $x_i$ independent and identically distributed. By §2.1, $K_X(t)=NK(t)$. Standardise: $y=(X-N\kappa_1)/\sqrt N$. Then
 $$K_y(t)=NK\!\Big(\frac t{\sqrt N}\Big)-\sqrt N\kappa_1t=\frac{\kappa_2t^2}{2}+\sum_{n\ge3}\frac{\kappa_n\,t^n}{n!}\,N^{1-n/2}\ \xrightarrow{\ N\to\infty\ }\ \frac{\kappa_2t^2}{2}.$$
@@ -162,7 +168,7 @@ Three facts to keep:
 > [!example] 100 spins (recomputed)
 > $N=100$ spins $\pm1$, $n$ = number up, $\sigma_n=\sqrt N/2=5$. Exact $P(n=50)=\binom{100}{50}2^{-100}=0.07959$; Gaussian $1/\sqrt{2\pi\cdot25}=0.07979$ (0.25 % high). $P(45\le n\le55)=0.7287$ exactly; Gaussian with the continuity correction ($\pm5.5$): 0.7287. Relative width $\sigma_n/\langle n\rangle=0.10$; for a mole it is $\sqrt{N_A}/2/(N_A/2)=1.3\times10^{-12}$.
 
-> [!intuition] Why a sum is always Gaussian
+> [!intuition] Why many independent sums have a Gaussian centre
 > Each term contributes a little skew, a little kurtosis, and so on; a sum of $N$ terms has $N$ times as much, but the *spread* in units of the standard deviation grows only as $\sqrt N$, so in those units the skew is diluted by $N^{-1/2}$, the kurtosis by $N^{-1}$. Whatever is left is a parabola in $\ln p$, i.e. a Gaussian. The pattern "connected moments of order $n$ scale as $N^{1-n/2}$" is the template for every large-$N$ expansion in Part II.
 
 ### 4.2 The Gaussian of the sum is also the Gaussian of the vector
@@ -256,6 +262,9 @@ $$N!=\sqrt{2\pi N}\Big(\frac Ne\Big)^N\Big[1+\frac1{12N}+\frac1{288N^2}-\dots\Bi
 (For $N=10$: $\sqrt{2\pi N}(N/e)^N=3\,598\,696$; times $e^{1/120}=1.008368$ gives $3\,628\,810$ against the exact $3\,628\,800$.) The corrections are $O(1/N)$ per particle and therefore invisible in intensive quantities: they are the sub-extensive terms of the entropy ([[SM02 Phase Space Liouville and the Microcanonical Ensemble]] §6, $-\ln(\pi\sqrt6N)$).
 
 ## 6. Large deviations
+
+> [!intuition] An average can be unlikely on an exponential scale
+> For many tosses, getting a fixed fraction far from one half loses a fixed amount of logarithmic multiplicity per toss. The rate function measures that loss.
 
 ### 6.1 The coin
 The probability that $N$ fair coins give a fraction $m$ of heads is $\binom N{mN}2^{-N}$, and §5.4 gives

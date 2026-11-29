@@ -13,6 +13,9 @@ tags: [meta, type/meta]
 
 ## Current handoff · 2026-11-30
 
+- Thermodynamics style and coverage pass. All 18 main TH/SM chapters now have at least five intuition callouts, a figure, an in-note concept map and an interactive tool. THX1 also gained local intuition callouts. TH10 gained a concept map. TH01 and TH07 gained tools for dilute-gas thermometry and the copper calorimetry example. TH09 gained an exact Tutorial 4 probability plot and the notebook’s dice and labelled-box examples.
+- [[Thermodynamics - Revision Map.canvas|Thermodynamics Revision Map]] is registered in the course map. Its five cascades follow the taught evidence for Arijit, Arun and Bhagwat. The supplementary statistical mechanics chapters remain outside the canvas scope.
+
 - User confirmed the TD2213 OneNote exports as taught. [[TD2213 Taught Coverage]] records page-level evidence for eight source files and attributes 93 concept notes, including 15 new ones. Source-derived additions and original extensions use the TD2213 scopes in [[Conventions]].
 
 - [[Vault Audit]] records the current folder crosswalk, editorial and visual conventions, and baseline tooling findings.

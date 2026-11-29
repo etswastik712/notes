@@ -7,7 +7,7 @@ tags: [type/hub, tool/interactive, status/draft]
 ---
 # Interactive Tools
 
-> [!abstract] 122 self-contained interactive visualisations across 15 subject groups
+> [!abstract] 124 self-contained interactive visualisations across 15 subject groups
 > Each tool is one HTML file in `Assets/interactive/` (no internet, no install): sliders, live plots, animations and step-through explorers built to give a *picture* of the idea. Open in a browser; every chapter that uses a tool shows its preview image and a link in an *Interactive* callout.
 
 > [!tip] How to open them
@@ -79,11 +79,13 @@ tags: [type/hub, tool/interactive, status/draft]
 | **Fourier synthesis: build a waveform from harmonics**<br>[open `wave_fourier`](../Assets/interactive/wave_fourier.html) | A periodic function is a sum of sines. *Try:* Square wave with N = 1, 3, 9, 49: watch the Gibbs ears sharpen but not shrink (overshoot 8.95 %). Triangle waves converge much faster (1/n² coefficients). | [[ED05 Electromagnetic Waves in Vacuum]] · [[QM01 From Waves to Probabilities]] · [[PR06 Moments Generating Functions and Limit Theorems]] · [[Waves - Course Map]] · [[Fourier and Laplace Transforms]] |
 | **Superposition: standing waves and beats**<br>[open `wave_standing_beats`](../Assets/interactive/wave_standing_beats.html) | Two sinusoidal waves added together. *Try:* Mode 'opposite directions' with amplitude ratio 1: perfect standing wave with nodes every λ/2. Lower the ratio: nodes fill in (partial standing wave, a travelling part remains). Mode 'beats': the envelope period is 2π/(k₂ − k₁). | [[CM06 Small Oscillations and Normal Modes]] · [[ED05 Electromagnetic Waves in Vacuum]] · [[ED07 Guided Waves]] · [[Waves - Course Map]] |
 
-### Thermodynamics (5)
+### Thermodynamics (7)
 
 | Tool | What it shows | Chapters |
 |---|---|---|
 | **Ideal gas processes and the Carnot cycle on a P–V diagram**<br>[open `th_carnot`](../Assets/interactive/th_carnot.html) | One mole of ideal gas (choose monatomic γ = 5/3 or diatomic γ = 7/5) goes around a Carnot cycle: isothermal expansion at T_h, adiabatic expansion, isothermal compression at T_c, adiabatic compression. *Try:* Increase T_h: the cycle widens and η rises. Change the volume ratio: Q_h and W change but η does not. Compare γ = 5/3 and 7/5: different adiabat steepness, same efficiency. | [[TH03 The Ideal Gas and Adiabatic Processes]] · [[TH04 The Second Law Carnot Engines and Entropy]] |
+| **Coffee-cup calorimetry: find the copper temperature**<br>[open `th_copper_calorimetry`](../Assets/interactive/th_copper_calorimetry.html) | Match the heat gained by water to the heat lost by copper. *Try:* The notebook’s 150 g of water, 120 g of copper and 25 → 30 °C rise give 97.0 °C for the block. Double the copper mass to 240 g and the inferred block temperature drops to 63.5 °C. | [[TH07 Enthalpy Thermochemistry and Calorimetry]] |
+| **Gas thermometry: the low-pressure limit**<br>[open `th_gas_thermometry`](../Assets/interactive/th_gas_thermometry.html) | Dilute two model thermometer gases at fixed temperature and extrapolate their pressure–volume product to zero pressure. *Try:* At 300 K both lines reach 2.494 kJ/mol at zero pressure. At 400 K they reach 3.326 kJ/mol. Change the slopes to vary the finite-pressure readings while keeping the same intercept. | [[TH01 Temperature and the Zeroth Law]] |
 | **Is a lattice isotropic? The 2nd- and 4th-rank direction tensors of N lattice velocities**<br>[open `th_lattice_isotropy`](../Assets/interactive/th_lattice_isotropy.html) | A lattice model (a random walk or a lattice gas) moves along N equally spaced unit directions. *Try:* N = 4 (square lattice): the second-rank curve is a circle, the fourth-rank curve is a four-lobed 'square' with 33% anisotropy: random walks on a square lattice diffuse isotropically but a square lattice gas would not give isotropic fluid flow. N = 6: both curves are circles. N = 3: also isotropic at both ranks, but three directions have no opposites (no head-on collisions). Tilt the phase to see that the anisotropy is intrinsic, not an artefact of the axes. | [[THX1 Diffusion Random Walks and the Heat Equation]] |
 | **First law on a P–V diagram: work, heat and internal energy for four processes**<br>[open `th_pv_processes`](../Assets/interactive/th_pv_processes.html) | One mole of ideal gas taken from state A to a new volume by an isothermal, isobaric, isochoric or adiabatic process. *Try:* Expand from V = 10 L to 20 L at T = 300 K: isothermal W = RT ln2 = 1.729 kJ, Q = W, ΔU = 0. Adiabatic: Q = 0 and W = −ΔU (the gas cools). The isobaric W = P ΔV is the area of a rectangle. Compare the four areas. | [[TH02 Work Heat and the First Law]] · [[TH03 The Ideal Gas and Adiabatic Processes]] |
 | **Reacting ideal gases: the minimum of G(ε), and how pressure and inert gas shift it**<br>[open `th_reacting_equilibrium`](../Assets/interactive/th_reacting_equilibrium.html) | Pick a gas reaction (A ⇌ B, N₂O₄ ⇌ 2NO₂, 2A ⇌ B, SO₂ + ½O₂ ⇌ SO₃, N₂ + 3H₂ ⇌ 2NH₃), the equilibrium constant K, the total pressure P and the amount of inert gas. *Try:* Choose SO₂ + ½O₂ ⇌ SO₃ with K = 10 and P = 1 bar: ε_eq = 0.7645. Raise P to 10 bar: 0.8819 (Σν = −½, so K = [x-product](P/P°)^(−½)). Add 3 mol of inert gas at 1 bar: ε_eq falls to 0.6667. Switch to A ⇌ B (Σν = 0): the right-hand curve is flat, ε_eq = K/(1+K) whatever P and the inert gas. Switch to N₂O₄ ⇌ 2NO₂ (Σν = +1): ε_eq falls as P rises. | [[TH10 Open Systems Mixing and Reacting Gases]] · [[TH08 Gibbs Energy Equilibrium Constants and Phase Boundaries]] |
@@ -224,18 +226,18 @@ A chapter counts as covered if at least one tool is embedded in it. ✓ = at lea
 |---|---|---|
 | Classical Mechanics | 11/11: CM01, CM02, CM03, CM04, CM05, CM06, CM07, CM08, CM09, CM10, CM11 | none |
 | Electrodynamics | 11/11: ED01, ED02, ED03, ED04, ED05, ED06, ED07, ED08, ED09, ED10, ED11 | none |
-| Quantum Mechanics | 12/12: QM01, QM02, QM03, QM04, QM05, QM06, QM07, QM08, QM09, QM10, QM11, QM12 | none |
+| Quantum Mechanics | 12/13: QM01, QM02, QM03, QM04, QM05, QM06, QM07, QM08, QM09, QM10, QM11, QM12 | QM13 |
 | Waves | (course map only) | no chapters written yet |
-| Thermodynamics and Statistical Mechanics | 16/18: SM01, SM02, SM03, SM04, SM05, SM06, SM07, SM08, TH02, TH03, TH04, TH05, TH06, TH08, TH09, TH10 | TH01, TH07 |
+| Thermodynamics and Statistical Mechanics | 18/18: SM01, SM02, SM03, SM04, SM05, SM06, SM07, SM08, TH01, TH02, TH03, TH04, TH05, TH06, TH07, TH08, TH09, TH10 | none |
 | Climate | 21/30: CL03, CL04, CL05, CL06, CL07, CL08, CL09, CL10, CL11, CL12, CL13, CL14, CL17, CL18, CL19, CL23, CL25, CL26, CL27, CL29, CL30 | CL01, CL02, CL15, CL16, CL20, CL21, CL22, CL24, CL28 |
 | Ecology and Evolution | 9/10: EE02, EE03, EE04, EE05, EE06, EE07, EE08, EE09, EE10 | EE01 |
-| Landscapes and Geomorphology | 19/29: LS02, LS03, LS04, LS07, LS08, LS09, LS10, LS11, LS12, LS13, LS14, LS15, LS16, LS21, LS22, LS23, LS24, LS26, LS27 | LS01, LS05, LS06, LS17, LS18, LS19, LS20, LS25, LS28, LS99 |
+| Landscapes and Geomorphology | 19/30: LS02, LS03, LS04, LS07, LS08, LS09, LS10, LS11, LS12, LS13, LS14, LS15, LS16, LS21, LS22, LS23, LS24, LS26, LS27 | LS01, LS05, LS06, LS17, LS18, LS19, LS20, LS25, LS28, LS29, LS99 |
 | Neuroscience | (course map only) | no chapters written yet |
 | Probability | 9/9: PR01, PR02, PR03, PR04, PR05, PR06, PR07, PR08, PR09 | none |
 | Group Theory | 6/10: GT01, GT02, GT03, GT04, GT05, GT06 | GT07, GT08, GT09, GT10 |
 | Proofs, Analysis and Topology | 8/16: PA04, PA06, PA07, PA11, PA12, PA13, PA14, PA15 | PA01, PA02, PA03, PA05, PA08, PA09, PA10, PA16 |
-| Inorganic Chemistry | 6/10: CH01, CH02, CH04, CH05, CH09, CH10 | CH03, CH06, CH07, CH08 |
-| Differential Geometry | 17/17: DM01, DM02, DM03, DM04, DM05, DM06, DM07, DM08, DM09, DM10, DM11, DM12, DM13, DM14, DM15, DM16, DM17 | none |
+| Inorganic Chemistry | 6/11: CH01, CH02, CH04, CH05, CH09, CH10 | CH03, CH06, CH07, CH08, CH11 |
+| Differential Geometry | 17/18: DM01, DM02, DM03, DM04, DM05, DM06, DM07, DM08, DM09, DM10, DM11, DM12, DM13, DM14, DM15, DM16, DM17 | DM18 |
 
 Chapters not yet written (Classical Mechanics CMX1; Electrodynamics EDX1–EDX2; see the course maps for the current list) get their tool when the chapter is written.
 

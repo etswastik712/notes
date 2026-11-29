@@ -62,6 +62,9 @@ flowchart LR
 
 ## 1. Enthalpy: the heat you collect at constant pressure #quiz/th-tut1 #quiz/th-tut2
 
+> [!intuition] A piston makes room for the products
+> At fixed pressure some incoming heat changes the system’s internal energy and some makes room against the surroundings. Enthalpy keeps both in one account.
+
 The first law ([[TH02 Work Heat and the First Law]]) for a system doing only $PV$ work reads $\Delta U=Q-P_{\rm ext}\Delta V$ (here $W$ is the work *done by* the system; sign conventions in TH02 §2). If the pressure is constant, $P_{\rm ext}=P=$ const, and
 $$Q_P=\Delta U+P\Delta V=\Delta(U+PV)\equiv\Delta H,\qquad H\equiv U+PV.$$
 $H$ is a state function because $U$, $P$ and $V$ are ([[State Function]], [[Enthalpy]]); its differential is $\mathrm dH=T\,\mathrm dS+V\,\mathrm dP$ (TH05 §1), so **$\mathrm dH=Q_P$ along an isobar** and $C_p=(\partial H/\partial T)_P$. The relation $\Delta H=\Delta U+P\Delta V$ holds for any constant-pressure process; for a general process $\Delta H=\Delta U+\Delta(PV)$.
@@ -93,6 +96,9 @@ At 298.15 K, $RT=2.479$ kJ mol$^{-1}$.
 
 ## 3. Hess's law #quiz/th-tut2
 
+> [!intuition] Different stairs to the same landing
+> Reversing a reaction reverses its enthalpy change, like walking down a flight of stairs. Adding reaction steps cancels intermediate landings. Only the starting and ending levels survive.
+
 **Hess's law:** because $H$ is a state function, the enthalpy change of a reaction depends only on its initial and final states, not on the route. Hence if reaction (3) is the sum of reactions (1) and (2), $\Delta H_3=\Delta H_1+\Delta H_2$; reversing a reaction changes the sign; multiplying it by $k$ multiplies $\Delta H$ by $k$. For a reaction with tabulated formation enthalpies,
 $$\Delta_rH^\circ=\sum_{\rm products}\nu\,\Delta_fH^\circ-\sum_{\rm reactants}|\nu|\,\Delta_fH^\circ\qquad(\text{route: reactants}\to\text{elements}\to\text{products}).$$
 
@@ -110,6 +116,9 @@ $$\Delta_rH^\circ=\sum_{\rm products}\nu\,\Delta_fH^\circ-\sum_{\rm reactants}|\
 > Every step must be written in the direction you traverse it. "Enthalpy of hydration" is negative (exothermic) while "lattice dissociation enthalpy" is positive; if the textbook quotes the *lattice formation* enthalpy ($-2526$), the sign of that step flips. The check is that the sum around the closed loop is zero: $+2526-1919-762+155=0$.
 
 ## 4. Kirchhoff's law: reaction enthalpy at another temperature #quiz/th-tut2
+
+> [!intuition] Warm the reactants or warm the products
+> Draw two paths between the same initial and final states. On one path you heat the reactants before reacting. On the other you react first and heat the products. The difference between those heating bills is the Kirchhoff correction.
 
 Differentiate $\Delta_rH(T)=\sum\nu_iH_{{\rm m},i}(T)$ with respect to $T$ at constant $P$, using $(\partial H/\partial T)_P=C_p$:
 $$\boxed{\ \frac{\mathrm d\,\Delta_rH}{\mathrm dT}=\Delta_rC_p,\qquad\Delta_rH(T_2)=\Delta_rH(T_1)+\int_{T_1}^{T_2}\Delta_rC_p\,\mathrm dT\ },\qquad\Delta_rC_p=\sum_i\nu_iC_{p,i}.$$
@@ -138,6 +147,9 @@ If $\Delta_rC_p$ is constant, $\Delta_rH(T_2)=\Delta_rH(T_1)+\Delta_rC_p(T_2-T_1
 > whereas constant $C_p=8.53$ gives $1723$ J: **35% too small** (equivalently the true value is 53% larger) over $\Delta T=202$ K, because $C_p$ rises to $15.8$ J K$^{-1}$ mol$^{-1}$ at 500 K. For the water-gas reaction, constant $\Delta C_p$ would give $\Delta_rH(1000\ \mathrm K)=131.29+15.85\times0.70185=142.41$ kJ mol$^{-1}$, probably good to a few per cent only; and it matters in TH08 (the temperature at which $\Delta_rG$ changes sign moves from 981 K to 931 K once $\Delta C_p$ is included).
 
 ## 5. Calorimetry #quiz/th-tut2
+
+> [!intuition] The thermometer belongs to the surroundings of the reaction
+> In an insulated calorimeter the water warms because the reaction loses energy. Keep the two signs separate before calculating a molar enthalpy.
 
 A **calorimeter** is a vessel that isolates (as well as possible) a reaction from its surroundings and measures the temperature change of the vessel and its contents. If the heat released by the reaction, $q_{\rm released}$, goes entirely into a body of **heat capacity** $C$ (the calorimeter plus its contents) that rises by $\Delta T$, then
 $$q_{\rm released}=C\,\Delta T,\qquad\Delta_{\rm rxn}=-\frac{q_{\rm released}}{n}\ \ (\text{per mole of the reactant that sets the extent}).$$
@@ -176,11 +188,32 @@ No calorimeter is perfectly adiabatic. The standard cure (Fig. TH7.1C) is to rec
 > [!example] Propene combustion from three reaction steps
 > Add propene hydrogenation ($-124$ kJ mol$^{-1}$), propane combustion ($-2220$ kJ mol$^{-1}$), and decomposition of one mole of liquid water ($+286$ kJ mol$^{-1}$). Cancel propane and hydrogen, and cancel one water molecule from the four produced in propane combustion. The result is $\mathrm{C_3H_6(g)+\tfrac92 O_2(g)\to 3CO_2(g)+3H_2O(l)}$ with $\Delta_r H^\circ=-2058$ kJ mol$^{-1}$ per mole of propene.
 
+> [!intuition] Match the two heat accounts
+> A hotter initial block loses more heat before reaching 30 °C. The observed warming of the water fixes the heat it must have gained. Plot both heat magnitudes and read the initial copper temperature where they meet.
+
 > [!example] Recover the copper block's initial temperature
 > A $120$ g copper block heats $150$ g of water from $25$ to $30\,^\circ$C in an insulated cup. Neglect the cup heat capacity. The water gains $150(4.18)(5)=3135$ J. Copper gives up $120(0.39)(T_{\rm Cu,i}-30)$ J, so $T_{\rm Cu,i}=97.0\,^\circ$C.
 
+![[fig_th07_copper_balance.png]]
+
+*Figure TH7.2. The water gains 3.135 kJ. The copper cooling curve meets that heat requirement at 97.0 °C. 🔵 Extra · beyond. The plot visualises the taught example.*
+
 > [!extra-book]+ 🟡 Extra (book): calibrated glucose combustion
 > [[physics/thermodynamics-stat-mech/lecture-notes-slides/Chemical Thermodynamics Enthalpy, Free Energies and Their Applications.pdf#page=10|Chemical thermodynamics guide, p. 10]]. For $0.500$ g of glucose and $C_{\rm cal}=9.50$ kJ K$^{-1}$, a rise of $0.818$ K gives $\Delta U=-7.771$ kJ for the sample, or $-2.80\times10^3$ kJ mol$^{-1}$ using $180.16$ g mol$^{-1}$. With liquid water, six oxygen molecules are consumed and six carbon dioxide molecules are produced per glucose molecule. The ideal-gas $\Delta n_gRT$ correction vanishes.
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original visualisation of the taught example above.*
+
+<!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
+> [!interactive]+ Interactive: Coffee-cup calorimetry: find the copper temperature
+> Match the heat gained by water to the heat lost by copper.
+>
+> ![[th_copper_calorimetry.png|720]]
+>
+> **Try:** The notebook’s 150 g of water, 120 g of copper and 25 → 30 °C rise give 97.0 °C for the block. Double the copper mass to 240 g and the inferred block temperature drops to 63.5 °C.
+>
+> [▶ Open the tool in your browser](../Assets/interactive/th_copper_calorimetry.html) · [absolute link](file:///home/swastik/Documents/notes/Assets/interactive/th_copper_calorimetry.html) · all tools and coverage: [[Interactive Tools]]
+
+<!-- interactive:end -->
 
 ## Map of this chapter
 > [!connection] How TH07 connects

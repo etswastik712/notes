@@ -1217,6 +1217,26 @@
   "id": "th_carnot"
  },
  {
+  "title": "Coffee-cup calorimetry: find the copper temperature",
+  "desc": "Match the heat gained by water to the heat lost by copper. The intersection recovers the initial temperature of the block.",
+  "vault": "TH",
+  "chapters": [
+   "TH07 Enthalpy Thermochemistry and Calorimetry"
+  ],
+  "tryit": "The notebook\u2019s 150 g of water, 120 g of copper and 25 \u2192 30 \u00b0C rise give 97.0 \u00b0C for the block. Double the copper mass to 240 g and the inferred block temperature drops to 63.5 \u00b0C.",
+  "id": "th_copper_calorimetry"
+ },
+ {
+  "title": "Gas thermometry: the low-pressure limit",
+  "desc": "Dilute two model thermometer gases at fixed temperature and extrapolate their pressure\u2013volume product to zero pressure.",
+  "vault": "TH",
+  "chapters": [
+   "TH01 Temperature and the Zeroth Law"
+  ],
+  "tryit": "At 300 K both lines reach 2.494 kJ/mol at zero pressure. At 400 K they reach 3.326 kJ/mol. Change the slopes to vary the finite-pressure readings while keeping the same intercept.",
+  "id": "th_gas_thermometry"
+ },
+ {
   "title": "Is a lattice isotropic? The 2nd- and 4th-rank direction tensors of N lattice velocities",
   "desc": "A lattice model (a random walk or a lattice gas) moves along N equally spaced unit directions. In the continuum limit the physics depends on the tensors \u03a3\u1d62 c\u1d62\u03b1c\u1d62\u03b2 (second rank: enough for diffusion, relating the flux to the concentration gradient) and \u03a3\u1d62 c\u1d62\u03b1c\u1d62\u03b2c\u1d62\u03b3c\u1d62\u03b4 (fourth rank: needed for the fluid momentum flux). The two polar curves show how \u03a3\u1d62 (c\u1d62\u00b7n)\u00b2 and \u03a3\u1d62 (c\u1d62\u00b7n)\u2074 depend on the direction n, relative to their mean: a circle means isotropic. Two directions at right angles or opposite are not; the square lattice (N = 4) is isotropic at second rank but not at fourth rank; N = 6 (the hexagonal FHP lattice gas) is isotropic at both, which is why six velocities suffice for fluid flow.",
   "vault": "TH",

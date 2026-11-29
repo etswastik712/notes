@@ -6,10 +6,10 @@ type: chapter
 chapter: 2
 part: I
 scope: [taught, extra-book, extra-beyond]
-by: [lecture-notes, arijit]
+by: [lecture-notes, arijit, bhagwat]
 status: draft
 prereq: ["[[TH01 Temperature and the Zeroth Law]]"]
-tags: [subject/thermo, type/chapter, taught, extra/book, extra/beyond, src/lecture-notes, src/book, src/own-notes, status/draft, quiz/thermo, quiz/th-background, src/arijit]
+tags: [subject/thermo, type/chapter, taught, extra/book, extra/beyond, src/lecture-notes, src/book, src/own-notes, status/draft, quiz/thermo, quiz/th-background, src/arijit, src/bhagwat]
 ---
 # TH02 · Work, Heat and the First Law
 

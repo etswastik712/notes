@@ -89,6 +89,9 @@ the inequality because coarse-graining can only lose information (SM01 §7.5; th
 
 ## 2. Entropy depends on what you can distinguish
 
+> [!intuition] How much detail did you record?
+> If you store only a headcount, several distinct seating plans look identical. The entropy of the record depends on the distinctions your description retains.
+
 SM02 §7 found $\Delta S_{\rm mix}=-Nk_B\sum x_i\ln x_i$ for different gases, $0$ for identical ones: a *step* function of "different or not". The operational meaning ([[Concepts in Thermal Physics by Stephen J. Blundell, Katherine M. Blundell.pdf#page=166|Blundell §14.6, p. 147]]; Kardar §4.5; Jaynes):
 
 > [!key] Mixing entropy as available work
@@ -100,6 +103,9 @@ SM02 §7 found $\Delta S_{\rm mix}=-Nk_B\sum x_i\ln x_i$ for different gases, $0
 So **entropy is relative to a set of resolvable macrovariables**. This is not subjectivity: given the apparatus (the partition of $\Gamma$ into macrostates) the answer is unique. It is the same statement as "$S_{\rm cg}$ depends on the cell size" (the cat map) and it makes isotopes distinguishable in an isotope-separation plant and indistinguishable in a calorimeter.
 
 ## 3. Maxwell's demon, Szilard's engine and Landauer's principle
+
+> [!intuition] A reusable demon has a memory bill
+> Sorting once can use an empty memory. To run cyclically the demon must return its memory to that standard state, which is where the erasure cost enters.
 
 **The demon (Maxwell 1867; Blundell §14.7, p. 149).** A small being operates a door between two chambers of gas, letting fast molecules through one way and slow ones the other (or only letting molecules into one side), thereby creating a temperature or pressure difference with no work. It *appears* to violate the second law.
 
@@ -147,6 +153,9 @@ $$\mathrm dS=4aT^2V\,\mathrm dT+\tfrac43aT^3\,\mathrm dV\ \Longrightarrow\ \boxe
 
 ## 5. Von Neumann entropy and entanglement
 
+> [!intuition] A pure pair can look mixed to either observer
+> A measurement on one half of an entangled pair can have uncertain outcomes even when the full pair has a perfectly specified state. The reduced density operator captures that local uncertainty.
+
 For a quantum state with density matrix $\hat\rho=\sum_ip_i|i\rangle\langle i|$ the **von Neumann entropy** $S_{\rm vN}=-k_B\mathrm{Tr}\,\hat\rho\ln\hat\rho=-k_B\sum p_i\ln p_i$ is the Shannon entropy of the eigenvalues ([[Von Neumann Entropy]]). It is **invariant under unitary evolution** ($\hat\rho\to U\hat\rho U^\dagger$: the quantum Liouville equation, SM03 §2.5), zero for a pure state, and maximal ($\ln d$) for $\hat\rho=\mathbb 1/d$. The canonical state $e^{-\beta\hat H}/Z$ maximises it at fixed $\langle\hat H\rangle$.
 
 **Entanglement entropy.** Let a *pure* state $|\psi\rangle$ of a system $A\cup B$ be written in its Schmidt form $|\psi\rangle=\sum_i\sqrt{\lambda_i}|a_i\rangle|b_i\rangle$. Then the reduced states $\hat\rho_A=\mathrm{Tr}_B|\psi\rangle\langle\psi|$ and $\hat\rho_B$ have the *same* eigenvalues $\lambda_i$, so $S(\rho_A)=S(\rho_B)=-\sum\lambda_i\ln\lambda_i$, **even though the whole is pure** ($S=0$). The entropy of a subsystem is the entropy of its **ignorance of the rest** ([[Entanglement Entropy]]): the singlet $(|\uparrow\downarrow\rangle-|\downarrow\uparrow\rangle)/\sqrt2$ has $\hat\rho_A=\mathrm{diag}(\tfrac12,\tfrac12)$ and $S_A=\ln2=1$ bit ([[QM09 The Stern-Gerlach Experiment and Spin]]).
@@ -169,6 +178,9 @@ $$\boxed{\ \Delta S_{\rm tot}=\frac{F[p]-F_{\rm eq}}{T}=k_B\,D(p\,\|\,p_{\rm eq}
 > The entropy production can also be written as a relative entropy between the *probability of a trajectory and of its time reverse* (Kawai–Parrondo–Van den Broeck, quoted), which is the starting point of the fluctuation theorems of SM31 (planned).
 
 ## 7. The arrow of time and the Past Hypothesis
+
+> [!intuition] The direction needs a starting condition
+> A reversible rule can run both ways. A low-entropy starting macrostate leaves vastly more accessible arrangements in the direction of increasing entropy.
 
 The microscopic laws (classical and unitary quantum) are invariant under time reversal. Boltzmann's resolution of Loschmidt's objection (SM04 §7) is that the **overwhelming majority of microstates compatible with a given macrostate evolve into macrostates of higher $S_B$ in the *future* direction, and equally the overwhelming majority evolve from macrostates of higher $S_B$ in the *past* direction**: by symmetry, a microstate drawn uniformly from a non-equilibrium macrostate looks like a **fluctuation** in both time directions. This is false of the world we see (ice melts and does not unmelt, we remember the past and not the future), so something outside the dynamics breaks the symmetry: **the Past Hypothesis**, the statement that the Universe began in a macrostate of very low entropy ([[Past Hypothesis]]; Boltzmann, Feynman, Penrose, Albert; quoted). *All* the entropy increase we observe is the relaxation of that initial atypicality; "the arrow of time" is the arrow of increasing distance from the Big Bang.
 

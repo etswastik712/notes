@@ -83,6 +83,9 @@ which is the static fluctuation–response relation of SM03 §2.6 with the field
 
 ## 3. Number fluctuations and the compressibility
 
+> [!intuition] A vessel can be easy or hard to fill
+> If a small rise in chemical potential produces a large rise in average occupancy, the equilibrium number also fluctuates more. Compressibility gives that response in bulk.
+
 > [!derivation] $\mathrm{Var}\,N$ in terms of the compressibility ([[Number Fluctuations]])
 > At fixed $T$ the Gibbs–Duhem relation gives $\mathrm d\mu=\mathrm dP/n$ with $n=N/V$. The isothermal compressibility is $\kappa_T=\frac1n\big(\partial n/\partial P\big)_T$, so $(\partial n/\partial\mu)_T=n\,(\partial n/\partial P)_T=n^2\kappa_T$ and $(\partial N/\partial\mu)_{T,V}=Vn^2\kappa_T=N^2\kappa_T/V$. Insert in (GC-1):
 > $$\boxed{\ \mathrm{Var}\,N=\frac{N^2\,k_BT\,\kappa_T}{V}\ ,\qquad\frac{\mathrm{Var}\,N}{\langle N\rangle}=n\,k_BT\,\kappa_T\ }$$
@@ -110,6 +113,9 @@ $$\mu=k_BT\ln z=k_BT\ln\big(n\lambda^3\big)=k_BT\ln\frac{P\lambda^3}{k_BT}$$
 
 ## 5. One mode at a time: where Fermi–Dirac and Bose–Einstein come from
 
+> [!intuition] Count what fits in one mode
+> A fermion mode has an empty and a filled option. A boson mode can hold any nonnegative occupation. This difference changes the normalising sum before it changes the mean.
+
 Consider a **single quantum state** (an orbital) of energy $\varepsilon$ in the grand canonical ensemble. If the state can hold $n$ identical particles, its weight is $z^ne^{-\beta n\varepsilon}=e^{-n(\varepsilon-\mu)/k_BT}$. With $x=(\varepsilon-\mu)/k_BT$:
 
 | statistics | allowed $n$ | $\mathcal Z_{\rm mode}$ | mean occupation $\langle n\rangle$ | variance |
@@ -133,6 +139,9 @@ Consider a **single quantum state** (an orbital) of energy $\varepsilon$ in the 
 > $\langle n\rangle=1/(e^x-1)$ is positive only for $x>0$, i.e. $\mu<\varepsilon$ for *every* mode: $\mu\le\varepsilon_{\min}$ (SM13). For fermions $\mu$ can lie anywhere (a metal has $\mu=E_F\approx$ several eV).
 
 ## 6. Adsorption: the Langmuir isotherm
+
+> [!intuition] Think about one empty surface site
+> A surface site toggles between empty and occupied. Pressure raises the free-gas chemical potential and favours occupancy, but a site has a finite capacity.
 
 A surface has $M$ identical, independent sites, each of which can bind **at most one** gas molecule with binding energy $-\epsilon$ ($\epsilon>0$). In equilibrium with a gas at pressure $P$ the sites are in the grand ensemble with the gas's chemical potential $\mu=k_BT\ln(P\lambda^3/k_BT)$ (§4). One site has $\mathcal Z_1=1+e^{\beta(\mu+\epsilon)}$ (empty or occupied), so the coverage $\theta=\langle n\rangle$ is
 $$\boxed{\ \theta=\frac{e^{\beta(\mu+\epsilon)}}{1+e^{\beta(\mu+\epsilon)}}=\frac P{P+P_0(T)},\qquad P_0(T)=\frac{k_BT}{\lambda^3}\,e^{-\epsilon/k_BT}\ }$$

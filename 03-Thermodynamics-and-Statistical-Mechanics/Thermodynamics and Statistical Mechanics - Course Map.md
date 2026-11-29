@@ -156,7 +156,7 @@ SORT chapter ASC
 | K | [[Mehran Kardar - Statistical Physics of Particles (2007).pdf]] (+ [[Mehran Kardar - Statistical Physics of Particles, Solution Manual.pdf\|solution manual]]) | *Statistical Physics of Particles*, 332 pp., text layer; PDF page = printed + 12; Ch. 1 thermodynamics, 2 probability, 3 kinetic theory, 4 classical statistical mechanics, 5 interacting particles, 6 quantum statistical mechanics, 7 ideal quantum gases; solutions to selected problems on pp. 211–317 | **Part II spine** |
 | PB | [[R. K. Pathria, Paul D. Beale - Statistical Mechanics (2011).pdf]] (and 2021, 1996 editions, instructor's manual, in the same folder) | Pathria and Beale 3rd ed., 733 pp., scan without text layer (OCR); PDF page = printed + 27; Ch. 1–5 ensembles, 6–8 quantum gases, 9 early universe, 10–11 interacting systems, 12–14 phase transitions and the RG, 15 fluctuations and non-equilibrium, 16 simulations | Part II: phase transitions, non-equilibrium, cross-checks |
 | T-ANS | [[TD2213_Tutorial1_Questions_Answers.pdf]], [[TDD213_Tutorial_2_Answers.pdf]], [[TD2213-Tutorial-03_Revised_Questions.pdf]], [[TD2213_Tutorial_03_Revised_Solutions.pdf]] | the instructor's **answers** to Tutorials 1 and 2 (typed) and Tutorial 3 (questions; solutions typed Q1, Q3 and handwritten Q2, 14 pp.), added 2026-11-12; read in full | taught: TH07–TH09 (two arithmetic slips flagged in TH08, two statements in TH09) |
-| NOTES | [[Bhagwat.pdf]], [[post midsem thermo.pdf]], [[Kardar - bhagwat.pdf]] | a classmate's notes of the post-midsem lectures: typed OneNote pages (5 pp.), phone photographs of the handwritten notebook (28 pp., rotated), and generalised work / extensivity / Maxwell notes after Kardar (4 pp.) | taught (inferred): **TH10**; Kardar notes: remark in TH05 |
+| NOTES | [[Bhagwat.pdf]], [[post midsem thermo.pdf]], [[Kardar - bhagwat.pdf]] | Bhagwat’s OneNote pages (5 pp.), Arijit’s post-midsem photograph set (28 pp.) and Bhagwat’s Kardar-based notes on generalised work, extensivity and Maxwell relations (4 pp.) | taught in TH05, TH07–TH10; see [[TD2213 Taught Coverage]] |
 | MIT-RS | [[32303be6bc9b21df2280be1f41eb5c24_MIT12_086F14_twolevels.pdf]] | MIT 12.086 (Rothman) lecture notes: random walks to diffusion, the FHP lattice gas, isotropy, separation of scales | extra: [[THX1 Diffusion Random Walks and the Heat Equation]] (added 2026-11-12) |
 | other books | `physics/thermodynamics-stat-mech/books/`: Reif (two books), Landau–Lifshitz Vols. 5, 9, 10, Huang, Schwabl, Tanaka, Hermann, Yoshioka, Schroeder (+ solutions), Blundell, Callen, Hill, Tolman, Goodstein, Koks, Fuchs, Zemansky 1996 | cross-checks, intuition, problems; the `.djvu` ones await `djvulibre` | Part II: secondary |
 
@@ -179,6 +179,8 @@ SORT chapter ASC
 - Earlier concept notes in this folder ([[First Law of Thermodynamics]], [[Ideal Gas Law]], [[Adiabatic Process and Potential Temperature]]) are the climate-oriented versions; they use the **Zemansky sign convention** for work (see [[TH02 Work Heat and the First Law]] §2).
 
 ## Revision
+
+**Revision map** · [[Thermodynamics - Revision Map.canvas|Open the TD2213 cascade canvas]]. Follow five taught routes through temperature and sound, engines, potentials and phase equilibrium, chemical thermodynamics, and microstate counting.
 
 - [[TD2213 Taught Coverage]] provides a page and concept index by instructor.
 - A printable formula sheet: [[th-formula-sheet.pdf]] (3 pages; TH07–TH09 tables added 2026-11-04).

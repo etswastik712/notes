@@ -233,6 +233,9 @@ Five modes for five conserved densities ($n$, three momenta, energy) ([[Hydrodyn
 
 ## 10. First-order hydrodynamics: viscosity and heat conduction
 
+> [!intuition] Molecules carry messages across adjacent layers
+> A molecule crossing from a fast-moving layer carries some of that layer’s momentum into the slower one. The same transport picture applies to random molecular energy and helps explain thermal conduction.
+
 ### 10.1 The first correction in the single-time approximation
 Write $f_1=f_0(1+g)$ with $g$ small (of order $\tau_\times/\tau_U$, §3) and linearise the collision integral: $C[f_1]=-f_0\,\mathcal C_Lg$, with $\mathcal C_L$ a positive linear operator whose size is $1/\tau_\times$. As a first approximation replace it by the **single collision time** (relaxation-time, BGK) form
 $$C[f_1]\simeq-\frac{f_1-f_0}{\tau},\qquad\tau\sim\tau_\times,\tag{RTA}$$

@@ -52,6 +52,9 @@ flowchart LR
 
 ## 1. When is statistics quantum?
 
+> [!intuition] The spacing between particles competes with the wavelength
+> When thermal wave packets overlap, particle exchange changes the number of distinct many-body states. The ratio of wavelength to mean spacing indicates when classical counting becomes unreliable.
+
 The classical treatment treats a particle as having a position *and* a momentum to arbitrary precision, and is justified when the particles' **thermal de Broglie wavelength** $\lambda=h/\sqrt{2\pi mk_BT}$ ([[Thermal Wavelength]]) is small against their mean separation $n^{-1/3}$. The criterion is $n\lambda^3/g_s\ll1$ ($g_s$ the spin degeneracy). Values (recomputed, SM02 §6):
 
 | system | $\lambda$ (nm) | $n\lambda^3$ | verdict |
@@ -68,6 +71,9 @@ Three things that classical statistical mechanics assumed, and quantum mechanics
 3. **The third law** $S\to k_B\ln g_0$ comes from a *discrete* spectrum with a ground state (SM02 §4.4).
 
 ## 2. The density matrix and quantum ensembles
+
+> [!intuition] A density matrix carries probabilities and coherence
+> Its diagonal in a chosen basis gives outcome weights in that basis. Its off-diagonal entries matter for measurements in other bases and can encode coherence.
 
 ### 2.1 Definition and properties
 A quantum system whose state is not known exactly, but is $|\psi_i\rangle$ with probability $p_i$, has the **density matrix** ([[Density Matrix]], [[Pure and Mixed States]]; K §6.5, p. 172; PB §5.1; Huang §8.2)
@@ -99,6 +105,9 @@ $$Z=Z_{\rm cl}\Big[1-\frac{\beta^3\hbar^2}{24m}\sum_i\big\langle(\nabla_iV)^2\bi
 
 ## 4. Identical particles
 
+> [!intuition] Swapping labels changes the wavefunction by a sign or leaves it alone
+> Bosonic states are symmetric under exchange. Fermionic states are antisymmetric, so putting two fermions into the same single-particle state gives a zero state.
+
 ### 4.1 Symmetric and antisymmetric states
 The probability density of finding identical particles at $(\mathbf x_1,\mathbf x_2)$ must be unchanged by exchanging the labels, $|\psi(\mathbf x_1,\mathbf x_2)|^2=|\psi(\mathbf x_2,\mathbf x_1)|^2$, so $\psi(\mathbf x_2,\mathbf x_1)=e^{\mathrm i\phi}\psi(\mathbf x_1,\mathbf x_2)$; exchanging twice is the identity, so $e^{2\mathrm i\phi}=1$: **$+$ (bosons) or $-$ (fermions)** (K §7.1; in two dimensions *anyons* with other phases exist; [[Identical Particles]]). For $N$ particles $\hat P\psi=\psi$ (bosons) or $=(-1)^P\psi$ (fermions) for every permutation $P\in S_N$ ([[Symmetric Group]]); the **spin–statistics theorem** (quoted; [[Spin-Statistics Theorem]]) ties bosons to integer spin and fermions to half-integer spin.
 
@@ -117,6 +126,9 @@ $$\Omega_{\rm dist}=g^N,\qquad\Omega_{\rm bosons}=\binom{N+g-1}{N},\qquad\Omega_
 > Put two particles in levels 1 and 2 of an infinite well of width $L$: $\varphi_n=\sqrt{2/L}\sin(n\pi x/L)$. Distinguishable: $\langle(x_1-x_2)^2\rangle/L^2=\langle x^2\rangle_1+\langle x^2\rangle_2-2\langle x\rangle_1\langle x\rangle_2=0.2827+0.3207-0.5=0.1033$. For the symmetric/antisymmetric combinations $\langle(x_1-x_2)^2\rangle=0.1033\mp2|\langle1|x|2\rangle|^2$ with $\langle1|x|2\rangle=-16L/(9\pi^2)=-0.1801L$: **bosons $0.0384$, fermions $0.1682$**, a ratio of $4.4$ in the mean square, i.e. $2.1$ in the rms separation. *Pure exchange symmetry, with no interaction, changes the rms separation by a factor of 2*: fermions stay apart (the exchange hole), bosons sit closer. (Why the sign: the exchange term $\mp2|\langle1|x|2\rangle|^2$ comes from the cross terms $\varphi_1(x_1)\varphi_2(x_2)\varphi_2(x_1)\varphi_1(x_2)$ of $|\psi_\pm|^2$, which are large where $x_1\approx x_2$; the $+$ combination piles probability there and the $-$ combination removes it.)
 
 ## 5. The ideal quantum gas
+
+> [!intuition] The occupation limit shapes the whole gas
+> Fermions fill different states through the Fermi sea at low temperature. Bosons can share a state, and under the right conditions many occupy the lowest mode.
 
 ### 5.1 The canonical ensemble: permutations and the exchange correlation
 For $N$ free identical particles the canonical density matrix is a sum over permutations $Q$ of products of free-particle kernels (K §7.2, eqs. (7.15)–(7.16), p. 185; PB §5.5):

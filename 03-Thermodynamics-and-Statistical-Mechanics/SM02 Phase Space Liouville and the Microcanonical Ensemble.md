@@ -64,6 +64,9 @@ $$\langle\mathcal O\rangle=\int\mathrm d\Gamma\,\rho(\mu,t)\,\mathcal O(\mu).$$
 
 ## 2. Liouville's theorem
 
+> [!intuition] Ink in phase space
+> Hamiltonian motion stretches and folds a small cloud while preserving its phase-space volume. A narrow projection onto the position axis can still result if it spreads in momentum.
+
 > [!key] Liouville's theorem
 > Along any trajectory of a Hamiltonian system the phase-space density is constant: $\dfrac{\mathrm d\rho}{\mathrm dt}=0$. Equivalently, the phase-space **volume of any set of initial conditions is preserved** by the flow, and
 > $$\boxed{\ \frac{\partial\rho}{\partial t}=-\{\rho,\mathcal H\}=-\sum_{i=1}^{3N}\Big(\frac{\partial\rho}{\partial q_i}\frac{\partial\mathcal H}{\partial p_i}-\frac{\partial\rho}{\partial p_i}\frac{\partial\mathcal H}{\partial q_i}\Big)\ }$$

@@ -1,0 +1,1114 @@
+{
+  "nodes": [
+    {
+      "id": "hub",
+      "type": "group",
+      "x": 0,
+      "y": 0,
+      "width": 2100,
+      "height": 2000,
+      "label": "TD2213 · taught revision map"
+    },
+    {
+      "id": "temperature",
+      "type": "group",
+      "x": -2400,
+      "y": -2200,
+      "width": 2100,
+      "height": 2000,
+      "label": "Temperature, work and sound"
+    },
+    {
+      "id": "temperature-hub",
+      "type": "text",
+      "x": 145,
+      "y": 145,
+      "width": 760,
+      "height": 165,
+      "text": "**Temperature, work and sound**\n\n[Arijit]",
+      "color": "5"
+    },
+    {
+      "id": "temperature-chain",
+      "type": "text",
+      "x": -2335,
+      "y": -2125,
+      "width": 1960,
+      "height": 150,
+      "text": "**Put systems in thermal contact → Dilute a gas to compare temperatures → Follow a compression → Read the stiffness as a sound speed**\n\n[Arijit]",
+      "color": "2"
+    },
+    {
+      "id": "temperature-0",
+      "type": "text",
+      "x": -2330,
+      "y": -1900,
+      "width": 890,
+      "height": 240,
+      "text": "**1. Put systems in thermal contact**\n\nEqual thermometer readings identify one thermal equilibrium class. 💡 The thermometer is a referee shared by both systems.\n\n[Arijit]",
+      "color": "5"
+    },
+    {
+      "id": "temperature-0-mod",
+      "type": "text",
+      "x": -2250,
+      "y": -1625,
+      "width": 730,
+      "height": 190,
+      "text": "**⚙ Affected by**\n\nThe wall determines whether heat can cross.\n\n[Arijit]",
+      "color": "3"
+    },
+    {
+      "id": "temperature-1",
+      "type": "text",
+      "x": -1320,
+      "y": -1900,
+      "width": 890,
+      "height": 240,
+      "text": "**2. Dilute a gas to compare temperatures**\n\nAt low pressure the molar pressure–volume product approaches RT.\n\n[Arijit]",
+      "color": "5"
+    },
+    {
+      "id": "temperature-1-mod",
+      "type": "text",
+      "x": -1240,
+      "y": -1625,
+      "width": 730,
+      "height": 190,
+      "text": "**⚙ Affected by**\n\nFinite-pressure gas interactions shift the readings.\n\n[Arijit]",
+      "color": "3"
+    },
+    {
+      "id": "temperature-2",
+      "type": "text",
+      "x": -1320,
+      "y": -1330,
+      "width": 890,
+      "height": 240,
+      "text": "**3. Follow a compression**\n\nBoundary work changes U. A reversible ideal-gas adiabat has PVᵞ constant when γ is constant.\n\n[Arijit]",
+      "color": "5"
+    },
+    {
+      "id": "temperature-2-mod",
+      "type": "text",
+      "x": -1240,
+      "y": -1055,
+      "width": 730,
+      "height": 190,
+      "text": "**⚙ Affected by**\n\nThe rate of heat diffusion decides whether compression is approximately adiabatic.\n\n[Arijit]",
+      "color": "3"
+    },
+    {
+      "id": "temperature-3",
+      "type": "text",
+      "x": -2330,
+      "y": -1330,
+      "width": 890,
+      "height": 240,
+      "text": "**4. Read the stiffness as a sound speed**\n\nAdiabatic compression gives c² = γP/ρ.\n\n[Arijit]",
+      "color": "4"
+    },
+    {
+      "id": "temperature-3-mod",
+      "type": "text",
+      "x": -2250,
+      "y": -1055,
+      "width": 730,
+      "height": 190,
+      "text": "**⚙ Affected by**\n\nThe temperature and molecular composition set c for an ideal gas.\n\n[Arijit]",
+      "color": "3"
+    },
+    {
+      "id": "temperature-trap",
+      "type": "text",
+      "x": -2335,
+      "y": -840,
+      "width": 1960,
+      "height": 155,
+      "text": "**Exam traps**\n\nTreat heat and work as transfers. State your work sign, and distinguish adiabatic from isothermal sound speed.\n\n[Arijit]",
+      "color": "6"
+    },
+    {
+      "id": "temperature-file-0",
+      "type": "file",
+      "x": -2335,
+      "y": -650,
+      "width": 630,
+      "height": 385,
+      "file": "03-Thermodynamics-and-Statistical-Mechanics/TH01 Temperature and the Zeroth Law.md"
+    },
+    {
+      "id": "temperature-file-1",
+      "type": "file",
+      "x": -1670,
+      "y": -650,
+      "width": 630,
+      "height": 385,
+      "file": "03-Thermodynamics-and-Statistical-Mechanics/TH03 The Ideal Gas and Adiabatic Processes.md"
+    },
+    {
+      "id": "temperature-file-2",
+      "type": "file",
+      "x": -1005,
+      "y": -650,
+      "width": 630,
+      "height": 385,
+      "file": "03-Thermodynamics-and-Statistical-Mechanics/Concepts/Speed of Sound.md"
+    },
+    {
+      "id": "cycles",
+      "type": "group",
+      "x": 0,
+      "y": -2200,
+      "width": 2100,
+      "height": 2000,
+      "label": "Heat engines and entropy"
+    },
+    {
+      "id": "cycles-hub",
+      "type": "text",
+      "x": 1100,
+      "y": 145,
+      "width": 760,
+      "height": 165,
+      "text": "**Heat engines and entropy**\n\n[Arijit · Bhagwat]",
+      "color": "5"
+    },
+    {
+      "id": "cycles-chain",
+      "type": "text",
+      "x": 65,
+      "y": -2125,
+      "width": 1960,
+      "height": 150,
+      "text": "**Supply heat at the hot reservoir → Compare the engine with a reversed Carnot cycle → Account for entropy transfer → Find the useful work**\n\n[Arijit · Bhagwat]",
+      "color": "2"
+    },
+    {
+      "id": "cycles-0",
+      "type": "text",
+      "x": 70,
+      "y": -1900,
+      "width": 890,
+      "height": 240,
+      "text": "**1. Supply heat at the hot reservoir**\n\nA cyclic engine absorbs Qₕ and rejects Qc. The difference is its work output.\n\n[Arijit · Bhagwat]",
+      "color": "5"
+    },
+    {
+      "id": "cycles-0-mod",
+      "type": "text",
+      "x": 150,
+      "y": -1625,
+      "width": 730,
+      "height": 190,
+      "text": "**⚙ Affected by**\n\nAbsolute reservoir temperatures set the reversible bound.\n\n[Arijit · Bhagwat]",
+      "color": "3"
+    },
+    {
+      "id": "cycles-1",
+      "type": "text",
+      "x": 1080,
+      "y": -1900,
+      "width": 890,
+      "height": 240,
+      "text": "**2. Compare the engine with a reversed Carnot cycle**\n\nIf a candidate beats Carnot, the coupled device moves net heat from cold to hot without work.\n\n[Arijit · Bhagwat]",
+      "color": "5"
+    },
+    {
+      "id": "cycles-1-mod",
+      "type": "text",
+      "x": 1160,
+      "y": -1625,
+      "width": 730,
+      "height": 190,
+      "text": "**⚙ Affected by**\n\nMatch the work magnitudes before comparing the heat flows.\n\n[Arijit · Bhagwat]",
+      "color": "3"
+    },
+    {
+      "id": "cycles-2",
+      "type": "text",
+      "x": 1080,
+      "y": -1330,
+      "width": 890,
+      "height": 240,
+      "text": "**3. Account for entropy transfer**\n\nThe hot source loses Qₕ/Tₕ and the cold sink gains Qc/Tc. The difference is the entropy generated.\n\n[Arijit · Bhagwat]",
+      "color": "5"
+    },
+    {
+      "id": "cycles-2-mod",
+      "type": "text",
+      "x": 1160,
+      "y": -1055,
+      "width": 730,
+      "height": 190,
+      "text": "**⚙ Affected by**\n\nA finite temperature gap or friction raises entropy production.\n\n[Arijit · Bhagwat]",
+      "color": "3"
+    },
+    {
+      "id": "cycles-3",
+      "type": "text",
+      "x": 70,
+      "y": -1330,
+      "width": 890,
+      "height": 240,
+      "text": "**4. Find the useful work**\n\nAt fixed input heat and temperatures, entropy generation costs Tc Sgen in work.\n\n[Arijit · Bhagwat]",
+      "color": "4"
+    },
+    {
+      "id": "cycles-3-mod",
+      "type": "text",
+      "x": 150,
+      "y": -1055,
+      "width": 730,
+      "height": 190,
+      "text": "**⚙ Affected by**\n\nRaise the source temperature at fixed sink temperature to increase the reversible efficiency.\n\n[Arijit · Bhagwat]",
+      "color": "3"
+    },
+    {
+      "id": "cycles-trap",
+      "type": "text",
+      "x": 65,
+      "y": -840,
+      "width": 1960,
+      "height": 155,
+      "text": "**Exam traps**\n\nA working reversible engine generates zero entropy. Use Kelvin in efficiency and COP formulas.\n\n[Arijit · Bhagwat]",
+      "color": "6"
+    },
+    {
+      "id": "cycles-file-0",
+      "type": "file",
+      "x": 65,
+      "y": -650,
+      "width": 630,
+      "height": 385,
+      "file": "03-Thermodynamics-and-Statistical-Mechanics/TH04 The Second Law Carnot Engines and Entropy.md"
+    },
+    {
+      "id": "cycles-file-1",
+      "type": "file",
+      "x": 730,
+      "y": -650,
+      "width": 630,
+      "height": 385,
+      "file": "03-Thermodynamics-and-Statistical-Mechanics/Concepts/Carnot Theorem.md"
+    },
+    {
+      "id": "cycles-file-2",
+      "type": "file",
+      "x": 1395,
+      "y": -650,
+      "width": 630,
+      "height": 385,
+      "file": "03-Thermodynamics-and-Statistical-Mechanics/Concepts/Quality of Heat.md"
+    },
+    {
+      "id": "potentials",
+      "type": "group",
+      "x": 2400,
+      "y": 0,
+      "width": 2100,
+      "height": 2000,
+      "label": "Potentials and phase equilibrium"
+    },
+    {
+      "id": "potentials-hub",
+      "type": "text",
+      "x": 1100,
+      "y": 670,
+      "width": 760,
+      "height": 165,
+      "text": "**Potentials and phase equilibrium**\n\n[Arijit · Bhagwat]",
+      "color": "5"
+    },
+    {
+      "id": "potentials-chain",
+      "type": "text",
+      "x": 2465,
+      "y": 75,
+      "width": 1960,
+      "height": 150,
+      "text": "**Choose what the surroundings hold fixed → Use the potential’s derivatives → Compare liquid and vapour → Follow the saturation curve**\n\n[Arijit · Bhagwat]",
+      "color": "2"
+    },
+    {
+      "id": "potentials-0",
+      "type": "text",
+      "x": 2470,
+      "y": 300,
+      "width": 890,
+      "height": 240,
+      "text": "**1. Choose what the surroundings hold fixed**\n\nUse Helmholtz energy at fixed T,V or Gibbs energy at fixed T,P under the chapter’s work assumptions.\n\n[Arijit · Bhagwat]",
+      "color": "5"
+    },
+    {
+      "id": "potentials-0-mod",
+      "type": "text",
+      "x": 2550,
+      "y": 575,
+      "width": 730,
+      "height": 190,
+      "text": "**⚙ Affected by**\n\nChanging a control variable changes the useful potential.\n\n[Arijit · Bhagwat]",
+      "color": "3"
+    },
+    {
+      "id": "potentials-1",
+      "type": "text",
+      "x": 3480,
+      "y": 300,
+      "width": 890,
+      "height": 240,
+      "text": "**2. Use the potential’s derivatives**\n\nNatural variables tell you which properties a derivative exposes. Commuting mixed derivatives yields Maxwell relations.\n\n[Arijit · Bhagwat]",
+      "color": "5"
+    },
+    {
+      "id": "potentials-1-mod",
+      "type": "text",
+      "x": 3560,
+      "y": 575,
+      "width": 730,
+      "height": 190,
+      "text": "**⚙ Affected by**\n\nHold the stated variables fixed when taking each derivative.\n\n[Arijit · Bhagwat]",
+      "color": "3"
+    },
+    {
+      "id": "potentials-2",
+      "type": "text",
+      "x": 3480,
+      "y": 870,
+      "width": 890,
+      "height": 240,
+      "text": "**3. Compare liquid and vapour**\n\nTransfer material towards the lower chemical potential. Coexisting phases have equal chemical potential.\n\n[Arijit · Bhagwat]",
+      "color": "5"
+    },
+    {
+      "id": "potentials-2-mod",
+      "type": "text",
+      "x": 3560,
+      "y": 1145,
+      "width": 730,
+      "height": 190,
+      "text": "**⚙ Affected by**\n\nTemperature and pressure shift vapour and liquid chemical potentials differently.\n\n[Arijit · Bhagwat]",
+      "color": "3"
+    },
+    {
+      "id": "potentials-3",
+      "type": "text",
+      "x": 2470,
+      "y": 870,
+      "width": 890,
+      "height": 240,
+      "text": "**4. Follow the saturation curve**\n\nClapeyron gives ΔH/(T ΔV). The ideal-vapour approximation gives the familiar log-pressure form.\n\n[Arijit · Bhagwat]",
+      "color": "4"
+    },
+    {
+      "id": "potentials-3-mod",
+      "type": "text",
+      "x": 2550,
+      "y": 1145,
+      "width": 730,
+      "height": 190,
+      "text": "**⚙ Affected by**\n\nDropping the liquid volume requires a much larger vapour molar volume.\n\n[Arijit · Bhagwat]",
+      "color": "3"
+    },
+    {
+      "id": "potentials-trap",
+      "type": "text",
+      "x": 2465,
+      "y": 1360,
+      "width": 1960,
+      "height": 155,
+      "text": "**Exam traps**\n\nKeep molar and per-particle quantities consistent. Use dimensionless pressure ratios in logarithms.\n\n[Arijit · Bhagwat]",
+      "color": "6"
+    },
+    {
+      "id": "potentials-file-0",
+      "type": "file",
+      "x": 2465,
+      "y": 1550,
+      "width": 630,
+      "height": 385,
+      "file": "03-Thermodynamics-and-Statistical-Mechanics/TH05 Potentials Maxwell Relations Stability and the Third Law.md"
+    },
+    {
+      "id": "potentials-file-1",
+      "type": "file",
+      "x": 3130,
+      "y": 1550,
+      "width": 630,
+      "height": 385,
+      "file": "03-Thermodynamics-and-Statistical-Mechanics/TH08 Gibbs Energy Equilibrium Constants and Phase Boundaries.md"
+    },
+    {
+      "id": "potentials-file-2",
+      "type": "file",
+      "x": 3795,
+      "y": 1550,
+      "width": 630,
+      "height": 385,
+      "file": "03-Thermodynamics-and-Statistical-Mechanics/Concepts/Liquid–Vapour Equilibrium.md"
+    },
+    {
+      "id": "chemical",
+      "type": "group",
+      "x": 0,
+      "y": 2200,
+      "width": 2100,
+      "height": 2000,
+      "label": "Thermochemistry, mixing and reaction"
+    },
+    {
+      "id": "chemical-hub",
+      "type": "text",
+      "x": 1100,
+      "y": 1200,
+      "width": 760,
+      "height": 165,
+      "text": "**Thermochemistry, mixing and reaction**\n\n[Arijit · Arun · Bhagwat]",
+      "color": "5"
+    },
+    {
+      "id": "chemical-chain",
+      "type": "text",
+      "x": 65,
+      "y": 2275,
+      "width": 1960,
+      "height": 150,
+      "text": "**Set the energy balance → Change path or temperature → Mix gases and form activities → Find equilibrium composition**\n\n[Arijit · Arun · Bhagwat]",
+      "color": "2"
+    },
+    {
+      "id": "chemical-0",
+      "type": "text",
+      "x": 70,
+      "y": 2500,
+      "width": 890,
+      "height": 240,
+      "text": "**1. Set the energy balance**\n\nClosed-system calorimetry tracks heat and work. Flowing matter carries stream enthalpy through a control surface.\n\n[Arijit · Arun · Bhagwat]",
+      "color": "5"
+    },
+    {
+      "id": "chemical-0-mod",
+      "type": "text",
+      "x": 150,
+      "y": 2775,
+      "width": 730,
+      "height": 190,
+      "text": "**⚙ Affected by**\n\nA bomb fixes volume. A cup approximates fixed pressure.\n\n[Arijit · Arun · Bhagwat]",
+      "color": "3"
+    },
+    {
+      "id": "chemical-1",
+      "type": "text",
+      "x": 1080,
+      "y": 2500,
+      "width": 890,
+      "height": 240,
+      "text": "**2. Change path or temperature**\n\nHess cycles cancel intermediate states. Kirchhoff corrects the reaction enthalpy with the difference in heat capacities.\n\n[Arijit · Arun · Bhagwat]",
+      "color": "5"
+    },
+    {
+      "id": "chemical-1-mod",
+      "type": "text",
+      "x": 1160,
+      "y": 2775,
+      "width": 730,
+      "height": 190,
+      "text": "**⚙ Affected by**\n\nCheck phases and stoichiometric coefficients before adding enthalpies.\n\n[Arijit · Arun · Bhagwat]",
+      "color": "3"
+    },
+    {
+      "id": "chemical-2",
+      "type": "text",
+      "x": 1080,
+      "y": 3070,
+      "width": 890,
+      "height": 240,
+      "text": "**3. Mix gases and form activities**\n\nThe ideal-gas partial pressure is xᵢP. Dilution changes the chemical potential of each component.\n\n[Arijit · Arun · Bhagwat]",
+      "color": "5"
+    },
+    {
+      "id": "chemical-2-mod",
+      "type": "text",
+      "x": 1160,
+      "y": 3345,
+      "width": 730,
+      "height": 190,
+      "text": "**⚙ Affected by**\n\nAt a given total pressure, changing mole fraction changes partial pressure.\n\n[Arijit · Arun · Bhagwat]",
+      "color": "3"
+    },
+    {
+      "id": "chemical-3",
+      "type": "text",
+      "x": 70,
+      "y": 3070,
+      "width": 890,
+      "height": 240,
+      "text": "**4. Find equilibrium composition**\n\nMove along the reaction extent until Q = K and the Gibbs slope vanishes.\n\n[Arijit · Arun · Bhagwat]",
+      "color": "4"
+    },
+    {
+      "id": "chemical-3-mod",
+      "type": "text",
+      "x": 150,
+      "y": 3345,
+      "width": 730,
+      "height": 190,
+      "text": "**⚙ Affected by**\n\nTemperature changes K. Pressure can change composition through activities at fixed T.\n\n[Arijit · Arun · Bhagwat]",
+      "color": "3"
+    },
+    {
+      "id": "chemical-trap",
+      "type": "text",
+      "x": 65,
+      "y": 3560,
+      "width": 1960,
+      "height": 155,
+      "text": "**Exam traps**\n\nUse q of the reacting system. Distinguish an equilibrium constant from the equilibrium composition.\n\n[Arijit · Arun · Bhagwat]",
+      "color": "6"
+    },
+    {
+      "id": "chemical-file-0",
+      "type": "file",
+      "x": 65,
+      "y": 3750,
+      "width": 630,
+      "height": 385,
+      "file": "03-Thermodynamics-and-Statistical-Mechanics/TH07 Enthalpy Thermochemistry and Calorimetry.md"
+    },
+    {
+      "id": "chemical-file-1",
+      "type": "file",
+      "x": 730,
+      "y": 3750,
+      "width": 630,
+      "height": 385,
+      "file": "03-Thermodynamics-and-Statistical-Mechanics/TH10 Open Systems Mixing and Reacting Gases.md"
+    },
+    {
+      "id": "chemical-file-2",
+      "type": "file",
+      "x": 1395,
+      "y": 3750,
+      "width": 630,
+      "height": 385,
+      "file": "03-Thermodynamics-and-Statistical-Mechanics/Concepts/Reaction Quotient.md"
+    },
+    {
+      "id": "counting",
+      "type": "group",
+      "x": -2400,
+      "y": 0,
+      "width": 2100,
+      "height": 2000,
+      "label": "Microstates, energy constraints and entropy"
+    },
+    {
+      "id": "counting-hub",
+      "type": "text",
+      "x": 145,
+      "y": 670,
+      "width": 760,
+      "height": 165,
+      "text": "**Microstates, energy constraints and entropy**\n\n[Arijit · Arun · Bhagwat]",
+      "color": "5"
+    },
+    {
+      "id": "counting-chain",
+      "type": "text",
+      "x": -2335,
+      "y": 75,
+      "width": 1960,
+      "height": 150,
+      "text": "**Write what a microstate specifies → Apply the constraint before counting → Weight each allowed occupation vector → Coarse-grain to entropy and probabilities**\n\n[Arijit · Arun · Bhagwat]",
+      "color": "2"
+    },
+    {
+      "id": "counting-0",
+      "type": "text",
+      "x": -2330,
+      "y": 300,
+      "width": 890,
+      "height": 240,
+      "text": "**1. Write what a microstate specifies**\n\nFor labelled particles, record each particle’s level. The occupation vector records only the count at each level.\n\n[Arijit · Arun · Bhagwat]",
+      "color": "5"
+    },
+    {
+      "id": "counting-0-mod",
+      "type": "text",
+      "x": -2250,
+      "y": 575,
+      "width": 730,
+      "height": 190,
+      "text": "**⚙ Affected by**\n\nIdentical-particle statistics changes the allowed counting.\n\n[Arijit · Arun · Bhagwat]",
+      "color": "3"
+    },
+    {
+      "id": "counting-1",
+      "type": "text",
+      "x": -1320,
+      "y": 300,
+      "width": 890,
+      "height": 240,
+      "text": "**2. Apply the constraint before counting**\n\nFree choices give Mᴺ. Fixed energy keeps only the assignments whose level energies add to the shell energy.\n\n[Arijit · Arun · Bhagwat]",
+      "color": "5"
+    },
+    {
+      "id": "counting-1-mod",
+      "type": "text",
+      "x": -1240,
+      "y": 575,
+      "width": 730,
+      "height": 190,
+      "text": "**⚙ Affected by**\n\nA fixed total can make individual particle-level events dependent.\n\n[Arijit · Arun · Bhagwat]",
+      "color": "3"
+    },
+    {
+      "id": "counting-2",
+      "type": "text",
+      "x": -1320,
+      "y": 870,
+      "width": 890,
+      "height": 240,
+      "text": "**3. Weight each allowed occupation vector**\n\nUse N! divided by the product of occupation factorials for labelled particles.\n\n[Arijit · Arun · Bhagwat]",
+      "color": "5"
+    },
+    {
+      "id": "counting-2-mod",
+      "type": "text",
+      "x": -1240,
+      "y": 1145,
+      "width": 730,
+      "height": 190,
+      "text": "**⚙ Affected by**\n\nA given shape may include several distinct occupation vectors.\n\n[Arijit · Arun · Bhagwat]",
+      "color": "3"
+    },
+    {
+      "id": "counting-3",
+      "type": "text",
+      "x": -2330,
+      "y": 870,
+      "width": 890,
+      "height": 240,
+      "text": "**4. Coarse-grain to entropy and probabilities**\n\nNormalise by the shell count. The uniform shell gives S = kB ln W. A large bath leads to the Boltzmann weight.\n\n[Arijit · Arun · Bhagwat]",
+      "color": "4"
+    },
+    {
+      "id": "counting-3-mod",
+      "type": "text",
+      "x": -2250,
+      "y": 1145,
+      "width": 730,
+      "height": 190,
+      "text": "**⚙ Affected by**\n\nFinite baths need exact counting when the subsystem takes a significant share of the energy.\n\n[Arijit · Arun · Bhagwat]",
+      "color": "3"
+    },
+    {
+      "id": "counting-trap",
+      "type": "text",
+      "x": -2335,
+      "y": 1360,
+      "width": 1960,
+      "height": 155,
+      "text": "**Exam traps**\n\nKeep W of the most probable macrostate distinct from W of the whole shell. Review Tutorial 4 in TH09.\n\n[Arijit · Arun · Bhagwat]",
+      "color": "6"
+    },
+    {
+      "id": "counting-file-0",
+      "type": "file",
+      "x": -2335,
+      "y": 1550,
+      "width": 630,
+      "height": 385,
+      "file": "03-Thermodynamics-and-Statistical-Mechanics/TH09 Microstates Macrostates and Multiplicity.md"
+    },
+    {
+      "id": "counting-file-1",
+      "type": "file",
+      "x": -1670,
+      "y": 1550,
+      "width": 630,
+      "height": 385,
+      "file": "03-Thermodynamics-and-Statistical-Mechanics/Concepts/Fixed-Energy Occupancy Counting.md"
+    },
+    {
+      "id": "counting-file-2",
+      "type": "file",
+      "x": -1005,
+      "y": 1550,
+      "width": 630,
+      "height": 385,
+      "file": "03-Thermodynamics-and-Statistical-Mechanics/Concepts/Partition Function.md"
+    },
+    {
+      "id": "source-coverage",
+      "type": "file",
+      "x": 145,
+      "y": 1230,
+      "width": 760,
+      "height": 500,
+      "file": "03-Thermodynamics-and-Statistical-Mechanics/TD2213 Taught Coverage.md"
+    }
+  ],
+  "edges": [
+    {
+      "id": "temperature-open",
+      "fromNode": "temperature-hub",
+      "fromSide": "left",
+      "toNode": "temperature",
+      "toSide": "right",
+      "label": "opens"
+    },
+    {
+      "id": "temperature-0-mod-edge",
+      "fromNode": "temperature-0-mod",
+      "fromSide": "top",
+      "toNode": "temperature-0",
+      "toSide": "bottom",
+      "label": "affects"
+    },
+    {
+      "id": "temperature-1-mod-edge",
+      "fromNode": "temperature-1-mod",
+      "fromSide": "top",
+      "toNode": "temperature-1",
+      "toSide": "bottom",
+      "label": "affects"
+    },
+    {
+      "id": "temperature-1-next",
+      "fromNode": "temperature-0",
+      "fromSide": "right",
+      "toNode": "temperature-1",
+      "toSide": "left",
+      "label": "leads to"
+    },
+    {
+      "id": "temperature-2-mod-edge",
+      "fromNode": "temperature-2-mod",
+      "fromSide": "top",
+      "toNode": "temperature-2",
+      "toSide": "bottom",
+      "label": "affects"
+    },
+    {
+      "id": "temperature-2-next",
+      "fromNode": "temperature-1",
+      "fromSide": "bottom",
+      "toNode": "temperature-2",
+      "toSide": "top",
+      "label": "leads to"
+    },
+    {
+      "id": "temperature-3-mod-edge",
+      "fromNode": "temperature-3-mod",
+      "fromSide": "top",
+      "toNode": "temperature-3",
+      "toSide": "bottom",
+      "label": "affects"
+    },
+    {
+      "id": "temperature-3-next",
+      "fromNode": "temperature-2",
+      "fromSide": "left",
+      "toNode": "temperature-3",
+      "toSide": "right",
+      "label": "leads to"
+    },
+    {
+      "id": "cycles-open",
+      "fromNode": "cycles-hub",
+      "fromSide": "top",
+      "toNode": "cycles",
+      "toSide": "bottom",
+      "label": "opens"
+    },
+    {
+      "id": "cycles-0-mod-edge",
+      "fromNode": "cycles-0-mod",
+      "fromSide": "top",
+      "toNode": "cycles-0",
+      "toSide": "bottom",
+      "label": "affects"
+    },
+    {
+      "id": "cycles-1-mod-edge",
+      "fromNode": "cycles-1-mod",
+      "fromSide": "top",
+      "toNode": "cycles-1",
+      "toSide": "bottom",
+      "label": "affects"
+    },
+    {
+      "id": "cycles-1-next",
+      "fromNode": "cycles-0",
+      "fromSide": "right",
+      "toNode": "cycles-1",
+      "toSide": "left",
+      "label": "leads to"
+    },
+    {
+      "id": "cycles-2-mod-edge",
+      "fromNode": "cycles-2-mod",
+      "fromSide": "top",
+      "toNode": "cycles-2",
+      "toSide": "bottom",
+      "label": "affects"
+    },
+    {
+      "id": "cycles-2-next",
+      "fromNode": "cycles-1",
+      "fromSide": "bottom",
+      "toNode": "cycles-2",
+      "toSide": "top",
+      "label": "leads to"
+    },
+    {
+      "id": "cycles-3-mod-edge",
+      "fromNode": "cycles-3-mod",
+      "fromSide": "top",
+      "toNode": "cycles-3",
+      "toSide": "bottom",
+      "label": "affects"
+    },
+    {
+      "id": "cycles-3-next",
+      "fromNode": "cycles-2",
+      "fromSide": "left",
+      "toNode": "cycles-3",
+      "toSide": "right",
+      "label": "leads to"
+    },
+    {
+      "id": "potentials-open",
+      "fromNode": "potentials-hub",
+      "fromSide": "right",
+      "toNode": "potentials",
+      "toSide": "left",
+      "label": "opens"
+    },
+    {
+      "id": "potentials-0-mod-edge",
+      "fromNode": "potentials-0-mod",
+      "fromSide": "top",
+      "toNode": "potentials-0",
+      "toSide": "bottom",
+      "label": "affects"
+    },
+    {
+      "id": "potentials-1-mod-edge",
+      "fromNode": "potentials-1-mod",
+      "fromSide": "top",
+      "toNode": "potentials-1",
+      "toSide": "bottom",
+      "label": "affects"
+    },
+    {
+      "id": "potentials-1-next",
+      "fromNode": "potentials-0",
+      "fromSide": "right",
+      "toNode": "potentials-1",
+      "toSide": "left",
+      "label": "leads to"
+    },
+    {
+      "id": "potentials-2-mod-edge",
+      "fromNode": "potentials-2-mod",
+      "fromSide": "top",
+      "toNode": "potentials-2",
+      "toSide": "bottom",
+      "label": "affects"
+    },
+    {
+      "id": "potentials-2-next",
+      "fromNode": "potentials-1",
+      "fromSide": "bottom",
+      "toNode": "potentials-2",
+      "toSide": "top",
+      "label": "leads to"
+    },
+    {
+      "id": "potentials-3-mod-edge",
+      "fromNode": "potentials-3-mod",
+      "fromSide": "top",
+      "toNode": "potentials-3",
+      "toSide": "bottom",
+      "label": "affects"
+    },
+    {
+      "id": "potentials-3-next",
+      "fromNode": "potentials-2",
+      "fromSide": "left",
+      "toNode": "potentials-3",
+      "toSide": "right",
+      "label": "leads to"
+    },
+    {
+      "id": "chemical-open",
+      "fromNode": "chemical-hub",
+      "fromSide": "bottom",
+      "toNode": "chemical",
+      "toSide": "top",
+      "label": "opens"
+    },
+    {
+      "id": "chemical-0-mod-edge",
+      "fromNode": "chemical-0-mod",
+      "fromSide": "top",
+      "toNode": "chemical-0",
+      "toSide": "bottom",
+      "label": "affects"
+    },
+    {
+      "id": "chemical-1-mod-edge",
+      "fromNode": "chemical-1-mod",
+      "fromSide": "top",
+      "toNode": "chemical-1",
+      "toSide": "bottom",
+      "label": "affects"
+    },
+    {
+      "id": "chemical-1-next",
+      "fromNode": "chemical-0",
+      "fromSide": "right",
+      "toNode": "chemical-1",
+      "toSide": "left",
+      "label": "leads to"
+    },
+    {
+      "id": "chemical-2-mod-edge",
+      "fromNode": "chemical-2-mod",
+      "fromSide": "top",
+      "toNode": "chemical-2",
+      "toSide": "bottom",
+      "label": "affects"
+    },
+    {
+      "id": "chemical-2-next",
+      "fromNode": "chemical-1",
+      "fromSide": "bottom",
+      "toNode": "chemical-2",
+      "toSide": "top",
+      "label": "leads to"
+    },
+    {
+      "id": "chemical-3-mod-edge",
+      "fromNode": "chemical-3-mod",
+      "fromSide": "top",
+      "toNode": "chemical-3",
+      "toSide": "bottom",
+      "label": "affects"
+    },
+    {
+      "id": "chemical-3-next",
+      "fromNode": "chemical-2",
+      "fromSide": "left",
+      "toNode": "chemical-3",
+      "toSide": "right",
+      "label": "leads to"
+    },
+    {
+      "id": "counting-open",
+      "fromNode": "counting-hub",
+      "fromSide": "left",
+      "toNode": "counting",
+      "toSide": "right",
+      "label": "opens"
+    },
+    {
+      "id": "counting-0-mod-edge",
+      "fromNode": "counting-0-mod",
+      "fromSide": "top",
+      "toNode": "counting-0",
+      "toSide": "bottom",
+      "label": "affects"
+    },
+    {
+      "id": "counting-1-mod-edge",
+      "fromNode": "counting-1-mod",
+      "fromSide": "top",
+      "toNode": "counting-1",
+      "toSide": "bottom",
+      "label": "affects"
+    },
+    {
+      "id": "counting-1-next",
+      "fromNode": "counting-0",
+      "fromSide": "right",
+      "toNode": "counting-1",
+      "toSide": "left",
+      "label": "leads to"
+    },
+    {
+      "id": "counting-2-mod-edge",
+      "fromNode": "counting-2-mod",
+      "fromSide": "top",
+      "toNode": "counting-2",
+      "toSide": "bottom",
+      "label": "affects"
+    },
+    {
+      "id": "counting-2-next",
+      "fromNode": "counting-1",
+      "fromSide": "bottom",
+      "toNode": "counting-2",
+      "toSide": "top",
+      "label": "leads to"
+    },
+    {
+      "id": "counting-3-mod-edge",
+      "fromNode": "counting-3-mod",
+      "fromSide": "top",
+      "toNode": "counting-3",
+      "toSide": "bottom",
+      "label": "affects"
+    },
+    {
+      "id": "counting-3-next",
+      "fromNode": "counting-2",
+      "fromSide": "left",
+      "toNode": "counting-3",
+      "toSide": "right",
+      "label": "leads to"
+    },
+    {
+      "id": "temperature-cycles-hub",
+      "fromNode": "temperature-hub",
+      "fromSide": "right",
+      "toNode": "cycles-hub",
+      "toSide": "left",
+      "label": "sets the temperature scale"
+    },
+    {
+      "id": "cycles-potentials-hub",
+      "fromNode": "cycles-hub",
+      "fromSide": "bottom",
+      "toNode": "potentials-hub",
+      "toSide": "top",
+      "label": "entropy sets equilibrium criteria"
+    },
+    {
+      "id": "potentials-chemical-hub",
+      "fromNode": "potentials-hub",
+      "fromSide": "bottom",
+      "toNode": "chemical-hub",
+      "toSide": "top",
+      "label": "G controls reaction and mixing"
+    },
+    {
+      "id": "counting-cycles-hub",
+      "fromNode": "counting-hub",
+      "fromSide": "top",
+      "toNode": "cycles-hub",
+      "toSide": "bottom",
+      "label": "explains entropy statistically"
+    },
+    {
+      "id": "counting-potentials-hub",
+      "fromNode": "counting-hub",
+      "fromSide": "right",
+      "toNode": "potentials-hub",
+      "toSide": "left",
+      "label": "links weights to free energy"
+    }
+  ]
+}

@@ -28,7 +28,7 @@ tags: [subject/thermo, type/chapter, taught, extra/book, extra/beyond, src/lectu
 > - §3 the reversible adiabat $PV^\gamma=$ const (L2 eqs. I.18–I.19)
 >
 > 🟡 **Extra · book** (Zemansky Ch. 5, [[Heat and thermodynamics an intermediate textbook (Mark Waldo Zemansky Richard Dittman) (z-library.sk, 1lib.sk, z-lib.sk).pdf#page=126|PDF pp.126–150]]; and the AI summaries)
-> - §4 Rüchhardt's method of measuring $\gamma$; §5 the speed of sound (Newton's mistake and Laplace's correction)
+> - §4 Rüchhardt’s method of measuring $\gamma$ and Zemansky’s parallel account in §5
 >
 > 🔵 **Extra · beyond** (my additions, labelled)
 > - §1–2 the general-$\gamma$ adiabats, work formula and numbers; §6 the dry adiabatic lapse rate and potential temperature, with their link to the climate chapters; the compression numbers for air

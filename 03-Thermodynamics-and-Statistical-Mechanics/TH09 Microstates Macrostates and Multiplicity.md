@@ -67,6 +67,9 @@ flowchart LR
 
 ## 1. Microstates and macrostates
 
+> [!intuition] A seating plan versus a headcount
+> The seating plan names every person’s chair. A headcount just gives the number at each table. Many different plans can have the same headcount.
+
 ### 1.1 Definitions
 A **microstate** is a complete specification of the system at the finest level the physics allows: in quantum mechanics a single energy eigenstate $|i\rangle$ (all occupation numbers or quantum numbers given); in classical mechanics a point $(\mathbf q,\mathbf p)$ of phase space, or, once a cell size $h^{3N}$ is fixed, one cell of it ([[Phase Space]]). A **macrostate** is a specification by a few **macroscopic variables** (energy, volume, number of particles, the magnetisation, the number of heads, how many molecules lie in the left half…) and contains every microstate consistent with those values ([[Microstate]], [[Macrostate]]). The **multiplicity** $\Omega(M)$ of a macrostate $M$ is the number of microstates in it ([[Multiplicity]]). The word "state" alone, as Koks notes (§2.1, p. 83), means whichever of the two the context implies.
 
@@ -107,6 +110,9 @@ Probability becomes counting. The equilibrium macrostate is the one with the lar
 **Where it can fail:** systems with additional conserved quantities (integrable systems), glasses, systems that have not equilibrated, and any system that is not isolated (then the relevant distribution is canonical, §6, SM03).
 
 ## 3. Counting that can be done by hand
+
+> [!intuition] Count assignments before comparing their probabilities
+> In three coin flips, two heads has three ordered realisations while all heads has one. The same counting principle applies to particle levels.
 
 ### 3.1 The two-state system (coins, spins)
 $N$ two-state objects (coins; spin-½ magnets in a field; up/down) have $2^N$ microstates and $\Omega(N,k)=\binom Nk$ macrostates "k up". For $N=10$: $1,10,45,120,210,252,210,\ldots$; for $N=100$: $\Omega(50)=1.0089\times10^{29}$ out of $1.2677\times10^{30}$, so $P(50)=0.0796$; **no single macrostate is probable**, but a *band* is. With Stirling's formula (SM01 §5), writing $f=k/N$:
@@ -152,6 +158,9 @@ $$\Omega(U,V,N)=f(N)\,V^N\,U^{3N/2}\quad\Longrightarrow\quad\Delta S=Nk_B\ln\fra
 
 ## 4. Two systems in contact: the second law as counting
 
+> [!intuition] A heat transfer changes both multiplicities
+> Passing a quantum to one solid increases its number of arrangements and reduces the donor’s. Compare the product. The favoured energy split is where that product is largest.
+
 ### 4.1 The multiplicity of the combined system
 Let two systems A and B exchange energy only with each other, the pair isolated with total energy $U$. A macrostate of the pair is specified by $U_A$ (then $U_B=U-U_A$). The microstates of the pair with that split number $\Omega_A(U_A)\Omega_B(U-U_A)$ (any microstate of A with any of B), and the total is $\Omega_{\rm tot}=\sum_{U_A}\Omega_A\Omega_B$. By the postulate $P(U_A)=\Omega_A(U_A)\Omega_B(U-U_A)/\Omega_{\rm tot}$.
 
@@ -193,6 +202,9 @@ The solids A (300 oscillators) and B (200 oscillators) share $q=100$ quanta, all
 - **One oscillator:** $P(n=0,1,2,3)=0.8331,\ 0.1392,\ 0.0232,\ 0.0038$ in the simulation, $0.8331,\ 0.1393,\ 0.0231,\ 0.0038$ from the exact counting $\binom{q-n+N-2}{q-n}/\binom{q+N-1}{q}$, and $(1-r)r^n$ with $r=\tfrac16$ (the Boltzmann form) $=0.8333,\ 0.1389,\ 0.0231,\ 0.0039$ (Fig. TH9.2C): *counting alone produces an exponential law*; §6 explains why.
 
 ## 6. The Boltzmann, Fermi–Dirac and Bose–Einstein laws from counting
+
+> [!intuition] The energy budget changes the relative weight of states
+> Putting energy into one particle leaves less for the rest. How quickly the bath loses possible arrangements controls how fast the Boltzmann weight falls. Quantum statistics additionally changes which occupations are allowed.
 
 ### 6.1 Most probable distribution (Boltzmann's derivation; Koks §5.1 and §7.9, Reif Ch. 6 preliminaries)
 Let $N$ weakly interacting, *distinguishable* particles (localised oscillators or spins) occupy levels $\varepsilon_i$ of degeneracy $g_i$, with $N_i$ in level $i$. The macrostate is $\{N_i\}$ with $\sum N_i=N$, $\sum N_i\varepsilon_i=E$. Its multiplicity is
@@ -249,6 +261,9 @@ each halving as the system doubles ($1/N$ convergence): the quantum distribution
 ## TD2213 Tutorial 4: counting with and without an energy constraint
 <span class="scope-taught">taught</span> *Arun for occupancy and marginal counting · Bhagwat for the Gibbs-entropy comparison · [[physics/thermodynamics-stat-mech/lecture-notes-slides/tutorials.pdf#page=4|Tutorial 4, p. 4]], [[physics/thermodynamics-stat-mech/lecture-notes-slides/tutorials.pdf#page=5|Tutorial 4, p. 5]], [[physics/thermodynamics-stat-mech/lecture-notes-slides/tutorials.pdf#page=6|Tutorial 4, p. 6]] and [[physics/thermodynamics-stat-mech/lecture-notes-slides/tutorials.pdf#page=7|Tutorial 4, p. 7]] · questions in the notebook export, counts recomputed*
 
+> [!intuition] Choose the counting rule by checking the constraint
+> Without a fixed energy, each labelled particle has a full menu of levels. With five quanta shared across everyone, each choice shrinks the remaining budget. That is why Tutorial 4 changes from a simple power to a sum over allowed occupation vectors.
+
 ### Questions 1–2: unrestricted occupancy
 
 With $N$ labelled particles and $M$ equally accessible levels, each particle independently chooses a level and $W_{\rm total}=M^N$. The occupation vector has weight $N!/\prod_j n_j!$. Moving one particle from a level with occupation $a$ to one with $b$ multiplies the weight by $a/(b+1)$. Therefore any maximiser has occupations differing by at most one. All examples here have $M\mid N$.
@@ -286,10 +301,14 @@ For a randomly selected particle, $p_j=\sum_\alpha W_\alpha n_{j,\alpha}/(N W_{\
 | 4 | $(72,60,40,24,12)/208$ | $5.455\times10^{-23}$ |
 | 6 | $(726,420,210,90,30)/1476$ | $7.601\times10^{-23}$ |
 
+![[fig_th09_fixed_energy.png]]
+
+*Figure TH9.3. The same five quanta are spread over two, four or six labelled particles. Increasing the particle count makes level zero more likely for a tagged particle, while its mean energy falls from $5/2$ to $5/6$ of a quantum. Bars use exact enumeration. 🔵 Extra · beyond. The figure visualises the taught question.*
+
 The probabilities sum to 1 and $\sum_j jp_j=5/N$. All $W_{\rm total}$ microstates in the fixed-energy shell have probability $1/W_{\rm total}$, so the Gibbs sum gives exactly $k_B\ln W_{\rm total}$, equal to the Boltzmann entropy of that shell. The fixed-energy constraint couples particles: for $N=2$, a particle at level 1 forces the other to level 4. Adding a particle in level 0 preserves each previous assignment and makes new assignments possible, which explains the increase in entropy here. Compare [[SM02 Phase Space Liouville and the Microcanonical Ensemble]] and the [multiplicity visualisation](../Assets/interactive/sm_multiplicity.html) above.
 
 ### Arun’s lecture examples: energy exchange and the finite bath
-<span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=11|Arun, p. 11]]–15 · <span class="scope-extra-beyond">extra · beyond</span> *exact checks and the unrestricted shell count*
+<span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=11|Arun, pp. 11–15]]* · <span class="scope-extra-beyond">extra · beyond</span> *exact checks and the unrestricted shell count*
 
 [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=11|Arun notebook, p. 11]], [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=12|Arun notebook, p. 12]], [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=13|Arun notebook, p. 13]] and [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=15|Arun notebook, p. 15]] extend the same argument. With $N$ labelled oscillators and $q$ quanta, a tagged oscillator at level $j$ leaves $q-j$ quanta for $N-1$ oscillators. Thus
 $$p_j=\frac{\binom{q-j+N-2}{N-2}}{\binom{q+N-1}{N-1}}\qquad (0\le j\le q,\ N\ge2).$$
@@ -297,10 +316,18 @@ For $N=9$ and $q=7$, the total is $\binom{15}{7}=6435$. The canonical exponentia
 
 In the notebook's two groups of ten two-level particles, redistributing six excitations from a $(2,4)$ split to $(3,3)$ increases the multiplicity of the specified split from $\binom{10}{2}\binom{10}{4}=9450$ to $\binom{10}{3}^2=14400$. The entropy gain between those macrostates is $k_B\ln(14400/9450)=0.4212\,k_B$. If all excitation splits are allowed, the full shell has $\binom{20}{6}=38760$ microstates.
 
-The same export uses a particle in a box for translational energy. For a one-dimensional well of width $L$, $E_n=h^2n^2/(8mL^2)$ with $n\ge1$. In a two-dimensional rectangular box of sides $a,b$, separability gives $E_{n_x,n_y}=h^2(n_x^2/a^2+n_y^2/b^2)/(8m)$. For vibration in the harmonic approximation, $E_n=(n+\tfrac12)h\nu$ with $n\ge0$. The notebook mentions rotational energy as a separate contribution. These spectra provide possible $\epsilon_j$ in $Z=\sum_j e^{-\beta\epsilon_j}$, with degeneracy included when summing by energy level. [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=13|Arun, p. 13]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=14|Arun, p. 14]]
+The same export uses a [[QM04 The Particle in a Box|particle in a box]] for translational energy. For a one-dimensional well of width $L$, $E_n=h^2n^2/(8mL^2)$ with $n\ge1$. In a two-dimensional rectangular box of sides $a,b$, separability gives $E_{n_x,n_y}=h^2(n_x^2/a^2+n_y^2/b^2)/(8m)$. For vibration in the [[QM05 The Harmonic Oscillator|harmonic approximation]], $E_n=(n+\tfrac12)h\nu$ with $n\ge0$. The notebook mentions rotational energy as a separate contribution. These spectra provide possible $\epsilon_j$ in $Z=\sum_j e^{-\beta\epsilon_j}$, with degeneracy included when summing by energy level. [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=13|Arun, p. 13]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=14|Arun, p. 14]]
 
 > [!example] Adding one quantum at a time
 > Arun’s three labelled particles in levels $0,\varepsilon,2\varepsilon,\ldots$ have $1$, $3$ and $6$ microstates at total energies $0,\varepsilon,2\varepsilon$. At $2\varepsilon$, there are three choices for assigning both quanta to one particle and three choices for assigning one quantum to each of two particles. This is [[Fixed-Energy Occupancy Counting]]. [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=14|Arun, p. 14]]
+
+> [!example] Three labels, three boxes and the meaning of a distribution
+> Arun and Arijit group the $3^3=27$ assignments into shapes. All three in one box gives $3$ assignments. A $2+1$ split gives $3\times2\times3=18$ across all placements of the double and single occupancies. One in each box gives $3!=6$. For a **specified** occupation vector such as $(2,1,0)$ there are only $3$ assignments. The two counts answer different questions.
+> [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=6|Arun, p. 6]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=26|Arijit, p. 26]]
+
+> [!example] Sum of two fair dice
+> In Arijit’s example, the ordered pairs lie in a $6\times6$ grid and each sum runs along a diagonal. For $s=2,\ldots,12$, the diagonal lengths are $1,2,3,4,5,6,5,4,3,2,1$. Divide by $36$ to obtain the probability mass function. The sum of seven has six realisations, so $P(S=7)=1/6$.
+> [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=25|Arijit, p. 25]]
 
 > [!verify] Fermionic counting in the notebook
 > [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=6|Arun notebook, p. 6]] and the following page give seven for three identical fermions in three distinct boxes. If each box represents one single-particle state, there is one allowed occupation, $(1,1,1)$. A different count would require additional states, such as a specified spin degeneracy. The distinguishable and bosonic totals are $27$ and $10$ under the same three-state assumption.

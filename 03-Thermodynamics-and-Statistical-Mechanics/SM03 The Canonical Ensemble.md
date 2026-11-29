@@ -78,6 +78,9 @@ The Boltzmann distribution can be reached by three independent arguments, which 
 
 ## 2. The partition function generates everything
 
+> [!intuition] A sum with a dial
+> Lowering the temperature turns down the weights of the high-energy states. Differentiating the logarithm of the sum measures the average energy and its fluctuations.
+
 ### 2.1 Thermodynamics from $Z$
 Write $\ln Z$ as a function of $\beta$ (and of the volume, field, and so on, through the energies $E_\mu$). The average energy and its fluctuation:
 $$\langle E\rangle=\frac{\sum E_\mu e^{-\beta E_\mu}}{Z}=-\frac{\partial\ln Z}{\partial\beta},\qquad\mathrm{Var}(E)=\frac{\partial^2\ln Z}{\partial\beta^2}=-\frac{\partial\langle E\rangle}{\partial\beta}=k_BT^2\,C_V .$$
@@ -113,6 +116,9 @@ $$\frac{\partial\langle B\rangle}{\partial\lambda}=\beta\,\big\langle(\delta B)^
 > $M=N\mu\tanh x$ gives $\partial M/\partial B=N\mu^2\beta\,\mathrm{sech}^2x$; the variance of $M=\mu\sum\sigma_i$ for independent spins is $N\mu^2(1-\tanh^2x)=N\mu^2\mathrm{sech}^2x$ ✓ (at $x=0.5$: $\mathrm{sech}^2x=0.7864$ in both). At high $T$ the variance is $N\mu^2$ (free spins) and $\chi\to N\mu^2/k_BT$, the Curie law: *the magnetic susceptibility is the fluctuation of the magnetisation*.
 
 ## 3. Equivalence of ensembles and the energy distribution
+
+> [!intuition] A wide energy histogram can be narrow in relative terms
+> As the system grows, the mean energy can grow in proportion to its size while its standard deviation grows like the square root. The energy per particle then concentrates.
 
 ### 3.1 The saddle point
 $Z(\beta)=\int\mathrm dE\,\Omega(E)\,e^{-\beta E}$ is the **Laplace transform** of the density of states. With $\Omega=e^{S/k_B}$ and $S$ extensive, SM01 §5.2 applies: the integrand is $e^{N\varphi}$ with $N\varphi(E)=S(E)/k_B-\beta E$, stationary at $\partial S/\partial E=1/T$, i.e. at $E^*=\langle E\rangle$, and
@@ -180,6 +186,9 @@ $$\langle E\rangle=3N\hbar\omega\Big(\tfrac12+\frac1{e^{\theta_E/T}-1}\Big),\qqu
 *Figure SM3.2. A: Brillouin functions for $J=\tfrac12,\ 1,\ \tfrac72$ against the Langevin limit (§5.1); the point is Gd$^{3+}$ at 5 T and 2 K. B: the Einstein heat capacity rises from zero to the Dulong–Petit value; diamond at 298 K sits on the steep part (§4.3). C: the quantum oscillator's mean energy against equipartition (§2.5).*
 
 ## 5. The spin-½ paramagnet
+
+> [!intuition] A magnetic field tilts a two-state balance
+> At zero field the two spin orientations have equal weights. A field changes their energy difference, and the Boltzmann factors convert that bias into a net magnetisation.
 
 $N$ non-interacting, distinguishable magnetic moments, each with energy $\mp\mu_BB$ ($\mu_B=9.274\times10^{-24}$ J T$^{-1}$; the Zeeman energy of an electron spin with $g=2$) [[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=125|K §4.7, p.113]]; PB §3.9–3.10. One-spin partition function $z=e^{x}+e^{-x}=2\cosh x$ with $x=\mu_BB/k_BT$, and $Z=z^N$ (distinguishable: located on lattice sites). Then
 $$\boxed{\ M=N\mu_B\tanh x,\qquad E=-N\mu_BB\tanh x,\qquad\frac S{Nk_B}=\ln(2\cosh x)-x\tanh x,\qquad\frac C{Nk_B}=\frac{x^2}{\cosh^2x}\ }$$

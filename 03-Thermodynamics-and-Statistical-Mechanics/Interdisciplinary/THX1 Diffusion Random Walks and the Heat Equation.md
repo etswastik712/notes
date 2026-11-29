@@ -44,6 +44,9 @@ flowchart LR
 ```
 
 ## 1. A random walk, and why it spreads like $\sqrt t$
+
+> [!intuition] Distance grows slower than the number of steps
+> In a symmetric random walk, positive and negative steps cancel on average. Squaring the displacement keeps the individual variances, so the typical displacement grows like the square root of the step count.
 A walker takes a step of length $\ell$, left or right with equal probability, every $\tau$. After $n=t/\tau$ steps its position is a sum of $n$ independent $\pm\ell$ terms. Then
 
 $$\langle x\rangle=0,\qquad\langle x^2\rangle=\sum_i\langle\xi_i^2\rangle+\sum_{i\neq j}\langle\xi_i\xi_j\rangle=n\ell^2+0=\frac{\ell^2}\tau\,t\equiv2Dt,\qquad\boxed{D=\frac{\ell^2}{2\tau}}.$$
@@ -54,6 +57,9 @@ $$\langle x\rangle=0,\qquad\langle x^2\rangle=\sum_i\langle\xi_i^2\rangle+\sum_{
 > A random walker on a line or a plane returns to its starting point **with probability 1**; in **three dimensions with probability only 0.3405** (Pólya). A simulation of 4000 three-dimensional walks of 3000 steps found that 33.3 % returned (the finite walk length keeps it just below the limit). "A drunk man will find his way home, but a drunk bird may get lost forever." Dimension matters because the volume available to a diffusing walker grows as $t^{d/2}$ while the time it spends near the origin falls.
 
 ## 2. The diffusion equation, two ways
+
+> [!intuition] A pile flattens because more material flows out than in
+> A slope gives the local flux. The difference between the outgoing and incoming fluxes gives the local rate of accumulation, which is why the diffusion equation uses the curvature.
 ### 2.1 From the walk (the master equation)
 > [!derivation] 🔵 Extra · beyond: the limit $\ell,\tau\to0$
 > Let $P(x,t)$ be the probability of being at $x$ at time $t$. Half of the walkers at $x\mp\ell$ step to $x$:
@@ -112,6 +118,9 @@ $t=L^2/2D$ for the 1-D walk:
 *Reading it:* diffusion is *excellent over a cell* (10 µm: 30 ms for salt, hence there is no need for transport machinery inside a cell) and *useless over an organism* (1 m of water: a decade; this is why animals have circulatory systems, and why a neuron's axon needs active transport). Heat diffuses through a kilometre of rock in $\sim16$ kyr and through the lithosphere in $\sim10^{8}$ yr, so a continent's thermal state remembers events from hundreds of millions of years ago. A hillslope of 100 m takes a million years to relax: the time scale of a landscape.
 
 ## 5. Brownian motion and the Einstein relation
+
+> [!intuition] Thermal kicks compete with drag
+> A particle gets random momentum from its surroundings while friction damps motion. Their balance sets how fast the particle spreads at a given temperature.
 Brown saw pollen grains jitter; Einstein (1905) explained it: a heavy particle is hit by light, thermally moving molecules, so it executes a random walk, and its $D$ is related to its mobility. This is the first *measurement* of a molecular quantity from a macroscopic diffusion.
 
 > [!derivation] 🔵 Extra · beyond: $D=\mu k_BT$ from equilibrium
@@ -122,6 +131,9 @@ Brown saw pollen grains jitter; Einstein (1905) explained it: a heavy particle i
 > The same friction that **damps** the motion ($\mu^{-1}$) is what **drives** the jitter (the **fluctuation–dissipation** relation): no friction, no thermal kicks, and conversely. *Numbers* (water at 20 °C, $\eta=10^{-3}$ Pa s): a 1 µm sphere has $D=2.1\times10^{-13}$ m²/s and moves by $\sqrt{2Dt}=0.66$ µm in 1 s; a 10 nm particle $D=4.3\times10^{-11}$, 9.3 µm in 1 s. Perrin used $D$ to measure Avogadro's number. For the equipartition and Boltzmann statistics behind the equilibrium step, see [[Equipartition of Energy]] and [[Maxwell-Boltzmann Distribution]].
 
 ## 6. Advection and diffusion: the Péclet number
+
+> [!intuition] Compare the clock for the current with the clock for spreading
+> Over an agreed distance, a current travels in time L/U while diffusion takes roughly L²/D. Their ratio tells you whether transport is dominated by the flow or by spreading.
 If the medium also moves with velocity $v$ (water carrying salt, rock rising through a geotherm, soil lowered by erosion), $\partial_tu+v\,\partial_xu=D\,\partial_x^2u$. Compare the two terms over a length $L$: $vu/L$ against $Du/L^2$:
 
 $$\boxed{Pe=\frac{vL}D}.$$

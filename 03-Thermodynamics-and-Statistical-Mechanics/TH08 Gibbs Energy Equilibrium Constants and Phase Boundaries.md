@@ -62,6 +62,9 @@ flowchart LR
 
 ## 1. Gibbs energy: the second law with the surroundings included #quiz/th-tut1 #quiz/th-tut2
 
+> [!intuition] The surroundings have an entropy account too
+> At fixed temperature and pressure, the system can become more ordered while releasing enough heat to raise the surroundings’ entropy. The Gibbs energy combines both effects in one quantity.
+
 For a system in contact with a reservoir at $T$ and at constant pressure $P$, doing only $PV$ work, the Clausius inequality (TH04 §5) states $\delta Q\le T\,\mathrm dS$ for the system. At constant $P$, $\delta Q=\mathrm dH$ (TH07 §1). Hence $\mathrm dH-T\mathrm dS\le0$, i.e.
 $$\mathrm dG\le0\ \ \text{at constant }T,P,\qquad G\equiv H-TS,\qquad\Delta G=\Delta H-T\Delta S.$$
 The system's $G$ can only decrease; equilibrium is the minimum of $G$ ([[Gibbs Free Energy]]; TH05 §1). The same statement in terms of *universe* entropy: the reservoir receives $-\Delta H$ reversibly at $T$ and so changes by $-\Delta H/T$, hence
@@ -69,6 +72,9 @@ $$\boxed{\ \Delta S_{\rm universe}=\Delta S_{\rm sys}-\frac{\Delta H}{T}=-\frac{
 *So $\Delta G<0$ means the universe's entropy increases*: $-\Delta G/T$ is the **entropy generated** by the process ([[Entropy Production]]). A process with $\Delta H<0$ and $\Delta S<0$ is driven by the surroundings' gain at low $T$ and opposed at high $T$; one with $\Delta H>0$ and $\Delta S>0$ (vaporisation, the water-gas reaction) is driven by the system's own entropy gain at high $T$. The sign changes at **$T^*=\Delta H/\Delta S$** (if both are taken constant).
 
 ## 2. Entropy generation: heat flowing between two bodies #quiz/th-tut1
+
+> [!intuition] The same joule has a different entropy value
+> A joule removed from a hot body takes away less entropy than the same joule adds to a cold body. The difference is the entropy produced by heat transfer across the temperature gap.
 
 > [!example] Tutorial 1, Q4 (taught): "If body A is losing heat to body B, then entropy generation will always be positive. Prove." #quiz/th-tut1
 > **Setting.** A and B exchange heat only with each other; the pair is isolated. A loses $\delta Q>0$ to B while at temperatures $T_A$, $T_B$.
@@ -88,6 +94,9 @@ $$\boxed{\ \Delta S_{\rm universe}=\Delta S_{\rm sys}-\frac{\Delta H}{T}=-\frac{
 > The second law (heat does not flow from cold to hot by itself) is what fixes the **direction** $T_A>T_B$; the entropy statement follows by algebra. Conversely, $S_{\rm gen}\ge0$ *is* the Clausius statement rewritten: if heat flowed from the colder to the hotter body, $S_{\rm gen}$ would be negative. So the "proof" does not derive the second law, it shows that the entropy form and the heat-flow form say the same thing. The microscopic reason why the direction is overwhelmingly probable is counting (TH09 §4).
 
 ## 3. The equilibrium constant #quiz/th-tut2
+
+> [!intuition] Read the direction from the composition
+> Q is a snapshot of the present mixture. K is the value at which the chemical driving force vanishes. Comparing them tells you which way an incremental reaction proceeds.
 
 ### 3.1 From chemical potentials to $K$ #quiz/th-tut2
 For a reaction $\sum_i\nu_iA_i=0$ at constant $T$, $P$, the Gibbs energy changes with the extent of reaction $\xi$ as $\left(\partial G/\partial\xi\right)_{T,P}=\sum_i\nu_i\mu_i\equiv\Delta_rG$ (TH05 §2: $\mathrm dG=\sum_i\mu_i\mathrm dN_i$). For an ideal gas $\mu_i=\mu_i^\circ+RT\ln(P_i/P^\circ)$ (TH05 §3; SM05 §7), and similarly with activities for solutions, so
@@ -136,6 +145,9 @@ A plot of $\ln K$ against $1/T$ is a line of slope $-\Delta_rH^\circ/R$ and inte
 > For C(graphite) + H$_2$O(g) → CO + H$_2$: $\Delta_rH^\circ=+131.29$ kJ, $\Delta_rS^\circ=+133.78$ J K$^{-1}$ (data of Schroeder's table; $\Delta_rG^\circ(298)=91.40$ kJ, in agreement with $\Delta_fG^\circ$: $-137.17+228.57=91.40$). With constant $\Delta H,\Delta S$ the sign of $\Delta_rG^\circ$ changes at $T^*=\Delta H/\Delta S=981$ K (Fig. TH8.1A); with $\Delta C_p=+15.85$ J K$^{-1}$ inserted into $\Delta H(T)=\Delta H_{298}+\Delta C_p(T-298.15)$ and $\Delta S(T)=\Delta S_{298}+\Delta C_p\ln(T/298.15)$, $T^*=931$ K ($-5\%$). $K$: $9.7\times10^{-17}$ (298 K), $3.6\times10^{-5}$ (600 K, constant) against $5.3\times10^{-5}$ (corrected), $1.35$ against $3.56$ (1000 K), $18.8$ against $63.6$ (1200 K). *Constant $\Delta H$ is a good approximation when $|\Delta C_p|(T_2-T_1)\ll|\Delta H|$ and a poor one over several hundred kelvin.*
 
 ## 5. Phase boundaries: Clausius–Clapeyron as a van 't Hoff equation #quiz/th-tut1
+
+> [!intuition] Two phases can be tied
+> On the coexistence curve a mole can move from liquid to vapour at no Gibbs-energy cost. Changing temperature breaks that tie unless pressure changes too. The ratio of the entropy and volume jumps gives the slope.
 
 On the coexistence curve of a liquid and its vapour $\mu_l(T,P)=\mu_g(T,P)$ (TH05 §2), which gives the **Clapeyron equation** $\mathrm dP/\mathrm dT=\Delta_{\rm vap}H/(T\,\Delta_{\rm vap}V)$ (TH05, extra-beyond box, with $L=T\Delta s$ per unit mass). Neglect the liquid volume and treat the vapour as an ideal gas, $\Delta V\simeq RT/P$ per mole:
 $$\frac{\mathrm d\ln P}{\mathrm dT}=\frac{\Delta_{\rm vap}H}{RT^2},\qquad\ln\frac{P_2}{P_1}=-\frac{\Delta_{\rm vap}H}{R}\Big(\frac1{T_2}-\frac1{T_1}\Big)\ \ (\text{constant }\Delta_{\rm vap}H).$$

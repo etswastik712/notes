@@ -73,6 +73,9 @@ flowchart LR
 
 ## 2. Heat capacities of gases and solids, and where equipartition fails
 
+> [!intuition] An energy ladder can be too widely spaced
+> A quadratic contribution looks classical when thermal energy spans many levels. If the level spacing is large, exciting the next rung is rare and its heat-capacity contribution shrinks.
+
 By corollary 3, a molecule with $f$ quadratic degrees of freedom has $C_V=\tfrac f2Nk_B$ and $\gamma=1+2/f$ ([[Ratio of Specific Heats]]):
 
 | molecule | $f$ | $C_V/R$ | $\gamma$ | note |
@@ -102,6 +105,9 @@ By corollary 3, a molecule with $f$ quadratic degrees of freedom has $C_V=\tfrac
 
 ## 3. The virial theorem
 
+> [!intuition] The size of the orbit stops drifting
+> The virial theorem comes from averaging the rate of change of a size-and-momentum measure. For bounded motion that long-time average vanishes, tying together kinetic energy and force.
+
 ### 3.1 Clausius's theorem (mechanical, time average)
 Let $G=\sum_i\mathbf q_i\cdot\mathbf p_i$. Then $\dot G=\sum\dot{\mathbf q}_i\cdot\mathbf p_i+\sum\mathbf q_i\cdot\dot{\mathbf p}_i=2K+\sum_i\mathbf q_i\cdot\mathbf F_i$. For **bounded** motion $G$ stays bounded, so its long-time average of $\dot G$ vanishes:
 $$\boxed{\ 2\langle K\rangle=-\Big\langle\sum_i\mathbf q_i\cdot\mathbf F_i\Big\rangle\ }\qquad(\text{the virial of Clausius, 1870}).$$
@@ -117,6 +123,9 @@ $$3PV-\Big\langle\sum_{i<j}\mathbf r_{ij}\cdot\mathbf F_{ij}\Big\rangle=3Nk_BT\ 
 (PB eq. (15)). For an ideal gas the second term is zero: **$PV=Nk_BT$ derived from equipartition and the wall virial** (equivalently: the wall virial $-3PV$ equals $-2\langle K\rangle=-3Nk_BT$). For real gases a *repulsive* core ($u'<0$) raises $P$ above the ideal value, and an *attractive* tail ($u'>0$) lowers it: the qualitative content of the van der Waals equation and the origin of the virial coefficients (SM14, planned: the *same* equation of state expanded in the density).
 
 ## 4. Self-gravitating systems: negative heat capacity
+
+> [!intuition] A bound cluster can heat as it loses energy
+> When a self-gravitating cluster contracts, its gravitational energy becomes more negative. The virial relation lets its kinetic energy increase even while its total energy decreases.
 
 For $N$ particles bound by gravity ($s=-1$) the virial theorem gives $E=-K=-\tfrac32Nk_B\bar T$ with $\bar T$ the mean kinetic temperature. Hence
 $$\boxed{\ C=\frac{\mathrm dE}{\mathrm d\bar T}=-\tfrac32Nk_B<0\ }\qquad([[Negative Heat Capacity]])$$
