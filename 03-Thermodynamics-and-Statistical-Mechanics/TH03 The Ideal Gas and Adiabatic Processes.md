@@ -28,6 +28,7 @@ tags: [subject/thermo, type/chapter, taught, extra/book, extra/beyond, src/lectu
 >
 > 🔵 **Extra · beyond** (my additions, labelled)
 > - §1–2 the general-$\gamma$ adiabats, work formula and numbers; §6 the dry adiabatic lapse rate and potential temperature, with their link to the climate chapters; the compression numbers for air
+> - The additional notebook example derives the sound speed from a piston impulse and compares isothermal and adiabatic compression.
 
 > [!key] After this chapter you can
 > - define the **ideal gas** by $PV=Nk_BT$ and $E=E(T)$ and say how it is the limit of real gases,
@@ -170,6 +171,17 @@ the **dry adiabatic lapse rate** (with $g=9.807$ m s$^{-2}$, $c_p=1004$ J kg$^{-
 
 <!-- interactive:end -->
 
+## Notebook check: the piston picture for sound
+<span class="scope-extra-beyond">extra · beyond</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=4|August notebook, p. 4]] and [[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=5|August notebook, p. 5]] · independent numerical check*
+
+> [!intuition] A moving piston launches a compression front
+> If a piston of area $A$ moves at speed $u$ for time $\Delta t$, the front travels $c\Delta t$. To first order the compressed column gains momentum $\rho A c\Delta t\,u$, supplied by the excess pressure impulse $\Delta P\,A\Delta t$. The fractional compression is $u/c$. Thus $\Delta P=\rho c u$ and $c^2=(1/\rho)(-\Delta P/(\Delta V/V))$ in the small-amplitude limit.
+
+In an ordinary sound wave with negligible heat diffusion over a cycle, the compression follows the isentrope and $c^2=\gamma P/\rho$. An isothermal comparison gives $c_T^2=P/\rho$. For ideal dry air at $293.15$ K with $R_{\rm air}=287.05\ \mathrm{J\,kg^{-1}\,K^{-1}}$ and $\gamma=1.40$, the speeds are about $343$ and $290\ \mathrm{m\,s^{-1}}$, respectively. See [[Speed of Sound]].
+
+> [!verify] The notebook's closing label
+> The final handwritten line calls $\sqrt{P/\rho}$ adiabatic. Its preceding derivation correctly identifies this expression as isothermal and $\sqrt{\gamma P/\rho}$ as adiabatic.
+
 ## Map of this chapter
 > [!connection] How TH03 connects
 > **Builds on:** [[TH02 Work Heat and the First Law]] (heat capacities, the first law) and [[TH01 Temperature and the Zeroth Law]] (equation of state).
@@ -211,6 +223,8 @@ the **dry adiabatic lapse rate** (with $g=9.807$ m s$^{-2}$, $c_p=1004$ J kg$^{-
 > 10. Up from 500 m to 2500 m (2 km) at 5 K km$^{-1}$: $10-10=0$ °C. Down 2 km dry at $9.77$ K km$^{-1}$: $0+19.5=19.5$ °C. The lee-side air is $9.5$ K warmer than it started (the foehn effect).
 
 ## Provenance
+
+**30 November source cross-check.** [[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=3|August notebook, p. 3]] covers heat capacities and adiabats, with the piston model for sound on pp. 4–5. [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=2|Kardar notebook, p. 2]] cross-checks Joule expansion and the ideal-gas identities.
 > [!provenance]- Source map for this chapter
 > | Topic | Source | Scope |
 > |---|---|---|

@@ -15,10 +15,12 @@ tags: [subject/thermo, type/chapter, taught, extra/book, extra/beyond, src/lectu
 
 ◀ [[TH08 Gibbs Energy Equilibrium Constants and Phase Boundaries]] · [[Thermodynamics and Statistical Mechanics - Course Map|Course Map]] · Part II begins: [[SM01 Probability Large Numbers and Information]] ▶
 
-<span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span> <span class="scope-taught">taught · in syllabus (only the pointers)</span>
+<span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span> <span class="scope-taught">taught · in syllabus where indicated</span>
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
-> 🟢 **In syllabus (taught)**: only the **pointers**. MIT 8.333 Lecture 4 ends by saying that statistical mechanics must justify the laws, with $S=k_B\ln g$ and $g=1$ at $T=0$ ([[97dcd8dee3d3301cd7c27745b17b10b5_MIT8_333F13_Lec4.pdf#page=5|L4 §I.J, p.5]]); and [[TD2213_Tutorial1.pdf#page=1|Tutorial 1, Q4]] ("if body A is losing heat to body B, entropy generation will always be positive") is the thermodynamic statement whose *microscopic reason* is §4 here.
+> 🟢 **In syllabus (taught)**: Tutorials 3–4 on probability and microstates, plus the earlier pointers. MIT 8.333 Lecture 4 ends by saying that statistical mechanics must justify the laws, with $S=k_B\ln g$ and $g=1$ at $T=0$ ([[97dcd8dee3d3301cd7c27745b17b10b5_MIT8_333F13_Lec4.pdf#page=5|L4 §I.J, p.5]]); and [[TD2213_Tutorial1.pdf#page=1|Tutorial 1, Q4]] ("if body A is losing heat to body B, entropy generation will always be positive") is the thermodynamic statement whose *microscopic reason* is §4 here.
+>
+> - Tutorial 4 works through unrestricted occupancy, constrained microstates and Gibbs entropy.
 >
 > 🟡 **Extra · book** (requested by the user on 2026-11-04: "elaborate more microstate/macrostate and related stuff"):
 > - Koks, *Microstates, Entropy and Quanta* (2018): §1.1–1.4 (counting, the binomial and its Gaussian limit), §2.1–2.5 (states, microstates, phase-space cells, the **fundamental postulate**), §3.5 and §3.8 (temperature and entropy from counting), §5.1 (the Boltzmann distribution), §7.9 (particle statistics from counting configurations)
@@ -238,6 +240,60 @@ each halving as the system doubles ($1/N$ convergence): the quantum distribution
 > [▶ Open the tool in your browser](../Assets/interactive/sm_multiplicity.html) · [absolute link](file:///home/swastik/Documents/notes/Assets/interactive/sm_multiplicity.html) · all tools and coverage: [[Interactive Tools]]
 
 <!-- interactive:end -->
+
+## TD2213 Tutorial 4: counting with and without an energy constraint
+<span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/tutorials.pdf#page=4|Tutorial 4, p. 4]], [[physics/thermodynamics-stat-mech/lecture-notes-slides/tutorials.pdf#page=5|Tutorial 4, p. 5]], [[physics/thermodynamics-stat-mech/lecture-notes-slides/tutorials.pdf#page=6|Tutorial 4, p. 6]] and [[physics/thermodynamics-stat-mech/lecture-notes-slides/tutorials.pdf#page=7|Tutorial 4, p. 7]] · questions in the notebook export, counts recomputed*
+
+### Questions 1–2: unrestricted occupancy
+
+With $N$ labelled particles and $M$ equally accessible levels, each particle independently chooses a level and $W_{\rm total}=M^N$. The occupation vector has weight $N!/\prod_j n_j!$. Moving one particle from a level with occupation $a$ to one with $b$ multiplies the weight by $a/(b+1)$. Therefore any maximiser has occupations differing by at most one. All examples here have $M\mid N$.
+
+| $N$ | $M$ | Occupation per level | $W_{\rm total}$ | $W_{\rm MPD}$ | $k_B\ln W_{\rm MPD}$ (J/K) |
+|---:|---:|---:|---:|---:|---:|
+| 10 | 2 | 5 | $2^{10}$ | 252 | $7.634\times10^{-23}$ |
+| 20 | 2 | 10 | $2^{20}$ | 184756 | $1.674\times10^{-22}$ |
+| 40 | 2 | 20 | $2^{40}$ | 137846528820 | $3.541\times10^{-22}$ |
+| 40 | 4 | 10 | $4^{40}$ | $4.7054\times10^{21}$ | $6.890\times10^{-22}$ |
+| 40 | 8 | 5 | $8^{40}$ | $1.8976\times10^{31}$ | $9.944\times10^{-22}$ |
+
+> [!verify] Entropy of the most probable macrostate
+> The notebook's two-level $N=40$ calculation uses $\ln W_{\rm MPD}\simeq26.6$. The exact multiplicity gives $25.6494$. The corresponding full equiprobable ensemble has entropy $k_BN\ln M$. These two entropies have the same leading extensive term at fixed $M$ as $N$ grows.
+
+### Question 3: total energy fixed at five quanta
+
+Write each occupation as $(n_0,\dots,n_4)$, with $\sum n_j=N$ and $\sum jn_j=5$. The table below lists the occupied *positive* levels as partitions of 5, with the remaining particles at level 0. Each column gives $N!/\prod_jn_j!$. A dash denotes a partition that requires more particles than are available.
+
+| Positive levels | $N=2$ | $N=4$ | $N=6$ |
+|---|---:|---:|---:|
+| $4+1$ | 2 | 12 | 30 |
+| $3+2$ | 2 | 12 | 30 |
+| $3+1+1$ | — | 12 | 60 |
+| $2+2+1$ | — | 12 | 60 |
+| $2+1+1+1$ | — | 4 | 60 |
+| $1+1+1+1+1$ | — | — | 6 |
+| **Total** | **4** | **52** | **246** |
+
+For a randomly selected particle, $p_j=\sum_\alpha W_\alpha n_{j,\alpha}/(N W_{\rm total})$. Each row below gives the numerator vector and its common denominator.
+
+| $N$ | $(p_0,p_1,p_2,p_3,p_4)$ | $S_B=S_G$ (J/K) |
+|---:|---|---:|
+| 2 | $(0,2,2,2,2)/8$ | $1.914\times10^{-23}$ |
+| 4 | $(72,60,40,24,12)/208$ | $5.455\times10^{-23}$ |
+| 6 | $(726,420,210,90,30)/1476$ | $7.601\times10^{-23}$ |
+
+The probabilities sum to 1 and $\sum_j jp_j=5/N$. All $W_{\rm total}$ microstates in the fixed-energy shell have probability $1/W_{\rm total}$, so the Gibbs sum gives exactly $k_B\ln W_{\rm total}$, equal to the Boltzmann entropy of that shell. The fixed-energy constraint couples particles: for $N=2$, a particle at level 1 forces the other to level 4. Adding a particle in level 0 preserves each previous assignment and makes new assignments possible, which explains the increase in entropy here. Compare [[SM02 Phase Space Liouville and the Microcanonical Ensemble]] and the [multiplicity visualisation](../Assets/interactive/sm_multiplicity.html) above.
+
+### Notebook extension: energy exchange and the finite bath
+<span class="scope-extra-beyond">extra · beyond</span> *Arun notebook, pp. 11–15 · finite-bath derivation and checks*
+
+[[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=11|Arun notebook, p. 11]], [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=12|Arun notebook, p. 12]], [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=13|Arun notebook, p. 13]] and [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=15|Arun notebook, p. 15]] extend the same argument. With $N$ labelled oscillators and $q$ quanta, a tagged oscillator at level $j$ leaves $q-j$ quanta for $N-1$ oscillators. Thus
+$$p_j=\frac{\binom{q-j+N-2}{N-2}}{\binom{q+N-1}{N-1}}\qquad (0\le j\le q,\ N\ge2).$$
+For $N=9$ and $q=7$, the total is $\binom{15}{7}=6435$. The canonical exponential comes from expanding the bath entropy in the subsystem energy, as in [[SM03 The Canonical Ensemble]].
+
+In the notebook's two groups of ten two-level particles, redistributing six excitations from a $(2,4)$ split to $(3,3)$ increases the multiplicity of the specified split from $\binom{10}{2}\binom{10}{4}=9450$ to $\binom{10}{3}^2=14400$. The entropy gain between those macrostates is $k_B\ln(14400/9450)=0.4212\,k_B$. If all excitation splits are allowed, the full shell has $\binom{20}{6}=38760$ microstates.
+
+> [!verify] Fermionic counting in the notebook
+> [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=6|Arun notebook, p. 6]] and the following page give seven for three identical fermions in three distinct boxes. If each box represents one single-particle state, there is one allowed occupation, $(1,1,1)$. A different count would require additional states, such as a specified spin degeneracy. The distinguishable and bosonic totals are $27$ and $10$ under the same three-state assumption.
 
 ## Map of this chapter
 > [!connection] How TH09 connects

@@ -310,6 +310,8 @@ $$\mathcal Z_G(T,P,N)=\frac1{V_0}\int_0^\infty\mathrm dV\,e^{-\beta PV}Z(T,V,N),
 > 16. Stationarity of $-\sum p\ln p-\lambda_0(\sum p-1)-\beta(\sum pE-\langle E\rangle)$: $-\ln p_i-1-\lambda_0-\beta E_i=0$, so $p_i=e^{-\beta E_i}/Z$. $S_{\max}=\ln Z+\beta\langle E\rangle$ with $\ln Z$ a function of $\beta$ only; $\mathrm dS_{\max}=(\partial_\beta\ln Z+\langle E\rangle)\mathrm d\beta+\beta\,\mathrm d\langle E\rangle=\beta\,\mathrm d\langle E\rangle$ because $\partial_\beta\ln Z=-\langle E\rangle$: so $\beta=\partial S_{\max}/\partial\langle E\rangle$, i.e. $\beta=1/k_BT$.
 
 ## Provenance
+
+The [[TH09 Microstates Macrostates and Multiplicity#TD2213 Tutorial 4: counting with and without an energy constraint|TH09 notebook extension]] computes an exact marginal for a finite oscillator bath. The [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=13|Arun notebook, p. 13]] uses this route to motivate the exponential weight and partition function.
 > [!provenance]- Source map for this chapter
 > | Topic | Source | Origin |
 > |---|---|---|

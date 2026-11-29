@@ -1,0 +1,52 @@
+---
+title: Vault Audit
+tags: [meta, type/meta]
+---
+# Vault Audit · 2026-11-30
+
+The repository root is the Obsidian vault. `00-Home/` is its metadata and navigation layer. Start with [[Home]], read [[Conventions]] for editorial rules, [[Toolkit]] for generators, [[Sources]] for evidence, [[Roadmap]] for coverage, and the dated entries in [[PROGRESS]] for handoffs. [[Dashboard]] and [[Tag Index]] use Dataview, [[Glossary]] is generated from concepts, and [[Interactive Tools]] indexes the HTML tools.
+
+## Where material lives
+
+- **Curated notes** live in the numbered topic folders `01-Topic/`, `02-Topic/`, and so on. The number is an identifier. Course maps, chapter sequences and revision or problem notes sit at the top level. Use `Concepts/` for atomic notes, `Concepts/zettel/` for filed Kurooto notes, and `Interdisciplinary/` for chapters that substantially span subjects. `09-Foundations/` is the shared toolkit.
+- **Source files** live under unnumbered `<subject>/<topic>/`, typically in `books/`, `lecture-notes-slides/`, nested `past-papers/`, or `ai-gen-notes/`. Classroom JSON and shared-drive inventories sit at the topic root where available. A folder or filename alone gives no authority to mark material taught. Preserve printed pages, PDF pages, tutorial identifiers and any source uncertainty in provenance.
+- **Course activity and captured notes** live in directories such as `ph2113/`, `intro-to-proofs/` and `mt3184-differential-geometry-and-lie-groups/`, alongside `maps/`, `dailies/`, `digests/`, `master/`, `inbox/` and loose `zettel/`. These contain dated notes, course maps, profile/preferences and capture workflow material. Filed zettel keep their original slugs and IDs.
+- **Assets** live in `Assets/`. The default attachment path is `Assets/figures/`. The root `attachments/` also exists. Keep editable sources beside the relevant generator or under the existing asset subdirectory.
+
+| # | Curated topic | Main source location | Chapter notes |
+|---|---|---|---:|
+| 01 | Climate | `earth-and-climate/climate/` | 30 |
+| 02 | Eco-Evo | `biology/eco-evo/` | 10 |
+| 03 | Thermodynamics and Statistical Mechanics | `physics/thermodynamics-stat-mech/` | 19 |
+| 04 | Evolution of Earth and Life | `earth-and-climate/evolution-of-earth-and-life/` | 0 |
+| 05 | Landscapes and Geomorphology | `earth-and-climate/landscapes-geomorphology/` | 36 |
+| 06 | Quantum Mechanics | `physics/quantum-mechanics/` | 13 |
+| 07 | Waves | `physics/waves/` | 0 |
+| 08 | Probability | `math/probability/` | 9 |
+| 09 | Foundations | shared across source topics | 2 |
+| 10 | Group Theory | `math/group-theory/` | 13 |
+| 11 | Proofs, Analysis and Topology | `math/proofs-analysis-topology/` | 16 |
+| 12 | Inorganic Chemistry | `chemistry/inorganic-chemistry/` | 11 |
+| 13 | Neuroscience | `biology/neuroscience/` | 0 |
+| 14 | Differential Geometry | `math/differential-geometry/` | 18 |
+| 15 | Classical Mechanics | `physics/classical-mechanics/` | 12 |
+| 16 | Electrodynamics | `physics/electromagnetism/` | 11 |
+
+Counts use the `type: chapter` frontmatter and include interdisciplinary chapters. Source libraries also contain topics without numbered counterparts.
+
+## Editorial and visual conventions in use
+
+- Write explanatory English in the surrounding notes' register. Common conventions include British spellings, precise mathematical notation, intuition followed by derivation, dimensional and limiting checks, fully worked practice and a chapter summary. Preserve source terminology in citations. Chapter codes and previous/map/next navigation keep the learning sequence explicit.
+- Follow the existing YAML subject, type, scope, by, status, prereq and tag fields where applicable. In course notes, use a syllabus callout and section chips for taught, assigned-book extras and beyond-course extras. Cite sources at the section and in the provenance table. Part II thermodynamics is independent statistical-mechanics study with book provenance and its own unscoped chapter convention.
+- Use title wikilinks where unique, folder-qualified links for ambiguous basenames, display aliases after a pipe, and `#page=N` for a PDF's physical page. Concept links on first use, live backlink lists and cross-subject links with a substantive shared idea are distinct navigation aids.
+- Mermaid is used for in-note flowcharts. Native JSON Canvas is used for the vault subject map, Climate course map and Climate revision map. The revision map uses a central hub, labelled cascades, file cards and role colours specified in [[Conventions]]. Excalidraw is used for editable diagrams with SVG companions for embedding. Quantitative figures are typically produced by `scripts/fig_*.py` with `figlib.py`, and worked results often have a companion numerical script.
+- Interactive pages build from `scripts/interactive/tools/*.js` to `Assets/interactive/` with preview images. Match defaults to the chapter's worked examples and state model assumptions. The embed script owns its marked callouts and the interactive index. LaTeX source and compiled handouts live under `Assets/latex/` and `Assets/pdf/`.
+- The global graph depends on static wikilinks from Home through course maps and their generated Atlases. Dataview lists do not create graph edges. `graph_colors.py` controls subject colours and visibility. `graph_spine.py` owns the marked Atlas and chapter blocks. Update a generator when changing its generated content.
+
+## Snapshot and maintenance findings
+
+- The baseline strict link scan reported 27,621 resolved, 113 ambiguous and 2 missing curated link occurrences. The source/capture layer had 2,198 resolved, 55 ambiguous and 197 missing. The standard checker scanned 1,816 files and reported zero distinct problems under its own rules. Slug-shaped links to human-titled chapters, duplicate loose/filed zettel and the two `Virial Theorem` concepts illustrate why both scans matter.
+- All three Canvas files parsed and their file cards and edge endpoints resolved. The Subject Map canvas has 13 nodes, while the numbered tree has 16 subject directories. The interactive asset inventory has 122 HTML pages and 122 PNG previews. Each enabled plugin ID has a local manifest.
+- Home links Classical Mechanics and Electrodynamics in its subject table. The graph-colour and graph-spine registries omit both, and Home's generated loose-note atlas classifies their notes with the outside source layer. Check the Subject Map generator's registry as well when extending graph coverage.
+- Historical status totals, “stub” descriptions and plugin counts in metadata reflect different sessions. The enabled plugin directory currently contains 29 folders and the enabled manifest contains 27 entries, including CardNote, and `second-brain` is the active CSS snippet. The concept template is shorter than the concept anatomy documented in [[Conventions]], so use neighbouring concept notes for scope, intuition and backlink examples.
+- The audit covered the filesystem inventory, chapter frontmatter counts, metadata, representative note families, Obsidian configuration, generator registries, and both link scanners. Rendering in Obsidian and a line-by-line scientific review across all topics remain unverified.

@@ -255,6 +255,9 @@ agrees with $S_A(0)=S_B(0)=0$ in the experiments.
 > 10. $H=E+PV$, $\mathrm dH=T\mathrm dS+V\mathrm dP$; $(\partial T/\partial P)_S=(\partial V/\partial S)_P$. For any substance $(\partial V/\partial S)_P=(\partial V/\partial T)_P(\partial T/\partial S)_P=(V\alpha_P)(T/C_P)$; for the ideal gas ($\alpha_P=1/T$) this is $V/C_P=Nk_BT/(PC_P)=(\gamma-1)T/(\gamma P)$: for air at 300 K, 1 atm: $0.2857\times300/101\,325=8.5\times10^{-4}$ K Pa$^{-1}$ (i.e. $8.5$ K per $10^4$ Pa). This is the adiabat $T\propto P^{(\gamma-1)/\gamma}$.
 
 ## Provenance
+
+**30 November source cross-check.** [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=4|Kardar notebook, p. 4]] covers equilibrium, potentials and the third law. [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar math results.pdf#page=1|Kardar math results, p. 1]] derives Euler extensivity, Gibbs–Duhem and the mixed-partial identities. Along a pure ideal-gas isotherm, $d\mu=(V/N)dP=k_BT\,dP/P$, so $\mu(T,P)-\mu(T,P^\circ)=k_BT\ln(P/P^\circ)$ in per-particle units. Multiply by Avogadro’s constant for molar units. The pressure ratio makes the logarithm dimensionless. See [[Gibbs-Duhem Relation]] and [[Chemical Potential]].
+
 > [!provenance]- Source map for this chapter
 > | Topic | Source | Scope |
 > |---|---|---|

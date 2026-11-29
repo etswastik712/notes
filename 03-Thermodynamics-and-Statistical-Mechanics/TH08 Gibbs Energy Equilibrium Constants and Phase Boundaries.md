@@ -25,6 +25,7 @@ tags: [subject/thermo, type/chapter, taught, extra/book, extra/beyond, src/lectu
 >
 > 🔵 **Extra · beyond** (my additions, labelled)
 > - §2 the finite-bodies proof (Jensen) and numbers; §4 the effect of $\Delta C_p$ (water-gas: $T^*=981$ K becomes $931$ K; NH$_3$: $K(773\ \mathrm K)=6.9\times10^{-5}$ becomes $5.5\times10^{-5}$); §3.3 the biochemical standard state; §5 Trouton's rule, boiling on Everest; §6 entropy production of a reaction; Practice 5–13; all numbers (`scripts/th_tutorial_numbers.py`, `fig_th08.py`)
+> - The applications section extends free energy to galvanic cells, reaction coupling and rigid vessels.
 
 > [!key] After this chapter you can
 > - show that at constant $T$ and $P$ the criterion of spontaneity is $\Delta G=\Delta H-T\Delta S<0$ and that $\Delta S_{\rm universe}=-\Delta G/T$,
@@ -175,6 +176,15 @@ At fixed $T$, $P$ the universe's entropy rises by $-\Delta_rG/T$ per mole of rea
 > [▶ Open the tool in your browser](../Assets/interactive/th_vdw_maxwell.html) · [absolute link](file:///home/swastik/Documents/notes/Assets/interactive/th_vdw_maxwell.html) · all tools and coverage: [[Interactive Tools]]
 
 <!-- interactive:end -->
+
+## Applications of free energy: voltage and reaction coupling
+<span class="scope-extra-beyond">extra · beyond</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Chemical Thermodynamics Enthalpy, Free Energies and Their Applications.pdf#page=12|chemical thermodynamics guide, p. 12]] §§9.7–9.9*
+
+For a reversible galvanic cell, the electrical work delivered per mole of reaction is $nFE$, where $n$ counts moles of electrons per mole of reaction. Thus $\Delta_rG=-nFE$. Substitute this and $\Delta_rG^\circ=-nFE^\circ$ into $\Delta_rG=\Delta_rG^\circ+RT\ln Q$ to obtain the Nernst equation,
+$$E=E^\circ-\frac{RT}{nF}\ln Q.$$
+For $n=2$ and $E^\circ=1.10$ V, $\Delta_rG^\circ=-212.27$ kJ mol$^{-1}$ and $K\approx1.62\times10^{37}$ at 298 K. At equilibrium $Q=K$ and the net cell voltage from the reaction is zero.
+
+Coupled reaction equations add, so their $\Delta_rG$ values at the actual conditions add. ATP hydrolysis can drive glucose phosphorylation when the pathway links their reaction steps and the sum is negative. In a sealed rigid vessel at fixed $T,V$, the relevant potential is $A=U-TS$, with $-\Delta A$ the reversible work available. See [[Helmholtz Free Energy]] and [[SM03 The Canonical Ensemble]].
 
 ## Map of this chapter
 > [!connection] How TH08 connects

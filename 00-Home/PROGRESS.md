@@ -11,6 +11,11 @@ tags: [meta, type/meta]
 > 4. Before ending: update *Last session* and *Next actions*; run the link check (see [[Toolkit]]).
 > 5. Work in the order *read primary sources → compute/verify numbers → write note → figures → handout → update indices*.
 
+## Current handoff · 2026-11-30
+
+- [[Vault Audit]] records the current folder crosswalk, editorial and visual conventions, and baseline tooling findings.
+- Integrated the six thermodynamics PDFs added in commit 4f554ec. The [[Sources#Thermodynamics source update · 2026-11-30|source ledger]] records coverage, page references and duplication. The new taught practice is Tutorial 4 in [[TH09 Microstates Macrostates and Multiplicity]]. The notebook and guide additions are in TH03, TH07 and TH08, with overlapping material cross-referenced in TH01, TH02, TH04 and TH05 and a finite-bath pointer in SM03.
+
 ## Project definition (from the user, 2026-10-23)
 - Build a detailed, interconnected **Obsidian vault** for all subjects in this repo ("a second brain / database to read up anything"), visual **and** text heavy, LaTeX at its best, PDFs integrated, graphs, figures, canvases, Excalidraw. Figure out which subjects relate and which do not.
 - **Climate first** (taught by **Argha**: the deck `climate_intro_L1_L6.pdf` only; everything else is **Suhas**: pre-midsem and post-midsem; the dated slides are Suhas post-midsem), then **eco-evo**, then the rest one by one; do **parallel topics** (thermodynamics plus whatever is needed) alongside.

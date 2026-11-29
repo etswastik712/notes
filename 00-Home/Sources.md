@@ -222,3 +222,16 @@ Fetched by `scripts/classroom_sync.py` (Classroom posts since 2026-11-05; per-to
 | `math/probability/lecture-notes-slides/week6_lectures.pdf`, `week7_lectures.pdf` | MT2113 lecture summaries | PR06 §5 (taught), §7 |
 | `math/differential-geometry/lecture-notes-slides/DG27–DG34.pdf`, `HW10.pdf`, `HW11.pdf`, `Midsem.pdf`, `DG Midsem Solutions .pdf` | MT3184 class notes, homework, mid-sem | DM18 (DG27–DG30 were already in DM17 via the other tool's OCR) |
 | `physics/quantum-field-theory/books/79_ClassicalFieldTheory.pdf`, `physics/relativity/books/1708.00918v1.pdf`, `biology/systems-biology/books/` (Alon) | moved from ~/Downloads | not yet used |
+
+## Thermodynamics source update · 2026-11-30
+
+The six PDFs in commit 4f554ec live under `physics/thermodynamics-stat-mech/lecture-notes-slides/`. The notebook PDFs have sparse text layers. Page references were taken from rendered pages, with OCR for triage. Tutorial question sheets are course evidence. Handwritten answers and the secondary guide were used for corroboration and additional examples.
+
+| Source | PDF pages | Integration |
+|---|---:|---|
+| [[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf|August notebook]] | 5 | Pp. 1–3 corroborate TH01–TH03 on response functions, quasi-static work, adiabatic work and heat capacities. Pp. 4–5 supply the piston model for sound in TH03, with a closing label corrected. |
+| [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf|Kardar notebook]] | 4 | P. 1 corroborates the zeroth law, ideal-gas temperature and first law. Pp. 2–3 corroborate engines, Carnot and entropy. P. 4 covers equilibrium, potentials and the third law. TH01–TH05 already have the core material. |
+| [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar math results.pdf|Kardar math results]] | 1 | Euler extensivity, Gibbs–Duhem, isothermal chemical potential and Maxwell relations. Linked in TH05 with a dimensionless pressure ratio. |
+| [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf|Arun notebook]] | 15 | Pp. 1–3 cover thermochemistry and calorimetry, with worked cases in TH07. Pp. 4–10 cover state counting, MPD and a fixed-energy example already treated in TH09. Pp. 11–15 connect finite-bath counting, the Boltzmann factor and heat exchange. TH09 adds the exact examples and flags the fermion count on pp. 6–7. |
+| [[physics/thermodynamics-stat-mech/lecture-notes-slides/tutorials.pdf|Tutorial notebook export]] | 7 | Pp. 1–3 reproduce Tutorials 1–3, already covered in TH07–TH09. Pp. 4–7 add Tutorial 4, worked in TH09 with exact counts, single-particle marginals and shell entropy. |
+| [[physics/thermodynamics-stat-mech/lecture-notes-slides/Chemical Thermodynamics Enthalpy, Free Energies and Their Applications.pdf|Chemical thermodynamics study guide]] | 14 | §§0–8 overlap TH02, TH05 and TH07–TH08. The glucose calorimetry example (p. 10) goes in TH07. §9 adds electrical work, reaction coupling and a rigid-vessel comparison in TH08. Pp. 13–14 contain review exercises and answers. |

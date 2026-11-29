@@ -6,7 +6,9 @@ tags: [meta, type/meta]
 
 How every note in this vault is written, labelled and linked. Read this before adding or editing anything (this includes Claude sessions: see [[PROGRESS]] for the resume protocol).
 
-## 1. Organisation: tags, not folders
+## 1. Organisation: numbered topic folders, unnumbered source folders
+
+The curated topic notes live in numbered folders such as `01-Climate/` and `03-Thermodynamics-and-Statistical-Mechanics/`. Raw source material stays under the unnumbered `<subject>/<topic>/` tree, such as `earth-and-climate/climate/` and `physics/thermodynamics-stat-mech/`. Course capture folders such as `ph2113/` are a third entry point. See [[Vault Audit]] for the topic-to-source crosswalk and current tooling inventory.
 Folders only separate subjects (`01-Climate/`, `02-Eco-Evo/`, ...). **Global rule (user, 2026-10-25): inside every subject folder, chapters, the course map and quiz-prep/problem pages stay at the top level and every concept note (`type: concept`) goes in that folder's `Concepts/` subfolder** (`01-Climate/Concepts/`, `02-Eco-Evo/Concepts/`, `06-Quantum-Mechanics/Concepts/`, ...). Links are by note name, so the subfolder never appears in a `[[link]]`. Everything else (what a note is, who taught it, whether it was taught or is extra) is a **tag or a property**, so one note can live in several views and [[Dashboard]] pages assemble the lists automatically.
 
 | Tag family | Values | Meaning |

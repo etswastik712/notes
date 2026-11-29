@@ -226,6 +226,9 @@ whose cross derivatives are both zero: **exact**. So $1/T$ is an **integrating f
 > 10. Ideal gas from $A$ to $B$: along path 1 of Fig. TH2.1B the work done on the gas is $-1013$ J, along path 2 it is $-2026$ J: different, so $\bar\mathrm dW$ is not exact. $\bar\mathrm dQ_{\rm rev}/T=C_V\mathrm dT/T+R\mathrm dV/V$ has $\partial_V(C_V/T)=0=\partial_T(R/V)$: exact.
 
 ## Provenance
+
+**30 November source cross-check.** [[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=1|August notebook, p. 1]] and [[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=2|August notebook, p. 2]] connect quasi-static compression to work done on the system and the adiabatic definition of internal-energy change. The [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=1|Kardar notebook, p. 1]] gives the generalised-work comparison. The notebook uses $W_{on}>0$ for compression. Translate using $W_{by}=-W_{on}$ when comparing formulas.
+
 > [!provenance]- Source map for this chapter
 > | Topic | Source | Scope |
 > |---|---|---|

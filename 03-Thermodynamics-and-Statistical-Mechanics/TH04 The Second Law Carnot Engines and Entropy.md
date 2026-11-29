@@ -226,6 +226,9 @@ a relation between state functions that holds **generally** (not just for revers
 > 11. Reservoirs: $\mathrm dS_A=-\delta Q/T_A$, $\mathrm dS_B=+\delta Q/T_B$, so $\delta S_{\rm gen}=\delta Q(1/T_B-1/T_A)=\delta Q(T_A-T_B)/(T_AT_B)>0$ because heat flows only from the hotter body ($T_A>T_B$, the Clausius statement); it is zero only when $T_A=T_B$. Finite bodies: $T_f=(C_AT_A+C_BT_B)/(C_A+C_B)$ and $S_{\rm gen}=C_A\ln(T_f/T_A)+C_B\ln(T_f/T_B)\ge0$ by Jensen's inequality for the concave logarithm. Numbers: $T_f=400$ K, $S_{\rm gen}=1000\ln(400^2/(500\cdot300))=64.5$ J K$^{-1}$. Full discussion, the logical status of the proof and the microscopic version: [[TH08 Gibbs Energy Equilibrium Constants and Phase Boundaries]] §2 and [[TH09 Microstates Macrostates and Multiplicity]] §4.3.
 
 ## Provenance
+
+**30 November source cross-check.** [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=2|Kardar notebook, p. 2]] and [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=3|p. 3]] give engine and refrigerator sketches, the Carnot comparison, and the construction of temperature and entropy.
+
 > [!provenance]- Source map for this chapter
 > | Topic | Source | Scope |
 > |---|---|---|

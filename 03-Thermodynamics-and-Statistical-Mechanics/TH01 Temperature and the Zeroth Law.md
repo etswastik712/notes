@@ -198,6 +198,9 @@ The ideal-gas law of [[Ideal Gas Law]] is the equation of state used in [[CL05 T
 > 10. Window glass (solid for decades, flowing for millennia), or a cup of coffee that cools in minutes; equilibrium is relative to the time over which the properties are observed.
 
 ## Provenance
+
+**30 November source cross-check.** [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=1|Kardar notebook, p. 1]] also covers first-law work and gives the zeroth-law comparison sketches and the ideal-gas temperature scale. [[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=1|August notebook, p. 1]] adds the response-coefficient notation and distinguishes mechanical, thermal and chemical equilibrium.
+
 > [!provenance]- Source map for this chapter
 > | Topic | Source | Scope |
 > |---|---|---|

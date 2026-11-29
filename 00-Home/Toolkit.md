@@ -7,14 +7,14 @@ tags: [meta, type/meta]
 Everything installed or scripted for this vault, and how to use it.
 
 ## 1. Obsidian plugins
-Installed from `~/Documents/Landlab-SSIIM-Vault/.obsidian/plugins` into `.obsidian/plugins/` (25 folders, with their saved settings); the same 23 are enabled in `community-plugins.json`. In Obsidian: *Settings → Community plugins → turn off Restricted mode*; they load from disk, no download needed. `card-note` and `just-simple-excalidraw` are installed but disabled, as in the source vault.
+Installed from `~/Documents/Landlab-SSIIM-Vault/.obsidian/plugins` into `.obsidian/plugins/` (with their saved settings); the enabled plugins are listed in `.obsidian/community-plugins.json`. In Obsidian: *Settings → Community plugins → turn off Restricted mode*; they load from disk, no download needed. As of 2026-11-30 the manifest has 27 entries, including `card-note`.
 
 | Group | Plugins | Use here |
 |---|---|---|
 | **Math** | Latex Suite, Latex Environments, Fix Math, Math+ | fast LaTeX typing; `Fix Math` converts `\( \)`-style equations pasted from AI output into `$…$` |
 | **Data** | Dataview | [[Dashboard]], status lists, tag counts |
 | **Excalidraw** | Excalidraw (core), Excalidraw Extras, Mind Map, Plotter, Mirror, PureRef, Stylus Menu, Excalink, Drawculator, Merefolk, ExcaliBrain, Insert Image Plus | sketches in `Assets/excalidraw/`; **ExcaliBrain** gives an editable graph view; **Plotter** plots functions on a drawing |
-| **Canvas** | Canvas Export, CanvasPort, Canvas Draw, CardNote (off) | export canvases to HTML/PDF/Excalidraw; see §3 |
+| **Canvas** | Canvas Export, CanvasPort, Canvas Draw, CardNote | export canvases to HTML/PDF/Excalidraw; see §3 |
 | **Other** | Tech Tree Companion, Triggers, Virtual Pen Cursor | dependency trees; automation |
 
 Core plugins on: file explorer, search, graph, backlinks, outgoing links, tags, properties, canvas, templates, bookmarks, outline, page preview, **bases**, sync. The CSS snippet `second-brain.css` is enabled and styles the callouts.
