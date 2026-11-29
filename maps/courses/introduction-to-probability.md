@@ -47,6 +47,7 @@ Own notes: [[08-Probability/Probability - Course Map]]: their probability course
 - [[introduction-to-probability/2026-11-12-hw-6]] HW 6 (Q1 modified): multivariate normal diagonalisation, -ln of uniforms, tangent line for Jensen (2026-11-12)
 - [[introduction-to-probability/2026-11-18-week-6-lectures-summary]] Week 6 lectures: Cauchy-Schwarz, Jensen, Markov, Chebyshev, weak and strong law of large numbers (2026-11-18)
 - [[introduction-to-probability/2026-11-18-week-7-lectures-summary]] Week 7 lectures: central limit theorem with mgf proof, two examples (2026-11-18)
+- [[introduction-to-probability/2026-11-28-video-review-lecture]] Video review lecture (2026-11-28)
 
 ## Tasks
 
@@ -67,6 +68,7 @@ Own notes: [[08-Probability/Probability - Course Map]]: their probability course
 - 2026-11-19: Quiz 6 papers shown to Batch 5, 4:30-5:30 PM; other students can email for marks or view papers on 2026-11-20 (timing to be announced). Confirms Quiz 6 took place. (Classroom)
 - 2026-11-20: Last remedial class before the exams, 9:00 PM, Madhava Hall (Classroom, post of 2026-11-18).
 - 2026-11-20: Quiz 6 copies for Batch 7 (LHC 107) could be viewed in Room 461 after 4:30 PM that day, shown by Dr. Anuj; marks can also be asked of the instructor by email. Already past. Other batches had their own slots (Batch 8 and Batch 2 in Office 433 on 2026-11-20; Batch 5 in Office 433, 2-3 PM; LHC 101 and LHC 103 in front of Madhava Hall, Saturday 2026-11-21, 2 PM). (Classroom)
+- 2026-12-02: Final exam scripts will be shown to students on Wednesday 2 December 2026 around 5:30 PM in NLH. (Classroom, post of 2026-11-29)
 
 ## Announcements
 - 2026-08-28: Strict rule for quizzes and exams: no electronic gadget of any kind on your person. Anyone caught with a phone gets 0 for that quiz, with no exceptions. (Classroom)
@@ -131,3 +133,5 @@ Own notes: [[08-Probability/Probability - Course Map]]: their probability course
 - 2026-11-18: Week 6 lectures summary posted. See [[introduction-to-probability/2026-11-18-week-6-lectures-summary]]. (Classroom)
 - 2026-11-18: Last remedial class on Friday 2026-11-20, 9:00 PM, Madhava Hall (Aakash Gupta). (Classroom)
 - 2026-11-19: Quiz 6 papers shown to Batch 5 on 2026-11-19, 4:30-5:30 PM; others may email for marks or view papers on 2026-11-20 (time to be announced). (Classroom)
+- 2026-11-28: Video review lecture posted. See [[introduction-to-probability/2026-11-28-video-review-lecture]]. (Classroom)
+- 2026-11-29: Final exam scripts will be shown to students on Wednesday 2 December 2026 around 5:30 PM in NLH. (Classroom)
