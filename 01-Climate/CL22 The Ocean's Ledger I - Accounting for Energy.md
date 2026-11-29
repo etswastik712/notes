@@ -160,6 +160,12 @@ Across 35°N the total of ≈ **5.8 PW** is shared: the **atmosphere** dominates
 > 6. Latent heat (≈ 80 W m⁻², Trenberth et al. 2009; 88, Stephens et al. 2012) and sensible heat (≈ 17–24) from the surface: sums 97 and 112 bracket 110 (as quoted in Joy's CERES handout). Rain cannot balance the radiation locally: the warm pool loses only −81 W m⁻² (high cloud traps infrared, +40) while dry subtropical oceans lose −157 (Peru); the Hadley circulation moves the energy sideways. 1 mm day⁻¹ of rain ≈ 29 W m⁻², so 80 W m⁻² ≈ 2.8 mm day⁻¹ (🔵 recomputed 2.76).
 > 7. Deep convection shifts east: OLR drops (cold high cloud) but absorbed sunlight drops almost as much (−84 W m⁻²), the cloud shortwave and longwave effects (−81, +71) nearly cancel, so the net changes by only a few W m⁻². Globally the OLR rises (+1.22 W m⁻² A−B) and the net falls by 0.44, about **six months after** the Niño-3.4 peak (corr −0.23 at 6 months, OLR +0.41 at 2 months, ASR +0.27 at lag 0; all 🔵 recomputed).
 
+## Revision booklet cross-check
+
+> [!extra-beyond]+ 🔵 Extra (beyond): connect the regional heat and carbon ledgers
+> The radiative contrast creates temperature and pressure gradients that can drive fluid motion. The relevant local energy tendency depends on the convergence of transport as well as the local radiation. A cold eastern boundary can gain surface heat while nearby waters export it in the circulation. Cold upwelled water can also bring dissolved inorganic carbon and nutrients to the surface, so a site gaining heat can release natural CO₂ while supporting biological carbon export. The strength of each depends on local mixing and biology.
+> [[earth-and-climate/climate/lecture-notes-slides/EC2113 Module 3 Revision Booklet - The Ocean's Ledger.pdf#page=4|revision booklet pp. 4–6]]
+
 ## Provenance
 > [!provenance]- Source map for this chapter
 > | Topic | Source | Scope |

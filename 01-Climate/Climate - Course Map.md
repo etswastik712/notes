@@ -10,6 +10,8 @@ tags: [subject/climate, type/moc, taught, extra/book, extra/beyond, src/argha, s
 ---
 # Climate: Course Map (EC2113 Introduction to Climate)
 
+**Revision map** · [[Climate - Revision Map.canvas|Open the fourteen taught cascades]] for the energy, atmosphere, ocean and carbon ledgers. Purple cards link exam traps and applicable past questions. The ocean cascades also link the revision booklet.
+
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 Instructors: **Argha** (L1–L6, Keynote deck), **Suhas** (pre-midsem: basics, thermodynamics, hydrostatics, radiation, greenhouse models, convection; post-midsem: global energy balance, general circulation, rotating frames, winds, monsoons). Redundant coverage (hydrostatics, energy balance, greenhouse models appear in both) is **merged into one continuous sequence** below. Rules: [[Conventions]]. Sources: [[Sources]].

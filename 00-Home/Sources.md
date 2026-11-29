@@ -237,3 +237,7 @@ The six PDFs in commit 4f554ec live under `physics/thermodynamics-stat-mech/lect
 | [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf|Arun notebook]] | 15 | Pp. 1–3 cover thermochemistry and calorimetry, with worked cases in TH07. Pp. 4–10 cover state counting, MPD and a fixed-energy example already treated in TH09. Pp. 11–15 connect finite-bath counting, the Boltzmann factor and heat exchange. TH09 adds the exact examples and flags the fermion count on pp. 6–7. |
 | [[physics/thermodynamics-stat-mech/lecture-notes-slides/tutorials.pdf|Tutorial notebook export]] | 7 | Pp. 1–3 reproduce Tutorials 1–3, already covered in TH07–TH09. Pp. 4–7 add Tutorial 4, worked in TH09 with exact counts, single-particle marginals and shell entropy. |
 | [[physics/thermodynamics-stat-mech/lecture-notes-slides/Chemical Thermodynamics Enthalpy, Free Energies and Their Applications.pdf|Chemical thermodynamics study guide]] | 14 | §§0–8 overlap TH02, TH05 and TH07–TH08. The glucose calorimetry example (p. 10) goes in TH07. §9 adds electrical work, reaction coupling and a rigid-vessel comparison in TH08. Pp. 13–14 contain review exercises and answers. |
+
+## Climate revision booklet
+
+- [[earth-and-climate/climate/lecture-notes-slides/EC2113 Module 3 Revision Booklet - The Ocean's Ledger.pdf|EC2113 Module 3 Revision Booklet — The Ocean’s Ledger]] covers O1–O7. The [[Climate - Revision Map.canvas|Climate revision canvas]] and CL22–CL26, CL29–CL30 link the relevant physical PDF pages.

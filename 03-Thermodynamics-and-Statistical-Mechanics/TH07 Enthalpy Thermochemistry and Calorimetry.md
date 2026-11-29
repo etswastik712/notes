@@ -188,6 +188,9 @@ No calorimeter is perfectly adiabatic. The standard cure (Fig. TH7.1C) is to rec
 > [!example] Propene combustion from three reaction steps
 > Add propene hydrogenation ($-124$ kJ mol$^{-1}$), propane combustion ($-2220$ kJ mol$^{-1}$), and decomposition of one mole of liquid water ($+286$ kJ mol$^{-1}$). Cancel propane and hydrogen, and cancel one water molecule from the four produced in propane combustion. The result is $\mathrm{C_3H_6(g)+\tfrac92 O_2(g)\to 3CO_2(g)+3H_2O(l)}$ with $\Delta_r H^\circ=-2058$ kJ mol$^{-1}$ per mole of propene.
 
+> [!verify] The two notebooks use different hydrogenation data
+> The [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=2|OneNote example]] gives $-124$ kJ mol$^{-1}$ and the [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=22|photographed example]] gives $-121$ kJ mol$^{-1}$. The Hess cycle is identical. Those inputs give $-2058$ and $-2055$ kJ mol$^{-1}$, respectively. Use the hydrogenation value supplied in the question.
+
 > [!intuition] Match the two heat accounts
 > A hotter initial block loses more heat before reaching 30 °C. The observed warming of the water fixes the heat it must have gained. Plot both heat magnitudes and read the initial copper temperature where they meet.
 

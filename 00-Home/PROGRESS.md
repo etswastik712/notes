@@ -13,6 +13,8 @@ tags: [meta, type/meta]
 
 ## Current handoff · 2026-11-30
 
+- Rechecked source-level examples. Added the isotherm/adiabat slope derivation to TH03 and the small labelled-box cases, two-versus-three-level entropy comparison, and nine-particle/seven-quantum macrostate count to TH09. TH07 flags the two hydrogenation inputs. The coverage index records approximate attribution for overlapping Arun–Bhagwat material.
+
 - Thermodynamics style and coverage pass. All 18 main TH/SM chapters now have at least five intuition callouts, a figure, an in-note concept map and an interactive tool. THX1 also gained local intuition callouts. TH10 gained a concept map. TH01 and TH07 gained tools for dilute-gas thermometry and the copper calorimetry example. TH09 gained an exact Tutorial 4 probability plot and the notebook’s dice and labelled-box examples.
 - [[Thermodynamics - Revision Map.canvas|Thermodynamics Revision Map]] is registered in the course map. Its five cascades follow the taught evidence for Arijit, Arun and Bhagwat. The supplementary statistical mechanics chapters remain outside the canvas scope.
 
@@ -439,23 +441,23 @@ User: notes are the primary reading; connect observations → inferences, explai
 | # | Cascade (chapters) | Cell | Status |
 |---|---|---|---|
 | hub | 14 bubbles + 17 labelled cross-links (`x01…x17`) + legend (skeleton written, with all 14 empty groups) | (3,2) | **done 2026-11-27** |
-| 01 | Energy budget and CERES (CL03, CL28) | (3,1) | todo |
-| 02 | Feedbacks, multiple steady states, Daisyworld (CL04, CL27) | (4,1) | todo |
-| 03 | Vertical structure: gas law, hydrostatic, scale height, lapse rates (CL05, CL06) | (1,1) | todo |
-| 04 | Greenhouse and radiative-convective equilibrium (CL07–CL09) | (2,1) | todo |
-| 05 | Meridional structure and poleward heat transport, atmosphere + ocean (CL10, CL22) | (3,3) | todo |
-| 06 | Hadley cell and angular momentum (CL11) | (2,3) | todo |
-| 07 | Rotation: Coriolis → geostrophy → thermal wind → observed winds (CL12–CL14) | (2,2) | todo |
-| 08 | Monsoon (CL15) | (1,3) | todo |
-| 09 | Heat capacity, mixed layer, climate inertia, Hasselmann (CL23) | (1,2) | todo |
-| 10 | Momentum ledger: wind stress → Ekman → gyres → western boundary currents (CL24) | (4,2) | **done 2026-11-27** (summary + 9 steps s1–s9, 5 modifiers m1–m5, files f1–f3, purple p1, 13 edges; past-paper pointers still to add in extras) |
-| 11 | Salt, density and water masses (CL25) | (5,2) | **done 2026-11-27** (summary + 10 steps s1–s10, 6 modifiers m1–m6, files f1–f3, purple p1, 15 edges; past-paper pointers still to add in extras) |
-| 12 | Overturning, return flow and the Stommel switch (CL26) | (5,3) | **done 2026-11-27** (summary + 9 steps s1–s9, 6 modifiers m1–m6, files f1–f3, purple p1, 14 edges; uses Joy's Stommel version; past-paper pointers still to add in extras) |
-| 13 | ENSO: Bjerknes feedback and delayed oscillator (CL29 first half) | (4,3) | todo |
-| 14 | Carbon: emissions → surface → buffer → deep ocean (CL29 second half, CL30, link CL16) | (5,1) | todo |
-| gap audit | booklet vs notes, per lecture O1→CL22, O2–O3→CL23, O4→CL24, O5→CL25, O6→CL26, O7→CL29/CL30 | | todo |
-| extras | past-paper pointers on purple cards; interactive-tool links ([[Interactive Tools]]); Course Map "Revision map" line | | todo |
+| 01 | Energy budget and CERES (CL03, CL28) | (3,1) | **built** (5 steps, exam and tool pointers where available) |
+| 02 | Feedbacks, multiple steady states, Daisyworld (CL04, CL27) | (4,1) | **built** (6 steps, exam and tool pointers where available) |
+| 03 | Vertical structure: gas law, hydrostatic, scale height, lapse rates (CL05, CL06) | (1,1) | **built** (5 steps, exam and tool pointers where available) |
+| 04 | Greenhouse and radiative-convective equilibrium (CL07–CL09) | (2,1) | **built** (5 steps, exam and tool pointers where available) |
+| 05 | Meridional structure and poleward heat transport, atmosphere + ocean (CL10, CL22) | (3,3) | **built** (5 steps, exam and tool pointers where available) |
+| 06 | Hadley cell and angular momentum (CL11) | (2,3) | **built** (5 steps, exam and tool pointers where available) |
+| 07 | Rotation: Coriolis → geostrophy → thermal wind → observed winds (CL12–CL14) | (2,2) | **built** (6 steps, exam and tool pointers where available) |
+| 08 | Monsoon (CL15) | (1,3) | **built** (5 steps, exam and tool pointers where available) |
+| 09 | Heat capacity, mixed layer, climate inertia, Hasselmann (CL23) | (1,2) | **built** (5 steps, exam and tool pointers where available) |
+| 10 | Momentum ledger: wind stress → Ekman → gyres → western boundary currents (CL24) | (4,2) | **done 2026-11-27** (summary + 9 steps s1–s9, 5 modifiers m1–m5, files f1–f3, purple p1, 13 edges; past-paper and tool pointers added) |
+| 11 | Salt, density and water masses (CL25) | (5,2) | **done 2026-11-27** (summary + 10 steps s1–s10, 6 modifiers m1–m6, files f1–f3, purple p1, 15 edges; past-paper and tool pointers added) |
+| 12 | Overturning, return flow and the Stommel switch (CL26) | (5,3) | **done 2026-11-27** (summary + 9 steps s1–s9, 6 modifiers m1–m6, files f1–f3, purple p1, 14 edges; uses Joy's Stommel version; past-paper and tool pointers added) |
+| 13 | ENSO: Bjerknes feedback and delayed oscillator (CL29 first half) | (4,3) | **done** (nine existing steps preserved; added booklet and past-paper pointers) |
+| 14 | Carbon: emissions → surface → buffer → deep ocean (CL29 second half, CL30, link CL16) | (5,1) | **built** (5 steps, exam and tool pointers where available) |
+| gap audit | booklet vs notes, per lecture O1→CL22, O2–O3→CL23, O4→CL24, O5→CL25, O6→CL26, O7→CL29/CL30 | | **done** |
+| extras | past-paper pointers on purple cards; interactive-tool links ([[Interactive Tools]]); Course Map "Revision map" line | | **done** |
 
 **Card conventions as built (copy from cascade 10 for consistency):** ids `g10c`, `g10s1…s9`, `g10m1…m5`, `g10f1…f3`, `g10p1`; edges `g10e1…` (chain) and `g10me1…` (modifier → step, `fromSide` top, `toSide` bottom, label `modifies`). Row 2 runs right→left (first step at the rightmost slot); row-end→row-start edges use right→right (row 1→2) and left→left (row 2→3). Step text = bold title line, 1–3 lines of mechanism, optional `💡` line, wikilink(s) to concept notes inline, last line = source tag. File cards use vault-relative paths (`01-Climate/Concepts/<name>.md`). Plain Unicode maths in cards (no `$…$`, so no backslashes in the JSON). Chain edge labels are short causal words (`drives`, `diverges ⇒ up`, `mirror: converges ⇒ down`, `momentum must leave`). Hub link text for cascade 10 → cascade 13 is in the m3 card (`→ cascade 13 (ENSO)`), cascade 10 → 11 is in s8.
-**Gap-audit log (booklet items added to notes):** *(none yet)*
-**Next action:** skeleton written and cascades 10, 11 and 12 built (2026-11-27). Build the remaining cascades into their groups, Joy chapters first (13, 14, 09, 05), then 06, 07, 08, 03, 04, 01, 02; then the gap audit (show the list to the user **before** editing any note); update the status column after each. Hub bubbles/cross-links are in the file already; edit them only if a cascade changes.
+**Gap-audit log (booklet items added to notes):** The 13-page booklet was compared across O1–O7. CL22 adds the regional heat/carbon connection, CL23 the transport-inclusive slab, CL24 the Sverdrup budget and Ekman units, CL25 regional water-mass contrasts, CL26 thermal wind and the turnover arithmetic check, CL29 wave signs and the carbon flux/pumps, and CL30 the booklet-versus-BEAM inventory check. Booklet-only material is marked extra beyond. The local source copy is in the climate lecture source tree.
+**Current status:** all fourteen cascades, past-paper pointers, available interactive links and booklet cross-checks are complete. The native Canvas was validated structurally. Rendering in Obsidian remains to be checked.

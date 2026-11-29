@@ -201,6 +201,13 @@ AABW is **colder and denser but not saltier** than NADW: cold water's density de
 > 7. Over a full year freezing and melting cancel if the ice melts where it formed. If the ice is blown away and melts elsewhere, salt is exported from where it formed (more brine, saltier and denser there, as in a polynya) to where it melts (fresher): a redistribution, a net salt source at the formation site and sink at the melting site.
 > 8. The lid makes the density step strong, so the wind's mixing stops at it (stirring against stratification): the same sunlight heats a **thinner** layer, whose temperature rises more, and a shallower mixed layer means a smaller $C$ ([[CL23 The Ocean's Ledger II - Heat Capacity and Climate Inertia]]); the heat is not "spread over a deeper layer" because nothing mixes it down.
 
+## Revision booklet cross-check
+
+> [!extra-beyond]+ 🔵 Extra (beyond): regional examples for reading a temperature–salinity section
+> **Atlantic:** winter mixing and subduction ventilate subtropical mode and central waters above the deep branch. Saline Mediterranean overflow entrains Atlantic water near Gibraltar before spreading at intermediate depth, around 1 km in the booklet's schematic. **North Pacific:** Okhotsk shelf processes and mixing contribute to North Pacific Intermediate Water. It appears as a subsurface salinity minimum, distinct from abyssal formation through the North Pacific’s fresh surface cap. **Indian Ocean:** the Bay of Bengal’s freshwater cap suppresses mixing. Arabian Sea high-salinity water and saline Red Sea and Persian Gulf outflows contribute at different depths.
+> The booklet gives indicative ranges for mode and overflow waters. In interpreting a diagram, use relative temperature, salinity, formation pathway and vertical order. Boundaries move by basin and season, so these ranges should not replace Joy’s particular sections.
+> [[earth-and-climate/climate/lecture-notes-slides/EC2113 Module 3 Revision Booklet - The Ocean's Ledger.pdf#page=5|revision booklet pp. 5–8]]
+
 ## Provenance
 > [!provenance]- Source map for this chapter
 > | Topic | Source | Scope |

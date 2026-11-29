@@ -209,6 +209,16 @@ The left side, the **salt the flow carries**, rises to a **hump of ¼ at $y=\tfr
 > 7. Weather noise gives 10-day swings of tens of Sv and year-to-year changes of 15–19 Sv; a 20-year record is one or two "memory times" of the *fast* components only and a few per cent of the 1,000-year turnover, so a decadal slope of −0.9 Sv is inside the noise. It can show how the overturning works (its components, variability, response to winds) and gives a **baseline**.
 > 8. "The AMOC is very likely to weaken over the 21st century in all scenarios (high confidence in the decline, low confidence in how much); medium confidence that it will not collapse abruptly before 2100." A collapse would shift the tropical rain belt south, weaken the African and Asian monsoons, strengthen Southern Hemisphere monsoons and dry Europe.
 
+## Revision booklet cross-check
+
+> [!extra-beyond]+ 🔵 Extra (beyond): read the Southern Ocean return in thermal-wind terms
+> The tilted density field and the vertical shear of the Antarctic Circumpolar Current are related. With $z$ up, $y$ north and signed $f$, the zonal thermal-wind relation is $\partial_z u_g=(g/\rho_0 f)\partial_y\rho$. The sloping isopycnals connect deep water with the surface near Antarctica. Wind-driven upwelling, eddy compensation and interior mixing all contribute to the return; a steady geostrophic current does not itself climb a density surface.
+> [[earth-and-climate/climate/lecture-notes-slides/EC2113 Module 3 Revision Booklet - The Ocean's Ledger.pdf#page=13|revision booklet p. 13]]
+
+> [!verify] Check the turnover ruler before quoting a number
+> The booklet gives $1.3\times10^{18}$ m³ and $15$–$20$ Sv for a whole-ocean estimate. Their ratio is about **2,100–2,750 years**, rather than the booklet's $1,000$–$2,000$ years. Using a smaller participating volume or a larger exchange transport gives a shorter time. Use Joy’s order-of-magnitude framing and distinguish it from the Atlantic transport measured by RAPID.
+> [[earth-and-climate/climate/lecture-notes-slides/EC2113 Module 3 Revision Booklet - The Ocean's Ledger.pdf#page=12|revision booklet p. 12]]
+
 ## Provenance
 > [!provenance]- Source map for this chapter
 > | Topic | Source | Scope |

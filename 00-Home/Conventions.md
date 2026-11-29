@@ -53,7 +53,7 @@ Frontmatter mirrors this: `scope: [taught, extra-book, extra-beyond]`, `by: [arg
 
 ### How scope and instructor attribution work in TD2213
 
-Use [[TD2213 Taught Coverage]] for the confirmed OneNote assignments and page ranges. In thermodynamics, use **taught** for export-backed course content, **extra · book** for sourced material outside the taught coverage, and **extra · beyond** for original extensions, derivations or examples. Mirror the local scope chips in YAML and tags. Name the instructor in the by property and the corresponding src/arijit, src/arun or src/bhagwat tag. Cite the relevant pages in the syllabus callout. Shared topics can carry several instructors when the sources support it. Apply the Arun-overlap rule at topic or question level in the tutorial export. Independent SM chapters keep their self-study provenance.
+Use [[TD2213 Taught Coverage]] for the confirmed OneNote assignments and page ranges. In thermodynamics, use **taught** for export-backed course content, **extra · book** for sourced material outside the taught coverage, and **extra · beyond** for original extensions, derivations or examples. Mirror the local scope chips in YAML and tags. Name the instructor in the by property and the corresponding src/arijit, src/arun or src/bhagwat tag. Cite the relevant pages in the syllabus callout. Shared topics can carry several instructors when the sources support it. Treat the Arun–Bhagwat split as approximate where the exports overlap. Keep the taught scope and page citations explicit regardless of the attribution. Independent SM chapters keep their self-study provenance.
 
 ## 2. Note types and layout
 

@@ -188,6 +188,17 @@ Five quantities tracked through the module: **energy, momentum, mass, salt** (wh
 > **Concepts:** [[Bjerknes Feedback]] · [[Delayed Oscillator]] · [[Climate Anomaly]] · [[Low-Pass Filter]] · [[Ocean Carbon Sink and Airborne Fraction]] · [[Revelle Factor]] · [[Carbon Commitment]] · [[Thermocline and Pycnocline]]
 > **Other subjects:** [[Inorganic Chemistry - Course Map]] (carbonate equilibria, buffers) · [[Probability - Course Map]] (variance of a mean) · [[EE06 Eutrophication and Alternative Stable States]] (positive feedbacks and switches)
 
+## Revision booklet cross-check
+
+> [!extra-beyond]+ 🔵 Extra (beyond): read the two ENSO wave signs separately
+> In the delayed-oscillator schematic, an eastward downwelling Kelvin signal can deepen the eastern thermocline during growth. A westward Rossby signal and its reflected eastward upwelling Kelvin signal can later shoal it. The travel-time delay supplies a reversal mechanism in the model. Actual events vary in timing and cause, so these arrows do not set an ENSO calendar.
+> [[earth-and-climate/climate/lecture-notes-slides/EC2113 Module 3 Revision Booklet - The Ocean's Ledger.pdf#page=3|revision booklet pp. 3–4]] · [[earth-and-climate/climate/lecture-notes-slides/EC2113 Module 3 Revision Booklet - The Ocean's Ledger.pdf#page=12|revision booklet p. 12]]
+
+> [!extra-beyond]+ 🔵 Extra (beyond): exchange, dissolved carbon and the three pumps
+> Define flux into the ocean positive. Then $F_{\rm CO_2}=k_wK_0(p_{\rm CO_2,air}-p_{\rm CO_2,water})$, with gas transfer velocity $k_w$ and solubility $K_0$. Dissolved inorganic carbon is the sum of dissolved CO₂ (often including carbonic acid in the convention), bicarbonate and carbonate. A useful net buffering reaction is $\mathrm{CO_2(aq)+H_2O+CO_3^{2-}\rightleftharpoons 2HCO_3^-}$. A Revelle factor of 10 gives about a 1% DIC increase for a 10% equilibrium pCO₂ increase in a small-perturbation calculation at fixed temperature, salinity and alkalinity.
+> **Solubility pump:** cold water dissolves more CO₂ and circulation carries it to depth. **Soft-tissue pump:** organisms take up carbon near the surface and sinking organic material releases dissolved carbon at depth. **Carbonate counter-pump:** forming calcium carbonate removes one mole of DIC and two equivalents of alkalinity per mole and can raise surface pCO₂, partially offsetting the soft-tissue effect. The resulting air–sea flux also depends on circulation and biological conditions.
+> [[earth-and-climate/climate/lecture-notes-slides/EC2113 Module 3 Revision Booklet - The Ocean's Ledger.pdf#page=10|revision booklet p. 10]] · [[earth-and-climate/climate/lecture-notes-slides/EC2113 Module 3 Revision Booklet - The Ocean's Ledger.pdf#page=13|revision booklet p. 13]]
+
 ## Provenance
 > [!provenance]- Source map
 > | Topic | Source | Scope |

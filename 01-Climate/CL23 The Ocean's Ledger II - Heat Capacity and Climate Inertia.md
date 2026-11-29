@@ -200,6 +200,13 @@ A slab that only stores heat nets **zero over a year at every place**. The reana
 > 6. At periods shorter than 2πτ the kicks are not balanced by λT′, so $C\,dT'/dt\approx F'$ and the response ∝ 1/C: more depth ⇒ less fast variance. At periods longer than 2πτ the surface is in balance, $\lambda T'\approx F'$, and $C$ has dropped out: the variance of 100-year means depends on λ, which depth does not change. So depth moves the corner (the timescale), not the plateau (the size).
 > 7. The Arabian Sea: the large mixed-layer inertia means a persistent anomaly; Delhi is dominated by fast weather and seasons. Less sure when the ocean's depth changes through the year (20 m in April to 62 m in July), when upwelling and wind-driven advection move cold water in (the monsoon summer cooling 29.9 → 26.6 °C, not in the slab model) and El Niño-like feedbacks act (Joy's tutorial leaves these out).
 
+## Revision booklet cross-check
+
+> [!extra-beyond]+ 🔵 Extra (beyond): restore transport to the slab budget
+> For a slab of fixed thickness $h$ with no net horizontal volume divergence, the budget can be written $\rho c_p h\,\partial_t T=Q_{\rm net}-\nabla_h\cdot(\rho c_p h\,\mathbf uT)+Q_{\rm mix}$. Positive flux heats the water. The original one-point slab drops horizontal transport and represents the restoring contributions by a term proportional to $-T'$. Variable-depth layers additionally require a consistent treatment of entrainment and changing heat content.
+> Clear-water shortwave penetration in the booklet is of order tens of metres. Its infrared skin scales, one millimetre as an interface shorthand and tens of micrometres as an optical scale, are order-of-magnitude descriptions of different processes. Sensible and latent flux are exchanged at the air–sea interface.
+> [[earth-and-climate/climate/lecture-notes-slides/EC2113 Module 3 Revision Booklet - The Ocean's Ledger.pdf#page=2|revision booklet p. 2]] · [[earth-and-climate/climate/lecture-notes-slides/EC2113 Module 3 Revision Booklet - The Ocean's Ledger.pdf#page=8|revision booklet p. 8]] · [[earth-and-climate/climate/lecture-notes-slides/EC2113 Module 3 Revision Booklet - The Ocean's Ledger.pdf#page=11|revision booklet p. 11]]
+
 ## Provenance
 > [!provenance]- Source map for this chapter
 > | Topic | Source | Scope |

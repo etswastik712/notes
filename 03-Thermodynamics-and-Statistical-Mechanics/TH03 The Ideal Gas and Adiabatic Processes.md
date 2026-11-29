@@ -31,7 +31,7 @@ tags: [subject/thermo, type/chapter, taught, extra/book, extra/beyond, src/lectu
 > - §4 Rüchhardt’s method of measuring $\gamma$ and Zemansky’s parallel account in §5
 >
 > 🔵 **Extra · beyond** (my additions, labelled)
-> - §1–2 the general-$\gamma$ adiabats, work formula and numbers; §6 the dry adiabatic lapse rate and potential temperature, with their link to the climate chapters; the compression numbers for air
+> - The equivalent forms of the taught adiabat, the work formula and numbers; §6 the dry adiabatic lapse rate and potential temperature, with their link to the climate chapters; the compression numbers for air
 > - The air speeds in the taught piston example were recomputed here.
 
 > [!key] After this chapter you can
@@ -98,7 +98,11 @@ The **adiabatic** condition $\bar\mathrm dQ=0$ gives
 $$\frac{\mathrm dP}P+\frac53\frac{\mathrm dV}V=0\ \Longrightarrow\ \boxed{\ PV^\gamma=\text{const},\quad\gamma=\frac53\ }$$
 The adiabats are distinct from the isotherms ($PV=$ const) and steeper; two of each intersect to make a **Carnot cycle** ([[TH04 The Second Law Carnot Engines and Entropy]]). The assumption $E\propto T$ is not necessary: the lecture notes that adiabatics can be constructed for any $E(T)$ (and for any two-parameter system $E(J,x)$).
 
-> [!derivation] General $\gamma$ (🔵)
+> [!derivation] Compare slopes at the same state
+> The [[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=4|notebook, p. 4]] compares an isotherm and an adiabat through the same $(P,V)$. Differentiating $PV=\mathrm{const}$ gives $(\partial P/\partial V)_T=-P/V$. Differentiating $PV^\gamma=\mathrm{const}$ along the reversible adiabat gives $(\partial P/\partial V)_S=-\gamma P/V$ for constant $\gamma$. For an ideal gas with positive heat capacities, $\gamma>1$, so the adiabat is steeper in magnitude. These are the same two compressibilities used in the sound-speed calculation.
+
+> [!derivation] General $\gamma$ (taught)
+> [[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=3|Arijit, pp. 3–4]] gives the constant-heat-capacity adiabat. The other equivalent forms and work expression below are worked out here (🔵 extra · beyond).
 > With $\bar\mathrm dQ=C_V\mathrm dT+P\,\mathrm dV$ and $P=Nk_BT/V$: for $\bar\mathrm dQ=0$,
 > $$C_V\frac{\mathrm dT}T+Nk_B\frac{\mathrm dV}V=0\ \Rightarrow\ TV^{Nk_B/C_V}=\text{const}.$$
 > Since $Nk_B/C_V=(C_P-C_V)/C_V=\gamma-1$:

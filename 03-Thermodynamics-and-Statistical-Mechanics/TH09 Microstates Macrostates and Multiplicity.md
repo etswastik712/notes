@@ -279,6 +279,9 @@ With $N$ labelled particles and $M$ equally accessible levels, each particle ind
 > [!verify] Entropy of the most probable macrostate
 > The notebook's two-level $N=40$ calculation uses $\ln W_{\rm MPD}\simeq26.6$. The exact multiplicity gives $25.6494$. The corresponding full equiprobable ensemble has entropy $k_BN\ln M$. These two entropies have the same leading extensive term at fixed $M$ as $N$ grows.
 
+> [!example] Lecture comparison: keep the particle count fixed and open a third level
+> The [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=9|notebook, p. 9]] separately uses $N=10,30,60$ for two unrestricted levels. The log multiplicities at the most probable split are $5.529$, $18.860$ and $39.312$, respectively. For $N=60$, opening a third level changes the most probable occupation from $(30,30)$ to $(20,20,20)$. Thus $S_{\rm MPD}/k_B$ rises from $\ln\binom{60}{30}=39.312$ to $\ln[60!/(20!)^3]=61.621$. For the full ensembles the comparison is instead $60\ln 2$ versus $60\ln 3$.
+
 ### Question 3: total energy fixed at five quanta
 
 Write each occupation as $(n_0,\dots,n_4)$, with $\sum n_j=N$ and $\sum jn_j=5$. The table below lists the occupied *positive* levels as partitions of 5, with the remaining particles at level 0. Each column gives $N!/\prod_jn_j!$. A dash denotes a partition that requires more particles than are available.
@@ -314,12 +317,21 @@ The probabilities sum to 1 and $\sum_j jp_j=5/N$. All $W_{\rm total}$ microstate
 $$p_j=\frac{\binom{q-j+N-2}{N-2}}{\binom{q+N-1}{N-1}}\qquad (0\le j\le q,\ N\ge2).$$
 For $N=9$ and $q=7$, the total is $\binom{15}{7}=6435$. The canonical exponential comes from expanding the bath entropy in the subsystem energy, as in [[SM03 The Canonical Ensemble]].
 
+> [!example] Nine particles, seven quanta: 15 macrostates and 6,435 microstates
+> In the [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=11|notebook, pp. 11–12]], the positive-energy levels occupied are the integer partitions of seven. Group by $k$, the number of particles above level zero. For $k=1,\ldots,7$ there are $1,3,4,3,2,1,1$ occupation vectors, giving **15** in total. Independently, choosing which $k$ particles are excited and then assigning seven positive quanta to them gives $\binom9k\binom6{k-1}$ labelled microstates. The corresponding counts are $9,216,1260,2520,1890,504,36$, which sum to **6435**.
+
+> [!intuition] The exact finite-bath weights change their slope
+> Adjacent levels obey $p_{j+1}/p_j=(q-j)/(q-j+N-2)$. For this shell, the first two ratios are $1/2$ and $6/13$. A canonical geometric distribution uses a constant ratio $e^{-\beta\varepsilon}$. The finite bath gets depleted as more quanta go into the tagged particle. The adjacent-ratio check is 🔵 extra · beyond.
+
 In the notebook's two groups of ten two-level particles, redistributing six excitations from a $(2,4)$ split to $(3,3)$ increases the multiplicity of the specified split from $\binom{10}{2}\binom{10}{4}=9450$ to $\binom{10}{3}^2=14400$. The entropy gain between those macrostates is $k_B\ln(14400/9450)=0.4212\,k_B$. If all excitation splits are allowed, the full shell has $\binom{20}{6}=38760$ microstates.
 
 The same export uses a [[QM04 The Particle in a Box|particle in a box]] for translational energy. For a one-dimensional well of width $L$, $E_n=h^2n^2/(8mL^2)$ with $n\ge1$. In a two-dimensional rectangular box of sides $a,b$, separability gives $E_{n_x,n_y}=h^2(n_x^2/a^2+n_y^2/b^2)/(8m)$. For vibration in the [[QM05 The Harmonic Oscillator|harmonic approximation]], $E_n=(n+\tfrac12)h\nu$ with $n\ge0$. The notebook mentions rotational energy as a separate contribution. These spectra provide possible $\epsilon_j$ in $Z=\sum_j e^{-\beta\epsilon_j}$, with degeneracy included when summing by energy level. [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=13|Arun, p. 13]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=14|Arun, p. 14]]
 
 > [!example] Adding one quantum at a time
 > Arun’s three labelled particles in levels $0,\varepsilon,2\varepsilon,\ldots$ have $1$, $3$ and $6$ microstates at total energies $0,\varepsilon,2\varepsilon$. At $2\varepsilon$, there are three choices for assigning both quanta to one particle and three choices for assigning one quantum to each of two particles. This is [[Fixed-Energy Occupancy Counting]]. [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=14|Arun, p. 14]]
+
+> [!example] Start with two labelled boxes
+> For two labelled particles, the four assignments are $AA,AB,BA,BB$, where each letter is the box occupied by one particular particle. The two shapes, together and split, each have two assignments. For three labelled particles the corresponding shapes are $3+0$ and $2+1$, with $2$ and $6$ assignments. The split shape has probability $6/8$ when the eight assignments are equiprobable. See the [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=6|OneNote enumeration]] and the [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=26|parallel notebook, p. 26]].
 
 > [!example] Three labels, three boxes and the meaning of a distribution
 > Arun and Arijit group the $3^3=27$ assignments into shapes. All three in one box gives $3$ assignments. A $2+1$ split gives $3\times2\times3=18$ across all placements of the double and single occupancies. One in each box gives $3!=6$. For a **specified** occupation vector such as $(2,1,0)$ there are only $3$ assignments. The two counts answer different questions.
