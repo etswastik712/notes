@@ -57,6 +57,8 @@ Notes folder: intro-to-proofs/. Exam prep: [[intro-to-proofs/exam-prep]]. Their 
 - 2026-11-05: Batch 3 tutorial on 2026-11-06 is held together with Batch 1 in LHC 101 (not the usual Batch 3 room) ([Classroom](https://classroom.google.com/c/ODcxNTUyOTc2ODA3/p/ODk3Nzc0OTU5MTk0)).
 - 2026-11-17: Quiz 6 papers corrected. Batch 2 (Arun): collect from office A-426 on 2026-11-18, 3:30-4:30 PM ([Classroom](https://classroom.google.com/c/ODcxNTUyOTc2ODA3/p/ODk5OTg2MDU5NjI5)). Batch 3: collect from Room 403 on Thursday 2026-11-19, 3:00-3:40 PM ([Classroom](https://classroom.google.com/c/ODcxNTUyOTc2ODA3/p/ODkxMzMwNjc2NDYz)).
 - 2026-11-18: Batch 1: team quiz (Assignments 6-9) questions and solutions posted ([[intro-to-proofs/2026-11-18-team-quiz-assignments-6-9-with-solutions]]); quiz papers can be collected from office A-459 on 2026-11-18 6:00-6:30 PM or 2026-11-19 4:00-5:00 PM ([Classroom](https://classroom.google.com/c/ODcxNTUyOTc2ODA3/p/ODkxMzgyNzY5NTMy)). On 2026-11-19 the instructor added she is in the office till 6 PM for collection.
+- 2026-11-28: corrected papers viewing announced for 2026-11-29 at 2:00 PM on third floor, main building ([Classroom](https://classroom.google.com/c/ODcxNTUyOTc2ODA3/p/ODkzODM5NzA5MTAz)) (rescheduled, see 2026-11-29).
+- 2026-11-29: answer sheet viewing session rescheduled to Tuesday 2026-12-01 at 5:30 PM (venue to be confirmed on Tuesday) ([Classroom](https://classroom.google.com/c/ODcxNTUyOTc2ODA3/p/ODkzODQ2MDMwNjQy)).
 
 ## Concepts
 - [[zettel/well-ordering-principle]] Well-Ordering Principle
