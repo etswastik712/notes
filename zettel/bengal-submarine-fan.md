@@ -15,6 +15,7 @@ The world's largest underwater sediment accumulation fan, fed by Himalayan denud
 Source: l_fluvial, pp. 23–33
 
 <!-- kurooto:seen -->
+- used-in:: [[zettel/alluvial-river-diffusive-evolution]] — The sediment volume composing the Bengal Fan represents the terminal sink of denudational sediment fluxes transported and graded by upstream alluvial river systems
 ## Seen in
 - [[landscape-evolution/books/l-fluvial|l_fluvial]] pp. 23–33
 <!-- /kurooto:seen -->
