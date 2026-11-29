@@ -4,11 +4,16 @@ aliases: ["K", "thermodynamic equilibrium constant", "reaction quotient", "Delta
 subject: thermo
 type: concept
 scope: [taught, extra-book]
-by: [lecture-notes, book]
+by: [lecture-notes, book, arijit, bhagwat]
 status: draft
-tags: [subject/thermo, type/concept, taught, extra/book, src/lecture-notes, src/book, status/draft, quiz/thermo, quiz/th-tut1, quiz/th-tut2]
+tags: [subject/thermo, type/concept, taught, extra/book, src/lecture-notes, src/book, status/draft, quiz/thermo, quiz/th-tut1, quiz/th-tut2, src/arijit, src/bhagwat]
 ---
 # Equilibrium Constant
+
+> [!syllabus] Taught in TD2213
+> - **Arijit** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=15|post midsem thermo, pp. 15–18]]
+> - **Bhagwat** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Bhagwat.pdf#page=4|Bhagwat, pp. 4–5]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Bhagwat.pdf#page=5|Bhagwat, p. 5]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/tutorials.pdf#page=2|tutorials, p. 2]]
+> These pages establish the taught coverage. The other scope labels below apply to their corresponding examples and extensions.
 
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span>
 

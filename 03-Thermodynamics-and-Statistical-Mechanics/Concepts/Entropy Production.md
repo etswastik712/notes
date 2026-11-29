@@ -4,11 +4,16 @@ aliases: ["entropy generation", "irreversible entropy", "S_gen"]
 subject: thermo
 type: concept
 scope: [taught, extra-book]
-by: [lecture-notes, book]
+by: [lecture-notes, book, arijit, bhagwat]
 status: draft
-tags: [subject/thermo, type/concept, taught, extra/book, src/lecture-notes, src/book, status/draft, quiz/thermo, quiz/th-tut1]
+tags: [subject/thermo, type/concept, taught, extra/book, src/lecture-notes, src/book, status/draft, quiz/thermo, quiz/th-tut1, src/arijit, src/bhagwat]
 ---
 # Entropy Production
+
+> [!syllabus] Taught in TD2213
+> - **Arijit** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=3|Kardar, pp. 3–4]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=1|post midsem thermo, pp. 1–6]]
+> - **Bhagwat** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Bhagwat.pdf#page=1|Bhagwat, p. 1]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Bhagwat.pdf#page=1|Bhagwat, pp. 1–2]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/tutorials.pdf#page=1|tutorials, p. 1]]
+> These pages establish the taught coverage. The other scope labels below apply to their corresponding examples and extensions.
 
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span>
 

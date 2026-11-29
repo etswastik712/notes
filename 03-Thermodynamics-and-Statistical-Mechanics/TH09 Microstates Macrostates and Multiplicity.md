@@ -6,10 +6,10 @@ type: chapter
 chapter: 9
 part: IV
 scope: [taught, extra-book, extra-beyond]
-by: [lecture-notes, book, own-notes]
+by: [lecture-notes, book, own-notes, arijit, arun, bhagwat]
 status: draft
 prereq: ["[[TH04 The Second Law Carnot Engines and Entropy]]", "[[TH06 From Kinetic Theory to Statistical Mechanics]]", "[[TH08 Gibbs Energy Equilibrium Constants and Phase Boundaries]]"]
-tags: [subject/thermo, type/chapter, taught, extra/book, extra/beyond, src/lecture-notes, src/book, src/own-notes, status/draft, quiz/thermo, quiz/th-tut1, quiz/th-background, quiz/th-tut3]
+tags: [subject/thermo, type/chapter, taught, extra/book, extra/beyond, src/lecture-notes, src/book, src/own-notes, status/draft, quiz/thermo, quiz/th-tut1, quiz/th-background, quiz/th-tut3, src/arijit, src/arun, src/bhagwat]
 ---
 # TH09 · Microstates, Macrostates and Multiplicity
 
@@ -18,6 +18,11 @@ tags: [subject/thermo, type/chapter, taught, extra/book, extra/beyond, src/lectu
 <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span> <span class="scope-taught">taught · in syllabus where indicated</span>
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
+> **TD2213 taught coverage** · [[TD2213 Taught Coverage|Instructor and concept index]]
+> - **Arijit** · Phase space, microstates, statistics and Tutorial 3 counting. [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=24|post midsem thermo, pp. 24–28]]
+> - **Arun** · Phase space, microstates, labelled boxes and particle statistics · Most probable distribution, Stirling and fixed-energy counting · Equiprobable shells, stars and bars and tagged-particle probabilities · Box and oscillator spectra, Boltzmann weights, partition function and heat exchange · Tutorial 3 Q2–3, MPD and fixed-energy distributions · Tutorial 4, unrestricted and constrained occupancy, marginals and Boltzmann entropy. [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=4|arun, pp. 4–7]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=8|arun, pp. 8–10]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=11|arun, pp. 11–13]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=13|arun, pp. 13–15]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/tutorials.pdf#page=3|tutorials, p. 3]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/tutorials.pdf#page=4|tutorials, pp. 4–7]]
+> - **Bhagwat** · Tutorial 3 Q1, dice, independence and inclusion–exclusion · Tutorial 4, comparing Boltzmann and Gibbs entropies in a uniform shell. [[physics/thermodynamics-stat-mech/lecture-notes-slides/tutorials.pdf#page=3|tutorials, p. 3]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/tutorials.pdf#page=5|tutorials, pp. 5–7]]
+>
 > 🟢 **In syllabus (taught)**: Tutorials 3–4 on probability and microstates, plus the earlier pointers. MIT 8.333 Lecture 4 ends by saying that statistical mechanics must justify the laws, with $S=k_B\ln g$ and $g=1$ at $T=0$ ([[97dcd8dee3d3301cd7c27745b17b10b5_MIT8_333F13_Lec4.pdf#page=5|L4 §I.J, p.5]]); and [[TD2213_Tutorial1.pdf#page=1|Tutorial 1, Q4]] ("if body A is losing heat to body B, entropy generation will always be positive") is the thermodynamic statement whose *microscopic reason* is §4 here.
 >
 > - Tutorial 4 works through unrestricted occupancy, constrained microstates and Gibbs entropy.
@@ -242,7 +247,7 @@ each halving as the system doubles ($1/N$ convergence): the quantum distribution
 <!-- interactive:end -->
 
 ## TD2213 Tutorial 4: counting with and without an energy constraint
-<span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/tutorials.pdf#page=4|Tutorial 4, p. 4]], [[physics/thermodynamics-stat-mech/lecture-notes-slides/tutorials.pdf#page=5|Tutorial 4, p. 5]], [[physics/thermodynamics-stat-mech/lecture-notes-slides/tutorials.pdf#page=6|Tutorial 4, p. 6]] and [[physics/thermodynamics-stat-mech/lecture-notes-slides/tutorials.pdf#page=7|Tutorial 4, p. 7]] · questions in the notebook export, counts recomputed*
+<span class="scope-taught">taught</span> *Arun for occupancy and marginal counting · Bhagwat for the Gibbs-entropy comparison · [[physics/thermodynamics-stat-mech/lecture-notes-slides/tutorials.pdf#page=4|Tutorial 4, p. 4]], [[physics/thermodynamics-stat-mech/lecture-notes-slides/tutorials.pdf#page=5|Tutorial 4, p. 5]], [[physics/thermodynamics-stat-mech/lecture-notes-slides/tutorials.pdf#page=6|Tutorial 4, p. 6]] and [[physics/thermodynamics-stat-mech/lecture-notes-slides/tutorials.pdf#page=7|Tutorial 4, p. 7]] · questions in the notebook export, counts recomputed*
 
 ### Questions 1–2: unrestricted occupancy
 
@@ -283,14 +288,19 @@ For a randomly selected particle, $p_j=\sum_\alpha W_\alpha n_{j,\alpha}/(N W_{\
 
 The probabilities sum to 1 and $\sum_j jp_j=5/N$. All $W_{\rm total}$ microstates in the fixed-energy shell have probability $1/W_{\rm total}$, so the Gibbs sum gives exactly $k_B\ln W_{\rm total}$, equal to the Boltzmann entropy of that shell. The fixed-energy constraint couples particles: for $N=2$, a particle at level 1 forces the other to level 4. Adding a particle in level 0 preserves each previous assignment and makes new assignments possible, which explains the increase in entropy here. Compare [[SM02 Phase Space Liouville and the Microcanonical Ensemble]] and the [multiplicity visualisation](../Assets/interactive/sm_multiplicity.html) above.
 
-### Notebook extension: energy exchange and the finite bath
-<span class="scope-extra-beyond">extra · beyond</span> *Arun notebook, pp. 11–15 · finite-bath derivation and checks*
+### Arun’s lecture examples: energy exchange and the finite bath
+<span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=11|Arun, p. 11]]–15 · <span class="scope-extra-beyond">extra · beyond</span> *exact checks and the unrestricted shell count*
 
 [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=11|Arun notebook, p. 11]], [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=12|Arun notebook, p. 12]], [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=13|Arun notebook, p. 13]] and [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=15|Arun notebook, p. 15]] extend the same argument. With $N$ labelled oscillators and $q$ quanta, a tagged oscillator at level $j$ leaves $q-j$ quanta for $N-1$ oscillators. Thus
 $$p_j=\frac{\binom{q-j+N-2}{N-2}}{\binom{q+N-1}{N-1}}\qquad (0\le j\le q,\ N\ge2).$$
 For $N=9$ and $q=7$, the total is $\binom{15}{7}=6435$. The canonical exponential comes from expanding the bath entropy in the subsystem energy, as in [[SM03 The Canonical Ensemble]].
 
 In the notebook's two groups of ten two-level particles, redistributing six excitations from a $(2,4)$ split to $(3,3)$ increases the multiplicity of the specified split from $\binom{10}{2}\binom{10}{4}=9450$ to $\binom{10}{3}^2=14400$. The entropy gain between those macrostates is $k_B\ln(14400/9450)=0.4212\,k_B$. If all excitation splits are allowed, the full shell has $\binom{20}{6}=38760$ microstates.
+
+The same export uses a particle in a box for translational energy. For a one-dimensional well of width $L$, $E_n=h^2n^2/(8mL^2)$ with $n\ge1$. In a two-dimensional rectangular box of sides $a,b$, separability gives $E_{n_x,n_y}=h^2(n_x^2/a^2+n_y^2/b^2)/(8m)$. For vibration in the harmonic approximation, $E_n=(n+\tfrac12)h\nu$ with $n\ge0$. The notebook mentions rotational energy as a separate contribution. These spectra provide possible $\epsilon_j$ in $Z=\sum_j e^{-\beta\epsilon_j}$, with degeneracy included when summing by energy level. [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=13|Arun, p. 13]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=14|Arun, p. 14]]
+
+> [!example] Adding one quantum at a time
+> Arun’s three labelled particles in levels $0,\varepsilon,2\varepsilon,\ldots$ have $1$, $3$ and $6$ microstates at total energies $0,\varepsilon,2\varepsilon$. At $2\varepsilon$, there are three choices for assigning both quanta to one particle and three choices for assigning one quantum to each of two particles. This is [[Fixed-Energy Occupancy Counting]]. [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=14|Arun, p. 14]]
 
 > [!verify] Fermionic counting in the notebook
 > [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=6|Arun notebook, p. 6]] and the following page give seven for three identical fermions in three distinct boxes. If each box represents one single-particle state, there is one allowed occupation, $(1,1,1)$. A different count would require additional states, such as a specified spin degeneracy. The distinguishable and bosonic totals are $27$ and $10$ under the same three-state assumption.
@@ -299,7 +309,7 @@ In the notebook's two groups of ten two-level particles, redistributing six exci
 > [!connection] How TH09 connects
 > **Builds on:** [[TH04 The Second Law Carnot Engines and Entropy]] (entropy, lost work), [[TH06 From Kinetic Theory to Statistical Mechanics]] (§5: $S=k_B\ln\Omega$, Sackur–Tetrode), [[TH08 Gibbs Energy Equilibrium Constants and Phase Boundaries]] (entropy generation, $\Delta S_{\rm univ}=-\Delta G/T$).
 > **Leads to:** [[SM01 Probability Large Numbers and Information]] (Stirling, the saddle point and large deviations that make the peaks sharp, Shannon entropy), [[SM02 Phase Space Liouville and the Microcanonical Ensemble]] (the rigorous version: Liouville, ergodicity, $\Omega(E,V,N)$, Gibbs paradox, Einstein solids), [[SM03 The Canonical Ensemble]] (contact with a bath), [[SM06 Entropy Information and the Arrow of Time]] (five entropies, Landauer, the Past Hypothesis), [[SM08 Quantum Ensembles and Identical Particles]] (counting for bosons and fermions).
-> **Concepts:** [[Microstate]] · [[Macrostate]] · [[Multiplicity]] · [[Fundamental Postulate of Statistical Mechanics]] · [[Accessible States]] · [[Two-State System]] · [[Method of the Most Probable Distribution]] · [[Statistical Temperature]] · [[Einstein Solid]] · [[Boltzmann Entropy]] · [[Statistical Entropy]] · [[Microcanonical Ensemble]] · [[Binomial Distribution]]
+> **Concepts:** [[Microstate]] · [[Macrostate]] · [[Multiplicity]] · [[Fundamental Postulate of Statistical Mechanics]] · [[Accessible States]] · [[Two-State System]] · [[Method of the Most Probable Distribution]] · [[Statistical Temperature]] · [[Einstein Solid]] · [[Boltzmann Entropy]] · [[Statistical Entropy]] · [[Microcanonical Ensemble]] · [[Binomial Distribution]] · [[Probability Rules for Microstate Counting]] · [[Fixed-Energy Occupancy Counting]]
 > **Other subjects:** [[Binomial Distribution]] and [[Central Limit Theorem]] (Probability: the macrostate peaks are binomial and Gaussian), [[Random Walk]] (Probability), [[Quantum Mechanics - Course Map|Quantum Mechanics]] (energy eigenstates as microstates).
 
 ## Summary

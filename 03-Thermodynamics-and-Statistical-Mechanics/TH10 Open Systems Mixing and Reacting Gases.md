@@ -6,21 +6,25 @@ type: chapter
 chapter: 10
 part: IV
 scope: [taught, extra-beyond]
-by: [lecture-notes, own-notes]
+by: [lecture-notes, own-notes, arijit, bhagwat]
 status: draft
 prereq: ["[[TH02 Work Heat and the First Law]]", "[[TH04 The Second Law Carnot Engines and Entropy]]", "[[TH05 Potentials Maxwell Relations Stability and the Third Law]]", "[[TH08 Gibbs Energy Equilibrium Constants and Phase Boundaries]]"]
-tags: [subject/thermo, type/chapter, taught, extra/beyond, src/lecture-notes, src/own-notes, status/draft, quiz/thermo, quiz/th-background]
+tags: [subject/thermo, type/chapter, taught, extra/beyond, src/lecture-notes, src/own-notes, status/draft, quiz/thermo, quiz/th-background, src/arijit, src/bhagwat]
 ---
 # TH10 · Open Systems, Mixing and Reacting Gases
 
 ◀ [[TH09 Microstates Macrostates and Multiplicity]] · [[Thermodynamics and Statistical Mechanics - Course Map|Course Map]] · [[TH08 Gibbs Energy Equilibrium Constants and Phase Boundaries]] ▶
 
-<span class="scope-taught">taught · in syllabus (class notes of a classmate)</span> <span class="scope-extra-beyond">extra · beyond</span>
+<span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-beyond">extra · beyond</span>
 
-> [!warning] Scope of this chapter
-> **Added 2026-11-12.** New sources, all student notes of the post-midsem lectures (the instructor's own slides are **not** in the folder, so the "taught" tag is inferred from the notes' content and the course context): **[[Bhagwat.pdf]]** (5 pp., a clean typed-on-tablet version), **[[post midsem thermo.pdf]]** (28 pp., phone photographs of the handwritten notebook that Bhagwat's pages were made from; many pages are rotated, read at low resolution) and **[[Kardar - bhagwat.pdf]]** (4 pp., generalised work, extensivity, Maxwell relations). I compared them with TH01–TH09: **Maxwell relations, $\mathrm dG=V\mathrm dP-S\mathrm dT$, Gibbs–Duhem, the ideal-gas chemical potential, $\Delta G^\circ=-RT\ln K$, Gibbs–Helmholtz, van 't Hoff and Clausius–Clapeyron are already in TH05 and TH08** (not repeated; one new remark on $(\partial\mu/\partial P)_T=V/N$ was added to TH05). **Not in the vault, and the content of this chapter:** (i) the **open-system energy and entropy balances** (the notes' "big equation"), (ii) the **thermodynamics of mixing ideal gases** ($\Delta S_i=-n_iR\ln x_i$, $\Delta G_{\rm mix}=RT\sum n_i\ln x_i$, $\Delta H_{\rm mix}=0$), (iii) **reacting ideal-gas mixtures**: the extent of reaction, mole fractions as functions of $\varepsilon$, $K=\prod(x_iP/P^\circ)^{\nu_i}$ and the **pressure and inert-gas dependence of the equilibrium composition**. New chapter under the new-material rule. The worked examples (heater, throttle, tank filling, equilibrium compositions) are mine; the numbers were checked in `scripts/th10_numbers.py`.
+> [!info] Scope of this chapter
+> Bhagwat’s OneNote export and Arijit’s post-midsem photographs are taught sources. The additional model assumptions, original worked examples and multistream generalisation carry local scope labels. See [[TD2213 Taught Coverage]].
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
+> **TD2213 taught coverage** · [[TD2213 Taught Coverage|Instructor and concept index]]
+> - **Arijit** · Control-volume balances, entropy generation, state postulate and potential minima · Ideal-gas mixing, partial pressure and partial molar Gibbs energy · Reacting mixtures, pressure dependence, water-gas shift and rate versus yield. [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=1|post midsem thermo, pp. 1–6]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=12|post midsem thermo, pp. 12–14]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=15|post midsem thermo, pp. 15–18]]
+> - **Bhagwat** · Open-system energy and entropy balances and closed-system limits · Liquid–vapour equilibrium, Clapeyron, measurable variables and Maxwell relations · Ideal-gas mixing, partial pressures and partial molar Gibbs energy · Extent, reaction quotient and pressure effects. [[physics/thermodynamics-stat-mech/lecture-notes-slides/Bhagwat.pdf#page=1|Bhagwat, pp. 1–2]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Bhagwat.pdf#page=2|Bhagwat, pp. 2–3]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Bhagwat.pdf#page=3|Bhagwat, pp. 3–4]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Bhagwat.pdf#page=4|Bhagwat, pp. 4–5]]
+>
 > 🟢 **In syllabus (taught: Bhagwat / post-midsem notes)**
 > - §1 what defines a system (boundaries), measurable versus conceptual variables, the state postulate; §2 the **open-system energy balance** and its closed, no-work special cases; §3 the **entropy balance** $\dot S^{\rm t}_{\rm gen}$ and the Gibbs-energy criterion; §4 **mixing** of ideal gases; §5 **reacting systems**: extent, $K$, pressure dependence; §6 the liquid–vapour direction argument
 >
@@ -40,7 +44,7 @@ tags: [subject/thermo, type/chapter, taught, extra/beyond, src/lecture-notes, sr
 *A: entropy and Gibbs energy of mixing of two ideal gases against the mole fraction; the maximum is $R\ln2$ at $x=\tfrac12$ and $\Delta G_{\rm mix}=-T\Delta S_{\rm mix}$ at 298.15 K (§4). B: $[G(\varepsilon)-G(0)]/RT$ for $\mathrm{SO_2}+\tfrac12\mathrm{O_2}\rightleftharpoons\mathrm{SO_3}$ with $K=10$ (illustrative) at 0.1, 1 and 10 bar; the minima are at $\varepsilon=0.571,\ 0.764,\ 0.882$ (§5). C: equilibrium extent against pressure for $\Sigma\nu=-\tfrac12,\ 0,\ +1$ (§5). Numbers: `scripts/th10_numbers.py`; `scripts/fig_th10.py`.*
 
 ## 1. Systems, boundaries and variables
-<span class="scope-taught">taught</span> *Source: [[Bhagwat.pdf#page=1|Bhagwat p. 1]]; [[post midsem thermo.pdf#page=6|post-midsem notebook p. 6]] (state postulate)*
+<span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Bhagwat.pdf#page=1|Bhagwat, p. 1]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=6|Arijit, post-midsem p. 6]]*
 
 - **The boundary defines the system.** *No heat exchange* $\Rightarrow$ **adiabatic**; *no matter exchange* $\Rightarrow$ **closed**; *neither heat, work nor matter* $\Rightarrow$ **isolated**. A system that exchanges matter is **open**.
 - **Notation of the notes.** A superscript **t** means *total* (an extensive quantity, = number of moles times the molar value, e.g. $U^{\rm t}=nU$) and a **dot** means a rate $\mathrm d/\mathrm dt$; $\dot n$ is the *net* molar flow rate into the system.
@@ -49,7 +53,7 @@ tags: [subject/thermo, type/chapter, taught, extra/beyond, src/lecture-notes, sr
 - **State postulate.** For a single-phase pure substance, fixing **two intensive properties** fixes all the others (the notebook's statement; it is the Gibbs phase rule for one component and one phase, $F=C-\Phi+2=2$).
 
 ## 2. The big equation: the energy balance of an open system
-<span class="scope-taught">taught</span> *Source: [[Bhagwat.pdf#page=1|Bhagwat p. 1]]; [[post midsem thermo.pdf#page=1|post-midsem notebook pp. 1–2]]* · <span class="scope-extra-beyond">extra · beyond</span> *multi-stream and steady-flow forms, examples*
+<span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Bhagwat.pdf#page=1|Bhagwat, p. 1]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=1|Arijit, post-midsem p. 1]]–2* · <span class="scope-extra-beyond">extra · beyond</span> *multi-stream and steady-flow forms, examples*
 
 $$\boxed{\ \frac{\mathrm dU^{\rm t}}{\mathrm dt}=\dot Q-P\frac{\mathrm dV^{\rm t}}{\mathrm dt}+\dot n\,(U+PV)+\dot W\ }$$
 
@@ -68,7 +72,7 @@ Because $U+PV=H$, the matter term is $\dot n\,H$: "as if the material did not ta
 - 🔵 **Steady flow** ($\mathrm dU^{\rm t}/\mathrm dt=\mathrm dV^{\rm t}/\mathrm dt=0$): $\ \sum_{\rm in}\dot nH-\sum_{\rm out}\dot nH+\dot Q+\dot W=0$: an **enthalpy balance** (the open-system face of $H$ in [[TH07 Enthalpy Thermochemistry and Calorimetry]]).
 
 ## 3. The entropy balance and entropy generation
-<span class="scope-taught">taught</span> *Source: [[Bhagwat.pdf#page=1|Bhagwat pp. 1–2]]; [[post midsem thermo.pdf#page=3|post-midsem notebook pp. 3–5]]*
+<span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Bhagwat.pdf#page=1|Bhagwat, p. 1]]–2 · [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=3|Arijit, post-midsem p. 3]]–5*
 
 $$\boxed{\ \frac{\mathrm dS^{\rm t}}{\mathrm dt}=\frac{\dot Q}{T}+\dot n\,S+\dot S^{\rm t}_{\rm gen}\ }$$
 Entropy enters with the heat (at the boundary temperature $T$) and with the matter ($S$ per mole) and is **generated inside** by irreversible processes: $\dot S^{\rm t}_{\rm gen}\ge0$, $=0$ for a reversible process (the second law). A reversible heat transfer ($\Delta T\to0$) generates none; my reading of the notebook's remark (partly illegible): *entropy is also generated in any spontaneous process whenever a finite temperature difference $\Delta T$ exists.* "More $T$ difference, more entropy gained or lost for the same $\dot Q$": the entropy generated by heat flow is $\dot Q\,(1/T_B-1/T_A)$ ([[TH08 Gibbs Energy Equilibrium Constants and Phase Boundaries]] §2).
@@ -90,7 +94,7 @@ The notebook's reading: if this is **positive** the process is **spontaneous** (
 > Diatomic gas ($\gamma=7/5$) from a 300 K line ends at **420 K**; a monatomic gas ($\gamma=5/3$) at **500 K** ("the flow work $PV$ of the gas pushed in is turned into internal energy"). If filling stops when the tank pressure equals the line's, the entropy generated per mole admitted is $C_p\ln\gamma=9.79$ J mol$^{-1}$K$^{-1}$ (diatomic). *Check:* $C_vT_f=8730.2=C_pT_{\rm line}$ J mol$^{-1}$.
 
 ## 4. Mixing of ideal gases
-<span class="scope-taught">taught</span> *Source: [[Bhagwat.pdf#page=3|Bhagwat pp. 3–4]]* · <span class="scope-extra-beyond">extra · beyond</span> *numbers, $N$ components, the work to separate air*
+<span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Bhagwat.pdf#page=3|Bhagwat, p. 3]]–4 · [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=12|Arijit, post-midsem p. 12]]–14* · <span class="scope-extra-beyond">extra · beyond</span> *numbers, $N$ components, the work to separate air*
 
 For an **ideal gas** the enthalpy does not change on mixing, but $S$, $G$ and $A$ do. Take gas A ($n_A$, $P$, $T$) and gas B ($n_B$, $P$, $T$) and let them mix at the same $P$ and $T$; the mixture has $n=n_A+n_B$ and mole fractions $x_i=n_i/n$.
 
@@ -120,7 +124,7 @@ which is the ideal-gas chemical potential of TH05 with $P_i=x_iP$.
 > $\Delta S_{\rm mix}=-R\sum n_i\ln x_i$ holds when the species can be told apart; "mixing" two samples of the **same** gas gives $\Delta S=0$. That discontinuity is the **Gibbs paradox** ([[Gibbs Paradox]]; [[SM06 Entropy Information and the Arrow of Time]] §2).
 
 ## 5. Reacting systems and the pressure dependence of equilibrium
-<span class="scope-taught">taught</span> *Source: [[Bhagwat.pdf#page=4|Bhagwat pp. 4–5]] (the notebook's reacting-systems pages 15–18 are the second source)* · <span class="scope-extra-beyond">extra · beyond</span> *the closed forms, the tables, inert gas, $\Delta\nu=0,+1$*
+<span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Bhagwat.pdf#page=4|Bhagwat, p. 4]]–5 · [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=15|Arijit, post-midsem p. 15]]–18* · <span class="scope-extra-beyond">extra · beyond</span> *the closed forms, the tables, inert gas, $\Delta\nu=0,+1$*
 
 In a **closed** system a chemical reaction need not go to completion ("limiting reagent", or, even with exact stoichiometric amounts, equilibrium sets in). Describe it by the **extent of reaction** $\varepsilon$ (mol): for $\sum_i\nu_iA_i=0$ ($\nu_i<0$ reactants, $>0$ products)
 $$n_i=n_i^0+\nu_i\varepsilon,\qquad\mathrm dn_i=\nu_i\,\mathrm d\varepsilon,\qquad x_i=\frac{n_i^0+\nu_i\varepsilon}{\sum_jn_j^0+\varepsilon\sum_j\nu_j}.$$
@@ -160,7 +164,7 @@ $$\boxed{K=\prod_i\Big(\frac{x_iP}{P^\circ}\Big)^{\nu_i}=\Big[\prod_ix_i^{\nu_i}
 *The interactive tool for this section (reaction, $K$, $P$, inert gas; $G(\varepsilon)$ and $\varepsilon_{\rm eq}$ against $P$) is embedded before the chapter summary.*
 
 ## 6. Liquid–vapour equilibrium as a minimum of $G$
-<span class="scope-taught">taught</span> *Source: [[Bhagwat.pdf#page=2|Bhagwat p. 2]]*
+<span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Bhagwat.pdf#page=2|Bhagwat, p. 2]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=6|Arijit, post-midsem p. 6]]–8*
 
 A closed vessel holds liquid and vapour at fixed $T,P$: $G^{\rm t}=n^vG^v+n^lG^l$ with $n^v+n^l$ constant, so $\mathrm dn^l=-\mathrm dn^v$. At fixed $T,P$ the molar $G^v,G^l$ are **intensive** and do not change, hence
 $$\mathrm dG^{\rm t}=(G^v-G^l)\,\mathrm dn^v.$$
@@ -182,7 +186,7 @@ If $G^v<G^l$ then $\mathrm dG^{\rm t}<0$ requires $\mathrm dn^v>0$: **the liquid
 > [!connection] How TH10 connects
 > **Builds on:** [[TH02 Work Heat and the First Law]] (first law, $H=U+PV$), [[TH04 The Second Law Carnot Engines and Entropy]] (entropy, Clausius inequality), [[TH05 Potentials Maxwell Relations Stability and the Third Law]] ($G$, $\mu$, the ideal-gas chemical potential, Maxwell relation used in §4), [[TH07 Enthalpy Thermochemistry and Calorimetry]] (the steady-flow enthalpy balance), [[TH08 Gibbs Energy Equilibrium Constants and Phase Boundaries]] ($K$, entropy generation, van 't Hoff, Clausius–Clapeyron).
 > **Leads to:** [[TH09 Microstates Macrostates and Multiplicity]] (the microscopic reason for $\Delta S_{\rm mix}$: more arrangements), [[SM05 The Grand Canonical Ensemble and Chemical Equilibrium]] ($K$ from partition functions, the Saha equation), [[SM06 Entropy Information and the Arrow of Time]] (mixing entropy as available work, the Gibbs paradox), chemical engineering (steady-flow balances: turbines, compressors, heat exchangers, reactors).
-> **Concepts:** [[Open System Energy Balance]] · [[Entropy of Mixing of Ideal Gases]] · [[Extent of Reaction]] · [[Pressure Dependence of Chemical Equilibrium]] · [[Entropy Production]] · [[Chemical Potential]] · [[Equilibrium Constant]] · [[Gibbs Free Energy]] · [[Law of Mass Action]] · [[Gibbs Paradox]]
+> **Concepts:** [[Open System Energy Balance]] · [[Entropy of Mixing of Ideal Gases]] · [[Extent of Reaction]] · [[Pressure Dependence of Chemical Equilibrium]] · [[Entropy Production]] · [[Chemical Potential]] · [[Equilibrium Constant]] · [[Gibbs Free Energy]] · [[Law of Mass Action]] · [[Gibbs Paradox]] · [[Thermodynamic System Boundaries]] · [[Open System Entropy Balance]] · [[Thermodynamic State Postulate]] · [[Liquid–Vapour Equilibrium]] · [[Gibbs Energy of Ideal Gas Mixing]] · [[Dalton’s Law of Partial Pressures]] · [[Reaction Quotient]]
 > **Other subjects:** [[Climate - Course Map|Climate]] (a flow balance of heat and moisture through an air parcel is the open-system equation; the Clausius–Clapeyron derivation of §6 is the one used in [[CL05 Thermodynamic State of the Atmosphere]]), [[Inorganic Chemistry - Course Map|Inorganic Chemistry]] (equilibrium constants and reaction quotients, $\Delta G=-nFE$), [[Ecology and Evolution - Course Map|Ecology and Evolution]] (mass balances of nutrients through a lake, the same "in minus out equals accumulation").
 
 ## Summary
@@ -224,11 +228,11 @@ If $G^v<G^l$ then $\mathrm dG^{\rm t}<0$ requires $\mathrm dn^v>0$: **the liquid
 > [!provenance]- Source map for this chapter
 > | Topic | Source | Scope |
 > |---|---|---|
-> | boundaries, measurable versus conceptual variables, the big equation and its special cases, the entropy balance and $\dot S_{\rm gen}$, the Gibbs-energy form, liquid–vapour direction, Clausius–Clapeyron, mixing ($\Delta S_i=-n_iR\ln x_i$, $\Delta H=0$), reacting systems (extent, $\sum\nu_i\mu_i$, $K$ and its pressure dependence), Gibbs–Helmholtz and van 't Hoff | [[Bhagwat.pdf]] (5 pp., all read page by page this session); the photographed originals [[post midsem thermo.pdf]] (28 pp.; **all 28 pages read** in a second pass, rotated and often upside-down: pp. 1–6 the big equation, entropy balance, Helmholtz/Gibbs and the liquid–vapour argument; pp. 7–8 Clausius–Clapeyron; pp. 9–11 the four main equations and the Maxwell relations (TH05); pp. 12–14 mixing of gases; pp. 15–18 reacting systems; p. 19 Gibbs–Helmholtz; p. 20 endo/exothermic diagram; pp. 21–24 Hess, Kirchhoff, calorimetry and the start of microstates ([[TH07 Enthalpy Thermochemistry and Calorimetry]]); pp. 25–28 microstate counting and the Tutorial 3 solutions ([[TH09 Microstates Macrostates and Multiplicity]])) | taught (class notes, inferred) |
-> | state postulate | [[post midsem thermo.pdf#page=6\|post-midsem notebook p. 6]] (read at low resolution) | taught (class notes, inferred) |
+> | boundaries, measurable versus conceptual variables, the big equation and its special cases, the entropy balance and $\dot S_{\rm gen}$, the Gibbs-energy form, liquid–vapour direction, Clausius–Clapeyron, mixing ($\Delta S_i=-n_iR\ln x_i$, $\Delta H=0$), reacting systems (extent, $\sum\nu_i\mu_i$, $K$ and its pressure dependence), Gibbs–Helmholtz and van 't Hoff | [[Bhagwat.pdf]] (5 pp., all read page by page this session); Arijit’s parallel photographs [[post midsem thermo.pdf]] (28 pp.; **all 28 pages read** in a second pass, rotated and often upside-down: pp. 1–6 the big equation, entropy balance, Helmholtz/Gibbs and the liquid–vapour argument; pp. 7–8 Clausius–Clapeyron; pp. 9–11 the four main equations and the Maxwell relations (TH05); pp. 12–14 mixing of gases; pp. 15–18 reacting systems; p. 19 Gibbs–Helmholtz; p. 20 endo/exothermic diagram; pp. 21–24 Hess, Kirchhoff, calorimetry and the start of microstates ([[TH07 Enthalpy Thermochemistry and Calorimetry]]); pp. 25–28 microstate counting and the Tutorial 3 solutions ([[TH09 Microstates Macrostates and Multiplicity]])) | taught (Bhagwat and Arijit) |
+> | state postulate | [[post midsem thermo.pdf#page=6\|post-midsem notebook p. 6]] (read at low resolution) | taught (Arijit) |
 > | multi-stream and steady-flow forms, heater, throttle, tank-filling examples, numbers for mixing, closed forms and tables for the reactions, inert gas at constant $P$ and $V$, interior minimum, Practice | derived here; `scripts/th10_numbers.py`, `scripts/fig_th10.py`, tool `th_reacting_equilibrium` | extra/beyond |
 >
-> **Flags.** (1) The "taught" label is inferred: all three PDFs are a classmate's notes. (2) The notebook photographs are rotated and small; the typed Bhagwat pages were the primary reading and the photographs the cross-check; the notebook's extra examples (water-gas shift, mixing of 80/20 N$_2$/O$_2$, Haber remark, 0.7 atm boiling point) were read from pp. 8, 12–18. (3) $K=10$, $0.15$ and $50$ are **illustrative**, not measured equilibrium constants (the notes give none). (4) $C_p=\tfrac72R$ and $\gamma=\tfrac75,\tfrac53$ are the ideal-gas values; no data table was consulted. (5) The notes' steady-state forms for several streams are my generalisation of their single-stream equation.
+> **Flags.** (1) The source attributions follow [[TD2213 Taught Coverage]]. (2) The notebook photographs are rotated and small; the typed Bhagwat pages were the primary reading and the photographs the cross-check; the notebook's extra examples (water-gas shift, mixing of 80/20 N$_2$/O$_2$, Haber remark, 0.7 atm boiling point) were read from pp. 8, 12–18. (3) $K=10$, $0.15$ and $50$ are **illustrative**, not measured equilibrium constants (the notes give none). (4) $C_p=\tfrac72R$ and $\gamma=\tfrac75,\tfrac53$ are the ideal-gas values; no data table was consulted. (5) The notes' steady-state forms for several streams are my generalisation of their single-stream equation.
 
 **References.** No book was consulted for this chapter; every formula comes from the class notes above or is derived here and checked numerically. Background: [[TH08 Gibbs Energy Equilibrium Constants and Phase Boundaries]] cites Schroeder §5.1–5.3 and §5.6 for the same equilibrium material.
 

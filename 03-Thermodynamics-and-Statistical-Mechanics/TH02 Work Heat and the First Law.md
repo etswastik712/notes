@@ -6,10 +6,10 @@ type: chapter
 chapter: 2
 part: I
 scope: [taught, extra-book, extra-beyond]
-by: [lecture-notes]
+by: [lecture-notes, arijit]
 status: draft
 prereq: ["[[TH01 Temperature and the Zeroth Law]]"]
-tags: [subject/thermo, type/chapter, taught, extra/book, extra/beyond, src/lecture-notes, src/book, src/own-notes, status/draft, quiz/thermo, quiz/th-background]
+tags: [subject/thermo, type/chapter, taught, extra/book, extra/beyond, src/lecture-notes, src/book, src/own-notes, status/draft, quiz/thermo, quiz/th-background, src/arijit]
 ---
 # TH02 · Work, Heat and the First Law
 
@@ -18,7 +18,10 @@ tags: [subject/thermo, type/chapter, taught, extra/book, extra/beyond, src/lectu
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
-> 🟢 **In syllabus (taught)**: [[0d0ec730e8e02ed0399d39ff05054a72_MIT8_333F13_Lec1.pdf|MIT 8.333 Lecture 1]] §I.C (PDF pp.4–6): the first law, quasi-static work, generalised forces and displacements, Joule's free expansion, response functions, $C_P-C_V$.
+> **TD2213 taught coverage** · [[TD2213 Taught Coverage|Instructor and concept index]]
+> - **Arijit** · Adiabatic definition of energy, work, heat and generalised coordinates · Quasi-static boundary work and adiabatic definition of internal energy. [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=1|Kardar, p. 1]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=1|notes, pp. 1–2]]
+>
+> 🟢 **In syllabus (taught)** · Arijit and Bhagwat teach the first-law and generalised-work material referenced above. Arijit’s exports also cover Joule expansion and heat capacities.
 > - §1 quasi-static processes; generalised force and displacement (L1 §I.C, Table 1)
 > - §2 **sign conventions** (the lecture counts work added to the system)
 > - §3 the first law: adiabatic work defines $E$; heat as the remainder; inexact differentials
@@ -54,7 +57,7 @@ flowchart LR
 *Concept map: how the ideas of this chapter depend on each other (read left to right; every box is a section).*
 
 ## 1. Quasi-static processes and generalised work
-<span class="scope-taught">taught</span> *L1 §I.C ([[0d0ec730e8e02ed0399d39ff05054a72_MIT8_333F13_Lec1.pdf#page=4|pp.4–5]])*
+<span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=1|Arijit, Kardar p. 1]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=1|Arijit, August notebook p. 1]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar - bhagwat.pdf#page=1|Bhagwat, Kardar p. 1]]*
 
 > [!intuition] Work is organised energy transfer, heat is disorganised
 > Pushing a piston moves *all* molecules in step (work). Warming through a wall nudges molecules at random (heat). Both move energy; only the first can lift a weight.
@@ -74,7 +77,7 @@ $$\bar\mathrm dW=\sum_iJ_i\,\mathrm dx_i .$$
 *Table TH2.1 (L1 Table 1).* The displacement is usually **extensive**, the force **intensive**. Pressure is calculated from the force the *system* exerts on the walls, opposite to the force on a spring; that is the origin of the **minus sign** in hydrostatic work, $\bar\mathrm dW=-P\,\mathrm dV$.
 
 ## 2. Sign conventions: read this twice
-<span class="scope-taught">taught</span> *L1 ([[0d0ec730e8e02ed0399d39ff05054a72_MIT8_333F13_Lec1.pdf#page=4|p.4]]); the Zemansky/climate convention for comparison*
+<span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=1|Arijit, Kardar p. 1]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=2|Arijit, August notebook p. 2]]*
 
 > [!intuition] Pick a sign convention and say it out loud
 > $\Delta U=Q-W$ ($W$ done *by* the system) is the convention of these notes and the engines chapter; $\Delta U=Q+W$ is the convention of the climate and chemistry texts. They describe the same energy bookkeeping; mixing them is the commonest error.
@@ -90,7 +93,7 @@ $$\bar\mathrm dW=\sum_iJ_i\,\mathrm dx_i .$$
 > The two conventions describe the same experiment; only the sign of the symbol $W$ differs. A gas that expands against its surroundings does $+500$ J of work **by** it ($W_{\rm Zem}=+500$ J) and has $W_{\rm MIT}=-500$ J done **on** it. Always state which you use. In this note set, TH02–TH05 use the **MIT** convention $\mathrm dE=\bar\mathrm dQ+\bar\mathrm dW$, with $\bar\mathrm dW=-P\mathrm dV$, and **say so** when quoting a "work by the gas" ($W_{\rm by}=-W_{\rm MIT}=\int P\,\mathrm dV$). The existing climate notes ([[First Law of Thermodynamics]]) use the Zemansky convention.
 
 ## 3. The first law
-<span class="scope-taught">taught</span> *L1 §I.C ([[0d0ec730e8e02ed0399d39ff05054a72_MIT8_333F13_Lec1.pdf#page=4|p.4]])*
+<span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=1|Arijit, Kardar p. 1]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=2|Arijit, August notebook p. 2]]*
 
 > [!intuition] $U$ is the bank balance, $Q$ and $W$ are transactions
 > You cannot say a gas 'contains' so much heat or so much work; you can say it has so much internal energy, and that deposits (heat in, work done on it) change it.
@@ -108,7 +111,7 @@ $Q$ and $W$ are **not** separately functions of state: they depend on the way th
 > The internal energy is the balance in an account. Work and heat are two kinds of deposit; the ledger remembers only the **balance**, not the deposits. This is why "how much heat does the gas have?" is a meaningless question while "how much did it absorb on this process?" is a good one.
 
 ## 4. Joule's free expansion
-<span class="scope-taught">taught</span> *L1 ([[0d0ec730e8e02ed0399d39ff05054a72_MIT8_333F13_Lec1.pdf#page=5|p.5]])*
+<span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=2|Arijit, Kardar p. 2]]*
 
 > [!intuition] Why free expansion tells you about $U$
 > The gas expands into a vacuum: it does no work and exchanges no heat, so $\Delta U=0$. If the temperature does not change then $U$ cannot depend on volume: $U=U(T)$ for an ideal gas.
@@ -121,7 +124,7 @@ This is a consequence of the equation of state $PV\propto T$: in [[TH05 Potentia
 > 1 mol of ideal gas doubling its volume: $\Delta E=0$, $\Delta T=0$, $Q=W=0$, yet the process is **irreversible**: its entropy rises by $R\ln2=5.76$ J K$^{-1}$ ([[TH04 The Second Law Carnot Engines and Entropy]]). The "no work" is because there is no piston to push. A real gas cools slightly: for van der Waals gas $E=C_VT-a/V+\text{const}$, so $\Delta T=-(a/C_V)(1/V_1-1/V_2)$: for CO$_2$ ($a=0.364$ Pa m$^6$ mol$^{-2}$, $C_V\approx28.8$ J mol$^{-1}$K$^{-1}$) going from 1 L to 2 L, $\Delta T\approx-6.3$ K.
 
 ## 5. Response functions, heat capacities and Mayer's relation
-<span class="scope-taught">taught</span> *L1 ([[0d0ec730e8e02ed0399d39ff05054a72_MIT8_333F13_Lec1.pdf#page=5|pp.5–6]])*
+<span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=3|Arijit, August notebook p. 3]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=1|Arijit, Kardar p. 1]]*
 
 **Response functions** are the usual way to characterise a system: they are measured as the change of a coordinate under an external probe.
 

@@ -4,11 +4,17 @@ aliases: ["H = E + PV"]
 subject: thermo
 type: concept
 scope: [taught]
-by: [lecture-notes]
+by: [lecture-notes, arijit, arun, bhagwat]
 status: draft
-tags: [subject/thermo, type/concept, taught, src/lecture-notes, status/draft, quiz/thermo, quiz/th-tut1, quiz/th-tut2]
+tags: [subject/thermo, type/concept, taught, src/lecture-notes, status/draft, quiz/thermo, quiz/th-tut1, quiz/th-tut2, src/arijit, src/arun, src/bhagwat]
 ---
 # Enthalpy
+
+> [!syllabus] Taught in TD2213
+> - **Arijit** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=4|Kardar, p. 4]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=2|notes, pp. 2–3]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=9|post midsem thermo, pp. 9–11]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=20|post midsem thermo, pp. 20–24]]
+> - **Arun** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=1|arun, pp. 1–3]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/tutorials.pdf#page=1|tutorials, p. 1]]
+> - **Bhagwat** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar - bhagwat.pdf#page=1|Kardar - bhagwat, p. 1]]
+> These pages establish the taught coverage. The other scope labels below apply to their corresponding examples and extensions.
 
 <span class="scope-taught">taught · in syllabus</span>
 

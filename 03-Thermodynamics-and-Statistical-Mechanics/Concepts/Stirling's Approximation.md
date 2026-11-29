@@ -3,11 +3,17 @@ title: Stirling's Approximation
 aliases: ["Stirling formula", "ln N!"]
 subject: thermo
 type: concept
-by: [book, own-notes]
+by: [book, own-notes, arijit, arun]
+scope: [taught, extra-book, extra-beyond]
 status: draft
-tags: [subject/thermo, type/concept, src/book, src/own-notes, status/draft]
+tags: [subject/thermo, type/concept, src/book, src/own-notes, status/draft, extra/book, extra/beyond, taught, src/arijit, src/arun]
 ---
 # Stirling's Approximation
+
+> [!syllabus] Taught in TD2213
+> - **Arijit** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=24|post midsem thermo, pp. 24–28]]
+> - **Arun** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=8|arun, pp. 8–10]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/tutorials.pdf#page=3|tutorials, p. 3]]
+> These pages establish the taught coverage. The other scope labels below apply to their corresponding examples and extensions.
 
 > [!info] Source
 > Kardar §2.6 (pp.49–50); [[SM01 Probability Large Numbers and Information]] §5.3.

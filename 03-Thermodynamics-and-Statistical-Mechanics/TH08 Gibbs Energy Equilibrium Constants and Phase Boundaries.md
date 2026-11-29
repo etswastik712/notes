@@ -6,10 +6,10 @@ type: chapter
 chapter: 8
 part: IV
 scope: [taught, extra-book, extra-beyond]
-by: [lecture-notes, book, own-notes]
+by: [lecture-notes, book, own-notes, arijit, bhagwat]
 status: draft
 prereq: ["[[TH04 The Second Law Carnot Engines and Entropy]]", "[[TH05 Potentials Maxwell Relations Stability and the Third Law]]", "[[TH07 Enthalpy Thermochemistry and Calorimetry]]"]
-tags: [subject/thermo, type/chapter, taught, extra/book, extra/beyond, src/lecture-notes, src/book, src/own-notes, status/draft, quiz/thermo, quiz/th-tut1, quiz/th-tut2]
+tags: [subject/thermo, type/chapter, taught, extra/book, extra/beyond, src/lecture-notes, src/book, src/own-notes, status/draft, quiz/thermo, quiz/th-tut1, quiz/th-tut2, src/arijit, src/bhagwat]
 ---
 # TH08 · Gibbs Energy, Equilibrium Constants and Phase Boundaries
 
@@ -18,14 +18,19 @@ tags: [subject/thermo, type/chapter, taught, extra/book, extra/beyond, src/lectu
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
+> **TD2213 taught coverage** · [[TD2213 Taught Coverage|Instructor and concept index]]
+> - **Arijit** · Coexistence and the 0.7 atm boiling-point example · Gibbs–Helmholtz and temperature dependence. [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=7|post midsem thermo, pp. 7–8]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=19|post midsem thermo, p. 19]]
+> - **Bhagwat** · Gibbs–Helmholtz and van ’t Hoff · Tutorial 1 Q2–4, Gibbs–Helmholtz, boiling and heat-transfer entropy · Tutorial 2 Q2, ATP reaction and standard equilibrium. [[physics/thermodynamics-stat-mech/lecture-notes-slides/Bhagwat.pdf#page=5|Bhagwat, p. 5]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/tutorials.pdf#page=1|tutorials, p. 1]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/tutorials.pdf#page=2|tutorials, p. 2]]
+>
 > 🟢 **In syllabus (taught)**: the course's own tutorial sheets: [[TD2213_Tutorial1.pdf#page=1|Tutorial 1]] Q2 (the Gibbs–Helmholtz equation: $\Delta G^\circ/T$ at another temperature), Q3 (Clausius–Clapeyron: a new boiling point), Q4 (**entropy generation in heat transfer is positive**), and [[Thermodynamics_Tutorial_2_Questions.pdf#page=1|Tutorial 2]] Q2 (an equilibrium constant and $\Delta S^\circ$ give $\Delta H^\circ$). Solved in full in **Practice 1–4**.
 > - §1 Gibbs energy and the entropy of the universe; §2 entropy generation (Tutorial 1 Q4); §3 $\Delta G^\circ=-RT\ln K$ (Tutorial 2 Q2); §4 Gibbs–Helmholtz and van 't Hoff (Tutorial 1 Q2); §5 Clausius–Clapeyron (Tutorial 1 Q3)
 >
 > 🟡 **Extra · book**: Schroeder §5.1 (free energy as available work), §5.3 (phase transformations of pure substances, Clausius–Clapeyron), §5.6 (chemical equilibrium) and Problem 5.85 (van 't Hoff's equation); the data table, pp. 404–405.
+> - The chemical thermodynamics guide extends free energy to galvanic cells, reaction coupling and rigid vessels.
 >
 > 🔵 **Extra · beyond** (my additions, labelled)
 > - §2 the finite-bodies proof (Jensen) and numbers; §4 the effect of $\Delta C_p$ (water-gas: $T^*=981$ K becomes $931$ K; NH$_3$: $K(773\ \mathrm K)=6.9\times10^{-5}$ becomes $5.5\times10^{-5}$); §3.3 the biochemical standard state; §5 Trouton's rule, boiling on Everest; §6 entropy production of a reaction; Practice 5–13; all numbers (`scripts/th_tutorial_numbers.py`, `fig_th08.py`)
-> - The applications section extends free energy to galvanic cells, reaction coupling and rigid vessels.
+
 
 > [!key] After this chapter you can
 > - show that at constant $T$ and $P$ the criterion of spontaneity is $\Delta G=\Delta H-T\Delta S<0$ and that $\Delta S_{\rm universe}=-\Delta G/T$,
@@ -178,7 +183,7 @@ At fixed $T$, $P$ the universe's entropy rises by $-\Delta_rG/T$ per mole of rea
 <!-- interactive:end -->
 
 ## Applications of free energy: voltage and reaction coupling
-<span class="scope-extra-beyond">extra · beyond</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Chemical Thermodynamics Enthalpy, Free Energies and Their Applications.pdf#page=12|chemical thermodynamics guide, p. 12]] §§9.7–9.9*
+<span class="scope-extra-book">extra · book</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Chemical Thermodynamics Enthalpy, Free Energies and Their Applications.pdf#page=12|chemical thermodynamics guide, §§9.7–9.9]] · §11 p. 13 for the cell exercise*
 
 For a reversible galvanic cell, the electrical work delivered per mole of reaction is $nFE$, where $n$ counts moles of electrons per mole of reaction. Thus $\Delta_rG=-nFE$. Substitute this and $\Delta_rG^\circ=-nFE^\circ$ into $\Delta_rG=\Delta_rG^\circ+RT\ln Q$ to obtain the Nernst equation,
 $$E=E^\circ-\frac{RT}{nF}\ln Q.$$
@@ -190,7 +195,7 @@ Coupled reaction equations add, so their $\Delta_rG$ values at the actual condit
 > [!connection] How TH08 connects
 > **Builds on:** [[TH04 The Second Law Carnot Engines and Entropy]] (Clausius inequality, lost work), [[TH05 Potentials Maxwell Relations Stability and the Third Law]] ($G$, $\mu$, Clausius–Clapeyron), [[TH07 Enthalpy Thermochemistry and Calorimetry]] ($\Delta H$, Kirchhoff, standard data).
 > **Leads to:** [[TH09 Microstates Macrostates and Multiplicity]] (why $S_{\rm gen}\ge0$: counting), [[SM05 The Grand Canonical Ensemble and Chemical Equilibrium]] ($K$ from partition functions, the Saha equation) and [[SM06 Entropy Information and the Arrow of Time]] (availability, Landauer).
-> **Concepts:** [[Gibbs Free Energy]] · [[Gibbs-Helmholtz Equation]] · [[Equilibrium Constant]] · [[Van 't Hoff Equation]] · [[Entropy Production]] · [[Trouton's Rule]] · [[Clausius-Clapeyron Relation]] · [[Law of Mass Action]] · [[Chemical Potential]] · [[Second Law of Thermodynamics]]
+> **Concepts:** [[Gibbs Free Energy]] · [[Gibbs-Helmholtz Equation]] · [[Equilibrium Constant]] · [[Van 't Hoff Equation]] · [[Entropy Production]] · [[Trouton's Rule]] · [[Clausius-Clapeyron Relation]] · [[Law of Mass Action]] · [[Chemical Potential]] · [[Second Law of Thermodynamics]] · [[Reaction Quotient]] · [[Liquid–Vapour Equilibrium]]
 > **Other subjects:** [[Climate - Course Map|Climate]] (Clausius–Clapeyron and the saturation vapour pressure of the atmosphere: [[CL05 Thermodynamic State of the Atmosphere]]); [[Inorganic Chemistry - Course Map|Inorganic Chemistry]] (redox potentials: $\Delta G=-nFE$, the same Gibbs energy).
 
 ## Summary

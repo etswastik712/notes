@@ -4,11 +4,16 @@ aliases: ["Delta S_mix", "Gibbs energy of mixing", "mixing of ideal gases", "-R 
 subject: thermo
 type: concept
 scope: [taught, extra-beyond]
-by: [lecture-notes, own-notes]
+by: [lecture-notes, own-notes, arijit, bhagwat]
 status: draft
-tags: [subject/thermo, type/concept, taught, extra/beyond, src/lecture-notes, src/own-notes, status/draft]
+tags: [subject/thermo, type/concept, taught, extra/beyond, src/lecture-notes, src/own-notes, status/draft, src/arijit, src/bhagwat]
 ---
 # Entropy of Mixing of Ideal Gases
+
+> [!syllabus] Taught in TD2213
+> - **Arijit** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=12|post midsem thermo, pp. 12–14]]
+> - **Bhagwat** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Bhagwat.pdf#page=3|Bhagwat, pp. 3–4]]
+> These pages establish the taught coverage. The other scope labels below apply to their corresponding examples and extensions.
 
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-beyond">extra · beyond</span>
 

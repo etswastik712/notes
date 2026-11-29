@@ -3,11 +3,16 @@ title: Einstein Solid
 aliases: ["Einstein model", "two-state counting model", "stars and bars"]
 subject: thermo
 type: concept
-by: [book, own-notes]
+by: [book, own-notes, arun]
+scope: [taught, extra-book, extra-beyond]
 status: draft
-tags: [subject/thermo, type/concept, src/book, src/own-notes, status/draft]
+tags: [subject/thermo, type/concept, src/book, src/own-notes, status/draft, extra/book, extra/beyond, taught, src/arun]
 ---
 # Einstein Solid
+
+> [!syllabus] Taught in TD2213
+> - **Arun** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=11|arun, pp. 11–13]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=13|arun, pp. 13–15]]
+> These pages establish the taught coverage. The other scope labels below apply to their corresponding examples and extensions.
 
 > [!info] Source
 > Schroeder Ch. 2 (recalled); Einstein 1907; [[SM02 Phase Space Liouville and the Microcanonical Ensemble]] §8.

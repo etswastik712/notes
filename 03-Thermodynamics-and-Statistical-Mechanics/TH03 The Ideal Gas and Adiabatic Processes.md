@@ -6,10 +6,10 @@ type: chapter
 chapter: 3
 part: I
 scope: [taught, extra-book, extra-beyond]
-by: [lecture-notes]
+by: [lecture-notes, arijit]
 status: draft
 prereq: ["[[TH02 Work Heat and the First Law]]"]
-tags: [subject/thermo, type/chapter, taught, extra/book, extra/beyond, src/lecture-notes, src/book, src/own-notes, status/draft]
+tags: [subject/thermo, type/chapter, taught, extra/book, extra/beyond, src/lecture-notes, src/book, src/own-notes, status/draft, src/arijit]
 ---
 # TH03 · The Ideal Gas and Adiabatic Processes
 
@@ -18,9 +18,13 @@ tags: [subject/thermo, type/chapter, taught, extra/book, extra/beyond, src/lectu
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
-> 🟢 **In syllabus (taught)**: [[1a131e225246d9749a298f49675c5fe5_MIT8_333F13_Lec2.pdf|MIT 8.333 Lecture 2]] (the reversible adiabat of a monatomic ideal gas, eqs. I.18–I.19, PDF p.2) and the ideal-gas statements of [[0d0ec730e8e02ed0399d39ff05054a72_MIT8_333F13_Lec1.pdf|Lecture 1]] ($E=E(T)$, $C_P-C_V=Nk_B$; PDF pp.5–6).
+> **TD2213 taught coverage** · [[TD2213 Taught Coverage|Instructor and concept index]]
+> - **Arijit** · Ideal gas heat capacities, free expansion and reversible adiabats · Isothermal ideal-gas work, heat capacities, Mayer relation and free expansion · Adiabats, slopes, piston argument and Newton–Laplace sound speeds. [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=1|Kardar, pp. 1–2]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=2|notes, pp. 2–3]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=3|notes, pp. 3–5]]
+>
+> 🟢 **In syllabus (taught)** · Arijit teaches ideal-gas heat capacities, adiabats and the Newton–Laplace sound-speed comparison. The full equipartition treatment and laboratory methods are supplementary.
 > - §1 the ideal gas: $PV=Nk_BT$ and $E=E(T)$
 > - §2 heat capacities, $\gamma$ and the degrees of freedom
+> - §5 and the piston example: Arijit’s comparison of isothermal and adiabatic sound speeds.
 > - §3 the reversible adiabat $PV^\gamma=$ const (L2 eqs. I.18–I.19)
 >
 > 🟡 **Extra · book** (Zemansky Ch. 5, [[Heat and thermodynamics an intermediate textbook (Mark Waldo Zemansky Richard Dittman) (z-library.sk, 1lib.sk, z-lib.sk).pdf#page=126|PDF pp.126–150]]; and the AI summaries)
@@ -28,7 +32,7 @@ tags: [subject/thermo, type/chapter, taught, extra/book, extra/beyond, src/lectu
 >
 > 🔵 **Extra · beyond** (my additions, labelled)
 > - §1–2 the general-$\gamma$ adiabats, work formula and numbers; §6 the dry adiabatic lapse rate and potential temperature, with their link to the climate chapters; the compression numbers for air
-> - The additional notebook example derives the sound speed from a piston impulse and compares isothermal and adiabatic compression.
+> - The air speeds in the taught piston example were recomputed here.
 
 > [!key] After this chapter you can
 > - define the **ideal gas** by $PV=Nk_BT$ and $E=E(T)$ and say how it is the limit of real gases,
@@ -53,7 +57,7 @@ flowchart LR
 *Concept map: how the ideas of this chapter depend on each other (read left to right; every box is a section).*
 
 ## 1. The ideal gas
-<span class="scope-taught">taught</span> *L1 §I.B–I.C ([[0d0ec730e8e02ed0399d39ff05054a72_MIT8_333F13_Lec1.pdf#page=3|pp.3, 5–6]])*
+<span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=2|Arijit, August notebook p. 2]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=1|Arijit, Kardar p. 1]]*
 
 > [!key] Definition
 > An **ideal gas** obeys
@@ -63,7 +67,7 @@ flowchart LR
 For atmospheric work the same law appears per unit mass as $P=\rho R_dT$ with $R_d=R/M=287.0$ J kg$^{-1}$K$^{-1}$ for dry air ($M=28.97$ g mol$^{-1}$) ([[Ideal Gas Law]], [[CL05 Thermodynamic State of the Atmosphere]]).
 
 ## 2. Heat capacities, $\gamma$ and degrees of freedom
-<span class="scope-extra-beyond">extra · beyond</span> *equipartition is derived in [[TH06 From Kinetic Theory to Statistical Mechanics]]; stated here*
+<span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=3|Arijit, August notebook p. 3]] for heat capacities and their ratio* · <span class="scope-extra-beyond">extra · beyond</span> *equipartition is derived in [[TH06 From Kinetic Theory to Statistical Mechanics]]; stated here*
 
 > [!intuition] $\gamma$ counts the ways a molecule can hold energy
 > Monatomic gas: 3 ways (translation), $\gamma=5/3$. Diatomic at room temperature: 5 (add 2 rotations), $\gamma=7/5$. The more storage modes, the more heat it takes per kelvin and the closer $\gamma$ is to 1.
@@ -83,7 +87,7 @@ $$C_V=\frac f2Nk_B,\qquad C_P=C_V+Nk_B=\frac{f+2}2Nk_B,\qquad\boxed{\ \gamma\equ
 *Figure TH3.1. A: temperature after reversible adiabatic compression of a gas initially at 300 K. B: the speed of sound in air, adiabatic and isothermal. C: $\gamma=1+2/f$.*
 
 ## 3. The reversible adiabat
-<span class="scope-taught">taught</span> *L2 §I.E, eqs. (I.18)–(I.19) ([[1a131e225246d9749a298f49675c5fe5_MIT8_333F13_Lec2.pdf#page=2|p.2]])*
+<span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=3|Arijit, August notebook p. 3]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=4|Arijit, August notebook p. 4]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=2|Arijit, Kardar p. 2]]*
 
 > [!intuition] Why the adiabat is steeper than the isotherm
 > Compress quickly: all the work goes into heating the gas (no time for heat to leave), so pressure rises both from smaller $V$ *and* higher $T$. The isotherm only has the first effect.
@@ -119,7 +123,7 @@ $$F=A\,\mathrm dP=-\frac{\gamma PA^2}{V}\,x\ \Longrightarrow\ \omega=A\sqrt{\fra
 > $m=20$ g, $V=10$ L, $A=1$ cm$^2$, $P=1$ atm: $T=2.36$ s for $\gamma=1.40$ (air). A period of $2.36$ s gives back $\gamma=1.40$. A monatomic gas would oscillate faster: $T\propto\gamma^{-1/2}$, so $2.36\sqrt{1.4/1.667}=2.16$ s.
 
 ## 5. The speed of sound
-<span class="scope-extra-book">extra · book</span> *Zemansky §5.7 ([[Heat and thermodynamics an intermediate textbook (Mark Waldo Zemansky Richard Dittman) (z-library.sk, 1lib.sk, z-lib.sk).pdf#page=141|PDF pp.141–146]]); numbers recomputed*
+<span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=4|Arijit, August notebook p. 4]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=5|Arijit, August notebook p. 5]]* · <span class="scope-extra-book">extra · book</span> *Zemansky §5.7 ([[Heat and thermodynamics an intermediate textbook (Mark Waldo Zemansky Richard Dittman) (z-library.sk, 1lib.sk, z-lib.sk).pdf#page=141|PDF pp.141–146]]); numbers recomputed*
 
 > [!intuition] Sound is adiabatic
 > Compressions and rarefactions pass too fast for heat to flow between neighbours, so the stiffness is $\gamma P$, not $P$, giving $c=\sqrt{\gamma RT/M}$ (343 m/s at 20 °C).
@@ -172,7 +176,7 @@ the **dry adiabatic lapse rate** (with $g=9.807$ m s$^{-2}$, $c_p=1004$ J kg$^{-
 <!-- interactive:end -->
 
 ## Notebook check: the piston picture for sound
-<span class="scope-extra-beyond">extra · beyond</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=4|August notebook, p. 4]] and [[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=5|August notebook, p. 5]] · independent numerical check*
+<span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=4|Arijit, August notebook p. 4]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=5|Arijit, August notebook p. 5]]* · <span class="scope-extra-beyond">extra · beyond</span> *air speeds recomputed here*
 
 > [!intuition] A moving piston launches a compression front
 > If a piston of area $A$ moves at speed $u$ for time $\Delta t$, the front travels $c\Delta t$. To first order the compressed column gains momentum $\rho A c\Delta t\,u$, supplied by the excess pressure impulse $\Delta P\,A\Delta t$. The fractional compression is $u/c$. Thus $\Delta P=\rho c u$ and $c^2=(1/\rho)(-\Delta P/(\Delta V/V))$ in the small-amplitude limit.

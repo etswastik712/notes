@@ -51,6 +51,10 @@ Frontmatter mirrors this: `scope: [taught, extra-book, extra-beyond]`, `by: [arg
 3. **Suhas, post-midsem**: the dated photo-slides (`7th Oct.pdf` … `22nd Oct.pdf`, `22nd Oct CliSci slides.pdf`) and the handwritten `Suhas post midsem.pdf`. A book passage counts as `taught` only if it (or its figure/equation) appears there; the rest of the assigned excerpt is `extra/book`.
 4. Existing AI-generated notes (`argha-climate.pdf`, `suhas notes.pdf`, `climate_intro_notes_L1_L6.pdf`, `climate_book_notes.pdf`) are **secondary**: I use them to cross-check, never as the authority. Disagreements are flagged with `[!verify]`.
 
+### How scope and instructor attribution work in TD2213
+
+Use [[TD2213 Taught Coverage]] for the confirmed OneNote assignments and page ranges. In thermodynamics, use **taught** for export-backed course content, **extra · book** for sourced material outside the taught coverage, and **extra · beyond** for original extensions, derivations or examples. Mirror the local scope chips in YAML and tags. Name the instructor in the by property and the corresponding src/arijit, src/arun or src/bhagwat tag. Cite the relevant pages in the syllabus callout. Shared topics can carry several instructors when the sources support it. Apply the Arun-overlap rule at topic or question level in the tutorial export. Independent SM chapters keep their self-study provenance.
+
 ## 2. Note types and layout
 
 ### Chapter (`type/chapter`)

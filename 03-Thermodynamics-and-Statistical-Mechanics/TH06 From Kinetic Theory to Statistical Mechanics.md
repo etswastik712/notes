@@ -6,28 +6,28 @@ type: chapter
 chapter: 6
 part: III
 scope: [taught, extra-book, extra-beyond]
-by: [lecture-notes]
+by: [lecture-notes, arun]
 status: draft
 prereq: ["[[TH05 Potentials Maxwell Relations Stability and the Third Law]]"]
-tags: [subject/thermo, type/chapter, taught, extra/book, extra/beyond, src/lecture-notes, src/own-notes, status/draft]
+tags: [subject/thermo, type/chapter, taught, extra/book, extra/beyond, src/lecture-notes, src/arun, src/own-notes, status/draft]
 ---
 # TH06 · From Kinetic Theory to Statistical Mechanics
 
 ◀ [[TH05 Potentials Maxwell Relations Stability and the Third Law]] · [[Thermodynamics and Statistical Mechanics - Course Map|Course Map]] · [[TH07 Enthalpy Thermochemistry and Calorimetry]] ▶
 
-<span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span> <span class="scope-taught">taught · in syllabus (only the pointers)</span>
+<span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span> <span class="scope-taught">taught · in syllabus where indicated</span>
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
-> 🟢 **In syllabus (taught)**: only the **motivation**. MIT Lectures 1–4 end by saying that statistical mechanics must justify the laws, with $S=k_B\ln g$ and $g=1$ at $T=0$ ([[97dcd8dee3d3301cd7c27745b17b10b5_MIT8_333F13_Lec4.pdf#page=5|L4 §I.J, p.5]]).
+> 🟢 **In syllabus (taught)** · Arun’s notebook covers microstates, Boltzmann entropy, canonical weights and the partition function. See [[TH09 Microstates Macrostates and Multiplicity]] for the taught examples and [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=13|Arun notebook, pp. 13–15]] for canonical weights.
 >
 > 🟡 **Extra · book** (the AI-written chapters in the folder: [[KTG_Chapter.pdf|`KTG_Chapter.pdf`]] §1.1–1.8 and [[Thermo_StatMech_Notes.pdf|`Thermo_StatMech_Notes.pdf`]] §3–6; I re-derived every formula and recomputed every number rather than copy them)
 > - §1 pressure from molecular collisions; §2 the Maxwell speed distribution; §3 effusion and the mean free path; §4 equipartition
-> - §5 microstates, $S=k_B\ln\Omega$, the Sackur-Tetrode entropy; §6 the canonical ensemble and the partition function
+> - §5 the Sackur–Tetrode entropy and §6 the additional identities derived from the partition function
 >
 > 🔵 **Extra · beyond** (my additions, labelled)
 > - §2 atmospheric escape; §6 two-level system and oscillator heat capacities; §7 the Planck mean energy, radiation constant and Wien constant from the oscillator (the bridge to [[Planck Law]] and the climate chapters); all numbers (`scripts/th_numbers.py`)
 >
-> **This chapter is not examinable on the evidence in the folder.** The folder does not say whether the course covers kinetic theory or ensembles; they are included because the AI notes and the climate links (equipartition, Planck) need them.
+> Kinetic theory is supplementary to the taught overlap established in these exports.
 
 > [!key] After this chapter you can
 > - derive $P=\tfrac13nm\langle v^2\rangle$ and identify $\tfrac12m\langle v^2\rangle=\tfrac32k_BT$,
@@ -114,7 +114,7 @@ The mean free path also sets the **transport coefficients** (viscosity, thermal 
 > A degree of freedom with level spacing $\hbar\omega\gg k_BT$ cannot be excited and contributes nothing to $C_V$. At room temperature N$_2$ and O$_2$ have $f=5$ (vibrations frozen), giving $\gamma=1.40$; and the CO$_2$ bend ($x=3.3$) contributes only $0.43k_B$ per mode (§6; the bend is doubly degenerate, so $0.86k_B$ per molecule). Equipartition is the classical limit $x\to0$ of the quantum results.
 
 ## 5. Microstates and the Sackur-Tetrode entropy
-<span class="scope-extra-book">extra · book</span> *`Thermo_StatMech_Notes.pdf` §3–4; formulas checked below*
+<span class="scope-taught">taught</span> *Arun: microstates and Boltzmann entropy · [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=4|notebook p. 4]]* · <span class="scope-extra-book">extra · book</span> *`Thermo_StatMech_Notes.pdf` §3–4; formulas checked below*
 
 A **microstate** specifies the state of every particle; a **macrostate** specifies only $E,V,N$. Postulate: in equilibrium of an isolated system all accessible microstates are equally likely. If $\Omega(E,V,N)$ is their number,
 $$\boxed{\ S=k_B\ln\Omega\ }$$
@@ -136,7 +136,7 @@ $$\boxed{\ S=Nk_B\Big[\ln\Big(\frac VN\Big(\frac{2\pi mk_BT}{h^2}\Big)^{3/2}\Big
 > The formula reproduces calorimetric entropies (obtained from heat capacities integrated down to $T\to0$ using the **third law**) to $0.01$ J mol$^{-1}$K$^{-1}$. This is a strong check that $S=k_B\ln\Omega$ and Planck's constant belong in the counting. The entropy grows with $m$ (heavier molecules have more states, $S\propto\tfrac32\ln m$) and with $T$ and $V$.
 
 ## 6. The canonical ensemble
-<span class="scope-extra-book">extra · book</span> *`Thermo_StatMech_Notes.pdf` §5; re-derived*
+<span class="scope-taught">taught</span> *Arun: canonical weights and partition function · [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=13|notebook p. 13]]* · <span class="scope-extra-book">extra · book</span> *`Thermo_StatMech_Notes.pdf` §5; re-derived*
 
 > [!intuition] The Boltzmann factor weighs every state
 > A state of energy $E$ is $e^{-E/kT}$ times as likely as one of zero energy. The partition function $Z=\sum e^{-E/kT}$ is the normaliser and the generating function: derivatives of $\ln Z$ give everything.

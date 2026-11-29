@@ -4,11 +4,17 @@ aliases: ["thermodynamic entropy"]
 subject: thermo
 type: concept
 scope: [taught]
-by: [lecture-notes]
+by: [lecture-notes, arijit, arun, bhagwat]
 status: draft
-tags: [subject/thermo, type/concept, taught, src/lecture-notes, status/draft, quiz/thermo, quiz/th-tut1, quiz/th-background]
+tags: [subject/thermo, type/concept, taught, src/lecture-notes, status/draft, quiz/thermo, quiz/th-tut1, quiz/th-background, src/arijit, src/arun, src/bhagwat]
 ---
 # Entropy
+
+> [!syllabus] Taught in TD2213
+> - **Arijit** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=3|Kardar, pp. 3–4]]
+> - **Arun** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=13|arun, pp. 13–15]]
+> - **Bhagwat** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Bhagwat.pdf#page=1|Bhagwat, p. 1]]
+> These pages establish the taught coverage. The other scope labels below apply to their corresponding examples and extensions.
 
 <span class="scope-taught">taught · in syllabus</span>
 

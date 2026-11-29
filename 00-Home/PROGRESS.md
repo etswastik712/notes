@@ -13,6 +13,8 @@ tags: [meta, type/meta]
 
 ## Current handoff · 2026-11-30
 
+- User confirmed the TD2213 OneNote exports as taught. [[TD2213 Taught Coverage]] records page-level evidence for eight source files and attributes 93 concept notes, including 15 new ones. Source-derived additions and original extensions use the TD2213 scopes in [[Conventions]].
+
 - [[Vault Audit]] records the current folder crosswalk, editorial and visual conventions, and baseline tooling findings.
 - Integrated the six thermodynamics PDFs added in commit 4f554ec. The [[Sources#Thermodynamics source update · 2026-11-30|source ledger]] records coverage, page references and duplication. The new taught practice is Tutorial 4 in [[TH09 Microstates Macrostates and Multiplicity]]. The notebook and guide additions are in TH03, TH07 and TH08, with overlapping material cross-referenced in TH01, TH02, TH04 and TH05 and a finite-bath pointer in SM03.
 

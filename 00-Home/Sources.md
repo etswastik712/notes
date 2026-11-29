@@ -225,6 +225,8 @@ Fetched by `scripts/classroom_sync.py` (Classroom posts since 2026-11-05; per-to
 
 ## Thermodynamics source update · 2026-11-30
 
+The current taught-source and instructor assignments are in [[TD2213 Taught Coverage]]. The six-file sweep below is the intake record. The chemical thermodynamics guide is a secondary source under **extra · book**.
+
 The six PDFs in commit 4f554ec live under `physics/thermodynamics-stat-mech/lecture-notes-slides/`. The notebook PDFs have sparse text layers. Page references were taken from rendered pages, with OCR for triage. Tutorial question sheets are course evidence. Handwritten answers and the secondary guide were used for corroboration and additional examples.
 
 | Source | PDF pages | Integration |

@@ -6,10 +6,10 @@ type: chapter
 chapter: 7
 part: IV
 scope: [taught, extra-book, extra-beyond]
-by: [lecture-notes, book, own-notes]
+by: [lecture-notes, book, own-notes, arijit, arun, bhagwat]
 status: draft
 prereq: ["[[TH02 Work Heat and the First Law]]", "[[TH05 Potentials Maxwell Relations Stability and the Third Law]]"]
-tags: [subject/thermo, type/chapter, taught, extra/book, extra/beyond, src/lecture-notes, src/book, src/own-notes, status/draft, quiz/thermo, quiz/th-tut1, quiz/th-tut2]
+tags: [subject/thermo, type/chapter, taught, extra/book, extra/beyond, src/lecture-notes, src/book, src/own-notes, status/draft, quiz/thermo, quiz/th-tut1, quiz/th-tut2, src/arijit, src/arun, src/bhagwat]
 ---
 # TH07 · Enthalpy, Thermochemistry and Calorimetry
 
@@ -18,14 +18,20 @@ tags: [subject/thermo, type/chapter, taught, extra/book, extra/beyond, src/lectu
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
+> **TD2213 taught coverage** · [[TD2213 Taught Coverage|Instructor and concept index]]
+> - **Arijit** · Reaction profiles, standard formation, Hess, Kirchhoff and calorimetry. [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=20|post midsem thermo, pp. 20–24]]
+> - **Arun** · Systems, reaction profiles, Hess, Kirchhoff and calorimetry · Tutorial 1 Q1, constant-pressure enthalpy change · Tutorial 2 Q1 and Q4–6, temperature correction and calorimetry. [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=1|arun, pp. 1–3]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/tutorials.pdf#page=1|tutorials, p. 1]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/tutorials.pdf#page=2|tutorials, p. 2]]
+> - **Bhagwat** · Tutorial 2 Q3, lattice and hydration enthalpies. [[physics/thermodynamics-stat-mech/lecture-notes-slides/tutorials.pdf#page=2|tutorials, p. 2]]
+>
 > 🟢 **In syllabus (taught)**: the course's own tutorial sheets, which identify the course as **TD2213** and show that it has a *chemical-thermodynamics* side that the MIT lectures alone did not reveal: [[TD2213_Tutorial1.pdf#page=1|Tutorial 1, Q1]] ($\Delta H=\Delta U+P\Delta V$) and [[Thermodynamics_Tutorial_2_Questions.pdf#page=1|Tutorial 2, Q1 and Q3–Q6]] (Kirchhoff's law, Hess's law, the enthalpy of reaction at another temperature, constant-volume and constant-pressure calorimetry). Every one of these questions is solved in full in **Practice 1–6**.
+> - Arun’s propene combustion and copper calorimetry examples appear after §5. The glucose combustion example is extra · book from the study guide.
 > - §1 enthalpy as heat at constant pressure; §2 reaction enthalpy and internal energy, standard states; §3 Hess's law and the Born–Haber type cycle; §4 Kirchhoff's law; §5 calorimetry
 >
 > 🟡 **Extra · book**: Schroeder, *An Introduction to Thermal Physics*, §1.6 ("Latent heat; enthalpy", pp. 28–37) and the data table *Thermodynamic Properties of Selected Substances* (pp. 404–405); Tutorial 2 Q4 supplies **no data**, so the table is used for it (see the `[!verify]` box in §4).
 >
 > 🔵 **Extra · beyond** (my additions, labelled)
 > - §2 the table of $\Delta n_gRT$; §4 a worked temperature-dependent $C_p$ integral (graphite); §5 the extrapolation correction for heat loss (illustrative curve, Fig. TH7.1C); Practice 7–13; all numbers (`scripts/th_tutorial_numbers.py`, `fig_th07.py`)
-> - The additional examples cover propene combustion, copper calorimetry and calibrated glucose combustion.
+> - Additional source-based practice and numerical checks are labelled where they occur.
 
 > [!key] After this chapter you can
 > - define **enthalpy** $H=U+PV$ and show that $\Delta H=Q_P$ at constant pressure (only $PV$ work), and convert between $\Delta H$ and $\Delta U$ for processes ($P\Delta V$) and reactions ($\Delta n_gRT$),
@@ -165,7 +171,7 @@ In an insulated cup open to the atmosphere $P$ is constant and $q_P=\Delta H$.
 No calorimeter is perfectly adiabatic. The standard cure (Fig. TH7.1C) is to record $T(t)$ for several minutes before and after the reaction, extrapolate **both straight stretches to the time of ignition** (or mixing) and read $\Delta T$ as the gap between the extrapolations. The curve in the figure is an illustrative Newton-cooling model with the tutorial's $C$ and $\Delta T$ and is not data.
 
 ## Additional thermochemistry and calorimetry examples
-<span class="scope-extra-beyond">extra · beyond</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=2|Arun notebook, p. 2]], [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=3|Arun notebook, p. 3]] and the [[physics/thermodynamics-stat-mech/lecture-notes-slides/Chemical Thermodynamics Enthalpy, Free Energies and Their Applications.pdf#page=10|chemical thermodynamics guide, p. 10]]*
+<span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=2|Arun, p. 2]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=3|Arun, p. 3]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=22|Arijit, post-midsem p. 22]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=23|Arijit, post-midsem p. 23]]*
 
 > [!example] Propene combustion from three reaction steps
 > Add propene hydrogenation ($-124$ kJ mol$^{-1}$), propane combustion ($-2220$ kJ mol$^{-1}$), and decomposition of one mole of liquid water ($+286$ kJ mol$^{-1}$). Cancel propane and hydrogen, and cancel one water molecule from the four produced in propane combustion. The result is $\mathrm{C_3H_6(g)+\tfrac92 O_2(g)\to 3CO_2(g)+3H_2O(l)}$ with $\Delta_r H^\circ=-2058$ kJ mol$^{-1}$ per mole of propene.
@@ -173,13 +179,14 @@ No calorimeter is perfectly adiabatic. The standard cure (Fig. TH7.1C) is to rec
 > [!example] Recover the copper block's initial temperature
 > A $120$ g copper block heats $150$ g of water from $25$ to $30\,^\circ$C in an insulated cup. Neglect the cup heat capacity. The water gains $150(4.18)(5)=3135$ J. Copper gives up $120(0.39)(T_{\rm Cu,i}-30)$ J, so $T_{\rm Cu,i}=97.0\,^\circ$C.
 
-The guide also supplies a calibrated bomb example. For $0.500$ g of glucose and $C_{\rm cal}=9.50$ kJ K$^{-1}$, a rise of $0.818$ K gives $\Delta U=-7.771$ kJ for the sample, or $-2.80\times10^3$ kJ mol$^{-1}$ using $180.16$ g mol$^{-1}$. With liquid water, six oxygen molecules are consumed and six carbon dioxide molecules are produced per glucose molecule. The ideal-gas $\Delta n_gRT$ correction vanishes.
+> [!extra-book]+ 🟡 Extra (book): calibrated glucose combustion
+> [[physics/thermodynamics-stat-mech/lecture-notes-slides/Chemical Thermodynamics Enthalpy, Free Energies and Their Applications.pdf#page=10|Chemical thermodynamics guide, p. 10]]. For $0.500$ g of glucose and $C_{\rm cal}=9.50$ kJ K$^{-1}$, a rise of $0.818$ K gives $\Delta U=-7.771$ kJ for the sample, or $-2.80\times10^3$ kJ mol$^{-1}$ using $180.16$ g mol$^{-1}$. With liquid water, six oxygen molecules are consumed and six carbon dioxide molecules are produced per glucose molecule. The ideal-gas $\Delta n_gRT$ correction vanishes.
 
 ## Map of this chapter
 > [!connection] How TH07 connects
 > **Builds on:** [[TH02 Work Heat and the First Law]] (first law, $C_p$, work), [[TH05 Potentials Maxwell Relations Stability and the Third Law]] (enthalpy as a potential, $\mathrm dH=T\mathrm dS+V\mathrm dP$), [[TH03 The Ideal Gas and Adiabatic Processes]] ($PV=nRT$).
 > **Leads to:** [[TH08 Gibbs Energy Equilibrium Constants and Phase Boundaries]] ($\Delta G=\Delta H-T\Delta S$, $K$, van 't Hoff, Clausius–Clapeyron, entropy generation) and, for the statistical foundation of heat capacities, [[TH09 Microstates Macrostates and Multiplicity]].
-> **Concepts:** [[Enthalpy]] · [[Heat Capacity]] · [[State Function]] · [[Hess's Law]] · [[Kirchhoff's Law]] · [[Standard Enthalpy of Formation]] · [[Reaction Enthalpy]] · [[Calorimetry]] · [[Lattice and Hydration Enthalpy]] · [[First Law of Thermodynamics]]
+> **Concepts:** [[Enthalpy]] · [[Heat Capacity]] · [[State Function]] · [[Hess's Law]] · [[Kirchhoff's Law]] · [[Standard Enthalpy of Formation]] · [[Reaction Enthalpy]] · [[Calorimetry]] · [[Lattice and Hydration Enthalpy]] · [[First Law of Thermodynamics]] · [[Reaction Enthalpy Profile]]
 > **Other subjects:** [[Inorganic Chemistry - Course Map|Inorganic Chemistry course map]] (lattice enthalpies, hydration enthalpies and Born–Haber cycles), [[Clausius-Clapeyron Relation]] (latent heats), [[Climate - Course Map|Climate]] (latent heat and static energy).
 
 ## Summary

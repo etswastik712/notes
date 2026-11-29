@@ -4,11 +4,16 @@ aliases: ["Gibbs–Duhem"]
 subject: thermo
 type: concept
 scope: [taught]
-by: [lecture-notes]
+by: [lecture-notes, arijit, bhagwat]
 status: draft
-tags: [subject/thermo, type/concept, taught, src/lecture-notes, status/draft]
+tags: [subject/thermo, type/concept, taught, src/lecture-notes, status/draft, src/arijit, src/bhagwat]
 ---
 # Gibbs-Duhem Relation
+
+> [!syllabus] Taught in TD2213
+> - **Arijit** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar math results.pdf#page=1|Kardar math results, p. 1]]
+> - **Bhagwat** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar - bhagwat.pdf#page=1|Kardar - bhagwat, p. 1]]
+> These pages establish the taught coverage. The other scope labels below apply to their corresponding examples and extensions.
 
 <span class="scope-taught">taught · in syllabus</span>
 

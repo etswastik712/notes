@@ -3,11 +3,17 @@ title: Spin-Statistics Theorem
 aliases: ["spin and statistics", "Pauli spin-statistics theorem"]
 subject: thermo
 type: concept
-by: [book, own-notes]
+by: [book, own-notes, arijit, arun]
+scope: [taught, extra-book, extra-beyond]
 status: draft
-tags: [subject/thermo, type/concept, src/book, src/own-notes, status/draft]
+tags: [subject/thermo, type/concept, src/book, src/own-notes, status/draft, extra/book, extra/beyond, taught, src/arijit, src/arun]
 ---
 # Spin-Statistics Theorem
+
+> [!syllabus] Taught in TD2213
+> - **Arijit** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=24|post midsem thermo, pp. 24–28]]
+> - **Arun** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=4|arun, pp. 4–7]]
+> These pages establish the taught coverage. The other scope labels below apply to their corresponding examples and extensions.
 
 > [!info] Source
 > Stated in [[SM08 Quantum Ensembles and Identical Particles]] §4.1; Pauli (1940); proof from relativistic QFT (not given here).

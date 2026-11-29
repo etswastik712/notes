@@ -3,11 +3,17 @@ title: Identical Particles
 aliases: ["indistinguishable particles", "symmetrisation postulate", "bosons and fermions", "exchange symmetry"]
 subject: thermo
 type: concept
-by: [book, own-notes]
+by: [book, own-notes, arijit, arun]
+scope: [taught, extra-book, extra-beyond]
 status: draft
-tags: [subject/thermo, type/concept, src/book, src/own-notes, status/draft]
+tags: [subject/thermo, type/concept, src/book, src/own-notes, status/draft, extra/book, extra/beyond, taught, src/arijit, src/arun]
 ---
 # Identical Particles
+
+> [!syllabus] Taught in TD2213
+> - **Arijit** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=24|post midsem thermo, pp. 24–28]]
+> - **Arun** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=4|arun, pp. 4–7]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/tutorials.pdf#page=3|tutorials, p. 3]]
+> These pages establish the taught coverage. The other scope labels below apply to their corresponding examples and extensions.
 
 > [!info] Source
 > Kardar §7.1 (pp. 181–184); Pathria §5.4 (pp. 128–132); [[SM08 Quantum Ensembles and Identical Particles]] §4.

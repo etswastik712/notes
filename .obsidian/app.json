@@ -10,5 +10,6 @@
     "scripts/",
     "Assets/latex/build/",
     "00-Home/Templates/"
-  ]
+  ],
+  "readableLineLength": true
 }

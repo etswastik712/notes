@@ -3,11 +3,16 @@ title: Gibbs Entropy
 aliases: ["fine-grained entropy", "ensemble entropy", "S = -k int rho ln rho"]
 subject: thermo
 type: concept
-by: [book, own-notes]
+by: [book, own-notes, bhagwat]
+scope: [taught, extra-book, extra-beyond]
 status: draft
-tags: [subject/thermo, type/concept, src/book, src/own-notes, status/draft]
+tags: [subject/thermo, type/concept, src/book, src/own-notes, status/draft, extra/book, extra/beyond, taught, src/bhagwat]
 ---
 # Gibbs Entropy
+
+> [!syllabus] Taught in TD2213
+> - **Bhagwat** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/tutorials.pdf#page=5|tutorials, pp. 5–7]]
+> These pages establish the taught coverage. The other scope labels below apply to their corresponding examples and extensions.
 
 > [!info] Source
 > Gibbs (1902), Kardar §4.2; [[SM06 Entropy Information and the Arrow of Time]] §1.

@@ -4,11 +4,15 @@ aliases: ["gamma", "adiabatic index", "heat capacity ratio"]
 subject: thermo
 type: concept
 scope: [taught, extra-beyond]
-by: [lecture-notes]
+by: [lecture-notes, arijit]
 status: draft
-tags: [subject/thermo, type/concept, taught, extra/beyond, src/lecture-notes, status/draft]
+tags: [subject/thermo, type/concept, taught, extra/beyond, src/lecture-notes, status/draft, src/arijit]
 ---
 # Ratio of Specific Heats
+
+> [!syllabus] Taught in TD2213
+> - **Arijit** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=1|Kardar, pp. 1–2]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=3|notes, pp. 3–5]]
+> These pages establish the taught coverage. The other scope labels below apply to their corresponding examples and extensions.
 
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-beyond">extra · beyond</span>
 

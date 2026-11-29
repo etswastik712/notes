@@ -3,12 +3,16 @@ title: Accessible States
 aliases: ["accessible microstates", "energy shell", "allowed states"]
 subject: thermo
 type: concept
-scope: [extra-book]
-by: [book, own-notes]
+scope: [extra-book, taught]
+by: [book, own-notes, arun]
 status: draft
-tags: [subject/thermo, type/concept, extra/book, src/book, src/own-notes, status/draft]
+tags: [subject/thermo, type/concept, extra/book, src/book, src/own-notes, status/draft, taught, src/arun]
 ---
 # Accessible States
+
+> [!syllabus] Taught in TD2213
+> - **Arun** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=8|arun, pp. 8–10]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=11|arun, pp. 11–13]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/tutorials.pdf#page=4|tutorials, pp. 4–7]]
+> These pages establish the taught coverage. The other scope labels below apply to their corresponding examples and extensions.
 
 <span class="scope-extra-book">extra · book</span>
 

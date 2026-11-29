@@ -4,11 +4,15 @@ aliases: [Equation of state, Gas law]
 subject: thermo
 type: concept
 scope: [taught, extra-beyond]
-by: [suhas-pre, argha]
+by: [suhas-pre, argha, arijit]
 status: draft
-tags: [subject/thermo, type/concept, taught, extra/beyond, src/suhas-pre, src/argha, status/draft]
+tags: [subject/thermo, type/concept, taught, extra/beyond, src/suhas-pre, src/argha, status/draft, src/arijit]
 ---
 # Ideal Gas Law
+
+> [!syllabus] Taught in TD2213
+> - **Arijit** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=1|Kardar, p. 1]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=1|Kardar, pp. 1–2]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=2|notes, pp. 2–3]]
+> These pages establish the taught coverage. The other scope labels below apply to their corresponding examples and extensions.
 
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-beyond">extra · beyond</span>
 

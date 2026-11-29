@@ -24,5 +24,11 @@
   "virtual-pen-cursor",
   "card-note",
   "open-in-terminal",
-  "terminal"
+  "terminal",
+  "code-space",
+  "editor-width-slider",
+  "lean-terminal",
+  "page-width-toggle",
+  "width-ruler",
+  "width-wizard"
 ]

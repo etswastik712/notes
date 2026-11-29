@@ -4,11 +4,16 @@ aliases: ["Maxwell relation"]
 subject: thermo
 type: concept
 scope: [taught]
-by: [lecture-notes]
+by: [lecture-notes, arijit, bhagwat]
 status: draft
-tags: [subject/thermo, type/concept, taught, src/lecture-notes, status/draft]
+tags: [subject/thermo, type/concept, taught, src/lecture-notes, status/draft, src/arijit, src/bhagwat]
 ---
 # Maxwell Relations
+
+> [!syllabus] Taught in TD2213
+> - **Arijit** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar math results.pdf#page=1|Kardar math results, p. 1]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=9|post midsem thermo, pp. 9–11]]
+> - **Bhagwat** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar - bhagwat.pdf#page=1|Kardar - bhagwat, pp. 1–4]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Bhagwat.pdf#page=2|Bhagwat, pp. 2–3]]
+> These pages establish the taught coverage. The other scope labels below apply to their corresponding examples and extensions.
 
 <span class="scope-taught">taught · in syllabus</span>
 

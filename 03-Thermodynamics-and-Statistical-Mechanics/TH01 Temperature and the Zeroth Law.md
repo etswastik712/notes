@@ -6,10 +6,10 @@ type: chapter
 chapter: 1
 part: I
 scope: [taught, extra-book, extra-beyond]
-by: [lecture-notes]
+by: [lecture-notes, arijit]
 status: draft
 prereq: []
-tags: [subject/thermo, type/chapter, taught, extra/book, extra/beyond, src/lecture-notes, src/book, src/own-notes, status/draft]
+tags: [subject/thermo, type/chapter, taught, extra/book, extra/beyond, src/lecture-notes, src/book, src/own-notes, status/draft, src/arijit]
 ---
 # TH01 · Temperature and the Zeroth Law
 
@@ -18,7 +18,10 @@ tags: [subject/thermo, type/chapter, taught, extra/book, extra/beyond, src/lectu
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
-> 🟢 **In syllabus (taught)**: [[0d0ec730e8e02ed0399d39ff05054a72_MIT8_333F13_Lec1.pdf|MIT 8.333 Lecture 1]] (Kardar), §I.A–I.B (pp.1–3 of the PDF): definitions, the zeroth law and the existence of temperature, equations of state, the ideal-gas scale. **The folder does not state which course this is**; the MIT lectures are the only lecture-type material, so they are treated as the syllabus (see Provenance).
+> **TD2213 taught coverage** · [[TD2213 Taught Coverage|Instructor and concept index]]
+> - **Arijit** · Zeroth law, empirical temperature, gas scale and thermal contact · Equilibrium conditions, expansivity, compressibility and cyclic derivatives. [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=1|Kardar, p. 1]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=1|notes, p. 1]]
+>
+> 🟢 **In syllabus (taught)** · Arijit’s zeroth law, empirical temperature, ideal-gas scale, equilibrium and response coefficients are taught. Other equations of state and thermometers are supplementary where the exports give no corresponding example.
 > - §1 what thermodynamics is; equilibrium; coordinates; walls (L1 §I.A)
 > - §2 the zeroth law and the existence of an empirical temperature (L1 §I.B)
 > - §3 equations of state: wire, paramagnet, gas (L1 eqs. I.7–I.9)
@@ -53,7 +56,7 @@ flowchart LR
 *Concept map: how the ideas of this chapter depend on each other (read left to right; every box is a section).*
 
 ## 1. What thermodynamics is
-<span class="scope-taught">taught</span> *L1 §I.A ([[0d0ec730e8e02ed0399d39ff05054a72_MIT8_333F13_Lec1.pdf#page=1|p.1]])*
+<span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=1|Arijit, Kardar p. 1]]*
 
 **Thermodynamics** is a **phenomenological** description of the **equilibrium** properties of **macroscopic** systems. It rests on a few empirical laws; a coherent logical and mathematical structure is built on them, giving useful concepts and testable relations between measurable quantities. The laws can only be *justified* by a more fundamental microscopic theory: statistical mechanics tries to obtain them from the classical or quantum mechanics of many particles ([[TH06 From Kinetic Theory to Statistical Mechanics]]).
 
@@ -63,7 +66,7 @@ flowchart LR
 A system in equilibrium is described by a few **thermodynamic coordinates**, also called **state functions**: pressure and volume for a fluid; surface tension and area for a film; tension and length for a wire; electric field and polarisation for a dielectric. A **closed** system is an idealisation (like a point mass in mechanics): it is isolated by **adiabatic** walls that allow no heat exchange. **Diathermic** walls allow heat exchange, so the system is not isolated thermally. The laws imply further state functions beyond the mechanical ones: temperature ([[Zeroth Law]]), internal energy ([[TH02 Work Heat and the First Law]]) and entropy ([[TH04 The Second Law Carnot Engines and Entropy]]).
 
 ## 2. The zeroth law and the existence of temperature
-<span class="scope-taught">taught</span> *L1 §I.B ([[0d0ec730e8e02ed0399d39ff05054a72_MIT8_333F13_Lec1.pdf#page=2|pp.2–3]])*
+<span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=1|Arijit, Kardar p. 1]]*
 
 > [!intuition] Why temperature is a label, not a stuff
 > If A is in equilibrium with C and B is in equilibrium with C then A and B are in equilibrium. So one number (what C reads) can label every body that is in mutual equilibrium: that number is temperature. The law says *nothing* about how it should be scaled.
@@ -84,7 +87,7 @@ Its consequence is a new state function: the **empirical temperature** $\Theta$,
 > It says a temperature function exists but not which numbers to assign. Any monotonic function of $\Theta$ would do; a practical scale needs a reference system (§4) or, better, a material-independent definition ([[TH04 The Second Law Carnot Engines and Entropy]]).
 
 ## 3. Equations of state: three examples
-<span class="scope-taught">taught</span> *L1 eqs. (I.7)–(I.9) ([[0d0ec730e8e02ed0399d39ff05054a72_MIT8_333F13_Lec1.pdf#page=3|p.3]])*
+<span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=1|Arijit, Kardar p. 1]]*
 
 > [!intuition] An equation of state is a surface
 > For a simple fluid $(P,V,T)$ live on a 2-D surface in 3-D space: fix any two and the third is determined. Every thermodynamic process is a path on this surface.
@@ -105,7 +108,7 @@ Each factor is the **equation of state** of one system, taken in its familiar fo
 > Van der Waals with $a=0.364$ Pa m$^6$ mol$^{-2}$ and $b=4.267\times10^{-5}$ m$^3$ mol$^{-1}$ (CO$_2$): setting $\partial P/\partial V=\partial^2P/\partial V^2=0$ gives $T_c=8a/27Rb=304.0$ K, $P_c=a/27b^2=7.40$ MPa and $V_c=3b=128$ cm$^3$ mol$^{-1}$ (real CO$_2$: $304.1$ K, $7.38$ MPa). Above $T_c$ the isotherms are monotonic; below it they have a loop ([[TH05 Potentials Maxwell Relations Stability and the Third Law]], Fig. TH5.1).
 
 ## 4. The ideal-gas temperature scale
-<span class="scope-taught">taught</span> *L1 eq. (I.10) ([[0d0ec730e8e02ed0399d39ff05054a72_MIT8_333F13_Lec1.pdf#page=3|p.3]])*
+<span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=1|Arijit, Kardar p. 1]]*
 
 > [!intuition] Why gases make the best thermometers
 > Real gases differ at high density but all obey $PV=nRT$ as $P\to0$. So the *limit* $\lim PV/nR$ is the same whichever gas you use: a scale that does not depend on the substance.
@@ -125,7 +128,7 @@ $$\boxed{\ T(\mathrm K)\equiv273.16\times\frac{\lim_{P\to0}(PV)_{\rm system}}{\l
 A **thermometer** is a system with a coordinate $X$ that changes monotonically with temperature (the mercury length, a resistance, the pressure of a gas at constant volume). Assign $\theta(X)=aX$ with $a$ fixed by the triple point. Two different thermometers (different substances or different coordinates) agree at the fixed points but **not in between**, because a linear relation in one is not linear in the other: an empirical scale is **thermometer-dependent**. The constant-volume dilute-gas thermometer is the standard because every sufficiently dilute gas gives the same limit (§4); and the **thermodynamic** scale of [[TH04 The Second Law Carnot Engines and Entropy]], defined through Carnot engines, depends on no substance at all and coincides with it.
 
 ## 6. State functions, exact differentials and response coefficients
-<span class="scope-extra-book">extra · book</span> *Zemansky Ch. 2, §2.3–2.4 ([[Heat and thermodynamics an intermediate textbook (Mark Waldo Zemansky Richard Dittman) (z-library.sk, 1lib.sk, z-lib.sk).pdf#page=52|PDF pp.52–58]])*
+<span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=1|Arijit, August notebook p. 1]]* · <span class="scope-extra-book">extra · book</span> *Zemansky Ch. 2, §2.3–2.4 ([[Heat and thermodynamics an intermediate textbook (Mark Waldo Zemansky Richard Dittman) (z-library.sk, 1lib.sk, z-lib.sk).pdf#page=52|PDF pp.52–58]])*
 
 > [!intuition] State function versus path
 > Altitude is a state function (it depends on where you are); distance walked is not. $dU$ is exact: integrating around any closed loop gives zero. $\delta Q$ and $\delta W$ are not, which is why they get a $\delta$.
@@ -161,7 +164,7 @@ The ideal-gas law of [[Ideal Gas Law]] is the equation of state used in [[CL05 T
 > [!connection] How TH01 connects
 > **Builds on:** school physics (pressure, volume, gas laws).
 > **Leads to:** [[TH02 Work Heat and the First Law]] → [[TH03 The Ideal Gas and Adiabatic Processes]] → [[TH04 The Second Law Carnot Engines and Entropy]] → [[TH05 Potentials Maxwell Relations Stability and the Third Law]] → [[TH06 From Kinetic Theory to Statistical Mechanics]].
-> **Concepts:** [[Thermodynamic Equilibrium]] · [[State Function]] · [[Zeroth Law]] · [[Empirical Temperature]] · [[Equation of State]] · [[Ideal Gas Temperature Scale]] · [[Exact Differential]] · [[Response Functions]] · [[Ideal Gas Law]]
+> **Concepts:** [[Thermodynamic Equilibrium]] · [[State Function]] · [[Zeroth Law]] · [[Empirical Temperature]] · [[Equation of State]] · [[Ideal Gas Temperature Scale]] · [[Exact Differential]] · [[Response Functions]] · [[Ideal Gas Law]] · [[Thermal Contact and Walls]] · [[Cyclic Rule for Partial Derivatives]]
 > **Other subjects:** [[CL05 Thermodynamic State of the Atmosphere]], [[Fixed Points and Linear Stability]] (stability of equilibria), [[Probability - Course Map]] (equilibrium as the most probable macrostate).
 
 ## Summary

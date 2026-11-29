@@ -4,11 +4,16 @@ aliases: ["Hess law", "law of constant heat summation", "thermochemical cycle"]
 subject: thermo
 type: concept
 scope: [taught, extra-book]
-by: [lecture-notes, book]
+by: [lecture-notes, book, arijit, arun]
 status: draft
-tags: [subject/thermo, type/concept, taught, extra/book, src/lecture-notes, src/book, status/draft, quiz/thermo, quiz/th-tut2]
+tags: [subject/thermo, type/concept, taught, extra/book, src/lecture-notes, src/book, status/draft, quiz/thermo, quiz/th-tut2, src/arijit, src/arun]
 ---
 # Hess's Law
+
+> [!syllabus] Taught in TD2213
+> - **Arijit** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=20|post midsem thermo, pp. 20–24]]
+> - **Arun** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=1|arun, pp. 1–3]]
+> These pages establish the taught coverage. The other scope labels below apply to their corresponding examples and extensions.
 
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span>
 

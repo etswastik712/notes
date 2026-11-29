@@ -2,12 +2,18 @@
 title: First Law of Thermodynamics
 subject: thermo
 type: concept
-scope: [extra-book]
-by: [book]
+scope: [extra-book, taught]
+by: [book, arijit, arun, bhagwat]
 status: draft
-tags: [subject/thermo, type/concept, extra/book, src/book, status/draft, quiz/thermo, quiz/th-tut1, quiz/th-background]
+tags: [subject/thermo, type/concept, extra/book, src/book, status/draft, quiz/thermo, quiz/th-tut1, quiz/th-background, taught, src/arijit, src/arun, src/bhagwat]
 ---
 # First Law of Thermodynamics
+
+> [!syllabus] Taught in TD2213
+> - **Arijit** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=1|Kardar, p. 1]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=1|notes, pp. 1–2]]
+> - **Arun** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=13|arun, pp. 13–15]]
+> - **Bhagwat** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Bhagwat.pdf#page=1|Bhagwat, pp. 1–2]]
+> These pages establish the taught coverage. The other scope labels below apply to their corresponding examples and extensions.
 
 <span class="scope-extra-book">extra · book</span>
 

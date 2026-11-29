@@ -3,12 +3,16 @@ title: Fundamental Postulate of Statistical Mechanics
 aliases: ["equal a priori probabilities", "postulate of equal a priori probability", "principle of equal weights"]
 subject: thermo
 type: concept
-scope: [extra-book]
-by: [book, own-notes]
+scope: [extra-book, taught]
+by: [book, own-notes, arun]
 status: draft
-tags: [subject/thermo, type/concept, extra/book, src/book, src/own-notes, status/draft]
+tags: [subject/thermo, type/concept, extra/book, src/book, src/own-notes, status/draft, taught, src/arun]
 ---
 # Fundamental Postulate of Statistical Mechanics
+
+> [!syllabus] Taught in TD2213
+> - **Arun** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=11|arun, pp. 11–13]]
+> These pages establish the taught coverage. The other scope labels below apply to their corresponding examples and extensions.
 
 <span class="scope-extra-book">extra · book</span>
 

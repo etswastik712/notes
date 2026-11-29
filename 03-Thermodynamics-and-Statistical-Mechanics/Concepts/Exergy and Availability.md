@@ -3,11 +3,16 @@ title: Exergy and Availability
 aliases: ["availability", "maximum work", "Gouy-Stodola theorem", "exergy"]
 subject: thermo
 type: concept
-by: [book, own-notes]
+by: [book, own-notes, bhagwat]
+scope: [taught, extra-book, extra-beyond]
 status: draft
-tags: [subject/thermo, type/concept, src/book, src/own-notes, status/draft]
+tags: [subject/thermo, type/concept, src/book, src/own-notes, status/draft, extra/book, extra/beyond, taught, src/bhagwat]
 ---
 # Exergy and Availability
+
+> [!syllabus] Taught in TD2213
+> - **Bhagwat** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Bhagwat.pdf#page=1|Bhagwat, p. 1]]
+> These pages establish the taught coverage. The other scope labels below apply to their corresponding examples and extensions.
 
 > [!info] Source
 > [[SM06 Entropy Information and the Arrow of Time]] §6; from [[SM03 The Canonical Ensemble]] §2.2.

@@ -6,24 +6,28 @@ type: chapter
 chapter: 5
 part: II
 scope: [taught, extra-book, extra-beyond]
-by: [lecture-notes]
+by: [lecture-notes, arijit, bhagwat]
 status: draft
 prereq: ["[[TH04 The Second Law Carnot Engines and Entropy]]"]
-tags: [subject/thermo, type/chapter, taught, extra/book, extra/beyond, src/lecture-notes, src/own-notes, status/draft, quiz/thermo, quiz/th-background]
+tags: [subject/thermo, type/chapter, taught, extra/book, extra/beyond, src/lecture-notes, src/own-notes, status/draft, quiz/thermo, quiz/th-background, src/arijit, src/bhagwat]
 ---
 # TH05 · Potentials, Maxwell Relations, Stability and the Third Law
 
 ◀ [[TH04 The Second Law Carnot Engines and Entropy]] · [[Thermodynamics and Statistical Mechanics - Course Map|Course Map]] · [[TH06 From Kinetic Theory to Statistical Mechanics]] ▶
 
-<span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-beyond">extra · beyond</span>
+<span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
-> 🟢 **In syllabus (taught)**: [[df0c4e121858c0be246b496dd8c39d2c_MIT8_333F13_Lec3.pdf|MIT 8.333 Lecture 3]] (Kardar §I.G–I.H; printed pp.13–18 = PDF pp.1–6) and [[97dcd8dee3d3301cd7c27745b17b10b5_MIT8_333F13_Lec4.pdf|Lecture 4]] (§I.I–I.J; printed pp.19–24 = PDF pp.1–6).
+> **TD2213 taught coverage** · [[TD2213 Taught Coverage|Instructor and concept index]]
+> - **Arijit** · Equilibrium, conjugate variables, natural variables, potentials and third law · Extensivity, Gibbs–Duhem, chemical potential and Maxwell identities · Four potential differentials and Maxwell relations. [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=4|Kardar, p. 4]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar math results.pdf#page=1|Kardar math results, p. 1]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=9|post midsem thermo, pp. 9–11]]
+> - **Bhagwat** · Generalised work, entropy representation, Legendre transforms and Euler/Gibbs–Duhem · Maxwell identities, natural variables and chemical-potential pressure derivative. [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar - bhagwat.pdf#page=1|Kardar - bhagwat, p. 1]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar - bhagwat.pdf#page=1|Kardar - bhagwat, pp. 1–4]]
+>
+> 🟢 **In syllabus (taught)** · Arijit and Bhagwat teach the equilibrium potentials, exact differential identities, extensivity and chemical-potential derivatives. Arijit’s Kardar export also states the third law.
 > - §1 approach to equilibrium: enthalpy, Helmholtz and Gibbs free energy, the grand potential (L3 §I.G; eqs. I.30–I.44)
 > - §2 chemical equilibrium: $\mu_w=\mu_s$ (L3, steam example)
 > - §3 extensivity, the fundamental equation, Gibbs-Duhem, $\mu$ of an ideal gas (§I.H, eqs. I.45–I.51)
 > - §4 Maxwell relations (eqs. I.52–I.59)
-> - §5 stability conditions and the critical point (L4 §I.I)
+> - §5 the equilibrium minimum (Arijit). Additional response-function criteria and the critical-point discussion follow MIT 8.333 L4 as extra · book.
 > - §6 the third law and its consequences (L4 §I.J)
 >
 > 🔵 **Extra · beyond** (my additions, labelled)
@@ -56,7 +60,7 @@ flowchart LR
 *Figure TH5.0. The potentials as Legendre transforms of $E(S,x,N)$ (MIT Lecture 3).*
 
 ## 1. Approach to equilibrium and the potentials
-<span class="scope-taught">taught</span> *L3 §I.G ([[df0c4e121858c0be246b496dd8c39d2c_MIT8_333F13_Lec3.pdf#page=1|pp.1–3]])*
+<span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=4|Arijit, Kardar p. 4]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Bhagwat.pdf#page=2|Bhagwat, p. 2]]*
 
 > [!intuition] The potential is the thing nature minimises under your constraints
 > Hold $T$ and $V$ fixed and the system minimises $F=U-TS$; hold $T$ and $P$ and it minimises $G=U-TS+PV$. Same physics, different bookkeeping for the surroundings.
@@ -84,7 +88,7 @@ $$\delta G\le0,\qquad\mathrm dG=-S\,\mathrm dT-x\cdot\mathrm dJ .$$
 > $J=-P$, $x=V$: $\mathrm dE=T\mathrm dS-P\mathrm dV$; $H=E+PV$, $\mathrm dH=T\mathrm dS+V\mathrm dP$; $F=E-TS$, $\mathrm dF=-S\mathrm dT-P\mathrm dV$; $G=E-TS+PV$, $\mathrm dG=-S\mathrm dT+V\mathrm dP$. For an ideal gas (per mole, checked symbolically) $-(\partial F/\partial T)_V=S$ and $-(\partial F/\partial V)_T=P$ with $F=C_VT-T(C_V\ln T+R\ln V)$.
 
 ## 2. Chemical work, the grand potential, and phase equilibrium
-<span class="scope-taught">taught</span> *L3 §I.G ([[df0c4e121858c0be246b496dd8c39d2c_MIT8_333F13_Lec3.pdf#page=3|pp.3–4]])*
+<span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=4|Arijit, Kardar p. 4]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar - bhagwat.pdf#page=1|Bhagwat, Kardar p. 1]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Bhagwat.pdf#page=2|Bhagwat, p. 2]]*
 
 When the number of particles changes (chemical reactions, phase equilibrium) there is **chemical work** $\bar\mathrm dW=\mu\cdot\mathrm dN$, with $\mu_\alpha$ the work needed to add a particle of species $\alpha$. Traditionally this is treated separately from mechanical work and not subtracted in $G$. For chemical equilibrium without mechanical work the right function is the **grand potential**
 $$\tilde G=E-TS-\mu\cdot N,\qquad\mathrm d\tilde G=-S\,\mathrm dT-J\cdot\mathrm dx-N\cdot\mathrm d\mu,$$
@@ -104,7 +108,7 @@ minimised at equilibrium at fixed $(T,\mu,x)$.
 *Figure TH5.2. A: integrating $\mathrm dP/\mathrm dT=LP/R_vT^2$ with a constant $L$. B: the fractional growth rate. (Tabulated points are recalled standard values.)*
 
 ## 3. Extensivity, the fundamental equation and Gibbs-Duhem
-<span class="scope-taught">taught</span> *L3 §I.H ([[df0c4e121858c0be246b496dd8c39d2c_MIT8_333F13_Lec3.pdf#page=4|pp.4–5]])*
+<span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar math results.pdf#page=1|Arijit, Kardar math results p. 1]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar - bhagwat.pdf#page=1|Bhagwat, Kardar p. 1]]*
 
 Including chemical work, $\mathrm dE=T\,\mathrm dS+J\cdot\mathrm dx+\mu\cdot\mathrm dN$. The extensive variables scale with system size:
 $$E(\lambda S,\lambda x,\lambda N)=\lambda E(S,x,N).$$
@@ -120,7 +124,7 @@ For a fluid $G=\mu N$ and $\mathrm d\mu=-s\,\mathrm dT+v\,\mathrm dP$ (per parti
 > At 300 K a doubling of pressure raises $\mu$ by $k_BT\ln2=2.87\times10^{-21}$ J per molecule, i.e. $1729$ J mol$^{-1}$ (the same number as the isothermal work $RT\ln2$).
 
 ## 4. Maxwell relations
-<span class="scope-taught">taught</span> *L3 §I.H ([[df0c4e121858c0be246b496dd8c39d2c_MIT8_333F13_Lec3.pdf#page=5|pp.5–6]])*
+<span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar - bhagwat.pdf#page=2|Bhagwat, Kardar p. 2]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=11|Arijit, post-midsem p. 11]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Bhagwat.pdf#page=3|Bhagwat, p. 3]]*
 
 > [!intuition] Maxwell relations let you measure the unmeasurable
 > Entropy has no meter, but $(\partial S/\partial V)_T=(\partial P/\partial T)_V$ and the right side does. They all come from one fact: for a smooth potential the order of the two derivatives does not matter.
@@ -146,7 +150,7 @@ Fluid forms ($J=-P$, $x=V$): $\ (\partial S/\partial V)_T=(\partial P/\partial T
 > To get $(\partial S/\partial x)_T$ you need a potential whose differential contains $S\,\mathrm dT$ and $J\,\mathrm dx$: that is $F$. For $(\partial S/\partial J)_T$ it is $G$. Choosing a potential whose natural variables do not include the two you hold fixed gives nothing.
 
 ## 5. Stability conditions
-<span class="scope-taught">taught</span> *L4 §I.I ([[97dcd8dee3d3301cd7c27745b17b10b5_MIT8_333F13_Lec4.pdf#page=1|pp.1–3]])*
+<span class="scope-extra-book">extra · book</span> *MIT 8.333 L4 §I.I for the additional response-function criteria. The equilibrium minimum is taught by [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=4|Arijit, Kardar p. 4]]*
 
 > [!intuition] A ball in a bowl, not on a hill
 > Stable equilibrium needs the potential to be convex: $C_V>0$ and $\kappa_T>0$. If $\kappa_T$ were negative squeezing the gas would *lower* its pressure and it would collapse.
@@ -174,7 +178,7 @@ This is a quadratic form that must be positive for all $\delta T,\delta x$. Cons
 > From §4, $C_P-C_V=TV\alpha_P^2/\kappa_T\ge0$ and $C_V\ge0$ give $C_P\ge C_V\ge0$; and $\gamma=C_P/C_V=\kappa_T/\kappa_S\ge1$ (TH03). Stability is why a normal substance **cannot** have negative heat capacity or negative compressibility; "negative" values occur only in the spinodal of phase transitions or in self-gravitating systems.
 
 ## 6. The third law
-<span class="scope-taught">taught</span> *L4 §I.J ([[97dcd8dee3d3301cd7c27745b17b10b5_MIT8_333F13_Lec4.pdf#page=4|pp.4–6]])*
+<span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=4|Arijit, Kardar p. 4]]* · <span class="scope-extra-book">extra · book</span> *MIT 8.333 L4 for further consequences*
 
 > [!intuition] Why absolute zero cannot be reached
 > Cooling steps remove less entropy the colder you get because $S\to0$; infinitely many steps would be needed. The third law is a statement about entropy differences vanishing, not just about a number.
@@ -214,11 +218,22 @@ agrees with $S_A(0)=S_B(0)=0$ in the experiments.
 
 <!-- interactive:end -->
 
+## Generalised work and the pressure derivative of chemical potential
+<span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar - bhagwat.pdf#page=1|Bhagwat, Kardar p. 1]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar - bhagwat.pdf#page=2|Bhagwat, Kardar p. 2]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar - bhagwat.pdf#page=3|Bhagwat, Kardar p. 3]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar - bhagwat.pdf#page=4|Bhagwat, Kardar p. 4]]*
+
+With one generalised displacement $x$ at fixed composition, $dU=T\,dS+J\,dx$ and $dS=(dU-J\,dx)/T$. The mixed-partial derivatives of $U$, $F=U-TS$ and $G_J=U-TS-Jx$ give
+$$
+(\partial_x T)_S=(\partial_S J)_x,\quad
+(\partial_x S)_T=-(\partial_T J)_x,\quad
+(\partial_J S)_T=(\partial_T x)_J .
+$$
+For pressure work $x=V$ and $J=-P$. At fixed $T$, the mixed derivatives of $G(T,P,n)$ yield $(\partial\mu/\partial P)_{T,n}=(\partial V/\partial n)_{T,P}$. In a pure extensive phase the latter is $V/n$. For a mixture it is the [[Partial Molar Property|partial molar volume]]. The scaling argument behind this step is the [[Euler Relation and Extensivity|Euler relation]].
+
 ## Map of this chapter
 > [!connection] How TH05 connects
 > **Builds on:** [[TH04 The Second Law Carnot Engines and Entropy]] (entropy, $\mathrm dE=T\mathrm dS+J\mathrm dx$).
 > **Leads to:** [[TH06 From Kinetic Theory to Statistical Mechanics]] ($S=k_B\ln g$, the partition function and $F=-k_BT\ln Z$).
-> **Concepts:** [[Enthalpy]] · [[Helmholtz Free Energy]] · [[Gibbs Free Energy]] · [[Grand Potential]] · [[Legendre Transform]] · [[Chemical Potential]] · [[Gibbs-Duhem Relation]] · [[Maxwell Relations]] · [[Thermodynamic Stability]] · [[Third Law of Thermodynamics]] · [[Clausius-Clapeyron Relation]]
+> **Concepts:** [[Enthalpy]] · [[Helmholtz Free Energy]] · [[Gibbs Free Energy]] · [[Grand Potential]] · [[Legendre Transform]] · [[Chemical Potential]] · [[Gibbs-Duhem Relation]] · [[Maxwell Relations]] · [[Thermodynamic Stability]] · [[Third Law of Thermodynamics]] · [[Clausius-Clapeyron Relation]] · [[Euler Relation and Extensivity]] · [[Partial Molar Property]]
 > **Other subjects:** [[CL04 Feedback and Multiple Steady States]] and [[Bistability and Tipping Points]] (the unstable middle branch of an isotherm is the unstable equilibrium of a bistable system), [[EE06 Eutrophication and Alternative Stable States]] (hysteresis), [[Fixed Points and Linear Stability]] (the quadratic form above is the same positive-definiteness test), [[Quantum Mechanics - Course Map]] (unique ground state).
 
 ## Summary

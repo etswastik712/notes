@@ -3,11 +3,16 @@ title: Boltzmann Distribution
 aliases: ["Boltzmann factor", "Gibbs distribution", "canonical distribution"]
 subject: thermo
 type: concept
-by: [book, own-notes]
+by: [book, own-notes, arun]
+scope: [taught, extra-book, extra-beyond]
 status: draft
-tags: [subject/thermo, type/concept, src/book, src/own-notes, status/draft]
+tags: [subject/thermo, type/concept, src/book, src/own-notes, status/draft, extra/book, extra/beyond, taught, src/arun]
 ---
 # Boltzmann Distribution
+
+> [!syllabus] Taught in TD2213
+> - **Arun** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=11|arun, pp. 11–13]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=13|arun, pp. 13–15]]
+> These pages establish the taught coverage. The other scope labels below apply to their corresponding examples and extensions.
 
 > [!info] Source
 > Kardar §4.6 (p.110); Pathria §3.1–3.2; [[SM03 The Canonical Ensemble]] §1; earlier sketch in [[TH06 From Kinetic Theory to Statistical Mechanics]] §6.

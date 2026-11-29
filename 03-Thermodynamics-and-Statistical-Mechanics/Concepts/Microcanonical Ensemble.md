@@ -3,11 +3,16 @@ title: Microcanonical Ensemble
 aliases: ["isolated system ensemble", "constant-E ensemble"]
 subject: thermo
 type: concept
-by: [book, own-notes]
+by: [book, own-notes, arun]
+scope: [taught, extra-book, extra-beyond]
 status: draft
-tags: [subject/thermo, type/concept, src/book, src/own-notes, status/draft]
+tags: [subject/thermo, type/concept, src/book, src/own-notes, status/draft, extra/book, extra/beyond, taught, src/arun]
 ---
 # Microcanonical Ensemble
+
+> [!syllabus] Taught in TD2213
+> - **Arun** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=11|arun, pp. 11–13]]
+> These pages establish the taught coverage. The other scope labels below apply to their corresponding examples and extensions.
 
 > [!info] Source
 > Kardar §4.2 (p.98); Pathria §2.3; [[SM02 Phase Space Liouville and the Microcanonical Ensemble]] §4.

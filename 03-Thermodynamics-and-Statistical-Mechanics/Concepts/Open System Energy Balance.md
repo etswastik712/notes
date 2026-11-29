@@ -4,11 +4,16 @@ aliases: ["big equation", "energy balance of an open system", "flow work", "stea
 subject: thermo
 type: concept
 scope: [taught, extra-beyond]
-by: [lecture-notes, own-notes]
+by: [lecture-notes, own-notes, arijit, bhagwat]
 status: draft
-tags: [subject/thermo, type/concept, taught, extra/beyond, src/lecture-notes, src/own-notes, status/draft]
+tags: [subject/thermo, type/concept, taught, extra/beyond, src/lecture-notes, src/own-notes, status/draft, src/arijit, src/bhagwat]
 ---
 # Open System Energy Balance
+
+> [!syllabus] Taught in TD2213
+> - **Arijit** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=1|post midsem thermo, pp. 1–6]]
+> - **Bhagwat** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Bhagwat.pdf#page=1|Bhagwat, pp. 1–2]]
+> These pages establish the taught coverage. The other scope labels below apply to their corresponding examples and extensions.
 
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-beyond">extra · beyond</span>
 

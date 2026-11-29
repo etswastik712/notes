@@ -6,10 +6,10 @@ type: chapter
 chapter: 4
 part: II
 scope: [taught, extra-book, extra-beyond]
-by: [lecture-notes]
+by: [lecture-notes, arijit, bhagwat]
 status: draft
 prereq: ["[[TH03 The Ideal Gas and Adiabatic Processes]]"]
-tags: [subject/thermo, type/chapter, taught, extra/book, extra/beyond, src/lecture-notes, src/own-notes, status/draft, quiz/thermo, quiz/th-tut1, quiz/th-background]
+tags: [subject/thermo, type/chapter, taught, extra/book, extra/beyond, src/lecture-notes, src/own-notes, status/draft, quiz/thermo, quiz/th-tut1, quiz/th-background, src/arijit, src/bhagwat]
 ---
 # TH04 · The Second Law, Carnot Engines and Entropy
 
@@ -18,7 +18,11 @@ tags: [subject/thermo, type/chapter, taught, extra/book, extra/beyond, src/lectu
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
-> 🟢 **In syllabus (taught)**: [[1a131e225246d9749a298f49675c5fe5_MIT8_333F13_Lec2.pdf|MIT 8.333 Lecture 2]] (Kardar §I.D–I.F; printed pp.7–12 = PDF pp.1–6): heat engines, Kelvin and Clausius statements, Carnot engines, thermodynamic temperature, Clausius's theorem, entropy.
+> **TD2213 taught coverage** · [[TD2213 Taught Coverage|Instructor and concept index]]
+> - **Arijit** · Engines and refrigerators, second-law statements, Carnot comparison and absolute scale · Clausius inequality, entropy, composite systems and irreversibility. [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=2|Kardar, pp. 2–3]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=3|Kardar, pp. 3–4]]
+> - **Bhagwat** · Entropy flow, Carnot bound and quality of heat. [[physics/thermodynamics-stat-mech/lecture-notes-slides/Bhagwat.pdf#page=1|Bhagwat, p. 1]]
+>
+> 🟢 **In syllabus (taught)** · Arijit teaches engines, refrigerators, the second law, Carnot and Clausius. Bhagwat also teaches the quality of heat and the entropy balance across an engine.
 > - §1 heat engines and refrigerators; perpetual motion of the first and second kind (L2 §I.D)
 > - §2 the Kelvin and Clausius statements and their equivalence
 > - §3 the Carnot engine and Carnot's theorem (§I.E)
@@ -52,7 +56,7 @@ flowchart LR
 *Concept map: how the ideas of this chapter depend on each other (read left to right; every box is a section).*
 
 ## 1. Heat engines and refrigerators
-<span class="scope-taught">taught</span> *L2 §I.D ([[1a131e225246d9749a298f49675c5fe5_MIT8_333F13_Lec2.pdf#page=1|p.1]])*
+<span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=2|Arijit, Kardar p. 2]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Bhagwat.pdf#page=1|Bhagwat, p. 1]]*
 
 The historical development of thermodynamics follows the industrial revolution: practical considerations of engine efficiency lead to abstract ideas like entropy. An idealised **heat engine** takes heat $Q_H$ from a hot source, converts a part to work $W$, and dumps the rest $Q_C$ into a cold sink. Its **efficiency** is
 $$\eta=\frac W{Q_H}=\frac{Q_H-Q_C}{Q_H}\le1 .$$
@@ -62,7 +66,7 @@ $$\omega=\frac{Q_C}W=\frac{Q_C}{Q_H-Q_C} .$$
 The first law rules out **perpetual motion of the first kind** (work from nothing). It does not forbid an engine that makes work by freezing water to ice, extracting heat from a single reservoir: a **perpetual motion machine of the second kind**. That is ruled out by the second law: the natural direction of heat flow is from hotter to colder bodies.
 
 ## 2. The Kelvin and Clausius statements
-<span class="scope-taught">taught</span> *L2 §I.D ([[1a131e225246d9749a298f49675c5fe5_MIT8_333F13_Lec2.pdf#page=1|pp.1–2]])*
+<span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=2|Arijit, Kardar p. 2]]*
 
 > [!intuition] Two faces of one law
 > Clausius: heat will not flow from cold to hot by itself. Kelvin: you cannot turn heat from one reservoir entirely into work. If either failed, you could use it to break the other: they are equivalent.
@@ -81,7 +85,7 @@ They are **equivalent**: if one is violated so is the other.
 > Both statements say **sole**: an ordinary refrigerator moves heat from cold to hot, but it needs work and dumps extra heat; an isothermal expansion converts heat completely to work, but the gas ends up expanded (a different final state). The restriction is on processes whose **only** effect is the conversion or transfer.
 
 ## 3. The Carnot engine and Carnot's theorem
-<span class="scope-taught">taught</span> *L2 §I.E ([[1a131e225246d9749a298f49675c5fe5_MIT8_333F13_Lec2.pdf#page=2|pp.2–3]])*
+<span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=2|Arijit, Kardar p. 2]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Bhagwat.pdf#page=1|Bhagwat, p. 1]]*
 
 > [!intuition] Carnot is the speed limit
 > No engine between two reservoirs beats a reversible one, and all reversible engines have the same efficiency $1-T_c/T_h$, independent of the working substance. A 500 K to 300 K engine can never exceed 40 %.
@@ -108,7 +112,7 @@ Heat is not a function of state, so in general we do not know how to join two is
 > **Corollary.** All reversible (Carnot) engines between the same two temperatures have the **same** universal efficiency $\eta(T_H,T_C)$, since each can run the other backward.
 
 ## 4. The thermodynamic temperature scale
-<span class="scope-taught">taught</span> *L2 §I.E ([[1a131e225246d9749a298f49675c5fe5_MIT8_333F13_Lec2.pdf#page=3|pp.3–4]])*
+<span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=3|Arijit, Kardar p. 3]]*
 
 Since the maximum efficiency depends only on the two temperatures and **not on the material**, it can define a temperature scale independent of any substance (unlike the ideal-gas scale, which depends on the dilute-gas limit).
 
@@ -125,7 +129,7 @@ All thermodynamic temperatures are **positive**: by $Q_C/Q_H=T_C/T_H$ the heat e
 > $T_H=500$ K, $T_C=300$ K: $\eta=0.40$; a **Carnot refrigerator** has $\omega=T_C/(T_H-T_C)=1.5$; a **heat pump** delivering heat at $T_H$ has $\mathrm{COP}=T_H/(T_H-T_C)=2.5$ (one joule of work delivers $2.5$ J of heat). A steam power plant at $800$ K and $300$ K has $\eta_{\rm Carnot}=0.625$ (real plants $\approx0.33$–$0.40$). A crude bound for an engine run by the solar-driven temperature difference between Earth's surface ($\approx288$ K) and its emission level ($\approx255$ K): $\eta<1-255/288=0.115$; the real atmospheric heat engine is far less efficient (an upper bound only, not a model).
 
 ## 5. Clausius's theorem and entropy
-<span class="scope-taught">taught</span> *L2 §I.F ([[1a131e225246d9749a298f49675c5fe5_MIT8_333F13_Lec2.pdf#page=4|pp.4–6]])*
+<span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=3|Arijit, Kardar p. 3]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Bhagwat.pdf#page=1|Bhagwat, p. 1]]*
 
 > [!intuition] Entropy is what's conserved in a reversible round trip
 > $\delta Q$ is not exact, but $\delta Q_{\rm rev}/T$ is: dividing by $T$ turns heat into the change of a state function. In an irreversible process the total entropy goes *up*.
@@ -184,11 +188,19 @@ a relation between state functions that holds **generally** (not just for revers
 
 <!-- interactive:end -->
 
+## Quality of heat and entropy transferred
+<span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Bhagwat.pdf#page=1|Bhagwat, p. 1]]*
+
+For a heat engine between fixed reservoirs, $\eta=1-Q_c/Q_h\le1-T_c/T_h$ using positive heat magnitudes. Equivalently $Q_c/T_c\ge Q_h/T_h$. For a given $Q_h$ and sink temperature, hotter heat carries less entropy per joule, and the minimum reject heat is lower. See [[Quality of Heat]].
+
+> [!verify] Entropy generation in a working engine
+> The notebook wording suggests that work production requires entropy generation. A reversible engine produces $Q_h(1-T_c/T_h)$ of work with zero entropy generation. An irreversible engine rejects additional heat $T_cS_{\rm gen}$ for the same input.
+
 ## Map of this chapter
 > [!connection] How TH04 connects
 > **Builds on:** [[TH02 Work Heat and the First Law]] (the first law, work and heat), [[TH03 The Ideal Gas and Adiabatic Processes]] (adiabats and the ideal-gas Carnot cycle).
 > **Leads to:** [[TH05 Potentials Maxwell Relations Stability and the Third Law]] (entropy $\to$ potentials and equilibrium conditions) → [[TH06 From Kinetic Theory to Statistical Mechanics]] ($S=k_B\ln g$).
-> **Concepts:** [[Second Law of Thermodynamics]] · [[Heat Engine]] · [[Kelvin and Clausius Statements]] · [[Carnot Engine]] · [[Carnot Theorem]] · [[Thermodynamic Temperature]] · [[Clausius Theorem]] · [[Entropy]] · [[Fundamental Thermodynamic Relation]] · [[Refrigerator and Heat Pump]] · [[Irreversibility]]
+> **Concepts:** [[Second Law of Thermodynamics]] · [[Heat Engine]] · [[Kelvin and Clausius Statements]] · [[Carnot Engine]] · [[Carnot Theorem]] · [[Thermodynamic Temperature]] · [[Clausius Theorem]] · [[Entropy]] · [[Fundamental Thermodynamic Relation]] · [[Refrigerator and Heat Pump]] · [[Irreversibility]] · [[Quality of Heat]]
 > **Other subjects:** [[CL09 Radiative-Convective Equilibrium]] (the atmosphere as a heat engine driven by a temperature difference), [[Bistability and Tipping Points]] (non-equilibrium steady states), [[Probability - Course Map]] (entropy as $\ln$ of a count), [[Quantum Mechanics - Course Map]] (the third law needs a unique ground state).
 
 ## Summary

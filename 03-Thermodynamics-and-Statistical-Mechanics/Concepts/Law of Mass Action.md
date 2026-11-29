@@ -3,11 +3,17 @@ title: Law of Mass Action
 aliases: ["chemical equilibrium constant", "mass action", "equilibrium constant from partition functions"]
 subject: thermo
 type: concept
-by: [book, own-notes]
+by: [book, own-notes, arijit, bhagwat]
+scope: [taught, extra-book, extra-beyond]
 status: draft
-tags: [subject/thermo, type/concept, src/book, src/own-notes, status/draft, quiz/thermo, quiz/th-tut2]
+tags: [subject/thermo, type/concept, src/book, src/own-notes, status/draft, quiz/thermo, quiz/th-tut2, extra/book, extra/beyond, taught, src/arijit, src/bhagwat]
 ---
 # Law of Mass Action
+
+> [!syllabus] Taught in TD2213
+> - **Arijit** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=15|post midsem thermo, pp. 15–18]]
+> - **Bhagwat** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Bhagwat.pdf#page=4|Bhagwat, pp. 4–5]]
+> These pages establish the taught coverage. The other scope labels below apply to their corresponding examples and extensions.
 
 > [!info] Source
 > Pathria §6.6 (pp. 170–178); Huang §7.5; Schroeder Ch. 5; [[SM05 The Grand Canonical Ensemble and Chemical Equilibrium]] §7.

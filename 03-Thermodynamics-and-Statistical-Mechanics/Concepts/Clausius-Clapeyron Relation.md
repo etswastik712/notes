@@ -2,12 +2,17 @@
 title: Clausius-Clapeyron Relation
 subject: thermo
 type: concept
-scope: [extra-book, extra-beyond]
-by: [book]
+scope: [extra-book, extra-beyond, taught]
+by: [book, arijit, bhagwat]
 status: draft
-tags: [subject/thermo, type/concept, extra/book, extra/beyond, src/book, status/draft, quiz/thermo, quiz/th-tut1]
+tags: [subject/thermo, type/concept, extra/book, extra/beyond, src/book, status/draft, quiz/thermo, quiz/th-tut1, taught, src/arijit, src/bhagwat]
 ---
 # Clausius-Clapeyron Relation
+
+> [!syllabus] Taught in TD2213
+> - **Arijit** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=7|post midsem thermo, pp. 7–8]]
+> - **Bhagwat** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Bhagwat.pdf#page=2|Bhagwat, pp. 2–3]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/tutorials.pdf#page=1|tutorials, p. 1]]
+> These pages establish the taught coverage. The other scope labels below apply to their corresponding examples and extensions.
 
 <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 

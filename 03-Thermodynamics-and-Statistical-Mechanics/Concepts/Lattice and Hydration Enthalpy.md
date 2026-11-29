@@ -4,11 +4,15 @@ aliases: ["Born-Haber cycle", "lattice dissociation enthalpy", "hydration enthal
 subject: thermo
 type: concept
 scope: [taught, extra-book]
-by: [lecture-notes, book]
+by: [lecture-notes, book, bhagwat]
 status: draft
-tags: [subject/thermo, type/concept, taught, extra/book, src/lecture-notes, src/book, status/draft, quiz/thermo, quiz/th-tut2]
+tags: [subject/thermo, type/concept, taught, extra/book, src/lecture-notes, src/book, status/draft, quiz/thermo, quiz/th-tut2, src/bhagwat]
 ---
 # Lattice and Hydration Enthalpy
+
+> [!syllabus] Taught in TD2213
+> - **Bhagwat** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/tutorials.pdf#page=2|tutorials, p. 2]]
+> These pages establish the taught coverage. The other scope labels below apply to their corresponding examples and extensions.
 
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span>
 

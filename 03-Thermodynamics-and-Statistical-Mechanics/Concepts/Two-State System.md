@@ -3,12 +3,17 @@ title: Two-State System
 aliases: ["two-state paramagnet", "coin model", "spin-1/2 counting"]
 subject: thermo
 type: concept
-scope: [extra-book]
-by: [book, own-notes]
+scope: [extra-book, taught]
+by: [book, own-notes, arijit, arun]
 status: draft
-tags: [subject/thermo, type/concept, extra/book, src/book, src/own-notes, status/draft]
+tags: [subject/thermo, type/concept, extra/book, src/book, src/own-notes, status/draft, taught, src/arijit, src/arun]
 ---
 # Two-State System
+
+> [!syllabus] Taught in TD2213
+> - **Arijit** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=24|post midsem thermo, pp. 24–28]]
+> - **Arun** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=8|arun, pp. 8–10]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=13|arun, pp. 13–15]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/tutorials.pdf#page=4|tutorials, pp. 4–7]]
+> These pages establish the taught coverage. The other scope labels below apply to their corresponding examples and extensions.
 
 <span class="scope-extra-book">extra · book</span>
 

@@ -3,14 +3,18 @@ title: Speed of Sound
 aliases: ["Laplace correction", "sound speed"]
 subject: thermo
 type: concept
-scope: [extra-book, extra-beyond]
-by: [lecture-notes]
+scope: [extra-book, extra-beyond, taught]
+by: [lecture-notes, arijit]
 status: draft
-tags: [subject/thermo, type/concept, extra/book, extra/beyond, src/lecture-notes, status/draft]
+tags: [subject/thermo, type/concept, extra/book, extra/beyond, src/lecture-notes, status/draft, taught, src/arijit]
 ---
 # Speed of Sound
 
-<span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
+> [!syllabus] Taught in TD2213
+> - **Arijit** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=3|notes, pp. 3–5]]
+> These pages establish the taught coverage. The other scope labels below apply to their corresponding examples and extensions.
+
+<span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!syllabus] In the syllabus vs extra
 > 🟡 **extra · book:** Zemansky §5.7 ([[Heat and thermodynamics an intermediate textbook (Mark Waldo Zemansky Richard Dittman) (z-library.sk, 1lib.sk, z-lib.sk).pdf#page=141|PDF p.141]]). · 🔵 **extra · beyond:** numbers.

@@ -4,11 +4,15 @@ aliases: ["free expansion"]
 subject: thermo
 type: concept
 scope: [taught]
-by: [lecture-notes]
+by: [lecture-notes, arijit]
 status: draft
-tags: [subject/thermo, type/concept, taught, src/lecture-notes, status/draft]
+tags: [subject/thermo, type/concept, taught, src/lecture-notes, status/draft, src/arijit]
 ---
 # Joule Expansion
+
+> [!syllabus] Taught in TD2213
+> - **Arijit** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=1|Kardar, pp. 1–2]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=2|notes, pp. 2–3]]
+> These pages establish the taught coverage. The other scope labels below apply to their corresponding examples and extensions.
 
 <span class="scope-taught">taught · in syllabus</span>
 
