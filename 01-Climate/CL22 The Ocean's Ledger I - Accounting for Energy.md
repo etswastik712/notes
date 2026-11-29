@@ -161,6 +161,7 @@ Across 35°N the total of ≈ **5.8 PW** is shared: the **atmosphere** dominates
 > 7. Deep convection shifts east: OLR drops (cold high cloud) but absorbed sunlight drops almost as much (−84 W m⁻²), the cloud shortwave and longwave effects (−81, +71) nearly cancel, so the net changes by only a few W m⁻². Globally the OLR rises (+1.22 W m⁻² A−B) and the net falls by 0.44, about **six months after** the Niño-3.4 peak (corr −0.23 at 6 months, OLR +0.41 at 2 months, ASR +0.27 at lag 0; all 🔵 recomputed).
 
 ## Revision booklet cross-check
+<span class="scope-extra-beyond">extra · beyond</span> *Revision booklet pp. 4–6 · regional heat and carbon comparison*
 
 > [!extra-beyond]+ 🔵 Extra (beyond): connect the regional heat and carbon ledgers
 > The radiative contrast creates temperature and pressure gradients that can drive fluid motion. The relevant local energy tendency depends on the convergence of transport as well as the local radiation. A cold eastern boundary can gain surface heat while nearby waters export it in the circulation. Cold upwelled water can also bring dissolved inorganic carbon and nutrients to the surface, so a site gaining heat can release natural CO₂ while supporting biological carbon export. The strength of each depends on local mixing and biology.

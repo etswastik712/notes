@@ -80,11 +80,11 @@ Files live under `physics/quantum-mechanics/`. **No instructor slides**; Lecture
 Page anchors for the typed notes were found from section headings (script in the session, not kept); they are accurate to the page.
 
 ## Thermodynamics (and a little statistical mechanics)
-Files live under `physics/thermodynamics-stat-mech/`. **The folder does not state a syllabus, but two tutorial sheets (2026-11-04) name the course TD2213 and show a chemical-thermodynamics flavour.** The only lecture material is MIT OpenCourseWare 8.333 Lectures 1–4 (Kardar, Chapter I, 7 pp. each with a text layer; printed page = PDF page + 6, + 12, + 18 for L2, L3, L4); treated as `taught`. Details and gaps: [[Thermodynamics and Statistical Mechanics - Course Map]].
+Files live under `physics/thermodynamics-stat-mech/`. The [[TD2213 Taught Coverage]] index uses the local lecture exports, post-midsem photos and Tutorials 1–4 as evidence for taught content. MIT 8.333 Lectures 1–4 (Kardar Ch. I) provide a companion derivation. See the [[Thermodynamics and Statistical Mechanics - Course Map]] for the chapter routes and the separate self-study plan.
 
 | ID | File | Pages | Role |
 |---|---|---|---|
-| L1–L4 | [[0d0ec730e8e02ed0399d39ff05054a72_MIT8_333F13_Lec1.pdf]], [[1a131e225246d9749a298f49675c5fe5_MIT8_333F13_Lec2.pdf]], [[df0c4e121858c0be246b496dd8c39d2c_MIT8_333F13_Lec3.pdf]], [[97dcd8dee3d3301cd7c27745b17b10b5_MIT8_333F13_Lec4.pdf]] | 7 each | taught: TH01–TH05 |
+| L1–L4 | [[0d0ec730e8e02ed0399d39ff05054a72_MIT8_333F13_Lec1.pdf]], [[1a131e225246d9749a298f49675c5fe5_MIT8_333F13_Lec2.pdf]], [[df0c4e121858c0be246b496dd8c39d2c_MIT8_333F13_Lec3.pdf]], [[97dcd8dee3d3301cd7c27745b17b10b5_MIT8_333F13_Lec4.pdf]] | 7 each | companion source for TH01–TH05 |
 | TD1 / TD2 | [[TD2213_Tutorial1.pdf]] / [[Thermodynamics_Tutorial_2_Questions.pdf]] | 1 / 2 (TD2's text layer is garbled: read from page images) | taught: TH07 (T1 Q1; T2 Q1, Q3–Q6), TH08 (T1 Q2–Q4; T2 Q2), TH04 Practice 11 (T1 Q4); T2 Q4 gives no data (Schroeder's table used) |
 | Z | [[Heat and thermodynamics an intermediate textbook (Mark Waldo Zemansky Richard Dittman) (z-library.sk, 1lib.sk, z-lib.sk).pdf]] | 508, **scan** (OCR'd PDF pp.14–150; book page = PDF − 20; Ch.1 PDF 23, Ch.2 49, Ch.3 69, Ch.4 92, Ch.5 126; §5.6 Rüchhardt p.138; §5.7 sound pp.141–146) | extra/book |
 | AI | `Thermodynamics_Ch1-5_Notes` (38), `Zemansky_Thermodynamics_Overview` (8), `Thermo_ConceptSummary_FormulaSheet` (5), `StatMech_Thermodynamics_Kardar_Ch1` (32), `KTG_Chapter` (20 + `.tex`), `Thermo_StatMech_Notes` (83) | AI-written | secondary; TH06 re-derived from the last two |

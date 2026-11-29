@@ -13,6 +13,8 @@ tags: [meta, type/meta]
 
 ## Current handoff · 2026-11-30
 
+- Same-day recheck. The TD2213 formula sheet now follows the local taught scope and includes Tutorial 4. TH10 distinguishes stream pressure, moving-boundary work and the reaction contribution to total moles. Climate adds the booklet’s mixed-layer salt equation, tutorial app links and more concise exam cards. Verification details are in [[Vault Audit]].
+
 - Rechecked source-level examples. Added the isotherm/adiabat slope derivation to TH03 and the small labelled-box cases, two-versus-three-level entropy comparison, and nine-particle/seven-quantum macrostate count to TH09. TH07 flags the two hydrogenation inputs. The coverage index records approximate attribution for overlapping Arun–Bhagwat material.
 
 - Thermodynamics style and coverage pass. All 18 main TH/SM chapters now have at least five intuition callouts, a figure, an in-note concept map and an interactive tool. THX1 also gained local intuition callouts. TH10 gained a concept map. TH01 and TH07 gained tools for dilute-gas thermometry and the copper calorimetry example. TH09 gained an exact Tutorial 4 probability plot and the notebook’s dice and labelled-box examples.

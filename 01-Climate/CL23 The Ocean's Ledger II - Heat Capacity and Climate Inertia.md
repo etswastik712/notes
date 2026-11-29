@@ -201,6 +201,7 @@ A slab that only stores heat nets **zero over a year at every place**. The reana
 > 7. The Arabian Sea: the large mixed-layer inertia means a persistent anomaly; Delhi is dominated by fast weather and seasons. Less sure when the ocean's depth changes through the year (20 m in April to 62 m in July), when upwelling and wind-driven advection move cold water in (the monsoon summer cooling 29.9 → 26.6 °C, not in the slab model) and El Niño-like feedbacks act (Joy's tutorial leaves these out).
 
 ## Revision booklet cross-check
+<span class="scope-extra-beyond">extra · beyond</span> *Revision booklet pp. 2, 8 and 11 · slab transport and penetration depths*
 
 > [!extra-beyond]+ 🔵 Extra (beyond): restore transport to the slab budget
 > For a slab of fixed thickness $h$ with no net horizontal volume divergence, the budget can be written $\rho c_p h\,\partial_t T=Q_{\rm net}-\nabla_h\cdot(\rho c_p h\,\mathbf uT)+Q_{\rm mix}$. Positive flux heats the water. The original one-point slab drops horizontal transport and represents the restoring contributions by a term proportional to $-T'$. Variable-depth layers additionally require a consistent treatment of entrainment and changing heat content.

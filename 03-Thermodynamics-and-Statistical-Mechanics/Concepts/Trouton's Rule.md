@@ -3,17 +3,17 @@ title: Trouton's Rule
 aliases: ["Trouton rule", "entropy of vaporisation"]
 subject: thermo
 type: concept
-scope: [taught, extra-book]
-by: [lecture-notes, book]
+scope: [extra-book, extra-beyond]
+by: [book, own-notes]
 status: draft
-tags: [subject/thermo, type/concept, taught, extra/book, src/lecture-notes, src/book, status/draft, quiz/thermo, quiz/th-tut1]
+tags: [subject/thermo, type/concept, extra/book, extra/beyond, src/book, src/own-notes, status/draft, quiz/thermo, quiz/th-tut1]
 ---
 # Trouton's Rule
 
-<span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span>
+<span class="scope-extra-beyond">extra · beyond</span> <span class="scope-extra-book">extra · book</span>
 
 > [!syllabus] In the syllabus vs extra
-> 🟢 **taught:** Applied to [[TD2213_Tutorial1.pdf#page=1|Tutorial 1]], Q3 (the liquid with $\Delta_{\rm vap}H=40$ kJ mol$^{-1}$ at 80 °C); [[TH08 Gibbs Energy Equilibrium Constants and Phase Boundaries]] §5.
+> 🔵 **extra · beyond:** Compared with the numbers supplied in [[TD2213_Tutorial1.pdf#page=1|Tutorial 1]], Q3 (the liquid with $\Delta_{\rm vap}H=40$ kJ mol$^{-1}$ at 80 °C); [[TH08 Gibbs Energy Equilibrium Constants and Phase Boundaries]] §5.
 > 🟡 **extra · book:** Standard physical chemistry (the range is recalled).
 
 > [!intuition] In one picture

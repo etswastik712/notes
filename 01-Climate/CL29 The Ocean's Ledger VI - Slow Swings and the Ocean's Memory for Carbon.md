@@ -189,6 +189,7 @@ Five quantities tracked through the module: **energy, momentum, mass, salt** (wh
 > **Other subjects:** [[Inorganic Chemistry - Course Map]] (carbonate equilibria, buffers) · [[Probability - Course Map]] (variance of a mean) · [[EE06 Eutrophication and Alternative Stable States]] (positive feedbacks and switches)
 
 ## Revision booklet cross-check
+<span class="scope-extra-beyond">extra · beyond</span> *Revision booklet pp. 3–4, 10 and 12–13 · ENSO wave signs and carbon pumps*
 
 > [!extra-beyond]+ 🔵 Extra (beyond): read the two ENSO wave signs separately
 > In the delayed-oscillator schematic, an eastward downwelling Kelvin signal can deepen the eastern thermocline during growth. A westward Rossby signal and its reflected eastward upwelling Kelvin signal can later shoal it. The travel-time delay supplies a reversal mechanism in the model. Actual events vary in timing and cause, so these arrows do not set an ENSO calendar.

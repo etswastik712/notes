@@ -210,6 +210,7 @@ The left side, the **salt the flow carries**, rises to a **hump of ¼ at $y=\tfr
 > 8. "The AMOC is very likely to weaken over the 21st century in all scenarios (high confidence in the decline, low confidence in how much); medium confidence that it will not collapse abruptly before 2100." A collapse would shift the tropical rain belt south, weaken the African and Asian monsoons, strengthen Southern Hemisphere monsoons and dry Europe.
 
 ## Revision booklet cross-check
+<span class="scope-extra-beyond">extra · beyond</span> *Revision booklet pp. 12–13 · thermal wind and turnover check*
 
 > [!extra-beyond]+ 🔵 Extra (beyond): read the Southern Ocean return in thermal-wind terms
 > The tilted density field and the vertical shear of the Antarctic Circumpolar Current are related. With $z$ up, $y$ north and signed $f$, the zonal thermal-wind relation is $\partial_z u_g=(g/\rho_0 f)\partial_y\rho$. The sloping isopycnals connect deep water with the surface near Antarctica. Wind-driven upwelling, eddy compensation and interior mixing all contribute to the return; a steady geostrophic current does not itself climb a density surface.

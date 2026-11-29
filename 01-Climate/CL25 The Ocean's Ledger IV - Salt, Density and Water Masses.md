@@ -203,6 +203,14 @@ AABW is **colder and denser but not saltier** than NADW: cold water's density de
 
 ## Revision booklet cross-check
 
+<span class="scope-extra-beyond">extra · beyond</span> *Ocean’s Ledger revision booklet, pp. 5–9*
+
+> [!extra-beyond]+ 🔵 Extra (beyond): a mixed-layer salt equation
+> Let $E$, $P$ and $R$ be positive equivalent water fluxes for evaporation, precipitation and runoff into the local surface area (length per time). For a layer of prescribed thickness $h$, the bookkeeping form is
+> $$h\,\partial_t S=S_{\rm ref}(E-P-R)-h\,\mathbf u\cdot\nabla_h S+\mathcal M_S.$$
+> $S_{\rm ref}$ is a representative salinity for the virtual salt flux. $\mathcal M_S$ represents mixing and exchange at the layer base; it has the same dimensions as $h\,\partial_t S$. The first term concentrates salt when fresh water leaves. The advection term can change salinity even at zero local freshwater flux. A changing mixed-layer depth requires its own volume and entrainment budget. This is a layer-average approximation to the salt ledger in §2.
+> [[earth-and-climate/climate/lecture-notes-slides/EC2113 Module 3 Revision Booklet - The Ocean's Ledger.pdf#page=9|Revision booklet, p. 9]]
+
 > [!extra-beyond]+ 🔵 Extra (beyond): regional examples for reading a temperature–salinity section
 > **Atlantic:** winter mixing and subduction ventilate subtropical mode and central waters above the deep branch. Saline Mediterranean overflow entrains Atlantic water near Gibraltar before spreading at intermediate depth, around 1 km in the booklet's schematic. **North Pacific:** Okhotsk shelf processes and mixing contribute to North Pacific Intermediate Water. It appears as a subsurface salinity minimum, distinct from abyssal formation through the North Pacific’s fresh surface cap. **Indian Ocean:** the Bay of Bengal’s freshwater cap suppresses mixing. Arabian Sea high-salinity water and saline Red Sea and Persian Gulf outflows contribute at different depths.
 > The booklet gives indicative ranges for mode and overflow waters. In interpreting a diagram, use relative temperature, salinity, formation pathway and vertical order. Boundaries move by basin and season, so these ranges should not replace Joy’s particular sections.

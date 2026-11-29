@@ -14,7 +14,7 @@ tags: [subject/thermo, type/moc, taught, extra/book, src/lecture-notes, src/book
 > **Part I, thermodynamics (TH01–TH10, THX1):** built from the MIT 8.333 lectures, Zemansky and, since 2026-11-04, the **TD2213 tutorial sheets** (TH07–TH08), so it carries the green/yellow/blue scope labels below (<span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span>).
 > **Part II, statistical mechanics and statistical physics (SM01 onward):** the user's **own self-study**, written from the books in `physics/thermodynamics-stat-mech/books/` with **no course behind it**, so Part II chapters carry **no taught/extra labels**, only a Provenance table. Part II builds on Part I, including the taught examples on finite systems and canonical weights. **Written so far: SM01–SM08** (Part II-A is complete; Part II-B opened with SM08 on 2026-11-02; SM04, kinetic theory, added on request 2026-10-30 and SM01–SM03 deepened the same day; SM05–SM07 written 2026-11-02). See [[#Part II: statistical mechanics (self-study, from the books)]].
 
-Ten chapters (TH07–TH09 added 2026-11-04, **TH10 added 2026-11-12** on open-system balances, mixing and reacting gases from the post-midsem class notes): temperature and the zeroth law; work, heat and the first law; the ideal gas and adiabats; the second law, Carnot engines and entropy; thermodynamic potentials, Maxwell relations, stability and the third law; an optional bridge from kinetic theory to statistical mechanics; then **TH07** enthalpy, Hess's and Kirchhoff's laws and calorimetry, **TH08** Gibbs energy, equilibrium constants, van 't Hoff, Clausius–Clapeyron and entropy generation (both written from the two tutorial sheets), and **TH09** microstates, macrostates and multiplicity from the postulate of equal a priori probabilities (requested elaboration, from Koks, Schroeder, Reif). The main line follows the **MIT 8.333 lectures 1–4** (Kardar's Chapter I), with Zemansky's *Heat and Thermodynamics* Ch. 1–5 for the more elementary ground (thermometers, simple systems, work, ideal-gas experiments).
+Ten chapters (TH07–TH09 added 2026-11-04, **TH10 added 2026-11-12** on open-system balances, mixing and reacting gases from the post-midsem class notes): temperature and the zeroth law; work, heat and the first law; the ideal gas and adiabats; the second law, Carnot engines and entropy; thermodynamic potentials, Maxwell relations, stability and the third law; an optional bridge from kinetic theory to statistical mechanics; then **TH07** enthalpy, Hess's and Kirchhoff's laws and calorimetry, **TH08** Gibbs energy, equilibrium constants, van 't Hoff, Clausius–Clapeyron and entropy generation (both written from the two tutorial sheets), and **TH09** microstates, macrostates and multiplicity from the postulate of equal a priori probabilities (requested elaboration, from Koks, Schroeder, Reif). TH01–TH05 pair the local lecture records with MIT 8.333 Lectures 1–4 and Zemansky. TH10 follows the local treatment of open-system balances, mixing, reacting gases and phase equilibrium.
 
 > [!syllabus] TD2213 course coverage
 > [[TD2213 Taught Coverage]] maps the OneNote exports and post-midsem notebook to page ranges, instructors and concept notes. Books and other non-taught sources carry **extra · book**. Original extensions carry **extra · beyond**.
@@ -45,18 +45,20 @@ flowchart LR
   G7 --> G8
   D --> F9["TH09<br/>microstates,<br/>macrostates, counting"]
   F9 --> F
+  B --> H10["TH10<br/>open-system balances,<br/>mixing and reacting gases"]
+  G8 --> H10
 ```
-Central thread: **temperature exists (0th) $\to$ energy is conserved (1st) $\to$ a state function, entropy, grows (2nd) $\to$ the right potential for each constraint and the stability of equilibrium $\to$ unique ground state at $T=0$ (3rd) $\to$ all of it from counting microstates.**
+Central thread: **temperature exists (0th) $\to$ energy is conserved (1st) $\to$ the entropy of an isolated system cannot decrease (2nd) $\to$ the right potential for each constraint and the stability of equilibrium $\to$ low-temperature entropy and its limits (3rd) $\to$ all of it from counting microstates.**
 
 ## Chapters
 | # | Chapter | Main sources | Status |
 |---|---|---|---|
-| 01 | [[TH01 Temperature and the Zeroth Law]] | MIT L1 §I.A–B; Zemansky Ch. 1–2 | draft |
-| 02 | [[TH02 Work Heat and the First Law]] | MIT L1 §I.C; Zemansky Ch. 3–4 | draft |
-| 03 | [[TH03 The Ideal Gas and Adiabatic Processes]] | MIT L1–L2; Zemansky Ch. 5 | draft |
-| 04 | [[TH04 The Second Law Carnot Engines and Entropy]] | MIT L2 | draft |
-| 05 | [[TH05 Potentials Maxwell Relations Stability and the Third Law]] | MIT L3–L4 | draft |
-| 06 | [[TH06 From Kinetic Theory to Statistical Mechanics]] | AI notes (`KTG_Chapter`, `Thermo_StatMech_Notes`); MIT L4 pointer | draft (supplementary with taught overlap) |
+| 01 | [[TH01 Temperature and the Zeroth Law]] | Arijit’s Kardar and August notes; MIT L1 §I.A–B and Zemansky Ch. 1–2 as companions | draft |
+| 02 | [[TH02 Work Heat and the First Law]] | Arijit’s Kardar and August notes; Bhagwat’s generalised work; MIT L1 and Zemansky as companions | draft |
+| 03 | [[TH03 The Ideal Gas and Adiabatic Processes]] | Arijit’s August notes and Kardar export; MIT L1–L2 and Zemansky Ch. 5 as companions | draft |
+| 04 | [[TH04 The Second Law Carnot Engines and Entropy]] | Arijit’s Kardar export and Bhagwat’s entropy ledger; MIT L2 as a companion | draft |
+| 05 | [[TH05 Potentials Maxwell Relations Stability and the Third Law]] | Arijit and Bhagwat’s Kardar-based notes and Arijit’s post-midsem notes; MIT L3–L4 as companions | draft |
+| 06 | [[TH06 From Kinetic Theory to Statistical Mechanics]] | Arun’s canonical weights and partition function; supplementary kinetic theory and statistical mechanics from the AI notes and reference material | draft (supplementary with taught overlap) |
 | 07 | [[TH07 Enthalpy Thermochemistry and Calorimetry]] | **TD2213 Tutorial 1 Q1, Tutorial 2 Q1, Q3–Q6**; Schroeder §1.6 and data table pp. 404–405 | draft |
 | 08 | [[TH08 Gibbs Energy Equilibrium Constants and Phase Boundaries]] | **TD2213 Tutorial 1 Q2–Q4, Tutorial 2 Q2**; Schroeder §5.1, §5.3, §5.6 | draft |
 | 09 | [[TH09 Microstates Macrostates and Multiplicity]] | Koks Ch. 1–3, 5, 7.9; Schroeder Ch. 2–3; Reif Ch. 2–3; Blundell §4.3 (bridge to Part II); **TD2213 Tutorials 3–4** (probability, multiplicity and fixed-energy counting) | draft (mixed scope) |
@@ -147,10 +149,10 @@ SORT chapter ASC
 ## Sources and what they are
 | ID | File | What it is | Role |
 |---|---|---|---|
-| L1 | [[0d0ec730e8e02ed0399d39ff05054a72_MIT8_333F13_Lec1.pdf]] | MIT 8.333 Lecture 1, Kardar §I.A–I.C (definitions, zeroth law, first law, response functions), 7 pp. | taught: TH01–TH03 |
-| L2 | [[1a131e225246d9749a298f49675c5fe5_MIT8_333F13_Lec2.pdf]] | Lecture 2, §I.D–I.F (second law, Carnot, entropy), 7 pp. | taught: TH03–TH04 |
-| L3 | [[df0c4e121858c0be246b496dd8c39d2c_MIT8_333F13_Lec3.pdf]] | Lecture 3, §I.G–I.H (potentials, Maxwell relations), 7 pp. | taught: TH05 |
-| L4 | [[97dcd8dee3d3301cd7c27745b17b10b5_MIT8_333F13_Lec4.pdf]] | Lecture 4, §I.I–I.J (stability, third law), 7 pp. | taught: TH05 |
+| L1 | [[0d0ec730e8e02ed0399d39ff05054a72_MIT8_333F13_Lec1.pdf]] | MIT 8.333 Lecture 1, Kardar §I.A–I.C (definitions, zeroth law, first law, response functions), 7 pp. | companion source for TH01–TH03 |
+| L2 | [[1a131e225246d9749a298f49675c5fe5_MIT8_333F13_Lec2.pdf]] | Lecture 2, §I.D–I.F (second law, Carnot, entropy), 7 pp. | companion source for TH03–TH04 |
+| L3 | [[df0c4e121858c0be246b496dd8c39d2c_MIT8_333F13_Lec3.pdf]] | Lecture 3, §I.G–I.H (potentials, Maxwell relations), 7 pp. | companion source for TH05 |
+| L4 | [[97dcd8dee3d3301cd7c27745b17b10b5_MIT8_333F13_Lec4.pdf]] | Lecture 4, §I.I–I.J (stability, third law), 7 pp. | companion source for TH05 |
 | Z | [[Heat and thermodynamics an intermediate textbook (Mark Waldo Zemansky Richard Dittman) (z-library.sk, 1lib.sk, z-lib.sk).pdf]] | Zemansky and Dittman, 508 pp., a scan (OCR'd PDF pp.14–150; book page = PDF − 20; chapters start at PDF 23, 49, 69, 92, 126) | extra/book |
 | AI | `Thermodynamics_Ch1-5_Notes.pdf`, `Zemansky_Thermodynamics_Overview.pdf`, `Thermo_ConceptSummary_FormulaSheet.pdf`, `StatMech_Thermodynamics_Kardar_Ch1.pdf`, `KTG_Chapter.pdf`(+`.tex`), `Thermo_StatMech_Notes.pdf` | AI-written notes on Zemansky Ch. 1–5, on Kardar Ch. I and on kinetic theory and ensembles (83 pp.) | secondary; used for cross-checks and TH06 |
 | K | [[Mehran Kardar - Statistical Physics of Particles (2007).pdf]] (+ [[Mehran Kardar - Statistical Physics of Particles, Solution Manual.pdf\|solution manual]]) | *Statistical Physics of Particles*, 332 pp., text layer; PDF page = printed + 12; Ch. 1 thermodynamics, 2 probability, 3 kinetic theory, 4 classical statistical mechanics, 5 interacting particles, 6 quantum statistical mechanics, 7 ideal quantum gases; solutions to selected problems on pp. 211–317 | **Part II spine** |
@@ -162,10 +164,10 @@ SORT chapter ASC
 
 ## Gaps (to ask the instructor / supply later)
 - **Part II has no course behind it.** Which chapters are "needed" for any examination is unknown; the plan follows the books and the user's instruction to cover the equilibrium core, interacting systems and phase transitions, non-equilibrium and applications. Kardar's second volume (*Statistical Physics of Fields*) is not in the folder: SM15–SM21 follow Pathria, Huang, Schwabl and Landau–Lifshitz instead.
-- **Which course and which syllabus** (see the warning above).
+- **TD2213 scope.** [[TD2213 Taught Coverage]] records the taught evidence in the available local sources.
 - **Added 2026-11-12:** the open-system balance, mixing and pressure dependence of equilibrium composition are taught according to the notebook exports. The instructor's answer sheets for Tutorials 1 and 2 contain two arithmetic slips (T1 Q2: $-3.1$ for $-2.82$ J K$^{-1}$mol$^{-1}$; T1 Q3: $88.2$ for $85.9$ °C), and Tutorial 3 Q2's sheet says "$W_{\rm MPD}\to W_{\rm total}$" where only the logarithms agree and "$N$ even" where "divisible by $M$" is meant (TH08 and TH09 flags).
 - MIT Lectures **5 onward** (probability, central limit theorem, kinetic theory, Liouville, ensembles) are not present; TH06 stands in with the AI notes.
-- Statistical mechanics of **quantum** systems (Bose and Fermi gases, photon gas derivation of Planck, Debye model) is only touched (TH06 §7).
+- The self-study plan and the status of its quantum chapters are in Part II-B above.
 - The MIT notes cite **"test 1 review problems"** (proofs that $E=E(T)$ for the ideal gas, the Carnot construction for any $E(T)$, a test of the third law for glasses); not in the folder. TH05 supplies the first.
 
 ## Interdisciplinary chapter (host: Thermodynamics)
@@ -183,9 +185,9 @@ SORT chapter ASC
 **Revision map** · [[Thermodynamics - Revision Map.canvas|Open the TD2213 cascade canvas]]. Follow five taught routes through temperature and sound, engines, potentials and phase equilibrium, chemical thermodynamics, and microstate counting.
 
 - [[TD2213 Taught Coverage]] provides a page and concept index by instructor.
-- A printable formula sheet: [[th-formula-sheet.pdf]] (3 pages; TH07–TH09 tables added 2026-11-04).
-- **Quiz 2026-11-13 (TD2213 Tutorials 1–2): [[Thermodynamics Quiz Prep]]**: every tutorial question mapped to its solution, formulas, traps, derivations and a 12-question self-test; everything related is tagged `#quiz/th-tut1`, `#quiz/th-tut2` (search `tag:#quiz/thermo`). The formula sheet now also has TH10 and the Tutorial 3 rows (2026-11-12).
-- Practice with solutions lives at the end of each chapter (6 × 10 problems).
+- A printable [[th-formula-sheet.pdf|TD2213 formula sheet]], including Tutorial 4 and the fixed-energy counting checks.
+- **Quiz 2026-11-13 (TD2213 Tutorials 1–2): [[Thermodynamics Quiz Prep]]**: every tutorial question mapped to its solution, formulas, traps, derivations and a 12-question self-test; everything related is tagged `#quiz/th-tut1`, `#quiz/th-tut2` (search `tag:#quiz/thermo`). Tutorials 3 and 4 are worked in TH09.
+- Practice with solutions lives in the chapter notes.
 - Part II-A (SM01–SM07) formula sheet: [[sm-formula-sheet.pdf]] (3 pages: formulas, key numbers, recalled inputs flagged). The numbers behind every chapter are in `scripts/sm*_numbers.py`.
 - Self-test and traps for SM01–SM08: [[Statistical Mechanics Quiz Prep]] (ten core formulas, twelve cross-chapter traps, fifteen blank-page derivations, 24 questions with collapsed answers).
 

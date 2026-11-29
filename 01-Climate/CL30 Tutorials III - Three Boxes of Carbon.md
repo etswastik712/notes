@@ -208,6 +208,7 @@ Presets along the top; **What goes in** (*Our emissions*: the carbon that went i
 > **Other subjects:** [[Inorganic Chemistry - Course Map]] (acid–base equilibria, $k_1,k_2$ of carbonic acid) · [[EE02 Structured Population Models]] (compartment models, slowest-eigenvalue bottlenecks)
 
 ## Revision booklet cross-check
+*Source check: rounded reservoir scales and BEAM inputs, booklet pp. 10 and 12*
 
 > [!verify] Keep the rounded reservoir scales separate from the fitted model
 > The booklet's illustrative inventory is about 600 PgC in preindustrial air, 900 PgC in the surface ocean and 37,000 PgC at depth. The **BEAM** initial state in §2 uses 595, 714 and 35,680 GtC, respectively (one PgC equals one GtC). Keep the model inputs for its exercises and the rounded booklet values for scale comparison. Likewise, the booklet's long-lived atmospheric share is an approximate discussion value. It is not a fixed fraction for all emission scenarios or all stages of sediment and rock adjustment.

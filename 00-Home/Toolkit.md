@@ -7,7 +7,7 @@ tags: [meta, type/meta]
 Everything installed or scripted for this vault, and how to use it.
 
 ## 1. Obsidian plugins
-Installed from `~/Documents/Landlab-SSIIM-Vault/.obsidian/plugins` into `.obsidian/plugins/` (with their saved settings); the enabled plugins are listed in `.obsidian/community-plugins.json`. In Obsidian: *Settings → Community plugins → turn off Restricted mode*; they load from disk, no download needed. As of 2026-11-30 the manifest has 27 entries, including `card-note`.
+Installed from `~/Documents/Landlab-SSIIM-Vault/.obsidian/plugins` into `.obsidian/plugins/` (with their saved settings); the enabled plugins are listed in `.obsidian/community-plugins.json`. In Obsidian: *Settings → Community plugins → turn off Restricted mode*; they load from disk, no download needed. As of 2026-11-30 the manifest has 32 entries, including `card-note`.
 
 | Group | Plugins | Use here |
 |---|---|---|

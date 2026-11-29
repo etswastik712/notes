@@ -38,7 +38,7 @@ tags: [subject/thermo, type/chapter, taught, extra/beyond, src/lecture-notes, sr
 > - describe a reacting mixture by the **extent of reaction** $\varepsilon$, find the equilibrium composition from $K$, and predict the effect of pressure, inert gas and $\Delta\nu$ on it.
 
 > [!intuition] The one-sentence story
-> Treat the system as a box with a **boundary** that heat, work and matter can cross, and write down, for the whole box, what comes in minus what goes out equals what accumulates; the only thing that is *not* conserved is entropy, which can only be **generated** inside. Mixing and reacting are then the simplest "processes inside": ideal gases mix without any energy change, purely because the number of accessible arrangements grows ($\Delta S_{\rm mix}>0$, $\Delta G_{\rm mix}<0$), and a reaction proceeds until the slope $\partial G/\partial\varepsilon=\sum\nu_i\mu_i$ of the **Gibbs energy of the mixture** is zero; the mixing terms make that minimum interior, so no reaction ever goes quite to completion.
+> Treat the system as a box with a **boundary** that heat, work and matter can cross, and write down, for the whole box, what comes in minus what goes out equals what accumulates; the only thing that is *not* conserved is entropy, which can only be **generated** inside. Mixing and reacting are then the simplest "processes inside": ideal gases mix without any energy change, purely because the number of accessible arrangements grows ($\Delta S_{\rm mix}>0$, $\Delta G_{\rm mix}<0$), and for the reversible ideal-gas reactions considered here, the equilibrium extent is the interior minimum of the Gibbs energy. Its slope there is zero.
 
 ![[fig_th10_mixing_reacting.png]]
 *A: entropy and Gibbs energy of mixing of two ideal gases against the mole fraction; the maximum is $R\ln2$ at $x=\tfrac12$ and $\Delta G_{\rm mix}=-T\Delta S_{\rm mix}$ at 298.15 K (§4). B: $[G(\varepsilon)-G(0)]/RT$ for $\mathrm{SO_2}+\tfrac12\mathrm{O_2}\rightleftharpoons\mathrm{SO_3}$ with $K=10$ (illustrative) at 0.1, 1 and 10 bar; the minima are at $\varepsilon=0.571,\ 0.764,\ 0.882$ (§5). C: equilibrium extent against pressure for $\Sigma\nu=-\tfrac12,\ 0,\ +1$ (§5). Numbers: `scripts/th10_numbers.py`; `scripts/fig_th10.py`.*
@@ -65,10 +65,10 @@ flowchart LR
 > A tank with a feed line is open while fluid crosses that line. Shut the valve and the same tank is closed. The equations follow the chosen boundary and operating conditions.
 
 - **The boundary defines the system.** *No heat exchange* $\Rightarrow$ **adiabatic**; *no matter exchange* $\Rightarrow$ **closed**; *neither heat, work nor matter* $\Rightarrow$ **isolated**. A system that exchanges matter is **open**.
-- **Notation of the notes.** A superscript **t** means *total* (an extensive quantity, = number of moles times the molar value, e.g. $U^{\rm t}=nU$) and a **dot** means a rate $\mathrm d/\mathrm dt$; $\dot n$ is the *net* molar flow rate into the system.
+- **Notation of the notes.** A superscript **t** means *total* (an extensive quantity, = number of moles times the molar value, e.g. $U^{\rm t}=nU$) and a **dot** means a rate $\mathrm d/\mathrm dt$; $\dot n$ denotes a signed **one-stream** molar flow rate, positive inward. For several streams use separate inlet and outlet rates. In a reacting vessel, the derivative of total moles also includes the reaction term $\dot\varepsilon\sum_i\nu_i$.
 - **Measurable versus conceptual.** $P,V,T,n$ can be read off an instrument; $S,H,G,U$ (and $A$) are **conceptual**: they can only be inferred through the relations of TH05 (Maxwell relations convert "conceptual" derivatives into measurable ones).
-- **Closed systems and what stays constant** (notebook p. 15, dated 14/10/26). *Single component, closed:* $n$ constant. *Several components, non-reacting:* each $n_i$ constant. *Reacting:* neither the $n_i$ nor the total $n_t$ stays constant, and the reaction **need not go to completion** (§5).
-- **State postulate.** For a single-phase pure substance, fixing **two intensive properties** fixes all the others (the notebook's statement; it is the Gibbs phase rule for one component and one phase, $F=C-\Phi+2=2$).
+- **Closed systems and what stays constant** (notebook p. 15, dated 14/10/26). *Single component, closed:* $n$ constant. *Several components, non-reacting:* each $n_i$ constant. *Reacting:* individual species amounts can change. For one reaction the total changes by $\varepsilon\sum_i\nu_i$, which is zero when the net stoichiometric coefficient sum vanishes. The reaction **need not go to completion** (§5).
+- **State postulate.** For a single-phase pure substance, fixing **two independent intensive properties** fixes all the others (the notebook's statement; it is the Gibbs phase rule for one component and one phase, $F=C-\Phi+2=2$).
 
 ## 2. The big equation: the energy balance of an open system
 <span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Bhagwat.pdf#page=1|Bhagwat, p. 1]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=1|Arijit, post-midsem p. 1]]–2* · <span class="scope-extra-beyond">extra · beyond</span> *multi-stream and steady-flow forms, examples*
@@ -76,21 +76,23 @@ flowchart LR
 > [!intuition] A stream brings its own energy and must be pushed in
 > To deliver a parcel into a control volume, upstream fluid does pressure work as it pushes the parcel across the inlet. Its enthalpy combines that flow work with the parcel’s internal energy.
 
-$$\boxed{\ \frac{\mathrm dU^{\rm t}}{\mathrm dt}=\dot Q-P\frac{\mathrm dV^{\rm t}}{\mathrm dt}+\dot n\,(U+PV)+\dot W\ }$$
+$$\boxed{\ \frac{\mathrm dU^{\rm t}}{\mathrm dt}=\dot Q-P_{\rm b}\frac{\mathrm dV^{\rm t}}{\mathrm dt}+\dot n H_{\rm stream}+\dot W\ }.$$
+
+The notebook writes $P$ for both pressures. Here $P_{\rm b}$ is the pressure associated with the moving-boundary work, while $H_{\rm stream}=U_{\rm stream}+P_{\rm stream}V_{\rm stream}$ uses the state at the flow port. This form neglects changes in bulk kinetic and gravitational potential energy.
 
 Term by term (the notes' annotation):
 - $\dot Q$: **heat** entering through the boundary;
-- $-P\,\mathrm dV^{\rm t}/\mathrm dt$: **expansion work** done *by* the system against its surroundings;
-- $\dot nU$: the **energy carried in by the matter** ($\dot n$ moles per second, $U$ per mole);
-- $\dot n\,PV$: the **flow work** done *on* the system in pushing $\dot n$ moles per second, of molar volume $V$ (the incoming material's), into it at pressure $P$;
+- $-P_{\rm b}\,\mathrm dV^{\rm t}/\mathrm dt$: the **expansion-work term**, negative when the system does work on its surroundings;
+- $\dot n U_{\rm stream}$: the **internal energy carried by the matter**;
+- $\dot n\,P_{\rm stream}V_{\rm stream}$: the signed **flow work** at the port;
 - $\dot W$: **all the other work** (shaft, electrical, any non-$PV$ work).
 
 Because $U+PV=H$, the matter term is $\dot n\,H$: "as if the material did not take up volume and just carried the energy $H$." (For a flow leaving the system $\dot n<0$, and $H$ is that of the outgoing stream.) The equation is the **conservation of energy** (mass plus energy for nuclear processes is not considered; the notes' remark).
 
 **Special cases.**
-- **Closed, no other work** ($\dot n=0$, $\dot W=0$): $\dfrac{\mathrm dU^{\rm t}}{\mathrm dt}=\dot Q-P\dfrac{\mathrm dV^{\rm t}}{\mathrm dt}$; per mole $\dfrac{\mathrm dU}{\mathrm dt}=\dot q-P\dfrac{\mathrm dv}{\mathrm dt}$, with the shorthand $\mathrm dU=\mathrm dQ-P\,\mathrm dV$: **the first law**.
+- **Closed, no other work** ($\dot n=0$, $\dot W=0$): $\dfrac{\mathrm dU^{\rm t}}{\mathrm dt}=\dot Q-P_{\rm b}\dfrac{\mathrm dV^{\rm t}}{\mathrm dt}$; for fixed total moles, per mole $\dfrac{\mathrm dU}{\mathrm dt}=\dot q-P_{\rm b}\dfrac{\mathrm dv}{\mathrm dt}$, with the shorthand $\mathrm dU=\mathrm dQ-P\,\mathrm dV$: **the first law**.
 - 🔵 **Several streams:** replace $\dot n H$ by $\sum_{\rm in}\dot n_kH_k-\sum_{\rm out}\dot n_kH_k$.
-- 🔵 **Steady flow** ($\mathrm dU^{\rm t}/\mathrm dt=\mathrm dV^{\rm t}/\mathrm dt=0$): $\ \sum_{\rm in}\dot nH-\sum_{\rm out}\dot nH+\dot Q+\dot W=0$: an **enthalpy balance** (the open-system face of $H$ in [[TH07 Enthalpy Thermochemistry and Calorimetry]]).
+- 🔵 **Steady flow through a fixed control volume** ($\mathrm dU^{\rm t}/\mathrm dt=\mathrm dV^{\rm t}/\mathrm dt=0$): $\ \sum_{\rm in}\dot nH-\sum_{\rm out}\dot nH+\dot Q+\dot W=0$: an **enthalpy balance** (the open-system face of $H$ in [[TH07 Enthalpy Thermochemistry and Calorimetry]]).
 
 ## 3. The entropy balance and entropy generation
 <span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Bhagwat.pdf#page=1|Bhagwat, p. 1]]–2 · [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=3|Arijit, post-midsem p. 3]]–5*
@@ -101,8 +103,8 @@ Because $U+PV=H$, the matter term is $\dot n\,H$: "as if the material did not ta
 $$\boxed{\ \frac{\mathrm dS^{\rm t}}{\mathrm dt}=\frac{\dot Q}{T}+\dot n\,S+\dot S^{\rm t}_{\rm gen}\ }$$
 Entropy enters with the heat (at the boundary temperature $T$) and with the matter ($S$ per mole) and is **generated inside** by irreversible processes: $\dot S^{\rm t}_{\rm gen}\ge0$, $=0$ for a reversible process (the second law). A reversible heat transfer ($\Delta T\to0$) generates none; my reading of the notebook's remark (partly illegible): *entropy is also generated in any spontaneous process whenever a finite temperature difference $\Delta T$ exists.* "More $T$ difference, more entropy gained or lost for the same $\dot Q$": the entropy generated by heat flow is $\dot Q\,(1/T_B-1/T_A)$ ([[TH08 Gibbs Energy Equilibrium Constants and Phase Boundaries]] §2).
 
-**Closed system, no shaft work.** Combine with §2: $\dot Q=T\,\mathrm dS^{\rm t}/\mathrm dt-T\dot S^{\rm t}_{\rm gen}$ (equal to $T\,\mathrm dS^{\rm t}/\mathrm dt$ for a reversible process), hence
-$$T\dot S^{\rm t}_{\rm gen}=-\frac{\mathrm dU^{\rm t}}{\mathrm dt}+T\frac{\mathrm dS^{\rm t}}{\mathrm dt}-P\frac{\mathrm dV^{\rm t}}{\mathrm dt}\ \ (\ge0).$$
+**Closed system with only pressure–volume work and heat exchange at one temperature.** Combine with §2: $\dot Q=T\,\mathrm dS^{\rm t}/\mathrm dt-T\dot S^{\rm t}_{\rm gen}$ (equal to $T\,\mathrm dS^{\rm t}/\mathrm dt$ for a reversible process), hence
+$$T\dot S^{\rm t}_{\rm gen}=-\frac{\mathrm dU^{\rm t}}{\mathrm dt}+T\frac{\mathrm dS^{\rm t}}{\mathrm dt}-P_{\rm b}\frac{\mathrm dV^{\rm t}}{\mathrm dt}\ \ (\ge0).$$
 For spontaneous changes of the closed system under the stated constraints, the entropy generation is nonnegative. A negative value for a proposed direction means the direction is incompatible with those constraints. Zero entropy generation describes a reversible process, including the equilibrium limit. With the free energies $A=U-TS$ (Helmholtz) and $G=H-TS$ (Gibbs): at **constant $T,V$**, $\mathrm dA=-T\,\mathrm dS_{\rm gen}\le0$; at **constant $T,P$**, $\mathrm dG=\mathrm dU+P\,\mathrm dV-T\,\mathrm dS=\boxed{-T\,\mathrm dS_{\rm gen}}\le0$, i.e. **$G$ decreases in every spontaneous change and is minimal at equilibrium** ([[TH08 Gibbs Energy Equilibrium Constants and Phase Boundaries]] §1; TH05).
 
 ### 3.1 Three flow examples 🔵 (numbers: `scripts/th10_numbers.py`)
@@ -164,8 +166,8 @@ The notes' example: $\mathrm{SO_2}+\tfrac12\mathrm{O_2}\rightleftharpoons\mathrm
 $$\Big(\frac{\partial G^{\rm t}}{\partial\varepsilon}\Big)_{T,P}=\sum_i\nu_i\mu_i=\Delta_rG=RT\ln\frac QK\qquad\text{(the driving force of the reaction)},$$
 negative: the reaction goes forward; **zero: equilibrium**; the extent at equilibrium is where $G^{\rm t}(\varepsilon)$ is **minimal**.
 
-**The equilibrium constant and pressure.** With $\mu_i=G_i^\circ+RT\ln(x_iP/P^\circ)$ and $\Delta G^\circ=\sum\nu_iG_i^\circ$, $\sum\nu_i\mu_i=0$ gives $\Delta G^\circ=-RT\ln K$ with
-$$\boxed{K=\prod_i\Big(\frac{x_iP}{P^\circ}\Big)^{\nu_i}=\Big[\prod_ix_i^{\nu_i}\Big]\Big(\frac P{P^\circ}\Big)^{\sum_i\nu_i}}$$
+**The equilibrium constant and pressure.** With $\mu_i=G_i^\circ+RT\ln(x_iP/P^\circ)$ and $\Delta G^\circ=\sum\nu_iG_i^\circ$, $\sum\nu_i\mu_i=0$ gives $\Delta G^\circ=-RT\ln K$ with the mole fractions evaluated **at equilibrium** in the expression below.
+$$\boxed{K=Q_{\rm eq}=\prod_i\Big(\frac{x_iP}{P^\circ}\Big)^{\nu_i}=\Big[\prod_ix_i^{\nu_i}\Big]\Big(\frac P{P^\circ}\Big)^{\sum_i\nu_i}}$$
 ($\Delta G^\circ$ and $K$ depend on $T$ only: [[TH08 Gibbs Energy Equilibrium Constants and Phase Boundaries]] §3). Hence **at fixed $K$ the composition $\prod x_i^{\nu_i}=K(P/P^\circ)^{-\Sigma\nu}$ depends on $P$ unless $\Sigma\nu=0$**: the notes' statements, "if $\sum\nu_i=0$ the $P/P^\circ$ factors cancel so pressure won't shift equilibrium"; "$\sum\nu_i=-\tfrac12$: $K$ depends on $P^{-1/2}$, so higher $P$ pushes the reaction forward (to fewer moles)." In words (**Le Chatelier**): raising the pressure favours the side with fewer moles of gas.
 
 > [!example] $\mathrm{SO_2}+\tfrac12\mathrm{O_2}\rightleftharpoons\mathrm{SO_3}$ with $K=10$ (illustrative value, not a measured $K$) 🔵
@@ -180,8 +182,8 @@ $$\boxed{K=\prod_i\Big(\frac{x_iP}{P^\circ}\Big)^{\nu_i}=\Big[\prod_ix_i^{\nu_i}
 >
 > **$\Sigma\nu=0$:** $\mathrm H_2+\mathrm I_2\rightleftharpoons2\mathrm{HI}$ (start $1,1,0$): $K=\dfrac{4\varepsilon^2}{(1-\varepsilon)^2}$, so $\varepsilon_{\rm eq}=\dfrac{\sqrt K}{2+\sqrt K}$ at every pressure ($K=50$: $0.7795$). **$\Sigma\nu=+1$:** $\mathrm N_2\mathrm O_4\rightleftharpoons2\mathrm{NO_2}$ (start $1,0$): $K=\dfrac{4\varepsilon^2}{1-\varepsilon^2}\dfrac P{P^\circ}$, $\varepsilon_{\rm eq}=\sqrt{K/(K+4P/P^\circ)}$; $K=0.15$ (illustrative): $\varepsilon_{\rm eq}=0.522,\ 0.190,\ 0.061$ at $0.1,\ 1,\ 10$ bar: the dissociation *falls* as $P$ rises.
 
-> [!key] Why a gas reaction never goes to completion (nor fails to start) 🔵
-> $\partial G^{\rm t}/\partial\varepsilon=RT\ln(Q/K)$. As $\varepsilon\to0$ a **product** has $x\to0$, so $Q\to0$ and the slope $\to-\infty$ (the first bit of reaction always lowers $G$); as the limiting **reactant** runs out, $x\to0$ in a denominator, $Q\to\infty$ and the slope $\to+\infty$. For SO$_2$/SO$_3$ at $K=10$, $P=1$ bar: $\ln(Q/K)=-15.57$ at $\varepsilon=10^{-6}$ and $+18.77$ at $1-10^{-6}$. The cause is the **entropy of mixing** terms $n_i\ln x_i$ in $G$: the minimum is always interior (Fig. B; the grid minimum $\varepsilon=0.7640$ and the root of $Q=K$, $0.76448$, coincide).
+> [!key] Why these ideal-gas examples have an interior equilibrium 🔵
+> $\partial G^{\rm t}/\partial\varepsilon=RT\ln(Q/K)$. As $\varepsilon\to0$ a **product** has $x\to0$, so $Q\to0$ and the slope $\to-\infty$ (the first bit of reaction always lowers $G$); as the limiting **reactant** runs out, $x\to0$ in a denominator, $Q\to\infty$ and the slope $\to+\infty$. For SO$_2$/SO$_3$ at $K=10$, $P=1$ bar: $\ln(Q/K)=-15.57$ at $\varepsilon=10^{-6}$ and $+18.77$ at $1-10^{-6}$. The **entropy of mixing** terms $n_i\ln x_i$ in $G$ give the divergent slopes in this example and place its equilibrium in the interior (Fig. B; the grid minimum $\varepsilon=0.7640$ and the root of $Q=K$, $0.76448$, coincide).
 
 > [!example] The notebook's $\Sigma\nu=0$ example: the water-gas shift $\mathrm{CO}+\mathrm{H_2O}\rightleftharpoons\mathrm{CO_2}+\mathrm{H_2}$ at 1100 K (pp. 17–18)
 > The page writes $K$ with $x_i$ and $P/P^\circ$ and notes that for $\Sigma\nu=0$ **the $P/P^\circ$ factors cancel, so pressure has no effect**. At $1100$ K it takes $\Delta G^\circ=0$ (so $K=1$) and starts with $1$ mol CO and $1$ mol steam: $n=(1-\varepsilon,\,1-\varepsilon,\,\varepsilon,\,\varepsilon)$, $\sum n=2$, $K=\dfrac{(\varepsilon/2)^2}{((1-\varepsilon)/2)^2}=1\Rightarrow\boxed{\varepsilon=\tfrac12}$. A side calculation on the page with $1$ mol CO and $2$ mol steam gives $\varepsilon^2=(1-\varepsilon)(2-\varepsilon)=2-3\varepsilon+\varepsilon^2$, so $\boxed{\varepsilon=\tfrac23}$ (both exact; more steam pushes the reaction forward). The general statement of the page: $-\dfrac{\Delta G^\circ_T}{RT}=\ln\Big(\dfrac{\text{products}}{\text{reactants}}\Big)\Big(\dfrac P{P^\circ}\Big)^{\Sigma\nu}$, so $\dfrac{\rm prod}{\rm react}=e^{-\Delta G^\circ/RT}\Big(\dfrac P{P^\circ}\Big)^{-\Sigma\nu}$ [the notebook writes the exponent as $+\Sigma\nu$ in the last line; I have corrected the sign to agree with the first line]: **for $P>P^\circ$ and $\Sigma\nu<0$ products increase with $P$; for $\Sigma\nu>0$ products decrease**. (The $\Delta G^\circ=0$ at 1100 K is the page's given, not a looked-up value.)
@@ -224,11 +226,11 @@ If $G^v<G^l$ then $\mathrm dG^{\rm t}<0$ requires $\mathrm dn^v>0$: **the liquid
 
 ## Summary
 > [!summary] Cheat-sheet
-> - **Open system (energy):** $\dfrac{\mathrm dU^{\rm t}}{\mathrm dt}=\dot Q-P\dfrac{\mathrm dV^{\rm t}}{\mathrm dt}+\dot n(U+PV)+\dot W$, $U+PV=H$; closed, no work: $\mathrm dU=\mathrm dQ-P\mathrm dV$; steady flow: $\sum\dot nH_{\rm in}-\sum\dot nH_{\rm out}+\dot Q+\dot W=0$.
+> - **Open system (energy):** $\dfrac{\mathrm dU^{\rm t}}{\mathrm dt}=\dot Q-P_{\rm b}\dfrac{\mathrm dV^{\rm t}}{\mathrm dt}+\dot nH_{\rm stream}+\dot W$, $U+PV=H$; closed, only boundary work: $\mathrm dU=\mathrm dQ-P\mathrm dV$; steady flow: $\sum\dot nH_{\rm in}-\sum\dot nH_{\rm out}+\dot Q+\dot W=0$.
 > - **Entropy:** $\dfrac{\mathrm dS^{\rm t}}{\mathrm dt}=\dfrac{\dot Q}T+\dot nS+\dot S_{\rm gen}$, $\dot S_{\rm gen}\ge0$; closed: $T\dot S_{\rm gen}=-\dot U^{\rm t}+T\dot S^{\rm t}-P\dot V^{\rm t}$; constant $T,P$: $\mathrm dG=-T\mathrm dS_{\rm gen}\le0$.
 > - **Examples:** heater 300→600 K, 1 mol s$^{-1}$: $\dot Q=8730$ W, $\dot S_{\rm gen}=9.26$ W K$^{-1}$ (wall at 800 K); throttle $10\to1$ bar: $\dot S_{\rm gen}=\dot nR\ln10=19.15$ W K$^{-1}$, $T_{\rm out}=T_{\rm in}$; tank filling: $T_f=\gamma T_{\rm line}$ (420 K for 300 K, $\gamma=\tfrac75$).
 > - **Mixing:** $\Delta S_{\rm mix}=-R\sum n_i\ln x_i$, $\Delta H_{\rm mix}=0$, $\Delta G_{\rm mix}=RT\sum n_i\ln x_i$; $\mu_i=\mu_i^\circ+RT\ln(x_iP/P^\circ)$; max $R\ln N$; air: $4.27$ J mol$^{-1}$K$^{-1}$, $-1.27$ kJ mol$^{-1}$ at 298 K.
-> - **Reacting gases:** $n_i=n_i^0+\nu_i\varepsilon$; $\partial G/\partial\varepsilon=\sum\nu_i\mu_i=RT\ln(Q/K)$; $K=\prod(x_iP/P^\circ)^{\nu_i}=\prod x_i^{\nu_i}(P/P^\circ)^{\Sigma\nu}$; $\Sigma\nu<0$: higher $P$ → products; $\Sigma\nu>0$: reactants; $\Sigma\nu=0$: no effect; inert at constant $P$ = lower $P$; at constant $V$: no effect; the minimum of $G(\varepsilon)$ is interior.
+> - **Reacting gases:** $n_i=n_i^0+\nu_i\varepsilon$; $\partial G/\partial\varepsilon=\sum\nu_i\mu_i=RT\ln(Q/K)$; $K=\prod(x_iP/P^\circ)^{\nu_i}=\prod x_i^{\nu_i}(P/P^\circ)^{\Sigma\nu}$; $\Sigma\nu<0$: higher $P$ → products; $\Sigma\nu>0$: reactants; $\Sigma\nu=0$: no effect; inert at constant $P$ = lower $P$; at constant $V$: no effect; the examples have an interior minimum as long as all participating species can coexist and the two limits bracket the equilibrium.
 > - **Liquid–vapour:** $\mathrm dG^{\rm t}=(G^v-G^l)\mathrm dn^v$; equilibrium $G^v=G^l$; coexistence gives Clausius–Clapeyron.
 
 ## Practice

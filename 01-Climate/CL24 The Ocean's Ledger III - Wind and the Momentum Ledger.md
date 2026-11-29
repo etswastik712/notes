@@ -177,13 +177,14 @@ The surface of the Arabian Sea (10–20°N, 60–70°E) is **29.9 °C in May and
 > 8. The block has only wind stress and Coriolis, which cancel only if opposite, so Coriolis (⊥ to motion) forces the motion 90° to the wind. The ice rides on the top of the layer, where the water moves at ≈ 45° (the spiral), and feels the wind directly as well.
 
 ## Revision booklet cross-check
+<span class="scope-extra-beyond">extra · beyond</span> *Revision booklet pp. 9 and 13 · Sverdrup balance and Ekman units*
 
 > [!extra-beyond]+ 🔵 Extra (beyond): the interior vorticity budget
 > In a steady large-scale wind-driven interior with negligible bottom torque and friction, let $V=\int v\,dz$ be volume transport per unit zonal width and $\beta=\partial f/\partial y$. The Sverdrup balance is $\beta V=(\partial_x\tau_y-\partial_y\tau_x)/\rho_0$. In the NH subtropical interior the curl is negative, giving equatorward transport. A narrow western boundary return closes the mass budget. Friction or inertia enters the boundary vorticity budget, which is outside the simple interior relation.
 > [[earth-and-climate/climate/lecture-notes-slides/EC2113 Module 3 Revision Booklet - The Ocean's Ledger.pdf#page=9|revision booklet p. 9]] · [[earth-and-climate/climate/lecture-notes-slides/EC2113 Module 3 Revision Booklet - The Ocean's Ledger.pdf#page=13|revision booklet p. 13]]
 
 > [!pitfall] Ekman signs and transport units
-> With $z$ up and stress vanishing below the layer, the booklet’s $-fv=\rho_0^{-1}\partial_z\tau_x$ and $fu=\rho_0^{-1}\partial_z\tau_y$ integrate to $(M_x,M_y)=(\tau_y/f,-\tau_x/f)$ for **mass** transport. Divide by $\rho_0$ for volume transport per unit width. Take the vertical component of $\nabla_h\times(oldsymbol\tau/f)/\rho_0$ for pumping, with upward velocity positive. Use the separate boundary and equatorial arguments as $f\to 0$ or near a coast.
+> With $z$ up and stress vanishing below the layer, the booklet’s $-fv=\rho_0^{-1}\partial_z\tau_x$ and $fu=\rho_0^{-1}\partial_z\tau_y$ integrate to $(M_x,M_y)=(\tau_y/f,-\tau_x/f)$ for **mass** transport. Divide by $\rho_0$ for volume transport per unit width. Take the vertical component of $\nabla_h\times(\boldsymbol\tau/f)/\rho_0$ for pumping, with upward velocity positive. Use the separate boundary and equatorial arguments as $f\to 0$ or near a coast.
 > [[earth-and-climate/climate/lecture-notes-slides/EC2113 Module 3 Revision Booklet - The Ocean's Ledger.pdf#page=9|revision booklet p. 9]]
 
 ## Provenance
