@@ -1,0 +1,101 @@
+---
+title: "QF04 Quantising the Free Scalar Field"
+subject: qft
+type: chapter
+chapter: 4
+part: "II · QFT I"
+depth: "QFT I · final-year UG"
+scope: [extra-book, extra-beyond]
+by: [book, self-study]
+status: draft
+prereq: ["[[QF02 Relativistic Fields Modes and Propagators]]","[[QM05 The Harmonic Oscillator]]"]
+tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/draft]
+---
+# QF04 Quantising the Free Scalar Field
+
+◀ [[QF03 Noether Currents and the Electromagnetic Field]] · [[Quantum Field Theory - Course Map]] · [[QF05 Quantising Spinors and Photons]] ▶
+
+<span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span> · QFT I · final-year UG
+
+> [!syllabus] Self-study scope
+> - 🟡 **Extra · book:** Canonical quantisation, normal mode expansion, Fock space, microcausality and time ordering.
+> - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
+
+> [!key] After this chapter you can
+> - Read a mode occupation as particle number.
+> - Relate the equal-time commutator to Fourier orthogonality and distinguish causal response from time ordering.
+
+## Quantise the oscillator modes
+
+<span class="scope-extra-book">extra · book</span> *Peskin–Schroeder §2.3–2.4; Schwartz chs. 2, 6*
+
+Promote the classical canonical variables to operators with equal-time commutator $[\hat\phi(t,\mathbf x),\hat\pi(t,\mathbf y)]=i\delta^3(\mathbf x-\mathbf y)$ and vanishing field–field and momentum–momentum commutators. The finite-box analogue quantises one independent real oscillator at a time. For a single mode write $q=(a+a^\dagger)/\sqrt{2\omega}$ and $p=-i\sqrt{\omega/2}(a-a^\dagger)$. Then $[q,p]=i$ implies $[a,a^\dagger]=1$. Substituting into $(p^2+\omega^2q^2)/2$ yields $\omega(a^\dagger a+1/2)$.
+
+In the continuum,
+$$
+\hat\phi(x)=\int\frac{d^3p}{(2\pi)^3\sqrt{2E_{\mathbf p}}}
+  (a_{\mathbf p}e^{-ipx}+a^\dagger_{\mathbf p}e^{ipx}),
+\quad E_{\mathbf p}=\sqrt{\mathbf p^2+m^2},
+\quad[a_{\mathbf p},a^\dagger_{\mathbf q}]=(2\pi)^3\delta^3(\mathbf p-\mathbf q).
+$$
+Hermiticity pairs creation and annihilation in a real field. Taking $\pi=\partial_t\phi$ and evaluating the mixed commutators yields half the Fourier delta from each term. From $[a^\dagger a,a^\dagger]=a^\dagger$, a creation operator raises the energy by $E_{\mathbf p}$ and, by translational symmetry, adds momentum $\mathbf p$. The vacuum obeys $a_{\mathbf p}|0\rangle=0$. Repeated creators generate the symmetric [[Fock Space]]. In infinite volume momentum eigenstates have distributional normalisation. A smeared creation operator builds a normalisable wave packet.
+
+> [!intuition] Distinguish the instrument from the state
+> A field operator asks a question about a spacetime point after suitable smearing. Occupation numbers describe the state being interrogated. A single mode can be occupied by zero, one, or many identical quanta.
+
+> [!example] Energy in two modes · 🔵 Extra beyond
+> Populate a mode of energy $2$ three times and a mode of energy $5$ once. Its excitation energy is $11$ and its free scalar particle count is $4$. The zero-point reference cancels when comparing with the same vacuum. This subtraction is separate from the gravitating vacuum energy question in [[GR04 Einstein Equation and the Newtonian Limit]].
+
+## What does each two-point function compute?
+
+<span class="scope-extra-book">extra · book</span> *Peskin–Schroeder §2.3–2.4; Schwartz chs. 2, 6*
+
+Substitute the expansion into $\langle0|\phi(x)\phi(y)|0\rangle$. Only $a a^\dagger$ survives, giving $\int d^3p\ e^{-ip(x-y)}/[(2\pi)^3 2E_{\mathbf p}]$. Subtract the expression with $x,y$ exchanged to obtain the commutator. It vanishes at equal time for distinct points and, by Lorentz covariance, at every spacelike separation since one can boost such a pair to equal time. This is microcausality for the free scalar.
+
+Time ordering instead gives $\langle0|T\phi(x)\phi(y)|0\rangle=\theta(x^0-y^0)W(x-y)+\theta(y^0-x^0)W(y-x)$. The equivalent momentum integral has numerator $i$ and denominator $p^2-m^2+i0$. The poles in $p^0$ are displaced below the real axis at $+E$ and above at $-E$, so closing the contour selects the appropriate frequency for either time ordering. A retarded kernel from [[QF02 Relativistic Fields Modes and Propagators]] has both poles below the real axis and computes the response to a source. A Feynman correlator can be nonzero at spacelike separation, while the commutator that controls causal response still vanishes there.
+
+> [!example] Check a single mode at equal times · 🔵 Extra beyond
+> In the ground state $\langle q^2\rangle=1/(2\omega)$. For $\omega=2$, the variance is $0.25$ and the rms amplitude is $0.50$ in consistent oscillator units. Vacuum need not mean zero variance.
+
+
+![[fig_qf04_fock.png|650]]
+*A ladder of equally spaced energies belongs to each mode. Occupation counts quanta of that mode.*
+
+## Map of this chapter
+
+<span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
+
+~~~mermaid
+flowchart LR
+  A["Classical normal modes"] -->
+  B["Oscillator algebra"] -->
+  C["Fock states"] -->
+  D["Time-ordered propagator"]
+~~~
+
+## Summary
+
+<span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
+
+> [!summary]
+> The free Hamiltonian is an oscillator sum. Creation operators change occupation and energy. Commutators enforce locality, while the Feynman propagator computes time-ordered correlators.
+
+## Practice
+
+<span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
+
+1. Compute $a|3\rangle$ in a unit-normalised one-mode Fock basis.
+2. What is the retarded propagator's support?
+
+> [!example]- Solutions
+> 1. $\sqrt3|2\rangle$.
+> 2. Only on or inside the future light cone.
+
+## Provenance
+
+<span class="scope-extra-book">extra · book</span> *Reading and derivation references*
+
+- [[Michael E. Peskin, Daniel V. Schroeder - An Introduction To Quantum Field Theory (2018).pdf|Peskin–Schroeder]] `2.3–2.4.
+- [[Matthew D. Schwartz - Quantum Field Theory and the Standard Model (2013).pdf|Schwartz]] `2.2–2.3 and 6.2.
+- [[physics/mathematical-physics/books/avtar-mathematical-methods/fourier-analysis-and-integral-transforms/distributions.pdf#page=19|Avtar, Delta-function identities (fourier.delta-identities), PDF p. 19]].
+

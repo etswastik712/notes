@@ -1,0 +1,104 @@
+---
+title: "GR06 FLRW Geometry and Cosmological Expansion"
+subject: gravitation
+type: chapter
+chapter: 6
+part: "II · Field equation and solutions"
+depth: "GR I · final-year UG to PG"
+scope: [extra-book, extra-beyond]
+by: [book, self-study]
+status: draft
+prereq: ["[[GR04 Einstein Equation and the Newtonian Limit]]","[[GR02 Spacetime Clocks Light Cones and Redshift]]"]
+tags: [subject/gravitation, type/chapter, extra/book, extra/beyond, src/book, status/draft]
+---
+# GR06 FLRW Geometry and Cosmological Expansion
+
+◀ [[GR05 Schwarzschild Geometry and Classical Tests]] · [[Gravitation - Course Map]] · [[GR07 Linearised Gravity and Gravitational Waves]] ▶
+
+<span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span> · GR I · final-year UG to PG
+
+> [!syllabus] Self-study scope
+> - 🟡 **Extra · book:** FLRW metrics, the Friedmann and continuity equations, redshift, distance measures and cosmological eras.
+> - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
+
+> [!key] After this chapter you can
+> - Relate the scale factor to observed redshift.
+> - Solve Friedmann evolution for simple fluids and distinguish distance measures.
+
+## Homogeneity and isotropy determine the geometry
+
+<span class="scope-extra-book">extra · book</span> *Schutz ch. 12; Carroll §8*
+
+Use $ds^2=-c^2dt^2+a(t)^2[d\chi^2+S_k(\chi)^2d\Omega^2]$, with $S_k=\sin\chi,\chi,\sinh\chi$ for $k=+1,0,-1$ respectively. In this convention $a$ has units of length and $\chi$ is dimensionless. Comoving observers keep spatial coordinates fixed. Their proper time is the coordinate $t$ and physical radial distance at fixed $t$ is $a\chi$.
+
+For a radial light ray, $d\chi=\pm c\,dt/a(t)$. Compare two consecutive crests along the same comoving path. The integrals between emitter and receiver are equal, giving $\Delta t_{\rm em}/a_{\rm em}=\Delta t_{\rm rec}/a_{\rm rec}$ for short intervals. Hence $1+z=a_{\rm rec}/a_{\rm em}$. This uses local light speed $c$ at every event.
+
+> [!intuition] Follow the wavelength between comoving markers
+> When distances between comoving markers grow, wave crests carried through the expansion also separate in proportion to $a$. The redshift records the whole travel history through its endpoint scale factors.
+
+## Friedmann evolution and the matter content
+
+<span class="scope-extra-book">extra · book</span> *Schutz ch. 12; Carroll §8*
+
+Write $\rho=\epsilon/c^2$. The Einstein equation gives
+$$
+H^2=\frac{8\pi G\rho}{3}-\frac{kc^2}{a^2}+\frac{\Lambda c^2}{3},\qquad
+\frac{\ddot a}{a}=-\frac{4\pi G}{3}\left(\rho+\frac{3p}{c^2}\right)+\frac{\Lambda c^2}{3}.
+$$
+An isotropic fluid has equal spatial stresses. Integrating its local conservation over a comoving volume gives $d(\epsilon a^3)=-p\,d(a^3)$, hence $\dot\rho+3H(\rho+p/c^2)=0$. Differentiating the first Friedmann equation and substituting this conservation relation recovers the second wherever $H\ne0$, with extension by continuity for smooth solutions.
+
+For constant $w=p/(\rho c^2)$, integration gives $\rho\propto a^{-3(1+w)}$. Pressureless matter dilutes as $a^{-3}$. Radiation has $w=1/3$ so each photon loses an additional factor $a^{-1}$. Vacuum energy has $w=-1$ and constant density. With $k=0$, negligible $\Lambda$, and a single component with $w>-1$, integrating $da/dt\propto a^{-(1+3w)/2}$ gives $a\propto t^{2/[3(1+w)]}$. Positive $\Lambda$ alone gives $H$ constant and exponential growth.
+
+> [!example] A simple lookback calculation · 🔵 Extra beyond
+> In a flat matter-only model $a/a_0=(t/t_0)^{2/3}$. Emission at $z=3$ occurred at $t=t_0/8$. The result depends on the assumed matter-only history.
+
+## Distances report different observations
+
+<span class="scope-extra-book">extra · book</span> *Schutz ch. 12; Carroll §8*
+
+For observation today, line-of-sight comoving coordinate $\chi=(c/a_0)\int_0^z dz'/H(z')$. The corresponding transverse comoving distance is $D_M=a_0S_k(\chi)$. The angular diameter distance is $D_A=D_M/(1+z)$. The luminosity distance for photon-number conservation is $D_L=(1+z)D_M$, because energy per received photon and arrival rate each decrease by $1+z$. Thus $D_L=(1+z)^2D_A$. Use the appropriate observable to compare standard rulers and standard candles. The flatness parameter $\Omega_k=-kc^2/(a_0^2H_0^2)$ is a way to express the curvature term in the density budget.
+
+> [!example] Low-redshift scale · 🔵 Extra beyond
+> Using toy $H_0=70\,\mathrm{km\,s^{-1}Mpc^{-1}}$ and $z=0.01$, the linear approximation gives $cz/H_0\simeq42.8\,\mathrm{Mpc}$. Peculiar velocities and higher-order expansion matter when using this estimate precisely.
+
+
+![[fig_gr06_expansion.png|650]]
+*Pure radiation, matter and de Sitter eras give different scale-factor histories under stated normalisations.*
+
+## Map of this chapter
+
+<span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
+
+~~~mermaid
+flowchart LR
+  A["Spatial homogeneity and isotropy"] -->
+  B["Friedmann equations"] -->
+  C["Scale factor and redshift"] -->
+  D["Distances and eras"]
+~~~
+
+## Summary
+
+<span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
+
+> [!summary]
+> Expansion changes proper separation at fixed comoving coordinates. The Friedmann equation relates $H$ to density, curvature and $\Lambda$. Photon redshift reports the ratio of scale factors.
+
+## Practice
+
+<span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
+
+1. If $a$ doubles, how does a radiation energy density change?
+2. What is $z$ for emission when $a=a_0/3$?
+
+> [!example]- Solutions
+> 1. It falls by $2^4=16$.
+> 2. $z=2$.
+
+## Provenance
+
+<span class="scope-extra-book">extra · book</span> *Reading and derivation references*
+
+- [[Bernard F Schutz - A First Course in General Relativity (2009).pdf|Schutz]] `12.1–12.4.
+- [[Sean M. Carroll - Lecture notes on general relativity (1997).pdf|Carroll]] §8, cosmology.
+

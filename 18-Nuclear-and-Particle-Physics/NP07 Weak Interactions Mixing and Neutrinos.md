@@ -1,0 +1,96 @@
+---
+title: "NP07 Weak Interactions Mixing and Neutrinos"
+subject: nuclear-particle
+type: chapter
+chapter: 7
+part: "II · Particle interactions"
+depth: "Advanced NPP · postgraduate"
+scope: [extra-book, extra-beyond]
+by: [book, self-study]
+status: draft
+prereq: ["[[NP03 Nuclear Decay and Reaction Rates]]","[[QM14 Relativistic Quantum Mechanics and Dirac Spinors]]","[[QF12 Electroweak Theory Symmetry Breaking and Anomalies]]"]
+tags: [subject/nuclear-particle, type/chapter, extra/book, extra/beyond, src/book, status/draft]
+---
+# NP07 Weak Interactions Mixing and Neutrinos
+
+◀ [[NP06 QCD Phenomenology and Partons]] · [[Nuclear and Particle Physics - Course Map]] · [[NP08 The Standard Model in Measurements]] ▶
+
+<span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span> · Advanced NPP · postgraduate
+
+> [!syllabus] Self-study scope
+> - 🟡 **Extra · book:** Charged and neutral weak currents, effective Fermi theory, CKM, CP violation and neutrino oscillation.
+> - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
+
+> [!key] After this chapter you can
+> - Connect a low-energy four-fermion vertex to $W$ exchange.
+> - Predict a neutrino oscillation probability and distinguish mixing from decay.
+
+## A heavy mediator looks like a contact interaction
+
+<span class="scope-extra-book">extra · book</span> *Griffiths ch. 9; Martin & Shaw on weak interactions and flavour*
+
+Charged currents couple the left-chiral members of weak doublets. A factor $P_L=(1-\gamma^5)/2$ makes the coupling chiral. Exchange of a $W$ at $|q^2|\ll m_W^2$ replaces $1/(q^2-m_W^2)$ by $-1/m_W^2$. With the usual $V-A$ currents written using $1-\gamma^5$, $G_F/\sqrt2=g^2/(8m_W^2)=1/(2v^2)$ at tree level. A neutral $Z$ current has different vector and axial couplings to each field. Nuclear beta decay and muon decay probe the charged current at low energy, while high energies access the mediator directly.
+
+> [!example] Estimate the effective coupling · 🔵 Extra beyond
+> $v=246\,\mathrm{GeV}$ gives $G_F=1/(\sqrt2v^2)\simeq1.17\times10^{-5}\,\mathrm{GeV^{-2}}$. Neglecting electron mass and radiative corrections, the muon rate scales as $G_F^2m_\mu^5/(192\pi^3)$. The fifth power follows from dimensional analysis once this is the only available mass scale.
+
+## Flavour may be different from a mass eigenstate
+
+<span class="scope-extra-book">extra · book</span> *Griffiths ch. 9; Martin & Shaw on weak interactions and flavour*
+
+Quark masses are diagonal in one basis per up- and down-type multiplet. Their left-handed unitary basis changes differ, leaving $V_{\rm CKM}$ in the charged current. The two-generation limit is a rotation (Cabibbo mixing). With three generations an irreducible complex phase can generate CP violation. A difference of decay rates generally also needs interference of contributions with differing absorptive or final-state phases. In neutral meson systems mixing itself adds an interferometer between propagation and decay.
+
+For neutrinos, the charged-current flavour state is $|\nu_\alpha\rangle=\sum_iU_{\alpha i}^*|\nu_i\rangle$. After distance $L$ a relativistic mass state carries relative phase $m_i^2L/(2E)$ in natural units. Interference yields a two-flavour transition probability
+$$
+P(\nu_\alpha\to\nu_\beta)=\sin^2(2\theta)\sin^2\!\left(1.267\frac{\Delta m^2[\mathrm{eV^2}]L[\mathrm{km}]}{E[\mathrm{GeV}]}\right).
+$$
+The phase follows by expanding $E_i\simeq E+m_i^2/(2E)$ for nearly common momentum and setting propagation time approximately $L$. The full result uses three flavours, additional phases, and matter potentials when relevant. Three-flavour oscillation measurements require nonzero mass splittings and mixing. They do not determine the overall mass offset by themselves.
+
+> [!intuition] The production basis and the propagation basis differ
+> A weak process labels the state by the accompanying charged lepton. While travelling, the state picks up one phase per mass component. A later weak measurement projects their recombined amplitudes back onto a flavour.
+
+> [!example] Find a first maximum · 🔵 Extra beyond
+> For $\Delta m^2=2.5\times10^{-3}\,\mathrm{eV^2}$ and $E=1\,\mathrm{GeV}$, the first maximum of the sine squared occurs near $L=496\,\mathrm{km}$. At that point the probability is $\sin^2(2\theta)$ in the two-flavour vacuum approximation.
+
+
+![[fig_np07_oscillation.png|650]]
+*A two-flavour vacuum probability oscillates with baseline divided by energy.*
+
+## Map of this chapter
+
+<span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
+
+~~~mermaid
+flowchart LR
+  A["Chiral currents"] -->
+  B["Fermi interaction"] -->
+  C["Flavour mixtures"] -->
+  D["Interference and CP"]
+~~~
+
+## Summary
+
+<span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
+
+> [!summary]
+> Weak charged currents connect left chiral particle fields and mix flavours. Their low-energy local interaction is a heavy-propagator approximation. Neutrino oscillations measure differences in propagation phases.
+
+## Practice
+
+<span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
+
+1. Why does the leading neutrino oscillation probability depend on mass-squared differences?
+2. Why does a collider at momentum transfers comparable to $m_W$ need the full $W$ propagator?
+
+> [!example]- Solutions
+> 1. A common phase cancels from the modulus squared, leaving differences of $m_i^2L/(2E)$.
+> 2. The expansion in $q^2/m_W^2$ ceases to be a controlled local approximation.
+
+## Provenance
+
+<span class="scope-extra-book">extra · book</span> *Reading and derivation references*
+
+- [[D. J. Griffiths - Introduction to Elementary Particles, 2ed (2008).djvu|Griffiths]] ch. 9.
+- [[Brian Robert Martin, Graham Shaw - Nuclear and Particle Physics - An Introduction (2019).pdf|Martin & Shaw]] on weak interactions, mixing and CP.
+- [[physics/mathematical-physics/books/avtar-mathematical-methods/linear-algebra/eigen.pdf|Avtar handbook, Eigenvalues and eigenvectors]].
+

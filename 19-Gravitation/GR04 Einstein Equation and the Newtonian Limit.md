@@ -1,0 +1,104 @@
+---
+title: "GR04 Einstein Equation and the Newtonian Limit"
+subject: gravitation
+type: chapter
+chapter: 4
+part: "II · Field equation and solutions"
+depth: "GR I · final-year UG to PG"
+scope: [extra-book, extra-beyond]
+by: [book, self-study]
+status: draft
+prereq: ["[[GR03 Geodesics Curvature and Geodesic Deviation]]","[[QF03 Noether Currents and the Electromagnetic Field]]"]
+tags: [subject/gravitation, type/chapter, extra/book, extra/beyond, src/book, status/draft]
+---
+# GR04 Einstein Equation and the Newtonian Limit
+
+◀ [[GR03 Geodesics Curvature and Geodesic Deviation]] · [[Gravitation - Course Map]] · [[GR05 Schwarzschild Geometry and Classical Tests]] ▶
+
+<span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span> · GR I · final-year UG to PG
+
+> [!syllabus] Self-study scope
+> - 🟡 **Extra · book:** Stress–energy, Bianchi identity, Einstein–Hilbert variation and the Poisson limit.
+> - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
+
+> [!key] After this chapter you can
+> - Explain the roles of $G_{mu
+u}$ and $T_{mu
+u}$.
+> - Recover Newtonian motion and Poisson's equation in the appropriate limit.
+
+## Matter carries energy and also stress
+
+<span class="scope-extra-book">extra · book</span> *Schutz ch. 8; Carroll §4; Avtar geom.riemann-curvature*
+
+Use $(-+++)$ and $x^0=ct$. A perfect fluid with rest-frame energy density $\epsilon$ and pressure $p$ has $T_{\mu\nu}=(\epsilon+p)u_\mu u_\nu/c^2+pg_{\mu\nu}$. In its orthonormal rest frame, $T_{\hat0\hat0}=\epsilon$ and $T_{\hat i\hat j}=p\delta_{ij}$. Off-diagonal time–space components describe energy or momentum flow in a moving frame. The covariant conservation law is $\nabla_\mu T^{\mu\nu}=0$. It gives local balance, and additional symmetry is needed for a useful conserved integrated energy in a general curved spacetime.
+
+The contraction of the differential Bianchi identity gives $\nabla_\mu(R^{\mu\nu}-\tfrac12g^{\mu\nu}R)=0$. This singles out the Einstein tensor $G_{\mu\nu}$ as the curvature combination compatible with that local conservation law. With cosmological constant $\Lambda$,
+$$
+G_{\mu\nu}+\Lambda g_{\mu\nu}=\frac{8\pi G}{c^4}T_{\mu\nu}.
+$$
+The trace gives $R=4\Lambda-(8\pi G/c^4)T$. A trace-free stress tensor can still produce a nonzero Ricci tensor.
+
+> [!intuition] A trace is a limited measurement
+> It sums diagonal contributions. A tensor may carry directional differences which vanish on taking that sum. Radiation and vacuum tidal fields illustrate two different ways a vanishing trace can leave measurable effects.
+
+## Vary the spacetime metric
+
+<span class="scope-extra-book">extra · book</span> *Schutz ch. 8; Carroll §4; Avtar geom.riemann-curvature*
+
+Use $S_g=(c^3/16\pi G)\int d^4x\sqrt{-g}(R-2\Lambda)$. Define the matter variation at fixed matter fields by $\delta S_m=-(1/2c)\int\sqrt{-g}\,T_{\mu\nu}\delta g^{\mu\nu}d^4x$. Variation of the determinant gives $\delta\sqrt{-g}=-\tfrac12\sqrt{-g}g_{\mu\nu}\delta g^{\mu\nu}$. In $\delta R=R_{\mu\nu}\delta g^{\mu\nu}+g^{\mu\nu}\delta R_{\mu\nu}$ the second term is a total divergence by the connection variation identity. Take compactly supported metric variations to drop it. With a finite boundary and fixed induced metric, use the appropriate extrinsic-curvature boundary term. The remaining coefficient of $\delta g^{\mu\nu}$ yields the equation above.
+
+## Recover Poisson's equation
+
+<span class="scope-extra-book">extra · book</span> *Schutz ch. 8; Carroll §4; Avtar geom.riemann-curvature*
+
+Set $g_{00}\simeq-(1+2\Phi/c^2)$ and assume slow motion, weak static fields, negligible pressure and $\Lambda=0$ for the local calculation. Then $\Gamma^i_{00}\simeq\partial_i\Phi/c^2$ and the geodesic equation gives $\ddot x^i\simeq-\partial_i\Phi$. Also $R_{00}\simeq\partial_i\Gamma^i_{00}=\nabla^2\Phi/c^2$. Trace reversal gives $R_{00}=(8\pi G/c^4)(T_{00}-g_{00}T/2)$. With $T_{00}\simeq\rho c^2$ and $T\simeq-\rho c^2$, $R_{00}\simeq4\pi G\rho/c^2$. Equating these fixes the normalisation and gives $\nabla^2\Phi=4\pi G\rho$.
+
+> [!example] A laboratory weak-field check · 🔵 Extra beyond
+> The change in $g_{00}$ for height $10\,\mathrm m$ near Earth is approximately $-2gh/c^2=-2.18\times10^{-15}$. The Newtonian acceleration is still measurable because the geodesic equation multiplies its gradient by $c^2$.
+
+> [!example] Radiation has vanishing trace · 🔵 Extra beyond
+> If $p=\epsilon/3$, $T=-\epsilon+3p=0$. For $\Lambda=0$ this gives $R=0$. In the rest frame of the radiation fluid one has $R_{\hat0\hat0}=8\pi G\epsilon/c^4$, nonzero for $\epsilon>0$.
+
+
+![[fig_gr04_weakfield.png|650]]
+*The exterior weak-field lapse approaches one far away. Its departure from one is set by gravitational compactness.*
+
+## Map of this chapter
+
+<span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
+
+~~~mermaid
+flowchart LR
+  A["Matter action"] -->
+  B["Stress tensor"] -->
+  C["Einstein tensor"] -->
+  D["Metric and Newtonian limit"]
+~~~
+
+## Summary
+
+<span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
+
+> [!summary]
+> The metric responds to energy, momentum and stresses. The Bianchi identity enforces covariant conservation. The weak static low-speed limit recovers Newtonian gravity.
+
+## Practice
+
+<span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
+
+1. When $T=0$ and $\Lambda=0$, which contraction of curvature must vanish?
+2. What stress tensor is equivalent to a positive cosmological constant on the right-hand side?
+
+> [!example]- Solutions
+> 1. The Ricci tensor $R_{\mu\nu}$.
+> 2. $T_{\mu\nu}^{\Lambda}=-(\Lambda c^4/8\pi G)g_{\mu\nu}$.
+
+## Provenance
+
+<span class="scope-extra-book">extra · book</span> *Reading and derivation references*
+
+- [[Bernard F Schutz - A First Course in General Relativity (2009).pdf|Schutz]] `8.1–8.4.
+- [[Sean M. Carroll - Lecture notes on general relativity (1997).pdf|Carroll]] §4, Einstein equation, Newtonian limit and Hilbert action.
+- [[physics/mathematical-physics/books/avtar-mathematical-methods/tensors-forms-and-geometry/curves-surfaces.pdf#page=49|Avtar, Riemann curvature (geom.riemann-curvature), PDF p. 49]].
+
