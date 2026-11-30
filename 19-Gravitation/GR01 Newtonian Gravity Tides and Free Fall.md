@@ -66,6 +66,25 @@ Dimensions agree because $\Phi$ is energy per mass in $\mathrm{m^2\,s^{-2}}$. It
 > [!intuition] A flux integral counts enclosed source
 > Outside a spherical source, each larger sphere collects exactly the same total inward flux through more area. This is the origin of $r^{-2}$. In a uniform sphere, the enclosed mass grows as $r^3$ and wins over the growing area, so the field increases linearly toward the surface.
 
+### Derive the shell theorem directly from the inverse-square law
+
+<span class="scope-extra-book">extra · book</span> *Newtonian potential of a thin uniform spherical shell*
+
+Stand inside a thin shell. Material on the near side pulls more strongly per kilogram, so why is the net force zero? Add *potentials* first. For a shell of radius $R$, total mass $M$ and uniform surface density $\sigma=M/(4\pi R^2)$, put the observation point on the polar axis at distance $r$ from the centre. A surface element at polar angle $\theta$ lies at distance $s=\sqrt{r^2+R^2-2rR\cos\theta}$. Its contribution to potential per unit test mass is $-G\,dm/s$. A ring of that polar angle has mass $2\pi R^2\sigma\sin\theta\,d\theta$. Substitution gives
+$$
+\Phi(r)=-2\pi G R^2\sigma
+\int_0^\pi\frac{\sin\theta\,d\theta}{s}
+=-\frac{2\pi GR\sigma}{r}\int_{|R-r|}^{R+r} ds .
+$$
+The second step used $s\,ds=rR\sin\theta\,d\theta$. Outside, the length of the integration interval is $2R$, giving $\Phi=-GM/r$. Inside it is $2r$, giving $\Phi=-GM/R$. At the centre that value follows by continuity or directly since every mass element is at distance $R$. The potential is continuous at the surface. Its radial derivative jumps because the ideal thin shell places finite mass on a surface of zero thickness.
+
+> [!intuition] A constant potential can carry information
+> A freely released test mass anywhere inside feels zero acceleration, yet moving it from the cavity to infinity requires work $GMm/R$. Figuring out whether an accelerometer responds or whether a distant reference can detect a potential difference requires deciding whether the observable uses a derivative or a difference.
+
+Now build an extended spherical body out of shells. Exterior shells add constants to the interior potential and disappear upon differentiation. Interior shells act like point masses at the centre. This proves the $M(<r)$ rule independently of using Gauss's law. It also states exactly where symmetry entered: at fixed $\theta$ each ring was uniformly weighted. An irregular shell generally produces an interior field.
+
+The inverse-square force, its superposition and the equality of inertial and passive gravitational mass are physical inputs to Newtonian gravity. This shell proof does not establish the equivalence principle experimentally. Strong-field relativistic gravity is outside the Newtonian approximation.
+
 ### Integrate inward to get the continuous potential
 
 Inside a uniform spherical body $\partial_r\Phi=GM r/R^3$. Integrate between $R$ and $r$ instead of inventing a separate zero of potential. Since $\Phi(R)=-GM/R$,

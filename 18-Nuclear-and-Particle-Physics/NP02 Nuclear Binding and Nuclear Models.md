@@ -89,6 +89,29 @@ For a sphere of radius $R$, charge $Z e$ and constant charge density, assemble t
 > [!example] Why a smooth optimum can hide pairing · 🔵 Extra beyond
 > At $A=120$ compare trial isobars $Z=50$ and $Z=51$ using only $a_cZ^2/A^{1/3}+a_a(A-2Z)^2/A$. Their difference is $\Delta E=a_c(51^2-50^2)/120^{1/3}+a_a(18^2-20^2)/120\simeq-0.03\,\mathrm{MeV}$ with the adopted coefficients, nearly flat at the optimum. The real mass comparison needs pairing and mass differences. An even–even nucleus receives extra pairing binding, while the neighbouring odd–odd one can lose it.
 
+### Calculate the Coulomb coefficient and use mass differences to test the model
+
+<span class="scope-extra-book">extra · book</span> *Uniformly charged drop and neighbouring ground-state masses*
+
+The Coulomb term in the binding formula is negative because separating like charges releases their repulsion energy. To find its size, assemble a uniform sphere shell by shell. At radius $r$ we have already assembled $Q(r)=Ze(r/R)^3$. Bringing in a thin shell $dQ=3Ze\,r^2dr/R^3$ from infinity costs potential times charge,
+$$
+dU=\frac{1}{4\pi\epsilon_0}\frac{Q(r)dQ}{r},\qquad
+U=\frac{(Ze)^2}{4\pi\epsilon_0}\frac{3}{R^6}\int_0^R r^4dr
+=\frac35\frac{(Ze)^2}{4\pi\epsilon_0R}.
+$$
+Every new shell interacts with the charge already present, so pairs were counted once. Put $R=r_0 A^{1/3}$. Since the proton is already assigned its measured rest mass, the nuclear binding model counts interactions among *different* protons. Replacing $Z^2$ by $Z(Z-1)$ approximates that removal of self pairs. With $e^2/(4\pi\epsilon_0)\simeq1.44\,\mathrm{MeV\,fm}$ and $r_0=1.2$ fm, this elementary estimate gives $a_c=0.72$ MeV. The constant can be compared with a mass fit. A diffuse surface and charge correlations change its value.
+
+How do mass measurements expose where a smooth drop misses shell structure? At fixed proton number define $S_{2n}(N)=B(N)-B(N-2)$. Then
+$$
+S_{2n}(N)-S_{2n}(N+2)=2B(N)-B(N-2)-B(N+2).
+$$
+A term linear in $N$, such as the bulk volume binding at fixed $Z$, cancels identically. A smoothly curved binding energy leaves a slowly varying residual. Filling a new, more weakly bound orbital can give a sharp positive spike at the last filled shell. Using two-neutron differences compares even nuclei to even nuclei and reduces odd–even staggering.
+
+> [!example] Which part of the table carried the evidence? · 🔵 Extra beyond
+> Take illustrative successive even-$N$ bindings $100,116,126$ MeV. The last pair before the central nucleus costs $16$ MeV to remove and the first pair beyond it costs $10$ MeV. The gap indicator is $6$ MeV. Add $3$ MeV per neutron to the fitted smooth contribution and both separation energies increase by $6$ MeV. Their *difference* stays put. Deformation can also change rapidly, so a spin assignment or excitation spectrum gives an independent check.
+
+Determining the underlying nuclear interaction uniquely from these masses is outside the model. Several different many-body Hamiltonians can reproduce the same finite set of energy differences.
+
 ## Shells, spin–orbit splitting and collective evidence
 
 <span class="scope-extra-book">extra · book</span> *Krane §§3.1–3.4 and chs. 4–5; Martin & Shaw, nuclear models*

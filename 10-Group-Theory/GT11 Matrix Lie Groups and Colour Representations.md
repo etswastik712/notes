@@ -48,6 +48,23 @@ For a spinor $U(\theta)=\exp(-i\theta\sigma_z/2)$, use $\sigma_z^2=I$ and separa
 
 A representation is a homomorphism into linear maps on some vector space. Its derivative carries each group generator to a matrix on that space. The dimension of the representation is the number of basis states, while the dimension of the Lie group is the number of generator directions. For spin one, the representation space has three states, and for spin one-half it has two. Both use three SU(2) generators. A reducible representation may split into several blocks with independent Casimir values.
 
+### Derive the representation carried by an antiquark and by a gluon
+
+<span class="scope-extra-book">extra · book</span> *Fundamental, dual and adjoint representations*
+
+A colour vector $q$ transforms to $Uq$. A complex-linear functional $w$ on colour space assigns the number $wq$. Demanding this pairing retain its value fixes $w\to wU^{-1}$. In a column basis for the dual the matrix is $(U^{-1})^T=U^*$ for unitary $U$. Expanding $U=\mathbf1+i\theta^a T^a+\cdots$ gives $U^*=\mathbf1+i\theta^a[-(T^a)^*]+\cdots$. This is the minus sign in the antiquark generators. It expresses invariance of the pairing. Simply changing the signs of all generators while keeping the same complex matrices would generally fail their commutation rules.
+
+A quark times a dual vector gives a matrix $X=qw$. General matrices are linear combinations of these products. Under a colour change $X\to UXU^{-1}$, so its trace is unchanged. Decompose
+$$
+X=(\mathrm{tr}X)\mathbf1/N+\big[X-(\mathrm{tr}X)\mathbf1/N\big].
+$$
+The first component is invariant, giving a singlet. The traceless subspace is preserved and has dimension $N^2-1$. Why call it adjoint? An infinitesimal conjugation changes $X$ by $i\theta^a[T^a,X]$. Expand traceless $X$ on the generators $T^b$. Their brackets express precisely the Lie algebra acting on itself. For $SU(3)$ this gives $\mathbf3\otimes\bar{\mathbf3}=\mathbf1\oplus\mathbf8$. Gauge fields carry this adjoint colour under *global* changes of basis. A space-dependent transformation brings the additional derivative term of [[QF10 Yang–Mills Fields and Gauge Fixing]].
+
+> [!intuition] Why a red–antired basis state is not itself white
+> A matrix with entries $(1,0,0)$ on its diagonal has trace one but also a nonzero traceless part. Its singlet projection is $\mathbf1/3$. With the trace inner product the squared norm of that projection is $1/3$, and the other $2/3$ belongs to the octet. A basis label and an irreducible representation answer different questions.
+
+The decomposition establishes the possible colour sectors. Which sectors appear as isolated particles is a dynamical QCD question. Confinement cannot be deduced from a dimension count.
+
 ## Products, singlets and colour factors
 
 <span class="scope-extra-book">extra · book</span> *Hall `1, 3–5; Avtar group.lie-groups-algebras and group.casimir-operators*

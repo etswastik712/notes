@@ -61,6 +61,21 @@ Suppose two candidate E2 lines have the same efficiency-corrected branching frac
 > [!intuition] Correct for how easily a photon escapes the calculation
 > A faster decay might simply have more photon phase space. Remove that dependence before relating the rate to nuclear collectivity. The corrected strength answers how much the nuclear charge distribution participates in the transition.
 
+### Derive the photon-energy power in a nuclear transition rate
+
+<span class="scope-extra-book">extra · book</span> *Long-wavelength electric multipoles in a radiative transition*
+
+A gamma line at twice the energy can be much faster even with very similar nuclear wavefunctions. Start with an electric dipole transition. The interaction in the long-wavelength limit is $-\mathbf d\cdot\mathbf E$, where $\mathbf d$ is the nuclear dipole operator. A single photon of frequency $\omega$ in box volume $V$ has energy $\hbar\omega$. Field energy is proportional to $V|\mathbf E|^2$, so the squared electric field matrix element scales as $\hbar\omega/V$. Thus the squared transition matrix element contains $\omega|\mathbf d_{fi}|^2/V$ up to angular and universal factors.
+
+Next count the outgoing modes. The number of momenta in a shell is proportional to $V k^2 dk$. With $E_\gamma=\hbar ck$ and fixed transition energy, the energy delta function supplies $dk/dE_\gamma=1/(\hbar c)$. The available mode density therefore scales as $V\omega^2$. Fermi's golden rule multiplies this density by the squared matrix element. Volume cancels, leaving $\Gamma_{E1}\propto\omega^3|\mathbf d_{fi}|^2$. Isolating a reduced matrix element averages over initial magnetic projections and sums the final ones, giving the usual $B(E1)$.
+
+For an electric quadrupole the field must change across the nucleus. Taylor expand $E_i(\mathbf r)=E_i(0)+r_j\partial_jE_i(0)+\cdots$. A plane wave makes each extra derivative contribute $k$. Relative to E1, an electric multipole of order $L$ introduces $L-1$ such gradients into the amplitude and hence $k^{2(L-1)}$ into the rate. Together with the dipole power this gives $E_\gamma^{2L+1}B(EL)$. The expansion parameter is $kR=E_\gamma R/(\hbar c)$. For a $1$ MeV photon and $R=5$ fm it is about $0.025$, so higher multipoles usually carry a strong geometrical suppression. Symmetry can still forbid the lower one.
+
+> [!example] Divide away the kinematic advantage · 🔵 Extra beyond
+> Compare two pure E2 radiative partial rates. If the higher-energy line has twice the photon energy and eight times the rate, its reduced strength is only $8/2^5=1/4$ of the lower-energy line's strength. Correct branching fractions and conversion before making this inference.
+
+The long-wavelength argument establishes a scaling law. Absolute reduced matrix elements depend on the nuclear states. Computing them from realistic many-body wavefunctions is outside this spectroscopy example.
+
 ## Average rates over a stellar energy distribution
 
 <span class="scope-extra-book">extra · book</span> *Krane chs. 10–12, 14; Martin & Shaw on nuclear reactions*

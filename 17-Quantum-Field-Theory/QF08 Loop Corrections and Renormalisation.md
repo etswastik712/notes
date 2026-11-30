@@ -82,6 +82,35 @@ In the Euclidean scalar four-point vertex the tree term is $\lambda$. Write the 
 
 At one loop the scalar tadpole has no external momentum through the loop. Its divergent shift changes the mass but leaves the coefficient of $p^2$ alone at that order. At higher orders such as the two-loop sunset, momentum can pass through the graph and a field-strength counterterm is needed. A divergent subgraph must be subtracted before declaring the remaining outer integral a purely new local divergence.
 
+### Subtract a divergent loop inside another loop
+
+<span class="scope-extra-book">extra · book</span> *QFT II · two-loop four-point graphs in massive scalar theory, after Peskin–Schroeder §10.5*
+
+At one loop the divergent part of the four-point bubble is independent of external momentum. Why can't we just subtract a constant from a two-loop graph as soon as we see it? Use a common regulator and call the one-loop scalar bubble $B(p)=D+f(p)$, suppressing channel couplings and symmetry factors. $D$ diverges and $f$ has a finite regulator-free limit. Set the subtraction momentum to zero in a massive Euclidean theory. A graph formed from two successive bubbles is proportional to $B(p)^2$. Subtracting its value at zero leaves $2D[f(p)-f(0)]$ as well as finite terms. This divergent function of momentum has no local constant counterterm.
+
+Renormalise each divergent subgraph first. In the two-bubble chain there are two ways to replace a bubble by its one-loop counterterm $-B(0)$. The sum of the graph and these insertions is
+$$
+B(p)^2-2B(0)B(p)=[B(p)-B(0)]^2-B(0)^2 .
+$$
+Now all the remaining divergence is a constant. The order-$\lambda^3$ vertex subtraction at zero removes it. The finite momentum-dependent piece of this topology is the square of the one-loop difference already calculated. This also predicts how a leading $\ln^2(p^2/m^2)$ can arise.
+
+The other topology in this example has a bubble whose external momentum is itself integrated. A Euclidean scalar integral representing it has the form
+$$
+I(p,q)=\int\frac{d^4k}{(2\pi)^4}D(k)D(k+p)B(k+q),\qquad
+D(k)=\frac1{k^2+m^2}.
+$$
+Here $D(k)$ denotes a propagator, distinct from the constant pole $D$ in the preceding algebra. Rename the finite bubble $b(k)=B(k)-B(0)$. The subgraph insertion replaces $B(k+q)$ with $b(k+q)$. It grows only logarithmically at large $k$. But $d^4k\,D(k)^2\sim dk/k$, so the remaining integral still needs one overall subtraction. Subtract the *whole subtracted integrand* at $p=q=0$. Before doing any integral, rearrange the difference as
+$$
+D(k)[D(k+p)-D(k)]\,b(k+q)
++D(k)^2[b(k+q)-b(k)] .
+$$
+For fixed external momenta, $D(k+p)-D(k)=O(|k|^{-3})$ by subtracting the fractions. The bubble difference is $O(|k|^{-1})$ by differentiating its Feynman-parameter logarithm at large $k$. Including the radial measure, the two tails are bounded by constants times $(1+\ln |k|)dk/|k|^2$, which is integrable. At small Euclidean momentum $m>0$ keeps the denominators nonsingular. This gives a convergent representation for the momentum dependence of the second topology. External permutations change $p,q$ and use the same argument. Momentum-independent terms are fixed by the coupling condition.
+
+> [!intuition] Ask which loop momentum is large
+> In one region a single internal momentum is huge while its neighbour stays comparable to the external momentum. The high-momentum part then multiplies a very real low-momentum function. Replacing the subgraph by its local subtraction removes exactly that combination. Only after this step is the remaining simultaneous high-momentum region local in the external data.
+
+The Euclidean zero-momentum subtraction used here differs by finite parts from the textbook's physical threshold condition. The calculation explains finiteness for these two topologies. A full timelike amplitude at all scattering angles with all diagram symmetry factors, and the all-orders forest formula, are outside this example.
+
 ## QED and different origins of divergences
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder chs. 6–7 and 10; Schwartz Part III*

@@ -86,6 +86,28 @@ For positive-frequency slow motion write $\psi=e^{-imt}(\varphi,\chi)^T$. The tw
 > [!connection] The roles of the same equation change across subjects
 > [[QM13 The Probability Current and Ehrenfest Theorem]] develops density and flux for the Schrödinger equation. Here the spinor remains a wavefunction in a one-particle problem. [[QF05 Quantising Spinors and Photons]] instead interprets the spinor components as field operators and uses the negative-frequency branch for antiparticles. [[NP07 Weak Interactions Mixing and Neutrinos]] uses the same algebra for chiral currents.
 
+### Recover the Pauli magnetic interaction and its sign
+
+<span class="scope-extra-book">extra · book</span> *Low-energy limit of the minimally coupled Dirac equation*
+
+For a particle of signed electric charge $q$ set $\boldsymbol\pi=-i\hbar\nabla-q\mathbf A$ in SI conventions. With the rest-energy phase factored out, write the Dirac spinor in the standard representation as upper and lower two-component spinors $\varphi,\chi$. The two coupled equations are
+$$
+(i\hbar\partial_t-qV)\varphi=c\,\boldsymbol\sigma\cdot\boldsymbol\pi\,\chi,\qquad
+(2mc^2+i\hbar\partial_t-qV)\chi=c\,\boldsymbol\sigma\cdot\boldsymbol\pi\,\varphi .
+$$
+When the residual energy and potential are small relative to $2mc^2$, the second equation gives $\chi\simeq(\boldsymbol\sigma\cdot\boldsymbol\pi)\varphi/(2mc)$. Put this into the first equation. Its kinetic operator becomes $(\boldsymbol\sigma\cdot\boldsymbol\pi)^2/(2m)$. If momenta commuted, this would just be ordinary kinetic energy. The vector potential varies in space, so check the commutator on a test wavefunction. Differentiating $A_j\psi$ gives $[\pi_i,\pi_j]=iq\hbar(\partial_i A_j-\partial_j A_i)=iq\hbar\epsilon_{ijk}B_k$.
+
+Use $\sigma_i\sigma_j=\delta_{ij}+i\epsilon_{ijk}\sigma_k$. The antisymmetric part of $\pi_i\pi_j$ contributes half its commutator. Since $\sum_{ij}\epsilon_{ijk}\epsilon_{ij\ell}=2\delta_{k\ell}$, the square becomes $\boldsymbol\pi^2-q\hbar\,\boldsymbol\sigma\cdot\mathbf B$. Therefore
+$$
+H_{\rm slow}=\frac{\boldsymbol\pi^2}{2m}+qV-\frac{q}{m}\mathbf S\cdot\mathbf B,\qquad \mathbf S=\frac{\hbar}{2}\boldsymbol\sigma .
+$$
+For an electron $q=-e$, the spin state aligned with $\mathbf B$ has *higher* energy than the anti-aligned spin state at the same orbital energy. Comparing with $-g(q/2m)\mathbf S\cdot\mathbf B$ gives $g=2$. This explains the tree-level value to which [[QF14 Radiative and Collider Calculations]] adds a loop correction.
+
+> [!intuition] How can a potential produce an observable field?
+> The symmetric momentum product accounts for orbital kinetic energy. The antisymmetric product probes what changes when you interchange two infinitesimal displacements, so the gauge-invariant curl appears. This gives a single algebraic origin for both terms.
+
+Minimal electromagnetic coupling is the physical input. The expansion drops relativistic corrections including spin–orbit and Darwin terms at the next order. Quantised photon corrections belong to QFT.
+
 ## Map of this chapter
 
 <span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*

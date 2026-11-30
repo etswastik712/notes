@@ -62,6 +62,25 @@ For the flat model in Cartesian comoving coordinates and $c=1$, $g_{ij}=a^2\delt
 > [!intuition] Expansion history has two questions
 > “How fast is the ruler growing now?” is $H=\dot a/a$. “How is its speed changing?” refers to $\ddot a/a$. Density, pressure and $\Lambda$ can affect them differently. An expanding matter-only universe can still decelerate.
 
+### Where does the spatial curvature term come from, and can it mimic a fluid?
+
+<span class="scope-extra-book">extra · book</span> *Constant-curvature spatial slices · set $c=1$ during the derivation*
+
+Write $g_{ij}=a(t)^2\gamma_{ij}$ with time-independent $\gamma$. At each fixed time the spatial Christoffel symbols of $g_{ij}$ are those of $\gamma$, since one inverse factor $a^{-2}$ cancels one factor $a^2$ in every spatial derivative. In a three-dimensional isotropic space every tangent two-plane at a point has the same sectional curvature. For the unit reference metric this gives $R^{(3)}_{ijkl}=k(\gamma_{ik}\gamma_{jl}-\gamma_{il}\gamma_{jk})$. Contract once: the first term counts three spatial dimensions and the second subtracts one, leaving $R^{(3)}_{ij}=2k\gamma_{ij}$. Spatial contraction with the *physical* metric yields $R^{(3)}=6k/a^2$. This tells you what is actually curved even in a universe that has no material called curvature.
+
+In four dimensions the time-dependent connection terms in $R_{ij}$ are the same as in the flat calculation above, with $\delta_{ij}$ replaced by $\gamma_{ij}$. The purely spatial terms supply that extra $2k\gamma_{ij}$. Thus
+$$
+R_{00}=-3\ddot a/a,\quad
+R_{ij}=(a\ddot a+2\dot a^2+2k)\gamma_{ij},\quad
+R=6[\ddot a/a+(\dot a^2+k)/a^2].
+$$
+Because $g_{00}=-1$, the combination $R_{00}+R/2$ cancels both second derivatives and gives $G_{00}=3(H^2+k/a^2)$. Insert $T_{00}=\epsilon$ and move the $\Lambda$ term across. Restoring $c$ and $\rho=\epsilon/c^2$ yields the first Friedmann equation above, with exactly the displayed sign. At fixed density, positive spatial curvature gives a smaller $H^2$.
+
+> [!intuition] Same expansion history, different ruler test
+> A homogeneous component with $p=-\epsilon/3$ dilutes like $a^{-2}$ and can mimic curvature in a fit to $H$ alone. The geometry also determines the transverse size $aS_k(\chi)$ of a sphere. In a closed model its circumference at $\chi=\pi/2$ is $2\pi a$, whereas the flat model at the same $a,\chi$ gives $\pi^2a$. Measuring both expansion and transverse distances probes the difference.
+
+Homogeneity and isotropy of the coarse-grained universe are physical inputs to FLRW. Perturbation growth, lensing along individual sight lines and a fit to cosmological survey data are outside this background derivation.
+
 ## Distances report different observations
 
 <span class="scope-extra-book">extra · book</span> *Schutz ch. 12; Carroll §8*

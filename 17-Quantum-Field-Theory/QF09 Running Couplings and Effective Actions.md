@@ -102,6 +102,25 @@ up to the constant and tree parameters in the same scheme. The log can generate 
 > [!connection] What to carry between chapters
 > Use [[QF08 Loop Corrections and Renormalisation]] for the regulated tadpole and bubble logic. [[QF11 QCD and Colour Dynamics]] applies running in a gauge theory. [[NP07 Weak Interactions Mixing and Neutrinos]] uses the heavy-propagator expansion to recover Fermi theory.
 
+### A radiative minimum in massless scalar electrodynamics
+
+<span class="scope-extra-book">extra · book</span> *QFT II · Coleman–Weinberg potential at leading nontrivial order*
+
+Consider a single complex scalar of electric charge $e$, with no classical mass and tree potential $\lambda\varphi^4/24$ along a real background $\Phi=\varphi/\sqrt2$. The charge and quartic are independent inputs. Can a stationary point occur at a *nonzero* scale? The kinetic term $|D\Phi|^2$ gives the vector mass $m_A^2=e^2\varphi^2$. A background-dependent zero-point energy can therefore change the shape of the potential. Work in Landau gauge in dimensional regularisation and choose the weak-coupling counting $\lambda=O(e^4/(16\pi^2))$. Scalar fluctuation masses squared scale as $\lambda\varphi^2$, so their one-loop determinants are of order $\lambda^2\varphi^4/(16\pi^2)$ and are higher order in this counting.
+
+In $d=4-2\varepsilon$ there are $d-1$ transverse vector eigenmodes contributing the field-dependent Gaussian. A single bosonic log-determinant contributes $m_A^4[-1/\bar\varepsilon+\ln(m_A^2/\mu^2)-3/2]/(64\pi^2)$ before modified minimal subtraction, with $1/\bar\varepsilon=1/\varepsilon-\gamma_E+\ln4\pi$. Multiplying the pole by $3-2\varepsilon$ leaves a finite $+2$ in addition to $3(-3/2)$. This explains the vector constant $-5/6$ after factoring out three. Consequently
+$$
+V(\varphi)=\frac{\lambda}{24}\varphi^4+
+A\varphi^4\!\left[\ln\frac{e^2\varphi^2}{\mu^2}-\frac56\right],
+\qquad A=\frac{3e^4}{64\pi^2}.
+$$
+Choose $\mu$ near $ev$ so that the logarithm is small near the stationary point $v>0$. Differentiate: $V'=\varphi^3[\lambda/6+4A(\ln(e^2\varphi^2/\mu^2)-1/3)]$. Enforcing $V'(v)=0$ trades the value of the dimensionless quartic at this scale for the scale $v$. Using this relation everywhere in $V$ yields $A\varphi^4[\ln(\varphi^2/v^2)-1/2]$. Its second derivative at $v$ is $8Av^2>0$. Its value there is below the limiting value at the origin within this leading expression. The leading scalar-to-vector mass-squared ratio is $8A/e^2=3e^2/(8\pi^2)$. This predicts a parametrically lighter radial excitation.
+
+> [!intuition] How a dimensionless theory remembers a length
+> Changing the energy at which you specify the coupling changes its numerical value. The minimum condition ties that running coupling to a physical scale. Writing the potential in terms of $v$ is dimensional transmutation. A generic large tree quartic would swamp the small loop effect.
+
+An off-shell effective potential and its field coordinate depend on gauge and scheme. The example uses a specified gauge and leading power counting. A fully gauge-independent higher-order pole-mass extraction, or using the expression arbitrarily far away where large logarithms spoil the expansion, lies outside this calculation.
+
 ### Derive a short-distance operator expansion that can actually be tested
 
 <span class="scope-extra-book">extra · book</span> *Free-field example of an operator product expansion*
@@ -129,6 +148,28 @@ Suppose two local operators with the same symmetries have scale derivative $\mu\
 
 > [!pitfall] Running alone does not generate an observable dependence on an arbitrary scale
 > The operator matrix elements run oppositely to their coefficient combinations. Varying the coefficient without updating the operator is an inconsistent prediction. Compare combinations defined in the same operator basis and subtraction scheme.
+
+### Watch a real weak operator acquire a second colour contraction
+
+<span class="scope-extra-book">extra · book</span> *Peskin–Schroeder §18.2 · leading logarithms in the current–current sector*
+
+Below the $W$ mass, tree-level exchange can create a product of two colour-singlet left currents. Call this $Q_s=(\bar d_i\gamma^\mu P_L u_i)(\bar v_j\gamma_\mu P_L s_j)$ where $u,v$ here denote two up-type **quark fields**, and $i,j$ are colours. Choose distinct flavours for the two currents to isolate current–current mixing. Define $Q_x$ by interchanging the colours on the two unbarred fields. Gluons exchanged between the two currents insert $T^a_{ij}T^a_{kl}=(\delta_{il}\delta_{kj}-\delta_{ij}\delta_{kl}/N_c)/2$. Thus even a pure singlet-current initial condition needs both contractions when viewed at another scale. The identity fixes the relative colour weights.
+
+To isolate the running, take the one-loop spin and graph sum from the weak-current calculation as an input. In the ordered basis $(Q_s,Q_x)$ and convention $\mu\,dC/d\mu=(\alpha_s/4\pi)\gamma_0^T C$, it gives
+$$
+\gamma_0=\begin{pmatrix}-6/N_c&6\\6&-6/N_c\end{pmatrix}.
+$$
+The common factor six requires the loop integral and its Dirac numerators. Colour alone fixes the ratio $-1/N_c$ within each column. For $N_c=3$, adding and subtracting the coefficient equations gives eigenvalues $4$ and $-8$ for $C_\pm=C_s\pm C_x$. Use $d\alpha_s/d\ln\mu=-\beta_0\alpha_s^2/(2\pi)$ to eliminate $\ln\mu$. Integrating $d\ln C_\pm/d\ln\alpha_s=-\gamma_\pm/(2\beta_0)$ yields
+$$
+C_\pm(\mu)=C_\pm(M)
+\left[\frac{\alpha_s(M)}{\alpha_s(\mu)}\right]^{\gamma_\pm/(2\beta_0)} .
+$$
+With $C_s(M)=1$, $C_x(M)=0$, both initial eigen-coefficients are one. For a fixed-flavour illustration let $\beta_0=9$ and $\alpha_s(M)/\alpha_s(\mu)=1/2$. One finds $C_+\simeq0.857$, $C_-\simeq1.361$, hence $C_s\simeq1.109$, $C_x\simeq-0.252$. The generated cross term changes a physical amplitude only in combination with matrix elements evaluated at the same $\mu$.
+
+> [!intuition] A colourless mediator can leave a coloured bookkeeping problem
+> The heavy boson is already gone at these energies. Quarks still exchange gluons after the local weak interaction has been matched, and a gluon can connect quarks originally belonging to different currents. That is the physical process represented by the off-diagonal entries.
+
+Flavour thresholds require matching, and contracting a same-flavour quark pair can bring in additional operators. The full hadronic weak Hamiltonian and next-to-leading matching are outside this two-operator illustration.
 
 ## Map of this chapter
 

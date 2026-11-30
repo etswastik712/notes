@@ -44,6 +44,23 @@ The charged-current leptonic vertex can be written $(g/\sqrt2)\bar\nu_L\gamma^\m
 > [!pitfall] Chirality and direction of travel answer different questions
 > Chirality comes from a projector in the Lagrangian. Helicity describes spin along measured momentum. For ultrarelativistic weak processes they are closely related, with the particle–antiparticle assignments accounted for, but a mass or a frame change matters to the helicity interpretation.
 
+### Derive the CKM matrix and count which complex phases can matter
+
+<span class="scope-extra-book">extra · book</span> *Charged weak currents in the mass basis*
+
+Write the weak-basis quark columns as $u'_L=U_u u_L$, $d'_L=U_d d_L$, where the columns on the right have definite masses. Why two different rotations? The up and down Yukawa matrices are independent parameters. Each can be diagonalised by its own left and right unitary rotations, just as a general matrix has left and right singular vectors. The weak charged current in the original basis pairs the components of each doublet. Substitution gives
+$$
+\bar u'_L\gamma^\mu d'_L=\bar u_L\gamma^\mu (U_u^\dagger U_d)d_L,\qquad V=U_u^\dagger U_d .
+$$
+The matrices act on flavour while $\gamma^\mu$ acts on spin. For a neutral current within either sector the same substitution gives $U_u^\dagger U_u$ or $U_d^\dagger U_d$, both the identity, for generation-independent charges. This explains the absence of tree-level flavour-changing neutral gauge currents. It is an experimentally consequential difference between the currents.
+
+An $n\times n$ unitary matrix has $n^2$ real parameters: start with $2n^2$ real entries and subtract the $n^2$ real constraints in $V^\dagger V=1$. An ordinary real rotation uses $n(n-1)/2$ angles. The remaining $n(n+1)/2$ are phases. Arbitrarily rephasing each up or down Dirac mass eigenstate preserves its mass. There are $2n$ candidate rephasings, but a phase common to all quarks cancels out of $V$. Subtract $2n-1$ phases. For generic nondegenerate masses the number of irreducible phases is $(n-1)(n-2)/2$. Two generations can therefore exhibit mixing with one angle and zero CP phases. Three generations allow three angles and one CP phase.
+
+> [!intuition] A phase needs two paths to reveal itself
+> A single matrix element changes phase if you rename a state. A quartet $V_{ij}V_{kl}V_{il}^*V_{kj}^*$ is invariant because each row and column phase occurs with both signs. Complex conjugation reverses its imaginary part. Such combinations can enter interference observables. A nonzero phase by itself does not predict a particular branching asymmetry without the competing amplitudes.
+
+Fermion masses and mixing angles are measured inputs in this theory. Calculating them from a theory of flavour, or fitting all CKM data, is outside the Standard Model treatment here.
+
 ## Flavour may be different from a mass eigenstate
 
 <span class="scope-extra-book">extra · book</span> *Griffiths ch. 9; Martin & Shaw on weak interactions and flavour*

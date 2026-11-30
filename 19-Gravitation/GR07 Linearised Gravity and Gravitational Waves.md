@@ -108,6 +108,26 @@ In its centre-of-mass frame, the trace-free quadrupole is $I_{ij}=\mu(x_ix_j-r^2
 > [!intuition] The mass picture repeats twice per revolution
 > Rotate a binary by half a turn. Its quadrupole pattern is already the same even though individual masses have moved. The radiation frequency tracks the rotating quadrupole, not which individual star is at a particular angle.
 
+### Derive the chirp of a circular binary from energy balance
+
+<span class="scope-extra-book">extra · book</span> *Leading weak-field waveform · source-frame masses and frequencies*
+
+Why should the pitch rise as a system *loses* energy? Let $M=m_1+m_2$, $\mu=m_1m_2/M$, and $r$ be the separation. For a slow circular orbit $\Omega^2=GM/r^3$ and $E=-G\mu M/(2r)$. The kinetic part supplies half the magnitude of the negative potential energy. Removing energy makes the bound orbit smaller, and a smaller circular orbit is faster. To find the rate, the trace-free quadrupole of the relative motion is $I_{ij}=\mu(x_ix_j-\delta_{ij}r^2/3)$. Put $x=r\cos\Omega t$, $y=r\sin\Omega t$. The varying entries are $I_{xx}=-I_{yy}=(\mu r^2/2)\cos2\Omega t$ up to constants, and $I_{xy}=I_{yx}=(\mu r^2/2)\sin2\Omega t$. Take three derivatives. Each multiplies the amplitude by $2\Omega$. Squaring and adding the four entries cancels the phase because $\sin^2+\cos^2=1$. Thus $\dddot I_{ij}\dddot I_{ij}=32\mu^2r^4\Omega^6$. The quadrupole law above gives $P=32G\mu^2r^4\Omega^6/(5c^5)$.
+
+Eliminate $r$ in both $E$ and $P$ using Kepler's law. The energy becomes $-\mu(GM)^{2/3}\Omega^{2/3}/2$. Its derivative with respect to $\Omega$ is negative. Using $(dE/d\Omega)\dot\Omega=-P$ yields
+$$
+\dot f=\frac{96}{5}\pi^{8/3}
+\left(\frac{G\mathcal M}{c^3}\right)^{5/3} f^{11/3},
+\qquad f=\frac{\Omega}{\pi},\quad
+\mathcal M=\mu^{3/5}M^{2/5}.
+$$
+Here $f$ is the wave frequency in cycles per second: the quadrupole repeats twice per orbit. The combination $G\mathcal M/c^3$ is a time, so the right side has units $\mathrm{s}^{-2}$. A frequency increase by a factor of two at fixed masses raises $\dot f$ by $2^{11/3}\simeq12.7$.
+
+> [!intuition] What can a recording determine by timing alone?
+> The leading sweep measures a combination of masses even without knowing the distance or the strain calibration. Different mass pairs can share that chirp mass. Amplitude, higher-order phasing and other observations provide different information.
+
+This calculation assumes slow motion, negligible eccentricity and an orbit evolving little over one cycle. The quadrupole flux prefactor uses the averaged wave energy from the second-order Einstein equations. Fully relativistic merger and ringdown waveforms are outside this approximation.
+
 ## Map of this chapter
 
 <span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*

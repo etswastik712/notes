@@ -80,6 +80,25 @@ Consider neutral kaons. Strong production labels a strangeness eigenstate, while
 > [!connection] Reuse the state algebra before the gauge theory
 > [[QM15 Angular Momentum Addition and Identical Particles]] gives the lowering construction. [[GT11 Matrix Lie Groups and Colour Representations]] explains why an antisymmetric colour tensor is available for three fundamentals. [[QF11 QCD and Colour Dynamics]] distinguishes that internal gauge symmetry from the flavour classification here.
 
+### How can a neutral kaon change flavour without violating probability conservation?
+
+<span class="scope-extra-book">extra · book</span> *Griffiths, neutral mesons · CP-conserving limit, $\hbar=1$*
+
+Strong interactions distinguish $|K^0\rangle=|d\bar s\rangle$ from $|\bar K^0\rangle=|s\bar d\rangle$ by strangeness. Weak interactions can connect them through intermediate states. The basis picked by strong production therefore need not diagonalise subsequent evolution. Choose phases so that CP interchanges these flavour states. If the effective weak evolution conserves CP, its eigenstates can be chosen as $|K_\pm\rangle=(|K^0\rangle\pm|\bar K^0\rangle)/\sqrt2$. The sum and difference acquire opposite CP signs by direct exchange.
+
+Prepare $K^0$ at time zero. Each component acquires $e_\pm(t)=\exp[-im_\pm t-\Gamma_\pm t/2]$ in proper time. The half width in the amplitude follows from squaring it to obtain survival probability. Projection back onto the two flavour states gives amplitudes $(e_++e_-)/2$ and $(e_+-e_-)/2$. Taking their absolute squares,
+$$
+P_{K^0,\bar K^0}(t)=\tfrac14
+\left[e^{-\Gamma_+t}+e^{-\Gamma_-t}
+\ \mathbin{\pm}\ 2e^{-(\Gamma_++\Gamma_-)t/2}\cos((m_+-m_-)t)\right],
+$$
+with the upper sign for $K^0$. At $t=0$ the probabilities are one and zero. Their sum at later times is $(e^{-\Gamma_+t}+e^{-\Gamma_-t})/2$. The missing probability is in decay products. If both widths vanish these become ordinary complementary oscillation probabilities. If the masses coincide but the widths differ, the short-lived component is filtered out and the surviving state can still project onto the other flavour.
+
+> [!intuition] A long flight makes a state selection
+> A detector far downstream mainly sees whichever propagation component survives the flight. A detector using a strong interaction there again selects a flavour. These are two experimentally different questions one can ask of the same state.
+
+CP conservation is a simplifying input to this calculation. In real kaons the long- and short-lived states have small CP impurities. Extracting the direct and indirect CP-violating parameters from kaon data is outside this two-state example.
+
 ## Use a mass splitting to learn what the valence picture leaves out
 
 <span class="scope-extra-book">extra · book</span> *Griffiths ch. 5, quarkonium and baryon spectroscopy*

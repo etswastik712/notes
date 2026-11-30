@@ -40,6 +40,25 @@ The trace gives $R=4\Lambda-(8\pi G/c^4)T$. A trace-free stress tensor can still
 > [!intuition] A trace is a limited measurement
 > It sums diagonal contributions. A tensor may carry directional differences which vanish on taking that sum. Radiation and vacuum tidal fields illustrate two different ways a vanishing trace can leave measurable effects.
 
+### Where does the one-half in the Einstein tensor come from?
+
+<span class="scope-extra-book">extra · book</span> *Contracting the curvature identities · Levi-Civita connection*
+
+The field equation needs a left side whose divergence vanishes whenever covariant energy and momentum are locally conserved. Start with the curvature convention $[\nabla_\mu,\nabla_\nu]v^\rho=R^\rho{}_{\sigma\mu\nu}v^\sigma$. At any event choose normal coordinates where the connection coefficients vanish. There $R^\rho{}_{\sigma\mu\nu}=\partial_\mu\Gamma^\rho_{\nu\sigma}-\partial_\nu\Gamma^\rho_{\mu\sigma}$. In a first derivative of curvature the derivatives of the omitted $\Gamma\Gamma$ terms vanish at this event. The cyclic sum of $\partial_\lambda R^\rho{}_{\sigma\mu\nu}$ and its two cyclic permutations is zero because mixed second derivatives of each connection component occur twice with opposite signs. Since the corresponding sum of *covariant* derivatives is tensorial and equals this sum in normal coordinates, it vanishes in every chart. This is the differential Bianchi identity.
+
+Now contract $\rho$ with $\mu$, using $R_{\sigma\nu}=R^\mu{}_{\sigma\mu\nu}$ and antisymmetry of the last curvature pair. The three terms give
+$$
+\nabla_\lambda R_{\sigma\nu}+
+\nabla_\rho R^\rho{}_{\sigma\nu\lambda}
+-\nabla_\nu R_{\sigma\lambda}=0 .
+$$
+Contract with $g^{\sigma\nu}$. The first becomes $\nabla_\lambda R$ by metric compatibility. The second becomes $-\nabla_\rho R^\rho{}_\lambda$ by antisymmetry of the first lowered curvature pair. The third is another $-\nabla_\nu R^\nu{}_\lambda$. Therefore $2\nabla_\rho R^\rho{}_\lambda=\nabla_\lambda R$. Subtracting $\tfrac12g_{\mu\nu}R$ from the Ricci tensor cancels exactly that gradient. A constant multiple of the metric can also be added because $\nabla g=0$, which allows $\Lambda g_{\mu\nu}$.
+
+> [!intuition] A geometric consistency test, before solving anything
+> If the field equation were simply $R_{\mu\nu}=\kappa T_{\mu\nu}$, conserved matter would force $\nabla_\lambda R=0$. Matter with varying trace would then be artificially excluded. The trace term removes this unintended restriction while retaining the directional information in Ricci curvature.
+
+The identity holds for every smooth metric. Choosing the Einstein–Hilbert action as the gravity theory is physical input, and the Newtonian limit determines its coupling to measured mass. The identity alone cannot exclude all higher-curvature theories. Their classification is outside GR I.
+
 ### Read stress–energy as a measurement procedure
 
 $T_{\hat0\hat0}$ is the energy density measured in an orthonormal frame at an event. $T_{\hat0\hat i}$ depends on energy flow and index placement. Spatial components express momentum fluxes, with pressure on the diagonal for an isotropic fluid. Boost a pressureless dust with rest density $\rho_0$ and four-velocity $u^\mu=\gamma(c,v,0,0)$. The upper-index tensor $T^{\mu\nu}=\rho_0u^\mu u^\nu$ gives $T^{00}=\gamma^2\rho_0c^2$, $T^{0x}=\gamma^2\rho_0cv$ and $T^{xx}=\gamma^2\rho_0v^2$. Both energy per particle and particle density change under a boost, hence $\gamma^2$.

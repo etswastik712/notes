@@ -75,6 +75,25 @@ Ignore recoil and neutrino mass. Energy conservation fixes $E_\nu=E_0-E_e$. At f
 > [!example] Separate Q value from alpha kinetic energy · 🔵 Extra beyond
 > If a heavy parent emits an alpha with daughter mass about $220\,\mathrm u$ and $Q=6.0$ MeV, the equal and opposite momenta divide the nonrelativistic kinetic energy inversely to the masses. The alpha receives $Q(220/224)\simeq5.89$ MeV, and the daughter receives roughly $0.11$ MeV. An excited daughter subtracts its excitation energy from the kinetic budget before that split.
 
+### Derive the link between a lifetime and a line width
+
+<span class="scope-extra-book">extra · book</span> *Isolated unstable level observed through its decay products*
+
+If the probability for the prepared level to survive to time $t$ is $e^{-t/\tau}$, its *amplitude* has magnitude $e^{-t/(2\tau)}$. A level of energy $E_R$ accumulates phase $e^{-iE_Rt/\hbar}$. Prepare it at $t=0$ and analyse the amplitude at measured energy $E$ by a Fourier transform:
+$$
+A(E)\propto\int_0^\infty dt\,
+ e^{i(E-E_R)t/\hbar}e^{-t/(2\tau)}
+=\frac{1}{1/(2\tau)-i(E-E_R)/\hbar}.
+$$
+The positive real part of the denominator makes the upper-end term vanish. Taking its modulus squared gives a line proportional to $[(E-E_R)^2+(\hbar/2\tau)^2]^{-1}$. At the peak the denominator equals $(\hbar/2\tau)^2$. To halve the peak height, double the denominator, which gives the two energies $E_R\pm\hbar/(2\tau)$. Their separation is the full width $\Gamma=\hbar/\tau$. This argument fixes the factor of two that an uncertainty-principle estimate leaves ambiguous.
+
+If two independent decay channels have short-time probabilities $\lambda_1dt$ and $\lambda_2dt$, survival over $dt$ is $1-(\lambda_1+\lambda_2)dt$ to first order. Therefore $\tau^{-1}=\lambda_1+\lambda_2$ and $\Gamma=\Gamma_1+\Gamma_2$, with $\Gamma_i=\hbar\lambda_i$. The probability of eventually seeing channel 1 is the integral $\int_0^\infty\lambda_1 e^{-t/\tau}dt=\Gamma_1/\Gamma$. Opening another channel broadens the intrinsic line and changes the first channel's branching fraction, even at fixed $\lambda_1$.
+
+> [!example] Does the spectrometer resolve the lifetime? · 🔵 Extra beyond
+> For $\tau=10^{-12}$ s and $\hbar\simeq6.58\times10^{-16}$ eV s the intrinsic width is $6.58\times10^{-4}$ eV. An instrument with a $0.10$ eV response will mostly measure its own response width. Equating that observed width to $\hbar/\tau$ would infer a much shorter lifetime. A timing measurement or a response fit is needed.
+
+An exponential over the relevant time interval and a slowly varying coupling to the decay channel are model inputs. Exact short-time and very late-time departures from exponential survival and interference among overlapping resonances are outside this line-shape derivation.
+
 ## Reactions, resonances and energetics
 
 <span class="scope-extra-book">extra · book</span> *Krane chs. 6, 8–11, 13–14; Griffiths §6.2*

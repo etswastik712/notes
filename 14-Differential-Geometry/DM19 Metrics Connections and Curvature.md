@@ -80,6 +80,19 @@ For sphere metric $R_0^2\operatorname{diag}(1,\sin^2\theta)$ the varying entry g
 > [!connection] Three applications use the same ingredients
 > [[GR03 Geodesics Curvature and Geodesic Deviation]] measures curvature using relative motion. [[GR04 Einstein Equation and the Newtonian Limit]] contracts curvature and relates it to stress–energy. [[QF10 Yang–Mills Fields and Gauge Fixing]] compares transport in an internal vector space.
 
+### Verify intrinsic curvature on a sphere without embedding it in space
+
+<span class="scope-extra-book">extra · book</span> *Coordinate calculation using the curvature convention in GR03*
+
+On a sphere of radius $a$, measure distances along a meridian and then around a parallel. The resulting metric is $ds^2=a^2d\theta^2+a^2\sin^2\theta\,d\phi^2$. Its inverse has diagonal entries $1/a^2$ and $1/(a^2\sin^2\theta)$. Only $g_{\phi\phi}$ has a nonzero derivative, $\partial_\theta g_{\phi\phi}=2a^2\sin\theta\cos\theta$. The connection formula therefore gives $\Gamma^\theta_{\phi\phi}=-\sin\theta\cos\theta$ and $\Gamma^\phi_{\theta\phi}=\Gamma^\phi_{\phi\theta}=\cot\theta$. Polar coordinates in a *plane* also have nonzero connection coefficients, so this alone proves nothing about intrinsic curvature.
+
+Compute the component defined by $[\nabla_\theta,\nabla_\phi]v^\theta=R^\theta{}_{\sigma\theta\phi}v^\sigma$. For $\sigma=\phi$, the derivative terms reduce to $\partial_\theta\Gamma^\theta_{\phi\phi}=\sin^2\theta-\cos^2\theta$. The surviving product term is $-\Gamma^\theta_{\phi\phi}\Gamma^\phi_{\theta\phi}=+\cos^2\theta$. Thus $R^\theta{}_{\phi\theta\phi}=\sin^2\theta$. Lowering the first index gives $R_{\theta\phi\theta\phi}=a^2\sin^2\theta$. Sectional curvature divides this by the squared area of the coordinate parallelogram, $g_{\theta\theta}g_{\phi\phi}-g_{\theta\phi}^2=a^4\sin^2\theta$. The invariant result is $K=1/a^2$, constant even at a pole by continuity. In two dimensions tracing twice counts the single tangent plane twice, giving $R=2K$.
+
+> [!intuition] A pair of meridians measures that same number
+> Launch two meridians at a small angular difference $\delta\phi$ from the north pole. At distance $s=a\theta$ their separation is $\xi(s)=a\sin(s/a)\delta\phi$ to first order. Two derivatives give $\xi''=-\xi/a^2=-K\xi$. Watching two nearby straightest paths first spread and then meet measures the curvature computed from the metric.
+
+The sign follows the stated ordering of the curvature commutator. Global topology cannot in general be inferred from one local component. Such classification is outside this local geometry calculation.
+
 ## Map of this chapter
 
 <span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*

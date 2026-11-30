@@ -66,6 +66,50 @@ At a regular centre $\epsilon=\epsilon_c+O(r^2)$, so integrating $m'=4\pi r^2\ep
 > [!example] Compare surface compactness and redshift · 🔵 Extra beyond
 > For a toy spherical star with $M=1.4M_\odot$ and areal radius $12$ km, $M$ in geometrised units is $2.07$ km and $2M/R\simeq0.345$. A held surface clock has lapse $\sqrt{1-2M/R}\simeq0.809$. Its photon observed at infinity has redshift $z=1/N-1\simeq0.236$. This uses the exterior metric and says nothing by itself about the interior density profile.
 
+### Solve a stellar interior all the way to its central pressure
+
+<span class="scope-extra-book">extra · book</span> *Exact constant-density perfect-fluid example, $G=c=1$*
+
+The TOV equations couple mass and pressure. To see the effect of curvature independently of an uncertain equation of state, take constant energy density $\epsilon>0$, radius $R$ and surface pressure zero. Mass integrates to $m(r)=Mr^3/R^3$ with $M=4\pi\epsilon R^3/3$. Write $w=p/\epsilon$, $K=2M/R^3$ and $y(r)=\sqrt{1-Kr^2}$. Substitution in the pressure equation gives
+$$
+\frac{dw}{(1+w)(1+3w)}=-\frac{Kr\,dr}{2(1-Kr^2)} .
+$$
+The left side integrates to $\tfrac12\ln[(1+3w)/(1+w)]$. On the right use $d(1-Kr^2)=-2Kr\,dr$ to get $\tfrac14\ln(1-Kr^2)$ plus a constant. Evaluate between the surface, where $w=0$, and radius $r$. Exponentiating yields $(1+3w)/(1+w)=y(r)/y(R)$. Solve the linear equation in $w$:
+$$
+p(r)=\epsilon\,\frac{y(r)-y(R)}{3y(R)-y(r)},\qquad
+\frac{p_c}{\epsilon}=\frac{1-\sqrt{1-2M/R}}{3\sqrt{1-2M/R}-1}.
+$$
+The pressure vanishes at $R$ as required. At small compactness $C=2M/R$, expanding the central expression gives $p_c/\epsilon\simeq C/4=M/(2R)$. This is also obtained by integrating Newtonian hydrostatic balance $p'=-\epsilon Mr/R^3$ from the surface. For $C=0.4$ the exact ratio is about $0.170$, compared with $0.100$ at leading Newtonian order. As $C$ approaches $8/9$ from below the central pressure diverges even while the surface lies outside $2M$.
+
+> [!intuition] A surface redshift alone cannot tell you the interior pressure
+> Surface redshift depends on $M/R$. To find the stress needed at each layer one also needs the interior mass profile. Choosing constant density made the entire integral calculable. A different density profile can have the same surface redshift.
+
+Strict incompressibility is an idealisation with no realistic sound-speed response. This solution illustrates the compactness limit for this family. A proof of the general Buchdahl inequality and a microphysical neutron-star equation of state are outside this example.
+
+### Integrate a compressible star and check the surface numerically
+
+<span class="scope-extra-beyond">extra · beyond</span> *Reproducible dimensionless example for GR II*
+
+A realistic fluid changes density with pressure. As a controlled exercise choose $p=K\rho_0^2$, $\epsilon=\rho_0+p$, with rest-mass density $\rho_0$ and $G=c=1$. The second relation follows by integrating the isentropic first law $d(\epsilon/\rho_0)=-p\,d(1/\rho_0)$, taking $\epsilon/\rho_0\to1$ at low density. Both pressure and energy density have dimensions of inverse length squared, so measure mass and radius in $\sqrt K$. Define $y=K\rho_0$, $x=r/\sqrt K$, $u=m/\sqrt K$. Then $Kp=y^2$ and $K\epsilon=y+y^2$. A convenient unknown is enthalpy per unit inertial density, $h=\int_0^p dp'/(\epsilon+p')=\ln(1+2y)$, obtained by substituting $dp=2y\,dy/K$. Pressure can approach zero with a shallow slope, while $h$ has a finite surface derivative.
+
+The two ODEs, ready for integration, are
+$$
+\frac{du}{dx}=4\pi x^2(y+y^2),\qquad
+\frac{dh}{dx}=-\frac{u+4\pi x^3y^2}{x(x-2u)},\qquad y=\tfrac12(e^h-1).
+$$
+For $y_c=0.10$ set $e_c=y_c+y_c^2$, $p_c^*=y_c^2$, $h_c=\ln(1+2y_c)$. Begin at a small positive $x_0$ with $u_0=4\pi e_c x_0^3/3$ and $h_0=h_c-2\pi(e_c+p_c^*\,3)x_0^2/3$. This follows by inserting the regular centre expansion into the enthalpy ODE. Advance both unknowns together until $h$ first crosses zero. To reproduce the numbers, use a fourth-order Runge–Kutta step of length $d$ with state $Y=(h,u)$ and the right-hand side $F(x,Y)$. The slopes are $k_1=F(x,Y)$, $k_2=F(x+d/2,Y+dk_1/2)$, $k_3=F(x+d/2,Y+dk_2/2)$ and $k_4=F(x+d,Y+dk_3)$. Add $d(k_1+2k_2+2k_3+k_4)/6$ to $Y$. Across the final step interpolate both radius and mass at fraction $h_{\rm old}/(h_{\rm old}-h_{\rm new})$. The interpolation only locates the zero-pressure boundary.
+
+| $d$ with $x_0=d/10$ | Surface $R/\sqrt K$ | Surface $M/\sqrt K$ | $2M/R$ |
+|---:|---:|---:|---:|
+| 0.0020 | 1.004736 | 0.126957 | 0.252717 |
+| 0.0010 | 1.004735 | 0.126957 | 0.252718 |
+| 0.0005 | 1.004735 | 0.126957 | 0.252718 |
+
+> [!intuition] Two checks before trusting a mass
+> The mass derivative stays positive inside the fluid, and the lapse redshift at the surface inferred from compactness is $1/\sqrt{1-0.252718}-1\simeq0.157$. A negative enclosed mass or a positive interior enthalpy gradient would reveal a sign error even if successive numerical answers agreed.
+
+Changing $K$ rescales all masses and radii in this family while preserving these dimensionless outputs. The polytrope was chosen for a reproducible calculation. A single equilibrium yields no claim about a maximum stable neutron-star mass.
+
 ## Horizon thermodynamics
 
 <span class="scope-extra-book">extra · book</span> *Schutz chs. 10–11; Carroll §7; Tong on black holes*

@@ -76,6 +76,23 @@ Counts in a bin constrain a signal only alongside a background model. For expect
 > [!pitfall] A measured event yield is not a partial width by itself
 > It mixes production, branching fraction, acceptance, detector efficiency and luminosity. Find independent channels or inputs before treating it as a coupling measurement.
 
+### Work a two-channel measurement all the way back to a coupling
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original counting example · independent bins with known backgrounds*
+
+Suppose a narrow state can be produced by a vertex whose amplitude is $g$ times a reference value. With all branching fractions fixed independently, its event yield scales as $\mu=g^2$ for a real coupling ratio. In two disjoint selections let the expected signal counts at $g=1$ be $s_1=20,s_2=10$, including luminosity and efficiencies. Take known backgrounds $b_1=10,b_2=5$ and observed counts $n_1=34,n_2=17$. The two Poisson means are $\lambda_i=\mu s_i+b_i$. Since the selections are independent, probabilities multiply, so log probabilities add:
+$$
+\ell(\mu)=\sum_i[n_i\ln(\mu s_i+b_i)-(\mu s_i+b_i)-\ln(n_i!)] .
+$$
+The derivative is $\sum_i s_i[n_i/(\mu s_i+b_i)-1]$. In this example $b_i/s_i=1/2$ in both channels, so the derivative becomes $(34+17)/(\mu+1/2)-(20+10)$. Setting it to zero gives $\hat\mu=1.20$. The second derivative is negative, so this is a maximum. The predicted counts are $34$ and $17$, providing a direct check. The positive inferred coupling magnitude is $\sqrt{1.20}=1.095$. A rate alone cannot distinguish $+g$ from $-g$.
+
+What limits this estimate? The curvature $-\ell''(\hat\mu)=51/(1.70)^2\simeq17.65$ gives a local large-sample error $\sigma_\mu\simeq0.238$. Propagating through the square root gives $\sigma_{|g|}\simeq0.109$. For sparse counts or a maximum near the physical boundary $\mu=0$, the curved likelihood itself is more informative than a symmetric error. If the two channels have different signal-to-background ratios, counting their total loses information: an excess in the cleaner bin favours signal more strongly. If their backgrounds share an uncertain normalisation, it must be one common fit parameter. Counting the same calibration twice would make the result appear too precise.
+
+> [!intuition] What the experiment actually measured
+> A resonance yield contains production times branching fraction. If the same unknown coupling also changes the total width, the branching fraction can move as well. Write down which couplings are held fixed before interpreting a fitted signal strength as $g^2$.
+
+A full detector likelihood with shape systematics and precision electroweak radiative corrections is outside this example. The background model and the square-law assumption are explicit inputs, so you can change them and repeat the reasoning.
+
 ## Map of this chapter
 
 <span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*

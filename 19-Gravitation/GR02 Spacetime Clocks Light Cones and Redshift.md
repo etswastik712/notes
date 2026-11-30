@@ -54,6 +54,23 @@ Use horizontal $x$ in light-seconds and vertical $t$ in seconds. A light ray has
 > [!example] An interval check in both frames · 🔵 Extra beyond
 > For $\Delta t=3$ s and $\Delta x=4$ light-seconds, choose $\beta=0.75$. Then $\Delta t'=0$ and $\Delta x'=\gamma(4-0.75\cdot3)\simeq2.646$ light-seconds. Its square is $7$, equal to $4^2-3^2$. If you instead choose $\beta=0.9$, the transformed time difference is negative.
 
+### Construct a boost with two light pulses and one clock
+
+<span class="scope-extra-book">extra · book</span> *Deriving the standard inertial-coordinate transformation*
+
+Suppose two inertial observers choose parallel $x$ axes and set their origins and clocks to zero at their meeting. Use clocks synchronised with light in each frame. Homogeneity of space and time makes the transformation between inertial displacement coordinates linear. The moving origin follows $x=vt$, so $x'=A(v)(x-vt)$. Write the unknown time coordinate as $t'=B(v)t+D(v)x$. The physical input is that each observer measures the same vacuum light speed in both directions. Apply that statement first to $x=ct$, then to $x=-ct$:
+$$
+A(c-v)=c(B+Dc),\qquad A(-c-v)=-c(B-Dc).
+$$
+Taking the difference fixes $B=A$ and the sum gives $D=-Av/c^2$. By reciprocity the inverse transformation uses velocity $-v$, and spatial reflection gives the same scale $A(-v)=A(v)$. Compose the two spatial transformations. The coefficient of $x$ is $A^2(1-v^2/c^2)$ and must equal one. Continuity at $v=0$ selects $A=\gamma=(1-v^2/c^2)^{-1/2}$, the positive root.
+
+Substitute these expressions in $-c^2t'^2+x'^2$. The two cross terms cancel and the common factor $\gamma^2(1-v^2/c^2)$ is one, leaving $-c^2t^2+x^2$. Transverse coordinates remain fixed in the standard configuration. This is the invariant interval. To connect it to a real clock, take two neighbouring events at the clock's rest position. In that frame the spatial difference is zero and the interval is $-c^2d\tau^2$. Its invariance gives the proper-time rule used below, including the sign of the square root for a future-directed clock.
+
+> [!example] The distant-clock term matters · 🔵 Extra beyond
+> Two flashes in the lab occur simultaneously $300$ m apart along $+x$. A frame moving at $0.6c$ obtains $\Delta t'=-1.25(0.6)(300\,\mathrm m)/c\simeq-0.75\,\mu\mathrm s$. The negative sign specifies which flash that frame dates first. The flashes are spacelike, so exchanging their time order permits no exchange of a causal signal.
+
+Constancy of the local light speed and equivalence of inertial frames are postulates. The calculation derives their consequences for coordinates. Clock mechanisms and an experimental proof of local Lorentz symmetry are outside this construction.
+
 ## Proper time and trajectories
 
 <span class="scope-extra-book">extra · book</span> *Schutz chs. 1–2; Carroll `1, 4; Avtar geom.metric-tensor*

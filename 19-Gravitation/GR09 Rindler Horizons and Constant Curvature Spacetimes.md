@@ -87,6 +87,29 @@ Dropping the positive prefactor for causal diagramming makes $\eta=\pm\pi/2$ fin
 > [!pitfall] A finite coordinate interval says little without the conformal factor
 > De Sitter proper time $t$ runs to infinity as $\eta$ approaches $\pi/2$. The finite height of the diagram is a useful representation of causal directions. It does not imply finite lifetime for a comoving clock.
 
+### Why does anti-de Sitter space need boundary data?
+
+<span class="scope-extra-book">extra · book</span> *Radial light signals in global AdS and the static de Sitter patch, $c=1$*
+
+In global AdS the static radial metric is $ds^2=-(1+r^2/L^2)dt^2+dr^2/(1+r^2/L^2)$ at fixed angles. Here $L$ is the curvature radius, and $t$ is the proper time of a static clock at the origin. Set $ds^2=0$ to follow an outgoing light pulse. Direct integration gives
+$$
+t(r)-t(0)=\int_0^r\frac{dr'}{1+r'^2/L^2}
+=L\arctan(r/L).
+$$
+It takes a finite *coordinate* time $\pi L/2$ to approach arbitrarily large radius. On a spatial slice, by contrast, proper radial distance is $\int_0^r dr'/\sqrt{1+r'^2/L^2}=L\,\mathrm{arsinh}(r/L)$, which diverges. Those two integrals measure different things. Put $r=L\tan\chi$, $t=L\eta$ in the full metric. Then
+$$
+ds^2=L^2\sec^2\chi\,
+[-d\eta^2+d\chi^2+\sin^2\chi\,d\Omega^2],\quad 0\le\chi<\pi/2 .
+$$
+Removing the positive conformal factor preserves null directions. The surface at $\chi=\pi/2$ has a timelike direction along $\eta$. A reflected pulse can return to the origin after global time $\pi L$. Initial data in the interior alone cannot specify what comes back: a boundary condition such as reflection must also be chosen for wave evolution. The conformal boundary is an ideal limit. A reflecting condition specifies the behaviour of fields there.
+
+For comparison use the de Sitter static factor $1-r^2/L^2$. The analogous radial integral is $L\,\mathrm{artanh}(r/L)$ for $r<L$. It diverges as the detector's static chart approaches its horizon. In a regular global chart the light ray continues. A static observer at the origin has access to only part of the manifold. Reversing the sign of curvature has changed the causal question asked by the static chart.
+
+> [!intuition] A finite edge on a diagram does not specify a boundary condition
+> Compactifying coordinates squeezes long distances onto a page. To decide whether signals can enter, follow the limiting null rays and determine the causal character of the edge. A boundary law for waves is additional physics or mathematics.
+
+The discussion uses the universal cover of AdS, with unrestricted time. Boundary quantum theories and the AdS/CFT correspondence are outside this classical comparison.
+
 ## Map of this chapter
 
 <span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*

@@ -45,6 +45,24 @@ For an incident beam with uniform flux density, particles with impact parameter 
 > [!pitfall] Solid angle is an area on a unit sphere
 > Equal intervals of polar angle generally do not have equal solid angle. An angular histogram in $\theta$ has a different Jacobian from one in $\cos\theta$, and neither should be compared directly with $d\sigma/d\Omega$ without stating the bin geometry.
 
+### Derive the impact parameter that produces a given scattering angle
+
+<span class="scope-extra-book">extra · book</span> *Classical two-body scattering by a repulsive $K/r$ potential*
+
+Imagine sending particles past a centre along parallel tracks. A detector measures their final directions, and the beam supplies a uniform number per area. The missing link is the orbit sending an incoming track at distance $b$ from the centre into direction $\theta$. Work in the relative coordinate with reduced mass $\mu$, incoming speed $v$, energy $E=\mu v^2/2$ and angular momentum $L=\mu vb$. For $u=1/r$ angular momentum conservation gives $\dot r=-(L/\mu)\,du/d\phi$. Inserting this into $\mu(\ddot r-r\dot\phi^2)=K/r^2$ gives
+$$
+u''+u=-\frac{\mu K}{L^2},\qquad
+u=\frac{\mu K}{L^2}(e\cos\phi-1).
+$$
+Primes denote differentiation with respect to polar angle, chosen to vanish at closest approach. There $\dot r=0$. Substitute $u(0)$ in $E=L^2u(0)^2/(2\mu)+Ku(0)$ to obtain $e^2=1+2EL^2/(\mu K^2)=1+(2Eb/K)^2$. Far away $u=0$, hence $\cos\phi_\infty=1/e$. The incoming velocity points *inward* along the first asymptote and the outgoing velocity points outward along the second. Their deflection is $\theta=\pi-2\phi_\infty$. Consequently $\cot(\theta/2)=\sqrt{e^2-1}=2Eb/K$.
+
+The annulus $2\pi b\,|db|$ maps into the ring $2\pi\sin\theta\,|d\theta|$. Divide the two and insert $b=(K/2E)\cot(\theta/2)$. Its derivative is $-(K/4E)\csc^2(\theta/2)$. Using $\sin\theta=2\sin(\theta/2)\cos(\theta/2)$ yields $d\sigma/d\Omega=(K/4E)^2\csc^4(\theta/2)$. A head-on orbit has $b=0$ and reverses. Very large $b$ gives tiny deflection, explaining why the small-angle rate is so large.
+
+> [!intuition] Which assumption fails first?
+> Far from a real neutral atom its electrons screen the nuclear charge, so extending the unscreened law to arbitrarily small angles overcounts gently deflected particles. Close enough to probe a charge distribution, the point-field assumption fails instead. That latter departure contains information on size.
+
+Spin-dependent electron scattering and the nuclear magnetic current require quantum amplitudes. Their full relativistic tensor calculation is outside the classical orbit proof. The electric and magnetic measurements later in this chapter retain that distinction.
+
 ## Measure a nuclear radius with a Fourier transform
 
 <span class="scope-extra-book">extra · book</span> *Krane chs. 3, 7, 11; Griffiths ch. 6 and §8.2*
@@ -112,6 +130,21 @@ For an on-shell spin-half target, current conservation, Lorentz covariance and p
 
 > [!intuition] Vary how the probe weights two contributions
 > Holding $Q^2$ fixed makes the form factors constant in the scan. Changing the kinematic coefficient weights electric and magnetic components differently. This is the same logic as finding a line’s slope and intercept from repeated observations, rather than assigning one measurement to one source.
+
+### How to turn an axial slope into a radius with stated assumptions
+
+<span class="scope-extra-beyond">extra · beyond</span> *Worked inference from illustrative form-factor values*
+
+Electron scattering probes the electromagnetic current. The weak charged current has an additional axial part. For an on-shell nucleon its axial matrix element contains $\bar u'\gamma^\mu\gamma^5 u\,G_A(Q^2)$ and a separate induced-pseudoscalar structure proportional to $q^\mu\gamma^5$. The spinor factors carry the symmetry and kinematics. The scalar function $G_A$ contains information about the target. Use $Q^2=-q^2>0$. A sign convention for the overall axial current cancels in the normalised ratio $F_A=G_A(Q^2)/G_A(0)$.
+
+Define the squared axial radius by the small-$Q^2$ slope, $r_A^2=-6\,dF_A/dQ^2|_0$ in natural units. The factor six matches the spherical form-factor expansion earlier in the chapter: angular averaging $(\mathbf q\cdot\mathbf r)^2/2$ gives $q^2r^2/6$. For a relativistic nucleon the slope is the operative definition. Interpreting it as a literal static three-dimensional density requires more assumptions.
+
+Suppose an analysis has already separated the axial response from the other weak and vector terms and reports $F_A(0.10\,\mathrm{GeV}^2)=0.8264$. As a model impose a dipole shape $F_A=(1+Q^2/M_A^2)^{-2}$. Taking the inverse square root linearises it, giving $M_A^2=Q^2/(F_A^{-1/2}-1)\simeq1.00\,\mathrm{GeV}^2$. Differentiating the model at zero yields $r_A^2=12/M_A^2$. Multiply $r_A$ by $\hbar c=0.19733\,\mathrm{GeV\,fm}$ to obtain $r_A\simeq0.684$ fm. As a check, that model predicts $F_A(0.20\,\mathrm{GeV}^2)\simeq0.6944$.
+
+> [!intuition] A single finite-resolution measurement is not a derivative
+> Use the straight secant from the origin to the same first point. It gives $r_A^2\simeq6(1-0.8264)/0.10=10.42\,\mathrm{GeV}^{-2}$, while the dipole gives $12.0\,\mathrm{GeV}^{-2}$. The difference comes from curvature over the measured interval. Extra points close to zero test the extrapolation. Replacing a measured cross section directly by $F_A^2$ would additionally ignore interference and other current components.
+
+These are constructed values for testing a fit. Extracting an axial radius from neutrinos on a nuclear target also requires nuclear response, flux and detector models, which are outside this single-nucleon illustration.
 
 ## Map of this chapter
 

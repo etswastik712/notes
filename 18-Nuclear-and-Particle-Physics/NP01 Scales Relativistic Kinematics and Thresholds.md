@@ -82,6 +82,24 @@ The photon formula is the $m_1=m_2=0$ special case in any lab frame. Halve the a
 > [!intuition] A decay has a definite rest-frame scale and a variable lab view
 > A rotating pair of equal and opposite arrows has the same lengths in its own frame. Boost it and the forward arrow gains energy while the backward arrow loses energy. The four-vector sum retains the parent mass across every such view.
 
+### Translate the rest-frame answer into what a detector measures
+
+<span class="scope-extra-beyond">extra · beyond</span> *Worked derivation for a spin-zero parent decaying to two photons*
+
+A rest-frame decay has just one photon energy, $E_\star=M/2$. Why does a moving sample produce a *band* of energies? Choose the lab $z$ axis along the parent's motion. In its rest frame the photon has $p_\star^z=E_\star\cos\theta_\star$ in $c=1$ units. A boost to the lab mixes time and longitudinal momentum, giving
+$$
+E_\gamma=\gamma E_\star(1+\beta\cos\theta_\star),\qquad
+p_\gamma^z=\gamma E_\star(\cos\theta_\star+\beta).
+$$
+Transverse momentum is unchanged. Dividing the second formula by the first gives the lab angle's cosine and shows why directions crowd forward for a fast parent. The other photon has $\cos\theta_\star$ reversed, so their measured energies add to $2\gamma E_\star=\gamma M$ at every angle. This is an immediate conservation check.
+
+For a spin-zero parent there is no preferred direction in its rest frame. A uniform solid angle gives probability $dP=d\cos\theta_\star/2$ after integrating over azimuth using the positive integration measure. The linear energy relation then gives $dP/dE_\gamma=1/(2\gamma\beta E_\star)$ between endpoints $E_\pm=\gamma E_\star(1\pm\beta)$ for a randomly chosen photon. The density integrates to one because the interval width is $2\gamma\beta E_\star$. The endpoint product $E_+E_-=E_\star^2$ is independent of boost. When $\beta\to0$ the band collapses to the single rest-frame line.
+
+> [!example] Reconstruct a parent without knowing its speed in advance
+> Suppose ideal monoenergetic parents give endpoints at $50$ and $200$ MeV. Then $M=2\sqrt{E_+E_-}=200$ MeV, the lab energy of each parent is $250$ MeV, and $\beta=(200-50)/(200+50)=0.60$. A photon at the centre of the band came out sideways in the parent rest frame. Its lab angle has $\cos\theta=0.60$.
+
+The flat band assumes isotropic rest-frame emission, a common boost and full acceptance. Spin alignment, a distribution of parent speeds or an angular cut changes the measured shape. A detector response model belongs to [[NP04 Scattering Form Factors and Detectors]]. Predicting an absolute decay probability from kinematics alone is outside scope.
+
 ## Why colliders use opposing beams
 
 <span class="scope-extra-book">extra · book</span> *Griffiths §§3.1–3.5; Krane ch. 2; Avtar group.lorentz-group*

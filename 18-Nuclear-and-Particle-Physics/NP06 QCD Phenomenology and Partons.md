@@ -92,6 +92,24 @@ Quark and gluon jets are objects reconstructed from many hadrons. An observable 
 > [!connection] Which QFT simplification was used?
 > [[QF06 Perturbation Theory and QED Scattering]] gives the underlying annihilation rate. [[QF11 QCD and Colour Dynamics]] fixes the scale dependence of the coupling. [[QF14 Radiative and Collider Calculations]] shows how an endpoint subtraction turns a singular real splitting factor into a useful contribution to an inclusive calculation.
 
+### Derive the convolution in parton evolution with a number-conservation test
+
+<span class="scope-extra-book">extra · book</span> *Leading collinear evolution in a flavour non-singlet channel*
+
+Suppose a parent quark carries fraction $y$ of the proton's longitudinal momentum. After it emits a gluon the daughter quark retains fraction $z$ of the parent's momentum. The fraction seen by the next probe is $x=yz$. If $q(y)dy$ counts parent quarks in a small interval and $P(z)dz$ is the real splitting weight, the gain at $x$ contains
+$$
+\int_0^1dy\,q(y)\int_0^1dz\,P(z)\delta(x-yz)
+=\int_x^1\frac{dy}{y}q(y)P(x/y).
+$$
+The $1/y$ converts a daughter interval into a proton fraction interval. The lower bound arises because a parent with $y<x$ cannot supply a daughter at $x$. A nearly collinear emission has measure $dk_\perp^2/k_\perp^2$. Extending the resolution from $Q^2$ to $Q^2+dQ^2$ adds a logarithmic slice $d\ln Q^2$. This explains why the convolution gives a derivative with respect to $\ln Q^2$, multiplied by $\alpha_s/(2\pi)$ at leading order.
+
+Real emissions alone overcount. Track a valence difference $q_v=q-\bar q$ so gluon production of pairs cannot change the total count. One possible notation for the full lowest-order non-singlet kernel is $P(z)=C_F[(1+z^2)/(1-z)]_+$, with the plus applied to the *whole* fraction. Its definition is $\int P f=C_F\int (1+z^2)[f(z)-f(1)]/(1-z)\,dz$. The subtraction is the unresolved and virtual contribution. Integrate the evolution equation over all $x$. Interchanging the integrals and putting $x=yz$ leaves $(\int q_v dy)(\int P dz)=0$. Thus the number sum rule is preserved. Repeat with weight $x$. Now $\int zP(z)dz=-C_F\int(1+z^2)dz=-4C_F/3$. The quark can lose momentum as the resolution rises. Gluons carry the complementary momentum in the full coupled system.
+
+> [!intuition] Which part needs data?
+> A splitting law says how an existing distribution changes when the probe resolves more radiation. It still needs the distribution at one starting scale. A histogram of hadrons from a single collision cannot supply a proton PDF by identifying each hadron with a parent parton.
+
+The leading splitting numerator is the spin-summed QCD emission kernel used in [[QF14 Radiative and Collider Calculations]]. An all-orders factorisation proof and a global PDF fit are outside this derivation.
+
 ## Connect parton fractions to a measured hadron-collider final state
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder §17.4*

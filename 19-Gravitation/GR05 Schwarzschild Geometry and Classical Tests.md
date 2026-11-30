@@ -71,6 +71,23 @@ At an extremum $Mr^2=\ell^2(r-3M)$. Differentiate again, substitute this relatio
 > [!example] Predict the two extrema for the interactive default · 🔵 Extra beyond
 > Put $\ell/M=3.8$ and $x=r/M$. Solve $x^2-(3.8)^2x+3(3.8)^2=0$. The roots are $x\simeq4.252$ and $10.188$. The inner one is unstable and the outer one stable. An orbit at $x=10.188$ sits in a local well; a small radial disturbance need not escape or plunge. For $\ell<\sqrt{12}M$ the discriminant is negative and no timelike circular orbit exists.
 
+### Get the factor of four in the bending angle and the factor of six in perihelion advance
+
+<span class="scope-extra-book">extra · book</span> *First-order orbital perturbation theory, $G=c=1$*
+
+For a photon write $u=1/r$ and $b=\ell/E$. The radial first integral is $(du/d\phi)^2=b^{-2}-u^2+2Mu^3$. Differentiating and continuing by smoothness through a turning point gives $u''+u=3Mu^2$. At $M=0$ choose $u_0=\sin\phi/b$, the straight line passing the origin at distance $b$. At order $M$, write $u=u_0+\delta u$. The source in the correction equation is $3M(1-\cos2\phi)/(2b^2)$. A particular solution is
+$$
+\delta u=\frac{M}{2b^2}(3+\cos2\phi),
+$$
+since differentiating $\cos2\phi$ twice multiplies it by $-4$. Homogeneous $\sin\phi,\cos\phi$ terms correspond to resetting the leading amplitude and rotating the reference axes. With the symmetric choice displayed, the incoming asymptote has $u\simeq\phi/b+2M/b^2=0$, or $\phi_{\rm in}\simeq-2M/b$. The outgoing asymptote near $\pi$ has $\phi_{\rm out}\simeq\pi+2M/b$. Subtract the straight-line change $\pi$. The excess is $4M/b$. Restoring units gives $4GM_{\rm phys}/(bc^2)$. Counting only the displacement at one end misses a factor of two.
+
+For a bound massive orbit the unperturbed solution is $u_0=(1+e\cos\phi)/p$, with $p=\ell^2/M$. The relativistic correction is driven by $3Mu_0^2$. In its Fourier expansion the term at the orbit's own frequency is $(6Me/p^2)\cos\phi$. Because $(d^2/d\phi^2+1)(\phi\sin\phi)=2\cos\phi$, this source contributes $(3Me/p^2)\phi\sin\phi$. The constant and double-frequency pieces alter the shape without accumulating phase. Compare the growing term with the expansion of $(e/p)\cos[(1-\delta)\phi]$. Matching the coefficients gives $\delta=3M/p$. Consecutive perihelia are separated by $2\pi/(1-\delta)$, hence advance by $6\pi M/p$ to first order.
+
+> [!intuition] A small shift per cycle can become a measurable angle
+> A correction at the natural frequency keeps arriving in step with the radial oscillation. Its apparently growing perturbation is the first term in a shifted-frequency cosine. The radius stays bounded while the azimuth of minimum radius drifts.
+
+Both calculations require weak curvature on the sampled orbit. Light near the photon sphere can wind around the mass, and an orbit near the last stable orbit requires the full effective potential. A general proof of Birkhoff's theorem for time-dependent spherical coordinates is outside these static-exterior tests.
+
 ### Compute one other classical observable
 
 For a nearly radial photon in the weak exterior, $dt/dr=f^{-1}\simeq1+2M/r$ in magnitude. Along a radial segment from $r_1$ to $r_2>r_1$, integrating the correction gives extra coordinate travel time $2M\ln(r_2/r_1)$ in time units with $c=1$. A realistic solar Shapiro-delay calculation uses a nonradial trajectory and endpoint geometry, so this radial example illustrates the origin of the logarithm. Compare coordinates normalised consistently, rather than calling the coordinate delay a local reduction of light speed.

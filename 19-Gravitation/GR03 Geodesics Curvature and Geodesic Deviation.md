@@ -43,6 +43,22 @@ Differentiate $g_{\rho\nu}\dot x^\nu$ to obtain $g_{\rho\nu}\ddot x^\nu+(\partia
 > [!intuition] A curved chart can make constant motion look accelerated
 > Walk in a straight line past a pole while you carry a compass and measure distance from the pole. Near closest approach, both the radial speed and direction change rapidly. An accelerometer still reads zero. What bent was the coordinate description of your constant-velocity path.
 
+### Why is a quadratic action allowed when a clock measures a square root?
+
+<span class="scope-extra-book">extra · book</span> *Affine and non-affine parameters, in $c=1$ units*
+
+A massive clock measures $\tau=\int s\,d\lambda$ with $s=\sqrt{-g_{\mu\nu}x'^\mu x'^\nu}$ and primes denoting any monotonic parameter. This integral has the same value after relabelling points on the path because $s\,d\lambda$ is unchanged. Vary the path with endpoints fixed. The derivative of $s$ with respect to $x'^\rho$ is $-g_{\rho\nu}x'^\nu/s$ and its derivative with respect to $x^\rho$ is $-(\partial_\rho g_{\mu\nu})x'^\mu x'^\nu/(2s)$. The Euler–Lagrange equation becomes
+$$
+\frac{d}{d\lambda}\!\left(\frac{g_{\rho\nu}x'^\nu}{s}\right)
+-\frac{\partial_\rho g_{\mu\nu}}{2s}x'^\mu x'^\nu=0 .
+$$
+Multiply by $s$, differentiate the quotient, collect metric derivatives into the Christoffel symbol and raise $\rho$. This gives $x''^\alpha+\Gamma^\alpha_{\mu\nu}x'^\mu x'^\nu=(s'/s)x'^\alpha$. The extra term lies along the tangent. It changes how quickly the chosen labels tick along the path. Set $\lambda=\tau$ so that $s=1$, or choose a constant multiple of $\tau$, and it disappears. In that parameter the quadratic action above produces exactly the same trajectory and fixes an affine parametrisation.
+
+> [!intuition] A bad parameter can accelerate even a straight line
+> In flat space take a freely moving clock with $x^\mu(\tau)=u^\mu\tau$ in inertial coordinates. Give it the new label $\tau=\lambda^2$ on $\lambda>0$. Then $x'^\mu=2\lambda u^\mu$, $x''^\mu=2u^\mu$, and $s'/s=1/\lambda$. Both sides of the non-affine equation agree. An accelerometer carried by the clock still reads zero.
+
+For a null curve $s=0$, so dividing the proper-time variation by $s$ is invalid. Use the quadratic geodesic equation with initially null tangent. Metric compatibility gives $d(g(u,u))/d\lambda=2g(\nabla_u u,u)=0$, so the null constraint stays satisfied. Multiplying the affine parameter by a constant rescales photon momentum. An emitter's frequency measurement fixes that physical scale. Global questions about which geodesic maximises elapsed time past conjugate points are outside this local variational result.
+
 ### Extract a cyclic coordinate in a familiar geometry
 
 On a sphere of radius $R$, the angular Lagrangian is $\tfrac12R^2(\dot\theta^2+\sin^2\theta\dot\phi^2)$. Because $\phi$ is cyclic, $R^2\sin^2\theta\,\dot\phi$ is constant. Start on the equator with $\dot\theta=0$. The $\theta$ equation $\ddot\theta=\sin\theta\cos\theta\,\dot\phi^2$ then permits constant $\theta=\pi/2$. Start on a different latitude with a nonzero $\dot\phi$ and the equation generally moves you off it. A line of constant latitude is a geodesic only in the equatorial case, while meridians with $\dot\phi=0$ are geodesics. Rotating the sphere turns any great circle into the equator.
