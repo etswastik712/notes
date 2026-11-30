@@ -1,0 +1,341 @@
+{
+  "nodes": [
+    {
+      "id": "map",
+      "type": "file",
+      "file": "17-Quantum-Field-Theory/Quantum Field Theory - Course Map.md",
+      "x": 40,
+      "y": 0,
+      "width": 400,
+      "height": 150
+    },
+    {
+      "id": "group0",
+      "type": "group",
+      "label": "Classical fields",
+      "x": 0,
+      "y": 215,
+      "width": 1450,
+      "height": 215,
+      "color": "4"
+    },
+    {
+      "id": "1",
+      "type": "file",
+      "file": "17-Quantum-Field-Theory/QF01 From Oscillators to Classical Fields.md",
+      "x": 40,
+      "y": 247,
+      "width": 400,
+      "height": 150
+    },
+    {
+      "id": "2",
+      "type": "file",
+      "file": "17-Quantum-Field-Theory/QF02 Relativistic Fields Modes and Propagators.md",
+      "x": 515,
+      "y": 247,
+      "width": 400,
+      "height": 150
+    },
+    {
+      "id": "3",
+      "type": "file",
+      "file": "17-Quantum-Field-Theory/QF03 Noether Currents and the Electromagnetic Field.md",
+      "x": 990,
+      "y": 247,
+      "width": 400,
+      "height": 150
+    },
+    {
+      "id": "group1",
+      "type": "group",
+      "label": "QFT I",
+      "x": 0,
+      "y": 485,
+      "width": 1450,
+      "height": 215,
+      "color": "5"
+    },
+    {
+      "id": "4",
+      "type": "file",
+      "file": "17-Quantum-Field-Theory/QF04 Quantising the Free Scalar Field.md",
+      "x": 40,
+      "y": 517,
+      "width": 400,
+      "height": 150
+    },
+    {
+      "id": "5",
+      "type": "file",
+      "file": "17-Quantum-Field-Theory/QF05 Quantising Spinors and Photons.md",
+      "x": 515,
+      "y": 517,
+      "width": 400,
+      "height": 150
+    },
+    {
+      "id": "6",
+      "type": "file",
+      "file": "17-Quantum-Field-Theory/QF06 Perturbation Theory and QED Scattering.md",
+      "x": 990,
+      "y": 517,
+      "width": 400,
+      "height": 150
+    },
+    {
+      "id": "group2",
+      "type": "group",
+      "label": "QFT II",
+      "x": 0,
+      "y": 755,
+      "width": 1450,
+      "height": 215,
+      "color": "6"
+    },
+    {
+      "id": "7",
+      "type": "file",
+      "file": "17-Quantum-Field-Theory/QF07 Path Integrals and Semiclassical Physics.md",
+      "x": 40,
+      "y": 787,
+      "width": 400,
+      "height": 150
+    },
+    {
+      "id": "8",
+      "type": "file",
+      "file": "17-Quantum-Field-Theory/QF08 Loop Corrections and Renormalisation.md",
+      "x": 515,
+      "y": 787,
+      "width": 400,
+      "height": 150
+    },
+    {
+      "id": "9",
+      "type": "file",
+      "file": "17-Quantum-Field-Theory/QF09 Running Couplings and Effective Actions.md",
+      "x": 990,
+      "y": 787,
+      "width": 400,
+      "height": 150
+    },
+    {
+      "id": "group3",
+      "type": "group",
+      "label": "Gauge theory",
+      "x": 0,
+      "y": 1025,
+      "width": 1450,
+      "height": 215,
+      "color": "4"
+    },
+    {
+      "id": "10",
+      "type": "file",
+      "file": "17-Quantum-Field-Theory/QF10 Yang–Mills Fields and Gauge Fixing.md",
+      "x": 40,
+      "y": 1057,
+      "width": 400,
+      "height": 150
+    },
+    {
+      "id": "11",
+      "type": "file",
+      "file": "17-Quantum-Field-Theory/QF11 QCD and Colour Dynamics.md",
+      "x": 515,
+      "y": 1057,
+      "width": 400,
+      "height": 150
+    },
+    {
+      "id": "12",
+      "type": "file",
+      "file": "17-Quantum-Field-Theory/QF12 Electroweak Theory Symmetry Breaking and Anomalies.md",
+      "x": 990,
+      "y": 1057,
+      "width": 400,
+      "height": 150
+    },
+    {
+      "id": "group4",
+      "type": "group",
+      "label": "Worked applications",
+      "x": 0,
+      "y": 1295,
+      "width": 1450,
+      "height": 215,
+      "color": "5"
+    },
+    {
+      "id": "13",
+      "type": "file",
+      "file": "17-Quantum-Field-Theory/QF13 Determinants Solitons and Instantons.md",
+      "x": 40,
+      "y": 1327,
+      "width": 400,
+      "height": 150
+    },
+    {
+      "id": "14",
+      "type": "file",
+      "file": "17-Quantum-Field-Theory/QF14 Radiative and Collider Calculations.md",
+      "x": 515,
+      "y": 1327,
+      "width": 400,
+      "height": 150
+    },
+    {
+      "id": "partner1",
+      "type": "file",
+      "file": "06-Quantum-Mechanics/Quantum Mechanics - Course Map.md",
+      "x": 515,
+      "y": 0,
+      "width": 400,
+      "height": 150
+    },
+    {
+      "id": "partner2",
+      "type": "file",
+      "file": "18-Nuclear-and-Particle-Physics/Nuclear and Particle Physics - Course Map.md",
+      "x": 990,
+      "y": 0,
+      "width": 400,
+      "height": 150
+    }
+  ],
+  "edges": [
+    {
+      "id": "e0",
+      "fromNode": "1",
+      "toNode": "2",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e1",
+      "fromNode": "2",
+      "toNode": "3",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e2",
+      "fromNode": "4",
+      "toNode": "5",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e3",
+      "fromNode": "5",
+      "toNode": "6",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e4",
+      "fromNode": "7",
+      "toNode": "8",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e5",
+      "fromNode": "8",
+      "toNode": "9",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e6",
+      "fromNode": "10",
+      "toNode": "11",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e7",
+      "fromNode": "11",
+      "toNode": "12",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e8",
+      "fromNode": "13",
+      "toNode": "14",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e9",
+      "fromNode": "map",
+      "toNode": "1",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "start here",
+      "color": "5"
+    },
+    {
+      "id": "e10",
+      "fromNode": "3",
+      "toNode": "4",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "quantise",
+      "color": "5"
+    },
+    {
+      "id": "e11",
+      "fromNode": "6",
+      "toNode": "7",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "change formalism",
+      "color": "5"
+    },
+    {
+      "id": "e12",
+      "fromNode": "9",
+      "toNode": "10",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "gauge theory",
+      "color": "5"
+    },
+    {
+      "id": "e13",
+      "fromNode": "7",
+      "toNode": "13",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "apply",
+      "color": "5"
+    },
+    {
+      "id": "e14",
+      "fromNode": "11",
+      "toNode": "14",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "apply",
+      "color": "5"
+    }
+  ]
+}

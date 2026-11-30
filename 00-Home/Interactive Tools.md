@@ -7,7 +7,7 @@ tags: [type/hub, tool/interactive, status/draft]
 ---
 # Interactive Tools
 
-> [!abstract] 124 self-contained interactive visualisations across 15 subject groups
+> [!abstract] 132 self-contained interactive visualisations across 18 subject groups
 > Each tool is one HTML file in `Assets/interactive/` (no internet, no install): sliders, live plots, animations and step-through explorers built to give a *picture* of the idea. Open in a browser; every chapter that uses a tool shows its preview image and a link in an *Interactive* callout.
 
 > [!tip] How to open them
@@ -70,6 +70,29 @@ tags: [type/hub, tool/interactive, status/draft]
 | **Spin ½ on the Bloch sphere: Stern–Gerlach and precession**<br>[open `qm_spin_bloch`](../Assets/interactive/qm_spin_bloch.html) | The spin state of a spin-½ particle is a point on the Bloch sphere. *Try:* Prepare ↑z, measure x (random), then z: the original ↑z is lost, 50 % each. Turn on the field (B along z) and watch the vector precess at constant polar angle. | [[QM09 The Stern-Gerlach Experiment and Spin]] |
 | **Tunnelling through a barrier: transmission and the standing-wave pattern**<br>[open `qm_tunnelling`](../Assets/interactive/qm_tunnelling.html) | A plane wave of energy E hits a rectangular barrier of height V₀ and width 2a (units ħ²/2m = 1). *Try:* Make the barrier wider: T falls like e^{−4κa}. Raise E above V₀: T oscillates and reaches 1 when 2qa = nπ. | [[QM08 Quantum Tunnelling]] · [[QM10 The Finite Barrier and Tutorial V]] |
 | **A free Gaussian wave packet: spreading and the uncertainty principle**<br>[open `qm_wavepacket`](../Assets/interactive/qm_wavepacket.html) | A packet ψ(x,0) ∝ exp(−x²/4σ₀² + ik₀x) evolves freely (ħ = m = 1). *Try:* Make σ₀ small: it spreads fast (large momentum spread). Make σ₀ large: nearly rigid. Change k₀ and see the packet move without changing shape. | [[QM01 From Waves to Probabilities]] · [[QM02 The Schrodinger Equation and Stationary States]] · [[Fourier and Laplace Transforms]] |
+
+### Quantum Field Theory (3)
+
+| Tool | What it shows | Chapters |
+|---|---|---|
+| **Continuum and chain dispersion**<br>[open `qf_chain`](../Assets/interactive/qf_chain.html) | Compare an exact discrete chain with the continuum wave model at the same wavelength. *Try:* At the default ka = π/2, the chain gives about 45.0 Hz and the continuum gives 50.0 Hz. Move toward zero to see the relative difference shrink. | [[QF01 From Oscillators to Classical Fields]] |
+| **One-loop running of the strong coupling**<br>[open `qf_colour_running`](../Assets/interactive/qf_colour_running.html) | Change the active flavour count and compare the strong coupling at two scales in a fixed-flavour model. *Try:* With five flavours and illustrative Λ = 0.20 GeV, compare 10 GeV and 100 GeV. The coupling falls from about 0.2095 to 0.1319. | [[QF09 Running Couplings and Effective Actions]] · [[QF11 QCD and Colour Dynamics]] · [[NP06 QCD Phenomenology and Partons]] |
+| **Massive modes and causal response**<br>[open `qf_modes`](../Assets/interactive/qf_modes.html) | Move along the dispersion curve and compare the slope with phase velocity. *Try:* Start with m = 2 and momentum 1.5 to get group speed 0.60c and phase speed 1.67c. Reduce the mass to zero and both approach c. | [[QF02 Relativistic Fields Modes and Propagators]] · [[QF04 Quantising the Free Scalar Field]] |
+
+### Nuclear and Particle Physics (2)
+
+| Tool | What it shows | Chapters |
+|---|---|---|
+| **Nuclear size and form factor**<br>[open `np_form_factor`](../Assets/interactive/np_form_factor.html) | Adjust a spherical charge radius and watch its diffraction pattern move through momentum space. *Try:* Start with an rms radius of 3 fm. At q = 0.10 fm⁻¹, compare the exact uniform-sphere result with the low-momentum estimate |F|² ≈ 0.970. | [[NP02 Nuclear Binding and Nuclear Models]] · [[NP04 Scattering Form Factors and Detectors]] |
+| **Fixed-target and collider thresholds**<br>[open `np_threshold`](../Assets/interactive/np_threshold.html) | Compare how much of the lab kinetic energy goes into the invariant mass of the final state. *Try:* For a rest-mass addition of 134.98 MeV, the fixed target needs about 279.67 MeV while equal opposing beams each need 67.49 MeV. | [[NP01 Scales Relativistic Kinematics and Thresholds]] · [[QF06 Perturbation Theory and QED Scattering]] |
+
+### Gravitation (3)
+
+| Tool | What it shows | Chapters |
+|---|---|---|
+| **Light cones and two elapsed times**<br>[open `gr_clock`](../Assets/interactive/gr_clock.html) | Draw an outbound and inbound worldline and compare the elapsed proper time with the inertial observer's clock. *Try:* At speed 0.60c, the traveller accumulates 8 s while the inertial observer accumulates 10 s. Compare with speed zero. | [[GR02 Spacetime Clocks Light Cones and Redshift]] |
+| **Tides in a falling frame**<br>[open `gr_free_fall`](../Assets/interactive/gr_free_fall.html) | Compare radial stretching and transverse compression near a spherical Earth. *Try:* At a 10 m baseline and 2 s, the radial separation grows by about 62 μm. The transverse separation falls by about 31 μm in the same time. | [[GR01 Newtonian Gravity Tides and Free Fall]] · [[GR03 Geodesics Curvature and Geodesic Deviation]] |
+| **Schwarzschild circular orbits**<br>[open `gr_orbits`](../Assets/interactive/gr_orbits.html) | Compare the effective potential for different specific angular momenta and locate its circular orbits. *Try:* Toggle the exact marginal orbit and see the two extrema merge at r/M = 6. Turn the toggle off and reduce the slider below √12 to remove both orbits. | [[GR05 Schwarzschild Geometry and Classical Tests]] · [[GR08 Horizons Kerr Geometry and Compact Stars]] |
 
 ### Waves (3)
 
@@ -226,7 +249,10 @@ A chapter counts as covered if at least one tool is embedded in it. ✓ = at lea
 |---|---|---|
 | Classical Mechanics | 11/11: CM01, CM02, CM03, CM04, CM05, CM06, CM07, CM08, CM09, CM10, CM11 | none |
 | Electrodynamics | 11/11: ED01, ED02, ED03, ED04, ED05, ED06, ED07, ED08, ED09, ED10, ED11 | none |
-| Quantum Mechanics | 12/13: QM01, QM02, QM03, QM04, QM05, QM06, QM07, QM08, QM09, QM10, QM11, QM12 | QM13 |
+| Quantum Mechanics | 12/15: QM01, QM02, QM03, QM04, QM05, QM06, QM07, QM08, QM09, QM10, QM11, QM12 | QM13, QM14, QM15 |
+| Quantum Field Theory | 6/14: QF01, QF02, QF04, QF06, QF09, QF11 | QF03, QF05, QF07, QF08, QF10, QF12, QF13, QF14 |
+| Nuclear and Particle Physics | 4/9: NP01, NP02, NP04, NP06 | NP03, NP05, NP07, NP08, NP09 |
+| Gravitation | 5/9: GR01, GR02, GR03, GR05, GR08 | GR04, GR06, GR07, GR09 |
 | Waves | (course map only) | no chapters written yet |
 | Thermodynamics and Statistical Mechanics | 18/18: SM01, SM02, SM03, SM04, SM05, SM06, SM07, SM08, TH01, TH02, TH03, TH04, TH05, TH06, TH07, TH08, TH09, TH10 | none |
 | Climate | 21/30: CL03, CL04, CL05, CL06, CL07, CL08, CL09, CL10, CL11, CL12, CL13, CL14, CL17, CL18, CL19, CL23, CL25, CL26, CL27, CL29, CL30 | CL01, CL02, CL15, CL16, CL20, CL21, CL22, CL24, CL28 |
@@ -234,10 +260,10 @@ A chapter counts as covered if at least one tool is embedded in it. ✓ = at lea
 | Landscapes and Geomorphology | 19/30: LS02, LS03, LS04, LS07, LS08, LS09, LS10, LS11, LS12, LS13, LS14, LS15, LS16, LS21, LS22, LS23, LS24, LS26, LS27 | LS01, LS05, LS06, LS17, LS18, LS19, LS20, LS25, LS28, LS29, LS99 |
 | Neuroscience | (course map only) | no chapters written yet |
 | Probability | 9/9: PR01, PR02, PR03, PR04, PR05, PR06, PR07, PR08, PR09 | none |
-| Group Theory | 6/10: GT01, GT02, GT03, GT04, GT05, GT06 | GT07, GT08, GT09, GT10 |
+| Group Theory | 6/11: GT01, GT02, GT03, GT04, GT05, GT06 | GT07, GT08, GT09, GT10, GT11 |
 | Proofs, Analysis and Topology | 8/16: PA04, PA06, PA07, PA11, PA12, PA13, PA14, PA15 | PA01, PA02, PA03, PA05, PA08, PA09, PA10, PA16 |
 | Inorganic Chemistry | 6/11: CH01, CH02, CH04, CH05, CH09, CH10 | CH03, CH06, CH07, CH08, CH11 |
-| Differential Geometry | 17/18: DM01, DM02, DM03, DM04, DM05, DM06, DM07, DM08, DM09, DM10, DM11, DM12, DM13, DM14, DM15, DM16, DM17 | DM18 |
+| Differential Geometry | 17/19: DM01, DM02, DM03, DM04, DM05, DM06, DM07, DM08, DM09, DM10, DM11, DM12, DM13, DM14, DM15, DM16, DM17 | DM18, DM19 |
 
 Chapters not yet written (Classical Mechanics CMX1; Electrodynamics EDX1–EDX2; see the course maps for the current list) get their tool when the chapter is written.
 

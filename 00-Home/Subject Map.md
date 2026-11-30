@@ -13,13 +13,20 @@ How the subjects in this repository relate, and why. Interactive version: [[Subj
 | [[Climate - Course Map\|Climate]] | [[Evolution of Earth and Life - Course Map\|Evolution of Earth and Life]] | 3 | paleoclimate, snowball Earth, faint young Sun, carbon cycle |
 | [[Climate - Course Map\|Climate]] | [[Bistability and Tipping Points\|Foundations (shared tools)]] | 3 | stability, linearisation, rotating frames, Jensen |
 | [[Climate - Course Map\|Climate]] | [[Thermodynamics and Statistical Mechanics - Course Map\|Thermodynamics and Stat. Mech.]] | 3 | radiation laws, gas law, adiabats, latent heat, entropy |
+| [[Classical Mechanics - Course Map\|Classical Mechanics]] | [[Quantum Field Theory - Course Map\|Quantum Field Theory]] | 3 | local actions, normal modes and Noether currents |
+| [[Differential Geometry - Course Map\|Differential Geometry]] | [[Gravitation - Course Map\|Gravitation]] | 3 | metrics, geodesics and curvature |
 | [[Ecology and Evolution - Course Map\|Ecology and Evolution]] | [[Evolution of Earth and Life - Course Map\|Evolution of Earth and Life]] | 3 | macroevolution, extinctions, conservation |
 | [[Ecology and Evolution - Course Map\|Ecology and Evolution]] | [[Bistability and Tipping Points\|Foundations (shared tools)]] | 3 | fixed points, stage-structured matrices, bistable lakes |
 | [[Ecology and Evolution - Course Map\|Ecology and Evolution]] | [[Probability - Course Map\|Probability]] | 3 | stochastic population models, demography, Markov chains |
+| [[Electrodynamics - Course Map\|Electrodynamics]] | [[Quantum Field Theory - Course Map\|Quantum Field Theory]] | 3 | gauge freedom, relativistic fields and photons |
 | [[Group Theory - Course Map\|Group Theory]] | [[Inorganic Chemistry - Course Map\|Inorganic Chemistry]] | 3 | MO theory, vibrational selection rules, crystal field |
+| [[Group Theory - Course Map\|Group Theory]] | [[Quantum Field Theory - Course Map\|Quantum Field Theory]] | 3 | Lie algebras and gauge representations |
 | [[Probability - Course Map\|Probability]] | [[Proofs, Analysis and Topology - Course Map\|Proofs, Analysis and Topology]] | 3 | measure, convergence, limit theorems |
+| [[Quantum Field Theory - Course Map\|Quantum Field Theory]] | [[Nuclear and Particle Physics - Course Map\|Nuclear and Particle Physics]] | 3 | amplitudes, quarks, gluons and electroweak couplings |
 | [[Quantum Mechanics - Course Map\|Quantum Mechanics]] | [[Inorganic Chemistry - Course Map\|Inorganic Chemistry]] | 3 | atomic and molecular orbitals |
 | [[Quantum Mechanics - Course Map\|Quantum Mechanics]] | [[Group Theory - Course Map\|Group Theory]] | 3 | symmetry, angular momentum, representations |
+| [[Quantum Mechanics - Course Map\|Quantum Mechanics]] | [[Nuclear and Particle Physics - Course Map\|Nuclear and Particle Physics]] | 3 | spin, tunnelling and identical nucleons |
+| [[Quantum Mechanics - Course Map\|Quantum Mechanics]] | [[Quantum Field Theory - Course Map\|Quantum Field Theory]] | 3 | oscillators, spinors and quantisation |
 | [[Quantum Mechanics - Course Map\|Quantum Mechanics]] | [[Waves - Course Map\|Waves]] | 3 | wave mechanics, superposition, Schrodinger equation |
 | [[Thermodynamics and Statistical Mechanics - Course Map\|Thermodynamics and Stat. Mech.]] | [[Probability - Course Map\|Probability]] | 3 | statistical mechanics is probability: ensembles, entropy |
 | [[Thermodynamics and Statistical Mechanics - Course Map\|Thermodynamics and Stat. Mech.]] | [[Quantum Mechanics - Course Map\|Quantum Mechanics]] | 3 | photon statistics, Planck law, quantised energy levels |
@@ -29,16 +36,15 @@ How the subjects in this repository relate, and why. Interactive version: [[Subj
 | [[Climate - Course Map\|Climate]] | [[Probability - Course Map\|Probability]] | 2 | sampling, autocorrelation, extremes in observations |
 | [[Climate - Course Map\|Climate]] | [[Quantum Mechanics - Course Map\|Quantum Mechanics]] | 2 | Planck law; molecular absorption spectra |
 | [[Climate - Course Map\|Climate]] | [[Waves - Course Map\|Waves]] | 2 | Rossby, gravity and Kelvin waves; Fourier methods |
+| [[Classical Mechanics - Course Map\|Classical Mechanics]] | [[Gravitation - Course Map\|Gravitation]] | 2 | Newtonian gravity, variation and orbits |
 | [[Evolution of Earth and Life - Course Map\|Evolution of Earth and Life]] | [[Landscapes and Geomorphology - Course Map\|Landscapes and Geomorphology]] | 2 | geology: tectonics, sedimentary record |
 | [[Ecology and Evolution - Course Map\|Ecology and Evolution]] | [[Proofs, Analysis and Topology - Course Map\|Proofs, Analysis and Topology]] | 2 | chaos and bifurcations in discrete maps (May 1976) |
+| [[Electrodynamics - Course Map\|Electrodynamics]] | [[Gravitation - Course Map\|Gravitation]] | 2 | light cones, boosts and causal propagation |
 | [[Bistability and Tipping Points\|Foundations (shared tools)]] | [[Proofs, Analysis and Topology - Course Map\|Proofs, Analysis and Topology]] | 2 | rigour behind calculus and dynamical systems |
 | [[Group Theory - Course Map\|Group Theory]] | [[Proofs, Analysis and Topology - Course Map\|Proofs, Analysis and Topology]] | 2 | abstract algebra and proof technique |
-| [[Differential Geometry - Course Map\|Differential Geometry]] | [[Proofs, Analysis and Topology - Course Map\|Proofs, Analysis and Topology]] | 3 | manifolds need point-set topology (PA11–PA12), the inverse function theorem (PA13), ODE flows (PA14) and covering spaces (PA15) |
-| [[Differential Geometry - Course Map\|Differential Geometry]] | [[Group Theory - Course Map\|Group Theory]] | 3 | Lie groups are groups with a smooth structure: actions, orbit–stabiliser, semidirect products, $SO(3)$ and $SU(2)$ |
-| [[Differential Geometry - Course Map\|Differential Geometry]] | [[Quantum Mechanics - Course Map\|Quantum Mechanics]] | 2 | $\mathfrak{su}(2)\cong\mathfrak{so}(3)$, spin, angular momentum, unitary one-parameter groups $e^{-iHt/\hbar}$ |
-| [[Differential Geometry - Course Map\|Differential Geometry]] | [[Bistability and Tipping Points\|Foundations (shared tools)]] | 2 | flows, fixed points and linearisation as the geometry of vector fields |
-| [[Differential Geometry - Course Map\|Differential Geometry]] | [[Thermodynamics and Statistical Mechanics - Course Map\|Thermodynamics and Stat. Mech.]] | 1 | Hamiltonian flows and Poisson brackets (beyond the course) |
 | [[Neuroscience - Course Map\|Neuroscience]] | [[Probability - Course Map\|Probability]] | 2 | neural coding, signal detection |
+| [[Nuclear and Particle Physics - Course Map\|Nuclear and Particle Physics]] | [[Gravitation - Course Map\|Gravitation]] | 2 | stellar matter and nuclear equations of state |
+| [[Quantum Field Theory - Course Map\|Quantum Field Theory]] | [[Gravitation - Course Map\|Gravitation]] | 2 | stress tensor, fields on spacetime and vacuum energy |
 | [[Thermodynamics and Statistical Mechanics - Course Map\|Thermodynamics and Stat. Mech.]] | [[Inorganic Chemistry - Course Map\|Inorganic Chemistry]] | 2 | chemical equilibrium, redox potentials, free energy |
 | [[Climate - Course Map\|Climate]] | [[Group Theory - Course Map\|Group Theory]] | 1 | IR selection rules via molecular symmetry |
 | [[Ecology and Evolution - Course Map\|Ecology and Evolution]] | [[Landscapes and Geomorphology - Course Map\|Landscapes and Geomorphology]] | 1 | habitat and landscape ecology |

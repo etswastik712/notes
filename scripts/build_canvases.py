@@ -7,6 +7,7 @@ Edit SUBJECTS / RELATIONS below to change the maps.  Canvas colours: 1 red, 2 or
 import json
 import math
 import os
+from pathlib import Path
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 
@@ -178,7 +179,64 @@ def climate_canvas():
     save(os.path.join(ROOT, "01-Climate", "Climate - Course Map.canvas"), dict(nodes=nodes, edges=edges))
 
 
+PHYSICS_TRACKS = [
+    ("17-Quantum-Field-Theory", "Quantum Field Theory", "QF",
+     [("Classical fields", [1, 2, 3]), ("QFT I", [4, 5, 6]), ("QFT II", [7, 8, 9]),
+      ("Gauge theory", [10, 11, 12]), ("Worked applications", [13, 14])],
+     [(3, 4, "quantise"), (6, 7, "change formalism"), (9, 10, "gauge theory"), (7, 13, "apply"), (11, 14, "apply")],
+     ["06-Quantum-Mechanics/Quantum Mechanics - Course Map.md",
+      "18-Nuclear-and-Particle-Physics/Nuclear and Particle Physics - Course Map.md"]),
+    ("18-Nuclear-and-Particle-Physics", "Nuclear and Particle Physics", "NP",
+     [("NPP I · nuclei", [1, 2, 3]), ("NPP I · probes and particles", [4, 5]),
+      ("Advanced NPP · particle physics", [6, 7, 8]), ("Advanced NPP · nuclear physics", [9])],
+     [(1, 4, "measure"), (5, 6, "resolve partons"), (3, 7, "weak decays"), (3, 9, "reaction models")],
+     ["17-Quantum-Field-Theory/Quantum Field Theory - Course Map.md",
+      "19-Gravitation/Gravitation - Course Map.md"]),
+    ("19-Gravitation", "Gravitation", "GR",
+     [("GR I · foundations", [1, 2, 3]), ("GR I · field equation and solutions", [4, 5, 6]),
+      ("GR II · waves and horizons", [7, 8, 9])],
+     [(3, 4, "relate curvature to matter"), (4, 7, "linearise"), (5, 8, "extend"), (6, 9, "vacuum geometry")],
+     ["14-Differential-Geometry/Differential Geometry - Course Map.md",
+      "17-Quantum-Field-Theory/Quantum Field Theory - Course Map.md"]),
+]
+
+
+def physics_canvases():
+    root = Path(ROOT)
+    for folder, title, prefix, rows, bridges, partners in PHYSICS_TRACKS:
+        nodes = [{"id": "map", "type": "file", "file": f"{folder}/{title} - Course Map.md",
+                  "x": 40, "y": 0, "width": 400, "height": 150}]
+        edges = []
+
+        def edge(start, end, label=None, cross=False):
+            values = {"id": f"e{len(edges)}", "fromNode": str(start), "toNode": str(end),
+                      "fromSide": "bottom" if cross else "right",
+                      "toSide": "top" if cross else "left", "toEnd": "arrow"}
+            if label:
+                values.update(label=label, color="5")
+            edges.append(values)
+
+        for row, (label, numbers) in enumerate(rows):
+            y = 215 + row * 270
+            nodes.append({"id": f"group{row}", "type": "group", "label": label,
+                          "x": 0, "y": y, "width": 1450, "height": 215, "color": str(4 + row % 3)})
+            for col, number in enumerate(numbers):
+                chapter, = (root / folder).glob(f"{prefix}{number:02d} *.md")
+                nodes.append({"id": str(number), "type": "file", "file": chapter.relative_to(root).as_posix(),
+                              "x": 40 + col * 475, "y": y + 32, "width": 400, "height": 150})
+                if col:
+                    edge(numbers[col - 1], number)
+        edge("map", 1, "start here", cross=True)
+        for start, end, label in bridges:
+            edge(start, end, label, cross=True)
+        for i, partner in enumerate(partners, 1):
+            nodes.append({"id": f"partner{i}", "type": "file", "file": partner,
+                          "x": 40 + i * 475, "y": 0, "width": 400, "height": 150})
+        save(root / folder / f"{title} - Course Map.canvas", {"nodes": nodes, "edges": edges})
+
+
 if __name__ == "__main__":
     subject_canvas()
     subject_note()
     climate_canvas()
+    physics_canvases()

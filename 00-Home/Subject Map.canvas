@@ -1,44 +1,520 @@
 {
-	"nodes":[
-		{"id":"climate","type":"text","x":-169,"y":-1070,"width":340,"height":140,"text":"## [[Climate - Course Map|Climate]]\nPhase 1 · pilot drafted","color":"4"},
-		{"id":"eco","type":"text","x":294,"y":-955,"width":340,"height":140,"text":"## [[Ecology and Evolution - Course Map|Ecology and Evolution]]\nPhase 1 · next","color":"4"},
-		{"id":"thermo","type":"text","x":652,"y":-638,"width":340,"height":140,"text":"## [[Thermodynamics and Statistical Mechanics - Course Map|Thermodynamics and Stat. Mech.]]\nPhase 1 · parallel track","color":"4"},
-		{"id":"earthevo","type":"text","x":822,"y":-190,"width":340,"height":140,"text":"## [[Evolution of Earth and Life - Course Map|Evolution of Earth and Life]]\nPhase 2","color":"5"},
-		{"id":"landscapes","type":"text","x":765,"y":284,"width":340,"height":140,"text":"## [[Landscapes and Geomorphology - Course Map|Landscapes and Geomorphology]]\nPhase 2","color":"5"},
-		{"id":"waves","type":"text","x":493,"y":678,"width":340,"height":140,"text":"## [[Waves - Course Map|Waves]]\nPhase 2","color":"5"},
-		{"id":"prob","type":"text","x":69,"y":900,"width":340,"height":140,"text":"## [[Probability - Course Map|Probability]]\nPhase 2","color":"5"},
-		{"id":"qm","type":"text","x":-409,"y":900,"width":340,"height":140,"text":"## [[Quantum Mechanics - Course Map|Quantum Mechanics]]\nPhase 3","color":"6"},
-		{"id":"group","type":"text","x":-833,"y":678,"width":340,"height":140,"text":"## [[Group Theory - Course Map|Group Theory]]\nPhase 3","color":"6"},
-		{"id":"chem","type":"text","x":-1105,"y":284,"width":340,"height":140,"text":"## [[Inorganic Chemistry - Course Map|Inorganic Chemistry]]\nPhase 3","color":"6"},
-		{"id":"analysis","type":"text","x":-1162,"y":-190,"width":340,"height":140,"text":"## [[Proofs, Analysis and Topology - Course Map|Proofs, Analysis and Topology]]\nPhase 3","color":"6"},
-		{"id":"neuro","type":"text","x":-992,"y":-638,"width":340,"height":140,"text":"## [[Neuroscience - Course Map|Neuroscience]]\nPhase 4 · least connected","color":"2"},
-		{"id":"found","type":"text","x":-634,"y":-955,"width":340,"height":140,"text":"## [[Bistability and Tipping Points|Foundations (shared tools)]]\ngrows with every subject","color":"3"}
-	],
-	"edges":[
-		{"id":"e0","fromNode":"climate","toNode":"thermo","fromEnd":"none","toEnd":"none","color":"4","label":"radiation laws, gas law, adiabats, latent heat, entropy","fromSide":"bottom","toSide":"top"},
-		{"id":"e1","fromNode":"climate","toNode":"earthevo","fromEnd":"none","toEnd":"none","color":"4","label":"paleoclimate, snowball Earth, faint young Sun, carbon cycle","fromSide":"bottom","toSide":"top"},
-		{"id":"e2","fromNode":"climate","toNode":"waves","fromEnd":"none","toEnd":"none","color":"5","label":"Rossby, gravity and Kelvin waves; Fourier methods","fromSide":"bottom","toSide":"top"},
-		{"id":"e3","fromNode":"climate","toNode":"landscapes","fromEnd":"none","toEnd":"none","color":"5","label":"weathering and CO2, glaciation, precipitation as a driver","fromSide":"bottom","toSide":"top"},
-		{"id":"e4","fromNode":"climate","toNode":"eco","fromEnd":"none","toEnd":"none","color":"5","label":"biosphere feedbacks, Daisyworld, regime shifts","fromSide":"right","toSide":"left"},
-		{"id":"e5","fromNode":"climate","toNode":"chem","fromEnd":"none","toEnd":"none","color":"5","label":"atmospheric chemistry, ozone, carbonate system","fromSide":"bottom","toSide":"top"},
-		{"id":"e6","fromNode":"climate","toNode":"qm","fromEnd":"none","toEnd":"none","color":"5","label":"Planck law; molecular absorption spectra","fromSide":"bottom","toSide":"top"},
-		{"id":"e8","fromNode":"climate","toNode":"prob","fromEnd":"none","toEnd":"none","color":"5","label":"sampling, autocorrelation, extremes in observations","fromSide":"bottom","toSide":"top"},
-		{"id":"e9","fromNode":"climate","toNode":"found","fromEnd":"none","toEnd":"none","color":"4","label":"stability, linearisation, rotating frames, Jensen","fromSide":"left","toSide":"right"},
-		{"id":"e10","fromNode":"thermo","toNode":"qm","fromEnd":"none","toEnd":"none","color":"4","label":"photon statistics, Planck law, quantised energy levels","fromSide":"bottom","toSide":"top"},
-		{"id":"e11","fromNode":"thermo","toNode":"prob","fromEnd":"none","toEnd":"none","color":"4","label":"statistical mechanics is probability: ensembles, entropy","fromSide":"bottom","toSide":"top"},
-		{"id":"e12","fromNode":"thermo","toNode":"chem","fromEnd":"none","toEnd":"none","color":"5","label":"chemical equilibrium, redox potentials, free energy","fromSide":"bottom","toSide":"top"},
-		{"id":"e14","fromNode":"eco","toNode":"prob","fromEnd":"none","toEnd":"none","color":"4","label":"stochastic population models, demography, Markov chains","fromSide":"bottom","toSide":"top"},
-		{"id":"e15","fromNode":"eco","toNode":"earthevo","fromEnd":"none","toEnd":"none","color":"4","label":"macroevolution, extinctions, conservation","fromSide":"bottom","toSide":"top"},
-		{"id":"e16","fromNode":"eco","toNode":"analysis","fromEnd":"none","toEnd":"none","color":"5","label":"chaos and bifurcations in discrete maps (May 1976)","fromSide":"bottom","toSide":"top"},
-		{"id":"e17","fromNode":"eco","toNode":"found","fromEnd":"none","toEnd":"none","color":"4","label":"fixed points, stage-structured matrices, bistable lakes","fromSide":"left","toSide":"right"},
-		{"id":"e20","fromNode":"qm","toNode":"group","fromEnd":"none","toEnd":"none","color":"4","label":"symmetry, angular momentum, representations","fromSide":"top","toSide":"bottom"},
-		{"id":"e21","fromNode":"qm","toNode":"waves","fromEnd":"none","toEnd":"none","color":"4","label":"wave mechanics, superposition, Schrodinger equation","fromSide":"right","toSide":"left"},
-		{"id":"e22","fromNode":"qm","toNode":"chem","fromEnd":"none","toEnd":"none","color":"4","label":"atomic and molecular orbitals","fromSide":"top","toSide":"bottom"},
-		{"id":"e23","fromNode":"group","toNode":"chem","fromEnd":"none","toEnd":"none","color":"4","label":"MO theory, vibrational selection rules, crystal field","fromSide":"top","toSide":"bottom"},
-		{"id":"e24","fromNode":"group","toNode":"analysis","fromEnd":"none","toEnd":"none","color":"5","label":"abstract algebra and proof technique","fromSide":"top","toSide":"bottom"},
-		{"id":"e25","fromNode":"prob","toNode":"analysis","fromEnd":"none","toEnd":"none","color":"4","label":"measure, convergence, limit theorems","fromSide":"top","toSide":"bottom"},
-		{"id":"e27","fromNode":"earthevo","toNode":"landscapes","fromEnd":"none","toEnd":"none","color":"5","label":"geology: tectonics, sedimentary record","fromSide":"bottom","toSide":"top"},
-		{"id":"e29","fromNode":"neuro","toNode":"prob","fromEnd":"none","toEnd":"none","color":"5","label":"neural coding, signal detection","fromSide":"bottom","toSide":"top"},
-		{"id":"e33","fromNode":"found","toNode":"analysis","fromEnd":"none","toEnd":"none","color":"5","label":"rigour behind calculus and dynamical systems","fromSide":"bottom","toSide":"top"}
-	]
+  "nodes": [
+    {
+      "id": "climate",
+      "type": "text",
+      "x": -169,
+      "y": -1495,
+      "width": 340,
+      "height": 140,
+      "text": "## [[Climate - Course Map|Climate]]\nPhase 1 · pilot drafted",
+      "color": "4"
+    },
+    {
+      "id": "eco",
+      "type": "text",
+      "x": 292,
+      "y": -1417,
+      "width": 340,
+      "height": 140,
+      "text": "## [[Ecology and Evolution - Course Map|Ecology and Evolution]]\nPhase 1 · next",
+      "color": "4"
+    },
+    {
+      "id": "thermo",
+      "type": "text",
+      "x": 705,
+      "y": -1194,
+      "width": 340,
+      "height": 140,
+      "text": "## [[Thermodynamics and Statistical Mechanics - Course Map|Thermodynamics and Stat. Mech.]]\nPhase 1 · parallel track",
+      "color": "4"
+    },
+    {
+      "id": "earthevo",
+      "type": "text",
+      "x": 1022,
+      "y": -849,
+      "width": 340,
+      "height": 140,
+      "text": "## [[Evolution of Earth and Life - Course Map|Evolution of Earth and Life]]\nPhase 2",
+      "color": "5"
+    },
+    {
+      "id": "landscapes",
+      "type": "text",
+      "x": 1211,
+      "y": -419,
+      "width": 340,
+      "height": 140,
+      "text": "## [[Landscapes and Geomorphology - Course Map|Landscapes and Geomorphology]]\nPhase 2",
+      "color": "5"
+    },
+    {
+      "id": "waves",
+      "type": "text",
+      "x": 1250,
+      "y": 47,
+      "width": 340,
+      "height": 140,
+      "text": "## [[Waves - Course Map|Waves]]\nPhase 2",
+      "color": "5"
+    },
+    {
+      "id": "prob",
+      "type": "text",
+      "x": 1134,
+      "y": 502,
+      "width": 340,
+      "height": 140,
+      "text": "## [[Probability - Course Map|Probability]]\nPhase 2",
+      "color": "5"
+    },
+    {
+      "id": "qm",
+      "type": "text",
+      "x": 878,
+      "y": 895,
+      "width": 340,
+      "height": 140,
+      "text": "## [[Quantum Mechanics - Course Map|Quantum Mechanics]]\nPhase 3",
+      "color": "6"
+    },
+    {
+      "id": "group",
+      "type": "text",
+      "x": 508,
+      "y": 1183,
+      "width": 340,
+      "height": 140,
+      "text": "## [[Group Theory - Course Map|Group Theory]]\nPhase 3",
+      "color": "6"
+    },
+    {
+      "id": "chem",
+      "type": "text",
+      "x": 64,
+      "y": 1335,
+      "width": 340,
+      "height": 140,
+      "text": "## [[Inorganic Chemistry - Course Map|Inorganic Chemistry]]\nPhase 3",
+      "color": "6"
+    },
+    {
+      "id": "analysis",
+      "type": "text",
+      "x": -404,
+      "y": 1335,
+      "width": 340,
+      "height": 140,
+      "text": "## [[Proofs, Analysis and Topology - Course Map|Proofs, Analysis and Topology]]\nPhase 3",
+      "color": "6"
+    },
+    {
+      "id": "neuro",
+      "type": "text",
+      "x": -848,
+      "y": 1183,
+      "width": 340,
+      "height": 140,
+      "text": "## [[Neuroscience - Course Map|Neuroscience]]\nPhase 4 · least connected",
+      "color": "2"
+    },
+    {
+      "id": "found",
+      "type": "text",
+      "x": -1218,
+      "y": 895,
+      "width": 340,
+      "height": 140,
+      "text": "## [[Bistability and Tipping Points|Foundations (shared tools)]]\ngrows with every subject",
+      "color": "3"
+    },
+    {
+      "id": "diffgeo",
+      "type": "text",
+      "x": -1474,
+      "y": 502,
+      "width": 340,
+      "height": 140,
+      "text": "## [[Differential Geometry - Course Map|Differential Geometry]]\nManifolds, groups and metrics",
+      "color": "6"
+    },
+    {
+      "id": "cm",
+      "type": "text",
+      "x": -1590,
+      "y": 47,
+      "width": 340,
+      "height": 140,
+      "text": "## [[Classical Mechanics - Course Map|Classical Mechanics]]\nActions, orbits and symmetries",
+      "color": "6"
+    },
+    {
+      "id": "ed",
+      "type": "text",
+      "x": -1551,
+      "y": -419,
+      "width": 340,
+      "height": 140,
+      "text": "## [[Electrodynamics - Course Map|Electrodynamics]]\nMaxwell fields and relativity",
+      "color": "6"
+    },
+    {
+      "id": "qft",
+      "type": "text",
+      "x": -1362,
+      "y": -849,
+      "width": 340,
+      "height": 140,
+      "text": "## [[Quantum Field Theory - Course Map|Quantum Field Theory]]\nQFT I–II · self-study",
+      "color": "6"
+    },
+    {
+      "id": "np",
+      "type": "text",
+      "x": -1045,
+      "y": -1194,
+      "width": 340,
+      "height": 140,
+      "text": "## [[Nuclear and Particle Physics - Course Map|Nuclear and Particle Physics]]\nNPP I–Advanced NPP · self-study",
+      "color": "6"
+    },
+    {
+      "id": "gr",
+      "type": "text",
+      "x": -632,
+      "y": -1417,
+      "width": 340,
+      "height": 140,
+      "text": "## [[Gravitation - Course Map|Gravitation]]\nGR I–II · self-study",
+      "color": "6"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e0",
+      "fromNode": "climate",
+      "toNode": "thermo",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "4",
+      "label": "radiation laws, gas law, adiabats, latent heat, entropy"
+    },
+    {
+      "id": "e1",
+      "fromNode": "climate",
+      "toNode": "earthevo",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "4",
+      "label": "paleoclimate, snowball Earth, faint young Sun, carbon cycle"
+    },
+    {
+      "id": "e2",
+      "fromNode": "climate",
+      "toNode": "waves",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "5",
+      "label": "Rossby, gravity and Kelvin waves; Fourier methods"
+    },
+    {
+      "id": "e3",
+      "fromNode": "climate",
+      "toNode": "landscapes",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "5",
+      "label": "weathering and CO2, glaciation, precipitation as a driver"
+    },
+    {
+      "id": "e4",
+      "fromNode": "climate",
+      "toNode": "eco",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "5",
+      "label": "biosphere feedbacks, Daisyworld, regime shifts"
+    },
+    {
+      "id": "e5",
+      "fromNode": "climate",
+      "toNode": "chem",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "5",
+      "label": "atmospheric chemistry, ozone, carbonate system"
+    },
+    {
+      "id": "e6",
+      "fromNode": "climate",
+      "toNode": "qm",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "5",
+      "label": "Planck law; molecular absorption spectra"
+    },
+    {
+      "id": "e8",
+      "fromNode": "climate",
+      "toNode": "prob",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "5",
+      "label": "sampling, autocorrelation, extremes in observations"
+    },
+    {
+      "id": "e9",
+      "fromNode": "climate",
+      "toNode": "found",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "4",
+      "label": "stability, linearisation, rotating frames, Jensen"
+    },
+    {
+      "id": "e10",
+      "fromNode": "thermo",
+      "toNode": "qm",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "4",
+      "label": "photon statistics, Planck law, quantised energy levels"
+    },
+    {
+      "id": "e11",
+      "fromNode": "thermo",
+      "toNode": "prob",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "4",
+      "label": "statistical mechanics is probability: ensembles, entropy"
+    },
+    {
+      "id": "e12",
+      "fromNode": "thermo",
+      "toNode": "chem",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "5",
+      "label": "chemical equilibrium, redox potentials, free energy"
+    },
+    {
+      "id": "e14",
+      "fromNode": "eco",
+      "toNode": "prob",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "4",
+      "label": "stochastic population models, demography, Markov chains"
+    },
+    {
+      "id": "e15",
+      "fromNode": "eco",
+      "toNode": "earthevo",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "4",
+      "label": "macroevolution, extinctions, conservation"
+    },
+    {
+      "id": "e16",
+      "fromNode": "eco",
+      "toNode": "analysis",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "5",
+      "label": "chaos and bifurcations in discrete maps (May 1976)"
+    },
+    {
+      "id": "e17",
+      "fromNode": "eco",
+      "toNode": "found",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "4",
+      "label": "fixed points, stage-structured matrices, bistable lakes"
+    },
+    {
+      "id": "e20",
+      "fromNode": "qm",
+      "toNode": "group",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "4",
+      "label": "symmetry, angular momentum, representations"
+    },
+    {
+      "id": "e21",
+      "fromNode": "qm",
+      "toNode": "waves",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "4",
+      "label": "wave mechanics, superposition, Schrodinger equation"
+    },
+    {
+      "id": "e22",
+      "fromNode": "qm",
+      "toNode": "chem",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "4",
+      "label": "atomic and molecular orbitals"
+    },
+    {
+      "id": "e23",
+      "fromNode": "group",
+      "toNode": "chem",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "4",
+      "label": "MO theory, vibrational selection rules, crystal field"
+    },
+    {
+      "id": "e24",
+      "fromNode": "group",
+      "toNode": "analysis",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "5",
+      "label": "abstract algebra and proof technique"
+    },
+    {
+      "id": "e25",
+      "fromNode": "prob",
+      "toNode": "analysis",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "4",
+      "label": "measure, convergence, limit theorems"
+    },
+    {
+      "id": "e27",
+      "fromNode": "earthevo",
+      "toNode": "landscapes",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "5",
+      "label": "geology: tectonics, sedimentary record"
+    },
+    {
+      "id": "e29",
+      "fromNode": "neuro",
+      "toNode": "prob",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "5",
+      "label": "neural coding, signal detection"
+    },
+    {
+      "id": "e33",
+      "fromNode": "found",
+      "toNode": "analysis",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "5",
+      "label": "rigour behind calculus and dynamical systems"
+    },
+    {
+      "id": "e34",
+      "fromNode": "cm",
+      "toNode": "qft",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "4",
+      "label": "local actions, normal modes and Noether currents"
+    },
+    {
+      "id": "e35",
+      "fromNode": "ed",
+      "toNode": "qft",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "4",
+      "label": "gauge freedom, relativistic fields and photons"
+    },
+    {
+      "id": "e36",
+      "fromNode": "qm",
+      "toNode": "qft",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "4",
+      "label": "oscillators, spinors and quantisation"
+    },
+    {
+      "id": "e37",
+      "fromNode": "qm",
+      "toNode": "np",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "4",
+      "label": "spin, tunnelling and identical nucleons"
+    },
+    {
+      "id": "e38",
+      "fromNode": "group",
+      "toNode": "qft",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "4",
+      "label": "Lie algebras and gauge representations"
+    },
+    {
+      "id": "e39",
+      "fromNode": "qft",
+      "toNode": "np",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "4",
+      "label": "amplitudes, quarks, gluons and electroweak couplings"
+    },
+    {
+      "id": "e40",
+      "fromNode": "diffgeo",
+      "toNode": "gr",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "4",
+      "label": "metrics, geodesics and curvature"
+    },
+    {
+      "id": "e41",
+      "fromNode": "cm",
+      "toNode": "gr",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "5",
+      "label": "Newtonian gravity, variation and orbits"
+    },
+    {
+      "id": "e42",
+      "fromNode": "ed",
+      "toNode": "gr",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "5",
+      "label": "light cones, boosts and causal propagation"
+    },
+    {
+      "id": "e43",
+      "fromNode": "qft",
+      "toNode": "gr",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "5",
+      "label": "stress tensor, fields on spacetime and vacuum energy"
+    },
+    {
+      "id": "e44",
+      "fromNode": "np",
+      "toNode": "gr",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "5",
+      "label": "stellar matter and nuclear equations of state"
+    }
+  ]
 }

@@ -1,0 +1,242 @@
+{
+  "nodes": [
+    {
+      "id": "map",
+      "type": "file",
+      "file": "19-Gravitation/Gravitation - Course Map.md",
+      "x": 40,
+      "y": 0,
+      "width": 400,
+      "height": 150
+    },
+    {
+      "id": "group0",
+      "type": "group",
+      "label": "GR I · foundations",
+      "x": 0,
+      "y": 215,
+      "width": 1450,
+      "height": 215,
+      "color": "4"
+    },
+    {
+      "id": "1",
+      "type": "file",
+      "file": "19-Gravitation/GR01 Newtonian Gravity Tides and Free Fall.md",
+      "x": 40,
+      "y": 247,
+      "width": 400,
+      "height": 150
+    },
+    {
+      "id": "2",
+      "type": "file",
+      "file": "19-Gravitation/GR02 Spacetime Clocks Light Cones and Redshift.md",
+      "x": 515,
+      "y": 247,
+      "width": 400,
+      "height": 150
+    },
+    {
+      "id": "3",
+      "type": "file",
+      "file": "19-Gravitation/GR03 Geodesics Curvature and Geodesic Deviation.md",
+      "x": 990,
+      "y": 247,
+      "width": 400,
+      "height": 150
+    },
+    {
+      "id": "group1",
+      "type": "group",
+      "label": "GR I · field equation and solutions",
+      "x": 0,
+      "y": 485,
+      "width": 1450,
+      "height": 215,
+      "color": "5"
+    },
+    {
+      "id": "4",
+      "type": "file",
+      "file": "19-Gravitation/GR04 Einstein Equation and the Newtonian Limit.md",
+      "x": 40,
+      "y": 517,
+      "width": 400,
+      "height": 150
+    },
+    {
+      "id": "5",
+      "type": "file",
+      "file": "19-Gravitation/GR05 Schwarzschild Geometry and Classical Tests.md",
+      "x": 515,
+      "y": 517,
+      "width": 400,
+      "height": 150
+    },
+    {
+      "id": "6",
+      "type": "file",
+      "file": "19-Gravitation/GR06 FLRW Geometry and Cosmological Expansion.md",
+      "x": 990,
+      "y": 517,
+      "width": 400,
+      "height": 150
+    },
+    {
+      "id": "group2",
+      "type": "group",
+      "label": "GR II · waves and horizons",
+      "x": 0,
+      "y": 755,
+      "width": 1450,
+      "height": 215,
+      "color": "6"
+    },
+    {
+      "id": "7",
+      "type": "file",
+      "file": "19-Gravitation/GR07 Linearised Gravity and Gravitational Waves.md",
+      "x": 40,
+      "y": 787,
+      "width": 400,
+      "height": 150
+    },
+    {
+      "id": "8",
+      "type": "file",
+      "file": "19-Gravitation/GR08 Horizons Kerr Geometry and Compact Stars.md",
+      "x": 515,
+      "y": 787,
+      "width": 400,
+      "height": 150
+    },
+    {
+      "id": "9",
+      "type": "file",
+      "file": "19-Gravitation/GR09 Rindler Horizons and Constant Curvature Spacetimes.md",
+      "x": 990,
+      "y": 787,
+      "width": 400,
+      "height": 150
+    },
+    {
+      "id": "partner1",
+      "type": "file",
+      "file": "14-Differential-Geometry/Differential Geometry - Course Map.md",
+      "x": 515,
+      "y": 0,
+      "width": 400,
+      "height": 150
+    },
+    {
+      "id": "partner2",
+      "type": "file",
+      "file": "17-Quantum-Field-Theory/Quantum Field Theory - Course Map.md",
+      "x": 990,
+      "y": 0,
+      "width": 400,
+      "height": 150
+    }
+  ],
+  "edges": [
+    {
+      "id": "e0",
+      "fromNode": "1",
+      "toNode": "2",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e1",
+      "fromNode": "2",
+      "toNode": "3",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e2",
+      "fromNode": "4",
+      "toNode": "5",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e3",
+      "fromNode": "5",
+      "toNode": "6",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e4",
+      "fromNode": "7",
+      "toNode": "8",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e5",
+      "fromNode": "8",
+      "toNode": "9",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e6",
+      "fromNode": "map",
+      "toNode": "1",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "start here",
+      "color": "5"
+    },
+    {
+      "id": "e7",
+      "fromNode": "3",
+      "toNode": "4",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "relate curvature to matter",
+      "color": "5"
+    },
+    {
+      "id": "e8",
+      "fromNode": "4",
+      "toNode": "7",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "linearise",
+      "color": "5"
+    },
+    {
+      "id": "e9",
+      "fromNode": "5",
+      "toNode": "8",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "extend",
+      "color": "5"
+    },
+    {
+      "id": "e10",
+      "fromNode": "6",
+      "toNode": "9",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "vacuum geometry",
+      "color": "5"
+    }
+  ]
+}

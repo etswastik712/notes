@@ -10,7 +10,9 @@ tags: [subject/nuclear-particle, type/moc, extra/book, extra/beyond, status/draf
 
 There are two routes through the same physics. Start from measured nuclear masses, levels and lifetimes to infer how nucleons bind. Start from collision debris to infer which elementary fields interacted. The two routes meet at the strong interaction and at the habit of selecting an appropriate description for the energy scale.
 
-**Depth.** *NPP I* is final-year undergraduate. *Advanced NPP* develops postgraduate core calculations and the Standard Model. See the official [IISER Pune curriculum](https://www.iiserpune.ac.in/storage/media-library/aab570cf-7a9a-4a57-baf3-8924276b9544.pdf) and [PH4154 lecture materials](https://sites.iiserpune.ac.in/~sdube/Teaching.html) for the institutional context. The reading order here is for self-study.
+**Depth.** *NPP I* is final-year undergraduate. *Advanced NPP* develops postgraduate core calculations and the Standard Model. See the official [IISER Pune curriculum](https://www.iiserpune.ac.in/storage/media-library/aab570cf-7a9a-4a57-baf3-8924276b9544.pdf) and [PH4154 opening lecture](https://sites.iiserpune.ac.in/~sdube/ph4154/Lecture1.pdf) for the institutional context. The reading order here is for self-study.
+
+**Canvas.** [[Nuclear and Particle Physics - Course Map.canvas|Follow the course on the canvas]].
 
 ~~~mermaid
 flowchart LR
@@ -33,6 +35,7 @@ flowchart LR
 | [[NP06 QCD Phenomenology and Partons]] | Advanced NPP | How do jets, deep inelastic scattering and running test QCD? |
 | [[NP07 Weak Interactions Mixing and Neutrinos]] | Advanced NPP | How do chirality, flavour change and interference enter data? |
 | [[NP08 The Standard Model in Measurements]] | Advanced NPP | How do the three gauge sectors show up in measurements? |
+| [[NP09 Nuclear Reactions Spectroscopy and Astrophysics]] | Advanced NPP | How do partial waves, line strengths and stellar temperatures affect rates? |
 
 ## Prerequisites and reading
 

@@ -12,6 +12,8 @@ Start with two freely falling masses and ask whether their separation changes. N
 
 **Depth.** *GR I* starts with final-year undergraduate material and includes the Einstein equation, classical tests, Schwarzschild and FLRW. *GR II* is postgraduate core with causal structure, rotating holes, compact stars, linear waves and the introductory thermodynamics of horizons. See [IISER Pune's Gravitation and Cosmology course](https://sites.iiserpune.ac.in/~suneeta/PHY455Grav.html) and the Advanced Gravitation outline in the [BS–MS curriculum](https://www.iiserpune.ac.in/storage/media-library/aab570cf-7a9a-4a57-baf3-8924276b9544.pdf).
 
+**Canvas.** [[Gravitation - Course Map.canvas|Follow the course on the canvas]].
+
 ~~~mermaid
 flowchart LR
   A["Newtonian tides and free fall"] --> B["Clocks and light cones"]
@@ -33,6 +35,7 @@ flowchart LR
 | [[GR06 FLRW Geometry and Cosmological Expansion]] | GR I | How does a uniform universe expand? |
 | [[GR07 Linearised Gravity and Gravitational Waves]] | GR II | How does a passing wave move free test masses? |
 | [[GR08 Horizons Kerr Geometry and Compact Stars]] | GR II | How do causal boundaries and stellar support differ? |
+| [[GR09 Rindler Horizons and Constant Curvature Spacetimes]] | GR II | Which horizons come from acceleration and which from spacetime geometry? |
 
 ## Prerequisites and sources
 

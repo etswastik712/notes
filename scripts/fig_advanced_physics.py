@@ -90,6 +90,12 @@ def qft():
     f = np.linspace(-1.5, 1.5, 401)
     plot("fig_qf12_higgs", f, [((f*f-1)**2, "Radial slice", VIOLET)],
          "Real field component / vacuum radius", "Potential above minimum (scaled)")
+    x = np.linspace(-4, 4, 401)
+    plot("fig_qf13_kink", x, [(np.tanh(x), "Kink", BLUE), (-np.tanh(x), "Antikink", ORANGE)],
+         "Position in inverse-width units", "Field / vacuum magnitude")
+    z = np.linspace(0, 0.96, 401)
+    plot("fig_qf14_split", z, [((4/3)*(1+z*z)/(1-z), "", BLUE)],
+         "Outgoing quark's momentum fraction z", "Real quark splitting kernel")
 
 
 def nuclear_particle():
@@ -133,6 +139,13 @@ def nuclear_particle():
     b = 20*np.exp(-(m-110)/23)
     plot("fig_np08_peak", m, [(b+10*np.exp(-0.5*((m-125)/1.5)**2), "Signal plus background", BLUE),
            (b, "Background", ORANGE)], "Reconstructed mass (GeV)", "Illustrative event density")
+    e = np.linspace(0.4, 13, 501)
+    thermal = np.exp(-e)
+    barrier = np.exp(-np.sqrt(500/e))
+    combined = thermal * barrier
+    plot("fig_np09_window", e, [(thermal/thermal.max(), "Thermal factor", ORANGE),
+          (barrier/barrier.max(), "Penetration factor", AQUA), (combined/combined.max(), "Product", BLUE)],
+         "Energy (keV)", "Each curve scaled to its own maximum", guides=[(5, "Peak")])
 
 
 def gravitation():
@@ -179,6 +192,14 @@ def gravitation():
     th = np.linspace(0, 180, 401)
     plot("fig_gr08_horizons", th, [(1+np.sqrt(1-0.8**2*np.cos(np.deg2rad(th))**2), "Outer static limit", ORANGE),
           (np.full_like(th, 1.6), "Outer horizon", BLUE)], "Polar angle (degrees)", "Boyer–Lindquist r / M")
+    time = np.linspace(-4, 4, 401)
+    fig, ax = plt.subplots(figsize=(6, 3.8), layout="constrained")
+    ax.plot(abs(time), time, color=MUTED, ls="--", label="Null boundaries")
+    for rho, color in [(1, BLUE), (2, ORANGE)]:
+        ax.plot(np.hypot(time, rho), time, color=color, label=fr"Observer $\rho={rho}$")
+    ax.set(xlabel="Minkowski spatial coordinate", ylabel="Minkowski time coordinate", aspect="equal")
+    ax.legend(loc="upper left", bbox_to_anchor=(1, 1))
+    save(fig, "fig_gr09_rindler")
 
 
 def prerequisites():

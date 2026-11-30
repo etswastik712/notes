@@ -1,0 +1,244 @@
+{
+  "nodes": [
+    {
+      "id": "map",
+      "type": "file",
+      "file": "18-Nuclear-and-Particle-Physics/Nuclear and Particle Physics - Course Map.md",
+      "x": 40,
+      "y": 0,
+      "width": 400,
+      "height": 150
+    },
+    {
+      "id": "group0",
+      "type": "group",
+      "label": "NPP I · nuclei",
+      "x": 0,
+      "y": 215,
+      "width": 1450,
+      "height": 215,
+      "color": "4"
+    },
+    {
+      "id": "1",
+      "type": "file",
+      "file": "18-Nuclear-and-Particle-Physics/NP01 Scales Relativistic Kinematics and Thresholds.md",
+      "x": 40,
+      "y": 247,
+      "width": 400,
+      "height": 150
+    },
+    {
+      "id": "2",
+      "type": "file",
+      "file": "18-Nuclear-and-Particle-Physics/NP02 Nuclear Binding and Nuclear Models.md",
+      "x": 515,
+      "y": 247,
+      "width": 400,
+      "height": 150
+    },
+    {
+      "id": "3",
+      "type": "file",
+      "file": "18-Nuclear-and-Particle-Physics/NP03 Nuclear Decay and Reaction Rates.md",
+      "x": 990,
+      "y": 247,
+      "width": 400,
+      "height": 150
+    },
+    {
+      "id": "group1",
+      "type": "group",
+      "label": "NPP I · probes and particles",
+      "x": 0,
+      "y": 485,
+      "width": 1450,
+      "height": 215,
+      "color": "5"
+    },
+    {
+      "id": "4",
+      "type": "file",
+      "file": "18-Nuclear-and-Particle-Physics/NP04 Scattering Form Factors and Detectors.md",
+      "x": 40,
+      "y": 517,
+      "width": 400,
+      "height": 150
+    },
+    {
+      "id": "5",
+      "type": "file",
+      "file": "18-Nuclear-and-Particle-Physics/NP05 Hadrons Quarks and Discrete Symmetries.md",
+      "x": 515,
+      "y": 517,
+      "width": 400,
+      "height": 150
+    },
+    {
+      "id": "group2",
+      "type": "group",
+      "label": "Advanced NPP · particle physics",
+      "x": 0,
+      "y": 755,
+      "width": 1450,
+      "height": 215,
+      "color": "6"
+    },
+    {
+      "id": "6",
+      "type": "file",
+      "file": "18-Nuclear-and-Particle-Physics/NP06 QCD Phenomenology and Partons.md",
+      "x": 40,
+      "y": 787,
+      "width": 400,
+      "height": 150
+    },
+    {
+      "id": "7",
+      "type": "file",
+      "file": "18-Nuclear-and-Particle-Physics/NP07 Weak Interactions Mixing and Neutrinos.md",
+      "x": 515,
+      "y": 787,
+      "width": 400,
+      "height": 150
+    },
+    {
+      "id": "8",
+      "type": "file",
+      "file": "18-Nuclear-and-Particle-Physics/NP08 The Standard Model in Measurements.md",
+      "x": 990,
+      "y": 787,
+      "width": 400,
+      "height": 150
+    },
+    {
+      "id": "group3",
+      "type": "group",
+      "label": "Advanced NPP · nuclear physics",
+      "x": 0,
+      "y": 1025,
+      "width": 1450,
+      "height": 215,
+      "color": "4"
+    },
+    {
+      "id": "9",
+      "type": "file",
+      "file": "18-Nuclear-and-Particle-Physics/NP09 Nuclear Reactions Spectroscopy and Astrophysics.md",
+      "x": 40,
+      "y": 1057,
+      "width": 400,
+      "height": 150
+    },
+    {
+      "id": "partner1",
+      "type": "file",
+      "file": "17-Quantum-Field-Theory/Quantum Field Theory - Course Map.md",
+      "x": 515,
+      "y": 0,
+      "width": 400,
+      "height": 150
+    },
+    {
+      "id": "partner2",
+      "type": "file",
+      "file": "19-Gravitation/Gravitation - Course Map.md",
+      "x": 990,
+      "y": 0,
+      "width": 400,
+      "height": 150
+    }
+  ],
+  "edges": [
+    {
+      "id": "e0",
+      "fromNode": "1",
+      "toNode": "2",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e1",
+      "fromNode": "2",
+      "toNode": "3",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e2",
+      "fromNode": "4",
+      "toNode": "5",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e3",
+      "fromNode": "6",
+      "toNode": "7",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e4",
+      "fromNode": "7",
+      "toNode": "8",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e5",
+      "fromNode": "map",
+      "toNode": "1",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "start here",
+      "color": "5"
+    },
+    {
+      "id": "e6",
+      "fromNode": "1",
+      "toNode": "4",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "measure",
+      "color": "5"
+    },
+    {
+      "id": "e7",
+      "fromNode": "5",
+      "toNode": "6",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "resolve partons",
+      "color": "5"
+    },
+    {
+      "id": "e8",
+      "fromNode": "3",
+      "toNode": "7",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "weak decays",
+      "color": "5"
+    },
+    {
+      "id": "e9",
+      "fromNode": "3",
+      "toNode": "9",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "reaction models",
+      "color": "5"
+    }
+  ]
+}
