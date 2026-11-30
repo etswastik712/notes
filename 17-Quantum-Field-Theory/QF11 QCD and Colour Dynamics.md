@@ -99,6 +99,21 @@ Confinement concerns the physical colour-neutral spectrum. A growing coupling te
 
 <!-- interactive:end -->
 
+### Why light quarks can make a much lighter pion
+
+<span class="scope-extra-book">extra · book</span> *Two-flavour chiral symmetry and its leading low-energy action*
+
+The colour coupling acts in the same way on left and right chiral quarks. Set the up and down quark masses to zero for a moment. The kinetic terms then admit independent flavour rotations $q_L\to Lq_L$, $q_R\to Rq_R$, $L,R\in SU(2)$. A vacuum condensate with $\langle\bar q_{Rj}q_{Li}\rangle$ proportional to $\delta_{ij}$ stays fixed only if $L=R$. This vacuum pattern is a physical input supported by the hadron spectrum and nonperturbative QCD. The six continuous generators leave three unbroken and three broken. A slowly varying rotation along the three broken directions costs gradient energy and no uniform potential energy in the massless limit. These excitations have the quantum numbers of the three pions.
+
+One can see what a small explicit mass does without computing the condensate from gluons. Put the orientations into $U=\exp(i\tau^a\pi^a/f)$, with Pauli matrices obeying $\mathrm{tr}(\tau^a\tau^b)=2\delta^{ab}$. $U$ transforms as $LU R^\dagger$. To leading order the kinetic term is $(f^2/4)\mathrm{tr}(\partial_\mu U\,\partial^\mu U^\dagger)$. Expanding each derivative to first order in $\pi$ gives $(1/2)\partial_\mu\pi^a\partial^\mu\pi^a$, fixing the field normalisation. The leading explicit breaking term is $(f^2 B/2)\mathrm{tr}[M(U+U^\dagger)]$ for a real diagonal mass matrix $M=\mathrm{diag}(m_u,m_d)$. Think of $M$ as keeping track of the amount of broken symmetry. The even combination expands as $2\mathbf1-(\pi^a\pi^a/f^2)\mathbf1+\cdots$. The quadratic term in the Lagrangian is therefore $-B(m_u+m_d)\pi^a\pi^a/2$. Comparing with a free mass term yields
+$$m_\pi^2=B(m_u+m_d)+\cdots .$$
+Doubling *both* tiny quark masses raises the leading pion mass by $\sqrt2$. A hadron mass unrelated to a broken generator need not follow that law. $B$ and $f$ require measurements or a QCD calculation. Symmetry has determined the dependence while leaving these constants free.
+
+> [!intuition] Turn the whole orientation versus twist it locally
+> In the chiral limit every uniform vacuum orientation has the same energy. Rotating one region relative to its neighbours costs gradient energy. Small quark masses give even a uniform rotation a restoring force, producing a nonzero energy at zero momentum.
+
+A proof of confinement from continuum QCD and a computation of the condensate from first principles are outside the perturbative derivation. Running the coupling until it becomes large cannot supply either result.
+
 ### Carry experimental evidence across the scale boundary
 
 In a high-energy annihilation event, a hard outgoing quark often starts a collinear shower. Successive splittings use smaller transverse momenta, so their coupling should be evaluated at an appropriate local scale. At much lower transverse momentum the description switches to neutral hadrons. An infrared-safe observable changes only continuously under soft or collinear changes, so the perturbative prediction for the hard part survives this reorganisation. Heavy quarkonium has a different hierarchy. A slowly moving heavy pair can admit a short-distance colour potential with relativistic and long-distance corrections. Light hadron masses involve dynamically broken chiral symmetry and cannot be estimated by simply adding mass parameters of valence quarks.

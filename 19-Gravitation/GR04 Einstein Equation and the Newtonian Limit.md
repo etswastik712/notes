@@ -22,9 +22,7 @@ tags: [subject/gravitation, type/chapter, extra/book, extra/beyond, src/book, st
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
 > [!key] After this chapter you can
-> - Explain the roles of $G_{mu
-u}$ and $T_{mu
-u}$.
+> - Explain why local stress–energy conservation constrains the curvature combination $G_{\mu\nu}$ on the other side of the field equation.
 > - Recover Newtonian motion and Poisson's equation in the appropriate limit.
 
 ## Matter carries energy and also stress

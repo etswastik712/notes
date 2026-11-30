@@ -80,6 +80,22 @@ Let $U=I+ig\theta^aT^a+O(\theta^2)$ in the matter convention used above. The gau
 > [!connection] Compare the two kinds of curvature directly
 > [[DM19 Metrics Connections and Curvature]] measures transport around a loop in tangent spaces. Here the loop acts in an internal representation with a different connection and source. [[QF11 QCD and Colour Dynamics]] specifies the internal representation and turns its matrix algebra into measurable colour factors.
 
+### Why the ghost must transform as well
+
+<span class="scope-extra-book">extra · book</span> *Perturbative BRST algebra in the matter convention of this chapter*
+
+An infinitesimal gauge change on matter is $\delta\psi=ig\theta\psi$. Replace its commuting parameter by an anticommuting matrix $c=c^aT^a$ and denote the resulting odd operation by $s$, so $s\psi=igc\psi$. “Odd” means $s(c\psi)=(sc)\psi-c(s\psi)$ because moving the operation past one ghost gives a minus sign. Demanding that two successive operations give zero now determines the ghost's own change:
+$$
+s^2\psi=ig(sc)\psi+g^2cc\psi=0
+\quad\Longrightarrow\quad sc=ig\,cc .
+$$
+This product belongs to the Lie algebra after scalar extension by the ghosts. Indeed $c^ac^b$ is antisymmetric, so $cc=\tfrac12 c^ac^b[T^a,T^b]$. With $[T^a,T^b]=if^{abc}T^c$ we get $sc^c=-g f^{abc}c^ac^b/2$. In the Abelian case it vanishes immediately. Another application gives $s^2c=ig[(sc)c-c(sc)]=0$ by associativity. On the gauge field set $sA_\mu=D_\mu c$. Applying $s$ again gives $D_\mu(sc)-ig\{D_\mu c,c\}$, where both factors in the anticommutator are odd. The product rule gives $D_\mu(cc)=(D_\mu c)c+c(D_\mu c)$, so these terms cancel too. This is the meaning of *nilpotence* here.
+
+> [!intuition] Why removing redundant states has a consistent algebra
+> If a state is a BRST variation, applying the BRST charge once more annihilates it. The space of variations therefore fits inside the space annihilated by the charge. This allows one to identify two annihilated states differing by a variation when describing physical polarisations. The quotient would fail to be defined this way if the operation did not square to zero.
+
+This algebra assumes a locally usable gauge fixing and a symmetry-preserving quantum prescription. Global gauge copies and a nonperturbative definition of BRST cohomology are outside the perturbative course.
+
 ## Derive the sourced Yang–Mills equation
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder §§15.2, 16.1*

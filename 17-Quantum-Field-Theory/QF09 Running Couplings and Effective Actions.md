@@ -102,6 +102,24 @@ up to the constant and tree parameters in the same scheme. The log can generate 
 > [!connection] What to carry between chapters
 > Use [[QF08 Loop Corrections and Renormalisation]] for the regulated tadpole and bubble logic. [[QF11 QCD and Colour Dynamics]] applies running in a gauge theory. [[NP07 Weak Interactions Mixing and Neutrinos]] uses the heavy-propagator expansion to recover Fermi theory.
 
+### Derive a short-distance operator expansion that can actually be tested
+
+<span class="scope-extra-book">extra · book</span> *Free-field example of an operator product expansion*
+
+The operator product expansion says that two nearby insertions, viewed by distant probes, act like a sum of local insertions. What sets the powers of distance? Work in the four-dimensional Euclidean free massless scalar. Its propagator $D(r)$ solves $-\nabla^2D=\delta^4(x)$. Away from $r=0$ rotational invariance gives $(r^3 D')'=0$. Integrate over a small ball around the source. The three-sphere surface area is $2\pi^2r^3$, so $-2\pi^2r^3D'=1$. Integrating in $r$, with decay at infinity, gives $D=1/(4\pi^2r^2)$. The coefficient is fixed by the unit source.
+
+For two elementary fields Wick's rule gives $\phi(x)\phi(0)=D(r)\mathbf1+:\!\phi(x)\phi(0)\!:$ inside correlators with the other insertions away from the pair. Colons subtract the vacuum contraction. The smooth remainder in such correlators can be expanded around zero. The first terms are
+$$
+\phi(x)\phi(0)\sim\frac{\mathbf1}{4\pi^2 r^2}
++:\!\phi^2(0)\!:+x^\mu:\!(\partial_\mu\phi)\phi\!:(0)+\cdots .
+$$
+The left side has mass dimension two. Each derivative on the right gains one dimension and each $x^\mu$ loses one, so every term has the same total dimension. Taking a vacuum expectation value leaves just the first term here. For a more demanding check insert two distant fields at $y,z$. The identity term gives $D(x)D(y-z)$. The quadratic term gives $2D(y)D(z)$ to leading order, because each field at the origin can pair with either distant field. These reproduce the three Wick pairings of the exact four-point function as $x\to0$.
+
+> [!intuition] A small pair has a recognisable signature from far away
+> The singular identity coefficient is common to every distant probe. The next coefficient multiplies a local operator whose matrix element remembers the state and the probe. This is how the same coefficients can be useful in several measurements.
+
+Interactions can add logarithms and mix operators with matching quantum numbers. The free calculation supplies a derivation of the structure. An all-orders convergence theorem for interacting operator expansions is outside this chapter.
+
 ### Work through a two-operator mixing example
 
 Suppose two local operators with the same symmetries have scale derivative $\mu\,d\mathbf O/d\mu=-\gamma\mathbf O$. Write the effective interaction as $\mathbf C^T\mathbf O$. Its scale independence requires $\mu\,d\mathbf C/d\mu=\gamma^T\mathbf C$ at this order. This is why coefficient running uses the transpose of the operator matrix with these column conventions. If $\gamma$ is constant in the interval, $\mathbf C(\mu)=\exp[\gamma^T\ln(\mu/\mu_0)]\mathbf C(\mu_0)$. For a running coupling replace the simple exponential by an integrated evolution, with scale ordering if the matrices at different scales do not commute.

@@ -81,6 +81,22 @@ For a finite set of source components, $Z[J]/Z[0]=\exp(J_iG_{ij}J_j/2)$. At $J=0
 > [!pitfall] Compare like boundary conditions
 > Vacuum-to-vacuum propagation, thermal traces and transition kernels use different endpoint conditions. Thermal bosonic fields are periodic in Euclidean time, and fermionic fields in the thermal path integral are antiperiodic. A source calculation with the wrong periodicity changes the allowed modes and the measured spectrum.
 
+### Why does the fermion integral produce a determinant upstairs?
+
+<span class="scope-extra-book">extra · book</span> *Gaussian integration for fermionic modes in Euclidean time*
+
+A Grassmann variable $\eta$ is a formal integration variable with $\eta^2=0$. Two different ones anticommute. Every function of one such variable is just $a+b\eta$. Define $\int d\eta\,1=0$ and $\int d\eta\,\eta=1$. This is coefficient extraction. Translation by another Grassmann variable changes only the constant term, so the integral is translation invariant. Fix the order for one complex pair so that $\int d\bar\eta\,d\eta\,(-\bar\eta\eta)=1$. The exponential terminates:
+$$
+\int d\bar\eta\,d\eta\,e^{-\bar\eta k\eta}
+=\int d\bar\eta\,d\eta\,(1-k\bar\eta\eta)=k.
+$$
+Two diagonal modes with entries $a,b$ therefore give $ab$. Now let the quadratic form mix them through a matrix $K$. To saturate the integral one must pick each $\bar\eta_i$ and each $\eta_j$ exactly once. There are two choices for two modes. Pairing rows $1,2$ with columns $1,2$ yields $K_{11}K_{22}$. Pairing them with $2,1$ exchanges two Grassmann variables and yields $-K_{12}K_{21}$. The result is $\det K$. With $n$ modes the same rule yields the sum over permutations with their signs, which is the definition of the determinant.
+
+Where does the inverse propagator's inverse enter? Differentiate $\log\det K$ with respect to $K_{ij}$ in two ways. In the integral this inserts $-\bar\eta_i\eta_j=\eta_j\bar\eta_i$ in the normalised expectation. In the determinant use $\det(K+\delta K)=\det K\,\det(1+K^{-1}\delta K)$ and $\det(1+X)=1+\mathrm{tr}\,X+O(X^2)$. This gives $\langle\eta_j\bar\eta_i\rangle=(K^{-1})_{ji}$ for invertible $K$. The normalisation and the two-point function thus have different dependence on $K$.
+
+> [!intuition] A zero mode is visible even before taking the continuum limit
+> If one diagonal entry is zero, the integrand has no term containing that pair. Its integral vanishes. An insertion containing the missing variables can give a nonzero numerator. Expressions with $K^{-1}$ therefore require separate treatment of zero modes. Infinite-dimensional measure theory is outside scope here. The finite-mode calculation gives the rule used with a regulator.
+
 ## Topological sectors and tunnelling
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder ch. 9; Schwartz ch. 14; IISER Pune QFT II outline*

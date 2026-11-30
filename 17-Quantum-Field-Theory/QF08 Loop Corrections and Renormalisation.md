@@ -49,6 +49,27 @@ To derive the gamma factor, insert $1/(k^2+\Delta)^2=\int_0^\infty ds\,s e^{-s(k
 > [!example] A cutoff check · 🔵 Extra beyond
 > At $p=0$ the radial bubble integral with a cutoff is $(16\pi^2)^{-1}[\ln(1+\Lambda^2/m^2)+m^2/(\Lambda^2+m^2)-1]$. With $\Lambda/m=10$ the bracket is $3.625$. Differentiating for $\Lambda\gg m$ gives $2/\Lambda$, consistent with logarithmic scaling.
 
+### Build the bubble integral from two elementary integrals
+
+<span class="scope-extra-book">extra · book</span> *One-loop integration with a Euclidean external momentum*
+
+Let the two propagator denominators be $A=k^2+m^2$ and $B=(k+p)^2+m^2$. Why is an integral over an unphysical number $x$ useful? Differentiate $1/[B+x(A-B)]$ with respect to $x$ and integrate from zero to one. The endpoint difference gives exactly $1/(AB)=\int_0^1dx/[xA+(1-x)B]^2$, including $A=B$ by continuity. Now expand the square in the combined denominator:
+$$
+xA+(1-x)B=[k+(1-x)p]^2+m^2+x(1-x)p^2 .
+$$
+A shift of loop momentum inside a translation-invariant regulator leaves a radial integral. Write its positive mass-squared term as $\Delta$. Use $\int_0^\infty t e^{-at}dt=1/a^2$. After exchanging the absolutely convergent integrations for $0<d<4$ and $\Delta>0$, each Cartesian momentum integral is Gaussian. Continuing the Gaussian result in $d$ gives
+$$
+I_d=\frac{\mu^{4-d}}{(4\pi)^{d/2}}\int_0^\infty
+t^{1-d/2}e^{-t\Delta}dt
+=\frac{\mu^{4-d}}{(4\pi)^{d/2}}\Gamma(2-d/2)\Delta^{d/2-2}.
+$$
+The last equality follows by substituting $u=t\Delta$ in the defining gamma integral. Small $t$ allows large loop momenta. At $d=4$ its measure becomes $dt/t$, the origin of the ultraviolet logarithm. For $d=4-\epsilon$, $\Gamma(\epsilon/2)=2/\epsilon-\gamma_E+\cdots$, while $\mu^\epsilon\Delta^{-\epsilon/2}=1+(\epsilon/2)\ln(\mu^2/\Delta)+\cdots$. Their product explains both the pole and the surviving $\ln\Delta$. Only the pole and constant are independent of external momentum. Subtraction at two distinct momenta removes these common pieces and keeps a measurable difference.
+
+> [!intuition] Why a local counterterm can fix this graph
+> Very large loop momentum sees $k$ and $k+p$ as almost identical. The leading divergent part therefore forgets $p$. In position space a momentum-independent four-field coefficient multiplies fields at the same point. This is precisely the interaction already allowed in the action.
+
+Analytic continuation to timelike $p$ can make $\Delta$ cross zero. There the $i0$ prescription fixes the branch of the logarithm. The positive Euclidean integral proof above has an explicit domain. An all-orders subtraction proof for overlapping divergences is outside this calculation.
+
 ### Carry a renormalised amplitude all the way through
 
 In the Euclidean scalar four-point vertex the tree term is $\lambda$. Write the three channel contributions as $-\lambda^2 I(P_i)/2$ in the effective-action vertex, with $P_i$ the momentum sum entering that channel and $I$ the bubble computed above. The minus sign follows from expanding the one-loop effective action's logarithm to second order in the background-dependent mass insertion. The local counterterm adds $+\delta\lambda$. At a common subtraction point $P_i=0$ define $\Gamma^{(4)}(0)=\lambda_R$. To this order, choose $\delta\lambda=(3/2)\lambda_R^2I(0)$ if the starting renormalised tree term is $\lambda_R$. Subtract and use $I(P)-I(0)=-(16\pi^2)^{-1}\int_0^1 dx\,\ln[1+x(1-x)P^2/m^2]$. The regulator cancels in the difference. The finite vertex increases logarithmically with the Euclidean scale at large $P^2$.

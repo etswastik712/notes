@@ -97,6 +97,22 @@ For $A_\mu\mapsto A_\mu+\partial_\mu\chi$, $F_{\mu\nu}$ stays unchanged. The sou
 > [!example] Count components for a vacuum wave · 🔵 Extra beyond
 > For $k^\mu=(5,0,0,5)$ the Lorenz condition on a polarisation vector is $\varepsilon^0=\varepsilon^3$. A gauge shift $\varepsilon^\mu\mapsto\varepsilon^\mu+\alpha k^\mu$ with $\alpha=-\varepsilon^0/5$ eliminates both. $\varepsilon^1$ and $\varepsilon^2$ remain independent.
 
+### Recover the four Maxwell equations and identify which ones contain dynamics
+
+<span class="scope-extra-book">extra · book</span> *Maxwell theory in Heaviside–Lorentz units, $c=1$, signature $(+---)$*
+
+What does varying four potentials actually predict in a lab? Write $A^\mu=(V,\mathbf A)$ and $J^\mu=(\rho,\mathbf J)$. Define $\mathbf E=-\nabla V-\partial_t\mathbf A$ and $\mathbf B=\nabla\times\mathbf A$. The Maxwell Lagrangian density with prescribed sources is $(E^2-B^2)/2-\rho V+\mathbf J\cdot\mathbf A$. Each variation is easiest at fixed values of the other potential.
+
+1. Vary $V$ by a smooth bump $h$. Then $\delta\mathbf E=-\nabla h$ and $\delta\mathbf B=0$. Moving the spatial derivative off $h$ leaves $(\nabla\cdot\mathbf E-\rho)h$ under the integral. Arbitrary $h$ therefore gives Gauss's law. There is no $\dot V$ in the Lagrangian and hence no independent momentum conjugate to $V$.
+2. Vary $\mathbf A$ by $\mathbf a$. The integrand changes by $-\mathbf E\cdot\partial_t\mathbf a-\mathbf B\cdot(\nabla\times\mathbf a)+\mathbf J\cdot\mathbf a$. Integrating by parts gives $(\partial_t\mathbf E-\nabla\times\mathbf B+\mathbf J)\cdot\mathbf a$. Vanishing for all $\mathbf a$ yields Ampère–Maxwell evolution.
+3. Take a divergence and a curl of the *definitions* of $\mathbf B$ and $\mathbf E$. Commuting smooth partial derivatives gives $\nabla\cdot\mathbf B=0$ and $\nabla\times\mathbf E=-\partial_t\mathbf B$. These two relations already hold for any smooth potentials in this patch. Their different origin explains how one variation can recover all the required physics.
+4. Check consistency over time. Taking the divergence of Ampère–Maxwell gives $\partial_t\nabla\cdot\mathbf E=-\nabla\cdot\mathbf J$. A charge-conserving source satisfies $\dot\rho=-\nabla\cdot\mathbf J$, so $\partial_t(\nabla\cdot\mathbf E-\rho)=0$. A constraint imposed on the initial slice survives evolution. If a proposed external source creates isolated charge, no choice of gauge repairs the inconsistency.
+
+> [!intuition] A longitudinal mode has a different job in a charged region
+> In a vacuum plane wave Gauss's law reads $\mathbf k\cdot\mathbf E=0$. With charge present the same component of $\mathbf E$ is fixed by the charge distribution. A static Coulomb field can carry energy even though there is no third freely propagating photon polarisation.
+
+**Scope.** This argument assumes potentials exist on the region being used and boundary variations vanish. The global patching of potentials in magnetic monopole backgrounds is outside this derivation.
+
 ## From a global phase to local gauge coupling
 
 <span class="scope-extra-book">extra · book</span> *Franklin §3.3–3.7; Schwartz ch. 3; Avtar var.noether-theorem and geom.hodge-star-maxwell*

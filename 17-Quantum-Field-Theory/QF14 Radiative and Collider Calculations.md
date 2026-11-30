@@ -46,6 +46,25 @@ For fixed $x<1$ the factor of $(1-x)^2$ cancels in the regulator-free limit. The
 > [!intuition] Different tensor structures expose different physics
 > Charge normalisation fixes the electrostatic response at zero momentum transfer. A term linear in momentum can survive in a magnetic coupling after extracting its coefficient. Project onto the structure appropriate to the measurement before interpreting a loop result.
 
+### Why a zero-momentum form factor measures the magnetic moment
+
+<span class="scope-extra-book">extra · book</span> *On-shell current and the Gordon identity*
+
+Let $q=p'-p$ be momentum given to a fermion of mass $m$. Set $\sigma^{\mu\nu}=i[\gamma^\mu,\gamma^\nu]/2$. Both external spinors obey the free Dirac equation. Acting with $\slashed p'$ to the left or $\slashed p$ to the right multiplies a spinor by $m$, so
+$$
+2m\,\bar u'\gamma^\mu u
+=\bar u'(\slashed p'\gamma^\mu+\gamma^\mu\slashed p)u
+=\bar u'[(p'+p)^\mu+i\sigma^{\mu\nu}q_\nu]u .
+$$
+The second equality follows by splitting each gamma product into its anticommutator (the metric) and its commutator (the spin tensor). In the vertex $F_1\gamma^\mu+F_2 i\sigma^{\mu\nu}q_\nu/(2m)$ this rewrites the convection term with coefficient $F_1$ and the spin term with coefficient $F_1+F_2$. A static, spatially uniform scalar potential couples to the total charge and fixes $F_1(0)=1$ once that charge has been factored out. A slowly varying vector potential couples the spatial spin term to the magnetic field, since multiplication by $i\mathbf q$ in momentum space is a spatial derivative and $\mathbf B=\nabla\times\mathbf A$.
+
+In the rest-frame Pauli limit the spin Hamiltonian is $-[e_f/(2m)][F_1(0)+F_2(0)]\,\boldsymbol\sigma\cdot\mathbf B$ for signed charge $e_f$. Compare with $-g[e_f/(2m)]\,\mathbf S\cdot\mathbf B$, where $\mathbf S=\boldsymbol\sigma/2$. Thus $g=2[F_1(0)+F_2(0)]$ and $(g-2)/2=F_2(0)$. Setting the loop coupling to zero returns $g=2$. It is legitimate to take the coefficient at $q^2=0$ even though the spin term has an explicit $q$: the measurement extracts the *linear response to the curl* before taking the long-wavelength limit.
+
+> [!intuition] Two experiments on the same vertex
+> A uniform electrostatic potential measures the intercept. A weak magnetic field measures a spatial derivative of the response. Charge normalisation can fix the first measurement while leaving a finite radiative correction in the second.
+
+The on-shell two-form-factor description here assumes a parity-preserving electromagnetic vertex. The one-loop parameter integral above uses the QED vertex projection as input. Higher-loop precision magnetic-moment calculations are outside this application.
+
 ## Hard emission and Higgs decays
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder chs. 6–7, 17, 19, 21 and projects; Schwartz on amplitudes and Higgs physics*

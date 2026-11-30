@@ -57,6 +57,23 @@ Use the basis $|0\rangle,|1\rangle$ and matrices $b=\left(\begin{smallmatrix}0&1
 
 For the causal test at a spacelike separation, the anticommutator of the free spinor field with its barred field is obtained by applying $i\slashed\partial+m$ to the scalar commutator function, up to a convention for its overall factor. This follows from the two spin sums. It vanishes spacelike because the scalar commutator vanishes throughout that region. Even local fermionic observables, such as conserved currents, are built from bilinears and commute at spacelike separation. Positive energy and a local observable algebra are both needed for the physical interpretation.
 
+### How does a negative-frequency mode give positive energy and opposite charge?
+
+<span class="scope-extra-book">extra · book</span> *Free Dirac Hamiltonian and its conserved phase charge*
+
+Put the field in a box so one label $s$ stands for one discrete momentum and spin. Normalise the one-particle spinors to one for this box calculation. The first-quantised Dirac Hamiltonian $h=-i\boldsymbol\alpha\cdot\nabla+\beta m$ has eigenvalues $+E_s$ and $-E_s$. The field expansion places an annihilator $b_s$ on the positive branch and a creator $d_s^\dagger$ on the negative branch. In $H=\int\psi^\dagger h\psi\,d^3x$, orthogonality removes cross terms between different eigenmodes. A single pair of modes contributes
+$$
+H_s=E_s b_s^\dagger b_s-E_s d_s d_s^\dagger .
+$$
+Apply the fermion algebra $d_sd_s^\dagger=1-d_s^\dagger d_s$. Subtracting the constant vacuum energy leaves $H_s^{\rm exc}=E_s(b_s^\dagger b_s+d_s^\dagger d_s)$. In particular $H_s^{\rm exc}d_s^\dagger|0\rangle=E_s d_s^\dagger|0\rangle$. If one tries the bosonic rule $dd^\dagger=1+d^\dagger d$ at this step, the excitation energy of the second branch has the wrong sign and repeatedly adding quanta would lower the energy without bound.
+
+The phase charge is a second measurement. With particle charge $q$, $Q=q\int\psi^\dagger\psi\,d^3x$. The identity operator between the spinors gives both branches the *same* sign before reordering. After subtracting the vacuum charge, $Q_s=q(b_s^\dagger b_s-d_s^\dagger d_s)$. Thus $d_s^\dagger|0\rangle$ has charge $-q$ at energy $+E_s$. The opposite signs for antiparticle energy and charge before the two reorderings come from the two operators being measured. Only the Hamiltonian contains the negative Dirac eigenvalue.
+
+> [!intuition] Count the change caused by preparing one state
+> Compare the vacuum and the state after one positron is prepared. Energy rises, and electric charge rises by $+e$ if the particle branch describes electrons of charge $-e$. Applying the same creator twice gives zero because $\{d_s^\dagger,d_s^\dagger\}=0$. A positron of another momentum can still be added.
+
+This is the free-spinor energy test. The general spin–statistics theorem for all local relativistic fields takes additional assumptions about the vacuum, positivity and Lorentz symmetry. Its axiomatic proof is outside this chapter.
+
 ## Photons and the gauge constraint
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder ch. 3; Schwartz chs. 8, 10–12*

@@ -34,6 +34,25 @@ With a complex scalar potential $V=-\mu^2|\phi|^2+\lambda|\phi|^4$ ($\mu^2,\lamb
 > [!intuition] Compare a valley of configurations with a family of descriptions
 > A global symmetry connects physically different vacuum orientations and permits low-energy waves of that orientation. In the gauge theory an orientation change can be compensated by the connection. The physical spectrum now contains the massive-vector polarisation instead.
 
+### Prove the massless-mode count and watch one direction become longitudinal
+
+<span class="scope-extra-book">extra · book</span> *Goldstone's argument for a smooth classical potential*
+
+Collect the real scalar components in a column $\varphi$. A continuous symmetry moves them infinitesimally by $\delta\varphi=\epsilon T\varphi$. Symmetry of the potential means its slope along this direction vanishes for *every* configuration: $\partial_i V\, (T\varphi)_i=0$. Differentiate with respect to $\varphi_j$ and evaluate at a stationary vacuum $v$. The product rule gives
+$$
+(\partial_j\partial_iV)_v(Tv)_i+(\partial_iV)_vT_{ij}=0 .
+$$
+The second term vanishes by stationarity. The Hessian in the first term is the mass-squared matrix for canonically normalised real fields, since it is the coefficient of the quadratic Taylor term. If $Tv\ne0$, it has a zero eigenvector. If $Tv=0$, the equation reads $0=0$ and predicts no new mode. Count independent tangent vectors, since different generators can point in the same direction. The proof applies at a stable vacuum in a relativistic scalar theory. A complete quantum Goldstone theorem uses current matrix elements as well.
+
+What changes if the symmetry is gauged? In the simple Abelian case take $\phi=(v+h)e^{i\pi/v}/\sqrt2$ and $D_\mu=\partial_\mu-igA_\mu$. Expanding the kinetic energy to quadratic order gives
+$$|D\phi|^2=\tfrac12(\partial h)^2+\tfrac12(\partial_\mu\pi-gvA_\mu)^2+\cdots .$$
+Under a local transformation $\pi\to\pi+v\alpha$ and $A_\mu\to A_\mu+\partial_\mu\alpha/g$. Define $B_\mu=A_\mu-\partial_\mu\pi/(gv)$. This combination is invariant and $F(B)=F(A)$ because mixed partials commute. The square becomes $g^2v^2B_\mu B^\mu/2$. For a free massive vector its equation is $\partial_\mu F^{\mu\nu}+g^2v^2B^\nu=0$. Taking a divergence enforces $\partial_\nu B^\nu=0$. In its rest frame this sets $B^0=0$, leaving three independent spatial polarisations. Originally we had two photon polarisations plus two real scalar components. Afterwards there are three vector polarisations and one radial scalar. All four degrees of freedom are accounted for.
+
+> [!intuition] How to recognise the surviving photon
+> Apply a proposed local generator to the electroweak vacuum. If it annihilates the vacuum, its gauge potential gets no quadratic term from $|DH|^2$. The neutral mixing matrix below performs this same test in components.
+
+The anomalous triangle coefficient used later is a quantum loop input. Charge sums test whether its gauge-breaking part cancels. Deriving that coefficient with a regulated chiral fermion measure is outside the scalar symmetry-breaking proof.
+
 ## Derive the electroweak masses
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder chs. 11, 19–21; Schwartz on electroweak interactions*

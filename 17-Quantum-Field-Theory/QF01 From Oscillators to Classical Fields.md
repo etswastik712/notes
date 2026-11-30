@@ -46,6 +46,25 @@ For one bead, its configuration $u$ picks out a point on a line. Its initial sta
 
 An action assigns a number to an entire history $u(x,t)$. When we change the history by $\epsilon h(x,t)$, $h$ is a variation in the candidate histories. There is a distinct physical operation after deriving the equation. Put in measured initial heights and velocities and evolve the field. This is why fixed comparisons at two times in the derivation can lead to equations used with data at a single time.
 
+### What lets us write down an action in the first place?
+
+<span class="scope-extra-book">extra · book</span> *Stationary action and the harmonic approximation*
+
+Imagine measuring the force on one bead by slowly displacing it from its unloaded equilibrium. For a smooth potential the measured force is $F(u)=-V'(u)$. Taylor's formula gives $V(u)=V(0)+V'(0)u+V''(0)u^2/2+\cdots$. Equilibrium sets the linear coefficient to zero. Stability requires positive curvature for a mode with a nonzero restoring force. Calling that curvature $k$ gives Hooke's law $F=-ku$ to first order. The discarded constant moves the zero of energy and has zero derivative. A force proportional to displacement therefore needs an equilibrium, a smooth energy and a small excursion. An unrestrained translation can have $k=0$.
+
+Why then use $L=m\dot u^2/2-V(u)$? In ordinary conservative mechanics its stationary paths obey the measured law of motion. Fix the initial and final positions and perturb any trial path by $\varepsilon h$. Its first-order change in action is
+$$
+\left.\frac{dS}{d\varepsilon}\right|_0
+=\int_{t_i}^{t_f}(m\dot u\dot h-V'(u)h)\,dt
+=[m\dot u h]_{t_i}^{t_f}-\int_{t_i}^{t_f}(m\ddot u+V'(u))h\,dt .
+$$
+The endpoints kill the first term. If the second integrand's coefficient were positive at some time it would be positive on a short interval there. Pick a positive smooth bump $h$ supported on that interval. The integral would then have a definite sign. Stationarity for *all* such bumps implies $m\ddot u=-V'(u)$. This little proof is what one repeats with a spacetime bump when the bead index becomes continuous.
+
+> [!intuition] Which spring knows where zero height is?
+> Lift both ends of an isolated bond by the same height. Its extension stays unchanged. Its energy can depend on $u_{j+1}-u_j$, while a spring tying one bead to the table can depend on $u_j$ itself. Squaring those two possible displacements produces, respectively, a gradient energy and an on-site energy. Only the latter makes a uniform translation oscillate. This experiment explains why a spatial derivative appears in the string model and why the next chapter can also have a term proportional to the field squared.
+
+**Physical input and scope.** Local nearest-neighbour coupling and conservative dynamics are modelling assumptions. Stationary action is a dynamical principle in the relativistic theory. The calculation proves its equivalence to Newton's law for the bead model. Deriving the tension of a particular real string from electronic bonding is outside the scope of classical field theory.
+
 ## From a chain to an action density
 
 <span class="scope-extra-book">extra · book</span> *Franklin §3.1–3.2; Avtar var.several-independent-variables*

@@ -46,6 +46,23 @@ For a free scalar Gaussian vacuum, the time-ordered product of four fields has s
 > [!pitfall] An external leg and an internal line have different jobs
 > The external particles are prepared or observed on shell. An internal line is the inverse quadratic kernel and carries a momentum determined by conservation or a loop variable. Applying an external on-shell condition to an internal propagator would erase essential momentum dependence.
 
+### Derive the optical theorem from ordinary probability conservation
+
+<span class="scope-extra-book">extra · book</span> *Peskin–Schroeder, unitarity of the scattering matrix*
+
+A forward scattering amplitude is a complex number. How could it know about events that fly out in every direction? Use normalised wave packets initially so that probabilities and inner products are finite. Set $S=1+iT$, where the identity means letting the incident state pass through unchanged. Expand $S^\dagger S=1$ directly:
+$$
+(1-iT^\dagger)(1+iT)=1+i(T-T^\dagger)+T^\dagger T=1 .
+$$
+Sandwich between the same incident state $|i\rangle$ and insert a complete set of final states in $T^\dagger T$. The result is $2\,\mathrm{Im}\langle i|T|i\rangle=\sum_f|\langle f|T|i\rangle|^2$. The left side contains the amplitude that interferes with the unchanged beam. The right side counts probability redistributed into all possible scattering channels. Choosing different bra and ket would give a different unitarity relation without this positive sum.
+
+In relativistic plane-wave normalisation strip off the common overall momentum delta function. Each final particle then carries the measure derived in [[QF04 Quantising the Free Scalar Field]], and their total momentum is fixed by a single delta function. Calling the resulting measure $d\Phi_f$ (including identical-state counting), we have $2\,\mathrm{Im}\,\mathcal M_{ii}=\sum_f\int d\Phi_f\,|\mathcal M_{fi}|^2$. To get the total cross section divide the right side by incident flux $4\sqrt{(p_1\cdot p_2)^2-m_1^2m_2^2}$. Thus a forward *amplitude* determines an integrated event rate. Squaring the forward amplitude would measure something else.
+
+> [!intuition] An order-by-order prediction before computing a loop
+> For a real contact coupling the leading elastic amplitude is real and proportional to $\lambda$. The probability on the right begins at $\lambda^2$. Thus the first imaginary forward correction has to appear at order $\lambda^2$. A loop can supply it when two intermediate particles can both be real and conserve four-momentum. Below their production threshold that particular contribution to the sum vanishes.
+
+Crossing, used elsewhere in the chapter, uses analytic continuation between physical regions. Unitarity alone gives the equality just proved. A general proof of crossing from field-theoretic analyticity is outside the scattering calculation here.
+
 ## Compute an observable in QED
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder chs. 4–5 and §§7.2–7.3; Schwartz chs. 5–7 and 13*

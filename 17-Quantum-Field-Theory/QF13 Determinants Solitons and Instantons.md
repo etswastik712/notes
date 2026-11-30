@@ -49,6 +49,19 @@ In spin basis $s=\pm1$, each diagonal entry of $T$ is $e^K$ and each off-diagona
 > [!derivation] Check the small-potential limit of a determinant ratio
 > With $U=\omega^2$ the ratio $\sinh(\omega T)/(\omega T)=1+(\omega T)^2/6+\cdots$. The leading determinant change is positive for a positive mass term. Every Dirichlet eigenvalue $n^2\pi^2/T^2+\omega^2$ also increases, so the sign is consistent with the independent eigenvalue route.
 
+### Prove the determinant rule on the same time lattice as the path integral
+
+<span class="scope-extra-book">extra · book</span> *One-dimensional Gel'fand–Yaglom construction with fixed endpoints*
+
+Break $[0,T]$ into $N+1$ equal spacings $a=T/(N+1)$. Fluctuations at the two ends vanish, leaving $N$ unknowns. The centred representation of $a^2L$ for $L=-d^2/d\tau^2+U$ is tridiagonal, with diagonal entries $b_j=2+a^2U(ja)$ and off-diagonals $-1$. Let $D_j$ be the determinant of the first $j$ rows and columns and use $D_0=1$. Directly $D_1=b_1$ and $D_2=b_1b_2-1$. Expanding along the last row at a general $j$ gives $D_j=b_jD_{j-1}-D_{j-2}$. The second term comes from selecting both off-diagonal neighbours in the determinant.
+
+Now start a *homogeneous* difference equation with $y_0=0$, $y_1=a$ and $y_{j+1}=b_j y_j-y_{j-1}$. This is the finite-difference form of $Ly=0$ with initial derivative one. Its first two values after $y_0$ are $a$ and $ab_1$. Induction using the determinant recurrence proves $y_{j+1}=aD_j$. Thus the full determinant can be read from the value of an initial-value solution at the *other* endpoint. Divide by the same lattice determinant for a reference potential $U_0$. Both the factor $a$ and the $a^{-2N}$ used to undo the rescaling cancel. For smooth potentials the difference solutions converge to the ODE solutions as $a\to0$. The ratio becomes $y(T)/y_0(T)$ provided the reference determinant is nonzero.
+
+> [!intuition] Why a zero at the far end matters
+> We already imposed zero displacement at the near end. If a nontrivial zero-eigenvalue solution also vanishes at the far end, it satisfies both fluctuation boundary conditions. That is precisely when the determinant must vanish. Along such a direction the Gaussian saddle integral needs a separate coordinate, as happens for translations of an instanton.
+
+This derivation establishes the ratio for these Dirichlet operators. Boundary conditions involving derivatives change the endpoint expression. General spectral regularisation for higher-dimensional operators is outside this argument.
+
 ## Static kinks and tunnelling trajectories
 
 <span class="scope-extra-book">extra · book</span> *IISER Pune QFT II; Schwartz ch. 14*

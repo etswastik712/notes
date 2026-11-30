@@ -123,6 +123,23 @@ Only data in the interval bounded by the two backward light rays can enter. Lowe
 > [!connection] The same transform and different eventual questions
 > The spatial transform is the one in [[Fourier and Laplace Transforms]]. The causal Green function answers how a field responds to a source. Quantum time ordering in [[QF04 Quantising the Free Scalar Field]] instead prepares a useful correlator for perturbation theory. Exam questions often change only the kernel while leaving the operator on the left side the same.
 
+### Why can a Fourier integral over all space still give a causal answer?
+
+<span class="scope-extra-beyond">extra · beyond</span> *Derivation of the causal support used above, in units with $c=1$*
+
+Pick the event where the detector switches on at $t=0$, $\mathbf x=0$. The Green function is the field of a unit impulse there. Integrating its wave equation across $t=0$ gives initial velocity $\delta^3(\mathbf x)$ and initial displacement zero. For each spatial momentum $k=|\mathbf k|$ the massless mode is consequently $\sin(kt)/k$ for $t>0$. All wavevectors occur because a point has no preferred spatial scale. To invert the transform choose the polar axis along $\mathbf x$. The angular integral is $2\pi\int_{-1}^1 e^{ikr u}du=4\pi\sin(kr)/(kr)$, where $r=|\mathbf x|$. Thus
+$$
+G_R(t,r)=\frac{\theta(t)}{2\pi^2r}\int_0^\infty \sin(kr)\sin(kt)\,dk .
+$$
+How can an integral of smooth waves give a sharp pulse? Insert a convergence factor $e^{-\varepsilon k}$. Twice the product of the sines is $\cos k(r-t)-\cos k(r+t)$. Each cosine integrates to $\varepsilon/(\varepsilon^2+s^2)$ at argument $s$. As $\varepsilon$ shrinks this peak has area $\pi$ and width of order $\varepsilon$. Against a smooth test function it tends to $\pi\delta(s)$. For $r,t>0$ only the peak at $t=r$ contributes. We recover $G_R=\delta(t-r)/(4\pi r)$. A finite source emits a delayed, spread-out signal obtained by integrating these responses at their individual travel times.
+
+What can we prove when $m>0$ without evaluating a harder transform? For a source-free real Klein–Gordon field define $e=(\dot\phi^2+|\nabla\phi|^2+m^2\phi^2)/2$ and $\mathbf j=-\dot\phi\nabla\phi$. Differentiation and the field equation give $\partial_t e+\nabla\cdot\mathbf j=0$. Moreover $|\mathbf j|\le e$ by $2ab\le a^2+b^2$. Integrate $e$ over a ball of shrinking radius $R-t$. Its energy changes at rate $-\oint(\mathbf j\cdot\mathbf n+e)dA\le0$. If the ball is initially empty of field and velocity, its energy starts at zero and stays zero. Applying this to the *difference* between two solutions proves they agree inside the shrinking ball when their initial data agree there. A disturbance outside cannot outrun the moving boundary. The proof also works for the massless field with the common initial field value fixed.
+
+> [!intuition] Look at what an observer can change
+> A sinusoidal Fourier component fills an entire room. Preparing a pulse changes many such components with correlated phases. A detector outside the causal cone receives their cancelling sum. The energy argument explains why giving the modes a mass can leave a signal behind the front while preserving the front speed.
+
+**Scope.** This is a domain-of-dependence proof for smooth finite-energy data and the free equation. The impulse formula uses distributions. Rigorous existence theory for rough nonlinear initial data is outside this chapter.
+
 ## Nonlinearity changes the modal story
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder §2.2–2.4; Schwartz ch. 3; Avtar Fourier transforms and Green functions*
