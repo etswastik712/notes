@@ -1,0 +1,119 @@
+---
+title: "NP02 Nuclear Binding and Nuclear Models"
+subject: nuclear-particle
+type: chapter
+chapter: 2
+part: "I · Nuclear and particle foundations"
+depth: "NPP I · final-year UG"
+scope: [extra-book, extra-beyond]
+by: [book, self-study]
+status: draft
+prereq: ["[[NP01 Scales Relativistic Kinematics and Thresholds]]","[[QM07 The Finite Square Well]]","[[QM15 Angular Momentum Addition and Identical Particles]]"]
+tags: [subject/nuclear-particle, type/chapter, extra/book, extra/beyond, src/book, status/draft]
+---
+# NP02 Nuclear Binding and Nuclear Models
+
+◀ [[NP01 Scales Relativistic Kinematics and Thresholds]] · [[Nuclear and Particle Physics - Course Map]] · [[NP03 Nuclear Decay and Reaction Rates]] ▶
+
+<span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span> · NPP I · final-year UG
+
+> [!syllabus] Self-study scope
+> - 🟡 **Extra · book:** Nuclear size, mass defects, separation energies, the liquid-drop and Fermi-gas models, shell closures and collective motion.
+> - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
+
+> [!key] After this chapter you can
+> - Compute binding and separation energies using consistent masses.
+> - Explain which observables distinguish bulk, single-particle and collective descriptions.
+> - Connect shell degeneracy to angular momentum and the Pauli principle.
+
+## Mass differences measure binding
+
+<span class="scope-extra-book">extra · book</span> *Krane `3.1–3.4 and chs. 4–5; Martin & Shaw, nuclear models*
+
+For proton number $Z$, neutron number $N$, and $A=Z+N$, nuclear binding is $B=(Zm_p+Nm_n-M_{\rm nuc})c^2$. With neutral atomic masses use $\big[ZM({}^{1}\mathrm H)+Nm_n-M_{\rm atom}\big]c^2$ at ordinary nuclear precision. Electron rest masses cancel. Atomic binding differences can matter for precision spectroscopy and low-$Q$ transitions. The last neutron costs $S_n=B(Z,N)-B(Z,N-1)$ to remove. It can be weakly held even when the average $B/A$ is substantial.
+
+> [!intuition] Average price and marginal price are different
+> If the whole nucleus separates into free particles, the energy cost is $B$. If only the last neutron leaves, the other nucleons remain bound. The difference between the two neighbouring nuclei gives the cost of that single change.
+
+> [!example] Why the deuteron is lightly bound · 🔵 Extra beyond
+> Atomic isotope masses $1.007825\,\mathrm u$ for hydrogen and $2.014102\,\mathrm u$ for deuterium, with $m_n=1.008665\,\mathrm u$, give a mass defect $0.002388\,\mathrm u$. At $931.494\,\mathrm{MeV/u}$ this gives $B\simeq2.225\,\mathrm{MeV}$ and $B/A\simeq1.11\,\mathrm{MeV}$. The deuteron has only one neutron, so its neutron separation energy equals its total binding energy.
+
+The approximate radii $R=r_0A^{1/3}$ with $r_0\simeq1.2\,\mathrm{fm}$ imply nearly constant interior density. For a uniform sphere $R$ is its outer radius, and $r_{\rm rms}=\sqrt{3/5}R$ by radial integration. Real charge densities are diffuse. The short-range effective interaction among colour-neutral nucleons and quantum saturation motivate bulk models. Low-energy nuclear forces depend on spin and isospin and include tensor and many-body components. The deuteron is predominantly an $S$ wave with a smaller $D$ component indicating tensor coupling.
+
+## Liquid-drop and Fermi-gas estimates
+
+<span class="scope-extra-book">extra · book</span> *Krane `3.1–3.4 and chs. 4–5; Martin & Shaw, nuclear models*
+
+The [[Semi-Empirical Mass Formula]] organises binding by scaling:
+$$
+B=a_v A-a_s A^{2/3}-a_c\frac{Z(Z-1)}{A^{1/3}}
+-a_a\frac{(N-Z)^2}{A}+\delta .
+$$
+The volume term counts short-range binding neighbours, and the surface term corrects missing neighbours. Coulomb costs rise approximately as charge squared over radius. With separate Fermi seas for protons and neutrons, pushing the two densities apart raises the total kinetic energy, since the Fermi kinetic energy density scales as $n^{5/3}$. Expanding around $N=Z$ yields a quadratic asymmetry contribution. Interactions also affect its coefficient. Pairing increases binding for even–even nuclei, decreases it for odd–odd nuclei, and a simple fit sets $\delta=0$ for odd $A$.
+
+At fixed $A$, ignore pairing and replace $Z(Z-1)$ with $Z^2$. Maximising $B$ gives $Z_\star=A/[2+a_c A^{2/3}/(2a_a)]$. Repulsion shifts the valley toward neutron-rich heavy nuclei. For a precise beta-stability line include the proton–neutron mass difference and pairing, and compare actual adjacent masses.
+
+> [!example] A valley estimate · 🔵 Extra beyond
+> For $A=120$, $a_c=0.71\,\mathrm{MeV}$ and $a_a=23\,\mathrm{MeV}$, the formula gives $Z_\star\simeq50.5$. The decimal locates a smooth optimum. Allowed nuclei have integer $Z$ and their measured masses reveal structure at the scale where the fit is smoothed over.
+
+![[fig_np02_binding.png|680]]
+*The semi-empirical terms produce a broad maximum in binding per nucleon. The curves evaluate a model, with shell and pairing corrections omitted here.*
+
+## Shells, spin–orbit splitting and collective evidence
+
+<span class="scope-extra-book">extra · book</span> *Krane `3.1–3.4 and chs. 4–5; Martin & Shaw, nuclear models*
+
+In a mean field, each proton or neutron occupies a state labelled by orbital angular momentum $\ell$ and total $j=\ell\pm\frac12$. There are $2j+1$ values of $m_j$ for one type of nucleon. A strong nuclear spin–orbit term changes the shell order. Since
+$$
+\frac{\mathbf L\cdot\mathbf S}{\hbar^2}
+=\frac{j(j+1)-\ell(\ell+1)-3/4}{2},
+$$
+its eigenvalues are $\ell/2$ and $-(\ell+1)/2$. An effective coefficient with the nuclear sign lowers the aligned $j=\ell+1/2$ partner. Filling shells accounts for magic numbers $2,8,20,28,50,82,126$ in their familiar stability regions. This is an approximate pattern that can change far from stability. Closed shells tend to be unusually stable and harder to excite. In an odd-$A$ nucleus near a closure, one unpaired nucleon often predicts the ground-state $J^\pi$. Three magnetic substates of an orbital $\ell=1$ become six once spin is included, split into $j=3/2$ (four) and $j=1/2$ (two).
+
+> [!intuition] Read a spectrum before you choose a model
+> A smooth curve across many nuclides tests a bulk expression. An abrupt change across one neutron number tests shell occupancy. A sequence of low-lying levels with nearly fixed spacing in $J(J+1)$ often tests collective rotation of a deformed shape.
+
+A rotational band of a simple even–even deformed rotor has $E_J-E_0=\hbar^2J(J+1)/(2\mathcal I)$ for $J=0,2,4,\ldots$. Therefore $E_{4^+}/E_{2^+}=10/3$ when energies are measured from the ground state. A simple quadrupole vibrator instead gives roughly twice the first phonon energy for the two-phonon multiplet. Electromagnetic moments and transition strengths provide further tests of deformation and model limitations.
+
+## Map of this chapter
+
+<span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
+
+~~~mermaid
+flowchart LR
+  A["Masses and radii"] --> B["Bulk binding"]
+  A --> C["Separation-energy gaps"]
+  C --> D["Shell closures"]
+  E["Spectra and transitions"] --> F["Collective motion"]
+  B --> G["Reaction energetics"]
+  D --> G
+~~~
+
+## Summary
+
+<span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
+
+> [!summary]
+> Binding is a mass defect and separation energies are neighbouring differences. Liquid-drop terms track size, charge and asymmetry. Shell occupancies explain local gaps and spins. Collective motion leaves its own signature in rotational and vibrational spectra.
+
+## Practice
+
+<span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
+
+1. $B(Z,N)=125\,\mathrm{MeV}$ and $B(Z,N-1)=118\,\mathrm{MeV}$. Find $S_n$.
+2. An odd nucleon occupies a $d_{5/2}$ level outside a spin-zero positive-parity core. Predict $J^\pi$.
+3. An ideal even–even rotor has $E_{2^+}=0.10\,\mathrm{MeV}$. Predict $E_{4^+}$.
+
+> [!example]- Solutions
+> 1. $7\,\mathrm{MeV}$.
+> 2. $5/2^+$ because $\ell=2$ and the core contributes $0^+$.
+> 3. $(10/3)0.10=0.333\,\mathrm{MeV}$.
+
+## Provenance
+
+<span class="scope-extra-book">extra · book</span> *Reading and derivation references*
+
+- [[Kenneth S. Krane - Introductory Nuclear Physics (1988).pdf|Krane]], chs. 3–5, nuclear properties, the two-nucleon interaction and structure models.
+- [[Brian Robert Martin, Graham Shaw - Nuclear and Particle Physics - An Introduction (2019).pdf|Martin & Shaw]], nuclear properties and nuclear models.
+- [[physics/mathematical-physics/books/avtar-mathematical-methods/groups-and-representations/lie.pdf#page=26|Avtar, Addition of angular momenta (group.clebsch-gordan), PDF p. 26]].
+

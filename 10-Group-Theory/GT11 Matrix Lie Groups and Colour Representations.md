@@ -1,0 +1,94 @@
+---
+title: "GT11 Matrix Lie Groups and Colour Representations"
+subject: group-theory
+type: chapter
+chapter: 11
+part: "II · Continuous symmetry"
+depth: "Prerequisite · final-year UG to PG"
+scope: [extra-book, extra-beyond]
+by: [book, self-study]
+status: draft
+prereq: ["[[GT10 Symmetry Representations and Characters]]","[[DM11 The Lie Algebra of a Lie Group]]"]
+tags: [subject/group-theory, type/chapter, extra/book, extra/beyond, src/book, status/draft]
+---
+# GT11 Matrix Lie Groups and Colour Representations
+
+◀ [[GT10 Symmetry Representations and Characters]] · [[Group Theory - Course Map]]
+
+<span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span> · Prerequisite · final-year UG to PG
+
+> [!syllabus] Self-study scope
+> - 🟡 **Extra · book:** Matrix Lie groups and algebras, SU(2), SU(3), fundamental and adjoint representations, Casimirs and singlets.
+> - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
+
+> [!key] After this chapter you can
+> - Connect unitary matrices to infinitesimal generators.
+> - Decompose the colour products that occur in quark models.
+
+## From transformations to generators
+
+<span class="scope-extra-book">extra · book</span> *Hall `1, 3–5; Avtar group.lie-groups-algebras and group.casimir-operators*
+
+For $U\in SU(N)$ require $U^\dagger U=I$ and $\det U=1$. Set $U(t)=I+itT+O(t^2)$. From unitarity, $T^\dagger=T$. From the determinant derivative, $\operatorname{tr}T=0$. There are $N^2-1$ real parameters in a traceless Hermitian matrix. Mathematicians use the anti-Hermitian tangent $iT$ while physicists often call $T$ the generator. For a chosen Hermitian basis write $[T^a,T^b]=if^{abc}T^c$ and $\operatorname{tr}(T^aT^b)=\delta^{ab}/2$ in the fundamental representation.
+
+> [!intuition] The algebra records what infinitesimal order matters
+> Move a tiny step along each of two group directions, then undo each in the same order. The leading remainder has order $st$ and is proportional to the commutator. Commuting directions leave no such remainder.
+
+A [[Lie Algebra Representation]] respects this bracket. In SU(2), $T^a=\sigma^a/2$. The rotation group of ordinary three-space is covered twice by SU(2). The matrices $\pm U$ act identically on $\mathbf r\cdot\boldsymbol\sigma$ by conjugation. Spinors themselves respond to $U$ rather than to that conjugation. At angle $2\pi$, a spin-$\tfrac12$ spinor picks up $-1$.
+
+> [!example] Dimensions · 🔵 Extra beyond
+> SU(2) has three generators while SU(3) has eight. A colour quark lives in a three-dimensional representation although the Lie algebra of the group has dimension eight.
+
+## Products, singlets and colour factors
+
+<span class="scope-extra-book">extra · book</span> *Hall `1, 3–5; Avtar group.lie-groups-algebras and group.casimir-operators*
+
+The conjugate representation acts as $U^*$ on conjugate vectors, with Hermitian generators $-T^{a*}$. Identify $V\otimes V^*$ with matrices $M$ transforming as $UMU^\dagger$. Split $M=(\operatorname{tr}M)I/N+[M-(\operatorname{tr}M)I/N]$. This gives $3\otimes\bar3=1\oplus8$ in SU(3). The adjoint is the action on its algebra by conjugation. Three fundamentals have an invariant totally antisymmetric tensor $\epsilon_{ijk}$, since its transform is multiplied by $\det U=1$. Two fundamentals decompose into $\bar3\oplus6$ by antisymmetrising or symmetrising.
+
+The quadratic Casimir $T^aT^a=C_R I$ on an irreducible representation $R$. It commutes with every generator because the commutator contracts antisymmetric structure constants with a symmetric product. In the fundamental, taking a trace gives $C_F=(N^2-1)/(2N)$, hence $4/3$ in SU(3). For the adjoint $C_A=N$ in this normalisation.
+
+> [!example] One operator compares two channels · 🔵 Extra beyond
+> On two constituents, $2T_1\cdot T_2=C_{\rm total}-C_1-C_2$. For a quark and antiquark, a singlet gives $T_1\cdot T_2=-4/3$, whereas an octet gives $(3-8/3)/2=1/6$. This is the group factor behind the short-distance potentials in [[QF11 QCD and Colour Dynamics]].
+
+
+![[fig_gt11_colour.png|650]]
+*Colour products for a quark and antiquark split into a singlet and an octet.*
+
+## Map of this chapter
+
+<span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
+
+~~~mermaid
+flowchart LR
+  A["Matrix groups"] -->
+  B["Generators"] -->
+  C["Tensor products"] -->
+  D["Singlets and invariant operators"]
+~~~
+
+## Summary
+
+<span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
+
+> [!summary]
+> The group composes finite transformations. The algebra describes their tangents and commutators. Fundamental, conjugate and adjoint representations describe different actions of the same group.
+
+## Practice
+
+<span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
+
+1. How many generators does SU(4) have?
+2. Why does the singlet in $V\otimes V^*$ correspond to the identity?
+
+> [!example]- Solutions
+> 1. $4^2-1=15$.
+> 2. It commutes with all group matrices under $M\mapsto U M U^\dagger$.
+
+## Provenance
+
+<span class="scope-extra-book">extra · book</span> *Reading and derivation references*
+
+- [[Brian C. Hall - Lie Groups, Lie Algebras, and Representations (2015).pdf|Hall]], chs. 1, 3–5, matrix groups, Lie algebras and representations.
+- [[physics/mathematical-physics/books/avtar-mathematical-methods/groups-and-representations/lie.pdf#page=3|Avtar handbook, Matrix Lie groups and Lie algebras (group.lie-groups-algebras), PDF p. 3]]
+- [[physics/mathematical-physics/books/avtar-mathematical-methods/groups-and-representations/lie.pdf#page=68|Avtar handbook, Casimir operators (group.casimir-operators), PDF p. 68]]
+
