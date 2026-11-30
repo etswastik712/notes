@@ -106,6 +106,19 @@ flowchart LR
 > 1. $1/\sqrt2$.
 > 2. Each moves the system to the other minimum; the next event must start there.
 
+### Guided problem · Use the energy bound to classify a kink and an instanton
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
+
+Set $\lambda=2,v=1$ in the double-well example. Find the spatial derivative at the centre of the kink and check its energy by integrating its profile. Then estimate the effect on tunnelling of changing the action in units of $\hbar$ from 4 to 6.
+
+> [!derivation]- Worked solution
+> 1. The kink shape is $\tanh(x-x_0)$, so its derivative at the centre is one. It solves $\phi'=1-\phi^2$. Along this solution the gradient energy and potential energy are equal, and their sum is $\operatorname{sech}^4(x-x_0)$.
+> 2. Substitute $y=\tanh(x-x_0)$ so $dy=(1-y^2)dx$. The integral of $\operatorname{sech}^4$ becomes $\int_{-1}^{1}(1-y^2)dy=4/3$, agreeing with the endpoint bound. Translating $x_0$ leaves the energy unchanged.
+> 3. For an imaginary-time trajectory, the leading amplitude instead contains $\exp(-S_0/\hbar)$. Increasing $S_0/\hbar$ by two reduces the leading amplitude factor by $e^{-2}\simeq0.135$, provided changes to determinant prefactors are treated separately. Approximations that compare amplitudes to probabilities must square only after choosing the physical process.
+>
+> **Final check.** The same shape formula can describe a static spatial profile or a Euclidean trajectory. Its role in the calculation follows from which coordinate it depends on and which boundary data are fixed.
+
 ## Provenance
 
 <span class="scope-extra-book">extra · book</span> *Reading and derivation references*

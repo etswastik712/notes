@@ -136,6 +136,19 @@ flowchart LR
 > 1. $r\gg 2M$ in geometrised units and away from large velocities for a Newtonian orbit approximation.
 > 2. $3M$ in geometrised units. It is unstable.
 
+### Guided problem · Recover the energy and angular momentum of the ISCO
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
+
+Find $E$ and $\ell$ for the marginal circular orbit of a massive test particle around a nonrotating body. Compute its angular frequency in the time coordinate measured at infinity. State the physical regime in which a central object actually exposes this orbit.
+
+> [!derivation]- Worked solution
+> 1. At $r=6M$, $\ell^2=Mr^2/(r-3M)=12M^2$. With no radial motion $E^2=f(1+\ell^2/r^2)=(2/3)(4/3)=8/9$. So $E=\sqrt{8/9}$ per unit rest mass.
+> 2. Calculate $d\phi/dt=(\ell/r^2)/(E/f)=f\ell/(Er^2)$. Substituting the circular-orbit formulas gives $\sqrt{M/r^3}$. At $r=6M$ this is $1/(6\sqrt6 M)$ in geometrised units. Using SI time replaces $M$ in the denominator by $GM_{\rm SI}/c^3$.
+> 3. A rotating body or material structure changes the application. For a spherical star with surface radius exceeding $6M$, the formal Schwarzschild ISCO is inside matter, where the exterior metric does not apply. A black hole has a vacuum exterior down to $2M$ in the idealised nonrotating model.
+>
+> **Final check.** The orbital frequency result uses asymptotic coordinate time, while $E$ comes from a conserved energy per unit rest mass. Neither alone is the reading of an arbitrary local observer at that radius.
+
 ## Provenance
 
 <span class="scope-extra-book">extra · book</span> *Reading and derivation references*

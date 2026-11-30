@@ -101,6 +101,18 @@ In a uniform magnetic field, curvature measures charge times field divided by tr
 > [!connection] Experimental layers carried forward
 > [[NP06 QCD Phenomenology and Partons]] interprets patterns at large momentum transfer, where more final states can contribute than an elastic form factor alone describes. [[NP08 The Standard Model in Measurements]] carries the same acceptance and counting issues to resonance channels.
 
+## Separate charge and magnetisation for a spin-half target
+
+<span class="scope-extra-book">extra · book</span> *Griffiths §8.2; Martin & Shaw on elastic lepton scattering*
+
+For an on-shell spin-half target, current conservation, Lorentz covariance and parity permit a Dirac form factor $F_1(Q^2)$ and a Pauli form factor $F_2(Q^2)$ of the same two tensor structures used in [[QF14 Radiative and Collider Calculations]]. For spacelike $Q^2$, use $\tau=Q^2/(4M^2)$, $G_E=F_1-\tau F_2$ and $G_M=F_1+F_2$. In the one-photon-exchange, negligible lepton mass approximation, define $\varepsilon=[1+2(1+\tau)\tan^2(\theta/2)]^{-1}$. With a conventional kinematic normalisation, the reduced unpolarised cross section is $\sigma_R=\varepsilon G_E^2+\tau G_M^2$. At fixed $Q^2$, varying beam energy and angle changes $\varepsilon$. The line slope measures $G_E^2$ and the intercept measures $\tau G_M^2$. A single bin cannot determine both terms independently.
+
+> [!example] Fit a reduced two-point example · 🔵 Extra beyond
+> An idealised fixed-$Q^2$ scan gives $\sigma_R=0.50$ at $\varepsilon=0.25$ and $0.70$ at $\varepsilon=0.75$. Its slope is $0.40$ and intercept $0.40$. If $\tau=0.20$, then $G_E^2=0.40$ and $G_M^2=2.0$. Squared form factors do not settle the individual signs by themselves. Precision analyses account for radiative effects and the validity of the one-photon approximation.
+
+> [!intuition] Vary how the probe weights two contributions
+> Holding $Q^2$ fixed makes the form factors constant in the scan. Changing the kinematic coefficient weights electric and magnetic components differently. This is the same logic as finding a line’s slope and intercept from repeated observations, rather than assigning one measurement to one source.
+
 ## Map of this chapter
 
 <span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
@@ -129,6 +141,19 @@ flowchart LR
 > [!example]- Solutions
 > 1. One.
 > 2. It grows like $\theta^{-4}$ in the ideal unscreened model.
+
+### Guided problem · Carry raw counts through a correction and a model comparison
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
+
+Two angular bins have equal luminosity and solid angle. After backgrounds they contain $180$ and $80$ events, with efficiencies $0.90$ and $0.50$ respectively. The point-target model predicts cross sections with ratio $2.00$ for bin 1 to bin 2. Find the efficiency-corrected ratio and infer the relative squared form factor if that is the only available correction to the model.
+
+> [!derivation]- Worked solution
+> 1. Correct each yield separately to get $180/0.90=200$ and $80/0.50=160$. Equal luminosity and solid angle cancel in the ratio, which is $1.25$. The raw ratio would have been $2.25$.
+> 2. If factorisation into point response and $|F|^2$ is valid, the squared-form-factor ratio is $1.25/2.00=0.625$. At fixed kinematics a weaker rate can reflect finite spatial extent even when the point model predicts the opposite ordering.
+> 3. These two bins constrain a ratio, not the absolute radii without a form-factor model and momentum calibration. A resolution correction can move events between them if the scattering distribution rises sharply forward. Use the likelihood or a response map when those effects are appreciable.
+>
+> **Final check.** Efficiency enters the exposure, so divide by it. Multiplying by it would further suppress the bin with the less complete reconstruction.
 
 ## Provenance
 

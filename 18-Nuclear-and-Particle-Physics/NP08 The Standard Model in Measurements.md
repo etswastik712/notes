@@ -105,6 +105,19 @@ flowchart LR
 > 1. $T_3=-1/2$ gives $Q=-1$.
 > 2. The invisible channel contributes to total width even when its products leave the detector unseen.
 
+### Guided problem · Look for a hidden channel through an observable ratio
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
+
+A toy scalar has partial widths $\Gamma_A=1$, $\Gamma_B=3$ and no other modes. Its production and efficiencies stay fixed. Now add an invisible width $\Gamma_{\rm inv}=4$ without changing either visible partial width. Find the change in the two visible yields and the ratio $A/B$.
+
+> [!derivation]- Worked solution
+> 1. Initially $\Gamma_{\rm total}=4$ and the branches are $1/4$ and $3/4$. With the added channel, $\Gamma_{\rm total}=8$, the visible branches are $1/8$ and $3/8$ and the invisible branch is $1/2$.
+> 2. With fixed production and efficiency each visible yield is halved. Their efficiency-corrected ratio stays $\Gamma_A/\Gamma_B=1/3$. A ratio among visible channels cannot identify the added width under these assumptions. An absolute normalisation or an independent width-sensitive observable can.
+> 3. A coupling change could also affect production or both visible widths. Real inference uses independent channels to distinguish these possibilities. Line shapes must be modelled with interference and detector resolution when those are important.
+>
+> **Final check.** Branching fractions including unseen channels still sum to one. This is why invisible width can alter visible rates without changing how they divide among themselves.
+
 ## Provenance
 
 <span class="scope-extra-book">extra · book</span> *Reading and derivation references*

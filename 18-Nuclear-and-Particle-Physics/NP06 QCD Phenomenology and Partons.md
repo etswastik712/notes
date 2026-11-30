@@ -92,6 +92,22 @@ Quark and gluon jets are objects reconstructed from many hadrons. An observable 
 > [!connection] Which QFT simplification was used?
 > [[QF06 Perturbation Theory and QED Scattering]] gives the underlying annihilation rate. [[QF11 QCD and Colour Dynamics]] fixes the scale dependence of the coupling. [[QF14 Radiative and Collider Calculations]] shows how an endpoint subtraction turns a singular real splitting factor into a useful contribution to an inclusive calculation.
 
+## Connect parton fractions to a measured hadron-collider final state
+
+<span class="scope-extra-book">extra · book</span> *Peskin–Schroeder §17.4*
+
+For a leading-order lepton pair produced with negligible transverse momentum in a symmetric hadron collider, approximate incoming parton momenta by fractions $x_1,x_2$ of beam momenta. Their invariant is $\hat s=x_1x_2 s$. A pair of mass $M$ then satisfies $x_1x_2=M^2/s$. Its rapidity $y=\tfrac12\ln[(E+p_z)/(E-p_z)]$ gives $x_1/x_2=e^{2y}$, because the plus and minus light-cone components are proportional to $x_1$ and $x_2$. Solve
+$$
+x_{1,2}=\frac{M}{\sqrt s}\,e^{\pm y}.
+$$
+This formula selects which momentum fractions an observed bin tests. In an event with hard additional radiation, the pair no longer carries the entire partonic invariant. Then the relation changes and the prediction must include the additional phase space.
+
+> [!example] The same mass can probe unequal momentum fractions · 🔵 Extra beyond
+> For $M=100$ GeV and $\sqrt s=10\,000$ GeV, at central rapidity the leading estimate is $x_1=x_2=0.01$. At $y=2$, it becomes about $0.0739$ and $0.00135$. The invariant $x_1x_2$ stays $10^{-4}$. Binning in rapidity therefore changes which parts of the PDFs matter without changing the pair mass.
+
+> [!intuition] A forward pair inherits a mismatch between the beams' partons
+> The beams carry equal hadron energies, but their participating constituents rarely carry equal fractions. Raising one fraction while lowering the other can shift the pair along the beam at fixed invariant mass.
+
 ## Map of this chapter
 
 <span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
@@ -120,6 +136,19 @@ flowchart LR
 > [!example]- Solutions
 > 1. $\int_0^1(u-\bar u)dx=2$.
 > 2. Unresolved soft emission or collinear splitting should leave the observable continuously unchanged.
+
+### Guided problem · Check an $x_B$ assignment against the final-state mass
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
+
+A table lists two events with $Q^2=4\,\mathrm{GeV^2}$. The first has $x_B=1$, the second $x_B=0.2$. With nucleon mass near $0.94$ GeV, find the permitted invariant masses and decide which event could be elastic.
+
+> [!derivation]- Worked solution
+> 1. Use $W^2=M^2+Q^2(1/x_B-1)$. The first event gives $W=M$. It can correspond to elastic scattering on the stated target, subject to detector smearing and selection.
+> 2. The second has $1/x_B-1=4$, so $W^2=0.94^2+16\simeq16.88\,\mathrm{GeV^2}$ and $W\simeq4.11$ GeV. Multiple hadrons can share the final energy. An elastic form-factor prediction alone is incomplete in this kinematic region.
+> 3. Both points have the same nominal spacelike resolution $Q^2$. The difference comes from energy transfer and available hadronic invariant mass. Classify the regime using both variables instead of treating every high-$Q^2$ event as deep inelastic.
+>
+> **Final check.** The algebra recovers $W=M$ exactly on the $x_B=1$ curve for this definition of Bjorken $x$.
 
 ## Provenance
 

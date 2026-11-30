@@ -109,6 +109,19 @@ flowchart LR
 > 1. $\nabla_\lambda g_{\mu\nu}=0$.
 > 2. It is $-r$ in this chart, though the curvature vanishes.
 
+### Guided problem · Check a flat connection in a non-Cartesian chart
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
+
+For $ds^2=dr^2+r^2d\theta^2$ on a punctured plane, find $\Gamma^\theta_{r\theta}$ and compute $R^r{}_{\theta r\theta}$. State which step fails if you try to use the same coordinate formula directly at the origin.
+
+> [!derivation]- Worked solution
+> 1. The inverse metric entries are $1$ and $r^{-2}$. The only derivative of a metric entry is $\partial_r g_{\theta\theta}=2r$. Thus $\Gamma^\theta_{r\theta}=\tfrac12r^{-2}(2r)=1/r$ and $\Gamma^r_{\theta\theta}=-r$.
+> 2. The relevant derivative term is $\partial_r\Gamma^r_{\theta\theta}=-1$. The product term contributes $-\Gamma^r_{\theta\theta}\Gamma^\theta_{r\theta}=+1$. Their sum is zero. A nonzero connection coefficient can therefore coexist with flat geometry.
+> 3. At $r=0$ the chart Jacobian vanishes and the angular coordinate loses its meaning. One cannot invert its metric component matrix there. Returning to Cartesian coordinates establishes regularity of the underlying plane.
+>
+> **Final check.** The coordinate cancellation and the Cartesian calculation agree on the tensor even though the connection coefficients differ.
+
 ## Provenance
 
 <span class="scope-extra-book">extra · book</span> *Reading and derivation references*

@@ -119,6 +119,19 @@ flowchart LR
 > 1. $\tau=1/5=0.20\,\mathrm s$ and branch $2/5=0.40$.
 > 2. $Q=-5$ MeV. Fixed-target recoil generally raises the actual lab kinetic threshold above $5$ MeV.
 
+### Guided problem · Get an allowed nuclear transition and a useful lifetime
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
+
+A toy excited $2^+$ level decays to a $0^+$ ground state. An internal-conversion electron is emitted in one quarter as many decays as gamma photons of that transition, and the level's half-life is $2.0$ ns. Assume there are no other branches. Find the photon multipole and the two partial rates.
+
+> [!derivation]- Worked solution
+> 1. Angular momentum conservation allows only $L=2$ and the even parity change selects electric quadrupole E2. Internal conversion provides a different way to transfer the same nuclear excitation energy.
+> 2. The total rate is $\ln2/(2.0\times10^{-9}\mathrm s)=3.47\times10^8\,\mathrm{s^{-1}}$. If the conversion rate is $0.25\lambda_\gamma$, solve $1.25\lambda_\gamma=\lambda$. This gives $\lambda_\gamma\simeq2.77\times10^8$ and $\lambda_{\rm conv}\simeq0.693\times10^8\,\mathrm{s^{-1}}$.
+> 3. A photon count estimates only the radiative partial rate after correcting the observing efficiency. A rate inferred from the total lifetime without accounting for conversion would overstate the reduced E2 radiation strength.
+>
+> **Final check.** The two partial rates must add to the total and the photon branch is $0.80$.
+
 ## Provenance
 
 <span class="scope-extra-book">extra · book</span> *Reading and derivation references*

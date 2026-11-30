@@ -80,6 +80,18 @@ Let $U=I+ig\theta^aT^a+O(\theta^2)$ in the matter convention used above. The gau
 > [!connection] Compare the two kinds of curvature directly
 > [[DM19 Metrics Connections and Curvature]] measures transport around a loop in tangent spaces. Here the loop acts in an internal representation with a different connection and source. [[QF11 QCD and Colour Dynamics]] specifies the internal representation and turns its matrix algebra into measurable colour factors.
 
+## Derive the sourced Yang–Mills equation
+
+<span class="scope-extra-book">extra · book</span> *Peskin–Schroeder §§15.2, 16.1*
+
+Vary $F_{\mu\nu}$ using $D_\mu^{\rm adj}X=\partial_\mu X-ig[A_\mu,X]$. The change is $\delta F_{\mu\nu}=D_\mu^{\rm adj}\delta A_\nu-D_\nu^{\rm adj}\delta A_\mu$. In the action density $-\tfrac12\operatorname{tr}F^2$, antisymmetry and trace cyclicity combine the two terms. Integrate the derivative and commutator by parts *inside the trace*, producing $2\operatorname{tr}[(D_\mu F^{\mu\nu})\delta A_\nu]$. Defining $J^\nu$ by matter variation $-2\operatorname{tr}(J^\nu\delta A_\nu)$ gives the convention $D_\mu F^{\mu\nu}=J^\nu$. The sign of a component current depends on the chosen matter-coupling convention. Under a gauge transformation both sides rotate adjointly.
+
+> [!derivation] Check covariant conservation without choosing a gauge
+> Apply $D_\nu$ to the field equation. Because $F^{\mu\nu}$ is antisymmetric, $D_\nu D_\mu F^{\mu\nu}=\tfrac12[D_\nu,D_\mu]F^{\mu\nu}$. The commutator is proportional to $[F_{\nu\mu},F^{\mu\nu}]$ with the summed indices, which vanishes in Cartesian coordinates using a diagonal metric, and therefore tensorially. Thus $D_\nu J^\nu=0$. The right side need not have zero componentwise ordinary divergence. Gauge fields can exchange colour with matter, and the full statement is covariant.
+
+> [!intuition] Rotate the internal measuring axes as you compare neighbouring currents
+> Saying a colour current is conserved requires indicating how you compare its components at different events. The connection supplies that comparison. A physical gauge-invariant result can be extracted after the gauge-dependent pieces are assembled.
+
 ## Map of this chapter
 
 <span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*

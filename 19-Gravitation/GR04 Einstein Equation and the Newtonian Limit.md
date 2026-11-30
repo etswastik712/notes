@@ -120,6 +120,19 @@ flowchart LR
 > 1. The Ricci tensor $R_{\mu\nu}$.
 > 2. $T_{\mu\nu}^{\Lambda}=-(\Lambda c^4/8\pi G)g_{\mu\nu}$.
 
+### Guided problem · Check a fluid source against the acceleration equation
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
+
+Take two homogeneous models at the same $\epsilon$, one dust and one radiation, with $\Lambda=0$. Use the stress–energy tensors to compare $R_{\hat0\hat0}$, $R$ and the FLRW acceleration. Explain what each contraction can tell you.
+
+> [!derivation]- Worked solution
+> 1. Dust has $p=0$, hence $T=-\epsilon$ and $R=8\pi G\epsilon/c^4$. Radiation has $p=\epsilon/3$, hence $T=0$ and $R=0$. A vanishing Ricci scalar says the trace vanishes, while a different contraction can still measure curvature.
+> 2. Trace reversal gives $R_{\hat0\hat0}=4\pi G(\epsilon+3p)/c^4$. This is $4\pi G\epsilon/c^4$ for dust and twice that for radiation. Each spatial direction of an isotropic fluid supplies one pressure term to the trace. The pressure contribution matters even when observers share a rest frame.
+> 3. The acceleration in FLRW is $-4\pi G(\epsilon+3p)/(3c^2)$ for $\Lambda=0$. Thus radiation gives twice the instantaneous deceleration at the same density. That comparison is instantaneous, since during expansion radiation and dust dilute at different rates.
+>
+> **Final check.** The result is consistent with [[GR06 FLRW Geometry and Cosmological Expansion]] and shows why $\nabla^2\Phi=4\pi G\rho$ requires nonrelativistic pressure.
+
 ## Provenance
 
 <span class="scope-extra-book">extra · book</span> *Reading and derivation references*

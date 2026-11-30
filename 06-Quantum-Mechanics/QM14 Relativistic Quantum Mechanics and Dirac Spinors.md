@@ -115,6 +115,19 @@ flowchart LR
 > 1. $\pm m$ in Dirac theory, each twice for a massive free spinor.
 > 2. It couples left- and right-handed components.
 
+### Guided problem · Recover the expected velocity from the spinor itself
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
+
+Take a positive energy spinor with mass $4$ and momentum $3$ along $z$, with upper Pauli spin along $+z$. Set its norm to one. Compute its lower-component fraction and its current. Compare with the derivative of its energy.
+
+> [!derivation]- Worked solution
+> 1. The mass shell gives $E=5$. The lower amplitude relative to the upper amplitude is $3/(5+4)=1/3$. Hence the squared norms of the two blocks are $9/10$ and $1/10$.
+> 2. For this spin, $\alpha_z$ exchanges the two nonzero components. Thus $j_z=2(3/\sqrt{10})(1/\sqrt{10})=0.6$ in natural units, matching $dE/dp=p/E$.
+> 3. In the nonrelativistic limit the lower amplitude goes to $p/(2m)$ and $j_z$ approaches $p/m$. The Pauli spin label persists in the upper component even as the lower becomes small.
+>
+> **Final check.** Squaring the two components to get a probability and multiplying them to get a current are distinct operations.
+
 ## Provenance
 
 <span class="scope-extra-book">extra · book</span> *Reading and derivation references*

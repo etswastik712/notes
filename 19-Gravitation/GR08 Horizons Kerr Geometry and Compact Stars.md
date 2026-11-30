@@ -104,6 +104,13 @@ Restoring constants, $S_{\rm BH}=4\pi k_BGM^2/(\hbar c)$, so $dS_{\rm BH}/dM=8\p
 > [!connection] Compare the sources of horizons
 > [[GR09 Rindler Horizons and Constant Curvature Spacetimes]] derives an observer-dependent horizon in flat spacetime and compares it with de Sitter and AdS. [[NP09 Nuclear Reactions Spectroscopy and Astrophysics]] connects other nuclear observables to stellar settings.
 
+### Understand where the inverse temperature comes from
+
+Near a nonextremal static horizon, [[GR09 Rindler Horizons and Constant Curvature Spacetimes]] reduces the radial-time metric to $-\kappa^2\rho^2dt^2+d\rho^2$ for $c=1$. Continue $t\to-it_E$. The resulting positive metric $d\rho^2+\rho^2d(\kappa t_E)^2$ is a flat polar plane near its origin if $\kappa t_E$ has period $2\pi$. Any other period makes a conical defect at the origin. A thermal Euclidean correlation function has imaginary-time period $\beta=1/T$ in natural units, as in [[QF07 Path Integrals and Semiclassical Physics]]. Matching the smooth period gives $T=\kappa/(2\pi)$ in those units. With $\kappa=1/(4M)$ in Schwarzschild coordinates it recovers the inverse mass result above. This derivation identifies the thermal period of the regular equilibrium construction. The outgoing Hawking flux in a collapse spacetime also requires a quantum-state choice and propagation from the horizon, with transmission probabilities that modify the observed spectrum.
+
+> [!intuition] Local smoothness fixes a global clock period
+> Ordinary polar coordinates can wrap by only one full turn around a smooth origin. Here imaginary time plays the angular role. Requiring regularity fixes its period and connects geometric surface gravity to thermal correlations.
+
 ## Map of this chapter
 
 <span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
@@ -132,6 +139,19 @@ flowchart LR
 > [!example]- Solutions
 > 1. No. The stationary Killing vector is spacelike there.
 > 2. As $M^{-1}$.
+
+### Guided problem · Compare two stellar observations with one compactness
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
+
+For a stationary spherical star with no exterior matter, suppose spectral modelling gives surface redshift $z=0.25$. Infer its compactness $2M/R$. If an independent measurement gives $M=1.4M_\odot$, estimate $R$. Explain why the result does not supply the central density.
+
+> [!derivation]- Worked solution
+> 1. The Schwarzschild surface lapse is $N=(1+z)^{-1}$ for a held source observed at infinity. At $z=0.25$, $N=0.8$. So $f(R)=N^2=0.64$ and $2M/R=0.36$.
+> 2. With $M=1.477(1.4)$ km in length units, $R=2M/0.36\simeq11.5$ km. This uses a spherical nonrotating exterior and attributes the full spectral shift to gravitation.
+> 3. The exterior relates the total mass and the areal radius. Multiple density profiles can share those quantities. The TOV equation needs an equation of state and central data to infer interior structure. Additional waveform or tidal measurements can give complementary information.
+>
+> **Final check.** The radius is the area-based coordinate of a surface, not a proper distance integrated from the centre through an unspecified interior.
 
 ## Provenance
 

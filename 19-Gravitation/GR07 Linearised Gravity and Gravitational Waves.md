@@ -95,6 +95,19 @@ In flat coordinates conservation reads $\partial_t T^{00}+c\,\partial_iT^{i0}=0$
 > [!connection] A wave is a changing tidal field
 > [[GR03 Geodesics Curvature and Geodesic Deviation]] relates curvature to separation. [[GR04 Einstein Equation and the Newtonian Limit]] supplies the stress–energy source that is linearised here. [[QF03 Noether Currents and the Electromagnetic Field]] is a useful comparison for constrained wave polarisations.
 
+## Convert curvature to a model strain and check dimensions
+
+<span class="scope-extra-book">extra · book</span> *Schutz §§9.2–9.5; Carroll §6*
+
+For a TT wave on flat spacetime, the spatially transverse perturbation has $h_{0\mu}=0$. In the linearised Riemann tensor the electric tidal entry is $R^i{}_{0j0}=-\ddot h^i{}_j/(2c^2)$ for $x^0=ct$. Inserting into the local geodesic deviation equation gives $\ddot\xi^i\simeq\ddot h^i{}_j\xi_0^j/2$ to leading order in strain. Integrating with matching initial conditions gives the same fractional displacement as the metric-length argument. One approach uses the measured curvature of a local free-fall frame. The other uses the proper separation of fixed-coordinate endpoints in TT gauge.
+
+### A circular binary explains the twice-orbital frequency
+
+In its centre-of-mass frame, the trace-free quadrupole is $I_{ij}=\mu(x_ix_j-r^2\delta_{ij}/3)$ for relative orbit vector $\mathbf x=r(\cos\omega t,\sin\omega t,0)$ and reduced mass $\mu$. The constant part of $x_ix_j$ drops under differentiation. In the plane, $I_{xx}-I_{yy}=\mu r^2\cos2\omega t$ and $2I_{xy}=\mu r^2\sin2\omega t$. A face-on distant observer has plus strain $h_+=G(\ddot I_{xx}-\ddot I_{yy})/(c^4D)$ and cross strain $h_\times=2G\ddot I_{xy}/(c^4D)$, up to orientation signs. The scale is $4G\mu r^2\omega^2/(c^4D)$. The factor $\mu r^2\omega^2$ has energy units, so its product with $G/(c^4D)$ is dimensionless as required.
+
+> [!intuition] The mass picture repeats twice per revolution
+> Rotate a binary by half a turn. Its quadrupole pattern is already the same even though individual masses have moved. The radiation frequency tracks the rotating quadrupole, not which individual star is at a particular angle.
+
 ## Map of this chapter
 
 <span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
@@ -123,6 +136,19 @@ flowchart LR
 > [!example]- Solutions
 > 1. The spatial metric changes the proper length between the coordinate positions.
 > 2. Nothing, since its time derivatives vanish.
+
+### Guided problem · Infer an orientation effect from two measurements
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
+
+A wave arrives normal to the plane of two ideal orthogonal short-arm interferometers. The first is aligned with reference axes and sees differential strain $4\times10^{-22}$. The second is rotated by $45^\circ$ and sees $-2\times10^{-22}$ at the same phase. Infer the two polarisation components under this toy model.
+
+> [!derivation]- Worked solution
+> 1. The two arms of one detector differ in orientation by $\pi/2$, so their changes have opposite sign at leading order. The differential change divided by the arm length is $h_+\cos2\theta+h_\times\sin2\theta$. At $\theta=0$ this reads $h_+$.
+> 2. At $\theta=\pi/4$ the cosine term vanishes and the sine is one. That reads $h_\times$. Hence $h_+=4\times10^{-22}$ and $h_\times=-2\times10^{-22}$ in the specified reference basis.
+> 3. One strain time series gives one linear combination of the polarisations. With unknown direction or unequal transfer functions, the network problem includes more parameters. Calibration, arrival timing and the model relating amplitudes and phase help break degeneracies.
+>
+> **Final check.** If both instruments were rotated by the same physical angle, their response relative to fixed source axes would change. A simultaneous change of coordinate axes and components leaves each physical response the same.
 
 ## Provenance
 

@@ -102,6 +102,16 @@ up to the constant and tree parameters in the same scheme. The log can generate 
 > [!connection] What to carry between chapters
 > Use [[QF08 Loop Corrections and Renormalisation]] for the regulated tadpole and bubble logic. [[QF11 QCD and Colour Dynamics]] applies running in a gauge theory. [[NP07 Weak Interactions Mixing and Neutrinos]] uses the heavy-propagator expansion to recover Fermi theory.
 
+### Work through a two-operator mixing example
+
+Suppose two local operators with the same symmetries have scale derivative $\mu\,d\mathbf O/d\mu=-\gamma\mathbf O$. Write the effective interaction as $\mathbf C^T\mathbf O$. Its scale independence requires $\mu\,d\mathbf C/d\mu=\gamma^T\mathbf C$ at this order. This is why coefficient running uses the transpose of the operator matrix with these column conventions. If $\gamma$ is constant in the interval, $\mathbf C(\mu)=\exp[\gamma^T\ln(\mu/\mu_0)]\mathbf C(\mu_0)$. For a running coupling replace the simple exponential by an integrated evolution, with scale ordering if the matrices at different scales do not commute.
+
+> [!example] Generate a coefficient through mixing · 🔵 Extra beyond
+> In illustrative scaled units take $\gamma=\left(\begin{smallmatrix}0&0.1\\0&0\end{smallmatrix}\right)$ and $\mathbf C(\mu_0)=(1,0)^T$. Since $(\gamma^T)^2=0$, the exponential stops at its linear term. At $\mu=\mu_0/2$, $C_2=0.1\ln(1/2)\simeq-0.0693$ even though $C_2(\mu_0)=0$. The operator basis and matching inputs determine what this shift contributes to any matrix element. This is an algebra check, not a QCD anomalous-dimension matrix.
+
+> [!pitfall] Running alone does not generate an observable dependence on an arbitrary scale
+> The operator matrix elements run oppositely to their coefficient combinations. Varying the coefficient without updating the operator is an inconsistent prediction. Compare combinations defined in the same operator basis and subtraction scheme.
+
 ## Map of this chapter
 
 <span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*

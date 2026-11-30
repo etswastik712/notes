@@ -84,6 +84,23 @@ Set $f(E)=E/(k_BT)+\sqrt{E_G/E}$. At $E_0$, $f''(E_0)=3/(2E_0k_BT)$ after using 
 > [!connection] The relevant input changes with the problem
 > [[NP02 Nuclear Binding and Nuclear Models]] supplies masses and possible levels. [[NP03 Nuclear Decay and Reaction Rates]] gives the channel widths. [[GR08 Horizons Kerr Geometry and Compact Stars]] uses dense nuclear matter in a different setting, where the equilibrium equation of state matters more than an isolated reaction rate.
 
+## Distinguish a resonant rate from a smooth barrier rate
+
+<span class="scope-extra-book">extra · book</span> *Krane chs. 11 and 14*
+
+For one isolated narrow resonance in a nonrelativistic reaction, approximate its entrance and exit partial widths as constant across the peak. In a spinless entrance-channel example, the cross section has shape
+$$
+\sigma(E)\simeq\frac{\pi}{k^2}\,(2J+1)
+\frac{\Gamma_{\rm in}\Gamma_{\rm out}}{(E-E_R)^2+\Gamma^2/4}
+$$
+when the target and projectile have spin zero, with additional spin weights for general entrance states. The normalisation assumes the resonance dominates the channel and treats interference with smooth background separately. The peak denominator contributes $4/\Gamma^2$. Integrating the narrow Lorentzian over energy gives $2\pi/\Gamma$, so the integrated strength scales as $\Gamma_{\rm in}\Gamma_{\rm out}/\Gamma$. The integrated strength, rather than the peak alone, matters in a thermal average when the resonance is much narrower than the thermal weighting changes. Multiplying the Maxwell average by the narrow line then makes $e^{-E_R/(k_BT)}$ a strong sensitivity to its position.
+
+> [!example] A tall line and a useful rate are different comparisons · 🔵 Extra beyond
+> Two toy resonances have the same ratio of partial widths and the same energy and spin factors, but one has all widths scaled by $1/5$. Its peak cross section in the constant-width model stays the same. Its integrated strength falls by $1/5$ because the peak narrows. If the thermal weight varies slowly across both lines, the integrated reaction contribution falls by the same factor.
+
+> [!pitfall] Far from the line centre the widths need not be constant
+> Thresholds, interfering levels and changing penetrability can modify the simple line shape. A narrow-width integration is only appropriate when kinematic factors and the nonresonant background are smooth on the scale of the line.
+
 ## Map of this chapter
 
 <span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
@@ -112,6 +129,19 @@ flowchart LR
 > [!example]- Solutions
 > 1. Zero. Its phase can still affect elastic scattering.
 > 2. $2^5=32$ in the long-wavelength approximation.
+
+### Guided problem · Estimate how a thermal window moves with temperature
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
+
+In the same smooth-$S(E)$ model, increase $k_BT$ from 1 keV to 2 keV at fixed $E_G=500$ keV. Predict the location and local width of the Gamow window. How does that affect a narrow reaction resonance near 8 keV?
+
+> [!derivation]- Worked solution
+> 1. The peak scales as $E_0\propto (k_BT)^{2/3}$. Thus $E_0'=5(2^{2/3})\simeq7.94$ keV. The local variance is $2E_0'k_BT/3\simeq10.6\,\mathrm{keV^2}$ and the width estimate is $3.25$ keV.
+> 2. At the warmer condition the resonance sits near the maximum of the nonresonant weight. Its own height and width determine whether it dominates. A slowly varying $S(E)$ formula cannot describe that enhancement by itself.
+> 3. The window calculation locates energies worth investigating, but an actual rate still needs nuclear matrix elements or cross-section measurements over that range.
+>
+> **Final check.** The window moves by less than a factor two and broadens. That follows from balancing two different exponent powers.
 
 ## Provenance
 

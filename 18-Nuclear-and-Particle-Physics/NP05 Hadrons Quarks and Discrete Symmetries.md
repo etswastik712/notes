@@ -80,6 +80,17 @@ Consider neutral kaons. Strong production labels a strangeness eigenstate, while
 > [!connection] Reuse the state algebra before the gauge theory
 > [[QM15 Angular Momentum Addition and Identical Particles]] gives the lowering construction. [[GT11 Matrix Lie Groups and Colour Representations]] explains why an antisymmetric colour tensor is available for three fundamentals. [[QF11 QCD and Colour Dynamics]] distinguishes that internal gauge symmetry from the flavour classification here.
 
+## Use a mass splitting to learn what the valence picture leaves out
+
+<span class="scope-extra-book">extra · book</span> *Griffiths ch. 5, quarkonium and baryon spectroscopy*
+
+A quarkonium potential baseline might include a short-distance colour attraction and a rising long-distance term. At leading spin-independent order, states with different total spin but the same space wavefunction can share a gross energy. A spin-spin correction can split them. For two spin halves write $H_{\rm hf}=A\,\mathbf S_1\cdot\mathbf S_2/\hbar^2$. The eigenvalue is $+A/4$ in the triplet and $-3A/4$ in the singlet by expanding total $S^2$. Thus an empirical splitting estimates the effective coefficient for that spatial level. In a short-range contact model, the coefficient depends on the spatial wavefunction near the origin. This is why a splitting need not persist unchanged across the orbital spectrum.
+
+> [!example] Diagnose an illustrative multiplet · 🔵 Extra beyond
+> If a spin-triplet $S$-wave level is 120 MeV above the matching singlet, this model gives $A=120$ MeV. The degeneracy-weighted centroid is $(3E_{\rm triplet}+E_{\rm singlet})/4$, because the triplet has three spin projections. Relative to that centroid the shifts are $+30$ and $-90$ MeV. The calculation extracts one hyperfine parameter and leaves the baseline energy to the spin-independent dynamics.
+
+QCD also supports colour-neutral states with additional valence structure, and meson–meson or baryon–meson degrees of freedom can contribute to spectroscopy. The simple $q\bar q$ and $qqq$ rules classify ordinary mesons and baryons at introductory level. Models for an individual unusual peak need more evidence, such as decay patterns, thresholds and angular distributions. See [[QF11 QCD and Colour Dynamics]] for why colour neutrality remains the organising condition.
+
 ## Map of this chapter
 
 <span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
@@ -108,6 +119,19 @@ flowchart LR
 > [!example]- Solutions
 > 1. $0$ and $1$, the neutron valence assignment.
 > 2. $0^{-+}$.
+
+### Guided problem · Find the allowed valence wavefunction before choosing a decay
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
+
+For a baryon with valence content $sss$, assume the spin and orbital state belongs to the lowest spatially symmetric shell and the colour part is the SU(3) singlet. Determine the charge, strangeness, baryon number and allowed total spin for this pattern.
+
+> [!derivation]- Worked solution
+> 1. Each strange quark contributes charge $-1/3$, strangeness $-1$ and baryon number $1/3$. The aggregate gives $Q=-1$, $S=-3$, $B=1$.
+> 2. Three identical flavours mean the flavour factor is symmetric. The lowest spatial product is symmetric by assumption. The colour singlet is totally antisymmetric. Thus the spin factor must be totally symmetric for the entire identical-quark state to be antisymmetric.
+> 3. The symmetric sector of three spin-halves is the $J=3/2$ multiplet. Starting at $|\uparrow\uparrow\uparrow\rangle$ and lowering gives four symmetric vectors. Mixed-symmetry spin-$1/2$ states have the wrong permutation behaviour for this particular spatial and flavour assignment. The valence pattern describes the usual $\Omega^-$ classification.
+>
+> **Final check.** This argument uses colour to satisfy Pauli exchange and does not derive the baryon's measured mass or lifetime.
 
 ## Provenance
 

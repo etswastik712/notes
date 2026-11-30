@@ -153,7 +153,8 @@ def chapters_block(by_subject, basenames):
     for sub, m in MAPS.items():
         chs = sorted(by_subject[sub]["chapters"], key=lambda r: os.path.basename(r).lower())
         mp = m[:-3]
-        head = f"[[{mp}|{MAP_LABEL[sub]}]]"
+        label = MAP_LABEL.get(sub, os.path.basename(mp).removesuffix(" - Course Map"))
+        head = f"[[{mp}|{label}]]"
         if chs:
             lines.append(f"- **{head}** ({len(chs)}): " + " · ".join(link_name(r, basenames) for r in chs))
             n += len(chs)

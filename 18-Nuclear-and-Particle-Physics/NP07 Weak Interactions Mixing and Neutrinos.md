@@ -78,6 +78,23 @@ For electron neutrinos in ordinary matter, coherent forward charged-current scat
 > [!connection] Which chapter handles the next link?
 > Use [[QF12 Electroweak Theory Symmetry Breaking and Anomalies]] for the origin of $m_W$ and the chiral neutral couplings. [[NP03 Nuclear Decay and Reaction Rates]] uses weak phase space in nuclei. [[NP08 The Standard Model in Measurements]] turns these coupling differences into observed channels.
 
+## Follow matter mixing with a two-by-two Hamiltonian
+
+<span class="scope-extra-book">extra · book</span> *Martin & Shaw on neutrino mixing in matter*
+
+Subtract a multiple of the identity because it generates only a common propagation phase. Put $\Delta=\Delta m^2/(2E)$ and let $\nu_\alpha$ be the electron flavour. The vacuum part is $\tfrac{\Delta}{2}(-\cos2\theta\,\sigma_z+\sin2\theta\,\sigma_x)$ in the chosen flavour order. Add $\operatorname{diag}(V,0)$ and subtract its trace part. Its two eigenvalues then split by
+$$
+\Delta_m=\sqrt{(\Delta\cos2\theta-V)^2+\Delta^2\sin^22\theta},
+\qquad \sin^22\theta_m=\frac{\Delta^2\sin^22\theta}{\Delta_m^2}.
+$$
+For constant density, use $\theta_m$ and phase $\Delta_m L/2$ in the oscillation calculation. A varying density needs piecewise or continuous evolution, and an adiabatic approximation only when the local eigenvectors change slowly compared with the local gap.
+
+> [!derivation] Find the maximum effective mixing
+> The off-diagonal term does not change as $V$ varies. The two diagonal entries become equal at $V=\Delta\cos2\theta$. The eigenvectors at that point are equal-amplitude mixtures, so $\sin^22\theta_m=1$ if the off-diagonal term is nonzero. This is the matter resonance. Which sector reaches it depends on the signs of $\Delta m^2$ and $V$, including the sign reversal for antineutrinos.
+
+> [!example] Compare mixing and oscillation frequency · 🔵 Extra beyond
+> For toy $\theta=15^\circ$, vacuum $\sin^22\theta=1/4$. At resonance $V=0.866\Delta$, its effective value rises to one, while the eigenvalue gap falls to $0.5|\Delta|$. Maximum effective mixing changes the oscillation amplitude, and the gap controls the period independently.
+
 ## Map of this chapter
 
 <span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
@@ -106,6 +123,19 @@ flowchart LR
 > [!example]- Solutions
 > 1. A common phase cancels from the modulus squared, leaving differences of $m_i^2L/(2E)$.
 > 2. The expansion in $q^2/m_W^2$ ceases to be a controlled local approximation.
+
+### Guided problem · Infer why a flavour signal averages away
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
+
+In a two-flavour toy model take $\sin^22\theta=0.8$. An experiment samples a broad energy range for which the propagation phase is nearly uniform across many periods. Predict the mean transition probability and contrast it with the first maximum and with genuinely vanishing mixing.
+
+> [!derivation]- Worked solution
+> 1. For a nearly uniform phase, average $\sin^2\varphi$ to $1/2$, giving mean conversion $0.4$. At a phase maximum the conversion would instead be $0.8$. Energy averaging removes the visible modulation without in general removing conversion.
+> 2. If mixing vanishes, the prefactor is zero at all energies, so the mean transition is zero. A large spread in baseline or energy can hide oscillatory structure, but persistent flavour fractions can still constrain mixing.
+> 3. In real data the flux, interaction cross section and efficiency weight the phase average. The uniform phase result is a useful limiting check, not a replacement for integrating those weights.
+>
+> **Final check.** The mean survival probability is $0.6$ in this ideal two-channel example.
 
 ## Provenance
 

@@ -85,6 +85,31 @@ For a hypothetical flat geometry take $D_M=1200$ Mpc at $z=0.5$. Then a standard
 > [!connection] Match this to the other relativity chapters
 > [[GR02 Spacetime Clocks Light Cones and Redshift]] compares stationary clocks in a static metric. Here the endpoints are comoving and the metric evolves. [[GR09 Rindler Horizons and Constant Curvature Spacetimes]] distinguishes the flat slicing of de Sitter from its static patch and horizon.
 
+## Build an expansion history from measured components
+
+<span class="scope-extra-book">extra · book</span> *Schutz ch. 12; Carroll §8*
+
+Define present critical mass density $\rho_{c0}=3H_0^2/(8\pi G)$ and $\Omega_{j0}=\rho_{j0}/\rho_{c0}$. Treat $\Lambda$ as a constant term $\Omega_{\Lambda0}=\Lambda c^2/(3H_0^2)$. At $a=a_0$, the Friedmann constraint says $\Omega_{r0}+\Omega_{m0}+\Omega_{\Lambda0}+\Omega_{k0}=1$. Express every term at emission in $z$:
+$$
+\frac{H(z)^2}{H_0^2}
+=\Omega_{r0}(1+z)^4+\Omega_{m0}(1+z)^3+
+\Omega_{k0}(1+z)^2+\Omega_{\Lambda0}.
+$$
+The curvature term has its own scale dependence. It represents spatial geometry rather than a new material species. Each component is normalised to the *present* critical density here. The fraction relative to the instantaneous critical density also divides by $H(z)^2/H_0^2$.
+
+> [!derivation] Find when acceleration changes sign
+> In a flat model with matter and positive $\Lambda$, neglect radiation at low redshift. The acceleration equation is proportional to $-\Omega_{m0}(1+z)^3/2+\Omega_{\Lambda0}$. Set it to zero to obtain $1+z_{\rm acc}=(2\Omega_{\Lambda0}/\Omega_{m0})^{1/3}$. Matter–vacuum *density equality* instead has the factor one rather than two. Pressure in the acceleration equation explains why these are different epochs.
+
+> [!example] Compare the dominant terms using toy inputs · 🔵 Extra beyond
+> With $\Omega_{m0}=0.3$, $\Omega_{\Lambda0}=0.7$ and flat space, the acceleration changes sign near $z=0.67$, while equality occurs near $z=0.33$. At $z=2$, the squared Hubble ratio is $0.3(27)+0.7=8.8$, so $H/H_0\simeq2.97$. These are illustrative parameters. A fitted cosmology also depends on data, model, and parameter correlations.
+
+### Use a separate integral for lookback time
+
+Differentiate $1+z=a_0/a(t)$ to get $\dot z=-(1+z)H$. Thus lookback time is $\int_0^z dz'/[(1+z')H(z')]$. Comoving distance instead has differential $c\,dz'/H(z')$ in the flat case. The extra redshift factor appears because distance integrates the coordinate speed $c/a$, while lookback counts the ticks of comoving clocks. Using the same integral for both would overestimate the time accumulated in high-redshift intervals.
+
+> [!intuition] Distances and times weight history differently
+> Early on, the same interval of cosmic time moves a light ray across more fixed comoving grid cells because they are smaller. The distance integral includes that factor. A comoving clock just counts the interval itself.
+
 ## Map of this chapter
 
 <span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
@@ -113,6 +138,19 @@ flowchart LR
 > [!example]- Solutions
 > 1. It falls by $2^4=16$.
 > 2. $z=2$.
+
+### Guided problem · Derive the age and a distance in a matter-only model
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
+
+Assume $k=0$, $\Lambda=0$ and pressureless matter. Normalise $a/a_0=1$ at observation. Derive $t_0$ in terms of $H_0$ and calculate the comoving transverse distance at $z=3$. Compare that with angular diameter and luminosity distances.
+
+> [!derivation]- Worked solution
+> 1. From the density scaling, $H(z)=H_0(1+z)^{3/2}$. Also $a\propto t^{2/3}$, so $H(t)=2/(3t)$ and $t_0=2/(3H_0)$. This is a result for that idealised history, not a general relation between age and today's Hubble constant.
+> 2. In a flat model $D_M=(c/H_0)\int_0^z(1+z')^{-3/2}dz'=(2c/H_0)[1-(1+z)^{-1/2}]$. At $z=3$ this is $c/H_0$.
+> 3. The angular diameter distance is $c/(4H_0)$, and luminosity distance is $4c/H_0$. Both use the same geometry with different source-to-observer conversions. The ratio is $16=(1+z)^2$.
+>
+> **Final check.** At small $z$ the distance expansion starts at $cz/H_0$. That limiting agreement is a check of the sign and coordinate interpretation.
 
 ## Provenance
 

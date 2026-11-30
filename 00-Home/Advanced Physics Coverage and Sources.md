@@ -36,7 +36,7 @@ Go to [[Quantum Field Theory - Course Map]], [[Nuclear and Particle Physics - Co
 | Chs. 19–21 | Schwartz gauge breaking and anomaly chapters | [[QF12 Electroweak Theory Symmetry Breaking and Anomalies]], [[QF14 Radiative and Collider Calculations]] |
 | Projects | Jets, symmetry breaking and Higgs applications | QF09 effective potential, QF14 jet and Higgs calculations |
 
-QFT I follows the classical-to-canonical route through spinors, photons and tree-level QED. QFT II follows the functional-integral route through Gaussian fields, semiclassical calculations and running. Yang–Mills, QCD and electroweak applications bridge to IISER Pune's Standard Model course. Peskin–Schroeder's Ch. 22 is frontier reading. The postgraduate core here reaches the earlier chapters' main physics and selected calculations. Dedicated expansions are still needed for the full two-loop example, the Coleman–Weinberg potential, explicit anomalous-dimension matrices, chiral-loop projections and complete weak one-loop corrections.
+QFT I follows the classical-to-canonical route through spinors, photons and tree-level QED. QFT II follows the functional-integral route through Gaussian fields, semiclassical calculations and running. Yang–Mills, QCD and electroweak applications bridge to IISER Pune's Standard Model course. Peskin–Schroeder's Ch. 22 is frontier reading. The postgraduate core here reaches the earlier chapters' main physics and selected calculations. QF09 derives a one-loop scalar potential and works a two-operator running example. Further calculations include the full two-loop example, the scalar-QED Coleman–Weinberg calculation, physical anomalous-dimension matrices, chiral-loop projections and complete weak one-loop corrections.
 
 ## Nuclear and particle physics coverage
 
@@ -50,7 +50,7 @@ QFT I follows the classical-to-canonical route through spinors, photons and tree
 | Krane chs. 2–5 | Nuclear units, forces, masses and models | NP01, [[NP02 Nuclear Binding and Nuclear Models]] |
 | Krane chs. 6–14 | Decays, radiation, detectors, reactions | [[NP03 Nuclear Decay and Reaction Rates]], NP04, [[NP09 Nuclear Reactions Spectroscopy and Astrophysics]] |
 
-NPP I is aligned with the breadth of IISER Pune's Nuclear and Particle Physics course. Advanced NPP is the self-study continuation: partons, weak and flavour physics, Standard Model inference, reactions, spectroscopy and nuclear astrophysics. Vector and axial form-factor fits, multi-channel statistics, and quantitative nuclear structure fits are natural later expansions.
+NPP I is aligned with the breadth of IISER Pune's Nuclear and Particle Physics course. Advanced NPP continues into partons, weak and flavour physics, Standard Model inference, reactions, spectroscopy and nuclear astrophysics. NP04 includes a two-parameter elastic electric and magnetic form-factor example. Further calculations include axial fits, multi-channel statistics and quantitative nuclear structure fits.
 
 ## Gravitation coverage
 
@@ -62,7 +62,7 @@ NPP I is aligned with the breadth of IISER Pune's Nuclear and Particle Physics c
 | GR I solutions | Schutz chs. 10–12, Carroll `7–8 | [[GR05 Schwarzschild Geometry and Classical Tests]], [[GR06 FLRW Geometry and Cosmological Expansion]] |
 | GR II | Schutz chs. 9–11, Carroll `6–8, Tong `4–6 | [[GR07 Linearised Gravity and Gravitational Waves]], [[GR08 Horizons Kerr Geometry and Compact Stars]], [[GR09 Rindler Horizons and Constant Curvature Spacetimes]] |
 
-GR I follows the institute's Gravitation and Cosmology outline. GR II covers its advanced waves, horizon and constant-curvature themes at introductory postgraduate depth. A full conformal diagram derivation, quantitative stellar integration and a semiclassical Hawking calculation are further work.
+GR I follows the institute's Gravitation and Cosmology outline. GR II covers its advanced waves, horizon and constant-curvature themes at introductory postgraduate depth. GR08 and GR09 derive horizon and conformal coordinates and connect the regular Euclidean period to horizon temperature. Further calculations include stellar integration for a chosen equation of state and the frequency-dependent Hawking spectrum with boundary conditions and scattering.
 
 ## Prerequisite ownership and course references
 

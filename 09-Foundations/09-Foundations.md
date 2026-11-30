@@ -17,6 +17,8 @@ Support material shared by several subjects: calculus-flavoured tools, integral 
 - [[Dirac Algebra]]: kets, bras, operators, completeness, $x$ and $p$ representations, translation, Robertson, time evolution (Sakurai Ch. 1); used by [[Quantum Mechanics - Course Map]] and [[QM08 Quantum Tunnelling]].
 
 ## Concept notes
+
+[[Natural and Geometrised Units]] links the unit conventions used in QFT, Nuclear and Particle Physics, and Gravitation. Start with [[Dimensional Analysis]] when restoring SI constants.
 ```dataview
 LIST FROM #type/concept AND #subject/foundations SORT file.name ASC
 ```
@@ -27,8 +29,8 @@ See [[Subject Map]].
 ## Atlas: every note in this subject
 The graph view draws only real links, so this block links **every** note of the subject (the map is the hub of its cluster; [[Home]] is the hub of all maps).
 
-> [!abstract]- Atlas (generated): 2 chapters · 33 concept notes
+> [!abstract]- Atlas (generated): 2 chapters · 34 concept notes
 > **Chapters (2):** [[Dirac Algebra]] · [[Fourier and Laplace Transforms]]
 >
-> **Concept notes (33):** [[Aliasing]] · [[Bistability and Tipping Points]] · [[Cauchy-Schwarz Inequality]] · [[Characteristic Function]] · [[Convolution Theorem]] · [[Convolution]] · [[Critical Slowing Down]] · [[Dimensional Analysis]] · [[Dirac Comb and Poisson Summation]] · [[Dirac Delta Function]] · [[Discrete Fourier Transform]] · [[Dispersion Relation]] · [[Fast Fourier Transform]] · [[Final and Initial Value Theorems]] · [[Fixed Points and Linear Stability]] · [[Fourier Series]] · [[Fourier Transform]] · [[Gaussian Integral]] · [[Gibbs Phenomenon]] · [[Impulse Response and Green's Function]] · [[Jensen Inequality]] · [[Laplace Transform]] · [[Linearisation and Sensitivity]] · [[Phase and Group Velocity]] · [[Phase Plane and Isoclines]] · [[Poles and Stability]] · [[Péclet Number]] · [[Relaxation Time]] · [[Rotating Reference Frames]] · [[Sampling Theorem]] · [[Spectral Leakage and Windows]] · [[Transfer Function]] · [[Uncertainty Principle (Fourier)]]
+> **Concept notes (34):** [[Aliasing]] · [[Bistability and Tipping Points]] · [[Cauchy-Schwarz Inequality]] · [[Characteristic Function]] · [[Convolution Theorem]] · [[Convolution]] · [[Critical Slowing Down]] · [[Dimensional Analysis]] · [[Dirac Comb and Poisson Summation]] · [[Dirac Delta Function]] · [[Discrete Fourier Transform]] · [[Dispersion Relation]] · [[Fast Fourier Transform]] · [[Final and Initial Value Theorems]] · [[Fixed Points and Linear Stability]] · [[Fourier Series]] · [[Fourier Transform]] · [[Gaussian Integral]] · [[Gibbs Phenomenon]] · [[Impulse Response and Green's Function]] · [[Jensen Inequality]] · [[Laplace Transform]] · [[Linearisation and Sensitivity]] · [[Natural and Geometrised Units]] · [[Phase and Group Velocity]] · [[Phase Plane and Isoclines]] · [[Poles and Stability]] · [[Péclet Number]] · [[Relaxation Time]] · [[Rotating Reference Frames]] · [[Sampling Theorem]] · [[Spectral Leakage and Windows]] · [[Transfer Function]] · [[Uncertainty Principle (Fourier)]]
 <!-- graph-spine:end -->

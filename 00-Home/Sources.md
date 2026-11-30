@@ -85,6 +85,10 @@ The [Mathematical Methods Handbook](https://avtarfr.github.io/mmp-handbook/), ma
 
 The local snapshot contains all 360 units in 54 chapter PDFs across 19 topic folders. It uses the 2026-10-14 catalogue revision, archived on 2026-11-30. The PDFs and catalogue live under `physics/mathematical-physics/books/avtar-mathematical-methods/` and follow the existing book-library Git ignore rule. `node scripts/archive_avtar_handbook.mjs` resumes missing exports and reuses matching PDFs.
 
+## Quantum field theory, nuclear and particle physics, and gravitation
+
+[[Advanced Physics Coverage and Sources]] maps Peskin–Schroeder and Schwartz, Griffiths and Krane, and Schutz and Carroll to the three self-study tracks. It records the source directories, local PDFs and IISER Pune course-depth cross-checks. The new prerequisites link back to their owning numbered vaults. The particle-physics book library also contains a PDF rendering of the existing Griffiths DjVu for use in Obsidian.
+
 ## Thermodynamics (and a little statistical mechanics)
 Files live under `physics/thermodynamics-stat-mech/`. The [[TD2213 Taught Coverage]] index uses the local lecture exports, post-midsem photos and Tutorials 1–4 as evidence for taught content. MIT 8.333 Lectures 1–4 (Kardar Ch. I) provide a companion derivation. See the [[Thermodynamics and Statistical Mechanics - Course Map]] for the chapter routes and the separate self-study plan.
 

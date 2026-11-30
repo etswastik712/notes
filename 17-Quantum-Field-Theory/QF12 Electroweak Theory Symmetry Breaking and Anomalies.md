@@ -88,6 +88,20 @@ For $SU(3)^2U(1)_Y$, the left quark doublet contributes two fundamentals with $Y
 > [!connection] Put projectors and masses back into measurements
 > [[QM14 Relativistic Quantum Mechanics and Dirac Spinors]] defines left and right chiral fields. [[NP07 Weak Interactions Mixing and Neutrinos]] uses the charged current and mixing matrices. [[QF14 Radiative and Collider Calculations]] applies the mass-proportional Higgs coupling to partial widths.
 
+## Count longitudinal states and check the high-energy limit
+
+<span class="scope-extra-book">extra · book</span> *Peskin–Schroeder §§20.1 and 21.1–21.2; Schwartz ch. 28*
+
+For a massive vector with $k^\mu=(E,0,0,p)$ in mostly-minus signature, the longitudinal polarisation can be written $\varepsilon_L^\mu=(p,0,0,E)/m$. It obeys $k\cdot\varepsilon_L=0$ and $\varepsilon_L^2=-1$. As $E$ grows at fixed mass, individual components become large even though the invariant norm stays fixed. Compare $\varepsilon_L^\mu$ with $k^\mu/m$: their differences have entries of size $(E-p)/m=m/(E+p)$. This is of order $m/E$ at high energy. A naive contraction by $k^\mu/m$ can overestimate growth if gauge-related diagrams cancel.
+
+In a gauge-fixed spontaneously broken theory, contracting an on-shell amplitude with the momentum is related by the broken-phase identities to an amplitude with the corresponding would-be Goldstone external line, with a mass factor and convention-dependent phases. Combining with the high-energy estimate yields the longitudinal–Goldstone equivalence for properly normalised amplitudes. The approximation is useful where all relevant energy scales are large compared with the gauge-boson mass and no suppressed leading term invalidates the comparison.
+
+> [!intuition] The large component tests cancellations, not extra polarisation states
+> A massive spin-one particle has three physical polarisations. The high-energy expression for the longitudinal one has large coordinate components whose contribution is constrained by the gauge theory. Using one diagram in isolation can hide the cancellation that keeps the whole prediction under control.
+
+> [!example] Estimate the polarisation difference · 🔵 Extra beyond
+> For $E=10m$, $p/m=\sqrt{99}\simeq9.95$. The individual large components are near ten, while the components of $\varepsilon_L-k/m$ have magnitudes around $0.05$. This only estimates the polarisation-vector difference. An error bound on the full amplitude also depends on its contractions and the kinematics.
+
 ## Map of this chapter
 
 <span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*

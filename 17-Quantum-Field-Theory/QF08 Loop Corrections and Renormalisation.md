@@ -89,6 +89,18 @@ For a convention $D(p)=i/[p^2-m_0^2-\Sigma(p^2)+i0]$, the physical pole satisfie
 > [!connection] Why this matters in three tracks
 > [[QF06 Perturbation Theory and QED Scattering]] explains pole residues and unitarity. [[QF14 Radiative and Collider Calculations]] uses a finite magnetic form factor. [[NP08 The Standard Model in Measurements]] connects total widths to both visible and invisible channels.
 
+## Why a resolution cut belongs in the observable
+
+<span class="scope-extra-book">extra · book</span> *Peskin–Schroeder §§6.1–6.5 and 7.4*
+
+For sufficiently soft emitted momentum $k$, a radiation amplitude factors into the amplitude with no additional photon times a sum of external-line factors proportional to $p\cdot\varepsilon/(p\cdot k)$. The line already nearly on shell gives the inverse soft energy. Squaring produces a soft-energy factor proportional to $1/\omega^2$, while the massless one-particle measure $d^3k/(2\omega)$ contributes $\omega\,d\omega\,d\Omega/2$. Thus the unresolved real emission contains a $\int_{\lambda_{\rm IR}}^\Delta d\omega/\omega$ logarithm for detector cutoff $\Delta$ in the leading soft limit. The angular coefficient depends on charges and kinematics. A massive charge regulates a separate collinear enhancement, which need not cancel in a differential massless approximation without suitable inclusive definitions.
+
+> [!derivation] Track both logs with their signs
+> If the coefficient for unresolved real radiation is $C>0$, the schematic real contribution is $C\ln(\Delta/\lambda_{\rm IR})$. The virtual correction to the exclusive channel contains the matching $-C\ln(E/\lambda_{\rm IR})$ with hard scale $E$. Adding gives $C\ln(\Delta/E)$. The artificial infrared regulator has gone. The detector resolution remains because a rate requiring no *resolved* photon is a different observable when $\Delta$ changes. The finite nonlogarithmic terms depend on the process and the definition of the cut.
+
+> [!example] A detector cut changes a finite rate · 🔵 Extra beyond
+> Reduce $\Delta$ by a factor two at fixed hard scale. The leading logarithmic contribution shifts by $-C\ln2$. Compare two calculations only after confirming they use the same inclusive definition. When $\ln(E/\Delta)$ is large, fixed-order perturbation theory can become unreliable even though the inclusive rate is finite.
+
 ## Map of this chapter
 
 <span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*

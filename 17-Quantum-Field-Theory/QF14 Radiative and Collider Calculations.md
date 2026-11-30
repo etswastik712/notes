@@ -82,6 +82,23 @@ The real splitting factor has a divergent integral at $z=1$. Its convolution wit
 > [!pitfall] A partial width need not rank detector signatures
 > A rare clean channel can give a sharper fitted peak than a large branch with unresolved products. Use [[NP08 The Standard Model in Measurements]] to connect partial widths to efficiencies and backgrounds. [[NP06 QCD Phenomenology and Partons]] makes the same distinction for jets and resolution.
 
+## Revisit Compton scattering from kinematics to a limit
+
+<span class="scope-extra-book">extra · book</span> *Peskin–Schroeder §5.5; Schwartz §13.5*
+
+For an electron initially at rest, $p=(m,\mathbf0)$, with incident photon $k$ and outgoing photon $k'$, use $p'=p+k-k'$ and impose $p'^2=m^2$. The terms $k^2$ and $k'^2$ vanish. Divide the remaining relation by two to get $m(\omega-\omega')=\omega\omega'(1-\cos\theta)$. Hence $\omega'/\omega=[1+(\omega/m)(1-\cos\theta)]^{-1}$. The angle controls the momentum transfer, so even at fixed incident energy the scattered photon does not have one unique energy.
+
+The two diagrams exchange their photon order along the electron line, with denominators $2p\cdot k$ and $-2p\cdot k'$. Summing both makes the Ward replacement cancel as in [[QF05 Quantising Spinors and Photons]]. The unpolarised tree-level laboratory result is
+$$
+\frac{d\sigma}{d\Omega}
+=\frac{\alpha^2}{2m^2}r^2\left(r+\frac1r-\sin^2\theta\right),
+\qquad r=\frac{\omega'}{\omega}.
+$$
+One factor of $r^2$ is explicit in the conversion of amplitude and phase space to lab variables. The angular bracket describes the rest of the spin and kinematics dependence. For $\omega/m\ll1$, $r\to1$ and the result reduces to $(\alpha^2/2m^2)(1+\cos^2\theta)$. Integrating the limit gives the Thomson cross section $8\pi\alpha^2/(3m^2)$.
+
+> [!example] Large recoil changes a backward event · 🔵 Extra beyond
+> At $\omega=m$ and $\theta=\pi$, $r=1/3$. The angular cross section divided by its low-energy value at the same angle is $(1/9)(1/3+3)/2=5/27\simeq0.185$. At $\theta=0$, the photon keeps its energy and the angular cross section matches the forward low-energy value at tree level. The difference comes from recoil and spin weighting, not from choosing different couplings.
+
 ## Map of this chapter
 
 <span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
@@ -111,6 +128,19 @@ flowchart LR
 > [!example]- Solutions
 > 1. As $N_c m_f^2$ at leading order.
 > 2. It retains only the enhanced collinear limit and misses nonsingular pieces of the full matrix element.
+
+### Guided problem · Find what dependence survives in a partial-width ratio
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
+
+Consider a toy scalar of mass $12$ decaying to two fermion species, with masses $1$ and $5$ in matching units and the same colour multiplicity. Their couplings are proportional to their masses. Compare the widths with and without the exact phase-space factor.
+
+> [!derivation]- Worked solution
+> 1. At high energy the ratio of heavier to lighter channels would be $5^2/1^2=25$. This keeps the Yukawa mass dependence and approximates both final velocities by one.
+> 2. Use $\beta_f=\sqrt{1-4m_f^2/m_h^2}$. For mass five the squared velocity is $11/36$, while for mass one it is $35/36$. The exact tree-level ratio is $25(11/35)^{3/2}\simeq4.40$. The heavy coupling is larger, but the heavier channel loses both available phase space and spinor amplitude strength.
+> 3. For $m_h\le10$, the heavier on-shell channel closes, and the high-energy ratio is meaningless. In a real measurement, running parameters and radiative corrections may affect the ratios further. The qualitative lesson follows from checking the two-body threshold first.
+>
+> **Final check.** A common colour multiplicity and common scalar mass cancel from the ratio. Neither cancellation removes the velocity dependence.
 
 ## Provenance
 

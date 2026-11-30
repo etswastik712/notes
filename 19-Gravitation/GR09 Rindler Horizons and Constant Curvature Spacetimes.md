@@ -71,6 +71,22 @@ For AdS write $r=L\tan\chi$, $t=L\tau$. The metric factors into $L^2\sec^2\chi$ 
 > [!connection] Tie the geometry back to observations
 > [[GR06 FLRW Geometry and Cosmological Expansion]] uses the expanding de Sitter slicing. [[GR08 Horizons Kerr Geometry and Compact Stars]] uses horizons from global causal structure and the surface-gravity scale for thermodynamics.
 
+## Draw global de Sitter with the same conformal trick
+
+<span class="scope-extra-book">extra · book</span> *Tong §4, constant-curvature spacetimes and conformal diagrams*
+
+A global slicing of de Sitter with positive $\Lambda=3/L^2$ uses $ds^2=-dt^2+L^2\cosh^2(t/L)d\Omega_3^2$, where the spatial slices are unit three-spheres times their scale. Define $\eta$ by $d\eta=dt/[L\cosh(t/L)]$. Integrating with $\eta(0)=0$ gives $\eta=\arctan[\sinh(t/L)]$, so $-\pi/2<\eta<\pi/2$ and $\cosh(t/L)=\sec\eta$. The metric becomes
+$$
+ds^2=L^2\sec^2\eta\,[-d\eta^2+d\chi^2+\sin^2\chi\,d\Omega_2^2],\qquad 0\le\chi\le\pi .
+$$
+Dropping the positive prefactor for causal diagramming makes $\eta=\pm\pi/2$ finite horizontal boundaries. They are spacelike because their remaining tangent metric is positive. The AdS boundary above is instead at constant spatial coordinate $\chi=\pi/2$ and is timelike. This comparison uses global spacetime for de Sitter and the universal cover for anti-de Sitter.
+
+> [!example] Check which part of a spatial slice can signal an observer · 🔵 Extra beyond
+> Put a comoving observer at $\chi=0$, and send an inward photon from $\chi=\chi_e$ at $\eta=0$. Its radial conformal slope is $d\chi/d\eta=-1$, so arrival would be at $\eta=\chi_e$. If $\chi_e=1$ rad the signal arrives. If $\chi_e=2$ radians, the required $\eta$ exceeds future conformal infinity at $\pi/2$. The observer cannot receive the event although the global spacetime includes it.
+
+> [!pitfall] A finite coordinate interval says little without the conformal factor
+> De Sitter proper time $t$ runs to infinity as $\eta$ approaches $\pi/2$. The finite height of the diagram is a useful representation of causal directions. It does not imply finite lifetime for a comoving clock.
+
 ## Map of this chapter
 
 <span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
@@ -100,6 +116,19 @@ flowchart LR
 > [!example]- Solutions
 > 1. $R=4\Lambda=-12/L^2$.
 > 2. No. The coordinate boundary is a horizon and the curvature scalars stay constant.
+
+### Guided problem · Use a chart transformation to diagnose a horizon
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
+
+A worldline in Minkowski spacetime has $X^2-T^2=4$ in units with $c=1$ and stays in the right wedge. Compute its constant proper acceleration and how much proper time elapses when $\eta$ grows from 0 to 3. Locate the null asymptote and compare with a curvature invariant.
+
+> [!derivation]- Worked solution
+> 1. Write $\rho=2$. The transformation gives four-velocity $(\cosh\eta,\sinh\eta)$ after using $d\tau=\rho\,d\eta$. Differentiate once more to get acceleration $(\sinh\eta,\cosh\eta)/\rho$. Its squared norm is $1/\rho^2$ for the mostly-plus metric.
+> 2. The proper acceleration therefore has magnitude $1/2$ in inverse-length units. The elapsed proper time is $\rho\Delta\eta=6$. The future trace approaches $X=T$ as $\eta$ grows, while staying timelike.
+> 3. In this example curvature is identically zero since the metric came from an ordinary coordinate transformation of flat spacetime. The asymptote describes the accelerated observer's signal access. In Schwarzschild the local Rindler form similarly organises a nonextremal horizon, while additional metric components give nonzero spacetime curvature.
+>
+> **Final check.** A nonzero accelerometer reading and a horizon do not by themselves identify a gravitational curvature tensor.
 
 ## Provenance
 

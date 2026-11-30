@@ -123,6 +123,19 @@ flowchart LR
 > 1. Proper time vanishes identically on a null curve and cannot label its successive points.
 > 2. No. Curvature also contains derivatives of the connection.
 
+### Guided problem · Parallel transport near an equator
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
+
+Two equatorial observers on a unit sphere travel along different meridians with equal initial tangents along those meridians. Predict their separation near the equator and check it against a constant-curvature Jacobi equation. Explain why the same argument fails for generic finite distances in a nonuniform geometry.
+
+> [!derivation]- Worked solution
+> 1. With small angular difference $\delta\phi$, the separation at polar angle $\theta$ is $\sin\theta\,\delta\phi$ at leading order in $\delta\phi$. For distance $s$ north from the equator, $\theta=\pi/2-s$, so $\xi(s)=\delta\phi\cos s$.
+> 2. The first derivative vanishes initially, but the second derivative is $-\xi$ because $K=1$. This matches the geodesic deviation equation with arc length and unit tangent. The inward second derivative comes entirely from intrinsic curvature, not a mutual attraction between travellers.
+> 3. A Jacobi field tracks first-order changes of position in a continuous family. For finite separations, curvature can vary across the baseline and the shortest joining curve may change. The same cosine need not represent those nonlinear comparisons.
+>
+> **Final check.** In flat space two initially parallel straight lines have $K=0$ and constant separation for zero initial relative velocity.
+
 ## Provenance
 
 <span class="scope-extra-book">extra · book</span> *Reading and derivation references*

@@ -107,6 +107,19 @@ flowchart LR
 > 1. $4^2-1=15$.
 > 2. It commutes with all group matrices under $M\mapsto U M U^\dagger$.
 
+### Guided problem · Find which basis products contain colour singlets
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
+
+Work in the simplified $3\otimes\bar3$ representation. Find the singlet projection of $|r\bar r\rangle-|g\bar g\rangle$ and of $|r\bar r\rangle+|g\bar g\rangle+|b\bar b\rangle$. Then classify the remainder.
+
+> [!derivation]- Worked solution
+> 1. Translate each product into a matrix. The first is diagonal with trace zero, so its projection $\operatorname{tr}(M)I/3$ vanishes. It lies entirely in the adjoint subspace, regardless of overall normalisation.
+> 2. The second is the identity and stays fixed under $UMU^\dagger$. It is entirely singlet and is normalised by dividing by $\sqrt3$ if the basis products are orthonormal.
+> 3. For a general $M$, subtract its trace projection. The remainder is traceless and transforms by conjugation within that subspace. Computing a trace is simpler than expanding eight generator coefficients when you only need to test singlet overlap.
+>
+> **Final check.** The dimensions $1+8=9$ provide an independent count of the product space.
+
 ## Provenance
 
 <span class="scope-extra-book">extra · book</span> *Reading and derivation references*
