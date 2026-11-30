@@ -21,6 +21,9 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 > - 🟡 **Extra · book:** RG equations, operator dimensions, critical exponents, Wilson coefficients, OPE and the effective action.
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
+> [!intuition] Starting point
+> Imagine two observers recording the same amplitude but choosing different subtraction momenta to define their couplings. The beta function gives the change of the *reported coupling* needed for their predictions to agree. Integrating out a heavy species is another operation and requires matching at a common physical momentum.
+
 > [!key] After this chapter you can
 > - Solve a one-loop flow and interpret fixed points.
 > - Match a heavy mediator to a local operator.
@@ -212,6 +215,19 @@ Integrate out a scalar mediator $X$ of mass $M$ coupled to $J$ as in the chapter
 > 3. The expansion gains predictivity only when the estimated omitted powers are small for the observable. Other operators with the same dimension can occur when permitted by the symmetries and depend on the matching theory. The single-mediator example isolates only one such contribution.
 >
 > **Final check.** The fractional error after truncating at $1-x$ is exactly $x^2$ here because $(1-x)(1+x)=1-x^2$.
+
+### Test the derivation on a changed assumption
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original practice*
+
+1. Why is the identity term in the free scalar OPE proportional to $r^{-2}$ rather than $r^{-4}$?
+2. In the radiative potential $V=A\varphi^4[\ln(\varphi^2/v^2)-1/2]$, calculate $V'(v)$ and $V''(v)$ without using the quoted result.
+3. What happens to the two weak colour coefficients when the two renormalisation scales coincide?
+
+> [!derivation]- Reasoning and checks
+> 1. The two fields each have mass dimension one and the identity has dimension zero. Its coefficient must carry dimension two. Integrating the Green equation over a four-ball fixes the full coefficient to $1/(4\pi^2r^2)$.
+> 2. The derivative of the logarithm contributes $2/\varphi$ and cancels the derivative of the constant term. Thus $V'=4A\varphi^3\ln(\varphi^2/v^2)$. Differentiation again gives $12A\varphi^2\ln(\varphi^2/v^2)+8A\varphi^2$. At $v$ these give zero and $8Av^2$.
+> 3. The coupling ratio becomes one, so both powers in $C_\pm$ become one for singlet matching. Then $C_s=(1+1)/2=1$ and $C_x=(1-1)/2=0$. Mixing accumulated only across the interval in scale.
 
 ## Provenance
 

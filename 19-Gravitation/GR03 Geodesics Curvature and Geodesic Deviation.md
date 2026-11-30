@@ -21,6 +21,9 @@ tags: [subject/gravitation, type/chapter, extra/book, extra/beyond, src/book, st
 > - 🟡 **Extra · book:** Metric geodesics, affine parameters, Killing constants, local inertial coordinates and tidal curvature.
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
+> [!intuition] Starting point
+> An accelerometer reading zero defines free fall for a small test body. The geodesic equation predicts the coordinates of that path from a metric. To detect curvature instead, release two neighbouring bodies and compare their separation using axes carried by one of them.
+
 > [!key] After this chapter you can
 > - Derive geodesics from the metric action.
 > - Read curvature from relative acceleration of nearby geodesics.
@@ -151,6 +154,19 @@ Two equatorial observers on a unit sphere travel along different meridians with 
 > 3. A Jacobi field tracks first-order changes of position in a continuous family. For finite separations, curvature can vary across the baseline and the shortest joining curve may change. The same cosine need not represent those nonlinear comparisons.
 >
 > **Final check.** In flat space two initially parallel straight lines have $K=0$ and constant separation for zero initial relative velocity.
+
+### Test the derivation on a changed assumption
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original practice*
+
+1. Under $\lambda'=a\lambda+b$ with constant $a>0$, does the affine geodesic equation keep its form?
+2. A metric is independent of angle $\phi$. Use its quadratic geodesic Lagrangian to identify a constant even if $g_{t\phi}\ne0$.
+3. A freely falling frame measures one relative acceleration $a_{\rm rel}$ per separation $\xi$ along a principal tidal direction. Which curvature component follows?
+
+> [!derivation]- Reasoning and checks
+> 1. Each derivative introduces $1/a$, so both the second derivative and the quadratic connection term acquire $1/a^2$. A nonlinear relabelling introduces an extra tangential acceleration.
+> 2. Euler–Lagrange gives $d(\partial L/\partial\dot\phi)/d\lambda=0$. Thus $p_\phi=g_{\phi\mu}\dot x^\mu$ is constant. When the cross term is present this includes $g_{\phi t}\dot t$, so $g_{\phi\phi}\dot\phi$ alone need not be constant.
+> 3. In the parallel-transported orthonormal frame the deviation equation reads $a_{\rm rel}=-c^2R^{\hat i}{}_{\hat0\hat i\hat0}\xi$ without summing that principal direction. Divide by $-c^2\xi$. The result has dimensions of inverse length squared.
 
 ## Provenance
 

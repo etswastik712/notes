@@ -21,6 +21,9 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 > - 🟡 **Extra · book:** Non-Abelian connections, curvature, parallel transport, pure gauge, gauge fixing, Faddeev–Popov ghosts and BRST.
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
+> [!intuition] Starting point
+> Colour components are complex amplitudes referred to a local internal basis. Changing bases at one event independently of its neighbour changes a naive finite difference. A connection tells you how to transport the neighbouring vector before subtracting it. The matrices need not commute, so transport order matters.
+
 > [!key] After this chapter you can
 > - Derive the commutator term in a non-Abelian field strength.
 > - Read the interactions and explain the role of ghosts.
@@ -149,6 +152,19 @@ Use $A_x=aT^1,A_y=bT^2$ in SU(2) with all other components zero and no coordinat
 > 3. If both potentials instead share one generator, the field strength is zero for this constant example and the rectangular holonomy is the identity. Thus nonzero coordinates $A_x,A_y$ alone cannot decide between the two cases.
 >
 > **Final check.** The trace of the small loop starts responding at quadratic order in the area correction because the linear curvature generator is traceless. A nonzero generator and a gauge-invariant trace can start at different orders.
+
+### Test the derivation on a changed assumption
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original practice*
+
+1. Can two constant gauge potentials along perpendicular spatial directions have zero field strength?
+2. Why is the ghost transformation proportional to the Lie bracket rather than the symmetric generator product?
+3. A gauge transformation acts on a Wilson line as $W\to U_fWU_i^{-1}$. Under what condition does its trace remove the endpoint dependence?
+
+> [!derivation]- Reasoning and checks
+> 1. The derivative terms vanish. If both are proportional to the same generator their commutator vanishes too. Potentials along two noncommuting generators can yield a nonzero field even though they are constant.
+> 2. Under interchange $a,b$, $c^ac^b$ changes sign. Contracting it with the symmetric anticommutator gives zero term by term in the summed pair. The antisymmetric generator bracket survives.
+> 3. When the line closes, $U_f=U_i$ at the common endpoint. Cyclicity then gives $\mathrm{tr}(U_iWU_i^{-1})=\mathrm{tr}W$. For an open line one can instead attach matter factors with compensating endpoint transformations.
 
 ## Provenance
 

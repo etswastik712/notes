@@ -21,6 +21,9 @@ tags: [subject/gravitation, type/chapter, extra/book, extra/beyond, src/book, st
 > - 🟡 **Extra · book:** Linearisation, coordinate gauge, transverse-traceless waves, strain, quadrupole radiation and energy flux.
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
+> [!intuition] Starting point
+> A small dimensionless perturbation $h_{\mu\nu}$ changes the metric from Minkowski space. Coordinate changes also alter its components. Require an observable effect on separated free masses, then determine which components describe polarisation and which just reflect the coordinate choice.
+
 > [!key] After this chapter you can
 > - Derive the wave equation for a weak metric perturbation.
 > - Compute how a plus polarisation deforms free test masses.
@@ -169,6 +172,19 @@ A wave arrives normal to the plane of two ideal orthogonal short-arm interferome
 > 3. One strain time series gives one linear combination of the polarisations. With unknown direction or unequal transfer functions, the network problem includes more parameters. Calibration, arrival timing and the model relating amplitudes and phase help break degeneracies.
 >
 > **Final check.** If both instruments were rotated by the same physical angle, their response relative to fixed source axes would change. A simultaneous change of coordinate axes and components leaves each physical response the same.
+
+### Test the derivation on a changed assumption
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original practice*
+
+1. What is the response of a short baseline in the transverse plane at $45^\circ$ to the principal axes of a pure plus wave?
+2. At fixed wave frequency, double the chirp mass of a slow circular binary. By what factor does the leading frequency derivative change?
+3. Can a perfectly spherical time-dependent pulsation of an isolated star radiate a quadrupole wave?
+
+> [!derivation]- Reasoning and checks
+> 1. The first-order fractional length change is $\tfrac12h_+(\cos^2\theta-\sin^2\theta)$. At $45^\circ$ it vanishes. Rotating the baseline changes the projection, so zero in this orientation does not imply zero wave.
+> 2. $\dot f\propto\mathcal M^{5/3}f^{11/3}$ follows by dividing radiated power by the magnitude of the orbital-energy derivative. At unchanged $f$ the factor is $2^{5/3}\simeq3.17$.
+> 3. Angular averaging gives a second moment proportional to $\delta_{ij}$ at all times. Subtracting its trace leaves zero, hence all time derivatives of the trace-free quadrupole are zero. A nonspherical mode can give a signal.
 
 ## Provenance
 

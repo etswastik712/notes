@@ -21,6 +21,9 @@ tags: [subject/gravitation, type/chapter, extra/book, extra/beyond, src/book, st
 > - 🟡 **Extra · book:** Spacetime interval, light cones, proper time, inertial motion, accelerated frames and weak-field gravitational redshift.
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
+> [!intuition] Starting point
+> An event is one place at one time. A coordinate time is a label assigned by a clock network, while proper time is what a carried clock reads between meetings. We use signature $(-+++)$, so the squared interval along a massive clock is negative. The invariant elapsed time itself is positive.
+
 > [!key] After this chapter you can
 > - Draw the light cone through an event and classify causal separations.
 > - Calculate proper time along two different worldlines.
@@ -187,6 +190,19 @@ Two stationary observers sit at $r=4M$ and $r=9M$ outside a Schwarzschild black 
 > 3. Inward transmission reverses the ratio. With the outer observer emitting once per proper second, the inner receiver sees $1.247$ Hz. Do not infer that the clocks disagree about which frequency was emitted. Each is reporting a local rest-frame measurement at a different event.
 >
 > **Final check.** The outward and inward frequency factors multiply to one for the same stationary pair. This check would not automatically apply to a time-dependent metric with receivers whose worldlines are changed during the exchange.
+
+### Test the derivation on a changed assumption
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original practice*
+
+1. A clock moves at $0.8c$ for $10$ s in an inertial lab. How much proper time does it accumulate?
+2. For static lapses $N_e=0.8$, $N_r=1$, what frequency does a receiver measure from a source emitting locally at $500$ Hz?
+3. Can the same two distinct events be simultaneous in some inertial frame if a light signal connects them?
+
+> [!derivation]- Reasoning and checks
+> 1. Substitute into $d\tau=dt\sqrt{1-v^2/c^2}$ to obtain $6$ s. Constant speed lets the factor come outside the integral. Synchronised lab clocks provide the $10$ s coordinate interval.
+> 2. A local emission period corresponds to coordinate period $1/(500N_e)$. The receiver multiplies that interval by $N_r$. Inverting gives $\nu_r=(0.8/1)500=400$ Hz.
+> 3. For a null separation $|\Delta x|=c|\Delta t|$. The required boost $v=c^2\Delta t/\Delta x$ has magnitude $c$. No inertial clock reaches that speed, so the two events cannot be simultaneous in an inertial frame.
 
 ## Provenance
 

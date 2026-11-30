@@ -21,6 +21,9 @@ tags: [subject/nuclear-particle, type/chapter, extra/book, extra/beyond, src/boo
 > - 🟡 **Extra · book:** Differential cross sections, Rutherford scattering, form factors, particle detection and Poisson counting.
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
+> [!intuition] Starting point
+> Start with a beam of known particles per area per time, one target and a small detector at a known angle. A cross section assigns an effective area to the events seen in that angular bin. Later, luminosity counts the exposure and efficiency describes the fraction a real apparatus accepts.
+
 > [!key] After this chapter you can
 > - Relate an observed count to a cross section.
 > - Use the low-momentum form factor to infer a characteristic radius.
@@ -187,6 +190,19 @@ Two angular bins have equal luminosity and solid angle. After backgrounds they c
 > 3. These two bins constrain a ratio, not the absolute radii without a form-factor model and momentum calibration. A resolution correction can move events between them if the scattering distribution rises sharply forward. Use the likelihood or a response map when those effects are appreciable.
 >
 > **Final check.** Efficiency enters the exposure, so divide by it. Multiplying by it would further suppress the bin with the less complete reconstruction.
+
+### Test the derivation on a changed assumption
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original practice*
+
+1. At a fixed Rutherford angle, double the relative kinetic energy. Which impact parameter contributes and how does the differential cross section change?
+2. A uniform sphere has $F(q)=1-q^2R^2/10+\cdots$. What rms radius would a small-$q$ measurement infer?
+3. In a two-bin angular detector, half the events in the left bin migrate right and none migrate left. Can a single common efficiency fix the angular distribution?
+
+> [!derivation]- Reasoning and checks
+> 1. $b=(K/2E)\cot(\theta/2)$ halves. Both $b$ and $|db/d\theta|$ halve in the area-to-solid-angle conversion, so $d\sigma/d\Omega$ falls by four. This assumes the charges remain nonrelativistic and pointlike.
+> 2. Compare with $1-q^2\langle r^2\rangle/6$. Matching coefficients yields $\langle r^2\rangle=3R^2/5$. A diffraction radius $R$ and the root-mean-square radius refer to different integrals of the same model.
+> 3. For true counts $(L,R)$ the observed counts are $(L/2,R+L/2)$. Total efficiency is one, so scaling cannot undo the migration. With known response the ideal inversion is $L=2N_L$, $R=N_R-N_L$, with uncertainties from both observed bins.
 
 ## Provenance
 

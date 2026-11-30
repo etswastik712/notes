@@ -21,6 +21,9 @@ tags: [subject/nuclear-particle, type/chapter, extra/book, extra/beyond, src/boo
 > - 🟡 **Extra · book:** Charged and neutral weak currents, effective Fermi theory, CKM, CP violation and neutrino oscillation.
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
+> [!intuition] Starting point
+> The weak charged current picks states by flavour. Free propagation picks states by mass. A mixing matrix is the change of basis connecting those two preparations and measurements. The phases of interfering amplitudes matter even when the detector ultimately records separate events.
+
 > [!key] After this chapter you can
 > - Connect a low-energy four-fermion vertex to $W$ exchange.
 > - Predict a neutrino oscillation probability and distinguish mixing from decay.
@@ -153,6 +156,19 @@ In a two-flavour toy model take $\sin^22\theta=0.8$. An experiment samples a bro
 > 3. In real data the flux, interaction cross section and efficiency weight the phase average. The uniform phase result is a useful limiting check, not a replacement for integrating those weights.
 >
 > **Final check.** The mean survival probability is $0.6$ in this ideal two-channel example.
+
+### Test the derivation on a changed assumption
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original practice*
+
+1. If all three neutrino mass eigenvalues are equal, can a non-diagonal mixing matrix alone produce vacuum oscillation?
+2. For two flavours, $\Delta m^2=2.5\times10^{-3}\,\mathrm{eV}^2$ and $E=1$ GeV, estimate the first vacuum maximum.
+3. Why can a unitary redefinition remove phases from a charged current without changing any decay rate?
+
+> [!derivation]- Reasoning and checks
+> 1. Every component acquires the same phase. The amplitude reduces to that common phase times $\sum_i U_{\beta i}U^*_{\alpha i}=\delta_{\beta\alpha}$. A relative propagation phase is required.
+> 2. Set the phase $1.267\Delta m^2L/E=\pi/2$. This gives $L\simeq496$ km. The height of the maximum is $\sin^2(2\theta)$, independently of that distance in vacuum.
+> 3. Rephasing a quark multiplies the relevant row or column of $V$ by a unit complex phase. External states change convention too. Absolute squares and invariant products in interference terms are unchanged. Counting only combinations surviving such rephasings isolates physical phases.
 
 ## Provenance
 

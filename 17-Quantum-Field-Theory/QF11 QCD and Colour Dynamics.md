@@ -21,6 +21,9 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 > - 🟡 **Extra · book:** QCD action, colour factors, asymptotic freedom, confinement, chiral symmetry and the partonic regime.
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
+> [!intuition] Starting point
+> A flavour is a quark species such as up or down. Colour is its three-component gauge index. A rotation of the colour basis mixes the components of a given flavour. The strong coupling measures the strength of their interaction at a specified resolution. The number of active flavours affects the scale dependence.
+
 > [!key] After this chapter you can
 > - Compute the sign and size of short-distance colour interactions.
 > - Explain running, confinement and residual nuclear forces as different parts of the same hierarchy.
@@ -177,6 +180,19 @@ Use the chapter's illustrative five-flavour running expression and estimate $\al
 > 3. Run the scale down near $\Lambda$ and the loop expansion fails even though the group theory remains exact. The loss of perturbative control concerns the use of the exchange approximation for a long-distance physical system, not the validity of the representation decomposition.
 >
 > **Final check.** The scale choice and the colour channel are independent inputs. Changing energy does not turn a representation singlet into an octet.
+
+### Test the derivation on a changed assumption
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original practice*
+
+1. What happens to the one-loop sign if an SU(3) theory has seventeen light Dirac flavours in the fundamental?
+2. In two-flavour chiral theory, halve both quark masses while holding the low-energy constants fixed. Predict the leading pion mass ratio.
+3. For a singlet quark–antiquark pair, show that $T_1\cdot T_2=-C_F$.
+
+> [!derivation]- Reasoning and checks
+> 1. $\beta_0=11-34/3=-1/3$. With the text's minus sign for $dg/d\ln\mu$, weak coupling grows toward larger $\mu$. This is a hypothetical field content and is different from physical QCD.
+> 2. $m_\pi^2=B(m_u+m_d)$ falls by a factor two, so $m'_\pi/m_\pi=1/\sqrt2$. Electromagnetic effects and higher-order quark mass terms were omitted.
+> 3. $(T_1+T_2)^2$ annihilates a singlet. Both constituent quadratic Casimirs are $C_F$, including on the conjugate representation. Expanding the square gives $0=2C_F+2T_1\cdot T_2$. The negative factor gives attraction in the short-distance Coulomb potential.
 
 ## Provenance
 

@@ -21,6 +21,9 @@ tags: [subject/nuclear-particle, type/chapter, extra/book, extra/beyond, src/boo
 > - 🟡 **Extra · book:** Partial waves, reaction resonances, spectroscopy, reduced matrix elements and stellar reaction rates.
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
+> [!intuition] Starting point
+> A channel specifies the particle species and internal states in the entrance or exit of a reaction. Expand an incident wave into states of definite orbital angular momentum. Flux can leave each elastic channel into other final states while the sum over *all* channels still conserves probability.
+
 > [!key] After this chapter you can
 > - Use partial-wave absorption to find a reaction cross section.
 > - Calculate a stellar reaction energy scale and use lifetimes to compare nuclear transitions.
@@ -157,6 +160,19 @@ In the same smooth-$S(E)$ model, increase $k_BT$ from 1 keV to 2 keV at fixed $E
 > 3. The window calculation locates energies worth investigating, but an actual rate still needs nuclear matrix elements or cross-section measurements over that range.
 >
 > **Final check.** The window moves by less than a factor two and broadens. That follows from balancing two different exponent powers.
+
+### Test the derivation on a changed assumption
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original practice*
+
+1. For one $p$ wave with $\eta_1=0.8$, find its contribution to $\sigma_{\rm reaction}$ in units of $\pi/k^2$.
+2. Two pure E1 lines have equal reduced strengths and energies in ratio $3/2$. What is their radiative partial-width ratio?
+3. When can one replace a narrow resonance's Maxwell weight by its value at $E_R$ in a thermal average?
+
+> [!derivation]- Reasoning and checks
+> 1. The outgoing elastic flux fraction is $0.8^2=0.64$. Multiply the missing $0.36$ by $2\ell+1=3$, giving $1.08$. A phase of $S_1$ would affect elastic angular interference but drops out of this loss.
+> 2. The photon mode density contributes two powers of energy and the field matrix element one. Thus the ratio is $(3/2)^3=27/8$. To test the prediction compare partial radiative widths for these specific lines.
+> 3. The Boltzmann factor varies by a fractional amount of order $\Gamma/(k_BT)$ across one width, so require $\Gamma\ll k_BT$. Thresholds and the other energy-dependent factors must also be sufficiently far away or smooth across the peak. Narrow compared with $E_R$ alone is insufficient.
 
 ## Provenance
 

@@ -21,6 +21,9 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 > - 🟡 **Extra · book:** One-loop scalar integrals, power counting, counterterms, schemes, QED Ward identity and soft cancellation.
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
+> [!intuition] Starting point
+> A loop momentum is an internal variable unmeasured by the external detectors. A regulator limits or analytically defines the integration. A renormalisation condition specifies the measured quantity held fixed as that regulator is removed. Keep the regulator scale distinct from the physical external momentum.
+
 > [!key] After this chapter you can
 > - Diagnose a superficially divergent graph.
 > - Separate a regularisation convention from a physical renormalisation condition.
@@ -192,6 +195,19 @@ Model a one-loop observable by $A(E)=g(\mu)+b\,g(\mu)^2\ln(E/\mu)$ with $b>0$ an
 > 3. With illustrative $g(\mu)=0.10$, $b=1$, $E=4\mu$, the original expression gives $A\simeq0.11386$. If you move the scale to $2\mu$ and consistently discard all cubic terms, its tree shift and remaining log each supply about $0.00693$, giving the same result.
 >
 > **Final check.** A scale variation with fixed $g$ would instead change $A$ by $-b g^2\ln2$ and compare two input conventions inconsistently.
+
+### Test the derivation on a changed assumption
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original practice*
+
+1. At large Euclidean momentum, why is a scalar bubble logarithmic in four dimensions but ultraviolet finite in three?
+2. Take $B(p)=10+0.4$ and $B(0)=10+0.1$ as a toy regulated graph. What is the subgraph-and-overall subtracted bubble-chain factor?
+3. If a virtual correction contains $-a\ln(E/\lambda)$ and unresolved real emission gives $a\ln(\Delta E/\lambda)$, what remains when the regulator is removed?
+
+> [!derivation]- Reasoning and checks
+> 1. Two propagators yield $k^{-4}$. The radial measures scale as $k^3dk$ and $k^2dk$ respectively. The resulting tails $dk/k$ and $dk/k^2$ have different convergence at infinity. Positive mass can independently regulate the infrared.
+> 2. Combine the two one-loop subtractions and the constant as $B(p)^2-2B(0)B(p)+B(0)^2=(0.3)^2=0.09$. Raising both regulator-dependent constants by a hundred leaves the answer unchanged. Subtracting only the squares would leave a growing cross term.
+> 3. Add before taking the limit. The two $\ln\lambda$ terms cancel and the result is $a\ln(\Delta E/E)$. The remaining logarithm changes with the physical resolution, which defines the observable.
 
 ## Provenance
 

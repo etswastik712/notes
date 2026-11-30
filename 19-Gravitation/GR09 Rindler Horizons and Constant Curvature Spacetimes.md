@@ -21,6 +21,9 @@ tags: [subject/gravitation, type/chapter, extra/book, extra/beyond, src/book, st
 > - 🟡 **Extra · book:** Uniform acceleration, Rindler horizons, global versus patch descriptions, de Sitter and anti-de Sitter.
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
+> [!intuition] Starting point
+> Ask which events can send light to one observer for the entire future of that observer. Restricted access can occur even in flat spacetime for an accelerating observer. Use radial null trajectories to decide which edges of a coordinate chart are physical causal limits.
+
 > [!key] After this chapter you can
 > - Derive the Rindler metric directly from flat spacetime.
 > - Use the sign of $\Lambda$ to compare de Sitter and anti-de Sitter geometry.
@@ -152,6 +155,19 @@ A worldline in Minkowski spacetime has $X^2-T^2=4$ in units with $c=1$ and stays
 > 3. In this example curvature is identically zero since the metric came from an ordinary coordinate transformation of flat spacetime. The asymptote describes the accelerated observer's signal access. In Schwarzschild the local Rindler form similarly organises a nonextremal horizon, while additional metric components give nonzero spacetime curvature.
 >
 > **Final check.** A nonzero accelerometer reading and a horizon do not by themselves identify a gravitational curvature tensor.
+
+### Test the derivation on a changed assumption
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original practice*
+
+1. A radial light ray starts at the origin of global AdS. What fraction of the origin-to-boundary coordinate travel time passes before it reaches $r=L$?
+2. At fixed Rindler radius $\rho$, what happens to proper acceleration and proper time per boost-time interval if $\rho$ doubles?
+3. For four-dimensional vacuum with $\Lambda=-3/L^2$, find $R$ and say whether that scalar alone establishes global AdS.
+
+> [!derivation]- Reasoning and checks
+> 1. $L\arctan(1)=\pi L/4$ at that radius, compared with $\pi L/2$ to the conformal boundary. The fraction is one-half despite the unbounded remaining radial coordinate distance.
+> 2. For the chart $T=\rho\sinh\eta,\ X=\rho\cosh\eta$, the interval gives $d\tau=\rho\,d\eta$ and the norm of the four-acceleration is $1/\rho$ in $c=1$ units. Proper time per interval doubles and acceleration halves.
+> 3. Tracing $R_{\mu\nu}=\Lambda g_{\mu\nu}$ gives $R=-12/L^2$. This is necessary but not sufficient: the Weyl tensor can be nonzero in another Einstein space with the same trace. Constant sectional curvature and a global choice of spacetime are additional information.
 
 ## Provenance
 

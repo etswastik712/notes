@@ -21,6 +21,9 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 > - 🟡 **Extra · book:** Lorentz-invariant scalar action, Klein–Gordon modes, Cauchy data and causal Green functions.
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
+> [!intuition] Starting point
+> A real scalar assigns one number to each event. Two observers can give that event different coordinates and still agree on the number. We want an equation that predicts the same reading in both descriptions. In this chapter $c=1$ so the time axis is measured in length units.
+
 > [!key] After this chapter you can
 > - Build a Lorentz scalar from field gradients.
 > - Derive the normal-mode dynamics and solve a forced oscillator with a retarded kernel.
@@ -212,6 +215,19 @@ A Fourier mode has $q(0)=\dot q(0)=0$, $\omega=2$, and a source $J=3$ only for $
 > 3. For $T=\pi$ the period has completed. Both $q(T)$ and $\dot q(T)$ vanish and no excitation remains. The source did positive work during part of the motion and negative work during the rest. Directly, $\dot H=\dot q\,J$, so the integrated work before switch-off is $3[q(T)-q(0)]$. This agrees with both energies.
 >
 > **Final check.** This same calculation for each momentum mode gives an outgoing free field whose spectrum depends on the timing of the drive as well as its spatial shape.
+
+### Test the derivation on a changed assumption
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original practice*
+
+1. For $\omega(k)=\sqrt{k^2+m^2}$ at $k=m>0$, find the phase and group speeds. Can a changing source signal at the faster speed?
+2. Apply the retarded massless Green function to a source $J(t,\mathbf x)=s(t)\delta^3(\mathbf x)$. What is seen at radius $r>0$?
+3. For two massive solutions with identical data inside radius $3$ at $t=0$ and identical sources in its causal development, where must they agree at $t=2$?
+
+> [!derivation]- Reasoning and checks
+> 1. $\omega/k=\sqrt2$ and $d\omega/dk=k/\omega=1/\sqrt2$ in $c=1$ units. The first tracks a crest in an extended mode. A new source can influence only its causal future, as the shrinking-ball energy bound demonstrated.
+> 2. Time convolution sets the source time to $t-r$ and the spatial delta fixes the source location. The field is $s(t-r)/(4\pi r)$. Moving the detector to twice the radius halves the amplitude and adds a delay $r$.
+> 3. Take their difference so the common source cancels. Its energy in the ball of radius $3-t$ starts at zero and cannot grow. They agree inside radius $1$ at $t=2$. Outside that guarantee they may still agree, depending on the unspecified data.
 
 ## Provenance
 

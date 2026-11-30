@@ -21,6 +21,9 @@ tags: [subject/nuclear-particle, type/chapter, extra/book, extra/beyond, src/boo
 > - 🟡 **Extra · book:** Nuclear size, mass defects, separation energies, the liquid-drop and Fermi-gas models, shell closures and collective motion.
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
+> [!intuition] Starting point
+> $Z$ counts protons, $N$ neutrons and $A=N+Z$. A positive binding energy is the energy you must return to take a bound ground state apart into free nucleons at rest. Some models predict trends; shell gaps, radii and individual level energies must ultimately be tested against data.
+
 > [!key] After this chapter you can
 > - Compute binding and separation energies using consistent masses.
 > - Explain which observables distinguish bulk, single-particle and collective descriptions.
@@ -78,6 +81,21 @@ At fixed $A$, ignore pairing and replace $Z(Z-1)$ with $Z^2$. Maximising $B$ giv
 
 ![[fig_np02_binding.png|680]]
 *The semi-empirical terms produce a broad maximum in binding per nucleon. The curves evaluate a model, with shell and pairing corrections omitted here.*
+
+### Why does nuclear binding approximately saturate while electric repulsion does not?
+
+<span class="scope-extra-book">extra · book</span> *Long-distance nuclear force and the liquid-drop approximation*
+
+The empirical radius law gave a roughly constant interior density. That observation alone does not say why the binding per nucleon stays roughly constant. If every pair interacted equally, there would be $A(A-1)/2$ pairs. To get an energy proportional to $A$ instead, each particle deep inside must have only a finite effective number of binding neighbours. A short-range interaction in a nearly uniform medium does exactly this: within distance $\ell$ there are roughly $4\pi\rho_0\ell^3/3$ neighbours, independent of the total size once $R\gg\ell$. A layer of thickness $\ell$ at the surface misses some of these neighbours. Its population scales as $4\pi R^2\ell\,\rho_0\propto A^{2/3}$. These counts explain the powers and the opposite signs of the bulk and surface terms. They do not determine the empirical coefficients.
+
+Where could a finite length come from in a field description? In natural units consider the static response of a free scalar to a point source, $(-\nabla^2+m^2)G=\delta^3(\mathbf r)$. Away from the source spherical symmetry gives $\nabla^2 G=(rG)''/r$. Thus $rG$ solves $u''=m^2u$. Keep the decaying exponential at infinity for $m>0$. The coefficient follows by integrating over a tiny sphere: the volume integral of $m^2G$ tends to zero, leaving $-4\pi r^2G'\to1$. Consequently
+$$
+G(r)=\frac{e^{-mr}}{4\pi r}.
+$$
+Its $m\to0$ limit is the long-range Coulomb kernel. A nonzero exchange mass gives a length $\ell=\hbar c/(mc^2)$. With a pion mass-energy around $140$ MeV this length is about $1.4$ fm. The scalar example derives the range. The pion carries spin-parity $0^-$ and isospin, with momentum-dependent nucleon couplings. Its actual exchange produces spin, isospin and tensor dependence beyond this radial example. A pion range by itself cannot predict saturation density, which also involves the balance of attraction, short-distance repulsion, fermion motion and many-body effects.
+
+> [!intuition] Two uses of the word strong
+> Colour binds quarks into colour-singlet nucleons. At nuclear distances a proton and neutron are already composite singlets. The lightest allowed exchanged hadrons can propagate farthest between them because their mass gives the slowest exponential decay. This relates the pion in [[QF11 QCD and Colour Dynamics]] to the range inferred here without treating two nuclei as externally visible colour charges.
 
 ### Show where two bulk powers come from
 
@@ -199,6 +217,19 @@ An illustrative isotope sequence with $Z$ fixed has neutron separation energies 
 > 3. Use spectroscopy as a second test: unusually high energy of the first $2^+$ or weak quadrupole collectivity near the candidate closure would be consistent with a robust shell. Shape transitions or changes in deformation can also affect separation differences. Distinguish a model-grounded interpretation from a closure inferred from one irregular point.
 >
 > **Final check.** The two-neutron sum removes one intermediate binding energy exactly. It should always reproduce the same result as the difference of the two tabulated endpoint binding energies.
+
+### Test the derivation on a changed assumption
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original practice*
+
+1. If the same short-range interaction acted in a two-dimensional constant-density drop, how would its boundary correction scale with particle number?
+2. Why does a two-neutron separation energy from neutral atomic masses avoid subtracting two electron rest masses?
+3. For a short-range kernel $e^{-r/\ell}/r$, compare its value at $2\ell$ with that at $\ell$.
+
+> [!derivation]- Reasoning and checks
+> 1. The area scales as $R^2\propto A$. The number within a fixed interaction length of the boundary scales as the circumference $R\propto A^{1/2}$. This contrasts with $A^{2/3}$ for the surface of a three-dimensional drop.
+> 2. Neighbouring isotopes have the same proton number and electron count. In $M_{\rm atom}(Z,N-2)+2m_n-M_{\rm atom}(Z,N)$ the electron rest masses cancel. Small isotope-dependent electronic binding corrections are a separate precision issue.
+> 3. The ratio is $(e^{-2}/2\ell)/(e^{-1}/\ell)=1/(2e)\simeq0.184$. Pure $1/r$ would give $1/2$. The extra exponential is why nearby nucleons dominate the simple range argument.
 
 ## Provenance
 

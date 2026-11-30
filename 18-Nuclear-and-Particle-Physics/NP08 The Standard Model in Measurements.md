@@ -21,6 +21,9 @@ tags: [subject/nuclear-particle, type/chapter, extra/book, extra/beyond, src/boo
 > - 🟡 **Extra · book:** Standard Model fermions and gauge charges, Higgs production and decay, conservation laws and precision evidence.
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
+> [!intuition] Starting point
+> A representation tells you the internal components a gauge transformation mixes. The triplet index labels three colours, the doublet index two weak components, and hypercharge fixes the Abelian coupling once its normalisation is chosen. Their measured coupling constants and the Higgs vacuum scale must be supplied to obtain rates.
+
 > [!key] After this chapter you can
 > - Read the gauge charges of one generation and infer allowed vertices.
 > - Connect electroweak parameters and Higgs properties to observable rates.
@@ -134,6 +137,19 @@ A toy scalar has partial widths $\Gamma_A=1$, $\Gamma_B=3$ and no other modes. I
 > 3. A coupling change could also affect production or both visible widths. Real inference uses independent channels to distinguish these possibilities. Line shapes must be modelled with interference and detector resolution when those are important.
 >
 > **Final check.** Branching fractions including unseen channels still sum to one. This is why invisible width can alter visible rates without changing how they divide among themselves.
+
+### Test the derivation on a changed assumption
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original practice*
+
+1. A left-handed weak doublet has hypercharge $-1/2$. Determine the two electric charges and which component can couple electromagnetically at tree level.
+2. If all visible partial widths remain fixed but an invisible channel opens, predict the changes in the total width and a visible branching fraction.
+3. In the two-bin example why is $\sqrt{\hat\mu}$ a coupling magnitude only under a specified rate model?
+
+> [!derivation]- Reasoning and checks
+> 1. Add $T_3=\pm1/2$ to $Y$. The upper entry has charge zero, the lower $-1$. The photon term is proportional to $eQ$, leaving the lower entry coupled to the photon.
+> 2. Add the positive new partial width to the denominator $\Gamma_{\rm tot}$. The intrinsic resonance broadens and each original fraction $\Gamma_i/\Gamma_{\rm tot}$ falls. A visible rate also depends on production and efficiency.
+> 3. For one amplitude proportional to $g$, squaring gives $g^2$ and a fixed branching fraction preserves that law. If another coherent amplitude contributes, the squared sum has an interference term linear in $g$. If the total width changes, the branching ratio introduces another dependence.
 
 ## Provenance
 

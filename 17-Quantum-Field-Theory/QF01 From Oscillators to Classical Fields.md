@@ -21,6 +21,9 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 > - 🟡 **Extra · book:** Local actions, chain and continuum limits, boundary data, field Euler–Lagrange equations and the classical Hamiltonian.
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
+> [!intuition] Starting point
+> One bead has one measured height and one velocity. Track exactly which changes when another bead is added. The letter $u$ always means height, $x$ labels the original location, and $t$ is the time of the snapshot. A partial derivative varies just one of those two coordinates.
+
 > [!key] After this chapter you can
 > - Recognise the configuration of a field as an entire spatial function.
 > - Derive the wave equation twice and explain the status of its boundary conditions.
@@ -145,6 +148,22 @@ Insert $u=A\sin(kx)\cos(\omega t)$ to find $Tk\cos(k\ell)+k_e\sin(k\ell)=0$. Wit
 > [!intuition] An echo carries boundary information
 > At a pin, the reflected disturbance has the opposite sign so the outgoing and incoming heights cancel. At an ideal free end, the slopes cancel and the displacements add. Repeated reflections of the pulse select different standing waves.
 
+### Derive what a boundary can tell a travelling pulse
+
+<span class="scope-extra-beyond">extra · beyond</span> *Worked boundary-value problem connecting displacement, power and frequency*
+
+Two long strings meet at $x=0$. How much of a pulse gets through? Let both carry tension $T$ and have linear mass densities $\rho_1,\rho_2$. Write $c_i=\sqrt{T/\rho_i}$. A sinusoidal source of angular frequency $\omega$ on the left launches a wave of displacement amplitude $A$. Because the junction is fixed in location and its response is linear and time independent, all three waves have the same temporal dependence $e^{-i\omega t}$. Their wavenumbers can differ, $k_i=\omega/c_i$. Suppressing the time factor and taking real parts at the end, the two displacements are
+$$u_1=Ae^{ik_1x}+Be^{-ik_1x},\qquad u_2=Ce^{ik_2x}.$$
+The right side has no incoming wave from infinity. A tied junction has a single height, so $A+B=C$. A massless junction cannot sustain a net transverse force, so $T u_{1x}(0)=T u_{2x}(0)$, or $Tk_1(A-B)=Tk_2 C$. Define $Z_i=T/c_i=\sqrt{T\rho_i}$, with units $\mathrm{kg\,s^{-1}}$. For a travelling wave the transverse force amplitude divided by the velocity amplitude is $Tk_i/\omega=Z_i$. This mechanical impedance quantifies the force needed to move a travelling disturbance of a given velocity. Eliminating $C$ gives
+$$
+\frac BA=\frac{Z_1-Z_2}{Z_1+Z_2},\qquad
+\frac CA=\frac{2Z_1}{Z_1+Z_2}.
+$$
+Which fraction of the incident *energy* follows each route? The local work per time crossing a cut is $-T u_xu_t$, as derived from the energy equation below. For one right-going sinusoid its time average is $Z_i\omega^2|A|^2/2$. A left-going wave reverses its sign. The reflected power fraction is therefore $|B/A|^2$, and the transmitted fraction is $(Z_2/Z_1)|C/A|^2$. Adding their numerators gives $(Z_1-Z_2)^2+4Z_1Z_2=(Z_1+Z_2)^2$. Their sum is exactly one as required for a junction with no loss or inertia.
+
+> [!example] A larger displacement can carry less power
+> With $Z_2=Z_1/3$, the reflected displacement is $A/2$ and the transmitted displacement is $3A/2$. Their power fractions are $1/4$ and $3/4$. The increased transmitted height is consistent with energy conservation because the lighter string needs less force. With $Z_2\to\infty$ the reflected amplitude tends to $-A$, reproducing a pinned end. With $Z_2\to0$ it tends to $+A$, reproducing a free end.
+
 ## Hamiltonian and energy transport
 
 <span class="scope-extra-book">extra · book</span> *Franklin §3.1–3.2; Avtar var.several-independent-variables*
@@ -253,6 +272,19 @@ Pin a string at both ends and pull its midpoint to height $A$, keeping each half
 > 4. An energy contribution is $Ta_n^2k_n^2\ell/4$, which decreases like $1/n^2$ for odd $n$, so the sum converges. Compute the value directly at release: $u_x=\pm2A/\ell$ on each half, giving $H=(T/2)\int_0^\ell u_x^2dx=2T A^2/\ell=2.0$ mJ. The single corner at the midpoint does not change this integral. Its high-wavenumber components expose the eventual limits of a discrete physical string rather than an energetic divergence.
 >
 > **Final check.** Energy from the fundamental alone is about $1.62$ mJ. It is most of the total but less than $2.0$ mJ. The difference is carried by the remaining odd modes.
+
+### Test the derivation on a changed assumption
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original practice*
+
+1. Can a string with twice the tension have exactly the old frequencies and yet transmit a different power for the same incident displacement?
+2. At a junction let $Z_2=4Z_1$. Predict the sign of the reflected pulse and the energy delivered to the second string.
+3. Suppose the junction has mass $m_e$. Which boundary equation changes and why would different frequencies then reflect differently?
+
+> [!derivation]- Reasoning and checks
+> 1. Double the mass per length as well. Then $c_s^2=T/\rho$ stays fixed and every $c_s k_n$ stays fixed. But $Z=T/c_s$ doubles. The power $Z\omega^2 A^2/2$ doubles because moving the string at the same velocity now requires twice the transverse force.
+> 2. Continuity gives $B/A=-3/5$ and $C/A=2/5$. The reflected pulse flips sign. Its power fraction is $9/25$ and the transmitted fraction is $4(2/5)^2=16/25$. The total equals one.
+> 3. The height remains continuous. Newton's law for the junction gives $m_e u_{tt}=T_2u_{2x}-T_1u_{1x}$. In a harmonic wave the acceleration term scales as $\omega^2$ and each slope as $\omega$. Their relative weights now depend on frequency.
 
 ## Provenance
 

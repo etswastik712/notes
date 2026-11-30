@@ -21,6 +21,9 @@ tags: [subject/gravitation, type/chapter, extra/book, extra/beyond, src/book, st
 > - 🟡 **Extra · book:** Schwarzschild spacetime, conserved orbital quantities, effective potentials, solar tests and horizons.
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
+> [!intuition] Starting point
+> Outside a static, spherical body choose the radial coordinate so that each sphere has measured area $4\pi r^2$. Its radial coordinate difference need not equal a ruler distance. Solve for clock rates and radial distances first. Then read the motion of light and massive probes using that same metric.
+
 > [!key] After this chapter you can
 > - Compute the circular-orbit or null effective potential.
 > - Explain which physical effects survive coordinates that cross the Schwarzschild horizon.
@@ -41,6 +44,23 @@ Write a static spherical metric with $ds^2=-e^{2\psi(r)}dt^2+dr^2/(1-2m(r)/r)+r^
 
 > [!intuition] Spherical exterior clocks carry one mass scale
 > Closing a spherical surface farther out encloses the same mass. In GR the mass function is likewise constant in the vacuum exterior. The radial shape of clocks and distances still changes with $r$ even though there is no local material density there.
+
+### Calculate the vacuum radial equations from the connection
+
+<span class="scope-extra-book">extra · book</span> *Static spherical exterior in areal radius, signature $(-+++)$*
+
+Write $ds^2=-e^{2\psi}dt^2+e^{2\lambda}dr^2+r^2d\Omega^2$. Using two functions here makes it clear that $g_{tt}g_{rr}=-1$ has to be earned. A prime denotes $d/dr$. Applying the metric connection formula gives $\Gamma^t_{tr}=\psi'$, $\Gamma^r_{tt}=e^{2(\psi-\lambda)}\psi'$, $\Gamma^r_{rr}=\lambda'$, $\Gamma^r_{\theta\theta}=-r e^{-2\lambda}$ and $\Gamma^\theta_{r\theta}=\Gamma^\phi_{r\phi}=1/r$. The remaining angular coefficients are those of the ordinary sphere, with $\Gamma^r_{\phi\phi}=\sin^2\theta\,\Gamma^r_{\theta\theta}$. These last terms are essential even when the matter is spherically symmetric.
+
+Insert the connections in $R_{\mu\nu}=\partial_\rho\Gamma^\rho_{\mu\nu}-\partial_\nu\Gamma^\rho_{\mu\rho}+\Gamma^\rho_{\rho\sigma}\Gamma^\sigma_{\mu\nu}-\Gamma^\rho_{\nu\sigma}\Gamma^\sigma_{\mu\rho}$. For example the $tt$ component starts with $(e^{2(\psi-\lambda)}\psi')'$ and gains $e^{2(\psi-\lambda)}\psi'(\psi'+\lambda'+2/r)-2e^{2(\psi-\lambda)}\psi'^2$ from the products. Collecting terms, set $A=\psi''+\psi'^2-\psi'\lambda'$. The three independent curvatures reduce to
+$$
+R_{tt}=e^{2(\psi-\lambda)}(A+2\psi'/r),\quad
+R_{rr}=-A+2\lambda'/r,\quad
+R_{\theta\theta}=1-e^{-2\lambda}[1+r(\psi'-\lambda')].
+$$
+In vacuum with $\Lambda=0$ all three vanish. Adding $e^{2(\lambda-\psi)}R_{tt}+R_{rr}$ removes $A$ and gives $\psi'+\lambda'=0$. Asymptotic flatness with time normalised at infinity sets the sum to zero. Put $f=e^{-2\lambda}=e^{2\psi}$. Then $R_{\theta\theta}=0$ becomes $1-f-rf'=0$, or $(rf)'=1$. Integrating yields $f=1+C/r$. Match $g_{tt}\simeq-(1+2\Phi)$ and $\Phi=-M/r$ in the weak exterior to find $C=-2M$. This fixes the coefficient and the sign in the Schwarzschild metric. At $M=0$ both functions reduce to their flat values, including in spherical coordinates.
+
+> [!intuition] What is empty outside the star?
+> The three Ricci equations above vanish at every exterior event. Their solutions still contain a constant fixed by the mass inside. A pair of falling bodies measures tidal curvature proportional to $M/r^3$ there. The curvature carrying that information in vacuum is the part of Riemann left after removing its Ricci traces.
 
 ## Turn orbits into a one-dimensional problem
 
@@ -165,6 +185,19 @@ Find $E$ and $\ell$ for the marginal circular orbit of a massive test particle a
 > 3. A rotating body or material structure changes the application. For a spherical star with surface radius exceeding $6M$, the formal Schwarzschild ISCO is inside matter, where the exterior metric does not apply. A black hole has a vacuum exterior down to $2M$ in the idealised nonrotating model.
 >
 > **Final check.** The orbital frequency result uses asymptotic coordinate time, while $E$ comes from a conserved energy per unit rest mass. Neither alone is the reading of an arbitrary local observer at that radius.
+
+### Test the derivation on a changed assumption
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original practice*
+
+1. At $r=4M$ is a Schwarzschild circular orbit possible for a massive test body, and is it stable?
+2. If a grazing ray's impact parameter doubles while $M$ is fixed and both rays stay weak-field, what happens to its deflection?
+3. Why can a falling traveller cross $r=2M$ even though Schwarzschild coordinate time diverges?
+
+> [!derivation]- Reasoning and checks
+> 1. The angular momentum formula gives $\ell^2=Mr^2/(r-3M)=16M^2$, positive. The sign of $V''$ follows $r-6M<0$. An exactly circular timelike solution exists there but a small radial perturbation grows.
+> 2. Both asymptotic shifts are proportional to $M/b$. The total $4M/b$ therefore halves. This scaling stops being accurate near the photon orbit.
+> 3. In ingoing coordinates the radial metric is $-f\,dv^2+2\,dv\,dr$ and its two-dimensional determinant is $-1$ even at $f=0$. An ingoing null line has $v$ constant there and timelike paths can pass inward locally. The singular static time describes a clock network that cannot be held static on the horizon.
 
 ## Provenance
 

@@ -21,6 +21,9 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 > - 🟡 **Extra · book:** Canonical quantisation, normal mode expansion, Fock space, microcausality and time ordering.
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
+> [!intuition] Starting point
+> Start with a single oscillator of frequency $E$ in units with $\hbar=1$. The operator $a^\dagger$ raises its energy by $E$, and $a$ lowers it. On the string each independent mode was already an oscillator. Here its energy quantum is what is counted by a particle detector. The classical field equation stays as an operator equation.
+
 > [!key] After this chapter you can
 > - Read a mode occupation as particle number.
 > - Relate the equal-time commutator to Fourier orthogonality and distinguish causal response from time ordering.
@@ -159,6 +162,19 @@ In a box, take two distinct scalar oscillator modes with energies $2$ and $5$. P
 > 3. Within a sector of definite number, $\langle1|\phi|1\rangle=0$ because the field shifts the number by one. For $(|0\rangle+|1\rangle)/\sqrt2$ in a single mode, the vacuum–particle cross term survives and the mean field can oscillate. A nonzero mean field and a one-particle wave-packet amplitude are distinct quantities.
 >
 > **Final check.** The state has exact particle number but uncertain energy. Quantisation supplies both observables, and a state need not be an eigenstate of both.
+
+### Test the derivation on a changed assumption
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original practice*
+
+1. If $H=E(a^\dagger a+1/2)$, why does one extra quantum have energy $E$ even in a mode already occupied by three quanta?
+2. Evaluate $\int dp^0\,\theta(p^0)\delta((p^0)^2-25)\,(p^0)^2$.
+3. Why can a nonzero vacuum correlation between spacelike points fail to transmit a message, even if a detector is very sensitive?
+
+> [!derivation]- Reasoning and checks
+> 1. Use $[a^\dagger a,a^\dagger]=a^\dagger$ to get $Ha^\dagger|3\rangle=a^\dagger H|3\rangle+Ea^\dagger|3\rangle$. The normalisation factor $\sqrt4$ affects the state's norm, not the energy difference.
+> 2. The roots are $\pm5$ and the absolute slope is $10$ at either root. The step selects $+5$. The integral is therefore $25/10=2.5$. This is the one-dimensional change of variable behind the mass-shell measure.
+> 3. Expand a local unitary $U=1+i\epsilon A(x)+\cdots$. Its change to $B(y)$ is proportional to $[B(y),A(x)]$. Commuting spacelike observables give zero change independently of the initial value of $\langle A(x)B(y)\rangle$. Sensitivity affects the noise floor of a permitted response.
 
 ## Provenance
 

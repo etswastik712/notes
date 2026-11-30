@@ -21,6 +21,9 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 > - 🟡 **Extra · book:** Gaussian fluctuation determinants, Gel'fand–Yaglom, transfer matrices, kinks and dilute instanton sums.
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
+> [!intuition] Starting point
+> A stationary path kills the linear term in an action expansion. The matrix of second derivatives governs Gaussian fluctuations about that path. Multiplying its eigenvalues gives a determinant. A zero eigenvalue means the Gaussian integral along that direction needs a different treatment.
+
 > [!key] After this chapter you can
 > - Evaluate a constant-frequency determinant ratio with an initial-value problem.
 > - Obtain a kink tension and trace how tunnelling lifts double-well degeneracy.
@@ -131,6 +134,19 @@ Set $\lambda=2,v=1$ in the double-well example. Find the spatial derivative at t
 > 3. For an imaginary-time trajectory, the leading amplitude instead contains $\exp(-S_0/\hbar)$. Increasing $S_0/\hbar$ by two reduces the leading amplitude factor by $e^{-2}\simeq0.135$, provided changes to determinant prefactors are treated separately. Approximations that compare amplitudes to probabilities must square only after choosing the physical process.
 >
 > **Final check.** The same shape formula can describe a static spatial profile or a Euclidean trajectory. Its role in the calculation follows from which coordinate it depends on and which boundary data are fixed.
+
+### Test the derivation on a changed assumption
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original practice*
+
+1. A dimensionless Dirichlet fluctuation matrix has diagonal $(2,3,2)$ and off-diagonals $-1$. Find its determinant by initial values.
+2. Why does translating an isolated kink give a fluctuation zero mode?
+3. A dilute gas has tunnelling weight $kT$ per event. How do paths returning to their original well differ from paths ending in the other well?
+
+> [!derivation]- Reasoning and checks
+> 1. Start $D_0=1,D_1=2$. The recurrence gives $D_2=3(2)-1=5$ and $D_3=2(5)-2=8$. A direct determinant expansion produces the same number.
+> 2. Each translated profile $\phi(x-X)$ obeys the same stationary field equation. Differentiate that equation with respect to $X$. The resulting linearised operator annihilates $-\phi'(x-X)$. Boundary conditions must admit that shift for it to be an exact zero mode.
+> 3. Starting in one well, each passage toggles the well. Ordered event times supply $T^n/n!$. Summing even powers gives $\cosh(kT)$ and odd powers gives $\sinh(kT)$, explaining the two exponentials and the associated level splitting.
 
 ## Provenance
 

@@ -21,6 +21,9 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 > - 🟡 **Extra · book:** Continuous global symmetries, the stress tensor, Maxwell action, Gauss constraint, gauge freedom and local phase coupling.
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
+> [!intuition] Starting point
+> A transformation changes a candidate field history. A symmetry means its action changes at most by a boundary term. Follow that change to discover which quantity can cross the boundary of a small region. A gauge change can instead describe exactly the same physical history with other potential values.
+
 > [!key] After this chapter you can
 > - Derive a conserved current and distinguish local conservation from constant total charge.
 > - Vary the electromagnetic potential and count its physical polarisations.
@@ -189,6 +192,19 @@ Two vacuum electromagnetic waves of angular frequency $\omega$ go in opposite di
 > 3. For equal amplitudes the flux average is zero and the fields still carry mean energy density $E_+^2$. The $zz$ stress entry for transverse fields is the energy density in this configuration. A surface can therefore experience momentum transfer even when the average net energy flow through the whole standing pattern is zero.
 >
 > **Final check.** For $E_+=3,E_-=1$ the mean flux and energy density are $4$ and $5$ respectively in consistent units. Their ratio is below one, as expected for a mixture of opposite directions.
+
+### Test the derivation on a changed assumption
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original practice*
+
+1. Can a continuous phase current have a negative local charge density for a free complex field? Use $\phi=Ae^{+iEt}$ with the convention of the text.
+2. In vacuum choose $\mathbf A=\nabla f$ and $V=-\partial_t f$ for smooth $f$. Can the resulting fields give a detector a kick?
+3. What if the external charge in a closed box increases at a rate $I$ while every component of current is set to zero?
+
+> [!derivation]- Reasoning and checks
+> 1. Substituting $\partial_t\phi=iE\phi$ gives $j^0=i(2iE)|A|^2=-2E|A|^2$. Reversing the frequency sign reverses the charge. $j^0$ measures signed phase charge, so it need not be a positive probability density.
+> 2. The curl of a gradient vanishes and the two contributions to $\mathbf E$ cancel by commutation of derivatives. Both fields vanish, hence so does the Lorentz force. A large potential in one gauge can describe the same local measurement as the zero potential.
+> 3. Integrate the proposed continuity law over the box. Its left side is $I$ and its outward current integral is zero. The time derivative of Gauss's law contradicts Ampère–Maxwell evolution. The external-source specification must supply an inward current or conserve total charge.
 
 ## Provenance
 

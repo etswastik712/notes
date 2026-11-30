@@ -21,6 +21,9 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 > - 🟡 **Extra · book:** QED magnetic moment and soft emission, QCD splitting and jet kinematics, Higgs widths and the scale anomaly.
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
+> [!intuition] Starting point
+> An on-shell external electron obeys $p^2=m^2$. A vertex describes its interaction with a photon. Lorentz symmetry and current conservation restrict the spin structures, while scalar form factors multiply those structures. Projecting out one coefficient is analogous to taking a component of a vector in a chosen basis.
+
 > [!key] After this chapter you can
 > - Read the form factors in the on-shell electromagnetic vertex.
 > - Connect a splitting kernel and a partial width to distinct experimental calculations.
@@ -160,6 +163,19 @@ Consider a toy scalar of mass $12$ decaying to two fermion species, with masses 
 > 3. For $m_h\le10$, the heavier on-shell channel closes, and the high-energy ratio is meaningless. In a real measurement, running parameters and radiative corrections may affect the ratios further. The qualitative lesson follows from checking the two-body threshold first.
 >
 > **Final check.** A common colour multiplicity and common scalar mass cancel from the ratio. Neither cancellation removes the velocity dependence.
+
+### Test the derivation on a changed assumption
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original practice*
+
+1. For a signed charge $q$ and $F_1(0)=1$, suppose $F_2(0)=0.002$. Find $g$ and which quantity was changed.
+2. How does the soft emission factor behave if the photon energy is reduced tenfold at fixed angle to a massive charged particle?
+3. For a scalar decaying to a fermion pair just above threshold, why can the width scale as the cube of the final speed?
+
+> [!derivation]- Reasoning and checks
+> 1. The Gordon decomposition gives $g=2(1+0.002)=2.004$. The electric charge stays fixed through $F_1(0)$, while the coefficient of the spin–magnetic-field term increases.
+> 2. $p\cdot k$ is linear in the soft energy and $p\cdot\varepsilon$ stays finite, so the leading amplitude factor grows tenfold. The one-photon measure supplies $\omega d\omega$, giving a logarithmic $d\omega/\omega$ after squaring away from a collinear singularity.
+> 3. Two-body phase space supplies one power of $\beta$. The scalar spin trace contains $p_1\cdot p_2-m_f^2=(m_h^2-4m_f^2)/2$, proportional to $\beta^2$. Their product yields $\beta^3$, so a heavy fermion's larger Yukawa coupling need not overcome threshold suppression.
 
 ## Provenance
 

@@ -21,6 +21,9 @@ tags: [subject/nuclear-particle, type/chapter, extra/book, extra/beyond, src/boo
 > - 🟡 **Extra · book:** Hadronic annihilation ratio, deep inelastic scattering, PDFs, factorisation, jet production and QCD measurements.
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
+> [!intuition] Starting point
+> A lepton delivers a measured four-momentum to a nucleon. The short-distance collision can be computed more simply on a quark, while a distribution records the fractions of the nucleon's longitudinal momentum carried by quarks and gluons. Experiments infer distributions from many collisions at known resolution.
+
 > [!key] After this chapter you can
 > - Use colour and charges to estimate the hadronic annihilation ratio.
 > - Extract a Bjorken variable from kinematic invariants and interpret scaling violations.
@@ -167,6 +170,19 @@ A table lists two events with $Q^2=4\,\mathrm{GeV^2}$. The first has $x_B=1$, th
 > 3. Both points have the same nominal spacelike resolution $Q^2$. The difference comes from energy transfer and available hadronic invariant mass. Classify the regime using both variables instead of treating every high-$Q^2$ event as deep inelastic.
 >
 > **Final check.** The algebra recovers $W=M$ exactly on the $x_B=1$ curve for this definition of Bjorken $x$.
+
+### Test the derivation on a changed assumption
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original practice*
+
+1. At high enough energy for light $u,d,s$ quarks but below charm production, predict the leading hadron-to-muon ratio away from resonances.
+2. A quark carrying $y=0.48$ emits a gluon and retains $z=0.75$ of its momentum. What part of the proton is seen by the daughter and the gluon?
+3. Why does the valence sum rule survive gluon splitting $g\to q\bar q$ while the gluon momentum fraction changes?
+
+> [!derivation]- Reasoning and checks
+> 1. The charges squared sum to $4/9+1/9+1/9=2/3$. Multiply by three colours to obtain $R=2$. Mass thresholds, resonant production and radiative corrections affect a measurement.
+> 2. Multiply fractions: $x_q=0.36$, $x_g=0.12$. They add to the parent's $0.48$. Merely adding or subtracting $y,z$ would mix two different reference momenta.
+> 3. Each created pair adds one to $q$ and one to $\bar q$ and cancels in their difference. The pair shares positive momentum formerly carried by the parent gluon, so the individual species momentum fractions can evolve. Their sum over all species remains one.
 
 ## Provenance
 

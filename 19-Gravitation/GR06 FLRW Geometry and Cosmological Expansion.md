@@ -21,6 +21,9 @@ tags: [subject/gravitation, type/chapter, extra/book, extra/beyond, src/book, st
 > - 🟡 **Extra · book:** FLRW metrics, the Friedmann and continuity equations, redshift, distance measures and cosmological eras.
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
+> [!intuition] Starting point
+> Label an idealised galaxy by a fixed comoving coordinate. A time-dependent scale factor converts two nearby such labels into a ruler distance at a common cosmic time. The history of that scale factor is inferred from light received today, which compares different emission times.
+
 > [!key] After this chapter you can
 > - Relate the scale factor to observed redshift.
 > - Solve Friedmann evolution for simple fluids and distinguish distance measures.
@@ -170,6 +173,19 @@ Assume $k=0$, $\Lambda=0$ and pressureless matter. Normalise $a/a_0=1$ at observ
 > 3. The angular diameter distance is $c/(4H_0)$, and luminosity distance is $4c/H_0$. Both use the same geometry with different source-to-observer conversions. The ratio is $16=(1+z)^2$.
 >
 > **Final check.** At small $z$ the distance expansion starts at $cz/H_0$. That limiting agreement is a check of the sign and coordinate interpretation.
+
+### Test the derivation on a changed assumption
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original practice*
+
+1. For a flat, radiation-only universe without $\Lambda$, determine the age ratio at scale factors $a_0/3$ and $a_0$.
+2. An object at $z=1$ has angular diameter distance $1.6$ Gpc. Under photon conservation what luminosity distance is inferred?
+3. Does measuring $\dot a>0$ at one time imply $\ddot a>0$ at that time?
+
+> [!derivation]- Reasoning and checks
+> 1. Conservation gives $\rho\propto a^{-4}$, whence $H\propto a^{-2}$. Integrating $\dot a\propto a^{-1}$ from the big bang gives $t\propto a^2$. The ratio is $1/9$.
+> 2. One factor $1+z$ accounts for the difference between emission and reception scale factors and another relates luminosity flux to transverse distance. Thus $D_L=(1+z)^2D_A=6.4$ Gpc.
+> 3. No. For a flat dust-only solution $a\propto t^{2/3}$ the first derivative is positive and the second negative. The first Friedmann equation constrains $H^2$, while the acceleration equation involves $\rho+3p/c^2$ and $\Lambda$.
 
 ## Provenance
 

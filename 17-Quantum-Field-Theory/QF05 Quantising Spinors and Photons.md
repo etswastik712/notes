@@ -21,6 +21,9 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 > - 🟡 **Extra · book:** Dirac, Weyl and Majorana fields, fermionic quantisation and the free photon.
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
+> [!intuition] Starting point
+> A spinor carries components mixed by rotations and boosts. The bar means $\bar u=u^\dagger\gamma^0$, and a slash means $\slashed p=\gamma^\mu p_\mu$. The field has both frequency signs even when prepared particles have positive measured energy. Track the operator on each frequency branch to see why.
+
 > [!key] After this chapter you can
 > - Read positive-energy particle and antiparticle operators in a spinor expansion.
 > - Count physical photon helicities and apply the fermionic occupancy rule.
@@ -138,6 +141,19 @@ An on-shell massive fermion changes momentum from $p$ to $p'$ at a photon vertex
 > 3. In Compton scattering, an external photon's $\slashed k$ next to an internal fermion propagator can be written as the difference of two inverse fermion propagators. The external inverse kills its on-shell spinor. The internal inverse cancels the adjacent internal propagator, leaving a residual term. The two possible photon orderings produce opposite residual terms, so the full amplitude obeys the Ward replacement while either ordering alone generally does not.
 >
 > **Final check.** Always specify the full perturbative order included when using a Ward identity as an amplitude check.
+
+### Test the derivation on a changed assumption
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original practice*
+
+1. For one fermion mode, compute $\langle0|bb^\dagger|0\rangle$ and $\langle0|b^\dagger b|0\rangle$. Which one appears before reordering an antiparticle?
+2. What energy and charge do $b^\dagger_s d^\dagger_t|0\rangle$ carry relative to vacuum?
+3. Why do circular transverse polarisations have helicities of opposite sign?
+
+> [!derivation]- Reasoning and checks
+> 1. Since $b|0\rangle=0$ the second vanishes, and anticommutation gives the first as one. The negative-frequency term in the Hamiltonian contains $dd^\dagger$ before normal ordering, so its vacuum constant has to be separated.
+> 2. The two number operators each contribute one at their respective labels. The energy is $E_s+E_t$ and the charge is $q-q=0$. Charge conservation allows pair production subject to the additional energy and momentum constraints.
+> 3. A rotation about a wavevector along $z$ sends $\hat x\pm i\hat y$ to $e^{\mp i\theta}(\hat x\pm i\hat y)$ under an active rotation. These are eigenvectors of the rotation with opposite unit angular projections. Gauss's law removes a longitudinal free-wave electric field.
 
 ## Provenance
 

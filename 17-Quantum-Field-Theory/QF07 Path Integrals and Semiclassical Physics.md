@@ -21,6 +21,9 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 > - 🟡 **Extra · book:** Time slicing, Gaussian sources, Wick rotation, transfer matrices and semiclassical tunnelling.
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
+> [!intuition] Starting point
+> For a single coordinate the amplitude for a trip with an intermediate stop is the sum over all stop positions of the two segment amplitudes multiplied together. Repeating this composition creates a path integral. An inserted source is a mathematical knob for extracting correlations by differentiation.
+
 > [!key] After this chapter you can
 > - Derive the time-sliced action weighting.
 > - Generate free correlators from a Gaussian and identify a semiclassical saddle.
@@ -151,6 +154,19 @@ Consider $C(\tau)=2e^{-\tau}+e^{-3\tau}$ at positive Euclidean time in scaled un
 > 3. A single early-time fit would tend to overestimate the lowest gap because it assigns the fast initial decay to one state. At very late times statistical noise can become large in a numerical calculation. Use a time window whose plateau is supported by the data and a separate check for excited-state contamination.
 >
 > **Final check.** The inferred gap must lie between one and three in this model because the derivative is a positive weighted average of the two exact gaps.
+
+### Test the derivation on a changed assumption
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original practice*
+
+1. For a single Euclidean bosonic coordinate with $K=k>0$, what are its variance and connected fourth cumulant?
+2. For the Grassmann matrix with rows $(2,1)$ and $(1,3)$, find the normalising determinant and $\langle\eta_1\bar\eta_1\rangle$.
+3. For $C(\tau)=a e^{-E_1\tau}+b e^{-E_2\tau}$ with positive weights and $E_2>E_1$, what does $-\partial_\tau\ln C$ measure?
+
+> [!derivation]- Reasoning and checks
+> 1. $\ln[Z(J)/Z(0)]=J^2/(2k)$. Two derivatives give $1/k$. Four give zero. The full fourth moment is $3/k^2$ because it includes products of pairs.
+> 2. Direct saturation gives $2\cdot3-1=5$. The inverse has $(1,1)$ element $3/5$. Equivalently differentiate $\ln\det K$ with respect to $K_{11}$ to get $K_{22}/\det K$.
+> 3. Differentiate and divide to get a weighted mean of $E_1,E_2$ with weights $ae^{-E_1\tau}$ and $be^{-E_2\tau}$. Their ratio decays exponentially, so the large-time limit is $E_1$ if the operator overlaps with that state.
 
 ## Provenance
 

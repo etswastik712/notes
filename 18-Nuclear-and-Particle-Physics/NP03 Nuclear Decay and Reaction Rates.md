@@ -21,6 +21,9 @@ tags: [subject/nuclear-particle, type/chapter, extra/book, extra/beyond, src/boo
 > - 🟡 **Extra · book:** Decay laws, selection rules, alpha/beta/gamma decay, reaction energetics, resonances, fission and fusion as nuclear processes.
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
+> [!intuition] Starting point
+> Pick one parent nucleus at rest. Its decay probability per unit time sets how many survive, but says nothing on its own about which daughter is produced. Keep the total disappearance rate, a partial rate to one channel, and the energy release in that channel as three separate quantities.
+
 > [!key] After this chapter you can
 > - Compute a half-life, branching fraction and reaction $Q$ value.
 > - Identify which parts of an allowed decay require a nuclear matrix element or barrier model.
@@ -64,6 +67,19 @@ Gamma decay links nuclear levels. A photon multipole of order $L\ge1$ obeys $|J_
 
 > [!example] Check a gamma assignment · 🔵 Extra beyond
 > For $2^+\to0^+$, angular momentum forces $L=2$ and equal parity selects electric quadrupole E2. The $0^+\to0^+$ transition cannot emit a single real photon, since a photon cannot carry the required $L=0$ multipole.
+
+### Where the allowed beta selection rules come from
+
+<span class="scope-extra-book">extra · book</span> *Low-momentum weak transitions between nuclear states*
+
+In a beta decay the weak interaction changes a neutron into a proton or the reverse. The outgoing leptons sample the transition at points across the nucleus. Their spatial phase is approximately $e^{i\mathbf q\cdot\mathbf r/\hbar}=1+i\mathbf q\cdot\mathbf r/\hbar+\cdots$. For a few MeV of momentum transfer and a few fm of radius, $qR/\hbar$ is small. Keeping only the constant term defines an *allowed* transition. Changes of spatial parity require an operator odd under $\mathbf r\to-\mathbf r$, so the leading spatial term preserves parity. Higher terms can contribute to so-called forbidden transitions, with a suppression dependent on this expansion.
+
+At leading nonrelativistic order the vector charge acts as a sum of isospin-changing operators $\sum_a\tau_a^\pm$ on nucleons, with no spin index. This is the **Fermi** operator. As a rotational scalar it cannot carry away nuclear angular momentum and therefore connects equal $J$. The spatial axial current acts as $\sum_a\boldsymbol\sigma_a\tau_a^\pm$, the **Gamow–Teller** operator. Spin is an axial vector, unchanged by spatial inversion, but it transforms with rank one under rotations. Coupling a vector to spin $J_i$ produces final spins from $|J_i-1|$ to $J_i+1$ in unit steps, just as in [[QM15 Angular Momentum Addition and Identical Particles]]. In particular a vector acting on $J_i=0$ can produce only $J_f=1$. This is the reason $0\to0$ has no allowed Gamow–Teller part.
+
+> [!example] Predict an amplitude that vanishes before doing any integral · 🔵 Extra beyond
+> Compare $0^+\to0^+$, $0^+\to1^+$ and $0^+\to1^-$. The first admits a leading Fermi matrix element if isospin permits it. The second admits a leading Gamow–Teller matrix element. The third changes parity and needs a higher-order operator. Angular momentum and parity identify candidate matrix elements. The nuclear wavefunctions still decide whether an allowed candidate is large, small or zero.
+
+The relative vector and axial coupling strengths are physical inputs for the nuclear calculation. A microscopic computation of each transition strength is outside this selection-rule argument.
 
 ### Derive the allowed beta spectrum shape in a simple limit
 
@@ -150,6 +166,19 @@ A toy excited $2^+$ level decays to a $0^+$ ground state. An internal-conversion
 > 3. A photon count estimates only the radiative partial rate after correcting the observing efficiency. A rate inferred from the total lifetime without accounting for conversion would overstate the reduced E2 radiation strength.
 >
 > **Final check.** The two partial rates must add to the total and the photon branch is $0.80$.
+
+### Test the derivation on a changed assumption
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original practice*
+
+1. A decay has branching fractions $0.75$ and $0.25$ and mean life $4$ ns. Find its two partial rates.
+2. For an allowed $1^+\to1^+$ nuclear beta transition, must one of Fermi and Gamow–Teller vanish on angular-momentum grounds?
+3. If instrumental broadening is negligible and the half-maximum points of a line are at $E_R\pm0.001$ eV, find the mean life.
+
+> [!derivation]- Reasoning and checks
+> 1. The total rate is $1/4=0.25\,\mathrm{ns}^{-1}$. Multiply by each fraction to get $0.1875$ and $0.0625\,\mathrm{ns}^{-1}$. The rates add to the inverse mean life.
+> 2. Rank zero allows $1\to1$ and rank one also includes final $J=1$. Parity is unchanged. Both are possible on these criteria. Isospin, wavefunctions and couplings decide whether either matrix element vanishes.
+> 3. The full width is $0.002$ eV. Dividing $\hbar=6.58\times10^{-16}$ eV s by this width gives $3.29\times10^{-13}$ s. Using the half width instead doubles the inferred lifetime.
 
 ## Provenance
 

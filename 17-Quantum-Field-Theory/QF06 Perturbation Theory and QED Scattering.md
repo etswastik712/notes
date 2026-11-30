@@ -21,6 +21,9 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 > - 🟡 **Extra · book:** Dyson expansion, Wick contractions, LSZ, scattering, QED amplitudes, crossing and unitarity.
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
+> [!intuition] Starting point
+> Get a probability by adding amplitudes for indistinguishable paths and taking the absolute square. A diagram is a term in that amplitude expansion. Incoming flux counts opportunities for a transition. Phase space counts outgoing momentum states. Both are needed to convert the squared amplitude to a cross section.
+
 > [!key] After this chapter you can
 > - Turn an interaction into a tree-level amplitude and a cross section.
 > - Describe what LSZ, crossing and the optical theorem each accomplish.
@@ -160,6 +163,19 @@ Use the massless tree result for $e^+e^-\to\mu^+\mu^-$. A detector accepts $|\co
 > 3. The calculation assumes full azimuth, a sharp symmetric angular cut, no radiative smearing and massless kinematics. Incorporating reconstruction efficiency means weighting the angular integral before taking the fraction. Changing the angle convention can also affect forward–backward asymmetries, though here the distribution is even.
 >
 > **Final check.** The expression tends to one when $a=1$ and to zero when $a=0$. It tests both the normalisation and geometric factor.
+
+### Test the derivation on a changed assumption
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original practice*
+
+1. For a real $\lambda\phi^4$ vertex, how many distinct pairings group four labelled external momenta into two unordered pairs for a bubble?
+2. If $|\mathcal M|^2$ is angle independent and the final momenta are distinguishable with $|\mathbf p_i|=|\mathbf p_f|$, find $\sigma$.
+3. Why does the opening of a new real channel matter to a forward elastic loop?
+
+> [!derivation]- Reasoning and checks
+> 1. Fix leg 1. It can pair with 2, 3 or 4. The remaining pair is then forced. These are the $s,t,u$ channels. Counting all $4!$ permutations without identifying the same pairings overcounts the graphs.
+> 2. The centre-of-momentum formula has constant $d\sigma/d\Omega=|\mathcal M|^2/(64\pi^2s)$. Integrating the sphere supplies $4\pi$, giving $|\mathcal M|^2/(16\pi s)$. It has mass dimension minus two for a dimensionless amplitude.
+> 3. Unitarity adds the integral of the new channel's squared transition amplitude to $2\,\mathrm{Im}\,\mathcal M_{ii}$. Below threshold its energy delta function has no solution. Above threshold the available states can contribute even when the forward experiment measures the incident species.
 
 ## Provenance
 

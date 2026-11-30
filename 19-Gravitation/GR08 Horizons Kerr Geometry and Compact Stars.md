@@ -21,6 +21,9 @@ tags: [subject/gravitation, type/chapter, extra/book, extra/beyond, src/book, st
 > - 🟡 **Extra · book:** Causal and Penrose diagrams, horizon geometry, Kerr and charged solutions, TOV structure and black-hole thermodynamics.
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
+> [!intuition] Starting point
+> The same exterior mass and radius can surround different interiors. A fluid star needs a relation between pressure and energy density to close its structure equations. A horizon instead concerns the fate of light rays. Keep the star's material boundary, the static limit and the event horizon distinct.
+
 > [!key] After this chapter you can
 > - Distinguish causal horizons, ergoregions and stellar surfaces.
 > - Compare mechanical equilibrium in stars with the thermodynamics of stationary horizons.
@@ -196,6 +199,19 @@ For a stationary spherical star with no exterior matter, suppose spectral modell
 > 3. The exterior relates the total mass and the areal radius. Multiple density profiles can share those quantities. The TOV equation needs an equation of state and central data to infer interior structure. Additional waveform or tidal measurements can give complementary information.
 >
 > **Final check.** The radius is the area-based coordinate of a surface, not a proper distance integrated from the centre through an unspecified interior.
+
+### Test the derivation on a changed assumption
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original practice*
+
+1. Use the constant-density solution at $2M/R=3/4$ to find $p_c/\epsilon$.
+2. If $K$ in the worked polytrope is multiplied by four at fixed $K\rho_{0c}$, what happens to physical radius, mass and compactness?
+3. Why do the Kerr outer horizon and static limit coincide at the poles?
+
+> [!derivation]- Reasoning and checks
+> 1. The surface square root is $1/2$. Substitution gives $(1-1/2)/(3/2-1)=1$. Relativistic pressure is as large as energy density in this deliberately idealised model.
+> 2. The dimensionless integration has identical initial data and gives identical numbers. Radius and mass in geometric units multiply by $\sqrt4=2$. Their ratio and the surface redshift stay fixed.
+> 3. The two radii involve $\sqrt{M^2-a^2}$ and $\sqrt{M^2-a^2\cos^2\theta}$ respectively in geometrised units. At a pole $\cos^2\theta=1$ so they match. At the equator rotation gives a finite intervening ergoregion for $a\ne0$.
 
 ## Provenance
 

@@ -21,6 +21,9 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 > - 🟡 **Extra · book:** Goldstone modes, Higgs mechanism, electroweak mixing and chiral anomalies.
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
+> [!intuition] Starting point
+> Masses of small fluctuations are read from the quadratic action about a stable vacuum. First locate that vacuum. Then test which transformations move it, and expand along those directions. The gauge coupling and scalar potential are inputs. The surviving photon and the vector mass relation follow from them.
+
 > [!key] After this chapter you can
 > - Derive electroweak gauge-boson masses from the scalar kinetic term.
 > - Check a gauge-anomaly cancellation for one fermion generation.
@@ -162,6 +165,19 @@ Take $g=0.65$ and $g'=0.36$. Use the eigenvectors of the neutral mass matrix to 
 > 3. The neutral member of the lepton doublet has no photon coupling, while the same state has a neutral weak interaction. The vacuum's lower component is electrically neutral for a similar generator-combination reason, though its field representation is different.
 >
 > **Final check.** The charge calculation is independent of the numerical mixing angle once $e$ is factored out. The neutral weak factors retain that angle.
+
+### Test the derivation on a changed assumption
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original practice*
+
+1. If $Tv=0$ for one generator, does the differentiated symmetry identity force a massless scalar in that direction?
+2. Set $g'=0$ but retain $g$ and the Higgs doublet vacuum. Read the neutral mass eigenvectors in this limit.
+3. How can a right-handed charged fermion contribute to anomaly sums written entirely in terms of left-handed fields?
+
+> [!derivation]- Reasoning and checks
+> 1. It gives $M^2(Tv)=M^2 0=0$, which is true for *any* mass matrix. Only a nonzero tangent supplies a zero eigenvector. Count the dimension of the vacuum orbit.
+> 2. The neutral matrix is diagonal with entries proportional to $g^2,0$ in the $(W^3,B)$ basis. The $W^3$ is massive and the uncoupled $B$ is free. This checks the mixing algebra without dividing by a vanishing coupling.
+> 3. Use its charge-conjugate left-handed field in the conjugate representation. Its Abelian charge changes sign, so a cubic charge contributes $(-Y)^3=-Y^3$. Summing both chiralities with the same sign of charge would miss this convention.
 
 ## Provenance
 

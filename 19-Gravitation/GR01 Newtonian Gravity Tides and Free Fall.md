@@ -21,6 +21,9 @@ tags: [subject/gravitation, type/chapter, extra/book, extra/beyond, src/book, st
 > - 🟡 **Extra · book:** Newtonian field equations, spherical gravity, inertial and gravitational mass, tidal motion and the local free-fall limit.
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
+> [!intuition] Starting point
+> Compare two experiments. Drop one accelerometer and read its internal force sensor. Drop two nearby test masses with equal velocities and measure how their separation changes. These measurements already distinguish a uniform gravitational pull from a tide before introducing spacetime curvature.
+
 > [!key] After this chapter you can
 > - Derive the Newtonian field and its flux from a gravitational potential.
 > - Calculate relative acceleration of two falling bodies.
@@ -216,6 +219,19 @@ A freely falling lab releases three marker pairs at equal initial length $\ell_b
 > 3. A single local reading cannot normally distinguish orientation from density. Three independent directions separate the trace from directional distortion. In the relativistic theory the tidal tensor contracts the Riemann tensor with a particular observer's tangent, and different stress sources enter curvature via the Einstein equation. The three-baseline experiment is a clear Newtonian precursor.
 >
 > **Final check.** The idealised jump in trace tracks the abrupt density boundary. The radial gravitational acceleration itself is continuous as derived from the potential.
+
+### Test the derivation on a changed assumption
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original practice*
+
+1. What do the three eigenvalues of the Newtonian tidal tensor sum to inside uniform matter?
+2. Two distant point masses have equal $M/D^2$ at a laboratory, but the second lies twice as far away. Which has the larger tidal coefficient?
+3. What local measurement distinguishes a sealed cavity at the centre of a thin spherical shell from one in otherwise empty Newtonian space?
+
+> [!derivation]- Reasoning and checks
+> 1. $\mathrm{tr}\,\mathcal T=-\nabla^2\Phi=-4\pi G\rho$. Isotropy then gives each eigenvalue $-4\pi G\rho/3$. Neighbouring freely falling particles converge along each axis in this example.
+> 2. Equal uniform acceleration implies $M_2=4M_1$. The tidal ratio is $4/2^3=1/2$. The nearer mass produces the larger tide despite their identical leading accelerations.
+> 3. Every point in the cavity has the same potential and zero field due to the shell. Purely local Newtonian force and tidal measurements cannot distinguish them. Work measured while transporting a mass to an external reference can reveal the potential difference.
 
 ## Provenance
 

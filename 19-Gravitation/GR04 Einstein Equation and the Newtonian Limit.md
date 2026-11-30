@@ -21,6 +21,9 @@ tags: [subject/gravitation, type/chapter, extra/book, extra/beyond, src/book, st
 > - 🟡 **Extra · book:** Stress–energy, Bianchi identity, Einstein–Hilbert variation and the Poisson limit.
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
+> [!intuition] Starting point
+> A metric tells rulers and clocks how to measure intervals. The next question runs in the opposite direction: given matter and stress, which metric is consistent with them? Curvature is built from derivatives of the metric. Its geometric identities restrict which combinations can equal a conserved source.
+
 > [!key] After this chapter you can
 > - Explain why local stress–energy conservation constrains the curvature combination $G_{\mu\nu}$ on the other side of the field equation.
 > - Recover Newtonian motion and Poisson's equation in the appropriate limit.
@@ -149,6 +152,19 @@ Take two homogeneous models at the same $\epsilon$, one dust and one radiation, 
 > 3. The acceleration in FLRW is $-4\pi G(\epsilon+3p)/(3c^2)$ for $\Lambda=0$. Thus radiation gives twice the instantaneous deceleration at the same density. That comparison is instantaneous, since during expansion radiation and dust dilute at different rates.
 >
 > **Final check.** The result is consistent with [[GR06 FLRW Geometry and Cosmological Expansion]] and shows why $\nabla^2\Phi=4\pi G\rho$ requires nonrelativistic pressure.
+
+### Test the derivation on a changed assumption
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original practice*
+
+1. Suppose the source is traceless in four dimensions with $\Lambda=0$. Must spacetime be flat?
+2. If someone replaces $\Lambda$ by a function of position but keeps ordinary conserved matter alone on the right, where does consistency fail?
+3. Why does pressureless matter double the Newtonian-limit coupling between $R_{00}$ and mass density compared with a naive $R_{00}=\kappa T_{00}$ guess about $\kappa$?
+
+> [!derivation]- Reasoning and checks
+> 1. Tracing $G_{\mu\nu}=\kappa T_{\mu\nu}$ gives $R=0$. It does not set each Ricci component to zero when $T_{\mu\nu}$ is nonzero, and even zero Ricci leaves possible Weyl curvature. A scalar trace is insufficient to test flatness.
+> 2. Metric compatibility gives $\nabla^\mu[\Lambda(x)g_{\mu\nu}]=\partial_\nu\Lambda$. The Einstein tensor divergence and matter divergence both vanish, forcing $\partial_\nu\Lambda=0$. A varying source needs additional stress–energy and equations.
+> 3. Trace reversal gives $T_{00}-g_{00}T/2\simeq\rho c^2/2$. To match $R_{00}=\nabla^2\Phi/c^2=4\pi G\rho/c^2$ requires $\kappa=8\pi G/c^4$ rather than $4\pi G/c^4$. The trace term halves the effective $00$ source for a fixed $\kappa$.
 
 ## Provenance
 

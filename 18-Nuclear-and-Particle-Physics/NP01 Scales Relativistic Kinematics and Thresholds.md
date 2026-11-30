@@ -21,6 +21,9 @@ tags: [subject/nuclear-particle, type/chapter, extra/book, extra/beyond, src/boo
 > - 🟡 **Extra · book:** Energy–length scales, four-momentum, invariant mass, two-body decay and fixed-target thresholds.
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
+> [!intuition] Starting point
+> A track gives a three-momentum and a calorimeter estimates energy. Combine these as a four-vector for each particle, add the four-vectors, and then ask which combinations all inertial observers agree on. Here $c=1$, so a mass quoted in MeV is its rest-energy scale.
+
 > [!key] After this chapter you can
 > - Match a probe's momentum transfer to the scale it can resolve.
 > - Use $s$ to calculate thresholds in any inertial frame.
@@ -194,6 +197,19 @@ A photon strikes a resting proton and produces a proton plus a neutral pion. Use
 > 3. Energy used above the pion's rest energy is the *combined* recoil kinetic energy. Of approximately $9.71$ MeV above $\mu$, about $1.22$ goes to pion kinetic energy and $8.49$ to proton recoil. The same boost gives the two their shared velocity. Taking a much heavier target of unchanged mass before and after keeps its recoil momentum but reduces the kinetic price, so $E_\gamma\to\mu$ in that limit.
 >
 > **Final check.** The outgoing lab energies add to the incoming $m+E_\gamma$. Summing rest masses alone gives only the invariant threshold in the centre-of-momentum frame.
+
+### Test the derivation on a changed assumption
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original practice*
+
+1. Two equal-energy photons move parallel. Does doubling both energies double their combined invariant mass?
+2. Show why threshold means all final massive products share one velocity in the lab.
+3. An isotropic two-photon decay has lab endpoints $25$ and $100$ MeV. Find the parent mass and the energy of a photon emitted backwards in its rest frame.
+
+> [!derivation]- Reasoning and checks
+> 1. Their total energy and the magnitude of total momentum are equal, hence $M^2=E_{\rm tot}^2-|\mathbf p_{\rm tot}|^2=0$ at either energy. A large beam energy alone does not create centre-of-momentum energy.
+> 2. In the centre-of-momentum frame the sum $\sum_i\sqrt{m_i^2+p_i^2}$ is minimised by every $\mathbf p_i=0$, consistent with zero net momentum. A common boost then gives every product the same lab velocity. Equal lab momenta would generally be wrong for unequal masses.
+> 3. The mass is $2\sqrt{25\cdot100}=100$ MeV. Backward emission has $\cos\theta_\star=-1$ in the boost formula and gives the lower endpoint, $25$ MeV. The other photon carries $100$ MeV to conserve energy.
 
 ## Provenance
 

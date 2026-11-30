@@ -21,6 +21,9 @@ tags: [subject/nuclear-particle, type/chapter, extra/book, extra/beyond, src/boo
 > - 🟡 **Extra · book:** Particle families, flavour and isospin multiplets, meson/baryon spectroscopy and discrete symmetries.
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
+> [!intuition] Starting point
+> Quark flavour labels which interactions can connect two states. Total spin labels rotations, parity reverses space, and charge conjugation exchanges particles and antiparticles. Decide which interaction acts before imposing a conservation rule. In particular the weak interaction can change strangeness.
+
 > [!key] After this chapter you can
 > - Construct charge, strangeness and baryon number from quark content.
 > - Apply parity and charge conjugation to simple particle states.
@@ -151,6 +154,19 @@ For a baryon with valence content $sss$, assume the spin and orbital state belon
 > 3. The symmetric sector of three spin-halves is the $J=3/2$ multiplet. Starting at $|\uparrow\uparrow\uparrow\rangle$ and lowering gives four symmetric vectors. Mixed-symmetry spin-$1/2$ states have the wrong permutation behaviour for this particular spatial and flavour assignment. The valence pattern describes the usual $\Omega^-$ classification.
 >
 > **Final check.** This argument uses colour to satisfy Pauli exchange and does not derive the baryon's measured mass or lifetime.
+
+### Test the derivation on a changed assumption
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original practice*
+
+1. For a $q\bar q$ pair with $L=1,S=1$, list allowed $J$ and parity.
+2. With equal kaon widths and $\Delta m\,t=\pi$, which flavour survives if the initial state was $K^0$?
+3. Would replacing all up quarks by down quarks in a multiplet leave every experimental mass identical?
+
+> [!derivation]- Reasoning and checks
+> 1. Adding $1$ and $1$ gives $J=0,1,2$. Meson parity is $(-1)^{L+1}=+$ because the intrinsic particle–antiparticle parities contribute a minus sign. A neutral self-conjugate member has $C=(-1)^{L+S}=+$.
+> 2. The relative phase reverses one CP component, and the sum representing $K^0$ cancels. The surviving amplitude lies entirely in $\bar K^0$. Its unconditional probability is $e^{-\Gamma t}$, accounting for decays before measurement.
+> 3. Exact isospin symmetry would give equal strong-interaction masses at equal up and down mass. Quark mass differences and electromagnetism break that symmetry. Isospin still constrains the pattern of amplitudes where those effects are small.
 
 ## Provenance
 
