@@ -13,6 +13,13 @@ tags: [meta, type/meta]
 
 ## Current handoff · 2026-11-30
 
+### QFT, nuclear and particle physics, and gravitation handoff
+
+- **Handbook archive complete:** 54 chapter PDFs in 19 topic folders, with all 360 units and 2,855 pages. The [[physics/mathematical-physics/books/avtar-mathematical-methods/Avtar Mathematical Methods Index|local handbook index]] opens the PDFs. Every unit’s physical PDF page and original URL were verified against `manifest.json` and the saved catalogue. The exporter reused all 54 files on a trial rerun with zero new exports.
+- **Level:** independent self-study for a third-year reader. Begin with intuition, prerequisite links and simple worked examples, then develop the full derivation. Label depth as prerequisite, final-year undergraduate, or postgraduate, with course-style indications such as QM I/II, QFT I/II, GR I/II, Nuclear and Particle Physics I, and Advanced Nuclear and Particle Physics. These indicate depth, pending any documented course-by-course mapping. Research-level extensions sit outside the core.
+- **Track order:** start QFT with detailed classical field theory, then use Peskin–Schroeder and Schwartz as primary spines through perturbation theory, renormalisation, gauge theories and QCD, with an explicit colour-dynamics strand. Develop nuclear and particle physics alongside it, with Krane for the nuclear core and Griffiths for the particle core through the Standard Model. Start gravitation with a detailed Newtonian-to-relativistic foundation and proceed through the GR core. Reuse QM, Classical Mechanics, Electrodynamics, Foundations, Group Theory and Differential Geometry for prerequisites.
+
+
 - Same-day recheck. The TD2213 formula sheet now follows the local taught scope and includes Tutorial 4. TH10 distinguishes stream pressure, moving-boundary work and the reaction contribution to total moles. Climate adds the booklet’s mixed-layer salt equation, tutorial app links and more concise exam cards. Verification details are in [[Vault Audit]].
 
 - Rechecked source-level examples. Added the isotherm/adiabat slope derivation to TH03 and the small labelled-box cases, two-versus-three-level entropy comparison, and nine-particle/seven-quantum macrostate count to TH09. TH07 flags the two hydrogenation inputs. The coverage index records approximate attribution for overlapping Arun–Bhagwat material.

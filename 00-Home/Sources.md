@@ -79,6 +79,12 @@ Files live under `physics/quantum-mechanics/`. **No instructor slides**; Lecture
 
 Page anchors for the typed notes were found from section headings (script in the session, not kept); they are accurate to the page.
 
+## Mathematical methods handbook
+
+The [Mathematical Methods Handbook](https://avtarfr.github.io/mmp-handbook/), maintained by Sumangalam Avtar Sharma, is a standing source for physics and mathematics. The [[physics/mathematical-physics/books/avtar-mathematical-methods/Avtar Mathematical Methods Index|local handbook index]] links the chapter PDFs by topic. Its accompanying manifest maps each unit ID to its original URL, physical PDF page, and prerequisites. The exports include proofs, worked examples, exercises, applications, and the references supplied by the handbook.
+
+The local snapshot contains all 360 units in 54 chapter PDFs across 19 topic folders. It uses the 2026-10-14 catalogue revision, archived on 2026-11-30. The PDFs and catalogue live under `physics/mathematical-physics/books/avtar-mathematical-methods/` and follow the existing book-library Git ignore rule. `node scripts/archive_avtar_handbook.mjs` resumes missing exports and reuses matching PDFs.
+
 ## Thermodynamics (and a little statistical mechanics)
 Files live under `physics/thermodynamics-stat-mech/`. The [[TD2213 Taught Coverage]] index uses the local lecture exports, post-midsem photos and Tutorials 1–4 as evidence for taught content. MIT 8.333 Lectures 1–4 (Kardar Ch. I) provide a companion derivation. See the [[Thermodynamics and Statistical Mechanics - Course Map]] for the chapter routes and the separate self-study plan.
 

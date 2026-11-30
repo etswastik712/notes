@@ -105,6 +105,7 @@ function writeIndex(data, jobs, completed) {
   let previous;
   for (const job of jobs) {
     if (previous !== job.folder) {
+      if (previous) lines.push('');
       previous = job.folder;
       lines.push('## ' + job.units[0].partTitle, '', '| Chapter | Units | Pages | Online source |', '|---|---:|---:|---|');
     }
@@ -113,7 +114,6 @@ function writeIndex(data, jobs, completed) {
     const title = job.meta.title.replaceAll('|', '\\|');
     lines.push('| ' + (saved ? '[' + title + '](' + job.pdf + ')' : title) + ' | ' + job.units.length + ' | ' +
       (saved ? entry.pages : 'Pending') + ' | [Handbook chapter](' + new URL(job.meta.url, home) + ') |');
-    if (job !== jobs.at(-1) && jobs[jobs.indexOf(job) + 1].folder !== job.folder) lines.push('');
   }
   atomicWrite(indexPath, lines.join('\n') + '\n');
 }
@@ -177,8 +177,14 @@ class Chromium {
   }
 
   async close() {
-    if (!this.error) await this.send('Browser.close').catch(() => {});
-    await this.exited;
+    const timeout = setTimeout(() => this.child.kill('SIGKILL'), 10_000);
+    try {
+      if (!this.error) await this.send('Browser.close').catch(() => {});
+      else this.child.kill('SIGTERM');
+      await this.exited;
+    } finally {
+      clearTimeout(timeout);
+    }
   }
 }
 
@@ -224,6 +230,12 @@ async function render(browser, job, generation) {
     const info = execFileSync('pdfinfo', ['-'], { input: pdf, encoding: 'utf8' });
     const pages = Number(info.match(/^Pages:\s+(\d+)/m)?.[1]);
     if (pages !== result.pages) throw Error('PDF page count ' + pages + ' differs from print view ' + result.pages);
+    const bookmarks = execFileSync('pdfinfo', ['-dests', '-'], { input: pdf, encoding: 'utf8' });
+    const unitPages = new Map([...bookmarks.matchAll(/^\s*(\d+)\s+\[[^\]]+\]\s+"(u-[a-z0-9_-]+)"$/gm)]
+      .map(([, page, id]) => [id, Number(page)]));
+    if (unitPages.size !== expected.length || expected.some(id => unitPages.get(id) !== result.locations[id])) {
+      throw Error('PDF unit destinations do not match the print view');
+    }
     atomicWrite(join(root, job.pdf), pdf);
     return {
       catalogue: generation, pdf: job.pdf, pages, sha256: digest(pdf),

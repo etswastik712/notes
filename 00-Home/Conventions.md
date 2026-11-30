@@ -113,6 +113,8 @@ When the user asks for a "revision map", "mind map" or "cascade canvas" of a sub
 - External citations in `[Author Year]` form with a link at the end of the note; web pages are academic, governmental or Wikipedia only.
 
 ## 4. Mathematics (MathJax)
+
+For physics and mathematics notes, consult the [[physics/mathematical-physics/books/avtar-mathematical-methods/Avtar Mathematical Methods Index|local handbook index]] for relevant methods and prerequisites. Cite the handbook unit title and ID, with the corresponding physical PDF page or online anchor. Use Foundations for routine tools and the owning mathematics vault for more advanced material. Check the handbook’s assumptions against the notation and conventions of the chapter using them.
 - Inline `$…$`, display `$$…$$`; multi-line derivations in `aligned`. Key results are boxed with `\boxed{}` and, if cited later, tagged `\tag{CL3.4}`.
 - Vectors bold (`\mathbf{u}`), unit vectors with hats, `\mathrm{d}` for differentials, `\partial` for partials, `\mathrm{D}/\mathrm{D}t` for the material derivative.
 - Always give units; show a numerical sanity check next to any formula that will be used on numbers.
