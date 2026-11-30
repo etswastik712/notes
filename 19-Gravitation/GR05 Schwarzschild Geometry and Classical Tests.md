@@ -35,6 +35,13 @@ ds^2=-f\,dt^2+f^{-1}dr^2+r^2d\Omega^2,\qquad f=1-\frac{2M}{r}.
 $$
 With the ansatz $g_{rr}=(1-2m(r)/r)^{-1}$, the time–time vacuum equation gives $m'(r)=0$. The radial equation then gives $(\ln(-g_{tt}))'=f'/f$, and normalising $t$ at infinity fixes $g_{tt}=-f$. Birkhoff's theorem states that a spherically symmetric vacuum region is locally Schwarzschild and fixes this exterior even when the spherical source changes in time.
 
+### Where spherical symmetry simplifies the field equations
+
+Write a static spherical metric with $ds^2=-e^{2\psi(r)}dt^2+dr^2/(1-2m(r)/r)+r^2d\Omega^2$. The coordinate $r$ measures sphere area, so it cannot be redefined arbitrarily without changing that part of the ansatz. The Einstein equations reduce to $m'(r)=4\pi r^2\epsilon$ and $\psi'=(m+4\pi r^3p)/[r(r-2m)]$ for a static spherical perfect-fluid source. Outside the source both $\epsilon$ and $p$ vanish. Thus $m=M$ and $\psi'=M/[r(r-2M)]=\tfrac12 f'/f$. Integration and time normalisation at infinity yield $e^{2\psi}=f$. With $r$ large, $g_{00}\approx-(1-2M/r)$ corresponds to $\Phi=-M/r$ in geometrised units. This recovers the earlier Newtonian check.
+
+> [!intuition] Spherical exterior clocks carry one mass scale
+> Closing a spherical surface farther out encloses the same mass. In GR the mass function is likewise constant in the vacuum exterior. The radial shape of clocks and distances still changes with $r$ even though there is no local material density there.
+
 ## Turn orbits into a one-dimensional problem
 
 <span class="scope-extra-book">extra · book</span> *Schutz chs. 10–11; Carroll §7*
@@ -52,6 +59,21 @@ Set $u=1/r$, differentiate the radial energy equation with respect to $\phi$, an
 
 > [!example] Orbital scales for a toy black hole · 🔵 Extra beyond
 > For mass $10M_\odot$, $M\simeq14.77\,\mathrm{km}$. The horizon, photon sphere and timelike innermost stable circular orbit have areal radii $29.5$, $44.3$ and $88.6$ km. Each corresponds to a different geometric question.
+
+### Classify a circular orbit without plotting first
+
+For a timelike orbit,
+$$
+V'_{\rm eff}=\frac{2M}{r^2}-\frac{2\ell^2}{r^3}+\frac{6M\ell^2}{r^4}.
+$$
+At an extremum $Mr^2=\ell^2(r-3M)$. Differentiate again, substitute this relation, and find $V''_{\rm eff}=2M(r-6M)/[r^3(r-3M)]$. A local minimum is stable against sufficiently small radial perturbations at fixed angular momentum. At $6M$ the second derivative vanishes and the stable and unstable branches meet. A null circular orbit has no term $f$ alone in the potential, so the extremum of $f/r^2$ is at $3M$. These are separate radii from the event horizon at $2M$.
+
+> [!example] Predict the two extrema for the interactive default · 🔵 Extra beyond
+> Put $\ell/M=3.8$ and $x=r/M$. Solve $x^2-(3.8)^2x+3(3.8)^2=0$. The roots are $x\simeq4.252$ and $10.188$. The inner one is unstable and the outer one stable. An orbit at $x=10.188$ sits in a local well; a small radial disturbance need not escape or plunge. For $\ell<\sqrt{12}M$ the discriminant is negative and no timelike circular orbit exists.
+
+### Compute one other classical observable
+
+For a nearly radial photon in the weak exterior, $dt/dr=f^{-1}\simeq1+2M/r$ in magnitude. Along a radial segment from $r_1$ to $r_2>r_1$, integrating the correction gives extra coordinate travel time $2M\ln(r_2/r_1)$ in time units with $c=1$. A realistic solar Shapiro-delay calculation uses a nonradial trajectory and endpoint geometry, so this radial example illustrates the origin of the logarithm. Compare coordinates normalised consistently, rather than calling the coordinate delay a local reduction of light speed.
 
 ## Crossing the horizon
 
@@ -77,6 +99,13 @@ Ingoing Eddington–Finkelstein time $v=t+r_*$, with $dr_*/dr=f^{-1}$, converts 
 > [▶ Open the tool in your browser](../Assets/interactive/gr_orbits.html) · [absolute link](file:///home/swastik/Documents/notes/Assets/interactive/gr_orbits.html) · all tools and coverage: [[Interactive Tools]]
 
 <!-- interactive:end -->
+
+### Separate three kinds of horizon test
+
+A static clock rate tends to zero relative to infinity at $r=2M$. A freely falling clock can reach and cross it in finite proper time. The Eddington–Finkelstein null equation explains why those observations coexist with the loss of outward causal access. Finally, a local scalar made of curvature stays finite at the horizon. Use all three checks to distinguish a coordinate chart failure, an actual causal boundary, and a curvature singularity.
+
+> [!connection] One exterior metric, several downstream calculations
+> [[GR02 Spacetime Clocks Light Cones and Redshift]] uses $N=\sqrt f$ for held clocks. [[GR08 Horizons Kerr Geometry and Compact Stars]] joins a stellar interior to this exterior and treats rotating solutions. [[GR09 Rindler Horizons and Constant Curvature Spacetimes]] asks how local acceleration horizons connect to this geometry.
 
 ## Map of this chapter
 
@@ -111,6 +140,6 @@ flowchart LR
 
 <span class="scope-extra-book">extra · book</span> *Reading and derivation references*
 
-- [[Bernard F Schutz - A First Course in General Relativity (2009).pdf|Schutz]] `10.4, 11.1–11.3.
+- [[Bernard F Schutz - A First Course in General Relativity (2009).pdf|Schutz]] §§10.4, 11.1–11.3.
 - [[Sean M. Carroll - Lecture notes on general relativity (1997).pdf|Carroll]] §7, Schwarzschild solution and black holes.
 

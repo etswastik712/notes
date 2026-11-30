@@ -37,6 +37,20 @@ For two angular momenta $\mathbf J=\mathbf J_1+\mathbf J_2$, and $J^2=J_1^2+J_2^
 > [!example] Two spin halves · 🔵 Extra beyond
 > From $|\uparrow\uparrow\rangle$, lowering gives $(|\uparrow\downarrow\rangle+|\downarrow\uparrow\rangle)/\sqrt2$ at $m=0$ and $|\downarrow\downarrow\rangle$ at $m=-1$. These are the symmetric $j=1$ triplet. The orthogonal difference at $m=0$ is annihilated by raising and lowering, and is the antisymmetric $j=0$ singlet.
 
+### Do a full lowering operation and check the normalisation
+
+Starting at $|1,1\rangle=|\uparrow\uparrow\rangle$, the total lowering operator gives $\hbar\sqrt2|1,0\rangle$. Acting on the product gives $\hbar(|\downarrow\uparrow\rangle+|\uparrow\downarrow\rangle)$, so the combined $m=0$ triplet is their normalised sum. The orthogonal difference is the only remaining vector in that $m=0$ subspace. Applying $J_+$ to it cancels the two terms. Applying $J_-$ cancels again. Its $J^2$ eigenvalue is zero because $J^2=J_-J_++J_z^2+\hbar J_z$. This is why two states with the same measured total projection can have different total spin.
+
+> [!example] A product measurement and a total-spin measurement · 🔵 Extra beyond
+> Prepare $|\uparrow\downarrow\rangle$. Expanding it as $(|1,0\rangle+|0,0\rangle)/\sqrt2$ predicts equal probabilities for total spin one and zero. In both outcomes $J_z=0$. Measuring $J_z$ alone gives no information about which total-spin multiplet was obtained.
+
+### Count a larger product without guessing degeneracies
+
+For $\ell=2$ and $s=1/2$, the product has $(2\ell+1)(2s+1)=10$ dimensions. The highest weight gives $j=5/2$ and six states. The remaining four form $j=3/2$. For $j=5/2,m=3/2$, lowering the highest state $|m_\ell=2,\uparrow\rangle$ gives the normalised combination $(2|1,\uparrow\rangle+|2,\downarrow\rangle)/\sqrt5$, with the $m_\ell$ label inside each ket. The orthogonal combination has $j=3/2$. The coefficients follow from $\sqrt{\ell(\ell+1)-m_\ell(m_\ell-1)}=2$ and unit spin lowering.
+
+> [!intuition] Count states before choosing a Hamiltonian
+> Re-labelling a basis cannot create or remove state dimensions. If the multiplet sizes fail to add back to the product size, something went wrong in the angular-momentum decomposition or a forbidden subspace was omitted without explanation.
+
 ## Exchange acts on all labels
 
 <span class="scope-extra-book">extra · book</span> *Griffiths ch. 4; Avtar group.angular-momentum and group.clebsch-gordan*
@@ -51,6 +65,21 @@ A spatially symmetric pair of electrons can share a spatial orbital if its spin 
 
 ![[fig_qm15_spin.png|650]]
 *The four uncoupled states are rearranged into a three-state triplet and one singlet.*
+
+### Separate the consequences of exchange from forces between particles
+
+For two normalised orthogonal orbitals $a,b$, the symmetric and antisymmetric spatial states are $(|a,b\rangle\pm|b,a\rangle)/\sqrt2$. If the orbitals overlap, the appropriate norm denominator is $\sqrt{2(1\pm|\langle a|b\rangle|^2)}$, found by expanding the inner product. For identical orbitals the antisymmetric numerator vanishes. In the determinant form of an $N$-fermion state, making two occupied one-particle labels the same makes two columns equal, which makes the state zero. The one-particle labels include all quantum numbers, including spin.
+
+For two electrons in the same spatial orbital, the spatial part is symmetric and the spin part must be the singlet. For a spin triplet, different spatial orbitals can form an antisymmetric combination. These occupancy statements follow from exchange. The energetic ordering of the resulting states depends on the Hamiltonian, including Coulomb and exchange matrix elements, and cannot be read from antisymmetry alone.
+
+> [!example] Read the exchange symmetry of a nuclear pair · 🔵 Extra beyond
+> In an isospin formulation, the two-nucleon spin triplet is symmetric and the isospin singlet antisymmetric. An even orbital $L$ is spatially symmetric under interchange of the relative coordinate. The product “even orbital, spin triplet, isospin singlet” is antisymmetric overall, compatible with the deuteron's dominant spin-triplet $S$ wave and its $D$ admixture.
+
+> [!pitfall] Pauli applies to the full exchangeable state
+> It does not say every spin factor has to be antisymmetric. It also does not exclude two electrons from the same spatial orbital when their spin state can be the singlet. Check both the distinguishing labels and all factors under the same exchange operation.
+
+> [!connection] See three uses of the same product rule
+> [[NP02 Nuclear Binding and Nuclear Models]] uses occupancy and spin–orbit splitting. [[NP05 Hadrons Quarks and Discrete Symmetries]] uses isospin lowering and adds a colour factor to the complete state. [[QF05 Quantising Spinors and Photons]] gives operator anticommutation as the many-state implementation.
 
 ## Map of this chapter
 

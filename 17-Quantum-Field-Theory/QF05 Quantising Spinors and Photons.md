@@ -109,11 +109,24 @@ flowchart LR
 > 1. When its gauge representation and other exact charges permit a self-conjugate field and the invariant mass term.
 > 2. Two.
 
+### Guided problem · Calculate a tree-level current without gauge artefacts
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
+
+An on-shell massive fermion changes momentum from $p$ to $p'$ at a photon vertex. Show why the gauge-dependent longitudinal propagator does not contribute between two such currents. Then explain why a single ordering of Compton scattering does not give the same check.
+
+> [!derivation]- Worked solution
+> 1. Current conservation follows from $k_\mu J^\mu=\bar u(p')(\slashed p'-\slashed p)u(p)=0$. The $\slashed p'$ matrix acts on the outgoing barred spinor and $\slashed p$ on the incoming spinor. Each yields the same mass times the same scalar bilinear, so the difference vanishes.
+> 2. If the propagator changes by a function times $k_\mu k_\nu$, contraction with the two currents produces the product $(k\cdot J)(k\cdot J')$. Thus the exchange amplitude is insensitive to that gauge-dependent term when the current legs meet the stated conditions.
+> 3. In Compton scattering, an external photon's $\slashed k$ next to an internal fermion propagator can be written as the difference of two inverse fermion propagators. The external inverse kills its on-shell spinor. The internal inverse cancels the adjacent internal propagator, leaving a residual term. The two possible photon orderings produce opposite residual terms, so the full amplitude obeys the Ward replacement while either ordering alone generally does not.
+>
+> **Final check.** Always specify the full perturbative order included when using a Ward identity as an amplitude check.
+
 ## Provenance
 
 <span class="scope-extra-book">extra · book</span> *Reading and derivation references*
 
-- [[Michael E. Peskin, Daniel V. Schroeder - An Introduction To Quantum Field Theory (2018).pdf|Peskin–Schroeder]] `3.2–3.6.
-- [[Matthew D. Schwartz - Quantum Field Theory and the Standard Model (2013).pdf|Schwartz]] `8.2–8.5, 10.6, 11 and 12.
+- [[Michael E. Peskin, Daniel V. Schroeder - An Introduction To Quantum Field Theory (2018).pdf|Peskin–Schroeder]] §§3.2–3.6.
+- [[Matthew D. Schwartz - Quantum Field Theory and the Standard Model (2013).pdf|Schwartz]] §§8.2–8.5, 10.6, 11 and 12.
 - [[physics/mathematical-physics/books/avtar-mathematical-methods/groups-and-representations/lie.pdf#page=74|Avtar, Clifford algebras and spinors (group.clifford-algebras), PDF p. 74]].
 

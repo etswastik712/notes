@@ -36,6 +36,20 @@ If a Killing vector $K$ obeys $\nabla_\mu K_\nu+\nabla_\nu K_\mu=0$, its contrac
 > [!example] An apparently accelerated straight line · 🔵 Extra beyond
 > In the plane use $ds^2=dr^2+r^2d\phi^2$ and the straight curve $(x,y)=(t,1)$. Then $r=\sqrt{t^2+1}$, $\dot\phi=-1/(1+t^2)$ and $\ddot r=(1+t^2)^{-3/2}$. Thus $\ddot r-r\dot\phi^2=0$. At $t=0$, $\ddot r=1$ in these scaled coordinates despite zero physical acceleration.
 
+### Derive the equation in coordinates and then interpret it
+
+Differentiate $g_{\rho\nu}\dot x^\nu$ to obtain $g_{\rho\nu}\ddot x^\nu+(\partial_\mu g_{\rho\nu})\dot x^\mu\dot x^\nu$. Subtract $(\partial_\rho g_{\mu\nu})\dot x^\mu\dot x^\nu/2$. Because $\dot x^\mu\dot x^\nu$ is symmetric, the first derivative term can be averaged with its $\mu,\nu$ interchange. Raising $\rho$ with the inverse metric gives exactly the Levi-Civita connection. Equivalently, the tangent is parallel transported along itself. Coordinate second derivatives and connection terms change under a chart change together, leaving this statement about the curve intact.
+
+> [!intuition] A curved chart can make constant motion look accelerated
+> Walk in a straight line past a pole while you carry a compass and measure distance from the pole. Near closest approach, both the radial speed and direction change rapidly. An accelerometer still reads zero. What bent was the coordinate description of your constant-velocity path.
+
+### Extract a cyclic coordinate in a familiar geometry
+
+On a sphere of radius $R$, the angular Lagrangian is $\tfrac12R^2(\dot\theta^2+\sin^2\theta\dot\phi^2)$. Because $\phi$ is cyclic, $R^2\sin^2\theta\,\dot\phi$ is constant. Start on the equator with $\dot\theta=0$. The $\theta$ equation $\ddot\theta=\sin\theta\cos\theta\,\dot\phi^2$ then permits constant $\theta=\pi/2$. Start on a different latitude with a nonzero $\dot\phi$ and the equation generally moves you off it. A line of constant latitude is a geodesic only in the equatorial case, while meridians with $\dot\phi=0$ are geodesics. Rotating the sphere turns any great circle into the equator.
+
+> [!example] Compare a pole-based chart and a geodesic · 🔵 Extra beyond
+> At $\theta=60^\circ$ with $\dot\phi=0.2$ per unit affine time and initial $\dot\theta=0$, $\ddot\theta=\sin60^\circ\cos60^\circ(0.2)^2\simeq0.0173$ in inverse-time squared. The curve ceases to stay at that latitude. The numerical coordinate acceleration is exactly the term required by parallel transport of the tangent.
+
 ## Relative acceleration measures curvature
 
 <span class="scope-extra-book">extra · book</span> *Schutz chs. 6–7; Carroll `3, 5; Avtar geom.geodesics and geom.riemann-curvature*
@@ -67,6 +81,18 @@ In a freely falling orthonormal frame $u^{\hat0}=c$, so the relative spatial acc
 > [▶ Open the tool in your browser](../Assets/interactive/gr_free_fall.html) · [absolute link](file:///home/swastik/Documents/notes/Assets/interactive/gr_free_fall.html) · all tools and coverage: [[Interactive Tools]]
 
 <!-- interactive:end -->
+
+### Track the indices in the geodesic deviation equation
+
+Let coordinates on a narrow tube of geodesics be affine time $\tau$ and a family label $\sigma$, with $u=\partial_\tau$ and $\xi=\partial_\sigma$. The coordinate derivatives commute, so $[\xi,u]=0$. Torsion freedom turns this into $\nabla_u\xi=\nabla_\xi u$. Acting with $\nabla_u$ and commuting the derivatives gives $(\nabla_u\nabla_\xi-\nabla_\xi\nabla_u)u=R(u,\xi)u$ because $\nabla_u u=0$. In the index order used here, $R(u,\xi)u$ is $R^\mu{}_{\alpha\beta\nu}u^\alpha u^\beta\xi^\nu$, equivalent to the minus sign in the formula above after swapping the last pair. Curvature conventions in the literature sometimes reverse both the Riemann definition and the printed sign of this equation.
+
+Choose a local orthonormal basis carried by the reference tangent. In that basis the measured relative position components obey $\ddot\xi^{\hat i}=-c^2R^{\hat i}{}_{\hat0\hat j\hat0}\xi^{\hat j}$. A particle on the reference path sees zero proper acceleration; a neighbouring free particle's separation has a different observable acceleration. The Riemann tensor provides the coefficient for that linearised relative acceleration. In the Newtonian static limit $R^i{}_{0j0}=\partial_j\Gamma^i_{00}+O(\Gamma^2)$, because time derivatives vanish in these coordinates. With $\Gamma^i_{00}=\partial_i\Phi/c^2$ this recovers the Hessian in [[GR01 Newtonian Gravity Tides and Free Fall]].
+
+> [!pitfall] A coordinate singularity can imitate bad dynamics
+> The polar connection uses $1/r$ at the coordinate origin, where the angular chart breaks down. Its bad coefficient says little about curvature. For a physical test, compute invariant contractions or use regular coordinates and compare nearby geodesics.
+
+> [!connection] The geometry moves from free particles to a field equation
+> [[DM19 Metrics Connections and Curvature]] provides the derivation of the connection. This chapter applies it to free observers. [[GR04 Einstein Equation and the Newtonian Limit]] relates parts of the curvature to matter and shows why vacuum can still have tidal structure.
 
 ## Map of this chapter
 
@@ -101,7 +127,7 @@ flowchart LR
 
 <span class="scope-extra-book">extra · book</span> *Reading and derivation references*
 
-- [[Bernard F Schutz - A First Course in General Relativity (2009).pdf|Schutz]] `6.3–6.7 and 7.1–7.4.
+- [[Bernard F Schutz - A First Course in General Relativity (2009).pdf|Schutz]] §§6.3–6.7 and 7.1–7.4.
 - [[Sean M. Carroll - Lecture notes on general relativity (1997).pdf|Carroll]] `3, 5.
 - [[physics/mathematical-physics/books/avtar-mathematical-methods/tensors-forms-and-geometry/curves-surfaces.pdf#page=24|Avtar, Geodesics (geom.geodesics), PDF p. 24]]. [[physics/mathematical-physics/books/avtar-mathematical-methods/tensors-forms-and-geometry/curves-surfaces.pdf#page=49|Riemann curvature (geom.riemann-curvature), PDF p. 49]].
 

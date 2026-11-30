@@ -52,6 +52,16 @@ For constant $w=p/(\rho c^2)$, integration gives $\rho\propto a^{-3(1+w)}$. Pres
 > [!example] A simple lookback calculation · 🔵 Extra beyond
 > In a flat matter-only model $a/a_0=(t/t_0)^{2/3}$. Emission at $z=3$ occurred at $t=t_0/8$. The result depends on the assumed matter-only history.
 
+### Connect the curvature equations to expanding rulers
+
+For the flat model in Cartesian comoving coordinates and $c=1$, $g_{ij}=a^2\delta_{ij}$. The nonzero time-dependent connection coefficients are $\Gamma^0_{ij}=a\dot a\delta_{ij}$ and $\Gamma^i_{0j}=H\delta^i_j$ together with the lower-index interchange. Substitution into the curvature formula gives $R_{00}=-3\ddot a/a$ and $R_{ij}=(a\ddot a+2\dot a^2)\delta_{ij}$. Contract to obtain $R=6(\ddot a/a+H^2)$, then $G_{00}=3H^2$. The spatial equation contains $-(2\ddot a/a+H^2)g_{ij}$. In the curved spatial case the intrinsic three-curvature adds the $k/a^2$ contribution to the first equation. This explicit flat calculation shows why the first equation is first order in time and the spatial one involves acceleration.
+
+> [!derivation] Derive the redshift law for radiation density two ways
+> Energy conservation gives $\dot\epsilon+3H(\epsilon+p)=0$ with $c=1$. With $p=\epsilon/3$ it becomes $\dot\epsilon+4H\epsilon=0$, so $\epsilon\propto a^{-4}$. Independently, expanding volume lowers photon number density like $a^{-3}$, and redshift lowers energy per photon like $a^{-1}$. Both calculations agree when photons remain freely propagating and their number is conserved.
+
+> [!intuition] Expansion history has two questions
+> “How fast is the ruler growing now?” is $H=\dot a/a$. “How is its speed changing?” refers to $\ddot a/a$. Density, pressure and $\Lambda$ can affect them differently. An expanding matter-only universe can still decelerate.
+
 ## Distances report different observations
 
 <span class="scope-extra-book">extra · book</span> *Schutz ch. 12; Carroll §8*
@@ -64,6 +74,16 @@ For observation today, line-of-sight comoving coordinate $\chi=(c/a_0)\int_0^z d
 
 ![[fig_gr06_expansion.png|650]]
 *Pure radiation, matter and de Sitter eras give different scale-factor histories under stated normalisations.*
+
+### Convert an observed flux and angle in a single example
+
+For a hypothetical flat geometry take $D_M=1200$ Mpc at $z=0.5$. Then a standard ruler subtends the angle associated with $D_A=D_M/1.5=800$ Mpc, whereas a standard candle’s brightness follows $D_L=1.5D_M=1800$ Mpc. Their ratio is $2.25$, the square of $1+z$. In curved spatial sections use $a_0 S_k(\chi)$ for the transverse distance rather than $a_0\chi$. The source object's own calibration and the redshift measurement enter in addition to the geometry.
+
+> [!pitfall] Recession and local velocity use different constructions
+> The derivative of proper separation on a comoving spatial slice is $HD$ for comoving bodies. At large distances this rate can exceed $c$ without any local observer measuring a massive object moving faster than light. Local light speed and the integrated evolution of a distance between distant worldlines are different measurements.
+
+> [!connection] Match this to the other relativity chapters
+> [[GR02 Spacetime Clocks Light Cones and Redshift]] compares stationary clocks in a static metric. Here the endpoints are comoving and the metric evolves. [[GR09 Rindler Horizons and Constant Curvature Spacetimes]] distinguishes the flat slicing of de Sitter from its static patch and horizon.
 
 ## Map of this chapter
 
@@ -98,6 +118,6 @@ flowchart LR
 
 <span class="scope-extra-book">extra · book</span> *Reading and derivation references*
 
-- [[Bernard F Schutz - A First Course in General Relativity (2009).pdf|Schutz]] `12.1–12.4.
+- [[Bernard F Schutz - A First Course in General Relativity (2009).pdf|Schutz]] §§12.1–12.4.
 - [[Sean M. Carroll - Lecture notes on general relativity (1997).pdf|Carroll]] §8, cosmology.
 

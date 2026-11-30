@@ -36,6 +36,18 @@ $$
 $$
 In vacuum its plane waves travel at $c$. Further gauge choice for a free plane wave puts it in transverse-traceless (TT) form with two physical polarisations. For propagation in $z$ the spatial transverse block is $\left(\begin{smallmatrix}h_+&h_\times\\h_\times&-h_+\end{smallmatrix}\right)$.
 
+### Expose the linear terms and the freedom that removes the others
+
+The inverse metric is $\eta^{\mu\nu}-h^{\mu\nu}+O(h^2)$. Insert it into the connection formula and neglect products of small quantities:
+$$
+\Gamma^{(1)\rho}_{\mu\nu}
+=\tfrac12(\partial_\mu h^\rho{}_\nu+\partial_\nu h^\rho{}_\mu-\partial^\rho h_{\mu\nu}).
+$$
+Use $R^{(1)}_{\mu\nu}=\partial_\rho\Gamma^{(1)\rho}_{\nu\mu}-\partial_\nu\Gamma^{(1)\rho}_{\rho\mu}$. The result is half the sum of $\partial_\rho\partial_\mu h^\rho{}_\nu$, $\partial_\rho\partial_\nu h^\rho{}_\mu$, $-\Box h_{\mu\nu}$ and $-\partial_\mu\partial_\nu h$. In the trace-reversed harmonic condition, $\partial_\rho h^\rho{}_\nu=\partial_\nu h/2$; the three trace-derivative pieces cancel. Subtract half the trace to obtain the wave equation for $\bar h$. Under a coordinate displacement, $\partial^\mu\bar h_{\mu\nu}$ changes by $-\Box\xi_\nu$, so a residual transformation can preserve the condition when $\Box\xi_\nu=0$.
+
+> [!intuition] Keep the small deformation and change the grid
+> Two descriptions of a flat spacetime can display different small changes in metric components because the grid moved. A physical wave survives the residual coordinate freedom in its tidal effect on separated bodies. TT gauge makes that surviving pattern especially easy to see.
+
 ## Detect strain through relative motion
 
 <span class="scope-extra-book">extra · book</span> *Schutz ch. 9; Carroll §6*
@@ -47,6 +59,13 @@ For a short baseline in direction $\mathbf n$, $L^2\simeq(\delta_{ij}+h_{ij}^{\r
 
 > [!example] Arm-length response · 🔵 Extra beyond
 > For $h_+=10^{-21}$ and orthogonal arms of length $4\,\mathrm{km}$ aligned with the axes, one arm length grows by $2\times10^{-18}\,\mathrm m$ and the other falls by the same amount at maximum. The differential change is $4\times10^{-18}\,\mathrm m$.
+
+### Rotate a baseline to test polarisation
+
+For transverse unit vector $\mathbf n=(\cos\theta,\sin\theta,0)$, contract $h_{ij}^{\rm TT}n^in^j=h_+\cos2\theta+h_\times\sin2\theta$. A perpendicular arm has the negative of this response. At $45^\circ$ a plus-only wave gives no leading strain in those two arms, while a cross-only wave has maximal response. This relation follows from the tensor nature of the perturbation rather than from a single transverse displacement. A real detector needs its antenna orientation, baseline length and signal wavelength in the model.
+
+> [!example] Use the angle as a calibration check · 🔵 Extra beyond
+> For plus-only strain $10^{-21}$ and arms rotated $30^\circ$ about the propagation axis, $\cos60^\circ=1/2$. Their ideal differential length signal with $4$ km arms is $2\times10^{-18}$ m, half the aligned result.
 
 ## Source motion and energy
 
@@ -65,6 +84,16 @@ for trace-free $I_{ij}$. The local energy density of the gravitational field is 
 
 ![[fig_gr07_strain.png|650]]
 *A plus-polarised wave produces opposite fractional displacements along the two transverse axes.*
+
+### Why the quadrupole starts at two time derivatives
+
+In flat coordinates conservation reads $\partial_t T^{00}+c\,\partial_iT^{i0}=0$ and $\partial_t T^{0i}+c\,\partial_jT^{ji}=0$. Twice differentiate $\int (T^{00}/c^2)x_i x_j\,d^3x$ and integrate by parts assuming a compact source. Each divergence moves a derivative onto the coordinates. The two surviving terms add to $2\int T^{ij}\,d^3x$. The far-field retarded solution therefore contains the quadrupole's second derivative after projection. Mass conservation makes the monopole constant and momentum conservation makes the mass dipole's first derivative constant. This leaves the time-varying quadrupole as the leading signal.
+
+> [!pitfall] Radiated power is a far-zone result with a validity regime
+> The lowest quadrupole approximation uses slow source motion and a distance large compared with source size and relevant wavelengths. Close to compact mergers higher orders or numerical relativity can be essential. The simple strain formula still explains what a far-zone interferometer measures in its small-detector limit.
+
+> [!connection] A wave is a changing tidal field
+> [[GR03 Geodesics Curvature and Geodesic Deviation]] relates curvature to separation. [[GR04 Einstein Equation and the Newtonian Limit]] supplies the stress–energy source that is linearised here. [[QF03 Noether Currents and the Electromagnetic Field]] is a useful comparison for constrained wave polarisations.
 
 ## Map of this chapter
 
@@ -99,6 +128,6 @@ flowchart LR
 
 <span class="scope-extra-book">extra · book</span> *Reading and derivation references*
 
-- [[Bernard F Schutz - A First Course in General Relativity (2009).pdf|Schutz]] `9.1–9.5.
+- [[Bernard F Schutz - A First Course in General Relativity (2009).pdf|Schutz]] §§9.1–9.5.
 - [[Sean M. Carroll - Lecture notes on general relativity (1997).pdf|Carroll]] §6, weak fields and gravitational radiation.
 

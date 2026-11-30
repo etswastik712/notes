@@ -131,10 +131,23 @@ flowchart LR
 > 1. Six. Its coefficient has dimension $-2$.
 > 2. The one-loop beta function vanishes; this is the Gaussian fixed point.
 
+### Guided problem · Build the first two EFT operators for slow scattering
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
+
+Integrate out a scalar mediator $X$ of mass $M$ coupled to $J$ as in the chapter. At spacelike momentum $p^2=-Q^2$ compare the exact factor to the approximation with and without the first derivative operator at $Q/M=0.2$ and $Q/M=0.8$.
+
+> [!derivation]- Worked solution
+> 1. With $\Box\to-p^2$, the inverse is $M^{-2}/[1+Q^2/M^2]$. Let $x=Q^2/M^2$. The constant term is one in units of $M^{-2}$, and the next approximation is $1-x$. The next omitted term is $+x^2$.
+> 2. At $Q/M=0.2$, $x=0.04$. The exact factor is $0.96154$, the constant estimate $1$, and the first derivative estimate $0.96$. The latter has fractional error $0.0016$. At $Q/M=0.8$, $x=0.64$ gives exact $0.60976$ and derivative estimate $0.36$, with fractional error $0.4096$.
+> 3. The expansion gains predictivity only when the estimated omitted powers are small for the observable. Other operators with the same dimension can occur when permitted by the symmetries and depend on the matching theory. The single-mediator example isolates only one such contribution.
+>
+> **Final check.** The fractional error after truncating at $1-x$ is exactly $x^2$ here because $(1-x)(1+x)=1-x^2$.
+
 ## Provenance
 
 <span class="scope-extra-book">extra · book</span> *Reading and derivation references*
 
-- [[Michael E. Peskin, Daniel V. Schroeder - An Introduction To Quantum Field Theory (2018).pdf|Peskin–Schroeder]] `11.1–11.6, 12.1–12.5, 13.1–13.3, 18.1–18.5.
+- [[Michael E. Peskin, Daniel V. Schroeder - An Introduction To Quantum Field Theory (2018).pdf|Peskin–Schroeder]] §§11.1–11.6, 12.1–12.5, 13.1–13.3, 18.1–18.5.
 - [[Matthew D. Schwartz - Quantum Field Theory and the Standard Model (2013).pdf|Schwartz]] on RG and effective field theory.
 

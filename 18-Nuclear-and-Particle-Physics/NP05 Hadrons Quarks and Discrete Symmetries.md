@@ -41,6 +41,20 @@ Isospin treats $u,d$ as a doublet. Neglect their small mass difference and elect
 
 Spin, spatial, flavour and colour factors together give the correct exchange symmetry. The $\Delta^{++}$ with three $u$ quarks in a spatially symmetric spin-$3/2$ state is compatible with Pauli exchange because its colour factor is antisymmetric. Heavy quarkonium can sometimes be modelled by a short-range attractive potential joined to confinement physics. In light hadrons relativistic and chiral effects are more significant. The valence picture explains quantum numbers more directly than it predicts masses.
 
+### Derive an isospin amplitude ratio with ladder operators
+
+Take the pion states as an isospin triplet with $m=+1,0,-1$, and $(p,n)$ as a spin-like doublet in isospin space. The combined highest weight $|I=3/2,I_3=3/2\rangle=|\pi^+p\rangle$. Lower it with $I_-=I_{-,\pi}+I_{-,N}$. Since lowering from $3/2$ gives $\sqrt3$, while the pion and nucleon terms give $\sqrt2$ and $1$ respectively,
+$$
+|3/2,1/2\rangle=\sqrt{2/3}\,|\pi^0p\rangle+\sqrt{1/3}\,|\pi^+n\rangle
+$$
+up to a consistent phase convention. If an isospin-$3/2$ resonance couples only via the strong interaction and phase space is approximately equal, these coefficients predict a ratio of rates $2:1$ into the two charge channels. Physical masses and electromagnetic effects perturb the equal-phase-space estimate.
+
+> [!example] Follow charges and flavour through both products · 🔵 Extra beyond
+> Both $\pi^0p$ and $\pi^+n$ carry charge $+1$ and baryon number one. Isospin does more than reject forbidden total charges. The normalised product decomposition fixes relative amplitudes for the allowed charge modes under its symmetry assumptions.
+
+> [!intuition] Projection of one multiplet onto a detector basis
+> The resonance is conveniently labelled by total $I$ and $I_3$. Track detectors distinguish pion and nucleon charges instead. A Clebsch–Gordan coefficient translates the resonance's state into those recorded combinations.
+
 ## Parity, charge conjugation, time reversal and CP
 
 <span class="scope-extra-book">extra · book</span> *Griffiths chs. 1–2, 4–5; Avtar group.product-representations*
@@ -53,6 +67,18 @@ Parity sends $\mathbf x\to-\mathbf x$; a relative orbital state of angular momen
 
 ![[fig_np05_flavour.png|650]]
 *The light baryon octet is organised by isospin projection and strangeness.*
+
+### Check discrete quantum numbers before constructing a process
+
+The neutral pion has $J^{PC}=0^{-+}$ in the simple $L=S=0$ description. Two photons each change sign under charge conjugation, and their product is even. Their two-photon invariant mass identifies a pion peak as in [[NP01 Scales Relativistic Kinematics and Thresholds]]. A charged meson on its own is generally not a charge-conjugation eigenstate because $C$ changes its charge, even though its neutral partner in a multiplet can have a defined eigenvalue. Orbital parity ties a spatial inversion to $(-1)^L$, but total parity also includes each constituent's intrinsic factor.
+
+Consider neutral kaons. Strong production labels a strangeness eigenstate, while weak evolution can mix it with the opposite strangeness state. If CP were exact the mixtures proportional to $K^0\pm\bar K^0$ in a suitable phase convention would have definite CP and their decays would obey the corresponding channel selection. A small observed wrong-CP decay and interference reveal the approximation's limits. Quantitative mixing uses eigenvalues of an effective Hamiltonian with both mass and width, developed conceptually in [[NP07 Weak Interactions Mixing and Neutrinos]].
+
+> [!pitfall] An exact symmetry and an approximate one make different predictions
+> Electric charge conservation rules out a channel outright. Approximate strong isospin motivates ratios and recognisable multiplets, with residual differences allowed. Weak interactions can violate parity even though charge remains conserved.
+
+> [!connection] Reuse the state algebra before the gauge theory
+> [[QM15 Angular Momentum Addition and Identical Particles]] gives the lowering construction. [[GT11 Matrix Lie Groups and Colour Representations]] explains why an antisymmetric colour tensor is available for three fundamentals. [[QF11 QCD and Colour Dynamics]] distinguishes that internal gauge symmetry from the flavour classification here.
 
 ## Map of this chapter
 

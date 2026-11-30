@@ -183,12 +183,25 @@ flowchart LR
 > 2. Complex conjugating the Fourier expansion relabels $\mathbf k\to-\mathbf k$. Equality of the two expansions fixes the conjugacy relation.
 > 3. Multiply the field equation by $\dot\phi$. The energy density derivative is $\nabla\cdot(\dot\phi\,\nabla\phi)$. Fluxes through opposite faces cancel.
 
+### Guided problem · An oscillator driven for just one interval
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
+
+A Fourier mode has $q(0)=\dot q(0)=0$, $\omega=2$, and a source $J=3$ only for $0<t<T$. Predict its motion after switch-off for $T=\pi/4$ and for $T=\pi$. Specify any discontinuities and account for the energy left behind.
+
+> [!derivation]- Worked solution
+> 1. Represent the source by $3[\theta(t)-\theta(t-T)]$. Each step response follows from the retarded convolution. Thus $q=3[1-\cos(2t)]/4$ before switch-off, and $q=(3/4)[\cos(2(t-T))-\cos(2t)]$ thereafter.
+> 2. At the first switch-off, $T=\pi/4$, the displacement is $0.75$ and the velocity is $1.5$. Continue from that snapshot: $q(t)=0.75\cos(2(t-T))+0.75\sin(2(t-T))$. It has amplitude $0.75\sqrt2$ and energy $(\dot q(T)^2+4q(T)^2)/2=2.25$. The solution and first derivative stay continuous because the source is bounded, while $\ddot q$ changes across switch-off.
+> 3. For $T=\pi$ the period has completed. Both $q(T)$ and $\dot q(T)$ vanish and no excitation remains. The source did positive work during part of the motion and negative work during the rest. Directly, $\dot H=\dot q\,J$, so the integrated work before switch-off is $3[q(T)-q(0)]$. This agrees with both energies.
+>
+> **Final check.** This same calculation for each momentum mode gives an outgoing free field whose spectrum depends on the timing of the drive as well as its spatial shape.
+
 ## Provenance
 
 <span class="scope-extra-book">extra · book</span> *Reading and derivation references*
 
-- [[Michael E. Peskin, Daniel V. Schroeder - An Introduction To Quantum Field Theory (2018).pdf|Peskin–Schroeder]], `2.2–2.4. Klein–Gordon field and causal propagators.
+- [[Michael E. Peskin, Daniel V. Schroeder - An Introduction To Quantum Field Theory (2018).pdf|Peskin–Schroeder]], §§2.2–2.4. Klein–Gordon field and causal propagators.
 - [[Matthew D. Schwartz - Quantum Field Theory and the Standard Model (2013).pdf|Schwartz]], ch. 3, classical field theory.
 - [[physics/mathematical-physics/books/avtar-mathematical-methods/fourier-analysis-and-integral-transforms/transforms.pdf#page=43|Avtar, Fourier transform in several dimensions (fourier.fourier-transform-rn), PDF p. 43]].
-- [[physics/mathematical-physics/books/avtar-mathematical-methods/green-s-functions-and-integral-equations/green-ode.pdf#page=3|Avtar, Green functions for ODE, PDF p. 3]].
+- [[physics/mathematical-physics/books/avtar-mathematical-methods/green-s-functions-and-integral-equations/green-ode.pdf#page=34|Avtar, Causal Green functions for initial-value problems (green.causal-green-functions), PDF p. 34]].
 

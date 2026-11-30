@@ -37,6 +37,13 @@ Set $c=1$ and in the Minkowski right wedge write $T=\rho\sinh\eta$, $X=\rho\cosh
 > [!example] Compare two stationary clocks · 🔵 Extra beyond
 > At $\rho_2=2\rho_1$, equal increments in $\eta$ contain twice as much proper time on the upper trajectory, and its proper acceleration is half as large. Near a nonextremal stationary horizon a suitable local radial-time metric approaches this form to leading order.
 
+### Derive the near-horizon metric rather than assuming it
+
+For a static nonextremal horizon with $f(r_h)=0$ and $f'(r_h)>0$ on the exterior side, put $\delta=r-r_h$ and approximate $f\simeq f'(r_h)\delta$. The proper radial distance from the horizon on a static slice is $\rho\simeq2\sqrt{\delta/f'(r_h)}$. Hence $f\simeq[f'(r_h)\rho/2]^2$ and $f^{-1}dr^2=d\rho^2$ to leading order. The $t,r$ metric becomes $-\kappa^2\rho^2dt^2+d\rho^2$, where $\kappa=f'(r_h)/2$ in geometrised units for the static time normalisation. This is the Rindler form with $\eta=\kappa t$. The angular sector still contains the geometry of the source. If the horizon is extremal the linear term vanishes and this particular derivation fails.
+
+> [!example] Compare acceleration and surface gravity · 🔵 Extra beyond
+> For Schwarzschild, $f'=2M/r^2$ gives $\kappa=1/(4M)$. A static observer close to the horizon has large local acceleration, proportional to $1/\rho$. Multiplying by its lapse $N\simeq\kappa\rho$ gives a finite limit $\kappa$. Surface gravity uses this redshifted quantity, rather than a local acceleration measured by an observer sitting on the horizon.
+
 ## Vacuum curvature set by the cosmological constant
 
 <span class="scope-extra-book">extra · book</span> *Carroll `7–8; Tong `4 and 6; IISER Pune Advanced Gravitation outline*
@@ -51,6 +58,18 @@ For $\Lambda=-3/L^2$ the anti-de Sitter static factor is $f=1+r^2/L^2$. Radial l
 
 ![[fig_gr09_rindler.png|650]]
 *Uniformly accelerated worldlines approach null asymptotes within one Rindler wedge.*
+
+### Read the difference between the two vacuum boundaries
+
+In four dimensions the constant-curvature identity gives $R_{\mu\nu}=3K g_{\mu\nu}$ and $R=12K$. A second invariant is $R_{\mu\nu\rho\sigma}R^{\mu\nu\rho\sigma}=24K^2$, the same for both signs at the same radius $L$. Measuring only that squared invariant would not recover the sign of $\Lambda$. The Ricci scalar and causal diagrams distinguish them.
+
+For AdS write $r=L\tan\chi$, $t=L\tau$. The metric factors into $L^2\sec^2\chi$ times $-d\tau^2+d\chi^2+\sin^2\chi\,d\Omega^2$, with $0\le\chi<\pi/2$. Once the divergent positive scale is dropped for diagramming, $\chi=\pi/2$ has a timelike induced boundary and light reaches it at a finite conformal time. Boundary conditions can therefore affect later evolution in the interior. In the de Sitter static patch, $f=1-r^2/L^2$ and the radial null integral $\int dr/f$ diverges toward $r=L$ in that patch's time coordinates. A regular patch extension, rather than a timelike outer boundary condition, is needed to cover beyond the cosmological horizon.
+
+> [!pitfall] A Rindler horizon is not a curvature singularity
+> The Rindler transformation starts from exact Minkowski spacetime, where every Riemann component vanishes. Its boundary comes from the set accessible to the uniformly accelerated observer. In de Sitter the curvature is constant and finite, while the horizon again partitions causal access for a family of observers.
+
+> [!connection] Tie the geometry back to observations
+> [[GR06 FLRW Geometry and Cosmological Expansion]] uses the expanding de Sitter slicing. [[GR08 Horizons Kerr Geometry and Compact Stars]] uses horizons from global causal structure and the surface-gravity scale for thermodynamics.
 
 ## Map of this chapter
 

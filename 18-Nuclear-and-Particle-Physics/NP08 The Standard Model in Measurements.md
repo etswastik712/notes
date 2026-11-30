@@ -13,7 +13,7 @@ tags: [subject/nuclear-particle, type/chapter, extra/book, extra/beyond, src/boo
 ---
 # NP08 The Standard Model in Measurements
 
-◀ [[NP07 Weak Interactions Mixing and Neutrinos]] · [[Nuclear and Particle Physics - Course Map]]
+◀ [[NP07 Weak Interactions Mixing and Neutrinos]] · [[Nuclear and Particle Physics - Course Map]] · [[NP09 Nuclear Reactions Spectroscopy and Astrophysics]] ▶
 
 <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span> · Advanced NPP · postgraduate
 
@@ -36,6 +36,16 @@ Use $SU(3)_c\times SU(2)_L\times U(1)_Y$ and $Q=T_3+Y$. For one generation write
 
 The gluon, photon, and $W/Z$ interactions play very different roles at low energy. The photon couples to electric charge, charged weak currents change members of weak doublets, and neutral currents see both $T_3$ and $Q$. The Higgs coupling to a Dirac fermion is proportional to its mass at tree level. Gauge boson masses and their Higgs couplings likewise derive from the scalar kinetic term. Gauge anomaly cancellation is a quantum consistency condition, checked in [[QF12 Electroweak Theory Symmetry Breaking and Anomalies]].
 
+### Read one generation entry by entry
+
+The doublet $Q_L$ has components with $T_3=\pm1/2$, which give $Q_u=+2/3$ and $Q_d=-1/3$ from the common $Y=1/6$. In the right singlets $T_3=0$ and $Y$ is the electric charge. That keeps photon couplings to both chiralities of the same charged fermion equal. Weak charged generators $T^\pm$ connect doublet components. They do not connect right-handed singlets in the minimal electroweak interaction. The left lepton doublet gives $Q_\nu=0$ and $Q_e=-1$. The neutrino can still interact through $W$ and $Z$ because its weak isospin is nonzero.
+
+> [!example] Use the charges to predict an interference difference · 🔵 Extra beyond
+> In $e^+e^-\to\mu^+\mu^-$, photon exchange couples to both left and right muons with the same charge. A $Z$ contribution distinguishes them through $T_3-\sin^2\theta_WQ$. The observable can then depend on angle or beam polarisation. Ignoring the distinction would discard information even if a total cross section looked roughly correct.
+
+> [!intuition] A representation table is a compact interaction guide
+> One column says what an object can respond to under colour, another under weak isospin, and the third under hypercharge. Charges measured after electroweak breaking come from a specific combination of the last two. The table makes systematic predictions beyond naming the particles.
+
 ## Connect couplings to reproducible observables
 
 <span class="scope-extra-book">extra · book</span> *Griffiths chs. 9–11; Martin & Shaw; Peskin–Schroeder chs. 20–21*
@@ -53,6 +63,18 @@ Tree-level electroweak relations give useful first checks, and precision tests r
 
 ![[fig_np08_peak.png|650]]
 *A narrow resonance adds a localised excess on top of a smooth continuum in a mass distribution.*
+
+### Follow one measurement from energy to fitted width
+
+Near an isolated narrow resonance of mass $M$ and total width $\Gamma$, the propagator factor is approximately $1/(s-M^2+i M\Gamma)$. Squaring gives a line shape proportional to $1/[(s-M^2)^2+M^2\Gamma^2]$. Near the peak write $s-M^2\simeq2M(\sqrt s-M)$, so the half-maximum occurs at $|\sqrt s-M|\simeq\Gamma/2$ before beam spread, radiation, interference and detector smearing. The channel normalisation contains partial widths for production and decay. In an idealised fit an unseen decay raises $\Gamma$ and changes a visible peak's height or shape even when that channel's coupling stays fixed.
+
+> [!example] Test whether direct width extraction is plausible · 🔵 Extra beyond
+> A toy intrinsic width of $50$ MeV is much narrower than a detector mass resolution of $1$ GeV. The observed peak would mainly reflect the resolution model. A finer scan or another width-sensitive observable is needed to separate them. By contrast, the total yield can be informative even when the intrinsic width is unresolved.
+
+Counts in a bin constrain a signal only alongside a background model. For expected signal $s$ and background $b$, the model mean is $\mu=s+b$ and the Poisson likelihood for observed $n$ is $\mu^n e^{-\mu}/n!$. Several production and decay channels can be combined if their systematic uncertainties are carried as correlated quantities. Multiplying independent-looking likelihoods that share the same luminosity or modelling error would overstate how many independent checks were made.
+
+> [!pitfall] A measured event yield is not a partial width by itself
+> It mixes production, branching fraction, acceptance, detector efficiency and luminosity. Find independent channels or inputs before treating it as a coupling measurement.
 
 ## Map of this chapter
 

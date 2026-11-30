@@ -42,11 +42,28 @@ The trace gives $R=4\Lambda-(8\pi G/c^4)T$. A trace-free stress tensor can still
 > [!intuition] A trace is a limited measurement
 > It sums diagonal contributions. A tensor may carry directional differences which vanish on taking that sum. Radiation and vacuum tidal fields illustrate two different ways a vanishing trace can leave measurable effects.
 
+### Read stress–energy as a measurement procedure
+
+$T_{\hat0\hat0}$ is the energy density measured in an orthonormal frame at an event. $T_{\hat0\hat i}$ depends on energy flow and index placement. Spatial components express momentum fluxes, with pressure on the diagonal for an isotropic fluid. Boost a pressureless dust with rest density $\rho_0$ and four-velocity $u^\mu=\gamma(c,v,0,0)$. The upper-index tensor $T^{\mu\nu}=\rho_0u^\mu u^\nu$ gives $T^{00}=\gamma^2\rho_0c^2$, $T^{0x}=\gamma^2\rho_0cv$ and $T^{xx}=\gamma^2\rho_0v^2$. Both energy per particle and particle density change under a boost, hence $\gamma^2$.
+
+> [!example] Boost a pressureless cloud · 🔵 Extra beyond
+> At $v=0.6c$, $\gamma=1.25$. Relative to the rest energy density, $T^{00}$ is $1.5625$ and $T^{xx}$ is $0.5625$. A rest-frame zero pressure is compatible with a boosted momentum flux. The equation applies to the whole tensor, so using only the rest mass can miss relativistic sources.
+
+> [!intuition] A coordinate-independent equation calls for tensor inputs
+> One observer sees a moving flux and another sees dust at rest. They describe the same stress–energy, with different components. Relating only one entry to one metric component would depend on who did the bookkeeping.
+
 ## Vary the spacetime metric
 
 <span class="scope-extra-book">extra · book</span> *Schutz ch. 8; Carroll §4; Avtar geom.riemann-curvature*
 
 Use $S_g=(c^3/16\pi G)\int d^4x\sqrt{-g}(R-2\Lambda)$. Define the matter variation at fixed matter fields by $\delta S_m=-(1/2c)\int\sqrt{-g}\,T_{\mu\nu}\delta g^{\mu\nu}d^4x$. Variation of the determinant gives $\delta\sqrt{-g}=-\tfrac12\sqrt{-g}g_{\mu\nu}\delta g^{\mu\nu}$. In $\delta R=R_{\mu\nu}\delta g^{\mu\nu}+g^{\mu\nu}\delta R_{\mu\nu}$ the second term is a total divergence by the connection variation identity. Take compactly supported metric variations to drop it. With a finite boundary and fixed induced metric, use the appropriate extrinsic-curvature boundary term. The remaining coefficient of $\delta g^{\mu\nu}$ yields the equation above.
+
+### Work out the surface term in the metric variation
+
+In the chosen curvature convention, the Palatini identity is $\delta R_{\mu\nu}=\nabla_\rho\delta\Gamma^\rho_{\nu\mu}-\nabla_\nu\delta\Gamma^\rho_{\rho\mu}$. The difference $\delta\Gamma$ is a tensor because the inhomogeneous transformation of each connection cancels in the difference. Contracting the identity with $g^{\mu\nu}$ and using $\nabla g=0$ gives an ordinary covariant divergence. Integrating against $\sqrt{-g}$ converts it into a surface integral. For compact support it vanishes. In the remaining terms, varying $\sqrt{-g}$ contributes $-\tfrac12g_{\mu\nu}(R-2\Lambda)$ and varying the inverse metric in $R$ contributes $R_{\mu\nu}$. Multiplying the full variational equation by $16\pi G/c^3$ fixes the coefficient of $T_{\mu\nu}$ to $8\pi G/c^4$ with the stated matter convention.
+
+> [!pitfall] Fixing the metric at a boundary may leave its normal derivative free
+> The curvature density contains second derivatives of the metric, so the boundary term can include derivatives of $\delta g$. Compact support avoids that problem for deriving the interior equation. A finite-domain variational formulation with fixed induced metric adds the appropriate extrinsic-curvature term.
 
 ## Recover Poisson's equation
 
@@ -63,6 +80,16 @@ Set $g_{00}\simeq-(1+2\Phi/c^2)$ and assume slow motion, weak static fields, neg
 
 ![[fig_gr04_weakfield.png|650]]
 *The exterior weak-field lapse approaches one far away. Its departure from one is set by gravitational compactness.*
+
+### Compare the scales that made the limit work
+
+Slow motion discards terms involving spatial coordinate velocities relative to $c$. A static weak field drops time derivatives of the metric and products of small connection coefficients. Nonrelativistic matter lets $T_{00}$ dominate $T_{ii}$, simplifying trace reversal. Each assumption can fail independently. The linear gravitational waves in [[GR07 Linearised Gravity and Gravitational Waves]] are weak but time dependent. The near horizon region in [[GR05 Schwarzschild Geometry and Classical Tests]] can be vacuum while the weak-field expansion fails. Dense matter in [[GR08 Horizons Kerr Geometry and Compact Stars]] can require relativistic pressure.
+
+> [!example]- Use trace reversal as a sign check
+> For a rest fluid $T=-\epsilon+3p$, so $R_{\hat0\hat0}=(4\pi G/c^4)(\epsilon+3p)-\Lambda$. In a dust limit this is $4\pi G\rho/c^2$ when $\Lambda=0$. In an isotropic radiation bath $p=\epsilon/3$ it is $8\pi G\epsilon/c^4$. The scalar $R$ of the latter vanishes for $\Lambda=0$ even though this Ricci component does not. These are checks of which contraction pressure enters.
+
+> [!connection] Gravity and field theory share a source definition
+> [[QF03 Noether Currents and the Electromagnetic Field]] describes stress as a current of translation invariance. Variation with respect to a metric identifies the symmetric tensor that sources curvature. [[GR06 FLRW Geometry and Cosmological Expansion]] uses the pressure contribution to the acceleration equation.
 
 ## Map of this chapter
 
@@ -97,7 +124,7 @@ flowchart LR
 
 <span class="scope-extra-book">extra · book</span> *Reading and derivation references*
 
-- [[Bernard F Schutz - A First Course in General Relativity (2009).pdf|Schutz]] `8.1–8.4.
+- [[Bernard F Schutz - A First Course in General Relativity (2009).pdf|Schutz]] §§8.1–8.4.
 - [[Sean M. Carroll - Lecture notes on general relativity (1997).pdf|Carroll]] §4, Einstein equation, Newtonian limit and Hilbert action.
 - [[physics/mathematical-physics/books/avtar-mathematical-methods/tensors-forms-and-geometry/curves-surfaces.pdf#page=49|Avtar, Riemann curvature (geom.riemann-curvature), PDF p. 49]].
 

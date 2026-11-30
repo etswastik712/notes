@@ -37,6 +37,21 @@ If each nucleus has constant probability $\lambda\,dt$ of decaying over $dt$, $d
 > [!example] Count after two half-lives · 🔵 Extra beyond
 > Starting with $8.0\times10^4$ nuclei of half-life $4.0\,\mathrm h$, at $8\,\mathrm h$ about $2.0\times10^4$ remain. Activity is $N\ln2/(4\times3600)\simeq0.963\,\mathrm{Bq}$. For a $30\%$ branch, its initial activity at that time is $0.289\,\mathrm{Bq}$.
 
+### Determine whether a daughter accumulates
+
+For parent rate $\lambda_p$ and daughter rate $\lambda_d$, assume one branch with fraction $b$, no initial daughter and no further feed. Solve $\dot N_d+\lambda_dN_d=b\lambda_pN_0e^{-\lambda_p t}$ by multiplying by $e^{\lambda_dt}$ and integrating from zero:
+$$
+N_d(t)=\frac{b\lambda_pN_0}{\lambda_d-\lambda_p}
+\big(e^{-\lambda_p t}-e^{-\lambda_dt}\big).
+$$
+For equal rates the limit is $b\lambda_pN_0te^{-\lambda_pt}$. For a stable daughter use $\lambda_d=0$ to recover $N_d=bN_0(1-e^{-\lambda_pt})$. The daughter *activity* is $\lambda_dN_d$, which vanishes in that stable limit even though its population rises.
+
+> [!example] Locate the maximum before quoting an activity · 🔵 Extra beyond
+> With parent and daughter half-lives four hours and one hour, $\lambda_d=4\lambda_p$. Differentiating the population shows a maximum at $t=\ln(\lambda_d/\lambda_p)/(\lambda_d-\lambda_p)=8/3$ hours. At that moment production equals loss, not because the parent stopped changing, but because its decreasing feed has just fallen to the daughter's instantaneous demand.
+
+> [!pitfall] Energy units and rates use an $\hbar$ conversion
+> A width in MeV is an energy. A half-life in seconds is a time. Before converting, check whether the definition uses the mean lifetime $\Gamma=\hbar/\tau$ or the half-life $\Gamma=\hbar\ln2/t_{1/2}$.
+
 ## Three decay mechanisms
 
 <span class="scope-extra-book">extra · book</span> *Krane chs. 6, 8–11, 13–14; Griffiths §6.2*
@@ -50,6 +65,16 @@ Gamma decay links nuclear levels. A photon multipole of order $L\ge1$ obeys $|J_
 > [!example] Check a gamma assignment · 🔵 Extra beyond
 > For $2^+\to0^+$, angular momentum forces $L=2$ and equal parity selects electric quadrupole E2. The $0^+\to0^+$ transition cannot emit a single real photon, since a photon cannot carry the required $L=0$ multipole.
 
+### Derive the allowed beta spectrum shape in a simple limit
+
+Ignore recoil and neutrino mass. Energy conservation fixes $E_\nu=E_0-E_e$. At fixed electron energy the neutrino momentum phase-space density contains $p_\nu^2dp_\nu$ and its energy delta turns the radial integral into a factor $p_\nu^2$. The electron measure $p_e^2dp_e=p_eE_e\,dE_e$ gives the other phase-space factor. For an allowed transition environmental wave corrections enter through $F(Z,E_e)$, giving the shape stated above. Spin sums, the weak coupling and the reduced nuclear matrix element set the strength. If recoil or neutrino mass matters near the endpoint, use the complete relation between neutrino momentum and energy.
+
+> [!intuition] Why a three-body decay gives a continuous spectrum
+> The electron and neutrino can share the available kinetic energy in many ways while the daughter carries recoil. Near the endpoint the neutrino has little available momentum and its phase space shrinks. Two-body alpha decay instead fixes a definite kinetic-energy split for each resolved daughter level.
+
+> [!example] Separate Q value from alpha kinetic energy · 🔵 Extra beyond
+> If a heavy parent emits an alpha with daughter mass about $220\,\mathrm u$ and $Q=6.0$ MeV, the equal and opposite momenta divide the nonrelativistic kinetic energy inversely to the masses. The alpha receives $Q(220/224)\simeq5.89$ MeV, and the daughter receives roughly $0.11$ MeV. An excited daughter subtracts its excitation energy from the kinetic budget before that split.
+
 ## Reactions, resonances and energetics
 
 <span class="scope-extra-book">extra · book</span> *Krane chs. 6, 8–11, 13–14; Griffiths §6.2*
@@ -61,6 +86,9 @@ Splitting a heavy nucleus can release energy because medium-mass fragments have 
 
 ![[fig_np03_decay.png|650]]
 *A parent population falls exponentially in time. Branching fractions divide its total rate among channels.*
+
+> [!connection] Follow the same rate through different descriptions
+> [[QM08 Quantum Tunnelling]] supplies the semiclassical barrier picture. [[NP07 Weak Interactions Mixing and Neutrinos]] explains why a short-range weak vertex enters beta decay. [[NP09 Nuclear Reactions Spectroscopy and Astrophysics]] uses branching ratios and threshold behaviour to constrain structure and reaction rates.
 
 ## Map of this chapter
 

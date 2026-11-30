@@ -221,12 +221,26 @@ flowchart LR
 > 2. The bulk equation becomes $u_{tt}-c_s^2u_{xx}+\Omega^2 u=0$, hence $\omega^2=c_s^2 k^2+\Omega^2$. Even a uniform displacement feels the added on-site restoring force.
 > 3. Integrating the continuity equation gives $\dot H=J(0)-J(\ell)$. A driven or absorbing boundary can carry nonzero flux. For an outgoing wave at the right boundary and no incoming flux at the left, $\dot H<0$.
 
+### Guided problem · A pluck with no perfect sine shape
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
+
+Pin a string at both ends and pull its midpoint to height $A$, keeping each half straight before release. Set $u_t(x,0)=0$. Find the sine amplitudes of the whole triangular initial shape. Explain why one set of modes disappears, how quickly the amplitudes decay, and why a sharp corner can still have finite elastic energy. Calculate the total initial energy for the two-metre string and $A=1$ cm.
+
+> [!derivation]- Worked solution
+> 1. Write $u(x,0)=2Ax/\ell$ for $0\le x\le\ell/2$ and $2A(1-x/\ell)$ for $\ell/2\le x\le\ell$. A sine mode has reflection parity $f_n(\ell-x)=(-1)^{n+1}f_n(x)$. The initial triangle is symmetric under that reflection. Even $n$ cancel between the two halves. For any odd $n$ the intervals add.
+> 2. With dimensionless sines the coefficient is $a_n=(2/\ell)\int_0^\ell u(x,0)\sin(k_nx)dx$. For odd $n$ it equals $(8A/\ell^2)\int_0^{\ell/2}x\sin(k_nx)dx$. The primitive is $-x\cos(k_nx)/k_n+\sin(k_nx)/k_n^2$. At the upper endpoint the cosine vanishes, so $a_n=8A\sin(n\pi/2)/(n^2\pi^2)$. The same expression vanishes for even $n$.
+> 3. Each mode evolves with $\cos(c_sk_n t)$ because its initial velocity vanishes. The first and third amplitudes at $A=1$ cm are about $8.11$ mm and $-0.901$ mm. The original midpoint height is recovered by adding all odd contributions there, not by treating the fundamental as the entire initial shape.
+> 4. An energy contribution is $Ta_n^2k_n^2\ell/4$, which decreases like $1/n^2$ for odd $n$, so the sum converges. Compute the value directly at release: $u_x=\pm2A/\ell$ on each half, giving $H=(T/2)\int_0^\ell u_x^2dx=2T A^2/\ell=2.0$ mJ. The single corner at the midpoint does not change this integral. Its high-wavenumber components expose the eventual limits of a discrete physical string rather than an energetic divergence.
+>
+> **Final check.** Energy from the fundamental alone is about $1.62$ mJ. It is most of the total but less than $2.0$ mJ. The difference is carried by the remaining odd modes.
+
 ## Provenance
 
 <span class="scope-extra-book">extra · book</span> *Reading and derivation references*
 
-- [[Joel Franklin - Classical Field Theory (2017).pdf|Franklin, Classical Field Theory]], `3.1–3.2, printed pp. 79–88. Field variation and the local action.
-- [[Michael E. Peskin, Daniel V. Schroeder - An Introduction To Quantum Field Theory (2018).pdf|Peskin–Schroeder]], `2.1–2.2. Motivation for classical fields and the canonical formalism.
+- [[Joel Franklin - Classical Field Theory (2017).pdf|Franklin, Classical Field Theory]], §§3.1–3.2, printed pp. 79–88. Field variation and the local action.
+- [[Michael E. Peskin, Daniel V. Schroeder - An Introduction To Quantum Field Theory (2018).pdf|Peskin–Schroeder]], §§2.1–2.2. Motivation for classical fields and the canonical formalism.
 - [[physics/mathematical-physics/books/avtar-mathematical-methods/calculus-of-variations/variational-fundamentals.pdf#page=14|Avtar, Several independent variables (var.several-independent-variables), PDF p. 14]]. Divergence theorem and fixed-boundary variation. [[physics/mathematical-physics/books/avtar-mathematical-methods/calculus-of-variations/variational-fundamentals.pdf#page=16|Free endpoints (var.natural-boundary-conditions), PDF p. 16]].
 - The chain units, numbers and exercises are original study checks.
 

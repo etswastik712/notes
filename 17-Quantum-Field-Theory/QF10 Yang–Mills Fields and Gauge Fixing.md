@@ -109,11 +109,24 @@ flowchart LR
 > 1. It vanishes.
 > 2. For a closed loop, so the two endpoint conjugations occur at the same point.
 
+### Guided problem · Check a non-Abelian field using two equivalent calculations
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
+
+Use $A_x=aT^1,A_y=bT^2$ in SU(2) with all other components zero and no coordinate variation. Derive its local field strength and the leading holonomy of a small rectangle. Rotate both components by a constant group element and determine what happens to their trace invariant.
+
+> [!derivation]- Worked solution
+> 1. Derivatives vanish and $-ig[A_x,A_y]=-ig\,ab\,iT^3=gabT^3$. The gauge curvature is nonzero although the components are constant. The expansion of $e^Xe^Ye^{-X}e^{-Y}$ with $X=ig aT^1\delta x$ and $Y=ig bT^2\delta y$ gives commutator $-ig^2abT^3\delta x\delta y$ for that ordering. It agrees in magnitude with $igF_{xy}$ times the area and has the orientation sign fixed by the chosen ordering.
+> 2. For a constant $U$ the derivative term in the gauge transformation vanishes. Both potentials and their commutator transform by conjugation. Their field strength remains nonzero, while $\operatorname{tr}(F_{xy}^2)=g^2a^2b^2/2$ is unchanged because of cyclicity.
+> 3. If both potentials instead share one generator, the field strength is zero for this constant example and the rectangular holonomy is the identity. Thus nonzero coordinates $A_x,A_y$ alone cannot decide between the two cases.
+>
+> **Final check.** The trace of the small loop starts responding at quadratic order in the area correction because the linear curvature generator is traceless. A nonzero generator and a gauge-invariant trace can start at different orders.
+
 ## Provenance
 
 <span class="scope-extra-book">extra · book</span> *Reading and derivation references*
 
-- [[Michael E. Peskin, Daniel V. Schroeder - An Introduction To Quantum Field Theory (2018).pdf|Peskin–Schroeder]] `15.1–15.4 and 16.1–16.6.
+- [[Michael E. Peskin, Daniel V. Schroeder - An Introduction To Quantum Field Theory (2018).pdf|Peskin–Schroeder]] §§15.1–15.4 and 16.1–16.6.
 - [[Matthew D. Schwartz - Quantum Field Theory and the Standard Model (2013).pdf|Schwartz]] on gauge invariance, non-Abelian quantisation and ghosts.
 - [[physics/mathematical-physics/books/avtar-mathematical-methods/groups-and-representations/lie.pdf#page=3|Avtar, Matrix Lie groups and Lie algebras (group.lie-groups-algebras), PDF p. 3]].
 

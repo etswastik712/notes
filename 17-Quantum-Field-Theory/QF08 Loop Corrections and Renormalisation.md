@@ -118,10 +118,23 @@ flowchart LR
 > 1. $D=-2$. Subgraphs can still diverge.
 > 2. $Z_1=Z_2$ for the vertex and fermion wavefunction factors.
 
+### Guided problem · Change a subtraction scale and verify a prediction
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
+
+Model a one-loop observable by $A(E)=g(\mu)+b\,g(\mu)^2\ln(E/\mu)$ with $b>0$ and small $g$. Show how to move the subtraction scale by a factor two and verify that the observable does not change to the order kept.
+
+> [!derivation]- Worked solution
+> 1. Differentiate at fixed $E$: $dA/d\ln\mu=\beta_g-b g^2+2b g\beta_g\ln(E/\mu)$. If $\beta_g$ begins at order $g^2$, the last term is order $g^3$. Independence through order $g^2$ fixes $\beta_g=b g^2$.
+> 2. Take $g(2\mu)=g(\mu)+b g(\mu)^2\ln2+O(g^3)$. Insert this value and the shifted logarithm $\ln(E/\mu)-\ln2$ into $A(E)$. The extra tree shift cancels the change in the logarithm. Higher-order terms remain beyond the stated precision.
+> 3. With illustrative $g(\mu)=0.10$, $b=1$, $E=4\mu$, the original expression gives $A\simeq0.11386$. If you move the scale to $2\mu$ and consistently discard all cubic terms, its tree shift and remaining log each supply about $0.00693$, giving the same result.
+>
+> **Final check.** A scale variation with fixed $g$ would instead change $A$ by $-b g^2\ln2$ and compare two input conventions inconsistently.
+
 ## Provenance
 
 <span class="scope-extra-book">extra · book</span> *Reading and derivation references*
 
-- [[Michael E. Peskin, Daniel V. Schroeder - An Introduction To Quantum Field Theory (2018).pdf|Peskin–Schroeder]] `6.1–6.5, 7.1, 7.4–7.5, 10.1–10.4.
+- [[Michael E. Peskin, Daniel V. Schroeder - An Introduction To Quantum Field Theory (2018).pdf|Peskin–Schroeder]] §§6.1–6.5, 7.1, 7.4–7.5, 10.1–10.4.
 - [[Matthew D. Schwartz - Quantum Field Theory and the Standard Model (2013).pdf|Schwartz]] Part III, regulator dependence and loops.
 

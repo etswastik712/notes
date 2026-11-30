@@ -158,6 +158,19 @@ flowchart LR
 > 2. $\Delta\Phi<0$ so the higher emitter's pulse is blueshifted at the lower receiver.
 > 3. The resting clock reads $5\,\mathrm s$. The moving clock reads $3\,\mathrm s$.
 
+### Guided problem · Compare a received signal with two actual clock rates
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
+
+Two stationary observers sit at $r=4M$ and $r=9M$ outside a Schwarzschild black hole. First find their relative increments of proper time for a common increase in static time. Then find how often the outer observer receives pulses emitted once per inner observer's proper second. Repeat for pulses sent inward.
+
+> [!derivation]- Worked solution
+> 1. The inner lapse is $\sqrt{1-2M/(4M)}=1/\sqrt2$. The outer lapse is $\sqrt{1-2M/(9M)}=\sqrt7/3\simeq0.882$. If $dt=1$ second in the static coordinates normalised at infinity, their clocks advance $0.707$ s and $0.882$ s.
+> 2. An emitter sending pulses every proper second has coordinate separation $1/N_{\rm em}$. The static metric makes equal coordinate spacing persist at reception along the same family of paths. The outer receiver measures proper spacing $N_{\rm out}/N_{\rm in}\simeq1.247$ s when the inner one emits. Thus the detected frequency is $0.802$ Hz.
+> 3. Inward transmission reverses the ratio. With the outer observer emitting once per proper second, the inner receiver sees $1.247$ Hz. Do not infer that the clocks disagree about which frequency was emitted. Each is reporting a local rest-frame measurement at a different event.
+>
+> **Final check.** The outward and inward frequency factors multiply to one for the same stationary pair. This check would not automatically apply to a time-dependent metric with receivers whose worldlines are changed during the exchange.
+
 ## Provenance
 
 <span class="scope-extra-book">extra · book</span> *Reading and derivation references*

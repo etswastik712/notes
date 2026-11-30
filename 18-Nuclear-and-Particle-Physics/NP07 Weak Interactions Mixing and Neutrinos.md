@@ -34,6 +34,16 @@ Charged currents couple the left-chiral members of weak doublets. A factor $P_L=
 > [!example] Estimate the effective coupling · 🔵 Extra beyond
 > $v=246\,\mathrm{GeV}$ gives $G_F=1/(\sqrt2v^2)\simeq1.17\times10^{-5}\,\mathrm{GeV^{-2}}$. Neglecting electron mass and radiative corrections, the muon rate scales as $G_F^2m_\mu^5/(192\pi^3)$. The fifth power follows from dimensional analysis once this is the only available mass scale.
 
+### Work out the weak propagator's regime
+
+The charged-current leptonic vertex can be written $(g/\sqrt2)\bar\nu_L\gamma^\mu e_L W_\mu^+$ plus the conjugate. Since $\bar\nu_L\gamma^\mu e_L=\bar\nu\gamma^\mu P_L e$, replacing both $P_L$ by $(1-\gamma^5)/2$ introduces two factors of $1/2$. Together with the two $g/\sqrt2$ factors and the inverse mass square, that gives $g^2/(8m_W^2)$ multiplying two $V-A$ currents. This makes the normalisation meaningful instead of just comparing the dimensions of $G_F$.
+
+> [!example] Estimate the leading propagation correction · 🔵 Extra beyond
+> With $m_W=80$ GeV, a process with $|q|$ of order $1$ GeV has $|q^2|/m_W^2\sim1.6\times10^{-4}$. The exact propagator is well approximated by its first local term for this purpose. Other corrections such as QED radiation or nuclear structure can be much larger. As momentum approaches the boson scale, the propagator's momentum dependence and resonance width become essential.
+
+> [!pitfall] Chirality and direction of travel answer different questions
+> Chirality comes from a projector in the Lagrangian. Helicity describes spin along measured momentum. For ultrarelativistic weak processes they are closely related, with the particle–antiparticle assignments accounted for, but a mass or a frame change matters to the helicity interpretation.
+
 ## Flavour may be different from a mass eigenstate
 
 <span class="scope-extra-book">extra · book</span> *Griffiths ch. 9; Martin & Shaw on weak interactions and flavour*
@@ -55,6 +65,18 @@ The phase follows by expanding $E_i\simeq E+m_i^2/(2E)$ for nearly common moment
 
 ![[fig_np07_oscillation.png|650]]
 *A two-flavour vacuum probability oscillates with baseline divided by energy.*
+
+### Calculate the oscillation from amplitudes before taking the square
+
+For two real mixing angles choose $|\nu_\alpha\rangle=\cos\theta|\nu_1\rangle+\sin\theta|\nu_2\rangle$ and $|\nu_\beta\rangle=-\sin\theta|\nu_1\rangle+\cos\theta|\nu_2\rangle$. After propagation the transition amplitude is $\sin\theta\cos\theta(e^{-i\phi_2}-e^{-i\phi_1})$. Its square is $4\sin^2\theta\cos^2\theta\sin^2[(\phi_2-\phi_1)/2]$. Only after subtracting the two phases do we square. With $\phi_i=m_i^2L/(2E)$ the sine argument has $\Delta m^2L/(4E)$, which becomes the numerical unit-conversion factor in the formula above. The survival probability is one minus the transition probability in this closed two-state model. In three flavours there are multiple frequencies and CP-sensitive interference.
+
+> [!intuition] A common phase is like shifting the zero of a clock
+> Interference depends on how far two clocks drift relative to each other. Adding exactly the same phase to both signals leaves the measured contrast unchanged. Oscillations determine mass-squared differences because that drift depends on differences.
+
+For electron neutrinos in ordinary matter, coherent forward charged-current scattering adds an effective potential $V=\sqrt2G_F n_e$ to the electron-flavour entry of the flavour-basis Hamiltonian for neutrinos. It reverses sign for antineutrinos. Diagonalising the combined vacuum and matter terms changes the effective mixing angle and eigenvalue gap. Matter effects are energy- and density-dependent, so a vacuum-only fit can miss important structure. Coherent propagation is part of the oscillation approximation. Averaging over an unresolvable range of phases washes out the oscillatory signal.
+
+> [!connection] Which chapter handles the next link?
+> Use [[QF12 Electroweak Theory Symmetry Breaking and Anomalies]] for the origin of $m_W$ and the chiral neutral couplings. [[NP03 Nuclear Decay and Reaction Rates]] uses weak phase space in nuclei. [[NP08 The Standard Model in Measurements]] turns these coupling differences into observed channels.
 
 ## Map of this chapter
 

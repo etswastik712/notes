@@ -27,7 +27,7 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 
 ## From interactions to diagrams
 
-<span class="scope-extra-book">extra · book</span> *Peskin–Schroeder chs. 4–5 and `7.2–7.3; Schwartz chs. 5–7 and 13*
+<span class="scope-extra-book">extra · book</span> *Peskin–Schroeder chs. 4–5 and §§7.2–7.3; Schwartz chs. 5–7 and 13*
 
 In the interaction picture the free Hamiltonian moves operators and $H_I$ changes states. Iterating $i\dot U_I=H_IU_I$ gives an ordered integral at each order. Extending the ordered simplex to the whole integration domain produces $S=T\exp[-i\int H_I(t)dt]$. Wick's theorem rewrites time-ordered free operators as normal-ordered products plus contractions. Each contraction is a two-point propagator. With $\mathcal L_{\rm int}=-\lambda\phi^4/4!$, the four external fields attach in $4!$ ways and the identical factor in the Lagrangian cancels. Thus the connected tree for $2\to2$ has $i\mathcal M=-i\lambda$.
 
@@ -48,7 +48,7 @@ For a free scalar Gaussian vacuum, the time-ordered product of four fields has s
 
 ## Compute an observable in QED
 
-<span class="scope-extra-book">extra · book</span> *Peskin–Schroeder chs. 4–5 and `7.2–7.3; Schwartz chs. 5–7 and 13*
+<span class="scope-extra-book">extra · book</span> *Peskin–Schroeder chs. 4–5 and §§7.2–7.3; Schwartz chs. 5–7 and 13*
 
 For $e^-e^+\to\mu^-\mu^+$ the $s$-channel tree is proportional to $(e^2/s)\bar v_e\gamma^\mu u_e\,\bar u_\mu\gamma_\mu v_\mu$. Summing spins turns each product into a trace. Use $\operatorname{tr}[\slashed a\gamma^\mu\slashed b\gamma^\nu]=4(a^\mu b^\nu+a^\nu b^\mu-\eta^{\mu\nu}a\cdot b)$ with neglect of both masses at high energy. Contraction and averaging over four initial spin configurations gives $\overline{|\mathcal M|^2}=2e^4(u^2+t^2)/s^2=e^4(1+\cos^2\theta)$. The centre-of-momentum two-body formula is
 $$
@@ -131,10 +131,23 @@ flowchart LR
 > 1. As $e^4$.
 > 2. Their permutations describe the same event, which would otherwise be counted multiple times.
 
+### Guided problem · Change spin weighting without losing track of acceptance
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
+
+Use the massless tree result for $e^+e^-\to\mu^+\mu^-$. A detector accepts $|\cos\theta|\le0.6$ and all azimuths. Find the accepted fraction. Compare it with the accepted fraction of an isotropic source. Explain why you cannot reuse the isotropic correction for this process.
+
+> [!derivation]- Worked solution
+> 1. Set $x=\cos\theta$ and integrate with uniform $dx\,d\varphi$. The full rate is proportional to $\int_{-1}^1(1+x^2)dx=8/3$. The accepted rate is proportional to $2(a+a^3/3)$ with $a=0.6$. Their ratio is $(3a+a^3)/4=0.504$.
+> 2. The isotropic accepted fraction is $a=0.6$. The vector-mediated differential rate favours the two polar regions, concentrating some yield outside the cut. Correcting a fiducial total by $0.6$ when it should be corrected by $0.504$ would give $0.84$ times the actual total in this model.
+> 3. The calculation assumes full azimuth, a sharp symmetric angular cut, no radiative smearing and massless kinematics. Incorporating reconstruction efficiency means weighting the angular integral before taking the fraction. Changing the angle convention can also affect forward–backward asymmetries, though here the distribution is even.
+>
+> **Final check.** The expression tends to one when $a=1$ and to zero when $a=0$. It tests both the normalisation and geometric factor.
+
 ## Provenance
 
 <span class="scope-extra-book">extra · book</span> *Reading and derivation references*
 
-- [[Michael E. Peskin, Daniel V. Schroeder - An Introduction To Quantum Field Theory (2018).pdf|Peskin–Schroeder]] chs. 4–5 and `7.2–7.3.
+- [[Michael E. Peskin, Daniel V. Schroeder - An Introduction To Quantum Field Theory (2018).pdf|Peskin–Schroeder]] chs. 4–5 and §§7.2–7.3.
 - [[Matthew D. Schwartz - Quantum Field Theory and the Standard Model (2013).pdf|Schwartz]] chs. 5–7 and 13.
 

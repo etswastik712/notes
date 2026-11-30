@@ -35,6 +35,16 @@ $$
 $$
 Relativistic electron scattering requires spin and recoil corrections. For finite targets, resolving their size changes the measured angular pattern further.
 
+### Check the map from a beam spot to a differential rate
+
+For an incident beam with uniform flux density, particles with impact parameter between $b$ and $b+db$ fill an annulus of area $2\pi b\,db$. When each trajectory scatters to a unique angle, these particles emerge into solid angle $2\pi\sin\theta\,d\theta$. The differential area divided by that solid angle gives $b|db/d\theta|/\sin\theta$. Insert the Coulomb deflection function; $db/d\theta=-(K/4E)\csc^2(\theta/2)$ and $\sin\theta=2\sin(\theta/2)\cos(\theta/2)$. Cancelling the cosine and combining powers reproduces the fourth power of $\csc(\theta/2)$.
+
+> [!example] Angular sensitivity before adding finite size · 🔵 Extra beyond
+> Compare equal narrow solid-angle bins about $30^\circ$ and $90^\circ$. In the same ideal Rutherford measurement the ratio is $[\sin 45^\circ/\sin15^\circ]^4\simeq55.7$. Near a forward angle, small acceptance or screening changes have a disproportionate effect on the count.
+
+> [!pitfall] Solid angle is an area on a unit sphere
+> Equal intervals of polar angle generally do not have equal solid angle. An angular histogram in $\theta$ has a different Jacobian from one in $\cos\theta$, and neither should be compared directly with $d\sigma/d\Omega$ without stating the bin geometry.
+
 ## Measure a nuclear radius with a Fourier transform
 
 <span class="scope-extra-book">extra · book</span> *Krane chs. 3, 7, 11; Griffiths ch. 6 and §8.2*
@@ -46,6 +56,16 @@ In the single-scattering Born approximation, the amplitude for a normalised char
 
 > [!example] Low-momentum size · 🔵 Extra beyond
 > For $r_{\rm rms}=3\,\mathrm{fm}$ and $q=0.10\,\mathrm{fm^{-1}}$, the leading estimate is $F=0.985$ and the cross-section ratio is approximately $|F|^2=0.970$. Recoil and model corrections are separate.
+
+### Use symmetry before integrating the charge density
+
+Place $\mathbf q$ on the polar axis. The angular integral $\int_{-1}^{1}e^{iqr\mu}d\mu=2\sin(qr)/(qr)$ is where the sinc factor comes from. For a uniform sphere $\rho_0=3/(4\pi R^3)$, the radial integral becomes $(3/R^3q)\int_0^R r\sin(qr)dr$. Integration by parts gives $-\!R\cos(qR)/q+\sin(qR)/q^2$. This establishes the full form factor. Expand it using $\sin x=x-x^3/6+\cdots$ and $x\cos x=x-x^3/2+\cdots$. The numerator starts with $x^3/3$, recovering $F(0)=1$, and its next term is $-x^5/30$. Then $F=1-(qR)^2/10+\ldots$, consistent with $r_{\rm rms}^2=3R^2/5$.
+
+> [!derivation] Put a measured diffraction minimum back into length units
+> The first nontrivial zero solves $\tan(qR)=qR$ at $qR\simeq4.4934$. Under the uniform-sphere model, a first minimum at $q=1.20\,\mathrm{fm}^{-1}$ means $R\simeq3.74$ fm and $r_{\rm rms}\simeq2.90$ fm. The inference is a model comparison. A diffuse interface changes the zeros and slopes.
+
+> [!intuition] A minimum is a cancellation
+> Different regions of the target contribute with different phases. A small amplitude near that angle does not imply that little charge is present. It implies that the phase-weighted contributions approximately cancel.
 
 ## Reconstruct a real measurement
 
@@ -73,6 +93,13 @@ With integrated luminosity $L_{\rm int}$, efficiency $\varepsilon$, background e
 > [▶ Open the tool in your browser](../Assets/interactive/np_form_factor.html) · [absolute link](file:///home/swastik/Documents/notes/Assets/interactive/np_form_factor.html) · all tools and coverage: [[Interactive Tools]]
 
 <!-- interactive:end -->
+
+### Join independent checks of detector response
+
+In a uniform magnetic field, curvature measures charge times field divided by transverse momentum because the transverse Lorentz force bends the momentum direction. The sign of curvature gives the sign of charge when the field and flight direction are known. A calorimeter instead sees how a particle transfers energy to matter. A charged curved track with electromagnetic energy deposition is a different signature from a neutral shower with no charged track upstream. A detector can compare redundant measurements to estimate efficiency, calibrate a scale or diagnose backgrounds. Unfolding a steep distribution also needs a model of event migration between measured and true bins.
+
+> [!connection] Experimental layers carried forward
+> [[NP06 QCD Phenomenology and Partons]] interprets patterns at large momentum transfer, where more final states can contribute than an elastic form factor alone describes. [[NP08 The Standard Model in Measurements]] carries the same acceptance and counting issues to resonance channels.
 
 ## Map of this chapter
 
@@ -107,7 +134,7 @@ flowchart LR
 
 <span class="scope-extra-book">extra · book</span> *Reading and derivation references*
 
-- [[Kenneth S. Krane - Introductory Nuclear Physics (1988).pdf|Krane]] `3.1, 7.1–7.8, 11.4.
+- [[Kenneth S. Krane - Introductory Nuclear Physics (1988).pdf|Krane]] §§3.1, 7.1–7.8, 11.4.
 - [[D. J. Griffiths - Introduction to Elementary Particles, 2ed (2008).pdf|Griffiths]] ch. 6 and §8.2.
 - [[physics/mathematical-physics/books/avtar-mathematical-methods/fourier-analysis-and-integral-transforms/transforms.pdf#page=43|Avtar, Fourier transform in several dimensions (fourier.fourier-transform-rn), PDF p. 43]].
 

@@ -13,7 +13,7 @@ tags: [subject/gravitation, type/chapter, extra/book, extra/beyond, src/book, st
 ---
 # GR08 Horizons Kerr Geometry and Compact Stars
 
-◀ [[GR07 Linearised Gravity and Gravitational Waves]] · [[Gravitation - Course Map]]
+◀ [[GR07 Linearised Gravity and Gravitational Waves]] · [[Gravitation - Course Map]] · [[GR09 Rindler Horizons and Constant Curvature Spacetimes]] ▶
 
 <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span> · GR II · postgraduate
 
@@ -38,6 +38,17 @@ At extremality the two roots merge and surface gravity vanishes in these station
 > [!example] A Kerr scale comparison · 🔵 Extra beyond
 > At $a=0.8M$, $r_+=1.6M$. At the equator the outer static limit is $2M$, so the region has a coordinate width $0.4M$. At the poles the two surfaces meet. These are areal-radius coordinates only in the nonrotating limit.
 
+### Construct finite coordinates that preserve light directions
+
+For Schwarzschild, introduce $r_*=r+2M\ln|r/(2M)-1|$, so the radial metric is $f(-dt^2+dr_*^2)=-f\,du\,dv$ with $u=t-r_*$ and $v=t+r_*$. In the exterior set $U=-e^{-u/(4M)}$ and $V=e^{v/(4M)}$. Since $-UV=e^{r_*/(2M)}=(r/(2M)-1)e^{r/(2M)}$, the resulting metric is
+$$
+ds^2=-\frac{32M^3}{r} e^{-r/(2M)}\,dU\,dV+r^2d\Omega^2 .
+$$
+The coefficient is finite and nonzero at $r=2M$, and the analytic chart continues across a horizon at $U=0$ or $V=0$. Null lines are constant $U$ or $V$. Apply increasing bounded functions such as $\arctan U$ and $\arctan V$ to compress infinities without changing null line directions. The curvature singularity is where the implicit relation reaches $r=0$. These steps explain what a conformal diagram has kept and discarded.
+
+> [!intuition] Keep the directions of light while shrinking the paper
+> A Penrose diagram preserves whether a light ray can reach a region and how different infinities are arranged. The lengths of the drawn lines do not report travel times or areal distances. Read the diagram as causal order.
+
 ## Pressure supports a compact star
 
 <span class="scope-extra-book">extra · book</span> *Schutz chs. 10–11; Carroll §7; Tong on black holes*
@@ -47,6 +58,13 @@ $$
 \frac{dp}{dr}=-(\epsilon+p)\frac{m+4\pi r^3p}{r(r-2m)} .
 $$
 This is the Tolman–Oppenheimer–Volkoff equation. Supply an equation of state, choose $m(0)=0$ and central pressure, and integrate until $p=0$ at the stellar surface. Outside that radius, join to the Schwarzschild metric. For $p\ll\epsilon$ and $2m/r\ll1$ the equation reduces to Newtonian pressure balance. [[NP02 Nuclear Binding and Nuclear Models]] explains why nuclear composition matters to the equation of state.
+
+### Set up the centre of a stellar integration
+
+At a regular centre $\epsilon=\epsilon_c+O(r^2)$, so integrating $m'=4\pi r^2\epsilon$ gives $m=4\pi\epsilon_c r^3/3+O(r^5)$. The TOV right-hand side then has finite leading behaviour $-4\pi(\epsilon_c+p_c)(\epsilon_c/3+p_c)r$, and pressure initially decreases quadratically for positive inputs. This expansion allows initialisation at a small nonzero radius without dividing by coordinate zeros. A realistic calculation supplies $\epsilon(p)$ from an equation of state, then relates the surface radius to enclosed mass, compactness and redshift. Turning points and mode stability require more than finding one static solution.
+
+> [!example] Compare surface compactness and redshift · 🔵 Extra beyond
+> For a toy spherical star with $M=1.4M_\odot$ and areal radius $12$ km, $M$ in geometrised units is $2.07$ km and $2M/R\simeq0.345$. A held surface clock has lapse $\sqrt{1-2M/R}\simeq0.809$. Its photon observed at infinity has redshift $z=1/N-1\simeq0.236$. This uses the exterior metric and says nothing by itself about the interior density profile.
 
 ## Horizon thermodynamics
 
@@ -75,6 +93,16 @@ For Schwarzschild restore constants and write $A=16\pi G^2M^2/c^4$ with $M$ now 
 > [▶ Open the tool in your browser](../Assets/interactive/gr_orbits.html) · [absolute link](file:///home/swastik/Documents/notes/Assets/interactive/gr_orbits.html) · all tools and coverage: [[Interactive Tools]]
 
 <!-- interactive:end -->
+
+### Check the first law and the role of surface gravity
+
+Restoring constants, $S_{\rm BH}=4\pi k_BGM^2/(\hbar c)$, so $dS_{\rm BH}/dM=8\pi k_BGM/(\hbar c)$. Multiplying by $T_H=\hbar c^3/(8\pi Gk_BM)$ gives $c^2$, the derivative of mass energy. The temperature can also be expressed in terms of a stationary horizon's surface gravity with time normalised at infinity. In the Schwarzschild case this gives the same inverse mass law. This is a semiclassical result, using quantum fields in a classical geometry. Classical area and horizon mechanics alone give a first-law analogue with no radiation spectrum.
+
+> [!pitfall] “Inside the ergoregion” does not mean “inside the horizon”
+> The static limit refers to the stationary Killing vector changing causal character. A suitably rotating timelike observer may still escape the ergoregion. The event horizon instead removes outgoing causal access to future infinity.
+
+> [!connection] Compare the sources of horizons
+> [[GR09 Rindler Horizons and Constant Curvature Spacetimes]] derives an observer-dependent horizon in flat spacetime and compares it with de Sitter and AdS. [[NP09 Nuclear Reactions Spectroscopy and Astrophysics]] connects other nuclear observables to stellar settings.
 
 ## Map of this chapter
 
@@ -109,7 +137,7 @@ flowchart LR
 
 <span class="scope-extra-book">extra · book</span> *Reading and derivation references*
 
-- [[Bernard F Schutz - A First Course in General Relativity (2009).pdf|Schutz]] `10.3–10.7, 11.2–11.5.
+- [[Bernard F Schutz - A First Course in General Relativity (2009).pdf|Schutz]] §§10.3–10.7, 11.2–11.5.
 - [[Sean M. Carroll - Lecture notes on general relativity (1997).pdf|Carroll]] §7, extended Schwarzschild and Kerr geometry.
 - [David Tong, General Relativity, §6](https://www.damtp.cam.ac.uk/user/tong/gr.html), diagrams, charge and rotation.
 

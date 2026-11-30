@@ -42,6 +42,18 @@ Multiplying by $i\gamma^\nu\partial_\nu+m$ gives $(\Box+m^2)\psi=0$ componentwis
 > [!example] Two scales on the same shell · 🔵 Extra beyond
 > For $m=3$, $|\mathbf p|=4$, the frequency branches are $E=\pm5$. A positive-frequency wave packet has speed $4/5$. At rest $E=+3$ and there are two independent spin states.
 
+### Why taking a square root needs matrices
+
+In the linear Hamiltonian square, first write $(\sum_i\alpha_i p_i)^2=\sum_i\alpha_i^2 p_i^2+\sum_{i<j}(\alpha_i\alpha_j+\alpha_j\alpha_i)p_ip_j$. The mass cross term is $m\sum_i(\alpha_i\beta+\beta\alpha_i)p_i$. Momentum components can be varied independently in the free problem, so each off-diagonal coefficient must vanish and each diagonal coefficient must be one. A single real number cannot have a vanishing anticommutator with another nonzero real number. The matrices implement the needed cancellation without changing the mass shell. With $\alpha^i=\left(\begin{smallmatrix}0&\sigma^i\\\sigma^i&0\end{smallmatrix}\right)$ and $\beta=\operatorname{diag}(I,-I)$ the properties follow directly from the Pauli identities and block signs.
+
+> [!derivation] Solve the free plane wave as two coupled blocks
+> Set $\psi=u e^{-iEt+i\mathbf p\cdot\mathbf x}$ and write $u=(\varphi,\chi)^T$. The equation reads $(E-m)\varphi=(\boldsymbol\sigma\cdot\mathbf p)\chi$ and $(E+m)\chi=(\boldsymbol\sigma\cdot\mathbf p)\varphi$. For positive energy, eliminate the lower block to get $(E^2-m^2)\varphi=p^2\varphi$, and $\chi=(\boldsymbol\sigma\cdot\mathbf p)\varphi/(E+m)$. The free spin label resides in the arbitrary two-component choice of $\varphi$. At rest $\chi=0$. At $p\ll m$, the lower component's amplitude is suppressed by $p/(2m)$. Near the ultrarelativistic limit its magnitude can become comparable to the upper component.
+
+Some conventions use $\psi^\dagger\psi=1$ per discrete state; relativistic spin sums often use $u_s^\dagger u_s=2E$ with the matching continuum measure. For a momentum eigenstate in infinite space the spatial part itself is delta-normalised. Choose a normalisation once, carry it through the amplitudes, and convert if comparing notes.
+
+> [!example] Test explicit amplitudes before interpreting spin · 🔵 Extra beyond
+> For $\mathbf p=(0,0,4)$, mass $3$ and positive-energy spin along $+z$, $E=5$ and $\chi=(4/8)\varphi$. Normalising $u^\dagger u=1$ gives components $(2/\sqrt5,0,1/\sqrt5,0)$. The lower components contribute $1/5$ of the norm. Reversing the momentum flips that lower component's sign for the same chosen spin direction. It also flips helicity.
+
 ## Current, chirality and the antiparticle bridge
 
 <span class="scope-extra-book">extra · book</span> *Griffiths particle physics §7.1–7.3; Schwartz chs. 10–11; Avtar group.clifford-algebras*
@@ -56,6 +68,23 @@ Define $\gamma^5=i\gamma^0\gamma^1\gamma^2\gamma^3$ and $P_{L,R}=(1\mp\gamma^5)/
 
 ![[fig_qm14_branches.png|650]]
 *Two Dirac frequency branches share the same relativistic mass shell.*
+
+### Check the probability current in the Schrödinger form
+
+Starting from $i\partial_t\psi=(-i\boldsymbol\alpha\cdot\nabla+\beta m)\psi$, differentiate $\psi^\dagger\psi$. Mass pieces cancel because $\beta$ is Hermitian. The remaining terms are $-(\partial_i\psi^\dagger)\alpha_i\psi-\psi^\dagger\alpha_i\partial_i\psi=-\partial_i j^i$. Hence $\mathbf j=\psi^\dagger\boldsymbol\alpha\psi$. At nonzero $c$, the velocity current is $c\psi^\dagger\boldsymbol\alpha\psi$. For the spinor in the example, $j_z=2(2/\sqrt5)(1/\sqrt5)=0.8$ with norm one, consistent with $p/E=4/5$. A vanishing mean current is possible even when the state has substantial spatial probability. Local density and transport are distinct quantities.
+
+> [!pitfall] Representations change which block looks simple
+> In a Dirac basis the distinction between upper and lower components is convenient near rest. In a Weyl basis chirality is diagonal. The labels “upper” and “lower” depend on the matrix representation. The eigenvalues of a physical operator and transformations of projectors are representation independent.
+
+### Take the nonrelativistic limit systematically
+
+For positive-frequency slow motion write $\psi=e^{-imt}(\varphi,\chi)^T$. The two equations become $i\dot\varphi=(\boldsymbol\sigma\cdot\mathbf p)\chi$ and $i\dot\chi=(\boldsymbol\sigma\cdot\mathbf p)\varphi-2m\chi$. If the residual frequency is small compared with $2m$, solve the second approximately as $\chi=(\boldsymbol\sigma\cdot\mathbf p)\varphi/(2m)$. Then $i\dot\varphi=\mathbf p^2\varphi/(2m)$, the free Schrödinger equation for a two-component spin amplitude. In a minimally coupled field, replace $\mathbf p$ by $\boldsymbol\pi=\mathbf p-q\mathbf A$. Noncommuting components give $(\boldsymbol\sigma\cdot\boldsymbol\pi)^2=\pi^2-q\,\boldsymbol\sigma\cdot\mathbf B$ in natural units. This is the Pauli magnetic interaction at leading order. The limit assumes slowly varying fields and kinetic energies far below the rest energy.
+
+> [!intuition] Remove the fast rest-energy oscillation first
+> Taking the nonrelativistic limit of the full frequency without removing $m$ would hide the slow kinetic motion. Extracting the common phase gives the wavefunction that evolves on the familiar QM timescale.
+
+> [!connection] The roles of the same equation change across subjects
+> [[QM13 The Probability Current and Ehrenfest Theorem]] develops density and flux for the Schrödinger equation. Here the spinor remains a wavefunction in a one-particle problem. [[QF05 Quantising Spinors and Photons]] instead interprets the spinor components as field operators and uses the negative-frequency branch for antiparticles. [[NP07 Weak Interactions Mixing and Neutrinos]] uses the same algebra for chiral currents.
 
 ## Map of this chapter
 
@@ -90,7 +119,7 @@ flowchart LR
 
 <span class="scope-extra-book">extra · book</span> *Reading and derivation references*
 
-- [[D. J. Griffiths - Introduction to Elementary Particles, 2ed (2008).pdf|Griffiths]], `7.1–7.3, explicitly relativistic wave equations.
+- [[D. J. Griffiths - Introduction to Elementary Particles, 2ed (2008).pdf|Griffiths]], §§7.1–7.3, explicitly relativistic wave equations.
 - [[physics/mathematical-physics/books/avtar-mathematical-methods/groups-and-representations/lie.pdf#page=74|Avtar handbook, Clifford algebras and spinors (group.clifford-algebras), PDF p. 74]]
 - [[Matthew D. Schwartz - Quantum Field Theory and the Standard Model (2013).pdf|Schwartz]], chs. 10–11, spinor representations and solutions.
 

@@ -185,6 +185,19 @@ flowchart LR
 > 2. $\tfrac12(3.08\times10^{-5})(2)^2=6.16\times10^{-5}\,\mathrm m$, about $62\,\mu\mathrm m$.
 > 3. The Hessian is zero. The uniform field produces common acceleration and no Newtonian tides.
 
+### Guided problem · Build a local tidal measurement from three baselines
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
+
+A freely falling lab releases three marker pairs at equal initial length $\ell_b$, with mutually perpendicular separation directions. Show what the sum of their fractional relative accelerations measures. Then compare two ideal measurements of the same sphere's source, one inside a constant-density region and one just outside.
+
+> [!derivation]- Worked solution
+> 1. Let each initial separation be $\boldsymbol\xi_a=\ell_b\mathbf e_a$ in an orthonormal frame. Its longitudinal relative acceleration per length is $e_a^i\mathcal T_{ij}e_a^j$. Summing uses $\sum_a e_a^i e_a^j=\delta^{ij}$, giving $\operatorname{tr}\mathcal T=-4\pi G\rho$ independently of the apparatus orientation.
+> 2. Inside a uniform sphere each eigenvalue is $-GM/R^3$. Taking the radius and surface gravity in the chapter gives $GM/R^3=g/R\simeq1.54\times10^{-6}\,\mathrm{s^{-2}}$. All baselines initially contract, and the summed reading is $-4.62\times10^{-6}\,\mathrm{s^{-2}}$. Just outside, one eigenvalue is $+3.08\times10^{-6}$ while the two perpendicular ones are $-1.54\times10^{-6}$ each. Their sum is zero, despite each individual separation changing.
+> 3. A single local reading cannot normally distinguish orientation from density. Three independent directions separate the trace from directional distortion. In the relativistic theory the tidal tensor contracts the Riemann tensor with a particular observer's tangent, and different stress sources enter curvature via the Einstein equation. The three-baseline experiment is a clear Newtonian precursor.
+>
+> **Final check.** The idealised jump in trace tracks the abrupt density boundary. The radial gravitational acceleration itself is continuous as derived from the potential.
+
 ## Provenance
 
 <span class="scope-extra-book">extra · book</span> *Reading and derivation references*

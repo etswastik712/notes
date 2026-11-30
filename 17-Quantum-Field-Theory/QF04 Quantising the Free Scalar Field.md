@@ -129,11 +129,24 @@ flowchart LR
 > 1. $\sqrt3|2\rangle$.
 > 2. Only on or inside the future light cone.
 
+### Guided problem · Construct a normalisable one-particle state
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
+
+In a box, take two distinct scalar oscillator modes with energies $2$ and $5$. Prepare a one-particle superposition with amplitudes $3/\sqrt{10}$ and $i/\sqrt{10}$. Calculate the energy probabilities, its variance and a field-matrix element. Then compare it with a state of uncertain particle number.
+
+> [!derivation]- Worked solution
+> 1. The number operator gives one on both basis states. The norm is $9/10+1/10=1$. The energy is $2$ with probability $0.9$ and $5$ with probability $0.1$. Thus $\langle H\rangle=2.3$ and $\langle H^2\rangle=0.9(4)+0.1(25)=6.1$ after dropping the common vacuum energy. The variance is $6.1-2.3^2=0.81$.
+> 2. Apply the field expansion and project onto the vacuum. Only the two annihilation terms survive, giving a coherent sum of the two phases $e^{-ipx}$ with the box factors $1/\sqrt{2VE_{\mathbf p}}$. The phase $i$ between the weights can affect this position-dependent amplitude despite dropping out of an energy eigenbasis measurement.
+> 3. Within a sector of definite number, $\langle1|\phi|1\rangle=0$ because the field shifts the number by one. For $(|0\rangle+|1\rangle)/\sqrt2$ in a single mode, the vacuum–particle cross term survives and the mean field can oscillate. A nonzero mean field and a one-particle wave-packet amplitude are distinct quantities.
+>
+> **Final check.** The state has exact particle number but uncertain energy. Quantisation supplies both observables, and a state need not be an eigenstate of both.
+
 ## Provenance
 
 <span class="scope-extra-book">extra · book</span> *Reading and derivation references*
 
-- [[Michael E. Peskin, Daniel V. Schroeder - An Introduction To Quantum Field Theory (2018).pdf|Peskin–Schroeder]] `2.3–2.4.
-- [[Matthew D. Schwartz - Quantum Field Theory and the Standard Model (2013).pdf|Schwartz]] `2.2–2.3 and 6.2.
+- [[Michael E. Peskin, Daniel V. Schroeder - An Introduction To Quantum Field Theory (2018).pdf|Peskin–Schroeder]] §§2.3–2.4.
+- [[Matthew D. Schwartz - Quantum Field Theory and the Standard Model (2013).pdf|Schwartz]] §§2.2–2.3 and 6.2.
 - [[physics/mathematical-physics/books/avtar-mathematical-methods/fourier-analysis-and-integral-transforms/distributions.pdf#page=19|Avtar, Delta-function identities (fourier.delta-identities), PDF p. 19]].
 

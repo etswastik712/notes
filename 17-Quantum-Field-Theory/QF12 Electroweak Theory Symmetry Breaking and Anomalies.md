@@ -13,7 +13,7 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 ---
 # QF12 Electroweak Theory Symmetry Breaking and Anomalies
 
-◀ [[QF11 QCD and Colour Dynamics]] · [[Quantum Field Theory - Course Map]]
+◀ [[QF11 QCD and Colour Dynamics]] · [[Quantum Field Theory - Course Map]] · [[QF13 Determinants Solitons and Instantons]] ▶
 
 <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span> · QFT II · postgraduate
 
@@ -50,6 +50,20 @@ The charge is $e=g\sin\theta_W=g'\cos\theta_W$. Yukawa terms connect left- and r
 
 In $R_\xi$ gauges choose a gauge-fixing function that cancels vector–Goldstone mixing at quadratic order. Individual graphs can depend on $\xi$ while physical on-shell observables do not. At energies large compared with the vector mass, a longitudinal-vector amplitude is related to the corresponding Goldstone amplitude up to normalisation and mass-suppressed corrections. This allows a controlled high-energy description of longitudinal scattering.
 
+### Follow the two entries of the doublet
+
+In $D_\mu=\partial_\mu-ig\,(\sigma^a/2)W_\mu^a-ig'B_\mu Y$, the vacuum has $T_3=-1/2$ and $Y=1/2$. The off-diagonal matrices $T^1,T^2$ move the vacuum vector into the other doublet component, which produces $g^2v^2W^+_\mu W^{-\mu}/4$. The diagonal terms act on the filled lower component and produce the neutral combination $gW^3-g'B$. Its mass matrix is proportional to
+$$
+\begin{pmatrix}g^2&-gg'\\-gg'&g'^2\end{pmatrix}.
+$$
+Its determinant vanishes and its trace is $g^2+g'^2$. The zero eigenvector is proportional to $(g',g)$ and the massive eigenvector to $(g,-g')$. The electric generator $Q=T_3+Y$ annihilates the vacuum, explaining the zero eigenvalue without diagonalising it. Rotating the fermion couplings by the same angle gives a photon factor $eQ$ and a $Z$ factor proportional to $T_3-\sin^2\theta_W Q$ for each chiral component.
+
+> [!derivation] Why the electron Yukawa term respects hypercharge
+> In $\bar L_L H e_R$, the hypercharges are $+1/2$, $+1/2$, and $-1$, so they sum to zero. The SU(2) doublet index contracts between $\bar L_L$ and $H$. With $H$ replaced by its lower-component vacuum, the term becomes $-(y_e v/\sqrt2)\bar e_L e_R$ plus its conjugate. The up-quark Yukawa instead needs $\tilde H=i\sigma^2H^*$, which has hypercharge $-1/2$ and a vacuum in the upper component.
+
+> [!example] Predict two different neutral couplings · 🔵 Extra beyond
+> At toy $\sin^2\theta_W=0.235$, a left electron has $T_3-\sin^2\theta_WQ=-0.265$. Its right component has $T_3=0$ and gives $+0.235$. Both have $Q=-1$ for the photon. A parity-sensitive measurement can therefore test weak chiral couplings even when charge measurements cannot distinguish the two.
+
 ## Classical currents can acquire quantum anomalies
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder chs. 11, 19–21; Schwartz on electroweak interactions*
@@ -63,6 +77,16 @@ There are also mixed colour, gravitational and global $SU(2)$ consistency checks
 
 ![[fig_qf12_higgs.png|650]]
 *The potential has a radial restoring curvature at the minimum. The angular coordinate follows the vacuum orbit.*
+
+### Compare the anomaly tests rather than memorising one sum
+
+For $SU(3)^2U(1)_Y$, the left quark doublet contributes two fundamentals with $Y=1/6$. The conjugates of the right up and down singlets carry $Y=-2/3,+1/3$. The shared quadratic colour index multiplies $2(1/6)-2/3+1/3=0$. For a mixed gravitational hypercharge test sum *all* hypercharges including their multiplicities: $6(1/6)+3(-2/3)+3(1/3)+2(-1/2)+1=0$. A generation also has four left weak doublets, three coloured quark copies and one lepton copy, which avoids the odd-doublet global SU(2) anomaly. These calculations use left-handed fields throughout. Keeping right-handed fields as if they contributed identically to left-handed ones would reverse the needed conjugations and spoil the count.
+
+> [!intuition] Classical invariance leaves work to do at the quantum level
+> A classically conserved current can acquire a loop contribution depending on how the quantum theory is regulated. A global anomaly produces a physical selection-rule modification. For a gauge redundancy the same effect would undermine the relations that remove unphysical states, so the matter representations need to cancel it.
+
+> [!connection] Put projectors and masses back into measurements
+> [[QM14 Relativistic Quantum Mechanics and Dirac Spinors]] defines left and right chiral fields. [[NP07 Weak Interactions Mixing and Neutrinos]] uses the charged current and mixing matrices. [[QF14 Radiative and Collider Calculations]] applies the mass-proportional Higgs coupling to partial widths.
 
 ## Map of this chapter
 
@@ -93,10 +117,23 @@ flowchart LR
 > 1. They are equal at tree level in this limit.
 > 2. A gauge anomaly would obstruct the consistency of the gauge theory. Global anomalies can describe measurable violations of classical global-current conservation.
 
+### Guided problem · Recover electromagnetism after mixing two gauge potentials
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
+
+Take $g=0.65$ and $g'=0.36$. Use the eigenvectors of the neutral mass matrix to compute the photon and $Z$ coefficients for the upper and lower components of the left quark doublet. Then recompute them for a left lepton doublet.
+
+> [!derivation]- Worked solution
+> 1. The massless photon axis has $\sin\theta_W=g'/\sqrt{g^2+g'^2}$ and $\cos\theta_W=g/\sqrt{g^2+g'^2}$. On a state with charges $(T_3,Y)$, the $A$ coefficient is $g\sin\theta_W T_3+g'\cos\theta_WY=eQ$. The $Z$ coefficient is $\sqrt{g^2+g'^2}(T_3-\sin^2\theta_W Q)$.
+> 2. For the quark doublet $Y=1/6$, the photon factors in units of $e$ are $+2/3$ and $-1/3$. The $Z$ factors after extracting $\sqrt{g^2+g'^2}$ are about $+0.343$ and $-0.422$. For $Y=-1/2$, they are $0,-1$ for the photon and $+0.500,-0.265$ for the $Z$.
+> 3. The neutral member of the lepton doublet has no photon coupling, while the same state has a neutral weak interaction. The vacuum's lower component is electrically neutral for a similar generator-combination reason, though its field representation is different.
+>
+> **Final check.** The charge calculation is independent of the numerical mixing angle once $e$ is factored out. The neutral weak factors retain that angle.
+
 ## Provenance
 
 <span class="scope-extra-book">extra · book</span> *Reading and derivation references*
 
-- [[Michael E. Peskin, Daniel V. Schroeder - An Introduction To Quantum Field Theory (2018).pdf|Peskin–Schroeder]] `11.1, 19.2–19.5, 20.1–20.3 and 21.1–21.3.
+- [[Michael E. Peskin, Daniel V. Schroeder - An Introduction To Quantum Field Theory (2018).pdf|Peskin–Schroeder]] §§11.1, 19.2–19.5, 20.1–20.3 and 21.1–21.3.
 - [[Matthew D. Schwartz - Quantum Field Theory and the Standard Model (2013).pdf|Schwartz]] on the Higgs mechanism and the Standard Model.
 

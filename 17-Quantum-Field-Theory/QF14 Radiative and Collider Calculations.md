@@ -34,6 +34,18 @@ For conserved coupling between on-shell spinors, the electromagnetic vertex can 
 > [!example] A first-order magnetic scale · 🔵 Extra beyond
 > With $\alpha\simeq1/137.036$, $\alpha/(2\pi)=0.0011614$. Higher orders and other interactions shift precision values. This first term illustrates why a magnetic moment is a sensitive loop test.
 
+### Get a finite anomalous moment from a parameter integral
+
+An on-shell evaluation of the one-loop vertex introduces a small photon mass $\lambda_{\rm IR}$ as an intermediate infrared regulator. After projection on $i\sigma^{\mu\nu}q_\nu/(2m)$ and taking $q^2\to0$, a parameter representation is
+$$
+F_2(0)=\frac{\alpha}{2\pi}\int_0^1 dx\,
+\frac{2x(1-x)^2}{(1-x)^2+x(\lambda_{\rm IR}/m)^2}.
+$$
+For fixed $x<1$ the factor of $(1-x)^2$ cancels in the regulator-free limit. The integrand is bounded by $2x$ throughout the interval and has pointwise limit $2x$ except at the endpoint, so its integral tends to one. This explains why the finite Pauli contribution persists when the regulator is removed. The Dirac form factor and its momentum dependence must still be treated with vertex, external-leg and real-emission effects for inclusive observables.
+
+> [!intuition] Different tensor structures expose different physics
+> Charge normalisation fixes the electrostatic response at zero momentum transfer. A term linear in momentum can survive in a magnetic coupling after extracting its coefficient. Project onto the structure appropriate to the measurement before interpreting a loop result.
+
 ## Hard emission and Higgs decays
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder chs. 6–7, 17, 19, 21 and projects; Schwartz on amplitudes and Higgs physics*
@@ -55,6 +67,20 @@ This formula uses tree parameters. QCD corrections and running masses matter for
 
 ![[fig_qf14_split.png|650]]
 *Real quark-to-quark plus gluon splitting grows as the emitted gluon becomes soft. Virtual terms are needed for an inclusive evolution kernel.*
+
+### Distinguish a mass effect from a flux or phase-space effect
+
+For the Higgs amplitude $y\bar u v$, sum final spins via $y^2\operatorname{tr}[(\slashed p_1+m)(\slashed p_2-m)]$. The odd traces vanish and the remainder is $4y^2(p_1\cdot p_2-m^2)$. With $m_h^2=2m^2+2p_1\cdot p_2$ it is $2y^2(m_h^2-4m^2)$. The factor $m_h^2-4m^2$ is already part of the matrix element and the two-body phase space adds another square root. A pseudoscalar vertex changes the trace and therefore the threshold dependence. This is why spin and parity can affect the shape of an opening channel.
+
+> [!example] Compute a near-threshold suppression · 🔵 Extra beyond
+> In a toy scalar decay with $m_h=10$ and $m_f=4$ in matching units, the multiplier $(1-4m_f^2/m_h^2)^{3/2}$ is $0.36^{3/2}=0.216$. Comparing with the high-energy formula would overestimate this partial width by a factor about $4.63$ if the Yukawa strength is kept fixed.
+
+### See how an endpoint prescription changes a calculation
+
+The real splitting factor has a divergent integral at $z=1$. Its convolution with a smooth weight must account for virtual configurations with no resolved splitting. One way to see the subtraction is $\int_0^1 dz\, [1/(1-z)]_+ f(z)=\int_0^1 dz\,(f(z)-f(1))/(1-z)$. For $f(z)=z$ the result is $-1$, finite. Complete kernels combine this convention with explicit endpoint terms fixed by the relevant number or momentum sum rule. Real radiation pushes momentum into other channels while inclusive normalisations track both contributions.
+
+> [!pitfall] A partial width need not rank detector signatures
+> A rare clean channel can give a sharper fitted peak than a large branch with unresolved products. Use [[NP08 The Standard Model in Measurements]] to connect partial widths to efficiencies and backgrounds. [[NP06 QCD Phenomenology and Partons]] makes the same distinction for jets and resolution.
 
 ## Map of this chapter
 
@@ -90,6 +116,6 @@ flowchart LR
 
 <span class="scope-extra-book">extra · book</span> *Reading and derivation references*
 
-- [[Michael E. Peskin, Daniel V. Schroeder - An Introduction To Quantum Field Theory (2018).pdf|Peskin–Schroeder]] `6.2–6.5, 7.4, 17.2–17.5, 19.5, 21.3 and the gluon-jet and Higgs projects.
+- [[Michael E. Peskin, Daniel V. Schroeder - An Introduction To Quantum Field Theory (2018).pdf|Peskin–Schroeder]] §§6.2–6.5, 7.4, 17.2–17.5, 19.5, 21.3 and the gluon-jet and Higgs projects.
 - [[Matthew D. Schwartz - Quantum Field Theory and the Standard Model (2013).pdf|Schwartz]] on QED form factors, QCD jets and the Higgs boson.
 

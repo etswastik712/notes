@@ -34,6 +34,15 @@ A metric $g$ pairs two vectors at the same point. Its components transform with 
 > [!intuition] Components depend on the grid
 > At large radius, a tiny change of polar angle covers a longer arc. The factor $r^2$ in $ds^2=dr^2+r^2d\theta^2$ corrects that variation. It does not bend the plane.
 
+### Apply the transformation law on an ordinary plane
+
+With $x=r\cos\theta$, $y=r\sin\theta$, differentiate to get $dx=\cos\theta\,dr-r\sin\theta\,d\theta$ and $dy=\sin\theta\,dr+r\cos\theta\,d\theta$. Squaring and adding cancels the cross terms, giving $dr^2+r^2d\theta^2$. The determinant in polar components is $r^2$, so the invariant volume form carries the factor $r$. This is the same Jacobian that computes an area by integrating over the polar grid. At $r=0$ this chart is singular even though the Cartesian tensor is smooth.
+
+> [!example] Compare the components of the same tangent · 🔵 Extra beyond
+> At $r=2$ m, a displacement with $d\theta=0.1$ and $dr=0$ has length $0.2$ m to first order. It has components proportional to the coordinate vector $\partial_\theta$, whose norm is $r$. In an orthonormal frame the angular component would already carry length. Mixing one representation's component with the other's norm miscounts the radial factor.
+
+The inverse metric raises a covector. In polar coordinates $g^{\theta\theta}=1/r^2$, so the same numerical components used for a vector or a covector need not denote dual objects. A tangent vector differentiates a function in its direction. A covector evaluates such a tangent. Their contraction is independent of coordinates before any metric is supplied. The metric adds the relation that lets you turn one into the other.
+
 ## The metric selects a torsion-free connection
 
 <span class="scope-extra-book">extra · book</span> *Carroll `2–3; Avtar geom.metric-tensor, geom.covariant-derivative and geom.riemann-curvature*
@@ -53,6 +62,23 @@ Define $[\nabla_\mu,\nabla_\nu]V^\rho=R^\rho{}_{\sigma\mu\nu}V^\sigma$ in a coor
 
 ![[fig_dm19_curvature.png|650]]
 *Christoffel symbols can be nonzero in flat polar coordinates. Intrinsic curvature distinguishes the plane from a sphere.*
+
+### Derive the connection formula from three copies of compatibility
+
+Metric compatibility gives $\partial_\mu g_{\nu\lambda}=\Gamma^\sigma_{\mu\nu}g_{\sigma\lambda}+\Gamma^\sigma_{\mu\lambda}g_{\nu\sigma}$. Write the corresponding equation with $\mu$ and $\nu$ interchanged, then the equation with $\lambda$ as the derivative index. Add the first two and subtract the third. Lower-index symmetry of the torsion-free connection cancels four terms and leaves $2g_{\lambda\sigma}\Gamma^\sigma_{\mu\nu}$. Raising $\lambda$ gives the stated formula. Each premise is doing work: different torsion or nonmetric transport would define a different connection.
+
+### Read curvature without coordinate intuition alone
+
+For sphere metric $R_0^2\operatorname{diag}(1,\sin^2\theta)$ the varying entry gives $\Gamma^\theta_{\phi\phi}=-\sin\theta\cos\theta$ and $\Gamma^\phi_{\theta\phi}=\cot\theta$. In $R^\theta{}_{\phi\theta\phi}$ the derivative term is $\sin^2\theta-\cos^2\theta$. The connection product contributes $+\cos^2\theta$, giving $\sin^2\theta$. The constant $R_0$ cancels from connection coefficients but re-enters the invariant $K=R_{\theta\phi\theta\phi}/\det g=1/R_0^2$ through metric contractions. At a coordinate pole use a different chart rather than substituting the singular decomposition into the connection.
+
+> [!intuition] An angular deficit measures path dependence
+> Transport a vector around a small closed loop. On the plane it returns with the same direction. On a curved sphere its orientation changes by an amount proportional to curvature times enclosed area for a small loop. The result refers to the same tangent space at the start and end.
+
+> [!pitfall] A connection coefficient is not a tensor component
+> It includes a coordinate grid change and can be set to zero at a point by an appropriate coordinate choice for the Levi-Civita connection. Curvature combines derivatives and products so those artificial terms cancel. A single zero of $\Gamma$ cannot establish zero curvature.
+
+> [!connection] Three applications use the same ingredients
+> [[GR03 Geodesics Curvature and Geodesic Deviation]] measures curvature using relative motion. [[GR04 Einstein Equation and the Newtonian Limit]] contracts curvature and relates it to stress–energy. [[QF10 Yang–Mills Fields and Gauge Fixing]] compares transport in an internal vector space.
 
 ## Map of this chapter
 

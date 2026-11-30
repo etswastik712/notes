@@ -28,7 +28,7 @@ tags: [subject/nuclear-particle, type/chapter, extra/book, extra/beyond, src/boo
 
 ## Mass differences measure binding
 
-<span class="scope-extra-book">extra · book</span> *Krane `3.1–3.4 and chs. 4–5; Martin & Shaw, nuclear models*
+<span class="scope-extra-book">extra · book</span> *Krane §§3.1–3.4 and chs. 4–5; Martin & Shaw, nuclear models*
 
 For proton number $Z$, neutron number $N$, and $A=Z+N$, nuclear binding is $B=(Zm_p+Nm_n-M_{\rm nuc})c^2$. With neutral atomic masses use $\big[ZM({}^{1}\mathrm H)+Nm_n-M_{\rm atom}\big]c^2$ at ordinary nuclear precision. Electron rest masses cancel. Atomic binding differences can matter for precision spectroscopy and low-$Q$ transitions. The last neutron costs $S_n=B(Z,N)-B(Z,N-1)$ to remove. It can be weakly held even when the average $B/A$ is substantial.
 
@@ -62,7 +62,7 @@ A measured rms charge radius and a sharp support radius describe different thing
 
 ## Liquid-drop and Fermi-gas estimates
 
-<span class="scope-extra-book">extra · book</span> *Krane `3.1–3.4 and chs. 4–5; Martin & Shaw, nuclear models*
+<span class="scope-extra-book">extra · book</span> *Krane §§3.1–3.4 and chs. 4–5; Martin & Shaw, nuclear models*
 
 The [[Semi-Empirical Mass Formula]] organises binding by scaling:
 $$
@@ -87,11 +87,11 @@ For a sphere of radius $R$, charge $Z e$ and constant charge density, assemble t
 > At fixed density set $N=(A/2)(1+\delta_a)$ and $Z=(A/2)(1-\delta_a)$. For either species the zero-temperature particle density fixes $k_F^3\propto n$, and mean kinetic energy per particle scales as $k_F^2$. Thus the summed kinetic term contains $(1+\delta_a)^{5/3}+(1-\delta_a)^{5/3}=2+(10/9)\delta_a^2+O(\delta_a^4)$. Multiplying by $A$ gives a leading penalty proportional to $(N-Z)^2/A$. It costs energy to make one species climb higher into its own Fermi sea. The fitted symmetry energy also contains interaction effects.
 
 > [!example] Why a smooth optimum can hide pairing · 🔵 Extra beyond
-> At $A=120$ compare trial isobars $Z=50$ and $Z=51$ using only $a_cZ^2/A^{1/3}+a_a(A-2Z)^2/A$. Their difference is $\Delta E=a_c(51^2-50^2)/120^{1/3}+a_a(18^2-20^2)/120\simeq-0.01\,\mathrm{MeV}$ with the adopted coefficients, nearly flat at the optimum. The real mass comparison needs pairing and mass differences. An even–even nucleus receives extra pairing binding, while the neighbouring odd–odd one can lose it.
+> At $A=120$ compare trial isobars $Z=50$ and $Z=51$ using only $a_cZ^2/A^{1/3}+a_a(A-2Z)^2/A$. Their difference is $\Delta E=a_c(51^2-50^2)/120^{1/3}+a_a(18^2-20^2)/120\simeq-0.03\,\mathrm{MeV}$ with the adopted coefficients, nearly flat at the optimum. The real mass comparison needs pairing and mass differences. An even–even nucleus receives extra pairing binding, while the neighbouring odd–odd one can lose it.
 
 ## Shells, spin–orbit splitting and collective evidence
 
-<span class="scope-extra-book">extra · book</span> *Krane `3.1–3.4 and chs. 4–5; Martin & Shaw, nuclear models*
+<span class="scope-extra-book">extra · book</span> *Krane §§3.1–3.4 and chs. 4–5; Martin & Shaw, nuclear models*
 
 In a mean field, each proton or neutron occupies a state labelled by orbital angular momentum $\ell$ and total $j=\ell\pm\frac12$. There are $2j+1$ values of $m_j$ for one type of nucleon. A strong nuclear spin–orbit term changes the shell order. Since
 $$
@@ -163,6 +163,19 @@ flowchart LR
 > 1. $7\,\mathrm{MeV}$.
 > 2. $5/2^+$ because $\ell=2$ and the core contributes $0^+$.
 > 3. $(10/3)0.10=0.333\,\mathrm{MeV}$.
+
+### Guided problem · Use isotope differences to diagnose a structural change
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
+
+An illustrative isotope sequence with $Z$ fixed has neutron separation energies $S_n=8.2$, $7.4$, $3.4$ and $2.8$ MeV at $N=48,49,50,51$. Explain what extra information you would need to assign a shell closure. Then construct $S_{2n}$ from these data and choose one simple comparison that exposes a change.
+
+> [!derivation]- Worked solution
+> 1. By definition $S_{2n}(Z,N)=B(Z,N)-B(Z,N-2)=S_n(Z,N)+S_n(Z,N-1)$. For $N=49,50,51$ the sums are $15.6$, $10.8$ and $6.2$ MeV. Pairing often makes neighbouring odd and even $S_n$ values zigzag, so plotting $S_{2n}$ for even $N$ helps smooth much of that alternation.
+> 2. These data already show a drop around the range, but they do not give a secure shell assignment. An even-$N$ shell-gap indicator compares $S_{2n}(N)$ with $S_{2n}(N+2)$. To test specifically for a gap just after $N=50$, obtain the $N=52$ separation energy as well. Compare with neighbouring proton numbers to see whether the pattern tracks neutron structure.
+> 3. Use spectroscopy as a second test: unusually high energy of the first $2^+$ or weak quadrupole collectivity near the candidate closure would be consistent with a robust shell. Shape transitions or changes in deformation can also affect separation differences. Distinguish a model-grounded interpretation from a closure inferred from one irregular point.
+>
+> **Final check.** The two-neutron sum removes one intermediate binding energy exactly. It should always reproduce the same result as the difference of the two tabulated endpoint binding energies.
 
 ## Provenance
 

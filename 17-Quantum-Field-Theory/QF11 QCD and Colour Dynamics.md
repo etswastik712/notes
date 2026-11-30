@@ -27,7 +27,7 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 
 ## Colour algebra in the Lagrangian
 
-<span class="scope-extra-book">extra · book</span> *Peskin–Schroeder `16.5–17.6 and 19.3; Schwartz on QCD*
+<span class="scope-extra-book">extra · book</span> *Peskin–Schroeder §§16.5–17.6 and 19.3; Schwartz on QCD*
 
 The QCD Lagrangian is $-\frac14G^a_{\mu\nu}G^{a\mu\nu}+\sum_f\bar q_f(i\gamma^\mu D_\mu-m_f)q_f$ with gauge group $SU(3)_c$ and $D_\mu=\partial_\mu-ig_sG_\mu^aT^a$. Flavour labels quark types, while colour labels the three-dimensional representation for each one. Gluons are in the adjoint and their cubic and quartic interactions follow from the curvature. Meson colour indices contract to the singlet $\delta^i{}_j$, while ordinary baryons have an antisymmetric $\epsilon_{ijk}$. These singlet structures constrain the remaining spin, flavour and spatial factors by the Pauli principle.
 
@@ -36,9 +36,24 @@ At short distance a nonrelativistic one-gluon exchange gives $V_R(r)=\alpha_s(T_
 > [!example] A colour factor becomes a scale estimate · 🔵 Extra beyond
 > For $\alpha_s=0.2$ and $r^{-1}=2\,\mathrm{GeV}$ the singlet exchange gives $V\simeq-0.533\,\mathrm{GeV}$ and the octet gives $+0.0667\,\mathrm{GeV}$. The calculation demonstrates the tree-level sign and normalisation. Real binding energies also depend on motion and nonperturbative contributions.
 
+### Work out singlet colour without choosing red, green or blue axes
+
+For generators in the fundamental normalisation, add $T^0=I/\sqrt{2N}$ to form an orthonormal basis of all $N\times N$ Hermitian matrices under $2\operatorname{tr}(T^AT^B)$. Completeness then gives $\sum_A(T^A)_{ij}(T^A)_{kl}=\delta_{il}\delta_{jk}/2$. Subtract the identity term to get
+$$
+\sum_a(T^a)_{ij}(T^a)_{kl}
+=\tfrac12(\delta_{il}\delta_{jk}-\delta_{ij}\delta_{kl}/N).
+$$
+The two terms show how a colour amplitude rearranges neighbouring labels and how the traceless projection removes the unwanted singlet generator. Individual components depend on the chosen basis. The Casimir or a sum over physical colour factors is invariant.
+
+> [!derivation] Compute the diquark channel as another check
+> Acting on a tensor of two fundamental indices, the identity gives $T_1\cdot T_2=(\mathsf P-I/N)/2$, with $\mathsf P$ the interchange of the indices. In SU(3), the antisymmetric $\bar3$ has $\mathsf P=-1$ and eigenvalue $-2/3$. The symmetric $6$ has $\mathsf P=+1$ and eigenvalue $+1/3$. This fixes the one-gluon-exchange sign in each channel. It does not turn an isolated coloured diquark into a free observed particle.
+
+> [!intuition] A colour singlet carries no uncompensated generator
+> Represent a colour-neutral quark–antiquark state by the identity matrix divided by $\sqrt N$. Conjugating it by any colour rotation changes nothing. Multiplying it by the total generator produces the commutator with the identity, which is zero.
+
 ## Why the coupling changes with resolution
 
-<span class="scope-extra-book">extra · book</span> *Peskin–Schroeder `16.5–17.6 and 19.3; Schwartz on QCD*
+<span class="scope-extra-book">extra · book</span> *Peskin–Schroeder §§16.5–17.6 and 19.3; Schwartz on QCD*
 
 At one loop, $\mu\,dg_s/d\mu=-\beta_0g_s^3/(16\pi^2)$, with $\beta_0=(11/3)C_A-(4/3)T_Fn_f=11-2n_f/3$. The quark term screens colour, while the gauge and ghost sector in a covariant calculation produces the net antiscreening term. Integrating for $\alpha_s=g_s^2/(4\pi)$ gives
 $$
@@ -49,9 +64,19 @@ for a fixed active-flavour count and at scales safely larger than $\Lambda$. Mat
 > [!example] Two scales in a fixed-flavour model · 🔵 Extra beyond
 > For $n_f=5$ and toy $\Lambda=0.20\,\mathrm{GeV}$, the one-loop expression gives $\alpha_s(10\,\mathrm{GeV})=0.2095$ and $\alpha_s(100\,\mathrm{GeV})=0.1319$. These values demonstrate the dependence within one effective flavour count.
 
+### Match the running coupling through a change of description
+
+Far below a heavy-quark mass, virtual effects of that quark can be absorbed into the parameters of a lower-flavour theory and higher-dimensional interactions. Far above its threshold, treat it as active in the running. At leading order pick a matching scale near the quark mass and choose the two different values of $\Lambda_{n_f}$ so $\alpha_s$ agrees across it. Keeping one $\Lambda$ with different $\beta_0$ values would make the piecewise formula jump at the same scale.
+
+> [!example] A leading-order matching exercise · 🔵 Extra beyond
+> Suppose $\alpha_s(5\,\mathrm{GeV})=0.22$. For an illustrative four-flavour side, $\beta_0=25/3$, so $\Lambda_4=5\exp[-2\pi/(\beta_0\,0.22)]\simeq0.162\,\mathrm{GeV}$. The five-flavour side has $\beta_0=23/3$ and $\Lambda_5\simeq0.120\,\mathrm{GeV}$. Both describe the same input at the matching point. Their different slopes express different degrees of freedom. These are toy leading-order scales, not fitted QCD parameters.
+
+> [!pitfall] The perturbative pole is a warning about the expansion
+> Near the one-loop $\Lambda$, the logarithm is too small for $\alpha_s$ to be a good perturbative parameter. Use hadronic effective theory or nonperturbative input in that regime. A pole in a truncated formula is not a measurement of a confining string.
+
 ## From partons to hadrons
 
-<span class="scope-extra-book">extra · book</span> *Peskin–Schroeder `16.5–17.6 and 19.3; Schwartz on QCD*
+<span class="scope-extra-book">extra · book</span> *Peskin–Schroeder §§16.5–17.6 and 19.3; Schwartz on QCD*
 
 Confinement concerns the physical colour-neutral spectrum. A growing coupling tells us where a perturbation series stops being reliable. Confinement itself requires nonperturbative evidence. In a pure-gauge theory an area-law expectation for a large rectangular Wilson loop implies a linear static potential. In QCD with dynamical quarks the string between test sources can break into colour-neutral hadrons. Low-energy light quark QCD also has approximate chiral symmetry; spontaneous breaking yields light pseudoscalar mesons, with nonzero quark masses lifting their masses. Lattice gauge theory handles the nonperturbative regime numerically. An effective nuclear force acts between colour-neutral nucleons, with pion exchange relevant at longer nuclear distances.
 
@@ -73,6 +98,13 @@ Confinement concerns the physical colour-neutral spectrum. A growing coupling te
 > [▶ Open the tool in your browser](../Assets/interactive/qf_colour_running.html) · [absolute link](file:///home/swastik/Documents/notes/Assets/interactive/qf_colour_running.html) · all tools and coverage: [[Interactive Tools]]
 
 <!-- interactive:end -->
+
+### Carry experimental evidence across the scale boundary
+
+In a high-energy annihilation event, a hard outgoing quark often starts a collinear shower. Successive splittings use smaller transverse momenta, so their coupling should be evaluated at an appropriate local scale. At much lower transverse momentum the description switches to neutral hadrons. An infrared-safe observable changes only continuously under soft or collinear changes, so the perturbative prediction for the hard part survives this reorganisation. Heavy quarkonium has a different hierarchy. A slowly moving heavy pair can admit a short-distance colour potential with relativistic and long-distance corrections. Light hadron masses involve dynamically broken chiral symmetry and cannot be estimated by simply adding mass parameters of valence quarks.
+
+> [!connection] Pick which measurement tests which claim
+> [[GT11 Matrix Lie Groups and Colour Representations]] gives the generator algebra. [[NP06 QCD Phenomenology and Partons]] gives the measured annihilation ratio, scaling violations and jets. [[NP02 Nuclear Binding and Nuclear Models]] uses nucleons as low-energy degrees of freedom, where colour dynamics has already been reorganised into hadronic structure.
 
 ## Map of this chapter
 
@@ -103,11 +135,24 @@ flowchart LR
 > 1. $11-2=9$.
 > 2. $T_1\cdot T_2=+1/6$, which gives repulsion in this channel.
 
+### Guided problem · Compare hard and soft colour estimates with the same model
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
+
+Use the chapter's illustrative five-flavour running expression and estimate $\alpha_s$ at $10$ and $100$ GeV. Separately compute the ratio of the singlet and octet short-distance potentials at a common $r$. Explain which comparison is perturbatively controlled.
+
+> [!derivation]- Worked solution
+> 1. Use $\beta_0=23/3$ and $\Lambda=0.20$ GeV. The logs are $2\ln(50)$ and $2\ln(500)$. The coupling falls from about $0.2095$ to about $0.1319$. Squared-amplitude effects can magnify this change, but the actual power of $g_s$ depends on the process.
+> 2. In the potential ratio the common $\alpha_s/r$ cancels. Singlet to octet is $(-4/3)/(1/6)=-8$. The negative ratio compares attraction to repulsion under the same short-distance calculation. It is not a statement about free octet bound-state energies.
+> 3. Run the scale down near $\Lambda$ and the loop expansion fails even though the group theory remains exact. The loss of perturbative control concerns the use of the exchange approximation for a long-distance physical system, not the validity of the representation decomposition.
+>
+> **Final check.** The scale choice and the colour channel are independent inputs. Changing energy does not turn a representation singlet into an octet.
+
 ## Provenance
 
 <span class="scope-extra-book">extra · book</span> *Reading and derivation references*
 
-- [[Michael E. Peskin, Daniel V. Schroeder - An Introduction To Quantum Field Theory (2018).pdf|Peskin–Schroeder]] `16.5–16.7, ch. 17 and §19.3.
+- [[Michael E. Peskin, Daniel V. Schroeder - An Introduction To Quantum Field Theory (2018).pdf|Peskin–Schroeder]] §§16.5–16.7, ch. 17 and §19.3.
 - [[Matthew D. Schwartz - Quantum Field Theory and the Standard Model (2013).pdf|Schwartz]] on QCD, jets and factorisation.
 - [[physics/mathematical-physics/books/avtar-mathematical-methods/groups-and-representations/lie.pdf#page=68|Avtar, Casimir operators (group.casimir-operators), PDF p. 68]].
 

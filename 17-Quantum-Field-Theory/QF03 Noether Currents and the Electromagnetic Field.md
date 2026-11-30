@@ -161,11 +161,24 @@ flowchart LR
 > 1. The derivative cross terms cancel. The divergence reduces to $i(\phi^*\Box\phi-\phi\Box\phi^*)=0$ by the two free equations.
 > 2. The change is $\partial_\mu\partial_\nu\chi-\partial_\nu\partial_\mu\chi=0$. The field equations depend on $F$ and the unchanged conserved source.
 
+### Guided problem · Incident and reflected energy as a flux ledger
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
+
+Two vacuum electromagnetic waves of angular frequency $\omega$ go in opposite directions along $z$. The right-going wave has electric amplitude $E_+$ and the left-going wave $E_-$, both polarised along $x$. Derive the time-averaged energy flux and explain how the standing-wave limit can support stress without through-flow.
+
+> [!derivation]- Worked solution
+> 1. Write $E_x=E_+\cos(kz-\omega t)+E_-\cos(kz+\omega t)$. For a right mover $B_y=E_x$ in natural units when considering that wave alone. For a left mover the magnetic sign flips since $\mathbf E\times\mathbf B$ points along its propagation. Thus $B_y=E_+\cos(kz-\omega t)-E_-\cos(kz+\omega t)$.
+> 2. For $S_z=E_xB_y$, the cross terms cancel. Time averaging gives $\langle S_z\rangle=(E_+^2-E_-^2)/2$. For energy density $(E_x^2+B_y^2)/2$, cross terms again cancel, giving mean $(E_+^2+E_-^2)/2$. Sum energies and subtract directional fluxes.
+> 3. For equal amplitudes the flux average is zero and the fields still carry mean energy density $E_+^2$. The $zz$ stress entry for transverse fields is the energy density in this configuration. A surface can therefore experience momentum transfer even when the average net energy flow through the whole standing pattern is zero.
+>
+> **Final check.** For $E_+=3,E_-=1$ the mean flux and energy density are $4$ and $5$ respectively in consistent units. Their ratio is below one, as expected for a mixture of opposite directions.
+
 ## Provenance
 
 <span class="scope-extra-book">extra · book</span> *Reading and derivation references*
 
-- [[Joel Franklin - Classical Field Theory (2017).pdf|Franklin]], `3.3–3.7, printed pp. 89–104. Noether currents, stress tensor and field sources.
+- [[Joel Franklin - Classical Field Theory (2017).pdf|Franklin]], §§3.3–3.7, printed pp. 89–104. Noether currents, stress tensor and field sources.
 - [[Matthew D. Schwartz - Quantum Field Theory and the Standard Model (2013).pdf|Schwartz]], ch. 3, classical fields and gauge invariance.
 - [[physics/mathematical-physics/books/avtar-mathematical-methods/calculus-of-variations/variational-mechanics.pdf#page=6|Avtar, Noether's theorem (var.noether-theorem), PDF p. 6]]. [[physics/mathematical-physics/books/avtar-mathematical-methods/tensors-forms-and-geometry/forms.pdf#page=26|Maxwell and the Hodge star (geom.hodge-star-maxwell), PDF p. 26]].
 

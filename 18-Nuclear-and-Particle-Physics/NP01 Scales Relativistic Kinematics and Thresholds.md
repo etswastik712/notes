@@ -28,7 +28,7 @@ tags: [subject/nuclear-particle, type/chapter, extra/book, extra/beyond, src/boo
 
 ## Choose a description by the scale of the experiment
 
-<span class="scope-extra-book">extra · book</span> *Griffiths `3.1–3.5; Krane ch. 2; Avtar group.lorentz-group*
+<span class="scope-extra-book">extra · book</span> *Griffiths §§3.1–3.5; Krane ch. 2; Avtar group.lorentz-group*
 
 A nucleus has a size of order a few femtometres. Slow enough probes see its total charge and mass. A larger momentum transfer can resolve a charge distribution or individual nucleons. At still shorter distances, nucleon scattering reveals quark and gluon structure. What looks pointlike depends on the experiment's spatial resolution. A rough spatial scale is $\hbar/q$ for spatial momentum transfer $q$. Each Fourier component responds to a different spatial scale, as in [[Fourier Transform]].
 
@@ -49,7 +49,7 @@ In ordinary units a plane wave with momentum $p$ has spatial phase $px/\hbar$. T
 
 ## Keep four-momentum through the whole calculation
 
-<span class="scope-extra-book">extra · book</span> *Griffiths `3.1–3.5; Krane ch. 2; Avtar group.lorentz-group*
+<span class="scope-extra-book">extra · book</span> *Griffiths §§3.1–3.5; Krane ch. 2; Avtar group.lorentz-group*
 
 Use $p^\mu=(E,\mathbf p)$ and $\eta=(+---)$, so $p^2=m^2$ for one on-shell particle. The observer's three-momentum and energy change under boosts in [[ED11 Relativistic Electrodynamics]]. The [[Invariant Mass]] of a collection is $M_{\rm inv}^2=(\sum_i p_i)^2$. It is the squared total energy in the centre-of-momentum frame when that frame exists. For two photons, $p_i^2=0$ and $\mathbf p_1\cdot\mathbf p_2=E_1E_2\cos\theta$, giving
 $$
@@ -84,7 +84,7 @@ The photon formula is the $m_1=m_2=0$ special case in any lab frame. Halve the a
 
 ## Why colliders use opposing beams
 
-<span class="scope-extra-book">extra · book</span> *Griffiths `3.1–3.5; Krane ch. 2; Avtar group.lorentz-group*
+<span class="scope-extra-book">extra · book</span> *Griffiths §§3.1–3.5; Krane ch. 2; Avtar group.lorentz-group*
 
 For projectile $a$ and target $b$ at rest, $s=(p_a+p_b)^2=m_a^2+m_b^2+2m_bE_a$. At threshold the outgoing particles have no relative motion in their own centre-of-momentum frame, so $s_{\rm th}=(\sum_f m_f)^2$ for the stated final state. Any conserved charge can force additional products into that sum. Solving for the lab kinetic energy gives
 $$
@@ -163,6 +163,19 @@ flowchart LR
 > 1. Head-on gives $60\,\mathrm{MeV}$. Parallel gives zero and has no massive centre-of-momentum frame.
 > 2. $E_1=4.65$, $E_2=5.35$ and $|\mathbf p|=\sqrt{4.65^2-3^2}\simeq3.55$ in the same energy units.
 > 3. For $E_a\gg (m_a^2+m_b^2)/(2m_b)$, $\sqrt{s}\simeq\sqrt{2m_bE_a}$.
+
+### Guided problem · Find the threshold and then keep doing kinematics
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
+
+A photon strikes a resting proton and produces a proton plus a neutral pion. Use the rounded masses in this chapter. At threshold calculate the incident photon energy and the pion's lab energy. Explain why the threshold photon energy exceeds the final pion energy. Then predict how the result changes if the target is assumed infinitely heavy.
+
+> [!derivation]- Worked solution
+> 1. Set $m=m_p$, $m_\pi=\mu$. The initial invariant is $m^2+2mE_\gamma$; the final invariant at threshold is $(m+\mu)^2$. Hence $E_\gamma=\mu+\mu^2/(2m)\simeq144.69$ MeV.
+> 2. In the centre-of-momentum frame both products are at rest at threshold. The final system's boost factor to the lab is $\gamma_{\rm cm}=(m+E_\gamma)/(m+\mu)\simeq1.00905$. Thus the pion’s lab energy is about $136.20$ MeV and the proton’s lab energy is about $946.76$ MeV.
+> 3. Energy used above the pion's rest energy is the *combined* recoil kinetic energy. Of approximately $9.71$ MeV above $\mu$, about $1.22$ goes to pion kinetic energy and $8.49$ to proton recoil. The same boost gives the two their shared velocity. Taking a much heavier target of unchanged mass before and after keeps its recoil momentum but reduces the kinetic price, so $E_\gamma\to\mu$ in that limit.
+>
+> **Final check.** The outgoing lab energies add to the incoming $m+E_\gamma$. Summing rest masses alone gives only the invariant threshold in the centre-of-momentum frame.
 
 ## Provenance
 

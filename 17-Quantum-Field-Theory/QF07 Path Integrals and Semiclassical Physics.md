@@ -123,11 +123,24 @@ flowchart LR
 > 1. $1/a$.
 > 2. It is multiplied by $e^{-2}\simeq0.135$.
 
+### Guided problem · Extract two energy scales from a Euclidean correlator
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
+
+Consider $C(\tau)=2e^{-\tau}+e^{-3\tau}$ at positive Euclidean time in scaled units. Explain how to estimate the ground overlap and gap, then calculate the effective gap at $\tau=0$ and $\tau=2$. What mistake would follow from fitting the earliest data to a single exponential?
+
+> [!derivation]- Worked solution
+> 1. The spectral interpretation follows by inserting a complete set between operators in the vacuum expectation. Energies enter as gaps above the vacuum and coefficients are squared transition matrix elements for a Hermitian operator. At late time the excited term is suppressed relatively by $(1/2)e^{-2\tau}$, so $e^\tau C(\tau)\to2$.
+> 2. The local sensitivity is $m_{\rm eff}=-d\ln C/d\tau=(2e^{-\tau}+3e^{-3\tau})/(2e^{-\tau}+e^{-3\tau})$. At zero it is $5/3$. At $\tau=2$ it is $(2+3e^{-4})/(2+e^{-4})\simeq1.018$.
+> 3. A single early-time fit would tend to overestimate the lowest gap because it assigns the fast initial decay to one state. At very late times statistical noise can become large in a numerical calculation. Use a time window whose plateau is supported by the data and a separate check for excited-state contamination.
+>
+> **Final check.** The inferred gap must lie between one and three in this model because the derivative is a positive weighted average of the two exact gaps.
+
 ## Provenance
 
 <span class="scope-extra-book">extra · book</span> *Reading and derivation references*
 
-- [[Michael E. Peskin, Daniel V. Schroeder - An Introduction To Quantum Field Theory (2018).pdf|Peskin–Schroeder]] `9.1–9.5.
+- [[Michael E. Peskin, Daniel V. Schroeder - An Introduction To Quantum Field Theory (2018).pdf|Peskin–Schroeder]] §§9.1–9.5.
 - [[Matthew D. Schwartz - Quantum Field Theory and the Standard Model (2013).pdf|Schwartz]] ch. 14.
 - [IISER Pune BS–MS curriculum, QFT II](https://www.iiserpune.ac.in/storage/media-library/aab570cf-7a9a-4a57-baf3-8924276b9544.pdf). Course-depth reference.
 

@@ -39,6 +39,15 @@ A [[Lie Algebra Representation]] respects this bracket. In SU(2), $T^a=\sigma^a/
 > [!example] Dimensions · 🔵 Extra beyond
 > SU(2) has three generators while SU(3) has eight. A colour quark lives in a three-dimensional representation although the Lie algebra of the group has dimension eight.
 
+### See the algebra in a finite rotation
+
+For a spinor $U(\theta)=\exp(-i\theta\sigma_z/2)$, use $\sigma_z^2=I$ and separate the even and odd powers. This gives $U=\cos(\theta/2)I-i\sin(\theta/2)\sigma_z$. Acting by conjugation on $\sigma_x$ yields $\cos\theta\,\sigma_x+\sin\theta\,\sigma_y$, so $U(2\pi)=-I$ acts trivially on the physical rotation matrix but nontrivially on the spinor. Lie algebras describe the local commutator relations. The global group tells which finite transformations and periodicities they integrate to. SU(2) and SO(3) have the same rotation Lie algebra up to isomorphism and different global covers.
+
+> [!derivation] Compute an infinitesimal loop with the Pauli generators
+> Let $U_x=e^{-i\epsilon T_x}$ and $U_y=e^{-i\epsilon T_y}$. The group commutator $U_x U_y U_x^{-1}U_y^{-1}$ expands at order $\epsilon^2$ to $I-\epsilon^2[T_x,T_y]$. With $[T_x,T_y]=iT_z$ it is a small rotation about the third generator. Reversing the two directions changes the sign at this order. This algebra also underlies curvature in [[QF10 Yang–Mills Fields and Gauge Fixing]].
+
+A representation is a homomorphism into linear maps on some vector space. Its derivative carries each group generator to a matrix on that space. The dimension of the representation is the number of basis states, while the dimension of the Lie group is the number of generator directions. For spin one, the representation space has three states, and for spin one-half it has two. Both use three SU(2) generators. A reducible representation may split into several blocks with independent Casimir values.
+
 ## Products, singlets and colour factors
 
 <span class="scope-extra-book">extra · book</span> *Hall `1, 3–5; Avtar group.lie-groups-algebras and group.casimir-operators*
@@ -53,6 +62,21 @@ The quadratic Casimir $T^aT^a=C_R I$ on an irreducible representation $R$. It co
 
 ![[fig_gt11_colour.png|650]]
 *Colour products for a quark and antiquark split into a singlet and an octet.*
+
+### Project onto colour-neutral and charged subspaces
+
+Use a normalised quark–antiquark singlet $|S\rangle=(|r\bar r\rangle+|g\bar g\rangle+|b\bar b\rangle)/\sqrt3$. Under $U\otimes U^*$ the amplitude matrix transforms as $I\mapsto UIU^\dagger=I$. A basis product $|r\bar r\rangle$ therefore has singlet weight $|\langle S|r\bar r\rangle|^2=1/3$. By contrast $|r\bar g\rangle$ corresponds to an off-diagonal traceless matrix and has no singlet component. The overlap is basis-dependent for such a trial colour state, whereas the singlet projection operator and subspace are representation invariants.
+
+For three fundamentals the totally antisymmetric amplitude tensor is $\epsilon_{ijk}/\sqrt6$. Acting with three group matrices produces $\det U$ times the original tensor. With $U\in SU(3)$ it stays fixed. With an arbitrary overall U(1) phase, all three factors would acquire the same phase and the determinant would no longer be one. This illustrates the role of the “special” condition. Differentiating the invariance in one generator gives $(T_1^a+T_2^a+T_3^a)|S_3\rangle=0$. It is the infinitesimal version used to test whether a product carries net colour.
+
+> [!example] Predict a baryon pair factor inside the singlet · 🔵 Extra beyond
+> Square the total generator on the singlet. The three individual Casimirs contribute $3C_F=4$. Hence $2\sum_{i<j}T_i\cdot T_j=-4$. Symmetry among the pairs gives $T_i\cdot T_j=-2/3$ on the singlet, the same antisymmetric pair factor obtained from $\bar3\subset 3\otimes3$.
+
+> [!pitfall] Distinguish two SU(3)s
+> Colour labels how each quark couples to gluons. Flavour SU(3) is an approximate organisation of light $u,d,s$ states. Equal dimensions and identical multiplication rules do not make the group actions physically interchangeable.
+
+> [!connection] Use the blocks in two different tracks
+> [[NP05 Hadrons Quarks and Discrete Symmetries]] uses the singlet to explain compatibility with Pauli statistics. [[QF11 QCD and Colour Dynamics]] uses the Casimir eigenvalues in exchange amplitudes and scale running.
 
 ## Map of this chapter
 
