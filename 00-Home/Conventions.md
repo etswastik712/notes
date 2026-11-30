@@ -55,6 +55,10 @@ Frontmatter mirrors this: `scope: [taught, extra-book, extra-beyond]`, `by: [arg
 
 Use [[TD2213 Taught Coverage]] for the confirmed OneNote assignments and page ranges. In thermodynamics, use **taught** for export-backed course content, **extra · book** for sourced material outside the taught coverage, and **extra · beyond** for original extensions, derivations or examples. Mirror the local scope chips in YAML and tags. Name the instructor in the by property and the corresponding src/arijit, src/arun or src/bhagwat tag. Cite the relevant pages in the syllabus callout. Shared topics can carry several instructors when the sources support it. Treat the Arun–Bhagwat split as approximate where the exports overlap. Keep the taught scope and page citations explicit regardless of the attribution. Independent SM chapters keep their self-study provenance.
 
+### Self-study depth in QFT, nuclear and particle physics, and gravitation
+
+Write `depth` separately from `scope`. QFT I, QFT II, GR I, GR II, NPP I, Advanced NPP and QM II describe the expected study level. The IISER Pune course outlines inform the reader's route. Use `extra-book` for material based on books, the Avtar handbook or other study sources, and `extra-beyond` for original examples, derivations or tools. Use `taught` when lesson evidence supports it. Cite original handbook IDs with a physical PDF page whenever the manifest gives a page anchor. [[Advanced Physics Coverage and Sources]] records this mapping and the chosen spines.
+
 ## 2. Note types and layout
 
 ### Chapter (`type/chapter`)

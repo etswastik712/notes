@@ -71,10 +71,9 @@ The operator product expansion writes a short-distance product as $\mathcal O_A(
 
 ~~~mermaid
 flowchart LR
-  A["Regulated theory"] -->
-  B["Change of scale"] -->
-  C["Running couplings"] -->
-  D["Effective predictions"]
+  A["Regulated theory"] --> B
+  B["Change of scale"] --> C
+  C["Running couplings"] --> D["Effective predictions"]
 ~~~
 
 ## Summary

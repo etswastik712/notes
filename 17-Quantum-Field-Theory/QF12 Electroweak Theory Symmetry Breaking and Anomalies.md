@@ -70,10 +70,9 @@ There are also mixed colour, gravitational and global $SU(2)$ consistency checks
 
 ~~~mermaid
 flowchart LR
-  A["Chiral gauge group"] -->
-  B["Scalar vacuum"] -->
-  C["Massive vectors and massless photon"] -->
-  D["Quantum consistency"]
+  A["Chiral gauge group"] --> B
+  B["Scalar vacuum"] --> C
+  C["Massive vectors and massless photon"] --> D["Quantum consistency"]
 ~~~
 
 ## Summary

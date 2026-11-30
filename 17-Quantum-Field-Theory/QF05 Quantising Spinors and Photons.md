@@ -60,10 +60,9 @@ In radiation gauge for a free field in vacuum, $\mathbf k\cdot\boldsymbol\vareps
 
 ~~~mermaid
 flowchart LR
-  A["Lorentz representations"] -->
-  B["Spinor and vector fields"] -->
-  C["Quantisation rules"] -->
-  D["Particles and helicities"]
+  A["Lorentz representations"] --> B
+  B["Spinor and vector fields"] --> C
+  C["Quantisation rules"] --> D["Particles and helicities"]
 ~~~
 
 ## Summary

@@ -58,10 +58,9 @@ A spatially symmetric pair of electrons can share a spatial orbital if its spin 
 
 ~~~mermaid
 flowchart LR
-  A["Two spin spaces"] -->
-  B["Total J"] -->
-  C["Exchange parity"] -->
-  D["Fermion occupancy"]
+  A["Two spin spaces"] --> B
+  B["Total J"] --> C
+  C["Exchange parity"] --> D["Fermion occupancy"]
 ~~~
 
 ## Summary
@@ -86,6 +85,6 @@ flowchart LR
 
 <span class="scope-extra-book">extra · book</span> *Reading and derivation references*
 
-- [[D. J. Griffiths - Introduction to Elementary Particles, 2ed (2008).djvu|Griffiths]], §4.2, angular momentum and addition.
+- [[D. J. Griffiths - Introduction to Elementary Particles, 2ed (2008).pdf|Griffiths]], §4.2, angular momentum and addition.
 - [[physics/mathematical-physics/books/avtar-mathematical-methods/groups-and-representations/lie.pdf#page=26|Avtar handbook, Addition of angular momenta (group.clebsch-gordan), PDF p. 26]]
 

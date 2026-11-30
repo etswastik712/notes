@@ -47,6 +47,11 @@ MAPS = {
     "chem": "12-Inorganic-Chemistry/Inorganic Chemistry - Course Map.md",
     "neuro": "13-Neuroscience/Neuroscience - Course Map.md",
     "diffgeo": "14-Differential-Geometry/Differential Geometry - Course Map.md",
+    "cm": "15-Classical-Mechanics/Classical Mechanics - Course Map.md",
+    "ed": "16-Electrodynamics/Electrodynamics - Course Map.md",
+    "qft": "17-Quantum-Field-Theory/Quantum Field Theory - Course Map.md",
+    "np": "18-Nuclear-and-Particle-Physics/Nuclear and Particle Physics - Course Map.md",
+    "gr": "19-Gravitation/Gravitation - Course Map.md",
 }
 # source-layer group key -> subject key
 SRC_TO_SUBJECT = {"src-qm": "qm", "src-chem": "chem", "src-diffgeo": "diffgeo", "src-analysis": "analysis",

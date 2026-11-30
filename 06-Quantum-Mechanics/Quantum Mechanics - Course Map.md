@@ -56,6 +56,8 @@ Central thread: **a wave amplitude gives probabilities (QM01) → a law for how 
 | 09 | [[QM09 The Stern-Gerlach Experiment and Spin]] (extra; spin and the two-level system physically; no lecture source) | Sakurai §1.1, §3.2–3.10, §5.5; Griffiths §4.4; `qm09_numbers.py` | draft (🟡/🔵) |
 | 10 | [[QM10 The Finite Barrier and Tutorial V]] (🟢 taught: the barrier lecture [[Barrier.pdf]] and [[Tutorial5.pdf\|Tutorial V]]) | Barrier.pdf, Tutorial5.pdf; `qm10_numbers.py` | draft |
 | 13 | [[QM13 The Probability Current and Ehrenfest Theorem]] (🟢 taught: lectured 10 Nov between QM10 and QM11; the probability current, both Ehrenfest theorems, Tutorial VI Q1) | Ehrenfest.pdf, Tutorial6.pdf Q1; Sakurai §2.2, §2.4; Griffiths §1.4–§1.5; `qm13_numbers.py` | draft |
+| 14 | [[QM14 Relativistic Quantum Mechanics and Dirac Spinors]] | Particle physics Griffiths ch. 7, Schwartz chs. 10–11, Avtar on spinors | QM II · self-study |
+| 15 | [[QM15 Angular Momentum Addition and Identical Particles]] | Particle physics Griffiths §4.2, Avtar on angular momentum addition | QM II · self-study |
 | — | [[Dirac Algebra]] (Foundations, extra) | Sakurai Ch. 1 and §2.1; Griffiths Ch. 3; Shankar Ch. 1 | draft (🟡/🔵) |
 | — | [[Quantum Mechanics Quiz Prep]] | mock quiz and 3 Sep quiz (Classroom summaries QZ1, QZ2) | draft |
 

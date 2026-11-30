@@ -63,10 +63,9 @@ Define $\gamma^5=i\gamma^0\gamma^1\gamma^2\gamma^3$ and $P_{L,R}=(1\mp\gamma^5)/
 
 ~~~mermaid
 flowchart LR
-  A["Relativistic dispersion"] -->
-  B["Clifford algebra"] -->
-  C["First-order equation"] -->
-  D["Spinor states and QFT"]
+  A["Relativistic dispersion"] --> B
+  B["Clifford algebra"] --> C
+  C["First-order equation"] --> D["Spinor states and QFT"]
 ~~~
 
 ## Summary
@@ -91,7 +90,7 @@ flowchart LR
 
 <span class="scope-extra-book">extra · book</span> *Reading and derivation references*
 
-- [[D. J. Griffiths - Introduction to Elementary Particles, 2ed (2008).djvu|Griffiths]], `7.1–7.3, explicitly relativistic wave equations.
+- [[D. J. Griffiths - Introduction to Elementary Particles, 2ed (2008).pdf|Griffiths]], `7.1–7.3, explicitly relativistic wave equations.
 - [[physics/mathematical-physics/books/avtar-mathematical-methods/groups-and-representations/lie.pdf#page=74|Avtar handbook, Clifford algebras and spinors (group.clifford-algebras), PDF p. 74]]
 - [[Matthew D. Schwartz - Quantum Field Theory and the Standard Model (2013).pdf|Schwartz]], chs. 10–11, spinor representations and solutions.
 

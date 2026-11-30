@@ -64,10 +64,9 @@ Crossing relates analytically continued amplitudes. Moving an outgoing particle 
 
 ~~~mermaid
 flowchart LR
-  A["Interaction Hamiltonian"] -->
-  B["Wick contractions"] -->
-  C["Amputated amplitudes"] -->
-  D["Flux and phase space"]
+  A["Interaction Hamiltonian"] --> B
+  B["Wick contractions"] --> C
+  C["Amputated amplitudes"] --> D["Flux and phase space"]
 ~~~
 
 ## Summary

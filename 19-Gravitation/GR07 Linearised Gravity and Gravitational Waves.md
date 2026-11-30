@@ -72,10 +72,9 @@ for trace-free $I_{ij}$. The local energy density of the gravitational field is 
 
 ~~~mermaid
 flowchart LR
-  A["Metric perturbation"] -->
-  B["Gauge and wave equation"] -->
-  C["Physical polarisations"] -->
-  D["Strain and radiation"]
+  A["Metric perturbation"] --> B
+  B["Gauge and wave equation"] --> C
+  C["Physical polarisations"] --> D["Strain and radiation"]
 ~~~
 
 ## Summary

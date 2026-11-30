@@ -68,10 +68,9 @@ Confinement concerns the physical colour-neutral spectrum. A growing coupling te
 
 ~~~mermaid
 flowchart LR
-  A["SU(3) gauge fields"] -->
-  B["Colour exchange and gluon interaction"] -->
-  C["Running and confinement"] -->
-  D["Jets and hadrons"]
+  A["SU(3) gauge fields"] --> B
+  B["Colour exchange and gluon interaction"] --> C
+  C["Running and confinement"] --> D["Jets and hadrons"]
 ~~~
 
 ## Summary

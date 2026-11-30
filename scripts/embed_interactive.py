@@ -13,8 +13,10 @@ VAULTS={"CM":("15-Classical-Mechanics","Classical Mechanics"),"ED":("16-Electrod
  "Waves":("07-Waves","Waves"),"TH":("03-Thermodynamics-and-Statistical-Mechanics","Thermodynamics"),"SM":("03-Thermodynamics-and-Statistical-Mechanics","Statistical Mechanics"),
  "CL":("01-Climate","Climate"),"EE":("02-Eco-Evo","Ecology and Evolution"),"LS":("05-Landscapes-Geomorphology","Landscapes and Geomorphology"),
  "NS":("13-Neuroscience","Neuroscience"),"PR":("08-Probability","Probability"),"GT":("10-Group-Theory","Group Theory"),"PA":("11-Proofs-Analysis-Topology","Proofs, Analysis and Topology"),
- "CH":("12-Inorganic-Chemistry","Inorganic Chemistry"),"DM":("14-Differential-Geometry","Differential Geometry")}
-ORDER=["CM","ED","QM","Waves","TH","SM","CL","EE","LS","NS","PR","GT","PA","CH","DM"]
+ "CH":("12-Inorganic-Chemistry","Inorganic Chemistry"),"DM":("14-Differential-Geometry","Differential Geometry"),
+ "QF":("17-Quantum-Field-Theory","Quantum Field Theory"),"NP":("18-Nuclear-and-Particle-Physics","Nuclear and Particle Physics"),
+ "GR":("19-Gravitation","Gravitation")}
+ORDER=["CM","ED","QM","QF","NP","GR","Waves","TH","SM","CL","EE","LS","NS","PR","GT","PA","CH","DM"]
 def find(name):
     h=glob.glob(os.path.join(ROOT,"*",name+".md"))+glob.glob(os.path.join(ROOT,"*","*",name+".md"))
     return h[0] if h else None

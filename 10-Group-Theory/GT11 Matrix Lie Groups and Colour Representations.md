@@ -60,10 +60,9 @@ The quadratic Casimir $T^aT^a=C_R I$ on an irreducible representation $R$. It co
 
 ~~~mermaid
 flowchart LR
-  A["Matrix groups"] -->
-  B["Generators"] -->
-  C["Tensor products"] -->
-  D["Singlets and invariant operators"]
+  A["Matrix groups"] --> B
+  B["Generators"] --> C
+  C["Tensor products"] --> D["Singlets and invariant operators"]
 ~~~
 
 ## Summary

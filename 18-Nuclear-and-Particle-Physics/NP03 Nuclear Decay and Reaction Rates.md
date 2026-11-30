@@ -68,10 +68,9 @@ Splitting a heavy nucleus can release energy because medium-mass fragments have 
 
 ~~~mermaid
 flowchart LR
-  A["Initial and final masses"] -->
-  B["Allowed channels"] -->
-  C["Matrix element and phase space"] -->
-  D["Lifetime and cross sections"]
+  A["Initial and final masses"] --> B
+  B["Allowed channels"] --> C
+  C["Matrix element and phase space"] --> D["Lifetime and cross sections"]
 ~~~
 
 ## Summary
@@ -97,6 +96,6 @@ flowchart LR
 <span class="scope-extra-book">extra · book</span> *Reading and derivation references*
 
 - [[Kenneth S. Krane - Introductory Nuclear Physics (1988).pdf|Krane]] chs. 6, 8–11, 13–14.
-- [[D. J. Griffiths - Introduction to Elementary Particles, 2ed (2008).djvu|Griffiths]] §6.2, phase space and the golden rule.
+- [[D. J. Griffiths - Introduction to Elementary Particles, 2ed (2008).pdf|Griffiths]] §6.2, phase space and the golden rule.
 - [[Brian Robert Martin, Graham Shaw - Nuclear and Particle Physics - An Introduction (2019).pdf|Martin & Shaw]] on radioactive decay and nuclear reactions.
 

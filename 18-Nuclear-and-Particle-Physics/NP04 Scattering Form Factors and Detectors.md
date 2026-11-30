@@ -68,10 +68,9 @@ With integrated luminosity $L_{\rm int}$, efficiency $\varepsilon$, background e
 
 ~~~mermaid
 flowchart LR
-  A["Incident flux"] -->
-  B["Scattering amplitude"] -->
-  C["Detector response"] -->
-  D["Inference and uncertainty"]
+  A["Incident flux"] --> B
+  B["Scattering amplitude"] --> C
+  C["Detector response"] --> D["Inference and uncertainty"]
 ~~~
 
 ## Summary
@@ -97,6 +96,6 @@ flowchart LR
 <span class="scope-extra-book">extra · book</span> *Reading and derivation references*
 
 - [[Kenneth S. Krane - Introductory Nuclear Physics (1988).pdf|Krane]] `3.1, 7.1–7.8, 11.4.
-- [[D. J. Griffiths - Introduction to Elementary Particles, 2ed (2008).djvu|Griffiths]] ch. 6 and §8.2.
+- [[D. J. Griffiths - Introduction to Elementary Particles, 2ed (2008).pdf|Griffiths]] ch. 6 and §8.2.
 - [[physics/mathematical-physics/books/avtar-mathematical-methods/fourier-analysis-and-integral-transforms/transforms.pdf#page=43|Avtar, Fourier transform in several dimensions (fourier.fourier-transform-rn), PDF p. 43]].
 

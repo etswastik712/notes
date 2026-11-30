@@ -112,7 +112,7 @@ flowchart LR
 
 <span class="scope-extra-book">extra · book</span> *Reading and derivation references*
 
-- [[D. J. Griffiths - Introduction to Elementary Particles, 2ed (2008).djvu|Griffiths, Introduction to Elementary Particles]], ch. 3, printed pp. 89–113.
+- [[D. J. Griffiths - Introduction to Elementary Particles, 2ed (2008).pdf|Griffiths, Introduction to Elementary Particles]], ch. 3, printed pp. 89–113.
 - [[Kenneth S. Krane - Introductory Nuclear Physics (1988).pdf|Krane]], ch. 2, nuclear units and scales.
 - [[physics/mathematical-physics/books/avtar-mathematical-methods/groups-and-representations/lie.pdf#page=50|Avtar, The Lorentz group (group.lorentz-group), PDF p. 50]].
 

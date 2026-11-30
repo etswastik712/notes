@@ -69,10 +69,9 @@ For degenerate minima $q_\pm$, the Euclidean first integral $\tfrac12m\dot q^2-V
 
 ~~~mermaid
 flowchart LR
-  A["Time slices"] -->
-  B["Oscillatory path sum"] -->
-  C["Gaussian shifted source"] -->
-  D["Correlators and saddles"]
+  A["Time slices"] --> B
+  B["Oscillatory path sum"] --> C
+  C["Gaussian shifted source"] --> D["Correlators and saddles"]
 ~~~
 
 ## Summary

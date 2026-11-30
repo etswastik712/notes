@@ -62,10 +62,9 @@ The phase follows by expanding $E_i\simeq E+m_i^2/(2E)$ for nearly common moment
 
 ~~~mermaid
 flowchart LR
-  A["Chiral currents"] -->
-  B["Fermi interaction"] -->
-  C["Flavour mixtures"] -->
-  D["Interference and CP"]
+  A["Chiral currents"] --> B
+  B["Fermi interaction"] --> C
+  C["Flavour mixtures"] --> D["Interference and CP"]
 ~~~
 
 ## Summary
@@ -90,7 +89,7 @@ flowchart LR
 
 <span class="scope-extra-book">extra · book</span> *Reading and derivation references*
 
-- [[D. J. Griffiths - Introduction to Elementary Particles, 2ed (2008).djvu|Griffiths]] ch. 9.
+- [[D. J. Griffiths - Introduction to Elementary Particles, 2ed (2008).pdf|Griffiths]] ch. 9.
 - [[Brian Robert Martin, Graham Shaw - Nuclear and Particle Physics - An Introduction (2019).pdf|Martin & Shaw]] on weak interactions, mixing and CP.
 - [[physics/mathematical-physics/books/avtar-mathematical-methods/linear-algebra/eigen.pdf|Avtar handbook, Eigenvalues and eigenvectors]].
 

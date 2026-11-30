@@ -60,10 +60,9 @@ Parity sends $\mathbf x\to-\mathbf x$; a relative orbital state of angular momen
 
 ~~~mermaid
 flowchart LR
-  A["Quark flavours"] -->
-  B["Composite states"] -->
-  C["Symmetry multiplets"] -->
-  D["Decay selection rules"]
+  A["Quark flavours"] --> B
+  B["Composite states"] --> C
+  C["Symmetry multiplets"] --> D["Decay selection rules"]
 ~~~
 
 ## Summary
@@ -88,7 +87,7 @@ flowchart LR
 
 <span class="scope-extra-book">extra · book</span> *Reading and derivation references*
 
-- [[D. J. Griffiths - Introduction to Elementary Particles, 2ed (2008).djvu|Griffiths]] chs. 1–2, 4–5.
+- [[D. J. Griffiths - Introduction to Elementary Particles, 2ed (2008).pdf|Griffiths]] chs. 1–2, 4–5.
 - [[Brian Robert Martin, Graham Shaw - Nuclear and Particle Physics - An Introduction (2019).pdf|Martin & Shaw]] on hadrons and symmetries.
 - [[physics/mathematical-physics/books/avtar-mathematical-methods/groups-and-representations/representations.pdf#page=30|Avtar, Product representations and selection rules (group.product-representations), PDF p. 30]].
 

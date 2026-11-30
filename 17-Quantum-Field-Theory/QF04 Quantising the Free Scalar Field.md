@@ -67,10 +67,9 @@ Time ordering instead gives $\langle0|T\phi(x)\phi(y)|0\rangle=\theta(x^0-y^0)W(
 
 ~~~mermaid
 flowchart LR
-  A["Classical normal modes"] -->
-  B["Oscillator algebra"] -->
-  C["Fock states"] -->
-  D["Time-ordered propagator"]
+  A["Classical normal modes"] --> B
+  B["Oscillator algebra"] --> C
+  C["Fock states"] --> D["Time-ordered propagator"]
 ~~~
 
 ## Summary

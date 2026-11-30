@@ -62,10 +62,9 @@ In a freely falling orthonormal frame $u^{\hat0}=c$, so the relative spatial acc
 
 ~~~mermaid
 flowchart LR
-  A["Metric"] -->
-  B["Extremal worldline"] -->
-  C["Parallel transport"] -->
-  D["Tidal curvature"]
+  A["Metric"] --> B
+  B["Extremal worldline"] --> C
+  C["Parallel transport"] --> D["Tidal curvature"]
 ~~~
 
 ## Summary

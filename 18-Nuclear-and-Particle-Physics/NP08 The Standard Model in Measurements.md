@@ -60,10 +60,9 @@ Tree-level electroweak relations give useful first checks, and precision tests r
 
 ~~~mermaid
 flowchart LR
-  A["Gauge representations"] -->
-  B["Allowed couplings"] -->
-  C["Production and decay"] -->
-  D["Detector signatures"]
+  A["Gauge representations"] --> B
+  B["Allowed couplings"] --> C
+  C["Production and decay"] --> D["Detector signatures"]
 ~~~
 
 ## Summary
@@ -88,7 +87,7 @@ flowchart LR
 
 <span class="scope-extra-book">extra · book</span> *Reading and derivation references*
 
-- [[D. J. Griffiths - Introduction to Elementary Particles, 2ed (2008).djvu|Griffiths]] chs. 9–11.
+- [[D. J. Griffiths - Introduction to Elementary Particles, 2ed (2008).pdf|Griffiths]] chs. 9–11.
 - [[Brian Robert Martin, Graham Shaw - Nuclear and Particle Physics - An Introduction (2019).pdf|Martin & Shaw]] on the Standard Model and measurements.
 - [[Michael E. Peskin, Daniel V. Schroeder - An Introduction To Quantum Field Theory (2018).pdf|Peskin–Schroeder]] chs. 20–21 and Higgs decay project.
 - [Particle Data Group, Review of Particle Physics](https://pdg.lbl.gov/). Reference for measured parameters and reviews.

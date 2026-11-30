@@ -65,10 +65,9 @@ The naive path integral counts many potentials on the same gauge orbit. Insert a
 
 ~~~mermaid
 flowchart LR
-  A["Local basis change"] -->
-  B["Gauge connection"] -->
-  C["Curvature and self-coupling"] -->
-  D["Gauge-fixed quantum amplitudes"]
+  A["Local basis change"] --> B
+  B["Gauge connection"] --> C
+  C["Curvature and self-coupling"] --> D["Gauge-fixed quantum amplitudes"]
 ~~~
 
 ## Summary

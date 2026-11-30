@@ -71,10 +71,9 @@ For observation today, line-of-sight comoving coordinate $\chi=(c/a_0)\int_0^z d
 
 ~~~mermaid
 flowchart LR
-  A["Spatial homogeneity and isotropy"] -->
-  B["Friedmann equations"] -->
-  C["Scale factor and redshift"] -->
-  D["Distances and eras"]
+  A["Spatial homogeneity and isotropy"] --> B
+  B["Friedmann equations"] --> C
+  C["Scale factor and redshift"] --> D["Distances and eras"]
 ~~~
 
 ## Summary

@@ -70,10 +70,9 @@ Set $g_{00}\simeq-(1+2\Phi/c^2)$ and assume slow motion, weak static fields, neg
 
 ~~~mermaid
 flowchart LR
-  A["Matter action"] -->
-  B["Stress tensor"] -->
-  C["Einstein tensor"] -->
-  D["Metric and Newtonian limit"]
+  A["Matter action"] --> B
+  B["Stress tensor"] --> C
+  C["Einstein tensor"] --> D["Metric and Newtonian limit"]
 ~~~
 
 ## Summary

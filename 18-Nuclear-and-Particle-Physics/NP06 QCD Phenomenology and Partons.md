@@ -64,10 +64,9 @@ Quark and gluon jets are objects reconstructed from many hadrons. An observable 
 
 ~~~mermaid
 flowchart LR
-  A["Leptonic probes"] -->
-  B["Parton model and hard scattering"] -->
-  C["Factorisation and running"] -->
-  D["Jets and data"]
+  A["Leptonic probes"] --> B
+  B["Parton model and hard scattering"] --> C
+  C["Factorisation and running"] --> D["Jets and data"]
 ~~~
 
 ## Summary
@@ -92,6 +91,6 @@ flowchart LR
 
 <span class="scope-extra-book">extra · book</span> *Reading and derivation references*
 
-- [[D. J. Griffiths - Introduction to Elementary Particles, 2ed (2008).djvu|Griffiths]] ch. 8.
+- [[D. J. Griffiths - Introduction to Elementary Particles, 2ed (2008).pdf|Griffiths]] ch. 8.
 - [[Michael E. Peskin, Daniel V. Schroeder - An Introduction To Quantum Field Theory (2018).pdf|Peskin–Schroeder]] `17.2–17.6.
 

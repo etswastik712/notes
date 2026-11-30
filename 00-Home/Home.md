@@ -29,6 +29,9 @@ A connected, text-and-figure heavy knowledge base built on top of the course mat
 | Classical Mechanics (PH2213) | [[Classical Mechanics - Course Map]] | **course map + CM01–CM11 written** (CM01–CM06 on 2026-11-04, CM07–CM11 on 2026-11-07); CMX2 written 2026-11-07; CMX1 planned | 3 |
 | Electrodynamics (PH3114) | [[Electrodynamics - Course Map]] | **course map + ED01–ED11 written** (ED03–ED08 on 2026-11-04, ED01–ED02 and ED09–ED11 on 2026-11-07); Griffiths and Jackson equal priority; EDX1–EDX2 planned | 3 |
 | Neuroscience | [[Neuroscience - Course Map]] | planned last | 4 |
+| Quantum Field Theory | [[Quantum Field Theory - Course Map]] | Classical fields through QFT I–II, QCD and electroweak theory | 3 |
+| Nuclear and Particle Physics | [[Nuclear and Particle Physics - Course Map]] | Nuclear models and measurements through the Standard Model | 3 |
+| Gravitation | [[Gravitation - Course Map]] | Newtonian tides through GR I–II, compact objects and waves | 3 |
 
 ## The big picture
 ```mermaid

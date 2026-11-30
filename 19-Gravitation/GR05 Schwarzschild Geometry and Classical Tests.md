@@ -72,10 +72,9 @@ Ingoing Eddington–Finkelstein time $v=t+r_*$, with $dr_*/dr=f^{-1}$, converts 
 
 ~~~mermaid
 flowchart LR
-  A["Spherical vacuum"] -->
-  B["Killing constants"] -->
-  C["Effective potential"] -->
-  D["Tests and causal horizon"]
+  A["Spherical vacuum"] --> B
+  B["Killing constants"] --> C
+  C["Effective potential"] --> D["Tests and causal horizon"]
 ~~~
 
 ## Summary

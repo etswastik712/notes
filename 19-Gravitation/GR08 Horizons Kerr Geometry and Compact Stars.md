@@ -68,10 +68,9 @@ For Schwarzschild restore constants and write $A=16\pi G^2M^2/c^4$ with $M$ now 
 
 ~~~mermaid
 flowchart LR
-  A["Compactness and vacuum geometry"] -->
-  B["Horizons and rotation"] -->
-  C["Interior stellar balance"] -->
-  D["Black-hole thermodynamics"]
+  A["Compactness and vacuum geometry"] --> B
+  B["Horizons and rotation"] --> C
+  C["Interior stellar balance"] --> D["Black-hole thermodynamics"]
 ~~~
 
 ## Summary

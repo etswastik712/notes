@@ -25,6 +25,12 @@ SUBJECTS = {
     "analysis":   ("Proofs, Analysis and Topology", "Proofs, Analysis and Topology - Course Map", "6", "Phase 3"),
     "neuro":      ("Neuroscience", "Neuroscience - Course Map", "2", "Phase 4 · least connected"),
     "found":      ("Foundations (shared tools)", "Bistability and Tipping Points", "3", "grows with every subject"),
+    "diffgeo":    ("Differential Geometry", "Differential Geometry - Course Map", "6", "Manifolds, groups and metrics"),
+    "cm":         ("Classical Mechanics", "Classical Mechanics - Course Map", "6", "Actions, orbits and symmetries"),
+    "ed":         ("Electrodynamics", "Electrodynamics - Course Map", "6", "Maxwell fields and relativity"),
+    "qft":        ("Quantum Field Theory", "Quantum Field Theory - Course Map", "6", "QFT I–II · self-study"),
+    "np":         ("Nuclear and Particle Physics", "Nuclear and Particle Physics - Course Map", "6", "NPP I–Advanced NPP · self-study"),
+    "gr":         ("Gravitation", "Gravitation - Course Map", "6", "GR I–II · self-study"),
 }
 
 # (a, b, strength 1-3, reason)
@@ -63,6 +69,17 @@ RELATIONS = [
     ("neuro", "found", 1, "bistable and critical dynamics"),
     ("neuro", "thermo", 1, "energy and information (weak)"),
     ("found", "analysis", 2, "rigour behind calculus and dynamical systems"),
+    ("cm", "qft", 3, "local actions, normal modes and Noether currents"),
+    ("ed", "qft", 3, "gauge freedom, relativistic fields and photons"),
+    ("qm", "qft", 3, "oscillators, spinors and quantisation"),
+    ("qm", "np", 3, "spin, tunnelling and identical nucleons"),
+    ("group", "qft", 3, "Lie algebras and gauge representations"),
+    ("qft", "np", 3, "amplitudes, quarks, gluons and electroweak couplings"),
+    ("diffgeo", "gr", 3, "metrics, geodesics and curvature"),
+    ("cm", "gr", 2, "Newtonian gravity, variation and orbits"),
+    ("ed", "gr", 2, "light cones, boosts and causal propagation"),
+    ("qft", "gr", 2, "stress tensor, fields on spacetime and vacuum energy"),
+    ("np", "gr", 2, "stellar matter and nuclear equations of state"),
 ]
 
 
@@ -76,7 +93,7 @@ def save(path, obj):
 def subject_canvas():
     nodes, edges = [], []
     keys = list(SUBJECTS)
-    R = 1000
+    R = max(1000, 75 * len(keys))
     for i, k in enumerate(keys):
         ang = 2 * math.pi * i / len(keys) - math.pi / 2
         x, y = R * math.cos(ang), R * math.sin(ang)

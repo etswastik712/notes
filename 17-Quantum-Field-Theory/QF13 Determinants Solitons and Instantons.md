@@ -1,0 +1,94 @@
+---
+title: "QF13 Determinants Solitons and Instantons"
+subject: qft
+type: chapter
+chapter: 13
+part: "III · QFT II applications"
+depth: "QFT II · postgraduate"
+scope: [extra-book, extra-beyond]
+by: [book, self-study]
+status: draft
+prereq: ["[[QF07 Path Integrals and Semiclassical Physics]]","[[QF12 Electroweak Theory Symmetry Breaking and Anomalies]]"]
+tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/draft]
+---
+# QF13 Determinants Solitons and Instantons
+
+◀ [[QF12 Electroweak Theory Symmetry Breaking and Anomalies]] · [[Quantum Field Theory - Course Map]] · [[QF14 Radiative and Collider Calculations]] ▶
+
+<span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span> · QFT II · postgraduate
+
+> [!syllabus] Self-study scope
+> - 🟡 **Extra · book:** Gaussian fluctuation determinants, Gel'fand–Yaglom, transfer matrices, kinks and dilute instanton sums.
+> - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
+
+> [!key] After this chapter you can
+> - Evaluate a constant-frequency determinant ratio with an initial-value problem.
+> - Obtain a kink tension and trace how tunnelling lifts double-well degeneracy.
+
+## Fluctuation determinants as an ODE
+
+<span class="scope-extra-book">extra · book</span> *IISER Pune QFT II; Schwartz ch. 14; Lancaster and Blundell on topology*
+
+Write $q=q_{\rm cl}+\eta$ with fixed endpoints. For Euclidean action the quadratic variation is $\tfrac12\int d\tau\,\eta(-m\partial_\tau^2+V''(q_{\rm cl}))\eta$. Expand in the operator's eigenbasis. Each Gaussian gives a factor proportional to $\lambda_n^{-1/2}$ and the product is a determinant to power $-1/2$. Ratios to a common reference cancel the overall normalisation. In one dimension with Dirichlet data, the Gel'fand–Yaglom result for operators $-\partial_\tau^2+U$ and $-\partial_\tau^2+U_0$ gives $\det L/\det L_0=y(T)/y_0(T)$, where $Ly=0$, $y(0)=0$ and $y'(0)=1$, and likewise for $y_0$. The theorem applies to regular potentials under the stated boundary conditions with nonzero reference determinant. A zero eigenvalue requires explicit treatment and a reduced determinant.
+
+> [!intuition] Curvature around the path determines the spread
+> A saddle with a shallow direction admits larger fluctuations. A quadratic eigenvalue of zero signals a family of saddles or another breakdown of the ordinary Gaussian estimate.
+
+> [!example] Free and oscillator fluctuation ratios · 🔵 Extra beyond
+> For $U=\omega^2$, $y(T)=\sinh(\omega T)/\omega$. The free comparison $U_0=0$ gives $y_0(T)=T$. At $\omega T=2$, the ratio is $\sinh(2)/2\simeq1.8134$ and the normalised Gaussian amplitude factor is $0.743$.
+
+A transfer matrix for the zero-field one-dimensional Ising chain has $T_{ss'}=\exp(Kss')$, $s=\pm1$. The symmetric and antisymmetric eigenvalues are $2\cosh K$ and $2\sinh K$. Inserting spin switches between these sectors, so $\langle s_0s_r\rangle=(\tanh K)^r$ in the infinite chain. At $K=1$, $\xi=-1/\ln(\tanh1)\simeq3.67$ lattice spacings. This is the discrete analogue of extracting an excitation gap from Euclidean correlator decay.
+
+## Static kinks and tunnelling trajectories
+
+<span class="scope-extra-book">extra · book</span> *IISER Pune QFT II; Schwartz ch. 14; Lancaster and Blundell on topology*
+
+For $V(\phi)=\tfrac{\lambda}{4}(\phi^2-v^2)^2$ in one space dimension, finite energy permits different signs at spatial infinity. Multiply the static equation $\phi''=V'(\phi)$ by $\phi'$ to get $\phi'^2/2=V$. The kink satisfies $\phi'= \sqrt{\lambda/2}(v^2-\phi^2)$ between the minima. Separation yields $\phi(x)=v\tanh[v\sqrt{\lambda/2}(x-x_0)]$. Its energy is $\int_{-v}^v d\phi\,\sqrt{2V}=(2\sqrt2/3)\sqrt\lambda\,v^3$. Endpoints fix the topological charge $(\phi(+\infty)-\phi(-\infty))/(2v)$, unchanged by smooth finite-energy deformations with fixed vacuum endpoints. The centre $x_0$ is a collective coordinate. Quantising small vibrations about a kink uses its stability operator and treats this translation separately.
+
+For an instanton in Euclidean time the same shape interpolates between minima for a unit-mass double well. Different centres give one integration over time per event. In the dilute limit $n$ ordered centres contribute a volume $T^n/n!$ times $K^n e^{-nS_0/\hbar}$, with fluctuation factor $K$. Same-well histories take even $n$, giving a cosh; opposite-well histories take odd $n$, giving a sinh. Their even and odd combinations carry the two exponents of energies $E_0\mp\hbar K e^{-S_0/\hbar}$ at leading order. The kink energy here is classical. The instanton action appears in a quantum tunnelling amplitude.
+
+> [!example] Compare two sectors · 🔵 Extra beyond
+> In the scaled kink with $\lambda=2,v=1$, the inverse width is one and its energy is $4/3$ in consistent units. An antikink has equal energy and the opposite topological charge.
+
+
+![[fig_qf13_kink.png|650]]
+*Two topological sectors of the scaled double well can be joined by a kink or the reverse profile.*
+
+## Map of this chapter
+
+<span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
+
+~~~mermaid
+flowchart LR
+  A["Stationary path"] -->
+  B["Gaussian determinant"] -->
+  C["Topological zero mode"] -->
+  D["Splitting and spectrum"]
+~~~
+
+## Summary
+
+<span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
+
+> [!summary]
+> A saddle fixes the leading exponential, and its fluctuation operator fixes the prefactor. Fix the boundary problem for determinants, separate zero modes, and sum multiple tunnelling events if the time interval is large.
+
+## Practice
+
+<span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
+
+1. A fluctuation determinant doubles with the saddle action fixed. By what factor does a bosonic Gaussian amplitude change?
+2. Why must a kink and antikink appear alternately in double-well tunnelling?
+
+> [!example]- Solutions
+> 1. $1/\sqrt2$.
+> 2. Each moves the system to the other minimum; the next event must start there.
+
+## Provenance
+
+<span class="scope-extra-book">extra · book</span> *Reading and derivation references*
+
+- [[Matthew D. Schwartz - Quantum Field Theory and the Standard Model (2013).pdf|Schwartz]] ch. 14, functional integral and Gaussian methods.
+- [IISER Pune BS–MS curriculum, QFT II](https://www.iiserpune.ac.in/storage/media-library/aab570cf-7a9a-4a57-baf3-8924276b9544.pdf), the topics of semiclassical physics and Abelian Higgs vortices.
+- [Gerald Dunne, Functional Determinants in Quantum Field Theory](https://arxiv.org/abs/0711.1178), §2 for the one-dimensional Gel'fand–Yaglom ratio.
+

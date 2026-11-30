@@ -60,10 +60,9 @@ Define $[\nabla_\mu,\nabla_\nu]V^\rho=R^\rho{}_{\sigma\mu\nu}V^\sigma$ in a coor
 
 ~~~mermaid
 flowchart LR
-  A["Tangent spaces"] -->
-  B["Metric"] -->
-  C["Connection"] -->
-  D["Curvature and parallel transport"]
+  A["Tangent spaces"] --> B
+  B["Metric"] --> C
+  C["Connection"] --> D["Curvature and parallel transport"]
 ~~~
 
 ## Summary

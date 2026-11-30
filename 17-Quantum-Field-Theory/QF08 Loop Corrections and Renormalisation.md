@@ -70,10 +70,9 @@ Soft photon divergences come from low energy. Real emission below experimental r
 
 ~~~mermaid
 flowchart LR
-  A["Large-loop momenta"] -->
-  B["Regularised amplitudes"] -->
-  C["Counterterms"] -->
-  D["Finite observables"]
+  A["Large-loop momenta"] --> B
+  B["Regularised amplitudes"] --> C
+  C["Counterterms"] --> D["Finite observables"]
 ~~~
 
 ## Summary

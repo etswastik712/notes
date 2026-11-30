@@ -681,6 +681,38 @@
   "id": "ee_stochastic_extinction"
  },
  {
+  "title": "Light cones and two elapsed times",
+  "desc": "Draw an outbound and inbound worldline and compare the elapsed proper time with the inertial observer's clock.",
+  "vault": "GR",
+  "chapters": [
+   "GR02 Spacetime Clocks Light Cones and Redshift"
+  ],
+  "tryit": "At speed 0.60c, the traveller accumulates 8 s while the inertial observer accumulates 10 s. Compare with speed zero.",
+  "id": "gr_clock"
+ },
+ {
+  "title": "Tides in a falling frame",
+  "desc": "Compare radial stretching and transverse compression near a spherical Earth.",
+  "vault": "GR",
+  "chapters": [
+   "GR01 Newtonian Gravity Tides and Free Fall",
+   "GR03 Geodesics Curvature and Geodesic Deviation"
+  ],
+  "tryit": "At a 10 m baseline and 2 s, the radial separation grows by about 62 \u03bcm. The transverse separation falls by about 31 \u03bcm in the same time.",
+  "id": "gr_free_fall"
+ },
+ {
+  "title": "Schwarzschild circular orbits",
+  "desc": "Compare the effective potential for different specific angular momenta and locate its circular orbits.",
+  "vault": "GR",
+  "chapters": [
+   "GR05 Schwarzschild Geometry and Classical Tests",
+   "GR08 Horizons Kerr Geometry and Compact Stars"
+  ],
+  "tryit": "Toggle the exact marginal orbit and see the two extrema merge at r/M = 6. Turn the toggle off and reduce the slider below \u221a12 to remove both orbits.",
+  "id": "gr_orbits"
+ },
+ {
   "title": "Counting with symmetry: Burnside's lemma on necklaces and bracelets",
   "desc": "How many different n-bead necklaces with k colours are there if rotations (and reflections, for bracelets) of the same pattern count as one? Burnside's lemma: the number of orbits of a group G acting on the colourings is (1/|G|) \u03a3_g |Fix(g)| = (1/|G|) \u03a3_g k^{c(g)}, where c(g) is the number of cycles of g acting on the beads. Choose n, k and the group (cyclic C_n or dihedral D_n): the tool lists the cycle structure of every group element and the resulting orbit count, and shows one orbit of colourings.",
   "vault": "GT",
@@ -875,6 +907,28 @@
   "id": "ls_strain"
  },
  {
+  "title": "Nuclear size and form factor",
+  "desc": "Adjust a spherical charge radius and watch its diffraction pattern move through momentum space.",
+  "vault": "NP",
+  "chapters": [
+   "NP02 Nuclear Binding and Nuclear Models",
+   "NP04 Scattering Form Factors and Detectors"
+  ],
+  "tryit": "Start with an rms radius of 3 fm. At q = 0.10 fm\u207b\u00b9, compare the exact uniform-sphere result with the low-momentum estimate |F|\u00b2 \u2248 0.970.",
+  "id": "np_form_factor"
+ },
+ {
+  "title": "Fixed-target and collider thresholds",
+  "desc": "Compare how much of the lab kinetic energy goes into the invariant mass of the final state.",
+  "vault": "NP",
+  "chapters": [
+   "NP01 Scales Relativistic Kinematics and Thresholds",
+   "QF06 Perturbation Theory and QED Scattering"
+  ],
+  "tryit": "For a rest-mass addition of 134.98 MeV, the fixed target needs about 279.67 MeV while equal opposing beams each need 67.49 MeV.",
+  "id": "np_threshold"
+ },
+ {
   "title": "The Hodgkin\u2013Huxley neuron: threshold, all-or-none spikes and repetitive firing",
   "desc": "The squid-axon membrane model: C dV/dt = I \u2212 g_Na m\u00b3h (V \u2212 E_Na) \u2212 g_K n\u2074 (V \u2212 E_K) \u2212 g_L (V \u2212 E_L), with three gating variables m, h, n relaxing toward voltage-dependent targets. Kick the membrane by a few millivolts: below threshold the voltage just decays, above it a full spike (\u2248 +40 mV) fires regardless of how hard you kicked (all-or-none). Inject constant current to get repetitive firing, or block the sodium or potassium channels.",
   "vault": "NS",
@@ -1050,6 +1104,39 @@
   ],
   "tryit": "X ~ N(0,1) and Y = X\u00b2: the formula gives the chi-square(1) density f_Y(y) = e^{\u2212y/2}/\u221a(2\u03c0y) (two roots \u00b1\u221ay, divergent at 0). X ~ U(0,1) and Y = \u2212ln X is exponential. X ~ N(0,1) and Y = e^X is log-normal.",
   "id": "pr_transform"
+ },
+ {
+  "title": "Continuum and chain dispersion",
+  "desc": "Compare an exact discrete chain with the continuum wave model at the same wavelength.",
+  "vault": "QF",
+  "chapters": [
+   "QF01 From Oscillators to Classical Fields"
+  ],
+  "tryit": "At the default ka = \u03c0/2, the chain gives about 45.0 Hz and the continuum gives 50.0 Hz. Move toward zero to see the relative difference shrink.",
+  "id": "qf_chain"
+ },
+ {
+  "title": "One-loop running of the strong coupling",
+  "desc": "Change the active flavour count and compare the strong coupling at two scales in a fixed-flavour model.",
+  "vault": "QF",
+  "chapters": [
+   "QF09 Running Couplings and Effective Actions",
+   "QF11 QCD and Colour Dynamics",
+   "NP06 QCD Phenomenology and Partons"
+  ],
+  "tryit": "With five flavours and illustrative \u039b = 0.20 GeV, compare 10 GeV and 100 GeV. The coupling falls from about 0.2095 to 0.1319.",
+  "id": "qf_colour_running"
+ },
+ {
+  "title": "Massive modes and causal response",
+  "desc": "Move along the dispersion curve and compare the slope with phase velocity. Watch the corresponding retarded mode respond to a kick.",
+  "vault": "QF",
+  "chapters": [
+   "QF02 Relativistic Fields Modes and Propagators",
+   "QF04 Quantising the Free Scalar Field"
+  ],
+  "tryit": "Start with m = 2 and momentum 1.5 to get group speed 0.60c and phase speed 1.67c. Reduce the mass to zero and both approach c.",
+  "id": "qf_modes"
  },
  {
   "title": "Particle in a box: build a state from energy eigenstates",
