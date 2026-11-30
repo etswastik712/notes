@@ -44,6 +44,16 @@ If $ds^2<0$ the separation is timelike. A sufficiently slow physical traveller c
 > [!intuition] Treat a clock as a measuring tape along a worldline
 > An event is a point. A trajectory is a curve through those points. A moving clock measures the spacetime length along its own curve. Two clocks can leave and meet at the same events after accumulating different times.
 
+### Build and read a spacetime diagram
+
+Use horizontal $x$ in light-seconds and vertical $t$ in seconds. A light ray has slope $\pm1$ in these units. The origin and a point $(t,x)$ determine the signed interval $-t^2+x^2$. Hyperbolae of constant negative interval lie in the time cones. Hyperbolae of constant positive interval lie outside. A boost changes the components along a hyperbola while preserving its norm. For a frame moving at $+\beta$, the new time axis is $x=\beta t$ because $x'=0$ there. Its simultaneity axis is $t=\beta x$ because $t'=0$ there. Both axes tilt toward the positive-going light ray.
+
+> [!derivation] Find a boost where two spacelike events are simultaneous
+> If $\Delta x\ne0$, the boosted time difference is $\Delta t'=\gamma(\Delta t-\beta\Delta x/c)$. Set $\beta=c\Delta t/\Delta x$. This is physically allowed exactly when $|c\Delta t|<|\Delta x|$. Choosing a somewhat larger or smaller admissible $\beta$ changes the sign of $\Delta t'$ without enabling any causal influence between the events. For timelike separation the required speed would exceed $c$.
+
+> [!example] An interval check in both frames · 🔵 Extra beyond
+> For $\Delta t=3$ s and $\Delta x=4$ light-seconds, choose $\beta=0.75$. Then $\Delta t'=0$ and $\Delta x'=\gamma(4-0.75\cdot3)\simeq2.646$ light-seconds. Its square is $7$, equal to $4^2-3^2$. If you instead choose $\beta=0.9$, the transformed time difference is negative.
+
 ## Proper time and trajectories
 
 <span class="scope-extra-book">extra · book</span> *Schutz chs. 1–2; Carroll `1, 4; Avtar geom.metric-tensor*
@@ -57,6 +67,20 @@ For null motion use an affine parameter instead of proper time. A nonzero tangen
 
 > [!pitfall] A pair of events has an invariant separation
 > Proper time along a chosen timelike curve includes which path was taken. Equating it to the interval between only the endpoints assumes inertial travel in flat spacetime.
+
+### Work out the clock arithmetic with a real comparison protocol
+
+The inertial clock's elapsed time and the travel clock's elapsed time are directly comparable at reunion. During the outward leg the traveller uses a different line of simultaneity to assign a time to the distant Earth clock; after turnaround the line is different again. To see the bookkeeping, let $c=1$ and set the turnaround at $(t,x)=(5,3)$. Outbound Earth simultaneity at $x=0$ solves $t-0.6x=5-0.6(3)$, giving $3.2$ s. Inbound it solves $t+0.6x=5+0.6(3)$, giving $6.8$ s. The leap is a change in distant time assignment. Both clocks evolve continuously.
+
+> [!intuition] The reunion compares one pair of clocks in one place
+> Each inertial leg can report a slower moving clock using its own synchronised grid. After turnaround the traveller switches grids. Compute proper time along both full paths or compare the clocks at one shared final event. Both routes remove the ambiguity of assigning a distant simultaneous reading.
+
+> [!derivation] Show the inertial path maximises elapsed proper time in this setting
+> In flat spacetime at fixed endpoints, $\int_0^T\mathbf v(t)\,dt$ is fixed. The function $f(\mathbf v)=\sqrt{1-|\mathbf v|^2/c^2}$ is strictly concave on $|\mathbf v|<c$. Averaging gives $\tau/T=\langle f(\mathbf v)\rangle\le f(\langle\mathbf v\rangle)$, with equality for constant $\mathbf v$. Thus the result compares any timelike paths with those endpoints in flat spacetime. Curved spacetimes require the geodesic analysis and can have several timelike geodesics between events.
+
+### Measured energy is a projection
+
+For a photon moving along $+x$, write $p^\mu=(E/c,E/c,0,0)$ in inertial coordinates. An observer moving along $+x$ has $U^\mu=\gamma(c,v,0,0)$. Then $-p_\mu U^\mu=\gamma(1-\beta)E=E\sqrt{(1-\beta)/(1+\beta)}$. For $\beta=0.6$ the observer measures half the frequency. This Doppler factor follows from the dot product and remains a sound calculation even when coordinates in a later GR problem are unfamiliar.
 
 ## Redshift and clocks at rest
 
@@ -87,6 +111,19 @@ A photon emitted lower and received higher is redshifted with respect to the rec
 > [▶ Open the tool in your browser](../Assets/interactive/gr_clock.html) · [absolute link](file:///home/swastik/Documents/notes/Assets/interactive/gr_clock.html) · all tools and coverage: [[Interactive Tools]]
 
 <!-- interactive:end -->
+
+### Verify the redshift sign by a second route
+
+Static time translation supplies a Killing vector $K=\partial_t$. The conserved photon quantity is $-p\cdot K$. A stationary clock's four-velocity is proportional to $K$ with proportionality $1/N$ when $K$ is normalised at infinity. Therefore the measured energy is $(-p\cdot K)/N$. Take the ratio at emission and reception; the conserved numerator cancels and gives $N_{\rm em}/N_{\rm rec}$. This calculation requires stationary observers and a static time symmetry. Cosmological redshift uses a different pair of worldlines and the metric evolves. See [[GR06 FLRW Geometry and Cosmological Expansion]] for that derivation.
+
+> [!example] A stronger field with exact lapse · 🔵 Extra beyond
+> In Schwarzschild coordinates a static source at $r=4M$ has $N=\sqrt{1-2M/r}=1/\sqrt2$. A stationary receiver far away measures $0.707$ times the source frequency. The weak approximation $1-M/r=0.75$ shows a visible error at that compactness. An observer held at $4M$ needs non-gravitational support and is physically different from a falling observer passing the same radius.
+
+> [!pitfall] Separate the path, the signal and the clocks
+> A photon travels on a null curve and has zero proper time along that curve. The redshift compares local measurements of its frequency on two timelike paths. Using “time elapsed for the photon” would mix these distinct roles.
+
+> [!connection] Conventions carry through the next calculations
+> [[ED11 Relativistic Electrodynamics]] uses four-vectors in a flat metric. [[NP01 Scales Relativistic Kinematics and Thresholds]] takes norms with the opposite sign to keep $p^2=m^2$. In this GR branch the metric signature keeps timelike squared lengths negative. [[GR03 Geodesics Curvature and Geodesic Deviation]] uses that metric to evolve free trajectories.
 
 ## Map of this chapter
 

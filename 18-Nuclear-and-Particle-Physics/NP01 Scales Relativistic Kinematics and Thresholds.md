@@ -37,6 +37,16 @@ A nucleus has a size of order a few femtometres. Slow enough probes see its tota
 
 Use $c=\hbar=1$ in relativistic calculations. Thus energy, mass and momentum share units. When restoring distances $\hbar c\simeq197.33\,\mathrm{MeV\,fm}$. For instance, $q=200\,\mathrm{MeV}$ corresponds to $\hbar c/q=0.987\,\mathrm{fm}$, and $q=2\,\mathrm{GeV}$ to $0.0987\,\mathrm{fm}$. Use the spatial momentum transfer in an appropriate frame for that heuristic. In relativistic analyses the invariant $Q^2=-q^\mu q_\mu$ often characterises a spacelike probe.
 
+### Convert the scale estimate before plugging numbers in
+
+In ordinary units a plane wave with momentum $p$ has spatial phase $px/\hbar$. Two scattering centres separated by $d$ generally pick up a phase difference $\mathbf q\cdot\mathbf d/\hbar$. If $qd/\hbar\ll1$ all contributions add almost in phase and it is difficult to distinguish their locations. This is the reason for using $\hbar/q$ as the resolution scale rather than the full wavelength $h/q$. Details of the target, kinematics and instrumental acceptance determine how much information is recoverable near that scale.
+
+> [!example] Convert fm to a characteristic energy · 🔵 Extra beyond
+> A charge distribution with radius $R=4$ fm is beginning to be resolved when $qR/\hbar\sim1$, or $qc\sim197.33/4\simeq49.3$ MeV. For $qc=5$ MeV the dimensionless phase is near $0.10$ across one radius. For $qc=500$ MeV it is about $10$, so substantial cancellation is possible. [[NP04 Scattering Form Factors and Detectors]] turns this phase into a measurable form factor.
+
+> [!pitfall] Beam momentum and momentum transfer differ
+> A large beam momentum permits resolution. A nearly forward elastic scattering event can still exchange very little momentum. In high-energy analyses $Q^2$ and the spatial $|\mathbf q|^2$ coincide only when the energy transfer is negligible in the chosen frame.
+
 ## Keep four-momentum through the whole calculation
 
 <span class="scope-extra-book">extra · book</span> *Griffiths `3.1–3.5; Krane ch. 2; Avtar group.lorentz-group*
@@ -56,6 +66,21 @@ E_1=\frac{M^2+m_1^2-m_2^2}{2M},\qquad
 \frac{\sqrt{[M^2-(m_1+m_2)^2][M^2-(m_1-m_2)^2]}}{2M}.
 $$
 Real momenta and positive outgoing energies require $M\ge m_1+m_2$. The result determines whether phase space exists. Matrix elements and selection rules determine whether there is a nonzero rate.
+
+### Make a decay table in the parent rest frame
+
+The Källén expression can be written as $p_\star=\sqrt{\lambda(M^2,m_1^2,m_2^2)}/(2M)$, where $\lambda(x,y,z)=x^2+y^2+z^2-2xy-2xz-2yz$. It appears because $E_1^2-m_1^2$ is a difference of two terms that factors into physical and pseudothreshold pieces. Positive energies and conservation select $M\ge m_1+m_2$. A formal nonnegative square root at $M\le|m_1-m_2|$ would assign an unacceptable outgoing energy for that decay.
+
+> [!derivation] Derive the momentum without using the Källén formula as a lookup
+> With $P=(M,0)$ and $p_2=P-p_1$, the identity $p_2^2=M^2+m_1^2-2ME_1$ immediately gives $E_1$. Then $4M^2p_\star^2=(M^2+m_1^2-m_2^2)^2-4M^2m_1^2$. Factor the difference of squares as $[(M-m_1)^2-m_2^2][(M+m_1)^2-m_2^2]$. Multiplying the four linear factors in pairs gives the two bracketed factors stated above.
+
+> [!example] An asymmetric decay and its lab energies · 🔵 Extra beyond
+> A parent of mass $8$ decays to masses $3$ and $1$. In its rest frame $E_1=4.5$, $E_2=3.5$ and $p_\star=\sqrt{4.5^2-3^2}\simeq3.354$. If its lab speed is $0.6$, particle 1 emitted parallel to the boost has $E_{1,\max}=\gamma(E_1+\beta p_\star)\simeq8.14$. Emission directly backward gives $E_{1,\min}\simeq3.11$. The two-body momentum is fixed in the parent frame, while a detector can see a range of energies from differently oriented decays.
+
+The photon formula is the $m_1=m_2=0$ special case in any lab frame. Halve the angle and the mass can change even if the measured photon energies stay the same. If the errors are small, differentiating $M^2$ gives fractional variation $\delta M/M\simeq\tfrac12(\delta E_1/E_1+\delta E_2/E_2+\cot(\theta/2)\delta\theta)$. Collimated photon pairs amplify angular uncertainties.
+
+> [!intuition] A decay has a definite rest-frame scale and a variable lab view
+> A rotating pair of equal and opposite arrows has the same lengths in its own frame. Boost it and the forward arrow gains energy while the backward arrow loses energy. The four-vector sum retains the parent mass across every such view.
 
 ## Why colliders use opposing beams
 
@@ -87,6 +112,25 @@ Equal-mass beams with equal opposing momenta have $s=(2E_{\rm beam})^2$. A fixed
 > [▶ Open the tool in your browser](../Assets/interactive/np_threshold.html) · [absolute link](file:///home/swastik/Documents/notes/Assets/interactive/np_threshold.html) · all tools and coverage: [[Interactive Tools]]
 
 <!-- interactive:end -->
+
+### Recoil and threshold as an energy budget
+
+For a target at rest and a light projectile such as a photon, $s=m_b^2+2m_bE_\gamma$. At threshold for $\gamma+p\to p+\pi^0$, this gives $E_\gamma=m_\pi+m_\pi^2/(2m_p)\simeq144.69$ MeV using the rounded masses above. The $9.71$ MeV beyond the pion mass is recoil. The final products have zero *relative* velocity at threshold. They share a nonzero lab velocity because the initial photon brought momentum.
+
+For the proton beam example, the lab momentum near threshold is $p_a=\sqrt{K(K+2m_p)}$. With $K\simeq279.67$ MeV, $p_a\simeq776.6$ MeV and $E_a+m_p\simeq2156.2$ MeV. Their ratio gives centre-of-momentum speed about $0.360c$. In that frame every product can be at rest at threshold. Boosting back makes all products move together.
+
+> [!derivation] Recover a familiar nonrelativistic rule for endothermic reactions
+> Write the outgoing mass sum as $m_a+m_b+\Delta$ with $\Delta>0$. Then the exact expression is $K_{\rm th}=\Delta(1+m_a/m_b)+\Delta^2/(2m_b)$. To leading order in a small energy deficit, the first factor is the usual threshold-recoil correction. The full formula keeps the term quadratic in the deficit.
+
+> [!connection] Kinematics is only the first step
+> [[NP03 Nuclear Decay and Reaction Rates]] takes the allowed final states and asks how often transitions occur. [[QF06 Perturbation Theory and QED Scattering]] turns interaction amplitudes into rates with the same Lorentz-invariant phase space. [[Natural and Geometrised Units]] keeps the conversion between MeV, centimetres and femtometres explicit when needed.
+
+### Work from conservation first
+
+Before evaluating a threshold, check initial and final charges, baryon number if relevant, available energy and the specification of the target. If a proposed channel is kinematically permitted but violates an exact conserved charge, changing the beam energy cannot make it allowed. If the channel is permitted and reaction products leave at different angles, those angles reflect dynamics and phase space, not a failure of four-momentum conservation.
+
+> [!example]- A failed energy-only argument
+> A single photon in empty space cannot decay to an electron and positron even if its energy exceeds $2m_e$. The invariant of its initial four-vector is zero, and the final pair has invariant at least $2m_e$. Near a nucleus the nucleus can carry recoil, so the initial participants and total invariant have changed.
 
 ## Map of this chapter
 

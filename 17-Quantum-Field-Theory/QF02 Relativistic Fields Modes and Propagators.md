@@ -45,6 +45,16 @@ The canonical energy density for $J=0$ is $\frac12(\dot\phi^2+|\nabla\phi|^2+m^2
 > [!intuition] A shift to a different observer changes space and time derivatives together
 > Space and time derivatives appear with opposite signs because Minkowski spacetime uses an indefinite metric. Positivity of the free energy comes from the Legendre transform and has both derivative terms with plus signs.
 
+### Build the invariant one algebraic step at a time
+
+For a boost of speed $\beta$ along $x$, the derivatives in the new coordinates are $\partial_{t'}=\gamma(\partial_t+\beta\partial_x)$ and $\partial_{x'}=\gamma(\partial_x+\beta\partial_t)$ acting on the transformed scalar. The inverse transformation gives the plus signs. Squaring and subtracting cancels the mixed derivatives and uses $\gamma^2(1-\beta^2)=1$. Transverse derivatives are unchanged. Hence $\Box' \phi'(x')=\Box\phi(x)$ and the mass term already transforms as a scalar. A term with $\partial_t^2$ alone would not survive this check.
+
+> [!derivation] Work out dimensions before naming the constants
+> An inverse coordinate has dimension of energy when $\hbar=c=1$, so $[d^4x]=-4$. Unitless $S/\hbar$ fixes $[\mathcal L]=4$. The kinetic density gives $2+2[\phi]=4$. The mass term then gives $[m]=1$ and the source term $[J]=3$. A coefficient multiplying $\phi^4$ has mass dimension zero in four dimensions. In SI units a particle mass in the dispersion appears as $mc^2$, and $\omega^2=c^2k^2+(mc^2/\hbar)^2$ in frequency units.
+
+> [!intuition] The gap is a uniform oscillator's frequency
+> Put the whole scalar field at the same displaced value. There are no gradients to pull neighbouring regions against each other. For $m>0$ there is still restoring acceleration $-m^2\phi$. For $m=0$ a constant field can sit still at any value in this free model.
+
 ## Solve the field by solving its modes
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder §2.2–2.4; Schwartz ch. 3; Avtar Fourier transforms and Green functions*
@@ -64,6 +74,16 @@ A narrow packet moves approximately at $d\omega/dk=k/\omega$. A crest of a plane
 ![[fig_qf02_modes.png|680]]
 *The gap at zero momentum is $m$. The slope is the group speed. The massless line has slope one throughout.*
 
+### Derive the envelope speed from two waves
+
+In one dimension add two cosine waves with wavenumbers $k\pm\Delta k/2$ and frequencies $\omega\pm\Delta\omega/2$. The addition identity gives a rapid carrier $\cos(kx-\omega t)$ times a slow envelope $2\cos((\Delta k\,x-\Delta\omega\,t)/2)$. The carrier phase speed is $\omega/k$. The envelope speed is $\Delta\omega/\Delta k$ and tends to $\omega'(k)$. For a packet centred on $k_0$, expansion gives $\omega(k)=\omega_0+v_g(k-k_0)+\omega''(k_0)(k-k_0)^2/2+\cdots$. The first derivative translates the envelope. The quadratic term makes different constituents gradually slip and the packet spread.
+
+> [!derivation] Check how curvature in the dispersion controls spreading
+> For $\omega=\sqrt{k^2+m^2}$, differentiation yields $v_g=k/\omega$ and $\omega''=m^2/\omega^3$. For a Gaussian momentum amplitude $\exp[-(k-k_0)^2/(2s_k^2)]$ in a narrow-band approximation, the integrand acquires a quadratic phase $-it\,\omega''(k-k_0)^2/2$. Completing the Gaussian integral gives an amplitude envelope whose width parameter grows by $\sqrt{1+(t\,\omega''s_k^2)^2}$. The linear phase centres it at $v_gt$. This approximation assumes the cubic and higher phases are small across its bandwidth.
+
+> [!example] Separate translation and spreading · 🔵 Extra beyond
+> For $m=2, k_0=1.5$ use $\omega_0=2.5$, $v_g=0.6$ and $\omega''=0.256$ in consistent units. A band $s_k=0.25$ has a spreading parameter $t\omega''s_k^2=0.016t$. After $t=10$ the centre has moved six length units and the width factor is only $1.013$. A plane wave extends everywhere and by itself provides no test of signal speed.
+
 ## Restoring locality after Fourier decomposition
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder §2.2–2.4; Schwartz ch. 3; Avtar Fourier transforms and Green functions*
@@ -82,6 +102,27 @@ Fourier transform back in $\mathbf k$ to obtain $G_{\rm ret}(x-x')$. In $3+1$ di
 > [!example] A mode kicked at time zero · 🔵 Extra beyond
 > In scaled time choose $\omega=2$, an impulse of strength $3$, and zero pre-existing motion. The kick changes $\dot q$ from $0$ to $3$ and leaves $q$ continuous. The displacement is $q=\tfrac32\sin 2t$ for $t>0$. At $t=\pi/4$ it first reaches $1.5$, with zero instantaneous speed.
 
+### A step drive and the initial-value meaning of the retarded inverse
+
+A sustained source differs from a sudden impulse. Set $J(t)=J_0\theta(t)$ for one mode with no prior motion. Convolution gives $\int_0^t J_0\sin[\omega(t-t')]/\omega\,dt'=(J_0/\omega^2)(1-\cos\omega t)$. Thus the final equation is $\ddot q+\omega^2q=J_0$ for $t>0$. The applied force shifts the oscillator's equilibrium, and the initial state still determines the oscillation around it.
+
+> [!example] Follow the response through switch-on · 🔵 Extra beyond
+> For $\omega=2$ and $J_0=3$, $q(0)=\dot q(0)=0$. At $t=\pi/4$ the displacement is $0.75$ and $\dot q=1.5$. At $t=\pi/2$ the velocity vanishes and the displacement is $1.50$, twice the new equilibrium. Compare with the impulse in the previous example, which gives the same peak but reaches it sooner. In the massless zero-frequency limit the step response tends to $J_0t^2/2$ as an accelerated free coordinate should.
+
+> [!pitfall] A delta source does not make the coordinate jump
+> Integrating its equation across the source changes its velocity. A jump in the coordinate would introduce a derivative of a delta in the second derivative. The distribution counting is what distinguishes an impulse from a discontinuous initial condition.
+
+### Recover the simple causal picture in one spatial dimension
+
+For $m=0$ and $J=0$, introduce $r=x-t$ and $s=x+t$. Then $\partial_t^2-\partial_x^2=-4\partial_r\partial_s$. The general twice-differentiable solution is $F(r)+G(s)$. For initial height $f$ and velocity $g$, solving $F(x)+G(x)=f(x)$ and $-F'(x)+G'(x)=g(x)$ yields
+$$
+\phi(t,x)=\tfrac12[f(x-t)+f(x+t)]+\tfrac12\int_{x-t}^{x+t}g(z)\,dz .
+$$
+Only data in the interval bounded by the two backward light rays can enter. Lower-order mass terms modify how data inside the domain combine. The same principal part fixes the limiting speeds.
+
+> [!connection] The same transform and different eventual questions
+> The spatial transform is the one in [[Fourier and Laplace Transforms]]. The causal Green function answers how a field responds to a source. Quantum time ordering in [[QF04 Quantising the Free Scalar Field]] instead prepares a useful correlator for perturbation theory. Exam questions often change only the kernel while leaving the operator on the left side the same.
+
 ## Nonlinearity changes the modal story
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder §2.2–2.4; Schwartz ch. 3; Avtar Fourier transforms and Green functions*
@@ -99,6 +140,15 @@ Add $-\lambda\phi^4/4!$ to $\mathcal L$. Variation adds $+\lambda\phi^3/3!$ to t
 > [▶ Open the tool in your browser](../Assets/interactive/qf_modes.html) · [absolute link](file:///home/swastik/Documents/notes/Assets/interactive/qf_modes.html) · all tools and coverage: [[Interactive Tools]]
 
 <!-- interactive:end -->
+
+### Work through the first nonlinear correction
+
+For a spatially uniform $J=0$ mode with small coupling, start from $\phi=A\cos(mt)$ in $\lambda\phi^3/6$. The identity $\cos^3\vartheta=(3\cos\vartheta+\cos3\vartheta)/4$ gives a driving term $-(\lambda A^3/24)(3\cos mt+\cos3mt)$ for the correction. The third harmonic is off resonance. The fundamental piece is resonant because the unperturbed oscillator has exactly that frequency.
+
+To remove the secular term at this order, use $\phi\simeq A\cos(\Omega t)+\ldots$ and balance the fundamental coefficients. Then $m^2-\Omega^2+\lambda A^2/8=0$, so $\Omega\simeq m+\lambda A^2/(16m)$. A positive quartic stiffens the potential and raises the frequency. This perturbative check assumes $\lambda A^2\ll m^2$ and omits higher harmonics in the frequency estimate.
+
+> [!example]- Compute a small frequency shift
+> With $m=2$ and $\lambda A^2=0.16$ in consistent units, $\delta\Omega=0.005$, or $0.25\%$ of the original frequency. A timing measurement across many cycles can resolve this shift even when the waveform looks nearly sinusoidal.
 
 ## Map of this chapter
 

@@ -49,6 +49,18 @@ To derive the gamma factor, insert $1/(k^2+\Delta)^2=\int_0^\infty ds\,s e^{-s(k
 > [!example] A cutoff check · 🔵 Extra beyond
 > At $p=0$ the radial bubble integral with a cutoff is $(16\pi^2)^{-1}[\ln(1+\Lambda^2/m^2)+m^2/(\Lambda^2+m^2)-1]$. With $\Lambda/m=10$ the bracket is $3.625$. Differentiating for $\Lambda\gg m$ gives $2/\Lambda$, consistent with logarithmic scaling.
 
+### Carry a renormalised amplitude all the way through
+
+In the Euclidean scalar four-point vertex the tree term is $\lambda$. Write the three channel contributions as $-\lambda^2 I(P_i)/2$ in the effective-action vertex, with $P_i$ the momentum sum entering that channel and $I$ the bubble computed above. The minus sign follows from expanding the one-loop effective action's logarithm to second order in the background-dependent mass insertion. The local counterterm adds $+\delta\lambda$. At a common subtraction point $P_i=0$ define $\Gamma^{(4)}(0)=\lambda_R$. To this order, choose $\delta\lambda=(3/2)\lambda_R^2I(0)$ if the starting renormalised tree term is $\lambda_R$. Subtract and use $I(P)-I(0)=-(16\pi^2)^{-1}\int_0^1 dx\,\ln[1+x(1-x)P^2/m^2]$. The regulator cancels in the difference. The finite vertex increases logarithmically with the Euclidean scale at large $P^2$.
+
+> [!derivation] Check the low-momentum limit before trusting the logarithm
+> At $P^2\ll m^2$ expand $\ln(1+z)\simeq z$. The $x$ integral is $P^2/(6m^2)$ because $\int_0^1x(1-x)dx=1/6$. A local coupling fixes the constant piece. The next analytic term has two derivatives. This is the same power-series logic as matching a heavy field in [[QF09 Running Couplings and Effective Actions]].
+
+> [!example] Estimate the first finite correction · 🔵 Extra beyond
+> With $P^2/m^2=0.12$ in one channel and $\lambda_R=1$, the leading correction is $0.12/(192\pi^2)\simeq6.33\times10^{-5}$ in the Euclidean vertex. If all three channels are compared at identical scales their contributions add. This small correction assumes the loop expansion is reliable and uses the low-momentum expansion of the log.
+
+At one loop the scalar tadpole has no external momentum through the loop. Its divergent shift changes the mass but leaves the coefficient of $p^2$ alone at that order. At higher orders such as the two-loop sunset, momentum can pass through the graph and a field-strength counterterm is needed. A divergent subgraph must be subtracted before declaring the remaining outer integral a purely new local divergence.
+
 ## QED and different origins of divergences
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder chs. 6–7 and 10; Schwartz Part III*
@@ -63,6 +75,19 @@ Soft photon divergences come from low energy. Real emission below experimental r
 
 ![[fig_qf08_loop.png|650]]
 *The four-dimensional radial integrand of a scalar bubble tends to $1/k$ at high momentum, giving a logarithm.*
+
+### Read mass and residue from the same denominator
+
+For a convention $D(p)=i/[p^2-m_0^2-\Sigma(p^2)+i0]$, the physical pole satisfies $m_{\rm phys}^2=m_0^2+\Sigma(m_{\rm phys}^2)$. Expand around it to find denominator $(p^2-m_{\rm phys}^2)[1-\Sigma'(m_{\rm phys}^2)]+\cdots$. The residue is $Z=[1-\Sigma'(m_{\rm phys}^2)]^{-1}$. Alternative self-energy sign conventions change both formulas consistently. The residue measures how strongly a chosen field couples to the one-particle pole and enters LSZ. An on-shell field renormalisation fixes it to one for that chosen rescaled field.
+
+> [!intuition] Position, height and width are different fit questions
+> A detector spectrum may reveal where a peak sits, how steeply the inverse propagator changes and whether the state decays. These inform mass, residue and width respectively. A mass counterterm cannot generally fix the slope of a momentum-dependent self-energy.
+
+> [!pitfall] A subtracted loop is not usually zero
+> A renormalisation condition can force a loop correction to vanish at a reference point. Away from that point, the momentum dependence measures the shape the theory predicts. Compare renormalised parameters specified in the same scheme before comparing numbers.
+
+> [!connection] Why this matters in three tracks
+> [[QF06 Perturbation Theory and QED Scattering]] explains pole residues and unitarity. [[QF14 Radiative and Collider Calculations]] uses a finite magnetic form factor. [[NP08 The Standard Model in Measurements]] connects total widths to both visible and invisible channels.
 
 ## Map of this chapter
 

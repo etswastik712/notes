@@ -46,6 +46,23 @@ Hermiticity pairs creation and annihilation in a real field. Taking $\pi=\partia
 > [!example] Energy in two modes · 🔵 Extra beyond
 > Populate a mode of energy $2$ three times and a mode of energy $5$ once. Its excitation energy is $11$ and its free scalar particle count is $4$. The zero-point reference cancels when comparing with the same vacuum. This subtraction is separate from the gravitating vacuum energy question in [[GR04 Einstein Equation and the Newtonian Limit]].
 
+### Start with a box and count the modes before passing to an integral
+
+Take a cubic box of side $L$ with periodic boundaries and volume $V=L^3$. Each component of momentum is $2\pi n_i/L$ because $e^{ip_iL}=1$. A real scalar has the Fourier coefficients of its *classical shape* related by $\tilde\phi_{-\mathbf p}=\tilde\phi_{\mathbf p}^*$. For each pair $\pm\mathbf p$ this leaves a real cosine coordinate and a real sine coordinate. Each has a conjugate velocity. Two real oscillators can equally be described with travelling-mode ladder operators for $+\mathbf p$ and $-\mathbf p$. Those operators are independent. Hermiticity already connects the coefficients of $e^{-ipx}$ and $e^{ipx}$ for each momentum in the field expansion.
+
+> [!derivation] Normalisation controls the delta function
+> Replace $\int d^3p/(2\pi)^3$ by $V^{-1}\sum_{\mathbf p}$ and use $a^{\rm continuum}_{\mathbf p}\to\sqrt V\,a^{\rm box}_{\mathbf p}$. The field coefficients are $1/\sqrt{2VE_{\mathbf p}}$ and box oscillators obey $[a_{\mathbf p},a^\dagger_{\mathbf q}]=\delta_{\mathbf p\mathbf q}$. When you differentiate the field for $\pi$, contracting each $a$ against the corresponding $a^\dagger$ gives $i/(2V)$ times a momentum phase. The conjugate term has the same sign because both its time derivative and its commutator have reversed sign. Their sum is $(i/V)\sum_{\mathbf p}e^{i\mathbf p\cdot(\mathbf x-\mathbf y)}$, the periodic delta. Taking the large-box limit gives the stated continuum commutator.
+
+> [!intuition] Mode counting is a spectral version of changing coordinates
+> The box makes a table of discrete modes. The continuum limit makes the table dense. What changes is the normalisation of each tabulated state, because nearby momentum bins become small. Integrals and delta functions keep the total probabilities fixed.
+
+### One number state is still spread over field values
+
+The number operator $N=a^\dagger a$ and the coordinate operator $q$ fail to commute. In a state $|n\rangle$, the cross terms $a^2$ and $(a^\dagger)^2$ move to orthogonal states, so $\langle q^2\rangle=(2n+1)/(2\omega)$. Meanwhile $\langle q\rangle=0$ for all number eigenstates. A Gaussian vacuum is spread over field amplitudes even though it has zero excitations. A coherent state $a|\alpha\rangle=\alpha|\alpha\rangle$ instead gives an oscillating mean $\langle q(t)\rangle=\sqrt{2/\omega}\operatorname{Re}(\alpha e^{-i\omega t})$. Its mean energy above the vacuum is $\omega|\alpha|^2$ and its occupancy has a Poisson distribution.
+
+> [!example] Compare a one-quantum state and a classical-looking mode · 🔵 Extra beyond
+> For $\omega=2$ the state $|1\rangle$ and the coherent state with $\alpha=1$ both have mean excitation energy $2$. The number state has $\langle q(t)\rangle=0$ and coordinate variance $3/4$. The coherent state has $\langle q(t)\rangle=\cos(2t)$, variance $1/4$, and fluctuating occupation. Equal energy expectation is compatible with different means and fluctuations.
+
 ## What does each two-point function compute?
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder §2.3–2.4; Schwartz chs. 2, 6*
@@ -72,6 +89,16 @@ Time ordering instead gives $\langle0|T\phi(x)\phi(y)|0\rangle=\theta(x^0-y^0)W(
 > [▶ Open the tool in your browser](../Assets/interactive/qf_modes.html) · [absolute link](file:///home/swastik/Documents/notes/Assets/interactive/qf_modes.html) · all tools and coverage: [[Interactive Tools]]
 
 <!-- interactive:end -->
+
+### Get time ordering from the contour rather than memorising the prescription
+
+For one spatial momentum define $I(t)=\int dp^0\,i e^{-ip^0t}/[2\pi((p^0)^2-E^2+i0)]$. For $t>0$, the factor decays in the lower half plane, and the contour closes clockwise around the displaced $+E$ pole. The clockwise sign cancels the $i$ in the integrand after taking the residue. Thus $I(t)=e^{-iEt}/(2E)$. For $t<0$, close above instead and get $e^{iEt}/(2E)$ from the displaced $-E$ pole. These are the two time-ordered pieces. Multiplying the Fourier kernel by $p^2-m^2$ diagnoses the contact source in its differential equation, with an overall sign or $i$ determined by the stated kernel convention.
+
+> [!pitfall] Two distinct statements about spacelike points
+> Microcausality demands zero commutator at spacelike separation. Correlation of vacuum fluctuations between spacelike points is compatible with that demand. A measurement correlation and the controllable change produced by a source are different quantities.
+
+> [!connection] Keep using the same oscillator toolbox
+> The one-mode results are the ones in [[QM05 The Harmonic Oscillator]] and [[QM06 The Oscillator Toolbox]]. [[QF06 Perturbation Theory and QED Scattering]] interprets the Feynman two-point function as a contraction. [[QF07 Path Integrals and Semiclassical Physics]] derives the same free correlations from a Gaussian source integral.
 
 ## Map of this chapter
 

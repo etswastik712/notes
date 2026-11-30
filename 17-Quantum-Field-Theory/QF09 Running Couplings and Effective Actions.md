@@ -50,6 +50,16 @@ In $d=4-\epsilon$, the scalar one-loop flow adds $-\epsilon\lambda$. Its nontriv
 > [!intuition] Lower resolution keeps the parameters you can still measure
 > A microscope with a coarser setting cannot determine every microscopic detail. Some changes in the microscopic model survive coarse-graining and affect large structures. Others only affect small corrections.
 
+### Compute how two perturbations compete
+
+For a Gaussian scalar in four dimensions $[\phi]=1$. A mass-squared term has $y=4-2=2$, a quartic is marginal at the classical level, and $\phi^6$ has $y=-2$. Under a coarse-graining step $x\to b x$, dimensionless coefficients in the linearised flow multiply by $b^y$. A mass defect therefore grows by $4$ for $b=2$, while a small sextic coupling shrinks to $1/4$ of its previous value. The identification depends on the fixed point and definitions, because interacting fixed points include anomalous dimensions.
+
+> [!derivation] Check the two fixed points in $4-\epsilon$
+> Write $\beta=-\epsilon\lambda+A\lambda^2$ with $A=3/(16\pi^2)$. At $\lambda=0$ the slope is $-\epsilon$. At $\lambda_\star=\epsilon/A$ it is $+\epsilon$. Solve $d(\delta\lambda)/d\ln\mu=\beta'(\lambda_\star)\delta\lambda$ to get $(\mu/\mu_0)^{\beta'}$. As $\mu$ decreases, positive slope attracts in this coupling direction. Other perturbations, especially the mass direction, may still be relevant and must be tuned. RG stability refers to flow direction and to a particular perturbation.
+
+> [!pitfall] Two sign conventions are used in the same discussion
+> $\mu$ increases toward shorter distances, while $b$ increases toward longer distances. If a deviation grows with $b$, it shrinks as $\mu$ increases. Before deciding whether a fixed point attracts, specify the direction along which you integrate.
+
 ## Matching, local operators and the 1PI action
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder chs. 11–13, 18; Schwartz on RG and EFT*
@@ -76,6 +86,21 @@ The operator product expansion writes a short-distance product as $\mathcal O_A(
 > [▶ Open the tool in your browser](../Assets/interactive/qf_colour_running.html) · [absolute link](file:///home/swastik/Documents/notes/Assets/interactive/qf_colour_running.html) · all tools and coverage: [[Interactive Tools]]
 
 <!-- interactive:end -->
+
+### Derive a one-loop effective potential for a constant background
+
+Start with a real scalar and classical potential $V_0(\phi)=m^2\phi^2/2+\lambda\phi^4/4!$. Write $\phi=\varphi+\eta$ where $\varphi$ is constant. The quadratic fluctuation operator has effective mass $M^2(\varphi)=m^2+\lambda\varphi^2/2$. In the stable regime $M^2>0$, the one-loop contribution per volume is $\frac12\int d^d k/(2\pi)^d\ln[k^2+M^2(\varphi)]$, plus counterterms and a choice of constant vacuum offset. Differentiate with respect to $M^2$ to get the simpler tadpole integral $\frac12\int 1/(k^2+M^2)$. In dimensional regularisation the derivative after $\overline{\mathrm{MS}}$ subtraction is $M^2[\ln(M^2/\mu^2)-1]/(32\pi^2)$. Integrate back to obtain
+$$
+V_1(\varphi)=\frac{M^4(\varphi)}{64\pi^2}
+\left[\ln\!\left(\frac{M^2(\varphi)}{\mu^2}\right)-\frac32\right]
+$$
+up to the constant and tree parameters in the same scheme. The log can generate shape that is absent at tree level. In the Coleman–Weinberg mechanism, one balances tree and loop contributions with consistent coupling counting, so the loop term can help set a symmetry-breaking scale. A full scalar-QED calculation must include the gauge sector and a specified gauge and scheme. When the logarithm is large, RG improvement is needed before trusting the fixed-order potential.
+
+> [!example] Track a scale choice in a stable scalar background · 🔵 Extra beyond
+> At one background value with $M^2=4\mu^2$, its one-loop bracket is $\ln4-1.5\simeq-0.114$. Choosing $\mu=M$ changes the explicit bracket to $-1.5$, and the running tree parameters change as well. Compare full, consistently run predictions instead of interpreting this isolated one-loop term as a scale-independent energy shift.
+
+> [!connection] What to carry between chapters
+> Use [[QF08 Loop Corrections and Renormalisation]] for the regulated tadpole and bubble logic. [[QF11 QCD and Colour Dynamics]] applies running in a gauge theory. [[NP07 Weak Interactions Mixing and Neutrinos]] uses the heavy-propagator expansion to recover Fermi theory.
 
 ## Map of this chapter
 

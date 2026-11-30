@@ -37,6 +37,15 @@ A particle position $q(t)$ selects one configuration at a given time. A string d
 
 The [[Classical Field Configuration]] at time $t$ is $u(\cdot,t)$. A history is a family of configurations. Classical initial data for a second-order equation are $u(\cdot,t_0)$ and $\dot u(\cdot,t_0)$, plus the spatial boundary conditions when there is an edge. Prescribing the field at the two temporal endpoints in a variational derivation restricts the comparison histories. To predict the future, use initial data and the resulting equation.
 
+### Photograph versus two photographs
+
+For one bead, its configuration $u$ picks out a point on a line. Its initial state also requires $\dot u$. For three beads the configuration is $(u_1,u_2,u_3)$ and three velocities are still needed. For a string, the index becomes a position and the list becomes a function. The distinction between configuration and initial data survives this limit.
+
+> [!intuition] An instant of motion can hide in a flat photograph
+> A plucked string passing through equilibrium looks flat in a snapshot. The same shape occurs for an undisturbed string. A second snapshot a moment later tells you which one was moving. These are different initial states even when their instantaneous configurations agree.
+
+An action assigns a number to an entire history $u(x,t)$. When we change the history by $\epsilon h(x,t)$, $h$ is a variation in the candidate histories. There is a distinct physical operation after deriving the equation. Put in measured initial heights and velocities and evolve the field. This is why fixed comparisons at two times in the derivation can lead to equations used with data at a single time.
+
 ## From a chain to an action density
 
 <span class="scope-extra-book">extra · book</span> *Franklin §3.1–3.2; Avtar var.several-independent-variables*
@@ -65,6 +74,18 @@ A plane wave $u_j\propto e^{i(kja-\omega t)}$ in the exact discrete equation yie
 > [!example] Two wavelengths on the same chain · 🔵 Extra beyond
 > Set $a=0.10\,\mathrm m$, $T=20\,\mathrm N$ and $\rho=0.050\,\mathrm{kg\,m^{-1}}$. Then $c_s=\sqrt{T/\rho}=20\,\mathrm{m\,s^{-1}}$. At $\lambda=2.0\,\mathrm m$, $ka=\pi/10$ and the exact frequency is $9.96\,\mathrm{Hz}$ versus $10.0\,\mathrm{Hz}$ in the continuum. At $\lambda=0.40\,\mathrm m$, $ka=\pi/2$ and the frequencies are $45.0$ and $50.0\,\mathrm{Hz}$. Use the ratio $2\sin(ka/2)/(ka)$ to see the error without units.
 
+### Where the discrete stiffness comes from
+
+A taut segment with horizontal length $a$ and height difference $\Delta u$ has length $\sqrt{a^2+(\Delta u)^2}$. The increase over $a$ is $(\Delta u)^2/(2a)+O((\Delta u)^4/a^3)$. Work against tension is $T$ times this increase, which gives $K=T/a$. This is the stiffness seen by transverse displacements around a taut configuration. As we refine the same physical string, the mass per bead decreases, while the effective stiffness of each shorter segment increases.
+
+> [!derivation] Differentiate the chain Lagrangian one bead at a time
+> The terms containing $u_j$ are $-K(u_{j+1}-u_j)^2/2$ and $-K(u_j-u_{j-1})^2/2$. Differentiating gives $+K(u_{j+1}-u_j)-K(u_j-u_{j-1})$. The derivative of the momentum is $m_b\ddot u_j$. Insert $m_b=\rho a$ and $K=T/a$. The result for $\ddot u_j$ contains $(u_{j+1}-2u_j+u_{j-1})/a^2$. In the Taylor series the odd terms cancel and the two second-order contributions add. The next error in the second difference is $a^2u_{xxxx}/12$.
+
+> [!pitfall] Small slope and long wavelength answer different questions
+> Small slope justifies the geometric energy expansion. Long wavelength justifies replacing neighbouring differences by derivatives. An extremely small amplitude wave can still vary so fast across one spacing that the continuum equation is inaccurate.
+
+Expanding the frequency ratio gives $2\sin(ka/2)/(ka)=1-(ka)^2/24+O((ka)^4)$. For about one-percent frequency accuracy this suggests $ka\lesssim0.49$, or $\lambda/a\gtrsim 13$. Phase error also accumulates over multiple periods, so a timing experiment may require a tighter tolerance than a frequency comparison.
+
 ## Vary the field and retain the boundary term
 
 <span class="scope-extra-book">extra · book</span> *Franklin §3.1–3.2; Avtar var.several-independent-variables*
@@ -92,6 +113,18 @@ Independent variations give $\partial_\mu\Pi_a^\mu=\partial \mathcal L/\partial\
 
 > [!pitfall] Stationarity selects an equation
 > The kinetic-minus-potential action can be a saddle. Test both signs by varying the same string history first very rapidly in time and then very rapidly in space. The two gradient terms enter its second variation with opposite signs. Adding a divergence keeps the interior equation and can change the boundary term.
+
+### Change the end and keep the same PDE
+
+Dirichlet data specify the end value, as on an ideal pin. Its gradient may be nonzero and the support then supplies a force. A free endpoint gives Neumann data $u_x=0$ in this model. The absence of gradient fixes the transverse force while the endpoint may move. An end spring is a third possibility.
+
+> [!derivation] Attach a spring to one endpoint
+> Pin the left end and add $-k_e u(\ell,t)^2/2$ to the Lagrangian. Its variation is $-k_eu(\ell,t)h(\ell,t)$. Combine with the bulk surface term $-Tu_x(\ell,t)h(\ell,t)$. Since $h$ is now arbitrary there, the right-end equation is $Tu_x+k_eu=0$. Both terms have the dimensions of force. $k_e=0$ gives the free endpoint. At large $k_e$, bounded force drives the end displacement toward zero. This is a Robin condition.
+
+Insert $u=A\sin(kx)\cos(\omega t)$ to find $Tk\cos(k\ell)+k_e\sin(k\ell)=0$. With a free right end the fundamental has $k\ell=\pi/2$. With both ends pinned it has $k\ell=\pi$. For $\ell=2$ m and $c_s=20$ m/s these are $2.5$ and $5.0$ Hz. This frequency difference diagnoses the boundary even when the material is identical.
+
+> [!intuition] An echo carries boundary information
+> At a pin, the reflected disturbance has the opposite sign so the outgoing and incoming heights cancel. At an ideal free end, the slopes cancel and the displacements add. Repeated reflections of the pulse select different standing waves.
 
 ## Hamiltonian and energy transport
 
@@ -122,6 +155,34 @@ Use the wave equation to find $\partial_t\mathcal H=\rho u_tu_{tt}+Tu_xu_{xt}=\p
 > [▶ Open the tool in your browser](../Assets/interactive/qf_chain.html) · [absolute link](file:///home/swastik/Documents/notes/Assets/interactive/qf_chain.html) · all tools and coverage: [[Interactive Tools]]
 
 <!-- interactive:end -->
+
+## Turn the field into a ladder of classical modes
+
+<span class="scope-extra-book">extra · book</span> *Peskin–Schroeder §2.3; Avtar Fourier series and Parseval*
+
+With fixed ends choose $f_n=\sqrt{2/\ell}\sin(n\pi x/\ell)$ and $u=\sum_nq_n(t)f_n(x)$. Orthogonality gives $\int f_n f_m dx=\delta_{nm}$. To compute the potential term, integrate $\int f_n'f_m'dx$ by parts. The endpoint term vanishes because $f_n$ vanishes there. Since $-f_m''=k_m^2 f_m$, the remaining integral is $k_m^2\delta_{nm}$. Thus
+$$
+L=\sum_n \frac{\rho}{2}(\dot q_n^2-\omega_n^2q_n^2),\qquad
+H=\sum_n \frac{\rho}{2}(\dot q_n^2+\omega_n^2q_n^2),\qquad
+\omega_n=c_s k_n.
+$$
+The same modes diagonalise both quadratic forms. With $Q_n=\sqrt{\rho}\,q_n$, the oscillator mass in the algebra is one. The apparently complicated field may have completely independent mode energies.
+
+> [!example] Project, evolve and measure · 🔵 Extra beyond
+> Release the two-metre string from rest with $u(x,0)=0.010\sin(\pi x/2)+0.005\sin(\pi x)$ in metres. Orthogonality picks just $n=1,2$. Multiply the shapes by $\cos(10\pi t)$ and $\cos(20\pi t)$. The midpoint pickup records only $5$ Hz because it sits at a node of the second mode. A pickup at $x=0.5$ m sees both, with amplitudes $7.07$ and $5.00$ mm. The second mode has doubled wavenumber and half the height, giving equal modal energies because each energy scales as $A_n^2 k_n^2$.
+
+> [!connection] Follow the same algebra from mechanics to quantum mechanics
+> [[CM06 Small Oscillations and Normal Modes]] diagonalises finitely many coupled coordinates. This sine expansion does the same for the string. [[QF02 Relativistic Fields Modes and Propagators]] replaces the discrete mode label by an unbounded one, and [[QF04 Quantising the Free Scalar Field]] then uses the [[QM05 The Harmonic Oscillator|QM oscillator algebra]] for each mode.
+
+> [!pitfall] The units of a modal coordinate depend on the chosen basis
+> Here $f_n$ has units $\mathrm{m^{-1/2}}$ and $q_n$ has units $\mathrm{m^{3/2}}$. Thus $\rho\dot q_n^2$ has energy units. Using dimensionless sines moves the norm into the oscillator's effective mass instead.
+
+### Work through an energy check before moving on
+
+For a right-going sinusoid $u=A\cos(kx-\omega t)$, $u_t=\omega A\sin(kx-\omega t)$ and $u_x=-kA\sin(kx-\omega t)$. Consequently $J=T\omega k A^2\sin^2(kx-\omega t)\ge0$. Its time average at a point is $T\omega k A^2/2$. The mean energy density is $\rho\omega^2A^2/2$ because $Tk^2=\rho\omega^2$. Their ratio is $\omega/k=c_s$. That checks the sign, units and transport interpretation simultaneously.
+
+> [!example]- Derive the mode energies with dimensionless sines
+> For $u=A_n\sin(k_nx)\cos\omega_nt$, choose $t=0$ so $\dot u=0$. Then $H=(T/2)A_n^2k_n^2\int_0^\ell\cos^2k_nx\,dx=T A_n^2k_n^2\ell/4$. For the two modes in the pickup example, both energies are $2.47$ mJ and their sum is $4.93$ mJ. The cross term integrates to zero even though the displacements add point by point.
 
 ## Map of this chapter
 

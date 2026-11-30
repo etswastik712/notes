@@ -40,6 +40,26 @@ For proton number $Z$, neutron number $N$, and $A=Z+N$, nuclear binding is $B=(Z
 
 The approximate radii $R=r_0A^{1/3}$ with $r_0\simeq1.2\,\mathrm{fm}$ imply nearly constant interior density. For a uniform sphere $R$ is its outer radius, and $r_{\rm rms}=\sqrt{3/5}R$ by radial integration. Real charge densities are diffuse. The short-range effective interaction among colour-neutral nucleons and quantum saturation motivate bulk models. Low-energy nuclear forces depend on spin and isospin and include tensor and many-body components. The deuteron is predominantly an $S$ wave with a smaller $D$ component indicating tensor coupling.
 
+### Work from atomic masses to a separation energy
+
+The one-neutron separation energy compares $M(Z,N-1)+m_n$ with $M(Z,N)$ at fixed $Z$. The electron count is the same for the atomic parents, so the electron rest-mass bookkeeping is particularly simple. A proton separation energy using atomic masses adds a neutral hydrogen mass instead, so the atom on the product side has the same total electron count as the initial atom. Leaving an excited daughter raises the threshold by its excitation energy. A binding energy quoted per particle cannot reveal this feature without differences between neighbouring masses.
+
+> [!example] A marginal binding estimate with rounded inputs · 🔵 Extra beyond
+> Using $M({}^{12}\mathrm C)=12\,\mathrm u$, $M({}^{13}\mathrm C)\simeq13.003355\,\mathrm u$, and $m_n\simeq1.008665\,\mathrm u$, the final minus initial mass for neutron removal from carbon-13 is $0.005310\,\mathrm u$. Multiply by $931.494\,\mathrm{MeV/u}$ to get $S_n\simeq4.946\,\mathrm{MeV}$. An excited carbon-12 daughter would require more. In capture by ground-state carbon-12 the same mass difference appears as released energy, less any recoil.
+
+### Infer saturation from a radius model
+
+For a uniform spherical density normalise $4\pi\rho_0 R^3/3=A$. If $R=r_0A^{1/3}$ then $\rho_0=3/(4\pi r_0^3)$. With $r_0=1.2$ fm this crude density is $0.138$ nucleons per $\mathrm{fm^3}$. The radial mean square is
+$$
+\langle r^2\rangle
+=\frac{\int_0^R4\pi r^4\rho_0\,dr}{\int_0^R4\pi r^2\rho_0\,dr}
+=\frac35R^2.
+$$
+A measured rms charge radius and a sharp support radius describe different things. Real nuclei need a density that varies near the surface and may be deformed. Electrons respond to charge, and hadronic measurements can help constrain neutron distributions.
+
+> [!intuition] A diffuse edge changes one radius more than another
+> A little charge far from the centre matters strongly to an average weighted by $r^2$. Two distributions can enclose nearly the same charge inside one nominal radius while having different rms radii.
+
 ## Liquid-drop and Fermi-gas estimates
 
 <span class="scope-extra-book">extra · book</span> *Krane `3.1–3.4 and chs. 4–5; Martin & Shaw, nuclear models*
@@ -58,6 +78,16 @@ At fixed $A$, ignore pairing and replace $Z(Z-1)$ with $Z^2$. Maximising $B$ giv
 
 ![[fig_np02_binding.png|680]]
 *The semi-empirical terms produce a broad maximum in binding per nucleon. The curves evaluate a model, with shell and pairing corrections omitted here.*
+
+### Show where two bulk powers come from
+
+For a sphere of radius $R$, charge $Z e$ and constant charge density, assemble thin shells. At intermediate radius $r$, the enclosed charge is $Q(r)=Ze(r/R)^3$ and the differential charge is $dQ=3Ze\,r^2\,dr/R^3$. Bringing the next shell to $r$ contributes $Q(r)dQ/(4\pi\epsilon_0 r)$. Integrate $r^4$ to obtain $U_C=3(Ze)^2/(20\pi\epsilon_0 R)$. Dividing by charge pairs suggests using $Z(Z-1)$ in a fit to exclude self-energy. Inserting $R\propto A^{1/3}$ gives the Coulomb scaling. The surface term scales with $4\pi R^2$, so per nucleon its correction decreases as $A^{-1/3}$.
+
+> [!derivation] Expand the Fermi-gas asymmetry explicitly
+> At fixed density set $N=(A/2)(1+\delta_a)$ and $Z=(A/2)(1-\delta_a)$. For either species the zero-temperature particle density fixes $k_F^3\propto n$, and mean kinetic energy per particle scales as $k_F^2$. Thus the summed kinetic term contains $(1+\delta_a)^{5/3}+(1-\delta_a)^{5/3}=2+(10/9)\delta_a^2+O(\delta_a^4)$. Multiplying by $A$ gives a leading penalty proportional to $(N-Z)^2/A$. It costs energy to make one species climb higher into its own Fermi sea. The fitted symmetry energy also contains interaction effects.
+
+> [!example] Why a smooth optimum can hide pairing · 🔵 Extra beyond
+> At $A=120$ compare trial isobars $Z=50$ and $Z=51$ using only $a_cZ^2/A^{1/3}+a_a(A-2Z)^2/A$. Their difference is $\Delta E=a_c(51^2-50^2)/120^{1/3}+a_a(18^2-20^2)/120\simeq-0.01\,\mathrm{MeV}$ with the adopted coefficients, nearly flat at the optimum. The real mass comparison needs pairing and mass differences. An even–even nucleus receives extra pairing binding, while the neighbouring odd–odd one can lose it.
 
 ## Shells, spin–orbit splitting and collective evidence
 
@@ -86,6 +116,19 @@ A rotational band of a simple even–even deformed rotor has $E_J-E_0=\hbar^2J(J
 > [▶ Open the tool in your browser](../Assets/interactive/np_form_factor.html) · [absolute link](file:///home/swastik/Documents/notes/Assets/interactive/np_form_factor.html) · all tools and coverage: [[Interactive Tools]]
 
 <!-- interactive:end -->
+
+### Solve a shell assignment instead of memorising it
+
+In a $d$ orbital, $\ell=2$, so $\mathbf L\cdot\mathbf S/\hbar^2$ gives $+1$ for $j=5/2$ and $-3/2$ for $j=3/2$. If the effective spin–orbit Hamiltonian contributes $-A_{\rm so}\mathbf L\cdot\mathbf S/\hbar^2$ with $A_{\rm so}>0$, the $5/2$ level is lower by $2.5A_{\rm so}$. It fits six identical nucleons while the upper level fits four. Parity of a single orbital is $(-1)^\ell$, so both are positive-parity levels despite the different $j$. Two identical valence nucleons can couple to several total $J$ values subject to exchange symmetry, and a paired ground state often selects zero.
+
+> [!pitfall] “Odd nucleon gives the spin” is a model estimate
+> It works most directly near a closed even core with limited mixing. Residual interactions, deformation and configuration mixing can change the ground state. Compare measured spectra, transition strengths and separation energies to decide which model assumptions are adequate.
+
+> [!connection] Cross-check using two different kinds of evidence
+> [[QM15 Angular Momentum Addition and Identical Particles]] explains the allowed occupancy and addition of the individual $j$ values. [[NP04 Scattering Form Factors and Detectors]] extracts a radius from elastic scattering. [[NP09 Nuclear Reactions Spectroscopy and Astrophysics]] uses level widths and multipole strengths to test the shell or collective interpretation.
+
+> [!example]- Compare two low-lying spectra
+> Suppose both nuclei have a first $2^+$ at $0.12$ MeV. The first has a $4^+$ at $0.40$ MeV, close to the rotor value $(10/3)(0.12)$. The second has a $4^+$ near $0.24$ MeV, compatible with a two-phonon energy. Energies alone do not establish either model. Look for the other predicted members, characteristic electromagnetic transition strengths, and evidence for a deformed mean charge distribution before deciding.
 
 ## Map of this chapter
 

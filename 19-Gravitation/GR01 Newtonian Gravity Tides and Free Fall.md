@@ -37,6 +37,16 @@ Drop two balls side by side from a short distance above Earth. Relative to the f
 
 In Newtonian notation a particle feels $m_g\mathbf g$ and responds with $m_i\mathbf a$. If $m_g/m_i$ is universal, choose units in which it is one and both masses fall with $\mathbf a=\mathbf g$, independent of composition within the test-body approximation. The weak equivalence principle concerns universal free fall. The Einstein equivalence principle adds that local non-gravitational physics in a freely falling frame has its special-relativistic form. Here local means a small enough spacetime region that tidal corrections are negligible for the measurement in question.
 
+### The scale of the free-fall claim
+
+An ideal accelerometer measures the non-gravitational force per unit inertial mass acting to keep its parts together. On the floor, the restoring force is nonzero. When the laboratory and instrument are released together, their common gravitational acceleration disappears from this relative reading. The approximation uses a small test body, negligible self-gravity, and brief times or small regions over which gradients cannot noticeably separate its parts.
+
+> [!intuition] Compare riding a lift and spanning an entire planet
+> A tiny falling lift can compare its own clock, accelerometer and ruler. It cannot remove differences between free fall on opposite sides of Earth. “Local” measures the range of the apparatus relative to the scale on which the gravitational field varies.
+
+> [!example] What each reading means · 🔵 Extra beyond
+> Hold a $0.20\,\mathrm{kg}$ accelerometer near Earth's surface. A stand supplies $1.96\,\mathrm N$ of upward force. Release it in vacuum. Its Newtonian downward acceleration is still $9.81\,\mathrm{m\,s^{-2}}$, but its accelerometer reading changes from about $9.81$ to about zero. This translates directly to the proper acceleration distinction in GR. Its own worldline can be geodesic even as nearby free bodies drift relative to it.
+
 ## Potential, flux and spherical symmetry
 
 <span class="scope-extra-book">extra · book</span> *Schutz §8.4; Carroll §4; Avtar vector calculus*
@@ -55,6 +65,20 @@ Dimensions agree because $\Phi$ is energy per mass in $\mathrm{m^2\,s^{-2}}$. It
 
 > [!intuition] A flux integral counts enclosed source
 > Outside a spherical source, each larger sphere collects exactly the same total inward flux through more area. This is the origin of $r^{-2}$. In a uniform sphere, the enclosed mass grows as $r^3$ and wins over the growing area, so the field increases linearly toward the surface.
+
+### Integrate inward to get the continuous potential
+
+Inside a uniform spherical body $\partial_r\Phi=GM r/R^3$. Integrate between $R$ and $r$ instead of inventing a separate zero of potential. Since $\Phi(R)=-GM/R$,
+$$
+\Phi(r)=-\frac{GM}{2R}\left(3-\frac{r^2}{R^2}\right),\qquad r\le R .
+$$
+The interior and exterior values and first derivatives agree at $R$. Their second derivatives need not, because the density jumps there in this model. The Poisson equation holds in each region. There is no surface delta because the first derivative is continuous.
+
+> [!derivation] Check the local differential equation at the centre
+> In spherical symmetry $\nabla^2\Phi=r^{-2}\partial_r(r^2\partial_r\Phi)$. For the interior, $r^2\partial_r\Phi=GM r^3/R^3$, hence $\nabla^2\Phi=3GM/R^3=4\pi G\rho$. At $r=0$ the limit is finite. Outside, $r^2\partial_r\Phi=GM$ is constant and the Laplacian vanishes.
+
+> [!example] Energy and local acceleration in the same model · 🔵 Extra beyond
+> Using $GM/R=gR$ for the adopted Earth model, the surface-to-centre potential difference in magnitude is $GM/(2R)=3.13\times10^7\,\mathrm{J\,kg^{-1}}$. The acceleration *at* the centre is zero. A potential difference integrates the field along a path, so these two facts are compatible.
 
 ## Differentiate the field to find tides
 
@@ -80,6 +104,23 @@ Apply it to $\mathbf n$ and to two perpendicular vectors. The radial eigenvalue 
 > [!example] A two-kilometre-altitude check in a toy uniform Earth · 🔵 Extra beyond
 > At $r=R/2$ inside this model, the field magnitude is $4.905\,\mathrm{m\,s^{-2}}$. For a radial distance change of $2.0\,\mathrm{km}$, the field magnitude rises by $g\Delta r/R=3.08\times10^{-3}\,\mathrm{m\,s^{-2}}$. Just above the surface the field magnitude instead falls at slope $-2g/R$. The model joins continuously at the surface, where its idealised density jumps.
 
+### Derive the point-mass matrix and test its approximation
+
+Differentiate $\Phi=-GM/r$. First $\partial_i\Phi=GM x_i/r^3$. Now $\partial_j x_i=\delta_{ij}$ and $\partial_j(r^{-3})=-3x_j/r^5$, so $\partial_i\partial_j\Phi=(GM/r^3)(\delta_{ij}-3n_i n_j)$. Introduce a local axis along $\mathbf n$ and two perpendicular axes. In that basis $\mathcal T=(GM/r^3)\operatorname{diag}(2,-1,-1)$. An arbitrary offset decomposes into radial and transverse pieces, which are independently stretched or compressed to first order.
+
+> [!intuition] A tiny square changes shape before its area tells you much
+> Think of three small rods in mutually perpendicular directions. The radial rod stretches twice as fast, in its initial relative acceleration per length, as either tangential rod contracts. The trace therefore vanishes outside the source. Its zero value encodes the summed change, while the distorted shape exposes individual tidal eigenvalues.
+
+> [!derivation] Compare with an exact finite-baseline difference
+> For a radial offset $h$, let the positive direction point outward. The exact relative acceleration is $GM(1/r^2-1/(r+h)^2)$. Set $x=h/r$ and expand $(1+x)^{-2}=1-2x+3x^2+\cdots$. The relative acceleration is $(GM/r^2)(2h/r-3h^2/r^2+\cdots)$. The omitted term is small when $h/r\ll 1$. At $h=10$ m near Earth the first correction is about $2.4$ parts per million of the linear tidal term. At planetary scales, the linear approximation no longer tracks the exact field.
+
+### Apply the result to a second physical setting
+
+A distant source pulls on both Earth and its oceans. For a far point mass $M_s$ at distance $D$, its common acceleration is $GM_s/D^2$, but its tidal coefficient is $GM_s/D^3$. This extra inverse distance changes how the Moon and Sun compare. Using rounded mass and distance ratios $M_{\rm Sun}/M_{\rm Moon}\simeq2.71\times10^7$ and $D_{\rm Sun}/D_{\rm Moon}\simeq389$, the ratio of solar to lunar tidal coefficients is about $0.46$. This is an illustrative static gradient comparison. Real ocean tides also depend on Earth rotation, coastlines and fluid response.
+
+> [!connection] A tide is the bridge shared by this and the geometry chapter
+> Near the surface, normal forces and Newtonian acceleration are distinct. Near a relativistic body, a falling observer sets the connection to zero along the reference trajectory in a suitable frame. Read [[GR03 Geodesics Curvature and Geodesic Deviation]] to see why that observer still measures curvature using a separation vector.
+
 ## Transform to a freely falling frame
 
 <span class="scope-extra-book">extra · book</span> *Schutz §8.4; Carroll §4; Avtar vector calculus*
@@ -100,6 +141,16 @@ Let $\mathbf r=\mathbf X(t)+\mathbf x$, with $\ddot{\mathbf X}=\mathbf g(\mathbf
 > [▶ Open the tool in your browser](../Assets/interactive/gr_free_fall.html) · [absolute link](file:///home/swastik/Documents/notes/Assets/interactive/gr_free_fall.html) · all tools and coverage: [[Interactive Tools]]
 
 <!-- interactive:end -->
+
+### From a uniform-field frame to a potential expansion
+
+In the translated frame expand $\Phi(\mathbf X+\mathbf x)=\Phi(\mathbf X)+x_i\partial_i\Phi(\mathbf X)+\frac12x_ix_j\partial_i\partial_j\Phi(\mathbf X)+\cdots$. The constant contributes no force. The term linear in $\mathbf x$ is exactly cancelled by the frame's inertial acceleration because $\ddot{\mathbf X}=-\nabla\Phi(\mathbf X)$. The effective local potential begins at quadratic order, and its gradient gives the relative acceleration $\mathcal T\mathbf x$. This argument also separates an arbitrary offset of $\Phi$ from genuine local information.
+
+> [!example]- Predict the separation for a general initial offset
+> Keep the near-Earth tidal matrix constant during a short fall. For an initially comoving offset $(10,10,0)$ m, both components start at rest. The radial adjustment in two seconds is about $+61.6\,\mu\mathrm m$; the transverse adjustment is $-30.8\,\mu\mathrm m$. The vector need not keep pointing in the same direction because the eigenvalues differ. If the apparatus instead begins with relative velocity, add $\dot{\boldsymbol\xi}(0)t$ before comparing the curvature-induced change.
+
+> [!pitfall] Compare directions before assigning a sign
+> In the radial direction gravity gets *weaker* farther out, so the more distant member accelerates outward relative to the reference even though both accelerate inward in the ground frame. A positive tidal eigenvalue means stretching. It does not change the sign of the total gravitational force.
 
 ## Map of this chapter
 

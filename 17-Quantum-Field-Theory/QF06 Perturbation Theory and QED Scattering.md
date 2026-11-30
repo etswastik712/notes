@@ -36,6 +36,16 @@ In the interaction picture the free Hamiltonian moves operators and $H_I$ change
 
 LSZ states that the on-shell amplitude is recovered from the residues of the external one-particle poles of the time-ordered correlation function. In practice multiply by each inverse external propagator, take the on-shell limit and include the field-normalisation residues. A connected graph can still include external propagator factors until it is amputated. Interacting particles with no stable asymptotic state are inferred through their other observable decay or scattering channels.
 
+### See a Wick contraction on a small example
+
+For a free scalar Gaussian vacuum, the time-ordered product of four fields has six single contractions and three complete pairings. Its vacuum expectation is exactly $D_{12}D_{34}+D_{13}D_{24}+D_{14}D_{23}$ when $\langle\phi\rangle=0$, where $D_{ij}=\langle0|T\phi(x_i)\phi(x_j)|0\rangle$. At first order in $\lambda\phi^4$, the connected correction to a four-point correlator has every external field paired with one at a common integration point $z$. All $4!$ permutations give the same product $D(x_1-z)\cdots D(x_4-z)$, leaving $-i\lambda\int d^4z$ times that product. Fourier transform in the external coordinates. The $z$ integral now gives $(2\pi)^4\delta^4(\sum p_{\rm in}-\sum p_{\rm out})$, while the four external propagators remain explicit. Removing them gives the vertex rule.
+
+> [!derivation] Why LSZ removes poles rather than deleting arbitrary graphs
+> Interacting two-point functions near an isolated stable pole have $D(p)\simeq iZ/(p^2-m_{\rm phys}^2+i0)$. One factor of $\sqrt Z$ connects the chosen field operator to a normalised one-particle state. A fully connected correlator contains an external propagation pole for each scattered particle. Multiplying by the inverse denominator and taking the on-shell residue isolates that contribution. Dividing out the corresponding overlap and keeping the physical mass turns a property of interpolating operators into an amplitude between normalised asymptotic states.
+
+> [!pitfall] An external leg and an internal line have different jobs
+> The external particles are prepared or observed on shell. An internal line is the inverse quadratic kernel and carries a momentum determined by conservation or a loop variable. Applying an external on-shell condition to an internal propagator would erase essential momentum dependence.
+
 ## Compute an observable in QED
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder chs. 4–5 and `7.2–7.3; Schwartz chs. 5–7 and 13*
@@ -69,6 +79,28 @@ Crossing relates analytically continued amplitudes. Moving an outgoing particle 
 > [▶ Open the tool in your browser](../Assets/interactive/np_threshold.html) · [absolute link](file:///home/swastik/Documents/notes/Assets/interactive/np_threshold.html) · all tools and coverage: [[Interactive Tools]]
 
 <!-- interactive:end -->
+
+### Derive the two-body measure before inserting the QED amplitude
+
+Take relativistic state normalisation with $d^3p/[(2\pi)^3 2E]$. The two-particle final measure contains a total four-vector delta. In the centre-of-momentum frame the spatial part sets $\mathbf p_2=-\mathbf p_1$, leaving
+$$
+d\Phi_2=\frac{p^2\,dp\,d\Omega}{16\pi^2E_1E_2}
+\delta(\sqrt s-E_1-E_2).
+$$
+At its physical zero the derivative of $E_1+E_2$ with respect to $p$ is $p(1/E_1+1/E_2)=p\sqrt s/(E_1E_2)$. Divide by this derivative to obtain $d\Phi_2=p_\star d\Omega/(16\pi^2\sqrt s)$. The invariant flux for two incoming particles is $4\sqrt{(p_a\cdot p_b)^2-m_a^2m_b^2}$, equal to $4|\mathbf p_i|\sqrt s$ in their centre-of-momentum frame. Dividing gives the earlier cross-section expression. A decaying parent instead uses $1/(2M)$ in its rest frame. Thus constant isotropic $|\mathcal M|^2$ gives $\Gamma=p_\star|\mathcal M|^2/(8\pi M^2)$ for distinguishable products.
+
+> [!intuition] Phase space is a density of admissible outcomes
+> A matrix element weights an outcome. Phase space tells how many outcomes satisfy conservation nearby. The delta function removes disallowed regions and its Jacobian describes how densely the remaining energies populate the momentum coordinate.
+
+> [!example] Reduce the final velocity at fixed amplitude · 🔵 Extra beyond
+> A parent of mass $10$ with constant unit amplitude squared in matching units has $p_\star=5$ for two massless distinguishable daughters. Give both daughters mass $4$ and the momentum falls to $3$. The width becomes $3/5$ of its old value at the same amplitude. If there are angular-momentum barriers the amplitude may also vanish near threshold, further suppressing the width.
+
+### Audit the spin trace
+
+Spin sums in [[QF05 Quantising Spinors and Photons]] replace each external pair by $\slashed p$ in the massless limit. The decomposition $\slashed p=p_\alpha\gamma^\alpha$ makes the four-matrix trace reduce to products of dot products. With $t=-2p_{e^-}\cdot p_{\mu^-}$ and $u=-2p_{e^-}\cdot p_{\mu^+}$, opposite contractions occur twice, giving the combination $t^2+u^2$. Averaging is only over *initial* unknown spins. Final spins that a detector does not distinguish are summed. Integration over azimuth contributes $2\pi$ and $\int_{-1}^1(1+x^2)dx=8/3$. The $1/s$ scaling survives after spin sums and integration as expected when $s$ is the only dimensionful parameter.
+
+> [!connection] From a cross section to observations
+> [[NP04 Scattering Form Factors and Detectors]] applies acceptance, efficiency and luminosity. [[NP06 QCD Phenomenology and Partons]] uses the same annihilation calculation to count quark charges and colours. [[QF08 Loop Corrections and Renormalisation]] returns to the amplitude when a graph has an unconstrained loop momentum.
 
 ## Map of this chapter
 

@@ -41,6 +41,22 @@ Impose $\{\psi_\alpha(t,\mathbf x),\psi_\beta^\dagger(t,\mathbf y)\}=\delta_{\al
 
 A Weyl spinor has two complex components of one chirality. A massive Dirac field combines chiralities coupled by the mass. A Majorana condition identifies the field with its charge conjugate and removes independent particle and antiparticle operators. Electric charge forbids such a condition for an electron. A neutral massive fermion can have a Majorana mass if its symmetries allow it.
 
+### Derive the spin sums from explicit plane waves
+
+In the Dirac basis use $\gamma^0=\operatorname{diag}(I,-I)$ and $\boldsymbol\gamma=\left(\begin{smallmatrix}0&\boldsymbol\sigma\\-\boldsymbol\sigma&0\end{smallmatrix}\right)$. For a two-component orthonormal spin basis $\xi_s$, let $u_s(\mathbf p)=\sqrt{E+m}\big(\xi_s,\,\boldsymbol\sigma\cdot\mathbf p\,\xi_s/(E+m)\big)^T$. The lower two components follow from the lower block of $(\slashed p-m)u=0$. The upper block then gives $(E-m)(E+m)=p^2$. In the spin sum use $\sum_s\xi_s\xi_s^\dagger=I$ and $(\boldsymbol\sigma\cdot\mathbf p)^2=p^2I$. Multiplying by $\gamma^0$ for the barred spinor gives upper diagonal block $(E+m)I$, lower diagonal block $-(E-m)I$, and off-diagonal blocks $-\boldsymbol\sigma\cdot\mathbf p,+\boldsymbol\sigma\cdot\mathbf p$. These are exactly $\slashed p+m$. The $v$ spinors follow from the opposite sign of the mass in the equation, with their upper and lower solutions interchanged.
+
+> [!example] Rest normalisation and what it means · 🔵 Extra beyond
+> For $m=2$ and $\mathbf p=0$, the positive-energy spin sum is $\operatorname{diag}(4,4,0,0)$. Its rank is two. A positive-energy rest solution still has two possible spin states although each has four components in this representation.
+
+> [!intuition] Completeness fills the allowed subspace
+> A spin sum removes the choice of spin basis while preserving the sector being summed over. When the trace over a squared amplitude later replaces a list of external spinors, the projector identity is what makes the replacement possible.
+
+### Quantise a single fermionic state with matrices
+
+Use the basis $|0\rangle,|1\rangle$ and matrices $b=\left(\begin{smallmatrix}0&1\\0&0\end{smallmatrix}\right)$ and $b^\dagger=\left(\begin{smallmatrix}0&0\\1&0\end{smallmatrix}\right)$. Then $b^\dagger b=\operatorname{diag}(0,1)$ and $bb^\dagger=\operatorname{diag}(1,0)$, so their sum is the identity. For several states anticommutation means reordering two creators changes a sign. A convention for ordering the one-particle labels fixes a basis, while probabilities are independent of this ordering. The exchange sign is the operator version of the antisymmetric states in [[QM15 Angular Momentum Addition and Identical Particles]].
+
+For the causal test at a spacelike separation, the anticommutator of the free spinor field with its barred field is obtained by applying $i\slashed\partial+m$ to the scalar commutator function, up to a convention for its overall factor. This follows from the two spin sums. It vanishes spacelike because the scalar commutator vanishes throughout that region. Even local fermionic observables, such as conserved currents, are built from bilinears and commute at spacelike separation. Positive energy and a local observable algebra are both needed for the physical interpretation.
+
 ## Photons and the gauge constraint
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder ch. 3; Schwartz chs. 8, 10–12*
@@ -53,6 +69,16 @@ In radiation gauge for a free field in vacuum, $\mathbf k\cdot\boldsymbol\vareps
 
 ![[fig_qf05_occupation.png|650]]
 *A single bosonic mode allows repeated occupancy. A single fermionic one-particle state allows occupancy zero or one.*
+
+### Why current conservation kills longitudinal exchange
+
+In a covariant gauge the gauge-dependent part of the propagator is proportional to $k_\mu k_\nu$. An exchanged photon between two conserved external currents contributes $J^\mu D_{\mu\nu}J'^\nu$. The gauge-dependent term vanishes because $k\cdot J=k\cdot J'=0$. For example, between on-shell Dirac spinors of equal mass $k=p'-p$ gives $\bar u(p')\slashed k u(p)=\bar u(p')(\slashed p'-\slashed p)u(p)=0$. The two Dirac equations are needed because the matrices act on different spinors. For a full amplitude with more vertices, cancellations can require adding several diagrams.
+
+> [!pitfall] A propagator numerator is a device for calculations
+> A covariant sum can contain components not seen by a physical photon detector. Count two transverse polarisations for external photons, or use a covariant polarisation sum only after checking its contractions with conserved on-shell amplitudes.
+
+> [!connection] Spinor counting reaches physical rates
+> Continue from [[QM14 Relativistic Quantum Mechanics and Dirac Spinors]] to the trace calculation in [[QF06 Perturbation Theory and QED Scattering]]. [[NP07 Weak Interactions Mixing and Neutrinos]] uses the same chiral projectors with different gauge couplings.
 
 ## Map of this chapter
 

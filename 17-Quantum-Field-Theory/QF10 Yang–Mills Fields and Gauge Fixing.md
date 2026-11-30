@@ -46,6 +46,17 @@ The trace $\mathcal L=-\tfrac12\operatorname{tr}F_{\mu\nu}F^{\mu\nu}=-\tfrac14F^
 > [!example] A nonzero constant-field commutator · 🔵 Extra beyond
 > In SU(2), choose $A_x=aT^1,A_y=bT^2$. Then $F_{xy}=gabT^3$. With $a=2,b=3,g=0.5$ the coefficient is $3$ in consistent units, even though both derivatives vanish.
 
+### Carry the commutator through an infinitesimal loop
+
+For a constant matrix connection along each segment, small transport lengths $\delta x,\delta y$ give exponentials of $X=ig A_x\delta x$ and $Y=ig A_y\delta y$. One orientation of the completed loop is $e^X e^Y e^{-X}e^{-Y}$. Expand each exponential to second order. Terms linear in $X$ or $Y$ cancel, as do the pure quadratic terms. The mixed terms leave $[X,Y]$. Reversing the loop reverses the sign. For slowly varying components along the loop, evaluating the opposite segments at slightly displaced points supplies derivative differences. The combined correction is proportional to $F_{xy}\delta x\delta y$ with orientation determining its sign.
+
+> [!intuition] Only the full circuit comes back to a comparable place
+> A basis at the end of an open path changes independently of the initial basis. For a loop the endpoints share the same local basis, so the holonomy changes only by conjugation. Taking a trace eliminates that remaining basis rotation.
+
+### Check the pure-gauge case by transporting matter
+
+Start from $A_\mu=0$ and transform to $A'_\mu=-(i/g)(\partial_\mu U)U^{-1}$. Acting on $\psi'=U\psi$, the transformed derivative gives $D'_\mu(U\psi)=U\partial_\mu\psi$. Commuting two such derivatives gives zero because partials commute. Thus $F'=0$ despite a generally nonzero potential. The argument is local and assumes a smooth $U$ on the patch. Global holonomies on nontrivial domains can still carry information that cannot be removed by one globally admissible gauge choice.
+
 ## Choose representatives without changing observables
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder chs. 15–16; Avtar group.lie-groups-algebras*
@@ -58,6 +69,16 @@ The naive path integral counts many potentials on the same gauge orbit. Insert a
 
 ![[fig_qf10_commutator.png|650]]
 *Transport around a small loop detects the noncommuting connection even when its components are constant.*
+
+### Locate the ghost coupling in the determinant
+
+Let $U=I+ig\theta^aT^a+O(\theta^2)$ in the matter convention used above. The gauge potential then varies as $\delta A_\mu=\partial_\mu\theta-ig[A_\mu,\theta]$. For $G[A]=\partial^\mu A_\mu$, the variation is $\partial^\mu D^{\rm adj}_\mu\theta$. The Jacobian for reaching the selected representative is the determinant of that differential operator. A Gaussian integral over paired Grassmann variables supplies one determinant rather than its inverse, giving the ghost action $\int\bar c\,\partial D^{\rm adj}c$ up to signs from the chosen convention. Expanding $D^{\rm adj}$ yields both propagation and a ghost–gauge vertex. In simple Abelian covariant gauges the operator reduces to $\partial^2$, so the determinant is independent of $A$. The comparison explains why QED does not need interacting ghosts in that gauge.
+
+> [!pitfall] A covariant gauge calculation retains unphysical variables temporarily
+> External physical states satisfy the constraints. Individual virtual contributions may depend on a gauge parameter and include ghosts. Study unitarity or gauge independence only after combining the contributions the identities relate. The elementary orbit argument assumes a perturbative neighbourhood where the gauge condition selects a usable representative.
+
+> [!connection] Compare the two kinds of curvature directly
+> [[DM19 Metrics Connections and Curvature]] measures transport around a loop in tangent spaces. Here the loop acts in an internal representation with a different connection and source. [[QF11 QCD and Colour Dynamics]] specifies the internal representation and turns its matrix algebra into measurable colour factors.
 
 ## Map of this chapter
 

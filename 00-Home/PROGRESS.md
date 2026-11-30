@@ -11,14 +11,15 @@ tags: [meta, type/meta]
 > 4. Before ending: update *Last session* and *Next actions*; run the link check (see [[Toolkit]]).
 > 5. Work in the order *read primary sources → compute/verify numbers → write note → figures → handout → update indices*.
 
-## Current handoff · 2026-11-30
+## Current handoff · 2026-12-01
 
 ### QFT, nuclear and particle physics, and gravitation handoff
 
 - **Handbook archive complete:** 54 chapter PDFs in 19 topic folders, with all 360 units and 2,855 pages. The [[physics/mathematical-physics/books/avtar-mathematical-methods/Avtar Mathematical Methods Index|local handbook index]] opens the PDFs. Every unit’s physical PDF page and original URL were verified against `manifest.json` and the saved catalogue. The exporter reused all 54 files on a trial rerun with zero new exports.
 - **Level:** independent self-study for a third-year reader. Begin with intuition, prerequisite links and simple worked examples, then develop the full derivation. Label depth as prerequisite, final-year undergraduate, or postgraduate, with course-style indications such as QM I/II, QFT I/II, GR I/II, Nuclear and Particle Physics I, and Advanced Nuclear and Particle Physics. These indicate depth, pending any documented course-by-course mapping. Research-level extensions sit outside the core.
 - **Track order:** start QFT with detailed classical field theory, then use Peskin–Schroeder and Schwartz as primary spines through perturbation theory, renormalisation, gauge theories and QCD, with an explicit colour-dynamics strand. Develop nuclear and particle physics alongside it, with Krane for the nuclear core and Griffiths for the particle core through the Standard Model. Start gravitation with a detailed Newtonian-to-relativistic foundation and proceed through the GR core. Reuse QM, Classical Mechanics, Electrodynamics, Foundations, Group Theory and Differential Geometry for prerequisites.
-- **Synthesis checkpoint:** the [[Quantum Field Theory - Course Map]], [[Nuclear and Particle Physics - Course Map]] and [[Gravitation - Course Map]] are in place. Opening drafts cover QF01–QF03, NP01–NP02 and GR01–GR02. The source crosswalk, remaining chapters and visuals are being built in the same pass.
+- **Synthesis first pass:** 32 chapters cover QF01–QF14, NP01–NP09 and GR01–GR09. [[Quantum Field Theory - Course Map]], [[Nuclear and Particle Physics - Course Map]] and [[Gravitation - Course Map]] have course canvases. Four prerequisite chapters live in QM, Group Theory and Differential Geometry, and a shared units note lives in Foundations. [[Advanced Physics Coverage and Sources]] maps the core to the books and course outlines.
+- **Depth revision requested 2026-12-01:** use QM05 and QM11 as editorial benchmarks. The first-pass chapters were 729–1,667 words compared with 2,667 in QM11 and 5,570 in QM05. Expand the classical field, nuclear and gravitation entry chapters, then work through each later chapter and the new prerequisites. Add calculations at the points where a reader needs them, everyday and physical analogies, explicit checks of assumptions and signs, and multi-step practice. Record revised ranges and verification here.
 
 
 - Same-day recheck. The TD2213 formula sheet now follows the local taught scope and includes Tutorial 4. TH10 distinguishes stream pressure, moving-boundary work and the reaction contribution to total moles. Climate adds the booklet’s mixed-layer salt equation, tutorial app links and more concise exam cards. Verification details are in [[Vault Audit]].

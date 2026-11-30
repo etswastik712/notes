@@ -50,6 +50,16 @@ An overall sign tracks the chosen phase generator. A real scalar has no such con
 > [!example] Charge and energy of a rotating mode · 🔵 Extra beyond
 > In a periodic volume use $\phi=1.5e^{-2it}$ with $m=2$. Then $j^0=2m|\phi|^2=9$ and the energy density is $2m^2|\phi|^2=18$ in consistent scaled units. Reverse the phase rotation and $j^0$ changes sign while energy stays $18$.
 
+### An on-shell identity becomes an observable balance
+
+“On shell” here means the classical field obeys its Euler–Lagrange equation. The variation formula can be tested on any candidate field before putting it on shell. With $E_a=\partial\mathcal L/\partial\phi_a-\partial_\mu\Pi^\mu_a$, it reads $E_a X_a+\partial_\mu j^\mu=0$. This explains how an equation of motion enters the conservation law. If you add a symmetry-breaking source, the same calculation traces the lost charge to that term.
+
+> [!derivation] Expose a global current with a space-dependent test parameter
+> Replace the constant by $\epsilon(x)$ for the derivation of a strict internal symmetry. The terms proportional to $\epsilon(x)$ cancel from the density variation, since a constant transformation was a symmetry. The new term is $\Pi_a^\mu X_a\partial_\mu\epsilon$. With compact support integrate by parts to obtain $-\int\epsilon\,\partial_\mu j^\mu$. On an equation-of-motion solution the action is stationary for this admissible variation, so $\partial_\mu j^\mu=0$. Using a variable test parameter helps *identify* the current. It does not turn the global transformation into a gauge invariance of the original Lagrangian.
+
+> [!example] An external perturbation changes the ledger · 🔵 Extra beyond
+> Add $J\phi+J^*\phi^*$ with the complex $J$ held fixed. The field equations become $(\Box+m^2)\phi=J^*$ and its conjugate. The old current then has divergence $i(\phi^*J^*-\phi J)$, which equals $2\operatorname{Im}(\phi J)$. A source transforms covariantly only if it is assigned its own transformation law. Holding it fixed models a system exchanging charge with an external drive.
+
 ## Translation symmetry and stress
 
 <span class="scope-extra-book">extra · book</span> *Franklin §3.3–3.7; Schwartz ch. 3; Avtar var.noether-theorem and geom.hodge-star-maxwell*
@@ -57,6 +67,18 @@ An overall sign tracks the chosen phase generator. A real scalar has no such con
 For an infinitesimal translation take $\delta\phi_a=\epsilon^\nu\partial_\nu\phi_a$ at fixed argument. If the Lagrangian has no explicit $x$ dependence, $\delta\mathcal L=\epsilon^\nu\partial_\nu\mathcal L$. The four Noether currents form $T^\mu{}_\nu=\Pi^\mu_a\partial_\nu\phi_a-\delta^\mu{}_\nu\mathcal L$. For the real scalar, $T^{00}=\tfrac12(\dot\phi^2+|\nabla\phi|^2+m^2\phi^2)$ and $T^{i0}=-\partial_i\phi\,\dot\phi$. $T^{i0}$ is energy flow along direction $i$. $T^{ij}$ describes momentum flux and stress.
 
 The canonical tensor can differ from a symmetric tensor by an improvement (a divergence whose double divergence vanishes). Boundary behaviour determines whether both give the same integrated charges. The metric variation in [[GR04 Einstein Equation and the Newtonian Limit]] supplies the stress tensor that enters gravitation.
+
+### Identify the space components by what crosses a surface
+
+For a symmetric stress tensor $T^{\mu\nu}$, the row index $\mu$ is the flux direction and $\nu$ labels the transported component. The divergence $\partial_\mu T^{\mu\nu}=0$ implies that a spatial integral of $T^{0\nu}$ changes only by the corresponding surface flux. For $\nu=0$, the canonical scalar expression gives energy density and flux consistent with the earlier string example. For $\nu=i$, use the same equation for momentum transport, which makes diagonal spatial components pressures in a fluid rest frame.
+
+> [!intuition] A surface can feel momentum coming across it
+> A stream of balls hitting a wall exerts pressure because each impact transfers momentum. A field can exert pressure for the same reason. The stress tensor records momentum across each orientation and also records the rate of energy flow.
+
+The canonical tensor changes if the Lagrangian changes by a total divergence. One familiar gauge-invariant electromagnetic choice in mostly-minus signature is $T^{\mu\nu}=-F^{\mu\alpha}F^\nu{}_\alpha+\eta^{\mu\nu}F^{\alpha\beta}F_{\alpha\beta}/4$. With $F^{\alpha\beta}F_{\alpha\beta}=2(\mathbf B^2-\mathbf E^2)$, its $T^{00}$ is $(\mathbf E^2+\mathbf B^2)/2$, and $T^{i0}$ gives the Poynting flux. Its divergence is $-F^{\nu\alpha}j_\alpha$ by Maxwell's equation and the cyclic identity. The sign balances the energy–momentum given to matter.
+
+> [!example] A wave transports both joules and momentum · 🔵 Extra beyond
+> For a rationalised plane wave with $E_x=B_y=2\cos(kz-\omega t)$ in natural units, $T^{00}=4\cos^2(kz-\omega t)$ and $T^{z0}=4\cos^2(kz-\omega t)$. Both average to $2$ in the corresponding field units. Their equality expresses transport at $c=1$. Add a counterpropagating wave of the same amplitude. The average energy density doubles while the time-averaged Poynting flux cancels.
 
 ## Maxwell's action and its constraint
 
@@ -83,6 +105,29 @@ If $\phi'=e^{iq\chi(x)}\phi$, $\partial_\mu\phi'$ includes $iq(\partial_\mu\chi)
 
 > [!pitfall] A local gauge parameter can vary throughout spacetime
 > The ordinary current above came from a global symmetry with one constant parameter. Local redundancy yields differential identities and constraints. The Gauss constraint and boundary flux matter when interpreting the physical charge of a gauge theory.
+
+## Check what gauge invariance tells you before counting anything
+
+<span class="scope-extra-book">extra · book</span> *Franklin §§3.6–3.7; Schwartz §§8.3–8.4*
+
+The electromagnetic action with no external current is unchanged for every smooth compactly supported $\chi(x)$ under $\delta A_\nu=\partial_\nu\chi$. Integrating its general variation by parts gives
+$$
+0=\delta S=\int E_A^\nu\partial_\nu\chi\,d^4x=-\int\chi\,\partial_\nu E_A^\nu\,d^4x .
+$$
+Because $\chi$ is arbitrary, $\partial_\nu E_A^\nu\equiv0$ even off shell. Directly, $E_A^\nu=\partial_\mu F^{\mu\nu}$ and two commuting derivatives annihilate the antisymmetric $F$. This is an example of the differential identities associated with a local symmetry. When there are charged dynamical fields, their own Euler–Lagrange expressions enter the identity. For a prescribed current, gauge invariance constrains it to be conserved.
+
+> [!intuition] Different potentials can label the same point in the physical state space
+> The global charge rotation of a free complex scalar connects configurations with the same energy. Adding a gradient to $A_\mu$ describes the same electric and magnetic fields with new potential values. Count what can be measured after imposing the gauge constraint.
+
+### Count physical waves from initial data
+
+In vacuum $\nabla\cdot\mathbf E=0$ and $\nabla\cdot\mathbf B=0$. For a Fourier mode with nonzero $\mathbf k$, these constrain both fields to its perpendicular plane. The curl equations link $\mathbf B$ to $\mathbf k\times\mathbf E/\omega$, so two independent electric polarisation amplitudes suffice. In the potential treatment the Lorenz constraint and residual plane-wave gauge transformation remove the same two components. The Gauss equation is an initial constraint and conserved source evolution preserves it. Taking the divergence of the Ampère law gives $\partial_t(\nabla\cdot\mathbf E-\rho)=0$ when the charge satisfies continuity.
+
+> [!pitfall] A gauge condition by itself does not impose the source equations
+> $\partial_\mu A^\mu=0$ is a convenient representative choice. The wave equation, constraints and boundary conditions still specify the field. Residual transformations that solve $\Box\chi=0$ can act within the same gauge condition.
+
+> [!connection] Which parts return later?
+> [[ED04 Conservation Laws - Energy, Momentum, Angular Momentum]] uses the same electromagnetic fluxes. [[QF10 Yang–Mills Fields and Gauge Fixing]] replaces the scalar phase generator by matrices and retains both transport and constraint ideas. [[GR04 Einstein Equation and the Newtonian Limit]] uses a stress tensor from metric variation as its source.
 
 ## Map of this chapter
 
