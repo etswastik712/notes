@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Oceanic Gyres and Surface Currents
 
-Large-scale circular wind-driven ocean surface circulations bounded and shaped by continental margins, consisting of broad interior flows, swirling mesoscale eddies, and intensified western boundary currents.
+> [!result] Source note
+> Large-scale circular wind-driven ocean surface circulations bounded and shaped by continental margins, consisting of broad interior flows, swirling mesoscale eddies, and intensified western boundary currents.
 
 ## Links
 - used-in:: [[zettel/atmospheric-energy-transport]] — Wind-driven ocean gyres and boundary currents transport surplus tropical heat poleward alongside atmospheric winds

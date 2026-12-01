@@ -15,11 +15,11 @@ tags: [subject/diff-geometry, type/concept, taught, src/lecture-notes, src/book,
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[mt3184-differential-geometry-and-lie-groups/2026-08-07-hw1|HW1]] (smooth atlases of $S^2$); slide DG8.
 
+> [!definition] Definition
+> A **chart** $(U,\varphi)$ is a homeomorphism $\varphi:U\to\widehat U\subseteq\mathbb R^n$ from an open $U\subseteq M$. $\varphi=(x^1,\dots,x^n)$ gives the **local coordinates** of points of $U$.
+
 > [!intuition] In one picture
 > A page of a map-book: it assigns coordinates $(x^1,\dots,x^n)$ to the points of a patch of the space.
-
-> [!key] Definition
-> A **chart** $(U,\varphi)$ is a homeomorphism $\varphi:U\to\widehat U\subseteq\mathbb R^n$ from an open $U\subseteq M$. $\varphi=(x^1,\dots,x^n)$ gives the **local coordinates** of points of $U$.
 
 The sphere has no global chart (it is compact), but two charts cover it. A **smooth chart** is a chart of the maximal atlas ([[Smooth Structure]]).
 

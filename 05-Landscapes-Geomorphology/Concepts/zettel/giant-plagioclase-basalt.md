@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Giant Plagioclase Basalt
 
-A regional stratigraphic marker flow characterized by exceptionally large plagioclase phenocrysts, exhibiting pahoehoe-type compound flow features and delineating formation boundaries and magnetic polarity transitions.
+> [!result] Source note
+> A regional stratigraphic marker flow characterized by exceptionally large plagioclase phenocrysts, exhibiting pahoehoe-type compound flow features and delineating formation boundaries and magnetic polarity transitions.
 
 ## Links
 - used-in:: [[zettel/sahyadri-group-stratigraphy]] — Functions as a regional marker horizon separating the Diveghat/Purandargarh and Mahabaleshwar formations across the Western DVP

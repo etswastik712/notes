@@ -138,10 +138,14 @@ Molles' numbers show how extreme Type III can be: of 1 million mackerel eggs mor
 ### 3.1 Why the y-axis is logarithmic
 Slide 12 poses the question and answers it with a hypothetical Type II population in which **60 % die between age 1 and 2, and again between age 2 and 3**.
 
-> [!derivation] Constant risk is a straight line on a log axis
-> If an individual has the same probability $q$ of dying in every interval, then $n_{x+1}=(1-q)\,n_x$, so
+> [!derivation] Derivation · Constant risk is a straight line on a log axis
+> **1.** If an individual has the same probability $q$ of dying in every interval, then $n_{x+1}=(1-q)\,n_x$, so
 > $$n_x=n_0(1-q)^x\quad\Longrightarrow\quad \ln n_x=\ln n_0+x\ln(1-q).$$
-> Plotted on a log axis the curve is a **straight line of slope $\ln(1-q)$**. In continuous time, $dn/dx=-\mu n$ gives $n=n_0e^{-\mu x}$ with a constant hazard $\mu$. For slide 12: $q=0.6$, so from 1000 the numbers are $1000,\ 400,\ 160,\ 64$. The *losses* are $600,\ 240,\ 96$ (shrinking), but the *proportion* lost is $0.6$ each time, and the log-slope is $\ln0.4=-0.916$ each time.
+> Plotted on a log axis the curve is a **straight line of slope $\ln(1-q)$**. In continuous time, $dn/dx=-\mu n$ gives $n=n_0e^{-\mu x}$ with a constant hazard $\mu$.
+>
+> **2.** For slide 12: $q=0.6$, so from 1000 the numbers are $1000,\ 400,\ 160,\ 64$.
+>
+> **3.** The *losses* are $600,\ 240,\ 96$ (shrinking), but the *proportion* lost is $0.6$ each time, and the log-slope is $\ln0.4=-0.916$ each time.
 
 > [!intuition] A log axis shows rates, a linear axis shows amounts
 > On a linear axis, the fall from 1000 to 400 looks far worse than the fall from 400 to 160, although the risk to an individual is identical. Ask "how likely is *one animal* to die here?" and you want a log axis; ask "how many bodies are there to bury?" and you want a linear one. Population dynamics asks the first question.
@@ -199,14 +203,26 @@ The reproduced numbers agree with the slide to all printed digits.
 ### 4.3 Why it settles: eigenvalues
 Slide 21 states the general result ("true for any biologically realistic Leslie matrix") and, "for the mathematically oriented (others can ignore)", that $\lambda$ is the **dominant eigenvalue** of the matrix and the SAD is the corresponding **eigenvector** ([[Stable Age Distribution]], [[Dominant Eigenvalue and Perron-Frobenius Theorem]]). Here is the mechanism.
 
-> [!derivation] The long-run behaviour from the eigen-equation
-> Look for a solution in which every class grows by the same factor, $\mathbf n(t)=\lambda^t\mathbf w$. Then $\mathbf A\mathbf w=\lambda\mathbf w$: $\mathbf w$ is an eigenvector. For a Leslie matrix the sub-diagonal rows give $\lambda w_{x+1}=P_xw_x$, so
+> [!derivation] Derivation · The long-run behaviour from the eigen-equation
+> **1.** Look for a solution in which every class grows by the same factor, $\mathbf n(t)=\lambda^t\mathbf w$.
+>
+> **2.** Then $\mathbf A\mathbf w=\lambda\mathbf w$: $\mathbf w$ is an eigenvector.
+>
+> **3.** For a Leslie matrix the sub-diagonal rows give $\lambda w_{x+1}=P_xw_x$, so
 > $$w_x=w_1\,\frac{l_x}{\lambda^{\,x-1}},\qquad l_x=P_1P_2\cdots P_{x-1}.$$
 > The first row gives $\lambda w_1=\sum_xF_xw_x$, i.e. after dividing by $w_1$ and using the formula above,
 > $$\boxed{\;1=\sum_x F_x\,l_x\,\lambda^{-x}\;}$$
-> the discrete **Euler-Lotka equation**. For the slide-16 numbers, $l=(1,\ 0.5,\ 0.1,\ 0.01)$, so $1=\dfrac{1}{\lambda^2}+\dfrac{0.1}{\lambda^3}+\dfrac{0.01}{\lambda^4}$, or $\lambda^4=\lambda^2+0.1\lambda+0.01$. Substituting $\lambda=1.05082$: $1.2193=1.1042+0.1051+0.0100=1.2193$. ✓ And the age proportions satisfy $w_{x+1}/w_x=P_x/\lambda$: $0.5/1.0508=0.4758$, which is the ratio of the slide's first two proportions, $0.302108/0.634921$.
+> the discrete **Euler-Lotka equation**.
 >
-> The right-hand side of the Euler-Lotka equation falls steadily as $\lambda$ grows, so there is exactly **one positive root**. At $\lambda=1$ the right-hand side equals $\sum F_xl_x=R_0$ (here $0+1+0.1+0.01=1.11$). Therefore $\lambda>1\iff R_0>1$, which links §2 to §4.
+> **4.** For the slide-16 numbers, $l=(1,\ 0.5,\ 0.1,\ 0.01)$, so $1=\dfrac{1}{\lambda^2}+\dfrac{0.1}{\lambda^3}+\dfrac{0.01}{\lambda^4}$, or $\lambda^4=\lambda^2+0.1\lambda+0.01$.
+>
+> **5.** Substituting $\lambda=1.05082$: $1.2193=1.1042+0.1051+0.0100=1.2193$. ✓ And the age proportions satisfy $w_{x+1}/w_x=P_x/\lambda$: $0.5/1.0508=0.4758$, which is the ratio of the slide's first two proportions, $0.302108/0.634921$.
+>
+> **6.** The right-hand side of the Euler-Lotka equation falls steadily as $\lambda$ grows, so there is exactly **one positive root**.
+>
+> **7.** At $\lambda=1$ the right-hand side equals $\sum F_xl_x=R_0$ (here $0+1+0.1+0.01=1.11$).
+>
+> **8.** Therefore $\lambda>1\iff R_0>1$, which links §2 to §4.
 
 > [!example] What the other eigenvalues do
 > The eigenvalues of the slide-16 matrix are $+1.0508$, $-0.9518$ and a complex pair of modulus $0.100$. Any starting state is a sum of eigen-contributions $c_i\lambda_i^t\mathbf w_i$. The second eigenvalue is **real and negative**: its sign flips every step, which is the zig-zag of Fig. EE2.2. It comes from the two-step loop class 1 → class 2 → class 1 (a newborn reaches class 2 with probability $P_1=0.5$ and leaves $F_2=2$ newborns, a gain $F_2P_1=1$ per two steps), which behaves like $\lambda^2\approx1$ and so has roots near $\pm1$. Relative to the dominant term the flip-flop decays like $(0.9518/1.0508)^t=0.906^t$ (damping ratio 0.906 per step), so after about 40 steps every age share is within 0.01 of the SAD.
@@ -258,10 +274,12 @@ Crowder et al. *reduced* the seven-stage model of Crouse et al. (1987) to five s
 > The slide says $G$ is "the probability of going to the next stage" and $P$ "of remaining". Crowder et al. define them more carefully as the probability of **surviving and** growing into the next stage ($G$) or **surviving and** remaining in the stage ($P$). So $P_i+G_i=\sigma_i$, the stage's annual survival, and mortality $1-\sigma_i$ is what is left out of the matrix. The numbers confirm it: $P_2+G_2=0.703+0.047=0.750=\sigma_2$.
 
 ### 5.2 From duration and survival to $P$ and $G$
-> [!derivation] Why a stage of $T$ years graduates only a few percent per year
-> Within a stage, individuals have a *within-stage age* $a=1,\dots,T$. A fraction $\sigma$ of each age survives a year, and at the stable distribution every class also grows by $\lambda$ per year, so the share at within-stage age $a$ is proportional to $x^{a-1}$ with $x=\sigma/\lambda$. Only the oldest ($a=T$) leave, so the fraction of the stage that graduates in a year is
+> [!derivation] Derivation · Why a stage of $T$ years graduates only a few percent per year
+> **1.** Within a stage, individuals have a *within-stage age* $a=1,\dots,T$. A fraction $\sigma$ of each age survives a year, and at the stable distribution every class also grows by $\lambda$ per year, so the share at within-stage age $a$ is proportional to $x^{a-1}$ with $x=\sigma/\lambda$. Only the oldest ($a=T$) leave, so the fraction of the stage that graduates in a year is
 > $$\gamma=\frac{x^{T-1}(1-x)}{1-x^{T}},\qquad G=\sigma\gamma,\quad P=\sigma(1-\gamma).$$
-> This is the Caswell (1989) calculation used in Crowder's Appendix 1 ([[Crowder+_EcolAppl_1994_Predicting the Impact of Turtle Excluder Devices on Loggerhead Sea Turtle Populations.pdf#page=9|p. 444]]). Because it contains $\lambda$, which is itself the eigenvalue of the matrix, the authors iterate until the starting and final $\lambda$ agree to four decimals.
+> This is the Caswell (1989) calculation used in Crowder's Appendix 1 ([[Crowder+_EcolAppl_1994_Predicting the Impact of Turtle Excluder Devices on Loggerhead Sea Turtle Populations.pdf#page=9|p. 444]]).
+>
+> **2.** Because it contains $\lambda$, which is itself the eigenvalue of the matrix, the authors iterate until the starting and final $\lambda$ agree to four decimals.
 
 > [!example] Worked example 4: rebuilding two entries of Table 2
 > **Small juveniles** ($\sigma=0.75,\ T=7$, $\lambda=0.9516$): $x=0.7882$, $\gamma=\dfrac{0.7882^{6}(0.2118)}{1-0.7882^{7}}=0.0626$, so $G_2=0.75\times0.0626=0.047$ and $P_2=0.75-0.047=0.703$ ✓.
@@ -302,10 +320,12 @@ So: a 10 % cut anywhere leaves the population declining; a 50 % cut helps only i
 > [!intuition] A stage matters in proportion to how long you stay and how valuable you are when you leave
 > Eggs and hatchlings last one year and become, on average, small juveniles worth only 1.4 times as much. Large juveniles last eight years, which means eight chances per animal to be lost, and each survivor is on the verge of a jump in reproductive value of more than fifteen times. Saving one extra large juvenile is therefore worth many saved eggs.
 
-> [!derivation] Sensitivity of $\lambda$ to a matrix entry
-> Let $\mathbf A\mathbf w=\lambda\mathbf w$ and $\mathbf v^{T}\mathbf A=\lambda\mathbf v^{T}$. Perturb $\mathbf A\to\mathbf A+d\mathbf A$; to first order $\mathbf A\,d\mathbf w+d\mathbf A\,\mathbf w=\lambda\,d\mathbf w+d\lambda\,\mathbf w$. Multiply on the left by $\mathbf v^{T}$: the $d\mathbf w$ terms cancel because $\mathbf v^{T}\mathbf A=\lambda\mathbf v^{T}$, leaving
+> [!derivation] Derivation · Sensitivity of $\lambda$ to a matrix entry
+> **1.** Let $\mathbf A\mathbf w=\lambda\mathbf w$ and $\mathbf v^{T}\mathbf A=\lambda\mathbf v^{T}$. Perturb $\mathbf A\to\mathbf A+d\mathbf A$; to first order $\mathbf A\,d\mathbf w+d\mathbf A\,\mathbf w=\lambda\,d\mathbf w+d\lambda\,\mathbf w$. Multiply on the left by $\mathbf v^{T}$: the $d\mathbf w$ terms cancel because $\mathbf v^{T}\mathbf A=\lambda\mathbf v^{T}$, leaving
 > $$d\lambda=\frac{\mathbf v^{T}d\mathbf A\,\mathbf w}{\mathbf v^{T}\mathbf w}\quad\Longrightarrow\quad s_{ij}=\frac{\partial\lambda}{\partial a_{ij}}=\frac{v_iw_j}{\mathbf v\!\cdot\!\mathbf w},\qquad e_{ij}=\frac{a_{ij}}{\lambda}\,s_{ij}.$$
-> The **elasticity** $e_{ij}$ is the *proportional* change of $\lambda$ per proportional change of $a_{ij}$, and $\sum_{ij}e_{ij}=1$ (it is the share of $\lambda$ "contributed" by each entry). This is the first-order idea of [[Linearisation and Sensitivity]] applied to an eigenvalue ([[Sensitivity and Elasticity of Growth Rate]]).
+> The **elasticity** $e_{ij}$ is the *proportional* change of $\lambda$ per proportional change of $a_{ij}$, and $\sum_{ij}e_{ij}=1$ (it is the share of $\lambda$ "contributed" by each entry).
+>
+> **2.** This is the first-order idea of [[Linearisation and Sensitivity]] applied to an eigenvalue ([[Sensitivity and Elasticity of Growth Rate]]).
 
 > [!extra-beyond]- 🔵 Extra (beyond): the elasticity of every entry of the loggerhead matrix
 > Computed from Table 2 (`scripts/ee02_numbers.py`):
@@ -456,7 +476,7 @@ Reading tiers (slide 31, using the rule of [[EE01 Introduction to Biology and Ec
 9. **Exam-style.** "What is the stable age distribution of a population, and why does a Leslie-matrix population reach it?" Outline an answer in five lines.
 10. **Discussion.** The Rio Grande cottonwood age distribution is dominated by 40–50-year-old trees. Is the species "in danger"? What does the distribution *predict*, and what intervention does the explanation suggest?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $l_x=1,\ 0.5,\ 0.2,\ 0$. $R_0=0.5\times2+0.2\times3=1+0.6=1.6$ (each seed leaves 1.6 seeds behind). $T=(1\times0.5\times2+2\times0.2\times3)/1.6=(1+1.2)/1.6=1.375$. $r\approx\ln1.6/1.375=0.470/1.375=0.34$ per year.
 > 2. (a) $400/1000=0.4$. (b) Age 5 is four steps after age 1: $1000\times0.4^{4}=25.6$ (1000, 400, 160, 64, 25.6 at ages 1…5). (c) Type II: a straight line of slope $\ln0.4=-0.916$ per step on a log axis; the per-capita hazard is constant. (d) The linear plot shows losses of 600 then 240 and makes the second period look better, although the risk per individual is the same.
 > 3. (a) $\begin{pmatrix}0&1.2&0.8\\0.5&0&0\\0&0.4&0\end{pmatrix}$. (b) $l=(1,0.5,0.2)$, $R_0=1.2\times0.5+0.8\times0.2=0.76<1$. (c) $1=1.2\,(0.5)/\lambda^2+0.8\,(0.2)/\lambda^3\Rightarrow\lambda^3=0.6\lambda+0.16$, root $\lambda=0.884$; shares $w\propto(1,\ 0.5/\lambda,\ 0.2/\lambda^2)=(1,0.566,0.256)$, normalised $(0.549,\ 0.311,\ 0.141)$. (d) Because $R_0<1$ and $\lambda<1$ the population declines by $1-0.884=11.6\,\%$ a year with those shares fixed.

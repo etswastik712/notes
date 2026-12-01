@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # STREAMobj
 
-A TopoToolbox object that connects flow direction vectors into an organized, connected stream channel network using an upstream drainage area threshold.
+> [!result] Source note
+> A TopoToolbox object that connects flow direction vectors into an organized, connected stream channel network using an upstream drainage area threshold.
 
 ## Links
 - needs:: [[zettel/flowobj]] — Connects individual cell flow routing indices from a FLOWobj to construct channel networks

@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Peano System
 
-A triple consisting of a set N, a distinguished element 1, and a successor function s from N to N satisfying three foundational axioms: 1 is not in the image of s, s is injective, and any subset containing 1 and closed under s equals N.
+> [!result] Source note
+> A triple consisting of a set N, a distinguished element 1, and a successor function s from N to N satisfying three foundational axioms: 1 is not in the image of s, s is injective, and any subset containing 1 and closed under s equals N.
 
 $$1 \notin \operatorname{Im}(s)$$
 

@@ -11,7 +11,7 @@ tags: [subject/climate, type/concept, taught, extra/beyond, src/suhas-post, stat
 
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-beyond">extra · beyond</span>
 
-> [!key] Core idea
+> [!interpretation] Interpretation · Core idea
 > The seasons are caused by the **tilt of the spin axis** (23.4° from the orbit normal), not by the Earth–Sun distance. The orbit is a slightly eccentric ellipse ($e=0.0167$): the Earth is at **perihelion** ≈ 3 January (distance −1.7 %, flux +3.4 %) and at **aphelion** ≈ 4 July.
 
 | event | date | what happens |

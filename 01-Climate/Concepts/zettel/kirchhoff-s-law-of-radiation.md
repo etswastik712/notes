@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Kirchhoff's Law of Radiation
 
-A thermodynamic radiation law establishing that for an atmospheric gas layer in local thermodynamic equilibrium, absorptivity at a given wavelength is strictly equal to emissivity.
+> [!result] Source note
+> A thermodynamic radiation law establishing that for an atmospheric gas layer in local thermodynamic equilibrium, absorptivity at a given wavelength is strictly equal to emissivity.
 
 ## Links
 - used-in:: [[zettel/simple-greenhouse-model]] — Ensures the fraction of upwelling surface emission absorbed by the atmosphere matches its emission factor \epsilon

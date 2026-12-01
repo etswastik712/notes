@@ -65,40 +65,42 @@ If the beginning of the path is also varied (43.7), $dS=\sum p_i^{(2)}dq_i^{(2)}
 ## 2. The Hamilton-Jacobi equation (LL §47)
 <span class="scope-taught">taught</span>
 
-Replace the momenta in $H$ by $\partial S/\partial q$ in $\partial S/\partial t=-H$: (47.1)
-
-$$\boxed{\frac{\partial S}{\partial t}+H\!\left(q_1,\dots,q_s;\frac{\partial S}{\partial q_1},\dots,\frac{\partial S}{\partial q_s};t\right)=0}$$
-
-a first-order partial differential equation for $S(q,t)$, "the basis of a general method of integrating the equations of motion" (LL). Every first-order PDE has a **general integral** (containing an arbitrary function), but in mechanics the **complete integral** matters: one with as many arbitrary constants as independent variables, here $s+1$ ($s$ coordinates and time). Since $S$ enters only through its derivatives one constant is additive:
-
-$$S=f(t,q_1,\dots,q_s;\alpha_1,\dots,\alpha_s)+A\qquad(47.2).$$
-
-**How it solves the motion.** Make a canonical transformation from $(q,p)$ to new variables taking $f(t,q;\alpha)$ as the generating function and the constants $\alpha_i$ as the new momenta; the new coordinates are $\beta_i$. By (45.8), $p_i=\partial f/\partial q_i$, $\beta_i=\partial f/\partial\alpha_i$, $H'=H+\partial f/\partial t$. But $f$ satisfies (47.1), so $H'=H+\partial S/\partial t=0$. Hamilton's equations in the new variables are $\dot\alpha_i=0$, $\dot\beta_i=0$ (47.3): **all the new variables are constants.** The $s$ equations $\partial f/\partial\alpha_i=\beta_i$ (47.4) can be solved for $q_i(t;\alpha,\beta)$, the general solution with its $2s$ constants; then $p_i=\partial S/\partial q_i$.
-
-**Recipe** (LL). Form (47.1) from $H$; find a complete integral; differentiate with respect to the constants $\alpha$ and set the results equal to new constants $\beta$ (47.4); solve for $q(t)$; get $p=\partial S/\partial q$. An incomplete integral with fewer than $s$ constants gives only some relations among $q_i$ and $t$.
-
-**Conservative systems.** If $H$ does not depend on $t$, the time enters only through $-Et$ (47.5): $S=S_0(q)-Et$, and the abbreviated action satisfies (47.6)
-
-$$H\!\left(q_1,\dots,q_s;\frac{\partial S_0}{\partial q_1},\dots,\frac{\partial S_0}{\partial q_s}\right)=E.$$
+> [!derivation] Derivation · The Hamilton-Jacobi equation (LL §47)
+> **1.** Replace the momenta in $H$ by $\partial S/\partial q$ in $\partial S/\partial t=-H$: (47.1)
+>
+> $$\boxed{\frac{\partial S}{\partial t}+H\!\left(q_1,\dots,q_s;\frac{\partial S}{\partial q_1},\dots,\frac{\partial S}{\partial q_s};t\right)=0}$$
+>
+> **2.** a first-order partial differential equation for $S(q,t)$, "the basis of a general method of integrating the equations of motion" (LL). Every first-order PDE has a **general integral** (containing an arbitrary function), but in mechanics the **complete integral** matters: one with as many arbitrary constants as independent variables, here $s+1$ ($s$ coordinates and time). Since $S$ enters only through its derivatives one constant is additive:
+>
+> $$S=f(t,q_1,\dots,q_s;\alpha_1,\dots,\alpha_s)+A\qquad(47.2).$$
+>
+> **3.** **How it solves the motion.** Make a canonical transformation from $(q,p)$ to new variables taking $f(t,q;\alpha)$ as the generating function and the constants $\alpha_i$ as the new momenta; the new coordinates are $\beta_i$. By (45.8), $p_i=\partial f/\partial q_i$, $\beta_i=\partial f/\partial\alpha_i$, $H'=H+\partial f/\partial t$. But $f$ satisfies (47.1), so $H'=H+\partial S/\partial t=0$. Hamilton's equations in the new variables are $\dot\alpha_i=0$, $\dot\beta_i=0$ (47.3): **all the new variables are constants.** The $s$ equations $\partial f/\partial\alpha_i=\beta_i$ (47.4) can be solved for $q_i(t;\alpha,\beta)$, the general solution with its $2s$ constants; then $p_i=\partial S/\partial q_i$.
+>
+> **4.** **Recipe** (LL). Form (47.1) from $H$; find a complete integral; differentiate with respect to the constants $\alpha$ and set the results equal to new constants $\beta$ (47.4); solve for $q(t)$; get $p=\partial S/\partial q$. An incomplete integral with fewer than $s$ constants gives only some relations among $q_i$ and $t$.
+>
+> **5.** **Conservative systems.** If $H$ does not depend on $t$, the time enters only through $-Et$ (47.5): $S=S_0(q)-Et$, and the abbreviated action satisfies (47.6)
+>
+> $$H\!\left(q_1,\dots,q_s;\frac{\partial S_0}{\partial q_1},\dots,\frac{\partial S_0}{\partial q_s}\right)=E.$$
 
 ## 3. Separation of variables (LL §48)
 <span class="scope-taught">taught</span>
 
-A complete integral can often be found by **separating variables**. Suppose a coordinate $q_1$ and its derivative $\partial S/\partial q_1$ enter the Hamilton-Jacobi equation only through a combination $\phi(q_1,\partial S/\partial q_1)$ (48.1). Try $S=S'(q_{\rm rest},t)+S_1(q_1)$ (48.2). Substituting gives (48.3) an equation which must hold for every value of $q_1$; since $q_1$ appears only in $\phi$, $\phi$ must be a constant:
-
-$$\phi\!\left(q_1,\frac{dS_1}{dq_1}\right)=\alpha_1,\qquad\text{and the rest}=\alpha_1\ \text{(an equation with fewer variables)}\qquad(48.4),(48.5).$$
-
-The first is an ordinary differential equation integrated by quadrature. If all $s$ coordinates separate in a conservative system, the complete integral is (48.6) $S=\sum_kS_k(q_k;\alpha_1,\dots,\alpha_s)-E(\alpha_1,\dots,\alpha_s)\,t$, the energy being obtained by inserting $S_0=\sum S_k$ in (47.6). **A cyclic coordinate** $q_1$ is a special case: $\phi=\partial S/\partial q_1$, so $S_1=\alpha_1q_1$ and (48.7) $S=S'(q_{\rm rest},t)+\alpha_1q_1$ with $\alpha_1=p_1$ the constant momentum. The $-Et$ term is the separation of the "cyclic variable" $t$. All the simplifications by cyclic variables of the earlier chapters are therefore special cases of separation, and (LL) **the Hamilton-Jacobi method is the most powerful method of finding the general integral**.
-
-**Spherical coordinates (LL example 1).** The Hamiltonian is $H=\frac1{2m}\left(p_r^2+\frac{p_\theta^2}{r^2}+\frac{p_\phi^2}{r^2\sin^2\theta}\right)+U$. The variables separate for $U=a(r)+b(\theta)/r^2+c(\phi)/(r^2\sin^2\theta)$; LL take $U=a(r)+b(\theta)/r^2$ (48.8). Since $\phi$ is cyclic put $S_0=p_\phi\phi+S_1(r)+S_2(\theta)$:
-
-$$\left(\frac{dS_2}{d\theta}\right)^2+2mb(\theta)+\frac{p_\phi^2}{\sin^2\theta}=\beta,\qquad\frac1{2m}\left(\frac{dS_1}{dr}\right)^2+a(r)+\frac{\beta}{2mr^2}=E,$$
-
-and integrating, (48.9)
-
-$$S=-Et+p_\phi\phi+\int\sqrt{\beta-2mb(\theta)-\frac{p_\phi^2}{\sin^2\theta}}\,d\theta+\int\sqrt{2m[E-a(r)]-\frac\beta{r^2}}\,dr.$$
-
-The constants are $p_\phi$, $\beta$ and $E$; differentiating with respect to them and setting the results equal to new constants gives the general solution.
+> [!derivation] Derivation · Separation of variables (LL §48)
+> **1.** A complete integral can often be found by **separating variables**. Suppose a coordinate $q_1$ and its derivative $\partial S/\partial q_1$ enter the Hamilton-Jacobi equation only through a combination $\phi(q_1,\partial S/\partial q_1)$ (48.1). Try $S=S'(q_{\rm rest},t)+S_1(q_1)$ (48.2). Substituting gives (48.3) an equation which must hold for every value of $q_1$; since $q_1$ appears only in $\phi$, $\phi$ must be a constant:
+>
+> $$\phi\!\left(q_1,\frac{dS_1}{dq_1}\right)=\alpha_1,\qquad\text{and the rest}=\alpha_1\ \text{(an equation with fewer variables)}\qquad(48.4),(48.5).$$
+>
+> **2.** The first is an ordinary differential equation integrated by quadrature. If all $s$ coordinates separate in a conservative system, the complete integral is (48.6) $S=\sum_kS_k(q_k;\alpha_1,\dots,\alpha_s)-E(\alpha_1,\dots,\alpha_s)\,t$, the energy being obtained by inserting $S_0=\sum S_k$ in (47.6). **A cyclic coordinate** $q_1$ is a special case: $\phi=\partial S/\partial q_1$, so $S_1=\alpha_1q_1$ and (48.7) $S=S'(q_{\rm rest},t)+\alpha_1q_1$ with $\alpha_1=p_1$ the constant momentum. The $-Et$ term is the separation of the "cyclic variable" $t$. All the simplifications by cyclic variables of the earlier chapters are therefore special cases of separation, and (LL) **the Hamilton-Jacobi method is the most powerful method of finding the general integral**.
+>
+> **3.** **Spherical coordinates (LL example 1).** The Hamiltonian is $H=\frac1{2m}\left(p_r^2+\frac{p_\theta^2}{r^2}+\frac{p_\phi^2}{r^2\sin^2\theta}\right)+U$. The variables separate for $U=a(r)+b(\theta)/r^2+c(\phi)/(r^2\sin^2\theta)$; LL take $U=a(r)+b(\theta)/r^2$ (48.8). Since $\phi$ is cyclic put $S_0=p_\phi\phi+S_1(r)+S_2(\theta)$:
+>
+> $$\left(\frac{dS_2}{d\theta}\right)^2+2mb(\theta)+\frac{p_\phi^2}{\sin^2\theta}=\beta,\qquad\frac1{2m}\left(\frac{dS_1}{dr}\right)^2+a(r)+\frac{\beta}{2mr^2}=E,$$
+>
+> **4.** and integrating, (48.9)
+>
+> $$S=-Et+p_\phi\phi+\int\sqrt{\beta-2mb(\theta)-\frac{p_\phi^2}{\sin^2\theta}}\,d\theta+\int\sqrt{2m[E-a(r)]-\frac\beta{r^2}}\,dr.$$
+>
+> **5.** The constants are $p_\phi$, $\beta$ and $E$; differentiating with respect to them and setting the results equal to new constants gives the general solution.
 
 > [!example] Worked example 1: a free particle and the oscillator (🔵 checked)
 > **Free particle**, $H=p^2/2m$: $S=-Et+\sqrt{2mE}\,q$ with $\alpha=p=\sqrt{2mE}$ gives $S=pq-\dfrac{p^2}{2m}t$; (47.4) $\beta=\partial S/\partial p=q-pt/m$, so $q=\beta+pt/m$. **Harmonic oscillator**, $H=p^2/2m+\tfrac12m\omega^2q^2$: (47.6) $S_0=\int\sqrt{2mE-m^2\omega^2q^2}\,dq$ and $\beta=\partial S/\partial E=\int\dfrac{m\,dq}{\sqrt{2mE-m^2\omega^2q^2}}-t$, i.e. $t+\beta=\dfrac1\omega\arcsin\dfrac qA$ with $A=\sqrt{2E/m\omega^2}$: $q=A\sin\omega(t+\beta)$, the exact motion. Numerically ($m=1$, $\omega=2$, $E=3$, $A=1.224745$): the integral at $q=0.4,0.9,1.2$ is $0.166351,\ 0.412720,\ 0.684719$, identical to $\frac1\omega\arcsin(q/A)$ (`cm11_numbers.py` §1).
@@ -109,17 +111,18 @@ The constants are $p_\phi$, $\beta$ and $E$; differentiating with respect to the
 ## 4. Adiabatic invariants (LL §49)
 <span class="scope-extra-book">extra · book</span>
 
-Let a one-dimensional system have a Hamiltonian $H(q,p;\lambda)$ with a parameter $\lambda(t)$ that varies **slowly** compared with the period of the motion. If $\lambda$ were constant the motion would be periodic with energy $E$ and period $T(E)$; with $\lambda(t)$ the energy changes, $dE/dt=\dfrac{\partial H}{\partial\lambda}\dot\lambda$ (49.2). Averaging over a period (taking the slowly varying $\dot\lambda$ outside) and over the unperturbed motion (49.3)-(49.5), then using two identities (replace $dt$ by $dq/(\partial H/\partial p)$, and $\partial H/\partial\lambda\,/\,\partial H/\partial p=-\partial p/\partial\lambda$ at fixed $E$), LL arrive at $\overline{dI/dt}=0$ (49.6) with
-
-$$I=\frac1{2\pi}\oint p\,dq\qquad(49.7),$$
-
-the integral taken over the orbit for given $E$ and $\lambda$. **$I$ is the adiabatic invariant**: in the approximation of slow variation it stays constant. It is a function of $E$ and $\lambda$; its derivative gives the period, $dE/dI=\omega=2\pi/T$ (49.9). Geometrically $I$ is the **area enclosed by the phase path divided by $2\pi$**, $I=\iint dp\,dq/2\pi$ (49.10).
-
-**Oscillator.** For $H=p^2/2m+\tfrac12m\omega^2q^2$ the phase path is an ellipse with semi-axes $\sqrt{2mE}$ and $\sqrt{2E/m\omega^2}$; its area divided by $2\pi$ is (49.12)
-
-$$I=\frac E\omega.$$
-
-So when the parameters of an oscillator vary slowly the **energy is proportional to the frequency**.
+> [!derivation] Derivation · Adiabatic invariants (LL §49)
+> **1.** Let a one-dimensional system have a Hamiltonian $H(q,p;\lambda)$ with a parameter $\lambda(t)$ that varies **slowly** compared with the period of the motion. If $\lambda$ were constant the motion would be periodic with energy $E$ and period $T(E)$; with $\lambda(t)$ the energy changes, $dE/dt=\dfrac{\partial H}{\partial\lambda}\dot\lambda$ (49.2). Averaging over a period (taking the slowly varying $\dot\lambda$ outside) and over the unperturbed motion (49.3)-(49.5), then using two identities (replace $dt$ by $dq/(\partial H/\partial p)$, and $\partial H/\partial\lambda\,/\,\partial H/\partial p=-\partial p/\partial\lambda$ at fixed $E$), LL arrive at $\overline{dI/dt}=0$ (49.6) with
+>
+> $$I=\frac1{2\pi}\oint p\,dq\qquad(49.7),$$
+>
+> **2.** the integral taken over the orbit for given $E$ and $\lambda$. **$I$ is the adiabatic invariant**: in the approximation of slow variation it stays constant. It is a function of $E$ and $\lambda$; its derivative gives the period, $dE/dI=\omega=2\pi/T$ (49.9). Geometrically $I$ is the **area enclosed by the phase path divided by $2\pi$**, $I=\iint dp\,dq/2\pi$ (49.10).
+>
+> **3.** **Oscillator.** For $H=p^2/2m+\tfrac12m\omega^2q^2$ the phase path is an ellipse with semi-axes $\sqrt{2mE}$ and $\sqrt{2E/m\omega^2}$; its area divided by $2\pi$ is (49.12)
+>
+> $$I=\frac E\omega.$$
+>
+> **4.** So when the parameters of an oscillator vary slowly the **energy is proportional to the frequency**.
 
 > [!example] Worked example 3: slow versus fast ramps (🔵 integrations)
 > $H=p^2/2+\tfrac12\omega(t)^2q^2$ with $\omega$ ramped linearly from $1$ to $2$ over a time $\tau$, then constant; $I=E/\omega$ is measured over a period after the ramp, for 8 initial phases (`cm11_numbers.py` §4, Fig. CM11.1 C):
@@ -177,6 +180,17 @@ the angle is the phase of the oscillation. $S_0$ is many-valued: over a period i
 > [▶ Open the tool in your browser](../Assets/interactive/cm11_adiabatic_action.html) · [absolute link](file:///home/swastik/Documents/notes/Assets/interactive/cm11_adiabatic_action.html) · all tools and coverage: [[Interactive Tools]]
 
 <!-- interactive:end -->
+
+> [!example] Worked example · Compute the oscillator action as an area
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> At fixed oscillator energy $E$, the orbit in the canonical $(q,p)$ plane is the ellipse $p^2/(2mE)+m\omega^2q^2/(2E)=1$.
+>
+> **1.** Its semiaxes are $\sqrt{2E/(m\omega^2)}$ and $\sqrt{2mE}$. The oriented action integral around the physical orbit equals the enclosed area, $2\pi E/\omega$.
+>
+> **2.** With $J=(2\pi)^{-1}\oint p\,dq$, we have $J=E/\omega$ and $H(J)=\omega J$. Hamilton's equation gives the conjugate angle speed $\partial H/\partial J=\omega$.
+>
+> **3.** The dimensions of $J$ are energy times time. If the action is defined without the factor $2\pi$, the angle normalisation changes too.
 
 ## Map of this chapter
 ```mermaid

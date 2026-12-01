@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Cartesian Product of Countably Infinite Sets
 
-The Cartesian product of two countably infinite sets is countably infinite. A bijection from N x N to A x B is formed componentwise from the respective bijections from N.
+> [!result] Source note
+> The Cartesian product of two countably infinite sets is countably infinite. A bijection from N x N to A x B is formed componentwise from the respective bijections from N.
 
 $$F(m, n) = (f(m), g(n))$$
 

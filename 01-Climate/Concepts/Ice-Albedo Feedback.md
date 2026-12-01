@@ -14,11 +14,11 @@ tags: [subject/climate, type/concept, taught, src/argha, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** mechanism, $f_\alpha$, multiple states (Argha L4) · 🔵 **extra:** present-day magnitude of $f_\alpha$
 
+> [!result] Mechanism
+> Cooling → more snow and ice → higher albedo → less absorbed sunlight → more cooling (and the reverse for warming). A **positive** feedback: $f_\alpha=a\,\dfrac{S}{16\sigma T^{3}}>0$ with $a=-\mathrm d\alpha/\mathrm dT$.
+
 > [!intuition] In one picture
 > Ice is a mirror: cold makes more ice, more ice reflects more sun, less sun makes it colder. A self-reinforcing loop, like a snowball rolling downhill gathering more snow.
-
-> [!key] Mechanism
-> Cooling → more snow and ice → higher albedo → less absorbed sunlight → more cooling (and the reverse for warming). A **positive** feedback: $f_\alpha=a\,\dfrac{S}{16\sigma T^{3}}>0$ with $a=-\mathrm d\alpha/\mathrm dT$.
 
 ![[Ice-Albedo Feedback Loop.svg|520]]
 

@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Uncountability of the Unit Interval
 
-The open interval (0, 1) is uncountable because it is infinite and no function from N to (0, 1) can be surjective.
+> [!result] Source note
+> The open interval (0, 1) is uncountable because it is infinite and no function from N to (0, 1) can be surjective.
 
 $$(0, 1) := \{x \in \mathbb{R} \mid 0 < x < 1\}$$
 

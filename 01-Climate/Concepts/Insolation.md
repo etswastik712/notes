@@ -11,7 +11,7 @@ tags: [subject/climate, type/concept, taught, extra/beyond, src/suhas-post, stat
 
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-beyond">extra · beyond</span>
 
-> [!key] Definition
+> [!definition] Definition
 > **Insolation** is the incoming solar radiation per unit horizontal area at the top of the atmosphere (W m⁻²), averaged over a day, a season or a year. For an unrotated, untilted Earth the flux on a surface at latitude $\varphi$ is $S\cos\varphi$ at local noon, so the **daily mean** is $Q(\varphi)=(S/\pi)\cos\varphi$, largest at the equator, $S/\pi=433$ W m⁻² (435 with $S=1367$), zero at the poles.
 
 - **Why $\cos\varphi$:** the beam has a fixed cross-section, but a tilted surface spreads it over a larger area ([[CL10 Global Energy Balance and Meridional Structure]] §2.1).

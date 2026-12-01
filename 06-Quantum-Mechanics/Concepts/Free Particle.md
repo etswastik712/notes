@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, taught, src/lecture-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[PH2113_Lecture9_FreeParticle_Ring_GeneralProperties.pdf#page=2|L9 §2]].
 
+> [!definition] Definition
+> $V=0$: $\psi=Ae^{ikx}+Be^{-ikx}$, $E=\hbar^2k^2/2m\ge0$ with $k$ **continuous**: a continuous spectrum. A localised particle is a wave packet of nearby $k$.
+
 > [!intuition] In one picture
 > With no force there is nothing to restrict the wavelength, so every energy is allowed.
-
-> [!key] Definition
-> $V=0$: $\psi=Ae^{ikx}+Be^{-ikx}$, $E=\hbar^2k^2/2m\ge0$ with $k$ **continuous**: a continuous spectrum. A localised particle is a wave packet of nearby $k$.
 
 ## Properties
 - $e^{ikx}$ moves right (constant phase $kx-\omega t$), $e^{-ikx}$ left; choosing $B=0$ prepares a right-mover.

@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Countability of the Rationals
 
-The set of rational numbers Q is countable by demonstrating that positive rationals can be enumerated via diagonal traversal omitting duplicates, extending to negative rationals by symmetry, and interleaving with zero.
+> [!definition] Definition
+> The set of rational numbers Q is countable by demonstrating that positive rationals can be enumerated via diagonal traversal omitting duplicates, extending to negative rationals by symmetry, and interleaving with zero.
 
 $$f : \mathbb{N} \to \mathbb{Q}_{>0} = \{a_1, a_2, a_3, \dots\}$$
 

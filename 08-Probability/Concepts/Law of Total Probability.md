@@ -15,11 +15,11 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[ilovepdf_merged-1.pdf#page=13|class notes 13 Aug]], [[ilovepdf_merged-1.pdf#page=15|19 Aug]].
 
+> [!definition] Definition
+> If $E_1,\dots,E_n$ partition $\Omega$ (disjoint, union $\Omega$): $P[F]=\sum_jP[F\mid E_j]\,P[E_j]$. Special case: $P[E]=P[E\mid F]P[F]+P[E\mid F^c](1-P[F])$.
+
 > [!intuition] In one picture
 > Split the world into non-overlapping cases and add up the probability of the event within each case, weighted by how likely the case is.
-
-> [!key] Definition
-> If $E_1,\dots,E_n$ partition $\Omega$ (disjoint, union $\Omega$): $P[F]=\sum_jP[F\mid E_j]\,P[E_j]$. Special case: $P[E]=P[E\mid F]P[F]+P[E\mid F^c](1-P[F])$.
 
 ## Why
 $F=\bigcup_j(F\cap E_j)$ is a disjoint union, so $P[F]=\sum_jP[F\cap E_j]$ and each term is $P[F\mid E_j]P[E_j]$.

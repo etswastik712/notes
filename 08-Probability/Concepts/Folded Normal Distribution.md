@@ -15,11 +15,11 @@ tags: [subject/probability, type/concept, taught, extra/beyond, src/lecture-note
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[Week2_notes.pdf#page=1|Week 2, p.1]] (cdf, pdf, mean, variance) and Homework 3 Q6 (the MGF). · 🔵 **extra · beyond:** the closed-form MGF and the half-normal name.
 
+> [!definition] Definition
+> $X=|Z|$, $Z\sim N(0,1)$: $f_X(y)=\dfrac2{\sqrt{2\pi}}e^{-y^2/2}$ ($y\ge0$); $F_X(y)=2\Phi(y)-1$; $E[X]=\sqrt{2/\pi}=0.7979$; $E[X^2]=1$; $\mathrm{Var}[X]=1-\tfrac2\pi=0.3634$; $M_X(t)=2e^{t^2/2}\Phi(t)$.
+
 > [!intuition] In one picture
 > Take the bell curve and fold the left half over onto the right: the density on $y\ge0$ doubles.
-
-> [!key] Definition
-> $X=|Z|$, $Z\sim N(0,1)$: $f_X(y)=\dfrac2{\sqrt{2\pi}}e^{-y^2/2}$ ($y\ge0$); $F_X(y)=2\Phi(y)-1$; $E[X]=\sqrt{2/\pi}=0.7979$; $E[X^2]=1$; $\mathrm{Var}[X]=1-\tfrac2\pi=0.3634$; $M_X(t)=2e^{t^2/2}\Phi(t)$.
 
 ## Derivation (lecture p.1)
 $P[X\le c]=P[-c\le Z\le c]=F(c)-F(-c)$ for $c\ge0$; differentiate: $f_X(c)=f(c)+f(-c)=2f(c)$. $E[X]=\frac2{\sqrt{2\pi}}\int_0^\infty xe^{-x^2/2}\mathrm dx=\frac2{\sqrt{2\pi}}\int_0^\infty e^{-t}\mathrm dt$ with $t=x^2/2$. $E[X^2]=E[Z^2]=1$.

@@ -16,11 +16,11 @@ tags: [subject/diff-geometry, type/concept, taught, extra/book, src/lecture-note
 > 🟢 **taught:** slide DG11 (nowhere dense sets, Baire).
 > 🟡 **extra · book:** [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=629|Lee Thm A.58, p. 611]]; Munkres §48.
 
+> [!theorem] Theorem · Baire Category Theorem
+> In a locally compact Hausdorff space or a complete metric space, a countable union of closed sets with empty interior has empty interior. $A$ is **nowhere dense** if $\operatorname{int}\bar A=\varnothing$ ($\mathbb Q\subset\mathbb R$: not; Cantor set: yes; $\mathbb R^k\times\{0\}\subset\mathbb R^n$, $k<n$: yes).
+
 > [!intuition] In one picture
 > A nonempty complete or locally compact space is 'too big' to be a countable union of thin (nowhere dense) closed sets.
-
-> [!key] Definition
-> In a locally compact Hausdorff space or a complete metric space, a countable union of closed sets with empty interior has empty interior. $A$ is **nowhere dense** if $\operatorname{int}\bar A=\varnothing$ ($\mathbb Q\subset\mathbb R$: not; Cantor set: yes; $\mathbb R^k\times\{0\}\subset\mathbb R^n$, $k<n$: yes).
 
 Proof for complete metric spaces by nested closed balls. In DM04 it proves that a surjective constant-rank map has full rank. Also gives uncountability of $\mathbb R$-like spaces.
 

@@ -20,11 +20,11 @@ tags: [subject/thermo, type/concept, taught, src/lecture-notes, status/draft, sr
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[df0c4e121858c0be246b496dd8c39d2c_MIT8_333F13_Lec3.pdf#page=5|MIT L3 eq. I.49]].
 
+> [!definition] Definition
+> Extensivity gives $E=TS+J\!\cdot\!x+\mu\!\cdot\!N$; varying it and comparing with $\mathrm dE$: $S\,\mathrm dT+x\!\cdot\!\mathrm dJ+N\!\cdot\!\mathrm d\mu=0$.
+
 > [!intuition] In one picture
 > Intensive variables cannot all be varied independently.
-
-> [!key] Definition
-> Extensivity gives $E=TS+J\!\cdot\!x+\mu\!\cdot\!N$; varying it and comparing with $\mathrm dE$: $S\,\mathrm dT+x\!\cdot\!\mathrm dJ+N\!\cdot\!\mathrm d\mu=0$.
 
 ## Use
 Ideal gas at fixed $T,N$: $-V\mathrm dP+N\mathrm d\mu=0\Rightarrow\mathrm d\mu=k_BT\,\mathrm dP/P$. Per mass: $\mathrm d\mu=-s\,\mathrm dT+v\,\mathrm dP$, used to derive Clausius–Clapeyron.

@@ -65,7 +65,7 @@ flowchart LR
 > - **Multinomial coefficient.** Splitting $n$ distinct items into $r$ labelled groups of sizes $m_1,\dots,m_r$: $\dbinom n{m_1,\dots,m_r}=\dfrac{n!}{m_1!\cdots m_r!}$; **multinomial theorem** $(x_1+\dots+x_r)^n=\sum\binom n{m_1,\dots,m_r}x_1^{m_1}\cdots x_r^{m_r}$.
 > - **Stars and bars** (6 Aug). $n$ identical balls into $k$ labelled boxes: $\dbinom{n+k-1}{k-1}$; with every box non-empty: $\dbinom{n-1}{k-1}$ (equivalently, writing $n$ as an ordered sum of $k$ non-negative, respectively positive, integers).
 
-> [!derivation] A story proof of Pascal's identity (practice sheet 7 Aug, problem 9)
+> [!proof] Proof · A story proof of Pascal's identity (practice sheet 7 Aug, problem 9)
 > Count the $r$-subsets of $\{1,\dots,n\}$ in two ways. All of them: $\binom nr$. Split by whether element $n$ is in the subset: if **not**, choose $r$ from the other $n-1$ ($\binom{n-1}r$); if **yes**, choose the other $r-1$ from the other $n-1$ ($\binom{n-1}{r-1}$). Adding gives the identity. (Blitzstein and Hwang call these **story proofs**.)
 
 > [!example] Antennas (class, 5 Aug)
@@ -80,7 +80,8 @@ flowchart LR
 ## 2. Random experiments, sample spaces and events
 <span class="scope-taught">taught</span> *6 Aug ([[ilovepdf_merged-1.pdf#page=3|pp.3–5]])*
 
-A **random experiment** is one whose set of possible outcomes is known in advance but whose actual outcome is not (a drug given to a patient; a blood-pressure reading; the lifetime of a light bulb). The **sample space** $S$ (or $\Omega$) is the set of all possible outcomes, each element a **sample point**. An **event** is any subset $E\subset S$.
+> [!definition] Definition
+> A **random experiment** is one whose set of possible outcomes is known in advance but whose actual outcome is not (a drug given to a patient; a blood-pressure reading; the lifetime of a light bulb). The **sample space** $S$ (or $\Omega$) is the set of all possible outcomes, each element a **sample point**. An **event** is any subset $E\subset S$.
 
 > [!example] Sample spaces from the notes
 > Three coin tosses: $S=\{HHH,HHT,\dots,TTT\}$ ($8$ points). Two dice: $S=\{(i,j):1\le i,j\le6\}$ ($36$ points); "the sum is even" is the $18$-point subset with $i+j$ even; "the sum is divisible by 3" has $12$ points. Light bulbs known to last at least 1000 h: $S=[1000,\infty)$; "at least 2000 h" is $[2000,\infty)$, "between 2000 and 3000 h" is $[2000,3000]$.
@@ -101,7 +102,7 @@ It is useful but not abstract (it needs equal likelihood and finiteness).
 
 **Frequentist idea.** Repeat the experiment $n$ times under identical conditions and let $n(E)$ be the number of repetitions in which $E$ occurs; then $P(E)=\lim_{n\to\infty}n(E)/n$. The class notes point out two drawbacks: how do we know the sequence converges, and why to the **same** limit for every sequence of trials? So we adopt the axiomatic approach (and read the frequentist and Bayesian interpretations in Blitzstein and Hwang pp.22–23).
 
-> [!key] The axioms (Kolmogorov)
+> [!axiom] Kolmogorov probability axioms
 > To each event $E$ is attached a number $P(E)$ such that
 > 1. $0\le P(E)\le1$;
 > 2. $P(S)=1$;
@@ -126,6 +127,17 @@ It is useful but not abstract (it needs equal likelihood and finiteness).
 > Full house (three of one denomination, two of another): $\dfrac{13\binom43\cdot12\binom42}{\binom{52}5}=\dfrac{3744}{2\,598\,960}=0.00144$. Straight flush (five consecutive denominations, one suit; royal flush included): $\dfrac{10\cdot4}{\binom{52}5}=1.54\times10^{-5}$.
 > Elevator (problem 10): three people each leave at one of floors 2–10 equally likely and independently; the three buttons are consecutive floors in $7\cdot3!=42$ of the $9^3=729$ equally likely outcomes: $0.0576$.
 
+> [!example] Worked example · Derive the probability of a complement from the axioms
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> Let $A$ be an event in a sample space of total probability one. Its complement contains exactly the outcomes outside $A$.
+>
+> **1.** The two sets are disjoint and exhaust the sample space. Countable additivity, restricted to this pair, gives $P(A)+P(A^c)=P(\Omega)$.
+>
+> **2.** Normalisation supplies the right side, so $P(A^c)=1-P(A)$. Setting $A=\Omega$ gives $P(\varnothing)=0$.
+>
+> **3.** For overlapping events the disjointness hypothesis fails. Counting the intersection twice explains exactly why the same addition rule needs a correction there.
+
 ## 4. Inclusion-exclusion
 <span class="scope-taught">taught</span> *12 Aug ([[ilovepdf_merged-1.pdf#page=8|pp.8–9]]); sheet of 14 Aug, problems 1–2*
 
@@ -137,8 +149,10 @@ $$P(E\cup F\cup G)=P(E)+P(F)+P(G)-P(E\cap F)-P(E\cap G)-P(F\cap G)+P(E\cap F\cap
 and in general
 $$\boxed{\ P\Big(\bigcup_{i=1}^nE_i\Big)=\sum_iP(E_i)-\sum_{i<j}P(E_i\cap E_j)+\sum_{i<j<k}P(E_i\cap E_j\cap E_k)-\dots+(-1)^{n-1}P\Big(\bigcap_{i=1}^nE_i\Big)\ }$$
 
-> [!derivation] The counting proof (sheet 14 Aug, problem 2)
-> Take an equally likely finite space and a sample point $\omega$ that belongs to **exactly $r\ge1$** of the events. On the right-hand side it is counted $\binom r1-\binom r2+\binom r3-\dots+(-1)^{r-1}\binom rr=1-(1-1)^r=1$ times (the binomial theorem). A point in none of the events is counted $0$ times, as on the left. So both sides agree point by point. (The inductive proof from $n=2,3$ is problem 1.)
+> [!proof] Proof · The counting proof (sheet 14 Aug, problem 2)
+> **1.** Take an equally likely finite space and a sample point $\omega$ that belongs to **exactly $r\ge1$** of the events. On the right-hand side it is counted $\binom r1-\binom r2+\binom r3-\dots+(-1)^{r-1}\binom rr=1-(1-1)^r=1$ times (the binomial theorem). A point in none of the events is counted $0$ times, as on the left.
+>
+> **2.** So both sides agree point by point. (The inductive proof from $n=2,3$ is problem 1.)
 
 ### The matching problem
 $n$ people leave a party and coats are returned at random. What is the probability that **nobody** gets their own coat? Let $A_i$ be "person $i$ gets their own coat". For distinct indices, $P[A_{i_1}\cap\dots\cap A_{i_k}]=\dfrac{(n-k)!}{n!}$ (those $k$ coats are fixed, the remaining $n-k$ are arranged arbitrarily), and there are $\binom nk$ such intersections, so
@@ -200,7 +214,7 @@ A sequence of events is **increasing** if $E_1\subset E_2\subset\cdots$ (limit $
 9. **Matching.** For $n=6$ people returning coats at random, find the probability that nobody gets the own coat, and the probability that exactly one person does.
 10. **Axioms.** Using only the axioms, show (a) $P(E\cup F)\le P(E)+P(F)$ and (b) if $E_1,E_2,\dots$ is increasing, $P(E_n)$ is non-decreasing and bounded by 1.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $n!$ outcomes; $n(n-1)(n-2)$ for the podium. $n=8$: $40\,320$ and $336$.
 > 2. $P(A)=4/52=1/13$; $P(B)=13/52=1/4$; $A\cup B$ = "an ace or a heart" has $4+13-1=16$ cards: $16/52=4/13$; $A\cap B$ = "the ace of hearts": $1/52$.
 > 3. $P(\text{sum}=11)=2/36=1/18$, $P(\text{sum}=12)=1/36$; even: $18/36=1/2$; divisible by 3 (sum 3, 6, 9, 12: $2+5+4+1=12$ outcomes): $12/36=1/3$.

@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Latent Heat Release in Convection
 
-The thermodynamic transfer of energy via water phase changes, wherein energy absorbed during surface evaporation is subsequently released to the atmosphere during cloud droplet condensation in convective towers.
+> [!result] Source note
+> The thermodynamic transfer of energy via water phase changes, wherein energy absorbed during surface evaporation is subsequently released to the atmosphere during cloud droplet condensation in convective towers.
 
 ## Links
 - used-in:: [[zettel/atmospheric-convection-cell]] — Latent heat released during condensation provides the buoyancy that drives vertical motion in Hadley cells

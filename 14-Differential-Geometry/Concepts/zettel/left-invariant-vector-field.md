@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Left-Invariant Vector Field
 
-A smooth vector field on a Lie group that is invariant under the pushforward by left translations.
+> [!result] Source note
+> A smooth vector field on a Lie group that is invariant under the pushforward by left translations.
 
 ## Links
 - part-of:: [[zettel/lie-algebra-of-a-lie-group]] — The vector space of all left-invariant vector fields constitutes the Lie algebra of a Lie group

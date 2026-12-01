@@ -44,7 +44,7 @@ tags: [subject/eco-evo, type/chapter, taught, extra/book, extra/beyond, src/slid
 ## 1. What natural selection is
 <span class="scope-taught">taught</span> *[[Selection_Class Lecture.pdf#page=1|slide 1]]*
 
-> [!key] Definition (Zimmer and Emlen 2013, slide 1)
+> [!definition] Definition (Zimmer and Emlen 2013, slide 1)
 > **Natural selection is the differential survival and reproduction of individuals due to differences in phenotype.**
 
 The lecture adds that the distinction between natural and artificial selection "is rather… artificial and persists in the literature primarily due to historical reasons"; modern books often drop it. Freeman & Herron open Chapter 3 the same way: Darwin "realized that a process much like artificial selection happens automatically in nature" (p. 77).
@@ -134,6 +134,16 @@ $\Delta p$ carries the factor $pq$: selection is slow when either allele is rare
 > [!example] Balancing and disruptive selection at one locus
 > **Heterozygote advantage** ($w_{11}=1-s$, $w_{12}=1$, $w_{22}=1-t$): a stable internal equilibrium $p^*=t/(s+t)$; with $s=0.2$, $t=0.1$: $p^*=1/3$, reached from $p=0.9$ (the script returns 0.3333 after 500 generations). This **maintains variation** — the classic human case, sickle-cell haemoglobin in malarial regions, is named here from general knowledge. **Heterozygote disadvantage** ($1:0.9:1$): $p=0.5$ is an *unstable* equilibrium; from $p=0.51$ the population goes to fixation of $A_1$ — the one-locus version of disruptive selection, with a threshold like the Allee effect ([[Allee Effect]]).
 
+> [!example] Worked example · Derive the selection update for one generation
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> In a deterministic two-type model let $p$ be the frequency of type A and $w_A,w_B$ the expected offspring contributions.
+>
+> **1.** Of $N$ parents, $Np$ are A and $N(1-p)$ are B. Their contributions to the next pool are proportional to $Np w_A$ and $N(1-p)w_B$.
+>
+> **2.** Dividing the first by their sum gives $p'=pw_A/[pw_A+(1-p)w_B]$. Subtract $p$ to obtain $\Delta p=p(1-p)(w_A-w_B)/\bar w$.
+>
+> **3.** Selection cannot create an absent type in this model. At equal fitness the change vanishes for every $p$, providing a check on both numerator and normalisation.
 
 ## 8. Reading tiers and suggested reading
 <span class="scope-taught">taught</span> *[[Selection_Class Lecture.pdf#page=16|slide 16]], [[Selection_Class Lecture.pdf#page=2|slide 2]]; [[Putting it all together_13-11-2026.pdf#page=14|wrap-up slides 14–15]]*
@@ -187,7 +197,7 @@ $\Delta p$ carries the factor $pq$: selection is slow when either allele is rare
 9. With $w_{11}=0.7$, $w_{12}=1$, $w_{22}=0.9$, find the equilibrium and say whether it is stable.
 10. **Exam-style.** "Natural selection is not evolution." Discuss with the finch study and the lecture's slides on the nature of selection.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. §2 table.
 > 2. Drought: few seeds, the small soft ones eaten first, then only large hard *Tribulus* fruits remained, which only deep, large beaks can crack; large birds also win fights over food. 1983: small soft seeds superabundant, which small birds with shallow beaks harvest more efficiently.
 > 3. A chick fathered by an extra-pair male is plotted against a social father it is unrelated to, adding noise that flattens the regression: misidentified paternity **underestimates** heritability (F&H p. 84). Excluding the 20 % extra-pair chicks gave 0.65.

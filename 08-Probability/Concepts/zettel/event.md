@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Event
 
-A subset of the sample space representing a collection of outcomes that satisfy a specified condition.
+> [!result] Source note
+> A subset of the sample space representing a collection of outcomes that satisfy a specified condition.
 
 ## Links
 - part-of:: [[zettel/sample-space]] — An event is formally defined as a subset of the full sample space

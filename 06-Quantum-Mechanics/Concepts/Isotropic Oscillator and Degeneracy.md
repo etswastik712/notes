@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, extra/beyond, src/own-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🔵 **extra · beyond.**
 
+> [!definition] Definition
+> $\hat H=\hat H_x+\hat H_y+\hat H_z$, $\ E=(N+\tfrac32)\hbar\omega$, $N=n_x+n_y+n_z$; degeneracy $g_N=\binom{N+2}{2}=\tfrac{(N+1)(N+2)}2$ in 3-D, $N+1$ in 2-D; parity $(-1)^N$.
+
 > [!intuition] In one picture
 > Three independent springs: the energy only depends on the total number of quanta, so many rung-triples share a level.
-
-> [!key] Definition
-> $\hat H=\hat H_x+\hat H_y+\hat H_z$, $\ E=(N+\tfrac32)\hbar\omega$, $N=n_x+n_y+n_z$; degeneracy $g_N=\binom{N+2}{2}=\tfrac{(N+1)(N+2)}2$ in 3-D, $N+1$ in 2-D; parity $(-1)^N$.
 
 ## Count (brute-force enumeration agrees)
 | $N$ | 0 | 1 | 2 | 3 | 4 | 5 | 6 |

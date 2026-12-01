@@ -56,16 +56,15 @@ flowchart LR
 > Top: a block on an inclined plane, the “fight between strength of rock (friction) and tectonic stress”: the weight component along the plane (magenta arrow, downhill) versus friction and applied stress (black arrow); the block slips when the driving shear exceeds the frictional resistance. Bottom: block diagrams of normal, reverse (thrust) and strike-slip faulting (Fig. above).
 
 
-> [!derivation] 🔵 Extra (not derived in the slides): Coulomb failure and Anderson's fault angles
-> Failure on a plane occurs when $\tau=C+f\sigma_n$ (slide 52). Using the Mohr circle of (16), at failure the circle of radius $\tfrac12(\sigma_1-\sigma_3)$ touches the straight line $\tau=C+\sigma_n\tan\phi$ ($f=\tan\phi$) at a single point; the radius from the centre to the tangent point is perpendicular to the line, so it makes angle $90^\circ+\phi$ with the $\sigma_n$ axis. That angle equals $2\theta$ in (16), hence the plane whose normal makes $\theta=45^\circ+\phi/2$ with $\sigma_1$ fails first; the plane itself makes
+> [!derivation] Derivation · 🔵 Extra (not derived in the slides): Coulomb failure and Anderson's fault angles
+> **1.** Failure on a plane occurs when $\tau=C+f\sigma_n$ (slide 52). Using the Mohr circle of (16), at failure the circle of radius $\tfrac12(\sigma_1-\sigma_3)$ touches the straight line $\tau=C+\sigma_n\tan\phi$ ($f=\tan\phi$) at a single point; the radius from the centre to the tangent point is perpendicular to the line, so it makes angle $90^\circ+\phi$ with the $\sigma_n$ axis. That angle equals $2\theta$ in (16), hence the plane whose normal makes $\theta=45^\circ+\phi/2$ with $\sigma_1$ fails first; the plane itself makes
 >
 >
 > $$
 > \beta=\frac\pi2-\theta=45^\circ-\frac\phi2\quad\text{with }\sigma_1 .
 > $$
 >
->
-> For $f=0.6$ ($\phi=31^\circ$): $\beta\approx30^\circ$. From the geometry of the circle, $\sin\phi=\dfrac{\tfrac12(\sigma_1-\sigma_3)}{\tfrac12(\sigma_1+\sigma_3)+C\cot\phi}$; for $C=0$: $\sigma_1/\sigma_3=(1+\sin\phi)/(1-\sin\phi)=3.1$ ($f=0.6$) or $4.7$ ($f=0.85$, Byerlee): the maximum stress ratio a fractured crust can sustain. **Anderson's theory**: the earth's surface is free, so it carries no shear traction and the vertical direction is a principal axis. Three cases: (i) $\sigma_1$ vertical $\Rightarrow$ the fault plane is $30^\circ$ from vertical, dip $60^\circ$: *normal fault*; (ii) $\sigma_3$ vertical $\Rightarrow$ plane $30^\circ$ from horizontal: *thrust* (low angle); (iii) $\sigma_2$ vertical $\Rightarrow$ vertical plane: *strike-slip*. Thrusts are thus low-angle, normal faults steep — as on slide 85 and the World Stress Map regimes of slide 70.
+> **2.** For $f=0.6$ ($\phi=31^\circ$): $\beta\approx30^\circ$. From the geometry of the circle, $\sin\phi=\dfrac{\tfrac12(\sigma_1-\sigma_3)}{\tfrac12(\sigma_1+\sigma_3)+C\cot\phi}$; for $C=0$: $\sigma_1/\sigma_3=(1+\sin\phi)/(1-\sin\phi)=3.1$ ($f=0.6$) or $4.7$ ($f=0.85$, Byerlee): the maximum stress ratio a fractured crust can sustain. **Anderson's theory**: the earth's surface is free, so it carries no shear traction and the vertical direction is a principal axis. Three cases: (i) $\sigma_1$ vertical $\Rightarrow$ the fault plane is $30^\circ$ from vertical, dip $60^\circ$: *normal fault*; (ii) $\sigma_3$ vertical $\Rightarrow$ plane $30^\circ$ from horizontal: *thrust* (low angle); (iii) $\sigma_2$ vertical $\Rightarrow$ vertical plane: *strike-slip*. Thrusts are thus low-angle, normal faults steep — as on slide 85 and the World Stress Map regimes of slide 70.
 
 
 ![[ls_fig19.png]]
@@ -82,7 +81,7 @@ flowchart LR
 *Figure LS09.3. Slide 86 (T&S Fig. 8-18): slider-block model. A driver plate moves at constant speed $u_0$, stretching a spring $k$ attached to a block of mass $m$ on a frictional surface.*
 
 
-> [!derivation] 🟢 In the slides: Slide 86: block–spring model of an earthquake cycle
+> [!derivation] Derivation · 🟢 In the slides: Slide 86: block–spring model of an earthquake cycle
 > The driver moves at $u_0$; the spring force on the block is $F_k=k(u_0t-x)$. *Stick*: the block is at rest as long as $F_k<F_s$ (static friction). *Slip*: when $F_k=F_s$ at $t=t_s$ the block starts to move against the smaller dynamic friction $F_d<F_s$ (the essence: friction weakens once slip begins). Take the driver's advance during the rapid slip as negligible. Then $m\ddot x=k(u_0t_s-x)-F_d$. Let $x_e=u_0t_s-F_d/k$ be the position where spring and dynamic friction balance and $\xi=x-x_e$: $m\ddot\xi=-k\xi$. At the start $\xi(0)=x_s-x_e=-(F_s-F_d)/k$ (from $F_k=F_s$) and $\dot\xi(0)=0$, so
 >
 >
@@ -122,12 +121,14 @@ flowchart LR
 > Slide 87 (A&A Fig. 4.9): a stream channel crossing the fault has been offset right-laterally; an older, abandoned segment allows the long-term rate to be found: offset $D_1$ accumulated in time $T_1$ gives the slip rate $D_1/T_1$; at Wallace Creek $D_1=130$ m and $T_1=3800$ yr give $34 \mathrm{mm yr^{-1}}$. Slide 87 (Fig. 4.11): the palaeoseismic record at Pallett Creek, dated by well-preserved organic layers, shows $\sim12$ events (black bars: age ranges) in $\sim2000$ years, with the last being the 1857 Fort Tejon earthquake and an average recurrence interval of $145\pm8$ yr. Slip per event, from the model above ($\Delta=u_0T$): $34 \mathrm{mm yr^{-1}}\times145 \mathrm{yr}=4.9$ m, in line with the offsets of a few metres seen in large strike-slip earthquakes.
 
 
-> [!derivation] 🔵 Extra (not derived in the slides): Seismic moment and moment magnitude
-> The size of an earthquake is the *seismic moment* $M_0=\mu_r A \Delta$ (rigidity $\mu_r\approx3\times10^{10}$ Pa, ruptured area $A$, mean slip $\Delta$; units N m), a torque-like measure of the force couple. The moment magnitude is (Hanks and Kanamori's definition, quoted) $M_w=\tfrac23(\log_{10}M_0-9.1)$ with $M_0$ in N m: each unit of $M_w$ is a factor $10^{1.5}\approx32$ in $M_0$. Example: 1857 Fort Tejon: rupture $360$ km $\times$ $15$ km, $\Delta=4.9$ m: $M_0=3\times10^{10}\times5.4\times10^{9}\times4.9=7.9\times10^{20}$ N m, $M_w=7.9$ (the accepted value).
+> [!derivation] Derivation · 🔵 Extra (not derived in the slides): Seismic moment and moment magnitude
+> **1.** The size of an earthquake is the *seismic moment* $M_0=\mu_r A \Delta$ (rigidity $\mu_r\approx3\times10^{10}$ Pa, ruptured area $A$, mean slip $\Delta$; units N m), a torque-like measure of the force couple.
+>
+> **2.** The moment magnitude is (Hanks and Kanamori's definition, quoted) $M_w=\tfrac23(\log_{10}M_0-9.1)$ with $M_0$ in N m: each unit of $M_w$ is a factor $10^{1.5}\approx32$ in $M_0$. Example: 1857 Fort Tejon: rupture $360$ km $\times$ $15$ km, $\Delta=4.9$ m: $M_0=3\times10^{10}\times5.4\times10^{9}\times4.9=7.9\times10^{20}$ N m, $M_w=7.9$ (the accepted value).
 
 
 <!-- ls-depth:LS09:1 -->
-> [!derivation] 🔵 Extra (computed): why the biggest earthquakes dominate everything (Gutenberg–Richter, moment, and the event-size argument of [[LS01 Landscapes as Physical Systems]])
+> [!derivation] Derivation · 🔵 Extra (computed): why the biggest earthquakes dominate everything (Gutenberg–Richter, moment, and the event-size argument of [[LS01 Landscapes as Physical Systems]])
 > The seismic moment $M_0=\mu_rA\bar D$ and the moment magnitude are related by $M_w=\tfrac23(\log_{10}M_0-9.1)$ ($M_0$ in N m; i.e. $M_0=10^{1.5M_w+9.1}$): **each unit of magnitude is a factor $10^{1.5}=31.6$ in moment**, and a factor $\approx10^{1.5/2}$ in rupture length. The **Gutenberg–Richter law** says the *number* of earthquakes falls by a factor $10^b\approx10$ per unit magnitude ($b\approx1$). Combine:
 > $$P(M_0>m)\propto m^{-2b/3}\qquad(\text{a power law with exponent }\alpha=2b/3\approx0.67<1),$$
 > so the moment released per magnitude bin grows as $10^{(1.5-b)M_w}=10^{0.5M_w}$ for $b=1$: **most of the seismic moment is released by the largest events**, up to the cutoff set by the size of the fault (the finite thickness of the seismogenic layer, $\sim15$–$40$ km). In the language of LS01: the "transport law" $W\propto q^1$ has $b_{LS01}=1>\alpha=0.67$, so the work integral is dominated by the upper end. *Numbers* (`scripts/ls_depth_numbers.py`): an $M_w8$ earthquake ($M_0=1.3\times10^{21}$ N m) releases $1000\times$ the moment of an $M_w6$ one; with $b=1$ there are $100$ times as many $M_w6$ as $M_w8$ events, so the $M_w8$ class still releases about $1000/100=10$ times the *total* moment of the $M_w6$ class. A Gorkha-type event ($M_w7.8$: $M_0=6.3\times10^{20}$ N m) over a $150\times100$ km rupture with $\mu_r=3\times10^{10}$ Pa implies a mean slip of $1.4$ m (the actual average slip was larger because the rupture was smaller; the point is the order of magnitude).
@@ -156,8 +157,14 @@ flowchart LR
 > Top: for a dip-slip fault (normal fault dipping $60^\circ$) the surface is uplifted on the footwall side and down-dropped on the hanging-wall side (profile with a sign change at the fault trace, amplitude cm); centre: the map of the vertical displacement field, a pair of lobes (red up, blue down) closing at the two ends of the fault where slip tapers to zero. The two lobed diagrams on the right plot further components of the displacement field around the fault (see the A&A figure caption), again alternating in sign. The message written on the slide: *faults are finite in size, so a transform fault can create topography*: the quadrants around the tips are alternately uplifted and depressed, so repeated events build ridges and depressions even though the average slip is horizontal.
 
 
-> [!derivation] 🔵 Extra (not derived in the slides): InSAR: why one colour cycle is $\lambda/2$
-> A radar satellite measures the phase of the reflected wave: a path of length $2r$ (there and back) gives phase $\varphi=4\pi r/\lambda$ (radians). Between two passes, ground motion towards the satellite by $\Delta r$ (along the line of sight) changes the phase by $\Delta\varphi=4\pi\Delta r/\lambda$. The interferogram shows $\Delta\varphi$ modulo $2\pi$ as colour cycles (“fringes”); one full cycle corresponds to $\Delta r=\lambda/2$. For C-band radar $\lambda=5.6$ cm, so one fringe is $28$ mm (the scale on slide 88, “28 mm”). Counting the fringes from the far field to the fault gives the surface displacement in the line of sight, e.g. $\sim35$ fringes = $\sim1$ m. The slide's fringe map (coordinates $34^\circ$–$35.5^\circ$N, $242.5^\circ$–$243.5^\circ$E; the Mojave region of California) shows concentric bands ending at the ruptured faults.
+> [!derivation] Derivation · 🔵 Extra (not derived in the slides): InSAR: why one colour cycle is $\lambda/2$
+> **1.** A radar satellite measures the phase of the reflected wave: a path of length $2r$ (there and back) gives phase $\varphi=4\pi r/\lambda$ (radians). Between two passes, ground motion towards the satellite by $\Delta r$ (along the line of sight) changes the phase by $\Delta\varphi=4\pi\Delta r/\lambda$.
+>
+> **2.** The interferogram shows $\Delta\varphi$ modulo $2\pi$ as colour cycles (“fringes”); one full cycle corresponds to $\Delta r=\lambda/2$.
+>
+> **3.** For C-band radar $\lambda=5.6$ cm, so one fringe is $28$ mm (the scale on slide 88, “28 mm”). Counting the fringes from the far field to the fault gives the surface displacement in the line of sight, e.g. $\sim35$ fringes = $\sim1$ m.
+>
+> **4.** The slide's fringe map (coordinates $34^\circ$–$35.5^\circ$N, $242.5^\circ$–$243.5^\circ$E; the Mojave region of California) shows concentric bands ending at the ruptured faults.
 
 
 ## Normal faults and rifts; thrust faults (slides 89, 91)
@@ -183,8 +190,10 @@ flowchart LR
 > The map (Wikipedia) divides the Himalaya into E–W belts: **Lesser Himalaya** (yellow), the **High Himalayan Crystalline Sequence** (orange), the **Tethys Himalaya** (blue), the Indus–Yarlung **suture zone**/ophiolites (green), the **Trans-Himalaya** batholith (red), and **leucogranites** (black), with the **Main Central Thrust (MCT)** and **Main Boundary Thrust (MBT)**. The cross-section (A&A) at the bottom shows India (dark arrow) underthrusting beneath Tibet along the **Main Himalayan Thrust**; a stack of thrusts developed in sequence, each step towards the south (foreland): **MCT** $\sim23$–$12$ Ma, **MBT** $\sim11$–$5$ Ma, **Main Frontal Thrust (MFT)** $\sim2$ Ma to present. Depth axis: $0$ to $-100$ km (Moho at $\sim70$ km beneath Himalaya).
 
 
-> [!derivation] 🔵 Extra (not derived in the slides): From terrace ages to uplift and fault slip
-> Slide 92 shows the recent Himalayan uplift ($10^{3}$–$10^{4}$ yr) recorded by river terraces of the Sutlej (labels T1, T2, T3, T4, T6; ages $2.2$, $6.1$, $9.1$ ka on the plot). A river cuts a strath, is then lifted and incises a new one: the height $H_t$ of a terrace above the modern riverbed divided by its age $t$ is the rock-uplift rate if the river's own incision keeps pace with uplift: $u=H_t/t$. Example: $H_t=22$ m at $2.2$ ka: $u=10 \mathrm{mm yr^{-1}}$, the peak of the uplift-rate profile (panel b, $\sim10$ mm yr$^{-1}$ at $\sim5$–$10$ km north of the MFT). Panel (c): a rigid hanging wall moving up a ramp of dip $\theta$ at slip rate $d$ rises at $u=d\sin\theta$ and shifts horizontally at $d\cos\theta$. With $d=21.5$ mm yr$^{-1}$ (convergence absorbed by the MFT, slide) and $u=10$ mm yr$^{-1}$: $\sin\theta=0.47$, $\theta=28^\circ$, just the dip predicted by Anderson theory for a thrust.
+> [!derivation] Derivation · 🔵 Extra (not derived in the slides): From terrace ages to uplift and fault slip
+> **1.** Slide 92 shows the recent Himalayan uplift ($10^{3}$–$10^{4}$ yr) recorded by river terraces of the Sutlej (labels T1, T2, T3, T4, T6; ages $2.2$, $6.1$, $9.1$ ka on the plot). A river cuts a strath, is then lifted and incises a new one: the height $H_t$ of a terrace above the modern riverbed divided by its age $t$ is the rock-uplift rate if the river's own incision keeps pace with uplift: $u=H_t/t$. Example: $H_t=22$ m at $2.2$ ka: $u=10 \mathrm{mm yr^{-1}}$, the peak of the uplift-rate profile (panel b, $\sim10$ mm yr$^{-1}$ at $\sim5$–$10$ km north of the MFT). Panel (c): a rigid hanging wall moving up a ramp of dip $\theta$ at slip rate $d$ rises at $u=d\sin\theta$ and shifts horizontally at $d\cos\theta$.
+>
+> **2.** With $d=21.5$ mm yr$^{-1}$ (convergence absorbed by the MFT, slide) and $u=10$ mm yr$^{-1}$: $\sin\theta=0.47$, $\theta=28^\circ$, just the dip predicted by Anderson theory for a thrust.
 
 
 ![[pre_093.jpg|460]]

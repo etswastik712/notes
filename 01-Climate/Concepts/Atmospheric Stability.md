@@ -11,7 +11,7 @@ tags: [subject/climate, type/concept, taught, extra/book, src/suhas-pre, src/boo
 
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span>
 
-> [!key] Static stability
+> [!result] Result · Static stability
 > A layer is **statically stable** if a parcel displaced vertically returns, **unstable** if it keeps going. For unsaturated air: stable ⇔ $\Gamma<\Gamma_d$ ⇔ $\partial\theta/\partial z>0$ ⇔ $N^2>0$, with the **buoyancy (Brunt–Väisälä) frequency**
 > $$N^2=\frac{g}{\theta}\frac{\partial\theta}{\partial z}=\frac{g}{T}\big(\Gamma_d-\Gamma\big).$$
 

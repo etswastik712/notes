@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Hybridization
 
-The linear combination and interference of atomic orbitals of different angular momentum on the same atom to form directional hybrid orbitals. These hybrid orbitals maximize overlap amplitude along bonding directions, yielding stronger equivalent or symmetry-adapted bonds.
+> [!result] Source note
+> The linear combination and interference of atomic orbitals of different angular momentum on the same atom to form directional hybrid orbitals. These hybrid orbitals maximize overlap amplitude along bonding directions, yielding stronger equivalent or symmetry-adapted bonds.
 
 $$h_1 = s + p_x + p_y + p_z$$
 

@@ -19,7 +19,7 @@ tags: [subject/climate, type/concept, taught, extra/book, extra/beyond, src/suha
 > | 🟡 **Extra · book** | Rossby number $\mathrm{Ro}=U/fL$ and scale analysis (M&P §7.1, excerpt for CL13) |
 > | 🔵 **Extra · beyond** | $\beta=2\Omega\cos\varphi/a$, $f$-plane and $\beta$-plane, inertial period |
 
-> [!key] Definition
+> [!definition] Definition
 > The **Coriolis parameter** $f=2\Omega\sin\varphi$ is twice the local vertical component of the Earth's rotation. The horizontal momentum equations carry $+fv$ and $-fu$ ([[Coriolis Force]]).
 
 > [!intuition] A turntable tilted with latitude

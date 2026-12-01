@@ -19,11 +19,11 @@ tags: [subject/thermo, type/concept, taught, src/lecture-notes, status/draft, qu
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[0d0ec730e8e02ed0399d39ff05054a72_MIT8_333F13_Lec1.pdf#page=1|MIT L1 §I.A]], [[0d0ec730e8e02ed0399d39ff05054a72_MIT8_333F13_Lec1.pdf#page=4|§I.C]].
 
+> [!definition] Definition
+> A **state function** (pressure, volume, temperature, internal energy, entropy, the potentials) has a value fixed by the equilibrium state; its change between two states is path-independent and its differential is **exact**. Heat and work are **not** state functions.
+
 > [!intuition] In one picture
 > A quantity that depends only on where the system is, not how it got there.
-
-> [!key] Definition
-> A **state function** (pressure, volume, temperature, internal energy, entropy, the potentials) has a value fixed by the equilibrium state; its change between two states is path-independent and its differential is **exact**. Heat and work are **not** state functions.
 
 ## Test and examples
 A differential $\mathrm dz=M\mathrm dx+N\mathrm dy$ is exact iff $\partial_yM=\partial_xN$. $E$ and $S$ pass; $\bar\mathrm dQ$ and $\bar\mathrm dW$ fail (the bar). For an ideal gas $\bar\mathrm dQ_{\rm rev}/T=C_V\mathrm dT/T+R\mathrm dV/V$ **is** exact (integrating factor $1/T$), which defines $S$.

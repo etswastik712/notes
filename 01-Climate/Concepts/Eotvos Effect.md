@@ -17,7 +17,7 @@ tags: [subject/climate, type/concept, extra/beyond, src/web, status/draft]
 > |---|---|
 > | 🔵 **Extra · beyond** | the whole note: a consequence of the vertical Coriolis component, not in the course (the underlying components are in [[CL12 Rotating Frames and the Coriolis Force]] §5) |
 
-> [!key] Statement
+> [!result] Statement
 > A body moving **east** at speed $u$ at latitude $\varphi$ feels an extra **upward** acceleration $2\Omega u\cos\varphi+u^2/a$ (it is lighter); moving **west** it is heavier. It comes from the vertical component of the Coriolis term, $+2\Omega\cos\varphi\,u$, plus the curvature term $u^2/a$.
 
 > [!intuition] Spinning faster, flung harder

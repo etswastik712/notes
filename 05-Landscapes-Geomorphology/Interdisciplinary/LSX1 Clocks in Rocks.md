@@ -57,12 +57,16 @@ A&A (printed p.121, summary p.157) say it twice: "once again we find the utility
 
 ## 2. The decay law
 ### 2.1 Derivation
-> [!derivation] 🟡 Extra · book: the law and its half-life (A&A pp.131–133)
-> Each unstable atom has the same probability per unit time $\lambda$ of decaying, independent of its history. In $dt$ the expected number of decays is $\lambda N\,dt$, so
+> [!derivation] Derivation · 🟡 Extra · book: the law and its half-life (A&A pp.131–133)
+> **1.** Each unstable atom has the same probability per unit time $\lambda$ of decaying, independent of its history. In $dt$ the expected number of decays is $\lambda N\,dt$, so
 >
 > $$\frac{dN}{dt}=-\lambda N\ \Rightarrow\ N(t)=N_0e^{-\lambda t}.$$
 >
-> The **half-life** is the time for $N=N_0/2$: $e^{-\lambda t_{1/2}}=\tfrac12$, so $t_{1/2}=\ln2/\lambda$. The **mean life** is $\tau=1/\lambda$, so $t_{1/2}=\tau\ln2=0.693\,\tau$ (A&A: "the half-life is 69 % of the mean life"). The **age** from a measurement of the remaining fraction is $t=\tau\ln(N_0/N)$.
+> **2.** The **half-life** is the time for $N=N_0/2$: $e^{-\lambda t_{1/2}}=\tfrac12$, so $t_{1/2}=\ln2/\lambda$.
+>
+> **3.** The **mean life** is $\tau=1/\lambda$, so $t_{1/2}=\tau\ln2=0.693\,\tau$ (A&A: "the half-life is 69 % of the mean life").
+>
+> **4.** The **age** from a measurement of the remaining fraction is $t=\tau\ln(N_0/N)$.
 
 > [!example] 🧮 Radiocarbon in numbers
 > $t_{1/2}(^{14}\text{C})=5730$ yr, so $\lambda=1.21\times10^{-4}$ yr$^{-1}$, $\tau=8267$ yr. After 1, 2, 5, 9 half-lives: $\tfrac12,\ \tfrac14,\ 3\%,\ 0.2\%$ remain, at ages 5.7, 11.5, 28.7 and 51.6 kyr: the **practical limit of $\sim50$ kyr** is nine half-lives. A 1 % error in $N$ gives $\delta t=\tau\,\delta N/N=83$ yr whatever the age (413 yr for 5 %): relative errors in $N$ turn into *absolute* errors in $t$, independent of how old the sample is, until $N$ is so small that counting dominates.
@@ -78,7 +82,7 @@ Chemists and geologists use $\lambda$ as a fixed number: no known temperature, p
 
 $$\lambda\approx f\,e^{-2G},\qquad G=\frac1\hbar\int_R^b\sqrt{2\mu\Big(\frac{2Z_de^2}{4\pi\varepsilon_0r}-Q\Big)}\,dr,\qquad b=\frac{2Z_de^2}{4\pi\varepsilon_0Q}.$$
 
-> [!derivation] 🔵 Extra · beyond (computed): half-lives across 24 orders of magnitude
+> [!derivation] Derivation · 🔵 Extra · beyond (computed): half-lives across 24 orders of magnitude
 > I evaluated $G$ by quadrature for five emitters with a square-well nuclear radius $R=1.2(A_d^{1/3}+4^{1/3})$ fm and $f=v/2R$ with an inside kinetic energy $Q+35$ MeV, with *no adjustable parameter*:
 >
 > | nucleus | $Q$ (MeV) | $2G$ | model $t_{1/2}$ | observed $t_{1/2}$ | model/observed |
@@ -102,7 +106,7 @@ $$P(z)=P_0\,e^{-\rho z/\Lambda},\qquad\Lambda\approx160\ \text{g cm}^{-2}\ \Righ
 The rate also depends on altitude and latitude and on shielding by snow, water or topography. Each attenuation length of air removed multiplies the production by $e$: at 5 km altitude the air column is about 540 g/cm² instead of 1033 g/cm² at sea level, so production is higher by $e^{(1033-540)/160}\approx22$ (my arithmetic with a standard-atmosphere column mass, ignoring the geomagnetic latitude effect; `[verify]`); the surface rate for $^{10}$Be at sea level and high latitude is of order $5$ atoms g$^{-1}$yr$^{-1}$ (recalled, `[verify]`; calibrated in practice on surfaces of known age). At a depth of 0.6 m the production is 36 % of the surface value, at 1.2 m 13 %, at 3 m 0.6 %.
 
 ### 4.2 The balance equation
-> [!derivation] 🟡 Extra · book + 🔵 checked: exposure age and erosion rate
+> [!derivation] Derivation · 🟡 Extra · book + 🔵 checked: exposure age and erosion rate
 > For a rock being lowered by erosion at a speed $\varepsilon$ (cm/yr), a sample at the surface was at depth $\varepsilon t$ a time $t$ ago. The concentration obeys production minus decay minus the loss of the layer carrying the atoms (A&A pp.137–140):
 >
 > $$\frac{dN}{dt}=P_0-\lambda N-\frac{\rho\varepsilon}\Lambda N\ \Rightarrow\ N(t)=\frac{P_0}{\lambda+\rho\varepsilon/\Lambda}\Big[1-e^{-(\lambda+\rho\varepsilon/\Lambda)t}\Big].$$
@@ -133,12 +137,18 @@ Quartz buried deeply enough to be shielded from cosmic rays stops producing nucl
 Uranium and thorium in minerals such as apatite and zircon decay by chains of alpha emissions; each alpha particle becomes a **helium** atom, which **diffuses out** of the grain when it is warm. Fission of $^{238}$U leaves a **trail of lattice damage** (a *fission track*) which **anneals** when warm. In both, the clock "starts" when the mineral has cooled enough to keep its product, so the age is the *time since the rock cooled through a characteristic temperature*, the **closure temperature**. A&A quote about **110 °C for apatite fission tracks** and **75 °C for apatite (U–Th)/He**; $^{40}$Ar/$^{39}$Ar in micas and feldspar close at higher temperatures (A&A pp.146–152).
 
 ### 5.1 Dodson's closure temperature
-> [!derivation] 🔵 Extra · beyond (iterated numerically): why a mineral "closes" at a temperature
-> A spherical grain of radius $a$ loses its daughter product by diffusion, with $D=D_0e^{-E/RT}$ (an **Arrhenius** law, the same form as racemisation, A&A Fig. 6.4) and a characteristic loss time $\sim a^2/D$. When the rock cools at a rate $\dot T=dT/dt<0$, the temperature falls and $D$ falls *exponentially*, so there is a fairly sharp temperature at which the diffusion time exceeds the time over which the temperature changes appreciably. Dodson (1973) made this exact: the apparent age is the time since the temperature was $T_c$, where
+> [!derivation] Derivation · 🔵 Extra · beyond (iterated numerically): why a mineral "closes" at a temperature
+> **1.** A spherical grain of radius $a$ loses its daughter product by diffusion, with $D=D_0e^{-E/RT}$ (an **Arrhenius** law, the same form as racemisation, A&A Fig. 6.4) and a characteristic loss time $\sim a^2/D$.
+>
+> **2.** When the rock cools at a rate $\dot T=dT/dt<0$, the temperature falls and $D$ falls *exponentially*, so there is a fairly sharp temperature at which the diffusion time exceeds the time over which the temperature changes appreciably. Dodson (1973) made this exact: the apparent age is the time since the temperature was $T_c$, where
 >
 > $$\boxed{T_c=\frac{E/R}{\ln\!\big(A\,\tau_c\,D_0/a^2\big)},\qquad\tau_c=\frac{RT_c^2}{E\,|\dot T|}}$$
 >
-> with $A=55$ for a sphere (8.7 for a plane sheet). It is an implicit equation, solved by iteration (it converges in a few steps). **$T_c$ depends on the cooling rate, only logarithmically**: faster cooling gives a higher closure temperature. With the apatite-He activation energy $E=138$ kJ/mol (recalled, `[verify]`) and a frequency factor $D_0/a^2=8.3\times10^{5}\ \text{s}^{-1}$ *chosen* so that $T_c=70\,^\circ$C at $10$ K/Myr (the real Durango-apatite value is in Farley 2000 and was not checked), I find
+> with $A=55$ for a sphere (8.7 for a plane sheet).
+>
+> **3.** It is an implicit equation, solved by iteration (it converges in a few steps). **$T_c$ depends on the cooling rate, only logarithmically**: faster cooling gives a higher closure temperature.
+>
+> **4.** With the apatite-He activation energy $E=138$ kJ/mol (recalled, `[verify]`) and a frequency factor $D_0/a^2=8.3\times10^{5}\ \text{s}^{-1}$ *chosen* so that $T_c=70\,^\circ$C at $10$ K/Myr (the real Durango-apatite value is in Farley 2000 and was not checked), I find
 
 | cooling rate | 1 K/Myr | 10 K/Myr | 100 K/Myr |
 |---|---|---|---|
@@ -182,7 +192,7 @@ The assumption "horizontal isotherms" is fine for high-temperature systems, but 
 > 9. A zircon age of 30 Ma and a closure temperature 180 °C; the surface is at 10 °C and $G=30$ °C/km. The mean exhumation rate?
 > 10. Why is the age uncertainty $\delta t=\tau\,\delta N/N$ independent of $t$?
 
-> [!example]- Answers
+> [!solution]- Answers
 > 1. 3 half-lives: $3\times5730=17.2$ kyr; $\delta t=\tau\,\delta N/N=8267\times0.02=165$ yr.
 > 2. $e^{-\lambda t_{1/2}}=\tfrac12\Rightarrow t_{1/2}=\ln2/\lambda$; the mean of $\lambda e^{-\lambda t}$ is $1/\lambda$.
 > 3. $1/\sqrt{25}=20\%$; for 1 % one needs $10^{4}$ counts, i.e. $10^{4}/25\ \text{h}=400$ h $=16.7$ days.

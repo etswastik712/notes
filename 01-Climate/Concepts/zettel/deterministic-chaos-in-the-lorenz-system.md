@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Deterministic Chaos in the Lorenz System
 
-A dynamical property where a fully deterministic nonlinear system displays trajectory evolution that is acutely sensitive to microscopic perturbations in initial states. Over extended integration intervals, this sensitivity causes macroscopic divergence across trajectories originating from nearly identical coordinates.
+> [!result] Source note
+> A dynamical property where a fully deterministic nonlinear system displays trajectory evolution that is acutely sensitive to microscopic perturbations in initial states. Over extended integration intervals, this sensitivity causes macroscopic divergence across trajectories originating from nearly identical coordinates.
 
 ## Links
 - example-of:: [[zettel/lorenz-system]] — The Lorenz system provides the explicit set of three differential equations illustrating deterministic chaotic dynamics

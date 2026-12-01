@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Parameter Sensitivity via Logarithmic Differentiation
 
-A perturbation method applying logarithmic differentiation to the planetary radiative equilibrium equation to relate relative fractional changes in solar constant and planetary co-albedo directly to fractional changes in equilibrium surface temperature.
+> [!result] Source note
+> A perturbation method applying logarithmic differentiation to the planetary radiative equilibrium equation to relate relative fractional changes in solar constant and planetary co-albedo directly to fractional changes in equilibrium surface temperature.
 
 $$\frac{\Delta S}{S} - \frac{\Delta \alpha}{1 - \alpha} = 4 \frac{\Delta T_s}{T_s}$$
 

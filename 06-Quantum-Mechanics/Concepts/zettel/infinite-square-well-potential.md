@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Infinite Square Well Potential
 
-A one-dimensional potential that is identically zero inside a finite interval between zero and width a, and infinite everywhere outside. This potential strictly confines a particle to the interior domain since the wavefunction must vanish where the potential is infinite.
+> [!result] Source note
+> A one-dimensional potential that is identically zero inside a finite interval between zero and width a, and infinite everywhere outside. This potential strictly confines a particle to the interior domain since the wavefunction must vanish where the potential is infinite.
 
 $$V(x) = \begin{cases} 0 & 0 < x < a \\ \infty & \text{elsewhere} \end{cases}$$
 

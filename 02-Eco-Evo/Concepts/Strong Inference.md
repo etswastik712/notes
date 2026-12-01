@@ -15,14 +15,14 @@ tags: [subject/eco-evo, type/concept, extra/book, src/paper, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟡 **extra · book:** from Pigliucci (2002) ([[Pigliucci_Philosophy of Ecology.pdf#page=5|PDF p.5–6]]), a *detailed reading*. It is not examinable; it names the method that the case-study papers in [[EE01 Introduction to Biology and Ecological Thinking]] actually follow.
 
-> [!intuition] Twenty questions
-> You do not win twenty questions by asking "is it a dog?" over and over. You win by asking questions whose answers split the remaining possibilities in half. Strong inference is the same: design the test so that each outcome kills some hypotheses.
-
-> [!key] Platt's four steps (1964)
+> [!method] Method · Platt's four steps (1964)
 > 1. Devise **several** (not just two) alternative hypotheses.
 > 2. Devise a crucial experiment with alternative outcomes, each excluding one or more hypotheses.
 > 3. Carry it out as cleanly as possible.
 > 4. Recycle: make sub-hypotheses to refine what remains.
+
+> [!intuition] Twenty questions
+> You do not win twenty questions by asking "is it a dog?" over and over. You win by asking questions whose answers split the remaining possibilities in half. Strong inference is the same: design the test so that each outcome kills some hypotheses.
 
 - Roots: Bacon's *New Organon*, Chamberlin's **method of multiple working hypotheses** (1897), Popper's falsification. It addresses *under-determination*: one data set can fit many theories.
 - Danger it guards against: falling in love with one theory. With only a hypothesis and its "null", rejecting the null wins the alternative by default.

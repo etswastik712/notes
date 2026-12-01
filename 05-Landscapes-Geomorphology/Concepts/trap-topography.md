@@ -20,7 +20,7 @@ tags: [subject/landscapes, type/concept, taught, src/slides, status/draft]
 
 ![[dec_003.jpg|360]] ![[dec_025.jpg|360]] ![[dec_026.jpg|360]]
 
-> [!key] Key facts
+> [!result] Key facts
 > - Signature of the Deccan: flat-topped hills, steeply inclined slopes and gently undulating valley floors (slides 25–26).
 > - Hard layer = dense flow core; soft layer = vesicular crust and base, boles, intertrappean beds.
 > - Occasionally pinnacled (Mangi Tungi, slides 27–28) where a single core survives.

@@ -154,7 +154,7 @@ The transform does no physics by itself; it is a change of description. It becom
 Take the normalised Gaussian packet
 $$\psi(x)=(2\pi\sigma^2)^{-1/4}\exp\!\Big(-\frac{x^2}{4\sigma^2}\Big).$$
 
-> [!derivation] Widths of a Gaussian pair
+> [!derivation] Derivation · Widths of a Gaussian pair
 > **Position.** $|\psi|^2=(2\pi\sigma^2)^{-1/2}e^{-x^2/2\sigma^2}$ is a normalised Gaussian of variance $\sigma^2$, so $\Delta x=\sigma$.
 >
 > **Momentum space.** Using $\int e^{-ax^2+bx}\,\mathrm dx=\sqrt{\pi/a}\;e^{b^2/4a}$ with $a=1/4\sigma^2$ and $b=-ik$,
@@ -203,7 +203,7 @@ Confine an electron to a region of size $r$ around a proton. Its momentum spread
 $$E(r)\sim\frac{\hbar^2}{2m_er^2}-\frac{e^2}{4\pi\varepsilon_0r}.$$
 The Coulomb term pulls the electron in; the uncertainty term pushes it out. Classically the electron would fall to $r=0$ and radiate away infinite energy. Quantum mechanically squeezing $r$ raises the kinetic energy as $1/r^2$, **faster** than the potential falls as $1/r$: the atom is **stable** and has a definite size.
 
-> [!derivation] Minimising $E(r)$
+> [!derivation] Derivation · Minimising $E(r)$
 > $$\frac{\mathrm dE}{\mathrm dr}=-\frac{\hbar^2}{m_er^3}+\frac{e^2}{4\pi\varepsilon_0r^2}=0\ \Longrightarrow\ r_{\min}=\frac{4\pi\varepsilon_0\hbar^2}{m_ee^2}\equiv a_0,\qquad E_{\min}=-\frac{\hbar^2}{2m_ea_0^2}=-\frac{m_ee^4}{2(4\pi\varepsilon_0)^2\hbar^2}.$$
 > **Numbers** (CODATA): $a_0=5.2918\times10^{-11}$ m $=0.529$ Å and $E_{\min}=-2.180\times10^{-18}$ J $=-13.61$ eV. The measured ionisation energy is $13.606$ eV and the radius $0.529$ Å.
 
@@ -221,7 +221,7 @@ The Coulomb term pulls the electron in; the uncertainty term pushes it out. Clas
 
 Localising a particle to $\Delta x$ needs $\Delta p\sim\hbar/\Delta x$. When $\Delta x\sim\hbar/mc$, $\Delta p\sim mc$ and relativistic effects can no longer be neglected. The course stays in the **non-relativistic regime**, where momenta are $\ll mc$.
 
-> [!derivation] Dimensional analysis picks the length
+> [!derivation] Derivation · Dimensional analysis picks the length
 > A length $\ell=\hbar^ac^bm^d$ built from $[\hbar]=\mathrm{kg\,m^2\,s^{-1}}$, $[c]=\mathrm{m\,s^{-1}}$, $[m]=\mathrm{kg}$ needs matching powers of kg, m and s separately:
 > $$\text{kg: }a+d=0,\qquad\text{m: }2a+b=1,\qquad\text{s: }-a-b=0\ \Longrightarrow\ a=1,\ b=-1,\ d=-1.$$
 > Three equations, three unknowns, one solution: **the only length from $\hbar,c,m$ is $\propto\hbar/(mc)$**. Dimensional analysis fixes the scaling but not the number in front; the number $\sim1$ came from setting the localisation momentum equal to $mc$.
@@ -241,7 +241,7 @@ Localising a particle to $\Delta x$ needs $\Delta p\sim\hbar/\Delta x$. When $\D
 
 **Photon momentum.** Light of wavelength $\lambda$ carries energy $E=h\nu=hc/\lambda$ and momentum $p=h/\lambda=E/c$. The photoelectric effect showed the quantised energy; **Compton scattering (1923)** showed the localised momentum.
 
-> [!derivation] Compton shift from four-momentum conservation
+> [!derivation] Derivation · Compton shift from four-momentum conservation
 > A photon of wavelength $\lambda$ scatters from an electron at rest through an angle $\theta$, leaving with $\lambda'$. Let $P_\gamma,P_\gamma'$ be the photon four-momenta and $P_e,P_e'$ the electron's, with $P_e=(m_ec,0)$. From $P_\gamma+P_e=P_\gamma'+P_e'$,
 > $$(P_e')^2=(P_\gamma-P_\gamma'+P_e)^2\ \Longrightarrow\ P_e\!\cdot\!(P_\gamma-P_\gamma')=P_\gamma\!\cdot\!P_\gamma'$$
 > (using $P_\gamma^2=P_\gamma'^2=0$ and $P_e^2=P_e'^2=m_e^2c^2$). Evaluating: left side $=m_e(E_\gamma-E_\gamma')=m_ehc\,\dfrac{\lambda'-\lambda}{\lambda\lambda'}$; right side $=\dfrac{h^2}{\lambda\lambda'}(1-\cos\theta)$. Hence
@@ -326,7 +326,7 @@ No assigned reading is stated in the folder. The two books present are **Griffit
 9. **de Broglie.** Find $\lambda$ for (a) an electron at 150 V, (b) a neutron at 2200 m s$^{-1}$, (c) a baseball of 0.145 kg at 40 m s$^{-1}$. Which can show diffraction from a crystal with spacing 0.2 nm?
 10. **Dimensions.** Find the unique time that can be built from $\hbar$, $m$ and $c$, and evaluate it for the electron. Explain why the same method cannot fix a pure number such as $1/2\pi$.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $P=2\times0.15\,(1+\cos\delta)$: $\delta=0$: $0.60$; $\pi/3$: $0.45$; $\pi$: $0$. Adding probabilities gives $0.30$ for every $\delta$.
 > 2. $\int A^2\cos^2kx\,\mathrm dx$ diverges (the integrand averages $A^2/2$ over an infinite line). $\cos kx=\tfrac12(e^{ikx}+e^{-ikx})$: momentum $+\hbar k$ with probability $1/2$ and $-\hbar k$ with probability $1/2$. It is idealised: a real state is a normalisable packet built from such waves.
 > 3. $\sin\theta=0.1226\text{ nm}/1\ \mu\text{m}=1.2\times10^{-4}$ rad; $\Delta p\sim h/a=6.6\times10^{-28}$ kg m s$^{-1}$. A ten-fold larger spread needs $a=0.1\ \mu$m.

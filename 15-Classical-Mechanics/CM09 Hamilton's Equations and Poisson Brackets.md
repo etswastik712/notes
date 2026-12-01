@@ -91,6 +91,17 @@ They are $2s$ first-order equations replacing $s$ second-order ones, and are cal
 > $$H=\frac{p_\theta^2}{2I'_1}+\frac{(p_\phi-p_\psi\cos\theta)^2}{2I'_1\sin^2\theta}+\frac{p_\psi^2}{2I_3}+\mu gl\cos\theta.$$
 > With the CM07 numbers ($I'_1=1$, $I_3=0.4$, $\mu gl=1$, $p_\psi=M_3=3.2$, $p_\phi=M_z=3.475$, start at $\theta_0=60^\circ$, $p_\theta=0$) I integrate Hamilton's equations for $\theta,p_\theta$ only (the other two coordinates are cyclic): $\theta$ oscillates between **$9.5319^\circ$ and $60.0000^\circ$**, exactly the turning angles found from $U_{\rm eff}$ in CM07, and $H$ drifts by only $2.4\times10^{-10}$ (`cm09_numbers.py` §3). The reduced "effective" energy is $E'=H-p_\psi^2/2I_3-\mu gl=1.84375$, again CM07's value.
 
+> [!example] Worked example · Why the Legendre transform trades a velocity for a momentum
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> Assume the momentum relation $p=\partial L/\partial\dot q$ can be inverted locally. Define $H=p\dot q-L$ after solving for $\dot q(q,p,t)$.
+>
+> **1.** Take the total differential. Terms multiplying $d\dot q$ cancel because their coefficient is $p-L_{\dot q}=0$. What remains is $dH=\dot q\,dp-L_q\,dq-L_t\,dt$.
+>
+> **2.** Compare independent coefficients at fixed time. This gives $H_p=\dot q$ and $H_q=-L_q=-\dot p$ on solutions.
+>
+> **3.** A singular velocity Hessian can prevent the inversion. Gauge fields provide an example in which constraints require a separate treatment.
+
 ## 2. The Routhian (LL §41)
 <span class="scope-extra-book">extra · book</span>
 
@@ -114,21 +125,22 @@ The first term is constant and may be dropped (LL's remark). With $\phi$ cyclic 
 ## 3. Poisson brackets (LL §42)
 <span class="scope-taught">taught</span>
 
-Let $f(p,q,t)$ be any function on phase space. Its total derivative along the motion is $df/dt=\partial f/\partial t+\sum_k\left(\frac{\partial f}{\partial q_k}\dot q_k+\frac{\partial f}{\partial p_k}\dot p_k\right)$, and substituting Hamilton's equations (42.1)-(42.2)
-
-$$\frac{df}{dt}=\frac{\partial f}{\partial t}+[H,f],\qquad[f,g]=\sum_k\left(\frac{\partial f}{\partial p_k}\frac{\partial g}{\partial q_k}-\frac{\partial f}{\partial q_k}\frac{\partial g}{\partial p_k}\right)\ \ (42.5).$$
-
-(LL's convention; see the warning at the top: most books have the opposite sign.) A function is an **integral of the motion** if $\partial f/\partial t+[H,f]=0$ (42.3); if it has no explicit time dependence, $[H,f]=0$ (42.4). In particular $\dot q_k=[H,q_k]$ and $\dot p_k=[H,p_k]$.
-
-**Properties** (LL, directly from the definition): $[f,g]=-[g,f]$ (42.6); $[f,c]=0$ for a constant $c$ (42.7); bilinearity (42.8); Leibniz rule $[f_1f_2,g]=f_1[f_2,g]+f_2[f_1,g]$ (42.9); $\partial[f,g]/\partial t=[\partial f/\partial t,g]+[f,\partial g/\partial t]$ (42.10). If one function is a coordinate or momentum the bracket is a derivative: $[f,q_k]=\partial f/\partial p_k$ (42.11) and $[f,p_k]=-\partial f/\partial q_k$ (42.12); in particular the **fundamental brackets** (42.13)
-
-$$[q_i,q_k]=0,\qquad[p_i,p_k]=0,\qquad[p_i,q_k]=\delta_{ik}.$$
-
-**Jacobi's identity** (42.14): $[f,[g,h]]+[g,[h,f]]+[h,[f,g]]=0$. LL's proof: the left side is a linear homogeneous function of the second derivatives of $f,g,h$; collecting those of $f$, the first bracket has none, and the other two give $D_1D_2-D_2D_1$ with $D_1=[g,\cdot]$ and $D_2=[h,\cdot]$, a first-order differential operator with no second derivatives, so they cancel; the same holds for $g$ and $h$.
-
-**Poisson's theorem** (42.15): *if $f$ and $g$ are integrals of the motion, so is $[f,g]$.* For $f,g$ without explicit time dependence, put $h=H$ in Jacobi: $[H,[f,g]]=-[f,[g,H]]-[g,[H,f]]=0$ if $[H,f]=[H,g]=0$. The time-dependent case works the same way through (42.16). LL cautions that the theorem does not always give a new integral: there are only $2s-1$ independent ones, and the bracket may be a constant or a function of $f$ and $g$.
-
-**Problems (LL §42).** Define $\mathbf M=\mathbf r\times\mathbf p$. (1) $[M_x,p_y]=-\partial M_x/\partial y=-p_z$, $[M_x,p_x]=0$, $[M_x,p_z]=p_y$, and cyclic permutations. (2) $[M_x,M_y]=-M_z$, $[M_y,M_z]=-M_x$, $[M_z,M_x]=-M_y$ (valid for the total angular momentum of any system). (3) For any function $\phi$ spherically symmetric about the origin (depending only on $r^2$, $p^2$, $\mathbf r\cdot\mathbf p$), $[\phi,M_z]=0$. (4) For a vector function $\mathbf f(\mathbf r,\mathbf p)$, $[\mathbf f,M_z]=\mathbf f\times\mathbf n$ with $\mathbf n$ the unit vector along $z$.
+> [!derivation] Derivation · Poisson brackets (LL §42)
+> **1.** Let $f(p,q,t)$ be any function on phase space. Its total derivative along the motion is $df/dt=\partial f/\partial t+\sum_k\left(\frac{\partial f}{\partial q_k}\dot q_k+\frac{\partial f}{\partial p_k}\dot p_k\right)$, and substituting Hamilton's equations (42.1)-(42.2)
+>
+> $$\frac{df}{dt}=\frac{\partial f}{\partial t}+[H,f],\qquad[f,g]=\sum_k\left(\frac{\partial f}{\partial p_k}\frac{\partial g}{\partial q_k}-\frac{\partial f}{\partial q_k}\frac{\partial g}{\partial p_k}\right)\ \ (42.5).$$
+>
+> **2.** (LL's convention; see the warning at the top: most books have the opposite sign.) A function is an **integral of the motion** if $\partial f/\partial t+[H,f]=0$ (42.3); if it has no explicit time dependence, $[H,f]=0$ (42.4). In particular $\dot q_k=[H,q_k]$ and $\dot p_k=[H,p_k]$.
+>
+> **3.** **Properties** (LL, directly from the definition): $[f,g]=-[g,f]$ (42.6); $[f,c]=0$ for a constant $c$ (42.7); bilinearity (42.8); Leibniz rule $[f_1f_2,g]=f_1[f_2,g]+f_2[f_1,g]$ (42.9); $\partial[f,g]/\partial t=[\partial f/\partial t,g]+[f,\partial g/\partial t]$ (42.10). If one function is a coordinate or momentum the bracket is a derivative: $[f,q_k]=\partial f/\partial p_k$ (42.11) and $[f,p_k]=-\partial f/\partial q_k$ (42.12); in particular the **fundamental brackets** (42.13)
+>
+> $$[q_i,q_k]=0,\qquad[p_i,p_k]=0,\qquad[p_i,q_k]=\delta_{ik}.$$
+>
+> **4.** **Jacobi's identity** (42.14): $[f,[g,h]]+[g,[h,f]]+[h,[f,g]]=0$. LL's proof: the left side is a linear homogeneous function of the second derivatives of $f,g,h$; collecting those of $f$, the first bracket has none, and the other two give $D_1D_2-D_2D_1$ with $D_1=[g,\cdot]$ and $D_2=[h,\cdot]$, a first-order differential operator with no second derivatives, so they cancel; the same holds for $g$ and $h$.
+>
+> **5.** **Poisson's theorem** (42.15): *if $f$ and $g$ are integrals of the motion, so is $[f,g]$.* For $f,g$ without explicit time dependence, put $h=H$ in Jacobi: $[H,[f,g]]=-[f,[g,H]]-[g,[H,f]]=0$ if $[H,f]=[H,g]=0$. The time-dependent case works the same way through (42.16). LL cautions that the theorem does not always give a new integral: there are only $2s-1$ independent ones, and the bracket may be a constant or a function of $f$ and $g$.
+>
+> **6.** **Problems (LL §42).** Define $\mathbf M=\mathbf r\times\mathbf p$. (1) $[M_x,p_y]=-\partial M_x/\partial y=-p_z$, $[M_x,p_x]=0$, $[M_x,p_z]=p_y$, and cyclic permutations. (2) $[M_x,M_y]=-M_z$, $[M_y,M_z]=-M_x$, $[M_z,M_x]=-M_y$ (valid for the total angular momentum of any system). (3) For any function $\phi$ spherically symmetric about the origin (depending only on $r^2$, $p^2$, $\mathbf r\cdot\mathbf p$), $[\phi,M_z]=0$. (4) For a vector function $\mathbf f(\mathbf r,\mathbf p)$, $[\mathbf f,M_z]=\mathbf f\times\mathbf n$ with $\mathbf n$ the unit vector along $z$.
 
 > [!example] Worked example 6: the bracket algebra checked symbolically (🔵)
 > All of these are verified with computer algebra (`cm09_numbers.py` §1). The fundamental brackets give $[x,p_x]=-1$ and $[p_x,x]=+1$ (42.13); $[M_x,p_y]=-p_z$, $[M_x,p_z]=p_y$, $[M_x,p_x]=0$ (Problem 1); $[M_x,M_y]+M_z=0$, $[M_y,M_z]+M_x=0$, $[M_z,M_x]+M_y=0$ (Problem 2); $[\phi(r^2,p^2,\mathbf r\cdot\mathbf p),M_z]=0$ (Problem 3); $[\mathbf r,M_z]=(y,-x,0)=\mathbf r\times\mathbf n$ (Problem 4); Jacobi's identity vanishes identically for three arbitrary test functions. For a central force, $[H,M_z]=0$ with $H=p^2/2m+U(r)$ ($M_z$ conserved), and Poisson's theorem applied to the integrals $M_x,M_y$ returns $[M_x,M_y]=-M_z$, an integral we already knew (LL's "trivial" case).

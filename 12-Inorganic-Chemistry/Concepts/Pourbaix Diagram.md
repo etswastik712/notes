@@ -15,11 +15,11 @@ tags: [subject/chemistry, type/concept, extra/book, src/book, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟡 **Extra · book:** S&A §5.14 (beyond the Quiz 2 excerpt).
 
+> [!definition] Definition and key results
+> Lines of slope $-(m/\nu)59$ mV/pH separate regions; the water lines bound the practical region; natural waters sit between pH 4 and 9.
+
 > [!intuition] In one picture
 > A map of which species of an element is most stable at each potential and pH.
-
-> [!key] Definition and key results
-> Lines of slope $-(m/\nu)59$ mV/pH separate regions; the water lines bound the practical region; natural waters sit between pH 4 and 9.
 
 Used to predict corrosion, immunity and passivation of metals.
 

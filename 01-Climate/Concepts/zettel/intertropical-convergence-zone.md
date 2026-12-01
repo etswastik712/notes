@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Intertropical Convergence Zone
 
-The low-pressure belt situated near the equator where trade winds converge and heated air ascends within the tropical overturning cells, migrating latitudinally across seasons.
+> [!result] Source note
+> The low-pressure belt situated near the equator where trade winds converge and heated air ascends within the tropical overturning cells, migrating latitudinally across seasons.
 
 ## Links
 - part-of:: [[zettel/atmospheric-convection-cell]] — The ITCZ forms the ascending low-pressure branch where tropical cells converge at the surface

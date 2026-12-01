@@ -14,11 +14,11 @@ tags: [subject/climate, type/concept, taught, extra/beyond, src/argha, src/suhas
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** transparent regions of the spectrum (Argha L5 sl. 59; Suhas notes p.15) · 🔵 **extra:** the 25 % number, the ozone notch, closing the window
 
+> [!definition] Definition
+> An **atmospheric window** is a wavelength range in which the atmosphere is nearly transparent. Two matter for climate: the **visible/near-UV window** (0.3–0.7 µm: sunlight reaches the surface) and the **infrared window at 8–12 µm** (surface emission escapes to space), interrupted by the **ozone notch at 9.6 µm**.
+
 > [!intuition] In one picture
 > A curtain with holes: light leaks through where the weave is open. In the visible the gases are transparent (sunlight reaches the ground); in the infrared the main hole is 8–12 µm, where the surface can see straight to space.
-
-> [!key] Definition
-> An **atmospheric window** is a wavelength range in which the atmosphere is nearly transparent. Two matter for climate: the **visible/near-UV window** (0.3–0.7 µm: sunlight reaches the surface) and the **infrared window at 8–12 µm** (surface emission escapes to space), interrupted by the **ozone notch at 9.6 µm**.
 
 - A 288 K surface sends **25 %** of its blackbody emission into 8–12 µm (numerical integral of the Planck curve); 19 % lies in the CO₂ 13–17 µm band and 37 % beyond 17 µm (water-vapour rotation band, saturated near the ground). The leak $1-\varepsilon=0.22$ of the leaky layer ([[One-Layer Greenhouse Model]]) is close to the window fraction.
 - At wavelengths outside the windows, satellites see the **cold upper layer** (brightness temperature ≈ 220 K at 15 µm), in the window they see the **warm ground** (≈ 288 K): the **emission level** idea.

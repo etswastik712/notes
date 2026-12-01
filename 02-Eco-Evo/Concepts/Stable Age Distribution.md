@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the simulation and its two lessons: total size grows exponentially; age proportions become constant ([[02_StageStructuredDynamics_11-Aug-2026.pdf#page=19|slide 19]])
 
+> [!definition] Definition
+> After transients, $\mathbf n_t\to c\,\lambda^t\mathbf w$: the age proportions are fixed by the right eigenvector $\mathbf w$ of $\mathbf L$ (normalised to sum 1) and the whole population multiplies by the dominant eigenvalue $\lambda$ each step.
+
 > [!intuition] In one picture
 > Shake a box of marbles and it settles. Whatever age mix you start with, the matrix keeps squeezing the population toward one shape that it only rescales.
-
-> [!key] Definition
-> After transients, $\mathbf n_t\to c\,\lambda^t\mathbf w$: the age proportions are fixed by the right eigenvector $\mathbf w$ of $\mathbf L$ (normalised to sum 1) and the whole population multiplies by the dominant eigenvalue $\lambda$ each step.
 
 ## Where the SAD comes from
 Seek $\mathbf n_t=\lambda^t\mathbf w$. The sub-diagonal rows give $\lambda w_{x+1}=P_xw_x$, so $w_x=w_1\,l_x\lambda^{-(x-1)}$ with $l_x=P_1\cdots P_{x-1}$; the first row then gives the discrete **Euler-Lotka** condition $1=\sum_xF_xl_x\lambda^{-x}$, whose single positive root is $\lambda$. The right-hand side falls as $\lambda$ rises and equals $R_0$ at $\lambda=1$, so $\lambda>1\iff R_0>1$.

@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Countability of Subsets
 
-Every non-empty subset of a countable set is countable. If the ambient set is finite, the subset is finite; if the ambient set is countably infinite and the subset infinite, the subset is countably infinite via the well-ordering principle.
+> [!result] Source note
+> Every non-empty subset of a countable set is countable. If the ambient set is finite, the subset is finite; if the ambient set is countably infinite and the subset infinite, the subset is countably infinite via the well-ordering principle.
 
 $$n_{k+1} = \min\{n \in \mathbb{N} : n > n_k, f(n) \in S\}$$
 

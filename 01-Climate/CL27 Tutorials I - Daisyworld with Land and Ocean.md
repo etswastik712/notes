@@ -75,7 +75,8 @@ patches $T_w=T+q'(A-A_w)$, $T_b=T+q'(A-A_b)$ with $q'=20$ K, growth $\beta(T)=1-
 ## 2. Tutorial 2, Part 1: Daisyworld with an Ocean (bare planet)
 <span class="scope-taught">taught</span> *handout `daisyworld_ocean_handout.pdf` (12 pp, read in full); app "How it works" (read in full)*
 
-**Model.** Three heat stores with one temperature each: **land** (30 % of the planet, $C_L=10^7$, ≈ 2 months), **mixed layer** (70 %, $C_m=4.2\times10^6\times75\approx3.2\times10^8$, ≈ 30× land, ≈ 5 yr), **deep ocean** (≈ 1,000 m, $C_d=4.2\times10^9$, ≈ 190 yr), with $C\,dT/dt=Q(1-A)-(a+bT)-\ldots+\text{weather}$, $a=203.3$ W m⁻², $b=2.09$ W m⁻² K⁻¹ (so the app's λ is 2.09, not Argha's 3.8: it includes other feedbacks), land–ocean exchange $k=15$, mixed–deep $\gamma_o=0.7$ W m⁻² K⁻¹, $Q=342L$ with $L=1.05$. **Weather**: a random push, the same on land and ocean, spread $\sigma=30$ W m⁻² for a day's mean; with "Day and seasons" it lasts ≈ 3 days (98.6 % hourly retention), sun ±30 % through the year. The theory is [[CL23 The Ocean's Ledger II - Heat Capacity and Climate Inertia]] §5–7.
+> [!model] Model
+> **Model.** Three heat stores with one temperature each: **land** (30 % of the planet, $C_L=10^7$, ≈ 2 months), **mixed layer** (70 %, $C_m=4.2\times10^6\times75\approx3.2\times10^8$, ≈ 30× land, ≈ 5 yr), **deep ocean** (≈ 1,000 m, $C_d=4.2\times10^9$, ≈ 190 yr), with $C\,dT/dt=Q(1-A)-(a+bT)-\ldots+\text{weather}$, $a=203.3$ W m⁻², $b=2.09$ W m⁻² K⁻¹ (so the app's λ is 2.09, not Argha's 3.8: it includes other feedbacks), land–ocean exchange $k=15$, mixed–deep $\gamma_o=0.7$ W m⁻² K⁻¹, $Q=342L$ with $L=1.05$. **Weather**: a random push, the same on land and ocean, spread $\sigma=30$ W m⁻² for a day's mean; with "Day and seasons" it lasts ≈ 3 days (98.6 % hourly retention), sun ±30 % through the year. The theory is [[CL23 The Ocean's Ledger II - Heat Capacity and Climate Inertia]] §5–7.
 
 | Run | Handout | 🔵 Reproduced |
 |---|---|---|
@@ -120,7 +121,7 @@ Also reproduced: without the deep ocean the cycle is ≈ 7.4 yr, with it ≈ 7.9
 5. **Weather and memory.** A mixed layer adds up random pushes. If the pushes are independent from day to day, how does the standard deviation of the average of $N$ days shrink, and why do the bars sit *above* that line for the ocean?
 6. **Forecast.** The Arabian Sea cools from ≈ 30 °C in May to ≈ 27 °C in August. Which ingredients of the real ocean are missing from the model, and which three of Joy's lectures supply them?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. On land $A$ runs from 0.25 (all black) to 0.75 (all white): a swing of 0.5; the ocean contributes a fixed $(1-f)A_o$, so the planet's swing is $0.5f$. All black: $T=[917\times0.75/(5.67\times10^{-8})]^{1/4}=$ 331.9 K = **58.7 °C** (🔵 for $A=0.25$); all white: $A=0.75$, $T=[917\times0.25/\sigma]^{1/4}=252.2$ K = **−20.9 °C**.
 > 2. All land: $10^7/5.4=1.85\times10^6$ s = **21 d**. 30 % ocean, 50 m: $C=0.7\times10^7+0.3\times4.1\times10^6\times50=6.9\times10^7$: **148 d**. 70 % ocean, 200 m: $C=0.3\times10^7+0.7\times4.1\times10^6\times200=5.77\times10^8$: **3.4 yr**.
 > 3. The final state has $dT/dt=0$ so $C$ drops out, and the bare planet's equilibrium shift ($\approx\Delta F/\lambda$) is the same. The daisy planet is pulled back by biology on a years-long clock; a larger $C$ stretches the warming over more years, so the daisies have time to respond and the peak is lower.

@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Temperature-Dependent Ice-Albedo Feedback
 
-A zero-dimensional energy balance model incorporating a piecewise temperature-dependent surface albedo that represents high reflectance in cold, glaciated conditions (snowball Earth) and lower reflectance at higher temperatures, creating multiple radiative equilibria between net shortwave gain and longwave loss.
+> [!result] Source note
+> A zero-dimensional energy balance model incorporating a piecewise temperature-dependent surface albedo that represents high reflectance in cold, glaciated conditions (snowball Earth) and lower reflectance at higher temperatures, creating multiple radiative equilibria between net shortwave gain and longwave loss.
 
 $$a(T) = \begin{cases} 0.7, & T < 253 \text{ K} \\ 0.7 - \frac{T - 253}{40} \cdot 0.5, & 253 \le T \le 293 \text{ K} \\ 0.2, & T > 293 \text{ K} \end{cases}$$
 

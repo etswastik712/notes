@@ -54,7 +54,7 @@ flowchart LR
 > [!example] 🖼 Slides 1–2: title and the Deccan Volcanic Province
 > **Slide 1** (title): a Western Ghats landscape of basalt cliffs and a free-standing pinnacle; the course unit is *Geomorphic Features of the Deccan Traps Terrain*. **Slide 2**: a map of western and central India with the **Deccan Volcanic Province** shaded in green (the Arabian Sea at left, the Bay of Bengal at right, craton outlines and rift trends in grey/black). Two area labels: **≈380,000 km²** (the area of the present main province) and **≈500,000 km²** (the larger area enclosing the outliers and the Kachchh/Saurashtra and Malwa extensions); red stars mark early-magmatic sites (≈68–1 Ma) and green dots offshore basalt samples. *Text:* one of the largest **Large Igneous Provinces** in the world; considered the primary cause of the **Cretaceous–Paleogene mass extinction**; the **highest exposed continuous stack is 1642 m at Mt. Kalsubai**, the **onland composite stratigraphic thickness is ≈3000 m**; **total erupted volume onland ≈617,700 km³**.
 
-> [!derivation] 🔵 Extra: how thick is the average pile? (computed)
+> [!derivation] Derivation · 🔵 Extra: how thick is the average pile? (computed)
 > $617{,}700\ \mathrm{km^3}/500{,}000\ \mathrm{km^2}=\mathbf{1.2\ km}$ (or $1.6$ km if spread over $380{,}000$ km²): so the **maximum stack (≈3 km)** is two to three times the province average, and the highest *continuous* section in one place (1642 m) is about the average thickness: the pile is thickest at the Western Ghats and thins eastward. (For scale: 617,700 km³ is a cube **85 km on a side**, about **16 %** of the volume of the Mediterranean Sea.)
 
 ![[dec_003.jpg|420]] ![[dec_004.jpg|420]]
@@ -82,7 +82,7 @@ flowchart LR
 >
 > *Note the two numbers for Kalsubai: slide 2 gives the highest continuous stack as 1642 m; slide 8 says 1646–1660 m (summit elevation above sea level vs stack thickness). They refer to different things, not an inconsistency.*
 
-> [!derivation] 🔵 Extra: the slope of the eastward tilt (computed)
+> [!derivation] Derivation · 🔵 Extra: the slope of the eastward tilt (computed)
 > A crest at about 1,000 m and a sea-level outlet 700 km to the east give a mean gradient of $1000\ \mathrm m/700\ \mathrm{km}=1.4\ \mathrm{m/km}\approx0.08^\circ$: the tilt is tiny, which is why flows that were horizontal when erupted still look horizontal, and why the east-flowing rivers (Godavari, Krishna, Bhima) have such gentle gradients compared with the west-flowing coastal rivers that fall ≈1,000 m in 50–100 km (≈10–20 m/km, ten times steeper): they cut headward faster, which is the mechanism of *scarp retreat*.
 
 <!-- ls-depth:LS18:1 -->
@@ -140,7 +140,7 @@ flowchart LR
 >
 > Low rates → inflated hummocky *pāhoehoe* with tumuli, lava lobes and knobby micro-relief; high rates → extensive flat **sheet flows** that form broad high plateaus and steep cliffs.
 
-> [!derivation] 🔵 Extra: how long does a flow stay molten? (order of magnitude, computed in `ls_numbers.py`)
+> [!derivation] Derivation · 🔵 Extra: how long does a flow stay molten? (order of magnitude, computed in `ls_numbers.py`)
 > A lava flow of thickness $h$ loses its heat by conduction through the crust with diffusivity $\kappa\approx10^{-6}$ m²/s (the diffusion toolkit of [[LS02 Mechanics and Mathematics Toolkit]]): the time to cool through the thickness is $t\sim h^2/\kappa$: $h=1$ m: $10^6$ s ≈ 12 days; $h=10$ m: $10^8$ s ≈ **3 yr**; $h=50$ m: $2.5\times10^9$ s ≈ **80 yr**; $h=100$ m: ≈ **300 yr** (latent heat and insulation by the crust lengthen these by a factor of a few). A thin compound pāhoehoe lobe (a few m to 10s of m long, <10 m thick) freezes in days to years, so it stays small; a 50–100 m thick *simple* flow stays hot, and mobile, for decades and can run hundreds of kilometres: the Deccan sheet flows are traced over **>1000 km** (the Rajahmundry flows), requiring **rates of $10^3$–$10^5$ m³/s** as in the slide.
 
 ![[dec_013.jpg|420]] ![[dec_014.jpg|420]]
@@ -158,8 +158,10 @@ flowchart LR
 > [!example] 🖼 Slide 17: columnar jointing
 > *Left*, **entablature columnar joints** at Singhania, Madhya Pradesh (curved, irregular columns above a field geologist); *right*, a **multitiered colonnade** in basalt (tall regular columns in the lower tier) and, between them, a sketch of a cooling flow with a cold surface at the top and hotter interior, with the **fracture propagation** direction (cracks advance perpendicular to the isotherms into the hotter interior), producing prismatic (mostly hexagonal) columns. Text: *thermal contraction during cooling produced columnar jointing, which controls how cliffs collapse, how scarp retreat occurs, and how vertical rock faces are maintained*. See [[columnar-jointing]].
 
-> [!derivation] 🔵 Extra: why basalt breaks into columns (computed)
-> Cooling by $\Delta T\approx900$ K contracts a constrained basalt by $\alpha\Delta T$ with $\alpha\approx8\times10^{-6}$ K⁻¹: a thermal stress $\sigma=E\alpha\Delta T/(1-\nu)\approx70\ \mathrm{GPa}\times8\times10^{-6}\times900/0.75\approx\mathbf{670\ MPa}$ if fully constrained, about **50 times** the tensile strength of basalt (≈10–15 MPa): the rock cracks long before it can build this stress. The cracks open as polygons (the lowest-energy network), whose size is controlled by how fast the cooling front advances: **slow cooling → wide, regular columns** (the colonnade, ~1–3 m), **fast or water-affected cooling → narrow, curved columns** (the entablature).
+> [!derivation] Derivation · 🔵 Extra: why basalt breaks into columns (computed)
+> **1.** Cooling by $\Delta T\approx900$ K contracts a constrained basalt by $\alpha\Delta T$ with $\alpha\approx8\times10^{-6}$ K⁻¹: a thermal stress $\sigma=E\alpha\Delta T/(1-\nu)\approx70\ \mathrm{GPa}\times8\times10^{-6}\times900/0.75\approx\mathbf{670\ MPa}$ if fully constrained, about **50 times** the tensile strength of basalt (≈10–15 MPa): the rock cracks long before it can build this stress.
+>
+> **2.** The cracks open as polygons (the lowest-energy network), whose size is controlled by how fast the cooling front advances: **slow cooling → wide, regular columns** (the colonnade, ~1–3 m), **fast or water-affected cooling → narrow, curved columns** (the entablature).
 
 ## 5. Lithology and differential resistance
 <span class="scope-taught">taught</span> *slides 18–28* · concept notes: [[lava-flow-internal-structure]] · [[interflow-horizons]] · [[intertrappean-beds]] · [[trap-topography]]
@@ -207,8 +209,12 @@ flowchart LR
 > [!example] 🖼 Slide 33: the fracture-bound rock trench and the potholes of Nighoj
 > *Left:* "Who made these holes?": circular potholes of all sizes drilled into the basalt bed of a river; *middle:* a satellite view of the **River Kukadi near Nighoj (N of Pune)** with a yellow dashed line along the straight, **fracture-controlled channel (Fr1)**; *right:* text: a **large network of potholes in a linear fracture-controlled channel**. The caption of the slide: the **sudden transition of the river from a wide valley into a constricted, fracture-bound rock trench squeezed the water volume, vastly increasing the stream's hydraulic head, kinetic energy and flow velocity during monsoonal floods**. Potholes are drilled by pebbles whirled by turbulent eddies in the narrow channel (abrasion by the saltating bedload of [[LS16 Fluvial Landscapes]]).
 
-> [!derivation] 🔵 Extra: why narrowing speeds the flood (computed, assumed numbers)
-> Continuity: the discharge $Q=wdU$ is conserved. Take a river 200 m wide and 2 m deep with $U_1=1$ m/s ($Q=400$ m³/s) squeezed into a trench $w_2=20$ m wide at the same slope and roughness. With a Manning-type law $U\propto d^{2/3}$ the new depth solves $w_2\,d\,(d/2)^{2/3}=400$: $d_2=\mathbf{8.0}$ m and $U_2=\mathbf{2.5}$ m/s. The bed shear stress ($\tau=\rho g d S$) rises by $d_2/d_1=4$ and the stream power per unit bed area ($\tau U$) by **10 times**: narrowing a flood into a rock trench multiplies its erosive power, which is why potholes and plunge pools develop there (the slide states this qualitatively; the numbers are mine, `scripts/ls_numbers.py`).
+> [!derivation] Derivation · 🔵 Extra: why narrowing speeds the flood (computed, assumed numbers)
+> **1.** Continuity: the discharge $Q=wdU$ is conserved. Take a river 200 m wide and 2 m deep with $U_1=1$ m/s ($Q=400$ m³/s) squeezed into a trench $w_2=20$ m wide at the same slope and roughness.
+>
+> **2.** With a Manning-type law $U\propto d^{2/3}$ the new depth solves $w_2\,d\,(d/2)^{2/3}=400$: $d_2=\mathbf{8.0}$ m and $U_2=\mathbf{2.5}$ m/s.
+>
+> **3.** The bed shear stress ($\tau=\rho g d S$) rises by $d_2/d_1=4$ and the stream power per unit bed area ($\tau U$) by **10 times**: narrowing a flood into a rock trench multiplies its erosive power, which is why potholes and plunge pools develop there (the slide states this qualitatively; the numbers are mine, `scripts/ls_numbers.py`).
 
 ## 7. Monsoonal climate and erosion
 <span class="scope-taught">taught</span> *slides 34–36* · [[planation-surfaces]] · [[laterite-cappings]]
@@ -225,8 +231,16 @@ flowchart LR
 > [!example] 🖼 Slide 36: laterite cappings (Ollier and Sheth 2008, Fig. 7)
 > Two field photographs: (E) a flat-topped hill where a dark **duricrust** (laterite capping, hard iron-rich crust) lies on top of orange-red weathered **saprolite** and a person for scale; (F) a road-cut through laterite: the lumpy, vesicular, iron-oxide cemented crust over mottled red saprolite. Laterite is the residue of intense tropical weathering: silica and bases are leached from basalt and Fe/Al oxides stay behind (the chemical-weathering mechanisms of [[LS11 Weathering and Regolith]]); once hardened it armours the plateau against erosion, so *the flat top of a mesa is often a laterite cap on a planation surface*.
 
-> [!derivation] 🔵 Extra: how fast does the escarpment retreat? (order of magnitude, `ls_numbers.py`)
-> If the Western Ghats escarpment started at the rift margin and now lies ≈50–100 km inland, the mean retreat rate over 66 Myr is $50\text{–}100\ \mathrm{km}/66\ \mathrm{Myr}=\mathbf{0.8\text{–}1.5\ mm/yr}$, i.e. 0.8–1.5 m per thousand years. Compare this with cosmogenic erosion rates (≈5–30 m/Myr = 0.005–0.03 mm/yr for the plateau top, `[verify]`). The escarpment *face* must retreat horizontally much faster than the plateau lowers vertically. **But there is a tension.** The 2024 end-sem's relation $E=15+123S$ m/Myr ([[Landscapes Past Papers 2024 - Solved]] ES Q1) gives the face (slope ≈0.3) a *present* horizontal retreat of only $E/S\approx0.17$ km/Myr, five to ten times too slow to cover 50–100 km since 66 Ma. Two ways out: either the escarpment did **not** start at the coast (it began inland, e.g. on a flexural rift shoulder, [[LS10 Folds Flexure and Mountain Building]]), or it retreated much **faster early on** and has slowed since. This is the "mode and rate of recession" debate that Kale flags in §2. The *plateau tops* therefore lower far more slowly than the escarpment face retreats, so surfaces at different levels (1,330 m, 600 m) can differ in age by tens of millions of years.
+> [!derivation] Derivation · 🔵 Extra: how fast does the escarpment retreat? (order of magnitude, `ls_numbers.py`)
+> **1.** If the Western Ghats escarpment started at the rift margin and now lies ≈50–100 km inland, the mean retreat rate over 66 Myr is $50\text{–}100\ \mathrm{km}/66\ \mathrm{Myr}=\mathbf{0.8\text{–}1.5\ mm/yr}$, i.e. 0.8–1.5 m per thousand years.
+>
+> **2.** Compare this with cosmogenic erosion rates (≈5–30 m/Myr = 0.005–0.03 mm/yr for the plateau top, `[verify]`).
+>
+> **3.** The escarpment *face* must retreat horizontally much faster than the plateau lowers vertically. **But there is a tension.** The 2024 end-sem's relation $E=15+123S$ m/Myr ([[Landscapes Past Papers 2024 - Solved]] ES Q1) gives the face (slope ≈0.3) a *present* horizontal retreat of only $E/S\approx0.17$ km/Myr, five to ten times too slow to cover 50–100 km since 66 Ma. Two ways out: either the escarpment did **not** start at the coast (it began inland, e.g. on a flexural rift shoulder, [[LS10 Folds Flexure and Mountain Building]]), or it retreated much **faster early on** and has slowed since.
+>
+> **4.** This is the "mode and rate of recession" debate that Kale flags in §2.
+>
+> **5.** The *plateau tops* therefore lower far more slowly than the escarpment face retreats, so surfaces at different levels (1,330 m, 600 m) can differ in age by tens of millions of years.
 
 ## 8. Summary table
 > [!summary] Cheat-sheet

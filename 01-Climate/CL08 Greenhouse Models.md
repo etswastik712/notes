@@ -140,15 +140,16 @@ $$\boxed{T_s=\frac{T_e}{(1-\varepsilon/2)^{1/4}}=\Big(\frac{2}{2-\varepsilon}\Bi
 ## 4. Model 3: many layers
 <span class="scope-taught">taught</span> *Argha L6, slide 68 (question); Suhas notes Model 3* · <span class="scope-extra-book">extra · book</span> *W&H Exercise 4.8 (induction), p.122* · <span class="scope-extra-beyond">extra · beyond</span> *exact solver, grey layers*
 
-Stack $N$ isothermal layers, each opaque in the longwave, each emitting up and down. Number them from the **top**.
-
-In equilibrium nothing is absorbed or created between levels except at the ground, so the **net upward flux through every interface is $F=\sigma T_e^4=Q$**. A fully opaque layer $k$ passes nothing through: it emits $E_k=\sigma T_k^4$ upward and the same downward. Hence at the interface between layer $k$ (above) and layer $k+1$ (below) the upward flux is $E_{k+1}$ and the downward flux is $E_k$, and
-$$E_{k+1}-E_k=F .$$
-At the top only the first layer's emission leaves, $E_1-0=F$, so $T_1=T_e$. Stepping down, $E_k=kF$. At the ground the net upward flux is $\sigma T_s^4-E_N=F$:
-
-$$\sigma T_k^4=k\,F,\quad k=1,\dots,N,\qquad\sigma T_s^4=(N+1)F\ \Rightarrow\ \boxed{T_s=(N+1)^{1/4}\,T_e}\tag{CL8.3}$$
-
-(emissions $F,2F,3F,\dots,NF$ down the ladder and $(N+1)F$ from the ground: the ladder of W&H p.122). Numbers for $T_e=254.6$ K:
+> [!derivation] Derivation · Model 3: many layers
+> **1.** Stack $N$ isothermal layers, each opaque in the longwave, each emitting up and down. Number them from the **top**.
+>
+> **2.** In equilibrium nothing is absorbed or created between levels except at the ground, so the **net upward flux through every interface is $F=\sigma T_e^4=Q$**. A fully opaque layer $k$ passes nothing through: it emits $E_k=\sigma T_k^4$ upward and the same downward. Hence at the interface between layer $k$ (above) and layer $k+1$ (below) the upward flux is $E_{k+1}$ and the downward flux is $E_k$, and
+> $$E_{k+1}-E_k=F .$$
+> At the top only the first layer's emission leaves, $E_1-0=F$, so $T_1=T_e$. Stepping down, $E_k=kF$. At the ground the net upward flux is $\sigma T_s^4-E_N=F$:
+>
+> $$\sigma T_k^4=k\,F,\quad k=1,\dots,N,\qquad\sigma T_s^4=(N+1)F\ \Rightarrow\ \boxed{T_s=(N+1)^{1/4}\,T_e}\tag{CL8.3}$$
+>
+> **3.** (emissions $F,2F,3F,\dots,NF$ down the ladder and $(N+1)F$ from the ground: the ladder of W&H p.122). Numbers for $T_e=254.6$ K:
 
 | $N$ | 1 | 2 | 3 | 5 | 10 | 20 |
 |---|---|---|---|---|---|---|
@@ -281,7 +282,7 @@ $$\Delta T_s=\frac{F}{4\sigma T_s^3(1-\varepsilon/2)}=\frac{3.7}{3.3}=\mathbf{1.
 11. **Leaky layer (T2 Q2).** Atmospheric emissivities $\varepsilon=0.85$ (Venus) and $0.77$ (Earth): $T_s$ and $T_a$.
 12. **Two opaque layers (T2 Q3).** Find $T_A$, $T_B$ and $T_s$ in terms of $T_e$, and the numbers for both planets.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. Surface: $Q+\varepsilon\sigma T_a^4=\sigma T_s^4$; TOA: $Q=\varepsilon\sigma T_a^4+(1-\varepsilon)\sigma T_s^4$. Subtract: $2\varepsilon\sigma T_a^4=\varepsilon\sigma T_s^4$ ⇒ $T_a^4=T_s^4/2$. Then $Q=\sigma T_s^4[\varepsilon/2+1-\varepsilon]=\sigma T_s^4(1-\varepsilon/2)$ ⇒ $T_s=T_e(1-\varepsilon/2)^{-1/4}$.
 > 2. $\varepsilon=0.5$: $T_s=273.6$ K, $T_a=230.0$ K. $\varepsilon=0.9$: $T_s=254.6\times(1/0.55)^{1/4}=254.6\times1.1612=295.6$ K, $T_a=248.6$ K.
 > 3. $\varepsilon=2[1-(254.58/288)^4]=0.779$; $G=\varepsilon\sigma T_s^4/2=0.779\times390.1/2=152$ W m⁻²; back-radiation $=\varepsilon\sigma T_a^4=0.779\times0.5\times390.1=152$ W m⁻²; leak $=1-\varepsilon=0.22$.

@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Reduced Compton Wavelength Validity Threshold
 
-The length scale below which single-particle non-relativistic quantum mechanics breaks down because the localization-induced momentum uncertainty becomes comparable to the relativistic rest mass momentum scale.
+> [!result] Source note
+> The length scale below which single-particle non-relativistic quantum mechanics breaks down because the localization-induced momentum uncertainty becomes comparable to the relativistic rest mass momentum scale.
 
 $$\Delta p \sim \frac{\hbar}{\Delta x}$$
 

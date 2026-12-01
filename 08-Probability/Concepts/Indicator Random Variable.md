@@ -15,11 +15,11 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[ilovepdf_merged-1.pdf#page=24|class notes 2 Sep]].
 
+> [!definition] Definition
+> $\mathbf 1_A=1$ if $A$ occurs, else 0. It is Bernoulli$(P[A])$ and $E[\mathbf 1_A]=P[A]$.
+
 > [!intuition] In one picture
 > A 0–1 counter that fires when an event happens; adding indicators counts events.
-
-> [!key] Definition
-> $\mathbf 1_A=1$ if $A$ occurs, else 0. It is Bernoulli$(P[A])$ and $E[\mathbf 1_A]=P[A]$.
 
 ## Counting by indicators
 $X=\sum_i\mathbf 1_{A_i}\Rightarrow E[X]=\sum_iP[A_i]$, even if the $A_i$ are dependent. Binomial: $np$. Hypergeometric: $n\frac w{w+b}$. Fixed points of a permutation: $n\cdot\frac1n=1$. Distinct coupon types after $n$ draws: $N[1-(1-\frac1N)^n]$.

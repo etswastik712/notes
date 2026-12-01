@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Circular Well Normalization Constant
 
-The normalization factor for the stationary states of a circular infinite well, obtained by integrating the square of the Bessel function over the circular domain using Bessel function integral identities evaluated at the zeros.
+> [!result] Source note
+> The normalization factor for the stationary states of a circular infinite well, obtained by integrating the square of the Bessel function over the circular domain using Bessel function integral identities evaluated at the zeros.
 
 $$\int_0^a J_l^2(kr)\,r\,dr = \frac{a^2}{2}J_{l+1}^2(ka)$$
 

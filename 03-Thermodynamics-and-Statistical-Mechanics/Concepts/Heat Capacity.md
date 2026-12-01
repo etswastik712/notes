@@ -19,11 +19,11 @@ tags: [subject/thermo, type/concept, taught, src/lecture-notes, status/draft, qu
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[0d0ec730e8e02ed0399d39ff05054a72_MIT8_333F13_Lec1.pdf#page=5|MIT L1 eq. I.14]].
 
+> [!definition] Definition
+> $C_V=\bar\mathrm dQ/\mathrm dT|_V=(\partial E/\partial T)_V$; $C_P=\bar\mathrm dQ/\mathrm dT|_P=(\partial E/\partial T)_P+P(\partial V/\partial T)_P=(\partial H/\partial T)_P$. Ideal gas: $C_V=\tfrac f2Nk_B$, $C_P=C_V+Nk_B$.
+
 > [!intuition] In one picture
 > How much heat per kelvin: it depends on the road (constant volume or constant pressure).
-
-> [!key] Definition
-> $C_V=\bar\mathrm dQ/\mathrm dT|_V=(\partial E/\partial T)_V$; $C_P=\bar\mathrm dQ/\mathrm dT|_P=(\partial E/\partial T)_P+P(\partial V/\partial T)_P=(\partial H/\partial T)_P$. Ideal gas: $C_V=\tfrac f2Nk_B$, $C_P=C_V+Nk_B$.
 
 ## Numbers
 1 mol diatomic, 300 → 400 K: $Q_V=2079$ J, $Q_P=2910$ J (difference $=R\Delta T=831$ J of expansion work). Air: $c_p=1004.5$, $c_v=717.5$, $R_d=287.0$ J kg$^{-1}$K$^{-1}$.

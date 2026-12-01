@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, extra/book, src/slides, src/paper,
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the 'complicated story': six candidate causes ([[07_Conservation Biology.pdf#page=12|slide 12]])  ·  🟡 **extra · book:** Bucher (1992), *Current Ornithology* (paper tier); Murray et al. (2017), *Science* 358: 951-954 (genomics)
 
+> [!definition] Definition
+> Candidate causes (slide): (1) climatic change and catastrophes (no records); (2) human hunting (part of the story, not all); (3) disease and parasites (no records); (4) competition with domesticated species (unlikely); (5) **habitat alteration with social facilitation** in food finding (forest cutting cut food, made worse by dependence on flock-mates); (6) genetic issues (Murray et al. 2017). The slide stresses that how reduced genetic diversity mattered is unknown.
+
 > [!intuition] In one picture
 > Hunting killed billions, but the last commercial catch was in 1878 and the last bird died in 1914. Other pigeons rebound after hunting; this one did not. Why?
-
-> [!key] Definition
-> Candidate causes (slide): (1) climatic change and catastrophes (no records); (2) human hunting (part of the story, not all); (3) disease and parasites (no records); (4) competition with domesticated species (unlikely); (5) **habitat alteration with social facilitation** in food finding (forest cutting cut food, made worse by dependence on flock-mates); (6) genetic issues (Murray et al. 2017). The slide stresses that how reduced genetic diversity mattered is unknown.
 
 ## Putting Bucher's argument into a model
 Timeline (slides 11–14): the last bird died in 1914; commercial hunting ceased to pay after 1878; the species did not rebound as other pigeons do. Slide assessment of the six causes: climate (no records), hunting (part), disease (no records), competition with domesticates (unlikely), habitat alteration + social facilitation in food finding (plausible), genetics (Murray et al. 2017; role unknown).

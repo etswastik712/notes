@@ -56,7 +56,7 @@ flowchart LR
 ## 1. Smooth functions and smooth maps
 <span class="scope-taught">taught</span> *Source: HW1 Q3, HW2 Q4, Test 1 Q2* · <span class="scope-extra-book">extra · book</span> *Lee Ch. 2 pp. 33–40*
 
-> [!key] Definition
+> [!definition] Definition
 > Let $M,N$ be smooth manifolds. A map $F:M\to N$ is **smooth** if every $p\in M$ has smooth charts $(U,\varphi)\ni p$ and $(V,\psi)\ni F(p)$ with $F(U)\subseteq V$ such that the **coordinate representation**
 > $$\widehat F=\psi\circ F\circ\varphi^{-1}:\varphi(U)\to\psi(V)$$
 > is smooth as a map between open subsets of Euclidean spaces. A **smooth function** is a smooth map $M\to\mathbb R$; $C^\infty(M)$ is the ring of them. A **diffeomorphism** is a smooth bijection with smooth inverse; $M,N$ are **diffeomorphic** if one exists.
@@ -64,10 +64,11 @@ flowchart LR
 > [!intuition] Smooth means smooth in every coordinate system, because the coordinate changes are
 > The definition asks for *some* good charts around each point, but the next proposition says that then *all* charts work: coordinates are only a way of writing the map, and the transition maps are smooth, so the property cannot depend on them.
 
-> [!key] Smoothness can be checked in one pair of charts (HW1 Q3; Lee Prop. 2.5)
+> [!proposition] Smoothness can be checked in one pair of charts (HW1 Q3; Lee Prop. 2.5)
 > Let $F:M\to N$ be **continuous** and $p\in M$. If $\psi\circ F\circ\varphi^{-1}$ is smooth near $\varphi(p)$ for **one** pair of smooth charts $(U,\varphi)\ni p$, $(V,\psi)\ni F(p)$, then it is smooth for **every** such pair, and $F$ is smooth near $p$.
->
-> *Proof.* Let $(\widetilde U,\widetilde\varphi)\ni p$, $(\widetilde V,\widetilde\psi)\ni F(p)$ be other smooth charts. By continuity $W=U\cap\widetilde U\cap F^{-1}(V\cap\widetilde V)$ is an open neighbourhood of $p$, and on $\widetilde\varphi(W)$
+
+> [!proof] Proof · Smoothness can be checked in one pair of charts (HW1 Q3; Lee Prop. 2.5)
+> Let $(\widetilde U,\widetilde\varphi)\ni p$, $(\widetilde V,\widetilde\psi)\ni F(p)$ be other smooth charts. By continuity $W=U\cap\widetilde U\cap F^{-1}(V\cap\widetilde V)$ is an open neighbourhood of $p$, and on $\widetilde\varphi(W)$
 > $$\widetilde\psi\circ F\circ\widetilde\varphi^{-1}=(\widetilde\psi\circ\psi^{-1})\circ(\psi\circ F\circ\varphi^{-1})\circ(\varphi\circ\widetilde\varphi^{-1}),$$
 > a composition of smooth maps (transition maps of the smooth structure, and the hypothesis). $\square$
 
@@ -104,13 +105,13 @@ Numbers (`dm_numbers.py`): $f(0.01)=3.7\times10^{-44}$ and $f(t)/t^k$ at $t=0.01
 ## 3. Partitions of unity
 <span class="scope-taught">taught (discussed)</span> *Source: Aug 3–7 post* · <span class="scope-extra-book">extra · book</span> *Lee Thm 2.23, Prop. 1.19*
 
-> [!key] Definition
+> [!definition] Definition
 > A **partition of unity** on $M$ is a family of smooth functions $\{\psi_\alpha\}_{\alpha\in A}$, $\psi_\alpha:M\to[0,1]$, such that (i) the supports $\{\operatorname{supp}\psi_\alpha\}$ are a **locally finite** family; (ii) $\sum_\alpha\psi_\alpha\equiv1$. It is **subordinate to** an open cover $\{U_\alpha\}_{\alpha\in A}$ if $\operatorname{supp}\psi_\alpha\subseteq U_\alpha$ for every $\alpha$. (Local finiteness makes the sum finite near each point, hence smooth.)
 
-> [!key] Theorem (Lee Thm 2.23)
+> [!theorem] Theorem (Lee Thm 2.23)
 > For every smooth manifold $M$ and every open cover $\mathcal U=\{U_\alpha\}_{\alpha\in A}$ there is a partition of unity $\{\psi_\alpha\}_{\alpha\in A}$ subordinate to $\mathcal U$.
 
-> [!derivation]- Proof (compact exhaustion + bump functions)
+> [!proof]- Proof (compact exhaustion + bump functions)
 > Let $K_1\subseteq K_2\subseteq\cdots$ be a compact exhaustion of $M$ ([[PA12 Separation, Countability and Local Compactness]] §4; exists because $M$ is second-countable, locally compact, Hausdorff), $K_0=K_{-1}=\varnothing$.
 > *Step 1 (many small bumps).* For $j\ge1$ the set $A_j=K_j\setminus\operatorname{int}K_{j-1}$ is compact and lies in the open set $W_j=\operatorname{int}K_{j+1}\setminus K_{j-2}$. For each $p\in A_j$ pick $\alpha(p)$ with $p\in U_{\alpha(p)}$, and a regular coordinate ball $B_p$ around $p$ with $\overline{B_p}\subseteq U_{\alpha(p)}\cap W_j$. Let $f_p\ge0$ be a smooth bump function with $f_p>0$ exactly on $B_p$ and $\operatorname{supp}f_p=\overline{B_p}$ (§2). The open sets $B_p$ cover the compact $A_j$; choose finitely many, $f_{j,1},\dots,f_{j,N_j}$, with supports in $W_j\cap U_{\alpha(j,k)}$.
 > *Step 2 (locally finite sum).* The collection $\{f_{j,k}\}_{j,k}$ has locally finite supports: $\operatorname{int}K_m$ meets $W_j$ only for $j\le m+1$ (because $K_{j-2}\supseteq K_m$ for $j\ge m+2$), and each $j$ contributes finitely many. So $f=\sum_{j,k}f_{j,k}$ is a smooth function, and $f>0$ everywhere since each $x\in A_j$ lies in some $B_p$ with $f_{j,k}>0$ there.
@@ -127,17 +128,27 @@ Numbers (`dm_numbers.py`): $f(0.01)=3.7\times10^{-44}$ and $f(t)/t^k$ at $t=0.01
 ## 4. Gluing local objects: the standard uses
 <span class="scope-extra-book">extra · book</span> *Lee Prop. 2.25 (p. 44), Lemma 2.26 (p. 45); compare Thm 2.29*
 
-> [!key] Bump functions for closed sets (Lee Prop. 2.25)
+> [!proposition] Bump functions for closed sets (Lee Prop. 2.25)
 > If $A\subseteq M$ is closed and $U\supseteq A$ is open, there is a smooth $\psi:M\to[0,1]$ with $\psi\equiv1$ on $A$ and $\operatorname{supp}\psi\subseteq U$.
-> *Proof.* $\{U,\,M\setminus A\}$ is an open cover; take a subordinate partition $\{\psi_U,\psi_B\}$. Then $\psi_B=0$ on $A$ (its support lies in $M\setminus A$), so $\psi=\psi_U=1-\psi_B=1$ on $A$ and $\operatorname{supp}\psi_U\subseteq U$. $\square$
 
-> [!key] Extension lemma for smooth functions (Lee Lemma 2.26)
+> [!proof] Proof · Bump functions for closed sets (Lee Prop. 2.25)
+> **1.** $\{U,\,M\setminus A\}$ is an open cover; take a subordinate partition $\{\psi_U,\psi_B\}$.
+>
+> **2.** Then $\psi_B=0$ on $A$ (its support lies in $M\setminus A$), so $\psi=\psi_U=1-\psi_B=1$ on $A$ and $\operatorname{supp}\psi_U\subseteq U$. $\square$
+
+> [!theorem] Extension lemma for smooth functions (Lee Lemma 2.26)
 > Let $A\subseteq M$ be closed and $f:A\to\mathbb R^k$ a function that extends smoothly *near each point of $A$* (i.e. $f$ is smooth in the sense that each $p\in A$ has a neighbourhood $W_p$ and a smooth $\tilde f_p:W_p\to\mathbb R^k$ with $\tilde f_p|_{W_p\cap A}=f|_{W_p\cap A}$). For every open $U\supseteq A$ there is a smooth $\tilde f:M\to\mathbb R^k$ with $\tilde f|_A=f$ and $\operatorname{supp}\tilde f\subseteq U$.
-> *Proof.* Cover $A$ by the $W_p\cap U$ and $M$ by adding $M\setminus A$ (where define $\tilde f_0=0$). A subordinate partition of unity $\{\psi_p,\psi_0\}$ gives $\tilde f=\sum\psi_p\tilde f_p$ (extended by $0$ off $\operatorname{supp}\psi_p$); on $A$, $\psi_0=0$, $\sum\psi_p=1$ and each $\tilde f_p=f$ on $A\cap W_p$, so $\tilde f=f$. $\square$
 
-> [!key] Smooth Urysohn lemma (a consequence of partitions of unity; compare Lee Thm 2.29: every closed set is the zero set of a smooth function)
+> [!proof] Proof · Extension lemma for smooth functions (Lee Lemma 2.26)
+> Cover $A$ by the $W_p\cap U$ and $M$ by adding $M\setminus A$ (where define $\tilde f_0=0$). A subordinate partition of unity $\{\psi_p,\psi_0\}$ gives $\tilde f=\sum\psi_p\tilde f_p$ (extended by $0$ off $\operatorname{supp}\psi_p$); on $A$, $\psi_0=0$, $\sum\psi_p=1$ and each $\tilde f_p=f$ on $A\cap W_p$, so $\tilde f=f$. $\square$
+
+> [!theorem] Smooth Urysohn lemma (a consequence of partitions of unity; compare Lee Thm 2.29: every closed set is the zero set of a smooth function)
 > Disjoint closed sets $A,B\subseteq M$ are **separated by a smooth function**: there is a smooth $f:M\to[0,1]$ with $f=0$ on $A$ and $f=1$ on $B$.
-> *Proof.* The sets $U_1=M\setminus B$, $U_2=M\setminus A$ cover $M$ ($A\cap B=\varnothing$). With a subordinate partition $\{\psi_1,\psi_2\}$, $\psi_1=0$ on $B$ and $\psi_2=0$ on $A$; $f=\psi_2$ equals $0$ on $A$ and $1-\psi_1=1$ on $B$. $\square$
+
+> [!proof] Proof · Smooth Urysohn lemma (a consequence of partitions of unity; compare Lee Thm 2.29: every closed set is the zero set of a smooth function)
+> **1.** The sets $U_1=M\setminus B$, $U_2=M\setminus A$ cover $M$ ($A\cap B=\varnothing$).
+>
+> **2.** With a subordinate partition $\{\psi_1,\psi_2\}$, $\psi_1=0$ on $B$ and $\psi_2=0$ on $A$; $f=\psi_2$ equals $0$ on $A$ and $1-\psi_1=1$ on $B$. $\square$
 
 These three results are what turns "there is a smooth function/vector near $p$" into "there is a global one": for instance **every tangent vector $v\in T_pM$ extends to a global vector field** (HW4 Q2, [[DM10 Vector Fields and Lie Brackets]]), local flows can be cut off to complete ones, and a **smooth function on a closed submanifold extends to the whole manifold** ([[DM06 Submanifolds]]).
 
@@ -180,7 +191,7 @@ These three results are what turns "there is a smooth function/vector near $p$" 
 9. **Extension.** Prove the extension lemma in the simplest case: a smooth $f$ defined on an open $W\supseteq A$ ($A$ closed) extends to a global smooth function equal to $f$ on $A$.
 10. **Smooth Urysohn.** Derive from partitions of unity a smooth $f:M\to[0,1]$ with $f^{-1}(0)\supseteq A$ and $f^{-1}(1)\supseteq B$ for disjoint closed $A,B$ (as in §4) and give an explicit $f$ for $A=\{x\le0\}$, $B=\{x\ge1\}$ in $M=\mathbb R$.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. §1, proof: $\widetilde\psi F\widetilde\varphi^{-1}=(\widetilde\psi\psi^{-1})(\psi F\varphi^{-1})(\varphi\widetilde\varphi^{-1})$ on $\widetilde\varphi(U\cap\widetilde U\cap F^{-1}(V\cap\widetilde V))$, an open set because $F$ is continuous.
 > 2. $\psi_2^{-1}(u)=(2u,1-|u|^2)/(1+|u|^2)$, so $F\psi_2^{-1}(u)=(-2u,|u|^2-1)/(1+|u|^2)$ and $\psi_1$ of this is $\dfrac{-2u/(1+|u|^2)}{1-(|u|^2-1)/(1+|u|^2)}=\dfrac{-2u}{2}=-u$. Hence $dF_N$ in these coordinates is $-I_2$.
 > 3. In product charts $\varphi\times\psi$: $\pi_1\circ(\varphi\times\psi)^{-1}(x,y)=x$, $\iota_q$ in charts is $x\mapsto(x,\psi(q))$ (affine). $Z\to M\times N$: representation $(\varphi\times\psi)\circ F\circ\chi^{-1}=(\varphi F_1\chi^{-1},\psi F_2\chi^{-1})$, smooth iff both components are; continuity of $F$ iff components continuous (product topology).

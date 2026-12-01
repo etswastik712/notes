@@ -15,11 +15,11 @@ tags: [subject/foundations, type/concept, taught, extra/beyond, src/lecture-note
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** used in [[PH2113_Lecture8_Uncertainty_Wavefunctions_Schrodinger (1).pdf#page=2|L8 §2]] to find the Compton length. · 🔵 **extra · beyond:** the general method and other uses.
 
+> [!definition] Definition
+> If a quantity $Q$ is built from given quantities as a product of powers, equate the **dimensions** of each base unit (kg, m, s) on both sides; the resulting linear equations for the exponents often have a unique solution. It fixes the **scaling**, never the dimensionless number in front.
+
 > [!intuition] In one picture
 > Before solving anything, ask which combinations of the quantities you have can make a length, a time or an energy. Often there is only one.
-
-> [!key] Definition
-> If a quantity $Q$ is built from given quantities as a product of powers, equate the **dimensions** of each base unit (kg, m, s) on both sides; the resulting linear equations for the exponents often have a unique solution. It fixes the **scaling**, never the dimensionless number in front.
 
 ## Worked cases
 > [!example] A length from $\hbar,c,m$

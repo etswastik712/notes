@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Poisson Distribution as Binomial Limit
 
-The limiting distribution of a sequence of Binomial(n, c/n) random variables as n approaches infinity for any fixed constant c > 0, yielding the Poisson distribution.
+> [!result] Source note
+> The limiting distribution of a sequence of Binomial(n, c/n) random variables as n approaches infinity for any fixed constant c > 0, yielding the Poisson distribution.
 
 ## Links
 - used-in:: [[zettel/poisson-distribution-moment-recurrence]] — The limiting distribution establishes the Poisson distribution whose moments satisfy the recurrence

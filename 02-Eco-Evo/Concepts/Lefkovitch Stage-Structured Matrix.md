@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the loggerhead turtle matrix: $G$ = probability of moving to the next stage, $P$ = probability of staying in the same stage ([[02_StageStructuredDynamics_11-Aug-2026.pdf#page=24|slide 24]])
 
+> [!definition] Definition
+> When individuals are grouped by **stage**, each stage $i$ has a stay probability $P_i$ (diagonal), a graduation probability $G_i$ (sub-diagonal) and fecundity $F_i$ (top row). Projection is still $\mathbf n_{t+1}=\mathbf A\mathbf n_t$ with the same $\lambda$ and stable-stage results as for the [[Leslie Matrix]].
+
 > [!intuition] In one picture
 > Turtles do not change at fixed ages: a 'large juvenile' may spend years in that class. So let an individual stay (with probability $P$) or move on (with probability $G$) each year.
-
-> [!key] Definition
-> When individuals are grouped by **stage**, each stage $i$ has a stay probability $P_i$ (diagonal), a graduation probability $G_i$ (sub-diagonal) and fecundity $F_i$ (top row). Projection is still $\mathbf n_{t+1}=\mathbf A\mathbf n_t$ with the same $\lambda$ and stable-stage results as for the [[Leslie Matrix]].
 
 ## Building $P$ and $G$ from stage length
 Classify by stage instead of age; each stage $i$ lasts $T_i$ years with annual survival $\sigma_i$. At the stable distribution the share at within-stage age $a$ is proportional to $x^{a-1}$, $x=\sigma_i/\lambda$, and only the oldest age class graduates, so the fraction leaving per year is

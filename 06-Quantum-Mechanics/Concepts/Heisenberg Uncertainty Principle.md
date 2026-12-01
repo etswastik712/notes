@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, taught, extra/book, extra/beyond, src/lecture-n
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[PH2113_Lecture8_Uncertainty_Wavefunctions_Schrodinger (1).pdf#page=1|L8 §1]], [[PH2113_Lecture6-7.pdf#page=2|L7 §5]], [[PH2113_states_operators_notes.pdf#page=5|SO §5]]. · 🟡 **extra · book:** the proof from the commutator (Griffiths §3.4). · 🔵 **extra · beyond:** written-out proof; numerical scales.
 
+> [!definition] Definition
+> $\Delta x\,\Delta p\ge\hbar/2$, where $\Delta x,\Delta p$ are the standard deviations of position and momentum outcomes for identically prepared systems. In general $\Delta A\,\Delta B\ge\tfrac12|\langle[\hat A,\hat B]\rangle|$ ([[Generalised Uncertainty Principle]]).
+
 > [!intuition] In one picture
 > A narrow thing is made of many wavelengths, and wavelength is momentum. You cannot have both a sharp place and a sharp speed.
-
-> [!key] Definition
-> $\Delta x\,\Delta p\ge\hbar/2$, where $\Delta x,\Delta p$ are the standard deviations of position and momentum outcomes for identically prepared systems. In general $\Delta A\,\Delta B\ge\tfrac12|\langle[\hat A,\hat B]\rangle|$ ([[Generalised Uncertainty Principle]]).
 
 ## Meaning and numbers
 **Not** a statement about clumsy instruments: the state itself has no arbitrarily sharp pair. It follows from $\Delta x\,\Delta k\ge\tfrac12$ (a Fourier fact) and $p=\hbar k$.

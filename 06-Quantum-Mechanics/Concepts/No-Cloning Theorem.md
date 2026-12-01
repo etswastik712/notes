@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, extra/beyond, src/own-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🔵 **Extra · beyond:** derived here ([[QM09 The Stern-Gerlach Experiment and Spin|QM09]] §11.4); Wootters and Zurek (1982) recalled.
 
+> [!theorem] Theorem · No-Cloning Theorem
+> If a unitary $U$ satisfied $U|\psi\rangle|0\rangle=|\psi\rangle|\psi\rangle$ for all $|\psi\rangle$, then $\langle\psi|\phi\rangle=\langle\psi|\phi\rangle^2$, forcing $\langle\psi|\phi\rangle\in\{0,1\}$.
+
 > [!intuition] In one picture
 > You cannot copy an unknown quantum state: if you could, a Stern–Gerlach analysis of the copies would reveal all three spin components.
-
-> [!key] Definition and key results
-> If a unitary $U$ satisfied $U|\psi\rangle|0\rangle=|\psi\rangle|\psi\rangle$ for all $|\psi\rangle$, then $\langle\psi|\phi\rangle=\langle\psi|\phi\rangle^2$, forcing $\langle\psi|\phi\rangle\in\{0,1\}$.
 
 $|{+z}\rangle$ and $|{+x}\rangle$ have overlap $1/\sqrt2$: contradiction. Orthogonal states *can* be copied (classical bits); non-orthogonal ones cannot. The basis of the security of [[BB84 Protocol]].
 

@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Atmospheric Window
 
-A spectral band between 8 \mu m and 12 \mu m where the cloud-free atmosphere has minimal greenhouse gas absorption, allowing surface longwave radiation to transmit directly into space.
+> [!result] Source note
+> A spectral band between 8 \mu m and 12 \mu m where the cloud-free atmosphere has minimal greenhouse gas absorption, allowing surface longwave radiation to transmit directly into space.
 
 ## Links
 - part-of:: [[zettel/simple-greenhouse-model]] — Prevents Earth's atmosphere from acting as a perfect blackbody (\epsilon = 1), limiting observed surface temperature to 288 K instead of 303 K

@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Linear Combination of Atomic Orbitals
 
-An approximation method that constructs delocalized molecular orbitals as linear weighted sums of atomic orbitals contributed by the constituent atoms. The squared expansion coefficients reflect atomic orbital probabilities and their cross-terms represent orbital interference.
+> [!result] Source note
+> An approximation method that constructs delocalized molecular orbitals as linear weighted sums of atomic orbitals contributed by the constituent atoms. The squared expansion coefficients reflect atomic orbital probabilities and their cross-terms represent orbital interference.
 
 $$\psi = C_A \chi_A + C_B \chi_B$$
 

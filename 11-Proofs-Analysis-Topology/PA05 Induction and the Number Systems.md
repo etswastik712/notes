@@ -109,8 +109,10 @@ Throughout $\mathbb N=\{1,2,3,\dots\}$.
 
 It is equivalent to PMI.
 
-> [!derivation] WOP $\Rightarrow$ PMI
-> Let $S$ be inductive with $1\in S$ and suppose $S\ne\mathbb N$. Then $\mathbb N\setminus S\ne\varnothing$ has a least element $m$. $m\ne1$ (as $1\in S$), so $m-1\in\mathbb N$ and $m-1\in S$ (by leastness of $m$); inductiveness gives $m=(m-1)+1\in S$, a contradiction.
+> [!derivation] Derivation · WOP $\Rightarrow$ PMI
+> **1.** Let $S$ be inductive with $1\in S$ and suppose $S\ne\mathbb N$.
+>
+> **2.** Then $\mathbb N\setminus S\ne\varnothing$ has a least element $m$. $m\ne1$ (as $1\in S$), so $m-1\in\mathbb N$ and $m-1\in S$ (by leastness of $m$); inductiveness gives $m=(m-1)+1\in S$, a contradiction.
 
 > [!example] 🔵 $\sqrt2$ is irrational by well-ordering
 > If $\sqrt2=p/q$ with positive integers, let $q$ be the **least** positive integer for which $q\sqrt2$ is an integer (it exists by WOP). Then $p=q\sqrt2$ and $\sqrt2=\dfrac{2q-p}{p-q}$ (substitute $p=q\sqrt2$: $\dfrac{2-\sqrt2}{\sqrt2-1}=\dfrac{\sqrt2(\sqrt2-1)}{\sqrt2-1}=\sqrt2$). Since $1<\sqrt2<2$ we have $0<p-q<q$, and $(p-q)\sqrt2=2q-p$ is an integer: a smaller denominator, contradiction.
@@ -127,8 +129,16 @@ It is equivalent to PMI.
 > [!example] Every $n\ge2$ is a product of primes
 > If $n$ is prime, done. Otherwise $n=ab$ with $1<a,b<n$; by the induction hypothesis each of $a,b$ is a product of primes, hence so is $n$. (Checked by factorising every $n\le10^4$.)
 
-> [!derivation] Lecture 18's first black box: there is no injection $\mathbb N_{n+1}\to\mathbb N_n$
-> Induction on $n$. $n=1$: any map $\mathbb N_2\to\mathbb N_1$ is constant, so not injective. Step: suppose an injection $f:\mathbb N_{n+2}\to\mathbb N_{n+1}$. If $f(n+2)\ne n+1$, compose with the transposition swapping $n+1$ and $f(n+2)$ to get an injection sending $n+2\mapsto n+1$. Then the restriction to $\mathbb N_{n+1}$ never takes the value $n+1$ and is an injection $\mathbb N_{n+1}\to\mathbb N_n$, contradicting the induction hypothesis. This is the **pigeonhole principle**. It is what makes "the number of elements of a finite set" well defined and shows $\mathbb N_j\sim\mathbb N_k\Rightarrow j=k$.
+> [!derivation] Derivation · Lecture 18's first black box: there is no injection $\mathbb N_{n+1}\to\mathbb N_n$
+> **1.** Induction on $n$. $n=1$: any map $\mathbb N_2\to\mathbb N_1$ is constant, so not injective. Step: suppose an injection $f:\mathbb N_{n+2}\to\mathbb N_{n+1}$.
+>
+> **2.** If $f(n+2)\ne n+1$, compose with the transposition swapping $n+1$ and $f(n+2)$ to get an injection sending $n+2\mapsto n+1$.
+>
+> **3.** Then the restriction to $\mathbb N_{n+1}$ never takes the value $n+1$ and is an injection $\mathbb N_{n+1}\to\mathbb N_n$, contradicting the induction hypothesis.
+>
+> **4.** This is the **pigeonhole principle**.
+>
+> **5.** It is what makes "the number of elements of a finite set" well defined and shows $\mathbb N_j\sim\mathbb N_k\Rightarrow j=k$.
 
 ## 5. Where the numbers come from
 <span class="scope-extra-book">extra · book</span> *AI notes ch. 12–15*
@@ -139,7 +149,7 @@ It is equivalent to PMI.
 > [!key] The natural numbers as sets (von Neumann)
 > $0=\varnothing$, and $n+1=n\cup\{n\}$: $1=\{\varnothing\}$, $2=\{\varnothing,\{\varnothing\}\}$, $3=\{0,1,2\}$, … The **Axiom of Infinity** (PA02) gives a set containing $\varnothing$ and closed under $x\mapsto x\cup\{x\}$; $\mathbb N$ is the intersection of all such sets, so induction **holds by construction**: a subset containing $0$ and closed under successor is all of $\mathbb N$. The $n$-th natural number has exactly $n$ elements, $m<n\iff m\in n\iff m\subsetneq n$ (checked for $m,n\le6$).
 
-> [!key] Definition by recursion
+> [!definition] Definition by recursion
 > The **recursion theorem** says that for a set $X$, $x_0\in X$ and $g:X\to X$ there is a unique sequence $(x_n)$ with $x_0$ given and $x_{n+1}=g(x_n)$ (and its two-step version for the Fibonacci numbers $F_{n+2}=F_{n+1}+F_n$). Factorial, powers, sums $\sum_{k\le n}$ and the sequences of [[PA06 The Real Numbers and Sequences]] are defined this way.
 
 > [!key] $\mathbb Z$ and $\mathbb Q$ by equivalence classes ([[PA03 Relations Equivalence and Order]])
@@ -176,7 +186,7 @@ It is equivalent to PMI.
 9. **Well-ordering.** Prove there is no integer $m$ with $0<m<1$.
 10. **Counting subsets.** Prove by induction that an $n$-element set has $2^n$ subsets.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. Base $n=1$: $1=\frac{1\cdot2\cdot3}6$. Step: $\frac{k(k+1)(2k+1)}6+(k+1)^2=\frac{(k+1)}6\big(k(2k+1)+6(k+1)\big)=\frac{(k+1)(2k^2+7k+6)}6=\frac{(k+1)(k+2)(2k+3)}6$.
 > 2. Base $\frac12=\frac12$. Step: $\frac k{k+1}+\frac1{(k+1)(k+2)}=\frac{k(k+2)+1}{(k+1)(k+2)}=\frac{(k+1)^2}{(k+1)(k+2)}=\frac{k+1}{k+2}$.
 > 3. Base: $6\mid6$. Step: $7^{k+1}-1=7(7^k-1)+6$.

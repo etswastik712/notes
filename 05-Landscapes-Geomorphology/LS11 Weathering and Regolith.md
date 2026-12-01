@@ -46,7 +46,7 @@ flowchart LR
 ## Definitions and the two limiting regimes (slides 96–97)
 
 
-> [!key] Definition: Weathering, erosion, regolith
+> [!definition] Definition: Weathering, erosion, regolith
 > **Weathering**: physical (mechanical) disintegration and chemical alteration of rock *in place*. **Erosion** (Gilbert 1877, slide 96): the process that combines weathering, transportation and corrosion (chemical removal). **Regolith**: all weathered, unconsolidated material above unweathered bedrock, subdivided (slide 99) into *mobile regolith* (soil, moved by transport processes), *saprolite* (chemically weathered rock retaining its fabric) and *weathered rock* (fractured but little altered), above *unweathered rock*. The “critical zone” (slide 97) is this reactor, in which water, air, ice, heat and organisms crush and dissolve rock.
 
 
@@ -63,7 +63,7 @@ The rate at which a landscape lowers can be limited in two ways (slide 96): **we
 ## Regolith thickness: production against erosion (slides 97–99)
 
 
-> [!derivation] 🔵 Extra (not derived in the slides): Regolith mass balance, steady thickness and stability
+> [!derivation] Derivation · 🔵 Extra (not derived in the slides): Regolith mass balance, steady thickness and stability
 > Let $H$ be the regolith thickness above a bedrock surface. Bedrock is converted to regolith at the *production rate* $P(H)$ (thickness of bedrock per time), and regolith is removed at the erosion rate $E$ (thickness per time, in a steady landscape equal to the surface lowering). With densities ignored (or $P,E$ expressed as rock-equivalent thickness):
 >
 >
@@ -89,8 +89,12 @@ The rate at which a landscape lowers can be limited in two ways (slide 96): **we
 *Figure LS11.1. Regolith production functions (schematic). Where $E$ (red) crosses the exponential curve there is one stable thickness; the humped curve can cross $E$ twice (unstable thin, stable thick).*
 
 
-> [!derivation] 🔵 Extra (not derived in the slides): Weathering strain from an immobile element (slide 99)
-> Zircon does not dissolve, so its mass in a piece of rock is conserved during weathering. Let a parent volume $V_p$ with density $\rho_p$ and zircon concentration $C_p$ become weathered volume $V_w$ (density $\rho_w$, concentration $C_w$): $\rho_pC_pV_p=\rho_wC_wV_w$. The volumetric strain is
+> [!derivation] Derivation · 🔵 Extra (not derived in the slides): Weathering strain from an immobile element (slide 99)
+> **1.** Zircon does not dissolve, so its mass in a piece of rock is conserved during weathering.
+>
+> **2.** Let a parent volume $V_p$ with density $\rho_p$ and zircon concentration $C_p$ become weathered volume $V_w$ (density $\rho_w$, concentration $C_w$): $\rho_pC_pV_p=\rho_wC_wV_w$.
+>
+> **3.** The volumetric strain is
 >
 >
 > $$
@@ -98,7 +102,9 @@ The rate at which a landscape lowers can be limited in two ways (slide 96): **we
 > $$
 >
 >
-> $\epsilon>0$: expansion (mass leaves and pores open, or material is added); $\epsilon<0$: collapse. Any mobile element $j$ has the fractional mass gain/loss $\tau_j=\dfrac{\rho_wC_{j,w}}{\rho_pC_{j,p}}(1+\epsilon_{Zr,w})-1$ ($\tau_j=-1$ is total loss). The *chemical depletion fraction* of a regolith is $\mathrm{CDF}=1-C_{Zr,p}/C_{Zr,w}$ (with $\rho$ effects neglected), the fraction of the original mass lost as solutes, from which the split of denudation into chemical and physical parts is derived.
+> $\epsilon>0$: expansion (mass leaves and pores open, or material is added); $\epsilon<0$: collapse. Any mobile element $j$ has the fractional mass gain/loss $\tau_j=\dfrac{\rho_wC_{j,w}}{\rho_pC_{j,p}}(1+\epsilon_{Zr,w})-1$ ($\tau_j=-1$ is total loss).
+>
+> **4.** The *chemical depletion fraction* of a regolith is $\mathrm{CDF}=1-C_{Zr,p}/C_{Zr,w}$ (with $\rho$ effects neglected), the fraction of the original mass lost as solutes, from which the split of denudation into chemical and physical parts is derived.
 
 
 ![[pre_099.jpg|460]]
@@ -115,16 +121,27 @@ The rate at which a landscape lowers can be limited in two ways (slide 96): **we
 > Photographs: excavated wall with weathered corestones; columnar joints; a core sample of a corestone with its shells. The table-like diagram from unweathered *gray core* $\to$ *brown band* $\to$ *rindlets* $\to$ *saprolite* follows five rock zones and shows (top) mineral changes: plagioclase and chlorite $\to$ smectite/vermiculite $\to$ kaolin; pyrite oxidises (sulfate lost, Fe-oxyhydroxides form); K, Na, Ca, Mg lost; and (below) physical properties: bulk density falls from $\sim2.5$ g cm$^{-3}$, porosity rises from $5$–$7 %$, P-wave speed falls from $3$–$4$ km s$^{-1}$, tensile strength drops from $\sim10$ MPa, volumetric strain reaches $+50 %$ (expansion). The expansion stresses the outer shell and fractures it into concentric rindlets — the mechanism of spheroidal weathering. Slides 105–107 show the same in Deccan basalt.
 
 
-> [!derivation] 🔵 Extra (not derived in the slides): Why weathering fronts are curved shells: diffusion-limited reaction
-> Reactant (e.g. oxygen or acid) diffuses from the surface of a corestone into the rock and is consumed where it meets unweathered rock. Let the front be at depth $\ell$ below the surface; the reactant concentration at the surface is $C_s$ and zero at the front. For slow front motion the profile is linear (steady diffusion), so the flux at the front is $DC_s/\ell$ (Fick's law with (4)). If each unit volume of rock consumes $N$ of reactant, the front advances as $N \mathrm{d}\ell/\mathrm{d} t=DC_s/\ell$, i.e.
+> [!derivation] Derivation · 🔵 Extra (not derived in the slides): Why weathering fronts are curved shells: diffusion-limited reaction
+> **1.** Reactant (e.g. oxygen or acid) diffuses from the surface of a corestone into the rock and is consumed where it meets unweathered rock.
+>
+> **2.** Let the front be at depth $\ell$ below the surface; the reactant concentration at the surface is $C_s$ and zero at the front.
+>
+> **3.** For slow front motion the profile is linear (steady diffusion), so the flux at the front is $DC_s/\ell$ (Fick's law with (4)).
+>
+> **4.** If each unit volume of rock consumes $N$ of reactant, the front advances as $N \mathrm{d}\ell/\mathrm{d} t=DC_s/\ell$, i.e.
 >
 >
 > $$
 > \ell \mathrm{d}\ell=\frac{DC_s}N\mathrm{d} t \Longrightarrow \ell(t)=\sqrt{\frac{2DC_st}{N}}\qquad(\text{diffusion-limited}).
 > $$
 >
+> **5.** If instead the reaction itself is slow compared with diffusion (reaction-limited), the front advances at a constant speed, $\ell\propto t$. While the rind is thin, diffusion is quick and the reaction rate sets the speed (linear in $t$).
 >
-> If instead the reaction itself is slow compared with diffusion (reaction-limited), the front advances at a constant speed, $\ell\propto t$. While the rind is thin, diffusion is quick and the reaction rate sets the speed (linear in $t$). As the rind thickens, diffusion across it becomes the bottleneck and penetration slows to the $\sqrt t$ law; the volume expansion of the reaction then stresses the rind. **Why the shape becomes round:** a joint-bounded block starts angular. At an edge the reactant arrives from two faces and at a corner from three, so edges and corners are eaten fastest, while flat faces advance at the one-face rate. Each shell therefore rounds off the corners of the one before it, and the unweathered core tends toward a sphere: a corestone wrapped in concentric rinds.
+> **6.** As the rind thickens, diffusion across it becomes the bottleneck and penetration slows to the $\sqrt t$ law; the volume expansion of the reaction then stresses the rind. **Why the shape becomes round:** a joint-bounded block starts angular.
+>
+> **7.** At an edge the reactant arrives from two faces and at a corner from three, so edges and corners are eaten fastest, while flat faces advance at the one-face rate.
+>
+> **8.** Each shell therefore rounds off the corners of the one before it, and the unweathered core tends toward a sphere: a corestone wrapped in concentric rinds.
 
 
 ## Chemical weathering (slides 101–107)
@@ -180,7 +197,7 @@ Why silicate weathering is a long-term CO$_2$ sink and carbonate weathering is n
 
 
 <!-- ls-depth:LS11:1 -->
-> [!derivation] 🟡 Extra · book / 🔵 beyond: the weathering thermostat, in numbers (A&A ch. 7, "long-term carbon cycle")
+> [!derivation] Derivation · 🟡 Extra · book / 🔵 beyond: the weathering thermostat, in numbers (A&A ch. 7, "long-term carbon cycle")
 > A&A (PDF pp.218–219) write the key silicate weathering reaction for a calcium silicate (wollastonite stands in for Ca and Mg silicates):
 > $$\mathrm{CaSiO_3}+2\,\mathrm{H_2CO_3}\longrightarrow\mathrm{Ca^{2+}}+2\,\mathrm{HCO_3^-}+\mathrm{SiO_2}+\mathrm{H_2O},$$
 > where the carbonic acid is dissolved atmospheric CO$_2$. Rivers carry the dissolved ions to the sea, where carbonate precipitates, $\mathrm{Ca^{2+}}+2\mathrm{HCO_3^-}\to\mathrm{CaCO_3}+\mathrm{CO_2}+\mathrm{H_2O}$. **Net: one CO$_2$ is removed per Ca** (two consumed in weathering, one returned when the carbonate forms): $\mathrm{CaSiO_3}+\mathrm{CO_2}\to\mathrm{CaCO_3}+\mathrm{SiO_2}$, i.e. **0.38 t of CO$_2$ per tonne of CaSiO$_3$ weathered** ($44.0/116.2$). Metamorphism and volcanism return it over millions of years (the reverse reaction), so *weathering vs outgassing sets atmospheric CO$_2$ and hence temperature on $10^6$-yr time scales* (A&A's statement).
@@ -218,8 +235,12 @@ Physical weathering fractures rock: it (i) weakens it mechanically, (ii) makes s
 > ![[pre_108.jpg|300]] ![[pre_109.jpg|300]] ![[pre_110.jpg|300]] ![[pre_111.jpg|300]] ![[pre_112.jpg|300]]
 
 
-> [!derivation] 🔵 Extra (not derived in the slides): Thermal stress
-> A free bar heated by $\Delta T$ expands by the strain $\alpha_\ell\Delta T$ ($\alpha_\ell$ = linear expansion coefficient, $\sim8\times10^{-6} \mathrm{K^{-1}}$ for rock). If its ends are held so that the total strain is zero, elastic strain $-\alpha_\ell\Delta T$ must cancel the thermal strain, giving the stress $\sigma=E\alpha_\ell\Delta T$ (compression on heating; tension on cooling). For a thin surface layer heated relative to the interior and constrained equally in both horizontal directions, the equibiaxial value is $\sigma=E\alpha_\ell\Delta T/(1-\nu)$. Numbers: $E=50$ GPa, $\alpha_\ell=8\times10^{-6}$, $\Delta T=30$ K, $\nu=0.25$: $E\alpha_\ell\Delta T=12$ MPa, biaxial $16$ MPa, of the order of the tensile strength of rock ($\sim10$ MPa, slide 100): full constraint is never achieved (the gradient is gradual) but stresses can approach the strength, and cyclic loading fatigues the rock. Slide 108 (Mojave desert): as the sun moves from morning (east) to afternoon (west), the hot and cold surfaces of a boulder switch, and cracks develop preferentially in one orientation set by the sun's path.
+> [!derivation] Derivation · 🔵 Extra (not derived in the slides): Thermal stress
+> **1.** A free bar heated by $\Delta T$ expands by the strain $\alpha_\ell\Delta T$ ($\alpha_\ell$ = linear expansion coefficient, $\sim8\times10^{-6} \mathrm{K^{-1}}$ for rock).
+>
+> **2.** If its ends are held so that the total strain is zero, elastic strain $-\alpha_\ell\Delta T$ must cancel the thermal strain, giving the stress $\sigma=E\alpha_\ell\Delta T$ (compression on heating; tension on cooling).
+>
+> **3.** For a thin surface layer heated relative to the interior and constrained equally in both horizontal directions, the equibiaxial value is $\sigma=E\alpha_\ell\Delta T/(1-\nu)$. Numbers: $E=50$ GPa, $\alpha_\ell=8\times10^{-6}$, $\Delta T=30$ K, $\nu=0.25$: $E\alpha_\ell\Delta T=12$ MPa, biaxial $16$ MPa, of the order of the tensile strength of rock ($\sim10$ MPa, slide 100): full constraint is never achieved (the gradient is gradual) but stresses can approach the strength, and cyclic loading fatigues the rock. Slide 108 (Mojave desert): as the sun moves from morning (east) to afternoon (west), the hot and cold surfaces of a boulder switch, and cracks develop preferentially in one orientation set by the sun's path.
 
 
 ![[pre_110.jpg|460]]
@@ -229,8 +250,10 @@ Physical weathering fractures rock: it (i) weakens it mechanically, (ii) makes s
 > Temperature ($10$–$50 ^\circ$C) against day of year ($220$–$232$, August) for depths $0,1,2,4,8,16,32,42$ cm. At the surface each day is a peak up to $\sim48 ^\circ$C at midday and a minimum near $12 ^\circ$C at night; deeper curves have smaller peaks that occur *later*; at $42$ cm the curve is nearly flat at $\sim20 ^\circ$C. Conduction with a periodic surface temperature: a damped, delayed wave.
 
 
-> [!derivation] 🟢 In the slides: Slide 111: $T=T_0+T_\mathrm{amp} \mathrm{e}^{-z/z^*}\sin\!\big(2\pi t/P-z/z^*\big)$
-> This is the periodic solution (6) of the diffusion equation with $D=\kappa$, applied to a surface temperature $T_0+T_\mathrm{amp}\sin(2\pi t/P)$: the wave decays by $\mathrm{e}^{-1}$ per $z^*=\sqrt{\kappa P/\pi}$ and lags in phase by $z/z^*$ radians. **Numbers**: $\kappa=1.5\times10^{-6}$ m$^2$s$^{-1}$, $P=1$ day $=86400$ s: $z^*=\sqrt{1.5\times10^{-6}\times86400/\pi}=0.20$ m; the annual wave ($P=365$ d) penetrates $\sqrt{365}=19$ times deeper, $z^*=3.9$ m. The lag time at depth $z$ is $t_\mathrm{lag}=(z/z^*)P/2\pi$: $z=16$ cm gives $0.8$ rad, $3$ h. Panel (b) plots the daily temperature range against depth: from $\sim32 ^\circ$C at the surface to $\sim5 ^\circ$C at $42$ cm; since range $\propto\mathrm{e}^{-z/z^*}$, $z^*=42 \mathrm{cm}/\ln(32/5)=22.6$ cm, so $\kappa=\pi z^{*2}/P=1.9\times10^{-6} \mathrm{m^2s^{-1}}$ — a value typical of rock and soil ($10^{-6}$–$2\times10^{-6}$). *Consequence*: thermal cycling only stresses the outer $\sim$ tens of cm of a rock, a shell of $\sim z^*$ thickness, consistent with exfoliation sheets.
+> [!derivation] Derivation · 🟢 In the slides: Slide 111: $T=T_0+T_\mathrm{amp} \mathrm{e}^{-z/z^*}\sin\!\big(2\pi t/P-z/z^*\big)$
+> **1.** This is the periodic solution (6) of the diffusion equation with $D=\kappa$, applied to a surface temperature $T_0+T_\mathrm{amp}\sin(2\pi t/P)$: the wave decays by $\mathrm{e}^{-1}$ per $z^*=\sqrt{\kappa P/\pi}$ and lags in phase by $z/z^*$ radians. **Numbers**: $\kappa=1.5\times10^{-6}$ m$^2$s$^{-1}$, $P=1$ day $=86400$ s: $z^*=\sqrt{1.5\times10^{-6}\times86400/\pi}=0.20$ m; the annual wave ($P=365$ d) penetrates $\sqrt{365}=19$ times deeper, $z^*=3.9$ m.
+>
+> **2.** The lag time at depth $z$ is $t_\mathrm{lag}=(z/z^*)P/2\pi$: $z=16$ cm gives $0.8$ rad, $3$ h. Panel (b) plots the daily temperature range against depth: from $\sim32 ^\circ$C at the surface to $\sim5 ^\circ$C at $42$ cm; since range $\propto\mathrm{e}^{-z/z^*}$, $z^*=42 \mathrm{cm}/\ln(32/5)=22.6$ cm, so $\kappa=\pi z^{*2}/P=1.9\times10^{-6} \mathrm{m^2s^{-1}}$ — a value typical of rock and soil ($10^{-6}$–$2\times10^{-6}$). *Consequence*: thermal cycling only stresses the outer $\sim$ tens of cm of a rock, a shell of $\sim z^*$ thickness, consistent with exfoliation sheets.
 
 
 ![[ls_fig25.png]]
@@ -250,16 +273,25 @@ Physical weathering fractures rock: it (i) weakens it mechanically, (ii) makes s
 > ![[pre_113.jpg|300]] ![[pre_114.jpg|300]] ![[pre_115.jpg|300]] ![[pre_116.jpg|300]]
 
 
-> [!derivation] 🔵 Extra (not derived in the slides): Ice pressure from Clausius–Clapeyron
-> When water freezes to ice its volume grows by $\sim9 %$ (density $1000\to917$). If confined it would push on the walls; the maximum pressure ice can sustain in equilibrium with water at temperature $T<0^\circ$C follows from thermodynamics. At coexistence the specific Gibbs energies are equal, $g_i=g_w$, along the coexistence curve, so $\mathrm{d} g_i=\mathrm{d} g_w$. With $\mathrm{d} g=v \mathrm{d} P-s \mathrm{d} T$ ($v$ specific volume, $s$ specific entropy): $v_i\mathrm{d} P-s_i\mathrm{d} T=v_w\mathrm{d} P-s_w\mathrm{d} T$, so
+> [!derivation] Derivation · 🔵 Extra (not derived in the slides): Ice pressure from Clausius–Clapeyron
+> **1.** When water freezes to ice its volume grows by $\sim9 %$ (density $1000\to917$).
+>
+> **2.** If confined it would push on the walls; the maximum pressure ice can sustain in equilibrium with water at temperature $T<0^\circ$C follows from thermodynamics.
+>
+> **3.** At coexistence the specific Gibbs energies are equal, $g_i=g_w$, along the coexistence curve, so $\mathrm{d} g_i=\mathrm{d} g_w$.
+>
+> **4.** With $\mathrm{d} g=v \mathrm{d} P-s \mathrm{d} T$ ($v$ specific volume, $s$ specific entropy): $v_i\mathrm{d} P-s_i\mathrm{d} T=v_w\mathrm{d} P-s_w\mathrm{d} T$, so
 >
 >
 > $$
 > \dv PT=\frac{s_w-s_i}{v_w-v_i}=\frac{L}{T (v_w-v_i)}\qquad(L=T(s_w-s_i) \text{latent heat}).
 > $$
 >
+> **5.** With $L=3.34\times10^5$ J kg$^{-1}$, $T=273$ K, $v_w-v_i=-9\times10^{-5}\approx-10^{-4}$ m$^3$kg$^{-1}$ (slide 114): $\mathrm{d} P/\mathrm{d} T=-13$ MPa K$^{-1}$: the melting point drops by $1$ K for $13$ MPa of extra pressure.
 >
-> With $L=3.34\times10^5$ J kg$^{-1}$, $T=273$ K, $v_w-v_i=-9\times10^{-5}\approx-10^{-4}$ m$^3$kg$^{-1}$ (slide 114): $\mathrm{d} P/\mathrm{d} T=-13$ MPa K$^{-1}$: the melting point drops by $1$ K for $13$ MPa of extra pressure. Conversely, ice in a pore held at $-5 ^\circ$C can push with up to $\sim65$ MPa — much more than the tensile strength ($\sim10$ MPa). But the volume-expansion mechanism would crack rock at $0^\circ$C, when freezing begins, if it worked in a closed pore; the experiment below shows it does not. A simple reason it rarely works: ice takes 9 % more room than its water, so a pore that is less than about $1/1.09\approx92$ % full of water has room for the expansion and builds no pressure at all. Rock pores are seldom that saturated. **Ice segregation** avoids this requirement. Thin films of water on grain surfaces stay liquid a few degrees below 0 °C, and they are drawn toward the growing ice (cryosuction, the Clausius–Clapeyron pressure above acting as a suction). Ice lenses therefore keep growing as long as water is supplied from below. That is why cracking peaks at −3 to −8 °C, where the suction is strong but the films are still mobile, and not at 0 °C.
+> **6.** Conversely, ice in a pore held at $-5 ^\circ$C can push with up to $\sim65$ MPa — much more than the tensile strength ($\sim10$ MPa).
+>
+> **7.** But the volume-expansion mechanism would crack rock at $0^\circ$C, when freezing begins, if it worked in a closed pore; the experiment below shows it does not. A simple reason it rarely works: ice takes 9 % more room than its water, so a pore that is less than about $1/1.09\approx92$ % full of water has room for the expansion and builds no pressure at all. Rock pores are seldom that saturated. **Ice segregation** avoids this requirement. Thin films of water on grain surfaces stay liquid a few degrees below 0 °C, and they are drawn toward the growing ice (cryosuction, the Clausius–Clapeyron pressure above acting as a suction). Ice lenses therefore keep growing as long as water is supplied from below. That is why cracking peaks at −3 to −8 °C, where the suction is strong but the films are still mobile, and not at 0 °C.
 
 
 ![[pre_113.jpg|460]] ![[pre_114.jpg|460]]

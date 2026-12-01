@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Integrable Distribution
 
-A distribution $\mathcal{D}$ on a manifold $M$ is integrable if through every point of $M$ there passes an integral manifold of $\mathcal{D}$.
+> [!result] Source note
+> A distribution $\mathcal{D}$ on a manifold $M$ is integrable if through every point of $M$ there passes an integral manifold of $\mathcal{D}$.
 
 ## Links
 - needs:: [[zettel/integral-manifold]] — Integrability requires the existence of an integral manifold containing each point $p \in M$

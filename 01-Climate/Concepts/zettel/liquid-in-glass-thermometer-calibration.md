@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Liquid-in-Glass Thermometer Calibration
 
-The geometric and physical relationship converting linear expansion along a capillary column into a temperature scale, determined by bulb volume, capillary cross-section, and expansion coefficient.
+> [!result] Source note
+> The geometric and physical relationship converting linear expansion along a capillary column into a temperature scale, determined by bulb volume, capillary cross-section, and expansion coefficient.
 
 ## Links
 - used-in:: [[zettel/surface-temperature-field-survey]] — Provides the instrument-level calibration constant and sensitivity constraints for surface temperature measurements

@@ -14,11 +14,11 @@ tags: [subject/climate, type/concept, taught, extra/book, extra/beyond, src/argh
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** $\mathrm dI=-IKN\sigma\,\mathrm ds\Rightarrow I=I_0e^{-\tau}$ (Argha L5 sl. 56) · 🟡 **extra book:** mass-absorption form, W&H §4.5.1 · 🔵 **extra:** survival-probability reading, $\varepsilon=1-e^{-\tau}$
 
+> [!definition] Definition
+> The intensity of a monochromatic beam crossing a medium falls as $I_\lambda=I_{\lambda,0}\,e^{-\tau_\lambda}$, where the **optical depth** is the path integral of the extinction coefficient, $\tau_\lambda=\int K_\lambda N\sigma\,\mathrm ds$ ($N$ targets per volume, cross-section $\sigma$, efficiency $K_\lambda$).
+
 > [!intuition] In one picture
 > A corridor full of people who each catch any ball that comes near: every metre removes the same *fraction* of the balls still flying, so the number left falls exponentially. $\tau$ counts the e-foldings you have crossed.
-
-> [!key] Definition
-> The intensity of a monochromatic beam crossing a medium falls as $I_\lambda=I_{\lambda,0}\,e^{-\tau_\lambda}$, where the **optical depth** is the path integral of the extinction coefficient, $\tau_\lambda=\int K_\lambda N\sigma\,\mathrm ds$ ($N$ targets per volume, cross-section $\sigma$, efficiency $K_\lambda$).
 
 | $\tau$ | 0.1 | 0.5 | 1 | 2 | 3 | 5 |
 |---|---|---|---|---|---|---|

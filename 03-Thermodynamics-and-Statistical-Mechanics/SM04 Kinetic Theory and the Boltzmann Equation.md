@@ -81,7 +81,7 @@ Take the Hamiltonian of a weakly interacting gas,
 $$\mathcal H=\sum_i\Big[\frac{\mathbf p_i^2}{2m}+U(\mathbf q_i)\Big]+\tfrac12\sum_{i\ne j}V(\mathbf q_i-\mathbf q_j),$$
 an external potential $U$ plus a **two-body** interaction $V$ (three-body terms are negligible in a dilute gas). Liouville's equation $\partial_t\rho=\{\mathcal H,\rho\}$ is exact. To get an equation for $f_s$, integrate it over the coordinates of the other $N-s$ particles. Split $\mathcal H=\mathcal H_s+\mathcal H_{N-s}+\Delta\mathcal H$, where $\mathcal H_s$ and $\mathcal H_{N-s}$ contain everything internal to each group and $\Delta\mathcal H=\sum_{n\le s}\sum_{i>s}V(\mathbf q_n-\mathbf q_i)$ couples them.
 
-> [!derivation] The three terms ([[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=75|K pp. 63–64]])
+> [!derivation] Derivation · The three terms ([[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=75|K pp. 63–64]])
 > 1. $\int\prod_{i>s}\mathrm dV_i\{\mathcal H_s,\rho\}=\{\mathcal H_s,\int\prod\mathrm dV_i\,\rho\}$, because $\mathcal H_s$ does not depend on the integration variables. This gives the streaming of the $s$-particle group.
 > 2. $\int\prod_{i>s}\mathrm dV_i\{\mathcal H_{N-s},\rho\}=0$: integrate by parts; the boundary terms vanish and the integrand is a total derivative.
 > 3. $\{\Delta\mathcal H,\rho\}$: $\Delta\mathcal H$ depends only on positions, so the bracket is $\sum_j(\partial\Delta\mathcal H/\partial\mathbf q_j)\cdot(\partial\rho/\partial\mathbf p_j)$. The terms with $j>s$ integrate to zero (total derivative in $\mathbf p_j$). For $j=n\le s$, $\partial\Delta\mathcal H/\partial\mathbf q_n=\sum_{i>s}\partial V(\mathbf q_n-\mathbf q_i)/\partial\mathbf q_n$; because $\rho$ is symmetric, the $N-s$ terms of this sum give equal integrals, and $\frac{N!}{(N-s)!}\times(N-s)=\frac{N!}{(N-s-1)!}$ is exactly the prefactor that turns $\int\prod_{i>s+1}\rho$ into $f_{s+1}$.
@@ -150,7 +150,7 @@ $$\int\mathrm d^3p_1\,\chi_1\,C[f]=\tfrac14\int\mathrm d^3p_1\mathrm d^3p_2\,\ma
 So $\int\chi C=0$ for every $f$ **iff** $\chi_1+\chi_2=\chi_1'+\chi_2'$ in every collision: a **collision invariant** ([[Collision Invariants]]). There are exactly five independent ones, from the conservation laws of a two-body elastic collision:
 $$\chi=1\ \ (\text{particle number}),\qquad\chi=\mathbf p\ \ (\text{3 momentum components}),\qquad\chi=p^2/2m\ \ (\text{energy}).$$
 
-> [!derivation] Moment equations ([[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=90|K §3.7, pp. 78–82]]; Huang §5.3, p. 96)
+> [!derivation] Derivation · Moment equations ([[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=90|K §3.7, pp. 78–82]]; Huang §5.3, p. 96)
 > Multiply the Boltzmann equation by $\chi$, integrate over $\mathbf p$, integrate by parts the streaming terms, and use $\int\chi C=0$:
 > $$\partial_t\langle\chi\rangle n+\nabla\cdot(n\langle\chi\mathbf v\rangle)-n\Big\langle\mathbf F\cdot\nabla_{\mathbf p}\chi\Big\rangle=0,\qquad\mathbf F=-\nabla U .$$
 > For $\chi=1,\ \mathbf p,\ \tfrac12mc^2$ (with $\mathbf u,\mathbf c$ as in §2) this gives, exactly,
@@ -162,8 +162,10 @@ $$\chi=1\ \ (\text{particle number}),\qquad\chi=\mathbf p\ \ (\text{3 momentum c
 > [!key] Boltzmann's H-theorem
 > If $f_1$ obeys the Boltzmann equation, then $$H(t)=\int\mathrm d^3q\,\mathrm d^3p\ f_1\ln f_1\quad\text{satisfies}\quad\frac{\mathrm dH}{\mathrm dt}\le0,$$ with equality **iff** $f_1(\mathbf p_1)f_1(\mathbf p_2)=f_1(\mathbf p_1')f_1(\mathbf p_2')$ for all collisions ([[H-Theorem]]; [[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=84|K §3.5, p.72]]; Huang §4.1, p. 73).
 
-> [!derivation] Proof
-> $\dfrac{\mathrm dH}{\mathrm dt}=\int(\ln f_1+1)\,\partial_tf_1$. The streaming terms integrate to zero: $\int f\,\nabla U\cdot\nabla_{\mathbf p}\ln f=\int\nabla U\cdot\nabla_{\mathbf p}f=0$ and $\int(\mathbf p/m)\cdot\nabla_{\mathbf q}(f\ln f-f)=0$ by integration by parts (the constant $+1$ gives $\int\partial_tf=0$ since $N$ is fixed). Therefore $\mathrm dH/\mathrm dt=\int\mathrm d^3q\,\mathrm d^3p_1\ln f_1\,C[f]$. Apply the symmetrisation of §5 with $\chi=\ln f$:
+> [!proof] Proof
+> **1.** $\dfrac{\mathrm dH}{\mathrm dt}=\int(\ln f_1+1)\,\partial_tf_1$. The streaming terms integrate to zero: $\int f\,\nabla U\cdot\nabla_{\mathbf p}\ln f=\int\nabla U\cdot\nabla_{\mathbf p}f=0$ and $\int(\mathbf p/m)\cdot\nabla_{\mathbf q}(f\ln f-f)=0$ by integration by parts (the constant $+1$ gives $\int\partial_tf=0$ since $N$ is fixed).
+>
+> **2.** Therefore $\mathrm dH/\mathrm dt=\int\mathrm d^3q\,\mathrm d^3p_1\ln f_1\,C[f]$. Apply the symmetrisation of §5 with $\chi=\ln f$:
 > $$\frac{\mathrm dH}{\mathrm dt}=-\tfrac14\int\mathrm d^3q\,\mathrm d^3p_1\mathrm d^3p_2\,\mathrm d\Omega\,\frac{\mathrm d\sigma}{\mathrm d\Omega}|\mathbf v_1-\mathbf v_2|\ \big(f_1'f_2'-f_1f_2\big)\ln\frac{f_1'f_2'}{f_1f_2}\ \le0,$$
 > since $(x-y)\ln(x/y)\ge0$ for $x,y>0$, with equality only for $x=y$. $\square$ At a stationary point $\ln f$ is a collision invariant: $\ln f=a+\mathbf b\cdot\mathbf p+c\,p^2$ (§5) with $c<0$ for normalisability, i.e. the **Maxwell–Boltzmann** distribution:
 > $$f_{\rm eq}=n(2\pi mk_BT)^{-3/2}\exp\Big[-\frac{m(\mathbf v-\mathbf u)^2}{2k_BT}\Big]\quad\text{(uniform case)}.$$
@@ -184,7 +186,7 @@ $$\chi=1\ \ (\text{particle number}),\qquad\chi=\mathbf p\ \ (\text{3 momentum c
 > The H-theorem is a statement about **typical** (overwhelmingly probable) initial conditions: starting from an uncorrelated state, $H$ decreases for all but a set of initial conditions of exponentially small measure. The reversed state of Loschmidt is *exactly* such an atypical state (it has built-in correlations that conspire to undo collisions). The recurrence of Zermelo takes a time of order $e^{N\cdot\text{const}}$ molecular times ([[SM01 Probability Large Numbers and Information]] §1, §6): $\sim10^{600}\tau$ for 100 molecules, meaningless for $10^{23}$. Fluctuations of $H$ above its minimum have probability $e^{-\Delta S/k_B}$ ([[Large Deviation Principle]]): visible for a few molecules, never for a mole.
 
 ### 7.1 The Kac ring: exactly reversible, exactly periodic, and still irreversible
-> [!example] The model (Kac 1956; recomputed) 
+> [!example] The model (Kac 1956; recomputed)
 > $N$ sites on a ring, each holding a ball coloured white or black. Between $k$ of the $N$ edges there is a marker. In one time step every ball moves to the next site clockwise; **a ball crossing a marked edge changes colour**. The dynamics is deterministic, reversible, and **periodic**: after $N$ steps every ball has crossed every edge exactly once, so it has changed colour $k$ times; hence if **$k$ is even** the whole configuration returns at $t=N$ (if $k$ is odd, at $t=2N$). Simulation: $N=400$, $k=80$: $m_t=0$-ish noise for $15\le t\le300$ (rms $0.088$; the theory value $\sqrt{2.1/N}=0.072$ derived below holds for $t\ll N$; once $t>N/2$ the paths of distant balls also overlap round the ring, which adds correlation and raises the noise) and exactly $m_{400}=m_{800}=1$; $N=101$, $k=21$ (odd): $m_{101}=-1$, $m_{202}=+1$ (Fig. SM4.1B).
 >
 > **Stosszahlansatz:** assume that the colour of the ball arriving at a marker is uncorrelated with whether the marker is there. Then the imbalance $m_t=(N_{\rm white}-N_{\rm black})/N$ changes by the factor $(1-2\mu)$, $\mu=k/N$, at each step: $m_t=(1-2\mu)^t$ (the Boltzmann equation of the ring), and $H=\frac{1+m}2\ln\frac{1+m}2+\frac{1-m}2\ln\frac{1-m}2$ decreases from 0 to $-\ln2$.
@@ -241,7 +243,7 @@ Write $f_1=f_0(1+g)$ with $g$ small (of order $\tau_\times/\tau_U$, §3) and lin
 $$C[f_1]\simeq-\frac{f_1-f_0}{\tau},\qquad\tau\sim\tau_\times,\tag{RTA}$$
 ([[Relaxation Time Approximation]]; [[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=97|K eq. (3.112), p.85]]). To the first order in $g$, the streaming operator acts on $f_0$ alone: $g=-\tau\,\mathcal L f_0/f_0$ with $\mathcal L=\partial_t+\mathbf v\cdot\nabla+\mathbf F/m\cdot\nabla_{\mathbf v}$.
 
-> [!derivation] The streaming operator on a local Maxwellian ([[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=96|K eqs. (3.107)–(3.110), p.84]])
+> [!derivation] Derivation · The streaming operator on a local Maxwellian ([[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=96|K eqs. (3.107)–(3.110), p.84]])
 > $\ln f_0=\ln n-\tfrac32\ln T-X$, $X=mc^2/2k_BT$. Use $\partial_t+\mathbf v\cdot\nabla=D_t+\mathbf c\cdot\nabla$, $D_tc_\alpha=-D_tu_\alpha$, $\partial_\alpha X=-X\partial_\alpha\ln T-(m/k_BT)c_\beta\partial_\alpha u_\beta$, and the Euler equations of §9 to *eliminate every time derivative*: $D_t\ln n=-\nabla\cdot\mathbf u$, $D_t\ln T=-\tfrac23\nabla\cdot\mathbf u$, $D_t\mathbf u=-(k_BT/m)(\nabla\ln n+\nabla\ln T)+\mathbf F/m$. The terms in $\nabla\ln n$ and $\mathbf F$ cancel (the force term from $\mathbf F\cdot\nabla_{\mathbf v}\ln f_0=-m\mathbf c\cdot\mathbf F/k_BT$ cancels the $\mathbf c\cdot\mathbf F/k_BT$ from $D_t\mathbf u$), and what remains is
 > $$\frac{\mathcal Lf_0}{f_0}=\frac m{k_BT}\Big(c_\alpha c_\beta-\tfrac13c^2\delta_{\alpha\beta}\Big)\partial_\alpha u_\beta+\Big(\frac{mc^2}{2k_BT}-\frac52\Big)\mathbf c\cdot\frac{\nabla T}T .$$
 > **Only two sources of departure from equilibrium survive: the traceless rate of strain and the temperature gradient.** A uniform gas, a uniform expansion ($\nabla\cdot\mathbf u$ only enters through the trace) and a gas in a force field are *not* driven away from $f_0$ at this order.
@@ -253,7 +255,7 @@ $$f_1=f_0\Big[1-\tau\frac m{k_BT}\Big(c_\alpha c_\beta-\tfrac13c^2\delta_{\alpha
 ### 10.2 The transport coefficients
 Use the Gaussian moments of $f_0$ (Wick's theorem, [[Wick's Theorem]]): $\langle c_\alpha c_\beta\rangle=\frac{k_BT}m\delta_{\alpha\beta}$; $\langle c_\alpha c_\beta c_\gamma c_\delta\rangle=(\frac{k_BT}m)^2(\delta_{\alpha\beta}\delta_{\gamma\delta}+\delta_{\alpha\gamma}\delta_{\beta\delta}+\delta_{\alpha\delta}\delta_{\beta\gamma})$; $\langle c^2c_\alpha c_\beta\rangle=5(\frac{k_BT}m)^2\delta_{\alpha\beta}$; $\langle c^4c_\alpha c_\beta\rangle=35(\frac{k_BT}m)^3\delta_{\alpha\beta}$ (checked numerically to $10^{-3}$).
 
-> [!derivation] Viscosity ([[Viscosity of a Gas]]) and conductivity ([[Thermal Conductivity of a Gas]])
+> [!derivation] Derivation · Viscosity ([[Viscosity of a Gas]]) and conductivity ([[Thermal Conductivity of a Gas]])
 > **Pressure tensor.** $P_{\alpha\beta}=nm\langle c_\alpha c_\beta\rangle_{f_1}=nk_BT\delta_{\alpha\beta}+nm\langle c_\alpha c_\beta g\rangle_0$. The traceless moment $\langle c_\alpha c_\beta(c_\gamma c_\delta-\frac13c^2\delta_{\gamma\delta})\rangle=(\frac{k_BT}m)^2\big[\delta_{\alpha\gamma}\delta_{\beta\delta}+\delta_{\alpha\delta}\delta_{\beta\gamma}-\tfrac23\delta_{\alpha\beta}\delta_{\gamma\delta}\big]$ gives
 > $$\boxed{\ P_{\alpha\beta}=nk_BT\delta_{\alpha\beta}-\eta\Big(\partial_\alpha u_\beta+\partial_\beta u_\alpha-\tfrac23\delta_{\alpha\beta}\nabla\cdot\mathbf u\Big),\qquad\eta=nk_BT\,\tau\ }$$
 > **the Newtonian viscous stress** (and a vanishing bulk viscosity, as it should be for a monatomic gas).
@@ -358,7 +360,7 @@ The expansion is in $\tau_\times/\tau_U\sim\lambda/L$. The **Knudsen number** $\
 11. **Damping.** For air ($\nu=1.57\times10^{-5}$, $D_T=2.2\times10^{-5}$ m$^2$ s$^{-1}$) find the decay time of a shear and a temperature perturbation of wavelength 1 cm, and of 1 m.
 12. **Dimensionless numbers.** For air at 10 m s$^{-1}$ past a 1 m object compute $\mathrm{Re}$, $\mathrm{Ma}$, $\mathrm{Kn}$; which equations apply?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $n=2.446\times10^{25}$ m$^{-3}$; $\bar v=\sqrt{8k_BT/\pi m}=1260$ m s$^{-1}$; $\lambda=1/(\sqrt2n\pi d^2)=190$ nm ($=860\,d$); $\tau_\times=\lambda/\bar v=1.51\times10^{-10}$ s; $\tau_c=d/\bar v=1.75\times10^{-13}$ s; $\tau_c/\tau_\times=1.2\times10^{-3}$; $nd^3=2.6\times10^{-4}$ (the ratio and $nd^3$ agree up to a factor $\sim\sqrt2\pi$).
 > 2. (a) $\lambda=k_BT/(\sqrt2\pi d^2P)$: $\lambda=6.8$ mm at 1 Pa, so $P=0.68$ Pa for 1 cm. (b) $\lambda=67$ nm: $\mathrm{Kn}=0.067$, **slip flow** (Navier–Stokes with slip boundary conditions at the wall).
 > 3. The loss term per molecule is $n\int\mathrm d^3p_2\ldots=n\langle\sigma|\mathbf v_1-\mathbf v_2|\rangle$ with $\langle|\mathbf v_{12}|\rangle=\sqrt2\bar v$ (the relative velocity of two Maxwellians has variance $2k_BT/m$ per component): $\nu=\sqrt2n\sigma\bar v=7.1\times10^{9}$ s$^{-1}$. Per m$^3$: $\tfrac12n\nu=8.7\times10^{34}$ s$^{-1}$ (each collision counted once).

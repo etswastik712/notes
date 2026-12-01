@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Solar Flux and Insolation
 
-The incoming solar energy reaching a planetary surface per unit area per unit time, which varies with the cosine of the angle of incidence and the duration of daylight across different latitudes.
+> [!result] Source note
+> The incoming solar energy reaching a planetary surface per unit area per unit time, which varies with the cosine of the angle of incidence and the duration of daylight across different latitudes.
 
 $$S = S_0 \cos(\theta)$$
 

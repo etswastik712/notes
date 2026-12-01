@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Schrödinger Equation Linearity and Superposition
 
-The property that any linear combination of solutions to the time-dependent Schrödinger equation is itself a valid solution, leading to interference phenomena between non-degenerate states.
+> [!definition] Definition
+> The property that any linear combination of solutions to the time-dependent Schrödinger equation is itself a valid solution, leading to interference phenomena between non-degenerate states.
 
 $$\psi = c_1 \phi_1 e^{-iE_1 t/\hbar} + c_2 \phi_2 e^{-iE_2 t/\hbar}$$
 

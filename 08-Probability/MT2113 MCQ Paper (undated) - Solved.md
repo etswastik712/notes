@@ -40,7 +40,7 @@ tags: [subject/probability, type/practice, taught, extra/beyond, src/exam-paper,
 | 10 | $\tfrac32$ | below |
 | 11 | 980 | $\binom82\binom73=28\times35$ |
 
-> [!example]- I.10 · Expected return time to green
+> [!solution]- Worked solution · I.10 · Expected return time to green
 > From green, the light stays green with probability $\tfrac23$ (returns in 1 step) or turns red ($\tfrac13$). From red, the time to turn green is geometric with mean $1/\tfrac23=\tfrac32$. So $E=\tfrac23\cdot1+\tfrac13(1+\tfrac32)=\tfrac32$. Equivalently, the stationary law has $\pi_G\cdot\tfrac13=\pi_R\cdot\tfrac23$, so $\pi_G=\tfrac23$, and the mean return time is $1/\pi_G=\tfrac32$.
 
 ## Part II (single answer)

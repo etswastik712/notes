@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** Gause's *Paramecium* (prey) and *Didinium* (predator) experiments: no refuge, refuge, and immigration ([[05_01_Sep_2026_Predation.pdf#page=10|slide 10]])
 
+> [!definition] Definition
+> Gause's microcosms: (a) no refuge: extinction; (b) with refuge: extinction; (c) one prey and one predator added every third day: **sustained oscillations**. Conclusion on the slide: left to itself the system is driven to extinction; oscillations need repeated outside interference.
+
 > [!intuition] In one picture
 > Put a predator in a jar with its prey and it eats them all and starves. Only an outside rescue, a new prey and predator every third day, keeps the cycle going.
-
-> [!key] Definition
-> Gause's microcosms: (a) no refuge: extinction; (b) with refuge: extinction; (c) one prey and one predator added every third day: **sustained oscillations**. Conclusion on the slide: left to itself the system is driven to extinction; oscillations need repeated outside interference.
 
 > [!provenance]- Resolved question
 > Resolved in [[EE05 Predation]] §5.1: Molles (Ch. 14) says that with the sediment refuge *Didinium* starved after eating the unprotected *Paramecium* and became extinct while the prey recovered, so the slide's 'extinction' in (b) is the predator's.

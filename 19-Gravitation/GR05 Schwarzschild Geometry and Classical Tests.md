@@ -28,6 +28,12 @@ tags: [subject/gravitation, type/chapter, extra/book, extra/beyond, src/book, st
 > - Compute the circular-orbit or null effective potential.
 > - Explain which physical effects survive coordinates that cross the Schwarzschild horizon.
 
+> [!definition] Definition · Areal radius and static time
+> A sphere at areal radius $r$ has area $4\pi r^2$. Static time follows the time-translation symmetry and is normalised by distant clocks in an asymptotically flat exterior.
+
+> [!assumption] Assumption · Exterior solution
+> Take a static spherical vacuum region, vanishing cosmological constant and a weak-field exterior far from the source. These conditions fix integration constants in the radial solution.
+
 ## The exterior metric
 
 <span class="scope-extra-book">extra · book</span> *Schutz chs. 10–11; Carroll §7*
@@ -49,30 +55,61 @@ Write a static spherical metric with $ds^2=-e^{2\psi(r)}dt^2+dr^2/(1-2m(r)/r)+r^
 
 <span class="scope-extra-book">extra · book</span> *Static spherical exterior in areal radius, signature $(-+++)$*
 
-Write $ds^2=-e^{2\psi}dt^2+e^{2\lambda}dr^2+r^2d\Omega^2$. Using two functions here makes it clear that $g_{tt}g_{rr}=-1$ has to be earned. A prime denotes $d/dr$. Applying the metric connection formula gives $\Gamma^t_{tr}=\psi'$, $\Gamma^r_{tt}=e^{2(\psi-\lambda)}\psi'$, $\Gamma^r_{rr}=\lambda'$, $\Gamma^r_{\theta\theta}=-r e^{-2\lambda}$ and $\Gamma^\theta_{r\theta}=\Gamma^\phi_{r\phi}=1/r$. The remaining angular coefficients are those of the ordinary sphere, with $\Gamma^r_{\phi\phi}=\sin^2\theta\,\Gamma^r_{\theta\theta}$. These last terms are essential even when the matter is spherically symmetric.
-
-Insert the connections in $R_{\mu\nu}=\partial_\rho\Gamma^\rho_{\mu\nu}-\partial_\nu\Gamma^\rho_{\mu\rho}+\Gamma^\rho_{\rho\sigma}\Gamma^\sigma_{\mu\nu}-\Gamma^\rho_{\nu\sigma}\Gamma^\sigma_{\mu\rho}$. For example the $tt$ component starts with $(e^{2(\psi-\lambda)}\psi')'$ and gains $e^{2(\psi-\lambda)}\psi'(\psi'+\lambda'+2/r)-2e^{2(\psi-\lambda)}\psi'^2$ from the products. Collecting terms, set $A=\psi''+\psi'^2-\psi'\lambda'$. The three independent curvatures reduce to
-$$
-R_{tt}=e^{2(\psi-\lambda)}(A+2\psi'/r),\quad
-R_{rr}=-A+2\lambda'/r,\quad
-R_{\theta\theta}=1-e^{-2\lambda}[1+r(\psi'-\lambda')].
-$$
-In vacuum with $\Lambda=0$ all three vanish. Adding $e^{2(\lambda-\psi)}R_{tt}+R_{rr}$ removes $A$ and gives $\psi'+\lambda'=0$. Asymptotic flatness with time normalised at infinity sets the sum to zero. Put $f=e^{-2\lambda}=e^{2\psi}$. Then $R_{\theta\theta}=0$ becomes $1-f-rf'=0$, or $(rf)'=1$. Integrating yields $f=1+C/r$. Match $g_{tt}\simeq-(1+2\Phi)$ and $\Phi=-M/r$ in the weak exterior to find $C=-2M$. This fixes the coefficient and the sign in the Schwarzschild metric. At $M=0$ both functions reduce to their flat values, including in spherical coordinates.
+> [!proposition] Proposition · Static spherical vacuum exterior
+> With zero cosmological constant, areal radius and time normalised at infinity, the static vacuum equations give the Schwarzschild metric.
 
 > [!intuition] What is empty outside the star?
 > The three Ricci equations above vanish at every exterior event. Their solutions still contain a constant fixed by the mass inside. A pair of falling bodies measures tidal curvature proportional to $M/r^3$ there. The curvature carrying that information in vacuum is the part of Riemann left after removing its Ricci traces.
+
+> [!derivation]+ Derivation · Static spherical vacuum exterior
+>
+> **1. Compute the connection of a two-function metric.**
+>
+> Write $ds^2=-e^{2\psi}dt^2+e^{2\lambda}dr^2+r^2d\Omega^2$. Using two functions here makes it clear that $g_{tt}g_{rr}=-1$ has to be earned. A prime denotes $d/dr$. Applying the metric connection formula gives $\Gamma^t_{tr}=\psi'$, $\Gamma^r_{tt}=e^{2(\psi-\lambda)}\psi'$, $\Gamma^r_{rr}=\lambda'$, $\Gamma^r_{\theta\theta}=-r e^{-2\lambda}$ and $\Gamma^\theta_{r\theta}=\Gamma^\phi_{r\phi}=1/r$. The remaining angular coefficients are those of the ordinary sphere, with $\Gamma^r_{\phi\phi}=\sin^2\theta\,\Gamma^r_{\theta\theta}$. These last terms are essential even when the matter is spherically symmetric.
+>
+> **2. Form the independent Ricci components.**
+>
+> Insert the connections in $R_{\mu\nu}=\partial_\rho\Gamma^\rho_{\mu\nu}-\partial_\nu\Gamma^\rho_{\mu\rho}+\Gamma^\rho_{\rho\sigma}\Gamma^\sigma_{\mu\nu}-\Gamma^\rho_{\nu\sigma}\Gamma^\sigma_{\mu\rho}$. For example the $tt$ component starts with $(e^{2(\psi-\lambda)}\psi')'$ and gains $e^{2(\psi-\lambda)}\psi'(\psi'+\lambda'+2/r)-2e^{2(\psi-\lambda)}\psi'^2$ from the products. Collecting terms, set $A=\psi''+\psi'^2-\psi'\lambda'$. The three independent curvatures reduce to
+> $$
+> R_{tt}=e^{2(\psi-\lambda)}(A+2\psi'/r),\quad
+> R_{rr}=-A+2\lambda'/r,\quad
+> R_{\theta\theta}=1-e^{-2\lambda}[1+r(\psi'-\lambda')].
+> $$
+>
+> **3. Eliminate second derivatives and integrate.**
+>
+> In vacuum with $\Lambda=0$ all three vanish. Adding $e^{2(\lambda-\psi)}R_{tt}+R_{rr}$ removes $A$ and gives $\psi'+\lambda'=0$. Asymptotic flatness with time normalised at infinity sets the sum to zero. Put $f=e^{-2\lambda}=e^{2\psi}$. Then $R_{\theta\theta}=0$ becomes $1-f-rf'=0$, or $(rf)'=1$. Integrating yields $f=1+C/r$.
+>
+> **4. Fix the integration constant with the Newtonian limit.**
+>
+> Match $g_{tt}\simeq-(1+2\Phi)$ and $\Phi=-M/r$ in the weak exterior to find $C=-2M$. This fixes the coefficient and the sign in the Schwarzschild metric. At $M=0$ both functions reduce to their flat values, including in spherical coordinates.
 
 ## Turn orbits into a one-dimensional problem
 
 <span class="scope-extra-book">extra · book</span> *Schutz chs. 10–11; Carroll §7*
 
-Choose the equatorial plane by rotation. Killing constants are $E=f\dot t$, $\ell=r^2\dot\phi$. The norm of the tangent gives
-$$
-\dot r^2+V_{\rm eff}=E^2,\qquad V_{\rm eff}=f\left(\kappa+\frac{\ell^2}{r^2}\right),
-$$
-where $\kappa=1$ for proper-time timelike motion and $0$ for a null affine parameter. For null motion $V_{\rm eff}'=0$ at $r=3M$, a maximum. For timelike circular motion $V_{\rm eff}'=0$ gives $\ell^2=Mr^2/(r-3M)$. Substitution in $V_{\rm eff}''$ gives sign set by $r-6M$, so the innermost stable circular orbit is at $6M$.
-
-Set $u=1/r$, differentiate the radial energy equation with respect to $\phi$, and obtain $u''+u=M/\ell^2+3Mu^2$ for massive motion. Insert the leading Kepler solution $u_0=(1+e\cos\phi)/p$, $p=\ell^2/M\simeq a(1-e^2)$. The resonant part of $3Mu_0^2$ is $6Me\cos\phi/p^2$. It shifts the radial frequency from $1$ to $1-3M/p$ at first order and yields periapsis advance $6\pi M/p$ per orbit. For light $u''+u=3Mu^2$. A straight-ray zeroth order $u_0=\sin\phi/b$ produces first-order deflection $4M/b$ after adjusting both asymptotes. Static clock redshift and additional light-travel time (Shapiro delay) test other aspects of the same metric.
+> [!derivation] Derivation
+> **1.** Choose the equatorial plane by rotation. Killing constants are $E=f\dot t$, $\ell=r^2\dot\phi$.
+>
+> **2.** The norm of the tangent gives
+> $$
+> \dot r^2+V_{\rm eff}=E^2,\qquad V_{\rm eff}=f\left(\kappa+\frac{\ell^2}{r^2}\right),
+> $$
+> where $\kappa=1$ for proper-time timelike motion and $0$ for a null affine parameter.
+>
+> **3.** For null motion $V_{\rm eff}'=0$ at $r=3M$, a maximum.
+>
+> **4.** For timelike circular motion $V_{\rm eff}'=0$ gives $\ell^2=Mr^2/(r-3M)$.
+>
+> **5.** Substitution in $V_{\rm eff}''$ gives sign set by $r-6M$, so the innermost stable circular orbit is at $6M$.
+>
+> **6.** Set $u=1/r$, differentiate the radial energy equation with respect to $\phi$, and obtain $u''+u=M/\ell^2+3Mu^2$ for massive motion. Insert the leading Kepler solution $u_0=(1+e\cos\phi)/p$, $p=\ell^2/M\simeq a(1-e^2)$.
+>
+> **7.** The resonant part of $3Mu_0^2$ is $6Me\cos\phi/p^2$.
+>
+> **8.** It shifts the radial frequency from $1$ to $1-3M/p$ at first order and yields periapsis advance $6\pi M/p$ per orbit.
+>
+> **9.** For light $u''+u=3Mu^2$. A straight-ray zeroth order $u_0=\sin\phi/b$ produces first-order deflection $4M/b$ after adjusting both asymptotes. Static clock redshift and additional light-travel time (Shapiro delay) test other aspects of the same metric.
 
 > [!example] Solar-limb bending · 🔵 Extra beyond
 > With rounded solar $M=1.477\,\mathrm{km}$ and radius $6.96\times10^5\,\mathrm{km}$, $4M/b\simeq8.49\times10^{-6}\,\mathrm{rad}$, about $1.75$ arcseconds in this weak-field limit.
@@ -82,11 +119,16 @@ Set $u=1/r$, differentiate the radial energy equation with respect to $\phi$, an
 
 ### Classify a circular orbit without plotting first
 
-For a timelike orbit,
-$$
-V'_{\rm eff}=\frac{2M}{r^2}-\frac{2\ell^2}{r^3}+\frac{6M\ell^2}{r^4}.
-$$
-At an extremum $Mr^2=\ell^2(r-3M)$. Differentiate again, substitute this relation, and find $V''_{\rm eff}=2M(r-6M)/[r^3(r-3M)]$. A local minimum is stable against sufficiently small radial perturbations at fixed angular momentum. At $6M$ the second derivative vanishes and the stable and unstable branches meet. A null circular orbit has no term $f$ alone in the potential, so the extremum of $f/r^2$ is at $3M$. These are separate radii from the event horizon at $2M$.
+> [!derivation] Derivation
+> **1.** For a timelike orbit,
+> $$
+> V'_{\rm eff}=\frac{2M}{r^2}-\frac{2\ell^2}{r^3}+\frac{6M\ell^2}{r^4}.
+> $$
+> At an extremum $Mr^2=\ell^2(r-3M)$.
+>
+> **2.** Differentiate again, substitute this relation, and find $V''_{\rm eff}=2M(r-6M)/[r^3(r-3M)]$. A local minimum is stable against sufficiently small radial perturbations at fixed angular momentum.
+>
+> **3.** At $6M$ the second derivative vanishes and the stable and unstable branches meet. A null circular orbit has no term $f$ alone in the potential, so the extremum of $f/r^2$ is at $3M$. These are separate radii from the event horizon at $2M$.
 
 > [!example] Predict the two extrema for the interactive default · 🔵 Extra beyond
 > Put $\ell/M=3.8$ and $x=r/M$. Solve $x^2-(3.8)^2x+3(3.8)^2=0$. The roots are $x\simeq4.252$ and $10.188$. The inner one is unstable and the outer one stable. An orbit at $x=10.188$ sits in a local well; a small radial disturbance need not escape or plunge. For $\ell<\sqrt{12}M$ the discriminant is negative and no timelike circular orbit exists.
@@ -110,7 +152,10 @@ Both calculations require weak curvature on the sampled orbit. Light near the ph
 
 ### Compute one other classical observable
 
-For a nearly radial photon in the weak exterior, $dt/dr=f^{-1}\simeq1+2M/r$ in magnitude. Along a radial segment from $r_1$ to $r_2>r_1$, integrating the correction gives extra coordinate travel time $2M\ln(r_2/r_1)$ in time units with $c=1$. A realistic solar Shapiro-delay calculation uses a nonradial trajectory and endpoint geometry, so this radial example illustrates the origin of the logarithm. Compare coordinates normalised consistently, rather than calling the coordinate delay a local reduction of light speed.
+> [!derivation] Derivation
+> **1.** For a nearly radial photon in the weak exterior, $dt/dr=f^{-1}\simeq1+2M/r$ in magnitude. Along a radial segment from $r_1$ to $r_2>r_1$, integrating the correction gives extra coordinate travel time $2M\ln(r_2/r_1)$ in time units with $c=1$. A realistic solar Shapiro-delay calculation uses a nonradial trajectory and endpoint geometry, so this radial example illustrates the origin of the logarithm.
+>
+> **2.** Compare coordinates normalised consistently, rather than calling the coordinate delay a local reduction of light speed.
 
 ## Crossing the horizon
 
@@ -169,7 +214,7 @@ flowchart LR
 1. The term $-2M/r$ is small when?
 2. At what $r$ does the photon circular orbit occur?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $r\gg 2M$ in geometrised units and away from large velocities for a Newtonian orbit approximation.
 > 2. $3M$ in geometrised units. It is unstable.
 
@@ -179,7 +224,7 @@ flowchart LR
 
 Find $E$ and $\ell$ for the marginal circular orbit of a massive test particle around a nonrotating body. Compute its angular frequency in the time coordinate measured at infinity. State the physical regime in which a central object actually exposes this orbit.
 
-> [!derivation]- Worked solution
+> [!solution]- Worked solution
 > 1. At $r=6M$, $\ell^2=Mr^2/(r-3M)=12M^2$. With no radial motion $E^2=f(1+\ell^2/r^2)=(2/3)(4/3)=8/9$. So $E=\sqrt{8/9}$ per unit rest mass.
 > 2. Calculate $d\phi/dt=(\ell/r^2)/(E/f)=f\ell/(Er^2)$. Substituting the circular-orbit formulas gives $\sqrt{M/r^3}$. At $r=6M$ this is $1/(6\sqrt6 M)$ in geometrised units. Using SI time replaces $M$ in the denominator by $GM_{\rm SI}/c^3$.
 > 3. A rotating body or material structure changes the application. For a spherical star with surface radius exceeding $6M$, the formal Schwarzschild ISCO is inside matter, where the exterior metric does not apply. A black hole has a vacuum exterior down to $2M$ in the idealised nonrotating model.

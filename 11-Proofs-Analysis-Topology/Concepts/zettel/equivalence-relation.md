@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Equivalence Relation
 
-A binary relation on a set that satisfies reflexivity, symmetry, and transitivity.
+> [!result] Source note
+> A binary relation on a set that satisfies reflexivity, symmetry, and transitivity.
 
 $$a \sim a$$
 

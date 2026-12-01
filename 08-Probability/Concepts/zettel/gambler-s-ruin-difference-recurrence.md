@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Gambler's Ruin Difference Recurrence
 
-A difference equation expressing the probability of bankruptcy from an initial capital of i units in terms of step-by-step transitions with success probability p and failure probability 1 - p.
+> [!result] Source note
+> A difference equation expressing the probability of bankruptcy from an initial capital of i units in terms of step-by-step transitions with success probability p and failure probability 1 - p.
 
 $$p_i = p p_{i+1} + (1 - p) p_{i-1}$$
 

@@ -18,7 +18,7 @@ tags: [subject/climate, type/concept, taught, extra/book, src/suhas-post, src/bo
 > | 🟢 **Taught** | $A=\Omega a^2\cos^2\varphi+ua\cos\varphi$, conservation, ring of air $u=\Omega a\sin^2\varphi/\cos\varphi$ (8 Oct p15–18), poleward case (15 Oct p19–22), equatorward case (handwritten notes p.5) |
 > | 🟡 **Extra · book** | M&P §8.2.1 Eqs. 8-1, 8-2 and the numbers 14, 58, 130 m s⁻¹; role in the subtropical jet and surface westerlies |
 
-> [!key] Definition
+> [!definition] Definition
 > The angular momentum per unit mass about the Earth's axis of a parcel at latitude $\varphi$ with eastward wind $u$ relative to the ground:
 > $$A=\Omega a^{2}\cos^{2}\varphi+u\,a\cos\varphi.$$
 > The first term is carried by the rotating Earth, the second by the wind. Absent torques (pressure and friction), $A$ is conserved following a parcel.

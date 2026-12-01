@@ -19,11 +19,11 @@ tags: [subject/thermo, type/concept, taught, src/lecture-notes, status/draft, sr
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[1a131e225246d9749a298f49675c5fe5_MIT8_333F13_Lec2.pdf#page=4|MIT L2 §I.F]].
 
+> [!theorem] Theorem · Clausius Theorem
+> For any cyclic transformation $\oint\bar\mathrm dQ/T\le0$, equality iff reversible. Hence $\int\bar\mathrm dQ_{\rm rev}/T$ is path-independent and $S$ exists; for any change $\mathrm dS\ge\bar\mathrm dQ/T$.
+
 > [!intuition] In one picture
 > Add up heat divided by temperature round any loop: you can never get a positive total.
-
-> [!key] Definition
-> For any cyclic transformation $\oint\bar\mathrm dQ/T\le0$, equality iff reversible. Hence $\int\bar\mathrm dQ_{\rm rev}/T$ is path-independent and $S$ exists; for any change $\mathrm dS\ge\bar\mathrm dQ/T$.
 
 ## Check
 Engine between $500$ and $300$ K taking $1000$ J and delivering $600$ J: $\sum Q/T=1000/500-400/300=+0.667>0$: violates it, hence impossible.

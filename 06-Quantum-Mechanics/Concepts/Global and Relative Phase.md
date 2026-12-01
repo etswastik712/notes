@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, taught, src/lecture-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[PH2113_Lecture9_FreeParticle_Ring_GeneralProperties.pdf#page=6|L9 §9]], [[PH2113_wavefunctions_potentials_schrodinger_Tutorial.pdf#page=3|Tutorial P4]].
 
+> [!definition] Definition
+> $\Psi$ and $e^{i\alpha}\Psi$ describe the same state ($|e^{i\alpha}\Psi|^2=|\Psi|^2$). In $\psi_1+e^{i\varphi}\psi_2$ the relative phase $\varphi$ changes the density.
+
 > [!intuition] In one picture
 > The overall phase of a state is like the origin of a clock: no experiment sees it. The phase **between** two components is the hands of the clock: it sets interference.
-
-> [!key] Definition
-> $\Psi$ and $e^{i\alpha}\Psi$ describe the same state ($|e^{i\alpha}\Psi|^2=|\Psi|^2$). In $\psi_1+e^{i\varphi}\psi_2$ the relative phase $\varphi$ changes the density.
 
 ## Examples
 - Shifting $V\to V+V_0$ multiplies the state by $e^{-iV_0t/\hbar}$: a **global** phase, so probabilities and energy **differences** are unchanged.

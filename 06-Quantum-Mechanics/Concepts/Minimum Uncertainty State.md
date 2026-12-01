@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, taught, extra/beyond, src/lecture-notes, src/ow
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the Gaussian has $\Delta x\Delta p=\hbar/2$ ([[PH2113_Wavefunction_to_Uncertainty (1).pdf|WU]], [[PH2113_matrices_expectation_uncertainty.pdf|MX]]). · 🔵 **extra · beyond:** the characterisation.
 
+> [!definition] Definition
+> $\Delta x\,\Delta p=\hbar/2$ **iff** $\psi\propto\exp\!\big[-\lambda(x-\langle x\rangle)^2/2\hbar+i\langle p\rangle x/\hbar\big]$ with $\lambda>0$ (a Gaussian).
+
 > [!intuition] In one picture
 > The most classical state allowed: as sharp in $x$ and $p$ together as nature permits.
-
-> [!key] Definition
-> $\Delta x\,\Delta p=\hbar/2$ **iff** $\psi\propto\exp\!\big[-\lambda(x-\langle x\rangle)^2/2\hbar+i\langle p\rangle x/\hbar\big]$ with $\lambda>0$ (a Gaussian).
 
 ## Why
 Equality in the Cauchy–Schwarz step behind $\Delta A\Delta B\ge\frac12|\langle[A,B]\rangle|$ requires $(\hat p-\langle p\rangle)\psi=i\lambda(\hat x-\langle x\rangle)\psi$ with $\lambda$ real; this is a first-order equation $-i\hbar\psi'=\langle p\rangle\psi+i\lambda(x-\langle x\rangle)\psi$ whose solution is the Gaussian above. Normalisability needs $\lambda>0$.

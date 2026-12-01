@@ -53,12 +53,12 @@ flowchart LR
 
 ## 1. The general equipartition theorem
 
-> [!key] Theorem ([[Generalised Equipartition Theorem]]; PB §3.7, pp. 61–62; Huang §6.4; Reif §7.5)
+> [!theorem] Theorem ([[Generalised Equipartition Theorem]]; PB §3.7, pp. 61–62; Huang §6.4; Reif §7.5)
 > For a classical system in the canonical ensemble with Hamiltonian $\mathcal H(x_1,\dots,x_{6N})$ ($x$ any phase-space coordinates $q_i,p_i$),
 > $$\boxed{\ \Big\langle x_i\frac{\partial\mathcal H}{\partial x_j}\Big\rangle=\delta_{ij}\,k_BT\ }$$
 > provided $x_i\,e^{-\beta\mathcal H}\to0$ at the limits of the range of $x_j$.
 
-> [!derivation] Proof
+> [!proof] Proof
 > $\langle x_i\partial_j\mathcal H\rangle=\dfrac1Z\int\mathrm d\Gamma\;x_i\,\partial_j\mathcal H\,e^{-\beta\mathcal H}$. Since $\partial_j\mathcal H\,e^{-\beta\mathcal H}=-\beta^{-1}\partial_je^{-\beta\mathcal H}$, integrate by parts in $x_j$:
 > $$\int\mathrm d\Gamma\,x_i\,\partial_j\mathcal H\,e^{-\beta\mathcal H}=-\frac1\beta\Big[x_ie^{-\beta\mathcal H}\Big]_{\rm ends}+\frac1\beta\int\mathrm d\Gamma\,\frac{\partial x_i}{\partial x_j}\,e^{-\beta\mathcal H}=0+\frac{\delta_{ij}}{\beta}Z .$$
 > The integrated term vanishes if $\mathcal H\to\infty$ at the extremes: for a momentum $p\to\pm\infty$ the kinetic energy diverges; for a position at a wall the potential diverges. $\square$ (The boundary term can also vanish because $x_i=0$ at the end of the range: see the atmosphere, below.)
@@ -160,7 +160,7 @@ From 1 K and 1 T to 0.01 T: $T_f=0.01$ K; from 2 K and 5 T to 0.05 T: $0.02$ K. 
 > [!key] Classical statistical mechanics predicts no magnetism of charged particles (Bohr 1911, van Leeuwen 1919; [[Bohr-van Leeuwen Theorem]]; PB Problem 3.43; Huang §11.5)
 > For charged particles obeying classical mechanics and classical statistics in a static magnetic field, the free energy is independent of $B$ and **$M=\chi B=0$ identically**.
 
-> [!derivation] Proof
+> [!proof] Proof
 > The Hamiltonian of $N$ charges $q_i$ in a vector potential $\mathbf A(\mathbf r)$ with $\mathbf B=\nabla\times\mathbf A$, plus any scalar potential and interaction $U(\{\mathbf r\})$, is $\mathcal H=\sum_i\dfrac{(\mathbf p_i-q_i\mathbf A(\mathbf r_i))^2}{2m_i}+U$. The partition function is
 > $$Z=\frac1{N!h^{3N}}\int\prod_i\mathrm d^3r_i\int\prod_i\mathrm d^3p_i\ e^{-\beta\mathcal H}.$$
 > For *fixed* positions change the momentum variables to $\mathbf p_i'=\mathbf p_i-q_i\mathbf A(\mathbf r_i)$: the Jacobian is 1 and the range of integration is all of $\mathbb R^{3N}$, so
@@ -245,7 +245,7 @@ For a spin system the energy is bounded above, so $T<0$ is meaningful (SM02 §5)
 11. **Bohr–van Leeuwen.** Prove it, say what role the walls play, and say why a quantum system escapes.
 12. **Helium.** Compute $\chi_{\rm mol}$ of He from $\langle r^2\rangle=1.1935a_0^2$ per electron and compare with $-1.9\times10^{-6}$ cm$^3$mol$^{-1}$ and with the spin-½ Curie susceptibility at 300 K.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. Proof in §1: integrate by parts; the boundary term $x_ie^{-\beta\mathcal H}\to0$ if $\mathcal H\to\infty$ (or $x_i=0$) at the ends. Take $x_i=x_j=z$: $\langle z\,mg\rangle=kT$ (the boundary term at $z=0$ vanishes since $z=0$ there, at $\infty$ because $e^{-\beta mgz}\to0$): $\langle z\rangle=kT/mg=8.43$ km (air, 288 K). Take $x_i=x_j=p$: $\langle p\cdot p/m\rangle=kT$, so $\langle p^2\rangle=mkT$.
 > 2. $\langle p\,\partial_p\mathcal H\rangle=\langle p^2/m\rangle=kT$: $\langle K\rangle=\tfrac12kT$; $\langle q\,\partial_q\mathcal H\rangle=4\langle V\rangle=kT$: $\langle V\rangle=\tfrac14kT$; $\langle E\rangle=\tfrac34kT$, $C=\tfrac34k$ (numerical check: $\langle V\rangle/kT=0.25000$ for $s=4$).
 > 3. $\sum_ip_i\partial_{p_i}\varepsilon=\varepsilon$ and $\langle p_i\partial_{p_i}\mathcal H\rangle=kT$ for each of the 3 components: $\langle\varepsilon\rangle=3kT$, $C_V=3k$ per particle, $\gamma=1+1/3=\tfrac43$; the wall virial gives $PV=\tfrac13E$ ($P=u/3$ as for photons).

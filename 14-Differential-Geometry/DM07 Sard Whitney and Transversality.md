@@ -53,21 +53,29 @@ flowchart LR
 ## 1. Measure zero and Sard's theorem
 <span class="scope-extra-book">extra · book</span> *Lee Lemma 6.2, Props. 6.3–6.8, Thms 6.9–6.10, Cor. 6.11*
 
-> [!key] Definition
+> [!definition] Definition
 > $A\subseteq\mathbb R^n$ has **measure zero** if for every $\varepsilon>0$ it is covered by countably many cubes of total volume $<\varepsilon$. Countable unions of null sets are null; a proper affine subspace has measure zero (Lee Cor. 6.4), and a null set has empty interior. A subset $A$ of a smooth $n$-manifold has **measure zero** if $\varphi(A\cap U)$ is null for every smooth chart $(U,\varphi)$ (it suffices to check an atlas, by the next lemma).
 
-> [!key] Smooth maps preserve null sets (Lee Prop. 6.5)
+> [!proposition] Smooth maps preserve null sets (Lee Prop. 6.5)
 > If $A\subseteq\mathbb R^n$ has measure zero and $F:A\to\mathbb R^n$ is the restriction of a $C^1$ map on an open set, then $F(A)$ has measure zero. Consequently the notion "measure zero" on manifolds is **chart independent**, and diffeomorphisms preserve it.
-> *Proof.* Cover the domain by countably many closed cubes $C_j$ on each of which $\|DF\|\le M_j$ ([[PA13 The Derivative and the Inverse Function Theorem]] §2: Lipschitz estimate), so $F|_{C_j}$ is $M_j$-Lipschitz. A cube of side $s$ inside $C_j$ is mapped into a ball of radius $M_j\sqrt n\,s$ around the image of its centre, hence into a cube of side $2M_j\sqrt n\,s$ and volume $(2M_j\sqrt n)^ns^n$. If cubes $Q_i\subseteq C_j$ of sides $s_i$ cover $A\cap C_j$ with $\sum s_i^n<\varepsilon_j$, the images are covered by cubes of total volume $<(2M_j\sqrt n)^n\varepsilon_j$, as small as we like. Choosing $\varepsilon_j=\varepsilon\,2^{-j}/(2M_j\sqrt n)^n$ and summing over $j$ gives a cover of $F(A)$ of total volume $<\varepsilon$. $\square$
 
-> [!key] The easy half of Sard: lowering dimension (Lee Prop. 6.8 / Cor. 6.11)
+> [!proof] Proof · Smooth maps preserve null sets (Lee Prop. 6.5)
+> **1.** Cover the domain by countably many closed cubes $C_j$ on each of which $\|DF\|\le M_j$ ([[PA13 The Derivative and the Inverse Function Theorem]] §2: Lipschitz estimate), so $F|_{C_j}$ is $M_j$-Lipschitz. A cube of side $s$ inside $C_j$ is mapped into a ball of radius $M_j\sqrt n\,s$ around the image of its centre, hence into a cube of side $2M_j\sqrt n\,s$ and volume $(2M_j\sqrt n)^ns^n$.
+>
+> **2.** If cubes $Q_i\subseteq C_j$ of sides $s_i$ cover $A\cap C_j$ with $\sum s_i^n<\varepsilon_j$, the images are covered by cubes of total volume $<(2M_j\sqrt n)^n\varepsilon_j$, as small as we like. Choosing $\varepsilon_j=\varepsilon\,2^{-j}/(2M_j\sqrt n)^n$ and summing over $j$ gives a cover of $F(A)$ of total volume $<\varepsilon$. $\square$
+
+> [!proposition] The easy half of Sard: lowering dimension (Lee Prop. 6.8 / Cor. 6.11)
 > If $F:M^m\to N^n$ is smooth and $m<n$, then $F(M)$ has measure zero in $N$. In particular **a smooth map from a lower-dimensional manifold is never surjective**, and $F:M\to N$ cannot be onto if $\dim M<\dim N$.
-> *Proof.* By second-countability it suffices to treat $F:U\to\mathbb R^n$, $U\subseteq\mathbb R^m$ open. Put $\widetilde F(x,y)=F(x)$ on $U\times\mathbb R^{n-m}$: a smooth map between open subsets of $\mathbb R^n$, and $F(U)=\widetilde F(U\times\{0\})$ is the image of a null set (a proper affine subspace), hence null by the previous lemma. $\square$
+
+> [!proof] Proof · The easy half of Sard: lowering dimension (Lee Prop. 6.8 / Cor. 6.11)
+> **1.** By second-countability it suffices to treat $F:U\to\mathbb R^n$, $U\subseteq\mathbb R^m$ open.
+>
+> **2.** Put $\widetilde F(x,y)=F(x)$ on $U\times\mathbb R^{n-m}$: a smooth map between open subsets of $\mathbb R^n$, and $F(U)=\widetilde F(U\times\{0\})$ is the image of a null set (a proper affine subspace), hence null by the previous lemma. $\square$
 
 > [!example] A parabola has no area, numerically
 > The arc $\{(t,t^2):|t|\le1\}$ has length $L=\sqrt5+\tfrac12\operatorname{arcsinh}2=2.958$. The area of its $\varepsilon$-neighbourhood (nearest-neighbour search on $20\,001$ points, `dm_numbers.py`, DM07) is $0.605,\ 0.180,\ 0.059$ for $\varepsilon=0.1,\,0.03,\,0.01$, against $2\varepsilon L=0.592,\ 0.178,\ 0.059$: it tends to $0$ linearly, i.e. the arc has measure zero (figure illustrates the same idea for critical values in A).
 
-> [!key] Sard's Theorem (Lee Thm 6.10; stated)
+> [!theorem] Sard's Theorem (Lee Thm 6.10; stated)
 > Let $F:M\to N$ be a smooth map between smooth manifolds (second-countable, as always). Then the set of **critical values** of $F$, i.e. $F(\{p:dF_p\text{ not surjective}\})$, has **measure zero** in $N$.
 > **Corollary (Lee 6.11):** the **regular values** of $F$ are dense in $N$ (a null set has empty interior). The *Regular Level Set Theorem* therefore applies to *almost every* level $F^{-1}(q)$ ([[DM06 Submanifolds]] §2).
 
@@ -80,10 +88,10 @@ flowchart LR
 ## 2. The Whitney embedding theorem
 <span class="scope-extra-book">extra · book</span> *Lee Lemmas 6.13–6.14, Thm 6.15, Cors. 6.16–6.17, Thms 6.18–6.20*
 
-> [!key] Whitney Embedding Theorem (weak form; Lee Thm 6.15)
+> [!theorem] Whitney Embedding Theorem (weak form; Lee Thm 6.15)
 > Every smooth $n$-manifold $M$ admits a smooth embedding into $\mathbb R^{2n+1}$ (with image closed: a properly embedded submanifold). **Strong form** (Thm 6.19, stated): $\mathbb R^{2n}$ suffices for $n>0$. **Immersions** (Thms 6.18, 6.20): $\mathbb R^{2n}$, resp. $\mathbb R^{2n-1}$ for $n>1$.
 
-> [!derivation]- Proof for compact $M$ (dimension count with Sard)
+> [!proof]- Proof for compact $M$ (dimension count with Sard)
 > **Step 1 (embed in some $\mathbb R^N$).** Cover $M$ by finitely many charts $(U_i,\varphi_i)$, $i=1,\dots,k$ (compact), and take a partition of unity $\{\psi_i\}$ subordinate to $\{U_i\}$ ([[DM02 Smooth Maps and Partitions of Unity]] §3) and bump functions $\rho_i\in C^\infty(M)$ with $\rho_i=1$ on a **neighbourhood** of $\operatorname{supp}\psi_i$ and $\operatorname{supp}\rho_i\subseteq U_i$. Define $F:M\to\mathbb R^{k(n+1)}$, $F=(\rho_1\varphi_1,\dots,\rho_k\varphi_k,\ \rho_1,\dots,\rho_k)$ (each $\rho_i\varphi_i$ extended by $0$). $F$ is an **injective immersion**: if $F(p)=F(q)$ then some $\rho_i(p)=\rho_i(q)=1$, so $p,q\in U_i$ and $\varphi_i(p)=\varphi_i(q)$, so $p=q$; and $dF_p$ is injective because $\rho_i\varphi_i=\varphi_i$ near $p$ for a suitable $i$. $M$ compact $\Rightarrow$ $F$ is an embedding ([[DM05 Immersions, Embeddings, Submersions and Coverings]] §1).
 > **Step 2 (project down).** Suppose $M\subseteq\mathbb R^N$ is an embedded $n$-submanifold with $N>2n+1$. Consider the two smooth maps
 > $$\alpha:M\times M\setminus\Delta\to S^{N-1},\ \ (p,q)\mapsto\frac{p-q}{|p-q|},\qquad\beta:\{v\in TM:|v|=1\}\to S^{N-1},\ \ v\mapsto v,$$
@@ -95,7 +103,7 @@ flowchart LR
 ## 3. Transversality
 <span class="scope-extra-book">extra · book</span> *Lee Thms 6.21, 6.24, 6.26, 6.29–6.30, 6.35–6.36; Guillemin–Pollack Ch. 2*
 
-> [!key] Definition
+> [!definition] Definition
 > A smooth map $f:N\to M$ is **transverse** to an embedded submanifold $S\subseteq M$ ($f\pitchfork S$) if for every $p\in f^{-1}(S)$
 > $$df_p(T_pN)+T_{f(p)}S=T_{f(p)}M .$$
 > Two submanifolds $S_1,S_2$ are transverse if the inclusion of $S_1$ is transverse to $S_2$.
@@ -149,7 +157,7 @@ flowchart LR
 9. **Preimage submanifold.** If $f\pitchfork S$ and $S=G^{-1}(0)$ for a submersion $G$ near $f(p)$, show $f^{-1}(S)$ is locally $(G\circ f)^{-1}(0)$ with $0$ a regular value.
 10. **Regular Level Set Theorem as a case.** Show that for $S=\{q\}$ transversality of $f$ to $S$ means exactly that $q$ is a regular value.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. Countable union: cover the $j$-th set with cubes of total volume $<\varepsilon2^{-j}$. A line in $\mathbb R^2$: $[−R,R]\times\{0\}$ is covered by $2R/s$ squares of side $s$ and total area $2Rs\to0$; countably many $R$.
 > 2. $\mathbb R^2\to\mathbb R^3$: by the lowering-dimension lemma the image is null, so it cannot be all of $\mathbb R^3$. $S^1\to S^2$: the image has measure zero in $S^2$ (charts), so not onto.
 > 3. $f'=3x^2-3=0$ at $\pm1$, critical values $f(\pm1)=\mp2$. $g=\sin x$: $g'=\cos x=0$ at $\pi/2+k\pi$, critical values $\pm1$. $f^{-1}(c)$ has exactly $3$ points for $-2<c<2$ (a regular range); $1$ point for $|c|>2$; $2$ points for $c=\pm2$ (critical).

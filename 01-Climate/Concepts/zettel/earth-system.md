@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Earth System
 
-A unified paradigm treating the planet as a single, self-regulating system composed of interacting spheres—atmosphere, hydrosphere, biosphere, lithosphere, and anthroposphere—exchanging matter and energy.
+> [!result] Source note
+> A unified paradigm treating the planet as a single, self-regulating system composed of interacting spheres—atmosphere, hydrosphere, biosphere, lithosphere, and anthroposphere—exchanging matter and energy.
 
 ## Links
 

@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, taught, extra/book, src/lecture-notes, status/d
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[PH2113_Wavefunction_to_Uncertainty (1).pdf#page=1|WU §3]]: $p=h/\lambda=\hbar k$. · 🟡 **extra · book:** Davisson–Germer and group velocity (AI monograph §3).
 
+> [!definition] Definition
+> $\lambda=h/p$, equivalently $p=\hbar k$ with $k=2\pi/\lambda$ (and $E=\hbar\omega$).
+
 > [!intuition] In one picture
 > Every moving thing has a wavelength; for anything big it is absurdly short.
-
-> [!key] Definition
-> $\lambda=h/p$, equivalently $p=\hbar k$ with $k=2\pi/\lambda$ (and $E=\hbar\omega$).
 
 ## Numbers
 $\lambda=h/\sqrt{2meV}$ for an electron through $V$: $0.1669$ nm at 54 V, $0.1226$ nm at 100 V, $0.1001$ nm at 150 V. Neutron at 2200 m/s: $0.180$ nm. Baseball: $1.1\times10^{-34}$ m. Davisson and Germer saw 54 V electrons diffract from nickel (quoted $0.165$ nm).

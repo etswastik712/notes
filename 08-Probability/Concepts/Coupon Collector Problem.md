@@ -15,11 +15,11 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[Practice problems 28th August and following weekend.pdf#page=1|sheet 28 Aug, problem 3]], [[Practice problems 4th September 2026.pdf#page=1|sheet 4 Sep, problem 1]].
 
+> [!definition] Definition
+> $N$ equally likely types, $T$ = draws to collect all: $E[T]=N\sum_{i=1}^N\frac1i=NH_N\approx N(\ln N+\gamma)$; expected distinct types after $n$ draws: $N[1-(1-\frac1N)^n]$.
+
 > [!intuition] In one picture
 > How many draws until you have seen every type? The last few types are the slow ones.
-
-> [!key] Definition
-> $N$ equally likely types, $T$ = draws to collect all: $E[T]=N\sum_{i=1}^N\frac1i=NH_N\approx N(\ln N+\gamma)$; expected distinct types after $n$ draws: $N[1-(1-\frac1N)^n]$.
 
 ## Mean by linearity
 Once $i-1$ types are held, the wait for a new one is Geometric$(\frac{N-i+1}N)$ with mean $\frac N{N-i+1}$; sum over $i$.

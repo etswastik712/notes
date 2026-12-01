@@ -16,11 +16,11 @@ tags: [subject/probability, type/concept, taught, extra/beyond, src/lecture-note
 > 🟢 **taught:** [[Week5_notes.pdf#page=8|Week 5 notes]], pp. 8–9: the formula in one variable and in $n$ variables with $\det\partial g^-1/\partial y$.
 > 🔵 **extra · beyond:** several roots, polar coordinates, the linear map and Box–Muller examples (mine, simulation-checked).
 
+> [!definition] Definition
+> $Y=g(X)$, $g$ invertible: $f_Y(y)=f_X(g^{-1}(y))\,\Big|\dfrac{\mathrm dg^{-1}}{\mathrm dy}(y)\Big|=\dfrac{f_X(g^{-1}(y))}{|g'(g^{-1}(y))|}$. In $n$ variables: $f_Y(y)=f_X(g^{-1}(y))\,|\det\partial g^{-1}/\partial y|=f_X(g^{-1}(y))/|\det\partial g/\partial x|$. Several roots $x_i$ of $g(x)=y$: sum $f_X(x_i)/|g'(x_i)|$.
+
 > [!intuition] In one picture
 > Probability is conserved; densities are probability per unit length (area, volume). Stretch space by a factor $|\det Dg|$ and the density is divided by it.
-
-> [!key] Definition
-> $Y=g(X)$, $g$ invertible: $f_Y(y)=f_X(g^{-1}(y))\,\Big|\dfrac{\mathrm dg^{-1}}{\mathrm dy}(y)\Big|=\dfrac{f_X(g^{-1}(y))}{|g'(g^{-1}(y))|}$. In $n$ variables: $f_Y(y)=f_X(g^{-1}(y))\,|\det\partial g^{-1}/\partial y|=f_X(g^{-1}(y))/|\det\partial g/\partial x|$. Several roots $x_i$ of $g(x)=y$: sum $f_X(x_i)/|g'(x_i)|$.
 
 $Y=e^X$ ($X\sim N(0,1)$): $f_Y=\varphi(\ln y)/y$. $Y=X^2$: $\frac{e^{-y/2}}{\sqrt{2\pi y}}$ (two roots). $Y=AX$: divide by $|\det A|$. Polar coordinates (Jacobian $r$): iid $N(0,1)$ pairs give $R\sim$ Rayleigh and $\Theta\sim U[0,2\pi)$ independent.
 

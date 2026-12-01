@@ -15,11 +15,11 @@ tags: [subject/landscapes, type/concept, extra/beyond, src/own-notes, status/dra
 > [!syllabus] In the syllabus vs extra
 > 🔵 **Extra · beyond** (Perron and Royden's integral approach; my derivation and numerical check in [[LS23 Bedrock Channels and River Incision]] §6.1).
 
+> [!definition] Definition and key results
+> $\chi(s)=\int_0^s(A_0/A)^m\,ds'$; for $n=1$, $\partial_tz=U-v\,\partial_\chi z$ with $v=KA_0^m$ constant; steady state $z=(U/v)\chi$; a step in $U$ gives two straight lines meeting at $\chi_k=vt$.
+
 > [!intuition] In one picture
 > Re-measure a river not in metres but in travel time for a knickpoint; then every steady river is a straight line.
-
-> [!key] Definition and key results
-> $\chi(s)=\int_0^s(A_0/A)^m\,ds'$; for $n=1$, $\partial_tz=U-v\,\partial_\chi z$ with $v=KA_0^m$ constant; steady state $z=(U/v)\chi$; a step in $U$ gives two straight lines meeting at $\chi_k=vt$.
 
 > [!pitfall] Pitfall
 > Exact for $n=1$ only; for $n\neq1$ it is the steady-state coordinate but the transient is nonlinear.

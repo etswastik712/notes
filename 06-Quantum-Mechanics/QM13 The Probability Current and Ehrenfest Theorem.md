@@ -73,10 +73,12 @@ This is **local** conservation: the probability in a small interval changes only
 > | ring state $e^{in\phi}/\sqrt L$ | $v_n/L$ | circulating probability ([[QM02 The Schrodinger Equation and Stationary States]]) |
 > | Gaussian packet $\propto e^{-x^2/4\sigma^2+ik_0x}$ | $\dfrac{\hbar k_0}m\rho(x)$; $\int j\,\mathrm dx=\dfrac{\hbar k_0}m$ | the whole cloud drifts at $\hbar k_0/m$ (checked: $|j-k_0\rho|<10^{-9}$, $\hbar=m=1$, $k_0=3$) |
 
-> [!derivation] 🟡 Polar form: $j=\rho\,S'/m$
-> Write $\psi=\sqrt\rho\,e^{iS/\hbar}$ with $\rho,S$ real. Then $\psi'=\big(\frac{\rho'}{2\rho}+\frac{iS'}\hbar\big)\psi$, so $\mathrm{Im}(\psi^*\psi')=\rho S'/\hbar$ and
+> [!derivation] Derivation · 🟡 Polar form: $j=\rho\,S'/m$
+> **1.** Write $\psi=\sqrt\rho\,e^{iS/\hbar}$ with $\rho,S$ real. Then $\psi'=\big(\frac{\rho'}{2\rho}+\frac{iS'}\hbar\big)\psi$, so $\mathrm{Im}(\psi^*\psi')=\rho S'/\hbar$ and
 > $$j=\rho\,\frac{S'}{m}.$$
-> The probability fluid moves with **velocity field $v=S'/m$**, the phase gradient divided by the mass. The plane wave has $S=\hbar kx$; a real $\psi$ has $S'=0$. Sakurai §2.4 pushes this to the classical limit: substituting into the TDSE, the real part at $O(\hbar^0)$ is the Hamilton–Jacobi equation for $S$, so $S$ becomes the classical action and $\nabla S$ the classical momentum.
+> The probability fluid moves with **velocity field $v=S'/m$**, the phase gradient divided by the mass.
+>
+> **2.** The plane wave has $S=\hbar kx$; a real $\psi$ has $S'=0$. Sakurai §2.4 pushes this to the classical limit: substituting into the TDSE, the real part at $O(\hbar^0)$ is the Hamilton–Jacobi equation for $S$, so $S$ becomes the classical action and $\nabla S$ the classical momentum.
 
 **Three dimensions** (🟡). $\partial_t\rho+\nabla\!\cdot\mathbf j=0$ with $\mathbf j=\frac\hbar m\mathrm{Im}(\psi^*\nabla\psi)$; the probability leaving a region is the flux of $\mathbf j$ through its surface (divergence theorem). For a charge $q$ in a vector potential $\mathbf A$ one replaces $\nabla$ by $\nabla-iq\mathbf A/\hbar$ (stated, not derived here).
 
@@ -106,13 +108,15 @@ Newton: $\dot x=p/m$, $\dot p=-V'(x)$. In quantum mechanics a particle has no tr
 ## 4. First theorem: $\mathrm d\langle x\rangle/\mathrm dt=\langle p\rangle/m$
 <span class="scope-taught">taught</span> *[[Ehrenfest.pdf#page=3|Ehrenfest.pdf pp.3–5]]*
 
-> [!derivation] The lecture's route
-> $\dfrac{\mathrm d\langle x\rangle}{\mathrm dt}=\displaystyle\int\mathrm dx\,\big[\partial_t\Psi^*\,x\Psi+\Psi^*x\,\partial_t\Psi\big]$. Insert the TDSE and its conjugate. **Terms proportional to $V$ cancel** (as in §1), leaving
+> [!derivation] Derivation · The lecture's route
+> **1.** $\dfrac{\mathrm d\langle x\rangle}{\mathrm dt}=\displaystyle\int\mathrm dx\,\big[\partial_t\Psi^*\,x\Psi+\Psi^*x\,\partial_t\Psi\big]$. Insert the TDSE and its conjugate. **Terms proportional to $V$ cancel** (as in §1), leaving
 > $$\frac{\mathrm d\langle x\rangle}{\mathrm dt}=\frac{i\hbar}{2m}\int\mathrm dx\,\big[-\Psi^{*\prime\prime}x\Psi+\Psi^*x\Psi''\big].$$
-> Integrate by parts twice to take both derivatives off $\Psi^*$: $\int\Psi^{*\prime\prime}x\Psi=\int\Psi^*(x\Psi)''$ and $(x\Psi)''=2\Psi'+x\Psi''$. The $x\Psi''$ terms cancel:
+> Integrate by parts twice to take both derivatives off $\Psi^*$: $\int\Psi^{*\prime\prime}x\Psi=\int\Psi^*(x\Psi)''$ and $(x\Psi)''=2\Psi'+x\Psi''$.
+>
+> **2.** The $x\Psi''$ terms cancel:
 > $$\frac{\mathrm d\langle x\rangle}{\mathrm dt}=\frac{i\hbar}{2m}\int\big[-2\Psi^*\Psi'\big]\mathrm dx=\frac1m\int\Psi^*\Big(-i\hbar\frac{\partial}{\partial x}\Big)\Psi\,\mathrm dx=\frac{\langle p\rangle}m .$$
 
-> [!derivation] 🔵 A second route, through the current
+> [!derivation] Derivation · 🔵 A second route, through the current
 > $\frac{\mathrm d\langle x\rangle}{\mathrm dt}=\int x\,\partial_t\rho\,\mathrm dx=-\int x\,\partial_xj\,\mathrm dx=\int j\,\mathrm dx-[xj]_{-\infty}^{\infty}=\int j\,\mathrm dx$. And $\int j\,\mathrm dx=\frac\hbar m\mathrm{Im}\!\int\Psi^*\Psi'\mathrm dx=\frac{\langle p\rangle}m$ because $\langle p\rangle$ is real (so $-i\hbar\int\Psi^*\Psi'$ is real, and equals $\hbar\,\mathrm{Im}\!\int\Psi^*\Psi'$). **The total current is the velocity of the centre of probability**: this is exactly the box check in §2.2. (Not the lecture's route; agrees with it to $10^{-12}$ in the TDSE run of §8.)
 
 ## 5. What the first theorem says
@@ -123,7 +127,7 @@ The first theorem says "momentum$/m$ is the rate of change of position" for the 
 ## 6. Second theorem: $\mathrm d\langle p\rangle/\mathrm dt=-\langle V'\rangle$ (Tutorial VI Q1)
 <span class="scope-taught">taught</span> *[[Ehrenfest.pdf#page=6|Ehrenfest.pdf pp.6–8]], [[Tutorial6.pdf|Tutorial VI Problem 1]]*
 
-> [!derivation] Direct from the TDSE
+> [!derivation] Derivation · Direct from the TDSE
 > $\dfrac{\mathrm d\langle p\rangle}{\mathrm dt}=-i\hbar\displaystyle\int\mathrm dx\,\big[\partial_t\Psi^*\,\Psi'+\Psi^*\partial_x\partial_t\Psi\big]$. In the second term integrate by parts (the boundary term "goes to 0"): it becomes $-\Psi^{*\prime}\partial_t\Psi$. Insert the TDSE and its conjugate:
 > $$\partial_t\Psi^*\,\Psi'-\Psi^{*\prime}\partial_t\Psi=-\frac{i\hbar}{2m}\big(\Psi^{*\prime\prime}\Psi'+\Psi^{*\prime}\Psi''\big)+\frac i\hbar V\big(\Psi^*\Psi'+\Psi^{*\prime}\Psi\big)=-\frac{i\hbar}{2m}\big(\Psi^{*\prime}\Psi'\big)'+\frac i\hbar V\rho' .$$
 > - the **kinetic part** is a total derivative: $\int(\Psi^{*\prime}\Psi')'\mathrm dx=[|\Psi'|^2]_{-\infty}^{\infty}=0$;
@@ -208,7 +212,7 @@ The theorems hold to discretisation error in all three; only the *classical* for
 9. Use $\frac{\mathrm d}{\mathrm dt}\langle A\rangle=\frac i\hbar\langle[H,A]\rangle$ with $A=x^2$ and $A=D$ to show that a free packet's variance grows as $\sigma_x^2(t)=\sigma_0^2+(\sigma_pt/m)^2$ when $\langle D\rangle_0=\bar x_0\bar p$.
 10. In the box state $\psi_1$ the two walls act on the particle. Show that the force of each wall is $2E_1/L$ and evaluate it in newtons for an electron in $L=1$ nm ($E_1=0.376$ eV). Why does $\mathrm d\langle p\rangle/\mathrm dt=0$?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $j=\frac{\hbar k}m(9-1)=\frac{8\hbar k}m$ for both: the cross terms are $\mathrm{Im}$ of a real quantity in $\psi^*\psi'$ (shown in §2). The relative phase moves the interference fringes in $\rho$ but not the net current.
 > 2. $\psi^*\psi'=\kappa\big(-|C|^2e^{-2\kappa x}+|D|^2e^{2\kappa x}+C^*D-CD^*\big)$, whose imaginary part is $2\kappa\,\mathrm{Im}(C^*D)$: $j=\dfrac{2\hbar\kappa}m\mathrm{Im}(C^*D)$, independent of $x$. It vanishes when $D/C$ is real. Inside a barrier the relative phase of the growing and decaying exponentials is fixed by the matching conditions, and a net tunnelling current requires it to be complex; a single decaying exponential, or any real combination, carries none.
 > 3. $\psi'=(-x/2\sigma^2+ik_0)\psi$, so $\mathrm{Im}(\psi^*\psi')=k_0|\psi|^2$: $j=\frac{\hbar k_0}m\rho$ and $\int j=\hbar k_0/m$ (equal to $\langle p\rangle/m$).

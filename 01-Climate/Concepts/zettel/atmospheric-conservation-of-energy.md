@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Atmospheric Conservation of Energy
 
-The thermodynamic governing equation expressing the time rate of change of atmospheric enthalpy as the sum of net heat advection by fluid circulation and local diabatic heating terms.
+> [!result] Source note
+> The thermodynamic governing equation expressing the time rate of change of atmospheric enthalpy as the sum of net heat advection by fluid circulation and local diabatic heating terms.
 
 $$c_p \frac{\partial T}{\partial t} = \text{rate of (net heat supply by winds} + \text{heating from condensation, absorption, ...)}$$
 

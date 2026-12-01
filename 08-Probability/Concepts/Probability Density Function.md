@@ -15,11 +15,11 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[ilovepdf_merged-1.pdf#page=29|class notes 10 Sep]], [[week1_mt2113.pdf#page=3|week 1 p.3]].
 
+> [!definition] Definition
+> $f\ge0$, $\int_{-\infty}^\infty f=1$, $P[a<X<b]=\int_a^bf$, $F(x)=\int_{-\infty}^xf$, $F'=f$ where $f$ is continuous. For small $\varepsilon$: $P[x-\varepsilon<X<x+\varepsilon]\approx2\varepsilon f(x)$.
+
 > [!intuition] In one picture
 > Probability per unit length: mass equals density times length for a short interval.
-
-> [!key] Definition
-> $f\ge0$, $\int_{-\infty}^\infty f=1$, $P[a<X<b]=\int_a^bf$, $F(x)=\int_{-\infty}^xf$, $F'=f$ where $f$ is continuous. For small $\varepsilon$: $P[x-\varepsilon<X<x+\varepsilon]\approx2\varepsilon f(x)$.
 
 ## Normalising
 $f(x)=\frac34(1-x^2)$ on $(-1,1)$: $\int(1-x^2)=\frac43$, so $c=\frac34$; cdf $F(x)=\frac12+\frac34x-\frac14x^3$.

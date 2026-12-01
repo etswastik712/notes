@@ -69,8 +69,10 @@ flowchart LR
 > [!example] A model proof: $1+2+\dots+n=\dfrac{n(n+1)}2$
 > *$P(n)$:* $1+2+\dots+n=\frac{n(n+1)}2$. *Base* $n=1$: $1=\frac{1\cdot2}2$. *Step:* let $k\ge1$ and assume $1+\dots+k=\frac{k(k+1)}2$. Then $1+\dots+k+(k+1)=\frac{k(k+1)}2+(k+1)$ **(hypothesis used here)** $=\frac{(k+1)(k+2)}2$, which is $P(k+1)$. *Conclusion:* by PMI the formula holds for all $n$. (Gauss's pairing proof gives the same result without induction; induction **verifies** a formula you already have, it does not discover it.)
 
-> [!derivation] The extended form from the basic form
-> Suppose $P(m)$ holds and $P(k)\Rightarrow P(k+1)$ for every integer $k\ge m$ ($m\in\mathbb Z$). Let $S=\{n\in\mathbb N:P(m-1+n)\}$. Then $1\in S$ because $P(m)$ holds, and if $n\in S$, i.e. $P(m-1+n)$, then $k=m-1+n\ge m$ and the step gives $P(k+1)=P(m-1+(n+1))$, so $n+1\in S$. By PMI $S=\mathbb N$, i.e. $P(j)$ for all $j\ge m$. (Bloch's PMI-V1, Theorem 6.3.6, with $k_0=m$.)
+> [!derivation] Derivation · The extended form from the basic form
+> **1.** Suppose $P(m)$ holds and $P(k)\Rightarrow P(k+1)$ for every integer $k\ge m$ ($m\in\mathbb Z$).
+>
+> **2.** Let $S=\{n\in\mathbb N:P(m-1+n)\}$. Then $1\in S$ because $P(m)$ holds, and if $n\in S$, i.e. $P(m-1+n)$, then $k=m-1+n\ge m$ and the step gives $P(k+1)=P(m-1+(n+1))$, so $n+1\in S$. By PMI $S=\mathbb N$, i.e. $P(j)$ for all $j\ge m$. (Bloch's PMI-V1, Theorem 6.3.6, with $k_0=m$.)
 
 ## 2. Variants, all reducible to PMI #quiz/pa-induction
 <span class="scope-extra-book">extra · book</span> *Bloch Theorems 6.3.6–6.3.9; Tao Exercise 2.2.6; Sundstrom §4.2*
@@ -84,7 +86,7 @@ flowchart LR
 > | **two variables** | induct on one variable with the other fixed, or on $m+n$ | the statement has two indices |
 > | **strong** | $P(j)$ for all $j\le k$ $\Rightarrow$ $P(k+1)$ | the step needs an unknown smaller case ([[PA09 Strong Induction and Recursion]]) |
 
-> [!derivation] Two-step induction is PMI applied to the pair $Q(n)=P(n)\wedge P(n+1)$
+> [!derivation] Derivation · Two-step induction is PMI applied to the pair $Q(n)=P(n)\wedge P(n+1)$
 > Given $P(1)$, $P(2)$ and $P(k)\wedge P(k+1)\Rightarrow P(k+2)$: $Q(1)=P(1)\wedge P(2)$ holds, and $Q(k)\Rightarrow Q(k+1)$ because $Q(k)$ gives $P(k)$ and $P(k+1)$, hence $P(k+2)$, which together with $P(k+1)$ is $Q(k+1)$. By PMI $Q(n)$ for all $n$, so $P(n)$ for all $n$. **Both** base cases are needed: with only $P(1)$ the step from $Q(1)$ is not available.
 
 > [!example] Two-step: if $x+\frac1x$ is an integer then so is $x^n+\frac1{x^n}$ for every $n\ge1$ ($x\ne0$)
@@ -92,8 +94,12 @@ flowchart LR
 > $$x^{n+1}+x^{-(n+1)}=\big(x+x^{-1}\big)\big(x^n+x^{-n}\big)-\big(x^{n-1}+x^{-(n-1)}\big)$$
 > expresses the $(n+1)$-st term through the $n$-th and the $(n-1)$-st, both integers by $P(n)$ and $P(n-1)$. (Check: $x=\frac{3+\sqrt5}2$ has $x+\frac1x=3$ and $x^n+x^{-n}=3,7,18,47,123,322,843,2207$ for $n=1,\dots,8$, so $a_{n+1}=3a_n-a_{n-1}$.)
 
-> [!derivation] Backward induction and the AM–GM inequality (Cauchy's proof, 🔵)
-> **Backward induction** (Tao Exercise 2.2.6): if $P(n_0)$ holds and $P(k+1)\Rightarrow P(k)$ for all $k$, then $P(m)$ holds for all $m\le n_0$. For $\frac{a_1+\dots+a_n}n\ge\sqrt[n]{a_1\cdots a_n}$ ($a_i\ge0$): (i) $n=2$ is $(\sqrt a-\sqrt b)^2\ge0$. (ii) **Forward** by doubling, $P(n)\Rightarrow P(2n)$: apply $P(n)$ to each half and $P(2)$ to the two means, so $P(2^j)$ for all $j$. (iii) **Backward** $P(n)\Rightarrow P(n-1)$: apply $P(n)$ to $a_1,\dots,a_{n-1},g$ where $g=\sqrt[n-1]{a_1\cdots a_{n-1}}$; the right side is $(g^{n-1}g)^{1/n}=g$, so $\frac{a_1+\dots+a_{n-1}+g}n\ge g$, i.e. $a_1+\dots+a_{n-1}\ge(n-1)g$. Since $2^j$ is arbitrarily large, every $n$ lies below some $2^j$, so $P(n)$ holds for all $n\ge2$. (Random test: 18,000 draws for $n=2,\dots,9$, no violation.)
+> [!proof] Proof · Backward induction and the AM–GM inequality (Cauchy's proof, 🔵)
+> **1.** **Backward induction** (Tao Exercise 2.2.6): if $P(n_0)$ holds and $P(k+1)\Rightarrow P(k)$ for all $k$, then $P(m)$ holds for all $m\le n_0$.
+>
+> **2.** For $\frac{a_1+\dots+a_n}n\ge\sqrt[n]{a_1\cdots a_n}$ ($a_i\ge0$): (i) $n=2$ is $(\sqrt a-\sqrt b)^2\ge0$. (ii) **Forward** by doubling, $P(n)\Rightarrow P(2n)$: apply $P(n)$ to each half and $P(2)$ to the two means, so $P(2^j)$ for all $j$. (iii) **Backward** $P(n)\Rightarrow P(n-1)$: apply $P(n)$ to $a_1,\dots,a_{n-1},g$ where $g=\sqrt[n-1]{a_1\cdots a_{n-1}}$; the right side is $(g^{n-1}g)^{1/n}=g$, so $\frac{a_1+\dots+a_{n-1}+g}n\ge g$, i.e. $a_1+\dots+a_{n-1}\ge(n-1)g$.
+>
+> **3.** Since $2^j$ is arbitrarily large, every $n$ lies below some $2^j$, so $P(n)$ holds for all $n\ge2$. (Random test: 18,000 draws for $n=2,\dots,9$, no violation.)
 
 > [!example] Two variables: lattice paths. The number of shortest paths from $(0,0)$ to $(m,n)$ is $\binom{m+n}m$
 > Induct on $s=m+n$. For $s=0$ there is one (empty) path, $\binom00=1$. Assume the claim for all pairs with $m+n=s$ and take $m+n=s+1$ with $m,n\ge1$: the last step arrives from $(m-1,n)$ or $(m,n-1)$, so the count is $\binom{m+n-1}{m-1}+\binom{m+n-1}m=\binom{m+n}m$ (Pascal). If $m=0$ or $n=0$ there is one path and $\binom{m+n}{m}=1$. (Dynamic-programming check for all $m,n\le12$.)
@@ -179,7 +185,7 @@ flowchart LR
 11. **Base case.** Find the least $m$ such that $2^n>n^3$ for all $n\ge m$, and prove it.
 12. **Compare.** Prove $3\mid n^3-n$ by induction, then give a one-line proof without induction.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. Base $1=1$. Step: $\big(\frac{k(k+1)}2\big)^2+(k+1)^3=(k+1)^2\big(\frac{k^2}4+k+1\big)=(k+1)^2\frac{(k+2)^2}4=\big(\frac{(k+1)(k+2)}2\big)^2$.
 > 2. Base $9$. Step: $4^{k+1}+6(k+1)-1=4(4^k+6k-1)+9(1-2k)$; both terms are multiples of $9$ (hypothesis for the first).
 > 3. Base $1\ge1$. Step: $\sum_{k\le n+1}\frac1{\sqrt k}\ge\sqrt n+\frac1{\sqrt{n+1}}$ and $\sqrt{n+1}-\sqrt n=\frac1{\sqrt{n+1}+\sqrt n}\le\frac1{\sqrt{n+1}}$, so $\sqrt n+\frac1{\sqrt{n+1}}\ge\sqrt{n+1}$.

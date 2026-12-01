@@ -17,7 +17,7 @@ tags: [subject/climate, type/concept, extra/beyond, src/web, status/draft]
 > |---|---|
 > | 🔵 **Extra · beyond** | the whole note: a demonstration of the rotating frame, not in the course |
 
-> [!key] Statement
+> [!result] Statement
 > The plane of swing of a freely swinging pendulum rotates relative to the ground at the rate $\Omega\sin\varphi$ (clockwise in the Northern Hemisphere), completing one turn in $T=2\pi/(\Omega\sin\varphi)=23.93\ \mathrm h/\sin\varphi$. Léon Foucault demonstrated it in Paris in 1851.
 
 > [!intuition] Fixed plane, turning floor

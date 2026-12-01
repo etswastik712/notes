@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Orographic Uplift
 
-The mechanical forced ascent of an air mass over elevated topography, which causes adiabatic cooling, moisture condensation, and localized precipitation.
+> [!result] Source note
+> The mechanical forced ascent of an air mass over elevated topography, which causes adiabatic cooling, moisture condensation, and localized precipitation.
 
 ## Links
 - needs:: [[zettel/latent-heat-release-in-convection]] — Condensation during orographic ascent releases latent heat, altering the vertical temperature lapse rate

@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, extra/book, src/slides, src/paper,
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the slide story: 1940s oligotrophic, sewage in the 1950s-60s, diversion, recovery, Daphnia return, detergent phosphate cut ([[06_04-Sep-2026_Biotic-Abiotic Interactions.pdf#page=11|slide 11]])  ·  🟡 **extra · book:** 'Rescue of Lake Stinko' (the University of Washington story; paper tier)
 
+> [!definition] Definition
+> Lake Washington (Seattle): oligotrophic in the 1940s; receiving sewage in the 1950s-60s it turned eutrophic ('Lake Stinko'); W. T. Edmondson (1970) implicated the sewage; the sewage was diverted to the sea; as P fell the lake improved, further when *Daphnia* returned after the cyanobacteria disappeared; detergent makers reduced phosphate over time.
+
 > [!intuition] In one picture
 > The textbook case of a lake brought back from the brink by cutting the nutrient supply and by a wider community effort.
-
-> [!key] Definition
-> Lake Washington (Seattle): oligotrophic in the 1940s; receiving sewage in the 1950s-60s it turned eutrophic ('Lake Stinko'); W. T. Edmondson (1970) implicated the sewage; the sewage was diverted to the sea; as P fell the lake improved, further when *Daphnia* returned after the cyanobacteria disappeared; detergent makers reduced phosphate over time.
 
 > [!verify] Check
 > The slide text reads 'Sewage disposal in the lake -> Oligotrophy -> Lake Stinko'; eutrophication, not oligotrophy, is what produces 'Lake Stinko'. Treat 'Oligotrophy' there as a slip.

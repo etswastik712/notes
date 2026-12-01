@@ -136,6 +136,17 @@ The southern hemisphere receives **relatively more insolation in its summer** th
 
 <!-- interactive:end -->
 
+> [!example] Worked example · Why a changing season need not mean a changing annual total
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> Consider a planet on a Kepler ellipse. Insolation at distance $r$ scales as $r^{-2}$, while the planet moves faster near the star.
+>
+> **1.** Kepler's area law is $r^2d\theta/dt=h$ for constant specific angular momentum $h$. Thus $dt=r^2d\theta/h$.
+>
+> **2.** Energy intercepted over an orbital-angle interval scales as $r^{-2}dt=d\theta/h$. The larger instantaneous flux near perihelion acts for proportionally less time per unit orbital angle.
+>
+> **3.** This cancellation concerns an angle interval and total intercepted energy. Seasonal sunlight at a latitude also depends on solar elevation and day length.
+
 ## Map of this chapter
 > [!connection] How CL17 connects
 > **Builds on:** [[CL10 Global Energy Balance and Meridional Structure]] (exact daily insolation, Kepler weighting, Milankovitch box), [[CL03 Radiation and Planetary Energy Balance]] (energy balance), [[CL04 Feedback and Multiple Steady States]] (ice-albedo feedback, snowball).
@@ -162,7 +173,7 @@ The southern hemisphere receives **relatively more insolation in its summer** th
 7. **LGM.** Estimate the ice-covered area at the LGM from "32 % of land" (use $1.49\times10^8$ km² for the land area).
 8. **Concept.** Why does the lecture stress *summer* rather than *annual* insolation, and why is the effect strongest at high latitudes? Why does the ice volume lag the insolation?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $2.0\,\%$ ($0.005$), $6.9\,\%$ ($0.0167$), $22.2\,\%$ ($0.05$), $27.5\,\%$ ($0.0607$); $23\,\%$ at $e=0.052$: the slide's maximum $0.0607$ and its "23 %" are inconsistent (the latter is for $e\approx0.05$).
 > 2. $(1-e^2)^{-1/2}$: $1.001846$ vs $1.0000125$: $+0.18\,\%$.
 > 3. $1/(1/25{,}700+1/112{,}000)=20{,}900$ yr; half a cycle $\approx10{,}450$ yr (perihelion in northern summer about $10$–$11$ kyr ago; that this coincides with the early-Holocene insolation maximum is recalled, not on the slides); the lecture's "13,000 yr ago" uses the 25,700-yr axis cycle alone.

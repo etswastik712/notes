@@ -94,7 +94,7 @@ Only differences of $\Delta_rG^\circ$ matter, so one half-reaction is set to zer
 
 The factors in $E^\circ(\mathrm{M^+,M})$ follow from a thermodynamic cycle for $\mathrm M^+(\mathrm{aq})+\tfrac12\mathrm H_2\to\mathrm H^+(\mathrm{aq})+\mathrm M(\mathrm s)$ (Fig. 5.2): **sublimation** of M, **ionisation** of M(g) to $\mathrm M^+(\mathrm g)$, **hydration** of $\mathrm M^+$, with the entropy term $T\Delta S^\circ$ (20–40 kJ/mol) small and nearly independent of M. In the cycle the absolute enthalpy of formation of $\mathrm H^+(\mathrm{aq})$ is $\tfrac12D(\mathrm{H{-}H})$ (218) $+I(\mathrm H)$ (1312) $+\Delta_{\rm hyd}H(\mathrm H^+)$ ($-1085$) $=+445$ kJ/mol.
 
-> [!derivation] Reproducing Table 5.1 (🔵, reproduced and checked)
+> [!derivation] Derivation · Reproducing Table 5.1 (🔵, reproduced and checked)
 > For $\mathrm M(\mathrm s)+\mathrm H^+(\mathrm{aq})\to\mathrm M^+(\mathrm{aq})+\tfrac12\mathrm H_2$: $\Delta_rH^\circ=\Delta_{\rm sub}H+I+\Delta_{\rm hyd}H(\mathrm M^+)-445$, $\Delta_rG^\circ=\Delta_rH^\circ-T\Delta S^\circ$ and $E^\circ(\mathrm{M^+,M})=\Delta_rG^\circ/F$ (the *oxidation* free energy over $F$):
 >
 > | | $\Delta_{\rm sub}H$ | $I_1$ | $\Delta_{\rm hyd}H$ | sum | $\Delta_rH^\circ$ | $T\Delta S^\circ$ | $\Delta_rG^\circ$ | $E^\circ$ (computed) | table |
@@ -206,7 +206,8 @@ A species **disproportionates** when it is both oxidant and reductant for itself
 | Mn(VI) $\mathrm{HMnO_4^-}$ | $5\mathrm{HMnO_4^-}+3\mathrm H^+\to4\mathrm{MnO_4^-}+\mathrm{Mn^{2+}}+4\mathrm{H_2O}$ ($1.63-0.90$) | **0.73 V**, $\nu=4$ | $10^{49.4}\approx10^{50}$ |
 | $\mathrm{Fe^{2+}}$ (self-test 5.6) | $3\mathrm{Fe^{2+}}\to\mathrm{Fe}+2\mathrm{Fe^{3+}}$ ($-0.41-0.77$) | **−1.18 V**, $\nu=2$ | $10^{-39.9}$: **does not** disproportionate |
 
-**Comproportionation** is the reverse: $\mathrm{Ag^{2+}+Ag\to2Ag^+}$, $E^\circ_{\rm cell}=+1.18$ V, $K=10^{19.9}\approx1\times10^{20}$ ($\nu=1$): Ag(II) and Ag(0) are completely converted to Ag(I). Consequence: **high concentrations of Mn(VI) cannot be had in acid**, but can in base (where $\mathrm{MnO_4^{2-}}$ is stable); $\mathrm{Cu^+}$ is stable only when insoluble ($\mathrm{CuCl}$) or complexed.
+> [!definition] Definition
+> **Comproportionation** is the reverse: $\mathrm{Ag^{2+}+Ag\to2Ag^+}$, $E^\circ_{\rm cell}=+1.18$ V, $K=10^{19.9}\approx1\times10^{20}$ ($\nu=1$): Ag(II) and Ag(0) are completely converted to Ag(I). Consequence: **high concentrations of Mn(VI) cannot be had in acid**, but can in base (where $\mathrm{MnO_4^{2-}}$ is stable); $\mathrm{Cu^+}$ is stable only when insoluble ($\mathrm{CuCl}$) or complexed.
 
 ## 10. The influence of complexation
 <span class="scope-taught">taught</span> *S&A §5.10, [[Shriver and Atkins Inorganic Chemistry 5th Ed-174-188.pdf#page=15|p.161]], eqs 5.11–5.12*
@@ -274,7 +275,7 @@ A **Frost diagram** plots $NE^\circ$ (the free energy per $F$ of forming each st
 9. **Temperature.** $\Delta_rS^\circ=-120$ J/mol K for a $\nu=2$ cell: find $\partial E^\circ/\partial T$.
 10. **Cu roof.** Find the value of $E_{\rm cell}$ for $\mathrm{Cu+O_2}$ at pH 5 and say why roofs survive.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $\mathrm{Cr_2O_7^{2-}+14H^++6e^-\to2Cr^{3+}+7H_2O}$ with 6 $\times$ ($\mathrm{Fe^{3+}+e^-\to Fe^{2+}}$): $\mathrm{Cr_2O_7^{2-}+14H^++6Fe^{2+}\to2Cr^{3+}+6Fe^{3+}+7H_2O}$; $E^\circ=1.38-0.77=0.61$ V; $\log K=6\times0.61/0.05916=61.9$.
 > 2. $E=1.10-\tfrac{0.05916}{2}\log\frac{[\mathrm{Zn^{2+}}]}{[\mathrm{Cu^{2+}}]}=1.10-0.02958\log0.01=1.10+0.059=1.159$ V.
 > 3. $\mathrm{Ag^+(aq)+\tfrac12H_2\to Ag+H^+}$: $\Delta G=-77.1$ kJ/mol, so $E^\circ=77100/96485=+0.80$ V.

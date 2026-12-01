@@ -58,15 +58,16 @@ Up to now every frame was inertial. For a single particle in an external field t
 ## 2. A translating frame (LL §39)
 <span class="scope-taught">taught</span>
 
-Let $K'$ move with translational velocity $\mathbf V(t)$ relative to the inertial frame $K_0$. Then $\mathbf v_0=\mathbf v'+\mathbf V(t)$ (39.3) and
-
-$$L'=\tfrac12m\mathbf v'^2+m\mathbf v'\cdot\mathbf V+\tfrac12m\mathbf V^2-U.$$
-
-$\mathbf V^2(t)$ is a given function of time, the total derivative of some other function, so its term can be dropped. Also $m\mathbf V\cdot\mathbf v'=m\mathbf V\cdot d\mathbf r'/dt=d(m\mathbf V\cdot\mathbf r')/dt-m\mathbf r'\cdot d\mathbf V/dt$, and dropping the total derivative gives (39.4)
-
-$$L'=\tfrac12m\mathbf v'^2-m\mathbf W(t)\cdot\mathbf r'-U,\qquad\mathbf W=\frac{d\mathbf V}{dt},$$
-
-with equation of motion (39.5) $m\,d\mathbf v'/dt=-\partial U/\partial\mathbf r'-m\mathbf W(t)$. An accelerated translation is therefore equivalent to a **uniform field of force** $-m\mathbf W$, the mass times the acceleration with the opposite sign. In a frame falling freely ($\mathbf W=\mathbf g$) the term cancels uniform gravity ($U=-m\mathbf g\cdot\mathbf r$): weightlessness.
+> [!derivation] Derivation · A translating frame (LL §39)
+> **1.** Let $K'$ move with translational velocity $\mathbf V(t)$ relative to the inertial frame $K_0$. Then $\mathbf v_0=\mathbf v'+\mathbf V(t)$ (39.3) and
+>
+> $$L'=\tfrac12m\mathbf v'^2+m\mathbf v'\cdot\mathbf V+\tfrac12m\mathbf V^2-U.$$
+>
+> **2.** $\mathbf V^2(t)$ is a given function of time, the total derivative of some other function, so its term can be dropped. Also $m\mathbf V\cdot\mathbf v'=m\mathbf V\cdot d\mathbf r'/dt=d(m\mathbf V\cdot\mathbf r')/dt-m\mathbf r'\cdot d\mathbf V/dt$, and dropping the total derivative gives (39.4)
+>
+> $$L'=\tfrac12m\mathbf v'^2-m\mathbf W(t)\cdot\mathbf r'-U,\qquad\mathbf W=\frac{d\mathbf V}{dt},$$
+>
+> with equation of motion (39.5) $m\,d\mathbf v'/dt=-\partial U/\partial\mathbf r'-m\mathbf W(t)$. An accelerated translation is therefore equivalent to a **uniform field of force** $-m\mathbf W$, the mass times the acceleration with the opposite sign. In a frame falling freely ($\mathbf W=\mathbf g$) the term cancels uniform gravity ($U=-m\mathbf g\cdot\mathbf r$): weightlessness.
 
 > [!example] Worked example 1: a pendulum on an accelerating cart (🔵 numbers)
 > A pendulum of length $l=1$ m hangs in a cart accelerating at $W=2$ m/s$^2$. In the cart frame it feels gravity plus the uniform field $-m\mathbf W$: an effective gravity of magnitude $g_{\rm eff}=\sqrt{g^2+W^2}=10.0118$ m/s$^2$, tilted backwards by $\arctan(W/g)=11.5232^\circ$ from the vertical. The bob hangs at that angle and oscillates about it with period $2\pi\sqrt{l/g_{\rm eff}}=1.98575$ s, against $2.00607$ s at rest. Integrating the pendulum equation $l\ddot\theta=-g\sin\theta-W\cos\theta$ directly gives the equilibrium $-11.5232^\circ$ and period **$1.98576$ s** (`cm08_numbers.py` §1).
@@ -74,15 +75,16 @@ with equation of motion (39.5) $m\,d\mathbf v'/dt=-\partial U/\partial\mathbf r'
 ## 3. A rotating frame (LL §39)
 <span class="scope-taught">taught</span>
 
-Now add a frame $K$ whose origin coincides with that of $K'$ but which rotates relative to $K'$ with angular velocity $\boldsymbol\Omega(t)$. The velocity relative to $K'$ is $\mathbf v'=\mathbf v+\boldsymbol\Omega\times\mathbf r$ ($\mathbf r$ and $\mathbf r'$ coincide). Substituting in (39.4),
-
-$$L=\tfrac12mv^2+m\mathbf v\cdot\boldsymbol\Omega\times\mathbf r+\tfrac12m(\boldsymbol\Omega\times\mathbf r)^2-m\mathbf W\cdot\mathbf r-U\qquad(39.6),$$
-
-the general Lagrangian of a particle in an arbitrary frame. The rotation brings a term **linear in the velocity**. The derivatives are $\partial L/\partial\mathbf v=m\mathbf v+m\boldsymbol\Omega\times\mathbf r$ and $\partial L/\partial\mathbf r=m\mathbf v\times\boldsymbol\Omega+m(\boldsymbol\Omega\times\mathbf r)\times\boldsymbol\Omega-m\mathbf W-\partial U/\partial\mathbf r$, and Lagrange's equation gives (39.7)
-
-$$m\frac{d\mathbf v}{dt}=-\frac{\partial U}{\partial\mathbf r}-m\mathbf W+m\,\mathbf r\times\dot{\boldsymbol\Omega}+2m\,\mathbf v\times\boldsymbol\Omega+m\,\boldsymbol\Omega\times(\mathbf r\times\boldsymbol\Omega).$$
-
-The three rotational inertial forces (LL's discussion):
+> [!derivation] Derivation · A rotating frame (LL §39)
+> **1.** Now add a frame $K$ whose origin coincides with that of $K'$ but which rotates relative to $K'$ with angular velocity $\boldsymbol\Omega(t)$. The velocity relative to $K'$ is $\mathbf v'=\mathbf v+\boldsymbol\Omega\times\mathbf r$ ($\mathbf r$ and $\mathbf r'$ coincide). Substituting in (39.4),
+>
+> $$L=\tfrac12mv^2+m\mathbf v\cdot\boldsymbol\Omega\times\mathbf r+\tfrac12m(\boldsymbol\Omega\times\mathbf r)^2-m\mathbf W\cdot\mathbf r-U\qquad(39.6),$$
+>
+> **2.** the general Lagrangian of a particle in an arbitrary frame. The rotation brings a term **linear in the velocity**. The derivatives are $\partial L/\partial\mathbf v=m\mathbf v+m\boldsymbol\Omega\times\mathbf r$ and $\partial L/\partial\mathbf r=m\mathbf v\times\boldsymbol\Omega+m(\boldsymbol\Omega\times\mathbf r)\times\boldsymbol\Omega-m\mathbf W-\partial U/\partial\mathbf r$, and Lagrange's equation gives (39.7)
+>
+> $$m\frac{d\mathbf v}{dt}=-\frac{\partial U}{\partial\mathbf r}-m\mathbf W+m\,\mathbf r\times\dot{\boldsymbol\Omega}+2m\,\mathbf v\times\boldsymbol\Omega+m\,\boldsymbol\Omega\times(\mathbf r\times\boldsymbol\Omega).$$
+>
+> **3.** The three rotational inertial forces (LL's discussion):
 
 * $m\,\mathbf r\times\dot{\boldsymbol\Omega}$, due to the **non-uniformity of the rotation** (the Euler force; it is absent for constant $\boldsymbol\Omega$);
 * $2m\,\mathbf v\times\boldsymbol\Omega$, the **Coriolis force**: unlike any other non-dissipative force met so far, it depends on the velocity; it is perpendicular to $\mathbf v$ and so does no work;
@@ -91,24 +93,36 @@ The three rotational inertial forces (LL's discussion):
 > [!example] Worked example 2: one free particle, two descriptions (🔵)
 > A particle moves in a straight line at constant velocity in the inertial frame. In a frame rotating at $\Omega=0.7$ about $z$ its coordinates are $\mathbf r'(t)=R_z(\Omega t)(\mathbf r_0+\mathbf v_0t)$, a curve. Differentiating this path numerically twice and comparing with the prediction of (39.9) with $U=0$, $\mathbf a'=-2\boldsymbol\Omega\times\mathbf v'-\boldsymbol\Omega\times(\boldsymbol\Omega\times\mathbf r')$, the largest discrepancy over the path is **$6\times10^{-8}$** (typical $|\mathbf a'|=0.81$): the "forces" are exactly the kinematics of the turning frame (`cm08_numbers.py` §2; Fig. CM8.1 A). **A particle at rest in the inertial frame** appears to circle clockwise at angular velocity $\Omega$ with speed $\Omega\rho$; it needs a centripetal force $m\Omega^2\rho$, and the rotating-frame equation supplies it: the Coriolis force $2m\Omega\cdot\Omega\rho$ points inward, the centrifugal force $m\Omega^2\rho$ outward, net $m\Omega^2\rho$ inward.
 
+> [!example] Worked example · Why the Coriolis force cannot change rotating-frame kinetic energy directly
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> Let a frame rotate with angular velocity $\boldsymbol\Omega$ and let $\mathbf v'$ be velocity measured there. Its Coriolis term is $-2m\boldsymbol\Omega\times\mathbf v'$.
+>
+> **1.** Instantaneous mechanical power is force dotted with velocity in the same frame. The scalar triple product $\mathbf v'\cdot(\boldsymbol\Omega\times\mathbf v')$ contains the same vector twice.
+>
+> **2.** It vanishes identically, so this force contributes zero directly to $d(mv'^2/2)/dt$ even when it bends the path.
+>
+> **3.** This does not set every inertial-force power to zero. A centrifugal term along the motion can exchange kinetic and effective potential energy.
+
 ## 4. Uniform rotation: energy and momentum (LL §39)
 <span class="scope-taught">taught</span>
 
-For $\boldsymbol\Omega=$ const and $\mathbf W=0$ the Lagrangian and equation of motion reduce to (39.8)-(39.9)
-
-$$L=\tfrac12mv^2+m\mathbf v\cdot\boldsymbol\Omega\times\mathbf r+\tfrac12m(\boldsymbol\Omega\times\mathbf r)^2-U,\qquad m\dot{\mathbf v}=-\frac{\partial U}{\partial\mathbf r}+2m\,\mathbf v\times\boldsymbol\Omega+m\,\boldsymbol\Omega\times(\mathbf r\times\boldsymbol\Omega).$$
-
-The canonical momentum is $\mathbf p=\partial L/\partial\mathbf v=m\mathbf v+m\boldsymbol\Omega\times\mathbf r$ (39.10) and the energy $E=\mathbf p\cdot\mathbf v-L$ is (39.11)
-
-$$E=\tfrac12mv^2-\tfrac12m(\boldsymbol\Omega\times\mathbf r)^2+U.$$
-
-**There is no term linear in the velocity**: rotation merely adds to the energy a term depending only on the coordinates and proportional to $\Omega^2$, the **centrifugal potential energy** $-\tfrac12m(\boldsymbol\Omega\times\mathbf r)^2=-\tfrac12m\rho^2\Omega^2$. (The Coriolis force, perpendicular to $\mathbf v$, does no work and so cannot appear in an energy.)
-
-**Comparison with the inertial frame.** The velocities are related by $\mathbf v_0=\mathbf v+\boldsymbol\Omega\times\mathbf r$ (39.12), so the momentum $\mathbf p=m\mathbf v_0=\mathbf p_0$ of (39.10) is **the same** in both frames, and so is the angular momentum $\mathbf M=\mathbf r\times\mathbf p=\mathbf M_0$. The energies differ: substituting (39.12) in (39.11), $E=\tfrac12mv_0^2+U-m\mathbf r\times\mathbf v_0\cdot\boldsymbol\Omega$, i.e. (39.13)
-
-$$E=E_0-\mathbf M\cdot\boldsymbol\Omega,$$
-
-the law of transformation of energy under a change to a uniformly rotating frame; it holds for any system of particles.
+> [!derivation] Derivation · Uniform rotation: energy and momentum (LL §39)
+> **1.** For $\boldsymbol\Omega=$ const and $\mathbf W=0$ the Lagrangian and equation of motion reduce to (39.8)-(39.9)
+>
+> $$L=\tfrac12mv^2+m\mathbf v\cdot\boldsymbol\Omega\times\mathbf r+\tfrac12m(\boldsymbol\Omega\times\mathbf r)^2-U,\qquad m\dot{\mathbf v}=-\frac{\partial U}{\partial\mathbf r}+2m\,\mathbf v\times\boldsymbol\Omega+m\,\boldsymbol\Omega\times(\mathbf r\times\boldsymbol\Omega).$$
+>
+> **2.** The canonical momentum is $\mathbf p=\partial L/\partial\mathbf v=m\mathbf v+m\boldsymbol\Omega\times\mathbf r$ (39.10) and the energy $E=\mathbf p\cdot\mathbf v-L$ is (39.11)
+>
+> $$E=\tfrac12mv^2-\tfrac12m(\boldsymbol\Omega\times\mathbf r)^2+U.$$
+>
+> **3.** **There is no term linear in the velocity**: rotation merely adds to the energy a term depending only on the coordinates and proportional to $\Omega^2$, the **centrifugal potential energy** $-\tfrac12m(\boldsymbol\Omega\times\mathbf r)^2=-\tfrac12m\rho^2\Omega^2$. (The Coriolis force, perpendicular to $\mathbf v$, does no work and so cannot appear in an energy.)
+>
+> **4.** **Comparison with the inertial frame.** The velocities are related by $\mathbf v_0=\mathbf v+\boldsymbol\Omega\times\mathbf r$ (39.12), so the momentum $\mathbf p=m\mathbf v_0=\mathbf p_0$ of (39.10) is **the same** in both frames, and so is the angular momentum $\mathbf M=\mathbf r\times\mathbf p=\mathbf M_0$. The energies differ: substituting (39.12) in (39.11), $E=\tfrac12mv_0^2+U-m\mathbf r\times\mathbf v_0\cdot\boldsymbol\Omega$, i.e. (39.13)
+>
+> $$E=E_0-\mathbf M\cdot\boldsymbol\Omega,$$
+>
+> **5.** the law of transformation of energy under a change to a uniformly rotating frame; it holds for any system of particles.
 
 > [!example] Worked example 3: $E=E_0-\mathbf M\cdot\boldsymbol\Omega$ checked (🔵)
 > A free particle, $m=1.3$, $\mathbf r_0=(1,0.3,0.2)$, $\mathbf v_0=(-0.2,0.5,0.1)$, frame rotating at $\boldsymbol\Omega=(0,0,0.7)$, evaluated at $t=2$. Transforming position and velocity to the rotating frame, (39.11) gives $E=-0.314600$; the inertial energy is $E_0=\tfrac12mv_0^2=0.195000$ and $\mathbf M\cdot\boldsymbol\Omega=0.509600$, so $E_0-\mathbf M\cdot\boldsymbol\Omega=-0.314600$ ✓ (`cm08_numbers.py` §3). For a particle at rest in the rotating frame at radius $r$ the same law gives $E=-\tfrac12m\Omega^2r^2$ (all centrifugal potential) while $E_0=\tfrac12m\Omega^2r^2$ and $\mathbf M\cdot\boldsymbol\Omega=m\Omega^2r^2$.
@@ -150,11 +164,12 @@ $$y=\frac{4v_{0z}^2}{g^2}\left(\frac{v_{0z}\Omega_x}3-v_{0x}\Omega_z\right)$$
 (the scan garbles the printed form; this is the algebraic consequence of the legible formula). **Check** (🔵): $\mathbf v_0=(30,0,40)$ m/s at $45^\circ$ N: $y=-0.05715$ m; the full integration gives $-0.05715$ m, i.e. $5.7$ cm to the east of the coplanar path for a body thrown towards the pole (to its right, as expected in the Northern Hemisphere).
 
 ### 5.3 The Foucault pendulum (Problem 3)
-For small oscillations of a pendulum of frequency $\omega$ (neglecting the vertical motion as second order and terms in $\Omega^2$), the horizontal motion obeys $\ddot x+\omega^2x=2\Omega_z\dot y$, $\ddot y+\omega^2y=-2\Omega_z\dot x$. Multiplying the second equation by $i$ and adding, with $\xi=x+iy$:
-
-$$\ddot\xi+2i\Omega_z\dot\xi+\omega^2\xi=0.$$
-
-For $\Omega_z\ll\omega$ the solution is $\xi=e^{-i\Omega_zt}\left[A_1e^{i\omega t}+A_2e^{-i\omega t}\right]$, that is $x+iy=(x_0+iy_0)e^{-i\Omega_zt}$, where $x_0(t),y_0(t)$ is the path without rotation: **the effect of the Earth's rotation is to turn the path about the vertical with angular velocity $-\Omega_z=-\Omega\sin\lambda$** (LL). One full turn takes $2\pi/(\Omega\sin\lambda)=23.9345\ {\rm h}/\sin\lambda$.
+> [!derivation] Derivation · The Foucault pendulum (Problem 3)
+> **1.** For small oscillations of a pendulum of frequency $\omega$ (neglecting the vertical motion as second order and terms in $\Omega^2$), the horizontal motion obeys $\ddot x+\omega^2x=2\Omega_z\dot y$, $\ddot y+\omega^2y=-2\Omega_z\dot x$. Multiplying the second equation by $i$ and adding, with $\xi=x+iy$:
+>
+> $$\ddot\xi+2i\Omega_z\dot\xi+\omega^2\xi=0.$$
+>
+> **2.** For $\Omega_z\ll\omega$ the solution is $\xi=e^{-i\Omega_zt}\left[A_1e^{i\omega t}+A_2e^{-i\omega t}\right]$, that is $x+iy=(x_0+iy_0)e^{-i\Omega_zt}$, where $x_0(t),y_0(t)$ is the path without rotation: **the effect of the Earth's rotation is to turn the path about the vertical with angular velocity $-\Omega_z=-\Omega\sin\lambda$** (LL). One full turn takes $2\pi/(\Omega\sin\lambda)=23.9345\ {\rm h}/\sin\lambda$.
 
 > [!example] Worked example 5: rotation periods of a Foucault pendulum (🔵 integration)
 > I integrate the equations above for a pendulum of period $10$ s with the true $\Omega_z$ scaled up by a known factor (to keep the run short) and fit the angle of the oscillation plane; the rate scales back exactly (`cm08_numbers.py` §6, Fig. CM8.1 C for a rosette with exaggerated rotation):

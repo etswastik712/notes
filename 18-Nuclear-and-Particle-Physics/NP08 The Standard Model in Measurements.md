@@ -28,6 +28,12 @@ tags: [subject/nuclear-particle, type/chapter, extra/book, extra/beyond, src/boo
 > - Read the gauge charges of one generation and infer allowed vertices.
 > - Connect electroweak parameters and Higgs properties to observable rates.
 
+> [!definition] Definition · Branching fraction and signal strength
+> A branching fraction is a selected partial width divided by the total width. A signal strength is a measured or fitted yield relative to a specified reference prediction.
+
+> [!model] Model · Counts in a selected channel
+> The expected count contains production rate, branching fraction, luminosity, acceptance, efficiency and background. The likelihood example holds its stated backgrounds and efficiencies fixed.
+
 ## Read the representation labels as a table of couplings
 
 <span class="scope-extra-book">extra · book</span> *Griffiths chs. 9–11; Martin & Shaw; Peskin–Schroeder chs. 20–21*
@@ -83,16 +89,32 @@ Counts in a bin constrain a signal only alongside a background model. For expect
 
 <span class="scope-extra-beyond">extra · beyond</span> *Original counting example · independent bins with known backgrounds*
 
-Suppose a narrow state can be produced by a vertex whose amplitude is $g$ times a reference value. With all branching fractions fixed independently, its event yield scales as $\mu=g^2$ for a real coupling ratio. In two disjoint selections let the expected signal counts at $g=1$ be $s_1=20,s_2=10$, including luminosity and efficiencies. Take known backgrounds $b_1=10,b_2=5$ and observed counts $n_1=34,n_2=17$. The two Poisson means are $\lambda_i=\mu s_i+b_i$. Since the selections are independent, probabilities multiply, so log probabilities add:
-$$
-\ell(\mu)=\sum_i[n_i\ln(\mu s_i+b_i)-(\mu s_i+b_i)-\ln(n_i!)] .
-$$
-The derivative is $\sum_i s_i[n_i/(\mu s_i+b_i)-1]$. In this example $b_i/s_i=1/2$ in both channels, so the derivative becomes $(34+17)/(\mu+1/2)-(20+10)$. Setting it to zero gives $\hat\mu=1.20$. The second derivative is negative, so this is a maximum. The predicted counts are $34$ and $17$, providing a direct check. The positive inferred coupling magnitude is $\sqrt{1.20}=1.095$. A rate alone cannot distinguish $+g$ from $-g$.
-
-What limits this estimate? The curvature $-\ell''(\hat\mu)=51/(1.70)^2\simeq17.65$ gives a local large-sample error $\sigma_\mu\simeq0.238$. Propagating through the square root gives $\sigma_{|g|}\simeq0.109$. For sparse counts or a maximum near the physical boundary $\mu=0$, the curved likelihood itself is more informative than a symmetric error. If the two channels have different signal-to-background ratios, counting their total loses information: an excess in the cleaner bin favours signal more strongly. If their backgrounds share an uncertain normalisation, it must be one common fit parameter. Counting the same calibration twice would make the result appear too precise.
+> [!example] Example · Coupling inference from two counting channels
+> Infer a coupling magnitude from two independent Poisson counts with known backgrounds, and identify the rate-model assumption needed to interpret it.
 
 > [!intuition] What the experiment actually measured
 > A resonance yield contains production times branching fraction. If the same unknown coupling also changes the total width, the branching fraction can move as well. Write down which couplings are held fixed before interpreting a fitted signal strength as $g^2$.
+
+> [!derivation]+ Derivation · Coupling inference from two counting channels
+>
+> **1. Translate the rate model into predicted bin counts.**
+>
+> Suppose a narrow state can be produced by a vertex whose amplitude is $g$ times a reference value. With all branching fractions fixed independently, its event yield scales as $\mu=g^2$ for a real coupling ratio. In two disjoint selections let the expected signal counts at $g=1$ be $s_1=20,s_2=10$, including luminosity and efficiencies. Take known backgrounds $b_1=10,b_2=5$ and observed counts $n_1=34,n_2=17$. The two Poisson means are $\lambda_i=\mu s_i+b_i$. Since the selections are independent, probabilities multiply, so log probabilities add:
+> $$
+> \ell(\mu)=\sum_i[n_i\ln(\mu s_i+b_i)-(\mu s_i+b_i)-\ln(n_i!)] .
+> $$
+>
+> **2. Maximise the joint log likelihood.**
+>
+> The derivative is $\sum_i s_i[n_i/(\mu s_i+b_i)-1]$. In this example $b_i/s_i=1/2$ in both channels, so the derivative becomes $(34+17)/(\mu+1/2)-(20+10)$. Setting it to zero gives $\hat\mu=1.20$. The second derivative is negative, so this is a maximum. The predicted counts are $34$ and $17$, providing a direct check. The positive inferred coupling magnitude is $\sqrt{1.20}=1.095$. A rate alone cannot distinguish $+g$ from $-g$.
+>
+> **3. Estimate the local uncertainty.**
+>
+> What limits this estimate? The curvature $-\ell''(\hat\mu)=51/(1.70)^2\simeq17.65$ gives a local large-sample error $\sigma_\mu\simeq0.238$. Propagating through the square root gives $\sigma_{|g|}\simeq0.109$. For sparse counts or a maximum near the physical boundary $\mu=0$, the curved likelihood itself is more informative than a symmetric error.
+>
+> **4. Examine which experimental assumptions matter.**
+>
+> If the two channels have different signal-to-background ratios, counting their total loses information: an excess in the cleaner bin favours signal more strongly. If their backgrounds share an uncertain normalisation, it must be one common fit parameter. Counting the same calibration twice would make the result appear too precise.
 
 A full detector likelihood with shape systematics and precision electroweak radiative corrections is outside this example. The background model and the square-law assumption are explicit inputs, so you can change them and repeat the reasoning.
 
@@ -121,7 +143,7 @@ flowchart LR
 1. Find the charge of the lower component of a lepton doublet with $Y=-1/2$.
 2. Why can $e^+e^-\to Z\to\nu\bar\nu$ be inferred from the visible $Z$ line shape?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $T_3=-1/2$ gives $Q=-1$.
 > 2. The invisible channel contributes to total width even when its products leave the detector unseen.
 
@@ -131,7 +153,7 @@ flowchart LR
 
 A toy scalar has partial widths $\Gamma_A=1$, $\Gamma_B=3$ and no other modes. Its production and efficiencies stay fixed. Now add an invisible width $\Gamma_{\rm inv}=4$ without changing either visible partial width. Find the change in the two visible yields and the ratio $A/B$.
 
-> [!derivation]- Worked solution
+> [!solution]- Worked solution
 > 1. Initially $\Gamma_{\rm total}=4$ and the branches are $1/4$ and $3/4$. With the added channel, $\Gamma_{\rm total}=8$, the visible branches are $1/8$ and $3/8$ and the invisible branch is $1/2$.
 > 2. With fixed production and efficiency each visible yield is halved. Their efficiency-corrected ratio stays $\Gamma_A/\Gamma_B=1/3$. A ratio among visible channels cannot identify the added width under these assumptions. An absolute normalisation or an independent width-sensitive observable can.
 > 3. A coupling change could also affect production or both visible widths. Real inference uses independent channels to distinguish these possibilities. Line shapes must be modelled with interference and detector resolution when those are important.

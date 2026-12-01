@@ -15,11 +15,11 @@ tags: [subject/probability, type/concept, extra/beyond, src/own-notes, status/dr
 > [!syllabus] In the syllabus vs extra
 > 🔵 **Extra · beyond** ([[THX1 Diffusion Random Walks and the Heat Equation]] §1; no random-walk material in the PR chapters).
 
+> [!definition] Definition and key results
+> Steps $\pm\ell$ every $\tau$: $\langle x\rangle=0$, $\langle x^2\rangle=n\ell^2=2Dt$, $D=\ell^2/2\tau$; Gaussian by the CLT (kurtosis 2.92 at 25 steps, 2.99 at 400); in $d$ dimensions $\langle r^2\rangle=2dDt$. Pólya: returns to the origin with probability 1 in $d=1,2$ and 0.3405 in $d=3$.
+
 > [!intuition] In one picture
 > Add up independent unbiased steps and the position spreads like $\sqrt{\text{time}}$.
-
-> [!key] Definition and key results
-> Steps $\pm\ell$ every $\tau$: $\langle x\rangle=0$, $\langle x^2\rangle=n\ell^2=2Dt$, $D=\ell^2/2\tau$; Gaussian by the CLT (kurtosis 2.92 at 25 steps, 2.99 at 400); in $d$ dimensions $\langle r^2\rangle=2dDt$. Pólya: returns to the origin with probability 1 in $d=1,2$ and 0.3405 in $d=3$.
 
 > [!pitfall] Pitfall
 > $\sqrt t$ growth needs *zero mean* steps; a bias adds a linear drift $vt$.

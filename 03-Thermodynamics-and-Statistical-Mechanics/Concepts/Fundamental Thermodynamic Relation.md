@@ -20,11 +20,11 @@ tags: [subject/thermo, type/concept, taught, src/lecture-notes, status/draft, sr
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[1a131e225246d9749a298f49675c5fe5_MIT8_333F13_Lec2.pdf#page=5|MIT L2 eq. I.28]], [[df0c4e121858c0be246b496dd8c39d2c_MIT8_333F13_Lec3.pdf#page=4|L3 eq. I.45]].
 
+> [!definition] Definition
+> $\mathrm dE=T\,\mathrm dS+\sum_iJ_i\,\mathrm dx_i+\sum_\alpha\mu_\alpha\,\mathrm dN_\alpha$ (fluid: $T\mathrm dS-P\mathrm dV+\mu\mathrm dN$). Valid between equilibrium states, reversible or not.
+
 > [!intuition] In one picture
 > One equation that ties heat, work and state: the master identity from which all thermodynamic relations are derived.
-
-> [!key] Definition
-> $\mathrm dE=T\,\mathrm dS+\sum_iJ_i\,\mathrm dx_i+\sum_\alpha\mu_\alpha\,\mathrm dN_\alpha$ (fluid: $T\mathrm dS-P\mathrm dV+\mu\mathrm dN$). Valid between equilibrium states, reversible or not.
 
 ## Consequences
 $T=(\partial E/\partial S)_x$, $J_i=(\partial E/\partial x_i)_S$, $\mu=(\partial E/\partial N)_{S,x}$; mixed second derivatives give the Maxwell relations; extensivity gives $E=TS+J\!\cdot\!x+\mu N$ and Gibbs-Duhem.

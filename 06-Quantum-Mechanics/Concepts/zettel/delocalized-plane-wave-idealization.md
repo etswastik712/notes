@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Delocalized Plane Wave Idealization
 
-An idealized, non-square-integrable quantum state possessing a single exact wavenumber and momentum, resulting in total spatial delocalization across the real line.
+> [!result] Source note
+> An idealized, non-square-integrable quantum state possessing a single exact wavenumber and momentum, resulting in total spatial delocalization across the real line.
 
 $$\psi(x) = A e^{ikx}$$
 

@@ -53,11 +53,12 @@ flowchart LR
 ```
 
 ## 1. Propagation in linear media
-Inside matter with no free charge or current, Maxwell's equations are (Griffiths (9.65)) $\nabla\!\cdot\!\mathbf D=0$, $\nabla\times\mathbf E=-\partial_t\mathbf B$, $\nabla\!\cdot\!\mathbf B=0$, $\nabla\times\mathbf H=\partial_t\mathbf D$. For a **linear homogeneous** medium, $\mathbf D=\epsilon\mathbf E$, $\mathbf H=\mathbf B/\mu$, they differ from the vacuum equations only in $\mu_0\epsilon_0\to\mu\epsilon$ (9.67). Hence waves travel at
-
-$$v=\frac1{\sqrt{\epsilon\mu}}=\frac cn,\qquad n\equiv\sqrt{\frac{\epsilon\mu}{\epsilon_0\mu_0}}\simeq\sqrt{\epsilon_r}\quad(9.68)\text{-}(9.70),$$
-
-the same result as Jackson (7.4)-(7.5) $k=\omega\sqrt{\mu\epsilon}$. "All of our previous results carry over with the simple transcription $\epsilon_0\to\epsilon$, $\mu_0\to\mu$, and hence $c\to v$" (Griffiths): $u=\tfrac12(\epsilon E^2+B^2/\mu)$ (9.71), $\mathbf S=\mathbf E\times\mathbf B/\mu$ (9.72), $B_0=E_0/v$, and the intensity $I=\tfrac12\epsilon vE_0^2$ (9.73). Jackson's complex-amplitude form gives $\bar S=\tfrac12\sqrt{\epsilon/\mu}\,|\mathcal E_0|^2$ and $\bar u=\tfrac\epsilon2|\mathcal E_0|^2$ (7.13)-(7.14), the same.
+> [!derivation] Derivation · Propagation in linear media
+> **1.** Inside matter with no free charge or current, Maxwell's equations are (Griffiths (9.65)) $\nabla\!\cdot\!\mathbf D=0$, $\nabla\times\mathbf E=-\partial_t\mathbf B$, $\nabla\!\cdot\!\mathbf B=0$, $\nabla\times\mathbf H=\partial_t\mathbf D$. For a **linear homogeneous** medium, $\mathbf D=\epsilon\mathbf E$, $\mathbf H=\mathbf B/\mu$, they differ from the vacuum equations only in $\mu_0\epsilon_0\to\mu\epsilon$ (9.67). Hence waves travel at
+>
+> $$v=\frac1{\sqrt{\epsilon\mu}}=\frac cn,\qquad n\equiv\sqrt{\frac{\epsilon\mu}{\epsilon_0\mu_0}}\simeq\sqrt{\epsilon_r}\quad(9.68)\text{-}(9.70),$$
+>
+> **2.** the same result as Jackson (7.4)-(7.5) $k=\omega\sqrt{\mu\epsilon}$. "All of our previous results carry over with the simple transcription $\epsilon_0\to\epsilon$, $\mu_0\to\mu$, and hence $c\to v$" (Griffiths): $u=\tfrac12(\epsilon E^2+B^2/\mu)$ (9.71), $\mathbf S=\mathbf E\times\mathbf B/\mu$ (9.72), $B_0=E_0/v$, and the intensity $I=\tfrac12\epsilon vE_0^2$ (9.73). Jackson's complex-amplitude form gives $\bar S=\tfrac12\sqrt{\epsilon/\mu}\,|\mathcal E_0|^2$ and $\bar u=\tfrac\epsilon2|\mathcal E_0|^2$ (7.13)-(7.14), the same.
 
 > [!note] Three footnotes worth reading
 > * *Transparency is a conspiracy* (Griffiths footnote 10): as the wave passes, the fields polarize and magnetize the molecules, and the resulting oscillating dipoles radiate fields which combine with the original ones into a single wave of the same frequency but a different speed, "the Ewald-Oseen extinction theorem", "a distinctly nontrivial consequence of linearity".
@@ -161,23 +162,24 @@ For a perfect conductor $\sigma=\infty$, $\tilde\beta=\infty$ and $\tilde E_{0R}
 
 ## 4. Dispersion and absorption
 ### 4.1 The Lorentz (damped oscillator) model
-Griffiths §9.4.3 models each electron in a nonconductor as a mass on a spring with natural frequency $\omega_0$ and linear damping $\gamma$: $m\ddot x+m\gamma\dot x+m\omega_0^2x=qE_0\cos\omega t$ (9.154). (He justifies the spring: any binding force is harmonic for small displacements, from a Taylor expansion of the potential about the minimum; the damping includes radiation.) Steady state $\tilde x=\dfrac{q/m}{\omega_0^2-\omega^2-i\gamma\omega}\tilde E_0$ (9.157); the dipole moment lags the field by $\tan^{-1}[\gamma\omega/(\omega_0^2-\omega^2)]$, small for $\omega\ll\omega_0$ and approaching $\pi$ for $\omega\gg\omega_0$. With $N$ molecules per volume and $f_j$ electrons of frequency $\omega_j$, damping $\gamma_j$ per molecule, the complex dielectric constant is
-
-$$\tilde\epsilon_r=1+\frac{Nq^2}{m\epsilon_0}\sum_j\frac{f_j}{\omega_j^2-\omega^2-i\gamma_j\omega}\qquad(9.161).$$
-
-The wave number is complex, $\tilde k=\sqrt{\tilde\epsilon\mu_0}\,\omega=k+i\kappa$ (9.164)-(9.165); the intensity decays as $e^{-2\kappa z}$ so the **absorption coefficient** is $\alpha=2\kappa$ (9.167) and $n=ck/\omega$ (9.168). Jackson's complementary statement (7.54): with $\tilde k=\beta+i\alpha/2$,
-
-$$\beta^2-\frac{\alpha^2}4=\frac{\omega^2}{c^2}\frac{\mathrm{Re}\,\epsilon}{\epsilon_0},\qquad\beta\alpha=\frac{2\omega^2}{c^2}\frac{\mathrm{Im}\,\epsilon}{\epsilon_0},$$
-
-and for $\alpha\ll\beta$, $\alpha\simeq\dfrac{\mathrm{Im}\,\epsilon}{\mathrm{Re}\,\epsilon}\beta$ (7.55): the fractional decrease in intensity per wavelength divided by $2\pi$ is the ratio $\mathrm{Im}\,\epsilon/\mathrm{Re}\,\epsilon$. (Jackson notes that $\mathrm{Im}\,\epsilon<0$ would mean the medium gives energy to the wave: maser or laser amplification.)
-
-For a dilute gas, expanding the square root (9.169), Griffiths finds
-
-$$n\simeq1+\frac{Nq^2}{2m\epsilon_0}\sum_j\frac{f_j(\omega_j^2-\omega^2)}{(\omega_j^2-\omega^2)^2+\gamma_j^2\omega^2}\ (9.170),\qquad\alpha\simeq\frac{Nq^2\omega^2}{m\epsilon_0c}\sum_j\frac{f_j\gamma_j}{(\omega_j^2-\omega^2)^2+\gamma_j^2\omega^2}\ (9.171).$$
-
-Away from resonances the damping can be dropped, $n=1+\dfrac{Nq^2}{2m\epsilon_0}\sum_j\dfrac{f_j}{\omega_j^2-\omega^2}$ (9.172); for transparent materials the nearest resonances lie in the ultraviolet, so $\omega<\omega_j$ and $1/(\omega_j^2-\omega^2)\simeq\omega_j^{-2}(1+\omega^2/\omega_j^2)$ (Griffiths): $n$ **rises with frequency** (normal dispersion) and blue light bends more than red (a prism, a raindrop).
-
-Near a resonance $n$ drops sharply: **anomalous dispersion**, which occurs exactly where the absorption is maximal (the material may be nearly opaque). Above the resonance $n<1$, "suggesting that the wave speed exceeds $c$", no cause for alarm since energy does not travel at the phase velocity; other resonances add a background that may keep $n>1$ (Griffiths).
+> [!derivation] Derivation · The Lorentz (damped oscillator) model
+> **1.** Griffiths §9.4.3 models each electron in a nonconductor as a mass on a spring with natural frequency $\omega_0$ and linear damping $\gamma$: $m\ddot x+m\gamma\dot x+m\omega_0^2x=qE_0\cos\omega t$ (9.154). (He justifies the spring: any binding force is harmonic for small displacements, from a Taylor expansion of the potential about the minimum; the damping includes radiation.) Steady state $\tilde x=\dfrac{q/m}{\omega_0^2-\omega^2-i\gamma\omega}\tilde E_0$ (9.157); the dipole moment lags the field by $\tan^{-1}[\gamma\omega/(\omega_0^2-\omega^2)]$, small for $\omega\ll\omega_0$ and approaching $\pi$ for $\omega\gg\omega_0$. With $N$ molecules per volume and $f_j$ electrons of frequency $\omega_j$, damping $\gamma_j$ per molecule, the complex dielectric constant is
+>
+> $$\tilde\epsilon_r=1+\frac{Nq^2}{m\epsilon_0}\sum_j\frac{f_j}{\omega_j^2-\omega^2-i\gamma_j\omega}\qquad(9.161).$$
+>
+> **2.** The wave number is complex, $\tilde k=\sqrt{\tilde\epsilon\mu_0}\,\omega=k+i\kappa$ (9.164)-(9.165); the intensity decays as $e^{-2\kappa z}$ so the **absorption coefficient** is $\alpha=2\kappa$ (9.167) and $n=ck/\omega$ (9.168). Jackson's complementary statement (7.54): with $\tilde k=\beta+i\alpha/2$,
+>
+> $$\beta^2-\frac{\alpha^2}4=\frac{\omega^2}{c^2}\frac{\mathrm{Re}\,\epsilon}{\epsilon_0},\qquad\beta\alpha=\frac{2\omega^2}{c^2}\frac{\mathrm{Im}\,\epsilon}{\epsilon_0},$$
+>
+> **3.** and for $\alpha\ll\beta$, $\alpha\simeq\dfrac{\mathrm{Im}\,\epsilon}{\mathrm{Re}\,\epsilon}\beta$ (7.55): the fractional decrease in intensity per wavelength divided by $2\pi$ is the ratio $\mathrm{Im}\,\epsilon/\mathrm{Re}\,\epsilon$. (Jackson notes that $\mathrm{Im}\,\epsilon<0$ would mean the medium gives energy to the wave: maser or laser amplification.)
+>
+> **4.** For a dilute gas, expanding the square root (9.169), Griffiths finds
+>
+> $$n\simeq1+\frac{Nq^2}{2m\epsilon_0}\sum_j\frac{f_j(\omega_j^2-\omega^2)}{(\omega_j^2-\omega^2)^2+\gamma_j^2\omega^2}\ (9.170),\qquad\alpha\simeq\frac{Nq^2\omega^2}{m\epsilon_0c}\sum_j\frac{f_j\gamma_j}{(\omega_j^2-\omega^2)^2+\gamma_j^2\omega^2}\ (9.171).$$
+>
+> **5.** Away from resonances the damping can be dropped, $n=1+\dfrac{Nq^2}{2m\epsilon_0}\sum_j\dfrac{f_j}{\omega_j^2-\omega^2}$ (9.172); for transparent materials the nearest resonances lie in the ultraviolet, so $\omega<\omega_j$ and $1/(\omega_j^2-\omega^2)\simeq\omega_j^{-2}(1+\omega^2/\omega_j^2)$ (Griffiths): $n$ **rises with frequency** (normal dispersion) and blue light bends more than red (a prism, a raindrop).
+>
+> **6.** Near a resonance $n$ drops sharply: **anomalous dispersion**, which occurs exactly where the absorption is maximal (the material may be nearly opaque). Above the resonance $n<1$, "suggesting that the wave speed exceeds $c$", no cause for alarm since energy does not travel at the phase velocity; other resonances add a background that may keep $n>1$ (Griffiths).
 
 > [!example] Worked example 6: a dilute gas with one effective resonance (🔵 numbers)
 > $N=2.5\times10^{25}$ m⁻³ (air-like), $f=1$, $\omega_0=1.5\times10^{16}$ s⁻¹ (ultraviolet), $\gamma=10^{14}$ s⁻¹. Then $Nq^2/m\epsilon_0=7.96\times10^{28}$ s⁻², and (9.170) gives $n-1=1.96\times10^{-4}$ at 400 nm, $1.87\times10^{-4}$ at 540 nm, $1.83\times10^{-4}$ at 700 nm: the right size for air and decreasing toward the red, as in Griffiths' Fig. 9.19. At resonance (9.171) gives $\alpha=Nq^2/(m\epsilon_0c\gamma)=2.65\times10^6$ m⁻¹: an absorption length of $0.38\ \mu$m (panel C).

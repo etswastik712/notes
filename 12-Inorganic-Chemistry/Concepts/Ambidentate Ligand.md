@@ -15,11 +15,11 @@ tags: [subject/chemistry, type/concept, taught, src/slides, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[chem pre-ms .pdf#page=87|slide 87]]; Tutorial 3 Q11.
 
+> [!definition] Definition and key results
+> $\mathrm{SCN^-}$: N to hard ions ($\mathrm{[Fe(NCS)]^{2+}}$), S to soft ($\mathrm{[Au(SCN)_2]^-}$). Also $\mathrm{NO_2^-}$ (N/O), $\mathrm{CN^-}$ (C/N), $\mathrm{SO_3^{2-}}$ (S/O).
+
 > [!intuition] In one picture
 > A ligand with two possible donor atoms binds through the one that matches the metal's hardness.
-
-> [!key] Definition and key results
-> $\mathrm{SCN^-}$: N to hard ions ($\mathrm{[Fe(NCS)]^{2+}}$), S to soft ($\mathrm{[Au(SCN)_2]^-}$). Also $\mathrm{NO_2^-}$ (N/O), $\mathrm{CN^-}$ (C/N), $\mathrm{SO_3^{2-}}$ (S/O).
 
 Gives linkage isomers: $\mathrm{[Co(NH_3)_5(NCS)]^{2+}}$ and $\mathrm{[Co(NH_3)_5(SCN)]^{2+}}$.
 

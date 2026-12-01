@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Monsoon Dynamics
 
-A large-scale seasonal reversal of regional surface winds and precipitation regimes driven by differential heating and heat capacity contrasts between a continental landmass and the adjacent ocean.
+> [!result] Source note
+> A large-scale seasonal reversal of regional surface winds and precipitation regimes driven by differential heating and heat capacity contrasts between a continental landmass and the adjacent ocean.
 
 ## Links
 - needs:: [[zettel/intertropical-convergence-zone]] — Relies on seasonal thermal shifts in pressure gradients and convective convergence zones across land-sea boundaries

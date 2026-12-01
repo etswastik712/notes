@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Smooth Group Action
 
-A smooth mapping from the product of a Lie group and a smooth manifold to the manifold satisfying the group action axioms.
+> [!result] Source note
+> A smooth mapping from the product of a Lie group and a smooth manifold to the manifold satisfying the group action axioms.
 
 ## Links
 - needs:: [[zettel/lie-group]] — The acting group G is endowed with a Lie group structure acting smoothly on M

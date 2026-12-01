@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, taught, extra/book, extra/beyond, src/lecture-n
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** allowed energies are real; $V$ real so that $\hat H$ is Hermitian ([[PH2113_Lecture9_FreeParticle_Ring_GeneralProperties.pdf#page=8|L9 §12]], [[PH2113_wavefunctions_potentials_schrodinger_Tutorial.pdf#page=1|Tutorial §2]]); no definition in the lecture notes. · 🟡 **extra · book:** definition and proofs (Griffiths Ch. 3). · 🔵 **extra · beyond:** the two short proofs below.
 
+> [!definition] Definition
+> $\hat A$ is Hermitian if $\int f^*(\hat Ag)\,\mathrm dx=\int(\hat Af)^*g\,\mathrm dx$ for all admissible $f,g$. Then eigenvalues are **real** and eigenstates of different eigenvalues are **orthogonal**.
+
 > [!intuition] In one picture
 > The operators of measurable quantities: their answers are real numbers and their different answers are mutually exclusive.
-
-> [!key] Definition
-> $\hat A$ is Hermitian if $\int f^*(\hat Ag)\,\mathrm dx=\int(\hat Af)^*g\,\mathrm dx$ for all admissible $f,g$. Then eigenvalues are **real** and eigenstates of different eigenvalues are **orthogonal**.
 
 ## Why the two properties
 > [!extra-beyond]- 🔵 Extra (beyond): proofs

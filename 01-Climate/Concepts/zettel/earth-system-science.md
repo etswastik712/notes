@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Earth System Science
 
-An interdisciplinary paradigm that models the planet as a single, self-regulating entity comprising interacting spheres—atmosphere, hydrosphere/cryosphere, biota, and lithosphere—that continuously exchange mass and energy.
+> [!result] Source note
+> An interdisciplinary paradigm that models the planet as a single, self-regulating entity comprising interacting spheres—atmosphere, hydrosphere/cryosphere, biota, and lithosphere—that continuously exchange mass and energy.
 
 ## Links
 

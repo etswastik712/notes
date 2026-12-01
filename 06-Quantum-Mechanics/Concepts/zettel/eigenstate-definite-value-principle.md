@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Eigenstate Definite Value Principle
 
-The physical rule stating that if a quantum state is an eigenstate of an observable operator, a measurement of that observable yields the corresponding eigenvalue with certainty.
+> [!result] Source note
+> The physical rule stating that if a quantum state is an eigenstate of an observable operator, a measurement of that observable yields the corresponding eigenvalue with certainty.
 
 $$\hat{A} |a\rangle = a |a\rangle$$
 

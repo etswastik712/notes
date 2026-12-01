@@ -62,15 +62,21 @@ flowchart LR
 Recall ([[DM04 The Tangent Bundle and the Rank Theorem]] §1): a **vector field** is a smooth map $X:M\to TM$ with $\pi\circ X=\mathrm{id}_M$; in a chart $X=\sum_iX^i\,\partial/\partial x^i$ and $X$ is smooth iff all $X^i$ are. $\mathfrak X(M)$ denotes the set of smooth vector fields; it is a **module over $C^\infty(M)$**: $(fX)_p=f(p)X_p$. A vector field acts on functions by
 $$(Xf)(p)=X_pf,\qquad X(fg)=f\,Xg+g\,Xf,\quad X(af+bg)=aXf+bXg.$$
 
-> [!key] Smoothness criterion (DG10; Lee Prop. 8.14)
+> [!proposition] Smoothness criterion (DG10; Lee Prop. 8.14)
 > For a **rough** vector field $X$ ($X_p\in T_pM$ chosen for every $p$, with no continuity assumed) the following are equivalent: (a) $X$ is smooth; (b) $Xf\in C^\infty(M)$ for every $f\in C^\infty(M)$; (c) $Xf\in C^\infty(U)$ for every open $U$ and $f\in C^\infty(U)$.
->
-> *Proof.* (a)$\Rightarrow$(c): in a chart $Xf=\sum_iX^i\,\partial f/\partial x^i$, a sum of products of smooth functions. (c)$\Rightarrow$(b) is a special case. (b)$\Rightarrow$(a): fix $p$ and a chart $(U,x^i)$ about $p$; choose a bump function $\psi$ supported in $U$ with $\psi\equiv1$ on a neighbourhood $W$ of $p$, and let $f^i=\psi x^i$ (extended by $0$) $\in C^\infty(M)$. On $W$, $X^i=X(x^i)=X(f^i)$ is smooth (locality, [[DM03 Tangent Vectors and the Differential]] §1). Hence all components are smooth near $p$. $\square$
 
-> [!key] Vector fields = derivations of $C^\infty(M)$ (DG10; Lee Prop. 8.15)
-> A map $D:C^\infty(M)\to C^\infty(M)$ that is $\mathbb R$-linear and satisfies $D(fg)=f\,Dg+g\,Df$ (a **derivation of $C^\infty(M)$**) equals $f\mapsto Xf$ for a **unique** $X\in\mathfrak X(M)$.
+> [!proof] Proof · Smoothness criterion (DG10; Lee Prop. 8.14)
+> **1.** (a)$\Rightarrow$(c): in a chart $Xf=\sum_iX^i\,\partial f/\partial x^i$, a sum of products of smooth functions. (c)$\Rightarrow$(b) is a special case. (b)$\Rightarrow$(a): fix $p$ and a chart $(U,x^i)$ about $p$; choose a bump function $\psi$ supported in $U$ with $\psi\equiv1$ on a neighbourhood $W$ of $p$, and let $f^i=\psi x^i$ (extended by $0$) $\in C^\infty(M)$. On $W$, $X^i=X(x^i)=X(f^i)$ is smooth (locality, [[DM03 Tangent Vectors and the Differential]] §1).
 >
-> *Proof.* For each $p$, $f\mapsto(Df)(p)$ is a derivation *at* $p$, i.e. a tangent vector $X_p\in T_pM$ (DM03). The resulting rough field has $Xf=Df\in C^\infty(M)$ for all $f$, so $X$ is smooth by Prop 8.14. Uniqueness: a tangent vector is determined by its action on functions. $\square$
+> **2.** Hence all components are smooth near $p$. $\square$
+
+> [!proposition] Vector fields = derivations of $C^\infty(M)$ (DG10; Lee Prop. 8.15)
+> A map $D:C^\infty(M)\to C^\infty(M)$ that is $\mathbb R$-linear and satisfies $D(fg)=f\,Dg+g\,Df$ (a **derivation of $C^\infty(M)$**) equals $f\mapsto Xf$ for a **unique** $X\in\mathfrak X(M)$.
+
+> [!proof] Proof · Vector fields = derivations of $C^\infty(M)$ (DG10; Lee Prop. 8.15)
+> **1.** For each $p$, $f\mapsto(Df)(p)$ is a derivation *at* $p$, i.e. a tangent vector $X_p\in T_pM$ (DM03).
+>
+> **2.** The resulting rough field has $Xf=Df\in C^\infty(M)$ for all $f$, so $X$ is smooth by Prop 8.14. Uniqueness: a tangent vector is determined by its action on functions. $\square$
 
 > [!example] Examples (DG9–DG10, HW4 Q2)
 > * **Coordinate fields** $\partial/\partial x^i$ on the domain of a chart; **Euler field** $E=\sum x^i\partial_i$ on $\mathbb R^n$; **rotation fields** $x\partial_y-y\partial_x$ on $\mathbb R^2$, the angle field $\partial_\theta$ on $S^1$ and on the torus $T^n$.
@@ -83,60 +89,70 @@ $$(Xf)(p)=X_pf,\qquad X(fg)=f\,Xg+g\,Xf,\quad X(af+bg)=aXf+bXg.$$
 ## 2. Vector fields and smooth maps
 <span class="scope-taught">taught</span> *Source: DG10, HW4 Q3* · <span class="scope-extra-book">extra · book</span> *[[John M. Lee - Introduction to Smooth Manifolds.pdf#page=200|Lee Prop. 8.16, p. 182]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=201|Lee Prop. 8.19, p. 183]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=202|Lee Prop. 8.22, p. 184]]*
 
-> [!key] $F$-related fields (DG10)
+> [!proposition] $F$-related fields (DG10)
 > Let $F:M\to N$ be smooth. $X\in\mathfrak X(M)$ and $Y\in\mathfrak X(N)$ are **$F$-related** if $dF_p(X_p)=Y_{F(p)}$ for all $p\in M$. **Prop 8.16:** this holds iff
 > $$X(f\circ F)=(Yf)\circ F\quad\text{for every }f\in C^\infty(N).$$
-> *Proof.* $\big(X(f\circ F)\big)(p)=X_p(f\circ F)=\big(dF_pX_p\big)f$ and $\big((Yf)\circ F\big)(p)=Y_{F(p)}f$; the two agree for all $f$ iff $dF_pX_p=Y_{F(p)}$. $\square$
+
+> [!proof] Proof · $F$-related fields (DG10)
+> $\big(X(f\circ F)\big)(p)=X_p(f\circ F)=\big(dF_pX_p\big)f$ and $\big((Yf)\circ F\big)(p)=Y_{F(p)}f$; the two agree for all $f$ iff $dF_pX_p=Y_{F(p)}$. $\square$
 
 A field on $M$ need **not** have an $F$-related field on $N$ (if $F$ is not injective two points of a fibre may need different values; if $F$ is not surjective nothing is prescribed off the image). Example (Lee Ex. 8.17): $F:\mathbb R\to\mathbb R^2$, $F(t)=(\cos t,\sin t)$; $\partial_t$ is $F$-related to $-y\,\partial_x+x\,\partial_y$ since $dF(\partial_t)=(-\sin t,\cos t)=(-y,x)$.
 
-> [!key] Pushforward by a diffeomorphism (DG10; Lee Prop. 8.19)
+> [!proposition] Pushforward by a diffeomorphism (DG10; Lee Prop. 8.19)
 > If $F:M\to N$ is a **diffeomorphism**, every $X\in\mathfrak X(M)$ has a **unique** $F$-related field $F_*X\in\mathfrak X(N)$, namely
 > $$(F_*X)_q=dF_{F^{-1}(q)}\big(X_{F^{-1}(q)}\big),\qquad\text{i.e. }F_*X=dF\circ X\circ F^{-1}.$$
-> *Proof.* The formula is the composite $N\xrightarrow{F^{-1}}M\xrightarrow{X}TM\xrightarrow{dF}TN$ of smooth maps, a section of $TN$; uniqueness because $F$ is bijective. $\square$
+
+> [!proof] Proof · Pushforward by a diffeomorphism (DG10; Lee Prop. 8.19)
+> The formula is the composite $N\xrightarrow{F^{-1}}M\xrightarrow{X}TM\xrightarrow{dF}TN$ of smooth maps, a section of $TN$; uniqueness because $F$ is bijective. $\square$
 
 > [!example] HW4 Q3, with the computation
 > On the open quadrant $M=\{x,y>0\}$ let $F(x,y)=(xy,\,y/x)$ and $X=x\partial_x+y\partial_y$. $F$ is a bijection of $M$ onto itself with smooth inverse $(u,v)\mapsto(\sqrt{u/v},\sqrt{uv})$, and $DF=\begin{pmatrix}y&x\\-y/x^2&1/x\end{pmatrix}$, $\det DF=2y/x\neq0$, so $F$ is a diffeomorphism. Then
 > $$dF(X)=\begin{pmatrix}y&x\\-y/x^2&1/x\end{pmatrix}\begin{pmatrix}x\\y\end{pmatrix}=\begin{pmatrix}2xy\\0\end{pmatrix}\quad\Longrightarrow\quad Y=F_*X=2u\,\partial_u\ \ (\text{no }\partial_v\text{ part}).$$
 > Numerically (finite differences along curves with velocity $X$ at 200 random points) the image velocity equals $(2u,0)$ to $1.8\times10^{-9}$. *Why:* the flow lines of $X$ are the rays $y=cx$ on which $v=y/x=c$ is constant while $u=cx^2$ grows like $x^2$, so dilation $x\mapsto\lambda x$ becomes $u\mapsto\lambda^2u$ (figure A).
 
-> [!key] Tangency to a submanifold (DG10; Lee Prop. 8.22)
+> [!proposition] Tangency to a submanifold (DG10; Lee Prop. 8.22)
 > Let $S\subseteq M$ be an embedded submanifold and $X\in\mathfrak X(M)$. Then $X_p\in T_pS$ for all $p\in S$ iff $(Xf)|_S=0$ for every $f\in C^\infty(M)$ with $f|_S=0$.
-> *Proof.* This is the characterisation $T_pS=\{v\in T_pM: vf=0\ \forall f\text{ with }f|_S=0\}$ ([[DM06 Submanifolds]], Lee Prop. 5.37) applied at each point of $S$. $\square$ **Example:** for $S=S^{n-1}$ defined by $\rho=|x|^2-1=0$, a field $X$ is tangent iff $X\rho=0$ on $S$: the rotation field $L=x\partial_y-y\partial_x$ has $L\rho=2xy-2yx=0$, so is tangent to *every* circle; the Euler field has $E\rho=2|x|^2=2\ne0$ on $S^1$ (it is normal); $\partial_x\rho=2x\not\equiv0$.
+
+> [!proof] Proof · Tangency to a submanifold (DG10; Lee Prop. 8.22)
+> This is the characterisation $T_pS=\{v\in T_pM: vf=0\ \forall f\text{ with }f|_S=0\}$ ([[DM06 Submanifolds]], Lee Prop. 5.37) applied at each point of $S$. $\square$ **Example:** for $S=S^{n-1}$ defined by $\rho=|x|^2-1=0$, a field $X$ is tangent iff $X\rho=0$ on $S$: the rotation field $L=x\partial_y-y\partial_x$ has $L\rho=2xy-2yx=0$, so is tangent to *every* circle; the Euler field has $E\rho=2|x|^2=2\ne0$ on $S^1$ (it is normal); $\partial_x\rho=2x\not\equiv0$.
 
 ## 3. The Lie bracket
 <span class="scope-taught">taught</span> *Source: DG16–DG17, HW6 Q4–Q5* · <span class="scope-extra-book">extra · book</span> *[[John M. Lee - Introduction to Smooth Manifolds.pdf#page=204|Lee Ex. 8.24, Lemma 8.25, Prop. 8.26, p. 186]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=205|Lee Prop. 8.28, p. 187]]*
 
-> [!key] Definition and the key lemma (DG16; HW6 Q4; Lee Lemma 8.25)
+> [!definition] Definition and the key lemma (DG16; HW6 Q4; Lee Lemma 8.25)
 > For $X,Y\in\mathfrak X(M)$ define $[X,Y]:C^\infty(M)\to C^\infty(M)$ by
 > $$[X,Y]f=X(Yf)-Y(Xf).$$
 > **$[X,Y]$ is a smooth vector field.**
->
-> *Proof.* By Prop 8.15 it suffices to check the Leibniz rule:
+
+> [!proof] Proof · Definition and the key lemma (DG16; HW6 Q4; Lee Lemma 8.25)
+> By Prop 8.15 it suffices to check the Leibniz rule:
 > $$\begin{aligned}[X,Y](fg)&=X(fYg+gYf)-Y(fXg+gXf)\\&=Xf\,Yg+f\,XYg+Xg\,Yf+g\,XYf-Yf\,Xg-f\,YXg-Yg\,Xf-g\,YXf\\&=f\,[X,Y]g+g\,[X,Y]f.\ \square\end{aligned}$$
 > (The four cross terms $Xf\,Yg$, $Xg\,Yf$, $Yf\,Xg$, $Yg\,Xf$ cancel pairwise.)
 
 > [!pitfall] The composite $XY$ alone is **not** a vector field
 > Take $X=\partial_x$, $Y=x\partial_y$ on $\mathbb R^2$, $f=x$, $g=y$: $XY(fg)=\partial_x\big(x\cdot\partial_y(xy)\big)=\partial_x(x^2)=2x$ but $f\,XYg+g\,XYf=x\cdot1+y\cdot0=x$ (Lee Ex. 8.24). The second-order terms that spoil the Leibniz rule for $XY$ occur identically in $YX$ and cancel in $XY-YX$; here $[X,Y]=\partial_y$.
 
-> [!key] Coordinate formula (DG16; Lee Prop. 8.26)
+> [!proposition] Coordinate formula (DG16; Lee Prop. 8.26)
 > If $X=X^i\partial_i$ and $Y=Y^j\partial_j$ in a chart then
 > $$[X,Y]=\big(X(Y^j)-Y(X^j)\big)\frac{\partial}{\partial x^j}=\Big(X^i\frac{\partial Y^j}{\partial x^i}-Y^i\frac{\partial X^j}{\partial x^i}\Big)\frac{\partial}{\partial x^j}.$$
-> *Proof.* $[X,Y]f=X^i\partial_i(Y^j\partial_jf)-Y^j\partial_j(X^i\partial_if)$; the second-derivative terms $X^iY^j\partial_i\partial_jf$ and $Y^jX^i\partial_j\partial_if$ cancel (equality of mixed partials), leaving $(X^i\partial_iY^j-Y^i\partial_iX^j)\partial_jf$. $\square$ In particular **coordinate fields commute**: $[\partial_i,\partial_j]=0$.
+
+> [!proof] Proof · Coordinate formula (DG16; Lee Prop. 8.26)
+> $[X,Y]f=X^i\partial_i(Y^j\partial_jf)-Y^j\partial_j(X^i\partial_if)$; the second-derivative terms $X^iY^j\partial_i\partial_jf$ and $Y^jX^i\partial_j\partial_if$ cancel (equality of mixed partials), leaving $(X^i\partial_iY^j-Y^i\partial_iX^j)\partial_jf$. $\square$ In particular **coordinate fields commute**: $[\partial_i,\partial_j]=0$.
 
 > [!example] HW6 Q5, with the computation
 > $X=x\partial_y-y\partial_x=(-y,x,0)$ and $Y=y\partial_z-z\partial_y=(0,-z,y)$ on $\mathbb R^3$. Then $X(Y^j)=\big(0,\,0,\,x\big)$ (only $X(y)=x$ is non-zero) and $Y(X^j)=\big(Y(-y),Y(x),Y(0)\big)=(z,0,0)$, so
 > $$[X,Y]=(0-z)\,\partial_x+0\cdot\partial_y+(x-0)\,\partial_z=x\,\partial_z-z\,\partial_x.$$
 > The three rotation fields $L_x=y\partial_z-z\partial_y$, $L_y=z\partial_x-x\partial_z$, $L_z=x\partial_y-y\partial_x$ satisfy (exact symbolic check) $[L_x,L_y]=-L_z$, $[L_y,L_z]=-L_x$, $[L_z,L_x]=-L_y$. Note the **minus signs**: the matrix commutator of the corresponding skew matrices is $+$ (DM11 explains this: the fields of the action are *anti*-homomorphic).
 
-> [!key] Properties (DG17; Lee Prop. 8.28)
+> [!proposition] Properties (DG17; Lee Prop. 8.28)
 > For $X,Y,Z\in\mathfrak X(M)$, $a,b\in\mathbb R$, $f,g\in C^\infty(M)$:
 > 1. **Bilinear:** $[aX+bY,Z]=a[X,Z]+b[Y,Z]$ (and in the second slot).
 > 2. **Antisymmetric:** $[X,Y]=-[Y,X]$.
 > 3. **Jacobi:** $[X,[Y,Z]]+[Y,[Z,X]]+[Z,[X,Y]]=0$.
 > 4. **Product rule:** $[fX,gY]=fg\,[X,Y]+f\,(Xg)\,Y-g\,(Yf)\,X$.
->
-> *Proof.* (1) and (2) are clear from the definition. (3): expanding each of the three terms on a function $h$ gives twelve terms of the form $XYZh$; they cancel in pairs. (4): $[fX,gY]h=fX(gYh)-gY(fXh)=fg\,XYh+f(Xg)Yh-gf\,YXh-g(Yf)Xh$. $\square$ (Checked exactly on three fields on $\mathbb R^3$ with polynomial and trigonometric components: both sides of (3) and of (4) agree identically.)
+
+> [!proof] Proof · Properties (DG17; Lee Prop. 8.28)
+> (1) and (2) are clear from the definition. (3): expanding each of the three terms on a function $h$ gives twelve terms of the form $XYZh$; they cancel in pairs. (4): $[fX,gY]h=fX(gYh)-gY(fXh)=fg\,XYh+f(Xg)Yh-gf\,YXh-g(Yf)Xh$. $\square$ (Checked exactly on three fields on $\mathbb R^3$ with polynomial and trigonometric components: both sides of (3) and of (4) agree identically.)
 
 > [!intuition] The second-order cancellation, in a picture
 > Flow along $X$ for time $\varepsilon$, then along $Y$, then back along $-X$ and $-Y$. If the vector fields commute you return to the start; otherwise you are off by $\varepsilon^2[X,Y]$ to leading order. For $X=\partial_x$, $Y=x\partial_y$ (flows $(x,y)\mapsto(x+t,y)$ and $(x,y)\mapsto(x,y+tx)$) the exact end point from $(0,0)$ with $\varepsilon=\tfrac12$ is $(0,\tfrac14)=\varepsilon^2\partial_y$ (figure B). For $E=r\partial_r$ and $R=\partial_\theta$ (dilation and rotation) the quadrilateral closes (figure C): $[E,R]=0$. *Formal derivation:* the operator of the composite is $e^{\varepsilon X}e^{\varepsilon Y}e^{-\varepsilon X}e^{-\varepsilon Y}=1+\varepsilon^2[X,Y]+O(\varepsilon^3)$. This is made rigorous with flows in [[DM13 Lie Derivatives and Commuting Vector Fields]].
@@ -144,10 +160,11 @@ A field on $M$ need **not** have an $F$-related field on $N$ (if $F$ is not inje
 ## 4. Naturality of the bracket
 <span class="scope-extra-book">extra · book</span> *[[John M. Lee - Introduction to Smooth Manifolds.pdf#page=206|Lee Prop. 8.30, p. 188]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=207|Lee Cor. 8.31, Cor. 8.32, p. 189]]* · taught as a tool in DG17 (the induced map $F_*$ preserves brackets)
 
-> [!key] Naturality (Lee Prop. 8.30)
+> [!proposition] Naturality (Lee Prop. 8.30)
 > Let $F:M\to N$ be smooth and let $X_i\in\mathfrak X(M)$ be $F$-related to $Y_i\in\mathfrak X(N)$ for $i=1,2$. Then $[X_1,X_2]$ is $F$-related to $[Y_1,Y_2]$.
->
-> *Proof.* By Prop 8.16, $X_1X_2(f\circ F)=X_1\big((Y_2f)\circ F\big)=(Y_1Y_2f)\circ F$, and likewise $X_2X_1(f\circ F)=(Y_2Y_1f)\circ F$. Subtracting, $[X_1,X_2](f\circ F)=\big([Y_1,Y_2]f\big)\circ F$, which is the $F$-relatedness of Prop 8.16. $\square$
+
+> [!proof] Proof · Naturality (Lee Prop. 8.30)
+> By Prop 8.16, $X_1X_2(f\circ F)=X_1\big((Y_2f)\circ F\big)=(Y_1Y_2f)\circ F$, and likewise $X_2X_1(f\circ F)=(Y_2Y_1f)\circ F$. Subtracting, $[X_1,X_2](f\circ F)=\big([Y_1,Y_2]f\big)\circ F$, which is the $F$-relatedness of Prop 8.16. $\square$
 
 > [!key] Corollaries (DG17; Lee Cor. 8.31, 8.32)
 > (a) **Diffeomorphism:** $F_*[X_1,X_2]=[F_*X_1,F_*X_2]$; thus $F_*:\mathfrak X(M)\to\mathfrak X(N)$ preserves brackets. This is what makes $F_*:\mathrm{Lie}(G)\to\mathrm{Lie}(H)$ a Lie algebra homomorphism ([[DM11 The Lie Algebra of a Lie Group]]) and shows left-invariant fields are closed under brackets. (b) **Submanifolds:** if $Y_1,Y_2\in\mathfrak X(M)$ are tangent to an immersed submanifold $S$, so is $[Y_1,Y_2]$ (apply Prop 8.30 to the inclusion). This is the *necessity* half of the Frobenius theorem ([[DM15 Closed Subgroups and the Lie Correspondence]], statement only).
@@ -197,7 +214,7 @@ A field on $M$ need **not** have an $F$-related field on $N$ (if $F$ is not inje
 9. **Product rule.** Prove $[fX,gY]=fg[X,Y]+f(Xg)Y-g(Yf)X$ and deduce $[fX,Y]$ when $Yf=0$.
 10. **Naturality.** For the $F$ of Q3 and $X_1=x\partial_x+y\partial_y$, $X_2=y\partial_x+x^2\partial_y$ verify $F_*[X_1,X_2]=[F_*X_1,F_*X_2]$.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $X(x)=|x|$ is not smooth at $0$, so by Prop 8.14 $X\notin\mathfrak X(\mathbb R)$. For $x^2\partial_x$, $Xf=x^2f'$ is smooth for every smooth $f$, and the component $x^2$ is smooth.
 > 2. §1: in a chart $v=\sum v^i\partial_i|_p$; $X=\psi\sum v^i\partial_i$ with a bump $\psi$, $\psi(p)=1$, supported in the chart domain, extended by $0$; smooth and $X_p=v$.
 > 3. §2: $F$ is bijective with smooth inverse $(\sqrt{u/v},\sqrt{uv})$ ($\det DF=2y/x\ne0$); $dF(x,y)(x,y)^T=(2xy,0)$, so $F_*X=2u\partial_u$.

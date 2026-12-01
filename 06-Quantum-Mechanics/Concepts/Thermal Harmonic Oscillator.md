@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, extra/beyond, src/own-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🔵 **extra · beyond** (the $\hbar\omega/(e^{\hbar\omega/kT}-1)$ result is the Planck mean energy of [[TH06 From Kinetic Theory to Statistical Mechanics]]).
 
+> [!definition] Definition
+> $x=\hbar\omega/k_BT$: $\ P(n)=(1-e^{-x})e^{-nx}$, $\ \langle n\rangle=\dfrac1{e^x-1}$, $\ \langle E\rangle=\hbar\omega\big(\tfrac12+\langle n\rangle\big)$, $\ Z=\dfrac1{2\sinh(x/2)}$.
+
 > [!intuition] In one picture
 > At temperature $T$ the oscillator is on rung $n$ with a Boltzmann weight; because the rungs are evenly spaced the weights form a geometric series.
-
-> [!key] Definition
-> $x=\hbar\omega/k_BT$: $\ P(n)=(1-e^{-x})e^{-nx}$, $\ \langle n\rangle=\dfrac1{e^x-1}$, $\ \langle E\rangle=\hbar\omega\big(\tfrac12+\langle n\rangle\big)$, $\ Z=\dfrac1{2\sinh(x/2)}$.
 
 ## Probability link
 $P(n)$ is Geometric (failures counted, $P(N=k)=q^kp$, $q=e^{-x}$): mean $q/p=1/(e^x-1)$, variance $q/p^2=\langle n\rangle(1+\langle n\rangle)$ (checked at $x=1.7$: mean $0.223516$, variance $0.27348$). So $\langle n\rangle$ is the **Bose–Einstein** occupation and the zero-point-free energy is **Planck's** $\hbar\omega/(e^x-1)$.

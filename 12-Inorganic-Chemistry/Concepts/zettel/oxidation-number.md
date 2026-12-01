@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Oxidation Number
 
-An electron-accounting parameter derived by exaggerating the ionic character of chemical bonds, assigning all bonding electron pairs completely to the more electronegative bonding partner. Under this formalism, the more electropositive element bears a net positive charge equal to its valency.
+> [!result] Source note
+> An electron-accounting parameter derived by exaggerating the ionic character of chemical bonds, assigning all bonding electron pairs completely to the more electronegative bonding partner. Under this formalism, the more electropositive element bears a net positive charge equal to its valency.
 
 ## Links
 - contrasts-with:: [[zettel/formal-charge]] — Oxidation state completely polarizes electron pairs toward the more electronegative atom, whereas formal charge assumes equal sharing across all bonds

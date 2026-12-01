@@ -19,11 +19,11 @@ tags: [subject/thermo, type/concept, taught, src/lecture-notes, status/draft, qu
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[1a131e225246d9749a298f49675c5fe5_MIT8_333F13_Lec2.pdf#page=1|MIT L2 §I.D]].
 
+> [!definition] Definition
+> **Kelvin:** no process whose sole result is complete conversion of heat to work. **Clausius:** none whose sole result is heat flow from cold to hot. If one is violated the other is too (proof by combining the machine with an ordinary engine or refrigerator).
+
 > [!intuition] In one picture
 > Two ways of saying you cannot get something for nothing; each can be turned into the other.
-
-> [!key] Definition
-> **Kelvin:** no process whose sole result is complete conversion of heat to work. **Clausius:** none whose sole result is heat flow from cold to hot. If one is violated the other is too (proof by combining the machine with an ordinary engine or refrigerator).
 
 ## Equivalence
 Clausius-violator + engine with $Q_C=Q$ gives a 100 % engine. Kelvin-violator driving a refrigerator gives a cold-to-hot transfer at no cost.

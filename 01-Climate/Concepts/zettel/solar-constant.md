@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Solar Constant
 
-The total solar radiant power incident per unit area perpendicular to the rays at the mean distance of the Earth from the Sun.
+> [!result] Source note
+> The total solar radiant power incident per unit area perpendicular to the rays at the mean distance of the Earth from the Sun.
 
 ## Links
 

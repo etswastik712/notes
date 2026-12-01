@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Blackbody
 
-An idealized physical body that completely absorbs all incident electromagnetic radiation regardless of frequency or angle of incidence and reradiates thermal energy with maximum theoretical efficiency.
+> [!result] Source note
+> An idealized physical body that completely absorbs all incident electromagnetic radiation regardless of frequency or angle of incidence and reradiates thermal energy with maximum theoretical efficiency.
 
 ## Links
 - used-in:: [[zettel/planck-function]] — The Planck function mathematically prescribes the spectral distribution of energy radiated by an ideal blackbody at absolute temperature T

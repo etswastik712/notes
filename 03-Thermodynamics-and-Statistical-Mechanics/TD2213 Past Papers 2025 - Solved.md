@@ -23,7 +23,7 @@ tags: [subject/thermo, type/practice, taught, extra/beyond, src/exam-paper, stat
 > Numbers: `scripts/td_qp_archive_numbers.py`.
 
 ## Quiz 1 (Spring 2025, 20 marks)
-> [!example]- Answers ([[TH04 The Second Law Carnot Engines and Entropy]], [[TH05 Potentials Maxwell Relations Stability and the Third Law]], [[TH08 Gibbs Energy Equilibrium Constants and Phase Boundaries]])
+> [!solution]- Answers ([[TH04 The Second Law Carnot Engines and Entropy]], [[TH05 Potentials Maxwell Relations Stability and the Third Law]], [[TH08 Gibbs Energy Equilibrium Constants and Phase Boundaries]])
 > 1. **Adiabatic mixing always produces entropy.** Take equal heat capacities C (per body). The final temperature is $T_f=\frac{T_1+T_2}2$, and $\Delta S=C\ln\frac{T_f^2}{T_1T_2}\ge0$ because the arithmetic mean is at least the geometric mean. Equality holds only if $T_1=T_2$. (For unequal C the same holds by the concavity of ln.)
 > 2. **Joule–Thomson coefficient for $(P+a/V^2)V=RT$.**
 >    - Differentiate at constant P: $(\partial V/\partial T)_P=\frac R{P-a/V^2}$.
@@ -43,7 +43,7 @@ tags: [subject/thermo, type/practice, taught, extra/beyond, src/exam-paper, stat
 >    ([[TH08 Gibbs Energy Equilibrium Constants and Phase Boundaries]])
 
 ## Mid-semester (27 Feb 2025, 40 marks)
-> [!example]- Q1–Q5
+> [!solution]- Worked solution · Q1–Q5
 > 1. **1 g ice at 0 °C melted and heated to 50 °C** (L = 334 J/g and c = 4.18 J/g K assumed; not given): $\Delta S=\frac{334}{273.15}+4.18\ln\frac{323.15}{273.15}=$ **1.93 J/K**.
 > 2. **Heat exchanger.** 45 kg/min of water goes from 60 to 115 °C. The hot gas enters at 225 °C (read as °C) at 90 kg/min.
 >    - The energy balance gives a gas outlet temperature of **115 °C**.
@@ -57,7 +57,7 @@ tags: [subject/thermo, type/practice, taught, extra/beyond, src/exam-paper, stat
 >    - $\eta=1-\dfrac{T_4-T_1}{\gamma(T_3-T_2)}$.
 >    - On a T–S diagram the isobar and isochore are exponential curves; the isochore is steeper.
 
-> [!example]- Q6–Q8 (and the student's handwritten solutions)
+> [!solution]- Worked solution · Q6–Q8 (and the student's handwritten solutions)
 > 6. **Real-gas derivatives.** $(\partial H/\partial P)_T=V-T(\partial V/\partial T)_P$ and $(\partial U/\partial V)_T=T(\partial P/\partial T)_V-P$. Both vanish for an ideal gas.
 >    For the Redlich–Kwong equation, $P=\frac{RT}{V-b}-\frac{a}{\sqrt T\,V(V+b)}$, which gives $(\partial U/\partial V)_T=\dfrac{3a}{2\sqrt T\,V(V+b)}$. Its value for N₂ needs a state (V, T) that the sheet does not give. With the formulas on the sheet ($P_c=33.5$ bar, $T_c=126.2$ K): a = 15.8 L² bar K^½ mol⁻², b = 0.0271 L/mol. [!verify] The question's exact target expression is not legible on the scan.
 > 7. **Normal boiling point from the acentric factor** ($T_c=250$ K, $P_c=4.0$ MPa, ω = 0.248).
@@ -69,7 +69,7 @@ tags: [subject/thermo, type/practice, taught, extra/beyond, src/exam-paper, stat
 > 8. **Residual Gibbs energy and Maxwell's equal-area rule.** At coexistence $G^{liq}=G^{vap}$. Subtracting the two residual expressions gives $\int_{V^{liq}}^{V^{vap}}P\,dV=P^{sat}(V^{vap}-V^{liq})$: the two shaded areas on the P–V loop are equal. ✓ The student's derivation is correct.
 
 ## Quiz 2 (2 Apr 2025, 20 marks)
-> [!example]- Answers ([[SM03 The Canonical Ensemble]], [[SM07 Equipartition the Virial Theorem and Magnetic Systems]])
+> [!solution]- Answers ([[SM03 The Canonical Ensemble]], [[SM07 Equipartition the Virial Theorem and Magnetic Systems]])
 > 1. **50 g ice → water at 20 °C**: ΔS_ice = 76.3 J/K and ΔS_univ = 4.7 J/K, as in [[TD2213 Past Papers 2024 - Solved|2024]] ES Q6. **Phase change only**: ΔS_ice = 61.5 J/K and ΔS_univ = 61.5 − 16 800/293.15 = **+4.2 J/K**.
 > 2. **Two-state spin.** Aligned: energy 0, moment +μ₀. Anti-aligned: energy 2μ₀B, moment −μ₀.
 >    - $Z=1+e^{-2\mu_0B/kT}$.
@@ -80,7 +80,7 @@ tags: [subject/thermo, type/practice, taught, extra/beyond, src/exam-paper, stat
 > 5. **Cysteines**: (n−1)!!, as in 2021 Q7.
 
 ## End-semester (25 Apr 2025, 40 marks)
-> [!example]- Q1–Q4
+> [!solution]- Worked solution · Q1–Q4
 > 1. **Entropy along 1 → 0 (isochore) → 2 (isobar).**
 >    - $\Delta S=C_V\ln\frac{T_0}{T_1}+C_P\ln\frac{T_2}{T_0}$, with $T_0/T_1=P_2/P_1$ along the isochore.
 >    - So $\Delta S=C_P\ln\frac{T_2}{T_1}-(C_P-C_V)\ln\frac{P_2}{P_1}=C_P\ln\frac{T_2}{T_1}-R\ln\frac{P_2}{P_1}$.
@@ -99,7 +99,7 @@ tags: [subject/thermo, type/practice, taught, extra/beyond, src/exam-paper, stat
 >    - **ΔS = R ln 10 = 19.1 J/K**;
 >    - **ΔG = ΔA = −5.75 kJ**.
 
-> [!example]- Q5–Q8
+> [!solution]- Worked solution · Q5–Q8
 > 5. **Dimer against monomers.** From [[TD2213 Past Papers 2023 - Solved|2023]] ES Q8, set $F_{dimer}=F_{diss}$: $-\varepsilon-kT\ln V\approx-kT\ln(V^2/2)$, which gives **$T_0=\dfrac{\varepsilon}{k\ln(V/2)}$**.
 > 6. **Jacobian identity.**
 >    $$\Big(\frac{\partial G}{\partial S}\Big)_V=\frac{(\partial G/\partial T)_V}{(\partial S/\partial T)_V}=\frac{T}{C_V}\Big[-S+V\frac{\alpha}{\kappa_T}\Big]=-\frac{ST}{C_V}+\frac{VT\alpha}{\kappa_TC_V}.$$

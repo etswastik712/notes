@@ -12,13 +12,13 @@ tags: [subject/group-theory, type/concept, status/draft]
 > [!info] Source
 > Kurzweil–Stellmacher; written up in [[GT02 Homomorphisms Normal Subgroups and Quotients]].
 
-> [!intuition] In one picture
-> A map preserving the product, $\varphi(xy)=\varphi(x)\varphi(y)$.
-
-> [!key] Key facts
+> [!result] Key facts
 > - $\varphi(1)=1$, $\varphi(x^{-1})=\varphi(x)^{-1}$.
 > - Fibres are cosets of the kernel.
 > - Examples: det, sign, reduction mod $n$, exp.
+
+> [!intuition] In one picture
+> A map preserving the product, $\varphi(xy)=\varphi(x)\varphi(y)$.
 
 Used in: [[GT02 Homomorphisms Normal Subgroups and Quotients]]. Related: [[Kernel and Image]] · [[Quotient Group]].
 

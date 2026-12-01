@@ -52,14 +52,18 @@ Let $X_1,X_2$ be iid with pdf $f$ and cdf $F$, $Y_1=\min\{X_1,X_2\}$, $Y_2=\max\
 > [!key] Problem 1 (HW5)
 > For $y_1<y_2$: $\quad f_{Y_1,Y_2}(y_1,y_2)=2\,f(y_1)f(y_2)$, and $f_{Y_1,Y_2}=0$ for $y_1>y_2$.
 
-**Proof 1: two preimages (the sheet's schematic).** A small rectangle $[y_1,y_1+dy_1]\times[y_2,y_2+dy_2]$ with $y_1<y_2$ in the $(y_1,y_2)$-plane is the image of **two** small rectangles of the $(x_1,x_2)$-plane: $\{x_1\approx y_1,\,x_2\approx y_2\}$ (where $x_1$ is the min) and $\{x_1\approx y_2,\,x_2\approx y_1\}$ (where $x_1$ is the max). They are disjoint (since $y_1\ne y_2$) and each has probability $f(y_1)f(y_2)\,dy_1dy_2$ (independence). Adding, $P(Y_1\in dy_1,Y_2\in dy_2)=2f(y_1)f(y_2)\,dy_1dy_2$. The map $(x_1,x_2)\mapsto(\min,\max)$ is a reflection on each half-plane (Jacobian $\pm1$), which is why only the number of preimages matters. $\square$
+> [!proof] Proof
+> **1.** **Proof 1: two preimages (the sheet's schematic).** A small rectangle $[y_1,y_1+dy_1]\times[y_2,y_2+dy_2]$ with $y_1<y_2$ in the $(y_1,y_2)$-plane is the image of **two** small rectangles of the $(x_1,x_2)$-plane: $\{x_1\approx y_1,\,x_2\approx y_2\}$ (where $x_1$ is the min) and $\{x_1\approx y_2,\,x_2\approx y_1\}$ (where $x_1$ is the max). They are disjoint (since $y_1\ne y_2$) and each has probability $f(y_1)f(y_2)\,dy_1dy_2$ (independence). Adding, $P(Y_1\in dy_1,Y_2\in dy_2)=2f(y_1)f(y_2)\,dy_1dy_2$.
+>
+> **2.** The map $(x_1,x_2)\mapsto(\min,\max)$ is a reflection on each half-plane (Jacobian $\pm1$), which is why only the number of preimages matters. $\square$
 
-**Proof 2: the joint cdf (the instructor's solution, [[HW-5, Q.1.jpg]]).** For $y_1<y_2$,
-$$F_{Y_1,Y_2}(y_1,y_2)=P(\min\le y_1,\ \max\le y_2)$$
-$$=P(X_1\le y_1,X_2\le y_2)+P(X_2\le y_1,X_1\le y_2)-P(X_1\le y_1,\,X_2\le y_1,\,X_1\le y_2,\,X_2\le y_2)$$
-(inclusion–exclusion on "$X_1\le y_1$ or $X_2\le y_1$"; the last event is $\{X_1\le y_1,X_2\le y_1\}$ because $y_1<y_2$), so
-$$F_{Y_1,Y_2}(y_1,y_2)=2F(y_1)F(y_2)-F(y_1)^2,\qquad f_{Y_1,Y_2}=\frac{\partial^2F_{Y_1,Y_2}}{\partial y_1\partial y_2}=2f(y_1)f(y_2).\ \square$$
-*Check (Expo(1), $y_1=0.5$, $y_2=1.2$):* the formula gives $0.39510$, a $2\times10^6$-sample simulation $0.39502$; the mixed second difference of the cdf is $0.365367=2e^{-0.5}e^{-1.2}$; $\iint_{y_1<y_2}2f\,f=1.000000$.
+> [!proof] Proof
+> **Proof 2: the joint cdf (the instructor's solution, [[HW-5, Q.1.jpg]]).** For $y_1<y_2$,
+> $$F_{Y_1,Y_2}(y_1,y_2)=P(\min\le y_1,\ \max\le y_2)$$
+> $$=P(X_1\le y_1,X_2\le y_2)+P(X_2\le y_1,X_1\le y_2)-P(X_1\le y_1,\,X_2\le y_1,\,X_1\le y_2,\,X_2\le y_2)$$
+> (inclusion–exclusion on "$X_1\le y_1$ or $X_2\le y_1$"; the last event is $\{X_1\le y_1,X_2\le y_1\}$ because $y_1<y_2$), so
+> $$F_{Y_1,Y_2}(y_1,y_2)=2F(y_1)F(y_2)-F(y_1)^2,\qquad f_{Y_1,Y_2}=\frac{\partial^2F_{Y_1,Y_2}}{\partial y_1\partial y_2}=2f(y_1)f(y_2).\ \square$$
+> *Check (Expo(1), $y_1=0.5$, $y_2=1.2$):* the formula gives $0.39510$, a $2\times10^6$-sample simulation $0.39502$; the mixed second difference of the cdf is $0.365367=2e^{-0.5}e^{-1.2}$; $\iint_{y_1<y_2}2f\,f=1.000000$.
 
 > [!key] The general statement (HW5, stated on the sheet)
 > If $X_1,\dots,X_n$ are iid with density $f$ and $Y_1<\dots<Y_n$ is the sorted sample, then
@@ -168,7 +172,7 @@ A $10^6$-draw simulation gives $\mathrm{Cov}(X_1,X_2)=-0.5994$ against $-np_1p_2
 9. **A die.** A fair die is rolled $12$ times. Find $\mathrm{Var}(X_1)$, $\mathrm{Cov}(X_1,X_2)$, $\mathrm{Corr}(X_1,X_2)$ and $P(X_1=X_2=X_3=X_4=X_5=X_6)$.
 10. **Conditional.** In $\mathrm{Mult}_3(10,(0.2,0.3,0.5))$ find the law and mean of $X_1$ given $X_2=3$.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $F_{Y_1,Y_2}=2y_1y_2-y_1^2$ on $0<y_1<y_2<1$; $\partial^2/\partial y_1\partial y_2=2$; $\iint_{y_1<y_2}2=2\cdot\frac12=1$.
 > 2. $n=3$: min $3(1-y)^2$ (mean $\frac14$), median $6y(1-y)$ (mean $\frac12$, Beta(2,2)), max $3y^2$ (mean $\frac34$). $P(\text{median}>0.7)=\int_{0.7}^16y(1-y)\mathrm dy=3(1-0.49)-2(1-0.343)=1.53-1.314=0.216$.
 > 3. $E[Y_2-Y_1]=\frac23-\frac13=\frac13$ ($E[Y_1]=\frac13$, $E[Y_2]=\frac23$). $\mathrm{Var}(Y_1)=\mathrm{Var}(Y_2)=\frac1{18}$ (Beta(1,2): $\frac{1\cdot2}{3^2\cdot4}=\frac1{18}$); $E[Y_1Y_2]=E[X_1X_2]=\frac14$, $\mathrm{Cov}=\frac14-\frac29=\frac1{36}$, $\mathrm{Corr}=\frac12$.

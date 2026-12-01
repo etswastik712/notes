@@ -79,8 +79,14 @@ flowchart LR
 
 **Why it matters.** (i) **Uniqueness** (Lee Thm 5.33): a weakly embedded submanifold has only **one** topology and smooth structure making it an immersed submanifold; so "the leaf" or "the Lie subgroup" is a well-defined object, not a choice. (ii) **Lie groups**: if $H\subseteq G$ is a subgroup and weakly embedded, then multiplication $H\times H\to G$ (smooth into $G$, landing in $H$) is automatically smooth into $H$.
 
-> [!key] Theorem 19.17: integral manifolds of involutive distributions are weakly embedded (DG30; Lee p. 500)
-> *Proof.* Let $H$ be an integral manifold of an involutive $D$ and $F:N\to M$ smooth with $F(N)\subseteq H$. Let $p\in N$, $q=F(p)$, take flat coordinates $(y^i)$ for $D$ on a neighbourhood $U$ of $q$ and a connected coordinate neighbourhood $B$ of $p$ with $F(B)\subseteq U$. The last $n-k$ components $F^{k+1},\dots,F^n$ take only **countably many** values on $B$, because $F(B)\subseteq H\cap U$ is contained in countably many slices (Prop 19.16, DM16 §4). A continuous function on a connected set with countably many values is constant (intermediate value theorem), so $F(B)$ lies in a **single slice** $S$. Now $S\cap H$ is open in $H$ and **embedded** in $M$, so by the embedded case $F|_B:B\to S\cap H$ is smooth, hence smooth into $H$. $\square$
+> [!proof] Proof of Theorem 19.17
+> **1.** Let $H$ be an integral manifold of an involutive $D$ and $F:N\to M$ smooth with $F(N)\subseteq H$.
+>
+> **2.** Let $p\in N$, $q=F(p)$, take flat coordinates $(y^i)$ for $D$ on a neighbourhood $U$ of $q$ and a connected coordinate neighbourhood $B$ of $p$ with $F(B)\subseteq U$.
+>
+> **3.** The last $n-k$ components $F^{k+1},\dots,F^n$ take only **countably many** values on $B$, because $F(B)\subseteq H\cap U$ is contained in countably many slices (Prop 19.16, DM16 §4). A continuous function on a connected set with countably many values is constant (intermediate value theorem), so $F(B)$ lies in a **single slice** $S$.
+>
+> **4.** Now $S\cap H$ is open in $H$ and **embedded** in $M$, so by the embedded case $F|_B:B\to S\cap H$ is smooth, hence smooth into $H$. $\square$
 
 ## 2. Foliations
 <span class="scope-taught">taught</span> *Source: DG29* · <span class="scope-extra-book">extra · book</span> *[[John M. Lee - Introduction to Smooth Manifolds.pdf#page=519|Foliations, Ex. 19.18, pp. 501–502]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=520|Prop 19.19, p. 502]]*
@@ -113,11 +119,13 @@ So **foliations $\to$ involutive distributions** is easy. The converse needs Fro
 ## 3. The global Frobenius theorem
 <span class="scope-taught">taught</span> *Source: DG29, DG30 (statement)* · <span class="scope-extra-book">extra · book</span> *[[John M. Lee - Introduction to Smooth Manifolds.pdf#page=520|Thm 19.21 and Lemma 19.22, p. 502]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=521|pp. 503–504]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=523|p. 505]]*
 
-> [!key] Global Frobenius theorem (DG29; Lee Thm 19.21)
+> [!theorem] Global Frobenius theorem (DG29; Lee Thm 19.21)
 > *Let $D$ be an involutive distribution on $M$. The collection of all **maximal connected integral manifolds** of $D$ forms a foliation of $M$.*
 
-> [!key] Lemma 19.22 and the proof (Lee pp. 502–505; extra · book)
+> [!theorem] Lemma 19.22 and the proof (Lee pp. 502–505; extra · book)
 > **Lemma.** If $\{N_\alpha\}$ is any family of **connected** integral manifolds of $D$ with a common point $p_0$, then $N=\bigcup N_\alpha$ has a unique smooth structure making it a connected integral manifold of $D$.
+
+> [!proof] Proof of Lemma 19.22
 > *Proof, in outline.* (i) *Topology:* $N_\alpha\cap N_\beta$ is open in each (in a flat chart around a common point both pieces lie in the same slice and are open in it, Prop 19.16); declare $U\subseteq N$ open iff every $U\cap N_\alpha$ is open in $N_\alpha$. This is locally Euclidean, the inclusion $N\hookrightarrow M$ is continuous (so $N$ is Hausdorff). (ii) *Second countable:* cover $M$ by countably many flat charts $W_i$; every slice that meets $N$ is **accessible** from $p_0$ by a finite chain of overlapping slices (follow a path in some $N_\alpha$ from $p_0$ to the point; compactness gives a finite chain), and only countably many slices are accessible because each slice, being an integral manifold, meets only countably many slices of the next chart. (iii) *Smooth structure:* charts $(S\cap N,\ \text{projection to }x^1..x^k)$ for slices $S$; they are compatible because slices are embedded; $T_qN=D_q$ and the inclusion is an immersion. Uniqueness: integral manifolds are weakly embedded (Thm 19.17, Thm 5.33). $\square$
 > **Proof of the theorem.** For $p\in M$ let $L_p$ be the union of all connected integral manifolds through $p$: by the lemma an integral manifold, clearly maximal. Two maximal ones that meet have a union that is an integral manifold, so they coincide: the $L_p$ partition $M$. If $(U,\varphi)$ is flat, $L_p\cap U$ is a countable union of open subsets of slices (Prop 19.16); if it contained part but not all of a slice $S$, then $L_p\cup S$ would be a connected integral manifold properly containing $L_p$, contradicting maximality; so $L_p\cap U$ is a countable union of **whole slices**. $\square$
 
@@ -129,18 +137,30 @@ So **foliations $\to$ involutive distributions** is easy. The converse needs Fro
 ## 4. Invariance under a diffeomorphism
 <span class="scope-taught">taught</span> *Source: DG30 (Prop 19.23; left as HW10 Q3)* · <span class="scope-extra-book">extra · book</span> *[[John M. Lee - Introduction to Smooth Manifolds.pdf#page=523|Prop 19.23, p. 505]]*
 
-> [!key] Definition and Proposition 19.23 (DG30)
+> [!definition] Definition and Proposition 19.23 (DG30)
 > For a diffeomorphism $\Phi:M\to M$, a distribution $D$ is **$\Phi$-invariant** if $d\Phi_p(D_p)=D_{\Phi(p)}$ for all $p$; a foliation $\mathcal F$ is **$\Phi$-invariant** if $\Phi(L)$ is a leaf for every leaf $L$. **For an involutive $D$ with induced foliation $\mathcal F$: $D$ is $\Phi$-invariant $\iff$ $\mathcal F$ is $\Phi$-invariant.**
-> *Proof (my solution of HW10 Q3).* ($\Rightarrow$) Let $L$ be a leaf. $\Phi(L)$ is a connected immersed submanifold and $T_{\Phi(p)}\Phi(L)=d\Phi_p(T_pL)=d\Phi_p(D_p)=D_{\Phi(p)}$: an **integral manifold**. If $\Phi(L)\subseteq N$ with $N$ a connected integral manifold, then $\Phi^{-1}(N)$ is a connected integral manifold too (because $d\Phi^{-1}(D)=D$, from $d\Phi(D)=D$) and contains $L$, so equals $L$ by maximality: $N=\Phi(L)$. So $\Phi(L)$ is a **maximal** connected integral manifold, i.e. a leaf. ($\Leftarrow$) Let $p\in M$, $L$ its leaf. $\Phi(L)$ is a leaf through $\Phi(p)$, so $D_{\Phi(p)}=T_{\Phi(p)}\Phi(L)=d\Phi_p(T_pL)=d\Phi_p(D_p)$. $\square$
+
+> [!proof] Proof · Definition and Proposition 19.23 (DG30)
+> **1.** *Proof (my solution of HW10 Q3).* ($\Rightarrow$) Let $L$ be a leaf. $\Phi(L)$ is a connected immersed submanifold and $T_{\Phi(p)}\Phi(L)=d\Phi_p(T_pL)=d\Phi_p(D_p)=D_{\Phi(p)}$: an **integral manifold**.
+>
+> **2.** If $\Phi(L)\subseteq N$ with $N$ a connected integral manifold, then $\Phi^{-1}(N)$ is a connected integral manifold too (because $d\Phi^{-1}(D)=D$, from $d\Phi(D)=D$) and contains $L$, so equals $L$ by maximality: $N=\Phi(L)$.
+>
+> **3.** So $\Phi(L)$ is a **maximal** connected integral manifold, i.e. a leaf. ($\Leftarrow$) Let $p\in M$, $L$ its leaf. $\Phi(L)$ is a leaf through $\Phi(p)$, so $D_{\Phi(p)}=T_{\Phi(p)}\Phi(L)=d\Phi_p(T_pL)=d\Phi_p(D_p)$. $\square$
 
 *Example.* $D=\mathrm{span}\{\partial_x\}$ on $\mathbb R^2$ (horizontal lines): $\Phi(x,y)=(2x,y+1)$ is invariant ($d\Phi(\partial_x)=2\partial_x$; horizontal lines go to horizontal lines), the swap $\Psi(x,y)=(y,x)$ is not ($d\Psi(\partial_x)=\partial_y$; lines go to vertical lines).
 
 ## 5. Foliations from submersions
 <span class="scope-taught">taught</span> *Source: HW10 Q5* · <span class="scope-extra-book">extra · book</span> *Lee Problem 19-8 ([[John M. Lee - Introduction to Smooth Manifolds.pdf#page=531|p. 513]])* · <span class="scope-extra-beyond">extra · beyond</span> *the $\mathfrak{so}(2,1)$ example*
 
-> [!key] Level sets of a submersion (HW10 Q5)
+> [!proposition] Level sets of a submersion (HW10 Q5)
 > *Let $F:M\to N$ be a smooth submersion. The connected components of the nonempty fibres $F^{-1}(q)$ form a foliation of $M$ (of dimension $\dim M-\dim N$).*
-> *Proof.* Each fibre is an embedded submanifold (regular level set theorem), its components are connected embedded submanifolds, they are disjoint and cover $M$. **Flat charts:** by the **rank theorem** ([[DM04 The Tangent Bundle and the Rank Theorem]]) around $p$ there are charts $(U,\varphi)$, $(V,\psi)$ with $\psi\circ F\circ\varphi^{-1}(x^1,\dots,x^n)=(x^1,\dots,x^m)$ ($m=\dim N$); shrink $U$ so $\varphi(U)$ is a cube. Then $F^{-1}(q)\cap U$ is the single slice $\{x^1,\dots,x^m=\psi(q)\}$ (or empty), which is connected and so lies in one component of the fibre: that component meets $U$ in this whole slice and no other component meets $U$. So $\varphi$ is flat for the family of components. $\square$
+
+> [!proof] Proof · Level sets of a submersion (HW10 Q5)
+> **1.** Each fibre is an embedded submanifold (regular level set theorem), its components are connected embedded submanifolds, they are disjoint and cover $M$. **Flat charts:** by the **rank theorem** ([[DM04 The Tangent Bundle and the Rank Theorem]]) around $p$ there are charts $(U,\varphi)$, $(V,\psi)$ with $\psi\circ F\circ\varphi^{-1}(x^1,\dots,x^n)=(x^1,\dots,x^m)$ ($m=\dim N$); shrink $U$ so $\varphi(U)$ is a cube.
+>
+> **2.** Then $F^{-1}(q)\cap U$ is the single slice $\{x^1,\dots,x^m=\psi(q)\}$ (or empty), which is connected and so lies in one component of the fibre: that component meets $U$ in this whole slice and no other component meets $U$.
+>
+> **3.** So $\varphi$ is flat for the family of components. $\square$
 
 > [!example] $F=x^2+y^2-z^2$ on $\mathbb R^3\setminus\{0\}$ 🔵 (figure C)
 > $dF=2(x,y,-z)$ vanishes only at $0$, so $F$ is a submersion on $\mathbb R^3\setminus0$. Fibres: $c>0$ one-sheeted hyperboloid (**connected**); $c=0$ the cone minus the origin: **two components** (the nappes $z>0$, $z<0$); $c<0$ the two-sheeted hyperboloid: **two components**, because $z^2=x^2+y^2-c\ge-c>0$ forces $z\ne0$ so $\mathrm{sign}\,z$ separates. These components are the leaves, a 2-dimensional foliation. The distribution $D=\ker dF$ is spanned by $R=y\partial_x-x\partial_y$ (rotation) and the boosts $B_1=z\partial_x+x\partial_z$, $B_2=z\partial_y+y\partial_z$, all with $R(F)=B_1(F)=B_2(F)=0$ and $\det[R,B_1,B_2]=0$ (three fields, rank 2). Their brackets
@@ -150,15 +170,21 @@ So **foliations $\to$ involutive distributions** is easy. The converse needs Fro
 ## 6. Lie subalgebras and Lie subgroups
 <span class="scope-taught">taught</span> *Source: DG30, HW10 Q4* · <span class="scope-extra-book">extra · book</span> *[[John M. Lee - Introduction to Smooth Manifolds.pdf#page=524|Lemma 19.24, Thms 19.25–19.26, p. 506]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=525|p. 507]]*
 
-> [!key] Lemma 19.24 (DG30): the left-invariant distribution of a subalgebra
+> [!theorem] Lemma 19.24 (DG30): the left-invariant distribution of a subalgebra
 > Let $\mathfrak h$ be a Lie subalgebra of $\mathfrak g=\mathrm{Lie}(G)$ and $D_g=\{X_g:X\in\mathfrak h\}\subseteq T_gG$. Then $D$ is a **left-invariant involutive distribution**.
-> *Proof.* $D_g=d(L_g)_e(\mathfrak h_e)$, so all $D_g$ have the same dimension $k=\dim\mathfrak h$ and $dL_h(D_g)=D_{hg}$ (left-invariance). A basis $X_1,\dots,X_k$ of $\mathfrak h$ is a **global smooth frame** for $D$, so $D$ is smooth. $[X_i,X_j]\in\mathfrak h$ ($\mathfrak h$ a subalgebra), so by the frame criterion (Lemma 19.4, DM16 §2) $D$ is involutive. $\square$
 
-> [!key] Theorem 19.25 (DG30): Lie subgroups are weakly embedded
+> [!proof] Proof of Lemma 19.24
+> $D_g=d(L_g)_e(\mathfrak h_e)$, so all $D_g$ have the same dimension $k=\dim\mathfrak h$ and $dL_h(D_g)=D_{hg}$ (left-invariance). A basis $X_1,\dots,X_k$ of $\mathfrak h$ is a **global smooth frame** for $D$, so $D$ is smooth. $[X_i,X_j]\in\mathfrak h$ ($\mathfrak h$ a subalgebra), so by the frame criterion (Lemma 19.4, DM16 §2) $D$ is involutive. $\square$
+
+> [!theorem] Theorem 19.25 (DG30): Lie subgroups are weakly embedded
 > Every Lie subgroup $H\le G$ is an integral manifold of an involutive distribution, hence (Thm 19.17) **weakly embedded**.
-> *Proof.* $\mathrm{Lie}(H)\cong\mathfrak h:=d\iota_e(\mathrm{Lie}(H))\subseteq\mathfrak g$ is a subalgebra; let $D$ be its left-invariant distribution (Lemma 19.24). For $h\in H$, $T_hH=dL_h(T_eH)=D_h$, so $H$ is an integral manifold of $D$. $\square$
 
-> [!key] Theorem 19.26 (DG30; HW10 Q4): the Lie subgroup of a Lie subalgebra
+> [!proof] Proof of Theorem 19.25
+> **1.** $\mathrm{Lie}(H)\cong\mathfrak h:=d\iota_e(\mathrm{Lie}(H))\subseteq\mathfrak g$ is a subalgebra; let $D$ be its left-invariant distribution (Lemma 19.24).
+>
+> **2.** For $h\in H$, $T_hH=dL_h(T_eH)=D_h$, so $H$ is an integral manifold of $D$. $\square$
+
+> [!theorem] Theorem 19.26 (DG30; HW10 Q4): the Lie subgroup of a Lie subalgebra
 > *If $\mathfrak h$ is a Lie subalgebra of $\mathfrak g=\mathrm{Lie}(G)$, there is a **unique connected Lie subgroup** $H\le G$ with $\mathrm{Lie}(H)=\mathfrak h$.*
 > **Existence.** Let $D$ be as in Lemma 19.24, $\mathcal F$ the foliation it induces (global Frobenius), $\mathcal F_g$ the leaf through $g$, $H=\mathcal F_e$. Since $D$ is left-invariant, each $L_g$ is $d$-invariant, so by Prop 19.23 **left translations carry leaves to leaves**: $L_g(\mathcal F_{g'})=\mathcal F_{gg'}$.
 > *$H$ is a subgroup.* For $h,h'\in H$: $hh'=L_h(h')\in L_h(\mathcal F_e)=\mathcal F_h=H$. And $h^{-1}=h^{-1}e\in L_{h^{-1}}(\mathcal F_h)=\mathcal F_{h^{-1}h}=\mathcal F_e=H$. *$H$ is a Lie group.* $(h,h')\mapsto hh'^{-1}$ is smooth $H\times H\to G$ (restriction of a smooth map to a submanifold); $H\times H$ lands in $H$, and since $H$ is an integral manifold of an involutive distribution, it is **weakly embedded** (Thm 19.17), so the map is smooth into $H$. *The Lie algebra:* $T_eH=D_e=\{X_e:X\in\mathfrak h\}$, i.e. $\mathrm{Lie}(H)=\mathfrak h$.
@@ -173,8 +199,8 @@ So **foliations $\to$ involutive distributions** is easy. The converse needs Fro
 
 The lectures of 26–30 Oct are **consistent with, and add no new content to**, DM14–DM15: Prop 20.10 and Cor 20.11 (**Trotter**, DM14 §3), naturality $\Phi\circ\exp_G=\exp_H\circ\Phi_*$ (DM14, Prop 20.8(g)), and the proof of the **Closed Subgroup Theorem** (DM15 §1: $\mathfrak h=\{X:\exp tX\in H\ \forall t\}$ is a subspace by Trotter; the *Claim* $\exp(U\cap\mathfrak h)=\exp U\cap H$ by the sequence argument with $\Phi(x,y)=\exp x\exp y$ on $\mathfrak h\oplus\mathfrak b$; slice charts by left translation; and the converse via $V^{-1}V\subseteq W$). What DG28 adds is the following use of weak embeddedness.
 
-> [!key] Proposition (DG28): $\mathrm{Lie}(H)=\{X\in\mathfrak g:\exp tX\in H\ \forall t\}$ for a Lie subgroup $H$
-> *Proof.* ($\subseteq$) For $X\in\mathfrak h=\mathrm{Lie}(H)$, $t\mapsto\exp_H(tX)$ is the one-parameter subgroup of $H$ generated by $X$, and its image under the inclusion is $\exp_G(tX)$ (naturality). ($\supseteq$) If $\exp(tX)\in H$ for all $t$, then $\gamma(t)=\exp(tX)$ is a smooth map $\mathbb R\to G$ with image in $H$. **Because $H$ is weakly embedded** (Thm 19.25), $\gamma:\mathbb R\to H$ is smooth; it is a homomorphism, so a one-parameter subgroup of $H$ with $\gamma'(0)=X\in T_eH$. $\square$ (DM15 quoted the same statement as Prop 20.9.)
+> [!proof] Proof · Proposition (DG28): $\mathrm{Lie}(H)=\{X\in\mathfrak g:\exp tX\in H\ \forall t\}$ for a Lie subgroup $H$
+> ($\subseteq$) For $X\in\mathfrak h=\mathrm{Lie}(H)$, $t\mapsto\exp_H(tX)$ is the one-parameter subgroup of $H$ generated by $X$, and its image under the inclusion is $\exp_G(tX)$ (naturality). ($\supseteq$) If $\exp(tX)\in H$ for all $t$, then $\gamma(t)=\exp(tX)$ is a smooth map $\mathbb R\to G$ with image in $H$. **Because $H$ is weakly embedded** (Thm 19.25), $\gamma:\mathbb R\to H$ is smooth; it is a homomorphism, so a one-parameter subgroup of $H$ with $\gamma'(0)=X\in T_eH$. $\square$ (DM15 quoted the same statement as Prop 20.9.)
 > *Example, the dense line:* $H=\{(s,\sqrt2s)\}\subseteq T^2$, $X=(a,b)$. $H+\mathbb Z^2=\{(u,v):v-\sqrt2u\in\mathbb Z+\sqrt2\mathbb Z\}$; $\exp tX\in H$ for all $t$ means $(b-\sqrt2a)t\in\mathbb Z+\sqrt2\mathbb Z$ for all $t$; the set is **countable**, a continuous function of $t$ into it is constant, so $b=\sqrt2a$: $\{X:\exp tX\in H\}=\mathrm{span}(1,\sqrt2)=\mathfrak h$. (Without weak embeddedness this last step of the proof would fail.)
 
 ## 8. HW10, solved
@@ -235,7 +261,7 @@ The lectures of 26–30 Oct are **consistent with, and add no new content to**, 
 9. **Unique connected subgroup.** Prove Thm 19.26 uniqueness; where is "connected" used?
 10. **HW10 Q1.** Why is "connected" needed? Give the counterexample.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. §1; $\beta^{-1}G$ jumps from $4.7114$ to $-1.5698$ (jump $2\pi$) around $t=3\pi/2$ for the interval $(-\pi/2,3\pi/2)$.
 > 2. $F^{k+1},\dots,F^n$ take values in the countable set of slice labels met by $H$ (Prop 19.16); $B$ connected ⇒ constant; then $F(B)\subseteq$ one slice $S$, $S\cap H$ open in $H$ and embedded in $M$, so $F:B\to S\cap H$ is smooth (embedded case), hence into $H$.
 > 3. (a) yes (circles, Lee 19.18(c) in dimension 2); (b) yes (rays, Lee 19.18(b)); (c) yes: the lines $y=c$ with $c\ne0$ and the two open half-lines of $y=0$ (the line $y=0$ minus the origin has two components), with flat charts given by small squares not containing the origin.

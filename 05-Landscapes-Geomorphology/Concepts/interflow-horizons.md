@@ -20,7 +20,7 @@ tags: [subject/landscapes, type/concept, taught, src/slides, status/draft]
 
 ![[dec_021.jpg|360]] ![[dec_022.jpg|360]] ![[dec_023.jpg|360]]
 
-> [!key] Key facts
+> [!result] Key facts
 > - Origins of boles: (a) palaeosols formed by weathering of the flow top below; (b) ash-fall deposits (slide 21).
 > - Examples: red bole, green bole, silty clayey horizon with pencil joints between the Poladpur and Ambenali formations (slides 22–23).
 > - They are the soft layers of the trap staircase and the seepage horizons of the plateaus.

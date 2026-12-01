@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Bayesian Smoking and Lung Cancer Updating
 
-Inverting conditional probability using Bayes' theorem when the likelihood ratio (relative risk) between two complementary hypotheses and the base rate are known.
+> [!result] Source note
+> Inverting conditional probability using Bayes' theorem when the likelihood ratio (relative risk) between two complementary hypotheses and the base rate are known.
 
 $$P[B \mid A] = 23 P[B \mid A^c]$$
 

@@ -12,12 +12,12 @@ tags: [subject/group-theory, type/concept, status/draft]
 > [!info] Source
 > written up in [[GT10 Symmetry Representations and Characters]].
 
-> [!intuition] In one picture
-> A homomorphism $\rho:G\to GL(V)$; reducible if there is an invariant subspace.
-
-> [!key] Key facts
+> [!result] Key facts
 > - Maschke: representations of finite groups decompose into irreps.
 > - Basis functions (orbitals, displacements) give representations.
+
+> [!intuition] In one picture
+> A homomorphism $\rho:G\to GL(V)$; reducible if there is an invariant subspace.
 
 Used in: [[GT10 Symmetry Representations and Characters]]. Related: [[Character of a Representation]] · [[Irreducible Representation]].
 

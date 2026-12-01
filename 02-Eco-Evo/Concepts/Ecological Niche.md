@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the n-dimensional hypervolume with the 1-D, 2-D, 3-D examples, and the two definitions (population-persistence; resource-utilisation) from Schoener ([[04-Competition_25-Aug_2026.pdf#page=19|slide 19]])
 
+> [!definition] Definition
+> G. E. Hutchinson's **niche** is an $n$-dimensional hypervolume of environmental conditions and resources. Schoener distinguishes the **population-persistence niche** (the conditions under which a population has positive growth; Hutchinson) from the **resource-utilisation niche** (how members actually use resources; MacArthur, Levins). Typical axes: habitat, food type and size, time of day or year.
+
 > [!intuition] In one picture
 > A niche is not a place but a list of conditions and resources a species needs: temperature, salinity, food size, time of day. With enough axes it is a shape in n-dimensional space.
-
-> [!key] Definition
-> G. E. Hutchinson's **niche** is an $n$-dimensional hypervolume of environmental conditions and resources. Schoener distinguishes the **population-persistence niche** (the conditions under which a population has positive growth; Hutchinson) from the **resource-utilisation niche** (how members actually use resources; MacArthur, Levins). Typical axes: habitat, food type and size, time of day or year.
 
 ## Two definitions, fundamental versus realised
 Hutchinson's niche is a hypervolume in the space of environmental variables and resources. The **fundamental niche** is where a species could persist in the absence of competitors and enemies; the **realised niche** is the part it actually occupies. Schoener's two senses (slides 20–21): the *population-persistence niche* (conditions with positive growth: $\lambda>1$) and the *resource-utilisation niche* (what individuals do, with axes habitat, food and time).

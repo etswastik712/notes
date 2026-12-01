@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Runaway Ice-Albedo Instability
 
-A climate instability threshold occurring when ice sheets advance equatorward past approximately 30° latitude, causing solar reflection to outpace infrared cooling and driving irreversible runaway glaciation down to the equator.
+> [!result] Source note
+> A climate instability threshold occurring when ice sheets advance equatorward past approximately 30° latitude, causing solar reflection to outpace infrared cooling and driving irreversible runaway glaciation down to the equator.
 
 ## Links
 - special-case-of:: [[zettel/ice-albedo-feedback]] — Represents the non-linear bifurcation limit where positive ice-albedo feedback overcomes stabilizing negative radiative feedbacks

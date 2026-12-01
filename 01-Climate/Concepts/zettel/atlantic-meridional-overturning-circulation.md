@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Atlantic Meridional Overturning Circulation
 
-A large-scale ocean circulation pattern in the Atlantic that functions as a global conveyor belt for heat, driven by the sinking of cold, saline water in high northern latitudes.
+> [!result] Source note
+> A large-scale ocean circulation pattern in the Atlantic that functions as a global conveyor belt for heat, driven by the sinking of cold, saline water in high northern latitudes.
 
 ## Links
 - used-in:: [[zettel/atmospheric-energy-transport]] — The AMOC transports excess absorbed solar heat northward from the Southern and tropical oceans to the North Atlantic

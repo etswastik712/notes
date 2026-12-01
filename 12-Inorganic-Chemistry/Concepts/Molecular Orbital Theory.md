@@ -15,11 +15,11 @@ tags: [subject/chemistry, type/concept, taught, src/slides, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[chem pre-ms .pdf#page=27|slides 27–52]].
 
+> [!definition] Definition and key results
+> Molecular orbitals are linear combinations of atomic orbitals, $\psi=\sum c_i\chi_i$; $N$ AOs give $N$ MOs; in-phase combinations are bonding, out-of-phase antibonding; electrons fill by the Aufbau, Pauli and Hund rules.
+
 > [!intuition] In one picture
 > Treat the molecule as one object with its own orbitals, built as waves from the atomic orbitals, and fill them from the bottom.
-
-> [!key] Definition and key results
-> Molecular orbitals are linear combinations of atomic orbitals, $\psi=\sum c_i\chi_i$; $N$ AOs give $N$ MOs; in-phase combinations are bonding, out-of-phase antibonding; electrons fill by the Aufbau, Pauli and Hund rules.
 
 It explains what valence bond theory cannot: paramagnetism of $\mathrm{O_2}$, photoelectron spectra, hypervalence without $d$ orbitals ([[12-Inorganic-Chemistry/Concepts/Hypervalence|Hypervalence]]), and delocalisation in solids (bands). It is the variational method of [[QM06 The Oscillator Toolbox]] applied to a molecular potential.
 

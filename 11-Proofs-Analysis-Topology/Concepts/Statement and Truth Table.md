@@ -15,11 +15,11 @@ tags: [subject/analysis, type/concept, taught, src/lecture-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[Assignment-prems_merged.pdf#page=7|Assignment 1]].
 
+> [!definition] Definition
+> A **statement** is a sentence that is true or false, not both. Connectives $\neg,\wedge,\vee,\Rightarrow,\Leftrightarrow$ have fixed tables; with $n$ variables a truth table has $2^n$ rows. $\vee$ is inclusive; $P\Rightarrow Q$ is false only for ($P$ true, $Q$ false).
+
 > [!intuition] In one picture
 > A statement is true or false; a truth table lists the truth value of a compound under every assignment.
-
-> [!key] Definition
-> A **statement** is a sentence that is true or false, not both. Connectives $\neg,\wedge,\vee,\Rightarrow,\Leftrightarrow$ have fixed tables; with $n$ variables a truth table has $2^n$ rows. $\vee$ is inclusive; $P\Rightarrow Q$ is false only for ($P$ true, $Q$ false).
 
 $x>0$ is a predicate, not a statement, until $x$ is given a value or quantified. The $2^{2^n}$ truth functions of $n$ variables are $4,16,256,65536$; $\{\neg,\wedge\}$ generates all 16 two-variable ones.
 

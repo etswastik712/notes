@@ -42,7 +42,7 @@ flowchart LR
 ## River networks and discharge
 
 
-> [!key] Definition: Drainage basin, discharge, drainage density
+> [!definition] Definition: Drainage basin, discharge, drainage density
 > A *drainage basin* is the area draining to a point (Chapter 3, §3.4). *Discharge* $Q$ (m$^3$s$^{-1}$) is the volume of water crossing a channel cross-section per time. In a basin of area $A$ receiving precipitation $P$ (m yr$^{-1}$) with a fraction $r$ (runoff ratio) reaching the channel (the rest evaporating or infiltrating to deep groundwater), at steady state
 >
 >
@@ -54,15 +54,19 @@ flowchart LR
 > *Drainage density* $D_d=$ total channel length / basin area (km$^{-1}$): high where rock is impermeable or rainfall intense (badlands, $D_d\sim10$–$100$ km$^{-1}$), low on permeable or vegetated terrain ($D_d\sim1$ km$^{-1}$).
 
 
-> [!derivation] 🔵 Extra (not derived in the slides): Hack's law and basin geometry (EXTRA, empirical)
-> Channel length $L$ and drainage area $A$ satisfy the empirical relation $L=cA^{h}$ with $h\approx0.6$ (quoted, Hack 1957). Since $A\sim L\times(\text{basin width})$, this implies basin width grows as $L^{1/h-1}=L^{0.67}$: basins are not self-similar but become relatively narrower as they lengthen.
+> [!derivation] Derivation · 🔵 Extra (not derived in the slides): Hack's law and basin geometry (EXTRA, empirical)
+> **1.** Channel length $L$ and drainage area $A$ satisfy the empirical relation $L=cA^{h}$ with $h\approx0.6$ (quoted, Hack 1957).
+>
+> **2.** Since $A\sim L\times(\text{basin width})$, this implies basin width grows as $L^{1/h-1}=L^{0.67}$: basins are not self-similar but become relatively narrower as they lengthen.
 
 
 ## Stream power and bedrock incision
 
 
-> [!derivation] 🟢 In the slides: DERIVATION (SYLLABUS): the stream-power incision law
-> A channel of width $W$ carries discharge $Q$ at depth-averaged velocity $\bar u$ and slope $S=-\partial_xz$. The rate of loss of potential energy per unit channel length per time (the power available to do work on the bed and banks) is the weight flux times the drop in height per length:
+> [!derivation] Derivation · 🟢 In the slides: DERIVATION (SYLLABUS): the stream-power incision law
+> **1.** A channel of width $W$ carries discharge $Q$ at depth-averaged velocity $\bar u$ and slope $S=-\partial_xz$.
+>
+> **2.** The rate of loss of potential energy per unit channel length per time (the power available to do work on the bed and banks) is the weight flux times the drop in height per length:
 >
 >
 > $$
@@ -81,24 +85,24 @@ flowchart LR
 > using $Q\propto A$ (via $Q=rPA$) in place of $\omega$, with $K$ an erodibility coefficient (depends on rock strength, climate, sediment tools) and $m,n$ related to the basic physical exponents (for $\omega\propto Q S$ and $Q\propto A$: $m/n\approx0.5$ is commonly found and used, consistent with $Q\propto A^{1}$, hydraulic geometry $W\propto Q^{0.5}$, and $\omega\propto Q S/W\propto A^{0.5}S$).
 
 
-> [!derivation] 🔵 Extra (not derived in the slides): Steady-state (equilibrium) river long-profile and channel concavity
-> In steady state with uniform rock uplift $U$, erosion balances uplift, $\mathcal{E}=U$, so by (30), $KA^mS^n=U$, giving
+> [!derivation] Derivation · 🔵 Extra (not derived in the slides): Steady-state (equilibrium) river long-profile and channel concavity
+> **1.** In steady state with uniform rock uplift $U$, erosion balances uplift, $\mathcal{E}=U$, so by (30), $KA^mS^n=U$, giving
 >
 >
 > $$
 > S=\Big(\frac UK\Big)^{1/n}A^{-m/n}\equiv k_sA^{-\theta},\qquad\theta=\frac mn\ \ (\text{the channel concavity index}). \tag{31}
 > $$
 >
+> **2.** This is the empirically ubiquitous “slope–area” scaling of bedrock rivers (log–log plots of channel slope against drainage area fall on straight lines of slope $-\theta$, $\theta\approx0.4$–$0.6$ typically).
 >
-> This is the empirically ubiquitous “slope–area” scaling of bedrock rivers (log–log plots of channel slope against drainage area fall on straight lines of slope $-\theta$, $\theta\approx0.4$–$0.6$ typically). Since $-\mathrm{d} z/\mathrm{d} x=S=k_sA^{-\theta}$, and treating $A(x)$ as known from the network (often approximated as $A\propto x^{h}$, $h\approx1.5$–$2$ for a simple basin), the river profile is obtained by direct integration:
+> **3.** Since $-\mathrm{d} z/\mathrm{d} x=S=k_sA^{-\theta}$, and treating $A(x)$ as known from the network (often approximated as $A\propto x^{h}$, $h\approx1.5$–$2$ for a simple basin), the river profile is obtained by direct integration:
 >
 >
 > $$
 > z(x)=z(L)+\int_x^Lk_sA(x')^{-\theta} \mathrm{d} x' .
 > $$
 >
->
-> For $A\propto x^{h}$: $z(x)-z(L)=\dfrac{k_s'}{1-h\theta}\big[L^{1-h\theta}-x^{1-h\theta}\big]$ (for $h\theta\ne1$): a concave-up profile (steep near the source where $A$ is small, gentle near the mouth where $A$ is large), matching the familiar shape of real rivers, steeper for larger $\theta$.
+> **4.** For $A\propto x^{h}$: $z(x)-z(L)=\dfrac{k_s'}{1-h\theta}\big[L^{1-h\theta}-x^{1-h\theta}\big]$ (for $h\theta\ne1$): a concave-up profile (steep near the source where $A$ is small, gentle near the mouth where $A$ is large), matching the familiar shape of real rivers, steeper for larger $\theta$.
 
 
 ![[ls_fig32.png]]
@@ -113,7 +117,7 @@ flowchart LR
 > [!intuition] Context: why the exponent ratio $m/n$ is the number to know
 > A&A (ch. 13, [[geomorphology-the-mechanics-and-chemistry-of-landscapes-9780521519786-0521519780_compress.pdf#page=455|PDF p.455]]) call $\theta=m/n$ the **concavity index** "as it dictates the rapidity with which the slope changes as area increases". The *absolute* values of $m$ and $n$ matter for transient behaviour, but the steady-state slope–area relation involves only the ratio. Observed values $\theta\approx0.4$–$0.6$ are remarkably uniform across climates and rock types, which is why $\theta\approx0.5$ is the default.
 
-> [!derivation] 🔵 Extra (computed): numbers for a bedrock river, and its response time
+> [!derivation] Derivation · 🔵 Extra (computed): numbers for a bedrock river, and its response time
 > Take $m=0.5$, $n=1$ (so $\theta=0.5$), uplift $U=0.5$ mm/yr and erodibility $K=5\times10^{-6}\ \mathrm{yr^{-1}}$ (with $A$ in m²). The steady-state slope $S=(U/K)A^{-\theta}=100\,A^{-0.5}$ gives
 > | drainage area | $S$ | knickpoint celerity $c=KA^m$ |
 > |---|---|---|
@@ -126,24 +130,30 @@ flowchart LR
 ## Knickpoints and transient response
 
 
-> [!derivation] 🔵 Extra (not derived in the slides): DERIVATION (SYLLABUS): knickpoint migration as a kinematic wave
-> Take $n=1$ in (30): $\mathcal{E}=KA^m (-\partial_xz)$. The elevation equation (with uplift $U$) is
+> [!derivation] Derivation · 🔵 Extra (not derived in the slides): DERIVATION (SYLLABUS): knickpoint migration as a kinematic wave
+> **1.** Take $n=1$ in (30): $\mathcal{E}=KA^m (-\partial_xz)$. The elevation equation (with uplift $U$) is
 >
 >
 > $$
 > \partial_tz=U-KA^m (-\partial_xz)=U+KA(x)^m \partial_xz .
 > $$
 >
+> **2.** This is a first-order wave equation (unlike hillslope diffusion, which is second order).
 >
-> This is a first-order wave equation (unlike hillslope diffusion, which is second order). With $x$ increasing downstream and $c=KA^m$, it reads $\partial_tz-c\,\partial_xz=U$, whose solutions without uplift are functions of $x+ct$: any feature in the profile moves toward *smaller* $x$, i.e. **upstream**, even though the water flows downstream. Why upstream: the erosion rate at a point depends on the slope *there*. The steep face of a step erodes fastest, and the gentle reach just above it barely erodes, so the face eats back into the reach above, as a waterfall retreats. The step travels at the local *celerity*
+> **3.** With $x$ increasing downstream and $c=KA^m$, it reads $\partial_tz-c\,\partial_xz=U$, whose solutions without uplift are functions of $x+ct$: any feature in the profile moves toward *smaller* $x$, i.e. **upstream**, even though the water flows downstream. Why upstream: the erosion rate at a point depends on the slope *there*.
+>
+> **4.** The steep face of a step erodes fastest, and the gentle reach just above it barely erodes, so the face eats back into the reach above, as a waterfall retreats.
+>
+> **5.** The step travels at the local *celerity*
 >
 >
 > $$
 > c(x)=K A(x)^m .
 > $$
 >
+> **6.** A sudden change in base level (a fault offset, a sea-level fall, a change in $K$ or $U$) launches a **knickpoint** — a step or slope break in the profile — that migrates upstream at speed $c(x)$, *without diffusing*: it stays sharp (advection, not diffusion, in contrast to the hillslope case).
 >
-> A sudden change in base level (a fault offset, a sea-level fall, a change in $K$ or $U$) launches a **knickpoint** — a step or slope break in the profile — that migrates upstream at speed $c(x)$, *without diffusing*: it stays sharp (advection, not diffusion, in contrast to the hillslope case). Since $c\propto A^m$ and $A$ typically decreases upstream, the knickpoint slows as it migrates into smaller tributaries, and can stall or split at tributary junctions. Travel time from the mouth to a point $x_0$: $t=\int_0^{x_0}\mathrm{d} x/c(x)$.
+> **7.** Since $c\propto A^m$ and $A$ typically decreases upstream, the knickpoint slows as it migrates into smaller tributaries, and can stall or split at tributary junctions. Travel time from the mouth to a point $x_0$: $t=\int_0^{x_0}\mathrm{d} x/c(x)$.
 
 
 > [!example] 🧮 Worked example: Time for a knickpoint to cross a basin
@@ -157,12 +167,12 @@ flowchart LR
 ## Alluvial rivers: bed and banks in equilibrium
 
 
-> [!key] Definition: Bedrock versus alluvial channels
+> [!definition] Definition: Bedrock versus alluvial channels
 > A *bedrock* channel flows directly on rock (Ch. 16, §1–§4 above). An *alluvial* channel flows over its own sediment (alluvium); its slope and geometry adjust so that the channel can just transport the sediment supplied to it (“grade”), rather than being set by rock erodibility.
 
 
-> [!derivation] 🔵 Extra (not derived in the slides): DERIVATION (SYLLABUS): threshold of sediment motion (Shields criterion)
-> A grain of diameter $D$ and density $\rho_s$ resting on the bed is dislodged when the fluid drag exceeds a fraction of its submerged weight. Drag force $\sim C_d \rho_wu_*^2 D^2$ ($u_*=\sqrt{\tau_b/\rho_w}$, the shear velocity, with $\tau_b$ the bed shear stress); submerged weight $\sim(\rho_s-\rho_w)g D^3$. Motion begins when these are comparable:
+> [!derivation] Derivation · 🔵 Extra (not derived in the slides): DERIVATION (SYLLABUS): threshold of sediment motion (Shields criterion)
+> **1.** A grain of diameter $D$ and density $\rho_s$ resting on the bed is dislodged when the fluid drag exceeds a fraction of its submerged weight. Drag force $\sim C_d \rho_wu_*^2 D^2$ ($u_*=\sqrt{\tau_b/\rho_w}$, the shear velocity, with $\tau_b$ the bed shear stress); submerged weight $\sim(\rho_s-\rho_w)g D^3$. Motion begins when these are comparable:
 >
 >
 > $$
@@ -170,7 +180,9 @@ flowchart LR
 > $$
 >
 >
-> the dimensionless *Shields number*; experiments give $\tau_{*c}\approx0.03$–$0.06$ for coarse, turbulent-flow conditions (quoted). With $\tau_b=\rho_wghS$ (depth $h$, slope $S$, wide-channel hydrostatic approximation), the critical condition becomes $\rho_wghS=\tau_{*c}(\rho_s-\rho_w)gD$, i.e. the depth (or discharge) needed to move a given grain size increases with $D$ and decreases with $S$: steep mountain streams move coarse gravel; low-gradient rivers carry only sand and finer.
+> the dimensionless *Shields number*; experiments give $\tau_{*c}\approx0.03$–$0.06$ for coarse, turbulent-flow conditions (quoted).
+>
+> **2.** With $\tau_b=\rho_wghS$ (depth $h$, slope $S$, wide-channel hydrostatic approximation), the critical condition becomes $\rho_wghS=\tau_{*c}(\rho_s-\rho_w)gD$, i.e. the depth (or discharge) needed to move a given grain size increases with $D$ and decreases with $S$: steep mountain streams move coarse gravel; low-gradient rivers carry only sand and finer.
 
 
 | Channel pattern | Typical setting | Mechanism (qualitative) |
@@ -188,7 +200,7 @@ flowchart LR
 
 
 <!-- ls-depth:LS16:2 -->
-> [!derivation] 🔵 Extra (computed): the Shields threshold in real units
+> [!derivation] Derivation · 🔵 Extra (computed): the Shields threshold in real units
 > With $\tau_c=\tau_{*c}(\rho_s-\rho)gD$, $\tau_{*c}=0.045$, $\rho_s=2650$ (`scripts/ls_depth_numbers.py`):
 > | grain size | $\tau_c$ | flow depth needed at $S=0.01$ | at $S=0.001$ |
 > |---|---|---|---|
@@ -214,16 +226,15 @@ flowchart LR
 ## Base level, knickpoints and long-term grade
 
 
-> [!derivation] 🟢 In the slides: DERIVATION (SYLLABUS): equilibrium (graded) longitudinal profile of an alluvial river
-> An alluvial channel adjusts its slope to transport, without net aggradation or degradation, the sediment load $Q_s$ supplied from upstream, given the water discharge $Q$. A minimal transport law (analogous to the stream-power incision law, but for *transport capacity* rather than *detachment)* is $Q_c=K_tQ^{m'}S^{n'}$ (transport capacity). Steady state (grade) requires $Q_s=Q_c$ everywhere: given $Q_s(x)$ and $Q(x)$ (both usually increasing downstream as tributaries join), the required slope is
+> [!derivation] Derivation · 🟢 In the slides: DERIVATION (SYLLABUS): equilibrium (graded) longitudinal profile of an alluvial river
+> **1.** An alluvial channel adjusts its slope to transport, without net aggradation or degradation, the sediment load $Q_s$ supplied from upstream, given the water discharge $Q$. A minimal transport law (analogous to the stream-power incision law, but for *transport capacity* rather than *detachment)* is $Q_c=K_tQ^{m'}S^{n'}$ (transport capacity). Steady state (grade) requires $Q_s=Q_c$ everywhere: given $Q_s(x)$ and $Q(x)$ (both usually increasing downstream as tributaries join), the required slope is
 >
 >
 > $$
 > S(x)=\Big(\frac{Q_s(x)}{K_tQ(x)^{m'}}\Big)^{1/n'} .
 > $$
 >
->
-> If $Q_s$ is roughly constant (no tributary sediment input) while $Q$ grows downstream (more tributaries), $S$ decreases downstream even without any change in $K_t$: this is the basic reason alluvial rivers, like bedrock ones, have concave-up long profiles. A change in $Q_s/Q$ (e.g. damming removes sediment supply downstream, or land-use change increases it) shifts the graded slope and drives a new phase of incision or aggradation until grade is re-established – the alluvial analogue of the knickpoint response above.
+> **2.** If $Q_s$ is roughly constant (no tributary sediment input) while $Q$ grows downstream (more tributaries), $S$ decreases downstream even without any change in $K_t$: this is the basic reason alluvial rivers, like bedrock ones, have concave-up long profiles. A change in $Q_s/Q$ (e.g. damming removes sediment supply downstream, or land-use change increases it) shifts the graded slope and drives a new phase of incision or aggradation until grade is re-established – the alluvial analogue of the knickpoint response above.
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: Bedrock rivers: steady profile, slope–area scaling and the knickpoint wave

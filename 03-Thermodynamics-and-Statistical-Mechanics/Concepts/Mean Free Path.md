@@ -15,11 +15,11 @@ tags: [subject/thermo, type/concept, extra/book, extra/beyond, src/lecture-notes
 > [!syllabus] In the syllabus vs extra
 > 🟡 **extra · book:** `KTG_Chapter.pdf` §1.7. · 🔵 **extra · beyond:** numbers for air.
 
+> [!definition] Definition
+> $\lambda=1/(\sqrt2\,n\sigma)=k_BT/(\sqrt2\pi d^2P)$, $\sigma=\pi d^2$; collision rate $\langle v\rangle/\lambda$.
+
 > [!intuition] In one picture
 > How far a molecule typically flies before bumping into another.
-
-> [!key] Definition
-> $\lambda=1/(\sqrt2\,n\sigma)=k_BT/(\sqrt2\pi d^2P)$, $\sigma=\pi d^2$; collision rate $\langle v\rangle/\lambda$.
 
 ## Numbers ($d=3.7$ Å)
 Air, 1 atm, 300 K: $\lambda=67$ nm ($\approx180\,d$), rate $7.1\times10^9$ s$^{-1}$; at 10 km: $191$ nm; at 1 Pa: $6.8$ mm. Graham effusion: rates $\propto1/\sqrt m$.

@@ -15,11 +15,11 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[ilovepdf_merged-1.pdf#page=12|class notes 13 Aug]].
 
+> [!definition] Definition
+> $P[E\mid F]=\dfrac{P[E\cap F]}{P[F]}$ for $P[F]>0$. For fixed $F$, $A\mapsto P[A\mid F]$ satisfies the three [[Axioms of Probability]].
+
 > [!intuition] In one picture
 > Learn that $F$ happened and shrink the world to $F$; the conditional probability of $E$ is the share of $F$ that lies in $E$.
-
-> [!key] Definition
-> $P[E\mid F]=\dfrac{P[E\cap F]}{P[F]}$ for $P[F]>0$. For fixed $F$, $A\mapsto P[A\mid F]$ satisfies the three [[Axioms of Probability]].
 
 ## Reduced sample space
 With equally likely outcomes, $P[E\mid F]=|E\cap F|/|F|$. North and South hold 8 spades; East has 3 of the remaining 5 in the other 26 cards: $\frac{\binom53\binom{21}{10}}{\binom{26}{13}}=0.339$.

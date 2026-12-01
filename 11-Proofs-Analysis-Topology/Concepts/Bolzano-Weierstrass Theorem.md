@@ -15,11 +15,11 @@ tags: [subject/analysis, type/concept, extra/book, src/ai-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟡 **extra · book:** [[proofs-prems-topo.pdf#page=71|AI notes ch. 16.2]].
 
+> [!theorem] Theorem · Bolzano-Weierstrass Theorem
+> Every bounded real sequence has a convergent subsequence. Proof: every sequence has a monotone subsequence (peaks argument), which is bounded, hence converges.
+
 > [!intuition] In one picture
 > Infinitely many points in a bounded region must pile up somewhere.
-
-> [!key] Definition
-> Every bounded real sequence has a convergent subsequence. Proof: every sequence has a monotone subsequence (peaks argument), which is bounded, hence converges.
 
 $(-1)^n(1+\frac1n)$ has subsequences with limits $+1$ and $-1$; $\sin n$ has subsequences converging to every point of $[-1,1]$. It implies Cauchy completeness and is the sequential form of compactness of $[a,b]$.
 

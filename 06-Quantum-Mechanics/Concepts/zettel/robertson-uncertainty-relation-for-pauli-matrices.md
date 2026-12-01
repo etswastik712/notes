@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Robertson Uncertainty Relation for Pauli Matrices
 
-The explicit verification of the commutator uncertainty relation Delta X Delta Y >= (1/2)|<[X, Y]>| for two-level systems, saturating the inequality in eigenstates of the commutator operator Z while yielding a trivial lower bound of zero in eigenstates of X.
+> [!result] Source note
+> The explicit verification of the commutator uncertainty relation Delta X Delta Y >= (1/2)|<[X, Y]>| for two-level systems, saturating the inequality in eigenstates of the commutator operator Z while yielding a trivial lower bound of zero in eigenstates of X.
 
 $$[X, Y] = 2iZ$$
 

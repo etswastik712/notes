@@ -20,11 +20,11 @@ tags: [subject/thermo, type/concept, extra/book, extra/beyond, src/lecture-notes
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** pointer in [[97dcd8dee3d3301cd7c27745b17b10b5_MIT8_333F13_Lec4.pdf#page=5|MIT L4 §I.J]]. · 🟡 **extra · book:** `Thermo_StatMech_Notes.pdf` §3–4.
 
+> [!definition] Definition
+> $S=k_B\ln\Omega(E,V,N)$ (or $k_B\ln g$ for $g$ degenerate states). Equal a priori probability of accessible microstates; $1/T=\partial S/\partial E$.
+
 > [!intuition] In one picture
 > Entropy is the logarithm of the number of microscopic ways to realise the macroscopic state.
-
-> [!key] Definition
-> $S=k_B\ln\Omega(E,V,N)$ (or $k_B\ln g$ for $g$ degenerate states). Equal a priori probability of accessible microstates; $1/T=\partial S/\partial E$.
 
 ## Check
 Free expansion $V\to2V$: $\Omega\to2^N\Omega$, $\Delta S=Nk_B\ln2=5.763$ J K$^{-1}$ (same as $R\ln2$). Probability that $N=100$ molecules all return to one half: $2^{-100}=7.9\times10^{-31}$.

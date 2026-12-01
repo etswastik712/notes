@@ -54,7 +54,8 @@ flowchart LR
 *Concept map: each box is a section.*
 
 ## 1. Drainage basins
-A **drainage basin** (catchment) is the area that contributes runoff to a point on a river. Because water integrates everything upstream, A&A (p.349) call it "the fundamental unit of landscapes": sediment, solute and water budgets are simplest to close for a basin. Areas without regularly branching rivers and clear divides are called "deranged".
+> [!definition] Definition
+> A **drainage basin** (catchment) is the area that contributes runoff to a point on a river. Because water integrates everything upstream, A&A (p.349) call it "the fundamental unit of landscapes": sediment, solute and water budgets are simplest to close for a basin. Areas without regularly branching rivers and clear divides are called "deranged".
 
 ### 1.1 Strahler order and Horton's law of stream numbers
 Strahler (1952) numbered streams: a **first-order** stream has no tributaries; two streams of order $j$ meeting make one of order $j+1$; a stream meeting a lower-order one keeps its order. Horton (1945) found that the number $N_j$ of streams of order $j$ falls geometrically,
@@ -63,7 +64,7 @@ $$\frac{N_j}{N_{j+1}}=R_b\ (\text{the bifurcation ratio}),\qquad N_j=N_1R_b^{-(j
 
 a straight line of $\log N_j$ against $j$; $R_b$ is "commonly about 3 or 4" (A&A p.350) and varies little between landscapes, unlike drainage density.
 
-> [!derivation] 🔵 Extra · beyond (simulated): why $R_b\approx4$ without any physics
+> [!derivation] Derivation · 🔵 Extra · beyond (simulated): why $R_b\approx4$ without any physics
 > The ratio need not be a property of rivers; it is largely a property of *branching trees*. Take **random topology**, in which every topologically distinct network with $n$ sources is equally likely (Shreve). I generated such networks by the cycle lemma (a random sequence of $n-1$ junctions and $n$ sources, rotated so that it encodes a plane binary tree), assigned Strahler orders, and counted streams. Averaged over 40 networks of 4096 sources:
 >
 > | order $j$ | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
@@ -75,14 +76,17 @@ a straight line of $\log N_j$ against $j$; $R_b$ is "commonly about 3 or 4" (A&A
 The regular branching has led some to call networks *fractal*, because they look the same at every magnification (A&A Fig. 11.2); but A&A stress that the self-similarity **stops at the channel heads**: above each first-order stream there is only a slightly concave bowl, a *zero-order basin* (§8, §9).
 
 ### 1.2 Drainage density and the length of hillslopes
-**Drainage density** is total channel length per unit basin area, $D_d=\sum L_i/A$ (units 1/length; A&A p.351). It sets the **hillslope length**, the distance from a divide to the nearest channel.
+> [!definition] Definition
+> **Drainage density** is total channel length per unit basin area, $D_d=\sum L_i/A$ (units 1/length; A&A p.351). It sets the **hillslope length**, the distance from a divide to the nearest channel.
 
-> [!derivation] 🔵 Extra · beyond (checked by Monte Carlo): hillslope length $=1/(2D_d)$
-> Idealise a basin as parallel channels a distance $w$ apart. A strip of unit length contains one channel per width $w$, so $D_d=1/w$. A point between two channels lies a distance $x$ from the left one and $w-x$ from the right; the nearest channel is at $d=\min(x,w-x)$. If points are uniform, $d$ is uniform on $[0,w/2]$ with mean $w/4$. Hence
+> [!derivation] Derivation · 🔵 Extra · beyond (checked by Monte Carlo): hillslope length $=1/(2D_d)$
+> **1.** Idealise a basin as parallel channels a distance $w$ apart. A strip of unit length contains one channel per width $w$, so $D_d=1/w$. A point between two channels lies a distance $x$ from the left one and $w-x$ from the right; the nearest channel is at $d=\min(x,w-x)$.
 >
-> $$\text{divide-to-channel (hillslope) length}=\frac w2=\frac1{2D_d},\qquad\text{mean distance to the nearest channel}=\frac w4=\frac1{4D_d}.$$
+> **2.** If points are uniform, $d$ is uniform on $[0,w/2]$ with mean $w/4$.
 >
-> A simulation of $2\times10^{5}$ points with $w=200$ m gives mean distance 50.0 m (figure B). *Numbers:* $D_d=1,\ 5,\ 20,\ 100$ km/km$^2$ give hillslope lengths $500,\ 100,\ 25,\ 5$ m. A&A's $D_d\propto1/X_c$ (§7.2) is the same statement with $X_c$ the distance to the channel head.
+> **3.** Hence
+>
+> $$\text{divide-to-channel (hillslope) length}=\frac w2=\frac1{2D_d},\qquad\text{mean distance to the nearest channel}=\frac w4=\frac1{4D_d}.$$ A simulation of $2\times10^{5}$ points with $w=200$ m gives mean distance 50.0 m (figure B). *Numbers:* $D_d=1,\ 5,\ 20,\ 100$ km/km$^2$ give hillslope lengths $500,\ 100,\ 25,\ 5$ m. A&A's $D_d\propto1/X_c$ (§7.2) is the same statement with $X_c$ the distance to the channel head.
 
 **Why it matters:** this is the *slope–channel dichotomy* (A&A p.351). Water in a channel moves orders of magnitude faster than water on or under the hillslope, so a landscape with short hillslopes (high $D_d$, badlands) delivers rainfall to the outlet quickly: **flashy** discharge. A 1 km² shale-badland basin in Utah sent a flood wave past three sonic gauges within 30 minutes of the start of rain (A&A Fig. 11.3).
 
@@ -123,8 +127,10 @@ In equilibrium nothing moves, so the Darcy flux $q=-K\,\partial_z(\psi-z)$ vanis
 ### 3.4 Darcy's law and permeability
 **Darcy's law** (A&A Box 11.1): the discharge through porous medium of area $A$ along a head gradient $dh/dl$ is $Q=-KA\,dh/dl$, with $K$ the **hydraulic conductivity** (m/s), $K=k\rho g/\mu$, and $k$ (m²) the *intrinsic permeability*, a property of the medium alone. $K$ spans **13 orders of magnitude**: up to $\sim1$ m/s in gravel to $10^{-13}$ m/s in unfractured shale and granite (A&A Table 11.1).
 
-> [!derivation] 🟡 Extra · book + 🔵 verified: $k=\phi d^2/96$ for a lattice of pipes (A&A Box 11.3)
-> Model the medium as three orthogonal sets of straight tubes of diameter $d$ on a cubic lattice of spacing $D$ (the grain or block size). *One tube* in laminar flow (Poiseuille, radius $R=d/2$) carries $Q_1=\pi R^4\,\Delta p/(8\mu\ell)=\pi d^4\,\Delta p/(128\mu\ell)$ for a pressure gradient $\Delta p/\ell$: the **fourth-power law** (doubling $d$ gives 16 times the flow). The flow-aligned tube serves a cross-section $D^2$, so the Darcy velocity is $q=Q_1/D^2$ and by definition $q=(k/\mu)\Delta p/\ell$:
+> [!derivation] Derivation · 🟡 Extra · book + 🔵 verified: $k=\phi d^2/96$ for a lattice of pipes (A&A Box 11.3)
+> **1.** Model the medium as three orthogonal sets of straight tubes of diameter $d$ on a cubic lattice of spacing $D$ (the grain or block size). *One tube* in laminar flow (Poiseuille, radius $R=d/2$) carries $Q_1=\pi R^4\,\Delta p/(8\mu\ell)=\pi d^4\,\Delta p/(128\mu\ell)$ for a pressure gradient $\Delta p/\ell$: the **fourth-power law** (doubling $d$ gives 16 times the flow).
+>
+> **2.** The flow-aligned tube serves a cross-section $D^2$, so the Darcy velocity is $q=Q_1/D^2$ and by definition $q=(k/\mu)\Delta p/\ell$:
 >
 > $$k=\frac{\pi d^4}{128D^2},\qquad\text{and the porosity is }\phi=\frac{3\,(\pi d^2/4)\,D}{D^3}=\frac{3\pi d^2}{4D^2},\ \text{so}\quad\boxed{k=\frac{\phi\,d^2}{96}}.$$
 >
@@ -134,18 +140,23 @@ In equilibrium nothing moves, so the Darcy flux $q=-K\,\partial_z(\psi-z)$ vanis
 Continuity of moisture, $\partial_t\theta=-\partial_zq_z$, with the unsaturated Darcy flux $q_z=-K(\theta)\,\partial_z[\psi(\theta)-z]$ (depth $z$ downward) gives **Richards' equation** (1931; A&A Box 11.2), a strongly nonlinear diffusion-type equation because $K$ and $\psi$ both depend on $\theta$. It is too costly for most landscape work and is replaced by the **Green–Ampt** model of the next section, which keeps the one essential feature: a sharp wetting front moving down.
 
 ## 4. Infiltration
-**Infiltration** is the passage of water from the surface into the soil. Its *capacity* $I$ decides whether rain becomes soil water (and recharge, plant water, subsurface flow) or **overland flow**; overland flow is "much more efficient" than subsurface flow, so $I$ controls the flashiness of rivers and the locations of channel heads. Infiltration capacity **declines during a storm** (fine grains plug macropores, clays swell and close cracks, the soil saturates), reaching the saturated conductivity $K_s$ (A&A Fig. 11.7).
+> [!definition] Definition
+> **Infiltration** is the passage of water from the surface into the soil. Its *capacity* $I$ decides whether rain becomes soil water (and recharge, plant water, subsurface flow) or **overland flow**; overland flow is "much more efficient" than subsurface flow, so $I$ controls the flashiness of rivers and the locations of channel heads. Infiltration capacity **declines during a storm** (fine grains plug macropores, clays swell and close cracks, the soil saturates), reaching the saturated conductivity $K_s$ (A&A Fig. 11.7).
 
-> [!derivation] 🟡 Extra · book + 🔵 solved: the Green–Ampt model
-> Assume a sharp **wetting front** at depth $F/\Delta\theta$ ($F$ the cumulative infiltration per unit area, $\Delta\theta$ the moisture deficit it fills), with soil saturated above and dry below, and a suction head $\psi_f$ at the front. Darcy's law across the wetted layer, with a head drop $\psi_f+F/\Delta\theta$ over the thickness $F/\Delta\theta$, gives the infiltration rate
+> [!derivation] Derivation · 🟡 Extra · book + 🔵 solved: the Green–Ampt model
+> **1.** Assume a sharp **wetting front** at depth $F/\Delta\theta$ ($F$ the cumulative infiltration per unit area, $\Delta\theta$ the moisture deficit it fills), with soil saturated above and dry below, and a suction head $\psi_f$ at the front. Darcy's law across the wetted layer, with a head drop $\psi_f+F/\Delta\theta$ over the thickness $F/\Delta\theta$, gives the infiltration rate
 >
 > $$f=\frac{dF}{dt}=K_s\Big(1+\frac{\psi_f\Delta\theta}{F}\Big).$$
 >
-> Early on $F$ is small and $f$ is large (steep suction gradient); as the front deepens $f\to K_s$. Separating variables: $F-\psi_f\Delta\theta\,\ln(1+F/\psi_f\Delta\theta)=K_st$. With rain at rate $R>K_s$ the surface ponds when $f$ falls to $R$, at
+> **2.** Early on $F$ is small and $f$ is large (steep suction gradient); as the front deepens $f\to K_s$. Separating variables: $F-\psi_f\Delta\theta\,\ln(1+F/\psi_f\Delta\theta)=K_st$.
+>
+> **3.** With rain at rate $R>K_s$ the surface ponds when $f$ falls to $R$, at
 >
 > $$F_p=\frac{\psi_f\Delta\theta\,K_s}{R-K_s},\qquad t_p=\frac{F_p}R,$$
 >
-> after which the capacity $f(t)$ governs and the excess $R-f$ runs off. *Numbers:* $K_s=1\times10^{-6}$ m/s (3.6 mm/h), $\psi_f=0.2$ m, $\Delta\theta=0.3$, $R=20$ mm/h: ponding after $F_p=13.2$ mm at $t_p=39.5$ min. The capacity then falls to 15.0, 10.5, 8.9 and 7.0 mm/h at 1, 2, 3 and 6 h (the implicit solution agrees with direct ODE integration to $10^{-6}$; figure B). **In a 3-hour, 20 mm/h storm 40.9 mm of 60 mm infiltrates: the runoff ratio is 0.32**, though only 3.6 mm/h would infiltrate in the long run.
+> after which the capacity $f(t)$ governs and the excess $R-f$ runs off. *Numbers:* $K_s=1\times10^{-6}$ m/s (3.6 mm/h), $\psi_f=0.2$ m, $\Delta\theta=0.3$, $R=20$ mm/h: ponding after $F_p=13.2$ mm at $t_p=39.5$ min.
+>
+> **4.** The capacity then falls to 15.0, 10.5, 8.9 and 7.0 mm/h at 1, 2, 3 and 6 h (the implicit solution agrees with direct ODE integration to $10^{-6}$; figure B). **In a 3-hour, 20 mm/h storm 40.9 mm of 60 mm infiltrates: the runoff ratio is 0.32**, though only 3.6 mm/h would infiltrate in the long run.
 
 **Spatial and temporal memory.** Infiltration capacity varies down a **catena** (a hillslope transect; clays accumulate at the base), and with vegetation (roots open conduits; arid shrubs sit on mounds of high conductivity). It also depends on **antecedent moisture**: "the landscape has a memory" (A&A p.357), a few days in shale badlands (low clay storage, rapid ET) up to a week or ten days in coastal California. At Wilder Creek (California, winter 1997–98) early storms produced a runoff coefficient of about 7 % and later storms of the same size far more (A&A Fig. 11.8): the same rain gives a different river depending on what fell before it.
 
@@ -164,12 +175,18 @@ Close the equation with Darcy's law: for an unconfined aquifer the head gradient
 
 $$K\frac{d}{dx}\Big(H\frac{dH}{dx}\Big)=\frac K2\frac{d^2(H^2)}{dx^2}=-I_0.$$
 
-> [!derivation] 🟡 Extra · book + 🔵 checked: the water table is an ellipse
-> Integrate twice, $H^2=-\dfrac{I_0}Kx^2+c_1x+c_2$, with the water table meeting the streams at their stage, $H(0)=H_0$ and $H(L)=H_L$:
+> [!derivation] Derivation · 🟡 Extra · book + 🔵 checked: the water table is an ellipse
+> **1.** Integrate twice, $H^2=-\dfrac{I_0}Kx^2+c_1x+c_2$, with the water table meeting the streams at their stage, $H(0)=H_0$ and $H(L)=H_L$:
 >
 > $$\boxed{H^2=H_0^2+(H_L^2-H_0^2)\frac xL+\frac{I_0}K\,x(L-x)},$$
 >
-> an **ellipse** (the equation is quadratic in $H^2$; A&A Fig. 11.10). The crest height grows with $I_0/K$: for equal stages $H_0=H_L$ the crest is $H_{max}=\sqrt{H_0^2+\dfrac{I_0L^2}{4K}}$ at the midpoint. The discharge to *each* stream is $I_0L/2$ per unit length of channel (all the recharge from half the interfluve). *Numbers:* $K=10^{-5}$ m/s, recharge $I_0=2\times10^{-8}$ m/s (0.63 m/yr), channels $L=500$ m apart at stage $H_0=5$ m: $H_{max}=\sqrt{25+125}=12.2$ m, **7.2 m above the streams**, and discharge $5.0\times10^{-6}$ m²/s $=158$ m³/yr per metre of channel. I verified numerically that this $H(x)$ satisfies $d/dx(KH\,dH/dx)=-I_0$ (residual $<0.2\,\%$) and that $-KH\,dH/dx$ at the stream equals $I_0L/2$. With unequal stages (15 m and 5 m) the divide shifts toward the lower channel (crest at $x=150$ m of 500; figure C).
+> an **ellipse** (the equation is quadratic in $H^2$; A&A Fig. 11.10).
+>
+> **2.** The crest height grows with $I_0/K$: for equal stages $H_0=H_L$ the crest is $H_{max}=\sqrt{H_0^2+\dfrac{I_0L^2}{4K}}$ at the midpoint.
+>
+> **3.** The discharge to *each* stream is $I_0L/2$ per unit length of channel (all the recharge from half the interfluve). *Numbers:* $K=10^{-5}$ m/s, recharge $I_0=2\times10^{-8}$ m/s (0.63 m/yr), channels $L=500$ m apart at stage $H_0=5$ m: $H_{max}=\sqrt{25+125}=12.2$ m, **7.2 m above the streams**, and discharge $5.0\times10^{-6}$ m²/s $=158$ m³/yr per metre of channel. I verified numerically that this $H(x)$ satisfies $d/dx(KH\,dH/dx)=-I_0$ (residual $<0.2\,\%$) and that $-KH\,dH/dx$ at the stream equals $I_0L/2$.
+>
+> **4.** With unequal stages (15 m and 5 m) the divide shifts toward the lower channel (crest at $x=150$ m of 500; figure C).
 
 > [!connection] The water table obeys a diffusion equation (and so ties to THX1)
 > For small changes about a mean thickness $\bar H$, $K H\,\partial_xH\approx K\bar H\,\partial_xH$ and the evolution equation becomes **linear**: $\partial_tH=D_H\,\partial_x^2H+I/S_y$, with the **hydraulic diffusivity** $D_H=K\bar H/S_y$. For $K=10^{-5}$ m/s, $\bar H=10$ m, $S_y=0.2$: $D_H=5\times10^{-4}$ m²/s, so the lowest mode of a 500 m interfluve relaxes in $L^2/(\pi^2D_H)=1.6$ yr: the water table forgets a recharge pulse in a couple of years. This is the same equation as heat conduction, hillslope creep and alluvial rivers ([[THX1 Diffusion Random Walks and the Heat Equation]], [[Diffusion Equation]]); a river-stage oscillation penetrates the bank with the *skin depth* $\sqrt{2D_H/\omega}$.
@@ -209,8 +226,10 @@ The flow thickens as $x^{2/3}$, a little less than linearly, because the speed i
 ### 7.2 Horton's belt of no erosion
 Horton (1945) argued that on bare arid slopes sediment moves only where $\tau_b$ exceeds the threshold $\tau_c$ (LS24); the stress rises with $x$, so there is a **belt of no erosion** of width $X_c$ below each divide, and rills begin below it.
 
-> [!derivation] 🔵 Extra · beyond (verified): a closed form for $X_c$
-> Set $\tau_b=\tau_c$: $h_c=\tau_c/(\rho gS)$ and, from Darcy–Weisbach, $U_c=\sqrt{8gh_cS/f}=\sqrt{8\tau_c/(\rho f)}$, **independent of the slope**. Then $q_c=h_cU_c=(R-I)X_c$ gives
+> [!derivation] Derivation · 🔵 Extra · beyond (verified): a closed form for $X_c$
+> **1.** Set $\tau_b=\tau_c$: $h_c=\tau_c/(\rho gS)$ and, from Darcy–Weisbach, $U_c=\sqrt{8gh_cS/f}=\sqrt{8\tau_c/(\rho f)}$, **independent of the slope**.
+>
+> **2.** Then $q_c=h_cU_c=(R-I)X_c$ gives
 >
 > $$\boxed{X_c=\frac{\tau_c}{\rho gS\,(R-I)}\sqrt{\frac{8\tau_c}{\rho f}}}\ \propto\ \frac{\tau_c^{3/2}}{S\,(R-I)\sqrt f}.$$
 >
@@ -266,7 +285,7 @@ The CB-1 experiment (Anderson et al. 1997; Montgomery et al. 1997; Torres et al.
 > 9. $K=5\times10^{-4}$ m/s, soil 0.5 m, recharge 10 mm/d: critical $a/S$. Does a hollow with $A=2000$ m², $c=20$ m on $S=0.3$ saturate?
 > 10. For a 200 m hillslope compare overland flow at 0.1 m/s with subsurface flow ($K=10^{-4}$ m/s, gradient 0.2, $n=0.35$).
 
-> [!example]- Answers
+> [!solution]- Answers
 > 1. $625/5^{j-1}$: 625, 125, 25, 5, 1.
 > 2. $1000/(2\times8)=62.5$ m; mean distance $1000/(4\times8)=31.25$ m.
 > 3. $ET=1.2-0.45=0.75$ m/yr; runoff ratio $0.45/1.2=0.375$.

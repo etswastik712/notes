@@ -57,12 +57,14 @@ The best continuous history is the oxygen-isotope record of benthic foraminifera
 
 **Corals give the real deglacial curve.** *Acropora palmata* lives within 5 m of the surface and grows fast enough to keep pace with sea-level rise; cores through Caribbean reefs date it by U/Th and $^{14}$C ([[LSX1 Clocks in Rocks]]). Sea level began at $-120$ m at $\sim26$ ka (LGM), rose at an increasing rate from 18 to 10 ka, and flattened near $-6$ m at 10 ka. Punctuating it are abrupt rises, the largest **melt-water pulse 1A** ($\sim25$ m between 14.7 and 14.2 ka).
 
-> [!derivation] 🔵 Extra · beyond (arithmetic checked): what a 5 cm/yr rise demands
-> The ocean covers $0.75\times4\pi R_E^2=3.82\times10^{14}$ m² ($R_E=6370$ km). A rise of 25 m in 500 yr is $5$ cm/yr, so the volume of water added per unit time is
+> [!derivation] Derivation · 🔵 Extra · beyond (arithmetic checked): what a 5 cm/yr rise demands
+> **1.** The ocean covers $0.75\times4\pi R_E^2=3.82\times10^{14}$ m² ($R_E=6370$ km). A rise of 25 m in 500 yr is $5$ cm/yr, so the volume of water added per unit time is
 >
 > $$\frac{dV}{dt}=A_{oc}\,\frac{dh}{dt}=3.82\times10^{14}\times0.05=1.9\times10^{13}\ \text{m}^3/\text{yr}=19\,000\ \text{km}^3/\text{yr}=6.1\times10^{5}\ \text{m}^3/\text{s}.$$
 >
-> That is 0.6 Sverdrup (1 Sv $=10^6$ m³/s) maintained for 500 years, **three Amazons** ($2.0\times10^{5}$ m³/s) turned on for five centuries and then off, "oceanic in scale" (A&A p.506) and attributable only to the rapid demise of one or more ice sheets. By contrast the present rise of 2.9 mm/yr is $1100$ km³/yr, or 29 cm per century. The LGM lowering of 120 m removed $4.6\times10^{7}$ km³ of water (about $5\times10^{7}$ km³ of ice): roughly the Antarctic ice sheet (64 m of sea-level equivalent) plus Greenland (7 m) plus another $\sim50$ m of now-vanished northern ice (the volumes of today's sheets are recalled, `[verify]`).
+> **2.** That is 0.6 Sverdrup (1 Sv $=10^6$ m³/s) maintained for 500 years, **three Amazons** ($2.0\times10^{5}$ m³/s) turned on for five centuries and then off, "oceanic in scale" (A&A p.506) and attributable only to the rapid demise of one or more ice sheets. By contrast the present rise of 2.9 mm/yr is $1100$ km³/yr, or 29 cm per century.
+>
+> **3.** The LGM lowering of 120 m removed $4.6\times10^{7}$ km³ of water (about $5\times10^{7}$ km³ of ice): roughly the Antarctic ice sheet (64 m of sea-level equivalent) plus Greenland (7 m) plus another $\sim50$ m of now-vanished northern ice (the volumes of today's sheets are recalled, `[verify]`).
 
 ### 1.2 The last century and its causes
 Tide gauges measure *relative* sea level (the gauge sits on rock that may move). New York City shows 2.9 mm/yr over a century, of which about **1 mm/yr (30 %) is glacial isostatic adjustment** of the collapsing forebulge (A&A Fig. 16.3); the global rate is about 2.9 mm/yr, which adds up to 30 cm in a century. Contributions (A&A pp.506–507):
@@ -97,16 +99,20 @@ $$\omega^2=gk\tanh(kh),\qquad C=\frac\omega k=\sqrt{\frac gk\tanh kh}.$$
 
 *Numbers:* deep-water waves of $T=6,\ 10,\ 14,\ 20$ s have $\lambda=56,\ 156,\ 306,\ 625$ m and $C=9.4,\ 15.6,\ 21.9,\ 31.2$ m/s. In shallow water a tsunami in 4000 m of ocean travels at $\sqrt{gh}=198$ m/s $=713$ km/h; for a period of 20 min its wavelength is 238 km, so $kh=0.11\ll1$, a shallow-water wave even in mid-ocean.
 
-> [!derivation] 🔵 Extra · beyond (checked): group velocity, and a correction to the book's swell time
-> A packet of waves of nearby $k$ moves at the **group velocity** $C_g=d\omega/dk$ ([[Phase and Group Velocity]], [[Dispersion Relation]]), and **energy travels at $C_g$, not at $C$**. Differentiating $\omega^2=gk\tanh kh$ gives
+> [!derivation] Derivation · 🔵 Extra · beyond (checked): group velocity, and a correction to the book's swell time
+> **1.** A packet of waves of nearby $k$ moves at the **group velocity** $C_g=d\omega/dk$ ([[Phase and Group Velocity]], [[Dispersion Relation]]), and **energy travels at $C_g$, not at $C$**.
 >
-> $$C_g=nC,\qquad n=\frac12\Big(1+\frac{2kh}{\sinh2kh}\Big)\ \to\ \begin{cases}\tfrac12&\text{deep water}\\1&\text{shallow water.}\end{cases}$$
+> **2.** Differentiating $\omega^2=gk\tanh kh$ gives
 >
-> A&A (p.509) say a 20 s wave moves at 30 m/s and "can travel about 2400 km in a day": that uses the *phase* speed ($31.2$ m/s $=2700$ km/day). The swell's **energy** moves at $C_g=gT/4\pi=15.6$ m/s $=1350$ km/day, half as fast, so a 20 s swell takes **6 days**, not 3, to cross 8000 km of ocean (`[!verify]` against the book's statement). The *sorting* A&A describe is right: long waves run ahead. From a storm a distance $D$ away the waves of period $T$ arrive at $t=D/C_g=4\pi D/(gT)$, i.e. the period of the waves arriving at time $t$ is
+> $$C_g=nC,\qquad n=\frac12\Big(1+\frac{2kh}{\sinh2kh}\Big)\ \to\ \begin{cases}\tfrac12&\text{deep water}\\1&\text{shallow water.}\end{cases}$$ A&A (p.509) say a 20 s wave moves at 30 m/s and "can travel about 2400 km in a day": that uses the *phase* speed ($31.2$ m/s $=2700$ km/day).
+>
+> **3.** The swell's **energy** moves at $C_g=gT/4\pi=15.6$ m/s $=1350$ km/day, half as fast, so a 20 s swell takes **6 days**, not 3, to cross 8000 km of ocean (`[!verify]` against the book's statement).
+>
+> **4.** The *sorting* A&A describe is right: long waves run ahead. From a storm a distance $D$ away the waves of period $T$ arrive at $t=D/C_g=4\pi D/(gT)$, i.e. the period of the waves arriving at time $t$ is
 >
 > $$T(t)=\frac{4\pi D}{g\,t}.$$
 >
-> For $D=4000$ km the arriving period is 29.7 s two days after the storm, 19.8 s at three days, 14.8 s at four and 9.9 s at six (figure C), the falling-tone "chirp" visible in buoy spectrograms. From a storm 3000 km away, 16 s swell arrives after 2.8 days.
+> **5.** For $D=4000$ km the arriving period is 29.7 s two days after the storm, 19.8 s at three days, 14.8 s at four and 9.9 s at six (figure C), the falling-tone "chirp" visible in buoy spectrograms. From a storm 3000 km away, 16 s swell arrives after 2.8 days.
 
 Swell from a distant storm therefore has a **clean, narrow spectrum**, with long period, that surfers prize; locally generated *sea* is a broad, short-period mixture.
 
@@ -175,20 +181,26 @@ The water delivered to the shoreface raises the mean surface (**wave setup**). O
 Waves deposit their energy along the line where sea meets land, and that line is moved on short time scales by **tides** and **storm surges**. At high tide the wave breaks closer to the cliff base and less energy is dissipated crossing the shelf: a cliff base in 3 m of water at low tide can be hit by unbroken waves of height $0.78\times3=2.3$ m, and in 5 m (high tide) by waves of $3.9$ m, with an energy ratio $(5/3)^2=2.8$.
 
 ### 4.2 Storm surge
-> [!derivation] 🟡 Extra · book and 🔵 numbers: two contributions to a hurricane surge
-> (a) **Pressure (inverse barometer).** The atmosphere weighs $P_0=1.013\times10^{5}$ Pa, which is a column of fresh water $P_0/\rho g=10.3$ m ("pure coincidence", A&A p.511). Lowering the pressure under the eye by $\Delta P$ lets the sea surface dome up so that the pressure at depth is equalised: $\Delta z=\Delta P/\rho g$. A category-5 eye at 900 hPa has $\Delta P\approx113$ hPa, giving **$\Delta z\approx1.1$ m**: the pressure drop is one-tenth of an atmosphere, one-tenth of 10 m. (b) **Wind setup.** A wind stress $\tau_w=\rho_aC_dU^2$ acting over a shelf of width $L$ and depth $h$ piles water against the coast. Balancing it against the surface slope, $\rho gh\,\partial_x\eta=\tau_w$, gives
+> [!derivation] Derivation · 🟡 Extra · book and 🔵 numbers: two contributions to a hurricane surge
+> **1.** (a) **Pressure (inverse barometer).** The atmosphere weighs $P_0=1.013\times10^{5}$ Pa, which is a column of fresh water $P_0/\rho g=10.3$ m ("pure coincidence", A&A p.511). Lowering the pressure under the eye by $\Delta P$ lets the sea surface dome up so that the pressure at depth is equalised: $\Delta z=\Delta P/\rho g$. A category-5 eye at 900 hPa has $\Delta P\approx113$ hPa, giving **$\Delta z\approx1.1$ m**: the pressure drop is one-tenth of an atmosphere, one-tenth of 10 m. (b) **Wind setup.** A wind stress $\tau_w=\rho_aC_dU^2$ acting over a shelf of width $L$ and depth $h$ piles water against the coast. Balancing it against the surface slope, $\rho gh\,\partial_x\eta=\tau_w$, gives
 >
 > $$\Delta\eta=\frac{\tau_wL}{\rho gh}.$$
 >
-> With $C_d=2.5\times10^{-3}$, $\rho_a=1.2$: $U=30$ m/s gives $\tau_w=2.7$ Pa; $U=50$ m/s gives 7.5 Pa and $\Delta\eta=3.7$ m on a shelf 100 km wide and 20 m deep, but only 1.9 m for a 50 km shelf and 1.5 m for a 50 m deep one. **The setup scales with the *width over depth* of the shelf and with $U^2$**: a broad, shallow shelf (Louisiana, the Bay of Bengal) is dangerous, a steep narrow one is not. The wind part, not the pressure part, makes the *majority* of a 10 m surge (A&A: "the remainder and indeed the majority"); it is also asymmetric about the track (stronger on the right of the eye in the northern hemisphere, where the wind and the forward motion add).
+> **2.** With $C_d=2.5\times10^{-3}$, $\rho_a=1.2$: $U=30$ m/s gives $\tau_w=2.7$ Pa; $U=50$ m/s gives 7.5 Pa and $\Delta\eta=3.7$ m on a shelf 100 km wide and 20 m deep, but only 1.9 m for a 50 km shelf and 1.5 m for a 50 m deep one. **The setup scales with the *width over depth* of the shelf and with $U^2$**: a broad, shallow shelf (Louisiana, the Bay of Bengal) is dangerous, a steep narrow one is not.
+>
+> **3.** The wind part, not the pressure part, makes the *majority* of a 10 m surge (A&A: "the remainder and indeed the majority"); it is also asymmetric about the track (stronger on the right of the eye in the northern hemisphere, where the wind and the forward motion add).
 
 On a delta with slope $10^{-4}$ a 5 m surge penetrates $5/10^{-4}=50$ km inland ([[LS27 Coasts Beaches Deltas and Rocky Shores]], §3).
 
 ### 4.3 Wave climate and the nonlinearity of work
 A swell of 10–20 s period means 4000–8000 waves a day and $\sim2$–$3$ million a year at every site (script: 3.2 million at 10 s), so wave height must be described **statistically**, by the wave climate from buoys (A&A Fig. 18.20): the distribution of heights by direction.
 
-> [!derivation] 🔵 Extra · beyond (simulated and exact): the energy share of the biggest waves
-> For a narrow-band sea the individual wave heights follow a **Rayleigh distribution** $p(H)=(H/\sigma^2)e^{-H^2/2\sigma^2}$, for which $H_{rms}=\sqrt2\sigma$ and the **significant height** (the mean of the highest third) is $H_{1/3}=2\sigma=1.416H_{rms}$ (a simulation of $4\times10^{5}$ waves gives 2.002 for $\sigma=1$ and $H_s=2$). The expected largest of $N$ waves is $\sigma\sqrt{2\ln N}$: $2.0\,H_s$ in 3000 waves (simulated $4.15$ against $4.00$ m for $H_s=2$ m). Since $H^2$ is exponentially distributed, the share of the energy carried by the largest fraction $q$ of waves is
+> [!derivation] Derivation · 🔵 Extra · beyond (simulated and exact): the energy share of the biggest waves
+> **1.** For a narrow-band sea the individual wave heights follow a **Rayleigh distribution** $p(H)=(H/\sigma^2)e^{-H^2/2\sigma^2}$, for which $H_{rms}=\sqrt2\sigma$ and the **significant height** (the mean of the highest third) is $H_{1/3}=2\sigma=1.416H_{rms}$ (a simulation of $4\times10^{5}$ waves gives 2.002 for $\sigma=1$ and $H_s=2$).
+>
+> **2.** The expected largest of $N$ waves is $\sigma\sqrt{2\ln N}$: $2.0\,H_s$ in 3000 waves (simulated $4.15$ against $4.00$ m for $H_s=2$ m).
+>
+> **3.** Since $H^2$ is exponentially distributed, the share of the energy carried by the largest fraction $q$ of waves is
 >
 > $$\boxed{\text{energy share}=q\,(1+\ln\tfrac1q)},$$
 >
@@ -218,7 +230,7 @@ A swell of 10–20 s period means 4000–8000 waves a day and $\sim2$–$3$ mill
 > 10. A hurricane: eye 70 hPa below ambient, wind 40 m/s over a shelf 80 km wide and 15 m deep ($C_d=2.5\times10^{-3}$, $\rho_a=1.2$). Find the pressure and wind contributions to the surge.
 > 11. Rayleigh sea with $\sigma=1.5$ m: find $H_{rms}$, $H_{1/3}$ and the expected largest wave of 1000.
 
-> [!example]- Answers
+> [!solution]- Answers
 > 1. $RSL=2.9-1.5=+1.4$ mm/yr (slow drowning); $2.9+4=+6.9$ mm/yr.
 > 2. $dh/dt=2$ cm/yr, $dV/dt=3.82\times10^{14}\times0.02=7.6\times10^{12}$ m³/yr $=2.4\times10^{5}$ m³/s $=1.2$ Amazons.
 > 3. $\alpha H\Delta T=2\times10^{-4}\times700\times0.8=0.112$ m $=11$ cm.

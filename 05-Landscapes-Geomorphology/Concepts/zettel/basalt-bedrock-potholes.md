@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Basalt Bedrock Potholes
 
-Enormous cylindrical erosional cavities exceeding 10 meters in diameter carved directly into basaltic river channels by high-energy vortex flow and suspended sediment abrasion. Their presence alongside knickpoint cascades signals active fluvial incision following tectonic rejuvenation.
+> [!result] Source note
+> Enormous cylindrical erosional cavities exceeding 10 meters in diameter carved directly into basaltic river channels by high-energy vortex flow and suspended sediment abrasion. Their presence alongside knickpoint cascades signals active fluvial incision following tectonic rejuvenation.
 
 ## Links
 - used-in:: [[zettel/fluvial-rejuvenation]] — Intense pothole excavation in bedrock channels directly indicates active river incision driven by tectonic rejuvenation

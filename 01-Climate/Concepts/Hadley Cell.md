@@ -12,7 +12,7 @@ tags: [subject/climate, type/concept, taught, extra/book, extra/beyond, src/suha
 
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
-> [!key] Definition
+> [!definition] Definition
 > The **Hadley cell** is the thermally direct overturning circulation of the tropics: air **rises** near the equator (in the [[Intertropical Convergence Zone]]), flows **poleward aloft**, **sinks** in the subtropics (~30°) and returns **equatorward near the surface** as the [[Trade Winds and Westerlies|trade winds]]. There is one cell in each hemisphere; in the annual mean ascent is a little north of the equator, but at the solstices ascent shifts to the summer hemisphere and the winter-hemisphere cell dominates.
 
 **Why it exists.** Tropical air columns are warm and therefore *thick*, so pressure surfaces slope down toward the pole aloft and drive a poleward pressure-gradient force (Suhas, 8 Oct). **Why it stops at ~30°.** A ring of air carried poleward conserves absolute angular momentum ([[Absolute Angular Momentum of Air]]) and would need $u=\Omega a\sin^2\varphi/\cos\varphi$: 14, 58, 134 m s⁻¹ at 10°, 20°, 30°, impossible beyond that, so the cell must end; the large westerlies it builds at its poleward edge are the [[Subtropical Jet]].

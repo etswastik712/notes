@@ -11,7 +11,7 @@ tags: [subject/climate, type/concept, taught, extra/book, src/suhas-post, src/ar
 
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span>
 
-> [!key] Definition
+> [!definition] Definition
 > **OLR** is the thermal (longwave) radiation emitted by the Earth–atmosphere system to space, measured at the top of the atmosphere. Globally $\approx240$ W m⁻² $=\sigma T_e^4$ with $T_e=255$ K ([[Effective Emission Temperature]]).
 
 **What controls it.** The *temperature of the emitting substance*: OLR is large where a warm surface radiates through a dry, cloudless atmosphere (subtropical deserts, cloud-free tropical oceans) and small where the emitter is cold: poles, and the tops of tall, cold tropical clouds (Hartmann §2.8; [[Stefan-Boltzmann Law]] $\propto T^4$).

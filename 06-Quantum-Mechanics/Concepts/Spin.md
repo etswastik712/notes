@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, extra/book, extra/beyond, src/book, src/own-not
 > [!syllabus] In the syllabus vs extra
 > 🟡 **Extra · book:** Sakurai §1.1, §3.2; Griffiths §4.4. 🔵 **Extra · beyond:** the superluminal-surface estimate ([[QM09 The Stern-Gerlach Experiment and Spin|QM09]] §3, §9.4).
 
+> [!definition] Definition and key results
+> Spin-½: $\mathbf S=\frac\hbar2\boldsymbol\sigma$, $[S_i,S_j]=i\hbar\epsilon_{ijk}S_k$, eigenvalues $\pm\hbar/2$ along every axis; magnetic moment $\boldsymbol\mu=-g_s\mu_B\mathbf S/\hbar$, $g_s=2.0023$. Half-integer $j$ cannot be written as $-i\hbar\,\mathbf r\times\nabla$ (single-valuedness forces integer $l$).
+
 > [!intuition] In one picture
 > An angular momentum that belongs to the particle itself, with no position-space picture: a two-state internal degree of freedom for the electron.
-
-> [!key] Definition and key results
-> Spin-½: $\mathbf S=\frac\hbar2\boldsymbol\sigma$, $[S_i,S_j]=i\hbar\epsilon_{ijk}S_k$, eigenvalues $\pm\hbar/2$ along every axis; magnetic moment $\boldsymbol\mu=-g_s\mu_B\mathbf S/\hbar$, $g_s=2.0023$. Half-integer $j$ cannot be written as $-i\hbar\,\mathbf r\times\nabla$ (single-valuedness forces integer $l$).
 
 A classical ball of the classical electron radius ($2.82\times10^{-15}$ m) carrying $\hbar/2$ would spin with surface speed $\hbar/2m_er=2.05\times10^{10}$ m/s $=68c$. Fermions have half-integer spin and obey the Pauli principle; the ground state of silver is $5s$ with $l=0$, so its two SG beams are pure spin.
 

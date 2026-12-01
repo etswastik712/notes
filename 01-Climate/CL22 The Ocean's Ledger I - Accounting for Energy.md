@@ -77,15 +77,16 @@ CERES (EBAF Ed4.2.1, 2° grid, **2010–2024 annual mean**; recomputed from the 
 | Sahara (23°N, 11°E) | net **−28** (ASR 255, OLR 283, albedo 0.34): bright, dry, hot |
 | West-Pacific warm pool (1°N, 151°E) | net **+85** (ASR 315, OLR 230, albedo 0.24): dark ocean, cold cloud tops |
 
-**Why the curves cross.** Sunlight arrives almost head-on in the tropics and glances off the poles, so ASR varies a lot with latitude; OLR depends on the temperature of whatever emits it (σT⁴), and emitting temperatures vary much less: partly because the transport this chapter is about already warms the poles and cools the tropics, and partly because the humid tropics radiate from high, cold cloud tops and vapour layers. The Sahara loses energy *despite* being hot and sunny: its bright sand reflects a third of the sunlight, and its dry, cloudless air lets the hot surface radiate straight to space (Practice 5).
-
-**The accounting thought experiment (Joy O1).** Put the tropical gain (+72 W m⁻²) into the top 10 m of ocean and carry nothing away: in 20 years ΔT = 72 × 20 × 3.156×10⁷ / (4.2×10⁶ × 10) ≈ **1,080 K** (🔵 recomputed; Joy: "about 1,100 K"). Put the polar loss (−126 W m⁻²) on 10 m of water and it would be 273 K colder after 273 × 4.2×10⁷ / 126 / 3.156×10⁷ ≈ **2.9 yr**, i.e. down to absolute zero (Joy: "about 3 years"). Neither has happened, so energy is **moved**. (Joy's caveat: this asks where the energy *went*, not what would happen if transport stopped. If it stopped, temperatures would change, the radiation would change and each latitude would find its own balance: the tutorial's first-principles runs.)
-
-**The transport.** Integrate the net curve from a pole: northward transport across latitude φ is
-
-$$F(\varphi)=2\pi R^2\int_{-90^\circ}^{\varphi}\overline{N}(\varphi')\cos\varphi'\,d\varphi' .$$
-
-🔵 **Convention (my finding).** Integrating the raw net curve gives **6.3 PW** at 36°N (from the south pole) or **5.7 PW** (from the north pole). The reason: the global imbalance (+1.26 W m⁻² × the Earth's area = 0.64 PW) is energy the planet is *storing*, mostly in the ocean, not carrying anywhere. Integrated all the way from one pole, the raw curve would arrive at the other pole with 0.64 PW still "in transit", which is impossible (nothing crosses a point). Whichever pole you start from decides on which side that stored energy is wrongly booked as transport. Subtracting the global mean **uniformly** first gives **5.82 PW northward at 36°N** and **5.74 PW southward at 36°S**: these are the "5.8 and 5.7 PW" of Joy's handout and slides. Treat the third digit as convention, not measurement.
+> [!derivation] Derivation · Earth's map: no place is in balance
+> **1.** **Why the curves cross.** Sunlight arrives almost head-on in the tropics and glances off the poles, so ASR varies a lot with latitude; OLR depends on the temperature of whatever emits it (σT⁴), and emitting temperatures vary much less: partly because the transport this chapter is about already warms the poles and cools the tropics, and partly because the humid tropics radiate from high, cold cloud tops and vapour layers. The Sahara loses energy *despite* being hot and sunny: its bright sand reflects a third of the sunlight, and its dry, cloudless air lets the hot surface radiate straight to space (Practice 5).
+>
+> **2.** **The accounting thought experiment (Joy O1).** Put the tropical gain (+72 W m⁻²) into the top 10 m of ocean and carry nothing away: in 20 years ΔT = 72 × 20 × 3.156×10⁷ / (4.2×10⁶ × 10) ≈ **1,080 K** (🔵 recomputed; Joy: "about 1,100 K"). Put the polar loss (−126 W m⁻²) on 10 m of water and it would be 273 K colder after 273 × 4.2×10⁷ / 126 / 3.156×10⁷ ≈ **2.9 yr**, i.e. down to absolute zero (Joy: "about 3 years"). Neither has happened, so energy is **moved**. (Joy's caveat: this asks where the energy *went*, not what would happen if transport stopped. If it stopped, temperatures would change, the radiation would change and each latitude would find its own balance: the tutorial's first-principles runs.)
+>
+> **3.** **The transport.** Integrate the net curve from a pole: northward transport across latitude φ is
+>
+> $$F(\varphi)=2\pi R^2\int_{-90^\circ}^{\varphi}\overline{N}(\varphi')\cos\varphi'\,d\varphi' .$$
+>
+> **4.** 🔵 **Convention (my finding).** Integrating the raw net curve gives **6.3 PW** at 36°N (from the south pole) or **5.7 PW** (from the north pole). The reason: the global imbalance (+1.26 W m⁻² × the Earth's area = 0.64 PW) is energy the planet is *storing*, mostly in the ocean, not carrying anywhere. Integrated all the way from one pole, the raw curve would arrive at the other pole with 0.64 PW still "in transit", which is impossible (nothing crosses a point). Whichever pole you start from decides on which side that stored energy is wrongly booked as transport. Subtracting the global mean **uniformly** first gives **5.82 PW northward at 36°N** and **5.74 PW southward at 36°S**: these are the "5.8 and 5.7 PW" of Joy's handout and slides. Treat the third digit as convention, not measurement.
 
 ## 4. Moving energy means moving mass and momentum
 <span class="scope-taught">taught</span> *O1 handout §5*
@@ -151,7 +152,7 @@ Across 35°N the total of ≈ **5.8 PW** is shared: the **atmosphere** dominates
 6. **The column puzzle (CERES Ex. 6).** The atmosphere loses ≈ 110 W m⁻² by radiation yet does not cool by ≈ 0.9 K per day. What supplies the energy, and why is rain not balancing the radiation place by place?
 7. **El Niño (CERES Ex. 7–8).** In DJF 2015–16 against 2010–11 the OLR difference at 1°S, 161°W is −92 W m⁻² but the net TOA difference is only +7. Explain, and say what the global-mean net radiation does and when.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $\Delta T=72\times20\times3.156\times10^{7}/(4.2\times10^{6}\times10)=1.08\times10^{3}$ K. Nothing like it is observed, so the energy is carried away (not that the tropics would really warm so: the radiation would change).
 > 2. The net curve integrates to the global imbalance 1.26 W m⁻² × 5.1×10¹⁴ m² = 0.64 PW. Integrating from the south pole the 0.64 PW is counted in the northern flux (6.33), from the north pole it is not (5.69). Subtract the global mean uniformly: $F_{bal}(36^\circ N)=6.33-0.644\,(1+\sin 36^\circ)/2=6.33-0.51=5.82$ PW; at 36°S $-5.61-0.644(1-\sin36^\circ)/2=-5.74$ PW (🔵 verified numerically).
 > 3. $LE\propto U$: 550 W m⁻² × (1−0.8) × 8/7 = 126 vs 110, i.e. **+16 W m⁻²**. The sea must cool and moisten the air: RH rises until $(1-\mathrm{RH})\cdot 8/7=0.2$, i.e. RH ≈ 82.5 %.

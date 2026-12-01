@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Hard Acid
 
-A Lewis acid that forms more stable complexes with lighter, less polarizable donor atoms through predominantly ionic or dipole-dipole interactions. It binds halide ligands in the affinity order iodide < bromide < chloride < fluoride.
+> [!result] Source note
+> A Lewis acid that forms more stable complexes with lighter, less polarizable donor atoms through predominantly ionic or dipole-dipole interactions. It binds halide ligands in the affinity order iodide < bromide < chloride < fluoride.
 
 $$\text{I}^- < \text{Br}^- < \text{Cl}^- < \text{F}^-$$
 

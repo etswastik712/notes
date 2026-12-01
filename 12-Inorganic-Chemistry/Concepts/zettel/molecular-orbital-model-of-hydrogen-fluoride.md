@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Molecular Orbital Model of Hydrogen Fluoride
 
-The molecular orbital configuration of hydrogen fluoride comprising three sigma-symmetry orbitals from H 1s, F 2s, and F 2pz, and two unperturbed non-bonding F 2px/2py pi orbitals. The bonding 2sigma orbital and non-bonding pairs localize predominantly on fluorine, explaining molecular polarity.
+> [!result] Source note
+> The molecular orbital configuration of hydrogen fluoride comprising three sigma-symmetry orbitals from H 1s, F 2s, and F 2pz, and two unperturbed non-bonding F 2px/2py pi orbitals. The bonding 2sigma orbital and non-bonding pairs localize predominantly on fluorine, explaining molecular polarity.
 
 ## Links
 - special-case-of:: [[zettel/heteronuclear-diatomic-molecular-orbital-scheme]] — Demonstrates the complete non-bonding behavior of atomic orbitals lacking symmetry matches in a heteronuclear diatomic

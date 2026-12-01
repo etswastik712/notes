@@ -31,6 +31,26 @@
   --callout-color: 100, 116, 139;
   --callout-icon: lucide-sigma;
 }
+.callout:is([data-callout="definition"], [data-callout="method"]) {
+  --callout-color: 14, 135, 166;
+  --callout-icon: lucide-book-open;
+}
+.callout:is([data-callout="axiom"], [data-callout="postulate"], [data-callout="assumption"], [data-callout="model"]) {
+  --callout-color: 174, 119, 44;
+  --callout-icon: lucide-compass;
+}
+.callout:is([data-callout="theorem"], [data-callout="proposition"], [data-callout="lemma"], [data-callout="corollary"], [data-callout="result"]) {
+  --callout-color: 127, 96, 177;
+  --callout-icon: lucide-book-marked;
+}
+.callout:is([data-callout="proof"], [data-callout="solution"]) {
+  --callout-color: 65, 139, 111;
+  --callout-icon: lucide-list-ordered;
+}
+.callout:is([data-callout="observation"], [data-callout="interpretation"], [data-callout="conjecture"]) {
+  --callout-color: 112, 124, 143;
+  --callout-icon: lucide-search;
+}
 .callout[data-callout="pitfall"] {
   --callout-color: 239, 68, 68;
   --callout-icon: lucide-triangle-alert;

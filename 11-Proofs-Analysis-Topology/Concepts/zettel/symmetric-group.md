@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Symmetric Group
 
-The symmetric group on a set is the group formed by all bijections of the set to itself under the operation of function composition, with the identity map serving as the group identity.
+> [!result] Source note
+> The symmetric group on a set is the group formed by all bijections of the set to itself under the operation of function composition, with the identity map serving as the group identity.
 
 $$|S_n| = n!$$
 

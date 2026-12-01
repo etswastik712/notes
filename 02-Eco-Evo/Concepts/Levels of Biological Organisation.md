@@ -15,15 +15,15 @@ tags: [subject/eco-evo, type/concept, taught, extra/book, src/slides, src/book, 
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the ladder biomolecule → … → biosphere, the time-scale picture and the domain of BI2113 ([[01-IntroToBiology_-07-Aug-2026.pdf#page=13|slides 13–14]]) · 🟡 **extra · book:** Mayr's distinction between *integrated* and *aggregational* hierarchies ([[Extract from Growth of Biological Thought_Mayr.pdf#page=44|Mayr, PDF p.44–45]]).
 
-> [!intuition] A city seen from different heights
-> From the street you meet individuals; from a rooftop, neighbourhoods; from a plane, the whole metropolis and the roads that tie it to others. Each height shows patterns invisible from the one below (traffic jams exist only at the scale of the road network), and each has its own natural clock: a person's day, a neighbourhood's decade, a city's century.
-
-> [!key] The ladder (slide 13)
+> [!definition] Definition · The ladder (slide 13)
 > biomolecules → cell → tissue → organ → organ system → **individual → population → community → ecosystem → biome → biosphere**.
 > - **Population:** individuals of one species living together.
 > - **Community:** all the populations of different species that co-occur.
 > - **Ecosystem:** the community together with its abiotic environment.
 > - **Biome:** a large region defined by its climate and vegetation. **Biosphere:** all the ecosystems on Earth.
+
+> [!intuition] A city seen from different heights
+> From the street you meet individuals; from a rooftop, neighbourhoods; from a plane, the whole metropolis and the roads that tie it to others. Each height shows patterns invisible from the one below (traffic jams exist only at the scale of the road network), and each has its own natural clock: a person's day, a neighbourhood's decade, a city's century.
 
 ![[fig_ee01_levels.png|520]]
 *The domain of BI2113 is the individual and everything above it. Population-and-above levels change on ecological time scales; changed trait values in a population are **microevolution**, and the accumulation of speciation events is **macroevolution** (longer time scales).*

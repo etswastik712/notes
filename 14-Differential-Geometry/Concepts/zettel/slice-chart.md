@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Slice Chart
 
-A coordinate chart on a manifold adapted to a subset such that the intersection with the subset corresponds to setting a subset of coordinates to zero.
+> [!result] Source note
+> A coordinate chart on a manifold adapted to a subset such that the intersection with the subset corresponds to setting a subset of coordinates to zero.
 
 ## Links
 

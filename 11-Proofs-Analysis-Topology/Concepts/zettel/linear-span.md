@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Linear Span
 
-The intersection of all vector subspaces of a vector space that contain a given subset.
+> [!result] Source note
+> The intersection of all vector subspaces of a vector space that contain a given subset.
 
 $$\operatorname{span}(S) = \bigcap_{W \le V, S \subseteq W} W$$
 

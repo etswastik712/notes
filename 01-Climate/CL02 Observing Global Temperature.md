@@ -54,8 +54,10 @@ The quantity is a **field** $T(\bar x,t)$: a temperature at every place and time
 > [!intuition] A thermometer reads *itself*
 > A thermometer does not measure "the air's temperature": it measures **its own** temperature, which equals the air's only after enough time and only if nothing else (sunshine, the ground, rain) is heating or cooling it. Everything about good practice (shielding, ventilation, siting, §2) is about making the thermometer's own temperature a faithful stand-in for the air's.
 
-> [!derivation]+ Response time of a thermometer (a leaky bucket again)
-> Let the sensor have heat capacity $C_s$ [J K⁻¹], surface area $A$, and exchange heat with the air through a coefficient $h$ [W m⁻² K⁻¹]. Then
+> [!derivation]+ Derivation · Response time of a thermometer (a leaky bucket again)
+> **1.** Let the sensor have heat capacity $C_s$ [J K⁻¹], surface area $A$, and exchange heat with the air through a coefficient $h$ [W m⁻² K⁻¹].
+>
+> **2.** Then
 > $$C_s\frac{\mathrm dT_s}{\mathrm dt}=hA\,(T_a-T_s)\ \Rightarrow\ T_s(t)=T_a+(T_{s0}-T_a)\,e^{-t/\tau},\qquad\tau=\frac{C_s}{hA}.$$
 > This is exactly the relaxation of [[CL03 Radiation and Planetary Energy Balance]] §6 ([[Relaxation Time]]). *Example:* a glass bulb of $C_s\approx0.75$ J K⁻¹, $A=1.5$ cm², in still air ($h\approx15$ W m⁻² K⁻¹): $\tau\approx0.75/(15\times1.5\times10^{-4})=330$ s (about 5 min); in a ventilated screen ($h\approx50$): $\approx100$ s. After $3\tau$ it has reached 95 % of a step change. Slow compared with a gust, fast compared with the daily cycle. *(🔵 order-of-magnitude estimate.)*
 
@@ -110,7 +112,8 @@ Write the series as a sum of sinusoids, $T(t)=\bar T+\sum_k A_k\cos(2\pi f_kt-\v
 > At a fixed hour of day, the scatter of the 3,652 values is about $\sigma\approx3$ K (annual cycle $3.5/\sqrt2=2.5$ K plus weather 1.8 K). The standard error of the composite mean at that hour is $\sigma/\sqrt N=3/\sqrt{3652}=0.05$ K (larger if consecutive days are correlated). So the daily amplitude is known to ≈ 0.07 K, from a signal 100 times larger than that. With only 100 days of data it would be $3/\sqrt{100}=0.3$ K.
 
 ### 3.3 Why "30 years"?
-The **climate normal** is conventionally a **30-year** mean (the WMO standard period; the current reference is 1991–2020). It is a compromise: **long enough** that year-to-year fluctuations (El Niño, volcanic years, decadal swings) average out: the standard error of a mean of $N$ independent years of scatter $\sigma$ is $\sigma/\sqrt N$, e.g. $0.1/\sqrt{30}=0.02$ K; and **short enough** that it still follows slow change. If the climate is trending, the normal is a moving target (see the 1991–2020 mean of +0.61 K relative to 1951–80, §6).
+> [!definition] Definition
+> The **climate normal** is conventionally a **30-year** mean (the WMO standard period; the current reference is 1991–2020). It is a compromise: **long enough** that year-to-year fluctuations (El Niño, volcanic years, decadal swings) average out: the standard error of a mean of $N$ independent years of scatter $\sigma$ is $\sigma/\sqrt N$, e.g. $0.1/\sqrt{30}=0.02$ K; and **short enough** that it still follows slow change. If the climate is trending, the normal is a moving target (see the 1991–2020 mean of +0.61 K relative to 1951–80, §6).
 
 > [!extra-beyond]- 🔵 Extra (beyond): the time scale decides what is "signal"
 > The Stommel diagram of [[CL01 Earth as a System]] says the same thing: a 1-day mean removes the weather's minutes, a 30-year mean removes the ocean's decades; each average defines a different "climate". Anything slower than the averaging window is a **trend**, anything faster is **variability**. The split is a *choice* tied to the question.
@@ -169,8 +172,10 @@ where $A_i$ is the area of grid cell $i$. Why this and not the plain mean? A 5°
 > [!intuition] The map with a giant Greenland
 > On a flat map of the world (Mercator) Greenland looks as big as Africa; in reality Africa is 14 times larger. If you averaged the map's pixels you would let Greenland vote as much as Africa. Equal-angle grid cells are the same trap: a ring of cells at 80° latitude is a few percent of the area of one at the equator but would get the same vote.
 
-> [!derivation]+ Why the weight is $\cos\varphi$
-> On a sphere of radius $a$ the area element is $\mathrm dA=a^{2}\cos\varphi\,\mathrm d\varphi\,\mathrm d\lambda$ (latitude $\varphi$, longitude $\lambda$). The exact global mean of a field $T(\varphi,\lambda)$ is
+> [!derivation]+ Derivation · Why the weight is $\cos\varphi$
+> **1.** On a sphere of radius $a$ the area element is $\mathrm dA=a^{2}\cos\varphi\,\mathrm d\varphi\,\mathrm d\lambda$ (latitude $\varphi$, longitude $\lambda$).
+>
+> **2.** The exact global mean of a field $T(\varphi,\lambda)$ is
 > $$\bar T=\frac{1}{4\pi a^{2}}\int_{-\pi/2}^{\pi/2}\!\!\int_0^{2\pi}T\,a^{2}\cos\varphi\,\mathrm d\lambda\,\mathrm d\varphi=\frac{\int T\cos\varphi\,\mathrm d\varphi\,\mathrm d\lambda}{\int\cos\varphi\,\mathrm d\varphi\,\mathrm d\lambda},$$
 > since $\int\cos\varphi\,\mathrm d\varphi=2$ and $\int\mathrm d\lambda=2\pi$ give the $4\pi$. A grid cell of size $\Delta\varphi\times\Delta\lambda$ centred at $\varphi_i$ has area $A_i\approx a^{2}\cos\varphi_i\,\Delta\varphi\,\Delta\lambda\propto\cos\varphi_i$, so the discrete form is $\bar T=\sum T_i\cos\varphi_i/\sum\cos\varphi_i$, the slide's formula. See [[Area-Weighted Averaging]].
 
@@ -217,10 +222,14 @@ Slides 26–27 pose the questions: given a global-mean series, **is the warming 
 > [!intuition] A dog on a long leash
 > A walker (the forced trend) crosses a park while the dog (natural variability: El Niño, volcanoes, chance) runs around her, up to a few tenths of a kelvin away. From one photograph you cannot say where the walker is going; but from decades of photographs the average position of the dog moves steadily, and its zig-zags are small compared with the distance travelled. **Detecting** a trend means showing the walker's displacement is much larger than the dog's wanderings.
 
-> [!derivation]+ Trend and its uncertainty
-> Fit $T_i=a+b\,y_i+\epsilon_i$ over $n$ years by least squares. The slope is $b=\sum(y_i-\bar y)(T_i-\bar T)/\sum(y_i-\bar y)^2$, with standard error
+> [!derivation]+ Derivation · Trend and its uncertainty
+> **1.** Fit $T_i=a+b\,y_i+\epsilon_i$ over $n$ years by least squares.
+>
+> **2.** The slope is $b=\sum(y_i-\bar y)(T_i-\bar T)/\sum(y_i-\bar y)^2$, with standard error
 > $$\mathrm{SE}(b)=\frac{s}{\sqrt{\sum(y_i-\bar y)^2}},\qquad s^{2}=\frac{\sum\epsilon_i^{2}}{n-2}.$$
-> This assumes independent errors. Climate residuals are **autocorrelated** (a warm year tends to be followed by another warm year); with lag-1 correlation $r$ the effective number of independent points is $n_{\rm eff}=n(1-r)/(1+r)$ and the standard error is inflated by $\sqrt{n/n_{\rm eff}}$. *Numbers:* for 1975–2025, $n=51$, $s=0.106$ K, $r=0.32$: $\sum(y-\bar y)^2=51(51^2-1)/12=11{,}050$, so naive SE $=0.106/105=0.0010$ K yr⁻¹ $=0.010$ K per decade; $n_{\rm eff}=26$, inflation $1.4$, SE $=0.014$ K per decade. The trend $0.207$ K per decade is about **15 standard errors** from zero: *detection* is not in doubt.
+> This assumes independent errors. Climate residuals are **autocorrelated** (a warm year tends to be followed by another warm year); with lag-1 correlation $r$ the effective number of independent points is $n_{\rm eff}=n(1-r)/(1+r)$ and the standard error is inflated by $\sqrt{n/n_{\rm eff}}$. *Numbers:* for 1975–2025, $n=51$, $s=0.106$ K, $r=0.32$: $\sum(y-\bar y)^2=51(51^2-1)/12=11{,}050$, so naive SE $=0.106/105=0.0010$ K yr⁻¹ $=0.010$ K per decade; $n_{\rm eff}=26$, inflation $1.4$, SE $=0.014$ K per decade.
+>
+> **3.** The trend $0.207$ K per decade is about **15 standard errors** from zero: *detection* is not in doubt.
 
 > [!example] Worked example: a short window is a poor window
 > Fit the last ten years, 2016–2025 (1.01, 0.91, 0.85, 0.98, 1.01, 0.85, 0.89, 1.17, 1.28, 1.18). The slope is $0.32$ K per decade with a standard error of $\pm0.13$ (naive): it is *more than the 50-year trend* but far less certain; only 2.4 standard errors from zero, and in a different window it could as easily be near zero. Short trends are dominated by variability (a strong El Niño at the end, or the 1998 spike at the start of a window, changes them a lot). Hence "climate" trends are quoted over 30 years or more.
@@ -280,7 +289,7 @@ Slide 28 announces **Tutorial 1**: numerical problems and an analysis of the Pun
 9. **CO₂.** Calculate $F=5.35\ln(C/C_0)$ for a doubling, and the equilibrium warming with $\Lambda=0.8$ K per W m⁻².
 10. **Conceptual.** Why is a 50-year trend of the *global mean* far better determined than a 50-year trend of the temperature at one station?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $\tau=0.4/(20\times10^{-4})=200$ s; within 5 %: $e^{-t/\tau}=0.05\Rightarrow t=3.0\tau=600$ s (10 min).
 > 2. $aS/\pi=0.3\times900/\pi=86$ W m⁻²; $\Delta T=86/12=7.2$ K. Need $h>86/0.5=172$ W m⁻² K⁻¹: unrealistically high for a bare sensor, hence the screen/shade.
 > 3. SE $=3/\sqrt{100}=0.3$ K; for ±0.1 K: $N=(3/0.1)^2=900$ days.

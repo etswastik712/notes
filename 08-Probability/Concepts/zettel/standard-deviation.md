@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Standard Deviation
 
-The square root of the variance of a random variable.
+> [!result] Source note
+> The square root of the variance of a random variable.
 
 ## Links
 - needs:: [[zettel/variance]] — Standard deviation is explicitly defined as the principal square root of the variance

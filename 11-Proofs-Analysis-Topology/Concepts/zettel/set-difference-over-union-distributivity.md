@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Set Difference over Union Distributivity
 
-The set difference of a set A with a union B union C is identically equal to the intersection of differences (A minus B) and (A minus C).
+> [!definition] Definition
+> The set difference of a set A with a union B union C is identically equal to the intersection of differences (A minus B) and (A minus C).
 
 $$A - (B \cup C) = (A - B) \cap (A - C)$$
 

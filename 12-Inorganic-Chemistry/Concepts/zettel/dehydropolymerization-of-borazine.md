@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Dehydropolymerization of Borazine
 
-A condensation process where heating borazine expels molecular hydrogen to form coupled B-N bonded ring assemblies, cyclolinear polymers at lower temperatures, or white boron nitride upon high-temperature pyrolysis.
+> [!result] Source note
+> A condensation process where heating borazine expels molecular hydrogen to form coupled B-N bonded ring assemblies, cyclolinear polymers at lower temperatures, or white boron nitride upon high-temperature pyrolysis.
 
 ## Links
 

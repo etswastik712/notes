@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, taught, extra/book, src/lecture-notes, status/d
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[Particle_in_a_box.pdf#page=2|handwritten pp.2–9]], [[PH2113_states_operators_notes.pdf#page=9|SO §8.2]], [[tutorial1.pdf#page=1|Tutorial I]]. · 🟡 **extra · book:** the finite well (Griffiths §2.6).
 
+> [!definition] Definition
+> $V=0$ for $0<x<a$, $\infty$ elsewhere: $\psi_n=\sqrt{2/a}\,\sin(n\pi x/a)$, $E_n=\dfrac{n^2\pi^2\hbar^2}{2ma^2}=n^2E_1$, $n=1,2,3,\dots$ Boundary conditions $\psi(0)=\psi(a)=0$ quantise the energy.
+
 > [!intuition] In one picture
 > A standing wave that must be zero at both walls: only whole numbers of half wavelengths fit.
-
-> [!key] Definition
-> $V=0$ for $0<x<a$, $\infty$ elsewhere: $\psi_n=\sqrt{2/a}\,\sin(n\pi x/a)$, $E_n=\dfrac{n^2\pi^2\hbar^2}{2ma^2}=n^2E_1$, $n=1,2,3,\dots$ Boundary conditions $\psi(0)=\psi(a)=0$ quantise the energy.
 
 ## Results (recomputed)
 - $n-1$ nodes; parity $(-1)^{n+1}$ about the centre; stationary $\Psi_n=\psi_ne^{-iE_nt/\hbar}$.

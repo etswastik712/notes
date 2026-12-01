@@ -163,10 +163,12 @@ with $I$ the ionisation energy and $A$ the electron affinity of the species *as 
 
 so $\mathrm F^-$ is the hardest and $\mathrm I^-$ the softest halide, the empirical order of slide 79.
 
-> [!derivation] Charge transfer and the energy lowering (🔵)
-> When an acid A and a base B come together electrons flow until their electronegativities (chemical potentials) are equal; to second order
+> [!derivation] Derivation · Charge transfer and the energy lowering (🔵)
+> **1.** When an acid A and a base B come together electrons flow until their electronegativities (chemical potentials) are equal; to second order
 > $$\Delta N=\frac{\chi_A-\chi_B}{2(\eta_A+\eta_B)},\qquad\Delta E=-\frac{(\chi_A-\chi_B)^2}{4(\eta_A+\eta_B)}.$$
-> For $\mathrm{Ag^+}$ ($\chi=14.5$, $\eta=7.0$ eV): with $\mathrm F$ ($\chi=10.4$, $\eta=7.0$): $\Delta N=0.15$, $\Delta E=-0.30$ eV; with $\mathrm I$ ($\chi=6.8$, $\eta=3.7$): $\Delta N=0.37$, $\Delta E=-1.42$ eV: **the soft–soft pair exchanges more than twice the charge and gains almost five times the stabilisation.** For the hard $\mathrm{Al^{3+}}$ the formula breaks down: a bare 3+ ion has an enormous $\chi$ (74 eV), so it returns a large nominal $\Delta N$ (0.60) and $\Delta E$ (−19 eV, Practice 7). Those numbers are artefacts: the real $\mathrm{Al^{3+}}$–base interaction is dominated by the Coulomb attraction of a small, highly charged ion, which this second-order charge-transfer formula leaves out entirely. The formula is only meaningful for **comparing partners of one acid** (Ag⁺ with F against Ag⁺ with I, as above). (Even there it is crude: the ions are treated as atoms and solvation is absent.)
+> For $\mathrm{Ag^+}$ ($\chi=14.5$, $\eta=7.0$ eV): with $\mathrm F$ ($\chi=10.4$, $\eta=7.0$): $\Delta N=0.15$, $\Delta E=-0.30$ eV; with $\mathrm I$ ($\chi=6.8$, $\eta=3.7$): $\Delta N=0.37$, $\Delta E=-1.42$ eV: **the soft–soft pair exchanges more than twice the charge and gains almost five times the stabilisation.** For the hard $\mathrm{Al^{3+}}$ the formula breaks down: a bare 3+ ion has an enormous $\chi$ (74 eV), so it returns a large nominal $\Delta N$ (0.60) and $\Delta E$ (−19 eV, Practice 7). Those numbers are artefacts: the real $\mathrm{Al^{3+}}$–base interaction is dominated by the Coulomb attraction of a small, highly charged ion, which this second-order charge-transfer formula leaves out entirely.
+>
+> **2.** The formula is only meaningful for **comparing partners of one acid** (Ag⁺ with F against Ag⁺ with I, as above). (Even there it is crude: the ions are treated as atoms and solvation is absent.)
 
 > [!example] The electrostatic side (🔵, Coulomb pair energies $-1389.35\,z^2/d$ kJ/mol Å)
 > | pair | $d$ (Å) | pair energy (kJ/mol) |
@@ -209,7 +211,7 @@ so $\mathrm F^-$ is the hardest and $\mathrm I^-$ the softest halide, the empiri
 9. **Midsem-style.** Which of $\mathrm{CH_3NH_2}$ and $\mathrm{CH_3SH}$ is the better ligand for $\mathrm{Fe^{3+}}$ and for $\mathrm{Hg^{2+}}$?
 10. **Tutorial 3 Q12.** Explain why hard–hard interactions are controlled by the Madelung energy and soft–soft by London dispersion.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $\mathrm{Fe^{3+}}$ hard, $\mathrm{Cu^+}$ soft, $\mathrm{Zn^{2+}}$ borderline, $\mathrm{BF_3}$ hard, $\mathrm I_2$ soft, $\mathrm{H^-}$ soft, $\mathrm{OH^-}$ hard, $\mathrm{R_3P}$ soft, $\mathrm{CN^-}$ soft, $\mathrm{F^-}$ hard.
 > 2. $\mathrm{Hg^{2+}}$ ($\eta=7.7$, soft) binds soft $\mathrm I^-$ strongly ($\log K\approx12.9$); $\mathrm{Al^{3+}}$ (hard) does not bind $\mathrm I^-$ in water ($\mathrm{AlI_3}$ hydrolyses).
 > 3. $\mathrm{Fe^{3+}}$ hard: **N** ($\mathrm{NCS}$); $\mathrm{Pt^{2+}}$ soft in $\mathrm{[Pt(SCN)_4]^{2-}}$: **S**; $\mathrm{Pd^{2+}}$ with soft $\mathrm{PPh_3}$ co-ligands: **S**, although steric and co-ligand effects (the "symbiotic" effect) can switch it to N when $\mathrm{PPh_3}$ is replaced by hard ligands.

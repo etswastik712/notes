@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Independence of Events
 
-Two events with positive probability are independent when conditioning on one leaves the probability of the other unchanged. Equivalently, the probability of their intersection equals the product of their probabilities.
+> [!result] Source note
+> Two events with positive probability are independent when conditioning on one leaves the probability of the other unchanged. Equivalently, the probability of their intersection equals the product of their probabilities.
 
 $$P[E \cap F] = P[E]\,P[F]$$
 

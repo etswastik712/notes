@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, extra/beyond, src/own-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🔵 **Extra · beyond:** [[QM08 Quantum Tunnelling]] §3, §7 (used as the numerical check of every formula).
 
+> [!definition] Definition and key results
+> $\binom{A_{j+1}}{B_{j+1}}=M_j\binom{A_j}{B_j}$ from continuity of $\psi,\psi'$. $T$ follows from the total $M$ with $B_N=0$.
+
 > [!intuition] In one picture
 > Carry the pair (right-moving, left-moving) amplitudes across each interface with a $2\times2$ matrix; multiply the matrices for a stack.
-
-> [!key] Definition and key results
-> $\binom{A_{j+1}}{B_{j+1}}=M_j\binom{A_j}{B_j}$ from continuity of $\psi,\psi'$. $T$ follows from the total $M$ with $B_N=0$.
 
 Handles any piecewise-constant potential (barriers, wells, superlattices); `scripts/qm08_numbers.py::tmat`.
 

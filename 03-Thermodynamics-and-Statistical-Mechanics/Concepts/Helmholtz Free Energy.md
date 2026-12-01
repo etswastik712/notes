@@ -20,11 +20,11 @@ tags: [subject/thermo, type/concept, taught, src/lecture-notes, status/draft, sr
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[df0c4e121858c0be246b496dd8c39d2c_MIT8_333F13_Lec3.pdf#page=2|MIT L3 eqs. I.34–I.37]].
 
+> [!definition] Definition
+> $F=E-TS$; $\mathrm dF=-S\,\mathrm dT+J\!\cdot\!\mathrm dx$; $\delta F\le0$ at constant $T$ with no work; $J_i=(\partial F/\partial x_i)_T$, $S=-(\partial F/\partial T)_x$, $E=-T^2\partial_T(F/T)$. Statistical: $F=-k_BT\ln Z$.
+
 > [!intuition] In one picture
 > The energy available for work at constant temperature after you pay the entropy toll $TS$.
-
-> [!key] Definition
-> $F=E-TS$; $\mathrm dF=-S\,\mathrm dT+J\!\cdot\!\mathrm dx$; $\delta F\le0$ at constant $T$ with no work; $J_i=(\partial F/\partial x_i)_T$, $S=-(\partial F/\partial T)_x$, $E=-T^2\partial_T(F/T)$. Statistical: $F=-k_BT\ln Z$.
 
 ## Use
 Maxwell relation $-(\partial S/\partial x)_T=(\partial J/\partial T)_x$ comes from it. Fluid: $-(\partial F/\partial V)_T=P$ (checked for the ideal gas).

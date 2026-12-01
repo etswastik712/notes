@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Chain in a Poset
 
-A subset of a partially ordered set in which any two elements are comparable under the ordering relation.
+> [!result] Source note
+> A subset of a partially ordered set in which any two elements are comparable under the ordering relation.
 
 $$S \subseteq T \lor T \subseteq S$$
 

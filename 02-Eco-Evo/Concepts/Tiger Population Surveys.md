@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, extra/book, src/slides, src/paper,
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the slide notes that after 2006 better surveys were done using camera traps (2018: 2,461 unique tiger photographs) ([[07_Conservation Biology.pdf#page=26|slide 26]])  ·  🟡 **extra · book:** Karanth and Nichols (2010), 'Non-invasive survey methods for assessing tiger populations'
 
+> [!definition] Definition
+> Counting by signs (pugmarks) cannot separate individuals reliably; **camera-trap capture-recapture** photographs striped flanks and treats individuals as marked animals ([[Mark-Recapture Estimation]]), allowing for unequal capture probabilities, giving density estimates with confidence intervals (2018 national estimate 2,967, range 2,603-3,346). Sign-based occupancy models cover large areas.
+
 > [!intuition] In one picture
 > Count tigers without touching them: each tiger has unique stripes, so photographs act as marks.
-
-> [!key] Definition
-> Counting by signs (pugmarks) cannot separate individuals reliably; **camera-trap capture-recapture** photographs striped flanks and treats individuals as marked animals ([[Mark-Recapture Estimation]]), allowing for unequal capture probabilities, giving density estimates with confidence intervals (2018 national estimate 2,967, range 2,603-3,346). Sign-based occupancy models cover large areas.
 
 ## From pugmarks to camera traps
 Karanth and Nichols (2010): tigers are secretive, nocturnal and wide-ranging (home ranges 15 to over 1,000 km²; 5–30 km a day) at low densities (at best 12–18 per 100 km²), in 76–159 scattered populations over about 1.1 million km² across 13 countries; distance sampling and radio-telemetry cannot supply abundance. Prey-based rule of thumb: one tiger per 500 prey animals.

@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Thomson Scattering Classical Limit
 
-A classical electrodynamic model treating radiation scattering as an incident wave driving a charged particle into oscillations at the exact same frequency, reradiating waves without any wavelength shift. It is the leading low-energy, negligible-recoil limit of electromagnetic scattering.
+> [!result] Source note
+> A classical electrodynamic model treating radiation scattering as an incident wave driving a charged particle into oscillations at the exact same frequency, reradiating waves without any wavelength shift. It is the leading low-energy, negligible-recoil limit of electromagnetic scattering.
 
 $$\omega' = \omega, \quad \nu' = \nu, \quad \lambda' = \lambda$$
 

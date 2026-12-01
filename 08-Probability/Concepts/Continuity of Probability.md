@@ -15,11 +15,11 @@ tags: [subject/probability, type/concept, extra/book, src/lecture-notes, status/
 > [!syllabus] In the syllabus vs extra
 > 🟡 **extra · book:** [[ilovepdf_merged-1.pdf#page=9|class notes 12 Aug §2, 'not necessary for this course']].
 
+> [!definition] Definition
+> If $E_1\subset E_2\subset\cdots$ then $P(\bigcup E_n)=\lim P(E_n)$; if $E_1\supset E_2\supset\cdots$ then $P(\bigcap E_n)=\lim P(E_n)$.
+
 > [!intuition] In one picture
 > Probability of a growing (or shrinking) sequence of events is the limit of their probabilities.
-
-> [!key] Definition
-> If $E_1\subset E_2\subset\cdots$ then $P(\bigcup E_n)=\lim P(E_n)$; if $E_1\supset E_2\supset\cdots$ then $P(\bigcap E_n)=\lim P(E_n)$.
 
 ## Proof for increasing sequences
 Put $F_1=E_1$, $F_n=E_n\setminus\bigcup_{i<n}E_i$: pairwise disjoint, $E_n=\bigcup_{i\le n}F_i$. Countable additivity gives $P(\bigcup E_n)=\sum_nP(F_n)=\lim P(E_n)$. For decreasing sequences apply this to complements.

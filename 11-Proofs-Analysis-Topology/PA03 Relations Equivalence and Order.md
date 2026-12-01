@@ -113,7 +113,8 @@ An **equivalence relation** $\sim$ is reflexive, symmetric and transitive. The *
 > [!intuition] Partial: some pairs can't be compared
 > Divisibility is a partial order: neither 2 nor 3 divides the other. Hasse diagrams draw only the cover relations; a *chain* is a totally ordered path through it.
 
-A **partial order** is reflexive, antisymmetric and transitive; $(P,\le)$ is a **poset**. For $S\subseteq P$:
+> [!definition] Definition
+> A **partial order** is reflexive, antisymmetric and transitive; $(P,\le)$ is a **poset**. For $S\subseteq P$:
 
 > [!key] The vocabulary (keep these apart)
 > | notion | definition |
@@ -139,9 +140,11 @@ A **partial order** is reflexive, antisymmetric and transitive; $(P,\le)$ is a *
 > [!example] 🔵 Divisibility is a lattice: glb = gcd, lub = lcm
 > In Q1, $\gcd(2,3,4,6)=1$ and $\operatorname{lcm}(2,3,4,6)=12$, which are exactly the glb and lub. A poset in which every pair has a glb and a lub is a **lattice** 🟡: $(\mathbb N,\mid)$ with $\gcd,\operatorname{lcm}$, $(\mathcal P(X),\subseteq)$ with $\cap,\cup$, and $\mathbb Z^2$ with componentwise $\min,\max$ are the three examples of this section.
 
-> [!derivation] Assignment 4 Q8(a),(b)
-> (a) **Uniqueness of the minimum.** If $m,m'$ are both minima, $m\le m'$ and $m'\le m$, so $m=m'$ by antisymmetry.
-> (b) **A finite non-empty poset has a maximal element.** Pick $x_1$. If it is not maximal, some $x_2>x_1$; if $x_2$ is not maximal, some $x_3>x_2$; … The sequence is strictly increasing so all $x_i$ are distinct (transitivity + antisymmetry: $x_i=x_j$ for $i<j$ would give $x_i<x_j=x_i$), impossible in a finite set, so the process stops at a maximal element. Dually for minimal elements. (Checked on all 219 partial orders on 4 points.) This is the finite case of Zorn's lemma.
+> [!derivation] Derivation · Assignment 4 Q8(a),(b)
+> **1.** (a) **Uniqueness of the minimum.** If $m,m'$ are both minima, $m\le m'$ and $m'\le m$, so $m=m'$ by antisymmetry.
+> (b) **A finite non-empty poset has a maximal element.** Pick $x_1$.
+>
+> **2.** If it is not maximal, some $x_2>x_1$; if $x_2$ is not maximal, some $x_3>x_2$; … The sequence is strictly increasing so all $x_i$ are distinct (transitivity + antisymmetry: $x_i=x_j$ for $i<j$ would give $x_i<x_j=x_i$), impossible in a finite set, so the process stops at a maximal element. Dually for minimal elements. (Checked on all 219 partial orders on 4 points.) This is the finite case of Zorn's lemma.
 
 ## 4. Zorn's lemma and the existence of a basis
 <span class="scope-taught">taught</span> *the instructor's note [[Zorn's_lemma.pdf|Zorn's Lemma and Existence of a Basis]]*
@@ -149,16 +152,17 @@ A **partial order** is reflexive, antisymmetric and transitive; $(P,\le)$ is a *
 > [!intuition] Zorn: if every chain has a ceiling, something is maximal
 > It is the tool that lets you pick a largest object without constructing it: maximal linearly independent sets are bases, maximal ideals exist. It is equivalent to the axiom of choice.
 
-A **chain** is a subset $C\subseteq P$ in which any two elements are comparable.
+> [!definition] Definition
+> A **chain** is a subset $C\subseteq P$ in which any two elements are comparable.
 
-> [!key] Zorn's lemma
+> [!theorem] Zorn's lemma
 > Let $(P,\le)$ be a **non-empty** poset in which every chain has an upper bound in $P$. Then $P$ has a **maximal** element.
 > (It is equivalent to the Axiom of Choice; see [[Axiom of Choice]]. Why "non-empty": the empty set is a chain, and *any* element of $P$ is an upper bound for it, so the empty chain has an upper bound exactly when $P\ne\varnothing$. If you count the empty chain, the chain condition already forces $P\ne\varnothing$; texts that only look at non-empty chains must say "non-empty" separately, since the empty poset satisfies their chain condition vacuously and has no maximal element.)
 
-> [!key] Theorem. Every vector space $V$ over a field $F$ has a basis.
+> [!theorem] Theorem. Every vector space $V$ over a field $F$ has a basis.
 > A **basis** is a linearly independent set $B$ with $\mathrm{span}(B)=V$, where $\mathrm{span}(S)=\bigcap\{W\le V:S\subseteq W\}$.
 
-> [!derivation] Proof (the instructor's)
+> [!proof] Proof (the instructor's)
 > **Case $V=\{0\}$.** $\varnothing$ is linearly independent (no vectors, no relation, vacuously) and $\mathrm{span}(\varnothing)=\bigcap\{W\le V\}=\{0\}=V$ because $\{0\}$ is itself a subspace and all subspaces contain $0$.
 > **Case $V\ne\{0\}$.** Let $\mathcal P=\{S\subseteq V:S\text{ is linearly independent}\}$ ordered by $\subseteq$.
 > *Non-empty:* $\varnothing\in\mathcal P$.
@@ -201,7 +205,7 @@ A **chain** is a subset $C\subseteq P$ in which any two elements are comparable.
 9. **Congruences.** Compute $7^{100}\bmod13$ and the last digit of $3^{2026}$. Prove that every square is $\equiv0$ or $1\pmod4$ and deduce $4k+3$ is never the sum of two squares.
 10. **Zorn's hypotheses.** Show $(\mathbb N,\le)$ fails the chain condition and has no maximal element. Show that for finite $P\ne\varnothing$ the chain condition holds and a maximal element exists.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. (a) equivalence (two classes: even, odd). (b) reflexive and symmetric, **not** transitive ($0\sim1\sim2$, $0\not\sim2$). (c) $0\not\sim0$ (not reflexive); symmetric and transitive on $\mathbb Z\setminus\{0\}$ (classes: positives, negatives). (d) reflexive, transitive, antisymmetric, not symmetric: a partial (indeed total) order.
 > 2. Reflexive ($0\in\mathbb Z$), symmetric ($-n\in\mathbb Z$), transitive ($n+m\in\mathbb Z$). $[0.3]=\{0.3+k:k\in\mathbb Z\}$. Each class has exactly one representative in $[0,1)$ (its fractional part), so $\mathbb R/{\sim}\leftrightarrow[0,1)$.
 > 3. Identity: $\{(1,1),(2,2),(3,3)\}$; the others add pairs: $\{12\}\{3\}$: add $(1,2),(2,1)$; $\{13\}\{2\}$: $(1,3),(3,1)$; $\{23\}\{1\}$: $(2,3),(3,2)$; all-in-one: all 9 pairs.

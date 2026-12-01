@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, extra/beyond, src/slides, status/d
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** Gause's principle as the slide states it: no two species with the same niche can coexist ([[04-Competition_25-Aug_2026.pdf#page=7|slide 7]])  ·  🔵 **extra · beyond:** the 'n species need at least n limiting factors' form
 
+> [!definition] Definition
+> **Gause's principle:** two species with the same niche cannot coexist at constant population sizes; the better competitor eliminates the other. In resource terms, $n$ species can coexist only if there are at least $n$ independent limiting factors (compare the single-resource case, [[Tilman R-Star Rule]]).
+
 > [!intuition] In one picture
 > If two species want exactly the same thing, the one that is even slightly better at getting it will eventually take it all.
-
-> [!key] Definition
-> **Gause's principle:** two species with the same niche cannot coexist at constant population sizes; the better competitor eliminates the other. In resource terms, $n$ species can coexist only if there are at least $n$ independent limiting factors (compare the single-resource case, [[Tilman R-Star Rule]]).
 
 ## Statements and the test
 Gause (1934) showed that *Paramecium aurelia* and *P. caudatum* each reach a plateau when grown alone, but in mixed culture *P. aurelia* continues to rise and *P. caudatum* declines (slide 7). The modern, sharper statement: **$n$ species cannot coexist at constant sizes on fewer than $n$ limiting factors**. For one resource this is the $R^*$ rule ([[Tilman R-Star Rule]]); for the competition equations it is the case $\alpha_{12}\alpha_{21}>1$ or one-sided dominance ([[Lotka-Volterra Competition Model]]).

@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Coin Selection Posterior Inference under Repeated Tosses
 
-Inferring the posterior probability of having selected an unbiased coin versus a biased alternative after observing a run of identical independent toss outcomes.
+> [!result] Source note
+> Inferring the posterior probability of having selected an unbiased coin versus a biased alternative after observing a run of identical independent toss outcomes.
 
 $$P[H \mid \text{biased}] = \frac{3}{4}$$
 

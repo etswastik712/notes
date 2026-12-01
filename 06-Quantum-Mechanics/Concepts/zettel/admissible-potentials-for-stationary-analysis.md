@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Admissible Potentials for Stationary Analysis
 
-The class of scalar potentials suitable for standard stationary-state analysis, primarily real, time-independent, and piecewise-continuous functions that may exhibit finite jump discontinuities.
+> [!result] Source note
+> The class of scalar potentials suitable for standard stationary-state analysis, primarily real, time-independent, and piecewise-continuous functions that may exhibit finite jump discontinuities.
 
 $$V(x, t) = V(x)$$
 

@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Wien's Displacement Law
 
-An inverse relationship establishing that the wavelength at which a blackbody emits its maximum radiative intensity is inversely proportional to its absolute thermodynamic temperature.
+> [!result] Source note
+> An inverse relationship establishing that the wavelength at which a blackbody emits its maximum radiative intensity is inversely proportional to its absolute thermodynamic temperature.
 
 $$\lambda_{\max} \approx \frac{2898}{T}$$
 

@@ -28,6 +28,12 @@ tags: [subject/gravitation, type/chapter, extra/book, extra/beyond, src/book, st
 > - Relate the scale factor to observed redshift.
 > - Solve Friedmann evolution for simple fluids and distinguish distance measures.
 
+> [!definition] Definition · Comoving coordinate and scale factor
+> Comoving observers keep their spatial labels fixed. The scale factor converts a comoving separation into a proper distance measured on a slice of fixed cosmic time.
+
+> [!model] Model · Homogeneous isotropic universe
+> Use constant-curvature spatial slices and a coarse-grained perfect fluid. The density and equation of state determine the expansion history together with curvature and cosmological constant.
+
 ## Homogeneity and isotropy determine the geometry
 
 <span class="scope-extra-book">extra · book</span> *Schutz ch. 12; Carroll §8*
@@ -59,8 +65,12 @@ For constant $w=p/(\rho c^2)$, integration gives $\rho\propto a^{-3(1+w)}$. Pres
 
 For the flat model in Cartesian comoving coordinates and $c=1$, $g_{ij}=a^2\delta_{ij}$. The nonzero time-dependent connection coefficients are $\Gamma^0_{ij}=a\dot a\delta_{ij}$ and $\Gamma^i_{0j}=H\delta^i_j$ together with the lower-index interchange. Substitution into the curvature formula gives $R_{00}=-3\ddot a/a$ and $R_{ij}=(a\ddot a+2\dot a^2)\delta_{ij}$. Contract to obtain $R=6(\ddot a/a+H^2)$, then $G_{00}=3H^2$. The spatial equation contains $-(2\ddot a/a+H^2)g_{ij}$. In the curved spatial case the intrinsic three-curvature adds the $k/a^2$ contribution to the first equation. This explicit flat calculation shows why the first equation is first order in time and the spatial one involves acceleration.
 
-> [!derivation] Derive the redshift law for radiation density two ways
-> Energy conservation gives $\dot\epsilon+3H(\epsilon+p)=0$ with $c=1$. With $p=\epsilon/3$ it becomes $\dot\epsilon+4H\epsilon=0$, so $\epsilon\propto a^{-4}$. Independently, expanding volume lowers photon number density like $a^{-3}$, and redshift lowers energy per photon like $a^{-1}$. Both calculations agree when photons remain freely propagating and their number is conserved.
+> [!derivation] Derivation · Derive the redshift law for radiation density two ways
+> **1.** Energy conservation gives $\dot\epsilon+3H(\epsilon+p)=0$ with $c=1$.
+>
+> **2.** With $p=\epsilon/3$ it becomes $\dot\epsilon+4H\epsilon=0$, so $\epsilon\propto a^{-4}$. Independently, expanding volume lowers photon number density like $a^{-3}$, and redshift lowers energy per photon like $a^{-1}$.
+>
+> **3.** Both calculations agree when photons remain freely propagating and their number is conserved.
 
 > [!intuition] Expansion history has two questions
 > “How fast is the ruler growing now?” is $H=\dot a/a$. “How is its speed changing?” refers to $\ddot a/a$. Density, pressure and $\Lambda$ can affect them differently. An expanding matter-only universe can still decelerate.
@@ -69,18 +79,30 @@ For the flat model in Cartesian comoving coordinates and $c=1$, $g_{ij}=a^2\delt
 
 <span class="scope-extra-book">extra · book</span> *Constant-curvature spatial slices · set $c=1$ during the derivation*
 
-Write $g_{ij}=a(t)^2\gamma_{ij}$ with time-independent $\gamma$. At each fixed time the spatial Christoffel symbols of $g_{ij}$ are those of $\gamma$, since one inverse factor $a^{-2}$ cancels one factor $a^2$ in every spatial derivative. In a three-dimensional isotropic space every tangent two-plane at a point has the same sectional curvature. For the unit reference metric this gives $R^{(3)}_{ijkl}=k(\gamma_{ik}\gamma_{jl}-\gamma_{il}\gamma_{jk})$. Contract once: the first term counts three spatial dimensions and the second subtracts one, leaving $R^{(3)}_{ij}=2k\gamma_{ij}$. Spatial contraction with the *physical* metric yields $R^{(3)}=6k/a^2$. This tells you what is actually curved even in a universe that has no material called curvature.
-
-In four dimensions the time-dependent connection terms in $R_{ij}$ are the same as in the flat calculation above, with $\delta_{ij}$ replaced by $\gamma_{ij}$. The purely spatial terms supply that extra $2k\gamma_{ij}$. Thus
-$$
-R_{00}=-3\ddot a/a,\quad
-R_{ij}=(a\ddot a+2\dot a^2+2k)\gamma_{ij},\quad
-R=6[\ddot a/a+(\dot a^2+k)/a^2].
-$$
-Because $g_{00}=-1$, the combination $R_{00}+R/2$ cancels both second derivatives and gives $G_{00}=3(H^2+k/a^2)$. Insert $T_{00}=\epsilon$ and move the $\Lambda$ term across. Restoring $c$ and $\rho=\epsilon/c^2$ yields the first Friedmann equation above, with exactly the displayed sign. At fixed density, positive spatial curvature gives a smaller $H^2$.
+> [!proposition] Proposition · Curvature contribution to the Friedmann constraint
+> For an FLRW metric the curvature of each spatial slice contributes a term proportional to its sectional curvature divided by the square of the scale factor.
 
 > [!intuition] Same expansion history, different ruler test
 > A homogeneous component with $p=-\epsilon/3$ dilutes like $a^{-2}$ and can mimic curvature in a fit to $H$ alone. The geometry also determines the transverse size $aS_k(\chi)$ of a sphere. In a closed model its circumference at $\chi=\pi/2$ is $2\pi a$, whereas the flat model at the same $a,\chi$ gives $\pi^2a$. Measuring both expansion and transverse distances probes the difference.
+
+> [!derivation]+ Derivation · Curvature contribution to the Friedmann constraint
+>
+> **1. Trace intrinsic spatial curvature.**
+>
+> Write $g_{ij}=a(t)^2\gamma_{ij}$ with time-independent $\gamma$. At each fixed time the spatial Christoffel symbols of $g_{ij}$ are those of $\gamma$, since one inverse factor $a^{-2}$ cancels one factor $a^2$ in every spatial derivative. In a three-dimensional isotropic space every tangent two-plane at a point has the same sectional curvature. For the unit reference metric this gives $R^{(3)}_{ijkl}=k(\gamma_{ik}\gamma_{jl}-\gamma_{il}\gamma_{jk})$. Contract once: the first term counts three spatial dimensions and the second subtracts one, leaving $R^{(3)}_{ij}=2k\gamma_{ij}$. Spatial contraction with the *physical* metric yields $R^{(3)}=6k/a^2$. This tells you what is actually curved even in a universe that has no material called curvature.
+>
+> **2. Combine spatial and time-dependent curvature.**
+>
+> In four dimensions the time-dependent connection terms in $R_{ij}$ are the same as in the flat calculation above, with $\delta_{ij}$ replaced by $\gamma_{ij}$. The purely spatial terms supply that extra $2k\gamma_{ij}$. Thus
+> $$
+> R_{00}=-3\ddot a/a,\quad
+> R_{ij}=(a\ddot a+2\dot a^2+2k)\gamma_{ij},\quad
+> R=6[\ddot a/a+(\dot a^2+k)/a^2].
+> $$
+>
+> **3. Apply the time component of the field equation.**
+>
+> Because $g_{00}=-1$, the combination $R_{00}+R/2$ cancels both second derivatives and gives $G_{00}=3(H^2+k/a^2)$. Insert $T_{00}=\epsilon$ and move the $\Lambda$ term across. Restoring $c$ and $\rho=\epsilon/c^2$ yields the first Friedmann equation above, with exactly the displayed sign. At fixed density, positive spatial curvature gives a smaller $H^2$.
 
 Homogeneity and isotropy of the coarse-grained universe are physical inputs to FLRW. Perturbation growth, lensing along individual sight lines and a fit to cosmological survey data are outside this background derivation.
 
@@ -111,16 +133,21 @@ For a hypothetical flat geometry take $D_M=1200$ Mpc at $z=0.5$. Then a standard
 
 <span class="scope-extra-book">extra · book</span> *Schutz ch. 12; Carroll §8*
 
-Define present critical mass density $\rho_{c0}=3H_0^2/(8\pi G)$ and $\Omega_{j0}=\rho_{j0}/\rho_{c0}$. Treat $\Lambda$ as a constant term $\Omega_{\Lambda0}=\Lambda c^2/(3H_0^2)$. At $a=a_0$, the Friedmann constraint says $\Omega_{r0}+\Omega_{m0}+\Omega_{\Lambda0}+\Omega_{k0}=1$. Express every term at emission in $z$:
-$$
-\frac{H(z)^2}{H_0^2}
-=\Omega_{r0}(1+z)^4+\Omega_{m0}(1+z)^3+
-\Omega_{k0}(1+z)^2+\Omega_{\Lambda0}.
-$$
-The curvature term has its own scale dependence. It represents spatial geometry rather than a new material species. Each component is normalised to the *present* critical density here. The fraction relative to the instantaneous critical density also divides by $H(z)^2/H_0^2$.
+> [!definition] Definition
+> Define present critical mass density $\rho_{c0}=3H_0^2/(8\pi G)$ and $\Omega_{j0}=\rho_{j0}/\rho_{c0}$. Treat $\Lambda$ as a constant term $\Omega_{\Lambda0}=\Lambda c^2/(3H_0^2)$. At $a=a_0$, the Friedmann constraint says $\Omega_{r0}+\Omega_{m0}+\Omega_{\Lambda0}+\Omega_{k0}=1$. Express every term at emission in $z$:
+> $$
+> \frac{H(z)^2}{H_0^2}
+> =\Omega_{r0}(1+z)^4+\Omega_{m0}(1+z)^3+
+> \Omega_{k0}(1+z)^2+\Omega_{\Lambda0}.
+> $$
+> The curvature term has its own scale dependence. It represents spatial geometry rather than a new material species. Each component is normalised to the *present* critical density here. The fraction relative to the instantaneous critical density also divides by $H(z)^2/H_0^2$.
 
-> [!derivation] Find when acceleration changes sign
-> In a flat model with matter and positive $\Lambda$, neglect radiation at low redshift. The acceleration equation is proportional to $-\Omega_{m0}(1+z)^3/2+\Omega_{\Lambda0}$. Set it to zero to obtain $1+z_{\rm acc}=(2\Omega_{\Lambda0}/\Omega_{m0})^{1/3}$. Matter–vacuum *density equality* instead has the factor one rather than two. Pressure in the acceleration equation explains why these are different epochs.
+> [!derivation] Derivation · Find when acceleration changes sign
+> **1.** In a flat model with matter and positive $\Lambda$, neglect radiation at low redshift.
+>
+> **2.** The acceleration equation is proportional to $-\Omega_{m0}(1+z)^3/2+\Omega_{\Lambda0}$.
+>
+> **3.** Set it to zero to obtain $1+z_{\rm acc}=(2\Omega_{\Lambda0}/\Omega_{m0})^{1/3}$. Matter–vacuum *density equality* instead has the factor one rather than two. Pressure in the acceleration equation explains why these are different epochs.
 
 > [!example] Compare the dominant terms using toy inputs · 🔵 Extra beyond
 > With $\Omega_{m0}=0.3$, $\Omega_{\Lambda0}=0.7$ and flat space, the acceleration changes sign near $z=0.67$, while equality occurs near $z=0.33$. At $z=2$, the squared Hubble ratio is $0.3(27)+0.7=8.8$, so $H/H_0\simeq2.97$. These are illustrative parameters. A fitted cosmology also depends on data, model, and parameter correlations.
@@ -157,7 +184,7 @@ flowchart LR
 1. If $a$ doubles, how does a radiation energy density change?
 2. What is $z$ for emission when $a=a_0/3$?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. It falls by $2^4=16$.
 > 2. $z=2$.
 
@@ -167,7 +194,7 @@ flowchart LR
 
 Assume $k=0$, $\Lambda=0$ and pressureless matter. Normalise $a/a_0=1$ at observation. Derive $t_0$ in terms of $H_0$ and calculate the comoving transverse distance at $z=3$. Compare that with angular diameter and luminosity distances.
 
-> [!derivation]- Worked solution
+> [!solution]- Worked solution
 > 1. From the density scaling, $H(z)=H_0(1+z)^{3/2}$. Also $a\propto t^{2/3}$, so $H(t)=2/(3t)$ and $t_0=2/(3H_0)$. This is a result for that idealised history, not a general relation between age and today's Hubble constant.
 > 2. In a flat model $D_M=(c/H_0)\int_0^z(1+z')^{-3/2}dz'=(2c/H_0)[1-(1+z)^{-1/2}]$. At $z=3$ this is $c/H_0$.
 > 3. The angular diameter distance is $c/(4H_0)$, and luminosity distance is $4c/H_0$. Both use the same geometry with different source-to-observer conversions. The ratio is $16=(1+z)^2$.

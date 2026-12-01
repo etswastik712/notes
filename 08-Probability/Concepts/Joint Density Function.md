@@ -15,11 +15,11 @@ tags: [subject/probability, type/concept, extra/book, src/lecture-notes, status/
 > [!syllabus] In the syllabus vs extra
 > 🟡 **extra · book:** no lecture note in the folder; the instructor's Homework 4 uses it implicitly (the convolution formula). Ross §6.1–6.2; Blitzstein and Hwang Ch. 7.
 
+> [!definition] Definition
+> $f(x,y)\ge0$ with $\iint f=1$ and $P[(X,Y)\in B]=\iint_Bf$. Marginals $f_X(x)=\int f(x,y)\mathrm dy$. **Independent iff $f=f_Xf_Y$.** $E[g(X,Y)]=\iint gf$.
+
 > [!intuition] In one picture
 > A pdf makes probability an area under a curve; a joint pdf makes it the volume above a region of the plane.
-
-> [!key] Definition
-> $f(x,y)\ge0$ with $\iint f=1$ and $P[(X,Y)\in B]=\iint_Bf$. Marginals $f_X(x)=\int f(x,y)\mathrm dy$. **Independent iff $f=f_Xf_Y$.** $E[g(X,Y)]=\iint gf$.
 
 A support that is not a rectangle already rules out independence (uniform on a disc: $\mathrm{Cov}=0$ but dependent).
 

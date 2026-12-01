@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Radiative Extinction
 
-The total attenuation and removal of radiant energy from a propagating beam across the atmosphere, governed by the combined effects of scattering and absorption.
+> [!result] Source note
+> The total attenuation and removal of radiant energy from a propagating beam across the atmosphere, governed by the combined effects of scattering and absorption.
 
 $$K_\lambda(extinction) = K_\lambda(scattering) + K_\lambda(absorption)$$
 

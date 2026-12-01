@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Breakdown of Classical Thomson Scattering
 
-The failure of the classical driven-charge model to account for the shifted spectral component observed when radiation interacts with electrons at high photon energies. The classical continuous-wave model lacks single-collision energy and momentum quantization, rendering it insufficient whenever recoil energy is non-negligible.
+> [!result] Source note
+> The failure of the classical driven-charge model to account for the shifted spectral component observed when radiation interacts with electrons at high photon energies. The classical continuous-wave model lacks single-collision energy and momentum quantization, rendering it insufficient whenever recoil energy is non-negligible.
 
 $$\frac{h\nu}{m_e c^2} \ll 1$$
 

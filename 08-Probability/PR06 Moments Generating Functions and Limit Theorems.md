@@ -104,7 +104,7 @@ Raw moments $E[X^k]$ and central moments $\mu_k=E[(X-\mu)^k]=\sum_{j=0}^k\binom 
 > [!key] Why "generating function" (lecture p.2)
 > $M_X(t)=E[e^{tX}]$ is required to exist on $-\delta<t<\delta$ for some $\delta>0$. It is the **exponential generating function** of the numbers $a_n=E[X^n]$: in combinatorics the EGF of $\{a_n\}_{n\ge0}$ is the formal power series $\sum_{n\ge0}a_n\dfrac{x^n}{n!}$. Hence **$E[X^n]$ is $n!$ times the coefficient of $t^n$** in the Taylor expansion of $M_X(t)$ (the "this is $E(X^n)$" arrows in the lecture), the same statement as $E[X^n]=M_X^{(n)}(0)$ below.
 
-> [!key] Definition and basic theorems
+> [!definition] Definition and basic theorems
 > $$M_X(t)=E\big[e^{tX}\big]=\sum_xe^{tx}p(x)\ \text{ or }\ \int e^{tx}f(x)\,\mathrm dx,$$
 > defined for those $t$ where it is finite; "the MGF exists" means it is finite on some interval $(-h,h)$.
 > 1. **Moments:** $E[X^k]=M_X^{(k)}(0)$.
@@ -113,7 +113,7 @@ Raw moments $E[X^k]$ and central moments $\mu_k=E[(X-\mu)^k]=\sum_{j=0}^k\binom 
 > 4. **Uniqueness (stated):** if $M_X=M_Y$ on an interval around 0 then $X$ and $Y$ have the same cdf.
 > 5. **Continuity (stated):** if $M_{X_n}(t)\to M_X(t)$ for $|t|<h$ then $X_n\to X$ in distribution.
 
-> [!derivation] Proofs of 1–3
+> [!derivation] Derivation · Proofs of 1–3
 > 1. Expand $e^{tX}=\sum_k\tfrac{t^k}{k!}X^k$ and take expectations term by term: $M_X(t)=\sum_k\tfrac{t^k}{k!}E[X^k]$; the coefficient of $t^k/k!$ is $E[X^k]$, so the $k$-th derivative at 0 is $E[X^k]$.
 > 2. $E[e^{t(aX+b)}]=e^{bt}E[e^{(at)X}]=e^{bt}M_X(at)$.
 > 3. $E[e^{t\sum X_i}]=E[\prod e^{tX_i}]=\prod E[e^{tX_i}]$, since for independent variables the expectation of a product is the product of expectations (PR04 §6).
@@ -123,26 +123,32 @@ Raw moments $E[X^k]$ and central moments $\mu_k=E[(X-\mu)^k]=\sum_{j=0}^k\binom 
 
 Write $q=1-p$.
 
-> [!derivation] Bernoulli, binomial
+> [!derivation] Derivation · Bernoulli, binomial
 > **Bernoulli$(p)$:** $M(t)=e^{t\cdot0}q+e^{t\cdot1}p=q+pe^t$.
 > **Binomial$(n,p)$:** $M(t)=\sum_{k=0}^ne^{tk}\binom nkp^kq^{n-k}=\sum_k\binom nk(pe^t)^kq^{n-k}=(q+pe^t)^n$ (binomial theorem).
 > *Moments:* $M'(t)=npe^t(q+pe^t)^{n-1}\Rightarrow E[X]=np$; $M''(0)=n(n-1)p^2+np\Rightarrow\mathrm{Var}=np(1-p)$ (agrees with PR04).
 
-> [!derivation] Poisson$(\lambda)$
+> [!derivation] Derivation · Poisson$(\lambda)$
 > $M(t)=\sum_{k\ge0}e^{tk}e^{-\lambda}\dfrac{\lambda^k}{k!}=e^{-\lambda}\sum_k\dfrac{(\lambda e^t)^k}{k!}=e^{-\lambda}e^{\lambda e^t}=\exp\big(\lambda(e^t-1)\big)$ for all $t$.
 > $M'=\lambda e^tM\Rightarrow E[X]=\lambda$; $M''(0)=\lambda^2+\lambda$; $M'''(0)=\lambda^3+3\lambda^2+\lambda$ (matches the recursion of PR04 §4: $E[X^3]=22$ for $\lambda=2$).
 
-> [!derivation] Geometric$(p)$ and negative binomial$(r,p)$ (trials)
-> $M(t)=\sum_{n\ge1}e^{tn}q^{n-1}p=pe^t\sum_{n\ge0}(qe^t)^n=\dfrac{pe^t}{1-qe^t}$ for $qe^t<1$, i.e. $t<-\ln q$. Then $M'(0)=\tfrac1p$ and $M''(0)-M'(0)^2=\tfrac{1-p}{p^2}$. Since NegBin$(r,p)$ is a sum of $r$ independent geometrics, $M(t)=\Big(\dfrac{pe^t}{1-qe^t}\Big)^r$, mean $r/p$, variance $r(1-p)/p^2$ (PR04).
+> [!derivation] Derivation · Geometric$(p)$ and negative binomial$(r,p)$ (trials)
+> **1.** $M(t)=\sum_{n\ge1}e^{tn}q^{n-1}p=pe^t\sum_{n\ge0}(qe^t)^n=\dfrac{pe^t}{1-qe^t}$ for $qe^t<1$, i.e. $t<-\ln q$. Then $M'(0)=\tfrac1p$ and $M''(0)-M'(0)^2=\tfrac{1-p}{p^2}$.
+>
+> **2.** Since NegBin$(r,p)$ is a sum of $r$ independent geometrics, $M(t)=\Big(\dfrac{pe^t}{1-qe^t}\Big)^r$, mean $r/p$, variance $r(1-p)/p^2$ (PR04).
 
-> [!derivation] Uniform, exponential
+> [!derivation] Derivation · Uniform, exponential
 > **Uniform$(a,b)$:** $M(t)=\int_a^b\dfrac{e^{tx}}{b-a}\mathrm dx=\dfrac{e^{tb}-e^{ta}}{t(b-a)}$ ($t\ne0$, $M(0)=1$); for $U(0,1)$, $M(t)=\tfrac{e^t-1}t=\sum_k\tfrac{t^k}{(k+1)!}$ so $E[X^k]=\tfrac1{k+1}$.
 > **Exponential$(\lambda)$:** $M(t)=\lambda\int_0^\infty e^{-(\lambda-t)x}\mathrm dx=\dfrac\lambda{\lambda-t}$ for $t<\lambda$; expanding, $\sum_k(t/\lambda)^k$, so $E[X^k]=k!/\lambda^k$.
 
-> [!derivation] Standard normal and $N(\mu,\sigma^2)$
-> $M_Z(t)=\dfrac1{\sqrt{2\pi}}\displaystyle\int e^{tx}e^{-x^2/2}\mathrm dx$. Complete the square, $x^2-2tx=(x-t)^2-t^2$:
+> [!derivation] Derivation · Standard normal and $N(\mu,\sigma^2)$
+> **1.** $M_Z(t)=\dfrac1{\sqrt{2\pi}}\displaystyle\int e^{tx}e^{-x^2/2}\mathrm dx$. Complete the square, $x^2-2tx=(x-t)^2-t^2$:
 > $$M_Z(t)=e^{t^2/2}\cdot\frac1{\sqrt{2\pi}}\int e^{-(x-t)^2/2}\mathrm dx=e^{t^2/2},$$
-> since the last integral is the total mass of an $N(t,1)$ density. With $X=\mu+\sigma Z$ and the linear-map rule, $M_X(t)=e^{\mu t}M_Z(\sigma t)=\exp\big(\mu t+\tfrac12\sigma^2t^2\big)$. Differentiating gives $E[X]=\mu$, $\mathrm{Var}[X]=\sigma^2$ and $E[(X-\mu)^4]=3\sigma^4$; the series $e^{t^2/2}=\sum_k\tfrac{t^{2k}}{2^kk!}$ gives $E[Z^{2k}]=\tfrac{(2k)!}{2^kk!}$.
+> since the last integral is the total mass of an $N(t,1)$ density.
+>
+> **2.** With $X=\mu+\sigma Z$ and the linear-map rule, $M_X(t)=e^{\mu t}M_Z(\sigma t)=\exp\big(\mu t+\tfrac12\sigma^2t^2\big)$.
+>
+> **3.** Differentiating gives $E[X]=\mu$, $\mathrm{Var}[X]=\sigma^2$ and $E[(X-\mu)^4]=3\sigma^4$; the series $e^{t^2/2}=\sum_k\tfrac{t^{2k}}{2^kk!}$ gives $E[Z^{2k}]=\tfrac{(2k)!}{2^kk!}$.
 
 > [!pitfall] Existence region
 > The exponential MGF exists only for $t<\lambda$, the geometric for $t<-\ln q$, the Cauchy for no $t\neq0$. A formula without its domain is incomplete, and uniqueness needs an interval around 0.
@@ -192,8 +198,10 @@ Write $q=1-p$.
 > [!example] Independent Poissons add (🔵)
 > $M_{X+Y}(t)=e^{\lambda_1(e^t-1)}e^{\lambda_2(e^t-1)}=e^{(\lambda_1+\lambda_2)(e^t-1)}$: $X+Y\sim$ Poisson$(\lambda_1+\lambda_2)$. Similarly $\sum$ of $n$ iid Bernoulli$(p)$ has MGF $(q+pe^t)^n$, which proves that the sum is binomial.
 
-> [!derivation] The Poisson limit by MGFs (🔵; compare PR03 §5)
-> $X_n\sim$ Bin$(n,c/n)$ has $M_n(t)=\big(1+\tfrac cn(e^t-1)\big)^n\to e^{c(e^t-1)}$ as $n\to\infty$, using $(1+a_n/n)^n\to e^{a}$ when $a_n\to a$. This is the MGF of Poisson$(c)$, so by the continuity theorem Bin$(n,c/n)\to$ Poisson$(c)$ in distribution. Numerically at $t=0.7$, $c=3.2$: $M_{100}=24.349$, $M_{10^4}=25.623$, $M_{10^6}=25.636$, limit $25.636$.
+> [!derivation] Derivation · The Poisson limit by MGFs (🔵; compare PR03 §5)
+> **1.** $X_n\sim$ Bin$(n,c/n)$ has $M_n(t)=\big(1+\tfrac cn(e^t-1)\big)^n\to e^{c(e^t-1)}$ as $n\to\infty$, using $(1+a_n/n)^n\to e^{a}$ when $a_n\to a$.
+>
+> **2.** This is the MGF of Poisson$(c)$, so by the continuity theorem Bin$(n,c/n)\to$ Poisson$(c)$ in distribution. Numerically at $t=0.7$, $c=3.2$: $M_{100}=24.349$, $M_{10^4}=25.623$, $M_{10^6}=25.636$, limit $25.636$.
 
 ## 5. Inequalities and limit theorems
 <span class="scope-extra-book">extra · book</span> *AI notes Example 2.8 and §1.5; Ross Ch. 8; Blitzstein and Hwang Ch. 10*
@@ -211,14 +219,16 @@ Write $q=1-p$.
 > $$P\big[|\bar X_n-\mu|>\varepsilon\big]\le\frac{\sigma^2}{n\varepsilon^2}\to0 .$$
 > For the mean of $n=100$ dice and $\varepsilon=0.25$: bound $0.467$, true probability $0.135$ (simulation of 200,000 runs).
 
-> [!key] Central limit theorem
+> [!theorem] Central limit theorem
 > If $X_i$ are iid with mean $\mu$ and variance $\sigma^2>0$ (MGF finite near 0), then
 > $$S_n^*=\frac{\sum_{i=1}^nX_i-n\mu}{\sigma\sqrt n}\ \xrightarrow{\ d\ }\ N(0,1),\qquad\text{i.e. }P[S_n^*\le x]\to\Phi(x).$$
 
-> [!derivation] Proof by MGFs (AI notes Example 2.8)
-> Put $Z_i=(X_i-\mu)/\sigma$, so $E[Z_i]=0$, $E[Z_i^2]=1$ and $S_n^*=\tfrac1{\sqrt n}\sum Z_i$. By independence $M_{S_n^*}(t)=\big[M_Z(t/\sqrt n)\big]^n$. Taylor-expanding $M_Z(s)=1+0\cdot s+\tfrac12s^2+o(s^2)$ at $s=t/\sqrt n$:
+> [!proof] Proof by MGFs (AI notes Example 2.8)
+> **1.** Put $Z_i=(X_i-\mu)/\sigma$, so $E[Z_i]=0$, $E[Z_i^2]=1$ and $S_n^*=\tfrac1{\sqrt n}\sum Z_i$. By independence $M_{S_n^*}(t)=\big[M_Z(t/\sqrt n)\big]^n$. Taylor-expanding $M_Z(s)=1+0\cdot s+\tfrac12s^2+o(s^2)$ at $s=t/\sqrt n$:
 > $$M_{S_n^*}(t)=\Big(1+\frac{t^2}{2n}+o\big(\tfrac1n\big)\Big)^n\longrightarrow e^{t^2/2},$$
-> the $N(0,1)$ MGF. The continuity theorem gives convergence in distribution. (The Lyapunov version allows non-identical independent terms provided $\sum E|X_i-\mu_i|^{2+\delta}/s_n^{2+\delta}\to0$, so that no single term dominates the variance.)
+> the $N(0,1)$ MGF.
+>
+> **2.** The continuity theorem gives convergence in distribution. (The Lyapunov version allows non-identical independent terms provided $\sum E|X_i-\mu_i|^{2+\delta}/s_n^{2+\delta}\to0$, so that no single term dominates the variance.)
 
 ![[fig_pr06_clt.png]]
 *Figure PR6.2. A: standardised sums of $n$ iid Exp$(1)$ variables (Gamma$(n,1)$ densities) against the standard normal. B: the largest gap between the exact cdf and $\Phi$ falls like $1/\sqrt n$ and follows the leading Edgeworth term $\gamma_1/(6\sqrt{2\pi n})$ with $\gamma_1=2$ (🔵).*
@@ -289,7 +299,7 @@ Write $q=1-p$.
 9. **CLT.** 100 independent fair dice are rolled. Approximate $P[\text{sum}\le340]$.
 10. **Continuity correction.** Approximate $P[X\ge60]$ for $X\sim$ Bin$(100,0.5)$, with and without the correction, and compare with the exact value $0.0284$.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $M(t)=\tfrac14e^{-t}+\tfrac12+\tfrac14e^{2t}$. $M'(0)=-\tfrac14+\tfrac12=\tfrac14$, so $E[X]=\tfrac14$; $M''(0)=\tfrac14+1=\tfrac54$, so $E[X^2]=\tfrac54$ (check from the pmf: $\tfrac14+\tfrac{4}{4}=\tfrac54$ ✓).
 > 2. $M(t)=\sum_k\binom nk(pe^t)^kq^{n-k}=(q+pe^t)^n$. For $n=4$, $p=q=\tfrac12$: $M=\tfrac1{16}(1+e^t)^4$; $E[X^3]=\tfrac1{16}\sum_kk^3\binom4k=\tfrac{4+48+108+64}{16}=\tfrac{224}{16}=14$, in agreement with the factorial-moment formula $np+3n(n-1)p^2+n(n-1)(n-2)p^3=2+3\cdot3+3=14$.
 > 3. $M(t)=\dfrac\lambda{\lambda-t}$ for $t<\lambda$; $E[X^3]=3!/\lambda^3=6/\lambda^3$.
@@ -329,8 +339,10 @@ Write $q=1-p$.
 ## 7. Weeks 6–7 lectures: what they add (added 2026-11-21)
 <span class="scope-taught">taught</span> *[[week6_lectures.pdf]] pp.1–4 and [[week7_lectures.pdf]] pp.1–4 (handwritten, read as page images); numbers `scripts/pr_week67_numbers.py`* #quiz/probability
 
-> [!key] Cauchy–Schwarz for random variables (Week 6 p.1)
+> [!proposition] Cauchy–Schwarz for random variables (Week 6 p.1)
 > $|E(XY)|\le\sqrt{E(X^2)E(Y^2)}$.
+
+> [!proof] Proof · Cauchy–Schwarz for random variables (Week 6 p.1)
 > **Proof 1** (discriminant): $E\big((X+tY)^2\big)\ge0$ for all $t$, i.e. $t^2E(Y^2)+2tE(XY)+E(X^2)\ge0$. If $E(Y^2)=0$, the linear function $E(X^2)+2tE(XY)\ge0$ for all $t$ forces $E(XY)=0$. Otherwise complete the square: $\big(t\sqrt{E(Y^2)}+\frac{E(XY)}{\sqrt{E(Y^2)}}\big)^2+E(X^2)-\frac{E(XY)^2}{E(Y^2)}\ge0$, so $E(X^2)-\frac{E(XY)^2}{E(Y^2)}\ge0$.
 > **Proof 2** (via covariance): $|E(XY)|=|\mathrm{Cov}(X,Y)+E(X)E(Y)|\le|E(X)||E(Y)|+\sqrt{\mathrm{Var}X\,\mathrm{Var}Y}$ (using $|\mathrm{Cov}|\le\sqrt{\mathrm{Var}\,\mathrm{Var}}$), which is the dot product of $(|E X|,\sqrt{\mathrm{Var}X})$ and $(|EY|,\sqrt{\mathrm{Var}Y})$, hence $\le\sqrt{(E X)^2+\mathrm{Var}X}\sqrt{(EY)^2+\mathrm{Var}Y}=\sqrt{E(X^2)E(Y^2)}$ by the vector Cauchy–Schwarz inequality.
 > **Application** (pp.1–2): if $X_1,X_2$ have MGFs finite for $|t|<2\varepsilon$, then the joint MGF $M_{\vec X}(t_1,t_2)=E\big(e^{t_1X_1}e^{t_2X_2}\big)\le\sqrt{M_{X_1}(2t_1)M_{X_2}(2t_2)}$ is finite for $|t_1|,|t_2|<\varepsilon$.
@@ -339,7 +351,7 @@ Write $q=1-p$.
 > If $g''\ge0$ (convex), $E(g(X))\ge g(E(X))$. **Proof:** the graph lies above its tangent at $\mu=E(X)$: $g(x)\ge g(\mu)+g'(\mu)(x-\mu)$; take expectations (if $Y\ge X$ then $E Y\ge E X$): $E g(X)\ge g(\mu)+g'(\mu)\cdot0$. Example $g(x)=x^2$: $E(X^2)-(EX)^2=\mathrm{Var}X\ge0$.
 > **Markov's proof in the lecture:** reduce to $a=1$ via $X/a$; $Y=\mathbf 1\{X\ge1\}\le X$, so $P(X\ge1)=E(Y)\le E(X)$. **Chebyshev** (p.3) in the form $P\big(|\tfrac{X-\mu}\sigma|\ge a\big)\le\tfrac1{a^2}$: Markov on $Y=(X-\mu)^2/\sigma^2$, $E(Y)=1$. **WLLN** (pp.3–4): $\mathrm{Var}\bar X_n=\sigma^2/n$, so $P(|\bar X_n-\mu|\ge\varepsilon)\le\sigma^2/n\varepsilon^2\to0$ by the sandwich theorem: $\bar X_n\to\mu$ **in probability**. **Strong law** (p.4, without proof): $\bar X_n\to\mu$ **with probability 1**: $\lim_n\bar X_n(x)=\mu$ for all outcomes $x$ outside a set $B$ with $P(B)=0$.
 
-> [!derivation] The lecture's proof of the CLT (Week 7 pp.1–3)
+> [!proof] Proof · The lecture's proof of the CLT (Week 7 pp.1–3)
 > **Lemma** (proof skipped): if $M_{Z_n}(t)\to M_Z(t)$ for all $t$, then $F_{Z_n}(x)\to F_Z(x)$ at every continuity point of $F_Z$.
 > WLOG $\mu=0$, $\sigma=1$ (replace $X_i$ by $(X_i-\mu)/\sigma$). Then $\frac{\bar X_n-\mu}{\sigma/\sqrt n}=\frac1{\sqrt n}\sum X_i$ and its MGF is $M(t/\sqrt n)^n$. Let $L(t)=\ln M(t)$: $L(0)=0$, $L'(0)=M'(0)/M(0)=0$, $L''(0)=\frac{M''(0)}{M(0)}-\frac{M'(0)^2}{M(0)^2}=1$. It suffices that $nL(t/\sqrt n)\to t^2/2$. With $y=1/\sqrt n$, two applications of l'Hôpital ($0/0$ each time, since $L(0)=L'(0)=0$):
 > $$\lim_{y\to0}\frac{L(ty)}{y^2}=\lim_{y\to0}\frac{tL'(ty)}{2y}=\lim_{y\to0}\frac{t^2L''(ty)}2=\frac{t^2}2 .$$

@@ -11,7 +11,7 @@ tags: [subject/climate, type/concept, taught, extra/beyond, src/suhas-pre, statu
 
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-beyond">extra · beyond</span>
 
-> [!key] Definition
+> [!definition] Definition
 > **Convective adjustment** replaces the details of convection by a rule: wherever the lapse rate of a column would exceed a critical value $\Gamma_c$ (the dry adiabatic 9.8 K km⁻¹, or the observed ≈6.5 K km⁻¹, or the moist adiabat), mix the layers just enough to bring it back to $\Gamma_c$, conserving energy.
 
 The taught statement (Suhas pre-midsem; M&P §4.7): convection transports heat upward until "the environment itself approaches a state of neutrality", producing **radiative–convective equilibrium**: a convective profile below the tropopause, radiative above.

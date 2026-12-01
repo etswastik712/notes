@@ -12,11 +12,11 @@ tags: [subject/group-theory, type/concept, src/book, status/draft]
 > [!info] Source
 > Kurzweil–Stellmacher; written up in [[GT06 Permutation Groups]].
 
+> [!result] Key facts
+> $|G|=n\,|G_\alpha|$; $S_n$ is $n$-transitive, $A_n$ is $(n-2)$-transitive.
+
 > [!intuition] In one picture
 > An action with a single orbit; regular if the point stabiliser is trivial.
-
-> [!key] Key facts
-> $|G|=n\,|G_\alpha|$; $S_n$ is $n$-transitive, $A_n$ is $(n-2)$-transitive.
 
 ## In this vault
 Equivalent atoms of a molecule are one orbit of the point group.

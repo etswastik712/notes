@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Soft Acid
 
-A Lewis acid containing more polarizable acceptor centers that forms complexes with pronounced covalent character. It exhibits a halide binding preference of fluoride < chloride < bromide < iodide.
+> [!result] Source note
+> A Lewis acid containing more polarizable acceptor centers that forms complexes with pronounced covalent character. It exhibits a halide binding preference of fluoride < chloride < bromide < iodide.
 
 $$\text{F}^- < \text{Cl}^- < \text{Br}^- < \text{I}^-$$
 

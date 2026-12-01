@@ -20,7 +20,7 @@ tags: [subject/landscapes, type/concept, taught, src/slides, status/draft]
 
 ![[dec_034.jpg|360]] ![[dec_035.jpg|360]]
 
-> [!key] Key facts
+> [!result] Key facts
 > - Elevations ≈1,330, 1,225, 1,000, 920, 700, 600 m (slide 34).
 > - Governed by etchplanation (tropical weathering), pediplanation (scarp retreat), lithological differential erosion and Quaternary block displacement.
 > - Periodic uplift re-incises older surfaces and leaves them as tablelands.

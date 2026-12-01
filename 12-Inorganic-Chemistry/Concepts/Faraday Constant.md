@@ -15,11 +15,11 @@ tags: [subject/chemistry, type/concept, taught, src/slides, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** S&A §5.2.
 
+> [!definition] Definition and key results
+> $F=96485$ C/mol; $RT/F=25.69$ mV at 298 K; $(RT/F)\ln10=59.16$ mV.
+
 > [!intuition] In one picture
 > The charge of one mole of electrons: the conversion between joules and volts.
-
-> [!key] Definition and key results
-> $F=96485$ C/mol; $RT/F=25.69$ mV at 298 K; $(RT/F)\ln10=59.16$ mV.
 
 $\Delta G=-\nu FE$: 1 V × 1 electron = 96.5 kJ/mol.
 

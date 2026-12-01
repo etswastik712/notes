@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Negative Binomial Distribution as Sum of Geometrics
 
-A Negative Binomial(k, p) random variable, representing the number of independent Bernoulli(p) trials needed to observe the k-th success, decomposes into a sum of k independent Geometric(p) random variables representing the waiting times between successive successes.
+> [!result] Source note
+> A Negative Binomial(k, p) random variable, representing the number of independent Bernoulli(p) trials needed to observe the k-th success, decomposes into a sum of k independent Geometric(p) random variables representing the waiting times between successive successes.
 
 $$Y = X_1 + X_2 + \cdots + X_k$$
 

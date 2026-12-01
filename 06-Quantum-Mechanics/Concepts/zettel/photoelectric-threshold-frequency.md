@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Photoelectric Threshold Frequency
 
-The minimum frequency of incident light required to eject electrons from a metal surface. Below this threshold, no electrons are emitted regardless of intensity because individual photons lack the energy required to overcome the work function.
+> [!result] Source note
+> The minimum frequency of incident light required to eject electrons from a metal surface. Below this threshold, no electrons are emitted regardless of intensity because individual photons lack the energy required to overcome the work function.
 
 $$E_\gamma = h\nu$$
 

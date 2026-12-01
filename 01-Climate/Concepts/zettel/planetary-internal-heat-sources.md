@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Planetary Internal Heat Sources
 
-Non-solar interior thermal energy mechanisms that elevate giant gas planet temperatures above bare-insolation radiative balance, consisting of primordial accretion heat, gravitational contraction, and helium differentiation.
+> [!result] Source note
+> Non-solar interior thermal energy mechanisms that elevate giant gas planet temperatures above bare-insolation radiative balance, consisting of primordial accretion heat, gravitational contraction, and helium differentiation.
 
 ## Links
 - contrasts-with:: [[zettel/zero-dimensional-energy-balance-model]] — Violates the zero-dimensional energy balance model's underlying assumption that incoming solar radiation is the sole planetary energy input

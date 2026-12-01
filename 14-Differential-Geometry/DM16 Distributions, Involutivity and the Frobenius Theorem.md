@@ -59,7 +59,7 @@ flowchart LR
 ## 1. Distributions
 <span class="scope-taught">taught</span> *Source: DG29* · <span class="scope-extra-book">extra · book</span> *[[John M. Lee - Introduction to Smooth Manifolds.pdf#page=509|Lee p. 491]], Example 19.1*
 
-> [!key] Definition (DG29; Lee p. 491)
+> [!definition] Definition (DG29; Lee p. 491)
 > A **distribution of rank $k$** on a smooth $n$-manifold $M$ is a subset $D\subseteq TM$, $D=\coprod_{p}D_p$, where every $D_p\subseteq T_pM$ is a $k$-dimensional linear subspace, that is **smooth**: each point has a neighbourhood $U$ and smooth vector fields $V_1,\dots,V_k$ on $U$ such that $V_1|_q,\dots,V_k|_q$ is a basis of $D_q$ for every $q\in U$ ("$D$ is locally spanned by $V_1,\dots,V_k$"; a rank-$k$ subbundle of $TM$, [[DM04 The Tangent Bundle and the Rank Theorem]]). Other names: tangent distribution, $k$-plane field, tangent subbundle.
 
 The word has nothing to do with generalised functions; it is a **choice of $k$-plane at every point, varying smoothly**. A rank-1 distribution is a line field: a nowhere-vanishing vector field gives one, and conversely (locally) a line field is spanned by a field, so ODE theory ([[DM12 Integral Curves, Flows and Flowouts]]) says every point lies on an **integral curve**. The new phenomenon starts at rank 2.
@@ -82,8 +82,10 @@ The word has nothing to do with generalised functions; it is a **choice of $k$-p
 > [!key] Involutive (DG29; Lee p. 492)
 > $D$ is **involutive** if for every open $U\subseteq M$ and all smooth vector fields $X,Y$ on $U$ with $X_p,Y_p\in D_p$ for all $p\in U$ (**local sections of $D$**), also $[X,Y]_p\in D_p$ for all $p\in U$.
 
-> [!key] Proposition 19.3: integrable ⇒ involutive (DG29)
-> *Proof.* Let $X,Y$ be local sections of an integrable $D$ on $U$ and $p\in U$; let $S$ be an integral manifold through $p$, $\iota:S\hookrightarrow M$. Since $X_q,Y_q\in D_q=T_qS$ for $q\in S$, the restrictions $X|_S,Y|_S$ are tangent to $S$, so they are vector fields on $S$ that are $\iota$-related to $X,Y$; by naturality of the bracket ([[DM10 Vector Fields and Lie Brackets]] §4, Cor 8.32) $[X|_S,Y|_S]$ is $\iota$-related to $[X,Y]$, so $[X,Y]_p\in T_pS=D_p$. $\square$
+> [!proof] Proof of Proposition 19.3
+> **1.** Let $X,Y$ be local sections of an integrable $D$ on $U$ and $p\in U$; let $S$ be an integral manifold through $p$, $\iota:S\hookrightarrow M$.
+>
+> **2.** Since $X_q,Y_q\in D_q=T_qS$ for $q\in S$, the restrictions $X|_S,Y|_S$ are tangent to $S$, so they are vector fields on $S$ that are $\iota$-related to $X,Y$; by naturality of the bracket ([[DM10 Vector Fields and Lie Brackets]] §4, Cor 8.32) $[X|_S,Y|_S]$ is $\iota$-related to $[X,Y]$, so $[X,Y]_p\in T_pS=D_p$. $\square$
 
 **Two reformulations** (Lee):
 - **Prop 19.2.** $D$ is involutive $\iff$ $\Gamma(D)$, the space of smooth global sections, is a **Lie subalgebra of $\mathfrak X(M)$**. (*Proof, ⇐:* extend local sections by a bump function equal to $1$ near $p$; $[\psi X,\psi Y]=\psi^2[X,Y]+\psi X(\psi)Y-\psi Y(\psi)X$ and the last two terms are in $\Gamma(D)$, equal to $[X,Y]$ near $p$.)
@@ -138,7 +140,7 @@ The gap scales as the **area, i.e. quadratically in the loop size**: this is the
 >
 > **Commutation.** Naturality of the bracket gives $d\pi_q[V_i,V_j]_q=[\partial_i,\partial_j]=0$. By involutivity $[V_i,V_j]$ takes values in $D$, and $d\pi$ is injective on $D$, so $[V_i,V_j]=0$. $\square$
 
-> [!key] Corollary 19.13 (Lee p. 498)
+> [!corollary] Corollary 19.13 (Lee p. 498)
 > If $D$ is involutive of rank $k$ and $S$ is an embedded submanifold of codimension $k$ with $T_pS$ **complementary** to $D_p$, then there is a flat chart $(s^i)$ for $D$ centred at $p$ with $S\cap U=\{s^1=\dots=s^k=0\}$.
 
 **How to find a flat chart in practice (Lee Ex. 19.14).** The proof is a recipe: *project, lift to commuting fields, flow out of a transversal.* $D=\mathrm{span}\{X,Y\}$ with $X=x\partial_x+\partial_y+x(y+1)\partial_z$, $Y=\partial_x+y\partial_z$ is involutive ($[X,Y]=-Y$, §2). It is complementary to $\partial_z$, so use $\pi(x,y,z)=(x,y)$. Fields in $D$ that are $\pi$-related to $\partial_x,\partial_y$ must be of the form $V=\partial_x+u\partial_z$, $W=\partial_y+v\partial_z$; solving gives
@@ -147,8 +149,10 @@ Their flows are explicit, $\alpha_t(x,y,z)=(x+t,\,y,\,z+ty)$ and $\beta_t(x,y,z)
 $$\Phi(u,v,w)=\alpha_u\circ\beta_v(0,0,w)=(u,\ v,\ w+uv),\qquad \Phi^{-1}(x,y,z)=(x,\ y,\ z-xy).$$
 So the **flat coordinates are $(u,v,w)=(x,y,z-xy)$ and the integral manifolds are the level sets of $w=z-xy$** (a *global* chart, so these are all of them). Check: $X(w)=x(y+1)-(xy+x)=0$ and $Y(w)=y-y=0$; at 200 random points $|dw(X)|,|dw(Y)|=0$ to machine precision. This is figure A. Compare with the **non-integrable** $\partial_x+y\partial_z$, $\partial_y$: the surfaces $z=xy+c$ are tangent to $\partial_x+y\partial_z$, but their tangent plane contains $\partial_y+x\partial_z$, not $\partial_y$.
 
-> [!key] Proposition 19.16: the local structure of integral manifolds (Lee p. 500; used in DM17)
+> [!proposition] Proposition 19.16: the local structure of integral manifolds (Lee p. 500; used in DM17)
 > Let $(U,x^i)$ be a flat chart for an involutive $D$ and $H$ **any** integral manifold. Then $H\cap U$ is a **countable disjoint union of open subsets of parallel $k$-slices**, each open in $H$ and embedded in $M$.
+
+> [!proof] Proof of Proposition 19.16
 > *Proof sketch.* $H\cap U=\iota^{-1}(U)$ is open in $H$, so it is a countable union of connected components $V$. On $V$ the pullbacks of the defining forms $dx^{k+1},\dots,dx^n$ vanish, so $x^{k+1},\dots,x^n$ are constant: $V$ lies in one slice $S$. The inclusion $V\to S$ is an injective immersion between manifolds of the same dimension, a local diffeomorphism and open; so $V$ is open in $S$. $\square$
 > **Consequence:** an integral manifold can wind through the same chart **infinitely often** (countably many slices), e.g. the dense line on the torus ([[DM17 Foliations, Weakly Embedded Submanifolds and Lie Subgroups]] §2).
 
@@ -157,7 +161,7 @@ So the **flat coordinates are $(u,v,w)=(x,y,z-xy)$ and the integral manifolds ar
 
 A distribution of rank $k$ on an $n$-manifold can be given **dually**: locally $D=\ker\omega^1\cap\dots\cap\ker\omega^{n-k}$ for independent 1-forms $\omega^i$, the **local defining forms** (Lee Lemma 19.5: $D$ is smooth iff such forms exist locally). A form $\eta$ **annihilates** $D$ if $\eta(X_1,\dots,X_p)=0$ for sections $X_j$ of $D$.
 
-> [!key] Theorem 19.7 (1-form criterion) and Prop 19.8 (Lee pp. 494–495)
+> [!theorem] Theorem 19.7 (1-form criterion) and Prop 19.8 (Lee pp. 494–495)
 > **$D$ is involutive $\iff$ whenever a 1-form $\eta$ annihilates $D$ on $U$, so does $d\eta$.** *Proof.* From $d\eta(X,Y)=X\eta(Y)-Y\eta(X)-\eta([X,Y])$: if $\eta$ annihilates $D$ then the first two terms vanish, so $d\eta(X,Y)=-\eta([X,Y])$, which is $0$ for all $\eta$ annihilating $D$ iff $[X,Y]\in D$.
 > **Local coframe criterion (Prop 19.8).** For defining forms $\omega^1,\dots,\omega^{n-k}$, the following are equivalent: **(a)** $D$ involutive; **(b)** each $d\omega^i$ annihilates $D$; **(c)** there are 1-forms $\alpha^i_j$ with $d\omega^i=\sum_j\omega^j\wedge\alpha^i_j$ (so $d\omega^i\wedge\omega^1\wedge\dots\wedge\omega^{n-k}=0$, which is Lee Problem 19-2).
 
@@ -212,7 +216,7 @@ For a **single** form ($n-k=1$) this reads: $D=\ker\omega$ is involutive $\iff\ 
 9. **Local structure.** Use Prop 19.16 to explain why the leaf $\{(t,\sqrt2t)\}$ of the torus meets a small square in infinitely many slices.
 10. **Entropy.** Show that $\delta Q=dU+P\,dV$ with $P=nRT/V$, $U=\tfrac32nRT$ has the integrating factor $1/T$ and find $S$.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $D_1$: $X=\partial_x+z\partial_y$, $Z=\partial_z$: $[X,Z]=-\partial_y$ and $\det[X,Z,[X,Z]]=\det[(1,z,0),(0,0,1),(0,-1,0)]=1\ne0$, so $[X,Z]\notin D_1$: **not involutive**. $D_2$: $X=-y\partial_x+x\partial_y$ (rotation), $Z=\partial_z$: $[X,Z]=0$: **involutive**; leaves $=$ cylinders $x^2+y^2=r^2$. $D_3$: contact (§3): not involutive.
 > 2. §2. Example: $D_2$ above (cylinders), or Lee 19.14 (graphs $z=xy+c$).
 > 3. $\omega=dz-y\,dx$: $d\omega=dx\wedge dy$, $\omega\wedge d\omega=dz\wedge dx\wedge dy\ne0$. $\omega'=dz-d(xy)$: $d\omega'=0$, $\omega'\wedge d\omega'=0$.

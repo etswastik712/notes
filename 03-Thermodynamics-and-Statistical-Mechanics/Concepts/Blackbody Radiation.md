@@ -14,11 +14,11 @@ tags: [subject/thermo, type/concept, taught, extra/beyond, src/argha, src/suhas-
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** Planck spectrum, shortwave/longwave (Argha L3) · 🟡 **extra book:** Kirchhoff's law · 🔵 **extra:** cavity radiation, history
 
+> [!definition] Definition
+> A **blackbody** absorbs all incident radiation; in thermal equilibrium at temperature $T$ it emits the universal **Planck spectrum**, which depends only on $T$ (not on material or shape). A real surface emits $\varepsilon\,\sigma T^4$ with emissivity $\varepsilon\le1$ and, by **Kirchhoff's law**, absorptivity $a_\lambda=\varepsilon_\lambda$.
+
 > [!intuition] In one picture
 > Heat a metal poker: dull red, then orange, then white. The *colour depends only on temperature*, whatever the metal: that universality is the blackbody spectrum.
-
-> [!key] Definition
-> A **blackbody** absorbs all incident radiation; in thermal equilibrium at temperature $T$ it emits the universal **Planck spectrum**, which depends only on $T$ (not on material or shape). A real surface emits $\varepsilon\,\sigma T^4$ with emissivity $\varepsilon\le1$ and, by **Kirchhoff's law**, absorptivity $a_\lambda=\varepsilon_\lambda$.
 
 Laws: [[Planck Law]] (spectrum) → [[Wien Displacement Law]] (peak) and [[Stefan-Boltzmann Law]] (total power).
 

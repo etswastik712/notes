@@ -25,13 +25,13 @@ tags: [subject/qm, type/practice, taught, extra/beyond, src/exam-paper, status/d
 > Where official solutions exist, the answers below **check** them (✓ or a flag) rather than re-derive. The end-sem is solved here. Numbers: `scripts/qm_qp_archive_numbers.py`.
 
 ## Quiz 1 (30 Aug 2024): official solutions checked
-> [!example]- Q1–Q3
+> [!solution]- Worked solution · Q1–Q3
 > 1. A neutron's momentum uncertainty kept to 0.0001 % of its thermal momentum $\sqrt{2m_nk_BT}$: $\Delta x\ge\dfrac{\hbar}{2\Delta p}=\dfrac{10^6h}{4\pi\sqrt{2m_nk_BT}}\approx$ **2 × 10⁻⁴/√T m** ✓ (I get 2.4 × 10⁻⁴; the solution's "10¹⁶" is a typo for 10⁻⁶).
 > 2. Particles through a biprism (width $d_1$, screen at $d_2$, fringe width $W$): $\lambda=Wd_1/d_2$, $p=h/\lambda$, $\nu=E/h=\dfrac{mc^2}h+\dfrac{hd_2^2}{2d_1^2W^2m}$ ✓ (the official answer keeps the rest-energy term).
 > 3. Triangle $\psi=A(a-|x|)$ on $|x|\le a$: $A=\sqrt{3/2a^3}$, $\langle x\rangle=0$, $\langle x^2\rangle=a^2/10$, **Δx = a/√10** ✓.
 
 ## Mid-semester (21 Sep 2024): official solutions checked
-> [!example]- Section A (72)
+> [!solution]- Worked solution · Section A (72)
 > - **A.1** $\psi=\tfrac1{\sqrt2}\psi_1+\tfrac1{\sqrt3}\psi_2$: norm² = 5/6, so $\psi=\sqrt{\tfrac35}\psi_1+\sqrt{\tfrac25}\psi_2$. $\Delta H=\sqrt{\tfrac35\cdot\tfrac25}\,(E_2-E_1)=$ **$\frac{\sqrt6}5(E_2-E_1)$** ✓ (for two levels with weights $p,1-p$, $\Delta H=\sqrt{p(1-p)}\,|E_2-E_1|$).
 > - **A.2** The oscillator ground state in momentum space: $\tilde\psi(p)=(\pi m\hbar\omega)^{-1/4}e^{-p^2/2m\hbar\omega}$. $P(0<p<\sqrt{m\hbar\omega})=\frac1{\sqrt\pi}\int_0^1e^{-u^2}du=$ **0.42** ✓. ([[QM05 The Harmonic Oscillator]])
 > - **A.3** $\psi=e^{ax-bx^2}$: $V=\dfrac{\hbar^2}{2m}(a-2bx)^2$ (up to a constant), $E=\hbar^2b/m$ above the minimum ✓. It is an oscillator with $m\omega/2\hbar=b$, i.e. $E=\hbar\omega/2$, consistent.
@@ -47,7 +47,7 @@ tags: [subject/qm, type/practice, taught, extra/beyond, src/exam-paper, status/d
 > - B.7: each click's energy grows when the wavelength decreases ✓.
 
 ## Quiz 2 (25 Oct 2024): official solutions checked
-> [!example]- Q1–Q3
+> [!solution]- Worked solution · Q1–Q3
 > 1. $\psi=\tfrac12\psi_1+\tfrac12\psi_2+\tfrac1{\sqrt2}\psi_3$: $P(E_3=9\pi^2\hbar^2/2ma^2)=$ **1/2**, at $t=0$ and at all later times (stationary amplitudes only change phase) ✓.
 > 2. $\psi_a=Ax(a-x)$ is symmetric about $a/2$, so only $n$ = 1, 3, 5, … occur; $\psi_b=Bx(a-x)(a/2-x)$ is antisymmetric, so only $n$ = 2, 4, … ✓. **[!verify] Slip in the solution**: it writes the energies as $(2n+1)\pi^2\hbar^2/2ma^2$ and $(2n)\pi^2\hbar^2/2ma^2$. Box energies go as $n^2$: it should be $(2n+1)^2\pi^2\hbar^2/2ma^2$ and $(2n)^2\pi^2\hbar^2/2ma^2$.
 > 3. Coherent state $a_-\psi_\alpha=\alpha\psi_\alpha$ ($m=\omega=1$): $\langle x\rangle=\sqrt{\hbar/2}(\alpha+\alpha^*)$, $\langle p\rangle=i\sqrt{\hbar/2}(\alpha^*-\alpha)$, $\langle x^2\rangle=\tfrac\hbar2[(\alpha+\alpha^*)^2+1]$, $\langle p^2\rangle=\tfrac\hbar2[1-(\alpha^*-\alpha)^2]$. Hence $\Delta x\Delta p=$ **ħ/2 for every α**: minimum-uncertainty states ✓. ([[QM06 The Oscillator Toolbox]])
@@ -55,7 +55,7 @@ tags: [subject/qm, type/practice, taught, extra/beyond, src/exam-paper, status/d
 ## End-semester (29 Nov 2024): solved
 
 ### Section A (short, 4 marks each)
-> [!example]- A1–A7
+> [!solution]- Worked solution · A1–A7
 > - **A1** $a_+a_-\psi_n=a_+\sqrt n\psi_{n-1}=\sqrt n\sqrt n\psi_n$: eigenvalue **n** (the number operator; $H=\hbar\omega(a_+a_-+\tfrac12)$). ([[QM06 The Oscillator Toolbox]])
 > - **A2** $\psi_{100}\propto e^{-r/a_0}$ is maximal at $r=0$ and decays with scale $a_0$. $r^2|\psi_{100}|^2\propto r^2e^{-2r/a_0}$ is zero at the origin and **peaks at $r=a_0$**. ([[QM12 The Hydrogen Atom]])
 > - **A3** **No.** $\cos2\phi=\tfrac12(e^{2i\phi}+e^{-2i\phi})$ is a superposition of $L=+2\hbar$ and $-2\hbar$. ($-i\hbar\partial_\phi\cos2\phi=2i\hbar\sin2\phi$, not ∝ $\cos2\phi$.) It *is* an eigenstate of $L^2_z$, with $4\hbar^2$. ([[QM11 Two-Dimensional Problems Angular Momentum and the Circular Well]])
@@ -67,14 +67,14 @@ tags: [subject/qm, type/practice, taught, extra/beyond, src/exam-paper, status/d
 ### Section B (long)
 > [!question] B1 (3 + 3 + 6 + 3 + 3) · Box: $\psi(x,0)=\frac1{\sqrt2}(\psi_1-\psi_2)$. (a) Sketch ψ and |ψ|². (b) $\psi(x,t)$. (c) Sketch at $t=\pi\hbar/E_1$ (the sheet's $\pi/\hbar E_1$ was corrected in class).
 
-> [!example]- Solution ([[QM04 The Particle in a Box]], [[QM02 The Schrodinger Equation and Stationary States]])
+> [!solution]- Solution ([[QM04 The Particle in a Box]], [[QM02 The Schrodinger Equation and Stationary States]])
 > (a) $\psi_1-\psi_2$ is positive and large on the **left** half, where the sine of $\psi_2$ adds, and small on the right; $|\psi|^2$ is a lopsided hump concentrated at $x<a/2$.
 > (b) $\psi(x,t)=\frac1{\sqrt2}\big(\psi_1e^{-iE_1t/\hbar}-\psi_2e^{-iE_2t/\hbar}\big)$, $E_2=4E_1$.
 > (c) At $t=\pi\hbar/E_1$: $e^{-i\pi}=-1$ and $e^{-4i\pi}=1$, so $\psi=-\frac1{\sqrt2}(\psi_1+\psi_2)$. Up to a global sign this is the **mirror image**: the hump has moved to the **right** half. $|\psi|^2$ sloshes back and forth with period $2\pi\hbar/(E_2-E_1)=2\pi\hbar/3E_1$.
 
 > [!question] B2 (2 + 4 + 4 + 8) · An oscillator in its ground state; at $t_0$ the parameters change suddenly, $\omega\to2\omega$ and $m\to m/2$, with ψ unchanged. (a) The new $H$. (b) $\langle E\rangle$ after $t_0$. (c) Stationary? (d) Same, but only $\omega\to2\omega$.
 
-> [!example]- Solution ([[QM05 The Harmonic Oscillator]])
+> [!solution]- Solution ([[QM05 The Harmonic Oscillator]])
 > Old ground state: $\langle p^2\rangle=m\hbar\omega/2$, $\langle x^2\rangle=\hbar/2m\omega$.
 > (a) $H'=\dfrac{p^2}{2(m/2)}+\tfrac12\dfrac m2(2\omega)^2x^2=\dfrac{p^2}m+m\omega^2x^2$.
 > (b) $\langle H'\rangle=\dfrac{m\hbar\omega/2}m+m\omega^2\dfrac\hbar{2m\omega}=$ **ħω**.
@@ -83,14 +83,14 @@ tags: [subject/qm, type/practice, taught, extra/beyond, src/exam-paper, status/d
 
 > [!question] B3 (5 + 5 + 3 + 5) · $\psi(x,t)=(C/\pi)^{1/4}e^{iG(t)x/\hbar}e^{-\frac C2(x-F(t))^2}$, $C$ constant, $F$ and $G$ real. (a) $\langle x\rangle$, $\langle p\rangle$. (b) With Ehrenfest, find $G$ if $F=A_0\cos\Gamma t$. (c) The equation for $\langle x\rangle$, and the potential.
 
-> [!example]- Solution ([[QM06 The Oscillator Toolbox]], [[QM03 States Operators and Measurement]])
+> [!solution]- Solution ([[QM06 The Oscillator Toolbox]], [[QM03 States Operators and Measurement]])
 > (a) $|\psi|^2$ is a normalised Gaussian centred at $F$: $\langle x\rangle=F(t)$. The phase $e^{iGx/\hbar}$ shifts momentum by $G$, and the real Gaussian has zero mean momentum: $\langle p\rangle=G(t)$.
 > (b) $\langle p\rangle=m\,d\langle x\rangle/dt$ ⇒ $G(t)=-mA_0\Gamma\sin\Gamma t$.
 > (c) $\dfrac{d^2\langle x\rangle}{dt^2}=-\Gamma^2\langle x\rangle$, and Ehrenfest's $m\ddot{\langle x\rangle}=-\langle V'\rangle$ ⇒ $V=\tfrac12m\Gamma^2x^2$: **a harmonic oscillator of frequency Γ**. (This is a coherent state: a rigidly oscillating Gaussian, as in Quiz 2 Q3.)
 
 > [!question] B4 (3 + 7 + 3 + 5) · A particle on a ring of radius $R$ (2-D polar Schrödinger equation). (a) The simplified equation. (b) The general single-valued solution and the energies. (c) Normalised eigenfunctions. (d) Angular momentum eigenvalues; how many angular-momentum eigenstates per energy?
 
-> [!example]- Solution ([[QM11 Two-Dimensional Problems Angular Momentum and the Circular Well]])
+> [!solution]- Solution ([[QM11 Two-Dimensional Problems Angular Momentum and the Circular Well]])
 > (a) With $r=R$ fixed and $V$ constant (take 0): $-\dfrac{\hbar^2}{2mR^2}\dfrac{d^2\psi}{d\phi^2}=E\psi$.
 > (b) $\psi=Ae^{i\ell\phi}+Be^{-i\ell\phi}$. Single-valuedness $\psi(\phi+2\pi)=\psi(\phi)$ ⇒ $\ell\in\mathbb Z$. $E_\ell=\dfrac{\hbar^2\ell^2}{2mR^2}$.
 > (c) $\psi_\ell=\dfrac1{\sqrt{2\pi}}e^{i\ell\phi}$ (normalised over φ; per unit arc length, $1/\sqrt{2\pi R}$).

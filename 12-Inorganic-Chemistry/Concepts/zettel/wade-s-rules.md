@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Wade's Rules
 
-An electron-counting classification system that correlates the number of skeletal electron pairs with the deltahedral cage architecture of borane, carborane, and cluster frameworks.
+> [!result] Source note
+> An electron-counting classification system that correlates the number of skeletal electron pairs with the deltahedral cage architecture of borane, carborane, and cluster frameworks.
 
 ## Links
 - needs:: [[zettel/deltahedron]] — Cluster geometries in Wade's rules are formally classified as complete or vertex-truncated deltahedra

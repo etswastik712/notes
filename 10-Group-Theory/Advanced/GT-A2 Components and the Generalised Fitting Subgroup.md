@@ -20,14 +20,26 @@ tags: [subject/group-theory, type/chapter, src/book, src/own-notes, status/draft
 > - **The picture.** In a solvable group the largest nilpotent normal subgroup $F(G)$ "controls" the group: nothing outside $F(G)$ commutes with all of it. For a general finite group this is no longer true (e.g. $G=A_5$ has $F(G)=1$), and one has to add the **non-Abelian simple-like pieces**, the *components*. The result is the **generalised Fitting subgroup** $F^*(G)$, which again controls the group: $C_G(F^*(G))\le F^*(G)$.
 > - **What you need.** Nilpotent groups and the Fitting subgroup ([[GT07 p-Groups and Nilpotent Groups]]), simple groups ([[GT04 Commutators Simple Groups and Composition Series]]).
 
-> [!key] Definitions
+> [!definition] Definitions
 > A group $L$ is **quasisimple** if $L=L'$ (perfect) and $L/Z(L)$ is simple. A **component** of $G$ is a subnormal quasisimple subgroup. The **layer** $E(G)$ is the product of all components; the **generalised Fitting subgroup** is $F^*(G)=F(G)\,E(G)$. *Examples:* $A_5$ is simple, hence quasisimple; $SL_2(5)$ (order 120, perfect, $/Z\cong A_5$; recalled) is quasisimple but not simple.
 
-> [!derivation] Theorem 1 (Fitting, solvable case). If $G$ is solvable then $C_G(F(G))\le F(G)$.
+> [!theorem] Theorem 1 (Fitting, solvable case). If $G$ is solvable then $C_G(F(G))\le F(G)$.
 > *What the proof is doing:* if something outside $F=F(G)$ centralised $F$, take a minimal normal subgroup of the quotient inside the centraliser; it would be nilpotent, normal and bigger than allowed.
-> *Proof.* Let $F=F(G)$, $C=C_G(F)\trianglelefteq G$. Then $C\cap F=Z(F)$ (elements of $F$ commuting with all of $F$). Suppose $C\not\le F$, i.e. $C\ne Z(F)$. Then $C/Z(F)$ is a non-trivial solvable normal subgroup of $G/Z(F)$ (here $Z(F)\trianglelefteq G$ as characteristic in $F$). Choose a minimal normal subgroup $M/Z(F)$ of $G/Z(F)$ inside it; it is an elementary Abelian $p$-group (GT04, Theorem 3.1). The subgroup $M\le C$ centralises $Z(F)\le F$, so $Z(F)\le Z(M)$, and $M/Z(M)$ is a quotient of the $p$-group $M/Z(F)$, hence nilpotent; a group with $M/Z(M)$ nilpotent is nilpotent, so **$M$ is a nilpotent normal subgroup of $G$**, thus $M\le F$. But $M\le C$, so $M\le C\cap F=Z(F)$, i.e. $M/Z(F)=1$, a contradiction. Hence $C\le F$. ∎
 
-> [!key] Theorem 2 (stated, K–S §6.5). For every finite group $G$: $C_G(F^*(G))\le F^*(G)$ (indeed $C_G(F^*)=Z(F^*)$). This is the structural backbone of the classification of finite simple groups.
+> [!proof] Proof of Theorem 1
+> **1.** Let $F=F(G)$, $C=C_G(F)\trianglelefteq G$. Then $C\cap F=Z(F)$ (elements of $F$ commuting with all of $F$).
+>
+> **2.** Suppose $C\not\le F$, i.e. $C\ne Z(F)$. Then $C/Z(F)$ is a non-trivial solvable normal subgroup of $G/Z(F)$ (here $Z(F)\trianglelefteq G$ as characteristic in $F$).
+>
+> **3.** Choose a minimal normal subgroup $M/Z(F)$ of $G/Z(F)$ inside it; it is an elementary Abelian $p$-group (GT04, Theorem 3.1).
+>
+> **4.** The subgroup $M\le C$ centralises $Z(F)\le F$, so $Z(F)\le Z(M)$, and $M/Z(M)$ is a quotient of the $p$-group $M/Z(F)$, hence nilpotent; a group with $M/Z(M)$ nilpotent is nilpotent, so **$M$ is a nilpotent normal subgroup of $G$**, thus $M\le F$.
+>
+> **5.** But $M\le C$, so $M\le C\cap F=Z(F)$, i.e. $M/Z(F)=1$, a contradiction.
+>
+> **6.** Hence $C\le F$. ∎
+
+> [!theorem] Theorem 2 (stated, K–S §6.5). For every finite group $G$: $C_G(F^*(G))\le F^*(G)$ (indeed $C_G(F^*)=Z(F^*)$). This is the structural backbone of the classification of finite simple groups.
 
 > [!example] Computed
 > | $G$ | $F(G)$ | $E(G)$ | $F^*(G)$ | $C_G(F^*)$ |

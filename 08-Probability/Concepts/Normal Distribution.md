@@ -15,11 +15,11 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[week1_mt2113.pdf#page=8|week 1 p.8]], [[week1_mt2113.pdf#page=9|p.9]].
 
+> [!definition] Definition
+> $X\sim N(\mu,\sigma^2)$ iff $\frac{X-\mu}\sigma\sim N(0,1)$, i.e. $X=\sigma Z+\mu$; $f(x)=\frac1{\sigma\sqrt{2\pi}}e^{-(x-\mu)^2/(2\sigma^2)}$; $E[X]=\mu$, $\mathrm{Var}[X]=\sigma^2$; MGF $e^{\mu t+\sigma^2t^2/2}$.
+
 > [!intuition] In one picture
 > The bell curve: location $\mu$, spread $\sigma$; the law of sums of many small independent effects.
-
-> [!key] Definition
-> $X\sim N(\mu,\sigma^2)$ iff $\frac{X-\mu}\sigma\sim N(0,1)$, i.e. $X=\sigma Z+\mu$; $f(x)=\frac1{\sigma\sqrt{2\pi}}e^{-(x-\mu)^2/(2\sigma^2)}$; $E[X]=\mu$, $\mathrm{Var}[X]=\sigma^2$; MGF $e^{\mu t+\sigma^2t^2/2}$.
 
 ## Properties
 $E[\sigma Z+\mu]=\mu$, $\mathrm{Var}[\sigma Z+\mu]=\sigma^2$. Inflection points at $\mu\pm\sigma$ (homework Q5): $f''\propto(z^2-1)\varphi(z)$. Within $\pm1,\pm2,\pm3\sigma$: $68.27\%$, $95.45\%$, $99.73\%$. Independent normals add: $N(\mu_1,\sigma_1^2)+N(\mu_2,\sigma_2^2)=N(\mu_1+\mu_2,\sigma_1^2+\sigma_2^2)$ (by MGFs).

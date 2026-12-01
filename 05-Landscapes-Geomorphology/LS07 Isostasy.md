@@ -45,7 +45,7 @@ flowchart LR
 ## The idea and the data (slides 58–60)
 
 
-> [!key] Definition: Isostasy
+> [!definition] Definition: Isostasy
 > *Isostatic equilibrium* is hydrostatic equilibrium for the crust–mantle system: on a long enough time scale the mantle behaves as a fluid (§7.3), so at some depth of compensation $Z$ the pressure is the same beneath every column, i.e. every column of overlying material has the same weight per unit area. Then topography “floats” on the mantle exactly as an iceberg floats on water (Archimedes, Chapter 2).
 
 
@@ -68,31 +68,29 @@ flowchart LR
 > ![[pre_060.jpg|300]] ![[pre_061.jpg|300]]
 
 
-> [!derivation] 🟢 In the slides: Slide 60: a floating crustal block
-> A continental block of density $\rho_c$ and total thickness $h$ floats in mantle of density $\rho_m>\rho_c$; let $b$ be the depth of its base below the surrounding mantle surface (the reference level in the slide's figure). Archimedes: weight of block $=$ weight of displaced mantle,
+> [!derivation] Derivation · 🟢 In the slides: Slide 60: a floating crustal block
+> **1.** A continental block of density $\rho_c$ and total thickness $h$ floats in mantle of density $\rho_m>\rho_c$; let $b$ be the depth of its base below the surrounding mantle surface (the reference level in the slide's figure). Archimedes: weight of block $=$ weight of displaced mantle,
 >
 >
 > $$
 > \rho_c g h=\rho_m g b\quad\Longrightarrow\quad\rho_c h=\rho_m b .
 > $$
 >
->
-> The height of the block above the reference level is
+> **2.** The height of the block above the reference level is
 >
 >
 > $$
 > h-b=h-\frac{\rho_c}{\rho_m}h=h\Big(1-\frac{\rho_c}{\rho_m}\Big). \tag{18}
 > $$
 >
->
-> With $\rho_c=2800$, $\rho_m=3300$: $h-b=0.152 h$: only $15 %$ of a crustal block sticks out, $85 %$ is a root. (Equal to the iceberg rule: 8/9 hidden for ice on water.)
+> **3.** With $\rho_c=2800$, $\rho_m=3300$: $h-b=0.152 h$: only $15 %$ of a crustal block sticks out, $85 %$ is a root. (Equal to the iceberg rule: 8/9 hidden for ice on water.)
 
 
 ![[ls_fig14.png]]
 *Figure LS07.1. Slide 61 (Airy compensation). Column (a) is the reference of thickness $c\approx35$ km; (b) a mountain belt of elevation $h_1$ with a crustal root $b_1$ extending below the reference Moho; (c) a marine basin of water depth $h_2$ underlain by thinned crust: the mantle rises by $b_2$ above the reference Moho. Vertical positions drawn to scale for $h_1=5$ km, $h_2=4$ km.*
 
 
-> [!derivation] 🟢 In the slides: Slide 61: mountain root and basin thinning
+> [!derivation] Derivation · 🟢 In the slides: Slide 61: mountain root and basin thinning
 > Equate the weight of every column above the depth of compensation $Z$ (below the deepest root).
 >
 > *Mountain belt.* Reference: $\rho_cc+\rho_m(Z-c)$. Mountain: crust of thickness $h_1+c+b_1$ (elevation, reference thickness, root) and mantle $Z-c-b_1$: $\rho_c(h_1+c+b_1)+\rho_m(Z-c-b_1)$. Equal:
@@ -116,8 +114,10 @@ flowchart LR
 > A $4$ km deep basin has crust thinned by $4+14.4\approx18$ km (to $\sim$17 km), the mantle up-bulging by $14$ km.
 
 
-> [!derivation] 🔵 Extra (not derived in the slides): Pratt isostasy and the elastic-plate alternative
-> **Pratt**: all columns extend to the same depth $D$ below sea level, but the density varies: column of elevation $h_i$ has density $\rho_i$ with $\rho_i(D+h_i)=\rho_0D$, i.e. $\rho_i=\rho_0D/(D+h_i)$: high topography is made of low-density rock. **Airy** (above): constant density, varying thickness. **Flexural**: the lithosphere has elastic strength, so loads are supported over a horizontal length scale (§9.5). The ocean floor, whose depth increases with age (thermal contraction of a lithosphere of fixed crustal thickness), is a Pratt-type case (§7.4).
+> [!derivation] Derivation · 🔵 Extra (not derived in the slides): Pratt isostasy and the elastic-plate alternative
+> **1.** **Pratt**: all columns extend to the same depth $D$ below sea level, but the density varies: column of elevation $h_i$ has density $\rho_i$ with $\rho_i(D+h_i)=\rho_0D$, i.e. $\rho_i=\rho_0D/(D+h_i)$: high topography is made of low-density rock. **Airy** (above): constant density, varying thickness. **Flexural**: the lithosphere has elastic strength, so loads are supported over a horizontal length scale (§9.5).
+>
+> **2.** The ocean floor, whose depth increases with age (thermal contraction of a lithosphere of fixed crustal thickness), is a Pratt-type case (§7.4).
 
 
 | Model | Assumption | Predicts | Applies to |
@@ -140,7 +140,7 @@ flowchart LR
 > Rock is a solid on human time scales but a viscous fluid on geological ones, just as pitch is: the “pitch drop experiment” (Univ. of Queensland, running since 1927; slide 59 shows the funnel and the black brittle solid pitch shattering under a hammer) shows a substance that shatters when struck yet flows in a funnel at $\sim0.1$ drops per year. A viscosity estimate follows from the flow rate through the stem.
 
 
-> [!derivation] 🔵 Extra (not derived in the slides): Viscosity of pitch (Hagen–Poiseuille) and the time scale of viscous relaxation
+> [!derivation] Derivation · 🔵 Extra (not derived in the slides): Viscosity of pitch (Hagen–Poiseuille) and the time scale of viscous relaxation
 > **Flow in a tube.** In a steady flow along a tube of radius $a$ and length $L$ with pressure drop $\Delta P$, a cylinder of fluid of radius $r$ has pressure force $\pi r^2\Delta P$ balanced by the shear on its surface, $2\pi rL\tau$; so $\tau=\Delta Pr/2L$. With $\tau=-\mu \mathrm{d} v/\mathrm{d} r$: $v=\Delta P(a^2-r^2)/4\mu L$ (no slip at $r=a$), and the volume flow
 >
 >
@@ -165,7 +165,7 @@ flowchart LR
 
 
 <!-- ls-depth:LS07:2 -->
-> [!derivation] 🔵 Extra (computed): which description is right, elastic or viscous? Relaxation time versus Maxwell time
+> [!derivation] Derivation · 🔵 Extra (computed): which description is right, elastic or viscous? Relaxation time versus Maxwell time
 > The viscous half-space result of this chapter, $\tau_r=4\pi\mu/(\rho g\lambda)$, assumes the mantle is a pure fluid. The Maxwell model of [[LS02 Mechanics and Mathematics Toolkit]] says it is a fluid only on time scales longer than $\tau_M=\mu/G\approx450$ yr. Compare the two:
 > $$\frac{\tau_r}{\tau_M}=\frac{4\pi G}{\rho g\lambda}=\frac{27\,200\ \mathrm{km}}{\lambda}\qquad(G=70\ \mathrm{GPa},\ \rho=3300).$$
 > | $\lambda$ | $\tau_r$ ($\mu=10^{21}$ Pa s) | $\tau_r/\tau_M$ |
@@ -204,8 +204,8 @@ flowchart LR
 > Left: global map of ocean-floor age, from red at the ridges ($0$ Ma) through yellow, green to blue/purple ($>180$ Ma), symmetric about the spreading centres (Mid-Atlantic and Indian ridges, East Pacific Rise); the oldest floor is $\sim180$ Ma. Top right (T&S Fig. 4-44): a ridge in cross-section. Water depth $D$ increases away from the axis; below it the cold lithosphere (hatched, thickness $L$ increasing with age) overlies the asthenosphere (isotherms $1200^\circ$–$1600^\circ$C); columns at distances $x_1,x_2$ of ages $t_i=x_i/u$ have different $L$ and different $D$; the caption: isostasy requires the ocean to deepen with age to offset thermal contraction.
 
 
-> [!derivation] 🟢 In the slides: Slide 62: $D(t)=D_0+\dfrac{\rho_L-\rho_m}{\rho_m-\rho_w}\sqrt{\kappa t}$
-> Column of water depth $D$ and lithosphere of thickness $L$ (mean density $\rho_L>\rho_m$) must weigh the same as a ridge column of mantle of the same total depth $D+L$ (the slide's equation):
+> [!derivation] Derivation · 🟢 In the slides: Slide 62: $D(t)=D_0+\dfrac{\rho_L-\rho_m}{\rho_m-\rho_w}\sqrt{\kappa t}$
+> **1.** Column of water depth $D$ and lithosphere of thickness $L$ (mean density $\rho_L>\rho_m$) must weigh the same as a ridge column of mantle of the same total depth $D+L$ (the slide's equation):
 >
 >
 > $$
@@ -213,18 +213,21 @@ flowchart LR
 > $$
 >
 >
-> (with $D_0$ the ridge-crest depth). The lithosphere is the region cooled by conduction, obeying the heat equation $\partial_tT=\kappa\partial_z^2T$, identical to (4); by (5) its thickness grows as $L\sim\sqrt{\kappa t}$. Hence $D=D_0+\frac{\rho_L-\rho_m}{\rho_m-\rho_w}\sqrt{\kappa t}$. **Numbers** (slide): $\rho_L=3.39$, $\rho_m=3.3$, $\rho_w=1.0$ g cm$^{-3}$, $\kappa=10^{-6}$ m$^2$s$^{-1}$, $t=100$ Myr $=100\times10^6\times3.1\times10^7$ s:
+> (with $D_0$ the ridge-crest depth).
+>
+> **2.** The lithosphere is the region cooled by conduction, obeying the heat equation $\partial_tT=\kappa\partial_z^2T$, identical to (4); by (5) its thickness grows as $L\sim\sqrt{\kappa t}$.
+>
+> **3.** Hence $D=D_0+\frac{\rho_L-\rho_m}{\rho_m-\rho_w}\sqrt{\kappa t}$. **Numbers** (slide): $\rho_L=3.39$, $\rho_m=3.3$, $\rho_w=1.0$ g cm$^{-3}$, $\kappa=10^{-6}$ m$^2$s$^{-1}$, $t=100$ Myr $=100\times10^6\times3.1\times10^7$ s:
 >
 >
 > $$
 > D=2600+\frac{3.39-3.3}{3.3-1}\sqrt{10^{-6}\cdot100\cdot10^6\cdot3.1\cdot10^7}=2600+0.039\times5.6\times10^4 \mathrm m\approx2600+2100 \mathrm m.
 > $$
 >
->
-> So the depth is $\approx4.7$ km at 100 Myr (observed $\sim6$ km; the deficit is an $\mathcal{O}\!\left(1\right)$ factor from replacing the thermal thickness by $\sqrt{\kappa t}$; below).
+> **4.** So the depth is $\approx4.7$ km at 100 Myr (observed $\sim6$ km; the deficit is an $\mathcal{O}\!\left(1\right)$ factor from replacing the thermal thickness by $\sqrt{\kappa t}$; below).
 
 
-> [!derivation] 🔵 Extra (not derived in the slides): Half-space cooling and the plate model: exact coefficients
+> [!derivation] Derivation · 🔵 Extra (not derived in the slides): Half-space cooling and the plate model: exact coefficients
 > **Half-space cooling (HSCM).** Mantle at $T_m$ suddenly cooled to $0^\circ$C at the surface, $T(0,t)=0$: by (5) with $n\to T_m-T$: $T=T_m \mathrm{erf}\big(z/2\sqrt{\kappa t}\big)$. Density $\rho=\rho_m[1+\alpha_v(T_m-T)]$. Equal-weight condition against a ridge column (water plus lithosphere above a common depth):
 >
 >
@@ -260,7 +263,7 @@ flowchart LR
 ## Isostatic uplift from erosion (slide 64)
 
 
-> [!derivation] 🔵 Extra (not derived in the slides): Erosion unloading and why peaks can rise while the mean elevation falls
+> [!derivation] Derivation · 🔵 Extra (not derived in the slides): Erosion unloading and why peaks can rise while the mean elevation falls
 > *Uniform erosion.* Remove a layer of thickness $e$ from a column in Airy equilibrium. By (18) the mean elevation is $h_\mathrm{mean}=(1-\rho_c/\rho_m)\times(\text{crustal thickness})$ plus const, so after the crustal thickness falls by $e$ the elevation falls by only $\Delta h=-(1-\rho_c/\rho_m)e=-0.15 e$, while the Moho rises by $\Delta H=+0.85 e$: $85 %$ of the removed thickness is replaced by isostatic uplift (slide 64: “$dT$” removed, “$\Delta h$”, “$\Delta H$”).
 >
 > *Non-uniform erosion (valley incision).* The isostatic response averages the load over the flexural wavelength (tens of km), so it responds to the *mean* removal. Suppose a fraction $f$ of the area is incised by depth $d$, peaks are untouched. Mean removal $=fd$, uniform isostatic uplift $=0.85 fd$. Peaks: $\Delta h_\mathrm{peak}=+0.85 fd$ (they rise!). Valley floors: $\Delta h_\mathrm{valley}=-d+0.85 fd$. Mean surface: $-fd+0.85fd=-0.15 fd$. For $f=0.5$, $d=1$ km: peaks $+425$ m, valley floors $-575$ m, mean $-75$ m: relief increases although the average elevation decreases (A&A Fig. 3.13: “greater erosion in valleys \dots may result in the uplift of peaks”; cf. Molnar & England 1990).

@@ -28,6 +28,12 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 > - Derive the time-sliced action weighting.
 > - Generate free correlators from a Gaussian and identify a semiclassical saddle.
 
+> [!definition] Definition · Kernel and source functional
+> A kernel is the amplitude to reach one specified final configuration from an initial one. A source functional assigns a number to a whole externally chosen source profile. Differentiating it samples correlation functions.
+
+> [!assumption] Assumption · Time slicing
+> Use the composition law for quantum evolution and insert complete intermediate bases. For the Euclidean free Gaussian, use a regulator and a positive, invertible quadratic kernel.
+
 ## Insert positions, then momenta
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder ch. 9; Schwartz ch. 14; IISER Pune QFT II outline*
@@ -54,8 +60,14 @@ K_0(q',q;\epsilon)=\left(\frac{m}{2\pi i\epsilon}\right)^{1/2}
 $$
 in $\hbar=1$ units. For constant $V=0$ the formula is exact. In imaginary time the prefactor is positive and the exponent has a minus sign. Composing two such kernels is another Gaussian integral; their displacements add and their widths in imaginary time combine to the result for the sum of durations. This composition checks why the time-slice normalisation matters.
 
-> [!derivation] Free particle as a limit of a discretised path
-> The discrete stationary equation for intermediate positions is $q_{j+1}-2q_j+q_{j-1}=0$. With endpoints $q_i,q_f$ it picks a straight interpolation. Write $q_j=q_j^{\rm cl}+\eta_j$ with $\eta_0=\eta_N=0$. The mixed term is proportional to $\sum_j(\eta_{j+1}-\eta_j)$ because the classical increments are constant. The sum telescopes to zero. This isolates the classical factor from an endpoint-independent determinant, whose exact coefficient the Gaussian composition determines.
+> [!derivation] Derivation · Free particle as a limit of a discretised path
+> **1.** The discrete stationary equation for intermediate positions is $q_{j+1}-2q_j+q_{j-1}=0$.
+>
+> **2.** With endpoints $q_i,q_f$ it picks a straight interpolation.
+>
+> **3.** Write $q_j=q_j^{\rm cl}+\eta_j$ with $\eta_0=\eta_N=0$. The mixed term is proportional to $\sum_j(\eta_{j+1}-\eta_j)$ because the classical increments are constant.
+>
+> **4.** The sum telescopes to zero. This isolates the classical factor from an endpoint-independent determinant, whose exact coefficient the Gaussian composition determines.
 
 > [!example] A diffusion scale in imaginary time · 🔵 Extra beyond
 > For $m=2$ and Euclidean duration $\tau=4$, the free kernel as a function of $q'-q$ has variance $\tau/m=2$. Its spatial integral equals one. This is a mathematical heat kernel. Its width in imaginary time does not describe the real-time probability distribution of a particle initially in an exact position eigenstate.
@@ -73,13 +85,24 @@ With $t=-i\tau$, $e^{-iHt}$ becomes $e^{-H\tau}$. Insert energy eigenstates in a
 
 ### Differentiate the Gaussian four times
 
-For a finite set of source components, $Z[J]/Z[0]=\exp(J_iG_{ij}J_j/2)$. At $J=0$ the first derivative is zero because the Gaussian is centred. The second is $G_{ij}$. The fourth is $G_{ij}G_{kl}+G_{ik}G_{jl}+G_{il}G_{jk}$ because every derivative must land on one of two source pairs in the expansion; the $2!$ from the exponential and the pair factors remove redundant orderings. This is Wick's theorem in source form. $\log Z$ is quadratic for a free theory, so its connected fourth derivative vanishes even when the full fourth moment is substantial.
+> [!derivation] Derivation
+> **1.** For a finite set of source components, $Z[J]/Z[0]=\exp(J_iG_{ij}J_j/2)$.
+>
+> **2.** At $J=0$ the first derivative is zero because the Gaussian is centred.
+>
+> **3.** The second is $G_{ij}$. The fourth is $G_{ij}G_{kl}+G_{ik}G_{jl}+G_{il}G_{jk}$ because every derivative must land on one of two source pairs in the expansion; the $2!$ from the exponential and the pair factors remove redundant orderings.
+>
+> **4.** This is Wick's theorem in source form. $\log Z$ is quadratic for a free theory, so its connected fourth derivative vanishes even when the full fourth moment is substantial.
 
 > [!intuition] Correlations can come from separate pairs
 > Observing $A$ correlated with $B$ and $C$ with $D$ can yield a nonzero four-point average. A connected four-point function asks what remains after those two-pair explanations are removed.
 
-> [!derivation] Test the distinction on one mode
-> For Euclidean $Z(J)/Z(0)=\exp(J^2/(2\omega^2))$ in a one-variable Gaussian, $Z^{(4)}(0)/Z(0)=3/\omega^4$, but $(\log Z)^{(4)}(0)=0$. With a quartic interaction, expanding $e^{-\lambda\phi^4/4!}$ introduces a source differential operator that changes $\log Z$ at fourth order. This is the beginning of the diagram rules for an interacting field.
+> [!derivation] Derivation · Test the distinction on one mode
+> **1.** For Euclidean $Z(J)/Z(0)=\exp(J^2/(2\omega^2))$ in a one-variable Gaussian, $Z^{(4)}(0)/Z(0)=3/\omega^4$, but $(\log Z)^{(4)}(0)=0$.
+>
+> **2.** With a quartic interaction, expanding $e^{-\lambda\phi^4/4!}$ introduces a source differential operator that changes $\log Z$ at fourth order.
+>
+> **3.** This is the beginning of the diagram rules for an interacting field.
 
 > [!pitfall] Compare like boundary conditions
 > Vacuum-to-vacuum propagation, thermal traces and transition kernels use different endpoint conditions. Thermal bosonic fields are periodic in Euclidean time, and fermionic fields in the thermal path integral are antiperiodic. A source calculation with the wrong periodicity changes the allowed modes and the measured spectrum.
@@ -88,17 +111,29 @@ For a finite set of source components, $Z[J]/Z[0]=\exp(J_iG_{ij}J_j/2)$. At $J=0
 
 <span class="scope-extra-book">extra · book</span> *Gaussian integration for fermionic modes in Euclidean time*
 
-A Grassmann variable $\eta$ is a formal integration variable with $\eta^2=0$. Two different ones anticommute. Every function of one such variable is just $a+b\eta$. Define $\int d\eta\,1=0$ and $\int d\eta\,\eta=1$. This is coefficient extraction. Translation by another Grassmann variable changes only the constant term, so the integral is translation invariant. Fix the order for one complex pair so that $\int d\bar\eta\,d\eta\,(-\bar\eta\eta)=1$. The exponential terminates:
-$$
-\int d\bar\eta\,d\eta\,e^{-\bar\eta k\eta}
-=\int d\bar\eta\,d\eta\,(1-k\bar\eta\eta)=k.
-$$
-Two diagonal modes with entries $a,b$ therefore give $ab$. Now let the quadratic form mix them through a matrix $K$. To saturate the integral one must pick each $\bar\eta_i$ and each $\eta_j$ exactly once. There are two choices for two modes. Pairing rows $1,2$ with columns $1,2$ yields $K_{11}K_{22}$. Pairing them with $2,1$ exchanges two Grassmann variables and yields $-K_{12}K_{21}$. The result is $\det K$. With $n$ modes the same rule yields the sum over permutations with their signs, which is the definition of the determinant.
-
-Where does the inverse propagator's inverse enter? Differentiate $\log\det K$ with respect to $K_{ij}$ in two ways. In the integral this inserts $-\bar\eta_i\eta_j=\eta_j\bar\eta_i$ in the normalised expectation. In the determinant use $\det(K+\delta K)=\det K\,\det(1+K^{-1}\delta K)$ and $\det(1+X)=1+\mathrm{tr}\,X+O(X^2)$. This gives $\langle\eta_j\bar\eta_i\rangle=(K^{-1})_{ji}$ for invertible $K$. The normalisation and the two-point function thus have different dependence on $K$.
+> [!proposition] Proposition · A fermionic Gaussian gives a determinant
+> For finitely many pairs of complex Grassmann variables with the stated integration order, a Gaussian integral equals the determinant of its kernel. For an invertible kernel the two-point function is its inverse.
 
 > [!intuition] A zero mode is visible even before taking the continuum limit
 > If one diagonal entry is zero, the integrand has no term containing that pair. Its integral vanishes. An insertion containing the missing variables can give a nonzero numerator. Expressions with $K^{-1}$ therefore require separate treatment of zero modes. Infinite-dimensional measure theory is outside scope here. The finite-mode calculation gives the rule used with a regulator.
+
+> [!derivation]+ Derivation · A fermionic Gaussian gives a determinant
+>
+> **1. Define integration for one pair.**
+>
+> A Grassmann variable $\eta$ is a formal integration variable with $\eta^2=0$. Two different ones anticommute. Every function of one such variable is just $a+b\eta$. Define $\int d\eta\,1=0$ and $\int d\eta\,\eta=1$. This is coefficient extraction. Translation by another Grassmann variable changes only the constant term, so the integral is translation invariant. Fix the order for one complex pair so that $\int d\bar\eta\,d\eta\,(-\bar\eta\eta)=1$. The exponential terminates:
+> $$
+> \int d\bar\eta\,d\eta\,e^{-\bar\eta k\eta}
+> =\int d\bar\eta\,d\eta\,(1-k\bar\eta\eta)=k.
+> $$
+>
+> **2. Track the signs for multiple pairs.**
+>
+> Two diagonal modes with entries $a,b$ therefore give $ab$. Now let the quadratic form mix them through a matrix $K$. To saturate the integral one must pick each $\bar\eta_i$ and each $\eta_j$ exactly once. There are two choices for two modes. Pairing rows $1,2$ with columns $1,2$ yields $K_{11}K_{22}$. Pairing them with $2,1$ exchanges two Grassmann variables and yields $-K_{12}K_{21}$. The result is $\det K$. With $n$ modes the same rule yields the sum over permutations with their signs, which is the definition of the determinant.
+>
+> **3. Differentiate to extract a correlation.**
+>
+> Where does the inverse propagator's inverse enter? Differentiate $\log\det K$ with respect to $K_{ij}$ in two ways. In the integral this inserts $-\bar\eta_i\eta_j=\eta_j\bar\eta_i$ in the normalised expectation. In the determinant use $\det(K+\delta K)=\det K\,\det(1+K^{-1}\delta K)$ and $\det(1+X)=1+\mathrm{tr}\,X+O(X^2)$. This gives $\langle\eta_j\bar\eta_i\rangle=(K^{-1})_{ji}$ for invertible $K$. The normalisation and the two-point function thus have different dependence on $K$.
 
 ## Topological sectors and tunnelling
 
@@ -138,7 +173,7 @@ flowchart LR
 1. For $Z[J]/Z[0]=\exp(J^2/(2a))$, evaluate the second derivative at zero.
 2. If $S_E/\hbar$ rises from 5 to 7, what is the leading change in the tunnelling amplitude factor?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $1/a$.
 > 2. It is multiplied by $e^{-2}\simeq0.135$.
 
@@ -148,7 +183,7 @@ flowchart LR
 
 Consider $C(\tau)=2e^{-\tau}+e^{-3\tau}$ at positive Euclidean time in scaled units. Explain how to estimate the ground overlap and gap, then calculate the effective gap at $\tau=0$ and $\tau=2$. What mistake would follow from fitting the earliest data to a single exponential?
 
-> [!derivation]- Worked solution
+> [!solution]- Worked solution
 > 1. The spectral interpretation follows by inserting a complete set between operators in the vacuum expectation. Energies enter as gaps above the vacuum and coefficients are squared transition matrix elements for a Hermitian operator. At late time the excited term is suppressed relatively by $(1/2)e^{-2\tau}$, so $e^\tau C(\tau)\to2$.
 > 2. The local sensitivity is $m_{\rm eff}=-d\ln C/d\tau=(2e^{-\tau}+3e^{-3\tau})/(2e^{-\tau}+e^{-3\tau})$. At zero it is $5/3$. At $\tau=2$ it is $(2+3e^{-4})/(2+e^{-4})\simeq1.018$.
 > 3. A single early-time fit would tend to overestimate the lowest gap because it assigns the fast initial decay to one state. At very late times statistical noise can become large in a numerical calculation. Use a time window whose plateau is supported by the data and a separate check for excited-state contamination.

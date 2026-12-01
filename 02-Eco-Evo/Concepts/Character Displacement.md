@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the definition on the slide ([[04-Competition_25-Aug_2026.pdf#page=29|slide 29]])
 
+> [!definition] Definition
+> **Character displacement:** the phenomenon by which character traits of two or more closely related species differ more when they occur together than when they occur in different geographical areas.
+
 > [!intuition] In one picture
 > Where two similar species live together, natural selection pushes them apart in size or shape, so they differ more in sympatry than where each lives alone.
-
-> [!key] Definition
-> **Character displacement:** the phenomenon by which character traits of two or more closely related species differ more when they occur together than when they occur in different geographical areas.
 
 ## Evidence and what must be shown
 When two close relatives share a place they often differ more than where each lives alone. The classic case is the Galápagos ground finches: beak depth distributions of *Geospiza fuliginosa*, *G. fortis* and *G. magnirostris* differ between islands depending on which species are present (Daphne, Los Hermanos, Floreana and San Cristóbal, Pinta and Marchena on slide 29). Beak depth sets the seed size a bird can handle, so differences reduce overlap in diet and thus the competition coefficient ([[Lotka-Volterra Competition Model]]).

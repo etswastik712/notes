@@ -15,11 +15,11 @@ tags: [subject/probability, type/concept, taught, extra/beyond, src/lecture-note
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[Week2_notes.pdf#page=1|Week 2, pp.1–5]] (pdf and cdf, moments, geometric limit, memorylessness and its characterisation), Homework 2 Q1; MGF and skewness in [[Week3_notes.pdf#page=3|Week 3]] and Homework 3. · 🔵 **extra · beyond:** the Rayleigh link, the Gumbel limit, the sampling formula.
 
+> [!definition] Definition
+> $f(x)=\lambda e^{-\lambda x}$, $F(x)=1-e^{-\lambda x}$, $P[X\ge x]=e^{-\lambda x}$ ($x\ge0$); $E[X^n]=\dfrac{n!}{\lambda^n}$, $E[X]=\dfrac1\lambda$, $\mathrm{Var}[X]=\dfrac1{\lambda^2}$; MGF $\dfrac\lambda{\lambda-t}$ ($t<\lambda$); median $\dfrac{\ln2}\lambda$; mode $0$; skewness $2$, excess kurtosis $6$.
+
 > [!intuition] In one picture
 > The waiting time until a random event that has no memory; the continuous analogue of the geometric distribution.
-
-> [!key] Definition
-> $f(x)=\lambda e^{-\lambda x}$, $F(x)=1-e^{-\lambda x}$, $P[X\ge x]=e^{-\lambda x}$ ($x\ge0$); $E[X^n]=\dfrac{n!}{\lambda^n}$, $E[X]=\dfrac1\lambda$, $\mathrm{Var}[X]=\dfrac1{\lambda^2}$; MGF $\dfrac\lambda{\lambda-t}$ ($t<\lambda$); median $\dfrac{\ln2}\lambda$; mode $0$; skewness $2$, excess kurtosis $6$.
 
 ## The Week 2 derivations
 - **Moments:** $I_n=\int_0^\infty\lambda x^ne^{-\lambda x}\mathrm dx=\frac n\lambda I_{n-1}\Rightarrow I_n=n!/\lambda^n$ (by parts).

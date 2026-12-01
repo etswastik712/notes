@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Naturality of Flows
 
-If a smooth map F intertwines two vector fields X and Y, then F intertwines their corresponding local flows.
+> [!result] Source note
+> If a smooth map F intertwines two vector fields X and Y, then F intertwines their corresponding local flows.
 
 ## Links
 - needs:: [[zettel/naturality-of-integral-curves]] — The proof follows directly from naturality of integral curves applied to each flow line

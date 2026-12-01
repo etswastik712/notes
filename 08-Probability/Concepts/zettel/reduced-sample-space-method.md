@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Reduced Sample Space Method
 
-A technique for calculating conditional probabilities in equiprobable spaces by treating the conditioning event itself as the new reference sample space.
+> [!result] Source note
+> A technique for calculating conditional probabilities in equiprobable spaces by treating the conditioning event itself as the new reference sample space.
 
 ## Links
 - special-case-of:: [[zettel/conditional-probability-measure]] — Restricts conditional probability evaluation to the subset of outcomes defined by the conditioning event under discrete uniform outcomes

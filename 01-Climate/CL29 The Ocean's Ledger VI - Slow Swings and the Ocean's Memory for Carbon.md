@@ -80,7 +80,8 @@ flowchart LR
 ```
 *The Bjerknes feedback, after Joy's Figure 3: "two ledgers in one loop" — the winds are the **momentum** ledger, the temperatures the **energy** ledger.*
 
-A **positive feedback**: a change that produces more of itself, like the salt feedback in Stommel's boxes ([[CL26 The Ocean's Ledger V - Mass, the Overturning and the Switch]]). Hartmann (p. 247, read): "The positive feedback between warm SST in the west and cool in the east that drive easterlies that drive cool SST in the east and warm in the west is called 'Bjerknes feedback.' If these easterlies weaken, then pressure forces would begin to flatten the thermocline and warm surface water would flow toward the eastern Pacific… This is the basic idea behind the warm ENSO, or El Niño event, which employs the Bjerknes feedback in reverse." He adds that the system has "a lot of available potential energy when the thermocline is steeply sloped, as during La Niña conditions, and an instability can occur then". On its own, the feedback would push the Pacific into a permanently different state. But it comes back. Why?
+> [!definition] Definition
+> A **positive feedback**: a change that produces more of itself, like the salt feedback in Stommel's boxes ([[CL26 The Ocean's Ledger V - Mass, the Overturning and the Switch]]). Hartmann (p. 247, read): "The positive feedback between warm SST in the west and cool in the east that drive easterlies that drive cool SST in the east and warm in the west is called 'Bjerknes feedback.' If these easterlies weaken, then pressure forces would begin to flatten the thermocline and warm surface water would flow toward the eastern Pacific… This is the basic idea behind the warm ENSO, or El Niño event, which employs the Bjerknes feedback in reverse." He adds that the system has "a lot of available potential energy when the thermocline is steeply sloped, as during La Niña conditions, and an instability can occur then". On its own, the feedback would push the Pacific into a permanently different state. But it comes back. Why?
 
 ## 6. Why it turns around, and why it isn't a clock
 <span class="scope-taught">taught</span> *O7 notes §6* · *read: Stewart pp. 244–245*
@@ -108,9 +109,21 @@ El Niño uses only the upper ocean. The **deep ocean** hears from the surface on
 
 (312 GtC at 2.124 GtC/ppm is 147 ppm above 280: 427 ppm, consistent with Mauna Loa's 425.) The ocean's share is one reason warming is less than emissions alone suggest (the other: it also takes up heat, [[CL23 The Ocean's Ledger II - Heat Capacity and Climate Inertia]]).
 
-**The carbon in the sea** is almost all **bicarbonate and carbonate ions**, not dissolved CO₂ gas:
-$$\mathrm{CO_2+H_2O\ \rightleftharpoons\ HCO_3^-+H^+\ \rightleftharpoons\ CO_3^{2-}+2H^+}.$$
-That is why the ocean holds about **50 times** as much carbon as the air (Stewart p. 212, as Joy cites). The chemistry is a **buffer** (it resists pH change), but a limited one: the reactions release H⁺, so the more CO₂ the ocean takes, the more acidic it gets, the more the reactions are pushed back, and **the less CO₂ it can take** — the **Revelle factor** ([[CL30 Tutorials III - Three Boxes of Carbon]] §2; [[Inorganic Chemistry - Course Map|acid–base equilibria]]).
+> [!definition] Definition
+> **The carbon in the sea** is almost all **bicarbonate and carbonate ions**, not dissolved CO₂ gas:
+> $$\mathrm{CO_2+H_2O\ \rightleftharpoons\ HCO_3^-+H^+\ \rightleftharpoons\ CO_3^{2-}+2H^+}.$$
+> That is why the ocean holds about **50 times** as much carbon as the air (Stewart p. 212, as Joy cites). The chemistry is a **buffer** (it resists pH change), but a limited one: the reactions release H⁺, so the more CO₂ the ocean takes, the more acidic it gets, the more the reactions are pushed back, and **the less CO₂ it can take** — the **Revelle factor** ([[CL30 Tutorials III - Three Boxes of Carbon]] §2; [[Inorganic Chemistry - Course Map|acid–base equilibria]]).
+
+> [!example] Worked example · How a slow ocean box remembers a pulse
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> Inject an excess $C_0$ into one well-mixed box and let ventilation remove a fraction $kdt$ in a short interval.
+>
+> **1.** The excess obeys $dC/dt=-kC$. Separating variables and integrating gives $C(t)=C_0e^{-kt}$.
+>
+> **2.** The time-integrated excess is $C_0/k$. Halving the exchange rate doubles that integrated signal at fixed initial input.
+>
+> **3.** An e-folding time describes this linear one-box model. Multiple reservoirs generally give a sum of decays whose apparent timescale depends on the observation window.
 
 ## 8. The smallest model: three boxes
 <span class="scope-taught">taught</span> *O7 notes §8, Figs. 5–6* · model details: [[CL30 Tutorials III - Three Boxes of Carbon]]

@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Planck Function
 
-A fundamental radiation law defining the spectral radiance emitted by an ideal blackbody at thermal equilibrium as a function of wavelength and absolute temperature.
+> [!result] Source note
+> A fundamental radiation law defining the spectral radiance emitted by an ideal blackbody at thermal equilibrium as a function of wavelength and absolute temperature.
 
 $$I(\lambda, T) = \frac{2hc^2}{\lambda^5 \left(e^{\frac{hc}{\lambda k_B T}} - 1\right)}$$
 

@@ -15,11 +15,11 @@ tags: [subject/chemistry, type/concept, taught, src/slides, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** S&A §5.2 (Fig. 5.1).
 
+> [!definition] Definition and key results
+> Cathode: reduction; anode: oxidation. Daniell: $E^\circ=1.10$ V, $\Delta G=-212$ kJ/mol, $K=10^{37.2}$; H$_2$/O$_2$ fuel cell 1.229 V.
+
 > [!intuition] In one picture
 > Two half-cells joined by a wire and a salt bridge: the spontaneous reaction pushes electrons round the circuit.
-
-> [!key] Definition and key results
-> Cathode: reduction; anode: oxidation. Daniell: $E^\circ=1.10$ V, $\Delta G=-212$ kJ/mol, $K=10^{37.2}$; H$_2$/O$_2$ fuel cell 1.229 V.
 
 Measure at zero current for reversibility.
 

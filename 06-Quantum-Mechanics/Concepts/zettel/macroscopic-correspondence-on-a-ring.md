@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Macroscopic Correspondence on a Ring
 
-The demonstration of the Bohr correspondence principle on a circular ring: as the ring circumference L grows from molecular to macroscopic scales, energy spacing shrinks as 1/L^2, falling orders of magnitude below thermal energy and measurement resolution to recover a continuous classical spectrum.
+> [!result] Source note
+> The demonstration of the Bohr correspondence principle on a circular ring: as the ring circumference L grows from molecular to macroscopic scales, energy spacing shrinks as 1/L^2, falling orders of magnitude below thermal energy and measurement resolution to recover a continuous classical spectrum.
 
 $$p_n = \frac{2\pi\hbar n}{L}$$
 

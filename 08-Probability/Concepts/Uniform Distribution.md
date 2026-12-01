@@ -15,11 +15,11 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[week1_mt2113.pdf#page=3|week 1 p.3]], [[week1_mt2113.pdf#page=8|p.8]].
 
+> [!definition] Definition
+> $f(x)=\frac1{b-a}$ on $[a,b]$, $F(x)=\frac{x-a}{b-a}$; $E[X]=\frac{a+b}2$, $\mathrm{Var}[X]=\frac{(b-a)^2}{12}$; MGF $\frac{e^{tb}-e^{ta}}{t(b-a)}$.
+
 > [!intuition] In one picture
 > A point dropped at random on an interval: probability proportional to length.
-
-> [!key] Definition
-> $f(x)=\frac1{b-a}$ on $[a,b]$, $F(x)=\frac{x-a}{b-a}$; $E[X]=\frac{a+b}2$, $\mathrm{Var}[X]=\frac{(b-a)^2}{12}$; MGF $\frac{e^{tb}-e^{ta}}{t(b-a)}$.
 
 ## Variance
 $E[X^2]=\frac{a^2+ab+b^2}3$, minus $\frac{(a+b)^2}4$ gives $\frac{(b-a)^2}{12}$. $U(0,1)$: $\frac1{12}=0.0833$; $U(2,8)$: $E=5$, $\mathrm{Var}=3$.

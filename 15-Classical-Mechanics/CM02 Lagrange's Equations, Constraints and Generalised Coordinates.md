@@ -82,16 +82,28 @@ Constraints cause two difficulties (Goldstein): the coordinates are no longer in
 >
 > which is *not* a combination of $X_1,X_2$ (no $\partial_\theta$ or $\partial_\phi$ part, and the $\partial_x,\partial_y$ parts do not match the $\sin\theta,-\cos\theta$ pattern). If the constraints could be integrated, the allowed directions would be tangent to submanifolds and closed under the bracket. They are not, so the constraints are nonholonomic. Physically: by rolling and turning you can reach *any* position and heading (parallel parking), even though only 2 of the 4 velocity directions are allowed at each instant. The number of coordinates ($4$) cannot be reduced.
 
+> [!example] Worked example · Why an ideal pendulum tension disappears in the angular equation
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> Use a rigid massless rod of length $l$ with a point mass $m$, and choose angle $\theta$ from downward vertical. The admissible virtual displacement is tangent to the circle.
+>
+> **1.** Tension is radial, so its dot product with every allowed virtual displacement is zero. Gravity contributes potential $mgl(1-\cos\theta)$, and speed is $l\dot\theta$.
+>
+> **2.** The Lagrangian is $ml^2\dot\theta^2/2-mgl(1-\cos\theta)$. Its two derivatives give $ml^2\ddot\theta+mgl\sin\theta=0$.
+>
+> **3.** The rod still exerts a force; it disappeared because the coordinate already enforces fixed radius. Restoring the radial equation would let you determine its magnitude.
+
 ## 3. The kinetic energy in generalised coordinates
-From (1.1), $\dot{\mathbf r}_i=\sum_k\dfrac{\partial\mathbf r_i}{\partial q_k}\dot q_k+\dfrac{\partial\mathbf r_i}{\partial t}$ (Goldstein (1.46)). Hence
-
-$$T=\sum_i\tfrac12m_i\dot{\mathbf r}_i^2=T_2+T_1+T_0,$$
-
-$$T_2=\tfrac12\sum_{jk}a_{jk}\dot q_j\dot q_k,\quad a_{jk}=\sum_im_i\frac{\partial\mathbf r_i}{\partial q_j}\!\cdot\!\frac{\partial\mathbf r_i}{\partial q_k};\qquad T_1=\sum_jb_j\dot q_j,\ \ b_j=\sum_im_i\frac{\partial\mathbf r_i}{\partial q_j}\!\cdot\!\frac{\partial\mathbf r_i}{\partial t};\qquad T_0=\tfrac12\sum_im_i\Bigl|\frac{\partial\mathbf r_i}{\partial t}\Bigr|^2 .$$
-
-If the transformation does not depend on $t$ (scleronomic), $T=T_2$ is a quadratic form in the velocities with coefficients depending on $q$ only: LL (5.5), $L=\tfrac12\sum a_{ik}(q)\dot q_i\dot q_k-U(q)$. LL add: the kinetic energy is "still a quadratic function of the velocities, but it may depend on the co-ordinates also". For a time-dependent transformation the linear and constant parts $T_1,T_0$ appear (see the rotating hoop, §7).
-
-**Systems in a given external field** (LL §5, pp. 9-10): if system $A$ moves in the field of a system $B$ whose motion is prescribed, take the Lagrangian of $A+B$ and substitute the *given* functions of time for $q_B$; the term $T_B[q_B(t),\dot q_B(t)]$ depends on time only, is a total derivative, and drops out. So $L_A=T_A(q_A,\dot q_A)-U[q_A,q_B(t)]$: "a Lagrangian of the usual type, the only difference being that the potential energy may depend explicitly on time".
+> [!derivation] Derivation · The kinetic energy in generalised coordinates
+> **1.** From (1.1), $\dot{\mathbf r}_i=\sum_k\dfrac{\partial\mathbf r_i}{\partial q_k}\dot q_k+\dfrac{\partial\mathbf r_i}{\partial t}$ (Goldstein (1.46)). Hence
+>
+> $$T=\sum_i\tfrac12m_i\dot{\mathbf r}_i^2=T_2+T_1+T_0,$$
+>
+> $$T_2=\tfrac12\sum_{jk}a_{jk}\dot q_j\dot q_k,\quad a_{jk}=\sum_im_i\frac{\partial\mathbf r_i}{\partial q_j}\!\cdot\!\frac{\partial\mathbf r_i}{\partial q_k};\qquad T_1=\sum_jb_j\dot q_j,\ \ b_j=\sum_im_i\frac{\partial\mathbf r_i}{\partial q_j}\!\cdot\!\frac{\partial\mathbf r_i}{\partial t};\qquad T_0=\tfrac12\sum_im_i\Bigl|\frac{\partial\mathbf r_i}{\partial t}\Bigr|^2 .$$
+>
+> **2.** If the transformation does not depend on $t$ (scleronomic), $T=T_2$ is a quadratic form in the velocities with coefficients depending on $q$ only: LL (5.5), $L=\tfrac12\sum a_{ik}(q)\dot q_i\dot q_k-U(q)$. LL add: the kinetic energy is "still a quadratic function of the velocities, but it may depend on the co-ordinates also". For a time-dependent transformation the linear and constant parts $T_1,T_0$ appear (see the rotating hoop, §7).
+>
+> **3.** **Systems in a given external field** (LL §5, pp. 9-10): if system $A$ moves in the field of a system $B$ whose motion is prescribed, take the Lagrangian of $A+B$ and substitute the *given* functions of time for $q_B$; the term $T_B[q_B(t),\dot q_B(t)]$ depends on time only, is a total derivative, and drops out. So $L_A=T_A(q_A,\dot q_A)-U[q_A,q_B(t)]$: "a Lagrangian of the usual type, the only difference being that the potential energy may depend explicitly on time".
 
 ## 4. D'Alembert's principle and Lagrange's equations
 ### 4.1 Virtual work
@@ -109,27 +121,28 @@ $$\sum_i\bigl(\mathbf F_i^{(a)}-\dot{\mathbf p}_i\bigr)\!\cdot\!\delta\mathbf r_
 in which the forces of constraint no longer appear.
 
 ### 4.3 Translation to generalised coordinates
-Using $\delta\mathbf r_i=\sum_j\dfrac{\partial\mathbf r_i}{\partial q_j}\delta q_j$ (no $\delta t$), the applied-force term is $\sum_jQ_j\delta q_j$ with the **generalised force** $Q_j=\sum_i\mathbf F_i^{(a)}\!\cdot\!\dfrac{\partial\mathbf r_i}{\partial q_j}$; $Q_j\delta q_j$ has the dimension of work, so $Q_j$ may be a torque if $q_j$ is an angle (Goldstein). For the inertial term, two lemmas (Goldstein (1.50)-(1.51)):
-
-$$\frac{\partial\dot{\mathbf r}_i}{\partial\dot q_j}=\frac{\partial\mathbf r_i}{\partial q_j},\qquad\frac{\mathrm d}{\mathrm dt}\Bigl(\frac{\partial\mathbf r_i}{\partial q_j}\Bigr)=\frac{\partial\dot{\mathbf r}_i}{\partial q_j}.$$
-
-(The first follows by differentiating $\dot{\mathbf r}_i=\sum_k\partial_{q_k}\mathbf r_i\,\dot q_k+\partial_t\mathbf r_i$ with respect to $\dot q_j$; the second because $\mathrm d/\mathrm dt$ and $\partial/\partial q_j$ commute when acting on a function of $q$ and $t$.) Then
-
-$$\sum_im_i\ddot{\mathbf r}_i\!\cdot\!\frac{\partial\mathbf r_i}{\partial q_j}=\frac{\mathrm d}{\mathrm dt}\Bigl(\sum_im_i\dot{\mathbf r}_i\!\cdot\!\frac{\partial\dot{\mathbf r}_i}{\partial\dot q_j}\Bigr)-\sum_im_i\dot{\mathbf r}_i\!\cdot\!\frac{\partial\dot{\mathbf r}_i}{\partial q_j}=\frac{\mathrm d}{\mathrm dt}\frac{\partial T}{\partial\dot q_j}-\frac{\partial T}{\partial q_j},$$
-
-and (4.1) becomes (Goldstein (1.52))
-
-$$\sum_j\Bigl[\frac{\mathrm d}{\mathrm dt}\frac{\partial T}{\partial\dot q_j}-\frac{\partial T}{\partial q_j}-Q_j\Bigr]\delta q_j=0 .$$
-
-For **holonomic** constraints the $q_j$ can be chosen independent, so each bracket vanishes separately (1.53):
-
-$$\boxed{\;\frac{\mathrm d}{\mathrm dt}\frac{\partial T}{\partial\dot q_j}-\frac{\partial T}{\partial q_j}=Q_j\;}\tag{4.2}$$
-
-If the forces come from a potential $V(q,t)$ not depending on velocities, $Q_j=-\partial V/\partial q_j$, and with $L=T-V$ (Goldstein (1.56)-(1.57)):
-
-$$\frac{\mathrm d}{\mathrm dt}\frac{\partial L}{\partial\dot q_j}-\frac{\partial L}{\partial q_j}=0,$$
-
-exactly the equations obtained from Hamilton's principle in CM01 §2.3. (Goldstein remarks that the Lagrangian is not unique: $L'=L+\mathrm dF(q,t)/\mathrm dt$ gives the same equations; CM01 §5 proves it.) The route here is *Newtonian*; CM01's was *variational*; the two agree, and that is the content of the statement "Lagrange's equations are Newton's equations in generalised coordinates".
+> [!derivation] Derivation · Translation to generalised coordinates
+> **1.** Using $\delta\mathbf r_i=\sum_j\dfrac{\partial\mathbf r_i}{\partial q_j}\delta q_j$ (no $\delta t$), the applied-force term is $\sum_jQ_j\delta q_j$ with the **generalised force** $Q_j=\sum_i\mathbf F_i^{(a)}\!\cdot\!\dfrac{\partial\mathbf r_i}{\partial q_j}$; $Q_j\delta q_j$ has the dimension of work, so $Q_j$ may be a torque if $q_j$ is an angle (Goldstein). For the inertial term, two lemmas (Goldstein (1.50)-(1.51)):
+>
+> $$\frac{\partial\dot{\mathbf r}_i}{\partial\dot q_j}=\frac{\partial\mathbf r_i}{\partial q_j},\qquad\frac{\mathrm d}{\mathrm dt}\Bigl(\frac{\partial\mathbf r_i}{\partial q_j}\Bigr)=\frac{\partial\dot{\mathbf r}_i}{\partial q_j}.$$
+>
+> **2.** (The first follows by differentiating $\dot{\mathbf r}_i=\sum_k\partial_{q_k}\mathbf r_i\,\dot q_k+\partial_t\mathbf r_i$ with respect to $\dot q_j$; the second because $\mathrm d/\mathrm dt$ and $\partial/\partial q_j$ commute when acting on a function of $q$ and $t$.) Then
+>
+> $$\sum_im_i\ddot{\mathbf r}_i\!\cdot\!\frac{\partial\mathbf r_i}{\partial q_j}=\frac{\mathrm d}{\mathrm dt}\Bigl(\sum_im_i\dot{\mathbf r}_i\!\cdot\!\frac{\partial\dot{\mathbf r}_i}{\partial\dot q_j}\Bigr)-\sum_im_i\dot{\mathbf r}_i\!\cdot\!\frac{\partial\dot{\mathbf r}_i}{\partial q_j}=\frac{\mathrm d}{\mathrm dt}\frac{\partial T}{\partial\dot q_j}-\frac{\partial T}{\partial q_j},$$
+>
+> **3.** and (4.1) becomes (Goldstein (1.52))
+>
+> $$\sum_j\Bigl[\frac{\mathrm d}{\mathrm dt}\frac{\partial T}{\partial\dot q_j}-\frac{\partial T}{\partial q_j}-Q_j\Bigr]\delta q_j=0 .$$
+>
+> **4.** For **holonomic** constraints the $q_j$ can be chosen independent, so each bracket vanishes separately (1.53):
+>
+> $$\boxed{\;\frac{\mathrm d}{\mathrm dt}\frac{\partial T}{\partial\dot q_j}-\frac{\partial T}{\partial q_j}=Q_j\;}\tag{4.2}$$
+>
+> **5.** If the forces come from a potential $V(q,t)$ not depending on velocities, $Q_j=-\partial V/\partial q_j$, and with $L=T-V$ (Goldstein (1.56)-(1.57)):
+>
+> $$\frac{\mathrm d}{\mathrm dt}\frac{\partial L}{\partial\dot q_j}-\frac{\partial L}{\partial q_j}=0,$$
+>
+> **6.** exactly the equations obtained from Hamilton's principle in CM01 §2.3. (Goldstein remarks that the Lagrangian is not unique: $L'=L+\mathrm dF(q,t)/\mathrm dt$ gives the same equations; CM01 §5 proves it.) The route here is *Newtonian*; CM01's was *variational*; the two agree, and that is the content of the statement "Lagrange's equations are Newton's equations in generalised coordinates".
 
 > [!pitfall] The term $\partial T/\partial q_j$ is the curvature of the coordinates
 > In Cartesian coordinates $\partial T/\partial q_j=0$. In curvilinear coordinates it supplies the inertial ("centripetal") terms. For polar coordinates $T=\tfrac12m(\dot r^2+r^2\dot\theta^2)$ gives $\partial T/\partial r=mr\dot\theta^2$: the radial equation is $m\ddot r-mr\dot\theta^2=-U'(r)$ and $p_\theta=mr^2\dot\theta$ is conserved.

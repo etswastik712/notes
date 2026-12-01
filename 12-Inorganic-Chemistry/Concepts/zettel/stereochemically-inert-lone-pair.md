@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Stereochemically Inert Lone Pair
 
-A valence electron lone pair located in a spherical, non-directional s-orbital of a heavy main-group element that exerts minimal stereochemical influence, preventing expected angular distortions.
+> [!result] Source note
+> A valence electron lone pair located in a spherical, non-directional s-orbital of a heavy main-group element that exerts minimal stereochemical influence, preventing expected angular distortions.
 
 ## Links
 

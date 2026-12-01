@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Simple Pendulum Differential Equation
 
-A second-order nonlinear differential equation describing the angular displacement of a simple pendulum under the restoring action of gravity.
+> [!result] Source note
+> A second-order nonlinear differential equation describing the angular displacement of a simple pendulum under the restoring action of gravity.
 
 $$\frac{d^2\theta}{dt^2} = -\left(\frac{g}{l}\right) \sin(\theta)$$
 

@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Probability Difference Formula for Subsets
 
-A property derived from probability axioms stating that if one event is a subset of another, the probability of the set difference equals the difference of their individual probabilities.
+> [!definition] Definition
+> A property derived from probability axioms stating that if one event is a subset of another, the probability of the set difference equals the difference of their individual probabilities.
 
 $$P[B \setminus A] = P[B] - P[A]$$
 

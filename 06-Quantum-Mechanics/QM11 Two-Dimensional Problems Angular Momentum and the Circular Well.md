@@ -69,17 +69,18 @@ $$\frac{\partial r}{\partial x}=\cos\phi,\quad\frac{\partial r}{\partial y}=\sin
 ## 3. Angular momentum in two dimensions
 <span class="scope-taught">taught</span> *[[Angular_momentum.pdf#page=4|pp.4–5]]*
 
-Classically $L=\vec r\times\vec p=m\,\vec r\times\vec v$, whose only component in the plane problem is $L=xp_y-yp_x$. Quantum mechanically
-$$\hat L=\hat x\hat p_y-\hat y\hat p_x=-i\hbar\Big(x\frac{\partial}{\partial y}-y\frac{\partial}{\partial x}\Big)=-i\hbar\frac{\partial}{\partial\phi}.$$
-(The last step: $x\partial_y-y\partial_x=r\cos\phi(\sin\phi\,\partial_r+\tfrac{\cos\phi}{r}\partial_\phi)-r\sin\phi(\cos\phi\,\partial_r-\tfrac{\sin\phi}{r}\partial_\phi)=\partial_\phi$; also checked symbolically.)
-
-Since $V$ depends only on $r$ and the only $\phi$ in $\hat H$ is $\partial_\phi^2$, which commutes with $\partial_\phi$:
-$$[\hat H,\hat L]=0 .$$
-**Commuting operators have simultaneous eigenfunctions** ([[Commutator]]): find the eigenfunctions of $\hat L$ and they can also be chosen as eigenfunctions of $\hat H$. Let $\hat L\psi_l=A\psi_l$:
-$$-i\hbar\,\partial_\phi\psi_l=A\psi_l\ \Rightarrow\ \partial_\phi\psi_l=\frac{iA}{\hbar}\psi_l\equiv il\,\psi_l\ \Rightarrow\ \psi_l(r,\phi)=R(r)\,e^{il\phi}.$$
-**Quantisation from geometry**: $\phi\to\phi+2\pi$ is the same point, so the wavefunction must be unchanged: $e^{2\pi il}=1$, hence
-$$l=0,\pm1,\pm2,\dots,\qquad \Phi_l(\phi)=\frac{1}{\sqrt{2\pi}}e^{il\phi},\qquad \hat L\Phi_l=\hbar l\,\Phi_l .$$
-This is the [[Particle on a Ring]] result again, now as the angular part of every circular problem.
+> [!derivation] Derivation · Angular momentum in two dimensions
+> **1.** Classically $L=\vec r\times\vec p=m\,\vec r\times\vec v$, whose only component in the plane problem is $L=xp_y-yp_x$. Quantum mechanically
+> $$\hat L=\hat x\hat p_y-\hat y\hat p_x=-i\hbar\Big(x\frac{\partial}{\partial y}-y\frac{\partial}{\partial x}\Big)=-i\hbar\frac{\partial}{\partial\phi}.$$
+> (The last step: $x\partial_y-y\partial_x=r\cos\phi(\sin\phi\,\partial_r+\tfrac{\cos\phi}{r}\partial_\phi)-r\sin\phi(\cos\phi\,\partial_r-\tfrac{\sin\phi}{r}\partial_\phi)=\partial_\phi$; also checked symbolically.)
+>
+> **2.** Since $V$ depends only on $r$ and the only $\phi$ in $\hat H$ is $\partial_\phi^2$, which commutes with $\partial_\phi$:
+> $$[\hat H,\hat L]=0 .$$
+> **Commuting operators have simultaneous eigenfunctions** ([[Commutator]]): find the eigenfunctions of $\hat L$ and they can also be chosen as eigenfunctions of $\hat H$. Let $\hat L\psi_l=A\psi_l$:
+> $$-i\hbar\,\partial_\phi\psi_l=A\psi_l\ \Rightarrow\ \partial_\phi\psi_l=\frac{iA}{\hbar}\psi_l\equiv il\,\psi_l\ \Rightarrow\ \psi_l(r,\phi)=R(r)\,e^{il\phi}.$$
+> **Quantisation from geometry**: $\phi\to\phi+2\pi$ is the same point, so the wavefunction must be unchanged: $e^{2\pi il}=1$, hence
+> $$l=0,\pm1,\pm2,\dots,\qquad \Phi_l(\phi)=\frac{1}{\sqrt{2\pi}}e^{il\phi},\qquad \hat L\Phi_l=\hbar l\,\Phi_l .$$
+> This is the [[Particle on a Ring]] result again, now as the angular part of every circular problem.
 
 ## 4. The radial equation and the ±l degeneracy
 <span class="scope-taught">taught</span> *[[Angular_momentum.pdf#page=6|p.6]]*
@@ -191,7 +192,7 @@ $|\psi|^2$ is a density **per unit area** (2D) or **volume** (3D). The probabili
 9. For $\psi=R(r)$ in 2D, show $\int_0^\infty P(r)dr=1$ is the same as $\int|\psi|^2dA=1$.
 10. **Tutorial VII** — all three questions are solved in §2, §6, §7; redo them without looking.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $[\hat x,\hat p_x]f=-i\hbar(x\partial_xf-\partial_x(xf))=i\hbar f$; $[\hat x,\hat p_y]f=-i\hbar(x\partial_yf-\partial_y(xf))=0$.
 > 2. $\partial_x\tan^{-1}(y/x)=\frac{1}{1+y^2/x^2}\cdot(-y/x^2)=-y/(x^2+y^2)=-\sin\phi/r$.
 > 3. $x^2-y^2=r^2\cos2\phi$: $\psi_{rr}+\psi_r/r+\psi_{\phi\phi}/r^2=2\cos2\phi+2\cos2\phi-4\cos2\phi=0$. Content $l=\pm2$ ($\cos2\phi=\tfrac12(e^{2i\phi}+e^{-2i\phi})$).

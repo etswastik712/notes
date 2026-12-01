@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # First Colour Arrival Probability under Sampling with Replacement
 
-The probability that a specific colour is drawn before another designated colour in independent sampling with replacement from a multi-colour urn, evaluated by summing geometric probabilities over disjoint trials.
+> [!result] Source note
+> The probability that a specific colour is drawn before another designated colour in independent sampling with replacement from a multi-colour urn, evaluated by summing geometric probabilities over disjoint trials.
 
 $$P[E_n] = r^{n-1} g$$
 

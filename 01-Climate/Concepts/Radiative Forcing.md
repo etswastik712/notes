@@ -14,11 +14,11 @@ tags: [subject/climate, type/concept, taught, extra/book, extra/beyond, src/argh
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** forcing $F$ as an added energy input at fixed temperature, $\Delta T=\Lambda F$ (Argha L4 sl. 43–44; L2 sl. 27 "drivers or forcing?") · 🟡 **extra book:** the tropopause-after-stratospheric-adjustment definition (Wallace & Hobbs §10.3) · 🔵 **extra:** CO₂ formula, effective forcing
 
+> [!definition] Definition
+> **Radiative forcing** $F$ [W m⁻²] is the **change in net radiative flux** at the top of the atmosphere (or tropopause) caused by an external driver (greenhouse gases, aerosols, solar change, land use), **before the surface temperature has responded**. Convention: positive = more energy in. The steady response is $\Delta T=\Lambda F$ with $\Lambda=\Lambda_P/(1-\sum f_i)$ ([[Planck Sensitivity]], [[Climate Feedback Factor]]).
+
 > [!intuition] In one picture
 > Turn the heater setting up a notch (the forcing) and the room warms until the walls lose heat as fast as the heater adds it. The forcing is the *notch*; the final warming is the *response*, and the ratio is the climate sensitivity.
-
-> [!key] Definition
-> **Radiative forcing** $F$ [W m⁻²] is the **change in net radiative flux** at the top of the atmosphere (or tropopause) caused by an external driver (greenhouse gases, aerosols, solar change, land use), **before the surface temperature has responded**. Convention: positive = more energy in. The steady response is $\Delta T=\Lambda F$ with $\Lambda=\Lambda_P/(1-\sum f_i)$ ([[Planck Sensitivity]], [[Climate Feedback Factor]]).
 
 - **CO₂:** $F=5.35\ln(C/C_0)$ W m⁻² (Myhre et al. 1998): 280 → 420 ppm gives 2.17 W m⁻²; a doubling gives 3.71 W m⁻².
 - **Total anthropogenic forcing** since 1750 is of order 2.5–3 W m⁻² (slides: "~3 W m⁻²", Forster et al. 2023; IPCC AR6) `[verify]`; aerosols partly offset the greenhouse gases.

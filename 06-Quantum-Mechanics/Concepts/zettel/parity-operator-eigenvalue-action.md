@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Parity Operator Eigenvalue Action
 
-An operator that maps a spatial wave function to its coordinate inversion psi(-x). Even functions satisfy P psi(x) = +psi(x) (eigenvalue +1) and odd functions satisfy P psi(x) = -psi(x) (eigenvalue -1), whereas complex exponential plane waves map to counter-propagating states e^{-ikx} and are not parity eigenstates.
+> [!result] Source note
+> An operator that maps a spatial wave function to its coordinate inversion psi(-x). Even functions satisfy P psi(x) = +psi(x) (eigenvalue +1) and odd functions satisfy P psi(x) = -psi(x) (eigenvalue -1), whereas complex exponential plane waves map to counter-propagating states e^{-ikx} and are not parity eigenstates.
 
 $$\hat{P} \psi(x) = \psi(-x)$$
 

@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, extra/book, src/slides, src/paper,
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the case study on the slides: stage matrix (Crouse et al. 1987), sensitivity result, trawling by-catch, ~70 years if TEDs used only occasionally, Indian legislation in 1996 ([[02_StageStructuredDynamics_11-Aug-2026.pdf#page=22|slide 22]], [[02_StageStructuredDynamics_11-Aug-2026.pdf#page=27|slide 27]])  ·  🟡 **extra · book:** Crowder et al. (1994), *Ecological Applications* 4: 437-445
 
+> [!definition] Definition
+> For the loggerhead (*Caretta caretta*) the stage-based projection has $\lambda<1$, and $\lambda$ is most sensitive to the survival of **large juveniles**. Improving egg survival can never make $\lambda>1$. Shrimp trawls kill large juveniles (5.7 kg of by-catch per kg of shrimp); **turtle excluder devices** let them escape. Simulations: occasional use needs about 70 years for a substantial effect, so permanent use was recommended.
+
 > [!intuition] In one picture
 > Where should scarce conservation money go: protecting eggs, which is easy and popular, or the stage that the arithmetic says matters? The matrix gives the answer, and it is not the eggs.
-
-> [!key] Definition
-> For the loggerhead (*Caretta caretta*) the stage-based projection has $\lambda<1$, and $\lambda$ is most sensitive to the survival of **large juveniles**. Improving egg survival can never make $\lambda>1$. Shrimp trawls kill large juveniles (5.7 kg of by-catch per kg of shrimp); **turtle excluder devices** let them escape. Simulations: occasional use needs about 70 years for a substantial effect, so permanent use was recommended.
 
 ## The case in numbers
 Stages of the five-stage model (Table 1): eggs/hatchlings (1 yr, $\sigma=0.6747$), small juveniles (7 yr, 0.75), large juveniles (8 yr, 0.6758), subadults (6 yr, 0.7425), adults (> 32 yr, 0.8091, 76.5 eggs a year). The matrix gives $\lambda=0.9516$ ($-4.96\,\%$ a year; small-juvenile survival was lowered from 0.8144 to 0.75 to match the observed decline), a stable stage distribution $(0.239,\ 0.648,\ 0.103,\ 0.007,\ 0.003)$ (adults 0.3 %), and reproductive values $1,\ 1.4,\ 7.5,\ 115,\ 432$.

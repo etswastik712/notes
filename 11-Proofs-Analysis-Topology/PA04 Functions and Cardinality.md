@@ -52,7 +52,7 @@ flowchart LR
 ## 1. Functions, images and preimages
 <span class="scope-taught">taught</span> *Assignment 6, definitions 1–2 and problems 1–3*
 
-> [!key] Definitions
+> [!definition] Definitions
 > A **function** $f:A\to B$ assigns to **each** $a\in A$ **exactly one** $f(a)\in B$ ($A$ domain, $B$ codomain). The **image** is $\mathrm{Im}(f)=f(A)=\{f(a):a\in A\}\subseteq B$ and, for $S\subseteq A$, $f(S)=\{f(a):a\in S\}$. The **preimage** of $T\subseteq B$ is $f^{-1}(T)=\{a\in A:f(a)\in T\}$ (a set; it exists even when $f$ has no inverse).
 > As a set, $f\subseteq A\times B$ is a relation in which every $a$ appears in exactly one pair.
 
@@ -95,7 +95,7 @@ flowchart LR
 > [!intuition] 'Same size' means 'can be paired off'
 > That definition, not counting, is the one that works for infinite sets, and it has surprises: the even numbers pair off perfectly with all of $\mathbb N$ (Hilbert's hotel).
 
-> [!key] Definitions (lectures 17–18)
+> [!definition] Definitions (lectures 17–18)
 > $A\sim B$ ("**same cardinality**", $|A|=|B|$) if there is a **bijection** $A\to B$. A set is **finite** if it is empty or $\sim\mathbb N_k=\{1,\dots,k\}$ for some $k$ ($|A|=k$); **countable** if finite or $\sim\mathbb N$ (**countably infinite**); **uncountable** if infinite and not countable. $|\mathbb N|=\aleph_0$.
 > $\sim$ is an **equivalence relation** on sets: $A\sim A$ (identity), $A\sim B\Rightarrow B\sim A$ ($f^{-1}$), $A\sim B\sim C\Rightarrow A\sim C$ ($g\circ f$).
 
@@ -107,6 +107,17 @@ Black boxes assumed (proved later by induction, [[PA05 Induction and the Number 
 > [!note] History (from the lecture)
 > Galileo (1638) matched $\mathbb N$ with the squares; Bolzano (1851) used the word "set" and matched intervals of different length; Dedekind (1888) **defined** infinite as "in bijection with a proper subset of itself"; Cantor (1874) proved $\mathbb N\not\sim\mathbb R$ and introduced "countable", "uncountable" and the continuum hypothesis.
 
+> [!example] Worked example · Why Cantor's missing subset defeats every proposed listing
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> Given a function $f:A\to\mathcal P(A)$, think of the row labelled $a$ as the subset $f(a)$. Ask only whether that row contains its own label.
+>
+> **1.** Define $D=\{a\in A:a\notin f(a)\}$. This is a subset of $A$, hence a legitimate candidate output of the proposed listing.
+>
+> **2.** For any candidate row $b$, membership of $b$ in $D$ is the opposite of its membership in $f(b)$. Sets are equal only when membership agrees on every element, so $D\ne f(b)$.
+>
+> **3.** As $b$ was arbitrary, $f$ misses $D$. The map $a\mapsto\{a\}$ injects the other way, giving strict cardinal inequality even when $A$ is infinite.
+
 ## 4. Countable sets
 <span class="scope-taught">taught</span> *Lecture 17; Assignment 7; Assignment 8 problems 1–2*
 
@@ -116,16 +127,22 @@ Black boxes assumed (proved later by induction, [[PA05 Induction and the Number 
 > [!example] Assignment 7 Q1–Q2
 > $\mathbb N\cup\{0\}$ is countably infinite via $n\mapsto n-1$. $\mathbb N\times\{0,1\}$ is countably infinite via $(n,0)\mapsto2n-1$, $(n,1)\mapsto2n$ (odd numbers for the first copy, even for the second).
 
-> [!derivation] $\mathbb N\times\mathbb N$ is countable (Q3, Figure PA4.1 A)
+> [!derivation] Derivation · $\mathbb N\times\mathbb N$ is countable (Q3, Figure PA4.1 A)
 > List the pairs along the **anti-diagonals** $m+n=s$: $(1,1);(1,2),(2,1);(1,3),(2,2),(3,1);\dots$ The diagonal $m+n=s$ contains $s-1$ pairs, so the diagonals before it ($m+n=2,\dots,s-1$) contain $1+2+\dots+(s-2)=\tfrac{(s-2)(s-1)}2$ pairs, and the pair $(m,n)$ with $m+n=s$, being the $m$-th on its own diagonal, sits at position $\tfrac{(s-2)(s-1)}2+m$ in the list: $(1,1)\mapsto1$, $(1,2)\mapsto2$, $(2,1)\mapsto3$, $(1,3)\mapsto4$. Every pair appears exactly once (its diagonal is determined by $m+n$, its place on the diagonal by $m$): a bijection $\mathbb N\to\mathbb N\times\mathbb N$ (checked on all 820 pairs with $m+n\le41$). *Alternative:* $h(m,n)=2^m3^n$ is injective (unique factorisation), so $\mathbb N\times\mathbb N\sim h(\mathbb N\times\mathbb N)\subseteq\mathbb N$, a subset, hence countable.
 
 ![[fig_pa04_cardinality.png]]
 *Figure PA4.1. A: the anti-diagonal enumeration of $\mathbb N\times\mathbb N$. B: Cantor's diagonal argument. C: the bijection $(0,1)\to\mathbb R$ of Lecture 20.*
 
-> [!derivation] A subset of a countable set is countable (Q4)
-> If $A$ is finite so is $S\subseteq A$. If $f:\mathbb N\to A$ is a bijection and $S$ is infinite: let $n_1$ be the least $n$ with $f(n)\in S$, $n_2$ the least $n>n_1$ with $f(n)\in S$, and so on. Each $n_k$ exists because every non-empty subset of $\mathbb N$ has a least element (well-ordering), and $n_1<n_2<\cdots$. Put $g(k)=f(n_k)$: injective ($f$ is, and $n_k$ are distinct) and surjective (if $f(n)\in S$ then $n$ is some $n_k$, since the $n_k$ list the set $\{n:f(n)\in S\}$ in increasing order). So $S$ is countably infinite.
+> [!derivation] Derivation · A subset of a countable set is countable (Q4)
+> **1.** If $A$ is finite so is $S\subseteq A$. If $f:\mathbb N\to A$ is a bijection and $S$ is infinite: let $n_1$ be the least $n$ with $f(n)\in S$, $n_2$ the least $n>n_1$ with $f(n)\in S$, and so on.
+>
+> **2.** Each $n_k$ exists because every non-empty subset of $\mathbb N$ has a least element (well-ordering), and $n_1<n_2<\cdots$.
+>
+> **3.** Put $g(k)=f(n_k)$: injective ($f$ is, and $n_k$ are distinct) and surjective (if $f(n)\in S$ then $n$ is some $n_k$, since the $n_k$ list the set $\{n:f(n)\in S\}$ in increasing order).
+>
+> **4.** So $S$ is countably infinite.
 
-> [!derivation] $\mathbb Q$ is countable (Lecture 17)
+> [!derivation] Derivation · $\mathbb Q$ is countable (Lecture 17)
 > Step 1: list $\mathbb Q_{>0}=\{m/n\}$ along the diagonals $m+n=2,3,4,\dots$ in a zigzag, **skipping repeats**: $1,\tfrac12,2,3,\tfrac13,\tfrac14,\tfrac23,\tfrac32,4,5,\tfrac15,\tfrac16,\dots$ (the order is immaterial). Every $m/n$ is reached on the $(m+n-1)$-th diagonal; the listing without repeats is a bijection $\mathbb N\to\mathbb Q_{>0}$. Step 2: $x\mapsto-x$ is a bijection $\mathbb Q_{>0}\to\mathbb Q_{<0}$. Step 3: $\mathbb Q=\{0,a_1,-a_1,a_2,-a_2,\dots\}$ via $f(1)=0$, $f(n)=a_{n/2}$ ($n$ even), $f(n)=-a_{(n-1)/2}$ ($n>1$ odd). (Checked: the listing is repeat-free and every $m/n$ with $m+n\le11$ appears.)
 
 > [!key] Closure properties (Assignments 7–8)
@@ -144,7 +161,7 @@ Black boxes assumed (proved later by induction, [[PA05 Induction and the Number 
 > [!key] Decimal expansions (Lecture 19)
 > Every $x\in(0,1)$ is $0.a_1a_2a_3\dots=\sum a_k10^{-k}$, $a_k\in\{0,\dots,9\}$ (the series converges since $\sum\tfrac9{10^k}$ does: its partial sums are $0.99\dots9=1-10^{-n}\to1$). The representation is **not unique**: $0.4999\dots=\tfrac4{10}+9\sum_{k\ge2}10^{-k}=\tfrac4{10}+\tfrac9{90}=\tfrac12=0.5000\dots$ A representation is **normalised** if it does not end in an infinite string of 9s. **Every real in $(0,1)$ has exactly one normalised expansion, and two normalised expansions are equal iff all their digits agree.**
 
-> [!derivation] Theorem. $(0,1)$ is uncountable (Lecture 19; Figure PA4.1 B)
+> [!theorem.] Theorem. $(0,1)$ is uncountable (Lecture 19; Figure PA4.1 B)
 > *$(0,1)$ is infinite:* $n\mapsto\tfrac1{n+1}$ injects $\mathbb N$ into it. *No $f:\mathbb N\to(0,1)$ is surjective:* write each $f(n)=0.a_{n1}a_{n2}a_{n3}\dots$ in normalised form and define $b=0.b_1b_2b_3\dots$ by $b_k=3$ if $a_{kk}\ne3$, $b_k=7$ if $a_{kk}=3$. Every digit of $b$ is 3 or 7, so $0<0.333\dots\le b\le0.777\dots<1$ and $b$ is normalised (no 9s). For every $n$ the digits $b_n\ne a_{nn}$, so $b\ne f(n)$ (distinct normalised expansions). So $b\notin\mathrm{Im}f$. $\square$
 > **Why 3 and 7 and not "add 1":** if $b$ were allowed the digit 9 it might end in 9s; then $b$ is not normalised and could equal a number on the list written differently (as $0.4999\ldots=0.5$), even though every digit differs from the diagonal. If $b$ were allowed the digit 0 it might be $0.000\ldots=0\notin(0,1)$. Digits 3 and 7 avoid both problems.
 
@@ -154,12 +171,18 @@ Black boxes assumed (proved later by induction, [[PA05 Induction and the Number 
 > $f$ maps $(0,\tfrac12]$ onto $(-\infty,0]$ and $[\tfrac12,1)$ onto $[0,\infty)$, $f(\tfrac12)=0$; $g\circ f=\mathrm{id}_{(0,1)}$ and $f\circ g=\mathrm{id}_{\mathbb R}$ (verified symbolically in the lecture and by exact rational arithmetic on 96 and 81 test points; e.g. $f(\tfrac14)=-1$, $f(\tfrac34)=1$, $f(\tfrac1{10})=-4$). Hence $\mathbb R$ is uncountable (a bijection $\mathbb N\to\mathbb R$ composed with $g$ would give $\mathbb N\to(0,1)$).
 > (iii) $[0,1)\sim(0,1)$ (A8 Q5a): $g(0)=\tfrac12$, $g(\tfrac1n)=\tfrac1{n+1}$ ($n\ge2$), $g(x)=x$ otherwise. The chain $0\mapsto\tfrac12\mapsto\tfrac13\mapsto\tfrac14\dots$ shifts the sequence $0,\tfrac12,\tfrac13,\dots$ one step along to make room; the map is injective and hits $\tfrac1k$ ($k\ge2$) and every other point exactly once. (iv) $[0,1]\sim(0,1)$ (Q5b): make room for **two** points: $0\mapsto\tfrac12$, $1\mapsto\tfrac13$, $\tfrac1n\mapsto\tfrac1{n+2}$ ($n\ge2$), identity elsewhere. Hence $[0,1]\sim(0,1)\sim\mathbb R$; since $\mathbb R\supseteq(0,1)$, any set containing an uncountable subset is uncountable, and so is $\mathbb R\setminus\mathbb Q$ (A8 Q1b: otherwise $\mathbb R=\mathbb Q\cup(\mathbb R\setminus\mathbb Q)$ would be countable).
 
-> [!derivation] $\{0,1\}^{\mathbb N}$ is uncountable (A8 Q3)
-> The set of all infinite 0–1 sequences is infinite ($e_k$ = 1 only at place $k$). For any $f:\mathbb N\to\{0,1\}^{\mathbb N}$ with $f(n)=(a_{n1},a_{n2},\dots)$ put $b_n=1-a_{nn}$. Then $b$ differs from $f(n)$ at place $n$, so $b\notin\mathrm{Im}f$: no surjection from $\mathbb N$. (Same diagonal as above, with only two digits and no normalisation problem.)
+> [!derivation] Derivation · $\{0,1\}^{\mathbb N}$ is uncountable (A8 Q3)
+> **1.** The set of all infinite 0–1 sequences is infinite ($e_k$ = 1 only at place $k$).
+>
+> **2.** For any $f:\mathbb N\to\{0,1\}^{\mathbb N}$ with $f(n)=(a_{n1},a_{n2},\dots)$ put $b_n=1-a_{nn}$. Then $b$ differs from $f(n)$ at place $n$, so $b\notin\mathrm{Im}f$: no surjection from $\mathbb N$. (Same diagonal as above, with only two digits and no normalisation problem.)
 
-> [!key] Cantor's theorem (A8 Q4)
+> [!theorem] Cantor's theorem (A8 Q4)
 > For **every** set $A$ and every $f:A\to\mathcal P(A)$, the set $B=\{a\in A:a\notin f(a)\}$ is **not** in the image of $f$. Hence no map $A\to\mathcal P(A)$ is onto, and $|A|<|\mathcal P(A)|$ (the map $a\mapsto\{a\}$ is an injection).
-> *Proof.* If $B=f(a_0)$: either $a_0\in B$, then by definition $a_0\notin f(a_0)=B$; or $a_0\notin B=f(a_0)$, then $a_0\in B$. Both contradict. $\square$ (The same self-reference as Russell's paradox, [[PA02 Sets Families and the ZFC Foundations]].) Verified on 2000 random $f:\{1,\dots,6\}\to\mathcal P(\{1,\dots,6\})$: $B$ was never in the image. Consequences: $|\mathbb N|<|\mathcal P(\mathbb N)|<|\mathcal P(\mathcal P(\mathbb N))|<\cdots$, an infinite tower of infinities, and $|\mathcal P(\mathbb N)|=|\mathbb R|=\mathfrak c=2^{\aleph_0}$. (Why the last equality: a subset of $\mathbb N$ is the same as its indicator sequence, so $\mathcal P(\mathbb N)\sim\{0,1\}^{\mathbb N}$; reading a 0–1 sequence as a binary expansion $0.b_1b_2\ldots$ maps it onto $[0,1]$, failing to be one-to-one only on the countably many numbers with two binary expansions, which can be absorbed by the shifting trick of Problem 5.)
+
+> [!proof] Proof · Cantor's theorem (A8 Q4)
+> **1.** If $B=f(a_0)$: either $a_0\in B$, then by definition $a_0\notin f(a_0)=B$; or $a_0\notin B=f(a_0)$, then $a_0\in B$.
+>
+> **2.** Both contradict. $\square$ (The same self-reference as Russell's paradox, [[PA02 Sets Families and the ZFC Foundations]].) Verified on 2000 random $f:\{1,\dots,6\}\to\mathcal P(\{1,\dots,6\})$: $B$ was never in the image. Consequences: $|\mathbb N|<|\mathcal P(\mathbb N)|<|\mathcal P(\mathcal P(\mathbb N))|<\cdots$, an infinite tower of infinities, and $|\mathcal P(\mathbb N)|=|\mathbb R|=\mathfrak c=2^{\aleph_0}$. (Why the last equality: a subset of $\mathbb N$ is the same as its indicator sequence, so $\mathcal P(\mathbb N)\sim\{0,1\}^{\mathbb N}$; reading a 0–1 sequence as a binary expansion $0.b_1b_2\ldots$ maps it onto $[0,1]$, failing to be one-to-one only on the countably many numbers with two binary expansions, which can be absorbed by the shifting trick of Problem 5.)
 
 > [!key] The continuum hypothesis (Lecture 20)
 > $|\mathbb N|=\aleph_0<|\mathbb R|=\mathfrak c$. **CH:** there is no set $X$ with $\aleph_0<|X|<\mathfrak c$. Gödel (1940): CH cannot be **disproved** from ZFC; Cohen (1963, Fields medal): it cannot be **proved** either. CH is **independent** of ZFC.
@@ -204,7 +227,7 @@ Black boxes assumed (proved later by induction, [[PA05 Induction and the Number 
 9. **Irrationals.** Prove that between any two reals there is an irrational and that $\mathbb R\setminus\mathbb Q$ is uncountable; give a countable dense subset of $\mathbb R$.
 10. **Dedekind.** Prove that no finite set is in bijection with a proper subset of itself, using Lecture 18's proposition, and show $\mathbb N$ is.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $f$: neither ($f(-1)=f(1)$; $2$ is not a square). $g$: bijective (inverse $\sqrt[3]{\cdot}$). $h$: surjective (a cubic takes every real value), not injective ($h(-1)=h(0)=h(1)=0$). $k$: injective, not surjective ($1$ is missed).
 > 2. $f([-2,1])=[0,4]$; $f^{-1}([1,4])=[-2,-1]\cup[1,2]$; $f^{-1}((-\infty,0))=\varnothing$; $f^{-1}(T)=[-2,2]$ so $f(f^{-1}(T))=[0,4]\subsetneq T=[-1,4]$ (equality holds for surjective maps).
 > 3. If $f(a_1)=f(a_2)$ then $g(f(a_1))=g(f(a_2))$, so $a_1=a_2$. If $g\circ f$ is onto $C$, every $c$ equals $g(f(a))$, so $g$ hits it. Example: $f:\{1\}\to\{1,2\}$, $f(1)=1$; $g:\{1,2\}\to\{1\}$ constant; $g\circ f$ is injective, $g$ is not.
@@ -271,19 +294,19 @@ Black boxes assumed (proved later by induction, [[PA05 Induction and the Number 
 > [!question] Q1 · Functions. $f:\mathbb R\to\mathbb R$, $f(x)=x^2-4$.
 > (a) Image and $f^{-1}(\{5\})$. (b) Injective? Surjective onto $\mathbb R$? (c) Choose an interval $D$ so that the same formula is a bijection $D\to[-4,\infty)$, and prove it.
 
-> [!example]- Solution (as on the sheet)
+> [!solution]- Solution (as on the sheet)
 > (a) $x^2\ge0$ so outputs lie in $[-4,\infty)$; conversely $y\ge-4$ is hit by $x=\sqrt{y+4}$: **image $=[-4,\infty)$**. $x^2-4=5\iff x^2=9$: $f^{-1}(\{5\})=\{-3,3\}$.
 > (b) **Not injective**: $f(1)=f(-1)=-3$. **Not surjective** onto $\mathbb R$: $-5$ has no pre-image.
 > (c) $D=[0,\infty)$. *Injective:* $f(x)=f(z)\Rightarrow(x-z)(x+z)=0$; if $x+z=0$ then non-negativity forces $x=z=0$, otherwise $x=z$. *Surjective:* $y\ge-4\Rightarrow\sqrt{y+4}\in D$ maps to $y$. The sheet also accepts $D=(-\infty,0]$ with the negative root.
 
 > [!question] Q2 · Pairs. $S=\{(m,n)\in\mathbb N\times\mathbb N:m<n\}$. Find a bijection $F:\mathbb N\times\mathbb N\to S$, prove it, and deduce that $S$ is countably infinite (you may use that $\mathbb N\times\mathbb N$ is).
 
-> [!example]- Solution (as on the sheet)
+> [!solution]- Solution (as on the sheet)
 > $F(a,b)=(a,a+b)$. Since $b\ge1$, $a<a+b$: $F$ maps into $S$. *Injective:* $F(a,b)=F(c,d)\Rightarrow a=c$, then $a+b=c+d\Rightarrow b=d$. *Surjective:* for $(m,n)\in S$, $n-m\in\mathbb N$ and $F(m,n-m)=(m,n)$. Compose with a bijection $\mathbb N\to\mathbb N\times\mathbb N$: $S\sim\mathbb N$.
 
 > [!question] Q3 · A sequence missing from a list. $A$ = all infinite 0–1 sequences with first entry 0. Show $A$ is infinite; given any list $a^{(1)},a^{(2)},\dots$ in $A$, construct an element of $A$ not in the list; conclude $A$ is uncountable.
 
-> [!example]- Solution (as on the sheet)
+> [!solution]- Solution (as on the sheet)
 > *Infinite:* the sequences with exactly one 1, at position $2,3,4,\dots$, are distinct elements of $A$. *Diagonal:* $b_1=0$, $b_{n+1}=1-a^{(n)}_{n+1}$. Then $b\in A$ and $b$ differs from $a^{(n)}$ at position $n+1$, so $b$ is in no list. Since $A$ is infinite and no list exhausts it, $A$ is uncountable. **The sheet's check:** "changing the first entry would produce a sequence outside $A$. The formula above keeps that entry fixed" — the trap is to flip the diagonal $a^{(n)}_n$, which at $n=1$ would set $b_1=1\notin A$: shift the diagonal by one.
 
 Q4–Q6 of the quiz are in [[PA08 Mathematical Induction]] (Practice 4, the product sum), [[PA09 Strong Induction and Recursion]] (the postage problem $4x+5y$) and [[PA10 Well-Ordering and Well-Ordered Pairs]] (the least-denominator proof of $\sqrt2\notin\mathbb Q$).

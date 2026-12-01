@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Tautology
 
-A compound statement that evaluates to true under every possible assignment of truth values to its component variables.
+> [!result] Source note
+> A compound statement that evaluates to true under every possible assignment of truth values to its component variables.
 
 $$P \lor \neg P$$
 

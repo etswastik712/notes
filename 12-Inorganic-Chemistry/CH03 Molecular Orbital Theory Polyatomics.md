@@ -96,9 +96,10 @@ This is the first example of the rule you will use all chapter: **the shape that
 ## 3. Ligand-group orbitals and how to find them
 <span class="scope-taught">taught</span> *slides 42–52 (used implicitly)* · <span class="scope-extra-beyond">extra · beyond</span> *the reduction formula*
 
-A **ligand-group orbital** is a combination of ligand orbitals that transforms as one irreducible representation of the molecule's point group. To find which LGOs a set of $n$ ligands provides: (1) count how many ligand orbitals are **unmoved** by each symmetry operation: that is the **character** $\chi_\Gamma(R)$ of the reducible representation $\Gamma$; (2) reduce it with
-$$n_i=\frac1h\sum_R\chi_\Gamma(R)\,\chi_i(R),$$
-$h$ = order of the group. (3) Each $n_i$ is the number of LGOs of symmetry $i$.
+> [!definition] Definition
+> A **ligand-group orbital** is a combination of ligand orbitals that transforms as one irreducible representation of the molecule's point group. To find which LGOs a set of $n$ ligands provides: (1) count how many ligand orbitals are **unmoved** by each symmetry operation: that is the **character** $\chi_\Gamma(R)$ of the reducible representation $\Gamma$; (2) reduce it with
+> $$n_i=\frac1h\sum_R\chi_\Gamma(R)\,\chi_i(R),$$
+> $h$ = order of the group. (3) Each $n_i$ is the number of LGOs of symmetry $i$.
 
 > [!example] $\mathrm{NH_3}$ ($C_{3v}$, $h=6$): the three H 1s give $a_1+e$
 > Characters of $\Gamma$ for $(E,2C_3,3\sigma_v)$: $(3,0,1)$. Then $n(A_1)=\tfrac16(3+0+3)=1$, $n(A_2)=\tfrac16(3+0-3)=0$, $n(E)=\tfrac16(6+0+0)=1$: **$\Gamma=a_1+e$**. N 2s and $2p_z$ are $a_1$, $2p_{x},2p_y$ are $e$.
@@ -129,8 +130,10 @@ $h$ = order of the group. (3) Each $n_i$ is the number of LGOs of symmetry $i$.
 
 VBT explains hypervalence by invoking $d$ orbitals ([[12-Inorganic-Chemistry/Concepts/Hypervalence|Hypervalence]], CH01 §6). In MO theory it is easy *without* them. In the octahedron the six F ligands give six LGOs, one **non-degenerate** ($a_{1g}$), one **doubly degenerate** ($e_g$), one **triply degenerate** ($t_{1u}$). S $3s$ interacts with the $a_{1g}$ LGO to give **one bonding and one non-bonding** orbital in the slide's wording (strictly the second is the *antibonding* $2a_{1g}^*$); S $3p$ interacts with the $t_{1u}$ set to give **two triply degenerate sets** ($1t_{1u}$ bonding, $2t_{1u}^*$ antibonding). *There is no S orbital to match the $e_g$ LGOs, so they are non-bonding.* **The 12 valence electrons** of $\mathrm{SF_6}$ ($6$ from S + $6\times1$ from F) occupy the bonding ($1a_{1g},1t_{1u}$) and non-bonding ($1e_g$) MOs and **all antibonding MOs are empty, so the molecule is stable.** (The slide labels these $1a_1,1t_1,1e$; the standard $O_h$ labels $a_{1g},t_{1u},e_g$ are used here.)
 
-> [!derivation] How many S–F bonds is that? (🔵)
-> Electrons in the **bonding** MOs: $2$ ($1a_{1g}$) $+\,6$ ($1t_{1u}$) $=8$, shared over **six** S–F bonds: $\tfrac{8}{2\times6}=\mathbf{0.67}$ electron pairs per S–F bond. The Lewis octet-expanded picture puts 12 electrons in 6 bonds (order 1). MO theory says: **four bonding MOs (not six) hold the bonding electrons; the four-orbital limit is the octet rule**, and the "extra" bonds are three-centre $\mathrm{F{-}S{-}F}$ bonds of fractional order. Hypervalence is a **delocalisation effect**, not an expanded octet, which is why period-2 elements ($\mathrm{NF_6^-}$ does not exist; no $2d$ shell, small size) are rarely hypervalent.
+> [!derivation] Derivation · How many S–F bonds is that? (🔵)
+> **1.** Electrons in the **bonding** MOs: $2$ ($1a_{1g}$) $+\,6$ ($1t_{1u}$) $=8$, shared over **six** S–F bonds: $\tfrac{8}{2\times6}=\mathbf{0.67}$ electron pairs per S–F bond.
+>
+> **2.** The Lewis octet-expanded picture puts 12 electrons in 6 bonds (order 1). MO theory says: **four bonding MOs (not six) hold the bonding electrons; the four-orbital limit is the octet rule**, and the "extra" bonds are three-centre $\mathrm{F{-}S{-}F}$ bonds of fractional order. Hypervalence is a **delocalisation effect**, not an expanded octet, which is why period-2 elements ($\mathrm{NF_6^-}$ does not exist; no $2d$ shell, small size) are rarely hypervalent.
 
 ## 6. $\mathrm{H_2O}$
 <span class="scope-taught">taught</span> *slides 46–52* (all image-only; the text below reads the pictures) · <span class="scope-extra-beyond">extra · beyond</span> *the PES assignment and the lone-pair story*
@@ -194,7 +197,7 @@ Follow the MO energies of $\mathrm{AH_2}$ as the $\mathrm{H{-}A{-}H}$ angle clos
 9. **Rule 1.** Why is "higher symmetry" at the end of slide 40's rule 1 suspect? Give a counter-example.
 10. **Walsh.** Predict the shape of $\mathrm{BH_2}$ (5 valence electrons) and of $\mathrm{H_2O}$ (8) from the Walsh argument.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $\mathrm{H_3^+}$ has 2 electrons in the lowest MO: triangle $=2\times2|\beta|=4|\beta|$ against linear $2.83|\beta|$: triangular (observed). $\mathrm{H_3^-}$ has 4 electrons: filling $1\sigma^22\sigma^2$ in the linear shape ($2.83|\beta|$) beats the triangle ($a^2e^2$: $4-2=2|\beta|$): linear (three-centre four-electron bond).
 > 2. $\mathrm{NH_3}$: $n(A_1)=\tfrac16(3+0+3)=1$, $n(A_2)=\tfrac16(3+0-3)=0$, $n(E)=\tfrac16(6)=1$: $a_1+e$. $\mathrm{H_2O}$: $n(A_1)=\tfrac14(2+2)=1$, $n(B_1)=\tfrac14(2+2)=1$, $n(A_2)=n(B_2)=0$: $a_1+b_1$.
 > 3. 7 MOs ($1a_1,2a_1,3a_1,1e\times2,2e\times2$); 3 occupied levels ($1a_1$, the degenerate pair $1e$, $2a_1$), i.e. 4 orbitals holding 8 e⁻; HOMO $2a_1$; $1a_1$ is bound by about 27 eV, more than the 21.2 eV photon energy.

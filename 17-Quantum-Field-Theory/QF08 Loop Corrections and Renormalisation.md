@@ -28,6 +28,12 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 > - Diagnose a superficially divergent graph.
 > - Separate a regularisation convention from a physical renormalisation condition.
 
+> [!definition] Definition · Regulator and subtraction
+> A regulator makes an intermediate integral well defined. A subtraction condition fixes a parameter by specifying a value of the amplitude or propagator at a chosen momentum.
+
+> [!assumption] Assumption · Perturbative expansion
+> The coupling is small at the chosen scale. Keep all diagrams and counterterms at the stated order and compare predictions at common renormalisation conditions.
+
 ## Diagnose the ultraviolet behaviour
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder chs. 6–7 and 10; Schwartz Part III*
@@ -56,29 +62,61 @@ To derive the gamma factor, insert $1/(k^2+\Delta)^2=\int_0^\infty ds\,s e^{-s(k
 
 <span class="scope-extra-book">extra · book</span> *One-loop integration with a Euclidean external momentum*
 
-Let the two propagator denominators be $A=k^2+m^2$ and $B=(k+p)^2+m^2$. Why is an integral over an unphysical number $x$ useful? Differentiate $1/[B+x(A-B)]$ with respect to $x$ and integrate from zero to one. The endpoint difference gives exactly $1/(AB)=\int_0^1dx/[xA+(1-x)B]^2$, including $A=B$ by continuity. Now expand the square in the combined denominator:
-$$
-xA+(1-x)B=[k+(1-x)p]^2+m^2+x(1-x)p^2 .
-$$
-A shift of loop momentum inside a translation-invariant regulator leaves a radial integral. Write its positive mass-squared term as $\Delta$. Use $\int_0^\infty t e^{-at}dt=1/a^2$. After exchanging the absolutely convergent integrations for $0<d<4$ and $\Delta>0$, each Cartesian momentum integral is Gaussian. Continuing the Gaussian result in $d$ gives
-$$
-I_d=\frac{\mu^{4-d}}{(4\pi)^{d/2}}\int_0^\infty
-t^{1-d/2}e^{-t\Delta}dt
-=\frac{\mu^{4-d}}{(4\pi)^{d/2}}\Gamma(2-d/2)\Delta^{d/2-2}.
-$$
-The last equality follows by substituting $u=t\Delta$ in the defining gamma integral. Small $t$ allows large loop momenta. At $d=4$ its measure becomes $dt/t$, the origin of the ultraviolet logarithm. For $d=4-\epsilon$, $\Gamma(\epsilon/2)=2/\epsilon-\gamma_E+\cdots$, while $\mu^\epsilon\Delta^{-\epsilon/2}=1+(\epsilon/2)\ln(\mu^2/\Delta)+\cdots$. Their product explains both the pole and the surviving $\ln\Delta$. Only the pole and constant are independent of external momentum. Subtraction at two distinct momenta removes these common pieces and keeps a measurable difference.
+> [!proposition] Proposition · The massive scalar bubble has a local ultraviolet pole
+> In four dimensions the divergent part of the one-loop scalar bubble is independent of external Euclidean momentum. Subtraction at two momenta leaves a finite difference.
 
 > [!intuition] Why a local counterterm can fix this graph
 > Very large loop momentum sees $k$ and $k+p$ as almost identical. The leading divergent part therefore forgets $p$. In position space a momentum-independent four-field coefficient multiplies fields at the same point. This is precisely the interaction already allowed in the action.
+
+> [!derivation]+ Derivation · The massive scalar bubble has a local ultraviolet pole
+>
+> **1. Combine two propagator denominators.**
+>
+> Let the two propagator denominators be $A=k^2+m^2$ and $B=(k+p)^2+m^2$. Why is an integral over an unphysical number $x$ useful? Differentiate $1/[B+x(A-B)]$ with respect to $x$ and integrate from zero to one. The endpoint difference gives exactly $1/(AB)=\int_0^1dx/[xA+(1-x)B]^2$, including $A=B$ by continuity. Now expand the square in the combined denominator:
+> $$
+> xA+(1-x)B=[k+(1-x)p]^2+m^2+x(1-x)p^2 .
+> $$
+>
+> **2. Turn the shifted momentum integral into a Gaussian.**
+>
+> A shift of loop momentum inside a translation-invariant regulator leaves a radial integral. Write its positive mass-squared term as $\Delta$. Use $\int_0^\infty t e^{-at}dt=1/a^2$. After exchanging the absolutely convergent integrations for $0<d<4$ and $\Delta>0$, each Cartesian momentum integral is Gaussian. Continuing the Gaussian result in $d$ gives
+> $$
+> I_d=\frac{\mu^{4-d}}{(4\pi)^{d/2}}\int_0^\infty
+> t^{1-d/2}e^{-t\Delta}dt
+> =\frac{\mu^{4-d}}{(4\pi)^{d/2}}\Gamma(2-d/2)\Delta^{d/2-2}.
+> $$
+>
+> **3. Identify the divergent end of the parameter integral.**
+>
+> The last equality follows by substituting $u=t\Delta$ in the defining gamma integral. Small $t$ allows large loop momenta. At $d=4$ its measure becomes $dt/t$, the origin of the ultraviolet logarithm. For $d=4-\epsilon$, $\Gamma(\epsilon/2)=2/\epsilon-\gamma_E+\cdots$, while $\mu^\epsilon\Delta^{-\epsilon/2}=1+(\epsilon/2)\ln(\mu^2/\Delta)+\cdots$. Their product explains both the pole and the surviving $\ln\Delta$.
+>
+> **4. Identify what a local subtraction removes.**
+>
+> Only the pole and constant are independent of external momentum. Subtraction at two distinct momenta removes these common pieces and keeps a measurable difference.
 
 Analytic continuation to timelike $p$ can make $\Delta$ cross zero. There the $i0$ prescription fixes the branch of the logarithm. The positive Euclidean integral proof above has an explicit domain. An all-orders subtraction proof for overlapping divergences is outside this calculation.
 
 ### Carry a renormalised amplitude all the way through
 
-In the Euclidean scalar four-point vertex the tree term is $\lambda$. Write the three channel contributions as $-\lambda^2 I(P_i)/2$ in the effective-action vertex, with $P_i$ the momentum sum entering that channel and $I$ the bubble computed above. The minus sign follows from expanding the one-loop effective action's logarithm to second order in the background-dependent mass insertion. The local counterterm adds $+\delta\lambda$. At a common subtraction point $P_i=0$ define $\Gamma^{(4)}(0)=\lambda_R$. To this order, choose $\delta\lambda=(3/2)\lambda_R^2I(0)$ if the starting renormalised tree term is $\lambda_R$. Subtract and use $I(P)-I(0)=-(16\pi^2)^{-1}\int_0^1 dx\,\ln[1+x(1-x)P^2/m^2]$. The regulator cancels in the difference. The finite vertex increases logarithmically with the Euclidean scale at large $P^2$.
+> [!derivation] Derivation
+> **1.** In the Euclidean scalar four-point vertex the tree term is $\lambda$.
+>
+> **2.** Write the three channel contributions as $-\lambda^2 I(P_i)/2$ in the effective-action vertex, with $P_i$ the momentum sum entering that channel and $I$ the bubble computed above.
+>
+> **3.** The minus sign follows from expanding the one-loop effective action's logarithm to second order in the background-dependent mass insertion.
+>
+> **4.** The local counterterm adds $+\delta\lambda$. At a common subtraction point $P_i=0$ define $\Gamma^{(4)}(0)=\lambda_R$. To this order, choose $\delta\lambda=(3/2)\lambda_R^2I(0)$ if the starting renormalised tree term is $\lambda_R$. Subtract and use $I(P)-I(0)=-(16\pi^2)^{-1}\int_0^1 dx\,\ln[1+x(1-x)P^2/m^2]$.
+>
+> **5.** The regulator cancels in the difference.
+>
+> **6.** The finite vertex increases logarithmically with the Euclidean scale at large $P^2$.
 
-> [!derivation] Check the low-momentum limit before trusting the logarithm
-> At $P^2\ll m^2$ expand $\ln(1+z)\simeq z$. The $x$ integral is $P^2/(6m^2)$ because $\int_0^1x(1-x)dx=1/6$. A local coupling fixes the constant piece. The next analytic term has two derivatives. This is the same power-series logic as matching a heavy field in [[QF09 Running Couplings and Effective Actions]].
+> [!derivation] Derivation · Check the low-momentum limit before trusting the logarithm
+> **1.** At $P^2\ll m^2$ expand $\ln(1+z)\simeq z$. The $x$ integral is $P^2/(6m^2)$ because $\int_0^1x(1-x)dx=1/6$. A local coupling fixes the constant piece.
+>
+> **2.** The next analytic term has two derivatives.
+>
+> **3.** This is the same power-series logic as matching a heavy field in [[QF09 Running Couplings and Effective Actions]].
 
 > [!example] Estimate the first finite correction · 🔵 Extra beyond
 > With $P^2/m^2=0.12$ in one channel and $\lambda_R=1$, the leading correction is $0.12/(192\pi^2)\simeq6.33\times10^{-5}$ in the Euclidean vertex. If all three channels are compared at identical scales their contributions add. This small correction assumes the loop expansion is reliable and uses the low-momentum expansion of the log.
@@ -131,7 +169,14 @@ Soft photon divergences come from low energy. Real emission below experimental r
 
 ### Read mass and residue from the same denominator
 
-For a convention $D(p)=i/[p^2-m_0^2-\Sigma(p^2)+i0]$, the physical pole satisfies $m_{\rm phys}^2=m_0^2+\Sigma(m_{\rm phys}^2)$. Expand around it to find denominator $(p^2-m_{\rm phys}^2)[1-\Sigma'(m_{\rm phys}^2)]+\cdots$. The residue is $Z=[1-\Sigma'(m_{\rm phys}^2)]^{-1}$. Alternative self-energy sign conventions change both formulas consistently. The residue measures how strongly a chosen field couples to the one-particle pole and enters LSZ. An on-shell field renormalisation fixes it to one for that chosen rescaled field.
+> [!derivation] Derivation
+> **1.** For a convention $D(p)=i/[p^2-m_0^2-\Sigma(p^2)+i0]$, the physical pole satisfies $m_{\rm phys}^2=m_0^2+\Sigma(m_{\rm phys}^2)$.
+>
+> **2.** Expand around it to find denominator $(p^2-m_{\rm phys}^2)[1-\Sigma'(m_{\rm phys}^2)]+\cdots$.
+>
+> **3.** The residue is $Z=[1-\Sigma'(m_{\rm phys}^2)]^{-1}$. Alternative self-energy sign conventions change both formulas consistently.
+>
+> **4.** The residue measures how strongly a chosen field couples to the one-particle pole and enters LSZ. An on-shell field renormalisation fixes it to one for that chosen rescaled field.
 
 > [!intuition] Position, height and width are different fit questions
 > A detector spectrum may reveal where a peak sits, how steeply the inverse propagator changes and whether the state decays. These inform mass, residue and width respectively. A mass counterterm cannot generally fix the slope of a momentum-dependent self-energy.
@@ -148,8 +193,16 @@ For a convention $D(p)=i/[p^2-m_0^2-\Sigma(p^2)+i0]$, the physical pole satisfie
 
 For sufficiently soft emitted momentum $k$, a radiation amplitude factors into the amplitude with no additional photon times a sum of external-line factors proportional to $p\cdot\varepsilon/(p\cdot k)$. The line already nearly on shell gives the inverse soft energy. Squaring produces a soft-energy factor proportional to $1/\omega^2$, while the massless one-particle measure $d^3k/(2\omega)$ contributes $\omega\,d\omega\,d\Omega/2$. Thus the unresolved real emission contains a $\int_{\lambda_{\rm IR}}^\Delta d\omega/\omega$ logarithm for detector cutoff $\Delta$ in the leading soft limit. The angular coefficient depends on charges and kinematics. A massive charge regulates a separate collinear enhancement, which need not cancel in a differential massless approximation without suitable inclusive definitions.
 
-> [!derivation] Track both logs with their signs
-> If the coefficient for unresolved real radiation is $C>0$, the schematic real contribution is $C\ln(\Delta/\lambda_{\rm IR})$. The virtual correction to the exclusive channel contains the matching $-C\ln(E/\lambda_{\rm IR})$ with hard scale $E$. Adding gives $C\ln(\Delta/E)$. The artificial infrared regulator has gone. The detector resolution remains because a rate requiring no *resolved* photon is a different observable when $\Delta$ changes. The finite nonlogarithmic terms depend on the process and the definition of the cut.
+> [!derivation] Derivation · Track both logs with their signs
+> **1.** If the coefficient for unresolved real radiation is $C>0$, the schematic real contribution is $C\ln(\Delta/\lambda_{\rm IR})$.
+>
+> **2.** The virtual correction to the exclusive channel contains the matching $-C\ln(E/\lambda_{\rm IR})$ with hard scale $E$. Adding gives $C\ln(\Delta/E)$.
+>
+> **3.** The artificial infrared regulator has gone.
+>
+> **4.** The detector resolution remains because a rate requiring no *resolved* photon is a different observable when $\Delta$ changes.
+>
+> **5.** The finite nonlogarithmic terms depend on the process and the definition of the cut.
 
 > [!example] A detector cut changes a finite rate · 🔵 Extra beyond
 > Reduce $\Delta$ by a factor two at fixed hard scale. The leading logarithmic contribution shifts by $-C\ln2$. Compare two calculations only after confirming they use the same inclusive definition. When $\ln(E/\Delta)$ is large, fixed-order perturbation theory can become unreliable even though the inclusive rate is finite.
@@ -179,7 +232,7 @@ flowchart LR
 1. What is $D$ for a six-point graph in four-dimensional $\phi^4$ theory?
 2. Which equality does the QED Ward identity enforce in common renormalisation notation?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $D=-2$. Subgraphs can still diverge.
 > 2. $Z_1=Z_2$ for the vertex and fermion wavefunction factors.
 
@@ -189,7 +242,7 @@ flowchart LR
 
 Model a one-loop observable by $A(E)=g(\mu)+b\,g(\mu)^2\ln(E/\mu)$ with $b>0$ and small $g$. Show how to move the subtraction scale by a factor two and verify that the observable does not change to the order kept.
 
-> [!derivation]- Worked solution
+> [!solution]- Worked solution
 > 1. Differentiate at fixed $E$: $dA/d\ln\mu=\beta_g-b g^2+2b g\beta_g\ln(E/\mu)$. If $\beta_g$ begins at order $g^2$, the last term is order $g^3$. Independence through order $g^2$ fixes $\beta_g=b g^2$.
 > 2. Take $g(2\mu)=g(\mu)+b g(\mu)^2\ln2+O(g^3)$. Insert this value and the shifted logarithm $\ln(E/\mu)-\ln2$ into $A(E)$. The extra tree shift cancels the change in the logarithm. Higher-order terms remain beyond the stated precision.
 > 3. With illustrative $g(\mu)=0.10$, $b=1$, $E=4\mu$, the original expression gives $A\simeq0.11386$. If you move the scale to $2\mu$ and consistently discard all cubic terms, its tree shift and remaining log each supply about $0.00693$, giving the same result.

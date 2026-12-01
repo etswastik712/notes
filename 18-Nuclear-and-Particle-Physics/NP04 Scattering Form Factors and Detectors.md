@@ -28,6 +28,12 @@ tags: [subject/nuclear-particle, type/chapter, extra/book, extra/beyond, src/boo
 > - Relate an observed count to a cross section.
 > - Use the low-momentum form factor to infer a characteristic radius.
 
+> [!definition] Definition · Differential cross section
+> Divide the event rate into a solid-angle bin by incident flux per target and by the bin's solid angle. The result is an effective area per unit solid angle.
+
+> [!model] Model · Rutherford limit
+> Take two nonrelativistic point charges with a repulsive Coulomb interaction and an effectively single collision. A finite target or a detector with limited acceptance changes the measured distribution.
+
 ## Predict the rate for an ideal scatterer
 
 <span class="scope-extra-book">extra · book</span> *Krane chs. 3, 7, 11; Griffiths ch. 6 and §8.2*
@@ -40,7 +46,12 @@ Relativistic electron scattering requires spin and recoil corrections. For finit
 
 ### Check the map from a beam spot to a differential rate
 
-For an incident beam with uniform flux density, particles with impact parameter between $b$ and $b+db$ fill an annulus of area $2\pi b\,db$. When each trajectory scatters to a unique angle, these particles emerge into solid angle $2\pi\sin\theta\,d\theta$. The differential area divided by that solid angle gives $b|db/d\theta|/\sin\theta$. Insert the Coulomb deflection function; $db/d\theta=-(K/4E)\csc^2(\theta/2)$ and $\sin\theta=2\sin(\theta/2)\cos(\theta/2)$. Cancelling the cosine and combining powers reproduces the fourth power of $\csc(\theta/2)$.
+> [!derivation] Derivation
+> **1.** For an incident beam with uniform flux density, particles with impact parameter between $b$ and $b+db$ fill an annulus of area $2\pi b\,db$.
+>
+> **2.** When each trajectory scatters to a unique angle, these particles emerge into solid angle $2\pi\sin\theta\,d\theta$.
+>
+> **3.** The differential area divided by that solid angle gives $b|db/d\theta|/\sin\theta$. Insert the Coulomb deflection function; $db/d\theta=-(K/4E)\csc^2(\theta/2)$ and $\sin\theta=2\sin(\theta/2)\cos(\theta/2)$. Cancelling the cosine and combining powers reproduces the fourth power of $\csc(\theta/2)$.
 
 > [!example] Angular sensitivity before adding finite size · 🔵 Extra beyond
 > Compare equal narrow solid-angle bins about $30^\circ$ and $90^\circ$. In the same ideal Rutherford measurement the ratio is $[\sin 45^\circ/\sin15^\circ]^4\simeq55.7$. Near a forward angle, small acceptance or screening changes have a disproportionate effect on the count.
@@ -52,19 +63,38 @@ For an incident beam with uniform flux density, particles with impact parameter 
 
 <span class="scope-extra-book">extra · book</span> *Classical two-body scattering by a repulsive $K/r$ potential*
 
-Imagine sending particles past a centre along parallel tracks. A detector measures their final directions, and the beam supplies a uniform number per area. The missing link is the orbit sending an incoming track at distance $b$ from the centre into direction $\theta$. Work in the relative coordinate with reduced mass $\mu$, incoming speed $v$, energy $E=\mu v^2/2$ and angular momentum $L=\mu vb$. For $u=1/r$ angular momentum conservation gives $\dot r=-(L/\mu)\,du/d\phi$. Inserting this into $\mu(\ddot r-r\dot\phi^2)=K/r^2$ gives
-$$
-u''+u=-\frac{\mu K}{L^2},\qquad
-u=\frac{\mu K}{L^2}(e\cos\phi-1).
-$$
-Primes denote differentiation with respect to polar angle, chosen to vanish at closest approach. There $\dot r=0$. Substitute $u(0)$ in $E=L^2u(0)^2/(2\mu)+Ku(0)$ to obtain $e^2=1+2EL^2/(\mu K^2)=1+(2Eb/K)^2$. Far away $u=0$, hence $\cos\phi_\infty=1/e$. The incoming velocity points *inward* along the first asymptote and the outgoing velocity points outward along the second. Their deflection is $\theta=\pi-2\phi_\infty$. Consequently $\cot(\theta/2)=\sqrt{e^2-1}=2Eb/K$.
-
-The annulus $2\pi b\,|db|$ maps into the ring $2\pi\sin\theta\,|d\theta|$. Divide the two and insert $b=(K/2E)\cot(\theta/2)$. Its derivative is $-(K/4E)\csc^2(\theta/2)$. Using $\sin\theta=2\sin(\theta/2)\cos(\theta/2)$ yields $d\sigma/d\Omega=(K/4E)^2\csc^4(\theta/2)$. A head-on orbit has $b=0$ and reverses. Very large $b$ gives tiny deflection, explaining why the small-angle rate is so large.
+> [!proposition] Proposition · Rutherford's angular law
+> For nonrelativistic elastic scattering by a repulsive point Coulomb potential, the cross section per solid angle is proportional to the inverse fourth power of the half-angle sine.
 
 > [!intuition] Which assumption fails first?
 > Far from a real neutral atom its electrons screen the nuclear charge, so extending the unscreened law to arbitrarily small angles overcounts gently deflected particles. Close enough to probe a charge distribution, the point-field assumption fails instead. That latter departure contains information on size.
 
-Spin-dependent electron scattering and the nuclear magnetic current require quantum amplitudes. Their full relativistic tensor calculation is outside the classical orbit proof. The electric and magnetic measurements later in this chapter retain that distinction.
+> [!derivation]+ Derivation · Rutherford's angular law
+>
+> **1. Express the orbit in a radial inverse coordinate.**
+>
+> Imagine sending particles past a centre along parallel tracks. A detector measures their final directions, and the beam supplies a uniform number per area. The missing link is the orbit sending an incoming track at distance $b$ from the centre into direction $\theta$. Work in the relative coordinate with reduced mass $\mu$, incoming speed $v$, energy $E=\mu v^2/2$ and angular momentum $L=\mu vb$. For $u=1/r$ angular momentum conservation gives $\dot r=-(L/\mu)\,du/d\phi$. Inserting this into $\mu(\ddot r-r\dot\phi^2)=K/r^2$ gives
+> $$
+> u''+u=-\frac{\mu K}{L^2},\qquad
+> u=\frac{\mu K}{L^2}(e\cos\phi-1).
+> $$
+>
+> **2. Fix the orbit using energy and angular momentum.**
+>
+> Primes denote differentiation with respect to polar angle, chosen to vanish at closest approach. There $\dot r=0$. Substitute $u(0)$ in $E=L^2u(0)^2/(2\mu)+Ku(0)$ to obtain $e^2=1+2EL^2/(\mu K^2)=1+(2Eb/K)^2$. Far away $u=0$, hence $\cos\phi_\infty=1/e$.
+>
+> **3. Relate the two asymptotes to the deflection.**
+>
+> The incoming velocity points *inward* along the first asymptote and the outgoing velocity points outward along the second. Their deflection is $\theta=\pi-2\phi_\infty$. Consequently $\cot(\theta/2)=\sqrt{e^2-1}=2Eb/K$.
+>
+> **4. Convert beam area into solid angle.**
+>
+> The annulus $2\pi b\,|db|$ maps into the ring $2\pi\sin\theta\,|d\theta|$. Divide the two and insert $b=(K/2E)\cot(\theta/2)$. Its derivative is $-(K/4E)\csc^2(\theta/2)$. Using $\sin\theta=2\sin(\theta/2)\cos(\theta/2)$ yields $d\sigma/d\Omega=(K/4E)^2\csc^4(\theta/2)$. A head-on orbit has $b=0$ and reverses. Very large $b$ gives tiny deflection, explaining why the small-angle rate is so large.
+
+> [!derivation] Derivation
+> **1.** Spin-dependent electron scattering and the nuclear magnetic current require quantum amplitudes. Their full relativistic tensor calculation is outside the classical orbit proof.
+>
+> **2.** The electric and magnetic measurements later in this chapter retain that distinction.
 
 ## Measure a nuclear radius with a Fourier transform
 
@@ -80,10 +110,21 @@ In the single-scattering Born approximation, the amplitude for a normalised char
 
 ### Use symmetry before integrating the charge density
 
-Place $\mathbf q$ on the polar axis. The angular integral $\int_{-1}^{1}e^{iqr\mu}d\mu=2\sin(qr)/(qr)$ is where the sinc factor comes from. For a uniform sphere $\rho_0=3/(4\pi R^3)$, the radial integral becomes $(3/R^3q)\int_0^R r\sin(qr)dr$. Integration by parts gives $-\!R\cos(qR)/q+\sin(qR)/q^2$. This establishes the full form factor. Expand it using $\sin x=x-x^3/6+\cdots$ and $x\cos x=x-x^3/2+\cdots$. The numerator starts with $x^3/3$, recovering $F(0)=1$, and its next term is $-x^5/30$. Then $F=1-(qR)^2/10+\ldots$, consistent with $r_{\rm rms}^2=3R^2/5$.
+> [!derivation] Derivation
+> **1.** Place $\mathbf q$ on the polar axis. The angular integral $\int_{-1}^{1}e^{iqr\mu}d\mu=2\sin(qr)/(qr)$ is where the sinc factor comes from.
+>
+> **2.** For a uniform sphere $\rho_0=3/(4\pi R^3)$, the radial integral becomes $(3/R^3q)\int_0^R r\sin(qr)dr$.
+>
+> **3.** Integration by parts gives $-\!R\cos(qR)/q+\sin(qR)/q^2$. This establishes the full form factor.
+>
+> **4.** Expand it using $\sin x=x-x^3/6+\cdots$ and $x\cos x=x-x^3/2+\cdots$. The numerator starts with $x^3/3$, recovering $F(0)=1$, and its next term is $-x^5/30$.
+>
+> **5.** Then $F=1-(qR)^2/10+\ldots$, consistent with $r_{\rm rms}^2=3R^2/5$.
 
-> [!derivation] Put a measured diffraction minimum back into length units
-> The first nontrivial zero solves $\tan(qR)=qR$ at $qR\simeq4.4934$. Under the uniform-sphere model, a first minimum at $q=1.20\,\mathrm{fm}^{-1}$ means $R\simeq3.74$ fm and $r_{\rm rms}\simeq2.90$ fm. The inference is a model comparison. A diffuse interface changes the zeros and slopes.
+> [!derivation] Derivation · Put a measured diffraction minimum back into length units
+> **1.** The first nontrivial zero solves $\tan(qR)=qR$ at $qR\simeq4.4934$. Under the uniform-sphere model, a first minimum at $q=1.20\,\mathrm{fm}^{-1}$ means $R\simeq3.74$ fm and $r_{\rm rms}\simeq2.90$ fm.
+>
+> **2.** The inference is a model comparison. A diffuse interface changes the zeros and slopes.
 
 > [!intuition] A minimum is a cancellation
 > Different regions of the target contribute with different phases. A small amplitude near that angle does not imply that little charge is present. It implies that the phase-weighted contributions approximately cancel.
@@ -126,7 +167,16 @@ In a uniform magnetic field, curvature measures charge times field divided by tr
 
 <span class="scope-extra-book">extra · book</span> *Griffiths §8.2; Martin & Shaw on elastic lepton scattering*
 
-For an on-shell spin-half target, current conservation, Lorentz covariance and parity permit a Dirac form factor $F_1(Q^2)$ and a Pauli form factor $F_2(Q^2)$ of the same two tensor structures used in [[QF14 Radiative and Collider Calculations]]. For spacelike $Q^2$, use $\tau=Q^2/(4M^2)$, $G_E=F_1-\tau F_2$ and $G_M=F_1+F_2$. In the one-photon-exchange, negligible lepton mass approximation, define $\varepsilon=[1+2(1+\tau)\tan^2(\theta/2)]^{-1}$. With a conventional kinematic normalisation, the reduced unpolarised cross section is $\sigma_R=\varepsilon G_E^2+\tau G_M^2$. At fixed $Q^2$, varying beam energy and angle changes $\varepsilon$. The line slope measures $G_E^2$ and the intercept measures $\tau G_M^2$. A single bin cannot determine both terms independently.
+> [!derivation] Derivation
+> **1.** For an on-shell spin-half target, current conservation, Lorentz covariance and parity permit a Dirac form factor $F_1(Q^2)$ and a Pauli form factor $F_2(Q^2)$ of the same two tensor structures used in [[QF14 Radiative and Collider Calculations]].
+>
+> **2.** For spacelike $Q^2$, use $\tau=Q^2/(4M^2)$, $G_E=F_1-\tau F_2$ and $G_M=F_1+F_2$. In the one-photon-exchange, negligible lepton mass approximation, define $\varepsilon=[1+2(1+\tau)\tan^2(\theta/2)]^{-1}$.
+>
+> **3.** With a conventional kinematic normalisation, the reduced unpolarised cross section is $\sigma_R=\varepsilon G_E^2+\tau G_M^2$.
+>
+> **4.** At fixed $Q^2$, varying beam energy and angle changes $\varepsilon$.
+>
+> **5.** The line slope measures $G_E^2$ and the intercept measures $\tau G_M^2$. A single bin cannot determine both terms independently.
 
 > [!example] Fit a reduced two-point example · 🔵 Extra beyond
 > An idealised fixed-$Q^2$ scan gives $\sigma_R=0.50$ at $\varepsilon=0.25$ and $0.70$ at $\varepsilon=0.75$. Its slope is $0.40$ and intercept $0.40$. If $\tau=0.20$, then $G_E^2=0.40$ and $G_M^2=2.0$. Squared form factors do not settle the individual signs by themselves. Precision analyses account for radiative effects and the validity of the one-photon approximation.
@@ -140,7 +190,8 @@ For an on-shell spin-half target, current conservation, Lorentz covariance and p
 
 Electron scattering probes the electromagnetic current. The weak charged current has an additional axial part. For an on-shell nucleon its axial matrix element contains $\bar u'\gamma^\mu\gamma^5 u\,G_A(Q^2)$ and a separate induced-pseudoscalar structure proportional to $q^\mu\gamma^5$. The spinor factors carry the symmetry and kinematics. The scalar function $G_A$ contains information about the target. Use $Q^2=-q^2>0$. A sign convention for the overall axial current cancels in the normalised ratio $F_A=G_A(Q^2)/G_A(0)$.
 
-Define the squared axial radius by the small-$Q^2$ slope, $r_A^2=-6\,dF_A/dQ^2|_0$ in natural units. The factor six matches the spherical form-factor expansion earlier in the chapter: angular averaging $(\mathbf q\cdot\mathbf r)^2/2$ gives $q^2r^2/6$. For a relativistic nucleon the slope is the operative definition. Interpreting it as a literal static three-dimensional density requires more assumptions.
+> [!definition] Definition
+> Define the squared axial radius by the small-$Q^2$ slope, $r_A^2=-6\,dF_A/dQ^2|_0$ in natural units. The factor six matches the spherical form-factor expansion earlier in the chapter: angular averaging $(\mathbf q\cdot\mathbf r)^2/2$ gives $q^2r^2/6$. For a relativistic nucleon the slope is the operative definition. Interpreting it as a literal static three-dimensional density requires more assumptions.
 
 Suppose an analysis has already separated the axial response from the other weak and vector terms and reports $F_A(0.10\,\mathrm{GeV}^2)=0.8264$. As a model impose a dipole shape $F_A=(1+Q^2/M_A^2)^{-2}$. Taking the inverse square root linearises it, giving $M_A^2=Q^2/(F_A^{-1/2}-1)\simeq1.00\,\mathrm{GeV}^2$. Differentiating the model at zero yields $r_A^2=12/M_A^2$. Multiply $r_A$ by $\hbar c=0.19733\,\mathrm{GeV\,fm}$ to obtain $r_A\simeq0.684$ fm. As a check, that model predicts $F_A(0.20\,\mathrm{GeV}^2)\simeq0.6944$.
 
@@ -174,7 +225,7 @@ flowchart LR
 1. What does $F(0)$ equal for a charge distribution normalised to unit charge?
 2. What happens to Rutherford $d\sigma/d\Omega$ as $\theta\to0$?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. One.
 > 2. It grows like $\theta^{-4}$ in the ideal unscreened model.
 
@@ -184,7 +235,7 @@ flowchart LR
 
 Two angular bins have equal luminosity and solid angle. After backgrounds they contain $180$ and $80$ events, with efficiencies $0.90$ and $0.50$ respectively. The point-target model predicts cross sections with ratio $2.00$ for bin 1 to bin 2. Find the efficiency-corrected ratio and infer the relative squared form factor if that is the only available correction to the model.
 
-> [!derivation]- Worked solution
+> [!solution]- Worked solution
 > 1. Correct each yield separately to get $180/0.90=200$ and $80/0.50=160$. Equal luminosity and solid angle cancel in the ratio, which is $1.25$. The raw ratio would have been $2.25$.
 > 2. If factorisation into point response and $|F|^2$ is valid, the squared-form-factor ratio is $1.25/2.00=0.625$. At fixed kinematics a weaker rate can reflect finite spatial extent even when the point model predicts the opposite ordering.
 > 3. These two bins constrain a ratio, not the absolute radii without a form-factor model and momentum calibration. A resolution correction can move events between them if the scattering distribution rises sharply forward. Use the likelihood or a response map when those effects are appreciable.

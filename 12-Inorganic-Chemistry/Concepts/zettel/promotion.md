@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Promotion
 
-The excitation of a valence electron into an unfilled higher-energy orbital to increase the number of unpaired electrons available for bonding. The energy expenditure is compensated by the bond energy gained from forming additional covalent bonds and reduced subshell electron-electron repulsion.
+> [!result] Source note
+> The excitation of a valence electron into an unfilled higher-energy orbital to increase the number of unpaired electrons available for bonding. The energy expenditure is compensated by the bond energy gained from forming additional covalent bonds and reduced subshell electron-electron repulsion.
 
 ## Links
 - used-in:: [[zettel/hybridization]] — Promotion produces the configuration of unpaired electrons that are subsequently combined into directional hybrid orbitals

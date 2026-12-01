@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Lie Algebra
 
-A vector space equipped with a bilinear, alternating bracket product that satisfies the Jacobi identity.
+> [!result] Source note
+> A vector space equipped with a bilinear, alternating bracket product that satisfies the Jacobi identity.
 
 ## Links
 - generalises:: [[zettel/lie-algebra-of-a-lie-group]] — The space of left-invariant vector fields on a Lie group forms a concrete example of an abstract Lie algebra

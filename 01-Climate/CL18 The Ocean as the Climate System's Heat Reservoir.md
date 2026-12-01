@@ -115,6 +115,17 @@ The stored energy is a heat capacity times a temperature, $E=C_eT_e$ (4.3). **At
 
 **The damped slab** 🔵 (the interactive tool): $C\,dT/dt=Q_0\cos\omega t-\lambda T$ with $C=\rho c_wh$ gives the steady response $T=A\cos(\omega t-\phi)$, $A=Q_0/\sqrt{(C\omega)^2+\lambda^2}$, $\tan\phi=C\omega/\lambda$. With $Q_0=100$ W m⁻², $\lambda=20$ W m⁻² K⁻¹: $h=25$ m: $A=3.5$ K ($\phi=46^\circ$); $h=50$ m: $2.16$ K ($64.4^\circ$); $h=100$ m: $1.16$ K ($76.5^\circ$). *Without* damping, $A=Q_0/C\omega$ ($4.8$, $2.4$, $1.2$ K). The relaxation time of a 50 m layer is $C/\lambda=0.33$ yr. The ocean's thick, well-mixed layer is why the **sea-surface temperature lags the sun by a couple of months and varies by only a few kelvin**, and why a continent a thousand km from the sea has the climate it has ([[CL15 Monsoons]], [[CL17 Orbital Forcing and Glacial Cycles]] §4 continentality). *Hartmann Exercise 4.1* (a 100 m layer warming by 5 K in 3 months absorbs $267$ W m⁻²; the atmosphere warming by 20 K, $26$ W m⁻²) fixes the scale.
 
+> [!example] Worked example · How layer depth changes an observed temperature trend
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> Heat two columns of unit horizontal area with the same net downward heat flux. Assume each stays uniformly mixed with no lateral exchange.
+>
+> **1.** Mass per area is $\rho h$. Raising its temperature by $dT$ requires $\rho c_p h\,dT$ joules per square metre.
+>
+> **2.** The input over $dt$ is $Fdt$. Equating gives $dT/dt=F/(\rho c_p h)$. Doubling the mixed depth halves the temperature trend.
+>
+> **3.** For $F=100$ W per square metre and $\rho c_p=4.0\times10^6$ J per cubic metre per kelvin, a 10 m layer warms by $0.216$ K per day. A 50 m layer warms by $0.0432$ K.
+
 ## 6. The mixed layer and the stratification
 <span class="scope-taught">taught</span> *Hartmann §7.3: [[01_Core_Hartmann2016_The-Mixed-Layer_pp200-206.pdf#page=2|pp. 201–206]]; Neena L20 pp. 10–24*
 
@@ -176,7 +187,7 @@ The Earth gains heat at the top of the tropical atmosphere and loses it at the t
 9. **Soil.** With $D_T=5\times10^{-7}$ m² s⁻¹ compute $\sqrt{D_T\tau/2\pi}$ for one day, one year and $10^4$ yr; compare with $\sqrt{D_T\tau}$.
 10. **Concept.** Why does high-latitude stratification depend on salinity rather than temperature, and why can a thin summer mixed layer "seal" a winter anomaly?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $c=\ln10/90=0.0256$ m⁻¹; $1\,\%$ at $\ln100/c=180$ m; at 30 m $e^{-0.768}=0.464$ (46 %); the euphotic zone ($\sim$1 % level) is $\sim180$–$200$ m.
 > 2. $C_a=1.04\times10^7$ J m⁻² K⁻¹ $=2.46$ m of water ($\rho c_w=4.218\times10^6$ J m⁻³ K⁻¹); $70\times4.218\times10^6=2.95\times10^8$: $28.5\times$.
 > 3. $\dfrac{100\times4.2\times10^6\times5}{0.25\times3.156\times10^7}=267$ W m⁻²; atmosphere $\dfrac{1.04\times10^7\times20}{7.89\times10^6}=26.3$ W m⁻².

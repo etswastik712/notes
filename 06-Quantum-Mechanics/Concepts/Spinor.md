@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, extra/book, src/book, src/own-notes, status/dra
 > [!syllabus] In the syllabus vs extra
 > 🟡 **Extra · book:** Sakurai §3.2.4 ([[modern-quantum-mechanics-3nbsped-9781108473224-1108473229_compress.pdf#page=179|PDF p.179]]); Griffiths §4.4.1 ([[Griffiths - Introduction to quantum mechanics.pdf#page=169|p.169 ff.]]).
 
+> [!definition] Definition and key results
+> $\chi=\binom{c_+}{c_-}$, $|c_+|^2+|c_-|^2=1$, $c_\pm=\langle\pm z|\chi\rangle$. A rotation by $\theta$ about $\mathbf n$ acts as $U=e^{-i\theta\,\mathbf n\cdot\boldsymbol\sigma/2}$; $U(2\pi)=-\mathbf1$, $U(4\pi)=\mathbf1$ ([[Spin Rotation Operator]]).
+
 > [!intuition] In one picture
 > The column of two complex amplitudes that describes a spin-½: a vector that changes sign under a $2\pi$ rotation.
-
-> [!key] Definition and key results
-> $\chi=\binom{c_+}{c_-}$, $|c_+|^2+|c_-|^2=1$, $c_\pm=\langle\pm z|\chi\rangle$. A rotation by $\theta$ about $\mathbf n$ acts as $U=e^{-i\theta\,\mathbf n\cdot\boldsymbol\sigma/2}$; $U(2\pi)=-\mathbf1$, $U(4\pi)=\mathbf1$ ([[Spin Rotation Operator]]).
 
 The class of $\chi$ up to a global phase is a point on the [[Bloch Sphere]]. Pauli's two-component theory (1926) is the non-relativistic limit of Dirac's four-component spinor. The neutron-interferometer experiment shows the sign of $U(2\pi)$ directly.
 

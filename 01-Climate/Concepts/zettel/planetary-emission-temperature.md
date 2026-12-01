@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Planetary Emission Temperature
 
-The uniform blackbody temperature at which a planet radiates energy to space across its entire surface area to balance absorbed incident solar power. It is inferred by equating absorbed shortwave radiation to integrated Stefan-Boltzmann longwave emission.
+> [!result] Source note
+> The uniform blackbody temperature at which a planet radiates energy to space across its entire surface area to balance absorbed incident solar power. It is inferred by equating absorbed shortwave radiation to integrated Stefan-Boltzmann longwave emission.
 
 $$T_e = \left(\frac{S_0 (1 - \alpha_p)}{4\sigma}\right)^{1/4}$$
 

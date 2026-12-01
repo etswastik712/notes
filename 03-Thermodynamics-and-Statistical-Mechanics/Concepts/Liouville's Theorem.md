@@ -12,11 +12,11 @@ tags: [subject/thermo, type/concept, src/book, src/own-notes, status/draft]
 > [!info] Source
 > Kardar §3.2 (p.59); [[SM02 Phase Space Liouville and the Microcanonical Ensemble]] §2.
 
+> [!theorem] Theorem · Liouville's Theorem
+> $\mathrm d\rho/\mathrm dt=0$ along trajectories, i.e. $\partial_t\rho=-\{\rho,\mathcal H\}$, because the flow field $(\dot q_i,\dot p_i)$ has zero divergence ($\partial^2\mathcal H/\partial q\partial p$ cancels). Stationary densities: $\rho=f(\mathcal H)$ and functions of other conserved quantities.
+
 > [!intuition] In one picture
 > Hamiltonian flow moves a blob of initial conditions around phase space like an incompressible fluid: it can be stretched into a filament, but its volume is conserved.
-
-> [!key] Key facts
-> $\mathrm d\rho/\mathrm dt=0$ along trajectories, i.e. $\partial_t\rho=-\{\rho,\mathcal H\}$, because the flow field $(\dot q_i,\dot p_i)$ has zero divergence ($\partial^2\mathcal H/\partial q\partial p$ cancels). Stationary densities: $\rho=f(\mathcal H)$ and functions of other conserved quantities.
 
 > [!example] A pendulum blob (recomputed)
 > A disc of radius 0.35 in the $(q,p)$ plane stays at area $0.3848$ for $t=0\ldots32$ while it is sheared into a spiral (amplitude-dependent period). An oscillator (period independent of amplitude) only rotates it, never mixes it.

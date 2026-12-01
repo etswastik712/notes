@@ -14,11 +14,11 @@ tags: [subject/climate, type/concept, taught, extra/beyond, src/argha, src/suhas
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the 33 K gap, gases, layer models (Argha L3, L5–L6; Suhas) · 🔵 **extra:** glass-greenhouse analogy
 
+> [!definition] Definition
+> The **greenhouse effect** is the warming of a planet's surface above its effective emission temperature because the atmosphere is transparent to sunlight but absorbs and re-emits longwave radiation: the surface radiates $\sigma T_s^4$, but only a fraction escapes, so the surface must be warmer to restore balance. For Earth $T_s-T_e=288-255=33$ K (it is *not* how a glass greenhouse works, which suppresses convection).
+
 > [!intuition] In one picture
 > A blanket does not make heat; it slows its escape so you must run warmer to lose the same amount. The atmosphere is a partial blanket for infrared: the surface has to warm until enough heat leaks out to match the sunlight.
-
-> [!key] Definition
-> The **greenhouse effect** is the warming of a planet's surface above its effective emission temperature because the atmosphere is transparent to sunlight but absorbs and re-emits longwave radiation: the surface radiates $\sigma T_s^4$, but only a fraction escapes, so the surface must be warmer to restore balance. For Earth $T_s-T_e=288-255=33$ K (it is *not* how a glass greenhouse works, which suppresses convection).
 
 - Gases that matter are triatomic or polar molecules with vibrational modes in the thermal infrared: H₂O, CO₂, CH₄, N₂O, O₃. N₂ and O₂ do not absorb in the infrared ([[CL07 Optical Properties of the Atmosphere]]).
 - First models: one opaque layer ($T_s=2^{1/4}T_e=303$ K, too warm), a "leaky" layer with emissivity $\varepsilon<1$, multi-layer ([[CL08 Greenhouse Models]]).

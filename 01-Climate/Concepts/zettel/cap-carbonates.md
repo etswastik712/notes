@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Cap Carbonates
 
-Thick continuous layers of marine carbonate rock directly overlying Neoproterozoic glacial tillites, formed abruptly during intense post-glacial greenhouse hothouse weathering.
+> [!result] Source note
+> Thick continuous layers of marine carbonate rock directly overlying Neoproterozoic glacial tillites, formed abruptly during intense post-glacial greenhouse hothouse weathering.
 
 ## Links
 - part-of:: [[zettel/snowball-earth]] — Serves as primary stratigraphical proof of the abrupt transition from frozen glacial conditions to an ultra-warm greenhouse aftermath

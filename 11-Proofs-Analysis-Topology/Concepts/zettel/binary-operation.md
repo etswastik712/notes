@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Binary Operation
 
-A binary operation on a non-empty set is a function mapping the Cartesian product of the set with itself into the set. By definition, this guarantees that the set is closed under the operation.
+> [!result] Source note
+> A binary operation on a non-empty set is a function mapping the Cartesian product of the set with itself into the set. By definition, this guarantees that the set is closed under the operation.
 
 $$* : G \times G \to G$$
 

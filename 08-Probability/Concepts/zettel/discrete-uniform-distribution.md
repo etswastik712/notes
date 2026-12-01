@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Discrete Uniform Distribution
 
-A discrete distribution over a finite, non-empty sample space where every elementary outcome has an equal probability of occurrence, given by the reciprocal of the sample space cardinality.
+> [!result] Source note
+> A discrete distribution over a finite, non-empty sample space where every elementary outcome has an equal probability of occurrence, given by the reciprocal of the sample space cardinality.
 
 $$P[X = x] = \frac{1}{|\Omega|} \quad \text{for each } x \in \Omega$$
 

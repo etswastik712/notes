@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Local Frobenius Theorem
 
-States that every involutive distribution on a smooth manifold is completely integrable, thereby admitting flat coordinates locally around each point.
+> [!theorem] Theorem
+> States that every involutive distribution on a smooth manifold is completely integrable, thereby admitting flat coordinates locally around each point.
 
 ## Links
 - needs:: [[zettel/completely-integrable-distribution]] — Complete integrability is the conclusion asserting the existence of local flat charts

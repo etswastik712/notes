@@ -70,10 +70,12 @@ flowchart LR
 ## 2. Strong induction is equivalent to PMI #quiz/pa-strong
 <span class="scope-extra-book">extra · book</span> *AI notes Theorem 3.7 and Theorem 12.13; Bloch Theorem 6.3.8 uses the well-ordering principle*
 
-> [!derivation] PMI $\Rightarrow$ strong induction
-> Assume the hypotheses of strong induction (Form 1 with $m=1$): $P(1)$, and $[P(1)\wedge\dots\wedge P(k)]\Rightarrow P(k+1)$. Define $Q(n)$ = "$P(j)$ holds for every $j\le n$". Then $Q(1)=P(1)$ is true. If $Q(k)$ holds, the strong hypothesis gives $P(k+1)$, and together with $Q(k)$ this is $Q(k+1)$. By **PMI** $Q(n)$ for all $n$, so $P(n)$ for all $n$. $\square$
+> [!derivation] Derivation · PMI $\Rightarrow$ strong induction
+> **1.** Assume the hypotheses of strong induction (Form 1 with $m=1$): $P(1)$, and $[P(1)\wedge\dots\wedge P(k)]\Rightarrow P(k+1)$. Define $Q(n)$ = "$P(j)$ holds for every $j\le n$".
+>
+> **2.** Then $Q(1)=P(1)$ is true. If $Q(k)$ holds, the strong hypothesis gives $P(k+1)$, and together with $Q(k)$ this is $Q(k+1)$. By **PMI** $Q(n)$ for all $n$, so $P(n)$ for all $n$. $\square$
 
-> [!derivation] Strong induction $\Rightarrow$ PMI
+> [!derivation] Derivation · Strong induction $\Rightarrow$ PMI
 > If $P(1)$ and $P(k)\Rightarrow P(k+1)$ for all $k$, then also $[P(1)\wedge\dots\wedge P(k)]\Rightarrow P(k+1)$ (the weaker premise $P(k)$ is part of the stronger one), so strong induction applies and gives $P(n)$ for all $n$. $\square$
 
 So the two principles prove exactly the same statements; strong induction is a **convenience**, "weak induction on the statement $Q$". The third equivalent form, the well-ordering principle, is in [[PA10 Well-Ordering and Well-Ordered Pairs]], which closes the cycle PMI $\Rightarrow$ WOP $\Rightarrow$ strong induction $\Rightarrow$ PMI.
@@ -93,18 +95,22 @@ So the two principles prove exactly the same statements; strong induction is a *
 > [!example] Binary representation: every $n\ge1$ is a sum of distinct powers of $2$
 > **Existence** by strong induction. $n=1=2^0$. Let $n\ge2$. If $n$ is even, $\frac n2<n$ has a representation $\frac n2=\sum2^{e_i}$ and $n=\sum2^{e_i+1}$. If $n$ is odd, $\frac{n-1}2<n$ has one, and $n=1+\sum2^{e_i+1}$ (the exponents $e_i+1\ge1$ do not repeat the $2^0$). The smaller case is $\lfloor n/2\rfloor$, again not $n-1$. **Uniqueness** by counting: the $2^m$ subsets of $\{2^0,\dots,2^{m-1}\}$ have sums in $\{0,\dots,2^m-1\}$; by existence every value occurs (a power $2^e\le n<2^m$ has $e<m$, so only these powers are used), and a surjection between two finite sets of $2^m$ elements is a bijection (pigeonhole, PA04), so no two subsets share a sum. (Verified exhaustively for $m\le12$.)
 
-> [!key] Zeckendorf's theorem (existence; 🔵)
+> [!theorem] Zeckendorf's theorem (existence; 🔵)
 > Let $F_1=F_2=1$, $F_{k+2}=F_{k+1}+F_k$. **Every $n\ge1$ is a sum of Fibonacci numbers $F_k$ with $k\ge2$, no two of consecutive index** (and the representation is unique). *Proof of existence by strong induction.* Let $F_k\le n<F_{k+1}$ be the largest Fibonacci number not exceeding $n$ ($k\ge2$). If $n=F_k$ we are done. Otherwise $0<n-F_k<F_{k+1}-F_k=F_{k-1}$, so by the hypothesis $n-F_k$ is a sum of non-consecutive Fibonacci numbers, all $\le n-F_k<F_{k-1}$, hence of index $\le k-2$. Adding $F_k$ gives a representation of $n$ whose indices are still non-consecutive. $\square$ **Examples:** $100=89+8+3$; $2026=1597+377+34+13+5$. The greedy rule was checked for **all** $n\le20000$ and uniqueness exhaustively for $n<100$.
 
 > [!example] Fibonacci bounds by strong (two-step) induction
 > **Claim:** $\varphi^{\,n-2}\le F_n<2^n$ for all $n\ge1$, where $\varphi=\frac{1+\sqrt5}2$ satisfies $\varphi^2=\varphi+1$. *Bases* $n=1,2$: $\varphi^{-1}=0.618\le1<2$ and $\varphi^0=1\le1<4$. *Step* $n\ge3$: $F_n=F_{n-1}+F_{n-2}<2^{n-1}+2^{n-2}<2^n$, and $F_n\ge\varphi^{n-3}+\varphi^{n-4}=\varphi^{n-4}(\varphi+1)=\varphi^{n-4}\varphi^2=\varphi^{n-2}$. **Two** earlier cases are used, so **two** base cases are needed (compare the "all Fibonacci numbers are even" fallacy, [[PA08 Mathematical Induction]] §4). So $F_n$ grows exponentially at a rate between $\varphi=1.618$ and $2$ (exact ratio $\to\varphi$).
 
-> [!key] 🔵 The Josephus problem
+> [!proposition] 🔵 The Josephus problem
 > $n$ people stand in a circle, numbered $1,\dots,n$; starting with person $1$ **spared**, every **second** person is eliminated, going round and round. Let $J(n)$ be the survivor. Small values $J(1),\dots,J(16)=1,1,3,1,3,5,7,1,3,5,7,9,11,13,15,1$ (by simulation).
 > **Recursion.** $J(1)=1$, and for $n\ge1$: $J(2n)=2J(n)-1$, $J(2n+1)=2J(n)+1$.
 > *Why.* With $2n$ people, the first pass eliminates $2,4,\dots,2n$ and leaves $1,3,\dots,2n-1$ in a circle with $1$ spared next; that is the $n$-person game with person $j$ renamed $2j-1$, so the survivor is $2J(n)-1$. With $2n+1$ people the first pass eliminates $2,4,\dots,2n$ and then $1$ (next after the spared $2n+1$), leaving $3,5,\dots,2n+1$ with $3$ spared next: the $n$-person game with $j$ renamed $2j+1$, so the survivor is $2J(n)+1$.
 > **Closed form.** If $n=2^m+\ell$ with $0\le\ell<2^m$ then $\boxed{J(n)=2\ell+1}$ ($J(41)=J(2^5+9)=19$, $J(100)=J(2^6+36)=73$; both match simulation, as does every $n\le2000$).
-> *Proof by strong induction on $n$.* $n=1$: $m=0,\ell=0$, $J=1$. For $n\ge2$ the recursion refers to $\lfloor n/2\rfloor<n$. **$n$ even:** $\frac n2=2^{m-1}+\frac\ell2$, so $J(\frac n2)=\ell+1$ and $J(n)=2(\ell+1)-1=2\ell+1$. **$n$ odd,** $n=2k+1$: $k=2^{m-1}+\frac{\ell-1}2$, so $J(k)=\ell$ and $J(n)=2\ell+1$. $\square$ (So $J(n)=1$ exactly when $n$ is a power of $2$.)
+
+> [!proof] Proof · 🔵 The Josephus problem
+> **1.** *Proof by strong induction on $n$.* $n=1$: $m=0,\ell=0$, $J=1$.
+>
+> **2.** For $n\ge2$ the recursion refers to $\lfloor n/2\rfloor<n$. **$n$ even:** $\frac n2=2^{m-1}+\frac\ell2$, so $J(\frac n2)=\ell+1$ and $J(n)=2(\ell+1)-1=2\ell+1$. **$n$ odd,** $n=2k+1$: $k=2^{m-1}+\frac{\ell-1}2$, so $J(k)=\ell$ and $J(n)=2\ell+1$. $\square$ (So $J(n)=1$ exactly when $n$ is a power of $2$.)
 
 > [!example] Catalan numbers by a strong recursion (🔵)
 > $C_0=1$ and $C_{n+1}=\sum_{k=0}^nC_kC_{n-k}$, every earlier value being used: $1,1,2,5,14,42,132,429,1430,4862,16796$. They count the ways to fully parenthesise a product of $n+1$ factors ($C_3=5$: $((ab)c)d$, $(a(bc))d$, $(ab)(cd)$, $a((bc)d)$, $a(b(cd))$) and the full binary trees with $n$ internal nodes (§5). The closed form $C_n=\frac1{n+1}\binom{2n}n$ was checked for $n\le25$.
@@ -170,7 +176,7 @@ So the two principles prove exactly the same statements; strong induction is a *
 9. **Find the flaw.** "Every positive integer is a power of $2$": $1=2^0$; if $n>1$ write $n=a+b$ with $a,b<n$ positive; by hypothesis $a,b$ are powers of $2$, hence so is $n$.
 10. **Weak or strong?** Restate the postage proof for stamps $4,5$ as a weak induction on a suitable statement $Q(n)$.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. *Existence:* §3 (even: double the representation of $\frac n2$; odd: add $2^0$ to the doubled representation of $\frac{n-1}2$). *Uniqueness:* the $2^m$ subsets of $\{1,2,\dots,2^{m-1}\}$ give sums in $\{0,\dots,2^m-1\}$ and by existence every sum occurs; a surjection between sets of the same finite size $2^m$ is injective.
 > 2. Bases $12=3\cdot4$, $13=3\cdot2+7$, $14=2\cdot7$. For $n\ge15$ the amount $n-3\ge12$ is attainable by the hypothesis; add a $3$-cent stamp. Not attainable: $1,2,4,5,8,11$ ($3\cdot7-3-7=11$ is the largest). Check: all $n\in[12,5000]$ attainable.
 > 3. The parities of $F_1,F_2,F_3,\dots$ are $1,1,0,1,1,0,\dots$. Prove by strong (three-base) induction that $F_n$ is even iff $3\mid n$. Bases $F_1=F_2=1$ odd, $F_3=2$ even. Step $n\ge4$: $F_n=F_{n-1}+F_{n-2}$. If $3\mid n$ then $3\nmid n-1,n-2$, both odd, sum even. If $n\equiv1$: $n-1\equiv0$ (even), $n-2\equiv2$ (odd), sum odd. If $n\equiv2$: $n-1\equiv1$ (odd), $n-2\equiv0$ (even), sum odd. (Checked for $n\le70$.)

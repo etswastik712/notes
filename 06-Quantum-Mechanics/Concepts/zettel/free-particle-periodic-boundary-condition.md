@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Free Particle Periodic Boundary Condition
 
-A one-dimensional free particle subject to the topological identification x = x + L, which restricts allowed wave numbers to integer multiples of 2pi/L and quantizes the kinetic energy.
+> [!result] Source note
+> A one-dimensional free particle subject to the topological identification x = x + L, which restricts allowed wave numbers to integer multiples of 2pi/L and quantizes the kinetic energy.
 
 $$\psi(x + L) = \psi(x)$$
 

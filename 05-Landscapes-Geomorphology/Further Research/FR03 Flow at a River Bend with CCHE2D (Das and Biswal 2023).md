@@ -38,10 +38,16 @@ tags: [subject/landscapes, type/chapter, extra/book, src/papers, status/draft]
 > **Workflow (paper Fig. 2):** survey the bathymetry $\to$ clip the DEM in ArcGIS and export as ASCII ($\to$ [[LS20 GIS and TopoToolbox Practicals]] for the GIS side) $\to$ build a structured mesh with the CCHE2D mesh generator $\to$ set the inflow/outflow boundary conditions (water-surface level and discharge) and roughness $\to$ run with a $10$ s time step for a day $\to$ compare to field data and adjust $n$.
 
 ## 2. What a depth-averaged model solves
-> [!derivation] The 2D shallow-water equations in one paragraph (standard; the paper states "depth-averaged two-dimensional conservation equations")
-> Average the 3D equations over the depth $h$ (valid when $h\ll$ the horizontal scales). With depth-averaged velocity $\mathbf U=(U,V)$:
+> [!derivation] Derivation · The 2D shallow-water equations in one paragraph (standard; the paper states "depth-averaged two-dimensional conservation equations")
+> **1.** Average the 3D equations over the depth $h$ (valid when $h\ll$ the horizontal scales).
+>
+> **2.** With depth-averaged velocity $\mathbf U=(U,V)$:
 > $$\partial_th+\nabla\!\cdot(h\mathbf U)=0,\qquad\partial_t\mathbf U+(\mathbf U\!\cdot\nabla)\mathbf U=-g\nabla\eta-\frac{\boldsymbol\tau_b}{\rho h}+\nabla\!\cdot(\nu_T\nabla\mathbf U)\ \ (+\text{Coriolis}),$$
-> where $\eta$ is the water-surface elevation, $\nu_T$ the turbulent eddy viscosity (from the $k$–$\varepsilon$ closure) and $\boldsymbol\tau_b$ the **bed friction**, written with **Manning's coefficient** as $\boldsymbol\tau_b=\rho gn^2\lvert\mathbf U\rvert\mathbf U/h^{1/3}$. *Meaning of $n$:* a single number lumping the grain roughness, bedforms and vegetation of the channel. $n=0.015$ is a smooth channel, $0.03$ a clean natural channel, $0.04$ a weedy or cobbly one; the shear stress it produces for $n=0.03$, $U=1$ m/s, $h=2$ m is $\tau_b=1000\times9.81\times9\times10^{-4}\times1/1.26=7.0$ Pa. The **centrifugal term** $(\mathbf U\cdot\nabla)\mathbf U$ is what tilts the water surface toward the outer bank ([[FR02 Secondary Currents and River Channel Patterns (Njenga 2013)]] §1, $\Delta h=u^2B/gr$). The solution method is the **finite-volume** method with a **second-order upwind** scheme.
+> where $\eta$ is the water-surface elevation, $\nu_T$ the turbulent eddy viscosity (from the $k$–$\varepsilon$ closure) and $\boldsymbol\tau_b$ the **bed friction**, written with **Manning's coefficient** as $\boldsymbol\tau_b=\rho gn^2\lvert\mathbf U\rvert\mathbf U/h^{1/3}$. *Meaning of $n$:* a single number lumping the grain roughness, bedforms and vegetation of the channel. $n=0.015$ is a smooth channel, $0.03$ a clean natural channel, $0.04$ a weedy or cobbly one; the shear stress it produces for $n=0.03$, $U=1$ m/s, $h=2$ m is $\tau_b=1000\times9.81\times9\times10^{-4}\times1/1.26=7.0$ Pa.
+>
+> **3.** The **centrifugal term** $(\mathbf U\cdot\nabla)\mathbf U$ is what tilts the water surface toward the outer bank ([[FR02 Secondary Currents and River Channel Patterns (Njenga 2013)]] §1, $\Delta h=u^2B/gr$).
+>
+> **4.** The solution method is the **finite-volume** method with a **second-order upwind** scheme.
 
 ## 3. What was found
 > [!example] Results reported (abstract and conclusions)
@@ -50,7 +56,7 @@ tags: [subject/landscapes, type/chapter, extra/book, src/papers, status/draft]
 > - **Conclusion of the authors.** The model "is efficient to simulate a wide range of flow parameters in riverine systems and can better predict sedimentation and erosion".
 
 ## 4. A sanity check you can do on a napkin
-> [!derivation] 🔵 Extra (my computation, `scripts/fr_numbers.py`): can the reported averages be reconciled with simple uniform-flow estimates?
+> [!derivation] Derivation · 🔵 Extra (my computation, `scripts/fr_numbers.py`): can the reported averages be reconciled with simple uniform-flow estimates?
 > Use only numbers printed in the paper: $B=42.7$ m, $S=0.0006$, $Q=68$ and $102$ m³/s, $U=0.56$ and $0.77$ m/s.
 > - **Depth from continuity,** $h=Q/(UB)$: $2.84$ m and $3.10$ m. The Froude numbers are tiny ($0.11$, $0.14$): very **deep and slow, subcritical** flow.
 > - **Uniform-flow shear stress** $\tau=\rho ghS$: $16.7$ Pa and $18.3$ Pa, against the reported $28.0$ and $35.6$ Pa: the reported values are $\approx1.7\times$ and $1.9\times$ larger.

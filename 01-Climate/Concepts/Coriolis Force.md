@@ -19,7 +19,7 @@ tags: [subject/climate, type/concept, taught, extra/book, extra/beyond, src/suha
 > | 🟡 **Extra · book** | the rotating-table experiments (radial inflow, parabolic surface), M&P §6.6 |
 > | 🔵 **Extra · beyond** | Eötvös effect, Foucault pendulum, inertial oscillation, Larmor analogy |
 
-> [!key] Definition
+> [!definition] Definition
 > In a frame rotating with angular velocity $\boldsymbol\Omega$, a parcel moving with velocity $\mathbf u$ relative to the frame seems to be accelerated by $-2\boldsymbol\Omega\times\mathbf u$: **perpendicular** to $\mathbf u$, to its **right** in the Northern Hemisphere ($\Omega$ anticlockwise seen from above), **proportional to speed** and **workless**.
 
 > [!intuition] Merry-go-round and magnetic force

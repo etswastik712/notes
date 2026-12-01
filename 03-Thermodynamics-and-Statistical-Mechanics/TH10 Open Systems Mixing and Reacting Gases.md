@@ -144,10 +144,12 @@ which is the ideal-gas chemical potential of TH05 with $P_i=x_iP$.
 >
 > The entropy is **maximal for equal fractions** and equals $R\ln N$ for $N$ components. The same $1.274$ kJ per mole of air is the **minimum work to separate air into pure N$_2$ and O$_2$** at 298.15 K (reversible isothermal separation; [[SM06 Entropy Information and the Arrow of Time]], availability). For $2$ mol A and $3$ mol B: $\Delta S=-R(2\ln0.4+3\ln0.6)=27.98$ J K$^{-1}$ ($5.596$ per mole), $\Delta G_{\rm mix}(300\ \mathrm K)=-8.39$ kJ.
 
-> [!derivation] The notebook's route: $\Delta G_{\rm mix}$ from $\mathrm dG=V\mathrm dP$ (pp. 12–14)
-> A mixture of $80\%$ N$_2$ and $20\%$ O$_2$, initially at $1$ atm and $300$ K: the *partial pressure* of a component is the pressure it would need to occupy the final volume $V_T$ alone, $P_i=x_iP$ (the page: $n_{\rm N_2}=P_{\rm N_2}V_{\rm N_2}/RT$ and $P\,V_T=\sum P_iV_i$ with $V_T=\sum V_i$ "volume being added" when the final pressure is $P_f=1$ atm). From $G=f(T,P)$, $\mathrm dG=V\mathrm dP-S\mathrm dT$, **at constant $T$** $\mathrm dG=V\mathrm dP$, and for an ideal gas $V=RT/P$:
+> [!derivation] Derivation · The notebook's route: $\Delta G_{\rm mix}$ from $\mathrm dG=V\mathrm dP$ (pp. 12–14)
+> **1.** A mixture of $80\%$ N$_2$ and $20\%$ O$_2$, initially at $1$ atm and $300$ K: the *partial pressure* of a component is the pressure it would need to occupy the final volume $V_T$ alone, $P_i=x_iP$ (the page: $n_{\rm N_2}=P_{\rm N_2}V_{\rm N_2}/RT$ and $P\,V_T=\sum P_iV_i$ with $V_T=\sum V_i$ "volume being added" when the final pressure is $P_f=1$ atm). From $G=f(T,P)$, $\mathrm dG=V\mathrm dP-S\mathrm dT$, **at constant $T$** $\mathrm dG=V\mathrm dP$, and for an ideal gas $V=RT/P$:
 > $$\Delta G_A=\int_P^{P_A}\frac{RT}P\,\mathrm dP=RT\ln\frac{P_A}P=RT\ln x_A,\qquad\Delta G^{\rm t}_{\rm mix}=n_ART\ln x_A+n_BRT\ln x_B,\qquad\Delta G_{\rm mix}=RT\sum_ix_i\ln x_i,$$
-> and "$G^{\rm IG}_{\rm mixture}=\sum x_i\big(G_i+RT\ln x_i\big)$: the bracket is the **partial molar Gibbs energy, a.k.a. the chemical potential $\mu_i$**". The same result as the entropy route above ($\Delta H=0$, so $\Delta S_{\rm mix}=-\Delta G_{\rm mix}/T$). *Numbers (`th_notebook_numbers.py`):* $\Delta G_{\rm mix}=RT(0.8\ln0.8+0.2\ln0.2)=-1248$ J mol$^{-1}$ at 300 K, i.e. $\Delta S_{\rm mix}=4.161$ J mol$^{-1}$K$^{-1}=0.5004R$; per mole of N$_2$ $RT\ln0.8=-557$ J, per mole of O$_2$ $RT\ln0.2=-4015$ J (the scarcer component gains the most free energy per mole).
+> and "$G^{\rm IG}_{\rm mixture}=\sum x_i\big(G_i+RT\ln x_i\big)$: the bracket is the **partial molar Gibbs energy, a.k.a. the chemical potential $\mu_i$**".
+>
+> **2.** The same result as the entropy route above ($\Delta H=0$, so $\Delta S_{\rm mix}=-\Delta G_{\rm mix}/T$). *Numbers (`th_notebook_numbers.py`):* $\Delta G_{\rm mix}=RT(0.8\ln0.8+0.2\ln0.2)=-1248$ J mol$^{-1}$ at 300 K, i.e. $\Delta S_{\rm mix}=4.161$ J mol$^{-1}$K$^{-1}=0.5004R$; per mole of N$_2$ $RT\ln0.8=-557$ J, per mole of O$_2$ $RT\ln0.2=-4015$ J (the scarcer component gains the most free energy per mole).
 
 > [!pitfall] The formula is for *different* gases
 > $\Delta S_{\rm mix}=-R\sum n_i\ln x_i$ holds when the species can be told apart; "mixing" two samples of the **same** gas gives $\Delta S=0$. That discontinuity is the **Gibbs paradox** ([[Gibbs Paradox]]; [[SM06 Entropy Information and the Arrow of Time]] §2).
@@ -158,17 +160,18 @@ which is the ideal-gas chemical potential of TH05 with $P_i=x_iP$.
 > [!intuition] One reaction step changes several amounts together
 > A single turn of the reaction coordinate consumes reactants and produces products in fixed stoichiometric proportions. These linked changes move the composition until the slope of the Gibbs-energy curve reaches zero.
 
-In a **closed** system a chemical reaction need not go to completion ("limiting reagent", or, even with exact stoichiometric amounts, equilibrium sets in). Describe it by the **extent of reaction** $\varepsilon$ (mol): for $\sum_i\nu_iA_i=0$ ($\nu_i<0$ reactants, $>0$ products)
-$$n_i=n_i^0+\nu_i\varepsilon,\qquad\mathrm dn_i=\nu_i\,\mathrm d\varepsilon,\qquad x_i=\frac{n_i^0+\nu_i\varepsilon}{\sum_jn_j^0+\varepsilon\sum_j\nu_j}.$$
-The notes' example: $\mathrm{SO_2}+\tfrac12\mathrm{O_2}\rightleftharpoons\mathrm{SO_3}$, $\nu=(-1,-\tfrac12,+1)$, start with $C$ mol SO$_2$ and $C/2$ mol O$_2$: moles $C-\varepsilon,\ \tfrac C2-\tfrac\varepsilon2,\ \varepsilon$ (the table "initial / consumed / formed").
-
-**Driving force.** At constant $T,P$: $\mathrm dG^{\rm t}=\sum\mu_i\mathrm dn_i=\Big(\sum_i\nu_i\mu_i\Big)\mathrm d\varepsilon$, so
-$$\Big(\frac{\partial G^{\rm t}}{\partial\varepsilon}\Big)_{T,P}=\sum_i\nu_i\mu_i=\Delta_rG=RT\ln\frac QK\qquad\text{(the driving force of the reaction)},$$
-negative: the reaction goes forward; **zero: equilibrium**; the extent at equilibrium is where $G^{\rm t}(\varepsilon)$ is **minimal**.
-
-**The equilibrium constant and pressure.** With $\mu_i=G_i^\circ+RT\ln(x_iP/P^\circ)$ and $\Delta G^\circ=\sum\nu_iG_i^\circ$, $\sum\nu_i\mu_i=0$ gives $\Delta G^\circ=-RT\ln K$ with the mole fractions evaluated **at equilibrium** in the expression below.
-$$\boxed{K=Q_{\rm eq}=\prod_i\Big(\frac{x_iP}{P^\circ}\Big)^{\nu_i}=\Big[\prod_ix_i^{\nu_i}\Big]\Big(\frac P{P^\circ}\Big)^{\sum_i\nu_i}}$$
-($\Delta G^\circ$ and $K$ depend on $T$ only: [[TH08 Gibbs Energy Equilibrium Constants and Phase Boundaries]] §3). Hence **at fixed $K$ the composition $\prod x_i^{\nu_i}=K(P/P^\circ)^{-\Sigma\nu}$ depends on $P$ unless $\Sigma\nu=0$**: the notes' statements, "if $\sum\nu_i=0$ the $P/P^\circ$ factors cancel so pressure won't shift equilibrium"; "$\sum\nu_i=-\tfrac12$: $K$ depends on $P^{-1/2}$, so higher $P$ pushes the reaction forward (to fewer moles)." In words (**Le Chatelier**): raising the pressure favours the side with fewer moles of gas.
+> [!derivation] Derivation · Reacting systems and the pressure dependence of equilibrium
+> **1.** In a **closed** system a chemical reaction need not go to completion ("limiting reagent", or, even with exact stoichiometric amounts, equilibrium sets in). Describe it by the **extent of reaction** $\varepsilon$ (mol): for $\sum_i\nu_iA_i=0$ ($\nu_i<0$ reactants, $>0$ products)
+> $$n_i=n_i^0+\nu_i\varepsilon,\qquad\mathrm dn_i=\nu_i\,\mathrm d\varepsilon,\qquad x_i=\frac{n_i^0+\nu_i\varepsilon}{\sum_jn_j^0+\varepsilon\sum_j\nu_j}.$$
+> The notes' example: $\mathrm{SO_2}+\tfrac12\mathrm{O_2}\rightleftharpoons\mathrm{SO_3}$, $\nu=(-1,-\tfrac12,+1)$, start with $C$ mol SO$_2$ and $C/2$ mol O$_2$: moles $C-\varepsilon,\ \tfrac C2-\tfrac\varepsilon2,\ \varepsilon$ (the table "initial / consumed / formed").
+>
+> **2.** **Driving force.** At constant $T,P$: $\mathrm dG^{\rm t}=\sum\mu_i\mathrm dn_i=\Big(\sum_i\nu_i\mu_i\Big)\mathrm d\varepsilon$, so
+> $$\Big(\frac{\partial G^{\rm t}}{\partial\varepsilon}\Big)_{T,P}=\sum_i\nu_i\mu_i=\Delta_rG=RT\ln\frac QK\qquad\text{(the driving force of the reaction)},$$
+> negative: the reaction goes forward; **zero: equilibrium**; the extent at equilibrium is where $G^{\rm t}(\varepsilon)$ is **minimal**.
+>
+> **3.** **The equilibrium constant and pressure.** With $\mu_i=G_i^\circ+RT\ln(x_iP/P^\circ)$ and $\Delta G^\circ=\sum\nu_iG_i^\circ$, $\sum\nu_i\mu_i=0$ gives $\Delta G^\circ=-RT\ln K$ with the mole fractions evaluated **at equilibrium** in the expression below.
+> $$\boxed{K=Q_{\rm eq}=\prod_i\Big(\frac{x_iP}{P^\circ}\Big)^{\nu_i}=\Big[\prod_ix_i^{\nu_i}\Big]\Big(\frac P{P^\circ}\Big)^{\sum_i\nu_i}}$$
+> ($\Delta G^\circ$ and $K$ depend on $T$ only: [[TH08 Gibbs Energy Equilibrium Constants and Phase Boundaries]] §3). Hence **at fixed $K$ the composition $\prod x_i^{\nu_i}=K(P/P^\circ)^{-\Sigma\nu}$ depends on $P$ unless $\Sigma\nu=0$**: the notes' statements, "if $\sum\nu_i=0$ the $P/P^\circ$ factors cancel so pressure won't shift equilibrium"; "$\sum\nu_i=-\tfrac12$: $K$ depends on $P^{-1/2}$, so higher $P$ pushes the reaction forward (to fewer moles)." In words (**Le Chatelier**): raising the pressure favours the side with fewer moles of gas.
 
 > [!example] $\mathrm{SO_2}+\tfrac12\mathrm{O_2}\rightleftharpoons\mathrm{SO_3}$ with $K=10$ (illustrative value, not a measured $K$) 🔵
 > Start with $1$ mol SO$_2$ and $\tfrac12$ mol O$_2$: moles $(1-\varepsilon,\ \tfrac{1-\varepsilon}2,\ \varepsilon)$, total $N=\tfrac{3-\varepsilon}2$, so $x=\big(\tfrac{2(1-\varepsilon)}{3-\varepsilon},\ \tfrac{1-\varepsilon}{3-\varepsilon},\ \tfrac{2\varepsilon}{3-\varepsilon}\big)$ and
@@ -246,7 +249,7 @@ If $G^v<G^l$ then $\mathrm dG^{\rm t}<0$ requires $\mathrm dn^v>0$: **the liquid
 10. **Direction.** Water at $373.15$ K is held at $90$ kPa in a closed vessel with liquid and vapour present. Which way does it go and by how much is the chemical potential of the vapour below that of the liquid?
 11. **Interior minimum.** Show that $\partial G/\partial\varepsilon\to-\infty$ as $\varepsilon\to0$ and $+\infty$ at the end of the reaction for an ideal-gas reaction, and say what this implies.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $\dot Q=2\times29.10\times175=\mathbf{10\,185}$ W. Gas entropy rise $2\times29.10\ln\frac{473.15}{298.15}=26.88$ W K$^{-1}$. Surface at 500 K: $\dot S_{\rm gen}=26.88-10185/500=\mathbf{6.51}$ W K$^{-1}$; at 800 K: $26.88-12.73=\mathbf{14.15}$ W K$^{-1}$.
 > 2. $H_{\rm in}=H_{\rm out}\Rightarrow T_{\rm out}=350$ K. $\dot S_{\rm gen}=5R\ln4=\mathbf{57.63}$ W K$^{-1}$; lost power $300\times57.63=\mathbf{17.29}$ kW.
 > 3. $T_f=\gamma T_{\rm line}$: He ($\gamma=\frac53$): $\mathbf{666.7}$ K, $S_{\rm gen}/n=C_p\ln\gamma=\frac52R\ln\frac53=\mathbf{10.62}$ J mol$^{-1}$K$^{-1}$; N$_2$ ($\gamma=\frac75$): $\mathbf{560}$ K, $\frac72R\ln1.4=9.79$ J mol$^{-1}$K$^{-1}$.

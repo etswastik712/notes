@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Ado's Theorem
 
-Every finite-dimensional real Lie algebra admits a faithful representation, implying it is isomorphic to a Lie subalgebra of gl(n, R).
+> [!theorem] Theorem
+> Every finite-dimensional real Lie algebra admits a faithful representation, implying it is isomorphic to a Lie subalgebra of gl(n, R).
 
 ## Links
 - needs:: [[zettel/lie-algebra-representation]] — Ado's Theorem guarantees the existence of an injective (faithful) Lie algebra representation

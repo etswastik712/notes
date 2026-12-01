@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, extra/beyond, src/own-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🔵 **extra · beyond:** stated without proof in QM05 §9; derived in QM06.
 
+> [!definition] Definition
+> For the harmonic oscillator $\langle m|\hat x|n\rangle\neq0$ only if $|m-n|=1$, so the absorption/emission rate $\propto|\langle m|\hat x|n\rangle|^2$ is non-zero only for $\Delta n=\pm1$: **one spectral line** at $\omega$.
+
 > [!intuition] In one picture
 > Light grabs the oscillator through $\hat x$, and $\hat x$ can only move it one rung.
-
-> [!key] Definition
-> For the harmonic oscillator $\langle m|\hat x|n\rangle\neq0$ only if $|m-n|=1$, so the absorption/emission rate $\propto|\langle m|\hat x|n\rangle|^2$ is non-zero only for $\Delta n=\pm1$: **one spectral line** at $\omega$.
 
 ## Why
 $\hat x\propto\hat a+\hat a^\dagger$ changes $n$ by exactly $\pm1$. Parity alone gives only "$n-m$ odd" (since $\hat x$ is odd and $\psi_n$ has parity $(-1)^n$); the ladder gives the stronger "$|n-m|=1$". Checked in the matrix for all $m,n<12$.

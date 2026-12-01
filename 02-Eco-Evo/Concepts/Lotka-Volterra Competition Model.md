@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the equations, the zero-growth isoclines, and the main message: in 3 of 4 parameter regions one species excludes the other ([[04-Competition_25-Aug_2026.pdf#page=10|slide 10]])
 
+> [!definition] Definition
+> $$\frac{dN_1}{dt}=\frac{r_1N_1\,(K_1-N_1-\alpha_{12}N_2)}{K_1},\qquad \frac{dN_2}{dt}=\frac{r_2N_2\,(K_2-N_2-\alpha_{21}N_1)}{K_2}$$ $\alpha_{12}$ is the effect of one individual of species 2 on the growth of species 1. Isoclines: $N_1=K_1-\alpha_{12}N_2$ and $N_2=K_2-\alpha_{21}N_1$. Stable coexistence needs $\alpha_{12}<K_1/K_2$ and $\alpha_{21}<K_2/K_1$.
+
 > [!intuition] In one picture
 > Each species follows logistic growth, but the other species' individuals count against its carrying capacity, each worth $\alpha$ of its own. Who wins depends on whether each species hurts itself more than it hurts the other.
-
-> [!key] Definition
-> $$\frac{dN_1}{dt}=\frac{r_1N_1\,(K_1-N_1-\alpha_{12}N_2)}{K_1},\qquad \frac{dN_2}{dt}=\frac{r_2N_2\,(K_2-N_2-\alpha_{21}N_1)}{K_2}$$ $\alpha_{12}$ is the effect of one individual of species 2 on the growth of species 1. Isoclines: $N_1=K_1-\alpha_{12}N_2$ and $N_2=K_2-\alpha_{21}N_1$. Stable coexistence needs $\alpha_{12}<K_1/K_2$ and $\alpha_{21}<K_2/K_1$.
 
 ## From the logistic to four outcomes
 With $\alpha_{ij}$ the effect of an individual of species $j$ on species $i$, in units of species-$i$ individuals:

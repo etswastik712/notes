@@ -14,11 +14,11 @@ tags: [subject/foundations, type/concept, taught, extra/beyond, src/argha, statu
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** stability and response (Argha L4) · 🔵 **extra:** $\tau=C\Lambda$, ocean time-scales
 
+> [!definition] Definition
+> For $\dot\theta=-\theta/\tau$, the **relaxation time** $\tau$ is the e-folding time: $\theta(t)=\theta_0e^{-t/\tau}$; half-life $\tau\ln2$. For a linearised system, $\tau=1/|f'(x^*)|$ ([[Fixed Points and Linear Stability]]).
+
 > [!intuition] In one picture
 > A bucket with a hole: a big bucket (large heat capacity) with a small hole (small restoring term) takes a long time to settle. $\tau$ = size of bucket ÷ size of hole.
-
-> [!key] Definition
-> For $\dot\theta=-\theta/\tau$, the **relaxation time** $\tau$ is the e-folding time: $\theta(t)=\theta_0e^{-t/\tau}$; half-life $\tau\ln2$. For a linearised system, $\tau=1/|f'(x^*)|$ ([[Fixed Points and Linear Stability]]).
 
 **Climate.** With heat capacity per area $C$ and the Planck term, $\tau=C/(4\sigma T^3)=C\,\Lambda_P$ ([[Planck Sensitivity]]); with feedbacks $\tau=C\Lambda$ (Wallace & Hobbs §10.3.1), so **positive feedbacks lengthen the response**.
 

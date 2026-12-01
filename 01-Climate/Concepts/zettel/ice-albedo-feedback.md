@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Ice-Albedo Feedback
 
-A positive feedback loop where decreasing surface temperature promotes snow and ice accumulation, increasing planetary reflectivity and reducing shortwave absorption, which induces further cooling.
+> [!result] Source note
+> A positive feedback loop where decreasing surface temperature promotes snow and ice accumulation, increasing planetary reflectivity and reducing shortwave absorption, which induces further cooling.
 
 ## Links
 - used-in:: [[zettel/planetary-emission-temperature]] — Planetary albedo directly scales the absorbed solar flux term in the emission temperature balance

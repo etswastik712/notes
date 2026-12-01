@@ -15,11 +15,11 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[ilovepdf_merged-1.pdf#page=1|class notes 5–6 Aug]], [[Practice problems 7th August 2026.pdf#page=1|sheet 7 Aug]].
 
+> [!definition] Definition
+> **Multiplication principle:** $m_1m_2\cdots m_r$. **Permutations:** $n!$; with $k_i$ identical of kind $i$: $\frac{n!}{k_1!\cdots k_r!}$. **Combinations:** $\binom nr=\frac{n!}{r!(n-r)!}$. **Pascal:** $\binom nr=\binom{n-1}r+\binom{n-1}{r-1}$. **Stars and bars:** $n$ identical balls into $k$ labelled boxes: $\binom{n+k-1}{k-1}$, each non-empty: $\binom{n-1}{k-1}$.
+
 > [!intuition] In one picture
 > Counting is multiplication for independent choices, division by symmetries you do not want to count, and a bijection when nothing else works.
-
-> [!key] Definition
-> **Multiplication principle:** $m_1m_2\cdots m_r$. **Permutations:** $n!$; with $k_i$ identical of kind $i$: $\frac{n!}{k_1!\cdots k_r!}$. **Combinations:** $\binom nr=\frac{n!}{r!(n-r)!}$. **Pascal:** $\binom nr=\binom{n-1}r+\binom{n-1}{r-1}$. **Stars and bars:** $n$ identical balls into $k$ labelled boxes: $\binom{n+k-1}{k-1}$, each non-empty: $\binom{n-1}{k-1}$.
 
 ## Story proofs
 Count the same set in two ways. Pascal: the $r$-subsets of $\{1,\dots,n\}$ either contain $n$ ($\binom{n-1}{r-1}$) or do not ($\binom{n-1}r$).

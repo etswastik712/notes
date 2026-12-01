@@ -78,7 +78,7 @@ The Lewis/octet picture fails in three ways: **(1) incomplete octets** ($\mathrm
 
 **Steps** (slide 4): (1) count the valence electrons of the central and peripheral atoms that take part in bonding; (2) divide by two to get the electron pairs and read off the basic shape; (3) place the $\sigma$ bonds, lone pairs and multiple bonds; (4) a multiple bond is **one** region, along its $\sigma$ bond. The lecture's examples: $\mathrm{POCl_3}$ ($5+2+3=10$ electrons, minus one pair for the $\mathrm{P=O}$ double bond's second pair: **4 regions, tetrahedral**) and $\mathrm{SO_3^{2-}}$ ($6+6+2=14$ electrons, 7 pairs, minus 3 pairs for the three oxide ligands: 4 regions, basic tetrahedron, **trigonal pyramidal** shape).
 
-> [!derivation] A counting formula for the steric number (consistent with slide 17)
+> [!derivation] Derivation · A counting formula for the steric number (consistent with slide 17)
 > The number of regions $Z$ around the central atom is $Z=\tfrac12\,(V+M+A-C)$, where $V$ = valence electrons of the central atom, $M$ = number of monovalent atoms (H, F, Cl, ...), $A$ = anion charge, $C$ = cation charge; divalent atoms such as O count as 0. Slide 17 writes it in exactly this form: $\mathrm{SO_4^{2-}}$: $Z=\frac{6+0+2-0}2=4$; $\mathrm{CO_3^{2-}}$: $\frac{4+0+2-0}2=3$; $\mathrm{H_2O}$: bonding pairs 2 and lone pairs $\frac{6-1\times2}2=2$. The number of lone pairs is $Z$ minus the number of atoms attached. Applied to 29 species it reproduces 28 observed shapes (the exception is deliberate, see the end of this section):
 >
 > | Species | $Z$ | Lone pairs | Shape |
@@ -103,7 +103,7 @@ The basic shape is then adjusted for the **unequal repulsions**: lone pair/lone 
 - **Trigonal family:** in $\mathrm{COF_2}$ the $\mathrm{C{=}O}$ double bond is shorter and "needs more angular volume", so the $\mathrm{O{=}C{-}F}$ angle opens.
 - **Trigonal bipyramid:** $\mathrm{SF_4}$ puts its lone pair equatorially, with "two 90° interactions" instead of "three" (slide 5).
 
-> [!derivation] Why equatorial? Counting the 90° contacts (🔵)
+> [!derivation] Derivation · Why equatorial? Counting the 90° contacts (🔵)
 > In a trigonal bipyramid an axial site has **three** neighbours at 90° (the equatorial sites) and an equatorial site has **two** (the axial sites); 120° contacts are weaker. I counted the 90° lone pair/lone pair (ll) and lone pair/bond pair (lb) contacts for every placement, and the rule "fewest ll contacts at 90°, then fewest lb" gives every observed shape:
 > - **1 lone pair:** axial $(0,3)$ against equatorial $(0,2)$ $\Rightarrow$ **equatorial** $\to$ see-saw ($\mathrm{SF_4}$);
 > - **2 lone pairs:** both equatorial $(0,4)$, axial + equatorial $(1,3)$, both axial $(0,6)$ $\Rightarrow$ **both equatorial** $\to$ T-shaped ($\mathrm{ClF_3}$);
@@ -133,8 +133,14 @@ VB theory is "the first quantum-mechanical theory of bonding", a way of writing 
 > $$\psi=\chi_A(1)\chi_B(2)+\chi_A(2)\chi_B(1)\qquad(\text{un-normalised Heitler–London function}).$$
 > By Pauli's principle only **paired spins** can be described by this (spatially symmetric) function; it is the $\sigma$ bond, which has cylindrical symmetry and zero orbital angular momentum about the axis ([[Heitler-London Wavefunction]]).
 
-> [!derivation] Normalisation and the overlap integral (🔵)
-> With $S=\langle\chi_A|\chi_B\rangle$ and normalised $1s$ orbitals, $\langle\psi|\psi\rangle=2(1+S^2)$, so $N=1/\sqrt{2(1+S^2)}$. For $1s$ orbitals $S(R)=e^{-R}\big(1+R+\tfrac{R^2}3\big)$ ($R$ in Bohr radii). I checked this closed form against a numerical 3-D integral: $S=0.858385,\ 0.752943,\ 0.586453,\ 0.189262$ at $R=1,\ 1.4,\ 2,\ 4\,a_0$ (identical to six digits). At the experimental bond length $r_e=0.74$ Å $=1.398\,a_0$: $S=0.7534$ and $N=0.5648$ ($N^2=0.3190$). The overlap is large, which is why the "extra" $S^2$ matters in the normalisation.
+> [!derivation] Derivation · Normalisation and the overlap integral (🔵)
+> **1.** With $S=\langle\chi_A|\chi_B\rangle$ and normalised $1s$ orbitals, $\langle\psi|\psi\rangle=2(1+S^2)$, so $N=1/\sqrt{2(1+S^2)}$.
+>
+> **2.** For $1s$ orbitals $S(R)=e^{-R}\big(1+R+\tfrac{R^2}3\big)$ ($R$ in Bohr radii). I checked this closed form against a numerical 3-D integral: $S=0.858385,\ 0.752943,\ 0.586453,\ 0.189262$ at $R=1,\ 1.4,\ 2,\ 4\,a_0$ (identical to six digits).
+>
+> **3.** At the experimental bond length $r_e=0.74$ Å $=1.398\,a_0$: $S=0.7534$ and $N=0.5648$ ($N^2=0.3190$).
+>
+> **4.** The overlap is large, which is why the "extra" $S^2$ matters in the normalisation.
 
 **The energy curve** (slide 10, [[Shriver and Atkins Inorganic Chemistry 5th Ed.pdf#page=67|S&A p.40]]): the energy falls when the atoms are close enough for each electron to wander onto the other atom, and rises steeply at short range because of nuclear repulsion; "the deeper the minimum, the stronger the bond". The lecture quotes a dissociation energy of **4.5 eV (434 kJ/mol)** for $\mathrm H_2$ ($4.5\times96.485=434.2$ ✓).
 
@@ -155,8 +161,10 @@ VB theory is "the first quantum-mechanical theory of bonding", a way of writing 
 > $$h_1=s+p_x+p_y+p_z,\quad h_2=s-p_x-p_y+p_z,\quad h_3=s-p_x+p_y-p_z,\quad h_4=s+p_x-p_y-p_z$$
 > each with a normalisation factor $\tfrac12$ (the slide omits it). Each is a large lobe along one corner of a tetrahedron plus a small lobe on the other side. The axes of the lobes make $\theta=\cos^{-1}(-\tfrac13)=109.47^\circ$.
 
-> [!derivation] Orthonormality and angles, checked (🔵)
-> The coefficient matrix $\tfrac12\begin{pmatrix}1&1&1&1\\1&-1&-1&1\\1&-1&1&-1\\1&1&-1&-1\end{pmatrix}$ satisfies $HH^{\mathsf T}=I$ (checked), so the four $sp^3$ hybrids are **orthonormal**, each is 25 % $s$ and 75 % $p$, and the $p$-direction vectors $(1,1,1),(-1,-1,1),(-1,1,-1),(1,-1,-1)$ all make $109.47^\circ$ with each other. The $sp^2$ set $\tfrac1{\sqrt3}s+\sqrt{\tfrac23}p_x$ etc. is also orthonormal with $120.00^\circ$ angles, and $sp$: $(s\pm p_z)/\sqrt2$ gives $180^\circ$.
+> [!derivation] Derivation · Orthonormality and angles, checked (🔵)
+> **1.** The coefficient matrix $\tfrac12\begin{pmatrix}1&1&1&1\\1&-1&-1&1\\1&-1&1&-1\\1&1&-1&-1\end{pmatrix}$ satisfies $HH^{\mathsf T}=I$ (checked), so the four $sp^3$ hybrids are **orthonormal**, each is 25 % $s$ and 75 % $p$, and the $p$-direction vectors $(1,1,1),(-1,-1,1),(-1,1,-1),(1,-1,-1)$ all make $109.47^\circ$ with each other.
+>
+> **2.** The $sp^2$ set $\tfrac1{\sqrt3}s+\sqrt{\tfrac23}p_x$ etc. is also orthonormal with $120.00^\circ$ angles, and $sp$: $(s\pm p_z)/\sqrt2$ gives $180^\circ$.
 
 Why hybridisation raises bond strength (slide 15): a hybrid has **pronounced directional character** and **larger amplitude in the internuclear region**, so overlap with the partner orbital is better than with a pure $s$ or $p$ orbital. Slide 15's table of hybrid sets by coordination number:
 
@@ -192,7 +200,7 @@ Most hybridisations give **equivalent** orbitals (identical $s$/$p$ composition 
 > $$\boxed{\ \cos\theta=\frac S{S-1}=-\frac SP\ }$$
 > ([[Coulson's Theorem]]). For $\mathrm{CH_4}$ ($S=0.25$): $\cos\theta=\frac{0.25}{-0.75}=-0.333$, $\theta=109.5^\circ$.
 
-> [!derivation] Where it comes from (🔵)
+> [!derivation] Derivation · Where it comes from (🔵)
 > Write two hybrids pointing along unit vectors $\hat a,\hat b$ at angle $\theta$: $h_a=\sqrt S\,s+\sqrt P\,p_{\hat a}$ and $h_b=\sqrt S\,s+\sqrt P\,p_{\hat b}$, where $p_{\hat a}$ is the $p$ orbital along $\hat a$. They must be **orthogonal** (different orbitals of the same atom): $\langle h_a|h_b\rangle=S+P\,(\hat a\cdot\hat b)=S+(1-S)\cos\theta=0$, i.e. $\cos\theta=-S/(1-S)$. Limits: $S=\tfrac12$ gives $180^\circ$ ($sp$), $S=\tfrac13$ gives $120^\circ$ ($sp^2$), $S=\tfrac14$ gives $109.47^\circ$ ($sp^3$), $S=0$ gives $90^\circ$ (pure $p$) (Fig. CH1.1 A). Hybridisation index: $sp^n$ with $n=(1-S)/S$, so $n=1,2,3,\infty$.
 
 ![[fig_ch01_hybrids.png]]
@@ -279,7 +287,7 @@ Period-2 elements obey the octet; later ones do not: P in $\mathrm{PCl_5}$ has 1
 9. **Orthonormality.** Show that $h_1=\tfrac12(s+p_x+p_y+p_z)$ and $h_2=\tfrac12(s-p_x-p_y+p_z)$ are orthogonal and find the angle between their lobes.
 10. **Heitler–London.** Normalise $\chi_A(1)\chi_B(2)+\chi_A(2)\chi_B(1)$ and evaluate the constant for $r_e=0.74$ Å given $S=0.7534$.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $\mathrm{ClF_3}$: $Z=\frac{7+3}2=5$, 2 lone pairs, **T-shaped**. $\mathrm{BrF_5}$: $Z=\frac{7+5}2=6$, 1 lone pair, **square pyramidal**. $\mathrm{XeF_4}$: $Z=\frac{8+4}2=6$, 2 lone pairs, **square planar**. $\mathrm{ICl_4^-}$: $Z=\frac{7+4+1}2=6$, 2 lone pairs, **square planar**. $\mathrm{SO_3^{2-}}$: $Z=\frac{6+0+2}2=4$, 1 lone pair, **trigonal pyramidal**. $\mathrm{I_3^-}$: $Z=\frac{7+2+1}2=5$, 3 lone pairs, **linear**. $\mathrm{XeO_3}$: $Z=\frac{8+0}2=4$, 1 lone pair, **trigonal pyramidal**.
 > 2. TBP, one lone pair: axial gives three 90° lb contacts, equatorial two, so the lone pair is equatorial (see-saw). Octahedron with two lone pairs: cis puts them at 90° (one ll contact, the costliest), trans puts them at 180° with no ll contact, so trans, and the four bonds are coplanar.
 > 3. $\mathrm{POCl_3}$: $5+2+3=10$ electrons, 5 pairs; one pair is used for the extra bond of $\mathrm{P=O}$, leaving 4 regions: tetrahedral. $\mathrm{SO_3^{2-}}$: $6+6+2=14$ electrons, 7 pairs; 3 pairs go to the three oxide ligands, leaving 4 regions with 1 lone pair: basic shape tetrahedral, actual shape trigonal pyramidal.

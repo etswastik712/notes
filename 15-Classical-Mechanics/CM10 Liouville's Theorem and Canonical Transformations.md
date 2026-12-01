@@ -114,23 +114,25 @@ Let $q_t,p_t$ be the canonical variables at time $t$ and $q_{t+\tau},p_{t+\tau}$
 ## 4. Liouville's theorem (LL §46)
 <span class="scope-taught">taught</span>
 
-**Phase space** is the $2s$-dimensional space with axes $q_1\dots q_s,p_1\dots p_s$; each point is a state, and the representative point of a moving system traces a **phase path**. The element of volume is $d\Gamma=dq_1\dots dq_s\,dp_1\dots dp_s$. LL first show that **the volume of a region is invariant under canonical transformations** (46.1):
+> [!definition] Definition
+> **Phase space** is the $2s$-dimensional space with axes $q_1\dots q_s,p_1\dots p_s$; each point is a state, and the representative point of a moving system traces a **phase path**. The element of volume is $d\Gamma=dq_1\dots dq_s\,dp_1\dots dp_s$. LL first show that **the volume of a region is invariant under canonical transformations** (46.1):
 
 $$\int\!\!\cdots\!\!\int dq_1\dots dq_s\,dp_1\dots dp_s=\int\!\!\cdots\!\!\int dQ_1\dots dQ_s\,dP_1\dots dP_s.$$
 
-Equivalently the Jacobian $D=\partial(Q_1\dots Q_s,P_1\dots P_s)/\partial(q_1\dots q_s,p_1\dots p_s)$ equals $1$ (46.2)-(46.3). **Proof (LL).** Treat Jacobians like fractions, dividing numerator and denominator by $\partial(q_1\dots q_s,P_1\dots P_s)$:
-
-$$D=\frac{\partial(Q,P)}{\partial(q,P)}\Big/\frac{\partial(q,p)}{\partial(q,P)}=\left.\frac{\partial(Q_1\dots Q_s)}{\partial(q_1\dots q_s)}\right|_{P}\Big/\left.\frac{\partial(p_1\dots p_s)}{\partial(P_1\dots P_s)}\right|_{q}\qquad(46.4),$$
-
-since Jacobians with repeated variables held fixed reduce to smaller ones. With the generating function $\Phi(q,P)$ of (45.8), the $(i,k)$ element of the numerator determinant is $\partial Q_i/\partial q_k=\partial^2\Phi/\partial q_k\partial P_i$ and of the denominator $\partial p_i/\partial P_k=\partial^2\Phi/\partial q_i\partial P_k$: the two determinants differ only by the interchange of rows and columns, so they are equal and $D=1$.
-
-**Liouville's theorem.** Let every point of a region of phase space move according to the equations of motion; the region moves and deforms, **but its volume is constant** (46.5):
-
-$$\int d\Gamma=\text{const}.$$
-
-It follows at once from the invariance of volume and the fact (end of §45, my §3) that the change of $p,q$ in time is a canonical transformation. In the same way the integrals $\iint\sum_i dq_i\,dp_i$ over two-dimensional manifolds, $\iiiint\sum_{i\ne k}dq_i\,dp_i\,dq_k\,dp_k$ over four-dimensional ones, etc. are invariant.
-
-**Direct check** (my remark, consistent with the above). The flow field is $(\dot q,\dot p)=(\partial H/\partial p,-\partial H/\partial q)$ and $\nabla\cdot(\dot q,\dot p)=\partial^2H/\partial q\partial p-\partial^2H/\partial p\partial q=0$: a divergence-free flow, an incompressible fluid.
+> [!derivation] Derivation · Liouville's theorem (LL §46)
+> **1.** Equivalently the Jacobian $D=\partial(Q_1\dots Q_s,P_1\dots P_s)/\partial(q_1\dots q_s,p_1\dots p_s)$ equals $1$ (46.2)-(46.3). **Proof (LL).** Treat Jacobians like fractions, dividing numerator and denominator by $\partial(q_1\dots q_s,P_1\dots P_s)$:
+>
+> $$D=\frac{\partial(Q,P)}{\partial(q,P)}\Big/\frac{\partial(q,p)}{\partial(q,P)}=\left.\frac{\partial(Q_1\dots Q_s)}{\partial(q_1\dots q_s)}\right|_{P}\Big/\left.\frac{\partial(p_1\dots p_s)}{\partial(P_1\dots P_s)}\right|_{q}\qquad(46.4),$$
+>
+> **2.** since Jacobians with repeated variables held fixed reduce to smaller ones. With the generating function $\Phi(q,P)$ of (45.8), the $(i,k)$ element of the numerator determinant is $\partial Q_i/\partial q_k=\partial^2\Phi/\partial q_k\partial P_i$ and of the denominator $\partial p_i/\partial P_k=\partial^2\Phi/\partial q_i\partial P_k$: the two determinants differ only by the interchange of rows and columns, so they are equal and $D=1$.
+>
+> **3.** **Liouville's theorem.** Let every point of a region of phase space move according to the equations of motion; the region moves and deforms, **but its volume is constant** (46.5):
+>
+> $$\int d\Gamma=\text{const}.$$
+>
+> **4.** It follows at once from the invariance of volume and the fact (end of §45, my §3) that the change of $p,q$ in time is a canonical transformation. In the same way the integrals $\iint\sum_i dq_i\,dp_i$ over two-dimensional manifolds, $\iiiint\sum_{i\ne k}dq_i\,dp_i\,dq_k\,dp_k$ over four-dimensional ones, etc. are invariant.
+>
+> **5.** **Direct check** (my remark, consistent with the above). The flow field is $(\dot q,\dot p)=(\partial H/\partial p,-\partial H/\partial q)$ and $\nabla\cdot(\dot q,\dot p)=\partial^2H/\partial q\partial p-\partial^2H/\partial p\partial q=0$: a divergence-free flow, an incompressible fluid.
 
 > [!example] Worked example 5: area conserved, coarse-grained area grows (🔵)
 > A small disc of initial conditions (radius $0.4$, centre $(q,p)=(1.5,0.3)$) of the pendulum $H=p^2/2-\cos q$ is stretched into a thin filament that winds around the phase portrait (Fig. CM10.1 A). I integrate its boundary (4000 points) with a tight-tolerance integrator: the enclosed area is $0.502655$ at $t=0$ and **$0.502655$ at $t=2,5,10,15$** (ratio $1.000000$). Counting occupied $0.12\times0.12$ cells of 4000 interior points ("coarse-grained" area) gives $0.7200,\ 0.7488,\ 0.8352,\ 0.9504,\ 1.1520$: the fine-grained area is exactly conserved while the **coarse-grained** area grows as the filament spreads (`cm10_numbers.py` §5). This is the mechanical origin of the arrow of time in [[SM02 Phase Space Liouville and the Microcanonical Ensemble]] and [[SM06 Entropy Information and the Arrow of Time]].
@@ -152,6 +154,17 @@ It follows at once from the invariance of volume and the fact (end of §45, my �
 > [▶ Open the tool in your browser](../Assets/interactive/cm10_canonical_map.html) · [absolute link](file:///home/swastik/Documents/notes/Assets/interactive/cm10_canonical_map.html) · all tools and coverage: [[Interactive Tools]]
 
 <!-- interactive:end -->
+
+> [!example] Worked example · A local proof of Hamiltonian volume preservation
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> For one canonical pair imagine a tiny rectangle carried by the phase-space velocity $(\dot q,\dot p)=(H_p,-H_q)$. Assume the Hamiltonian is twice continuously differentiable.
+>
+> **1.** The fractional rate of area expansion of such a material rectangle is the divergence $\partial_q\dot q+\partial_p\dot p$. This follows by comparing the velocities across each pair of opposite sides.
+>
+> **2.** Substituting Hamilton's equations gives $H_{pq}-H_{qp}=0$ by equality of mixed partials. Each canonical pair cancels in the same way for many degrees of freedom.
+>
+> **3.** The rectangle can shear and stretch while preserving area. Replacing momentum by velocity in a coordinate-dependent mass system changes the coordinate volume element.
 
 ## Map of this chapter
 ```mermaid

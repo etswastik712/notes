@@ -20,7 +20,7 @@ tags: [subject/landscapes, type/concept, taught, src/slides, status/draft]
 
 ![[dec_033.jpg|360]]
 
-> [!key] Key facts
+> [!result] Key facts
 > - Large network in the linear fracture-controlled channel of the Kukadi river near Nighoj, north of Pune (slide 33).
 > - Abrasion by bedload in a high-power, narrow reach.
 > - Often drawn as the 'Who made these holes?' puzzle on the slide.

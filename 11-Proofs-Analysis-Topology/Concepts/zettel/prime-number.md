@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Prime Number
 
-An integer greater than or equal to 2 whose only positive divisors are 1 and the integer itself.
+> [!result] Source note
+> An integer greater than or equal to 2 whose only positive divisors are 1 and the integer itself.
 
 $$p \ge 2$$
 

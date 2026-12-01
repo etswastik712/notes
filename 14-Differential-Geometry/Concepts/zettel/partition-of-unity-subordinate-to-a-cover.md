@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Partition of Unity Subordinate to a Cover
 
-A collection of smooth non-negative functions on a manifold summing to one locally, such that the support of each function is contained within an element of a given open cover.
+> [!result] Source note
+> A collection of smooth non-negative functions on a manifold summing to one locally, such that the support of each function is contained within an element of a given open cover.
 
 ## Links
 

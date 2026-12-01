@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Subjective Bayesian Criminal Investigation Updating
 
-The application of Bayes' theorem to update an investigator's subjective prior degree of belief regarding a suspect's guilt after incorporating evidence that the suspect shares a distinctive trait found in a fraction of the population.
+> [!result] Source note
+> The application of Bayes' theorem to update an investigator's subjective prior degree of belief regarding a suspect's guilt after incorporating evidence that the suspect shares a distinctive trait found in a fraction of the population.
 
 ## Links
 

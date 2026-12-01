@@ -108,21 +108,23 @@ $f$ is the **probability density function** (pdf). It must be non-negative, inte
 > [!intuition] LOTUS saves a step
 > To get $E[g(X)]$ you do not need the distribution of $g(X)$; just integrate $g(x)f(x)$. It works because averaging after transforming equals transforming, then averaging over the original weights.
 
-> [!key] Definitions
+> [!definition] Definitions
 > $$E[X]=\int_{-\infty}^\infty x\,f(x)\,\mathrm dx,\qquad\boxed{E[g(X)]=\int_{-\infty}^\infty g(x)f(x)\,\mathrm dx}\ \text{(LOTUS)},$$
 > $$\mathrm{Var}[X]=E[(X-\mu)^2]=\int(x-\mu)^2f=E[X^2]-(E[X])^2,\qquad\mu=E[X].$$
 > $E[aX+b]=aE[X]+b$, $\mathrm{Var}[aX+b]=a^2\mathrm{Var}[X]$, and linearity $E[\sum X_i]=\sum E[X_i]$ holds for any random variables, continuous or not.
 > LOTUS = **Law of the Unconscious Statistician**: you can compute $E[g(X)]$ from the pdf of $X$ **without finding** the pdf of $g(X)$.
 
-> [!derivation] The lemma $E[Y]=\int_0^\infty P[Y>y]\,\mathrm dy$ for $Y\ge0$ (week 1, p.6)
+> [!derivation] Derivation · The lemma $E[Y]=\int_0^\infty P[Y>y]\,\mathrm dy$ for $Y\ge0$ (week 1, p.6)
 > $\displaystyle\int_0^\infty P[Y>y]\,\mathrm dy=\int_0^\infty\!\!\int_y^\infty f_Y(t)\,\mathrm dt\,\mathrm dy=\int_0^\infty\!\!\int_0^tf_Y(t)\,\mathrm dy\,\mathrm dt=\int_0^\infty t\,f_Y(t)\,\mathrm dt=E[Y]$, interchanging the order of integration over the region $0<y<t$ (the triangle in the handwritten sketch). (Figure PR5.1 C: for $Y=X^2$, $X\sim U(0,1)$, the area under $1-\sqrt y$ is $\tfrac13=E[X^2]$.)
 
-> [!derivation] Proof of LOTUS for $g\ge0$ (week 1, p.7)
-> Let $Y=g(X)\ge0$. By the lemma and since $\{Y>y\}=\{X\in\{x:g(x)>y\}\}$,
+> [!proof] Proof of LOTUS for $g\ge0$ (week 1, p.7)
+> **1.** Let $Y=g(X)\ge0$. By the lemma and since $\{Y>y\}=\{X\in\{x:g(x)>y\}\}$,
 > $$E[g(X)]=\int_0^\infty P[X\in\{g>y\}]\,\mathrm dy=\int_0^\infty\!\!\int_{\{x:\,g(x)>y\}}\!f(x)\,\mathrm dx\,\mathrm dy=\int_{\{x:\,g(x)>0\}}f(x)\Big(\int_0^{g(x)}\mathrm dy\Big)\mathrm dx=\int_{\mathbb R}g(x)f(x)\,\mathrm dx .$$
-> The last equality holds because $g(x)f(x)=0$ where $g=0$. The general case ($g$ of either sign) is an optional homework (split $g=g^+-g^-$).
+> The last equality holds because $g(x)f(x)=0$ where $g=0$.
+>
+> **2.** The general case ($g$ of either sign) is an optional homework (split $g=g^+-g^-$).
 
-> [!derivation] The variance shortcut by LOTUS (week 1, p.7)
+> [!derivation] Derivation · The variance shortcut by LOTUS (week 1, p.7)
 > With $\mu=E[X]$: $\int(x-\mu)^2f=\int x^2f+\mu^2\!\int\!f-2\mu\!\int xf=E[X^2]+\mu^2-2\mu^2=E[X^2]-\mu^2$.
 
 ## 4. Worked computations
@@ -211,28 +213,36 @@ For $Y=g(X)$ with $X$ continuous: **find $F_Y(y)=P[g(X)\le y]$ by rewriting the 
 > $$f(x)=\begin{cases}\lambda e^{-\lambda x}&x>0\\0&x\le0\end{cases},\qquad F(x)=1-e^{-\lambda x},\qquad P[X\ge x]=e^{-\lambda x}\quad(x\ge0).$$
 > It is a pdf because $\int_0^\infty\lambda e^{-\lambda x}\mathrm dx=\big[-e^{-\lambda x}\big]_0^\infty=1$. **Interpretation:** the **waiting time before the first success** when successes arrive at rate $\lambda$ per unit time (mean waiting time $1/\lambda$).
 
-> [!derivation] Moments by the recursion $I_n=\frac n\lambda I_{n-1}$ (lecture p.2)
+> [!derivation] Derivation · Moments by the recursion $I_n=\frac n\lambda I_{n-1}$ (lecture p.2)
 > Let $I_n=\int_0^\infty\lambda x^ne^{-\lambda x}\mathrm dx=E[X^n]$. Integrate by parts with $u=x^n$, $\mathrm dv=\lambda e^{-\lambda x}\mathrm dx$ ($v=-e^{-\lambda x}$):
 > $$I_n=\big[-x^ne^{-\lambda x}\big]_0^\infty+n\int_0^\infty x^{n-1}e^{-\lambda x}\mathrm dx=0+\frac n\lambda I_{n-1}\ \Longrightarrow\ I_n=\frac n\lambda\cdot\frac{n-1}\lambda\cdots\frac1\lambda\,I_0=\boxed{\frac{n!}{\lambda^n}}\quad(I_0=1).$$
 > So $E[X]=\tfrac1\lambda$, $E[X^2]=\tfrac2{\lambda^2}$ and $\mathrm{Var}[X]=\tfrac2{\lambda^2}-\tfrac1{\lambda^2}=\tfrac1{\lambda^2}$. (Checked for $n\le5$ at $\lambda=0.7$ by numerical integration; skewness $2$ and excess kurtosis $6$ for every $\lambda$, [[PR06 Moments Generating Functions and Limit Theorems]].)
 
-> [!derivation] The exponential is the limit of the geometric (lecture pp.2–3)
-> Let trials occur at times $h,2h,3h,\dots$ with success probability $p$ each, and $G$ the number of failures before the first success: $P[G=k]=q^kp$ ($q=1-p$). Then
+> [!derivation] Derivation · The exponential is the limit of the geometric (lecture pp.2–3)
+> **1.** Let trials occur at times $h,2h,3h,\dots$ with success probability $p$ each, and $G$ the number of failures before the first success: $P[G=k]=q^kp$ ($q=1-p$).
+>
+> **2.** Then
 > $$P[G\ge k]=\sum_{i\ge k}q^ip=\frac{pq^k}{1-q}=q^k .$$
-> Let $h\to0$ with $k h\to x$ and the **rate** $p/h\to\lambda$ held fixed, i.e. $p=\lambda h$: $P[G\ge k]=(1-\lambda h)^{x/h}\to e^{-\lambda x}$ (with $t=-\lambda h$: $(1+t)^{-\lambda x/t}\to e^{-\lambda x}$). But $P[X\ge x]=1-(1-e^{-\lambda x})=e^{-\lambda x}$ for $X\sim\mathrm{Expo}(\lambda)$: the **same survival function**, so the exponential is the continuous analogue of the geometric distribution. Numbers ($\lambda=\tfrac12$, $x=2$): $0.3164,\ 0.3585,\ 0.3670,\ 0.3678$ for $h=0.5,\ 0.1,\ 0.01,\ 0.001$, limit $e^{-1}=0.3679$ (Figure PR5.2 A).
+> Let $h\to0$ with $k h\to x$ and the **rate** $p/h\to\lambda$ held fixed, i.e. $p=\lambda h$: $P[G\ge k]=(1-\lambda h)^{x/h}\to e^{-\lambda x}$ (with $t=-\lambda h$: $(1+t)^{-\lambda x/t}\to e^{-\lambda x}$).
+>
+> **3.** But $P[X\ge x]=1-(1-e^{-\lambda x})=e^{-\lambda x}$ for $X\sim\mathrm{Expo}(\lambda)$: the **same survival function**, so the exponential is the continuous analogue of the geometric distribution. Numbers ($\lambda=\tfrac12$, $x=2$): $0.3164,\ 0.3585,\ 0.3670,\ 0.3678$ for $h=0.5,\ 0.1,\ 0.01,\ 0.001$, limit $e^{-1}=0.3679$ (Figure PR5.2 A).
 
 ![[fig_pr05_exp_gumbel.png]]
 *Figure PR5.2. A: the geometric survival function $q^k$ at time $x=kh$ for $\lambda=1$ and shrinking $h$ approaches $e^{-\lambda x}$. B: $P[M_n-\ln n\le y]$ for the maximum of $n$ exponentials against the Gumbel cdf. C: $|Z|$ doubles the right half of the normal density, $E|Z|=\sqrt{2/\pi}$.*
 
 ### The memoryless property
-> [!key] Definition and theorem (lecture pp.3–5)
+> [!definition] Definition and theorem (lecture pp.3–5)
 > A random variable $X$ has the **memoryless property** if $P[X\ge t+s\mid X\ge s]=P[X\ge t]$ for all $s,t\ge0$ (for a discrete $X$, take $s,t$ non-negative integers). **Theorem.** If $X\ge0$ has the memoryless property then $X\sim\mathrm{Geom}(p)$ for some $p$ if $X$ is discrete, and $X\sim\mathrm{Expo}(\lambda)$ for some $\lambda$ if $X$ is continuous.
 
-> [!derivation] Proof, discrete case
-> $\{X\ge m+n\}\subset\{X\ge m\}$, so the definition says $P[X\ge m+n]=P[X\ge m]\,P[X\ge n]$. With $a_n=P[X\ge n]$: $a_{m+n}=a_ma_n$, hence $a_n=a_{n-1}a_1=\dots=a_1^{\,n}$. For $\mathrm{Geom}(p)$ (failures counted) $P[X\ge k]=q^k$, so $q=a_1$: $X\sim\mathrm{Geom}(1-a_1)$.
+> [!proof] Proof, discrete case
+> **1.** $\{X\ge m+n\}\subset\{X\ge m\}$, so the definition says $P[X\ge m+n]=P[X\ge m]\,P[X\ge n]$.
+>
+> **2.** With $a_n=P[X\ge n]$: $a_{m+n}=a_ma_n$, hence $a_n=a_{n-1}a_1=\dots=a_1^{\,n}$. For $\mathrm{Geom}(p)$ (failures counted) $P[X\ge k]=q^k$, so $q=a_1$: $X\sim\mathrm{Geom}(1-a_1)$.
 
-> [!derivation] Proof, continuous case
-> Let $G(x)=P[X\ge x]=1-F(x)$; then $G(t+s)=G(t)G(s)$ for $s,t\ge0$. Splitting $\tfrac mn$ into $m$ pieces of size $\tfrac1n$: $G(\tfrac mn)=G(\tfrac1n)^m$. Taking $m=n$: $G(1)=G(\tfrac1n)^n$, so $G(\tfrac1n)=G(1)^{1/n}$ and
+> [!proof] Proof, continuous case
+> **1.** Let $G(x)=P[X\ge x]=1-F(x)$; then $G(t+s)=G(t)G(s)$ for $s,t\ge0$. Splitting $\tfrac mn$ into $m$ pieces of size $\tfrac1n$: $G(\tfrac mn)=G(\tfrac1n)^m$.
+>
+> **2.** Taking $m=n$: $G(1)=G(\tfrac1n)^n$, so $G(\tfrac1n)=G(1)^{1/n}$ and
 > $$G\big(\tfrac mn\big)=G(1)^{m/n}\quad\text{i.e. }G(x)=G(1)^x\text{ for every non-negative rational }x.$$
 > For real $x>0$ take rationals $x_n\to x$; since $G$ is continuous (a continuous variable has a continuous cdf) and $a\mapsto a^x$ is continuous, $G(x)=\lim G(x_n)=\lim G(1)^{x_n}=G(1)^x$. Writing $G(1)=e^{-\lambda}$ with $\lambda=-\ln G(1)$ gives $G(x)=e^{-\lambda x}$: $X\sim\mathrm{Expo}(\lambda)$. $\square$
 
@@ -293,7 +303,7 @@ For $Y=g(X)$ with $X$ continuous: **find $F_Y(y)=P[g(X)\le y]$ by rewriting the 
 14. **Quiz 1, Q2 (5 pts).** $X$ is normal with mean $\mu=10$ and variance $\sigma^2=36$. Express $P(4<X<16)$ in terms of the standard normal cdf $\Phi$.
 15. **Quiz 1, Q3 (3 pts bonus).** The speed of a molecule in a uniform gas at equilibrium has density $f(x)=ax^2e^{-bx^2}$ for $x\ge0$ and $0$ for $x<0$, where $b=m/(2kT)$ ($k$ Boltzmann's constant, $T$ the absolute temperature, $m$ the mass of a molecule). Evaluate $a$ in terms of $b$.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $c\cdot\tfrac83=1\Rightarrow c=\tfrac38$. $F(x)=\tfrac{x^3}8$ on $[0,2]$. $P[X>1]=1-\tfrac18=\tfrac78$. $E[X]=\tfrac38\int_0^2x^3\mathrm dx=\tfrac38\cdot4=\tfrac32$.
 > 2. $f(x)=\tfrac x2e^{-x^2/4}$ ($x\ge0$). Median: $e^{-m^2/4}=\tfrac12\Rightarrow m=2\sqrt{\ln2}=1.665$. $P[1<X<2]=e^{-1/4}-e^{-1}=0.7788-0.3679=0.4109$.
 > 3. $E=5$; $\mathrm{Var}=\tfrac{36}{12}=3$; $P[X>6]=\tfrac26=\tfrac13$; $P[4<X<6]=\tfrac26=\tfrac13$.

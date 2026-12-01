@@ -69,9 +69,10 @@ Lateral temperature and density differences are **too small to drive the surface
 
 **History** (L21 p. 9): Nansen (1898) saw Arctic icebergs drift to the **right of the wind**; Ekman (1905) quantified the effect of wind and the Earth's rotation on the upper ocean. A water column is a stack of thin coupled layers: each layer drives the one below, which Coriolis then deflects, so with depth the current **weakens and turns** away from the wind in a **spiral**. Surface currents flow at **20°–45° to the wind** (L21); the kinetic energy of the wind is passed down. **Transport:** the net transport in the spiral is **90° to the right (left) of the wind in the northern (southern) hemisphere**.
 
-**Derivation** 🔵 (constant eddy viscosity $A_z$; steady; no pressure gradient; northern hemisphere, $f>0$): $-fv=A_zu_{zz}$, $fu=A_zv_{zz}$. With $w=u+iv$: $w_{zz}=(if/A_z)w$, so $w=W\exp[(1+i)z/D_E]$ with $D_E=\sqrt{2A_z/f}$; the stress boundary condition $\rho A_zw_z(0)=\tau$ (stress along $+x$) fixes $W=\tau/[\rho A_z(1+i)/D_E]$. Hence
-$$u+iv=\frac{\sqrt2\,\tau}{\rho fD_E}\,e^{z/D_E}\,e^{i(z/D_E-\pi/4)}.$$
-Checked numerically ($A_z=0.1$, $f=10^{-4}$, $\tau=0.1$): $D_E=44.7$ m; the surface current is $3.09$ cm/s at $-45^\circ$ (**45° to the right** of the stress); the speed is $1/e$ of the surface value at $z=-D_E$ (the current has rotated $57.3^\circ$); at $z=-\pi D_E$ the current is **exactly opposite** to the surface current with $e^{-\pi}=4.3\,\%$ of its speed. **Integrated transport:** $M=\rho\!\int u\,dz=(0,-1000.1\,\mathrm i)$ kg m⁻¹ s⁻¹, i.e. $\tau/f$ (1000.0) **at $-90^\circ$ from the stress**, independent of $A_z$.
+> [!derivation] Derivation
+> **Derivation** 🔵 (constant eddy viscosity $A_z$; steady; no pressure gradient; northern hemisphere, $f>0$): $-fv=A_zu_{zz}$, $fu=A_zv_{zz}$. With $w=u+iv$: $w_{zz}=(if/A_z)w$, so $w=W\exp[(1+i)z/D_E]$ with $D_E=\sqrt{2A_z/f}$; the stress boundary condition $\rho A_zw_z(0)=\tau$ (stress along $+x$) fixes $W=\tau/[\rho A_z(1+i)/D_E]$. Hence
+> $$u+iv=\frac{\sqrt2\,\tau}{\rho fD_E}\,e^{z/D_E}\,e^{i(z/D_E-\pi/4)}.$$
+> Checked numerically ($A_z=0.1$, $f=10^{-4}$, $\tau=0.1$): $D_E=44.7$ m; the surface current is $3.09$ cm/s at $-45^\circ$ (**45° to the right** of the stress); the speed is $1/e$ of the surface value at $z=-D_E$ (the current has rotated $57.3^\circ$); at $z=-\pi D_E$ the current is **exactly opposite** to the surface current with $e^{-\pi}=4.3\,\%$ of its speed. **Integrated transport:** $M=\rho\!\int u\,dz=(0,-1000.1\,\mathrm i)$ kg m⁻¹ s⁻¹, i.e. $\tau/f$ (1000.0) **at $-90^\circ$ from the stress**, independent of $A_z$.
 
 > [!verify] The lecture's "Ekman depth"
 > L21 pp. 10–11 says that at "some depth the flow becomes opposite to the surface flow with the speed reducing to $1/e$ of the surface speed. This depth is called the Ekman depth", and gives about $100$ m in the open ocean for the depth where the current is opposite. In the constant-viscosity solution these are **two different depths**: the speed is $1/e$ at $D_E$ (rotated 57°) and the flow is opposite at $\pi D_E$ (speed $4.3\,\%$). Stewart (9.23) gives the scalings $A_z\sim U_{10}^2/N$ and $D_E\sim U_{10}/\sqrt{Nf}$ for a stratified ocean ($N$ the stability frequency, Chapter 8; the printed coefficient is not legible); the depth depends on **stratification, wind speed and latitude**. The surface-angle "20–45°" of the slide vs the exact $45^\circ$ of the constant-$A_z$ model: drifter data give less than 45° (Stewart Fig. 9.6).
@@ -144,7 +145,7 @@ Checked numerically ($A_z=0.1$, $f=10^{-4}$, $\tau=0.1$): $D_E=44.7$ m; the surf
 7. **Heat.** A boundary current of 30 Sv with a 10 K contrast: heat transport. The total at 35° is 6 PW: what fraction?
 8. **Concept.** Why is the Gulf Stream almost the same in summer and winter whereas the jet stream is not? Why are eastern boundary currents cold?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $f(30^\circ)=7.29\times10^{-5}$: $M=1371$ kg m⁻¹ s⁻¹, $M/\rho=1.34$ m² s⁻¹, $1.34$ Sv across 1000 km, directed **south** (right of an eastward wind); at 11°: $f=2.78\times10^{-5}$, $M=3594$, $3.5$ m² s⁻¹, $3.5$ Sv; at 30°S $f<0$: transport to the **north** (left of the wind), same magnitude.
 > 2. $D_E=\sqrt{2\cdot0.05/10^{-4}}=31.6$ m; opposite at $\pi D_E=99$ m (the lecture's "about 100 m"), speed $e^{-\pi}=4.3\,\%$.
 > 3. Integrate $A_zu_{zz}=-fv$ from $-\infty$ to $0$: $A_zu_z(0)=-fV$ and $A_zv_z(0)=fU$ with $\rho A_zu_z(0)=\tau_x$: $V=-\tau_x/(\rho f)$, $U=\tau_y/(\rho f)$: no $A_z$.

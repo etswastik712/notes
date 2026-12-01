@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Distribution
 
-A rank-k distribution on a smooth manifold assigns to each point a k-dimensional linear subspace of its tangent space, locally spanned by smooth vector fields.
+> [!result] Source note
+> A rank-k distribution on a smooth manifold assigns to each point a k-dimensional linear subspace of its tangent space, locally spanned by smooth vector fields.
 
 $$\mathcal{D} \subseteq TM$$
 

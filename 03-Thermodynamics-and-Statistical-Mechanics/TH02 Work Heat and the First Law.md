@@ -126,7 +126,8 @@ This is a consequence of the equation of state $PV\propto T$: in [[TH05 Potentia
 ## 5. Response functions, heat capacities and Mayer's relation
 <span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=3|Arijit, August notebook p. 3]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=1|Arijit, Kardar p. 1]]*
 
-**Response functions** are the usual way to characterise a system: they are measured as the change of a coordinate under an external probe.
+> [!definition] Definition
+> **Response functions** are the usual way to characterise a system: they are measured as the change of a coordinate under an external probe.
 
 - **Heat capacities** (change of temperature on adding heat; the path must be specified). For a gas:
 $$C_V=\frac{\bar\mathrm dQ}{\mathrm dT}\Big|_V=\frac{\mathrm dE-\bar\mathrm dW}{\mathrm dT}\Big|_V=\frac{\mathrm dE+P\,\mathrm dV}{\mathrm dT}\Big|_V=\Big(\frac{\partial E}{\partial T}\Big)_V,$$
@@ -135,7 +136,7 @@ $C_P>C_V$ since some of the heat goes into the work of changing the volume. (Tha
 - **Force constants** (displacement per force; generalised spring constants): $\kappa_T=-\frac1V(\partial V/\partial P)_T$; the susceptibility $\chi_T=\frac1V(\partial M/\partial B)_T$. For the ideal gas $\kappa_T=1/P$.
 - **Thermal responses**: the expansivity $\alpha_P=\frac1V(\partial V/\partial T)_P$ (called $\beta$ in [[TH01 Temperature and the Zeroth Law]]); ideal gas $\alpha_P=1/T$.
 
-> [!derivation] Mayer's relation for the ideal gas
+> [!derivation] Derivation · Mayer's relation for the ideal gas
 > Since $E=E(T)$, $(\partial E/\partial T)_V=(\partial E/\partial T)_P=\mathrm dE/\mathrm dT$. Then
 > $$C_P-C_V=P\Big(\frac{\partial V}{\partial T}\Big)_P=PV\alpha_P=\frac{PV}{T}\equiv Nk_B,$$
 > where the last step uses extensivity: $PV/T$ is proportional to the number of particles, and the constant is Boltzmann's constant ($k_B=1.380649\times10^{-23}$ J K$^{-1}$; the lecture rounds to $1.4\times10^{-23}$). Per mole, $c_P-c_V=R=8.314$ J mol$^{-1}$K$^{-1}$.
@@ -216,7 +217,7 @@ whose cross derivatives are both zero: **exact**. So $1/T$ is an **integrating f
 9. **Joule.** Why does a free expansion of a dilute gas not cool it, while a real gas cools slightly? What would a measurement of $\Delta T$ tell you about the intermolecular forces?
 10. **Inexact.** Show that $\bar\mathrm dW=-P\,\mathrm dV$ is inexact for the ideal gas (compare two paths), and that $\bar\mathrm dQ_{\rm rev}/T$ is exact.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $\Delta E=Q+W_{\rm MIT}=800+(-500)=+300$ J. Zemansky: $W=+500$ J and $\Delta U=Q-W=300$ J. MIT: $W=-500$ J.
 > 2. $W_{\rm by}=nRT\ln(V_2/V_1)=2\times8.314\times350\times\ln4=8068$ J ($=8.07$ kJ). $\Delta E=0$ so $Q=+8068$ J.
 > 3. $T_2=T_1(V_1/V_2)^{2/3}=300\times0.630=189.0$ K; $W_{\rm by}=\tfrac32R(T_1-T_2)=1385$ J; $\Delta E=-1385$ J; $Q=0$.

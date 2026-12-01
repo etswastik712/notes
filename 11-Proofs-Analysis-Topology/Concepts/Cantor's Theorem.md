@@ -15,11 +15,11 @@ tags: [subject/analysis, type/concept, taught, src/lecture-notes, status/draft, 
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[Assignment-8.pdf#page=1|Assignment 8, Q4]].
 
+> [!theorem] Theorem · Cantor's Theorem
+> For every $f:A\to\mathcal P(A)$, $B=\{a\in A:a\notin f(a)\}$ is not in the image. So $|A|<|\mathcal P(A)|$ ($a\mapsto\{a\}$ injects).
+
 > [!intuition] In one picture
 > No set is as large as its set of subsets.
-
-> [!key] Definition
-> For every $f:A\to\mathcal P(A)$, $B=\{a\in A:a\notin f(a)\}$ is not in the image. So $|A|<|\mathcal P(A)|$ ($a\mapsto\{a\}$ injects).
 
 If $B=f(a_0)$: $a_0\in B\Rightarrow a_0\notin f(a_0)=B$; $a_0\notin B\Rightarrow a_0\in B$. Contradiction either way. Verified on 2000 random $f$ on a 6-set. The tower $\aleph_0<|\mathcal P(\mathbb N)|<|\mathcal P(\mathcal P(\mathbb N))|<\cdots$ and $|\mathcal P(\mathbb N)|=\mathfrak c$.
 

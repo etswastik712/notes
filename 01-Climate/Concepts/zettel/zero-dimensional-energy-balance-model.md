@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Zero-Dimensional Energy Balance Model
 
-A zero-dimensional planetary climate model that represents a planet as a single spatial point in steady radiative equilibrium, equating globally averaged absorbed solar shortwave radiation to emitted terrestrial longwave radiation.
+> [!result] Source note
+> A zero-dimensional planetary climate model that represents a planet as a single spatial point in steady radiative equilibrium, equating globally averaged absorbed solar shortwave radiation to emitted terrestrial longwave radiation.
 
 $$\frac{S}{4}(1 - \alpha) = \sigma T^4$$
 

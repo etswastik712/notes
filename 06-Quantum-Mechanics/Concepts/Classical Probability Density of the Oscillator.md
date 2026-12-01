@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, taught, extra/beyond, src/lecture-notes, src/ow
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the question "what is the classical probability, where is it peaked?" opens the [[Harmonic_oscillator.pdf#page=2|oscillator lecture (p.2)]]. · 🔵 **extra · beyond:** the answer, derived and checked here.
 
+> [!definition] Definition
+> $P_{\rm cl}(x)=\dfrac{1}{\pi\sqrt{A^2-x^2}}$ for $|x|<A$, $A=\sqrt{2E/m\omega^2}$: the fraction of time spent in $[x,x+\mathrm dx]$.
+
 > [!intuition] In one picture
 > A mass on a spring lingers where it moves slowly: near the turning points, almost never at the centre.
-
-> [!key] Definition
-> $P_{\rm cl}(x)=\dfrac{1}{\pi\sqrt{A^2-x^2}}$ for $|x|<A$, $A=\sqrt{2E/m\omega^2}$: the fraction of time spent in $[x,x+\mathrm dx]$.
 
 ## Derivation
 For $x(t)=A\cos\omega t$ the speed is $|v|=\omega\sqrt{A^2-x^2}$. The time in $\mathrm dx$ is $\mathrm dt=\mathrm dx/|v|$, and each $x$ is passed twice per period $T=2\pi/\omega$, so $P_{\rm cl}\,\mathrm dx=2\,\mathrm dt/T$, giving the boxed result. It is normalised ($\int_{-A}^{A}=1$), diverges (integrably) at $\pm A$ and is smallest at $0$.

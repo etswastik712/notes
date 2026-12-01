@@ -58,11 +58,12 @@ In [[CL03 Radiation and Planetary Energy Balance]] the whole planet was one numb
 > [!intuition] A city's budget
 > Think of each latitude belt as a neighbourhood. Some neighbourhoods earn more than they spend, others the reverse; the *city* is balanced because money moves between them (wages, taxes, welfare). A neighbourhood that could not trade would go bankrupt or pile up cash without limit. The atmosphere–ocean system is the same: the tropics earn a net radiative surplus, the poles run a deficit, and **winds and ocean currents are the transfer payments**. Without them the tropics would keep warming and the poles keep cooling until the *local* books balanced by temperature alone (§3.5 puts a number on that).
 
-To keep the problem tractable Suhas drops all longitude dependence: *the Earth's surface is very inhomogeneous (mountain ranges, land–ocean contrasts, vegetation…); we neglect such variations and assume that energy distribution is largely in the latitudinal direction* ([[7th Oct.pdf#page=7|p7]]). Everything below is therefore **zonal mean**: an average around a latitude circle,
-$$\overline X(\varphi,z)=\frac1{2\pi}\int_0^{2\pi}X(\lambda,\varphi,z)\,\mathrm d\lambda$$
-([[climate-suhas merged.pdf#page=6|M&P p.64, footnote 3]]).
-
-The chain of logic of the chapter, and how it hands over to the next one:
+> [!derivation] Derivation · Why the atmosphere has to move
+> **1.** To keep the problem tractable Suhas drops all longitude dependence: *the Earth's surface is very inhomogeneous (mountain ranges, land–ocean contrasts, vegetation…); we neglect such variations and assume that energy distribution is largely in the latitudinal direction* ([[7th Oct.pdf#page=7|p7]]). Everything below is therefore **zonal mean**: an average around a latitude circle,
+> $$\overline X(\varphi,z)=\frac1{2\pi}\int_0^{2\pi}X(\lambda,\varphi,z)\,\mathrm d\lambda$$
+> ([[climate-suhas merged.pdf#page=6|M&P p.64, footnote 3]]).
+>
+> **2.** The chain of logic of the chapter, and how it hands over to the next one:
 
 ```mermaid
 flowchart LR
@@ -92,12 +93,20 @@ The Earth is so far from the Sun that it intercepts an essentially **parallel be
 > [!intuition] The tilted torch
 > Shine a torch straight at a wall: a bright small circle. Tilt the wall: the *same* light smears over a long ellipse and each square centimetre gets less. The poles are the part of the planet that the Sun-beam meets at a grazing angle. That alone makes the equator warmer and, as the chapter shows, ultimately drives winds and ocean currents.
 
-> [!derivation] The daily mean for an untilted Earth: $S_0/\pi$
-> Take the Sun over the equator (equinox geometry, no tilt) and follow the equator through one rotation. With hour angle $h$ measured from local noon the flux on the equator is $S_0\cos h$ for $|h|<\pi/2$ (day) and $0$ at night. The daily mean is
+> [!derivation] Derivation · The daily mean for an untilted Earth: $S_0/\pi$
+> **1.** Take the Sun over the equator (equinox geometry, no tilt) and follow the equator through one rotation.
+>
+> **2.** With hour angle $h$ measured from local noon the flux on the equator is $S_0\cos h$ for $|h|<\pi/2$ (day) and $0$ at night.
+>
+> **3.** The daily mean is
 > $$\overline Q_{eq}=\frac1{2\pi}\int_{-\pi/2}^{\pi/2}S_0\cos h\,\mathrm dh=\frac{S_0}{2\pi}\,[\sin h]_{-\pi/2}^{\pi/2}=\frac{S_0}{\pi}.$$
-> At latitude $\varphi$ the noon Sun is lower by $\varphi$. At equinox the flux at hour angle $h$ is $S_0\cos\varphi\cos h$ (the zenith angle satisfies $\cos\zeta=\cos\varphi\cos h$, §2.4), so $\cos\varphi$ simply factors out of the same integral:
+> At latitude $\varphi$ the noon Sun is lower by $\varphi$.
+>
+> **4.** At equinox the flux at hour angle $h$ is $S_0\cos\varphi\cos h$ (the zenith angle satisfies $\cos\zeta=\cos\varphi\cos h$, §2.4), so $\cos\varphi$ simply factors out of the same integral:
 > $$\boxed{\overline Q(\varphi)=\frac{S_0}{\pi}\cos\varphi}\tag{CL10.1}$$
-> falling monotonically to zero at the poles (M&P p.62; notes p.1). With $S_0=1361$ W m⁻² this maximum is $\mathbf{433}$ W m⁻²; the book writes 435 because it uses $S_0=1367$.
+> falling monotonically to zero at the poles (M&P p.62; notes p.1).
+>
+> **5.** With $S_0=1361$ W m⁻² this maximum is $\mathbf{433}$ W m⁻²; the book writes 435 because it uses $S_0=1367$.
 
 > [!example] Worked example 1: does the factor of 4 reappear?
 > Average (CL10.1) over the sphere. The area element is $\cos\varphi\,\mathrm d\varphi\,\mathrm d\lambda$, so the global mean is
@@ -276,14 +285,19 @@ and the observed $R_{TOA}$ lets us *infer* the transport.
 ### 4.2 The poleward flux as a cap integral
 <span class="scope-taught">taught</span> *7 Oct p13–17; 8 Oct p1–3; notes p.2; Hartmann Eq. 2.23*
 
-**Assumption** (slide 13, 8 Oct p1): the energy lost to space poleward of any latitude must be supplied by transport across that latitude. Equivalently: integrate the net radiation over the polar cap.
+> [!assumption] Assumption
+> **Assumption** (slide 13, 8 Oct p1): the energy lost to space poleward of any latitude must be supplied by transport across that latitude. Equivalently: integrate the net radiation over the polar cap.
 
-> [!derivation] From the belt budget to $F(\varphi)$
-> Let $F(\varphi)$ be the total **northward** energy flux (W) across the latitude circle $\varphi$. A thin belt between $\varphi$ and $\varphi+\mathrm d\varphi$ has area $\mathrm dA=2\pi a^2\cos\varphi\,\mathrm d\varphi$ (circumference $2\pi a\cos\varphi$ times width $a\,\mathrm d\varphi$). Its net radiative gain is $R_{TOA}\,\mathrm dA$; in steady state it must leave through the two lateral faces:
+> [!derivation] Derivation · From the belt budget to $F(\varphi)$
+> **1.** Let $F(\varphi)$ be the total **northward** energy flux (W) across the latitude circle $\varphi$. A thin belt between $\varphi$ and $\varphi+\mathrm d\varphi$ has area $\mathrm dA=2\pi a^2\cos\varphi\,\mathrm d\varphi$ (circumference $2\pi a\cos\varphi$ times width $a\,\mathrm d\varphi$). Its net radiative gain is $R_{TOA}\,\mathrm dA$; in steady state it must leave through the two lateral faces:
 > $$F(\varphi+\mathrm d\varphi)-F(\varphi)=R_{TOA}\,2\pi a^2\cos\varphi\,\mathrm d\varphi\quad\Rightarrow\quad\frac{\mathrm dF}{\mathrm d\varphi}=2\pi a^2\,R_{TOA}(\varphi)\cos\varphi.$$
 > The flux through the south pole circle is zero (its length is zero), so
 > $$\boxed{F(\varphi)=\int_{-\pi/2}^{\varphi}\!\!\int_0^{2\pi}R_{TOA}\,a^2\cos\varphi'\,\mathrm d\lambda\,\mathrm d\varphi'=2\pi a^2\int_{-\pi/2}^{\varphi}R_{TOA}(\varphi')\cos\varphi'\,\mathrm d\varphi'}\tag{CL10.7}$$
-> (slide 14 writes this as $E_{tr}(\phi)$; Hartmann Eq. 2.23.) **Sign:** positive $F$ is northward. South of $\varphi$ the belts gain energy, so $F>0$ in the Northern Hemisphere's low latitudes: energy flows north. Equivalent forms: $F(\varphi)=-2\pi a^2\!\int_\varphi^{\pi/2}R_{TOA}\cos\varphi'\,\mathrm d\varphi'$ (minus the net radiation of the **northern cap**, [[8th Oct.pdf#page=2|8 Oct p2]]: "total energy $=\iint R_{TOA}\,\mathrm ds=\int_0^{2\pi}\!\int_\varphi^{\pi/2}R_{TOA}a^2\cos\varphi'\,\mathrm d\varphi'\mathrm d\lambda$"). The two agree because of the global condition below. The slide's discrete version ([[7th Oct.pdf#page=17|p17]]) is $E_\phi=E\,2\pi R\cos\phi$ per belt, summed from the pole.
+> (slide 14 writes this as $E_{tr}(\phi)$; Hartmann Eq. 2.23.) **Sign:** positive $F$ is northward. South of $\varphi$ the belts gain energy, so $F>0$ in the Northern Hemisphere's low latitudes: energy flows north. Equivalent forms: $F(\varphi)=-2\pi a^2\!\int_\varphi^{\pi/2}R_{TOA}\cos\varphi'\,\mathrm d\varphi'$ (minus the net radiation of the **northern cap**, [[8th Oct.pdf#page=2|8 Oct p2]]: "total energy $=\iint R_{TOA}\,\mathrm ds=\int_0^{2\pi}\!\int_\varphi^{\pi/2}R_{TOA}a^2\cos\varphi'\,\mathrm d\varphi'\mathrm d\lambda$").
+>
+> **2.** The two agree because of the global condition below.
+>
+> **3.** The slide's discrete version ([[7th Oct.pdf#page=17|p17]]) is $E_\phi=E\,2\pi R\cos\phi$ per belt, summed from the pole.
 
 **Three consequences you can read off (CL10.7):**
 
@@ -503,7 +517,7 @@ Why do isentropes rise poleward? Because the tropical column is warm: at a given
 11. **Noon insolation (T5 Q5–Q6).** Summer solstice: noon solar altitude and top-of-atmosphere insolation at $15^\circ$N and $25^\circ$S; equinox noon at the equator and $60^\circ$N; winter-solstice noon at both ($\delta=23.44^\circ$, $S_0=1361$ W m⁻²).
 12. **Albedo and absorption (T5 Q7).** At $60^\circ$N at equinox noon the atmosphere removes $50\,\%$ of the flux. Absorbed flux at a forest ($\alpha=0.15$) and an ice sheet ($\alpha=0.90$)?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $\frac1{2\pi}\int_{-\pi/2}^{\pi/2}S_0\cos h\,\mathrm dh=S_0/\pi$; $\frac{1}{2}\int\frac{S_0}\pi\cos^2\varphi\,\mathrm d\varphi=\frac{S_0}{2\pi}\cdot\frac\pi2=S_0/4$.
 > 2. $S\sin\varepsilon=1361\times0.3978=541$ W m⁻²; with $\rho^2=0.968$: **524** W m⁻².
 > 3. $\cos h_0=-\tan\varphi\tan\varepsilon$. At 18.5° N: $-0.3346\times0.4336=-0.1451$, $h_0=98.3^\circ$, day $=2h_0/15=13.1$ h (June), 10.9 h (December). At 66.5° N: $\cos h_0=-2.30\times0.4336=-0.997$, $h_0=175.7^\circ$: ≈ 23.4 h (June) and ≈ 0.6 h (December); exactly 24 h and 0 h at the Arctic Circle (66.56° N).

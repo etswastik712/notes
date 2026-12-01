@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Sample Space
 
-The set containing all conceivable outcomes of an experiment, often expressed concisely using set-theoretic notation.
+> [!definition] Definition
+> The set containing all conceivable outcomes of an experiment, often expressed concisely using set-theoretic notation.
 
 ## Links
 

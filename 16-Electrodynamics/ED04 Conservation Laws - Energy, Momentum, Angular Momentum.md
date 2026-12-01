@@ -59,19 +59,23 @@ This is derivable from Maxwell's equations (ED03 §4.2), so "conservation of cha
 
 ## 2. Energy: Poynting's theorem
 ### 2.1 Derivation
-The Lorentz force $q(\mathbf E+\mathbf v\times\mathbf B)$ does work $q\mathbf E\!\cdot\!\mathbf v\,\mathrm dt$ on a charge (Griffiths; Jackson: "The magnetic field does no work, since the magnetic force is perpendicular to the velocity"). For continuous distributions the rate of work on all charges in $V$ is
+> [!derivation] Derivation
+> **1.** The Lorentz force $q(\mathbf E+\mathbf v\times\mathbf B)$ does work $q\mathbf E\!\cdot\!\mathbf v\,\mathrm dt$ on a charge (Griffiths; Jackson: "The magnetic field does no work, since the magnetic force is perpendicular to the velocity").
+>
+> **2.** For continuous distributions the rate of work on all charges in $V$ is
 
 $$\frac{\mathrm dW}{\mathrm dt}=\int_V\mathbf E\!\cdot\!\mathbf J\,\mathrm d\tau\quad(\text{Griffiths (8.6), Jackson (6.103)}).$$
 
-Eliminate $\mathbf J$ with the Ampère-Maxwell law, $\mathbf J=\tfrac1{\mu_0}\nabla\times\mathbf B-\epsilon_0\partial_t\mathbf E$, and use the product rule $\nabla\!\cdot\!(\mathbf E\times\mathbf B)=\mathbf B\!\cdot\!(\nabla\times\mathbf E)-\mathbf E\!\cdot\!(\nabla\times\mathbf B)$ with Faraday's law $\nabla\times\mathbf E=-\partial_t\mathbf B$:
-
-$$\mathbf E\!\cdot\!\mathbf J=-\frac1{\mu_0}\nabla\!\cdot\!(\mathbf E\times\mathbf B)-\frac12\frac{\partial}{\partial t}\Bigl(\epsilon_0E^2+\frac1{\mu_0}B^2\Bigr)\quad(\text{Griffiths (8.8)}).$$
-
-Integrating over $V$ and applying the divergence theorem gives **Poynting's theorem**
-
-$$\boxed{\;\frac{\mathrm dW}{\mathrm dt}=-\frac{\mathrm d}{\mathrm dt}\int_Vu\,\mathrm d\tau-\oint_S\mathbf S\!\cdot\!\mathrm d\mathbf a\;},\qquad u=\tfrac12\Bigl(\epsilon_0E^2+\frac{B^2}{\mu_0}\Bigr),\quad\mathbf S=\frac1{\mu_0}\mathbf E\times\mathbf B,\tag{2.1}$$
-
-(Griffiths (8.9)-(8.11)). In local form $\partial_tu+\nabla\!\cdot\!\mathbf S=-\mathbf J\!\cdot\!\mathbf E$ (Jackson (6.108)); in empty space $\partial_tu=-\nabla\!\cdot\!\mathbf S$ (Griffiths (8.12)), a continuity equation with $u$ playing $\rho$ and $\mathbf S$ playing $\mathbf J$. Interpretation: the work done on charges = decrease of field energy in $V$ minus the energy that flowed out. Charges and fields exchange energy back and forth; "you must include the contributions of both the matter and the fields".
+> [!derivation] Derivation · Derivation
+> **1.** Eliminate $\mathbf J$ with the Ampère-Maxwell law, $\mathbf J=\tfrac1{\mu_0}\nabla\times\mathbf B-\epsilon_0\partial_t\mathbf E$, and use the product rule $\nabla\!\cdot\!(\mathbf E\times\mathbf B)=\mathbf B\!\cdot\!(\nabla\times\mathbf E)-\mathbf E\!\cdot\!(\nabla\times\mathbf B)$ with Faraday's law $\nabla\times\mathbf E=-\partial_t\mathbf B$:
+>
+> $$\mathbf E\!\cdot\!\mathbf J=-\frac1{\mu_0}\nabla\!\cdot\!(\mathbf E\times\mathbf B)-\frac12\frac{\partial}{\partial t}\Bigl(\epsilon_0E^2+\frac1{\mu_0}B^2\Bigr)\quad(\text{Griffiths (8.8)}).$$
+>
+> **2.** Integrating over $V$ and applying the divergence theorem gives **Poynting's theorem**
+>
+> $$\boxed{\;\frac{\mathrm dW}{\mathrm dt}=-\frac{\mathrm d}{\mathrm dt}\int_Vu\,\mathrm d\tau-\oint_S\mathbf S\!\cdot\!\mathrm d\mathbf a\;},\qquad u=\tfrac12\Bigl(\epsilon_0E^2+\frac{B^2}{\mu_0}\Bigr),\quad\mathbf S=\frac1{\mu_0}\mathbf E\times\mathbf B,\tag{2.1}$$
+>
+> **3.** (Griffiths (8.9)-(8.11)). In local form $\partial_tu+\nabla\!\cdot\!\mathbf S=-\mathbf J\!\cdot\!\mathbf E$ (Jackson (6.108)); in empty space $\partial_tu=-\nabla\!\cdot\!\mathbf S$ (Griffiths (8.12)), a continuity equation with $u$ playing $\rho$ and $\mathbf S$ playing $\mathbf J$. Interpretation: the work done on charges = decrease of field energy in $V$ minus the energy that flowed out. Charges and fields exchange energy back and forth; "you must include the contributions of both the matter and the fields".
 
 ### 2.2 In matter (Jackson §6.7-6.8)
 Jackson takes the same steps with $\mathbf D,\mathbf H$: $\mathbf S=\mathbf E\times\mathbf H$ (6.109) and $u=\tfrac12(\mathbf E\!\cdot\!\mathbf D+\mathbf B\!\cdot\!\mathbf H)$ (6.106). He states **two assumptions**: the medium is linear *with negligible dispersion or losses*, and the sum of the static energy expressions represents the total energy density even for time-varying fields. For real media there is always dispersion with losses, then $\mathbf E\!\cdot\!\partial_t\mathbf D$ is not $\partial_t(\mathbf E\!\cdot\!\mathbf D/2)$ because $\mathbf D(t)$ is a nonlocal functional of $\mathbf E(t)$; he treats this in §6.8 (opening read: Fourier decomposition, $\mathbf D(\omega)=\epsilon(\omega)\mathbf E(\omega)$) and refers to §7.10. With the total energy of the particles in $V$ called $E_{\mathrm{mech}}$ and no particles leaving, (6.110)-(6.112) give
@@ -95,23 +99,24 @@ Only $\nabla\!\cdot\!\mathbf S$ appears, so one could add the curl of any vector
 Griffiths (§8.2.1): two identical charges moving at the same speed along perpendicular tracks (the $x$ and $y$ axes, approaching the origin). Each moving charge's $\mathbf E$ still points radially from its instantaneous position and $\mathbf B$ circulates around its axis (proved in his Ch. 10). The electric forces are equal and opposite, but the magnetic force of $q_1$ on $q_2$ points along $+x$ while that of $q_2$ on $q_1$ points along $+y$: "equal but not opposite". In electro- and magnetostatics the third law holds, in electrodynamics it does not. Since conservation of momentum rests on the cancellation of internal forces, *the fields must carry momentum*: "whatever momentum is lost to the particles is gained by the fields".
 
 ### 3.2 The stress tensor
-The force on the charges in $V$ is $\mathbf F=\int(\rho\mathbf E+\mathbf J\times\mathbf B)\,\mathrm d\tau$, i.e. a force density $\mathbf f=\rho\mathbf E+\mathbf J\times\mathbf B$ (Griffiths (8.13)-(8.14); Jackson (6.114)). Eliminating $\rho$ and $\mathbf J$ with Maxwell's equations (Jackson (6.115)-(6.116)) and using $\partial_t(\mathbf E\times\mathbf B)=\partial_t\mathbf E\times\mathbf B-\mathbf E\times(\nabla\times\mathbf E)$ gives
-
-$$\mathbf f+\epsilon_0\frac{\partial}{\partial t}(\mathbf E\times\mathbf B)=\epsilon_0\bigl[\mathbf E(\nabla\!\cdot\!\mathbf E)-\mathbf E\times(\nabla\times\mathbf E)+c^2\mathbf B(\nabla\!\cdot\!\mathbf B)-c^2\mathbf B\times(\nabla\times\mathbf B)\bigr].$$
-
-The key algebra (Jackson (6.119)) is, componentwise,
-
-$$\bigl[\mathbf E(\nabla\!\cdot\!\mathbf E)-\mathbf E\times(\nabla\times\mathbf E)\bigr]_\alpha=\sum_\beta\frac{\partial}{\partial x_\beta}\bigl(E_\alpha E_\beta-\tfrac12E^2\delta_{\alpha\beta}\bigr),$$
-
-and the same for $\mathbf B$ (using $\nabla\!\cdot\!\mathbf B=0$). Hence the **Maxwell stress tensor**
-
-$$\boxed{\;T_{ij}=\epsilon_0\Bigl(E_iE_j-\tfrac12\delta_{ij}E^2\Bigr)+\frac1{\mu_0}\Bigl(B_iB_j-\tfrac12\delta_{ij}B^2\Bigr)\;}\tag{3.1}$$
-
-(Jackson (6.120) writes $\epsilon_0[E_\alpha E_\beta+c^2B_\alpha B_\beta-\tfrac12(E^2+c^2B^2)\delta_{\alpha\beta}]$, the same thing), and the force density is $\mathbf f=\nabla\!\cdot\!\overleftrightarrow T-\epsilon_0\mu_0\,\partial_t\mathbf S$ (Griffiths (8.19)), the total force
-
-$$\mathbf F=\oint_S\overleftrightarrow T\!\cdot\!\mathrm d\mathbf a-\epsilon_0\mu_0\frac{\mathrm d}{\mathrm dt}\int_V\mathbf S\,\mathrm d\tau,\qquad\mathbf F=\oint_S\overleftrightarrow T\!\cdot\!\mathrm d\mathbf a\ \ (\text{static}).\tag{3.2}$$
-
-**Meaning.** $T_{ij}$ is the force per unit area in direction $i$ on a surface element oriented along $j$: the diagonal entries are **pressures**, the off-diagonal ones **shears** (Griffiths). Jackson notes that $\sum_\beta T_{\alpha\beta}n_\beta$ is "the force per unit area transmitted across the surface $S$ and acting on the combined system of particles and fields inside $V$", so (6.122) "can be used to calculate the forces acting on material objects in electromagnetic fields by enclosing the objects with a boundary surface $S$". For a uniform field $E\hat{\mathbf z}$: $T_{zz}=+\tfrac12\epsilon_0E^2$ (tension along the field lines) and $T_{xx}=T_{yy}=-\tfrac12\epsilon_0E^2$ (pressure across them).
+> [!derivation] Derivation · The stress tensor
+> **1.** The force on the charges in $V$ is $\mathbf F=\int(\rho\mathbf E+\mathbf J\times\mathbf B)\,\mathrm d\tau$, i.e. a force density $\mathbf f=\rho\mathbf E+\mathbf J\times\mathbf B$ (Griffiths (8.13)-(8.14); Jackson (6.114)). Eliminating $\rho$ and $\mathbf J$ with Maxwell's equations (Jackson (6.115)-(6.116)) and using $\partial_t(\mathbf E\times\mathbf B)=\partial_t\mathbf E\times\mathbf B-\mathbf E\times(\nabla\times\mathbf E)$ gives
+>
+> $$\mathbf f+\epsilon_0\frac{\partial}{\partial t}(\mathbf E\times\mathbf B)=\epsilon_0\bigl[\mathbf E(\nabla\!\cdot\!\mathbf E)-\mathbf E\times(\nabla\times\mathbf E)+c^2\mathbf B(\nabla\!\cdot\!\mathbf B)-c^2\mathbf B\times(\nabla\times\mathbf B)\bigr].$$
+>
+> **2.** The key algebra (Jackson (6.119)) is, componentwise,
+>
+> $$\bigl[\mathbf E(\nabla\!\cdot\!\mathbf E)-\mathbf E\times(\nabla\times\mathbf E)\bigr]_\alpha=\sum_\beta\frac{\partial}{\partial x_\beta}\bigl(E_\alpha E_\beta-\tfrac12E^2\delta_{\alpha\beta}\bigr),$$
+>
+> **3.** and the same for $\mathbf B$ (using $\nabla\!\cdot\!\mathbf B=0$). Hence the **Maxwell stress tensor**
+>
+> $$\boxed{\;T_{ij}=\epsilon_0\Bigl(E_iE_j-\tfrac12\delta_{ij}E^2\Bigr)+\frac1{\mu_0}\Bigl(B_iB_j-\tfrac12\delta_{ij}B^2\Bigr)\;}\tag{3.1}$$
+>
+> **4.** (Jackson (6.120) writes $\epsilon_0[E_\alpha E_\beta+c^2B_\alpha B_\beta-\tfrac12(E^2+c^2B^2)\delta_{\alpha\beta}]$, the same thing), and the force density is $\mathbf f=\nabla\!\cdot\!\overleftrightarrow T-\epsilon_0\mu_0\,\partial_t\mathbf S$ (Griffiths (8.19)), the total force
+>
+> $$\mathbf F=\oint_S\overleftrightarrow T\!\cdot\!\mathrm d\mathbf a-\epsilon_0\mu_0\frac{\mathrm d}{\mathrm dt}\int_V\mathbf S\,\mathrm d\tau,\qquad\mathbf F=\oint_S\overleftrightarrow T\!\cdot\!\mathrm d\mathbf a\ \ (\text{static}).\tag{3.2}$$
+>
+> **5.** **Meaning.** $T_{ij}$ is the force per unit area in direction $i$ on a surface element oriented along $j$: the diagonal entries are **pressures**, the off-diagonal ones **shears** (Griffiths). Jackson notes that $\sum_\beta T_{\alpha\beta}n_\beta$ is "the force per unit area transmitted across the surface $S$ and acting on the combined system of particles and fields inside $V$", so (6.122) "can be used to calculate the forces acting on material objects in electromagnetic fields by enclosing the objects with a boundary surface $S$". For a uniform field $E\hat{\mathbf z}$: $T_{zz}=+\tfrac12\epsilon_0E^2$ (tension along the field lines) and $T_{xx}=T_{yy}=-\tfrac12\epsilon_0E^2$ (pressure across them).
 
 ### 3.3 Momentum conservation
 With $\mathbf p_{\mathrm{mech}}$ the mechanical momentum in $V$ (only electromagnetic forces assumed), Griffiths (8.27) and Jackson (6.121)-(6.122) say

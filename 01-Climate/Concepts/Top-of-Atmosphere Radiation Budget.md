@@ -11,7 +11,7 @@ tags: [subject/climate, type/concept, taught, extra/book, src/suhas-post, status
 
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span>
 
-> [!key] Definition
+> [!definition] Definition
 > The net radiation at the top of the atmosphere is $R_{TOA}=Q_{abs}-\mathrm{OLR}$, with absorbed solar radiation $Q_{abs}=S_{TOA}(1-\alpha)$ (Hartmann Eqs. 2.19–2.20). It is purely radiative and can be measured from satellites (ERBE, CERES). $R_{TOA}>0$: the column gains energy.
 
 **Global mean:** 340 W m⁻² incident, ≈ 100 reflected (planetary albedo ≈ 0.29), ≈ 240 W m⁻² absorbed and emitted: $\langle R_{TOA}\rangle\approx0$ (any non-zero value heats or cools the planet).

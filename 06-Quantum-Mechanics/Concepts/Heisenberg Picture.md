@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, extra/beyond, src/own-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🔵 **extra · beyond** (the course uses the Schrödinger picture).
 
+> [!definition] Definition
+> $\hat A_H(t)=e^{i\hat Ht/\hbar}\hat Ae^{-i\hat Ht/\hbar}$, $\ \dfrac{\mathrm d\hat A_H}{\mathrm dt}=\dfrac i\hbar[\hat H,\hat A_H]$ (time-independent $\hat H$, $\hat A$).
+
 > [!intuition] In one picture
 > Instead of letting the state move and the operators stand still, let the operators move and the state stand still; every expectation value is identical.
-
-> [!key] Definition
-> $\hat A_H(t)=e^{i\hat Ht/\hbar}\hat Ae^{-i\hat Ht/\hbar}$, $\ \dfrac{\mathrm d\hat A_H}{\mathrm dt}=\dfrac i\hbar[\hat H,\hat A_H]$ (time-independent $\hat H$, $\hat A$).
 
 ## Oscillator
 $[\hat H,\hat a]=-\hbar\omega\hat a\Rightarrow\hat a(t)=\hat ae^{-i\omega t}$, hence $\hat x(t)=\hat x\cos\omega t+\dfrac{\hat p}{m\omega}\sin\omega t$ and $\hat p(t)=\hat p\cos\omega t-m\omega\hat x\sin\omega t$: the classical solution as an operator identity, valid in every state. Verified with matrix exponentials (errors $\sim10^{-14}$), and $[\hat H,\hat x]=-i\hat p$, $[\hat H,\hat p]=i\hat x$ in units $\hbar=m=\omega=1$.

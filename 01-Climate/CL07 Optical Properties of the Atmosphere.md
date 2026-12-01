@@ -70,15 +70,16 @@ Scattering and absorption together are called **extinction**. The slide poses th
 ## 2. Extinction of a beam: the Beer–Lambert law
 <span class="scope-taught">taught</span> *Argha L5, slide 56 (the derivation is on the slide); Wallace & Hobbs §4.4–4.5.1, Eq. 4.16*
 
-Consider a beam of monochromatic intensity $I_\lambda$ travelling a path element $\mathrm ds$ through air containing $N$ absorbers/scatterers per unit volume, each presenting an area (cross-section) $\sigma$ with an efficiency $K_\lambda$. The fraction removed is proportional to how many targets it meets, so ([[climate_intro_L1_L6.pdf#page=56|slide 56]]; W&H Eq. 4.16)
-
-$$\mathrm dI_\lambda=-I_\lambda\,K_\lambda N\sigma\,\mathrm ds .$$
-
-Separate variables and integrate along a path of length $s$:
-
-$$\int_{I_{\lambda,0}}^{I_\lambda}\frac{\mathrm dI'}{I'}=-K_\lambda N\sigma\int_0^s\mathrm ds'\ \Rightarrow\ \ln\frac{I_\lambda}{I_{\lambda,0}}=-K_\lambda N\sigma\,s\ \Rightarrow\ \boxed{I_\lambda(s)=I_{\lambda,0}\,e^{-\tau_\lambda}},\quad\tau_\lambda=\int_0^sK_\lambda N\sigma\,\mathrm ds' .\tag{CL7.1}$$
-
-$\tau_\lambda$ is the **optical depth** (dimensionless): the path integral of the extinction coefficient. If the concentration varies along the path, $\tau=\int(\text{extinction coefficient})\,\mathrm ds$. Wallace & Hobbs also write the extinction coefficient in terms of the **mass absorption coefficient** $k$ (m² kg⁻¹) and the absorber mass mixing ratio $r$: $\mathrm dI=-I\,\rho\,r\,k\,\mathrm ds$ (Eq. 4.17), which is more convenient for a gas whose abundance is quoted as a mixing ratio ([[CL05 Thermodynamic State of the Atmosphere]]). Different species add: $\tau=\tau_{\rm molecules}+\tau_{\rm aerosol}+\tau_{\rm cloud}+\dots$, and so do scattering and absorption (Eq. 4.18).
+> [!derivation] Derivation · Extinction of a beam: the Beer–Lambert law
+> **1.** Consider a beam of monochromatic intensity $I_\lambda$ travelling a path element $\mathrm ds$ through air containing $N$ absorbers/scatterers per unit volume, each presenting an area (cross-section) $\sigma$ with an efficiency $K_\lambda$. The fraction removed is proportional to how many targets it meets, so ([[climate_intro_L1_L6.pdf#page=56|slide 56]]; W&H Eq. 4.16)
+>
+> $$\mathrm dI_\lambda=-I_\lambda\,K_\lambda N\sigma\,\mathrm ds .$$
+>
+> **2.** Separate variables and integrate along a path of length $s$:
+>
+> $$\int_{I_{\lambda,0}}^{I_\lambda}\frac{\mathrm dI'}{I'}=-K_\lambda N\sigma\int_0^s\mathrm ds'\ \Rightarrow\ \ln\frac{I_\lambda}{I_{\lambda,0}}=-K_\lambda N\sigma\,s\ \Rightarrow\ \boxed{I_\lambda(s)=I_{\lambda,0}\,e^{-\tau_\lambda}},\quad\tau_\lambda=\int_0^sK_\lambda N\sigma\,\mathrm ds' .\tag{CL7.1}$$
+>
+> **3.** $\tau_\lambda$ is the **optical depth** (dimensionless): the path integral of the extinction coefficient. If the concentration varies along the path, $\tau=\int(\text{extinction coefficient})\,\mathrm ds$. Wallace & Hobbs also write the extinction coefficient in terms of the **mass absorption coefficient** $k$ (m² kg⁻¹) and the absorber mass mixing ratio $r$: $\mathrm dI=-I\,\rho\,r\,k\,\mathrm ds$ (Eq. 4.17), which is more convenient for a gas whose abundance is quoted as a mixing ratio ([[CL05 Thermodynamic State of the Atmosphere]]). Different species add: $\tau=\tau_{\rm molecules}+\tau_{\rm aerosol}+\tau_{\rm cloud}+\dots$, and so do scattering and absorption (Eq. 4.18).
 
 > [!intuition] A corridor with a constant crowd: every metre removes the same *fraction*
 > Imagine walking a beam of "tennis balls" down a corridor full of people, each of whom grabs any ball that comes near. If each metre of corridor catches 10 % of the balls that reach it (not 10 % of the original number), then after 1 m you have 90 %, after 2 m 81 %, after 3 m 73 %…: an exponential. **The loss is proportional to what is left**, so the survival fraction is $e^{-\tau}$ and the loss never quite reaches 100 %. Optical depth is simply *how many e-foldings of crowd you have crossed*: $\tau=1$ means "one mean free path": the photon has on average met one target.
@@ -287,7 +288,7 @@ Slide 59 shows the same idea for the infrared: the emitted spectra of Sun (5525 
 8. **Optical depth and emissivity.** What longwave optical depth gives $\varepsilon=0.78$? What fraction of the surface emission is transmitted?
 9. **Beyond.** Why can the CO₂ centre of the 15 µm band be *saturated* and yet doubling CO₂ still adds forcing?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $e^{-2.3}=0.100$: transmitted 10 %, one factor of ten in dimming; 1 % needs $\tau=\ln100=4.6$.
 > 2. Overhead $e^{-0.2}=0.819$; at 60° the air mass is 2, so $e^{-0.4}=0.670$.
 > 3. $(0.70/0.45)^4=5.9$. Violet (0.40 µm) would be 9.4× red, but the Sun emits less violet, ozone absorbs some of the UV end, and the eye's sensitivity falls toward violet: the sky looks blue.

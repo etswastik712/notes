@@ -140,7 +140,7 @@ Fluid forms ($J=-P$, $x=V$): $\ (\partial S/\partial V)_T=(\partial P/\partial T
 > [!example] The ideal gas satisfies it (checked symbolically)
 > $S=\tfrac32R\ln T+R\ln V$: $(\partial S/\partial V)_T=R/V$ and $(\partial P/\partial T)_V=\partial_T(RT/V)=R/V$. Equal.
 
-> [!derivation] Why $E=E(T)$ for the ideal gas, and $C_P-C_V$ in general (🔵)
+> [!derivation] Derivation · Why $E=E(T)$ for the ideal gas, and $C_P-C_V$ in general (🔵)
 > $$\Big(\frac{\partial E}{\partial V}\Big)_T=T\Big(\frac{\partial S}{\partial V}\Big)_T-P=T\Big(\frac{\partial P}{\partial T}\Big)_V-P .$$
 > **Ideal gas** $P=Nk_BT/V$: $T\cdot Nk_B/V-P=0$: $E$ is independent of $V$ (the content of **Joule's experiment**, [[TH02 Work Heat and the First Law]]). **Van der Waals** $P=RT/(V-b)-a/V^2$: $T\,R/(V-b)-P=a/V^2$, so $E=C_VT-a/V$ (internal pressure $a/V^2$; free expansion cools). For any substance the general relation
 > $$C_P-C_V=T\Big(\frac{\partial P}{\partial T}\Big)_V\Big(\frac{\partial V}{\partial T}\Big)_P=\frac{TV\alpha_P^2}{\kappa_T}\ \ge0$$
@@ -257,7 +257,7 @@ For pressure work $x=V$ and $J=-P$. At fixed $T$, the mixed derivatives of $G(T,
 9. **Third law.** Show that a heat capacity $C=aT^n$ gives finite $S(0)$ only if $n>0$. For a Debye solid ($n=3$) find $S$ in terms of $C$. Why does $\alpha\to0$ follow?
 10. **Legendre.** Starting from $E(S,V)$ derive $H(S,P)$ and the Maxwell relation $(\partial T/\partial P)_S=(\partial V/\partial S)_P$. Evaluate $(\partial T/\partial P)_S$ for an ideal gas (the adiabatic temperature rise per unit pressure).
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $\mathrm dG=\mathrm dE-T\mathrm dS-S\mathrm dT+P\mathrm dV+V\mathrm dP=-S\mathrm dT+V\mathrm dP$ using $\mathrm dE=T\mathrm dS-P\mathrm dV$. $(\partial G/\partial P)_T=V=Nk_BT/P$; integrating, $G=G_0(T)+Nk_BT\ln(P/P_0)$ ($\mu=G/N$ as in §3).
 > 2. $\partial^2G/\partial T\partial P$: $-(\partial S/\partial P)_T=(\partial V/\partial T)_P$. Ideal gas: $(\partial V/\partial T)_P=R/P$ per mole $=8.314/101325=8.2\times10^{-5}$ m$^3$ mol$^{-1}$K$^{-1}$, so $(\partial S/\partial P)_T=-8.2\times10^{-5}$ J K$^{-1}$Pa$^{-1}$ (isothermal compression lowers $S$).
 > 3. $(\partial E/\partial V)_T=T(\partial S/\partial V)_T-P$ and $(\partial S/\partial V)_T=(\partial P/\partial T)_V=R/(V-b)$ gives $a/V^2$. Joule: $\Delta T=-(a/C_V)(1/V_1-1/V_2)=-0.364\times500/28.8=-6.3$ K.

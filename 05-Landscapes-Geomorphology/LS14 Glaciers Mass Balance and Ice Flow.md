@@ -45,7 +45,7 @@ flowchart LR
 ## A glacier as an open, non-equilibrium system (slides 138–141)
 
 
-> [!key] Definition: Glacier terms
+> [!definition] Definition: Glacier terms
 > A *glacier* is a perennial body of ice that flows under its own weight. *Accumulation*: mass gain (snowfall, avalanching, refreezing). *Ablation*: mass loss (melt, sublimation, calving into water). The *specific mass balance* $b(x,t)$ is the net mass gain per unit area per year, expressed as thickness of ice or water equivalent (positive in the *accumulation zone*, negative in the *ablation zone*). The *equilibrium line* (ELA, equilibrium-line altitude) is the contour where $b=0$ averaged over a year.
 
 
@@ -81,16 +81,15 @@ Slide 141: a glacier is a *non-equilibrium open system* with accumulation, flow 
 *Figure LS14.1. Longitudinal section of a glacier (slide 142, A&A Fig. 8.2, and slide 145): flow lines dive into the ice in the accumulation zone and rise to the surface in the ablation zone.*
 
 
-> [!derivation] 🟢 In the slides: Slide 142: ice discharge $Q(x)=\int_0^xW(x') b(x') \mathrm{d} x'$
-> Let the glacier have width $W(x)$ and thickness $H(x,t)$, so the cross-sectional area is $S=WH$; let $Q=S\bar u$ be the volume of ice crossing a section per unit time ($\bar u$: depth-averaged speed). Conservation of ice volume in the slice $[x,x+\mathrm{d} x]$ (exactly (3) with $n=S$, source $s=Wb$):
+> [!derivation] Derivation · 🟢 In the slides: Slide 142: ice discharge $Q(x)=\int_0^xW(x') b(x') \mathrm{d} x'$
+> **1.** Let the glacier have width $W(x)$ and thickness $H(x,t)$, so the cross-sectional area is $S=WH$; let $Q=S\bar u$ be the volume of ice crossing a section per unit time ($\bar u$: depth-averaged speed). Conservation of ice volume in the slice $[x,x+\mathrm{d} x]$ (exactly (3) with $n=S$, source $s=Wb$):
 >
 >
 > $$
 > \partial_tS=W\,b-\partial_xQ . \tag{27}
 > $$
 >
->
-> Steady state, $\partial_tS=0$: $\partial_xQ=Wb$, and with $Q(0)=0$ at the head,
+> **2.** Steady state, $\partial_tS=0$: $\partial_xQ=Wb$, and with $Q(0)=0$ at the head,
 >
 >
 > $$
@@ -129,36 +128,41 @@ Slide 144: ice flows by *viscous deformation plus sliding at the bed*. It differ
 > A block of ice of width $w$, thickness $H$, length $\mathrm{d} x$, with a surface layer $b$ (mass balance), volume flux $Q_x$ entering and $Q_{x+\mathrm{d} x}$ leaving. On the right, the velocity profile $u(z)$ has two parts: the deformation velocity (increasing from zero at the bed to $U_\mathrm{def}$ at the surface) and the sliding velocity $U_s$ at the bed (uniform over depth); $u=U_s+U_\mathrm{def}(z)$.
 
 
-> [!derivation] 🟢 In the slides: Slide 144 (upper): Newtonian flow of ice on an inclined plane
-> With $\dot\epsilon_{xz}=\tfrac12 \mathrm{d} U/\mathrm{d} z$ replaced by the slide's convention $\dot\epsilon_{xz}\equiv\mathrm{d} U/\mathrm{d} z=\tau_{xz}/\mu$ (Eq. 8.8), the slab solution (11) of Chapter 2 (with $y\to z$, $\rho\to\rho_i$) gives
+> [!derivation] Derivation · 🟢 In the slides: Slide 144 (upper): Newtonian flow of ice on an inclined plane
+> **1.** With $\dot\epsilon_{xz}=\tfrac12 \mathrm{d} U/\mathrm{d} z$ replaced by the slide's convention $\dot\epsilon_{xz}\equiv\mathrm{d} U/\mathrm{d} z=\tau_{xz}/\mu$ (Eq. 8.8), the slab solution (11) of Chapter 2 (with $y\to z$, $\rho\to\rho_i$) gives
 >
 >
 > $$
 > U(z)=\frac{\rho_ig\sin\theta}{\mu}\Big(Hz-\frac{z^2}2\Big),\qquad\tau_{xz}=\rho_ig\sin\theta (H-z).
 > $$
 >
+> **2.** This is exactly the slide's $U(z)=\dfrac{\rho_ig\sin(\theta)}{\mu}\big(Hz-\dfrac{z^2}2\big)$. Surface speed $U_s=\rho_ig\sin\theta H^2/2\mu$, discharge per width $q=\rho_ig\sin\theta H^3/3\mu$.
+
+
+> [!derivation] Derivation · 🔵 Extra (not derived in the slides): Glen's flow law: $\mathrm{d} U/\mathrm{d} z=A\tau^n$ (slide 144, lower)
+> **1.** Ice deforms as $\dot\epsilon=A\tau^n$ ($A$ depends on temperature: $\sim2.4\times10^{-24} \mathrm{Pa^{-3}s^{-1}}$ for temperate ice, $n=3$; quoted from laboratory and field data).
 >
-> This is exactly the slide's $U(z)=\dfrac{\rho_ig\sin(\theta)}{\mu}\big(Hz-\dfrac{z^2}2\big)$. Surface speed $U_s=\rho_ig\sin\theta H^2/2\mu$, discharge per width $q=\rho_ig\sin\theta H^3/3\mu$.
-
-
-> [!derivation] 🔵 Extra (not derived in the slides): Glen's flow law: $\mathrm{d} U/\mathrm{d} z=A\tau^n$ (slide 144, lower)
-> Ice deforms as $\dot\epsilon=A\tau^n$ ($A$ depends on temperature: $\sim2.4\times10^{-24} \mathrm{Pa^{-3}s^{-1}}$ for temperate ice, $n=3$; quoted from laboratory and field data). The stress balance is unchanged (it does not depend on the rheology): $\tau_{xz}(z)=\rho_ig\sin\theta (H-z)=\tau_b(1-z/H)$ with basal shear stress $\tau_b=\rho_igH\sin\theta$. Then
+> **2.** The stress balance is unchanged (it does not depend on the rheology): $\tau_{xz}(z)=\rho_ig\sin\theta (H-z)=\tau_b(1-z/H)$ with basal shear stress $\tau_b=\rho_igH\sin\theta$.
+>
+> **3.** Then
 >
 >
 > $$
 > \dv Uz=A\tau_b^n\Big(1-\frac zH\Big)^n \Longrightarrow U(z)=U_s^{\rm(def)}\Big[1-\Big(1-\frac zH\Big)^{n+1}\Big],\qquad U_s^{\rm(def)}=\frac{A\tau_b^nH}{n+1}.
-> $$
->
->
-> For $n=3$ expanding $\big[1-(1-\zeta)^4\big]$ with $\zeta=z/H$ gives the polynomial on the slide,
+> $$ For $n=3$ expanding $\big[1-(1-\zeta)^4\big]$ with $\zeta=z/H$ gives the polynomial on the slide,
 >
 >
 > $$
 > U(z)=A(\rho_ig\sin\theta)^3\Big[H^3z-\tfrac32H^2z^2+Hz^3-\tfrac14z^4\Big],\qquad U(H)=\tfrac14A(\rho_ig\sin\theta)^3H^4 .
 > $$
 >
+> **4.** Discharge per unit width: $q=\int_0^HU \mathrm{d} z=\dfrac{A\tau_b^nH^2}{n+2}=\dfrac{A}{5}(\rho_ig\sin\theta)^3H^5$ for $n=3$.
 >
-> Discharge per unit width: $q=\int_0^HU \mathrm{d} z=\dfrac{A\tau_b^nH^2}{n+2}=\dfrac{A}{5}(\rho_ig\sin\theta)^3H^5$ for $n=3$. For $n=1$, $A=1/\mu$ this reduces to the Newtonian result. **Consequences**: (i) the effective viscosity $\mu_\mathrm{eff}=1/(A\tau^{n-1})$ *decreases* as stress increases: near the surface, where $\tau\to0$, the ice is a stiff plug; the deformation is concentrated near the bed (figure); (ii) $U_s\propto H^{n+1}\sin^n\theta$: doubling the thickness raises the speed $16\times$ for $n=3$ (against $4\times$ for Newtonian). *Numbers*: $H=200$ m, $\theta=3^\circ$: $\tau_b=917\times9.8\times0.0523\times200=94$ kPa; $U_s=\tfrac14(2.4\times10^{-24})(470)^3(200)^4=1.0\times10^{-7}$ m s$^{-1}=3$ m yr$^{-1}$; the effective viscosity at $\tau_b=10^5$ Pa is $1/(2.4\times10^{-24}\times10^{10})=4\times10^{13}$ Pa s. Since ice cannot support a shear stress $\gtrsim0.1$ MPa (flow rate becomes huge), $\tau_b\approx50$–$150$ kPa: glaciers adjust their thickness so that $H\approx\tau_b/(\rho_ig\sin\theta)$: $H\approx222$ m for $\theta=3^\circ$, $\tau_b=100$ kPa. For the worked glacier above ($q=9\times10^3$ m$^2$yr$^{-1}=2.9\times10^{-4}$ m$^2$s$^{-1}$, $\theta=5^\circ$): $H=(5q/[A(\rho_ig\sin\theta)^3])^{1/5}\approx260$ m, i.e. the ice discharge fixes the thickness.
+> **5.** For $n=1$, $A=1/\mu$ this reduces to the Newtonian result. **Consequences**: (i) the effective viscosity $\mu_\mathrm{eff}=1/(A\tau^{n-1})$ *decreases* as stress increases: near the surface, where $\tau\to0$, the ice is a stiff plug; the deformation is concentrated near the bed (figure); (ii) $U_s\propto H^{n+1}\sin^n\theta$: doubling the thickness raises the speed $16\times$ for $n=3$ (against $4\times$ for Newtonian). *Numbers*: $H=200$ m, $\theta=3^\circ$: $\tau_b=917\times9.8\times0.0523\times200=94$ kPa; $U_s=\tfrac14(2.4\times10^{-24})(470)^3(200)^4=1.0\times10^{-7}$ m s$^{-1}=3$ m yr$^{-1}$; the effective viscosity at $\tau_b=10^5$ Pa is $1/(2.4\times10^{-24}\times10^{10})=4\times10^{13}$ Pa s.
+>
+> **6.** Since ice cannot support a shear stress $\gtrsim0.1$ MPa (flow rate becomes huge), $\tau_b\approx50$–$150$ kPa: glaciers adjust their thickness so that $H\approx\tau_b/(\rho_ig\sin\theta)$: $H\approx222$ m for $\theta=3^\circ$, $\tau_b=100$ kPa.
+>
+> **7.** For the worked glacier above ($q=9\times10^3$ m$^2$yr$^{-1}=2.9\times10^{-4}$ m$^2$s$^{-1}$, $\theta=5^\circ$): $H=(5q/[A(\rho_ig\sin\theta)^3])^{1/5}\approx260$ m, i.e. the ice discharge fixes the thickness.
 
 
 ![[ls_fig31.png]]
@@ -177,7 +181,7 @@ Slide 144: ice flows by *viscous deformation plus sliding at the bed*. It differ
 *Newtonian versus power-law flow.*
 
 <!-- ls-depth:LS14:1 -->
-> [!derivation] 🔵 Extra (computed): how steeply the speed depends on thickness, and the plastic limit $n\to\infty$ of slide 7 (LS19)
+> [!derivation] Derivation · 🔵 Extra (computed): how steeply the speed depends on thickness, and the plastic limit $n\to\infty$ of slide 7 (LS19)
 > **Glen speeds.** A warning about conventions first. The slide writes Glen's law as $\mathrm dU/\mathrm dz=A\tau^n$, which gives $U_s=\tfrac A4(\rho_ig\sin\alpha)^3H^4$ (box above). Glaciologists write it as $\dot\varepsilon_{xz}=\tfrac12\,\mathrm dU/\mathrm dz=A\tau^n$, which doubles every speed for the same $A$. The table below uses the glaciological convention, so its numbers are twice what the slide's form would give. For $n=3$ and $A=2.4\times10^{-24}\ \mathrm{Pa^{-3}s^{-1}}$ the *surface* speed from deformation alone is then $U_s=\tfrac A2(\rho_ig\sin\alpha)^3H^4$ (from $u(z)=\tfrac{2A}{n+1}(\rho g\sin\alpha)^n[H^{n+1}-(H-z)^{n+1}]$ at $z=H$). At a $5^\circ$ surface slope (`scripts/ls_depth_numbers.py`):
 > | $H$ | basal shear stress $\rho gH\sin\alpha$ | $U_s$ |
 > |---|---|---|
@@ -217,29 +221,45 @@ Slide 144: ice flows by *viscous deformation plus sliding at the bed*. It differ
 > [!syllabus] Scope
 > 🟡 **Extra · book** (A&A, PDF = printed + 18): the plastic ice-sheet profile ([[geomorphology-the-mechanics-and-chemistry-of-landscapes-9780521519786-0521519780_compress.pdf#page=252|printed pp.234–235]]) and Hallet's abrasion law ([[geomorphology-the-mechanics-and-chemistry-of-landscapes-9780521519786-0521519780_compress.pdf#page=264|printed pp.246–248]]). 🔵 **Extra · beyond:** the Vialov (Glen-law) profile and its plastic limit, with every number in `scripts/ls_rigour_numbers.py`.
 
-> [!derivation] 🟡 Extra · book: why ice sheets are steepest at the edge (the plastic profile)
-> (The plastic profile is also derived in the depth layer above; it is repeated here with A&A's numbers because the Glen-law generalisation below needs the same notation.) To first order ice behaves as a **perfectly plastic** body: no deformation below a yield stress $C\approx1$ bar $=10^{5}$ Pa, free flow above it. The basal shear stress of a slab of thickness $H$ and surface slope $dH/dx$ is $\tau_b=\rho_igH\,dH/dx$, and the ice sheet thins itself wherever $\tau_b>C$, so it keeps $\tau_b=C$ everywhere (A&A eq. 8.25):
+> [!derivation] Derivation · 🟡 Extra · book: why ice sheets are steepest at the edge (the plastic profile)
+> **1.** (The plastic profile is also derived in the depth layer above; it is repeated here with A&A's numbers because the Glen-law generalisation below needs the same notation.) To first order ice behaves as a **perfectly plastic** body: no deformation below a yield stress $C\approx1$ bar $=10^{5}$ Pa, free flow above it.
+>
+> **2.** The basal shear stress of a slab of thickness $H$ and surface slope $dH/dx$ is $\tau_b=\rho_igH\,dH/dx$, and the ice sheet thins itself wherever $\tau_b>C$, so it keeps $\tau_b=C$ everywhere (A&A eq. 8.25):
 >
 > $$\rho_igH\frac{dH}{dx}=C\ \Longrightarrow\ H\,dH=\frac C{\rho_ig}\,dx\ \Longrightarrow\ \boxed{H=\sqrt{\frac{2C}{\rho_ig}\,x}}\qquad(x\text{ from the margin}),$$
 >
-> a **parabola**. With $\rho_i=917$ kg/m³: $2C/\rho_ig=22.2$ m, so $H=\sqrt{22.2\ \text{m}\times x}$: **1.5 km at 100 km, 3.0 km at 400 km (Greenland's half-width and thickness), 4.1 km at 750 km**. The surface slope $dH/dx=C/\rho_igH$ is $0.11$ ($6.3^\circ$) where the ice is 100 m thick, $0.011$ ($0.6^\circ$) at 1 km and $0.004$ at 3 km: **steep margins, nearly flat centres**. Fitting the profile to a measured ice sheet gives the yield strength; with it, the *thickness of a vanished ice sheet* follows from the outline of its terminal moraines (reconstruction). The simple model overestimates large ice sheets (it gives 5.8 km at 1500 km; modelled Laurentide thicknesses are lower, `[verify]`) because it ignores accumulation, temperature and sliding over a deformable bed (A&A p.235).
+> a **parabola**.
+>
+> **3.** With $\rho_i=917$ kg/m³: $2C/\rho_ig=22.2$ m, so $H=\sqrt{22.2\ \text{m}\times x}$: **1.5 km at 100 km, 3.0 km at 400 km (Greenland's half-width and thickness), 4.1 km at 750 km**.
+>
+> **4.** The surface slope $dH/dx=C/\rho_igH$ is $0.11$ ($6.3^\circ$) where the ice is 100 m thick, $0.011$ ($0.6^\circ$) at 1 km and $0.004$ at 3 km: **steep margins, nearly flat centres**. Fitting the profile to a measured ice sheet gives the yield strength; with it, the *thickness of a vanished ice sheet* follows from the outline of its terminal moraines (reconstruction).
+>
+> **5.** The simple model overestimates large ice sheets (it gives 5.8 km at 1500 km; modelled Laurentide thicknesses are lower, `[verify]`) because it ignores accumulation, temperature and sliding over a deformable bed (A&A p.235).
 
-> [!derivation] 🔵 Extra · beyond (flux balance checked numerically): the same profile from Glen's law
-> Replace the plastic law by Glen's: for a flat bed the ice flux per unit width is $q=\Gamma H^{n+2}|H'|^{n}$ with $\Gamma=2A(\rho_ig)^n/(n+2)$ (integrate the deformation velocity of LS14 §"Glen speeds" over the depth). With uniform accumulation $a$, steady state requires $q=ax$ ($x$ from the divide). Separate variables: $-H^{(n+2)/n}H'=(ax/\Gamma)^{1/n}$; integrate from $x$ to the margin $L$ (where $H=0$):
+> [!derivation] Derivation · 🔵 Extra · beyond (flux balance checked numerically): the same profile from Glen's law
+> **1.** Replace the plastic law by Glen's: for a flat bed the ice flux per unit width is $q=\Gamma H^{n+2}|H'|^{n}$ with $\Gamma=2A(\rho_ig)^n/(n+2)$ (integrate the deformation velocity of LS14 §"Glen speeds" over the depth).
+>
+> **2.** With uniform accumulation $a$, steady state requires $q=ax$ ($x$ from the divide). Separate variables: $-H^{(n+2)/n}H'=(ax/\Gamma)^{1/n}$; integrate from $x$ to the margin $L$ (where $H=0$):
 >
 > $$\boxed{H^{\frac{2n+2}{n}}=H_0^{\frac{2n+2}{n}}\Big[1-\Big(\frac xL\Big)^{\frac{n+1}n}\Big]},\qquad H_0=\Big[2\Big(\frac a\Gamma\Big)^{1/n}L^{\frac{n+1}n}\Big]^{\frac n{2n+2}}\propto L^{1/2}.$$
 >
-> (Vialov 1958.) Three results. **(i)** $H_0\propto\sqrt L$ for *every* $n$: the thickness of an ice sheet scales as the square root of its half-width, the same law as the plastic parabola. **(ii)** The plastic profile is the $n\to\infty$ limit: $(2n+2)/n\to2$ and $(n+1)/n\to1$ give $H=H_0\sqrt{1-x/L}$; at $x/L=0.5$ the thickness ratio is $0.827,\ 0.788,\ 0.752,\ 0.717$ for $n=3,\ 5,\ 10,\ 50$ against $0.707$ for the plastic limit (numerical check: the profile's flux residual is $10^{-5}$). **(iii)** *Numbers* ($n=3$, $A=10^{-24}$ Pa$^{-3}$s$^{-1}$, $a=0.3$ m/yr, $L=800$ km): $H_0=4.25$ km; halving the half-width to 400 km gives $3.0$ km and to 200 km $2.1$ km. The constant parameters are illustrative; the *shape* and the $\sqrt L$ scaling are not.
+> (Vialov 1958.) Three results. **(i)** $H_0\propto\sqrt L$ for *every* $n$: the thickness of an ice sheet scales as the square root of its half-width, the same law as the plastic parabola. **(ii)** The plastic profile is the $n\to\infty$ limit: $(2n+2)/n\to2$ and $(n+1)/n\to1$ give $H=H_0\sqrt{1-x/L}$; at $x/L=0.5$ the thickness ratio is $0.827,\ 0.788,\ 0.752,\ 0.717$ for $n=3,\ 5,\ 10,\ 50$ against $0.707$ for the plastic limit (numerical check: the profile's flux residual is $10^{-5}$). **(iii)** *Numbers* ($n=3$, $A=10^{-24}$ Pa$^{-3}$s$^{-1}$, $a=0.3$ m/yr, $L=800$ km): $H_0=4.25$ km; halving the half-width to 400 km gives $3.0$ km and to 200 km $2.1$ km.
+>
+> **3.** The constant parameters are illustrative; the *shape* and the $\sqrt L$ scaling are not.
 
 > [!example] 🧮 Effective viscosity of ice
 > Glen's law $\dot\varepsilon=A\tau^3$ is a *shear-thinning* fluid with effective viscosity $\eta=\tau/2\dot\varepsilon=1/(2A\tau^{n-1})$: for $A=2.4\times10^{-24}$ Pa$^{-3}$s$^{-1}$, $\eta=8.3\times10^{13}$, $2.1\times10^{13}$ and $5.2\times10^{12}$ Pa s at $\tau=50,\ 100,\ 200$ kPa, about $10^{16}$ times water: a glacier is a fluid, but a very viscous one, and the viscosity drops fourfold when the stress doubles.
 
-> [!derivation] 🟡 Extra · book: Hallet's law, abrasion $\propto U_{slide}^2$
-> Rock fragments frozen into the sole of the glacier gouge striations in the bed. The abrasion rate is the number of indenters per unit area $\mathcal C$ times the cross-section $A_s$ of the groove each carves times the speed $U_c$ at which it lengthens (A&A eq. 8.29): $\dot\varepsilon=\mathcal C\,A_s\,U_c$, with $U_c\propto U_{slide}$. The groove depth increases with the contact force, and Hallet argued that this force is the **viscous drag of ice flowing past the clast** (not the weight of the overlying ice, which the ice, a fluid, does not transmit as a point load): in slow viscous flow $F_d\propto\eta D\,U_{rel}$ (Stokes, $3\pi\eta DU_{rel}$) with $U_{rel}$ a fraction of $U_{slide}$ (the ice that disappears by melting on the stoss side of a bump has to flow around the rock). Then $A_s\propto F_d\propto U_{slide}$ and
+> [!derivation] Derivation · 🟡 Extra · book: Hallet's law, abrasion $\propto U_{slide}^2$
+> **1.** Rock fragments frozen into the sole of the glacier gouge striations in the bed.
 >
-> $$\boxed{\dot\varepsilon\propto U_{slide}^{2}}.$$
+> **2.** The abrasion rate is the number of indenters per unit area $\mathcal C$ times the cross-section $A_s$ of the groove each carves times the speed $U_c$ at which it lengthens (A&A eq. 8.29): $\dot\varepsilon=\mathcal C\,A_s\,U_c$, with $U_c\propto U_{slide}$.
 >
-> A glacier that slides **four times faster** abrades **sixteen times faster**: rates of 0.04, 1 and 16 (relative) at sliding speeds of 10, 50 and 200 m/yr. Together with the observation that sliding speed rises steeply with basal stress and water pressure, this makes valley glaciers highly nonlinear erosion machines concentrated where the ice is fast, i.e. near the equilibrium line, where ice flux peaks ([[LS14 Glaciers Mass Balance and Ice Flow]] mass-balance section), which is consistent with the position of cirques, over-deepenings and the U-shape of the long profile. A&A's Harbor model (Fig. 8.47) closes the loop: ice flow $\to$ sliding $\to$ erosion $\to$ valley shape $\to$ ice flow, and shows how a V-shaped valley evolves into a U in a time of order $10^{5}$ yr of glacial occupation (a statement of A&A's modelling result, `[verify]`).
+> **3.** The groove depth increases with the contact force, and Hallet argued that this force is the **viscous drag of ice flowing past the clast** (not the weight of the overlying ice, which the ice, a fluid, does not transmit as a point load): in slow viscous flow $F_d\propto\eta D\,U_{rel}$ (Stokes, $3\pi\eta DU_{rel}$) with $U_{rel}$ a fraction of $U_{slide}$ (the ice that disappears by melting on the stoss side of a bump has to flow around the rock).
+>
+> **4.** Then $A_s\propto F_d\propto U_{slide}$ and
+>
+> $$\boxed{\dot\varepsilon\propto U_{slide}^{2}}.$$ A glacier that slides **four times faster** abrades **sixteen times faster**: rates of 0.04, 1 and 16 (relative) at sliding speeds of 10, 50 and 200 m/yr. Together with the observation that sliding speed rises steeply with basal stress and water pressure, this makes valley glaciers highly nonlinear erosion machines concentrated where the ice is fast, i.e. near the equilibrium line, where ice flux peaks ([[LS14 Glaciers Mass Balance and Ice Flow]] mass-balance section), which is consistent with the position of cirques, over-deepenings and the U-shape of the long profile. A&A's Harbor model (Fig. 8.47) closes the loop: ice flow $\to$ sliding $\to$ erosion $\to$ valley shape $\to$ ice flow, and shows how a V-shaped valley evolves into a U in a time of order $10^{5}$ yr of glacial occupation (a statement of A&A's modelling result, `[verify]`).
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: Ice sheets and valley glaciers: profiles from flow and mass balance

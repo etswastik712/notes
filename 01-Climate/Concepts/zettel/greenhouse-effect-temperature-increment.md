@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Greenhouse Effect Temperature Increment
 
-The difference between the actual surface temperature of a planet and its effective planetary emission temperature, representing the net warming of the lower atmosphere produced by greenhouse gas trapping of longwave radiation.
+> [!result] Source note
+> The difference between the actual surface temperature of a planet and its effective planetary emission temperature, representing the net warming of the lower atmosphere produced by greenhouse gas trapping of longwave radiation.
 
 ## Links
 - needs:: [[zettel/planetary-emission-temperature]] — Requires the baseline planetary emission temperature to compute the thermal enhancement produced by greenhouse absorption

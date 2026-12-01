@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Quantum Expectation Value
 
-The ensemble average of measurement outcomes obtained by repeatedly preparing identical copies of a state and measuring an observable. Computed as an eigenvalue sum weighted by Born probabilities, or as an inner product sandwich integral over coordinate space.
+> [!result] Source note
+> The ensemble average of measurement outcomes obtained by repeatedly preparing identical copies of a state and measuring an observable. Computed as an eigenvalue sum weighted by Born probabilities, or as an inner product sandwich integral over coordinate space.
 
 $$\langle A \rangle = \sum_a |c_a|^2 a$$
 

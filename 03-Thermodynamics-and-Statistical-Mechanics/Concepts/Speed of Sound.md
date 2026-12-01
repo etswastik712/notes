@@ -19,11 +19,11 @@ tags: [subject/thermo, type/concept, extra/book, extra/beyond, src/lecture-notes
 > [!syllabus] In the syllabus vs extra
 > 🟡 **extra · book:** Zemansky §5.7 ([[Heat and thermodynamics an intermediate textbook (Mark Waldo Zemansky Richard Dittman) (z-library.sk, 1lib.sk, z-lib.sk).pdf#page=141|PDF p.141]]). · 🔵 **extra · beyond:** numbers.
 
+> [!definition] Definition
+> $c=\sqrt{K_S/\rho}=\sqrt{\gamma P/\rho}=\sqrt{\gamma RT/M}$ with the adiabatic bulk modulus $K_S=\gamma P$ (Laplace); Newton's isothermal $\sqrt{RT/M}$ is a factor $\sqrt\gamma$ too small.
+
 > [!intuition] In one picture
 > Sound oscillations are too fast for heat to equalise, so the gas stiffens adiabatically.
-
-> [!key] Definition
-> $c=\sqrt{K_S/\rho}=\sqrt{\gamma P/\rho}=\sqrt{\gamma RT/M}$ with the adiabatic bulk modulus $K_S=\gamma P$ (Laplace); Newton's isothermal $\sqrt{RT/M}$ is a factor $\sqrt\gamma$ too small.
 
 ## Numbers
 Air $331.3$ m s$^{-1}$ at 0 °C, $343.2$ at 20 °C ($\propto\sqrt T$, independent of $P$); helium at 20 °C $1007$ m s$^{-1}$; CO$_2$ $\approx268$ m s$^{-1}$. $c=1/\sqrt{\rho\kappa_S}$ with $\kappa_S=\kappa_T/\gamma$.

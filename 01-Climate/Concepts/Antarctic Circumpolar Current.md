@@ -16,11 +16,11 @@ tags: [subject/climate, type/concept, taught, extra/book, src/neena, src/book, s
 > 🟢 **taught:** Neena Lecture 24, p. 19 (2025).
 > 🟡 **extra · book:** Hartmann pp. 227–231 (Joy optional).
 
+> [!definition] Definition
+> West to east at <20 cm/s, 2000–4000 m deep, up to 2000 km wide, ≈40–60°S; separates the cold Southern Ocean from the Atlantic, Pacific, Indian; the Southern Ocean is where deep water returns to the surface, with vigorous ≈100 km eddies.
+
 > [!intuition] In one picture
 > The only current that circles the globe, driven by the southern westerlies.
-
-> [!key] Definition
-> West to east at <20 cm/s, 2000–4000 m deep, up to 2000 km wide, ≈40–60°S; separates the cold Southern Ocean from the Atlantic, Pacific, Indian; the Southern Ocean is where deep water returns to the surface, with vigorous ≈100 km eddies.
 
 Hartmann: Southern Ocean warming lags the globe.
 

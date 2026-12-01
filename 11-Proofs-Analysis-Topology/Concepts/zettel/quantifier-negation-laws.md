@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Quantifier Negation Laws
 
-Rules for negating quantified statements and implications by interchanging universal and existential quantifiers and replacing implications with conjunctions.
+> [!result] Source note
+> Rules for negating quantified statements and implications by interchanging universal and existential quantifiers and replacing implications with conjunctions.
 
 $$\neg (\forall x, p(x)) \sim \exists x, \neg p(x)$$
 

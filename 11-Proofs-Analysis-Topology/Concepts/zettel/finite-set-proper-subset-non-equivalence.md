@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Finite Set Proper Subset Non-Equivalence
 
-A finite set cannot be placed into bijection with any of its proper subsets, establishing that infinite sets are precisely those that violate this property.
+> [!result] Source note
+> A finite set cannot be placed into bijection with any of its proper subsets, establishing that infinite sets are precisely those that violate this property.
 
 $$N_j \sim A \sim B \sim N_k \text{ with } j < k$$
 

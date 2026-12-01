@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Shallow Well Bound State Existence
 
-The property that a one-dimensional symmetric square well, no matter how shallow or narrow, always possesses at least one even bound state, whereas it may possess no odd bound states.
+> [!definition] Definition
+> The property that a one-dimensional symmetric square well, no matter how shallow or narrow, always possesses at least one even bound state, whereas it may possess no odd bound states.
 
 ## Links
 

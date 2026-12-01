@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Silicate Weathering Feedback
 
-A negative feedback on geological timescales where vegetation and soil microbes accelerate chemical weathering of silicate minerals, consuming atmospheric carbon dioxide and moderating the long-term greenhouse effect.
+> [!result] Source note
+> A negative feedback on geological timescales where vegetation and soil microbes accelerate chemical weathering of silicate minerals, consuming atmospheric carbon dioxide and moderating the long-term greenhouse effect.
 
 ## Links
 - used-in:: [[zettel/simple-greenhouse-model]] — Silicate weathering draws down atmospheric greenhouse gases over geological intervals to adjust radiative equilibrium

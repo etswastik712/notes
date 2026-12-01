@@ -61,6 +61,14 @@ Write `depth` separately from `scope`. QFT I, QFT II, GR I, GR II, NPP I, Advanc
 
 ## 2. Note types and layout
 
+### Mathematics-book structure for subject notes
+
+Introduce the objects and notation in a **Definition** before using them. Use **Axiom** for a premise of a mathematical system, **Postulate** for an adopted physical principle, **Model** for an idealisation and **Observation** for evidence. A theorem or proposition states its hypotheses and conclusion together. An empirical pattern belongs with the evidence and the conditions of measurement.
+
+Keep the argument where the result is first needed. In a proof or derivation, give each numbered step one job. Say which definition, law or previous step licenses the move, write the intermediate expression, and explain its physical or logical meaning. In a limiting argument specify what stays fixed. End with a test, such as checking units, reversing a sign, removing a hypothesis or evaluating a simple case. Use a worked example when a reader needs to see how the argument operates on a concrete input.
+
+Use a visible proof for the main reading route. Collapsed solutions suit independent exercises. State an imported advanced result and its assumptions, link to the in-vault proof when there is one, and mark the precise boundary when a proof is out of scope. Retain instructor and source chips locally so an original explanation never becomes evidence that an instructor taught it.
+
 ### Chapter (`type/chapter`)
 Numbered `CLnn Title` (`EEnn`, `QMnn`, `THnn`, `PRnn` probability, `PAnn` proofs/analysis/topology for other subjects). Sequential, self-contained, redundancy between lectures removed. Full anatomy in §7; copy [[Chapter Template]].
 ```

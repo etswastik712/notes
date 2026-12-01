@@ -113,12 +113,14 @@ The surface layer heats according to the flux divergence in it (Webster Eq. [1])
 $$\frac{\mathrm dT}{\mathrm dt}=-\frac{1}{\rho c_p}\frac{\mathrm dF}{\mathrm dz}\approx\frac{F_{z=0}}{\rho c_p\,\Delta z},$$
 with the surface flux $F_{z=0}=I_{\rm net}-H_s-H_e$ (net radiation minus sensible and latent heat loss; Eqs. [2]–[3]). Two factors make land respond more: the **specific heat** is lower (dry land ≈ 1300 vs 4218 J kg⁻¹ K⁻¹ for water: a factor ≈ 3–4), and above all the **active depth** $\Delta z$ is tiny: the soil is opaque and conducts heat slowly, so the seasonal signal reaches only about **1 m**, whereas sunlight penetrates the ocean to an e-folding depth of ≈ 10 m and wind mixing spreads the heat deeper. Dry land even has the higher albedo (20–40 % vs ≈ 10 %), so it absorbs *less* sunlight, yet it still warms faster: the small heat capacity of a shallow layer wins. (Halley, 1686, was the first to propose this differential heating of land and sea as the cause of monsoons.)
 
-> [!derivation]- Seasonal response of a slab (periodic steady state)
-> Let $T$ be the departure from the annual mean, $C=\rho c_p\Delta z$ the heat capacity per unit area, $\lambda=4\varepsilon\sigma T_0^3\approx3.3$ W m⁻² K⁻¹ the linearised loss ([[Planck Sensitivity]], with $\varepsilon=0.6$, $T_0=289$ K) and $F_0\cos\omega(t-t_s)$ the seasonal forcing (maximum at the solstice $t_s$):
+> [!derivation]- Derivation · Seasonal response of a slab (periodic steady state)
+> **1.** Let $T$ be the departure from the annual mean, $C=\rho c_p\Delta z$ the heat capacity per unit area, $\lambda=4\varepsilon\sigma T_0^3\approx3.3$ W m⁻² K⁻¹ the linearised loss ([[Planck Sensitivity]], with $\varepsilon=0.6$, $T_0=289$ K) and $F_0\cos\omega(t-t_s)$ the seasonal forcing (maximum at the solstice $t_s$):
 > $$C\frac{\mathrm dT}{\mathrm dt}=F_0\cos\omega(t-t_s)-\lambda T.$$
 > Write $T=\mathrm{Re}\,[\hat T e^{i\omega(t-t_s)}]$: $i\omega C\hat T=F_0-\lambda\hat T$, so
 > $$\hat T=\frac{F_0}{\lambda+i\omega C},\qquad |\hat T|=\frac{F_0}{\sqrt{\lambda^2+(\omega C)^2}},\qquad\text{lag }\varphi/\omega,\ \ \varphi=\arctan\frac{\omega C}{\lambda}.$$
-> For $\omega C\gg\lambda$ the lag tends to a **quarter period** and the amplitude to $F_0/\omega C$ (Webster's "lagging by a quarter period"); for $\omega C\ll\lambda$ the slab follows the forcing at once with amplitude $F_0/\lambda$. The time constant is $\tau=C/\lambda$ ([[Relaxation Time]], [[CL03 Radiation and Planetary Energy Balance]]).
+> For $\omega C\gg\lambda$ the lag tends to a **quarter period** and the amplitude to $F_0/\omega C$ (Webster's "lagging by a quarter period"); for $\omega C\ll\lambda$ the slab follows the forcing at once with amplitude $F_0/\lambda$.
+>
+> **2.** The time constant is $\tau=C/\lambda$ ([[Relaxation Time]], [[CL03 Radiation and Planetary Energy Balance]]).
 
 | layer | $C$ (J m⁻² K⁻¹) | $\tau=C/\lambda$ | amplitude for $F_0=50$ W m⁻² | lag |
 |---|---|---|---|---|
@@ -138,15 +140,16 @@ with the surface flux $F_{z=0}=I_{\rm net}-H_s-H_e$ (net radiation minus sensibl
 ### 3.2 A warm column is a tall column: high pressure aloft, low pressure below
 <span class="scope-taught">taught</span> *the sketch of warm and cold air columns with H and L, 22 Oct p35* · <span class="scope-extra-book">extra · book</span> *Webster & Fasullo p.154, Eqs. [4]–[6]* · <span class="scope-extra-beyond">extra · beyond</span> *numbers*
 
-**Hydrostatic balance** plus the ideal gas law (CL05, CL06) give $\partial p/\partial z=-\rho g=-pg/RT$, i.e. Webster's Eq. [4]
-
-$$\frac{\partial\ln p}{\partial z}=-\frac{g}{RT}.$$
-
-The rate at which pressure falls with height is **inversely proportional to the column temperature**: in warm air pressure falls more slowly. Integrate from the surface to $z_1$ for a mean column temperature $\bar T$: $p(z_1)=p(0)\,e^{-gz_1/R\bar T}$ ([[CL06 Hydrostatic Balance and Vertical Structure]]; the scale height $H=R\bar T/g$ is 7.76 km for 265 K and 8.05 km for 275 K: the warm column is 4 % "taller"). The difference between the warm (land, $T_w$) and cold (ocean, $T_c$) columns at height $z_1$ is Webster's Eq. [5]
-
-$$\boxed{\Delta\ln p(z_1)=\frac{g\,z_1}{R}\Big(\frac{1}{T_c}-\frac{1}{T_w}\Big)+\Delta\ln p(0)}\tag{CL15.1}$$
-
-where $\Delta$ means (warm column) − (cold column) on a **constant-height** surface. If the surface pressures are equal, $\Delta\ln p(0)=0$, and for $T_w>T_c$ the warm column has the **higher pressure at every height above the ground**.
+> [!derivation] Derivation · A warm column is a tall column: high pressure aloft, low pressure below
+> **1.** **Hydrostatic balance** plus the ideal gas law (CL05, CL06) give $\partial p/\partial z=-\rho g=-pg/RT$, i.e. Webster's Eq. [4]
+>
+> $$\frac{\partial\ln p}{\partial z}=-\frac{g}{RT}.$$
+>
+> **2.** The rate at which pressure falls with height is **inversely proportional to the column temperature**: in warm air pressure falls more slowly. Integrate from the surface to $z_1$ for a mean column temperature $\bar T$: $p(z_1)=p(0)\,e^{-gz_1/R\bar T}$ ([[CL06 Hydrostatic Balance and Vertical Structure]]; the scale height $H=R\bar T/g$ is 7.76 km for 265 K and 8.05 km for 275 K: the warm column is 4 % "taller"). The difference between the warm (land, $T_w$) and cold (ocean, $T_c$) columns at height $z_1$ is Webster's Eq. [5]
+>
+> $$\boxed{\Delta\ln p(z_1)=\frac{g\,z_1}{R}\Big(\frac{1}{T_c}-\frac{1}{T_w}\Big)+\Delta\ln p(0)}\tag{CL15.1}$$
+>
+> where $\Delta$ means (warm column) − (cold column) on a **constant-height** surface. If the surface pressures are equal, $\Delta\ln p(0)=0$, and for $T_w>T_c$ the warm column has the **higher pressure at every height above the ground**.
 
 ![[fig_cl15_columns.png|880]]
 *Figure CL15.3. Left: two columns with equal surface pressure, 265 K and 275 K. Middle: pressure difference vs height for ΔT = 3, 6, 10 K (maximum 4.1, 8.2, 13.6 hPa at about 8 km). Right: the height above which the gradient is reversed when the warm column has a surface low (Eq. CL15.2). Script `fig_cl15_columns.py`.*
@@ -333,7 +336,7 @@ Three features of the monsoon are the signature of a **threshold system** ([[Bis
 9. **Conceptual.** Explain why the South Asian monsoon rain falls at 20–30° N while the oceanic ITCZ is at 5–10° N.
 10. **Conceptual.** Why does the monsoon south-westerly in the Northern Hemisphere start as a south-easterly in the Southern Hemisphere? Use the sign of $f$.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. Sea breeze: $f=7.29\times10^{-5}$, $\mathrm{Ro}=5/(7.29\times10^{-5}\times3\times10^{4})=2.3$ (rotation weak: the flow follows the pressure gradient). Monsoon: $f=3.78\times10^{-5}$, $\mathrm{Ro}=10/(3.78\times10^{-5}\times3\times10^{6})=0.088$ (rotation dominates the large scale).
 > 2. $\Delta\ln p=341.8\times(1/265-1/275)=0.0469$; $p_c=275.4$ hPa, $p_w=288.7$ hPa: **13.2 hPa higher in the warm column**.
 > 3. $\Delta\ln p(0)=\ln(985/1000)=-0.01511$; $1/265-1/273=1.106\times10^{-4}$; $z^*=287\times0.01511/(9.81\times1.106\times10^{-4})=4.0$ km. For 10 hPa, $z^*=5.5$ km needs $1/T_c-1/T_w=287\times0.01005/(9.81\times5500)=5.35\times10^{-5}$, so $1/T_w=3.7736\times10^{-3}-5.35\times10^{-5}$, $T_w=268.8$ K: $\Delta T=3.8$ K.

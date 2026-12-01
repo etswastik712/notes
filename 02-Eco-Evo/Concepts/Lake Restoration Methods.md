@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the three tables (physical, chemical, biological) of Søndergaard et al. (2012), pp. 455-458, mandatory reading ([[06_04-Sep-2026_Biotic-Abiotic Interactions.pdf#page=22|slide 22]])
 
+> [!definition] Definition
+> **Physical:** sediment dredging, dilution/flushing, water-level manipulation, hypolimnetic withdrawal. **Chemical:** hypolimnetic oxygenation, phosphorus inactivation (aluminium, iron, calcium salts). **Biological:** removal of zooplankton-eating fish, stocking predatory fish, introducing mussels (zebra mussel *Dreissena polymorpha*, itself invasive). Each method comes with limits stated on the slides (cost, disposal, aluminium toxicity, timing, permanence).
+
 > [!intuition] In one picture
 > Cut the supply, remove what is already in the mud, or rearrange the living community.
-
-> [!key] Definition
-> **Physical:** sediment dredging, dilution/flushing, water-level manipulation, hypolimnetic withdrawal. **Chemical:** hypolimnetic oxygenation, phosphorus inactivation (aluminium, iron, calcium salts). **Biological:** removal of zooplankton-eating fish, stocking predatory fish, introducing mussels (zebra mussel *Dreissena polymorpha*, itself invasive). Each method comes with limits stated on the slides (cost, disposal, aluminium toxicity, timing, permanence).
 
 ## A decision logic over the three tables
 Methods target one of three things: the **external load** (sewage diversion, treatment; Lake Washington, Lake Constance: the reading's "best method is prevention of nutrient addition"), the **internal load** (dredging, hypolimnetic oxygenation or withdrawal, phosphorus inactivation) and the **food web** (fish removal, predator stocking, mussels).

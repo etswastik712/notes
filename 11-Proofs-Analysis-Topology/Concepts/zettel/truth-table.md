@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Truth Table
 
-A tabular computation method used to list all possible truth valuations of elementary mathematical statements and evaluate the resulting truth value of compound propositions.
+> [!result] Source note
+> A tabular computation method used to list all possible truth valuations of elementary mathematical statements and evaluate the resulting truth value of compound propositions.
 
 ## Links
 - used-in:: [[zettel/logical-equivalence]] — Truth tables provide the method to evaluate and verify logical equivalences across all combinations of truth values

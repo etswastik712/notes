@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, taught, extra/beyond, src/lecture-notes, status
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[PH2113_Lecture6-7.pdf#page=5|L7 §13]] (statement). · 🔵 **extra · beyond:** the full derivation and complex-potential remark.
 
+> [!definition] Definition
+> With $P=|\psi|^2$: $\partial_tP+\partial_xj=0$ where $j=\dfrac{\hbar}{2mi}\big(\psi^*\psi'-\psi\psi^{*\prime}\big)$. Hence $\frac{\mathrm d}{\mathrm dt}\int|\psi|^2\mathrm dx=0$ for a real $V$.
+
 > [!intuition] In one picture
 > Probability behaves like a conserved fluid: if it leaves one region it flows into another.
-
-> [!key] Definition
-> With $P=|\psi|^2$: $\partial_tP+\partial_xj=0$ where $j=\dfrac{\hbar}{2mi}\big(\psi^*\psi'-\psi\psi^{*\prime}\big)$. Hence $\frac{\mathrm d}{\mathrm dt}\int|\psi|^2\mathrm dx=0$ for a real $V$.
 
 ## Derivation and examples
 $\partial_tP=\psi^*\partial_t\psi+\psi\,\partial_t\psi^*$; the $V$ terms cancel, leaving $\frac{i\hbar}{2m}(\psi^*\psi''-\psi\psi^{*\prime\prime})=-\partial_xj$.

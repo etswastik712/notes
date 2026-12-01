@@ -14,12 +14,12 @@ tags: [subject/thermo, type/concept, taught, extra/beyond, src/argha, src/suhas-
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** $F=\sigma T^4$ (Argha L3, Suhas) · 🔵 **extra:** derivation of $\sigma$, thermodynamic route
 
-> [!intuition] In one picture
-> Heat a body and it glows brighter *and* bluer. Peak height grows as $T^5$ and the width shrinks as $1/T$, so the total (area) grows as $T^4$: doubling $T$ gives 16× the power.
-
-> [!key] Statement
+> [!result] Statement
 > The total power per unit area emitted by a blackbody is $F=\sigma T^{4}$, with
 > $$\sigma=\frac{2\pi^{5}k_B^{4}}{15\,h^{3}c^{2}}=5.670\times10^{-8}\ \mathrm{W\,m^{-2}K^{-4}}.$$
+
+> [!intuition] In one picture
+> Heat a body and it glows brighter *and* bluer. Peak height grows as $T^5$ and the width shrinks as $1/T$, so the total (area) grows as $T^4$: doubling $T$ gives 16× the power.
 
 Examples: 316 W m⁻² at 273 K; 390 W m⁻² at 288 K; $6.3\times10^{7}$ W m⁻² at the Sun's surface (5772 K).
 

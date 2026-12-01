@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** $K$ as the population size at which $n_{t+1}=n_t$ in the Ricker model, and the statement that it does not change the qualitative dynamics ([[04_PopDyn_Chaos_18Aug_2026.pdf#page=24|slide 24]])
 
+> [!definition] Definition
+> **Carrying capacity** $K$ is the population size at which the realised growth rate is zero. It is a property of the environment *and* of the model, not a universal constant. In the [[Ricker Model]] it fixes the equilibrium but, unlike $r$, not the qualitative behaviour.
+
 > [!intuition] In one picture
 > The size at which the environment can just support a population: births exactly balance deaths.
-
-> [!key] Definition
-> **Carrying capacity** $K$ is the population size at which the realised growth rate is zero. It is a property of the environment *and* of the model, not a universal constant. In the [[Ricker Model]] it fixes the equilibrium but, unlike $r$, not the qualitative behaviour.
 
 ## Meaning, and where $K$ comes from
 $K$ is the density at which realised growth is zero; it is *not* a constant of nature. It is set by the resource supply and by how much each individual needs. In the consumer-resource model of [[EE04 Competition and Invasions]] the equilibrium is $N^*=y\,(R_{in}-R^*)$: yield $y$ times (supply minus the break-even level $R^*$), so $K$ rises with supply and falls as $R^*$ rises. For the chemostat toy of that chapter, $N^*_B=10-0.5=9.5$.

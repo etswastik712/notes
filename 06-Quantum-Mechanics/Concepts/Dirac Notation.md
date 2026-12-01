@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, taught, extra/beyond, src/lecture-notes, src/ow
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught (two-level kets and the dictionary):** [[PH2113_matrices_expectation_uncertainty.pdf|MX]] (state $|\psi\rangle=(a,b)^{\mathsf T}$, "wave mechanics dictionary"). · 🔵 **extra · beyond:** outer products, projectors and the number-basis usage.
 
+> [!definition] Definition
+> $|\psi\rangle\leftrightarrow\psi(x)$; $\langle\phi|\psi\rangle=\int\phi^*\psi\,\mathrm dx$; $\langle\psi|\hat A|\psi\rangle=\int\psi^*\hat A\psi\,\mathrm dx$; $\langle\phi|\psi\rangle^*=\langle\psi|\phi\rangle$; normalised: $\langle\psi|\psi\rangle=1$.
+
 > [!intuition] In one picture
 > A state is an arrow (ket) in a vector space, a bra is the matching row vector, and $\langle\phi|\psi\rangle$ is their dot product.
-
-> [!key] Definition
-> $|\psi\rangle\leftrightarrow\psi(x)$; $\langle\phi|\psi\rangle=\int\phi^*\psi\,\mathrm dx$; $\langle\psi|\hat A|\psi\rangle=\int\psi^*\hat A\psi\,\mathrm dx$; $\langle\phi|\psi\rangle^*=\langle\psi|\phi\rangle$; normalised: $\langle\psi|\psi\rangle=1$.
 
 ## Dictionary
 | Wave mechanics | Dirac |

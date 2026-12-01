@@ -11,7 +11,7 @@ tags: [subject/climate, type/concept, taught, extra/book, extra/beyond, src/suha
 
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
-> [!key] Summary
+> [!observation] Observation · Summary
 > In the annual and zonal mean the **temperature** falls with height and (in the troposphere) poleward: the annual-mean surface temperature is below 0 °C poleward of ≈ 60° and peaks near 27 °C just north of the equator; the pole-to-equator difference through the troposphere is ≈ 40 °C (M&P §5.1.4).
 
 - **Potential temperature** $\theta=T(p_0/p)^{R/c_p}$ (conserved in adiabatic motion): surfaces of constant $\theta$ (**isentropes**; $\mathrm d\theta=0\Rightarrow\mathrm dS=0$) slope **upward toward the pole** in the troposphere; $\theta$ (unlike $T$) **always increases with height**, reflecting the stability of the atmosphere to dry processes.

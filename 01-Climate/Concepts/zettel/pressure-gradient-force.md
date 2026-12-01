@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Pressure Gradient Force
 
-A net surface force per unit mass on a fluid parcel arising from spatial differences in pressure across its opposing boundary faces, directed toward lower pressure.
+> [!result] Source note
+> A net surface force per unit mass on a fluid parcel arising from spatial differences in pressure across its opposing boundary faces, directed toward lower pressure.
 
 $$\frac{F_x}{m} = -\frac{1}{\rho} \frac{\partial p}{\partial x}$$
 

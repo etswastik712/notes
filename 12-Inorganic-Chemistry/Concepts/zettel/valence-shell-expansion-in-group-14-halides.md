@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Valence Shell Expansion in Group 14 Halides
 
-A mechanism of Lewis acidity wherein central atoms such as silicon or tin expand their valence shell to accommodate incoming electron pairs, converting tetrahalides into hypervalent six-coordinate complexes.
+> [!result] Source note
+> A mechanism of Lewis acidity wherein central atoms such as silicon or tin expand their valence shell to accommodate incoming electron pairs, converting tetrahalides into hypervalent six-coordinate complexes.
 
 $$[\text{SiF}_6]^{2-}$$
 

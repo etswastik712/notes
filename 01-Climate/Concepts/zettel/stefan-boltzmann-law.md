@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Stefan-Boltzmann Law
 
-A physical law establishing that the total radiative energy flux emitted per unit surface area of a blackbody across all wavelengths is directly proportional to the fourth power of its absolute thermodynamic temperature.
+> [!result] Source note
+> A physical law establishing that the total radiative energy flux emitted per unit surface area of a blackbody across all wavelengths is directly proportional to the fourth power of its absolute thermodynamic temperature.
 
 $$E = \sigma T^4$$
 

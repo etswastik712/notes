@@ -61,7 +61,7 @@ flowchart LR
 > [!intuition] Why not "arrows"?
 > On a sphere, an arrow at $p$ pointing "outwards" is not tangent; and an arrow "tangent to the sphere" exists only because the sphere sits in $\mathbb R^3$. A manifold has no ambient space, so we must say what a direction *is* intrinsically. The answer: a direction is a way of **differentiating**: $f\mapsto\frac{d}{dt}f(p+tw)|_{t=0}$ in $\mathbb R^n$. Two properties characterise such rules, linearity and the product rule, and these make sense on any manifold.
 
-> [!key] Definition
+> [!definition] Definition
 > Let $M$ be a smooth manifold and $p\in M$. A **tangent vector** (a *derivation at $p$*) is a linear map $v:C^\infty(M)\to\mathbb R$ satisfying
 > $$v(fg)=f(p)\,v(g)+g(p)\,v(f)\qquad(f,g\in C^\infty(M)).$$
 > The set $T_pM$ of all of them is a real vector space, the **tangent space** of $M$ at $p$.
@@ -71,15 +71,20 @@ flowchart LR
 > [!key] Locality (HW2 Q1, Test 1 Q1)
 > If $f=g$ on a neighbourhood of $p$, then $vf=vg$ for every $v\in T_pM$. *Proof.* Put $u=f-g$ and take a bump function $\psi$ with $\psi(p)=1$, $\operatorname{supp}\psi\subseteq\{u=0\}$ ([[DM02 Smooth Maps and Partitions of Unity]] §2). Then $\psi u\equiv0$, so $0=v(\psi u)=\psi(p)vu+u(p)v\psi=vu$. $\square$ Hence $v$ depends only on the germ of $f$ at $p$, and for an open set $U\ni p$ one may regard $T_pU=T_pM$ (Lee Prop. 3.9).
 
-> [!key] $T_a\mathbb R^n$ has basis $\partial/\partial x^i|_a$ (Lee Prop. 3.2, Cor. 3.3)
+> [!proposition] $T_a\mathbb R^n$ has basis $\partial/\partial x^i|_a$ (Lee Prop. 3.2, Cor. 3.3)
 > The derivations $\dfrac{\partial}{\partial x^i}\Big|_a f=\dfrac{\partial f}{\partial x^i}(a)$, $i=1,\dots,n$, form a basis of $T_a\mathbb R^n$; every $v$ equals $\sum_iv(x^i)\,\partial/\partial x^i|_a$. In particular $\dim T_a\mathbb R^n=n$.
+
+> [!proof] Proof · $T_a\mathbb R^n$ has basis $\partial/\partial x^i|_a$ (Lee Prop. 3.2, Cor. 3.3)
+> **1.** Let $f\in C^\infty(\mathbb R^n)$ (by locality one may work on a convex neighbourhood). **Hadamard's lemma:** $f(x)=f(a)+\sum_i(x^i-a^i)g_i(x)$ with $g_i(x)=\int_0^1\partial_if(a+t(x-a))\,dt$ smooth and $g_i(a)=\partial_if(a)$ (fundamental theorem of calculus along the segment).
 >
-> *Proof.* Let $f\in C^\infty(\mathbb R^n)$ (by locality one may work on a convex neighbourhood). **Hadamard's lemma:** $f(x)=f(a)+\sum_i(x^i-a^i)g_i(x)$ with $g_i(x)=\int_0^1\partial_if(a+t(x-a))\,dt$ smooth and $g_i(a)=\partial_if(a)$ (fundamental theorem of calculus along the segment). Apply the derivation $v$: constants die, and for each product $(x^i-a^i)g_i$ the rule gives $v\big((x^i-a^i)g_i\big)=(a^i-a^i)v(g_i)+g_i(a)\,v(x^i-a^i)=\partial_if(a)\,v(x^i)$. Hence $vf=\sum_iv(x^i)\,\partial_if(a)$. So the $\partial_i|_a$ span; they are independent since $\partial_i|_a(x^j)=\delta_i^j$. $\square$
+> **2.** Apply the derivation $v$: constants die, and for each product $(x^i-a^i)g_i$ the rule gives $v\big((x^i-a^i)g_i\big)=(a^i-a^i)v(g_i)+g_i(a)\,v(x^i-a^i)=\partial_if(a)\,v(x^i)$.
+>
+> **3.** Hence $vf=\sum_iv(x^i)\,\partial_if(a)$. So the $\partial_i|_a$ span; they are independent since $\partial_i|_a(x^j)=\delta_i^j$. $\square$
 
 ## 2. The differential
 <span class="scope-taught">taught</span> *Source: HW2 Q4, HW3 Q1, Test 1 Q2* · <span class="scope-extra-book">extra · book</span> *Lee Prop. 3.6*
 
-> [!key] Definition
+> [!definition] Definition
 > For a smooth map $F:M\to N$ and $p\in M$, the **differential** (pushforward) is
 > $$dF_p:T_pM\to T_{F(p)}N,\qquad dF_p(v)(f)=v(f\circ F)\quad(f\in C^\infty(N)).$$
 > (Well defined: $f\mapsto v(f\circ F)$ is linear and satisfies the product rule at $F(p)$ since $(fg)\circ F=(f\circ F)(g\circ F)$.)
@@ -91,6 +96,17 @@ flowchart LR
 > For $F:\mathbb R^n\to\mathbb R^m$ the formula $dF_a(v)(f)=v(f\circ F)$, with $v=\partial_j|_a$, is the chain rule $\partial_j(f\circ F)=\sum_i\frac{\partial f}{\partial y^i}\frac{\partial F^i}{\partial x^j}$: so $dF_a(\partial_j|_a)=\sum_i\frac{\partial F^i}{\partial x^j}(a)\,\partial_{y^i}|_{F(a)}$, and $dF_a$ has the **Jacobian** as its matrix ([[PA13 The Derivative and the Inverse Function Theorem]] §1).
 
 **Dimension.** A chart $\varphi:U\to\widehat U\subseteq\mathbb R^n$ is a diffeomorphism onto an open set, so $d\varphi_p:T_pM=T_pU\to T_{\varphi(p)}\mathbb R^n$ is an isomorphism: **$\dim T_pM=n=\dim M$** (Lee Prop. 3.10).
+
+> [!example] Worked example · Derive the chain rule from a tangent vector acting on functions
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> A tangent vector $v$ at $p$ acts on a smooth scalar test function by taking its directional derivative. For a smooth $F$, define $(dF_pv)(h)=v(h\circ F)$.
+>
+> **1.** For composable smooth maps $F$ and $G$ take a test function $u$ on the final manifold. Compute $(d(G\circ F)_pv)(u)=v(u\circ G\circ F)$.
+>
+> **2.** By associativity of composition this equals $(dF_p v)(u\circ G)$, hence $(dG_{F(p)}dF_pv)(u)$. The two vectors agree on every test function, so they are equal.
+>
+> **3.** In coordinates the composition becomes multiplication of Jacobian matrices in that order. The point $F(p)$ matters because it specifies where the second derivative map is evaluated.
 
 ## 3. Computations in coordinates
 <span class="scope-taught">taught</span> *Source: post (computations in local coordinates, change of coordinates), HW2 Q3, Test 1 Q2–Q4* · <span class="scope-extra-book">extra · book</span> *Lee Prop. 3.15*
@@ -139,9 +155,15 @@ flowchart LR
 ## 5. Products, open sets, vector spaces
 <span class="scope-taught">taught</span> *Source: HW2 Q2(b)* · <span class="scope-extra-book">extra · book</span> *Lee Props. 3.9, 3.13, 3.14*
 
-> [!key] Tangent space of a product (HW2 Q2b; Lee Prop. 3.14)
+> [!proposition] Tangent space of a product (HW2 Q2b; Lee Prop. 3.14)
 > The map $\alpha:T_{(p,q)}(M\times N)\to T_pM\oplus T_qN$, $\alpha(v)=(d(\pi_1)_{(p,q)}v,\ d(\pi_2)_{(p,q)}v)$, is an **isomorphism**.
-> *Proof.* Take charts $(x^i)$ at $p$, $(y^j)$ at $q$, and the product chart $(x^i,y^j)$ on $M\times N$. The projection $\pi_1$ has representation $(x,y)\mapsto x$, so $d\pi_1(\partial/\partial x^i)=\partial/\partial x^i$ and $d\pi_1(\partial/\partial y^j)=0$; likewise for $\pi_2$. Thus $\alpha$ sends the basis $\{\partial_{x^i},\partial_{y^j}\}$ to the basis $\{(\partial_{x^i},0),(0,\partial_{y^j})\}$. $\square$
+
+> [!proof] Proof · Tangent space of a product (HW2 Q2b; Lee Prop. 3.14)
+> **1.** Take charts $(x^i)$ at $p$, $(y^j)$ at $q$, and the product chart $(x^i,y^j)$ on $M\times N$.
+>
+> **2.** The projection $\pi_1$ has representation $(x,y)\mapsto x$, so $d\pi_1(\partial/\partial x^i)=\partial/\partial x^i$ and $d\pi_1(\partial/\partial y^j)=0$; likewise for $\pi_2$.
+>
+> **3.** Thus $\alpha$ sends the basis $\{\partial_{x^i},\partial_{y^j}\}$ to the basis $\{(\partial_{x^i},0),(0,\partial_{y^j})\}$. $\square$
 
 This identification is used everywhere a **product** appears, for instance for the multiplication $m:G\times G\to G$ of a Lie group, $dm_{(e,e)}(X,Y)=X+Y$ (HW4 Q6, [[DM08 Lie Groups]]). **Open subsets:** $T_pU=T_pM$ for $U\subseteq M$ open. **Vector spaces:** $T_aV\cong V$ canonically ($v\mapsto D_v|_a$, Lee Prop. 3.13), the reason why on $\mathbb R^n$ "tangent vectors are arrows" and why $T_I\,GL(n,\mathbb R)\cong M(n,\mathbb R)$.
 
@@ -191,7 +213,7 @@ This identification is used everywhere a **product** appears, for instance for t
 9. **Product manifolds (HW2 Q2b).** Prove $\alpha:T_{(p,q)}(M\times N)\to T_pM\oplus T_qN$ is an isomorphism, and describe the kernel of $d(\pi_1)_{(p,q)}$.
 10. **Tangent space of the sphere.** Show that for $p\in S^2$ every velocity vector of a curve in $S^2$ through $p$ is orthogonal to $p$ and that these vectors fill $p^\perp$; deduce $\dim T_pS^2=2$.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $v(1)=v(1\cdot1)=1\cdot v(1)+1\cdot v(1)=2v(1)$, so $v(1)=0$. If $f(p)=g(p)=0$ then $v(fg)=f(p)v(g)+g(p)v(f)=0$.
 > 2. $vf=3\,\partial_xf(1,2)-\partial_yf(1,2)=3\cdot(2xy)|_{(1,2)}-x^2|_{(1,2)}=3\cdot4-1=11$. $v(fg)$: $fg=x^2y(x+y)=x^3y+x^2y^2$, $\partial_x=3x^2y+2xy^2=6+8=14$, $\partial_y=x^3+2x^2y=1+4=5$, so $v(fg)=3\cdot14-5=37$. Product rule: $f(a)v(g)+g(a)v(f)=2\cdot(3\cdot1-1\cdot1)+3\cdot11=2\cdot2+33=37$ ✓ ($f(a)=1\cdot2=2$, $g(a)=3$, $vg=3-1=2$).
 > 3. §1.

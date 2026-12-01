@@ -19,11 +19,11 @@ tags: [subject/thermo, type/concept, extra/book, extra/beyond, src/lecture-notes
 > [!syllabus] In the syllabus vs extra
 > 🟡 **extra · book:** `Thermo_StatMech_Notes.pdf` §5. · 🔵 **extra · beyond:** relative fluctuations.
 
+> [!definition] Definition
+> $p_i=e^{-\beta E_i}/Z$ (the bath's $\Omega_B(E_{\rm tot}-E_i)\propto e^{-E_i/k_BT}$). Fixed $T$ (not fixed $E$); equivalent to the microcanonical ensemble for large $N$.
+
 > [!intuition] In one picture
 > A small system in contact with a big heat bath: its energy fluctuates, and states of low energy are exponentially favoured.
-
-> [!key] Definition
-> $p_i=e^{-\beta E_i}/Z$ (the bath's $\Omega_B(E_{\rm tot}-E_i)\propto e^{-E_i/k_BT}$). Fixed $T$ (not fixed $E$); equivalent to the microcanonical ensemble for large $N$.
 
 ## Fluctuations
 $\Delta E/E=\sqrt{2/3N}$ for a monatomic gas: $2.6\times10^{-12}$ for $N=10^{23}$ (so ensembles are equivalent), $8\%$ for $N=100$.

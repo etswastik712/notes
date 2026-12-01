@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Entablature
 
-An irregular, multitiered or curving columnar jointing pattern developed predominantly within the core of thick basaltic sheet flows. It results from complex, multi-directional thermal contraction and downward percolating water during slow interior solidification.
+> [!result] Source note
+> An irregular, multitiered or curving columnar jointing pattern developed predominantly within the core of thick basaltic sheet flows. It results from complex, multi-directional thermal contraction and downward percolating water during slow interior solidification.
 
 ## Links
 - part-of:: [[zettel/lava-lobe]] — Entablature jointing develops selectively within the compact, slowly cooled core tier of thick lava flows

@@ -57,7 +57,7 @@ flowchart LR
 ## 1. The Lie derivative of a vector field
 <span class="scope-taught">taught</span> *Source: DG24, HW8 Q5* · <span class="scope-extra-book">extra · book</span> *[[John M. Lee - Introduction to Smooth Manifolds.pdf#page=246|Lee Lemma 9.36, p. 228]]*
 
-> [!key] Definition (DG24; Lee (9.16))
+> [!definition] Definition (DG24; Lee (9.16))
 > Let $V,W\in\mathfrak X(M)$ and $\theta$ the flow of $V$. For $p\in M$ and small $t$ the vector $W_{\theta_t(p)}\in T_{\theta_t(p)}M$ is carried back to $T_pM$ by $d(\theta_{-t})_{\theta_t(p)}$ (note $\theta_{-t}=\theta_t^{-1}$). The **Lie derivative** is
 > $$(\mathcal L_VW)_p=\frac d{dt}\Big|_{t=0}d(\theta_{-t})_{\theta_t(p)}\big(W_{\theta_t(p)}\big)=\lim_{t\to0}\frac{d(\theta_{-t})_{\theta_t(p)}\big(W_{\theta_t(p)}\big)-W_p}{t}.$$
 > (For a function $f$ the same recipe gives $\mathcal L_Vf=\frac d{dt}|_0f\circ\theta_t=Vf$.)
@@ -65,11 +65,17 @@ flowchart LR
 > [!intuition] Why not just differentiate $W$?
 > On $\mathbb R^n$ one writes $D_vW(p)=\frac d{dt}|_0W(p+tv)$ because every $T_q\mathbb R^n$ is canonically $\mathbb R^n$. On a manifold $W_{\gamma(t)}$ and $W_{\gamma(0)}$ lie in *different* vector spaces and there is no canonical isomorphism; the flow of a *field* $V$ (not just a vector $v$) provides one. This is also why $\mathcal L_VW$ depends on $V$ in a *neighbourhood* of $p$, not only on $V_p$ (HW8 Q6 below).
 
-> [!key] Existence and smoothness (Lee Lemma 9.36)
+> [!proposition] Existence and smoothness (Lee Lemma 9.36)
 > $(\mathcal L_VW)_p$ exists for every $p$ and $\mathcal L_VW$ is a smooth vector field.
-> *Proof.* In a chart $(U,x^i)$ about $p$ choose $J_0\ni0$ and $U_0\ni p$ with $\theta(J_0\times U_0)\subseteq U$. The matrix of $d(\theta_{-t})_{\theta_t(x)}$ is $\big(\partial\theta^i/\partial x^j\big)(-t,\theta(t,x))$, so
+
+> [!proof] Proof · Existence and smoothness (Lee Lemma 9.36)
+> **1.** In a chart $(U,x^i)$ about $p$ choose $J_0\ni0$ and $U_0\ni p$ with $\theta(J_0\times U_0)\subseteq U$.
+>
+> **2.** The matrix of $d(\theta_{-t})_{\theta_t(x)}$ is $\big(\partial\theta^i/\partial x^j\big)(-t,\theta(t,x))$, so
 > $$d(\theta_{-t})_{\theta_t(x)}\big(W_{\theta_t(x)}\big)=\frac{\partial\theta^i}{\partial x^j}\big(-t,\theta(t,x)\big)\,W^j\big(\theta(t,x)\big)\frac\partial{\partial x^i}\Big|_x,$$
-> whose coefficients are smooth in $(t,x)$ (smoothness of the flow, [[DM12 Integral Curves, Flows and Flowouts]] §2). Differentiating in $t$ at $t=0$ gives a vector depending smoothly on $x$. $\square$
+> whose coefficients are smooth in $(t,x)$ (smoothness of the flow, [[DM12 Integral Curves, Flows and Flowouts]] §2).
+>
+> **3.** Differentiating in $t$ at $t=0$ gives a vector depending smoothly on $x$. $\square$
 
 > [!example] HW8 Q5: constant fields give the directional derivative
 > If $V=\sum v^i\partial_i$ has constant coefficients its flow is $\theta_t(p)=p+tv$ with $d\theta_t=\mathrm{id}$, so $d(\theta_{-t})(W_{p+tv})=W(p+tv)$ and $(\mathcal L_VW)_p=\frac d{dt}|_0W(p+tv)=D_vW(p)$. (Numerically for $W=(\sin xy,\,x^2+y)$, $v=(0.6,-1.1)$ at $p=(0.4,0.9)$: $D_vW=(0.09359,-0.62)$ and $[V,W]_p$ agree.)
@@ -77,10 +83,11 @@ flowchart LR
 ## 2. Theorem 9.38: $\mathcal L_VW=[V,W]$
 <span class="scope-taught">taught</span> *Source: DG24–DG25, HW8 Q6* · <span class="scope-extra-book">extra · book</span> *[[John M. Lee - Introduction to Smooth Manifolds.pdf#page=247|Lee Thm 9.38, p. 229]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=248|Lee Cor. 9.39, p. 230]]*
 
-> [!key] Theorem 9.38 (DG24–DG25)
+> [!theorem] Theorem 9.38 (DG24–DG25)
 > For $V,W\in\mathfrak X(M)$: $\ \mathcal L_VW=[V,W]$.
->
-> *Proof.* Let $R(V)=\{V\ne0\}$ (open). *Case 1: $p\in R(V)$.* By the canonical form near a regular point ([[DM12 Integral Curves, Flows and Flowouts]] §4, Thm 9.22) choose coordinates $u^i$ near $p$ with $V=\partial/\partial u^1$; the flow is $\theta_t(u)=(u^1+t,u^2,\dots,u^n)$, whose Jacobian is the identity, so
+
+> [!proof] Proof of Theorem 9.38
+> Let $R(V)=\{V\ne0\}$ (open). *Case 1: $p\in R(V)$.* By the canonical form near a regular point ([[DM12 Integral Curves, Flows and Flowouts]] §4, Thm 9.22) choose coordinates $u^i$ near $p$ with $V=\partial/\partial u^1$; the flow is $\theta_t(u)=(u^1+t,u^2,\dots,u^n)$, whose Jacobian is the identity, so
 > $$(\mathcal L_VW)_u=\frac d{dt}\Big|_0W^j\big(u^1+t,u^2,\dots,u^n\big)\frac\partial{\partial u^j}=\frac{\partial W^j}{\partial u^1}\frac\partial{\partial u^j},$$
 > which equals $[V,W]_u=\big(V(W^j)-W(V^j)\big)\partial_j$ (coordinate formula, [[DM10 Vector Fields and Lie Brackets]] §3; $V^j$ are constants). *Case 2: $p\in\operatorname{supp}V=\overline{R(V)}$:* both sides are continuous, so equality passes to the closure. *Case 3: $p\notin\operatorname{supp}V$:* $V\equiv0$ near $p$, so $\theta_t=\mathrm{id}$ near $p$ and $(\mathcal L_VW)_p=0=[V,W]_p$. $\square$
 
@@ -88,10 +95,12 @@ flowchart LR
 > * **Shear and a linear field.** $V=y\partial_x+\partial_y$ (flow $\theta_t(x,y)=(x+yt+t^2/2,\,y+t)$, $d\theta_t=\begin{pmatrix}1&t\\0&1\end{pmatrix}$) and $W=x\partial_y$. Then $d(\theta_{-t})W_{\theta_t(p)}=\begin{pmatrix}1&-t\\0&1\end{pmatrix}\begin{pmatrix}0\\w(t)\end{pmatrix}=(-t\,w(t),\,w(t))$ with $w(t)=x+yt+t^2/2$, whose $t$-derivative at $0$ is $(-x,\,y)$; and $[V,W]=\big(V(0)-W(y),\,V(x)-W(1)\big)=(-x,\,y)$ ✓ (figure A). Finite differences of the *definition* agree with this at $100$ random points to $3.4\times10^{-10}$.
 > * **Rotation and $\partial_x$.** $V=-y\partial_x+x\partial_y$, $\theta_t=R(t)$, $W=\partial_x$: $d(\theta_{-t})e_1=R(-t)e_1=(\cos t,-\sin t)$, derivative at $0$ is $(0,-1)$; and $[V,\partial_x]=-\partial_y$ ✓.
 
-> [!key] Properties (Lee Cor. 9.39; DG25 (a)–(d) illegible)
+> [!proposition] Properties (Lee Cor. 9.39; DG25 (a)–(d) illegible)
 > For $V,W,X\in\mathfrak X(M)$, $g\in C^\infty(M)$ and a diffeomorphism $F:M\to N$:
 > (a) $\mathcal L_VW=-\mathcal L_WV$; (b) $\mathcal L_V[W,X]=[\mathcal L_VW,X]+[W,\mathcal L_VX]$; (c) $\mathcal L_{[V,W]}X=\mathcal L_V\mathcal L_WX-\mathcal L_W\mathcal L_VX$; (d) $\mathcal L_V(gW)=(Vg)W+g\,\mathcal L_VW$; (e) $F_*(\mathcal L_VX)=\mathcal L_{F_*V}F_*X$.
-> *Proof.* (a) antisymmetry; (b) and (c) are the **Jacobi identity** in two guises; (d) is the product rule for the bracket ([[DM10 Vector Fields and Lie Brackets]] §3, property 4 with $f=1$); (e) is naturality ([[DM10 Vector Fields and Lie Brackets]] §4, Cor. 8.31). $\square$ (Verified symbolically for three fields and a function on $\mathbb R^3$: all four differences vanish identically.) Part (d) explains the product rules in $[fX,gY]$: view $[fX,gY]$ as $\mathcal L_{fX}(gY)$ and as $-\mathcal L_{gY}(fX)$.
+
+> [!proof] Proof · Properties (Lee Cor. 9.39; DG25 (a)–(d) illegible)
+> (a) antisymmetry; (b) and (c) are the **Jacobi identity** in two guises; (d) is the product rule for the bracket ([[DM10 Vector Fields and Lie Brackets]] §3, property 4 with $f=1$); (e) is naturality ([[DM10 Vector Fields and Lie Brackets]] §4, Cor. 8.31). $\square$ (Verified symbolically for three fields and a function on $\mathbb R^3$: all four differences vanish identically.) Part (d) explains the product rules in $[fX,gY]$: view $[fX,gY]$ as $\mathcal L_{fX}(gY)$ and as $-\mathcal L_{gY}(fX)$.
 
 > [!example] HW8 Q6: the Lie derivative is not determined by $V$ along a curve
 > On $\mathbb R^2$ let $V=\partial_x$, $\tilde V=\partial_x+y\,\partial_y$ and $W=\partial_y$. Then $V=\tilde V$ **along the $x$-axis** (where $y=0$), but
@@ -101,16 +110,18 @@ flowchart LR
 ## 3. Invariance and commuting vector fields
 <span class="scope-extra-book">extra · book</span> *[[John M. Lee - Introduction to Smooth Manifolds.pdf#page=249|Lee Prop. 9.41, Thm 9.42, p. 231]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=251|Lee Thm 9.44, p. 233]]* · <span class="scope-taught">taught</span> in the form used by *HW9 Q4* (DM14)
 
-> [!key] Invariance and commuting (Lee Prop. 9.41, Thm 9.42, Cor. 9.43)
+> [!proposition] Invariance and commuting (Lee Prop. 9.41, Thm 9.42, Cor. 9.43)
 > $W$ is **invariant under the flow $\theta$ of $V$** if $d(\theta_t)_p(W_p)=W_{\theta_t(p)}$ for all $(t,p)\in\mathcal D$ (i.e. $W$ is $\theta_t$-related to itself). $V,W$ **commute** if $[V,W]=0$, i.e. $VWf=WVf$ for all $f$.
 >
 > **Theorem 9.42.** The following are equivalent: (a) $[V,W]=0$; (b) $W$ is invariant under the flow of $V$; (c) $V$ is invariant under the flow of $W$. **Cor. 9.43:** every vector field is invariant under its own flow ($[V,V]=0$).
->
-> *Proof.* Put $X(t)=d(\theta_{-t})_{\theta_t(p)}W_{\theta_t(p)}\in T_pM$. **Prop 9.41:** $X'(t_0)=d(\theta_{-t_0})\big((\mathcal L_VW)_{\theta_{t_0}(p)}\big)$ (substitute $t=t_0+s$ and use the group law). (b)$\Rightarrow$(a): invariance says $X(t)\equiv W_p$, so $\mathcal L_VW=X'(0)=0$. (a)$\Rightarrow$(b): if $\mathcal L_VW=0$ everywhere then $X'\equiv0$ by Prop 9.41, so $X(t)=X(0)=W_p$, which is invariance. (a)$\Leftrightarrow$(c): swap the roles, $[V,W]=-[W,V]$. $\square$
 
-> [!key] Theorem 9.44: commuting fields $\iff$ commuting flows
+> [!proof] Proof · Invariance and commuting (Lee Prop. 9.41, Thm 9.42, Cor. 9.43)
+> Put $X(t)=d(\theta_{-t})_{\theta_t(p)}W_{\theta_t(p)}\in T_pM$. **Prop 9.41:** $X'(t_0)=d(\theta_{-t_0})\big((\mathcal L_VW)_{\theta_{t_0}(p)}\big)$ (substitute $t=t_0+s$ and use the group law). (b)$\Rightarrow$(a): invariance says $X(t)\equiv W_p$, so $\mathcal L_VW=X'(0)=0$. (a)$\Rightarrow$(b): if $\mathcal L_VW=0$ everywhere then $X'\equiv0$ by Prop 9.41, so $X(t)=X(0)=W_p$, which is invariance. (a)$\Leftrightarrow$(c): swap the roles, $[V,W]=-[W,V]$. $\square$
+
+> [!theorem] Theorem 9.44: commuting fields $\iff$ commuting flows
 > Smooth vector fields $V,W$ commute iff their flows $\theta,\psi$ commute: $\theta_t\circ\psi_s=\psi_s\circ\theta_t$ wherever both sides are defined (for complete fields: for all $s,t$).
->
+
+> [!proof] Proof of Theorem 9.44
 > *Proof ($\Rightarrow$).* By Thm 9.42, $V$ is invariant under $\psi$. Fix $s$; the curve $\gamma(t)=\psi_s(\theta_t(p))$ has $\gamma(0)=\psi_s(p)$ and $\gamma'(t)=d(\psi_s)(V_{\theta_t(p)})=V_{\gamma(t)}$, so it is the integral curve of $V$ from $\psi_s(p)$, i.e. $\gamma(t)=\theta_t(\psi_s(p))$. *($\Leftarrow$).* Differentiate $\theta_t(\psi_s(p))=\psi_s(\theta_t(p))$ in $s$ at $s=0$: $d(\theta_t)_p(W_p)=W_{\theta_t(p)}$, i.e. $W$ is invariant under $\theta$, so $[V,W]=0$ by Thm 9.42. $\square$ (For non-complete fields the domain bookkeeping needs care; Lee's definition of "flows commute" handles it.)
 
 > [!example] Commuting and non-commuting flows, with numbers
@@ -122,7 +133,7 @@ flowchart LR
 ## 4. Commuting frames and the canonical form
 <span class="scope-extra-book">extra · book</span> *[[John M. Lee - Introduction to Smooth Manifolds.pdf#page=252|Lee Ex. 9.45, Thm 9.46, p. 234]]*
 
-> [!key] Theorem 9.46 (Lee)
+> [!theorem] Theorem 9.46 (Lee)
 > A local frame is **commuting** if $[E_i,E_j]=0$. If $(V_1,\dots,V_k)$ are **linearly independent commuting** fields on an open set $W$, then every $p\in W$ has a chart $(U,s^i)$ centred at $p$ with $V_i=\partial/\partial s^i$ for $i=1,\dots,k$ (and, if $S$ is a codimension-$k$ submanifold through $p$ transverse to the span, with $S=\{s^1=\dots=s^k=0\}$).
 > *Idea.* Flow out of $S$ along all $V_i$ at once: $\Phi(s^1,\dots,s^n)=(\theta^1)_{s^1}\circ\cdots\circ(\theta^k)_{s^k}(0,\dots,0,s^{k+1},\dots,s^n)$. Commutation of the flows (Thm 9.44) makes $\partial/\partial s^i$ $\Phi$-related to $V_i$ for **every** $i$ (not only the last flow), and $\Phi$ is a local diffeomorphism by the Flowout argument. $\square$
 >
@@ -169,7 +180,7 @@ flowchart LR
 9. **Coordinate frame?** Decide whether $(\partial_x,\,x\partial_x+\partial_y)$ on $\mathbb R^2$ is a coordinate frame; find coordinates if so.
 10. **Log-polar.** Show $(E,R)$ is a coordinate frame on $\mathbb R^2\setminus\{0\}$ and identify the coordinates; explain why $(\partial_r,\tfrac1r\partial_\theta)$ is not.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. §1: the flow is $p\mapsto p+tv$ with identity differential.
 > 2. §2: $d\theta_{-t}W_{\theta_tp}=(-tw,w)$, $w=x+yt+t^2/2$; derivative at $0$ is $(-x,y)=[V,W]$.
 > 3. $[R,E]=0$ so $\mathcal L_RE=0$. $\mathcal L_R\partial_x=[R,\partial_x]=-\partial_y$ (§2). $\mathcal L_E\partial_x=[E,\partial_x]=-\partial_x$ (dilation shrinks the pulled-back $\partial_x$).

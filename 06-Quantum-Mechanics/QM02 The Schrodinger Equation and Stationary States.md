@@ -100,14 +100,16 @@ the **time-dependent Schrödinger equation (TDSE)**. In three dimensions $\parti
 
 Born's rule needs a normalised state to **stay** normalised.
 
-> [!derivation] The continuity equation
-> Let $P=\psi^*\psi$. From the TDSE and its complex conjugate (real $V$),
+> [!derivation] Derivation · The continuity equation
+> **1.** Let $P=\psi^*\psi$. From the TDSE and its complex conjugate (real $V$),
 > $$\partial_t\psi=\frac{i\hbar}{2m}\psi''-\frac i\hbar V\psi,\qquad \partial_t\psi^*=-\frac{i\hbar}{2m}\psi^{*\prime\prime}+\frac i\hbar V\psi^*,$$
 > so the $V$ terms cancel in $\partial_tP=\psi^*\partial_t\psi+\psi\,\partial_t\psi^*$:
 > $$\frac{\partial P}{\partial t}=\frac{i\hbar}{2m}\big(\psi^*\psi''-\psi\,\psi^{*\prime\prime}\big)=\frac{\partial}{\partial x}\Big[\frac{i\hbar}{2m}\big(\psi^*\psi'-\psi\,\psi^{*\prime}\big)\Big]=-\frac{\partial j}{\partial x},$$
 > with the **probability current**
 > $$j(x,t)=\frac\hbar{2mi}\Big(\psi^*\frac{\partial\psi}{\partial x}-\psi\frac{\partial\psi^*}{\partial x}\Big).$$
-> So $\partial_tP+\partial_xj=0$: probability can flow from one region to another but is neither created nor destroyed. Integrating over the line, $\dfrac{\mathrm d}{\mathrm dt}\displaystyle\int|\psi|^2\mathrm dx=-\big[j\big]_{-\infty}^{\infty}=0$ for a normalisable state with vanishing boundary current.
+> So $\partial_tP+\partial_xj=0$: probability can flow from one region to another but is neither created nor destroyed.
+>
+> **2.** Integrating over the line, $\dfrac{\mathrm d}{\mathrm dt}\displaystyle\int|\psi|^2\mathrm dx=-\big[j\big]_{-\infty}^{\infty}=0$ for a normalisable state with vanishing boundary current.
 
 > [!example] The current of a plane wave and of a ring state
 > For $\psi=Ae^{ikx}$: $j=\dfrac{\hbar k}{m}|A|^2=v\,|A|^2$ (density times velocity). For the ring state $\psi_n=e^{ik_nx}/\sqrt L$: $j=\dfrac{\hbar k_n}{mL}=\dfrac{v_n}{L}$, constant, while $|\psi_n|^2=1/L$ is also constant, so nothing piles up. A real $\psi$ (a cosine) has $j=0$: a standing wave carries no current.
@@ -237,7 +239,7 @@ In ordinary closed-system quantum mechanics $V$ is **real**, so that $\hat H$ is
 > [!example] Potential detective (Tutorial Problem 2)
 > (i) $V_0\Theta(x)$ a finite step: **ordinary**. (ii) $\tfrac12m\omega^2x^2$: ordinary and standard (the oscillator, [[QM05 The Harmonic Oscillator]]). (iii) $\lambda\delta(x)$: **idealised but standard**, $\psi'$ jumps. (iv) $i\Gamma$ with real $\Gamma$: **not a closed-system potential** (§4: probability is not conserved). (v) $-g/x^2$: **requires extra care**; for a strong enough attraction the energy is unbounded below ("fall to the centre"; standard result, critical coupling $g_c=\hbar^2/8m$) 🔵. (vi) $V=\infty$ outside $0<x<L$: **idealised but standard**, the box ([[QM04 The Particle in a Box]]).
 
-> [!derivation] Matching conditions
+> [!derivation] Derivation · Matching conditions
 > Integrate the TISE $\psi''=\frac{2m}{\hbar^2}(V-E)\psi$ from $x_0-\epsilon$ to $x_0+\epsilon$:
 > $$\psi'(x_0^+)-\psi'(x_0^-)=\frac{2m}{\hbar^2}\int_{x_0-\epsilon}^{x_0+\epsilon}\big(V(x)-E\big)\psi\,\mathrm dx .$$
 > (a) **Finite jump in $V$:** the integrand is bounded, so the right side $\to0$ as $\epsilon\to0$: **$\psi'$ is continuous** (and then $\psi$ is continuous).
@@ -251,10 +253,14 @@ In ordinary closed-system quantum mechanics $V$ is **real**, so that $\hat H$ is
 > $$E=-\frac{\hbar^2\kappa^2}{2m}=-\frac{m\alpha^2}{2\hbar^2}.$$
 > In units $\hbar=m=\alpha=1$: $\kappa=1$, $E=-\tfrac12$ (checked). A repulsive delta ($\alpha<0$) has no bound state: the condition would need $\kappa<0$, which is not normalisable.
 
-> [!derivation] Does the zero of potential energy matter? (Tutorial Problem 4)
-> Let $V'(x)=V(x)+V_0$ and suppose $\psi$ solves the TDSE for $V$. Define $\psi'(x,t)=e^{-iV_0t/\hbar}\psi(x,t)$. Then
+> [!derivation] Derivation · Does the zero of potential energy matter? (Tutorial Problem 4)
+> **1.** Let $V'(x)=V(x)+V_0$ and suppose $\psi$ solves the TDSE for $V$. Define $\psi'(x,t)=e^{-iV_0t/\hbar}\psi(x,t)$.
+>
+> **2.** Then
 > $$i\hbar\partial_t\psi'=V_0\psi'+e^{-iV_0t/\hbar}\big(-\tfrac{\hbar^2}{2m}\psi''+V\psi\big)=-\tfrac{\hbar^2}{2m}\psi'^{\prime\prime}+(V+V_0)\psi',$$
-> so $\psi'$ solves the equation for $V'$. It differs from $\psi$ by a **global phase**: $|\psi'|^2=|\psi|^2$, position probabilities and the expectation values of observables that do not depend explicitly on this phase are unchanged. All energies shift by $V_0$; only **differences** of energy (frequencies, transition energies) are observable.
+> so $\psi'$ solves the equation for $V'$.
+>
+> **3.** It differs from $\psi$ by a **global phase**: $|\psi'|^2=|\psi|^2$, position probabilities and the expectation values of observables that do not depend explicitly on this phase are unchanged. All energies shift by $V_0$; only **differences** of energy (frequencies, transition energies) are observable.
 
 > [!connection] Same idea elsewhere
 > A uniform shift of potential energy having no physical effect is the quantum version of "the zero of gravitational potential energy is arbitrary" ([[Geopotential]] in the climate chapters). The delta-function cusp and the finite-step continuity are the matching rules that reappear for **tunnelling** and **scattering**, the topic Lecture 9 announces next (not in the folder).
@@ -299,7 +305,7 @@ In ordinary closed-system quantum mechanics $V$ is **real**, so that $\hat H$ is
 9. **Shift.** Show that shifting $V$ by $V_0$ multiplies the stationary state by $e^{-iV_0t/\hbar}$ and changes no probability. Does the Bohr frequency of a two-level superposition change?
 10. **Interference.** A state is $\Psi=(\psi_1e^{-iE_1t/\hbar}+\psi_2e^{-iE_2t/\hbar})/\sqrt2$ with real, orthonormal $\psi_1,\psi_2$. Show $\int|\Psi|^2\mathrm dx=1$ at all times and find $\langle E\rangle$.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $i\hbar(-i\omega)=\hbar\omega$ and $-\tfrac{\hbar^2}{2m}(-k^2)=\hbar^2k^2/2m$, so $\omega=\hbar k^2/2m$. $v_{ph}=\omega/k=\hbar k/2m=2.9\times10^{5}$ m s$^{-1}$ ($\hbar k/m=5.8\times10^{5}$ is the group velocity $=\mathrm d\omega/\mathrm dk$): phase velocity is **half** the group velocity.
 > 2. $j=\frac{\hbar k}{m}(|A|^2-|B|^2)$ (cross terms cancel): the net current is the difference of the flows to the right and to the left; $|A|^2=|B|^2$ gives a standing wave with $j=0$.
 > 3. $\partial_t|\psi|^2=\ldots+\tfrac{2\Gamma}{\hbar}|\psi|^2$; integrating, the current term vanishes and $N(t)=N_0e^{2\Gamma t/\hbar}$. For $\Gamma=-0.1$ eV: $\tau=\hbar/2|\Gamma|=6.58\times10^{-16}\,\text{eV s}/0.2\,\text{eV}=3.3$ fs.

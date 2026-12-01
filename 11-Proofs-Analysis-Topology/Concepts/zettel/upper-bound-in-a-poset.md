@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Upper Bound in a Poset
 
-An element in a partially ordered set that is greater than or equal to every element of a given subset.
+> [!result] Source note
+> An element in a partially ordered set that is greater than or equal to every element of a given subset.
 
 $$x \le u \quad \text{for every } x \in C$$
 

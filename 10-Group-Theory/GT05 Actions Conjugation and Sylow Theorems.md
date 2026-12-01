@@ -50,11 +50,15 @@ flowchart LR
 ## 1. Actions, orbits, stabilisers
 *K–S 3.1.1–3.1.6*
 
-> [!key] Definitions
+> [!definition] Definitions
 > $G$ **acts** on a set $\Omega$ if each $g$ gives a permutation $\omega\mapsto\omega^g$ with $\omega^{1}=\omega$ and $(\omega^g)^h=\omega^{gh}$. Equivalently an action is a **homomorphism $G\to S_\Omega$** (the permutation representation). The **orbit** is $\omega^G=\{\omega^g\}$ and the **stabiliser** is $G_\omega=\{g:\omega^g=\omega\}\le G$. The orbits partition $\Omega$ (the relation "$\beta=\alpha^g$ for some $g$" is an equivalence). The kernel of the action is $\bigcap_\omega G_\omega$.
 
-> [!derivation] Theorem (orbit–stabiliser, 3.1.5). $|\omega^G|=|G:G_\omega|$, hence $|G|=|\omega^G|\cdot|G_\omega|$.
-> *Proof.* Map the right coset $G_\omega g$ to $\omega^g$. It is **well defined and injective**: $\omega^g=\omega^h\iff\omega^{gh^{-1}}=\omega\iff gh^{-1}\in G_\omega\iff G_\omega g=G_\omega h$. It is onto the orbit by definition. ∎ Also $G_{\omega^g}=g^{-1}G_\omega g$ (3.1.3): stabilisers along one orbit are conjugate.
+> [!theorem] Theorem (orbit–stabiliser, 3.1.5). $|\omega^G|=|G:G_\omega|$, hence $|G|=|\omega^G|\cdot|G_\omega|$.
+> **1.** *Proof.* Map the right coset $G_\omega g$ to $\omega^g$.
+>
+> **2.** It is **well defined and injective**: $\omega^g=\omega^h\iff\omega^{gh^{-1}}=\omega\iff gh^{-1}\in G_\omega\iff G_\omega g=G_\omega h$.
+>
+> **3.** It is onto the orbit by definition. ∎ Also $G_{\omega^g}=g^{-1}G_\omega g$ (3.1.3): stabilisers along one orbit are conjugate.
 
 > [!example] The square
 > $D_4$ acts on the four vertices; orbit of vertex 1 has 4 points, so $|G_1|=8/4=2$: the identity and the reflection in the diagonal through 1, exactly as drawn.
@@ -62,7 +66,7 @@ flowchart LR
 ![[fig_gt03_classes.png]]
 *Figure GT5.1. Left: the class sizes of $S_4$ (24 = 1+3+6+6+8). Middle: the class sizes of $A_5$ (60 = 1+12+12+15+20). Right: $D_4$ acting on the vertices of a square: orbit 4, stabiliser 2, $4\cdot2=8$.*
 
-> [!derivation] Three standard actions
+> [!derivation] Derivation · Three standard actions
 > 1. **Left multiplication** on $G$ (regular action), faithful: **Cayley's theorem** $G\hookrightarrow S_{|G|}$.
 > 2. **Action on cosets** $\Omega=\{Ug\}$ of a subgroup $U$ of index $n$ by right multiplication (3.1.2): transitive, with kernel the **core** $U_G=\bigcap_gg^{-1}Ug$, so $G/U_G\hookrightarrow S_n$. *Consequence:* **a simple group $G$ with a proper subgroup of index $n$ embeds in $S_n$**, so $|G|\le n!$ (the kernel $U_G$ is a normal subgroup contained in $U\ne G$, hence trivial). Example: $A_5$ has no subgroup of index $2,3$ or $4$ (else $60\le4!=24$).
 3. **Conjugation** $x^g=g^{-1}xg$ on $G$ (or on its subgroups): orbits are **conjugacy classes**, the stabiliser of $x$ is the **centraliser** $C_G(x)$; on subgroups the stabiliser is the **normaliser** $N_G(U)$ (3.1.9, the largest subgroup in which $U$ is normal).
@@ -70,18 +74,24 @@ flowchart LR
 ## 2. The class equation and $p$-groups
 *K–S 3.1.7–3.1.11*
 
-> [!derivation] Theorem (class equation, 3.1.8). If $K_1,\dots,K_h$ are the conjugacy classes of size $>1$ with representatives $x_i$, then $|G|=|Z(G)|+\sum_{i=1}^h|G:C_G(x_i)|$.
-> *Proof.* $x$ is central iff its class is $\{x\}$. The remaining classes partition the rest; by orbit–stabiliser a class of $x_i$ has size $|G:C_G(x_i)|$. ∎
+> [!theorem] Theorem (class equation, 3.1.8). If $K_1,\dots,K_h$ are the conjugacy classes of size $>1$ with representatives $x_i$, then $|G|=|Z(G)|+\sum_{i=1}^h|G:C_G(x_i)|$.
+> **1.** *Proof.* $x$ is central iff its class is $\{x\}$.
+>
+> **2.** The remaining classes partition the rest; by orbit–stabiliser a class of $x_i$ has size $|G:C_G(x_i)|$. ∎
 
-> [!derivation] Corollary (3.1.7 and following). A non-trivial $p$-group $P$ has $Z(P)\neq1$. Hence a group of order $p^2$ is Abelian.
-> *Proof.* Each $|P:C_P(x_i)|>1$ is a power of $p$, hence divisible by $p$; $|P|$ is divisible by $p$; so $p\mid|Z(P)|$ and $|Z(P)|\ge p$. For $|P|=p^2$: if $Z\ne P$ then $|Z|=p$ and $P/Z$ is cyclic of order $p$, so $P$ is Abelian by [[GT02 Homomorphisms Normal Subgroups and Quotients]] (1.3.1), contradiction. ∎ (Also: every normal subgroup $N\ne1$ of a $p$-group meets $Z(P)$ non-trivially, 3.1.11.)
+> [!corollary] Corollary (3.1.7 and following). A non-trivial $p$-group $P$ has $Z(P)\neq1$. Hence a group of order $p^2$ is Abelian.
+> **1.** *Proof.* Each $|P:C_P(x_i)|>1$ is a power of $p$, hence divisible by $p$; $|P|$ is divisible by $p$; so $p\mid|Z(P)|$ and $|Z(P)|\ge p$.
+>
+> **2.** For $|P|=p^2$: if $Z\ne P$ then $|Z|=p$ and $P/Z$ is cyclic of order $p$, so $P$ is Abelian by [[GT02 Homomorphisms Normal Subgroups and Quotients]] (1.3.1), contradiction. ∎ (Also: every normal subgroup $N\ne1$ of a $p$-group meets $Z(P)$ non-trivially, 3.1.11.)
 
 > [!example] The class equation of $D_4$ and $S_4$ (brute-forced)
 > $D_4$: class sizes $1,1,2,2,2$, so $8=2+2+2+2$ with $|Z|=2$. $S_4$: $24=1+3+6+6+8$ (identity, double transpositions, transpositions, 4-cycles, 3-cycles); by cycle type the sizes are $n!/\prod_kk^{m_k}m_k!$ where $m_k$ = number of $k$-cycles: $24/(1^2\cdot2!\cdot2)=6$, $24/(2^2\cdot2!)=3$, $24/3=8$, $24/4=6$.
 
 ## 3. Burnside's lemma
-> [!derivation] Theorem. The number of orbits of $G$ on $\Omega$ is $\dfrac1{|G|}\sum_{g\in G}|\mathrm{Fix}(g)|$.
-> *Proof.* Count the pairs $(g,\omega)$ with $\omega^g=\omega$ in two ways: $\sum_g|\mathrm{Fix}(g)|=\sum_\omega|G_\omega|=\sum_\omega|G|/|\omega^G|$. Each orbit $O$ contributes $\sum_{\omega\in O}|G|/|O|=|G|$, so the total is $|G|\cdot\#\text{orbits}$. ∎
+> [!theorem.] Theorem. The number of orbits of $G$ on $\Omega$ is $\dfrac1{|G|}\sum_{g\in G}|\mathrm{Fix}(g)|$.
+> **1.** *Proof.* Count the pairs $(g,\omega)$ with $\omega^g=\omega$ in two ways: $\sum_g|\mathrm{Fix}(g)|=\sum_\omega|G_\omega|=\sum_\omega|G|/|\omega^G|$.
+>
+> **2.** Each orbit $O$ contributes $\sum_{\omega\in O}|G|/|O|=|G|$, so the total is $|G|\cdot\#\text{orbits}$. ∎
 
 > [!example] Necklaces (checked in `gt_numbers.py`)
 > Colour the 4 vertices of a square with $k$ colours, counting colourings equivalent under rotations $C_4=\{e,r,r^2,r^3\}$. A rotation with $c$ cycles on the vertices fixes $k^c$ colourings: $e$: $k^4$; $r,r^3$: $k$; $r^2$: $k^2$. Orbits $=\frac14(k^4+k^2+2k)$: $k=2$: $\frac14(16+4+4)=\mathbf6$; $k=3$: $\frac14(81+9+6)=\mathbf{24}$. Allowing reflections too (all of $D_4$): for $k=2$ also 6 (the extra reflections add $2k^3+2k^2$ terms: $\frac18(16+4+4+2\cdot8+2\cdot4)=6$).
@@ -89,13 +99,19 @@ flowchart LR
 ## 4. Cauchy and Sylow
 *K–S 3.2.1–3.2.9*
 
-> [!derivation] Theorem (Cauchy, 3.2.1). If a prime $p$ divides $|G|$ then $G$ has an element of order $p$.
-> *Proof (McKay).* Let $X=\{(g_1,\dots,g_p)\in G^p:g_1g_2\cdots g_p=1\}$; $|X|=|G|^{p-1}$ (choose $g_1,\dots,g_{p-1}$ freely, $g_p$ is forced). The cyclic group $\mathbb Z_p$ acts on $X$ by cyclic shift (a cyclic shift of a product equal to 1 is again 1: $g_2\cdots g_pg_1=g_1^{-1}(g_1\cdots g_p)g_1=1$). Orbits have size 1 or $p$; size 1 means $g_1=\dots=g_p=g$ with $g^p=1$. Hence $|G|^{p-1}\equiv\#\{g:g^p=1\}\pmod p$; the left side is $\equiv0$, so $p$ divides $\#\{g:g^p=1\}$. This number is $\ge1$ (identity), so it is $\ge p$, and some $g\ne1$ has $g^p=1$, i.e. $o(g)=p$. ∎
+> [!theorem] Theorem (Cauchy, 3.2.1). If a prime $p$ divides $|G|$ then $G$ has an element of order $p$.
+> **1.** *Proof (McKay).* Let $X=\{(g_1,\dots,g_p)\in G^p:g_1g_2\cdots g_p=1\}$; $|X|=|G|^{p-1}$ (choose $g_1,\dots,g_{p-1}$ freely, $g_p$ is forced).
+>
+> **2.** The cyclic group $\mathbb Z_p$ acts on $X$ by cyclic shift (a cyclic shift of a product equal to 1 is again 1: $g_2\cdots g_pg_1=g_1^{-1}(g_1\cdots g_p)g_1=1$). Orbits have size 1 or $p$; size 1 means $g_1=\dots=g_p=g$ with $g^p=1$.
+>
+> **3.** Hence $|G|^{p-1}\equiv\#\{g:g^p=1\}\pmod p$; the left side is $\equiv0$, so $p$ divides $\#\{g:g^p=1\}$.
+>
+> **4.** This number is $\ge1$ (identity), so it is $\ge p$, and some $g\ne1$ has $g^p=1$, i.e. $o(g)=p$. ∎
 
 > [!key] Sylow's theorems (3.2.3). Let $|G|=p^em$ with $p\nmid m$. A subgroup of order $p^e$ is a **Sylow $p$-subgroup**; $\mathrm{Syl}_p(G)$ is the set of them, $n_p=|\mathrm{Syl}_p(G)|$.
 > **(a) Existence:** $\mathrm{Syl}_p(G)\neq\emptyset$ (and every $p$-subgroup lies in a Sylow one). **(b) Conjugacy:** all Sylow $p$-subgroups are conjugate. **(c) Counting:** $n_p=|G:N_G(P)|$ divides $m$ and $n_p\equiv1\pmod p$.
 
-> [!derivation] Proof of Sylow
+> [!proof] Proof of Sylow
 > **(a)** Induct on $|G|$. *Case 1: $p\mid|Z(G)|$.* By Cauchy take $z\in Z$ of order $p$; $G/\langle z\rangle$ has order $p^{e-1}m$, so by induction it has a subgroup of order $p^{e-1}$; its preimage has order $p^e$. *Case 2: $p\nmid|Z(G)|$.* In the class equation $|G|=|Z|+\sum|G:C_G(x_i)|$ we have $p\mid|G|$ but $p\nmid|Z|$, so $p$ cannot divide every term of the sum, i.e. some term $|G:C_G(x_i)|$ is prime to $p$; since $|G|=|G:C_G(x_i)|\cdot|C_G(x_i)|$, $p^e$ divides $|C_G(x_i)|$ with $C_G(x_i)<G$ (as $x_i\notin Z$), and induction applies to it. ∎(a)
 > **(b)** Let $P$ be Sylow and $Q$ any $p$-subgroup. $Q$ acts on the set $\Omega=\{Pg\}$ of right cosets; $|\Omega|=m$ is prime to $p$ and $Q$-orbits have $p$-power size, so some orbit has size 1: $Pg\,q=Pg$ for all $q\in Q$, i.e. $gQg^{-1}\le P$. If $Q$ is Sylow too, orders force $gQg^{-1}=P$. ∎(b)
 > **(c)** By (b), $n_p=|G:N_G(P)|$ (orbit–stabiliser for conjugation on $\mathrm{Syl}_p$), which divides $|G:P|=m$ because $P\le N_G(P)$. Let $P$ act by conjugation on $\mathrm{Syl}_p$; a Sylow $Q$ is fixed iff $P\le N_G(Q)$. Then $P$ and $Q$ are both Sylow in $N_G(Q)$, hence conjugate there by (b), and $Q\trianglelefteq N_G(Q)$ forces $P=Q$. So $P$ is the only fixed point and all other orbits have size divisible by $p$: $n_p\equiv1\pmod p$. ∎
@@ -120,13 +136,15 @@ flowchart LR
 ## 6. The symmetric and alternating groups
 *K–S 4.3.1–4.3.5*
 
-> [!derivation] Conjugacy in $S_n$ (4.3.1). Two permutations are conjugate in $S_n$ iff they have the same cycle type.
-> *Proof.* $g^{-1}(i_1\,i_2\dots i_k)g=(i_1^g\,i_2^g\dots i_k^g)$: conjugation **renames the points inside the cycles**, so the cycle lengths are unchanged, and any two permutations with the same type can be renamed into each other. ∎ The number of classes is the number of partitions of $n$ ($S_4$: 5, $S_5$: 7).
+> [!proof] Proof · Conjugacy in $S_n$ (4.3.1). Two permutations are conjugate in $S_n$ iff they have the same cycle type.
+> $g^{-1}(i_1\,i_2\dots i_k)g=(i_1^g\,i_2^g\dots i_k^g)$: conjugation **renames the points inside the cycles**, so the cycle lengths are unchanged, and any two permutations with the same type can be renamed into each other. ∎ The number of classes is the number of partitions of $n$ ($S_4$: 5, $S_5$: 7).
 
-> [!derivation] The class of a permutation can split in $A_n$
-> A class of $S_n$ contained in $A_n$ splits into two $A_n$-classes iff its cycle type has **distinct odd parts**. For $A_5$ (classes computed by code): $60=1+15+20+12+12$, from cycle types $1^5$ ($1$), $2^21$ ($15$), $3\,1^2$ ($20$), and $5$, which has $24$ elements and **splits** into $12+12$ (distinct odd part).
+> [!derivation] Derivation · The class of a permutation can split in $A_n$
+> **1.** A class of $S_n$ contained in $A_n$ splits into two $A_n$-classes iff its cycle type has **distinct odd parts**.
+>
+> **2.** For $A_5$ (classes computed by code): $60=1+15+20+12+12$, from cycle types $1^5$ ($1$), $2^21$ ($15$), $3\,1^2$ ($20$), and $5$, which has $24$ elements and **splits** into $12+12$ (distinct odd part).
 
-> [!derivation] Theorem (4.3.5). $A_n$ is simple for $n\ge5$. Proof for $A_5$ by class sizes.
+> [!proof] Proof · Theorem (4.3.5). $A_n$ is simple for $n\ge5$. Proof for $A_5$ by class sizes.
 > A normal subgroup is a union of conjugacy classes containing $\{e\}$, and its order divides 60. Possible orders are $1$ plus a sub-multiset sum of $\{12,12,15,20\}$: $1,13,16,21,25,28,33,36,40,45,48,60$; none other than $1$ and $60$ divides 60 (checked by enumeration in `gt_numbers.py`: `A5 simple: True`). ∎ General $n\ge5$: $A_n$ is generated by 3-cycles, all conjugate in $A_n$ for $n\ge5$, and any normal $N\ne1$ contains one (the 4.3 proof). **Consequence:** $S_n'=A_n$ and $A_n$ is perfect.
 
 > [!pitfall] Four traps

@@ -12,12 +12,12 @@ tags: [subject/group-theory, type/concept, status/draft]
 > [!info] Source
 > Kurzweil–Stellmacher; written up in [[GT05 Actions Conjugation and Sylow Theorems]].
 
-> [!intuition] In one picture
-> $|\omega^G|=|G:G_\omega|$, so $|G|=|\text{orbit}|\cdot|\text{stabiliser}|$.
-
-> [!key] Key facts
+> [!theorem] Theorem · Orbit-Stabiliser Theorem
 > - Proof: $G_\omega g\mapsto\omega^g$ is a bijection onto the orbit.
 > - Example: $D_4$ on square vertices: $8=4\cdot2$.
+
+> [!intuition] In one picture
+> $|\omega^G|=|G:G_\omega|$, so $|G|=|\text{orbit}|\cdot|\text{stabiliser}|$.
 
 Used in: [[GT05 Actions Conjugation and Sylow Theorems]]. Related: [[Group Action]] · [[Class Equation]].
 

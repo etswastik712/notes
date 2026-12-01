@@ -51,7 +51,8 @@ Set $\nabla_\mu V^\rho=\partial_\mu V^\rho+\Gamma^\rho_{\mu\sigma}V^\sigma$. The
 $$
 \Gamma^\rho_{\mu\nu}=\tfrac12g^{\rho\lambda}(\partial_\mu g_{\lambda\nu}+\partial_\nu g_{\lambda\mu}-\partial_\lambda g_{\mu\nu}).
 $$
-Define $[\nabla_\mu,\nabla_\nu]V^\rho=R^\rho{}_{\sigma\mu\nu}V^\sigma$ in a coordinate basis. Expand both derivatives to get $\partial_\mu\Gamma^\rho_{\nu\sigma}-\partial_\nu\Gamma^\rho_{\mu\sigma}+\Gamma^\rho_{\mu\lambda}\Gamma^\lambda_{\nu\sigma}-\Gamma^\rho_{\nu\lambda}\Gamma^\lambda_{\mu\sigma}$. Tensoriality follows from the cancellation of derivatives of $V$ in the commutator. $R_{\sigma\nu}=R^\rho{}_{\sigma\rho\nu}$ and $R=g^{\sigma\nu}R_{\sigma\nu}$.
+> [!definition] Definition
+> Define $[\nabla_\mu,\nabla_\nu]V^\rho=R^\rho{}_{\sigma\mu\nu}V^\sigma$ in a coordinate basis. Expand both derivatives to get $\partial_\mu\Gamma^\rho_{\nu\sigma}-\partial_\nu\Gamma^\rho_{\mu\sigma}+\Gamma^\rho_{\mu\lambda}\Gamma^\lambda_{\nu\sigma}-\Gamma^\rho_{\nu\lambda}\Gamma^\lambda_{\mu\sigma}$. Tensoriality follows from the cancellation of derivatives of $V$ in the commutator. $R_{\sigma\nu}=R^\rho{}_{\sigma\rho\nu}$ and $R=g^{\sigma\nu}R_{\sigma\nu}$.
 
 > [!example] A cancellation in a flat chart · 🔵 Extra beyond
 > In flat polar coordinates $\Gamma^r_{\theta\theta}=-r$ and $\Gamma^\theta_{r\theta}=1/r$. Then $R^r{}_{\theta r\theta}=(-1)-(-r)(1/r)=0$. The apparent bending of basis arrows is a coordinate effect.
@@ -65,7 +66,10 @@ Define $[\nabla_\mu,\nabla_\nu]V^\rho=R^\rho{}_{\sigma\mu\nu}V^\sigma$ in a coor
 
 ### Derive the connection formula from three copies of compatibility
 
-Metric compatibility gives $\partial_\mu g_{\nu\lambda}=\Gamma^\sigma_{\mu\nu}g_{\sigma\lambda}+\Gamma^\sigma_{\mu\lambda}g_{\nu\sigma}$. Write the corresponding equation with $\mu$ and $\nu$ interchanged, then the equation with $\lambda$ as the derivative index. Add the first two and subtract the third. Lower-index symmetry of the torsion-free connection cancels four terms and leaves $2g_{\lambda\sigma}\Gamma^\sigma_{\mu\nu}$. Raising $\lambda$ gives the stated formula. Each premise is doing work: different torsion or nonmetric transport would define a different connection.
+> [!derivation] Derivation
+> **1.** Metric compatibility gives $\partial_\mu g_{\nu\lambda}=\Gamma^\sigma_{\mu\nu}g_{\sigma\lambda}+\Gamma^\sigma_{\mu\lambda}g_{\nu\sigma}$. Write the corresponding equation with $\mu$ and $\nu$ interchanged, then the equation with $\lambda$ as the derivative index. Add the first two and subtract the third. Lower-index symmetry of the torsion-free connection cancels four terms and leaves $2g_{\lambda\sigma}\Gamma^\sigma_{\mu\nu}$. Raising $\lambda$ gives the stated formula.
+>
+> **2.** Each premise is doing work: different torsion or nonmetric transport would define a different connection.
 
 ### Read curvature without coordinate intuition alone
 
@@ -118,7 +122,7 @@ flowchart LR
 1. What tensor equation defines metric compatibility?
 2. A flat plane uses a polar chart. Is $\Gamma^r_{\theta\theta}$ zero?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $\nabla_\lambda g_{\mu\nu}=0$.
 > 2. It is $-r$ in this chart, though the curvature vanishes.
 
@@ -128,7 +132,7 @@ flowchart LR
 
 For $ds^2=dr^2+r^2d\theta^2$ on a punctured plane, find $\Gamma^\theta_{r\theta}$ and compute $R^r{}_{\theta r\theta}$. State which step fails if you try to use the same coordinate formula directly at the origin.
 
-> [!derivation]- Worked solution
+> [!solution]- Worked solution
 > 1. The inverse metric entries are $1$ and $r^{-2}$. The only derivative of a metric entry is $\partial_r g_{\theta\theta}=2r$. Thus $\Gamma^\theta_{r\theta}=\tfrac12r^{-2}(2r)=1/r$ and $\Gamma^r_{\theta\theta}=-r$.
 > 2. The relevant derivative term is $\partial_r\Gamma^r_{\theta\theta}=-1$. The product term contributes $-\Gamma^r_{\theta\theta}\Gamma^\theta_{r\theta}=+1$. Their sum is zero. A nonzero connection coefficient can therefore coexist with flat geometry.
 > 3. At $r=0$ the chart Jacobian vanishes and the angular coordinate loses its meaning. One cannot invert its metric component matrix there. Returning to Cartesian coordinates establishes regularity of the underlying plane.

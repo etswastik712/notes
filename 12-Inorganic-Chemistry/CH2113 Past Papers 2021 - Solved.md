@@ -25,7 +25,7 @@ tags: [subject/chemistry, type/practice, taught, extra/beyond, src/exam-paper, s
 
 ## Mid-semester (Fall 2021)
 
-> [!example]- Acid–base part (Vaidhyanathan) · key checked ([[CH04 Acid-Base Concepts]], [[CH05 Acid Strength Lewis Acidity and Reactions]])
+> [!solution]- Worked solution · Acid–base part (Vaidhyanathan) · key checked ([[CH04 Acid-Base Concepts]], [[CH05 Acid Strength Lewis Acidity and Reactions]])
 > **2-mark questions**
 > 1. 4 × 10⁻⁴ M HCl: pH 3.40, so **pOH 10.6 (b)**. [key] ✓
 > 2. Increasing acidity: **Ba²⁺ < Sr²⁺ < Hg²⁺ (c)**. Hg²⁺ has a high Z* (poor d-shielding); Ba²⁺ is the largest ion. [key] ✓
@@ -50,7 +50,7 @@ tags: [subject/chemistry, type/practice, taught, extra/beyond, src/exam-paper, s
 >    (b) Al³⁺ (1s²2s²2p⁶) accepts six water lone pairs into empty 3s/3p(/3d) orbitals, giving octahedral [Al(H₂O)₆]³⁺. [key] Caveat: the key's sp³d² hybrid picture is the textbook VB story; d-orbital participation is not needed in MO terms.
 >    (c) In ammonia, Al³⁺ precipitates as Al(OH)₃. Ag⁺ dissolves as linear **[Ag(NH₃)₂]⁺**. [key] ✓
 
-> [!example]- Bonding part (Boomishankar) · key checked ([[CH01 VSEPR and Valence Bond Theory]], [[CH02 Molecular Orbital Theory Diatomics]], [[CH03 Molecular Orbital Theory Polyatomics]])
+> [!solution]- Worked solution · Bonding part (Boomishankar) · key checked ([[CH01 VSEPR and Valence Bond Theory]], [[CH02 Molecular Orbital Theory Diatomics]], [[CH03 Molecular Orbital Theory Polyatomics]])
 > **Part 1** [key] ✓
 > - HCO₃⁻: structure (b), with formal charges minimised.
 > - XeOF₄: **square pyramidal, lone pair trans to O (a)**.
@@ -69,7 +69,7 @@ tags: [subject/chemistry, type/practice, taught, extra/beyond, src/exam-paper, s
 
 ## End-semester (Dec 2021)
 
-> [!example]- Section I (MCQs; no key, mine)
+> [!solution]- Worked solution · Section I (MCQs; no key, mine)
 > 1. SO₃²⁻ + HF ⇌ HSO₃⁻ + F⁻ ($K=10^4$) "violates HSAB" because **SO₃²⁻ is a soft base compared to F⁻ (a)**: the hard acid H⁺ goes to the softer base. Brønsted basicity, not HSAB, decides here. ([[CH06 Hard and Soft Acids and Bases]])
 > 2. B₂H₆ + NH₃: unsymmetrical cleavage to **[BH₂(NH₃)₂][BH₄] (a)**. Bulky amines give the symmetrical adduct H₃B·NR₃ instead. [!verify] ([[CH07 Main Group Cages and Clusters]])
 > 3. The hard–hard pair is the more ionic one, with the higher melting point: **complex B (b)**.
@@ -81,7 +81,7 @@ tags: [subject/chemistry, type/practice, taught, extra/beyond, src/exam-paper, s
 > 9. $E^\circ_{\rm cell}$ is **the difference of the two half-reaction potentials (b)**.
 > 10. [Os(dmpe)₂(η²-C₂H₄)₂]²⁺: Os(II) d⁶ + 4 P donors × 2 + 2 alkenes × 2 = 18. **Yes (a)**.
 
-> [!example]- Section II (3 marks each)
+> [!solution]- Worked solution · Section II (3 marks each)
 > 1. Soft–soft interactions.
 >    - **Mulliken and Chatt**: soft acids (low-valent, d-rich metals) **π-back-donate** from filled d orbitals into empty d or π* orbitals of soft bases (P, S, I, CO), adding covalent π bonding.
 >    - **Pitzer**: **London dispersion** between two large, polarisable atoms grows with polarisability.
@@ -97,7 +97,7 @@ tags: [subject/chemistry, type/practice, taught, extra/beyond, src/exam-paper, s
 > 5. 2Cu⁺ → Cu²⁺ + Cu: $E=0.52-0.16=0.36$ V, so $K=10^{0.36/0.0592}=$ **1.2 × 10⁶**. This is a **disproportionation** and it is **spontaneous**, which is why Cu⁺(aq) is unstable.
 > 6. Silicates. (i) The repeat units of the two double chains: [key] **[Si₆O₁₇]¹⁰⁻** (a: xonotlite type) and **[Si₂O₅]²⁻** (b). (ii) Cyclic [Si₆O₁₈]¹²⁻: a six-membered ring of corner-sharing SiO₄ tetrahedra (beryl).
 
-> [!example]- Section III (5 marks each)
+> [!solution]- Worked solution · Section III (5 marks each)
 > 1. **[Cu(H₂O)₆]²⁺ MO diagram** [key]. Metal: 4s (a₁g), 4p (t₁u), 3d (t₂g + e_g). Ligand σ-SALCs: a₁g + t₁u + e_g. Bonding a₁g, t₁u, e_g (12 e from the ligands); non-bonding t₂g⁶; antibonding e_g*³; a₁g* and t₁u* empty. The single hole in e_g* gives the Jahn–Teller distortion. ([[CH11 Ligand-Field Theory - Molecular Orbitals of Complexes]])
 > 2. (a) ClO₄⁻ + 2H⁺ + 2e⁻ → ClO₃⁻ + H₂O, E° = 1.20 V.
 >    (b) Concentration cell. Anode: Zn → Zn²⁺ (0.10 M) + 2e⁻. Cathode: Zn²⁺ (0.50 M) + 2e⁻ → Zn. $E=-\frac{0.0592}{2}\log\frac{0.10}{0.50}=$ **+0.021 V**: spontaneous. $E^\circ_{\rm cell}=0$ for any concentration cell.

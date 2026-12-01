@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Octet Rule
 
-An empirical principle stating that atoms share valence electrons with adjacent atoms until each constituent atom achieves a stable closed configuration of eight valence electrons. It provides the governing criterion for constructing standard Lewis electron-dot diagrams.
+> [!result] Source note
+> An empirical principle stating that atoms share valence electrons with adjacent atoms until each constituent atom achieves a stable closed configuration of eight valence electrons. It provides the governing criterion for constructing standard Lewis electron-dot diagrams.
 
 ## Links
 - part-of:: [[zettel/lewis-theory-of-covalent-bonding]] — The octet rule serves as the guiding criterion within Lewis theory to determine proper electron-pair distribution

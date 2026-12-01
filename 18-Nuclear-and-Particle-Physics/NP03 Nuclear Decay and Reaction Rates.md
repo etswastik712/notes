@@ -28,6 +28,12 @@ tags: [subject/nuclear-particle, type/chapter, extra/book, extra/beyond, src/boo
 > - Compute a half-life, branching fraction and reaction $Q$ value.
 > - Identify which parts of an allowed decay require a nuclear matrix element or barrier model.
 
+> [!definition] Definition · Lifetime and width
+> The mean life is the average time from preparation to decay. The full width at half maximum is the separation of the two energies at which a line has half its peak intensity.
+
+> [!model] Model · Constant decay probability per unit time
+> For an isolated state in its exponential regime, each surviving member has probability $\lambda dt$ to decay in a short interval. Daughter populations and competing channels must be counted separately.
+
 ## Rate, lifetime and energy release
 
 <span class="scope-extra-book">extra · book</span> *Krane chs. 6, 8–11, 13–14; Griffiths §6.2*
@@ -42,12 +48,19 @@ If each nucleus has constant probability $\lambda\,dt$ of decaying over $dt$, $d
 
 ### Determine whether a daughter accumulates
 
-For parent rate $\lambda_p$ and daughter rate $\lambda_d$, assume one branch with fraction $b$, no initial daughter and no further feed. Solve $\dot N_d+\lambda_dN_d=b\lambda_pN_0e^{-\lambda_p t}$ by multiplying by $e^{\lambda_dt}$ and integrating from zero:
-$$
-N_d(t)=\frac{b\lambda_pN_0}{\lambda_d-\lambda_p}
-\big(e^{-\lambda_p t}-e^{-\lambda_dt}\big).
-$$
-For equal rates the limit is $b\lambda_pN_0te^{-\lambda_pt}$. For a stable daughter use $\lambda_d=0$ to recover $N_d=bN_0(1-e^{-\lambda_pt})$. The daughter *activity* is $\lambda_dN_d$, which vanishes in that stable limit even though its population rises.
+> [!derivation] Derivation
+> **1.** For parent rate $\lambda_p$ and daughter rate $\lambda_d$, assume one branch with fraction $b$, no initial daughter and no further feed.
+>
+> **2.** Solve $\dot N_d+\lambda_dN_d=b\lambda_pN_0e^{-\lambda_p t}$ by multiplying by $e^{\lambda_dt}$ and integrating from zero:
+> $$
+> N_d(t)=\frac{b\lambda_pN_0}{\lambda_d-\lambda_p}
+> \big(e^{-\lambda_p t}-e^{-\lambda_dt}\big).
+> $$
+> For equal rates the limit is $b\lambda_pN_0te^{-\lambda_pt}$.
+>
+> **3.** For a stable daughter use $\lambda_d=0$ to recover $N_d=bN_0(1-e^{-\lambda_pt})$.
+>
+> **4.** The daughter *activity* is $\lambda_dN_d$, which vanishes in that stable limit even though its population rises.
 
 > [!example] Locate the maximum before quoting an activity · 🔵 Extra beyond
 > With parent and daughter half-lives four hours and one hour, $\lambda_d=4\lambda_p$. Differentiating the population shows a maximum at $t=\ln(\lambda_d/\lambda_p)/(\lambda_d-\lambda_p)=8/3$ hours. At that moment production equals loss, not because the parent stopped changing, but because its decreasing feed has just fallen to the daughter's instantaneous demand.
@@ -83,7 +96,16 @@ The relative vector and axial coupling strengths are physical inputs for the nuc
 
 ### Derive the allowed beta spectrum shape in a simple limit
 
-Ignore recoil and neutrino mass. Energy conservation fixes $E_\nu=E_0-E_e$. At fixed electron energy the neutrino momentum phase-space density contains $p_\nu^2dp_\nu$ and its energy delta turns the radial integral into a factor $p_\nu^2$. The electron measure $p_e^2dp_e=p_eE_e\,dE_e$ gives the other phase-space factor. For an allowed transition environmental wave corrections enter through $F(Z,E_e)$, giving the shape stated above. Spin sums, the weak coupling and the reduced nuclear matrix element set the strength. If recoil or neutrino mass matters near the endpoint, use the complete relation between neutrino momentum and energy.
+> [!derivation] Derivation
+> **1.** Ignore recoil and neutrino mass. Energy conservation fixes $E_\nu=E_0-E_e$.
+>
+> **2.** At fixed electron energy the neutrino momentum phase-space density contains $p_\nu^2dp_\nu$ and its energy delta turns the radial integral into a factor $p_\nu^2$.
+>
+> **3.** The electron measure $p_e^2dp_e=p_eE_e\,dE_e$ gives the other phase-space factor.
+>
+> **4.** For an allowed transition environmental wave corrections enter through $F(Z,E_e)$, giving the shape stated above. Spin sums, the weak coupling and the reduced nuclear matrix element set the strength.
+>
+> **5.** If recoil or neutrino mass matters near the endpoint, use the complete relation between neutrino momentum and energy.
 
 > [!intuition] Why a three-body decay gives a continuous spectrum
 > The electron and neutrino can share the available kinetic energy in many ways while the daughter carries recoil. Near the endpoint the neutrino has little available momentum and its phase space shrinks. Two-body alpha decay instead fixes a definite kinetic-energy split for each resolved daughter level.
@@ -95,20 +117,33 @@ Ignore recoil and neutrino mass. Energy conservation fixes $E_\nu=E_0-E_e$. At f
 
 <span class="scope-extra-book">extra · book</span> *Isolated unstable level observed through its decay products*
 
-If the probability for the prepared level to survive to time $t$ is $e^{-t/\tau}$, its *amplitude* has magnitude $e^{-t/(2\tau)}$. A level of energy $E_R$ accumulates phase $e^{-iE_Rt/\hbar}$. Prepare it at $t=0$ and analyse the amplitude at measured energy $E$ by a Fourier transform:
-$$
-A(E)\propto\int_0^\infty dt\,
- e^{i(E-E_R)t/\hbar}e^{-t/(2\tau)}
-=\frac{1}{1/(2\tau)-i(E-E_R)/\hbar}.
-$$
-The positive real part of the denominator makes the upper-end term vanish. Taking its modulus squared gives a line proportional to $[(E-E_R)^2+(\hbar/2\tau)^2]^{-1}$. At the peak the denominator equals $(\hbar/2\tau)^2$. To halve the peak height, double the denominator, which gives the two energies $E_R\pm\hbar/(2\tau)$. Their separation is the full width $\Gamma=\hbar/\tau$. This argument fixes the factor of two that an uncertainty-principle estimate leaves ambiguous.
+> [!proposition] Proposition · Width of an exponentially decaying level
+> For an isolated level with exponential survival, the intrinsic line has full width at half maximum equal to the reduced Planck constant divided by the mean life.
 
-If two independent decay channels have short-time probabilities $\lambda_1dt$ and $\lambda_2dt$, survival over $dt$ is $1-(\lambda_1+\lambda_2)dt$ to first order. Therefore $\tau^{-1}=\lambda_1+\lambda_2$ and $\Gamma=\Gamma_1+\Gamma_2$, with $\Gamma_i=\hbar\lambda_i$. The probability of eventually seeing channel 1 is the integral $\int_0^\infty\lambda_1 e^{-t/\tau}dt=\Gamma_1/\Gamma$. Opening another channel broadens the intrinsic line and changes the first channel's branching fraction, even at fixed $\lambda_1$.
+> [!derivation]+ Derivation · Width of an exponentially decaying level
+>
+> **1. Transform the decaying amplitude to energy space.**
+>
+> If the probability for the prepared level to survive to time $t$ is $e^{-t/\tau}$, its *amplitude* has magnitude $e^{-t/(2\tau)}$. A level of energy $E_R$ accumulates phase $e^{-iE_Rt/\hbar}$. Prepare it at $t=0$ and analyse the amplitude at measured energy $E$ by a Fourier transform:
+> $$
+> A(E)\propto\int_0^\infty dt\,
+>  e^{i(E-E_R)t/\hbar}e^{-t/(2\tau)}
+> =\frac{1}{1/(2\tau)-i(E-E_R)/\hbar}.
+> $$
+>
+> **2. Locate the half-height points.**
+>
+> The positive real part of the denominator makes the upper-end term vanish. Taking its modulus squared gives a line proportional to $[(E-E_R)^2+(\hbar/2\tau)^2]^{-1}$. At the peak the denominator equals $(\hbar/2\tau)^2$. To halve the peak height, double the denominator, which gives the two energies $E_R\pm\hbar/(2\tau)$. Their separation is the full width $\Gamma=\hbar/\tau$. This argument fixes the factor of two that an uncertainty-principle estimate leaves ambiguous.
+>
+> **3. Derive partial widths and branching fractions.**
+>
+> If two independent decay channels have short-time probabilities $\lambda_1dt$ and $\lambda_2dt$, survival over $dt$ is $1-(\lambda_1+\lambda_2)dt$ to first order. Therefore $\tau^{-1}=\lambda_1+\lambda_2$ and $\Gamma=\Gamma_1+\Gamma_2$, with $\Gamma_i=\hbar\lambda_i$. The probability of eventually seeing channel 1 is the integral $\int_0^\infty\lambda_1 e^{-t/\tau}dt=\Gamma_1/\Gamma$. Opening another channel broadens the intrinsic line and changes the first channel's branching fraction, even at fixed $\lambda_1$.
 
 > [!example] Does the spectrometer resolve the lifetime? · 🔵 Extra beyond
 > For $\tau=10^{-12}$ s and $\hbar\simeq6.58\times10^{-16}$ eV s the intrinsic width is $6.58\times10^{-4}$ eV. An instrument with a $0.10$ eV response will mostly measure its own response width. Equating that observed width to $\hbar/\tau$ would infer a much shorter lifetime. A timing measurement or a response fit is needed.
 
-An exponential over the relevant time interval and a slowly varying coupling to the decay channel are model inputs. Exact short-time and very late-time departures from exponential survival and interference among overlapping resonances are outside this line-shape derivation.
+> [!derivation] Derivation
+> An exponential over the relevant time interval and a slowly varying coupling to the decay channel are model inputs. Exact short-time and very late-time departures from exponential survival and interference among overlapping resonances are outside this line-shape derivation.
 
 ## Reactions, resonances and energetics
 
@@ -150,7 +185,7 @@ flowchart LR
 1. Two decay channels have rates $2$ and $3\,\mathrm{s^{-1}}$. Find lifetime and branch to the first.
 2. Find the $Q$ value for going from total incoming rest-energy $100$ MeV to outgoing $105$ MeV.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $\tau=1/5=0.20\,\mathrm s$ and branch $2/5=0.40$.
 > 2. $Q=-5$ MeV. Fixed-target recoil generally raises the actual lab kinetic threshold above $5$ MeV.
 
@@ -160,7 +195,7 @@ flowchart LR
 
 A toy excited $2^+$ level decays to a $0^+$ ground state. An internal-conversion electron is emitted in one quarter as many decays as gamma photons of that transition, and the level's half-life is $2.0$ ns. Assume there are no other branches. Find the photon multipole and the two partial rates.
 
-> [!derivation]- Worked solution
+> [!solution]- Worked solution
 > 1. Angular momentum conservation allows only $L=2$ and the even parity change selects electric quadrupole E2. Internal conversion provides a different way to transfer the same nuclear excitation energy.
 > 2. The total rate is $\ln2/(2.0\times10^{-9}\mathrm s)=3.47\times10^8\,\mathrm{s^{-1}}$. If the conversion rate is $0.25\lambda_\gamma$, solve $1.25\lambda_\gamma=\lambda$. This gives $\lambda_\gamma\simeq2.77\times10^8$ and $\lambda_{\rm conv}\simeq0.693\times10^8\,\mathrm{s^{-1}}$.
 > 3. A photon count estimates only the radiative partial rate after correcting the observing efficiency. A rate inferred from the total lifetime without accounting for conversion would overstate the reduced E2 radiation strength.

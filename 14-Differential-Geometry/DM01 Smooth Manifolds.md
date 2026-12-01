@@ -57,7 +57,7 @@ flowchart LR
 ## 1. Topological manifolds
 <span class="scope-extra-book">extra · book</span> *Lee Ch. 1, Thm 1.2, Example 1.3–1.9, Lemma 1.10, Props. 1.11–1.16, Thm 1.15*
 
-> [!key] Definition
+> [!definition] Definition
 > A **topological $n$-manifold** is a topological space $M$ that is (i) **Hausdorff**, (ii) **second-countable**, and (iii) **locally Euclidean of dimension $n$**: every $p\in M$ has an open neighbourhood $U$ homeomorphic to an open subset of $\mathbb R^n$. Such a homeomorphism $\varphi:U\to\widehat U\subseteq\mathbb R^n$ is a **(coordinate) chart**; $U$ is a **coordinate domain** and $\varphi=(x^1,\dots,x^n)$ gives the **local coordinates** of the points of $U$.
 
 > [!intuition] Why each axiom
@@ -85,9 +85,11 @@ are smooth (i.e. $C^\infty$ maps between open subsets of $\mathbb R^n$); charts 
 > [!key] Proposition (HW1 Q1; Lee Prop. 1.17)
 > Let $M$ be a topological manifold. (a) Every smooth atlas $\mathcal A$ is contained in a **unique** maximal smooth atlas, namely $\mathcal A_{\max}=\{\text{charts compatible with every chart of }\mathcal A\}$. (b) Two smooth atlases $\mathcal A_1,\mathcal A_2$ determine the **same** smooth structure iff $\mathcal A_1\cup\mathcal A_2$ is a smooth atlas.
 
-> [!derivation]- Proof
-> (a) *$\mathcal A_{\max}$ is an atlas:* given charts $(V,\psi),(W,\chi)\in\mathcal A_{\max}$ and $p\in V\cap W$, pick $(U,\varphi)\in\mathcal A$ with $p\in U$. Near $\varphi(p)$ (on $\varphi(U\cap V\cap W)$) the transition is a composite $\chi\circ\psi^{-1}=(\chi\circ\varphi^{-1})\circ(\varphi\circ\psi^{-1})$ of smooth maps, hence smooth near $\psi(p)$; $p$ was arbitrary, so $\chi\circ\psi^{-1}$ is smooth on $\psi(V\cap W)$. *Maximal:* a chart compatible with every chart of $\mathcal A_{\max}$ is compatible with those of $\mathcal A\subseteq\mathcal A_{\max}$, so it lies in $\mathcal A_{\max}$. *Unique:* any maximal atlas $\mathcal B\supseteq\mathcal A$ consists of charts compatible with $\mathcal A$, so $\mathcal B\subseteq\mathcal A_{\max}$, and maximality of $\mathcal B$ gives equality.
-> (b) If $\mathcal A_1\cup\mathcal A_2$ is a smooth atlas then $\mathcal A_1,\mathcal A_2$ lie in its maximal atlas, which therefore equals both $(\mathcal A_1)_{\max}$ and $(\mathcal A_2)_{\max}$. Conversely if $(\mathcal A_1)_{\max}=(\mathcal A_2)_{\max}$ then every chart of $\mathcal A_2$ is compatible with every chart of $\mathcal A_1$, so the union is a smooth atlas. $\square$
+> [!proof]- Proof
+> **1.** (a) *$\mathcal A_{\max}$ is an atlas:* given charts $(V,\psi),(W,\chi)\in\mathcal A_{\max}$ and $p\in V\cap W$, pick $(U,\varphi)\in\mathcal A$ with $p\in U$. Near $\varphi(p)$ (on $\varphi(U\cap V\cap W)$) the transition is a composite $\chi\circ\psi^{-1}=(\chi\circ\varphi^{-1})\circ(\varphi\circ\psi^{-1})$ of smooth maps, hence smooth near $\psi(p)$; $p$ was arbitrary, so $\chi\circ\psi^{-1}$ is smooth on $\psi(V\cap W)$. *Maximal:* a chart compatible with every chart of $\mathcal A_{\max}$ is compatible with those of $\mathcal A\subseteq\mathcal A_{\max}$, so it lies in $\mathcal A_{\max}$. *Unique:* any maximal atlas $\mathcal B\supseteq\mathcal A$ consists of charts compatible with $\mathcal A$, so $\mathcal B\subseteq\mathcal A_{\max}$, and maximality of $\mathcal B$ gives equality.
+> (b) If $\mathcal A_1\cup\mathcal A_2$ is a smooth atlas then $\mathcal A_1,\mathcal A_2$ lie in its maximal atlas, which therefore equals both $(\mathcal A_1)_{\max}$ and $(\mathcal A_2)_{\max}$.
+>
+> **2.** Conversely if $(\mathcal A_1)_{\max}=(\mathcal A_2)_{\max}$ then every chart of $\mathcal A_2$ is compatible with every chart of $\mathcal A_1$, so the union is a smooth atlas. $\square$
 
 > [!pitfall] A smooth structure is extra data
 > The *same* topological manifold can have several smooth structures (§5), and "this atlas is smooth" refers to **a choice**. One checks smoothness of an atlas by computing its transition maps, never by a property of the space alone.
@@ -120,7 +122,7 @@ Then **$\psi_2\circ\psi_1^{-1}(w)=w/|w|^2$** on $\mathbb R^2\setminus\{0\}$, the
 > [!intuition] Build a manifold from charts, not from a topology
 > Often the *set* is given (all tangent vectors, all $k$-planes) together with natural "coordinate" maps, but no topology. The lemma says that if the coordinate maps overlap smoothly and satisfy two mild finiteness/separation conditions, there is exactly one topology and smooth structure making them charts.
 
-> [!key] Smooth Manifold Chart Lemma (Lee Lemma 1.35)
+> [!theorem] Smooth Manifold Chart Lemma (Lee Lemma 1.35)
 > Let $M$ be a **set**, and suppose we are given subsets $U_\alpha\subseteq M$ and maps $\varphi_\alpha:U_\alpha\to\mathbb R^n$ such that
 > (i) each $\varphi_\alpha$ is a bijection of $U_\alpha$ onto an **open** subset of $\mathbb R^n$;
 > (ii) each $\varphi_\alpha(U_\alpha\cap U_\beta)$ is open in $\mathbb R^n$;
@@ -129,7 +131,7 @@ Then **$\psi_2\circ\psi_1^{-1}(w)=w/|w|^2$** on $\mathbb R^2\setminus\{0\}$, the
 > (v) for $p\ne q$ in $M$, either both lie in some $U_\alpha$, or there are **disjoint** $U_\alpha\ni p$, $U_\beta\ni q$.
 > Then $M$ has a **unique** smooth manifold structure for which each $(U_\alpha,\varphi_\alpha)$ is a smooth chart.
 
-> [!derivation]- Idea of the proof
+> [!proof]- Proof · Idea of the proof
 > Declare the sets $\varphi_\alpha^{-1}(W)$, $W\subseteq\varphi_\alpha(U_\alpha)$ open, to be a basis (they satisfy the basis conditions because of (i)–(ii)); each $\varphi_\alpha$ is then a homeomorphism onto its image. (iv) gives second-countability (countably many $U_\alpha$, each with a countable basis), (v) gives Hausdorff, (iii) says the $\varphi_\alpha$ form a smooth atlas, and uniqueness holds because a topology and smooth structure making the $\varphi_\alpha$ smooth charts is forced to contain these basis sets. $\square$
 
 > [!example] A worked use of the lemma: $S^n$ from two copies of $\mathbb R^n$, and why the line with two origins fails
@@ -154,7 +156,8 @@ The chart $\varphi(x)=x^3$ is a homeomorphism $\mathbb R\to\mathbb R$, so $\{(\m
 ## 6. Manifolds with boundary
 <span class="scope-extra-book">extra · book</span> *Lee pp. 24–29, Thm 1.37*
 
-A **manifold with boundary** is a second-countable Hausdorff space locally homeomorphic to open subsets of the **closed upper half-space** $\mathbb H^n=\{x^n\ge0\}$. A point is a **boundary point** if some (hence, by Thm 1.37, every) chart sends it to $\partial\mathbb H^n=\{x^n=0\}$. The closed ball, closed hemisphere and $[0,1]\times M$ are examples; smooth charts need transition maps that extend to smooth maps on open sets of $\mathbb R^n$. The boundary of a smooth $n$-manifold with boundary is a properly embedded $(n-1)$-dimensional submanifold without boundary (Lee Thm 5.11; invariance of the boundary: Thm 1.46). Manifolds with boundary play a role in flows ([[DM12 Integral Curves, Flows and Flowouts]], Lee Ch. 9 §4) and integration; here they are only recorded.
+> [!definition] Definition
+> A **manifold with boundary** is a second-countable Hausdorff space locally homeomorphic to open subsets of the **closed upper half-space** $\mathbb H^n=\{x^n\ge0\}$. A point is a **boundary point** if some (hence, by Thm 1.37, every) chart sends it to $\partial\mathbb H^n=\{x^n=0\}$. The closed ball, closed hemisphere and $[0,1]\times M$ are examples; smooth charts need transition maps that extend to smooth maps on open sets of $\mathbb R^n$. The boundary of a smooth $n$-manifold with boundary is a properly embedded $(n-1)$-dimensional submanifold without boundary (Lee Thm 5.11; invariance of the boundary: Thm 1.46). Manifolds with boundary play a role in flows ([[DM12 Integral Curves, Flows and Flowouts]], Lee Ch. 9 §4) and integration; here they are only recorded.
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: Charts on the sphere: stereographic projection and the transition map
@@ -196,7 +199,7 @@ A **manifold with boundary** is a second-countable Hausdorff space locally homeo
 9. **Another structure on $\mathbb R$.** Show that $x\mapsto x^3$ and $x\mapsto x^5$ define the *same* smooth structure iff the transition $y\mapsto y^{5/3}$ is a diffeomorphism; decide.
 10. **Infinitely many structures.** Fill in the proof that $F_s\circ\varphi\circ(F_t\circ\varphi)^{-1}=F_{s/t}$ and that $F_r$ ($r>0$) is a diffeomorphism of $\mathbb R^m$ only for $r=1$.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. If $(V,\psi)$ is compatible with all of $\mathcal A$ it belongs to $\mathcal A_{\max}$ by definition. For $\mathcal A_{\max}$ an atlas: for $(V,\psi),(W,\chi)\in\mathcal A_{\max}$ and $p\in V\cap W$ pick $(U,\varphi)\in\mathcal A\ni p$; $\chi\circ\psi^{-1}=(\chi\circ\varphi^{-1})\circ(\varphi\circ\psi^{-1})$ is smooth near $\psi(p)$. (See the proof in §2.)
 > 2. $U_3^-=\{z<0\}$ and $U_2^+=\{y>0\}$; overlap $\{y>0,z<0\}$. $(\varphi_3^-)^{-1}(x,y)=(x,y,-\sqrt{1-x^2-y^2})$ and $\varphi_2^+(x,y,z)=(x,z)$, so $\varphi_2^+\circ(\varphi_3^-)^{-1}(x,y)=(x,-\sqrt{1-x^2-y^2})$ on $\{x^2+y^2<1,\,y>0\}$. Jacobian $\begin{pmatrix}1&0\\ x/\sqrt{1-x^2-y^2}&\ y/\sqrt{1-x^2-y^2}\end{pmatrix}$, so $\det=y/\sqrt{1-x^2-y^2}\ne0$ since $y>0$.
 > 3. The line from $N=(0,0,1)$ through $q=(x,y,z)$ meets $z=0$ at $N+t(q-N)$ with $1+t(z-1)=0$, $t=1/(1-z)$: $\psi_1(q)=(x,y)/(1-z)$. Inverting with $|w|^2=(x^2+y^2)/(1-z)^2=(1+z)/(1-z)$ gives $z=(|w|^2-1)/(|w|^2+1)$ and $(x,y)=w(1-z)=2w/(|w|^2+1)$. $\psi_2=(x,y)/(1+z)$ gives $\psi_2\psi_1^{-1}(w)=\dfrac{2w/(|w|^2+1)}{1+(|w|^2-1)/(|w|^2+1)}=\dfrac{2w}{2|w|^2}=w/|w|^2$. The Jacobian of $w\mapsto w/|w|^2$ is $\dfrac1{|w|^2}\big(I-2\hat w\hat w^T\big)$, a reflection scaled by $1/|w|^2$, so $\det=-1/|w|^4$.

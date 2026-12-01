@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Exchangeability in Sequential Sampling Without Replacement
 
-The property that in sequential sampling without replacement from an urn containing black and white balls, any specific sequence containing a fixed count of black and white balls occurs with identical probability regardless of the extraction order.
+> [!definition] Definition
+> The property that in sequential sampling without replacement from an urn containing black and white balls, any specific sequence containing a fixed count of black and white balls occurs with identical probability regardless of the extraction order.
 
 $$\frac{b(b-1)\cdots(b-\ell+1)w(w-1)\cdots(w-k+\ell+1)}{(b+w)(b+w-1)\cdots(b+w-k+1)}$$
 

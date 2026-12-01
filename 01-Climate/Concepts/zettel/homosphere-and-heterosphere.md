@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Homosphere and Heterosphere
 
-The chemical classification of atmospheric layers where turbulent mixing below ~100 km maintains uniform major gas ratios (homosphere), contrasted with the region above 100 km where molecular diffusion separates gases by molecular weight (heterosphere).
+> [!result] Source note
+> The chemical classification of atmospheric layers where turbulent mixing below ~100 km maintains uniform major gas ratios (homosphere), contrasted with the region above 100 km where molecular diffusion separates gases by molecular weight (heterosphere).
 
 ## Links
 - used-in:: [[zettel/atmospheric-gas-lifetime]] — Uniform composition in the homosphere depends on whether gas lifetimes exceed the global turbulent mixing time

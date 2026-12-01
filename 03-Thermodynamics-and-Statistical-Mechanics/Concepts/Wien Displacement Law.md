@@ -14,11 +14,11 @@ tags: [subject/thermo, type/concept, taught, extra/beyond, src/argha, src/suhas-
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** $\lambda_mT=2898$ µm K (Argha L3, Suhas) · 🔵 **extra:** derivation, conventions
 
+> [!result] Statement
+> The wavelength of maximum emission scales inversely with temperature: $\lambda_mT=b=2897.8\ \mu\mathrm{m\,K}$.
+
 > [!intuition] In one picture
 > Hotter ⇒ bluer. A candle is orange, the Sun is yellow-white, a welding arc is blue-white: the peak colour slides to shorter wavelength in inverse proportion to $T$.
-
-> [!key] Statement
-> The wavelength of maximum emission scales inversely with temperature: $\lambda_mT=b=2897.8\ \mu\mathrm{m\,K}$.
 
 Sun (5772 K): 0.50 µm (visible). Earth (288 K): 10.1 µm; (255 K): 11.4 µm (thermal infrared). Human skin (305 K): 9.5 µm.
 

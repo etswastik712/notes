@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Raw Moment
 
-The expectation of the n-th power of a random variable X for any positive integer n. For a discrete random variable taking values x_i, it is computed by weighting x_i^n by the corresponding probability mass function p(x_i).
+> [!result] Source note
+> The expectation of the n-th power of a random variable X for any positive integer n. For a discrete random variable taking values x_i, it is computed by weighting x_i^n by the corresponding probability mass function p(x_i).
 
 $$E[X^n]$$
 

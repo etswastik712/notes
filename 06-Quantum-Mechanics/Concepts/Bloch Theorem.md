@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, extra/beyond, src/own-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🔵 **Extra · beyond:** [[QM08 Quantum Tunnelling]] §8.
 
+> [!theorem] Theorem · Bloch Theorem
+> $\psi_q(x+a)=e^{iqa}\psi_q(x)$, $\psi_q=e^{iqx}u_q(x)$, $u_q(x+a)=u_q(x)$. The translation operator $T_a=e^{-i\hat pa/\hbar}$ commutes with $H$, so $e^{-iqa}$ labels the state; $q$ is defined modulo $2\pi/a$.
+
 > [!intuition] In one picture
 > In a periodic potential every eigenstate is a plane wave modulated by a function with the same period as the lattice.
-
-> [!key] Definition and key results
-> $\psi_q(x+a)=e^{iqa}\psi_q(x)$, $\psi_q=e^{iqx}u_q(x)$, $u_q(x+a)=u_q(x)$. The translation operator $T_a=e^{-i\hat pa/\hbar}$ commutes with $H$, so $e^{-iqa}$ labels the state; $q$ is defined modulo $2\pi/a$.
 
 Consequence: energies form bands $E_n(q)$ separated by gaps.
 

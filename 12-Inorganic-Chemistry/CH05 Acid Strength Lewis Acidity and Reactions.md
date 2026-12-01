@@ -85,7 +85,7 @@ Oxo acids occur where the central element is in a **high oxidation state**. Thei
 
 **Substituted oxo acids (slide 69).** The OH of sulfuric acid can be replaced: **fluorosulfonic acid $\mathrm{O_2SF(OH)}$** and **aminosulfonic acid $\mathrm{O_2S(NH_2)(OH)}$**; also $\mathrm{CF_3SO_3H}$ ($\mathrm{O_2S(CF_3)(OH)}$). F is highly electronegative and gives S a **higher effective positive charge**, hence a **stronger acid**. In contrast **$\mathrm{NH_2}$ has a lone pair that can donate to S by $\pi$ bonding**, reducing the positive charge on S and weakening the acid. (CF$_3$SO$_3$H, triflic acid, is among the strongest simple acids.)
 
-> [!derivation] Pauling's rules, tested (🔵, 12 acids)
+> [!derivation] Derivation · Pauling's rules, tested (🔵, 12 acids)
 > Write the acid as $\mathrm{XO}_n\mathrm{(OH)}_m$, with $n$ the number of **non-protonated oxygens** (oxo groups). Then
 > $$\mathrm pK_a^{(1)}\approx8-5n,\qquad\mathrm pK_a^{(k+1)}\approx\mathrm pK_a^{(k)}+5.$$
 >
@@ -140,7 +140,8 @@ In MO language (CH03/CH04), the acid's LUMO is an *empty non-bonding $p$* (type 
 **Silicon and tin (slide 73).** Expansion of the valence shell and **hypervalence**: $\mathrm{SiF_4+2HF\to[SiF_6]^{2-}+2H^+}$ ($\mathrm{Ge}$ similarly); $\mathrm F^-$ from HF can displace $\mathrm{O^{2-}}$ from Si, the chemistry of **glass corrosion**. **The acidity order $\mathrm{SiI_4<SiBr_4<SiCl_4<SiF_4}$** follows the electron-withdrawing power of the halogen — **the opposite of the boron order**, because Si has no vacant $p$ with back-donation to be saturated; its acid orbital is a $\sigma^*$/valence-shell expansion that electronegative F makes more accessible. **$\mathrm{SnCl_2}$ is both a Lewis acid and a base**: it adds $\mathrm{Cl^-}$ to give $\mathrm{SnCl_3^-}$ (acid at the Sn empty orbital), and $\mathrm{SnCl_3^-}$ then donates its Sn lone pair, e.g. in **$\mathrm{(CO)_5Mn{\leftarrow}SnCl_3}$**.
 
 ### 4.2 Nitrogen and oxygen groups (slides 74–75)
-**$\mathrm{SbF_5}$** is among the most important Lewis acids: it can make **some of the strongest Brønsted acids**. A **superacid** is a mixture that can protonate almost any organic compound; made by dissolving $\mathrm{SbF_5}$ in $\mathrm{HSO_3F}$ and $\mathrm{SO_3}$. The simplest reaction is $\mathrm{SbF_5+2HF\to[SbF_6]^-+[H_2F]^+}$; in the mixture the **doubly protonated fluorosulfonate** is the powerful Brønsted acid (slide 74 pictures). The Lewis acid ($\mathrm{SbF_5}$) takes up the fluoride, leaving a very weakly basic anion and thus a proton that is almost "naked".
+> [!definition] Definition
+> **$\mathrm{SbF_5}$** is among the most important Lewis acids: it can make **some of the strongest Brønsted acids**. A **superacid** is a mixture that can protonate almost any organic compound; made by dissolving $\mathrm{SbF_5}$ in $\mathrm{HSO_3F}$ and $\mathrm{SO_3}$. The simplest reaction is $\mathrm{SbF_5+2HF\to[SbF_6]^-+[H_2F]^+}$; in the mixture the **doubly protonated fluorosulfonate** is the powerful Brønsted acid (slide 74 pictures). The Lewis acid ($\mathrm{SbF_5}$) takes up the fluoride, leaving a very weakly basic anion and thus a proton that is almost "naked".
 
 **$\mathrm{SO_2}$ is both acid and base** (slide 75). As a **base** it can donate **O or S lone pairs**: O-bound to $\mathrm{SbF_5}$ ($\mathrm{F_5Sb{-}OSO}$), S-bound when the acid is a soft metal such as Ru(III) (CH06). As an **acid** it takes a pair into S: $\mathrm{SO_2+OH^-\to HSO_3^-}$, $\mathrm{SO_2+H_2O\to H_2SO_3}$ (Tutorial 3 Q9). **$\mathrm{SO_3}$ is a strong Lewis acid and a weak base**; its acidity gives **oleum**: $\mathrm{SO_3+H_2SO_4\to H_2S_2O_7}$.
 
@@ -205,7 +206,7 @@ Magic acid, $\mathrm{HSO_3F+SbF_5}$: the equilibrium $\mathrm{SbF_5+HSO_3F\right
 9. **$\mathrm{I_3^-}$.** What fraction of dissolved iodine is $\mathrm{I_3^-}$ in 0.05 M KI ($K=700$)?
 10. **Reaction type.** Classify: (a) $\mathrm{NH_3+BF_3\to H_3NBF_3}$, (b) $\mathrm{Me_3SiI+AgBr\to Me_3SiBr+AgI}$, (c) $\mathrm{[Cu(NH_3)_4]^{2+}+4CN^-\to[Cu(CN)_4]^{2-}+4NH_3}$, (d) $\mathrm{H_2O+NH_3\to OH^-+NH_4^+}$.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. Aqua; hydroxo; oxo; hydroxo ($n=0$: all $\mathrm{OH}$, no oxo); oxo.
 > 2. $\mathrm{HClO_4}$ ($n=3$): $-7$ (obs. −8); $\mathrm{H_3AsO_4}$ ($n=1$): $+3$ (obs. 2.3); $\mathrm{H_2SO_3}$ ($n=1$): $+3$ (obs. 1.8); $\mathrm{HOBr}$ ($n=0$): $+8$ (obs. 8.6).
 > 3. $\mathrm{CF_3COOH}$ (0.2) $>\mathrm{CCl_3COOH}$ (0.65) $>\mathrm{HCOOH}$ (3.75) $>\mathrm{CH_3COOH}$ (4.76): F is more electronegative than Cl (stronger −I), and $\mathrm{CH_3}$ is electron-*donating* (+I), which weakens the acid, while H is neutral.

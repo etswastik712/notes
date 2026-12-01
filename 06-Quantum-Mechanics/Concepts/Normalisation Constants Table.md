@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, taught, extra/beyond, src/lecture-notes, src/ow
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** box, ring, Gaussian, $\psi_0$ constants. · 🔵 **extra · beyond:** $\psi_n$ in three ways and the continuum case.
 
+> [!definition] Definition
+> $\int|\psi|^2\mathrm dx=1$ fixes $|N|$; the phase is free.
+
 > [!intuition] In one picture
 > One place to look up "what constant makes this state normalised?".
-
-> [!key] Definition
-> $\int|\psi|^2\mathrm dx=1$ fixes $|N|$; the phase is free.
 
 | State | $N$ | Because |
 |---|---|---|

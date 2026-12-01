@@ -125,7 +125,7 @@ Replacing $r$ by $r'$ in $\frac1N\frac{dN}{dt}=r$ gives the **continuous logisti
 
 $$\boxed{\frac{dN}{dt}=rN\Big(1-\frac NK\Big)}\qquad\text{[[Logistic Growth]]}$$
 
-> [!derivation] Solving the logistic
+> [!derivation] Derivation · Solving the logistic
 > Separate variables and use partial fractions, $\dfrac{1}{N(1-N/K)}=\dfrac1N+\dfrac{1/K}{1-N/K}$:
 > $$\int\Big(\frac1N+\frac1{K-N}\Big)dN=\int r\,dt\ \Longrightarrow\ \ln\frac{N}{K-N}=rt+C\ \Longrightarrow\ N(t)=\frac{K}{1+\dfrac{K-N_0}{N_0}\,e^{-rt}}.$$
 > **Properties.** (i) $N\to K$ as $t\to\infty$. (ii) Growth rate $\dot N=rN(1-N/K)$ is a parabola in $N$, largest at $N=K/2$ where $\dot N=rK/4$; the curve has its **inflection at $N=K/2$**. (iii) Fixed points $0$ (slope $r>0$: unstable) and $K$ (slope $-r<0$: stable), see [[Fixed Points and Linear Stability]]. (iv) Near $K$ the deviation decays as $e^{-rt}$: a **relaxation time of $1/r$** ([[Relaxation Time]]).
@@ -255,7 +255,7 @@ $$N_{t+1}=\lambda N_t\,(1+aN_t)^{-\beta}\qquad[[Hassell Model]]$$
 
 $\lambda$ is the growth-rate parameter; $a$ and $\beta$ regulate the density-dependent feedback. Its own bifurcation diagram against $\lambda$ (slide 28, $\lambda$ from 5 to 35) goes through the same stable-cycle-chaos sequence as the Ricker's.
 
-> [!derivation] Equilibrium and stability of the Hassell model
+> [!derivation] Derivation · Equilibrium and stability of the Hassell model
 > Fixed point: $\lambda(1+aN^*)^{-\beta}=1\Rightarrow 1+aN^*=\lambda^{1/\beta}$, so $N^*=(\lambda^{1/\beta}-1)/a$. Slope: with $f(N)=\lambda N(1+aN)^{-\beta}$,
 > $$f'(N^*)=1-\beta\,\frac{aN^*}{1+aN^*}=1-\beta\big(1-\lambda^{-1/\beta}\big).$$
 > **Monotone damping** needs $0\le f'<1$, i.e. $\beta(1-\lambda^{-1/\beta})\le1$; **damped oscillation** needs $-1<f'<0$; the equilibrium is **unstable** for $f'\le-1$, i.e. $\beta(1-\lambda^{-1/\beta})\ge2$. Consequences: if $\beta\le1$ ($\beta=1$ is the Beverton-Holt form) the approach is *always* monotone, whatever $\lambda$; instability needs $\beta>2$ and large $\lambda$ (for $\beta=3$, $\lambda>27$; for $\beta=6$, $\lambda>11.4$; for $\beta=10$, $\lambda>9.3$).
@@ -263,7 +263,7 @@ $\lambda$ is the growth-rate parameter; $a$ and $\beta$ regulate the density-dep
 > **What $\beta$ means.** At large $N$, $f(N)\approx\lambda a^{-\beta}N^{1-\beta}$.
 > - For $\beta\le1$, the next generation never *falls* as this one grows. More parents always mean at least as many offspring: the crowded parents share out the resource (**contest** competition). With no hump in $f$ there is nothing to overshoot with, so the approach to $N^*$ is monotone.
 > - For $\beta>1$, $f$ has a hump. Past it, more parents mean *fewer* offspring, because the resource is split so finely that most get too little (**scramble** competition). That is the overcompensation of §5.1.
-> 
+>
 > So $\beta$ measures how abrupt the density dependence is, and $\lambda$ how hard the population pushes against it. Cycles and chaos need both to be large.
 
 ![[fig_ee03_hassell_map.png|640]]
@@ -372,7 +372,7 @@ Both answers lead to the same moral for the course ([[Population Thinking]], [[M
 9. **Lattice.** Explain in four sentences why integer-valued dynamics cannot be chaotic, and why the effect nevertheless does not make long cycles unlikely at large $K$.
 10. **Exam-style.** "Simple population models predict chaos for high growth rates, but chaos is almost never observed." Give *two* explanations that appear in the lecture and the key evidence for each.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $r=\ln2/50=0.0139\ \text{yr}^{-1}$; $N(2000)=5.4\times10^{9}e^{0.0139\times7}=5.95\times10^{9}$.
 > 2. $\lambda=1.12$; $r=\ln1.12=0.1133\ \text{yr}^{-1}$; $t_d=\ln2/0.1133=6.1$ years.
 > 3. $b=400/3000=0.1333$, $d=150/3000=0.0500$ per month, so $r=b-d=0.0833$ per month and $N=3000\,e^{0.0833\times6}=4{,}946$. With a discrete step, $\lambda=1.0833$ and $N=3000\times1.0833^{6}=4{,}849$. The difference (2 %) comes from using $R=0.0833$ as if it were the continuous $r=\ln1.0833=0.0800$ (see the pitfall in §3.1).

@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, taught, src/lecture-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[PH2113_states_operators_notes.pdf#page=4|SO §4]].
 
+> [!definition] Definition
+> $\hat A\phi=a\phi$: $\phi$ is an **eigenstate** of $\hat A$ with **eigenvalue** $a$. In $\phi$ a measurement of $A$ gives $a$ with certainty: $\langle A\rangle=a$, $\Delta A=0$.
+
 > [!intuition] In one picture
 > An eigenstate is a state for which the question has a single, certain answer.
-
-> [!key] Definition
-> $\hat A\phi=a\phi$: $\phi$ is an **eigenstate** of $\hat A$ with **eigenvalue** $a$. In $\phi$ a measurement of $A$ gives $a$ with certainty: $\langle A\rangle=a$, $\Delta A=0$.
 
 ## Always ask: eigenstate of which operator?
 | state | $\hat p$ | $\hat H$ |

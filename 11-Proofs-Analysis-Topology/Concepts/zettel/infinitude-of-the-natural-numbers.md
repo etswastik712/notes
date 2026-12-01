@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Infinitude of the Natural Numbers
 
-The set of natural numbers N is an infinite set, proven by demonstrating a bijection between N and the proper subset of odd natural numbers.
+> [!definition] Definition
+> The set of natural numbers N is an infinite set, proven by demonstrating a bijection between N and the proper subset of odd natural numbers.
 
 $$f : \mathbb{N} \to O, \quad n \mapsto 2n - 1$$
 

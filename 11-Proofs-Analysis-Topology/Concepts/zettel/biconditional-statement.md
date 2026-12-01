@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Biconditional Statement
 
-A compound statement that is true precisely when both constituent statements share identical truth values.
+> [!result] Source note
+> A compound statement that is true precisely when both constituent statements share identical truth values.
 
 $$P \Leftrightarrow Q$$
 

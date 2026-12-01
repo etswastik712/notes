@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Hydrogen Atom Radial Wavefunctions
 
-The bound-state radial eigenfunctions of the hydrogen atom, expressed as an exponential decay multiplied by a power of r and an associated Laguerre polynomial.
+> [!result] Source note
+> The bound-state radial eigenfunctions of the hydrogen atom, expressed as an exponential decay multiplied by a power of r and an associated Laguerre polynomial.
 
 $$\psi_{n,l,m}(r, \theta, \phi) = N_{n,l} e^{-r/na} \left(\frac{2r}{na}\right)^l L_{n-l-1}^{2l+1}(2r/na) Y_{lm}(\theta, \phi)$$
 

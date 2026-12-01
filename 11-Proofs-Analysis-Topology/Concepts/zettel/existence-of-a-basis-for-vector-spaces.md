@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Existence of a Basis for Vector Spaces
 
-Every vector space over an arbitrary field possesses a basis, proven by treating the trivial space with the empty set and using Zorn's lemma on inclusion-ordered linearly independent subsets for non-trivial spaces.
+> [!result] Source note
+> Every vector space over an arbitrary field possesses a basis, proven by treating the trivial space with the empty set and using Zorn's lemma on inclusion-ordered linearly independent subsets for non-trivial spaces.
 
 $$\operatorname{span}(\emptyset) = \{0\}$$
 

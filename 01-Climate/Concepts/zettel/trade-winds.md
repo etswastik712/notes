@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Trade Winds
 
-Persistent low-level surface winds blowing from east to west between roughly thirty degrees latitude and the equator, resulting from equatorward flow deflected westward by rotation.
+> [!result] Source note
+> Persistent low-level surface winds blowing from east to west between roughly thirty degrees latitude and the equator, resulting from equatorward flow deflected westward by rotation.
 
 ## Links
 - used-in:: [[zettel/intertropical-convergence-zone]] — Trade winds converge from both hemispheres into the equatorial low-pressure trough of the ITCZ

@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Hydroxo Acid
 
-A Brønsted acid in which the acidic proton is located on a hydroxyl group that has no neighbouring oxo group attached to the same central atom.
+> [!result] Source note
+> A Brønsted acid in which the acidic proton is located on a hydroxyl group that has no neighbouring oxo group attached to the same central atom.
 
 ## Links
 - contrasts-with:: [[zettel/oxo-acid]] — Hydroxo acids lack the neighbouring oxo group attached to the central atom that defines oxo acids

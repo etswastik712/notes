@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Partial Order
 
-A binary relation on a set that satisfies reflexivity, antisymmetry, and transitivity.
+> [!result] Source note
+> A binary relation on a set that satisfies reflexivity, antisymmetry, and transitivity.
 
 $$a \le a$$
 

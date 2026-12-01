@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Binomial Promotion Model
 
-A discrete probability model where each member of a population is selected independently with a constant success probability, resulting in a binomial distribution for the total number of selected members in a subpopulation.
+> [!result] Source note
+> A discrete probability model where each member of a population is selected independently with a constant success probability, resulting in a binomial distribution for the total number of selected members in a subpopulation.
 
 $$P[W = k] = \binom{n}{k} p^k (1-p)^{n-k}$$
 

@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** both forms, the 'first law' argument, Fibonacci as the first ecological modeller, and the practice sums ([[04_PopDyn_Chaos_18Aug_2026.pdf#page=9|slide 9]])
 
+> [!definition] Definition
+> Discrete: $N_{t+1}=N_t+N_t(b-d+i-e)=\lambda N_t$, so $N_t=\lambda^tN_0$ with $\lambda=1+b-d+i-e$. Continuous: $\frac1N\frac{dN}{dt}=r$, so $N=N_0e^{rt}$, and $\lambda=e^{r}$. Doubling time $t_d=\ln 2/r$.
+
 > [!intuition] In one picture
 > With nothing to stop it, a population multiplies by the same factor every step, so it doubles on a fixed schedule however large it is. That constant-factor behaviour is the population analogue of Newton's first law: what happens when nothing external acts.
-
-> [!key] Definition
-> Discrete: $N_{t+1}=N_t+N_t(b-d+i-e)=\lambda N_t$, so $N_t=\lambda^tN_0$ with $\lambda=1+b-d+i-e$. Continuous: $\frac1N\frac{dN}{dt}=r$, so $N=N_0e^{rt}$, and $\lambda=e^{r}$. Doubling time $t_d=\ln 2/r$.
 
 ## Derivations and numbers
 Discrete: $N_{t+1}=\lambda N_t\Rightarrow N_t=\lambda^tN_0$ with $\lambda=1+b-d+i-e$. Continuous: $\dot N=rN\Rightarrow N=N_0e^{rt}$; the two agree at integer times when $\lambda=e^{r}$, i.e. $r=\ln\lambda$. Doubling time $t_d=\ln2/r=\ln2/\ln\lambda$. For small rates $r\approx\lambda-1$.

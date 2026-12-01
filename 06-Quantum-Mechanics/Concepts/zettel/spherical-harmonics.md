@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Spherical Harmonics
 
-A complete orthonormal set of angular functions on the two-sphere forming simultaneous eigenstates of the orbital angular momentum operators L^2 and L_z.
+> [!result] Source note
+> A complete orthonormal set of angular functions on the two-sphere forming simultaneous eigenstates of the orbital angular momentum operators L^2 and L_z.
 
 $$Y_{l,m}(\theta, \phi) \propto P_l^m(\cos\theta) e^{im\phi}$$
 

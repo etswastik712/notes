@@ -15,11 +15,11 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[ilovepdf_merged-1.pdf#page=16|class notes 19 Aug]], [[Practice problems 21st August 2026.pdf#page=2|sheet 21 Aug, problems 6–8]].
 
+> [!definition] Definition
+> $E,F$ are independent iff $P[E\cap F]=P[E]P[F]$ (equivalently $P[E\mid F]=P[E]$). $E_1,\dots,E_r$ are **mutually independent** iff the product rule holds for **every** non-empty sub-collection.
+
 > [!intuition] In one picture
 > Knowing that $F$ happened tells you nothing about $E$.
-
-> [!key] Definition
-> $E,F$ are independent iff $P[E\cap F]=P[E]P[F]$ (equivalently $P[E\mid F]=P[E]$). $E_1,\dots,E_r$ are **mutually independent** iff the product rule holds for **every** non-empty sub-collection.
 
 ## Facts
 - If $E,F$ are independent so are $E,F^c$; $E^c,F$; $E^c,F^c$.

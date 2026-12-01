@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Homonuclear Diatomic Molecular Orbital Scheme
 
-A molecular orbital framework for symmetric diatomic molecules constructed from four valence atomic orbitals per atom, producing four sigma orbitals (spanning strongly bonding to strongly antibonding) and two degenerate pairs of pi orbitals.
+> [!result] Source note
+> A molecular orbital framework for symmetric diatomic molecules constructed from four valence atomic orbitals per atom, producing four sigma orbitals (spanning strongly bonding to strongly antibonding) and two degenerate pairs of pi orbitals.
 
 ## Links
 - contrasts-with:: [[zettel/heteronuclear-diatomic-molecular-orbital-scheme]] — Possesses inversion center symmetry yielding g/u labels and equal atomic orbital contributions, unlike heteronuclear schemes

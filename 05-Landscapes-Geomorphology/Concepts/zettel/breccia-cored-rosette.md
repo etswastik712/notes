@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Breccia-Cored Rosette
 
-A radiating columnar cooling structure developed in the upper portion of a lava flow that nucleates radially around entrained clasts of flow-top breccia.
+> [!result] Source note
+> A radiating columnar cooling structure developed in the upper portion of a lava flow that nucleates radially around entrained clasts of flow-top breccia.
 
 ## Links
 - needs:: [[zettel/flow-top-breccia]] — Nucleates around fragmented breccia clasts within the upper vesicular cooling zone of the flow

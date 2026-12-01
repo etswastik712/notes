@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Radial Probability Density
 
-The probability density of locating a quantum particle within a thin spherical or annular shell of radius r and thickness dr, obtained by integrating the absolute square of the wavefunction over all angular coordinates.
+> [!result] Source note
+> The probability density of locating a quantum particle within a thin spherical or annular shell of radius r and thickness dr, obtained by integrating the absolute square of the wavefunction over all angular coordinates.
 
 $$P(r) = \int_0^{2\pi} |\psi(r, \theta)|^2 r\, d\theta$$
 

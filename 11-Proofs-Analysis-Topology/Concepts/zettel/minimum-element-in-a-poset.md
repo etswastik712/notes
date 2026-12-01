@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Minimum Element in a Poset
 
-An element in a partially ordered set that is less than or equal to every element in the set.
+> [!result] Source note
+> An element in a partially ordered set that is less than or equal to every element in the set.
 
 ## Links
 - special-case-of:: [[zettel/maximal-element-in-a-poset]] — A minimum element is comparable to all elements and forms a unique minimal element

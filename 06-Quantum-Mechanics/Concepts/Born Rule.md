@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, taught, src/lecture-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[PH2113_Wavefunction_to_Uncertainty (1).pdf#page=1|WU §2]]; generalised to any observable in [[PH2113_states_operators_notes.pdf#page=7|SO §6]].
 
+> [!definition] Definition
+> The probability of finding the particle between $x$ and $x+\mathrm dx$ is $P(x,t)\,\mathrm dx=|\psi(x,t)|^2\mathrm dx$, with $\int|\psi|^2\mathrm dx=1$. For a general observable $A$ with eigenstates $\phi_a$: $P(A=a)=|c_a|^2$, $c_a=\langle\phi_a|\psi\rangle$.
+
 > [!intuition] In one picture
 > The wave is not the particle; it is the **amplitude**. Square its size to get the chance of finding the particle there.
-
-> [!key] Definition
-> The probability of finding the particle between $x$ and $x+\mathrm dx$ is $P(x,t)\,\mathrm dx=|\psi(x,t)|^2\mathrm dx$, with $\int|\psi|^2\mathrm dx=1$. For a general observable $A$ with eigenstates $\phi_a$: $P(A=a)=|c_a|^2$, $c_a=\langle\phi_a|\psi\rangle$.
 
 ## Use
 **Amplitudes add, probabilities do not.** With two paths, $|\psi_A+\psi_B|^2=|\psi_A|^2+|\psi_B|^2+2\,\mathrm{Re}(\psi_A^*\psi_B)$; the last term is interference.

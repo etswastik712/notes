@@ -15,11 +15,11 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[ilovepdf_merged-1.pdf#page=17|class notes 20 Aug]].
 
+> [!definition] Definition
+> $p(x)=P[X=x]$; $p(x_i)>0$ for the countably many possible values and $\sum_ip(x_i)=1$. The cdf is $F(a)=\sum_{x\le a}p(x)$.
+
 > [!intuition] In one picture
 > The table of probabilities, one per possible value of a discrete random variable.
-
-> [!key] Definition
-> $p(x)=P[X=x]$; $p(x_i)>0$ for the countably many possible values and $\sum_ip(x_i)=1$. The cdf is $F(a)=\sum_{x\le a}p(x)$.
 
 ## Reading a pmf
 A frequency distribution is the empirical pmf of an experiment. From a step cdf, the pmf is the **jump** at each step: $p(x)=F(x)-F(x^-)$. Example: $F=\tfrac12,\tfrac35,\tfrac45,\tfrac9{10},1$ at $0,1,2,3,3.5$ gives $p=\tfrac12,\tfrac1{10},\tfrac15,\tfrac1{10},\tfrac1{10}$, mean $1.15$.

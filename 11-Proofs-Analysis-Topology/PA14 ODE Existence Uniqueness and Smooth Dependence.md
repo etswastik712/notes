@@ -57,7 +57,7 @@ flowchart LR
 ## 1. First-order systems
 <span class="scope-extra-book">extra · book</span> *Lee App. D intro; Teschl §1.1*
 
-> [!key] Definitions
+> [!definition] Definitions
 > Let $U\subseteq\mathbb R^n$ be open and $V:U\to\mathbb R^n$ a (smooth, or just continuous) vector field. A **solution** (integral curve) of $x'=V(x)$ is a differentiable curve $x:J\to U$ on an interval $J$ with $x'(t)=V(x(t))$ for all $t\in J$; an **initial value problem** adds $x(t_0)=p$. Equivalently (for continuous $x$) $x(t)=p+\int_{t_0}^tV(x(s))\,ds$.
 
 > [!intuition] Every ODE is a vector field on a bigger space
@@ -74,20 +74,22 @@ flowchart LR
 > [!key] Lipschitz condition
 > $V$ is **Lipschitz** on $K\subseteq U$ if $|V(x)-V(y)|\le L|x-y|$ for $x,y\in K$. A $C^1$ vector field is Lipschitz on every compact convex subset (Lipschitz estimate, [[PA13 The Derivative and the Inverse Function Theorem]] §2), hence **locally Lipschitz**.
 
-> [!key] Theorem (Picard–Lindelöf, local existence and uniqueness)
+> [!theorem] Theorem (Picard–Lindelöf, local existence and uniqueness)
 > Let $V:U\to\mathbb R^n$ be $C^1$, $p\in U$, and $\overline B_r(p)\subseteq U$ with $|V|\le M$ and $V$ $L$-Lipschitz on $\overline B_r(p)$. If $0<\varepsilon<\min(r/M,\,1/L)$, then there is exactly one solution $x:[-\varepsilon,\varepsilon]\to\overline B_r(p)$ of $x'=V(x)$, $x(0)=p$.
->
-> *Proof.* Let $X=C([-\varepsilon,\varepsilon],\overline B_r(p))$ with the sup norm: a **complete** metric space (uniform limits of continuous maps are continuous). Define the **Picard operator**
+
+> [!proof] Proof · Theorem (Picard–Lindelöf, local existence and uniqueness)
+> Let $X=C([-\varepsilon,\varepsilon],\overline B_r(p))$ with the sup norm: a **complete** metric space (uniform limits of continuous maps are continuous). Define the **Picard operator**
 > $$(Px)(t)=p+\int_0^tV(x(s))\,ds .$$
 > *$P$ maps $X$ to $X$:* $|(Px)(t)-p|\le M|t|\le M\varepsilon<r$. *$P$ is a contraction:* $|(Px)(t)-(Py)(t)|\le\int_0^{|t|}L|x(s)-y(s)|\,ds\le\varepsilon L\|x-y\|_\infty$, and $\varepsilon L<1$. By the contraction principle ([[PA13 The Derivative and the Inverse Function Theorem]] §3) $P$ has a unique fixed point; a continuous fixed point of $P$ satisfies the integral equation, hence is differentiable with $x'=V(x)$ by the fundamental theorem of calculus. $\square$
 
 > [!example] Picard iterates of $x'=x$, $x(0)=1$ are the Taylor polynomials of $e^t$
 > $x_0\equiv1$, $x_{k+1}(t)=1+\int_0^tx_k$ gives $x_1=1+t$, $x_2=1+t+\tfrac{t^2}2$, $x_3=1+t+\tfrac{t^2}2+\tfrac{t^3}6,\dots$; at $t=1$ the iterates are $1,\,2,\,2.5,\,2.6667,\,2.7083,\,2.7167,\,2.7181$ with errors against $e$ of $1.72,\,0.718,\,0.218,\,0.0516,\,0.00995,\,0.00162,\,0.000226$ (`pa14_numbers.py`; figure A). For $x'=1+x^2$, $x(0)=0$ the iterates are $t,\ t+\tfrac{t^3}3,\ t+\tfrac{t^3}3+\tfrac{2t^5}{15}+\tfrac{t^7}{63},\dots$, converging to $\tan t$ (whose series is $t+\tfrac{t^3}3+\tfrac{2t^5}{15}+\tfrac{17t^7}{315}+\cdots$): the third iterate is correct through $t^5$.
 
-> [!key] Gronwall's inequality and uniqueness
+> [!proposition] Gronwall's inequality and uniqueness
 > If $u\ge0$ is continuous on $[0,T]$ and $u(t)\le C+L\int_0^tu$, then $u(t)\le Ce^{Lt}$.
->
-> *Proof.* Put $w(t)=C+L\int_0^tu$. Then $w'=Lu\le Lw$, so $(e^{-Lt}w)'\le0$ and $w(t)\le w(0)e^{Lt}=Ce^{Lt}$; and $u\le w$. $\square$
+
+> [!proof] Proof · Gronwall's inequality and uniqueness
+> Put $w(t)=C+L\int_0^tu$. Then $w'=Lu\le Lw$, so $(e^{-Lt}w)'\le0$ and $w(t)\le w(0)e^{Lt}=Ce^{Lt}$; and $u\le w$. $\square$
 >
 > **Corollary (uniqueness).** If $x,y:J\to U$ are two solutions of $x'=V(x)$ with $V$ locally Lipschitz and $x(t_0)=y(t_0)$, then $x=y$ on all of $J$. *Proof.* On a compact subinterval where both stay in a compact set $K$ on which $V$ is $L$-Lipschitz, $u=|x-y|$ satisfies $u(t)\le L\int_{t_0}^tu$, so $u\equiv0$ near $t_0$ (Gronwall with $C=0$). The set $\{t:x(t)=y(t)\}$ is therefore closed (continuity) and open (the argument at each of its points), nonempty, hence all of the interval $J$. $\square$
 >
@@ -103,10 +105,15 @@ flowchart LR
 > [!key] Maximal solutions
 > For $V$ locally Lipschitz and $p\in U$ there is a unique **maximal** solution $\gamma_p:(a_p,b_p)\to U$ with $\gamma_p(0)=p$: every other solution through $p$ is a restriction of it. *Proof.* Take the union of the domains of all solutions through $p$; any two agree on the intersection of their domains by the Gronwall corollary, so they glue to one solution on an open interval (open because each solution can be extended a little by the local theorem). $\square$
 
-> [!key] Escape lemma
+> [!theorem] Escape lemma
 > If $b_p<\infty$, then for every compact $K\subseteq U$ there is $t_K<b_p$ with $\gamma_p(t)\notin K$ for $t\in(t_K,b_p)$. In words: a maximal solution that stops in finite time **leaves every compact set**.
+
+> [!proof] Proof · Escape lemma
+> **1.** Suppose not: there are $t_n\to b_p$ with $\gamma_p(t_n)\in K$.
 >
-> *Proof.* Suppose not: there are $t_n\to b_p$ with $\gamma_p(t_n)\in K$. Choose $r>0$ with the compact set $K'=\{x:d(x,K)\le r\}\subseteq U$, and let $M,L$ be bounds for $|V|$ and the Lipschitz constant on $K'$. By the local theorem with $\varepsilon<\min(r/M,1/L)$, the solution starting at *any* point of $K$ exists on $(-\varepsilon,\varepsilon)$ (a **uniform** existence time). For $n$ so large that $b_p-t_n<\varepsilon$, the solution starting at $\gamma_p(t_n)$ at time $t_n$ is defined beyond $b_p$ and, by uniqueness, extends $\gamma_p$: a contradiction with maximality. $\square$
+> **2.** Choose $r>0$ with the compact set $K'=\{x:d(x,K)\le r\}\subseteq U$, and let $M,L$ be bounds for $|V|$ and the Lipschitz constant on $K'$. By the local theorem with $\varepsilon<\min(r/M,1/L)$, the solution starting at *any* point of $K$ exists on $(-\varepsilon,\varepsilon)$ (a **uniform** existence time).
+>
+> **3.** For $n$ so large that $b_p-t_n<\varepsilon$, the solution starting at $\gamma_p(t_n)$ at time $t_n$ is defined beyond $b_p$ and, by uniqueness, extends $\gamma_p$: a contradiction with maximality. $\square$
 
 > [!example] $x'=x^2$ again, and a corollary
 > The maximal solution through $x_0>0$ has $b=1/x_0$ and $\gamma(t)\to\infty$: it leaves every compact set, as the lemma demands. **Corollary.** If $V$ has *compact support* then every maximal solution is defined on all of $\mathbb R$. Indeed if $\gamma$ ever meets the zero set of $V$ it is constant; otherwise it stays inside the compact set $\operatorname{supp}V$ (outside it $V=0$, so a solution that left would have been constant), and the escape lemma forbids $b<\infty$. This is exactly the statement "compactly supported vector fields are complete" (MT3184 HW8 Q2, Lee Thm 9.16).
@@ -114,7 +121,7 @@ flowchart LR
 ## 4. Smooth dependence and the flow
 <span class="scope-extra-book">extra · book</span> *Lee Thm D.5, Thm D.1; Hirsch–Smale Ch. 8*
 
-> [!key] Theorem (smooth dependence on initial data; Lee D.5, stated)
+> [!theorem] Theorem (smooth dependence on initial data; Lee D.5, stated)
 > Let $V$ be smooth on $U$ and $\gamma_p:(a_p,b_p)\to U$ the maximal solutions. Then
 > $$\mathcal D=\{(t,p):p\in U,\ a_p<t<b_p\}\ \text{is open in }\mathbb R\times U,\quad\theta:\mathcal D\to U,\ \theta(t,p)=\gamma_p(t),\ \text{is smooth.}$$
 > $\theta$ is the **flow** of $V$.
@@ -176,7 +183,7 @@ and a Gronwall-type argument shows that this $Y$ really is the derivative; apply
 9. **Trichotomy.** Prove that a maximal solution of an autonomous system is constant, injective or periodic.
 10. **Uniform time.** For the rotation field $W$ and $p=(1,0)$ take $r=1$; compute $M$, $L$ and the $\varepsilon$ guaranteed by the theorem. How does it compare with the true existence time?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. Put $v=x'$ and $s=t$: $(x,v,s)'=(v,\ \cos s-v-\sin x,\ 1)$ with $s(0)=0$.
 > 2. $x_0=0$; $x_1=\int_0^t1=t$; $x_2=\int_0^t(1+s^2)ds=t+\tfrac{t^3}3$; $x_3=\int_0^t\big(1+(s+\tfrac{s^3}3)^2\big)ds=t+\tfrac{t^3}3+\tfrac{2t^5}{15}+\tfrac{t^7}{63}$. These are the Taylor polynomials of $\tan t$ up to $t^5$ ($\tan t=t+\tfrac{t^3}3+\tfrac{2t^5}{15}+\tfrac{17t^7}{315}+\cdots$). The solution is $\tan t$, maximal interval $(-\tfrac\pi2,\tfrac\pi2)$ (blow-up in finite time).
 > 3. $x\equiv0$ and $x=(2t/3)^{3/2}$ ($t\ge0$): $x'=\tfrac32\cdot\tfrac23(2t/3)^{1/2}=(2t/3)^{1/2}=x^{1/3}$ ✓. $x^{1/3}$ is not Lipschitz at $0$ ($|x^{1/3}-0|/|x|=|x|^{-2/3}\to\infty$).

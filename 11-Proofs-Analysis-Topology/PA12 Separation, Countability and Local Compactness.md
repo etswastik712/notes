@@ -59,7 +59,7 @@ flowchart LR
 > [!intuition] How finely can open sets tell things apart?
 > A topology can be so coarse that two points cannot be told apart (indiscrete space), or tell them apart only in one direction (Sierpiński space), or tell points apart but not keep them *separated* by disjoint neighbourhoods. The axioms grade this.
 
-> [!key] Definitions
+> [!definition] Definitions
 > A space $X$ is **$T_1$** if every point is closed. It is **Hausdorff ($T_2$)** if distinct points have disjoint open neighbourhoods. A $T_1$ space is **regular** if a point and a closed set not containing it have disjoint open neighbourhoods, and **normal** if two disjoint closed sets do. Then
 > $$\text{normal}\ \Rightarrow\ \text{regular}\ \Rightarrow\ \text{Hausdorff}\ \Rightarrow\ T_1.$$
 
@@ -68,12 +68,12 @@ Examples. The Sierpiński space $\{0,1\}$ with open sets $\varnothing,\{1\},X$ i
 > [!key] Consequences of Hausdorff
 > (a) Limits of sequences are unique. (b) Compact subsets are closed ([[Compact Space]]). (c) The diagonal is closed in $X\times X$ ([[PA11 Subspaces, Products and Quotients]]). (d) A continuous map into a Hausdorff space has closed graph.
 
-> [!derivation]- Compact sets in a Hausdorff space can be separated, and compact Hausdorff $\Rightarrow$ normal
+> [!derivation]- Derivation · Compact sets in a Hausdorff space can be separated, and compact Hausdorff $\Rightarrow$ normal
 > *Point versus compact.* Let $K$ be compact, $x\notin K$. For each $k\in K$ choose disjoint open $U_k\ni x$, $V_k\ni k$. Finitely many $V_{k_1},\dots,V_{k_m}$ cover $K$; then $U=\bigcap U_{k_i}\ni x$ and $V=\bigcup V_{k_i}\supseteq K$ are disjoint and open.
 > *Compact versus compact.* Let $K,L$ be disjoint compact sets. For each $x\in K$ the previous step gives disjoint open $U_x\ni x$, $V_x\supseteq L$. Finitely many $U_{x_i}$ cover $K$; $U=\bigcup U_{x_i}$ and $V=\bigcap V_{x_i}$ separate $K$ from $L$.
 > *Normal.* In a compact Hausdorff space closed sets are compact, so disjoint closed sets are separated by the previous step. $\square$
 
-> [!key] Urysohn's lemma (statement)
+> [!theorem] Urysohn's lemma (statement)
 > If $X$ is normal and $A,B$ are disjoint closed sets, there is a continuous $f:X\to[0,1]$ with $f|_A=0$ and $f|_B=1$. In a metric space one writes it down: $f(x)=\dfrac{d(x,A)}{d(x,A)+d(x,B)}$. (On manifolds *smooth* bump functions are built directly, [[DM02 Smooth Maps and Partitions of Unity]].)
 
 > [!pitfall] Hausdorff is not automatic
@@ -85,16 +85,17 @@ Examples. The Sierpiński space $\{0,1\}$ with open sets $\varnothing,\{1\},X$ i
 > [!intuition] How many questions does it take to describe the space?
 > Metric spaces are described near each point by the countably many balls $B(x,1/n)$ (first-countable). $\mathbb R^n$ is described *globally* by countably many balls (rational centre and radius): second-countable. A space with uncountably many "isolated directions" cannot be.
 
-> [!key] Definitions
+> [!definition] Definitions
 > $X$ is **first-countable** if each point has a countable neighbourhood basis; **second-countable** if the topology has a countable basis; **separable** if it has a countable dense subset; **Lindelöf** if every open cover has a countable subcover. Second-countable implies first-countable, separable and Lindelöf; for **metric** spaces the last three are equivalent.
 
-> [!key] Sequence lemma (Lee A.12)
+> [!theorem] Sequence lemma (Lee A.12)
 > If $X$ is first-countable, $x\in\overline A$ iff some sequence in $A$ converges to $x$; and $f$ is continuous at $x$ iff $f(x_n)\to f(x)$ for every $x_n\to x$. (Without first countability, "sequentially continuous" is weaker than "continuous".)
 
-> [!key] Lindelöf property of second-countable spaces (Lee A.16)
+> [!proposition] Lindelöf property of second-countable spaces (Lee A.16)
 > Let $X$ be second-countable, $A\subseteq X$ open, and $\mathcal U$ an open cover of $A$. Then countably many members of $\mathcal U$ cover $A$.
->
-> *Proof.* Let $\mathcal B$ be a countable basis. Call $B\in\mathcal B$ *good* if $B\subseteq U$ for some $U\in\mathcal U$ and, for each good $B$, pick one such $U_B$. Countably many $U_B$. Any $x\in A$ lies in some $U\in\mathcal U$, hence in a good $B\subseteq U$, hence in $U_B$. $\square$
+
+> [!proof] Proof · Lindelöf property of second-countable spaces (Lee A.16)
+> Let $\mathcal B$ be a countable basis. Call $B\in\mathcal B$ *good* if $B\subseteq U$ for some $U\in\mathcal U$ and, for each good $B$, pick one such $U_B$. Countably many $U_B$. Any $x\in A$ lies in some $U\in\mathcal U$, hence in a good $B\subseteq U$, hence in $U_B$. $\square$
 
 Examples. $\mathbb R^n$ is second-countable (balls with rational centre and radius; for any point $x$ in a ball $B(c,r)$ some rational ball contains $x$ and lies in $B(c,r)$). **An uncountable discrete space** is first-countable (each point is open) but not second-countable (every singleton is open, so a basis contains all uncountably many) and not separable. **The lower-limit line $\mathbb R_\ell$** (basis $[a,b)$, PA11 Practice 1) is first-countable, separable ($\mathbb Q$ is dense), Lindelöf, but **not second-countable**: in any basis, for each real $x$ the open set $[x,x+1)$ contains a basis element $B_x\ni x$, and $B_x\subseteq[x,x+1)$ forces $\inf B_x=x$, so $x\mapsto B_x$ is injective, giving uncountably many basis elements.
 
@@ -107,7 +108,7 @@ Examples. $\mathbb R^n$ is second-countable (balls with rational centre and radi
 ## 3. Local compactness and the one-point compactification
 <span class="scope-extra-book">extra · book</span> *Lee App. A; Munkres §29*
 
-> [!key] Definition
+> [!definition] Definition
 > $X$ is **locally compact** if every point has a neighbourhood contained in a compact set. For a Hausdorff space this is equivalent to: every point has a neighbourhood basis of open sets with **compact closure** (*precompact* open sets). Open and closed subsets of a locally compact Hausdorff space are locally compact.
 
 $\mathbb R^n$ is locally compact (closed balls are compact: Heine–Borel); every manifold is locally compact Hausdorff; $\mathbb Q$ is not (a compact subset of $\mathbb Q$ has empty interior); an infinite-dimensional normed space is not.
@@ -115,10 +116,11 @@ $\mathbb R^n$ is locally compact (closed balls are compact: Heine–Borel); ever
 > [!intuition] Adding one point "at infinity"
 > If a space is locally compact Hausdorff, one extra point can be added so that the result is compact: the neighbourhoods of the new point are the complements of compact sets, so a sequence that escapes every compact set converges to it. The plane with such a point is a sphere; the open interval with such a point is a circle.
 
-> [!key] Theorem (one-point compactification)
+> [!theorem] Theorem (one-point compactification)
 > Let $X$ be locally compact Hausdorff, $X^*=X\cup\{\infty\}$, with open sets: the open sets of $X$, and the sets $X^*\setminus K$ with $K\subseteq X$ compact (hence closed). Then $X^*$ is a compact Hausdorff space containing $X$ as an open subspace.
->
-> *Proof.* *Topology*: finite intersections and unions of these sets are again of the form (check the four cases; $K_1\cup K_2$ is compact). *Compact*: a cover contains a member $X^*\setminus K$ around $\infty$; finitely many other members cover the compact $K$. *Hausdorff*: two points of $X$ have disjoint open neighbourhoods in $X$; for $x\in X$ and $\infty$ choose a precompact open $U\ni x$, then $U$ and $X^*\setminus\overline U$ are disjoint open sets around $x$ and $\infty$. $\square$
+
+> [!proof] Proof · Theorem (one-point compactification)
+> *Topology*: finite intersections and unions of these sets are again of the form (check the four cases; $K_1\cup K_2$ is compact). *Compact*: a cover contains a member $X^*\setminus K$ around $\infty$; finitely many other members cover the compact $K$. *Hausdorff*: two points of $X$ have disjoint open neighbourhoods in $X$; for $x\in X$ and $\infty$ choose a precompact open $U\ni x$, then $U$ and $X^*\setminus\overline U$ are disjoint open sets around $x$ and $\infty$. $\square$
 
 > [!example] $(\mathbb R^n)^*\cong S^n$, with numbers
 > Stereographic projection from $N=(0,\dots,0,1)$ identifies $\mathbb R^n$ with $S^n\setminus\{N\}$, $\sigma^{-1}(w)=\dfrac{(2w,|w|^2-1)}{|w|^2+1}$ (check: $|\sigma^{-1}(w)|=1$ for all $w$, verified to 12 digits). The distance to the pole is $|\sigma^{-1}(w)-N|=2/\sqrt{1+|w|^2}$: for $|w|=1,10,100,1000$ it is $1.414,\ 0.199,\ 2.0\times10^{-2},\ 2.0\times10^{-3}$ (`pa12_numbers.py`). So the complement of the closed disc of radius $R$ (a neighbourhood of $\infty$) corresponds to a small spherical cap around $N$ of radius $2/\sqrt{1+R^2}$, and conversely every cap around $N$ arises this way. Hence the identification is a homeomorphism and $(\mathbb R^n)^*=S^n$. Likewise $(0,1)^*\cong S^1$ (the two ends are glued to the single point $\infty$).
@@ -126,10 +128,15 @@ $\mathbb R^n$ is locally compact (closed balls are compact: Heine–Borel); ever
 ## 4. Exhaustions, locally finite families, paracompactness
 <span class="scope-extra-book">extra · book</span> *Lee Prop. A.60; Munkres §39*
 
-> [!key] Compact exhaustion (Lee A.60)
+> [!proposition] Compact exhaustion (Lee A.60)
 > A **compact exhaustion** of $X$ is a sequence of compact sets $K_1\subseteq K_2\subseteq\cdots$ with $K_j\subseteq\operatorname{int}K_{j+1}$ and $\bigcup K_j=X$. Every second-countable, locally compact Hausdorff space has one.
+
+> [!proof] Proof · Compact exhaustion (Lee A.60)
+> **1.** By local compactness the precompact open sets form a basis; by second-countability a countable family $\{B_i\}$ of them is already a basis ([[Basis for a Topology]]).
 >
-> *Proof.* By local compactness the precompact open sets form a basis; by second-countability a countable family $\{B_i\}$ of them is already a basis ([[Basis for a Topology]]). Put $K_1=\overline{B_1}$. Given the compact $K_j$, finitely many $B_i$ cover it; take $m>j$ so large that $K_j\subseteq B_1\cup\cdots\cup B_m$ and set $K_{j+1}=\overline{B_1}\cup\cdots\cup\overline{B_m}$, compact, with $K_j\subseteq B_1\cup\dots\cup B_m\subseteq\operatorname{int}K_{j+1}$. Since $B_j\subseteq K_j$ the union is $X$. $\square$ For $\mathbb R^n$ take $K_j=\overline{B}(0,j)$.
+> **2.** Put $K_1=\overline{B_1}$. Given the compact $K_j$, finitely many $B_i$ cover it; take $m>j$ so large that $K_j\subseteq B_1\cup\cdots\cup B_m$ and set $K_{j+1}=\overline{B_1}\cup\cdots\cup\overline{B_m}$, compact, with $K_j\subseteq B_1\cup\dots\cup B_m\subseteq\operatorname{int}K_{j+1}$.
+>
+> **3.** Since $B_j\subseteq K_j$ the union is $X$. $\square$ For $\mathbb R^n$ take $K_j=\overline{B}(0,j)$.
 
 > [!key] Locally finite families and paracompactness
 > A family $\mathcal A$ of subsets is **locally finite** if every point has a neighbourhood meeting only finitely many members. A **refinement** of a cover $\mathcal U$ is a cover each of whose members lies in some member of $\mathcal U$. $X$ is **paracompact** if it is Hausdorff and every open cover has a locally finite open refinement.
@@ -137,10 +144,15 @@ $\mathbb R^n$ is locally compact (closed balls are compact: Heine–Borel); ever
 > [!example] Local finiteness depends on the ambient space
 > Let $\mathcal F=\{(\tfrac1{n+2},\tfrac1n):n\ge1\}$. In $X=(0,1)$ it is locally finite: the ball $B(0.5,0.01)$ meets 2 members, $B(0.05,0.01)$ meets 10, $B(0.001,0.0005)$ meets 1335 (finite for every $x>0$). In $[0,1)$ it is **not**: every ball $B(0,r)$ meets *every* member with $n\ge1/r$, infinitely many (counted up to $n<10^6$: 999,901 members for $r=0.01$ — only my cutoff is finite; `pa12_numbers.py`).
 
-> [!key] Theorem (locally finite refinements)
+> [!theorem] Theorem (locally finite refinements)
 > A second-countable, locally compact Hausdorff space is paracompact: every open cover $\mathcal U$ has a locally finite open refinement.
+
+> [!proof] Proof · Theorem (locally finite refinements)
+> **1.** Take a compact exhaustion and set $K_0=K_{-1}=\varnothing$.
 >
-> *Proof.* Take a compact exhaustion and set $K_0=K_{-1}=\varnothing$. For $j\ge1$ the compact set $A_j=K_j\setminus\operatorname{int}K_{j-1}$ lies in the open set $W_j=\operatorname{int}K_{j+1}\setminus K_{j-2}$. For each $x\in A_j$ choose $U_x\in\mathcal U$ with $x\in U_x$; the sets $U_x\cap W_j$ cover $A_j$ and finitely many suffice. Collect these finitely many sets for every $j$. They are open, each lies in a member of $\mathcal U$, and they cover $X$ (a point of $K_j\setminus K_{j-1}$ lies in $A_j$). **Locally finite:** $\operatorname{int}K_m$ meets $W_j$ only if $j\le m+1$ (for $j\ge m+2$, $K_{j-2}\supseteq K_m$ so $W_j\cap K_m=\varnothing$), and only finitely many sets were chosen for each $j$. $\square$
+> **2.** For $j\ge1$ the compact set $A_j=K_j\setminus\operatorname{int}K_{j-1}$ lies in the open set $W_j=\operatorname{int}K_{j+1}\setminus K_{j-2}$.
+>
+> **3.** For each $x\in A_j$ choose $U_x\in\mathcal U$ with $x\in U_x$; the sets $U_x\cap W_j$ cover $A_j$ and finitely many suffice. Collect these finitely many sets for every $j$. They are open, each lies in a member of $\mathcal U$, and they cover $X$ (a point of $K_j\setminus K_{j-1}$ lies in $A_j$). **Locally finite:** $\operatorname{int}K_m$ meets $W_j$ only if $j\le m+1$ (for $j\ge m+2$, $K_{j-2}\supseteq K_m$ so $W_j\cap K_m=\varnothing$), and only finitely many sets were chosen for each $j$. $\square$
 
 This is the topological input of **partitions of unity** ([[DM02 Smooth Maps and Partitions of Unity]]): locally finite covers by coordinate balls, one smooth bump function per ball, normalised by their (locally finite) sum.
 
@@ -200,7 +212,7 @@ This is the topological input of **partitions of unity** ([[DM02 Smooth Maps and
 9. **Locally finite.** Is $\{(n-1,n+1):n\in\mathbb Z\}$ locally finite in $\mathbb R$? Is $\{(0,\tfrac1n):n\ge1\}$ locally finite in $(0,1)$? In $[0,1)$?
 10. **Refinement.** The cover $\{(-n,n):n\ge1\}$ of $\mathbb R$ is not locally finite. Find a locally finite open refinement consisting of intervals of length $3$, and say how the construction of §4 produces one.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. Points are finite, hence closed ($T_1$). Two nonempty open sets $X\setminus F_1$ and $X\setminus F_2$ always meet ($X\setminus(F_1\cup F_2)\ne\varnothing$), so no two points have disjoint neighbourhoods: not Hausdorff. Regularity would separate a point $p$ from the finite closed set $F=\{q\}$, $q\ne p$, by disjoint open sets, which is impossible for the same reason.
 > 2. $d(x,A)=0$ iff $x\in\overline A=A$, so the denominator vanishes only if $x\in A\cap B=\varnothing$. Both distance functions are 1-Lipschitz, so $f$ is a continuous quotient; $f=0$ on $A$, $f=1$ on $B$.
 > 3. In the line $M$ with two origins let $K=\{[(x,1)]:x\in[-1,1]\}$, the image of the compact set $[-1,1]\times\{1\}$ under the quotient map, hence compact (it contains $0_1$). It is not closed: every neighbourhood of $0_2$ contains some $[(x,-1)]=[(x,1)]$ with $x\ne0$ small, which lies in $K$, so $0_2\in\overline K$, but $0_2\notin K$.

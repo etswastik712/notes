@@ -3,12 +3,13 @@ title: GT01 Groups Subgroups and Cosets
 aliases: [GT01, groups, subgroups, cosets, Lagrange's theorem, order of an element]
 subject: group-theory
 type: chapter
+scope: [extra-book, extra-beyond]
 chapter: 1
 part: I
 by: [book, own-notes]
 status: draft
 prereq: ["[[Proofs, Analysis and Topology - Course Map]]"]
-tags: [subject/group-theory, type/chapter, src/book, src/own-notes, status/draft, quiz/pa-groups]
+tags: [subject/group-theory, type/chapter, src/book, src/own-notes, status/draft, quiz/pa-groups, extra/book, extra/beyond]
 ---
 # GT01 · Groups, Subgroups and Cosets
 
@@ -49,14 +50,14 @@ flowchart LR
 ## 1. Groups
 *K–S §1.1*
 
-> [!key] Definition
+> [!definition] Definition
 > A **group** is a nonempty set $G$ with a rule assigning to each pair $(x,y)\in G\times G$ an element $xy\in G$ such that
 > 1. **associativity:** $(xy)z=x(yz)$ for all $x,y,z$,
 > 2. **identity:** there is $1\in G$ with $1x=x$ for all $x$,
 > 3. **inverses:** for every $x$ there is $x^{-1}$ with $x^{-1}x=1$.
 > $G$ is **Abelian** if $xy=yx$ always. The **order** $|G|$ is the number of elements; the **order of an element**, $o(g)$, is the least $n\ge1$ with $g^n=1$ (or $\infty$).
 
-> [!derivation] What follows at once (K–S state the axioms in this one-sided form; here is why they are enough)
+> [!derivation] Derivation · What follows at once (K–S state the axioms in this one-sided form; here is why they are enough)
 > **(a) A left inverse is a right inverse.** Let $x^{-1}x=1$ and let $y$ satisfy $y\,x^{-1}=1$ (a left inverse of $x^{-1}$). Then $xx^{-1}=1\cdot xx^{-1}=(yx^{-1})xx^{-1}=y(x^{-1}x)x^{-1}=y\,x^{-1}=1$.
 > **(b) The left identity is a right identity.** $x1=x(x^{-1}x)=(xx^{-1})x=1x=x$.
 > **(c) Uniqueness.** If $e$ also satisfies $ex=x$ for all $x$, then $e=e1=1$. If $ax=1$ and $a'x=1$, then $a=a(xx^{-1})=(ax)x^{-1}=x^{-1}$, so $a'=x^{-1}$ too.
@@ -84,8 +85,10 @@ flowchart LR
 ![[fig_gt01_cayley.png]]
 *Figure GT1.1. Left: Cayley table of $S_3\cong D_3$ (each element has its own colour: each row and column is a permutation of the colours, which is cancellation). Right: the three **left cosets** of $H=\{e,s\}$; they are disjoint, equal in size and cover $G$.*
 
-> [!derivation] Why $D_n$ has order $2n$ (and is the full symmetry group of the $n$-gon)
-> A symmetry is determined by where it sends one vertex (any of $n$ places) and then whether it preserves or reverses the orientation of the rest (2 choices): $n\cdot2=2n$. Rotations form the cyclic subgroup $\langle r\rangle$ of order $n$; the other $n$ elements are reflections $sr^k$. The relation $srs^{-1}=r^{-1}$ says reflecting reverses the sense of rotation.
+> [!derivation] Derivation · Why $D_n$ has order $2n$ (and is the full symmetry group of the $n$-gon)
+> **1.** A symmetry is determined by where it sends one vertex (any of $n$ places) and then whether it preserves or reverses the orientation of the rest (2 choices): $n\cdot2=2n$. Rotations form the cyclic subgroup $\langle r\rangle$ of order $n$; the other $n$ elements are reflections $sr^k$.
+>
+> **2.** The relation $srs^{-1}=r^{-1}$ says reflecting reverses the sense of rotation.
 
 ## 3. Subgroups
 *K–S 1.1.3–1.1.6*
@@ -93,10 +96,12 @@ flowchart LR
 > [!key] Subgroup, generated subgroup
 > $U\subseteq G$ is a **subgroup** ($U\le G$) if it is a group under the same product. **Test (1.1.3).** *A nonempty finite subset $U$ is a subgroup iff $xy\in U$ for all $x,y\in U$.* For an arbitrary subset $X$, $\langle X\rangle$ is the **smallest subgroup containing $X$** (the intersection of all subgroups containing $X$, 1.1.4). $\langle g\rangle=\{g^k\}$ is **cyclic** and has $|\langle g\rangle|=o(g)$.
 
-> [!derivation] Proof of the finite test
-> Take $x\in U$. The powers $x,x^2,x^3,\dots$ all lie in $U$ (closure), which is finite, so $x^i=x^j$ for some $i<j$; cancel to get $x^{j-i}=1$. Hence $1\in U$ ($=x^{j-i}$), and $x^{-1}=x^{j-i-1}\in U$ (take $j-i=1$ to get $x=1$, whose inverse is itself). Associativity is inherited. ∎ For infinite $G$ the test fails: $\mathbb N\subset\mathbb Z$ is closed under $+$ but is not a subgroup.
+> [!proof] Proof of the finite test
+> **1.** Take $x\in U$. The powers $x,x^2,x^3,\dots$ all lie in $U$ (closure), which is finite, so $x^i=x^j$ for some $i<j$; cancel to get $x^{j-i}=1$.
+>
+> **2.** Hence $1\in U$ ($=x^{j-i}$), and $x^{-1}=x^{j-i-1}\in U$ (take $j-i=1$ to get $x=1$, whose inverse is itself). Associativity is inherited. ∎ For infinite $G$ the test fails: $\mathbb N\subset\mathbb Z$ is closed under $+$ but is not a subgroup.
 
-> [!derivation] When is $AB$ a subgroup, and how big is it? (K–S 1.1.5–1.1.6)
+> [!derivation] Derivation · When is $AB$ a subgroup, and how big is it? (K–S 1.1.5–1.1.6)
 > For subgroups $A,B$ of $G$, $AB=\{ab\}$ is a subgroup **iff $AB=BA$**. (If $AB$ is a subgroup then $ba=(a^{-1}b^{-1})^{-1}\in(AB)^{-1}=AB$ shows $BA\subseteq AB$ and vice versa; conversely if $AB=BA$ then $(ab)(a'b')=a(ba')b'=a(a''b'')b'\in AB$ and $(ab)^{-1}=b^{-1}a^{-1}\in BA=AB$.)
 > **Product formula:** $|AB|=\dfrac{|A||B|}{|A\cap B|}$. *Proof.* The map $A\times B\to AB$, $(a,b)\mapsto ab$ is onto. If $ab=a'b'$ then $c=a^{-1}a'=b\,b'^{-1}\in A\cap B$ and $(a',b')=(ac,\,c^{-1}b)$; conversely every $c\in A\cap B$ gives such a pair. So each element of $AB$ has exactly $|A\cap B|$ preimages. ∎ (This is a statement about sets; it holds even if $AB$ is not a subgroup.)
 
@@ -112,10 +117,16 @@ flowchart LR
 > [!key] Cosets, index, transversal
 > For $U\le G$ and $g\in G$ the **left coset** is $gU=\{gu:u\in U\}$ (and $Ug$ the right coset). The number of left cosets is the **index** $|G:U|$. A **transversal** of $U$ in $G$ is a set $S$ containing exactly one element from each coset (1.1.9).
 
-> [!derivation] Theorem (Lagrange, 1.1.7). If $U\le G$ with $G$ finite, then $|G|=|U|\cdot|G:U|$; in particular $|U|$ divides $|G|$.
-> *Proof.* (i) **The cosets partition $G$.** Define $x\sim y$ iff $x^{-1}y\in U$. It is reflexive ($x^{-1}x=1$), symmetric ($(x^{-1}y)^{-1}=y^{-1}x\in U$) and transitive ($x^{-1}y,\ y^{-1}z\in U\Rightarrow x^{-1}z\in U$), and the class of $x$ is exactly $xU$. So the left cosets are disjoint and cover $G$. (ii) **Every coset has $|U|$ elements:** $u\mapsto gu$ is a bijection $U\to gU$ by cancellation. Hence $|G|=\sum_{\text{cosets}}|U|=|G:U|\,|U|$. ∎
+> [!theorem] Theorem (Lagrange, 1.1.7). If $U\le G$ with $G$ finite, then $|G|=|U|\cdot|G:U|$; in particular $|U|$ divides $|G|$.
+> **1.** *Proof.* (i) **The cosets partition $G$.** Define $x\sim y$ iff $x^{-1}y\in U$.
+>
+> **2.** It is reflexive ($x^{-1}x=1$), symmetric ($(x^{-1}y)^{-1}=y^{-1}x\in U$) and transitive ($x^{-1}y,\ y^{-1}z\in U\Rightarrow x^{-1}z\in U$), and the class of $x$ is exactly $xU$.
+>
+> **3.** So the left cosets are disjoint and cover $G$. (ii) **Every coset has $|U|$ elements:** $u\mapsto gu$ is a bijection $U\to gU$ by cancellation.
+>
+> **4.** Hence $|G|=\sum_{\text{cosets}}|U|=|G:U|\,|U|$. ∎
 
-> [!derivation] Corollaries
+> [!derivation] Derivation · Corollaries
 > 1. **$o(g)\mid|G|$** (1.1.8), because $o(g)=|\langle g\rangle|$; hence $g^{|G|}=1$ for every $g$. In $(\mathbb Z/p)^\times$ (order $p-1$) this is **Fermat's little theorem** $a^{p-1}\equiv1$; in $(\mathbb Z/n)^\times$ it is **Euler's theorem** $a^{\varphi(n)}\equiv1$.
 > 2. **A group of prime order $p$ is cyclic** (and generated by any non-identity element): $o(g)>1$ divides $p$, so $o(g)=p=|G|$, and $\langle g\rangle=G$. So every group of order 2, 3, 5, 7 is $\mathbb Z_p$.
 > 3. If $K\le U\le G$ then $|G:K|=|G:U||U:K|$ (multiply the Lagrange equalities).
@@ -126,6 +137,17 @@ flowchart LR
 
 > [!example] Counting with Lagrange
 > In $S_4$ ($|G|=24$) the possible subgroup orders are among $1,2,3,4,6,8,12,24$; all occur ($S_3$ gives 6, $D_4$ gives 8, $A_4$ gives 12). In a group of order 10 an element of order 4 is impossible, and in a group of order 6 elements have order 1, 2, 3 or 6, so a group of order 6 with no element of order 6 has an element of order 2 and one of order 3 (Cauchy, [[GT05 Actions Conjugation and Sylow Theorems]]).
+
+> [!example] Worked example · Why one coset has exactly as many elements as the subgroup
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> For a subgroup $H$ of a group $G$ and a fixed $g\in G$, define $f:H\to gH$ by $f(h)=gh$. Think of this as relabelling every member by the same translation.
+>
+> **1.** If $gh_1=gh_2$, multiply on the left by $g^{-1}$ to recover $h_1=h_2$. The map is injective.
+>
+> **2.** By the definition of $gH$, every member is $gh$ for some $h\in H$. Thus the map is also onto and gives equally many elements on both sides.
+>
+> **3.** If two left cosets intersect, write $g_1h_1=g_2h_2$, so $g_2^{-1}g_1=h_2h_1^{-1}\in H$. Multiplying by all of $H$ shows the cosets coincide. Finite $G$ therefore splits into whole equal-sized cosets.
 
 ## 5. Summary and practice
 > [!summary] Cheat-sheet

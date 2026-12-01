@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Greenhouse Gas Absorption Mechanisms
 
-Quantum mechanical transitions in asymmetric or polyatomic gas molecules that possess dynamic transition dipole moments, allowing resonant absorption of infrared radiation via vibrational bending and rotational states.
+> [!result] Source note
+> Quantum mechanical transitions in asymmetric or polyatomic gas molecules that possess dynamic transition dipole moments, allowing resonant absorption of infrared radiation via vibrational bending and rotational states.
 
 ## Links
 - needs:: [[zettel/simple-greenhouse-model]] — Molecular vibrational-rotational absorption provides the physical mechanism justifying atmospheric longwave opacity in greenhouse models

@@ -55,7 +55,8 @@ flowchart LR
 ## 1. Statements and connectives
 <span class="scope-taught">taught</span> *Assignment 1*
 
-A **statement** is a sentence that is true or false, not both. "$2$ is an integer" and "$3<2$" are statements; "$x>0$" is not (it is a predicate, §6). Given statements $P,Q$ the connectives are
+> [!definition] Definition
+> A **statement** is a sentence that is true or false, not both. "$2$ is an integer" and "$3<2$" are statements; "$x>0$" is not (it is a predicate, §6). Given statements $P,Q$ the connectives are
 
 | $P$ | $Q$ | $\neg P$ | $P\wedge Q$ | $P\vee Q$ | $P\Rightarrow Q$ | $P\Leftrightarrow Q$ |
 |---|---|---|---|---|---|---|
@@ -108,8 +109,10 @@ Forms $\Phi,\Psi$ are **logically equivalent** ($\Phi\sim\Psi$) if they have the
 >
 > The column equals $P\vee(Q\wedge R)$ (true in rows 1–5 only), the distributive law.
 
-> [!derivation] Why $(P\Rightarrow Q)\sim\neg P\vee Q$ (Assignment 1 Q3(d))
-> Both are false only when $P$ is true and $Q$ is false: $\neg P\vee Q$ is false iff $\neg P$ and $Q$ are both false, i.e. $P$ true and $Q$ false. The rows of the two columns agree, row by row.
+> [!derivation] Derivation · Why $(P\Rightarrow Q)\sim\neg P\vee Q$ (Assignment 1 Q3(d))
+> **1.** Both are false only when $P$ is true and $Q$ is false: $\neg P\vee Q$ is false iff $\neg P$ and $Q$ are both false, i.e. $P$ true and $Q$ false.
+>
+> **2.** The rows of the two columns agree, row by row.
 
 > [!example] 🔵 How many forms are there?
 > A form in $n$ variables has a truth table with $2^n$ rows and each row can carry T or F, so there are $2^{2^n}$ distinct truth functions: $4,16,256,65536$ for $n=1,\dots,4$. In two variables, starting from $P,Q$ and closing under $\neg,\wedge$ one reaches **all 16** truth functions (checked by closure), so $\{\neg,\wedge\}$ is **adequate**; closing under $\wedge,\vee$ alone gives only 4 (no negation, so only monotone functions).
@@ -126,7 +129,7 @@ A form is a **tautology** if true under every assignment, a **contradiction** if
 > | $P\wedge\neg P$ | contradiction |
 > | $(P\wedge Q)\Rightarrow P$ | tautology (simplification) |
 > | $P\Rightarrow(P\wedge Q)$ | contingency (false when $P$ true, $Q$ false) |
-> 
+>
 > Also tautologies (checked): modus ponens $(P\wedge(P\Rightarrow Q))\Rightarrow Q$ and hypothetical syllogism $((P\Rightarrow Q)\wedge(Q\Rightarrow R))\Rightarrow(P\Rightarrow R)$.
 
 ## 4. A true statement is not the same as a tautology
@@ -258,7 +261,7 @@ An integer $p\ge2$ is **prime** if its only divisors are 1 and $p$. (a) "Wheneve
 9. **Contrapositive.** Prove: if $ab$ is odd then $a$ and $b$ are both odd.
 10. **Contradiction.** Prove that there is no largest even integer, and that $\sqrt3$ is irrational.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. Rows (P,Q,R): the form $(P\Rightarrow Q)\wedge(Q\Rightarrow R)$ is T in rows TTT, FTT, FFT, FFF and F elsewhere; $P\Rightarrow R$ is T in all rows except TTF and TFF. They are **not** equivalent (row FTF: first form F ($Q\Rightarrow R$ false), second form T), but the implication first $\Rightarrow$ second **is** a tautology (hypothetical syllogism): whenever the first is T, so is the second.
 > 2. Both columns are T exactly in rows (T,T) and (F,F).
 > 3. (a) tautology: if $P\Rightarrow Q$ is false then $P$ is T, $Q$ is F so $Q\Rightarrow P$ is T. (b) contradiction: $P\wedge\neg Q$ makes $P\Rightarrow Q$ false. (c) tautology: if $P$ true, $Q\Rightarrow P$ is true; if $P$ false the outer implication is vacuous. (d) contingency: false for $P$ F, $Q$ T.

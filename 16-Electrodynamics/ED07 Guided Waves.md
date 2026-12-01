@@ -100,25 +100,26 @@ For $E_z=B_z=0$ the transverse field obeys the two-dimensional *electrostatic* e
 
 ## 3. The rectangular guide
 ### 3.1 TE modes
-Griffiths takes a guide with sides $a$ (along $x$) and $b$ (along $y$) and solves (9.181) for $B_z$ by separation of variables, $B_z=X(x)Y(y)$:
-
-$$\frac1X\frac{\mathrm d^2X}{\mathrm dx^2}=-k_x^2,\quad\frac1Y\frac{\mathrm d^2Y}{\mathrm dy^2}=-k_y^2,\quad-k_x^2-k_y^2+\Bigl(\frac\omega c\Bigr)^2-k^2=0\quad(9.182)\text{-}(9.183).$$
-
-The boundary condition is $B_x=0$, hence by (9.180) $\mathrm dX/\mathrm dx=0$, at $x=0,a$ (and similarly in $y$), which leaves cosines:
-
-$$k_x=\frac{m\pi}a,\ k_y=\frac{n\pi}b\ \ (m,n=0,1,2,\dots)\quad(9.184)\text{-}(9.185),\qquad B_z=B_0\cos\frac{m\pi x}a\cos\frac{n\pi y}b,$$
-
-$$k=\sqrt{\Bigl(\frac\omega c\Bigr)^2-\pi^2\Bigl[\Bigl(\frac ma\Bigr)^2+\Bigl(\frac nb\Bigr)^2\Bigr]}.\tag{3.1}$$
-
-Jackson's (8.41)-(8.44) is the same ($\psi=H_z=H_0\cos\tfrac{m\pi x}a\cos\tfrac{n\pi y}b$, cutoff $\omega_{mn}=\tfrac\pi{\sqrt{\mu\epsilon}}\bigl(\tfrac{m^2}{a^2}+\tfrac{n^2}{b^2}\bigr)^{1/2}$) for a medium of $\epsilon,\mu$, with $m$ and $n$ not both zero. In vacuum the **cutoff frequency** is
-
-$$\omega_{mn}=c\pi\sqrt{(m/a)^2+(n/b)^2}\qquad(9.188),$$
-
-and for $\omega<\omega_{mn}$ the wave number is imaginary: the fields are exponentially attenuated, not travelling. With $a>b$ the lowest cutoff belongs to **TE$_{10}$**, $\omega_{10}=c\pi/a$ (9.189): half a free-space wavelength fits across the guide; lower frequencies do not propagate at all. In terms of the cutoff,
-
-$$k=\frac1c\sqrt{\omega^2-\omega_{mn}^2}\ (9.190),\qquad v=\frac\omega k=\frac{c}{\sqrt{1-(\omega_{mn}/\omega)^2}}\ (9.191),\qquad v_g=\frac{1}{\mathrm dk/\mathrm d\omega}=c\sqrt{1-(\omega_{mn}/\omega)^2}\ (9.192).$$
-
-The wave velocity exceeds $c$, but the energy travels at the group velocity $<c$ (§5); $v\,v_g=c^2$. Jackson writes the TE$_{10}$ fields explicitly (8.46): $H_z=H_0\cos(\pi x/a)e^{ikz-i\omega t}$, $H_x=-(ika/\pi)H_0\sin(\pi x/a)e^{ikz-i\omega t}$, $E_y=\ldots\sin(\pi x/a)$; the factor $i$ means a $90^\circ$ phase difference between $H_x$ (and $E_y$) and $H_z$ along the guide. He notes that TE$_{10}$ has the lowest cutoff of all TE *and* TM modes and so is the one used in practice. For $a=2b$ the cutoffs relative to $\omega_{10}$ are (Jackson's table):
+> [!derivation] Derivation · TE modes
+> **1.** Griffiths takes a guide with sides $a$ (along $x$) and $b$ (along $y$) and solves (9.181) for $B_z$ by separation of variables, $B_z=X(x)Y(y)$:
+>
+> $$\frac1X\frac{\mathrm d^2X}{\mathrm dx^2}=-k_x^2,\quad\frac1Y\frac{\mathrm d^2Y}{\mathrm dy^2}=-k_y^2,\quad-k_x^2-k_y^2+\Bigl(\frac\omega c\Bigr)^2-k^2=0\quad(9.182)\text{-}(9.183).$$
+>
+> **2.** The boundary condition is $B_x=0$, hence by (9.180) $\mathrm dX/\mathrm dx=0$, at $x=0,a$ (and similarly in $y$), which leaves cosines:
+>
+> $$k_x=\frac{m\pi}a,\ k_y=\frac{n\pi}b\ \ (m,n=0,1,2,\dots)\quad(9.184)\text{-}(9.185),\qquad B_z=B_0\cos\frac{m\pi x}a\cos\frac{n\pi y}b,$$
+>
+> $$k=\sqrt{\Bigl(\frac\omega c\Bigr)^2-\pi^2\Bigl[\Bigl(\frac ma\Bigr)^2+\Bigl(\frac nb\Bigr)^2\Bigr]}.\tag{3.1}$$
+>
+> **3.** Jackson's (8.41)-(8.44) is the same ($\psi=H_z=H_0\cos\tfrac{m\pi x}a\cos\tfrac{n\pi y}b$, cutoff $\omega_{mn}=\tfrac\pi{\sqrt{\mu\epsilon}}\bigl(\tfrac{m^2}{a^2}+\tfrac{n^2}{b^2}\bigr)^{1/2}$) for a medium of $\epsilon,\mu$, with $m$ and $n$ not both zero. In vacuum the **cutoff frequency** is
+>
+> $$\omega_{mn}=c\pi\sqrt{(m/a)^2+(n/b)^2}\qquad(9.188),$$
+>
+> **4.** and for $\omega<\omega_{mn}$ the wave number is imaginary: the fields are exponentially attenuated, not travelling. With $a>b$ the lowest cutoff belongs to **TE$_{10}$**, $\omega_{10}=c\pi/a$ (9.189): half a free-space wavelength fits across the guide; lower frequencies do not propagate at all. In terms of the cutoff,
+>
+> $$k=\frac1c\sqrt{\omega^2-\omega_{mn}^2}\ (9.190),\qquad v=\frac\omega k=\frac{c}{\sqrt{1-(\omega_{mn}/\omega)^2}}\ (9.191),\qquad v_g=\frac{1}{\mathrm dk/\mathrm d\omega}=c\sqrt{1-(\omega_{mn}/\omega)^2}\ (9.192).$$
+>
+> **5.** The wave velocity exceeds $c$, but the energy travels at the group velocity $<c$ (§5); $v\,v_g=c^2$. Jackson writes the TE$_{10}$ fields explicitly (8.46): $H_z=H_0\cos(\pi x/a)e^{ikz-i\omega t}$, $H_x=-(ika/\pi)H_0\sin(\pi x/a)e^{ikz-i\omega t}$, $E_y=\ldots\sin(\pi x/a)$; the factor $i$ means a $90^\circ$ phase difference between $H_x$ (and $E_y$) and $H_z$ along the guide. He notes that TE$_{10}$ has the lowest cutoff of all TE *and* TM modes and so is the one used in practice. For $a=2b$ the cutoffs relative to $\omega_{10}$ are (Jackson's table):
 
 | $m\backslash n$ | 0 | 1 | 2 | 3 |
 |---|---|---|---|---|
@@ -167,15 +168,16 @@ $$\mathbf E=\frac{A\cos(kz-\omega t)}s\,\hat{\mathbf s},\qquad\mathbf B=\frac{A\
 > $b/a=3.5$ gives $75.1\ \Omega$; $50\ \Omega$ needs $b/a=2.30$, $75\ \Omega$ needs $3.49$. With a dielectric of $\epsilon_r=2.25$ filling the line, $v=c/1.5$ and $Z$ is divided by $1.5$ ($b/a=3.5$ then gives $50.1\ \Omega$). The power flow is $P=\tfrac12V_0I_0$: from $S=A^2\cos^2/(\mu_0cs^2)$ one finds $\langle P\rangle=\pi A^2\ln(b/a)/\mu_0c$, equal to $\tfrac12V_0I_0$ ✓ (consistent with ED04 Worked example 3).
 
 ## 5. Energy flow, group velocity and attenuation (🟡, Jackson §8.5)
-For a single mode the complex Poynting vector is $\mathbf S=\tfrac12\mathbf E\times\mathbf H^*$ (8.47). Its transverse part is reactive (for real $\psi$ it is purely imaginary, "circulatory flow", representing stored energy only); the axial part gives the time-averaged flow along the guide. Integrating over the cross-section and using Green's identity with the boundary conditions (8.36), the total power is
-
-$$P\propto\Bigl(\frac\omega{\omega_\lambda}\Bigr)^{2}\Bigl(1-\frac{\omega_\lambda^2}{\omega^2}\Bigr)^{1/2}\Bigl\{{\epsilon\atop\mu}\Bigr\}\int_A\psi^*\psi\,\mathrm da\quad(8.51)$$
-
-(upper line TM, lower TE; I give the frequency dependence, the numerical prefactor in the book is not legible in the scan's text layer), and the field energy per unit length $U$ turns out proportional to $P$ (8.52). The proportionality constant has the dimension of a velocity and is the group velocity:
-
-$$\frac PU=v_g=\frac1{\sqrt{\mu\epsilon}}\sqrt{1-\frac{\omega_\lambda^2}{\omega^2}}\qquad(8.53),\qquad v_pv_g=\frac1{\mu\epsilon}\quad(8.54).$$
-
-$v_g$ is less than the infinite-medium velocity and falls to zero at cutoff; (8.54) follows from $\omega\,\mathrm d\omega\propto k\,\mathrm dk$. This is the statement Griffiths asks to confirm in Problem 9.30.
+> [!derivation] Derivation · Energy flow, group velocity and attenuation (🟡, Jackson §8.5)
+> **1.** For a single mode the complex Poynting vector is $\mathbf S=\tfrac12\mathbf E\times\mathbf H^*$ (8.47). Its transverse part is reactive (for real $\psi$ it is purely imaginary, "circulatory flow", representing stored energy only); the axial part gives the time-averaged flow along the guide. Integrating over the cross-section and using Green's identity with the boundary conditions (8.36), the total power is
+>
+> $$P\propto\Bigl(\frac\omega{\omega_\lambda}\Bigr)^{2}\Bigl(1-\frac{\omega_\lambda^2}{\omega^2}\Bigr)^{1/2}\Bigl\{{\epsilon\atop\mu}\Bigr\}\int_A\psi^*\psi\,\mathrm da\quad(8.51)$$
+>
+> **2.** (upper line TM, lower TE; I give the frequency dependence, the numerical prefactor in the book is not legible in the scan's text layer), and the field energy per unit length $U$ turns out proportional to $P$ (8.52). The proportionality constant has the dimension of a velocity and is the group velocity:
+>
+> $$\frac PU=v_g=\frac1{\sqrt{\mu\epsilon}}\sqrt{1-\frac{\omega_\lambda^2}{\omega^2}}\qquad(8.53),\qquad v_pv_g=\frac1{\mu\epsilon}\quad(8.54).$$
+>
+> **3.** $v_g$ is less than the infinite-medium velocity and falls to zero at cutoff; (8.54) follows from $\omega\,\mathrm d\omega\propto k\,\mathrm dk$. This is the statement Griffiths asks to confirm in Problem 9.30.
 
 > [!example] Worked example 4: TE$_{10}$ verified numerically, including $P/U=v_g$ (🔵)
 > Build the fields from Griffiths' (9.180) with $E_z=0$, $B_z=B_0\cos(\pi x/a)e^{i(kz-\omega t)}$, so that $B_x=\tfrac{ik}{(\omega/c)^2-k^2}\partial_xB_z$ and $E_y=-\tfrac{i\omega}{(\omega/c)^2-k^2}\partial_xB_z$, at $10$ GHz in the guide of Example 1. Central differences at a point give residuals of $3.5\times10^{-9}$ (Faraday) and $3.7\times10^{-9}$ (Ampère-Maxwell) relative to the terms compared; $E_y$ and $B_x$ vanish at $x=0,a$ ✓. Integrating the time-averaged $S_z=\tfrac1{2\mu_0}\mathrm{Re}(\mathbf E\times\mathbf B^*)_z$ and $u=\tfrac14(\epsilon_0|\mathbf E|^2+|\mathbf B|^2/\mu_0)$ over the cross-section gives $P/U=2.2590\times10^8$ m/s $=0.7535c$, equal to $v_g$ to six digits.

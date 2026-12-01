@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, taught, src/lecture-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[PH2113_states_operators_notes.pdf#page=10|SO §9]], [[tutorial1.pdf#page=1|Tutorial I Q3]].
 
+> [!definition] Definition
+> $\Psi(x,t)=\sum_nc_ne^{-iE_nt/\hbar}\psi_n(x)$. $|c_n|^2$, $\langle E\rangle$, $\Delta E$ are constant; $|\Psi|^2$ changes at the **Bohr frequencies** $(E_m-E_n)/\hbar$.
+
 > [!intuition] In one picture
 > Every energy component spins at its own rate $E_n/\hbar$; the density moves when the components fall out of step.
-
-> [!key] Definition
-> $\Psi(x,t)=\sum_nc_ne^{-iE_nt/\hbar}\psi_n(x)$. $|c_n|^2$, $\langle E\rangle$, $\Delta E$ are constant; $|\Psi|^2$ changes at the **Bohr frequencies** $(E_m-E_n)/\hbar$.
 
 ## Examples
 > [!example] Box, $\tfrac1{\sqrt2}(\psi_1+\psi_2)$

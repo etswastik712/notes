@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Multiplication Rule for Conditional Probability
 
-The probability of an intersection of n events, each with positive probability, equals the product of successive conditional probabilities, each factor conditioning on all earlier events in the sequence.
+> [!result] Source note
+> The probability of an intersection of n events, each with positive probability, equals the product of successive conditional probabilities, each factor conditioning on all earlier events in the sequence.
 
 $$P\left[\bigcap_{i=1}^n E_i\right] = P[E_n \mid E_1 \cap \cdots \cap E_{n-1}] \cdots P[E_2 \mid E_1]\, P[E_1]$$
 

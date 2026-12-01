@@ -103,15 +103,16 @@ Units J kg⁻¹ = m² s⁻². The second form is the useful one: radiosondes mea
 ## 4. The exponential atmosphere: $p(z)=p_0e^{-z/H}$
 <span class="scope-taught">taught</span> *Argha L5, slides 51–52, 55; Suhas pre-midsem notes pp.9–10*
 
-Combine (CL6.3) with the gas law $\alpha=R_dT_v/p$ (from [[CL05 Thermodynamic State of the Atmosphere]]):
-
-$$\mathrm d\Phi=-R_dT_v\,\frac{\mathrm dp}{p}=-R_dT_v\,\mathrm d(\ln p).\tag{CL6.4}$$
-
-This is the master relation between height, pressure and virtual temperature. If $T_v$ (and $g$) are constant (**isothermal**), integrating from $p_1$ to $p_2$ gives $Z_2-Z_1=H\ln(p_1/p_2)$, or equivalently
-
-$$\boxed{p(z)=p_0\,e^{-z/H},\qquad H=\frac{R_dT}{g}=\frac{k_BT}{mg}}\tag{CL6.5}$$
-
-where $m=M_d/N_A=4.81\times10^{-26}$ kg is the mean molecular mass; $R_d=k_B/m$ shows that Argha's molecular form is identical to the gas-constant form ([[climate_intro_L1_L6.pdf#page=51|slide 51]]). Density follows the same law, $\rho=\rho_0e^{-z/H}$ (since $p=\rho R_dT$ at constant $T$). See [[Scale Height]].
+> [!derivation] Derivation · The exponential atmosphere: $p(z)=p_0e^{-z/H}$
+> **1.** Combine (CL6.3) with the gas law $\alpha=R_dT_v/p$ (from [[CL05 Thermodynamic State of the Atmosphere]]):
+>
+> $$\mathrm d\Phi=-R_dT_v\,\frac{\mathrm dp}{p}=-R_dT_v\,\mathrm d(\ln p).\tag{CL6.4}$$
+>
+> **2.** This is the master relation between height, pressure and virtual temperature. If $T_v$ (and $g$) are constant (**isothermal**), integrating from $p_1$ to $p_2$ gives $Z_2-Z_1=H\ln(p_1/p_2)$, or equivalently
+>
+> $$\boxed{p(z)=p_0\,e^{-z/H},\qquad H=\frac{R_dT}{g}=\frac{k_BT}{mg}}\tag{CL6.5}$$
+>
+> where $m=M_d/N_A=4.81\times10^{-26}$ kg is the mean molecular mass; $R_d=k_B/m$ shows that Argha's molecular form is identical to the gas-constant form ([[climate_intro_L1_L6.pdf#page=51|slide 51]]). Density follows the same law, $\rho=\rho_0e^{-z/H}$ (since $p=\rho R_dT$ at constant $T$). See [[Scale Height]].
 
 > [!verify] 7.5 km with $m=5\times10^{-26}$ kg?
 > Slides 52 and 55 quote $H=k_BT/(mg)\approx7.5$ km for $T=255$ K, $g=9.8$ m s⁻², $m=5\times10^{-26}$ kg. With exactly $m=5\times10^{-26}$ the result is **7.19 km**; 7.5 km corresponds to the true mean molecular mass $m=4.81\times10^{-26}$ kg ($H=7.47$ km at 255 K). The slide's $m$ is a rounding of 29 u. The conclusion stands: $H\approx7.5$ km; but if you compute it with 5×10⁻²⁶ you will get 7.2.
@@ -141,15 +142,16 @@ where $m=M_d/N_A=4.81\times10^{-26}$ kg is the mean molecular mass; $R_d=k_B/m$ 
 ## 5. The real atmosphere is not isothermal: the hypsometric equation
 <span class="scope-taught">taught</span> *Suhas pre-midsem notes pp.9–10* · <span class="scope-extra-book">extra · book</span> *thickness examples: W&H §3.2.2–3.2.3*
 
-If $T_v$ varies with height, integrate (CL6.4) between pressure levels $p_1$ (lower) and $p_2$ (upper) and define the **mean virtual temperature**, weighted by $\ln p$ (so that thick, near-surface layers are not over-counted):
-
-$$\overline{T_v}\equiv\frac{\int_{p_2}^{p_1}T_v\,\mathrm d(\ln p)}{\ln(p_1/p_2)}.$$
-
-Then exactly as for the isothermal case,
-
-$$\boxed{Z_2-Z_1=\frac{R_d\overline{T_v}}{g_0}\,\ln\frac{p_1}{p_2}=\overline H\,\ln\frac{p_1}{p_2}}\tag{CL6.6}$$
-
-the **hypsometric equation**; $Z_2-Z_1$ is the **thickness** of the layer between the pressure surfaces. See [[Hypsometric Equation]]. Notice that thickness depends only on the pressure ratio and the mean virtual temperature.
+> [!derivation] Derivation · The real atmosphere is not isothermal: the hypsometric equation
+> **1.** If $T_v$ varies with height, integrate (CL6.4) between pressure levels $p_1$ (lower) and $p_2$ (upper) and define the **mean virtual temperature**, weighted by $\ln p$ (so that thick, near-surface layers are not over-counted):
+>
+> $$\overline{T_v}\equiv\frac{\int_{p_2}^{p_1}T_v\,\mathrm d(\ln p)}{\ln(p_1/p_2)}.$$
+>
+> **2.** Then exactly as for the isothermal case,
+>
+> $$\boxed{Z_2-Z_1=\frac{R_d\overline{T_v}}{g_0}\,\ln\frac{p_1}{p_2}=\overline H\,\ln\frac{p_1}{p_2}}\tag{CL6.6}$$
+>
+> **3.** the **hypsometric equation**; $Z_2-Z_1$ is the **thickness** of the layer between the pressure surfaces. See [[Hypsometric Equation]]. Notice that thickness depends only on the pressure ratio and the mean virtual temperature.
 
 > [!intuition] Warm air is fluffy
 > Heat a column of air and it expands: the same mass (the same pressure drop between the ground and the top) now occupies *more height*. Thickness is "how tall the same amount of air stands", and it grows in proportion to the mean temperature. That is why a warm, tropical column has high pressure surfaces aloft and a cold polar column has them sagging low, even if the *surface* pressure is the same. This is the root of the upper-level pressure gradients that drive the jet streams ([[CL14 Observed Winds - Jets, Trades and the ITCZ]]).
@@ -165,14 +167,26 @@ the **hypsometric equation**; $Z_2-Z_1$ is the **thickness** of the layer betwee
 > [!connection] Warm-core and cold-core lows
 > Equation (CL6.6) explains why the pressure deficit of a **warm-core** system (a hurricane) is deepest at the ground and weakens with height (the thick warm layer partially fills in the depression aloft), whereas an **elevated low** that does not reach the ground must be cold below its level of maximum intensity and warm above it (Suhas notes p.12). Vertical structure of storms follows from temperature: [[CL13 Horizontal Motion - Geostrophic Balance and Friction]].
 
+> [!example] Worked example · Why the pressure scale is a length
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> Hydrostatic balance says that the upward pressure difference across a thin slab supports its weight. Treat temperature and gravity as constant within the column.
+>
+> **1.** For thickness $dz$, the weight per unit area is $\rho g\,dz$. Thus $dp=-\rho g\,dz$. The minus sign encodes decreasing overlying mass.
+>
+> **2.** Substitute $\rho=p/(R_dT)$ and divide by $p$. Integration gives $\ln[p(z)/p(0)]=-gz/(R_dT)$.
+>
+> **3.** At height $H=R_dT/g$ pressure falls by a factor $e$. Warming the same gas increases $H$, because each unit of pressure then corresponds to less mass per volume.
+
 ## 6. Reduction to sea level, and constant-pressure surfaces
 <span class="scope-taught">taught</span> *Suhas pre-midsem notes pp.10–11*
 
-**Sea-level reduction.** A station at elevation $Z_g$ measures pressure $p_g$. Applying (CL6.6) between the ground and sea level gives the pressure the station *would* read at sea level:
-
-$$p_0=p_g\exp\!\Big(\frac{g_0Z_g}{R_d\overline{T_v}}\Big).\tag{CL6.7}$$
-
-Without it every hill station would look like a deep low. Weather maps therefore show sea-level-reduced pressure.
+> [!derivation] Derivation · Reduction to sea level, and constant-pressure surfaces
+> **1.** **Sea-level reduction.** A station at elevation $Z_g$ measures pressure $p_g$. Applying (CL6.6) between the ground and sea level gives the pressure the station *would* read at sea level:
+>
+> $$p_0=p_g\exp\!\Big(\frac{g_0Z_g}{R_d\overline{T_v}}\Big).\tag{CL6.7}$$
+>
+> **2.** Without it every hill station would look like a deep low. Weather maps therefore show sea-level-reduced pressure.
 
 > [!example] Worked example: a station on the Deccan plateau
 > Pune is at about 560 m. A station pressure of 950 hPa and a layer-mean temperature of 300 K give $p_0=950\exp\big(9.807\times560/(287.05\times300)\big)=950\times1.0659=\mathbf{1012.6}$ hPa. At Shimla (2200 m, $p_g=780$ hPa, $\overline T=285$ K) the same formula gives 1015 hPa. The correction is large at height and rests on an assumed $\overline T$, so reduced pressure over high terrain is only approximate.
@@ -278,7 +292,7 @@ Slides 53–54 ask: *Is the atmosphere really in hydrostatic equilibrium? Check 
 9. **Derive** the pressure-surface form of the pressure-gradient force: $-\rho^{-1}(\partial p/\partial x)_z=-(\partial\Phi/\partial x)_p$.
 10. **Conceptual.** Why does a mountain station's raw pressure not belong on a weather map? Why is the hurricane's pressure anomaly weaker at 500 hPa than at the surface?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. Slab force balance above gives $-\delta p=\rho g\,\delta z$. $\rho g=1.225\times9.807=12.0$ Pa m⁻¹ $=0.12$ hPa m⁻¹ (≈ 1 hPa per 8.3 m).
 > 2. $H=7.5$: $1013\,e^{-3.5/7.5}=635$ hPa; $H=8.4$: $668$ hPa; the Standard Atmosphere: **658** hPa. The isothermal $H=8.4$ km overestimates because the real air above 3.5 km is colder; $H=7.5$ underestimates.
 > 3. $1-314/1013=69\,\%$ of the mass lies below the summit; 31 % above.

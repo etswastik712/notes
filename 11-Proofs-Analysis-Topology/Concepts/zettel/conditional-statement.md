@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Conditional Statement
 
-A compound proposition asserting that a conclusion statement holds whenever a hypothesis statement holds, evaluating to false only when the hypothesis is true and the conclusion is false.
+> [!result] Source note
+> A compound proposition asserting that a conclusion statement holds whenever a hypothesis statement holds, evaluating to false only when the hypothesis is true and the conclusion is false.
 
 $$P \Rightarrow Q$$
 

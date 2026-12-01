@@ -18,7 +18,7 @@ tags: [subject/foundations, type/concept, taught, extra/beyond, src/suhas-post, 
 > | 🟢 **Taught** | the rule for any vector, $\mathbf u_I=\mathbf u_r+\boldsymbol\Omega\times\mathbf R$, acceleration with Coriolis and centrifugal terms ([[CL12 Rotating Frames and the Coriolis Force]]) |
 > | 🔵 **Extra · beyond** | the Euler force, general (non-constant $\Omega$) statement, other applications, the Larmor analogy |
 
-> [!key] The rule
+> [!result] Result · The rule
 > For any vector $\mathbf A$ and a frame rotating at $\boldsymbol\Omega$: $\left(\dfrac{\mathrm d\mathbf A}{\mathrm dt}\right)_I=\left(\dfrac{\mathrm d\mathbf A}{\mathrm dt}\right)_r+\boldsymbol\Omega\times\mathbf A$.
 
 > [!intuition] Arrows glued to a carousel

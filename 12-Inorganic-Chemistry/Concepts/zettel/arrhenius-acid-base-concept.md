@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Arrhenius Acid-Base Concept
 
-A foundational classification defining an acid as a substance that increases the aqueous concentration of hydronium ions (or decreases hydroxide), and a base as one that increases the aqueous concentration of hydroxide ions (or decreases hydronium). The model is limited to aqueous media and fails to explain the behaviour of non-hydrogen acids, non-hydroxide bases, or hydrolysis in certain salt solutions.
+> [!result] Source note
+> A foundational classification defining an acid as a substance that increases the aqueous concentration of hydronium ions (or decreases hydroxide), and a base as one that increases the aqueous concentration of hydroxide ions (or decreases hydronium). The model is limited to aqueous media and fails to explain the behaviour of non-hydrogen acids, non-hydroxide bases, or hydrolysis in certain salt solutions.
 
 ## Links
 - special-case-of:: [[zettel/lewis-acid-base-concept]] — Arrhenius neutralization produces water and salt via hydronium/hydroxide, which Lewis encompasses under electron-pair coordinate adduct formation

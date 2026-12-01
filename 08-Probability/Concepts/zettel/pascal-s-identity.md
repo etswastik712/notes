@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Pascal's Identity
 
-A fundamental combinatorial identity relating binomial coefficients, provable via story proofs by conditioning on the inclusion or exclusion of a distinguished element.
+> [!result] Source note
+> A fundamental combinatorial identity relating binomial coefficients, provable via story proofs by conditioning on the inclusion or exclusion of a distinguished element.
 
 ## Links
 

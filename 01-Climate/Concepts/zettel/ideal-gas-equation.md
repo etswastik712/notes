@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Ideal Gas Equation
 
-An equation of state relating the pressure, volume, mass, and absolute temperature of a gas, obeyed approximately by all gases and assumed exact for atmospheric gases individually or as mixtures.
+> [!result] Source note
+> An equation of state relating the pressure, volume, mass, and absolute temperature of a gas, obeyed approximately by all gases and assumed exact for atmospheric gases individually or as mixtures.
 
 $$pV = mRT$$
 

@@ -15,11 +15,11 @@ tags: [subject/thermo, type/concept, extra/book, extra/beyond, src/lecture-notes
 > [!syllabus] In the syllabus vs extra
 > 🟡 **extra · book:** `KTG_Chapter.pdf` §1.5; `Thermo_StatMech_Notes.pdf` §5.5. · 🔵 **extra · beyond:** the freeze-out criterion.
 
+> [!definition] Definition
+> Classically, each quadratic degree of freedom contributes $\tfrac12k_BT$ to the mean energy: $E=\tfrac f2Nk_BT$, $C_V=\tfrac f2Nk_B$. An oscillator has two (kinetic and potential): $E=k_BT$.
+
 > [!intuition] In one picture
 > At equilibrium every independent quadratic way of storing energy gets the same share, $\tfrac12k_BT$.
-
-> [!key] Definition
-> Classically, each quadratic degree of freedom contributes $\tfrac12k_BT$ to the mean energy: $E=\tfrac f2Nk_BT$, $C_V=\tfrac f2Nk_B$. An oscillator has two (kinetic and potential): $E=k_BT$.
 
 ## Proof for one term and its limit
 $\langle\tfrac12\kappa x^2\rangle$ with weight $e^{-\kappa x^2/2k_BT}$ equals $\tfrac12k_BT$ ([[Gaussian Integral]]). Quantum: a mode with $x=\hbar\omega/k_BT\gg1$ is **frozen** ($C\to k_Bx^2e^{-x}$); $x\to0$ recovers equipartition. CO$_2$ bend at 288 K: $x=3.33$, $C=0.43k_B$.

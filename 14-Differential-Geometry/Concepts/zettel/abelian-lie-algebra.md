@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Abelian Lie Algebra
 
-A Lie algebra whose Lie bracket vanishes identically for all pairs of its elements.
+> [!result] Source note
+> A Lie algebra whose Lie bracket vanishes identically for all pairs of its elements.
 
 $$[X, Y] = 0$$
 

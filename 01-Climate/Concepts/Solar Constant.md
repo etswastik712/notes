@@ -14,11 +14,11 @@ tags: [subject/climate, type/concept, taught, src/argha, src/suhas-pre, status/d
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** $S=\sigma T_\odot^4(R_\odot/d)^2$, 1361 W m⁻² (Argha L3) · 🔵 **extra:** variability, 1361 vs 1367
 
+> [!definition] Definition
+> The **total solar irradiance** (the "solar constant") $S$ is the solar power per unit area at the top of the atmosphere, on a surface perpendicular to the beam, at Earth's mean distance: $S\approx1361\ \mathrm{W\,m^{-2}}$.
+
 > [!intuition] In one picture
 > Think of the Sun as a lamp: standing twice as far away you get a quarter of the light (the same light spread over four times the area, $d^{-2}$). "Constant" is a misnomer only at the 0.1 % level.
-
-> [!key] Definition
-> The **total solar irradiance** (the "solar constant") $S$ is the solar power per unit area at the top of the atmosphere, on a surface perpendicular to the beam, at Earth's mean distance: $S\approx1361\ \mathrm{W\,m^{-2}}$.
 
 $$S=\frac{L_\odot}{4\pi d^2}=\sigma T_\odot^{4}\Big(\frac{R_\odot}{d}\Big)^{2}.$$
 With $T_\odot=5772$ K, $R_\odot=6.957\times10^{8}$ m, $d=1.496\times10^{11}$ m: $S=1361.2$ W m⁻².

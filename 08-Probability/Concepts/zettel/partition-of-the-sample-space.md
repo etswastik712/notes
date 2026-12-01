@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Partition of the Sample Space
 
-A finite family of events whose union is the whole sample space and whose members are pairwise disjoint. Each outcome then lies in exactly one part.
+> [!result] Source note
+> A finite family of events whose union is the whole sample space and whose members are pairwise disjoint. Each outcome then lies in exactly one part.
 
 $$\bigcup_{i=1}^n E_i = \Omega$$
 

@@ -55,10 +55,20 @@ flowchart LR
 > [!intuition] $\mathbb Q$ is full of invisible holes
 > The rationals $1,\,1.4,\,1.41,\,1.414,\dots$ keep getting closer to each other but converge to no rational number. $\mathbb R$ is $\mathbb Q$ with every such hole filled.
 
-> [!derivation] $\{q\in\mathbb Q:q>0,\ q^2<2\}$ has no least upper bound in $\mathbb Q$
-> Let $S$ be this set; $1\in S$ and $2$ is an upper bound. Suppose $u\in\mathbb Q$ were a least upper bound ($u\ge1$). Since $u^2\ne2$ (the irrationality of $\sqrt2$, PA01) put $u'=\dfrac{2u+2}{u+2}=u-\dfrac{u^2-2}{u+2}$. Then $u'\in\mathbb Q$ and
+> [!derivation] Derivation · $\{q\in\mathbb Q:q>0,\ q^2<2\}$ has no least upper bound in $\mathbb Q$
+> **1.** Let $S$ be this set; $1\in S$ and $2$ is an upper bound.
+>
+> **2.** Suppose $u\in\mathbb Q$ were a least upper bound ($u\ge1$).
+>
+> **3.** Since $u^2\ne2$ (the irrationality of $\sqrt2$, PA01) put $u'=\dfrac{2u+2}{u+2}=u-\dfrac{u^2-2}{u+2}$.
+>
+> **4.** Then $u'\in\mathbb Q$ and
 > $$u'^2-2=\frac{2(u^2-2)}{(u+2)^2}\qquad(\text{check: }u=\tfrac32,\ u'=\tfrac{10}7,\ u'^2-2=\tfrac2{49}=\tfrac{2\cdot\frac14}{(7/2)^2}).$$
-> If $u^2<2$: $u'>u$ and $u'^2<2$, so $u'\in S$ exceeds $u$, contradicting that $u$ is an upper bound. If $u^2>2$: $0<u'<u$ and $u'^2>2$; for $s\in S$, $s^2<2<u'^2$ so $s<u'$; thus $u'$ is a smaller upper bound, contradicting leastness. Hence no rational is the least upper bound: **the set has a "hole" at $\sqrt2$.**
+> If $u^2<2$: $u'>u$ and $u'^2<2$, so $u'\in S$ exceeds $u$, contradicting that $u$ is an upper bound.
+>
+> **5.** If $u^2>2$: $0<u'<u$ and $u'^2>2$; for $s\in S$, $s^2<2<u'^2$ so $s<u'$; thus $u'$ is a smaller upper bound, contradicting leastness.
+>
+> **6.** Hence no rational is the least upper bound: **the set has a "hole" at $\sqrt2$.**
 
 The rationals $1,\tfrac32,\tfrac{17}{12},\tfrac{577}{408},\tfrac{665857}{470832},\dots$ ($x\mapsto\frac12(x+\frac2x)$) get arbitrarily close to each other (they are **Cauchy**) but have no limit in $\mathbb Q$ (Figure PA6.1 A): their errors $|x_n-\sqrt2|$ are $4.1\times10^{-1},\,8.6\times10^{-2},\,2.5\times10^{-3},\,2.1\times10^{-6},\,1.6\times10^{-12}$, the error roughly **squaring** each step. The slower rational map $u\mapsto\frac{2u+2}{u+2}$ ($1,\frac43,\frac75,\frac{24}{17},\frac{41}{29},\dots$) gains only a constant factor ($\approx0.17$) per step.
 
@@ -78,15 +88,25 @@ The rationals $1,\tfrac32,\tfrac{17}{12},\tfrac{577}{408},\tfrac{665857}{470832}
 ## 3. First consequences of completeness
 <span class="scope-extra-book">extra · book</span> *AI notes ch. 15.3*
 
-> [!key] Archimedean property
+> [!proposition] Archimedean property
 > $\mathbb N$ is **not bounded above** in $\mathbb R$; equivalently for $x,y>0$ there is $n$ with $nx>y$.
-> *Proof.* If $\mathbb N$ were bounded above, $s=\sup\mathbb N$ exists; $s-1$ is not an upper bound, so some $n>s-1$, and $n+1>s$ with $n+1\in\mathbb N$: contradiction.
+
+> [!proof] Proof · Archimedean property
+> If $\mathbb N$ were bounded above, $s=\sup\mathbb N$ exists; $s-1$ is not an upper bound, so some $n>s-1$, and $n+1>s$ with $n+1\in\mathbb N$: contradiction.
 
 > [!key] Density of $\mathbb Q$
 > For $x>0$ there is $n$ with $\frac1n<x$; and between any two reals $x<y$ there is a rational. *Proof.* Choose $n$ with $n(y-x)>1$, let $m$ be the least integer with $m>nx$ (well-ordering); then $m-1\le nx<m\le nx+1<ny$, so $x<\frac mn<y$. Likewise there is an irrational between any two reals (add $\sqrt2/N$ to a rational).
 
-> [!derivation] Square roots exist
-> For $a>0$ let $S=\{t>0:t^2<a\}$. $S\ne\varnothing$ ($t=\frac a{1+a}<1$ and $t^2<t<a$) and is bounded above by $1+a$. Put $s=\sup S$. If $s^2<a$, then for $h=\min\{1,\frac{a-s^2}{2(2s+1)}\}$ we get $(s+h)^2\le s^2+h(2s+1)<a$, so $s+h\in S$, contradicting that $s$ is an upper bound. If $s^2>a$, take $h=\frac{s^2-a}{2s}$; then $t=s-h>0$ and $t^2>s^2-2sh=a$, so $t$ is a smaller upper bound (every $x\in S$ has $x^2<a<t^2$, hence $x<t$). Hence $s^2=a$; uniqueness: $x^2=y^2$ with $x,y>0$ gives $(x-y)(x+y)=0$. This is the missing step in PA04 Assignment 6 Q5 (surjectivity of $x\mapsto x^2$ on $\mathbb R_{\ge0}$).
+> [!derivation] Derivation · Square roots exist
+> **1.** For $a>0$ let $S=\{t>0:t^2<a\}$. $S\ne\varnothing$ ($t=\frac a{1+a}<1$ and $t^2<t<a$) and is bounded above by $1+a$.
+>
+> **2.** Put $s=\sup S$. If $s^2<a$, then for $h=\min\{1,\frac{a-s^2}{2(2s+1)}\}$ we get $(s+h)^2\le s^2+h(2s+1)<a$, so $s+h\in S$, contradicting that $s$ is an upper bound.
+>
+> **3.** If $s^2>a$, take $h=\frac{s^2-a}{2s}$; then $t=s-h>0$ and $t^2>s^2-2sh=a$, so $t$ is a smaller upper bound (every $x\in S$ has $x^2<a<t^2$, hence $x<t$).
+>
+> **4.** Hence $s^2=a$; uniqueness: $x^2=y^2$ with $x,y>0$ gives $(x-y)(x+y)=0$.
+>
+> **5.** This is the missing step in PA04 Assignment 6 Q5 (surjectivity of $x\mapsto x^2$ on $\mathbb R_{\ge0}$).
 
 > [!key] Absolute value and the triangle inequality
 > $|x|=x$ ($x\ge0$), $-x$ ($x<0$). (a) $|x|=0\iff x=0$; (b) $|xy|=|x||y|$; (c) $|x|<r\iff-r<x<r$; (d) $|x+y|\le|x|+|y|$; (e) $\big||x|-|y|\big|\le|x-y|$. (d): from $-|x|\le x\le|x|$ and the same for $y$, $-(|x|+|y|)\le x+y\le|x|+|y|$.
@@ -181,7 +201,7 @@ A **sequence** in $X$ is a function $\mathbb N\to X$, $n\mapsto x_n$ (a definiti
 9. **Why closed.** Give nested non-empty open intervals with empty intersection, and nested non-empty closed **unbounded** sets with empty intersection.
 10. **Squeeze.** Prove $\frac{\sin n}n\to0$ and $\sqrt[n]{n}\to1$ (hint for the second: $n^{1/n}=1+d_n$, binomial theorem).
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $|x_n-3|=\frac5{n+2}<\varepsilon$ iff $n>\frac5\varepsilon-2$; for $\varepsilon=10^{-4}$ take $N=50{,}000$ ($>49{,}998$).
 > 2. Suppose $x_n\to L$ and take $\varepsilon=\frac12$: for large $n$, $|(-1)^n-L|<\frac12$ for both parities, so $|1-(-1)|\le|1-L|+|L+1|<1$, but $2<1$ is false.
 > 3. $\big||x_n|-|a|\big|\le|x_n-a|\to0$ (triangle inequality (e)). The converse is false: $x_n=(-1)^n$ has $|x_n|\to1$ but diverges.

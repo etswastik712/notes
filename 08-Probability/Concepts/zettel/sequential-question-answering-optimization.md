@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Sequential Question Answering Optimization
 
-A two-stage decision model where a contestant chooses an ordering of two questions to attempt sequentially, earning prize Vi with success probability pi for question i, with the second question accessible only if the first is answered correctly. The optimal ordering is chosen to maximize the overall expected monetary reward.
+> [!result] Source note
+> A two-stage decision model where a contestant chooses an ordering of two questions to attempt sequentially, earning prize Vi with success probability pi for question i, with the second question accessible only if the first is answered correctly. The optimal ordering is chosen to maximize the overall expected monetary reward.
 
 ## Links
 - used-in:: [[zettel/linearity-of-expectation]] — Expected winnings are computed by summing the expectation of rewards achieved across the sequential attempts

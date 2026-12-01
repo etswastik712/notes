@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, taught, src/lecture-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[PH2113_Lecture9_FreeParticle_Ring_GeneralProperties.pdf#page=5|L9 §5]], [[PH2113_states_operators_notes.pdf#page=4|SO §4]].
 
+> [!definition] Definition
+> An energy level is **degenerate** if more than one linearly independent state has that energy. Ring: $E_n=E_{-n}$ ($\pm p_n$).
+
 > [!intuition] In one picture
 > Different states, same energy: like two ways of going round the ring at the same speed.
-
-> [!key] Definition
-> An energy level is **degenerate** if more than one linearly independent state has that energy. Ring: $E_n=E_{-n}$ ($\pm p_n$).
 
 ## Consequences
 Any superposition of states with the **same** $E$ is again a stationary state of energy $E$: $\sqrt{2/L}\cos k_nx$ has definite $E_n$ but not definite $p$. Degenerate eigenfunctions can be chosen with definite parity ($\cos$, $\sin$ instead of $e^{\pm ikx}$).

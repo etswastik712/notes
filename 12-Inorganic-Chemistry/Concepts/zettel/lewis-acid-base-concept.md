@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Lewis Acid-Base Concept
 
-A comprehensive concept encompassing reactions where acids accept and bases donate electron pairs, covering non-ionic adducts, coordination complexes, and ion-transfer reactions without requiring solvent dissociation.
+> [!result] Source note
+> A comprehensive concept encompassing reactions where acids accept and bases donate electron pairs, covering non-ionic adducts, coordination complexes, and ion-transfer reactions without requiring solvent dissociation.
 
 ## Links
 - used-in:: [[zettel/hard-and-soft-acids-and-bases-principle]] — The HSAB principle classifies donor-acceptor interactions between Lewis acids and bases based on polarizability

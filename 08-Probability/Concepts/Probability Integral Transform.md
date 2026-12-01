@@ -15,11 +15,11 @@ tags: [subject/probability, type/concept, taught, extra/beyond, src/lecture-note
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught (as a computation):** $E[F(X)]=\tfrac12$, Homework 2 Q3 ([[Week2_notes.pdf#page=5|Week 2, p.5]]). · 🔵 **extra · beyond:** the general statement and sampling.
 
+> [!definition] Definition
+> If $X$ is continuous with cdf $F$ then $F(X)\sim U(0,1)$; if $U\sim U(0,1)$ then $F^{-1}(U)$ has cdf $F$.
+
 > [!intuition] In one picture
 > Pushing a continuous variable through its own cdf flattens it into a uniform on $(0,1)$; run it backwards to manufacture any distribution from random numbers.
-
-> [!key] Definition
-> If $X$ is continuous with cdf $F$ then $F(X)\sim U(0,1)$; if $U\sim U(0,1)$ then $F^{-1}(U)$ has cdf $F$.
 
 ## Proof
 $P[F(X)\le u]=P[X\le F^{-1}(u)]=F(F^{-1}(u))=u$ for $0<u<1$. Hence $E[F(X)]=E[U]=\tfrac12$ (and $E[F(X)^2]=\tfrac13$); the LOTUS route gives the same, $\int F\,F'\,\mathrm dx=[\tfrac12F^2]=\tfrac12$.

@@ -29,6 +29,12 @@ tags: [subject/nuclear-particle, type/chapter, extra/book, extra/beyond, src/boo
 > - Explain which observables distinguish bulk, single-particle and collective descriptions.
 > - Connect shell degeneracy to angular momentum and the Pauli principle.
 
+> [!definition] Definition · Binding and separation energy
+> Binding energy is the work required to separate a ground-state nucleus into free nucleons. A separation energy compares the masses before and after removing a specified nucleon or pair.
+
+> [!observation] Observation · Approximate saturation
+> Measured radii across many nuclei grow roughly as $A^{1/3}$. This motivates a nearly constant bulk density. Shell closures and deformation require additional structure.
+
 ## Mass differences measure binding
 
 <span class="scope-extra-book">extra · book</span> *Krane §§3.1–3.4 and chs. 4–5; Martin & Shaw, nuclear models*
@@ -99,10 +105,29 @@ Its $m\to0$ limit is the long-range Coulomb kernel. A nonzero exchange mass give
 
 ### Show where two bulk powers come from
 
-For a sphere of radius $R$, charge $Z e$ and constant charge density, assemble thin shells. At intermediate radius $r$, the enclosed charge is $Q(r)=Ze(r/R)^3$ and the differential charge is $dQ=3Ze\,r^2\,dr/R^3$. Bringing the next shell to $r$ contributes $Q(r)dQ/(4\pi\epsilon_0 r)$. Integrate $r^4$ to obtain $U_C=3(Ze)^2/(20\pi\epsilon_0 R)$. Dividing by charge pairs suggests using $Z(Z-1)$ in a fit to exclude self-energy. Inserting $R\propto A^{1/3}$ gives the Coulomb scaling. The surface term scales with $4\pi R^2$, so per nucleon its correction decreases as $A^{-1/3}$.
+> [!derivation] Derivation
+> **1.** For a sphere of radius $R$, charge $Z e$ and constant charge density, assemble thin shells.
+>
+> **2.** At intermediate radius $r$, the enclosed charge is $Q(r)=Ze(r/R)^3$ and the differential charge is $dQ=3Ze\,r^2\,dr/R^3$. Bringing the next shell to $r$ contributes $Q(r)dQ/(4\pi\epsilon_0 r)$.
+>
+> **3.** Integrate $r^4$ to obtain $U_C=3(Ze)^2/(20\pi\epsilon_0 R)$. Dividing by charge pairs suggests using $Z(Z-1)$ in a fit to exclude self-energy.
+>
+> **4.** Inserting $R\propto A^{1/3}$ gives the Coulomb scaling.
+>
+> **5.** The surface term scales with $4\pi R^2$, so per nucleon its correction decreases as $A^{-1/3}$.
 
-> [!derivation] Expand the Fermi-gas asymmetry explicitly
-> At fixed density set $N=(A/2)(1+\delta_a)$ and $Z=(A/2)(1-\delta_a)$. For either species the zero-temperature particle density fixes $k_F^3\propto n$, and mean kinetic energy per particle scales as $k_F^2$. Thus the summed kinetic term contains $(1+\delta_a)^{5/3}+(1-\delta_a)^{5/3}=2+(10/9)\delta_a^2+O(\delta_a^4)$. Multiplying by $A$ gives a leading penalty proportional to $(N-Z)^2/A$. It costs energy to make one species climb higher into its own Fermi sea. The fitted symmetry energy also contains interaction effects.
+> [!derivation] Derivation · Expand the Fermi-gas asymmetry explicitly
+> **1.** At fixed density set $N=(A/2)(1+\delta_a)$ and $Z=(A/2)(1-\delta_a)$.
+>
+> **2.** For either species the zero-temperature particle density fixes $k_F^3\propto n$, and mean kinetic energy per particle scales as $k_F^2$.
+>
+> **3.** Thus the summed kinetic term contains $(1+\delta_a)^{5/3}+(1-\delta_a)^{5/3}=2+(10/9)\delta_a^2+O(\delta_a^4)$.
+>
+> **4.** Multiplying by $A$ gives a leading penalty proportional to $(N-Z)^2/A$.
+>
+> **5.** It costs energy to make one species climb higher into its own Fermi sea.
+>
+> **6.** The fitted symmetry energy also contains interaction effects.
 
 > [!example] Why a smooth optimum can hide pairing · 🔵 Extra beyond
 > At $A=120$ compare trial isobars $Z=50$ and $Z=51$ using only $a_cZ^2/A^{1/3}+a_a(A-2Z)^2/A$. Their difference is $\Delta E=a_c(51^2-50^2)/120^{1/3}+a_a(18^2-20^2)/120\simeq-0.03\,\mathrm{MeV}$ with the adopted coefficients, nearly flat at the optimum. The real mass comparison needs pairing and mass differences. An even–even nucleus receives extra pairing binding, while the neighbouring odd–odd one can lose it.
@@ -111,19 +136,34 @@ For a sphere of radius $R$, charge $Z e$ and constant charge density, assemble t
 
 <span class="scope-extra-book">extra · book</span> *Uniformly charged drop and neighbouring ground-state masses*
 
-The Coulomb term in the binding formula is negative because separating like charges releases their repulsion energy. To find its size, assemble a uniform sphere shell by shell. At radius $r$ we have already assembled $Q(r)=Ze(r/R)^3$. Bringing in a thin shell $dQ=3Ze\,r^2dr/R^3$ from infinity costs potential times charge,
-$$
-dU=\frac{1}{4\pi\epsilon_0}\frac{Q(r)dQ}{r},\qquad
-U=\frac{(Ze)^2}{4\pi\epsilon_0}\frac{3}{R^6}\int_0^R r^4dr
-=\frac35\frac{(Ze)^2}{4\pi\epsilon_0R}.
-$$
-Every new shell interacts with the charge already present, so pairs were counted once. Put $R=r_0 A^{1/3}$. Since the proton is already assigned its measured rest mass, the nuclear binding model counts interactions among *different* protons. Replacing $Z^2$ by $Z(Z-1)$ approximates that removal of self pairs. With $e^2/(4\pi\epsilon_0)\simeq1.44\,\mathrm{MeV\,fm}$ and $r_0=1.2$ fm, this elementary estimate gives $a_c=0.72$ MeV. The constant can be compared with a mass fit. A diffuse surface and charge correlations change its value.
+> [!model] Model · Electrostatic energy of a uniform nuclear drop
+> Represent the nuclear charge as a uniform sphere and the nuclear size by the empirical radius law. This model predicts the Coulomb scaling term and leaves shell structure to be tested with mass differences.
 
-How do mass measurements expose where a smooth drop misses shell structure? At fixed proton number define $S_{2n}(N)=B(N)-B(N-2)$. Then
-$$
-S_{2n}(N)-S_{2n}(N+2)=2B(N)-B(N-2)-B(N+2).
-$$
-A term linear in $N$, such as the bulk volume binding at fixed $Z$, cancels identically. A smoothly curved binding energy leaves a slowly varying residual. Filling a new, more weakly bound orbital can give a sharp positive spike at the last filled shell. Using two-neutron differences compares even nuclei to even nuclei and reduces odd–even staggering.
+> [!derivation]+ Derivation · Electrostatic energy of a uniform nuclear drop
+>
+> **1. Assemble the sphere in successive charged shells.**
+>
+> The Coulomb term in the binding formula is negative because separating like charges releases their repulsion energy. To find its size, assemble a uniform sphere shell by shell. At radius $r$ we have already assembled $Q(r)=Ze(r/R)^3$. Bringing in a thin shell $dQ=3Ze\,r^2dr/R^3$ from infinity costs potential times charge,
+> $$
+> dU=\frac{1}{4\pi\epsilon_0}\frac{Q(r)dQ}{r},\qquad
+> U=\frac{(Ze)^2}{4\pi\epsilon_0}\frac{3}{R^6}\int_0^R r^4dr
+> =\frac35\frac{(Ze)^2}{4\pi\epsilon_0R}.
+> $$
+>
+> **2. Translate electrostatic energy into a binding coefficient.**
+>
+> Every new shell interacts with the charge already present, so pairs were counted once. Put $R=r_0 A^{1/3}$. Since the proton is already assigned its measured rest mass, the nuclear binding model counts interactions among *different* protons. Replacing $Z^2$ by $Z(Z-1)$ approximates that removal of self pairs. With $e^2/(4\pi\epsilon_0)\simeq1.44\,\mathrm{MeV\,fm}$ and $r_0=1.2$ fm, this elementary estimate gives $a_c=0.72$ MeV. The constant can be compared with a mass fit. A diffuse surface and charge correlations change its value.
+>
+> **3. Form an observable that cancels smooth trends.**
+>
+> How do mass measurements expose where a smooth drop misses shell structure? At fixed proton number define $S_{2n}(N)=B(N)-B(N-2)$. Then
+> $$
+> S_{2n}(N)-S_{2n}(N+2)=2B(N)-B(N-2)-B(N+2).
+> $$
+>
+> **4. Interpret a local change in the observable.**
+>
+> A term linear in $N$, such as the bulk volume binding at fixed $Z$, cancels identically. A smoothly curved binding energy leaves a slowly varying residual. Filling a new, more weakly bound orbital can give a sharp positive spike at the last filled shell. Using two-neutron differences compares even nuclei to even nuclei and reduces odd–even staggering.
 
 > [!example] Which part of the table carried the evidence? · 🔵 Extra beyond
 > Take illustrative successive even-$N$ bindings $100,116,126$ MeV. The last pair before the central nucleus costs $16$ MeV to remove and the first pair beyond it costs $10$ MeV. The gap indicator is $6$ MeV. Add $3$ MeV per neutron to the fitted smooth contribution and both separation energies increase by $6$ MeV. Their *difference* stays put. Deformation can also change rapidly, so a spin assignment or excitation spectrum gives an independent check.
@@ -160,7 +200,12 @@ A rotational band of a simple even–even deformed rotor has $E_J-E_0=\hbar^2J(J
 
 ### Solve a shell assignment instead of memorising it
 
-In a $d$ orbital, $\ell=2$, so $\mathbf L\cdot\mathbf S/\hbar^2$ gives $+1$ for $j=5/2$ and $-3/2$ for $j=3/2$. If the effective spin–orbit Hamiltonian contributes $-A_{\rm so}\mathbf L\cdot\mathbf S/\hbar^2$ with $A_{\rm so}>0$, the $5/2$ level is lower by $2.5A_{\rm so}$. It fits six identical nucleons while the upper level fits four. Parity of a single orbital is $(-1)^\ell$, so both are positive-parity levels despite the different $j$. Two identical valence nucleons can couple to several total $J$ values subject to exchange symmetry, and a paired ground state often selects zero.
+> [!derivation] Derivation
+> **1.** In a $d$ orbital, $\ell=2$, so $\mathbf L\cdot\mathbf S/\hbar^2$ gives $+1$ for $j=5/2$ and $-3/2$ for $j=3/2$.
+>
+> **2.** If the effective spin–orbit Hamiltonian contributes $-A_{\rm so}\mathbf L\cdot\mathbf S/\hbar^2$ with $A_{\rm so}>0$, the $5/2$ level is lower by $2.5A_{\rm so}$.
+>
+> **3.** It fits six identical nucleons while the upper level fits four. Parity of a single orbital is $(-1)^\ell$, so both are positive-parity levels despite the different $j$. Two identical valence nucleons can couple to several total $J$ values subject to exchange symmetry, and a paired ground state often selects zero.
 
 > [!pitfall] “Odd nucleon gives the spin” is a model estimate
 > It works most directly near a closed even core with limited mixing. Residual interactions, deformation and configuration mixing can change the ground state. Compare measured spectra, transition strengths and separation energies to decide which model assumptions are adequate.
@@ -170,6 +215,22 @@ In a $d$ orbital, $\ell=2$, so $\mathbf L\cdot\mathbf S/\hbar^2$ gives $+1$ for 
 
 > [!example]- Compare two low-lying spectra
 > Suppose both nuclei have a first $2^+$ at $0.12$ MeV. The first has a $4^+$ at $0.40$ MeV, close to the rotor value $(10/3)(0.12)$. The second has a $4^+$ near $0.24$ MeV, compatible with a two-phonon energy. Energies alone do not establish either model. Look for the other predicted members, characteristic electromagnetic transition strengths, and evidence for a deformed mean charge distribution before deciding.
+
+### Infer a rotational moment of inertia from multiple levels
+
+<span class="scope-extra-beyond">extra · beyond</span> *Original nuclear spectroscopy problem with constructed energies*
+
+> [!model] Rigid even–even rotor
+> For an axial rotational band with $J=0,2,4,\ldots$, take the ground-state excitation energy as zero and $E_J=A\,J(J+1)$, $A=\hbar^2/(2\mathcal I)$. This is a structural hypothesis with one fitted parameter. The three energies below are illustrative.
+
+> [!example]+ Fit the band, then test the model
+> **1. Transform the independent variable.** Suppose the $2^+,4^+,6^+$ excitation energies are $90,300,615$ keV, each with an independent $3$ keV standard error. Their $x=J(J+1)$ values are $6,20,42$. The first two give $E/x=15$ keV. That alone cannot establish that the third level belongs to a rigid band.
+>
+> **2. Derive the fitted slope.** With equal errors minimise $\chi^2=\sum_i(E_i-Ax_i)^2/\sigma^2$. Setting its derivative to zero gives $\hat A=\sum x_iE_i/\sum x_i^2=(540+6000+25830)/(36+400+1764)=14.714$ keV. Curvature gives $\sigma_A=\sigma/\sqrt{\sum x_i^2}=0.064$ keV if the noise assumptions and model hold. The inferred inertia is $\mathcal I/\hbar^2=1/(2\hat A)=0.0340$ keV$^{-1}$.
+>
+> **3. Examine the residuals.** The predicted energies are $88.28,294.27,617.97$ keV. The residuals in units of the stated errors are approximately $+0.57,+1.91,-0.99$. Their squares sum to about $4.96$ for two residual degrees of freedom. A small formal error on a fitted parameter leaves open whether the model describes every level.
+>
+> **4. Ask what observation would distinguish interpretations.** A changing effective inertia, configuration mixing, or a misassigned level can all change the pattern. Independent spins, transition branches and reduced electric quadrupole strengths test the band assignment. Energies alone do not uniquely reconstruct a nuclear wavefunction.
 
 ## Map of this chapter
 
@@ -200,7 +261,7 @@ flowchart LR
 2. An odd nucleon occupies a $d_{5/2}$ level outside a spin-zero positive-parity core. Predict $J^\pi$.
 3. An ideal even–even rotor has $E_{2^+}=0.10\,\mathrm{MeV}$. Predict $E_{4^+}$.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $7\,\mathrm{MeV}$.
 > 2. $5/2^+$ because $\ell=2$ and the core contributes $0^+$.
 > 3. $(10/3)0.10=0.333\,\mathrm{MeV}$.
@@ -211,7 +272,7 @@ flowchart LR
 
 An illustrative isotope sequence with $Z$ fixed has neutron separation energies $S_n=8.2$, $7.4$, $3.4$ and $2.8$ MeV at $N=48,49,50,51$. Explain what extra information you would need to assign a shell closure. Then construct $S_{2n}$ from these data and choose one simple comparison that exposes a change.
 
-> [!derivation]- Worked solution
+> [!solution]- Worked solution
 > 1. By definition $S_{2n}(Z,N)=B(Z,N)-B(Z,N-2)=S_n(Z,N)+S_n(Z,N-1)$. For $N=49,50,51$ the sums are $15.6$, $10.8$ and $6.2$ MeV. Pairing often makes neighbouring odd and even $S_n$ values zigzag, so plotting $S_{2n}$ for even $N$ helps smooth much of that alternation.
 > 2. These data already show a drop around the range, but they do not give a secure shell assignment. An even-$N$ shell-gap indicator compares $S_{2n}(N)$ with $S_{2n}(N+2)$. To test specifically for a gap just after $N=50$, obtain the $N=52$ separation energy as well. Compare with neighbouring proton numbers to see whether the pattern tracks neutron structure.
 > 3. Use spectroscopy as a second test: unusually high energy of the first $2^+$ or weak quadrupole collectivity near the candidate closure would be consistent with a robust shell. Shape transitions or changes in deformation can also affect separation differences. Distinguish a model-grounded interpretation from a closure inferred from one irregular point.

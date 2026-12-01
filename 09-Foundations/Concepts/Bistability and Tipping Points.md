@@ -14,11 +14,11 @@ tags: [subject/foundations, type/concept, taught, extra/beyond, src/argha, src/p
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** steady states, stability, snowball (Argha L4) · 🔵 **extra:** fold bifurcation, critical slowing down, ecology examples
 
+> [!definition] Definition · Core idea
+> A system is **bistable** if, for the same external conditions, it has two stable steady states separated by an unstable one. As a control parameter $\mu$ changes slowly, a stable state can disappear at a **fold (saddle-node) bifurcation**, forcing an abrupt jump to the other branch. Because the way back is at a different value of $\mu$, there is **hysteresis**.
+
 > [!intuition] In one picture
 > A light switch is bistable: it rests firmly on or off, the halfway position is unstable, and you need a push beyond a threshold to flip it. Tipping points are the same thing in the Earth and in ecosystems, except the threshold creeps closer as conditions change.
-
-> [!key] Core idea
-> A system is **bistable** if, for the same external conditions, it has two stable steady states separated by an unstable one. As a control parameter $\mu$ changes slowly, a stable state can disappear at a **fold (saddle-node) bifurcation**, forcing an abrupt jump to the other branch. Because the way back is at a different value of $\mu$, there is **hysteresis**.
 
 Normal form: $\dot x=\mu+x-x^{3}$ (S-shaped equilibrium curve), or at the fold itself $\dot x=\mu-x^{2}$.
 

@@ -15,11 +15,11 @@ tags: [subject/analysis, type/concept, extra/book, src/ai-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟡 **extra · book:** [[proofs-prems-topo.pdf#page=70|AI notes ch. 16.2]].
 
+> [!theorem] Theorem · Monotone Convergence Theorem
+> A bounded increasing sequence converges to its supremum; a bounded decreasing one to its infimum.
+
 > [!intuition] In one picture
 > A sequence that only rises and cannot escape upward must settle.
-
-> [!key] Definition
-> A bounded increasing sequence converges to its supremum; a bounded decreasing one to its infimum.
 
 $a_{n+1}=\sqrt{2+a_n}$, $a_1=1$: increasing, bounded by 2, limit solves $L^2=L+2$, $L=2$ ($a_9=1.99998$). $(1+\frac1n)^n$ increases to $e$ ($2,2.25,2.488,2.594,2.705,2.718,\dots$).
 

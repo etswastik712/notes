@@ -71,7 +71,8 @@ flowchart LR
 > The seating plan names every person’s chair. A headcount just gives the number at each table. Many different plans can have the same headcount.
 
 ### 1.1 Definitions
-A **microstate** is a complete specification of the system at the finest level the physics allows: in quantum mechanics a single energy eigenstate $|i\rangle$ (all occupation numbers or quantum numbers given); in classical mechanics a point $(\mathbf q,\mathbf p)$ of phase space, or, once a cell size $h^{3N}$ is fixed, one cell of it ([[Phase Space]]). A **macrostate** is a specification by a few **macroscopic variables** (energy, volume, number of particles, the magnetisation, the number of heads, how many molecules lie in the left half…) and contains every microstate consistent with those values ([[Microstate]], [[Macrostate]]). The **multiplicity** $\Omega(M)$ of a macrostate $M$ is the number of microstates in it ([[Multiplicity]]). The word "state" alone, as Koks notes (§2.1, p. 83), means whichever of the two the context implies.
+> [!definition] Definition
+> A **microstate** is a complete specification of the system at the finest level the physics allows: in quantum mechanics a single energy eigenstate $|i\rangle$ (all occupation numbers or quantum numbers given); in classical mechanics a point $(\mathbf q,\mathbf p)$ of phase space, or, once a cell size $h^{3N}$ is fixed, one cell of it ([[Phase Space]]). A **macrostate** is a specification by a few **macroscopic variables** (energy, volume, number of particles, the magnetisation, the number of heads, how many molecules lie in the left half…) and contains every microstate consistent with those values ([[Microstate]], [[Macrostate]]). The **multiplicity** $\Omega(M)$ of a macrostate $M$ is the number of microstates in it ([[Multiplicity]]). The word "state" alone, as Koks notes (§2.1, p. 83), means whichever of the two the context implies.
 
 > [!example] Examples (recomputed)
 > | system | microstate | macrostate | numbers |
@@ -90,9 +91,20 @@ The macrostate is *not* a property of the system but of the **questions you ask*
 ### 1.3 Accessible states and the isolated system
 For an **isolated** system with energy fixed to a window $E\le E_i\le E+\delta E$ (volume and particle number fixed), the **accessible** microstates are those in that window; $\Omega(E,V,N)$ counts them ([[Accessible States]], [[Microcanonical Ensemble]]). For a macroscopic system the answer depends negligibly on $\delta E$ because $\Omega$ grows so fast with $E$ that $\ln\Omega$ is insensitive to the width (Koks §2.5, Reif §2.5; SM02 §4). Constraints (a wall that does not conduct heat or move, a conserved quantity) *remove* microstates from the accessible set; removing a constraint *adds* microstates: that is the origin of spontaneous change (§4).
 
+> [!example] Worked example · Why a central macrostate outnumbers an extreme one
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> Toss four independent distinguishable fair coins and record only the number $n$ of heads. Every ordered history has probability $1/16$.
+>
+> **1.** For $n=2$, choose its two head positions. There are $4\times3/2=6$ choices; the division removes exchanging the two selected positions. For $n=4$ there is only one.
+>
+> **2.** The middle macrostate has probability $6/16$ and the extreme one $1/16$. Their Boltzmann entropy difference is $k_B\ln6$ on this finite state space.
+>
+> **3.** The enhancement came from counting compatible histories. If the individual histories have different probabilities, the count alone no longer determines their probability ratio.
+
 ## 2. The fundamental postulate
 
-> [!key] Postulate of equal a priori probabilities (Reif §2.3, p. 58; Koks §2.1, p. 85)
+> [!postulate] Postulate of equal a priori probabilities (Reif §2.3, p. 58; Koks §2.1, p. 85)
 > *An isolated system in equilibrium is equally likely to be found in any of its accessible microstates.* ([[Fundamental Postulate of Statistical Mechanics]])
 
 **Consequence (the whole of the machinery).** If a macrostate $M$ contains $\Omega(M)$ of the $\Omega_{\rm tot}$ accessible microstates,
@@ -381,7 +393,7 @@ The same export uses a [[QM04 The Particle in a Box|particle in a box]] for tran
 18. **Particles prefer the ground state (class notebook, p. 28).** Three distinguishable particles, levels $0,1,2,3$, total energy $3$. List the distributions, their $W$ and probabilities, and the probability that a given particle is in each level.
 19. **Eight particles in two levels (class notebook, p. 27).** For $N=8$ distinguishable particles in two levels with no constraint, tabulate $W(k)$ for $k$ in the upper level, find $W_{\rm MPD}$ and its fraction of all microstates, and compare $\ln W_{\rm MPD}$ with $N\ln2$.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. Sum $s=2..12$: $\Omega=1,2,3,4,5,6,5,4,3,2,1$; $P(7)=6/36=1/6$, $P(2)=1/36$; $36$ microstates, $11$ macrostates. Three dice, sum 10: $27$ of the $216$ ordered triples ($P=0.125$).
 > 2. $N=4$: $\Omega(k)=1,4,6,4,1$; $P(2)=6/16=0.375$. $N=100$: $P(50)=1.0089\times10^{29}/1.2677\times10^{30}=0.0796$; $P(\ge60)=0.0284$; $P(100)=7.9\times10^{-31}$.
 > 3. $\Omega=\binom{6}{4}=15$: $(4,0,0)\times3$, $(3,1,0)\times6$, $(2,2,0)\times3$, $(2,1,1)\times3$: $3+6+3+3=15$ ✓.

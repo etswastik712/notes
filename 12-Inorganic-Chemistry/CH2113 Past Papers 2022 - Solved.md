@@ -26,7 +26,7 @@ tags: [subject/chemistry, type/practice, taught, extra/beyond, src/exam-paper, s
 
 ## Quizzes (Sep and Nov 2022)
 
-> [!example]- Quiz 1 (07 Sep) and Quiz 1 Set 2 (14 Sep) ([[CH01 VSEPR and Valence Bond Theory]], [[CH02 Molecular Orbital Theory Diatomics]], [[CH03 Molecular Orbital Theory Polyatomics]])
+> [!solution]- Worked solution · Quiz 1 (07 Sep) and Quiz 1 Set 2 (14 Sep) ([[CH01 VSEPR and Valence Bond Theory]], [[CH02 Molecular Orbital Theory Diatomics]], [[CH03 Molecular Orbital Theory Polyatomics]])
 > **Quiz 1 (07 Sep)**
 > - Lewis structures and VSEPR shapes:
 >   - ClF₃: AX₃E₂, T-shaped.
@@ -56,7 +56,7 @@ tags: [subject/chemistry, type/practice, taught, extra/beyond, src/exam-paper, s
 >   - each lone pair (if both are equivalent): 45.8 % s;
 >   - angle between the lone pairs ≈ 148°.
 
-> [!example]- Quiz 2 (09 Nov) ([[CH07 Main Group Cages and Clusters]], [[CH08 Main Group Rings and Polymers]])
+> [!solution]- Worked solution · Quiz 2 (09 Nov) ([[CH07 Main Group Cages and Clusters]], [[CH08 Main Group Rings and Polymers]])
 > 1. B₆H₁₀ has $(18+10-12)/2=8$ pairs $=n+2$: **nido**. KH removes a bridging H⁺ to give **A = K[B₆H₉]**, also nido (8 pairs).
 > 2. Wade's rules:
 >    - B₁₁H₁₅: 13 pairs, nido;
@@ -77,7 +77,7 @@ tags: [subject/chemistry, type/practice, taught, extra/beyond, src/exam-paper, s
 
 ## Mid-semester (26 Sep 2022)
 
-> [!example]- Parts 1–2 (MCQs)
+> [!solution]- Worked solution · Parts 1–2 (MCQs)
 > 1. "A strong acid's strength is levelled by the acidity of the solvent": **False**. It is levelled by the solvent's *basicity*.
 > 2. Conjugate acid of HPO₄²⁻: **H₂PO₄⁻ (a)**.
 > 3. **[H⁺] = [OH⁻] (d)**.
@@ -89,7 +89,7 @@ tags: [subject/chemistry, type/practice, taught, extra/beyond, src/exam-paper, s
 > 9. Incomplete octet: **(d)**, the carbocation form with C⁺ carrying only three bonds.
 > 10. Solid PCl₅ is [PCl₄]⁺[PCl₆]⁻: **cation sp³, anion sp³d² (b)**.
 
-> [!example]- Part 3 (3 marks each, any five)
+> [!solution]- Worked solution · Part 3 (3 marks each, any five)
 > 11. **BeH₂**:
 >     - σ_g from Be 2s + H σ_g;
 >     - σ_u from Be 2p_z + H σ_u;
@@ -109,7 +109,7 @@ tags: [subject/chemistry, type/practice, taught, extra/beyond, src/exam-paper, s
 >     - C₆H₅COOH + HF → C₆H₅C(OH)₂⁺ + F⁻.
 > 16. CH₃F with H–C–H = 110°: **C–H bonds 25.5 % s; C–F bond 23.5 % s**.
 
-> [!example]- Part 4 (5 marks each, any four)
+> [!solution]- Worked solution · Part 4 (5 marks each, any four)
 > 17. ICl UPS bands at ~10, 11, 13 and 14 eV.
 >     - **10 and 11 eV**: the 2π (π*) level, split by I spin–orbit coupling into ²Π₃/₂ and ²Π₁/₂.
 >     - **~13 eV**: 1π.
@@ -123,7 +123,7 @@ tags: [subject/chemistry, type/practice, taught, extra/beyond, src/exam-paper, s
 
 ## End-semester (25 Nov 2022)
 
-> [!example]- Parts 1–2
+> [!solution]- Worked solution · Parts 1–2
 > 1. "ΔG° = 0 for H⁺/H₂ under ambient conditions only": **False**. The convention sets $E^\circ=0$ at every temperature.
 > 2. "A metal with a positive standard potential dissolves in acid to give H₂": **False**. Such metals (Cu, Ag) do not reduce H⁺.
 > 3. Fe₃(CO)₁₂: 54 − 48 = 6 electrons short, so **3 M–M bonds (b)**.
@@ -135,7 +135,7 @@ tags: [subject/chemistry, type/practice, taught, extra/beyond, src/exam-paper, s
 > 9. Strong Jahn–Teller distortion: **[Cu(H₂O)₆]²⁺ (a)**, d⁹ with an e_g³ configuration.
 > 10. Cr₂O₇²⁻ + 2FeC₂O₄ → … : Cr₂O₇²⁻ gains **6 e (d)**, balanced by 2 × (Fe²⁺ → Fe³⁺ + C₂O₄²⁻ → 2CO₂), i.e. 3 e⁻ per FeC₂O₄. [!verify] The question's "electrons involved".
 
-> [!example]- Part 3 (3 marks each)
+> [!solution]- Worked solution · Part 3 (3 marks each)
 > 11. **HClO₂ + 2H⁺ + 2e⁻ → HOCl + H₂O, E° = 1.65 V.** Left to right is reduction (HClO₂ is the oxidant); the reverse is oxidation. The H⁺ shows the solution is **acidic**. ([[CH09 Redox]])
 > 12. Frost diagram of iron.
 >     - (a) Most stable species: the lowest point, **Fe²⁺** in acid ($NE^\circ=-0.88$ V).
@@ -149,7 +149,7 @@ tags: [subject/chemistry, type/practice, taught, extra/beyond, src/exam-paper, s
 >     - **Y**: 3 eq. 2,2′-biphenol with Et₃N gives the **tris-spiro N₃P₃(O₂C₁₂H₈)₃**.
 > 16. B₅H₉ has 7 pairs $=n+2$: **nido**. The adduct B₅H₉(PMe₃)₂ gains 2 × 2 e⁻, giving 9 pairs $=n+4$: **hypho**.
 
-> [!example]- Part 4 (5 marks each)
+> [!solution]- Worked solution · Part 4 (5 marks each)
 > 17. Dichromate oxidises oxalic acid:
 >     - Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O (orange → green);
 >     - H₂C₂O₄ → 2CO₂ + 2H⁺ + 2e⁻;

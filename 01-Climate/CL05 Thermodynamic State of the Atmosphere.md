@@ -101,11 +101,12 @@ $R$ is the *specific* gas constant of that gas [J kg⁻¹ K⁻¹]. Holding one v
 ## 3. Mixtures of gases: Dalton's law, mean molar mass and $R_d$
 <span class="scope-taught">taught</span> *Suhas pre-midsem (pp.5–6)*
 
-Air is a mixture. **Dalton's law**: the total pressure is the sum of the **partial pressures**, each being the pressure that species would exert if it alone filled the volume at the same $T$:
-
-$$p=\sum_ip_i,\qquad p_i=x_ip,\qquad x_i=\frac{n_i}{n}\ \ (\text{mole fraction}).\tag{CL5.2}$$
-
-(Ideal gases do not feel each other, so each obeys $p_i=n_{0,i}k_BT$ independently; $x_i=p_i/p$ follows by dividing.) For moist air $p=p_d+e$, with $e$ the vapour pressure.
+> [!derivation] Derivation · Mixtures of gases: Dalton's law, mean molar mass and $R_d$
+> **1.** Air is a mixture. **Dalton's law**: the total pressure is the sum of the **partial pressures**, each being the pressure that species would exert if it alone filled the volume at the same $T$:
+>
+> $$p=\sum_ip_i,\qquad p_i=x_ip,\qquad x_i=\frac{n_i}{n}\ \ (\text{mole fraction}).\tag{CL5.2}$$
+>
+> **2.** (Ideal gases do not feel each other, so each obeys $p_i=n_{0,i}k_BT$ independently; $x_i=p_i/p$ follows by dividing.) For moist air $p=p_d+e$, with $e$ the vapour pressure.
 
 > [!intuition] A crowd pushing on a wall
 > A mixed crowd of runners pushes on a wall; the total push is the sum of each group's push. A group's push depends only on how many of its members there are and how fast they run, not on who else is in the room. That is why the mole fraction (the *head count*) is the natural weight for partial pressure.
@@ -140,7 +141,10 @@ $$R_v=\frac{1000R^*}{M_w}=461.5\ \mathrm{J\,kg^{-1}K^{-1}},\qquad\varepsilon\equ
 > [!intuition] Swapping bowling balls for tennis balls
 > At the same pressure and temperature a gas always contains the **same number of molecules per cubic metre** (Avogadro). Replace a few nitrogen molecules (mass 28) by water molecules (mass 18) and the *number* of molecules is unchanged, but the total *mass* in the volume falls. Humid air is lighter than dry air at the same $p$ and $T$. This is counter-intuitive ("muggy air feels heavy") but it is a fact, and it is why a humid air mass rises more easily.
 
-**Derivation of $T_v$** (following Suhas notes p.6). Take volume $V$ of moist air with $m_d$ of dry air and $m_v$ of vapour. Each fills all of $V$ at the common temperature $T$, with partial densities $\rho_d'=m_d/V$ and $\rho_v'=m_v/V$, so $p-e=\rho_d'R_dT$ and $e=\rho_v'R_vT$, and the density is
+> [!derivation] Derivation
+> **1.** **Derivation of $T_v$** (following Suhas notes p.6). Take volume $V$ of moist air with $m_d$ of dry air and $m_v$ of vapour.
+>
+> **2.** Each fills all of $V$ at the common temperature $T$, with partial densities $\rho_d'=m_d/V$ and $\rho_v'=m_v/V$, so $p-e=\rho_d'R_dT$ and $e=\rho_v'R_vT$, and the density is
 
 $$\rho=\rho_d'+\rho_v'=\frac{p-e}{R_dT}+\frac{e}{R_vT}=\frac{p}{R_dT}\Big[1-\frac ep(1-\varepsilon)\Big].$$
 
@@ -150,7 +154,7 @@ $$\boxed{T_v\equiv\frac{T}{1-\dfrac ep(1-\varepsilon)}}\tag{CL5.5}$$
 
 Since $0<\varepsilon<1$: $T_v\ge T$, with equality only for dry air. **$T_v$ is the temperature that dry air would need in order to have the density of the actual moist air at the same pressure**; we keep the constant $R_d$ and absorb the humidity into the temperature. See [[Virtual Temperature]].
 
-> [!derivation]- 🔵 The exact form in terms of specific humidity $q$
+> [!derivation]- Derivation · 🔵 The exact form in terms of specific humidity $q$
 > Specific humidity is $q=\rho_v'/\rho$ (mass of vapour per mass of moist air). Using $\rho_v'=e/(R_vT)$ and the density above,
 > $$q=\frac{\varepsilon e}{p-(1-\varepsilon)e}\quad\Longleftrightarrow\quad\frac ep=\frac{q}{\varepsilon+(1-\varepsilon)q}.$$
 > Substituting in (CL5.5): $1-\dfrac ep(1-\varepsilon)=\dfrac{\varepsilon}{\varepsilon+(1-\varepsilon)q}$, hence
@@ -277,7 +281,7 @@ We now have $p=\rho R_dT_v$: pressure, density and (virtual) temperature are tie
 9. **Conceptual.** Why is a cloudy air parcel *heavier* than its water-vapour content alone suggests, even though vapour makes air lighter?
 10. **Conceptual.** Why does the CO₂ *concentration* (molecules per m³) fall with height while its *mixing ratio* is constant?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $\rho=54000/(287.05\times255.7)=0.736$ kg m⁻³ = 60 % of 1.225.
 > 2. $\sum x_iM_i=28.97$ ⇒ $R_d=8314.5/28.97=287.0$. Mass fractions $x_iM_i/M_d$: N₂ 75.5 %, O₂ 23.1 %, Ar 1.28 %.
 > 3. $p_{O_2}=0.2095\times315=66$ hPa, 31 % of the sea-level 212 hPa (the *fraction* of oxygen is unchanged, the pressure is not).

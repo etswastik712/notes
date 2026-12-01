@@ -63,7 +63,8 @@ Model: $N$ point molecules of mass $m$ in a volume $V$, colliding elastically wi
 $$P=\sum\tfrac12n\,(2mv_x)\,v_x=nm\langle v_x^2\rangle=\tfrac13nm\langle v^2\rangle=\tfrac23\,n\Big\langle\tfrac12mv^2\Big\rangle .$$
 Comparing with $PV=Nk_BT$:
 $$\boxed{\ \Big\langle\tfrac12mv^2\Big\rangle=\tfrac32k_BT\ }$$
-The **temperature** is a measure of the mean translational kinetic energy: $3/2\,k_BT=38.8$ meV at 300 K, independent of the gas.
+> [!definition] Definition
+> The **temperature** is a measure of the mean translational kinetic energy: $3/2\,k_BT=38.8$ meV at 300 K, independent of the gas.
 
 > [!example] Numbers (N$_2$, 300 K, recomputed)
 > $n=P/k_BT=2.45\times10^{25}$ m$^{-3}$; $v_{rms}=\sqrt{3k_BT/m}=517$ m s$^{-1}$; check $P=\tfrac13nm\langle v^2\rangle=101\,325$ Pa.
@@ -105,7 +106,7 @@ The mean free path also sets the **transport coefficients** (viscosity, thermal 
 > [!intuition] Equipartition works until $kT$ is smaller than the level spacing
 > Each quadratic degree of freedom stores $\tfrac12kT$ if the thermal energy is large compared with its quantum spacing. Vibrations freeze out at room temperature (the Einstein oscillator, [[QM06 The Oscillator Toolbox]] §8).
 
-> [!key] Equipartition theorem
+> [!theorem] Equipartition theorem
 > In classical equilibrium, every degree of freedom that enters the energy **quadratically** ($\tfrac12mv_x^2$, $\tfrac12I\omega^2$, $\tfrac12\kappa x^2$, ...) contributes $\tfrac12k_BT$ to the mean energy, so $E=\tfrac f2Nk_BT$, $C_V=\tfrac f2Nk_B$, $\gamma=1+2/f$ ([[TH03 The Ideal Gas and Adiabatic Processes]]).
 
 *Proof for one term.* With weight $e^{-\kappa x^2/2k_BT}$, $\langle\tfrac12\kappa x^2\rangle=\dfrac{\int\frac12\kappa x^2e^{-\kappa x^2/2k_BT}\mathrm dx}{\int e^{-\kappa x^2/2k_BT}\mathrm dx}=\tfrac12k_BT$ ([[Gaussian Integral]]). An oscillator has two quadratic terms (kinetic and potential), so $E=k_BT$ and $C=k_B$.
@@ -222,7 +223,7 @@ If the system also exchanges particles with a reservoir at chemical potential $\
 9. **Oscillator.** For the CO$_2$ bend at 288 K find $x$, $\langle n\rangle$, $\langle E\rangle/\hbar\omega$ and $C/k_B$. What temperature makes $C=k_B/2$?
 10. **Radiation.** Compute the energy density and flux at 288 K; the wavelength of the peak; and the ratio of the mean energy of a 15 µm mode to $k_BT$.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. He, 300 K: $v_{mp}=\sqrt{2k_BT/m}=1116$, $\langle v\rangle=1260$, $v_{rms}=1367$ m s$^{-1}$. N$_2$ at 600 K: scale 300 K values by $\sqrt2$: $597,\ 673,\ 731$ m s$^{-1}$.
 > 2. $x=1000/422=2.37$: fraction $=\operatorname{erfc}(2.37)+\frac2{\sqrt\pi}\,2.37\,e^{-5.62}=0.0008+0.0097=0.0105$ (about $1.1\%$).
 > 3. $\lambda=67$ nm at 1 atm; at 1 Pa ($P$ lower by $1.0\times10^5$): $\lambda=6.8$ mm (rate $7.0\times10^4$ s$^{-1}$). $\lambda=10$ cm at $P\approx0.068$ Pa.

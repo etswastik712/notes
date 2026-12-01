@@ -82,6 +82,17 @@ Write $\hat H=-\dfrac{\hbar^2}{2m}\dfrac1{r^2}\dfrac{\partial}{\partial r}\Big(r
 $$\boxed{\Big[-\frac{\hbar^2}{2m}\Big(\frac{d^2}{dr^2}+\frac2r\frac{d}{dr}\Big)+\frac{\hbar^2l(l+1)}{2mr^2}-\frac{e^2}{4\pi\epsilon_0r}-E\Big]R(r)=0} .$$
 Compared with 2D (QM11 §4), $\frac1r\to\frac2r$ and $l^2\to l(l+1)$. The **effective potential** $\frac{\hbar^2l(l+1)}{2mr^2}-\frac{e^2}{4\pi\epsilon_0r}$ has a centrifugal wall for $l\ge1$; with $u=rR$ the equation becomes a 1D Schrödinger equation for $u$ in that potential (the substitution Griffiths uses).
 
+> [!example] Worked example · Why the hydrogen ground state has an exponential length scale
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> For an attractive Coulomb potential $-k/r$, test a smooth radial ground-state profile $\psi=Ae^{-r/a}$ in three dimensions.
+>
+> **1.** Apply the radial Laplacian $r^{-2}\partial_r(r^2\partial_r)$ to obtain $(a^{-2}-2/(ar))\psi$ away from the origin.
+>
+> **2.** In $H\psi$ the coefficient of $1/r$ is $\hbar^2/(\mu a)-k$. An energy eigenvalue is constant in space, so set this coefficient to zero. This gives $a=\hbar^2/(\mu k)$ and $E=-\hbar^2/(2\mu a^2)$.
+>
+> **3.** A stronger attraction decreases the spatial extent and makes the energy more negative. Normalisation fixes only $A$, independently of that cancellation.
+
 ## 5. The spectrum
 <span class="scope-taught">taught</span> *[[Hydrogen_atom.pdf#page=5|notes p.5]]*
 
@@ -157,7 +168,7 @@ Fig. 6 of the notes shows the familiar orbital density pictures (from Wikipedia)
 9. What is $\langle V\rangle$ for 1s? Use $\langle1/r\rangle=1/a$ and compare with $E_1$ (virial theorem: $\langle T\rangle=-E$).
 10. Why do 2s and 2p have the same energy in hydrogen but not in lithium?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $[e^2/4\pi\epsilon_0]^2=\text{J}^2\text{m}^2$, $[m/\hbar^2]=\text{kg}/\text{J}^2\text{s}^2$: product $\text{kg m}^2/\text{s}^2=\text{J}$. 27.21 eV.
 > 2. Compare the $\theta,\varphi$ terms of $\nabla^2$ with $\hat L^2$; $\hat L^2$ acts only on angles, $V(r)$ and the radial operator only on $r$.
 > 3. $\frac1{\sin\theta}\frac{d}{d\theta}(\sin\theta\cdot(-\sin\theta))=\frac{-2\sin\theta\cos\theta}{\sin\theta}=-2\cos\theta$ → $\hat L^2Y=2\hbar^2Y$, $l=1$.

@@ -19,11 +19,11 @@ tags: [subject/thermo, type/concept, extra/book, extra/beyond, src/lecture-notes
 > [!syllabus] In the syllabus vs extra
 > 🟡 **extra · book:** `Thermo_StatMech_Notes.pdf` §5.3. · 🔵 **extra · beyond:** oscillator and two-level examples.
 
+> [!definition] Definition
+> $Z=\sum_ie^{-\beta E_i}$, $\beta=1/k_BT$. $F=-k_BT\ln Z$; $\langle E\rangle=-\partial_\beta\ln Z$; $S=k_B\ln Z+\langle E\rangle/T$; $C_V=\partial\langle E\rangle/\partial T$; $\mathrm{Var}(E)=k_BT^2C_V$.
+
 > [!intuition] In one picture
 > The sum of Boltzmann weights over all states: it generates every thermodynamic quantity.
-
-> [!key] Definition
-> $Z=\sum_ie^{-\beta E_i}$, $\beta=1/k_BT$. $F=-k_BT\ln Z$; $\langle E\rangle=-\partial_\beta\ln Z$; $S=k_B\ln Z+\langle E\rangle/T$; $C_V=\partial\langle E\rangle/\partial T$; $\mathrm{Var}(E)=k_BT^2C_V$.
 
 ## Examples
 Two-level: $Z=1+e^{-\beta\varepsilon}$. Oscillator: $Z=e^{-x/2}/(1-e^{-x})$, $x=\hbar\omega/k_BT$. Product rule: independent systems have $Z=Z_1Z_2$ (so $F$ adds).

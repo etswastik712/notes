@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Field Trip Head Count Protocol
 
-A systematic verification method requiring coordinators to enumerate and account for all excursion participants at specific operational milestones during a trip. The protocol mandates checks at departure, destination arrival, key transitions, and return phases to prevent participant loss.
+> [!result] Source note
+> A systematic verification method requiring coordinators to enumerate and account for all excursion participants at specific operational milestones during a trip. The protocol mandates checks at departure, destination arrival, key transitions, and return phases to prevent participant loss.
 
 ## Links
 - used-in:: [[zettel/field-trip-emergency-response-chain]] — Discrepancies identified during head count checkpoints initiate the escalation steps of the emergency response protocol

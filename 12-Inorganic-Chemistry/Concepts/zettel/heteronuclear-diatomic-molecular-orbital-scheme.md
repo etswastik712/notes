@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Heteronuclear Diatomic Molecular Orbital Scheme
 
-A molecular orbital description for diatomics with unequal atoms where atomic orbital energy mismatches diminish overlap, bonding orbitals localize preferentially on the more electronegative atom, antibonding orbitals localize on the less electronegative atom, and the absence of inversion symmetry removes g and u parity labels.
+> [!result] Source note
+> A molecular orbital description for diatomics with unequal atoms where atomic orbital energy mismatches diminish overlap, bonding orbitals localize preferentially on the more electronegative atom, antibonding orbitals localize on the less electronegative atom, and the absence of inversion symmetry removes g and u parity labels.
 
 $$\psi = C_A \chi_A + C_B \chi_B + \dots$$
 

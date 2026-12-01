@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Orbit Map
 
-For a fixed point in a manifold under a Lie group action, the smooth map sending each group element to its action on that point.
+> [!result] Source note
+> For a fixed point in a manifold under a Lie group action, the smooth map sending each group element to its action on that point.
 
 ## Links
 - needs:: [[zettel/smooth-group-action]] — The orbit map is obtained by restricting the action to a singleton {p} in M

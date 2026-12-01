@@ -85,7 +85,7 @@ Count: $2\times\mathrm B=6$ electrons, $6\times\mathrm H=6$ electrons: **12 vale
 ### 2.2 The three-centre-two-electron bond (slide 96)
 Each B–H–B bridge is a **delocalised 3c-2e bond**: the AOs of **two B atoms and one H** (two B $sp^3$ hybrids and the H 1s) combine to give **three orbitals: one bonding, one non-bonding, one antibonding** for each B–H–B unit; each bridge accepts **two electrons in the bonding orbital**, forming the 3c-2e bond that rationalises the dimer with **four terminal B–H bonds and two bridging B–H–B bonds**. **Two other bond types matter for higher boranes: 2c-2e B–B bonds and 3c-2e B–B–B bonds** (open and closed; the slide draws the three-centre B–B–B as a triangle with a central lobe).
 
-> [!derivation] The numbers behind the picture (🔵)
+> [!derivation] Derivation · The numbers behind the picture (🔵)
 > **Hückel levels.** For the chain $\mathrm{B{-}H{-}B}$ with $\alpha_{\mathrm B}=\alpha_{\mathrm H}$ and equal coupling $\beta$: the secular matrix $\begin{pmatrix}0&1&0\\1&0&1\\0&1&0\end{pmatrix}$ has eigenvalues $-\sqrt2,0,+\sqrt2$ (in units of $\beta$), i.e. levels $\alpha+\sqrt2\beta$ (bonding, since $\beta<0$), $\alpha$ (non-bonding) and $\alpha-\sqrt2\beta$ (antibonding). The pair of electrons in the bonding MO is stabilised by $2\sqrt2|\beta|=2.83|\beta|$, **more than the $2|\beta|$ of an ordinary 2c-2e pair**: the three-centre bond is *efficient per electron*; it *holds three atoms with two electrons*, giving each B–H bridge bond a **bond order of ½**.
 > **Geometry.** With B–H$_b$ = 1.31 Å and B–H–B = 83°: B···B $=2\times1.31\sin41.5^\circ=1.736$ Å (experiment 1.77 Å); the other angle of the $\mathrm B_2\mathrm H_{2}$ rhombus is H$_b$–B–H$_b$ = 97°, and the four angles of a planar rhombus add up: $2(97+83)=360^\circ$ ✓ (the slide's drawing gives exactly these two angles). The bridging B–H is **longer** (1.31 Å) than the terminal (1.19 Å): bond order ½ against 1.
 
@@ -167,9 +167,10 @@ Examples from the slide: $\mathrm{Sn_5^{2-}}$ ($g=5\times4+2=22$, $g-2n=12=2n+2$
 ## 5. Cages of phosphorus
 <span class="scope-taught">taught</span> *slides 103–108* · <span class="scope-extra-book">extra · book</span> *S&A Ch. 15* · <span class="scope-extra-beyond">extra · beyond</span> *masses, strain, stoichiometry*
 
-**White phosphorus** (slide 104) is a **tetrahedron $\mathrm P_4$** (6 P–P bonds, $60^\circ$ angles; 'strained'): stored under water, ignites in air, cubic form below −30 °C. Industrial manufacture (reduction of phosphate rock in an electric furnace with silica and coke at 1200–1500 °C):
-$$2\mathrm{Ca_3(PO_4)_2}+6\mathrm{SiO_2}+10\mathrm C\to\mathrm P_4+10\mathrm{CO}+6\mathrm{CaSiO_3}$$
-(slide 104 also gives the version for fluoroapatite, $4\mathrm{Ca_3(PO_4)_2F}+18\mathrm{SiO_2}+30\mathrm C\to\mathrm P_4+\dots$; both balance atom-for-atom: for the first, P 4=4, Ca 6=6, Si 6=6, C 10=10, O $16+12=28=10+18$). It is a **Lux–Flood** reaction too: the acidic $\mathrm{SiO_2}$ takes oxide from the basic $\mathrm{CaO}$ of the phosphate ([[CH04 Acid-Base Concepts]]). The scheme on the slide shows $\mathrm P_4$ and its products: **red P** (polymeric, amorphous, ignites near 300 °C), **violet/Hittorf's P**, **black P** (layered, graphite-like, from heating at high pressure), $\mathrm{PCl_3}$ ($\mathrm{Cl_2}$ in excess gives $\mathrm{PCl_5}$), $\mathrm{P_4O_6}$/$\mathrm{P_4O_{10}}$ with $\mathrm{O_2}$, $\mathrm{P_4S_{10}}$, $\mathrm{PH_3}$ with hot aqueous base.
+> [!definition] Definition
+> **White phosphorus** (slide 104) is a **tetrahedron $\mathrm P_4$** (6 P–P bonds, $60^\circ$ angles; 'strained'): stored under water, ignites in air, cubic form below −30 °C. Industrial manufacture (reduction of phosphate rock in an electric furnace with silica and coke at 1200–1500 °C):
+> $$2\mathrm{Ca_3(PO_4)_2}+6\mathrm{SiO_2}+10\mathrm C\to\mathrm P_4+10\mathrm{CO}+6\mathrm{CaSiO_3}$$
+> (slide 104 also gives the version for fluoroapatite, $4\mathrm{Ca_3(PO_4)_2F}+18\mathrm{SiO_2}+30\mathrm C\to\mathrm P_4+\dots$; both balance atom-for-atom: for the first, P 4=4, Ca 6=6, Si 6=6, C 10=10, O $16+12=28=10+18$). It is a **Lux–Flood** reaction too: the acidic $\mathrm{SiO_2}$ takes oxide from the basic $\mathrm{CaO}$ of the phosphate ([[CH04 Acid-Base Concepts]]). The scheme on the slide shows $\mathrm P_4$ and its products: **red P** (polymeric, amorphous, ignites near 300 °C), **violet/Hittorf's P**, **black P** (layered, graphite-like, from heating at high pressure), $\mathrm{PCl_3}$ ($\mathrm{Cl_2}$ in excess gives $\mathrm{PCl_5}$), $\mathrm{P_4O_6}$/$\mathrm{P_4O_{10}}$ with $\mathrm{O_2}$, $\mathrm{P_4S_{10}}$, $\mathrm{PH_3}$ with hot aqueous base.
 
 **Oxides and sulfides (slide 105).** All are derived from the $\mathrm P_4$ tetrahedron:
 * **$\mathrm{P_4O_6}$:** insert an **O atom into each of the six P–P edges**: 10 atoms, adamantane-like; each P is $\mathrm{P(OP)_3}$ with a lone pair.
@@ -223,7 +224,7 @@ $$2\mathrm{Ca_3(PO_4)_2}+6\mathrm{SiO_2}+10\mathrm C\to\mathrm P_4+10\mathrm{CO}
 9. **Cages.** How many P–P bonds are there in $\mathrm P_4$, $\mathrm{P_4O_6}$, $\mathrm{P_4O_{10}}$, $\mathrm{P_4S_3}$ and what is the P oxidation state in each oxide?
 10. **Diagonal relationship.** Give three properties shared by B and Si and one that distinguishes B from Al.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $2\times3+6\times1=12$ e⁻; 4 terminal 2c-2e bonds = 8 e⁻; 4 e⁻ for the two 3c-2e bridges; each B–H bridge bond has order ½.
 > 2. $\mathrm{B_5H_{11}}$: $10+6=16$, 8 pairs $=n+3$ arachno (from the 7-vertex pentagonal bipyramid, 2 missing); $\mathrm{B_6H_{10}}$: $12+4=16$, 8 pairs $=n+2$ nido (from the 7-vertex pentagonal bipyramid); $\mathrm{B_{10}H_{14}}$: $20+4=24$, 12 pairs nido (from the 11-vertex octadecahedron); $[\mathrm{B_{12}H_{12}}]^{2-}$: 13 pairs, closo icosahedron.
 > 3. $\mathrm{Sn_9^{4-}}$: $g=40$, $g-2n=22$, 11 pairs $=n+2$ nido (monocapped square antiprism); $\mathrm{Bi_5^{3+}}$: $g=22$, 12 e⁻, 6 pairs $=n+1$ closo (trigonal bipyramid); $\mathrm{Bi_8^{2+}}$: $g=38$, 22, 11 pairs $=n+3$ arachno; $\mathrm{Pb_5^{2-}}$: like $\mathrm{Sn_5^{2-}}$, closo trigonal bipyramid.

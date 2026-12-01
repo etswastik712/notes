@@ -19,12 +19,12 @@ tags: [subject/thermo, type/concept, taught, extra/beyond, src/suhas-pre, src/ar
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** $p=\rho RT$, $pV=nR^*T$, $p=n_0k_BT$, Boyle/Charles as special cases, Dalton, $R_d$, $R_v$, virtual temperature (Suhas pre-midsem; Argha L5 sl. 51 for $p=\rho k_BT/m$) · 🔵 **extra:** the kinetic derivation, molecular numbers, how ideal air is
 
-> [!intuition] In one picture
-> A handball court: $N$ balls bounce off the walls. Shrink the court and walls are hit more often (Boyle); make the balls faster and each hit is harder *and* more frequent (pressure $\propto T$). The gas law is the arithmetic of that bookkeeping. Squeeze a bicycle pump and the barrel warms: $p$, $V$ and $T$ are locked together.
-
-> [!key] Three equivalent forms
+> [!model] Model · Three equivalent forms
 > $$p=\rho RT\ \ (R=R^*/M),\qquad pV=nR^*T,\qquad p=n_0k_BT\ \ (k_B=R^*/N_A).$$
 > $R^*=8.3145$ J mol⁻¹ K⁻¹, $k_B=1.381\times10^{-23}$ J K⁻¹, $N_A=6.022\times10^{23}$ mol⁻¹. For dry air $M_d=28.97$ g mol⁻¹, **$R_d=287.0$ J kg⁻¹ K⁻¹**; water vapour $M_w=18.016$, $R_v=461.5$, $\varepsilon=R_d/R_v=0.622$.
+
+> [!intuition] In one picture
+> A handball court: $N$ balls bounce off the walls. Shrink the court and walls are hit more often (Boyle); make the balls faster and each hit is harder *and* more frequent (pressure $\propto T$). The gas law is the arithmetic of that bookkeeping. Squeeze a bicycle pump and the barrel warms: $p$, $V$ and $T$ are locked together.
 
 - **Special cases:** $T$ fixed ⇒ $pV$ const (Boyle); $p$ fixed ⇒ $V\propto T$ (Charles); $V$ fixed ⇒ $p\propto T$.
 - **Mixtures:** Dalton, $p=\sum p_i$, $p_i=x_ip$; mean molar mass $\overline M=\sum x_iM_i$, $R_{\rm mix}=R^*/\overline M$.

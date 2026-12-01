@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Land-Ocean Thermal Contrast
 
-The differential seasonal and diurnal heating between land and ocean surfaces resulting from the lower heat capacity and lower thermal conductivity of land compared to water, driving horizontal pressure gradients.
+> [!result] Source note
+> The differential seasonal and diurnal heating between land and ocean surfaces resulting from the lower heat capacity and lower thermal conductivity of land compared to water, driving horizontal pressure gradients.
 
 ## Links
 - used-in:: [[zettel/monsoon-circulation]] — Seasonal reversals in the temperature contrast between continent and ocean drive the seasonal wind reversals of the monsoon

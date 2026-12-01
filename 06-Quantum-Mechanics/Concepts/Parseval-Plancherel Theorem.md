@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, taught, extra/beyond, src/lecture-notes, src/ow
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught (used):** $\sum|c_n|^2=1$ and the Fourier transform of a normalised Gaussian is normalised. · 🔵 **extra · beyond:** the statement.
 
+> [!theorem] Theorem · Parseval-Plancherel Theorem
+> $\displaystyle\int|\tilde\psi(p)|^2\mathrm dp=\int|\psi(x)|^2\mathrm dx$ for $\tilde\psi(p)=(2\pi\hbar)^{-1/2}\int\psi e^{-ipx/\hbar}\mathrm dx$; and $\sum_n|c_n|^2=\langle\psi|\psi\rangle$ for any orthonormal basis.
+
 > [!intuition] In one picture
 > The total probability is the same whether you count it in position or in momentum.
-
-> [!key] Definition
-> $\displaystyle\int|\tilde\psi(p)|^2\mathrm dp=\int|\psi(x)|^2\mathrm dx$ for $\tilde\psi(p)=(2\pi\hbar)^{-1/2}\int\psi e^{-ipx/\hbar}\mathrm dx$; and $\sum_n|c_n|^2=\langle\psi|\psi\rangle$ for any orthonormal basis.
 
 ## Checks
 Gaussian packet: $\psi=(2\pi\sigma_x^2)^{-1/4}e^{-x^2/4\sigma_x^2}$ transforms to $(2\sigma_x^2/\pi)^{1/4}e^{-\sigma_x^2k^2}$, both of unit norm. Hermite functions: $|\tilde\psi_n|=|\psi_n|$ (scaled).

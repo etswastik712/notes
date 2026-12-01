@@ -19,11 +19,11 @@ tags: [subject/thermo, type/concept, taught, extra/beyond, src/lecture-notes, st
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[1a131e225246d9749a298f49675c5fe5_MIT8_333F13_Lec2.pdf#page=1|MIT L2 eq. I.17]]. · 🔵 **extra · beyond:** the COP formulas for Carnot machines.
 
+> [!definition] Definition
+> Refrigerator $\omega=Q_C/W=Q_C/(Q_H-Q_C)\le T_C/(T_H-T_C)$; heat pump $\mathrm{COP}=Q_H/W\le T_H/(T_H-T_C)$. $Q_H=Q_C+W$.
+
 > [!intuition] In one picture
 > An engine run backwards: spend work to move heat uphill.
-
-> [!key] Definition
-> Refrigerator $\omega=Q_C/W=Q_C/(Q_H-Q_C)\le T_C/(T_H-T_C)$; heat pump $\mathrm{COP}=Q_H/W\le T_H/(T_H-T_C)$. $Q_H=Q_C+W$.
 
 ## Numbers
 $500$/$300$ K: refrigerator $1.5$, heat pump $2.5$. Fridge at $270$ K in a $300$ K room removing $1$ kW: $\omega=9$, minimum power $111$ W, $1111$ W to the room.

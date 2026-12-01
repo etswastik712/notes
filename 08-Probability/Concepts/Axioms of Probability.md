@@ -15,11 +15,11 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[ilovepdf_merged-1.pdf#page=4|class notes 6 Aug, pp.4–6]], [[ilovepdf_merged-1.pdf#page=7|12 Aug]].
 
+> [!definition] Definition
+> A probability assigns to each event $E$ a number $P(E)$ with (1) $0\le P(E)\le1$; (2) $P(S)=1$; (3) for pairwise disjoint $E_1,E_2,\dots$: $P\big(\bigcup_iE_i\big)=\sum_iP(E_i)$.
+
 > [!intuition] In one picture
 > Probability is a way of assigning non-negative weights to events so that the whole space weighs 1 and disjoint pieces add.
-
-> [!key] Definition
-> A probability assigns to each event $E$ a number $P(E)$ with (1) $0\le P(E)\le1$; (2) $P(S)=1$; (3) for pairwise disjoint $E_1,E_2,\dots$: $P\big(\bigcup_iE_i\big)=\sum_iP(E_i)$.
 
 ## What follows from them
 - $P(\varnothing)=0$: $1=P(S\cup\varnothing)=1+P(\varnothing)$. Hence finite additivity.

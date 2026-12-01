@@ -22,7 +22,7 @@ tags: [subject/chemistry, type/practice, taught, extra/beyond, src/exam-paper, s
 > No keys; solutions mine. Numbers: `scripts/ch_qp_archive_numbers.py`.
 
 ## Mid-semester (26 Sep 2023)
-> [!example]- Parts 1–2 (1 mark each)
+> [!solution]- Worked solution · Parts 1–2 (1 mark each)
 > 1. Formal charges in O=O–O (ozone): **0, +1, −1 (b)**.
 > 2. Basic shape of XeF₄: **octahedral, sp³d² (a)**. The parent is octahedral; with the two lone pairs it is square planar.
 > 3. Valence-electron counts: NO₂⁺ 16, CO₂ 16, N₃⁻ 16, NO₂⁻ 18. The odd one out is **NO₂⁻ (c)**.
@@ -34,7 +34,7 @@ tags: [subject/chemistry, type/practice, taught, extra/beyond, src/exam-paper, s
 > 9. **Al(OH)₃ + NaOH → Na[Al(OH)₄]**. Al(OH)₃ is amphoteric.
 > 10. [H₃O⁺] = 1.5 × 10⁻⁴ is much larger than [OH⁻], so HOCl is **acidic**, with $K_a=(1.5\times10^{-4})^2/0.75=$ 3.0 × 10⁻⁸.
 
-> [!example]- Part 3 (3 marks each)
+> [!solution]- Worked solution · Part 3 (3 marks each)
 > 11. **NO** has 11 valence electrons. The last one sits in π*: 1 unpaired electron, bond order 2.5. **NO⁺** (10 e⁻): BO 3, no unpaired electrons. **NO⁻** (12 e⁻): BO 2, 2 unpaired (triplet, like O₂). Stability follows bond order: **NO⁺ > NO > NO⁻**. ([[CH02 Molecular Orbital Theory Diatomics]])
 > 12. (i) HF attacks glass: SiO₂ + 4HF → SiF₄ + 2H₂O, then SiF₄ + 2HF → H₂SiF₆. Si is a Lewis acid that accepts F⁻ (expanding to [SiF₆]²⁻). (ii) SbF₅ + 2HSO₃F → **[H₂SO₃F]⁺** (the acid, a superacid cation) + **[SbF₅(OSO₂F)]⁻** (the base). ([[CH05 Acid Strength Lewis Acidity and Reactions]])
 > 13. (i) (CH₃)₂N–PF₂: **BF₃ binds N** (hard–hard) and **BH₃ binds P** (soft–soft). (ii) H₃AsO₄ is (HO)₃AsO, so $p=1$. Pauling's rules give p$K_{a1}$ ≈ 3, p$K_{a2}$ ≈ 8, p$K_{a3}$ ≈ 13. [HAsO₄]²⁻ ionises in the third step, predicted ≈ 13; the observed 11.6 is consistent within the rules' ±1. ([[CH05 Acid Strength Lewis Acidity and Reactions]], [[CH06 Hard and Soft Acids and Bases]])
@@ -45,14 +45,14 @@ tags: [subject/chemistry, type/practice, taught, extra/beyond, src/exam-paper, s
 > 15. **Hard acid + soft base.** The soft base's HOMO is high, the hard acid's LUMO is very high, and the gap is large. Little mixing occurs, so there is little covalent stabilisation and only weak ionic attraction: a poor match. **Hard–hard**: the base's HOMO is low, the acid's LUMO is high, and the interaction is mainly electrostatic (charge-controlled), yet strong. ([[CH06 Hard and Soft Acids and Bases]])
 > 16. CHF₃ with F–C–F = 108.8°: **C–F 24.4 % s; C–H 26.9 % s**.
 
-> [!example]- Part 4 (5 marks each)
+> [!solution]- Worked solution · Part 4 (5 marks each)
 > 17. (a) [NH₄]⁺ (T_d): the a₁ and t₂ bonding MOs (from N 2s and 2p with the H₄ a₁ and t₂ combinations) hold 8 e⁻. The **UPS shows 2 bands**, t₂ and a₁. (b) **Bent's rule**: atomic s character concentrates in hybrids directed toward electropositive substituents. For example, the F–C–F angle in CH₂F₂ (108.5°) is smaller than its H–C–H angle (110.5°). ([[CH01 VSEPR and Valence Bond Theory]], [[CH03 Molecular Orbital Theory Polyatomics]])
 > 18. Cyclic-H₄ group orbitals and XeH₄: see [[CH2113 Past Papers 2021 - Solved|2021]] Part 3 Q3.
 > 19. (i) KOH: 25 mL × 0.5 M = 12.5 mmol. Reading the volume as 8.75 × 10⁻² L (87.5 mL), [HCl] = **0.143 M**. [!verify] The exponent on the scan. (ii) pH 8.38 → **pOH 5.62**, [H₃O⁺] = **4.2 × 10⁻⁹ M**.
 > 20. SO₄²⁻ = 0.140 × 3 + 0.060 × 1 = **0.48 mol**. HSO₄⁻ is counted because Ba²⁺ precipitation pulls its dissociation to completion. At 0.5 M BaCl₂, **960 mL** is needed.
 
 ## End-semester (24 Nov 2023)
-> [!example]- Part 1 (1 mark each)
+> [!solution]- Worked solution · Part 1 (1 mark each)
 > 1. 2Fe(acac)₃ + 3Fe(py)Cl₂ ⇌ 3Fe(acac)₂ + 2Fe(py)Cl₃, claimed spontaneous: **False**. This would move hard acac⁻ (O-donor) from hard Fe(III) to softer Fe(II), against HSAB.
 > 2. "Spontaneous with $E_{cell}<0$": **False**. ΔG = −nFE < 0 requires E > 0.
 > 3. "Δ_t is larger than Δ_o": **False**. Δ_t ≈ 4/9 Δ_o.
@@ -64,7 +64,7 @@ tags: [subject/chemistry, type/practice, taught, extra/beyond, src/exam-paper, s
 > 9. **[Co(CN)₆]⁴⁻ (c)**.
 > 10. "Square-planar d⁸ paramagnetic complexes are very rare": **True**. The large Δ empties d_x²−y².
 
-> [!example]- Part 2 (3 marks each)
+> [!solution]- Worked solution · Part 2 (3 marks each)
 > 11. Co + Fe²⁺ (1.94 M) → Co²⁺ (0.15 M) + Fe: $E^\circ=-0.447-(-0.28)=-0.167$ V; $E=-0.167-\frac{0.0592}{2}\log\frac{0.15}{1.94}=$ **−0.134 V**. **Not spontaneous.**
 > 12. (a) MnO₄⁻/MnO₂: **1.70 V** ([[CH2113 Past Papers 2021 - Solved|2021]] III-4b). (b) In the M⁺(aq) + ½H₂ → H⁺(aq) + M(s) cycle, ΔG is dominated by **enthalpies**: atomisation, ionisation and hydration, each hundreds of kJ mol⁻¹. The entropy terms are small, and similar for related metals, so they largely cancel when metals are compared (e.g. the gas-phase steps, and hydration entropies of ions of the same charge). ([[CH09 Redox]] §3)
 > 13. [Ni(H₂O)₆]²⁺: 48.3 kJ mol⁻¹ ([[CH2113 Past Papers 2022 - Solved|2022]] ES 8).
@@ -72,7 +72,7 @@ tags: [subject/chemistry, type/practice, taught, extra/beyond, src/exam-paper, s
 > 15. P₃N₃Cl₆: mechanism in 2022 Quiz 2 Q4. By-product **HCl**; (NPCl₂)₄ and polymer also form.
 > 16. B₅H₉ + Et₃N → **[Et₃NH][B₅H₈]**: a bridging H⁺ is removed. Both B₅H₉ and [B₅H₈]⁻ have 7 pairs and are **nido** square pyramids.
 
-> [!example]- Part 3 (5 marks each)
+> [!solution]- Worked solution · Part 3 (5 marks each)
 > 17. Sulfur in acid. The Latimer diagram given is SO₄²⁻ →(−0.25) S₂O₆²⁻ →(0.57) SO₂ →(0.51) S₄O₆²⁻ →(0.07) S₂O₃²⁻ →(0.60) S →(0.14) H₂S.
 >     - (a) Frost points ($N$, $NE^\circ$ in V):
 >

@@ -52,19 +52,20 @@ flowchart LR
 ```
 
 ## 1. Reduction of the two-body problem (LL §13)
-Two particles interacting through a potential that depends only on their separation have
-
-$$L=\tfrac12m_1\dot{\mathbf r}_1^2+\tfrac12m_2\dot{\mathbf r}_2^2-U(|\mathbf r_1-\mathbf r_2|).\tag{1.1}$$
-
-Let $\mathbf r=\mathbf r_1-\mathbf r_2$ be the relative position and put the origin at the centre of mass, $m_1\mathbf r_1+m_2\mathbf r_2=0$, so that
-
-$$\mathbf r_1=\frac{m_2}{m_1+m_2}\,\mathbf r,\qquad\mathbf r_2=-\frac{m_1}{m_1+m_2}\,\mathbf r\quad(13.2).$$
-
-Substituting into (1.1) gives
-
-$$L=\tfrac12m\dot{\mathbf r}^2-U(r),\qquad m=\frac{m_1m_2}{m_1+m_2}\quad\text{(the reduced mass)}\qquad(13.3)\text{-}(13.4),$$
-
-formally identical to the Lagrangian of **one** particle of mass $m$ in an external field $U(r)$ symmetric about a fixed origin. Solve for $\mathbf r(t)$, then $\mathbf r_1,\mathbf r_2$ follow from (13.2). (The motion of the centre of mass itself is uniform, CM03 §6.) LL's problem generalises: for one particle of mass $M$ and $n$ particles of equal mass $m$ one eliminates the centre of mass using $\mu=M+nm$ and relative vectors $\mathbf r_a=\mathbf R_a-\mathbf R$.
+> [!derivation] Derivation · Reduction of the two-body problem (LL §13)
+> **1.** Two particles interacting through a potential that depends only on their separation have
+>
+> $$L=\tfrac12m_1\dot{\mathbf r}_1^2+\tfrac12m_2\dot{\mathbf r}_2^2-U(|\mathbf r_1-\mathbf r_2|).\tag{1.1}$$
+>
+> **2.** Let $\mathbf r=\mathbf r_1-\mathbf r_2$ be the relative position and put the origin at the centre of mass, $m_1\mathbf r_1+m_2\mathbf r_2=0$, so that
+>
+> $$\mathbf r_1=\frac{m_2}{m_1+m_2}\,\mathbf r,\qquad\mathbf r_2=-\frac{m_1}{m_1+m_2}\,\mathbf r\quad(13.2).$$
+>
+> **3.** Substituting into (1.1) gives
+>
+> $$L=\tfrac12m\dot{\mathbf r}^2-U(r),\qquad m=\frac{m_1m_2}{m_1+m_2}\quad\text{(the reduced mass)}\qquad(13.3)\text{-}(13.4),$$
+>
+> **4.** formally identical to the Lagrangian of **one** particle of mass $m$ in an external field $U(r)$ symmetric about a fixed origin. Solve for $\mathbf r(t)$, then $\mathbf r_1,\mathbf r_2$ follow from (13.2). (The motion of the centre of mass itself is uniform, CM03 §6.) LL's problem generalises: for one particle of mass $M$ and $n$ particles of equal mass $m$ one eliminates the centre of mass using $\mu=M+nm$ and relative vectors $\mathbf r_a=\mathbf R_a-\mathbf R$.
 
 > [!example] Worked example 1: Earth and Moon
 > $m_1=5.972\times10^{24}$ kg, $m_2=7.348\times10^{22}$ kg, separation $3.844\times10^8$ m (standard constants, mine). The reduced mass is $7.259\times10^{22}$ kg (slightly less than the Moon's mass) and the centre of mass lies $r_1=m_2d/(m_1+m_2)=4.67\times10^6$ m from the Earth's centre, **inside** the Earth (radius $6.37\times10^6$ m). Both bodies orbit that point.
@@ -81,15 +82,16 @@ $$M=mr^2\dot\phi=\text{const}\qquad(14.2).$$
 Geometrically $\tfrac12r^2\dot\phi\,\mathrm dt$ is the area swept by the radius vector, so $M=2m\dot f$ with $\dot f$ the **sectorial velocity**: equal areas in equal times, **Kepler's second law**, true for *every* central force (LL (14.3); sometimes called the "area integral").
 
 ### 2.1 The radial problem
-Use (14.2) to eliminate $\dot\phi$ from the energy:
-
-$$E=\tfrac12m\dot r^2+\frac{M^2}{2mr^2}+U(r)=\tfrac12m\dot r^2+U_{\mathrm{eff}}(r),\quad U_{\mathrm{eff}}=U(r)+\frac{M^2}{2mr^2}\qquad(14.4),(14.8).$$
-
-The term $M^2/2mr^2$ is the **centrifugal energy**. The radial motion is one-dimensional motion in $U_{\mathrm{eff}}$ (LL §11: motion is possible only where $U_{\mathrm{eff}}<E$, with turning points where $U_{\mathrm{eff}}=E$; bounded by two turning points it is *finite* and oscillatory, bounded on one side or none it is *infinite*). Integrating:
-
-$$t=\int\frac{\mathrm dr}{\sqrt{\tfrac2m\bigl[E-U(r)\bigr]-\tfrac{M^2}{m^2r^2}}}+\text{const}\quad(14.6),\qquad\phi=\int\frac{M\,\mathrm dr/r^2}{\sqrt{2m[E-U(r)]-M^2/r^2}}+\text{const}\quad(14.7).$$
-
-(14.7) is the equation of the orbit, (14.6) gives $r(t)$ implicitly; $\phi$ always varies monotonically because $\dot\phi$ never changes sign.
+> [!derivation] Derivation · The radial problem
+> **1.** Use (14.2) to eliminate $\dot\phi$ from the energy:
+>
+> $$E=\tfrac12m\dot r^2+\frac{M^2}{2mr^2}+U(r)=\tfrac12m\dot r^2+U_{\mathrm{eff}}(r),\quad U_{\mathrm{eff}}=U(r)+\frac{M^2}{2mr^2}\qquad(14.4),(14.8).$$
+>
+> **2.** The term $M^2/2mr^2$ is the **centrifugal energy**. The radial motion is one-dimensional motion in $U_{\mathrm{eff}}$ (LL §11: motion is possible only where $U_{\mathrm{eff}}<E$, with turning points where $U_{\mathrm{eff}}=E$; bounded by two turning points it is *finite* and oscillatory, bounded on one side or none it is *infinite*). Integrating:
+>
+> $$t=\int\frac{\mathrm dr}{\sqrt{\tfrac2m\bigl[E-U(r)\bigr]-\tfrac{M^2}{m^2r^2}}}+\text{const}\quad(14.6),\qquad\phi=\int\frac{M\,\mathrm dr/r^2}{\sqrt{2m[E-U(r)]-M^2/r^2}}+\text{const}\quad(14.7).$$
+>
+> **3.** (14.7) is the equation of the orbit, (14.6) gives $r(t)$ implicitly; $\phi$ always varies monotonically because $\dot\phi$ never changes sign.
 
 > [!pitfall] $\dot r=0$ is not rest
 > At a turning point $U_{\mathrm{eff}}=E$ (14.9) the radial velocity vanishes but $\dot\phi=M/mr^2\ne0$: the particle is at a perihelion or aphelion, not at rest (LL). The orbit is symmetric about the line through the centre and the turning point; it is obtained by repeating one identical segment forwards and backwards.
@@ -125,17 +127,29 @@ As the radius vector sweeps around the plane, $u$ goes through $\beta$ oscillati
 > [!example] Worked example 3: a nearly Newtonian force law (🔵)
 > $f=-r^{-2.1}$ ($m=k=1$): $n=-2.1>-3$ so circular orbits are stable; $\beta^2=3+n=0.9$, $\beta=0.9487$. A slightly eccentric orbit (start $r=1$, tangential speed $1.02\times$ circular) has successive pericentres separated by $2\pi/\beta=6.6231$ rad (integration gives $6.6231,\ 6.6236,\ 6.6231$), i.e. the perihelion **advances** by $2\pi(1/\beta-1)=0.340$ rad $=19.5^\circ$ per orbit (panel C). A force law *exactly* $1/r^2$ gives $\beta=1$ and no advance; any deviation produces a rosette.
 
+> [!example] Worked example · A second-derivative test for circular-orbit stability
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> At fixed angular momentum $L$ write the radial energy as $m\dot r^2/2+V_{\rm eff}(r)$ with $V_{\rm eff}=V+L^2/(2mr^2)$.
+>
+> **1.** An exact circular orbit at $r_0$ has $V'_{\rm eff}(r_0)=0$. Displace it by a small $x=r-r_0$ while keeping the same $L$.
+>
+> **2.** Taylor expansion of the radial force gives $m\ddot x=-V''_{\rm eff}(r_0)x+O(x^2)$. Positive curvature gives oscillations at $\sqrt{V''_{\rm eff}/m}$; negative curvature gives an exponentially growing solution.
+>
+> **3.** When the curvature vanishes, this linear test is inconclusive. One must inspect higher derivatives rather than calling every horizontal tangent stable.
+
 ## 4. The Kepler problem (LL §15)
 ### 4.1 The orbit
-For $U=-\alpha/r$ ($\alpha>0$: Newtonian gravity or attractive Coulomb) the effective potential
-
-$$U_{\mathrm{eff}}=-\frac\alpha r+\frac{M^2}{2mr^2}\qquad(15.2)$$
-
-tends to $+\infty$ as $r\to0$, to $0^-$ as $r\to\infty$, with a minimum $U_{\mathrm{eff,min}}=-m\alpha^2/2M^2$ at $r=M^2/m\alpha$ (15.3). The motion is finite for $E<0$ and infinite for $E>0$ (panel A). Inserting $U=-\alpha/r$ in (14.7) and integrating, with the origin of $\phi$ at the perihelion,
-
-$$\frac pr=1+e\cos\phi,\qquad p=\frac{M^2}{m\alpha},\qquad e=\sqrt{1+\frac{2EM^2}{m\alpha^2}}\qquad(15.4)\text{-}(15.5):$$
-
-a **conic section with one focus at the centre of force**; $2p$ is the latus rectum and $e$ the eccentricity. In the two-body problem each particle's orbit is a conic with one focus at the centre of mass (LL).
+> [!derivation] Derivation · The orbit
+> **1.** For $U=-\alpha/r$ ($\alpha>0$: Newtonian gravity or attractive Coulomb) the effective potential
+>
+> $$U_{\mathrm{eff}}=-\frac\alpha r+\frac{M^2}{2mr^2}\qquad(15.2)$$
+>
+> **2.** tends to $+\infty$ as $r\to0$, to $0^-$ as $r\to\infty$, with a minimum $U_{\mathrm{eff,min}}=-m\alpha^2/2M^2$ at $r=M^2/m\alpha$ (15.3). The motion is finite for $E<0$ and infinite for $E>0$ (panel A). Inserting $U=-\alpha/r$ in (14.7) and integrating, with the origin of $\phi$ at the perihelion,
+>
+> $$\frac pr=1+e\cos\phi,\qquad p=\frac{M^2}{m\alpha},\qquad e=\sqrt{1+\frac{2EM^2}{m\alpha^2}}\qquad(15.4)\text{-}(15.5):$$
+>
+> **3.** a **conic section with one focus at the centre of force**; $2p$ is the latus rectum and $e$ the eccentricity. In the two-body problem each particle's orbit is a conic with one focus at the centre of mass (LL).
 
 | $E$ | $e$ | orbit | motion |
 |---|---|---|---|
@@ -147,15 +161,16 @@ a **conic section with one focus at the centre of force**; $2p$ is the latus rec
 (The same classification appears in Goldstein §3.7.)
 
 ### 4.2 Ellipse
-For $E<0$ (LL (15.6)-(15.8)):
-
-$$a=\frac p{1-e^2}=\frac{\alpha}{2|E|},\qquad b=\frac p{\sqrt{1-e^2}}=\frac{M}{\sqrt{2m|E|}},\qquad r_{\min}=a(1-e),\quad r_{\max}=a(1+e).$$
-
-The major axis depends **only on the energy**, not on the angular momentum. The period follows from the area law: $2m\dot f=M$ integrated over one period gives $2mf=TM$ with area $f=\pi ab$, hence
-
-$$\boxed{\;T=2\pi a^{3/2}\sqrt{\frac m\alpha}=\pi\alpha\sqrt{\frac{m}{2|E|^3}}\;}\qquad(15.8),$$
-
-also depending only on the energy: $T^2\propto a^3$, **Kepler's third law** (LL notes it was already derived in §10 by similarity).
+> [!derivation] Derivation · Ellipse
+> **1.** For $E<0$ (LL (15.6)-(15.8)):
+>
+> $$a=\frac p{1-e^2}=\frac{\alpha}{2|E|},\qquad b=\frac p{\sqrt{1-e^2}}=\frac{M}{\sqrt{2m|E|}},\qquad r_{\min}=a(1-e),\quad r_{\max}=a(1+e).$$
+>
+> **2.** The major axis depends **only on the energy**, not on the angular momentum. The period follows from the area law: $2m\dot f=M$ integrated over one period gives $2mf=TM$ with area $f=\pi ab$, hence
+>
+> $$\boxed{\;T=2\pi a^{3/2}\sqrt{\frac m\alpha}=\pi\alpha\sqrt{\frac{m}{2|E|^3}}\;}\qquad(15.8),$$
+>
+> **3.** also depending only on the energy: $T^2\propto a^3$, **Kepler's third law** (LL notes it was already derived in §10 by similarity).
 
 ### 4.3 Hyperbola, parabola, repulsion
 For $E>0$ the path is a hyperbola with the origin at the internal focus, $r_{\min}=p/(e+1)=a(e-1)$ with $a=p/(e^2-1)=\alpha/2E$ (15.9). A **repulsive** field $U=\alpha/r$ gives $U_{\mathrm{eff}}$ decreasing monotonically from $+\infty$ to $0$, so $E>0$ always and the path is a hyperbola $p/r=-1+e\cos\phi$ with the centre of force at the *external* focus, $r_{\min}=a(e+1)$ (15.13)-(15.15). For the parabola $E=0$ (🔵, my derivation): $p/r=1+\cos\phi$ gives $r=\tfrac12p(1+\eta^2)$ with $\eta=\tan(\phi/2)$, and $\mathrm dt=(mr^2/M)\,\mathrm d\phi$ with $M=\sqrt{m\alpha p}$ integrates to $t=\tfrac12\sqrt{mp^3/\alpha}\,(\eta+\tfrac13\eta^3)$.
@@ -170,11 +185,12 @@ $$x=a(\cos\xi-e),\qquad y=a\sqrt{1-e^2}\,\sin\xi,$$
 with $x,y$ along the major and minor axes measured from the centre of the ellipse; $\xi:0\to2\pi$ is one revolution. With $2\pi t/T=\xi-e\sin\xi$ this is **Kepler's equation**. For the hyperbola, $r=a(e\cosh\xi-1)$, $t=\sqrt{ma^3/\alpha}(e\sinh\xi-\xi)$ (LL (15.12)).
 
 ### 4.5 The Runge-Lenz vector (🟡)
-LL show there is an integral of motion that exists **only** for $U=\pm\alpha/r$. For the attractive case it is
-
-$$\mathbf A=\mathbf v\times\mathbf M-\alpha\,\frac{\mathbf r}{r},\qquad\mathbf M=m\mathbf r\times\mathbf v\qquad(15.17).$$
-
-(The sign in front of $\alpha\mathbf r/r$ is not legible in the scan's text layer; I fixed it by differentiating, below, and confirmed it numerically in Worked example 4.) *Proof (LL's argument):* $\mathrm d(\mathbf v\times\mathbf M)/\mathrm dt=\dot{\mathbf v}\times\mathbf M$ and with $m\dot{\mathbf v}=-\alpha\mathbf r/r^3$, $\mathbf M=m\mathbf r\times\mathbf v$ this equals $-\tfrac{\alpha}{r^3}\,\mathbf r\times(\mathbf r\times\mathbf v)=\alpha\mathbf v/r-\alpha\mathbf r(\mathbf r\!\cdot\!\mathbf v)/r^3$, which is exactly $\mathrm d(\alpha\mathbf r/r)/\mathrm dt$, so $\dot{\mathbf A}=0$. At perihelion $\mathbf v\perp\mathbf r$, $v_pM=M^2/mr_p=\alpha(1+e)$ and $\mathbf v\times\mathbf M$ points along $\hat{\mathbf r}$, so $\mathbf A=\alpha(1+e)\hat{\mathbf r}-\alpha\hat{\mathbf r}=\alpha e\,\hat{\mathbf r}_{\mathrm{peri}}$: LL's statement that it points along the major axis from the focus to the perihelion with magnitude $\alpha e$. It is a one-valued function of the state like $\mathbf M$ and $E$; LL tie its existence to the **degeneracy** of the motion (their §50, not read here): a further integral beyond the usual ones means the radial and angular periods coincide, so the orbit closes and does not precess.
+> [!derivation] Derivation · The Runge-Lenz vector (🟡)
+> **1.** LL show there is an integral of motion that exists **only** for $U=\pm\alpha/r$. For the attractive case it is
+>
+> $$\mathbf A=\mathbf v\times\mathbf M-\alpha\,\frac{\mathbf r}{r},\qquad\mathbf M=m\mathbf r\times\mathbf v\qquad(15.17).$$
+>
+> **2.** (The sign in front of $\alpha\mathbf r/r$ is not legible in the scan's text layer; I fixed it by differentiating, below, and confirmed it numerically in Worked example 4.) *Proof (LL's argument):* $\mathrm d(\mathbf v\times\mathbf M)/\mathrm dt=\dot{\mathbf v}\times\mathbf M$ and with $m\dot{\mathbf v}=-\alpha\mathbf r/r^3$, $\mathbf M=m\mathbf r\times\mathbf v$ this equals $-\tfrac{\alpha}{r^3}\,\mathbf r\times(\mathbf r\times\mathbf v)=\alpha\mathbf v/r-\alpha\mathbf r(\mathbf r\!\cdot\!\mathbf v)/r^3$, which is exactly $\mathrm d(\alpha\mathbf r/r)/\mathrm dt$, so $\dot{\mathbf A}=0$. At perihelion $\mathbf v\perp\mathbf r$, $v_pM=M^2/mr_p=\alpha(1+e)$ and $\mathbf v\times\mathbf M$ points along $\hat{\mathbf r}$, so $\mathbf A=\alpha(1+e)\hat{\mathbf r}-\alpha\hat{\mathbf r}=\alpha e\,\hat{\mathbf r}_{\mathrm{peri}}$: LL's statement that it points along the major axis from the focus to the perihelion with magnitude $\alpha e$. It is a one-valued function of the state like $\mathbf M$ and $E$; LL tie its existence to the **degeneracy** of the motion (their §50, not read here): a further integral beyond the usual ones means the radial and angular periods coincide, so the orbit closes and does not precess.
 
 > [!example] Worked example 4: an ellipse by integration, with every conserved quantity (🔵)
 > Units $m=\alpha=1$, $p=1$, $e=0.5$: $a=1.3333$, $b=1.1547$, $E=-\alpha/2a=-0.375$, $r_{\min}=0.6667$, $r_{\max}=2$, $T=2\pi a^{3/2}=9.6736$. Integrating from perihelion (speed $\sqrt{2(E+1/r_{\min})}$): after one period the position returns to $(0.66666667,0)$; $L_z=1.000000$, $E=-0.375000$, $|\mathbf v\times\mathbf M-\mathbf r/r|=0.500000=\alpha e$, pointing along $+x$ (the perihelion direction), with variations $\le4\times10^{-12}$. Kepler's equation at $t=T/4$: $\xi-0.5\sin\xi=\pi/2$ gives $\xi=2.0210$ and $r=a(1-e\cos\xi)=1.62342$, which equals the integrated $r(T/4)=1.62342$.
@@ -183,17 +199,18 @@ $$\mathbf A=\mathbf v\times\mathbf M-\alpha\,\frac{\mathbf r}{r},\qquad\mathbf M
 > $GM_\odot=1.327\times10^{20}$ m³/s², $a=1.496\times10^{11}$ m, $e=0.0167$ (standard values, mine; per unit mass, $\alpha/m=GM_\odot$). $T=2\pi\sqrt{a^3/GM_\odot}=3.1558\times10^7$ s $=365.26$ d ✓. $r_{\min}=1.471\times10^{11}$ m, $r_{\max}=1.521\times10^{11}$ m, $v_p=30.29$ km/s, $v_a=29.29$ km/s; the area law checks: $r_pv_p=r_av_a=4.455\times10^{15}$ m²/s. For Mars ($a=1.524$ AU) $T=a^{3/2}=1.881$ yr.
 
 ## 5. Mechanical similarity and the virial theorem (🟡)
-LL §10: multiplying $L$ by a constant does not change the equations of motion. If $U$ is homogeneous of degree $k$, $U(\alpha\mathbf r_a)=\alpha^kU(\mathbf r_a)$, then changing $\mathbf r_a\to\lambda\mathbf r_a$ and $t\to\mu t$ with $\mu=\lambda^{1-k/2}$ multiplies the Lagrangian by $\lambda^k$ and leaves the equations unchanged: geometrically similar paths exist, with
-
-$$\frac{t'}{t}=\Bigl(\frac{l'}{l}\Bigr)^{1-k/2},\qquad\frac{v'}{v}=\Bigl(\frac{l'}{l}\Bigr)^{k/2},\quad\frac{E'}{E}=\Bigl(\frac{l'}{l}\Bigr)^k,\quad\frac{M'}{M}=\Bigl(\frac{l'}{l}\Bigr)^{1+k/2}\qquad(10.1)\text{-}(10.3).$$
-
-Examples (LL): small oscillations ($k=2$): the period is independent of amplitude; uniform field ($k=1$): the time of fall goes as the square root of the height; Newton/Coulomb ($k=-1$): $t'/t=(l'/l)^{3/2}$, **$T^2\propto a^3$**.
-
-**Virial theorem.** For motion in a finite region with finite velocities, average $2T=\sum\mathbf p_a\!\cdot\!\mathbf v_a=\tfrac{\mathrm d}{\mathrm dt}\sum\mathbf p_a\!\cdot\!\mathbf r_a-\sum\mathbf r_a\!\cdot\!\dot{\mathbf p}_a$ over a long time; the time derivative of a bounded function averages to zero (LL §10). With $\dot{\mathbf p}_a=\mathbf F_a=-\partial U/\partial\mathbf r_a$ this gives LL's (10.5), $2\overline T=\sum\overline{\mathbf r_a\!\cdot\!\partial U/\partial\mathbf r_a}$, and for homogeneous $U$ (Euler's theorem)
-
-$$2\overline T=k\,\overline U.$$
-
-Goldstein §3.4 reaches the same statement in the form $\overline T=-\tfrac12\overline{\sum\mathbf F_i\!\cdot\!\mathbf r_i}$ (3.26), "the virial of Clausius", valid when the motion is periodic or bounded. For $k=-1$: $2\overline T=-\overline U$, so $E=\overline T+\overline U=-\overline T$; for $k=2$: $\overline T=\overline U$. Check with Kepler: $E=-\alpha/2a$ and for a circle $T=\tfrac12m v^2=\alpha/2r$ so $E=-T$ ✓ (Goldstein derives $E=-\alpha/2r_0$ for circular orbits the same way).
+> [!derivation] Derivation · Mechanical similarity and the virial theorem (🟡)
+> **1.** LL §10: multiplying $L$ by a constant does not change the equations of motion. If $U$ is homogeneous of degree $k$, $U(\alpha\mathbf r_a)=\alpha^kU(\mathbf r_a)$, then changing $\mathbf r_a\to\lambda\mathbf r_a$ and $t\to\mu t$ with $\mu=\lambda^{1-k/2}$ multiplies the Lagrangian by $\lambda^k$ and leaves the equations unchanged: geometrically similar paths exist, with
+>
+> $$\frac{t'}{t}=\Bigl(\frac{l'}{l}\Bigr)^{1-k/2},\qquad\frac{v'}{v}=\Bigl(\frac{l'}{l}\Bigr)^{k/2},\quad\frac{E'}{E}=\Bigl(\frac{l'}{l}\Bigr)^k,\quad\frac{M'}{M}=\Bigl(\frac{l'}{l}\Bigr)^{1+k/2}\qquad(10.1)\text{-}(10.3).$$
+>
+> **2.** Examples (LL): small oscillations ($k=2$): the period is independent of amplitude; uniform field ($k=1$): the time of fall goes as the square root of the height; Newton/Coulomb ($k=-1$): $t'/t=(l'/l)^{3/2}$, **$T^2\propto a^3$**.
+>
+> **3.** **Virial theorem.** For motion in a finite region with finite velocities, average $2T=\sum\mathbf p_a\!\cdot\!\mathbf v_a=\tfrac{\mathrm d}{\mathrm dt}\sum\mathbf p_a\!\cdot\!\mathbf r_a-\sum\mathbf r_a\!\cdot\!\dot{\mathbf p}_a$ over a long time; the time derivative of a bounded function averages to zero (LL §10). With $\dot{\mathbf p}_a=\mathbf F_a=-\partial U/\partial\mathbf r_a$ this gives LL's (10.5), $2\overline T=\sum\overline{\mathbf r_a\!\cdot\!\partial U/\partial\mathbf r_a}$, and for homogeneous $U$ (Euler's theorem)
+>
+> $$2\overline T=k\,\overline U.$$
+>
+> **4.** Goldstein §3.4 reaches the same statement in the form $\overline T=-\tfrac12\overline{\sum\mathbf F_i\!\cdot\!\mathbf r_i}$ (3.26), "the virial of Clausius", valid when the motion is periodic or bounded. For $k=-1$: $2\overline T=-\overline U$, so $E=\overline T+\overline U=-\overline T$; for $k=2$: $\overline T=\overline U$. Check with Kepler: $E=-\alpha/2a$ and for a circle $T=\tfrac12m v^2=\alpha/2r$ so $E=-T$ ✓ (Goldstein derives $E=-\alpha/2r_0$ for circular orbits the same way).
 
 ![[fig_cm04_central.png]]
 

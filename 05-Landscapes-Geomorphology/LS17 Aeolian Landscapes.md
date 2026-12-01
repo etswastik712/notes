@@ -40,12 +40,12 @@ flowchart LR
 ## Saltation: how wind moves sand
 
 
-> [!key] Definition: Modes of aeolian transport
+> [!definition] Definition: Modes of aeolian transport
 > *Suspension*: very fine particles (dust, $\lesssim60 \mu$m) kept aloft by turbulence, travel far. *Saltation*: sand grains ($\sim0.1$–$1$ mm) bounce in short hops, the dominant mode for sand. *Creep (surface creep)*: coarser grains rolled and pushed along the surface by saltation impacts, too heavy to hop.
 
 
-> [!derivation] 🔵 Extra (not derived in the slides): DERIVATION (SYLLABUS): threshold wind shear velocity for saltation (Bagnold)
-> As for water (Shields, above), a grain on the bed is lifted/dragged into motion when the wind shear stress $\tau=\rho_au_*^2$ ($\rho_a$: air density, $u_*$: friction velocity) exceeds a threshold set by its submerged (here, simply its) weight and the aerodynamic lift/drag coefficients:
+> [!derivation] Derivation · 🔵 Extra (not derived in the slides): DERIVATION (SYLLABUS): threshold wind shear velocity for saltation (Bagnold)
+> **1.** As for water (Shields, above), a grain on the bed is lifted/dragged into motion when the wind shear stress $\tau=\rho_au_*^2$ ($\rho_a$: air density, $u_*$: friction velocity) exceeds a threshold set by its submerged (here, simply its) weight and the aerodynamic lift/drag coefficients:
 >
 >
 > $$
@@ -53,11 +53,17 @@ flowchart LR
 > $$
 >
 >
-> with $A_B\approx0.1$–$0.12$ an empirical coefficient (Bagnold, quoted). For quartz sand ($\rho_s=2650$, $D=250 \mu$m) in air ($\rho_a=1.2$): $u_{*t}=0.1\sqrt{2649\times9.8\times2.5\times10^{-4}/1.2}=0.1\sqrt{5.4}=0.23 \mathrm{m s^{-1}}$, corresponding (via the logarithmic wind profile) to a $10$-m wind speed of order $5$–$6$ m s$^{-1}$: a stiff breeze. $u_{*t}\propto\sqrt D$: coarser sand needs a stronger wind, exactly as for water, but the density ratio $(\rho_s-\rho_a)/\rho_a\approx2200$ is far larger than $(\rho_s-\rho_w)/\rho_w\approx1.65$ for water, so wind needs much higher shear velocities than water to move the same grain.
+> with $A_B\approx0.1$–$0.12$ an empirical coefficient (Bagnold, quoted).
+>
+> **2.** For quartz sand ($\rho_s=2650$, $D=250 \mu$m) in air ($\rho_a=1.2$): $u_{*t}=0.1\sqrt{2649\times9.8\times2.5\times10^{-4}/1.2}=0.1\sqrt{5.4}=0.23 \mathrm{m s^{-1}}$, corresponding (via the logarithmic wind profile) to a $10$-m wind speed of order $5$–$6$ m s$^{-1}$: a stiff breeze. $u_{*t}\propto\sqrt D$: coarser sand needs a stronger wind, exactly as for water, but the density ratio $(\rho_s-\rho_a)/\rho_a\approx2200$ is far larger than $(\rho_s-\rho_w)/\rho_w\approx1.65$ for water, so wind needs much higher shear velocities than water to move the same grain.
 
 
-> [!derivation] 🔵 Extra (not derived in the slides): The saltation trajectory and the “splash” feedback (EXTRA)
-> A grain lifted from the bed accelerates in the wind (drag $\propto u_*^2$) along a low, flat trajectory (typical hop length $\sim10$–$100\times$ hop height, hop height of order cm, length of order tens of cm at threshold winds, growing with $u_*$), then strikes the bed and splashes several new grains into motion (a chain reaction analogous to the rain-splash cascade of Chapter 12, but here amplified by the wind rather than damped): once saltation starts it is sustained at winds *below* the threshold needed to *initiate* it (a lower “impact threshold” than the “fluid threshold” above), giving aeolian transport hysteresis. The reason for the two thresholds: to *start*, the wind's drag alone must pry loose a grain resting in its pocket. Once grains are hopping, each landing grain kicks others out with momentum the wind gave it earlier. The wind then only has to keep the hoppers moving, which needs less shear than lifting a resting grain.
+> [!derivation] Derivation · 🔵 Extra (not derived in the slides): The saltation trajectory and the “splash” feedback (EXTRA)
+> **1.** A grain lifted from the bed accelerates in the wind (drag $\propto u_*^2$) along a low, flat trajectory (typical hop length $\sim10$–$100\times$ hop height, hop height of order cm, length of order tens of cm at threshold winds, growing with $u_*$), then strikes the bed and splashes several new grains into motion (a chain reaction analogous to the rain-splash cascade of Chapter 12, but here amplified by the wind rather than damped): once saltation starts it is sustained at winds *below* the threshold needed to *initiate* it (a lower “impact threshold” than the “fluid threshold” above), giving aeolian transport hysteresis.
+>
+> **2.** The reason for the two thresholds: to *start*, the wind's drag alone must pry loose a grain resting in its pocket. Once grains are hopping, each landing grain kicks others out with momentum the wind gave it earlier.
+>
+> **3.** The wind then only has to keep the hoppers moving, which needs less shear than lifting a resting grain.
 
 
 > [!example] 🧮 Worked example: Sand flux (Bagnold's formula, quoted)
@@ -70,7 +76,7 @@ flowchart LR
 
 
 <!-- ls-depth:LS17:1 -->
-> [!derivation] 🔵 Extra (computed): why sand saltates and dust floats, in one number (Stokes settling and the Rouse number)
+> [!derivation] Derivation · 🔵 Extra (computed): why sand saltates and dust floats, in one number (Stokes settling and the Rouse number)
 > A grain falls through air at its **settling velocity** $w$; A&A give two limits (PDF pp.332–333): for low Reynolds number the drag coefficient is $24/Re$, giving Stokes' law
 > $$w=\frac{(\rho_s-\rho)gD^2}{18\mu},\qquad Re=\frac{\rho wD}{\mu}\ll1.$$
 > For quartz in air ($\mu=1.8\times10^{-5}$ Pa s): $D=5\ \mu$m: $w=2$ mm/s; **$20\ \mu$m: $3.2$ cm/s** ($Re=0.04$, Stokes valid); $63\ \mu$m: $0.32$ m/s ($Re=1.3$, Stokes beginning to fail); $100\ \mu$m: Stokes would give $0.80$ m/s ($Re=5$, so it overestimates; the true value is lower, recalled $\sim0.5$ m/s). Compare $w$ with the turbulent velocity scale, the **shear velocity** $u_*\sim0.3$ m/s in a strong wind: the **Rouse number** $P=w/(\kappa u_*)$ with $\kappa=0.41$ is $0.02$ for $5\ \mu$m, $0.26$ for $20\ \mu$m, $2.6$ for $63\ \mu$m and $6.5$ for $100\ \mu$m. **$P\ll1$: turbulence keeps the grain aloft (suspension, dust, travels thousands of km: the loess of A&A's introduction); $P\gg1$: gravity wins, the grain falls back after a hop (saltation, sand, dunes).** The size at which $P\sim1$ ($\sim50$ $\mu$m) is the observed boundary between loess/dust and sand deposits.
@@ -90,7 +96,7 @@ flowchart LR
 > *Barchan*: crescentic, horns pointing downwind, isolated, unidirectional wind, limited sand supply. *Transverse*: long ridges perpendicular to a unidirectional wind, abundant sand (barchans coalescing). *Linear (seif)*: long straight ridges parallel to the resultant of two oblique wind directions. *Star*: pyramidal, multiple slip faces, multidirectional winds. *Parabolic*: U-shaped, arms pointing upwind, partly vegetated/anchored arms (opposite curvature to barchans).
 
 
-> [!derivation] 🟢 In the slides: DERIVATION (SYLLABUS): dune migration speed from mass conservation
+> [!derivation] Derivation · 🟢 In the slides: DERIVATION (SYLLABUS): dune migration speed from mass conservation
 > Treat a 2-D dune of height $H$ and cross-sectional area $\Sigma\sim cH^2$ ($c\sim\mathcal{O}\!\left(1\right)$ shape factor: the dune's along-wind cross-section scales with $H^2$ because its length is proportional to its height for a given angle of repose). Sand is carried up the gentle windward face at the saturated flux $Q_s$ and avalanches down the steep (angle-of-repose) lee face; conservation of sand within the dune profile (identical structure to (3) applied to the whole dune, or directly: in time $\mathrm{d} t$ the dune advances by $\mathrm{d} x_d$ and this must accommodate the flux crossing the crest):
 >
 >
@@ -106,8 +112,10 @@ flowchart LR
 > The windward slope of a dune is far gentler than the lee slope, so essentially all the sand that saltates up and over the crest must be redeposited on the lee face; a dune migrates because, seen from a fixed point in space, the whole hill of sand is simply being disassembled from the windward side and reassembled, grain by grain, on the lee side, one hop's-width downwind at a time.
 
 
-> [!derivation] 🔵 Extra (not derived in the slides): Exploring martian dunes (syllabus item 8, “exploring martian dunes”)
-> Mars has an atmosphere $\sim1/100$th the density of Earth's ($\rho_a\approx0.02 \mathrm{kg m^{-3}}$), so the threshold formula above gives $u_{*t}\propto\sqrt{g/\rho_a}$. The thin air raises the threshold by $\sqrt{1.2/0.02}\approx7.7$, and the weaker gravity ($g=3.7$ m s$^{-2}$, 0.38 of Earth's) lowers it by $\sqrt{0.38}\approx0.62$, so martian threshold shear velocities (and near-surface wind speeds) must be about **5 times** higher than on Earth to move similarly sized grains, which is why martian dunes were long thought inactive; repeat orbital imagery (e.g. HiRISE) has since shown many martian dunes *do* migrate measurably (metres per Earth year, generally slower than terrestrial dunes of the same size, consistent with rarer threshold-exceeding winds), directly testable with the same Google-Earth-type displacement measurement introduced in Chapter 1 (§1.7) applied to Mars orbital imagery instead.
+> [!derivation] Derivation · 🔵 Extra (not derived in the slides): Exploring martian dunes (syllabus item 8, “exploring martian dunes”)
+> **1.** Mars has an atmosphere $\sim1/100$th the density of Earth's ($\rho_a\approx0.02 \mathrm{kg m^{-3}}$), so the threshold formula above gives $u_{*t}\propto\sqrt{g/\rho_a}$.
+>
+> **2.** The thin air raises the threshold by $\sqrt{1.2/0.02}\approx7.7$, and the weaker gravity ($g=3.7$ m s$^{-2}$, 0.38 of Earth's) lowers it by $\sqrt{0.38}\approx0.62$, so martian threshold shear velocities (and near-surface wind speeds) must be about **5 times** higher than on Earth to move similarly sized grains, which is why martian dunes were long thought inactive; repeat orbital imagery (e.g. HiRISE) has since shown many martian dunes *do* migrate measurably (metres per Earth year, generally slower than terrestrial dunes of the same size, consistent with rarer threshold-exceeding winds), directly testable with the same Google-Earth-type displacement measurement introduced in Chapter 1 (§1.7) applied to Mars orbital imagery instead.
 
 <!-- ls-depth:LS17:2 -->
 > [!example] Conservation of sand, Exner's equation, and the migration speed in numbers

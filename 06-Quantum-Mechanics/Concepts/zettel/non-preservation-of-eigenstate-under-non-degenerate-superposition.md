@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Non-Preservation of Eigenstate Under Non-Degenerate Superposition
 
-A linear superposition of eigenstates corresponding to distinct eigenvalues is not an eigenstate of the operator. When the operator acts on the superposition, each constituent is scaled by its own distinct eigenvalue, altering their relative coefficients and yielding a resulting state that is not proportional to the original vector.
+> [!result] Source note
+> A linear superposition of eigenstates corresponding to distinct eigenvalues is not an eigenstate of the operator. When the operator acts on the superposition, each constituent is scaled by its own distinct eigenvalue, altering their relative coefficients and yielding a resulting state that is not proportional to the original vector.
 
 $$\hat{A}v = \frac{1}{\sqrt{2}}(\hat{A}u_+ + \hat{A}u_-) = \frac{1}{\sqrt{2}}(u_+ - u_-)$$
 

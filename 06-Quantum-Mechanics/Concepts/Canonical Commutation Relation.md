@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, taught, src/lecture-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[PH2113_states_operators_notes.pdf#page=5|SO §5]], [[PH2113_matrices_expectation_uncertainty.pdf#page=3|MX §9]].
 
+> [!definition] Definition
+> $[\hat x,\hat p]=i\hbar$. Derivation: $\hat x\hat p\psi=-i\hbar x\psi'$, $\hat p\hat x\psi=-i\hbar\psi-i\hbar x\psi'$, difference $i\hbar\psi$ for every $\psi$.
+
 > [!intuition] In one picture
 > Differentiating after multiplying by $x$ also differentiates the $x$: that is the whole origin of the uncertainty principle.
-
-> [!key] Definition
-> $[\hat x,\hat p]=i\hbar$. Derivation: $\hat x\hat p\psi=-i\hbar x\psi'$, $\hat p\hat x\psi=-i\hbar\psi-i\hbar x\psi'$, difference $i\hbar\psi$ for every $\psi$.
 
 ## Uses
 - $\Delta x\,\Delta p\ge\tfrac12|i\hbar|=\hbar/2$ ([[Generalised Uncertainty Principle]]).

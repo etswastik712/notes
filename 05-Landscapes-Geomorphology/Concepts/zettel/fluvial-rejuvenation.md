@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Fluvial Rejuvenation
 
-The renewal of incisional river energy triggered by base-level fall, faulting, or tectonic uplift of plateau blocks. It generates morphologic anomalies including deeply entrenched meanders, hanging tributary valleys, rectilinear fracture-controlled networks, and bedrock cascades.
+> [!result] Source note
+> The renewal of incisional river energy triggered by base-level fall, faulting, or tectonic uplift of plateau blocks. It generates morphologic anomalies including deeply entrenched meanders, hanging tributary valleys, rectilinear fracture-controlled networks, and bedrock cascades.
 
 ## Links
 - example-of:: [[zettel/basalt-bedrock-potholes]] — Bedrock potholes along linear channels like the Kukdi River represent geomorphic diagnostic markers of stream rejuvenation

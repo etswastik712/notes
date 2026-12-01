@@ -20,7 +20,7 @@ tags: [subject/landscapes, type/concept, taught, src/slides, status/draft]
 
 ![[dec_008.jpg|360]] ![[dec_029.jpg|360]]
 
-> [!key] Key facts
+> [!result] Key facts
 > - Godavari, Krishna and Bhima rise near the Ghat crest and flow >700 km east to the Bay of Bengal (slide 29).
 > - Mean eastward gradient ≈1.4 m/km (0.08°), against 10–20 m/km on the west coast: the west-flowing rivers cut headward and drive scarp retreat.
 > - The Western Ghats Escarpment is 1,200 km long and 500–1700 m high, a rift scarp that has retreated.

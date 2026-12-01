@@ -49,7 +49,7 @@ tags: [subject/eco-evo, type/chapter, taught, extra/book, extra/beyond, src/slid
 
 Slide 1 repeats the domain of BI2113 (the ladder of EE01, [[Levels of Biological Organisation]]): this lecture is about the **interactions** between populations within a community, here **competition**.
 
-> [!key] Definition and types (slides 3–6)
+> [!definition] Definition and types (slides 3–6)
 > **Competition** is "any use or defence of a resource by one individual that reduces the availability of that resource to other individuals": two groups use the same limited resource, or seek it, to the detriment of one or both ([[Competition]]).
 > - **Intraspecific** (between members of one species): the density-dependent fall in growth rate already met in [[EE03 Population Dynamics and Chaos|EE03]] ($r'=r(1-N/K)$ is intraspecific competition), and **competition for mates** (the slide shows a video of antelope males).
 > - **Interspecific** (between members of different species): "two populations of different species competing with each other for the same limiting resource. If the species do not affect each other, then there is **no competition**." Two features: it is **non-trophic** (one species does not eat the other) and it **reduces the population growth rate or equilibrium number** of both or at least one of the populations.
@@ -81,10 +81,14 @@ Slide 9 states the rule for **exploitative competition** (Tilman 1982):
 > [!key] The $R^*$ rule
 > "When two or more species are limited by the same resource, the species that can maintain a **positive per capita growth rate at the lowest resource level** will exclude all other species." ([[Tilman R-Star Rule]]) Each species $i$ has a break-even resource level $R^*_i$ at which its growth exactly balances its losses; the species with the smallest $R^*$ wins.
 
-> [!derivation] Why the lowest $R^*$ wins
-> Let species $i$ have per-capita growth $f_i(R)$ (increasing in the resource level $R$) and loss rate $m_i$:
+> [!derivation] Derivation · Why the lowest $R^*$ wins
+> **1.** Let species $i$ have per-capita growth $f_i(R)$ (increasing in the resource level $R$) and loss rate $m_i$:
 > $$\frac{dN_i}{dt}=N_i\big[f_i(R)-m_i\big],\qquad \frac{dR}{dt}=S(R)-\sum_iN_if_i(R)/y.$$
-> $N_i$ grows only while $f_i(R)>m_i$, so it can persist only if the resource stays above its break-even level $R^*_i=f_i^{-1}(m_i)$. Alone, species $i$ draws the resource down until $R=R^*_i$ (then $dN_i/dt=0$). Now put species 1 and 2 together with $R^*_1<R^*_2$. Species 1 pushes $R$ down towards $R^*_1$; but at any $R<R^*_2$, $f_2(R)-m_2<0$, so species 2 *declines* even though it is still eating. Species 2 can therefore never persist with species 1. With a Monod response $f(R)=\mu R/(k+R)$ and loss $m$: $R^*=\dfrac{mk}{\mu-m}$.
+> $N_i$ grows only while $f_i(R)>m_i$, so it can persist only if the resource stays above its break-even level $R^*_i=f_i^{-1}(m_i)$. Alone, species $i$ draws the resource down until $R=R^*_i$ (then $dN_i/dt=0$).
+>
+> **2.** Now put species 1 and 2 together with $R^*_1<R^*_2$. Species 1 pushes $R$ down towards $R^*_1$; but at any $R<R^*_2$, $f_2(R)-m_2<0$, so species 2 *declines* even though it is still eating. Species 2 can therefore never persist with species 1.
+>
+> **3.** With a Monod response $f(R)=\mu R/(k+R)$ and loss $m$: $R^*=\dfrac{mk}{\mu-m}$.
 
 ![[fig_ee04_rstar.png|820]]
 *Figure EE4.1. A toy chemostat (my construction). Species A grows faster at high resource but has the higher $R^*$ (0.67); species B has the lower $R^*$ (0.50) and drives the resource down to 0.5, below which A cannot grow.*
@@ -124,7 +128,7 @@ Above (outside) its isocline a species decreases; below it increases (Molles Fig
 ![[fig_ee04_lv.png|900]]
 *Figure EE4.2. The four outcomes in the $(N_1,N_2)$ plane for $K_1=100$, $K_2=80$ (my construction). Blue: species 1's isocline; orange: species 2's. Grey curves are trajectories. Filled dots are stable equilibria, open dots unstable.*
 
-> [!derivation] Reading the table as two invasion tests
+> [!derivation] Derivation · Reading the table as two invasion tests
 > The intercept conditions are easier to remember as questions about **invasion**: can a species increase when it is rare and the other species sits at its own carrying capacity?
 > - **Can 2 invade 1?** Species 1 alone sits at $N_1=K_1$. A few individuals of species 2 feel crowding $\alpha_{21}K_1$, so they grow iff $\alpha_{21}K_1<K_2$, i.e. $K_1<K_2/\alpha_{21}$.
 > - **Can 1 invade 2?** By the mirror argument, iff $\alpha_{12}K_2<K_1$, i.e. $K_2<K_1/\alpha_{12}$.
@@ -141,10 +145,18 @@ Above (outside) its isocline a species decreases; below it increases (Molles Fig
 > **Panel C:** $\alpha_{12}=0.5$, $\alpha_{21}=0.6$. The conditions $\alpha_{12}<K_1/K_2=1.25$ and $\alpha_{21}<K_2/K_1=0.8$ hold. Solve the isocline pair: $N_1^*=\dfrac{K_1-\alpha_{12}K_2}{1-\alpha_{12}\alpha_{21}}=\dfrac{100-40}{0.70}=85.7$, $N_2^*=\dfrac{K_2-\alpha_{21}K_1}{1-\alpha_{12}\alpha_{21}}=\dfrac{80-60}{0.70}=28.6$. Check: $100-0.5(28.6)=85.7$ ✓. Each species is *below* its own carrying capacity (85.7 against 100; 28.6 against 80) because of the other.
 > **Panel D:** $\alpha_{12}=\alpha_{21}=1.5$: the interior point $(16,56)$ is a **saddle**; trajectories are drawn toward one axis or the other, depending on which species starts relatively more abundant (a **priority effect**). Both single-species states $(100,0)$ and $(0,80)$ are stable.
 
-> [!derivation] Stability of the coexistence point
-> At the interior equilibrium the Jacobian is $J=\begin{pmatrix}-r_1N_1^*/K_1&-r_1\alpha_{12}N_1^*/K_1\\-r_2\alpha_{21}N_2^*/K_2&-r_2N_2^*/K_2\end{pmatrix}$. Its trace is negative, and
+> [!derivation] Derivation · Stability of the coexistence point
+> **1.** At the interior equilibrium the Jacobian is $J=\begin{pmatrix}-r_1N_1^*/K_1&-r_1\alpha_{12}N_1^*/K_1\\-r_2\alpha_{21}N_2^*/K_2&-r_2N_2^*/K_2\end{pmatrix}$. Its trace is negative, and
 > $$\det J=\frac{r_1r_2N_1^*N_2^*}{K_1K_2}\,\big(1-\alpha_{12}\alpha_{21}\big).$$
-> The point is stable ($\det>0$, $\mathrm{tr}<0$) **iff $\alpha_{12}\alpha_{21}<1$**, the geometric mean of the interspecific effects must be weaker than the intraspecific effect (see [[Fixed Points and Linear Stability]] for the 2-D criterion). This test only applies when the interior point exists, with both $N_i^*>0$. With $\alpha_{12}\alpha_{21}<1$ but, say, $\alpha_{21}K_1>K_2$, the formula gives $N_2^*<0$: there is no coexistence point, and species 1 wins. So the full coexistence condition is the pair of invasion tests in the table, not $\alpha_{12}\alpha_{21}<1$ alone. For panel C the eigenvalues are $-0.50$ and $-0.107$ (a relaxation time of about 9 time units for the slower one); for panel D, $\alpha_{12}\alpha_{21}=2.25>1$ and the eigenvalues are $+0.07$ and $-0.50$ (a saddle).
+> The point is stable ($\det>0$, $\mathrm{tr}<0$) **iff $\alpha_{12}\alpha_{21}<1$**, the geometric mean of the interspecific effects must be weaker than the intraspecific effect (see [[Fixed Points and Linear Stability]] for the 2-D criterion).
+>
+> **2.** This test only applies when the interior point exists, with both $N_i^*>0$.
+>
+> **3.** With $\alpha_{12}\alpha_{21}<1$ but, say, $\alpha_{21}K_1>K_2$, the formula gives $N_2^*<0$: there is no coexistence point, and species 1 wins.
+>
+> **4.** So the full coexistence condition is the pair of invasion tests in the table, not $\alpha_{12}\alpha_{21}<1$ alone.
+>
+> **5.** For panel C the eigenvalues are $-0.50$ and $-0.107$ (a relaxation time of about 9 time units for the slower one); for panel D, $\alpha_{12}\alpha_{21}=2.25>1$ and the eigenvalues are $+0.07$ and $-0.50$ (a saddle).
 
 > [!key] Main message (slide 12)
 > "**In 3 out of 4 conditions the model predicts that one species would drive another to extinction.** As noted earlier, this result agrees well with at least some experiments [Gause, Tilman, Park]. What about real life? Ans: **it is complicated…**" Only when *each species limits itself more than it limits the other* does the model allow coexistence.
@@ -300,7 +312,7 @@ Slide 30 reproduces the table of **Thomas Park (1954, 1962)**: *Tribolium confus
 9. **Exam-style.** "In three out of four regions the Lotka-Volterra competition model predicts exclusion, yet many similar species coexist. Resolve this." Outline an answer with two mechanisms and one experiment each.
 10. **Discussion.** A conservation agency proposes to feed an endangered native fish more food to help it against an invader sharing its single limiting food. Use the $R^*$ rule to say whether this should work.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. (i) It is **non-trophic** (neither eats the other); (ii) it **reduces the growth rate or equilibrium number** of at least one population, because they share a limiting resource. Predation is a *trophic* interaction (one species consumes the other, EE05). Intraspecific example: competition for mates (males of one species for females).
 > 2. (a) $R^*_X=0.2\times3/(1.0-0.2)=0.75$; $R^*_Y=0.2\times0.5/(0.5-0.2)=0.333$. (b) **Y wins** (lower $R^*$). (c) At $R=20$: $f_X=1.0\times20/23=0.870$; $f_Y=0.5\times20/20.5=0.488$, so X grows faster. (d) X is quick when food is abundant but needs more food just to break even; Y can maintain itself on less, so as the shared resource is drawn down, only Y still grows, and it excludes X.
 > 3. (a) Species 1: $N_1$-intercept $K_1=120$, $N_2$-intercept $K_1/\alpha_{12}=200$. Species 2: $N_2$-intercept $K_2=90$, $N_1$-intercept $K_2/\alpha_{21}=180$. (b) $\alpha_{12}<K_1/K_2=1.33$ ✓ and $\alpha_{21}<K_2/K_1=0.75$ ✓ ($\alpha_{12}\alpha_{21}=0.30<1$): **stable coexistence**. (c) $N_1^*=(120-0.6\times90)/(1-0.30)=66/0.7=94.3$; $N_2^*=(90-0.5\times120)/0.7=30/0.7=42.9$.

@@ -95,12 +95,13 @@ $E_1,E_2,E_3=E_1,\,4E_1,\,9E_1$: the levels spread as $n^2$ and the **lowest ene
 > [!intuition] Count the nodes
 > The $n$th state has $n-1$ interior nodes. More nodes means more curvature, more kinetic energy. The ground state has none but still has energy: a wave cannot be perfectly flat *and* vanish at the walls ([[Zero-Point Energy]]).
 
-**Normalisation.** $\int_0^a|\psi_n|^2\mathrm dx=|A_n|^2\int_0^a\sin^2\frac{n\pi x}a\,\mathrm dx=|A_n|^2\,\frac a2=1$, using $\sin^2u=\tfrac12(1-\cos2u)$ and $\int_0^a\cos(2n\pi x/a)\mathrm dx=0$. So
-$$\boxed{\ A_n=\sqrt{\frac2a},\qquad\psi_n(x)=\sqrt{\frac2a}\sin\frac{n\pi x}a\ }$$
-
-**Orthonormality.** $\displaystyle\int_0^a\psi_m^*\psi_n\,\mathrm dx=\delta_{mn}$. For $m\ne n$ use $\sin A\sin B=\tfrac12[\cos(A-B)-\cos(A+B)]$: both cosines integrate to zero over $[0,a]$. Orthogonality of eigenfunctions with different eigenvalues is a general property of Hermitian operators ([[QM03 States Operators and Measurement]]); here it also lets us extract expansion coefficients $c_n=\int\psi_n^*\Psi\,\mathrm dx$.
-
-**Nodes and parity.** $\psi_n$ has $n-1$ **nodes** (interior zeros): going up one level adds one node. About the **centre** $x=a/2$, $\psi_n$ is even for odd $n$ and odd for even $n$: parity $(-1)^{n+1}$ (the lecture draws "even" and "odd" families).
+> [!derivation] Derivation · Normalisation, orthogonality, nodes and parity
+> **1.** **Normalisation.** $\int_0^a|\psi_n|^2\mathrm dx=|A_n|^2\int_0^a\sin^2\frac{n\pi x}a\,\mathrm dx=|A_n|^2\,\frac a2=1$, using $\sin^2u=\tfrac12(1-\cos2u)$ and $\int_0^a\cos(2n\pi x/a)\mathrm dx=0$. So
+> $$\boxed{\ A_n=\sqrt{\frac2a},\qquad\psi_n(x)=\sqrt{\frac2a}\sin\frac{n\pi x}a\ }$$
+>
+> **2.** **Orthonormality.** $\displaystyle\int_0^a\psi_m^*\psi_n\,\mathrm dx=\delta_{mn}$. For $m\ne n$ use $\sin A\sin B=\tfrac12[\cos(A-B)-\cos(A+B)]$: both cosines integrate to zero over $[0,a]$. Orthogonality of eigenfunctions with different eigenvalues is a general property of Hermitian operators ([[QM03 States Operators and Measurement]]); here it also lets us extract expansion coefficients $c_n=\int\psi_n^*\Psi\,\mathrm dx$.
+>
+> **3.** **Nodes and parity.** $\psi_n$ has $n-1$ **nodes** (interior zeros): going up one level adds one node. About the **centre** $x=a/2$, $\psi_n$ is even for odd $n$ and odd for even $n$: parity $(-1)^{n+1}$ (the lecture draws "even" and "odd" families).
 
 ![[fig_qm04_box.png]]
 *Figure QM4.1. A: the first four levels with $\psi_n$ drawn on each (scaled for visibility). B: $a|\psi_n|^2$ for $n=1,2,5$ against the classical uniform $1/a$ (dashed): the quantum density has zeros, but its local average tends to $1/a$ as $n$ grows. C: $\Delta x\,\Delta p/\hbar$ against $n$; the dashed line is the bound $1/2$.*
@@ -170,16 +171,27 @@ The density oscillates with period $2\pi\hbar/3E_1$; the **full** wavefunction (
 
 **Q4. If $V(x)$ is symmetric, eigenfunctions are even or odd.**
 
-> [!derivation] Parity theorem
-> Let $V(-x)=V(x)$ and $\hat H\psi=E\psi$. Replace $x\to-x$ in the TISE: $\mathrm d^2/\mathrm dx^2$ is unchanged and so is $V$, so $\psi(-x)$ solves the **same** equation with the same $E$ ($[\hat P,\hat H]=0$). Then $\psi_\pm=\psi(x)\pm\psi(-x)$ are solutions with definite parity. If the level is **non-degenerate**, $\psi(-x)=c\psi(x)$ and applying the reflection twice gives $c^2=1$, so $c=\pm1$: the eigenfunction is itself even or odd. If the level is degenerate (the free particle's $e^{\pm ikx}$) one can still **choose** parity eigenfunctions ($\cos,\sin$).
-> For the box centred at $a/2$ the eigenfunctions alternate even, odd, even, … as in §3. (Griffiths Problem 2.1, [[Griffiths - Introduction to quantum mechanics.pdf#page=39|PDF p.39]].)
+> [!derivation] Derivation · Parity theorem
+> **1.** Let $V(-x)=V(x)$ and $\hat H\psi=E\psi$. Replace $x\to-x$ in the TISE: $\mathrm d^2/\mathrm dx^2$ is unchanged and so is $V$, so $\psi(-x)$ solves the **same** equation with the same $E$ ($[\hat P,\hat H]=0$).
+>
+> **2.** Then $\psi_\pm=\psi(x)\pm\psi(-x)$ are solutions with definite parity.
+>
+> **3.** If the level is **non-degenerate**, $\psi(-x)=c\psi(x)$ and applying the reflection twice gives $c^2=1$, so $c=\pm1$: the eigenfunction is itself even or odd.
+>
+> **4.** If the level is degenerate (the free particle's $e^{\pm ikx}$) one can still **choose** parity eigenfunctions ($\cos,\sin$).
+>
+> **5.** For the box centred at $a/2$ the eigenfunctions alternate even, odd, even, … as in §3. (Griffiths Problem 2.1, [[Griffiths - Introduction to quantum mechanics.pdf#page=39|PDF p.39]].)
 
 **Q5. Energy is bounded below by the minimum of the potential.**
 
-> [!derivation] $E\ge V_{\min}$ by contradiction
-> The TISE is real, so take $\psi$ real. Suppose $E<V_{\min}$. Then wherever $\psi\ne0$,
+> [!derivation] Derivation · $E\ge V_{\min}$ by contradiction
+> **1.** The TISE is real, so take $\psi$ real.
+>
+> **2.** Suppose $E<V_{\min}$. Then wherever $\psi\ne0$,
 > $$\frac{\psi''}\psi=\frac{2m}{\hbar^2}\big(V-E\big)\ \ge\ \kappa_0^2=\frac{2m}{\hbar^2}(V_{\min}-E)>0 .$$
-> Pick $x_0$ with $\psi(x_0)>0$. **If $\psi'(x_0)\ge0$:** while $\psi>0$, $\psi''\ge\kappa_0^2\psi>0$, so $\psi'$ increases strictly, $\psi$ keeps growing, and $\psi(x)\ge\psi(x_0)\cosh\kappa_0(x-x_0)$ for $x>x_0$: it diverges. **If $\psi'(x_0)<0$:** run the same argument toward $x\to-\infty$ (there $\psi$ increases as $x$ decreases). Either way $\psi$ blows up at one end and cannot be normalised. Hence **no** normalisable eigenstate has $E<V_{\min}$. $\square$
+> Pick $x_0$ with $\psi(x_0)>0$. **If $\psi'(x_0)\ge0$:** while $\psi>0$, $\psi''\ge\kappa_0^2\psi>0$, so $\psi'$ increases strictly, $\psi$ keeps growing, and $\psi(x)\ge\psi(x_0)\cosh\kappa_0(x-x_0)$ for $x>x_0$: it diverges. **If $\psi'(x_0)<0$:** run the same argument toward $x\to-\infty$ (there $\psi$ increases as $x$ decreases). Either way $\psi$ blows up at one end and cannot be normalised.
+>
+> **3.** Hence **no** normalisable eigenstate has $E<V_{\min}$. $\square$
 > A slightly more careful version of the argument excludes $E=V_{\min}$ too, so $E>V_{\min}$ for every normalisable state (Griffiths Problem 2.2, [[Griffiths - Introduction to quantum mechanics.pdf#page=39|PDF p.39]]): the **zero-point energy** (for the box, $V_{\min}=0$ but $E_1=\pi^2\hbar^2/2ma^2>0$).
 
 > [!extra-beyond]- 🔵 Extra (beyond): a numerical check with a finite well
@@ -227,7 +239,7 @@ The density oscillates with period $2\pi\hbar/3E_1$; the **full** wavefunction (
 9. **Classical limit.** For $n=10$ compute $a|\psi_n|^2$ averaged over one wavelength. Compute $\Delta x/a$ for $n=1$ and $n\to\infty$.
 10. **Why $n=0$ is excluded.** Explain with the TISE and boundary conditions why $n=0$ is not a state and why negative $n$ is not a new state.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $E_1=\pi^2\hbar^2/2ma^2=0.376\text{ eV}\times4=1.504$ eV; $E_2=6.016$ eV; gap $3E_1=4.51$ eV, $\lambda=hc/\Delta E=275$ nm (UV). Doubling the box to 1 nm gives $E_1=0.376$ eV. Proton, $a=5$ fm: $E_1=\pi^2(\hbar c)^2/2m_pc^2a^2=\pi^2(197.3)^2/(2\times938.3\times25)=8.19$ MeV, the nuclear scale.
 > 2. $\int_0^ax^2(a-x)^2\mathrm dx=a^5/30$, so $A=\sqrt{30/a^5}$. $c_n=\sqrt{2/a}\,A\int_0^a x(a-x)\sin\frac{n\pi x}a\mathrm dx=\dfrac{4\sqrt{60}}{n^3\pi^3}$ for odd $n$ (zero for even $n$), so $|c_1|^2=960/\pi^6=0.9986$. $\langle E\rangle=\int\psi(-\tfrac{\hbar^2}{2m}\psi'')\mathrm dx=\dfrac{\hbar^2}{m}\dfrac{30}{a^5}\dfrac{a^3}6=\dfrac{5\hbar^2}{ma^2}=1.013E_1$ (slightly above $E_1$ because of the small admixture of $n=3,5,\dots$).
 > 3. $\sqrt{n^2\pi^2/12-1/2}$: $n=1$: $0.568$; $n=4$: $\sqrt{13.16-0.5}=3.56$; $n=10$: $\sqrt{82.2-0.5}=9.04$. All above $0.5$.

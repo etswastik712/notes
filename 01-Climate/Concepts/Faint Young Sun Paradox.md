@@ -14,11 +14,11 @@ tags: [subject/climate, type/concept, extra/beyond, src/web, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🔵 **extra · beyond:** entire note (standard result, not in the course)
 
+> [!observation] Observation · The puzzle
+> Stellar evolution implies the young Sun was ~30 % dimmer ($S\approx0.7\times1361$ W m⁻² 4 Gyr ago). With today's albedo and greenhouse effect Earth would have been frozen, yet there is geological evidence of liquid water by ~3.8 Ga.
+
 > [!intuition] In one picture
 > A 30 % dimmer stove should freeze the house. Yet the geological record shows liquid water, so something else (stronger greenhouse) must have been turning up the thermostat.
-
-> [!key] The puzzle
-> Stellar evolution implies the young Sun was ~30 % dimmer ($S\approx0.7\times1361$ W m⁻² 4 Gyr ago). With today's albedo and greenhouse effect Earth would have been frozen, yet there is geological evidence of liquid water by ~3.8 Ga.
 
 Estimate: $T_e\propto S^{1/4}$ gives $T_e=255\times0.7^{1/4}=233$ K and $T_s\approx233+33=266$ K (below freezing).
 

@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # FLOWobj
 
-A TopoToolbox object that derives and stores single-direction hydrological flow routing between grid cells as ordered indices.
+> [!result] Source note
+> A TopoToolbox object that derives and stores single-direction hydrological flow routing between grid cells as ordered indices.
 
 ## Links
 - needs:: [[zettel/gridobj]] — Derives hydrological flow directions from the elevation grid supplied by a GRIDobj

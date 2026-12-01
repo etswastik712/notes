@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, extra/beyond, src/own-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🔵 **extra · beyond** (Einstein 1907; the thermodynamics side is [[Heat Capacity]]).
 
+> [!definition] Definition
+> $C=\dfrac{\mathrm d\langle E\rangle}{\mathrm dT}=k_B\dfrac{x^2e^x}{(e^x-1)^2}$, $\ x=\theta_v/T$; $\ C\to k_B\big(1-\tfrac{x^2}{12}\big)$ for $x\ll1$, $\ C\approx k_Bx^2e^{-x}$ for $x\gg1$.
+
 > [!intuition] In one picture
 > A vibration that cannot absorb a quantum $\hbar\omega$ from the heat bath is frozen out; one that can contributes the full classical $k_B$.
-
-> [!key] Definition
-> $C=\dfrac{\mathrm d\langle E\rangle}{\mathrm dT}=k_B\dfrac{x^2e^x}{(e^x-1)^2}$, $\ x=\theta_v/T$; $\ C\to k_B\big(1-\tfrac{x^2}{12}\big)$ for $x\ll1$, $\ C\approx k_Bx^2e^{-x}$ for $x\gg1$.
 
 ## Values of $C/k_B$
 $x=0.1$: $0.99917$; $x=1$: $0.92067$; $x=3$: $0.49627$; $x=10$: $0.00454$. At 288 K: CO stretch $0.0026$ (frozen), CO$_2$ bend $0.426$ (partly active). Diatomic gases such as N$_2$, O$_2$ keep $C_V=\frac52R$ at room temperature for this reason.

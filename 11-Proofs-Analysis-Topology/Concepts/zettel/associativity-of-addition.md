@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Associativity of Addition
 
-Addition of natural numbers in a Peano system satisfies the associative law for any three elements.
+> [!result] Source note
+> Addition of natural numbers in a Peano system satisfies the associative law for any three elements.
 
 $$(a + b) + c = a + (b + c)$$
 

@@ -52,7 +52,7 @@ flowchart LR
 ## 1. Well-ordered sets #quiz/pa-wop
 <span class="scope-extra-book">extra · book</span> *Tao Definition 8.5.8 and Examples 8.5.9; the order vocabulary is [[PA03 Relations Equivalence and Order]]*
 
-> [!key] Definition ([[Well-Ordered Set]])
+> [!definition] Definition ([[Well-Ordered Set]])
 > A **total order** $(X,\le)$ is a **well-order** if every **non-empty** subset $S\subseteq X$ has a **least element**: some $s_0\in S$ with $s_0\le s$ for all $s\in S$. (In a total order a minimal element is least, so Tao's "minimal element" says the same.) The **well-ordering principle (WOP)** is the statement that $(\mathbb N,\le)$ is a well-order.
 
 > [!example] Examples and non-examples (all easy to check)
@@ -66,7 +66,7 @@ flowchart LR
 > | $\{\frac1n\}$ with $\ge$ ($1,\frac12,\frac13,\dots$) | **yes** | order-isomorphic to $\mathbb N$ |
 > | $\mathbb N$ with all evens first: $2<4<6<\dots<1<3<5<\dots$ | **yes** | a subset with an even has a least even, else a least odd; but $1$ has **infinitely many** predecessors, so it is not $\mathbb N$ with its usual order |
 
-> [!derivation] No infinite descending chain
+> [!derivation] Derivation · No infinite descending chain
 > If $(X,\le)$ is a well-order there is **no** infinite strictly decreasing sequence $x_1>x_2>x_3>\cdots$: the set $\{x_1,x_2,\dots\}$ would have no least element. (The converse, that a total order with no infinite descending chain is a well-order, needs a weak form of the axiom of choice.) This is why **infinite descent** works in $\mathbb N$ and fails in $\mathbb Q_{>0}$ ($1>\frac12>\frac13>\cdots$).
 
 ## 2. The three forms of induction are equivalent #quiz/pa-induction #quiz/pa-strong #quiz/pa-wop
@@ -76,10 +76,16 @@ flowchart LR
 > $$\text{PMI}\ \Longrightarrow\ \text{WOP}\ \Longrightarrow\ \text{strong induction}\ \Longrightarrow\ \text{PMI}.$$
 > The last arrow is [[PA09 Strong Induction and Recursion]] §2; WOP $\Rightarrow$ PMI directly is [[PA05 Induction and the Number Systems]] §3. Here are the other two.
 
-> [!derivation] PMI $\Rightarrow$ WOP (the "hard part", Bloch Theorem 6.2.5)
-> Suppose $S\subseteq\mathbb N$ is non-empty with **no** least element; we show $S=\varnothing$, a contradiction. Let $T=\{n\in\mathbb N:\ s>n\text{ for every }s\in S\}$. **$1\in T$:** if some $s\in S$ had $s\le1$ then $s=1$, and $1$ is the least element of $\mathbb N$ hence of $S$; contradiction. **$n\in T\Rightarrow n+1\in T$:** if some $s\in S$ had $s\le n+1$, then since $s>n$ and no natural lies strictly between $n$ and $n+1$, $s=n+1$; every $s'\in S$ satisfies $s'>n$, i.e. $s'\ge n+1=s$, so $s$ is least in $S$; contradiction. By PMI $T=\mathbb N$. But a member $s\in S\subseteq\mathbb N=T$ would satisfy $s>s$. So $S$ has no members. $\square$
+> [!derivation] Derivation · PMI $\Rightarrow$ WOP (the "hard part", Bloch Theorem 6.2.5)
+> **1.** Suppose $S\subseteq\mathbb N$ is non-empty with **no** least element; we show $S=\varnothing$, a contradiction.
+>
+> **2.** Let $T=\{n\in\mathbb N:\ s>n\text{ for every }s\in S\}$. **$1\in T$:** if some $s\in S$ had $s\le1$ then $s=1$, and $1$ is the least element of $\mathbb N$ hence of $S$; contradiction. **$n\in T\Rightarrow n+1\in T$:** if some $s\in S$ had $s\le n+1$, then since $s>n$ and no natural lies strictly between $n$ and $n+1$, $s=n+1$; every $s'\in S$ satisfies $s'>n$, i.e. $s'\ge n+1=s$, so $s$ is least in $S$; contradiction. By PMI $T=\mathbb N$.
+>
+> **3.** But a member $s\in S\subseteq\mathbb N=T$ would satisfy $s>s$.
+>
+> **4.** So $S$ has no members. $\square$
 
-> [!derivation] WOP $\Rightarrow$ strong induction
+> [!derivation] Derivation · WOP $\Rightarrow$ strong induction
 > Assume $\forall n\,[(\forall j<n\ P(j))\Rightarrow P(n)]$ and suppose $B=\{n:P(n)\text{ is false}\}\ne\varnothing$. By WOP $B$ has a least element $b$. Every $j<b$ is outside $B$, so $P(j)$ holds for all $j<b$, and the hypothesis gives $P(b)$: contradiction. $\square$
 
 > [!connection] What each hypothesis buys
@@ -117,12 +123,20 @@ flowchart LR
 > $$(x,y)<(x',y')\iff x<_Xx'\ \ \text{or}\ \ (x=x'\ \text{and}\ y<_Yy'),\qquad(x,y)\le(x',y')\iff(x,y)<(x',y')\text{ or }(x,y)=(x',y').$$
 > The elements are **ordered pairs**: by the defining property $(x,y)=(x',y')\iff x=x'\wedge y=y'$ (Kuratowski, [[Ordered Pair]]), "the first coordinate of a pair" is well defined, which is what makes this definition legitimate.
 
-> [!derivation] It is a total order if $X$ and $Y$ are
-> *Reflexive* by definition. *Antisymmetric:* suppose the two pairs are different and $(x,y)<(x',y')$ and $(x',y')<(x,y)$. The first gives $x\le x'$, the second $x'\le x$, so $x=x'$; then the first needs $y<y'$ and the second $y'<y$, which is impossible. *Transitive:* if $(x,y)<(x',y')<(x'',y'')$ then $x\le x'\le x''$; if either inequality is strict, $x<x''$; if both are equalities then $y<y'<y''$ gives $y<y''$. *Total:* compare $x,x'$; if equal compare $y,y'$.
+> [!derivation] Derivation · It is a total order if $X$ and $Y$ are
+> **1.** *Reflexive* by definition. *Antisymmetric:* suppose the two pairs are different and $(x,y)<(x',y')$ and $(x',y')<(x,y)$.
+>
+> **2.** The first gives $x\le x'$, the second $x'\le x$, so $x=x'$; then the first needs $y<y'$ and the second $y'<y$, which is impossible. *Transitive:* if $(x,y)<(x',y')<(x'',y'')$ then $x\le x'\le x''$; if either inequality is strict, $x<x''$; if both are equalities then $y<y'<y''$ gives $y<y''$. *Total:* compare $x,x'$; if equal compare $y,y'$.
 
-> [!key] Theorem (well-ordered pairs)
+> [!theorem] Theorem (well-ordered pairs)
 > **If $X$ and $Y$ are well-ordered, then $X\times Y$ with the lexicographic order is well-ordered.**
-> *Proof.* Let $S\subseteq X\times Y$ be non-empty. The set $X_S=\{x:\exists y\ (x,y)\in S\}\subseteq X$ is non-empty, so it has a least element $x_0$. The set $Y_S=\{y:(x_0,y)\in S\}\subseteq Y$ is non-empty, so it has a least element $y_0$. Then $(x_0,y_0)\in S$ is the least element of $S$: for $(x,y)\in S$ we have $x\in X_S$, so $x_0\le x$; if $x_0<x$ then $(x_0,y_0)<(x,y)$, and if $x=x_0$ then $y\in Y_S$ so $y_0\le y$. $\square$
+
+> [!proof] Proof · Theorem (well-ordered pairs)
+> **1.** Let $S\subseteq X\times Y$ be non-empty. The set $X_S=\{x:\exists y\ (x,y)\in S\}\subseteq X$ is non-empty, so it has a least element $x_0$.
+>
+> **2.** The set $Y_S=\{y:(x_0,y)\in S\}\subseteq Y$ is non-empty, so it has a least element $y_0$.
+>
+> **3.** Then $(x_0,y_0)\in S$ is the least element of $S$: for $(x,y)\in S$ we have $x\in X_S$, so $x_0\le x$; if $x_0<x$ then $(x_0,y_0)<(x,y)$, and if $x=x_0$ then $y\in Y_S$ so $y_0\le y$. $\square$
 > By induction on $k$, the lexicographic order on $X^k$ ("words of fixed length $k$") is a well-order.
 
 > [!example] Which orders on $\mathbb N\times\mathbb N$ and relatives are well-orders? (🔵)
@@ -201,7 +215,7 @@ flowchart LR
 9. **Cantor's pairing.** For the graded order ($a+b$, then $a$) on $\mathbb N\times\mathbb N$, show the position of $(a,b)$ is $\frac{(a+b-1)(a+b-2)}2+a$.
 10. **Bounded below.** Use WOP to prove that every non-empty set of integers bounded below has a least element.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. Suppose $n\ge2$ and let $d$ be the least divisor of $n$ with $d>1$ (the set $\{d\in\mathbb N:d>1,\ d\mid n\}$ contains $n$, so it is non-empty). If $d$ were not prime, $d=ef$ with $1<e<d$, then $e\mid n$ and $e>1$ is a smaller divisor: contradiction. So $d$ is a prime divisor.
 > 2. $S=\{-23-5q\ge0\}=\{2,7,12,\dots\}$ (take $q=-5,-6,\dots$); least element $r=2$, $q=-5$: $-23=5\cdot(-5)+2$.
 > 3. Euclid: $1071=2\cdot462+147$, $462=3\cdot147+21$, so $21=462-3\cdot147=462-3(1071-2\cdot462)=7\cdot462-3\cdot1071$, i.e. $x=-3$, $y=7$. Every value $1071x+462y$ is a multiple of $\gcd=21$ (both numbers are), so $21$ is the least positive one.
@@ -256,7 +270,7 @@ flowchart LR
 
 > [!question] Q6 · Choosing a least denominator. Use the fact that every nonempty subset of $\mathbb N$ has a least element to prove that no rational number has square 2 (you may use: if $n^2$ is even, $n$ is even).
 
-> [!example]- Solution (as on the sheet)
+> [!solution]- Solution (as on the sheet)
 > Suppose some rational has square 2. Then $D=\{q\in\mathbb N:\exists p\in\mathbb Z,\ p^2=2q^2\}$ is nonempty; let $q$ be its **least element** and $p$ a matching integer. $p^2=2q^2$ is even, so $p=2u$; then $q^2=2u^2$, so $q$ is even, $q=2v$ with $v\in\mathbb N$; then $u^2=2v^2$, so $v\in D$ with $v=q/2<q$: **contradicts minimality**. **The sheet's marking note:** "the contradiction must use a smaller positive denominator. A proof that only assumes a fraction is in lowest terms does not explicitly use the principle requested here." (Compare the other WOP proof in [[PA05 Induction and the Number Systems]], via $\sqrt2=(2q-p)/(p-q)$.)
 
 **Q4** (ordinary induction, $1\cdot2+\dots+n(n+1)=\frac{n(n+1)(n+2)}3$) is [[PA08 Mathematical Induction]] Practice 4; the sheet's step: $\frac{k(k+1)(k+2)}3+(k+1)(k+2)=\frac{(k+1)(k+2)(k+3)}3$. **Q5** (every $n\ge12$ is $4x+5y$, and 11 is not) is the postage example of [[PA09 Strong Induction and Recursion]] §2; the sheet adds *why four base cases*: "this step increases a known value by 4: they start the four possible remainders upon division by 4", and for 11: $y\in\{0,1,2\}$ leaves $4x=11,6,1$, none divisible by 4. Q1–Q3: [[PA04 Functions and Cardinality]].

@@ -71,6 +71,17 @@ Pre-industrial $1/B\approx170$ (re-implementation: 170.8): for each CO₂ molecu
 ### 2.5 The app
 Presets along the top; **What goes in** (*Our emissions*: the carbon that went into air or sea each year 1750–2024, then today's 8.8 GtC yr⁻¹ until *Emissions stop in*; *One pulse* into a pre-industrial world); **Ocean** (chemistry on/off, the two exchange times); **Show** (time span, *Keep this run*); four charts: CO₂ with Mauna Loa dots, where the added carbon is, ocean uptake with the GCB dots, surface pH.
 
+> [!example] Worked example · Why a large deep box responds slowly
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> Take two well-mixed boxes with volumes $V_s,V_d$ exchanging equal water fluxes $Q$ in opposite directions. Track a passive dissolved tracer.
+>
+> **1.** Concentration obeys $V_s\dot c_s=Q(c_d-c_s)$ and $V_d\dot c_d=Q(c_s-c_d)$. Adding cancels the exchanges and conserves tracer inventory.
+>
+> **2.** For the same instantaneous concentration contrast, $|\dot c_d/\dot c_s|=V_s/V_d$. If the deep box is fifty times larger, its concentration changes one-fiftieth as fast.
+>
+> **3.** When both concentrations agree the net tracer transfer vanishes despite ongoing water exchange. Carbon chemistry and biological export add terms to the fuller model.
+
 ## 3. Testing the model against the past
 <span class="scope-taught">taught</span> *handout Part 3*
 

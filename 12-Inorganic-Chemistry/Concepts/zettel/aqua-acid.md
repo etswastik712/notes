@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Aqua Acid
 
-A class of Brønsted acid where the acidic proton resides directly on a coordinated water molecule attached to a central metal ion. Its strength increases with higher positive charge, smaller ionic radius, and increasing covalency from enhanced orbital overlap.
+> [!result] Source note
+> A class of Brønsted acid where the acidic proton resides directly on a coordinated water molecule attached to a central metal ion. Its strength increases with higher positive charge, smaller ionic radius, and increasing covalency from enhanced orbital overlap.
 
 $$[\text{Fe}(\text{H}_2\text{O})_6]^{3+} + \text{H}_2\text{O} \rightarrow [\text{Fe}(\text{OH}_2)_5(\text{OH})]^{2+} + \text{H}_3\text{O}^+$$
 

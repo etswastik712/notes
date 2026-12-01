@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, extra/book, src/slides, src/paper,
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the model and the result: 22 of 24 insect populations showed monotonic damping (Hassell, Lawton and May 1976) ([[04_PopDyn_Chaos_18Aug_2026.pdf#page=28|slide 28]])
 
+> [!definition] Definition
+> $$N_{t+1}=\lambda N_t\,(1+aN_t)^{-\beta}.$$ $\lambda$ is the growth parameter; $a,\beta$ set the density-dependent feedback ($\beta=1$ is the Beverton-Holt form). Equilibrium $N^*=(\lambda^{1/\beta}-1)/a$; slope there $f'(N^*)=1-\beta(1-\lambda^{-1/\beta})$.
+
 > [!intuition] In one picture
 > A flexible curve for density dependence with two knobs, so it can be fitted to real data to see whether real populations cycle or settle.
-
-> [!key] Definition
-> $$N_{t+1}=\lambda N_t\,(1+aN_t)^{-\beta}.$$ $\lambda$ is the growth parameter; $a,\beta$ set the density-dependent feedback ($\beta=1$ is the Beverton-Holt form). Equilibrium $N^*=(\lambda^{1/\beta}-1)/a$; slope there $f'(N^*)=1-\beta(1-\lambda^{-1/\beta})$.
 
 ## Properties and limits
 $N_{t+1}=\lambda N_t(1+aN_t)^{-\beta}$. Fixed point $1+aN^*=\lambda^{1/\beta}$, $N^*=(\lambda^{1/\beta}-1)/a$; slope $f'(N^*)=1-\beta\,(1-\lambda^{-1/\beta})$. Special cases: $\beta=1$ is **Beverton-Holt** (never oscillates); letting $\beta\to\infty$ with $a\beta=c$ fixed gives $(1+cN/\beta)^{-\beta}\to e^{-cN}$, the **Ricker** model. So $\beta$ is a knob for *how abruptly* density dependence bites ("scramble" for large $\beta$, "contest" for small).

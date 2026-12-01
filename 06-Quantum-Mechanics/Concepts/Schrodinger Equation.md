@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, taught, src/lecture-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[PH2113_Lecture8_Uncertainty_Wavefunctions_Schrodinger (1).pdf#page=5|L8 §6–10]], [[PH2113_Lecture6-7.pdf#page=4|L7 §8–12]].
 
+> [!definition] Definition
+> $i\hbar\,\dfrac{\partial\psi}{\partial t}=-\dfrac{\hbar^2}{2m}\dfrac{\partial^2\psi}{\partial x^2}+V(x,t)\,\psi=\hat H\psi$, a **postulate** of non-relativistic quantum mechanics (in 3-D, $\partial_x^2\to\nabla^2$). Its form is motivated by $E\to i\hbar\partial_t$, $p\to-i\hbar\partial_x$ in $E=p^2/2m+V$.
+
 > [!intuition] In one picture
 > The law of motion of the wavefunction: it rotates in phase at a rate set by the energy, so it never decays, only evolves.
-
-> [!key] Definition
-> $i\hbar\,\dfrac{\partial\psi}{\partial t}=-\dfrac{\hbar^2}{2m}\dfrac{\partial^2\psi}{\partial x^2}+V(x,t)\,\psi=\hat H\psi$, a **postulate** of non-relativistic quantum mechanics (in 3-D, $\partial_x^2\to\nabla^2$). Its form is motivated by $E\to i\hbar\partial_t$, $p\to-i\hbar\partial_x$ in $E=p^2/2m+V$.
 
 ## What it does
 Given $\psi(x,0)$ it fixes $\psi(x,t)$. It is **linear** (superpositions solve it) and, for real $V$, **unitary**: probability is conserved ([[Probability Current]]). The $i$ makes $\psi$ oscillate rather than diffuse.

@@ -15,11 +15,11 @@ tags: [subject/climate, type/concept, taught, src/neena, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** Neena Lecture 23, p. 4 (2025).
 
+> [!definition] Definition
+> Zonal overturning circulation of the equatorial Pacific (Bjerknes 1960) driven by the east–west SST/pressure gradient; reinforces the surface easterlies; weakens in El Niño and strengthens in La Niña. Strength measured by the Southern Oscillation Index.
+
 > [!intuition] In one picture
 > Air rises over the warm western Pacific and sinks over the cool east, closed by surface easterlies and upper westerlies.
-
-> [!key] Definition
-> Zonal overturning circulation of the equatorial Pacific (Bjerknes 1960) driven by the east–west SST/pressure gradient; reinforces the surface easterlies; weakens in El Niño and strengthens in La Niña. Strength measured by the Southern Oscillation Index.
 
 A 0.5 m sea-level slope is held by ≈0.05 N m⁻² of wind stress (my check).
 

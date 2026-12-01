@@ -52,17 +52,18 @@ flowchart LR
 ## 1. What is radiation? The three zones (Griffiths §11.1.1, Jackson §9.1)
 <span class="scope-taught">taught</span>
 
-When charges accelerate their fields can transport energy irreversibly out to infinity: **radiation** (Griffiths uses the word in this restricted sense; in everyday language it covers any field with a non-zero Poynting vector). Take the source localised near the origin and a gigantic sphere of radius $r$. The power through it is (11.1)
-
-$$P(r,t)=\oint\mathbf S\cdot d\mathbf a=\frac1{\mu_0}\oint(\mathbf E\times\mathbf B)\cdot d\mathbf a,$$
-
-and since the news travels at $c$ the energy crossing the sphere at time $t$ left the source at $t_0=t-r/c$, so (11.2)
-
-$$P_{\rm rad}(t_0)=\lim_{r\to\infty}P\!\left(r,\,t_0+\frac rc\right)$$
-
-with $t_0$ held fixed. The area is $4\pi r^2$, so **radiation requires $S$ to fall no faster than $1/r^2$**. Static fields (Coulomb, Biot-Savart) fall as $1/r^2$ or faster, $S\sim1/r^4$, and so static sources do not radiate. Jefimenko's equations (ED09 §3) show that time-dependent fields include terms containing $\dot\rho$ and $\dot{\mathbf J}$ that fall as $1/r$; these are the radiation terms. The study of radiation is picking out the parts of $\mathbf E$ and $\mathbf B$ that go as $1/r$, building the $1/r^2$ part of $S$, integrating over a large sphere and letting $r\to\infty$.
-
-**The three zones (Jackson §9.1).** A source oscillating as $e^{-i\omega t}$ has (Lorenz gauge) $\mathbf A(\mathbf x)=\frac{\mu_0}{4\pi}\int\mathbf J(\mathbf x')\frac{e^{ik|\mathbf x-\mathbf x'|}}{|\mathbf x-\mathbf x'|}d^3x'$ (9.3), $\mathbf H=\frac1{\mu_0}\nabla\times\mathbf A$ (9.4) and, outside the source, $\mathbf E=\frac{iZ_0}k\nabla\times\mathbf H$ (9.5), where $k=\omega/c$ and $Z_0=\sqrt{\mu_0/\epsilon_0}$ is the impedance of free space. If the source has size $d\ll\lambda=2\pi c/\omega$ there are three regions:
+> [!derivation] Derivation · What is radiation? The three zones (Griffiths §11.1.1, Jackson §9.1)
+> **1.** When charges accelerate their fields can transport energy irreversibly out to infinity: **radiation** (Griffiths uses the word in this restricted sense; in everyday language it covers any field with a non-zero Poynting vector). Take the source localised near the origin and a gigantic sphere of radius $r$. The power through it is (11.1)
+>
+> $$P(r,t)=\oint\mathbf S\cdot d\mathbf a=\frac1{\mu_0}\oint(\mathbf E\times\mathbf B)\cdot d\mathbf a,$$
+>
+> **2.** and since the news travels at $c$ the energy crossing the sphere at time $t$ left the source at $t_0=t-r/c$, so (11.2)
+>
+> $$P_{\rm rad}(t_0)=\lim_{r\to\infty}P\!\left(r,\,t_0+\frac rc\right)$$
+>
+> with $t_0$ held fixed. The area is $4\pi r^2$, so **radiation requires $S$ to fall no faster than $1/r^2$**. Static fields (Coulomb, Biot-Savart) fall as $1/r^2$ or faster, $S\sim1/r^4$, and so static sources do not radiate. Jefimenko's equations (ED09 §3) show that time-dependent fields include terms containing $\dot\rho$ and $\dot{\mathbf J}$ that fall as $1/r$; these are the radiation terms. The study of radiation is picking out the parts of $\mathbf E$ and $\mathbf B$ that go as $1/r$, building the $1/r^2$ part of $S$, integrating over a large sphere and letting $r\to\infty$.
+>
+> **3.** **The three zones (Jackson §9.1).** A source oscillating as $e^{-i\omega t}$ has (Lorenz gauge) $\mathbf A(\mathbf x)=\frac{\mu_0}{4\pi}\int\mathbf J(\mathbf x')\frac{e^{ik|\mathbf x-\mathbf x'|}}{|\mathbf x-\mathbf x'|}d^3x'$ (9.3), $\mathbf H=\frac1{\mu_0}\nabla\times\mathbf A$ (9.4) and, outside the source, $\mathbf E=\frac{iZ_0}k\nabla\times\mathbf H$ (9.5), where $k=\omega/c$ and $Z_0=\sqrt{\mu_0/\epsilon_0}$ is the impedance of free space. If the source has size $d\ll\lambda=2\pi c/\omega$ there are three regions:
 
 | zone | condition | character |
 |---|---|---|
@@ -99,20 +100,21 @@ $$\langle\mathbf S\rangle=\frac{\mu_0p_0^2\omega^4}{32\pi^2c}\frac{\sin^2\theta}
 **There is no radiation along the axis of the dipole** ($\sin\theta=0$): the intensity profile is a donut with its maximum in the equatorial plane (Fig. ED10.1 A), and the power goes as $\omega^4$.
 
 ### 2.2 Jackson's construction
-Jackson keeps only the first term of (9.9), $\mathbf A(\mathbf x)=\frac{\mu_0}{4\pi}\frac{e^{ikr}}r\int\mathbf J(\mathbf x')d^3x'$ (9.13), "valid everywhere outside the source, not just in the far zone", and uses the continuity equation $i\omega\rho=\nabla\cdot\mathbf J$ (9.15) to integrate by parts: $\int\mathbf J\,d^3x'=-\int\mathbf x'(\nabla'\cdot\mathbf J)d^3x'=-i\omega\int\mathbf x'\rho\,d^3x'$ (9.14), so
-
-$$\mathbf A=-\frac{i\mu_0\omega}{4\pi}\mathbf p\,\frac{e^{ikr}}r,\qquad\mathbf p=\int\mathbf x'\rho(\mathbf x')\,d^3x'\ \ (9.16),(9.17).$$
-
-The complete fields, at **every** distance, are (9.18)
-
-$$\mathbf H=\frac{ck^2}{4\pi}(\hat{\mathbf n}\times\mathbf p)\frac{e^{ikr}}r\left(1-\frac1{ikr}\right),$$
-$$\mathbf E=\frac1{4\pi\epsilon_0}\left\{k^2(\hat{\mathbf n}\times\mathbf p)\times\hat{\mathbf n}\frac{e^{ikr}}r+[3\hat{\mathbf n}(\hat{\mathbf n}\cdot\mathbf p)-\mathbf p]\left(\frac1{r^3}-\frac{ik}{r^2}\right)e^{ikr}\right\}.$$
-
-$\mathbf H$ is transverse to $\hat{\mathbf n}$ at all distances; $\mathbf E$ has components parallel and perpendicular to $\hat{\mathbf n}$. In the **radiation zone** (9.19), $\mathbf H=\frac{ck^2}{4\pi}(\hat{\mathbf n}\times\mathbf p)\frac{e^{ikr}}r$, $\mathbf E=Z_0\mathbf H\times\hat{\mathbf n}$; in the **near zone** (9.20), $\mathbf H=\frac{i\omega}{4\pi}(\hat{\mathbf n}\times\mathbf p)\frac1{r^2}$ and $\mathbf E=\frac1{4\pi\epsilon_0}[3\hat{\mathbf n}(\hat{\mathbf n}\cdot\mathbf p)-\mathbf p]\frac1{r^3}$: apart from its oscillation, the static dipole field, with $Z_0H$ smaller than $E$ by a factor $kr$, so near fields are essentially electric. The time-averaged power per solid angle is $\frac{dP}{d\Omega}=\frac12{\rm Re}[r^2\hat{\mathbf n}\cdot\mathbf E\times\mathbf H^*]$ (9.21):
-
-$$\frac{dP}{d\Omega}=\frac{c^2Z_0}{32\pi^2}k^4\left|(\hat{\mathbf n}\times\mathbf p)\times\hat{\mathbf n}\right|^2\ \ (9.22)\ \to\ \frac{c^2Z_0}{32\pi^2}k^4|\mathbf p|^2\sin^2\theta\ \ (9.23),\qquad P=\frac{c^2Z_0k^4}{12\pi}|\mathbf p|^2\ \ (9.24),$$
-
-where the vector inside the absolute value gives the **polarisation** and $P$ is independent of the relative phases of the components of $\mathbf p$. Since $c^2Z_0k^4=c^2(\mu_0c)\omega^4/c^4=\mu_0\omega^4/c$, (9.24) is exactly Griffiths' (11.22) with $|\mathbf p|=p_0$ the amplitude.
+> [!derivation] Derivation · Jackson's construction
+> **1.** Jackson keeps only the first term of (9.9), $\mathbf A(\mathbf x)=\frac{\mu_0}{4\pi}\frac{e^{ikr}}r\int\mathbf J(\mathbf x')d^3x'$ (9.13), "valid everywhere outside the source, not just in the far zone", and uses the continuity equation $i\omega\rho=\nabla\cdot\mathbf J$ (9.15) to integrate by parts: $\int\mathbf J\,d^3x'=-\int\mathbf x'(\nabla'\cdot\mathbf J)d^3x'=-i\omega\int\mathbf x'\rho\,d^3x'$ (9.14), so
+>
+> $$\mathbf A=-\frac{i\mu_0\omega}{4\pi}\mathbf p\,\frac{e^{ikr}}r,\qquad\mathbf p=\int\mathbf x'\rho(\mathbf x')\,d^3x'\ \ (9.16),(9.17).$$
+>
+> **2.** The complete fields, at **every** distance, are (9.18)
+>
+> $$\mathbf H=\frac{ck^2}{4\pi}(\hat{\mathbf n}\times\mathbf p)\frac{e^{ikr}}r\left(1-\frac1{ikr}\right),$$
+> $$\mathbf E=\frac1{4\pi\epsilon_0}\left\{k^2(\hat{\mathbf n}\times\mathbf p)\times\hat{\mathbf n}\frac{e^{ikr}}r+[3\hat{\mathbf n}(\hat{\mathbf n}\cdot\mathbf p)-\mathbf p]\left(\frac1{r^3}-\frac{ik}{r^2}\right)e^{ikr}\right\}.$$
+>
+> **3.** $\mathbf H$ is transverse to $\hat{\mathbf n}$ at all distances; $\mathbf E$ has components parallel and perpendicular to $\hat{\mathbf n}$. In the **radiation zone** (9.19), $\mathbf H=\frac{ck^2}{4\pi}(\hat{\mathbf n}\times\mathbf p)\frac{e^{ikr}}r$, $\mathbf E=Z_0\mathbf H\times\hat{\mathbf n}$; in the **near zone** (9.20), $\mathbf H=\frac{i\omega}{4\pi}(\hat{\mathbf n}\times\mathbf p)\frac1{r^2}$ and $\mathbf E=\frac1{4\pi\epsilon_0}[3\hat{\mathbf n}(\hat{\mathbf n}\cdot\mathbf p)-\mathbf p]\frac1{r^3}$: apart from its oscillation, the static dipole field, with $Z_0H$ smaller than $E$ by a factor $kr$, so near fields are essentially electric. The time-averaged power per solid angle is $\frac{dP}{d\Omega}=\frac12{\rm Re}[r^2\hat{\mathbf n}\cdot\mathbf E\times\mathbf H^*]$ (9.21):
+>
+> $$\frac{dP}{d\Omega}=\frac{c^2Z_0}{32\pi^2}k^4\left|(\hat{\mathbf n}\times\mathbf p)\times\hat{\mathbf n}\right|^2\ \ (9.22)\ \to\ \frac{c^2Z_0}{32\pi^2}k^4|\mathbf p|^2\sin^2\theta\ \ (9.23),\qquad P=\frac{c^2Z_0k^4}{12\pi}|\mathbf p|^2\ \ (9.24),$$
+>
+> where the vector inside the absolute value gives the **polarisation** and $P$ is independent of the relative phases of the components of $\mathbf p$. Since $c^2Z_0k^4=c^2(\mu_0c)\omega^4/c^4=\mu_0\omega^4/c$, (9.24) is exactly Griffiths' (11.22) with $|\mathbf p|=p_0$ the amplitude.
 
 > [!example] Worked example 1: how good is "the radiation zone"? (🔵 exact check of Griffiths' approximations)
 > Griffiths' result (11.18) rests on three approximations. To test them I take a **finite** oscillating dipole (charges $\pm q_0\cos\omega t$ at $z=\pm d/2$, $d=0.02\lambda$, joined by a wire carrying $-q_0\omega\sin\omega t$), compute the *exact* retarded potentials (11.5) and $\mathbf A$ by quadrature along the wire, form $-\nabla V-\partial_t\mathbf A$ by central differences, and compare $E_\theta$ at $\theta=60^\circ$ with (11.18) over 8 phases of the cycle (`ed10_numbers.py` §1, units $\mu_0/4\pi=1/4\pi\epsilon_0=c=1$). The largest discrepancy relative to the amplitude is
@@ -135,7 +137,8 @@ where the vector inside the absolute value gives the **polarisation** and $P$ is
 ### 2.3 Radiation resistance (Griffiths Problem 11.3, Jackson §9.2)
 <span class="scope-extra-book">extra · book</span>
 
-The **radiation resistance** is the resistance that would dissipate the same average power as the dipole radiates. Griffiths' dipole carries the **uniform** current $I_0=q_0\omega$ along the wire, so $P=\frac12I_0^2R$ with (11.22) gives $R=\frac{\mu_0d^2\omega^2}{6\pi c}=\frac{Z_0(kd)^2}{6\pi}=790\,(d/\lambda)^2\ \Omega$ (the value stated in Problem 11.3). Jackson's **short centre-fed antenna** of length $d\ll\lambda$ carries a current falling linearly from $I_0$ at the gap to zero at the ends (9.25), so the charge per unit length is constant on each arm, $\rho'(z)=\pm2iI_0/\omega d$ (9.26), the dipole moment is $p=-iI_0d/2\omega$ (9.27) (**half** that of the uniform-current dipole), and
+> [!definition] Definition
+> The **radiation resistance** is the resistance that would dissipate the same average power as the dipole radiates. Griffiths' dipole carries the **uniform** current $I_0=q_0\omega$ along the wire, so $P=\frac12I_0^2R$ with (11.22) gives $R=\frac{\mu_0d^2\omega^2}{6\pi c}=\frac{Z_0(kd)^2}{6\pi}=790\,(d/\lambda)^2\ \Omega$ (the value stated in Problem 11.3). Jackson's **short centre-fed antenna** of length $d\ll\lambda$ carries a current falling linearly from $I_0$ at the gap to zero at the ends (9.25), so the charge per unit length is constant on each arm, $\rho'(z)=\pm2iI_0/\omega d$ (9.26), the dipole moment is $p=-iI_0d/2\omega$ (9.27) (**half** that of the uniform-current dipole), and
 
 $$\frac{dP}{d\Omega}=\frac{Z_0I_0^2}{128\pi^2}(kd)^2\sin^2\theta\ \ (9.28),\qquad P=\frac{Z_0I_0^2}{48\pi}(kd)^2\ \ (9.29),$$
 

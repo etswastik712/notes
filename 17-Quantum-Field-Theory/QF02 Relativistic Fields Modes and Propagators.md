@@ -29,6 +29,12 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 > - Derive the normal-mode dynamics and solve a forced oscillator with a retarded kernel.
 > - Distinguish the group velocity of a packet from the phase velocity of a crest.
 
+> [!definition] Definition · Real scalar and source
+> A scalar assigns one real number to an event independent of which inertial frame labels it. A source $J$ prescribes an external drive. A Green function is the response of a linear equation to a unit impulse.
+
+> [!model] Model · Free relativistic field
+> Choose a local action quadratic in the field and its first derivatives, invariant under Lorentz transformations when the source transforms with the field. A positive mass squared gives stable oscillations about zero.
+
 ## The relativistic scalar
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder §2.2–2.4; Schwartz ch. 3; Avtar Fourier transforms and Green functions*
@@ -50,10 +56,17 @@ The canonical energy density for $J=0$ is $\frac12(\dot\phi^2+|\nabla\phi|^2+m^2
 
 ### Build the invariant one algebraic step at a time
 
-For a boost of speed $\beta$ along $x$, the derivatives in the new coordinates are $\partial_{t'}=\gamma(\partial_t+\beta\partial_x)$ and $\partial_{x'}=\gamma(\partial_x+\beta\partial_t)$ acting on the transformed scalar. The inverse transformation gives the plus signs. Squaring and subtracting cancels the mixed derivatives and uses $\gamma^2(1-\beta^2)=1$. Transverse derivatives are unchanged. Hence $\Box' \phi'(x')=\Box\phi(x)$ and the mass term already transforms as a scalar. A term with $\partial_t^2$ alone would not survive this check.
+> [!derivation] Derivation
+> **1.** For a boost of speed $\beta$ along $x$, the derivatives in the new coordinates are $\partial_{t'}=\gamma(\partial_t+\beta\partial_x)$ and $\partial_{x'}=\gamma(\partial_x+\beta\partial_t)$ acting on the transformed scalar.
+>
+> **2.** The inverse transformation gives the plus signs. Squaring and subtracting cancels the mixed derivatives and uses $\gamma^2(1-\beta^2)=1$. Transverse derivatives are unchanged.
+>
+> **3.** Hence $\Box' \phi'(x')=\Box\phi(x)$ and the mass term already transforms as a scalar. A term with $\partial_t^2$ alone would not survive this check.
 
-> [!derivation] Work out dimensions before naming the constants
-> An inverse coordinate has dimension of energy when $\hbar=c=1$, so $[d^4x]=-4$. Unitless $S/\hbar$ fixes $[\mathcal L]=4$. The kinetic density gives $2+2[\phi]=4$. The mass term then gives $[m]=1$ and the source term $[J]=3$. A coefficient multiplying $\phi^4$ has mass dimension zero in four dimensions. In SI units a particle mass in the dispersion appears as $mc^2$, and $\omega^2=c^2k^2+(mc^2/\hbar)^2$ in frequency units.
+> [!derivation] Derivation · Work out dimensions before naming the constants
+> **1.** An inverse coordinate has dimension of energy when $\hbar=c=1$, so $[d^4x]=-4$. Unitless $S/\hbar$ fixes $[\mathcal L]=4$.
+>
+> **2.** The kinetic density gives $2+2[\phi]=4$. The mass term then gives $[m]=1$ and the source term $[J]=3$. A coefficient multiplying $\phi^4$ has mass dimension zero in four dimensions. In SI units a particle mass in the dispersion appears as $mc^2$, and $\omega^2=c^2k^2+(mc^2/\hbar)^2$ in frequency units.
 
 > [!intuition] The gap is a uniform oscillator's frequency
 > Put the whole scalar field at the same displaced value. There are no gradients to pull neighbouring regions against each other. For $m>0$ there is still restoring acceleration $-m^2\phi$. For $m=0$ a constant field can sit still at any value in this free model.
@@ -62,14 +75,19 @@ For a boost of speed $\beta$ along $x$, the derivatives in the new coordinates a
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder §2.2–2.4; Schwartz ch. 3; Avtar Fourier transforms and Green functions*
 
-With spatial transform $\phi(t,\mathbf x)=\int d^3k\,(2\pi)^{-3}\tilde\phi_{\mathbf k}(t)e^{i\mathbf k\cdot\mathbf x}$, the Laplacian multiplies by $-|\mathbf k|^2$. Consequently
-$$
-\ddot{\tilde\phi}_{\mathbf k}+\omega_k^2\tilde\phi_{\mathbf k}=\tilde J_{\mathbf k},
-\qquad \omega_k=\sqrt{k^2+m^2}.
-$$
-Reality imposes $\tilde\phi_{-\mathbf k}=\tilde\phi_{\mathbf k}^*$. In a finite periodic box the independent real cosine and sine amplitudes make the oscillator count transparent. The free solution for each mode is its initial amplitude times $\cos\omega_k t$ plus its initial velocity times $\sin\omega_k t/\omega_k$. On the massless zero mode use the limit $\sin\omega t/\omega\to t$.
-
-A narrow packet moves approximately at $d\omega/dk=k/\omega$. A crest of a plane wave follows $\omega/k$. The phase speed can exceed one for $m\ne0$, while the group speed is less than one and the principal part $\Box$ sets the signal cone.
+> [!derivation] Derivation
+> **1.** With spatial transform $\phi(t,\mathbf x)=\int d^3k\,(2\pi)^{-3}\tilde\phi_{\mathbf k}(t)e^{i\mathbf k\cdot\mathbf x}$, the Laplacian multiplies by $-|\mathbf k|^2$. Consequently
+> $$
+> \ddot{\tilde\phi}_{\mathbf k}+\omega_k^2\tilde\phi_{\mathbf k}=\tilde J_{\mathbf k},
+> \qquad \omega_k=\sqrt{k^2+m^2}.
+> $$
+> Reality imposes $\tilde\phi_{-\mathbf k}=\tilde\phi_{\mathbf k}^*$. In a finite periodic box the independent real cosine and sine amplitudes make the oscillator count transparent.
+>
+> **2.** The free solution for each mode is its initial amplitude times $\cos\omega_k t$ plus its initial velocity times $\sin\omega_k t/\omega_k$. On the massless zero mode use the limit $\sin\omega t/\omega\to t$.
+>
+> **3.** A narrow packet moves approximately at $d\omega/dk=k/\omega$. A crest of a plane wave follows $\omega/k$.
+>
+> **4.** The phase speed can exceed one for $m\ne0$, while the group speed is less than one and the principal part $\Box$ sets the signal cone.
 
 > [!example] A massive wave packet · 🔵 Extra beyond
 > With $m=2\,\mathrm{eV}$ and $k=1.5\,\mathrm{eV}$, $\omega=2.5\,\mathrm{eV}$. Group speed is $0.60c$ and phase speed is $1.67c$. Here $k$ and $\omega$ stand for $\hbar k_{\rm SI}c$ and $\hbar\omega_{\rm SI}$ in energy units. A free massless mode with the same wave number has both speeds $c$.
@@ -79,10 +97,27 @@ A narrow packet moves approximately at $d\omega/dk=k/\omega$. A crest of a plane
 
 ### Derive the envelope speed from two waves
 
-In one dimension add two cosine waves with wavenumbers $k\pm\Delta k/2$ and frequencies $\omega\pm\Delta\omega/2$. The addition identity gives a rapid carrier $\cos(kx-\omega t)$ times a slow envelope $2\cos((\Delta k\,x-\Delta\omega\,t)/2)$. The carrier phase speed is $\omega/k$. The envelope speed is $\Delta\omega/\Delta k$ and tends to $\omega'(k)$. For a packet centred on $k_0$, expansion gives $\omega(k)=\omega_0+v_g(k-k_0)+\omega''(k_0)(k-k_0)^2/2+\cdots$. The first derivative translates the envelope. The quadratic term makes different constituents gradually slip and the packet spread.
+> [!derivation] Derivation
+> **1.** In one dimension add two cosine waves with wavenumbers $k\pm\Delta k/2$ and frequencies $\omega\pm\Delta\omega/2$.
+>
+> **2.** The addition identity gives a rapid carrier $\cos(kx-\omega t)$ times a slow envelope $2\cos((\Delta k\,x-\Delta\omega\,t)/2)$.
+>
+> **3.** The carrier phase speed is $\omega/k$. The envelope speed is $\Delta\omega/\Delta k$ and tends to $\omega'(k)$.
+>
+> **4.** For a packet centred on $k_0$, expansion gives $\omega(k)=\omega_0+v_g(k-k_0)+\omega''(k_0)(k-k_0)^2/2+\cdots$.
+>
+> **5.** The first derivative translates the envelope.
+>
+> **6.** The quadratic term makes different constituents gradually slip and the packet spread.
 
-> [!derivation] Check how curvature in the dispersion controls spreading
-> For $\omega=\sqrt{k^2+m^2}$, differentiation yields $v_g=k/\omega$ and $\omega''=m^2/\omega^3$. For a Gaussian momentum amplitude $\exp[-(k-k_0)^2/(2s_k^2)]$ in a narrow-band approximation, the integrand acquires a quadratic phase $-it\,\omega''(k-k_0)^2/2$. Completing the Gaussian integral gives an amplitude envelope whose width parameter grows by $\sqrt{1+(t\,\omega''s_k^2)^2}$. The linear phase centres it at $v_gt$. This approximation assumes the cubic and higher phases are small across its bandwidth.
+> [!derivation] Derivation · Check how curvature in the dispersion controls spreading
+> **1.** For $\omega=\sqrt{k^2+m^2}$, differentiation yields $v_g=k/\omega$ and $\omega''=m^2/\omega^3$.
+>
+> **2.** For a Gaussian momentum amplitude $\exp[-(k-k_0)^2/(2s_k^2)]$ in a narrow-band approximation, the integrand acquires a quadratic phase $-it\,\omega''(k-k_0)^2/2$. Completing the Gaussian integral gives an amplitude envelope whose width parameter grows by $\sqrt{1+(t\,\omega''s_k^2)^2}$.
+>
+> **3.** The linear phase centres it at $v_gt$.
+>
+> **4.** This approximation assumes the cubic and higher phases are small across its bandwidth.
 
 > [!example] Separate translation and spreading · 🔵 Extra beyond
 > For $m=2, k_0=1.5$ use $\omega_0=2.5$, $v_g=0.6$ and $\omega''=0.256$ in consistent units. A band $s_k=0.25$ has a spreading parameter $t\omega''s_k^2=0.016t$. After $t=10$ the centre has moved six length units and the width factor is only $1.013$. A plane wave extends everywhere and by itself provides no test of signal speed.
@@ -117,11 +152,18 @@ A sustained source differs from a sudden impulse. Set $J(t)=J_0\theta(t)$ for on
 
 ### Recover the simple causal picture in one spatial dimension
 
-For $m=0$ and $J=0$, introduce $r=x-t$ and $s=x+t$. Then $\partial_t^2-\partial_x^2=-4\partial_r\partial_s$. The general twice-differentiable solution is $F(r)+G(s)$. For initial height $f$ and velocity $g$, solving $F(x)+G(x)=f(x)$ and $-F'(x)+G'(x)=g(x)$ yields
-$$
-\phi(t,x)=\tfrac12[f(x-t)+f(x+t)]+\tfrac12\int_{x-t}^{x+t}g(z)\,dz .
-$$
-Only data in the interval bounded by the two backward light rays can enter. Lower-order mass terms modify how data inside the domain combine. The same principal part fixes the limiting speeds.
+> [!derivation] Derivation
+> **1.** For $m=0$ and $J=0$, introduce $r=x-t$ and $s=x+t$.
+>
+> **2.** Then $\partial_t^2-\partial_x^2=-4\partial_r\partial_s$. The general twice-differentiable solution is $F(r)+G(s)$.
+>
+> **3.** For initial height $f$ and velocity $g$, solving $F(x)+G(x)=f(x)$ and $-F'(x)+G'(x)=g(x)$ yields
+> $$
+> \phi(t,x)=\tfrac12[f(x-t)+f(x+t)]+\tfrac12\int_{x-t}^{x+t}g(z)\,dz .
+> $$
+> Only data in the interval bounded by the two backward light rays can enter. Lower-order mass terms modify how data inside the domain combine.
+>
+> **4.** The same principal part fixes the limiting speeds.
 
 > [!connection] The same transform and different eventual questions
 > The spatial transform is the one in [[Fourier and Laplace Transforms]]. The causal Green function answers how a field responds to a source. Quantum time ordering in [[QF04 Quantising the Free Scalar Field]] instead prepares a useful correlator for perturbation theory. Exam questions often change only the kernel while leaving the operator on the left side the same.
@@ -130,16 +172,32 @@ Only data in the interval bounded by the two backward light rays can enter. Lowe
 
 <span class="scope-extra-beyond">extra · beyond</span> *Derivation of the causal support used above, in units with $c=1$*
 
-Pick the event where the detector switches on at $t=0$, $\mathbf x=0$. The Green function is the field of a unit impulse there. Integrating its wave equation across $t=0$ gives initial velocity $\delta^3(\mathbf x)$ and initial displacement zero. For each spatial momentum $k=|\mathbf k|$ the massless mode is consequently $\sin(kt)/k$ for $t>0$. All wavevectors occur because a point has no preferred spatial scale. To invert the transform choose the polar axis along $\mathbf x$. The angular integral is $2\pi\int_{-1}^1 e^{ikr u}du=4\pi\sin(kr)/(kr)$, where $r=|\mathbf x|$. Thus
-$$
-G_R(t,r)=\frac{\theta(t)}{2\pi^2r}\int_0^\infty \sin(kr)\sin(kt)\,dk .
-$$
-How can an integral of smooth waves give a sharp pulse? Insert a convergence factor $e^{-\varepsilon k}$. Twice the product of the sines is $\cos k(r-t)-\cos k(r+t)$. Each cosine integrates to $\varepsilon/(\varepsilon^2+s^2)$ at argument $s$. As $\varepsilon$ shrinks this peak has area $\pi$ and width of order $\varepsilon$. Against a smooth test function it tends to $\pi\delta(s)$. For $r,t>0$ only the peak at $t=r$ contributes. We recover $G_R=\delta(t-r)/(4\pi r)$. A finite source emits a delayed, spread-out signal obtained by integrating these responses at their individual travel times.
-
-What can we prove when $m>0$ without evaluating a harder transform? For a source-free real Klein–Gordon field define $e=(\dot\phi^2+|\nabla\phi|^2+m^2\phi^2)/2$ and $\mathbf j=-\dot\phi\nabla\phi$. Differentiation and the field equation give $\partial_t e+\nabla\cdot\mathbf j=0$. Moreover $|\mathbf j|\le e$ by $2ab\le a^2+b^2$. Integrate $e$ over a ball of shrinking radius $R-t$. Its energy changes at rate $-\oint(\mathbf j\cdot\mathbf n+e)dA\le0$. If the ball is initially empty of field and velocity, its energy starts at zero and stays zero. Applying this to the *difference* between two solutions proves they agree inside the shrinking ball when their initial data agree there. A disturbance outside cannot outrun the moving boundary. The proof also works for the massless field with the common initial field value fixed.
+> [!theorem] Theorem · Finite propagation for the free scalar
+> Solutions with identical data in a ball and equal sources in its causal development agree throughout the shrinking ball. Set the propagation speed to one.
 
 > [!intuition] Look at what an observer can change
 > A sinusoidal Fourier component fills an entire room. Preparing a pulse changes many such components with correlated phases. A detector outside the causal cone receives their cancelling sum. The energy argument explains why giving the modes a mass can leave a signal behind the front while preserving the front speed.
+
+> [!proof]+ Proof · Finite propagation for the free scalar
+>
+> **1. Resolve a point impulse into modes.**
+>
+> Pick the event where the detector switches on at $t=0$, $\mathbf x=0$. The Green function is the field of a unit impulse there. Integrating its wave equation across $t=0$ gives initial velocity $\delta^3(\mathbf x)$ and initial displacement zero. For each spatial momentum $k=|\mathbf k|$ the massless mode is consequently $\sin(kt)/k$ for $t>0$. All wavevectors occur because a point has no preferred spatial scale. To invert the transform choose the polar axis along $\mathbf x$. The angular integral is $2\pi\int_{-1}^1 e^{ikr u}du=4\pi\sin(kr)/(kr)$, where $r=|\mathbf x|$. Thus
+> $$
+> G_R(t,r)=\frac{\theta(t)}{2\pi^2r}\int_0^\infty \sin(kr)\sin(kt)\,dk .
+> $$
+>
+> **2. Recover the moving front in position space.**
+>
+> How can an integral of smooth waves give a sharp pulse? Insert a convergence factor $e^{-\varepsilon k}$. Twice the product of the sines is $\cos k(r-t)-\cos k(r+t)$. Each cosine integrates to $\varepsilon/(\varepsilon^2+s^2)$ at argument $s$. As $\varepsilon$ shrinks this peak has area $\pi$ and width of order $\varepsilon$. Against a smooth test function it tends to $\pi\delta(s)$. For $r,t>0$ only the peak at $t=r$ contributes. We recover $G_R=\delta(t-r)/(4\pi r)$. A finite source emits a delayed, spread-out signal obtained by integrating these responses at their individual travel times.
+>
+> **3. Build a positive energy density.**
+>
+> What can we prove when $m>0$ without evaluating a harder transform? For a source-free real Klein–Gordon field define $e=(\dot\phi^2+|\nabla\phi|^2+m^2\phi^2)/2$ and $\mathbf j=-\dot\phi\nabla\phi$. Differentiation and the field equation give $\partial_t e+\nabla\cdot\mathbf j=0$. Moreover $|\mathbf j|\le e$ by $2ab\le a^2+b^2$.
+>
+> **4. Bound what can enter through the moving surface.**
+>
+> Integrate $e$ over a ball of shrinking radius $R-t$. Its energy changes at rate $-\oint(\mathbf j\cdot\mathbf n+e)dA\le0$. If the ball is initially empty of field and velocity, its energy starts at zero and stays zero. Applying this to the *difference* between two solutions proves they agree inside the shrinking ball when their initial data agree there. A disturbance outside cannot outrun the moving boundary. The proof also works for the massless field with the common initial field value fixed.
 
 **Scope.** This is a domain-of-dependence proof for smooth finite-energy data and the free equation. The impulse formula uses distributions. Rigorous existence theory for rough nonlinear initial data is outside this chapter.
 
@@ -163,9 +221,20 @@ Add $-\lambda\phi^4/4!$ to $\mathcal L$. Variation adds $+\lambda\phi^3/3!$ to t
 
 ### Work through the first nonlinear correction
 
-For a spatially uniform $J=0$ mode with small coupling, start from $\phi=A\cos(mt)$ in $\lambda\phi^3/6$. The identity $\cos^3\vartheta=(3\cos\vartheta+\cos3\vartheta)/4$ gives a driving term $-(\lambda A^3/24)(3\cos mt+\cos3mt)$ for the correction. The third harmonic is off resonance. The fundamental piece is resonant because the unperturbed oscillator has exactly that frequency.
-
-To remove the secular term at this order, use $\phi\simeq A\cos(\Omega t)+\ldots$ and balance the fundamental coefficients. Then $m^2-\Omega^2+\lambda A^2/8=0$, so $\Omega\simeq m+\lambda A^2/(16m)$. A positive quartic stiffens the potential and raises the frequency. This perturbative check assumes $\lambda A^2\ll m^2$ and omits higher harmonics in the frequency estimate.
+> [!derivation] Derivation
+> **1.** For a spatially uniform $J=0$ mode with small coupling, start from $\phi=A\cos(mt)$ in $\lambda\phi^3/6$.
+>
+> **2.** The identity $\cos^3\vartheta=(3\cos\vartheta+\cos3\vartheta)/4$ gives a driving term $-(\lambda A^3/24)(3\cos mt+\cos3mt)$ for the correction.
+>
+> **3.** The third harmonic is off resonance.
+>
+> **4.** The fundamental piece is resonant because the unperturbed oscillator has exactly that frequency.
+>
+> **5.** To remove the secular term at this order, use $\phi\simeq A\cos(\Omega t)+\ldots$ and balance the fundamental coefficients.
+>
+> **6.** Then $m^2-\Omega^2+\lambda A^2/8=0$, so $\Omega\simeq m+\lambda A^2/(16m)$. A positive quartic stiffens the potential and raises the frequency.
+>
+> **7.** This perturbative check assumes $\lambda A^2\ll m^2$ and omits higher harmonics in the frequency estimate.
 
 > [!example]- Compute a small frequency shift
 > With $m=2$ and $\lambda A^2=0.16$ in consistent units, $\delta\Omega=0.005$, or $0.25\%$ of the original frequency. A timing measurement across many cycles can resolve this shift even when the waveform looks nearly sinusoidal.
@@ -198,7 +267,7 @@ flowchart LR
 2. Why must a real plane wave combine opposite spatial momenta in its spatial transform?
 3. For $J=0$ show that the energy is conserved under periodic boundary conditions.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $\omega=5$ and $v_g=4/5$.
 > 2. Complex conjugating the Fourier expansion relabels $\mathbf k\to-\mathbf k$. Equality of the two expansions fixes the conjugacy relation.
 > 3. Multiply the field equation by $\dot\phi$. The energy density derivative is $\nabla\cdot(\dot\phi\,\nabla\phi)$. Fluxes through opposite faces cancel.
@@ -209,7 +278,7 @@ flowchart LR
 
 A Fourier mode has $q(0)=\dot q(0)=0$, $\omega=2$, and a source $J=3$ only for $0<t<T$. Predict its motion after switch-off for $T=\pi/4$ and for $T=\pi$. Specify any discontinuities and account for the energy left behind.
 
-> [!derivation]- Worked solution
+> [!solution]- Worked solution
 > 1. Represent the source by $3[\theta(t)-\theta(t-T)]$. Each step response follows from the retarded convolution. Thus $q=3[1-\cos(2t)]/4$ before switch-off, and $q=(3/4)[\cos(2(t-T))-\cos(2t)]$ thereafter.
 > 2. At the first switch-off, $T=\pi/4$, the displacement is $0.75$ and the velocity is $1.5$. Continue from that snapshot: $q(t)=0.75\cos(2(t-T))+0.75\sin(2(t-T))$. It has amplitude $0.75\sqrt2$ and energy $(\dot q(T)^2+4q(T)^2)/2=2.25$. The solution and first derivative stay continuous because the source is bounded, while $\ddot q$ changes across switch-off.
 > 3. For $T=\pi$ the period has completed. Both $q(T)$ and $\dot q(T)$ vanish and no excitation remains. The source did positive work during part of the motion and negative work during the rest. Directly, $\dot H=\dot q\,J$, so the integrated work before switch-off is $3[q(T)-q(0)]$. This agrees with both energies.

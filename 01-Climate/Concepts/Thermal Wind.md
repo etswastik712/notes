@@ -15,12 +15,12 @@ tags: [subject/climate, type/concept, taught, extra/book, extra/beyond, src/suha
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the idea that jet strength is tied to the latitudinal temperature gradient (21 Oct p12; M&P §5.4 closing paragraph) · 🟡 **extra book:** the equation (Webster & Fasullo p.8, eq. [11]) · 🔵 **extra:** derivation, numbers, weak-temperature-gradient tropics
 
-> [!intuition] In one picture
-> Warm columns are puffed up, cold columns squashed, so every pressure surface tilts poleward and the tilt **grows with height** like a staircase of ever-steeper ramps. A steeper ramp is a stronger pressure-gradient force, hence a stronger geostrophic wind: the wind must increase upward wherever the temperature changes horizontally.
-
-> [!key] Definition
+> [!definition] Definition
 > The **thermal wind** is the *vertical shear of the geostrophic wind* produced by a horizontal temperature gradient, a direct consequence of geostrophic and hydrostatic balance:
 > $$\frac{\partial u_g}{\partial z}=-\frac{g}{fT}\frac{\partial T}{\partial y},\qquad \frac{\partial v_g}{\partial z}=\frac{g}{fT}\frac{\partial T}{\partial x}\qquad\Big(\text{or }\ \frac{\partial\mathbf V_g}{\partial\ln p}=\frac{R}{f}\,\hat{\mathbf k}\times\nabla_pT\Big).$$
+
+> [!intuition] In one picture
+> Warm columns are puffed up, cold columns squashed, so every pressure surface tilts poleward and the tilt **grows with height** like a staircase of ever-steeper ramps. A steeper ramp is a stronger pressure-gradient force, hence a stronger geostrophic wind: the wind must increase upward wherever the temperature changes horizontally.
 
 - **Derivation** (pressure coordinates): $u_g=-(g/f)\,\partial Z/\partial y|_p$ and the hypsometric equation $\partial Z/\partial\ln p=-RT/g$ give $\partial u_g/\partial\ln p=(R/f)\,\partial T/\partial y$; full steps in [[CL14 Observed Winds - Jets, Trades and the ITCZ]].
 - **Sign:** NH ($f>0$) with colder pole ($\partial T/\partial y<0$) gives westerly shear; SH gives the same: jets are westerly in both hemispheres.

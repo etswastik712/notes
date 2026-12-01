@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the rule on the slide: multiply the signs to get the indirect effect of two components ([[06_04-Sep-2026_Biotic-Abiotic Interactions.pdf#page=16|slide 16]])
 
+> [!definition] Definition
+> In a **causal loop diagram** each arrow carries a sign ($+$ if the target moves in the same direction as the source, $-$ if opposite). The net effect of a chain is the *product* of its signs. A loop whose product is $+$ is a **reinforcing (positive) feedback**; $-$ is a **balancing (negative) feedback**. In shallow lakes, vegetation $\xrightarrow{-}$ turbidity $\xrightarrow{-}$ vegetation is $(-)(-)=+$.
+
 > [!intuition] In one picture
 > Draw boxes for the variables and signed arrows for 'more of A gives more (+) or less (−) of B'. Chains multiply their signs; a loop with an even number of negative arrows reinforces itself.
-
-> [!key] Definition
-> In a **causal loop diagram** each arrow carries a sign ($+$ if the target moves in the same direction as the source, $-$ if opposite). The net effect of a chain is the *product* of its signs. A loop whose product is $+$ is a **reinforcing (positive) feedback**; $-$ is a **balancing (negative) feedback**. In shallow lakes, vegetation $\xrightarrow{-}$ turbidity $\xrightarrow{-}$ vegetation is $(-)(-)=+$.
 
 ## Reading and computing loop signs
 Each arrow carries a sign: $+$ if the target changes in the same direction as the source, $-$ if opposite. A path's sign is the product of its arrows; a loop with an even number of $-$ arrows is **reinforcing** (positive feedback), with an odd number **balancing** (negative feedback). Reinforcing loops give runaway or alternative states; balancing loops give stability.

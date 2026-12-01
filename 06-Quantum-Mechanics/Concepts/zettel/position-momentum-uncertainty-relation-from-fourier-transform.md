@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Position-Momentum Uncertainty Relation from Fourier Transform
 
-The structural property that sharply localizing a wave function in coordinate space requires broad wavenumber content in its Fourier transform, dictating the reciprocal spread relation Delta x * Delta p >= hbar / 2.
+> [!result] Source note
+> The structural property that sharply localizing a wave function in coordinate space requires broad wavenumber content in its Fourier transform, dictating the reciprocal spread relation Delta x * Delta p >= hbar / 2.
 
 $$p = \hbar k$$
 

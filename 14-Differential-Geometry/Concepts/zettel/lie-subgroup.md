@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Lie Subgroup
 
-A subgroup of a Lie group that is also an immersed or embedded submanifold such that the induced group operations are smooth.
+> [!result] Source note
+> A subgroup of a Lie group that is also an immersed or embedded submanifold such that the induced group operations are smooth.
 
 ## Links
 

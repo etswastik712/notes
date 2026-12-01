@@ -67,15 +67,17 @@ $$\langle\mathcal O\rangle=\int\mathrm d\Gamma\,\rho(\mu,t)\,\mathcal O(\mu).$$
 > [!intuition] Ink in phase space
 > Hamiltonian motion stretches and folds a small cloud while preserving its phase-space volume. A narrow projection onto the position axis can still result if it spreads in momentum.
 
-> [!key] Liouville's theorem
+> [!theorem] Liouville's theorem
 > Along any trajectory of a Hamiltonian system the phase-space density is constant: $\dfrac{\mathrm d\rho}{\mathrm dt}=0$. Equivalently, the phase-space **volume of any set of initial conditions is preserved** by the flow, and
 > $$\boxed{\ \frac{\partial\rho}{\partial t}=-\{\rho,\mathcal H\}=-\sum_{i=1}^{3N}\Big(\frac{\partial\rho}{\partial q_i}\frac{\partial\mathcal H}{\partial p_i}-\frac{\partial\rho}{\partial p_i}\frac{\partial\mathcal H}{\partial q_i}\Big)\ }$$
 > ([[Liouville's Theorem]]; [[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=71|K §3.2, p.59]]; PB §2.2.)
 
-> [!derivation] Proof: probability is conserved and the flow is incompressible
-> The number of ensemble members is conserved, so $\rho$ obeys a continuity equation in the $6N$-dimensional space with velocity field $\mathbf v=(\dot q_i,\dot p_i)$:
+> [!proof] Proof: probability is conserved and the flow is incompressible
+> **1.** The number of ensemble members is conserved, so $\rho$ obeys a continuity equation in the $6N$-dimensional space with velocity field $\mathbf v=(\dot q_i,\dot p_i)$:
 > $$\frac{\partial\rho}{\partial t}+\sum_i\Big[\frac{\partial(\rho\dot q_i)}{\partial q_i}+\frac{\partial(\rho\dot p_i)}{\partial p_i}\Big]=0.$$
-> Now use Hamilton's equations: $\sum_i\big(\partial\dot q_i/\partial q_i+\partial\dot p_i/\partial p_i\big)=\sum_i\big(\frac{\partial^2\mathcal H}{\partial q_i\partial p_i}-\frac{\partial^2\mathcal H}{\partial p_i\partial q_i}\big)=0$: **the flow field is divergence-free** (incompressible). Therefore
+> Now use Hamilton's equations: $\sum_i\big(\partial\dot q_i/\partial q_i+\partial\dot p_i/\partial p_i\big)=\sum_i\big(\frac{\partial^2\mathcal H}{\partial q_i\partial p_i}-\frac{\partial^2\mathcal H}{\partial p_i\partial q_i}\big)=0$: **the flow field is divergence-free** (incompressible).
+>
+> **2.** Therefore
 > $$\frac{\partial\rho}{\partial t}+\sum_i\Big(\dot q_i\frac{\partial\rho}{\partial q_i}+\dot p_i\frac{\partial\rho}{\partial p_i}\Big)=\frac{\mathrm d\rho}{\mathrm dt}=0,$$
 > and substituting Hamilton's equations for $\dot q_i,\dot p_i$ gives the Poisson-bracket form. $\square$
 > The quantum counterpart is the von Neumann equation $\partial_t\hat\rho=-\tfrac i\hbar[\hat{\mathcal H},\hat\rho]$ (replace $\{\,,\}\to\tfrac1{i\hbar}[\,,]$): see SM08.
@@ -92,7 +94,8 @@ $$\langle\mathcal O\rangle=\int\mathrm d\Gamma\,\rho(\mu,t)\,\mathcal O(\mu).$$
 Let $\phi_t:\Gamma\to\Gamma$ be the Hamiltonian flow with vector field $X=(\partial\mathcal H/\partial\mathbf p,\,-\partial\mathcal H/\partial\mathbf q)$. Its Jacobian obeys Liouville's formula $\frac{\mathrm d}{\mathrm dt}\det D\phi_t=\big[(\nabla\cdot X)\circ\phi_t\big]\det D\phi_t$ (from $\frac{\mathrm d}{\mathrm dt}D\phi_t=DX\,D\phi_t$), and $\nabla\cdot X=0$ (§2). Hence $\det D\phi_t\equiv1$: **the volume of every set is preserved**, the integral form of Liouville's theorem. A Hamiltonian flow is in fact **symplectic**, $(D\phi_t)^{\!\top}J\,D\phi_t=J$ with $J=\begin{pmatrix}0&1\\-1&0\end{pmatrix}$, which preserves much more than the $6N$-volume: all the **Poincaré integral invariants** (the areas of the projections onto each $(q_i,p_i)$ plane, summed over any surface). One consequence matters conceptually: **a Hamiltonian flow has no attractors** (an asymptotically stable fixed point or limit cycle would contract volume). "The system approaches equilibrium" can therefore never mean that *trajectories* converge; it can only mean that *coarse-grained observables* do (§3.1).
 
 ### 2.3 Poincaré recurrence and Kac's lemma
-**Theorem (Poincaré).** If $\phi$ preserves a finite measure $\mu$ (Liouville measure on a compact energy shell) then for every $A$ with $\mu(A)>0$, almost every point of $A$ returns to $A$ infinitely often. *Proof (time-$\tau$ map).* The sets $A,\phi^{-1}A,\phi^{-2}A,\dots$ all have measure $\mu(A)>0$ in a space of finite measure, so they cannot be pairwise disjoint: some $\phi^{-j}A\cap\phi^{-k}A$ has positive measure ($j<k$); since $\phi^{-j}A\cap\phi^{-k}A=\phi^{-j}\big(A\cap\phi^{-(k-j)}A\big)$ and $\phi$ preserves measure, $\mu\big(A\cap\phi^{-(k-j)}A\big)>0$: a positive fraction of $A$ returns after $k-j$ steps. *Almost every point:* let $B\subseteq A$ be the points that **never** return to $A$. The sets $B,\phi^{-1}B,\phi^{-2}B,\dots$ are pairwise disjoint (if $x\in\phi^{-j}B\cap\phi^{-k}B$ with $j<k$, then $y=\phi^jx\in B$ and $\phi^{k-j}y\in B\subseteq A$, so $y$ returns, a contradiction) and all have measure $\mu(B)$; infinitely many disjoint sets of equal measure fit in a finite space only if $\mu(B)=0$. Applying the same argument to $\phi^n$ for every $n$ shows that almost every point returns infinitely often. $\square$
+> [!theorem] Theorem
+> **Theorem (Poincaré).** If $\phi$ preserves a finite measure $\mu$ (Liouville measure on a compact energy shell) then for every $A$ with $\mu(A)>0$, almost every point of $A$ returns to $A$ infinitely often. *Proof (time-$\tau$ map).* The sets $A,\phi^{-1}A,\phi^{-2}A,\dots$ all have measure $\mu(A)>0$ in a space of finite measure, so they cannot be pairwise disjoint: some $\phi^{-j}A\cap\phi^{-k}A$ has positive measure ($j<k$); since $\phi^{-j}A\cap\phi^{-k}A=\phi^{-j}\big(A\cap\phi^{-(k-j)}A\big)$ and $\phi$ preserves measure, $\mu\big(A\cap\phi^{-(k-j)}A\big)>0$: a positive fraction of $A$ returns after $k-j$ steps. *Almost every point:* let $B\subseteq A$ be the points that **never** return to $A$. The sets $B,\phi^{-1}B,\phi^{-2}B,\dots$ are pairwise disjoint (if $x\in\phi^{-j}B\cap\phi^{-k}B$ with $j<k$, then $y=\phi^jx\in B$ and $\phi^{k-j}y\in B\subseteq A$, so $y$ returns, a contradiction) and all have measure $\mu(B)$; infinitely many disjoint sets of equal measure fit in a finite space only if $\mu(B)=0$. Applying the same argument to $\phi^n$ for every $n$ shows that almost every point returns infinitely often. $\square$
 
 The theorem says *that* the system returns, not *when*. **Kac's lemma** (quoted) gives the mean return time exactly for an ergodic flow: $\langle T_A\rangle=\tau\,\mu(\Gamma)/\mu(A)$, the time scale divided by the fraction of the shell occupied by $A$. Applied to the macrostate "all $N$ molecules in the left half" ($\mu(A)/\mu(\Gamma)=2^{-N}$):
 
@@ -101,7 +104,8 @@ The theorem says *that* the system returns, not *when*. **Kac's lemma** (quoted)
 
 ## 3. Equilibrium, ergodicity and the postulate
 
-**Equilibrium** means that macroscopic averages do not depend on time. A measurement takes a long time on the molecular scale, so what we measure is a **time average** along a trajectory, $\bar{\mathcal O}=\lim_{T\to\infty}\frac1T\int_0^T\mathcal O(\mu(t))\,\mathrm dt$. The **ergodic hypothesis** says that the trajectory visits every point of the energy surface in a "uniform" way, so $\bar{\mathcal O}$ equals the average over the *energy surface* with equal weights.
+> [!definition] Definition
+> **Equilibrium** means that macroscopic averages do not depend on time. A measurement takes a long time on the molecular scale, so what we measure is a **time average** along a trajectory, $\bar{\mathcal O}=\lim_{T\to\infty}\frac1T\int_0^T\mathcal O(\mu(t))\,\mathrm dt$. The **ergodic hypothesis** says that the trajectory visits every point of the energy surface in a "uniform" way, so $\bar{\mathcal O}$ equals the average over the *energy surface* with equal weights.
 
 > [!pitfall] The ergodic hypothesis is not what we use, and it is not literally true
 > Strictly ergodic Hamiltonian systems are rare: integrable systems stay on invariant tori; the KAM theorem says that weakly perturbed systems keep many tori; and even when a system is ergodic, the time to sample the surface is astronomical (§2.1). What is actually needed is (i) **mixing** (the stretching of §2) and (ii) that almost all of the energy surface looks the same to a macroscopic observable (concentration of measure, SM01 §6). Most textbooks (Kardar §4.1; Pathria §1.2, §2.3) therefore **postulate** the result:
@@ -151,13 +155,25 @@ Define, for the isolated system, the three derivatives of $S(E,V,N)$:
 $$\frac1T=\frac{\partial S}{\partial E}\Big|_{V,N},\qquad\frac PT=\frac{\partial S}{\partial V}\Big|_{E,N},\qquad\frac\mu T=-\frac{\partial S}{\partial N}\Big|_{E,V},\qquad\Longrightarrow\ \mathrm dS=\frac{\mathrm dE}T+\frac PT\mathrm dV-\frac\mu T\mathrm dN$$
 which is the **fundamental relation** of thermodynamics ([[Fundamental Thermodynamic Relation]], [[TH05 Potentials Maxwell Relations Stability and the Third Law]]). That these are the same $T,P,\mu$ as in thermodynamics is *proved* by the next two paragraphs.
 
-> [!derivation] Equal temperature is maximum probability
-> Two systems $A,B$ with fixed volumes and particle numbers are brought into thermal contact but isolated from the outside: $E_A+E_B=E$. The number of microstates with $A$ having energy $E_A$ is $\Omega_A(E_A)\Omega_B(E-E_A)$ (equal weight to all, so independent), and
+> [!derivation] Derivation · Equal temperature is maximum probability
+> **1.** Two systems $A,B$ with fixed volumes and particle numbers are brought into thermal contact but isolated from the outside: $E_A+E_B=E$.
+>
+> **2.** The number of microstates with $A$ having energy $E_A$ is $\Omega_A(E_A)\Omega_B(E-E_A)$ (equal weight to all, so independent), and
 > $$p(E_A)\propto\Omega_A(E_A)\,\Omega_B(E-E_A)=\exp\Big[\frac{S_A(E_A)+S_B(E-E_A)}{k_B}\Big].$$
-> The exponent is extensive ($\sim N$), so $p(E_A)$ is sharply peaked (SM01 §5.2). The maximum satisfies $\partial S_A/\partial E_A=\partial S_B/\partial E_B$, that is $T_A=T_B$. The curvature at the maximum, $\partial^2(S_A+S_B)/\partial E_A^2=-\big(\tfrac{1}{T_A^2C_A}+\tfrac1{T_B^2C_B}\big)<0$, fixes the Gaussian width $\sigma_{E_A}^2=k_BT^2\,C_AC_B/(C_A+C_B)$ (stability needs positive heat capacities, [[Thermodynamic Stability]]). Similarly, letting a movable partition between $A$ and $B$ settle gives $P_A/T_A=P_B/T_B$ and letting particles pass gives $\mu_A/T_A=\mu_B/T_B$. With $T_A=T_B$, **equal pressure and equal chemical potential**. $\square$
+> The exponent is extensive ($\sim N$), so $p(E_A)$ is sharply peaked (SM01 §5.2).
+>
+> **3.** The maximum satisfies $\partial S_A/\partial E_A=\partial S_B/\partial E_B$, that is $T_A=T_B$.
+>
+> **4.** The curvature at the maximum, $\partial^2(S_A+S_B)/\partial E_A^2=-\big(\tfrac{1}{T_A^2C_A}+\tfrac1{T_B^2C_B}\big)<0$, fixes the Gaussian width $\sigma_{E_A}^2=k_BT^2\,C_AC_B/(C_A+C_B)$ (stability needs positive heat capacities, [[Thermodynamic Stability]]). Similarly, letting a movable partition between $A$ and $B$ settle gives $P_A/T_A=P_B/T_B$ and letting particles pass gives $\mu_A/T_A=\mu_B/T_B$.
+>
+> **5.** With $T_A=T_B$, **equal pressure and equal chemical potential**. $\square$
 
-> [!derivation] The second law as a counting statement
-> Removing a constraint (a partition, an insulating wall, a valve) can only *enlarge* the set of accessible microstates: $\Omega_{\rm after}\ge\Omega_{\rm before}$, so $\Delta S=k_B\ln(\Omega_{\rm after}/\Omega_{\rm before})\ge0$. If the volume available to $N$ ideal-gas molecules doubles, $\Omega$ grows by $2^N$ and $\Delta S=Nk_B\ln2$ (compare TH06 §5: $5.763$ J K$^{-1}$ per mole). The reverse is not impossible, only improbable by $2^{-N}$.
+> [!derivation] Derivation · The second law as a counting statement
+> **1.** Removing a constraint (a partition, an insulating wall, a valve) can only *enlarge* the set of accessible microstates: $\Omega_{\rm after}\ge\Omega_{\rm before}$, so $\Delta S=k_B\ln(\Omega_{\rm after}/\Omega_{\rm before})\ge0$.
+>
+> **2.** If the volume available to $N$ ideal-gas molecules doubles, $\Omega$ grows by $2^N$ and $\Delta S=Nk_B\ln2$ (compare TH06 §5: $5.763$ J K$^{-1}$ per mole).
+>
+> **3.** The reverse is not impossible, only improbable by $2^{-N}$.
 
 ### 4.3 Entropy is extensive and concave
 **Superadditivity.** Bring two identical systems $(V,N)$ with energies $E_1,E_2$ into thermal contact. The combined system has at least the microstates in which the energies are still $(E_1,E_2)$: $\Omega_{12}(E_1+E_2)\ge\Omega(E_1)\Omega(E_2)$, so $S(E_1+E_2;2V,2N)\ge S(E_1;V,N)+S(E_2;V,N)$. With **extensivity** the left side is $2S\big(\tfrac{E_1+E_2}2;V,N\big)$, hence
@@ -224,8 +240,14 @@ Two vessels, each of volume $V$ with $N$ molecules at the same $T$ and $P$, are 
 $$\Delta S_{\rm mix}=2\,Nk_B\ln2\ \Big(=2R\ln2=11.526\ \mathrm{J\,K^{-1}}\ \text{for 1 mol each}\Big).$$
 If the gases are the **same**, nothing macroscopic happens and thermodynamics says $\Delta S=0$. But the formula $S\propto N\ln V+\dots$ derived *without* the $1/N!$ factor (call it $S_0$) gives for the same gas $S_0(2V,2N)-2S_0(V,N)=2Nk_B\ln2\ne0$: **the entropy is not extensive** and mixing identical gases creates entropy: the **Gibbs paradox** ([[Gibbs Paradox]]; [[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=119|K §4.5, p.107]]; PB §1.5–1.6).
 
-> [!derivation] Resolution
-> Identical particles are *indistinguishable*: swapping two of them is not a new microstate. The phase space volume $\int\mathrm d^{3N}p\,\mathrm d^{3N}q$ counts each physical state $N!$ times (one for each permutation of the labels), so the correct count is the raw volume divided by $N!$. With $\ln N!=N\ln N-N$ the $N\ln V$ becomes $N\ln(V/N)$; the entropy depends on $V/N$ only and is **extensive**: $S(2V,2N)=2S(V,N)$, and for identical gases $\Delta S_{\rm mix}=0$. For two *different* gases at the same $T,P$ in volumes $V_1,V_2$ (so $N_i/V_i=n$):
+> [!derivation] Derivation · Resolution
+> **1.** Identical particles are *indistinguishable*: swapping two of them is not a new microstate.
+>
+> **2.** The phase space volume $\int\mathrm d^{3N}p\,\mathrm d^{3N}q$ counts each physical state $N!$ times (one for each permutation of the labels), so the correct count is the raw volume divided by $N!$.
+>
+> **3.** With $\ln N!=N\ln N-N$ the $N\ln V$ becomes $N\ln(V/N)$; the entropy depends on $V/N$ only and is **extensive**: $S(2V,2N)=2S(V,N)$, and for identical gases $\Delta S_{\rm mix}=0$.
+>
+> **4.** For two *different* gases at the same $T,P$ in volumes $V_1,V_2$ (so $N_i/V_i=n$):
 > $$\Delta S_{\rm mix}=-k_B\sum_iN_i\ln\frac{N_i}{N}=-Nk_B\sum_ix_i\ln x_i,\qquad x_i=\frac{N_i}N .$$
 > This is $N$ times the **Shannon entropy of the composition** (SM01 §7.2). $\square$ (Classically $1/N!$ must be put in by hand; in quantum mechanics it follows from the symmetrisation postulate, SM08.)
 
@@ -324,7 +346,7 @@ $$\Omega(N,q)=\binom{q+N-1}{q}$$
 14. **Ice.** Derive the Pauling estimate $W=(3/2)^N$ and the residual molar entropy.
 15. **Recurrence.** Using Kac's lemma find the mean time for $N=50,100,200$ molecules to return to "all in the left half" if $\tau=10^{-13}$ s, and compare with the age of the Universe $4.4\times10^{17}$ s.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $\dot q=p/m$, $\dot p=-m\omega^2q$. With $X=\sqrt{m\omega}\,q$ and $Y=p/\sqrt{m\omega}$: $\dot X=\omega Y$, $\dot Y=-\omega X$, a rotation at angular velocity $\omega$; areas ($\mathrm dq\,\mathrm dp=\mathrm dX\,\mathrm dY$) are preserved. The energy curve is $X^2+Y^2=2E/\omega$, a circle of area $2\pi E/\omega$; $\Sigma=\dfrac{2\pi E/\omega}{2\pi\hbar}=\dfrac E{\hbar\omega}$: **one quantum state per $\hbar\omega$ of energy** (the oscillator ladder of [[QM05 The Harmonic Oscillator]]).
 > 2. (a) $\ln\binom{100}{25}=53.845$ ($\Omega=2.4\times10^{23}$); $S/k_B=53.845$. (b) $\Delta S/\Delta E=\frac{k_B}{\varepsilon}\ln\binom{100}{26}/\binom{100}{25}=\frac{k_B}\varepsilon\ln\frac{75}{26}=1.060\,k_B/\varepsilon$, so $k_BT/\varepsilon=0.944$; the continuum formula gives $1/\ln3=0.910$ (the difference is the finite-$N$ correction $\sim1/N$).
 > 3. $k_BT/\varepsilon=1/\ln\frac{0.1}{0.9}=-0.455$: $T=-0.455\,\varepsilon/k_B$. Heat flows from the inverted system into the body at room temperature (negative $T$ is hotter than any positive $T$).

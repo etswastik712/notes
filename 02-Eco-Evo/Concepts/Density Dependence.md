@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the realised growth rate as a function of $N$, and the slide's warning that it is often not linear ([[04_PopDyn_Chaos_18Aug_2026.pdf#page=17|slide 17]])
 
+> [!definition] Definition
+> A rate is **density dependent** if it changes with population size $N$. The **realised per capita growth rate** is $r'(N)=\frac1N\frac{dN}{dt}$ with $r'(0)=r$ (the intrinsic rate); negative density dependence ($r'$ decreasing in $N$) regulates a population. The logistic model assumes $r'(N)=r(1-N/K)$, a straight line.
+
 > [!intuition] In one picture
 > Crowds slow people down. When a population is crowded each individual has less food, space or safety, so the average birth rate falls and the death rate rises.
-
-> [!key] Definition
-> A rate is **density dependent** if it changes with population size $N$. The **realised per capita growth rate** is $r'(N)=\frac1N\frac{dN}{dt}$ with $r'(0)=r$ (the intrinsic rate); negative density dependence ($r'$ decreasing in $N$) regulates a population. The logistic model assumes $r'(N)=r(1-N/K)$, a straight line.
 
 ## Forms and consequences
 A rate is density dependent if it varies with $N$. Writing the realised per-capita rate as $r'(N)$, the common forms are: **linear** ($r(1-N/K)$, logistic); **log-linear** ($\ln(N_{t+1}/N_t)=r(1-N/K)$, Ricker); **power** ($\lambda(1+aN)^{-\beta}$, Hassell); **theta-logistic** $r[1-(N/K)^\theta]$; and, at *low* density, **Allee** forms in which $r'$ rises with $N$ ([[Allee Effect]]).

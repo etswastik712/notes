@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Atmospheric Energy Transport
 
-The required poleward transport of excess absorbed solar energy from low latitudes to high latitudes to balance radiative equilibrium deficits at the poles. It is carried out jointly by atmospheric circulations and oceanic motions.
+> [!result] Source note
+> The required poleward transport of excess absorbed solar energy from low latitudes to high latitudes to balance radiative equilibrium deficits at the poles. It is carried out jointly by atmospheric circulations and oceanic motions.
 
 ## Links
 

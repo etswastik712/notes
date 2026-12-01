@@ -75,6 +75,17 @@ with the **index of refraction** $n$ (usually a function of frequency; ED06). In
 > [!pitfall] Wave equation ≠ Maxwell
 > "Whereas every solution to Maxwell's equations (in empty space) must obey the wave equation, the converse is not true; Maxwell's equations impose extra constraints" (Griffiths §9.2.2). A solution of $\nabla^2\mathbf E=\mu_0\epsilon_0\ddot{\mathbf E}$ need not be divergence-free, and the $\mathbf B$ associated with a given $\mathbf E$ is fixed by Faraday's law, not free.
 
+> [!example] Worked example · Why a vacuum plane wave is transverse
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> In a source-free region try electric and magnetic fields proportional to $e^{i(\mathbf k\cdot\mathbf r-\omega t)}$ with $\mathbf k\ne0$.
+>
+> **1.** Spatial derivatives contribute $i\mathbf k$ and time derivatives $-i\omega$. Gauss's laws give $\mathbf k\cdot\mathbf E=\mathbf k\cdot\mathbf B=0$.
+>
+> **2.** Faraday gives $\mathbf k\times\mathbf E=\omega\mathbf B$. Taking another cross product gives $-k^2\mathbf E$ by transversality. Ampère–Maxwell changes the right side to $-\omega^2\mathbf E/c^2$.
+>
+> **3.** A nonzero wave requires $\omega^2=c^2k^2$. The magnitude relation then gives $B=E/c$ in SI units. Polarisation is the remaining freedom within the transverse plane.
+
 ## 2. Monochromatic plane waves
 ### 2.1 The fields
 Seek fields of definite frequency depending on one Cartesian direction (Griffiths (9.43)): $\tilde{\mathbf E}=\tilde{\mathbf E}_0e^{i(kz-\omega t)}$, $\tilde{\mathbf B}=\tilde{\mathbf B}_0e^{i(kz-\omega t)}$, $\omega=ck$, the physical fields being the real parts. They are called *plane* waves because the fields are uniform over every plane perpendicular to the direction of propagation. For a general direction, with the propagation vector $\mathbf k=k\hat{\mathbf k}$ (Griffiths (9.49)), write $\tilde{\mathbf E}=\tilde E_0e^{i(\mathbf k\cdot\mathbf r-\omega t)}\hat{\mathbf n}$ (Jackson (7.8): $\mathbf E=\boldsymbol{\mathcal E}e^{ik\mathbf n\cdot\mathbf x-i\omega t}$ with $\mathbf n$ a real unit vector).

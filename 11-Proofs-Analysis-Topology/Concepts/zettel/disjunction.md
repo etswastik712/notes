@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Disjunction
 
-A compound mathematical statement formed by connecting two statements, which is true whenever at least one of the component statements is true.
+> [!result] Source note
+> A compound mathematical statement formed by connecting two statements, which is true whenever at least one of the component statements is true.
 
 $$P \lor Q$$
 

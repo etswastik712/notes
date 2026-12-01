@@ -61,15 +61,16 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/suha
 > [!intuition] Only differences push
 > Stand at the bottom of a swimming pool. Water presses on you from every side with enormous force, yet you are not accelerated: the pushes cancel. If you stand in a river whose water is deeper upstream, the push on your upstream side is slightly bigger than on your downstream side and you feel a net shove. Air is the same: a uniform pressure of 1000 hPa moves nothing; it is the **spatial change** of pressure across a parcel that pushes it, from high toward low.
 
-Take a box of air of size $\delta x\,\delta y\,\delta z$ centred at $(x_0,y_0,z_0)$ where the pressure is $p_0$. Expand $p$ to first order. On the face at $x_0+\delta x/2$ the pressure is $p_0+\tfrac12\frac{\partial p}{\partial x}\delta x$ and the force it exerts (area $\delta y\,\delta z$) points in $-x$; on the face at $x_0-\delta x/2$ the pressure is $p_0-\tfrac12\frac{\partial p}{\partial x}\delta x$ and the force points in $+x$:
-
-$$F_x=-\Big(p_0+\tfrac12\tfrac{\partial p}{\partial x}\delta x\Big)\delta y\,\delta z+\Big(p_0-\tfrac12\tfrac{\partial p}{\partial x}\delta x\Big)\delta y\,\delta z=-\frac{\partial p}{\partial x}\,\delta x\,\delta y\,\delta z .$$
-
-The $p_0$ terms cancel: **a uniform pressure exerts no net force**. Dividing by the mass $m=\rho\,\delta x\,\delta y\,\delta z$:
-
-$$\boxed{\frac{\mathbf F_{\rm pg}}{m}=-\frac1\rho\nabla p}\tag{CL13.1}$$
-
-The force per unit mass points from high to low pressure, its magnitude is the pressure *gradient* divided by density, and the absolute value of $p$ does not appear ([[Pressure Gradient Force]]). Its vertical component, combined with gravity, gives hydrostatic balance ([[CL06 Hydrostatic Balance and Vertical Structure]]).
+> [!derivation] Derivation · The pressure-gradient force
+> **1.** Take a box of air of size $\delta x\,\delta y\,\delta z$ centred at $(x_0,y_0,z_0)$ where the pressure is $p_0$. Expand $p$ to first order. On the face at $x_0+\delta x/2$ the pressure is $p_0+\tfrac12\frac{\partial p}{\partial x}\delta x$ and the force it exerts (area $\delta y\,\delta z$) points in $-x$; on the face at $x_0-\delta x/2$ the pressure is $p_0-\tfrac12\frac{\partial p}{\partial x}\delta x$ and the force points in $+x$:
+>
+> $$F_x=-\Big(p_0+\tfrac12\tfrac{\partial p}{\partial x}\delta x\Big)\delta y\,\delta z+\Big(p_0-\tfrac12\tfrac{\partial p}{\partial x}\delta x\Big)\delta y\,\delta z=-\frac{\partial p}{\partial x}\,\delta x\,\delta y\,\delta z .$$
+>
+> **2.** The $p_0$ terms cancel: **a uniform pressure exerts no net force**. Dividing by the mass $m=\rho\,\delta x\,\delta y\,\delta z$:
+>
+> $$\boxed{\frac{\mathbf F_{\rm pg}}{m}=-\frac1\rho\nabla p}\tag{CL13.1}$$
+>
+> **3.** The force per unit mass points from high to low pressure, its magnitude is the pressure *gradient* divided by density, and the absolute value of $p$ does not appear ([[Pressure Gradient Force]]). Its vertical component, combined with gravity, gives hydrostatic balance ([[CL06 Hydrostatic Balance and Vertical Structure]]).
 
 > [!example] How big is it?
 > Surface weather charts are drawn with isobars every 4 hPa. If they are 300 km apart at mid-latitude, $|\nabla p|=400\ \mathrm{Pa}/3\times10^5\ \mathrm m=1.33\times10^{-3}$ Pa m⁻¹ and, with $\rho=1.2$ kg m⁻³, the force per unit mass is $1.1\times10^{-3}$ m s⁻², about $10^{-4}\,g$. It is a tiny force, but it acts on the air for days over thousands of kilometres.
@@ -369,7 +370,7 @@ For a system with strongly curved flow, the Rossby number is not small and the p
 9. **Convergence.** A low of radius 800 km has a cross-isobar inflow of 3 m s⁻¹ at its edge growing linearly with $r$. Estimate the vertical velocity at 1.2 km.
 10. **Equator.** At what latitude does a 1000 km, 10 m s⁻¹ system reach $Ro=1$? Is geostrophy acceptable at 3° N?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. See §1.1: net force $=-\partial_xp\,\delta x\,\delta y\,\delta z$; if $p$ is uniform the two face forces are equal and opposite. Per unit mass divide by $\rho\,\delta x\,\delta y\,\delta z$.
 > 2. $f=2\Omega\sin\varphi$: 7.29×10⁻⁵ (30°), 1.03×10⁻⁴ (45°), 1.26×10⁻⁴ (60°) s⁻¹; 0 at the equator; negative in the SH.
 > 3. $f(30^\circ)=7.29\times10^{-5}$: $V_g=1.33\times10^{-3}/(1.2\times7.29\times10^{-5})=15.2$ m s⁻¹, vs 10.8 m s⁻¹ at 45°: weaker $f$ ⇒ faster wind for the same gradient.

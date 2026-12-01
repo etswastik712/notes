@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the *Phlox drummondii* table (Leverich and Levin 1979): 996 individuals followed through 9 age classes ([[02_StageStructuredDynamics_11-Aug-2026.pdf#page=10|slide 10]])
 
+> [!definition] Definition
+> A **cohort life table** records, for each age class $x$: the number alive $n_x$, the survivorship $l_x=n_x/n_0$, and the mean number of offspring per survivor $m_x$ (fecundity). The product $l_xm_x$ is the expected offspring at age $x$ per newborn.
+
 > [!intuition] In one picture
 > Follow one batch of newborns until the last one dies and write down, at each age, how many are left and how many offspring they make. Everything demographic is in that table.
-
-> [!key] Definition
-> A **cohort life table** records, for each age class $x$: the number alive $n_x$, the survivorship $l_x=n_x/n_0$, and the mean number of offspring per survivor $m_x$ (fecundity). The product $l_xm_x$ is the expected offspring at age $x$ per newborn.
 
 ## Building the table
 From the counts $n_x$ everything else follows: deaths in the interval $d_x=n_x-n_{x+1}$, interval mortality $q_x=d_x/n_x$, survivorship $l_x=n_x/n_0$ and the expected offspring $l_xm_x$.

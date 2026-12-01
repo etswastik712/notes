@@ -28,6 +28,12 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 > - Read positive-energy particle and antiparticle operators in a spinor expansion.
 > - Count physical photon helicities and apply the fermionic occupancy rule.
 
+> [!definition] Definition · Anticommutator and helicity
+> The anticommutator is $\{A,B\}=AB+BA$. Helicity is the component of spin along the direction of momentum. Each describes a different property of a quantum state.
+
+> [!postulate] Postulate · Free-field statistics
+> Independent fermionic modes obey the canonical anticommutation relations. Transverse photon modes obey bosonic commutation relations. The energy and occupancy tests below give consequences of these inputs.
+
 ## Spinors and antiparticle operators
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder ch. 3; Schwartz chs. 8, 10–12*
@@ -46,7 +52,18 @@ A Weyl spinor has two complex components of one chirality. A massive Dirac field
 
 ### Derive the spin sums from explicit plane waves
 
-In the Dirac basis use $\gamma^0=\operatorname{diag}(I,-I)$ and $\boldsymbol\gamma=\left(\begin{smallmatrix}0&\boldsymbol\sigma\\-\boldsymbol\sigma&0\end{smallmatrix}\right)$. For a two-component orthonormal spin basis $\xi_s$, let $u_s(\mathbf p)=\sqrt{E+m}\big(\xi_s,\,\boldsymbol\sigma\cdot\mathbf p\,\xi_s/(E+m)\big)^T$. The lower two components follow from the lower block of $(\slashed p-m)u=0$. The upper block then gives $(E-m)(E+m)=p^2$. In the spin sum use $\sum_s\xi_s\xi_s^\dagger=I$ and $(\boldsymbol\sigma\cdot\mathbf p)^2=p^2I$. Multiplying by $\gamma^0$ for the barred spinor gives upper diagonal block $(E+m)I$, lower diagonal block $-(E-m)I$, and off-diagonal blocks $-\boldsymbol\sigma\cdot\mathbf p,+\boldsymbol\sigma\cdot\mathbf p$. These are exactly $\slashed p+m$. The $v$ spinors follow from the opposite sign of the mass in the equation, with their upper and lower solutions interchanged.
+> [!derivation] Derivation
+> **1.** In the Dirac basis use $\gamma^0=\operatorname{diag}(I,-I)$ and $\boldsymbol\gamma=\left(\begin{smallmatrix}0&\boldsymbol\sigma\\-\boldsymbol\sigma&0\end{smallmatrix}\right)$.
+>
+> **2.** For a two-component orthonormal spin basis $\xi_s$, let $u_s(\mathbf p)=\sqrt{E+m}\big(\xi_s,\,\boldsymbol\sigma\cdot\mathbf p\,\xi_s/(E+m)\big)^T$.
+>
+> **3.** The lower two components follow from the lower block of $(\slashed p-m)u=0$.
+>
+> **4.** The upper block then gives $(E-m)(E+m)=p^2$. In the spin sum use $\sum_s\xi_s\xi_s^\dagger=I$ and $(\boldsymbol\sigma\cdot\mathbf p)^2=p^2I$.
+>
+> **5.** Multiplying by $\gamma^0$ for the barred spinor gives upper diagonal block $(E+m)I$, lower diagonal block $-(E-m)I$, and off-diagonal blocks $-\boldsymbol\sigma\cdot\mathbf p,+\boldsymbol\sigma\cdot\mathbf p$. These are exactly $\slashed p+m$.
+>
+> **6.** The $v$ spinors follow from the opposite sign of the mass in the equation, with their upper and lower solutions interchanged.
 
 > [!example] Rest normalisation and what it means · 🔵 Extra beyond
 > For $m=2$ and $\mathbf p=0$, the positive-energy spin sum is $\operatorname{diag}(4,4,0,0)$. Its rank is two. A positive-energy rest solution still has two possible spin states although each has four components in this representation.
@@ -64,16 +81,28 @@ For the causal test at a spacelike separation, the anticommutator of the free sp
 
 <span class="scope-extra-book">extra · book</span> *Free Dirac Hamiltonian and its conserved phase charge*
 
-Put the field in a box so one label $s$ stands for one discrete momentum and spin. Normalise the one-particle spinors to one for this box calculation. The first-quantised Dirac Hamiltonian $h=-i\boldsymbol\alpha\cdot\nabla+\beta m$ has eigenvalues $+E_s$ and $-E_s$. The field expansion places an annihilator $b_s$ on the positive branch and a creator $d_s^\dagger$ on the negative branch. In $H=\int\psi^\dagger h\psi\,d^3x$, orthogonality removes cross terms between different eigenmodes. A single pair of modes contributes
-$$
-H_s=E_s b_s^\dagger b_s-E_s d_s d_s^\dagger .
-$$
-Apply the fermion algebra $d_sd_s^\dagger=1-d_s^\dagger d_s$. Subtracting the constant vacuum energy leaves $H_s^{\rm exc}=E_s(b_s^\dagger b_s+d_s^\dagger d_s)$. In particular $H_s^{\rm exc}d_s^\dagger|0\rangle=E_s d_s^\dagger|0\rangle$. If one tries the bosonic rule $dd^\dagger=1+d^\dagger d$ at this step, the excitation energy of the second branch has the wrong sign and repeatedly adding quanta would lower the energy without bound.
-
-The phase charge is a second measurement. With particle charge $q$, $Q=q\int\psi^\dagger\psi\,d^3x$. The identity operator between the spinors gives both branches the *same* sign before reordering. After subtracting the vacuum charge, $Q_s=q(b_s^\dagger b_s-d_s^\dagger d_s)$. Thus $d_s^\dagger|0\rangle$ has charge $-q$ at energy $+E_s$. The opposite signs for antiparticle energy and charge before the two reorderings come from the two operators being measured. Only the Hamiltonian contains the negative Dirac eigenvalue.
+> [!proposition] Proposition · Antiparticles carry positive excitation energy
+> With fermionic anticommutation and vacuum subtraction, a free Dirac antiparticle has positive energy and the opposite phase charge to its particle.
 
 > [!intuition] Count the change caused by preparing one state
 > Compare the vacuum and the state after one positron is prepared. Energy rises, and electric charge rises by $+e$ if the particle branch describes electrons of charge $-e$. Applying the same creator twice gives zero because $\{d_s^\dagger,d_s^\dagger\}=0$. A positron of another momentum can still be added.
+
+> [!derivation]+ Derivation · Antiparticles carry positive excitation energy
+>
+> **1. Separate positive and negative frequencies in the Hamiltonian.**
+>
+> Put the field in a box so one label $s$ stands for one discrete momentum and spin. Normalise the one-particle spinors to one for this box calculation. The first-quantised Dirac Hamiltonian $h=-i\boldsymbol\alpha\cdot\nabla+\beta m$ has eigenvalues $+E_s$ and $-E_s$. The field expansion places an annihilator $b_s$ on the positive branch and a creator $d_s^\dagger$ on the negative branch. In $H=\int\psi^\dagger h\psi\,d^3x$, orthogonality removes cross terms between different eigenmodes. A single pair of modes contributes
+> $$
+> H_s=E_s b_s^\dagger b_s-E_s d_s d_s^\dagger .
+> $$
+>
+> **2. Reorder one mode and measure its energy.**
+>
+> Apply the fermion algebra $d_sd_s^\dagger=1-d_s^\dagger d_s$. Subtracting the constant vacuum energy leaves $H_s^{\rm exc}=E_s(b_s^\dagger b_s+d_s^\dagger d_s)$. In particular $H_s^{\rm exc}d_s^\dagger|0\rangle=E_s d_s^\dagger|0\rangle$. If one tries the bosonic rule $dd^\dagger=1+d^\dagger d$ at this step, the excitation energy of the second branch has the wrong sign and repeatedly adding quanta would lower the energy without bound.
+>
+> **3. Repeat the calculation for the charge.**
+>
+> The phase charge is a second measurement. With particle charge $q$, $Q=q\int\psi^\dagger\psi\,d^3x$. The identity operator between the spinors gives both branches the *same* sign before reordering. After subtracting the vacuum charge, $Q_s=q(b_s^\dagger b_s-d_s^\dagger d_s)$. Thus $d_s^\dagger|0\rangle$ has charge $-q$ at energy $+E_s$. The opposite signs for antiparticle energy and charge before the two reorderings come from the two operators being measured. Only the Hamiltonian contains the negative Dirac eigenvalue.
 
 This is the free-spinor energy test. The general spin–statistics theorem for all local relativistic fields takes additional assumptions about the vacuum, positivity and Lorentz symmetry. Its axiomatic proof is outside this chapter.
 
@@ -125,7 +154,7 @@ flowchart LR
 1. When can a spin-half field have a Majorana mass?
 2. How many physical photon polarisations for a fixed nonzero momentum?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. When its gauge representation and other exact charges permit a self-conjugate field and the invariant mass term.
 > 2. Two.
 
@@ -135,7 +164,7 @@ flowchart LR
 
 An on-shell massive fermion changes momentum from $p$ to $p'$ at a photon vertex. Show why the gauge-dependent longitudinal propagator does not contribute between two such currents. Then explain why a single ordering of Compton scattering does not give the same check.
 
-> [!derivation]- Worked solution
+> [!solution]- Worked solution
 > 1. Current conservation follows from $k_\mu J^\mu=\bar u(p')(\slashed p'-\slashed p)u(p)=0$. The $\slashed p'$ matrix acts on the outgoing barred spinor and $\slashed p$ on the incoming spinor. Each yields the same mass times the same scalar bilinear, so the difference vanishes.
 > 2. If the propagator changes by a function times $k_\mu k_\nu$, contraction with the two currents produces the product $(k\cdot J)(k\cdot J')$. Thus the exchange amplitude is insensitive to that gauge-dependent term when the current legs meet the stated conditions.
 > 3. In Compton scattering, an external photon's $\slashed k$ next to an internal fermion propagator can be written as the difference of two inverse fermion propagators. The external inverse kills its on-shell spinor. The internal inverse cancels the adjacent internal propagator, leaving a residual term. The two possible photon orderings produce opposite residual terms, so the full amplitude obeys the Ward replacement while either ordering alone generally does not.

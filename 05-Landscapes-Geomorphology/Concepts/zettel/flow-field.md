@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Flow-Field
 
-The complete assemblage of multiple individual lava flows discharged across a landscape by a single active volcanic vent over an extended period.
+> [!result] Source note
+> The complete assemblage of multiple individual lava flows discharged across a landscape by a single active volcanic vent over an extended period.
 
 ## Links
 - generalises:: [[zettel/flow-field-stacking-architecture]] — A flow-field organizes its constituent flows into distinct stacking architectures based on emplacement rates, topography, and viscosity

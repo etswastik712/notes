@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Complete Vector Field
 
-A smooth vector field whose associated maximal flow is defined for all real times, forming a global flow on R x M.
+> [!result] Source note
+> A smooth vector field whose associated maximal flow is defined for all real times, forming a global flow on R x M.
 
 ## Links
 

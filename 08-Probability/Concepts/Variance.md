@@ -15,11 +15,11 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[ilovepdf_merged-1.pdf#page=27|class notes 9 Sep]], [[ilovepdf_merged-1.pdf#page=29|10 Sep]].
 
+> [!definition] Definition
+> $\mathrm{Var}[X]=E[(X-\mu)^2]=E[X^2]-(E[X])^2$; $\sigma=\sqrt{\mathrm{Var}}$; $\mathrm{Var}[aX+b]=a^2\mathrm{Var}[X]$.
+
 > [!intuition] In one picture
 > The average squared distance from the mean: how spread out the distribution is.
-
-> [!key] Definition
-> $\mathrm{Var}[X]=E[(X-\mu)^2]=E[X^2]-(E[X])^2$; $\sigma=\sqrt{\mathrm{Var}}$; $\mathrm{Var}[aX+b]=a^2\mathrm{Var}[X]$.
 
 ## Shortcut and scaling
 $E[(X-\mu)^2]=E[X^2]-2\mu^2+\mu^2$. A shift leaves the spread unchanged; a scale $a$ multiplies it by $a^2$.

@@ -15,11 +15,11 @@ tags: [subject/foundations, type/concept, taught, extra/beyond, src/slides, stat
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the zero-growth isoclines of the competition model and, next, of the predator-prey model ([[04-Competition_25-Aug_2026.pdf#page=11|slide 11]])  ·  🔵 **extra · beyond:** Jacobian stability of interior equilibria
 
+> [!definition] Definition
+> For $\dot x=f(x,y),\ \dot y=g(x,y)$ the **phase plane** is the $(x,y)$ plane. The **zero-growth isoclines** (nullclines) are the curves $f=0$ and $g=0$; the first has purely vertical flow, the second purely horizontal. Equilibria are their intersections. The arrows reverse across each isocline, giving the qualitative picture without solving the equations.
+
 > [!intuition] In one picture
 > Draw the plane of the two populations. One curve marks where species 1 stops changing, another where species 2 stops changing. Where they cross, both are still: an equilibrium. The arrows between show where the system moves.
-
-> [!key] Definition
-> For $\dot x=f(x,y),\ \dot y=g(x,y)$ the **phase plane** is the $(x,y)$ plane. The **zero-growth isoclines** (nullclines) are the curves $f=0$ and $g=0$; the first has purely vertical flow, the second purely horizontal. Equilibria are their intersections. The arrows reverse across each isocline, giving the qualitative picture without solving the equations.
 
 ## Method in four steps, with the vault's examples
 1. Draw the **isoclines** $f=0$ and $g=0$ (nullclines): on the first $x$ is momentarily constant, on the second $y$ is.

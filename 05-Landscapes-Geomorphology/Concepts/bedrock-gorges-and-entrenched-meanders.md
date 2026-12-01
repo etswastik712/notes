@@ -20,7 +20,7 @@ tags: [subject/landscapes, type/concept, taught, src/slides, status/draft]
 
 ![[dec_031.jpg|360]] ![[dec_032.jpg|360]]
 
-> [!key] Key facts
+> [!result] Key facts
 > - River Mula near Bota and a tributary on the Sakur plateau (slide 31).
 > - A natural arch 4 m high and 12 m wide at the head of a knickpoint on a Kukdi tributary at Ane Ghat (slide 32).
 > - Knickpoints retreat upstream by undercutting the soft layer under hard cores.

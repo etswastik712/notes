@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Coupon Collector Draw Independence and Conditioning
 
-A technique using complement probabilities under independent multinomial draws to evaluate the joint and conditional probabilities of observing specific stamp types across k trials.
+> [!result] Source note
+> A technique using complement probabilities under independent multinomial draws to evaluate the joint and conditional probabilities of observing specific stamp types across k trials.
 
 $$P[A_i] = 1 - (1 - p_i)^k$$
 

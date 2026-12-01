@@ -15,11 +15,11 @@ tags: [subject/thermo, type/concept, extra/beyond, src/own-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🔵 **Extra · beyond** ([[THX1 Diffusion Random Walks and the Heat Equation]] §2–§3; the Landscapes version is [[LS12 Hillslope Transport and the Diffusion Equation]]).
 
+> [!definition] Definition and key results
+> $\partial_tu=D\nabla^2u$. Kernel $e^{-x^2/4Dt}/\sqrt{4\pi Dt}$, front width $\propto\sqrt{Dt}$, sinusoid decays at $Dk^2$, step gives $\operatorname{erfc}(x/2\sqrt{Dt})$, periodic forcing penetrates $\delta=\sqrt{2\kappa/\omega}$. Diffusion times $L^2/2D$.
+
 > [!intuition] In one picture
 > Conservation plus a flux down the gradient: the lumps flatten, the short wavelengths first.
-
-> [!key] Definition and key results
-> $\partial_tu=D\nabla^2u$. Kernel $e^{-x^2/4Dt}/\sqrt{4\pi Dt}$, front width $\propto\sqrt{Dt}$, sinusoid decays at $Dk^2$, step gives $\operatorname{erfc}(x/2\sqrt{Dt})$, periodic forcing penetrates $\delta=\sqrt{2\kappa/\omega}$. Diffusion times $L^2/2D$.
 
 > [!pitfall] Pitfall
 > $D$ is not a velocity: it has units length²/time, so the front moves ever more slowly.

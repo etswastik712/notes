@@ -90,12 +90,14 @@ Put six ligands on $\pm x,\pm y,\pm z$. Group theory ([[Symmetry Labels a b e t]
 
 $$\Delta_O\;(=10\,Dq)\;=\;E(e_g)-E(t_{2g}).$$
 
-> [!derivation] Why $+\tfrac35\Delta_O$ and $-\tfrac25\Delta_O$
-> The average energy of the five orbitals is unchanged by redistributing the ligand charge from a sphere to six points (the **barycentre rule**, valid for every geometry; Huheey p.398, S&A Fig. 20.2). With $e_g$ at $+x$ and $t_{2g}$ at $-y$:
+> [!derivation] Derivation · Why $+\tfrac35\Delta_O$ and $-\tfrac25\Delta_O$
+> **1.** The average energy of the five orbitals is unchanged by redistributing the ligand charge from a sphere to six points (the **barycentre rule**, valid for every geometry; Huheey p.398, S&A Fig. 20.2).
+>
+> **2.** With $e_g$ at $+x$ and $t_{2g}$ at $-y$:
 > $$2x+3(-y)=0,\qquad x-(-y)=\Delta_O\;\Rightarrow\; x=\tfrac35\Delta_O,\; y=\tfrac25\Delta_O.$$
 > In $Dq$: $e_g=+6\,Dq$, $t_{2g}=-4\,Dq$.
 
-> [!derivation] Where the numbers come from, from first principles (🔵)
+> [!derivation] Derivation · Where the numbers come from, from first principles (🔵)
 > Expand the potential of point charges at $\mathbf R_i$ in spherical harmonics. The $l=0$ term shifts all five orbitals together; $l=2$ and $l=4$ do the splitting. For a **cubic** arrangement ($O_h$, $T_d$, cube) the $l=2$ term vanishes and the splitting is proportional to $\sum_i X_4(\hat R_i)$ with $X_4=x^4+y^4+z^4-\tfrac35$ on the unit sphere.
 > - octahedron (6 vertices $(\pm1,0,0)$…): $X_4=1-\tfrac35=+\tfrac25$ each, sum $=+\tfrac{12}{5}$
 > - cube (8 corners $(\pm1,\pm1,\pm1)/\sqrt3$): $X_4=\tfrac13-\tfrac35=-\tfrac4{15}$ each, sum $=-\tfrac{32}{15}$, ratio to the octahedron $=-\tfrac89$
@@ -191,10 +193,12 @@ $$\mathrm{LFSE}=(-0.4\,n_{t}+0.6\,n_{e})\Delta_O+(\text{extra pairs})\,P.$$
 
 (S&A tabulate the stabilisation as positive numbers; I keep the sign of an energy, so "LFSE = −0.4" means 0.4$\Delta_O$ *below* the barycentre. Both conventions appear; quote the magnitude and say "stabilisation".) Reproduced in `ch10_numbers.py §B`.
 
-> [!derivation] Why all four spin-state crossovers are at $\Delta_O=P$ (🔵)
-> From the table, the energy difference low − high spin is
+> [!derivation] Derivation · Why all four spin-state crossovers are at $\Delta_O=P$ (🔵)
+> **1.** From the table, the energy difference low − high spin is
 > $$E_{LS}-E_{HS}=-(\Delta\text{LFSE})\,\Delta_O+(\Delta\text{pairs})\,P:\quad d^4:\ -1.0\Delta_O+1P;\ d^5:\ -2.0\Delta_O+2P;\ d^6:\ -2.0\Delta_O+2P;\ d^7:\ -1.0\Delta_O+1P.$$
-> Each has the same **ratio** of $\Delta_O$-gain to $P$-cost (the number of electrons moved from $e_g$ to $t_{2g}$ equals the number of extra pairs formed), so each vanishes at **$\Delta_O=P$**. Because $P$ depends on the ion ($d^5$ largest) and $\Delta_O$ on ligand and metal, the switch point in the spectrochemical series is **not universal** (S&A p.477), but the criterion is.
+> Each has the same **ratio** of $\Delta_O$-gain to $P$-cost (the number of electrons moved from $e_g$ to $t_{2g}$ equals the number of extra pairs formed), so each vanishes at **$\Delta_O=P$**.
+>
+> **2.** Because $P$ depends on the ion ($d^5$ largest) and $\Delta_O$ on ligand and metal, the switch point in the spectrochemical series is **not universal** (S&A p.477), but the criterion is.
 
 > [!example] Examples to know (computed in `§F`)
 > | complex | $\Delta_O$ (cm$^{-1}$) | $P$ free ion | $\Delta_O/P$ | state |
@@ -361,7 +365,8 @@ $$\mathrm{Ba^{2+}<Sr^{2+}<Ca^{2+}<Mg^{2+}<Mn^{2+}<Fe^{2+}<Co^{2+}<Ni^{2+}<Cu^{2+
 
 ### 9.5 Octahedral versus tetrahedral: OSPE and spinels
 
-The **octahedral site preference energy** is the LFSE of the octahedral (high-spin) arrangement minus that of the tetrahedral one (same ligand, $\Delta_T=\frac49\Delta_O$). It is zero for $d^0$, high-spin $d^5$ and $d^{10}$ and largest ($0.844\,\Delta_O$) for **$d^3$ and $d^8$** (Cr$^{3+}$, Ni$^{2+}$): they "strongly prefer an octahedral geometry" (S&A p.482). $d^4,d^9$ prefer it moderately (and the Jahn–Teller effect adds to it); $d^1,d^2,d^6,d^7$ are only mildly disfavoured in tetrahedral coordination: tetrahedral $\mathrm{VCl_4}$ (V(IV), $d^1$) and the halides $[\mathrm{CoX_4}]^{2-}$ (Co(II), $d^7$) are common. (Not V(II): that is $d^3$, the configuration with the *largest* octahedral preference.) For strong-field ligands the **low-spin** octahedral LFSE is larger still, so the preference grows.
+> [!definition] Definition
+> The **octahedral site preference energy** is the LFSE of the octahedral (high-spin) arrangement minus that of the tetrahedral one (same ligand, $\Delta_T=\frac49\Delta_O$). It is zero for $d^0$, high-spin $d^5$ and $d^{10}$ and largest ($0.844\,\Delta_O$) for **$d^3$ and $d^8$** (Cr$^{3+}$, Ni$^{2+}$): they "strongly prefer an octahedral geometry" (S&A p.482). $d^4,d^9$ prefer it moderately (and the Jahn–Teller effect adds to it); $d^1,d^2,d^6,d^7$ are only mildly disfavoured in tetrahedral coordination: tetrahedral $\mathrm{VCl_4}$ (V(IV), $d^1$) and the halides $[\mathrm{CoX_4}]^{2-}$ (Co(II), $d^7$) are common. (Not V(II): that is $d^3$, the configuration with the *largest* octahedral preference.) For strong-field ligands the **low-spin** octahedral LFSE is larger still, so the preference grows.
 
 ![[fig_ch10_lfse.png]]
 *Figure CH10.18. A: LFSE for octahedral high spin, octahedral low spin (before the pairing cost) and tetrahedral. B: the OSPE in units of $\Delta_O$. C: OSPE in kJ mol$^{-1}$ with the aqua $\Delta_O$ (computed, matches Huheey Table 11.9 and the numbers quoted in the text: Ni$^{2+}$ 86, Mn$^{3+}$ 106, Co$^{2+}$ 29.3, Cr$^{3+}$ 176, Fe$^{2+}$ ≈ 15–17).*
@@ -437,7 +442,7 @@ CFT explains **patterns** and *trends in magnitude of the energies*, but:
 14. **Co(III).** Why is $[\mathrm{Co(OH_2)_6}]^{3+}$ a strong oxidant but $[\mathrm{Co(en)_3}]^{3+}$ is stable? Estimate the factor in $K_{ox}/K_{red}$ from $E^\circ=+1.83$ and $+0.18$ V.
 15. **Irving–Williams.** Why does $K_f$ for $\mathrm{Cu^{2+}}$ exceed that of $\mathrm{Ni^{2+}}$ with the same ligand, and why does it fall at $\mathrm{Zn^{2+}}$?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $\mathrm{Cr^{2+}}$ is $d^4$. Weak: $t_{2g}^3e_g^1$, $N=4$, LFSE $=-0.6\Delta_O$, **Jahn–Teller active (strong)** ($e_g^1$). Strong: $t_{2g}^4$, $N=2$, LFSE $=-1.6\Delta_O+P$, only weakly active ($t_{2g}$ degeneracy).
 > 2. $\Delta_O/P=0.71<1$: **high spin**, $t_{2g}^4e_g^2$, $N=4$, $\mu_{so}=\sqrt{4\cdot6}=4.90\,\mu_B$; LFSE $=0.4\times10\,400=4160$ cm$^{-1}=49.8$ kJ mol$^{-1}$.
 > 3. $d^6$ low spin: $2.4\Delta_O-2P=2.4\times32\,200-2\times14\,600=77\,280-29\,200=48\,100$ cm$^{-1}=\mathbf{575}$ kJ mol$^{-1}$ (with the free-ion $P$; less if $P$ is reduced in the complex).

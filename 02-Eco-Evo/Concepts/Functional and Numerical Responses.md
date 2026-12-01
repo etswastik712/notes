@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, extra/book, src/book, src/paper, status/dr
 > [!syllabus] In the syllabus vs extra
 > 🟡 **extra · book:** Molles Ch. 14 (tier to be confirmed from the mandatory 'relevant sections'; not on the lecture slides)
 
+> [!definition] Definition
+> **Functional response:** prey eaten per predator per unit time as a function of prey density $N$. Type I: linear to a ceiling; Type II: saturating, $f(N)=aN/(1+ahN)$ with attack rate $a$ and handling time $h$; Type III: sigmoid. **Numerical response:** predator density or birth rate as a function of prey density.
+
 > [!intuition] In one picture
 > Two answers to 'what happens when prey get denser?': each predator eats more (functional response), and there are more predators (numerical response).
-
-> [!key] Definition
-> **Functional response:** prey eaten per predator per unit time as a function of prey density $N$. Type I: linear to a ceiling; Type II: saturating, $f(N)=aN/(1+ahN)$ with attack rate $a$ and handling time $h$; Type III: sigmoid. **Numerical response:** predator density or birth rate as a function of prey density.
 
 > [!verify] Check
 > Not covered on the slides. Check which parts of Molles Ch. 14 are the 'relevant sections' (mandatory = syllabus) and re-tier this note accordingly.

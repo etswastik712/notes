@@ -72,7 +72,7 @@ flowchart LR
 The lithosphere is not a fluid: on time scales of millions of years it behaves elastically and *bends* under loads. Flexure explains why isostasy of narrow features is not local.
 
 
-> [!derivation] 🔵 Extra (not derived in the slides): Thin elastic plate on a fluid mantle
+> [!derivation] Derivation · 🔵 Extra (not derived in the slides): Thin elastic plate on a fluid mantle
 > *Bending.* Take a plate of thickness $T_e$ deflected downward by $w(x)$. To first order in the slope the plate is curved with curvature $w”$; a horizontal fibre at height $z$ above the mid-plane is stretched/compressed by the strain $\epsilon=-z w”$ (top fibres shorten when the plate curves downward at the ends). With Hooke's law $\sigma=E'\epsilon$ ($E'=E/(1-\nu^2)$ for plane strain), the bending moment per unit width is $M=\int\sigma z \mathrm{d} z=-E'w”\int_{-T_e/2}^{T_e/2}z^2 \mathrm{d} z=-D w”$ with the *flexural rigidity* $D=E'T_e^3/12=\dfrac{ET_e^3}{12(1-\nu^2)}$ (sign convention aside). *Force balance* on a slice $\mathrm{d} x$: shear force $V=\mathrm{d} M/\mathrm{d} x$ and $\mathrm{d} V/\mathrm{d} x=q-\Delta\rho g w$ ($q$ = applied downward load per area; the restoring buoyancy of displaced mantle is $\Delta\rho g w$ with $\Delta\rho=\rho_m-\rho_\mathrm{fill}$). Hence
 >
 >
@@ -106,7 +106,7 @@ The lithosphere is not a fluid: on time scales of millions of years it behaves e
 
 
 <!-- ls-depth:LS10:1 -->
-> [!derivation] 🔵 Extra (computed): what the flexural rigidity means in kilometres of rock
+> [!derivation] Derivation · 🔵 Extra (computed): what the flexural rigidity means in kilometres of rock
 > The rigidity $D=ET_e^3/12(1-\nu^2)$ of a plate of elastic thickness $T_e$ ($E=70$ GPa, $\nu=0.25$) is very sensitive to $T_e$: $T_e=10$ km: $D=6.2\times10^{21}$ N m; **25 km: $9.7\times10^{22}$**; 50 km: $7.8\times10^{23}$; 100 km: $6.2\times10^{24}$ (a factor 8 for each doubling). The value $D=10^{23}$ N m used as an illustration in [[Fourier and Laplace Transforms]] is therefore a plate of **$T_e\approx25$ km**. Its flexural parameter $\alpha=(4D/\Delta\rho g)^{1/4}$ depends on what fills the bending space: empty ($\Delta\rho=3300$): $\alpha=59$ km (wavelength $2\pi\alpha=373$ km); water-filled ($2300$): $65$ km; **sediment-filled foreland basin ($900$): $82$ km ($515$ km)**. Infilling with sediment widens the basin because the restoring buoyancy is weaker.
 > **The Fourier view.** The plate acts as a *low-pass filter* on topography: $1/(1+(k/k_c)^4)$ with half-compensation at $\lambda=2\pi(D/\Delta\rho g)^{1/4}=263$ km ([[Fourier and Laplace Transforms]] §6.3). Short loads (a single volcano, a small thrust sheet) are carried by the plate's strength and produce a local, shallow, narrow flexure; broad loads (an orogen) are compensated as if the plate were not there (Airy, [[LS07 Isostasy]]). This is the content of T&S's Figure 3–27 on the degree of compensation as a function of wavelength.
 
@@ -139,7 +139,7 @@ The lithosphere is not a fluid: on time scales of millions of years it behaves e
 > The data (slide 80, log–log, Currie et al. 1962) show that the dominant wavelength $\lambda$ of folds in a strong layer of thickness $h$ obeys $\lambda/h\approx31.4$ over six orders of magnitude (from mm-thick veneers to km-thick strata). The following derivation shows why, and what $31.4$ means.
 
 
-> [!derivation] 🔵 Extra (not derived in the slides): Dominant fold wavelength (Biot–Ramberg)
+> [!derivation] Derivation · 🔵 Extra (not derived in the slides): Dominant fold wavelength (Biot–Ramberg)
 > Model: a competent layer of viscosity $\mu_l$ and thickness $h$ in an infinite medium of viscosity $\mu_m\ll\mu_l$, compressed by a horizontal force per unit width $P$ (compressive). Treat the layer as a thin viscous plate deflected by $w=w_0\mathrm{e}^{qt}\cos kx$.
 > *Plate*: the elastic bending law $M=-Dw”$ with $D=E'h^3/12$ becomes viscous if strain $\to$ strain rate and $E'\to4\mu_l$ ($E=3\mu$ for an incompressible material, $\nu=\tfrac12$, $E'=E/(1-\nu^2)=4\mu$): $M=-D_v \partial_tw”$, $D_v=\mu_lh^3/3$.
 > *Medium*: each side of the layer resists its motion with the normal stress $2\mu_mk \dot w$ derived in Chapter 7, so the two sides give a total $4\mu_mk\dot w$.
@@ -176,16 +176,23 @@ The lithosphere is not a fluid: on time scales of millions of years it behaves e
 > A side view of layered coloured sand shortened from one side by a moving wall (a “push” from the left in the picture): the sand piles into a wedge whose surface slope is $\sim10^\circ$ (pink line) and whose thrust-bounded slices stack up in sequence; the three marked heights ($5.7$, $8$, $8$ cm) show that, as the wedge is shortened, its height increases while the slope of its surface stays the same: the wedge grows *self-similarly*, keeping a constant *taper*.
 
 
-> [!derivation] 🔵 Extra (not derived in the slides): A depth-integrated force balance for a wedge (scaling)
-> Let a wedge with surface slope $\alpha$ and base dipping $\beta$ (small angles) have thickness $H=(\alpha+\beta)s$ at distance $s$ from its toe. Consider the slice between $s$ and $s+\mathrm{d} s$. Assume the rock is everywhere on the point of Coulomb failure under horizontal compression, so that the horizontal stress is a constant multiple $K$ of the vertical (lithostatic) one, $\sigma_h=K\rho gz$, with $K=(1+\sin\phi)/(1-\sin\phi)$ from the Mohr-circle result above. The horizontal force per width on a vertical section is $\Sigma=\int_0^H\sigma_h\mathrm{d} z=K\rho gH^2/2$. Balance of horizontal forces on the slice: $\mathrm{d}\Sigma/\mathrm{d} s$ equals the horizontal components of the basal traction: friction $f_b\sigma_b$ and the tilt of the normal stress $\sigma_b\beta$, with basal normal stress $\sigma_b\approx\rho gH$:
+> [!derivation] Derivation · 🔵 Extra (not derived in the slides): A depth-integrated force balance for a wedge (scaling)
+> **1.** Let a wedge with surface slope $\alpha$ and base dipping $\beta$ (small angles) have thickness $H=(\alpha+\beta)s$ at distance $s$ from its toe. Consider the slice between $s$ and $s+\mathrm{d} s$. Assume the rock is everywhere on the point of Coulomb failure under horizontal compression, so that the horizontal stress is a constant multiple $K$ of the vertical (lithostatic) one, $\sigma_h=K\rho gz$, with $K=(1+\sin\phi)/(1-\sin\phi)$ from the Mohr-circle result above.
+>
+> **2.** The horizontal force per width on a vertical section is $\Sigma=\int_0^H\sigma_h\mathrm{d} z=K\rho gH^2/2$. Balance of horizontal forces on the slice: $\mathrm{d}\Sigma/\mathrm{d} s$ equals the horizontal components of the basal traction: friction $f_b\sigma_b$ and the tilt of the normal stress $\sigma_b\beta$, with basal normal stress $\sigma_b\approx\rho gH$:
 >
 >
 > $$
 > K\rho gH\frac{\mathrm{d} H}{\mathrm{d} s}=(f_b+\beta)\rho gH\quad\Longrightarrow\quad\boxed{\alpha+\beta\approx\frac{f_b+\beta}{K}}
 > $$
 >
+> **3.** The taper is constant along the wedge (independent of $s$ and of size), as observed.
 >
-> The taper is constant along the wedge (independent of $s$ and of size), as observed. It *increases* with basal friction $f_b$ and decreases with internal friction ($K$ grows with $\phi$). The intuition: the wedge must be pushed forward over its base. A sticky base resists sliding, so the wedge has to thicken, and a steeper slope gives the weight needed to overcome the basal drag. A strong interior can transmit large horizontal stresses without failing, so it can push a long, thin wedge without piling up. The taper is the slope at which the wedge is everywhere just on the point of failing and just able to slide; pore-fluid pressure reduces both $f_b\sigma_b$ and strength. *Sandbox numbers*: $\phi=30^\circ$ ($K=3$), $f_b\approx0.4$, $\beta=0$: $\alpha\approx0.13$ rad $=7.6^\circ$ — the order of the $10^\circ$ measured. (Exact critical-taper theory of Davis, Suppe and Dahlen 1983 replaces $K$ by a function of $\phi,f_b,\alpha,\beta$; the structure is the same, the coefficient changes by $\mathcal{O}\!\left(1\right)$.)
+> **4.** It *increases* with basal friction $f_b$ and decreases with internal friction ($K$ grows with $\phi$).
+>
+> **5.** The intuition: the wedge must be pushed forward over its base. A sticky base resists sliding, so the wedge has to thicken, and a steeper slope gives the weight needed to overcome the basal drag. A strong interior can transmit large horizontal stresses without failing, so it can push a long, thin wedge without piling up.
+>
+> **6.** The taper is the slope at which the wedge is everywhere just on the point of failing and just able to slide; pore-fluid pressure reduces both $f_b\sigma_b$ and strength. *Sandbox numbers*: $\phi=30^\circ$ ($K=3$), $f_b\approx0.4$, $\beta=0$: $\alpha\approx0.13$ rad $=7.6^\circ$ — the order of the $10^\circ$ measured. (Exact critical-taper theory of Davis, Suppe and Dahlen 1983 replaces $K$ by a function of $\phi,f_b,\alpha,\beta$; the structure is the same, the coefficient changes by $\mathcal{O}\!\left(1\right)$.)
 
 
 > [!example] ❓ Question on the slides: Slide 90: similarities and differences between the experiment and the real Himalaya
@@ -209,8 +216,16 @@ The lithosphere is not a fluid: on time scales of millions of years it behaves e
 > Left (Beaumont-type channel-flow model): early *tunnelling* stage (Eocene–Oligocene): hot weak mid-crust (pink, HHCS, channel) flows south beneath the Himalayan front (THS = Tethys, LHS = Lesser Himalaya; STD, MCT = normal and thrust shear zones) while surface erosion is diffuse; later (Miocene) heavy monsoon rain *focuses* erosion on the southern front, which pulls the channel to the surface (localised exhumation). Precipitation shapes the structure. Right (Raymo and Ruddiman 1992, review): benthic $\delta^{18}$O (rising = colder and more ice) and atmospheric CO$_2$ (ppm) for the last 40 Myr: as CO$_2$ falls, ice sheets appear (Antarctica $\sim34$ Ma, Northern Hemisphere $\sim3$ Ma). The proposal: uplift of the Himalaya–Tibet raised chemical weathering rates and lowered CO$_2$. “Tectonics controls climate; climate influences erosion”.
 
 
-> [!derivation] 🔵 Extra (not derived in the slides): Silicate weathering as a thermostat: a two-line model
-> Weathering of Ca-silicate rock by carbonic acid, followed by carbonate precipitation in the ocean (slide 104), gives the net reaction $\mathrm{CaSiO_3+CO_2\to CaCO_3+SiO_2}$: each mole of Ca-silicate weathered removes one mole of CO$_2$. The reverse, in metamorphism at subduction zones and volcanoes, returns CO$_2$ at a rate $V$. Let $C$ be atmosphere–ocean CO$_2$ and suppose the weathering flux is $W=\epsilon C^{\beta}$, where $\epsilon$ rises with the supply of fresh rock (uplift and erosion) and with temperature ($T$ rises with $C$ through the greenhouse effect, a negative feedback that stabilises the system). Steady state: $V=\epsilon C^\beta$, so $C=(V/\epsilon)^{1/\beta}$. If uplift raises $\epsilon$ by a factor $2$, the new steady CO$_2$ is lower by the factor $2^{-1/\beta}$ ($1/2$ for $\beta=1$, $1/4$ for $\beta=\tfrac12$): a geologically slow ($\sim10^5$–$10^6$ yr) cooling forced by tectonics. The deck's chain: uplift $\to$ weathering/erosion $\uparrow$ $\to$ CO$_2$ $\downarrow$ $\to$ cooling $\to$ glaciers, which in turn erode (Chapter 14), while monsoon changes feed back on the Himalayan structure.
+> [!derivation] Derivation · 🔵 Extra (not derived in the slides): Silicate weathering as a thermostat: a two-line model
+> **1.** Weathering of Ca-silicate rock by carbonic acid, followed by carbonate precipitation in the ocean (slide 104), gives the net reaction $\mathrm{CaSiO_3+CO_2\to CaCO_3+SiO_2}$: each mole of Ca-silicate weathered removes one mole of CO$_2$.
+>
+> **2.** The reverse, in metamorphism at subduction zones and volcanoes, returns CO$_2$ at a rate $V$.
+>
+> **3.** Let $C$ be atmosphere–ocean CO$_2$ and suppose the weathering flux is $W=\epsilon C^{\beta}$, where $\epsilon$ rises with the supply of fresh rock (uplift and erosion) and with temperature ($T$ rises with $C$ through the greenhouse effect, a negative feedback that stabilises the system). Steady state: $V=\epsilon C^\beta$, so $C=(V/\epsilon)^{1/\beta}$.
+>
+> **4.** If uplift raises $\epsilon$ by a factor $2$, the new steady CO$_2$ is lower by the factor $2^{-1/\beta}$ ($1/2$ for $\beta=1$, $1/4$ for $\beta=\tfrac12$): a geologically slow ($\sim10^5$–$10^6$ yr) cooling forced by tectonics.
+>
+> **5.** The deck's chain: uplift $\to$ weathering/erosion $\uparrow$ $\to$ CO$_2$ $\downarrow$ $\to$ cooling $\to$ glaciers, which in turn erode (Chapter 14), while monsoon changes feed back on the Himalayan structure.
 
 <!-- ls-depth:LS10:2 -->
 > [!intuition] Context: "chicken or egg", the 1990 argument (A&A ch. 3)

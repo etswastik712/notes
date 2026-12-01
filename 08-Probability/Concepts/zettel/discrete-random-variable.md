@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Discrete Random Variable
 
-A random variable that takes at most countably many values (either a finite or countably infinite set) in the real numbers.
+> [!result] Source note
+> A random variable that takes at most countably many values (either a finite or countably infinite set) in the real numbers.
 
 ## Links
 - special-case-of:: [[zettel/random-variable]] — A discrete random variable restricts the general image of a random variable to at most countably many values

@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Overall Phase vs Relative Phase
 
-Multiplying an entire quantum state by a global phase factor exp(i*alpha) has no observable physical effect, whereas the relative phase between distinct component states in a superposition directly determines physical interference patterns.
+> [!result] Source note
+> Multiplying an entire quantum state by a global phase factor exp(i*alpha) has no observable physical effect, whereas the relative phase between distinct component states in a superposition directly determines physical interference patterns.
 
 $$\Psi'(x, t) = e^{i\alpha} \Psi(x, t)$$
 

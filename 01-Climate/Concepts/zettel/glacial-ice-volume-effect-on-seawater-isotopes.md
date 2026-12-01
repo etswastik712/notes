@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Glacial Ice Volume Effect on Seawater Isotopes
 
-The mass-balance mechanism whereby the preferential sequestration of isotopically light water into continental ice sheets increases the mean isotopic ratio of remaining seawater in proportion to sea level drop.
+> [!result] Source note
+> The mass-balance mechanism whereby the preferential sequestration of isotopically light water into continental ice sheets increases the mean isotopic ratio of remaining seawater in proportion to sea level drop.
 
 ## Links
 - needs:: [[zettel/oxygen-isotope-ratio]] — Uses the isotopic difference between continental ice and seawater reservoirs to model seawater delta-18O changes

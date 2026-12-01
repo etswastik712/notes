@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the model, the roles of $r$ and $K$, and the four panels $r=1.3,\ 2.3,\ 2.5,\ 3.3$ ([[04_PopDyn_Chaos_18Aug_2026.pdf#page=24|slide 24]], [[04_PopDyn_Chaos_18Aug_2026.pdf#page=25|slide 25]])
 
+> [!definition] Definition
+> $$n_{t+1}=n_t\exp\!\Big[r\Big(1-\frac{n_t}{K}\Big)\Big].$$ Fixed points $0$ and $K$; at $K$ the slope of the map is $1-r$, so $K$ is stable for $0<r<2$. $r$ sets the qualitative behaviour (stable point, 2-cycle, 4-cycle, …, chaos); $K$ only rescales. The map stays positive.
+
 > [!intuition] In one picture
 > Each generation the population is multiplied by a growth factor $e^{r(1-n/K)}$ that is large when $n$ is small and falls below 1 when $n$ exceeds $K$. A strong overshoot can then crash it far below $K$.
-
-> [!key] Definition
-> $$n_{t+1}=n_t\exp\!\Big[r\Big(1-\frac{n_t}{K}\Big)\Big].$$ Fixed points $0$ and $K$; at $K$ the slope of the map is $1-r$, so $K$ is stable for $0<r<2$. $r$ sets the qualitative behaviour (stable point, 2-cycle, 4-cycle, …, chaos); $K$ only rescales. The map stays positive.
 
 > [!verify] Check
 > The slide labels its $r=2.5$ panel a '4-point limit cycle'. Numerically the Ricker map has period 2 at $r=2.5$ (the second doubling is at $r=2.5265$, the 4-cycle exists for $2.5265<r<2.6564$; `scripts/ee03_numbers.py`). The slide's own bifurcation diagram puts the second split above 2.5. Likely a plotting value slip; check with the instructor.

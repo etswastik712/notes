@@ -15,11 +15,11 @@ tags: [subject/chemistry, type/concept, taught, src/slides, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[chem pre-ms .pdf#page=98|slide 98]].
 
+> [!definition] Definition and key results
+> $E=3n-6$ edges and $F=2n-4$ faces for $n$ vertices: octahedron 12/8, icosahedron 30/20. Closo series $n=5$–12: trigonal bipyramid, octahedron, pentagonal bipyramid, dodecahedron, tricapped trigonal prism, bicapped square antiprism, octadecahedron, icosahedron.
+
 > [!intuition] In one picture
 > A polyhedron whose faces are all triangles: the natural shape for atoms sharing electrons across three centres.
-
-> [!key] Definition and key results
-> $E=3n-6$ edges and $F=2n-4$ faces for $n$ vertices: octahedron 12/8, icosahedron 30/20. Closo series $n=5$–12: trigonal bipyramid, octahedron, pentagonal bipyramid, dodecahedron, tricapped trigonal prism, bicapped square antiprism, octadecahedron, icosahedron.
 
 Nido and arachno clusters are closo deltahedra with one or two vertices removed.
 

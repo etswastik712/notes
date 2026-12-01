@@ -86,32 +86,34 @@ the amplitude grows **linearly in time** until the oscillations are no longer sm
 
 ## 3. Several degrees of freedom (LL §23)
 ### 3.1 The Lagrangian and the equations of motion
-Let $U(q_1,\dots,q_s)$ have a minimum at $q_{i0}$. With $x_i=q_i-q_{i0}$ (23.1), expanding to second order gives a positive-definite quadratic form
-
-$$U=\tfrac12\sum_{i,k}k_{ik}x_ix_k,\quad k_{ik}=k_{ki}\ \ (23.2);\qquad T=\tfrac12\sum_{i,k}m_{ik}\dot x_i\dot x_k,\quad m_{ik}=a_{ik}(q_0)=m_{ki}\ \ (23.3),$$
-
-because $T$ is already quadratic in the velocities (CM02 §3, LL (5.5)). Hence
-
-$$L=\tfrac12\sum_{i,k}\bigl(m_{ik}\dot x_i\dot x_k-k_{ik}x_ix_k\bigr)\qquad(23.4).$$
-
-Using the symmetry of $m_{ik}$ and $k_{ik}$, $\partial L/\partial\dot x_i=\sum_km_{ik}\dot x_k$ and $\partial L/\partial x_i=-\sum_kk_{ik}x_k$, so Lagrange's equations are $s$ linear homogeneous ODEs with constant coefficients:
-
-$$\sum_km_{ik}\ddot x_k+\sum_kk_{ik}x_k=0\qquad(i=1,\dots,s)\qquad(23.5).$$
+> [!derivation] Derivation · The Lagrangian and the equations of motion
+> **1.** Let $U(q_1,\dots,q_s)$ have a minimum at $q_{i0}$. With $x_i=q_i-q_{i0}$ (23.1), expanding to second order gives a positive-definite quadratic form
+>
+> $$U=\tfrac12\sum_{i,k}k_{ik}x_ix_k,\quad k_{ik}=k_{ki}\ \ (23.2);\qquad T=\tfrac12\sum_{i,k}m_{ik}\dot x_i\dot x_k,\quad m_{ik}=a_{ik}(q_0)=m_{ki}\ \ (23.3),$$
+>
+> **2.** because $T$ is already quadratic in the velocities (CM02 §3, LL (5.5)). Hence
+>
+> $$L=\tfrac12\sum_{i,k}\bigl(m_{ik}\dot x_i\dot x_k-k_{ik}x_ix_k\bigr)\qquad(23.4).$$
+>
+> **3.** Using the symmetry of $m_{ik}$ and $k_{ik}$, $\partial L/\partial\dot x_i=\sum_km_{ik}\dot x_k$ and $\partial L/\partial x_i=-\sum_kk_{ik}x_k$, so Lagrange's equations are $s$ linear homogeneous ODEs with constant coefficients:
+>
+> $$\sum_km_{ik}\ddot x_k+\sum_kk_{ik}x_k=0\qquad(i=1,\dots,s)\qquad(23.5).$$
 
 ### 3.2 Eigenfrequencies and mode shapes
-Try $x_k=A_ke^{i\omega t}$ (23.6): $\sum_k(-\omega^2m_{ik}+k_{ik})A_k=0$ (23.7), which has non-zero solutions only if
-
-$$\boxed{\det\bigl(k_{ik}-\omega^2m_{ik}\bigr)=0}\qquad(23.8),$$
-
-the **characteristic equation**, of degree $s$ in $\omega^2$, with roots $\omega_\alpha^2$ ($\alpha=1,\dots,s$), the **eigenfrequencies**. The roots are **real and positive**. LL give two arguments: an imaginary part of $\omega$ would give an exponentially growing or decaying factor and so a varying energy $E=U+T$, which is impossible; and, multiplying (23.7) by $A_i^*$ and summing,
-
-$$\omega^2=\frac{\sum k_{ik}A_i^*A_k}{\sum m_{ik}A_i^*A_k},$$
-
-a ratio of two real positive-definite Hermitian forms. For distinct roots the amplitudes $A_{k\alpha}$ are proportional to the minors of the determinant (23.8) at $\omega=\omega_\alpha$ (the **mode shape**), and the general solution is the real part of a sum of $s$ terms,
-
-$$x_k=\mathrm{Re}\sum_\alpha\Delta_{k\alpha}C_\alpha e^{i\omega_\alpha t}=\sum_\alpha\Delta_{k\alpha}\Theta_\alpha,\quad\Theta_\alpha=\mathrm{Re}[C_\alpha e^{i\omega_\alpha t}]\quad(23.9)\text{-}(23.10):$$
-
-the time variation of each coordinate is a superposition of $s$ simple periodic oscillations with arbitrary amplitudes and phases but fixed frequencies.
+> [!derivation] Derivation · Eigenfrequencies and mode shapes
+> **1.** Try $x_k=A_ke^{i\omega t}$ (23.6): $\sum_k(-\omega^2m_{ik}+k_{ik})A_k=0$ (23.7), which has non-zero solutions only if
+>
+> $$\boxed{\det\bigl(k_{ik}-\omega^2m_{ik}\bigr)=0}\qquad(23.8),$$
+>
+> **2.** the **characteristic equation**, of degree $s$ in $\omega^2$, with roots $\omega_\alpha^2$ ($\alpha=1,\dots,s$), the **eigenfrequencies**. The roots are **real and positive**. LL give two arguments: an imaginary part of $\omega$ would give an exponentially growing or decaying factor and so a varying energy $E=U+T$, which is impossible; and, multiplying (23.7) by $A_i^*$ and summing,
+>
+> $$\omega^2=\frac{\sum k_{ik}A_i^*A_k}{\sum m_{ik}A_i^*A_k},$$
+>
+> **3.** a ratio of two real positive-definite Hermitian forms. For distinct roots the amplitudes $A_{k\alpha}$ are proportional to the minors of the determinant (23.8) at $\omega=\omega_\alpha$ (the **mode shape**), and the general solution is the real part of a sum of $s$ terms,
+>
+> $$x_k=\mathrm{Re}\sum_\alpha\Delta_{k\alpha}C_\alpha e^{i\omega_\alpha t}=\sum_\alpha\Delta_{k\alpha}\Theta_\alpha,\quad\Theta_\alpha=\mathrm{Re}[C_\alpha e^{i\omega_\alpha t}]\quad(23.9)\text{-}(23.10):$$
+>
+> **4.** the time variation of each coordinate is a superposition of $s$ simple periodic oscillations with arbitrary amplitudes and phases but fixed frequencies.
 
 ### 3.3 Normal coordinates
 Regarding (23.9) as $s$ equations for the $s$ unknowns $\Theta_\alpha$, one may express the $\Theta_\alpha$ through the $x_k$; they are new generalised coordinates, the **normal coordinates**, satisfying
@@ -206,6 +208,17 @@ $$L=\tfrac12(m_1+m_2)l_1^2\dot\theta_1^2+\tfrac12m_2l_2^2\dot\theta_2^2+m_2l_1l_
 > [▶ Open the tool in your browser](../Assets/interactive/wave_standing_beats.html) · [absolute link](file:///home/swastik/Documents/notes/Assets/interactive/wave_standing_beats.html) · all tools and coverage: [[Interactive Tools]]
 
 <!-- interactive:end -->
+
+> [!example] Worked example · Why equal masses on equal wall springs admit two simple modes
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> Take two equal masses, each attached to a wall by spring $k$ and joined to one another by spring $k'$. Use displacements $x_1,x_2$ from equilibrium.
+>
+> **1.** The first force is $-kx_1-k'(x_1-x_2)$, and the second exchanges labels. Add the force equations to make the internal spring cancel.
+>
+> **2.** The sum obeys $m(\ddot x_1+\ddot x_2)=-k(x_1+x_2)$. Subtract instead to obtain $m(\ddot x_1-\ddot x_2)=-(k+2k')(x_1-x_2)$.
+>
+> **3.** The two squared frequencies are $k/m$ and $(k+2k')/m$. In-phase motion leaves the internal spring unstretched; the relative motion stretches it from both ends.
 
 ## Map of this chapter
 ```mermaid

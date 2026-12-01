@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Canonical Commutation Relation Position-Momentum
 
-The fundamental commutation relation between position and momentum operators resulting from the derivative product rule acting on wavefunctions in coordinate space.
+> [!result] Source note
+> The fundamental commutation relation between position and momentum operators resulting from the derivative product rule acting on wavefunctions in coordinate space.
 
 $$[\hat{x}, \hat{p}] = i\hbar$$
 

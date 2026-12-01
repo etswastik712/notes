@@ -28,6 +28,12 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 > - Derive the commutator term in a non-Abelian field strength.
 > - Read the interactions and explain the role of ghosts.
 
+> [!definition] Definition · Connection and gauge orbit
+> A connection specifies how to compare internal vectors at nearby events. The gauge orbit of a potential consists of all representatives related to it by allowed local changes of internal basis.
+
+> [!assumption] Assumption · Perturbative gauge fixing
+> Work near a background where the chosen gauge condition intersects an orbit locally with an invertible gauge-fixing operator after residual zero modes are accounted for.
+
 ## A local basis change requires a connection
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder chs. 15–16; Avtar group.lie-groups-algebras*
@@ -58,7 +64,12 @@ For a constant matrix connection along each segment, small transport lengths $\d
 
 ### Check the pure-gauge case by transporting matter
 
-Start from $A_\mu=0$ and transform to $A'_\mu=-(i/g)(\partial_\mu U)U^{-1}$. Acting on $\psi'=U\psi$, the transformed derivative gives $D'_\mu(U\psi)=U\partial_\mu\psi$. Commuting two such derivatives gives zero because partials commute. Thus $F'=0$ despite a generally nonzero potential. The argument is local and assumes a smooth $U$ on the patch. Global holonomies on nontrivial domains can still carry information that cannot be removed by one globally admissible gauge choice.
+> [!derivation] Derivation
+> **1.** Start from $A_\mu=0$ and transform to $A'_\mu=-(i/g)(\partial_\mu U)U^{-1}$. Acting on $\psi'=U\psi$, the transformed derivative gives $D'_\mu(U\psi)=U\partial_\mu\psi$. Commuting two such derivatives gives zero because partials commute.
+>
+> **2.** Thus $F'=0$ despite a generally nonzero potential.
+>
+> **3.** The argument is local and assumes a smooth $U$ on the patch. Global holonomies on nontrivial domains can still carry information that cannot be removed by one globally admissible gauge choice.
 
 ## Choose representatives without changing observables
 
@@ -87,15 +98,29 @@ Let $U=I+ig\theta^aT^a+O(\theta^2)$ in the matter convention used above. The gau
 
 <span class="scope-extra-book">extra · book</span> *Perturbative BRST algebra in the matter convention of this chapter*
 
-An infinitesimal gauge change on matter is $\delta\psi=ig\theta\psi$. Replace its commuting parameter by an anticommuting matrix $c=c^aT^a$ and denote the resulting odd operation by $s$, so $s\psi=igc\psi$. “Odd” means $s(c\psi)=(sc)\psi-c(s\psi)$ because moving the operation past one ghost gives a minus sign. Demanding that two successive operations give zero now determines the ghost's own change:
-$$
-s^2\psi=ig(sc)\psi+g^2cc\psi=0
-\quad\Longrightarrow\quad sc=ig\,cc .
-$$
-This product belongs to the Lie algebra after scalar extension by the ghosts. Indeed $c^ac^b$ is antisymmetric, so $cc=\tfrac12 c^ac^b[T^a,T^b]$. With $[T^a,T^b]=if^{abc}T^c$ we get $sc^c=-g f^{abc}c^ac^b/2$. In the Abelian case it vanishes immediately. Another application gives $s^2c=ig[(sc)c-c(sc)]=0$ by associativity. On the gauge field set $sA_\mu=D_\mu c$. Applying $s$ again gives $D_\mu(sc)-ig\{D_\mu c,c\}$, where both factors in the anticommutator are odd. The product rule gives $D_\mu(cc)=(D_\mu c)c+c(D_\mu c)$, so these terms cancel too. This is the meaning of *nilpotence* here.
+> [!proposition] Proposition · Closure of the BRST transformations
+> In the stated gauge convention, nilpotence on matter fixes the ghost variation. The same choice makes the transformation square to zero on the ghost and the connection.
 
 > [!intuition] Why removing redundant states has a consistent algebra
 > If a state is a BRST variation, applying the BRST charge once more annihilates it. The space of variations therefore fits inside the space annihilated by the charge. This allows one to identify two annihilated states differing by a variation when describing physical polarisations. The quotient would fail to be defined this way if the operation did not square to zero.
+
+> [!derivation]+ Derivation · Closure of the BRST transformations
+>
+> **1. Use the graded product rule on the matter field.**
+>
+> An infinitesimal gauge change on matter is $\delta\psi=ig\theta\psi$. Replace its commuting parameter by an anticommuting matrix $c=c^aT^a$ and denote the resulting odd operation by $s$, so $s\psi=igc\psi$. “Odd” means $s(c\psi)=(sc)\psi-c(s\psi)$ because moving the operation past one ghost gives a minus sign. Demanding that two successive operations give zero now determines the ghost's own change:
+> $$
+> s^2\psi=ig(sc)\psi+g^2cc\psi=0
+> \quad\Longrightarrow\quad sc=ig\,cc .
+> $$
+>
+> **2. Identify the Lie algebra component.**
+>
+> This product belongs to the Lie algebra after scalar extension by the ghosts. Indeed $c^ac^b$ is antisymmetric, so $cc=\tfrac12 c^ac^b[T^a,T^b]$. With $[T^a,T^b]=if^{abc}T^c$ we get $sc^c=-g f^{abc}c^ac^b/2$. In the Abelian case it vanishes immediately.
+>
+> **3. Verify nilpotence on the remaining fields.**
+>
+> Another application gives $s^2c=ig[(sc)c-c(sc)]=0$ by associativity. On the gauge field set $sA_\mu=D_\mu c$. Applying $s$ again gives $D_\mu(sc)-ig\{D_\mu c,c\}$, where both factors in the anticommutator are odd. The product rule gives $D_\mu(cc)=(D_\mu c)c+c(D_\mu c)$, so these terms cancel too. This is the meaning of *nilpotence* here.
 
 This algebra assumes a locally usable gauge fixing and a symmetry-preserving quantum prescription. Global gauge copies and a nonperturbative definition of BRST cohomology are outside the perturbative course.
 
@@ -103,10 +128,21 @@ This algebra assumes a locally usable gauge fixing and a symmetry-preserving qua
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder §§15.2, 16.1*
 
-Vary $F_{\mu\nu}$ using $D_\mu^{\rm adj}X=\partial_\mu X-ig[A_\mu,X]$. The change is $\delta F_{\mu\nu}=D_\mu^{\rm adj}\delta A_\nu-D_\nu^{\rm adj}\delta A_\mu$. In the action density $-\tfrac12\operatorname{tr}F^2$, antisymmetry and trace cyclicity combine the two terms. Integrate the derivative and commutator by parts *inside the trace*, producing $2\operatorname{tr}[(D_\mu F^{\mu\nu})\delta A_\nu]$. Defining $J^\nu$ by matter variation $-2\operatorname{tr}(J^\nu\delta A_\nu)$ gives the convention $D_\mu F^{\mu\nu}=J^\nu$. The sign of a component current depends on the chosen matter-coupling convention. Under a gauge transformation both sides rotate adjointly.
+> [!derivation] Derivation
+> **1.** Vary $F_{\mu\nu}$ using $D_\mu^{\rm adj}X=\partial_\mu X-ig[A_\mu,X]$. The change is $\delta F_{\mu\nu}=D_\mu^{\rm adj}\delta A_\nu-D_\nu^{\rm adj}\delta A_\mu$. In the action density $-\tfrac12\operatorname{tr}F^2$, antisymmetry and trace cyclicity combine the two terms.
+>
+> **2.** Integrate the derivative and commutator by parts *inside the trace*, producing $2\operatorname{tr}[(D_\mu F^{\mu\nu})\delta A_\nu]$. Defining $J^\nu$ by matter variation $-2\operatorname{tr}(J^\nu\delta A_\nu)$ gives the convention $D_\mu F^{\mu\nu}=J^\nu$.
+>
+> **3.** The sign of a component current depends on the chosen matter-coupling convention. Under a gauge transformation both sides rotate adjointly.
 
-> [!derivation] Check covariant conservation without choosing a gauge
-> Apply $D_\nu$ to the field equation. Because $F^{\mu\nu}$ is antisymmetric, $D_\nu D_\mu F^{\mu\nu}=\tfrac12[D_\nu,D_\mu]F^{\mu\nu}$. The commutator is proportional to $[F_{\nu\mu},F^{\mu\nu}]$ with the summed indices, which vanishes in Cartesian coordinates using a diagonal metric, and therefore tensorially. Thus $D_\nu J^\nu=0$. The right side need not have zero componentwise ordinary divergence. Gauge fields can exchange colour with matter, and the full statement is covariant.
+> [!derivation] Derivation · Check covariant conservation without choosing a gauge
+> **1.** Apply $D_\nu$ to the field equation.
+>
+> **2.** Because $F^{\mu\nu}$ is antisymmetric, $D_\nu D_\mu F^{\mu\nu}=\tfrac12[D_\nu,D_\mu]F^{\mu\nu}$.
+>
+> **3.** The commutator is proportional to $[F_{\nu\mu},F^{\mu\nu}]$ with the summed indices, which vanishes in Cartesian coordinates using a diagonal metric, and therefore tensorially.
+>
+> **4.** Thus $D_\nu J^\nu=0$. The right side need not have zero componentwise ordinary divergence. Gauge fields can exchange colour with matter, and the full statement is covariant.
 
 > [!intuition] Rotate the internal measuring axes as you compare neighbouring currents
 > Saying a colour current is conserved requires indicating how you compare its components at different events. The connection supplies that comparison. A physical gauge-invariant result can be extracted after the gauge-dependent pieces are assembled.
@@ -136,7 +172,7 @@ flowchart LR
 1. If every $A_\mu$ is proportional to a single generator, what happens to $[A_\mu,A_\nu]$?
 2. When is a Wilson line's trace gauge invariant without extra endpoint fields?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. It vanishes.
 > 2. For a closed loop, so the two endpoint conjugations occur at the same point.
 
@@ -146,7 +182,7 @@ flowchart LR
 
 Use $A_x=aT^1,A_y=bT^2$ in SU(2) with all other components zero and no coordinate variation. Derive its local field strength and the leading holonomy of a small rectangle. Rotate both components by a constant group element and determine what happens to their trace invariant.
 
-> [!derivation]- Worked solution
+> [!solution]- Worked solution
 > 1. Derivatives vanish and $-ig[A_x,A_y]=-ig\,ab\,iT^3=gabT^3$. The gauge curvature is nonzero although the components are constant. The expansion of $e^Xe^Ye^{-X}e^{-Y}$ with $X=ig aT^1\delta x$ and $Y=ig bT^2\delta y$ gives commutator $-ig^2abT^3\delta x\delta y$ for that ordering. It agrees in magnitude with $igF_{xy}$ times the area and has the orientation sign fixed by the chosen ordering.
 > 2. For a constant $U$ the derivative term in the gauge transformation vanishes. Both potentials and their commutator transform by conjugation. Their field strength remains nonzero, while $\operatorname{tr}(F_{xy}^2)=g^2a^2b^2/2$ is unchanged because of cyclicity.
 > 3. If both potentials instead share one generator, the field strength is zero for this constant example and the rectangular holonomy is the identity. Thus nonzero coordinates $A_x,A_y$ alone cannot decide between the two cases.

@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, taught, src/lecture-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[PH2113_Wavefunction_to_Uncertainty (1).pdf#page=2|WU §5]], [[PH2113_Lecture8_Uncertainty_Wavefunctions_Schrodinger (1).pdf#page=5|L8 §5]].
 
+> [!definition] Definition
+> $\psi(x,t)=Ae^{i(kx-\omega t)}$ with $p=\hbar k$, $E=\hbar\omega$. It has $|\psi|^2=|A|^2$ everywhere (so $\Delta x=\infty$), $\Delta p=0$, and is **not normalisable** on the whole line: an idealised state.
+
 > [!intuition] In one picture
 > One pure note: a single wavelength fills all of space, so it knows the momentum exactly and the position not at all.
-
-> [!key] Definition
-> $\psi(x,t)=Ae^{i(kx-\omega t)}$ with $p=\hbar k$, $E=\hbar\omega$. It has $|\psi|^2=|A|^2$ everywhere (so $\Delta x=\infty$), $\Delta p=0$, and is **not normalisable** on the whole line: an idealised state.
 
 ## Properties
 - **Operators on it:** $-i\hbar\partial_x\psi=\hbar k\,\psi$, $i\hbar\partial_t\psi=\hbar\omega\,\psi$: it is an eigenstate of $\hat p$ and of $\hat E$ ([[Schrodinger Equation]]).

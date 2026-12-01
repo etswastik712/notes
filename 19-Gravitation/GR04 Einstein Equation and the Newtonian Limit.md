@@ -28,6 +28,12 @@ tags: [subject/gravitation, type/chapter, extra/book, extra/beyond, src/book, st
 > - Explain why local stress–energy conservation constrains the curvature combination $G_{\mu\nu}$ on the other side of the field equation.
 > - Recover Newtonian motion and Poisson's equation in the appropriate limit.
 
+> [!definition] Definition · Ricci curvature and stress–energy
+> Ricci curvature traces the Riemann tensor over one pair of indices. Stress–energy records energy density, momentum density and their fluxes in the observer's frame.
+
+> [!postulate] Postulate · Gravitational dynamics
+> Choose the Einstein–Hilbert action with cosmological constant, minimally coupled to matter. The Bianchi identity constrains its equations, while the Newtonian limit fixes the coupling strength.
+
 ## Matter carries energy and also stress
 
 <span class="scope-extra-book">extra · book</span> *Schutz ch. 8; Carroll §4; Avtar geom.riemann-curvature*
@@ -47,18 +53,30 @@ The trace gives $R=4\Lambda-(8\pi G/c^4)T$. A trace-free stress tensor can still
 
 <span class="scope-extra-book">extra · book</span> *Contracting the curvature identities · Levi-Civita connection*
 
-The field equation needs a left side whose divergence vanishes whenever covariant energy and momentum are locally conserved. Start with the curvature convention $[\nabla_\mu,\nabla_\nu]v^\rho=R^\rho{}_{\sigma\mu\nu}v^\sigma$. At any event choose normal coordinates where the connection coefficients vanish. There $R^\rho{}_{\sigma\mu\nu}=\partial_\mu\Gamma^\rho_{\nu\sigma}-\partial_\nu\Gamma^\rho_{\mu\sigma}$. In a first derivative of curvature the derivatives of the omitted $\Gamma\Gamma$ terms vanish at this event. The cyclic sum of $\partial_\lambda R^\rho{}_{\sigma\mu\nu}$ and its two cyclic permutations is zero because mixed second derivatives of each connection component occur twice with opposite signs. Since the corresponding sum of *covariant* derivatives is tensorial and equals this sum in normal coordinates, it vanishes in every chart. This is the differential Bianchi identity.
-
-Now contract $\rho$ with $\mu$, using $R_{\sigma\nu}=R^\mu{}_{\sigma\mu\nu}$ and antisymmetry of the last curvature pair. The three terms give
-$$
-\nabla_\lambda R_{\sigma\nu}+
-\nabla_\rho R^\rho{}_{\sigma\nu\lambda}
--\nabla_\nu R_{\sigma\lambda}=0 .
-$$
-Contract with $g^{\sigma\nu}$. The first becomes $\nabla_\lambda R$ by metric compatibility. The second becomes $-\nabla_\rho R^\rho{}_\lambda$ by antisymmetry of the first lowered curvature pair. The third is another $-\nabla_\nu R^\nu{}_\lambda$. Therefore $2\nabla_\rho R^\rho{}_\lambda=\nabla_\lambda R$. Subtracting $\tfrac12g_{\mu\nu}R$ from the Ricci tensor cancels exactly that gradient. A constant multiple of the metric can also be added because $\nabla g=0$, which allows $\Lambda g_{\mu\nu}$.
+> [!theorem] Theorem · Contracted Bianchi identity
+> For the Levi-Civita connection the Einstein tensor has identically zero covariant divergence, independently of the matter equations.
 
 > [!intuition] A geometric consistency test, before solving anything
 > If the field equation were simply $R_{\mu\nu}=\kappa T_{\mu\nu}$, conserved matter would force $\nabla_\lambda R=0$. Matter with varying trace would then be artificially excluded. The trace term removes this unintended restriction while retaining the directional information in Ricci curvature.
+
+> [!proof]+ Proof · Contracted Bianchi identity
+>
+> **1. Prove the cyclic identity in normal coordinates.**
+>
+> The field equation needs a left side whose divergence vanishes whenever covariant energy and momentum are locally conserved. Start with the curvature convention $[\nabla_\mu,\nabla_\nu]v^\rho=R^\rho{}_{\sigma\mu\nu}v^\sigma$. At any event choose normal coordinates where the connection coefficients vanish. There $R^\rho{}_{\sigma\mu\nu}=\partial_\mu\Gamma^\rho_{\nu\sigma}-\partial_\nu\Gamma^\rho_{\mu\sigma}$. In a first derivative of curvature the derivatives of the omitted $\Gamma\Gamma$ terms vanish at this event. The cyclic sum of $\partial_\lambda R^\rho{}_{\sigma\mu\nu}$ and its two cyclic permutations is zero because mixed second derivatives of each connection component occur twice with opposite signs. Since the corresponding sum of *covariant* derivatives is tensorial and equals this sum in normal coordinates, it vanishes in every chart. This is the differential Bianchi identity.
+>
+> **2. Take the first trace.**
+>
+> Now contract $\rho$ with $\mu$, using $R_{\sigma\nu}=R^\mu{}_{\sigma\mu\nu}$ and antisymmetry of the last curvature pair. The three terms give
+> $$
+> \nabla_\lambda R_{\sigma\nu}+
+> \nabla_\rho R^\rho{}_{\sigma\nu\lambda}
+> -\nabla_\nu R_{\sigma\lambda}=0 .
+> $$
+>
+> **3. Take the second trace and collect the factor of two.**
+>
+> Contract with $g^{\sigma\nu}$. The first becomes $\nabla_\lambda R$ by metric compatibility. The second becomes $-\nabla_\rho R^\rho{}_\lambda$ by antisymmetry of the first lowered curvature pair. The third is another $-\nabla_\nu R^\nu{}_\lambda$. Therefore $2\nabla_\rho R^\rho{}_\lambda=\nabla_\lambda R$. Subtracting $\tfrac12g_{\mu\nu}R$ from the Ricci tensor cancels exactly that gradient. A constant multiple of the metric can also be added because $\nabla g=0$, which allows $\Lambda g_{\mu\nu}$.
 
 The identity holds for every smooth metric. Choosing the Einstein–Hilbert action as the gravity theory is physical input, and the Newtonian limit determines its coupling to measured mass. The identity alone cannot exclude all higher-curvature theories. Their classification is outside GR I.
 
@@ -80,7 +98,16 @@ Use $S_g=(c^3/16\pi G)\int d^4x\sqrt{-g}(R-2\Lambda)$. Define the matter variati
 
 ### Work out the surface term in the metric variation
 
-In the chosen curvature convention, the Palatini identity is $\delta R_{\mu\nu}=\nabla_\rho\delta\Gamma^\rho_{\nu\mu}-\nabla_\nu\delta\Gamma^\rho_{\rho\mu}$. The difference $\delta\Gamma$ is a tensor because the inhomogeneous transformation of each connection cancels in the difference. Contracting the identity with $g^{\mu\nu}$ and using $\nabla g=0$ gives an ordinary covariant divergence. Integrating against $\sqrt{-g}$ converts it into a surface integral. For compact support it vanishes. In the remaining terms, varying $\sqrt{-g}$ contributes $-\tfrac12g_{\mu\nu}(R-2\Lambda)$ and varying the inverse metric in $R$ contributes $R_{\mu\nu}$. Multiplying the full variational equation by $16\pi G/c^3$ fixes the coefficient of $T_{\mu\nu}$ to $8\pi G/c^4$ with the stated matter convention.
+> [!derivation] Derivation
+> **1.** In the chosen curvature convention, the Palatini identity is $\delta R_{\mu\nu}=\nabla_\rho\delta\Gamma^\rho_{\nu\mu}-\nabla_\nu\delta\Gamma^\rho_{\rho\mu}$.
+>
+> **2.** The difference $\delta\Gamma$ is a tensor because the inhomogeneous transformation of each connection cancels in the difference. Contracting the identity with $g^{\mu\nu}$ and using $\nabla g=0$ gives an ordinary covariant divergence.
+>
+> **3.** Integrating against $\sqrt{-g}$ converts it into a surface integral.
+>
+> **4.** For compact support it vanishes. In the remaining terms, varying $\sqrt{-g}$ contributes $-\tfrac12g_{\mu\nu}(R-2\Lambda)$ and varying the inverse metric in $R$ contributes $R_{\mu\nu}$.
+>
+> **5.** Multiplying the full variational equation by $16\pi G/c^3$ fixes the coefficient of $T_{\mu\nu}$ to $8\pi G/c^4$ with the stated matter convention.
 
 > [!pitfall] Fixing the metric at a boundary may leave its normal derivative free
 > The curvature density contains second derivatives of the metric, so the boundary term can include derivatives of $\delta g$. Compact support avoids that problem for deriving the interior equation. A finite-domain variational formulation with fixed induced metric adds the appropriate extrinsic-curvature term.
@@ -89,7 +116,12 @@ In the chosen curvature convention, the Palatini identity is $\delta R_{\mu\nu}=
 
 <span class="scope-extra-book">extra · book</span> *Schutz ch. 8; Carroll §4; Avtar geom.riemann-curvature*
 
-Set $g_{00}\simeq-(1+2\Phi/c^2)$ and assume slow motion, weak static fields, negligible pressure and $\Lambda=0$ for the local calculation. Then $\Gamma^i_{00}\simeq\partial_i\Phi/c^2$ and the geodesic equation gives $\ddot x^i\simeq-\partial_i\Phi$. Also $R_{00}\simeq\partial_i\Gamma^i_{00}=\nabla^2\Phi/c^2$. Trace reversal gives $R_{00}=(8\pi G/c^4)(T_{00}-g_{00}T/2)$. With $T_{00}\simeq\rho c^2$ and $T\simeq-\rho c^2$, $R_{00}\simeq4\pi G\rho/c^2$. Equating these fixes the normalisation and gives $\nabla^2\Phi=4\pi G\rho$.
+> [!derivation] Derivation
+> **1.** Set $g_{00}\simeq-(1+2\Phi/c^2)$ and assume slow motion, weak static fields, negligible pressure and $\Lambda=0$ for the local calculation.
+>
+> **2.** Then $\Gamma^i_{00}\simeq\partial_i\Phi/c^2$ and the geodesic equation gives $\ddot x^i\simeq-\partial_i\Phi$. Also $R_{00}\simeq\partial_i\Gamma^i_{00}=\nabla^2\Phi/c^2$. Trace reversal gives $R_{00}=(8\pi G/c^4)(T_{00}-g_{00}T/2)$.
+>
+> **3.** With $T_{00}\simeq\rho c^2$ and $T\simeq-\rho c^2$, $R_{00}\simeq4\pi G\rho/c^2$. Equating these fixes the normalisation and gives $\nabla^2\Phi=4\pi G\rho$.
 
 > [!example] A laboratory weak-field check · 🔵 Extra beyond
 > The change in $g_{00}$ for height $10\,\mathrm m$ near Earth is approximately $-2gh/c^2=-2.18\times10^{-15}$. The Newtonian acceleration is still measurable because the geodesic equation multiplies its gradient by $c^2$.
@@ -136,7 +168,7 @@ flowchart LR
 1. When $T=0$ and $\Lambda=0$, which contraction of curvature must vanish?
 2. What stress tensor is equivalent to a positive cosmological constant on the right-hand side?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. The Ricci tensor $R_{\mu\nu}$.
 > 2. $T_{\mu\nu}^{\Lambda}=-(\Lambda c^4/8\pi G)g_{\mu\nu}$.
 
@@ -146,7 +178,7 @@ flowchart LR
 
 Take two homogeneous models at the same $\epsilon$, one dust and one radiation, with $\Lambda=0$. Use the stress–energy tensors to compare $R_{\hat0\hat0}$, $R$ and the FLRW acceleration. Explain what each contraction can tell you.
 
-> [!derivation]- Worked solution
+> [!solution]- Worked solution
 > 1. Dust has $p=0$, hence $T=-\epsilon$ and $R=8\pi G\epsilon/c^4$. Radiation has $p=\epsilon/3$, hence $T=0$ and $R=0$. A vanishing Ricci scalar says the trace vanishes, while a different contraction can still measure curvature.
 > 2. Trace reversal gives $R_{\hat0\hat0}=4\pi G(\epsilon+3p)/c^4$. This is $4\pi G\epsilon/c^4$ for dust and twice that for radiation. Each spatial direction of an isotropic fluid supplies one pressure term to the trace. The pressure contribution matters even when observers share a rest frame.
 > 3. The acceleration in FLRW is $-4\pi G(\epsilon+3p)/(3c^2)$ for $\Lambda=0$. Thus radiation gives twice the instantaneous deceleration at the same density. That comparison is instantaneous, since during expansion radiation and dust dilute at different rates.
@@ -159,7 +191,7 @@ Take two homogeneous models at the same $\epsilon$, one dust and one radiation, 
 
 1. Suppose the source is traceless in four dimensions with $\Lambda=0$. Must spacetime be flat?
 2. If someone replaces $\Lambda$ by a function of position but keeps ordinary conserved matter alone on the right, where does consistency fail?
-3. Why does pressureless matter double the Newtonian-limit coupling between $R_{00}$ and mass density compared with a naive $R_{00}=\kappa T_{00}$ guess about $\kappa$?
+3. Why does matching to Newtonian gravity give $8\pi G/c^4$ for the coupling in the Einstein equation?
 
 > [!derivation]- Reasoning and checks
 > 1. Tracing $G_{\mu\nu}=\kappa T_{\mu\nu}$ gives $R=0$. It does not set each Ricci component to zero when $T_{\mu\nu}$ is nonzero, and even zero Ricci leaves possible Weyl curvature. A scalar trace is insufficient to test flatness.

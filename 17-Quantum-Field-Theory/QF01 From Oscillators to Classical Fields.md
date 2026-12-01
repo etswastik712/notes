@@ -29,6 +29,12 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 > - Derive the wave equation twice and explain the status of its boundary conditions.
 > - Read a density as a local balance of kinetic, gradient and potential energy.
 
+> [!definition] Definition · Configuration and variation
+> A configuration lists all bead heights at one time. A history lists configurations through time. A variation is a comparison history $u+\varepsilon h$, where $h$ vanishes wherever the height is prescribed.
+
+> [!postulate] Postulate · Stationary action
+> The physical history has zero first variation for every admissible comparison. Stationary paths may be minima, maxima or saddles.
+
 ## A snapshot has one coordinate at every point
 
 <span class="scope-extra-book">extra · book</span> *Franklin §3.1–3.2; Avtar var.several-independent-variables*
@@ -53,18 +59,30 @@ An action assigns a number to an entire history $u(x,t)$. When we change the his
 
 <span class="scope-extra-book">extra · book</span> *Stationary action and the harmonic approximation*
 
-Imagine measuring the force on one bead by slowly displacing it from its unloaded equilibrium. For a smooth potential the measured force is $F(u)=-V'(u)$. Taylor's formula gives $V(u)=V(0)+V'(0)u+V''(0)u^2/2+\cdots$. Equilibrium sets the linear coefficient to zero. Stability requires positive curvature for a mode with a nonzero restoring force. Calling that curvature $k$ gives Hooke's law $F=-ku$ to first order. The discarded constant moves the zero of energy and has zero derivative. A force proportional to displacement therefore needs an equilibrium, a smooth energy and a small excursion. An unrestrained translation can have $k=0$.
-
-Why then use $L=m\dot u^2/2-V(u)$? In ordinary conservative mechanics its stationary paths obey the measured law of motion. Fix the initial and final positions and perturb any trial path by $\varepsilon h$. Its first-order change in action is
-$$
-\left.\frac{dS}{d\varepsilon}\right|_0
-=\int_{t_i}^{t_f}(m\dot u\dot h-V'(u)h)\,dt
-=[m\dot u h]_{t_i}^{t_f}-\int_{t_i}^{t_f}(m\ddot u+V'(u))h\,dt .
-$$
-The endpoints kill the first term. If the second integrand's coefficient were positive at some time it would be positive on a short interval there. Pick a positive smooth bump $h$ supported on that interval. The integral would then have a definite sign. Stationarity for *all* such bumps implies $m\ddot u=-V'(u)$. This little proof is what one repeats with a spacetime bump when the bead index becomes continuous.
+> [!proposition] Proposition · Stationarity gives the bead equation
+> For a particle of constant mass in a smooth potential, stationary action with fixed endpoints implies Newton's equation at each interior time.
 
 > [!intuition] Which spring knows where zero height is?
 > Lift both ends of an isolated bond by the same height. Its extension stays unchanged. Its energy can depend on $u_{j+1}-u_j$, while a spring tying one bead to the table can depend on $u_j$ itself. Squaring those two possible displacements produces, respectively, a gradient energy and an on-site energy. Only the latter makes a uniform translation oscillate. This experiment explains why a spatial derivative appears in the string model and why the next chapter can also have a term proportional to the field squared.
+
+> [!derivation]+ Derivation · Stationarity gives the bead equation
+>
+> **1. Relate the force to the local shape of the potential.**
+>
+> Imagine measuring the force on one bead by slowly displacing it from its unloaded equilibrium. For a smooth potential the measured force is $F(u)=-V'(u)$. Taylor's formula gives $V(u)=V(0)+V'(0)u+V''(0)u^2/2+\cdots$. Equilibrium sets the linear coefficient to zero. Stability requires positive curvature for a mode with a nonzero restoring force. Calling that curvature $k$ gives Hooke's law $F=-ku$ to first order. The discarded constant moves the zero of energy and has zero derivative. A force proportional to displacement therefore needs an equilibrium, a smooth energy and a small excursion. An unrestrained translation can have $k=0$.
+>
+> **2. Choose a history and a comparison history.**
+>
+> Why then use $L=m\dot u^2/2-V(u)$? In ordinary conservative mechanics its stationary paths obey the measured law of motion. Fix the initial and final positions and perturb any trial path by $\varepsilon h$. Its first-order change in action is
+> $$
+> \left.\frac{dS}{d\varepsilon}\right|_0
+> =\int_{t_i}^{t_f}(m\dot u\dot h-V'(u)h)\,dt
+> =[m\dot u h]_{t_i}^{t_f}-\int_{t_i}^{t_f}(m\ddot u+V'(u))h\,dt .
+> $$
+>
+> **3. Localise the variation to one time interval.**
+>
+> The endpoints kill the first term. If the second integrand's coefficient were positive at some time it would be positive on a short interval there. Pick a positive smooth bump $h$ supported on that interval. The integral would then have a definite sign. Stationarity for *all* such bumps implies $m\ddot u=-V'(u)$. This little proof is what one repeats with a spacetime bump when the bead index becomes continuous.
 
 **Physical input and scope.** Local nearest-neighbour coupling and conservative dynamics are modelling assumptions. Stationary action is a dynamical principle in the relativistic theory. The calculation proves its equivalence to Newton's law for the bead model. Deriving the tension of a particular real string from electronic bonding is outside the scope of classical field theory.
 
@@ -72,18 +90,31 @@ The endpoints kill the first term. If the second integrand's coefficient were po
 
 <span class="scope-extra-book">extra · book</span> *Franklin §3.1–3.2; Avtar var.several-independent-variables*
 
-Take beads spaced by $a$ with mass $m_b=\rho a$ and neighbour spring constant $K=T/a$. Here $\rho$ is a mass per length and $T$ is a tension. Expand about a straight equilibrium and neglect longitudinal motion, dissipation and large slopes. The finite chain Lagrangian and interior equation are
-$$
-L=\sum_j\left[\frac{m_b}{2}\dot u_j^2-\frac{K}{2}(u_{j+1}-u_j)^2\right],
-\qquad m_b\ddot u_j=K(u_{j+1}-2u_j+u_{j-1}).
-$$
-The force from each spring pulls toward its neighbouring height. For smooth $u$, Taylor expansion gives $u(x+a)-2u(x)+u(x-a)=a^2u_{xx}+O(a^4)$. Thus $\rho u_{tt}=T u_{xx}$ as $a\to0$. Also,
-$$
-L=\sum_j a\left[\frac{\rho}{2}\dot u_j^2-\frac{T}{2}\left(\frac{u_{j+1}-u_j}{a}\right)^2\right]
-\longrightarrow \int_0^\ell \mathcal L\,dx,\qquad
-\mathcal L=\tfrac12\rho u_t^2-\tfrac12T u_x^2 .
-$$
-Both terms are in $\mathrm{J\,m^{-1}}$. Integration over distance gives joules, and $S=\int L\,dt$ has units $\mathrm{J\,s}$. Holding $m_b$ and $K$ fixed under refinement would change the physical system.
+> [!derivation] Derivation
+> **1.** Take beads spaced by $a$ with mass $m_b=\rho a$ and neighbour spring constant $K=T/a$.
+>
+> **2.** Here $\rho$ is a mass per length and $T$ is a tension.
+>
+> **3.** Expand about a straight equilibrium and neglect longitudinal motion, dissipation and large slopes.
+>
+> **4.** The finite chain Lagrangian and interior equation are
+> $$
+> L=\sum_j\left[\frac{m_b}{2}\dot u_j^2-\frac{K}{2}(u_{j+1}-u_j)^2\right],
+> \qquad m_b\ddot u_j=K(u_{j+1}-2u_j+u_{j-1}).
+> $$
+> The force from each spring pulls toward its neighbouring height.
+>
+> **5.** For smooth $u$, Taylor expansion gives $u(x+a)-2u(x)+u(x-a)=a^2u_{xx}+O(a^4)$.
+>
+> **6.** Thus $\rho u_{tt}=T u_{xx}$ as $a\to0$. Also,
+> $$
+> L=\sum_j a\left[\frac{\rho}{2}\dot u_j^2-\frac{T}{2}\left(\frac{u_{j+1}-u_j}{a}\right)^2\right]
+> \longrightarrow \int_0^\ell \mathcal L\,dx,\qquad
+> \mathcal L=\tfrac12\rho u_t^2-\tfrac12T u_x^2 .
+> $$
+> Both terms are in $\mathrm{J\,m^{-1}}$.
+>
+> **7.** Integration over distance gives joules, and $S=\int L\,dt$ has units $\mathrm{J\,s}$. Holding $m_b$ and $K$ fixed under refinement would change the physical system.
 
 > [!intuition] Curvature gives the spring imbalance
 > Where neighbouring heights average above the middle height, the discrete second difference is positive. Tension then accelerates the middle point upward. A straight tilted segment carries elastic energy but has zero curvature and no net transverse force in its interior.
@@ -100,8 +131,14 @@ A plane wave $u_j\propto e^{i(kja-\omega t)}$ in the exact discrete equation yie
 
 A taut segment with horizontal length $a$ and height difference $\Delta u$ has length $\sqrt{a^2+(\Delta u)^2}$. The increase over $a$ is $(\Delta u)^2/(2a)+O((\Delta u)^4/a^3)$. Work against tension is $T$ times this increase, which gives $K=T/a$. This is the stiffness seen by transverse displacements around a taut configuration. As we refine the same physical string, the mass per bead decreases, while the effective stiffness of each shorter segment increases.
 
-> [!derivation] Differentiate the chain Lagrangian one bead at a time
-> The terms containing $u_j$ are $-K(u_{j+1}-u_j)^2/2$ and $-K(u_j-u_{j-1})^2/2$. Differentiating gives $+K(u_{j+1}-u_j)-K(u_j-u_{j-1})$. The derivative of the momentum is $m_b\ddot u_j$. Insert $m_b=\rho a$ and $K=T/a$. The result for $\ddot u_j$ contains $(u_{j+1}-2u_j+u_{j-1})/a^2$. In the Taylor series the odd terms cancel and the two second-order contributions add. The next error in the second difference is $a^2u_{xxxx}/12$.
+> [!derivation] Derivation · Differentiate the chain Lagrangian one bead at a time
+> **1.** The terms containing $u_j$ are $-K(u_{j+1}-u_j)^2/2$ and $-K(u_j-u_{j-1})^2/2$.
+>
+> **2.** Differentiating gives $+K(u_{j+1}-u_j)-K(u_j-u_{j-1})$. The derivative of the momentum is $m_b\ddot u_j$. Insert $m_b=\rho a$ and $K=T/a$.
+>
+> **3.** The result for $\ddot u_j$ contains $(u_{j+1}-2u_j+u_{j-1})/a^2$. In the Taylor series the odd terms cancel and the two second-order contributions add.
+>
+> **4.** The next error in the second difference is $a^2u_{xxxx}/12$.
 
 > [!pitfall] Small slope and long wavelength answer different questions
 > Small slope justifies the geometric energy expansion. Long wavelength justifies replacing neighbouring differences by derivatives. An extremely small amplitude wave can still vary so fast across one spacing that the continuum equation is inaccurate.
@@ -112,26 +149,41 @@ Expanding the frequency ratio gives $2\sin(ka/2)/(ka)=1-(ka)^2/24+O((ka)^4)$. Fo
 
 <span class="scope-extra-book">extra · book</span> *Franklin §3.1–3.2; Avtar var.several-independent-variables*
 
-The [[Field Euler–Lagrange Equation]] generalises the product-rule argument in [[CM01 Variational Calculus and Hamilton's Principle]]. Compare $u$ with $u+\epsilon h$, where $h$ is a smooth test variation. Differentiate at $\epsilon=0$ and move derivatives off $h$:
-$$
-\begin{aligned}
-\delta S
-&=\int dt\,dx\,(\rho u_t h_t-Tu_x h_x)\\
-&=\int dt\,dx\,(-\rho u_{tt}+Tu_{xx})h
-+\left[\int dx\,\rho u_t h\right]_{t_i}^{t_f}
--\int dt\, [T u_x h]_{0}^{\ell}.
-\end{aligned}
-$$
-The temporal term vanishes at fixed endpoint configurations. The last term vanishes when the spatial displacements are fixed, because $h=0$ there. For a free endpoint in this model $h$ is arbitrary and the boundary equation is $T u_x=0$. With compactly supported $h$ inside the domain, a nonzero continuous coefficient of $h$ would give a nonzero integral by choosing $h$ of the same sign nearby. The bulk coefficient therefore vanishes pointwise.
-
-For fields $\phi_a$ on a spacetime region $\Omega$ write $S=\int_\Omega d^4x\,\mathcal L(\phi_a,\partial_\mu\phi_a,x)$. The product rule $\Pi_a^\mu\partial_\mu\delta\phi_a=\partial_\mu(\Pi_a^\mu\delta\phi_a)-(\partial_\mu\Pi_a^\mu)\delta\phi_a$ gives
-$$
-\delta S=\int_\Omega d^4x\left(\frac{\partial \mathcal L}{\partial\phi_a}
--\partial_\mu\Pi_a^\mu\right)\delta\phi_a+\int_{\partial\Omega}\Pi_a^\mu\delta\phi_a\,d\Sigma_\mu,
-\qquad
-\Pi_a^\mu=\frac{\partial\mathcal L}{\partial(\partial_\mu\phi_a)} .
-$$
-Independent variations give $\partial_\mu\Pi_a^\mu=\partial \mathcal L/\partial\phi_a$ for each component. In this derivative $\phi_a$ and $\partial_\mu\phi_a$ are treated as separate arguments. In the finished equation they are the field and its derivatives again.
+> [!derivation] Derivation
+> **1.** The [[Field Euler–Lagrange Equation]] generalises the product-rule argument in [[CM01 Variational Calculus and Hamilton's Principle]].
+>
+> **2.** Compare $u$ with $u+\epsilon h$, where $h$ is a smooth test variation.
+>
+> **3.** Differentiate at $\epsilon=0$ and move derivatives off $h$:
+> $$
+> \begin{aligned}
+> \delta S
+> &=\int dt\,dx\,(\rho u_t h_t-Tu_x h_x)\\
+> &=\int dt\,dx\,(-\rho u_{tt}+Tu_{xx})h
+> +\left[\int dx\,\rho u_t h\right]_{t_i}^{t_f}
+> -\int dt\, [T u_x h]_{0}^{\ell}.
+> \end{aligned}
+> $$
+> The temporal term vanishes at fixed endpoint configurations.
+>
+> **4.** The last term vanishes when the spatial displacements are fixed, because $h=0$ there.
+>
+> **5.** For a free endpoint in this model $h$ is arbitrary and the boundary equation is $T u_x=0$.
+>
+> **6.** With compactly supported $h$ inside the domain, a nonzero continuous coefficient of $h$ would give a nonzero integral by choosing $h$ of the same sign nearby.
+>
+> **7.** The bulk coefficient therefore vanishes pointwise.
+>
+> **8.** For fields $\phi_a$ on a spacetime region $\Omega$ write $S=\int_\Omega d^4x\,\mathcal L(\phi_a,\partial_\mu\phi_a,x)$.
+>
+> **9.** The product rule $\Pi_a^\mu\partial_\mu\delta\phi_a=\partial_\mu(\Pi_a^\mu\delta\phi_a)-(\partial_\mu\Pi_a^\mu)\delta\phi_a$ gives
+> $$
+> \delta S=\int_\Omega d^4x\left(\frac{\partial \mathcal L}{\partial\phi_a}
+> -\partial_\mu\Pi_a^\mu\right)\delta\phi_a+\int_{\partial\Omega}\Pi_a^\mu\delta\phi_a\,d\Sigma_\mu,
+> \qquad
+> \Pi_a^\mu=\frac{\partial\mathcal L}{\partial(\partial_\mu\phi_a)} .
+> $$
+> Independent variations give $\partial_\mu\Pi_a^\mu=\partial \mathcal L/\partial\phi_a$ for each component. In this derivative $\phi_a$ and $\partial_\mu\phi_a$ are treated as separate arguments. In the finished equation they are the field and its derivatives again.
 
 > [!pitfall] Stationarity selects an equation
 > The kinetic-minus-potential action can be a saddle. Test both signs by varying the same string history first very rapidly in time and then very rapidly in space. The two gradient terms enter its second variation with opposite signs. Adding a divergence keeps the interior equation and can change the boundary term.
@@ -140,8 +192,16 @@ Independent variations give $\partial_\mu\Pi_a^\mu=\partial \mathcal L/\partial\
 
 Dirichlet data specify the end value, as on an ideal pin. Its gradient may be nonzero and the support then supplies a force. A free endpoint gives Neumann data $u_x=0$ in this model. The absence of gradient fixes the transverse force while the endpoint may move. An end spring is a third possibility.
 
-> [!derivation] Attach a spring to one endpoint
-> Pin the left end and add $-k_e u(\ell,t)^2/2$ to the Lagrangian. Its variation is $-k_eu(\ell,t)h(\ell,t)$. Combine with the bulk surface term $-Tu_x(\ell,t)h(\ell,t)$. Since $h$ is now arbitrary there, the right-end equation is $Tu_x+k_eu=0$. Both terms have the dimensions of force. $k_e=0$ gives the free endpoint. At large $k_e$, bounded force drives the end displacement toward zero. This is a Robin condition.
+> [!derivation] Derivation · Attach a spring to one endpoint
+> **1.** Pin the left end and add $-k_e u(\ell,t)^2/2$ to the Lagrangian. Its variation is $-k_eu(\ell,t)h(\ell,t)$. Combine with the bulk surface term $-Tu_x(\ell,t)h(\ell,t)$.
+>
+> **2.** Since $h$ is now arbitrary there, the right-end equation is $Tu_x+k_eu=0$.
+>
+> **3.** Both terms have the dimensions of force. $k_e=0$ gives the free endpoint.
+>
+> **4.** At large $k_e$, bounded force drives the end displacement toward zero.
+>
+> **5.** This is a Robin condition.
 
 Insert $u=A\sin(kx)\cos(\omega t)$ to find $Tk\cos(k\ell)+k_e\sin(k\ell)=0$. With a free right end the fundamental has $k\ell=\pi/2$. With both ends pinned it has $k\ell=\pi$. For $\ell=2$ m and $c_s=20$ m/s these are $2.5$ and $5.0$ Hz. This frequency difference diagnoses the boundary even when the material is identical.
 
@@ -152,14 +212,31 @@ Insert $u=A\sin(kx)\cos(\omega t)$ to find $Tk\cos(k\ell)+k_e\sin(k\ell)=0$. Wit
 
 <span class="scope-extra-beyond">extra · beyond</span> *Worked boundary-value problem connecting displacement, power and frequency*
 
-Two long strings meet at $x=0$. How much of a pulse gets through? Let both carry tension $T$ and have linear mass densities $\rho_1,\rho_2$. Write $c_i=\sqrt{T/\rho_i}$. A sinusoidal source of angular frequency $\omega$ on the left launches a wave of displacement amplitude $A$. Because the junction is fixed in location and its response is linear and time independent, all three waves have the same temporal dependence $e^{-i\omega t}$. Their wavenumbers can differ, $k_i=\omega/c_i$. Suppressing the time factor and taking real parts at the end, the two displacements are
-$$u_1=Ae^{ik_1x}+Be^{-ik_1x},\qquad u_2=Ce^{ik_2x}.$$
-The right side has no incoming wave from infinity. A tied junction has a single height, so $A+B=C$. A massless junction cannot sustain a net transverse force, so $T u_{1x}(0)=T u_{2x}(0)$, or $Tk_1(A-B)=Tk_2 C$. Define $Z_i=T/c_i=\sqrt{T\rho_i}$, with units $\mathrm{kg\,s^{-1}}$. For a travelling wave the transverse force amplitude divided by the velocity amplitude is $Tk_i/\omega=Z_i$. This mechanical impedance quantifies the force needed to move a travelling disturbance of a given velocity. Eliminating $C$ gives
-$$
-\frac BA=\frac{Z_1-Z_2}{Z_1+Z_2},\qquad
-\frac CA=\frac{2Z_1}{Z_1+Z_2}.
-$$
-Which fraction of the incident *energy* follows each route? The local work per time crossing a cut is $-T u_xu_t$, as derived from the energy equation below. For one right-going sinusoid its time average is $Z_i\omega^2|A|^2/2$. A left-going wave reverses its sign. The reflected power fraction is therefore $|B/A|^2$, and the transmitted fraction is $(Z_2/Z_1)|C/A|^2$. Adding their numerators gives $(Z_1-Z_2)^2+4Z_1Z_2=(Z_1+Z_2)^2$. Their sum is exactly one as required for a junction with no loss or inertia.
+> [!derivation] Derivation
+> **1.** Two long strings meet at $x=0$. How much of a pulse gets through?
+>
+> **2.** Let both carry tension $T$ and have linear mass densities $\rho_1,\rho_2$.
+>
+> **3.** Write $c_i=\sqrt{T/\rho_i}$. A sinusoidal source of angular frequency $\omega$ on the left launches a wave of displacement amplitude $A$.
+>
+> **4.** Because the junction is fixed in location and its response is linear and time independent, all three waves have the same temporal dependence $e^{-i\omega t}$. Their wavenumbers can differ, $k_i=\omega/c_i$. Suppressing the time factor and taking real parts at the end, the two displacements are
+> $$u_1=Ae^{ik_1x}+Be^{-ik_1x},\qquad u_2=Ce^{ik_2x}.$$
+> The right side has no incoming wave from infinity. A tied junction has a single height, so $A+B=C$. A massless junction cannot sustain a net transverse force, so $T u_{1x}(0)=T u_{2x}(0)$, or $Tk_1(A-B)=Tk_2 C$. Define $Z_i=T/c_i=\sqrt{T\rho_i}$, with units $\mathrm{kg\,s^{-1}}$.
+>
+> **5.** For a travelling wave the transverse force amplitude divided by the velocity amplitude is $Tk_i/\omega=Z_i$.
+>
+> **6.** This mechanical impedance quantifies the force needed to move a travelling disturbance of a given velocity. Eliminating $C$ gives
+> $$
+> \frac BA=\frac{Z_1-Z_2}{Z_1+Z_2},\qquad
+> \frac CA=\frac{2Z_1}{Z_1+Z_2}.
+> $$
+> Which fraction of the incident *energy* follows each route?
+>
+> **7.** The local work per time crossing a cut is $-T u_xu_t$, as derived from the energy equation below.
+>
+> **8.** For one right-going sinusoid its time average is $Z_i\omega^2|A|^2/2$. A left-going wave reverses its sign.
+>
+> **9.** The reflected power fraction is therefore $|B/A|^2$, and the transmitted fraction is $(Z_2/Z_1)|C/A|^2$. Adding their numerators gives $(Z_1-Z_2)^2+4Z_1Z_2=(Z_1+Z_2)^2$. Their sum is exactly one as required for a junction with no loss or inertia.
 
 > [!example] A larger displacement can carry less power
 > With $Z_2=Z_1/3$, the reflected displacement is $A/2$ and the transmitted displacement is $3A/2$. Their power fractions are $1/4$ and $3/4$. The increased transmitted height is consistent with energy conservation because the lighter string needs less force. With $Z_2\to\infty$ the reflected amplitude tends to $-A$, reproducing a pinned end. With $Z_2\to0$ it tends to $+A$, reproducing a free end.
@@ -168,11 +245,12 @@ Which fraction of the incident *energy* follows each route? The local work per t
 
 <span class="scope-extra-book">extra · book</span> *Franklin §3.1–3.2; Avtar var.several-independent-variables*
 
-Define the momentum density $\pi=\partial\mathcal L/\partial u_t=\rho u_t$. A Legendre transform, as in [[CM09 Hamilton's Equations and Poisson Brackets]], gives
-$$
-\mathcal H=\pi u_t-\mathcal L=\frac{\pi^2}{2\rho}+\frac{T}{2}u_x^2.
-$$
-An infinitesimal variation of $H=\int dx\,\mathcal H$ gives $\delta H/\delta\pi=\pi/\rho$, and integrating the $u_x\delta u_x$ term by parts gives $\delta H/\delta u=-Tu_{xx}$ for fixed endpoints. The field Hamilton equations $\dot u=\delta H/\delta\pi,\ \dot\pi=-\delta H/\delta u$ therefore recover the wave equation. Both equations put the whole configuration into the role of a single mechanical coordinate.
+> [!definition] Definition
+> Define the momentum density $\pi=\partial\mathcal L/\partial u_t=\rho u_t$. A Legendre transform, as in [[CM09 Hamilton's Equations and Poisson Brackets]], gives
+> $$
+> \mathcal H=\pi u_t-\mathcal L=\frac{\pi^2}{2\rho}+\frac{T}{2}u_x^2.
+> $$
+> An infinitesimal variation of $H=\int dx\,\mathcal H$ gives $\delta H/\delta\pi=\pi/\rho$, and integrating the $u_x\delta u_x$ term by parts gives $\delta H/\delta u=-Tu_{xx}$ for fixed endpoints. The field Hamilton equations $\dot u=\delta H/\delta\pi,\ \dot\pi=-\delta H/\delta u$ therefore recover the wave equation. Both equations put the whole configuration into the role of a single mechanical coordinate.
 
 > [!intuition] Think in local energy accounts
 > The field in a small interval trades energy with its neighbours. A passing pulse can carry energy away while the total on a closed or periodic string stays fixed.
@@ -217,7 +295,10 @@ The same modes diagonalise both quadratic forms. With $Q_n=\sqrt{\rho}\,q_n$, th
 
 ### Work through an energy check before moving on
 
-For a right-going sinusoid $u=A\cos(kx-\omega t)$, $u_t=\omega A\sin(kx-\omega t)$ and $u_x=-kA\sin(kx-\omega t)$. Consequently $J=T\omega k A^2\sin^2(kx-\omega t)\ge0$. Its time average at a point is $T\omega k A^2/2$. The mean energy density is $\rho\omega^2A^2/2$ because $Tk^2=\rho\omega^2$. Their ratio is $\omega/k=c_s$. That checks the sign, units and transport interpretation simultaneously.
+> [!derivation] Derivation
+> **1.** For a right-going sinusoid $u=A\cos(kx-\omega t)$, $u_t=\omega A\sin(kx-\omega t)$ and $u_x=-kA\sin(kx-\omega t)$. Consequently $J=T\omega k A^2\sin^2(kx-\omega t)\ge0$. Its time average at a point is $T\omega k A^2/2$.
+>
+> **2.** The mean energy density is $\rho\omega^2A^2/2$ because $Tk^2=\rho\omega^2$. Their ratio is $\omega/k=c_s$. That checks the sign, units and transport interpretation simultaneously.
 
 > [!example]- Derive the mode energies with dimensionless sines
 > For $u=A_n\sin(k_nx)\cos\omega_nt$, choose $t=0$ so $\dot u=0$. Then $H=(T/2)A_n^2k_n^2\int_0^\ell\cos^2k_nx\,dx=T A_n^2k_n^2\ell/4$. For the two modes in the pickup example, both energies are $2.47$ mJ and their sum is $4.93$ mJ. The cross term integrates to zero even though the displacements add point by point.
@@ -254,7 +335,7 @@ flowchart LR
 2. Add a term $-\rho\Omega^2u^2/2$ to $\mathcal L$. Derive the new dispersion and identify the physical change.
 3. Show that $\int_0^\ell\mathcal H\,dx$ can decrease while the wave equation holds in the interior.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. The free-end condition $u_x=0$ selects $\cos(n\pi x/\ell)$. The uniform mode obeys $\ddot u=0$ and represents translation at constant velocity.
 > 2. The bulk equation becomes $u_{tt}-c_s^2u_{xx}+\Omega^2 u=0$, hence $\omega^2=c_s^2 k^2+\Omega^2$. Even a uniform displacement feels the added on-site restoring force.
 > 3. Integrating the continuity equation gives $\dot H=J(0)-J(\ell)$. A driven or absorbing boundary can carry nonzero flux. For an outgoing wave at the right boundary and no incoming flux at the left, $\dot H<0$.
@@ -265,7 +346,7 @@ flowchart LR
 
 Pin a string at both ends and pull its midpoint to height $A$, keeping each half straight before release. Set $u_t(x,0)=0$. Find the sine amplitudes of the whole triangular initial shape. Explain why one set of modes disappears, how quickly the amplitudes decay, and why a sharp corner can still have finite elastic energy. Calculate the total initial energy for the two-metre string and $A=1$ cm.
 
-> [!derivation]- Worked solution
+> [!solution]- Worked solution
 > 1. Write $u(x,0)=2Ax/\ell$ for $0\le x\le\ell/2$ and $2A(1-x/\ell)$ for $\ell/2\le x\le\ell$. A sine mode has reflection parity $f_n(\ell-x)=(-1)^{n+1}f_n(x)$. The initial triangle is symmetric under that reflection. Even $n$ cancel between the two halves. For any odd $n$ the intervals add.
 > 2. With dimensionless sines the coefficient is $a_n=(2/\ell)\int_0^\ell u(x,0)\sin(k_nx)dx$. For odd $n$ it equals $(8A/\ell^2)\int_0^{\ell/2}x\sin(k_nx)dx$. The primitive is $-x\cos(k_nx)/k_n+\sin(k_nx)/k_n^2$. At the upper endpoint the cosine vanishes, so $a_n=8A\sin(n\pi/2)/(n^2\pi^2)$. The same expression vanishes for even $n$.
 > 3. Each mode evolves with $\cos(c_sk_n t)$ because its initial velocity vanishes. The first and third amplitudes at $A=1$ cm are about $8.11$ mm and $-0.901$ mm. The original midpoint height is recovered by adding all odd contributions there, not by treating the fundamental as the entire initial shape.

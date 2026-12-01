@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Stommel Diagram
 
-A coordinate representation plotting characteristic temporal scales against spatial scales to classify Earth-system processes across multiple orders of magnitude.
+> [!result] Source note
+> A coordinate representation plotting characteristic temporal scales against spatial scales to classify Earth-system processes across multiple orders of magnitude.
 
 ## Links
 

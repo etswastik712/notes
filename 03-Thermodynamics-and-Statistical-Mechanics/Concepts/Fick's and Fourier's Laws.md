@@ -15,11 +15,11 @@ tags: [subject/thermo, type/concept, extra/beyond, src/own-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🔵 **Extra · beyond** ([[THX1 Diffusion Random Walks and the Heat Equation]] §2.2; Fourier's law appears in the climate and thermodynamics chapters as heat conduction).
 
+> [!definition] Definition and key results
+> $\mathbf J=-D\nabla c$ (Fick), $\mathbf q=-k\nabla T$ (Fourier), soil flux $q=-\kappa_h\nabla z$, alluvial $Q_s=-\alpha Q\,\partial_xz$. Combined with conservation: $\partial_tu=-\nabla\cdot\mathbf J$ gives the diffusion equation; $\kappa_T=k/\rho c_p\approx10^{-6}$ m²/s for rock.
+
 > [!intuition] In one picture
 > Stuff flows from where there is more to where there is less, in proportion to the steepness.
-
-> [!key] Definition and key results
-> $\mathbf J=-D\nabla c$ (Fick), $\mathbf q=-k\nabla T$ (Fourier), soil flux $q=-\kappa_h\nabla z$, alluvial $Q_s=-\alpha Q\,\partial_xz$. Combined with conservation: $\partial_tu=-\nabla\cdot\mathbf J$ gives the diffusion equation; $\kappa_T=k/\rho c_p\approx10^{-6}$ m²/s for rock.
 
 > [!pitfall] Pitfall
 > A flux proportional to the gradient is a *model*: it fails for steep slopes (soil), turbulent flow with a threshold, and non-local transport.

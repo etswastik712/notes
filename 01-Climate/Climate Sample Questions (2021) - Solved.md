@@ -18,7 +18,7 @@ tags: [subject/climate, type/practice, taught, extra/beyond, src/exam-paper, sta
 > [[practice questions.pdf]] ("Introduction to Climate Science — Sample questions", 2 pp., dated Jan 2021 on Drive; found by a Drive search on 2026-11-21, saved to `earth-and-climate/climate/lecture-notes-slides/past-papers/`). Five MCQs (1 mark) and ten short questions (2 marks), no key. The style follows Kump, Kasting & Crane, *The Earth System* (couplings, Daisyworld, perturbation vs forcing) — the 2025/2026 Argha part ([[CL01 Earth as a System]], [[CL04 Feedback and Multiple Steady States]]). Solutions mine.
 
 ## Multiple choice
-> [!example]- Answers
+> [!solution]- Answers
 > 1. **(c) one positive and one negative coupling.** A loop's sign is the product of its couplings: one negative ⇒ negative (stabilising) feedback. Two negatives or none multiply to positive (destabilising). ([[CL04 Feedback and Multiple Steady States]])
 > 2. **(b) less than the optimum temperature for daisy growth.** Kump Ch. 2 (read): the white-daisy loop (coverage → albedo → temperature) is negative; it closes into a **negative** feedback only where warming *increases* daisy growth, i.e. **below** the optimum: the stable state P1 is below the optimum, the unstable P2 above it ("the stability of P1 and instability of P2").
 > 3. [!verify] The question merges two cores. **EPICA Dome C: ~800 000 years (c)**; Vostok alone: ~400 000 (420 000) years (a). Answer (c) if "Dome C" is meant, (a) for Vostok.
@@ -26,7 +26,7 @@ tags: [subject/climate, type/practice, taught, extra/beyond, src/exam-paper, sta
 > 5. [!verify] Of the **orbital** changes, **precession (d)** has the highest frequency (periods ≈ 19–23 kyr, vs obliquity 41 kyr, eccentricity ~100/400 kyr). **Sunspot activity (b)** (~11 yr) is higher still but is not orbital. ([[CL17 Orbital Forcing and Glacial Cycles]])
 
 ## Short answers (2 marks each)
-> [!example]- Answers
+> [!solution]- Answers
 > 1. The daisies **halve** the response (5 K instead of 10 K): a **negative** feedback. Strength: feedback factor $f=\Delta T_{\text{with}}/\Delta T_{\text{without}}=5/10=0.5$ (Kump's measure: < 1 means negative); equivalently, in $\Delta T=\Delta T_0/(1-g)$, the loop gain is $g=1-10/5=-1$.
 > 2. **Albedo**: the fraction of incident solar radiation reflected (0–1; Earth ≈ 0.3). Higher albedo → less absorbed sunlight → cooler: $T_e=[S(1-\alpha)/4\sigma]^{1/4}$; it enters the **ice-albedo feedback** (positive). ([[CL03 Radiation and Planetary Energy Balance]])
 > 3. **Silicate weathering**: CO₂ dissolved in rain weathers silicate rocks (net $\mathrm{CaSiO_3+CO_2\to CaCO_3+SiO_2}$ after carbonate burial in the ocean). Weathering is faster when it is warmer and wetter, so warming → more CO₂ removed → less greenhouse → cooling; cooling slows it and volcanic CO₂ accumulates. A **negative feedback** on ~10⁵–10⁶-year timescales: the long-term thermostat. ([[CL16 Atmospheric Evolution Greenhouse Gases and the Carbon Cycle]])

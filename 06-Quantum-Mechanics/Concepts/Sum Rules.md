@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, extra/beyond, src/own-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🔵 **extra · beyond.**
 
+> [!definition] Definition
+> $\displaystyle\sum_n(E_n-E_m)|\langle n|\hat x|m\rangle|^2=\tfrac12\langle m|[\hat x,[\hat H,\hat x]]|m\rangle=\dfrac{\hbar^2}{2m}$ for $\hat H=\hat p^2/2m+V(x)$ (any $V$).
+
 > [!intuition] In one picture
 > Completeness turns a sum over every intermediate state into a number you can compute from the commutator alone.
-
-> [!key] Definition
-> $\displaystyle\sum_n(E_n-E_m)|\langle n|\hat x|m\rangle|^2=\tfrac12\langle m|[\hat x,[\hat H,\hat x]]|m\rangle=\dfrac{\hbar^2}{2m}$ for $\hat H=\hat p^2/2m+V(x)$ (any $V$).
 
 ## Proof
 Insert $\sum_n|n\rangle\langle n|$ into $\langle m|[\hat x,[\hat H,\hat x]]|m\rangle=2\langle m|\hat x\hat H\hat x|m\rangle-2E_m\langle m|\hat x^2|m\rangle=2\sum_n(E_n-E_m)|x_{nm}|^2$. With $[\hat H,\hat x]=-i\hbar\hat p/m$, $[\hat x,[\hat H,\hat x]]=-\frac{i\hbar}m[\hat x,\hat p]=\frac{\hbar^2}m$.

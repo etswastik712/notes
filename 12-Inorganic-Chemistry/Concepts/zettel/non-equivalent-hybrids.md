@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Non-Equivalent Hybrids
 
-A hybridization scheme where orbitals on a central atom partition into distinct subsets possessing unequal fractional s and p character, subject to the conservation rule that total s character sums to 1 and total p character sums to 3.
+> [!result] Source note
+> A hybridization scheme where orbitals on a central atom partition into distinct subsets possessing unequal fractional s and p character, subject to the conservation rule that total s character sums to 1 and total p character sums to 3.
 
 $$\sum P = 3$$
 

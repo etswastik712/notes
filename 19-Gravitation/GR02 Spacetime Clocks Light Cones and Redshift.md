@@ -29,9 +29,15 @@ tags: [subject/gravitation, type/chapter, extra/book, extra/beyond, src/book, st
 > - Calculate proper time along two different worldlines.
 > - Extract a clock rate from a static metric and estimate the weak-field redshift.
 
+> [!definition] Definition · Event, interval and proper time
+> An event is a point in spacetime. The metric measures the squared interval between infinitesimally separated events. Proper time is elapsed time read along a timelike clock's own trajectory.
+
+> [!postulate] Postulate · Local inertial frames
+> Identically calibrated inertial observers obtain the same local vacuum speed of light. Use identical length and time units and Einstein synchronisation to construct a standard boost.
+
 ## Events, intervals and cones
 
-<span class="scope-extra-book">extra · book</span> *Schutz chs. 1–2; Carroll `1, 4; Avtar geom.metric-tensor*
+<span class="scope-extra-book">extra · book</span> *Schutz chs. 1–2; Carroll §1, 4; Avtar geom.metric-tensor*
 
 GR uses signature $(-+++)$ in this vault and coordinates $x^0=ct$. The metric is Minkowski in inertial Cartesian coordinates:
 $$
@@ -49,10 +55,21 @@ If $ds^2<0$ the separation is timelike. A sufficiently slow physical traveller c
 
 ### Build and read a spacetime diagram
 
-Use horizontal $x$ in light-seconds and vertical $t$ in seconds. A light ray has slope $\pm1$ in these units. The origin and a point $(t,x)$ determine the signed interval $-t^2+x^2$. Hyperbolae of constant negative interval lie in the time cones. Hyperbolae of constant positive interval lie outside. A boost changes the components along a hyperbola while preserving its norm. For a frame moving at $+\beta$, the new time axis is $x=\beta t$ because $x'=0$ there. Its simultaneity axis is $t=\beta x$ because $t'=0$ there. Both axes tilt toward the positive-going light ray.
+> [!derivation] Derivation
+> **1.** Use horizontal $x$ in light-seconds and vertical $t$ in seconds. A light ray has slope $\pm1$ in these units.
+>
+> **2.** The origin and a point $(t,x)$ determine the signed interval $-t^2+x^2$. Hyperbolae of constant negative interval lie in the time cones. Hyperbolae of constant positive interval lie outside. A boost changes the components along a hyperbola while preserving its norm.
+>
+> **3.** For a frame moving at $+\beta$, the new time axis is $x=\beta t$ because $x'=0$ there. Its simultaneity axis is $t=\beta x$ because $t'=0$ there.
+>
+> **4.** Both axes tilt toward the positive-going light ray.
 
-> [!derivation] Find a boost where two spacelike events are simultaneous
-> If $\Delta x\ne0$, the boosted time difference is $\Delta t'=\gamma(\Delta t-\beta\Delta x/c)$. Set $\beta=c\Delta t/\Delta x$. This is physically allowed exactly when $|c\Delta t|<|\Delta x|$. Choosing a somewhat larger or smaller admissible $\beta$ changes the sign of $\Delta t'$ without enabling any causal influence between the events. For timelike separation the required speed would exceed $c$.
+> [!derivation] Derivation · Find a boost where two spacelike events are simultaneous
+> **1.** If $\Delta x\ne0$, the boosted time difference is $\Delta t'=\gamma(\Delta t-\beta\Delta x/c)$.
+>
+> **2.** Set $\beta=c\Delta t/\Delta x$. This is physically allowed exactly when $|c\Delta t|<|\Delta x|$. Choosing a somewhat larger or smaller admissible $\beta$ changes the sign of $\Delta t'$ without enabling any causal influence between the events.
+>
+> **3.** For timelike separation the required speed would exceed $c$.
 
 > [!example] An interval check in both frames · 🔵 Extra beyond
 > For $\Delta t=3$ s and $\Delta x=4$ light-seconds, choose $\beta=0.75$. Then $\Delta t'=0$ and $\Delta x'=\gamma(4-0.75\cdot3)\simeq2.646$ light-seconds. Its square is $7$, equal to $4^2-3^2$. If you instead choose $\beta=0.9$, the transformed time difference is negative.
@@ -61,13 +78,29 @@ Use horizontal $x$ in light-seconds and vertical $t$ in seconds. A light ray has
 
 <span class="scope-extra-book">extra · book</span> *Deriving the standard inertial-coordinate transformation*
 
-Suppose two inertial observers choose parallel $x$ axes and set their origins and clocks to zero at their meeting. Use clocks synchronised with light in each frame. Homogeneity of space and time makes the transformation between inertial displacement coordinates linear. The moving origin follows $x=vt$, so $x'=A(v)(x-vt)$. Write the unknown time coordinate as $t'=B(v)t+D(v)x$. The physical input is that each observer measures the same vacuum light speed in both directions. Apply that statement first to $x=ct$, then to $x=-ct$:
-$$
-A(c-v)=c(B+Dc),\qquad A(-c-v)=-c(B-Dc).
-$$
-Taking the difference fixes $B=A$ and the sum gives $D=-Av/c^2$. By reciprocity the inverse transformation uses velocity $-v$, and spatial reflection gives the same scale $A(-v)=A(v)$. Compose the two spatial transformations. The coefficient of $x$ is $A^2(1-v^2/c^2)$ and must equal one. Continuity at $v=0$ selects $A=\gamma=(1-v^2/c^2)^{-1/2}$, the positive root.
+> [!proposition] Proposition · Lorentz boost from light-clock synchronisation
+> For inertial frames with spatial homogeneity, isotropy, reciprocity and invariant light speed, a boost preserves the interval and fixes the rate of a moving clock.
 
-Substitute these expressions in $-c^2t'^2+x'^2$. The two cross terms cancel and the common factor $\gamma^2(1-v^2/c^2)$ is one, leaving $-c^2t^2+x^2$. Transverse coordinates remain fixed in the standard configuration. This is the invariant interval. To connect it to a real clock, take two neighbouring events at the clock's rest position. In that frame the spatial difference is zero and the interval is $-c^2d\tau^2$. Its invariance gives the proper-time rule used below, including the sign of the square root for a future-directed clock.
+> [!derivation]+ Derivation · Lorentz boost from light-clock synchronisation
+>
+> **1. Use both light rays to constrain the linear map.**
+>
+> Suppose two inertial observers choose parallel $x$ axes and set their origins and clocks to zero at their meeting. Use clocks synchronised with light in each frame. Homogeneity of space and time makes the transformation between inertial displacement coordinates linear. The moving origin follows $x=vt$, so $x'=A(v)(x-vt)$. Write the unknown time coordinate as $t'=B(v)t+D(v)x$. The physical input is that each observer measures the same vacuum light speed in both directions. Apply that statement first to $x=ct$, then to $x=-ct$:
+> $$
+> A(c-v)=c(B+Dc),\qquad A(-c-v)=-c(B-Dc).
+> $$
+>
+> **2. Use reciprocity to fix the remaining scale.**
+>
+> Taking the difference fixes $B=A$ and the sum gives $D=-Av/c^2$. By reciprocity the inverse transformation uses velocity $-v$, and spatial reflection gives the same scale $A(-v)=A(v)$. Compose the two spatial transformations. The coefficient of $x$ is $A^2(1-v^2/c^2)$ and must equal one. Continuity at $v=0$ selects $A=\gamma=(1-v^2/c^2)^{-1/2}$, the positive root.
+>
+> **3. Prove interval invariance.**
+>
+> Substitute these expressions in $-c^2t'^2+x'^2$. The two cross terms cancel and the common factor $\gamma^2(1-v^2/c^2)$ is one, leaving $-c^2t^2+x^2$. Transverse coordinates remain fixed in the standard configuration. This is the invariant interval.
+>
+> **4. Identify what a carried clock measures.**
+>
+> To connect it to a real clock, take two neighbouring events at the clock's rest position. In that frame the spatial difference is zero and the interval is $-c^2d\tau^2$. Its invariance gives the proper-time rule used below, including the sign of the square root for a future-directed clock.
 
 > [!example] The distant-clock term matters · 🔵 Extra beyond
 > Two flashes in the lab occur simultaneously $300$ m apart along $+x$. A frame moving at $0.6c$ obtains $\Delta t'=-1.25(0.6)(300\,\mathrm m)/c\simeq-0.75\,\mu\mathrm s$. The negative sign specifies which flash that frame dates first. The flashes are spacelike, so exchanging their time order permits no exchange of a causal signal.
@@ -76,7 +109,7 @@ Constancy of the local light speed and equivalence of inertial frames are postul
 
 ## Proper time and trajectories
 
-<span class="scope-extra-book">extra · book</span> *Schutz chs. 1–2; Carroll `1, 4; Avtar geom.metric-tensor*
+<span class="scope-extra-book">extra · book</span> *Schutz chs. 1–2; Carroll §1, 4; Avtar geom.metric-tensor*
 
 For timelike motion $d\tau=\sqrt{-ds^2}/c=dt\sqrt{1-v(t)^2/c^2}$ in flat inertial coordinates. Integrate over the actual trajectory. Its four-velocity $U^\mu=dx^\mu/d\tau$ satisfies $U^\mu U_\mu=-c^2$, and $p^\mu=mU^\mu$ gives $p^\mu p_\mu=-m^2c^2$. In QFT and NPP the opposite metric sign gives $p^2=+m^2$ in natural units. Measurable masses and clock rates agree after translating conventions.
 
@@ -90,13 +123,22 @@ For null motion use an affine parameter instead of proper time. A nonzero tangen
 
 ### Work out the clock arithmetic with a real comparison protocol
 
-The inertial clock's elapsed time and the travel clock's elapsed time are directly comparable at reunion. During the outward leg the traveller uses a different line of simultaneity to assign a time to the distant Earth clock; after turnaround the line is different again. To see the bookkeeping, let $c=1$ and set the turnaround at $(t,x)=(5,3)$. Outbound Earth simultaneity at $x=0$ solves $t-0.6x=5-0.6(3)$, giving $3.2$ s. Inbound it solves $t+0.6x=5+0.6(3)$, giving $6.8$ s. The leap is a change in distant time assignment. Both clocks evolve continuously.
+> [!derivation] Derivation
+> **1.** The inertial clock's elapsed time and the travel clock's elapsed time are directly comparable at reunion. During the outward leg the traveller uses a different line of simultaneity to assign a time to the distant Earth clock; after turnaround the line is different again. To see the bookkeeping, let $c=1$ and set the turnaround at $(t,x)=(5,3)$. Outbound Earth simultaneity at $x=0$ solves $t-0.6x=5-0.6(3)$, giving $3.2$ s. Inbound it solves $t+0.6x=5+0.6(3)$, giving $6.8$ s.
+>
+> **2.** The leap is a change in distant time assignment.
+>
+> **3.** Both clocks evolve continuously.
 
 > [!intuition] The reunion compares one pair of clocks in one place
 > Each inertial leg can report a slower moving clock using its own synchronised grid. After turnaround the traveller switches grids. Compute proper time along both full paths or compare the clocks at one shared final event. Both routes remove the ambiguity of assigning a distant simultaneous reading.
 
-> [!derivation] Show the inertial path maximises elapsed proper time in this setting
-> In flat spacetime at fixed endpoints, $\int_0^T\mathbf v(t)\,dt$ is fixed. The function $f(\mathbf v)=\sqrt{1-|\mathbf v|^2/c^2}$ is strictly concave on $|\mathbf v|<c$. Averaging gives $\tau/T=\langle f(\mathbf v)\rangle\le f(\langle\mathbf v\rangle)$, with equality for constant $\mathbf v$. Thus the result compares any timelike paths with those endpoints in flat spacetime. Curved spacetimes require the geodesic analysis and can have several timelike geodesics between events.
+> [!derivation] Derivation · Show the inertial path maximises elapsed proper time in this setting
+> **1.** In flat spacetime at fixed endpoints, $\int_0^T\mathbf v(t)\,dt$ is fixed.
+>
+> **2.** The function $f(\mathbf v)=\sqrt{1-|\mathbf v|^2/c^2}$ is strictly concave on $|\mathbf v|<c$. Averaging gives $\tau/T=\langle f(\mathbf v)\rangle\le f(\langle\mathbf v\rangle)$, with equality for constant $\mathbf v$.
+>
+> **3.** Thus the result compares any timelike paths with those endpoints in flat spacetime. Curved spacetimes require the geodesic analysis and can have several timelike geodesics between events.
 
 ### Measured energy is a projection
 
@@ -104,7 +146,7 @@ For a photon moving along $+x$, write $p^\mu=(E/c,E/c,0,0)$ in inertial coordina
 
 ## Redshift and clocks at rest
 
-<span class="scope-extra-book">extra · book</span> *Schutz chs. 1–2; Carroll `1, 4; Avtar geom.metric-tensor*
+<span class="scope-extra-book">extra · book</span> *Schutz chs. 1–2; Carroll §1, 4; Avtar geom.metric-tensor*
 
 In a static spacetime write the time part as $ds^2=-N(\mathbf x)^2c^2dt^2+\cdots$ where $N>0$ is the lapse in these coordinates. A stationary clock satisfies $d\tau=Ndt$. Successive wave crests from a stationary emitter span the same coordinate time interval at a stationary receiver because the metric is time independent. Thus $\nu_{\rm rec}/\nu_{\rm em}=N_{\rm em}/N_{\rm rec}$. Equivalently the photon's Killing energy is conserved and locally measured energy is that conserved quantity divided by $N$.
 
@@ -173,7 +215,7 @@ flowchart LR
 2. What sign does the stationary redshift have for a pulse moving downward near Earth?
 3. Compare the proper time of a resting clock and one moving at $0.8c$ during $5\,\mathrm s$ of lab time.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $ds^2=7$ is spacelike. $ds^2=-16$ is timelike.
 > 2. $\Delta\Phi<0$ so the higher emitter's pulse is blueshifted at the lower receiver.
 > 3. The resting clock reads $5\,\mathrm s$. The moving clock reads $3\,\mathrm s$.
@@ -184,7 +226,7 @@ flowchart LR
 
 Two stationary observers sit at $r=4M$ and $r=9M$ outside a Schwarzschild black hole. First find their relative increments of proper time for a common increase in static time. Then find how often the outer observer receives pulses emitted once per inner observer's proper second. Repeat for pulses sent inward.
 
-> [!derivation]- Worked solution
+> [!solution]- Worked solution
 > 1. The inner lapse is $\sqrt{1-2M/(4M)}=1/\sqrt2$. The outer lapse is $\sqrt{1-2M/(9M)}=\sqrt7/3\simeq0.882$. If $dt=1$ second in the static coordinates normalised at infinity, their clocks advance $0.707$ s and $0.882$ s.
 > 2. An emitter sending pulses every proper second has coordinate separation $1/N_{\rm em}$. The static metric makes equal coordinate spacing persist at reception along the same family of paths. The outer receiver measures proper spacing $N_{\rm out}/N_{\rm in}\simeq1.247$ s when the inner one emits. Thus the detected frequency is $0.802$ Hz.
 > 3. Inward transmission reverses the ratio. With the outer observer emitting once per proper second, the inner receiver sees $1.247$ Hz. Do not infer that the clocks disagree about which frequency was emitted. Each is reporting a local rest-frame measurement at a different event.
@@ -209,6 +251,6 @@ Two stationary observers sit at $r=4M$ and $r=9M$ outside a Schwarzschild black 
 <span class="scope-extra-book">extra · book</span> *Reading and derivation references*
 
 - [[Bernard F Schutz - A First Course in General Relativity (2009).pdf|Schutz]], chs. 1–2, spacetime diagrams, interval and four-momentum.
-- [[Sean M. Carroll - Lecture notes on general relativity (1997).pdf|Carroll]], `1, 4, proper time and equivalence-principle redshift.
+- [[Sean M. Carroll - Lecture notes on general relativity (1997).pdf|Carroll]], §1, 4, proper time and equivalence-principle redshift.
 - [[physics/mathematical-physics/books/avtar-mathematical-methods/tensors-forms-and-geometry/tensors.pdf#page=9|Avtar, The metric tensor (geom.metric-tensor), PDF p. 9]]. The GR metric has Lorentzian signature.
 

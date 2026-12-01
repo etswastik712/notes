@@ -57,7 +57,7 @@ tags: [subject/qm, type/chapter, extra/book, extra/beyond, src/book, src/own-not
 
 A *scattering state* has $E$ in the continuum. Send a plane wave $e^{ikx}$ from the left; some is reflected ($re^{-ikx}$) and some is transmitted ($te^{ik'x}$ on the right, $k'$ the wavenumber there). The stationary Schrödinger equation does not know about time, so what conserves probability is the **current**.
 
-> [!derivation] The current and why $R+T=1$
+> [!derivation] Derivation · The current and why $R+T=1$
 > For $\Psi=\psi(x)e^{-iEt/\hbar}$ the probability density $\rho=|\psi|^2$ is constant, and the continuity equation $\partial_t\rho+\partial_xj=0$ with $j=\frac{\hbar}{2mi}(\psi^*\psi'-\psi\psi'^*)=\frac\hbar m\,\mathrm{Im}(\psi^*\psi')$ gives
 > $$\frac{dj}{dx}=0\ \Rightarrow\ j(x)=\text{const.}$$
 > (Directly: $\frac{d}{dx}(\psi^*\psi'-\psi\psi'^*)=\psi^*\psi''-\psi\psi''^*=\frac{2m}{\hbar^2}(V-E)(|\psi|^2-|\psi|^2)=0$ for real $V$.) On the left $j=\frac{\hbar k}{m}(1-|r|^2)$, on the right $j=\frac{\hbar k'}{m}|t|^2$. Equality gives
@@ -98,7 +98,7 @@ Using $k^2+\kappa^2=2mV_0/\hbar^2$ and $k^2\kappa^2=(2m/\hbar^2)^2E(V_0-E)$:
 
 $$\boxed{T=\frac{1}{1+\dfrac{V_0^2\sinh^2(\kappa L)}{4E(V_0-E)}},\qquad R=1-T}\qquad(E<V_0).$$
 
-> [!derivation] Limits
+> [!derivation] Derivation · Limits
 > * **Thick barrier** ($\kappa L\gg1$): $\sinh\kappa L\to\tfrac12e^{\kappa L}$, so $T\simeq\dfrac{16E(V_0-E)}{V_0^2}\,e^{-2\kappa L}=16\frac E{V_0}\Big(1-\frac E{V_0}\Big)e^{-2\kappa L}$. The exponent is the *leading, universal* part; the prefactor is at most $4$ (at $E=V_0/2$).
 > * **Thin barrier** ($\kappa L\ll1$ at fixed area $\alpha=V_0L$): $\sinh^2\kappa L\to\kappa^2L^2$ and $V_0^2\kappa^2L^2/4E(V_0-E)\to\dfrac{m\alpha^2}{2\hbar^2E}$: the delta barrier of §4.
 > * **Over the top** ($E>V_0$): $\kappa\to ik_2$, $\sinh\to i\sin$: $T=\big[1+\frac{V_0^2\sin^2k_2L}{4E(E-V_0)}\big]^{-1}$, with **resonances** $T=1$ at $k_2L=n\pi$: the same standing-wave condition as the well resonances of QM07 §11.
@@ -128,8 +128,10 @@ This agrees with the thin-barrier limit of §3 and with the transfer-matrix solu
 $$\boxed{T\simeq\exp\Big(-2\int_{x_1}^{x_2}\kappa(x)\,dx\Big),\qquad\kappa(x)=\frac{\sqrt{2m[V(x)-E]}}{\hbar}}$$
 *Validity:* $|d\lambda/dx|\ll1$ (the local wavelength changes little over one wavelength), which fails at the turning points themselves (Sakurai's connection formulas supply the missing factors) and for thin barriers: for a rectangle the exact prefactor is $16\frac E{V_0}(1-\frac E{V_0})$, not 1.
 
-> [!derivation] The Gamow factor for the Coulomb barrier
-> An $\alpha$ particle of energy $E$ inside a nucleus of radius $R$ feels (outside) $V(r)=\dfrac{Z_dZ_\alpha e^2}{4\pi\varepsilon_0r}$, with outer turning point $R_c=\dfrac{Z_dZ_\alpha e^2}{4\pi\varepsilon_0E}$. Then $\kappa(r)=\dfrac{\sqrt{2\mu E}}{\hbar}\sqrt{R_c/r-1}$, and
+> [!derivation] Derivation · The Gamow factor for the Coulomb barrier
+> **1.** An $\alpha$ particle of energy $E$ inside a nucleus of radius $R$ feels (outside) $V(r)=\dfrac{Z_dZ_\alpha e^2}{4\pi\varepsilon_0r}$, with outer turning point $R_c=\dfrac{Z_dZ_\alpha e^2}{4\pi\varepsilon_0E}$.
+>
+> **2.** Then $\kappa(r)=\dfrac{\sqrt{2\mu E}}{\hbar}\sqrt{R_c/r-1}$, and
 > $$G=\int_R^{R_c}\kappa\,dr=\frac{\sqrt{2\mu E}}{\hbar}R_c\Big[\arccos\sqrt x-\sqrt{x(1-x)}\Big],\qquad x=\frac R{R_c},\qquad T\simeq e^{-2G}.$$
 > The decay constant is $\lambda\approx\nu\,e^{-2G}$ with an "assault frequency" $\nu\approx v/2R$ (the $\alpha$ hits the wall $v/2R$ times per second).
 
@@ -177,7 +179,7 @@ The same picture explains the **resonant-tunnelling diode**: a bias shifts $E_r$
 
 If $V(x+a)=V(x)$, the stationary states can be chosen as **Bloch states** $\psi(x+a)=e^{iqa}\psi(x)$ (the translation operator of [[Dirac Algebra]] §7 commutes with $H$, so its eigenvalue $e^{iqa}$ labels the state; $q$ is the **crystal momentum**, defined modulo $2\pi/a$).
 
-> [!derivation] Kronig–Penney with delta barriers
+> [!derivation] Derivation · Kronig–Penney with delta barriers
 > Take $V=\alpha\sum_n\delta(x-na)$. In $0<x<a$: $\psi=A\sin kx+B\cos kx$, $k=\sqrt{2mE}/\hbar$. Bloch's condition fixes $\psi$ in $-a<x<0$: $\psi(x)=e^{-iqa}[A\sin k(x+a)+B\cos k(x+a)]$. Continuity at $x=0$ and the delta jump $\psi'(0^+)-\psi'(0^-)=\frac{2m\alpha}{\hbar^2}\psi(0)$ give two linear equations in $A,B$, with the condition
 > $$\boxed{\cos(qa)=\cos(ka)+\frac{m\alpha}{\hbar^2k}\sin(ka)=\cos y+P\,\frac{\sin y}{y},\qquad y=ka,\ \ P=\frac{m\alpha a}{\hbar^2}.}$$
 > Real $q$ requires $|\cos y+P\sin y/y|\le1$: **allowed bands**; elsewhere $q$ is complex (a wave growing in one direction): **forbidden gaps**.
@@ -234,7 +236,7 @@ Collect the amplitudes in the **scattering matrix** $S=\begin{pmatrix}r&t'\\t&r'
 9. **Bands.** Show that for the delta comb one edge of each band lies at $ka=n\pi$ and find the first band for $P=3$ in units of $\hbar^2\pi^2/2ma^2$.
 10. **Resonances over a barrier.** For $E=2V_0$ find the smallest barrier width with $T=1$ (units $\hbar^2/2m=1$, $V_0=1$).
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $k_1=\sqrt E$, $k_2=\sqrt{E-V_0}$ with $E=2V_0=2$: $k_1=1.4142$, $k_2=1$: $R=\big(\frac{0.4142}{2.4142}\big)^2=0.0294$, $T=\frac{4(1.4142)}{(2.4142)^2}=0.9706$, sum 1.0000. $t=2k_1/(k_1+k_2)=1.1716$, $|t|^2=1.373$: the transmitted *amplitude* exceeds the incident one, but the transmitted wave is slower ($k_2<k_1$), so the *current* is smaller: $T=|t|^2k_2/k_1=0.9706$.
 > 2. $\kappa=5.123\,\mathrm{nm^{-1}}\sqrt{1}$, $\kappa L=2.562$. $\sinh(2.562)=\tfrac12(e^{2.562}-e^{-2.562})=6.44$, $\sinh^2=41.5$; $\frac{V_0^2}{4E(V_0-E)}=\frac{4}{4\cdot1\cdot1}=1$, so $T=1/(1+41.5)=\mathbf{0.0235}$ (the script gives 2.3549 %). Thick estimate $16\cdot\tfrac12\cdot\tfrac12\,e^{-2(2.562)}=4\times5.96\times10^{-3}=0.0238$ (1 % too high).
 > 3. $\kappa_p=\kappa_e\sqrt{1836}=219.5\ \mathrm{nm^{-1}}$, $\kappa L=109.7$, $T\approx4e^{-219.5}\approx4.6\times10^{-96}$: one in $10^{95}$, i.e. never. (The mass scales the exponent by $\sqrt m$.)

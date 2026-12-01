@@ -15,11 +15,11 @@ tags: [subject/diff-geometry, type/concept, taught, src/lecture-notes, src/book,
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[mt3184-differential-geometry-and-lie-groups/2026-08-14-hw2|HW2]] Q2(b); [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=77|Lee Prop. 3.14, p. 59]].
 
+> [!definition] Definition
+> $\alpha:T_{(p,q)}(M\times N)\to T_pM\oplus T_qN$, $\alpha(v)=(d(\pi_1)v,d(\pi_2)v)$, is an isomorphism (coordinate vectors go to coordinate vectors in the product chart).
+
 > [!intuition] In one picture
 > A direction in $M\times N$ is a direction in $M$ together with a direction in $N$.
-
-> [!key] Definition
-> $\alpha:T_{(p,q)}(M\times N)\to T_pM\oplus T_qN$, $\alpha(v)=(d(\pi_1)v,d(\pi_2)v)$, is an isomorphism (coordinate vectors go to coordinate vectors in the product chart).
 
 Used for the Lie group multiplication $m:G\times G\to G$: $dm_{(e,e)}(X,Y)=X+Y$ (HW4 Q6, [[DM08 Lie Groups]]).
 

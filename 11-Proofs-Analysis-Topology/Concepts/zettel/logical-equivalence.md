@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Logical Equivalence
 
-A relation between two compound statements indicating that they produce the exact same truth value across all possible truth assignments of their components.
+> [!result] Source note
+> A relation between two compound statements indicating that they produce the exact same truth value across all possible truth assignments of their components.
 
 $$P \sim Q$$
 

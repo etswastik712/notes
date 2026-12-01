@@ -15,11 +15,11 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[ilovepdf_merged-1.pdf#page=22|class notes 27 Aug]], [[ilovepdf_merged-1.pdf#page=25|2 Sep]].
 
+> [!definition] Definition
+> $P[X=n]=(1-p)^{n-1}p$, $n\ge1$ (trials up to and including the first success). $E[X]=\frac1p$, $\mathrm{Var}[X]=\frac{1-p}{p^2}$, MGF $\frac{pe^t}{1-(1-p)e^t}$.
+
 > [!intuition] In one picture
 > How long you wait for the first success when trials are independent.
-
-> [!key] Definition
-> $P[X=n]=(1-p)^{n-1}p$, $n\ge1$ (trials up to and including the first success). $E[X]=\frac1p$, $\mathrm{Var}[X]=\frac{1-p}{p^2}$, MGF $\frac{pe^t}{1-(1-p)e^t}$.
 
 ## Mean by first step
 $E[X]=p\cdot1+q(1+E[X])\Rightarrow E[X]=1/p$. Series: $\sum nq^{n-1}p=p/(1-q)^2$.

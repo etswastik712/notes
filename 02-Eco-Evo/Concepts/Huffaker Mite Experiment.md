@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the mite experiment on spatially arranged oranges and its conclusions ([[05_01_Sep_2026_Predation.pdf#page=11|slide 11]])
 
+> [!definition] Definition
+> Prey mite *Eotetranychus sexmaculatus* and predator mite *Typhlodromus occidentalis* on oranges arranged in space. Gause's system was too simple (no environmental heterogeneity). Oscillations arose only with a complicated spatial arrangement of patches; metapopulations promote prey survival through extinction and recolonisation; with an efficient predator the prey survive only in a patchy environment.
+
 > [!intuition] In one picture
 > Give the prey many scattered refuges and the predators have to keep finding them; prey go extinct locally and recolonise elsewhere, so the whole system lasts longer than any one patch.
-
-> [!key] Definition
-> Prey mite *Eotetranychus sexmaculatus* and predator mite *Typhlodromus occidentalis* on oranges arranged in space. Gause's system was too simple (no environmental heterogeneity). Oscillations arose only with a complicated spatial arrangement of patches; metapopulations promote prey survival through extinction and recolonisation; with an efficient predator the prey survive only in a patchy environment.
 
 ## The design and why it worked
 Prey: the herbivorous six-spotted mite *Eotetranychus sexmaculatus* feeding on oranges; predator: *Typhlodromus occidentalis*. Huffaker built "universes" of oranges (sometimes with rubber balls), with only about 5 % of each orange's area exposed, and put **partial barriers of petroleum jelly** between them; the predator had to crawl, the prey could also **balloon** on silk threads (wooden posts and a fan helped). Small set-ups failed to give oscillations; the 120-orange universe gave **three oscillations over about six months**.

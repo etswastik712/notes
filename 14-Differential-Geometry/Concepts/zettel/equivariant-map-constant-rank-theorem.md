@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Equivariant Map Constant Rank Theorem
 
-A smooth map between manifolds that is equivariant with respect to a transitive smooth Lie group action on the domain has constant rank everywhere.
+> [!theorem] Theorem
+> A smooth map between manifolds that is equivariant with respect to a transitive smooth Lie group action on the domain has constant rank everywhere.
 
 ## Links
 - needs:: [[zettel/group]] — Transitive actions and equivariance require the underlying structure and axioms of a group action

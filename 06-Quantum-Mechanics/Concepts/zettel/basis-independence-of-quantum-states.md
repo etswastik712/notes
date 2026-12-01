@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Basis Independence of Quantum States
 
-The principle that an intrinsic physical state is independent of the eigenbasis selected to represent it, such that expanding an eigenstate of one operator into the eigenbasis of a non-commuting operator reproduces the identical state vector upon operator action.
+> [!result] Source note
+> The principle that an intrinsic physical state is independent of the eigenbasis selected to represent it, such that expanding an eigenstate of one operator into the eigenbasis of a non-commuting operator reproduces the identical state vector upon operator action.
 
 $$| + x\rangle = \frac{1 - i}{2} | + y\rangle + \frac{1 + i}{2} | - y\rangle$$
 

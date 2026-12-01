@@ -58,7 +58,7 @@ flowchart LR
 ## 1. Immersions and embeddings
 <span class="scope-taught">taught</span> *Source: DG12, HW5 Q1* · <span class="scope-extra-book">extra · book</span> *Lee Examples 4.17–4.20, Lemma 4.21, Prop. 4.22, Thm 4.25*
 
-> [!key] Definitions
+> [!definition] Definitions
 > A smooth map $F:M\to N$ is an **immersion** if $dF_p$ is injective for all $p$ (rank $m$); a **submersion** if $dF_p$ is surjective for all $p$ (rank $n$). A **smooth embedding** is an immersion that is also a **topological embedding**, i.e. a homeomorphism onto its image $F(M)$ with the subspace topology ([[PA11 Subspaces, Products and Quotients]] §2).
 
 > [!intuition] Immersion versus embedding
@@ -74,14 +74,17 @@ flowchart LR
 > [!example] The dense line on the torus, with numbers
 > $F:\mathbb R\to T^2$ is a smooth immersion ($F'(t)=(ie^{it},i\alpha e^{i\alpha t})\ne0$) and **injective** ($F(t)=F(s)$ forces $t-s\in2\pi\mathbb Z$ and $\alpha(t-s)\in2\pi\mathbb Z$, hence $\alpha\in\mathbb Q$ unless $t=s$). It is **not** an embedding: by Dirichlet's approximation theorem (Lee Lemma 4.21) there are integers $p,q$ with $|\alpha q-p|$ arbitrarily small, so $F(2\pi q)=(1,e^{2\pi i\alpha q})$ gets arbitrarily close to $F(0)=(1,1)$ while $2\pi q\to\infty$; $F^{-1}$ is not continuous at $F(0)$. Numerically (`dm_numbers.py`, DM05) the smallest distance $|F(t)-F(0)|$ on the torus for $1\le t\le T$ is $1.50,\ 0.107,\ 0.0183,\ 0.00153$ for $T=10,10^2,10^3,10^4$ (at $t=5.06,\,75.5,\,439.8,\,6188.9$), and at $t=2\pi q$ with $q=1,2,5,12,29,70,169,408,985$ (denominators of the convergents of $\sqrt2$) it is $2.6,\ 1.1,\ 0.45,\ 0.18,\ 0.077,\ 0.032,\ 0.013,\ 0.0054,\ \mathbf{0.0023}$, decaying like $2\pi/(2\sqrt2q)$ (figure B). The image is **dense** in $T^2$: an immersed, dense, one-dimensional "submanifold" of a two-dimensional manifold, the standard example of a **Lie subgroup that is not closed** ([[DM08 Lie Groups]], [[DM15 Closed Subgroups and the Lie Correspondence]]).
 
-> [!key] When is an injective immersion an embedding? (HW5 Q1; Lee Prop. 4.22)
+> [!proposition] When is an injective immersion an embedding? (HW5 Q1; Lee Prop. 4.22)
 > Let $F:M\to N$ be an **injective immersion**. If any one of (a) $F$ is an **open** or **closed** map, (b) $F$ is **proper**, (c) $M$ is **compact**, (d) $\dim M=\dim N$, holds, then $F$ is a smooth embedding.
->
-> *Proof.* An injective continuous map $M\to F(M)$ that is open or closed is a homeomorphism onto its image, so (a) is the case. (d): an immersion between manifolds of equal dimension has invertible $dF_p$, so is a local diffeomorphism (IFT) and in particular open; apply (a). (b): a proper continuous map into a locally compact Hausdorff space is **closed**: if $C\subseteq M$ is closed and $y\in\overline{F(C)}$, take a compact neighbourhood $K$ of $y$; $F^{-1}(K)\cap C$ is compact, so $F(F^{-1}(K)\cap C)=K\cap F(C)$ is compact, hence closed in $N$, and $y$ lies in its closure, so $y\in F(C)$; apply (a). (c) a compact $M$ makes $F$ proper (closed subsets of $M$ are compact), or use the closed map lemma ([[PA11 Subspaces, Products and Quotients]] §6). $\square$
 
-> [!key] Immersions are locally embeddings (Lee Thm 4.25; the homework after DG12)
+> [!proof] Proof · When is an injective immersion an embedding? (HW5 Q1; Lee Prop. 4.22)
+> An injective continuous map $M\to F(M)$ that is open or closed is a homeomorphism onto its image, so (a) is the case. (d): an immersion between manifolds of equal dimension has invertible $dF_p$, so is a local diffeomorphism (IFT) and in particular open; apply (a). (b): a proper continuous map into a locally compact Hausdorff space is **closed**: if $C\subseteq M$ is closed and $y\in\overline{F(C)}$, take a compact neighbourhood $K$ of $y$; $F^{-1}(K)\cap C$ is compact, so $F(F^{-1}(K)\cap C)=K\cap F(C)$ is compact, hence closed in $N$, and $y$ lies in its closure, so $y\in F(C)$; apply (a). (c) a compact $M$ makes $F$ proper (closed subsets of $M$ are compact), or use the closed map lemma ([[PA11 Subspaces, Products and Quotients]] §6). $\square$
+
+> [!proposition] Immersions are locally embeddings (Lee Thm 4.25; the homework after DG12)
 > $F:M\to N$ is an immersion iff every point $p\in M$ has a neighbourhood $U$ such that $F|_U:U\to N$ is a smooth embedding.
-> *Proof.* ($\Rightarrow$) By the Rank Theorem ([[DM04 The Tangent Bundle and the Rank Theorem]] §3) there are charts with $F=(x^1,\dots,x^m,0,\dots,0)$ on $U$, which is the inclusion of a slice: a smooth embedding. ($\Leftarrow$) an embedding is an immersion by definition. $\square$
+
+> [!proof] Proof · Immersions are locally embeddings (Lee Thm 4.25; the homework after DG12)
+> ($\Rightarrow$) By the Rank Theorem ([[DM04 The Tangent Bundle and the Rank Theorem]] §3) there are charts with $F=(x^1,\dots,x^m,0,\dots,0)$ on $U$, which is the inclusion of a slice: a smooth embedding. ($\Leftarrow$) an embedding is an immersion by definition. $\square$
 
 ## 2. Submersions
 <span class="scope-taught">taught</span> *Source: DG12 (a submersion is an open map)* · <span class="scope-extra-book">extra · book</span> *Lee Thm 4.26, Prop. 4.28, Thms 4.29–4.31*
@@ -89,13 +92,17 @@ flowchart LR
 > [!key] Submersions are open (DG12; Lee Prop. 4.28)
 > A submersion $\pi:M\to N$ is an **open map**; if surjective it is a **quotient map**. In particular $\pi(M)$ is open in $N$. *Proof.* By the Rank Theorem $\pi$ is locally $(x^1,\dots,x^m)\mapsto(x^1,\dots,x^n)$, and projections are open, so $\pi$ maps small open sets to open sets. $\square$
 
-> [!key] Local Section Theorem (Lee Thm 4.26)
+> [!theorem] Local Section Theorem (Lee Thm 4.26)
 > A smooth map $\pi:M\to N$ is a submersion iff every point of $M$ lies in the image of a **smooth local section** $\sigma:V\to M$ ($V\subseteq N$ open, $\pi\circ\sigma=\mathrm{id}_V$).
-> *Proof.* ($\Rightarrow$) In rank-theorem charts $\pi$ is the projection and $\sigma(x^1,\dots,x^n)=(x^1,\dots,x^n,0,\dots,0)$ is a section through the given point. ($\Leftarrow$) $\pi\circ\sigma=\mathrm{id}$ gives $d\pi\circ d\sigma=\mathrm{id}$, so $d\pi$ is onto. $\square$
 
-> [!key] Characteristic property of surjective submersions (Lee Thms. 4.29–4.30)
+> [!proof] Proof · Local Section Theorem (Lee Thm 4.26)
+> ($\Rightarrow$) In rank-theorem charts $\pi$ is the projection and $\sigma(x^1,\dots,x^n)=(x^1,\dots,x^n,0,\dots,0)$ is a section through the given point. ($\Leftarrow$) $\pi\circ\sigma=\mathrm{id}$ gives $d\pi\circ d\sigma=\mathrm{id}$, so $d\pi$ is onto. $\square$
+
+> [!proposition] Characteristic property of surjective submersions (Lee Thms. 4.29–4.30)
 > Let $\pi:M\to N$ be a surjective submersion. A map $F:N\to P$ is **smooth iff $F\circ\pi$ is smooth**; and a smooth $G:M\to P$ that is **constant on each fibre** $\pi^{-1}(q)$ descends to a unique smooth $\widehat G:N\to P$ with $\widehat G\circ\pi=G$ ("passing smoothly to the quotient").
-> *Proof.* Locally $F=(F\circ\pi)\circ\sigma$ with a smooth local section $\sigma$; and $\widehat G(q)=G(\sigma(q))$ is smooth and independent of the section. $\square$
+
+> [!proof] Proof · Characteristic property of surjective submersions (Lee Thms. 4.29–4.30)
+> Locally $F=(F\circ\pi)\circ\sigma$ with a smooth local section $\sigma$; and $\widehat G(q)=G(\sigma(q))$ is smooth and independent of the section. $\square$
 
 > [!example] Examples of submersions, with numbers
 > Projections $M\times N\to M$ (rank $=\dim M$). **The determinant** $\det:GL(n,\mathbb R)\to\mathbb R^\times$ is a submersion: $d(\det)_X(B)=\det X\,\mathrm{tr}(X^{-1}B)$ ([[PA13 The Derivative and the Inverse Function Theorem]] §1), and $B=X$ gives $d(\det)_X(X)=n\det X\ne0$ (for a random $3\times3$ matrix: $92.910318$ by finite difference and by the formula), so $d(\det)_X$ is onto $\mathbb R$ at every $X$ (HW5 Q3, HW6 Q7); hence every fibre, e.g. $SL(n,\mathbb R)=\det^{-1}(1)$, is a submanifold of dimension $n^2-1$ ([[DM06 Submanifolds]]). The quotient map $S^n\to\mathbb{RP}^n$ is a local diffeomorphism. A submersion cannot lower dimension: $\dim M\ge\dim N$.
@@ -106,7 +113,7 @@ flowchart LR
 ## 3. Smooth covering maps
 <span class="scope-extra-book">extra · book</span> *Lee Props. 4.33, 4.36, 4.40, Cor. 4.43*
 
-> [!key] Definition (Lee p. 91)
+> [!definition] Definition (Lee p. 91)
 > A smooth surjective map $\pi:E\to M$ between **connected** smooth manifolds is a **smooth covering map** if every point of $M$ has a neighbourhood $U$ such that every component of $\pi^{-1}(U)$ is mapped **diffeomorphically** onto $U$ by $\pi$ ($U$ is **evenly covered**; [[PA15 Covering Spaces and the Fundamental Group]] §2 for the topological notion).
 
 > [!key] Properties (Lee Prop. 4.33)
@@ -157,7 +164,7 @@ flowchart LR
 9. **Lifting is smooth.** If $\pi:E\to M$ is a smooth covering and $F:Y\to M$ smooth has a continuous lift $\tilde F$, prove $\tilde F$ is smooth.
 10. **Non-covering.** Show that $p|_{(0,3)}$, $p(t)=e^{2\pi it}$, is a surjective local diffeomorphism $(0,3)\to S^1$, find a point that is not evenly covered, and conclude it is not a smooth covering map.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $dF_p$ is injective between spaces of equal dimension, so bijective; by the IFT $F$ is a local diffeomorphism, hence open; $F:M\to F(M)$ is an open bijection onto the open set $F(M)$, so a diffeomorphism (its inverse is locally the inverse of the local diffeomorphisms).
 > 2. §1, Prop. 4.22(b)/(c): proper $\Rightarrow$ closed (proof above), injective closed continuous $\Rightarrow$ homeomorphism onto image; compact domain makes any continuous map proper.
 > 3. (a) injective, smooth, not an immersion at $0$ ($F'(0)=0$), image a cusp. (b) a topological embedding (homeomorphism onto the axis) but not an immersion at $0$ so not a smooth embedding. (c) an embedding (graph of $x=y^3$; global left inverse $(x,y)\mapsto y$). (d) an injective immersion; it is an embedding onto the open arc $S^1\setminus\{(1,0)\}$ (a homeomorphism onto its image: the inverse is $\arg$ on the slit circle, continuous). (e) injective immersion, **not** a topological embedding (image the figure-eight, $\beta(\pi-\delta)\to\beta(0)$).

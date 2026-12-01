@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Dynamical Amplification of Quantum Uncertainty
 
-The mechanism whereby initial microscopic quantum uncertainties in position and momentum, constrained by the Heisenberg uncertainty relation, undergo exponential growth under classically unstable equations of motion to produce macroscopic indeterminacy on observable timescales.
+> [!result] Source note
+> The mechanism whereby initial microscopic quantum uncertainties in position and momentum, constrained by the Heisenberg uncertainty relation, undergo exponential growth under classically unstable equations of motion to produce macroscopic indeterminacy on observable timescales.
 
 $$s^2 = (\Delta x)^2 + \frac{(\Delta p)^2}{M^2 \omega^2}$$
 

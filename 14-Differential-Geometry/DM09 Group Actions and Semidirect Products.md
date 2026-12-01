@@ -59,7 +59,7 @@ flowchart LR
 ## 1. Smooth actions and equivariant maps
 <span class="scope-taught">taught</span> *Source: DG14–DG15* · <span class="scope-extra-book">extra · book</span> *Lee §"Group Actions and Equivariant Maps", Examples 7.22–7.24*
 
-> [!key] Definition (DG15)
+> [!definition] Definition (DG15)
 > A **smooth left action** of a Lie group $G$ on a manifold $M$ is a smooth map $\theta:G\times M\to M$, $\theta(g,p)=g\cdot p$, with
 > $$g_1\cdot(g_2\cdot p)=(g_1g_2)\cdot p,\qquad e\cdot p=p.$$
 > For $g\in G$ the map $\theta_g:M\to M$, $p\mapsto g\cdot p$, is a **diffeomorphism** (inverse $\theta_{g^{-1}}$). For $p\in M$ the **orbit map** is $\theta^{(p)}:G\to M$, $g\mapsto g\cdot p$. The **orbit** of $p$ is $G\cdot p=\theta^{(p)}(G)$; the **stabiliser** (isotropy group) is $G_p=\{g:g\cdot p=p\}=(\theta^{(p)})^{-1}(p)$. The action is **transitive** if $G\cdot p=M$ (one orbit) and **free** if $G_p=\{e\}$ for every $p$.
@@ -84,22 +84,32 @@ flowchart LR
 ## 2. The Equivariant Rank Theorem
 <span class="scope-taught">taught</span> *Source: DG15–DG16, HW6 Q1–Q2* · <span class="scope-extra-book">extra · book</span> *[[John M. Lee - Introduction to Smooth Manifolds.pdf#page=183|Lee Thm 7.25, p. 165]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=184|Lee Prop. 7.26, p. 166]]*
 
-> [!key] Equivariant Rank Theorem (DG15; Lee Thm 7.25)
+> [!theorem] Equivariant Rank Theorem (DG15; Lee Thm 7.25)
 > Let $F:M\to N$ be smooth and **equivariant** with respect to a **transitive** smooth $G$-action on $M$ and any smooth $G$-action on $N$. Then $F$ has **constant rank**. Hence if $F$ is surjective it is a submersion, if injective an immersion, if bijective a diffeomorphism.
->
-> *Proof.* Let $p,q\in M$; choose $g$ with $g\cdot p=q$ (transitivity). From $\varphi_g\circ F=F\circ\theta_g$,
+
+> [!proof] Proof · Equivariant Rank Theorem (DG15; Lee Thm 7.25)
+> **1.** Let $p,q\in M$; choose $g$ with $g\cdot p=q$ (transitivity). From $\varphi_g\circ F=F\circ\theta_g$,
 > $$d(\varphi_g)_{F(p)}\circ dF_p=dF_q\circ d(\theta_g)_p.$$
-> Both $d(\theta_g)_p:T_pM\to T_qM$ and $d(\varphi_g)_{F(p)}:T_{F(p)}N\to T_{F(q)}N$ are isomorphisms, so $\operatorname{rank}dF_p=\operatorname{rank}dF_q$. The last sentence is the Global Rank Theorem ([[DM04 The Tangent Bundle and the Rank Theorem]] §4, Thm 4.14). $\square$
+> Both $d(\theta_g)_p:T_pM\to T_qM$ and $d(\varphi_g)_{F(p)}:T_{F(p)}N\to T_{F(q)}N$ are isomorphisms, so $\operatorname{rank}dF_p=\operatorname{rank}dF_q$.
+>
+> **2.** The last sentence is the Global Rank Theorem ([[DM04 The Tangent Bundle and the Rank Theorem]] §4, Thm 4.14). $\square$
 
 > [!intuition] Same proof as Thm 7.5
 > Theorem 7.5 ([[DM08 Lie Groups]] §2) is the special case $M=G$ acting on itself by left translation. The mechanism is always the same: **if the group can carry any point to any other and the map is compatible with that motion, its rank cannot vary.**
 
-> [!key] Orbit maps and stabilisers (DG15–DG16; HW6 Q1; Lee Prop. 7.26)
+> [!proposition] Orbit maps and stabilisers (DG15–DG16; HW6 Q1; Lee Prop. 7.26)
 > Let $\theta$ be a smooth left action of $G$ on $M$ and $p\in M$. Then the orbit map $\theta^{(p)}:G\to M$ is smooth of **constant rank**, so the stabiliser
 > $$G_p=(\theta^{(p)})^{-1}(p)$$
 > is a **properly embedded Lie subgroup** of $G$ of dimension $\dim G-\operatorname{rank}d(\theta^{(p)})_e$. If $G_p=\{e\}$ then $\theta^{(p)}$ is an injective immersion, so the orbit $G\cdot p$ is an immersed submanifold of $M$.
+
+> [!proof] Proof · Orbit maps and stabilisers (DG15–DG16; HW6 Q1; Lee Prop. 7.26)
+> **1.** $\theta^{(p)}$ is the composite $G\to G\times M\to M$, $g\mapsto(g,p)\mapsto g\cdot p$, hence smooth.
 >
-> *Proof.* $\theta^{(p)}$ is the composite $G\to G\times M\to M$, $g\mapsto(g,p)\mapsto g\cdot p$, hence smooth. It is equivariant for left translation (§1) and $G$ acts transitively on itself, so by Thm 7.25 it has constant rank $r$. Then $G_p$, the level set of a constant-rank map, is a properly embedded submanifold of dimension $\dim G-r$ ([[DM06 Submanifolds]], Constant-Rank Level Set Theorem, Lee Thm 5.12); it is a subgroup, hence (Lee Prop. 7.11) an embedded Lie subgroup. If $G_p=\{e\}$ and $g'\cdot p=g\cdot p$ then $g^{-1}g'\in G_p$, so $g=g'$: injective, and an injective constant-rank map is an immersion. $\square$
+> **2.** It is equivariant for left translation (§1) and $G$ acts transitively on itself, so by Thm 7.25 it has constant rank $r$.
+>
+> **3.** Then $G_p$, the level set of a constant-rank map, is a properly embedded submanifold of dimension $\dim G-r$ ([[DM06 Submanifolds]], Constant-Rank Level Set Theorem, Lee Thm 5.12); it is a subgroup, hence (Lee Prop. 7.11) an embedded Lie subgroup.
+>
+> **4.** If $G_p=\{e\}$ and $g'\cdot p=g\cdot p$ then $g^{-1}g'\in G_p$, so $g=g'$: injective, and an injective constant-rank map is an immersion. $\square$
 
 > [!example] The stabilisers that make the classical groups (DG16, HW6 Q1–Q2)
 > **$O(n)$.** $GL(n,\mathbb R)$ acts on $M(n,\mathbb R)$ by $A\cdot X=AXA^T$; the stabiliser of $I$ is $O(n)$ (HW6 Q1 gives that it is an embedded Lie subgroup *for free*). The orbit map is $A\mapsto AA^T$ with differential $B\mapsto B+B^T$ at $I$, whose image is the space of **symmetric** matrices, of dimension $n(n+1)/2$. Hence
@@ -116,27 +126,42 @@ flowchart LR
 ## 3. Semidirect products
 <span class="scope-taught">taught</span> *Source: DG16, handout "DG Semidirect products", HW6 Q3* · <span class="scope-extra-book">extra · book</span> *[[John M. Lee - Introduction to Smooth Manifolds.pdf#page=186|Lee Ex. 7.32, Prop. 7.33, p. 168]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=187|Lee Thm 7.35, p. 169]]*
 
-> [!key] Definition (DG16; Lee Ex. 7.31)
+> [!definition] Definition (DG16; Lee Ex. 7.31)
 > Let $N,H$ be Lie groups and $\theta:H\times N\to N$ a **smooth action of $H$ on $N$ by automorphisms** (each $\theta_h:N\to N$ is a Lie group automorphism). The **semidirect product** $N\rtimes_\theta H$ is the manifold $N\times H$ with
 > $$(n_1,h_1)(n_2,h_2)=\big(n_1\,\theta_{h_1}(n_2),\ h_1h_2\big).$$
 > Identity $(e,e)$; inverse $(n,h)^{-1}=\big(\theta_{h^{-1}}(n^{-1}),\,h^{-1}\big)$. It is a Lie group.
->
-> *Proof.* Associativity: both $\big((n_1,h_1)(n_2,h_2)\big)(n_3,h_3)$ and $(n_1,h_1)\big((n_2,h_2)(n_3,h_3)\big)$ equal $\big(n_1\theta_{h_1}(n_2)\theta_{h_1h_2}(n_3),h_1h_2h_3\big)$, using that $\theta_{h_1}$ is a homomorphism and $\theta_{h_1}\circ\theta_{h_2}=\theta_{h_1h_2}$. The product and inverse are built from the group operations of $N,H$ and the smooth map $\theta$, so are smooth. $\square$ If $\theta$ is trivial, $N\rtimes H=N\times H$ is the direct product.
 
-> [!key] Proposition 7.33 (Lee; DG16)
+> [!proof] Proof · Definition (DG16; Lee Ex. 7.31)
+> **1.** Associativity: both $\big((n_1,h_1)(n_2,h_2)\big)(n_3,h_3)$ and $(n_1,h_1)\big((n_2,h_2)(n_3,h_3)\big)$ equal $\big(n_1\theta_{h_1}(n_2)\theta_{h_1h_2}(n_3),h_1h_2h_3\big)$, using that $\theta_{h_1}$ is a homomorphism and $\theta_{h_1}\circ\theta_{h_2}=\theta_{h_1h_2}$.
+>
+> **2.** The product and inverse are built from the group operations of $N,H$ and the smooth map $\theta$, so are smooth. $\square$ If $\theta$ is trivial, $N\rtimes H=N\times H$ is the direct product.
+
+> [!proposition] Proposition 7.33 (Lee; DG16)
 > In $G=N\rtimes_\theta H$: (a) $\tilde N=N\times\{e\}$ and $\tilde H=\{e\}\times H$ are **closed Lie subgroups** isomorphic to $N$ and $H$; (b) $\tilde N$ is **normal**; (c) $\tilde N\cap\tilde H=\{(e,e)\}$ and $\tilde N\tilde H=G$.
->
-> *Proof.* The projection $\pi:G\to H$, $(n,h)\mapsto h$, is a Lie group homomorphism ($\pi$ of the product is $h_1h_2$) with kernel $\tilde N$, so $\tilde N$ is a **normal, embedded** Lie subgroup (kernel, [[DM08 Lie Groups]] §2). The map $\psi:H\to G$, $h\mapsto(e,h)$ is a homomorphism with $\pi\circ\psi=\mathrm{id}_H$ and image $\tilde H$. Finally $(n,e)(e,h)=(n\,\theta_e(e),h)=(n,h)$ gives (c). $\square$ Conjugation by $\tilde H$ acts on $\tilde N$ as $\theta$: $(e,h)(n,e)(e,h)^{-1}=(\theta_h(n),e)$.
 
-> [!key] Theorem 7.35, the internal semidirect product (Lee; HW6 Q3)
+> [!proof] Proof of Proposition 7.33
+> **1.** The projection $\pi:G\to H$, $(n,h)\mapsto h$, is a Lie group homomorphism ($\pi$ of the product is $h_1h_2$) with kernel $\tilde N$, so $\tilde N$ is a **normal, embedded** Lie subgroup (kernel, [[DM08 Lie Groups]] §2).
+>
+> **2.** The map $\psi:H\to G$, $h\mapsto(e,h)$ is a homomorphism with $\pi\circ\psi=\mathrm{id}_H$ and image $\tilde H$.
+>
+> **3.** Finally $(n,e)(e,h)=(n\,\theta_e(e),h)=(n,h)$ gives (c). $\square$ Conjugation by $\tilde H$ acts on $\tilde N$ as $\theta$: $(e,h)(n,e)(e,h)^{-1}=(\theta_h(n),e)$.
+
+> [!theorem] Theorem 7.35, the internal semidirect product (Lee; HW6 Q3)
 > Let $G$ be a Lie group and $N,H\le G$ **closed** Lie subgroups with $N$ normal, $N\cap H=\{e\}$ and $NH=G$. Then $(n,h)\mapsto nh$ is a Lie group **isomorphism** $N\rtimes_\theta H\to G$, where $\theta_h(n)=hnh^{-1}$ is conjugation.
->
-> *Proof.* $\theta_h$ is an automorphism of $N$ ($N$ is normal and embedded, so conjugation restricts smoothly to $N$), so the semidirect product is defined. $\Phi(n,h)=nh$ is smooth (a restriction of multiplication to embedded submanifolds) and a homomorphism: $\Phi\big((n_1,h_1)(n_2,h_2)\big)=n_1(h_1n_2h_1^{-1})h_1h_2=(n_1h_1)(n_2h_2)$. It is onto since $NH=G$, and injective since $nh=e$ forces $n=h^{-1}\in N\cap H=\{e\}$. A **bijective** homomorphism is an isomorphism (constant rank, Thm 7.5 and Thm 4.14; [[DM08 Lie Groups]] §2). $\square$
 
-> [!key] HW6 Q3(a): the split-sequence criterion
+> [!proof] Proof of Theorem 7.35
+> **1.** $\theta_h$ is an automorphism of $N$ ($N$ is normal and embedded, so conjugation restricts smoothly to $N$), so the semidirect product is defined. $\Phi(n,h)=nh$ is smooth (a restriction of multiplication to embedded submanifolds) and a homomorphism: $\Phi\big((n_1,h_1)(n_2,h_2)\big)=n_1(h_1n_2h_1^{-1})h_1h_2=(n_1h_1)(n_2h_2)$.
+>
+> **2.** It is onto since $NH=G$, and injective since $nh=e$ forces $n=h^{-1}\in N\cap H=\{e\}$. A **bijective** homomorphism is an isomorphism (constant rank, Thm 7.5 and Thm 4.14; [[DM08 Lie Groups]] §2). $\square$
+
+> [!proposition] HW6 Q3(a): the split-sequence criterion
 > $G\cong N\rtimes H$ for some action $\theta$ **iff** there are Lie group homomorphisms $\varphi:G\to H$ and $\psi:H\to G$ with
 > $$\varphi\circ\psi=\mathrm{Id}_H,\qquad\ker\varphi\cong N.$$
-> *Proof.* ($\Rightarrow$) $\varphi=\pi$, $\psi(h)=(e,h)$ as above. ($\Leftarrow$) Put $K=\ker\varphi$ (a closed normal subgroup, embedded). The homomorphism $\psi$ is a smooth immersion ($d\varphi\circ d\psi=\mathrm{id}$) and a homeomorphism onto $\psi(H)$ (inverse $\varphi|_{\psi(H)}$), so $\psi(H)\cong H$ is an embedded subgroup; it is **closed**, being $\{g:\psi(\varphi(g))=g\}$, the equaliser of two continuous maps into a Hausdorff space. Next $K\cap\psi(H)=\{e\}$ (if $\psi(h)\in K$ then $h=\varphi\psi(h)=e$) and $K\,\psi(H)=G$, since $g=\big(g\,\psi(\varphi(g))^{-1}\big)\psi(\varphi(g))$ and $\varphi\big(g\,\psi(\varphi(g))^{-1}\big)=e$. Theorem 7.35 gives $G\cong K\rtimes\psi(H)\cong N\rtimes H$. $\square$
+
+> [!proof] Proof · HW6 Q3(a): the split-sequence criterion
+> **1.** ($\Rightarrow$) $\varphi=\pi$, $\psi(h)=(e,h)$ as above. ($\Leftarrow$) Put $K=\ker\varphi$ (a closed normal subgroup, embedded).
+>
+> **2.** The homomorphism $\psi$ is a smooth immersion ($d\varphi\circ d\psi=\mathrm{id}$) and a homeomorphism onto $\psi(H)$ (inverse $\varphi|_{\psi(H)}$), so $\psi(H)\cong H$ is an embedded subgroup; it is **closed**, being $\{g:\psi(\varphi(g))=g\}$, the equaliser of two continuous maps into a Hausdorff space. Next $K\cap\psi(H)=\{e\}$ (if $\psi(h)\in K$ then $h=\varphi\psi(h)=e$) and $K\,\psi(H)=G$, since $g=\big(g\,\psi(\varphi(g))^{-1}\big)\psi(\varphi(g))$ and $\varphi\big(g\,\psi(\varphi(g))^{-1}\big)=e$. Theorem 7.35 gives $G\cong K\rtimes\psi(H)\cong N\rtimes H$. $\square$
 
 > [!example] Semidirect products with numbers (HW6 Q3, Lee Ex. 7.32)
 > * **$O(n)\cong SO(n)\rtimes O(1)$ (Q3b).** Take $\varphi=\det:O(n)\to O(1)=\{\pm1\}$, with kernel $SO(n)$, and $\psi(s)=\operatorname{diag}(s,1,\dots,1)$. Then $A=N\,\psi(\det A)$ with $N=A\,\psi(\det A)^{-1}\in SO(n)$, and $O(1)$ acts on $SO(n)$ by conjugation $\theta_s(N)=\psi(s)N\psi(s)^{-1}$. Check on $500$ random $A\in O(4)$: $\det N=1$ and $A=N\psi(\det A)$ to $1.0\times10^{-15}$; the semidirect law $(N_1,s_1)(N_2,s_2)=(N_1\theta_{s_1}(N_2),s_1s_2)$ reproduces matrix multiplication exactly. For $n=2$ the action $\theta_{-1}$ is $R\mapsto R^{-1}$ on $SO(2)$: $O(2)$ is **non-abelian**, though $SO(2)$ and $O(1)$ are abelian.
@@ -200,7 +225,7 @@ flowchart LR
 9. **$GL(n,\mathbb C)$ (HW6 Q3c).** Prove $GL(n,\mathbb C)\cong SL(n,\mathbb C)\rtimes\mathbb C^\times$ and check dimensions.
 10. **Euclidean and affine groups.** Verify that $(b,A)\mapsto\begin{pmatrix}A&b\\0&1\end{pmatrix}$ is an injective homomorphism $E(n)\to GL(n+1,\mathbb R)$, derive the composition law for $\mathrm{Aff}(1)$, and show that $SU(2)\to SO(3)$ does not split.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $\theta_g$ is smooth (restriction of $\theta$ to $\{g\}\times M$) with smooth inverse $\theta_{g^{-1}}$ since $\theta_{g^{-1}}\theta_g=\theta_e=\mathrm{id}$. The orbit map is $G\to G\times M\to M$; equivariance is $\theta^{(p)}(g'g)=(g'g)\cdot p=g'\cdot(g\cdot p)$. For the stabilisers see §1.
 > 2. §2: $\theta^{(p)}$ has constant rank $r=\operatorname{rank}d\theta^{(p)}_e$ by Thm 7.25, so $G_p$, its level set at $p$, is a properly embedded submanifold of dimension $\dim G-r$ (Thm 5.12); it is a subgroup, hence an embedded Lie subgroup (Prop 7.11).
 > 3. $\theta^{(I)}(A)=AA^T$, constant rank, stabiliser $\{A:AA^T=I\}=O(n)$. $d\theta^{(I)}_I(B)=B+B^T$ with image $\operatorname{Sym}(n)$ (take $B=S/2$), so $\operatorname{rank}=n(n+1)/2$ and $\dim O(n)=n^2-n(n+1)/2=n(n-1)/2$. For $n=3$: rank $6$ (numerically $6$), $\dim O(3)=9-6=3$.

@@ -91,18 +91,30 @@ so with a **static** $\Lambda$ the value of $H$ is gauge-independent while $\mat
 > [!example] Worked example 2: three gauges, one orbit (🔵)
 > (i) Exact (sympy, random polynomial potentials and a random polynomial $\Lambda$; `cmx2_numbers.py` §2): $L'-L-q\,d\Lambda/dt=0$; the Euler-Lagrange expressions of $L'$ and $L$ differ by $0$ in all three components; $\mathbf P'-\mathbf P-q\nabla\Lambda=0$; $h'-h=-q\,\partial\Lambda/\partial t$ exactly. (ii) Numerics: a proton in $B=1$ T and $E=10^5$ V/m (along $y$), launched with kinetic velocity $(3,1)\times10^4$ m/s from the origin; Hamilton's equations integrated in the **canonical** variables for the Landau-$x$ gauge $\mathbf A=(-By,0,0)$, the Landau-$y$ gauge $\mathbf A=(0,Bx,0)$ and the symmetric gauge $\mathbf A=\frac B2(-y,x,0)$, each with and without the extra gauge term $\lambda\nabla(xy)$ ($\lambda=0.7$). Over 20 cyclotron periods the orbits differ from the Landau-$x$ orbit by at most $7\times10^{-15}$ of the orbit size in all six cases, while the range of the canonical $P_x$ is $0$, $2.4\times10^{-22}$, $1.2\times10^{-22}$ kg m/s (and with $\lambda$: $1.7,\,4.0,\,2.8\times10^{-22}$): the momentum depends on the gauge, the motion does not. The mean drift is $1.000000\times10^5$ m/s $=E/B$.
 
+> [!example] Worked example · Why a gauge change preserves the particle trajectory
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> For signed charge $q$ take $L=mv^2/2+q\mathbf v\cdot\mathbf A-qV$. Apply $\mathbf A\to\mathbf A+\nabla\chi$ and $V\to V-\partial_t\chi$.
+>
+> **1.** The change is $q(\mathbf v\cdot\nabla\chi+\partial_t\chi)=q\,d\chi/dt$ along the path. This is the ordinary chain rule for $\chi(\mathbf x(t),t)$.
+>
+> **2.** Integrating changes the action only by $q[\chi_f-\chi_i]$, fixed for comparisons with the same spacetime endpoints. Its first variation is zero.
+>
+> **3.** The canonical momentum does change by $q\nabla\chi$, while $m\mathbf v$ stays fixed. The equality of trajectories is compatible with different canonical coordinates.
+
 ## 4. Conserved canonical momenta: Noether in a chosen gauge (CM03 link)
 <span class="scope-extra-beyond">extra · beyond</span>
 
-A gauge in which the potentials do not depend on a coordinate gives a conserved canonical momentum (cyclic coordinate, CM03). **Uniform $\mathbf B=B\hat{\mathbf z}$:** in the Landau-$x$ gauge $\mathbf A=(-By,0,0)$ the Hamiltonian $H=\frac{(P_x+qBy)^2+P_y^2}{2m}$ does not contain $x$, so $P_x=m\dot x-qBy$ is conserved; it fixes the **guiding centre**: from $m\ddot x=qB\dot y$ one has $\dot x=\omega(y-y_c)$ with $\omega=qB/m$, hence
-
-$$P_x=-qB\,y_c,\qquad y_c=-\frac{P_x}{qB}\ \ \text{(the $y$ coordinate of the centre of the circle)}.$$
-
-The Landau-$y$ gauge $\mathbf A=(0,Bx,0)$ conserves $P_y$ and fixes $x_c$ analogously. In the **symmetric gauge** $\mathbf A=\frac B2(-y,x,0)$ it is the canonical angular momentum $L_z=xP_y-yP_x=m(xv_y-yv_x)+\frac{qB}2(x^2+y^2)$ that is conserved (rotational symmetry); the kinetic $m(xv_y-yv_x)$ is **not** conserved. For a circular orbit of gyroradius $\rho=mv_\perp/qB$ whose centre is at distance $R_c$ from the origin,
-
-$$L_z=\frac{qB}2\left(R_c^2-\rho^2\right)$$
-
-(my result, verified numerically; for $R_c=0$ it gives $-\frac{qB}2\rho^2$, i.e. kinetic $-qB\rho^2$ for clockwise motion plus the field term $\frac{qB}2\rho^2$). So the conserved canonical angular momentum combines the distance of the guiding centre and the gyroradius; the gauge-independent physical content of both conserved momenta is the position of the guiding centre. (In quantum mechanics these become the degeneracy of the Landau levels; see the quantum-mechanics vault.)
+> [!derivation] Derivation · Conserved canonical momenta: Noether in a chosen gauge (CM03 link)
+> **1.** A gauge in which the potentials do not depend on a coordinate gives a conserved canonical momentum (cyclic coordinate, CM03). **Uniform $\mathbf B=B\hat{\mathbf z}$:** in the Landau-$x$ gauge $\mathbf A=(-By,0,0)$ the Hamiltonian $H=\frac{(P_x+qBy)^2+P_y^2}{2m}$ does not contain $x$, so $P_x=m\dot x-qBy$ is conserved; it fixes the **guiding centre**: from $m\ddot x=qB\dot y$ one has $\dot x=\omega(y-y_c)$ with $\omega=qB/m$, hence
+>
+> $$P_x=-qB\,y_c,\qquad y_c=-\frac{P_x}{qB}\ \ \text{(the $y$ coordinate of the centre of the circle)}.$$
+>
+> **2.** The Landau-$y$ gauge $\mathbf A=(0,Bx,0)$ conserves $P_y$ and fixes $x_c$ analogously. In the **symmetric gauge** $\mathbf A=\frac B2(-y,x,0)$ it is the canonical angular momentum $L_z=xP_y-yP_x=m(xv_y-yv_x)+\frac{qB}2(x^2+y^2)$ that is conserved (rotational symmetry); the kinetic $m(xv_y-yv_x)$ is **not** conserved. For a circular orbit of gyroradius $\rho=mv_\perp/qB$ whose centre is at distance $R_c$ from the origin,
+>
+> $$L_z=\frac{qB}2\left(R_c^2-\rho^2\right)$$
+>
+> **3.** (my result, verified numerically; for $R_c=0$ it gives $-\frac{qB}2\rho^2$, i.e. kinetic $-qB\rho^2$ for clockwise motion plus the field term $\frac{qB}2\rho^2$). So the conserved canonical angular momentum combines the distance of the guiding centre and the gyroradius; the gauge-independent physical content of both conserved momenta is the position of the guiding centre. (In quantum mechanics these become the degeneracy of the Landau levels; see the quantum-mechanics vault.)
 
 > [!example] Worked example 3: what the conserved momenta mean (🔵)
 > Proton, $B=1$ T, $E=0$, 20 periods (`cmx2_numbers.py` §4). Landau-$x$: $P_x$ constant to $0$ (relative variation $0.00$) while $P_y$ oscillates by $1.1\times10^{-22}$ kg m/s; Landau-$y$ the mirror image. Symmetric gauge, start at $(2,1)$ mm with $\mathbf v=(3,1)\times10^4$ m/s: canonical $L_z$ constant to $1.6\times10^{-10}$ (relative), kinetic $m(xv_y-yv_x)$ varying by $1.7\times$ its own size. The orbit centre $\mathbf r+\frac m{qB}(v_y,-v_x)=(2.1044,\,0.68681)$ mm stays at distance $\rho=0.330132$ mm from the particle (to 7 digits), $R_c=2.2136$ mm, and $\frac{qB}2(R_c^2-\rho^2)=3.838179\times10^{-25}$ kg m$^2$/s equals the measured $L_z$. Landau gauge: $y_c=-P_x/qB=-3.131905\times10^{-4}$ m, equal to the centre $(y_{\min}+y_{\max})/2$ of the simulated orbit.

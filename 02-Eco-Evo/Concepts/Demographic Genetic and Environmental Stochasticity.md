@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, extra/beyond, src/slides, status/d
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the three kinds of stochasticity and why small populations are more vulnerable ([[07_Conservation Biology.pdf#page=15|slide 15]])  ·  🔵 **extra · beyond:** scaling arguments for each kind of noise
 
+> [!definition] Definition
+> Small populations face extinction risk from three kinds of randomness: **demographic** (random variation in births, deaths, sex ratio), **genetic** (genetic drift leading to inbreeding depression and loss of heterozygosity), and **environmental** (random year-to-year variation and catastrophes). Demographic noise in the per capita rate scales like $1/\sqrt N$ and so matters at small $N$; environmental noise acts on all individuals alike and does not fade with $N$.
+
 > [!intuition] In one picture
 > Chance matters more when numbers are small: a few unlucky births or deaths can wipe out a handful of animals, but not a million.
-
-> [!key] Definition
-> Small populations face extinction risk from three kinds of randomness: **demographic** (random variation in births, deaths, sex ratio), **genetic** (genetic drift leading to inbreeding depression and loss of heterozygosity), and **environmental** (random year-to-year variation and catastrophes). Demographic noise in the per capita rate scales like $1/\sqrt N$ and so matters at small $N$; environmental noise acts on all individuals alike and does not fade with $N$.
 
 ## Scaling and persistence times
 **Demographic** noise: individual births and deaths are random events; the variance in total change is proportional to $N$, so *relative* noise is $\propto1/\sqrt N$ (32 % at $N=10$, 10 % at 100, 3 % at 1,000). **Environmental** noise: all individuals share good and bad years, so the variance of the *per-capita* rate does not shrink with $N$. **Catastrophes** are rare large environmental events. **Genetic** stochasticity is drift and inbreeding ([[Genetic Drift and Inbreeding Depression]]).

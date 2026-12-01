@@ -15,11 +15,11 @@ tags: [subject/diff-geometry, type/concept, extra/book, src/book, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟡 **extra · book:** [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=144|Lee Lemma 6.2, Props. 6.3–6.8, pp. 126–128]].
 
+> [!definition] Definition
+> $A\subseteq\mathbb R^n$ has measure zero if for every $\varepsilon>0$ countably many cubes of total volume $<\varepsilon$ cover it. Countable unions are null; null sets have empty interior; $C^1$ maps preserve null sets (Lipschitz estimate), so the notion is chart independent on manifolds.
+
 > [!intuition] In one picture
 > A set so thin it can be covered by countably many cubes of arbitrarily small total volume: curves in the plane, points on a line.
-
-> [!key] Definition
-> $A\subseteq\mathbb R^n$ has measure zero if for every $\varepsilon>0$ countably many cubes of total volume $<\varepsilon$ cover it. Countable unions are null; null sets have empty interior; $C^1$ maps preserve null sets (Lipschitz estimate), so the notion is chart independent on manifolds.
 
 If $\dim M<\dim N$, $F(M)$ is null in $N$ (apply the previous fact to $F(x,y)=F(x)$ on $U\times\mathbb R^{n-m}$). The parabola arc $\{(t,t^2)\}$: $\varepsilon$-neighbourhood area $\approx2\varepsilon L\to0$.
 

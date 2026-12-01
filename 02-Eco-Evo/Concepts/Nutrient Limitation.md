@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, extra/book, extra/beyond, src/own, status/
 > [!syllabus] In the syllabus vs extra
 > 🟡 **extra · book:** Lampert and Sommer (mandatory reading) discuss phosphorus as the limiting nutrient; Liebig and Redfield are standard background  ·  🔵 **extra · beyond:** Redfield ratio as a check on N versus P limitation
 
+> [!definition] Definition
+> **Liebig's law of the minimum:** growth is limited by the resource in shortest supply relative to need. In most temperate lakes this is phosphorus, which is why P control restores lakes. Algae take up nutrients in roughly the **Redfield ratio** C:N:P $\approx$ 106:16:1 (by atoms), so N:P above about 16 suggests P limitation.
+
 > [!intuition] In one picture
 > A plant (or alga) grows only as fast as its scarcest ingredient allows, like a barrel that leaks at its shortest stave.
-
-> [!key] Definition
-> **Liebig's law of the minimum:** growth is limited by the resource in shortest supply relative to need. In most temperate lakes this is phosphorus, which is why P control restores lakes. Algae take up nutrients in roughly the **Redfield ratio** C:N:P $\approx$ 106:16:1 (by atoms), so N:P above about 16 suggests P limitation.
 
 ## Liebig, Redfield and a ratio test
 Growth is limited by the resource that is scarcest *relative to need* (Liebig's law of the minimum). Phytoplankton take up elements near the **Redfield ratio** C:N:P $=106:16:1$ by atoms. In mass terms N:P $=16\times14.01/30.97=7.2$. A rule of thumb: N:P (mass) above about 7 suggests phosphorus limitation, below it nitrogen limitation, with the usual caveats about the *available* fractions.

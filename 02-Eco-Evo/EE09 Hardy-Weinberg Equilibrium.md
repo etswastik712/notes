@@ -65,7 +65,8 @@ Each homozygote carries two copies of its allele, each heterozygote one of each;
 ## 3. Deriving the law
 <span class="scope-taught">taught</span> *[[09_Hardy-Weinberg.pdf#page=6|slide 6]]* · <span class="scope-extra-book">extra · book</span> *Templeton pp. 24–29, Hartl pp. 74–77*
 
-Slide 6 follows the frequency of $A_1$ through one life cycle and names the assumption needed at each arrow:
+> [!derivation] Derivation
+> Slide 6 follows the frequency of $A_1$ through one life cycle and names the assumption needed at each arrow:
 
 | stage | frequency of $A_1$ / genotypes | assumption that keeps it so |
 |---|---|---|
@@ -248,7 +249,7 @@ For a recessive trait only two phenotypes are visible (dominant: AA + Aa; recess
 9. A population of 10 individuals keeps $p=0.5$ on average but its $p$ wanders. Which HW assumption fails? What happens eventually? (Use the tool.)
 10. **Exam-style.** Derive the HW law, stating at each step which assumption you use, and explain why the law was important for the acceptance of Darwin's theory.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $N=100$: $P=0.5,Q=0.2,R=0.3$; $p=0.6$, $q=0.4$; expected 36 : 48 : 16. $\chi^2=(50-36)^2/36+(20-48)^2/48+(30-16)^2/16=5.44+16.33+12.25=34.0$, 1 df, $P\approx6\times10^{-9}$: **reject**; there is a large heterozygote deficit (inbreeding, population mixture, or selection against heterozygotes).
 > 2. $p=0.5$; with Weinberg's table only AA×AA ($0.25$), AA×aa ($2\times0.25$) and aa×aa ($0.25$) occur, giving AA $0.25$, Aa $0.5$, aa $0.25$ = $p^2:2pq:q^2$.
 > 3. A perturbed $p$ is not restored: the new $p$ is a new equilibrium (a line of equilibria). The logistic $N^*=K$ is asymptotically stable: perturbations decay ([[EE03 Population Dynamics and Chaos]]).

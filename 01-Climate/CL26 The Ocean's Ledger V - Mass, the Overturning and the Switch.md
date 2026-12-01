@@ -47,6 +47,17 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/joy,
 
 Momentum (O4), salt (O5), and now **mass**: heavy water sinks, but sea level is not falling, so the same amount has to come back up somewhere. Today: where it sinks, where and how it comes up, how long the round trip takes, and whether it can stop. (Opening question carried from O5: along 165°W in the Pacific there is **no salty tongue from the north**. Why not?)
 
+> [!example] Worked example · Why overturning transport across a closed section must balance
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> Choose a steady incompressible basin bounded by walls except at one measuring section. Ignore surface volume exchange for this test.
+>
+> **1.** Integrating continuity over the basin gives zero net signed volume flux through its boundary. The solid walls have zero normal flux.
+>
+> **2.** Thus if the upper part of the section carries volume $Q$ inward each second, the rest must carry $Q$ outward. Different speeds are possible when the two areas differ.
+>
+> **3.** Temperature transport need not cancel. With temperatures $T_1,T_2$, the net inward heat flux is $\rho c_p Q(T_1-T_2)$ under constant-property assumptions.
+
 ## 2. Where water sinks, and how much
 <span class="scope-taught">taught</span> *O6 deck frames 3–4*
 
@@ -166,7 +177,7 @@ The left side, the **salt the flow carries**, rises to a **hump of ¼ at $y=\tfr
 ### 9.6 Joy's O6 questions, answered
 <span class="scope-extra-beyond">extra · beyond</span> *`scripts/cl29_numbers.py`*
 
-> [!example]- Answers
+> [!solution]- Answers
 > 1. If the deep ocean filled up, the boundary (thermocline/pycnocline) would deepen and deep-water properties (temperature, tracers, age) would drift steadily; observations show a quasi-steady stratification and **old water at mid-depth in the North Pacific** (not at the bottom), consistent with slow rising everywhere.
 > 2. $V\approx$ turnover × sinking rate: 1000 yr × 15–20 Sv = **4.7–6.3 × 10¹⁷ m³**, 36–49 % of the ocean (using the notes' 1.3 × 10¹⁸ m³ for the whole ocean; with the 1.335 × 10¹⁸ of §5 it is 35–47 %); adding Antarctica's ~10 Sv gives 7.9–9.5 × 10¹⁷ m³ (61–73 %): the right order for everything below the thermocline.
 > 3. "On" state $y=\frac{1-\sqrt{1-4E}}2$: $E=0.20$: overturning **0.72**; $E=0.24$: **0.60**; at the edge $E=0.25$: 0.50. Weakening from 0.82 (E = 0.15) to 0.50 is gradual; past the edge it **jumps** to the reversed state, overturning −0.21: a drop of 0.71, twice the whole gradual decline.
@@ -199,7 +210,7 @@ The left side, the **salt the flow carries**, rises to a **hump of ¼ at $y=\tfr
 7. **Detection.** RAPID has measured 20 years of a system with a 1,000-year memory. Why can it not show a trend yet, and what can it show?
 8. **IPCC.** State the IPCC AR6 statement on the AMOC in your own words, including the confidence levels, and name one consequence of a collapse.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. 17×10⁶ m³ s⁻¹ × 1,025 kg m⁻³ = **1.7×10¹⁰ kg s⁻¹** (Hartmann's 1.5–2×10¹⁰). 10¹⁸/(17×10⁶) = 5.9×10¹⁰ s = **1,860 yr** (so both sources, ≈ 27.5 Sv, give ≈ 1,150 yr for 10¹⁸ m³).
 > 2. 1,000 × 3.156×10⁷ × 10⁻³ = 3.16×10⁷ m = **31,600 km**: roughly the length of the route, North Atlantic to the ACC to the North Pacific.
 > 3. ≈ **34.4** at −1.8 °C (🔵 34.41); the North Pacific surface is 32.8, so ≈ **1.6 g/kg short**.

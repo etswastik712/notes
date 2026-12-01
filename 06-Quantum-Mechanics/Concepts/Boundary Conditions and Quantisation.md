@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, taught, src/lecture-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[PH2113_Lecture9_FreeParticle_Ring_GeneralProperties.pdf#page=6|L9 §6, §12]], [[Particle_in_a_box.pdf#page=4|box lecture p.4]].
 
+> [!definition] Definition
+> **Schrödinger equation + boundary condition $\Rightarrow$ allowed energies.** Discreteness arises when the condition (periodicity, vanishing at a wall, normalisability at infinity) admits only selected wavelengths.
+
 > [!intuition] In one picture
 > The equation has solutions for every energy; only some of them fit the physical situation.
-
-> [!key] Definition
-> **Schrödinger equation + boundary condition $\Rightarrow$ allowed energies.** Discreteness arises when the condition (periodicity, vanishing at a wall, normalisability at infinity) admits only selected wavelengths.
 
 ## Examples
 | system | condition | allowed | $E$ |

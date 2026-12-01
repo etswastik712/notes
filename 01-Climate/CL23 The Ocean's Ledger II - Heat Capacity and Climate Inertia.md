@@ -45,6 +45,17 @@ tags: [subject/climate, type/chapter, taught, extra/beyond, src/joy, status/draf
 
 A continental climate has big swings, a coastal one small swings. It is not that water "retains heat" better: anything stores heat. The question is **how much the temperature changes per joule absorbed**, i.e. the heat capacity $C$. But *which* heat capacity? The ocean is 4 km deep and the rock under your feet kilometres thick; if all of it took part in every exchange no temperature would ever change. What matters is the **effective** heat capacity: that of the part the weather's push actually reaches. That depends on **how heat gets below the surface**: by **conduction** on land, by **stirring** in the ocean.
 
+> [!example] Worked example · Derive the lag of a heated mixed layer
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> Let $C$ be heat capacity per area and $\lambda>0$ the increase in outward heat flux per degree of warming. Force the layer periodically.
+>
+> **1.** Write $C\dot T+\lambda T=F_0\cos\omega t$. A sinusoidal steady response can be written as the real part of $Ae^{i\omega t}$.
+>
+> **2.** Substitution gives $A=F_0/(\lambda+i\omega C)$. The lag angle is $\arctan(\omega C/\lambda)$ because the denominator rotates the response behind the forcing.
+>
+> **3.** As $C\to0$ the lag tends to zero. At very large $C$ the lag approaches a quarter cycle and the temperature amplitude falls like $1/C$.
+
 ## 2. Sunlight down the column
 <span class="scope-taught">taught</span> *Week 2 deck frames 2–4; O2 handout §1; fuller treatment in [[CL18 The Ocean as the Climate System's Heat Reservoir]] §2 (Neena)*
 
@@ -191,7 +202,7 @@ A slab that only stores heat nets **zero over a year at every place**. The reana
 6. **Hasselmann.** Explain in one paragraph why a deeper mixed layer reduces month-to-month swings but not 100-year swings.
 7. **Forecasting.** Whose temperature next month would you rather forecast, Delhi's or the Arabian Sea's? What would make you less sure? (Joy's tutorial question.)
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $d\propto\sqrt\kappa$: **√2 ≈ 1.41 times deeper**; heat held as a slab $\propto \rho c\,d$: **1.41 times more**, if the two soils have the same $\rho c$ (the higher diffusivity then comes from a higher conductivity $k$, e.g. wetter soil).
 > 2. Still water 1 m ≈ the 0.8 m slab: **little change** (water conducts like soil over a day, reach ≈ 6 cm): the day–night contrast stays large. Stirred, the day's heat spreads over the stirred depth, so the contrast shrinks greatly.
 > 3. $\tau=C/\lambda=50\times4.2\times10^6/3.8=5.5\times10^{7}$ s = 1.75 yr; one third left after $t=\tau\ln3=1.9$ yr. Longer in reality because the layer exchanges heat with the deep ocean and feedbacks (water vapour) reduce the net λ; the tutorial's λ = 2.09 gives τ ≈ 3.2 yr for 50 m.

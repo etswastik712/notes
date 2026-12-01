@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, taught, src/slides, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the lecture: $R=|B/A|^2$ and $T+R=1$ ([[Finite_well.pdf#page=11|p.11]]).
 
+> [!definition] Definition and key results
+> $R=|r|^2$ with $r=B/A$; $R=1-T$. Step: $R=\big(\frac{k_1-k_2}{k_1+k_2}\big)^2$. For a symmetric potential $r/t$ is purely imaginary (unitarity).
+
 > [!intuition] In one picture
 > Of the current that arrives, the fraction that bounces back.
-
-> [!key] Definition and key results
-> $R=|r|^2$ with $r=B/A$; $R=1-T$. Step: $R=\big(\frac{k_1-k_2}{k_1+k_2}\big)^2$. For a symmetric potential $r/t$ is purely imaginary (unitarity).
 
 Above a *lower* region there is still reflection (quantum): the step at $E=2V_0$ reflects 2.9 %.
 

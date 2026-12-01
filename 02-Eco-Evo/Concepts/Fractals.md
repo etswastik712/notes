@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the slide: 'self-similarity at multiple scales' and the bifurcation diagram as an example ([[04_PopDyn_Chaos_18Aug_2026.pdf#page=26|slide 26]])
 
+> [!definition] Definition
+> A **fractal** is a set that looks similar at many scales; it has non-integer (fractal) dimension. The bifurcation diagram of a one-humped map is self-similar: each periodic window contains a miniature of the full cascade (the slide shows the logistic map; 'the principle of fractals remains the same').
+
 > [!intuition] In one picture
 > Zoom into a small piece of the bifurcation diagram and you find a copy of the whole.
-
-> [!key] Definition
-> A **fractal** is a set that looks similar at many scales; it has non-integer (fractal) dimension. The bifurcation diagram of a one-humped map is self-similar: each periodic window contains a miniature of the full cascade (the slide shows the logistic map; 'the principle of fractals remains the same').
 
 ## Self-similarity and what it means here
 A fractal has structure at all scales; its dimension need not be an integer. One-humped maps give fractal bifurcation diagrams: a magnified period-3 window of the logistic map (starting near $a=3.83$) contains three branches that split to 6, 12, ... and repeat the whole tree on a smaller scale. The geometry is tied to the **universality** of the period-doubling cascade: the ratio of successive gaps is $\delta=4.669$ and the ratio of branch widths is $\alpha=2.503$ (both properties of the *class* of single-hump maps).

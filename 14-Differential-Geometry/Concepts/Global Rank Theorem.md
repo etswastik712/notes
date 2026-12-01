@@ -15,11 +15,11 @@ tags: [subject/diff-geometry, type/concept, taught, src/lecture-notes, src/book,
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** slides DG11, DG12; [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=101|Lee Thm 4.14, p. 83]].
 
+> [!theorem] Theorem · Global Rank Theorem
+> $F:M\to N$ smooth of **constant rank**: (a) surjective $\Rightarrow$ submersion; (b) injective $\Rightarrow$ immersion; (c) bijective $\Rightarrow$ diffeomorphism.
+
 > [!intuition] In one picture
 > A constant-rank map that is onto must have full rank in the target; one that is one-to-one must have full rank in the source.
-
-> [!key] Definition
-> $F:M\to N$ smooth of **constant rank**: (a) surjective $\Rightarrow$ submersion; (b) injective $\Rightarrow$ immersion; (c) bijective $\Rightarrow$ diffeomorphism.
 
 (a) uses the Rank Theorem + [[Baire Category Theorem]] ($N$ would be a countable union of nowhere dense sets). Consequence: a bijective Lie group homomorphism is an isomorphism ([[DM08 Lie Groups]]). Fails without constant rank: $x\mapsto x^3$.
 

@@ -55,7 +55,7 @@ flowchart LR
 ## 1. The derivative as a linear map
 <span class="scope-extra-book">extra · book</span> *Lee App. C, Props. C.3, C.4, C.10; Spivak Ch. 2*
 
-> [!key] Definition
+> [!definition] Definition
 > $F:U\to\mathbb R^m$ ($U\subseteq\mathbb R^n$ open) is **differentiable at $a$** if there is a linear map $DF(a):\mathbb R^n\to\mathbb R^m$ with
 > $$\lim_{h\to0}\frac{|F(a+h)-F(a)-DF(a)h|}{|h|}=0 .$$
 > $DF(a)$ is unique; in the standard bases its matrix is the **Jacobian** $\big(\partial F^i/\partial x^j(a)\big)$. If all partial derivatives exist and are continuous ($F\in C^1$) then $F$ is differentiable (Lee C.10). $F$ is **smooth** ($C^\infty$) if all partial derivatives of all orders exist and are continuous.
@@ -78,20 +78,26 @@ flowchart LR
 ## 2. Estimates
 <span class="scope-extra-book">extra · book</span> *Lee Prop. C.29; Prop. C.6*
 
-> [!key] Lipschitz estimate (Lee C.29)
+> [!proposition] Lipschitz estimate (Lee C.29)
 > If $U$ is convex, $F:U\to\mathbb R^m$ is $C^1$ and $\|DF(x)\|\le M$ on $U$ (operator norm), then $|F(x)-F(y)|\le M|x-y|$.
->
-> *Proof.* Put $g(t)=F(y+t(x-y))$. Then $F(x)-F(y)=\int_0^1g'(t)\,dt=\int_0^1DF(y+t(x-y))(x-y)\,dt$, of norm at most $M|x-y|$. $\square$
+
+> [!proof] Proof · Lipschitz estimate (Lee C.29)
+> Put $g(t)=F(y+t(x-y))$. Then $F(x)-F(y)=\int_0^1g'(t)\,dt=\int_0^1DF(y+t(x-y))(x-y)\,dt$, of norm at most $M|x-y|$. $\square$
 
 **Equality of mixed partials** (Lee C.6): if the second partials of $F$ exist and are continuous, $\partial^2F/\partial x^i\partial x^j=\partial^2F/\partial x^j\partial x^i$. This is what makes $d\circ d=0$ for differential forms and the Lie bracket of coordinate fields vanish ($[\partial_i,\partial_j]=0$, [[DM10 Vector Fields and Lie Brackets]]).
 
 ## 3. The contraction mapping principle
 <span class="scope-extra-book">extra · book</span> *Lee Lemma C.35 ([[John M. Lee - Introduction to Smooth Manifolds.pdf#page=675|p. 657]])*
 
-> [!key] Contraction Lemma
+> [!theorem] Contraction Lemma
 > Let $X$ be a nonempty **complete** metric space and $T:X\to X$ with $d(Tx,Ty)\le L\,d(x,y)$ for some $L<1$. Then $T$ has a **unique** fixed point $x^*$, and for every $x_0$ the iterates $x_{n+1}=Tx_n$ converge to $x^*$ with $d(x_n,x^*)\le\dfrac{L^n}{1-L}d(x_1,x_0)$.
+
+> [!proof] Proof · Contraction Lemma
+> **1.** $d(x_{n+1},x_n)\le L^nd(x_1,x_0)$, so for $m>n$, $d(x_m,x_n)\le\dfrac{L^n}{1-L}d(x_1,x_0)$: the sequence is Cauchy and converges to some $x^*$. $T$ is continuous, so $Tx^*=\lim Tx_n=x^*$.
 >
-> *Proof.* $d(x_{n+1},x_n)\le L^nd(x_1,x_0)$, so for $m>n$, $d(x_m,x_n)\le\dfrac{L^n}{1-L}d(x_1,x_0)$: the sequence is Cauchy and converges to some $x^*$. $T$ is continuous, so $Tx^*=\lim Tx_n=x^*$. If $y$ is another fixed point, $d(x^*,y)=d(Tx^*,Ty)\le L\,d(x^*,y)$ forces $d(x^*,y)=0$. The error bound follows by letting $m\to\infty$. $\square$
+> **2.** If $y$ is another fixed point, $d(x^*,y)=d(Tx^*,Ty)\le L\,d(x^*,y)$ forces $d(x^*,y)=0$.
+>
+> **3.** The error bound follows by letting $m\to\infty$. $\square$
 
 > [!example] $\cos x=x$
 > $T=\cos$ maps $[0,1]$ into $[0,1]$ with $|T'|=|\sin x|\le\sin1=0.841471$, so it is a contraction on the complete space $[0,1]$. From $x_0=1$ the iterates reach error $<10^{-12}$ after **67** steps; the limit is $x^*=0.7390851332\ldots$. The a-priori bound $n\ge\ln\!\big(\varepsilon(1-L)/|x_1-x_0|\big)/\ln L$ is **166** (conservative); the actual error ratios $0.596,0.716,0.642,0.693,0.660$ oscillate towards $|\sin x^*|=0.6736$, the *local* contraction rate. (Figure A.)
@@ -102,13 +108,13 @@ flowchart LR
 ## 4. The inverse function theorem
 <span class="scope-extra-book">extra · book</span> *Lee Thm C.34, Cor. C.36; Spivak Thm 2-11*
 
-> [!key] Inverse Function Theorem (IFT)
+> [!theorem] Inverse Function Theorem (IFT)
 > Let $U\subseteq\mathbb R^n$ be open, $F:U\to\mathbb R^n$ smooth, $a\in U$, and $DF(a)$ invertible. Then there are open sets $U_0\ni a$ and $V_0\ni F(a)$ such that $F|_{U_0}:U_0\to V_0$ is a **diffeomorphism** (a smooth bijection with smooth inverse).
 
 > [!intuition] Why invertible derivative is enough
 > Near $a$, $F(x)\approx F(a)+DF(a)(x-a)$ and an invertible linear map can be solved for $x$. The theorem says the *error* does not spoil this: to solve $F(x)=y$ for $y$ near $F(a)$, keep correcting $x$ by the linear solution; the corrections shrink geometrically (a contraction), so the iteration converges.
 
-> [!derivation]- Proof of the IFT
+> [!proof]- Proof of the IFT
 > **Step 0 (normalise).** Replace $F$ by $A^{-1}\circ\big(F(\,\cdot+a)-F(a)\big)$ with $A=DF(a)$; this is $F$ composed with diffeomorphisms (affine maps), and now $a=0$, $F(0)=0$, $DF(0)=I$.
 > **Step 1.** Put $G(x)=x-F(x)$. Then $G(0)=0$, $DG(0)=0$, and by continuity of $DG$ there is $\delta>0$ with $\|DG(x)\|\le\tfrac12$ for $|x|\le\delta$. By the Lipschitz estimate (§2) $G$ is $\tfrac12$-Lipschitz on $\overline B_\delta$, and $|G(x)|\le\tfrac12|x|$.
 > **Step 2 (injective, inverse Lipschitz).** For $x,x'\in\overline B_\delta$: $|F(x)-F(x')|\ge|x-x'|-|G(x)-G(x')|\ge\tfrac12|x-x'|$.
@@ -127,12 +133,16 @@ flowchart LR
 ## 5. The implicit function theorem
 <span class="scope-extra-book">extra · book</span> *Lee Thm C.40; Spivak Thm 2-12*
 
-> [!key] Implicit Function Theorem
+> [!theorem] Implicit Function Theorem
 > Let $U\subseteq\mathbb R^n\times\mathbb R^k$ be open, $\Phi:U\to\mathbb R^k$ smooth, $(a,b)\in U$ with $\Phi(a,b)=c$, and the $k\times k$ matrix $\dfrac{\partial\Phi}{\partial y}(a,b)$ invertible. Then there are open $V_0\ni a$, $W_0\ni b$ and a **smooth** $g:V_0\to W_0$ with
 > $$\{(x,y)\in V_0\times W_0:\Phi(x,y)=c\}=\{(x,g(x)):x\in V_0\},\qquad g'(x)=-\Big(\frac{\partial\Phi}{\partial y}\Big)^{-1}\frac{\partial\Phi}{\partial x}.$$
 
-> [!derivation]- Proof from the IFT
-> Put $F(x,y)=(x,\Phi(x,y))$ on $U$. Then $DF(a,b)=\begin{pmatrix}I&0\\\partial_x\Phi&\partial_y\Phi\end{pmatrix}$ is invertible, so $F$ restricts to a diffeomorphism from an open $U_0\ni(a,b)$ onto an open $V\ni(a,c)$; shrink $U_0$ to a product $V_0'\times W_0$ and let $V_0=\{x:(x,c)\in F(U_0)\}$. Write the inverse as $F^{-1}(x,z)=(x,h(x,z))$ with $h$ smooth and set $g(x)=h(x,c)$. For $(x,y)\in U_0$: $\Phi(x,y)=c\iff F(x,y)=(x,c)\iff(x,y)=F^{-1}(x,c)\iff y=g(x)$. Differentiating $\Phi(x,g(x))=c$ gives the formula for $g'$. $\square$
+> [!proof]- Proof from the IFT
+> **1.** Put $F(x,y)=(x,\Phi(x,y))$ on $U$. Then $DF(a,b)=\begin{pmatrix}I&0\\\partial_x\Phi&\partial_y\Phi\end{pmatrix}$ is invertible, so $F$ restricts to a diffeomorphism from an open $U_0\ni(a,b)$ onto an open $V\ni(a,c)$; shrink $U_0$ to a product $V_0'\times W_0$ and let $V_0=\{x:(x,c)\in F(U_0)\}$.
+>
+> **2.** Write the inverse as $F^{-1}(x,z)=(x,h(x,z))$ with $h$ smooth and set $g(x)=h(x,c)$.
+>
+> **3.** For $(x,y)\in U_0$: $\Phi(x,y)=c\iff F(x,y)=(x,c)\iff(x,y)=F^{-1}(x,c)\iff y=g(x)$. Differentiating $\Phi(x,g(x))=c$ gives the formula for $g'$. $\square$
 
 > [!example] The circle, with numbers
 > $\Phi(x,y)=x^2+y^2-1$, $c=0$. At $(0,1)$, $\partial_y\Phi=2\ne0$: near $(0,1)$ the circle is the graph of $g(x)=\sqrt{1-x^2}$, and $g'(0.6)=-x/g=-0.75$ (central difference $-0.750000$). At $(1,0)$, $\partial_y\Phi=0$: the tangent is vertical and the circle is **not** a graph over the $x$-axis there; but $\partial_x\Phi=2\ne0$, so near $(1,0)$ it is a graph $x=g(y)$ over the $y$-axis. In general the theorem says: where *some* partial derivative of $\Phi$ is nonzero, the level set is locally a graph over the other coordinates. This is the regular level set theorem of [[DM06 Submanifolds]].
@@ -140,14 +150,14 @@ flowchart LR
 ## 6. The rank theorem in $\mathbb R^m$
 <span class="scope-extra-book">extra · book</span> *Lee Thm 4.12 (manifold version); Spivak Problem 2-32; Munkres Analysis on Manifolds*
 
-> [!key] Constant Rank Theorem (Euclidean form)
+> [!theorem] Constant Rank Theorem (Euclidean form)
 > Let $U\subseteq\mathbb R^m$ be open and $F:U\to\mathbb R^n$ smooth with $\operatorname{rank}DF(x)=r$ for **all** $x\in U$. For each $a\in U$ there are diffeomorphisms $\varphi$ (of a neighbourhood of $a$ onto an open set of $\mathbb R^m$) and $\psi$ (of a neighbourhood of $F(a)$ onto an open set of $\mathbb R^n$) such that
 > $$\psi\circ F\circ\varphi^{-1}(x^1,\dots,x^m)=(x^1,\dots,x^r,0,\dots,0).$$
 
 > [!intuition] Constant rank means "one picture everywhere"
 > A linear map of rank $r$ is, in suitable bases, the identity on $r$ coordinates and zero on the rest. The rank theorem says a *nonlinear* map of constant rank is this, up to **nonlinear** changes of coordinates in domain and target. If the rank jumps (e.g. $x\mapsto x^2$, rank $1$ except at $0$) there is no normal form.
 
-> [!derivation]- Proof
+> [!proof]- Proof
 > After permuting coordinates in the domain and in the target we may assume the $r\times r$ block $\partial(F^1,\dots,F^r)/\partial(x^1,\dots,x^r)$ is invertible at $a$.
 > **Step 1 (straighten the domain).** Put $\varphi(x)=(F^1(x),\dots,F^r(x),x^{r+1},\dots,x^m)$. Then $D\varphi(a)=\begin{pmatrix}A&*\\0&I\end{pmatrix}$ with $\det=\det A\ne0$, so by the IFT $\varphi$ is a diffeomorphism near $a$. Let $G=F\circ\varphi^{-1}$. Its first $r$ components are $G^i(u)=u^i$, so
 > $$G(u)=(u^1,\dots,u^r,H^{r+1}(u),\dots,H^n(u)).$$
@@ -214,7 +224,7 @@ flowchart LR
 9. **Normal forms.** Derive from the rank theorem that a submersion $\mathbb R^m\to\mathbb R^n$ is locally the projection and an immersion $\mathbb R^m\to\mathbb R^n$ is locally the inclusion $(x\mapsto(x,0))$.
 10. **Smooth bijection, non-smooth inverse.** Show $F(x)=x^3$ is a smooth bijection $\mathbb R\to\mathbb R$ whose inverse is not smooth; what does this say about the chart $x\mapsto x^3$ versus the identity chart (preview of [[DM01 Smooth Manifolds]])?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $(X+tB)^2=X^2+t(XB+BX)+t^2B^2$, so $DF(X)B=XB+BX$. At $X=I$ it is $B\mapsto2B$, invertible. By the IFT $F$ is a diffeomorphism from a neighbourhood of $I$ onto a neighbourhood of $I$: the inverse is the principal square root near $I$.
 > 2. $|T'(x)|=\tfrac12|\sin x|\le\tfrac12$, so $T$ is a $\tfrac12$-contraction of the complete space $\mathbb R$. Iterating from $0$: $0.5,\ 0.43879,\ 0.45263,\ 0.44965,\ 0.45030,\ 0.45016,\ 0.45019,\ 0.45018,\dots$, so $x^*=0.45018$ (more precisely $0.45018361$, `pa13_numbers.py`). The a-priori bound $n\ge\ln(\varepsilon(1-L)/|x_1-x_0|)/\ln L$ with $\varepsilon=10^{-5}$, $L=\tfrac12$, $|x_1-x_0|=0.5$ gives $n\ge\ln(10^{-5})/\ln0.5=16.6$, i.e. **17** steps, but only **7** are actually needed: the local rate is $\tfrac12|\sin x^*|=0.22$, much better than $L=\tfrac12$.
 > 3. $T$ maps $(0,1]$ into itself with $L=\tfrac12$; a fixed point would be $x=0\notin(0,1]$. The space $(0,1]$ is not complete.

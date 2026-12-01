@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # inpaintnans
 
-A preprocessing function that replaces missing or void values (NaNs) in a DEM raster by interpolating from adjacent grid values.
+> [!result] Source note
+> A preprocessing function that replaces missing or void values (NaNs) in a DEM raster by interpolating from adjacent grid values.
 
 ## Links
 - used-in:: [[zettel/digital-elevation-model]] — Interpolates void values and missing data across DEM grid cells

@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Infrared Flux-Temperature Feedback
 
-Earth's foundational negative climate feedback wherein an increase in surface temperature increases outgoing longwave infrared radiation escaping to space, cooling the surface back toward equilibrium.
+> [!result] Source note
+> Earth's foundational negative climate feedback wherein an increase in surface temperature increases outgoing longwave infrared radiation escaping to space, cooling the surface back toward equilibrium.
 
 ## Links
 - needs:: [[zettel/stefan-boltzmann-law]] — The increase in outgoing infrared radiation with temperature is governed by the fourth-power temperature dependence in the Stefan-Boltzmann law

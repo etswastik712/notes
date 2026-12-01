@@ -53,15 +53,18 @@ flowchart LR
 ## 1. The axioms
 <span class="scope-taught">taught</span> *Source: Lecture 25 ([[L-25.pdf#page=1|p. 1]])*
 
-> [!key] Definition (Peano system)
-> A set $N$ with a distinguished element $1\in N$ and a function $s:N\to N$ (the **successor**) such that
+> [!definition] Definition (Peano system)
+> A set $N$ with a distinguished element $1\in N$ and a function $s:N\to N$ (the **successor**) satisfying the three axioms below.
+
+> [!axiom] Peano axioms in the handout’s convention
 > **(P1)** $1\notin\mathrm{Im}(s)$: $s(n)\ne1$ for all $n$;
 > **(P2)** $s$ is **injective**: $s(m)=s(n)\Rightarrow m=n$;
 > **(P3) (Induction)** if $S\subseteq N$, $1\in S$ and $s(S)\subseteq S$, then $S=N$.
 
 $N$, $1$ and $s$ are **not assumed to be anything in advance**; "1" is a name for the distinguished element, as "$e$" names the identity of a group. (P3) is PMI written with $s(k)$ in place of $k+1$, because $+$ is not yet defined. In words: 1 is not a successor, different numbers have different successors, and starting at 1 and taking successors reaches everything.
 
-**Example.** $\{1,2,3,\dots\}$ with $s(n)=n+1$.
+> [!example] Example
+> **Example.** $\{1,2,3,\dots\}$ with $s(n)=n+1$.
 
 **Non-examples: each axiom is needed** (the handout's three):
 - $X=\{1\}$, $s(1)=1$: (P2), (P3) hold, **(P1) fails** ($1=s(1)$).
@@ -74,23 +77,28 @@ $N$, $1$ and $s$ are **not assumed to be anything in advance**; "1" is a name fo
 ## 2. The predecessor lemma
 <span class="scope-taught">taught</span> *Lecture 25 p. 1*
 
-> [!key] Lemma 1
+> [!theorem] Lemma 1
 > **Every $n\ne1$ is the successor of exactly one element.**
-> *Proof.* Let $S=\{1\}\cup\mathrm{Im}(s)$. Then $1\in S$, and if $x\in S$ then $s(x)\in\mathrm{Im}(s)\subseteq S$. By (P3) $S=N$. So if $n\ne1$ then $n\in\mathrm{Im}(s)$. Uniqueness is (P2). $\square$
+
+> [!proof] Proof of Lemma 1
+> **1.** Let $S=\{1\}\cup\mathrm{Im}(s)$. Then $1\in S$, and if $x\in S$ then $s(x)\in\mathrm{Im}(s)\subseteq S$. By (P3) $S=N$.
+>
+> **2.** So if $n\ne1$ then $n\in\mathrm{Im}(s)$. Uniqueness is (P2). $\square$
 
 (Checked on $\{1,\dots,40\}$: every $n\ge2$ has exactly one predecessor, 1 has none.) This is the "every $m\ne1$ has a predecessor" used in Lecture 24 to prove WOP.
 
 ## 3. Addition
 <span class="scope-taught">taught</span> *Lecture 25 pp. 1–2* · <span class="scope-extra-beyond">extra · beyond</span> *commutativity and cancellation proved*
 
-**Definition.** We only have $s$, so $n+m$ must be *specified*, for fixed $n$ one $m$ at a time: first for $m=1$, then for $s(m)$ once known for $m$:
-$$n+1:=s(n),\qquad n+s(m):=s(n+m).$$
-"Adding 1 = successor once; adding $s(m)$ = add $m$, then successor once more." *Example:* with $2=s(1)$, $3=s(2)$, $4=s(3)$: $2+2=2+s(1)=s(2+1)=s(s(2))=s(3)=4$. Two rules suffice because of (P3): the set of $m$ for which $n+m$ is specified contains 1 and is closed under $s$. That the values **fit into a single well-defined function** $N\times N\to N$ is the **Recursion Theorem**, taken as given ([[PA09 Strong Induction and Recursion]]). Writing $m+1$ for $s(m)$, the second rule reads $\boxed{n+(m+1)=(n+m)+1}$: a **definition, not associativity**: it says what adding $m+1$ means, and is the base case of Theorem 4.
+> [!definition] Definition
+> **Definition.** We only have $s$, so $n+m$ must be *specified*, for fixed $n$ one $m$ at a time: first for $m=1$, then for $s(m)$ once known for $m$:
+> $$n+1:=s(n),\qquad n+s(m):=s(n+m).$$
+> "Adding 1 = successor once; adding $s(m)$ = add $m$, then successor once more." *Example:* with $2=s(1)$, $3=s(2)$, $4=s(3)$: $2+2=2+s(1)=s(2+1)=s(s(2))=s(3)=4$. Two rules suffice because of (P3): the set of $m$ for which $n+m$ is specified contains 1 and is closed under $s$. That the values **fit into a single well-defined function** $N\times N\to N$ is the **Recursion Theorem**, taken as given ([[PA09 Strong Induction and Recursion]]). Writing $m+1$ for $s(m)$, the second rule reads $\boxed{n+(m+1)=(n+m)+1}$: a **definition, not associativity**: it says what adding $m+1$ means, and is the base case of Theorem 4.
 
-> [!key] Theorem 3 (handout): $1+n=n+1$
+> [!theorem] Theorem 3 (handout): $1+n=n+1$
 > Induction on $n$. $n=1$: both sides are $1+1$. If $1+k=k+1$, then $1+(k+1)=(1+k)+1=(k+1)+1$: the first equality is the second rule ($n=1$, $m=k$), the second substitutes the hypothesis. $\square$
 
-> [!key] Theorem 4 (handout): associativity, $(a+b)+c=a+(b+c)$
+> [!theorem] Theorem 4 (handout): associativity, $(a+b)+c=a+(b+c)$
 > Fix $a,b$; induct on $c$. $c=1$: $(a+b)+1=a+(b+1)$ is the second rule ($n=a$, $m=b$). Step: $(a+b)+(c+1)=((a+b)+c)+1=(a+(b+c))+1=a+((b+c)+1)=a+(b+(c+1))$, by the second rule ($n=a+b$, $m=c$); the hypothesis, substituted; the second rule ($n=a$, $m=b+c$) read right to left; the second rule ($n=b$, $m=c$) inside the parentheses. $\square$
 
 > [!key] Commutativity, $a+b=b+a$ 🔵 (listed in the handout, proved here)
@@ -104,14 +112,15 @@ $$n+1:=s(n),\qquad n+s(m):=s(n+m).$$
 ## 4. Order
 <span class="scope-taught">taught</span> *Lecture 25 p. 2* · <span class="scope-extra-beyond">extra · beyond</span> *$a+z\ne a$, exercises (d), (e)*
 
-**Definition.** $a<b$ iff $b=a+x$ for some $x\in N$; $a\le b$ iff $a<b$ or $a=b$.
+> [!definition] Definition
+> **Definition.** $a<b$ iff $b=a+x$ for some $x\in N$; $a\le b$ iff $a<b$ or $a=b$.
 
-> [!key] Theorem 5 (handout): $a<b\Rightarrow a+1\le b$ (nothing between $a$ and $a+1$)
+> [!theorem] Theorem 5 (handout): $a<b\Rightarrow a+1\le b$ (nothing between $a$ and $a+1$)
 > $b=a+x$. If $x=1$, $b=a+1$. If $x\ne1$, $x=y+1$ (Lemma 1) and $b=a+(y+1)=a+(1+y)=(a+1)+y$ by Theorems 3 and 4, so $a+1<b$. $\square$
 
 Theorem 5 and Lemma 1 are the two facts used in Lecture 24 to prove **WOP from PMI**; so **PMI ⇔ WOP now rests only on (P1)–(P3) and the definitions of $+$ and $<$** ([[PA10 Well-Ordering and Well-Ordered Pairs]] §2). Checked: Theorem 5 for all $a,b\le40$; trichotomy (exactly one of $a<b$, $a=b$, $b<a$) for all pairs $\le30$.
 
-> [!key] Lemma 🔵: $a+z\ne a$ for all $a,z$ (this contains $s(n)\ne n$)
+> [!theorem] Lemma 🔵: $a+z\ne a$ for all $a,z$ (this contains $s(n)\ne n$)
 > Induct on $a$. $a=1$: $1+z=1$ is impossible: for $z=1$, $1+1=s(1)\ne1$ by (P1); for $z=y+1$, $1+(y+1)=s(1+y)\ne1$ by (P1). Step: suppose $(a+1)+z=a+1$. Then $(a+1)+z=a+(1+z)=a+(z+1)=(a+z)+1$ (Theorems 4, 3, second rule), so $s(a+z)=s(a)$ and by (P2) $a+z=a$, contradicting the hypothesis. $\square$
 
 **Exercises (d), (e) of the handout, proved** 🔵.
@@ -166,7 +175,7 @@ The handout lists (each "proved by induction in the same way"): $s(n)\ne n$; com
 9. **Multiplication.** Prove $n\cdot1=1\cdot n$ and $a(b+c)=ab+ac$.
 10. **Models.** In the ZFC model compute $s^3(0)$ as a set and its size; why is $s$ injective there?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $\mathbb Z$: (P1) fails (1 is the successor of 0) and (P3) fails ($S=\{1,2,\dots\}$ is closed, not all of $\mathbb Z$); (P2) holds. $s(n)=n+2$ on $\{1,2,\dots\}$: (P1), (P2) hold, (P3) fails ($S=\{1,3,5,\dots\}$). Distinguished element 2 with $s(n)=n+1$: (P1) fails ($2=s(1)$ is a successor), (P2) holds, (P3) fails ($S=\{2,3,\dots\}$ contains 2 and is closed under $s$ but is not all of $\mathbb N$).
 > 2. (P1), (P2) hold; (P3) fails ($S=\mathbb N$ is closed, $\ast\notin S$).
 > 3. $3+2=3+s(1)=s(3+1)=s(s(3))=s(4)=5$; $2\cdot3=2\cdot s(2)=2\cdot2+2=(2\cdot s(1))+2=(2\cdot1+2)+2=(2+2)+2=4+2=6$.

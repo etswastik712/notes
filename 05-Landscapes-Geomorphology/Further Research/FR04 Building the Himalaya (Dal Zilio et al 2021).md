@@ -60,7 +60,7 @@ tags: [subject/landscapes, type/chapter, extra/book, src/papers, src/slides, sta
 > 3. **Earthquake-cycle models suggest partial ruptures concentrate downdip, great earthquakes are complete ruptures.** Partial ruptures might mostly occur "in the downdip region of the MHT", whereas great ($M_w8+$) events are "more commonly associated with complete megathrust ruptures, which release accumulated residual strain".
 > 4. **Structure inherited over millions of years controls stress accumulation, segmentation, rupture extent and location, and thus mountain growth.**
 
-> [!derivation] 🔵 Extra (mine, `scripts/fr_numbers.py`): turning "recurrence of hundreds of years" into arithmetic
+> [!derivation] Derivation · 🔵 Extra (mine, `scripts/fr_numbers.py`): turning "recurrence of hundreds of years" into arithmetic
 > If the fault accumulates slip at the convergence rate $V$ with coupling $\chi$ (fraction locked), the time to build up the slip $D$ of a great earthquake is $T=D/(\chi V)$:
 > | slip $D$ | $V=17$ mm/yr, $\chi=1$ | $V=17$, $\chi=0.8$ | $V=20$, $\chi=1$ | $V=20$, $\chi=0.8$ |
 > |---|---|---|---|---|

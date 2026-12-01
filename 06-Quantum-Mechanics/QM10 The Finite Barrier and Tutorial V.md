@@ -55,11 +55,15 @@ The lecture writes $\cosh(2\kappa a)+\tfrac{i\epsilon}{2}\sinh(2\kappa a)$ with 
 $$\boxed{B=-\tfrac{i\eta}{2}\sinh(2\kappa a)\,F}.$$
 **Transmission.** $|F/A|^{-2}=\cosh^2(2\kappa a)+\tfrac{\epsilon^2}{4}\sinh^2(2\kappa a)=1+\sinh^2(2\kappa a)\big(1+\tfrac{\epsilon^2}{4}\big)$, and $1+\epsilon^2/4=\eta^2/4$ (since $4k^2\kappa^2+(\kappa^2-k^2)^2=(\kappa^2+k^2)^2$). With $\kappa^2+k^2=2mV_0/\hbar^2$ and $k^2\kappa^2=(2m/\hbar^2)^2E(V_0-E)$:
 $$\boxed{T=\Big|\frac FA\Big|^2=\frac1{1+\dfrac{(k^2+\kappa^2)^2\sinh^2(2\kappa a)}{4k^2\kappa^2}}=\frac1{1+\dfrac{V_0^2\sinh^2(2\kappa a)}{4E(V_0-E)}}}$$
-> [!derivation] $R=1-T$ (the lecture's "verify", p.7)
-> $R=|B/A|^2=\tfrac{\eta^2}4\sinh^2(2\kappa a)\,|F/A|^2$. Since $|F/A|^{-2}=1+\tfrac{\eta^2}{4}\sinh^2(2\kappa a)$, we get $R=\dfrac{X}{1+X}$ and $T=\dfrac1{1+X}$ with $X=\tfrac{\eta^2}4\sinh^2(2\kappa a)$: $R+T=1$. Both coefficients are positive, and neither is 0 or 1 for finite $a$: the reflection is never total.
+> [!derivation] Derivation · $R=1-T$ (the lecture's "verify", p.7)
+> **1.** $R=|B/A|^2=\tfrac{\eta^2}4\sinh^2(2\kappa a)\,|F/A|^2$. Since $|F/A|^{-2}=1+\tfrac{\eta^2}{4}\sinh^2(2\kappa a)$, we get $R=\dfrac{X}{1+X}$ and $T=\dfrac1{1+X}$ with $X=\tfrac{\eta^2}4\sinh^2(2\kappa a)$: $R+T=1$.
+>
+> **2.** Both coefficients are positive, and neither is 0 or 1 for finite $a$: the reflection is never total.
 
-> [!derivation] Phase of the transmitted wave
-> $\arg(F/A)=-2ka-\arctan\!\big[\tfrac\epsilon2\tanh(2\kappa a)\big]$. Numerically (checked): $E=0.2V_0$, $a=1$: $\arg(F/A)+2ka=-0.6169$ rad. For $E=V_0/2$, $\epsilon=0$ and the only phase is the free-propagation $-2ka$.
+> [!derivation] Derivation · Phase of the transmitted wave
+> **1.** $\arg(F/A)=-2ka-\arctan\!\big[\tfrac\epsilon2\tanh(2\kappa a)\big]$. Numerically (checked): $E=0.2V_0$, $a=1$: $\arg(F/A)+2ka=-0.6169$ rad.
+>
+> **2.** For $E=V_0/2$, $\epsilon=0$ and the only phase is the free-propagation $-2ka$.
 
 **Direct check.** Solving the four matching equations as a linear system for $(B,C,D,F)$ reproduces $C,D,B,F/A$ to $10^{-16}$ (three parameter sets), and $T$ equals the transfer-matrix value of QM08 (e.g. $V_0=1$, $E=0.5$, $a=0.5$: $T=0.629290$, $R=0.370710$).
 
@@ -86,13 +90,14 @@ The middle row reproduces QM08's $0.0235$ for $L=0.5$ nm.
 ## 4. Tutorial V Question 1: the first three bound states of the finite well
 <span class="scope-taught">taught</span> *[[Tutorial5.pdf|Tutorial V]]*
 
-Well $|x|<a$ with $V=0$, $V=V_0$ outside (the convention of QM07 §9). Bound states have $0<E<V_0$; $k_0=\sqrt{2mE}/\hbar$, $\kappa=\sqrt{2m(V_0-E)}/\hbar$, $z=k_0a$, $z_0=a\sqrt{2mV_0}/\hbar$, $z^2+(\kappa a)^2=z_0^2$.
-
-**Sketch.** The ground state is even, no node, one hump; the first excited is odd with a node at the centre; the second excited is even with two nodes at $\pm x_*$. Inside, $\cos k_0x$ (even) or $\sin k_0x$ (odd); outside, decay $e^{-\kappa(|x|-a)}$, with the *slope continuous* at $\pm a$ so the wave bends over the edge; each state penetrates more as its energy approaches $V_0$ (Fig. QM10.2A for $z_0=3.3$: $E=0.132,\ 0.507,\ 0.983\,V_0$).
-
-**Existence.** Even states satisfy $\tan z=\sqrt{z_0^2/z^2-1}$, odd $-\cot z=\sqrt{z_0^2/z^2-1}$ (QM07 §3). The $n$-th state is born at $z_0=(n-1)\pi/2$ (at the birth $E=V_0$, $\kappa=0$). Three states therefore need
-$$z_0>\pi\iff\frac{2mV_0a^2}{\hbar^2}>\pi^2\iff\boxed{V_0a^2>\frac{\pi^2\hbar^2}{2m}}.$$
-It is strict ($z_0=\pi$ puts the third state exactly at $E=V_0$, unbound). Roots confirm it: $z_0=\pi-10^{-6}$ gives 2 states, $z_0=3.3$ gives 3 ($k_0a=1.199,\ 2.349,\ 3.272$; third node at $|x|/a=0.480$), $z_0=5$ gives 4 (the count is $\lceil2z_0/\pi\rceil$). **Numbers (electron):** $\pi^2\hbar^2/2m_e=0.3760$ eV nm$^2$, so $a=0.5$ nm needs $V_0>1.504$ eV, $a=0.2$ nm needs $V_0>9.40$ eV, $a=1$ nm needs $0.376$ eV. Physical reading: the threshold is when $V_0$ equals the *second* level of the rigid box of width $2a$, $\pi^2\hbar^2/2ma^2$.
+> [!derivation] Derivation · Tutorial V Question 1: the first three bound states of the finite well
+> **1.** Well $|x|<a$ with $V=0$, $V=V_0$ outside (the convention of QM07 §9). Bound states have $0<E<V_0$; $k_0=\sqrt{2mE}/\hbar$, $\kappa=\sqrt{2m(V_0-E)}/\hbar$, $z=k_0a$, $z_0=a\sqrt{2mV_0}/\hbar$, $z^2+(\kappa a)^2=z_0^2$.
+>
+> **2.** **Sketch.** The ground state is even, no node, one hump; the first excited is odd with a node at the centre; the second excited is even with two nodes at $\pm x_*$. Inside, $\cos k_0x$ (even) or $\sin k_0x$ (odd); outside, decay $e^{-\kappa(|x|-a)}$, with the *slope continuous* at $\pm a$ so the wave bends over the edge; each state penetrates more as its energy approaches $V_0$ (Fig. QM10.2A for $z_0=3.3$: $E=0.132,\ 0.507,\ 0.983\,V_0$).
+>
+> **3.** **Existence.** Even states satisfy $\tan z=\sqrt{z_0^2/z^2-1}$, odd $-\cot z=\sqrt{z_0^2/z^2-1}$ (QM07 §3). The $n$-th state is born at $z_0=(n-1)\pi/2$ (at the birth $E=V_0$, $\kappa=0$). Three states therefore need
+> $$z_0>\pi\iff\frac{2mV_0a^2}{\hbar^2}>\pi^2\iff\boxed{V_0a^2>\frac{\pi^2\hbar^2}{2m}}.$$
+> It is strict ($z_0=\pi$ puts the third state exactly at $E=V_0$, unbound). Roots confirm it: $z_0=\pi-10^{-6}$ gives 2 states, $z_0=3.3$ gives 3 ($k_0a=1.199,\ 2.349,\ 3.272$; third node at $|x|/a=0.480$), $z_0=5$ gives 4 (the count is $\lceil2z_0/\pi\rceil$). **Numbers (electron):** $\pi^2\hbar^2/2m_e=0.3760$ eV nm$^2$, so $a=0.5$ nm needs $V_0>1.504$ eV, $a=0.2$ nm needs $V_0>9.40$ eV, $a=1$ nm needs $0.376$ eV. Physical reading: the threshold is when $V_0$ equals the *second* level of the rigid box of width $2a$, $\pi^2\hbar^2/2ma^2$.
 
 ## 5. Tutorial V Question 3: $E>V_0$ for the well ($F/A$ and $T$)
 <span class="scope-taught">taught</span> · also in [[QM07 The Finite Square Well]] §11
@@ -120,8 +125,12 @@ Two wells of width $w$ ($V=0$) separated by a barrier of width $d$ and height $V
 
 **Why the even state is the lower one.** The odd state must pass through zero at the centre, so across the barrier it has to bend from $+$ to $-$. The even state only has to sag between two humps of the same sign. More bending means more kinetic energy, so even lies below odd. The cost of the node depends on how much amplitude there is in the barrier to bend. That amplitude is the overlap of the two single-well tails, $\sim e^{-\kappa d}$, so the splitting shrinks exponentially as the wells separate. This is the ammonia inversion doublet of [[QM08 Quantum Tunnelling]] §6, and the bonding/antibonding split of [[CH02 Molecular Orbital Theory Diatomics]].
 
-> [!derivation] Why the two lowest levels split
-> The even state in the barrier is $\cosh\kappa x$, the odd one $\sinh\kappa x$. Matching the log-derivative at $x=d/2$ to the well solution gives for the exact levels $\psi'/\psi=\kappa\tanh(\kappa d/2)$ (even) and $\kappa\coth(\kappa d/2)$ (odd). For $\kappa d\gg1$ they differ by $\approx 4\kappa e^{-\kappa d}$, so the energy splitting is $\propto e^{-\kappa d}$. Verified: from $d=2$ to $5$, the slope of $\ln(E_1-E_0)$ versus $d$ is $-3.92556$, against $-\kappa=-3.92556$ ($\kappa=\sqrt{V_0-E}$ at the single-well energy). Values: $d=1$: $E_0=4.5429$, $E_1=4.6371$ (splitting $0.0942$); $d=3$: $3.67\times10^{-5}$; $d=5$: $1.43\times10^{-8}$. The even state is the lower one: the ground state of the double well lies **below** the single-well level ($E_0<4.590$): that is the energy lowering that makes covalent bonds (H$_2^+$) and the ammonia inversion doublet.
+> [!derivation] Derivation · Why the two lowest levels split
+> **1.** The even state in the barrier is $\cosh\kappa x$, the odd one $\sinh\kappa x$. Matching the log-derivative at $x=d/2$ to the well solution gives for the exact levels $\psi'/\psi=\kappa\tanh(\kappa d/2)$ (even) and $\kappa\coth(\kappa d/2)$ (odd).
+>
+> **2.** For $\kappa d\gg1$ they differ by $\approx 4\kappa e^{-\kappa d}$, so the energy splitting is $\propto e^{-\kappa d}$. Verified: from $d=2$ to $5$, the slope of $\ln(E_1-E_0)$ versus $d$ is $-3.92556$, against $-\kappa=-3.92556$ ($\kappa=\sqrt{V_0-E}$ at the single-well energy). Values: $d=1$: $E_0=4.5429$, $E_1=4.6371$ (splitting $0.0942$); $d=3$: $3.67\times10^{-5}$; $d=5$: $1.43\times10^{-8}$.
+>
+> **3.** The even state is the lower one: the ground state of the double well lies **below** the single-well level ($E_0<4.590$): that is the energy lowering that makes covalent bonds (H$_2^+$) and the ammonia inversion doublet.
 
 ![[fig_qm10_tutorial.png]]
 *Figure QM10.2. Tutorial V. A: the three bound states of the well for $z_0=3.3$ (offset by their energies). B, C: ground states of the double well for $d=0.1w$ (single wide hump with a central dip) and $d=3w$ (two lobes; dashed: the odd state with an opposite lobe, almost degenerate). D: the splitting $E_1-E_0$ is a straight line on a log axis with slope $-\kappa$. E, F: the well at $E>V_0$ ($z_0=5$): $T=1$ gives flat $|\psi|^2$; $E=2V_0$ gives ripples on the left and $T=0.889$.*
@@ -159,7 +168,7 @@ Two wells of width $w$ ($V=0$) separated by a barrier of width $d$ and height $V
 8. **Double well.** Why does the splitting vanish as $d\to\infty$? Estimate the ratio of splittings between $d=2$ and $d=3$ ($V_0=20,w=1$).
 9. **Odd partner.** Explain which of $\cosh\kappa x$, $\sinh\kappa x$ the ground state of the double well uses in the barrier.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $\kappa=k=\sqrt{0.5}=0.7071$; $2\kappa a=0.7071$; $\sinh=0.7675$, $\sinh^2=0.5890$; $V_0^2/4E(V_0-E)=1$; $T=1/1.5890=\mathbf{0.6293}$, $R=0.3707$ (matches the script).
 > 2. $\kappa=5.123$ nm$^{-1}$, $2\kappa a=1.537$; $\sinh^2(1.537)=4.918$, prefactor 1: $T=1/5.918=\mathbf{0.169}$.
 > 3. See §2: $R=X/(1+X)$, $T=1/(1+X)$.
@@ -186,15 +195,16 @@ Two wells of width $w$ ($V=0$) separated by a barrier of width $d$ and height $V
 ## Continued in the vault (added 2026-11-12): Tutorial VI, Problem 2: the barrier for $E>V_0$
 *Source: [[Tutorial6.pdf]] (1 p., read in full). The problem statement only; the solution is mine (no key in the folder). It is the **same algebra** as §5 above (the well with $E>V_0$) with the roles of the two wavenumbers exchanged, and the $E>V_0$ limit of the tunnelling formula of [[QM08 Quantum Tunnelling]] §3. Numbers: `scripts/qm_tutorial6_numbers.py` (the four matching equations solved exactly).*
 
-**Set-up.** $V=V_0$ for $-a<x<a$, $0$ elsewhere, $E>V_0$, particle incident from the left:
-$$\psi_I=Ae^{ik_0x}+Be^{-ik_0x}\ (x<-a),\quad\psi_{II}=Ce^{ikx}+De^{-ikx}\ (-a<x<a),\quad\psi_{III}=Fe^{ik_0x}\ (x>a),$$
-$k_0=\sqrt{2mE}/\hbar$, $k=\sqrt{2m(E-V_0)}/\hbar$.
-
-**(a) The four matching conditions** ($\psi$ and $\psi'$ continuous at $x=\mp a$, because $V$ has a finite jump):
-$$\begin{aligned}x=-a:&\quad Ae^{-ik_0a}+Be^{ik_0a}=Ce^{-ika}+De^{ika},\\&\quad k_0\big(Ae^{-ik_0a}-Be^{ik_0a}\big)=k\big(Ce^{-ika}-De^{ika}\big),\\x=+a:&\quad Ce^{ika}+De^{-ika}=Fe^{ik_0a},\\&\quad k\big(Ce^{ika}-De^{-ika}\big)=k_0Fe^{ik_0a}.\end{aligned}$$
-The last two give $C=\tfrac12\big(1+\tfrac{k_0}k\big)Fe^{i(k_0-k)a}$ and $D=\tfrac12\big(1-\tfrac{k_0}k\big)Fe^{i(k_0+k)a}$ (checked: $E=2V_0$, $V_0=a=1$, $\hbar^2/2m=1$: $C=1.105026+0.485824\,i$ and $D=0.154692-0.137708\,i$ both from these formulas and from solving the four equations). Substituting into the first two gives $A$ and $B$ in terms of $F$, hence (as in §5 with $k\leftrightarrow k_0$)
-$$\boxed{T=\frac{|F|^2}{|A|^2}=\frac1{1+\dfrac{V_0^2}{4E(E-V_0)}\sin^2(2ka)}},\qquad R=1-T.$$
-**Numbers** ($V_0=a=1$, $\hbar^2/2m=1$):
+> [!derivation] Derivation · Continued in the vault (added 2026-11-12): Tutorial VI, Problem 2: the barrier for $E>V_0$
+> **1.** **Set-up.** $V=V_0$ for $-a<x<a$, $0$ elsewhere, $E>V_0$, particle incident from the left:
+> $$\psi_I=Ae^{ik_0x}+Be^{-ik_0x}\ (x<-a),\quad\psi_{II}=Ce^{ikx}+De^{-ikx}\ (-a<x<a),\quad\psi_{III}=Fe^{ik_0x}\ (x>a),$$
+> $k_0=\sqrt{2mE}/\hbar$, $k=\sqrt{2m(E-V_0)}/\hbar$.
+>
+> **2.** **(a) The four matching conditions** ($\psi$ and $\psi'$ continuous at $x=\mp a$, because $V$ has a finite jump):
+> $$\begin{aligned}x=-a:&\quad Ae^{-ik_0a}+Be^{ik_0a}=Ce^{-ika}+De^{ika},\\&\quad k_0\big(Ae^{-ik_0a}-Be^{ik_0a}\big)=k\big(Ce^{-ika}-De^{ika}\big),\\x=+a:&\quad Ce^{ika}+De^{-ika}=Fe^{ik_0a},\\&\quad k\big(Ce^{ika}-De^{-ika}\big)=k_0Fe^{ik_0a}.\end{aligned}$$
+> The last two give $C=\tfrac12\big(1+\tfrac{k_0}k\big)Fe^{i(k_0-k)a}$ and $D=\tfrac12\big(1-\tfrac{k_0}k\big)Fe^{i(k_0+k)a}$ (checked: $E=2V_0$, $V_0=a=1$, $\hbar^2/2m=1$: $C=1.105026+0.485824\,i$ and $D=0.154692-0.137708\,i$ both from these formulas and from solving the four equations). Substituting into the first two gives $A$ and $B$ in terms of $F$, hence (as in §5 with $k\leftrightarrow k_0$)
+> $$\boxed{T=\frac{|F|^2}{|A|^2}=\frac1{1+\dfrac{V_0^2}{4E(E-V_0)}\sin^2(2ka)}},\qquad R=1-T.$$
+> **Numbers** ($V_0=a=1$, $\hbar^2/2m=1$):
 
 | $E/V_0$ | $k_0$ | $k$ | $T$ (matching) | $T$ (formula) | $R=\lvert B/A\rvert^2$ |
 |---|---|---|---|---|---|

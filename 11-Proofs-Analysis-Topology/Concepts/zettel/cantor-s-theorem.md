@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Cantor's theorem
 
-For any set A, there exists no surjective function from A to its power set P(A), showing that a set is strictly smaller in cardinality than its power set.
+> [!theorem] Theorem
+> For any set A, there exists no surjective function from A to its power set P(A), showing that a set is strictly smaller in cardinality than its power set.
 
 $$B = \{a \in A : a \notin f(a)\} \subseteq A$$
 

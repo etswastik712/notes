@@ -48,7 +48,7 @@ tags: [subject/eco-evo, type/chapter, taught, extra/book, extra/beyond, src/slid
 ## 1. What predation is
 <span class="scope-taught">taught</span> *[[05_01_Sep_2026_Predation.pdf#page=1|slides 1–3]]*
 
-> [!key] Definition, reasons, types
+> [!definition] Definition, reasons, types
 > **Predation** is "the process by which an organism eats all or part of another organism" ([[Predation]]). Why study it? **Economic** (pest management, resource management), **ecological** (community organisation, conservation biology) and **evolutionary** (it shapes the traits of both parties).
 > Types (slide 3): **herbivory**: animals eat plants, sometimes partially; **carnivory**: an animal or plant eats animal(s); **parasitoidism**: eggs are laid on or near hosts that are later killed by the offspring; **parasitism**: living on or inside hosts and depending on them for nutrition, without consuming the host; **cannibalism**: predator and prey belong to the same species.
 
@@ -85,10 +85,12 @@ $$\boxed{\frac{dH}{dt}=rH-pHP,\qquad \frac{dP}{dt}=apHP-mP,\qquad (H^*,P^*)=\Big
 > [!intuition] Each isocline fixes the *other* species
 > The **prey** stop changing when the predators are at $P^*=r/p$: just enough to eat the prey growth. The **predators** stop changing when the prey are at $H^*=m/(ap)$: just enough to feed them. So *the prey density is set by the predator's efficiency and mortality; the predator density is set by the prey's growth rate*. Double the prey growth rate $r$ and you get **twice the predators, not more prey**. This is the model's counterintuitive signature, and part of why the equations have to be read carefully.
 
-> [!derivation] Why the orbits are closed (neutral cycles)
-> The phase plane has a vertical isocline $H=H^*$ (where $\dot P=0$) and a horizontal one $P=P^*$ (where $\dot H=0$), crossing at the equilibrium ([[Phase Plane and Isoclines]]). Linearising ([[Fixed Points and Linear Stability]]): the Jacobian at $(H^*,P^*)$ is $\begin{pmatrix}0&-pH^*\\apP^*&0\end{pmatrix}$ with eigenvalues $\pm i\sqrt{rm}$, purely imaginary: **neutral** oscillation of angular frequency $\sqrt{rm}$ and period $T=2\pi/\sqrt{rm}$ for small cycles. Globally, the function
+> [!derivation] Derivation · Why the orbits are closed (neutral cycles)
+> **1.** The phase plane has a vertical isocline $H=H^*$ (where $\dot P=0$) and a horizontal one $P=P^*$ (where $\dot H=0$), crossing at the equilibrium ([[Phase Plane and Isoclines]]). Linearising ([[Fixed Points and Linear Stability]]): the Jacobian at $(H^*,P^*)$ is $\begin{pmatrix}0&-pH^*\\apP^*&0\end{pmatrix}$ with eigenvalues $\pm i\sqrt{rm}$, purely imaginary: **neutral** oscillation of angular frequency $\sqrt{rm}$ and period $T=2\pi/\sqrt{rm}$ for small cycles. Globally, the function
 > $$V(H,P)=apH-m\ln H+pP-r\ln P$$
-> is constant along every solution: $\dot V=\big(ap-\tfrac mH\big)(rH-pHP)+\big(p-\tfrac rP\big)(apHP-mP)=(apH-m)(r-pP)+(pP-r)(apH-m)=0$. Each level set of $V$ is a closed curve around the equilibrium, so the population goes round the same orbit forever.
+> is constant along every solution: $\dot V=\big(ap-\tfrac mH\big)(rH-pHP)+\big(p-\tfrac rP\big)(apHP-mP)=(apH-m)(r-pP)+(pP-r)(apH-m)=0$.
+>
+> **2.** Each level set of $V$ is a closed curve around the equilibrium, so the population goes round the same orbit forever.
 
 > [!example] Worked example 2: numbers for $r=1,\ p=0.02,\ a=0.5,\ m=0.5$
 > Equilibrium: $H^*=0.5/(0.5\times0.02)=50$, $P^*=1/0.02=50$. **Why the predator lags.** Predators increase whenever $H>H^*$, so they keep increasing as long as prey are plentiful. Their peak therefore comes when the prey, already in decline, fall back through $H^*$, not when prey are at their peak. Likewise prey increase whenever $P<P^*$, so their trough-to-peak run is timed by the predators' crash. Each species' turning points are set by the other crossing its isocline. That produces a quarter-period lag for small cycles. Small cycles: $T=2\pi/\sqrt{1\times0.5}=8.9$ time units; the large orbit started at $(30,30)$ has period $9.25$ (nonlinear cycles are a little slower), prey between 19.5 and 102.5 and predators between 26.4 and 84.6. The first **predator peak follows the prey peak by 1.7** time units, about a fifth of a period (a quarter for small cycles). Prey and predator densities run in a chase: prey rise, then predators rise, then prey fall, then predators fall.
@@ -123,8 +125,12 @@ $$\frac{dH}{dt}=rH\Big(1-\frac HK\Big)-pHP,\qquad \frac{dP}{dt}=apHP-mP$$
 
 $$H^*=\frac m{ap},\qquad P^*=\frac rp\Big(1-\frac{H^*}K\Big)\qquad\text{(positive only if }K>H^*=m/(ap)\text{)}.$$
 
-> [!derivation] Why the equilibrium is now stable
-> The Jacobian is $\begin{pmatrix}-rH^*/K&-pH^*\\apP^*&0\end{pmatrix}$: trace $=-rH^*/K<0$ and determinant $=ap^2H^*P^*>0$, so the equilibrium is **stable**; when $(\text{tr})^2<4\det$ it is a spiral (**damped oscillations**). The negative diagonal entry is the density dependence of the prey: it removes the neutrality by damping every cycle. For the numbers of Example 2 with $K=200$: $P^*=50(1-50/200)=37.5$, eigenvalues $-0.125\pm0.60\,i$, so the oscillation has period $10.5$ and its amplitude halves every $5.5$ time units (Fig. EE5.1C).
+> [!derivation] Derivation · Why the equilibrium is now stable
+> **1.** The Jacobian is $\begin{pmatrix}-rH^*/K&-pH^*\\apP^*&0\end{pmatrix}$: trace $=-rH^*/K<0$ and determinant $=ap^2H^*P^*>0$, so the equilibrium is **stable**; when $(\text{tr})^2<4\det$ it is a spiral (**damped oscillations**).
+>
+> **2.** The negative diagonal entry is the density dependence of the prey: it removes the neutrality by damping every cycle.
+>
+> **3.** For the numbers of Example 2 with $K=200$: $P^*=50(1-50/200)=37.5$, eigenvalues $-0.125\pm0.60\,i$, so the oscillation has period $10.5$ and its amplitude halves every $5.5$ time units (Fig. EE5.1C).
 
 > [!intuition] A leash on the prey
 > In the basic model nothing but predators holds the prey in check, so the prey can overshoot, and the predators with them. A carrying capacity pulls the prey back whenever they get too numerous, so each swing is smaller than the one before. The same logic as the logistic's relaxation to $K$ in [[EE03 Population Dynamics and Chaos]].
@@ -274,7 +280,7 @@ The classic experiments of Gause and Huffaker are *slide* content here, not pape
 9. **Anti-predator.** For each, say aposematic, crypsis, Batesian mimicry, Müllerian mimicry, catalepsis, or chemical defence: (a) a drone fly that looks like a honey bee; (b) two unpalatable *Heliconius* species with the same pattern; (c) a leaf-like mantis; (d) an opossum feigning death; (e) a bright yellow dragonfly. Why do toxins usually come with bright colours?
 10. **Exam-style.** "Real predator-prey systems show cycles. The Lotka-Volterra model also shows cycles, yet we do not believe the model. Explain." Outline an answer with the puzzle, one lab experiment and one reason from the natural story.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. (a) herbivory; (b) parasitoidism; (c) parasitism; (d) carnivory (a plant eating an animal); (e) cannibalism.
 > 2. $H^*=m/(ap)=0.4/(0.2\times0.01)=200$; $P^*=r/p=80$; $T=2\pi/\sqrt{rm}=2\pi/\sqrt{0.32}=11.1$. If $r$ doubles to 1.6: $P^*=160$ (double) and $H^*=200$ unchanged: the extra prey growth feeds more *predators*, not more prey.
 > 3. $r\to0.7$, $m\to0.5$: $H^*=0.5/0.002=250$ (up), $P^*=0.7/0.01=70$ (down). Killing both indiscriminately raises the prey (Volterra's principle): a pesticide that also kills the natural enemies can make the pest *more* abundant.

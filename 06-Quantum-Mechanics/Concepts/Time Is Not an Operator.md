@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, taught, src/lecture-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[PH2113_states_operators_notes.pdf#page=11|SO §9.3]].
 
+> [!definition] Definition
+> There is no self-adjoint $\hat T$ with $[\hat T,\hat H]=i\hbar$ if the spectrum of $\hat H$ is bounded below (Pauli).
+
 > [!intuition] In one picture
 > $x$, $p$ and $E$ describe the system at an instant; $t$ labels the instants themselves.
-
-> [!key] Definition
-> There is no self-adjoint $\hat T$ with $[\hat T,\hat H]=i\hbar$ if the spectrum of $\hat H$ is bounded below (Pauli).
 
 ## Argument
 If $[\hat H,\hat T]=-i\hbar$ then $[\hat H,e^{ia\hat T/\hbar}]=a\,e^{ia\hat T/\hbar}$, so $e^{ia\hat T/\hbar}|E\rangle$ has energy $E+a$ for **every** real $a$: the spectrum would be unbounded below. But the ring has $E_0=0$ and the box $E_1>0$.

@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Linear Operator
 
-A mathematical mapping acting on quantum states that satisfies linearity over linear combinations of states, associated with observable physical quantities such as position, momentum, and total energy.
+> [!result] Source note
+> A mathematical mapping acting on quantum states that satisfies linearity over linear combinations of states, associated with observable physical quantities such as position, momentum, and total energy.
 
 $$\hat{x} = x, \quad \hat{p} = -i\hbar \frac{d}{dx}, \quad \hat{H} = -\frac{\hbar^2}{2m}\frac{d^2}{dx^2} + V(x)$$
 

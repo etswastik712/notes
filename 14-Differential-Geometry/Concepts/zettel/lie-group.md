@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Lie Group
 
-A smooth manifold G endowed with a group structure such that the group multiplication and inversion maps are smooth.
+> [!result] Source note
+> A smooth manifold G endowed with a group structure such that the group multiplication and inversion maps are smooth.
 
 ## Links
 - used-in:: [[zettel/lie-algebra-of-a-lie-group]] — Every Lie group G determines an associated Lie algebra consisting of left-invariant vector fields

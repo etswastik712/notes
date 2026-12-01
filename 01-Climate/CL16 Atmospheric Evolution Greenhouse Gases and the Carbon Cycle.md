@@ -114,7 +114,8 @@ Molecular absorption in the infrared and beyond can happen only if the molecular
 > [!verify] Two numbers to check
 > L4 gives CH₄ as **1.7 ppmv** (today, p. 13) and L6 as **~1.9 ppm** (p. 15): both are the same quantity at different dates or roundings. The CO₂ "lifetime" of the slide is a *residence time before a molecule is taken up*; the **perturbation lifetime** of a pulse of CO₂ is not one exponential (the vault does not treat it; recalled, not read).
 
-**Water vapour** is a *feedback*, not a forcing: its amount is not set by human emissions but by temperature ("warmer air holds more water vapour"): higher surface temperature → more evaporation → more vapour → more greenhouse warming (L6 p. 6; [[Water-Vapour Feedback]], [[CL08 Greenhouse Models]]). Only a thousandth of a percent of Earth's water is vapour; its short life (~10 days) means it is constantly recycled. *Rate* 🔵: Clausius–Clapeyron with $L=2.5\times10^6$ J kg⁻¹: $e_s(288\ \text{K})=16.98$ hPa, $e_s(298\ \text{K})=31.91$ hPa, a factor $1.88$ per $10$ K, i.e. $d\ln e_s/dT=L/R_vT^2=6.3\,\%$ per K at $293$ K (a $1$ K step gives $6.5\,\%$; [[TH08 Gibbs Energy Equilibrium Constants and Phase Boundaries]] for the derivation).
+> [!definition] Definition
+> **Water vapour** is a *feedback*, not a forcing: its amount is not set by human emissions but by temperature ("warmer air holds more water vapour"): higher surface temperature → more evaporation → more vapour → more greenhouse warming (L6 p. 6; [[Water-Vapour Feedback]], [[CL08 Greenhouse Models]]). Only a thousandth of a percent of Earth's water is vapour; its short life (~10 days) means it is constantly recycled. *Rate* 🔵: Clausius–Clapeyron with $L=2.5\times10^6$ J kg⁻¹: $e_s(288\ \text{K})=16.98$ hPa, $e_s(298\ \text{K})=31.91$ hPa, a factor $1.88$ per $10$ K, i.e. $d\ln e_s/dT=L/R_vT^2=6.3\,\%$ per K at $293$ K (a $1$ K step gives $6.5\,\%$; [[TH08 Gibbs Energy Equilibrium Constants and Phase Boundaries]] for the derivation).
 
 **Lifetimes as decay** 🔵 (figure B): after $t=\tau$ a fraction $e^{-1}=0.368$ of a pulse remains, after $3\tau$ $0.050$, after $5\tau$ $0.0067$. For CH₄ ($\tau=12$ yr): $0.368$ after 12 yr, $0.050$ after 36 yr; for N₂O ($114$ yr): $0.368$ after $114$ yr; for water vapour ($10$ d) $0.050$ after $30$ days. This is why **cutting methane acts within decades**, cutting N₂O or CO₂ takes much longer, and why potency per molecule and lifetime must both enter a comparison (the lecture's "25–30×" and "273×" are *potencies*, global warming potentials, over a fixed horizon not given on the slides).
 
@@ -144,6 +145,17 @@ The **carbon cycle** recycles carbon between the Earth's interior, surface, ocea
 > - Too little CO₂ → colder, drier → slower weathering → volcanic CO₂ builds up → warmer.
 >
 > Each departure is pushed back, so over millions of years the CO₂ level settles where weathering removes exactly what volcanoes supply, at a temperature that keeps liquid water. This is how the faint young Sun was compensated ([[CL03 Radiation and Planetary Energy Balance]] §5) and how Snowball Earth ended ([[CL04 Feedback and Multiple Steady States]] §4: with ice everywhere, weathering stops while volcanoes continue). The thermostat **needs liquid water and rain**. That is the whole point of the Venus comparison below.
+
+> [!example] Worked example · Why a larger carbon reservoir can still lose carbon
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> Compare the atmosphere to an account with separate incoming and outgoing transfers. Its present size alone does not specify its next change.
+>
+> **1.** Let reservoir content be $C$, a constant input $F$, and removal $kC$. Conservation gives $\dot C=F-kC$ with $k$ in inverse time.
+>
+> **2.** At equilibrium $C_*=F/k$. Setting $C=C_*+u$ yields $\dot u=-ku$, so a positive displacement decays as $u(0)e^{-kt}$.
+>
+> **3.** Doubling both $F$ and $k$ keeps $C_*$ fixed but halves the relaxation time. This is a local linear reservoir illustration, not a fitted history of atmospheric carbon.
 
 ## 7. The Venus counter-example
 <span class="scope-taught">taught</span> *Neena L6 p. 17: [[Lecture6_Greenhouse gas regulation in the atmosphe_250828_152840 (1).pdf#page=17|p. 17]]*
@@ -176,7 +188,7 @@ The **carbon cycle** recycles carbon between the Earth's interior, surface, ocea
 7. **Cycle.** A reservoir holds its carbon 200 Myr. What fraction leaves per year? How many e-foldings is the history of oil formation compared with the human fossil-fuel era ($\sim200$ yr)?
 8. **Concept.** Why does water vapour amplify but not *start* warming, and why is the lecture's "human sinks: ?" an honest question?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $\bar v=3241,\ 1084,\ 869,\ 694$ m/s for H₂, H₂O, N₂, CO₂ at 1000 K; Earth threshold $1864$: loses H₂ only (He $2300$ too); Mars threshold $838$: loses H₂, He, H₂O, and marginally N₂; holds CO₂ ($694$). At $1500$ K CO₂ has $694\sqrt{1.5}=850$ m/s $>838$: marginally lost.
 > 2. $1-e^{-32/7}=0.9897$, $1-e^{-80/7}=0.999989$ (slide: 99 %, 99.999 %).
 > 3. $5\,\%$: $t=\tau\ln20=36.0$ yr; $1\,\%$: $\tau\ln100=55.3$ yr. N₂O after $100$ yr: $e^{-100/114}=0.416$.

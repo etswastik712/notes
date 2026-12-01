@@ -15,11 +15,11 @@ tags: [subject/chemistry, type/concept, taught, src/slides, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[chem pre-ms .pdf#page=113|slide 113]].
 
+> [!definition] Definition and key results
+> $\mathrm{RB{\equiv}NR'}$ trimerises to the borazine ring $(\mathrm{RBNR'})_3$; analogues of cyclobutadiene and cyclooctatetraene also occur.
+
 > [!intuition] In one picture
 > The B–N analogue of an alkyne, which does not survive as a monomer but cyclo-oligomerises.
-
-> [!key] Definition and key results
-> $\mathrm{RB{\equiv}NR'}$ trimerises to the borazine ring $(\mathrm{RBNR'})_3$; analogues of cyclobutadiene and cyclooctatetraene also occur.
 
 The trimer is the commonest outcome.
 

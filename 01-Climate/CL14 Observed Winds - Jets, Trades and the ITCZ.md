@@ -86,7 +86,8 @@ flowchart LR
 | **DJF mean** | only December–February data, averaged in time and longitude |
 | **JJA mean** | only June–August data, averaged in time and longitude |
 
-The **zonal mean** is $\overline u(\varphi,p)=\dfrac1{2\pi}\oint u\,\mathrm d\lambda$ (an average along a latitude circle), the **time mean** is an average over the chosen period; together they reduce $u(\lambda,\varphi,p,t)$ to a *latitude–pressure picture* $\overline u(\varphi,p)$ for each season.
+> [!definition] Definition
+> The **zonal mean** is $\overline u(\varphi,p)=\dfrac1{2\pi}\oint u\,\mathrm d\lambda$ (an average along a latitude circle), the **time mean** is an average over the chosen period; together they reduce $u(\lambda,\varphi,p,t)$ to a *latitude–pressure picture* $\overline u(\varphi,p)$ for each season.
 
 > [!example] Worked example: what averaging hides
 > Eight values of $u$ (m s⁻¹) around one latitude circle at 200 hPa: 14, −3, 22, 8, 31, 5, −2, 19. The zonal mean is $\overline u=11.75$ m s⁻¹. The strongest sample is 31 m s⁻¹ and the standard deviation is 11 m s⁻¹, so the "jet" of 31 is invisible in the mean. That is exactly the effect behind the numbers quoted by M&P: the **mean** subtropical jet is ~30 m s⁻¹, but local **instantaneous** maxima approach **50 m s⁻¹** because the jet wiggles in longitude and time and is smoothed out by the averaging.
@@ -298,7 +299,7 @@ Two big-picture messages: (1) the observed wind field is the *outcome* of the en
 9. **Longitude dependence.** List three reasons the jet is not equally strong at all longitudes, and one observational sign of each.
 10. **Two jets.** Distinguish the angular-momentum (subtropical) jet from the eddy-driven jet in latitude, mechanism and seasonal behaviour.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. Mean $=(18+5-4+27+33+12+0+21)/8=14.0$ m s⁻¹; the largest departure is $33-14=+19$ m s⁻¹ (also $-18$ at $-4$). The mean smooths longitude structure: the local maximum (33) is 2.4× the mean, just like the 50 vs 30 m s⁻¹ of M&P.
 > 2. $f=2\Omega\sin40^\circ=9.37\times10^{-5}$ s⁻¹; shear $=\dfrac{9.81}{9.37\times10^{-5}\times255}\cdot\dfrac{15}{2.5\times10^{6}}=2.46\times10^{-3}$ s⁻¹ $=2.5$ m s⁻¹ km⁻¹ ⇒ $u(10\ \mathrm{km})\approx25$ m s⁻¹.
 > 3. Jet speed $\propto|\partial T/\partial y|$, so the winter jet is 1.5× the summer one (30 vs 20 m s⁻¹ ✓). The same ratio 30/20 = 1.5 was used in worked example 2; the physical origin is the stronger winter pole–tropics contrast on slide 12.

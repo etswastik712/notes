@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Lux-Flood Acid-Base Concept
 
-An acid-base classification developed for non-protic, high-temperature molten oxide systems where an acid is an oxide-ion acceptor (acid anhydride) and a base is an oxide-ion donor (basic anhydride).
+> [!result] Source note
+> An acid-base classification developed for non-protic, high-temperature molten oxide systems where an acid is an oxide-ion acceptor (acid anhydride) and a base is an oxide-ion donor (basic anhydride).
 
 $$\text{MgO} + \text{CO}_2 \rightleftharpoons \text{MgCO}_3$$
 

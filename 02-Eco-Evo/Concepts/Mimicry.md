@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the two broad types, with the drone fly and *Heliconius* butterflies ([[05_01_Sep_2026_Predation.pdf#page=20|slide 20]])
 
+> [!definition] Definition
+> **Mimicry:** attempts by one species to resemble another. **Batesian:** the mimic sends the model's signals but lacks the attribute (e.g. unpalatability) that makes it unprofitable (drone fly mimicking a honey bee). **Müllerian:** two or more species share a similar warning signal and genuine defences (*Heliconius* butterflies), so a predator confusing them kills fewer of each.
+
 > [!intuition] In one picture
 > Look like something predators already avoid. In one form you bluff (Batesian); in the other you really are unpalatable and share the signal (Müllerian).
-
-> [!key] Definition
-> **Mimicry:** attempts by one species to resemble another. **Batesian:** the mimic sends the model's signals but lacks the attribute (e.g. unpalatability) that makes it unprofitable (drone fly mimicking a honey bee). **Müllerian:** two or more species share a similar warning signal and genuine defences (*Heliconius* butterflies), so a predator confusing them kills fewer of each.
 
 ## Batesian versus Müllerian, and frequency dependence
 **Batesian**: a palatable mimic resembles an unpalatable model (a drone fly mimicking a honey bee). **Müllerian**: several unpalatable species share a signal (*Heliconius* butterflies) and share the education cost ([[Aposematism]]). The signal's information to the predator is its reliability: the fraction $q$ of signal-bearers that are really distasteful.

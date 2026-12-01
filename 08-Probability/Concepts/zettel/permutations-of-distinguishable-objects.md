@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Permutations of Distinguishable Objects
 
-The total number of ordered arrangements or permutations of n distinct, distinguishable items is given by n factorial.
+> [!result] Source note
+> The total number of ordered arrangements or permutations of n distinct, distinguishable items is given by n factorial.
 
 $$n!$$
 

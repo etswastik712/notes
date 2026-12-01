@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Central Moment
 
-The expected value of the n-th power of the deviation of a random variable X from its mean E[X], for any n in N. It can be represented in terms of raw moments up to order n using the binomial expansion.
+> [!result] Source note
+> The expected value of the n-th power of the deviation of a random variable X from its mean E[X], for any n in N. It can be represented in terms of raw moments up to order n using the binomial expansion.
 
 $$E[(X - E[X])^n]$$
 

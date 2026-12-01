@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Discrete Order Step Property
 
-If a is strictly less than b in a Peano system, then the successor a + 1 is less than or equal to b, demonstrating the discrete nature of the order.
+> [!result] Source note
+> If a is strictly less than b in a Peano system, then the successor a + 1 is less than or equal to b, demonstrating the discrete nature of the order.
 
 $$a < b \implies a + 1 \leq b$$
 

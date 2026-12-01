@@ -20,14 +20,14 @@ tags: [subject/qm, type/practice, taught, extra/beyond, src/exam-paper, status/d
 ## Section 1: descriptive
 > [!question] D1 · $\psi=Nx(L-x)$ for $0<x<L$, else 0. (a) Normalise. (b) $\langle x\rangle$, $\langle x^2\rangle$. (c) $\langle p_x\rangle$, $\langle p_x^2\rangle$.
 
-> [!example]- Solution ([[QM03 States Operators and Measurement]], [[QM04 The Particle in a Box]])
+> [!solution]- Solution ([[QM03 States Operators and Measurement]], [[QM04 The Particle in a Box]])
 > (a) $\int_0^Lx^2(L-x)^2dx=L^5/30$ ⇒ $N=\sqrt{30/L^5}$.
 > (b) The density is symmetric about $L/2$, so $\langle x\rangle=L/2$; $\langle x^2\rangle=\tfrac27L^2$, hence $\Delta x=L/\sqrt{28}$.
 > (c) $\psi$ is real, so $\langle p\rangle=0$. $\langle p^2\rangle=-\hbar^2\int\psi\psi''=2\hbar^2N^2\int_0^Lx(L-x)dx=\mathbf{10\hbar^2/L^2}$ (just above the box ground state's $\pi^2\hbar^2/L^2=9.87\hbar^2/L^2$: the parabola is close to $\sin(\pi x/L)$).
 
 > [!question] D2 · $\rho_\nu(\nu,T)=\dfrac{8\pi\nu^2}{c^3}\dfrac{h\nu}{e^{h\nu/kT}-1}$. (a) Convert to $\rho(\lambda,T)$. (b) $\lambda_{max}$ for 5500 °C. (c) Photon energies at $\lambda_{max}$ and $\lambda_{max}/2$. (d) $\lambda_{max}$ for stars at 5000 °C and 6000 °C.
 
-> [!example]- Solution ([[QM01 From Waves to Probabilities]])
+> [!solution]- Solution ([[QM01 From Waves to Probabilities]])
 > (a) $\rho_\lambda d\lambda=\rho_\nu|d\nu|$ with $\nu=c/\lambda$, $|d\nu/d\lambda|=c/\lambda^2$: $\rho(\lambda,T)=\dfrac{8\pi hc}{\lambda^5}\dfrac1{e^{hc/\lambda kT}-1}$.
 > (b) $d\rho/d\lambda=0$ ⇒ $5(1-e^{-x})=x$ with $x=hc/\lambda kT$ ⇒ $x=4.965$: Wien's law $\lambda_{max}T=2.898\times10^{-3}$ m K. At 5773 K: **502 nm**.
 > (c) $hc/\lambda$: **2.47 eV** at $\lambda_{max}$, **4.94 eV** at $\lambda_{max}/2$.
@@ -35,7 +35,7 @@ tags: [subject/qm, type/practice, taught, extra/beyond, src/exam-paper, status/d
 
 > [!question] D3 (5) · Hydrogen absorbs a photon $n=1\to4$. Frequency? Electron speeds in $n=1$ and $n=4$? Possible emitted frequencies on the way back?
 
-> [!example]- Solution ([[QM12 The Hydrogen Atom]])
+> [!solution]- Solution ([[QM12 The Hydrogen Atom]])
 > $\Delta E=13.6(1-\tfrac1{16})=12.75$ eV ⇒ $\nu=$ **3.08 × 10¹⁵ Hz** (97.3 nm). Bohr speeds $v_n=\alpha c/n$: $v_1=$ **2.19 × 10⁶ m/s**, $v_4=$ **5.5 × 10⁵ m/s**. Downward routes give **six** lines:
 > | transition | frequency | wavelength |
 > |---|---|---|
@@ -48,23 +48,23 @@ tags: [subject/qm, type/practice, taught, extra/beyond, src/exam-paper, status/d
 
 > [!question] D4 (17) · (a) Photons from a 2000 °C blackbody fall on a material of work function 4 eV: which wavelengths eject photoelectrons? What changes at 2500 °C? (b) 248 nm UV on a work function of 2.3 eV: the fastest photoelectrons' kinetic energy and de Broglie wavelength.
 
-> [!example]- Solution ([[QM01 From Waves to Probabilities]])
+> [!solution]- Solution ([[QM01 From Waves to Probabilities]])
 > (a) Only photons with $h\nu>4$ eV, i.e. **λ < 310 nm**, whatever the source temperature. At 2500 °C **the range does not change**, because it is set by the work function alone. What changes is the *number* of such photons: the Wien tail at short λ grows steeply with $T$, so the photocurrent rises. The electrons' maximum energy stays fixed by the shortest wavelengths present.
 > (b) $hc/\lambda=5.00$ eV ⇒ $K_{max}=$ **2.70 eV**; $\lambda_{dB}=h/\sqrt{2mK}=$ **0.75 nm**.
 
 > [!question] D5 (19) · X-ray diffraction uses λ ~ 1 Å. If electrons or neutrons are used instead, is either relativistic?
 
-> [!example]- Solution
+> [!solution]- Solution
 > $p=h/\lambda$: electron $K=p^2/2m=$ **150 eV** ≪ 511 keV; neutron $K=$ **0.082 eV** ≪ 940 MeV. **Neither is relativistic** (the evaluator's comment: "Both are non relativistic").
 
 > [!question] D6 · (a) If $v_{ph}=E/p=\sqrt{g\lambda/2\pi}$, show $v_g=v_{ph}/2$. (b) For a relativistic particle, show the group velocity equals the particle velocity and $v_gv_{ph}=c^2$; so $v_{ph}>c$ for $m_0\neq0$. Is that a problem?
 
-> [!example]- Solution ([[QM01 From Waves to Probabilities]])
+> [!solution]- Solution ([[QM01 From Waves to Probabilities]])
 > (a) $v_{ph}=\omega/k=\sqrt{g/k}$ ⇒ $\omega=\sqrt{gk}$ ⇒ $v_g=d\omega/dk=\tfrac12\sqrt{g/k}=v_{ph}/2$ (deep-water waves).
 > (b) $v_g=dE/dp=pc^2/E=\gamma mvc^2/\gamma mc^2=v$. $v_{ph}=E/p=c^2/v$, so $v_gv_{ph}=c^2$ and $v_{ph}>c$. **No problem**: the phase of an infinite monochromatic wave carries no energy or information; signals travel with the envelope at $v_g=v<c$.
 
 ## Section 2: MCQs (2 marks each)
-> [!example]- Answers
+> [!solution]- Answers
 > 1. $\langle\phi_1|\phi_2\rangle=1+2+3\alpha=0$ ⇒ **α = −1 (c)** ✓.
 > 2. The time-independent SE expresses **conservation of total energy (a)** ✓.
 > 3. Free Gaussian packet: **Δp stays fixed, Δx grows without limit (d)**: momentum is conserved for a free particle, and the packet spreads ($\Delta x\propto t$ at late times). (Student's answer marked wrong.)

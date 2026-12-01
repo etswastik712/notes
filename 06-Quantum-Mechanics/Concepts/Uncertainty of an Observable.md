@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, taught, src/lecture-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[PH2113_states_operators_notes.pdf#page=8|SO §8]], [[PH2113_matrices_expectation_uncertainty.pdf#page=3|MX §7]].
 
+> [!definition] Definition
+> $(\Delta A)^2=\langle(A-\langle A\rangle)^2\rangle=\langle A^2\rangle-\langle A\rangle^2$. In an eigenstate $\Delta A=0$: definite value $\Leftrightarrow$ zero uncertainty.
+
 > [!intuition] In one picture
 > How widely the results scatter around the average.
-
-> [!key] Definition
-> $(\Delta A)^2=\langle(A-\langle A\rangle)^2\rangle=\langle A^2\rangle-\langle A\rangle^2$. In an eigenstate $\Delta A=0$: definite value $\Leftrightarrow$ zero uncertainty.
 
 ## Examples (recomputed)
 - Two equally likely eigenvalues $a_1,a_2$: $\Delta A=|a_2-a_1|/2$.

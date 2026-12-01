@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Tangent Vector of a Manifold
 
-A directional derivative derivation acting on smooth functions at a point of a manifold, or an equivalence class of curves passing through that point.
+> [!result] Source note
+> A directional derivative derivation acting on smooth functions at a point of a manifold, or an equivalence class of curves passing through that point.
 
 ## Links
 - used-in:: [[zettel/lie-algebra-homomorphism-of-infinitesimal-generators]] — Vector fields on a manifold are smooth sections of tangent vectors, upon which infinitesimal generators act

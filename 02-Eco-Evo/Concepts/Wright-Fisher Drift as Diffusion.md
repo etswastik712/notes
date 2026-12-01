@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, extra/beyond, src/own-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🔵 **Extra · beyond** ([[THX1 Diffusion Random Walks and the Heat Equation]] §7; the qualitative idea is in [[Genetic Drift and Inbreeding Depression]]).
 
+> [!definition] Definition and key results
+> $p'\sim\operatorname{Bin}(2N,p)/2N$: $\langle p'\rangle=p$, $\operatorname{Var}=p(1-p)/2N$. Diffusion limit $D(p)=p(1-p)/4N$ per generation. $\operatorname{Var}(p_t)=p_0(1-p_0)[1-(1-1/2N)^t]$; fixation probability $=p_0$ (martingale); time scale $\sim2N$–$4N$ generations.
+
 > [!intuition] In one picture
 > In a small population allele frequencies take a random walk, with bigger steps at intermediate frequency, and are absorbed at 0 and 1.
-
-> [!key] Definition and key results
-> $p'\sim\operatorname{Bin}(2N,p)/2N$: $\langle p'\rangle=p$, $\operatorname{Var}=p(1-p)/2N$. Diffusion limit $D(p)=p(1-p)/4N$ per generation. $\operatorname{Var}(p_t)=p_0(1-p_0)[1-(1-1/2N)^t]$; fixation probability $=p_0$ (martingale); time scale $\sim2N$–$4N$ generations.
 
 > [!pitfall] Pitfall
 > Drift acts on frequencies of neutral alleles; it does not drive adaptation, but it erases variation fastest in small populations.

@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the slide activities: core and buffer areas, corridors, halting cattle and forest harvesting, patrols; plus Hunter and Gibbs Ch. 11 (mandatory reading) ([[07_Conservation Biology.pdf#page=21|slide 21]])
 
+> [!definition] Definition
+> A **reserve** has a protected **core**, a **buffer** zone of regulated use, and **corridors** connecting habitat. Project Tiger site criteria: little disturbance, high prey and predator numbers, no drilling or mining or timber ventures, distribution across states.
+
 > [!intuition] In one picture
 > Protect the middle completely, soften the edge, and connect the patches so animals can move between them.
-
-> [!key] Definition
-> A **reserve** has a protected **core**, a **buffer** zone of regulated use, and **corridors** connecting habitat. Project Tiger site criteria: little disturbance, high prey and predator numbers, no drilling or mining or timber ventures, distribution across states.
 
 ## Principles and a worked example
 Diamond's (1975) six principles from island biogeography: larger is better; one large reserve beats several small of equal area (the SLOSS debate); small ones close together; clustered rather than in a line; connected by corridors; as circular as possible (least edge). Hunter and Gibbs (Ch. 11) add **minimum dynamic area** (large enough to hold patches of all disturbance stages), a buffered **landscape context** (matrix of seminatural land; boundaries are permeable), **connectivity** for four kinds of movement (daily, annual migration, dispersal, range shifts) and **management**: people management (visitors, exploitation, local goodwill), natural disturbances (fire, floods), water regimes, invasive exotics and overabundant natives. IUCN categories: Ia strict nature reserve, Ib wilderness area, II national park, III natural monument, IV habitat/species management area, V protected landscape, VI managed resource protected area.

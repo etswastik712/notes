@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Field Trip Coordinator Pre-Departure Verification
 
-A mandatory operational readiness checklist completed by trip coordinators prior to embarking. It enforces safety redundancy across transport mechanics, emergency medical logistics, participant subgroup assignments, and the retention of a dedicated logistical coordinator.
+> [!result] Source note
+> A mandatory operational readiness checklist completed by trip coordinators prior to embarking. It enforces safety redundancy across transport mechanics, emergency medical logistics, participant subgroup assignments, and the retention of a dedicated logistical coordinator.
 
 ## Links
 - needs:: [[zettel/participant-indemnity-and-health-self-certification]] — Coordinator logistics rely on confidential declarations of medical vulnerability and emergency contact details collected before departure

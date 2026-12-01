@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Lewis Acid
 
-An electron pair acceptor that can interact via incomplete octets, coordination to metal cations, valence rearrangements, valence shell expansions, or unoccupied antibonding molecular orbitals.
+> [!result] Source note
+> An electron pair acceptor that can interact via incomplete octets, coordination to metal cations, valence rearrangements, valence shell expansions, or unoccupied antibonding molecular orbitals.
 
 ## Links
 - contrasts-with:: [[zettel/lewis-base]] — Lewis acids accept an electron pair from Lewis bases, which act as the electron pair donors

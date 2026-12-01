@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Quantum Tunneling
 
-The quantum mechanical phenomenon where a particle penetrates and exits a finite potential barrier of potential energy greater than its own energy due to exponential decay rather than total reflection.
+> [!result] Source note
+> The quantum mechanical phenomenon where a particle penetrates and exits a finite potential barrier of potential energy greater than its own energy due to exponential decay rather than total reflection.
 
 $$\psi(x) \propto e^{-\alpha x}$$
 

@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Hydrogen Atom Radial Equation
 
-The ordinary differential equation governing the radial factor R(r) of the stationary hydrogen atom wavefunction, derived by substituting spherical harmonics into the 3D Schrödinger equation with Coulomb and centrifugal potential terms.
+> [!result] Source note
+> The ordinary differential equation governing the radial factor R(r) of the stationary hydrogen atom wavefunction, derived by substituting spherical harmonics into the 3D Schrödinger equation with Coulomb and centrifugal potential terms.
 
 $$\left[ -\frac{\hbar^2}{2m}\left(\frac{d^2}{dr^2} + \frac{2}{r}\frac{d}{dr}\right) + \frac{\hbar^2 l(l+1)}{2mr^2} - \frac{e^2}{4\pi\epsilon_0 r} - E \right] R(r) = 0$$
 

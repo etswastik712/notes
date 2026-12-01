@@ -28,6 +28,12 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 > - Compute the sign and size of short-distance colour interactions.
 > - Explain running, confinement and residual nuclear forces as different parts of the same hierarchy.
 
+> [!definition] Definition · Colour representation and resolution
+> A representation specifies how the components of a quark or gluon rotate when the colour basis changes. A resolution scale sets the size of the distances probed by a measurement.
+
+> [!model] Model · QCD field content
+> Use an SU(3) gauge field and Dirac quarks in its fundamental representation. Short-distance running assumes weak coupling and counts the flavours active at that scale.
+
 ## Colour algebra in the Lagrangian
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder §§16.5–17.6 and 19.3; Schwartz on QCD*
@@ -41,15 +47,24 @@ At short distance a nonrelativistic one-gluon exchange gives $V_R(r)=\alpha_s(T_
 
 ### Work out singlet colour without choosing red, green or blue axes
 
-For generators in the fundamental normalisation, add $T^0=I/\sqrt{2N}$ to form an orthonormal basis of all $N\times N$ Hermitian matrices under $2\operatorname{tr}(T^AT^B)$. Completeness then gives $\sum_A(T^A)_{ij}(T^A)_{kl}=\delta_{il}\delta_{jk}/2$. Subtract the identity term to get
-$$
-\sum_a(T^a)_{ij}(T^a)_{kl}
-=\tfrac12(\delta_{il}\delta_{jk}-\delta_{ij}\delta_{kl}/N).
-$$
-The two terms show how a colour amplitude rearranges neighbouring labels and how the traceless projection removes the unwanted singlet generator. Individual components depend on the chosen basis. The Casimir or a sum over physical colour factors is invariant.
+> [!derivation] Derivation
+> **1.** For generators in the fundamental normalisation, add $T^0=I/\sqrt{2N}$ to form an orthonormal basis of all $N\times N$ Hermitian matrices under $2\operatorname{tr}(T^AT^B)$. Completeness then gives $\sum_A(T^A)_{ij}(T^A)_{kl}=\delta_{il}\delta_{jk}/2$. Subtract the identity term to get
+> $$
+> \sum_a(T^a)_{ij}(T^a)_{kl}
+> =\tfrac12(\delta_{il}\delta_{jk}-\delta_{ij}\delta_{kl}/N).
+> $$
+> The two terms show how a colour amplitude rearranges neighbouring labels and how the traceless projection removes the unwanted singlet generator. Individual components depend on the chosen basis.
+>
+> **2.** The Casimir or a sum over physical colour factors is invariant.
 
-> [!derivation] Compute the diquark channel as another check
-> Acting on a tensor of two fundamental indices, the identity gives $T_1\cdot T_2=(\mathsf P-I/N)/2$, with $\mathsf P$ the interchange of the indices. In SU(3), the antisymmetric $\bar3$ has $\mathsf P=-1$ and eigenvalue $-2/3$. The symmetric $6$ has $\mathsf P=+1$ and eigenvalue $+1/3$. This fixes the one-gluon-exchange sign in each channel. It does not turn an isolated coloured diquark into a free observed particle.
+> [!derivation] Derivation · Compute the diquark channel as another check
+> **1.** Acting on a tensor of two fundamental indices, the identity gives $T_1\cdot T_2=(\mathsf P-I/N)/2$, with $\mathsf P$ the interchange of the indices. In SU(3), the antisymmetric $\bar3$ has $\mathsf P=-1$ and eigenvalue $-2/3$.
+>
+> **2.** The symmetric $6$ has $\mathsf P=+1$ and eigenvalue $+1/3$.
+>
+> **3.** This fixes the one-gluon-exchange sign in each channel.
+>
+> **4.** It does not turn an isolated coloured diquark into a free observed particle.
 
 > [!intuition] A colour singlet carries no uncompensated generator
 > Represent a colour-neutral quark–antiquark state by the identity matrix divided by $\sqrt N$. Conjugating it by any colour rotation changes nothing. Multiplying it by the total generator produces the commutator with the identity, which is zero.
@@ -71,20 +86,38 @@ for a fixed active-flavour count and at scales safely larger than $\Lambda$. Mat
 
 <span class="scope-extra-book">extra · book</span> *QFT II · background-field method, Peskin–Schroeder §§16.6–16.7*
 
-Why do gauge fields and quarks contribute with different signs, and where does $11$ come from? Measure the energy of a slowly varying test colour field. Rescale the potential to absorb $g$ into the connection, choose a generator $H$ with $\mathrm{tr}_{F}H^2=1/2$, and take the background field strength to be $BH$ in the $12$ plane. Its classical Euclidean action density is $B^2/(2g^2)$. A fluctuation in an eigenstate of $H$ behaves in this background like a field of Abelian charge $q$, the eigenvalue. A quantum correction proportional to $B^2$ thus measures the change in $1/g^2$.
-
-1. **Orbital motion.** In a gauge with potential proportional to $Bx_1$ along direction 2, a Fourier mode of momentum $p_2$ sees $-\partial_1^2+(p_2-qBx_1)^2$. This is a displaced oscillator with eigenvalues $(2n+1)|qB|$. The allowed oscillator centres occupy the sample with degeneracy per area $|qB|/(2\pi)$, since adjacent allowed $p_2$ differ by $2\pi/L_2$. Summing $e^{-s(2n+1)|qB|}$ as a geometric series gives $1/[2\sinh(s|qB|)]$. The two remaining free directions have a Gaussian integral $1/(4\pi s)$. The heat trace per volume is therefore $(4\pi s)^{-2}x/\sinh x$, where $x=sqB$. Its small-$s$ expansion starts at $1-x^2/6$ inside the free prefactor.
-2. **Spin and ghosts.** The quadratic vector operator in background Feynman gauge has its covariant Laplacian plus the spin term proportional to $2i q F_{\mu\nu}$. For this field only the $12$ block mixes. Diagonalising its two circular polarisations gives opposite shifts $\pm2qB$ and two unshifted components. The spin trace is $2+2\cosh 2x$. The vector Gaussian contributes half a trace-log, and a complex scalar ghost subtracts one. Their combined spin weight is $(2+2\cosh 2x)/2-1=\cosh 2x$. For a Dirac fermion, squaring the Dirac operator produces shifts $\pm qB$, each twice, from its spin commutator. The fermion determinant gives the opposite sign and squaring gives a factor one-half. Its weight is $-2\cosh x$.
-3. **Extract the vacuum polarisation.** Multiply by the orbital factor. In the gauge sector the quadratic coefficient is $2-1/6=11/6$. Per Dirac fermion it is $-2(1/2-1/6)=-2/3$. Sum $q^2$ over the modes: by definition $\mathrm{tr}_{\rm adj}H^2=C_A$ and $\mathrm{tr}_F H^2=T_F$. Set $b=11C_A/6-2T_Fn_f/3$. Using $\log K=-\int ds\,e^{-sK}/s$ up to a field-independent constant, the short-distance contribution to the effective Lagrangian is $-b B^2\ln(\Lambda_{\rm UV}^2/\mu^2)/(16\pi^2)$. Here the trace prefactor $s^{-2}$ cancelled $s^2$ from $x^2$, leaving the logarithmic integral $ds/s$. Compare with $B^2/(2g^2)$ and differentiate at fixed bare coupling: $d(1/g^2)/d\ln\mu=4b/(16\pi^2)$. Since the left side equals $-2g^{-3}dg/d\ln\mu$, the usual coefficient is $\beta_0=2b$.
+> [!proposition] Proposition · One-loop running of the strong coupling
+> At weak coupling the gauge and Dirac-quark fluctuations contribute respectively positive and negative terms to the first QCD beta coefficient in the convention used here.
 
 > [!intuition] Count spin response as well as orbital response
 > A charged scalar's orbital factor alone decreases at order $B^2$. The spin-one field's magnetic response is large enough to reverse it, even after redundant gauge modes are removed. Counting eight gluons and a number of quarks without their spin and charge weights could never give the running coefficient.
+
+> [!derivation]+ Derivation · One-loop running of the strong coupling
+>
+> **1. Choose a field whose energy measures the coupling.**
+>
+> Why do gauge fields and quarks contribute with different signs, and where does $11$ come from? Measure the energy of a slowly varying test colour field. Rescale the potential to absorb $g$ into the connection, choose a generator $H$ with $\mathrm{tr}_{F}H^2=1/2$, and take the background field strength to be $BH$ in the $12$ plane. Its classical Euclidean action density is $B^2/(2g^2)$. A fluctuation in an eigenstate of $H$ behaves in this background like a field of Abelian charge $q$, the eigenvalue. A quantum correction proportional to $B^2$ thus measures the change in $1/g^2$.
+>
+> **2. Count the orbital modes.**
+>
+> In a gauge with potential proportional to $Bx_1$ along direction 2, a Fourier mode of momentum $p_2$ sees $-\partial_1^2+(p_2-qBx_1)^2$. This is a displaced oscillator with eigenvalues $(2n+1)|qB|$. The allowed oscillator centres occupy the sample with degeneracy per area $|qB|/(2\pi)$, since adjacent allowed $p_2$ differ by $2\pi/L_2$. Summing $e^{-s(2n+1)|qB|}$ as a geometric series gives $1/[2\sinh(s|qB|)]$. The two remaining free directions have a Gaussian integral $1/(4\pi s)$. The heat trace per volume is therefore $(4\pi s)^{-2}x/\sinh x$, where $x=sqB$. Its small-$s$ expansion starts at $1-x^2/6$ inside the free prefactor.
+>
+> **3. Include vector, fermion and ghost weights.**
+>
+> The quadratic vector operator in background Feynman gauge has its covariant Laplacian plus the spin term proportional to $2i q F_{\mu\nu}$. For this field only the $12$ block mixes. Diagonalising its two circular polarisations gives opposite shifts $\pm2qB$ and two unshifted components. The spin trace is $2+2\cosh 2x$. The vector Gaussian contributes half a trace-log, and a complex scalar ghost subtracts one. Their combined spin weight is $(2+2\cosh 2x)/2-1=\cosh 2x$. For a Dirac fermion, squaring the Dirac operator produces shifts $\pm qB$, each twice, from its spin commutator. The fermion determinant gives the opposite sign and squaring gives a factor one-half. Its weight is $-2\cosh x$.
+>
+> **4. Read the logarithm as a change in the coupling.**
+>
+> Multiply by the orbital factor. In the gauge sector the quadratic coefficient is $2-1/6=11/6$. Per Dirac fermion it is $-2(1/2-1/6)=-2/3$. Sum $q^2$ over the modes: by definition $\mathrm{tr}_{\rm adj}H^2=C_A$ and $\mathrm{tr}_F H^2=T_F$. Set $b=11C_A/6-2T_Fn_f/3$. Using $\log K=-\int ds\,e^{-sK}/s$ up to a field-independent constant, the short-distance contribution to the effective Lagrangian is $-b B^2\ln(\Lambda_{\rm UV}^2/\mu^2)/(16\pi^2)$. Here the trace prefactor $s^{-2}$ cancelled $s^2$ from $x^2$, leaving the logarithmic integral $ds/s$. Compare with $B^2/(2g^2)$ and differentiate at fixed bare coupling: $d(1/g^2)/d\ln\mu=4b/(16\pi^2)$. Since the left side equals $-2g^{-3}dg/d\ln\mu$, the usual coefficient is $\beta_0=2b$.
 
 Only the ultraviolet, small-$s$ coefficient was used. Long-time behaviour of a constant chromomagnetic background, including its instability, is outside this running-coupling measurement. $n_f$ counts flavours light compared with the scale being probed.
 
 ### Match the running coupling through a change of description
 
-Far below a heavy-quark mass, virtual effects of that quark can be absorbed into the parameters of a lower-flavour theory and higher-dimensional interactions. Far above its threshold, treat it as active in the running. At leading order pick a matching scale near the quark mass and choose the two different values of $\Lambda_{n_f}$ so $\alpha_s$ agrees across it. Keeping one $\Lambda$ with different $\beta_0$ values would make the piecewise formula jump at the same scale.
+> [!derivation] Derivation
+> **1.** Far below a heavy-quark mass, virtual effects of that quark can be absorbed into the parameters of a lower-flavour theory and higher-dimensional interactions. Far above its threshold, treat it as active in the running.
+>
+> **2.** At leading order pick a matching scale near the quark mass and choose the two different values of $\Lambda_{n_f}$ so $\alpha_s$ agrees across it. Keeping one $\Lambda$ with different $\beta_0$ values would make the piecewise formula jump at the same scale.
 
 > [!example] A leading-order matching exercise · 🔵 Extra beyond
 > Suppose $\alpha_s(5\,\mathrm{GeV})=0.22$. For an illustrative four-flavour side, $\beta_0=25/3$, so $\Lambda_4=5\exp[-2\pi/(\beta_0\,0.22)]\simeq0.162\,\mathrm{GeV}$. The five-flavour side has $\beta_0=23/3$ and $\Lambda_5\simeq0.120\,\mathrm{GeV}$. Both describe the same input at the matching point. Their different slopes express different degrees of freedom. These are toy leading-order scales, not fitted QCD parameters.
@@ -164,7 +197,7 @@ flowchart LR
 1. What is $\beta_0$ for SU(3) with three active flavours?
 2. What colour factor is used for the short-distance octet quark–antiquark potential?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $11-2=9$.
 > 2. $T_1\cdot T_2=+1/6$, which gives repulsion in this channel.
 
@@ -174,7 +207,7 @@ flowchart LR
 
 Use the chapter's illustrative five-flavour running expression and estimate $\alpha_s$ at $10$ and $100$ GeV. Separately compute the ratio of the singlet and octet short-distance potentials at a common $r$. Explain which comparison is perturbatively controlled.
 
-> [!derivation]- Worked solution
+> [!solution]- Worked solution
 > 1. Use $\beta_0=23/3$ and $\Lambda=0.20$ GeV. The logs are $2\ln(50)$ and $2\ln(500)$. The coupling falls from about $0.2095$ to about $0.1319$. Squared-amplitude effects can magnify this change, but the actual power of $g_s$ depends on the process.
 > 2. In the potential ratio the common $\alpha_s/r$ cancels. Singlet to octet is $(-4/3)/(1/6)=-8$. The negative ratio compares attraction to repulsion under the same short-distance calculation. It is not a statement about free octet bound-state energies.
 > 3. Run the scale down near $\Lambda$ and the loop expansion fails even though the group theory remains exact. The loss of perturbative control concerns the use of the exchange approximation for a long-distance physical system, not the validity of the representation decomposition.

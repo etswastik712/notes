@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, taught, extra/beyond, src/lecture-notes, status
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** implicit in [[Tutorial2.pdf#page=1|Tutorial II eq. 4]]. · 🔵 **extra · beyond:** the name and the norm calculation.
 
+> [!definition] Definition
+> $\hat N=\hat a_+\hat a_-$, $\hat N\psi_n=n\psi_n$, $\hat H=\hbar\omega(\hat N+\tfrac12)$. $\|\hat a_+\psi_n\|^2=n+1$, $\|\hat a_-\psi_n\|^2=n$.
+
 > [!intuition] In one picture
 > It simply counts the rung.
-
-> [!key] Definition
-> $\hat N=\hat a_+\hat a_-$, $\hat N\psi_n=n\psi_n$, $\hat H=\hbar\omega(\hat N+\tfrac12)$. $\|\hat a_+\psi_n\|^2=n+1$, $\|\hat a_-\psi_n\|^2=n$.
 
 ## Use
 Moments follow from $\hat x^2=\frac\hbar{2m\omega}(\hat a_+^2+\hat a_-^2+\hat a_+\hat a_-+\hat a_-\hat a_+)$: only the last two have diagonal elements, $n+(n+1)$, so $\langle x^2\rangle=(n+\tfrac12)\hbar/m\omega$. $\hat a_-\hat a_+=\hat N+1$.

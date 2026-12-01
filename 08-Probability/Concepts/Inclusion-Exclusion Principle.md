@@ -15,11 +15,11 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[ilovepdf_merged-1.pdf#page=8|class notes 12 Aug]], [[Practice problems 14th August 2026.pdf#page=1|sheet 14 Aug, problems 1–2]].
 
+> [!definition] Definition
+> $P\Big(\bigcup_{i=1}^nE_i\Big)=\sum_iP(E_i)-\sum_{i<j}P(E_i\cap E_j)+\sum_{i<j<k}P(E_i\cap E_j\cap E_k)-\dots+(-1)^{n-1}P\Big(\bigcap_iE_i\Big).$
+
 > [!intuition] In one picture
 > Add the events, subtract the pairwise overlaps you counted twice, add back the triple overlaps, and so on.
-
-> [!key] Definition
-> $P\Big(\bigcup_{i=1}^nE_i\Big)=\sum_iP(E_i)-\sum_{i<j}P(E_i\cap E_j)+\sum_{i<j<k}P(E_i\cap E_j\cap E_k)-\dots+(-1)^{n-1}P\Big(\bigcap_iE_i\Big).$
 
 ## Counting proof
 A sample point in exactly $r\ge1$ events is counted $\binom r1-\binom r2+\dots+(-1)^{r-1}\binom rr=1-(1-1)^r=1$ time on the right; a point in none is counted 0 times. So both sides agree point by point.

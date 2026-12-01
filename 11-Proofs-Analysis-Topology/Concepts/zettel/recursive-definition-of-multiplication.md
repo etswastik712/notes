@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Recursive Definition of Multiplication
 
-A binary operation on a Peano system defined recursively by fixing the product with 1 to be the element itself, and the product with a successor as the original product plus the multiplicand.
+> [!result] Source note
+> A binary operation on a Peano system defined recursively by fixing the product with 1 to be the element itself, and the product with a successor as the original product plus the multiplicand.
 
 $$n \cdot 1 := n$$
 

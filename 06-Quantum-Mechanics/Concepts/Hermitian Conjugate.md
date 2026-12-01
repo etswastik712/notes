@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, taught, extra/beyond, src/lecture-notes, src/ow
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught (as the identity $\int f^*\hat a_+g=\int(\hat a_-f)^*g$):** [[Harmonic_oscillator.pdf#page=9|lecture p.9]]. · 🔵 **extra · beyond:** the general definition and rules.
 
+> [!definition] Definition
+> $\langle\phi|\hat A\psi\rangle=\langle\hat A^\dagger\phi|\psi\rangle$ for all $\phi,\psi$. For matrices $(A^\dagger)_{mn}=A_{nm}^*$. $\hat A$ is **Hermitian** if $\hat A^\dagger=\hat A$.
+
 > [!intuition] In one picture
 > For matrices: transpose and conjugate. For operators: the thing that can be moved to the other side of a bracket at the cost of a dagger.
-
-> [!key] Definition
-> $\langle\phi|\hat A\psi\rangle=\langle\hat A^\dagger\phi|\psi\rangle$ for all $\phi,\psi$. For matrices $(A^\dagger)_{mn}=A_{nm}^*$. $\hat A$ is **Hermitian** if $\hat A^\dagger=\hat A$.
 
 ## Rules
 $(\hat A\hat B)^\dagger=\hat B^\dagger\hat A^\dagger$, $(c\hat A)^\dagger=c^*\hat A^\dagger$, $(\hat A^\dagger)^\dagger=\hat A$. A commutator of Hermitian operators is **anti-Hermitian**: $[\hat A,\hat B]^\dagger=[\hat B,\hat A]=-[\hat A,\hat B]$, so $i[\hat A,\hat B]$ is Hermitian (consistent with $[\hat x,\hat p]=i\hbar$).

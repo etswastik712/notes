@@ -15,11 +15,11 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[ilovepdf_merged-1.pdf#page=20|class notes 20 Aug]], [[Practice problems 28th August and following weekend.pdf#page=1|sheet 28 Aug, problem 4]].
 
+> [!definition] Definition
+> Urn with $w$ white, $b$ black; $n$ drawn without replacement; $X$ = whites: $P[X=k]=\dfrac{\binom wk\binom b{n-k}}{\binom{w+b}n}$, $E[X]=\dfrac{nw}{w+b}$.
+
 > [!intuition] In one picture
 > The binomial's cousin when you sample without putting back: dependent draws, same mean.
-
-> [!key] Definition
-> Urn with $w$ white, $b$ black; $n$ drawn without replacement; $X$ = whites: $P[X=k]=\dfrac{\binom wk\binom b{n-k}}{\binom{w+b}n}$, $E[X]=\dfrac{nw}{w+b}$.
 
 ## Mean
 $X=\sum_{i=1}^n\mathbf 1\{\text{draw }i\text{ white}\}$, and by [[Exchangeability]] each draw is white with probability $\frac w{w+b}$, so $E[X]=\frac{nw}{w+b}$.

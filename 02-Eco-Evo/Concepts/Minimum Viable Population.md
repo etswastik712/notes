@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the definition on the slide ([[07_Conservation Biology.pdf#page=15|slide 15]])
 
+> [!definition] Definition
+> **Minimum viable population (MVP):** the minimum population size that will ensure, at some acceptable level of risk, that the population will persist for a specified time. The conventional wording (Shaffer 1981) is a 99 % chance of persistence for 1,000 years.
+
 > [!intuition] In one picture
 > How many animals are enough? Enough that, accounting for bad luck, the population has an acceptable chance of lasting for a stated time.
-
-> [!key] Definition
-> **Minimum viable population (MVP):** the minimum population size that will ensure, at some acceptable level of risk, that the population will persist for a specified time. The conventional wording (Shaffer 1981) is a 99 % chance of persistence for 1,000 years.
 
 ## From extinction times to a number
 MVP is relative to a *risk level* and a *time horizon*. Shaffer's (1981) convention: 99 % chance of persistence for 1,000 years; other studies use 95 % over 100 years. A population-viability analysis combines the three stochasticities, the Allee threshold and the effect of age or stage structure ([[Sensitivity and Elasticity of Growth Rate]]), then reads the smallest $N$ that meets the target.

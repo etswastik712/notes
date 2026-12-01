@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, extra/book, src/slides, src/paper,
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the slide: fitting many models of varying lags and complexity finds all behaviours; overly simple models bias toward stability ([[04_PopDyn_Chaos_18Aug_2026.pdf#page=34|slide 34]])  ·  🟡 **extra · book:** Turchin and Taylor (1992), *Ecology* 73: 289-305; Ch. 7 of Turchin's book
 
+> [!definition] Definition
+> Hassell et al. fitted a single-lag model of fixed form. Turchin and Taylor (1992) fitted many models differing in the number of time lags and in complexity, and found damping, cycles *and* chaos. Their conclusion: 'use of overly simple models for reconstructing endogenous dynamics from data may be biased in favor of finding stability.'
+
 > [!intuition] In one picture
 > Look at a 3-D object only through its shadow and you may think it is simple. Fitting a one-lag model to a time series can make rich dynamics look like simple damping.
-
-> [!key] Definition
-> Hassell et al. fitted a single-lag model of fixed form. Turchin and Taylor (1992) fitted many models differing in the number of time lags and in complexity, and found damping, cycles *and* chaos. Their conclusion: 'use of overly simple models for reconstructing endogenous dynamics from data may be biased in favor of finding stability.'
 
 ## The method and what it found
 Turchin and Taylor (1992) model the yearly change $R_t=\ln(N_t/N_{t-1})$ as a flexible polynomial **response surface** in the lagged densities $N_{t-1},N_{t-2}$ (**response-surface methodology**, with a Box-Cox-like transform to handle skewed counts), then classify the fitted dynamics by its dominant eigenvalue and Lyapunov exponent (exponential or oscillatory damping, limit cycle, quasiperiodicity, chaos), and test the periodic cases against the **autocorrelation function**. Series of at least 18 years, 14 insect and 22 vertebrate populations. Insects: 1 unregulated, 3 exponentially stable, 6 damped oscillations, 1 limit cycle, 2 quasiperiodic, 1 chaos; vertebrates similar, no chaos. Hassell et al. (one lag, fixed form): 22 of 24 monotone.

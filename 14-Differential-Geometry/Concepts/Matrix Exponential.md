@@ -16,11 +16,11 @@ tags: [subject/diff-geometry, type/concept, taught, extra/book, src/lecture-note
 > 🟢 **taught:** slide DG26 via [[mt3184-differential-geometry-and-lie-groups/2026-10-24-october-19-24|Oct 19–24 note]].
 > 🟡 **extra · book:** [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=535|Lee Prop. 20.2, p. 517]].
 
+> [!definition] Definition
+> $e^A=\sum_kA^k/k!$ converges (M-test, $\|A^k/k!\|\le\|A\|^k/k!$) to an invertible matrix; $t\mapsto e^{tA}$ is the one-parameter subgroup of $GL(n,\mathbb R)$ with velocity $A$; $\exp A=e^A$ on $GL(n)$ and its subgroups; $\det e^A=e^{\operatorname{tr}A}$.
+
 > [!intuition] In one picture
 > The power series of $e^x$ with a matrix plugged in; it solves $\dot X=XA$.
-
-> [!key] Definition
-> $e^A=\sum_kA^k/k!$ converges (M-test, $\|A^k/k!\|\le\|A\|^k/k!$) to an invertible matrix; $t\mapsto e^{tA}$ is the one-parameter subgroup of $GL(n,\mathbb R)$ with velocity $A$; $\exp A=e^A$ on $GL(n)$ and its subgroups; $\det e^A=e^{\operatorname{tr}A}$.
 
 $e^{tJ}=R(t)$ for $J=\begin{pmatrix}0&-1\\1&0\end{pmatrix}$; nilpotent $A$: $e^{tA}=I+tA$. $SO(3)$: $e^{\hat\omega}=I+\tfrac{\sin|\omega|}{|\omega|}\hat\omega+\tfrac{1-\cos|\omega|}{|\omega|^2}\hat\omega^2$ (checked); $SU(2)$: $\cos\tfrac{|\omega|}2I-i\sin\tfrac{|\omega|}2\hat\omega\!\cdot\!\sigma$. Linear ODE solutions in [[PA14 ODE Existence Uniqueness and Smooth Dependence]].
 

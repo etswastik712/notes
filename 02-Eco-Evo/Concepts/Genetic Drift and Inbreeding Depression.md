@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, extra/beyond, src/slides, status/d
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the slide's one line: genetic drift leading to inbreeding depression and loss of heterozygosity ([[07_Conservation Biology.pdf#page=15|slide 15]])  ·  🔵 **extra · beyond:** the heterozygosity decay formula
 
+> [!definition] Definition
+> **Genetic drift:** random change of allele frequencies, strongest in small populations. Expected heterozygosity decays as $H_t=H_0\big(1-\tfrac{1}{2N_e}\big)^t$ for effective size $N_e$. **Inbreeding depression:** reduced fitness caused by mating among relatives (expression of deleterious recessives).
+
 > [!intuition] In one picture
 > In a small population allele frequencies wander by chance, rare variants vanish, and relatives mate; harmful recessives then show up more often.
-
-> [!key] Definition
-> **Genetic drift:** random change of allele frequencies, strongest in small populations. Expected heterozygosity decays as $H_t=H_0\big(1-\tfrac{1}{2N_e}\big)^t$ for effective size $N_e$. **Inbreeding depression:** reduced fitness caused by mating among relatives (expression of deleterious recessives).
 
 ## Drift in numbers
 With $2N_e$ gene copies sampled each generation, the expected heterozygosity declines by $1/2N_e$: $H_t=H_0(1-1/2N_e)^t$; the inbreeding coefficient is $F_t=1-H_t/H_0$. Half of the variation is lost after $t_{1/2}=\ln2/(-\ln(1-1/2N_e))\approx1.39N_e$ generations.

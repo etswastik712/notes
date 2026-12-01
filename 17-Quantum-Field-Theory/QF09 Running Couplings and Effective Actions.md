@@ -29,6 +29,12 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 > - Match a heavy mediator to a local operator.
 > - Distinguish the connected generator, 1PI effective action and Wilsonian action.
 
+> [!definition] Definition · Running and matching
+> Running changes the scale used to report a parameter within one effective description. Matching fixes parameters across two descriptions by requiring agreement for common low-energy measurements.
+
+> [!assumption] Assumption · Scale hierarchy
+> Expanding a heavy propagator in local operators assumes that the external invariant momenta are small compared with the heavy mass scale.
+
 ## Bare parameters give a scale equation
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder chs. 11–13, 18; Schwartz on RG and EFT*
@@ -55,10 +61,17 @@ In $d=4-\epsilon$, the scalar one-loop flow adds $-\epsilon\lambda$. Its nontriv
 
 ### Compute how two perturbations compete
 
-For a Gaussian scalar in four dimensions $[\phi]=1$. A mass-squared term has $y=4-2=2$, a quartic is marginal at the classical level, and $\phi^6$ has $y=-2$. Under a coarse-graining step $x\to b x$, dimensionless coefficients in the linearised flow multiply by $b^y$. A mass defect therefore grows by $4$ for $b=2$, while a small sextic coupling shrinks to $1/4$ of its previous value. The identification depends on the fixed point and definitions, because interacting fixed points include anomalous dimensions.
+> [!derivation] Derivation
+> **1.** For a Gaussian scalar in four dimensions $[\phi]=1$. A mass-squared term has $y=4-2=2$, a quartic is marginal at the classical level, and $\phi^6$ has $y=-2$. Under a coarse-graining step $x\to b x$, dimensionless coefficients in the linearised flow multiply by $b^y$. A mass defect therefore grows by $4$ for $b=2$, while a small sextic coupling shrinks to $1/4$ of its previous value.
+>
+> **2.** The identification depends on the fixed point and definitions, because interacting fixed points include anomalous dimensions.
 
-> [!derivation] Check the two fixed points in $4-\epsilon$
-> Write $\beta=-\epsilon\lambda+A\lambda^2$ with $A=3/(16\pi^2)$. At $\lambda=0$ the slope is $-\epsilon$. At $\lambda_\star=\epsilon/A$ it is $+\epsilon$. Solve $d(\delta\lambda)/d\ln\mu=\beta'(\lambda_\star)\delta\lambda$ to get $(\mu/\mu_0)^{\beta'}$. As $\mu$ decreases, positive slope attracts in this coupling direction. Other perturbations, especially the mass direction, may still be relevant and must be tuned. RG stability refers to flow direction and to a particular perturbation.
+> [!derivation] Derivation · Check the two fixed points in $4-\epsilon$
+> **1.** Write $\beta=-\epsilon\lambda+A\lambda^2$ with $A=3/(16\pi^2)$. At $\lambda=0$ the slope is $-\epsilon$.
+>
+> **2.** At $\lambda_\star=\epsilon/A$ it is $+\epsilon$. Solve $d(\delta\lambda)/d\ln\mu=\beta'(\lambda_\star)\delta\lambda$ to get $(\mu/\mu_0)^{\beta'}$.
+>
+> **3.** As $\mu$ decreases, positive slope attracts in this coupling direction. Other perturbations, especially the mass direction, may still be relevant and must be tuned. RG stability refers to flow direction and to a particular perturbation.
 
 > [!pitfall] Two sign conventions are used in the same discussion
 > $\mu$ increases toward shorter distances, while $b$ increases toward longer distances. If a deviation grows with $b$, it shrinks as $\mu$ increases. Before deciding whether a fixed point attracts, specify the direction along which you integrate.
@@ -92,12 +105,25 @@ The operator product expansion writes a short-distance product as $\mathcal O_A(
 
 ### Derive a one-loop effective potential for a constant background
 
-Start with a real scalar and classical potential $V_0(\phi)=m^2\phi^2/2+\lambda\phi^4/4!$. Write $\phi=\varphi+\eta$ where $\varphi$ is constant. The quadratic fluctuation operator has effective mass $M^2(\varphi)=m^2+\lambda\varphi^2/2$. In the stable regime $M^2>0$, the one-loop contribution per volume is $\frac12\int d^d k/(2\pi)^d\ln[k^2+M^2(\varphi)]$, plus counterterms and a choice of constant vacuum offset. Differentiate with respect to $M^2$ to get the simpler tadpole integral $\frac12\int 1/(k^2+M^2)$. In dimensional regularisation the derivative after $\overline{\mathrm{MS}}$ subtraction is $M^2[\ln(M^2/\mu^2)-1]/(32\pi^2)$. Integrate back to obtain
-$$
-V_1(\varphi)=\frac{M^4(\varphi)}{64\pi^2}
-\left[\ln\!\left(\frac{M^2(\varphi)}{\mu^2}\right)-\frac32\right]
-$$
-up to the constant and tree parameters in the same scheme. The log can generate shape that is absent at tree level. In the Coleman–Weinberg mechanism, one balances tree and loop contributions with consistent coupling counting, so the loop term can help set a symmetry-breaking scale. A full scalar-QED calculation must include the gauge sector and a specified gauge and scheme. When the logarithm is large, RG improvement is needed before trusting the fixed-order potential.
+> [!derivation] Derivation
+> **1.** Start with a real scalar and classical potential $V_0(\phi)=m^2\phi^2/2+\lambda\phi^4/4!$.
+>
+> **2.** Write $\phi=\varphi+\eta$ where $\varphi$ is constant.
+>
+> **3.** The quadratic fluctuation operator has effective mass $M^2(\varphi)=m^2+\lambda\varphi^2/2$. In the stable regime $M^2>0$, the one-loop contribution per volume is $\frac12\int d^d k/(2\pi)^d\ln[k^2+M^2(\varphi)]$, plus counterterms and a choice of constant vacuum offset.
+>
+> **4.** Differentiate with respect to $M^2$ to get the simpler tadpole integral $\frac12\int 1/(k^2+M^2)$. In dimensional regularisation the derivative after $\overline{\mathrm{MS}}$ subtraction is $M^2[\ln(M^2/\mu^2)-1]/(32\pi^2)$.
+>
+> **5.** Integrate back to obtain
+> $$
+> V_1(\varphi)=\frac{M^4(\varphi)}{64\pi^2}
+> \left[\ln\!\left(\frac{M^2(\varphi)}{\mu^2}\right)-\frac32\right]
+> $$
+> up to the constant and tree parameters in the same scheme.
+>
+> **6.** The log can generate shape that is absent at tree level. In the Coleman–Weinberg mechanism, one balances tree and loop contributions with consistent coupling counting, so the loop term can help set a symmetry-breaking scale. A full scalar-QED calculation must include the gauge sector and a specified gauge and scheme.
+>
+> **7.** When the logarithm is large, RG improvement is needed before trusting the fixed-order potential.
 
 > [!example] Track a scale choice in a stable scalar background · 🔵 Extra beyond
 > At one background value with $M^2=4\mu^2$, its one-loop bracket is $\ln4-1.5\simeq-0.114$. Choosing $\mu=M$ changes the explicit bracket to $-1.5$, and the running tree parameters change as well. Compare full, consistently run predictions instead of interpreting this isolated one-loop term as a scale-independent energy shift.
@@ -109,18 +135,34 @@ up to the constant and tree parameters in the same scheme. The log can generate 
 
 <span class="scope-extra-book">extra · book</span> *QFT II · Coleman–Weinberg potential at leading nontrivial order*
 
-Consider a single complex scalar of electric charge $e$, with no classical mass and tree potential $\lambda\varphi^4/24$ along a real background $\Phi=\varphi/\sqrt2$. The charge and quartic are independent inputs. Can a stationary point occur at a *nonzero* scale? The kinetic term $|D\Phi|^2$ gives the vector mass $m_A^2=e^2\varphi^2$. A background-dependent zero-point energy can therefore change the shape of the potential. Work in Landau gauge in dimensional regularisation and choose the weak-coupling counting $\lambda=O(e^4/(16\pi^2))$. Scalar fluctuation masses squared scale as $\lambda\varphi^2$, so their one-loop determinants are of order $\lambda^2\varphi^4/(16\pi^2)$ and are higher order in this counting.
-
-In $d=4-2\varepsilon$ there are $d-1$ transverse vector eigenmodes contributing the field-dependent Gaussian. A single bosonic log-determinant contributes $m_A^4[-1/\bar\varepsilon+\ln(m_A^2/\mu^2)-3/2]/(64\pi^2)$ before modified minimal subtraction, with $1/\bar\varepsilon=1/\varepsilon-\gamma_E+\ln4\pi$. Multiplying the pole by $3-2\varepsilon$ leaves a finite $+2$ in addition to $3(-3/2)$. This explains the vector constant $-5/6$ after factoring out three. Consequently
-$$
-V(\varphi)=\frac{\lambda}{24}\varphi^4+
-A\varphi^4\!\left[\ln\frac{e^2\varphi^2}{\mu^2}-\frac56\right],
-\qquad A=\frac{3e^4}{64\pi^2}.
-$$
-Choose $\mu$ near $ev$ so that the logarithm is small near the stationary point $v>0$. Differentiate: $V'=\varphi^3[\lambda/6+4A(\ln(e^2\varphi^2/\mu^2)-1/3)]$. Enforcing $V'(v)=0$ trades the value of the dimensionless quartic at this scale for the scale $v$. Using this relation everywhere in $V$ yields $A\varphi^4[\ln(\varphi^2/v^2)-1/2]$. Its second derivative at $v$ is $8Av^2>0$. Its value there is below the limiting value at the origin within this leading expression. The leading scalar-to-vector mass-squared ratio is $8A/e^2=3e^2/(8\pi^2)$. This predicts a parametrically lighter radial excitation.
+> [!proposition] Proposition · A radiatively generated minimum
+> In weakly coupled massless scalar electrodynamics with the stated loop counting, the leading effective potential can have a stable nonzero radial minimum.
 
 > [!intuition] How a dimensionless theory remembers a length
 > Changing the energy at which you specify the coupling changes its numerical value. The minimum condition ties that running coupling to a physical scale. Writing the potential in terms of $v$ is dimensional transmutation. A generic large tree quartic would swamp the small loop effect.
+
+> [!derivation]+ Derivation · A radiatively generated minimum
+>
+> **1. Identify the background-dependent mass and leading terms.**
+>
+> Consider a single complex scalar of electric charge $e$, with no classical mass and tree potential $\lambda\varphi^4/24$ along a real background $\Phi=\varphi/\sqrt2$. The charge and quartic are independent inputs. Can a stationary point occur at a *nonzero* scale? The kinetic term $|D\Phi|^2$ gives the vector mass $m_A^2=e^2\varphi^2$. A background-dependent zero-point energy can therefore change the shape of the potential. Work in Landau gauge in dimensional regularisation and choose the weak-coupling counting $\lambda=O(e^4/(16\pi^2))$. Scalar fluctuation masses squared scale as $\lambda\varphi^2$, so their one-loop determinants are of order $\lambda^2\varphi^4/(16\pi^2)$ and are higher order in this counting.
+>
+> **2. Count vector modes before removing the regulator.**
+>
+> In $d=4-2\varepsilon$ there are $d-1$ transverse vector eigenmodes contributing the field-dependent Gaussian. A single bosonic log-determinant contributes $m_A^4[-1/\bar\varepsilon+\ln(m_A^2/\mu^2)-3/2]/(64\pi^2)$ before modified minimal subtraction, with $1/\bar\varepsilon=1/\varepsilon-\gamma_E+\ln4\pi$. Multiplying the pole by $3-2\varepsilon$ leaves a finite $+2$ in addition to $3(-3/2)$. This explains the vector constant $-5/6$ after factoring out three. Consequently
+> $$
+> V(\varphi)=\frac{\lambda}{24}\varphi^4+
+> A\varphi^4\!\left[\ln\frac{e^2\varphi^2}{\mu^2}-\frac56\right],
+> \qquad A=\frac{3e^4}{64\pi^2}.
+> $$
+>
+> **3. Use stationarity to eliminate the quartic.**
+>
+> Choose $\mu$ near $ev$ so that the logarithm is small near the stationary point $v>0$. Differentiate: $V'=\varphi^3[\lambda/6+4A(\ln(e^2\varphi^2/\mu^2)-1/3)]$. Enforcing $V'(v)=0$ trades the value of the dimensionless quartic at this scale for the scale $v$. Using this relation everywhere in $V$ yields $A\varphi^4[\ln(\varphi^2/v^2)-1/2]$.
+>
+> **4. Test stability and extract a scale ratio.**
+>
+> Its second derivative at $v$ is $8Av^2>0$. Its value there is below the limiting value at the origin within this leading expression. The leading scalar-to-vector mass-squared ratio is $8A/e^2=3e^2/(8\pi^2)$. This predicts a parametrically lighter radial excitation.
 
 An off-shell effective potential and its field coordinate depend on gauge and scheme. The example uses a specified gauge and leading power counting. A fully gauge-independent higher-order pole-mass extraction, or using the expression arbitrarily far away where large logarithms spoil the expansion, lies outside this calculation.
 
@@ -128,7 +170,16 @@ An off-shell effective potential and its field coordinate depend on gauge and sc
 
 <span class="scope-extra-book">extra · book</span> *Free-field example of an operator product expansion*
 
-The operator product expansion says that two nearby insertions, viewed by distant probes, act like a sum of local insertions. What sets the powers of distance? Work in the four-dimensional Euclidean free massless scalar. Its propagator $D(r)$ solves $-\nabla^2D=\delta^4(x)$. Away from $r=0$ rotational invariance gives $(r^3 D')'=0$. Integrate over a small ball around the source. The three-sphere surface area is $2\pi^2r^3$, so $-2\pi^2r^3D'=1$. Integrating in $r$, with decay at infinity, gives $D=1/(4\pi^2r^2)$. The coefficient is fixed by the unit source.
+> [!derivation] Derivation
+> **1.** The operator product expansion says that two nearby insertions, viewed by distant probes, act like a sum of local insertions. What sets the powers of distance? Work in the four-dimensional Euclidean free massless scalar. Its propagator $D(r)$ solves $-\nabla^2D=\delta^4(x)$. Away from $r=0$ rotational invariance gives $(r^3 D')'=0$.
+>
+> **2.** Integrate over a small ball around the source.
+>
+> **3.** The three-sphere surface area is $2\pi^2r^3$, so $-2\pi^2r^3D'=1$.
+>
+> **4.** Integrating in $r$, with decay at infinity, gives $D=1/(4\pi^2r^2)$.
+>
+> **5.** The coefficient is fixed by the unit source.
 
 For two elementary fields Wick's rule gives $\phi(x)\phi(0)=D(r)\mathbf1+:\!\phi(x)\phi(0)\!:$ inside correlators with the other insertions away from the pair. Colons subtract the vacuum contraction. The smooth remainder in such correlators can be expanded around zero. The first terms are
 $$
@@ -144,7 +195,16 @@ Interactions can add logarithms and mix operators with matching quantum numbers.
 
 ### Work through a two-operator mixing example
 
-Suppose two local operators with the same symmetries have scale derivative $\mu\,d\mathbf O/d\mu=-\gamma\mathbf O$. Write the effective interaction as $\mathbf C^T\mathbf O$. Its scale independence requires $\mu\,d\mathbf C/d\mu=\gamma^T\mathbf C$ at this order. This is why coefficient running uses the transpose of the operator matrix with these column conventions. If $\gamma$ is constant in the interval, $\mathbf C(\mu)=\exp[\gamma^T\ln(\mu/\mu_0)]\mathbf C(\mu_0)$. For a running coupling replace the simple exponential by an integrated evolution, with scale ordering if the matrices at different scales do not commute.
+> [!derivation] Derivation
+> **1.** Suppose two local operators with the same symmetries have scale derivative $\mu\,d\mathbf O/d\mu=-\gamma\mathbf O$.
+>
+> **2.** Write the effective interaction as $\mathbf C^T\mathbf O$. Its scale independence requires $\mu\,d\mathbf C/d\mu=\gamma^T\mathbf C$ at this order.
+>
+> **3.** This is why coefficient running uses the transpose of the operator matrix with these column conventions.
+>
+> **4.** If $\gamma$ is constant in the interval, $\mathbf C(\mu)=\exp[\gamma^T\ln(\mu/\mu_0)]\mathbf C(\mu_0)$.
+>
+> **5.** For a running coupling replace the simple exponential by an integrated evolution, with scale ordering if the matrices at different scales do not commute.
 
 > [!example] Generate a coefficient through mixing · 🔵 Extra beyond
 > In illustrative scaled units take $\gamma=\left(\begin{smallmatrix}0&0.1\\0&0\end{smallmatrix}\right)$ and $\mathbf C(\mu_0)=(1,0)^T$. Since $(\gamma^T)^2=0$, the exponential stops at its linear term. At $\mu=\mu_0/2$, $C_2=0.1\ln(1/2)\simeq-0.0693$ even though $C_2(\mu_0)=0$. The operator basis and matching inputs determine what this shift contributes to any matrix element. This is an algebra check, not a QCD anomalous-dimension matrix.
@@ -199,7 +259,7 @@ flowchart LR
 1. What is the canonical mass dimension of $\phi^6$ in four free spacetime dimensions?
 2. In the scalar example, what happens at $\lambda=0$?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. Six. Its coefficient has dimension $-2$.
 > 2. The one-loop beta function vanishes; this is the Gaussian fixed point.
 
@@ -209,7 +269,7 @@ flowchart LR
 
 Integrate out a scalar mediator $X$ of mass $M$ coupled to $J$ as in the chapter. At spacelike momentum $p^2=-Q^2$ compare the exact factor to the approximation with and without the first derivative operator at $Q/M=0.2$ and $Q/M=0.8$.
 
-> [!derivation]- Worked solution
+> [!solution]- Worked solution
 > 1. With $\Box\to-p^2$, the inverse is $M^{-2}/[1+Q^2/M^2]$. Let $x=Q^2/M^2$. The constant term is one in units of $M^{-2}$, and the next approximation is $1-x$. The next omitted term is $+x^2$.
 > 2. At $Q/M=0.2$, $x=0.04$. The exact factor is $0.96154$, the constant estimate $1$, and the first derivative estimate $0.96$. The latter has fractional error $0.0016$. At $Q/M=0.8$, $x=0.64$ gives exact $0.60976$ and derivative estimate $0.36$, with fractional error $0.4096$.
 > 3. The expansion gains predictivity only when the estimated omitted powers are small for the observable. Other operators with the same dimension can occur when permitted by the symmetries and depend on the matching theory. The single-mediator example isolates only one such contribution.

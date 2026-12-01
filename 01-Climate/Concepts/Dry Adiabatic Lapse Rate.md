@@ -11,7 +11,7 @@ tags: [subject/climate, type/concept, taught, extra/book, src/suhas-pre, src/boo
 
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span>
 
-> [!key] Definition
+> [!definition] Definition
 > The **dry adiabatic lapse rate** is the rate at which an unsaturated air parcel cools as it rises without exchanging heat:
 > $$\Gamma_d=-\Big(\frac{\mathrm dT}{\mathrm dz}\Big)_{\rm parcel}=\frac{g}{c_p}=\frac{9.81}{1004}=9.8\ \mathrm{K\,km^{-1}}.$$
 

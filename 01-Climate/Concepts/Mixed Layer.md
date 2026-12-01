@@ -15,11 +15,11 @@ tags: [subject/climate, type/concept, taught, src/neena, src/book, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** Hartmann 2016 §7.3 (Joy O3 core) and Neena Lecture 20, p. 18 (2025).
 
+> [!definition] Definition
+> Depth set by buoyancy forcing (cooling, evaporation deepen; heating, rain shallow) against wind and wave stirring: global mean ≈70 m, a few metres in upwelling regions to the full depth in high-latitude sinking regions; thin in late summer, hundreds of metres by late winter; its heat capacity is the ocean's effective capacity on years–decades (≈30 × the atmosphere).
+
 > [!intuition] In one picture
 > The wind-stirred, convectively stirred top of the ocean where temperature and salinity do not change with depth.
-
-> [!key] Definition
-> Depth set by buoyancy forcing (cooling, evaporation deepen; heating, rain shallow) against wind and wave stirring: global mean ≈70 m, a few metres in upwelling regions to the full depth in high-latitude sinking regions; thin in late summer, hundreds of metres by late winter; its heat capacity is the ocean's effective capacity on years–decades (≈30 × the atmosphere).
 
 Below lies the seasonal and then the permanent thermocline.
 

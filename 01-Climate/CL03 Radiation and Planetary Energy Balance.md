@@ -93,12 +93,13 @@ Read it as a product of three physical factors (the way the slide does): *(numbe
 > [!intuition] Why $T^4$? (a scaling argument, no integral)
 > Raise the temperature and the whole curve slides to shorter wavelength ($\lambda_m\propto1/T$). The peak value is $B(\lambda_m)\propto\lambda_m^{-5}\propto T^{5}$ (from the $\lambda^{-5}$ prefactor), while the width of the bump is proportional to $\lambda_m\propto T^{-1}$. Area = height × width $\propto T^{5}\cdot T^{-1}=T^{4}$. Doubling the temperature therefore multiplies the emission by 16: this steepness is what makes a planet's thermostat work.
 
-Integrating over all wavelengths and over the hemisphere above the surface gives the **total emitted flux**
-
-$$F=\sigma T^{4},\qquad\sigma=5.67\times10^{-8}\ \mathrm{W\,m^{-2}K^{-4}}$$
-(the [[Stefan-Boltzmann Law]]).
-
-Sanity check: melting ice at 273 K emits $\sigma T^4=316$ W m⁻² ("~300", slide 33).
+> [!derivation] Derivation · Thermal (blackbody) radiation
+> **1.** Integrating over all wavelengths and over the hemisphere above the surface gives the **total emitted flux**
+>
+> $$F=\sigma T^{4},\qquad\sigma=5.67\times10^{-8}\ \mathrm{W\,m^{-2}K^{-4}}$$
+> (the [[Stefan-Boltzmann Law]]).
+>
+> **2.** Sanity check: melting ice at 273 K emits $\sigma T^4=316$ W m⁻² ("~300", slide 33).
 
 ![[fig_cl03_planck_spectra.png|640]]
 *Figure CL3.1. Planck spectra (each scaled to its own peak; the real Sun is ~$10^{8}$ times brighter per area). Wien peaks: 0.50 µm for the Sun, 10.1 µm at 288 K, 11.4 µm at 255 K. See: almost no overlap between the Sun's curve and Earth's curves.*
@@ -137,7 +138,7 @@ $$\frac{\pi a^{2}S(1-\alpha)}{4\pi a^{2}}=\frac{S(1-\alpha)}{4}\approx\frac{1361
 > [!intuition] Why 4? Shadows and sphere
 > Hold a ball in a beam of parallel light. The beam it *catches* is the size of the ball's **shadow**: a disc, $\pi a^2$. But the ball has a *whole surface* of area $4\pi a^2$ to share that light and to radiate from, day side and night side alike. The surface is exactly 4 times the shadow (Archimedes: the area of a sphere is four times that of its great circle). So **average sunlight per unit surface = $S/4$**: the tropics at noon get $\sim S$, the night side gets 0, the pole gets a glancing fraction, and the global mean is a quarter.
 
-> [!derivation]- The same factor from averaging $\cos\theta$
+> [!derivation]- Derivation · The same factor from averaging $\cos\theta$
 > At a point where the Sun is at angle $\theta$ from the zenith the flux is $S\cos\theta$ (only on the lit side), so
 > $$\frac{1}{4\pi a^2}\int_{\text{lit}}S\cos\theta\,\mathrm dA=\frac{S}{4\pi}\int_0^{2\pi}\!\!\int_0^{\pi/2}\cos\theta\sin\theta\,\mathrm d\theta\,\mathrm d\phi=\frac S4 .$$
 > ($\int_0^{\pi/2}\cos\theta\sin\theta\,\mathrm d\theta=\tfrac12$, times $2\pi$, over $4\pi$.)
@@ -334,7 +335,7 @@ A quick analytic check explains both numbers:
 14. **Volcanic albedo (T1 Q6).** Albedo rises from $0.30$ to $0.47$: change in $T_e$; if the surface cools by $7$ K from $288$ K, the greenhouse effect afterwards.
 15. **Jupiter (T1 Q7).** $r=69{,}500$ km, orbit $5.19$ AU, albedo $0.45$: emission temperature without internal heat; the internal heat flux needed for the observed $130$ K.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $T_e=[586\times0.75/(4\sigma)]^{1/4}=209.8$ K → $214-209.8=+4$ K.
 > 2. $S=1361$: $(1361/(4\times5.67\times10^{-8}))^{1/4}=278.3$ K. Mars: $278.3\times0.75^{1/4}/\sqrt{1.524}=278.3\times0.9306/1.2345=209.8$ K ✓.
 > 3. $\Delta T_e=-\tfrac{254.6}{4}\cdot\tfrac{0.01}{0.70}=-0.91$ K.

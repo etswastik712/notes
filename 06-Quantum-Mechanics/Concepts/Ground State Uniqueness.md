@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, taught, src/lecture-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[Tutorial2.pdf#page=2|Tutorial II Q4]].
 
+> [!definition] Definition
+> If the ground state of $\hat H=-\frac{\hbar^2}{2m}\partial_x^2+V$ has no nodes, it is non-degenerate: for $\psi_1,\psi_2>0$, $\phi=\psi_1-c\psi_2$ with $c=\psi_1(x_0)/\psi_2(x_0)$ has a node at $x_0$ and is still a ground state: contradiction.
+
 > [!intuition] In one picture
 > Two different nodeless ground states could be combined to cancel somewhere, and a combination with a node cannot be a ground state.
-
-> [!key] Definition
-> If the ground state of $\hat H=-\frac{\hbar^2}{2m}\partial_x^2+V$ has no nodes, it is non-degenerate: for $\psi_1,\psi_2>0$, $\phi=\psi_1-c\psi_2$ with $c=\psi_1(x_0)/\psi_2(x_0)$ has a node at $x_0$ and is still a ground state: contradiction.
 
 ## Notes
 The nodeless property is a standard theorem (oscillation theorem, not proved here). The argument says nothing about excited states, which have nodes and may be degenerate (the ring's $\pm n$).

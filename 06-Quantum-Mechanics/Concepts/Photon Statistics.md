@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, extra/beyond, src/own-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🔵 **extra · beyond** (links quantum states to the probability distributions of [[PR03 Discrete Random Variables and Distributions]]).
 
+> [!definition] Definition
+> Mandel $Q=\dfrac{\mathrm{Var}\,n}{\langle n\rangle}-1$: Fock state $Q=-1$ (sharp), coherent state $Q=0$ (Poisson), thermal state $Q=\langle n\rangle$ (geometric).
+
 > [!intuition] In one picture
 > The same average number of quanta can be spread in three very different ways.
-
-> [!key] Definition
-> Mandel $Q=\dfrac{\mathrm{Var}\,n}{\langle n\rangle}-1$: Fock state $Q=-1$ (sharp), coherent state $Q=0$ (Poisson), thermal state $Q=\langle n\rangle$ (geometric).
 
 ## For $\langle n\rangle=4$ (Fig. QM6.1 C)
 | State | $P(n)$ | $\mathrm{Var}\,n$ | $Q$ |

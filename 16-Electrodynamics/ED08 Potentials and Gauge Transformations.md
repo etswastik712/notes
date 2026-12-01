@@ -50,25 +50,26 @@ flowchart LR
 ```
 
 ## 1. The potentials
-Maxwell's equations (Griffiths (10.1)) $\nabla\!\cdot\!\mathbf E=\rho/\epsilon_0$, $\nabla\!\cdot\!\mathbf B=0$, $\nabla\times\mathbf E=-\partial_t\mathbf B$, $\nabla\times\mathbf B=\mu_0\mathbf J+\mu_0\epsilon_0\partial_t\mathbf E$ ask: given $\rho(\mathbf r,t)$ and $\mathbf J(\mathbf r,t)$, what are $\mathbf E(\mathbf r,t)$ and $\mathbf B(\mathbf r,t)$? "This is not an easy problem, and it pays to begin by representing the fields in terms of potentials" (Griffiths). In electrostatics $\nabla\times\mathbf E=0$ allowed $\mathbf E=-\nabla V$; now $\nabla\times\mathbf E\ne0$. But $\mathbf B$ is still divergenceless, so
-
-$$\mathbf B=\nabla\times\mathbf A\qquad(10.2),\ \text{Jackson (6.7)}.$$
-
-Faraday's law then reads $\nabla\times(\mathbf E+\partial_t\mathbf A)=0$, and a curl-free vector is a gradient:
-
-$$\mathbf E=-\nabla V-\frac{\partial\mathbf A}{\partial t}\qquad(10.3),\ \text{Jackson (6.9)}.$$
-
-"The definition of $\mathbf B$ and $\mathbf E$ in terms of the potentials satisfies identically the two homogeneous Maxwell equations" (Jackson), $\nabla\!\cdot\!\mathbf B=0$ and Faraday. What remains are the two inhomogeneous ones. Substituting:
-
-$$\nabla^2V+\frac\partial{\partial t}(\nabla\!\cdot\!\mathbf A)=-\frac\rho{\epsilon_0}\qquad(10.4),\ \text{Jackson (6.10)},$$
-
-$$\Bigl(\nabla^2\mathbf A-\mu_0\epsilon_0\frac{\partial^2\mathbf A}{\partial t^2}\Bigr)-\nabla\Bigl(\nabla\!\cdot\!\mathbf A+\mu_0\epsilon_0\frac{\partial V}{\partial t}\Bigr)=-\mu_0\mathbf J\qquad(10.5),\ \text{Jackson (6.11)},$$
-
-(the second uses $\nabla\times(\nabla\times\mathbf A)=\nabla(\nabla\!\cdot\!\mathbf A)-\nabla^2\mathbf A$). Griffiths: "Equations 10.4 and 10.5 contain all the information in Maxwell's equations." In the more symmetrical form of his Problem 10.1, with the d'Alembertian $\square^2\equiv\nabla^2-\mu_0\epsilon_0\partial_t^2$ and $L\equiv\nabla\!\cdot\!\mathbf A+\mu_0\epsilon_0\partial_tV$,
-
-$$\square^2V+\frac{\partial L}{\partial t}=-\frac\rho{\epsilon_0},\qquad\square^2\mathbf A-\nabla L=-\mu_0\mathbf J\qquad(10.6),$$
-
-which one checks by adding and subtracting $\mu_0\epsilon_0\partial_t^2V$ in (10.4). Jackson: "we have now reduced the set of four Maxwell equations to two equations. But they are still coupled equations."
+> [!derivation] Derivation · The potentials
+> **1.** Maxwell's equations (Griffiths (10.1)) $\nabla\!\cdot\!\mathbf E=\rho/\epsilon_0$, $\nabla\!\cdot\!\mathbf B=0$, $\nabla\times\mathbf E=-\partial_t\mathbf B$, $\nabla\times\mathbf B=\mu_0\mathbf J+\mu_0\epsilon_0\partial_t\mathbf E$ ask: given $\rho(\mathbf r,t)$ and $\mathbf J(\mathbf r,t)$, what are $\mathbf E(\mathbf r,t)$ and $\mathbf B(\mathbf r,t)$? "This is not an easy problem, and it pays to begin by representing the fields in terms of potentials" (Griffiths). In electrostatics $\nabla\times\mathbf E=0$ allowed $\mathbf E=-\nabla V$; now $\nabla\times\mathbf E\ne0$. But $\mathbf B$ is still divergenceless, so
+>
+> $$\mathbf B=\nabla\times\mathbf A\qquad(10.2),\ \text{Jackson (6.7)}.$$
+>
+> **2.** Faraday's law then reads $\nabla\times(\mathbf E+\partial_t\mathbf A)=0$, and a curl-free vector is a gradient:
+>
+> $$\mathbf E=-\nabla V-\frac{\partial\mathbf A}{\partial t}\qquad(10.3),\ \text{Jackson (6.9)}.$$
+>
+> **3.** "The definition of $\mathbf B$ and $\mathbf E$ in terms of the potentials satisfies identically the two homogeneous Maxwell equations" (Jackson), $\nabla\!\cdot\!\mathbf B=0$ and Faraday. What remains are the two inhomogeneous ones. Substituting:
+>
+> $$\nabla^2V+\frac\partial{\partial t}(\nabla\!\cdot\!\mathbf A)=-\frac\rho{\epsilon_0}\qquad(10.4),\ \text{Jackson (6.10)},$$
+>
+> $$\Bigl(\nabla^2\mathbf A-\mu_0\epsilon_0\frac{\partial^2\mathbf A}{\partial t^2}\Bigr)-\nabla\Bigl(\nabla\!\cdot\!\mathbf A+\mu_0\epsilon_0\frac{\partial V}{\partial t}\Bigr)=-\mu_0\mathbf J\qquad(10.5),\ \text{Jackson (6.11)},$$
+>
+> **4.** (the second uses $\nabla\times(\nabla\times\mathbf A)=\nabla(\nabla\!\cdot\!\mathbf A)-\nabla^2\mathbf A$). Griffiths: "Equations 10.4 and 10.5 contain all the information in Maxwell's equations." In the more symmetrical form of his Problem 10.1, with the d'Alembertian $\square^2\equiv\nabla^2-\mu_0\epsilon_0\partial_t^2$ and $L\equiv\nabla\!\cdot\!\mathbf A+\mu_0\epsilon_0\partial_tV$,
+>
+> $$\square^2V+\frac{\partial L}{\partial t}=-\frac\rho{\epsilon_0},\qquad\square^2\mathbf A-\nabla L=-\mu_0\mathbf J\qquad(10.6),$$
+>
+> which one checks by adding and subtracting $\mu_0\epsilon_0\partial_t^2V$ in (10.4). Jackson: "we have now reduced the set of four Maxwell equations to two equations. But they are still coupled equations."
 
 > [!example] Worked example 1 (Griffiths Example 10.1): a current sheet switched on at $t=0$
 > The potentials $V=0$, $\mathbf A=\dfrac{\mu_0k}{4c}(ct-|x|)^2\hat{\mathbf z}$ for $|x|<ct$ and $0$ for $|x|>ct$ give, from (10.2)-(10.3),
@@ -123,19 +124,20 @@ $$\nabla^2V=-\frac\rho{\epsilon_0},\qquad V(\mathbf r,t)=\frac1{4\pi\epsilon_0}\
 the instantaneous Coulomb potential of the charge distribution *now*, whence the name. Griffiths calls this "a very peculiar thing": if I move an electron in my laboratory the potential on the moon immediately records the change, which seems to contradict special relativity. His resolution (and Jackson's): *$V$ alone is not measurable*; what is measured is $\mathbf E=-\nabla V-\partial_t\mathbf A$, and in the Coulomb gauge the combination changes only after the news arrives, because the vector potential compensates. Jackson adds that the vector potential obeys a wave equation with finite speed $c$, and that the source for it, the transverse current (§4.2), "extends over all space, even if $\mathbf J$ is localized". "It is the fields, not the potentials, that concern us."
 
 ### 4.2 The vector potential and the transverse current (🟡)
-In this gauge (10.5) becomes $\nabla^2\mathbf A-\mu_0\epsilon_0\partial_t^2\mathbf A=-\mu_0\mathbf J+\mu_0\epsilon_0\nabla(\partial_tV)$ (Griffiths (10.11), Jackson (6.24)). Griffiths' verdict: the scalar potential is "particularly simple to calculate"; the disadvantages are the acausal-looking $V$ and that $\mathbf A$ is "particularly difficult to calculate". Jackson explains the structure of the awkward term. The $\nabla\partial_tV$ term is a gradient (curl-free). Write any current as $\mathbf J=\mathbf J_l+\mathbf J_t$ with $\nabla\times\mathbf J_l=0$ (longitudinal, irrotational) and $\nabla\!\cdot\!\mathbf J_t=0$ (transverse, solenoidal), constructed explicitly as
-
-$$\mathbf J_l=-\frac1{4\pi}\nabla\!\int\frac{\nabla'\!\cdot\!\mathbf J(\mathbf x')}{|\mathbf x-\mathbf x'|}\mathrm d^3x'\ (6.27),\qquad\mathbf J_t=\frac1{4\pi}\nabla\times\nabla\times\!\int\frac{\mathbf J(\mathbf x')}{|\mathbf x-\mathbf x'|}\mathrm d^3x'\ (6.28)$$
-
-(from $\nabla\times\nabla\times\mathbf J=\nabla(\nabla\!\cdot\!\mathbf J)-\nabla^2\mathbf J$ and $\nabla^2|\mathbf x-\mathbf x'|^{-1}=-4\pi\delta^3$). With the continuity equation and (6.23) the gradient term exactly cancels $\mu_0\mathbf J_l$ (6.29), so
-
-$$\nabla^2\mathbf A-\frac1{c^2}\frac{\partial^2\mathbf A}{\partial t^2}=-\mu_0\mathbf J_t\qquad(6.30):$$
-
-the source is entirely the transverse current, hence the name "transverse gauge". "Radiation gauge" because the transverse radiation fields are given by the vector potential alone and the instantaneous Coulomb potential contributes only to the near fields; Jackson notes the gauge is particularly useful in quantum electrodynamics, where photons arise from quantizing only $\mathbf A$. With **no sources** the Coulomb gauge is the simplest: $V=0$, $\mathbf A$ satisfies the homogeneous wave equation, and
-
-$$\mathbf E=-\frac{\partial\mathbf A}{\partial t},\qquad\mathbf B=\nabla\times\mathbf A\qquad(6.31),$$
-
-as in Worked example 4.
+> [!derivation] Derivation · The vector potential and the transverse current (🟡)
+> **1.** In this gauge (10.5) becomes $\nabla^2\mathbf A-\mu_0\epsilon_0\partial_t^2\mathbf A=-\mu_0\mathbf J+\mu_0\epsilon_0\nabla(\partial_tV)$ (Griffiths (10.11), Jackson (6.24)). Griffiths' verdict: the scalar potential is "particularly simple to calculate"; the disadvantages are the acausal-looking $V$ and that $\mathbf A$ is "particularly difficult to calculate". Jackson explains the structure of the awkward term. The $\nabla\partial_tV$ term is a gradient (curl-free). Write any current as $\mathbf J=\mathbf J_l+\mathbf J_t$ with $\nabla\times\mathbf J_l=0$ (longitudinal, irrotational) and $\nabla\!\cdot\!\mathbf J_t=0$ (transverse, solenoidal), constructed explicitly as
+>
+> $$\mathbf J_l=-\frac1{4\pi}\nabla\!\int\frac{\nabla'\!\cdot\!\mathbf J(\mathbf x')}{|\mathbf x-\mathbf x'|}\mathrm d^3x'\ (6.27),\qquad\mathbf J_t=\frac1{4\pi}\nabla\times\nabla\times\!\int\frac{\mathbf J(\mathbf x')}{|\mathbf x-\mathbf x'|}\mathrm d^3x'\ (6.28)$$
+>
+> **2.** (from $\nabla\times\nabla\times\mathbf J=\nabla(\nabla\!\cdot\!\mathbf J)-\nabla^2\mathbf J$ and $\nabla^2|\mathbf x-\mathbf x'|^{-1}=-4\pi\delta^3$). With the continuity equation and (6.23) the gradient term exactly cancels $\mu_0\mathbf J_l$ (6.29), so
+>
+> $$\nabla^2\mathbf A-\frac1{c^2}\frac{\partial^2\mathbf A}{\partial t^2}=-\mu_0\mathbf J_t\qquad(6.30):$$
+>
+> **3.** the source is entirely the transverse current, hence the name "transverse gauge". "Radiation gauge" because the transverse radiation fields are given by the vector potential alone and the instantaneous Coulomb potential contributes only to the near fields; Jackson notes the gauge is particularly useful in quantum electrodynamics, where photons arise from quantizing only $\mathbf A$. With **no sources** the Coulomb gauge is the simplest: $V=0$, $\mathbf A$ satisfies the homogeneous wave equation, and
+>
+> $$\mathbf E=-\frac{\partial\mathbf A}{\partial t},\qquad\mathbf B=\nabla\times\mathbf A\qquad(6.31),$$
+>
+> **4.** as in Worked example 4.
 
 > [!example] Worked example 5 (Griffiths Problem 10.7, solved here): a point charge that is changing
 > $\rho=q(t)\delta^3(\mathbf r)$ fed by the current $\mathbf J=-\dfrac1{4\pi}\dfrac{\dot q}{r^2}\hat{\mathbf r}$ (Griffiths' form). Charge conservation: away from the origin $\nabla\!\cdot\!\mathbf J=0=-\partial_t\rho$; at the origin the delta function in $\nabla\!\cdot\!\mathbf J=-\dot q\,\delta^3(\mathbf r)$ balances $\partial_t\rho=\dot q\,\delta^3$ ✓. **Coulomb gauge:** $V=\dfrac{q(t)}{4\pi\epsilon_0r}$ (instantaneous, from (10.10)) and $\mathbf A=0$ solves (10.11): its right-hand side is $-\mu_0\mathbf J+\mu_0\epsilon_0\nabla(\partial_tV)=-\mu_0\mathbf J+\dfrac{\mu_0\dot q}{4\pi}\nabla\dfrac1r=-\mu_0\mathbf J-\dfrac{\mu_0\dot q}{4\pi}\dfrac{\hat{\mathbf r}}{r^2}=0$ ✓ (the longitudinal current is cancelled exactly). The fields are $\mathbf E=\dfrac{q(t)}{4\pi\epsilon_0r^2}\hat{\mathbf r}$, $\mathbf B=0$, and Ampère-Maxwell checks: $0=\mu_0\mathbf J+\mu_0\epsilon_0\partial_t\mathbf E=\mu_0\mathbf J+\dfrac{\mu_0\dot q}{4\pi r^2}\hat{\mathbf r}$ ✓. The field at distance $r$ changes *instantly* when $q(t)$ changes. This is a property of this idealised source: its current is purely longitudinal (curl-free) and flows in along every radius at once, so $\mathbf J_t=0$ and no transverse (wave-carrying) part of $\mathbf A$ is generated. Whether such a source can be realised physically is a question about where the charge comes from, not something the potentials decide; the remark about the fields being causal in general is Jackson's (§4.1).

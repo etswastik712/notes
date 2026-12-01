@@ -28,6 +28,12 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 > - Evaluate a constant-frequency determinant ratio with an initial-value problem.
 > - Obtain a kink tension and trace how tunnelling lifts double-well degeneracy.
 
+> [!definition] Definition · Fluctuation operator and zero mode
+> The fluctuation operator is the second variation of the action around a stationary configuration. A zero mode is an admissible nonzero disturbance annihilated by that operator.
+
+> [!assumption] Assumption · Semiclassical expansion
+> Keep the Gaussian term for nonzero modes when the saddle controls the integral. Treat translations and other zero modes as separate collective coordinates.
+
 ## Fluctuation determinants as an ODE
 
 <span class="scope-extra-book">extra · book</span> *IISER Pune QFT II; Schwartz ch. 14*
@@ -49,19 +55,36 @@ In spin basis $s=\pm1$, each diagonal entry of $T$ is $e^K$ and each off-diagona
 > [!intuition] Follow which eigenvector carries the long-distance signal
 > Each transfer step suppresses a subleading eigenvector relative to the largest one. An insertion can place the system in that subleading sector for part of the journey. The length of that segment is what the correlator remembers.
 
-> [!derivation] Check the small-potential limit of a determinant ratio
+> [!derivation] Derivation · Check the small-potential limit of a determinant ratio
 > With $U=\omega^2$ the ratio $\sinh(\omega T)/(\omega T)=1+(\omega T)^2/6+\cdots$. The leading determinant change is positive for a positive mass term. Every Dirichlet eigenvalue $n^2\pi^2/T^2+\omega^2$ also increases, so the sign is consistent with the independent eigenvalue route.
 
 ### Prove the determinant rule on the same time lattice as the path integral
 
 <span class="scope-extra-book">extra · book</span> *One-dimensional Gel'fand–Yaglom construction with fixed endpoints*
 
-Break $[0,T]$ into $N+1$ equal spacings $a=T/(N+1)$. Fluctuations at the two ends vanish, leaving $N$ unknowns. The centred representation of $a^2L$ for $L=-d^2/d\tau^2+U$ is tridiagonal, with diagonal entries $b_j=2+a^2U(ja)$ and off-diagonals $-1$. Let $D_j$ be the determinant of the first $j$ rows and columns and use $D_0=1$. Directly $D_1=b_1$ and $D_2=b_1b_2-1$. Expanding along the last row at a general $j$ gives $D_j=b_jD_{j-1}-D_{j-2}$. The second term comes from selecting both off-diagonal neighbours in the determinant.
-
-Now start a *homogeneous* difference equation with $y_0=0$, $y_1=a$ and $y_{j+1}=b_j y_j-y_{j-1}$. This is the finite-difference form of $Ly=0$ with initial derivative one. Its first two values after $y_0$ are $a$ and $ab_1$. Induction using the determinant recurrence proves $y_{j+1}=aD_j$. Thus the full determinant can be read from the value of an initial-value solution at the *other* endpoint. Divide by the same lattice determinant for a reference potential $U_0$. Both the factor $a$ and the $a^{-2N}$ used to undo the rescaling cancel. For smooth potentials the difference solutions converge to the ODE solutions as $a\to0$. The ratio becomes $y(T)/y_0(T)$ provided the reference determinant is nonzero.
+> [!theorem] Theorem · Dirichlet determinant ratio in one dimension
+> For smooth potentials and a nonsingular reference Dirichlet operator, the regulated determinant ratio equals the ratio of the endpoint values of two specified initial-value solutions.
 
 > [!intuition] Why a zero at the far end matters
 > We already imposed zero displacement at the near end. If a nontrivial zero-eigenvalue solution also vanishes at the far end, it satisfies both fluctuation boundary conditions. That is precisely when the determinant must vanish. Along such a direction the Gaussian saddle integral needs a separate coordinate, as happens for translations of an instanton.
+
+> [!proof]+ Proof · Dirichlet determinant ratio in one dimension
+>
+> **1. Represent the differential operator on a lattice.**
+>
+> Break $[0,T]$ into $N+1$ equal spacings $a=T/(N+1)$. Fluctuations at the two ends vanish, leaving $N$ unknowns. The centred representation of $a^2L$ for $L=-d^2/d\tau^2+U$ is tridiagonal, with diagonal entries $b_j=2+a^2U(ja)$ and off-diagonals $-1$. Let $D_j$ be the determinant of the first $j$ rows and columns and use $D_0=1$. Directly $D_1=b_1$ and $D_2=b_1b_2-1$.
+>
+> **2. Obtain a recurrence for its determinant.**
+>
+> Expanding along the last row at a general $j$ gives $D_j=b_jD_{j-1}-D_{j-2}$. The second term comes from selecting both off-diagonal neighbours in the determinant.
+>
+> **3. Match the recurrence to an initial-value solution.**
+>
+> Now start a *homogeneous* difference equation with $y_0=0$, $y_1=a$ and $y_{j+1}=b_j y_j-y_{j-1}$. This is the finite-difference form of $Ly=0$ with initial derivative one. Its first two values after $y_0$ are $a$ and $ab_1$. Induction using the determinant recurrence proves $y_{j+1}=aD_j$. Thus the full determinant can be read from the value of an initial-value solution at the *other* endpoint.
+>
+> **4. Take the ratio before taking the continuum limit.**
+>
+> Divide by the same lattice determinant for a reference potential $U_0$. Both the factor $a$ and the $a^{-2N}$ used to undo the rescaling cancel. For smooth potentials the difference solutions converge to the ODE solutions as $a\to0$. The ratio becomes $y(T)/y_0(T)$ provided the reference determinant is nonzero.
 
 This derivation establishes the ratio for these Dirichlet operators. Boundary conditions involving derivatives change the endpoint expression. General spectral regularisation for higher-dimensional operators is outside this argument.
 
@@ -82,9 +105,20 @@ For an instanton in Euclidean time the same shape interpolates between minima fo
 
 ### Relate the classical bound to the topology
 
-For the kink energy write $\frac12\phi'^2+V=\frac12[\phi'-\sqrt{2V}]^2+\phi'\sqrt{2V}$ between its vacuum values. The second term integrates to the fixed endpoint difference of an antiderivative. Therefore a monotonically increasing solution saturates the bound when $\phi'=\sqrt{2V}$. Translation of the solution preserves the energy, giving a zero mode proportional to $\phi'$ in its fluctuation operator. In Euclidean time integrating the instanton centre replaces the corresponding singular Gaussian factor. For two wells at large separation in time, the approximate addition of independent actions justifies the dilute exponentials. Close pairs change the prefactor and can require interactions between saddles.
-
-For an Abelian Higgs vortex in two spatial dimensions, write $\phi(r,\theta)\to(v/\sqrt2)e^{in\theta}$ at large $r$. To have finite energy, angular covariant gradients must vanish asymptotically, hence $\oint q\,\mathbf A\cdot d\mathbf l=2\pi n$. Stokes's theorem gives flux $2\pi n/q$ in the present sign convention. Continuity forces the order parameter to vanish at a nonzero-winding core in a regular gauge. Far from the core the magnetic field is screened on the vector mass scale. The scalar amplitude heals over a scale controlled by its radial mass. This example links a topological integer, a gauge field and a measurable flux.
+> [!derivation] Derivation
+> **1.** For the kink energy write $\frac12\phi'^2+V=\frac12[\phi'-\sqrt{2V}]^2+\phi'\sqrt{2V}$ between its vacuum values.
+>
+> **2.** The second term integrates to the fixed endpoint difference of an antiderivative.
+>
+> **3.** Therefore a monotonically increasing solution saturates the bound when $\phi'=\sqrt{2V}$. Translation of the solution preserves the energy, giving a zero mode proportional to $\phi'$ in its fluctuation operator. In Euclidean time integrating the instanton centre replaces the corresponding singular Gaussian factor.
+>
+> **4.** For two wells at large separation in time, the approximate addition of independent actions justifies the dilute exponentials. Close pairs change the prefactor and can require interactions between saddles.
+>
+> **5.** For an Abelian Higgs vortex in two spatial dimensions, write $\phi(r,\theta)\to(v/\sqrt2)e^{in\theta}$ at large $r$. To have finite energy, angular covariant gradients must vanish asymptotically, hence $\oint q\,\mathbf A\cdot d\mathbf l=2\pi n$. Stokes's theorem gives flux $2\pi n/q$ in the present sign convention. Continuity forces the order parameter to vanish at a nonzero-winding core in a regular gauge. Far from the core the magnetic field is screened on the vector mass scale.
+>
+> **6.** The scalar amplitude heals over a scale controlled by its radial mass.
+>
+> **7.** This example links a topological integer, a gauge field and a measurable flux.
 
 > [!example] Two windings and one control calculation · 🔵 Extra beyond
 > For an illustrative natural-unit charge $q=0.5$, one winding has flux $4\pi$, while $n=-2$ has flux $-8\pi$. The sign is orientation. Changing the scalar potential changes the core profile but leaves the asymptotic integrality statement intact as long as the same finite-energy conditions apply.
@@ -118,7 +152,7 @@ flowchart LR
 1. A fluctuation determinant doubles with the saddle action fixed. By what factor does a bosonic Gaussian amplitude change?
 2. Why must a kink and antikink appear alternately in double-well tunnelling?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $1/\sqrt2$.
 > 2. Each moves the system to the other minimum; the next event must start there.
 
@@ -128,7 +162,7 @@ flowchart LR
 
 Set $\lambda=2,v=1$ in the double-well example. Find the spatial derivative at the centre of the kink and check its energy by integrating its profile. Then estimate the effect on tunnelling of changing the action in units of $\hbar$ from 4 to 6.
 
-> [!derivation]- Worked solution
+> [!solution]- Worked solution
 > 1. The kink shape is $\tanh(x-x_0)$, so its derivative at the centre is one. It solves $\phi'=1-\phi^2$. Along this solution the gradient energy and potential energy are equal, and their sum is $\operatorname{sech}^4(x-x_0)$.
 > 2. Substitute $y=\tanh(x-x_0)$ so $dy=(1-y^2)dx$. The integral of $\operatorname{sech}^4$ becomes $\int_{-1}^{1}(1-y^2)dy=4/3$, agreeing with the endpoint bound. Translating $x_0$ leaves the energy unchanged.
 > 3. For an imaginary-time trajectory, the leading amplitude instead contains $\exp(-S_0/\hbar)$. Increasing $S_0/\hbar$ by two reduces the leading amplitude factor by $e^{-2}\simeq0.135$, provided changes to determinant prefactors are treated separately. Approximations that compare amplitudes to probabilities must square only after choosing the physical process.

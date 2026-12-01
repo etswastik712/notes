@@ -60,8 +60,9 @@ flowchart LR
 
 The historical development of thermodynamics follows the industrial revolution: practical considerations of engine efficiency lead to abstract ideas like entropy. An idealised **heat engine** takes heat $Q_H$ from a hot source, converts a part to work $W$, and dumps the rest $Q_C$ into a cold sink. Its **efficiency** is
 $$\eta=\frac W{Q_H}=\frac{Q_H-Q_C}{Q_H}\le1 .$$
-A **refrigerator** is the engine run backwards: it uses work $W$ to extract $Q_C$ from a cold system and dump $Q_H=Q_C+W$ at a higher temperature. Its figure of merit is
-$$\omega=\frac{Q_C}W=\frac{Q_C}{Q_H-Q_C} .$$
+> [!definition] Definition
+> A **refrigerator** is the engine run backwards: it uses work $W$ to extract $Q_C$ from a cold system and dump $Q_H=Q_C+W$ at a higher temperature. Its figure of merit is
+> $$\omega=\frac{Q_C}W=\frac{Q_C}{Q_H-Q_C} .$$
 
 The first law rules out **perpetual motion of the first kind** (work from nothing). It does not forbid an engine that makes work by freezing water to ice, extracting heat from a single reservoir: a **perpetual motion machine of the second kind**. That is ruled out by the second law: the natural direction of heat flow is from hotter to colder bodies.
 
@@ -77,8 +78,10 @@ The first law rules out **perpetual motion of the first kind** (work from nothin
 
 They are **equivalent**: if one is violated so is the other.
 
-> [!derivation] Equivalence (L2)
-> (a) *A Clausius-violating machine gives a Kelvin-violating one.* Suppose a machine moves heat $Q$ from $T_C$ to $T_H$ with no other effect. Run an ordinary engine between the same two temperatures, taking $Q_H$ from $T_H$, doing work $W=Q_H-Q_C$, dumping $Q_C$ at $T_C$. Adjust the engine so that $Q_C=Q$. The combination takes $Q_H-Q$ from $T_H$, delivers $W$, and leaves $T_C$ unchanged ($Q_C-Q=0$): all of the net heat taken is turned into work, violating Kelvin.
+> [!derivation] Derivation · Equivalence (L2)
+> **1.** (a) *A Clausius-violating machine gives a Kelvin-violating one.* Suppose a machine moves heat $Q$ from $T_C$ to $T_H$ with no other effect. Run an ordinary engine between the same two temperatures, taking $Q_H$ from $T_H$, doing work $W=Q_H-Q_C$, dumping $Q_C$ at $T_C$. Adjust the engine so that $Q_C=Q$.
+>
+> **2.** The combination takes $Q_H-Q$ from $T_H$, delivers $W$, and leaves $T_C$ unchanged ($Q_C-Q=0$): all of the net heat taken is turned into work, violating Kelvin.
 > (b) *A Kelvin-violating machine gives a Clausius-violating one.* Let it convert heat $Q$ entirely into work $Q$ and use that work to run a refrigerator, which moves heat from cold to hot: the net result is heat transferred from the colder to the hotter body at no cost.
 
 > [!pitfall] "Sole result"
@@ -105,9 +108,11 @@ Heat is not a function of state, so in general we do not know how to join two is
 > $$V_3=V_2(T_H/T_C)^{3/2}=4.303\ \text{L},\qquad V_4=V_1(T_H/T_C)^{3/2}=2.152\ \text{L},\qquad V_2/V_1=V_3/V_4 .$$
 > Heats: $Q_H=nRT_H\ln(V_2/V_1)=2882$ J; $Q_C=nRT_C\ln(V_3/V_4)=1729$ J; $W=Q_H-Q_C=1153$ J; **$\eta=0.400=1-T_C/T_H$** and $Q_C/Q_H=T_C/T_H=0.6000$. The equality $V_2/V_1=V_3/V_4$ is exactly what makes $Q_H/Q_C=T_H/T_C$ for the ideal gas.
 
-> [!derivation] Carnot's theorem and corollary
+> [!derivation] Derivation · Carnot's theorem and corollary
 > **Theorem.** No engine operating between two reservoirs ($T_H,T_C$) is more efficient than a Carnot engine operating between them.
-> *Proof.* Let the Carnot engine run **backward** as a refrigerator, driven by the work of the other engine. Call the heats of the other engine $Q_H,Q_C$ and of the Carnot engine $Q_H',Q_C'$, with the same work $W$ involved. The net effect is to transfer $Q_H-Q_H'=Q_C-Q_C'$ from $T_H$ to $T_C$. By Clausius's statement this cannot be negative, so $Q_H\ge Q_H'$. With the same $W$,
+
+> [!proof] Proof · Carnot's theorem and corollary
+> Let the Carnot engine run **backward** as a refrigerator, driven by the work of the other engine. Call the heats of the other engine $Q_H,Q_C$ and of the Carnot engine $Q_H',Q_C'$, with the same work $W$ involved. The net effect is to transfer $Q_H-Q_H'=Q_C-Q_C'$ from $T_H$ to $T_C$. By Clausius's statement this cannot be negative, so $Q_H\ge Q_H'$. With the same $W$,
 > $$\frac W{Q_H}\le\frac W{Q_H'}\ \Longrightarrow\ \eta_{\rm Carnot}\ge\eta_{\rm any}.\ \square$$
 > **Corollary.** All reversible (Carnot) engines between the same two temperatures have the **same** universal efficiency $\eta(T_H,T_C)$, since each can run the other backward.
 
@@ -116,12 +121,18 @@ Heat is not a function of state, so in general we do not know how to join two is
 
 Since the maximum efficiency depends only on the two temperatures and **not on the material**, it can define a temperature scale independent of any substance (unlike the ideal-gas scale, which depends on the dilute-gas limit).
 
-> [!derivation] $1-\eta=T_C/T_H$
-> Run two Carnot engines in series, one between $T_1>T_2$, the other between $T_2>T_3$, the second taking the heat $Q_2$ the first dumps. The combination is a Carnot engine between $T_1$ and $T_3$. With $Q_2=Q_1[1-\eta(T_1,T_2)]$ and $Q_3=Q_2[1-\eta(T_2,T_3)]=Q_1[1-\eta(T_1,T_3)]$,
+> [!derivation] Derivation · $1-\eta=T_C/T_H$
+> **1.** Run two Carnot engines in series, one between $T_1>T_2$, the other between $T_2>T_3$, the second taking the heat $Q_2$ the first dumps.
+>
+> **2.** The combination is a Carnot engine between $T_1$ and $T_3$.
+>
+> **3.** With $Q_2=Q_1[1-\eta(T_1,T_2)]$ and $Q_3=Q_2[1-\eta(T_2,T_3)]=Q_1[1-\eta(T_1,T_3)]$,
 > $$1-\eta(T_1,T_3)=\big[1-\eta(T_1,T_2)\big]\big[1-\eta(T_2,T_3)\big].$$
 > This forces $1-\eta(T_1,T_2)=f(T_2)/f(T_1)$; by convention $f(T)=T$:
 > $$\boxed{\ \frac{Q_C}{Q_H}=\frac{T_C}{T_H},\qquad\eta(T_H,T_C)=\frac{T_H-T_C}{T_H}=1-\frac{T_C}{T_H}\ }$$
-> The proportionality constant is fixed, as before, by the triple point of water at $273.16$ K. For the ideal-gas Carnot cycle of §3 this $T$ equals the ideal-gas temperature, so the two scales **coincide**.
+> The proportionality constant is fixed, as before, by the triple point of water at $273.16$ K.
+>
+> **4.** For the ideal-gas Carnot cycle of §3 this $T$ equals the ideal-gas temperature, so the two scales **coincide**.
 
 All thermodynamic temperatures are **positive**: by $Q_C/Q_H=T_C/T_H$ the heat extracted at $T$ is proportional to $T$. If a **negative** temperature existed, an engine between it and a positive one would extract heat from **both** reservoirs and convert the sum entirely to work, violating Kelvin.
 
@@ -134,10 +145,10 @@ All thermodynamic temperatures are **positive**: by $Q_C/Q_H=T_C/T_H$ the heat e
 > [!intuition] Entropy is what's conserved in a reversible round trip
 > $\delta Q$ is not exact, but $\delta Q_{\rm rev}/T$ is: dividing by $T$ turns heat into the change of a state function. In an irreversible process the total entropy goes *up*.
 
-> [!key] Clausius's theorem
+> [!theorem] Clausius's theorem
 > For **any** cyclic transformation (reversible or not), $\displaystyle\oint\frac{\bar\mathrm dQ}T\le0$, where $\bar\mathrm dQ$ is the heat supplied to the system at temperature $T$ (the temperature at the boundary where the heat enters).
 
-> [!derivation] Proof sketch (L2)
+> [!proof] Proof sketch (L2)
 > Divide the cycle into infinitesimal steps in which the system receives $\bar\mathrm dQ$ and $\bar\mathrm dW$ (it need not be in equilibrium). Connect each heat exchange to a Carnot engine whose other port is a fixed reservoir at $T_0$. To deliver $\bar\mathrm dQ$ at $T$ the engine takes $\bar\mathrm dQ_R=T_0\,\bar\mathrm dQ/T$ from the reservoir. After one cycle system and engines return to their states; the net effect is heat $Q_R=\oint\bar\mathrm dQ_R$ extracted from one reservoir and converted to work. By Kelvin, $Q_R\le0$, so $T_0\oint\bar\mathrm dQ/T\le0$.
 
 **Consequences.**
@@ -224,7 +235,7 @@ For a heat engine between fixed reservoirs, $\eta=1-Q_c/Q_h\le1-T_c/T_h$ using p
 10. **Negative temperature.** Explain why a negative thermodynamic temperature would violate the Kelvin statement.
 11. **[Tutorial 1, Q4]** If body A is losing heat to body B, entropy generation is always positive. Prove it, first for two reservoirs and then for two finite bodies of heat capacities $C_A$, $C_B$; evaluate for $C_A=C_B=1000$ J K$^{-1}$ at 500 K and 300 K. #quiz/th-tut1
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $\eta=(1000-700)/1000=0.30$; Carnot bound $1-300/600=0.50$. Allowed ($0.30<0.50$). Rejecting 400 J gives $\eta=0.60>0.50$: **impossible** (violates Carnot's theorem).
 > 2. $Q_C=1000-600=400$ J. $\oint\bar\mathrm dQ/T=1000/500-400/300=2-1.333=+0.667$ J K$^{-1}>0$: violates Clausius's theorem, so **not allowed** ($\eta=0.60>0.40$).
 > 3. $\omega=T_C/(T_H-T_C)=270/30=9$, so $W_{\min}=1000/9=111$ W; heat to the room $=1000+111=1111$ W.

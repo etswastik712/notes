@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Surface Temperature Field Survey
 
-An observational sampling methodology where surface temperatures across varied materials, vegetative ground cover, and shading conditions are systematically recorded alongside geospatial coordinates and timestamps.
+> [!result] Source note
+> An observational sampling methodology where surface temperatures across varied materials, vegetative ground cover, and shading conditions are systematically recorded alongside geospatial coordinates and timestamps.
 
 ## Links
 

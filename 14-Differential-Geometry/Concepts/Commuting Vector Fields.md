@@ -15,11 +15,11 @@ tags: [subject/diff-geometry, type/concept, extra/book, src/lecture-notes, src/b
 > [!syllabus] In the syllabus vs extra
 > 🟡 **extra · book:** [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=251|Lee Thm 9.44, p. 233]].
 
+> [!definition] Definition
+> $[V,W]=0$ iff $VWf=WVf$ for all $f$ iff **the flows commute**: $\theta_t\psi_s=\psi_s\theta_t$ (Thm 9.44; for non-complete fields wherever both sides are defined). In general $\theta_t\psi_s-\psi_s\theta_t\approx-st[V,W]$; for $V=\partial_x$, $W=x\partial_y$ it is exactly $-st\,\partial_y$.
+
 > [!intuition] In one picture
 > Two vector fields commute when it does not matter in which order you flow along them.
-
-> [!key] Definition
-> $[V,W]=0$ iff $VWf=WVf$ for all $f$ iff **the flows commute**: $\theta_t\psi_s=\psi_s\theta_t$ (Thm 9.44; for non-complete fields wherever both sides are defined). In general $\theta_t\psi_s-\psi_s\theta_t\approx-st[V,W]$; for $V=\partial_x$, $W=x\partial_y$ it is exactly $-st\,\partial_y$.
 
 $E=x\partial_x+y\partial_y$ and $R=-y\partial_x+x\partial_y$ commute (dilations and rotations commute); $\partial_x$ and $x\partial_y$ do not. HW9 Q4: $[X,Y]=0\iff\exp tX\exp sY=\exp sY\exp tX$ ([[DM14 One-Parameter Subgroups and the Exponential Map]]). Simultaneous straightening: [[Commuting Frame]].
 

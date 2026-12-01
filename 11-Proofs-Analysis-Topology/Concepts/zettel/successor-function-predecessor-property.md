@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Successor Function Predecessor Property
 
-Every element of a Peano system distinct from the distinguished element 1 is the successor of exactly one element.
+> [!result] Source note
+> Every element of a Peano system distinct from the distinguished element 1 is the successor of exactly one element.
 
 $$n \neq 1 \implies \exists! m \in \mathbb{N} \text{ such that } n = s(m)$$
 

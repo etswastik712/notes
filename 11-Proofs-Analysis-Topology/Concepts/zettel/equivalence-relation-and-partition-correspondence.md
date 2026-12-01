@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Equivalence Relation and Partition Correspondence
 
-An equivalence relation on a set canonically partitions the set into equivalence classes; conversely, any partition of a set induces an equivalence relation whose classes are the blocks of the partition.
+> [!result] Source note
+> An equivalence relation on a set canonically partitions the set into equivalence classes; conversely, any partition of a set induces an equivalence relation whose classes are the blocks of the partition.
 
 ## Links
 - needs:: [[zettel/equivalence-relation]] — The correspondence demonstrates a bijection between equivalence relations on A and partitions of A

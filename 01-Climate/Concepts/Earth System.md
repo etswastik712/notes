@@ -15,11 +15,11 @@ tags: [subject/climate, type/concept, taught, extra/book, src/argha, status/draf
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** interacting spheres exchanging matter and energy, Amsterdam declaration, tipping points (Argha L1 sl. 5–8) · 🟡 **extra book:** systems vocabulary, feedback loops, Daisyworld (Kump et al. Ch. 2)
 
+> [!definition] Definition
+> The **Earth system** is the set of interacting **spheres** (atmosphere, hydrosphere/ocean, cryosphere, biosphere, lithosphere, and the anthroposphere) that **exchange matter and energy**, so that a change in one is sensed by the others. It behaves as a single, self-regulating system (Amsterdam Declaration, 2001).
+
 > [!intuition] In one picture
 > A human body: organs (heart, lungs, brain) connected by blood and nerves. You cannot understand a fever from the heart alone. The Earth system's "organs" are the atmosphere, ocean, ice, life, rock and people, connected by fluxes of heat, water, carbon and momentum.
-
-> [!key] Definition
-> The **Earth system** is the set of interacting **spheres** (atmosphere, hydrosphere/ocean, cryosphere, biosphere, lithosphere, and the anthroposphere) that **exchange matter and energy**, so that a change in one is sensed by the others. It behaves as a single, self-regulating system (Amsterdam Declaration, 2001).
 
 - A **system** has components, a **state** (the set of important attributes at a time) and **links**; links can be **positive** (amplifying) or **negative** (stabilising) **feedbacks**; equilibria may be stable or unstable.
 - **Reservoirs and residence times:** $\tau=M/F$. Atmospheric water: 9 days; ocean: 3,200 yr ([[CL01 Earth as a System]]).

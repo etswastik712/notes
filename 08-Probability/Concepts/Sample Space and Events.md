@@ -15,11 +15,11 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[ilovepdf_merged-1.pdf#page=3|class notes 6 Aug]].
 
+> [!definition] Definition
+> The **sample space** $S$ (or $\Omega$) is the set of all possible outcomes of a random experiment; an **event** is a subset $E\subset S$. Events combine as sets: $E\cup F$ (either), $E\cap F$ (both), $E^c=S\setminus E$ (not); $E,F$ are **mutually exclusive** if $E\cap F=\varnothing$.
+
 > [!intuition] In one picture
 > List everything that could happen (the sample space); an event is any subset of that list you might ask about.
-
-> [!key] Definition
-> The **sample space** $S$ (or $\Omega$) is the set of all possible outcomes of a random experiment; an **event** is a subset $E\subset S$. Events combine as sets: $E\cup F$ (either), $E\cap F$ (both), $E^c=S\setminus E$ (not); $E,F$ are **mutually exclusive** if $E\cap F=\varnothing$.
 
 ## De Morgan's laws
 $$\Big(\bigcup_iE_i\Big)^c=\bigcap_iE_i^c,\qquad\Big(\bigcap_iE_i\Big)^c=\bigcup_iE_i^c .$$

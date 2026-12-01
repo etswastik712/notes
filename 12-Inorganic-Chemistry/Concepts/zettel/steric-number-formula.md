@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Steric Number Formula
 
-An arithmetic rule to compute the total coordination and lone pair index Z for a polyatomic molecule or ion to assign the corresponding hybridization state.
+> [!result] Source note
+> An arithmetic rule to compute the total coordination and lone pair index Z for a polyatomic molecule or ion to assign the corresponding hybridization state.
 
 $$Z = \frac{V + M - C + A}{2}$$
 

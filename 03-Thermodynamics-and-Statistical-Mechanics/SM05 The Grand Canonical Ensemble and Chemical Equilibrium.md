@@ -69,10 +69,11 @@ $$\boxed{\ p_i=\frac{e^{-\beta(E_i-\mu N_i)}}{\mathcal Z},\qquad\mathcal Z(T,V,\
 
 ## 2. Thermodynamics from $\mathcal Z$
 
-Define the **grand potential**
-$$\Phi(T,V,\mu)=-k_BT\ln\mathcal Z=E-TS-\mu N\qquad([[Grand Potential]]).$$
-It is the Legendre transform of $F$: for large $N$ the sum $\sum_Nz^NZ_N=\sum_N e^{\beta(\mu N-F(N))}$ is dominated by its largest term (SM01 §5.1), at the $N^*$ where $\mu=\partial F/\partial N$, giving $\ln\mathcal Z=\beta(\mu N^*-F(N^*))$, i.e. $\Phi=F-\mu N$ ([[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=130|K eqs. (4.105)–(4.106)]]). Its differential is $\mathrm d\Phi=-S\,\mathrm dT-P\,\mathrm dV-N\,\mathrm d\mu$, so
-$$\langle N\rangle=-\frac{\partial\Phi}{\partial\mu}=k_BT\frac{\partial\ln\mathcal Z}{\partial\mu}=z\frac{\partial\ln\mathcal Z}{\partial z},\qquad S=-\frac{\partial\Phi}{\partial T},\qquad P=-\frac{\partial\Phi}{\partial V}.$$
+> [!definition] Definition
+> Define the **grand potential**
+> $$\Phi(T,V,\mu)=-k_BT\ln\mathcal Z=E-TS-\mu N\qquad([[Grand Potential]]).$$
+> It is the Legendre transform of $F$: for large $N$ the sum $\sum_Nz^NZ_N=\sum_N e^{\beta(\mu N-F(N))}$ is dominated by its largest term (SM01 §5.1), at the $N^*$ where $\mu=\partial F/\partial N$, giving $\ln\mathcal Z=\beta(\mu N^*-F(N^*))$, i.e. $\Phi=F-\mu N$ ([[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=130|K eqs. (4.105)–(4.106)]]). Its differential is $\mathrm d\Phi=-S\,\mathrm dT-P\,\mathrm dV-N\,\mathrm d\mu$, so
+> $$\langle N\rangle=-\frac{\partial\Phi}{\partial\mu}=k_BT\frac{\partial\ln\mathcal Z}{\partial\mu}=z\frac{\partial\ln\mathcal Z}{\partial z},\qquad S=-\frac{\partial\Phi}{\partial T},\qquad P=-\frac{\partial\Phi}{\partial V}.$$
 
 > [!key] $\Phi=-PV$
 > For a *uniform, extensive* system $\Phi(T,\lambda V,\mu)=\lambda\Phi(T,V,\mu)$ (only $V$ is extensive among the arguments), so $\Phi=V\,\partial_V\Phi=-PV$. Therefore **$\ln\mathcal Z=PV/k_BT$**: the logarithm of the grand partition function *is* the equation of state. (This fails when surface terms matter: for a system with a surface of area $A$ and surface tension $\gamma$, $\Phi=-PV+\gamma A$.)
@@ -86,8 +87,10 @@ which is the static fluctuation–response relation of SM03 §2.6 with the field
 > [!intuition] A vessel can be easy or hard to fill
 > If a small rise in chemical potential produces a large rise in average occupancy, the equilibrium number also fluctuates more. Compressibility gives that response in bulk.
 
-> [!derivation] $\mathrm{Var}\,N$ in terms of the compressibility ([[Number Fluctuations]])
-> At fixed $T$ the Gibbs–Duhem relation gives $\mathrm d\mu=\mathrm dP/n$ with $n=N/V$. The isothermal compressibility is $\kappa_T=\frac1n\big(\partial n/\partial P\big)_T$, so $(\partial n/\partial\mu)_T=n\,(\partial n/\partial P)_T=n^2\kappa_T$ and $(\partial N/\partial\mu)_{T,V}=Vn^2\kappa_T=N^2\kappa_T/V$. Insert in (GC-1):
+> [!derivation] Derivation · $\mathrm{Var}\,N$ in terms of the compressibility ([[Number Fluctuations]])
+> **1.** At fixed $T$ the Gibbs–Duhem relation gives $\mathrm d\mu=\mathrm dP/n$ with $n=N/V$.
+>
+> **2.** The isothermal compressibility is $\kappa_T=\frac1n\big(\partial n/\partial P\big)_T$, so $(\partial n/\partial\mu)_T=n\,(\partial n/\partial P)_T=n^2\kappa_T$ and $(\partial N/\partial\mu)_{T,V}=Vn^2\kappa_T=N^2\kappa_T/V$. Insert in (GC-1):
 > $$\boxed{\ \mathrm{Var}\,N=\frac{N^2\,k_BT\,\kappa_T}{V}\ ,\qquad\frac{\mathrm{Var}\,N}{\langle N\rangle}=n\,k_BT\,\kappa_T\ }$$
 > The relative fluctuation $\sigma_N/\langle N\rangle=\sqrt{k_BT\kappa_T/V}\sim1/\sqrt N$.
 
@@ -215,12 +218,20 @@ Each potential is the **Legendre transform** of the one above in the variable th
 
 **As an escape tendency.** In equilibrium between two phases or two regions $\mu$ is equal; the **difference** $\Delta\mu$ drives net transport. For an ideal gas $\mu(P_2)-\mu(P_1)=k_BT\ln(P_2/P_1)$: N$_2$ at 300 K compressed from 1 to 10 atm gains $k_BT\ln10=0.0595$ eV per molecule, $=5.74$ kJ mol$^{-1}$ (recomputed).
 
-> [!derivation] Widom's insertion formula ([[Widom Insertion Method]])
-> $\mu=F_{N+1}-F_N=-k_BT\ln(Z_{N+1}/Z_N)$. Write $Z_N=\dfrac1{N!\lambda^{3N}}\int\mathrm d^{3N}q\,e^{-\beta U_N}$ and let $\Delta U(\mathbf q';\mathbf q)$ be the interaction energy of an added particle at $\mathbf q'$ with the other $N$, so $U_{N+1}=U_N+\Delta U$. Then
+> [!derivation] Derivation · Widom's insertion formula ([[Widom Insertion Method]])
+> **1.** $\mu=F_{N+1}-F_N=-k_BT\ln(Z_{N+1}/Z_N)$. Write $Z_N=\dfrac1{N!\lambda^{3N}}\int\mathrm d^{3N}q\,e^{-\beta U_N}$ and let $\Delta U(\mathbf q';\mathbf q)$ be the interaction energy of an added particle at $\mathbf q'$ with the other $N$, so $U_{N+1}=U_N+\Delta U$.
+>
+> **2.** Then
 > $$\frac{Z_{N+1}}{Z_N}=\frac1{(N+1)\lambda^3}\int\mathrm d^3q'\,\Big\langle e^{-\beta\Delta U(\mathbf q';\mathbf q)}\Big\rangle_N=\frac V{(N+1)\lambda^3}\big\langle e^{-\beta\Delta U}\big\rangle,$$
-> where $\langle\cdot\rangle$ averages over the $N$-particle canonical ensemble *and* over the position $\mathbf q'$ of the ghost, uniform in $V$. Hence
+> where $\langle\cdot\rangle$ averages over the $N$-particle canonical ensemble *and* over the position $\mathbf q'$ of the ghost, uniform in $V$.
+>
+> **3.** Hence
 > $$\mu=k_BT\ln\frac{(N+1)\lambda^3}V-k_BT\ln\big\langle e^{-\beta\Delta U}\big\rangle\ \Longrightarrow\ \mu=\mu_{\rm id}+\mu_{\rm ex},\qquad\mu_{\rm ex}=-k_BT\ln\big\langle e^{-\beta\Delta U}\big\rangle .$$
-> $\mu_{\rm ex}$ is the **excess chemical potential**: the free-energy cost of making room for the ghost molecule. For an ideal gas $\Delta U=0$ and $\mu_{\rm ex}=0$. For hard spheres $e^{-\beta\Delta U}=1$ when the ghost fits and $0$ when it overlaps, so $\mu_{\rm ex}=-k_BT\ln p_{\rm fit}$ with $p_{\rm fit}$ the probability that a random point is the centre of a free cavity: the *scaled-particle* picture of dense fluids. The formula is used as a computational method (insert test molecules into a Monte Carlo or molecular-dynamics snapshot; SM26, planned).
+> $\mu_{\rm ex}$ is the **excess chemical potential**: the free-energy cost of making room for the ghost molecule.
+>
+> **4.** For an ideal gas $\Delta U=0$ and $\mu_{\rm ex}=0$. For hard spheres $e^{-\beta\Delta U}=1$ when the ghost fits and $0$ when it overlaps, so $\mu_{\rm ex}=-k_BT\ln p_{\rm fit}$ with $p_{\rm fit}$ the probability that a random point is the centre of a free cavity: the *scaled-particle* picture of dense fluids.
+>
+> **5.** The formula is used as a computational method (insert test molecules into a Monte Carlo or molecular-dynamics snapshot; SM26, planned).
 
 > [!connection] Chemical potential in the vault
 > $\mu$ appears in the Clausius–Clapeyron relation (equal $\mu$ in two phases, [[TH05 Potentials Maxwell Relations Stability and the Third Law]], [[Clausius-Clapeyron Relation]]), the saturation vapour pressure of [[CL05 Thermodynamic State of the Atmosphere]], the Nernst potential of neurons (electrochemical potential $\mu+q\phi$ equal across a membrane: the same equilibrium condition), the Fermi level of a metal or semiconductor (SM12) and the photon gas ($\mu=0$ because photon number is not conserved, SM11).
@@ -270,7 +281,7 @@ Each potential is the **Legendre transform** of the one above in the variable th
 11. **Legendre transform.** Show that $\Phi(T,V,\mu)=\min_N[F(T,V,N)-\mu N]$ for large $N$ and find the width of $P(N)$.
 12. **Recombination.** With $n_B=0.25(1+z)^3$ m$^{-3}$, $T=2.725(1+z)$ K, check that at $z=1380$ ($T=3760$ K) the Saha ionised fraction is $0.5$.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $\ln\mathcal Z$ is a cumulant generating function in $\beta\mu$: $\partial_{\beta\mu}^2\ln\mathcal Z=\mathrm{Var}N$, so $\mathrm{Var}N=k_BT\,\partial_\mu\langle N\rangle$. Ideal gas: $\langle N\rangle=zV/\lambda^3$ is $\propto e^{\beta\mu}$, so $\partial_\mu\langle N\rangle=\beta\langle N\rangle$ and $\mathrm{Var}N=\langle N\rangle$.
 > 2. Poisson: $P(0)=e^{-3}=0.0498$; $P(N\ge10)=1.10\times10^{-3}$; $\sigma/\langle N\rangle=1/\sqrt3=0.577$.
 > 3. $nk_BT\kappa_T=3.34\times10^{28}\times4.04\times10^{-21}\times4.59\times10^{-10}=0.062$; $\langle N\rangle=33.4$, $\sigma_N=\sqrt{0.062\times33.4}=1.44$ (ideal gas of the same density: $\sqrt{33.4}=5.8$): the liquid is $16\times$ less fluctuating in variance.

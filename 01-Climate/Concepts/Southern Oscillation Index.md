@@ -15,11 +15,11 @@ tags: [subject/climate, type/concept, taught, src/neena, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** Neena Lecture 23, p. 19 (2025)–20.
 
+> [!definition] Definition
+> SOI = SLP(Tahiti) − SLP(Darwin) (normally positive); strongly positive = strong Walker cell (La Niña), negative in El Niño. Niño index = SST anomaly averaged over an eastern-equatorial-Pacific box.
+
 > [!intuition] In one picture
 > The sea-level pressure difference between Tahiti and Darwin, a gauge of the Walker circulation.
-
-> [!key] Definition
-> SOI = SLP(Tahiti) − SLP(Darwin) (normally positive); strongly positive = strong Walker cell (La Niña), negative in El Niño. Niño index = SST anomaly averaged over an eastern-equatorial-Pacific box.
 
 Sir Gilbert Walker, 1920.
 

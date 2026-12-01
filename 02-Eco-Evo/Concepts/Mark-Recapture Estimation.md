@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, extra/book, extra/beyond, src/paper, src/o
 > [!syllabus] In the syllabus vs extra
 > 🟡 **extra · book:** Karanth and Nichols (2010), non-invasive tiger survey chapter (paper tier)  ·  🔵 **extra · beyond:** the estimator and its assumptions
 
+> [!definition] Definition
+> Lincoln-Petersen: mark $M$ animals and release; later catch $n$, of which $m$ are marked; then $\hat N=Mn/m$ (less biased: $\hat N=\frac{(M+1)(n+1)}{m+1}-1$). Assumes a closed population and equal capture probability. With capture probability $p$ and $C$ animals counted, $N=C/p$.
+
 > [!intuition] In one picture
 > Mark some animals and release them. If a later sample has a large share of marked animals, the population is small; a small share means it is large.
-
-> [!key] Definition
-> Lincoln-Petersen: mark $M$ animals and release; later catch $n$, of which $m$ are marked; then $\hat N=Mn/m$ (less biased: $\hat N=\frac{(M+1)(n+1)}{m+1}-1$). Assumes a closed population and equal capture probability. With capture probability $p$ and $C$ animals counted, $N=C/p$.
 
 ## Estimators and their precision
 $M$ animals are marked; a later sample of $n$ contains $m$ marked. Equal chances give $m/n\approx M/N$, so $\hat N_{LP}=Mn/m$ (Lincoln-Petersen). The Chapman form $\hat N=\frac{(M+1)(n+1)}{m+1}-1$ has less small-sample bias, with variance $\frac{(M+1)(n+1)(M-m)(n-m)}{(m+1)^2(m+2)}$.

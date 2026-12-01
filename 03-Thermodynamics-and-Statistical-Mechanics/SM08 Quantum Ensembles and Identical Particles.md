@@ -3,12 +3,13 @@ title: SM08 Quantum Ensembles and Identical Particles
 aliases: [SM08, quantum statistical mechanics chapter, density matrix chapter, identical particles chapter, bosons and fermions chapter, symmetrisation chapter]
 subject: thermo
 type: chapter
+scope: [extra-book, extra-beyond]
 chapter: SM08
 part: II-B
 by: [book, own-notes]
 status: draft
 prereq: ["[[SM05 The Grand Canonical Ensemble and Chemical Equilibrium]]", "[[QM09 The Stern-Gerlach Experiment and Spin]]"]
-tags: [subject/thermo, type/chapter, src/book, src/own-notes, status/draft]
+tags: [subject/thermo, type/chapter, src/book, src/own-notes, status/draft, extra/book, extra/beyond]
 ---
 # SM08 · Quantum Ensembles and Identical Particles
 
@@ -125,6 +126,17 @@ $$\Omega_{\rm dist}=g^N,\qquad\Omega_{\rm bosons}=\binom{N+g-1}{N},\qquad\Omega_
 > [!example] Two particles in a box (recomputed; Fig. SM8.1D)
 > Put two particles in levels 1 and 2 of an infinite well of width $L$: $\varphi_n=\sqrt{2/L}\sin(n\pi x/L)$. Distinguishable: $\langle(x_1-x_2)^2\rangle/L^2=\langle x^2\rangle_1+\langle x^2\rangle_2-2\langle x\rangle_1\langle x\rangle_2=0.2827+0.3207-0.5=0.1033$. For the symmetric/antisymmetric combinations $\langle(x_1-x_2)^2\rangle=0.1033\mp2|\langle1|x|2\rangle|^2$ with $\langle1|x|2\rangle=-16L/(9\pi^2)=-0.1801L$: **bosons $0.0384$, fermions $0.1682$**, a ratio of $4.4$ in the mean square, i.e. $2.1$ in the rms separation. *Pure exchange symmetry, with no interaction, changes the rms separation by a factor of 2*: fermions stay apart (the exchange hole), bosons sit closer. (Why the sign: the exchange term $\mp2|\langle1|x|2\rangle|^2$ comes from the cross terms $\varphi_1(x_1)\varphi_2(x_2)\varphi_2(x_1)\varphi_1(x_2)$ of $|\psi_\pm|^2$, which are large where $x_1\approx x_2$; the $+$ combination piles probability there and the $-$ combination removes it.)
 
+> [!example] Worked example · Why two identical quanta change the counting
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> Use two one-particle orbitals and two particles. First count assignments to labelled slots, then identify the physical exchange symmetry.
+>
+> **1.** Distinguishable slots give $aa,ab,ba,bb$. For identical bosons, $ab$ and $ba$ give one symmetrised state. The three occupations are $(2,0),(1,1),(0,2)$.
+>
+> **2.** For identical fermions with the orbital labels specifying the complete one-particle states, repeated labels give zero antisymmetrised state. Only $(1,1)$ remains.
+>
+> **3.** Adding an unresolved spin label would change the count of complete one-particle states. State precisely what each orbital label includes before comparing occupation formulas.
+
 ## 5. The ideal quantum gas
 
 > [!intuition] The occupation limit shapes the whole gas
@@ -233,7 +245,7 @@ $$\ln\frac{f}{1+\epsilon f}=\alpha-\beta\varepsilon\ \ \Longrightarrow\ \ f=\fra
 11. **Quantum Boltzmann.** Show that the bracket in the Uehling–Uhlenbeck collision integral vanishes if and only if $\ln[f/(1+\epsilon f)]$ is additive in collisions, and obtain FD/BE.
 12. **Exchange hole.** Two same-spin electrons in a metal with $n=8.5\times10^{28}$ m$^{-3}$ at 300 K: compare $\lambda$ with the spacing and say whether classical statistics can be used.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $x=\mu_BB/k_BT=0.672$, $|\mathbf r|=\tanh x=0.586$; eigenvalues $(1\pm r)/2=0.793,\ 0.207$; purity $\tfrac12(1+r^2)=0.672$; $S=-\sum\lambda\ln\lambda=0.510$. Purity $0.55$ needs $r^2=0.10$, $r=0.316$, $x=\mathrm{artanh}(0.316)=0.327$, so $T=\mu_BB/(0.327k_B)=2.05$ K.
 > 2. $\mathrm{Tr}\hat\rho^2=\sum p_i^2\le(\sum p_i)^2=1$ with equality iff only one $p_i\ne0$ (pure); $\mathbb 1/d$ gives $d\cdot d^{-2}=1/d$.
 > 3. $\int\frac{\mathrm d^3k}{(2\pi)^3}e^{\mathrm i\mathbf k\cdot\mathbf\Delta-\beta\hbar^2k^2/2m}=(m/2\pi\beta\hbar^2)^{3/2}e^{-m|\mathbf\Delta|^2/2\beta\hbar^2}$; with $\lambda^2=2\pi\beta\hbar^2/m$ this is $\lambda^{-3}e^{-\pi|\mathbf\Delta|^2/\lambda^2}$. Trace: $\int\mathrm d^3r\,\lambda^{-3}=V/\lambda^3$.

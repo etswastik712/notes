@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Lie Subgroup-Subalgebra Correspondence
 
-For any Lie algebra g and any Lie subalgebra h of g, there is a unique connected Lie subgroup H of G such that the Lie algebra of H is h.
+> [!result] Source note
+> For any Lie algebra g and any Lie subalgebra h of g, there is a unique connected Lie subgroup H of G such that the Lie algebra of H is h.
 
 ## Links
 - needs:: [[zettel/group]] — Lie subgroups are subgroups that carry a compatible smooth manifold structure

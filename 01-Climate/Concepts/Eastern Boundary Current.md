@@ -15,11 +15,11 @@ tags: [subject/climate, type/concept, taught, extra/book, src/neena, src/book, s
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** Neena Lecture 22, p. 12 (2025); Hartmann pp. 214–216.
 
+> [!definition] Definition
+> California, Canary, Benguela, Peru/Humboldt; cold SST (below the zonal mean), upwelling, stratocumulus and fog; best developed in northern summer and year-round in the south.
+
 > [!intuition] In one picture
 > A broad, shallow, cold current flowing towards the equator along the eastern edge of a basin.
-
-> [!key] Definition
-> California, Canary, Benguela, Peru/Humboldt; cold SST (below the zonal mean), upwelling, stratocumulus and fog; best developed in northern summer and year-round in the south.
 
 Cool the climate of the coasts they pass.
 

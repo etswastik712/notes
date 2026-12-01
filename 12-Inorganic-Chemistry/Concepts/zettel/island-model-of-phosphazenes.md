@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Island Model of Phosphazenes
 
-A bonding scheme for cyclic phosphazenes wherein phosphorus dxz and dyz orbitals hybridize to form directed orbitals pointing toward adjacent nitrogen atoms, forming three-center pi bonds that limit delocalization to discrete three-atom islands interrupted by nodes at each phosphorus center.
+> [!result] Source note
+> A bonding scheme for cyclic phosphazenes wherein phosphorus dxz and dyz orbitals hybridize to form directed orbitals pointing toward adjacent nitrogen atoms, forming three-center pi bonds that limit delocalization to discrete three-atom islands interrupted by nodes at each phosphorus center.
 
 ## Links
 

@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Free Particle on an Infinite Line
 
-A quantum particle in zero potential across the entire real axis whose solutions are plane waves with unrestricted real wave numbers, generating a continuous non-negative energy spectrum.
+> [!result] Source note
+> A quantum particle in zero potential across the entire real axis whose solutions are plane waves with unrestricted real wave numbers, generating a continuous non-negative energy spectrum.
 
 $$k^2 = \frac{2mE}{\hbar^2}$$
 

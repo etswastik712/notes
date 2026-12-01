@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, extra/book, extra/beyond, src/book, src/own-not
 > [!syllabus] In the syllabus vs extra
 > 🟡 **extra · book** (a standard exercise in Griffiths). · 🔵 **extra · beyond:** the derivation from $\mathrm d\langle xp\rangle/\mathrm dt=0$ and the numerical checks.
 
+> [!theorem] Theorem · Virial Theorem
+> $2\langle T\rangle=\Big\langle x\dfrac{\mathrm dV}{\mathrm dx}\Big\rangle$; for $V=c\,x^s$: $\ 2\langle T\rangle=s\langle V\rangle$.
+
 > [!intuition] In one picture
 > In a stationary state, kinetic and potential energy are locked together by the shape of the well.
-
-> [!key] Definition
-> $2\langle T\rangle=\Big\langle x\dfrac{\mathrm dV}{\mathrm dx}\Big\rangle$; for $V=c\,x^s$: $\ 2\langle T\rangle=s\langle V\rangle$.
 
 ## Derivation
 $[\hat H,\hat x\hat p]=-i\hbar\hat p^2/m+i\hbar\hat xV'$, so $\frac{\mathrm d}{\mathrm dt}\langle\hat x\hat p\rangle=2\langle T\rangle-\langle xV'\rangle$ (Ehrenfest); in a stationary state it is $0$.

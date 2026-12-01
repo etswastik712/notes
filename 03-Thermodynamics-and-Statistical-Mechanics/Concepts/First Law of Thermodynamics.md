@@ -17,7 +17,7 @@ tags: [subject/thermo, type/concept, extra/book, src/book, status/draft, quiz/th
 
 <span class="scope-extra-book">extra · book</span>
 
-> [!key] Statement
+> [!result] Statement
 > Energy is conserved: the change in internal energy of a system equals the heat added minus the work done by the system, $\mathrm dU=\delta Q-\delta W$. For a unit mass of gas doing only expansion work $p\,\mathrm d\alpha$ ($\alpha=1/\rho$ the specific volume):
 > $$\mathrm dq=c_v\,\mathrm dT+p\,\mathrm d\alpha=c_p\,\mathrm dT-\alpha\,\mathrm dp .$$
 

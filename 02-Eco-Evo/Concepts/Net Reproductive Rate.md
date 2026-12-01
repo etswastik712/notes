@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, extra/beyond, src/slides, status/d
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** $R_0$ as the average number of offspring per individual ([[02_StageStructuredDynamics_11-Aug-2026.pdf#page=10|slide 10]])  ·  🔵 **extra · beyond:** generation time, $r\approx\ln R_0/T$, Euler-Lotka equation
 
+> [!definition] Definition
+> $$R_0=\sum_x l_x m_x$$ the mean number of offspring produced by a newborn over its lifetime. $R_0>1$: the population grows from generation to generation; $R_0<1$: it declines. From the slide's table the column sum is $\approx 2.42$.
+
 > [!intuition] In one picture
 > If the average newborn leaves more than one newborn behind, each generation is larger than the last.
-
-> [!key] Definition
-> $$R_0=\sum_x l_x m_x$$ the mean number of offspring produced by a newborn over its lifetime. $R_0>1$: the population grows from generation to generation; $R_0<1$: it declines. From the slide's table the column sum is $\approx 2.42$.
 
 ## From $R_0$ to a rate per unit time
 $R_0=\sum_xl_xm_x$ is a growth factor *per generation*. To convert it, you need the generation length: $T=\sum_xx\,l_xm_x/R_0$ (the mean age of reproduction), and then $r\approx\ln R_0/T$. The exact $r$ solves the **Euler-Lotka equation** $\sum_xe^{-rx}l_xm_x=1$ (discrete form: $\sum_xF_xl_x\lambda^{-x}=1$, see [[Stable Age Distribution]]). Both give the same threshold: $r>0\iff\lambda>1\iff R_0>1$.

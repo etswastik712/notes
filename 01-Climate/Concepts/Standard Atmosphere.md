@@ -14,11 +14,11 @@ tags: [subject/climate, type/concept, extra/book, extra/beyond, src/book, status
 > [!syllabus] In the syllabus vs extra
 > 🟡 **extra book:** the idea and layers (W&H Ch. 1, Figs. 1.8–1.9) · 🔵 **extra:** the layer-by-layer computation and table (computed here). Not shown in class
 
+> [!definition] Definition
+> The **US Standard Atmosphere 1976** prescribes $T(Z)$ in layers of constant lapse rate; $p(Z)$ follows from hydrostatic balance and the gas law. Surface values: 1013.25 hPa, 288.15 K, 1.225 kg m⁻³.
+
 > [!intuition] In one picture
 > One tidy average profile, 'the atmosphere' as a function of height only, so that pilots, modellers and students agree on typical numbers.
-
-> [!key] Definition
-> The **US Standard Atmosphere 1976** prescribes $T(Z)$ in layers of constant lapse rate; $p(Z)$ follows from hydrostatic balance and the gas law. Surface values: 1013.25 hPa, 288.15 K, 1.225 kg m⁻³.
 
 | layer base (km) | $T$ (K) | lapse (K km⁻¹) | $p$ (hPa) |
 |---|---|---|---|

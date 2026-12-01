@@ -17,11 +17,11 @@ tags: [subject/thermo, type/concept, src/book, src/own-notes, status/draft, extr
 > [!info] Source
 > Kardar §4.2 (p.98); Pathria §2.3; [[SM02 Phase Space Liouville and the Microcanonical Ensemble]] §4.
 
+> [!result] Key facts
+> $\rho=\delta(E-\mathcal H)/\Omega$, $S=k_B\ln\Omega(E,V,N)$; $\tfrac1T=\partial_ES$, $\tfrac PT=\partial_VS$, $\tfrac\mu T=-\partial_NS$. Equilibrium between two systems maximises $\Omega_A\Omega_B$: equal $T$, $P/T$, $\mu/T$; the energy peak has width $\sigma^2=k_BT^2C_AC_B/(C_A+C_B)$. The shell width changes $S$ only by $O(\ln N)$.
+
 > [!intuition] In one picture
 > An isolated box with fixed $E$, $V$, $N$: every microstate on the energy shell is equally likely, and the entropy is the log of their number.
-
-> [!key] Key facts
-> $\rho=\delta(E-\mathcal H)/\Omega$, $S=k_B\ln\Omega(E,V,N)$; $\tfrac1T=\partial_ES$, $\tfrac PT=\partial_VS$, $\tfrac\mu T=-\partial_NS$. Equilibrium between two systems maximises $\Omega_A\Omega_B$: equal $T$, $P/T$, $\mu/T$; the energy peak has width $\sigma^2=k_BT^2C_AC_B/(C_A+C_B)$. The shell width changes $S$ only by $O(\ln N)$.
 
 > [!example] Exact examples
 > Two-level: $S=Nk[-x\ln x-(1-x)\ln(1-x)]$ ([[Negative Temperature]]); ideal gas: $\ln\Sigma=S_{ST}/k-\ln(\pi\sqrt6N)$ ([[Sackur-Tetrode Equation]]); Einstein solids ([[Einstein Solid]]).

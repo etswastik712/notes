@@ -166,7 +166,7 @@ flowchart LR
 > [!example] 🖼 Slides 39–40: entrainment of sediment into blowing wind
 > **Slide 39:** section title *Aeolian landforms (A&A ch 14, 15)*. **Slide 40** (A&A Fig. 14.2): a grain of diameter $D$ resting on two others in a wind with velocity profile $U(z)$ (blue); the **drag force $F_d$** acts at the grain's top and the **weight $F_g$** at its centre; the grain pivots about the contact point $P$ with lever arms $R_1,R_2$. *Torque due to drag $\sim\rho u_*^2d^2\cdot d$; restoring torque $\sim\Delta\rho\,g\,d^3$.* Balancing: $u_{*t}\sim\sqrt{\Delta\rho\,g\,d/\rho}$: **bigger grains are harder to entrain**; but *the smaller ones, as they are hiding in the laminar sublayer, are harder too: the easiest to move are $d\sim0.1$ mm.*
 
-> [!derivation] 🔵 Extra: the threshold in numbers (computed)
+> [!derivation] Derivation · 🔵 Extra: the threshold in numbers (computed)
 > With the empirical constant $A\approx0.1$ in $u_{*t}=A\sqrt{[(\rho_s-\rho)/\rho]\,g\,d}$ and $\rho_s=2650$, $\rho=1.2$ kg/m³: $d=0.1$ mm: $u_{*t}=\mathbf{0.15}$ m/s; $d=0.25$ mm: $0.23$ m/s; $d=1$ mm: $\mathbf{0.47}$ m/s. A shear velocity of 0.2–0.3 m/s corresponds to a wind of about 6–8 m/s at 2 m height: the wind speed above which dunes move.
 
 ![[gla_041.jpg|420]] ![[gla_042.jpg|420]]
@@ -174,7 +174,7 @@ flowchart LR
 > [!example] 🖼 Slides 41–42: saltation and vertical profiles
 > **Slide 41** (A&A Figs 14.9, 14.10): *saltating bedload and suspended sediments.* The trajectory of a grain: lifted with vertical speed $w_0$, accelerated by the wind $U(z)$, landing at an angle; the **grain dragged along by the flow** and **rebounds and ejects more** (the splash that sustains transport); a golf-ball/ping-pong comparison and the *ballistic case* (grey) versus the actual trajectory with drag. A ball dropped into a bed of grains (panel a) ejects several. **Slide 42** (A&A Figs 14.15, 14.22): left, the **sediment transport rate $Q$ (kg m⁻¹ s⁻¹) against shear velocity $u_*$** for two grain sizes: *thresholded* (no flux below $u_{*t}$) and then rising nonlinearly ($\propto u_*^3$); right, the vertical profiles of mean wind $U(z)$, concentration $c(z)$ and their product (flux density): the wind is *slowed as it entrains* grains (the profile is retarded in the saltation layer), the concentration falls rapidly with height and most of the flux is within a few cm of the bed.
 
-> [!derivation] 🔵 Extra: Bagnold's flux and how fast a dune moves (computed)
+> [!derivation] Derivation · 🔵 Extra: Bagnold's flux and how fast a dune moves (computed)
 > Bagnold's relation $q=C(\rho/g)\sqrt{d/D}\,u_*^3$ with $C\approx1.8$, $D=0.25$ mm and $d=D$: $u_*=0.3$ m/s: $q=0.006$ kg m⁻¹ s⁻¹ (≈ 500 kg m⁻¹ day⁻¹); $u_*=0.5$: $\mathbf{0.028}$ (≈ 2,400 kg m⁻¹ day⁻¹); $u_*=0.7$: 0.076. **A dune of height $H$ migrates at $c=q/(\rho_bH)$** (sand arrives at the crest and avalanches down the slip face): with $q=0.0275$ and $\rho_b=1600$ kg/m³, $H=5$ m: **109 m/yr**; $H=10$ m: 54 m/yr; $H=20$ m: 27 m/yr: *small dunes move faster, as the slide's "movement ~100 m/yr" says.* The $u_*^3$ dependence means most sand moves in the strongest few percent of winds.
 
 ## 7. Dune morphology, the pattern of erosion and deposition, ripples (slides 43–48)

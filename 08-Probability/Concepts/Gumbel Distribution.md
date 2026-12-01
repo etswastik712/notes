@@ -15,11 +15,11 @@ tags: [subject/probability, type/concept, taught, extra/beyond, src/lecture-note
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught (as a homework problem):** Homework 2 Q2 ([[Week2_notes.pdf#page=5|Week 2, p.5]]): the cdf and the limit of $M_n-\ln n$. · 🔵 **extra · beyond:** mean, variance, return periods, the extreme-value theorem.
 
+> [!definition] Definition
+> $Y=-\ln X$, $X\sim\mathrm{Expo}(1)$: $F(y)=e^{-e^{-y}}$, $f(y)=e^{-y}e^{-e^{-y}}$. If $X_i$ are i.i.d. Expo$(1)$ and $M_n=\max X_i$: $P[M_n-\ln n\le y]=\big(1-\tfrac{e^{-y}}n\big)^n\to e^{-e^{-y}}$.
+
 > [!intuition] In one picture
 > The law of the largest of many exponential-tailed values, once you subtract $\ln n$: the shape of floods, record rainfalls and record highs.
-
-> [!key] Definition
-> $Y=-\ln X$, $X\sim\mathrm{Expo}(1)$: $F(y)=e^{-e^{-y}}$, $f(y)=e^{-y}e^{-e^{-y}}$. If $X_i$ are i.i.d. Expo$(1)$ and $M_n=\max X_i$: $P[M_n-\ln n\le y]=\big(1-\tfrac{e^{-y}}n\big)^n\to e^{-e^{-y}}$.
 
 ## Facts
 Mode $0$, median $-\ln\ln2=0.3665$, mean $\gamma=0.5772$ (Euler), variance $\pi^2/6=1.6449$, skewness $1.1395$. Numbers at $y=0.5$: $0.393,0.485,0.524,0.540,0.5447$ for $n=1,2,5,20,200$, limit $0.5452$ (simulation of $10^6$: mean $0.5783$, variance $1.655$).

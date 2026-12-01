@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Maximal Smooth Atlas
 
-A smooth atlas on a topological manifold that is not strictly contained in any larger smooth atlas. Every given smooth atlas is uniquely contained within a single maximal smooth atlas defining its smooth structure.
+> [!result] Source note
+> A smooth atlas on a topological manifold that is not strictly contained in any larger smooth atlas. Every given smooth atlas is uniquely contained within a single maximal smooth atlas defining its smooth structure.
 
 ## Links
 - equivalent-to:: [[zettel/smooth-structure-compatibility]] — Two smooth atlases induce the same smooth structure if and only if they generate the same maximal smooth atlas

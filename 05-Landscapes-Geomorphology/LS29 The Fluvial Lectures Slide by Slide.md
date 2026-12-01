@@ -45,11 +45,12 @@ tags: [subject/landscapes, type/chapter, taught, extra/beyond, src/slides, src/b
 The idea behind every algorithm is the one physical fact we are sure of: **water flows downhill.** So, for every cell, decide where its water goes, and then count how much water passes through each cell. Cells that collect water from a large area are rivers.
 
 ### 1.1 D8: send everything to the steepest neighbour (slide 2)
-A cell has 8 neighbours: 4 sharing an edge, 4 sharing a corner. The **D8** algorithm sends all of a cell's water to the neighbour with the steepest *downhill gradient*:
-$$\text{gradient to neighbour}=\frac{z_{\text{cell}}-z_{\text{neighbour}}}{\text{distance}},\qquad\text{distance}=1\ \text{(edge)},\ \sqrt2\ \text{(corner)},$$
-in units of the cell size. Dividing by $\sqrt2$ for the diagonal neighbours matters. A diagonal neighbour is farther away, so the same elevation drop is a gentler slope.
-
-The direction is stored as one number per cell, a power of 2 (the "direction coding" on the slide):
+> [!derivation] Derivation · D8: send everything to the steepest neighbour (slide 2)
+> **1.** A cell has 8 neighbours: 4 sharing an edge, 4 sharing a corner. The **D8** algorithm sends all of a cell's water to the neighbour with the steepest *downhill gradient*:
+> $$\text{gradient to neighbour}=\frac{z_{\text{cell}}-z_{\text{neighbour}}}{\text{distance}},\qquad\text{distance}=1\ \text{(edge)},\ \sqrt2\ \text{(corner)},$$
+> in units of the cell size. Dividing by $\sqrt2$ for the diagonal neighbours matters. A diagonal neighbour is farther away, so the same elevation drop is a gentler slope.
+>
+> **2.** The direction is stored as one number per cell, a power of 2 (the "direction coding" on the slide):
 
 | code | 1 | 2 | 4 | 8 | 16 | 32 | 64 | 128 |
 |---|---|---|---|---|---|---|---|---|
@@ -231,10 +232,12 @@ The bed is not fixed. During the big flood it was **scoured** several metres dee
 
 **Slide 15: hydraulic geometry (A&A fig. 12.13).** At gauging stations along many rivers, width, depth and mean velocity each rise as a power of the mean annual discharge:
 $$w\propto Q^{0.5},\qquad H\propto Q^{0.4},\qquad U\propto Q^{0.1}.$$
-> [!derivation] Why the exponents add to 1
-> Discharge is width × depth × velocity, $Q=wHU$. If $w\propto Q^b$, $H\propto Q^f$ and $U\propto Q^m$, then $Q\propto Q^{b+f+m}$, so $b+f+m=1$ necessarily. The slide's $0.5+0.4+0.1=1$ ✓.
+> [!derivation] Derivation · Why the exponents add to 1
+> **1.** Discharge is width × depth × velocity, $Q=wHU$.
 >
-> The physics is in how the 1 is shared out. Downstream, most of the extra water is accommodated by a **wider** and **deeper** channel. Velocity barely changes ($Q^{0.1}$), because the slope decreases downstream while the depth increases, and the two effects on velocity nearly cancel ([[LS21 River Hydraulics and Hydraulic Geometry]] §8). That is why a big lowland river is not much faster than a mountain stream, even though it carries a thousand times more water.
+> **2.** If $w\propto Q^b$, $H\propto Q^f$ and $U\propto Q^m$, then $Q\propto Q^{b+f+m}$, so $b+f+m=1$ necessarily.
+>
+> **3.** The slide's $0.5+0.4+0.1=1$ ✓. The physics is in how the 1 is shared out. Downstream, most of the extra water is accommodated by a **wider** and **deeper** channel. Velocity barely changes ($Q^{0.1}$), because the slope decreases downstream while the depth increases, and the two effects on velocity nearly cancel ([[LS21 River Hydraulics and Hydraulic Geometry]] §8). That is why a big lowland river is not much faster than a mountain stream, even though it carries a thousand times more water.
 
 ---
 
@@ -296,7 +299,8 @@ The river cannot carry all its load through one channel. It drops bars, the bars
 
 **"Discharge controls the width of braided rivers"** (slide 19, graph for the Tanana, Iskut and Taku rivers). The effective width rises from about 250 m to about 800 m as discharge rises from a few hundred to about 2000 m³/s. A braided river has no strong banks to confine it, so it simply spreads to whatever width its flow can wet.
 
-**Slide 20** is a Google Earth view of the upper Bhagirathi valley around Harsil (Uttarakhand). Here a Himalayan river carrying glacial sediment braids across a wide, flat valley floor between steep rock walls. Upstream and downstream, where the valley narrows, the same river is a single channel in bedrock.
+> [!definition] Definition
+> **Slide 20** is a Google Earth view of the upper Bhagirathi valley around Harsil (Uttarakhand). Here a Himalayan river carrying glacial sediment braids across a wide, flat valley floor between steep rock walls. Upstream and downstream, where the valley narrows, the same river is a single channel in bedrock.
 
 ---
 
@@ -481,7 +485,7 @@ That section also explains a trap in the question's sign convention. The questio
 6. In the advection equation $\partial_tz=C\partial_xz$ ($x$ downstream from the divide), show that $z=f(x+Ct)$ is a solution and that a step moves upstream. If $C\propto Q$ and $Q$ grows downstream, does a knickpoint speed up or slow down as it climbs?
 7. Estimate how long the Ganga–Brahmaputra would take to deliver the Bengal Fan's volume. List two reasons the estimate could be too short or too long.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > **1.** The centre (5) drains to its steepest-descent neighbour. Edge gradients: to 4 (east) $1$, to 4 (south) $1$. Corner gradient: to 1 (south-east) $4/\sqrt2=2.83$. So it drains **south-east**, code 2.
 >
 > Doing the same for every cell, the water ends at the corner cell 1, which is the outlet (no lower neighbour on the grid). Cells draining through the centre: the centre itself and the cells whose steepest descent is into it: 9 (south-east, gradient $4/\sqrt2=2.83$), and both 8s (gradient 3). So 4 cells pass through the centre. The outlet collects all 9.

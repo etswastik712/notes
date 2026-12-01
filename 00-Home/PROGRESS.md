@@ -15,6 +15,8 @@ tags: [meta, type/meta]
 
 ### QFT, nuclear and particle physics, and gravitation handoff
 
+- **Math-book restructuring, 2026-12-01.** Completed the first structural pass on QF01–QF14, NP01–NP09 and GR01–GR09 before applying it to the earlier subjects. Each of the 32 has locally defined terms, explicit physical inputs, a stated result and a named, numbered argument. Reading headings, source chips, exercises, visual assets and generated graph sections remain the reference points for the subsequent review. The standing editorial specification is in [[Conventions#Mathematics-book structure for subject notes]].
+
 - **Derivation audit, 2026-12-01.** Read each chapter's stated learning goals against the reasoning in its main text. The reader needs the origin of a relation, intermediate steps and an explicit boundary wherever the course takes a deeper result as input. Track physical postulates and empirical inputs separately from conclusions that follow by calculation.
 
 - **Handbook archive complete:** 54 chapter PDFs in 19 topic folders, with all 360 units and 2,855 pages. The [[physics/mathematical-physics/books/avtar-mathematical-methods/Avtar Mathematical Methods Index|local handbook index]] opens the PDFs. Every unit’s physical PDF page and original URL were verified against `manifest.json` and the saved catalogue. The exporter reused all 54 files on a trial rerun with zero new exports.

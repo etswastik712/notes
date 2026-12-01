@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Monty Hall Problem
 
-A conditional probability puzzle where conditioning on the host opening an unchosen non-prize door updates the posterior winning probability of switching doors to twice that of staying.
+> [!result] Source note
+> A conditional probability puzzle where conditioning on the host opening an unchosen non-prize door updates the posterior winning probability of switching doors to twice that of staying.
 
 ## Links
 - example-of:: [[zettel/bayes-rule-for-a-finite-partition]] — Demonstrates Bayes' rule where partition events represent initial prize placements conditioned on host door revelation

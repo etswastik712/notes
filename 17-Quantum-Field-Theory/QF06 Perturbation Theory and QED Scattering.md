@@ -28,6 +28,12 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 > - Turn an interaction into a tree-level amplitude and a cross section.
 > - Describe what LSZ, crossing and the optical theorem each accomplish.
 
+> [!definition] Definition · Amplitude and phase space
+> The amplitude is a complex transition matrix element. Phase space counts final momenta satisfying the mass-shell constraints and total four-momentum conservation. Flux specifies how frequently the incident particles encounter each other.
+
+> [!postulate] Postulate · Probability conservation
+> For the full space of scattering channels, $S^\dagger S=1$. Squaring an amplitude restricted to one channel need not give unit probability.
+
 ## From interactions to diagrams
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder chs. 4–5 and §§7.2–7.3; Schwartz chs. 5–7 and 13*
@@ -43,8 +49,12 @@ LSZ states that the on-shell amplitude is recovered from the residues of the ext
 
 For a free scalar Gaussian vacuum, the time-ordered product of four fields has six single contractions and three complete pairings. Its vacuum expectation is exactly $D_{12}D_{34}+D_{13}D_{24}+D_{14}D_{23}$ when $\langle\phi\rangle=0$, where $D_{ij}=\langle0|T\phi(x_i)\phi(x_j)|0\rangle$. At first order in $\lambda\phi^4$, the connected correction to a four-point correlator has every external field paired with one at a common integration point $z$. All $4!$ permutations give the same product $D(x_1-z)\cdots D(x_4-z)$, leaving $-i\lambda\int d^4z$ times that product. Fourier transform in the external coordinates. The $z$ integral now gives $(2\pi)^4\delta^4(\sum p_{\rm in}-\sum p_{\rm out})$, while the four external propagators remain explicit. Removing them gives the vertex rule.
 
-> [!derivation] Why LSZ removes poles rather than deleting arbitrary graphs
-> Interacting two-point functions near an isolated stable pole have $D(p)\simeq iZ/(p^2-m_{\rm phys}^2+i0)$. One factor of $\sqrt Z$ connects the chosen field operator to a normalised one-particle state. A fully connected correlator contains an external propagation pole for each scattered particle. Multiplying by the inverse denominator and taking the on-shell residue isolates that contribution. Dividing out the corresponding overlap and keeping the physical mass turns a property of interpolating operators into an amplitude between normalised asymptotic states.
+> [!derivation] Derivation · Why LSZ removes poles rather than deleting arbitrary graphs
+> **1.** Interacting two-point functions near an isolated stable pole have $D(p)\simeq iZ/(p^2-m_{\rm phys}^2+i0)$. One factor of $\sqrt Z$ connects the chosen field operator to a normalised one-particle state. A fully connected correlator contains an external propagation pole for each scattered particle.
+>
+> **2.** Multiplying by the inverse denominator and taking the on-shell residue isolates that contribution.
+>
+> **3.** Dividing out the corresponding overlap and keeping the physical mass turns a property of interpolating operators into an amplitude between normalised asymptotic states.
 
 > [!pitfall] An external leg and an internal line have different jobs
 > The external particles are prepared or observed on shell. An internal line is the inverse quadratic kernel and carries a momentum determined by conservation or a loop variable. Applying an external on-shell condition to an internal propagator would erase essential momentum dependence.
@@ -53,28 +63,48 @@ For a free scalar Gaussian vacuum, the time-ordered product of four fields has s
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder, unitarity of the scattering matrix*
 
-A forward scattering amplitude is a complex number. How could it know about events that fly out in every direction? Use normalised wave packets initially so that probabilities and inner products are finite. Set $S=1+iT$, where the identity means letting the incident state pass through unchanged. Expand $S^\dagger S=1$ directly:
-$$
-(1-iT^\dagger)(1+iT)=1+i(T-T^\dagger)+T^\dagger T=1 .
-$$
-Sandwich between the same incident state $|i\rangle$ and insert a complete set of final states in $T^\dagger T$. The result is $2\,\mathrm{Im}\langle i|T|i\rangle=\sum_f|\langle f|T|i\rangle|^2$. The left side contains the amplitude that interferes with the unchanged beam. The right side counts probability redistributed into all possible scattering channels. Choosing different bra and ket would give a different unitarity relation without this positive sum.
-
-In relativistic plane-wave normalisation strip off the common overall momentum delta function. Each final particle then carries the measure derived in [[QF04 Quantising the Free Scalar Field]], and their total momentum is fixed by a single delta function. Calling the resulting measure $d\Phi_f$ (including identical-state counting), we have $2\,\mathrm{Im}\,\mathcal M_{ii}=\sum_f\int d\Phi_f\,|\mathcal M_{fi}|^2$. To get the total cross section divide the right side by incident flux $4\sqrt{(p_1\cdot p_2)^2-m_1^2m_2^2}$. Thus a forward *amplitude* determines an integrated event rate. Squaring the forward amplitude would measure something else.
+> [!theorem] Theorem · Optical theorem
+> Unitary scattering relates the imaginary part of the forward amplitude to the total transition probability summed over a complete set of final states.
 
 > [!intuition] An order-by-order prediction before computing a loop
 > For a real contact coupling the leading elastic amplitude is real and proportional to $\lambda$. The probability on the right begins at $\lambda^2$. Thus the first imaginary forward correction has to appear at order $\lambda^2$. A loop can supply it when two intermediate particles can both be real and conserve four-momentum. Below their production threshold that particular contribution to the sum vanishes.
 
-Crossing, used elsewhere in the chapter, uses analytic continuation between physical regions. Unitarity alone gives the equality just proved. A general proof of crossing from field-theoretic analyticity is outside the scattering calculation here.
+> [!proof]+ Proof · Optical theorem
+>
+> **1. Expand the unitarity condition.**
+>
+> A forward scattering amplitude is a complex number. How could it know about events that fly out in every direction? Use normalised wave packets initially so that probabilities and inner products are finite. Set $S=1+iT$, where the identity means letting the incident state pass through unchanged. Expand $S^\dagger S=1$ directly:
+> $$
+> (1-iT^\dagger)(1+iT)=1+i(T-T^\dagger)+T^\dagger T=1 .
+> $$
+>
+> **2. Insert a complete set of detectable outcomes.**
+>
+> Sandwich between the same incident state $|i\rangle$ and insert a complete set of final states in $T^\dagger T$. The result is $2\,\mathrm{Im}\langle i|T|i\rangle=\sum_f|\langle f|T|i\rangle|^2$. The left side contains the amplitude that interferes with the unchanged beam. The right side counts probability redistributed into all possible scattering channels. Choosing different bra and ket would give a different unitarity relation without this positive sum.
+>
+> **3. Convert the normalised-state identity into a rate.**
+>
+> In relativistic plane-wave normalisation strip off the common overall momentum delta function. Each final particle then carries the measure derived in [[QF04 Quantising the Free Scalar Field]], and their total momentum is fixed by a single delta function. Calling the resulting measure $d\Phi_f$ (including identical-state counting), we have $2\,\mathrm{Im}\,\mathcal M_{ii}=\sum_f\int d\Phi_f\,|\mathcal M_{fi}|^2$. To get the total cross section divide the right side by incident flux $4\sqrt{(p_1\cdot p_2)^2-m_1^2m_2^2}$. Thus a forward *amplitude* determines an integrated event rate. Squaring the forward amplitude would measure something else.
+
+> [!derivation] Derivation
+> Crossing, used elsewhere in the chapter, uses analytic continuation between physical regions. Unitarity alone gives the equality just proved. A general proof of crossing from field-theoretic analyticity is outside the scattering calculation here.
 
 ## Compute an observable in QED
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder chs. 4–5 and §§7.2–7.3; Schwartz chs. 5–7 and 13*
 
-For $e^-e^+\to\mu^-\mu^+$ the $s$-channel tree is proportional to $(e^2/s)\bar v_e\gamma^\mu u_e\,\bar u_\mu\gamma_\mu v_\mu$. Summing spins turns each product into a trace. Use $\operatorname{tr}[\slashed a\gamma^\mu\slashed b\gamma^\nu]=4(a^\mu b^\nu+a^\nu b^\mu-\eta^{\mu\nu}a\cdot b)$ with neglect of both masses at high energy. Contraction and averaging over four initial spin configurations gives $\overline{|\mathcal M|^2}=2e^4(u^2+t^2)/s^2=e^4(1+\cos^2\theta)$. The centre-of-momentum two-body formula is
-$$
-\frac{d\sigma}{d\Omega}=\frac{|\mathbf p_f|}{|\mathbf p_i|}\frac{\overline{|\mathcal M|^2}}{64\pi^2s}.
-$$
-Here $t=-s(1-\cos\theta)/2$, $u=-s(1+\cos\theta)/2$ in the massless limit. Integration gives $\sigma=4\pi\alpha^2/(3s)$. For another final-state mass or near threshold keep the mass in the traces and momentum ratio.
+> [!derivation] Derivation
+> **1.** For $e^-e^+\to\mu^-\mu^+$ the $s$-channel tree is proportional to $(e^2/s)\bar v_e\gamma^\mu u_e\,\bar u_\mu\gamma_\mu v_\mu$. Summing spins turns each product into a trace.
+>
+> **2.** Use $\operatorname{tr}[\slashed a\gamma^\mu\slashed b\gamma^\nu]=4(a^\mu b^\nu+a^\nu b^\mu-\eta^{\mu\nu}a\cdot b)$ with neglect of both masses at high energy. Contraction and averaging over four initial spin configurations gives $\overline{|\mathcal M|^2}=2e^4(u^2+t^2)/s^2=e^4(1+\cos^2\theta)$.
+>
+> **3.** The centre-of-momentum two-body formula is
+> $$
+> \frac{d\sigma}{d\Omega}=\frac{|\mathbf p_f|}{|\mathbf p_i|}\frac{\overline{|\mathcal M|^2}}{64\pi^2s}.
+> $$
+> Here $t=-s(1-\cos\theta)/2$, $u=-s(1+\cos\theta)/2$ in the massless limit.
+>
+> **4.** Integration gives $\sigma=4\pi\alpha^2/(3s)$. For another final-state mass or near threshold keep the mass in the traces and momentum ratio.
 
 > [!example] Compare angular bins · 🔵 Extra beyond
 > At $\cos\theta=1$ the differential rate per solid angle is twice its value at $\cos\theta=0$. If $s$ is quadrupled the high-energy tree cross section falls by a factor four at fixed $\alpha$.
@@ -102,12 +132,23 @@ Crossing relates analytically continued amplitudes. Moving an outgoing particle 
 
 ### Derive the two-body measure before inserting the QED amplitude
 
-Take relativistic state normalisation with $d^3p/[(2\pi)^3 2E]$. The two-particle final measure contains a total four-vector delta. In the centre-of-momentum frame the spatial part sets $\mathbf p_2=-\mathbf p_1$, leaving
-$$
-d\Phi_2=\frac{p^2\,dp\,d\Omega}{16\pi^2E_1E_2}
-\delta(\sqrt s-E_1-E_2).
-$$
-At its physical zero the derivative of $E_1+E_2$ with respect to $p$ is $p(1/E_1+1/E_2)=p\sqrt s/(E_1E_2)$. Divide by this derivative to obtain $d\Phi_2=p_\star d\Omega/(16\pi^2\sqrt s)$. The invariant flux for two incoming particles is $4\sqrt{(p_a\cdot p_b)^2-m_a^2m_b^2}$, equal to $4|\mathbf p_i|\sqrt s$ in their centre-of-momentum frame. Dividing gives the earlier cross-section expression. A decaying parent instead uses $1/(2M)$ in its rest frame. Thus constant isotropic $|\mathcal M|^2$ gives $\Gamma=p_\star|\mathcal M|^2/(8\pi M^2)$ for distinguishable products.
+> [!derivation] Derivation
+> **1.** Take relativistic state normalisation with $d^3p/[(2\pi)^3 2E]$.
+>
+> **2.** The two-particle final measure contains a total four-vector delta. In the centre-of-momentum frame the spatial part sets $\mathbf p_2=-\mathbf p_1$, leaving
+> $$
+> d\Phi_2=\frac{p^2\,dp\,d\Omega}{16\pi^2E_1E_2}
+> \delta(\sqrt s-E_1-E_2).
+> $$
+> At its physical zero the derivative of $E_1+E_2$ with respect to $p$ is $p(1/E_1+1/E_2)=p\sqrt s/(E_1E_2)$.
+>
+> **3.** Divide by this derivative to obtain $d\Phi_2=p_\star d\Omega/(16\pi^2\sqrt s)$.
+>
+> **4.** The invariant flux for two incoming particles is $4\sqrt{(p_a\cdot p_b)^2-m_a^2m_b^2}$, equal to $4|\mathbf p_i|\sqrt s$ in their centre-of-momentum frame.
+>
+> **5.** Dividing gives the earlier cross-section expression. A decaying parent instead uses $1/(2M)$ in its rest frame.
+>
+> **6.** Thus constant isotropic $|\mathcal M|^2$ gives $\Gamma=p_\star|\mathcal M|^2/(8\pi M^2)$ for distinguishable products.
 
 > [!intuition] Phase space is a density of admissible outcomes
 > A matrix element weights an outcome. Phase space tells how many outcomes satisfy conservation nearby. The delta function removes disallowed regions and its Jacobian describes how densely the remaining energies populate the momentum coordinate.
@@ -147,7 +188,7 @@ flowchart LR
 1. A tree diagram for pair annihilation has two QED vertices. How does $|\mathcal M|^2$ scale in $e$?
 2. Why include a factorial for identical final particles when integrating all labelled momenta?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. As $e^4$.
 > 2. Their permutations describe the same event, which would otherwise be counted multiple times.
 
@@ -157,7 +198,7 @@ flowchart LR
 
 Use the massless tree result for $e^+e^-\to\mu^+\mu^-$. A detector accepts $|\cos\theta|\le0.6$ and all azimuths. Find the accepted fraction. Compare it with the accepted fraction of an isotropic source. Explain why you cannot reuse the isotropic correction for this process.
 
-> [!derivation]- Worked solution
+> [!solution]- Worked solution
 > 1. Set $x=\cos\theta$ and integrate with uniform $dx\,d\varphi$. The full rate is proportional to $\int_{-1}^1(1+x^2)dx=8/3$. The accepted rate is proportional to $2(a+a^3/3)$ with $a=0.6$. Their ratio is $(3a+a^3)/4=0.504$.
 > 2. The isotropic accepted fraction is $a=0.6$. The vector-mediated differential rate favours the two polar regions, concentrating some yield outside the cut. Correcting a fiducial total by $0.6$ when it should be corrected by $0.504$ would give $0.84$ times the actual total in this model.
 > 3. The calculation assumes full azimuth, a sharp symmetric angular cut, no radiative smearing and massless kinematics. Incorporating reconstruction efficiency means weighting the angular integral before taking the fraction. Changing the angle convention can also affect forward–backward asymmetries, though here the distribution is even.

@@ -59,7 +59,7 @@ flowchart LR
 ## 1. Integral curves
 <span class="scope-taught">taught</span> *Source: DG21–DG22, HW7 Q5, HW8 Q1* · <span class="scope-extra-book">extra · book</span> *[[John M. Lee - Introduction to Smooth Manifolds.pdf#page=225|Lee Prop. 9.2, p. 207]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=226|Lee Lemmas 9.3–9.4, Prop. 9.6, p. 208]]*
 
-> [!key] Definition (DG21)
+> [!definition] Definition (DG21)
 > Let $V\in\mathfrak X(M)$. An **integral curve** of $V$ is a smooth curve $\gamma:J\to M$ ($J\subseteq\mathbb R$ an interval) with $\gamma'(t)=V_{\gamma(t)}$ for all $t\in J$. In a chart this is the first-order ODE system $\dot x^i=V^i(x)$.
 >
 > **Existence and uniqueness (Prop 9.2).** For every $p\in M$ and $t_0\in\mathbb R$ there is an integral curve starting at $p$ at time $t_0$; two integral curves starting at the same point agree on their common domain. This is the Picard–Lindelöf theorem plus smoothness ([[PA14 ODE Existence Uniqueness and Smooth Dependence]]) transported to manifolds by charts.
@@ -84,7 +84,7 @@ flowchart LR
 
 A general (possibly partial) **flow** is a smooth $\theta:\mathcal D\to M$ on a **flow domain** $\mathcal D\subseteq\mathbb R\times M$, open, with $\mathcal D^{(p)}=\{t:(t,p)\in\mathcal D\}$ an open interval containing $0$, satisfying $\theta(0,p)=p$ and $\theta(s,\theta(t,p))=\theta(s+t,p)$ whenever the left side is defined.
 
-> [!key] Fundamental Theorem on Flows (DG21–DG22; Lee Thm 9.12)
+> [!theorem] Fundamental Theorem on Flows (DG21–DG22; Lee Thm 9.12)
 > Every $V\in\mathfrak X(M)$ is the infinitesimal generator of a **unique smooth maximal flow** $\theta:\mathcal D\to M$. Moreover:
 > (a) for each $p$, $\theta^{(p)}:\mathcal D^{(p)}\to M$ is the **unique maximal integral curve** of $V$ starting at $p$;
 > (b) if $s\in\mathcal D^{(p)}$ then $\mathcal D^{(\theta(s,p))}=\mathcal D^{(p)}-s$;
@@ -101,12 +101,15 @@ A general (possibly partial) **flow** is a smooth $\theta:\mathcal D\to M$ on a 
 ## 3. Complete vector fields
 <span class="scope-taught">taught</span> *Source: DG22–DG23, HW8 Q2–Q3* · <span class="scope-extra-book">extra · book</span> *[[John M. Lee - Introduction to Smooth Manifolds.pdf#page=234|Lee Lemma 9.15, Thm 9.16, Cor. 9.17, Thm 9.18, p. 216]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=235|Lee Lemma 9.19, p. 217]]*
 
-> [!key] Definition and the Uniform Time Lemma (DG22; Lee Lemma 9.15)
+> [!definition] Definition and the Uniform Time Lemma (DG22; Lee Lemma 9.15)
 > $V$ is **complete** if its flow is global ($\mathcal D=\mathbb R\times M$), i.e. every maximal integral curve is defined on all of $\mathbb R$.
 >
 > **Uniform Time Lemma.** If there is $\varepsilon>0$ with $(-\varepsilon,\varepsilon)\subseteq\mathcal D^{(p)}$ for **every** $p\in M$, then $V$ is complete.
+
+> [!proof] Proof · Definition and the Uniform Time Lemma (DG22; Lee Lemma 9.15)
+> **1.** Suppose $b=\sup\mathcal D^{(p)}<\infty$. Pick $t_0\in(b-\varepsilon,b)$ and $q=\theta^{(p)}(t_0)$; $\theta^{(q)}$ is defined on $(-\varepsilon,\varepsilon)$.
 >
-> *Proof.* Suppose $b=\sup\mathcal D^{(p)}<\infty$. Pick $t_0\in(b-\varepsilon,b)$ and $q=\theta^{(p)}(t_0)$; $\theta^{(q)}$ is defined on $(-\varepsilon,\varepsilon)$. The curve equal to $\theta^{(p)}$ on $(-\varepsilon,b)$ and to $\theta^{(q)}(t-t_0)$ on $(t_0-\varepsilon,t_0+\varepsilon)$ is well defined (the two agree on the overlap by the group law and the translation lemma), is an integral curve from $p$, and is defined past $b$ since $t_0+\varepsilon>b$: contradiction with maximality. $\square$
+> **2.** The curve equal to $\theta^{(p)}$ on $(-\varepsilon,b)$ and to $\theta^{(q)}(t-t_0)$ on $(t_0-\varepsilon,t_0+\varepsilon)$ is well defined (the two agree on the overlap by the group law and the translation lemma), is an integral curve from $p$, and is defined past $b$ since $t_0+\varepsilon>b$: contradiction with maximality. $\square$
 
 > [!key] Three completeness criteria (DG22–DG23; HW8 Q2)
 > * **Compact support (Thm 9.16; HW8 Q2).** A compactly supported smooth vector field is complete. *Proof.* Cover $K=\operatorname{supp}V$ by finitely many $U_{p_i}$ on which the flow exists for $|t|<\varepsilon_i$; let $\varepsilon=\min\varepsilon_i$. Integral curves from $K$ exist on $(-\varepsilon,\varepsilon)$; from points outside $K$ they are constant. Apply the Uniform Time Lemma. $\square$ **Corollary (Cor. 9.17):** on a **compact** manifold every smooth vector field is complete.
@@ -119,16 +122,28 @@ A general (possibly partial) **flow** is a smooth $\theta:\mathcal D\to M$ on a 
 ## 4. Regular and singular points, canonical form
 <span class="scope-taught">taught</span> *Source: DG24, HW7 Q4, Q6* · <span class="scope-extra-book">extra · book</span> *[[John M. Lee - Introduction to Smooth Manifolds.pdf#page=237|Lee Prop. 9.21, p. 219]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=238|Lee Thm 9.22, p. 220]]*
 
-> [!key] Singular and regular points (DG24; Lee Prop. 9.21)
+> [!proposition] Singular and regular points (DG24; Lee Prop. 9.21)
 > $p$ is **singular** if $V_p=0$, **regular** otherwise. If $p$ is singular then $\mathcal D^{(p)}=\mathbb R$ and $\theta^{(p)}\equiv p$ (an **equilibrium**). If $p$ is regular, $\theta^{(p)}$ is an **immersion**.
-> *Proof.* The constant curve is an integral curve from a singular $p$; uniqueness. If $\theta^{(p)\prime}(s)=0$ at some $s$, then $q=\theta^{(p)}(s)$ is singular, so $\theta^{(q)}\equiv q$; by the group law $\theta^{(p)}(t)=\theta^{(q)}(t-s)=q$ for all $t$, so $p=q$ is singular. $\square$
 
-> [!key] The trichotomy (HW7 Q4; compare HW9 Q1)
+> [!proof] Proof · Singular and regular points (DG24; Lee Prop. 9.21)
+> **1.** The constant curve is an integral curve from a singular $p$; uniqueness.
+>
+> **2.** If $\theta^{(p)\prime}(s)=0$ at some $s$, then $q=\theta^{(p)}(s)$ is singular, so $\theta^{(q)}\equiv q$; by the group law $\theta^{(p)}(t)=\theta^{(q)}(t-s)=q$ for all $t$, so $p=q$ is singular. $\square$
+
+> [!proposition] The trichotomy (HW7 Q4; compare HW9 Q1)
 > A **maximal integral curve** $\gamma$ is exactly one of: **constant** (a singular point), **injective**, or **periodic** (non-constant, $\gamma(t+T)=\gamma(t)$ for some minimal $T>0$).
-> *Proof.* If $\gamma$ is not injective, $\gamma(t_1)=\gamma(t_2)$ with $t_1<t_2$; put $T=t_2-t_1$. Then $s\mapsto\gamma(s+T)$ and $\gamma$ are integral curves agreeing at $s=t_1$, hence equal on the common domain; so $\mathcal D^{(p)}=\mathbb R$ and $\gamma$ is $T$-periodic. The set of periods of a non-constant curve is a closed subgroup of $\mathbb R$ not equal to $\mathbb R$ (else $\gamma'=0$), hence $T_0\mathbb Z$ with $T_0>0$ the minimal period. $\square$ *Examples:* rotation field: every non-zero point is periodic of minimal period $2\pi$ (numerically $|\gamma(2\pi)-\gamma(0)|=3\times10^{-16}$, $|\gamma(\pi)-\gamma(0)|=2.6$ at $(0.7,-1.3)$); $\partial_x$ on $\mathbb R$: injective; $x\partial_x$ at $0$: constant.
 
-> [!key] Canonical form near a regular point (DG24; Lee Thm 9.22)
+> [!proof] Proof · The trichotomy (HW7 Q4; compare HW9 Q1)
+> **1.** If $\gamma$ is not injective, $\gamma(t_1)=\gamma(t_2)$ with $t_1<t_2$; put $T=t_2-t_1$.
+>
+> **2.** Then $s\mapsto\gamma(s+T)$ and $\gamma$ are integral curves agreeing at $s=t_1$, hence equal on the common domain; so $\mathcal D^{(p)}=\mathbb R$ and $\gamma$ is $T$-periodic.
+>
+> **3.** The set of periods of a non-constant curve is a closed subgroup of $\mathbb R$ not equal to $\mathbb R$ (else $\gamma'=0$), hence $T_0\mathbb Z$ with $T_0>0$ the minimal period. $\square$ *Examples:* rotation field: every non-zero point is periodic of minimal period $2\pi$ (numerically $|\gamma(2\pi)-\gamma(0)|=3\times10^{-16}$, $|\gamma(\pi)-\gamma(0)|=2.6$ at $(0.7,-1.3)$); $\partial_x$ on $\mathbb R$: injective; $x\partial_x$ at $0$: constant.
+
+> [!proposition] Canonical form near a regular point (DG24; Lee Thm 9.22)
 > If $p$ is a regular point of $V$ there are coordinates $(s^1,\dots,s^n)$ near $p$ in which $V=\partial/\partial s^1$. If $S$ is an embedded hypersurface through $p$ with $V_p\notin T_pS$, the coordinates can be chosen with $S=\{s^1=0\}$.
+
+> [!proof] Proof · Canonical form near a regular point (DG24; Lee Thm 9.22)
 > *Proof idea (DG24).* Take a hypersurface $S$ through $p$ transverse to $V$ and the flowout $\Phi(t,q)=\theta_t(q)$ of §5: $\Phi$ is a diffeomorphism onto an open set near $p$ (codimension $1$), and in the coordinates $(t,\text{chart of }S)$ the field is $\partial_t$ since $\Phi_*\partial_t=V$. $\square$ Locally *all non-vanishing fields look alike*; the non-trivial local invariants are those of **several** fields (commuting frames, DM13).
 
 > [!example] HW7 Q6, with a proof by the canonical form
@@ -137,22 +152,29 @@ A general (possibly partial) **flow** is a smooth $\theta:\mathcal D\to M$ on a 
 ## 5. Flowouts
 <span class="scope-taught">taught</span> *Source: DG22–DG23, HW8 Q4* · <span class="scope-extra-book">extra · book</span> *[[John M. Lee - Introduction to Smooth Manifolds.pdf#page=235|Lee Thm 9.20, p. 217]]*
 
-> [!key] Flowout Theorem (DG22–DG23; Lee Thm 9.20)
+> [!theorem] Flowout Theorem (DG22–DG23; Lee Thm 9.20)
 > Let $S\subseteq M$ be an embedded $k$-dimensional submanifold and $V\in\mathfrak X(M)$ **nowhere tangent** to $S$; let $\theta:\mathcal D\to M$ be its flow, $\mathcal O=(\mathbb R\times S)\cap\mathcal D$ and $\Phi=\theta|_{\mathcal O}$. Then:
 > (a) $\Phi:\mathcal O\to M$ is an **immersion**;
 > (b) $\partial/\partial t\in\mathfrak X(\mathcal O)$ is $\Phi$-related to $V$;
 > (c) there is a smooth $\delta:S\to(0,\infty)$ with $\Phi$ **injective** on $\mathcal O_\delta=\{(t,p)\in\mathcal O:|t|<\delta(p)\}$; so $\Phi(\mathcal O_\delta)$ is an immersed $(k+1)$-submanifold containing $S$, to which $V$ is tangent;
 > (d) if $S$ has **codimension $1$**, $\Phi|_{\mathcal O_\delta}$ is a **diffeomorphism onto an open subset** of $M$.
+
+> [!proof] Proof · Flowout Theorem (DG22–DG23; Lee Thm 9.20)
+> **1.** (b) is the definition of an integral curve. (a): at $(0,p)$, $d\Phi(\partial_t)=V_p$ and $d\Phi(v)=v$ for $v\in T_pS$, so $d\Phi_{(0,p)}$ maps a basis of $\mathbb R\oplus T_pS$ to the independent set $\{V_p\}\cup\text{basis}(T_pS)$ ($V_p\notin T_pS$): injective.
 >
-> *Proof.* (b) is the definition of an integral curve. (a): at $(0,p)$, $d\Phi(\partial_t)=V_p$ and $d\Phi(v)=v$ for $v\in T_pS$, so $d\Phi_{(0,p)}$ maps a basis of $\mathbb R\oplus T_pS$ to the independent set $\{V_p\}\cup\text{basis}(T_pS)$ ($V_p\notin T_pS$): injective. At $(t_0,p)$ use $\Phi(t,q)=\theta_{t_0}\big(\Phi(t-t_0,q)\big)$ with $\theta_{t_0}$ a diffeomorphism, which preserves rank. (c): in a slice chart around $p_0\in S$, with $\Phi^j$ the components and $\partial_t\Phi^j=V^j(\Phi)$, an estimate $|\Phi^j(t,p)|\le c|t|$ for the transverse components shows $\Phi(t,p)\in S\iff t=0$ for $|t|<\varepsilon_{p_0}$ near $p_0$; glue the $\varepsilon_{p_0}$ with a **partition of unity** into a smooth $f>0$ and set $\delta=\tfrac12f$. If $\Phi(t,q)=\Phi(t',q')$ with $f(q')\le f(q)$ then $\theta_{t-t'}(q)=q'\in S$ and $|t-t'|<f(q)$ force $t=t'$ and $q=q'$. (d): an injective immersion between manifolds of the same dimension is a diffeomorphism onto an open set (Prop 4.22, Prop 5.1; [[DM05 Immersions, Embeddings, Submersions and Coverings]]). $\square$
+> **2.** At $(t_0,p)$ use $\Phi(t,q)=\theta_{t_0}\big(\Phi(t-t_0,q)\big)$ with $\theta_{t_0}$ a diffeomorphism, which preserves rank. (c): in a slice chart around $p_0\in S$, with $\Phi^j$ the components and $\partial_t\Phi^j=V^j(\Phi)$, an estimate $|\Phi^j(t,p)|\le c|t|$ for the transverse components shows $\Phi(t,p)\in S\iff t=0$ for $|t|<\varepsilon_{p_0}$ near $p_0$; glue the $\varepsilon_{p_0}$ with a **partition of unity** into a smooth $f>0$ and set $\delta=\tfrac12f$.
+>
+> **3.** If $\Phi(t,q)=\Phi(t',q')$ with $f(q')\le f(q)$ then $\theta_{t-t'}(q)=q'\in S$ and $|t-t'|<f(q)$ force $t=t'$ and $q=q'$. (d): an injective immersion between manifolds of the same dimension is a diffeomorphism onto an open set (Prop 4.22, Prop 5.1; [[DM05 Immersions, Embeddings, Submersions and Coverings]]). $\square$
 
 > [!example] Two flowouts
 > * **Polar coordinates (Lee Ex. 9.23).** $W=-y\partial_x+x\partial_y$, $S=\{(s,0):s>0\}$ (codimension $1$, $W|_S=\partial_y$ is transverse): $\Phi(t,s)=(s\cos t,s\sin t)$ with $\det d\Phi=-s\neq0$; on $(-\pi,\pi)\times(0,\infty)$ it is a diffeomorphism onto the plane minus the closed negative $x$-axis, and $W=\partial_t$ in these coordinates: the canonical form of Thm 9.22.
 > * **A helicoid (DG23).** $S=\{(s,0,0):s>0\}\subset\mathbb R^3$ (dimension $1$, codimension $2$), $V=-y\partial_x+x\partial_y+\partial_z$ (nowhere tangent to $S$). The flowout is $\Phi(t,s)=(s\cos t,s\sin t,t)$, an immersion: the columns $d\Phi(\partial_t)=(-s\sin t,s\cos t,1)$ and $d\Phi(\partial_s)=(\cos t,\sin t,0)$ are orthogonal of lengths $\sqrt{s^2+1}$ and $1$, so the smallest singular value is $1$ (grid check ✓, figure C), and $d\Phi(\partial_t)=V\circ\Phi$ exactly. Here $\Phi$ is globally injective (since $z=t$) and its image is an embedded helicoid.
 
-> [!key] HW8 Q4: the compact case
+> [!proposition] HW8 Q4: the compact case
 > If $S$ is a **compact** embedded submanifold and $V$ is nowhere tangent to $S$, there is $\varepsilon>0$ such that $\Phi:(-\varepsilon,\varepsilon)\times S\to M$ is a **smooth embedding**.
-> *Proof.* $\delta$ is continuous and positive on the compact $S$, so $\varepsilon_0=\min\delta>0$ and $(-\varepsilon_0,\varepsilon_0)\times S\subseteq\mathcal O_\delta$, where $\Phi$ is an injective immersion. Take $\varepsilon=\varepsilon_0/2$: on the compact set $[-\varepsilon,\varepsilon]\times S$ the continuous injection $\Phi$ is a homeomorphism onto its (Hausdorff) image, so $\Phi|_{(-\varepsilon,\varepsilon)\times S}$ is an immersion and a topological embedding, i.e. a smooth embedding. $\square$
+
+> [!proof] Proof · HW8 Q4: the compact case
+> $\delta$ is continuous and positive on the compact $S$, so $\varepsilon_0=\min\delta>0$ and $(-\varepsilon_0,\varepsilon_0)\times S\subseteq\mathcal O_\delta$, where $\Phi$ is an injective immersion. Take $\varepsilon=\varepsilon_0/2$: on the compact set $[-\varepsilon,\varepsilon]\times S$ the continuous injection $\Phi$ is a homeomorphism onto its (Hausdorff) image, so $\Phi|_{(-\varepsilon,\varepsilon)\times S}$ is an immersion and a topological embedding, i.e. a smooth embedding. $\square$
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: The Lie bracket as the failure of flows to commute
@@ -193,7 +215,7 @@ A general (possibly partial) **flow** is a smooth $\theta:\mathcal D\to M$ on a 
 9. **Fixed-point-free map (HW7 Q6).** Prove it for $T^2$ and, in general, for compact $M$ with a nowhere-vanishing field.
 10. **Flowout (HW8 Q4).** Compute the flowout of the half-axis under the helical field; prove the compact-$S$ embedding statement.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. §1: $y=y_0+t$, $x=x_0+y_0t+t^2/2$; $\theta_s(\theta_t(x_0,y_0))=(x_0+y_0(s+t)+\tfrac{(s+t)^2}2,\,y_0+s+t)$ since $x_0+y_0t+\tfrac{t^2}2+(y_0+t)s+\tfrac{s^2}2=x_0+y_0(s+t)+\tfrac{(s+t)^2}2$.
 > 2. §1. If $\theta$ is the flow of $V$ then $\theta^{2V}_t=\theta^V_{2t}$ on the corresponding domain: the same curves traversed twice as fast.
 > 3. $x(t)=x_0/(1-x_0t)$; $\mathcal D^{(x_0)}=(-\infty,1/x_0)$ if $x_0>0$, $\mathbb R$ if $x_0=0$, $(1/x_0,\infty)$ if $x_0<0$; $\mathcal D=\{(t,x):tx<1\}$.

@@ -9,11 +9,11 @@ tags: [subject/foundations, type/concept, src/own-notes, status/draft]
 ---
 # Characteristic Function
 
+> [!result] Key facts
+> $\varphi_{X+Y}=\varphi_X\varphi_Y$ for independent variables; moments from derivatives at 0; Gaussian: $e^{-\sigma^2t^2/2}$; Cauchy: $e^{-\lvert t\rvert}$. CLT: $[\varphi(t/\sqrt n)]^n\to e^{-t^2/2}$.
+
 > [!intuition] In one picture
 > The Fourier transform of a probability density, $\varphi(t)=E[e^{itX}]$; always exists.
-
-> [!key] Key facts
-> $\varphi_{X+Y}=\varphi_X\varphi_Y$ for independent variables; moments from derivatives at 0; Gaussian: $e^{-\sigma^2t^2/2}$; Cauchy: $e^{-\lvert t\rvert}$. CLT: $[\varphi(t/\sqrt n)]^n\to e^{-t^2/2}$.
 
 ## In this vault
 Companion of the MGF (a Laplace transform): [[Moment Generating Function]], [[Central Limit Theorem]], [[Normal Distribution]].

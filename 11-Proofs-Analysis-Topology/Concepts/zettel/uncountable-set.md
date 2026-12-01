@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Uncountable set
 
-A set is uncountable if it is infinite and there does not exist any bijection from the natural numbers to it.
+> [!definition] Definition
+> A set is uncountable if it is infinite and there does not exist any bijection from the natural numbers to it.
 
 ## Links
 - used-in:: [[zettel/cantor-s-theorem]] — Cantor's theorem establishes cardinality bounds and non-surjectivity that distinguish countable sets from uncountable powersets

@@ -80,8 +80,10 @@ flowchart LR
 > $$f_{X+Y}(z)=\int_{-\infty}^\infty f_X(x)f_Y(z-x)\,\mathrm dx\qquad\text{and, for integer values,}\qquad p_{X+Y}(s)=\sum_kp_X(k)\,p_Y(s-k).$$
 > Only the **region where both densities are positive** contributes: write the limits accordingly.
 
-> [!derivation] Where it comes from
-> $F_{X+Y}(z)=P[X+Y\le z]=\iint_{x+y\le z}f_X(x)f_Y(y)\,\mathrm dx\,\mathrm dy=\int f_Y(y)\,F_X(z-y)\,\mathrm dy$, since for fixed $y$ the inner integral over $x\le z-y$ is $F_X(z-y)$. Differentiating in $z$ (and using $F_X'=f_X$) gives $f_{X+Y}(z)=\int f_Y(y)f_X(z-y)\,\mathrm dy$, which is the formula with the roles of $x$ and $y$ exchanged (the convolution is commutative).
+> [!derivation] Derivation · Where it comes from
+> **1.** $F_{X+Y}(z)=P[X+Y\le z]=\iint_{x+y\le z}f_X(x)f_Y(y)\,\mathrm dx\,\mathrm dy=\int f_Y(y)\,F_X(z-y)\,\mathrm dy$, since for fixed $y$ the inner integral over $x\le z-y$ is $F_X(z-y)$.
+>
+> **2.** Differentiating in $z$ (and using $F_X'=f_X$) gives $f_{X+Y}(z)=\int f_Y(y)f_X(z-y)\,\mathrm dy$, which is the formula with the roles of $x$ and $y$ exchanged (the convolution is commutative).
 
 > [!example] Three standard cases (all checked)
 > - **Dice (discrete).** $p_{X+Y}(s)=\sum_kp_X(k)p_Y(s-k)=\frac{c_s}{36}$ with $c_s=1,2,3,4,5,6,5,4,3,2,1$ for $s=2,\dots,12$ (the number of ways to split $s$).
@@ -138,7 +140,7 @@ flowchart LR
 > For $X_1,\dots,X_n$ let $A$ be the $n\times n$ matrix with $A_{ij}=\mathrm{Cov}(X_i,X_j)$ (so $A_{ii}=\mathrm{Var}X_i$ and $A$ is symmetric). Then for constants $c_1,\dots,c_n$
 > $$\mathrm{Var}\Big(\sum_{i=1}^nc_iX_i\Big)=\sum_{i,j}c_ic_jA_{ij}=(c_1\cdots c_n)\,A\begin{pmatrix}c_1\\\vdots\\c_n\end{pmatrix}=c^{\mathsf T}Ac.$$
 
-> [!derivation] Q3 first part
+> [!derivation] Derivation · Q3 first part
 > Let $S=\sum c_iX_i$ and $\mu_i=E[X_i]$. By linearity $E[S]=\sum c_i\mu_i$, so $S-E[S]=\sum_ic_i(X_i-\mu_i)$. Squaring turns the sum into a double sum: $(S-E[S])^2=\sum_{i,j}c_ic_j(X_i-\mu_i)(X_j-\mu_j)$. Taking expectations term by term, $\mathrm{Var}(S)=\sum_{i,j}c_ic_j\mathrm{Cov}(X_i,X_j)=c^{\mathsf T}Ac$. Separating $i=j$ from $i\neq j$ (each pair appears twice) gives back the formula of PR04 §6, $\sum c_i^2\mathrm{Var}X_i+2\sum_{i<j}c_ic_j\mathrm{Cov}(X_i,X_j)$.
 > **Consequence.** Since a variance is never negative, $c^{\mathsf T}Ac\ge0$ for **every** $c$: the covariance matrix is **positive semi-definite**. **Check:** for the $4\times4$ matrix in the script and $c=(2,-1,0.5,3)$, $c^{\mathsf T}Ac=23.45$ both by the formula and by the double sum; simulation with $10^6$ draws gives $23.456$; all four eigenvalues ($0.77,1.32,2.30,3.12$) are positive.
 
@@ -214,7 +216,7 @@ flowchart LR
 11. **Two dice, again.** Find the pmf of $X-Y$ for two fair dice, and $E|X-Y|$.
 12. **Sample mean.** $X_1,\dots,X_n$ iid $N(\mu,\sigma^2)$. Show $\bar X\sim N(\mu,\sigma^2/n)$ and find the least $n$ with $P[|\bar X-\mu|<0.1\sigma]\ge0.95$.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $\int_0^1\!\!\int_0^1(x+y)=\tfrac12+\tfrac12=1$, so $c=1$. $f_X(x)=\int_0^1(x+y)\mathrm dy=x+\tfrac12$. $E[X]=\int_0^1x(x+\tfrac12)\mathrm dx=\tfrac13+\tfrac14=\tfrac7{12}$ (same for $Y$). $E[XY]=\iint xy(x+y)=\tfrac16+\tfrac16=\tfrac13$. $\mathrm{Cov}=\tfrac13-\tfrac{49}{144}=-\tfrac1{144}$. $E[X^2]=\tfrac14+\tfrac16=\tfrac5{12}$, $\mathrm{Var}X=\tfrac5{12}-\tfrac{49}{144}=\tfrac{11}{144}$, so $\rho=-\tfrac1{11}=-0.0909$. Not independent: $f(x,y)=x+y\ne(x+\tfrac12)(y+\tfrac12)$ (they differ by $\tfrac14$).
 > 2. $f=\tfrac1\pi$ is even in $x$, so $E[X]=0$ and $E[XY]=\iint xy f=0$ (odd in $x$): $\mathrm{Cov}=0$. The support is not a rectangle: $P[|X|>0.8,|Y|>0.8]=0$ but $P[|X|>0.8]^2=0.0108>0$.
 > 3. $f_{X+Y}(z)=\int_0^ze^{-x}\,2e^{-2(z-x)}\mathrm dx=2e^{-2z}(e^z-1)=2(e^{-z}-e^{-2z})$, $z\ge0$. Mean $=1+\tfrac12=\tfrac32$ (also $\int z f=2(1-\tfrac14)=\tfrac32$). At $z=1.3$ the density is $0.3965$.

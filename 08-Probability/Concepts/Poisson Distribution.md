@@ -15,11 +15,11 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[ilovepdf_merged-1.pdf#page=21|class notes 27 Aug]], [[Practice problems weekend of 12th September 2026.pdf#page=1|sheet 11–12 Sep]].
 
+> [!definition] Definition
+> $P[X=n]=e^{-\lambda}\frac{\lambda^n}{n!}$, $n\ge0$. $E[X]=\mathrm{Var}[X]=\lambda$; MGF $e^{\lambda(e^t-1)}$; $E[X^n]=\lambda E[(X+1)^{n-1}]$.
+
 > [!intuition] In one picture
 > The count of rare events when there are many chances and each is unlikely.
-
-> [!key] Definition
-> $P[X=n]=e^{-\lambda}\frac{\lambda^n}{n!}$, $n\ge0$. $E[X]=\mathrm{Var}[X]=\lambda$; MGF $e^{\lambda(e^t-1)}$; $E[X^n]=\lambda E[(X+1)^{n-1}]$.
 
 ## Normalisation and moments
 $\sum\frac{\lambda^i}{i!}=e^\lambda$ forces $c=e^{-\lambda}$. $E[X(X-1)]=\lambda^2$, so $\mathrm{Var}=\lambda$; $E[X^3]=\lambda^3+3\lambda^2+\lambda$ ($=22$ at $\lambda=2$). Mode: $\lfloor\lambda\rfloor$ (two modes if $\lambda$ is an integer).

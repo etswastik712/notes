@@ -63,11 +63,13 @@ flowchart LR
 ## 1. The Closed Subgroup Theorem
 <span class="scope-taught">taught</span> *Source: DG14, HW9 Q6* · <span class="scope-extra-book">extra · book</span> *[[John M. Lee - Introduction to Smooth Manifolds.pdf#page=541|Lee Thm 20.12, p. 523]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=543|Lee Cor. 20.13, p. 525]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=177|Lee Thm 7.21, p. 159]]*
 
-> [!key] Theorem 20.12 and Cor. 20.13 (DG14)
+> [!theorem] Theorem 20.12 and Cor. 20.13 (DG14)
 > Let $G$ be a Lie group and $H\le G$ a subgroup. The following are equivalent: **(a)** $H$ is a closed subset of $G$; **(b)** $H$ is an embedded submanifold; **(c)** $H$ is an embedded Lie subgroup.
 
-> [!key] (c)$\Rightarrow$(a): an embedded subgroup is closed (DG14 outline; Lee Thm 7.21)
-> *Proof.* Let $g\in\overline H$, $g=\lim h_i$ with $h_i\in H$. Take a slice chart $(U,\varphi)$ for $H$ at $e$ (so $H\cap U$ is closed in $U$), an open $V\ni e$ with $\overline V$ compact $\subset U$, and an open $W\ni e$ with $W^{-1}W\subseteq V$ (continuity of $(a,b)\mapsto a^{-1}b$ at $(e,e)$; HW5 Q4, [[DM08 Lie Groups]] §1). Since $gW$ is a neighbourhood of $g$, $h_i\in gW$ for large $i$, so $h_i^{-1}h_j\in W^{-1}g^{-1}gW=W^{-1}W\subseteq V$ for large $i,j$. Fix such an $i$ and let $j\to\infty$: the elements $h_i^{-1}h_j\in H\cap\overline V\subseteq H\cap U$ converge to $h_i^{-1}g\in\overline V\subseteq U$; since $H\cap U$ is closed in $U$, $h_i^{-1}g\in H$, hence $g\in H$. $\square$
+> [!proof] Proof · (c)$\Rightarrow$(a): an embedded subgroup is closed (DG14 outline; Lee Thm 7.21)
+> **1.** Let $g\in\overline H$, $g=\lim h_i$ with $h_i\in H$. Take a slice chart $(U,\varphi)$ for $H$ at $e$ (so $H\cap U$ is closed in $U$), an open $V\ni e$ with $\overline V$ compact $\subset U$, and an open $W\ni e$ with $W^{-1}W\subseteq V$ (continuity of $(a,b)\mapsto a^{-1}b$ at $(e,e)$; HW5 Q4, [[DM08 Lie Groups]] §1).
+>
+> **2.** Since $gW$ is a neighbourhood of $g$, $h_i\in gW$ for large $i$, so $h_i^{-1}h_j\in W^{-1}g^{-1}gW=W^{-1}W\subseteq V$ for large $i,j$. Fix such an $i$ and let $j\to\infty$: the elements $h_i^{-1}h_j\in H\cap\overline V\subseteq H\cap U$ converge to $h_i^{-1}g\in\overline V\subseteq U$; since $H\cap U$ is closed in $U$, $h_i^{-1}g\in H$, hence $g\in H$. $\square$
 
 > [!key] (a)$\Rightarrow$(b),(c): a closed subgroup is embedded (Lee's proof; uses [[DM14 One-Parameter Subgroups and the Exponential Map]])
 > Let $H$ be closed and $\mathfrak h=\{X\in\mathfrak g:\exp tX\in H\ \forall t\in\mathbb R\}$.
@@ -80,9 +82,15 @@ flowchart LR
 > * **Not closed (hence *not* embedded):** $\mathbb Q\subset\mathbb R$ (a $0$-dimensional Lie subgroup, dense), $GL(n,\mathbb Q)\subset GL(n,\mathbb R)$, the **dense line** $\{(t,\sqrt2t)\}\subset T^2$.
 > * **Why $U$ must be small (figure A).** For the circle $H=\{(2t,3t)\}\subset T^2=\mathbb R^2/\mathbb Z^2$ the preimage of $H$ in $\mathfrak g=\mathbb R^2$ is the family of strands $3x-2y=k$ ($k\in\mathbb Z$), parallel to $\mathfrak h=\mathrm{span}(2,3)$ at distance $1/\sqrt{13}\approx0.277$. A ball $U$ of radius $0.12$ meets only the strand $k=0$, so $\exp U\cap H=\exp(U\cap\mathfrak h)$; a ball of radius $0.4$ meets three strands and the identity fails.
 
-> [!key] HW9 Q6: the closure of a Lie subgroup
+> [!proposition] HW9 Q6: the closure of a Lie subgroup
 > If $H\le G$ is a Lie subgroup (immersed), then $\overline H$ is also a Lie subgroup; and **every Lie subgroup of $G$ is either an embedded submanifold or a dense subset of an embedded submanifold.**
-> *Proof.* The closure of a subgroup of a topological group is a subgroup (continuity of multiplication and inversion), and it is closed, hence an **embedded Lie subgroup** by Thm 20.12. If $H=\overline H$ then $H$ is closed, hence embedded (Thm 20.12 or Thm 7.21). Otherwise $H$ is dense in the embedded submanifold $\overline H$. $\square$ *Example:* $H=\{(t,\sqrt2t)\}\subset T^2$: for six random targets $(a,b)\in T^2$ the point of $H$ with first coordinate $a$ (take $t=a+m$) comes within $7.2\times10^{-2},\,4.5\times10^{-3},\,5.6\times10^{-4},\,6.2\times10^{-5},\,7.3\times10^{-7}$ of the target for $m\le T=10,10^2,10^3,10^4,10^6$ (worst target; rate $1/T$): $\overline H=T^2$, an embedded subgroup in which $H$ is dense.
+
+> [!proof] Proof · HW9 Q6: the closure of a Lie subgroup
+> **1.** The closure of a subgroup of a topological group is a subgroup (continuity of multiplication and inversion), and it is closed, hence an **embedded Lie subgroup** by Thm 20.12.
+>
+> **2.** If $H=\overline H$ then $H$ is closed, hence embedded (Thm 20.12 or Thm 7.21).
+>
+> **3.** Otherwise $H$ is dense in the embedded submanifold $\overline H$. $\square$ *Example:* $H=\{(t,\sqrt2t)\}\subset T^2$: for six random targets $(a,b)\in T^2$ the point of $H$ with first coordinate $a$ (take $t=a+m$) comes within $7.2\times10^{-2},\,4.5\times10^{-3},\,5.6\times10^{-4},\,6.2\times10^{-5},\,7.3\times10^{-7}$ of the target for $m\le T=10,10^2,10^3,10^4,10^6$ (worst target; rate $1/T$): $\overline H=T^2$, an embedded subgroup in which $H$ is dense.
 
 ## 2. The Lie correspondence
 <span class="scope-taught">taught</span> *Source: DG17–DG20* · <span class="scope-extra-book">extra · book</span> *[[John M. Lee - Introduction to Smooth Manifolds.pdf#page=548|Lee Thm 20.19, p. 530]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=549|Lee Cor. 20.20, Thm 20.21, p. 531]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=550|Lee Thm 20.22, p. 532]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=575|Lee Thm 21.32, p. 557]]*
@@ -90,12 +98,19 @@ flowchart LR
 > [!key] Lie subgroups $\leftrightarrow$ Lie subalgebras (Lee Thm 19.26; uses Frobenius, §3)
 > If $\mathfrak h$ is a Lie subalgebra of $\mathfrak g=\mathrm{Lie}(G)$ there is a **unique connected Lie subgroup** $H\le G$ with $\mathrm{Lie}(H)=\mathfrak h$ (an immersed subgroup in general): the left-invariant distribution $D_g=\{X_g:X\in\mathfrak h\}$ is involutive (Lee Lemma 19.24) and $H$ is the leaf through $e$.
 
-> [!key] The Homomorphism Theorem (DG18; Lee Thm 20.19)
+> [!theorem] The Homomorphism Theorem (DG18; Lee Thm 20.19)
 > Let $G$, $H$ be Lie groups with **$G$ simply connected** and $\varphi:\mathfrak g\to\mathfrak h$ a Lie algebra homomorphism. Then there is a **unique** Lie group homomorphism $\Phi:G\to H$ with $\Phi_*=\varphi$.
->
-> *Proof (by the graph; an alternative to Lee's).* **Existence.** The graph $\mathfrak k=\{(X,\varphi X)\}\subset\mathfrak g\oplus\mathfrak h=\mathrm{Lie}(G\times H)$ is a **subalgebra**: $[(X,\varphi X),(Y,\varphi Y)]=([X,Y],[\varphi X,\varphi Y])=([X,Y],\varphi[X,Y])$ (numerically for $\varphi:\mathfrak{su}(2)\to\mathfrak{so}(3)$, $\tau_k\mapsto E_k$: $2.2\times10^{-16}$ at $500$ random pairs). By the previous box there is a connected Lie subgroup $K\le G\times H$ with $\mathrm{Lie}(K)=\mathfrak k$. The projection $\pi_1:K\to G$ is a homomorphism with $(\pi_1)_*:(X,\varphi X)\mapsto X$ an **isomorphism**, so $d(\pi_1)_e$, hence (constant rank, Thm 7.5) every $d\pi_1$, is invertible: $\pi_1$ is a local diffeomorphism. Its image is an open subgroup of the connected $G$, so $\pi_1$ is **onto**, and a surjective local-diffeomorphism homomorphism is a **covering map** (its kernel is discrete; translate an evenly covered neighbourhood of $e$). Since $K$ is connected and $G$ is **simply connected**, the covering is one-sheeted ([[PA15 Covering Spaces and the Fundamental Group]]): $\pi_1$ is a diffeomorphism. Put $\Phi=\pi_2\circ\pi_1^{-1}$; then $\Phi_*X=(\pi_2)_*(\pi_1)_*^{-1}X=\varphi X$. **Uniqueness.** $\Phi(\exp X)=\exp(\Phi_*X)$ (DM14, Prop. 20.8(g)) and a connected group is generated by $\exp\mathfrak g$ (a neighbourhood of $e$, DM08 Prop 7.14(c)), so $\Phi$ is determined by $\Phi_*$. $\square$ *(Lee's proof integrates the Lie algebra action $\mathfrak g\to\mathfrak X(H)$ with the Fundamental Theorem on Lie algebra actions, Thm 20.16.)*
 
-> [!key] Corollary 20.20, the Lie correspondence (Thm 20.21), Lie's third theorem (DG18–DG20)
+> [!proof] Proof · The Homomorphism Theorem (DG18; Lee Thm 20.19)
+> **1.** *Proof (by the graph; an alternative to Lee's).* **Existence.** The graph $\mathfrak k=\{(X,\varphi X)\}\subset\mathfrak g\oplus\mathfrak h=\mathrm{Lie}(G\times H)$ is a **subalgebra**: $[(X,\varphi X),(Y,\varphi Y)]=([X,Y],[\varphi X,\varphi Y])=([X,Y],\varphi[X,Y])$ (numerically for $\varphi:\mathfrak{su}(2)\to\mathfrak{so}(3)$, $\tau_k\mapsto E_k$: $2.2\times10^{-16}$ at $500$ random pairs). By the previous box there is a connected Lie subgroup $K\le G\times H$ with $\mathrm{Lie}(K)=\mathfrak k$.
+>
+> **2.** The projection $\pi_1:K\to G$ is a homomorphism with $(\pi_1)_*:(X,\varphi X)\mapsto X$ an **isomorphism**, so $d(\pi_1)_e$, hence (constant rank, Thm 7.5) every $d\pi_1$, is invertible: $\pi_1$ is a local diffeomorphism. Its image is an open subgroup of the connected $G$, so $\pi_1$ is **onto**, and a surjective local-diffeomorphism homomorphism is a **covering map** (its kernel is discrete; translate an evenly covered neighbourhood of $e$).
+>
+> **3.** Since $K$ is connected and $G$ is **simply connected**, the covering is one-sheeted ([[PA15 Covering Spaces and the Fundamental Group]]): $\pi_1$ is a diffeomorphism.
+>
+> **4.** Put $\Phi=\pi_2\circ\pi_1^{-1}$; then $\Phi_*X=(\pi_2)_*(\pi_1)_*^{-1}X=\varphi X$. **Uniqueness.** $\Phi(\exp X)=\exp(\Phi_*X)$ (DM14, Prop. 20.8(g)) and a connected group is generated by $\exp\mathfrak g$ (a neighbourhood of $e$, DM08 Prop 7.14(c)), so $\Phi$ is determined by $\Phi_*$. $\square$ *(Lee's proof integrates the Lie algebra action $\mathfrak g\to\mathfrak X(H)$ with the Fundamental Theorem on Lie algebra actions, Thm 20.16.)*
+
+> [!corollary] Corollary 20.20, the Lie correspondence (Thm 20.21), Lie's third theorem (DG18–DG20)
 > (a) **Injective:** if $G,H$ are simply connected with isomorphic Lie algebras then $G\cong H$. *Proof.* A Lie algebra isomorphism $\varphi$ and its inverse integrate to $\Phi:G\to H$, $\Psi:H\to G$; $\Psi\circ\Phi$ and $\mathrm{Id}_G$ both have induced map $\mathrm{Id}$, so are equal by uniqueness; likewise $\Phi\circ\Psi=\mathrm{Id}_H$. $\square$
 > (b) **Lie's third theorem (surjective):** every finite-dimensional real Lie algebra is the Lie algebra of a simply connected Lie group. *Proof.* By Ado's theorem ([[DM11 The Lie Algebra of a Lie Group]] §6, Cor. 8.50) $\mathfrak g\cong\mathfrak g'\le\mathfrak{gl}(n,\mathbb R)$; by Thm 19.26 there is a connected Lie subgroup $G'\le GL(n,\mathbb R)$ with Lie algebra $\mathfrak g'$; its universal covering group $\tilde G'$ is simply connected with the same Lie algebra (a covering homomorphism is a local diffeomorphism). $\square$
 > (c) **The Lie correspondence (Thm 20.21):** $G\mapsto\mathrm{Lie}(G)$ is a **bijection** between isomorphism classes of **simply connected Lie groups** and of **finite-dimensional real Lie algebras**.
@@ -176,7 +191,7 @@ flowchart LR
 9. **Lie III.** Give a simply connected Lie group for $\mathfrak{aff}(1)$ and for the Heisenberg algebra.
 10. **Frobenius.** Decide whether $D'=\mathrm{span}\{\partial_x+y\partial_z,\ \partial_y-x\partial_z\}\subset T\mathbb R^3$ is involutive; same for $\mathrm{span}\{\partial_x+z\partial_y,\ \partial_z\}$.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $SL(n)$: $\{\operatorname{tr}=0\}$; $O(n)$: skew matrices; $\mathbb Z\subset\mathbb R$: $\{0\}$ ($\exp tx=tx\in\mathbb Z$ for all $t$ forces $x=0$); $\{(2t,3t)\}$: $\mathrm{span}(2,3)$.
 > 2. §1 (the sequence/slice argument).
 > 3. $\mathbb Q$: Lie subgroup (discrete $0$-dim, immersed), dense, not closed, not embedded; $\mathbb Z$: closed, embedded (discrete); dense line: Lie subgroup, dense, not closed, not embedded; $GL(n,\mathbb Q)$: a countable Lie subgroup of dimension $0$, dense, not closed.

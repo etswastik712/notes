@@ -43,8 +43,12 @@ A [[Lie Algebra Representation]] respects this bracket. In SU(2), $T^a=\sigma^a/
 
 For a spinor $U(\theta)=\exp(-i\theta\sigma_z/2)$, use $\sigma_z^2=I$ and separate the even and odd powers. This gives $U=\cos(\theta/2)I-i\sin(\theta/2)\sigma_z$. Acting by conjugation on $\sigma_x$ yields $\cos\theta\,\sigma_x+\sin\theta\,\sigma_y$, so $U(2\pi)=-I$ acts trivially on the physical rotation matrix but nontrivially on the spinor. Lie algebras describe the local commutator relations. The global group tells which finite transformations and periodicities they integrate to. SU(2) and SO(3) have the same rotation Lie algebra up to isomorphism and different global covers.
 
-> [!derivation] Compute an infinitesimal loop with the Pauli generators
-> Let $U_x=e^{-i\epsilon T_x}$ and $U_y=e^{-i\epsilon T_y}$. The group commutator $U_x U_y U_x^{-1}U_y^{-1}$ expands at order $\epsilon^2$ to $I-\epsilon^2[T_x,T_y]$. With $[T_x,T_y]=iT_z$ it is a small rotation about the third generator. Reversing the two directions changes the sign at this order. This algebra also underlies curvature in [[QF10 Yang–Mills Fields and Gauge Fixing]].
+> [!derivation] Derivation · Compute an infinitesimal loop with the Pauli generators
+> **1.** Let $U_x=e^{-i\epsilon T_x}$ and $U_y=e^{-i\epsilon T_y}$. The group commutator $U_x U_y U_x^{-1}U_y^{-1}$ expands at order $\epsilon^2$ to $I-\epsilon^2[T_x,T_y]$.
+>
+> **2.** With $[T_x,T_y]=iT_z$ it is a small rotation about the third generator. Reversing the two directions changes the sign at this order.
+>
+> **3.** This algebra also underlies curvature in [[QF10 Yang–Mills Fields and Gauge Fixing]].
 
 A representation is a homomorphism into linear maps on some vector space. Its derivative carries each group generator to a matrix on that space. The dimension of the representation is the number of basis states, while the dimension of the Lie group is the number of generator directions. For spin one, the representation space has three states, and for spin one-half it has two. Both use three SU(2) generators. A reducible representation may split into several blocks with independent Casimir values.
 
@@ -52,7 +56,12 @@ A representation is a homomorphism into linear maps on some vector space. Its de
 
 <span class="scope-extra-book">extra · book</span> *Fundamental, dual and adjoint representations*
 
-A colour vector $q$ transforms to $Uq$. A complex-linear functional $w$ on colour space assigns the number $wq$. Demanding this pairing retain its value fixes $w\to wU^{-1}$. In a column basis for the dual the matrix is $(U^{-1})^T=U^*$ for unitary $U$. Expanding $U=\mathbf1+i\theta^a T^a+\cdots$ gives $U^*=\mathbf1+i\theta^a[-(T^a)^*]+\cdots$. This is the minus sign in the antiquark generators. It expresses invariance of the pairing. Simply changing the signs of all generators while keeping the same complex matrices would generally fail their commutation rules.
+> [!derivation] Derivation
+> **1.** A colour vector $q$ transforms to $Uq$. A complex-linear functional $w$ on colour space assigns the number $wq$. Demanding this pairing retain its value fixes $w\to wU^{-1}$. In a column basis for the dual the matrix is $(U^{-1})^T=U^*$ for unitary $U$.
+>
+> **2.** Expanding $U=\mathbf1+i\theta^a T^a+\cdots$ gives $U^*=\mathbf1+i\theta^a[-(T^a)^*]+\cdots$. This is the minus sign in the antiquark generators.
+>
+> **3.** It expresses invariance of the pairing. Simply changing the signs of all generators while keeping the same complex matrices would generally fail their commutation rules.
 
 A quark times a dual vector gives a matrix $X=qw$. General matrices are linear combinations of these products. Under a colour change $X\to UXU^{-1}$, so its trace is unchanged. Decompose
 $$
@@ -120,7 +129,7 @@ flowchart LR
 1. How many generators does SU(4) have?
 2. Why does the singlet in $V\otimes V^*$ correspond to the identity?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $4^2-1=15$.
 > 2. It commutes with all group matrices under $M\mapsto U M U^\dagger$.
 
@@ -130,7 +139,7 @@ flowchart LR
 
 Work in the simplified $3\otimes\bar3$ representation. Find the singlet projection of $|r\bar r\rangle-|g\bar g\rangle$ and of $|r\bar r\rangle+|g\bar g\rangle+|b\bar b\rangle$. Then classify the remainder.
 
-> [!derivation]- Worked solution
+> [!solution]- Worked solution
 > 1. Translate each product into a matrix. The first is diagonal with trace zero, so its projection $\operatorname{tr}(M)I/3$ vanishes. It lies entirely in the adjoint subspace, regardless of overall normalisation.
 > 2. The second is the identity and stays fixed under $UMU^\dagger$. It is entirely singlet and is normalised by dividing by $\sqrt3$ if the basis products are orthonormal.
 > 3. For a general $M$, subtract its trace projection. The remainder is traceless and transforms by conjugation within that subspace. Computing a trace is simpler than expanding eight generator coefficients when you only need to test singlet overlap.

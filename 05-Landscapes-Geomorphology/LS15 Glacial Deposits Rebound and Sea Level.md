@@ -76,8 +76,12 @@ flowchart LR
 *Glacial depositional landforms (slides 146–148).*
 
 
-> [!derivation] 🔵 Extra (not derived in the slides): Glacial erosion in brief (syllabus item 7; quoted results)
-> Beyond the slides, the syllabus lists erosion, U-shaped valleys, hanging valleys and lakes. Glaciers erode by *abrasion* (debris in basal ice scratches and polishes the bed; rate roughly $\propto$ sliding speed $u_b$ to a power $1$–$2$) and *plucking* (freezing to the bed and ripping out joint-bounded blocks). Because ice flux is largest in the trunk valley, the trunk incises more than tributaries. Where a tributary glacier joins the trunk, the two *ice surfaces* meet at the same level, but the trunk glacier is far thicker, so its *bed* lies far lower. When the ice melts, the tributary floor is left *hanging* above the trunk floor, often with a waterfall where they meet; the trunk's cross-section adjusts so that basal shear stress is nearly constant, which gives a broad parabolic “U” (a river cuts a narrow “V”). Overdeepened basins scoured by the glacier fill with water when it retreats: cirque tarns, fjord and lake basins.
+> [!derivation] Derivation · 🔵 Extra (not derived in the slides): Glacial erosion in brief (syllabus item 7; quoted results)
+> **1.** Beyond the slides, the syllabus lists erosion, U-shaped valleys, hanging valleys and lakes. Glaciers erode by *abrasion* (debris in basal ice scratches and polishes the bed; rate roughly $\propto$ sliding speed $u_b$ to a power $1$–$2$) and *plucking* (freezing to the bed and ripping out joint-bounded blocks).
+>
+> **2.** Because ice flux is largest in the trunk valley, the trunk incises more than tributaries. Where a tributary glacier joins the trunk, the two *ice surfaces* meet at the same level, but the trunk glacier is far thicker, so its *bed* lies far lower.
+>
+> **3.** When the ice melts, the tributary floor is left *hanging* above the trunk floor, often with a waterfall where they meet; the trunk's cross-section adjusts so that basal shear stress is nearly constant, which gives a broad parabolic “U” (a river cuts a narrow “V”). Overdeepened basins scoured by the glacier fill with water when it retreats: cirque tarns, fjord and lake basins.
 
 
 ## The LGM imprint and Gondwana (slides 149–150)
@@ -104,13 +108,19 @@ flowchart LR
 > **Idea**: after the ice load is removed the mantle flows back and the land rises exponentially. *Data*: each raised beach dated by $^{14}$C has an elevation above present sea level: the uplift that has occurred since its age. The plotted points (slide 152: uplift $w$ in metres against age; left axis $0$–$400$ m, bottom axis age in years before present) fall on a decaying curve: $\sim310$ m at $9000$ yr ago, $\sim115$ m at $6700$, $\sim50$ m at $4100$, $\sim26$ m at $2300$, $\sim4$ m at $500$ yr. *Model*: the remaining displacement from equilibrium decays as $w(t)=w_0\mathrm{e}^{-t/\tau_r}$ (top axis of the plot: time $t$ since deglaciation), with the relaxation time (relax). *Extraction of $\tau_r$*: take logarithms; the slope of $\ln w$ against $t$ is $-1/\tau_r$; e.g. from $115$ to $50$ m over $2600$ yr, $\tau_r=2600/\ln(115/50)=3100$ yr; from $50$ to $26$ m over $1800$ yr, $\tau_r=2750$ yr; the drawn curve corresponds to $\tau_r\approx3$–$3.5$ kyr. *Viscosity*: with $\tau_r=4\pi\mu/(\rho g\lambda)$ (Chapter 7), $\mu=\rho g\lambda\tau_r/4\pi$; for a load of horizontal scale $\lambda\approx3000$ km ($\sim$ the Fennoscandian ice sheet, wavelength assumed here) and $\tau_r=3.3$ kyr $=1.04\times10^{11}$ s: $\mu=3300\times9.8\times3\times10^6\times1.04\times10^{11}/(4\pi)=8\times10^{20}$ Pa s $\sim10^{21}$ Pa s: the value of the mantle viscosity used in Chapters 7 and 8. The present rate: with $w_\mathrm{now}$ remaining uplift, $\dot w=-w_\mathrm{now}/\tau_r$; $2$ mm yr$^{-1}$ at Gotland corresponds to $w_\mathrm{now}\approx2\times10^{-3}\times3300\approx7$ m still to come. (The exact wavelength dependence of $\tau_r$ and the elastic lithosphere make real GIA models use a spectrum of relaxation times.)
 
 
-> [!derivation] 🔵 Extra (not derived in the slides): Relaxation time recalled
-> $$
+> [!derivation] Derivation · 🔵 Extra (not derived in the slides): Relaxation time recalled
+> **1.** $$
 > \tau_r=\frac{4\pi\mu}{\rho g\lambda} \tag{29}
 > $$
 >
 >
-> was derived in Chapter 7 for a sinusoidal load of wavelength $\lambda$ on a viscous half-space. The peripheral bulge has two causes that add up. (i) The mantle squeezed out from under the ice has to go somewhere: it flows sideways and domes up the ground just beyond the ice margin. (ii) The elastic lithosphere bends with a forebulge at $x\approx\pi\alpha$ (Chapter 10, $\alpha\sim10^2$ km). The viscous part dominates and makes the bulge several hundred km wide. When the ice goes, the displaced mantle flows back under the old ice centre: the centre rises and the bulge collapses, which gives the subsidence around the old ice sheets (blue rim on slide 151; e.g. the US east coast and the Netherlands sinking today).
+> was derived in Chapter 7 for a sinusoidal load of wavelength $\lambda$ on a viscous half-space.
+>
+> **2.** The peripheral bulge has two causes that add up. (i) The mantle squeezed out from under the ice has to go somewhere: it flows sideways and domes up the ground just beyond the ice margin. (ii) The elastic lithosphere bends with a forebulge at $x\approx\pi\alpha$ (Chapter 10, $\alpha\sim10^2$ km).
+>
+> **3.** The viscous part dominates and makes the bulge several hundred km wide.
+>
+> **4.** When the ice goes, the displaced mantle flows back under the old ice centre: the centre rises and the bulge collapses, which gives the subsidence around the old ice sheets (blue rim on slide 151; e.g. the US east coast and the Netherlands sinking today).
 
 
 ## Sea level and coral reefs (slide 153)
@@ -123,24 +133,29 @@ flowchart LR
 > Left: relative sea level (depth in m, $-140$ to $+40$) against age (ka, $0$ to $500$) from the Waelbroeck et al. (2002) compilation (dark curve) and Rohling et al. (2009) (grey band) with individual reef ages (red dots). The curve oscillates with a period of $\sim100$ kyr between the present level ($0$) at interglacial highstands and about $-120$ to $-130$ m at glacial lowstands; the numbers on top mark marine isotope stages: MIS $11$ ($\sim400$ ka), $9$, $7$, $5e$ ($\sim125$ ka, the last interglacial, when sea level was a few metres above present), $5c$ and $5a$ ($\sim100$ and $\sim80$ ka, sea level $\sim-20$ m). Right: a coral reef grows at sea level (SL) at each highstand; if the coast has been *uplifting*, older reef terraces are lifted progressively higher (uplifting $0$–$5$ mm yr$^{-1}$: terraces $5a$, $5c$, $5e$, $7$ step up the slope), if *stable* they cluster near SL, and if *subsiding* ($0$–$1$ and $0$–$5$ mm yr$^{-1}$) they are progressively submerged; the scale bars are $20$ m.
 
 
-> [!derivation] 🔵 Extra (not derived in the slides): Uplift rate from a dated reef terrace
-> A coral that grew at time $t$ before present when the sea level was $\zeta(t)$ (relative to today; from the curve: $\approx+5$ m for MIS 5e) now sits at elevation $z$. If the coast has been rising at a constant rate $U$, then
+> [!derivation] Derivation · 🔵 Extra (not derived in the slides): Uplift rate from a dated reef terrace
+> **1.** A coral that grew at time $t$ before present when the sea level was $\zeta(t)$ (relative to today; from the curve: $\approx+5$ m for MIS 5e) now sits at elevation $z$.
+>
+> **2.** If the coast has been rising at a constant rate $U$, then
 >
 >
 > $$
 > z=\zeta(t)+U t \Longrightarrow U=\frac{z-\zeta(t)}{t}.
 > $$
 >
+> **3.** Example: a $125$-ka (MIS 5e) terrace at $z=68$ m: $U=(68-5)/125 000=0.5$ mm yr$^{-1}$: the top panel of the slide; a terrace at $z=5$ m has $U=0$ (stable coast); a terrace at $-20$ m has $U=(-20-5)/125 000=-0.2$ mm yr$^{-1}$: subsiding.
 >
-> Example: a $125$-ka (MIS 5e) terrace at $z=68$ m: $U=(68-5)/125 000=0.5$ mm yr$^{-1}$: the top panel of the slide; a terrace at $z=5$ m has $U=0$ (stable coast); a terrace at $-20$ m has $U=(-20-5)/125 000=-0.2$ mm yr$^{-1}$: subsiding. Because several terraces of known ages exist ($5a$, $5c$, $5e$, $7$), each gives an independent estimate: agreement tests the assumption of constant $U$. GIA (previous section) also changes local sea level by tens of metres, and is the main source of the “uncertainty” in $\zeta(t)$ for the MIS 5e highstand.
+> **4.** Because several terraces of known ages exist ($5a$, $5c$, $5e$, $7$), each gives an independent estimate: agreement tests the assumption of constant $U$. GIA (previous section) also changes local sea level by tens of metres, and is the main source of the “uncertainty” in $\zeta(t)$ for the MIS 5e highstand.
 
 <!-- ls-depth:LS15:1 -->
-> [!derivation] 🟡 Extra · book / 🔵 beyond: converting ice volume to sea level (A&A ch. 16)
-> A&A (PDF p.523) start from the **hypsometry of the oceans**: the ocean volume changes as $\mathrm dV/\mathrm dt=\mathrm d(Az)/\mathrm dt$ (their Eq. 16.1), and *if the ocean area $A$ does not depend on level $z$* (a good approximation for a $\pm120$ m swing because the continental margins are steep) this reduces to
+> [!derivation] Derivation · 🟡 Extra · book / 🔵 beyond: converting ice volume to sea level (A&A ch. 16)
+> **1.** A&A (PDF p.523) start from the **hypsometry of the oceans**: the ocean volume changes as $\mathrm dV/\mathrm dt=\mathrm d(Az)/\mathrm dt$ (their Eq. 16.1), and *if the ocean area $A$ does not depend on level $z$* (a good approximation for a $\pm120$ m swing because the continental margins are steep) this reduces to
 > $$\frac{\mathrm dz}{\mathrm dt}=\frac1A\frac{\mathrm dV}{\mathrm dt}\qquad(16.2),$$
 > so the sea-level change is directly proportional to the change in global ice volume. Quantitatively, with ocean area $A=3.61\times10^{14}$ m² and the density ratio of ice to water ($917/1000$) (computed):
 > $$\Delta z=\frac{\rho_i}{\rho_w}\frac{V_{ice}}{A}:\quad\text{Greenland }(2.9\times10^6\ \mathrm{km^3})\to\mathbf{7.4\ m};\ \ \text{Antarctica }(26.5\times10^6\ \mathrm{km^3})\to67\ \mathrm m\ (\text{a smaller figure, }\approx58\ \mathrm{m},\ \text{is usually quoted because part of the ice sits below sea level});$$
-> and the **120 m of the Last Glacial Maximum requires $47\times10^6$ km³ of extra ice** (the Laurentide, Fennoscandian and other northern sheets). *Caveats stated by A&A:* the simple scaling fails where the ocean basin area changes appreciably, and it ignores that the *crust itself moves* (isostatic loading by ice and by the extra water, [[LS07 Isostasy]]), so **relative sea level differs from eustatic sea level everywhere**: raised beaches near former ice sheets, drowned landscapes far away. The data constraints they use: sea level $0$ today, $+6$ m at 120 ka (the last interglacial, MIS 5e) and $-120$ m at the LGM; coral samples from Barbados (Peltier and Fairbanks 2006, with the LGM at $\sim26$ ka) give the dated record; the coral *Acropora palmata* lives within 5 m of the surface, so each coral point carries a depth uncertainty of $\pm5$ m, about $4\,\%$ of the glacial amplitude.
+> and the **120 m of the Last Glacial Maximum requires $47\times10^6$ km³ of extra ice** (the Laurentide, Fennoscandian and other northern sheets). *Caveats stated by A&A:* the simple scaling fails where the ocean basin area changes appreciably, and it ignores that the *crust itself moves* (isostatic loading by ice and by the extra water, [[LS07 Isostasy]]), so **relative sea level differs from eustatic sea level everywhere**: raised beaches near former ice sheets, drowned landscapes far away.
+>
+> **2.** The data constraints they use: sea level $0$ today, $+6$ m at 120 ka (the last interglacial, MIS 5e) and $-120$ m at the LGM; coral samples from Barbados (Peltier and Fairbanks 2006, with the LGM at $\sim26$ ka) give the dated record; the coral *Acropora palmata* lives within 5 m of the surface, so each coral point carries a depth uncertainty of $\pm5$ m, about $4\,\%$ of the glacial amplitude.
 
 > [!question] Check yourself (answers below)
 > 1. How much would sea level rise if all of Greenland's ice ($2.9\times10^6$ km³) melted?

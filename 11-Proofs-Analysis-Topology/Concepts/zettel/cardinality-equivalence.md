@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Cardinality Equivalence
 
-Two sets have the same cardinality if and only if there exists a bijection between them. This establishes an equivalence relation on the power set of any fixed universal set.
+> [!result] Source note
+> Two sets have the same cardinality if and only if there exists a bijection between them. This establishes an equivalence relation on the power set of any fixed universal set.
 
 $$|A| = |B|$$
 

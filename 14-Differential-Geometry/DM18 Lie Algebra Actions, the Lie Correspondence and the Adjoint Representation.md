@@ -42,15 +42,16 @@ If $\mathfrak h\subseteq\mathfrak g=\mathrm{Lie}(G)$ is a Lie subalgebra, $D_g=d
 
 **Flows as $\mathbb R$-actions.** A complete vector field $V$ on $M$ has a global flow $\theta:\mathbb R\times M\to M$, $\theta(t,p)=\gamma_p(t)$ (the integral curve from $p$): an $\mathbb R$-action whose infinitesimal generator is $V$: $\partial_t|_{t=0}\theta(t,p)=V_p$. Conversely, with $G=\mathbb R$, $\mathfrak g=\mathbb R$ (trivial bracket), a Lie algebra homomorphism $\hat\theta:\mathbb R\to\mathfrak X(M)$ with $\hat\theta(1)=V$ has $\hat\theta(x)=xV$, all complete if $V$ is: so there is an $\mathbb R$-action with infinitesimal generator $V$. For $X\in\mathrm{Lie}(G)$ (left-invariant), the flow is $\theta(t,p)=p\cdot\exp(tX)$ ($L_p$ carries integral curves from $e$ to integral curves from $p$).
 
-**Definition.** For a smooth **right** action $\theta:M\times G\to M$, $(p,g)\mapsto p\cdot g$, and $X\in\mathrm{Lie}(G)$, the flow $\varphi(t,p)=p\cdot\exp(tX)$ is a flow ($\varphi(0,p)=p$; $\varphi(s+t,p)=(p\exp sX)\exp tX$ because $\theta$ is an action). Its infinitesimal generator
-$$\hat X_p=\frac{d}{dt}\Big|_{t=0}p\cdot\exp(tX),\qquad\hat\theta(X):=\hat X .$$
+> [!definition] Definition
+> **Definition.** For a smooth **right** action $\theta:M\times G\to M$, $(p,g)\mapsto p\cdot g$, and $X\in\mathrm{Lie}(G)$, the flow $\varphi(t,p)=p\cdot\exp(tX)$ is a flow ($\varphi(0,p)=p$; $\varphi(s+t,p)=(p\exp sX)\exp tX$ because $\theta$ is an action). Its infinitesimal generator
+> $$\hat X_p=\frac{d}{dt}\Big|_{t=0}p\cdot\exp(tX),\qquad\hat\theta(X):=\hat X .$$
 
-> [!key] Theorem 20.15 — $\hat\theta:\mathrm{Lie}(G)\to\mathfrak X(M)$ is a Lie algebra homomorphism
+> [!theorem] Theorem 20.15 — $\hat\theta:\mathrm{Lie}(G)\to\mathfrak X(M)$ is a Lie algebra homomorphism
 > With the orbit map $\theta^{(p)}(g)=p\cdot g$: $d(\theta^{(p)})_e(X_e)=\frac d{dt}|_0\,p\exp tX=\hat X_p$, and $X$ and $\hat X$ are **$\theta^{(p)}$-related**: $d(\theta^{(p)})_g(X_g)=d(\theta^{(p)}\circ L_g)_e(X_e)=d(\theta^{(p\cdot g)})_e(X_e)=\hat X_{p\cdot g}$ (since $\theta^{(p)}\circ L_g=\theta^{(p\cdot g)}$). **Linear:** $\hat\theta(aX+bY)_p=d(\theta^{(p)})_e(aX_e+bY_e)$. **Brackets:** related fields have related brackets, so $[\hat X,\hat Y]_p=d(\theta^{(p)})_e([X,Y]_e)=\widehat{[X,Y]}_p$ ([[DM10 Vector Fields and Lie Brackets]]). (HW11 Q1 asks for the relatedness; "this is worked out in the notes".)
 
 Any Lie algebra homomorphism $\hat\theta:\mathfrak g\to\mathfrak X(M)$ is called a (right) **$\mathfrak g$-action**; it is **complete** if every $\hat\theta(X)$ is a complete vector field.
 
-> [!key] Theorem 20.16 — Fundamental Theorem on Lie algebra actions ([[DG31.pdf#page=4|DG31 p.4]])
+> [!theorem] Theorem 20.16 — Fundamental Theorem on Lie algebra actions ([[DG31.pdf#page=4|DG31 p.4]])
 > $M$ smooth, $G$ **simply connected** with $\mathfrak g=\mathrm{Lie}(G)$, $\hat\theta:\mathfrak g\to\mathfrak X(M)$ a complete $\mathfrak g$-action. Then there is a **unique** smooth right $G$-action on $M$ whose infinitesimal generator is $\hat\theta$.
 > *Its proof was given on 17 Nov and is **not examinable**.* ([[DG32.pdf#page=1|DG32 p.1]] draws the correspondence: right $G$-actions ⇄ complete right $\mathfrak g$-actions.)
 
@@ -65,8 +66,10 @@ $X$ is **simply connected** if connected and every loop $\alpha:S^1\to X$ is hom
 $$\delta:\{\text{simply connected Lie groups}\}/\!\cong\ \longrightarrow\ \{\text{finite-dimensional Lie algebras}\}/\!\cong,\qquad G\mapsto\mathrm{Lie}(G),$$
 is a **bijection**. **Well defined**: $\mathrm{Lie}(G)\cong T_eG$ is finite-dimensional, and $G_1\cong G_2\Rightarrow\mathfrak g_1\cong\mathfrak g_2$ by functoriality ($(\beta\circ\alpha)_*=\beta_*\alpha_*$, $(\mathrm{id})_*=\mathrm{id}$). Simple connectivity is essential: $\mathrm{Lie}(\mathbb R)\cong\mathrm{Lie}(S^1)\cong\mathbb R$ but $\mathbb R\not\cong S^1$.
 
-> [!key] Theorem 20.19 — homomorphisms integrate
+> [!theorem] Theorem 20.19 — homomorphisms integrate
 > $G$ simply connected, $H$ any Lie group, $\varphi:\mathfrak g\to\mathfrak h$ a Lie algebra homomorphism. Then there is a **unique** Lie group homomorphism $\Phi:G\to H$ with $\Phi_*=\varphi$.
+
+> [!proof] Proof of Theorem 20.19
 > *Proof (the lecture's, via 20.16).* Elements of $\mathfrak h$ are left-invariant, hence complete, so $\varphi:\mathfrak g\to\mathfrak h\subset\mathfrak X(H)$ is a complete $\mathfrak g$-action; $G$ simply connected gives a right action $\theta:H\times G\to H$, $(h,g)\mapsto h\cdot g$, with $\hat\theta=\varphi$. Define $\Phi(g)=e\cdot g$.
 > **Homomorphism:** for $h\in H$, $X\in\mathfrak g$, $X$ and $\hat X=\varphi(X)$ are $\theta^{(h)}$-related, so $\theta^{(h)}$ maps integral curves of $X$ to those of $\hat X$: $h\cdot\exp tX$ is the integral curve of $\hat X$ from $h$. But $\hat X$ is left-invariant, so that curve is also $L_h(e\cdot\exp tX)$. With $h=\Phi(g)=e\cdot g$: $(e\cdot g)(e\cdot\exp tX)=(e\cdot g)\cdot\exp tX=e\cdot(g\exp tX)$, i.e. $\Phi(g)\Phi(\exp tX)=\Phi(g\exp tX)$. Since $\exp$ is a diffeomorphism near 0 and a neighbourhood of $e$ generates the connected $G$, every $g'=\exp X_1\cdots\exp X_n$ and induction gives $\Phi(g)\Phi(g')=\Phi(gg')$.
 > **$\Phi_*=\varphi$:** $\varphi(X)_e=\hat X_e=\frac d{dt}|_0\,e\cdot\exp tX=\frac d{dt}|_0\Phi(\exp tX)=d\Phi_e(X_e)$. **Uniqueness** (HW): $\Phi(\exp X)=\exp(\Phi_*X)$ and $\exp$ of a neighbourhood generates $G$. (An alternative proof by the graph of $\varphi$ is in [[DM15 Closed Subgroups and the Lie Correspondence]] §2.)
@@ -85,7 +88,7 @@ is a **bijection**. **Well defined**: $\mathrm{Lie}(G)\cong T_eG$ is finite-dime
 2. $\mathrm{Ad}(g)=(C_g)_*:\mathfrak g\to\mathfrak g$, a Lie algebra automorphism. **Prop 20.24:** $\mathrm{Ad}:G\to GL(\mathfrak g)$ is a **Lie group homomorphism** (the **adjoint representation of $G$**): $C_{g_1g_2}=C_{g_1}\circ C_{g_2}\Rightarrow\mathrm{Ad}(g_1g_2)=\mathrm{Ad}(g_1)\mathrm{Ad}(g_2)$, $\mathrm{Ad}(e)=\mathrm{Id}$; smoothness later.
 3. $\mathrm{ad}:\mathfrak g\to\mathfrak{gl}(\mathfrak g)$, $\mathrm{ad}(X)Y=[X,Y]$, a Lie algebra homomorphism (the Jacobi identity; HW11 Q2): the **adjoint representation of $\mathfrak g$**.
 
-> [!key] Theorem 20.27 — $\mathrm{Ad}_*=\mathrm{ad}$
+> [!theorem] Theorem 20.27 — $\mathrm{Ad}_*=\mathrm{ad}$
 > $(\mathrm{Ad}_*X)(Y)_e=\frac d{dt}|_0\big(\mathrm{Ad}(\exp tX)Y\big)_e$. Since $\mathrm{Ad}(g)=(C_g)_*=(R_{g^{-1}}\circ L_g)_*$ and $Y$ is left-invariant, $(\mathrm{Ad}(\exp tX)Y)_e=d(R_{\exp(-tX)})(Y_{\exp tX})$. The flow of $X$ is $\theta_t(g)=g\exp tX=R_{\exp tX}(g)$, so this is $d(\theta_{-t})(Y_{\theta_t(e)})$, whose $t$-derivative at 0 is the **Lie derivative** $(\mathcal L_XY)_e=[X,Y]_e$ ([[DM13 Lie Derivatives and Commuting Vector Fields]]). Hence $\mathrm{Ad}_*X=\mathrm{ad}X$.
 
 Combined with naturality of $\exp$ for homomorphisms ([[DM14 One-Parameter Subgroups and the Exponential Map]]): $\exp(\mathrm{Ad}(g)Y)=C_g(\exp Y)$ and $\mathrm{Ad}(\exp X)=e^{\mathrm{ad}X}=\sum_k\frac1{k!}(\mathrm{ad}X)^k$.
@@ -93,13 +96,17 @@ Combined with naturality of $\exp$ for homomorphisms ([[DM14 One-Parameter Subgr
 ## 6. Normal subgroups ⟺ ideals
 <span class="scope-taught">taught</span> *[[DG34.pdf#page=1|DG34 pp.1–3]]*
 
-> [!key] Lemma 20.23
+> [!theorem] Lemma 20.23
 > $G$ connected, $H\le G$ a connected Lie subgroup, $\mathfrak g,\mathfrak h$ their Lie algebras. $H$ is normal $\iff$ $(\ast)$ $\exp(X)\exp(Y)\exp(-X)\in H$ for all $X\in\mathfrak g$, $Y\in\mathfrak h$.
-> *Proof.* ⇒: $\exp(-X)=\exp(X)^{-1}$ and normality. ⇐: choose $0\in V\subseteq\mathfrak g$ and $e\in U\subseteq G$ with $\exp:V\to U$ and $\exp:V\cap\mathfrak h\to U\cap H$ diffeomorphisms and $V=-V$. By $(\ast)$, $ghg^{-1}\in H$ for $g\in U$, $h\in U\cap H$. Any $h\in H$ is a product $h_1\cdots h_m$ of elements of $U\cap H$ ($H$ connected), so $ghg^{-1}=\prod(gh_ig^{-1})\in H$ for $g\in U$; any $g\in G$ is $g_1\cdots g_k$ with $g_i\in U$, and induction on $k$ finishes.
 
-> [!key] Theorem 20.28
+> [!proof] Proof of Lemma 20.23
+> ⇒: $\exp(-X)=\exp(X)^{-1}$ and normality. ⇐: choose $0\in V\subseteq\mathfrak g$ and $e\in U\subseteq G$ with $\exp:V\to U$ and $\exp:V\cap\mathfrak h\to U\cap H$ diffeomorphisms and $V=-V$. By $(\ast)$, $ghg^{-1}\in H$ for $g\in U$, $h\in U\cap H$. Any $h\in H$ is a product $h_1\cdots h_m$ of elements of $U\cap H$ ($H$ connected), so $ghg^{-1}=\prod(gh_ig^{-1})\in H$ for $g\in U$; any $g\in G$ is $g_1\cdots g_k$ with $g_i\in U$, and induction on $k$ finishes.
+
+> [!theorem] Theorem 20.28
 > $G$ connected, $H\le G$ a connected Lie subgroup: **$H$ is normal in $G$ ⟺ $\mathrm{Lie}(H)$ is an ideal in $\mathrm{Lie}(G)$.**
-> *Proof.* From the commuting squares $\exp\circ\mathrm{Ad}(g)=C_g\circ\exp$ and $\mathrm{Ad}\circ\exp=e^{\mathrm{ad}}$: for $g=\exp X$, (1) $\exp(\mathrm{Ad}(\exp X)Y)=\exp X\exp Y\exp(-X)$ and (2) $\mathrm{Ad}(\exp X)Y=\sum\frac1{k!}(\mathrm{ad}X)^kY$.
+
+> [!proof] Proof of Theorem 20.28
+> From the commuting squares $\exp\circ\mathrm{Ad}(g)=C_g\circ\exp$ and $\mathrm{Ad}\circ\exp=e^{\mathrm{ad}}$: for $g=\exp X$, (1) $\exp(\mathrm{Ad}(\exp X)Y)=\exp X\exp Y\exp(-X)$ and (2) $\mathrm{Ad}(\exp X)Y=\sum\frac1{k!}(\mathrm{ad}X)^kY$.
 > ⇐ $\mathfrak h$ an ideal: $(\mathrm{ad}X)Y\in\mathfrak h$, by induction $(\mathrm{ad}X)^kY\in\mathfrak h$, so $\mathrm{Ad}(\exp X)Y\in\mathfrak h$ ($\mathfrak h$ closed), and by (1) $\exp X\exp Y\exp(-X)\in\exp(\mathfrak h)\subseteq H$; Lemma 20.23 gives normality.
 > ⇒ $H$ normal: $\exp(\mathrm{Ad}(\exp tX)sY)=\exp tX\exp sY\exp(-tX)\in H$ for all $s$; linearity of $\mathrm{Ad}(\exp tX)$ gives $\exp(s\,\mathrm{Ad}(\exp tX)Y)\in H$ for all $s$, so $\mathrm{Ad}(\exp tX)Y\in\mathfrak h$ (§1's characterisation), and differentiating at $t=0$ (as in Thm 20.27): $[X,Y]\in\mathfrak h$.
 

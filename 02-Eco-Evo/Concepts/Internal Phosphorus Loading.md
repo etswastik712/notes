@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, extra/beyond, src/slides, status/d
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** 'a series of anoxic reactions releasing phosphorus' on the slide ([[06_04-Sep-2026_Biotic-Abiotic Interactions.pdf#page=7|slide 7]])  ·  🔵 **extra · beyond:** iron-redox mechanism and the positive feedback
 
+> [!definition] Definition
+> Release of phosphorus from the sediment into the water. Under anoxia, iron(III) compounds that bind phosphate are reduced to soluble iron(II) and release it (Mortimer). Positive feedback: more P, more algae, more sinking organic matter, more oxygen demand, more P release. It keeps a lake eutrophic after the external load has been cut.
+
 > [!intuition] In one picture
 > A lake can keep itself green: when the bottom water runs out of oxygen, phosphorus locked in the mud is let out again, feeding the next bloom.
-
-> [!key] Definition
-> Release of phosphorus from the sediment into the water. Under anoxia, iron(III) compounds that bind phosphate are reduced to soluble iron(II) and release it (Mortimer). Positive feedback: more P, more algae, more sinking organic matter, more oxygen demand, more P release. It keeps a lake eutrophic after the external load has been cut.
 
 ## A mass-balance sketch and a delay
 Let $P$ be the lake concentration, $q=Q/V$ the flushing rate, $s$ the sedimentation rate and $I$ the internal release (per volume):

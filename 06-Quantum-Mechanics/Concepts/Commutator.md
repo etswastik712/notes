@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, taught, src/lecture-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[PH2113_states_operators_notes.pdf#page=5|SO §5]], [[PH2113_matrices_expectation_uncertainty.pdf#page=3|MX §8]].
 
+> [!definition] Definition
+> $[\hat A,\hat B]=\hat A\hat B-\hat B\hat A$. If $[\hat A,\hat B]=0$ the observables are **compatible** (common eigenstates, both can be definite); if not, they are **incompatible**.
+
 > [!intuition] In one picture
 > Does the order of two questions matter? If not, both can be sharp together.
-
-> [!key] Definition
-> $[\hat A,\hat B]=\hat A\hat B-\hat B\hat A$. If $[\hat A,\hat B]=0$ the observables are **compatible** (common eigenstates, both can be definite); if not, they are **incompatible**.
 
 ## Rules and examples
 $[\hat A,\hat B]=-[\hat B,\hat A]$; $[\hat A,\hat B\hat C]=[\hat A,\hat B]\hat C+\hat B[\hat A,\hat C]$. $[\hat x,\hat p^2]=2i\hbar\hat p$, hence $[\hat x,\hat H]=i\hbar\hat p/m$; $[\hat p,V(\hat x)]=-i\hbar V'$; $[\hat H,\hat p]=0$ for a free particle; $[X,Y]=2iZ$ for the two-level matrices.

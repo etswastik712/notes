@@ -4,11 +4,11 @@ aliases: [FR05, Schildgen 2018, Herman 2013, erosion rate debate, spatial correl
 subject: landscapes
 type: chapter
 part: Further Research
-scope: [extra-book]
+scope: [extra-book, extra-beyond]
 by: [papers, reading-list]
 status: draft
 prereq: ["[[LSX1 Clocks in Rocks]]", "[[LS14 Glaciers Mass Balance and Ice Flow]]"]
-tags: [subject/landscapes, type/chapter, extra/book, src/papers, status/draft]
+tags: [subject/landscapes, type/chapter, extra/book, src/papers, status/draft, extra/beyond]
 ---
 # FR05 · Did Erosion Accelerate in the Late Cenozoic? (Schildgen et al. 2018 against Herman et al. 2013)
 
@@ -27,6 +27,17 @@ A thermochronometer gives the **time $t$** since the rock cooled through a **clo
 - **Averaging.** A rate is a mean over the interval it spans; short intervals see bursts (glacial valley incision), long intervals smooth them out.
 - **Spatial correlation bias** 🔵 (a toy of mine): take two places with **constant** exhumation, $0.2$ mm/yr and $1.0$ mm/yr, and one closure depth $z_c=4$ km (assumed). The slow place records an age $4\ \text{km}/0.2\ \text{mm yr}^{-1}=20$ Ma, the fast place $4$ Ma. Pool the two data sets **by age**: the young age bin ($<5$ Ma) contains only the fast place ($1.0$ mm/yr) and the old bin ($15$–$25$ Ma) only the slow place ($0.2$ mm/yr): the pooled record shows a **five-fold "acceleration" towards the present**, although **neither place ever changed**. This is the mechanism named in the paper's title, in its simplest possible form.
 
+> [!example] Worked example · Why pooled samples can imitate a time trend
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> As a sampling example take two regions whose erosion rates stay fixed at 1 and 3 in common units. Consider two age bins with different spatial coverage.
+>
+> **1.** If the old bin samples the slow region three times and the fast one once, the pooled mean is $(3+3)/4=1.5$.
+>
+> **2.** Reverse the sampling weights in the young bin. The pooled mean becomes $(1+9)/4=2.5$ even though both regional rates were constant.
+>
+> **3.** Comparing within regions or reweighting to common spatial coverage tests the pooling effect. This constructed example illustrates an inference problem; it is not a numerical reconstruction of the paper's data.
+
 ## 2. What it means for the vault
 - **Glaciers and erosion:** the three climatically driven cases are tied to **glacial valley incision**, the process of [[LS14 Glaciers Mass Balance and Ice Flow]] and [[LS19 Glacial and Aeolian Landforms]]; the 2025/26 lecture on glacial and aeolian landforms ([[landscape-evolution/2026-10-27-glacial-and-aeolian-slides|slides]], 90 MB, **not read** by the other tool) is the context.
 - **Other erosion-rate methods** (different time scales): [[Cosmogenic Erosion Rate]], [[Cosmogenic Nuclides]]; see also the sediment-flux estimates in [[LS24 Sediment Transport Mechanics]].
@@ -38,7 +49,7 @@ A thermochronometer gives the **time $t$** since the rock cooled through a **clo
 2. A glacial valley erodes $2$ km in $0.4$ Myr; the mean rate over $10$ Myr is $0.3$ mm/yr. Find the rate during the glacial episode and the fraction of the 10-Myr total it explains.
 3. State in one sentence why Schildgen et al. conclude that "insufficient resolution" is the honest answer.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. Each place would show a constant rate through time; pooling is then harmless because the comparison is made *within* each place.
 > 2. $2$ km $/0.4$ Myr $=5$ mm/yr ($5$ km/Myr); the 10-Myr total is $0.3\times10=3$ km, so the episode accounts for $2/3$ of it (the rate over the rest is $1$ km $/9.6$ Myr $=0.10$ mm/yr).
 > 3. Because the signal they can resolve (differences between interval averages at different places) is of the same size as the bias from combining places.

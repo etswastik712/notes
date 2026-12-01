@@ -15,11 +15,11 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[ilovepdf_merged-1.pdf#page=23|class notes 2 Sep]].
 
+> [!definition] Definition
+> Discrete: $p(a_i,b_j)=P[X_1=a_i,X_2=b_j]$; general: $F(x_1,x_2)=P[X_1\le x_1,X_2\le x_2]$. Both variables must be defined on the same sample space.
+
 > [!intuition] In one picture
 > The table of probabilities for the pair $(X_1,X_2)$ together.
-
-> [!key] Definition
-> Discrete: $p(a_i,b_j)=P[X_1=a_i,X_2=b_j]$; general: $F(x_1,x_2)=P[X_1\le x_1,X_2\le x_2]$. Both variables must be defined on the same sample space.
 
 ## Example
 Two dice, $X_1$ = sum, $X_2$ = maximum: $P[X_1=7,X_2=5]=P[\{(2,5),(5,2)\}]=\frac1{18}$ (Figure PR4.1 A). Each cell is $\frac1{36}$ or $\frac2{36}$.

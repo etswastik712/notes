@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Coriolis Deflection on Planetary Circulation
 
-The apparent deflection of moving air parcels relative to the rotating surface caused by angular momentum conservation across varying latitudinal circumferences, deflecting motion to the right in the Northern Hemisphere and to the left in the Southern Hemisphere.
+> [!result] Source note
+> The apparent deflection of moving air parcels relative to the rotating surface caused by angular momentum conservation across varying latitudinal circumferences, deflecting motion to the right in the Northern Hemisphere and to the left in the Southern Hemisphere.
 
 ## Links
 - needs:: [[zettel/atmospheric-angular-momentum-balance]] — The latitudinal velocity differences causing Coriolis deflection derive directly from angular momentum conservation on a rotating sphere

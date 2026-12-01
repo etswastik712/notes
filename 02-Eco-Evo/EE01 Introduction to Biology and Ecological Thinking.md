@@ -180,6 +180,17 @@ Wildebeest outnumber all other mammal populations of the Serengeti combined; the
 >
 > **Limits.** $K$ is assumed; real predators also *learn to follow* the herd; if $N/w<K$ (small herds) there is no cap at all and, as Hopcraft notes, synchrony can even attract predators. The bound shows the *logic* of the argument, not the size of the effect.
 
+> [!example] Worked example · From an observation to a discriminating prediction
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> Suppose two seasons show different population counts. Either survival changed or detectability changed. The observation alone allows both explanations.
+>
+> **1.** Represent the expected count by $C=pN$, with population $N$ and detection probability $p$. Halving either factor halves the count.
+>
+> **2.** Repeat surveys under matched observation effort and obtain a separate estimate of $p$. A change remaining in $C/p$ now bears on abundance within the assumptions of that estimate.
+>
+> **3.** The argument identifies what extra observation separates the explanations. It does not establish which mechanism caused any particular historical population change.
+
 ## 3. Abstraction: levels of life and their time scales
 <span class="scope-taught">taught</span> *[[01-IntroToBiology_-07-Aug-2026.pdf#page=12|slides 12–14]]* · <span class="scope-extra-book">extra · book</span> *Mayr on kinds of hierarchy*
 
@@ -333,7 +344,7 @@ For this topic: the **slides are the syllabus**. The Mayr extract, Pigliucci and
 8. **Exam-style.** "Explain why the wildebeest is the dominant herbivore in the Serengeti." Outline an answer using a biological argument, an environmental argument and the general recipe.
 9. **Discussion.** Two rival *ultimate* hypotheses explain synchronous calving: (A) predator swamping, (B) a by-product of migration. Name one observation that favours A over B, and say what B predicts instead (hint: Hopcraft's Fig. 6.7, calf survival in large versus small groups).
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. (a) proximate (a development/physiology fact; its ultimate counterpart: escaping hyena, keeping up with a moving herd). (b) **ultimate** (the benefit that selection acts on; the proximate counterpart is *how* females synchronise: the diestrus cycle). (c) proximate (a decision cue; the ultimate question is why selection favoured following protein: reproduction and growth need it). (d) a *condition* of the environment that makes (c) pay: part of the ultimate (ecological) explanation, with the proximate question being how soil ash produces high-N grass.
 > 2. Fuel $=1/\eta$: $(1/0.418)/(1/0.626)=0.626/0.418=1.50$. Heat $=1/\eta-1$: $1.392/0.597=2.33$. Heat is what remains after work is extracted, so it grows much faster as $\eta$ falls; shedding heat costs water.
 > 3. See Fig. EE1.6: domain = individual and above; "CHANGING" = population to biosphere; microevolution from population (changed trait values), speciation, macroevolution beyond.

@@ -14,11 +14,11 @@ tags: [subject/thermo, type/concept, taught, src/lecture-notes, status/draft, sr
 > - **Bhagwat** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Bhagwat.pdf#page=4|Bhagwat, pp. 4–5]]
 > These pages establish the taught coverage. The other scope labels below apply to their corresponding examples and extensions.
 
+> [!definition] Definition
+> With $\nu_i$ positive for products and negative for reactants, $Q=\prod_i a_i^{\nu_i}$. For an ideal gas $a_i=x_iP/P^\circ$. $\Delta_r G=RT\ln(Q/K)$ gives the initial direction of spontaneous change at fixed $T,P$: forward when $Q<K$, reverse when $Q>K$.
+
 > [!intuition] In one picture
 > The quotient describes the composition now, so it can be compared with equilibrium.
-
-> [!key] Definition
-> With $\nu_i$ positive for products and negative for reactants, $Q=\prod_i a_i^{\nu_i}$. For an ideal gas $a_i=x_iP/P^\circ$. $\Delta_r G=RT\ln(Q/K)$ gives the initial direction of spontaneous change at fixed $T,P$: forward when $Q<K$, reverse when $Q>K$.
 
 ## Where it is used
 

@@ -55,8 +55,10 @@ flowchart LR
 > Eliminating $2\theta$ gives the **Mohr circle**: $\big(\sigma_n-\tfrac12(\sigma_1+\sigma_3)\big)^2+\tau^2=\big(\tfrac12(\sigma_1-\sigma_3)\big)^2$, a circle of radius $\tfrac12(\sigma_1-\sigma_3)$ centred on the mean stress. The largest shear stress, at $\theta=45^\circ$, is $\tau_\mathrm{max}=\tfrac12(\sigma_1-\sigma_3)$.
 
 
-> [!derivation] 🔵 Extra (not derived in the slides): Friction and cohesion: the strength law $\tau=fN+C$ (slide 52) and Byerlee's law
-> *Friction*. Put a block on a plane and press it with normal force $N$. Amontons' law (empirical): the tangential force needed to start sliding is $F=fN$, with $f$ independent of area and of $N$; per unit area, $\tau=f\sigma_n$ ($f=\tan\phi$, $\phi$ the friction angle). *Cohesion* $C$ is the shear strength that remains at zero normal stress (bonded grains, cement). Together: $\tau=C+f\sigma_n$ (Coulomb). Slide 52's diagram: a block (blue) on a base (brown) with applied shear $\tau$ (arrow right), friction resistance $f\sigma$ (arrow left) and normal load $\sigma$ downward; sliding occurs when $\tau$ reaches $\tau_\mathrm{max}\approx0.85\sigma$. The plot (T&S Fig. 8.7, data of Byerlee 1977) shows the maximum shear stress at which many rock types (limestone, sandstones, granite, gabbro, quartz, \dots) slide, against normal stress up to $\sim100$ MPa: all points fall near one straight line of slope $\approx0.85$ — *Byerlee's law*, remarkable because the rock types differ. (At normal stress above $\sim200$ MPa the fit is $\tau\approx50+0.6 \sigma_n$ MPa; quoted.) Friction on *pre-existing fractures* therefore limits crustal stress; *intact* rock is stronger, with cohesion of order $10^8$ Pa.
+> [!derivation] Derivation · 🔵 Extra (not derived in the slides): Friction and cohesion: the strength law $\tau=fN+C$ (slide 52) and Byerlee's law
+> **1.** *Friction*. Put a block on a plane and press it with normal force $N$. Amontons' law (empirical): the tangential force needed to start sliding is $F=fN$, with $f$ independent of area and of $N$; per unit area, $\tau=f\sigma_n$ ($f=\tan\phi$, $\phi$ the friction angle). *Cohesion* $C$ is the shear strength that remains at zero normal stress (bonded grains, cement). Together: $\tau=C+f\sigma_n$ (Coulomb). Slide 52's diagram: a block (blue) on a base (brown) with applied shear $\tau$ (arrow right), friction resistance $f\sigma$ (arrow left) and normal load $\sigma$ downward; sliding occurs when $\tau$ reaches $\tau_\mathrm{max}\approx0.85\sigma$.
+>
+> **2.** The plot (T&S Fig. 8.7, data of Byerlee 1977) shows the maximum shear stress at which many rock types (limestone, sandstones, granite, gabbro, quartz, \dots) slide, against normal stress up to $\sim100$ MPa: all points fall near one straight line of slope $\approx0.85$ — *Byerlee's law*, remarkable because the rock types differ. (At normal stress above $\sim200$ MPa the fit is $\tau\approx50+0.6 \sigma_n$ MPa; quoted.) Friction on *pre-existing fractures* therefore limits crustal stress; *intact* rock is stronger, with cohesion of order $10^8$ Pa.
 
 
 ![[pre_053.jpg|460]]
@@ -77,7 +79,7 @@ flowchart LR
 > | **plate-boundary shear force** | the stress that the subducting plate can transmit limits the supportable elevation | within $\pm10$–$20$ MPa of observed maximum elevations | [[LS19 Glacial and Aeolian Landforms]] slides 37–38 (Dielforder et al. 2020) |
 > The slide-37/38 "open problem" ("reconcile the two approaches to global mountain height") is exactly this table: strength, climate and tectonic stress are three bounds on the same quantity, and the observed range of $\sim5$–$9$ km on Earth sits where several of them overlap.
 
-> [!derivation] 🔵 Extra (computed): where does the slides' "$\sigma_y=2\times10^8$ Pa" come from? Byerlee friction at $\sim5.7$ km depth
+> [!derivation] Derivation · 🔵 Extra (computed): where does the slides' "$\sigma_y=2\times10^8$ Pa" come from? Byerlee friction at $\sim5.7$ km depth
 > The Coulomb law with friction $\mu_s=0.6$ and hydrostatic pore pressure gives, at depth $z$ in a *compressional* (thrust) regime, a differential stress at failure $\sigma_1'-\sigma_3'=(R-1)\sigma_v'$ with $R=\sigma_1'/\sigma_3'=3.12$ and $\sigma_v'=(\rho-\rho_w)gz$ (derived in [[LS02 Mechanics and Mathematics Toolkit]]). Numbers from `scripts/ls_depth_numbers.py`:
 > | depth | $\sigma_v'$ | compressional strength $(R-1)\sigma_v'$ | extensional strength $(1-1/R)\sigma_v'$ |
 > |---|---|---|---|
@@ -91,24 +93,28 @@ flowchart LR
 ## Upper bound on relief (slide 53)
 
 
-> [!derivation] 🟢 In the slides: Slide 53: $\Delta h_\mathrm{max}=\dfrac{3\times10^8}{\rho_cG(2\pi\bar\rho)}\dfrac1R$
-> Consider an isolated block of height $\Delta h$ with crust density $\rho_c$ supported by rock below. At its base the vertical stress is $\sigma_1=\rho_cg \Delta h$ (weight per unit area), while the horizontal stress, since the flanks are free, is $\sigma_3\approx0$. By (16) the maximum shear stress is $\tau_\mathrm{max}=\tfrac12\sigma_1=\tfrac12\rho_cg \Delta h$. The rock can carry a shear stress at most $\tau_y\approx100$ MPa (the slide: “balancing rock strength and shear”). So $100 \mathrm{MPa}\approx\rho_cg \Delta h_\mathrm{max}/2$, i.e.
+> [!derivation] Derivation · 🟢 In the slides: Slide 53: $\Delta h_\mathrm{max}=\dfrac{3\times10^8}{\rho_cG(2\pi\bar\rho)}\dfrac1R$
+> **1.** Consider an isolated block of height $\Delta h$ with crust density $\rho_c$ supported by rock below.
+>
+> **2.** At its base the vertical stress is $\sigma_1=\rho_cg \Delta h$ (weight per unit area), while the horizontal stress, since the flanks are free, is $\sigma_3\approx0$. By (16) the maximum shear stress is $\tau_\mathrm{max}=\tfrac12\sigma_1=\tfrac12\rho_cg \Delta h$.
+>
+> **3.** The rock can carry a shear stress at most $\tau_y\approx100$ MPa (the slide: “balancing rock strength and shear”).
+>
+> **4.** So $100 \mathrm{MPa}\approx\rho_cg \Delta h_\mathrm{max}/2$, i.e.
 >
 >
 > $$
 > \Delta h_\mathrm{max}=\frac{2\times10^{8}}{\rho_cg}=\frac{2\times10^8R^2}{\rho_cGM},\qquad g=\frac{GM}{R^2}.
-> $$
->
->
-> With $M=\tfrac43\pi\bar\rho R^3$, $g=\tfrac43\pi G\bar\rho R$, so
+> $$ With $M=\tfrac43\pi\bar\rho R^3$, $g=\tfrac43\pi G\bar\rho R$, so
 >
 >
 > $$
 > \Delta h_\mathrm{max}=\frac{3\times10^8}{2\pi\,\rho_cG\bar\rho}\,\frac1R=\frac{3\tau_y}{2\pi G\rho_c\bar\rho\,R}. \tag{17}
 > $$
 >
+> **5.** Bigger planets support *lower* mountains ($\Delta h_\mathrm{max}\propto1/g\propto1/R$ at fixed density) because gravity loads the rock more.
 >
-> Bigger planets support *lower* mountains ($\Delta h_\mathrm{max}\propto1/g\propto1/R$ at fixed density) because gravity loads the rock more. The footnote on the slide: ambient (confining) pressure is about $100$ MPa at $3$ km depth ($\rho gz=2800\times9.8\times3000=82$ MPa) and the frictional term $f\sigma_n$ is ignored, i.e. the strength is taken as one number of order $10^8$ Pa; this simplification is the main source of $\mathcal{O}\!\left(1\right)$ errors.
+> **6.** The footnote on the slide: ambient (confining) pressure is about $100$ MPa at $3$ km depth ($\rho gz=2800\times9.8\times3000=82$ MPa) and the frictional term $f\sigma_n$ is ignored, i.e. the strength is taken as one number of order $10^8$ Pa; this simplification is the main source of $\mathcal{O}\!\left(1\right)$ errors.
 
 
 > [!example] ❓ Question on the slides: Slide 53: $\Delta h_\mathrm{max}$ for the Earth?
@@ -135,8 +141,12 @@ flowchart LR
 ## Small bodies: friction-limited relief (slide 55)
 
 
-> [!derivation] 🟢 In the slides: Slide 55: $\Delta h/R\sim f$ for small bodies
-> For small $R$ the bound (17) grows so large ($\Delta h_\mathrm{max}>R$ when $R\lesssim280$ km, from $R_\mathrm{crit}$ of §5.1 with $\sigma_y=10^8$) that bulk rock strength no longer limits anything (“for smaller bodies ($R\le10$ km) bulk rock strength is too high to matter”). The relief is then limited by *friction*: material simply slides down slopes steeper than the friction angle. Slide 55: with gravity $g$ small, $\Delta h\sim R$ and the load is borne by the body's centre, where the pressure is $\sim\rho gR$ and the frictional strength there is $\sim f\times\rho gR$. The load of a mountain of height $\Delta h$ is $\rho g \Delta h$. Setting load $\sim$ strength,
+> [!derivation] Derivation · 🟢 In the slides: Slide 55: $\Delta h/R\sim f$ for small bodies
+> **1.** For small $R$ the bound (17) grows so large ($\Delta h_\mathrm{max}>R$ when $R\lesssim280$ km, from $R_\mathrm{crit}$ of §5.1 with $\sigma_y=10^8$) that bulk rock strength no longer limits anything (“for smaller bodies ($R\le10$ km) bulk rock strength is too high to matter”).
+>
+> **2.** The relief is then limited by *friction*: material simply slides down slopes steeper than the friction angle. Slide 55: with gravity $g$ small, $\Delta h\sim R$ and the load is borne by the body's centre, where the pressure is $\sim\rho gR$ and the frictional strength there is $\sim f\times\rho gR$.
+>
+> **3.** The load of a mountain of height $\Delta h$ is $\rho g \Delta h$. Setting load $\sim$ strength,
 >
 >
 > $$
@@ -144,7 +154,13 @@ flowchart LR
 > $$
 >
 >
-> independent of $g$, $\rho$ and size. A more direct way to see it: once strength is irrelevant, the body behaves like a pile of loose rubble. Rubble can stand only at slopes up to its angle of repose, $\tan\phi=f$. Over horizontal distances of order $R$ (the size of the body), slopes no steeper than $f$ can build a height difference of at most $\sim fR$. Gravity sets how fast material slides once a slope is too steep, but not *which* slope is too steep, which is why $g$ drops out. With $f=\tan30^\circ=0.58$ (line $\phi=30^\circ$ in the figure), small bodies can have relief of order their radius (potato shapes). For large bodies, (17) gives $\Delta h/R=3\tau_y/(2\pi G\rho_c\bar\rho R^2)\propto1/R^2$ (the slide's “$\sim1/R^2$”). The two branches meet at $R_*=\sqrt{3\tau_y/(2\pi G\rho_c\bar\rho f)}\approx370$ km for $\tau_y=10^8$ Pa, $\rho_c=2500$, $\bar\rho=3500$ (the transition radius is larger for stronger rock).
+> independent of $g$, $\rho$ and size. A more direct way to see it: once strength is irrelevant, the body behaves like a pile of loose rubble. Rubble can stand only at slopes up to its angle of repose, $\tan\phi=f$. Over horizontal distances of order $R$ (the size of the body), slopes no steeper than $f$ can build a height difference of at most $\sim fR$. Gravity sets how fast material slides once a slope is too steep, but not *which* slope is too steep, which is why $g$ drops out.
+>
+> **4.** With $f=\tan30^\circ=0.58$ (line $\phi=30^\circ$ in the figure), small bodies can have relief of order their radius (potato shapes).
+>
+> **5.** For large bodies, (17) gives $\Delta h/R=3\tau_y/(2\pi G\rho_c\bar\rho R^2)\propto1/R^2$ (the slide's “$\sim1/R^2$”).
+>
+> **6.** The two branches meet at $R_*=\sqrt{3\tau_y/(2\pi G\rho_c\bar\rho f)}\approx370$ km for $\tau_y=10^8$ Pa, $\rho_c=2500$, $\bar\rho=3500$ (the transition radius is larger for stronger rock).
 
 
 ![[ls_fig13.png]]

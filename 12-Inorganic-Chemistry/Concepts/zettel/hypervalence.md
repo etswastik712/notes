@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Hypervalence
 
-The condition occurring in elements of period 3 and later wherein a central atom accommodates more than eight valence electrons, exceeding the classic octet configuration.
+> [!definition] Definition
+> The condition occurring in elements of period 3 and later wherein a central atom accommodates more than eight valence electrons, exceeding the classic octet configuration.
 
 ## Links
 - generalises:: [[zettel/molecular-orbital-model-of-hypervalence-in-sulfur-hexafluoride]] — The general concept of hypervalency encompasses SF6 as well as PCl5, while the existing note details the specific MO model without d-orbitals for SF6

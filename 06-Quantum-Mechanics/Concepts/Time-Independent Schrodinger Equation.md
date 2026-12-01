@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, taught, src/lecture-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[PH2113_Lecture8_Uncertainty_Wavefunctions_Schrodinger (1).pdf#page=8|L8 §11]], [[PH2113_Lecture9_FreeParticle_Ring_GeneralProperties.pdf#page=1|L9 §1]].
 
+> [!definition] Definition
+> For $V=V(x)$, $\Psi=\psi(x)T(t)$ separates: $T=e^{-iEt/\hbar}$ and $-\dfrac{\hbar^2}{2m}\psi''+V\psi=E\psi$, i.e. $\hat H\psi=E\psi$. Input $V$; output allowed $E$ and $\psi(x)$.
+
 > [!intuition] In one picture
 > Ask for solutions whose time dependence is a pure phase; what is left is an eigenvalue problem for the shape.
-
-> [!key] Definition
-> For $V=V(x)$, $\Psi=\psi(x)T(t)$ separates: $T=e^{-iEt/\hbar}$ and $-\dfrac{\hbar^2}{2m}\psi''+V\psi=E\psi$, i.e. $\hat H\psi=E\psi$. Input $V$; output allowed $E$ and $\psi(x)$.
 
 ## Method
 Divide the TDSE by $\psi T$: left side depends only on $t$, right only on $x$, so both equal a constant $E$. Solve the ODE, then impose the **physical conditions** (single-valued, normalisable, matching at jumps, wall conditions).

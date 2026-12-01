@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, extra/book, extra/beyond, src/book, src/own-not
 > [!syllabus] In the syllabus vs extra
 > 🟡 **extra · book:** Griffiths §1.5 (page not checked). · 🔵 **extra · beyond:** the commutator form and the oscillator application.
 
+> [!theorem] Theorem · Ehrenfest Theorem
+> $\dfrac{\mathrm d}{\mathrm dt}\langle\hat A\rangle=\dfrac i\hbar\langle[\hat H,\hat A]\rangle+\Big\langle\dfrac{\partial\hat A}{\partial t}\Big\rangle$; hence $\dfrac{\mathrm d\langle x\rangle}{\mathrm dt}=\dfrac{\langle p\rangle}m$ and $\dfrac{\mathrm d\langle p\rangle}{\mathrm dt}=-\langle V\prime(x)\rangle$.
+
 > [!intuition] In one picture
 > Averages of quantum observables follow the classical equations of motion, but only exactly when the force is linear.
-
-> [!key] Definition
-> $\dfrac{\mathrm d}{\mathrm dt}\langle\hat A\rangle=\dfrac i\hbar\langle[\hat H,\hat A]\rangle+\Big\langle\dfrac{\partial\hat A}{\partial t}\Big\rangle$; hence $\dfrac{\mathrm d\langle x\rangle}{\mathrm dt}=\dfrac{\langle p\rangle}m$ and $\dfrac{\mathrm d\langle p\rangle}{\mathrm dt}=-\langle V\prime(x)\rangle$.
 
 ## Consequences
 - **Stationary states:** $\langle n|[\hat H,\hat A]|n\rangle=0$, so no expectation value changes.

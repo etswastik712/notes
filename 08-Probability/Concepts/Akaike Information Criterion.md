@@ -15,12 +15,12 @@ tags: [subject/probability, subject/eco-evo, type/concept, extra/book, extra/bey
 > [!syllabus] In the syllabus vs extra
 > 🟡 **extra · book:** Holdo et al. (2009) compare 14 models with ΔAICc ([[Holdo_2009_Opposing rainfall and nutritional gradients best explain the wildebeest migration in the Serengeti.pdf#page=5|Table 1, p.435]]); the instructor says not to be "awed by the details" · 🔵 **extra · beyond:** the definition, the weights and my computation from Table 1.
 
-> [!intuition] A fit penalised for showing off
-> Adding parameters can only improve a model's fit to the data in hand, so "best fit" would always pick the most baroque model. AIC subtracts a price for each parameter: you must *earn* a parameter by improving the fit by more than it costs.
-
-> [!key] Definitions
+> [!definition] Definitions
 > $\mathrm{AIC}=-2\ell+2K$, with $\ell$ the maximised log-likelihood and $K$ the number of fitted parameters. For $n$ observations the small-sample correction is $\mathrm{AICc}=-2\ell+\dfrac{2Kn}{n-K-1}$ (Holdo's Eq. 2 is a modified form for spatially correlated data, with $K=p+k+1$). Only **differences** matter: $\Delta_i=\mathrm{AICc}_i-\min\mathrm{AICc}$.
 > **Akaike weight:** $w_i=\dfrac{e^{-\Delta_i/2}}{\sum_j e^{-\Delta_j/2}}$, the relative support for model $i$ within the candidate set (Burnham & Anderson 2002).
+
+> [!intuition] A fit penalised for showing off
+> Adding parameters can only improve a model's fit to the data in hand, so "best fit" would always pick the most baroque model. AIC subtracts a price for each parameter: you must *earn* a parameter by improving the fit by more than it costs.
 
 - Rules of thumb: $\Delta<2$ substantial support; $4$–$7$ considerably less; $>10$ essentially none.
 - **Pitfall:** it ranks only the models you entered. The "best" of a bad set is still bad; and it is a comparison of fits, not a test of the mechanism.

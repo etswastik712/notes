@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the case study from the 1972 baseline to the 2018 estimate ([[07_Conservation Biology.pdf#page=17|slide 17]])
 
+> [!definition] Definition
+> Tigers in India: about 40-45 thousand early in the 20th century; **1,827** in 1972. **Project Tiger** was launched on 1 April 1973 with 9 reserves covering about 13,017 km² (Bandipur, Corbett, Kanha, Manas, Melghat, Palamau, Ranthambhore, Similipal, Sundarbans). Numbers rose to over 4,000 in 11 years (a questioned figure), then reversals (political will, encroachment, prey loss, poaching, funds). 2006: National Tiger Conservation Authority and Wildlife Crime Control Bureau. Estimates: 1,411 (2008), about 1,706 (2011), **2,967** (2018; 2,603-3,346). About 70 % of the world's wild tigers live in India.
+
 > [!intuition] In one picture
 > A national conservation effort that worked, then partly unravelled, then was rebuilt: a test of 'science, common sense, economics and politics' together.
-
-> [!key] Definition
-> Tigers in India: about 40-45 thousand early in the 20th century; **1,827** in 1972. **Project Tiger** was launched on 1 April 1973 with 9 reserves covering about 13,017 km² (Bandipur, Corbett, Kanha, Manas, Melghat, Palamau, Ranthambhore, Similipal, Sundarbans). Numbers rose to over 4,000 in 11 years (a questioned figure), then reversals (political will, encroachment, prey loss, poaching, funds). 2006: National Tiger Conservation Authority and Wildlife Crime Control Bureau. Estimates: 1,411 (2008), about 1,706 (2011), **2,967** (2018; 2,603-3,346). About 70 % of the world's wild tigers live in India.
 
 ## Effort versus outcome, with the numbers
 | year | event or count |

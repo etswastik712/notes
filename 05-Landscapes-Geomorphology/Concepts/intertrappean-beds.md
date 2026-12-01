@@ -20,7 +20,7 @@ tags: [subject/landscapes, type/concept, taught, src/slides, status/draft]
 
 ![[dec_024.jpg|360]]
 
-> [!key] Key facts
+> [!result] Key facts
 > - Mapped across the province (Malwa, Mandla, Saurashtra, Sahyadri groups; slide 24, Wilson Mantilla et al. 2022).
 > - Link volcanism to the K–Pg boundary through fossils (eggshells, plants, frogs).
 > - A kind of interflow horizon.

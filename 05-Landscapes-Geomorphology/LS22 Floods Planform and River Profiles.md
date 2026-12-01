@@ -55,12 +55,16 @@ flowchart LR
 ### 1.1 Magnitude and frequency
 Small flows are common and large flows rare; sediment transport is **thresholded and nonlinear** in the flow (LS24), so large flows do disproportionately more work. The work done by flows of size $Q$ is the product of *how often* they occur, $p(Q)$, and *how much they move*, $q_s(Q)$. This is the Wolman and Miller (1960) argument (A&A pp.396–397, their figure 12.15): the peak of the product is displaced from the commonest event toward the larger, rarer ones.
 
-> [!derivation] 🔵 Extra · beyond (verified numerically): the effective discharge for a lognormal flow record
-> Let daily discharge be lognormal, $x=\ln(Q/Q_{med})\sim\mathcal N(0,\sigma^2)$, and let the load rate be a power law $q_s\propto Q^{j}$ (the *sediment rating curve* of §1.3; $j\approx2$–3 for suspended load, higher for bedload). The long-term load carried by flows near $Q$ is
+> [!derivation] Derivation · 🔵 Extra · beyond (verified numerically): the effective discharge for a lognormal flow record
+> **1.** Let daily discharge be lognormal, $x=\ln(Q/Q_{med})\sim\mathcal N(0,\sigma^2)$, and let the load rate be a power law $q_s\propto Q^{j}$ (the *sediment rating curve* of §1.3; $j\approx2$–3 for suspended load, higher for bedload).
+>
+> **2.** The long-term load carried by flows near $Q$ is
 >
 > $$w(x)\propto Q^{j}p(x)\propto e^{jx}e^{-x^2/2\sigma^2}\propto\exp\Big[-\frac{(x-j\sigma^2)^2}{2\sigma^2}\Big],$$
 >
-> by completing the square: **the load is itself a normal in $x$, centred at $x_e=j\sigma^2$**. Hence
+> by completing the square: **the load is itself a normal in $x$, centred at $x_e=j\sigma^2$**.
+>
+> **3.** Hence
 >
 > $$\boxed{Q_e=Q_{med}\,e^{\,j\sigma^2}},\qquad P(Q>Q_e)=1-\Phi(j\sigma).$$
 
@@ -76,8 +80,10 @@ Small flows are common and large flows rare; sediment transport is **thresholded
 ### 1.2 Recurrence interval and the 2.33-year flood
 Flood frequency analysis fits the *annual maximum* discharge to an asymmetric distribution (Weibull, Pearson III, Gumbel). With the **Gumbel** law $F(Q)=\exp[-e^{-(Q-\mu)/\beta}]$ and recurrence interval $T=1/[1-F]$:
 
-> [!derivation] 🔵 Extra · beyond: why the mean annual flood has $T=2.33$ yr
-> The Gumbel mean is $\mu+\gamma\beta$ with Euler's constant $\gamma=0.5772$. At the mean the reduced variate is $y=\gamma$, so $F=\exp(-e^{-\gamma})=0.5704$ and $T=1/(1-0.5704)=\boxed{2.33\ \text{yr}}$. A&A (Box 12.3) state that the average annual flood "will plot at a recurrence interval of 2.3 years" on probability paper; this is *why*, and it holds for any Gumbel-distributed record, independent of $\mu$ and $\beta$. Bankfull flow, measured from channel cross-sections, indeed corresponds to $T\approx1.5$–2.5 yr in many rivers, close to the mean annual flood.
+> [!derivation] Derivation · 🔵 Extra · beyond: why the mean annual flood has $T=2.33$ yr
+> **1.** The Gumbel mean is $\mu+\gamma\beta$ with Euler's constant $\gamma=0.5772$.
+>
+> **2.** At the mean the reduced variate is $y=\gamma$, so $F=\exp(-e^{-\gamma})=0.5704$ and $T=1/(1-0.5704)=\boxed{2.33\ \text{yr}}$. A&A (Box 12.3) state that the average annual flood "will plot at a recurrence interval of 2.3 years" on probability paper; this is *why*, and it holds for any Gumbel-distributed record, independent of $\mu$ and $\beta$. Bankfull flow, measured from channel cross-sections, indeed corresponds to $T\approx1.5$–2.5 yr in many rivers, close to the mean annual flood.
 
 The upper tail of **daily** flows is well fitted by a power law (A&A p.397, Molnar et al. 2006): the exceedance count $N(Q)\propto Q^{-\alpha+1}$ for a pdf $\propto Q^{-\alpha}$, and the exponent $\alpha$ **decreases with aridity** (heavier tails: dry catchments are flashier). In a dry climate the extreme floods are relatively larger, which moves $Q_e$ to a rarer event.
 
@@ -95,12 +101,16 @@ Quantitatively (Amazon, A&A p.413): sediment concentration in the overbank water
 ## 3. Braided rivers
 **When do rivers braid?** A&A (p.400) give three conditions: (1) **non-cohesive banks** (no clay, no vegetation roots); (2) **bedload** transport; (3) **strongly fluctuating flow**, perhaps daily (glacial outwash is the classic case, e.g. the Chitina River, Alaska). The flow occupies several threads separated by mid-channel bars, sometimes the whole valley floor.
 
-> [!derivation] 🟡 Extra · book: depth is pinned, so width is free
-> With cohesionless banks the channel can only deepen until the bed stress reaches the threshold for motion; any more and the banks erode and the channel widens:
+> [!derivation] Derivation · 🟡 Extra · book: depth is pinned, so width is free
+> **1.** With cohesionless banks the channel can only deepen until the bed stress reaches the threshold for motion; any more and the banks erode and the channel widens:
 >
 > $$\tau_b=\rho gHS=\tau_c=\tau_{*c}(\rho_s-\rho)gD\quad\Longrightarrow\quad H=\frac{\tau_{*c}(s-1)D}{S}.$$
 >
-> The depth is fixed by the **slope and grain size alone**; extra discharge must go into **width** (more threads, wider braidplain). For $D=30$ mm, $S=0.005$: $H=0.45$ m. A **steeper** slope gives a **shallower** threshold flow, so for given discharge a wider, shallower, more braided channel ($H\propto1/S$). This is the quantitative content behind LS16's table ("steep, high sediment supply, erodible banks").
+> **2.** The depth is fixed by the **slope and grain size alone**; extra discharge must go into **width** (more threads, wider braidplain).
+>
+> **3.** For $D=30$ mm, $S=0.005$: $H=0.45$ m. A **steeper** slope gives a **shallower** threshold flow, so for given discharge a wider, shallower, more braided channel ($H\propto1/S$).
+>
+> **4.** This is the quantitative content behind LS16's table ("steep, high sediment supply, erodible banks").
 
 The **mechanism** (Murray and Paola 1992, 1994; A&A pp.400–401, figure 12.21): sediment continuity (the **Exner equation**)
 $$(1-\lambda)\,\frac{\partial z}{\partial t}=-\frac{\partial q_s}{\partial x}$$
@@ -110,20 +120,28 @@ $$(1-\lambda)\,\frac{\partial z}{\partial t}=-\frac{\partial q_s}{\partial x}$$
 Rivers with **cohesive banks** (silt, clay, roots) keep a single thread that snakes. This is the braiding argument of §3 run in reverse. A cohesive bank can stand even when the bed stress exceeds the threshold for moving grains, so the channel is free to deepen and stay narrow instead of widening. Deep, narrow flow is concentrated in one thread, and that thread then bends (§4.1). The **sinuosity** is the ratio of channel length to valley length. Meander wavelengths cluster tightly around **11 channel widths** (Leopold and Wolman 1960; A&A figure 12.23), with radius of curvature a few widths: the planform scales with the channel, so a map of a meander without a scale bar cannot tell you its size ($W$ from 1 m to 1 km).
 
 ### 4.1 Helical flow
-> [!derivation] 🔵 Extra · beyond (numbers checked): super-elevation and secondary flow
-> In a bend of radius $R$ water moving at speed $U$ must be accelerated inward by $U^2/R$. Radial momentum balance, with a hydrostatic pressure gradient set by the tilt of the water surface, gives the transverse surface slope
+> [!derivation] Derivation · 🔵 Extra · beyond (numbers checked): super-elevation and secondary flow
+> **1.** In a bend of radius $R$ water moving at speed $U$ must be accelerated inward by $U^2/R$. Radial momentum balance, with a hydrostatic pressure gradient set by the tilt of the water surface, gives the transverse surface slope
 >
 > $$\frac{\partial h}{\partial n}=\frac{U^2}{gR},\qquad \Delta h=\frac{U^2W}{gR}.$$
 >
-> For $U=1.5$ m/s, $W=100$ m, $R=300$ m, $\Delta h=7.6$ cm: the outer water surface stands several centimetres higher than the inner. This tilt gives a pressure gradient that is **uniform with depth**, but the centripetal demand $U^2/R$ **varies** with depth (fast surface water needs more). At the surface the demand exceeds the supply and the water moves outward; near the bed, where $U$ is small, the pressure gradient wins and the water moves inward. The result is a **helical secondary flow**: outward at the surface, inward at the bed (A&A figure 12.24).
+> **2.** For $U=1.5$ m/s, $W=100$ m, $R=300$ m, $\Delta h=7.6$ cm: the outer water surface stands several centimetres higher than the inner.
+>
+> **3.** This tilt gives a pressure gradient that is **uniform with depth**, but the centripetal demand $U^2/R$ **varies** with depth (fast surface water needs more).
+>
+> **4.** At the surface the demand exceeds the supply and the water moves outward; near the bed, where $U$ is small, the pressure gradient wins and the water moves inward.
+>
+> **5.** The result is a **helical secondary flow**: outward at the surface, inward at the bed (A&A figure 12.24).
 
 The inward near-bed flow carries bedload to the **point bar** on the inside, and the outer bank, where the thalweg (deepest line) and highest bed stress lie, is undercut and fails. The bend therefore migrates outward and downvalley; the abandoned inner side is vegetated and left as **scroll bars**. The deposit is a point-bar sequence that fines upward (coarse grains travel at the thalweg; only fines reach high on the bar), capped by overbank silt: the classic fining-upward cycle of the rock record.
 
 ### 4.2 Sinuosity and cutoffs
 Lengthening alone would make sinuosity grow without bound; it does not, because **cutoffs** shorten the river: a **neck cutoff** when migration pinches off a loop, or a **chute cutoff** when a flood carves a shortcut across it. The cut-off loops are **oxbow lakes**, ecologically important and filled slowly by overbank deposition (A&A p.404; Constantine and Dunne 2008 show that oxbow lengths are lognormal with a mean that rises with sinuosity).
 
-> [!derivation] 🔵 Extra · beyond: the sine-generated curve and $S=1/J_0(\omega)$
-> A simple model of a meandering centreline lets the direction angle oscillate along the channel's arc length $s$: $\theta(s)=\omega\sin(2\pi s/\lambda_{ch})$, with $\omega$ the maximum deflection from the valley axis. The valley-parallel length of one wavelength is $\int_0^{\lambda_{ch}}\cos\theta\,ds=\lambda_{ch}J_0(\omega)$ (the Bessel function $J_0$ appears because $\cos(\omega\sin\phi)$ averaged over $\phi$ is $J_0(\omega)$), so
+> [!derivation] Derivation · 🔵 Extra · beyond: the sine-generated curve and $S=1/J_0(\omega)$
+> **1.** A simple model of a meandering centreline lets the direction angle oscillate along the channel's arc length $s$: $\theta(s)=\omega\sin(2\pi s/\lambda_{ch})$, with $\omega$ the maximum deflection from the valley axis.
+>
+> **2.** The valley-parallel length of one wavelength is $\int_0^{\lambda_{ch}}\cos\theta\,ds=\lambda_{ch}J_0(\omega)$ (the Bessel function $J_0$ appears because $\cos(\omega\sin\phi)$ averaged over $\phi$ is $J_0(\omega)$), so
 >
 > $$\boxed{\text{sinuosity}=\frac1{J_0(\omega)}}\quad\Rightarrow\quad\omega=30^\circ,60^\circ,90^\circ,110^\circ\ \to\ 1.07,\ 1.34,\ 2.12,\ 3.70.$$
 >
@@ -145,7 +163,7 @@ a **logarithmic** profile (A&A figure 12.28). The numerical content: for $SL=50$
 
 **(c) Competence and fining.** The bed grain size decreases downstream; the stress needed to move it falls, $\tau_c\propto D$; and $\tau_b=\rho gHS$ with $H$ *increasing* downstream (hydraulic geometry, LS21). Both force $S$ to decrease. A&A (p.408) identify two causes of the fining: **abrasion and breakage** and **selective deposition** of the coarse fraction; both occur.
 
-> [!derivation] 🟡 Extra · book (Sternberg's law) and 🔵 numbers: exponential fining gives an exponential profile
+> [!derivation] Derivation · 🟡 Extra · book (Sternberg's law) and 🔵 numbers: exponential fining gives an exponential profile
 > Sternberg (1875): the weight of a clast decays as $dW/dx=-aW$, so $W=W_0e^{-x/x_*}$; as $W\propto D^3$ the diameter falls as $D=D_0e^{-x/(3x_*)}$. Write the diameter's own e-folding length as $\ell=3x_*$. If a river's slope tracks the grain size (competence argument, $S\propto D$), $S=S_0e^{-x/\ell}$ and
 >
 > $$z(x)=z_0-S_0\ell\,(1-e^{-x/\ell}).$$
@@ -161,16 +179,20 @@ Big rivers have tiny slopes: the **lower Mississippi** drops 95 m over 1000 km (
 ## 6. Base-level change: an alluvial river diffuses
 The mouth elevation, **base level**, is that of the lake or sea (relative to the land: sea level plus uplift or subsidence), and it also *moves horizontally* as shorelines migrate (A&A p.409). A fall of base level creates a steep corner at the mouth; how does the river respond?
 
-> [!derivation] 🟡 Extra · book: the alluvial river as a diffusion equation
-> Conservation of sediment (Exner) with bulk density $\rho_b$: $\partial_tz=-\rho_b^{-1}\partial_xQ_s$. Take a transport law proportional to water discharge times slope, $Q_s=\alpha Q\,S=-\alpha Q\,\partial_xz$. For a reach of uniform $Q$:
+> [!derivation] Derivation · 🟡 Extra · book: the alluvial river as a diffusion equation
+> **1.** Conservation of sediment (Exner) with bulk density $\rho_b$: $\partial_tz=-\rho_b^{-1}\partial_xQ_s$. Take a transport law proportional to water discharge times slope, $Q_s=\alpha Q\,S=-\alpha Q\,\partial_xz$.
+>
+> **2.** For a reach of uniform $Q$:
 >
 > $$\boxed{\frac{\partial z}{\partial t}=\kappa\,\frac{\partial^2z}{\partial x^2}},\qquad\kappa=\frac{\alpha Q}{\rho_b},$$
 >
-> the **diffusion equation**, the same as for hillslopes ([[LS12 Hillslope Transport and the Diffusion Equation]]) with $\kappa$ now set by the water discharge (a river diffuses its own corner faster the more water it carries). For a drop $h$ at the mouth ($x=0$) at $t=0$ on a semi-infinite reach, the solution is
+> the **diffusion equation**, the same as for hillslopes ([[LS12 Hillslope Transport and the Diffusion Equation]]) with $\kappa$ now set by the water discharge (a river diffuses its own corner faster the more water it carries).
+>
+> **3.** For a drop $h$ at the mouth ($x=0$) at $t=0$ on a semi-infinite reach, the solution is
 >
 > $$z(x,t)=-h\,\operatorname{erfc}\Big(\frac{x}{2\sqrt{\kappa t}}\Big).$$
 >
-> I solved the equation by an explicit finite-difference scheme and compared: the maximum difference to the erfc solution is $10^{-4}$ m for $h=20$ m (script). *Numbers* ($\kappa=10^{5}$ m²/yr, an illustrative value): the drop is felt to 10 % of its size out to $x=2\sqrt{\kappa t}\,\operatorname{erfc}^{-1}(0.1)=2.33\sqrt{\kappa t}$, i.e. **23 km** after 1 kyr, **74 km** after 10 kyr and **230 km** after 100 kyr.
+> **4.** I solved the equation by an explicit finite-difference scheme and compared: the maximum difference to the erfc solution is $10^{-4}$ m for $h=20$ m (script). *Numbers* ($\kappa=10^{5}$ m²/yr, an illustrative value): the drop is felt to 10 % of its size out to $x=2\sqrt{\kappa t}\,\operatorname{erfc}^{-1}(0.1)=2.33\sqrt{\kappa t}$, i.e. **23 km** after 1 kyr, **74 km** after 10 kyr and **230 km** after 100 kyr.
 
 > [!intuition] Diffusion versus a wave
 > The signal of a base-level fall spreads *diffusively* in an alluvial river, $x\sim\sqrt{\kappa t}$, rounding the corner and slowing as it spreads. In a **bedrock** river (LS23) it is carried as a **kinematic wave**, $x=Ct$, at a speed set by the *discharge*, keeping its sharp shape as a knickpoint. The difference is the difference between transport-limited ($\partial_tz\propto\partial_x^2z$) and detachment-limited ($\partial_tz\propto\partial_xz$) systems, and it controls how rivers record tectonic history (LS23 §9).
@@ -221,7 +243,7 @@ The lecture follows the Amazon budget with the Indian case: the Ganga and Brahma
 > 9. If sediment load is $Q_s\propto Q^{2.5}$, how much more load is carried by a flood of $3\times$ the bankfull discharge in a day than by bankfull in a day?
 > 10. Verify that the Amazon's inputs minus output equals the storage and compute its share of input.
 
-> [!example]- Answers
+> [!solution]- Answers
 > 1. $e^{2.5\times1.44}=e^{3.6}=36.6$; exceedance $1-\Phi(j\sigma)=1-\Phi(3.0)=0.00135$, i.e. 0.5 d/yr.
 > 2. $F(\text{mean})=\exp(-e^{-\gamma})=0.5704$, $T=1/(1-F)=2.33$.
 > 3. $S=0.002$: $H=0.045\times1.65\times0.05/0.002=1.86$ m; $S=0.01$: $0.37$ m. Five times shallower at five times the slope; the discharge is carried by width, hence more channels.

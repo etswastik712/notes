@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Weighted Urn Sampling Without Replacement
 
-A variation of sampling without replacement where balls have distinct weights and selection probabilities at any stage are proportional to individual weights relative to the remaining total weight in the urn.
+> [!result] Source note
+> A variation of sampling without replacement where balls have distinct weights and selection probabilities at any stage are proportional to individual weights relative to the remaining total weight in the urn.
 
 ## Links
 

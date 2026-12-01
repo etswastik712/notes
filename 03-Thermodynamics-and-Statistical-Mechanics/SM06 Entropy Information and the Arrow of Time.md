@@ -118,8 +118,12 @@ $$W=\int_{V/2}^{V}\frac{k_BT}{V'}\mathrm dV'=k_BT\ln2\qquad(=2.87\times10^{-21}\
 > [!key] Landauer's principle (1961; Blundell §15.2, p. 160)
 > **Erasing one bit of information, i.e. resetting a memory cell to a standard state irrespective of its prior content, dissipates at least $k_BT\ln2$ of heat into the surroundings.** ([[Landauer Principle]])
 
-> [!derivation] Why
-> A memory with two states 0 and 1 (a bistable well), initially with equal probability $\tfrac12$ for each, has Shannon entropy $\ln2$ (SM01 §7.2). Resetting to 0 maps both onto one state: the phase-space volume available to the memory halves and its entropy falls by $k_B\ln2$. The second law forbids the total entropy from decreasing, so the surroundings must gain $\ge k_B\ln2$, i.e. receive heat $Q\ge k_BT\ln2$. For a memory with a non-uniform distribution of Shannon entropy $H$ (nats) the bound is $Q\ge k_BT\,\Delta H$: **the cost of erasing is the *ignorance* about the content**, and a memory in a *known* state can be reset for free.
+> [!derivation] Derivation · Why
+> **1.** A memory with two states 0 and 1 (a bistable well), initially with equal probability $\tfrac12$ for each, has Shannon entropy $\ln2$ (SM01 §7.2). Resetting to 0 maps both onto one state: the phase-space volume available to the memory halves and its entropy falls by $k_B\ln2$.
+>
+> **2.** The second law forbids the total entropy from decreasing, so the surroundings must gain $\ge k_B\ln2$, i.e. receive heat $Q\ge k_BT\ln2$.
+>
+> **3.** For a memory with a non-uniform distribution of Shannon entropy $H$ (nats) the bound is $Q\ge k_BT\,\Delta H$: **the cost of erasing is the *ignorance* about the content**, and a memory in a *known* state can be reset for free.
 
 The demon's memory is the key (Bennett 1982): to run the cycle it must store the outcome of each measurement; to repeat, it must erase it. Measurement can be done reversibly (no minimal cost); **erasure cannot**. The cycle then costs at least $k_BT\ln2$ in erasure, cancelling the work $k_BT\ln2$ gained: no net extraction. The popular argument that the demon needs light to see the molecules (Brillouin) is *not* the resolution: observation can be done with arbitrarily little dissipation ([[Concepts in Thermal Physics by Stephen J. Blundell, Katherine M. Blundell.pdf#page=169|Blundell p. 150]]).
 
@@ -160,7 +164,7 @@ For a quantum state with density matrix $\hat\rho=\sum_ip_i|i\rangle\langle i|$ 
 
 **Entanglement entropy.** Let a *pure* state $|\psi\rangle$ of a system $A\cup B$ be written in its Schmidt form $|\psi\rangle=\sum_i\sqrt{\lambda_i}|a_i\rangle|b_i\rangle$. Then the reduced states $\hat\rho_A=\mathrm{Tr}_B|\psi\rangle\langle\psi|$ and $\hat\rho_B$ have the *same* eigenvalues $\lambda_i$, so $S(\rho_A)=S(\rho_B)=-\sum\lambda_i\ln\lambda_i$, **even though the whole is pure** ($S=0$). The entropy of a subsystem is the entropy of its **ignorance of the rest** ([[Entanglement Entropy]]): the singlet $(|\uparrow\downarrow\rangle-|\downarrow\uparrow\rangle)/\sqrt2$ has $\hat\rho_A=\mathrm{diag}(\tfrac12,\tfrac12)$ and $S_A=\ln2=1$ bit ([[QM09 The Stern-Gerlach Experiment and Spin]]).
 
-> [!key] Page's theorem (1993, quoted): typical states are thermal-looking
+> [!theorem] Page's theorem (1993, quoted): typical states are thermal-looking
 > For a random pure state of a system of Hilbert-space dimension $d_Ad_B$ with $d_A\le d_B$, the average entanglement entropy of $A$ is $\langle S_A\rangle=\ln d_A-\dfrac{d_A}{2d_B}+\dots$: almost the maximum $\ln d_A$.
 
 > [!example] Simulation of the Page curve (recomputed; Fig. SM6.1D)
@@ -248,7 +252,7 @@ The microscopic laws (classical and unitary quantum) are invariant under time re
 11. **Heat flow.** 100 W flows from a reservoir at 500 K to one at 300 K through a conductor. Find the entropy production and the work lost relative to $T_0=300$ K.
 12. **Entropy and order.** Explain, using free volume, why hard spheres crystallise at high density although the crystal looks "ordered".
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $\binom{100}{60}/2^{100}=1.08\times10^{-2}$; $S_B(60)-S_B(50)=\ln\binom{100}{60}-\ln\binom{100}{50}=64.79-66.78=-1.99\,k_B$ (Gaussian: $-2$). All on one side: $2\cdot2^{-100}=1.6\times10^{-30}$.
 > 2. $S_{\rm cg}=-k\sum p_M\ln(p_M/|\Gamma_M|)=\sum p_M\,k\ln|\Gamma_M|-k\sum p_M\ln p_M$. For $S_{\rm cg}\ge S_G$: $S_{\rm cg}-S_G=k\int\rho\ln(\rho/\bar\rho)=kD(\rho\|\bar\rho)\ge0$ where $\bar\rho=p_M/|\Gamma_M|$ is the cell average.
 > 3. $300$ K: $2.871\times10^{-21}$ J $=17.9$ meV; $77$ K: $7.37\times10^{-22}$ J $=4.60$ meV; $4.2$ K: $4.02\times10^{-23}$ J $=0.251$ meV. One terabyte ($8\times10^{12}$ bits): $2.3\times10^{-8}$ J. $10^9$ bit s$^{-1}$: $2.9\times10^{-12}$ W.

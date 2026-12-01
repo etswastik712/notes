@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, taught, extra/book, src/lecture-notes, status/d
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[PH2113_Wavefunction_to_Uncertainty (1).pdf#page=3|WU §9]], [[PH2113_Lecture6-7.pdf#page=2|L7 §3]]. · 🟡 **extra · book:** spreading in time (AI monograph §4.5; re-checked).
 
+> [!definition] Definition
+> $\psi(x)=(2\pi\sigma^2)^{-1/4}e^{-x^2/4\sigma^2}$: $\Delta x=\sigma$, $\tilde\psi(k)=(2\sigma^2/\pi)^{1/4}e^{-\sigma^2k^2}$, $\Delta k=1/2\sigma$, $\Delta x\,\Delta p=\hbar/2$: the **minimum** allowed by the uncertainty principle. Adding $e^{ik_0x}$ gives mean momentum $\hbar k_0$.
+
 > [!intuition] In one picture
 > The tightest bundle of waves quantum mechanics allows: nothing wastes uncertainty.
-
-> [!key] Definition
-> $\psi(x)=(2\pi\sigma^2)^{-1/4}e^{-x^2/4\sigma^2}$: $\Delta x=\sigma$, $\tilde\psi(k)=(2\sigma^2/\pi)^{1/4}e^{-\sigma^2k^2}$, $\Delta k=1/2\sigma$, $\Delta x\,\Delta p=\hbar/2$: the **minimum** allowed by the uncertainty principle. Adding $e^{ik_0x}$ gives mean momentum $\hbar k_0$.
 
 ## Properties and numbers
 - The Fourier transform of a Gaussian is a Gaussian ([[Gaussian Integral]]); $\sigma$ cancels in the product.

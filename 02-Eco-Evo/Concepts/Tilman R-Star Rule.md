@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, extra/beyond, src/slides, status/d
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the rule as stated on the slide, and the experimental evidence of Tilman et al. (1981) ([[04-Competition_25-Aug_2026.pdf#page=8|slide 8]], [[04-Competition_25-Aug_2026.pdf#page=9|slide 9]])  ·  🔵 **extra · beyond:** derivation from a consumer-resource (chemostat) model; two-resource coexistence
 
+> [!definition] Definition
+> When species compete for one limiting resource at level $R$, each species $i$ has a break-even level $R_i^*$ at which its per capita growth is zero (growth $=$ loss). The species with the **lowest $R^*$** holds the resource at its own $R^*$, so all others have negative growth and are excluded (Tilman 1982).
+
 > [!intuition] In one picture
 > Whoever can get by on the least food wins: the species that can keep growing when the resource is scarcest will push the resource below the level at which anyone else can survive.
-
-> [!key] Definition
-> When species compete for one limiting resource at level $R$, each species $i$ has a break-even level $R_i^*$ at which its per capita growth is zero (growth $=$ loss). The species with the **lowest $R^*$** holds the resource at its own $R^*$, so all others have negative growth and are excluded (Tilman 1982).
 
 ## Derivation and a counterintuitive example
 For per-capita growth $f_i(R)$ and loss $m_i$, species $i$ persists only if $f_i(R)>m_i$; alone it draws the resource down to $R^*_i=f_i^{-1}(m_i)$. For a Monod response $f(R)=\mu R/(k+R)$: $R^*=mk/(\mu-m)$. With two species the one with the lower $R^*$ holds $R$ at its own $R^*$, where the other has $f_j(R)<m_j$ and declines.

@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Stochastic Parametrization
 
-A climate modeling approach where stochastic noise and stochastic calculus are added to physical fluid dynamical equations to eliminate systematic biases inherent in deterministic formulations.
+> [!result] Source note
+> A climate modeling approach where stochastic noise and stochastic calculus are added to physical fluid dynamical equations to eliminate systematic biases inherent in deterministic formulations.
 
 ## Links
 

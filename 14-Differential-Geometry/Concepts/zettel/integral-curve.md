@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Integral Curve
 
-A curve gamma in a smooth manifold M whose velocity vector at every point coincides with the value of a given vector field X at that point.
+> [!result] Source note
+> A curve gamma in a smooth manifold M whose velocity vector at every point coincides with the value of a given vector field X at that point.
 
 ## Links
 

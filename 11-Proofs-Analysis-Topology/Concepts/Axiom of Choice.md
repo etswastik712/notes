@@ -15,11 +15,11 @@ tags: [subject/analysis, type/concept, extra/book, src/ai-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟡 **extra · book:** [[proofs-prems-topo.pdf#page=28|AI notes ch. 4.3]].
 
+> [!definition] Definition
+> Every family of non-empty, pairwise disjoint sets has a **choice set** meeting each member in exactly one point. Equivalent to Zorn's lemma and to the well-ordering theorem.
+
 > [!intuition] In one picture
 > You may pick one element from each of any family of non-empty sets, even infinitely many, without a rule.
-
-> [!key] Definition
-> Every family of non-empty, pairwise disjoint sets has a **choice set** meeting each member in exactly one point. Equivalent to Zorn's lemma and to the well-ordering theorem.
 
 Consequences: every vector space has a basis; non-constructive objects such as a Hamel basis of $\mathbb R$ over $\mathbb Q$; Banach–Tarski. It is independent of the other ZF axioms.
 

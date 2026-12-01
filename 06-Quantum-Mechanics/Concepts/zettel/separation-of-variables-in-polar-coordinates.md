@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Separation of Variables in Polar Coordinates
 
-The factorization of the two-dimensional spatial wavefunction into an independent radial component and an angular component.
+> [!result] Source note
+> The factorization of the two-dimensional spatial wavefunction into an independent radial component and an angular component.
 
 $$\psi(r, \theta) = R(r)\Theta(\theta)$$
 

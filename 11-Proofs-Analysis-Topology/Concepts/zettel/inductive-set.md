@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Inductive set
 
-A subset of the natural numbers is inductive if the inclusion of an element always guarantees that its successor is also in the subset.
+> [!result] Source note
+> A subset of the natural numbers is inductive if the inclusion of an element always guarantees that its successor is also in the subset.
 
 $$k \in S \implies k + 1 \in S$$
 

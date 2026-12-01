@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Fundamental Theorem on Flows
 
-Every smooth vector field on a manifold generates a unique maximal flow whose trajectories are the unique maximal integral curves starting at each point.
+> [!theorem] Theorem
+> Every smooth vector field on a manifold generates a unique maximal flow whose trajectories are the unique maximal integral curves starting at each point.
 
 ## Links
 - needs:: [[zettel/integral-curve]] — The flow is composed of maximal integral curves of the vector field starting at each point

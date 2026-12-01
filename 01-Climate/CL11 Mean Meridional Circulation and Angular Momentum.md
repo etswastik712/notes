@@ -68,10 +68,14 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/suha
 
 **Does energetics allow it?** The slide answers yes ([[8th Oct.pdf#page=14|p13–14]]): "because tropical regions are much warmer than polar regions, the **thickness** of the air column between any two pressure levels is greater in the tropics. This creates a height gradient on constant-pressure surfaces that can drive an upper-level meridional circulation from the equator toward the poles."
 
-> [!derivation]- Why warm columns are thick (hypsometric equation)
-> Hydrostatic balance $\mathrm dp=-\rho g\,\mathrm dz$ and the ideal gas law $p=\rho R_dT$ ([[Ideal Gas Law]]) give $\mathrm dz=-\dfrac{R_dT}{g}\,\dfrac{\mathrm dp}{p}$. Integrating between two pressure levels,
+> [!derivation]- Derivation · Why warm columns are thick (hypsometric equation)
+> **1.** Hydrostatic balance $\mathrm dp=-\rho g\,\mathrm dz$ and the ideal gas law $p=\rho R_dT$ ([[Ideal Gas Law]]) give $\mathrm dz=-\dfrac{R_dT}{g}\,\dfrac{\mathrm dp}{p}$.
+>
+> **2.** Integrating between two pressure levels,
 > $$z_2-z_1=\frac{R_d\bar T}{g}\ln\frac{p_1}{p_2},$$
-> where $\bar T$ is the layer-mean temperature (see [[CL06 Hydrostatic Balance and Vertical Structure]]). The same pressure drop needs a *taller* layer when the air is warmer, because warm air is less dense.
+> where $\bar T$ is the layer-mean temperature (see [[CL06 Hydrostatic Balance and Vertical Structure]]).
+>
+> **3.** The same pressure drop needs a *taller* layer when the air is warmer, because warm air is less dense.
 
 > [!intuition] Stacks of pancakes
 > A pressure level is a particular weight of air above you. A stack with a fixed weight is **taller if the pancakes are fluffy (warm) and shorter if they are dense (cold)**. At the same ground pressure, the 500 hPa surface therefore sits higher over the tropics than over the poles: the upper-level pressure surfaces slope *down toward the pole*, and air starts to slide downhill, i.e. poleward.
@@ -185,7 +189,9 @@ The angular momentum **per unit mass** about the Earth's axis of a parcel at lat
 $$\boxed{A=\Omega a^2\cos^2\varphi+u\,a\cos\varphi}\tag{CL11.2}$$
 
 > [!derivation]- Derivation
-> $A=L_z/m=(\mathbf r\times\mathbf v)_z$. A parcel at distance $r=a\cos\varphi$ from the axis, seen from the **inertial** frame, moves eastward at the sum of the ground's speed $\Omega r$ and its own wind $u$: $v_{\rm in}=\Omega r+u$. The lever arm is $r$, so $A=r(\Omega r+u)=\Omega a^2\cos^2\varphi+ua\cos\varphi$. The first term is the angular momentum the parcel carries just by being on the rotating Earth; the second is due to the wind. (The slides first write $A=\Omega a^2+ua$ with $a$ the perpendicular distance from the axis, then substitute $a\to R\cos\varphi$.) Called "absolute" because it is measured in the inertial frame: [[Absolute Angular Momentum of Air]], [[Rotating Reference Frames]].
+> **1.** $A=L_z/m=(\mathbf r\times\mathbf v)_z$. A parcel at distance $r=a\cos\varphi$ from the axis, seen from the **inertial** frame, moves eastward at the sum of the ground's speed $\Omega r$ and its own wind $u$: $v_{\rm in}=\Omega r+u$.
+>
+> **2.** The lever arm is $r$, so $A=r(\Omega r+u)=\Omega a^2\cos^2\varphi+ua\cos\varphi$. The first term is the angular momentum the parcel carries just by being on the rotating Earth; the second is due to the wind. (The slides first write $A=\Omega a^2+ua$ with $a$ the perpendicular distance from the axis, then substitute $a\to R\cos\varphi$.) Called "absolute" because it is measured in the inertial frame: [[Absolute Angular Momentum of Air]], [[Rotating Reference Frames]].
 
 > [!intuition] The ice skater
 > A skater spins slowly with arms out. Pulling the arms in shrinks the circle the mass moves on; angular momentum $mvr$ cannot change, so $v$ must go **up**. A ring of air drifting poleward is exactly this: its circle around the axis shrinks, so unless something takes angular momentum away it must **spin faster**.
@@ -220,7 +226,8 @@ $$\Omega a^2\cos^2\varphi+ua\cos\varphi=\Omega a^2\ \Longrightarrow\ \boxed{u(\v
 ### 4.3 Coriolis turns the flow east: the subtropical jet
 Near the equator $f=2\Omega\sin\varphi$ is small, so the Coriolis force hardly constrains the flow: the equatorial atmosphere acts as if the Earth rotated slowly. Moving poleward, $f$ grows and turns the northward flow to its **right** (east), giving a westerly component. At the poleward edge of the cell we therefore expect strong westerlies, and there they are: the **[[Subtropical Jet]]**, "driven in large part by the advection from the equator of large values of absolute angular momentum by the Hadley circulation" (M&P p.143; handwritten notes p.3). Two descriptions of the same fact: [[Coriolis Force|Coriolis]] force turning the flow, or angular-momentum conservation (CL12 §4.3 shows they are equivalent: $\mathrm Du/\mathrm Dt=2\Omega\sin\varphi\,v+uv\tan\varphi/a$).
 
-**The observed jet** is ~30 m s⁻¹ in the zonal mean (~50 m s⁻¹ instantaneous) at ~200 hPa near 30° in the winter hemisphere, much weaker than the 134 m s⁻¹ of Eq. (CL11.3). The ring-of-air number is an *upper bound*: the real cell terminates earlier, and eddies, friction and horizontal mixing remove westerly momentum (§5, §7, and the Held–Hou estimate of 59 m s⁻¹ in §8).
+> [!definition] Definition
+> **The observed jet** is ~30 m s⁻¹ in the zonal mean (~50 m s⁻¹ instantaneous) at ~200 hPa near 30° in the winter hemisphere, much weaker than the 134 m s⁻¹ of Eq. (CL11.3). The ring-of-air number is an *upper bound*: the real cell terminates earlier, and eddies, friction and horizontal mixing remove westerly momentum (§5, §7, and the Held–Hou estimate of 59 m s⁻¹ in §8).
 
 ### 4.4 The trade winds
 Near the surface the equatorward return flow is also turned right in the NH: equatorward + westward = **north-easterly** (south-easterly in the SH): the **[[Trade Winds and Westerlies|trade winds]]**. They are much weaker than the winds aloft because friction acts on the near-surface flow. In angular-momentum language: air that comes from higher latitudes, where the ground moves slowly, arrives at the equator where the ground moves fast, so it **lags** the ground (easterly) — and the ground drags it forward, giving the air angular momentum (§5).
@@ -366,7 +373,7 @@ The theory so far assumed an **axisymmetric** atmosphere responding to an axisym
 8. **Day length.** By how much does the length of day change if the mass-weighted zonal-mean wind rises by 1 m s⁻¹? Which direction?
 9. **Conceptual.** (a) Why is the surface friction torque *positive* in the tropics and *negative* in mid-latitudes? (b) Why can't the zonal flow itself carry angular momentum poleward? (c) Explain "thermally indirect" in one sentence.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $\Omega a\cos30^\circ=402.3$ m s⁻¹; $A=\Omega a^2\cos^2\varphi=0.75\,\Omega a^2=2.22\times10^9$ m² s⁻¹ ($\Omega a^2=2.96\times10^9$).
 > 2. $u=\Omega a\sin^2\varphi/\cos\varphi$: 25° → 91.6 m s⁻¹; 40° → 250.6 m s⁻¹.
 > 3. $u=\Omega a(\cos^210^\circ-\cos^230^\circ)/\cos30^\circ=117.9$ m s⁻¹.

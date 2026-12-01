@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Hard and Soft Acids and Bases Principle
 
-A qualitative classification scheme where Lewis acids and bases are partitioned into hard and soft types based on complex stability trends. Hard acids preferentially bind hard bases, while soft acids preferentially bind soft bases.
+> [!result] Source note
+> A qualitative classification scheme where Lewis acids and bases are partitioned into hard and soft types based on complex stability trends. Hard acids preferentially bind hard bases, while soft acids preferentially bind soft bases.
 
 ## Links
 - part-of:: [[zettel/hard-acid]] — Hard acids constitute the class of Lewis acids that bind hard bases preferentially under the HSAB principle

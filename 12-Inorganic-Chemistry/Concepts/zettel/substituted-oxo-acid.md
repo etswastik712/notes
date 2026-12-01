@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Substituted Oxo Acid
 
-A derivative of an oxo acid formed by replacing one or more hydroxyl groups with alternative substituents such as halogens or amino groups. Electron-withdrawing substituents increase central atom positive charge and enhance acidity, whereas pi-donating substituents decrease positive charge and weaken acidity.
+> [!result] Source note
+> A derivative of an oxo acid formed by replacing one or more hydroxyl groups with alternative substituents such as halogens or amino groups. Electron-withdrawing substituents increase central atom positive charge and enhance acidity, whereas pi-donating substituents decrease positive charge and weaken acidity.
 
 ## Links
 - special-case-of:: [[zettel/oxo-acid]] — Substituted oxo acids are derived directly from parent oxo acids via substitution of -OH groups by groups like -F, -CF3, or -NH2

@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Zintl Compounds and Clusters
 
-Compounds consisting of electropositive cations combined with polyanionic or polycationic cages of moderately electronegative main-group elements, isolable as intact cage anions via complexing ligands such as cryptands.
+> [!result] Source note
+> Compounds consisting of electropositive cations combined with polyanionic or polycationic cages of moderately electronegative main-group elements, isolable as intact cage anions via complexing ligands such as cryptands.
 
 ## Links
 - needs:: [[zettel/wade-s-rules]] — The skeletal bonding and cluster geometry of ligand-free Zintl ions are rationalized using Wade's rules with g - 2n skeletal electrons

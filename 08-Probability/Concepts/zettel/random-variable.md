@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Random Variable
 
-A function mapping the outcome of a random experiment to real values or tuples in Euclidean space.
+> [!definition] Definition
+> A function mapping the outcome of a random experiment to real values or tuples in Euclidean space.
 
 ## Links
 

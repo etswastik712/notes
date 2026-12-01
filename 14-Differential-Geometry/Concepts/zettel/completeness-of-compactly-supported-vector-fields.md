@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Completeness of Compactly Supported Vector Fields
 
-Every smooth vector field with compact support on a manifold is complete.
+> [!result] Source note
+> Every smooth vector field with compact support on a manifold is complete.
 
 ## Links
 - special-case-of:: [[zettel/complete-vector-field]] — Establishes completeness for the broad class of compactly supported vector fields

@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Simultaneous Eigenstates and Commuting Observables
 
-The condition that two observables commute ([A, B] = 0) implies the existence of a mutual eigenbasis, but does not imply that an arbitrary quantum state will have vanishing dispersion in both observables simultaneously.
+> [!definition] Definition
+> The condition that two observables commute ([A, B] = 0) implies the existence of a mutual eigenbasis, but does not imply that an arbitrary quantum state will have vanishing dispersion in both observables simultaneously.
 
 $$[H, p] = 0$$
 

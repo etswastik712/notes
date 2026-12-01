@@ -15,11 +15,11 @@ tags: [subject/analysis, type/concept, taught, src/lecture-notes, status/draft, 
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[Assignment-7.pdf#page=1|Assignment 7, Q4]].
 
+> [!definition] Definition
+> Every non-empty subset of $\mathbb N$ has a least element. Equivalent to PMI and strong induction.
+
 > [!intuition] In one picture
 > Every non-empty collection of positive integers has a smallest member.
-
-> [!key] Definition
-> Every non-empty subset of $\mathbb N$ has a least element. Equivalent to PMI and strong induction.
 
 WOP $\Rightarrow$ PMI: if $S$ is inductive, $1\in S$, $S\ne\mathbb N$, take the least $m\notin S$; then $m-1\in S$ so $m\in S$. Used for: a subset of $\mathbb N$ is countable; density of $\mathbb Q$; $\sqrt2\notin\mathbb Q$ (least denominator $q$, then $\frac{2q-p}{p-q}$ has a smaller one). There is no integer in $(0,1)$.
 

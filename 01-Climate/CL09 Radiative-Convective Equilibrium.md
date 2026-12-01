@@ -86,7 +86,8 @@ In [[CL08 Greenhouse Models]] the atmosphere was stacked layer by layer. In the 
 ### 2.1 The criterion (what was taught)
 <span class="scope-taught">taught</span> *Suhas notes p.20*
 
-Define the **lapse rate** $\Gamma\equiv-\mathrm dT/\mathrm dz$ (positive when temperature falls with height; see [[Lapse Rate]]). A rising unsaturated parcel cools by expansion at the **dry adiabatic lapse rate**
+> [!definition] Definition
+> Define the **lapse rate** $\Gamma\equiv-\mathrm dT/\mathrm dz$ (positive when temperature falls with height; see [[Lapse Rate]]). A rising unsaturated parcel cools by expansion at the **dry adiabatic lapse rate**
 
 $$\Gamma_d=\frac{g}{c_p}=\frac{9.81}{1004}\approx9.8\ \mathrm{K\,km^{-1}}$$
 (the [[Dry Adiabatic Lapse Rate]]).
@@ -154,6 +155,17 @@ The radiative-equilibrium profile of §1 has $\Gamma\approx23\gg9.8$ at the grou
 
 ---
 
+> [!example] Worked example · A parcel test of convective stability
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> Displace a dry air parcel a short distance up and let its pressure adjust to the surrounding air. Compare two temperatures at the same new pressure.
+>
+> **1.** Let the environment cool upward at $\Gamma_e$ and the parcel at $\Gamma_d$. After a displacement $h$ their temperatures differ by $(\Gamma_e-\Gamma_d)h$, parcel minus environment.
+>
+> **2.** At equal pressure the warmer air is less dense. If $\Gamma_e>\Gamma_d$, the lifted parcel is warm and buoyant, so the initial displacement grows.
+>
+> **3.** If the two lapse rates agree to first order, the parcel is neutrally buoyant in this test. Condensation requires a different parcel lapse rate.
+
 ## 3. Convective adjustment and radiative–convective equilibrium
 <span class="scope-taught">taught</span> *Suhas notes p.20–21; M&P p.56* · <span class="scope-extra-beyond">extra · beyond</span> *numerical column and the "pinning" argument*
 
@@ -161,7 +173,7 @@ The radiative-equilibrium profile of §1 has $\Gamma\approx23\gg9.8$ at the grou
 
 **Radiative–convective equilibrium (RCE).** Combine the two controls: where convection reaches, it fixes the profile (near-neutral, a lapse rate $\Gamma_c$); above it, radiation alone sets the profile. The join is the **tropopause**, $z_T$ (in the tropics, the height reached by deep convection):
 
-> [!key] Definition
+> [!definition] Definition
 > **RCE** = convectively determined state below $z_T$ + radiative-equilibrium state above $z_T$ (M&P Fig. 3.4: the blue curve versus the dashed pure-radiative curve).
 
 > [!intuition] A speed limiter, a roof and a floor
@@ -417,7 +429,7 @@ In [[CL08 Greenhouse Models]] a layer model gave $T_s$ without any vertical tran
 9. Compute $\Gamma_s$ at 15 °C, 900 hPa from (CL9.7) (use $e_s$ from Clausius–Clapeyron or Bolton's formula) and compare with $\Gamma_d$.
 10. **Conceptual.** (a) Why does adding convection *cool* the surface and *warm* the free troposphere at unchanged OLR? (b) Why is the observed lapse rate stable to saturated displacement even though the tropics are convecting? (c) Why can $\Gamma_s<\Gamma<\Gamma_d$ still produce storms?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > **1.** $\theta=T(p_0/p)^\kappa\Rightarrow\ln\theta=\ln T+\kappa\ln p_0-\kappa\ln p$. Differentiate in $z$: $\partial_z\ln\theta=\partial_z\ln T-\kappa\,\partial_z\ln p$. Hydrostatic + ideal gas: $\partial_zp=-\rho g=-pg/(RT)$ so $\partial_z\ln p=-g/(RT)$. Then $-\kappa\,\partial_z\ln p=(R/c_p)\,g/(RT)=g/(c_pT)=\Gamma_d/T$ and $\partial_z\ln\theta=(\partial_zT+\Gamma_d)/T$. The parcel keeps $\theta_p$, the environment's $\theta_E$ changes by $(\mathrm d\theta_E/\mathrm dz)\delta z$; the relative density deficit is $\delta\theta/\theta_E$ and the restoring acceleration $-g\,(\mathrm d\theta_E/\mathrm dz)\,\delta z/\theta_E=-N^2\delta z$ with $N^2=g\,\mathrm d\ln\theta_E/\mathrm dz=\frac g{T_E}\big(\frac{\mathrm dT_E}{\mathrm dz}+\Gamma_d\big)$. ∎
 > **2.** (a) $\Gamma=(288-215)/11=6.6$ K km⁻¹ vs $\Gamma_d=9.8$: the troposphere is stable to dry displacements (smaller because of latent heating and large-scale subsidence, §9.1). (b) With $T_0\approx255$ K: $H=287\times255/9.81=7.46$ km. (c) $N^2=\frac{9.81}{260}\,(9.8-6.6)\times10^{-3}=1.2\times10^{-4}$ s⁻², $N=0.011$ s⁻¹, period $2\pi/N\approx570$ s $\approx9.5$ min. (The book's Fig. 4.9 would give slightly different numbers; the method is the point.)
 > **3.** $T(t)=T_0+T_zh(t)$ since the mixed layer joins the stratification at its top; so $\mathrm dT/\mathrm dt=T_z\dot h$ and $\rho c_pT_zh\dot h=H$, i.e. $\frac{\rho c_pT_z}{2}\frac{\mathrm d}{\mathrm dt}h^2=H$. (a) $h(0)=0$: $h^2=2Ht/(\rho c_pT_z)$, so $h=(2Ht/\rho c_pT_z)^{1/2}$ and $T-T_0=T_zh=(2HT_zt/\rho c_p)^{1/2}$: both $\propto\sqrt t$ (a parabola on its side; steep at first, then flattening). (b) The expected observation is a straight line when plotted against $\sqrt t$; the observed-data plot is not in your pages. Energy check: $Ht=\rho c_p\int_0^h(T-T_{\rm init})\,\mathrm dz=\frac12\rho c_pT_zh^2$ ✓.

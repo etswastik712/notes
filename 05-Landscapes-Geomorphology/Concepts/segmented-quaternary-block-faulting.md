@@ -20,7 +20,7 @@ tags: [subject/landscapes, type/concept, taught, src/slides, status/draft]
 
 ![[dec_030.jpg|360]]
 
-> [!key] Key facts
+> [!result] Key facts
 > - Planation surfaces at the same original level now sit at different elevations in different blocks (slide 30).
 > - Faulting also diverts rivers and controls the position of gorges.
 > - One of the four factors that govern planation surfaces (slide 34).

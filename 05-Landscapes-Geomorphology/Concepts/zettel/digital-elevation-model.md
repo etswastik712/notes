@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Digital Elevation Model
 
-A digital raster representation of topography where each cell stores an elevation value across a spatial grid.
+> [!result] Source note
+> A digital raster representation of topography where each cell stores an elevation value across a spatial grid.
 
 ## Links
 

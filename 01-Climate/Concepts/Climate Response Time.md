@@ -15,11 +15,11 @@ tags: [subject/climate, type/concept, taught, src/joy, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** Joy Week 2 deck frames 29–31; O3 handout §3 (2026)
 
+> [!definition] Definition
+> Slab: $C\,dT'/dt=F'(t)-\lambda T'$, $\tau=C/\lambda$. With λ = 3.8 W m⁻² K⁻¹: land (≈ 1 m water) 12 d, atmosphere (2.4 m) 1 month, mixed layer (50 m) 1.7 yr, full ocean (4,000 m) 140 yr. Seasonal range: Yakutsk 57, Delhi 23, Pune 9, Mumbai 5, Arabian Sea 5, equatorial Pacific 2 K.
+
 > [!intuition] In one picture
 > Heat capacity divided by the radiative restoring strength is how long a surface takes to forget a push.
-
-> [!key] Definition
-> Slab: $C\,dT'/dt=F'(t)-\lambda T'$, $\tau=C/\lambda$. With λ = 3.8 W m⁻² K⁻¹: land (≈ 1 m water) 12 d, atmosphere (2.4 m) 1 month, mixed layer (50 m) 1.7 yr, full ocean (4,000 m) 140 yr. Seasonal range: Yakutsk 57, Delhi 23, Pune 9, Mumbai 5, Arabian Sea 5, equatorial Pacific 2 K.
 
 Heat capacity changes the path, not the destination (set dT/dt = 0 and C drops out).
 

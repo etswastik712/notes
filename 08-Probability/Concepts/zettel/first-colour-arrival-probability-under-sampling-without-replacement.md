@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # First Colour Arrival Probability under Sampling without Replacement
 
-The combinatorial formulation for the probability that a designated colour is observed before another in sampling without replacement from an urn with fixed ball counts, computed by enumerating favourable permutations of indistinguishable coloured balls.
+> [!result] Source note
+> The combinatorial formulation for the probability that a designated colour is observed before another in sampling without replacement from an urn with fixed ball counts, computed by enumerating favourable permutations of indistinguishable coloured balls.
 
 $$\sum_{k=0}^{rN} \frac{[(rN - k) + (gN - 1) + yN]!}{(rN - k)!(gN - 1)!(yN)!} = \binom{gN + yN - 1}{yN} \sum_{k=0}^{rN} \binom{N - k - 1}{rN - k}$$
 

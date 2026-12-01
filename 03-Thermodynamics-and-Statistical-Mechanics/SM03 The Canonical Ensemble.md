@@ -3,12 +3,13 @@ title: SM03 The Canonical Ensemble
 aliases: [SM03, canonical ensemble chapter, partition function chapter, Boltzmann distribution derivation]
 subject: thermo
 type: chapter
+scope: [extra-book, extra-beyond]
 chapter: SM03
 part: II-A
 by: [book, own-notes]
 status: draft
 prereq: ["[[SM02 Phase Space Liouville and the Microcanonical Ensemble]]", "[[SM01 Probability Large Numbers and Information]]"]
-tags: [subject/thermo, type/chapter, src/book, src/own-notes, status/draft]
+tags: [subject/thermo, type/chapter, src/book, src/own-notes, status/draft, extra/book, extra/beyond]
 ---
 # SM03 · The Canonical Ensemble
 
@@ -89,9 +90,10 @@ $$\langle E\rangle=\frac{\sum E_\mu e^{-\beta E_\mu}}{Z}=-\frac{\partial\ln Z}{\
 > $$\boxed{\ \kappa_n(E)=(-1)^n\frac{\partial^n\ln Z}{\partial\beta^n}\ }\qquad\kappa_1=\langle E\rangle,\ \ \kappa_2=k_BT^2C_V,\ \ \kappa_3=\dots$$
 > and the cumulants of the *sum* of independent subsystems add because $\ln Z$ does (§2.4): the central limit theorem of SM01 §4 is the statement that the energy of a large system is Gaussian with $\kappa_n\propto N$.
 
-The **entropy** is Gibbs's $S=-k_B\sum p_\mu\ln p_\mu$ (SM01 §7.2); substituting $\ln p_\mu=-\beta E_\mu-\ln Z$,
-$$S=k_B\beta\langle E\rangle+k_B\ln Z\quad\Longleftrightarrow\quad\boxed{\ F=\langle E\rangle-TS=-k_BT\ln Z\ }$$
-the **Helmholtz free energy** ([[Helmholtz Free Energy]], [[Partition Function]]). Then $S=-\partial F/\partial T$, $P=-\partial F/\partial V$, $\mu=\partial F/\partial N$, $C_V=-T\,\partial^2F/\partial T^2$ and $\langle E\rangle=\partial(\beta F)/\partial\beta$ are all the thermodynamic relations of [[TH05 Potentials Maxwell Relations Stability and the Third Law]] derived in one line from $\ln Z$. The entropy of the *canonical* distribution agrees with the microcanonical one for large $N$ (§3).
+> [!definition] Definition
+> The **entropy** is Gibbs's $S=-k_B\sum p_\mu\ln p_\mu$ (SM01 §7.2); substituting $\ln p_\mu=-\beta E_\mu-\ln Z$,
+> $$S=k_B\beta\langle E\rangle+k_B\ln Z\quad\Longleftrightarrow\quad\boxed{\ F=\langle E\rangle-TS=-k_BT\ln Z\ }$$
+> the **Helmholtz free energy** ([[Helmholtz Free Energy]], [[Partition Function]]). Then $S=-\partial F/\partial T$, $P=-\partial F/\partial V$, $\mu=\partial F/\partial N$, $C_V=-T\,\partial^2F/\partial T^2$ and $\langle E\rangle=\partial(\beta F)/\partial\beta$ are all the thermodynamic relations of [[TH05 Potentials Maxwell Relations Stability and the Third Law]] derived in one line from $\ln Z$. The entropy of the *canonical* distribution agrees with the microcanonical one for large $N$ (§3).
 
 ### 2.2 The free energy is a minimum: relative entropy
 For any trial distribution $q_\mu$ over the same states define $F[q]=\sum_\mu q_\mu E_\mu+k_BT\sum_\mu q_\mu\ln q_\mu=\langle E\rangle_q-TS[q]$. Then
@@ -114,6 +116,17 @@ $$\frac{\partial\langle B\rangle}{\partial\lambda}=\beta\,\big\langle(\delta B)^
 
 > [!example] The paramagnet (recomputed)
 > $M=N\mu\tanh x$ gives $\partial M/\partial B=N\mu^2\beta\,\mathrm{sech}^2x$; the variance of $M=\mu\sum\sigma_i$ for independent spins is $N\mu^2(1-\tanh^2x)=N\mu^2\mathrm{sech}^2x$ ✓ (at $x=0.5$: $\mathrm{sech}^2x=0.7864$ in both). At high $T$ the variance is $N\mu^2$ (free spins) and $\chi\to N\mu^2/k_BT$, the Curie law: *the magnetic susceptibility is the fluctuation of the magnetisation*.
+
+> [!example] Worked example · Why heat capacity measures an energy variance
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> Keep the Hamiltonian and volume fixed as temperature changes. In the canonical ensemble each energy state has weight $e^{-\beta E_i}/Z$.
+>
+> **1.** One derivative gives $-\partial_\beta\ln Z=\sum_i E_i e^{-\beta E_i}/Z=\langle E\rangle$. Differentiating the normalising denominator on the next step matters.
+>
+> **2.** The quotient rule gives $\partial_\beta\langle E\rangle=-\langle E^2\rangle+\langle E\rangle^2$. Since $d\beta/dT=-1/(k_BT^2)$, $C_V=\operatorname{Var}(E)/(k_BT^2)$.
+>
+> **3.** Two equally populated levels separated by $\Delta$ have variance $\Delta^2/4$. Shifting both levels by a common constant leaves the variance and heat capacity unchanged.
 
 ## 3. Equivalence of ensembles and the energy distribution
 
@@ -161,9 +174,10 @@ $$F=-Nk_BT\Big[\ln\frac V{N\lambda^3}+1\Big],\quad P=-\frac{\partial F}{\partial
 ### 4.2 The Maxwell velocity distribution and the barometric formula
 In $\mathcal H=\sum\mathbf p_i^2/2m+U(\{\mathbf q\})$ the momenta and positions factorise, so **the probability of a single particle's momentum** is $p(\mathbf p)\propto e^{-p^2/2mk_BT}$: three independent Gaussians of variance $mk_BT$ (the joint Gaussian of SM01 §4.2 with $C_{mn}=mk_BT\,\delta_{mn}$). Changing to the speed gives the Maxwell speed law of [[TH06 From Kinetic Theory to Statistical Mechanics]] §2: $f(v)=4\pi(m/2\pi k_BT)^{3/2}v^2e^{-mv^2/2k_BT}$ ([[Maxwell-Boltzmann Distribution]]). *This holds for any interaction potential $U$*, because the kinetic energy is quadratic and separate: the velocities of molecules in a liquid are Maxwellian too.
 
-The **positions** are distributed by $e^{-\beta U}$. For a uniform gravitational field $U=mgz$ the density of an ideal gas (independent particles) is
-$$\boxed{\ n(z)=n(0)\,e^{-mgz/k_BT}=n(0)\,e^{-z/H},\qquad H=\frac{k_BT}{mg}=\frac{RT}{Mg}\ }$$
-the **barometric formula** ([[Barometric Formula]]; the scale height of [[Scale Height]] and [[CL06 Hydrostatic Balance and Vertical Structure]], here derived from the Boltzmann factor rather than from $\mathrm dP=-\rho g\,\mathrm dz$).
+> [!definition] Definition
+> The **positions** are distributed by $e^{-\beta U}$. For a uniform gravitational field $U=mgz$ the density of an ideal gas (independent particles) is
+> $$\boxed{\ n(z)=n(0)\,e^{-mgz/k_BT}=n(0)\,e^{-z/H},\qquad H=\frac{k_BT}{mg}=\frac{RT}{Mg}\ }$$
+> the **barometric formula** ([[Barometric Formula]]; the scale height of [[Scale Height]] and [[CL06 Hydrostatic Balance and Vertical Structure]], here derived from the Boltzmann factor rather than from $\mathrm dP=-\rho g\,\mathrm dz$).
 
 > [!example] The isothermal atmosphere (recomputed; Fig. SM3.1B)
 > For air ($\bar m=28.9647$ u): $H=8.43$ km at 288.15 K, $7.46$ km at 255 K, $6.44$ km at 220 K. The pressure falls to a half at $z=H\ln2=5.85$ km (288 K). At 5.5 km $p/p_0=0.521$ (isothermal 288 K), $0.479$ (255 K), against $0.498$ in the standard atmosphere (6.5 K km$^{-1}$ lapse rate). At 10 km: $0.306$, $0.262$ against $0.261$ (standard); at the summit of Everest (8849 m): 31.0 kPa for $T=255$ K (isothermal), 35.5 kPa for 288 K, 31.4 kPa standard. The isothermal formula with $T\approx$ the *mean* tropospheric temperature (255 K, [[CL03 Radiation and Planetary Energy Balance]]) is within a few per cent of the real $p(z)$; the difference with the 288 K curve is the effect of the lapse rate.
@@ -300,7 +314,7 @@ $$\mathcal Z_G(T,P,N)=\frac1{V_0}\int_0^\infty\mathrm dV\,e^{-\beta PV}Z(T,V,N),
 15. **Trace form.** For a spin ½ in a field show $\hat\rho=e^{-\beta\hat H}/Z$ with $\hat H=-\mu_BB\hat\sigma_z$ and compute $\langle\hat\sigma_x\rangle$ (the transverse magnetisation) from $\mathrm{Tr}(\hat\rho\hat\sigma_x)$.
 16. **Maximum entropy.** Derive $p_i=e^{-\beta E_i}/Z$ by maximising $S=-\sum p\ln p$ at fixed $\langle E\rangle$, and show that $\beta=\partial S_{\max}/\partial\langle E\rangle$.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $x=0.5$: $\tanh x=0.4621$; $S/Nk_B=\ln(2\cosh0.5)-0.5\tanh0.5=0.8133-0.2311=0.5822$; $C/Nk_B=x^2/\cosh^20.5=0.2500/1.2715=0.1966$. Two-level at $\varepsilon/k_BT=1$: $S/k_B=\ln(1+e^{-1})+1/(e+1)=0.3133+0.2689=0.5822$ and $C/k_B=e/(e+1)^2=0.1966$ ✓ (they are the same system with $\varepsilon=2\mu_BB$).
 > 2. Classical $z=\int\frac{\mathrm dp\,\mathrm dq}{h}e^{-\beta(p^2/2m+m\omega^2q^2/2)}=\frac{1}{h}\sqrt{2\pi mk_BT}\sqrt{2\pi k_BT/m\omega^2}=\frac{k_BT}{\hbar\omega}$. $\ln Z=-N\ln(\beta\hbar\omega)$: $\kappa_n=(-1)^n\partial_\beta^n(-N\ln\beta)=N(n-1)!/\beta^n$ ✓, $\langle E\rangle=Nk_BT$. For one oscillator $N=1$: Gamma$(1,k_BT)$ = **exponential**, $p(E)=e^{-E/k_BT}/k_BT$, $P(E>3k_BT)=e^{-3}=0.0498$. (A 3-D oscillator, $N=3$: $0.423$.)
 > 3. $H=k_BT/mg$ with $\bar m=28.9647$ u: 7.464 km at 255 K, so $p/p_0=e^{-8849/7464}=0.3056$ giving $30.96$ kPa; at 288.15 K, $H=8.435$ km: $35.49$ kPa; standard atmosphere: $31.44$ kPa. N$_2$ (28.0134 u): $H=8.721$ km at 288.15 K. The $255$ K isothermal value is within 1.5 % of the standard value because 255 K is close to the *mean* temperature of the column.

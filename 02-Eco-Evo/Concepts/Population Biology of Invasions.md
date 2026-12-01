@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, extra/book, src/paper, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟡 **extra · book:** Sakai et al. (2001), *Annual Review of Ecology and Systematics* 32: 305-332 (paper tier, 'a nice review of the basic biology of invasive species')
 
+> [!definition] Definition
+> A review of the **population-level processes** that decide whether an introduced species establishes and spreads: number and size of introductions (propagule pressure), demographic and genetic stochasticity and Allee effects in small founding populations, adaptation after arrival, and the invasibility of the receiving community.
+
 > [!intuition] In one picture
 > Whether an arriving species takes hold is a population question: how many arrived, how many were born and died, and how much genetic variety they carried.
-
-> [!key] Definition
-> A review of the **population-level processes** that decide whether an introduced species establishes and spreads: number and size of introductions (propagule pressure), demographic and genetic stochasticity and Allee effects in small founding populations, adaptation after arrival, and the invasibility of the receiving community.
 
 ## What Sakai et al. (2001) add
 The review (15 authors, *Annu. Rev. Ecol. Syst.* 32: 305–332) treats an invasion as a sequence of steps, each with its own population-biological questions: *why do some species become invasive and others do not*, what limits establishment, what drives spread, what role does evolution play. Sections and claims, from the paper:

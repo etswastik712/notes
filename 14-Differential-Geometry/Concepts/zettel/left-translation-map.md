@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Left Translation Map
 
-The diffeomorphism on a Lie group G defined for a fixed element g by sending each element h to gh.
+> [!result] Source note
+> The diffeomorphism on a Lie group G defined for a fixed element g by sending each element h to gh.
 
 $$L_g(h) = gh$$
 

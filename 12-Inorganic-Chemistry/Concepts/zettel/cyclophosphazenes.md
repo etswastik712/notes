@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Cyclophosphazenes
 
-A homologous family of cyclic inorganic compounds consisting of alternating phosphorus and nitrogen atoms with two substituent groups attached to each phosphorus atom. They display characteristic ring stability and undergo ring-opening polymerization under heat.
+> [!result] Source note
+> A homologous family of cyclic inorganic compounds consisting of alternating phosphorus and nitrogen atoms with two substituent groups attached to each phosphorus atom. They display characteristic ring stability and undergo ring-opening polymerization under heat.
 
 ## Links
 - special-case-of:: [[zettel/inorganic-heterocycle]] — Cyclophosphazenes form an extensive homologous series within inorganic heterocycles

@@ -89,7 +89,7 @@ Let $x$ be a random variable with density $p(x)$. Two generating functions packa
 $$M(t)=\langle e^{tx}\rangle=\sum_{n\ge0}\frac{t^n}{n!}\langle x^n\rangle,\qquad K(t)=\ln M(t)=\sum_{n\ge1}\frac{t^n}{n!}\kappa_n .$$
 The coefficients $\kappa_n=\langle x^n\rangle_c$ are the **cumulants** (or connected moments). Kardar works with the *characteristic function* $\tilde p(k)=\langle e^{-ikx}\rangle$ ([[Characteristic Function]]), which is $M(t)$ at $t=-ik$ and always exists; nothing below changes except the factor $(-i)^n$.
 
-> [!derivation] Cumulants in terms of moments (to fourth order)
+> [!derivation] Derivation · Cumulants in terms of moments (to fourth order)
 > Expand $\ln(1+u)=u-u^2/2+u^3/3-\dots$ with $u=M-1=t\langle x\rangle+\tfrac{t^2}2\langle x^2\rangle+\tfrac{t^3}6\langle x^3\rangle+\tfrac{t^4}{24}\langle x^4\rangle+\dots$ and collect powers of $t$:
 > $$\kappa_1=\langle x\rangle,\quad\kappa_2=\langle x^2\rangle-\langle x\rangle^2=\sigma^2,\quad\kappa_3=\langle(x-\mu)^3\rangle,\quad\kappa_4=\langle(x-\mu)^4\rangle-3\sigma^4 .$$
 > So $\kappa_1$ is the mean, $\kappa_2$ the variance, $\kappa_3/\sigma^3$ the **skewness**, $\kappa_4/\sigma^4$ the **excess kurtosis**. Inverting, for a zero-mean variable $\langle x^4\rangle=\kappa_4+3\kappa_2^2$: a fourth moment is a "connected" part plus all ways of pairing the variable with itself.
@@ -229,7 +229,7 @@ $$\mathcal I\approx e^{N\varphi(x^*)}\int\mathrm dx\,e^{-\frac N2|\varphi''(x^*)
 extending the limits to $\pm\infty$ because the Gaussian is negligible outside a neighbourhood of width $N^{-1/2}$ ([[Saddle Point Method]]; [[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=60|K pp.48–49]]). A second, lower maximum at $x'$ adds a contribution smaller by $e^{-N[\varphi(x^*)-\varphi(x')]}$: negligible. For a complex integrand the same method deforms the path through a *saddle* of $\varphi$ in the complex plane, which is the form used to invert Laplace transforms in SM03.
 
 ### 5.3 Stirling's formula in three lines
-> [!derivation] $N!$ from the Gamma function
+> [!derivation] Derivation · $N!$ from the Gamma function
 > From $\int_0^\infty\mathrm dx\,e^{-\lambda x}=1/\lambda$, differentiating $N$ times in $\lambda$ gives $\int_0^\infty x^Ne^{-\lambda x}\,\mathrm dx=N!/\lambda^{N+1}$; set $\lambda=1$ and treat $N$ as continuous ($N!=\Gamma(N+1)$):
 > $$N!=\int_0^\infty\mathrm dx\,e^{N\varphi(x)},\qquad N\varphi(x)=N\ln x-x\quad(\text{so }\varphi=\ln x-x/N).$$
 > The exponent is stationary at $x^*=N$ with $N\varphi(x^*)=N\ln N-N$ and second derivative $-1/N$, so the Gaussian integral gives $\sqrt{2\pi N}$:
@@ -285,7 +285,7 @@ The **rate function** $I(m)$ is $\ge0$, zero only at $m=\tfrac12$, and $\to\ln2$
 > ($I(0.6)=0.02014$, against the Gaussian value $0.02000$.) The exponent alone is too large by a factor 5–13: it ignores the prefactor $1/\sqrt{2\pi Nm(1-m)}$ (0.081 at $N=100$) and the factor $1/\big(1-\tfrac{1-m}m\big)=3$ from summing the geometric tail of successive terms (ratio $\tfrac{1-m}m=\tfrac23$ at $m=0.6$). It is nevertheless the *only* part that grows with $N$; at $N=1000$ the Gaussian is already 14 % off at 6.3 $\sigma$, and further out it is off by orders of magnitude.
 
 ### 6.2 The rate function is a Legendre transform (Cramér)
-> [!derivation] Rate function from cumulants
+> [!derivation] Derivation · Rate function from cumulants
 > $P(\bar x\approx s)$ for the mean of $N$ i.i.d. variables is the inverse Laplace transform of $M(t)^N=e^{NK(t)}$:
 > $$P(\bar x=s)\propto\int\mathrm dt\,e^{N[K(t)-ts]}\ \Rightarrow\ \text{saddle at }K'(t^*)=s\ \Rightarrow\ \boxed{\ I(s)=\sup_t\big[ts-K(t)\big]\ }$$
 > *Why a supremum.* The inversion contour runs parallel to the imaginary $t$-axis through the real point $t^*$, and the integrand there is $e^{-N[t^*s-K(t^*)]}$. Along the **real** axis $K(t)-ts$ is convex ($K''=\kappa_2(t)>0$, a variance), so the saddle is its *minimum* in the real direction (and a maximum along the contour, as a saddle should be). Minimising $K(t)-ts$ over real $t$ is the same as maximising $ts-K(t)$; hence $I(s)=t^*s-K(t^*)=\sup_t[ts-K(t)]$.
@@ -329,9 +329,11 @@ because $\sum_iN_i=N$ makes the linear terms cancel. Another way to the same res
 Two readings that will be used all through Part II. **Counting:** $S[p]=\tfrac1N\ln(\text{number of typical sequences})$. **Surprise:** $-\ln p_i$ is the information gained when $i$ occurs, and $S$ is its average. When all $\Omega$ microstates are equally likely, $S=\ln\Omega$, **Boltzmann's entropy** (times $k_B$); for general $p_i$ it is **Gibbs's** $-k_B\sum p_i\ln p_i$ ([[SM02 Phase Space Liouville and the Microcanonical Ensemble]], [[SM03 The Canonical Ensemble]]).
 
 ### 7.3 Relative entropy and Gibbs' inequality
-> [!key] Relative entropy (Kullback–Leibler divergence)
+> [!proposition] Relative entropy (Kullback–Leibler divergence)
 > $$D(p\,\|\,q)=\sum_ip_i\ln\frac{p_i}{q_i}\ \ge\ 0,\qquad=0\iff p=q$$
-> *Proof.* $-D=\sum p_i\ln\frac{q_i}{p_i}\le\ln\sum_ip_i\frac{q_i}{p_i}=\ln\sum q_i\le0$ by [[Jensen Inequality]] for the concave $\ln$ (equality only for $q_i/p_i$ constant). $\square$ ([[Relative Entropy]].)
+
+> [!proof] Proof · Relative entropy (Kullback–Leibler divergence)
+> $-D=\sum p_i\ln\frac{q_i}{p_i}\le\ln\sum_ip_i\frac{q_i}{p_i}=\ln\sum q_i\le0$ by [[Jensen Inequality]] for the concave $\ln$ (equality only for $q_i/p_i$ constant). $\square$ ([[Relative Entropy]].)
 
 It measures how badly you do by assuming $q$ when the truth is $p$ (the extra bits per symbol). For uniform $q_i=1/M$: $D(p\|q)=\ln M-S[p]$, which re-proves $S\le\ln M$.
 
@@ -425,7 +427,7 @@ The last relation is a **Legendre transform**, and the one before it has the for
 16. **Typical set.** For $p=0.1$, $N=1000$ give the number of typical sequences (to the exponential) and the bits needed per flip.
 17. **Next order of Stirling.** Evaluate $\sqrt{2\pi N}(N/e)^N$ for $N=10$, apply the factors $1+\frac1{12N}$ and $e^{1/12N}$, and compare with $10!$.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. (a) $K=\lambda(e^t-1)$, so $\kappa_n=\partial_t^nK|_0=\lambda$ for all $n$. (b) $K=\ln(q+pe^t)$: $K'=\frac{pe^t}{q+pe^t}\to p$; $K''=\frac{pqe^t}{(q+pe^t)^2}\to pq$; $K'''|_0=pq(q-p)$. (c) $N=100$, $p=\tfrac12$: skewness $0$ (since $q=p$); the number up is $n=(N+S)/2$ with $S$ the sum of $\pm1$ spins, so $\kappa_4(n)=\kappa_4(S)/16=-2N/16$ and $\kappa_2(n)=N/4$: excess kurtosis $=\kappa_4/\kappa_2^2=-2/N=-0.02$.
 > 2. $\langle x^6\rangle=15\sigma^6$ ($\frac{6!}{2^33!}=15$ pairings of 6 objects).
 > 3. $n=2.547\times10^{25}$ m$^{-3}$ at 288.15 K, so $N=2.55\times10^7$ in 1 µm$^3$ and $1/\sqrt N=1.98\times10^{-4}$. A 10 % fluctuation needs $N=100$ molecules: $V=100/n=3.9\times10^{-24}$ m$^3$, a sphere of radius $(3V/4\pi)^{1/3}=9.8$ nm.

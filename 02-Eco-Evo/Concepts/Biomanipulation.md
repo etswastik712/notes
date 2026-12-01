@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, extra/beyond, src/slides, status/d
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** 'Reduce the number of fishes!': removal of fish and the 18-lake Dutch study (Meijer et al. 1999), where transparency increased ([[06_04-Sep-2026_Biotic-Abiotic Interactions.pdf#page=20|slide 20]])  ·  🔵 **extra · beyond:** the food-web chain behind it
 
+> [!definition] Definition
+> **Biomanipulation** changes the food web to restore a lake: remove zooplankton-eating (and bottom-feeding) fish, so large zooplankton (*Daphnia*) graze more phytoplankton and transparency increases. Meijer et al. (1999) studied 18 Dutch lakes of various shapes and sizes for ten years after biomanipulation.
+
 > [!intuition] In one picture
 > Fewer small fish means more water fleas, which eat more algae; the water clears.
-
-> [!key] Definition
-> **Biomanipulation** changes the food web to restore a lake: remove zooplankton-eating (and bottom-feeding) fish, so large zooplankton (*Daphnia*) graze more phytoplankton and transparency increases. Meijer et al. (1999) studied 18 Dutch lakes of various shapes and sizes for ten years after biomanipulation.
 
 ## The chain, with a clearance estimate
 Fewer zooplankton-eating (and bottom-feeding) fish $\xrightarrow{-}$ more large zooplankton (*Daphnia*) $\xrightarrow{-}$ less phytoplankton $\xrightarrow{+}$ lower turbidity: sign of the whole chain $(-)(-)(+)=+$ for "fish removal improves transparency". Clearer water then favours plants, which reinforce clarity ([[Shallow Lake Regime Shift]]).

@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Energy Eigenstate Superposition with Momentum Degeneracy
 
-A quantum state formed by a linear combination of counter-propagating plane waves of equal wavenumber magnitude. It constitutes an exact eigenstate of the free Hamiltonian while possessing non-zero uncertainty and indeterminate outcomes for momentum measurements.
+> [!result] Source note
+> A quantum state formed by a linear combination of counter-propagating plane waves of equal wavenumber magnitude. It constitutes an exact eigenstate of the free Hamiltonian while possessing non-zero uncertainty and indeterminate outcomes for momentum measurements.
 
 $$\Psi = \frac{1}{\sqrt{2}} (\psi_+ + \psi_-)$$
 

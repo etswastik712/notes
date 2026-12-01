@@ -197,11 +197,12 @@ At fixed $T$, $P$ the universe's entropy rises by $-\Delta_rG/T$ per mole of rea
 ## Applications of free energy: voltage and reaction coupling
 <span class="scope-extra-book">extra · book</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Chemical Thermodynamics Enthalpy, Free Energies and Their Applications.pdf#page=12|chemical thermodynamics guide, §§9.7–9.9]] · §11 p. 13 for the cell exercise*
 
-For a reversible galvanic cell, the electrical work delivered per mole of reaction is $nFE$, where $n$ counts moles of electrons per mole of reaction. Thus $\Delta_rG=-nFE$. Substitute this and $\Delta_rG^\circ=-nFE^\circ$ into $\Delta_rG=\Delta_rG^\circ+RT\ln Q$ to obtain the Nernst equation,
-$$E=E^\circ-\frac{RT}{nF}\ln Q.$$
-For $n=2$ and $E^\circ=1.10$ V, $\Delta_rG^\circ=-212.27$ kJ mol$^{-1}$ and $K\approx1.62\times10^{37}$ at 298 K. At equilibrium $Q=K$ and the net cell voltage from the reaction is zero.
-
-Coupled reaction equations add, so their $\Delta_rG$ values at the actual conditions add. ATP hydrolysis can drive glucose phosphorylation when the pathway links their reaction steps and the sum is negative. In a sealed rigid vessel at fixed $T,V$, the relevant potential is $A=U-TS$, with $-\Delta A$ the reversible work available. See [[Helmholtz Free Energy]] and [[SM03 The Canonical Ensemble]].
+> [!derivation] Derivation · Applications of free energy: voltage and reaction coupling
+> **1.** For a reversible galvanic cell, the electrical work delivered per mole of reaction is $nFE$, where $n$ counts moles of electrons per mole of reaction. Thus $\Delta_rG=-nFE$. Substitute this and $\Delta_rG^\circ=-nFE^\circ$ into $\Delta_rG=\Delta_rG^\circ+RT\ln Q$ to obtain the Nernst equation,
+> $$E=E^\circ-\frac{RT}{nF}\ln Q.$$
+> For $n=2$ and $E^\circ=1.10$ V, $\Delta_rG^\circ=-212.27$ kJ mol$^{-1}$ and $K\approx1.62\times10^{37}$ at 298 K. At equilibrium $Q=K$ and the net cell voltage from the reaction is zero.
+>
+> **2.** Coupled reaction equations add, so their $\Delta_rG$ values at the actual conditions add. ATP hydrolysis can drive glucose phosphorylation when the pathway links their reaction steps and the sum is negative. In a sealed rigid vessel at fixed $T,V$, the relevant potential is $A=U-TS$, with $-\Delta A$ the reversible work available. See [[Helmholtz Free Energy]] and [[SM03 The Canonical Ensemble]].
 
 ## Map of this chapter
 > [!connection] How TH08 connects
@@ -234,7 +235,7 @@ Coupled reaction equations add, so their $\Delta_rG$ values at the actual condit
 12. **Why $T^*$?** For vaporisation of the Q3 liquid at 1 atm find the temperature at which $\Delta_{\rm vap}G^\circ=0$ with $\Delta H=40$ kJ and $\Delta S=113.3$ J K$^{-1}$; why is this the boiling point?
 13. **Entropy production.** For the water-gas reaction at 1000 K with the corrected $\Delta_rG=-10.55$ kJ, find the entropy generated per mole of forward reaction, and the same at 800 K.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $\dfrac{\Delta G}{T}\Big|_{773.15}=\dfrac{-50\,000}{298.15}+(-80\,000)\Big(\dfrac1{773.15}-\dfrac1{298.15}\Big)=-167.70+164.85=-2.85$ J K$^{-1}$mol$^{-1}$; $\Delta G^\circ=-2.85\times773.15=-2.2$ kJ mol$^{-1}$; $K=e^{2205/(8.314\times773.15)}=e^{0.343}=1.41$ (against $5.7\times10^8$ at 25 °C).
 > 2. $\ln1.25=0.22314$; $1/T_2=0.0028316-(8.314/40\,000)(0.22314)=0.0027852$; $T_2=359.03$ K $=85.9$ °C ($\Delta T=5.88$ K).
 > 3. Reservoirs: $S_{\rm gen}=Q/T_B-Q/T_A=Q(T_A-T_B)/(T_AT_B)>0$ since $T_A>T_B$. Finite bodies: $T_f=(C_AT_A+C_BT_B)/(C_A+C_B)$, $S_{\rm gen}=C_A\ln(T_f/T_A)+C_B\ln(T_f/T_B)\ge0$ by concavity of $\ln$ (Jensen with weights $C_i/(C_A+C_B)$); equality iff $T_A=T_B$. (Equivalent: $\int\delta Q(1/T_B-1/T_A)\ge0$ because the integrand is non-negative at every instant.) For $1000$ J K$^{-1}$ each, 500 and 300 K: $T_f=400$ K, $S_{\rm gen}=64.5$ J K$^{-1}$.

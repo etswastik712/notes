@@ -78,22 +78,24 @@ Goldstein also shows the connection to ordinary momentum: if a change $\delta q_
 
 ## 3. Energy
 ### 3.1 Homogeneity of time (LL §6)
-If $L$ has no explicit time dependence, $\mathrm dL/\mathrm dt=\sum_i\bigl(\tfrac{\partial L}{\partial q_i}\dot q_i+\tfrac{\partial L}{\partial\dot q_i}\ddot q_i\bigr)$; replacing $\partial L/\partial q_i$ by $\tfrac{\mathrm d}{\mathrm dt}\partial L/\partial\dot q_i$ gives $\tfrac{\mathrm d}{\mathrm dt}\bigl(\sum_i\dot q_i\tfrac{\partial L}{\partial\dot q_i}-L\bigr)=0$. Hence
-
-$$E=\sum_i\dot q_i\frac{\partial L}{\partial\dot q_i}-L\tag{3.1}$$
-
-is conserved (LL (6.1)); it is additive because $L$ is. The law holds for closed systems and also for systems in a **constant external field**, since only the absence of explicit $t$ was used (such systems are called *conservative*). For $L=T(q,\dot q)-U(q)$ with $T$ quadratic in the velocities, Euler's theorem on homogeneous functions gives $\sum\dot q_i\partial T/\partial\dot q_i=2T$ and so $E=T+U$ (LL (6.2)).
+> [!derivation] Derivation · Homogeneity of time (LL §6)
+> **1.** If $L$ has no explicit time dependence, $\mathrm dL/\mathrm dt=\sum_i\bigl(\tfrac{\partial L}{\partial q_i}\dot q_i+\tfrac{\partial L}{\partial\dot q_i}\ddot q_i\bigr)$; replacing $\partial L/\partial q_i$ by $\tfrac{\mathrm d}{\mathrm dt}\partial L/\partial\dot q_i$ gives $\tfrac{\mathrm d}{\mathrm dt}\bigl(\sum_i\dot q_i\tfrac{\partial L}{\partial\dot q_i}-L\bigr)=0$. Hence
+>
+> $$E=\sum_i\dot q_i\frac{\partial L}{\partial\dot q_i}-L\tag{3.1}$$
+>
+> **2.** is conserved (LL (6.1)); it is additive because $L$ is. The law holds for closed systems and also for systems in a **constant external field**, since only the absence of explicit $t$ was used (such systems are called *conservative*). For $L=T(q,\dot q)-U(q)$ with $T$ quadratic in the velocities, Euler's theorem on homogeneous functions gives $\sum\dot q_i\partial T/\partial\dot q_i=2T$ and so $E=T+U$ (LL (6.2)).
 
 ### 3.2 The energy function (Goldstein §2.7)
-Goldstein allows explicit time dependence: differentiating $L(q,\dot q,t)$ along a solution and using Lagrange's equations which leads to
-
-$$h=\sum_j\dot q_j\frac{\partial L}{\partial\dot q_j}-L,\qquad\frac{\mathrm dh}{\mathrm dt}=-\frac{\partial L}{\partial t}\quad(\text{Goldstein (2.52)-(2.54)}),$$
-
-(this is the Beltrami quantity of CM01 §2.4). $h$ is conserved when $L$ has no explicit time dependence, and is then called **Jacobi's integral**. When is $h$ the energy? Decompose $L=L_0+L_1+L_2$ by degree in the velocities (his (2.55)). Euler's theorem gives
-
-$$h=L_2-L_0\qquad(2.57).$$
-
-If the transformation to generalised coordinates is time-independent, $T=T_2$; if also the potential is velocity-independent, $L_2=T$, $L_0=-V$, so $h=T+V=E$ (2.58). Goldstein's warning: the conditions for $h$ to be *conserved* and for $h$ to *be the energy* are in principle quite distinct; there are systems where $h$ is conserved but is not the energy, and systems where $h=T+V$ but is not conserved. Moreover, while $L$ is fixed uniquely by $L=T-U$, **$h$ depends on the choice of generalised coordinates** (it changes in magnitude and form).
+> [!derivation] Derivation · The energy function (Goldstein §2.7)
+> **1.** Goldstein allows explicit time dependence: differentiating $L(q,\dot q,t)$ along a solution and using Lagrange's equations which leads to
+>
+> $$h=\sum_j\dot q_j\frac{\partial L}{\partial\dot q_j}-L,\qquad\frac{\mathrm dh}{\mathrm dt}=-\frac{\partial L}{\partial t}\quad(\text{Goldstein (2.52)-(2.54)}),$$
+>
+> **2.** (this is the Beltrami quantity of CM01 §2.4). $h$ is conserved when $L$ has no explicit time dependence, and is then called **Jacobi's integral**. When is $h$ the energy? Decompose $L=L_0+L_1+L_2$ by degree in the velocities (his (2.55)). Euler's theorem gives
+>
+> $$h=L_2-L_0\qquad(2.57).$$
+>
+> **3.** If the transformation to generalised coordinates is time-independent, $T=T_2$; if also the potential is velocity-independent, $L_2=T$, $L_0=-V$, so $h=T+V=E$ (2.58). Goldstein's warning: the conditions for $h$ to be *conserved* and for $h$ to *be the energy* are in principle quite distinct; there are systems where $h$ is conserved but is not the energy, and systems where $h=T+V$ but is not conserved. Moreover, while $L$ is fixed uniquely by $L=T-U$, **$h$ depends on the choice of generalised coordinates** (it changes in magnitude and form).
 
 > [!example] Worked example 2: the rotating hoop again (CM02 §7)
 > $L=\tfrac12mR^2\dot\theta^2+\tfrac12mR^2\Omega^2\sin^2\theta+mgR\cos\theta$ has no explicit time dependence, so $h=\tfrac12mR^2\dot\theta^2-\tfrac12mR^2\Omega^2\sin^2\theta-mgR\cos\theta$ is conserved, $h=L_2-L_0$ with $L_0=\tfrac12mR^2\Omega^2\sin^2\theta+mgR\cos\theta$. But $T+U=h+mR^2\Omega^2\sin^2\theta$ is not conserved: the motor does work. Numerically ($R=0.5$ m, $\Omega=6$ rad/s, $\theta(0)=1.0$, $\dot\theta(0)=0$, per unit mass): over 3 s, $h$ varies by $3\times10^{-14}$ while $T+U$ varies by $0.092$ m²/s² (panel C).
@@ -125,8 +127,13 @@ Arnold (§20) states all of these as one theorem. Let $(M,L)$ be a Lagrangian sy
 > [!theorem] Noether's theorem (Arnold §20)
 > If the system $(M,L)$ admits a one-parameter group of diffeomorphisms $h^s:M\to M$, $s\in\mathbb R$, then the Lagrange equations have a first integral $I:TM\to\mathbb R$. In local coordinates
 > $$I(q,\dot q)=\frac{\partial L}{\partial\dot q}\cdot\frac{\mathrm dh^s(q)}{\mathrm ds}\Big|_{s=0}.$$
+
+> [!proof] Proof · Noether's theorem (Arnold §20)
+> **1.** *Proof (Arnold's argument, written out).* Let $q=\varphi(t)$ be a solution.
 >
-> *Proof (Arnold's argument, written out).* Let $q=\varphi(t)$ be a solution. Since $h^s$ preserves $L$, $h^s\circ\varphi$ is also a solution for every $s$. Define $\Phi(s,t)=h^s(\varphi(t))$ and write $'=\partial_s$, $\dot{}=\partial_t$. Preserving $L$ means $0=\dfrac{\partial L(\Phi,\dot\Phi)}{\partial s}=\dfrac{\partial L}{\partial q}\Phi'+\dfrac{\partial L}{\partial\dot q}\dot\Phi'$. For each fixed $s$, $\Phi(s,\cdot)$ satisfies Lagrange's equations, $\dfrac{\partial L}{\partial q}=\dfrac{\partial}{\partial t}\dfrac{\partial L}{\partial\dot q}$; substituting, $0=\dfrac{\partial}{\partial t}\Bigl(\dfrac{\partial L}{\partial\dot q}\Bigr)\Phi'+\dfrac{\partial L}{\partial\dot q}\dfrac{\partial\Phi'}{\partial t}=\dfrac{\partial}{\partial t}\Bigl(\dfrac{\partial L}{\partial\dot q}\Phi'\Bigr)$. Evaluating at $s=0$ gives $\tfrac{\mathrm d}{\mathrm dt}I=0$. ∎
+> **2.** Since $h^s$ preserves $L$, $h^s\circ\varphi$ is also a solution for every $s$. Define $\Phi(s,t)=h^s(\varphi(t))$ and write $'=\partial_s$, $\dot{}=\partial_t$. Preserving $L$ means $0=\dfrac{\partial L(\Phi,\dot\Phi)}{\partial s}=\dfrac{\partial L}{\partial q}\Phi'+\dfrac{\partial L}{\partial\dot q}\dot\Phi'$.
+>
+> **3.** For each fixed $s$, $\Phi(s,\cdot)$ satisfies Lagrange's equations, $\dfrac{\partial L}{\partial q}=\dfrac{\partial}{\partial t}\dfrac{\partial L}{\partial\dot q}$; substituting, $0=\dfrac{\partial}{\partial t}\Bigl(\dfrac{\partial L}{\partial\dot q}\Bigr)\Phi'+\dfrac{\partial L}{\partial\dot q}\dfrac{\partial\Phi'}{\partial t}=\dfrac{\partial}{\partial t}\Bigl(\dfrac{\partial L}{\partial\dot q}\Phi'\Bigr)$. Evaluating at $s=0$ gives $\tfrac{\mathrm d}{\mathrm dt}I=0$. ∎
 
 Arnold remarks that $I$ does not depend on the choice of coordinates (it is the rate of change of $L(\mathbf v)$ as $\mathbf v$ varies in $T_xM$ with velocity $\tfrac{\mathrm d}{\mathrm ds}h^sx$), so Noether's theorem holds on manifolds. He adds a warning in footnote 38: some textbooks wrongly assert the converse, that *if $h^s$ merely takes solutions to solutions then it preserves $L$* (false: the dilation $x\to e^sx$ takes free-particle solutions to solutions but multiplies $L=\tfrac12m\dot x^2$ by $e^{2s}$).
 
@@ -147,6 +154,17 @@ i.e. the centre of mass moves uniformly: $\mathbf R=\mathbf R_0+\mathbf Vt$ (LL 
 
 > [!example] Worked example 4: numerical check of (6.2)
 > Two particles ($m_1=1$, $m_2=3$) joined by a spring, $U=\tfrac12k|\mathbf r_1-\mathbf r_2|^2$ ($k=5$), initial positions $(0,0),(1,0.5)$, velocities $(0.3,-0.2),(-0.1,0.4)$. Integrating to $t=20$: $M\mathbf R-\mathbf Pt=(3.0,\,1.5)$ at every sampled time, with maximum deviation $2\times10^{-14}$.
+
+> [!example] Worked example · Why a cyclic coordinate gives a conserved momentum
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> Suppose shifting a coordinate $q$ by a small constant leaves the Lagrangian exactly unchanged at unchanged velocity and time.
+>
+> **1.** The derivative of the shift at zero is $\partial L/\partial q=0$. This statement is about the Lagrangian for every admissible state.
+>
+> **2.** On a physical solution Euler–Lagrange gives $d(\partial L/\partial\dot q)/dt=\partial L/\partial q=0$. Integrate in time to obtain a constant conjugate momentum.
+>
+> **3.** For a polar angle in a central potential the conserved quantity is $mr^2\dot\phi$. The angular speed can vary while the conjugate momentum stays fixed.
 
 ## 7. Centre of mass and frame dependence (LL §8-9)
 Momentum is frame-dependent: with $\mathbf v_a=\mathbf v_a'+\mathbf V$,

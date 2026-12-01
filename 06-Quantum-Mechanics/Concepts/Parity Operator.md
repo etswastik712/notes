@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, taught, src/lecture-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[PH2113_states_operators_notes.pdf#page=3|SO §3]], [[tutorial1.pdf#page=1|Tutorial I Q4]].
 
+> [!definition] Definition
+> $\hat P\psi(x)=\psi(-x)$, eigenvalues $\pm1$ (even/odd). If $V(-x)=V(x)$ then $[\hat P,\hat H]=0$ and non-degenerate eigenfunctions are even or odd.
+
 > [!intuition] In one picture
 > Mirror the line; the states of a mirror-symmetric potential come out even or odd.
-
-> [!key] Definition
-> $\hat P\psi(x)=\psi(-x)$, eigenvalues $\pm1$ (even/odd). If $V(-x)=V(x)$ then $[\hat P,\hat H]=0$ and non-degenerate eigenfunctions are even or odd.
 
 ## Examples
 $\hat P\cos kx=\cos kx$, $\hat P\sin kx=-\sin kx$; $e^{ikx}$ is not a parity eigenstate. Box about its centre: parity $(-1)^{n+1}$. Oscillator: $(-1)^n$.

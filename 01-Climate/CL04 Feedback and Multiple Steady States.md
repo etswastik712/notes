@@ -72,15 +72,17 @@ The last row is the useful one: it compares with the **observed radiative forcin
 ## 2. Forcing, the Planck response, and feedback factors
 <span class="scope-taught">taught</span> *Argha L4, slides 43–44; Wallace & Hobbs Eqs. 10.5–10.10 (cited on slide 44)*
 
-Define a **radiative forcing** $F$ [W m⁻²] as an extra net energy input at fixed temperature. The balance becomes
+> [!definition] Definition
+> Define a **radiative forcing** $F$ [W m⁻²] as an extra net energy input at fixed temperature. The balance becomes
 
 $$\frac{S(1-\alpha)}{4}+F=\sigma T^{4}.$$
 
-**No feedbacks** ($S,\alpha$ constant). Differentiate with respect to $F$: $1=4\sigma T^{3}\,\mathrm dT/\mathrm dF$, so
-
-$$\boxed{\Lambda_P\equiv\frac{\partial T}{\partial F}=\frac{1}{4\sigma T^{3}}}\ \approx0.27\ \mathrm{K\,(W\,m^{-2})^{-1}}\quad(T=255\ \text{K}),$$
-
-i.e. about **3.76 W m⁻² per kelvin** ([[climate_intro_L1_L6.pdf#page=43|slide 43]]). Physically the planet "pays" $4\sigma T^3$ more emission per degree, and this restoring term is why the steady state is stable ([[Planck Sensitivity]]).
+> [!derivation] Derivation · Forcing, the Planck response, and feedback factors
+> **1.** **No feedbacks** ($S,\alpha$ constant). Differentiate with respect to $F$: $1=4\sigma T^{3}\,\mathrm dT/\mathrm dF$, so
+>
+> $$\boxed{\Lambda_P\equiv\frac{\partial T}{\partial F}=\frac{1}{4\sigma T^{3}}}\ \approx0.27\ \mathrm{K\,(W\,m^{-2})^{-1}}\quad(T=255\ \text{K}),$$
+>
+> **2.** i.e. about **3.76 W m⁻² per kelvin** ([[climate_intro_L1_L6.pdf#page=43|slide 43]]). Physically the planet "pays" $4\sigma T^3$ more emission per degree, and this restoring term is why the steady state is stable ([[Planck Sensitivity]]).
 
 > [!verify] 0.28 or 0.27?
 > Slide 43 writes $\Lambda_P=0.28$ K (W m⁻²)⁻¹ together with "1 K needs 3.8 W m⁻²". The two are inconsistent by 4 %: $1/(4\sigma(255)^3)=0.2659$ and $4\sigma(255)^3=3.76$. Wallace & Hobbs Exercise 10.3 (the source the slides cite) gets 0.266 K (W m⁻²)⁻¹ and 3.76 W m⁻² per K ([[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=462|p.445]]). **This vault uses 0.27.** For the real surface ($T_s=288$ K) the same formula gives only 0.18.
@@ -296,7 +298,7 @@ The slide links the review by Hoffman et al. (2017, *Science Advances* 3, e16009
 7. In the ramp model, find the solar constant at which the ice-free state disappears, using the corner $T=293$ K.
 8. Show that the echo series $1+f+f^2+\dots$ gives $\Lambda_P/(1-f)$, and use it to explain why $f=0.9$ gives a 10-fold amplification with a very long equilibration time.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $\ln S+\ln(1-\alpha)=\ln4\sigma+4\ln T$ ⇒ $\Delta S/S-\Delta\alpha/(1-\alpha)=4\Delta T/T$. For $\Delta T=-1$ K: $\Delta\alpha=4(1-\alpha)(1\ \mathrm K/T)=4\times0.7/255=+0.011$.
 > 2. $\Lambda_P(255)=0.266$, $\Lambda_P(288)=0.185$ K/(W m⁻²). The colder planet radiates less per kelvin ($\propto T^3$) so it needs a bigger temperature rise to dump the same extra watt.
 > 3. $f=1.1\ge1$! The sum exceeds 1: **runaway** in the linear model, no finite $\Lambda$. (With $f_{\rm WV}=0.5$ instead, $f=0.8$, $\Lambda=0.266/0.2=1.33$, $\Delta T=4.9$ K.) The point: feedbacks near 1 make the result hypersensitive.

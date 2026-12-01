@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Variance
 
-The second central moment of a random variable, measuring the expected squared deviation from its mean. Under affine transformation aX + b, variance scales strictly by the square of the multiplicative constant a.
+> [!result] Source note
+> The second central moment of a random variable, measuring the expected squared deviation from its mean. Under affine transformation aX + b, variance scales strictly by the square of the multiplicative constant a.
 
 $$Var[X] = E[(X - E[X])^2]$$
 

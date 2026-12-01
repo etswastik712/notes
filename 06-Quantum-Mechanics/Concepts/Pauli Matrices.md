@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, taught, extra/book, src/lecture-notes, status/d
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[PH2113_matrices_expectation_uncertainty.pdf#page=1|MX §1]] (called $X,Y,Z$). · 🟡 **extra · book:** the name and the link to spin (Griffiths Ch. 4, not in the course notes).
 
+> [!definition] Definition
+> $X=\begin{pmatrix}0&1\\1&0\end{pmatrix}$, $Y=\begin{pmatrix}0&-i\\i&0\end{pmatrix}$, $Z=\begin{pmatrix}1&0\\0&-1\end{pmatrix}$; eigenvalues $\pm1$; $[X,Y]=2iZ$, $[Y,Z]=2iX$, $[Z,X]=2iY$; $X^2=Y^2=Z^2=I$.
+
 > [!intuition] In one picture
 > The three simplest non-commuting questions you can ask of a two-state system.
-
-> [!key] Definition
-> $X=\begin{pmatrix}0&1\\1&0\end{pmatrix}$, $Y=\begin{pmatrix}0&-i\\i&0\end{pmatrix}$, $Z=\begin{pmatrix}1&0\\0&-1\end{pmatrix}$; eigenvalues $\pm1$; $[X,Y]=2iZ$, $[Y,Z]=2iX$, $[Z,X]=2iY$; $X^2=Y^2=Z^2=I$.
 
 ## Eigenvectors and basis change
 $|{\pm z}\rangle=\binom10,\binom01$; $|{\pm x}\rangle=\frac1{\sqrt2}\binom1{\pm1}$; $|{\pm y}\rangle=\frac1{\sqrt2}\binom1{\pm i}$. $|{+x}\rangle=\frac{1-i}2|{+y}\rangle+\frac{1+i}2|{-y}\rangle$; $X|{+y}\rangle=i|{-y}\rangle$.

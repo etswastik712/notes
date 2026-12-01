@@ -209,12 +209,12 @@ A state is **normalised** when $\||\alpha\rangle\| = 1$, i.e. $\langle\alpha|\al
 
 The Cauchy–Schwarz inequality is the single most important inequality in quantum foundations; it governs all quantum uncertainty relations.
 
-> [!derivation] Full proof of the Schwarz inequality
-> For any two kets $|\alpha\rangle$ and $|\beta\rangle$, consider the auxiliary ket $|\gamma\rangle$ constructed by subtracting from $|\alpha\rangle$ its projection along $|\beta\rangle$:
+> [!proof] Proof · Full proof of the Schwarz inequality
+> **1.** For any two kets $|\alpha\rangle$ and $|\beta\rangle$, consider the auxiliary ket $|\gamma\rangle$ constructed by subtracting from $|\alpha\rangle$ its projection along $|\beta\rangle$:
 > $$|\gamma\rangle \equiv |\alpha\rangle - \frac{\langle\beta|\alpha\rangle}{\langle\beta|\beta\rangle}|\beta\rangle \qquad (\text{assuming } |\beta\rangle \ne 0).$$
 > By Axiom 4 (positive definiteness), the norm of $|\gamma\rangle$ must be non-negative: $\langle\gamma|\gamma\rangle \ge 0$.
-> 
-> Let us write down the dual bra $\langle\gamma|$ using the conjugate-linear rules of the DC machine:
+>
+> **2.** Let us write down the dual bra $\langle\gamma|$ using the conjugate-linear rules of the DC machine:
 > $$\langle\gamma| = \langle\alpha| - \left(\frac{\langle\beta|\alpha\rangle}{\langle\beta|\beta\rangle}\right)^*\langle\beta| = \langle\alpha| - \frac{\langle\alpha|\beta\rangle}{\langle\beta|\beta\rangle}\langle\beta|.$$
 > Now we expand the inner product $\langle\gamma|\gamma\rangle$:
 > $$\begin{aligned}
@@ -263,7 +263,7 @@ Because all physical observables and probabilities depend solely on absolute squ
 > 4. Overlap inner product:
 >    $$\langle\alpha|\beta\rangle = (2)^*(3i) + (1+i)^*(4) = 2(3i) + (1-i)(4) = 6i + 4 - 4i = 4 + 2i.$$
 > 5. Absolute square: $|\langle\alpha|\beta\rangle|^2 = |4+2i|^2 = 4^2 + 2^2 = 16 + 4 = 20.000$.
-> 
+>
 > We test the inequality:
 > $$|\langle\alpha|\beta\rangle|^2 = 20.000 \le 150.000 = \langle\alpha|\alpha\rangle\langle\beta|\beta\rangle \quad \checkmark$$
 > The ratio is $\frac{20}{150} = \frac{2}{15} \approx 0.1333 \ll 1$, showing that $|\alpha\rangle$ and $|\beta\rangle$ are far from parallel.
@@ -357,18 +357,18 @@ Its fundamental properties:
 > A measuring stick must give real numbers and its readings for different outcomes must not overlap. Both are exactly the two theorems proved here: real eigenvalues and orthogonal eigenkets. Geometrically a Hermitian operator stretches (or flips) a set of perpendicular axes by real factors, and nothing else. A non-Hermitian operator such as the ladder $\hat a$ also rotates and shears; that is why it can *move* between eigenstates and cannot be *measured*.
 
 ### Definition of the adjoint (Hermitian conjugate)
-
-Let $\hat X$ be a linear operator. If $|\alpha\rangle \mapsto \hat X|\alpha\rangle$, what is the dual bra of $\hat X|\alpha\rangle$?
-By the DC machine, the dual bra is denoted $\langle\alpha|\hat X^\dagger$, where $\hat X^\dagger$ is the **adjoint** (or **Hermitian conjugate**) of $\hat X$.
-
-Formally, $\hat X^\dagger$ is defined by the requirement that for *all* kets $|\alpha\rangle$ and $|\gamma\rangle$:
-$$\boxed{\ \langle\gamma|\hat X|\alpha\rangle^* = \langle\alpha|\hat X^\dagger|\gamma\rangle\ }$$
-In terms of matrix elements, taking the adjoint corresponds to **transposing and complex conjugating**:
-$$(X^\dagger)_{mn} = \langle m|\hat X^\dagger|n\rangle = \langle n|\hat X|m\rangle^* = X_{nm}^*.$$
+> [!derivation] Derivation · Definition of the adjoint (Hermitian conjugate)
+> **1.** Let $\hat X$ be a linear operator. If $|\alpha\rangle \mapsto \hat X|\alpha\rangle$, what is the dual bra of $\hat X|\alpha\rangle$?
+> By the DC machine, the dual bra is denoted $\langle\alpha|\hat X^\dagger$, where $\hat X^\dagger$ is the **adjoint** (or **Hermitian conjugate**) of $\hat X$.
+>
+> **2.** Formally, $\hat X^\dagger$ is defined by the requirement that for *all* kets $|\alpha\rangle$ and $|\gamma\rangle$:
+> $$\boxed{\ \langle\gamma|\hat X|\alpha\rangle^* = \langle\alpha|\hat X^\dagger|\gamma\rangle\ }$$
+> In terms of matrix elements, taking the adjoint corresponds to **transposing and complex conjugating**:
+> $$(X^\dagger)_{mn} = \langle m|\hat X^\dagger|n\rangle = \langle n|\hat X|m\rangle^* = X_{nm}^*.$$
 
 ### Computational rules for the adjoint
 
-> [!derivation] Proof of algebraic properties of the adjoint
+> [!proof] Proof of algebraic properties of the adjoint
 > 1. **Scalar multiplication:** $(c\hat X)^\dagger = c^*\hat X^\dagger$.
 >    Proof: $\langle\gamma|c\hat X|\alpha\rangle^* = (c\langle\gamma|\hat X|\alpha\rangle)^* = c^*\langle\gamma|\hat X|\alpha\rangle^* = c^*\langle\alpha|\hat X^\dagger|\gamma\rangle = \langle\alpha|(c^*\hat X^\dagger)|\gamma\rangle$. $\square$
 > 2. **Operator products reverse order:** $(\hat A\hat B)^\dagger = \hat B^\dagger\hat A^\dagger$.
@@ -395,8 +395,8 @@ This is why all physical observables are required to be Hermitian operators.
 
 ### Proof 1: Eigenvalues of a Hermitian operator are real
 
-> [!derivation] Proof: Real eigenvalues
-> Let $\hat A$ be a Hermitian operator ($\hat A^\dagger = \hat A$), and let $|a'\rangle$ be an eigenket with eigenvalue $a'$:
+> [!proof] Proof: Real eigenvalues
+> **1.** Let $\hat A$ be a Hermitian operator ($\hat A^\dagger = \hat A$), and let $|a'\rangle$ be an eigenket with eigenvalue $a'$:
 > $$\hat A|a'\rangle = a'|a'\rangle.$$
 > Take the inner product of both sides with the bra $\langle a'|$:
 > $$\langle a'|\hat A|a'\rangle = a'\langle a'|a'\rangle. \tag{1}$$
@@ -408,18 +408,22 @@ This is why all physical observables are required to be Hermitian operators.
 > $$\langle a'|\hat A|a'\rangle = (a')^*\langle a'|a'\rangle. \tag{3}$$
 > Subtracting equation (3) from equation (1):
 > $$\big(a' - (a')^*\big)\langle a'|a'\rangle = 0.$$
-> Since $|a'\rangle$ is an eigenket, it is not the null ket, so $\langle a'|a'\rangle > 0$. Therefore:
+> Since $|a'\rangle$ is an eigenket, it is not the null ket, so $\langle a'|a'\rangle > 0$.
+>
+> **2.** Therefore:
 > $$a' - (a')^* = 0 \implies \boxed{\ a' = (a')^*\ }$$
 > Every eigenvalue of a Hermitian operator is **strictly real**. $\square$
 
 ### Proof 2: Eigenstates with different eigenvalues are orthogonal
 
-> [!derivation] Proof: Orthogonality of distinct eigenstates
-> Let $|a'\rangle$ and $|a''\rangle$ be two eigenkets of the Hermitian operator $\hat A$, with eigenvalues $a'$ and $a''$:
+> [!proof] Proof: Orthogonality of distinct eigenstates
+> **1.** Let $|a'\rangle$ and $|a''\rangle$ be two eigenkets of the Hermitian operator $\hat A$, with eigenvalues $a'$ and $a''$:
 > $$\hat A|a'\rangle = a'|a'\rangle, \qquad \hat A|a''\rangle = a''|a''\rangle.$$
 > Multiply the first equation from the left by $\langle a''|$:
 > $$\langle a''|\hat A|a'\rangle = a'\langle a''|a'\rangle. \tag{4}$$
-> Now apply the DC machine to the second eigenvalue equation. Since $a''$ is real ($a''^* = a''$ by Proof 1) and $\hat A^\dagger = \hat A$:
+> Now apply the DC machine to the second eigenvalue equation.
+>
+> **2.** Since $a''$ is real ($a''^* = a''$ by Proof 1) and $\hat A^\dagger = \hat A$:
 > $$\langle a''|\hat A^\dagger = a''^*\langle a''| \implies \langle a''|\hat A = a''\langle a''|.$$
 > Multiply this equation from the right by $|a'\rangle$:
 > $$\langle a''|\hat A|a'\rangle = a''\langle a''|a'\rangle. \tag{5}$$
@@ -499,15 +503,16 @@ $$\langle a''|\hat X\hat Y|a'\rangle = \langle a''|\hat X \hat 1 \hat Y|a'\rangl
 Suppose we have two complete orthonormal bases: the old basis $\{|a'\rangle\}$ and a new basis $\{|b'\rangle\}$.
 How do state coefficients and operator matrices transform between them?
 
-Define the **transformation operator** $\hat U$:
-$$\hat U \equiv \sum_k |b_k\rangle\langle a_k|.$$
-Its matrix elements are $U_{ba} \equiv \langle b|a\rangle$.
-Let us check the unitarity of $\hat U$:
-$$\hat U^\dagger \hat U = \left(\sum_k |a_k\rangle\langle b_k|\right)\left(\sum_j |b_j\rangle\langle a_j|\right) = \sum_{k,j} |a_k\rangle \underbrace{\langle b_k|b_j\rangle}_{\delta_{kj}} \langle a_j| = \sum_k |a_k\rangle\langle a_k| = \hat 1.$$
-Similarly $\hat U\hat U^\dagger = \hat 1$. Thus, **the transformation matrix connecting any two orthonormal bases is strictly unitary**:
-$$\hat U^\dagger = \hat U^{-1}.$$
+> [!definition] Definition
+> Define the **transformation operator** $\hat U$:
+> $$\hat U \equiv \sum_k |b_k\rangle\langle a_k|.$$
+> Its matrix elements are $U_{ba} \equiv \langle b|a\rangle$.
+> Let us check the unitarity of $\hat U$:
+> $$\hat U^\dagger \hat U = \left(\sum_k |a_k\rangle\langle b_k|\right)\left(\sum_j |b_j\rangle\langle a_j|\right) = \sum_{k,j} |a_k\rangle \underbrace{\langle b_k|b_j\rangle}_{\delta_{kj}} \langle a_j| = \sum_k |a_k\rangle\langle a_k| = \hat 1.$$
+> Similarly $\hat U\hat U^\dagger = \hat 1$. Thus, **the transformation matrix connecting any two orthonormal bases is strictly unitary**:
+> $$\hat U^\dagger = \hat U^{-1}.$$
 
-> [!derivation] Transformation of operator matrix elements
+> [!derivation] Derivation · Transformation of operator matrix elements
 > Let an operator have matrix elements $X^{(a)}_{a''a'} = \langle a''|\hat X|a'\rangle$ in the $\{|a'\rangle\}$ basis.
 > In the new $\{|b'\rangle\}$ basis, its matrix elements are:
 > $$X^{(b)}_{b''b'} = \langle b''|\hat X|b'\rangle.$$
@@ -571,9 +576,10 @@ $$\langle\beta|\alpha\rangle = \langle\beta|\hat 1|\alpha\rangle = \int_{-\infty
 
 ### Derivation: Momentum operator in position space
 
-Why is momentum represented by $-i\hbar\frac{\partial}{\partial x'}$ in position space? Sakurai derives this profoundly from the **spatial translation operator** $\mathcal{T}(dx')$.
+> [!derivation] Derivation
+> Why is momentum represented by $-i\hbar\frac{\partial}{\partial x'}$ in position space? Sakurai derives this profoundly from the **spatial translation operator** $\mathcal{T}(dx')$.
 
-> [!derivation] Rigorous derivation of $\langle x'|\hat p|\alpha\rangle = -i\hbar\partial_{x'}\psi(x')$
+> [!derivation] Derivation · Rigorous derivation of $\langle x'|\hat p|\alpha\rangle = -i\hbar\partial_{x'}\psi(x')$
 > Let $\mathcal{T}(dx')$ be the operator that translates a physical system by an infinitesimal displacement $dx'$:
 > $$\mathcal{T}(dx')|x'\rangle = |x'+dx'\rangle.$$
 > 1. **Bra translation:**
@@ -659,7 +665,7 @@ $$\boxed{\ \mathcal{T}(\ell) = \exp\!\left(-\frac{i\hat p\ell}{\hbar}\right)\ }$
 
 ### Canonical commutation relation from translation symmetry
 
-> [!derivation] Proof of CCR $[\hat x,\hat p]=i\hbar$ from translation
+> [!proof] Proof of CCR $[\hat x,\hat p]=i\hbar$ from translation
 > Consider the action of $\hat x$ and $\mathcal{T}(dx')$ on a position eigenket $|x'\rangle$:
 > 1. $\hat x \mathcal{T}(dx')|x'\rangle = \hat x|x'+dx'\rangle = (x'+dx')|x'+dx'\rangle = (x'+dx')\mathcal{T}(dx')|x'\rangle$.
 > 2. $\mathcal{T}(dx')\hat x|x'\rangle = \mathcal{T}(dx')(x'|x'\rangle) = x'\mathcal{T}(dx')|x'\rangle$.
@@ -674,19 +680,19 @@ $$\boxed{\ \mathcal{T}(\ell) = \exp\!\left(-\frac{i\hat p\ell}{\hbar}\right)\ }$
 > So the canonical commutation relation follows once momentum is identified as the generator of translations (step 2 of the previous derivation). The commutator encodes the fact that translating a state shifts the outcome of a position measurement. $\square$
 
 ### The Hadamard lemma and shift of position
-
-How does the finite translation operator transform the position operator?
-We use the **Hadamard lemma** (the operator identity derived from the Baker–Campbell–Hausdorff formula):
-$$e^{\hat A}\hat B e^{-\hat A} = \hat B + [\hat A, \hat B] + \frac{1}{2!}[\hat A, [\hat A, \hat B]] + \frac{1}{3!}[\hat A, [\hat A, [\hat A, \hat B]]] + \dots$$
-Let $\hat A = \frac{i\hat p a}{\hbar}$ and $\hat B = \hat x$. Then:
-$$[\hat A, \hat B] = \left[\frac{i\hat p a}{\hbar}, \hat x\right] = \frac{ia}{\hbar}[\hat p, \hat x] = \frac{ia}{\hbar}(-i\hbar\hat 1) = a\hat 1.$$
-Since $a\hat 1$ is a scalar multiple of the identity, all higher nested commutators vanish identically:
-$$[\hat A, [\hat A, \hat B]] = \left[\frac{i\hat p a}{\hbar}, a\hat 1\right] = 0.$$
-Therefore, the series terminates after the first commutator term:
-$$\boxed{\ \mathcal{T}^\dagger(a)\hat x\mathcal{T}(a) = e^{i\hat p a/\hbar}\hat x e^{-i\hat p a/\hbar} = \hat x + a\hat 1\ }$$
-Conjugating position by the translation operator shifts the position operator by precisely the displacement $a$.
-
----
+> [!derivation] Derivation · The Hadamard lemma and shift of position
+> **1.** How does the finite translation operator transform the position operator?
+> We use the **Hadamard lemma** (the operator identity derived from the Baker–Campbell–Hausdorff formula):
+> $$e^{\hat A}\hat B e^{-\hat A} = \hat B + [\hat A, \hat B] + \frac{1}{2!}[\hat A, [\hat A, \hat B]] + \frac{1}{3!}[\hat A, [\hat A, [\hat A, \hat B]]] + \dots$$
+> Let $\hat A = \frac{i\hat p a}{\hbar}$ and $\hat B = \hat x$. Then:
+> $$[\hat A, \hat B] = \left[\frac{i\hat p a}{\hbar}, \hat x\right] = \frac{ia}{\hbar}[\hat p, \hat x] = \frac{ia}{\hbar}(-i\hbar\hat 1) = a\hat 1.$$
+> Since $a\hat 1$ is a scalar multiple of the identity, all higher nested commutators vanish identically:
+> $$[\hat A, [\hat A, \hat B]] = \left[\frac{i\hat p a}{\hbar}, a\hat 1\right] = 0.$$
+> Therefore, the series terminates after the first commutator term:
+> $$\boxed{\ \mathcal{T}^\dagger(a)\hat x\mathcal{T}(a) = e^{i\hat p a/\hbar}\hat x e^{-i\hat p a/\hbar} = \hat x + a\hat 1\ }$$
+> Conjugating position by the translation operator shifts the position operator by precisely the displacement $a$.
+>
+> **2.** ---
 
 ## 8. Measurement, compatible observables, and the Robertson uncertainty relation
 
@@ -706,16 +712,17 @@ When a measurement of $A$ is performed on a system in state $|\alpha\rangle$:
 3. **State reduction (wave-function collapse):** Immediately following the measurement returning outcome $a'$, the state collapses to:
    $$|\alpha_{\text{post}}\rangle = \frac{\hat P_{a'}|\alpha\rangle}{\sqrt{\langle\alpha|\hat P_{a'}|\alpha\rangle}} = \frac{\langle a'|\alpha\rangle}{|\langle a'|\alpha\rangle|}|a'\rangle = e^{i\theta}|a'\rangle \doteq |a'\rangle.$$
 
-The **expectation value** is the statistical average:
-$$\langle A\rangle \equiv \langle\alpha|\hat A|\alpha\rangle = \sum_{a'} a' |\langle a'|\alpha\rangle|^2 = \sum_{a'} a' P(a').$$
-The **uncertainty** (standard deviation or dispersion) is:
-$$\Delta A \equiv \sqrt{\langle(\hat A - \langle A\rangle)^2\rangle} = \sqrt{\langle A^2\rangle - \langle A\rangle^2}.$$
+> [!definition] Definition
+> The **expectation value** is the statistical average:
+> $$\langle A\rangle \equiv \langle\alpha|\hat A|\alpha\rangle = \sum_{a'} a' |\langle a'|\alpha\rangle|^2 = \sum_{a'} a' P(a').$$
+> The **uncertainty** (standard deviation or dispersion) is:
+> $$\Delta A \equiv \sqrt{\langle(\hat A - \langle A\rangle)^2\rangle} = \sqrt{\langle A^2\rangle - \langle A\rangle^2}.$$
 
 ### Compatible observables and simultaneous eigenkets
 
 Two observables $A$ and $B$ are **compatible** if their operators commute: $[\hat A, \hat B] = 0$.
 
-> [!derivation] Proof: Commuting observables share a simultaneous eigenbasis
+> [!proof] Proof: Commuting observables share a simultaneous eigenbasis
 > Let $[\hat A, \hat B] = 0$ and let $|a'\rangle$ be an eigenket of $\hat A$: $\hat A|a'\rangle = a'|a'\rangle$.
 > Act with $\hat A$ on the ket $\hat B|a'\rangle$:
 > $$\hat A(\hat B|a'\rangle) = (\hat A\hat B)|a'\rangle = (\hat B\hat A)|a'\rangle = \hat B(\hat A|a'\rangle) = \hat B(a'|a'\rangle) = a'(\hat B|a'\rangle).$$
@@ -736,7 +743,7 @@ Examples:
 
 ### Full derivation of the Robertson uncertainty relation
 
-> [!derivation] Complete derivation of the Robertson relation
+> [!derivation] Derivation · Complete derivation of the Robertson relation
 > Let $\hat A$ and $\hat B$ be two arbitrary Hermitian operators. For any state $|\alpha\rangle$, define the shifted operators:
 > $$\Delta\hat A \equiv \hat A - \langle A\rangle\hat 1, \qquad \Delta\hat B \equiv \hat B - \langle B\rangle\hat 1.$$
 > Note that $\Delta\hat A$ and $\Delta\hat B$ are Hermitian, and their commutator is identical to $[\hat A, \hat B]$:
@@ -755,7 +762,7 @@ Examples:
 > where $\{\hat X, \hat Y\} \equiv \hat X\hat Y + \hat Y\hat X$ is the **anticommutator**.
 > - The anticommutator $\{\Delta\hat A, \Delta\hat B\}$ is Hermitian: $\{\Delta\hat A, \Delta\hat B\}^\dagger = \Delta\hat B\Delta\hat A + \Delta\hat A\Delta\hat B = \{\Delta\hat A, \Delta\hat B\}$. Therefore, its expectation value is **purely real**.
 > - The commutator $[\Delta\hat A, \Delta\hat B] = [\hat A, \hat B]$ is anti-Hermitian: $[\hat A, \hat B]^\dagger = \hat B\hat A - \hat A\hat B = -[\hat A, \hat B]$. Therefore, its expectation value is **purely imaginary**.
-> 
+>
 > Taking the expectation value:
 > $$\langle f|g\rangle = \frac{1}{2}\langle\{\Delta\hat A, \Delta\hat B\}\rangle + \frac{1}{2}\langle[\hat A, \hat B]\rangle.$$
 > For any complex number $z = x + iy$ with $x, y \in \mathbb{R}$, $|z|^2 = x^2 + y^2 \ge y^2 = (\text{Im}\,z)^2$. Here:
@@ -815,12 +822,13 @@ Axioms satisfied by $\hat U(t, t_0)$:
 
 ### Derivation of the Schrödinger equation from infinitesimal evolution
 
-> [!derivation] Infinitesimal time translation generates Schrödinger's equation
-> Consider an infinitesimal time step $dt$. By Axiom 3, $\hat U(t_0+dt, t_0)$ must differ from $\hat 1$ by terms of order $dt$.
+> [!derivation] Derivation · Infinitesimal time translation generates Schrödinger's equation
+> **1.** Consider an infinitesimal time step $dt$. By Axiom 3, $\hat U(t_0+dt, t_0)$ must differ from $\hat 1$ by terms of order $dt$.
 > Unitarity requires the generator to be Hermitian:
 > $$\hat U(t_0+dt, t_0) = \hat 1 - \frac{i}{\hbar}\hat H\,dt, \qquad (\hat H^\dagger = \hat H).$$
 > Here $\hat H$ is the Hamiltonian (the generator of time translations).
-> Apply this operator to the state $|\alpha, t\rangle$:
+>
+> **2.** Apply this operator to the state $|\alpha, t\rangle$:
 > $$|\alpha, t+dt\rangle = \hat U(t+dt, t)|\alpha, t\rangle = \left(\hat 1 - \frac{i}{\hbar}\hat H\,dt\right)|\alpha, t\rangle = |\alpha, t\rangle - \frac{i}{\hbar}\hat H\,dt|\alpha, t\rangle.$$
 > Subtracting $|\alpha, t\rangle$ and dividing by $dt$:
 > $$\frac{|\alpha, t+dt\rangle - |\alpha, t\rangle}{dt} = -\frac{i}{\hbar}\hat H|\alpha, t\rangle.$$
@@ -828,8 +836,9 @@ Axioms satisfied by $\hat U(t, t_0)$:
 > $$\frac{\partial}{\partial t}|\alpha, t\rangle = -\frac{i}{\hbar}\hat H|\alpha, t\rangle \implies \boxed{\ i\hbar\frac{\partial}{\partial t}|\alpha, t\rangle = \hat H|\alpha, t\rangle\ }$$
 > This is the **time-dependent Schrödinger equation** for the abstract state ket. $\square$
 
-For a time-independent Hamiltonian $\hat H$, integrating the differential equation $\frac{d\hat U}{dt} = -\frac{i}{\hbar}\hat H\hat U$ with initial condition $\hat U(0) = \hat 1$ yields:
-$$\boxed{\ \hat U(t, 0) = \exp\!\left(-\frac{i\hat H t}{\hbar}\right)\ }$$
+> [!derivation] Derivation
+> For a time-independent Hamiltonian $\hat H$, integrating the differential equation $\frac{d\hat U}{dt} = -\frac{i}{\hbar}\hat H\hat U$ with initial condition $\hat U(0) = \hat 1$ yields:
+> $$\boxed{\ \hat U(t, 0) = \exp\!\left(-\frac{i\hat H t}{\hbar}\right)\ }$$
 
 ### Stationary states and quantum beats
 
@@ -887,7 +896,7 @@ $$\langle A\rangle(t) = {}_H\langle\alpha|\hat A_H(t)|\alpha\rangle_H = {}_S\lan
 
 ### The Heisenberg equation of motion
 
-> [!derivation] Deriving the Heisenberg equation of motion
+> [!derivation] Derivation · Deriving the Heisenberg equation of motion
 > Differentiate $\hat A_H(t) = \hat U^\dagger(t)\hat A_S\hat U(t)$ with respect to time using the product rule:
 > $$\frac{d\hat A_H}{dt} = \frac{\partial\hat U^\dagger}{\partial t}\hat A_S\hat U + \hat U^\dagger\left(\frac{\partial\hat A_S}{\partial t}\right)\hat U + \hat U^\dagger\hat A_S\frac{\partial\hat U}{\partial t}.$$
 > From the Schrödinger equation for $\hat U(t) = e^{-i\hat H t/\hbar}$:
@@ -1041,7 +1050,7 @@ Quantum mechanical wave packets follow classical trajectories to the extent that
     (b) Integrate these operator differential equations directly to find $\hat x_H(t)$ and $\hat p_H(t)$ in terms of $\hat x(0)$ and $\hat p(0)$.
     (c) Verify that taking expectation values reproduces classical parabolic trajectory kinematics.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. **Inner product axioms.**
 >    From conjugate symmetry (Axiom 1): $\langle c_1\alpha + c_2\beta|\gamma\rangle = \langle\gamma|c_1\alpha + c_2\beta\rangle^*$.
 >    By linearity in the ket (Axiom 2): $\langle\gamma|c_1\alpha + c_2\beta\rangle = c_1\langle\gamma|\alpha\rangle + c_2\langle\gamma|\beta\rangle$.

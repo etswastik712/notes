@@ -14,12 +14,12 @@ tags: [subject/climate, type/concept, taught, extra/beyond, src/argha, src/suhas
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** $\partial p/\partial z=-\rho g$, force-balance derivation, pressure = weight of the column (Argha L5 sl. 51; Suhas pre-midsem) · 🔵 **extra:** scale analysis with numbers, where it fails
 
-> [!intuition] In one picture
-> A stack of mattresses: the pressure at any level is the weight of everything above it. The bottom is squashed hardest, so air is densest and pressure highest at the ground.
-
-> [!key] Definition
+> [!definition] Definition
 > **Hydrostatic balance** is the balance between the upward pressure-gradient force and the downward weight of the air, so that there is no net vertical acceleration:
 > $$\frac{\partial p}{\partial z}=-\rho g\quad\Longleftrightarrow\quad g\,\mathrm dz=-\alpha\,\mathrm dp.$$
+
+> [!intuition] In one picture
+> A stack of mattresses: the pressure at any level is the weight of everything above it. The bottom is squashed hardest, so air is densest and pressure highest at the ground.
 
 - **Derivation:** a slab of area $\delta a$ and thickness $\delta z$: $p\,\delta a-(p+\delta p)\,\delta a-\rho g\,\delta a\,\delta z=0$ ⇒ $-\delta p=\rho g\,\delta z$.
 - **Integrated:** $p(z)=\int_z^\infty\rho g\,\mathrm dz'$ = weight per unit area of the air above. At sea level $p_0/g=10\,330$ kg m⁻² (10.3 m of water).

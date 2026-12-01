@@ -15,11 +15,11 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[ilovepdf_merged-1.pdf#page=21|class notes 27 Aug (discrete)]], [[week1_mt2113.pdf#page=6|week 1 pp.6–7 (continuous, proof)]].
 
+> [!definition] Definition
+> $E[g(X)]=\sum_ig(x_i)p(x_i)$ (discrete), $E[g(X)]=\int g(x)f(x)\,\mathrm dx$ (continuous).
+
 > [!intuition] In one picture
 > To average $g(X)$, average $g$ against the distribution of $X$; you never need the distribution of $g(X)$.
-
-> [!key] Definition
-> $E[g(X)]=\sum_ig(x_i)p(x_i)$ (discrete), $E[g(X)]=\int g(x)f(x)\,\mathrm dx$ (continuous).
 
 ## Proof (discrete)
 Group the $x_i$ by the value $y_j=g(x_i)$: $\sum_ig(x_i)p(x_i)=\sum_jy_j\sum_{x_i\in S_j}p(x_i)=\sum_jy_jP[Y=y_j]=E[Y]$.

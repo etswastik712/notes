@@ -15,11 +15,11 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[ilovepdf_merged-1.pdf#page=9|class notes 12 Aug]].
 
+> [!definition] Definition
+> $P[\text{no match}]=\sum_{k=0}^n\dfrac{(-1)^k}{k!}\to e^{-1}=0.3679$; the number of derangements is $D_n=n!\sum_{k=0}^n\frac{(-1)^k}{k!}$.
+
 > [!intuition] In one picture
 > Shuffle $n$ coats back at random: the chance nobody gets their own is about $1/e$, almost regardless of $n$.
-
-> [!key] Definition
-> $P[\text{no match}]=\sum_{k=0}^n\dfrac{(-1)^k}{k!}\to e^{-1}=0.3679$; the number of derangements is $D_n=n!\sum_{k=0}^n\frac{(-1)^k}{k!}$.
 
 ## Derivation
 $A_i$ = person $i$ gets their coat. $P[A_{i_1}\cap\dots\cap A_{i_k}]=\frac{(n-k)!}{n!}$ and there are $\binom nk$ intersections, so $P[\cup A_i]=\sum_{k\ge1}(-1)^{k+1}\binom nk\frac{(n-k)!}{n!}=\sum_{k\ge1}\frac{(-1)^{k+1}}{k!}$.

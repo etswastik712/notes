@@ -128,18 +128,19 @@ $$\boxed{\Big(\frac{\mathrm d\mathbf A}{\mathrm dt}\Big)_{\!I}=\Big(\frac{\mathr
 ### 2.4 Accelerations: where Coriolis and centrifugal come from
 <span class="scope-taught">taught</span> *14 Oct p14–17 · notes p.4 · M&P Eq. 6-27*
 
-Apply (CL12.2) to the inertial velocity $\mathbf u_I=\mathbf u_r+\boldsymbol\Omega\times\mathbf R$ ([[14th Oct.pdf#page=14|slides 14–16]]), step by step:
-
-$$\begin{aligned}
-\Big(\frac{\mathrm d\mathbf u_I}{\mathrm dt}\Big)_{\!I}&=\Big[\frac{\mathrm d}{\mathrm dt}(\mathbf u_r+\boldsymbol\Omega\times\mathbf R)\Big]_r+\boldsymbol\Omega\times(\mathbf u_r+\boldsymbol\Omega\times\mathbf R)\\
-&=\underbrace{\frac{\mathrm d\mathbf u_r}{\mathrm dt}}_{\text{(1) wind acceleration}}+\underbrace{\frac{\mathrm d\boldsymbol\Omega}{\mathrm dt}\times\mathbf R}_{\text{(2) } =0}+\underbrace{\boldsymbol\Omega\times\Big(\frac{\mathrm d\mathbf R}{\mathrm dt}\Big)_r}_{\text{(3) }=\boldsymbol\Omega\times\mathbf u_r}+\underbrace{\boldsymbol\Omega\times\mathbf u_r}_{\text{(4)}}+\underbrace{\boldsymbol\Omega\times(\boldsymbol\Omega\times\mathbf R)}_{\text{(5) centrifugal}} .
-\end{aligned}$$
-
-Terms (3) and (4) are equal, which gives the factor 2. For a vector $\mathbf R$ with $\mathbf R_\perp$ its part perpendicular to $\boldsymbol\Omega$, $\boldsymbol\Omega\times(\boldsymbol\Omega\times\mathbf R)=\boldsymbol\Omega(\boldsymbol\Omega\!\cdot\!\mathbf R)-\Omega^2\mathbf R=-\Omega^2\mathbf R_\perp$ (the slides' "$\mathbf R_r$" in $-\Omega^2\mathbf R_r$ is this perpendicular distance vector, $R=a\cos\varphi$ on the Earth). Hence
-
-$$\boxed{\frac{\mathrm d\mathbf u_I}{\mathrm dt}=\frac{\mathrm d\mathbf u_r}{\mathrm dt}+\underbrace{2\boldsymbol\Omega\times\mathbf u_r}_{\text{Coriolis}}\ \underbrace{-\,\Omega^{2}\mathbf R_\perp}_{\text{centrifugal}}\ +\ \frac{\mathrm d\boldsymbol\Omega}{\mathrm dt}\times\mathbf R}\tag{CL12.3}$$
-
-The labelled slide ([[14th Oct.pdf#page=17|p17]]) calls the three right-hand extras "the sum of the correction terms": $-\Omega^2\mathbf R_r$ centrifugal acceleration, $2\boldsymbol\Omega\times\mathbf u_r$ Coriolis acceleration, $(\mathrm d\boldsymbol\Omega/\mathrm dt)\times\mathbf R_r$ "time rate of change of rotation $\approx0$", leaving $\mathrm d\mathbf u_I/\mathrm dt\approx\mathrm d\mathbf u_r/\mathrm dt+2\boldsymbol\Omega\times\mathbf u_r-\Omega^2\mathbf R_r$.
+> [!derivation] Derivation · Accelerations: where Coriolis and centrifugal come from
+> **1.** Apply (CL12.2) to the inertial velocity $\mathbf u_I=\mathbf u_r+\boldsymbol\Omega\times\mathbf R$ ([[14th Oct.pdf#page=14|slides 14–16]]), step by step:
+>
+> $$\begin{aligned}
+> \Big(\frac{\mathrm d\mathbf u_I}{\mathrm dt}\Big)_{\!I}&=\Big[\frac{\mathrm d}{\mathrm dt}(\mathbf u_r+\boldsymbol\Omega\times\mathbf R)\Big]_r+\boldsymbol\Omega\times(\mathbf u_r+\boldsymbol\Omega\times\mathbf R)\\
+> &=\underbrace{\frac{\mathrm d\mathbf u_r}{\mathrm dt}}_{\text{(1) wind acceleration}}+\underbrace{\frac{\mathrm d\boldsymbol\Omega}{\mathrm dt}\times\mathbf R}_{\text{(2) } =0}+\underbrace{\boldsymbol\Omega\times\Big(\frac{\mathrm d\mathbf R}{\mathrm dt}\Big)_r}_{\text{(3) }=\boldsymbol\Omega\times\mathbf u_r}+\underbrace{\boldsymbol\Omega\times\mathbf u_r}_{\text{(4)}}+\underbrace{\boldsymbol\Omega\times(\boldsymbol\Omega\times\mathbf R)}_{\text{(5) centrifugal}} .
+> \end{aligned}$$
+>
+> **2.** Terms (3) and (4) are equal, which gives the factor 2. For a vector $\mathbf R$ with $\mathbf R_\perp$ its part perpendicular to $\boldsymbol\Omega$, $\boldsymbol\Omega\times(\boldsymbol\Omega\times\mathbf R)=\boldsymbol\Omega(\boldsymbol\Omega\!\cdot\!\mathbf R)-\Omega^2\mathbf R=-\Omega^2\mathbf R_\perp$ (the slides' "$\mathbf R_r$" in $-\Omega^2\mathbf R_r$ is this perpendicular distance vector, $R=a\cos\varphi$ on the Earth). Hence
+>
+> $$\boxed{\frac{\mathrm d\mathbf u_I}{\mathrm dt}=\frac{\mathrm d\mathbf u_r}{\mathrm dt}+\underbrace{2\boldsymbol\Omega\times\mathbf u_r}_{\text{Coriolis}}\ \underbrace{-\,\Omega^{2}\mathbf R_\perp}_{\text{centrifugal}}\ +\ \frac{\mathrm d\boldsymbol\Omega}{\mathrm dt}\times\mathbf R}\tag{CL12.3}$$
+>
+> **3.** The labelled slide ([[14th Oct.pdf#page=17|p17]]) calls the three right-hand extras "the sum of the correction terms": $-\Omega^2\mathbf R_r$ centrifugal acceleration, $2\boldsymbol\Omega\times\mathbf u_r$ Coriolis acceleration, $(\mathrm d\boldsymbol\Omega/\mathrm dt)\times\mathbf R_r$ "time rate of change of rotation $\approx0$", leaving $\mathrm d\mathbf u_I/\mathrm dt\approx\mathrm d\mathbf u_r/\mathrm dt+2\boldsymbol\Omega\times\mathbf u_r-\Omega^2\mathbf R_r$.
 
 > [!intuition] Why is it a *2*?
 > Two separate things happen when a parcel moves relative to the ground. **(3)** Its *velocity vector* $\mathbf u_r$ is described in a frame that rotates, so it seems to turn at rate $\Omega$: that contributes $\boldsymbol\Omega\times\mathbf u_r$. **(4)** The parcel arrives at a *new place* on the carousel, where the ground velocity $\boldsymbol\Omega\times\mathbf R$ is different (a point nearer the axis moves more slowly): that contributes another $\boldsymbol\Omega\times\mathbf u_r$. The two effects are equal, so the Coriolis acceleration is **twice** $\boldsymbol\Omega\times\mathbf u_r$. (A neat check: walk radially outward on a carousel at speed $v$; your tangential speed in space must increase at rate $\Omega v$ because the ground you reach moves faster, which is half of the $2\Omega v$ you must be pushed with, the other half being the turning of your radial velocity.)
@@ -150,15 +151,16 @@ The labelled slide ([[14th Oct.pdf#page=17|p17]]) calls the three right-hand ext
 ## 3. Newton's law in the rotating frame
 <span class="scope-taught">taught</span> *handwritten notes p.4 ("Newton's law is valid only for inertial acceleration"; "Coriolis does no work") · M&P Eqs. 6-6, 6-28, 6-31*
 
-Newton's second law holds only for the *inertial* acceleration. For a fluid parcel the real forces per unit mass are the pressure gradient, true (Newtonian) gravity $\mathbf g^*=-g^*\hat{\mathbf z}$ and friction $\mathbf F$ ([[Suhas post midsem.pdf#page=4|notes p.4]]):
-
-$$\frac{\mathrm d\mathbf u_I}{\mathrm dt}=-\frac1\rho\nabla p+\mathbf g^{*}+\mathbf F.$$
-
-Substitute (CL12.3) and move the apparent accelerations to the right, as in the handwritten notes:
-
-$$\boxed{\frac{\mathrm D\mathbf u}{\mathrm Dt}=-\frac1\rho\nabla p+\mathbf g^{*}+\mathbf F\ \underbrace{-\,2\boldsymbol\Omega\times\mathbf u}_{\text{Coriolis}}\ +\ \underbrace{\Omega^2\mathbf R_\perp}_{\text{centrifugal}}}\tag{CL12.4}$$
-
-where $\mathbf u=\mathbf u_r$ now means velocity relative to the Earth. This is M&P's Eq. 6-28. The first three terms on the right are *real forces*; the last two are **apparent** accelerations that exist because we use rotating coordinates ([[Coriolis Force]], [[Centrifugal Force and Effective Gravity]]).
+> [!derivation] Derivation · Newton's law in the rotating frame
+> **1.** Newton's second law holds only for the *inertial* acceleration. For a fluid parcel the real forces per unit mass are the pressure gradient, true (Newtonian) gravity $\mathbf g^*=-g^*\hat{\mathbf z}$ and friction $\mathbf F$ ([[Suhas post midsem.pdf#page=4|notes p.4]]):
+>
+> $$\frac{\mathrm d\mathbf u_I}{\mathrm dt}=-\frac1\rho\nabla p+\mathbf g^{*}+\mathbf F.$$
+>
+> **2.** Substitute (CL12.3) and move the apparent accelerations to the right, as in the handwritten notes:
+>
+> $$\boxed{\frac{\mathrm D\mathbf u}{\mathrm Dt}=-\frac1\rho\nabla p+\mathbf g^{*}+\mathbf F\ \underbrace{-\,2\boldsymbol\Omega\times\mathbf u}_{\text{Coriolis}}\ +\ \underbrace{\Omega^2\mathbf R_\perp}_{\text{centrifugal}}}\tag{CL12.4}$$
+>
+> where $\mathbf u=\mathbf u_r$ now means velocity relative to the Earth. This is M&P's Eq. 6-28. The first three terms on the right are *real forces*; the last two are **apparent** accelerations that exist because we use rotating coordinates ([[Coriolis Force]], [[Centrifugal Force and Effective Gravity]]).
 
 | | Coriolis $-2\boldsymbol\Omega\times\mathbf u$ | Centrifugal $+\Omega^2\mathbf R_\perp$ |
 |---|---|---|
@@ -168,8 +170,10 @@ where $\mathbf u=\mathbf u_r$ now means velocity relative to the Earth. This is 
 | acts on a parcel at rest? | no | yes |
 | lives in | horizontal flow: sets the large-scale balance | absorbed into $\mathbf g_{\rm eff}$ |
 
-> [!derivation]+ The Coriolis acceleration does no work
-> Take the dot product of the Coriolis term with the velocity: $\mathbf u\cdot(-2\boldsymbol\Omega\times\mathbf u)=0$, because $\boldsymbol\Omega\times\mathbf u$ is perpendicular to $\mathbf u$ (a triple product with a repeated vector). So the kinetic-energy equation $\dfrac{\mathrm D}{\mathrm Dt}\tfrac12|\mathbf u|^2=\mathbf u\cdot(\text{other forces})$ has no Coriolis term: it **changes the direction of the velocity, never its magnitude** ("coriolis does no work by definition as $(\boldsymbol\Omega\times\mathbf u_r)\cdot\mathbf u_r=0$", notes p.4; M&P p.96).
+> [!derivation]+ Derivation · The Coriolis acceleration does no work
+> **1.** Take the dot product of the Coriolis term with the velocity: $\mathbf u\cdot(-2\boldsymbol\Omega\times\mathbf u)=0$, because $\boldsymbol\Omega\times\mathbf u$ is perpendicular to $\mathbf u$ (a triple product with a repeated vector).
+>
+> **2.** So the kinetic-energy equation $\dfrac{\mathrm D}{\mathrm Dt}\tfrac12|\mathbf u|^2=\mathbf u\cdot(\text{other forces})$ has no Coriolis term: it **changes the direction of the velocity, never its magnitude** ("coriolis does no work by definition as $(\boldsymbol\Omega\times\mathbf u_r)\cdot\mathbf u_r=0$", notes p.4; M&P p.96).
 
 > [!intuition] "Felt" force vs apparent force
 > *Centrifugal.* In a car taking a bend you feel pushed outward against the door. In the road's inertial frame nothing pushes you outward: your body is trying to go straight and the door pushes you *inward* ("centripetal"). In the car's frame this inward push must be balanced by an invented outward force: the centrifugal force. On the Earth the "door" is the ground, and the outward force is what makes your weight at the equator 0.35 % lower than it would be if the Earth did not spin. *Coriolis.* A person standing still on the ground feels no Coriolis force at all (it needs velocity). It is more like the **magnetic force on a moving charge**: perpendicular to the motion, proportional to speed, and unable to speed anything up. This analogy is exact in form (see §7).
@@ -302,7 +306,7 @@ The Coriolis force turns a parcel to the right of its motion in the NH ($\Omega$
 
 Take local Cartesian axes $(x,y,z)$ = (east, north, up). At latitude $\varphi$ the rotation vector points parallel to the Earth's axis, which in the local frame is $\boldsymbol\Omega=(0,\ \Omega\cos\varphi,\ \Omega\sin\varphi)$ (22 Oct slides 9–10: "Earth angular velocity in component form"). With $\mathbf u=(u,v,w)$:
 
-> [!derivation]+ Cross product, step by step
+> [!derivation]+ Derivation · Cross product, step by step
 > $$\boldsymbol\Omega\times\mathbf u=\begin{vmatrix}\hat{\mathbf x}&\hat{\mathbf y}&\hat{\mathbf z}\\0&\Omega\cos\varphi&\Omega\sin\varphi\\u&v&w\end{vmatrix}
 > =\hat{\mathbf x}\big(\Omega\cos\varphi\,w-\Omega\sin\varphi\,v\big)-\hat{\mathbf y}\big(0\cdot w-\Omega\sin\varphi\,u\big)+\hat{\mathbf z}\big(0\cdot v-\Omega\cos\varphi\,u\big).$$
 > Hence $\boldsymbol\Omega\times\mathbf u=(\Omega\cos\varphi\,w-\Omega\sin\varphi\,v,\ \ \Omega\sin\varphi\,u,\ \ -\Omega\cos\varphi\,u)$ and
@@ -435,7 +439,7 @@ Everything above is in the lectures; the book surrounds it with two laboratory e
 13. **A car at $65^\circ$N (T6 Q3).** Horizontal Coriolis force on $1300$ kg moving at $100$ km/h.
 14. **A thrown ball (T6 Q4).** A ball thrown $100$ m in $4$ s at $30^\circ$N: horizontal deflection due to the Earth's rotation.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. From (CL12.2) with $\mathbf A=\mathbf u_I$: five terms, see §2.4; terms (3) and (4) equal. For the triple product use $\mathbf a\times(\mathbf b\times\mathbf c)=\mathbf b(\mathbf a\!\cdot\!\mathbf c)-\mathbf c(\mathbf a\!\cdot\!\mathbf b)$ with $\mathbf a=\mathbf b=\boldsymbol\Omega$: $\boldsymbol\Omega(\boldsymbol\Omega\!\cdot\!\mathbf R)-\Omega^2\mathbf R=-\Omega^2\mathbf R_\perp$. Work: $\mathbf u\cdot(\boldsymbol\Omega\times\mathbf u)=0$.
 > 2. (a) $\Omega^2a\cos45^\circ=0.0240$ m s⁻². (b) $2\Omega\sin30^\circ\times10=7.3\times10^{-4}$ m s⁻². (c) $7.3\times10^{-4}\times3600=2.6$ m s⁻¹ per hour.
 > 3. $u=\Omega a(\cos^2\varphi_0-\cos^2\varphi)/\cos\varphi$. 30° → 0°: $464.6\times(0.75-1)=-116$ m s⁻¹ (westward, an easterly). 45° → 0°: $464.6\times(0.5-1)=-232$ m s⁻¹. 0° → 45° N: $+328.5$ m s⁻¹ (westerly).

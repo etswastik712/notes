@@ -16,7 +16,7 @@ tags: [subject/thermo, type/concept, extra/book, extra/beyond, src/book, status/
 
 <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
-> [!key] Statement
+> [!result] Statement
 > The saturation vapour pressure over liquid water rises almost exponentially with temperature:
 > $$\frac{\mathrm d\ln e_s}{\mathrm dT}=\frac{L}{R_vT^2}\ \ (\approx6.5\ \%\ \mathrm K^{-1}\text{ at }288\ \mathrm K,\ 7.3\ \%\text{ at }273\ \mathrm K),$$
 > with $L=2.5\times10^6$ J kg⁻¹ the latent heat of vaporisation and $R_v=461.5$ J kg⁻¹ K⁻¹. In the atmospheric range this is "~7 % per kelvin" (W&H §3.7.3, Eq. 3.92).

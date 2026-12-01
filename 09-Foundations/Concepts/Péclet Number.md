@@ -15,11 +15,11 @@ tags: [subject/foundations, type/concept, extra/beyond, src/own-notes, status/dr
 > [!syllabus] In the syllabus vs extra
 > 🔵 **Extra · beyond** ([[THX1 Diffusion Random Walks and the Heat Equation]] §6).
 
+> [!definition] Definition and key results
+> $Pe=vL/D$. $\ll1$: diffusion dominates; $\gg1$: advection dominates, thin diffusive boundary layers. Geotherm with $\varepsilon=1$ mm/yr over 10 km: 0.32; hillslope lowering 20 m/Myr over 100 m: 0.4; river salt: $\gg1$.
+
 > [!intuition] In one picture
 > The ratio of how far a medium carries stuff to how far diffusion spreads it.
-
-> [!key] Definition and key results
-> $Pe=vL/D$. $\ll1$: diffusion dominates; $\gg1$: advection dominates, thin diffusive boundary layers. Geotherm with $\varepsilon=1$ mm/yr over 10 km: 0.32; hillslope lowering 20 m/Myr over 100 m: 0.4; river salt: $\gg1$.
 
 > [!pitfall] Pitfall
 > The length $L$ is the scale you care about; the same system has different $Pe$ at different scales.

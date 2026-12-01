@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Vector Field
 
-A smooth vector field on a manifold M is a smooth section of the tangent bundle TM, meaning a smooth map X: M -> TM such that pi circ X = id_M. Locally in coordinates, it acts as a derivation on smooth functions and forms a module over C^infinity(M).
+> [!result] Source note
+> A smooth vector field on a manifold M is a smooth section of the tangent bundle TM, meaning a smooth map X: M -> TM such that pi circ X = id_M. Locally in coordinates, it acts as a derivation on smooth functions and forms a module over C^infinity(M).
 
 $$\pi \circ X = \operatorname{id}_M$$
 

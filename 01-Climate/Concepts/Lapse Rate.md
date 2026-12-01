@@ -11,7 +11,7 @@ tags: [subject/climate, type/concept, taught, extra/beyond, src/suhas-pre, src/b
 
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-beyond">extra · beyond</span>
 
-> [!key] Definition and sign convention
+> [!definition] Definition and sign convention
 > The **lapse rate** is the rate of decrease of temperature with height, $\Gamma\equiv-\mathrm dT/\mathrm dz$ (K km⁻¹). It is *positive* when temperature falls with height; a layer where $T$ increases with height ($\Gamma<0$) is an **inversion**.
 
 | lapse rate | meaning | value |

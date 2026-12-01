@@ -14,11 +14,11 @@ tags: [subject/climate, type/concept, taught, extra/beyond, src/argha, status/dr
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** $\bar T=\sum T_iA_i/\sum A_i$ after gridding (Argha L2 sl. 25–26) · 🔵 **extra:** derivation of the $\cos\varphi$ weight, sampling error of correlated fields
 
+> [!definition] Definition
+> Average a field over the sphere by weighting each grid cell by its **area**: $\bar T=\dfrac{\sum_iT_iA_i}{\sum_iA_i}$. For a regular latitude–longitude grid the area is proportional to $\cos\varphi_i$, so the weights are $\cos\varphi_i$.
+
 > [!intuition] In one picture
 > On a Mercator map Greenland looks as big as Africa. If every pixel voted equally, Greenland would get far too many votes. Equal-angle grid cells have the same problem near the poles: each cell must vote in proportion to the *land (or sea) it actually covers*.
-
-> [!key] Definition
-> Average a field over the sphere by weighting each grid cell by its **area**: $\bar T=\dfrac{\sum_iT_iA_i}{\sum_iA_i}$. For a regular latitude–longitude grid the area is proportional to $\cos\varphi_i$, so the weights are $\cos\varphi_i$.
 
 **Derivation.** $\mathrm dA=a^2\cos\varphi\,\mathrm d\varphi\,\mathrm d\lambda$ ⇒ $\bar T=\int T\cos\varphi\,\mathrm d\varphi\,\mathrm d\lambda\big/\int\cos\varphi\,\mathrm d\varphi\,\mathrm d\lambda$.
 

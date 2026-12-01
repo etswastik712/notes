@@ -90,12 +90,16 @@ $$\boxed{\psi_\pm=\chi_A\pm\chi_B}\quad(\text{slide 32}).$$
 ![[fig_ch02_lcao.png]]
 *Figure CH2.1. $\mathrm{H_2}$ as an LCAO. A: $\psi_+$ (blue) and $\psi_-$ (orange) along the bond axis for $R=1.4\,a_0$ with the two $1s$ orbitals dotted: the in-phase combination piles up density between the nuclei, the out-of-phase one has a node at the midpoint. B: the overlap $S(R)=e^{-R}(1+R+R^2/3)$ (blue) and the factor $(1+S)/(1-S)$ by which the antibonding level rises more than the bonding level falls (orange, scaled by 1/8); at the experimental bond length $S=0.753$. C: the level diagram with overlap included.*
 
-> [!derivation] Why the antibonding orbital is *more* antibonding than the bonding is bonding (🔵)
-> Variationally, with $S=\langle\chi_A|\chi_B\rangle$, $\alpha=H_{AA}$, $\beta=H_{AB}$,
+> [!derivation] Derivation · Why the antibonding orbital is *more* antibonding than the bonding is bonding (🔵)
+> **1.** Variationally, with $S=\langle\chi_A|\chi_B\rangle$, $\alpha=H_{AA}$, $\beta=H_{AB}$,
 > $$E_\pm=\frac{\alpha\pm\beta}{1\pm S},\qquad \psi_\pm=\frac{\chi_A\pm\chi_B}{\sqrt{2(1\pm S)}}$$
-> (the normalisation is *not* $1/\sqrt2$ when $S\neq0$). With $\beta-\alpha S=-\gamma<0$,
+> (the normalisation is *not* $1/\sqrt2$ when $S\neq0$).
+>
+> **2.** With $\beta-\alpha S=-\gamma<0$,
 > $$E_+-\alpha=-\frac{\gamma}{1+S},\qquad E_--\alpha=+\frac{\gamma}{1-S}\ \Rightarrow\ \frac{\text{rise}}{\text{drop}}=\frac{1+S}{1-S}.$$
-> At the $\mathrm H_2$ bond length $S=0.7534$ the ratio is **7.1**: the antibonding level lies far above the atoms, the bonding level only a little below. This is why two helium atoms ($\sigma^2\sigma^{*2}$) repel, and why filling antibonding MOs costs more than filling bonding MOs gains. $N_+=0.534$, $N_-=1.424$ at this $S$.
+> At the $\mathrm H_2$ bond length $S=0.7534$ the ratio is **7.1**: the antibonding level lies far above the atoms, the bonding level only a little below.
+>
+> **3.** This is why two helium atoms ($\sigma^2\sigma^{*2}$) repel, and why filling antibonding MOs costs more than filling bonding MOs gains. $N_+=0.534$, $N_-=1.424$ at this $S$.
 
 > [!example] $\mathrm H_2$, $\mathrm{He_2}$, $\mathrm{He_2^+}$, $\mathrm{H_2^-}$
 > $\mathrm{H_2}$: $\sigma_g^2$, bond order $\tfrac12(2-0)=1$. $\mathrm{He_2^+}$: $\sigma_g^2\sigma_u^{*1}$, bond order $\tfrac12$ (it exists, weakly bound). $\mathrm{He_2}$: $\sigma_g^2\sigma_u^{*2}$, bond order 0: no bond. $\mathrm{H_2^-}$: $\sigma_g^2\sigma_u^{*1}$, bond order $\tfrac12$.
@@ -146,7 +150,7 @@ The MO has the same form, $\psi=c_A\chi_A+c_B\chi_B+\dots$, but now (slide 36):
 * the AOs have **different energies**, and a large energy separation means *less pronounced overlap*;
 * *A–B bonds are not always weaker than A–A*: orbital size and closeness of approach also decide: the **CO bond enthalpy (1070 kJ/mol) exceeds that of its isoelectronic partner $\mathrm{N_2}$ (946)** (ratio 1.13).
 
-> [!derivation] The polarity of a bond from a two-orbital problem (🔵)
+> [!derivation] Derivation · The polarity of a bond from a two-orbital problem (🔵)
 > Two AOs at energies $\alpha_A<\alpha_B$ with coupling $\beta$ (overlap neglected) give
 > $$E_\pm=\frac{\alpha_A+\alpha_B}{2}\pm\sqrt{\Big(\frac{\alpha_A-\alpha_B}{2}\Big)^2+\beta^2},\qquad c_A^2(\text{bonding})=\frac12\Big[1+\frac{\Delta/2}{\sqrt{(\Delta/2)^2+\beta^2}}\Big],\ \ \Delta=|\alpha_A-\alpha_B|.$$
 > **Equal atoms** ($\Delta=0$): 50:50. **Large gap**: $c_A^2\to1$, the bonding electrons sit on the lower atom: an *ionic* bond. For H 1s ($-13.6$ eV) against F 2p ($-18.65$ eV), with an illustrative $|\beta|=3$ eV: $\Delta=5.05$ eV and the bonding MO is **82 % F, 18 % H**, the antibonding MO 82 % H. The *shape* of this result (not the 82 %, which depends on $\beta$) is what the slide states in words. The *energy* gain of the bond is how far the bonding MO drops below the lower AO, $\alpha_A-E_+=\sqrt{(\Delta/2)^2+\beta^2}-\Delta/2$. It equals $|\beta|$ for equal atoms and falls towards $\beta^2/\Delta$ as the mismatch grows ($3$ eV at $\Delta=0$, $1.4$ eV for HF's $\Delta=5.05$ with $|\beta|=3$): a big mismatch makes a polar but not necessarily strong bond. (The total splitting $E_--E_+$ grows with $\Delta$, but that measures the gap, not the bond.)
@@ -217,7 +221,7 @@ The slide shows the AO energies I 5s/5p (higher, less electronegative) against C
 9. **Isoelectronic.** List five diatomic species isoelectronic with N$_2$ (10 valence electrons) and give their bond order.
 10. **ICl.** Draw the MO diagram of ICl and state the HOMO, the LUMO, and which atom each sits on.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $\mathrm{H_2^+}$ ($\sigma_g^1$): $\tfrac12$; $\mathrm{H_2}$: 1; $\mathrm{H_2^-}$ ($\sigma_g^2\sigma_u^{*1}$): $\tfrac12$; $\mathrm{He_2}$: 0 (does not exist); $\mathrm{He_2^+}$: $\tfrac12$ (exists, weakly bound).
 > 2. $\mathrm{B_2}$ (6 e⁻): $2\sigma_g^22\sigma_u^{*2}1\pi_u^2$: BO 1, 2 unpaired. $\mathrm{C_2}$ (8): $\dots1\pi_u^4$: BO 2, 0. $\mathrm{N_2^+}$ (9): $\dots1\pi_u^43\sigma_g^1$: BO 2.5, 1. $\mathrm{O_2^-}$ (13): $\dots3\sigma_g^21\pi_u^41\pi_g^{*3}$: BO 1.5, 1. $\mathrm{F_2}$ (14): $\dots1\pi_g^{*4}$: BO 1, 0.
 > 3. $\mathrm{B_2}$ has 6 valence electrons: after $2\sigma_g^22\sigma_u^{*2}$ two remain. O-type order: they fill $3\sigma_g$ as a pair, **0 unpaired** (diamagnetic). N-type order: they enter the degenerate $1\pi_u$ pair one each (Hund), **2 unpaired** (paramagnetic, observed). $\mathrm{C_2}$ has 8: N-type fills $1\pi_u^4$, **0 unpaired** (observed); O-type fills $3\sigma_g^2$ and puts only two electrons in $1\pi_u$, **2 unpaired** (not observed).

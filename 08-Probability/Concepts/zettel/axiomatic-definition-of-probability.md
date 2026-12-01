@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Axiomatic Definition of Probability
 
-A real-valued function on events satisfying non-negativity and boundedness between 0 and 1, unit measure on the sample space, and countable additivity over pairwise mutually exclusive events.
+> [!result] Source note
+> A real-valued function on events satisfying non-negativity and boundedness between 0 and 1, unit measure on the sample space, and countable additivity over pairwise mutually exclusive events.
 
 $$0 \le P(E) \le 1$$
 

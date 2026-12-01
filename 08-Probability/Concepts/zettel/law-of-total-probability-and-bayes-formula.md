@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Law of Total Probability and Bayes Formula
 
-The partition of an event E into disjoint intersections with an event F and its complement, expressing P[E] as a weighted sum of conditional probabilities.
+> [!result] Source note
+> The partition of an event E into disjoint intersections with an event F and its complement, expressing P[E] as a weighted sum of conditional probabilities.
 
 $$P[E] = P[E \mid F] P[F] + P[E \mid F^c](1 - P[F])$$
 

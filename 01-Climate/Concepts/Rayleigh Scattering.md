@@ -14,11 +14,11 @@ tags: [subject/climate, type/concept, taught, extra/book, extra/beyond, src/argh
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** size parameter and 'why is the sky blue, red or grey?' (Argha L5 sl. 56, Fig. 4.11) · 🟡 **extra book:** $K\propto\lambda^{-4}$, Mie (W&H §4.4.1) · 🔵 **extra:** the dipole argument, the sunset numbers
 
+> [!result] Statement
+> For particles much smaller than the wavelength, **size parameter** $x=2\pi r/\lambda\ll1$, the scattering efficiency goes as $K\propto\lambda^{-4}$ (W&H Eq. 4.20) and the light is scattered equally forward and backward. Larger particles ($x\sim1$, **Mie**) scatter mostly forward and less selectively; for $x\gg1$ (cloud droplets) scattering is nearly independent of wavelength.
+
 > [!intuition] In one picture
 > A molecule is a tiny antenna: the wave shakes its charges and they re-radiate, and faster shaking (shorter wavelength) re-radiates much more, as the fourth power. Large water drops are not antennas but mirrors, and scatter all colours alike.
-
-> [!key] Statement
-> For particles much smaller than the wavelength, **size parameter** $x=2\pi r/\lambda\ll1$, the scattering efficiency goes as $K\propto\lambda^{-4}$ (W&H Eq. 4.20) and the light is scattered equally forward and backward. Larger particles ($x\sim1$, **Mie**) scatter mostly forward and less selectively; for $x\gg1$ (cloud droplets) scattering is nearly independent of wavelength.
 
 - **Numbers.** Blue (0.45 µm) scatters $(0.70/0.45)^4=5.9$ times more than red (0.70 µm). The Rayleigh optical depth of the whole atmosphere is $\tau_R(0.55\ \mu\mathrm m)=0.097$.
 - **Blue sky** (side-scattered blue); **red sunset** (path ≈ 38× longer, blue removed: at the horizon 0.03 % of the 0.45 µm light survives, 24 % of the 0.70 µm light); **white/grey clouds** ($x\gg1$).

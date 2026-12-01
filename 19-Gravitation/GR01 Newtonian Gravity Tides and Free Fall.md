@@ -29,6 +29,12 @@ tags: [subject/gravitation, type/chapter, extra/book, extra/beyond, src/book, st
 > - Calculate relative acceleration of two falling bodies.
 > - Separate accelerometer readings, tidal measurements and coordinate acceleration.
 
+> [!definition] Definition · Field and tide
+> The gravitational field is acceleration per unit test mass in Newtonian motion. A tide is the difference in acceleration across a small spatial separation. It is measured by comparing two falling bodies.
+
+> [!postulate] Postulate · Newtonian gravitational model
+> Use inverse-square attraction, superposition and equal gravitational-to-inertial mass ratio for the test bodies.
+
 ## What a falling observer can measure
 
 <span class="scope-extra-book">extra · book</span> *Schutz §8.4; Carroll §4; Avtar vector calculus*
@@ -73,31 +79,55 @@ Dimensions agree because $\Phi$ is energy per mass in $\mathrm{m^2\,s^{-2}}$. It
 
 <span class="scope-extra-book">extra · book</span> *Newtonian potential of a thin uniform spherical shell*
 
-Stand inside a thin shell. Material on the near side pulls more strongly per kilogram, so why is the net force zero? Add *potentials* first. For a shell of radius $R$, total mass $M$ and uniform surface density $\sigma=M/(4\pi R^2)$, put the observation point on the polar axis at distance $r$ from the centre. A surface element at polar angle $\theta$ lies at distance $s=\sqrt{r^2+R^2-2rR\cos\theta}$. Its contribution to potential per unit test mass is $-G\,dm/s$. A ring of that polar angle has mass $2\pi R^2\sigma\sin\theta\,d\theta$. Substitution gives
-$$
-\Phi(r)=-2\pi G R^2\sigma
-\int_0^\pi\frac{\sin\theta\,d\theta}{s}
-=-\frac{2\pi GR\sigma}{r}\int_{|R-r|}^{R+r} ds .
-$$
-The second step used $s\,ds=rR\sin\theta\,d\theta$. Outside, the length of the integration interval is $2R$, giving $\Phi=-GM/r$. Inside it is $2r$, giving $\Phi=-GM/R$. At the centre that value follows by continuity or directly since every mass element is at distance $R$. The potential is continuous at the surface. Its radial derivative jumps because the ideal thin shell places finite mass on a surface of zero thickness.
+> [!theorem] Theorem · Newton's shell theorem
+> For an inverse-square force, a thin uniform spherical shell produces zero force inside and the field of a central point mass outside.
 
 > [!intuition] A constant potential can carry information
 > A freely released test mass anywhere inside feels zero acceleration, yet moving it from the cavity to infinity requires work $GMm/R$. Figuring out whether an accelerometer responds or whether a distant reference can detect a potential difference requires deciding whether the observable uses a derivative or a difference.
 
-Now build an extended spherical body out of shells. Exterior shells add constants to the interior potential and disappear upon differentiation. Interior shells act like point masses at the centre. This proves the $M(<r)$ rule independently of using Gauss's law. It also states exactly where symmetry entered: at fixed $\theta$ each ring was uniformly weighted. An irregular shell generally produces an interior field.
+> [!proof]+ Proof · Newton's shell theorem
+>
+> **1. Sum potentials over rings of equal polar angle.**
+>
+> Stand inside a thin shell. Material on the near side pulls more strongly per kilogram, so why is the net force zero? Add *potentials* first. For a shell of radius $R$, total mass $M$ and uniform surface density $\sigma=M/(4\pi R^2)$, put the observation point on the polar axis at distance $r$ from the centre. A surface element at polar angle $\theta$ lies at distance $s=\sqrt{r^2+R^2-2rR\cos\theta}$. Its contribution to potential per unit test mass is $-G\,dm/s$. A ring of that polar angle has mass $2\pi R^2\sigma\sin\theta\,d\theta$. Substitution gives
+> $$
+> \Phi(r)=-2\pi G R^2\sigma
+> \int_0^\pi\frac{\sin\theta\,d\theta}{s}
+> =-\frac{2\pi GR\sigma}{r}\int_{|R-r|}^{R+r} ds .
+> $$
+>
+> **2. Compare the radial integrals inside and outside.**
+>
+> The second step used $s\,ds=rR\sin\theta\,d\theta$. Outside, the length of the integration interval is $2R$, giving $\Phi=-GM/r$. Inside it is $2r$, giving $\Phi=-GM/R$. At the centre that value follows by continuity or directly since every mass element is at distance $R$. The potential is continuous at the surface. Its radial derivative jumps because the ideal thin shell places finite mass on a surface of zero thickness.
+
+> [!derivation] Derivation
+> **1.** Now build an extended spherical body out of shells. Exterior shells add constants to the interior potential and disappear upon differentiation. Interior shells act like point masses at the centre.
+>
+> **2.** This proves the $M(<r)$ rule independently of using Gauss's law.
+>
+> **3.** It also states exactly where symmetry entered: at fixed $\theta$ each ring was uniformly weighted. An irregular shell generally produces an interior field.
 
 The inverse-square force, its superposition and the equality of inertial and passive gravitational mass are physical inputs to Newtonian gravity. This shell proof does not establish the equivalence principle experimentally. Strong-field relativistic gravity is outside the Newtonian approximation.
 
 ### Integrate inward to get the continuous potential
 
-Inside a uniform spherical body $\partial_r\Phi=GM r/R^3$. Integrate between $R$ and $r$ instead of inventing a separate zero of potential. Since $\Phi(R)=-GM/R$,
-$$
-\Phi(r)=-\frac{GM}{2R}\left(3-\frac{r^2}{R^2}\right),\qquad r\le R .
-$$
-The interior and exterior values and first derivatives agree at $R$. Their second derivatives need not, because the density jumps there in this model. The Poisson equation holds in each region. There is no surface delta because the first derivative is continuous.
+> [!derivation] Derivation
+> **1.** Inside a uniform spherical body $\partial_r\Phi=GM r/R^3$.
+>
+> **2.** Integrate between $R$ and $r$ instead of inventing a separate zero of potential.
+>
+> **3.** Since $\Phi(R)=-GM/R$,
+> $$
+> \Phi(r)=-\frac{GM}{2R}\left(3-\frac{r^2}{R^2}\right),\qquad r\le R .
+> $$
+> The interior and exterior values and first derivatives agree at $R$. Their second derivatives need not, because the density jumps there in this model.
+>
+> **4.** The Poisson equation holds in each region. There is no surface delta because the first derivative is continuous.
 
-> [!derivation] Check the local differential equation at the centre
-> In spherical symmetry $\nabla^2\Phi=r^{-2}\partial_r(r^2\partial_r\Phi)$. For the interior, $r^2\partial_r\Phi=GM r^3/R^3$, hence $\nabla^2\Phi=3GM/R^3=4\pi G\rho$. At $r=0$ the limit is finite. Outside, $r^2\partial_r\Phi=GM$ is constant and the Laplacian vanishes.
+> [!derivation] Derivation · Check the local differential equation at the centre
+> **1.** In spherical symmetry $\nabla^2\Phi=r^{-2}\partial_r(r^2\partial_r\Phi)$. For the interior, $r^2\partial_r\Phi=GM r^3/R^3$, hence $\nabla^2\Phi=3GM/R^3=4\pi G\rho$.
+>
+> **2.** At $r=0$ the limit is finite. Outside, $r^2\partial_r\Phi=GM$ is constant and the Laplacian vanishes.
 
 > [!example] Energy and local acceleration in the same model · 🔵 Extra beyond
 > Using $GM/R=gR$ for the adopted Earth model, the surface-to-centre potential difference in magnitude is $GM/(2R)=3.13\times10^7\,\mathrm{J\,kg^{-1}}$. The acceleration *at* the centre is zero. A potential difference integrates the field along a path, so these two facts are compatible.
@@ -106,16 +136,21 @@ The interior and exterior values and first derivatives agree at $R$. Their secon
 
 <span class="scope-extra-book">extra · book</span> *Schutz §8.4; Carroll §4; Avtar vector calculus*
 
-Take a nearby test particle at $\mathbf r+\boldsymbol\xi$. Taylor expand the field about the reference particle:
-$$
-\ddot\xi_i=g_i(\mathbf r+\boldsymbol\xi)-g_i(\mathbf r)
-=-\partial_i\partial_j\Phi(\mathbf r)\,\xi_j+O(|\boldsymbol\xi|^2).
-$$
-The matrix $\mathcal T_{ij}\equiv-\partial_i\partial_j\Phi$ is the Newtonian [[Tidal Tensor]]. Outside a spherical source
-$$
-\mathcal T_{ij}=\frac{GM}{r^3}(3n_i n_j-\delta_{ij}),\qquad \mathbf n=\hat{\mathbf r}.
-$$
-Apply it to $\mathbf n$ and to two perpendicular vectors. The radial eigenvalue is $2GM/r^3$, and both transverse eigenvalues are $-GM/r^3$. The trace is zero in vacuum even though each relative acceleration can be measurable. In general $\operatorname{tr}\mathcal T=-4\pi G\rho$. Inside a uniform sphere all three eigenvalues equal $-GM/R^3$.
+> [!derivation] Derivation
+> **1.** Take a nearby test particle at $\mathbf r+\boldsymbol\xi$. Taylor expand the field about the reference particle:
+> $$
+> \ddot\xi_i=g_i(\mathbf r+\boldsymbol\xi)-g_i(\mathbf r)
+> =-\partial_i\partial_j\Phi(\mathbf r)\,\xi_j+O(|\boldsymbol\xi|^2).
+> $$
+> The matrix $\mathcal T_{ij}\equiv-\partial_i\partial_j\Phi$ is the Newtonian [[Tidal Tensor]]. Outside a spherical source
+> $$
+> \mathcal T_{ij}=\frac{GM}{r^3}(3n_i n_j-\delta_{ij}),\qquad \mathbf n=\hat{\mathbf r}.
+> $$
+> Apply it to $\mathbf n$ and to two perpendicular vectors.
+>
+> **2.** The radial eigenvalue is $2GM/r^3$, and both transverse eigenvalues are $-GM/r^3$.
+>
+> **3.** The trace is zero in vacuum even though each relative acceleration can be measurable. In general $\operatorname{tr}\mathcal T=-4\pi G\rho$. Inside a uniform sphere all three eigenvalues equal $-GM/R^3$.
 
 ![[fig_gr01_tides.png|680]]
 *Arrows show relative acceleration in a frame falling with the centre of a small cloud outside a spherical body. Radial separations increase and transverse separations decrease.*
@@ -128,13 +163,24 @@ Apply it to $\mathbf n$ and to two perpendicular vectors. The radial eigenvalue 
 
 ### Derive the point-mass matrix and test its approximation
 
-Differentiate $\Phi=-GM/r$. First $\partial_i\Phi=GM x_i/r^3$. Now $\partial_j x_i=\delta_{ij}$ and $\partial_j(r^{-3})=-3x_j/r^5$, so $\partial_i\partial_j\Phi=(GM/r^3)(\delta_{ij}-3n_i n_j)$. Introduce a local axis along $\mathbf n$ and two perpendicular axes. In that basis $\mathcal T=(GM/r^3)\operatorname{diag}(2,-1,-1)$. An arbitrary offset decomposes into radial and transverse pieces, which are independently stretched or compressed to first order.
+> [!derivation] Derivation
+> Differentiate $\Phi=-GM/r$. First $\partial_i\Phi=GM x_i/r^3$. Now $\partial_j x_i=\delta_{ij}$ and $\partial_j(r^{-3})=-3x_j/r^5$, so $\partial_i\partial_j\Phi=(GM/r^3)(\delta_{ij}-3n_i n_j)$. Introduce a local axis along $\mathbf n$ and two perpendicular axes. In that basis $\mathcal T=(GM/r^3)\operatorname{diag}(2,-1,-1)$. An arbitrary offset decomposes into radial and transverse pieces, which are independently stretched or compressed to first order.
 
 > [!intuition] A tiny square changes shape before its area tells you much
 > Think of three small rods in mutually perpendicular directions. The radial rod stretches twice as fast, in its initial relative acceleration per length, as either tangential rod contracts. The trace therefore vanishes outside the source. Its zero value encodes the summed change, while the distorted shape exposes individual tidal eigenvalues.
 
-> [!derivation] Compare with an exact finite-baseline difference
-> For a radial offset $h$, let the positive direction point outward. The exact relative acceleration is $GM(1/r^2-1/(r+h)^2)$. Set $x=h/r$ and expand $(1+x)^{-2}=1-2x+3x^2+\cdots$. The relative acceleration is $(GM/r^2)(2h/r-3h^2/r^2+\cdots)$. The omitted term is small when $h/r\ll 1$. At $h=10$ m near Earth the first correction is about $2.4$ parts per million of the linear tidal term. At planetary scales, the linear approximation no longer tracks the exact field.
+> [!derivation] Derivation · Compare with an exact finite-baseline difference
+> **1.** For a radial offset $h$, let the positive direction point outward.
+>
+> **2.** The exact relative acceleration is $GM(1/r^2-1/(r+h)^2)$.
+>
+> **3.** Set $x=h/r$ and expand $(1+x)^{-2}=1-2x+3x^2+\cdots$. The relative acceleration is $(GM/r^2)(2h/r-3h^2/r^2+\cdots)$.
+>
+> **4.** The omitted term is small when $h/r\ll 1$.
+>
+> **5.** At $h=10$ m near Earth the first correction is about $2.4$ parts per million of the linear tidal term.
+>
+> **6.** At planetary scales, the linear approximation no longer tracks the exact field.
 
 ### Apply the result to a second physical setting
 
@@ -202,7 +248,7 @@ flowchart LR
 2. Two initially comoving masses have radial separation $10\,\mathrm m$ near Earth. Estimate the change after $2\,\mathrm s$ with the initial local tidal acceleration kept fixed.
 3. Find the tidal tensor for $\Phi=\Phi_0+\mathbf b\cdot\mathbf r$.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. The ratio is $-1/2$ because all eigenvalues share the factor $GM/r^3$.
 > 2. $\tfrac12(3.08\times10^{-5})(2)^2=6.16\times10^{-5}\,\mathrm m$, about $62\,\mu\mathrm m$.
 > 3. The Hessian is zero. The uniform field produces common acceleration and no Newtonian tides.
@@ -213,7 +259,7 @@ flowchart LR
 
 A freely falling lab releases three marker pairs at equal initial length $\ell_b$, with mutually perpendicular separation directions. Show what the sum of their fractional relative accelerations measures. Then compare two ideal measurements of the same sphere's source, one inside a constant-density region and one just outside.
 
-> [!derivation]- Worked solution
+> [!solution]- Worked solution
 > 1. Let each initial separation be $\boldsymbol\xi_a=\ell_b\mathbf e_a$ in an orthonormal frame. Its longitudinal relative acceleration per length is $e_a^i\mathcal T_{ij}e_a^j$. Summing uses $\sum_a e_a^i e_a^j=\delta^{ij}$, giving $\operatorname{tr}\mathcal T=-4\pi G\rho$ independently of the apparatus orientation.
 > 2. Inside a uniform sphere each eigenvalue is $-GM/R^3$. Taking the radius and surface gravity in the chapter gives $GM/R^3=g/R\simeq1.54\times10^{-6}\,\mathrm{s^{-2}}$. All baselines initially contract, and the summed reading is $-4.62\times10^{-6}\,\mathrm{s^{-2}}$. Just outside, one eigenvalue is $+3.08\times10^{-6}$ while the two perpendicular ones are $-1.54\times10^{-6}$ each. Their sum is zero, despite each individual separation changing.
 > 3. A single local reading cannot normally distinguish orientation from density. Three independent directions separate the trace from directional distortion. In the relativistic theory the tidal tensor contracts the Riemann tensor with a particular observer's tangent, and different stress sources enter curvature via the Einstein equation. The three-baseline experiment is a clear Newtonian precursor.

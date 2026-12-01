@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Well-Ordering Principle
 
-The principle stating that every non-empty subset of the natural numbers contains a unique least element.
+> [!result] Source note
+> The principle stating that every non-empty subset of the natural numbers contains a unique least element.
 
 $$\forall S \subseteq \mathbb{N}, (S \neq \emptyset \implies \exists m \in S \text{ such that } \forall s \in S, m \le s)$$
 

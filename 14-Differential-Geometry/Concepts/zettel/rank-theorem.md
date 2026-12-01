@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Rank Theorem
 
-A smooth map between manifolds of constant rank can be locally expressed in suitable coordinate charts as a standard linear projection followed by canonical inclusion.
+> [!theorem] Theorem
+> A smooth map between manifolds of constant rank can be locally expressed in suitable coordinate charts as a standard linear projection followed by canonical inclusion.
 
 ## Links
 

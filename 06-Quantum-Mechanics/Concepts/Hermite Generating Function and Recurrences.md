@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, extra/book, extra/beyond, src/book, src/own-not
 > [!syllabus] In the syllabus vs extra
 > 🟡 **extra · book:** the recursion and Rodrigues formula appear in Griffiths §2.3.2 ([[Griffiths - Introduction to quantum mechanics.pdf#page=56|PDF pp.56–59]]). · 🔵 **extra · beyond:** the generating-function derivations and the check.
 
+> [!definition] Definition
+> $e^{2\xi t-t^2}=\displaystyle\sum_{n=0}^\infty H_n(\xi)\frac{t^n}{n!}$. Equivalently $H_n=(-1)^ne^{\xi^2}\dfrac{\mathrm d^n}{\mathrm d\xi^n}e^{-\xi^2}$ (**Rodrigues**).
+
 > [!intuition] In one picture
 > One exponential, $e^{2\xi t-t^2}$, stores every Hermite polynomial as a Taylor coefficient, and every identity is a one-line derivative of it.
-
-> [!key] Definition
-> $e^{2\xi t-t^2}=\displaystyle\sum_{n=0}^\infty H_n(\xi)\frac{t^n}{n!}$. Equivalently $H_n=(-1)^ne^{\xi^2}\dfrac{\mathrm d^n}{\mathrm d\xi^n}e^{-\xi^2}$ (**Rodrigues**).
 
 ## What follows (all checked symbolically)
 - $\partial_\xi$: $H_n'=2nH_{n-1}$. $\ \partial_t$: $H_{n+1}=2\xi H_n-2nH_{n-1}$. Together $H_{n+1}=2\xi H_n-H_n'$ and $H_n''-2\xi H_n'+2nH_n=0$.

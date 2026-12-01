@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Uniqueness of Minimum in a Poset
 
-If a partially ordered set admits a minimum element, then this element is unique.
+> [!result] Source note
+> If a partially ordered set admits a minimum element, then this element is unique.
 
 ## Links
 - needs:: [[zettel/minimum-element-in-a-poset]] — The theorem establishes the uniqueness property specifically for minimum elements

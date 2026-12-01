@@ -15,11 +15,11 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[ilovepdf_merged-1.pdf#page=5|class notes 6 Aug]].
 
+> [!definition] Definition
+> For a finite sample space with equally likely outcomes, $P[A]=\dfrac{|A|}{|S|}$ = favourable / total.
+
 > [!intuition] In one picture
 > When every outcome is equally likely, probability is just a fraction of the list.
-
-> [!key] Definition
-> For a finite sample space with equally likely outcomes, $P[A]=\dfrac{|A|}{|S|}$ = favourable / total.
 
 ## Use and misuse
 It is a special case of the axioms ($P(\{i\})=1/N$) and turns probability into [[Counting Principles]]. It fails when outcomes are not equally likely (a biased die) or the space is infinite.

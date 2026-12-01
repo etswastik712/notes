@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, extra/beyond, src/own-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🔵 **extra · beyond** (the analysis side is in [[PA06 The Real Numbers and Sequences]] and [[PA07 Metric and Topological Spaces]]).
 
+> [!definition] Definition
+> A complex vector space with inner product $\langle\phi|\psi\rangle$ that is **complete** in the induced norm $\|\psi\|=\sqrt{\langle\psi|\psi\rangle}$. Wave mechanics: $L^2(\mathbb R)$, the functions with $\int|\psi|^2<\infty$. Number basis: $\ell^2$, sequences $(c_n)$ with $\sum|c_n|^2<\infty$. Two-level system: $\mathbb C^2$.
+
 > [!intuition] In one picture
 > The arena of quantum mechanics: a vector space with a dot product, in which Cauchy sequences always converge.
-
-> [!key] Definition
-> A complex vector space with inner product $\langle\phi|\psi\rangle$ that is **complete** in the induced norm $\|\psi\|=\sqrt{\langle\psi|\psi\rangle}$. Wave mechanics: $L^2(\mathbb R)$, the functions with $\int|\psi|^2<\infty$. Number basis: $\ell^2$, sequences $(c_n)$ with $\sum|c_n|^2<\infty$. Two-level system: $\mathbb C^2$.
 
 ## Why completeness matters
 Limits of sequences of states (e.g. a packet being squeezed, or partial sums $\sum_{n\le N}c_n|n\rangle$) must stay in the space for expansions to make sense. The inner product defines a norm and a **metric** $d(\phi,\psi)=\|\phi-\psi\|$, so Hilbert spaces are complete metric spaces (the subject of PA06–PA07).

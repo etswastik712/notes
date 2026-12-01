@@ -12,7 +12,7 @@ tags: [subject/qm, type/practice, taught, src/exam-paper, status/draft]
 
 [[Quantum Mechanics - Course Map|Course Map]] · [[Quantum Mechanics Quiz Prep]]
 
-> [!info] The papers (all **with the instructors' solutions**)
+> [!method] Problem and solution index · The papers (all **with the instructors' solutions**)
 > PH2113 *Introductory Quantum Physics*, August 2020, T. S. Mahesh and Sunil Mukhi; found on your Google Drive on 2026-11-21 and saved to `physics/quantum-mechanics/lecture-notes-slides/past-papers/`:
 > - **First-half quiz** (16 Oct 2020): [[Quiz1.pdf]] · solutions [[Quiz1_solutions.pdf]] — 16 questions in three parts.
 > - **Second-half Quiz-1** (30 Nov 2020): [[Quiz2.pdf]] · solutions [[Quiz2_solutions.pdf]] — 10 MCQs.

@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Submanifold Tangent Space via Slice Chart
 
-For a k-dimensional submanifold S of an n-dimensional manifold M, the inclusion map induces an injective differential di_p: T_p S -> T_p M. A tangent vector v in T_p M belongs to T_p S if and only if there is a smooth curve in S through p whose velocity is v, which can be verified in a slice chart.
+> [!result] Source note
+> For a k-dimensional submanifold S of an n-dimensional manifold M, the inclusion map induces an injective differential di_p: T_p S -> T_p M. A tangent vector v in T_p M belongs to T_p S if and only if there is a smooth curve in S through p whose velocity is v, which can be verified in a slice chart.
 
 $$d i_p : T_p S \to T_p M$$
 

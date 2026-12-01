@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the definition, the reasons for studying it, and the five types ([[05_01_Sep_2026_Predation.pdf#page=2|slide 2]])
 
+> [!definition] Definition
+> **Predation** is the process by which an organism eats all or part of another organism. Types: **herbivory** (animals eat plants, sometimes partially), **carnivory** (animal or plant eats animal), **parasitoidism** (eggs laid on or near a host that the offspring later kill), **parasitism** (lives on or in the host, depends on it, does not consume it), **cannibalism** (same species). Reasons to study it: economic, ecological, evolutionary.
+
 > [!intuition] In one picture
 > One organism's meal is another's death: the strongest and fastest-acting selective force on both parties.
-
-> [!key] Definition
-> **Predation** is the process by which an organism eats all or part of another organism. Types: **herbivory** (animals eat plants, sometimes partially), **carnivory** (animal or plant eats animal), **parasitoidism** (eggs laid on or near a host that the offspring later kill), **parasitism** (lives on or in the host, depends on it, does not consume it), **cannibalism** (same species). Reasons to study it: economic, ecological, evolutionary.
 
 ## Five kinds, one family of models
 The slide's types differ in *what happens to the victim*. **Carnivory** and **parasitoidism** kill (the parasitoid larvae eventually kill the host); **herbivory** and **parasitism** usually consume part without killing at once; **cannibalism** has predator and prey of one species, so it is also a form of density dependence ([[Density Dependence]]). Examples: moose browsing willow (herbivory), lynx taking hare, a pitcher plant digesting an insect (carnivory by a plant), a wasp laying eggs in a caterpillar (parasitoid), a tick on a deer (parasite), tadpoles eating smaller tadpoles (cannibalism).

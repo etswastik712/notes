@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Piecewise Linear Albedo Model
 
-A three-regime parameterization of planetary albedo as a function of surface temperature: a constant high-albedo frozen state, a linearly decreasing transition zone as ice retreats, and a constant low-albedo ice-free state.
+> [!result] Source note
+> A three-regime parameterization of planetary albedo as a function of surface temperature: a constant high-albedo frozen state, a linearly decreasing transition zone as ice retreats, and a constant low-albedo ice-free state.
 
 ## Links
 - used-in:: [[zettel/multiple-climate-equilibria-in-energy-balance-models]] — The non-linearity of this temperature-dependent albedo function causes the net shortwave absorption curve to intersect the longwave emission curve at three separate equilibrium points

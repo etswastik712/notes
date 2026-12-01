@@ -79,6 +79,17 @@ $H$ is a state function because $U$, $P$ and $V$ are ([[State Function]], [[Enth
 
 For solids and liquids $P\Delta V$ is tiny ($1\ \mathrm{cm^3}$ at 1 bar is $0.1$ J), so $\Delta H\approx\Delta U$; for gases $P\Delta V=\Delta n_gRT$ (§2) is of the order of kilojoules per mole.
 
+> [!example] Worked example · Why constant-pressure heat measures enthalpy
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> Take a closed system with negligible bulk kinetic and potential energy changes, only pressure–volume work, and a constant external pressure equal to its initial and final pressure.
+>
+> **1.** In the convention of work done by the system, $\Delta U=Q-p\Delta V$. Rearranging gives $Q=\Delta U+p\Delta V$.
+>
+> **2.** Since $H=U+pV$ and the endpoint pressures agree, $\Delta H=\Delta U+p\Delta V=Q_p$. This reasoning need not assign an equilibrium pressure to every intermediate state.
+>
+> **3.** An additional electrical work input changes the first line. At constant pressure alone a calorimeter cannot then identify all of $\Delta H$ as heat.
+
 ## 2. Reaction enthalpy and reaction internal energy
 
 ### 2.1 Definitions
@@ -151,9 +162,10 @@ If $\Delta_rC_p$ is constant, $\Delta_rH(T_2)=\Delta_rH(T_1)+\Delta_rC_p(T_2-T_1
 > [!intuition] The thermometer belongs to the surroundings of the reaction
 > In an insulated calorimeter the water warms because the reaction loses energy. Keep the two signs separate before calculating a molar enthalpy.
 
-A **calorimeter** is a vessel that isolates (as well as possible) a reaction from its surroundings and measures the temperature change of the vessel and its contents. If the heat released by the reaction, $q_{\rm released}$, goes entirely into a body of **heat capacity** $C$ (the calorimeter plus its contents) that rises by $\Delta T$, then
-$$q_{\rm released}=C\,\Delta T,\qquad\Delta_{\rm rxn}=-\frac{q_{\rm released}}{n}\ \ (\text{per mole of the reactant that sets the extent}).$$
-$C$ is found by **calibration**: burn a standard (benzoic acid) or dissipate a known electrical energy $IVt$.
+> [!definition] Definition
+> A **calorimeter** is a vessel that isolates (as well as possible) a reaction from its surroundings and measures the temperature change of the vessel and its contents. If the heat released by the reaction, $q_{\rm released}$, goes entirely into a body of **heat capacity** $C$ (the calorimeter plus its contents) that rises by $\Delta T$, then
+> $$q_{\rm released}=C\,\Delta T,\qquad\Delta_{\rm rxn}=-\frac{q_{\rm released}}{n}\ \ (\text{per mole of the reactant that sets the extent}).$$
+> $C$ is found by **calibration**: burn a standard (benzoic acid) or dissipate a known electrical energy $IVt$.
 
 ### 5.1 Constant volume: the bomb calorimeter #quiz/th-tut2
 A strong sealed steel "bomb" holds the sample in excess O$_2$; $V$ is constant, no $PV$ work is done, and the first law gives $q_V=\Delta U$. Therefore the bomb measures the **internal energy** of combustion; the enthalpy follows from §2.2.
@@ -248,7 +260,7 @@ No calorimeter is perfectly adiabatic. The standard cure (Fig. TH7.1C) is to rec
 12. **Kirchhoff over a large range.** Estimate $\Delta_rH$ of the water-gas reaction at 1000 K with constant $\Delta C_p$. Why should the answer be treated with caution?
 13. **When does $\Delta H=Q$ fail?** A gas at high pressure is released from a cylinder against a constant external pressure $P_{\rm ext}$ and ends at a pressure different from $P_{\rm ext}$. Is $\Delta H=Q$? State exactly which condition of §1 is needed.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $P\Delta V=(2.0\times10^5\ \mathrm{Pa})(5.0\times10^{-3}\ \mathrm{m^3})=1.00$ kJ; $\Delta H=2.50+1.00=3.50$ kJ.
 > 2. $\Delta H(350)=-120\,000+25\times52=-118\,700$ J mol$^{-1}=-118.7$ kJ mol$^{-1}$.
 > 3. $-155=2526+x+2(-381)\Rightarrow x=-155-2526+762=-1919$ kJ mol$^{-1}$.

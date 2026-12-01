@@ -14,7 +14,7 @@ tags: [subject/chemistry, type/practice, taught, extra/beyond, src/exam-paper, s
 
 <span class="scope-taught">taught · past quiz of this course</span> <span class="scope-extra-beyond">extra · beyond (checks mine)</span>
 
-> [!info] The paper
+> [!method] How to use the checked answer key · The paper
 > [[CH2113 Quiz2_MCQ_15Oct2020_Key.pdf]] (5 pp., found on your Google Drive on 2026-11-21; `chemistry/inorganic-chemistry/lecture-notes-slides/past-papers/`). An MCQ **key** from the 2020 run: answers marked with filled radio buttons or written below. Question 2's text is missing (only "Answer: (a)" remains) and the last question is numbered 15 again. Four questions have no marked answer. I checked every marked answer; **three are wrong** (flagged).
 
 | Q | topic | key | check |

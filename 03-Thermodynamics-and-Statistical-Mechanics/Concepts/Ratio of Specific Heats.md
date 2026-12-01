@@ -19,11 +19,11 @@ tags: [subject/thermo, type/concept, taught, extra/beyond, src/lecture-notes, st
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** adiabat exponent in [[1a131e225246d9749a298f49675c5fe5_MIT8_333F13_Lec2.pdf#page=2|MIT L2 eq. I.19]]. · 🔵 **extra · beyond:** the degrees-of-freedom values.
 
+> [!definition] Definition
+> $\gamma=C_P/C_V=1+2/f$ for an ideal gas with $f$ active quadratic degrees of freedom: $5/3$ (monatomic), $7/5$ (diatomic, air), $4/3$ (non-linear polyatomic).
+
 > [!intuition] In one picture
 > Bigger molecules have more ways to store energy, so heating them at constant volume wastes more, and $\gamma$ falls.
-
-> [!key] Definition
-> $\gamma=C_P/C_V=1+2/f$ for an ideal gas with $f$ active quadratic degrees of freedom: $5/3$ (monatomic), $7/5$ (diatomic, air), $4/3$ (non-linear polyatomic).
 
 ## Uses
 Adiabat $PV^\gamma=$ const; sound speed $\sqrt{\gamma RT/M}$; $T^\gamma P^{1-\gamma}$ const; Rüchhardt period. Also $\gamma=\kappa_T/\kappa_S$.

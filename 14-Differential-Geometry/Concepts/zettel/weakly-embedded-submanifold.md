@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Weakly Embedded Submanifold
 
-An immersed submanifold S of M such that for every smooth map from a manifold N into M whose image lies in S, the restricted map into S is smooth.
+> [!result] Source note
+> An immersed submanifold S of M such that for every smooth map from a manifold N into M whose image lies in S, the restricted map into S is smooth.
 
 ## Links
 

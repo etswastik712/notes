@@ -14,11 +14,11 @@ tags: [subject/climate, type/concept, taught, extra/book, extra/beyond, src/argh
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** N₂/O₂ vs asymmetric greenhouse molecules, transitions between energy levels (Argha L5 sl. 57–59) · 🟡 **extra book:** $E=E_o+E_v+E_r$, line broadening (W&H §4.4.3) · 🔵 **extra:** mode table, dipole rule, symmetry, attribution shares
 
+> [!result] Result · Rule
+> A photon is absorbed only if $h\nu=\Delta E$ between two allowed molecular states **and** the transition changes the dipole moment ($\partial\mu/\partial Q\ne0$ for vibrations; a permanent dipole for pure rotation).
+
 > [!intuition] In one picture
 > To absorb light a molecule needs a resonant 'note' and a 'handle': a vibration or rotation that makes its electric dipole oscillate so the light wave can grab it. Symmetric N₂ and O₂ have no handle; bent H₂O and the bending or asymmetric-stretching CO₂ do.
-
-> [!key] Rule
-> A photon is absorbed only if $h\nu=\Delta E$ between two allowed molecular states **and** the transition changes the dipole moment ($\partial\mu/\partial Q\ne0$ for vibrations; a permanent dipole for pure rotation).
 
 | gas | main infrared bands (µm) | notes |
 |---|---|---|

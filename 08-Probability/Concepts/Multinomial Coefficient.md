@@ -15,11 +15,11 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[ilovepdf_merged-1.pdf#page=2|class notes 5–6 Aug]].
 
+> [!definition] Definition
+> $\dbinom n{m_1,\dots,m_r}=\dfrac{n!}{m_1!\cdots m_r!}$ with $\sum m_i=n$; the **multinomial theorem** is $(x_1+\dots+x_r)^n=\sum\binom n{m_1,\dots,m_r}x_1^{m_1}\cdots x_r^{m_r}$.
+
 > [!intuition] In one picture
 > The number of ways to split $n$ different things into labelled groups of prescribed sizes.
-
-> [!key] Definition
-> $\dbinom n{m_1,\dots,m_r}=\dfrac{n!}{m_1!\cdots m_r!}$ with $\sum m_i=n$; the **multinomial theorem** is $(x_1+\dots+x_r)^n=\sum\binom n{m_1,\dots,m_r}x_1^{m_1}\cdots x_r^{m_r}$.
 
 ## Why
 Choose which $m_1$ items go in group 1 ($\binom n{m_1}$), then which $m_2$ of the rest, and so on: $\binom n{m_1}\binom{n-m_1}{m_2}\cdots=\frac{n!}{m_1!\cdots m_r!}$. It also counts the arrangements of a word with repeated letters.

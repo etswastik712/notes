@@ -11,7 +11,7 @@ tags: [subject/thermo, type/concept, extra/book, src/book, status/draft]
 
 <span class="scope-extra-book">extra · book</span>
 
-> [!key] Definitions
+> [!definition] Definitions
 > An **adiabatic** process exchanges no heat with the surroundings, $\mathrm dq=0$. For an ideal gas this gives Poisson's relations
 > $$pV^{\gamma}=\text{const},\qquad Tp^{-\kappa}=\text{const},\qquad\kappa=\frac{R}{c_p}=\frac{\gamma-1}{\gamma}=0.286 .$$
 > The **potential temperature** is the temperature a parcel would have if brought adiabatically to $p_0=1000$ hPa:

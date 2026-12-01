@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Conditional Probability Measure
 
-For a fixed event F with positive probability, the map A to P[A given F] is itself a probability function on the sample space, so it satisfies the three axioms.
+> [!result] Source note
+> For a fixed event F with positive probability, the map A to P[A given F] is itself a probability function on the sample space, so it satisfies the three axioms.
 
 $$P[A \mid F] = \frac{P[A \cap F]}{P[F]}$$
 

@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Rubbly Tabular Flow
 
-A thick basaltic sheet flow comprising a compound core of flattened, bun-shaped lobes with internal columnar joints, overlain by a vesicular crust with flow-top breccia.
+> [!result] Source note
+> A thick basaltic sheet flow comprising a compound core of flattened, bun-shaped lobes with internal columnar joints, overlain by a vesicular crust with flow-top breccia.
 
 ## Links
 - needs:: [[zettel/lava-lobe]] — Internal core architecture consists of stacked, pinch-and-swell bun-shaped lobes with chilled margins

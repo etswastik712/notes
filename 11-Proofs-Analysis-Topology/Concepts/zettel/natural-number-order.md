@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Natural Number Order
 
-A relation defined such that a is strictly less than b if b equals a plus some natural number, and less than or equal if either strictly less or equal.
+> [!result] Source note
+> A relation defined such that a is strictly less than b if b equals a plus some natural number, and less than or equal if either strictly less or equal.
 
 $$a < b \iff \exists x \in \mathbb{N} \ (b = a + x)$$
 

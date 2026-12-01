@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Straight Flush
 
-A 5-card hand dealt from a standard deck consisting of five consecutive cards belonging to the same suit, where card order is immaterial.
+> [!result] Source note
+> A 5-card hand dealt from a standard deck consisting of five consecutive cards belonging to the same suit, where card order is immaterial.
 
 ## Links
 - special-case-of:: [[zettel/event]] — A straight flush is a specific event subset of 5-card hands drawn from a standard deck

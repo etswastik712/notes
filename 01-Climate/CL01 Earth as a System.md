@@ -117,14 +117,15 @@ flowchart LR
 
 [[climate_intro_L1_L6.pdf#page=10|Slide 10]] states the central idea: **Newtonian physics is an algorithm to predict the future** from *observations + a model*, where the **model is a mathematical representation of conservation principles** (mass, momentum, energy, …). The example is a **cricket ball** launched at time $t_0$.
 
-**Attempt 1: Taylor series.** The future position is determined by all derivatives at $t_0$:
-$$\bar x(t)=\bar x(t_0)+\frac{\mathrm d\bar x}{\mathrm dt}\Big|_{t_0}(t-t_0)+\frac{\mathrm d^2\bar x}{\mathrm dt^2}\Big|_{t_0}\frac{(t-t_0)^2}{2}+\frac{\mathrm d^3\bar x}{\mathrm dt^3}\Big|_{t_0}\frac{(t-t_0)^3}{6}+\cdots$$
-Taken literally this needs an *infinite* list of numbers: "prediction impossible 🤔".
-
-**Attempt 2: Newton's second law** [[climate_intro_L1_L6.pdf#page=11|(slide 11)]]:
-$$m\frac{\partial^2\bar x}{\partial t^2}=\bar F(\bar x,t).$$
-The second derivative is *known* from the force, so all the higher derivatives follow from the force law, and the whole infinite series collapses to **two initial conditions** (position and velocity) **plus a force law**. The solution is built by integrating twice,
-$$\bar x(t)=\bar x(t_0)+\bar v(t_0)(t-t_0)+\frac1m\int_{t_0}^{t}\!\!\int_{t_0}^{t'}\bar F\big(\bar x(t''),t''\big)\,\mathrm dt''\,\mathrm dt'.$$
+> [!derivation] Derivation · The Newtonian recipe for prediction
+> **1.** **Attempt 1: Taylor series.** The future position is determined by all derivatives at $t_0$:
+> $$\bar x(t)=\bar x(t_0)+\frac{\mathrm d\bar x}{\mathrm dt}\Big|_{t_0}(t-t_0)+\frac{\mathrm d^2\bar x}{\mathrm dt^2}\Big|_{t_0}\frac{(t-t_0)^2}{2}+\frac{\mathrm d^3\bar x}{\mathrm dt^3}\Big|_{t_0}\frac{(t-t_0)^3}{6}+\cdots$$
+> Taken literally this needs an *infinite* list of numbers: "prediction impossible 🤔".
+>
+> **2.** **Attempt 2: Newton's second law** [[climate_intro_L1_L6.pdf#page=11|(slide 11)]]:
+> $$m\frac{\partial^2\bar x}{\partial t^2}=\bar F(\bar x,t).$$
+> The second derivative is *known* from the force, so all the higher derivatives follow from the force law, and the whole infinite series collapses to **two initial conditions** (position and velocity) **plus a force law**. The solution is built by integrating twice,
+> $$\bar x(t)=\bar x(t_0)+\bar v(t_0)(t-t_0)+\frac1m\int_{t_0}^{t}\!\!\int_{t_0}^{t'}\bar F\big(\bar x(t''),t''\big)\,\mathrm dt''\,\mathrm dt'.$$
 
 > [!intuition] The law is a compression algorithm
 > The ball's future is a list of infinitely many Taylor coefficients, yet two numbers and one rule regenerate all of them. That is what a *physical law* is: a short rule that decompresses into the entire future. A model of the atmosphere is the same idea with more numbers: instead of one ball, billions of tiny air parcels, each obeying the same laws.
@@ -187,8 +188,10 @@ These are the basics from the shared Suhas pre-midsem document. (The document al
 > [!intuition] Pizza dough
 > Spin a ball of pizza dough: it flattens into a disc. Contracting rotating material does the same, for the same reason: spinning resists squeezing sideways but not along the axis. And the mechanism is exactly angular-momentum conservation, which returns in [[CL11 Mean Meridional Circulation and Angular Momentum]].
 
-> [!derivation]- Why a rotating cloud ends up flat (a two-line argument)
-> A mass element at distance $R$ from the rotation axis has angular momentum $L=mR^{2}\omega$, conserved. In the plane perpendicular to the axis gravity ($GM/R^{2}$) competes with the centrifugal acceleration $\omega^{2}R=L^{2}/(m^{2}R^{3})$, which grows steeply as $R$ shrinks, so contraction stops at the radius where the two balance. **Along the axis there is no centrifugal term**, so gravity keeps pulling and the cloud collapses without limit in that direction. The end state: a thin disc in which orbits are circular, $\omega^{2}=GM/R^{3}$ (Kepler's third law).
+> [!derivation]- Derivation · Why a rotating cloud ends up flat (a two-line argument)
+> **1.** A mass element at distance $R$ from the rotation axis has angular momentum $L=mR^{2}\omega$, conserved. In the plane perpendicular to the axis gravity ($GM/R^{2}$) competes with the centrifugal acceleration $\omega^{2}R=L^{2}/(m^{2}R^{3})$, which grows steeply as $R$ shrinks, so contraction stops at the radius where the two balance. **Along the axis there is no centrifugal term**, so gravity keeps pulling and the cloud collapses without limit in that direction.
+>
+> **2.** The end state: a thin disc in which orbits are circular, $\omega^{2}=GM/R^{3}$ (Kepler's third law).
 
 **Round.** The collisions delivered a lot of energy: planets were hot molten blobs. A liquid blob in space takes the **lowest potential-energy shape**, a sphere. A spinning planet ends up slightly **ellipsoidal** (oblate): the centrifugal force makes the equator bulge, see [[Centrifugal Force and Effective Gravity]] and [[CL12 Rotating Frames and the Coriolis Force]]. (Rocky bodies larger than a few hundred kilometres are round because their gravity exceeds the strength of rock `[verify]`.)
 
@@ -256,7 +259,7 @@ Distance from the Sun is *not* the cause. The Earth is closest to the Sun in ear
 7. **Weather vs climate.** In the Lorenz example the two runs differ by $10^{-8}$ initially and by $1$ after 29 time units. By what factor does the error grow? With a growth rate of 0.72 per unit time, how long for a $10^{-3}$ error to reach 1? What does it say about the benefit of 10× better initial data?
 8. **Conceptual.** Give one example each of a *fast*, *slow* and *very slow* component of the Earth system, with a time scale, and say which of them can be treated as constant during a thunderstorm.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $\tau=1.3\times10^{4}/5\times10^{5}=0.026$ yr $=9.5$ days.
 > 2. $z(t)=20t-4.9t^{2}$; all derivatives beyond the second vanish (constant acceleration). $z=0$ at $t=2v_0/g=4.08$ s.
 > 3. Sun from Earth: $2R_\odot/d=9.3\times10^{-3}$ rad $=0.53^{\circ}$. Earth from Sun: $2a/d=2\times6.371\times10^{6}/1.496\times10^{11}=8.5\times10^{-5}$ rad $=17.6''$. Rays from the Sun's two edges differ by 0.53° across the whole Earth: effectively parallel; the second number says the Earth is a tiny target, which is why only a fraction $\pi a^{2}$ of the Sun's output is intercepted.

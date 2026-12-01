@@ -15,11 +15,11 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[ilovepdf_merged-1.pdf#page=25|class notes 2 Sep]].
 
+> [!definition] Definition
+> $E[X_1+X_2]=E[X_1]+E[X_2]$ for any random variables on the same space; $E[\sum a_iX_i+b]=\sum a_iE[X_i]+b$.
+
 > [!intuition] In one picture
 > The mean of a sum is the sum of the means, whether or not the pieces are related.
-
-> [!key] Definition
-> $E[X_1+X_2]=E[X_1]+E[X_2]$ for any random variables on the same space; $E[\sum a_iX_i+b]=\sum a_iE[X_i]+b$.
 
 ## Proof (discrete)
 $E[X_1+X_2]=\sum_i\sum_j(a_i+b_j)p(a_i,b_j)=\sum_ia_iP[X_1=a_i]+\sum_jb_jP[X_2=b_j]$ by summing the joint pmf along each axis.

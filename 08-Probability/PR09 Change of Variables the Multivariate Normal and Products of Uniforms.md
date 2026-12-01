@@ -82,7 +82,8 @@ A random vector $X=(X_1,\dots,X_n):S\to\mathbb R^n$ has, "naively speaking", $P(
 $$P(y\le Y\le y+\delta y)=P\big(X\in g^{-1}[y,y+\delta y]\big)=\int_{g^{-1}[y,y+\delta y]}f_X(x)\,\mathrm dx\approx f_X(g^{-1}(y))\Big|\frac{\mathrm d g^{-1}}{\mathrm dy}\Big|\,\delta y,$$
 so
 $$\boxed{f_Y(y)=f_X\big(g^{-1}(y)\big)\Big|\frac{\mathrm d}{\mathrm dy}g^{-1}(y)\Big|=\frac{f_X(g^{-1}(y))}{|g'(g^{-1}(y))|}.}$$
-The **absolute value** is there because the length of the preimage interval is $|\mathrm dg^{-1}/\mathrm dy|\,\delta y$ whether $g$ is increasing or decreasing.
+> [!definition] Definition
+> The **absolute value** is there because the length of the preimage interval is $|\mathrm dg^{-1}/\mathrm dy|\,\delta y$ whether $g$ is increasing or decreasing.
 
 **$n$ variables.** For $\vec Y=\vec g(\vec X)$, $\vec g:\mathbb R^n\to\mathbb R^n$ invertible,
 $$f_{\vec Y}(\vec y)=f_{\vec X}\big(\vec g^{-1}(\vec y)\big)\,\Big|\det\frac{\partial\vec g^{-1}}{\partial\vec y}(\vec y)\Big|=f_{\vec X}\big(\vec g^{-1}(\vec y)\big)\,\Big|\det\frac{\partial\vec g}{\partial\vec x}\Big|^{-1}_{\vec x=\vec g^{-1}(\vec y)}.$$
@@ -106,7 +107,7 @@ $$f_{\vec Y}(\vec y)=f_{\vec X}\big(\vec g^{-1}(\vec y)\big)\,\Big|\det\frac{\pa
 $$f_X(x)=\frac{\exp\!\big(-\tfrac12(x-\mu)^{\mathsf T}\Sigma^{-1}(x-\mu)\big)}{(\sqrt{2\pi})^n\sqrt{\det\Sigma}}.$$
 Let $Y=OX$ with $O$ an $n\times n$ matrix, $O^{-1}=O^{\mathsf T}$, and $O\Sigma O^{\mathsf T}=\operatorname{diag}(\lambda_1,\dots,\lambda_n)$ (such an $O$ exists by the spectral theorem for real symmetric matrices; the sheet writes the diagonal entries as $\sigma_1^2,\dots,\sigma_n^2$ and I write $\lambda_i$, see the flag below). **Show** $Y_i\sim N(\mu_i',\lambda_i)$ with $\mu'=O\mu$ and $Y_1,\dots,Y_n$ **independent**.
 
-> [!derivation] Proof (three facts)
+> [!proof] Proof (three facts)
 > 1. **Jacobian.** $x=O^{\mathsf T}y$, so $\partial x/\partial y=O^{\mathsf T}$ and $|\det O^{\mathsf T}|=1$ (an orthogonal matrix has $\det=\pm1$). By §2, $f_Y(y)=f_X(O^{\mathsf T}y)$: no rescaling.
 > 2. **The exponent.** $O^{\mathsf T}y-\mu=O^{\mathsf T}(y-O\mu)=O^{\mathsf T}(y-\mu')$ (using $OO^{\mathsf T}=I$), so
 > $$(O^{\mathsf T}y-\mu)^{\mathsf T}\Sigma^{-1}(O^{\mathsf T}y-\mu)=(y-\mu')^{\mathsf T}\,O\Sigma^{-1}O^{\mathsf T}\,(y-\mu'),\qquad O\Sigma^{-1}O^{\mathsf T}=(O\Sigma O^{\mathsf T})^{-1}=\operatorname{diag}(1/\lambda_i),$$
@@ -151,14 +152,18 @@ $n=1$ is the uniform density; $n=2$ is $-\ln u$. The density piles up at $0$ (pa
 
 **The problem.** $g:\mathbb R\to\mathbb R$ with $g''(t)>0$. **Show** the tangent line to the graph of $g$ lies below the graph ("this fact was used in the proof of Jensen's inequality $E(g(X))\ge g(E(X))$").
 
-> [!key] Lemma
+> [!theorem] Lemma
 > If $g''>0$ then for every $a$ and every $x\ne a$: $\ g(x)>g(a)+g'(a)(x-a)$.
-> *Proof.* Put $h(x)=g(x)-g(a)-g'(a)(x-a)$. Then $h(a)=0$ and $h'(x)=g'(x)-g'(a)$. Since $g''>0$, $g'$ is **strictly increasing**, so $h'<0$ for $x<a$ and $h'>0$ for $x>a$: $h$ decreases to $a$ and increases after it, so $a$ is the strict global minimum and $h(x)>h(a)=0$ for $x\ne a$. $\square$
+
+> [!proof] Proof · Lemma
+> Put $h(x)=g(x)-g(a)-g'(a)(x-a)$. Then $h(a)=0$ and $h'(x)=g'(x)-g'(a)$. Since $g''>0$, $g'$ is **strictly increasing**, so $h'<0$ for $x<a$ and $h'>0$ for $x>a$: $h$ decreases to $a$ and increases after it, so $a$ is the strict global minimum and $h(x)>h(a)=0$ for $x\ne a$. $\square$
 > (*Alternative:* Taylor with Lagrange remainder, $g(x)=g(a)+g'(a)(x-a)+\tfrac12g''(\xi)(x-a)^2$ for some $\xi$ between $a$ and $x$; the last term is $>0$.)
 
-> [!key] Jensen's inequality 🔵
+> [!proposition] Jensen's inequality 🔵
 > If $g''>0$ (or just $g$ convex on an interval containing the values of $X$) and $E|X|$, $E|g(X)|<\infty$, then $\ E[g(X)]\ge g(E[X])$, with equality iff $X$ is constant (almost surely) when $g''>0$.
-> *Proof.* Take $a=\mu=E[X]$ in the lemma and plug in the random variable: $g(X)\ge g(\mu)+g'(\mu)(X-\mu)$. Take expectations: $E[g(X)]\ge g(\mu)+g'(\mu)\,E[X-\mu]=g(\mu)$. Strictness: the inequality is strict wherever $X\ne\mu$. $\square$
+
+> [!proof] Proof · Jensen's inequality 🔵
+> Take $a=\mu=E[X]$ in the lemma and plug in the random variable: $g(X)\ge g(\mu)+g'(\mu)(X-\mu)$. Take expectations: $E[g(X)]\ge g(\mu)+g'(\mu)\,E[X-\mu]=g(\mu)$. Strictness: the inequality is strict wherever $X\ne\mu$. $\square$
 > **Quantitative form.** If $g''\ge m>0$ then $E[g(X)]-g(E[X])\ge\frac m2\operatorname{Var}X$ (use $\frac12g''(\xi)\ge\frac m2$ in the Taylor remainder). Example: $g=e^x$, $X\sim U(0,1)$, $m=1$: bound $\frac1{24}=0.04167$, actual gap $(e-1)-e^{1/2}=0.06956$ (simulation $0.06954$).
 
 *Numbers (`pr09_numbers.py`).* On $[-6,6]$ the gap $g(x)-\text{tangent}(x)$ has minimum exactly $0$ at $x=a$ for $e^x$ ($a=0$), $x^4$ ($a=1$), $x^2$ ($a=-2$). $X\sim N(0,1)$, $g=e^x$: $E\,e^X=e^{1/2}=1.6487\ge e^0=1$ (simulation $1.64798$). $g=1/x$ on $(1,3)$ (convex there), $X\sim U(1,3)$: $E[1/X]=\frac{\ln3}2=0.5493\ge\frac1{E X}=0.5$.
@@ -206,7 +211,7 @@ $n=1$ is the uniform density; $n=2$ is $-\ln u$. The density piles up at $0$ (pa
 10. **Jensen.** $X\in\{1,3\}$ with probability $\frac12$ each: check $E[X^2]\ge(EX)^2$ and $E[1/X]\ge1/E[X]$. Why does the second inequality need $g=1/x$ convex on $(0,\infty)$ rather than $g''>0$ on $\mathbb R$?
 11. **A tangent line.** Show $e^x\ge ex$ for all real $x$ with equality only at $x=1$, and deduce $\ln x\le x/e$ for $x>0$.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $f_{X_1}(x)=\frac{2\sqrt{4-x^2}}{4\pi}=\frac{\sqrt{4-x^2}}{2\pi}$, $|x|\le2$. $P(|X_1|<1)=\frac{\sqrt3}{2\pi}+\frac13=0.6090$. Conditional on $X_1=1$: uniform on $|y|\le\sqrt3=1.732$, density $\frac1{2\sqrt3}=0.2887$.
 > 2. $P(X_1<X_2)=\frac{\lambda_1}{\lambda_1+\lambda_2}=\frac25=0.4$ (§1). For Poisson variables it is $\sum_kP(X_1=k)P(X_2>k)=0.5853$: the integrals become sums and the answer is *not* $\frac25$ ($P(X_1=X_2)=0.1677$ no longer vanishes).
 > 3. $x=y^2$, $\mathrm dx/\mathrm dy=2y$: $f_Y(y)=2ye^{-y^2}$, $y>0$ (a Weibull). $E[Y]=\int_0^\infty2y^2e^{-y^2}\mathrm dy=\frac{\sqrt\pi}2=0.8862$; $P(Y>1)=P(X>1)=e^{-1}=0.3679$.

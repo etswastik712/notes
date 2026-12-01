@@ -50,7 +50,7 @@ A&A (p.454) take the problem apart into compartments: **(i) entrainment**, when 
 ### 2.1 The torque balance
 A grain of diameter $D$ sits in a pocket between grains below. It escapes by **rotating about its downstream contact point**, not by being lifted vertically (A&A p.455; lift is an order of magnitude smaller than drag in the classical treatment). Let the pocket angle be $\alpha$.
 
-> [!derivation] 🟡 Extra · book: the critical shear stress
+> [!derivation] Derivation · 🟡 Extra · book: the critical shear stress
 > *Resisting torque*: the submerged weight $F_g=\frac\pi6D^3(\rho_p-\rho_f)g$ times its lever arm $R_g=\frac D2\cos\alpha$. *Driving torque*: the drag $F_d=\tfrac12\rho_fC_d\,\bar U_b^2\,\big(\beta\tfrac\pi4D^2\big)$ on the exposed fraction $\beta$ of the grain's cross-section, times $R_d=\frac D2\sin\alpha$. Setting them equal at the point of escape,
 >
 > $$\bar U_b^2=\frac43\cot\alpha\,\frac{(\rho_p-\rho_f)}{\rho_f}\,\frac{gD}{C_d\beta}.$$
@@ -134,12 +134,16 @@ With no forces except weight (the cannon-ball problem, A&A pp.462–463) a grain
 In air the impact is violent: the grain **rebounds at about half its impact speed** and **ejects several grains at about a tenth of its impact speed** (the *granular splash*; Haff and Anderson 1993, A&A figure 14.10); most of the energy is lost to frictional rearrangement of grains. A chain reaction results: more grains aloft means more impacts and more grains splashed up. Why doesn't the whole world saltate? Because each grain **takes momentum out of the wind**, lowering the near-bed wind speed (wind-tunnel profiles, A&A figure 14.11), which reduces grain acceleration, impact speed and splash. This **negative feedback balances the positive splash feedback** and sets a steady flux. Full simulations of entrainment, trajectories, splash and wind feedback (Anderson and Haff 1988) reproduce the *threshold*, the *hysteresis*, the *nonlinear* flux law, the profiles of concentration and flux, and the **adjustment time of 1–2 s** (the saltation cloud needs several metres of fetch to reach its carrying capacity).
 
 ### 4.3 The mass-flux law: $q\propto u_*^{3}$
-> [!derivation] 🟡 Extra · book: why the flux is cubic in the shear velocity
-> The mass flux is $q=m\,N\,L$ with $m$ the grain mass, $N$ the number in motion per unit bed area and $L$ the hop length (A&A p.465). Launch speeds scale with $u_*$ (both components), so the hop time scales as $2w_0/g\propto u_*$ and the hop length $L=\text{(horizontal speed)}\times\text{(time)}\propto u_*^{2}$. The number launched per unit area, set by the splash balance, scales as $N\propto u_*$. Hence
+> [!derivation] Derivation · 🟡 Extra · book: why the flux is cubic in the shear velocity
+> **1.** The mass flux is $q=m\,N\,L$ with $m$ the grain mass, $N$ the number in motion per unit bed area and $L$ the hop length (A&A p.465). Launch speeds scale with $u_*$ (both components), so the hop time scales as $2w_0/g\propto u_*$ and the hop length $L=\text{(horizontal speed)}\times\text{(time)}\propto u_*^{2}$.
 >
-> $$q\propto u_*\cdot u_*^{2}=u_*^{3}.$$
+> **2.** The number launched per unit area, set by the splash balance, scales as $N\propto u_*$.
 >
-> Doubling the shear velocity multiplies the flux by 8. With the threshold, the standard laws are **Bagnold's** $q=C_B\sqrt{D/D_0}\,(\rho_a/g)\,u_*^{3}$ ($D_0=0.25$ mm; $C_B\approx1.8$ for naturally graded dune sand, recalled `[verify]`; A&A's printed constant is "0.18 in SI units" for their form, which is lost in the text layer) and the thresholded **Kawamura (Owen)** form $q\propto\frac{\rho_a}g(u_*-u_{*t})(u_*+u_{*t})^2$. *Numbers:* $u_*=0.4$ m/s and $D=0.25$ mm give $q=14$ g m$^{-1}$s$^{-1}$; with $u_{*t}=0.2$ m/s, doubling $u_*$ from 0.4 to 0.8 m/s multiplies the Kawamura flux by **8.3**.
+> **3.** Hence
+>
+> $$q\propto u_*\cdot u_*^{2}=u_*^{3}.$$ Doubling the shear velocity multiplies the flux by 8.
+>
+> **4.** With the threshold, the standard laws are **Bagnold's** $q=C_B\sqrt{D/D_0}\,(\rho_a/g)\,u_*^{3}$ ($D_0=0.25$ mm; $C_B\approx1.8$ for naturally graded dune sand, recalled `[verify]`; A&A's printed constant is "0.18 in SI units" for their form, which is lost in the text layer) and the thresholded **Kawamura (Owen)** form $q\propto\frac{\rho_a}g(u_*-u_{*t})(u_*+u_{*t})^2$. *Numbers:* $u_*=0.4$ m/s and $D=0.25$ mm give $q=14$ g m$^{-1}$s$^{-1}$; with $u_{*t}=0.2$ m/s, doubling $u_*$ from 0.4 to 0.8 m/s multiplies the Kawamura flux by **8.3**.
 
 ### 4.4 Bedload in rivers
 In water the grains do not splash and the saltation layer is thin; the empirical law that has lasted longest is **Meyer-Peter and Müller's**,
@@ -154,8 +158,10 @@ In steady, uniform flow a sediment grain falls at $w_s$; turbulent mixing carrie
 
 $$w_sC+\varepsilon\,\frac{dC}{dz}=0.$$
 
-> [!derivation] 🟡 Extra · book (the continuum approach, A&A pp.469–473) and 🔵 checked: the Rouse profile
-> Take the eddy diffusivity of sediment equal to the eddy viscosity of momentum, $\varepsilon=\kappa u_*z\,(1-z/H)$ (the parabolic closure of LS21 §4). Then
+> [!derivation] Derivation · 🟡 Extra · book (the continuum approach, A&A pp.469–473) and 🔵 checked: the Rouse profile
+> **1.** Take the eddy diffusivity of sediment equal to the eddy viscosity of momentum, $\varepsilon=\kappa u_*z\,(1-z/H)$ (the parabolic closure of LS21 §4).
+>
+> **2.** Then
 >
 > $$\frac{dC}{C}=-\frac{w_s}{\kappa u_*}\frac{dz}{z(1-z/H)}=-P\,\Big(\frac1z+\frac1{H-z}\Big)dz\ \Longrightarrow\ \boxed{\frac{C(z)}{C_a}=\Big[\frac{H-z}{z}\cdot\frac a{H-a}\Big]^{P}},$$
 >
@@ -213,7 +219,7 @@ $$\boxed{c=\frac{q_{crest}}{\rho_b\,h}}.$$
 > 9. Explain why the flux of sand in air is $\propto u_*^3$ but the lower limit of transport is a *threshold*. How do the two features together bias the effective wind toward strong events?
 > 10. Why does the eolian splash matter but the fluvial one hardly?
 
-> [!example]- Answers
+> [!solution]- Answers
 > 1. $\tau_c=0.05\times1650\times9.81\times0.005=4.05$ Pa; $u_{*c}=\sqrt{4.05/1000}=0.064$ m/s; $H=\tau_c/(\rho gS)=4.05/(9810\times0.004)=0.103$ m.
 > 2. Torque of drag $\propto\rho U_b^2D^2\cdot D$, torque of weight $\propto(\rho_p-\rho)gD^3\cdot D$; with $U_b\propto u_*$ the ratio gives $\tau_c\propto D$ and $u_{*c}\propto\sqrt D$. Smallest grains: cohesion/surface tension, and hiding in the viscous sublayer.
 > 3. $w_s=(s-1)gD^2/18\nu=1.65\times9.81\times2.5\times10^{-9}/(1.8\times10^{-5})=2.2$ mm/s. $P=0.0022/(0.4\times0.1)=0.056<0.8$: wash load / fully suspended.

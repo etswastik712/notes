@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Flow-Top Breccia
 
-A fragmented, rubbly or clastic zone capping a lava flow, produced by autobrecciation and crustal shearing during flow emplacement, frequently preserved beneath an upper glassy or vesicular crust.
+> [!result] Source note
+> A fragmented, rubbly or clastic zone capping a lava flow, produced by autobrecciation and crustal shearing during flow emplacement, frequently preserved beneath an upper glassy or vesicular crust.
 
 ## Links
 

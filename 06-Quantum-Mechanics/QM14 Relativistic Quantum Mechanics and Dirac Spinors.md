@@ -46,8 +46,14 @@ Multiplying by $i\gamma^\nu\partial_\nu+m$ gives $(\Box+m^2)\psi=0$ componentwis
 
 In the linear Hamiltonian square, first write $(\sum_i\alpha_i p_i)^2=\sum_i\alpha_i^2 p_i^2+\sum_{i<j}(\alpha_i\alpha_j+\alpha_j\alpha_i)p_ip_j$. The mass cross term is $m\sum_i(\alpha_i\beta+\beta\alpha_i)p_i$. Momentum components can be varied independently in the free problem, so each off-diagonal coefficient must vanish and each diagonal coefficient must be one. A single real number cannot have a vanishing anticommutator with another nonzero real number. The matrices implement the needed cancellation without changing the mass shell. With $\alpha^i=\left(\begin{smallmatrix}0&\sigma^i\\\sigma^i&0\end{smallmatrix}\right)$ and $\beta=\operatorname{diag}(I,-I)$ the properties follow directly from the Pauli identities and block signs.
 
-> [!derivation] Solve the free plane wave as two coupled blocks
-> Set $\psi=u e^{-iEt+i\mathbf p\cdot\mathbf x}$ and write $u=(\varphi,\chi)^T$. The equation reads $(E-m)\varphi=(\boldsymbol\sigma\cdot\mathbf p)\chi$ and $(E+m)\chi=(\boldsymbol\sigma\cdot\mathbf p)\varphi$. For positive energy, eliminate the lower block to get $(E^2-m^2)\varphi=p^2\varphi$, and $\chi=(\boldsymbol\sigma\cdot\mathbf p)\varphi/(E+m)$. The free spin label resides in the arbitrary two-component choice of $\varphi$. At rest $\chi=0$. At $p\ll m$, the lower component's amplitude is suppressed by $p/(2m)$. Near the ultrarelativistic limit its magnitude can become comparable to the upper component.
+> [!derivation] Derivation · Solve the free plane wave as two coupled blocks
+> **1.** Set $\psi=u e^{-iEt+i\mathbf p\cdot\mathbf x}$ and write $u=(\varphi,\chi)^T$. The equation reads $(E-m)\varphi=(\boldsymbol\sigma\cdot\mathbf p)\chi$ and $(E+m)\chi=(\boldsymbol\sigma\cdot\mathbf p)\varphi$.
+>
+> **2.** For positive energy, eliminate the lower block to get $(E^2-m^2)\varphi=p^2\varphi$, and $\chi=(\boldsymbol\sigma\cdot\mathbf p)\varphi/(E+m)$.
+>
+> **3.** The free spin label resides in the arbitrary two-component choice of $\varphi$.
+>
+> **4.** At rest $\chi=0$. At $p\ll m$, the lower component's amplitude is suppressed by $p/(2m)$. Near the ultrarelativistic limit its magnitude can become comparable to the upper component.
 
 Some conventions use $\psi^\dagger\psi=1$ per discrete state; relativistic spin sums often use $u_s^\dagger u_s=2E$ with the matching continuum measure. For a momentum eigenstate in infinite space the spatial part itself is delta-normalised. Choose a normalisation once, carry it through the amplitudes, and convert if comparing notes.
 
@@ -60,7 +66,8 @@ Some conventions use $\psi^\dagger\psi=1$ per discrete state; relativistic spin 
 
 The Dirac adjoint is $\bar\psi=\psi^\dagger\gamma^0$. Combine the equation with its adjoint, $(\partial_\mu\bar\psi)i\gamma^\mu=-m\bar\psi$, and the mass terms cancel in $\partial_\mu(\bar\psi\gamma^\mu\psi)=0$. Its time component is $j^0=\psi^\dagger\psi\ge0$. For a complex Klein–Gordon field the analogous current changes sign when the phase circulation reverses, so it has a charge interpretation after quantisation.
 
-Define $\gamma^5=i\gamma^0\gamma^1\gamma^2\gamma^3$ and $P_{L,R}=(1\mp\gamma^5)/2$. Chirality labels these Lorentz representations. Helicity projects spin along momentum, so an observer overtaking a massive particle can change its helicity. For a free massless positive-energy particle the left chiral spinor has negative helicity, and the right chiral spinor positive helicity. A mass term couples the two chiralities. A massive charged Dirac field contains particle and antiparticle degrees of freedom. [[QF05 Quantising Spinors and Photons]] builds the Fock space and assigns positive excitation energy to both.
+> [!definition] Definition
+> Define $\gamma^5=i\gamma^0\gamma^1\gamma^2\gamma^3$ and $P_{L,R}=(1\mp\gamma^5)/2$. Chirality labels these Lorentz representations. Helicity projects spin along momentum, so an observer overtaking a massive particle can change its helicity. For a free massless positive-energy particle the left chiral spinor has negative helicity, and the right chiral spinor positive helicity. A mass term couples the two chiralities. A massive charged Dirac field contains particle and antiparticle degrees of freedom. [[QF05 Quantising Spinors and Photons]] builds the Fock space and assigns positive excitation energy to both.
 
 > [!example] Track the boost · 🔵 Extra beyond
 > A massive particle travelling at $0.5c$ along its spin has positive helicity. An observer boosted at $0.8c$ in the same direction sees velocity $(0.5-0.8)/(1-0.4)c=-0.5c$ with the same spin axis for this collinear boost, so the helicity sign flips.
@@ -90,18 +97,19 @@ For positive-frequency slow motion write $\psi=e^{-imt}(\varphi,\chi)^T$. The tw
 
 <span class="scope-extra-book">extra · book</span> *Low-energy limit of the minimally coupled Dirac equation*
 
-For a particle of signed electric charge $q$ set $\boldsymbol\pi=-i\hbar\nabla-q\mathbf A$ in SI conventions. With the rest-energy phase factored out, write the Dirac spinor in the standard representation as upper and lower two-component spinors $\varphi,\chi$. The two coupled equations are
-$$
-(i\hbar\partial_t-qV)\varphi=c\,\boldsymbol\sigma\cdot\boldsymbol\pi\,\chi,\qquad
-(2mc^2+i\hbar\partial_t-qV)\chi=c\,\boldsymbol\sigma\cdot\boldsymbol\pi\,\varphi .
-$$
-When the residual energy and potential are small relative to $2mc^2$, the second equation gives $\chi\simeq(\boldsymbol\sigma\cdot\boldsymbol\pi)\varphi/(2mc)$. Put this into the first equation. Its kinetic operator becomes $(\boldsymbol\sigma\cdot\boldsymbol\pi)^2/(2m)$. If momenta commuted, this would just be ordinary kinetic energy. The vector potential varies in space, so check the commutator on a test wavefunction. Differentiating $A_j\psi$ gives $[\pi_i,\pi_j]=iq\hbar(\partial_i A_j-\partial_j A_i)=iq\hbar\epsilon_{ijk}B_k$.
-
-Use $\sigma_i\sigma_j=\delta_{ij}+i\epsilon_{ijk}\sigma_k$. The antisymmetric part of $\pi_i\pi_j$ contributes half its commutator. Since $\sum_{ij}\epsilon_{ijk}\epsilon_{ij\ell}=2\delta_{k\ell}$, the square becomes $\boldsymbol\pi^2-q\hbar\,\boldsymbol\sigma\cdot\mathbf B$. Therefore
-$$
-H_{\rm slow}=\frac{\boldsymbol\pi^2}{2m}+qV-\frac{q}{m}\mathbf S\cdot\mathbf B,\qquad \mathbf S=\frac{\hbar}{2}\boldsymbol\sigma .
-$$
-For an electron $q=-e$, the spin state aligned with $\mathbf B$ has *higher* energy than the anti-aligned spin state at the same orbital energy. Comparing with $-g(q/2m)\mathbf S\cdot\mathbf B$ gives $g=2$. This explains the tree-level value to which [[QF14 Radiative and Collider Calculations]] adds a loop correction.
+> [!derivation] Derivation · Recover the Pauli magnetic interaction and its sign
+> **1.** For a particle of signed electric charge $q$ set $\boldsymbol\pi=-i\hbar\nabla-q\mathbf A$ in SI conventions. With the rest-energy phase factored out, write the Dirac spinor in the standard representation as upper and lower two-component spinors $\varphi,\chi$. The two coupled equations are
+> $$
+> (i\hbar\partial_t-qV)\varphi=c\,\boldsymbol\sigma\cdot\boldsymbol\pi\,\chi,\qquad
+> (2mc^2+i\hbar\partial_t-qV)\chi=c\,\boldsymbol\sigma\cdot\boldsymbol\pi\,\varphi .
+> $$
+> When the residual energy and potential are small relative to $2mc^2$, the second equation gives $\chi\simeq(\boldsymbol\sigma\cdot\boldsymbol\pi)\varphi/(2mc)$. Put this into the first equation. Its kinetic operator becomes $(\boldsymbol\sigma\cdot\boldsymbol\pi)^2/(2m)$. If momenta commuted, this would just be ordinary kinetic energy. The vector potential varies in space, so check the commutator on a test wavefunction. Differentiating $A_j\psi$ gives $[\pi_i,\pi_j]=iq\hbar(\partial_i A_j-\partial_j A_i)=iq\hbar\epsilon_{ijk}B_k$.
+>
+> **2.** Use $\sigma_i\sigma_j=\delta_{ij}+i\epsilon_{ijk}\sigma_k$. The antisymmetric part of $\pi_i\pi_j$ contributes half its commutator. Since $\sum_{ij}\epsilon_{ijk}\epsilon_{ij\ell}=2\delta_{k\ell}$, the square becomes $\boldsymbol\pi^2-q\hbar\,\boldsymbol\sigma\cdot\mathbf B$. Therefore
+> $$
+> H_{\rm slow}=\frac{\boldsymbol\pi^2}{2m}+qV-\frac{q}{m}\mathbf S\cdot\mathbf B,\qquad \mathbf S=\frac{\hbar}{2}\boldsymbol\sigma .
+> $$
+> For an electron $q=-e$, the spin state aligned with $\mathbf B$ has *higher* energy than the anti-aligned spin state at the same orbital energy. Comparing with $-g(q/2m)\mathbf S\cdot\mathbf B$ gives $g=2$. This explains the tree-level value to which [[QF14 Radiative and Collider Calculations]] adds a loop correction.
 
 > [!intuition] How can a potential produce an observable field?
 > The symmetric momentum product accounts for orbital kinetic energy. The antisymmetric product probes what changes when you interchange two infinitesimal displacements, so the gauge-invariant curl appears. This gives a single algebraic origin for both terms.
@@ -133,7 +141,7 @@ flowchart LR
 1. Find the eigenvalues of $H=\beta m$ when $\beta^2=I$.
 2. What does $m$ do in a two-component chiral basis?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $\pm m$ in Dirac theory, each twice for a massive free spinor.
 > 2. It couples left- and right-handed components.
 
@@ -143,7 +151,7 @@ flowchart LR
 
 Take a positive energy spinor with mass $4$ and momentum $3$ along $z$, with upper Pauli spin along $+z$. Set its norm to one. Compute its lower-component fraction and its current. Compare with the derivative of its energy.
 
-> [!derivation]- Worked solution
+> [!solution]- Worked solution
 > 1. The mass shell gives $E=5$. The lower amplitude relative to the upper amplitude is $3/(5+4)=1/3$. Hence the squared norms of the two blocks are $9/10$ and $1/10$.
 > 2. For this spin, $\alpha_z$ exchanges the two nonzero components. Thus $j_z=2(3/\sqrt{10})(1/\sqrt{10})=0.6$ in natural units, matching $dE/dp=p/E$.
 > 3. In the nonrelativistic limit the lower amplitude goes to $p/(2m)$ and $j_z$ approaches $p/m$. The Pauli spin label persists in the upper component even as the lower becomes small.

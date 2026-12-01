@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Self-Independent Event
 
-An event that is statistically independent of itself, requiring that the probability of its intersection with itself equals the square of its probability.
+> [!result] Source note
+> An event that is statistically independent of itself, requiring that the probability of its intersection with itself equals the square of its probability.
 
 $$P[E \cap E] = P[E]P[E]$$
 

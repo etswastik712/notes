@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, taught, src/lecture-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[PH2113_Wavefunction_to_Uncertainty (1).pdf#page=1|double slit, WU §1]] and [[PH2113_Lecture6-7.pdf#page=2|L7 §4]].
 
+> [!definition] Definition
+> Quantum objects show **particle-like** detection (discrete, localised) and **wave-like** statistics (interference, diffraction). The two are reconciled by a single mathematical object, the **wavefunction** $\psi$, whose squared modulus gives the probability of a detection ([[Born Rule]]).
+
 > [!intuition] In one picture
 > Electrons arrive one at a time as single flashes, yet the flashes pile up into an interference pattern: it is neither a classical particle nor a classical wave.
-
-> [!key] Definition
-> Quantum objects show **particle-like** detection (discrete, localised) and **wave-like** statistics (interference, diffraction). The two are reconciled by a single mathematical object, the **wavefunction** $\psi$, whose squared modulus gives the probability of a detection ([[Born Rule]]).
 
 ## What the experiments say
 - **Light as particles:** the photoelectric effect and **Compton scattering** show energy $h\nu$ and momentum $h/\lambda$ delivered at a point ([[Compton Scattering]]).

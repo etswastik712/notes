@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, taught, src/lecture-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[PH2113_Lecture9_FreeParticle_Ring_GeneralProperties.pdf#page=1|L9 §1]], [[PH2113_states_operators_notes.pdf#page=10|SO §9.1]].
 
+> [!definition] Definition
+> $\Psi(x,t)=\psi(x)\,e^{-iEt/\hbar}$ with $\hat H\psi=E\psi$. Then $|\Psi|^2=|\psi|^2$ is independent of time, and so are all expectation values of time-independent observables.
+
 > [!intuition] In one picture
 > Everything about the state is frozen except a global phase that spins.
-
-> [!key] Definition
-> $\Psi(x,t)=\psi(x)\,e^{-iEt/\hbar}$ with $\hat H\psi=E\psi$. Then $|\Psi|^2=|\psi|^2$ is independent of time, and so are all expectation values of time-independent observables.
 
 ## Examples
 Ring $\psi_n=e^{ik_nx}/\sqrt L$: definite $p$ and $E$, uniform density $1/L$. The cosine $\sqrt{2/L}\cos k_nx$ is **also stationary** (both components have energy $E_n$) though it is not a momentum eigenstate. Box states are stationary.

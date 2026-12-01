@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Infrared Thermometry Shading Discrepancy
 
-A measurement discrepancy arising when determining vegetative surface temperature with an infrared radiometer, caused by reflected solar flux or rapid microclimatic radiative balance changes upon shading.
+> [!result] Source note
+> A measurement discrepancy arising when determining vegetative surface temperature with an infrared radiometer, caused by reflected solar flux or rapid microclimatic radiative balance changes upon shading.
 
 ## Links
 - needs:: [[zettel/stefan-boltzmann-law]] — Infrared guns infer apparent surface temperature by inverting emitted radiance using the Stefan-Boltzmann relationship

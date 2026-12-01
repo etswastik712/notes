@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Immersed Submanifold
 
-A subset S of a smooth manifold M endowed with a topology and smooth structure such that the inclusion mapping from S into M is a smooth immersion.
+> [!result] Source note
+> A subset S of a smooth manifold M endowed with a topology and smooth structure such that the inclusion mapping from S into M is a smooth immersion.
 
 ## Links
 - used-in:: [[zettel/image-of-injective-immersion]] — Proposition 5.18 establishes that the image of an injective immersion possesses a canonical immersed submanifold structure

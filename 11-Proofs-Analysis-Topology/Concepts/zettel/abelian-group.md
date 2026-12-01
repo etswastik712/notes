@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Abelian Group
 
-An abelian or commutative group is a group whose binary operation satisfies commutativity for every pair of elements in the set.
+> [!result] Source note
+> An abelian or commutative group is a group whose binary operation satisfies commutativity for every pair of elements in the set.
 
 $$a * b = b * a$$
 

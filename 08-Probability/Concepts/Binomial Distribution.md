@@ -15,11 +15,11 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[ilovepdf_merged-1.pdf#page=19|class notes 20 Aug]], [[ilovepdf_merged-1.pdf#page=32|mean from the binomial theorem]].
 
+> [!definition] Definition
+> $P[X=k]=\binom nkp^k(1-p)^{n-k}$, $k=0,\dots,n$. $E[X]=np$, $\mathrm{Var}[X]=np(1-p)$, MGF $(1-p+pe^t)^n$.
+
 > [!intuition] In one picture
 > The number of successes in $n$ independent trials with the same success probability.
-
-> [!key] Definition
-> $P[X=k]=\binom nkp^k(1-p)^{n-k}$, $k=0,\dots,n$. $E[X]=np$, $\mathrm{Var}[X]=np(1-p)$, MGF $(1-p+pe^t)^n$.
 
 ## Mean, two ways
 Binomial theorem: differentiate $(x+y)^n=\sum\binom nrx^ry^{n-r}$ in $x$, multiply by $x$ and set $x=p$, $y=1-p$ to get $np=\sum r\binom nrp^r(1-p)^{n-r}$. Or $X=\sum X_i$ and linearity.

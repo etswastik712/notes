@@ -15,11 +15,11 @@ tags: [subject/probability, type/concept, taught, extra/beyond, src/lecture-note
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[Week3_notes.pdf#page=1|Week 3, p.1]] (definitions) and Homework 3 Q1–Q2 ([[Week3_notes.pdf#page=6|p.6]]). · 🔵 **extra · beyond:** the mean–median–mode order, the Gumbel example.
 
+> [!definition] Definition
+> **Median:** $c$ with $P[X\le c]\ge\tfrac12$ **and** $P[X\ge c]\ge\tfrac12$ (continuous: $F(c)=\tfrac12$). **Mode:** continuous, a global maximum of $f$; discrete, a value $x_i$ with $p_i\ge p_j$ for all $j$.
+
 > [!intuition] In one picture
 > The median is the point that splits the probability in half; the mode is the peak of the density (or the most likely value).
-
-> [!key] Definition
-> **Median:** $c$ with $P[X\le c]\ge\tfrac12$ **and** $P[X\ge c]\ge\tfrac12$ (continuous: $F(c)=\tfrac12$). **Mode:** continuous, a global maximum of $f$; discrete, a value $x_i$ with $p_i\ge p_j$ for all $j$.
 
 ## Discrete median (the lecture's recipe)
 Find the first $i$ with $p_1+\dots+p_{i-1}<\tfrac12\le p_1+\dots+p_i$. If the sum exceeds $\tfrac12$, $x_i$ is the **unique** median; if it equals $\tfrac12$, **every** $c\in[x_i,x_{i+1}]$ is a median (in practice $x_i$ or the midpoint).

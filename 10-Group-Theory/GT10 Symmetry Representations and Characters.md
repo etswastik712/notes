@@ -49,7 +49,8 @@ flowchart LR
 *Concept map.*
 
 ## 1. Point groups: the symmetry groups of molecules
-A **point group** is the group of rigid motions (rotations $C_n$, reflections $\sigma$, inversion $i$, improper rotations $S_n$) that fix at least one point of the molecule and map it onto itself. It is a finite group, so everything in [[GT01 Groups Subgroups and Cosets]]–[[GT05 Actions Conjugation and Sylow Theorems]] applies.
+> [!definition] Definition
+> A **point group** is the group of rigid motions (rotations $C_n$, reflections $\sigma$, inversion $i$, improper rotations $S_n$) that fix at least one point of the molecule and map it onto itself. It is a finite group, so everything in [[GT01 Groups Subgroups and Cosets]]–[[GT05 Actions Conjugation and Sylow Theorems]] applies.
 
 | molecule | point group | order | as an abstract group |
 |---|---|---|---|
@@ -66,19 +67,19 @@ A **point group** is the group of rigid motions (rotations $C_n$, reflections $\
 *Figure GT10.1. Left: NH$_3$ seen down the $C_3$ axis (N above the H$_3$ triangle; three mirror planes, dashed). Right: the character table of $C_{3v}$ as a heat map; the class sizes are $1,2,3$ and the rows are orthogonal with the class-size weighting.*
 
 ## 2. Representations and characters
-> [!key] Definitions
+> [!definition] Definitions
 > A **representation** of $G$ on a vector space $V$ is a homomorphism $\rho:G\to GL(V)$; $\dim V$ is its **dimension**. $V$ is **reducible** if it has a proper subspace invariant under all $\rho(g)$, **irreducible** otherwise. The **character** is $\chi_V(g)=\operatorname{tr}\rho(g)$. Facts used throughout (for finite groups over $\mathbb C$):
 > 1. **$\chi$ is a class function:** $\chi(hgh^{-1})=\chi(g)$ because $\operatorname{tr}(AB)=\operatorname{tr}(BA)$. So a character table has one column per **conjugacy class**.
 > 2. $\chi(1)=\dim V$.
 > 3. **Maschke:** every representation is a direct sum of irreps.
 > 4. **Number of irreps = number of classes**, and $\sum_i(\dim\Gamma_i)^2=|G|$.
 
-> [!derivation] Orthogonality (stated; verified here for $C_{3v}$ and $O$)
+> [!derivation] Derivation · Orthogonality (stated; verified here for $C_{3v}$ and $O$)
 > For irreps $\Gamma_i,\Gamma_j$ and classes $C$ of size $|C|$:
 > $$\frac1{|G|}\sum_C|C|\,\chi_i(C)^*\chi_j(C)=\delta_{ij}\quad\text{(rows)},\qquad \sum_i\chi_i(C)^*\chi_i(C')=\frac{|G|}{|C|}\,\delta_{CC'}\quad\text{(columns)}.$$
 > **Check ($C_{3v}$, `gt_numbers.py`):** with rows $A_1=(1,1,1)$, $A_2=(1,1,-1)$, $E=(2,-1,0)$ over the classes $E,2C_3,3\sigma_v$ of sizes $1,2,3$, the weighted row products give $6\,\delta_{ij}$ and the column products give $\mathrm{diag}(6,3,2)=|G|/|C|$. **Dimension check:** $1^2+1^2+2^2=6=|G|$ and 3 irreps for 3 classes.
 
-> [!derivation] Reduction formula
+> [!derivation] Derivation · Reduction formula
 > A representation $\Gamma$ with character $\chi$ contains the irrep $\Gamma_i$ exactly
 > $$n_i=\frac1{|G|}\sum_C|C|\,\chi_i(C)^*\chi(C)$$
 > times. *Proof.* $\chi=\sum_jn_j\chi_j$ (Maschke); take the inner product with $\chi_i$ and use row orthogonality. ∎ This is the single most-used tool: write down the character of the (reducible) object from "how many things stay put", then reduce.
@@ -86,14 +87,15 @@ A **point group** is the group of rigid motions (rotations $C_n$, reflections $\
 ## 3. Worked example 1: the H 1s orbitals of NH$_3$ (SALCs)
 *compare [[CH03 Molecular Orbital Theory Polyatomics]], [[Ligand Group Orbitals]]*
 
-Take the three H 1s orbitals as a basis. $\chi(R)$ = **number of orbitals left unmoved** by $R$ (an orbital swapped with another contributes 0 to the trace): $\chi(E)=3$, $\chi(C_3)=0$, $\chi(\sigma_v)=1$ (the H on the mirror plane stays).
-
-$$n_{A_1}=\tfrac16(1\cdot3\cdot1+2\cdot0\cdot1+3\cdot1\cdot1)=1,\quad n_{A_2}=\tfrac16(3+0-3)=0,\quad n_E=\tfrac16(1\cdot3\cdot2+0+0)=1.$$
-
-So $\Gamma(\mathrm H\,1s)=A_1+E$ (computed: `[1, 0, 1]`). The $A_1$ combination is $\tfrac1{\sqrt3}(\phi_1+\phi_2+\phi_3)$; $E$ is the two-fold degenerate pair $\tfrac1{\sqrt6}(2\phi_1-\phi_2-\phi_3)$, $\tfrac1{\sqrt2}(\phi_2-\phi_3)$. The N orbitals transform as $2s$: $A_1$; $2p_z$: $A_1$; $(2p_x,2p_y)$: $E$. Symmetry therefore allows N 2s/$2p_z$ to mix with the H $A_1$ SALC and $(2p_x,2p_y)$ with the H $E$ SALC, and nothing else: the MO diagram of CH03 follows. A lone pair on N is the leftover $A_1$.
+> [!derivation] Derivation · Worked example 1: the H 1s orbitals of NH$_3$ (SALCs)
+> **1.** Take the three H 1s orbitals as a basis. $\chi(R)$ = **number of orbitals left unmoved** by $R$ (an orbital swapped with another contributes 0 to the trace): $\chi(E)=3$, $\chi(C_3)=0$, $\chi(\sigma_v)=1$ (the H on the mirror plane stays).
+>
+> $$n_{A_1}=\tfrac16(1\cdot3\cdot1+2\cdot0\cdot1+3\cdot1\cdot1)=1,\quad n_{A_2}=\tfrac16(3+0-3)=0,\quad n_E=\tfrac16(1\cdot3\cdot2+0+0)=1.$$
+>
+> **2.** So $\Gamma(\mathrm H\,1s)=A_1+E$ (computed: `[1, 0, 1]`). The $A_1$ combination is $\tfrac1{\sqrt3}(\phi_1+\phi_2+\phi_3)$; $E$ is the two-fold degenerate pair $\tfrac1{\sqrt6}(2\phi_1-\phi_2-\phi_3)$, $\tfrac1{\sqrt2}(\phi_2-\phi_3)$. The N orbitals transform as $2s$: $A_1$; $2p_z$: $A_1$; $(2p_x,2p_y)$: $E$. Symmetry therefore allows N 2s/$2p_z$ to mix with the H $A_1$ SALC and $(2p_x,2p_y)$ with the H $E$ SALC, and nothing else: the MO diagram of CH03 follows. A lone pair on N is the leftover $A_1$.
 
 ## 4. Worked example 2: vibrations, IR and Raman
-> [!derivation] Recipe
+> [!derivation] Derivation · Recipe
 > 1. $\Gamma_{3N}$: $\chi(R)=(\text{number of atoms unmoved by }R)\times(\text{character of }R\text{ on a vector})$, where a rotation by $\theta$ contributes $1+2\cos\theta$ (proper) or $-1+2\cos\theta$ (improper), the identity $3$, a mirror $1$, inversion $-3$.
 > 2. $\Gamma_{vib}=\Gamma_{3N}-\Gamma_{trans}-\Gamma_{rot}$; $\Gamma_{trans}$ transforms like $(x,y,z)$, $\Gamma_{rot}$ like $(R_x,R_y,R_z)$ (read from the table).
 > 3. **IR-active** modes transform like $x,y$ or $z$ (a changing dipole); **Raman-active** ones like a quadratic ($x^2,xy,\dots$).

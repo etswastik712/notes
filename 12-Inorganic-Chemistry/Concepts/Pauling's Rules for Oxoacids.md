@@ -15,11 +15,11 @@ tags: [subject/chemistry, type/concept, extra/beyond, src/own-notes, status/draf
 > [!syllabus] In the syllabus vs extra
 > 🔵 **Extra · beyond:** [[CH05 Acid Strength Lewis Acidity and Reactions]] §2 (Pauling 1960; not on the slides).
 
+> [!definition] Definition and key results
+> $\mathrm pK_a^{(1)}\approx8-5n$, $\mathrm pK_a^{(k+1)}\approx\mathrm pK_a^{(k)}+5$ ($n$ = number of non-protonated O). $\mathrm{H_3PO_4}$: 2.15, 7.20, 12.35.
+
 > [!intuition] In one picture
 > Each extra oxo group lowers the first pKa by about five units, and each successive proton is about five units harder to remove.
-
-> [!key] Definition and key results
-> $\mathrm pK_a^{(1)}\approx8-5n$, $\mathrm pK_a^{(k+1)}\approx\mathrm pK_a^{(k)}+5$ ($n$ = number of non-protonated O). $\mathrm{H_3PO_4}$: 2.15, 7.20, 12.35.
 
 $n=0$: ≈8 (HOCl 7.5); $n=1$: ≈3 ($\mathrm{H_3PO_4}$ 2.15); $n=2$: ≈−2 ($\mathrm{HNO_3}$ −1.4); $n=3$: ≈−7 ($\mathrm{HClO_4}$ −8).
 

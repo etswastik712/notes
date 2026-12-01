@@ -20,7 +20,7 @@ tags: [subject/landscapes, type/concept, taught, src/slides, status/draft]
 
 ![[dec_011.jpg|360]] ![[dec_014.jpg|360]] ![[dec_015.jpg|360]]
 
-> [!key] Key facts
+> [!result] Key facts
 > - Rate < 10 m³/s; lobes a few m to 100s of m long and <10s of m thick (slide 15).
 > - Features: tumuli with axial clefts, lava lobes, toes and break-outs; inflation by injection under a rigid crust (slide 14).
 > - Example: Bhuleshwar Ghat section, SE of Pune.

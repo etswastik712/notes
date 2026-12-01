@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the definition and the yellow-winged darter example ([[05_01_Sep_2026_Predation.pdf#page=17|slide 17]])
 
+> [!definition] Definition
+> **Aposematic (warning) coloration:** markings that make a dangerous, poisonous or foul-tasting animal particularly conspicuous and recognisable to a predator.
+
 > [!intuition] In one picture
 > Advertising: a dangerous or foul-tasting animal makes itself conspicuous so predators learn once and remember.
-
-> [!key] Definition
-> **Aposematic (warning) coloration:** markings that make a dangerous, poisonous or foul-tasting animal particularly conspicuous and recognisable to a predator.
 
 ## Why conspicuousness can pay
 A warning signal works because predators **learn**: a predator that tastes one noxious prey avoids look-alikes afterwards. The cost of educating predators is borne by the population carrying the signal, which makes sharing attractive.

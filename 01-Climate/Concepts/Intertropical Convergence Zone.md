@@ -12,7 +12,7 @@ tags: [subject/climate, type/concept, taught, extra/beyond, src/suhas-post, stat
 
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-beyond">extra · beyond</span>
 
-> [!key] Definition
+> [!definition] Definition
 > The **ITCZ** is the band near the equator where the trade winds of the two hemispheres **converge**, air rises in deep convection, and rainfall is heavy: the **ascending branch of the Hadley cells**. On satellite images it is the narrow line of bright cloud girdling the tropical oceans.
 
 Suhas (14 Oct): the tropics are *defined by the dynamics of the air*, and the ITCZ is the signature of that definition.

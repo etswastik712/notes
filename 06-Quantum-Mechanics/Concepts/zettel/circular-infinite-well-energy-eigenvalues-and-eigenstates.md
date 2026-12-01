@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Circular Infinite Well Energy Eigenvalues and Eigenstates
 
-The stationary wavefunctions and quantized energy levels of a particle in an infinite circular well, expressed in terms of Bessel functions of the first kind evaluated at their zeros.
+> [!result] Source note
+> The stationary wavefunctions and quantized energy levels of a particle in an infinite circular well, expressed in terms of Bessel functions of the first kind evaluated at their zeros.
 
 $$R(r) = A J_l(kr) + B Y_l(kr)$$
 

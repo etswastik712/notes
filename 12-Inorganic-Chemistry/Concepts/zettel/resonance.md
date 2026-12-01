@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Resonance
 
-A framework addressing the inadequacy of a single Lewis structure by averaging bond characteristics across multiple contributing canonical forms. The true resonance hybrid structure possesses an energy lower than that of any individual contributing Lewis representation.
+> [!result] Source note
+> A framework addressing the inadequacy of a single Lewis structure by averaging bond characteristics across multiple contributing canonical forms. The true resonance hybrid structure possesses an energy lower than that of any individual contributing Lewis representation.
 
 ## Links
 - needs:: [[zettel/construction-of-lewis-structures]] — Resonance requires generating multiple valid individual Lewis structures to average bond characteristics over the molecule

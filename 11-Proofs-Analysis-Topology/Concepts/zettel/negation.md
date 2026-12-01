@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Negation
 
-An operation on a mathematical statement that reverses its truth value, asserting that the given statement is false.
+> [!result] Source note
+> An operation on a mathematical statement that reverses its truth value, asserting that the given statement is false.
 
 $$\neg P$$
 

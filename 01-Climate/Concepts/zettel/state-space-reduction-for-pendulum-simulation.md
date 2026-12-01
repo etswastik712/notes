@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # State-Space Reduction for Pendulum Simulation
 
-The reformulation of the second-order pendulum differential equation into two coupled first-order ordinary differential equations governing angle and angular velocity, compatible with standard first-order numerical integrators.
+> [!result] Source note
+> The reformulation of the second-order pendulum differential equation into two coupled first-order ordinary differential equations governing angle and angular velocity, compatible with standard first-order numerical integrators.
 
 $$\frac{d\theta}{dt} = \omega$$
 

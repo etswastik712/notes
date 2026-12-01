@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, taught, src/lecture-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[PH2113_Lecture9_FreeParticle_Ring_GeneralProperties.pdf#page=4|L9 §5]], [[PH2113_states_operators_notes.pdf#page=1|SO §1]].
 
+> [!definition] Definition
+> Free particle at fixed radius $R$: $\psi_n=Ae^{in\theta}$, single-valuedness $\psi(\theta+2\pi)=\psi(\theta)\Rightarrow n\in\mathbb Z$, $E_n=\hbar^2n^2/2mR^2$ ($=2\pi^2\hbar^2n^2/mL^2$, $L=2\pi R$). $E_n=E_{-n}$: opposite directions are degenerate.
+
 > [!intuition] In one picture
 > Walk once round and you must meet yourself in phase: only whole numbers of wavelengths fit.
-
-> [!key] Definition
-> Free particle at fixed radius $R$: $\psi_n=Ae^{in\theta}$, single-valuedness $\psi(\theta+2\pi)=\psi(\theta)\Rightarrow n\in\mathbb Z$, $E_n=\hbar^2n^2/2mR^2$ ($=2\pi^2\hbar^2n^2/mL^2$, $L=2\pi R$). $E_n=E_{-n}$: opposite directions are degenerate.
 
 ## Numbers (recomputed)
 > [!example] Electron on a benzene-size ring ($L=0.83$ nm)

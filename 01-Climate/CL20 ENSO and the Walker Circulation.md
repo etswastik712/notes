@@ -61,10 +61,22 @@ tags: [subject/climate, type/chapter, taught, extra/beyond, src/neena, status/dr
 >
 > Winds make the SST gradient, and the SST gradient makes the winds. This mutual reinforcement (the Bjerknes feedback) holds the mean state in place, and §2 is what happens when the same loop runs in reverse.
 
+> [!example] Worked example · How to decide the sign of a Pacific feedback
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> Start with a small positive eastern-Pacific sea-surface temperature anomaly and follow one circuit while holding the background state fixed.
+>
+> **1.** A warmer east reduces the east–west temperature contrast. In the familiar mean state the associated atmospheric response weakens the easterly trades.
+>
+> **2.** Weaker trades reduce the eastward shoaling of the thermocline and the supply of cold subsurface water to the eastern surface. That response tends to warm the east further.
+>
+> **3.** The returned temperature anomaly has the initial sign, which defines a positive feedback. Its sign alone determines neither an oscillation period nor the sign of the delayed ocean adjustment.
+
 ## 2. El Niño, La Niña and the Southern Oscillation
 <span class="scope-taught">taught</span> *Neena L23 pp. 8–21: [[Lecture23_El Nino Southern Oscillation_251113_133915 (1).pdf#page=10|p. 10]], [[Lecture23_El Nino Southern Oscillation_251113_133915 (1).pdf#page=13|p. 13]], [[Lecture23_El Nino Southern Oscillation_251113_133915 (1).pdf#page=18|p. 18]]*
 
-**El Niño** means **warmer than normal SST in the eastern Pacific**. In 1983 the SST anomaly (departure from the climatological mean state) shows the warm tongue. El Niño events are departures from the mean state that result from a **weakening of the easterly trade winds**: weaker trades let the warm western water **surge eastward** and the sea level **flattens**; weaker easterlies **reduce upwelling** of cold water in the east; the warm water carries the **clouds and convection** with it, so it is **drier over the West Pacific** and **wetter over the central and eastern Pacific**: low pressure and convection move east, higher pressure and subsidence appear over the west; the **east–west gradients of SST, sea-surface height and thermocline depth all fall**; the **Walker circulation shifts**. The **Bjerknes feedback runs the other way**: weaker easterlies → weaker easterly currents and less upwelling → warmer east, cooler west → more convection over the east, less over the west → lower pressure in the east, higher in the west → weaker easterlies still. **La Niña** (1995–96 is the example): **cooler than normal SST in the eastern Pacific when the trade winds are stronger than normal**. The **1997–98 El Niño** is shown as an animation (January 1997–December 1998).
+> [!definition] Definition
+> **El Niño** means **warmer than normal SST in the eastern Pacific**. In 1983 the SST anomaly (departure from the climatological mean state) shows the warm tongue. El Niño events are departures from the mean state that result from a **weakening of the easterly trade winds**: weaker trades let the warm western water **surge eastward** and the sea level **flattens**; weaker easterlies **reduce upwelling** of cold water in the east; the warm water carries the **clouds and convection** with it, so it is **drier over the West Pacific** and **wetter over the central and eastern Pacific**: low pressure and convection move east, higher pressure and subsidence appear over the west; the **east–west gradients of SST, sea-surface height and thermocline depth all fall**; the **Walker circulation shifts**. The **Bjerknes feedback runs the other way**: weaker easterlies → weaker easterly currents and less upwelling → warmer east, cooler west → more convection over the east, less over the west → lower pressure in the east, higher in the west → weaker easterlies still. **La Niña** (1995–96 is the example): **cooler than normal SST in the eastern Pacific when the trade winds are stronger than normal**. The **1997–98 El Niño** is shown as an animation (January 1997–December 1998).
 
 **The Southern Oscillation** (Sir Gilbert Walker, 1920): in the climatological mean the sea-level pressure is **higher over Tahiti than over Darwin**; the Southern Oscillation is the **oscillation of surface pressure between the eastern and western Pacific**. In El Niño the western Pacific has cooler SST, higher pressure, subsidence, no cloud or rain; the eastern Pacific warmer SST, **lower pressure**, more convection, cloud and rain (the table of L23 p. 14).
 
@@ -106,7 +118,7 @@ tags: [subject/climate, type/chapter, taught, extra/beyond, src/neena, status/dr
 5. **SOI.** Why is the SOI negative in El Niño? What does it measure?
 6. **Rain.** In El Niño which of Indonesia and the central Pacific gets more rain, and why?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. West: warm SST, low pressure, rising air, cloud and rain, deep mixed layer (~200 m), deep thermocline, higher sea level, convergence/downwelling; east: cool, high pressure, subsidence, dry, shallow mixed layer and thermocline, lower sea level, divergence/upwelling.
 > 2. Easterlies ↑ → east–west SST contrast ↑ → convection in the west ↑ and pressure gradient ↑ → easterlies ↑ (loop product positive). In El Niño the same loop runs **backwards** (weaker easterlies → smaller contrast → weaker easterlies): a positive loop amplifies any departure, up or down.
 > 3. $1025\times9.81\times100\times0.5/1.2\times10^7=0.042$ N m⁻²; $1.3\times(0.5+0.426)\times10^{-3}\times36=0.043$ N m⁻².

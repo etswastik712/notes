@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Truncated Geometric Random Variable for Coin Tosses
 
-The discrete random variable representing the total number of coin flips observed when tossing a coin with head probability p until either the first head appears or a cutoff of n total flips is reached.
+> [!result] Source note
+> The discrete random variable representing the total number of coin flips observed when tossing a coin with head probability p until either the first head appears or a cutoff of n total flips is reached.
 
 ## Links
 

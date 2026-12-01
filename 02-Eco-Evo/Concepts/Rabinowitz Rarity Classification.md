@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the classification and the placement of species on it ([[07_Conservation Biology.pdf#page=9|slide 9]])
 
+> [!definition] Definition
+> Rabinowitz crosses **geographic range** (extensive/restricted), **habitat tolerance** (broad/narrow) and **local population size** (large/small): $2^3=8$ combinations, of which one (extensive, broad, large) is common and the other **seven are forms of rarity**.
+
 > [!intuition] In one picture
 > A species can be rare for three different reasons: it lives in few places, it tolerates few habitats, or it is always sparse where it lives. Different mixes need different conservation.
-
-> [!key] Definition
-> Rabinowitz crosses **geographic range** (extensive/restricted), **habitat tolerance** (broad/narrow) and **local population size** (large/small): $2^3=8$ combinations, of which one (extensive, broad, large) is common and the other **seven are forms of rarity**.
 
 ## A scoring view, and what each cell needs
 Count the "rare" properties (restricted range, narrow habitat tolerance, small local population) to get a rarity score 0–3. From slide 10:

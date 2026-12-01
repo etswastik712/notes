@@ -14,11 +14,11 @@ tags: [subject/climate, type/concept, taught, extra/book, src/suhas-post, status
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** seasonal wind reversal, the five monsoon systems, Indian rainfall maps and annual cycle (Suhas 22 Oct p25–31) · 🟡 **extra book:** Webster's list of defining features (trough, active/break periods), Hartmann §6.5.1
 
+> [!definition] Definition
+> A **monsoon** is a regular seasonal reversal of the low-level wind, accompanied by a shift between a very dry and a very rainy regime (Arabic *mausim*, "season"). In summer the lower-tropospheric flow is *towards* the heated continent, the upper flow is reversed, and rain falls in a low-pressure **monsoon trough** over the land and adjacent seas.
+
 > [!intuition] In one picture
 > A monsoon is a **sea breeze with a seasonal clock**: the same land-warms-faster-than-sea idea, but stretched over a continent and a whole summer, so the air that is drawn in carries enough moisture to feed months of rain.
-
-> [!key] Definition
-> A **monsoon** is a regular seasonal reversal of the low-level wind, accompanied by a shift between a very dry and a very rainy regime (Arabic *mausim*, "season"). In summer the lower-tropospheric flow is *towards* the heated continent, the upper flow is reversed, and rain falls in a low-pressure **monsoon trough** over the land and adjacent seas.
 
 - **Systems:** Asian–Australian (the only truly interhemispheric one), West African, North American, South American, with the two American monsoons nearly separate. Equatorial land (Amazon, Congo, Indonesia) has *two* rainfall maxima at the equinoxes and is **not** strictly monsoonal: a monsoon has one solstitial maximum.
 - **Time structure:** a rapid **onset**, then **active periods** (10–30 days of heavy rain) separated by **breaks**.

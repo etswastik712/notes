@@ -49,7 +49,19 @@ CFT treats ligands as point charges or dipoles and ignores the **overlap** of li
 2. **EPR hyperfine structure**: unpaired metal electrons interact with **magnetic nuclei on the ligands**, so they are partly delocalised onto them.
 3. CFT **cannot account for the spectrochemical series** (S&A): e.g. why OH⁻ is a weaker-field ligand than H₂O, or why neutral CO is so strong.
 
-**Ligand-field theory** is "an application of molecular orbital theory that concentrates on the d orbitals of the central metal atom" (S&A): build symmetry-adapted linear combinations (**SALCs**, Huheey's **ligand group orbitals, LGOs**) of ligand orbitals, combine them with metal orbitals of the same symmetry, and estimate the energies from overlap and electronegativity, checked against UV/visible and photoelectron spectra ([[CH03 Molecular Orbital Theory Polyatomics]] used the same method for molecules).
+> [!definition] Definition
+> **Ligand-field theory** is "an application of molecular orbital theory that concentrates on the d orbitals of the central metal atom" (S&A): build symmetry-adapted linear combinations (**SALCs**, Huheey's **ligand group orbitals, LGOs**) of ligand orbitals, combine them with metal orbitals of the same symmetry, and estimate the energies from overlap and electronegativity, checked against UV/visible and photoelectron spectra ([[CH03 Molecular Orbital Theory Polyatomics]] used the same method for molecules).
+
+> [!example] Worked example · Why an antibonding level rises when mixing strengthens
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> Model a metal and ligand orbital of the same symmetry by a Hermitian two-state Hamiltonian with energies $E_m,E_l$ and off-diagonal element $V$.
+>
+> **1.** Compute its determinant after subtracting $E$ on the diagonal. The characteristic equation is $(E_m-E)(E_l-E)-|V|^2=0$.
+>
+> **2.** Solving gives $(E_m+E_l)/2\pm\sqrt{(E_m-E_l)^2/4+|V|^2}$. Increasing $|V|$ pushes the upper level up and the lower down while preserving their sum.
+>
+> **3.** If symmetry makes $V=0$, there is no avoided crossing in this model. The sign of a plotted orbital lobe alone cannot supply the splitting energy.
 
 ## 2. σ bonding in an octahedral complex
 <span class="scope-taught">taught</span> *S&A pp.484–485; Huheey pp.414–417*
@@ -148,7 +160,7 @@ e.g. I⁻ < Br⁻ < Cl⁻ < F⁻ < OH⁻ < H₂O < NH₃ < … < CN⁻ < CO (the
 9. In $T_d$, why are the metal $e$ orbitals nonbonding while in $O_h$ it is $t_{2g}$ that is nonbonding?
 10. Reduce $\Gamma_\sigma=(6,0,0,2,2,0,0,0,4,2)$ in $O_h$ (order 48) and confirm $a_{1g}+e_g+t_{1u}$.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. CFT would make the more negative OH⁻ the *stronger* field. LFT: OH⁻ is a better **π donor** (two filled π lone pairs, higher in energy than water's), raising $t_{2g}$ and shrinking $\Delta_O$.
 > 2. $d_{xy}$ has lobes between the axes with signs $+,-,+,-$ around the plane; the four σ orbitals on $\pm x$, $\pm y$ each sit on a nodal plane of $d_{xy}$ (the $xz$ or $yz$ plane), so every overlap integral is zero whatever the signs (Huheey Fig. 11.17b).
 > 3. $[\mathrm{Fe(CN)_6}]^{4-}$: 18 electrons, $a_{1g}^2t_{1u}^6e_g^4t_{2g}^6$; CN⁻ is a strong-field π acceptor: low spin, **diamagnetic**. $[\mathrm{FeF_6}]^{3-}$: 17 electrons, $a_{1g}^2t_{1u}^6e_g^4t_{2g}^3e_g^{*2}$; F⁻ is a weak-field π donor: high spin, **5 unpaired**.

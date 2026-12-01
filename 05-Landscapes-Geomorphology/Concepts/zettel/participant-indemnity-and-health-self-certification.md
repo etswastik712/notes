@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Participant Indemnity and Health Self-Certification
 
-A binding institutional safety agreement under which a field participant attests to physical and mental fitness, acknowledges individual responsibility for personal conduct, confirms parental notification, and releases the hosting institution from liability.
+> [!result] Source note
+> A binding institutional safety agreement under which a field participant attests to physical and mental fitness, acknowledges individual responsibility for personal conduct, confirms parental notification, and releases the hosting institution from liability.
 
 ## Links
 

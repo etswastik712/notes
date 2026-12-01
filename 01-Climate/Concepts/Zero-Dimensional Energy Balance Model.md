@@ -14,12 +14,12 @@ tags: [subject/climate, type/concept, taught, src/argha, src/suhas-pre, status/d
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the whole model (Argha L3–L4) · 🔵 **extra:** heat-capacity/time-scale form
 
-> [!intuition] In one picture
-> A one-number planet: keep only 'sunlight in' and 'heat out' and ignore *where* things happen. Like judging a house's temperature from the heater and the insulation alone, without knowing the room layout.
-
-> [!key] The model
+> [!model] Model · The model
 > Treat the planet as one point with temperature $T$ and heat capacity $C$:
 > $$C\frac{\mathrm dT}{\mathrm dt}=\underbrace{\tfrac14S\,[1-\alpha(T)]}_{\text{absorbed shortwave}}-\underbrace{\varepsilon\,\sigma T^4}_{\text{emitted longwave}}+F .$$
+
+> [!intuition] In one picture
+> A one-number planet: keep only 'sunlight in' and 'heat out' and ignore *where* things happen. Like judging a house's temperature from the heater and the insulation alone, without knowing the room layout.
 
 - **Assumptions:** global and time average, horizontal transport only redistributes heat, geothermal heat negligible, single temperature for the emitting surface.
 - **Steady state** ($\mathrm dT/\mathrm dt=0$): with constant $\alpha$ and $\varepsilon=1$ it gives $T_e=255$ K.

@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** spatial (Gause's *Paramecium*, Connell's barnacles), temporal (spiny mice), morphological (character displacement) and conditional (Park's *Tribolium*) niche separation ([[04-Competition_25-Aug_2026.pdf#page=25|slide 25]])
 
+> [!definition] Definition
+> Coexistence of similar species through **resource partitioning**: *spatial* (*P. caudatum* feeds in the upper layers, *P. bursaria* in the lower), *temporal* (common spiny mouse *Acomys cahirinus* nocturnal, golden spiny mouse *A. russatus* diurnal), *morphological* ([[Character Displacement]]) and **conditional** (the winner depends on physical conditions: Park's flour beetles *Tribolium confusum* and *T. castaneum*). Higher equilibrium size does not guarantee winning.
+
 > [!intuition] In one picture
 > Species with similar needs can live together if they differ along at least one axis: where they feed, when they feed, what size of food, or which conditions favour them.
-
-> [!key] Definition
-> Coexistence of similar species through **resource partitioning**: *spatial* (*P. caudatum* feeds in the upper layers, *P. bursaria* in the lower), *temporal* (common spiny mouse *Acomys cahirinus* nocturnal, golden spiny mouse *A. russatus* diurnal), *morphological* ([[Character Displacement]]) and **conditional** (the winner depends on physical conditions: Park's flour beetles *Tribolium confusum* and *T. castaneum*). Higher equilibrium size does not guarantee winning.
 
 ## How partitioning makes coexistence possible
 If species use a resource axis with centres $d$ apart and widths $\sigma$, $\alpha=\exp(-d^2/4\sigma^2)$ falls quickly with separation; partitioning is anything that lowers $\alpha$ until $\alpha_{12}\alpha_{21}<1$ and the thresholds $K_1/K_2$, $K_2/K_1$ hold ([[Lotka-Volterra Competition Model]]).

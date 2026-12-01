@@ -59,7 +59,7 @@ flowchart LR
 ## 1. The ideal gas
 <span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=2|Arijit, August notebook p. 2]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=1|Arijit, Kardar p. 1]]*
 
-> [!key] Definition
+> [!definition] Definition
 > An **ideal gas** obeys
 > $$PV=Nk_BT\ (=nRT),\qquad E=E(T)\ \text{(independent of $V$)}.$$
 > It is the dilute limit of every real gas ([[TH01 Temperature and the Zeroth Law]] §4); the second property follows from the first (proved in [[TH05 Potentials Maxwell Relations Stability and the Third Law]]) and is checked by **Joule's free expansion** ([[TH02 Work Heat and the First Law]] §4). Then $\kappa_T=1/P$, $\alpha_P=1/T$ and $C_P-C_V=Nk_B$.
@@ -81,7 +81,8 @@ $$C_V=\frac f2Nk_B,\qquad C_P=C_V+Nk_B=\frac{f+2}2Nk_B,\qquad\boxed{\ \gamma\equ
 | diatomic (N$_2$, O$_2$), rotation active, vibration frozen | 5 | 5/2 | 7/2 | $7/5=1.400$ |
 | polyatomic non-linear (rotating), vibrations frozen | 6 | 3 | 4 | $4/3=1.333$ |
 
-**Air** is mostly N$_2$ and O$_2$, so $\gamma=1.40$, $c_v=\tfrac52R_d=717.5$ and $c_p=\tfrac72R_d=1004.5$ J kg$^{-1}$K$^{-1}$ (checked). The vibrational modes of N$_2$ and O$_2$ are frozen at ordinary temperatures because $\hbar\omega\gg k_BT$; whether a mode counts is decided by the ratio $x=\hbar\omega/k_BT$ ([[QM05 The Harmonic Oscillator]], [[TH06 From Kinetic Theory to Statistical Mechanics]]). In CO$_2$ the $15\,\mu$m bend has $x=3.3$ at 288 K, so it is **partly** excited: $0.43k_B$ of heat capacity per mode, and the bend is doubly degenerate, so about $0.86k_B$ per molecule in all.
+> [!definition] Definition
+> **Air** is mostly N$_2$ and O$_2$, so $\gamma=1.40$, $c_v=\tfrac52R_d=717.5$ and $c_p=\tfrac72R_d=1004.5$ J kg$^{-1}$K$^{-1}$ (checked). The vibrational modes of N$_2$ and O$_2$ are frozen at ordinary temperatures because $\hbar\omega\gg k_BT$; whether a mode counts is decided by the ratio $x=\hbar\omega/k_BT$ ([[QM05 The Harmonic Oscillator]], [[TH06 From Kinetic Theory to Statistical Mechanics]]). In CO$_2$ the $15\,\mu$m bend has $x=3.3$ at 288 K, so it is **partly** excited: $0.43k_B$ of heat capacity per mode, and the bend is doubly degenerate, so about $0.86k_B$ per molecule in all.
 
 ![[fig_th03_gas.png]]
 *Figure TH3.1. A: temperature after reversible adiabatic compression of a gas initially at 300 K. B: the speed of sound in air, adiabatic and isothermal. C: $\gamma=1+2/f$.*
@@ -98,16 +99,25 @@ The **adiabatic** condition $\bar\mathrm dQ=0$ gives
 $$\frac{\mathrm dP}P+\frac53\frac{\mathrm dV}V=0\ \Longrightarrow\ \boxed{\ PV^\gamma=\text{const},\quad\gamma=\frac53\ }$$
 The adiabats are distinct from the isotherms ($PV=$ const) and steeper; two of each intersect to make a **Carnot cycle** ([[TH04 The Second Law Carnot Engines and Entropy]]). The assumption $E\propto T$ is not necessary: the lecture notes that adiabatics can be constructed for any $E(T)$ (and for any two-parameter system $E(J,x)$).
 
-> [!derivation] Compare slopes at the same state
-> The [[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=4|notebook, p. 4]] compares an isotherm and an adiabat through the same $(P,V)$. Differentiating $PV=\mathrm{const}$ gives $(\partial P/\partial V)_T=-P/V$. Differentiating $PV^\gamma=\mathrm{const}$ along the reversible adiabat gives $(\partial P/\partial V)_S=-\gamma P/V$ for constant $\gamma$. For an ideal gas with positive heat capacities, $\gamma>1$, so the adiabat is steeper in magnitude. These are the same two compressibilities used in the sound-speed calculation.
+> [!derivation] Derivation · Compare slopes at the same state
+> **1.** The [[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=4|notebook, p. 4]] compares an isotherm and an adiabat through the same $(P,V)$.
+>
+> **2.** Differentiating $PV=\mathrm{const}$ gives $(\partial P/\partial V)_T=-P/V$. Differentiating $PV^\gamma=\mathrm{const}$ along the reversible adiabat gives $(\partial P/\partial V)_S=-\gamma P/V$ for constant $\gamma$.
+>
+> **3.** For an ideal gas with positive heat capacities, $\gamma>1$, so the adiabat is steeper in magnitude. These are the same two compressibilities used in the sound-speed calculation.
 
-> [!derivation] General $\gamma$ (taught)
-> [[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=3|Arijit, pp. 3–4]] gives the constant-heat-capacity adiabat. The other equivalent forms and work expression below are worked out here (🔵 extra · beyond).
-> With $\bar\mathrm dQ=C_V\mathrm dT+P\,\mathrm dV$ and $P=Nk_BT/V$: for $\bar\mathrm dQ=0$,
+> [!derivation] Derivation · General $\gamma$ (taught)
+> **1.** [[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=3|Arijit, pp. 3–4]] gives the constant-heat-capacity adiabat.
+>
+> **2.** The other equivalent forms and work expression below are worked out here (🔵 extra · beyond).
+>
+> **3.** With $\bar\mathrm dQ=C_V\mathrm dT+P\,\mathrm dV$ and $P=Nk_BT/V$: for $\bar\mathrm dQ=0$,
 > $$C_V\frac{\mathrm dT}T+Nk_B\frac{\mathrm dV}V=0\ \Rightarrow\ TV^{Nk_B/C_V}=\text{const}.$$
 > Since $Nk_B/C_V=(C_P-C_V)/C_V=\gamma-1$:
 > $$\boxed{\ TV^{\gamma-1}=\text{const},\qquad PV^\gamma=\text{const},\qquad T^\gamma P^{1-\gamma}=\text{const}\ }$$
-> (the last two follow with $PV=Nk_BT$). The **work** done by the gas along the adiabat is $W_{\rm by}=-\Delta E=C_V(T_1-T_2)=\dfrac{P_1V_1-P_2V_2}{\gamma-1}$.
+> (the last two follow with $PV=Nk_BT$).
+>
+> **4.** The **work** done by the gas along the adiabat is $W_{\rm by}=-\Delta E=C_V(T_1-T_2)=\dfrac{P_1V_1-P_2V_2}{\gamma-1}$.
 
 > [!example] Compressing air (recomputed)
 > Reversible adiabatic compression of air ($\gamma=1.4$) from 300 K and 1 atm by a **volume ratio 10**: $T_2=300\times10^{0.4}=754$ K, $P_2=10^{1.4}=25.1$ atm. By a ratio **15** (a diesel engine): $T_2=886$ K and $P_2=44.3$ atm, well above the ignition temperature of diesel fuel; the work done **on** the gas per mole is $C_V(T_2-T_1)=20.79\times586=12.2$ kJ. A bicycle pump heats by the same mechanism: compression is fast compared with heat loss, so it is nearly adiabatic.
@@ -218,7 +228,7 @@ In an ordinary sound wave with negligible heat diffusion over a cycle, the compr
 9. **Compressibility.** Show that $\kappa_S=\kappa_T/\gamma$ for the ideal gas and that $c=1/\sqrt{\rho\kappa_S}$.
 10. **Foehn.** Air at 10 °C rises over a mountain from 500 m to 2500 m, cooling at the moist rate 5 K km$^{-1}$ on the way up (condensation), then descends dry to 500 m on the lee side. Find its final temperature.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $\bar\mathrm dQ=\mathrm d(\tfrac52PV)+P\mathrm dV=\tfrac52V\mathrm dP+\tfrac72P\mathrm dV=0\Rightarrow\mathrm dP/P+\tfrac75\mathrm dV/V=0\Rightarrow PV^{7/5}$ const.
 > 2. $T_2=300\times15^{0.4}=886$ K; $P_2=15^{1.4}=44.3$ atm; $W_{\rm on}=C_V(T_2-T_1)=\tfrac52R\times586=12.2$ kJ.
 > 3. $P_2=1\times2^{-1.4}=0.379$ atm; $T_2=300\times2^{-0.4}=227.4$ K; $W_{\rm by}=(P_1V_1-P_2V_2)/(\gamma-1)=61.3$ J; isothermal: $P_1V_1\ln2=101.3\times0.693=70.2$ J. Less work adiabatically because the gas cools.

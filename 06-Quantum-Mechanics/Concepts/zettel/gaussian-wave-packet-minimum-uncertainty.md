@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Gaussian Wave Packet Minimum Uncertainty
 
-A wave packet with a Gaussian spatial profile whose position-space and momentum-space standard deviations exactly saturate the Heisenberg uncertainty bound Delta x Delta p = hbar / 2.
+> [!result] Source note
+> A wave packet with a Gaussian spatial profile whose position-space and momentum-space standard deviations exactly saturate the Heisenberg uncertainty bound Delta x Delta p = hbar / 2.
 
 $$\psi(x) = \frac{1}{(2\pi\sigma^2)^{1/4}} \exp\left( -\frac{(x - x_0)^2}{4\sigma^2} + ik_0 x \right)$$
 

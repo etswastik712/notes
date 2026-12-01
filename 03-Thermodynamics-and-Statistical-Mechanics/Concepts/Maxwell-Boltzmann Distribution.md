@@ -15,11 +15,11 @@ tags: [subject/thermo, type/concept, extra/book, extra/beyond, src/lecture-notes
 > [!syllabus] In the syllabus vs extra
 > 🟡 **extra · book:** `KTG_Chapter.pdf` §1.3. · 🔵 **extra · beyond:** atmospheric escape.
 
+> [!definition] Definition
+> $f(v)=4\pi\big(m/2\pi k_BT\big)^{3/2}v^2e^{-mv^2/2k_BT}$; $v_{mp}=\sqrt{2k_BT/m}$, $\langle v\rangle=\sqrt{8k_BT/\pi m}$, $v_{rms}=\sqrt{3k_BT/m}$. Fraction above $xv_{mp}$: $\operatorname{erfc}x+\frac2{\sqrt\pi}xe^{-x^2}$.
+
 > [!intuition] In one picture
 > Most molecules move near the typical speed; few are very slow or very fast, with a Gaussian-in-velocity tail.
-
-> [!key] Definition
-> $f(v)=4\pi\big(m/2\pi k_BT\big)^{3/2}v^2e^{-mv^2/2k_BT}$; $v_{mp}=\sqrt{2k_BT/m}$, $\langle v\rangle=\sqrt{8k_BT/\pi m}$, $v_{rms}=\sqrt{3k_BT/m}$. Fraction above $xv_{mp}$: $\operatorname{erfc}x+\frac2{\sqrt\pi}xe^{-x^2}$.
 
 ## Numbers
 N$_2$, 300 K: $422$, $476$, $517$ m s$^{-1}$; $4.6\%$ above $2v_{mp}$, $0.044\%$ above $3v_{mp}$. He: $1116$, $1260$, $1367$. $v_{rms}/v_{esc}$: N$_2$ $0.046$, He $0.12$, H$_2$ $0.17$: why Earth loses H$_2$.

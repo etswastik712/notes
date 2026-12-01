@@ -28,6 +28,12 @@ tags: [subject/nuclear-particle, type/chapter, extra/book, extra/beyond, src/boo
 > - Construct charge, strangeness and baryon number from quark content.
 > - Apply parity and charge conjugation to simple particle states.
 
+> [!definition] Definition · Flavour, isospin and CP
+> Flavour distinguishes quark species. Isospin is an approximate internal rotation of the light up and down quarks. CP combines particle–antiparticle exchange and spatial inversion.
+
+> [!assumption] Assumption · Interaction-specific selection rules
+> Apply a symmetry constraint only to interactions that respect it to the desired accuracy. Isospin and CP conservation in the examples are approximations with identifiable breaking effects.
+
 ## Choose the quantum numbers that track the interaction
 
 <span class="scope-extra-book">extra · book</span> *Griffiths chs. 1–2, 4–5; Avtar group.product-representations*
@@ -50,7 +56,10 @@ Take the pion states as an isospin triplet with $m=+1,0,-1$, and $(p,n)$ as a sp
 $$
 |3/2,1/2\rangle=\sqrt{2/3}\,|\pi^0p\rangle+\sqrt{1/3}\,|\pi^+n\rangle
 $$
-up to a consistent phase convention. If an isospin-$3/2$ resonance couples only via the strong interaction and phase space is approximately equal, these coefficients predict a ratio of rates $2:1$ into the two charge channels. Physical masses and electromagnetic effects perturb the equal-phase-space estimate.
+> [!derivation] Derivation
+> **1.** up to a consistent phase convention.
+>
+> **2.** If an isospin-$3/2$ resonance couples only via the strong interaction and phase space is approximately equal, these coefficients predict a ratio of rates $2:1$ into the two charge channels. Physical masses and electromagnetic effects perturb the equal-phase-space estimate.
 
 > [!example] Follow charges and flavour through both products · 🔵 Extra beyond
 > Both $\pi^0p$ and $\pi^+n$ carry charge $+1$ and baryon number one. Isospin does more than reject forbidden total charges. The normalised product decomposition fixes relative amplitudes for the allowed charge modes under its symmetry assumptions.
@@ -73,9 +82,12 @@ Parity sends $\mathbf x\to-\mathbf x$; a relative orbital state of angular momen
 
 ### Check discrete quantum numbers before constructing a process
 
-The neutral pion has $J^{PC}=0^{-+}$ in the simple $L=S=0$ description. Two photons each change sign under charge conjugation, and their product is even. Their two-photon invariant mass identifies a pion peak as in [[NP01 Scales Relativistic Kinematics and Thresholds]]. A charged meson on its own is generally not a charge-conjugation eigenstate because $C$ changes its charge, even though its neutral partner in a multiplet can have a defined eigenvalue. Orbital parity ties a spatial inversion to $(-1)^L$, but total parity also includes each constituent's intrinsic factor.
-
-Consider neutral kaons. Strong production labels a strangeness eigenstate, while weak evolution can mix it with the opposite strangeness state. If CP were exact the mixtures proportional to $K^0\pm\bar K^0$ in a suitable phase convention would have definite CP and their decays would obey the corresponding channel selection. A small observed wrong-CP decay and interference reveal the approximation's limits. Quantitative mixing uses eigenvalues of an effective Hamiltonian with both mass and width, developed conceptually in [[NP07 Weak Interactions Mixing and Neutrinos]].
+> [!derivation] Derivation
+> **1.** The neutral pion has $J^{PC}=0^{-+}$ in the simple $L=S=0$ description. Two photons each change sign under charge conjugation, and their product is even. Their two-photon invariant mass identifies a pion peak as in [[NP01 Scales Relativistic Kinematics and Thresholds]]. A charged meson on its own is generally not a charge-conjugation eigenstate because $C$ changes its charge, even though its neutral partner in a multiplet can have a defined eigenvalue. Orbital parity ties a spatial inversion to $(-1)^L$, but total parity also includes each constituent's intrinsic factor.
+>
+> **2.** Consider neutral kaons. Strong production labels a strangeness eigenstate, while weak evolution can mix it with the opposite strangeness state.
+>
+> **3.** If CP were exact the mixtures proportional to $K^0\pm\bar K^0$ in a suitable phase convention would have definite CP and their decays would obey the corresponding channel selection. A small observed wrong-CP decay and interference reveal the approximation's limits. Quantitative mixing uses eigenvalues of an effective Hamiltonian with both mass and width, developed conceptually in [[NP07 Weak Interactions Mixing and Neutrinos]].
 
 > [!pitfall] An exact symmetry and an approximate one make different predictions
 > Electric charge conservation rules out a channel outright. Approximate strong isospin motivates ratios and recognisable multiplets, with residual differences allowed. Weak interactions can violate parity even though charge remains conserved.
@@ -87,18 +99,31 @@ Consider neutral kaons. Strong production labels a strangeness eigenstate, while
 
 <span class="scope-extra-book">extra · book</span> *Griffiths, neutral mesons · CP-conserving limit, $\hbar=1$*
 
-Strong interactions distinguish $|K^0\rangle=|d\bar s\rangle$ from $|\bar K^0\rangle=|s\bar d\rangle$ by strangeness. Weak interactions can connect them through intermediate states. The basis picked by strong production therefore need not diagonalise subsequent evolution. Choose phases so that CP interchanges these flavour states. If the effective weak evolution conserves CP, its eigenstates can be chosen as $|K_\pm\rangle=(|K^0\rangle\pm|\bar K^0\rangle)/\sqrt2$. The sum and difference acquire opposite CP signs by direct exchange.
-
-Prepare $K^0$ at time zero. Each component acquires $e_\pm(t)=\exp[-im_\pm t-\Gamma_\pm t/2]$ in proper time. The half width in the amplitude follows from squaring it to obtain survival probability. Projection back onto the two flavour states gives amplitudes $(e_++e_-)/2$ and $(e_+-e_-)/2$. Taking their absolute squares,
-$$
-P_{K^0,\bar K^0}(t)=\tfrac14
-\left[e^{-\Gamma_+t}+e^{-\Gamma_-t}
-\ \mathbin{\pm}\ 2e^{-(\Gamma_++\Gamma_-)t/2}\cos((m_+-m_-)t)\right],
-$$
-with the upper sign for $K^0$. At $t=0$ the probabilities are one and zero. Their sum at later times is $(e^{-\Gamma_+t}+e^{-\Gamma_-t})/2$. The missing probability is in decay products. If both widths vanish these become ordinary complementary oscillation probabilities. If the masses coincide but the widths differ, the short-lived component is filtered out and the surviving state can still project onto the other flavour.
+> [!model] Model · Neutral-kaon mixing with conserved CP
+> Represent a flavour state by two CP propagation eigenstates with independent masses and decay widths. The observed flavour probabilities then include interference and survival.
 
 > [!intuition] A long flight makes a state selection
 > A detector far downstream mainly sees whichever propagation component survives the flight. A detector using a strong interaction there again selects a flavour. These are two experimentally different questions one can ask of the same state.
+
+> [!derivation]+ Derivation · Neutral-kaon mixing with conserved CP
+>
+> **1. Choose the propagation basis.**
+>
+> Strong interactions distinguish $|K^0\rangle=|d\bar s\rangle$ from $|\bar K^0\rangle=|s\bar d\rangle$ by strangeness. Weak interactions can connect them through intermediate states. The basis picked by strong production therefore need not diagonalise subsequent evolution. Choose phases so that CP interchanges these flavour states. If the effective weak evolution conserves CP, its eigenstates can be chosen as $|K_\pm\rangle=(|K^0\rangle\pm|\bar K^0\rangle)/\sqrt2$. The sum and difference acquire opposite CP signs by direct exchange.
+>
+> **2. Evolve each component and project onto flavour.**
+>
+> Prepare $K^0$ at time zero. Each component acquires $e_\pm(t)=\exp[-im_\pm t-\Gamma_\pm t/2]$ in proper time. The half width in the amplitude follows from squaring it to obtain survival probability. Projection back onto the two flavour states gives amplitudes $(e_++e_-)/2$ and $(e_+-e_-)/2$. Taking their absolute squares,
+> $$
+> P_{K^0,\bar K^0}(t)=\tfrac14
+> \left[e^{-\Gamma_+t}+e^{-\Gamma_-t}
+> \ \mathbin{\pm}\ 2e^{-(\Gamma_++\Gamma_-)t/2}\cos((m_+-m_-)t)\right],
+> $$
+> with the upper sign for $K^0$.
+>
+> **3. Check probability including the decay channels.**
+>
+> At $t=0$ the probabilities are one and zero. Their sum at later times is $(e^{-\Gamma_+t}+e^{-\Gamma_-t})/2$. The missing probability is in decay products. If both widths vanish these become ordinary complementary oscillation probabilities. If the masses coincide but the widths differ, the short-lived component is filtered out and the surviving state can still project onto the other flavour.
 
 CP conservation is a simplifying input to this calculation. In real kaons the long- and short-lived states have small CP impurities. Extracting the direct and indirect CP-violating parameters from kaon data is outside this two-state example.
 
@@ -138,7 +163,7 @@ flowchart LR
 1. Find charge and baryon number for $udd$.
 2. Find $J^{PC}$ for neutral flavour-self-conjugate $q\bar q$ with $L=S=0$.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $0$ and $1$, the neutron valence assignment.
 > 2. $0^{-+}$.
 
@@ -148,7 +173,7 @@ flowchart LR
 
 For a baryon with valence content $sss$, assume the spin and orbital state belongs to the lowest spatially symmetric shell and the colour part is the SU(3) singlet. Determine the charge, strangeness, baryon number and allowed total spin for this pattern.
 
-> [!derivation]- Worked solution
+> [!solution]- Worked solution
 > 1. Each strange quark contributes charge $-1/3$, strangeness $-1$ and baryon number $1/3$. The aggregate gives $Q=-1$, $S=-3$, $B=1$.
 > 2. Three identical flavours mean the flavour factor is symmetric. The lowest spatial product is symmetric by assumption. The colour singlet is totally antisymmetric. Thus the spin factor must be totally symmetric for the entire identical-quark state to be antisymmetric.
 > 3. The symmetric sector of three spin-halves is the $J=3/2$ multiplet. Starting at $|\uparrow\uparrow\uparrow\rangle$ and lowering gives four symmetric vectors. Mixed-symmetry spin-$1/2$ states have the wrong permutation behaviour for this particular spatial and flavour assignment. The valence pattern describes the usual $\Omega^-$ classification.

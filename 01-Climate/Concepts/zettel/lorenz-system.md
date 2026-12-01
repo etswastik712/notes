@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Lorenz System
 
-A deterministic system of three coupled, non-linear ordinary differential equations originally formulated to model atmospheric convection between a lower heated boundary and an upper cooled boundary. For particular parameter values, it serves as a canonical model exhibiting sensitive dependence on initial conditions and chaotic behavior.
+> [!result] Source note
+> A deterministic system of three coupled, non-linear ordinary differential equations originally formulated to model atmospheric convection between a lower heated boundary and an upper cooled boundary. For particular parameter values, it serves as a canonical model exhibiting sensitive dependence on initial conditions and chaotic behavior.
 
 $$\frac{dx}{dt} = \sigma(y - x)$$
 

@@ -154,10 +154,23 @@ Problems are grouped by chapter; each states what is given and asks for a specif
 > A barchan dune $H=3$ m high experiences a sand flux $Q_s=12 \mathrm{m^2yr^{-1}}$. How far does it migrate in a decade, and how does this compare with a neighbouring $H=15$ m dune under the same wind?\\[4pt]
 > **Solution.** $u_d=Q_s/H=12/3=4 \mathrm{m yr^{-1}}$; in $10$ yr, $40$ m. The larger dune: $u_d=12/15=0.8 \mathrm{m yr^{-1}}$, $8$ m in a decade – five times slower, illustrating $u_d\propto1/H$ (§17.3).
 
+> [!example] Worked example · Check an erosion-rate answer with two independent units
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> A basin of area $2$ square kilometres exports $600$ cubic metres of solid material in one year. Assume uniform source erosion and no change in sediment storage.
+>
+> **1.** Convert $2$ square kilometres to $2\times10^6$ square metres. Divide the exported volume by area to obtain $3\times10^{-4}$ metres of mean lowering.
+>
+> **2.** The resulting rate is $0.30$ mm per year. Multiplying it by area recovers the original volume per year, an independent dimensional check.
+>
+> **3.** If the river is emptying a pre-existing sediment store, export can exceed contemporaneous bedrock production. The numerical conversion still holds but the inferred erosion rate changes meaning.
+
 ## Map of this chapter
 > [!connection] How LS99 connects
 > **Previous:** [[LS17 Aeolian Landscapes]] · **Next:** (end).
 > **Other subjects:** [[Climate - Course Map]] (weathering and the carbon cycle, glaciation, orographic rainfall), [[Thermodynamics and Statistical Mechanics - Course Map]] (heat conduction and diffusion), [[Evolution of Earth and Life - Course Map]] (plate tectonics and landscapes through geological time), [[Waves - Course Map]] (diffusion and wave equations).
+
+
 
 ## Provenance
 > [!provenance]- Source map for this chapter

@@ -59,7 +59,7 @@ flowchart LR
 ## 1. Lie algebras
 <span class="scope-taught">taught</span> *Source: DG17, DG19* · <span class="scope-extra-book">extra · book</span> *Lee Example 8.36*
 
-> [!key] Definition (DG17)
+> [!definition] Definition (DG17)
 > A **Lie algebra** is a real vector space $\mathfrak g$ with a map $[\cdot,\cdot]:\mathfrak g\times\mathfrak g\to\mathfrak g$ that is (i) **bilinear**, (ii) **antisymmetric** $[X,Y]=-[Y,X]$, (iii) satisfies the **Jacobi identity** $[X,[Y,Z]]+[Y,[Z,X]]+[Z,[X,Y]]=0$. A **subalgebra** is a subspace closed under the bracket; a **Lie algebra homomorphism** is a linear map $A:\mathfrak g_1\to\mathfrak g_2$ with $A[X,Y]=[AX,AY]$; an **isomorphism** is a bijective homomorphism.
 
 > [!example] The standard examples (DG17)
@@ -72,15 +72,16 @@ flowchart LR
 ## 2. Left-invariant vector fields and $\mathrm{Lie}(G)$
 <span class="scope-taught">taught</span> *Source: DG17, DG19–DG20* · <span class="scope-extra-book">extra · book</span> *[[John M. Lee - Introduction to Smooth Manifolds.pdf#page=207|Lee Prop. 8.33, p. 189]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=209|Lee Thm 8.37, p. 191]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=210|Lee Cor. 8.38–8.39, p. 192]]*
 
-> [!key] Definition and closure (DG17; Lee Prop. 8.33)
+> [!definition] Definition and closure (DG17; Lee Prop. 8.33)
 > A vector field $X$ on a Lie group $G$ is **left-invariant** if it is $L_g$-related to itself for every $g$, i.e. $d(L_g)_{g'}(X_{g'})=X_{gg'}$ for all $g,g'$ (equivalently $(L_g)_*X=X$). $\mathrm{Lie}(G)$ is the set of **smooth** left-invariant fields; it is a linear subspace of $\mathfrak X(G)$.
 >
 > **$\mathrm{Lie}(G)$ is a Lie subalgebra of $\mathfrak X(G)$.** *Proof.* If $X,Y$ are left-invariant, then by naturality ([[DM10 Vector Fields and Lie Brackets]] §4, Cor. 8.31) $(L_g)_*[X,Y]=[(L_g)_*X,(L_g)_*Y]=[X,Y]$. $\square$
 
-> [!key] Theorem 8.37 (DG17): the evaluation map
+> [!theorem] Theorem 8.37 (DG17): the evaluation map
 > $\varepsilon:\mathrm{Lie}(G)\to T_eG$, $X\mapsto X_e$, is a **linear isomorphism**. In particular $\dim\mathrm{Lie}(G)=\dim G$, and $T_eG$ carries the Lie bracket $[v,w]=[\tilde v,\tilde w]_e$, where $\tilde v_g=d(L_g)_e(v)$.
->
-> *Proof.* *Linear* and *injective:* a left-invariant $X$ satisfies $X_g=d(L_g)_e(X_e)$, so $X_e=0$ forces $X=0$. *Surjective:* for $v\in T_eG$ put $V_g=d(L_g)_e(v)$. It is left-invariant: $d(L_h)_g(V_g)=d(L_{hg})_e(v)=V_{hg}$. It is **smooth**: choose a curve $\gamma$ with $\gamma'(0)=v$; for $f\in C^\infty(G)$,
+
+> [!proof] Proof of Theorem 8.37
+> *Linear* and *injective:* a left-invariant $X$ satisfies $X_g=d(L_g)_e(X_e)$, so $X_e=0$ forces $X=0$. *Surjective:* for $v\in T_eG$ put $V_g=d(L_g)_e(v)$. It is left-invariant: $d(L_h)_g(V_g)=d(L_{hg})_e(v)=V_{hg}$. It is **smooth**: choose a curve $\gamma$ with $\gamma'(0)=v$; for $f\in C^\infty(G)$,
 > $$(Vf)(g)=d(L_g)_e(v)\,f=v(f\circ L_g)=\frac{d}{dt}\Big|_{t=0}f\big(g\gamma(t)\big),$$
 > and $(t,g)\mapsto f(g\gamma(t))$ is smooth, so its $t$-derivative at $0$ is smooth in $g$. By the smoothness criterion ([[DM10 Vector Fields and Lie Brackets]] §1, Prop 8.14), $V$ is smooth. $\square$
 
@@ -98,10 +99,11 @@ flowchart LR
 ## 3. $\mathrm{Lie}(GL(n,\mathbb R))=\mathfrak{gl}(n,\mathbb R)$ and the classical Lie algebras
 <span class="scope-taught">taught</span> *Source: DG19–DG20, HW5 Q3, HW7 Q3a* · <span class="scope-extra-book">extra · book</span> *[[John M. Lee - Introduction to Smooth Manifolds.pdf#page=211|Lee Prop. 8.41, p. 193]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=215|Lee Thm 8.46, Ex. 8.47, p. 197]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=216|Lee Prop. 8.48, p. 198]]*
 
-> [!key] Proposition 8.41 (DG20)
+> [!proposition] Proposition 8.41 (DG20)
 > The composition $\mathrm{Lie}(GL(n,\mathbb R))\xrightarrow{\varepsilon}T_IGL(n,\mathbb R)\cong M(n,\mathbb R)$ is a **Lie algebra isomorphism** when $M(n,\mathbb R)$ carries the commutator $[A,B]=AB-BA$.
->
-> *Proof.* Use the global coordinates $x^{ij}$ on $M(n,\mathbb R)\supset GL(n)$. Left translation $L_X(Y)=XY$ is linear in $Y$, so $d(L_X)_I(A)=XA$ and the left-invariant field with $\tilde A_I=A$ is $\tilde A_X=XA=\sum_{i,j,k}x^{ik}A^{kj}\,\partial/\partial x^{ij}$. By the coordinate formula, the $(i,j)$ component of $[\tilde A,\tilde B]$ at $X$ is $\tilde A\big((XB)_{ij}\big)-\tilde B\big((XA)_{ij}\big)=(XAB)_{ij}-(XBA)_{ij}$, i.e. $[\tilde A,\tilde B]_X=X(AB-BA)$: the left-invariant field of $AB-BA$. $\square$ (Checked exactly with symbolic $2\times2$ entries and for specific integer $3\times3$ matrices.)
+
+> [!proof] Proof of Proposition 8.41
+> Use the global coordinates $x^{ij}$ on $M(n,\mathbb R)\supset GL(n)$. Left translation $L_X(Y)=XY$ is linear in $Y$, so $d(L_X)_I(A)=XA$ and the left-invariant field with $\tilde A_I=A$ is $\tilde A_X=XA=\sum_{i,j,k}x^{ik}A^{kj}\,\partial/\partial x^{ij}$. By the coordinate formula, the $(i,j)$ component of $[\tilde A,\tilde B]$ at $X$ is $\tilde A\big((XB)_{ij}\big)-\tilde B\big((XA)_{ij}\big)=(XAB)_{ij}-(XBA)_{ij}$, i.e. $[\tilde A,\tilde B]_X=X(AB-BA)$: the left-invariant field of $AB-BA$. $\square$ (Checked exactly with symbolic $2\times2$ entries and for specific integer $3\times3$ matrices.)
 
 > [!key] The classical Lie algebras as tangent spaces (HW5 Q3, HW7 Q3a; Lee Thm 8.46, Ex. 8.47)
 > If $H\le G$ is a Lie subgroup, the inclusion is an injective homomorphism, so $\mathrm{Lie}(H)\cong\{X\in\mathrm{Lie}(G):X_e\in T_eH\}$ is a **subalgebra** of $\mathfrak g$ (Thm 8.46; by Thm 8.44 below). For the embedded subgroups obtained as level sets, $T_IH$ is the **kernel of the differential at $I$** ([[DM06 Submanifolds]], [[DM09 Group Actions and Semidirect Products]]):
@@ -118,10 +120,11 @@ flowchart LR
 ## 4. Induced Lie algebra homomorphisms
 <span class="scope-taught">taught</span> *Source: DG17–DG19, HW6 Q6–Q7, HW7 Q2* · <span class="scope-extra-book">extra · book</span> *[[John M. Lee - Introduction to Smooth Manifolds.pdf#page=213|Lee Thm 8.44, p. 195]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=214|Lee Prop. 8.45, p. 196]]*
 
-> [!key] Theorem 8.44 (DG17, DG19)
+> [!theorem] Theorem 8.44 (DG17, DG19)
 > Let $F:G\to H$ be a Lie group homomorphism. For every $X\in\mathrm{Lie}(G)$ there is a **unique** $Y\in\mathrm{Lie}(H)$ that is $F$-related to $X$; the map $F_*:X\mapsto Y$ is a **Lie algebra homomorphism**, and under $\varepsilon$ it is the differential: $(F_*X)_e=dF_e(X_e)$.
->
-> *Proof.* Let $Y$ be the left-invariant field on $H$ with $Y_e=dF_e(X_e)$. $F$-relatedness: from $F\circ L_g=L_{F(g)}\circ F$, $dF_g(X_g)=dF_g\,d(L_g)_e(X_e)=d(L_{F(g)})_e\,dF_e(X_e)=Y_{F(g)}$. Uniqueness: an $F$-related $Y'\in\mathrm{Lie}(H)$ has $Y'_e=Y'_{F(e)}=dF_e(X_e)$, and a left-invariant field is determined by its value at $e$. Homomorphism: if $X_i\sim_FY_i$ then $[X_1,X_2]\sim_F[Y_1,Y_2]$ (naturality, Prop 8.30) and $[Y_1,Y_2]\in\mathrm{Lie}(H)$, so by uniqueness $F_*[X_1,X_2]=[Y_1,Y_2]$. $\square$
+
+> [!proof] Proof of Theorem 8.44
+> Let $Y$ be the left-invariant field on $H$ with $Y_e=dF_e(X_e)$. $F$-relatedness: from $F\circ L_g=L_{F(g)}\circ F$, $dF_g(X_g)=dF_g\,d(L_g)_e(X_e)=d(L_{F(g)})_e\,dF_e(X_e)=Y_{F(g)}$. Uniqueness: an $F$-related $Y'\in\mathrm{Lie}(H)$ has $Y'_e=Y'_{F(e)}=dF_e(X_e)$, and a left-invariant field is determined by its value at $e$. Homomorphism: if $X_i\sim_FY_i$ then $[X_1,X_2]\sim_F[Y_1,Y_2]$ (naturality, Prop 8.30) and $[Y_1,Y_2]\in\mathrm{Lie}(H)$, so by uniqueness $F_*[X_1,X_2]=[Y_1,Y_2]$. $\square$
 
 > [!key] Functoriality (Lee Prop. 8.45) and consequences
 > $(G\xrightarrow{F}H\xrightarrow{F'}K)_*=F'_*\circ F_*$ and $(\mathrm{Id}_G)_*=\mathrm{Id}$; hence **an isomorphism of Lie groups induces an isomorphism of Lie algebras** (DG18). Three applications:
@@ -133,10 +136,12 @@ flowchart LR
 ## 5. $\mathfrak{so}(3)\cong(\mathbb R^3,\times)\cong\mathfrak{su}(2)$
 <span class="scope-taught">taught</span> *Source: HW7 Q3b* · <span class="scope-extra-book">extra · book</span> *Lee Ex. 8.47; spin: [[QM09 The Stern-Gerlach Experiment and Spin]]* · <span class="scope-extra-beyond">extra · beyond</span> *numerics*
 
-> [!key] HW7 Q3b
+> [!proposition] HW7 Q3b
 > The map $\hat{\ }:\mathbb R^3\to\mathfrak{so}(3)$, $\omega\mapsto\hat\omega$ with $\hat\omega v=\omega\times v$ (the skew matrix $\begin{pmatrix}0&-\omega_3&\omega_2\\\omega_3&0&-\omega_1\\-\omega_2&\omega_1&0\end{pmatrix}$) is a linear isomorphism onto the skew matrices (dimension $3$), and
 > $$[\hat\omega,\hat\eta]=\widehat{\omega\times\eta}.$$
-> *Proof.* $[\hat\omega,\hat\eta]v=\omega\times(\eta\times v)-\eta\times(\omega\times v)=(\omega\times\eta)\times v$ by the Jacobi identity for $\times$. $\square$ So $\mathrm{Lie}(SO(3))\cong(\mathbb R^3,\times)$; with $E_k=\hat e_k$: $[E_x,E_y]=E_z$, $[E_y,E_z]=E_x$, $[E_z,E_x]=E_y$ (exact; checked also for $1000$ random pairs $\omega,\eta$, and skewness of every commutator).
+
+> [!proof] Proof · HW7 Q3b
+> $[\hat\omega,\hat\eta]v=\omega\times(\eta\times v)-\eta\times(\omega\times v)=(\omega\times\eta)\times v$ by the Jacobi identity for $\times$. $\square$ So $\mathrm{Lie}(SO(3))\cong(\mathbb R^3,\times)$; with $E_k=\hat e_k$: $[E_x,E_y]=E_z$, $[E_y,E_z]=E_x$, $[E_z,E_x]=E_y$ (exact; checked also for $1000$ random pairs $\omega,\eta$, and skewness of every commutator).
 
 > [!example] $\mathfrak{su}(2)$ and the double cover
 > $\mathfrak{su}(2)$ has basis $\tau_k=-\tfrac i2\sigma_k$ (Pauli matrices) with $[\tau_1,\tau_2]=\tau_3$ and cyclic: exactly the relations of $E_x,E_y,E_z$. The covering homomorphism $\mathrm{Ad}:SU(2)\to SO(3)$, $R(U)_{jk}=\tfrac12\operatorname{tr}(\sigma_jU\sigma_kU^*)$, has $d\mathrm{Ad}_I(\tau_k)=E_k$ (numerically to $1.7\times10^{-13}$), so $\mathrm{Ad}_*:\mathfrak{su}(2)\to\mathfrak{so}(3)$ is an **isomorphism** (kernel $\{\pm1\}$ is discrete, $\mathrm{Lie}(\ker)=0$ by HW7 Q2). Yet the groups differ: $t\mapsto\exp(t\tau_3)=\operatorname{diag}(e^{-it/2},e^{it/2})$ has period $4\pi$, its image rotation by angle $t$ has period $2\pi$ (figure C). *Physics:* $S_k=i\hbar\tau_k=\tfrac\hbar2\sigma_k$ satisfy $[S_j,S_k]=i\hbar\,\epsilon_{jkl}S_l$.
@@ -147,10 +152,11 @@ flowchart LR
 ## 6. Low-dimensional Lie algebras, representations, Ado
 <span class="scope-taught">taught</span> *Source: HW7 Q1, DG19–DG20* · <span class="scope-extra-book">extra · book</span> *[[John M. Lee - Introduction to Smooth Manifolds.pdf#page=217|Lee Thm 8.49, Cor. 8.50, p. 199]]*
 
-> [!key] HW7 Q1: dimensions 1 and 2
+> [!proposition] HW7 Q1: dimensions 1 and 2
 > Up to isomorphism there is exactly **one** one-dimensional real Lie algebra (abelian) and **two** two-dimensional ones: the abelian $\mathbb R^2$ and the algebra with basis $f_1,f_2$ and $[f_1,f_2]=f_2$.
->
-> *Proof.* A bracket on a $1$-dimensional space is antisymmetric bilinear, hence $0$. In dimension 2, antisymmetry and bilinearity make $[\,,]$ determined by $w=[e_1,e_2]$. If $w=0$ the algebra is abelian. If $w\ne0$ put $f_2=w$ and pick any $f_1$ with $f_1,f_2$ independent; then $[f_1,f_2]=c\,w=c\,f_2$ with $c=\det$ of the change of basis $\ne0$; replace $f_1$ by $f_1/c$. $\square$ (Verified on $100$ random structure constants.)
+
+> [!proof] Proof · HW7 Q1: dimensions 1 and 2
+> A bracket on a $1$-dimensional space is antisymmetric bilinear, hence $0$. In dimension 2, antisymmetry and bilinearity make $[\,,]$ determined by $w=[e_1,e_2]$. If $w=0$ the algebra is abelian. If $w\ne0$ put $f_2=w$ and pick any $f_1$ with $f_1,f_2$ independent; then $[f_1,f_2]=c\,w=c\,f_2$ with $c=\det$ of the change of basis $\ne0$; replace $f_1$ by $f_1/c$. $\square$ (Verified on $100$ random structure constants.)
 >
 > **Realisation in $\mathfrak{gl}(2,\mathbb R)$ without Ado:** $\mathbb R\cdot I$ (dimension 1); the diagonal matrices (abelian, dimension 2); $\mathrm{span}\{E_{11},E_{12}\}$ with $[E_{11},E_{12}]=E_{12}$ ✓ (the non-abelian one: $\mathrm{Lie}(\mathrm{Aff}(1))$, §2).
 
@@ -197,7 +203,7 @@ flowchart LR
 9. **Kernels (HW7 Q2).** Show $\ker F_*=\mathrm{Lie}(\ker F)$; compute $\mathfrak{sl}(n)$, and $\ker\mathrm{Ad}_*$ for $SU(2)\to SO(3)$.
 10. **Low dimensions (HW7 Q1).** Classify Lie algebras of dimension $1$ and $2$ and realise each in $\mathfrak{gl}(2,\mathbb R)$.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $\mathfrak{gl}(n)$: expand $[A,[B,C]]+[B,[C,A]]+[C,[A,B]]$; the twelve words $ABC,ACB,BCA,\dots$ cancel in pairs. $(\mathbb R^3,\times)$: $u\times(v\times w)=v(u\cdot w)-w(u\cdot v)$; the cyclic sum vanishes.
 > 2. On $\mathbb R^n$, $d(L_g)=\mathrm{id}$, so left-invariant fields are the constant fields $\sum c^i\partial_i$; $[\,,]=0$. On $S^1\cong\mathbb R/2\pi\mathbb Z$, $\mathrm{Lie}(S^1)=\mathbb R\,\partial_\theta$ (one-dimensional, hence abelian).
 > 3. §2 (the smoothness proof works for every $v$, hence every rough left-invariant field is $V$ for some $v=X_e$). A basis $E_i$ of $\mathrm{Lie}(G)$ is a global frame, so $TG\cong G\times\mathbb R^n$. $S^2$ has no nowhere-vanishing field (Hairy Ball), but a frame would give one.

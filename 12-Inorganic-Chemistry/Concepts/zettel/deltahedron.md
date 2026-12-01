@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Deltahedron
 
-A polyhedron in which every face is triangular, forming the foundational closed geometric parent for polyhedral borane and cluster frameworks.
+> [!result] Source note
+> A polyhedron in which every face is triangular, forming the foundational closed geometric parent for polyhedral borane and cluster frameworks.
 
 ## Links
 - used-in:: [[zettel/wade-s-rules]] — The classification of closo, nido, arachno, and hypho structural states is defined by the number of missing vertices of parent deltahedra

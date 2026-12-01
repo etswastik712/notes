@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the three historical ethics and the summary slide ([[07_Conservation Biology.pdf#page=4|slide 4]])
 
+> [!definition] Definition
+> **Preservation** (John Muir, romantic-transcendental): communion with nature is morally superior to destroying it; conclusion: preserve. **Resource conservation** (Gifford Pinchot, after Dietrich Brandis): the greatest good for the greatest number for the longest time ('Bahujan Hitay, Bahujan Sukhai'); conclusion: economic management. **Land ethic** (Aldo Leopold): 'a thing is right when it tends to preserve the integrity, stability, and beauty of the biotic community'; conclusion: conserve.
+
 > [!intuition] In one picture
 > Three answers to 'why bother?': nature is sacred (Muir), nature is a resource to use wisely (Pinchot), people are members of the land community (Leopold).
-
-> [!key] Definition
-> **Preservation** (John Muir, romantic-transcendental): communion with nature is morally superior to destroying it; conclusion: preserve. **Resource conservation** (Gifford Pinchot, after Dietrich Brandis): the greatest good for the greatest number for the longest time ('Bahujan Hitay, Bahujan Sukhai'); conclusion: economic management. **Land ethic** (Aldo Leopold): 'a thing is right when it tends to preserve the integrity, stability, and beauty of the biotic community'; conclusion: conserve.
 
 ## The three positions side by side
 | | Muir | Pinchot | Leopold |

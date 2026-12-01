@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Zorn's Lemma
 
-An axiom of set theory stating that if every chain in a non-empty partially ordered set has an upper bound in that set, then the set contains at least one maximal element.
+> [!theorem] Theorem
+> An axiom of set theory stating that if every chain in a non-empty partially ordered set has an upper bound in that set, then the set contains at least one maximal element.
 
 $$m \le x \implies x = m \quad \text{for every } x \in P$$
 

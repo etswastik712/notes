@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Single-Slit Diffraction Localization
 
-A physical mechanism confining a spatial plane wave through an aperture of width a to bound position uncertainty to Δx ≈ a. Geometrical wave diffraction across the aperture spreads transverse wavevectors, inducing a transverse momentum spread Δp_x ≈ h/a that enforces the reciprocal product Δx Δp_x ≈ h.
+> [!result] Source note
+> A physical mechanism confining a spatial plane wave through an aperture of width a to bound position uncertainty to Δx ≈ a. Geometrical wave diffraction across the aperture spreads transverse wavevectors, inducing a transverse momentum spread Δp_x ≈ h/a that enforces the reciprocal product Δx Δp_x ≈ h.
 
 $$\Delta x \approx a$$
 

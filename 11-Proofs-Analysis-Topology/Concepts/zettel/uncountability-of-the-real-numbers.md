@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Uncountability of the Real Numbers
 
-The set of real numbers R is uncountable, proven by constructing an explicit piecewise algebraic bijection between (0, 1) and R and applying the uncountability of (0, 1).
+> [!definition] Definition
+> The set of real numbers R is uncountable, proven by constructing an explicit piecewise algebraic bijection between (0, 1) and R and applying the uncountability of (0, 1).
 
 $$f(x) = \begin{cases} 1 - \frac{1}{2x} & 0 < x \le \frac{1}{2} \\ \frac{1}{2(1 - x)} - 1 & \frac{1}{2} \le x < 1 \end{cases}$$
 

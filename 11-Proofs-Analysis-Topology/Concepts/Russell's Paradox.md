@@ -15,11 +15,11 @@ tags: [subject/analysis, type/concept, extra/book, src/ai-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟡 **extra · book:** [[proofs-prems-topo.pdf#page=26|AI notes ch. 4.1]].
 
+> [!definition] Definition
+> $R=\{x:x\notin x\}$ gives $R\in R\iff R\notin R$: there is no such set. Separation fixes it: for any set $A$, $\{x\in A:x\notin x\}$ is a set and is **not** a member of $A$.
+
 > [!intuition] In one picture
 > The set of all sets that do not contain themselves would contain itself exactly when it does not.
-
-> [!key] Definition
-> $R=\{x:x\notin x\}$ gives $R\in R\iff R\notin R$: there is no such set. Separation fixes it: for any set $A$, $\{x\in A:x\notin x\}$ is a set and is **not** a member of $A$.
 
 The proof of [[Cantor's Theorem]] uses the same self-reference ($B=\{a:a\notin f(a)\}$), and shows there is no universal set.
 

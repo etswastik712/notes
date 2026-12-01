@@ -48,12 +48,16 @@ flowchart LR
 *Concept map.*
 
 ## 1. Commutators
-> [!key] Definitions
+> [!definition] Definitions
 > The **commutator** of $x,y\in G$ is $[x,y]=x^{-1}y^{-1}xy$; it equals $1$ iff $x,y$ commute ($xy=yx\iff x^{-1}y^{-1}xy=1$). The **commutator subgroup** (or **derived subgroup**) is $G'=\langle[x,y]:x,y\in G\rangle$. Notation: $x^g=g^{-1}xg$.
 
-> [!derivation] Theorem 1.1. (a) $G'$ is a **characteristic** (hence normal) subgroup. (b) $G/G'$ is Abelian. (c) For $N\trianglelefteq G$: $G/N$ is Abelian $\iff G'\le N$. Hence **$G/G'$ is the largest Abelian quotient**, and every homomorphism from $G$ to an Abelian group factors uniquely through $G/G'$.
+> [!theorem] Theorem 1.1. (a) $G'$ is a **characteristic** (hence normal) subgroup. (b) $G/G'$ is Abelian. (c) For $N\trianglelefteq G$: $G/N$ is Abelian $\iff G'\le N$. Hence **$G/G'$ is the largest Abelian quotient**, and every homomorphism from $G$ to an Abelian group factors uniquely through $G/G'$.
 > *What the proof is doing:* a commutator is *by definition* the thing that measures failure of commutativity, so killing all commutators is exactly what makes the quotient Abelian.
-> *Proof.* (a) An automorphism $\alpha$ satisfies $\alpha([x,y])=[\alpha x,\alpha y]$, so it maps the set of commutators to itself and hence $G'$ to itself. (b,c) In $G/N$: $[xN,yN]=[x,y]N$, so $G/N$ is Abelian iff every $[x,y]\in N$ iff $G'\le N$ ($N$ is a subgroup, so containing all generators means containing $G'$). The factorisation: a homomorphism $\varphi:G\to A$ with $A$ Abelian has $G/\ker\varphi\cong\operatorname{Im}\varphi$ Abelian, so $G'\le\ker\varphi$ by (c), and $\varphi$ descends to $G/G'$. ∎
+
+> [!proof] Proof of Theorem 1.1
+> **1.** (a) An automorphism $\alpha$ satisfies $\alpha([x,y])=[\alpha x,\alpha y]$, so it maps the set of commutators to itself and hence $G'$ to itself. (b,c) In $G/N$: $[xN,yN]=[x,y]N$, so $G/N$ is Abelian iff every $[x,y]\in N$ iff $G'\le N$ ($N$ is a subgroup, so containing all generators means containing $G'$).
+>
+> **2.** The factorisation: a homomorphism $\varphi:G\to A$ with $A$ Abelian has $G/\ker\varphi\cong\operatorname{Im}\varphi$ Abelian, so $G'\le\ker\varphi$ by (c), and $\varphi$ descends to $G/G'$. ∎
 
 > [!example] Commutator subgroups computed
 > $$S_3'=A_3\ (\text{so }S_3/S_3'\cong C_2),\quad S_4'=A_4,\quad A_4'=V_4,\quad V_4'=1,\quad D_4'=\langle r^2\rangle\cong C_2\ (D_4/D_4'\cong V_4),\quad A_5'=A_5.$$
@@ -63,11 +67,15 @@ flowchart LR
 > The sign homomorphism $S_n\to\{\pm1\}$ is the abelianisation of $S_n$ ($n\ge2$): *the only thing about a permutation that survives "forgetting the order of operations" is whether it is even or odd.* The same idea in other subjects: the only thing about a closed path that survives forgetting order is its winding number (the abelianisation of a fundamental group is the first homology group; outside this vault).
 
 ## 2. Simple groups
-> [!key] Definition
+> [!definition] Definition
 > A group $G\ne1$ is **simple** if its only normal subgroups are $1$ and $G$: no proper non-trivial quotient exists.
 
-> [!derivation] Theorem 2.1. An Abelian group is simple iff it is cyclic of prime order.
-> *Proof.* In an Abelian group every subgroup is normal. If $G$ is simple Abelian and $g\ne1$, then $\langle g\rangle$ is a non-trivial normal subgroup, so $\langle g\rangle=G$: $G$ is cyclic, and by Theorem 1.1 of [[GT03 Cyclic and Abelian Groups and Direct Products]] a cyclic group of order $n$ has a subgroup of each order $d\mid n$, so $n$ has no divisors besides $1,n$: $n$ is prime. Conversely $C_p$ has no subgroups other than $1,C_p$ (Lagrange). ∎
+> [!theorem] Theorem 2.1. An Abelian group is simple iff it is cyclic of prime order.
+> **1.** *Proof.* In an Abelian group every subgroup is normal.
+>
+> **2.** If $G$ is simple Abelian and $g\ne1$, then $\langle g\rangle$ is a non-trivial normal subgroup, so $\langle g\rangle=G$: $G$ is cyclic, and by Theorem 1.1 of [[GT03 Cyclic and Abelian Groups and Direct Products]] a cyclic group of order $n$ has a subgroup of each order $d\mid n$, so $n$ has no divisors besides $1,n$: $n$ is prime.
+>
+> **3.** Conversely $C_p$ has no subgroups other than $1,C_p$ (Lagrange). ∎
 
 > [!example] The non-Abelian simple groups you will meet
 > $A_5$ (order 60, simple: proved in [[GT05 Actions Conjugation and Sylow Theorems]] by the class-size argument) and, for all $n\ge5$, $A_n$ ([[GT06 Permutation Groups]]). **Hölder (1892): $A_5$ is the smallest non-Abelian simple group**; every non-Abelian group of order $<60$ has a proper non-trivial normal subgroup (Sylow arguments as in the order-12 and order-56 examples of GT05). Next: $|PSL_2(7)|=168$, $|A_6|=360$, $|PSL_2(8)|=504$ (recalled).
@@ -76,24 +84,32 @@ flowchart LR
 > *Every finite simple group is isomorphic to one of: (1) a cyclic group $C_p$; (2) an alternating group $A_n$, $n\ge5$; (3) a finite group of **Lie type** (matrix groups over finite fields, e.g. $PSL_n(q)$ and their cousins); (4) one of **26 sporadic groups**, the largest being the **Monster** of order $\approx8\times10^{53}$ (recalled).* The proof, completed in the early 21st century, is tens of thousands of journal pages by many authors; the K–S preface places the book in this context ("an impressive and convincing demonstration of the strength of its methods") and its later chapters develop techniques used in the classification. It is not proved or used here.
 
 ## 3. Minimal normal subgroups
-> [!key] Definition
+> [!definition] Definition
 > A **minimal normal subgroup** of $G$ is a normal subgroup $N\ne1$ such that no normal subgroup of $G$ lies strictly between $1$ and $N$. Every finite $G\ne1$ has one (take a non-trivial normal subgroup of smallest order). Examples (computed): $S_4$: $V_4$; $A_4$: $V_4$; $S_3$: $A_3$; $D_4$: $Z(D_4)=\langle r^2\rangle$.
 
-> [!derivation] Theorem 3.1 (Abelian minimal normal subgroups). If $N$ is an **Abelian** minimal normal subgroup of $G$, then $N$ is an **elementary Abelian $p$-group** ($N\cong C_p^k$) for some prime $p$.
+> [!theorem] Theorem 3.1 (Abelian minimal normal subgroups). If $N$ is an **Abelian** minimal normal subgroup of $G$, then $N$ is an **elementary Abelian $p$-group** ($N\cong C_p^k$) for some prime $p$.
 > *What the proof is doing:* the elements of order dividing $p$ form a subgroup that every automorphism preserves, so it is normal in $G$, and minimality leaves only one possibility.
-> *Proof.* Let $p$ divide $|N|$ and $\Omega=\{x\in N:x^p=1\}$. As $N$ is Abelian, $\Omega$ is a subgroup; $\Omega\ne1$ by Cauchy. It is **characteristic** in $N$ (automorphisms preserve $x^p=1$), and $N\trianglelefteq G$, so $\Omega\trianglelefteq G$ (conjugation by $g$ induces an automorphism of $N$). By minimality $\Omega=N$: every element has order $1$ or $p$, so $N\cong C_p^k$ by [[GT03 Cyclic and Abelian Groups and Direct Products]] (all elements of order $\le p$ forces all cyclic factors to be $C_p$). ∎
+
+> [!proof] Proof of Theorem 3.1
+> Let $p$ divide $|N|$ and $\Omega=\{x\in N:x^p=1\}$. As $N$ is Abelian, $\Omega$ is a subgroup; $\Omega\ne1$ by Cauchy. It is **characteristic** in $N$ (automorphisms preserve $x^p=1$), and $N\trianglelefteq G$, so $\Omega\trianglelefteq G$ (conjugation by $g$ induces an automorphism of $N$). By minimality $\Omega=N$: every element has order $1$ or $p$, so $N\cong C_p^k$ by [[GT03 Cyclic and Abelian Groups and Direct Products]] (all elements of order $\le p$ forces all cyclic factors to be $C_p$). ∎
 > *Non-Abelian case (K–S 1.7, stated):* a minimal normal subgroup is a direct product of isomorphic simple groups $S\times\cdots\times S$. Together: a minimal normal subgroup is a direct power of one simple group.
 
 ## 4. Composition series and the Jordan–Hölder theorem
-> [!key] Definition
+> [!definition] Definition
 > A **composition series** of $G$ is a chain $1=G_0<G_1<\cdots<G_r=G$ with **each $G_{i-1}\trianglelefteq G_i$** and each quotient $G_i/G_{i-1}$ **simple**. The quotients are the **composition factors**; $r$ is the **length**. (Each term need only be normal in the *next*, not in $G$: **subnormal**.)
 
-> [!derivation] Existence. Every finite group has a composition series.
-> *Proof.* Induction on $|G|$. For $G=1$ the empty chain works. For $G\ne1$ choose a normal subgroup $M<G$ of **largest possible order**. If $G/M$ had a proper non-trivial normal subgroup, its preimage would be a normal subgroup of $G$ strictly between $M$ and $G$ (correspondence theorem), contradicting the choice of $M$; so $G/M$ is simple. Append $G$ to a composition series of $M$ (induction). ∎
+> [!derivation] Derivation · Existence. Every finite group has a composition series.
+> **1.** *Proof.* Induction on $|G|$. For $G=1$ the empty chain works.
+>
+> **2.** For $G\ne1$ choose a normal subgroup $M<G$ of **largest possible order**.
+>
+> **3.** If $G/M$ had a proper non-trivial normal subgroup, its preimage would be a normal subgroup of $G$ strictly between $M$ and $G$ (correspondence theorem), contradicting the choice of $M$; so $G/M$ is simple. Append $G$ to a composition series of $M$ (induction). ∎
 
-> [!derivation] Theorem 4.1 (Jordan–Hölder). Any two composition series of $G$ have the same length, and their composition factors agree up to isomorphism and order.
+> [!theorem] Theorem 4.1 (Jordan–Hölder). Any two composition series of $G$ have the same length, and their composition factors agree up to isomorphism and order.
 > *What the proof is doing:* compare the two largest proper terms $A,B$. If they are equal, induct. If not, they must multiply to the whole group and the two "diamond" quotients $G/A\cong B/(A\cap B)$, $G/B\cong A/(A\cap B)$ match up the factors.
-> *Proof.* Induction on $|G|$; $|G|=1$ is trivial. Let $1=G_0<\dots<G_r=G$ and $1=H_0<\dots<H_s=G$ be composition series, $A=G_{r-1}$, $B=H_{s-1}$, both normal in $G$ with $G/A$, $G/B$ simple.
+
+> [!proof] Proof of Theorem 4.1
+> Induction on $|G|$; $|G|=1$ is trivial. Let $1=G_0<\dots<G_r=G$ and $1=H_0<\dots<H_s=G$ be composition series, $A=G_{r-1}$, $B=H_{s-1}$, both normal in $G$ with $G/A$, $G/B$ simple.
 > *Case $A=B$.* The chains $(G_i)_{i<r}$ and $(H_j)_{j<s}$ are composition series of $A$ ($|A|<|G|$); by induction $r-1=s-1$ and the factors agree; the remaining factor $G/A=G/B$ is common.
 > *Case $A\ne B$.* If $B\le A$, then $A/B$ is a normal subgroup of the simple group $G/B$, so $A=B$ or $A=G$, impossible; hence $B\not\le A$ and $AB\supsetneq A$. Now $AB$ is normal in $G$ (a product of normal subgroups), and $AB/A$ is a non-trivial normal subgroup of the simple group $G/A$, so $AB=G$. Put $K=A\cap B\trianglelefteq G$. By the second isomorphism theorem [[GT02 Homomorphisms Normal Subgroups and Quotients]]: $$G/A=AB/A\cong B/K,\qquad G/B=AB/B\cong A/K.$$ Both quotients are simple. Choose a composition series $1=K_0<\cdots<K_t=K$ of $K$. Then $K_0<\cdots<K_t<A$ is a composition series of $A$ (as $A/K\cong G/B$ is simple), and so is $(G_i)_{i<r}$; by induction ($|A|<|G|$) $r-1=t+1$ and the factors of $(G_i)_{i\le r-1}$ are those of $K$ together with $A/K\cong G/B$. In the same way $s-1=t+1$ and the factors of $(H_j)_{j\le s-1}$ are those of $K$ together with $B/K\cong G/A$. Therefore $r=s=t+2$, and the factors of the first series are $\{K\text{-factors},\,G/B,\,G/A\}$, those of the second $\{K\text{-factors},\,G/A,\,G/B\}$: the same multiset. ∎
 

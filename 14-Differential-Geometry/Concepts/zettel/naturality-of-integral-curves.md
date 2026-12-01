@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Naturality of Integral Curves
 
-A smooth map F between manifolds maps integral curves of a vector field X to integral curves of an F-related vector field Y.
+> [!result] Source note
+> A smooth map F between manifolds maps integral curves of a vector field X to integral curves of an F-related vector field Y.
 
 ## Links
 - needs:: [[zettel/integral-curve]] — It asserts how integral curves transform under smooth mappings between manifolds

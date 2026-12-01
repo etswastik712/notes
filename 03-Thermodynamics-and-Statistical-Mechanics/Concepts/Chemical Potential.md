@@ -20,11 +20,11 @@ tags: [subject/thermo, type/concept, taught, src/lecture-notes, status/draft, qu
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[df0c4e121858c0be246b496dd8c39d2c_MIT8_333F13_Lec3.pdf#page=3|MIT L3 §I.G]], [[df0c4e121858c0be246b496dd8c39d2c_MIT8_333F13_Lec3.pdf#page=5|eq. I.51]].
 
+> [!definition] Definition
+> $\mu=(\partial E/\partial N)_{S,x}=(\partial F/\partial N)_{T,V}$; equilibrium between phases or regions requires equal $\mu$. Ideal gas: $\mu=\mu_0+k_BT\ln(P/P_0)$.
+
 > [!intuition] In one picture
 > The energy cost of adding one particle: particles flow from high $\mu$ to low $\mu$.
-
-> [!key] Definition
-> $\mu=(\partial E/\partial N)_{S,x}=(\partial F/\partial N)_{T,V}$; equilibrium between phases or regions requires equal $\mu$. Ideal gas: $\mu=\mu_0+k_BT\ln(P/P_0)$.
 
 ## Numbers
 At 300 K doubling $P$ raises $\mu$ by $k_BT\ln2=2.87\times10^{-21}$ J ($=1729$ J mol$^{-1}$). Steam: minimise $F(V,T,N|N_w)$ over $N_w$ to get $\mu_w=\mu_s$.

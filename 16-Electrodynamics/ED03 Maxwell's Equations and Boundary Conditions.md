@@ -164,23 +164,24 @@ which defines $\mathbf D=\epsilon_0\mathbf E+\mathbf P-\nabla\!\cdot\!Q'+\cdots$
 * The current gives $\mathbf H=\mathbf B/\mu_0-\mathbf M$ (6.63) plus small terms involving molecular electric dipoles times molecular velocities (6.99); these vanish except for a *moving* medium, for which Jackson finds $\mathbf B/\mu_0-\mathbf H=\mathbf M+(\mathbf D-\epsilon_0\mathbf E)\times\mathbf v$ (6.100), a nonrelativistic limit of Minkowski's electrodynamics of moving media. Landau-Lifshitz §76 treats the moving-dielectric problem relativistically and finds $\mathbf D=\epsilon\mathbf E+(\epsilon\mu-1)\,\mathbf v\times\mathbf H/c$ to first order in $v/c$ (Gaussian).
 
 ### 5.2 Bound charge and polarization current (Griffiths §7.3.5)
-Griffiths proceeds by physical argument. A polarization $\mathbf P$ gives bound charge $\rho_b=-\nabla\!\cdot\!\mathbf P$ (7.47) and a magnetization $\mathbf M$ gives bound current $\mathbf J_b=\nabla\times\mathbf M$ (7.48). The **new nonstatic feature**: if $\mathbf P$ changes, bound charge *moves*. In a tiny chunk, the end faces carry $\pm\sigma_b=\pm P$; if $P$ grows, the end charge changes and $\mathrm dI=(\partial_tP)\,\mathrm da_\perp$, so
-
-$$\mathbf J_p=\frac{\partial\mathbf P}{\partial t}\quad(7.49).$$
-
-Check: $\nabla\!\cdot\!\mathbf J_p=\partial_t(\nabla\!\cdot\!\mathbf P)=-\partial_t\rho_b$, so $\mathbf J_p$ is *essential* to the conservation of bound charge. (A changing magnetization needs no analogous term.) Hence
-
-$$\rho=\rho_f-\nabla\!\cdot\!\mathbf P,\qquad\mathbf J=\mathbf J_f+\nabla\times\mathbf M+\frac{\partial\mathbf P}{\partial t}.$$
-
-Inserting these into the vacuum equations and defining $\mathbf D=\epsilon_0\mathbf E+\mathbf P$, $\mathbf H=\mathbf B/\mu_0-\mathbf M$ gives (Griffiths (7.56), Jackson (6.62)):
-
-$$\boxed{\;\nabla\!\cdot\!\mathbf D=\rho_f,\quad\nabla\!\times\!\mathbf E=-\partial_t\mathbf B,\quad\nabla\!\cdot\!\mathbf B=0,\quad\nabla\!\times\!\mathbf H=\mathbf J_f+\partial_t\mathbf D\;}\tag{5.1}$$
-
-Griffiths cautions that (5.1) are "in no way more general" than the vacuum form (7.40): they are only a convenient split into free and non-free parts, with the disadvantage of hybrid notation, so they must be supplemented by **constitutive relations**. For linear media, $\mathbf P=\epsilon_0\chi_e\mathbf E$ and $\mathbf M=\chi_m\mathbf H$, so
-
-$$\mathbf D=\epsilon\mathbf E,\quad\epsilon=\epsilon_0(1+\chi_e),\qquad\mathbf B=\mu\mathbf H,\quad\mu=\mu_0(1+\chi_m),$$
-
-and (Griffiths (7.59)) $\mathbf J_d\equiv\partial_t\mathbf D$.
+> [!derivation] Derivation · Bound charge and polarization current (Griffiths §7.3.5)
+> **1.** Griffiths proceeds by physical argument. A polarization $\mathbf P$ gives bound charge $\rho_b=-\nabla\!\cdot\!\mathbf P$ (7.47) and a magnetization $\mathbf M$ gives bound current $\mathbf J_b=\nabla\times\mathbf M$ (7.48). The **new nonstatic feature**: if $\mathbf P$ changes, bound charge *moves*. In a tiny chunk, the end faces carry $\pm\sigma_b=\pm P$; if $P$ grows, the end charge changes and $\mathrm dI=(\partial_tP)\,\mathrm da_\perp$, so
+>
+> $$\mathbf J_p=\frac{\partial\mathbf P}{\partial t}\quad(7.49).$$
+>
+> **2.** Check: $\nabla\!\cdot\!\mathbf J_p=\partial_t(\nabla\!\cdot\!\mathbf P)=-\partial_t\rho_b$, so $\mathbf J_p$ is *essential* to the conservation of bound charge. (A changing magnetization needs no analogous term.) Hence
+>
+> $$\rho=\rho_f-\nabla\!\cdot\!\mathbf P,\qquad\mathbf J=\mathbf J_f+\nabla\times\mathbf M+\frac{\partial\mathbf P}{\partial t}.$$
+>
+> **3.** Inserting these into the vacuum equations and defining $\mathbf D=\epsilon_0\mathbf E+\mathbf P$, $\mathbf H=\mathbf B/\mu_0-\mathbf M$ gives (Griffiths (7.56), Jackson (6.62)):
+>
+> $$\boxed{\;\nabla\!\cdot\!\mathbf D=\rho_f,\quad\nabla\!\times\!\mathbf E=-\partial_t\mathbf B,\quad\nabla\!\cdot\!\mathbf B=0,\quad\nabla\!\times\!\mathbf H=\mathbf J_f+\partial_t\mathbf D\;}\tag{5.1}$$
+>
+> **4.** Griffiths cautions that (5.1) are "in no way more general" than the vacuum form (7.40): they are only a convenient split into free and non-free parts, with the disadvantage of hybrid notation, so they must be supplemented by **constitutive relations**. For linear media, $\mathbf P=\epsilon_0\chi_e\mathbf E$ and $\mathbf M=\chi_m\mathbf H$, so
+>
+> $$\mathbf D=\epsilon\mathbf E,\quad\epsilon=\epsilon_0(1+\chi_e),\qquad\mathbf B=\mu\mathbf H,\quad\mu=\mu_0(1+\chi_m),$$
+>
+> **5.** and (Griffiths (7.59)) $\mathbf J_d\equiv\partial_t\mathbf D$.
 
 > [!pitfall] The polarization current is bound, not free
 > $\partial_t\mathbf P$ sources $\mathbf B$ inside a time-dependent dielectric. If you use $\mu_0\mathbf J_f+\mu_0\epsilon_0\partial_t\mathbf E$ only, you break continuity for the bound charge. In (5.1) it is hidden inside $\partial_t\mathbf D=\epsilon_0\partial_t\mathbf E+\partial_t\mathbf P$.
@@ -215,13 +216,14 @@ Griffiths (7.60)-(7.63) takes the normal from 2 to 1: $D_1^\perp-D_2^\perp=\sigm
 ![[fig_ed03_maxwell.png]]
 
 ## 7. Magnetic charge and duality (🟡)
-In free space the equations have a striking symmetry (Griffiths §7.3.4): replace $\mathbf E\to\mathbf B$ and $\mathbf B\to-\mu_0\epsilon_0\mathbf E$ and the first pair turns into the second and vice versa. Charges and currents spoil it. What if both existed? Griffiths (7.44) and Jackson (6.150) write
-
-$$\nabla\!\cdot\!\mathbf E=\frac{\rho_e}{\epsilon_0},\quad\nabla\!\cdot\!\mathbf B=\mu_0\rho_m,\quad\nabla\!\times\!\mathbf E=-\mu_0\mathbf J_m-\frac{\partial\mathbf B}{\partial t},\quad\nabla\!\times\!\mathbf B=\mu_0\mathbf J_e+\mu_0\epsilon_0\frac{\partial\mathbf E}{\partial t},$$
-
-with both charges conserved: $\nabla\!\cdot\!\mathbf J_m=-\partial_t\rho_m$ (from the divergence of the Faraday equation). No monopole has been found in spite of a diligent search; Griffiths remarks that in quantum electrodynamics it is "a more than merely aesthetic shame" that magnetic charge seems not to exist, because Dirac showed that a single monopole would explain why electric charge is quantized.
-
-Jackson §6.11 sharpens the question. The equations are invariant under a **duality rotation** by a real (pseudoscalar) angle $\xi$ (his (6.151)-(6.152)), e.g. $\mathbf E=\mathbf E'\cos\xi+Z_0\mathbf H'\sin\xi$, mixing $\mathbf E$ with $Z_0\mathbf H$ and $\rho_e$ with $\rho_m/Z_0$, where $Z_0=\sqrt{\mu_0/\epsilon_0}$; this leaves $\mathbf E\times\mathbf H$, $\mathbf E\!\cdot\!\mathbf D+\mathbf B\!\cdot\!\mathbf H$ and the Maxwell stress tensor unchanged. Consequently "it is a matter of convention to speak of a particle possessing an electric charge, but not magnetic charge": the only meaningful question is whether *all* particles share the same ratio of magnetic to electric charge. If they do, a duality rotation sets $\rho_m=0$ and gives the usual equations. Jackson quotes the experimental limit $|q_m(\text{nucleon})|<2\times10^{-24}Z_0e$ from the Earth's surface field ($\lesssim10^{-4}$ T). He also notes that $\rho_m$ would be a pseudoscalar odd under time reversal, so a particle with both charges would violate P and T, in itself no impossibility.
+> [!derivation] Derivation · Magnetic charge and duality (🟡)
+> **1.** In free space the equations have a striking symmetry (Griffiths §7.3.4): replace $\mathbf E\to\mathbf B$ and $\mathbf B\to-\mu_0\epsilon_0\mathbf E$ and the first pair turns into the second and vice versa. Charges and currents spoil it. What if both existed? Griffiths (7.44) and Jackson (6.150) write
+>
+> $$\nabla\!\cdot\!\mathbf E=\frac{\rho_e}{\epsilon_0},\quad\nabla\!\cdot\!\mathbf B=\mu_0\rho_m,\quad\nabla\!\times\!\mathbf E=-\mu_0\mathbf J_m-\frac{\partial\mathbf B}{\partial t},\quad\nabla\!\times\!\mathbf B=\mu_0\mathbf J_e+\mu_0\epsilon_0\frac{\partial\mathbf E}{\partial t},$$
+>
+> with both charges conserved: $\nabla\!\cdot\!\mathbf J_m=-\partial_t\rho_m$ (from the divergence of the Faraday equation). No monopole has been found in spite of a diligent search; Griffiths remarks that in quantum electrodynamics it is "a more than merely aesthetic shame" that magnetic charge seems not to exist, because Dirac showed that a single monopole would explain why electric charge is quantized.
+>
+> **2.** Jackson §6.11 sharpens the question. The equations are invariant under a **duality rotation** by a real (pseudoscalar) angle $\xi$ (his (6.151)-(6.152)), e.g. $\mathbf E=\mathbf E'\cos\xi+Z_0\mathbf H'\sin\xi$, mixing $\mathbf E$ with $Z_0\mathbf H$ and $\rho_e$ with $\rho_m/Z_0$, where $Z_0=\sqrt{\mu_0/\epsilon_0}$; this leaves $\mathbf E\times\mathbf H$, $\mathbf E\!\cdot\!\mathbf D+\mathbf B\!\cdot\!\mathbf H$ and the Maxwell stress tensor unchanged. Consequently "it is a matter of convention to speak of a particle possessing an electric charge, but not magnetic charge": the only meaningful question is whether *all* particles share the same ratio of magnetic to electric charge. If they do, a duality rotation sets $\rho_m=0$ and gives the usual equations. Jackson quotes the experimental limit $|q_m(\text{nucleon})|<2\times10^{-24}Z_0e$ from the Earth's surface field ($\lesssim10^{-4}$ T). He also notes that $\rho_m$ would be a pseudoscalar odd under time reversal, so a particle with both charges would violate P and T, in itself no impossibility.
 
 ## 8. Unit systems
 Jackson §6.1 states that (6.6) is in SI and that the Appendix (Tables 2-4) gives the dictionary between SI and the commoner systems (Table 3 converts equations, Table 4 amounts of a variable). Landau-Lifshitz Vol. 8 is Gaussian: its (75.9) is $\nabla\times\mathbf H=\tfrac1c\partial_t\mathbf D$ and its wave speed $c/\sqrt{\epsilon\mu}$ matches SI $1/\sqrt{\epsilon\mu}$ with $\epsilon,\mu$ the SI permittivity and permeability. Gaussian vacuum form (standard form, *not taken from a read passage here*; verify against Jackson's Table 2): $\nabla\!\cdot\!\mathbf E=4\pi\rho$, $\nabla\!\times\!\mathbf E+\tfrac1c\partial_t\mathbf B=0$, $\nabla\!\cdot\!\mathbf B=0$, $\nabla\!\times\!\mathbf B-\tfrac1c\partial_t\mathbf E=\tfrac{4\pi}{c}\mathbf J$.

@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Wiener-style Ordered Pair Candidate
 
-The encoding of an ordered pair as {A, {A, B}}, which satisfies the characteristic property (OP) in ZFC by using the Axiom of Regularity to rule out 2-cycles of membership of the form A \in C \in A and self-membership A \in A.
+> [!result] Source note
+> The encoding of an ordered pair as {A, {A, B}}, which satisfies the characteristic property (OP) in ZFC by using the Axiom of Regularity to rule out 2-cycles of membership of the form A \in C \in A and self-membership A \in A.
 
 $$F(A, B) := \{A, \{A, B\}\}$$
 

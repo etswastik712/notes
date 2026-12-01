@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Naive Definition of Probability
 
-A probability assignment on a finite sample space where all basic outcomes are assumed equally likely, so the probability of an event is evaluated as the ratio of favorable outcomes to the total number of outcomes.
+> [!result] Source note
+> A probability assignment on a finite sample space where all basic outcomes are assumed equally likely, so the probability of an event is evaluated as the ratio of favorable outcomes to the total number of outcomes.
 
 ## Links
 - needs:: [[zettel/sample-space]] — Evaluating naive probability requires taking the ratio of an event's size to the total cardinality of the sample space

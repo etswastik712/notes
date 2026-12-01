@@ -28,16 +28,29 @@ tags: [subject/gravitation, type/chapter, extra/book, extra/beyond, src/book, st
 > - Derive the wave equation for a weak metric perturbation.
 > - Compute how a plus polarisation deforms free test masses.
 
+> [!definition] Definition · Strain and chirp
+> Strain is the fractional relative length response to a passing gravitational wave. The chirp measures the change of the wave frequency as the binary evolves.
+
+> [!assumption] Assumption · Linear and far-zone limits
+> Linearise the metric for wave propagation. To obtain the leading quadrupole emission and chirp, also assume a distant observer and a slowly moving, approximately circular source.
+
 ## Expand about flat spacetime
 
 <span class="scope-extra-book">extra · book</span> *Schutz ch. 9; Carroll §6*
 
-Set $g_{\mu\nu}=\eta_{\mu\nu}+h_{\mu\nu}$, $|h|\ll1$, and $\eta=(-+++)$. To first order the connection is made of derivatives of $h$, and its quadratic terms in the Ricci tensor drop. Define $\bar h_{\mu\nu}=h_{\mu\nu}-\eta_{\mu\nu}h/2$. An infinitesimal coordinate change generates $h_{\mu\nu}\mapsto h_{\mu\nu}-\partial_\mu\xi_\nu-\partial_\nu\xi_\mu$. Choose $\partial_\mu\bar h^{\mu\nu}=0$ by solving a wave equation for $\xi$. Direct insertion into the linearised Ricci tensor then gives $G^{(1)}_{\mu\nu}=-\tfrac12\Box\bar h_{\mu\nu}$. The field equation is
-$$
-\Box\bar h_{\mu\nu}=-16\pi G T_{\mu\nu}/c^4,\qquad
-\Box=-c^{-2}\partial_t^2+\nabla^2.
-$$
-In vacuum its plane waves travel at $c$. Further gauge choice for a free plane wave puts it in transverse-traceless (TT) form with two physical polarisations. For propagation in $z$ the spatial transverse block is $\left(\begin{smallmatrix}h_+&h_\times\\h_\times&-h_+\end{smallmatrix}\right)$.
+> [!derivation] Derivation
+> **1.** Set $g_{\mu\nu}=\eta_{\mu\nu}+h_{\mu\nu}$, $|h|\ll1$, and $\eta=(-+++)$. To first order the connection is made of derivatives of $h$, and its quadratic terms in the Ricci tensor drop. Define $\bar h_{\mu\nu}=h_{\mu\nu}-\eta_{\mu\nu}h/2$. An infinitesimal coordinate change generates $h_{\mu\nu}\mapsto h_{\mu\nu}-\partial_\mu\xi_\nu-\partial_\nu\xi_\mu$.
+>
+> **2.** Choose $\partial_\mu\bar h^{\mu\nu}=0$ by solving a wave equation for $\xi$. Direct insertion into the linearised Ricci tensor then gives $G^{(1)}_{\mu\nu}=-\tfrac12\Box\bar h_{\mu\nu}$.
+>
+> **3.** The field equation is
+> $$
+> \Box\bar h_{\mu\nu}=-16\pi G T_{\mu\nu}/c^4,\qquad
+> \Box=-c^{-2}\partial_t^2+\nabla^2.
+> $$
+> In vacuum its plane waves travel at $c$. Further gauge choice for a free plane wave puts it in transverse-traceless (TT) form with two physical polarisations.
+>
+> **4.** For propagation in $z$ the spatial transverse block is $\left(\begin{smallmatrix}h_+&h_\times\\h_\times&-h_+\end{smallmatrix}\right)$.
 
 ### Expose the linear terms and the freedom that removes the others
 
@@ -65,7 +78,12 @@ For a short baseline in direction $\mathbf n$, $L^2\simeq(\delta_{ij}+h_{ij}^{\r
 
 ### Rotate a baseline to test polarisation
 
-For transverse unit vector $\mathbf n=(\cos\theta,\sin\theta,0)$, contract $h_{ij}^{\rm TT}n^in^j=h_+\cos2\theta+h_\times\sin2\theta$. A perpendicular arm has the negative of this response. At $45^\circ$ a plus-only wave gives no leading strain in those two arms, while a cross-only wave has maximal response. This relation follows from the tensor nature of the perturbation rather than from a single transverse displacement. A real detector needs its antenna orientation, baseline length and signal wavelength in the model.
+> [!derivation] Derivation
+> **1.** For transverse unit vector $\mathbf n=(\cos\theta,\sin\theta,0)$, contract $h_{ij}^{\rm TT}n^in^j=h_+\cos2\theta+h_\times\sin2\theta$. A perpendicular arm has the negative of this response.
+>
+> **2.** At $45^\circ$ a plus-only wave gives no leading strain in those two arms, while a cross-only wave has maximal response.
+>
+> **3.** This relation follows from the tensor nature of the perturbation rather than from a single transverse displacement. A real detector needs its antenna orientation, baseline length and signal wavelength in the model.
 
 > [!example] Use the angle as a calibration check · 🔵 Extra beyond
 > For plus-only strain $10^{-21}$ and arms rotated $30^\circ$ about the propagation axis, $\cos60^\circ=1/2$. Their ideal differential length signal with $4$ km arms is $2\times10^{-18}$ m, half the aligned result.
@@ -115,21 +133,41 @@ In its centre-of-mass frame, the trace-free quadrupole is $I_{ij}=\mu(x_ix_j-r^2
 
 <span class="scope-extra-book">extra · book</span> *Leading weak-field waveform · source-frame masses and frequencies*
 
-Why should the pitch rise as a system *loses* energy? Let $M=m_1+m_2$, $\mu=m_1m_2/M$, and $r$ be the separation. For a slow circular orbit $\Omega^2=GM/r^3$ and $E=-G\mu M/(2r)$. The kinetic part supplies half the magnitude of the negative potential energy. Removing energy makes the bound orbit smaller, and a smaller circular orbit is faster. To find the rate, the trace-free quadrupole of the relative motion is $I_{ij}=\mu(x_ix_j-\delta_{ij}r^2/3)$. Put $x=r\cos\Omega t$, $y=r\sin\Omega t$. The varying entries are $I_{xx}=-I_{yy}=(\mu r^2/2)\cos2\Omega t$ up to constants, and $I_{xy}=I_{yx}=(\mu r^2/2)\sin2\Omega t$. Take three derivatives. Each multiplies the amplitude by $2\Omega$. Squaring and adding the four entries cancels the phase because $\sin^2+\cos^2=1$. Thus $\dddot I_{ij}\dddot I_{ij}=32\mu^2r^4\Omega^6$. The quadrupole law above gives $P=32G\mu^2r^4\Omega^6/(5c^5)$.
-
-Eliminate $r$ in both $E$ and $P$ using Kepler's law. The energy becomes $-\mu(GM)^{2/3}\Omega^{2/3}/2$. Its derivative with respect to $\Omega$ is negative. Using $(dE/d\Omega)\dot\Omega=-P$ yields
-$$
-\dot f=\frac{96}{5}\pi^{8/3}
-\left(\frac{G\mathcal M}{c^3}\right)^{5/3} f^{11/3},
-\qquad f=\frac{\Omega}{\pi},\quad
-\mathcal M=\mu^{3/5}M^{2/5}.
-$$
-Here $f$ is the wave frequency in cycles per second: the quadrupole repeats twice per orbit. The combination $G\mathcal M/c^3$ is a time, so the right side has units $\mathrm{s}^{-2}$. A frequency increase by a factor of two at fixed masses raises $\dot f$ by $2^{11/3}\simeq12.7$.
+> [!proposition] Proposition · Leading chirp of a circular binary
+> For a slow circular inspiral, orbital energy balance and quadrupole power determine the rate of increase of the gravitational-wave frequency.
 
 > [!intuition] What can a recording determine by timing alone?
 > The leading sweep measures a combination of masses even without knowing the distance or the strain calibration. Different mass pairs can share that chirp mass. Amplitude, higher-order phasing and other observations provide different information.
 
-This calculation assumes slow motion, negligible eccentricity and an orbit evolving little over one cycle. The quadrupole flux prefactor uses the averaged wave energy from the second-order Einstein equations. Fully relativistic merger and ringdown waveforms are outside this approximation.
+> [!derivation]+ Derivation · Leading chirp of a circular binary
+>
+> **1. Determine the circular-orbit energy.**
+>
+> Why should the pitch rise as a system *loses* energy? Let $M=m_1+m_2$, $\mu=m_1m_2/M$, and $r$ be the separation. For a slow circular orbit $\Omega^2=GM/r^3$ and $E=-G\mu M/(2r)$. The kinetic part supplies half the magnitude of the negative potential energy. Removing energy makes the bound orbit smaller, and a smaller circular orbit is faster.
+>
+> **2. Compute the varying quadrupole components.**
+>
+> To find the rate, the trace-free quadrupole of the relative motion is $I_{ij}=\mu(x_ix_j-\delta_{ij}r^2/3)$. Put $x=r\cos\Omega t$, $y=r\sin\Omega t$. The varying entries are $I_{xx}=-I_{yy}=(\mu r^2/2)\cos2\Omega t$ up to constants, and $I_{xy}=I_{yx}=(\mu r^2/2)\sin2\Omega t$.
+>
+> **3. Evaluate the power emitted per orbit.**
+>
+> Take three derivatives. Each multiplies the amplitude by $2\Omega$. Squaring and adding the four entries cancels the phase because $\sin^2+\cos^2=1$. Thus $\dddot I_{ij}\dddot I_{ij}=32\mu^2r^4\Omega^6$. The quadrupole law above gives $P=32G\mu^2r^4\Omega^6/(5c^5)$.
+>
+> **4. Relate energy loss to the frequency sweep.**
+>
+> Eliminate $r$ in both $E$ and $P$ using Kepler's law. The energy becomes $-\mu(GM)^{2/3}\Omega^{2/3}/2$. Its derivative with respect to $\Omega$ is negative. Using $(dE/d\Omega)\dot\Omega=-P$ yields
+> $$
+> \dot f=\frac{96}{5}\pi^{8/3}
+> \left(\frac{G\mathcal M}{c^3}\right)^{5/3} f^{11/3},
+> \qquad f=\frac{\Omega}{\pi},\quad
+> \mathcal M=\mu^{3/5}M^{2/5}.
+> $$
+> Here $f$ is the wave frequency in cycles per second: the quadrupole repeats twice per orbit. The combination $G\mathcal M/c^3$ is a time, so the right side has units $\mathrm{s}^{-2}$. A frequency increase by a factor of two at fixed masses raises $\dot f$ by $2^{11/3}\simeq12.7$.
+
+> [!derivation] Derivation
+> **1.** This calculation assumes slow motion, negligible eccentricity and an orbit evolving little over one cycle.
+>
+> **2.** The quadrupole flux prefactor uses the averaged wave energy from the second-order Einstein equations. Fully relativistic merger and ringdown waveforms are outside this approximation.
 
 ## Map of this chapter
 
@@ -156,7 +194,7 @@ flowchart LR
 1. Why does zero coordinate displacement in TT gauge allow a nonzero strain?
 2. What does a time-independent quadrupole radiate at leading order?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. The spatial metric changes the proper length between the coordinate positions.
 > 2. Nothing, since its time derivatives vanish.
 
@@ -166,7 +204,7 @@ flowchart LR
 
 A wave arrives normal to the plane of two ideal orthogonal short-arm interferometers. The first is aligned with reference axes and sees differential strain $4\times10^{-22}$. The second is rotated by $45^\circ$ and sees $-2\times10^{-22}$ at the same phase. Infer the two polarisation components under this toy model.
 
-> [!derivation]- Worked solution
+> [!solution]- Worked solution
 > 1. The two arms of one detector differ in orientation by $\pi/2$, so their changes have opposite sign at leading order. The differential change divided by the arm length is $h_+\cos2\theta+h_\times\sin2\theta$. At $\theta=0$ this reads $h_+$.
 > 2. At $\theta=\pi/4$ the cosine term vanishes and the sine is one. That reads $h_\times$. Hence $h_+=4\times10^{-22}$ and $h_\times=-2\times10^{-22}$ in the specified reference basis.
 > 3. One strain time series gives one linear combination of the polarisations. With unknown direction or unequal transfer functions, the network problem includes more parameters. Calibration, arrival timing and the model relating amplitudes and phase help break degeneracies.

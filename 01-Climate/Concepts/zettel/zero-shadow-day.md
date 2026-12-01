@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Zero Shadow Day
 
-The day when the Sun's declination precisely matches the local geographic latitude, causing the Sun to transit directly at the local zenith at solar noon such that vertical objects cast zero shadow.
+> [!result] Source note
+> The day when the Sun's declination precisely matches the local geographic latitude, causing the Sun to transit directly at the local zenith at solar noon such that vertical objects cast zero shadow.
 
 ## Links
 - special-case-of:: [[zettel/latitudinal-energy-imbalance]] — Represents the exact local condition of maximum normal solar irradiance when the solar zenith angle reaches zero

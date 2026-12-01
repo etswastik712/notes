@@ -15,11 +15,11 @@ tags: [subject/climate, type/concept, taught, src/joy, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** Joy O7 notes §9–§10, 'Read this part'
 
+> [!definition] Definition
+> BEAM: stop in 2025 → CO₂ settles at **334 ppm**, not 280. Archer et al. (2009): ocean uptake over **2–20 centuries** (20–35 % stays), sea-floor CaCO₃ over **3000–7000 yr**, rock weathering over **10⁵ yr**. 'The memory that makes El Niño forecastable is the same memory that commits us to the warming.'
+
 > [!intuition] In one picture
 > Stopping emissions does not undo them: the ocean's slowness keeps CO₂ high and warming going for centuries.
-
-> [!key] Definition
-> BEAM: stop in 2025 → CO₂ settles at **334 ppm**, not 280. Archer et al. (2009): ocean uptake over **2–20 centuries** (20–35 % stays), sea-floor CaCO₃ over **3000–7000 yr**, rock weathering over **10⁵ yr**. 'The memory that makes El Niño forecastable is the same memory that commits us to the warming.'
 
 Used in: [[CL29 The Ocean's Ledger VI - Slow Swings and the Ocean's Memory for Carbon]], [[CL30 Tutorials III - Three Boxes of Carbon]]. Related: [[Revelle Factor]] · [[Climate Response Time]] · [[Carbon Cycle]].
 

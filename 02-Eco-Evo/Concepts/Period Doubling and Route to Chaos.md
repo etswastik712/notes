@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, extra/book, src/slides, src/paper,
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the bifurcation diagram: 'the periodicity for a given $r$ equals the number of points plotted at that $r$' ([[04_PopDyn_Chaos_18Aug_2026.pdf#page=25|slide 25]])  ·  🟡 **extra · book:** May (1976), *Nature* 261: 459-467, 'Simple mathematical models with very complicated dynamics'  ·  🔵 **extra · beyond:** Feigenbaum's universal ratio
 
+> [!definition] Definition
+> A fixed point of a map $g$ loses stability when $g'(n^*)=-1$ and a 2-cycle is born; that cycle later splits into a 4-cycle, and so on, at values $r_1<r_2<\dots$ that accumulate at $r_\infty$. Beyond $r_\infty$ the dynamics can be chaotic with windows of periodic behaviour. The **bifurcation diagram** plots the long-run values of $n_t$ against $r$.
+
 > [!intuition] In one picture
 > Turn up the growth rate and the steady state wobbles into a 2-year cycle, then a 4-year cycle, then 8, each split coming sooner than the last until the pattern never repeats.
-
-> [!key] Definition
-> A fixed point of a map $g$ loses stability when $g'(n^*)=-1$ and a 2-cycle is born; that cycle later splits into a 4-cycle, and so on, at values $r_1<r_2<\dots$ that accumulate at $r_\infty$. Beyond $r_\infty$ the dynamics can be chaotic with windows of periodic behaviour. The **bifurcation diagram** plots the long-run values of $n_t$ against $r$.
 
 ## Thresholds and the universal ratio
 At each doubling a cycle's multiplier passes through $-1$. Ricker ($K=100$): $r_1=2$, $r_2=2.5265$, $r_3=2.6564$, $r_4=2.6846$, accumulation $r_\infty=2.6924$. The logistic map $x\to ax(1-x)$ has $a=3,\ 3.4495,\ 3.5441,\ 3.5644\to3.5700$; for the discrete logistic $N_{t+1}=N_t[1+r(1-N_t/K)]$ ($a=1+r$) that is $r=2,\ 2.4495,\ 2.5441,\ 2.5644\to2.5699$.

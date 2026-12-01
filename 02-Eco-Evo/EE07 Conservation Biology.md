@@ -217,6 +217,17 @@ Slide 26 says that after the reform "**better surveys [were] undertaken using ca
 > **Detection probability.** If the per-occasion capture probability is $p=0.1$ and there are $K=10$ occasions, an animal is caught at least once with probability $p^*=1-0.9^{10}=0.651$. Counting $C=30$ distinct tigers then gives $\hat N=30/0.651=46$: a raw count of 30 would have missed a third of the animals.
 > **From prey.** With prey density $D_p$ per km², "one tiger per 500 prey" predicts $D_p/5$ tigers per 100 km²: $D_p=50$ gives 10 per 100 km²; reaching the upper observed densities (12–18) needs about 60–90 prey per km².
 
+> [!example] Worked example · A census can rise with constant abundance
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> Imagine a closed population of 100 animals and compare two survey protocols over a time short enough that abundance stays fixed.
+>
+> **1.** With individual detection probability $p$, each animal contributes an indicator of mean $p$. Adding gives an expected count $100p$.
+>
+> **2.** Changing $p$ from $0.4$ to $0.6$ raises expected detections from 40 to 60 with zero population growth. Interpreting the count ratio directly would suggest a spurious 50 percent increase.
+>
+> **3.** Comparability requires controlling or estimating detection and effort. Repeat visits or individual recaptures can provide such evidence under their own sampling assumptions.
+
 ## 8. Managing reserves (Hunter and Gibbs, Ch. 11)
 <span class="scope-taught">taught</span> *mandatory reading* · [[Ch 11_Ecosystem Management_Fundamentals of Conservation Biology.pdf#page=1|Hunter and Gibbs, Ch. 11]]
 
@@ -295,7 +306,7 @@ The chapter treats reserves as the **coarse-filter** strategy for conserving bio
 10. **Reserves.** A budget buys either one 240-ha reserve or five 48-ha reserves of the same total cost. When is the single reserve better, and when are the five better?
 11. **Exam-style.** "Discuss Project Tiger as a case study of conservation." Outline the aims, the design, the early success, the reversals, the reform of 2006 and what is learned about science and politics.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. (a) Pinchot: economic management (resource conservation); (b) Leopold: conserve (land ethic); (c) Muir: preserve; (d) Pinchot (*Bahujan Hitay, Bahujan Sukhai*).
 > 2. Passenger pigeon: extensive range, narrow habitat tolerance, large local population. Tiger: extensive range, broad tolerance, small local population. Mountain gorilla: restricted range, narrow tolerance, small local population: all three properties on the "rare" side, so the **rarest** (slide 10).
 > 3. After 1878 hunting could no longer pay, so pressure fell, yet the population kept falling for 36 years and never rebounded; other pigeons recover quickly. The suggested explanations: **habitat alteration** (loss of mast forests, in a species that had to find irregular mast patches) combined with **social facilitation** (food finding depends on flock size), so that a decline made the decline faster (positive density dependence, the Allee effect) and an MVP was reached while the bird was still common.

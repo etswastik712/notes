@@ -9,11 +9,11 @@ tags: [subject/foundations, type/concept, src/own-notes, status/draft]
 ---
 # Spectral Leakage and Windows
 
+> [!result] Key facts
+> Rectangular window: highest side-lobe $-13.3$ dB; Hann $-31.5$ dB (wider main lobe). Smooth tapering trades resolution for dynamic range.
+
 > [!intuition] In one picture
 > A finite record is the signal times a window; its spectrum is the true one convolved with the window's transform.
-
-> [!key] Key facts
-> Rectangular window: highest side-lobe $-13.3$ dB; Hann $-31.5$ dB (wider main lobe). Smooth tapering trades resolution for dynamic range.
 
 ## In this vault
 Same sharpness-versus-ringing trade-off as [[Gibbs Phenomenon]].

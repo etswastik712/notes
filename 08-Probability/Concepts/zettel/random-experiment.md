@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Random Experiment
 
-An experiment where the full set of possible observable outcomes is known beforehand, but the specific outcome that will occur cannot be known prior to execution.
+> [!result] Source note
+> An experiment where the full set of possible observable outcomes is known beforehand, but the specific outcome that will occur cannot be known prior to execution.
 
 ## Links
 - used-in:: [[zettel/sample-space]] — The sample space is defined specifically as the set of all possible outcomes of a random experiment

@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Lewis Theory of Covalent Bonding
 
-A qualitative pictorial model that describes covalent chemical bonding primarily through the sharing of electron pairs between adjacent atoms. Unshared valence electron pairs reside as non-bonding lone pairs that govern molecular geometry and chemical reactivity.
+> [!result] Source note
+> A qualitative pictorial model that describes covalent chemical bonding primarily through the sharing of electron pairs between adjacent atoms. Unshared valence electron pairs reside as non-bonding lone pairs that govern molecular geometry and chemical reactivity.
 
 ## Links
 - contrasts-with:: [[zettel/valence-bond-theory]] — Lewis theory is a qualitative pictorial description of pair-sharing, whereas Valence Bond Theory is a semi-quantitative quantum mechanical treatment using atomic orbital wavefunctions

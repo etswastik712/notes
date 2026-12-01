@@ -94,6 +94,17 @@ For two electrons in the same spatial orbital, the spatial part is symmetric and
 > [!connection] See three uses of the same product rule
 > [[NP02 Nuclear Binding and Nuclear Models]] uses occupancy and spin–orbit splitting. [[NP05 Hadrons Quarks and Discrete Symmetries]] uses isospin lowering and adds a colour factor to the complete state. [[QF05 Quantising Spinors and Photons]] gives operator anticommutation as the many-state implementation.
 
+> [!example] Worked example · Derive the exchange projectors
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> Exchange both complete particle labels with a linear operator $P$. Exchanging twice restores the starting state, so $P^2=1$.
+>
+> **1.** For any trial state $v$, set $v_+=(v+Pv)/2$ and $v_-=(v-Pv)/2$. Applying $P$ returns $+v_+$ and $-v_-$ respectively.
+>
+> **2.** Adding recovers $v$. Applying either projector twice reproduces itself, and applying the opposite projector gives zero by cancellation.
+>
+> **3.** For $v=|a,a\rangle$, exchange gives $Pv=v$, so $v_-=0$. The Pauli restriction refers to the full one-particle state including spin.
+
 ## Map of this chapter
 
 <span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
@@ -119,7 +130,7 @@ flowchart LR
 1. Give the allowed $j$ when $\ell=2$ and $s=1/2$.
 2. Can a spin triplet of identical electrons share one spatial orbital?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $j=5/2,3/2$ with six and four substates.
 > 2. No. Its spin factor is symmetric and would require an antisymmetric spatial state, which vanishes for the same orbital.
 
@@ -129,7 +140,7 @@ flowchart LR
 
 Two identical electrons occupy orthonormal spatial orbitals $a$ and $b$. Construct states with total spin $S=0$ and $S=1$, and explain what happens to each construction as both spatial orbitals become identical.
 
-> [!derivation]- Worked solution
+> [!solution]- Worked solution
 > 1. A spin singlet contributes a minus sign under particle exchange, so multiply it by $(|a,b\rangle+|b,a\rangle)/\sqrt2$. The triplet is symmetric in spin, so multiply each of its three projections by $(|a,b\rangle-|b,a\rangle)/\sqrt2$. The complete states are antisymmetric.
 > 2. As $b$ approaches $a$ the orthonormal formula ceases to be the correct normalisation. Use the overlap-dependent norm in the chapter. At exact equality, the antisymmetric orbital wavefunction cannot be normalised because its numerator vanishes. The symmetric orbital product becomes the unit-normalised product $|a,a\rangle$.
 > 3. Thus two electrons can share one spatial orbital only through spin antisymmetry in this simple problem. Occupying the same orbital and the same spin state would produce two identical full one-particle labels and a zero determinant.

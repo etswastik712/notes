@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Compact Immersed Submanifold Embedding Theorem
 
-An immersed submanifold of a manifold is an embedded submanifold whenever the domain manifold is compact.
+> [!theorem] Theorem
+> An immersed submanifold of a manifold is an embedded submanifold whenever the domain manifold is compact.
 
 ## Links
 - used-in:: [[zettel/lie-subgroup-subalgebra-correspondence]] — Lie subgroups are defined as immersed submanifolds, which become embedded submanifolds when compact

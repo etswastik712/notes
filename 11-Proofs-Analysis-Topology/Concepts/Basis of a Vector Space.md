@@ -15,11 +15,11 @@ tags: [subject/analysis, type/concept, taught, src/lecture-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[Zorn's_lemma.pdf#page=1|instructor's note]].
 
+> [!definition] Definition
+> $B$ is a **basis** of $V$ if $B$ is linearly independent and $\mathrm{span}B=V$. **Theorem.** Every vector space has a basis (Zorn on the independent sets).
+
 > [!intuition] In one picture
 > A linearly independent set that spans: coordinates for the whole space.
-
-> [!key] Definition
-> $B$ is a **basis** of $V$ if $B$ is linearly independent and $\mathrm{span}B=V$. **Theorem.** Every vector space has a basis (Zorn on the independent sets).
 
 $V=\{0\}$: $\varnothing$ is a basis ($\mathrm{span}\varnothing=\bigcap W=\{0\}$). In general a maximal independent set spans: otherwise $B\cup\{v\}$ is still independent. $\{e_1,e_2,\dots\}$ is **not** a basis of $\prod_{n\ge1}\mathbb R$ ($(1,1,1,\dots)$ is not a finite combination); a basis exists but is non-constructive, as is a Hamel basis of $\mathbb R$ over $\mathbb Q$ (uncountable).
 

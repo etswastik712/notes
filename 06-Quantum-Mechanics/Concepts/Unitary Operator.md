@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, extra/beyond, src/own-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🔵 **extra · beyond.**
 
+> [!definition] Definition
+> $\hat U^\dagger\hat U=\hat U\hat U^\dagger=\hat1$; $\ \langle\hat U\phi|\hat U\psi\rangle=\langle\phi|\psi\rangle$; eigenvalues have modulus 1.
+
 > [!intuition] In one picture
 > A rotation of state space: lengths and angles between states are unchanged.
-
-> [!key] Definition
-> $\hat U^\dagger\hat U=\hat U\hat U^\dagger=\hat1$; $\ \langle\hat U\phi|\hat U\psi\rangle=\langle\phi|\psi\rangle$; eigenvalues have modulus 1.
 
 ## Examples
 Time evolution $e^{-i\hat Ht/\hbar}$ (eigenvalues $e^{-iEt/\hbar}$); the Fourier transform; parity ($\hat P^2=\hat1$, eigenvalues $\pm1$); the displacement operator $\hat D(\alpha)$; basis changes in the two-level system. If $\hat G$ is Hermitian then $e^{i\hat G}$ is unitary: that is why Hermitian generators give norm-preserving flows.

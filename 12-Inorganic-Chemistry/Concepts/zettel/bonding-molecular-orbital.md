@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Bonding Molecular Orbital
 
-A molecular orbital formed by constructive interference of adjacent atomic orbitals, resulting in an enhanced electron probability density in the internuclear region and lower energy relative to isolated atomic orbitals.
+> [!result] Source note
+> A molecular orbital formed by constructive interference of adjacent atomic orbitals, resulting in an enhanced electron probability density in the internuclear region and lower energy relative to isolated atomic orbitals.
 
 $$\psi_+ = \chi_A + \chi_B$$
 

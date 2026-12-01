@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, extra/beyond, src/own, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🔵 **extra · beyond:** not on the slides (they show time series and a bifurcation diagram); added as the standard picture of a 1-D map
 
+> [!definition] Definition
+> To iterate $n_{t+1}=g(n_t)$ graphically: from $(n_t,0)$ go vertically to the curve $g$, horizontally to the line $n_{t+1}=n_t$, repeat. A fixed point $n^*$ is stable iff $|g'(n^*)|<1$; $g'<0$ gives a spiral, $g'>0$ a staircase.
+
 > [!intuition] In one picture
 > Bounce between the curve and the diagonal. Inward spirals mean the fixed point is stable; outward spirals and closed boxes mean it is not.
-
-> [!key] Definition
-> To iterate $n_{t+1}=g(n_t)$ graphically: from $(n_t,0)$ go vertically to the curve $g$, horizontally to the line $n_{t+1}=n_t$, repeat. A fixed point $n^*$ is stable iff $|g'(n^*)|<1$; $g'<0$ gives a spiral, $g'>0$ a staircase.
 
 ## Drawing and reading it
 To iterate $n_{t+1}=g(n_t)$: plot the curve $g$ and the line $y=x$; from $(n_0,0)$ go up to the curve, across to the line, up again. A fixed point $n^*$ is where the curve crosses the line. Near it the web behaves like $\delta_{t+1}\approx g'(n^*)\delta_t$: a staircase if $g'>0$, a spiral if $g'<0$, inward if $|g'|<1$.

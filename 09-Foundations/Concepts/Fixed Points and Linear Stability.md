@@ -14,14 +14,14 @@ tags: [subject/foundations, type/concept, taught, extra/beyond, src/argha, statu
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** stability of steady states (Argha L3–L4) · 🔵 **extra:** Jacobian, discrete maps
 
-> [!intuition] In one picture
-> A ball in a bowl comes back when nudged (stable); a ball on a hilltop rolls off (unstable). The *slope of the restoring force* at the equilibrium, $f'(x^*)$, decides which, and its inverse is how long the return takes.
-
-> [!key] Method
+> [!method] Method · Method
 > For $\dot x=f(x)$, a **fixed point** satisfies $f(x^*)=0$. Linearise: $x=x^*+\theta$, $\dot\theta\approx f'(x^*)\,\theta$, so $\theta\propto e^{f'(x^*)t}$.
 > - $f'(x^*)<0$: **stable** (perturbations decay), time constant $\tau=1/|f'(x^*)|$ ([[Relaxation Time]]).
 > - $f'(x^*)>0$: **unstable**.
 > - $f'(x^*)=0$: linear analysis inconclusive (a bifurcation point).
+
+> [!intuition] In one picture
+> A ball in a bowl comes back when nudged (stable); a ball on a hilltop rolls off (unstable). The *slope of the restoring force* at the equilibrium, $f'(x^*)$, decides which, and its inverse is how long the return takes.
 
 Graphical rule: a stable fixed point is where $f$ crosses zero *downwards* (positive to the left, negative to the right). With $f=-\mathrm dV/\mathrm dx$, stable points are minima of the potential $V$.
 

@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Smooth Structure Compatibility
 
-The condition determining when two smooth atlases define the same differential topology on a manifold. Two atlases induce identical smooth structures if and only if their union is also a valid smooth atlas.
+> [!definition] Definition
+> The condition determining when two smooth atlases define the same differential topology on a manifold. Two atlases induce identical smooth structures if and only if their union is also a valid smooth atlas.
 
 $$\mathcal{A}_1 \cup \mathcal{A}_2$$
 

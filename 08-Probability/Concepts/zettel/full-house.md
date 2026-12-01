@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Full House
 
-A 5-card poker hand dealt from a standard deck consisting of three cards of one denomination and two cards of a different denomination, irrespective of deal order.
+> [!result] Source note
+> A 5-card poker hand dealt from a standard deck consisting of three cards of one denomination and two cards of a different denomination, irrespective of deal order.
 
 ## Links
 - special-case-of:: [[zettel/event]] — A full house is a specific event consisting of a subset of five-card hands from a 52-card sample space

@@ -15,11 +15,11 @@ tags: [subject/chemistry, type/concept, taught, src/slides, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[chem pre-ms .pdf#page=55|slides 55–57]].
 
+> [!definition] Definition and key results
+> Acids raise $[\mathrm{H_3O^+}]$, bases raise $[\mathrm{OH^-}]$; $K_w=10^{-14}$ at 25 °C. Fails for $\mathrm{CO_2}$, $\mathrm{NH_3}$, CaO, salts, $\mathrm{AlCl_3}$ (slide 57).
+
 > [!intuition] In one picture
 > An acid makes $\mathrm H^+$ and a base makes $\mathrm{OH^-}$ when dissolved in water; the narrowest definition.
-
-> [!key] Definition and key results
-> Acids raise $[\mathrm{H_3O^+}]$, bases raise $[\mathrm{OH^-}]$; $K_w=10^{-14}$ at 25 °C. Fails for $\mathrm{CO_2}$, $\mathrm{NH_3}$, CaO, salts, $\mathrm{AlCl_3}$ (slide 57).
 
 It led Arrhenius to write $\mathrm{NH_4OH}$ for ammonia in water although the base is $\mathrm{NH_3}$.
 

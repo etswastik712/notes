@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Recursive Definition of Addition
 
-A binary operation on a Peano system defined recursively from the successor function by setting addition of 1 to be the successor, and addition of a successor to be the successor of the sum.
+> [!result] Source note
+> A binary operation on a Peano system defined recursively from the successor function by setting addition of 1 to be the successor, and addition of a successor to be the successor of the sum.
 
 $$n + 1 := s(n)$$
 

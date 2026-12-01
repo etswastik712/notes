@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Mode of the Binomial Distribution
 
-The value or values of k that maximize the probability mass function P[X = k] for a Binomial(n, p) distributed random variable.
+> [!definition] Definition
+> The value or values of k that maximize the probability mass function P[X = k] for a Binomial(n, p) distributed random variable.
 
 ## Links
 

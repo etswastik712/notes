@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Hypergeometric First-Draw Posterior Probability
 
-The conditional probability that the first ball drawn without replacement is of a designated type given the total count of that type drawn over n trials.
+> [!result] Source note
+> The conditional probability that the first ball drawn without replacement is of a designated type given the total count of that type drawn over n trials.
 
 $$P[B] = \frac{b}{b+w}$$
 

@@ -150,6 +150,17 @@ The lecture's warning (sl. 47): this is how Darwin *framed* the argument, "NOT h
 - **similar species living close together**: species arise from neighbouring ancestors and disperse only slowly;
 - **distribution patterns such as the Wallace line**: deep water that land animals could not cross separates two faunas that diverged independently on either side.
 
+> [!example] Worked example · Separate inheritance from a change in who survives
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> Suppose two inherited variants begin equally frequent. The population mixes randomly and the variants have relative expected contributions 2 and 1 to the next generation.
+>
+> **1.** Start with equal counts $n,n$. Expected descendant counts are proportional to $2n,n$; only their ratio matters here.
+>
+> **2.** Normalise by the new total $3n$. The first variant rises from one-half to two-thirds without any individual changing genotype.
+>
+> **3.** If the trait were entirely environmental and not transmitted, differential survival alone would not give this inheritance calculation. Transmission is an essential model input.
+
 ## 5. Objections and reactions
 <span class="scope-taught">taught</span> *[[Evolution_06-Oct-2026.pdf#page=49|slides 49–52]]*
 
@@ -281,7 +292,7 @@ Epigenetic change and HGT (sl. 85) **increase the variation** available to evolu
 10. **Proximate/ultimate.** Give a proximate and an ultimate explanation of why the Western Ghats frog *Nyctibatrachus* males call at night *(open answer: physiology of calling vs selection for mate attraction under predation)*.
 11. **Exam-style.** "Nothing in biology makes sense except in the light of evolution." Discuss, using the lecture's two analogies.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. Diversity (Western Ghats: ~7402 flowering plants, ~508 birds, ~6000 insects…), variation within groups, complexity, environment-specific features (sl. 18).
 > 2. (a) Steno: fossils of marine shells on mountains — the Earth changes (prepares the way, attacks fixity of the world). (b) Cuvier: **extinction** happens, so (b) "no species ever went extinct" falls; he **kept** (c), no change of species. (c) Buffon: species can change (38 ancestral quadrupeds), against (c).
 > 3. (i) Life arises continually from non-living matter; (ii) a master plan drives lineages toward complexity; (iii) a complexifying force plus (iv) an adaptive force acting by use/disuse and inheritance of acquired characters — the last was a small part and not his idea. Not accepted: Cuvier's opposition and no evidence for inheritance of acquired traits (sl. 36–42).

@@ -52,6 +52,17 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/neen
 
 As in [[CL19 Wind-Driven Ocean Circulation]] §1: the **wind-driven** circulation (fast, ~50 cm/s–4 m/s, surface 50–200 m, ~10 % of the ocean, days to seasons) is forced by **momentum** exchange; the **thermohaline** circulation is driven by **density variations imposed at the sea surface by exchange of heat and fresh water with the atmosphere (buoyancy)**; it is very slow (<1 cm/s), deep (~1000–4500 m), global, covers **~90 %** of the ocean, and has a **time scale of ~1000 years**. The word *thermohaline* = temperature + salinity; "**overturning circulation**" is the modern synonym used in Hartmann's text.
 
+> [!example] Worked example · Equal density from two different changes
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> Consider small temperature and salinity perturbations at the same pressure. Local seawater coefficients $\alpha,\beta$ are positive in this illustration.
+>
+> **1.** Linearising gives $\delta\rho/\rho_0=-\alpha\delta T+\beta\delta S$. Warming makes the first contribution negative and salinification makes the second positive.
+>
+> **2.** Set the sum to zero to obtain $\delta S=\alpha\delta T/\beta$. A saltier, warmer parcel can therefore initially match the density of its surroundings.
+>
+> **3.** The compensation is local in temperature, salinity and pressure. Mixing finite parcels samples curvature of the equation of state and can leave a density difference.
+
 ## 2. Water masses
 <span class="scope-taught">taught</span> *Neena L24 pp. 4–9: [[Lecture24_Ocean_Thermohaline circulation_251123_105138 (1).pdf#page=4|p. 4]], [[Lecture24_Ocean_Thermohaline circulation_251123_105138 (1).pdf#page=8|p. 8]]* · <span class="scope-extra-beyond">extra · beyond</span> *table*
 
@@ -115,7 +126,7 @@ As in [[CL19 Wind-Driven Ocean Circulation]] §1: the **wind-driven** circulatio
 5. **Anomalous expansion.** Why do lakes freeze from the top, and why is that argument not enough for the ocean?
 6. **Salinity.** Name three processes that raise and three that lower surface salinity, and say which sites form deep water.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. Below the surface layer there is no heating, evaporation or rain to change $T$ and $S$, only mixing, so they are quasi-conservative; mixing two masses on a $T$–$S$ diagram gives points on the straight line between them (not exactly in density, because $\rho$ is nonlinear: the denser-than-either result is called cabbeling; recalled).
 > 2. $1028.72$ and $1029.27$ kg m⁻³: the Weddell brine is denser by $0.55$ and sinks beneath the North Atlantic winter water (consistent with AABW lying below NADW in the lecture's picture).
 > 3. $S=(35-0.5)/0.9=38.33$; freezing point $\approx-0.051\times38.3=-1.95\,^\circ$C.

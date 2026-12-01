@@ -59,7 +59,7 @@ flowchart LR
 > [!intuition] Conditioning is zooming in
 > Given $F$ you throw away every outcome outside $F$ and renormalise what is left so it adds to 1. $P(E\mid F)$ is the share of $F$ that is also in $E$.
 
-> [!key] Definition
+> [!definition] Definition
 > For events $E,F$ with $P[F]>0$,
 > $$P[E\mid F]=\frac{P[E\cap F]}{P[F]}\qquad\Longleftrightarrow\qquad P[E\cap F]=P[E\mid F]\,P[F]\quad(\text{multiplication rule}).$$
 > It measures how knowing that $F$ happened changes our belief in $E$.
@@ -69,8 +69,10 @@ When all outcomes are equally likely, work in the **reduced sample space** $F$ a
 > [!example] Cards (class, 13 Aug)
 > The 52 cards are dealt equally to North, South, East and West. North and South together hold 8 spades. What is the probability East has 3 spades? Given the 8 spades, the other 26 cards (West and East) contain exactly 5 spades, and East's 13 cards are a random $13$-subset of those 26: $P=\dfrac{\binom53\binom{21}{10}}{\binom{26}{13}}=0.339$. (Conditioning removed North and South's cards from the sample space.)
 
-> [!key] The multiplication rule for $n$ events ($P[E_i]>0$, 19 Aug)
+> [!proposition] The multiplication rule for $n$ events ($P[E_i]>0$, 19 Aug)
 > $$P\Big[\bigcap_{i=1}^nE_i\Big]=P[E_1]\,P[E_2\mid E_1]\,P[E_3\mid E_1\cap E_2]\cdots P\Big[E_n\ \Big|\ \bigcap_{i=1}^{n-1}E_i\Big].$$
+
+> [!proof] Proof · The multiplication rule for $n$ events ($P[E_i]>0$, 19 Aug)
 > Proof: apply $P[A\cap B]=P[A\mid B]P[B]$ repeatedly with $B=E_1\cap\dots\cap E_{n-1}$.
 
 > [!example] Four piles, one ace each (class, 19 Aug)
@@ -143,7 +145,7 @@ For two draws, $P[B_1W_2]=\frac{b}{b+w}\frac{w}{b+w-1}=P[W_1B_2]$. For $b=5$, $w
 > [!intuition] Independent means 'learning one tells you nothing about the other'
 > $P(A\mid B)=P(A)$. It is not the same as mutually exclusive: exclusive events with positive probabilities are *highly* dependent (knowing one happened rules out the other).
 
-> [!key] Definitions
+> [!definition] Definitions
 > Events $E,F$ ($P[F]>0$) are **independent** if $P[E\mid F]=P[E]$, equivalently
 > $$P[E\cap F]=P[E]\,P[F].$$
 > Events $E_1,\dots,E_r$ are **(mutually) independent** if for **every** non-empty sub-collection $\{i_1,\dots,i_s\}$, $P\big[\bigcap_jE_{i_j}\big]=\prod_jP[E_{i_j}]$. An infinite family is independent if every finite sub-family is.
@@ -231,7 +233,7 @@ $$P[C_2\mid H_3]=\frac{1\cdot\frac13}{\frac12\cdot\frac13+1\cdot\frac13+0}=\frac
 9. **Race.** Two dice are rolled repeatedly. Find the probability that a sum of 6 occurs before a sum of 7.
 10. **Reversing.** Show that if $P[A\mid B]>P[A]$ then $P[B\mid A]>P[B]$, and that $P[A\mid B]+P[A^c\mid B]=1$.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. Sum 8 has 5 outcomes: $(2,6),(3,5),(4,4),(5,3),(6,2)$. At least one 6: $2/5$. Different: $4/5$ (only $(4,4)$ matches).
 > 2. Both aces: $\tfrac4{52}\cdot\tfrac3{51}=\tfrac1{221}$. Second an ace: $\tfrac4{52}$ (by symmetry/exchangeability). First an ace given the second is: $3/51=1/17$.
 > 3. $P[\text{def}]=0.5(0.02)+0.3(0.03)+0.2(0.05)=0.01+0.009+0.01=0.029$. Posteriors: $0.010/0.029=0.345$, $0.009/0.029=0.310$, $0.010/0.029=0.345$.

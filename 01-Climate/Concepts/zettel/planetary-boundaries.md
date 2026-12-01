@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Planetary Boundaries
 
-A framework defining nine critical thresholds of Earth-system stability within which humanity can safely operate. Breaching these boundaries drastically increases systemic risk and the likelihood of destabilizing planetary feedbacks.
+> [!result] Source note
+> A framework defining nine critical thresholds of Earth-system stability within which humanity can safely operate. Breaching these boundaries drastically increases systemic risk and the likelihood of destabilizing planetary feedbacks.
 
 ## Links
 - part-of:: [[zettel/earth-system]] — The boundaries evaluate stability and capacity across the interacting physical and ecological components of the Earth system

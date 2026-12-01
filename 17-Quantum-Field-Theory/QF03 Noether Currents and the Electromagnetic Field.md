@@ -29,6 +29,12 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 > - Vary the electromagnetic potential and count its physical polarisations.
 > - Explain why a covariant derivative is needed for a local phase transformation.
 
+> [!definition] Definition · Global symmetry and current
+> A global transformation uses the same parameter at every event. A current is a density and its flux packaged into $j^\mu$. Its divergence measures local production.
+
+> [!assumption] Assumption · Boundary data
+> Vary smooth fields with a fixed boundary or compact support. When translating a local continuity law into conservation of a total charge, also account for the flux through the boundary.
+
 ## From symmetry to a conserved current
 
 <span class="scope-extra-book">extra · book</span> *Franklin §3.3–3.7; Schwartz ch. 3; Avtar var.noether-theorem and geom.hodge-star-maxwell*
@@ -57,8 +63,14 @@ An overall sign tracks the chosen phase generator. A real scalar has no such con
 
 “On shell” here means the classical field obeys its Euler–Lagrange equation. The variation formula can be tested on any candidate field before putting it on shell. With $E_a=\partial\mathcal L/\partial\phi_a-\partial_\mu\Pi^\mu_a$, it reads $E_a X_a+\partial_\mu j^\mu=0$. This explains how an equation of motion enters the conservation law. If you add a symmetry-breaking source, the same calculation traces the lost charge to that term.
 
-> [!derivation] Expose a global current with a space-dependent test parameter
-> Replace the constant by $\epsilon(x)$ for the derivation of a strict internal symmetry. The terms proportional to $\epsilon(x)$ cancel from the density variation, since a constant transformation was a symmetry. The new term is $\Pi_a^\mu X_a\partial_\mu\epsilon$. With compact support integrate by parts to obtain $-\int\epsilon\,\partial_\mu j^\mu$. On an equation-of-motion solution the action is stationary for this admissible variation, so $\partial_\mu j^\mu=0$. Using a variable test parameter helps *identify* the current. It does not turn the global transformation into a gauge invariance of the original Lagrangian.
+> [!derivation] Derivation · Expose a global current with a space-dependent test parameter
+> **1.** Replace the constant by $\epsilon(x)$ for the derivation of a strict internal symmetry.
+>
+> **2.** The terms proportional to $\epsilon(x)$ cancel from the density variation, since a constant transformation was a symmetry.
+>
+> **3.** The new term is $\Pi_a^\mu X_a\partial_\mu\epsilon$. With compact support integrate by parts to obtain $-\int\epsilon\,\partial_\mu j^\mu$. On an equation-of-motion solution the action is stationary for this admissible variation, so $\partial_\mu j^\mu=0$. Using a variable test parameter helps *identify* the current.
+>
+> **4.** It does not turn the global transformation into a gauge invariance of the original Lagrangian.
 
 > [!example] An external perturbation changes the ledger · 🔵 Extra beyond
 > Add $J\phi+J^*\phi^*$ with the complex $J$ held fixed. The field equations become $(\Box+m^2)\phi=J^*$ and its conjugate. The old current then has divergence $i(\phi^*J^*-\phi J)$, which equals $2\operatorname{Im}(\phi J)$. A source transforms covariantly only if it is assigned its own transformation law. Holding it fixed models a system exchanging charge with an external drive.
@@ -104,15 +116,33 @@ For $A_\mu\mapsto A_\mu+\partial_\mu\chi$, $F_{\mu\nu}$ stays unchanged. The sou
 
 <span class="scope-extra-book">extra · book</span> *Maxwell theory in Heaviside–Lorentz units, $c=1$, signature $(+---)$*
 
-What does varying four potentials actually predict in a lab? Write $A^\mu=(V,\mathbf A)$ and $J^\mu=(\rho,\mathbf J)$. Define $\mathbf E=-\nabla V-\partial_t\mathbf A$ and $\mathbf B=\nabla\times\mathbf A$. The Maxwell Lagrangian density with prescribed sources is $(E^2-B^2)/2-\rho V+\mathbf J\cdot\mathbf A$. Each variation is easiest at fixed values of the other potential.
-
-1. Vary $V$ by a smooth bump $h$. Then $\delta\mathbf E=-\nabla h$ and $\delta\mathbf B=0$. Moving the spatial derivative off $h$ leaves $(\nabla\cdot\mathbf E-\rho)h$ under the integral. Arbitrary $h$ therefore gives Gauss's law. There is no $\dot V$ in the Lagrangian and hence no independent momentum conjugate to $V$.
-2. Vary $\mathbf A$ by $\mathbf a$. The integrand changes by $-\mathbf E\cdot\partial_t\mathbf a-\mathbf B\cdot(\nabla\times\mathbf a)+\mathbf J\cdot\mathbf a$. Integrating by parts gives $(\partial_t\mathbf E-\nabla\times\mathbf B+\mathbf J)\cdot\mathbf a$. Vanishing for all $\mathbf a$ yields Ampère–Maxwell evolution.
-3. Take a divergence and a curl of the *definitions* of $\mathbf B$ and $\mathbf E$. Commuting smooth partial derivatives gives $\nabla\cdot\mathbf B=0$ and $\nabla\times\mathbf E=-\partial_t\mathbf B$. These two relations already hold for any smooth potentials in this patch. Their different origin explains how one variation can recover all the required physics.
-4. Check consistency over time. Taking the divergence of Ampère–Maxwell gives $\partial_t\nabla\cdot\mathbf E=-\nabla\cdot\mathbf J$. A charge-conserving source satisfies $\dot\rho=-\nabla\cdot\mathbf J$, so $\partial_t(\nabla\cdot\mathbf E-\rho)=0$. A constraint imposed on the initial slice survives evolution. If a proposed external source creates isolated charge, no choice of gauge repairs the inconsistency.
+> [!proposition] Proposition · Maxwell evolution preserves Gauss's constraint
+> For smooth potentials and a conserved prescribed source, the field action gives the sourced Maxwell equations. Its constraint then holds on every evolved time slice if it holds initially.
 
 > [!intuition] A longitudinal mode has a different job in a charged region
 > In a vacuum plane wave Gauss's law reads $\mathbf k\cdot\mathbf E=0$. With charge present the same component of $\mathbf E$ is fixed by the charge distribution. A static Coulomb field can carry energy even though there is no third freely propagating photon polarisation.
+
+> [!derivation]+ Derivation · Maxwell evolution preserves Gauss's constraint
+>
+> **1. Specify the potentials and the allowed variations.**
+>
+> What does varying four potentials actually predict in a lab? Write $A^\mu=(V,\mathbf A)$ and $J^\mu=(\rho,\mathbf J)$. Define $\mathbf E=-\nabla V-\partial_t\mathbf A$ and $\mathbf B=\nabla\times\mathbf A$. The Maxwell Lagrangian density with prescribed sources is $(E^2-B^2)/2-\rho V+\mathbf J\cdot\mathbf A$. Each variation is easiest at fixed values of the other potential.
+>
+> **2. Vary the scalar potential.**
+>
+> Vary $V$ by a smooth bump $h$. Then $\delta\mathbf E=-\nabla h$ and $\delta\mathbf B=0$. Moving the spatial derivative off $h$ leaves $(\nabla\cdot\mathbf E-\rho)h$ under the integral. Arbitrary $h$ therefore gives Gauss's law. There is no $\dot V$ in the Lagrangian and hence no independent momentum conjugate to $V$.
+>
+> **3. Vary the vector potential.**
+>
+> Vary $\mathbf A$ by $\mathbf a$. The integrand changes by $-\mathbf E\cdot\partial_t\mathbf a-\mathbf B\cdot(\nabla\times\mathbf a)+\mathbf J\cdot\mathbf a$. Integrating by parts gives $(\partial_t\mathbf E-\nabla\times\mathbf B+\mathbf J)\cdot\mathbf a$. Vanishing for all $\mathbf a$ yields Ampère–Maxwell evolution.
+>
+> **4. Recover the geometric identities.**
+>
+> Take a divergence and a curl of the *definitions* of $\mathbf B$ and $\mathbf E$. Commuting smooth partial derivatives gives $\nabla\cdot\mathbf B=0$ and $\nabla\times\mathbf E=-\partial_t\mathbf B$. These two relations already hold for any smooth potentials in this patch. Their different origin explains how one variation can recover all the required physics.
+>
+> **5. Test propagation of the constraint.**
+>
+> Check consistency over time. Taking the divergence of Ampère–Maxwell gives $\partial_t\nabla\cdot\mathbf E=-\nabla\cdot\mathbf J$. A charge-conserving source satisfies $\dot\rho=-\nabla\cdot\mathbf J$, so $\partial_t(\nabla\cdot\mathbf E-\rho)=0$. A constraint imposed on the initial slice survives evolution. If a proposed external source creates isolated charge, no choice of gauge repairs the inconsistency.
 
 **Scope.** This argument assumes potentials exist on the region being used and boundary variations vanish. The global patching of potentials in magnetic monopole backgrounds is outside this derivation.
 
@@ -129,11 +159,20 @@ If $\phi'=e^{iq\chi(x)}\phi$, $\partial_\mu\phi'$ includes $iq(\partial_\mu\chi)
 
 <span class="scope-extra-book">extra · book</span> *Franklin §§3.6–3.7; Schwartz §§8.3–8.4*
 
-The electromagnetic action with no external current is unchanged for every smooth compactly supported $\chi(x)$ under $\delta A_\nu=\partial_\nu\chi$. Integrating its general variation by parts gives
-$$
-0=\delta S=\int E_A^\nu\partial_\nu\chi\,d^4x=-\int\chi\,\partial_\nu E_A^\nu\,d^4x .
-$$
-Because $\chi$ is arbitrary, $\partial_\nu E_A^\nu\equiv0$ even off shell. Directly, $E_A^\nu=\partial_\mu F^{\mu\nu}$ and two commuting derivatives annihilate the antisymmetric $F$. This is an example of the differential identities associated with a local symmetry. When there are charged dynamical fields, their own Euler–Lagrange expressions enter the identity. For a prescribed current, gauge invariance constrains it to be conserved.
+> [!derivation] Derivation
+> **1.** The electromagnetic action with no external current is unchanged for every smooth compactly supported $\chi(x)$ under $\delta A_\nu=\partial_\nu\chi$.
+>
+> **2.** Integrating its general variation by parts gives
+> $$
+> 0=\delta S=\int E_A^\nu\partial_\nu\chi\,d^4x=-\int\chi\,\partial_\nu E_A^\nu\,d^4x .
+> $$
+> Because $\chi$ is arbitrary, $\partial_\nu E_A^\nu\equiv0$ even off shell. Directly, $E_A^\nu=\partial_\mu F^{\mu\nu}$ and two commuting derivatives annihilate the antisymmetric $F$.
+>
+> **3.** This is an example of the differential identities associated with a local symmetry.
+>
+> **4.** When there are charged dynamical fields, their own Euler–Lagrange expressions enter the identity.
+>
+> **5.** For a prescribed current, gauge invariance constrains it to be conserved.
 
 > [!intuition] Different potentials can label the same point in the physical state space
 > The global charge rotation of a free complex scalar connects configurations with the same energy. Adding a gradient to $A_\mu$ describes the same electric and magnetic fields with new potential values. Count what can be measured after imposing the gauge constraint.
@@ -176,7 +215,7 @@ flowchart LR
 1. Show directly that the complex scalar current is conserved in the free theory.
 2. Show that $F_{\mu\nu}$ and the sourced Maxwell equations are unchanged under a gauge transformation.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. The derivative cross terms cancel. The divergence reduces to $i(\phi^*\Box\phi-\phi\Box\phi^*)=0$ by the two free equations.
 > 2. The change is $\partial_\mu\partial_\nu\chi-\partial_\nu\partial_\mu\chi=0$. The field equations depend on $F$ and the unchanged conserved source.
 
@@ -186,7 +225,7 @@ flowchart LR
 
 Two vacuum electromagnetic waves of angular frequency $\omega$ go in opposite directions along $z$. The right-going wave has electric amplitude $E_+$ and the left-going wave $E_-$, both polarised along $x$. Derive the time-averaged energy flux and explain how the standing-wave limit can support stress without through-flow.
 
-> [!derivation]- Worked solution
+> [!solution]- Worked solution
 > 1. Write $E_x=E_+\cos(kz-\omega t)+E_-\cos(kz+\omega t)$. For a right mover $B_y=E_x$ in natural units when considering that wave alone. For a left mover the magnetic sign flips since $\mathbf E\times\mathbf B$ points along its propagation. Thus $B_y=E_+\cos(kz-\omega t)-E_-\cos(kz+\omega t)$.
 > 2. For $S_z=E_xB_y$, the cross terms cancel. Time averaging gives $\langle S_z\rangle=(E_+^2-E_-^2)/2$. For energy density $(E_x^2+B_y^2)/2$, cross terms again cancel, giving mean $(E_+^2+E_-^2)/2$. Sum energies and subtract directional fluxes.
 > 3. For equal amplitudes the flux average is zero and the fields still carry mean energy density $E_+^2$. The $zz$ stress entry for transverse fields is the energy density in this configuration. A surface can therefore experience momentum transfer even when the average net energy flow through the whole standing pattern is zero.

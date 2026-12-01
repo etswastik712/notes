@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Hard Base
 
-A Lewis base possessing low polarizability and high electronegativity, typically bonding through ionic or dipole-dipole mechanisms. Typical examples include fluoride, oxide/silicate minerals, ethers, and amines.
+> [!result] Source note
+> A Lewis base possessing low polarizability and high electronegativity, typically bonding through ionic or dipole-dipole mechanisms. Typical examples include fluoride, oxide/silicate minerals, ethers, and amines.
 
 ## Links
 - contrasts-with:: [[zettel/soft-base]] — Hard bases are less polarizable and engage in predominantly ionic interactions rather than covalent interactions

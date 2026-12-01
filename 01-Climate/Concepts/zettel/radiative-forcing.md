@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Radiative Forcing
 
-A quantitative measure of the net planetary energy balance disruption imposed by an external driver or atmospheric constituent relative to an unperturbed reference state.
+> [!result] Source note
+> A quantitative measure of the net planetary energy balance disruption imposed by an external driver or atmospheric constituent relative to an unperturbed reference state.
 
 ## Links
 - used-in:: [[zettel/infrared-flux-temperature-feedback]] — Planck sensitivity is defined mathematically as the derivative of surface temperature with respect to radiative forcing F

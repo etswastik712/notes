@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, taught, extra/beyond, src/lecture-notes, src/ow
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[PH2113_Wavefunction_to_Uncertainty (1).pdf#page=1|WU §2]], [[Particle_in_a_box.pdf#page=5|box lecture pp.5–6]], [[Harmonic_oscillator.pdf#page=7|oscillator lecture p.7]], the tutorial Q2 and Q3 constants. · 🔵 **extra · beyond:** the three ways for $\psi_n$, superpositions with overlap, continuum normalisation.
 
+> [!definition] Definition
+> Choose $N$ in $\psi=N\varphi$ so that $\displaystyle\int|\psi|^2\mathrm dx=\langle\psi|\psi\rangle=1$. It fixes $|N|$ only; the overall phase is free.
+
 > [!intuition] In one picture
 > Scale the amplitude so that the total probability is exactly 1.
-
-> [!key] Definition
-> Choose $N$ in $\psi=N\varphi$ so that $\displaystyle\int|\psi|^2\mathrm dx=\langle\psi|\psi\rangle=1$. It fixes $|N|$ only; the overall phase is free.
 
 ## Procedure
 1. Check $\int|\varphi|^2\mathrm dx<\infty$ (normalisable; [[Admissible Wavefunction]]).

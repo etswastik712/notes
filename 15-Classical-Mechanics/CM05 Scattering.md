@@ -70,6 +70,17 @@ For many identical parents with random orientations, the C-frame distribution is
 > [!example] Worked example 1: a decay with $V>v_0$ (🔵 numerics)
 > $m=1$, $v_0=1$ (C frame), parent speed $V=2$: $\sin\theta_{\max}=0.5$, $\theta_{\max}=30^\circ$, and $T$ is uniform on $[\tfrac12(1-2)^2,\tfrac12(1+2)^2]=[0.5,\,4.5]$. A Monte-Carlo with $2\times10^6$ isotropic C-frame emissions reproduces both the angular limit ($30.000^\circ$) and the energy range exactly, with the histogram flat to $0.2\%$ (relative spread of ten bins).
 
+> [!example] Worked example · How beam area becomes differential cross section
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> Imagine parallel incident tracks with uniformly distributed impact parameter vectors. Central scattering maps each annulus to an outgoing angular ring.
+>
+> **1.** An annulus of radius $b$ and thickness $|db|$ intercepts area $2\pi b|db|$. The angular ring subtends $2\pi\sin\theta|d\theta|$.
+>
+> **2.** Divide one positive measure by the other to obtain $d\sigma/d\Omega=b|db/d\theta|/\sin\theta$ on a single monotone branch.
+>
+> **3.** If two impact parameters lead to the same angle, the disjoint incoming annuli both count. Sum the branch contributions for classical incoherent tracks.
+
 ## 2. Elastic collisions (LL §17)
 A collision is **elastic** if the internal states do not change. In the C system the velocities before the collision are $\mathbf v_{10}=m_2\mathbf v/(m_1+m_2)$, $\mathbf v_{20}=-m_1\mathbf v/(m_1+m_2)$ with $\mathbf v=\mathbf v_1-\mathbf v_2$ (13.2). Momentum conservation keeps the two momenta equal and opposite and energy conservation keeps their magnitudes: **the collision simply rotates the velocities**. With $\mathbf n_0$ the unit vector along $\mathbf v_{10}'$,
 
@@ -135,23 +146,24 @@ with $\mathrm d\Omega=2\pi\sin\chi\,\mathrm d\chi$ the solid angle; the modulus 
 > Numerical check (🔵) for $U_0=\tfrac12mv_\infty^2$, $n=\sqrt2$: $\chi_{\max}=90^\circ$; integrating the formula over $\chi\in[0,\chi_{\max}]$ gives $3.141593=\pi a^2$ (the geometric cross-section); and at $\chi=40^\circ$ the formula $0.709431\,a^2$ equals $(p/\sin\chi)|\mathrm dp/\mathrm d\chi|$ computed directly from the ray geometry.
 
 ## 4. Rutherford scattering (LL §19)
-Put $U=\alpha/r$ in (18.4) and integrate:
-
-$$\phi_0=\cos^{-1}\frac{\alpha/mv_\infty^2p}{\sqrt{1+(\alpha/mv_\infty^2p)^2}},\qquad p^2=\Bigl(\frac\alpha{mv_\infty^2}\Bigr)^2\cot^2\frac\chi2\ \ (19.1),\ \phi_0=\tfrac12(\pi-\chi).$$
-
-Differentiating and inserting in (18.7), (18.8):
-
-$$\mathrm d\sigma=\pi\Bigl(\frac\alpha{mv_\infty^2}\Bigr)^2\frac{\cos\tfrac\chi2}{\sin^3\tfrac\chi2}\mathrm d\chi\ (19.2)\quad\Longleftrightarrow\quad\boxed{\;\mathrm d\sigma=\Bigl(\frac\alpha{2mv_\infty^2}\Bigr)^2\frac{\mathrm d\Omega}{\sin^4\tfrac\chi2}\;}\ (19.3),$$
-
-**Rutherford's formula**. The cross-section "is independent of the sign of $\alpha$", so it applies to both repulsive and attractive Coulomb fields. In the C frame this is (19.3). For a target initially at rest, $\chi=\pi-2\theta_2$ gives the recoil distribution $\mathrm d\sigma_2=(\alpha/mv_\infty^2)^2\,\mathrm d\Omega_2/\cos^3\theta_2$ (19.4). For the scattered projectile the general L-frame expression is "very complex"; LL give two cases. If the target is much heavier ($m_2\gg m_1$): $\chi\simeq\theta_1$ and
-
-$$\mathrm d\sigma_1=\Bigl(\frac\alpha{4E_1}\Bigr)^2\frac{\mathrm d\Omega_1}{\sin^4\tfrac12\theta_1}\qquad(19.5),\quad E_1=\tfrac12m_1v_\infty^2.$$
-
-For equal masses $\chi=2\theta_1$ and $\mathrm d\sigma_1=(\alpha/E_1)^2\cos\theta_1\,\mathrm d\Omega_1/\sin^4\theta_1$ (19.6); for identical particles the two outcomes are indistinguishable and the cross-sections add (19.7). Expressed through the **energy lost** $\epsilon$ by the projectile (gained by the target), $\epsilon=(2m^2/m_2)v_\infty^2\sin^2\tfrac\chi2$ (17.5), the cross-section is
-
-$$\mathrm d\sigma=2\pi\frac{\alpha^2}{m_2v_\infty^2}\frac{\mathrm d\epsilon}{\epsilon^2}\qquad(19.8),$$
-
-with $\epsilon$ between $0$ and $\epsilon_{\max}=(2m^2/m_2)v_\infty^2=4m_1m_2E_1/(m_1+m_2)^2$ (my arithmetic from (17.5), (17.7)).
+> [!derivation] Derivation · Rutherford scattering (LL §19)
+> **1.** Put $U=\alpha/r$ in (18.4) and integrate:
+>
+> $$\phi_0=\cos^{-1}\frac{\alpha/mv_\infty^2p}{\sqrt{1+(\alpha/mv_\infty^2p)^2}},\qquad p^2=\Bigl(\frac\alpha{mv_\infty^2}\Bigr)^2\cot^2\frac\chi2\ \ (19.1),\ \phi_0=\tfrac12(\pi-\chi).$$
+>
+> **2.** Differentiating and inserting in (18.7), (18.8):
+>
+> $$\mathrm d\sigma=\pi\Bigl(\frac\alpha{mv_\infty^2}\Bigr)^2\frac{\cos\tfrac\chi2}{\sin^3\tfrac\chi2}\mathrm d\chi\ (19.2)\quad\Longleftrightarrow\quad\boxed{\;\mathrm d\sigma=\Bigl(\frac\alpha{2mv_\infty^2}\Bigr)^2\frac{\mathrm d\Omega}{\sin^4\tfrac\chi2}\;}\ (19.3),$$
+>
+> **3.** **Rutherford's formula**. The cross-section "is independent of the sign of $\alpha$", so it applies to both repulsive and attractive Coulomb fields. In the C frame this is (19.3). For a target initially at rest, $\chi=\pi-2\theta_2$ gives the recoil distribution $\mathrm d\sigma_2=(\alpha/mv_\infty^2)^2\,\mathrm d\Omega_2/\cos^3\theta_2$ (19.4). For the scattered projectile the general L-frame expression is "very complex"; LL give two cases. If the target is much heavier ($m_2\gg m_1$): $\chi\simeq\theta_1$ and
+>
+> $$\mathrm d\sigma_1=\Bigl(\frac\alpha{4E_1}\Bigr)^2\frac{\mathrm d\Omega_1}{\sin^4\tfrac12\theta_1}\qquad(19.5),\quad E_1=\tfrac12m_1v_\infty^2.$$
+>
+> **4.** For equal masses $\chi=2\theta_1$ and $\mathrm d\sigma_1=(\alpha/E_1)^2\cos\theta_1\,\mathrm d\Omega_1/\sin^4\theta_1$ (19.6); for identical particles the two outcomes are indistinguishable and the cross-sections add (19.7). Expressed through the **energy lost** $\epsilon$ by the projectile (gained by the target), $\epsilon=(2m^2/m_2)v_\infty^2\sin^2\tfrac\chi2$ (17.5), the cross-section is
+>
+> $$\mathrm d\sigma=2\pi\frac{\alpha^2}{m_2v_\infty^2}\frac{\mathrm d\epsilon}{\epsilon^2}\qquad(19.8),$$
+>
+> with $\epsilon$ between $0$ and $\epsilon_{\max}=(2m^2/m_2)v_\infty^2=4m_1m_2E_1/(m_1+m_2)^2$ (my arithmetic from (17.5), (17.7)).
 
 > [!example] Worked example 6: 5 MeV alpha particles on gold (🔵 numbers, standard constants)
 > $\alpha=Z_1Z_2e^2/4\pi\epsilon_0=2\times79\times1.4400$ MeV fm $=227.5$ MeV fm. Head-on closest approach (heavy target): $d=\alpha/E=45.5$ fm. Rutherford (19.5), $\mathrm d\sigma/\mathrm d\Omega=(\alpha/4E)^2/\sin^4\tfrac\theta2$:
@@ -169,11 +181,12 @@ with $\epsilon$ between $0$ and $\epsilon_{\max}=(2m^2/m_2)v_\infty^2=4m_1m_2E_1
 ![[fig_cm05_scattering.png]]
 
 ## 5. Small-angle scattering (LL §20) (🟡)
-When the impact parameter is large the field is weak and the deflection small, and one can work in the L frame. With the $x$ axis along the initial momentum $\mathbf p_1$, the deflection is $\theta_1\simeq p_{1y}'/m_1v_\infty$ (20.1), where $p_{1y}'=\int_{-\infty}^\infty F_y\,\mathrm dt$ (20.2). To first order in the small force one may integrate along the *undeflected* straight line $y=p$, $\mathrm dt=\mathrm dx/v_\infty$, with $F_y=-(\mathrm dU/\mathrm dr)p/r$ and $r^2=x^2+p^2$. Changing the integration variable to $r$ ($\mathrm dx=r\,\mathrm dr/\sqrt{r^2-p^2}$, twice the range $p\to\infty$):
-
-$$\theta_1=-\frac{2p}{m_1v_\infty^2}\int_p^\infty\frac{\mathrm dU}{\mathrm dr}\frac{\mathrm dr}{\sqrt{r^2-p^2}}\qquad(20.3)$$
-
-(my sign: $\theta_1>0$ for a repulsive potential, $\mathrm dU/\mathrm dr<0$, fixed by the direction of $F_y$; the scan's text layer does not show LL's sign), and the cross-section is $\mathrm d\sigma=\dfrac p{\theta_1}\Bigl|\dfrac{\mathrm dp}{\mathrm d\theta_1}\Bigr|\mathrm d\Omega_1$ (20.4).
+> [!derivation] Derivation · Small-angle scattering (LL §20) (🟡)
+> **1.** When the impact parameter is large the field is weak and the deflection small, and one can work in the L frame. With the $x$ axis along the initial momentum $\mathbf p_1$, the deflection is $\theta_1\simeq p_{1y}'/m_1v_\infty$ (20.1), where $p_{1y}'=\int_{-\infty}^\infty F_y\,\mathrm dt$ (20.2). To first order in the small force one may integrate along the *undeflected* straight line $y=p$, $\mathrm dt=\mathrm dx/v_\infty$, with $F_y=-(\mathrm dU/\mathrm dr)p/r$ and $r^2=x^2+p^2$. Changing the integration variable to $r$ ($\mathrm dx=r\,\mathrm dr/\sqrt{r^2-p^2}$, twice the range $p\to\infty$):
+>
+> $$\theta_1=-\frac{2p}{m_1v_\infty^2}\int_p^\infty\frac{\mathrm dU}{\mathrm dr}\frac{\mathrm dr}{\sqrt{r^2-p^2}}\qquad(20.3)$$
+>
+> **2.** (my sign: $\theta_1>0$ for a repulsive potential, $\mathrm dU/\mathrm dr<0$, fixed by the direction of $F_y$; the scan's text layer does not show LL's sign), and the cross-section is $\mathrm d\sigma=\dfrac p{\theta_1}\Bigl|\dfrac{\mathrm dp}{\mathrm d\theta_1}\Bigr|\mathrm d\Omega_1$ (20.4).
 
 > [!example] Worked example 7: small-angle Coulomb (🔵 consistency check)
 > $U=\alpha/r$: $\mathrm dU/\mathrm dr=-\alpha/r^2$ and $\int_p^\infty r^{-2}(r^2-p^2)^{-1/2}\mathrm dr=1/p^2$, so $\theta_1=2\alpha/(m_1v_\infty^2p)$, i.e. $p=2\alpha/(m_1v_\infty^2\theta_1)$. This is the small-angle limit of the exact $p=(\alpha/mv_\infty^2)\cot\tfrac\chi2$ (19.1) with $m=m_1$ for a heavy target. The ratio of the small-angle to the exact $p$ (with $\alpha/mv^2=1$) is $1.0002$ at $\theta=0.05$ rad, $1.0008$ at $0.1$, $1.021$ at $0.5$, $1.093$ at $1$ rad: the approximation is good to $\lesssim1\%$ for $\theta\lesssim0.15$ rad.

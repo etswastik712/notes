@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Maximal Element in a Poset
 
-An element of a partially ordered set such that no element in the set is strictly greater than it.
+> [!result] Source note
+> An element of a partially ordered set such that no element in the set is strictly greater than it.
 
 $$m \le x \implies x = m \quad \text{for every } x \in P$$
 

@@ -16,11 +16,11 @@ tags: [subject/diff-geometry, type/concept, taught, extra/book, src/lecture-note
 > 🟢 **taught:** slide DG8 (submanifolds and tangent spaces) via [[mt3184-differential-geometry-and-lie-groups/2026-08-20-august-17-21|Aug 17–21 note]]; HW5 Q1.
 > 🟡 **extra · book:** [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=117|Lee Props. 5.1–5.7, pp. 99–101]].
 
+> [!definition] Definition
+> $S\subseteq M$ with the subspace topology and a smooth structure making $\iota:S\hookrightarrow M$ a smooth embedding. Equivalent: slice charts around every point ([[Slice Chart]]). Examples: open subsets, graphs, slices $M\times\{q\}$, regular level sets, images of embeddings, spheres, $O(n)$, $SL(n)$.
+
 > [!intuition] In one picture
 > A subset that is a manifold in its own right with the inherited topology, sitting inside the big manifold like a flat coordinate plane in suitable coordinates.
-
-> [!key] Definition
-> $S\subseteq M$ with the subspace topology and a smooth structure making $\iota:S\hookrightarrow M$ a smooth embedding. Equivalent: slice charts around every point ([[Slice Chart]]). Examples: open subsets, graphs, slices $M\times\{q\}$, regular level sets, images of embeddings, spheres, $O(n)$, $SL(n)$.
 
 Maps into $S$ that are smooth into $M$ are smooth into $S$ (Cor. 5.30); the smooth structure of $S$ is unique (Thm 5.31). Non-examples: figure-eight, cross. Looser notion: [[Immersed Submanifold]].
 

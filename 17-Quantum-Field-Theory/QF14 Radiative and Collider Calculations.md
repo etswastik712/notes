@@ -28,6 +28,12 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 > - Read the form factors in the on-shell electromagnetic vertex.
 > - Connect a splitting kernel and a partial width to distinct experimental calculations.
 
+> [!definition] Definition · Form factor and on-shell vertex
+> A form factor is a scalar coefficient multiplying a symmetry-allowed tensor or spin structure. An on-shell external particle obeys its physical energy–momentum relation.
+
+> [!assumption] Assumption · Electromagnetic vertex
+> Use a parity-preserving current between equal-mass spinors and factor out the measured electric charge. Perturbative results retain the stated order in the coupling.
+
 ## A radiative correction exposes a second vertex structure
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder chs. 6–7, 17, 19, 21 and projects; Schwartz on amplitudes and Higgs physics*
@@ -53,18 +59,30 @@ For fixed $x<1$ the factor of $(1-x)^2$ cancels in the regulator-free limit. The
 
 <span class="scope-extra-book">extra · book</span> *On-shell current and the Gordon identity*
 
-Let $q=p'-p$ be momentum given to a fermion of mass $m$. Set $\sigma^{\mu\nu}=i[\gamma^\mu,\gamma^\nu]/2$. Both external spinors obey the free Dirac equation. Acting with $\slashed p'$ to the left or $\slashed p$ to the right multiplies a spinor by $m$, so
-$$
-2m\,\bar u'\gamma^\mu u
-=\bar u'(\slashed p'\gamma^\mu+\gamma^\mu\slashed p)u
-=\bar u'[(p'+p)^\mu+i\sigma^{\mu\nu}q_\nu]u .
-$$
-The second equality follows by splitting each gamma product into its anticommutator (the metric) and its commutator (the spin tensor). In the vertex $F_1\gamma^\mu+F_2 i\sigma^{\mu\nu}q_\nu/(2m)$ this rewrites the convection term with coefficient $F_1$ and the spin term with coefficient $F_1+F_2$. A static, spatially uniform scalar potential couples to the total charge and fixes $F_1(0)=1$ once that charge has been factored out. A slowly varying vector potential couples the spatial spin term to the magnetic field, since multiplication by $i\mathbf q$ in momentum space is a spatial derivative and $\mathbf B=\nabla\times\mathbf A$.
-
-In the rest-frame Pauli limit the spin Hamiltonian is $-[e_f/(2m)][F_1(0)+F_2(0)]\,\boldsymbol\sigma\cdot\mathbf B$ for signed charge $e_f$. Compare with $-g[e_f/(2m)]\,\mathbf S\cdot\mathbf B$, where $\mathbf S=\boldsymbol\sigma/2$. Thus $g=2[F_1(0)+F_2(0)]$ and $(g-2)/2=F_2(0)$. Setting the loop coupling to zero returns $g=2$. It is legitimate to take the coefficient at $q^2=0$ even though the spin term has an explicit $q$: the measurement extracts the *linear response to the curl* before taking the long-wavelength limit.
+> [!proposition] Proposition · Magnetic moment from the on-shell vertex
+> For a parity-preserving electromagnetic current with unit Dirac charge normalisation, the anomalous moment equals the Pauli form factor at zero momentum transfer.
 
 > [!intuition] Two experiments on the same vertex
 > A uniform electrostatic potential measures the intercept. A weak magnetic field measures a spatial derivative of the response. Charge normalisation can fix the first measurement while leaving a finite radiative correction in the second.
+
+> [!derivation]+ Derivation · Magnetic moment from the on-shell vertex
+>
+> **1. Apply the external Dirac equations.**
+>
+> Let $q=p'-p$ be momentum given to a fermion of mass $m$. Set $\sigma^{\mu\nu}=i[\gamma^\mu,\gamma^\nu]/2$. Both external spinors obey the free Dirac equation. Acting with $\slashed p'$ to the left or $\slashed p$ to the right multiplies a spinor by $m$, so
+> $$
+> 2m\,\bar u'\gamma^\mu u
+> =\bar u'(\slashed p'\gamma^\mu+\gamma^\mu\slashed p)u
+> =\bar u'[(p'+p)^\mu+i\sigma^{\mu\nu}q_\nu]u .
+> $$
+>
+> **2. Identify convection and spin in the current.**
+>
+> The second equality follows by splitting each gamma product into its anticommutator (the metric) and its commutator (the spin tensor). In the vertex $F_1\gamma^\mu+F_2 i\sigma^{\mu\nu}q_\nu/(2m)$ this rewrites the convection term with coefficient $F_1$ and the spin term with coefficient $F_1+F_2$. A static, spatially uniform scalar potential couples to the total charge and fixes $F_1(0)=1$ once that charge has been factored out. A slowly varying vector potential couples the spatial spin term to the magnetic field, since multiplication by $i\mathbf q$ in momentum space is a spatial derivative and $\mathbf B=\nabla\times\mathbf A$.
+>
+> **3. Match the spin interaction to a measured moment.**
+>
+> In the rest-frame Pauli limit the spin Hamiltonian is $-[e_f/(2m)][F_1(0)+F_2(0)]\,\boldsymbol\sigma\cdot\mathbf B$ for signed charge $e_f$. Compare with $-g[e_f/(2m)]\,\mathbf S\cdot\mathbf B$, where $\mathbf S=\boldsymbol\sigma/2$. Thus $g=2[F_1(0)+F_2(0)]$ and $(g-2)/2=F_2(0)$. Setting the loop coupling to zero returns $g=2$. It is legitimate to take the coefficient at $q^2=0$ even though the spin term has an explicit $q$: the measurement extracts the *linear response to the curl* before taking the long-wavelength limit.
 
 The on-shell two-form-factor description here assumes a parity-preserving electromagnetic vertex. The one-loop parameter integral above uses the QED vertex projection as input. Higher-loop precision magnetic-moment calculations are outside this application.
 
@@ -147,7 +165,7 @@ flowchart LR
 1. How does the high-energy small-mass Higgs fermionic width scale with mass at fixed $m_h$?
 2. Why does the splitting approximation alone fail for three widely separated hard jets?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. As $N_c m_f^2$ at leading order.
 > 2. It retains only the enhanced collinear limit and misses nonsingular pieces of the full matrix element.
 
@@ -157,7 +175,7 @@ flowchart LR
 
 Consider a toy scalar of mass $12$ decaying to two fermion species, with masses $1$ and $5$ in matching units and the same colour multiplicity. Their couplings are proportional to their masses. Compare the widths with and without the exact phase-space factor.
 
-> [!derivation]- Worked solution
+> [!solution]- Worked solution
 > 1. At high energy the ratio of heavier to lighter channels would be $5^2/1^2=25$. This keeps the Yukawa mass dependence and approximates both final velocities by one.
 > 2. Use $\beta_f=\sqrt{1-4m_f^2/m_h^2}$. For mass five the squared velocity is $11/36$, while for mass one it is $35/36$. The exact tree-level ratio is $25(11/35)^{3/2}\simeq4.40$. The heavy coupling is larger, but the heavier channel loses both available phase space and spinor amplitude strength.
 > 3. For $m_h\le10$, the heavier on-shell channel closes, and the high-energy ratio is meaningless. In a real measurement, running parameters and radiative corrections may affect the ratios further. The qualitative lesson follows from checking the two-body threshold first.

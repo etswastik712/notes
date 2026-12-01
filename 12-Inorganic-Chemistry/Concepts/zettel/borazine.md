@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Borazine
 
-A planar, six-membered inorganic heterocycle consisting of alternating boron and nitrogen atoms with alternating formal single and double bonds. Although isoelectronic and isostructural with benzene, electronegativity differences between boron and nitrogen lead to uneven electron density distribution and polar reactivity.
+> [!result] Source note
+> A planar, six-membered inorganic heterocycle consisting of alternating boron and nitrogen atoms with alternating formal single and double bonds. Although isoelectronic and isostructural with benzene, electronegativity differences between boron and nitrogen lead to uneven electron density distribution and polar reactivity.
 
 $$3\text{ B}_2\text{H}_6 + 6\text{ NH}_3 \rightarrow 2\text{ B}_3\text{N}_3\text{H}_6 + 12\text{ H}_2$$
 

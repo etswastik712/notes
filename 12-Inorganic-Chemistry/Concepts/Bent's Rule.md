@@ -15,11 +15,11 @@ tags: [subject/chemistry, type/concept, taught, extra/beyond, src/slides, src/ow
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[chem pre-ms .pdf#page=26|slides 24–26]] ($\mathrm{PCl_xF_{5-x}}$, take-home $\mathrm{CH_2F_2}$). · 🔵 **extra · beyond:** the numbers.
 
+> [!definition] Definition
+> **More electronegative substituents prefer hybrid orbitals with less $s$ character; more electropositive substituents prefer hybrids with more $s$ character.**
+
 > [!intuition] In one picture
 > An atom spends its $s$ character where it is most valuable: on the bonds to the **less** electronegative partners and in lone pairs.
-
-> [!key] Definition
-> **More electronegative substituents prefer hybrid orbitals with less $s$ character; more electropositive substituents prefer hybrids with more $s$ character.**
 
 ## Examples
 - $\mathrm{PCl_2F_3}$: F (more electronegative) takes the **axial** $dp$ positions (0 % $s$), Cl the equatorial $sp^2$ (33 % $s$).

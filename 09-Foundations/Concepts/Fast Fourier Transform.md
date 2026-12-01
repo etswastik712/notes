@@ -9,11 +9,11 @@ tags: [subject/foundations, type/concept, src/own-notes, status/draft]
 ---
 # Fast Fourier Transform
 
+> [!result] Key facts
+> Split into even and odd samples: $X_m=E_m+\omega^mO_m$. Speed-up $N/\log_2N$: 102 for $N=2^{10}$, 52 429 for $N=2^{20}$.
+
 > [!intuition] In one picture
 > Divide and conquer evaluation of the DFT in $N\log_2N$ operations instead of $N^2$.
-
-> [!key] Key facts
-> Split into even and odd samples: $X_m=E_m+\omega^mO_m$. Speed-up $N/\log_2N$: 102 for $N=2^{10}$, 52 429 for $N=2^{20}$.
 
 ## In this vault
 Makes spectral methods, fast convolution and DEM filtering practical.

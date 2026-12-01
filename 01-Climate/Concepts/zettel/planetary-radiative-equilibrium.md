@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Planetary Radiative Equilibrium
 
-A global zero-dimensional climate energy balance model where absorbed solar shortwave radiation, accounting for planetary albedo and spherical geometry, balances outgoing emitted longwave radiation.
+> [!result] Source note
+> A global zero-dimensional climate energy balance model where absorbed solar shortwave radiation, accounting for planetary albedo and spherical geometry, balances outgoing emitted longwave radiation.
 
 $$SW = \frac{S(1-a)}{4}$$
 

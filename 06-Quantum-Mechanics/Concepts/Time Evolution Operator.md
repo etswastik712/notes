@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, extra/beyond, src/own-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught (the content, as $\Psi=\sum c_ne^{-iE_nt/\hbar}\psi_n$):** [[PH2113_states_operators_notes.pdf#page=10|SO §9]]. · 🔵 **extra · beyond:** the operator form and oscillator facts.
 
+> [!definition] Definition
+> $|\Psi(t)\rangle=\hat U(t)|\Psi(0)\rangle$, $\ \hat U=e^{-i\hat Ht/\hbar}$ ($\hat H$ time-independent); $\hat U^\dagger\hat U=\hat1$ (**unitary**), so $\langle\Psi|\Psi\rangle$ is conserved.
+
 > [!intuition] In one picture
 > A machine that advances any state by time $t$ and never changes its length.
-
-> [!key] Definition
-> $|\Psi(t)\rangle=\hat U(t)|\Psi(0)\rangle$, $\ \hat U=e^{-i\hat Ht/\hbar}$ ($\hat H$ time-independent); $\hat U^\dagger\hat U=\hat1$ (**unitary**), so $\langle\Psi|\Psi\rangle$ is conserved.
 
 ## In the energy basis
 $\hat U|n\rangle=e^{-iE_nt/\hbar}|n\rangle$. For the oscillator $\hat U|n\rangle=e^{-i(n+\frac12)\omega t}|n\rangle$:

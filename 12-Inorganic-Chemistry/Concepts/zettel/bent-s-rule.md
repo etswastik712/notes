@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Bent's Rule
 
-A rule stating that more electronegative substituents preferentially direct themselves toward central-atom hybrid orbitals possessing less s character, while more electropositive substituents prefer hybrid orbitals having higher s character.
+> [!result] Source note
+> A rule stating that more electronegative substituents preferentially direct themselves toward central-atom hybrid orbitals possessing less s character, while more electropositive substituents prefer hybrid orbitals having higher s character.
 
 ## Links
 - needs:: [[zettel/non-equivalent-hybrids]] — Bent's Rule relies on central-atom hybrid orbitals having non-equivalent, variable fractions of s and p character

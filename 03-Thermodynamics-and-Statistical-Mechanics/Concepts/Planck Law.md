@@ -14,13 +14,13 @@ tags: [subject/thermo, type/concept, taught, extra/beyond, src/argha, status/dra
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the formula, limits, three-factor reading (Argha L3 sl. 32) · 🔵 **extra:** derivation sketch
 
-> [!intuition] In one picture
-> To emit a photon the body must pay $h\nu$ out of a thermal pocket of size ~$k_BT$. Expensive (short-wavelength) photons are rare, cheap (long-wavelength) photons are plentiful but few modes exist: the compromise is the peak.
-
-> [!key] Statement
+> [!result] Statement
 > Spectral radiance of a blackbody at temperature $T$:
 > $$B_\lambda(T)=\frac{2hc^{2}}{\lambda^{5}}\frac{1}{e^{hc/\lambda k_BT}-1},\qquad B_\nu(T)=\frac{2h\nu^{3}}{c^{2}}\frac{1}{e^{h\nu/k_BT}-1}.$$
 > Emitted flux into a hemisphere is $\pi B$.
+
+> [!intuition] In one picture
+> To emit a photon the body must pay $h\nu$ out of a thermal pocket of size ~$k_BT$. Expensive (short-wavelength) photons are rare, cheap (long-wavelength) photons are plentiful but few modes exist: the compromise is the peak.
 
 **Reading it** (Argha, L3 slide 32): $\underbrace{\mathrm d\lambda/\lambda^4}_{\text{states}}\times\underbrace{(e^{x}-1)^{-1}}_{\text{Bose–Einstein occupation}}\times\underbrace{hc/\lambda}_{\text{energy per photon}}$, with $x=hc/\lambda k_BT$.
 

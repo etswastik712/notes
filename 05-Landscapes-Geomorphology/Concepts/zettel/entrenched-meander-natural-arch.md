@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Entrenched Meander Natural Arch
 
-A bedrock natural bridge formed at a knick zone along an incised, entrenched meander loop where differential hydraulic weathering and erosion undercut and remove an entire basal lava lobe while leaving the overlying resistant roof intact.
+> [!result] Source note
+> A bedrock natural bridge formed at a knick zone along an incised, entrenched meander loop where differential hydraulic weathering and erosion undercut and remove an entire basal lava lobe while leaving the overlying resistant roof intact.
 
 ## Links
 - part-of:: [[zettel/fluvial-rejuvenation]] — A knick zone on an entrenched meander acts as the erosional setting driving natural arch formation

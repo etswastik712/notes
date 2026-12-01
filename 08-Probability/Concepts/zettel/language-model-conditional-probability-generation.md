@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Language Model Conditional Probability Generation
 
-The operational mechanism of large language models wherein prompt response generation is formulated as evaluating a high-dimensional conditional probability distribution estimated from training data rather than a deterministic database query.
+> [!result] Source note
+> The operational mechanism of large language models wherein prompt response generation is formulated as evaluating a high-dimensional conditional probability distribution estimated from training data rather than a deterministic database query.
 
 ## Links
 

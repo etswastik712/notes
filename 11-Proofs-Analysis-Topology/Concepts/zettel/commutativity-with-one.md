@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Commutativity with One
 
-The distinguished element 1 commutes under addition with any natural number.
+> [!result] Source note
+> The distinguished element 1 commutes under addition with any natural number.
 
 $$1 + n = n + 1$$
 

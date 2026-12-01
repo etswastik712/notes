@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, taught, src/lecture-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[PH2113_matrices_expectation_uncertainty.pdf#page=1|MX §1–5]].
 
+> [!definition] Definition
+> A normalised vector $\binom ab$ ($|a|^2+|b|^2=1$); observables are Hermitian $2\times2$ matrices. Probability of an outcome is $|c|^2$ in the corresponding eigenbasis; $\langle A\rangle=\langle\psi|A|\psi\rangle$.
+
 > [!intuition] In one picture
 > The smallest quantum system: a state is just a pair of complex numbers.
-
-> [!key] Definition
-> A normalised vector $\binom ab$ ($|a|^2+|b|^2=1$); observables are Hermitian $2\times2$ matrices. Probability of an outcome is $|c|^2$ in the corresponding eigenbasis; $\langle A\rangle=\langle\psi|A|\psi\rangle$.
 
 ## Dictionary to wave mechanics
 state $\leftrightarrow\psi(x)$; Hermitian matrix $\leftrightarrow\hat x,\hat p,\hat H$; $\sum_{n=1}^2c_n|a_n\rangle\leftrightarrow\sum_nc_n\phi_n$ (sum becomes integral for a continuous spectrum); $|c_n|^2$ the same.

@@ -20,11 +20,11 @@ tags: [subject/thermo, type/concept, taught, src/lecture-notes, status/draft, sr
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[df0c4e121858c0be246b496dd8c39d2c_MIT8_333F13_Lec3.pdf#page=3|MIT L3 (after Table 2)]].
 
+> [!definition] Definition
+> From $E(S,x,N)$ subtract the product of a variable with its conjugate: $H=E-J\!\cdot\!x$, $F=E-TS$, $G=E-TS-J\!\cdot\!x$, $\tilde G=E-TS-\mu N$; each has its own natural variables and differential.
+
 > [!intuition] In one picture
 > Swap a variable for its slope, keeping all the information: a way to choose the energy appropriate to what you hold fixed.
-
-> [!key] Definition
-> From $E(S,x,N)$ subtract the product of a variable with its conjugate: $H=E-J\!\cdot\!x$, $F=E-TS$, $G=E-TS-J\!\cdot\!x$, $\tilde G=E-TS-\mu N$; each has its own natural variables and differential.
 
 ## Pattern
 Remove $S$ for $T$ (subtract $TS$); remove $x$ for $J$ (subtract $J\!\cdot\!x$); remove $N$ for $\mu$. Inequalities: $\delta S\ge0$, $\delta H\le0$, $\delta F\le0$, $\delta G\le0$ under the matching constraints.

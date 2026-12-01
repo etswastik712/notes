@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Contradiction
 
-A compound statement that evaluates to false under every possible assignment of truth values to its component variables.
+> [!result] Source note
+> A compound statement that evaluates to false under every possible assignment of truth values to its component variables.
 
 $$P \land \neg P$$
 

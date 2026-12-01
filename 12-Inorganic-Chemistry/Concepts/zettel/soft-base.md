@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Soft Base
 
-A Lewis base with donor atoms of high polarizability and lower electronegativity that participates predominantly in covalent bonding. Prominent examples include iodide, thioethers, phosphines, and heavy chalcogenides.
+> [!result] Source note
+> A Lewis base with donor atoms of high polarizability and lower electronegativity that participates predominantly in covalent bonding. Prominent examples include iodide, thioethers, phosphines, and heavy chalcogenides.
 
 ## Links
 - contrasts-with:: [[zettel/hard-base]] — Soft bases feature high polarizability and covalent bonding character in contrast to the ionic nature of hard bases

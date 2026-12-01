@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Formal Charge
 
-The apparent electrical charge assigned to an atom in a Lewis formula under the extreme assumption of perfect covalency, where shared bonding pairs are divided equally between bonded atoms and lone pairs belong entirely to their host atom. It acts as an energetic criterion to identify the dominant resonance contributor.
+> [!result] Source note
+> The apparent electrical charge assigned to an atom in a Lewis formula under the extreme assumption of perfect covalency, where shared bonding pairs are divided equally between bonded atoms and lone pairs belong entirely to their host atom. It acts as an energetic criterion to identify the dominant resonance contributor.
 
 $$f = V - L - \frac{1}{2}P$$
 

@@ -15,11 +15,11 @@ tags: [subject/thermo, type/concept, taught, src/lecture-notes, status/draft, sr
 > - **Bhagwat** · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Bhagwat.pdf#page=1|Bhagwat, pp. 1–2]]
 > These pages establish the taught coverage. The other scope labels below apply to their corresponding examples and extensions.
 
+> [!definition] Definition
+> An open system can exchange matter and energy. A closed system has no matter crossing its boundary, and an isolated system has neither matter nor energy crossing. A closed reacting system preserves total mass and elemental amounts even when the species amounts and total mole number change.
+
 > [!intuition] In one picture
 > Choose what is inside before writing a balance.
-
-> [!key] Definition
-> An open system can exchange matter and energy. A closed system has no matter crossing its boundary, and an isolated system has neither matter nor energy crossing. A closed reacting system preserves total mass and elemental amounts even when the species amounts and total mole number change.
 
 ## Where it is used
 

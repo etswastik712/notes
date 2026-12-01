@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Finite Well Scattering States
 
-Continuum solutions for energy above the well depth where wavefunctions represent incident, reflected, and transmitted plane waves. Continuity of the wavefunction and its first derivative at both boundaries determines transmission and reflection amplitudes.
+> [!result] Source note
+> Continuum solutions for energy above the well depth where wavefunctions represent incident, reflected, and transmitted plane waves. Continuity of the wavefunction and its first derivative at both boundaries determines transmission and reflection amplitudes.
 
 $$\psi_I(x) = A e^{ikx} + B e^{-ikx}$$
 

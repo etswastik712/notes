@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the examples on the slide: dead-leaf mantis, tawny frogmouth, leaf-mimicking mantis, lantern fly ([[05_01_Sep_2026_Predation.pdf#page=18|slide 18]])
 
+> [!definition] Definition
+> **Crypsis:** avoiding detection by resembling the background or an inedible object (leaf, bark, twig). The slide's examples are the dead-leaf mantis, the tawny frogmouth, the leaf-mimicking mantis *Choeradodis rhomboidea* and a lantern fly.
+
 > [!intuition] In one picture
 > The opposite of advertising: look like part of the background so the predator never notices.
-
-> [!key] Definition
-> **Crypsis:** avoiding detection by resembling the background or an inedible object (leaf, bark, twig). The slide's examples are the dead-leaf mantis, the tawny frogmouth, the leaf-mimicking mantis *Choeradodis rhomboidea* and a lantern fly.
 
 ## Kinds of concealment and a cost
 **Background matching** (colour and pattern like the substrate), **disruptive coloration** (patches that break up the outline), **countershading** (dark above, light below, cancelling shadows) and **masquerade** (resembling an object a predator ignores, such as a leaf or twig). The slide's examples: dead-leaf mantis, tawny frogmouth (bark), leaf-mimicking mantis *Choeradodis rhomboidea*, lantern fly.

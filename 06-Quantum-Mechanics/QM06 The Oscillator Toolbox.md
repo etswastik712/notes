@@ -76,7 +76,7 @@ flowchart LR
 
 **Three independent derivations of the constant of $\psi_n$** (all give $N_n=(m\omega/\pi\hbar)^{1/4}/\sqrt{2^nn!}$):
 
-> [!derivation] (a) by the ladder, (b) by the Hermite integral, (c) by the recursion
+> [!derivation] Derivation · (a) by the ladder, (b) by the Hermite integral, (c) by the recursion
 > **(a) Ladder** ([[Harmonic_oscillator.pdf#page=10|lecture pp.10–11]]). Only $\psi_0$ is normalised by an integral. Then $\|\hat a_+\psi_n\|^2=\langle\hat a_-\hat a_+\rangle=n+1$ forces $\psi_{n+1}=\hat a_+\psi_n/\sqrt{n+1}$ and so $\psi_n=(\hat a_+)^n\psi_0/\sqrt{n!}$.
 > **(b) Integral.** With $\mathrm dx=\sqrt{\hbar/m\omega}\,\mathrm d\xi$ and $\int H_n^2e^{-\xi^2}\mathrm d\xi=\sqrt\pi\,2^nn!$ (proved in §4),
 > $$\int\psi_n^2\mathrm dx=N_n^2\sqrt{\frac\hbar{m\omega}}\ \sqrt\pi\,2^nn!=1\ \Rightarrow\ N_n^2=\sqrt{\frac{m\omega}{\pi\hbar}}\frac1{2^nn!}.$$
@@ -145,10 +145,14 @@ With time dependence $c_n\to c_ne^{-i(n+\frac12)\omega t}$ every product $c_n^*c
 
 **Selection rule.** The elements $\langle m|\hat x|n\rangle=\sqrt{\tfrac\hbar{2m\omega}}\big(\sqrt n\,\delta_{m,n-1}+\sqrt{n+1}\,\delta_{m,n+1}\big)$ vanish unless $|m-n|=1$ (checked for $m,n<12$). The rate for absorbing light through the dipole $\propto\hat x$ is $\propto|\langle m|\hat x|n\rangle|^2$, so only $\Delta n=\pm1$ occurs and the oscillator absorbs **one line** at $\omega$: this *derives* the rule that QM05 §9 stated without proof ([[Selection Rules]], [[Matrix Elements of Position and Momentum]]). A real molecule also needs a dipole moment that changes with the vibration (the symmetric stretch of CO$_2$ does not change it, so it is infrared-inactive; the bend does), which is why the bend matters in [[CL07 Optical Properties of the Atmosphere]].
 
-> [!derivation] A sum rule from completeness (Thomas–Reiche–Kuhn)
-> Insert $\sum_n|n\rangle\langle n|$ into $\langle m|\hat x^2|m\rangle=\sum_n|x_{nm}|^2$ (checked for $m=3$: $3.5=3.5$). A sharper identity uses $[\hat H,\hat x]=-i\hbar\hat p/m$:
+> [!derivation] Derivation · A sum rule from completeness (Thomas–Reiche–Kuhn)
+> **1.** Insert $\sum_n|n\rangle\langle n|$ into $\langle m|\hat x^2|m\rangle=\sum_n|x_{nm}|^2$ (checked for $m=3$: $3.5=3.5$). A sharper identity uses $[\hat H,\hat x]=-i\hbar\hat p/m$:
 > $$\sum_n(E_n-E_m)\,|x_{nm}|^2=\tfrac12\langle m|[\hat x,[\hat H,\hat x]]|m\rangle=\frac{\hbar^2}{2m},$$
-> because $[\hat x,[\hat H,\hat x]]=-\tfrac{i\hbar}m[\hat x,\hat p]=\hbar^2/m$. For the oscillator only $n=m\pm1$ contribute and $\hbar\omega\sigma^2\big[(m+1)-m\big]=\hbar^2/2m$ ✓ (numerically $0.500000$). It holds for **any** potential, which is why it is used to count "oscillator strength" ([[Sum Rules]]).
+> because $[\hat x,[\hat H,\hat x]]=-\tfrac{i\hbar}m[\hat x,\hat p]=\hbar^2/m$.
+>
+> **2.** For the oscillator only $n=m\pm1$ contribute and $\hbar\omega\sigma^2\big[(m+1)-m\big]=\hbar^2/2m$ ✓ (numerically $0.500000$).
+>
+> **3.** It holds for **any** potential, which is why it is used to count "oscillator strength" ([[Sum Rules]]).
 
 ## 4. Hermite polynomials in full
 <span class="scope-extra-book">extra · book</span> *Griffiths §2.3.2, [[Griffiths - Introduction to quantum mechanics.pdf#page=52|PDF pp.52–59]]* · <span class="scope-extra-beyond">extra · beyond</span> *generating-function proofs, the ladder identity, He$_n$, zeros*
@@ -158,13 +162,21 @@ With $\xi=\sqrt{m\omega/\hbar}\,x$ and $K=2E/\hbar\omega$ the Schrödinger equat
 $$\frac{\mathrm d^2\psi}{\mathrm d\xi^2}=(\xi^2-K)\psi .$$
 For $\xi\to\infty$ the constant $K$ is negligible: $\psi''\approx\xi^2\psi$ is solved by $e^{\pm\xi^2/2}$, and normalisability keeps $e^{-\xi^2/2}$. Put $\psi=h(\xi)e^{-\xi^2/2}$; then $\psi''=(h''-2\xi h'-h+\xi^2h)e^{-\xi^2/2}$ and
 
-> [!derivation] The Hermite equation and its series
-> $$h''-2\xi h'+(K-1)h=0 .$$
+> [!derivation] Derivation · The Hermite equation and its series
+> **1.** $$h''-2\xi h'+(K-1)h=0 .$$
 > Insert $h=\sum_ja_j\xi^j$: the coefficient of $\xi^j$ gives $(j+2)(j+1)a_{j+2}-2ja_j+(K-1)a_j=0$, i.e.
 > $$\boxed{\ a_{j+2}=\frac{2j+1-K}{(j+1)(j+2)}\,a_j\ }$$
-> The even and odd parts decouple ($a_0$ and $a_1$ are free). For large $j$, $a_{j+2}/a_j\to2/j$, which is the coefficient ratio of $e^{\xi^2}=\sum\xi^{2k}/k!$ ($\tfrac{1}{(k+1)!}\big/\tfrac1{k!}=\tfrac1{k+1}=\tfrac2{j+2}$ with $j=2k$): numerically, for $K=2$, $a_{j+2}/a_j=0.0844,\ 0.0459,\ 0.0239$ at $j=20,40,80$ against $2/(j+2)=0.0909,\ 0.0476,\ 0.0244$. So **unless the series stops**, $h\sim e^{\xi^2}$ and $\psi=he^{-\xi^2/2}\sim e^{+\xi^2/2}$ blows up. It stops (at degree $n$) only if $2n+1-K=0$:
+> The even and odd parts decouple ($a_0$ and $a_1$ are free).
+>
+> **2.** For large $j$, $a_{j+2}/a_j\to2/j$, which is the coefficient ratio of $e^{\xi^2}=\sum\xi^{2k}/k!$ ($\tfrac{1}{(k+1)!}\big/\tfrac1{k!}=\tfrac1{k+1}=\tfrac2{j+2}$ with $j=2k$): numerically, for $K=2$, $a_{j+2}/a_j=0.0844,\ 0.0459,\ 0.0239$ at $j=20,40,80$ against $2/(j+2)=0.0909,\ 0.0476,\ 0.0244$.
+>
+> **3.** So **unless the series stops**, $h\sim e^{\xi^2}$ and $\psi=he^{-\xi^2/2}\sim e^{+\xi^2/2}$ blows up.
+>
+> **4.** It stops (at degree $n$) only if $2n+1-K=0$:
 > $$K=2n+1\ \Longleftrightarrow\ E_n=\big(n+\tfrac12\big)\hbar\omega,$$
-> and the other parity series must be switched off ($a_1=0$ for even $n$, $a_0=0$ for odd $n$). Then $h''-2\xi h'+2nh=0$ has the polynomial solution $\propto H_n(\xi)$. Examples from the recursion: $K=5$ gives $1-2\xi^2=-\tfrac12H_2$; $K=9$ gives $1-4\xi^2+\tfrac43\xi^4=\tfrac1{12}H_4$.
+> and the other parity series must be switched off ($a_1=0$ for even $n$, $a_0=0$ for odd $n$).
+>
+> **5.** Then $h''-2\xi h'+2nh=0$ has the polynomial solution $\propto H_n(\xi)$. Examples from the recursion: $K=5$ gives $1-2\xi^2=-\tfrac12H_2$; $K=9$ gives $1-4\xi^2+\tfrac43\xi^4=\tfrac1{12}H_4$.
 
 > [!intuition] Quantisation is the same story as in the box
 > The equation has a solution for **every** $E$; most of them grow at infinity. Demanding a normalisable wavefunction picks out a discrete set, exactly as demanding $\psi(0)=\psi(a)=0$ did for the box ([[Boundary Conditions and Quantisation]]). Panel B of Figure QM6.2 shows it by *shooting*: integrate $\psi''=(\xi^2-K)\psi$ outwards from $\xi=0$ and look at $\psi(6)$. It changes sign (the solution flips from $+\infty$ to $-\infty$ at $\xi\to\infty$) at $K=1,5,9$ (even starts) and $K=3,7$ (odd starts), i.e. $E=\tfrac12,\tfrac32,\tfrac52,\tfrac72,\tfrac92$ in units of $\hbar\omega$, with the sign flips marking the allowed values ([[Hermite Equation and Series Solution]]).
@@ -174,7 +186,7 @@ The (physicists') Hermite polynomial $H_n$ is defined by the **generating functi
 $$\boxed{\ e^{2\xi t-t^2}=\sum_{n=0}^\infty H_n(\xi)\frac{t^n}{n!}\ }$$
 Everything else follows from it ([[Hermite Generating Function and Recurrences]], [[Hermite Polynomials]]). Write $e^{2\xi t-t^2}=e^{\xi^2}e^{-(\xi-t)^2}$.
 
-> [!derivation] Rodrigues, recurrences, ODE, parity, special values, orthogonality
+> [!derivation] Derivation · Rodrigues, recurrences, ODE, parity, special values, orthogonality
 > - **Rodrigues.** $\partial_t^n\,e^{-(\xi-t)^2}\big|_{t=0}=(-1)^n\partial_\xi^n e^{-\xi^2}$ (each $\partial_t$ acts as $-\partial_\xi$), so $\ H_n(\xi)=(-1)^ne^{\xi^2}\dfrac{\mathrm d^n}{\mathrm d\xi^n}e^{-\xi^2}$.
 > - **Derivative.** $\partial_\xi g=2t\,g$ gives $H_n'=2nH_{n-1}$.
 > - **Recurrence.** $\partial_tg=(2\xi-2t)g$ gives $H_{n+1}=2\xi H_n-2nH_{n-1}$.
@@ -219,10 +231,16 @@ Three connections ([[Probabilists' Hermite Polynomials]]): **(i)** $e^{xt-t^2/2}
 > $$\boxed{\ \tilde\psi_n(p)=(-i)^n\,(m\hbar\omega)^{-1/4}\,u_n\!\Big(\frac p{\sqrt{m\hbar\omega}}\Big)\ }$$
 > the same function of the dimensionless momentum $\eta=p/\sqrt{m\hbar\omega}$ that $\psi_n$ is of $\xi$, times the phase $(-i)^n\in\{1,-i,-1,i\}$. Checked numerically for $n=0,\dots,4$ at two momenta: $\tilde\psi_n/\psi_n=(-i)^n$ to five digits.
 
-> [!derivation] Proof by ladders (no integrals)
-> In the momentum representation $\hat x=i\hbar\,\mathrm d/\mathrm dp$ and $\hat p=p$. With $\eta=p/\sqrt{m\hbar\omega}$,
+> [!proof] Proof by ladders (no integrals)
+> **1.** In the momentum representation $\hat x=i\hbar\,\mathrm d/\mathrm dp$ and $\hat p=p$.
+>
+> **2.** With $\eta=p/\sqrt{m\hbar\omega}$,
 > $$\hat a=\frac{m\omega\hat x+i\hat p}{\sqrt{2\hbar m\omega}}=\frac i{\sqrt2}\Big(\eta+\frac{\mathrm d}{\mathrm d\eta}\Big),\qquad\hat a^\dagger=\frac{m\omega\hat x-i\hat p}{\sqrt{2\hbar m\omega}}=\frac{-i}{\sqrt2}\Big(\eta-\frac{\mathrm d}{\mathrm d\eta}\Big).$$
-> These are the position-space operators of §4.3 **multiplied by $i$ and $-i$**. The ground state still solves $\hat a\tilde\psi_0=0$, i.e. $\tilde\psi_0\propto e^{-\eta^2/2}$ (positive, as the transform of a positive Gaussian). Then $\tilde\psi_n=(\hat a^\dagger)^n\tilde\psi_0/\sqrt{n!}$ picks up $(-i)^n$ from the $n$ factors of $-i$ and is otherwise the same function. $\square$
+> These are the position-space operators of §4.3 **multiplied by $i$ and $-i$**.
+>
+> **3.** The ground state still solves $\hat a\tilde\psi_0=0$, i.e. $\tilde\psi_0\propto e^{-\eta^2/2}$ (positive, as the transform of a positive Gaussian).
+>
+> **4.** Then $\tilde\psi_n=(\hat a^\dagger)^n\tilde\psi_0/\sqrt{n!}$ picks up $(-i)^n$ from the $n$ factors of $-i$ and is otherwise the same function. $\square$
 
 **Consequences.** (1) $\langle p^2\rangle_n=m\hbar\omega\langle\xi^2\rangle_n=(n+\tfrac12)m\hbar\omega$ by scaling from $\langle x^2\rangle_n$: a third derivation of Tutorial III Q1. (2) $x$ and $p$ enter $\hat H=\frac{\hbar\omega}2(\xi^2+\eta^2)$ on an equal footing: the Fourier transform $\mathcal F$ (a unitary operator) commutes with $\hat H$, $\mathcal F^2$ is the parity operator, $\mathcal F^4=\hat 1$, and its eigenvalues are $(-i)^n$ ([[Fourier Invariance of Hermite Functions]], [[Parity Operator]]).
 
@@ -233,7 +251,7 @@ Three connections ([[Probabilists' Hermite Polynomials]]): **(i)** $e^{xt-t^2/2}
 <span class="scope-extra-book">extra · book</span> *Ehrenfest: Griffiths §1.5 (the equations for $\mathrm d\langle x\rangle/\mathrm dt$ and $\mathrm d\langle p\rangle/\mathrm dt$; page not checked); Sakurai Ch. 2* · <span class="scope-extra-beyond">extra · beyond</span> *the general commutator form, the oscillator specialisations, the virial and uncertainty arguments*
 
 ### 6.1 The Ehrenfest theorem
-> [!derivation] $\dfrac{\mathrm d}{\mathrm dt}\langle\hat A\rangle=\dfrac i\hbar\langle[\hat H,\hat A]\rangle+\Big\langle\dfrac{\partial\hat A}{\partial t}\Big\rangle$
+> [!derivation] Derivation · $\dfrac{\mathrm d}{\mathrm dt}\langle\hat A\rangle=\dfrac i\hbar\langle[\hat H,\hat A]\rangle+\Big\langle\dfrac{\partial\hat A}{\partial t}\Big\rangle$
 > From $\partial_t\Psi=-\frac i\hbar\hat H\Psi$ and the Hermiticity of $\hat H$:
 > $$\frac{\mathrm d}{\mathrm dt}\langle\Psi|\hat A\Psi\rangle=\langle\partial_t\Psi|\hat A\Psi\rangle+\langle\Psi|\hat A\partial_t\Psi\rangle+\langle\partial_t\hat A\rangle=\frac i\hbar\big(\langle\hat H\Psi|\hat A\Psi\rangle-\langle\Psi|\hat A\hat H\Psi\rangle\big)+\dots=\frac i\hbar\langle[\hat H,\hat A]\rangle+\dots$$
 > With $[\hat H,\hat x]=-i\hbar\hat p/m$ and $[\hat H,\hat p]=i\hbar V'(\hat x)$:
@@ -266,11 +284,11 @@ For $s=2$: $\langle T\rangle=\langle V\rangle=\frac12E$ ✓ (the oscillator valu
 > [!intuition] The most classical quantum state
 > A coherent state is a fixed-size Gaussian blob ($\Delta x\Delta p=\hbar/2$) that rides the classical orbit without spreading. It is what a laser emits: a quantum state with a definite amplitude and phase.
 
-> [!key] Definition
+> [!definition] Definition
 > A **coherent state** is an eigenstate of the (non-Hermitian) lowering operator, $\hat a|\alpha\rangle=\alpha|\alpha\rangle$ with $\alpha\in\mathbb C$ ([[Coherent State]]). In the number basis, $c_{n+1}\sqrt{n+1}=\alpha c_n\Rightarrow c_n=\alpha^nc_0/\sqrt{n!}$, and $\sum|c_n|^2=|c_0|^2e^{|\alpha|^2}=1$:
 > $$\boxed{\ |\alpha\rangle=e^{-|\alpha|^2/2}\sum_{n=0}^\infty\frac{\alpha^n}{\sqrt{n!}}\,|n\rangle\ },\qquad P(n)=e^{-|\alpha|^2}\frac{|\alpha|^{2n}}{n!}\ \ (\text{Poisson, mean}=\text{variance}=|\alpha|^2).$$
 
-> [!derivation] Properties (each checked with $90\times90$ matrices, $\alpha=2$ and $\alpha=1.2+0.9i$)
+> [!derivation] Derivation · Properties (each checked with $90\times90$ matrices, $\alpha=2$ and $\alpha=1.2+0.9i$)
 > - **Mean position and momentum.** $\langle x\rangle=\sqrt{\hbar/2m\omega}\,(\alpha+\alpha^*)=\sqrt{2\hbar/m\omega}\,\mathrm{Re}\,\alpha$ and $\langle p\rangle=\sqrt{2m\hbar\omega}\,\mathrm{Im}\,\alpha$ (with $\hbar=m=\omega=1$: $2.82843$ and $0$ for $\alpha=2$; $1.69706$ and $1.27279$ for the complex one).
 > - **Minimum uncertainty.** $\langle x^2\rangle=\frac\hbar{2m\omega}\langle(\hat a+\hat a^\dagger)^2\rangle=\frac\hbar{2m\omega}\big((\alpha+\alpha^*)^2+1\big)$ (use $\hat a\hat a^\dagger=\hat a^\dagger\hat a+1$), so $\Delta x^2=\hbar/2m\omega$, and likewise $\Delta p^2=m\hbar\omega/2$: $\ \Delta x\,\Delta p=\hbar/2$, **for every $\alpha$** (numerically $0.70711,\ 0.70711,\ 0.50000$).
 > - **Time evolution.** $c_n\to c_ne^{-i(n+\frac12)\omega t}$ is $\alpha\to\alpha e^{-i\omega t}$ times an overall phase: a coherent state **stays** coherent and its centre follows the classical orbit, $\langle x\rangle=\sqrt{2\hbar/m\omega}\,\mathrm{Re}(\alpha e^{-i\omega t})$ (at $t=0.7$: $2.11794$ both ways) and **does not spread** (Fig. QM6.1 B).
@@ -295,8 +313,10 @@ which is a **geometric distribution** in $n$ ([[Geometric Distribution]]). In th
 $$\langle n\rangle=\frac qp=\frac1{e^x-1},\qquad\mathrm{Var}(n)=\frac q{p^2}=\langle n\rangle\big(1+\langle n\rangle\big)$$
 (checked at $x=1.7$: sum $=1$, mean $0.223516$, variance $0.27348$). The first is the **Bose–Einstein** occupation ([[Thermal Harmonic Oscillator]]).
 
-> [!derivation] Mean energy and heat capacity
-> $\langle E\rangle=\hbar\omega\big(\tfrac12+\langle n\rangle\big)$. Dropping the zero-point $\tfrac12\hbar\omega$ gives **Planck's mean energy** $\dfrac{\hbar\omega}{e^{\hbar\omega/k_BT}-1}$ per mode, the factor that multiplies the density of modes in the Planck law ([[Planck Law]]). With $\mathrm dx/\mathrm dT=-x/T$:
+> [!derivation] Derivation · Mean energy and heat capacity
+> **1.** $\langle E\rangle=\hbar\omega\big(\tfrac12+\langle n\rangle\big)$. Dropping the zero-point $\tfrac12\hbar\omega$ gives **Planck's mean energy** $\dfrac{\hbar\omega}{e^{\hbar\omega/k_BT}-1}$ per mode, the factor that multiplies the density of modes in the Planck law ([[Planck Law]]).
+>
+> **2.** With $\mathrm dx/\mathrm dT=-x/T$:
 > $$C=\frac{\mathrm d\langle E\rangle}{\mathrm dT}=k_B\,\frac{x^2e^x}{(e^x-1)^2}\ \ (\text{Einstein}),\qquad C\to k_B\Big(1-\frac{x^2}{12}\Big)\ (x\ll1),\qquad C\approx k_Bx^2e^{-x}\ (x\gg1).$$
 > At high $T$ this is the equipartition value $k_B$ (two quadratic terms, $\frac12k_BT$ each); at low $T$ the oscillator is **frozen**, because the first excited level costs $\hbar\omega\gg k_BT$ ([[Einstein Heat Capacity]], [[Equipartition of Energy]]). Values: $x=0.1$: $C/k_B=0.99917$; $x=1$: $0.92067$; $x=3$: $0.49627$; $x=10$: $0.00454$.
 
@@ -364,7 +384,7 @@ Diagonalising the $140\times140$ matrix with $\hbar=m=\omega=1$, $\lambda=0.001$
 12. **Ehrenfest.** For $V=\frac12m\omega^2x^2+Fx$, show $\langle x\rangle(t)$ oscillates about $-F/m\omega^2$ for any state, and find its form for an initial state at rest at $x=0$.
 13. **Degeneracy.** Count the 3D states at $N=3$ by stars and bars and list the triples $(n_x,n_y,n_z)$ of one distinct type for each class.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. Write $\psi_2=N(2\xi^2-1)e^{-\xi^2/2}=\tfrac N2H_2e^{-\xi^2/2}$. Then $\int\psi_2^2\mathrm dx=N^2\sqrt{\hbar/m\omega}\cdot\tfrac14\int H_2^2e^{-\xi^2}\mathrm d\xi=N^2\sqrt{\hbar/m\omega}\cdot\tfrac14\cdot8\sqrt\pi=2\sqrt\pi\,N^2\sqrt{\hbar/m\omega}=1$, so $N^2=\tfrac12\sqrt{m\omega/\pi\hbar}$ and $\psi_2=(m\omega/\pi\hbar)^{1/4}\tfrac1{\sqrt2}(2\xi^2-1)e^{-\xi^2/2}$, the form built by the ladder in QM05 §5 ✓. Direct integral: $\int(4\xi^2-2)^2e^{-\xi^2}\mathrm d\xi=8\sqrt\pi$ (symbolic), equal to $\sqrt\pi\,2^2\,2!$ ✓.
 > 2. $\langle0|\hat x\hat p|0\rangle=x_{01}p_{10}=\sigma\cdot i\frac\hbar{2\sigma}=\frac{i\hbar}2$ and $\langle0|\hat p\hat x|0\rangle=p_{01}x_{10}=-\frac{i\hbar}2$, difference $i\hbar$ ✓. For the last state $n=N-1$ of a truncated matrix the intermediate state $|N\rangle$ is missing, so one product is lost and the diagonal entry is wrong (we found $-199$ for $[\hat a,\hat a^\dagger]$ in $N=200$): a finite matrix cannot have $\mathrm{tr}[\hat x,\hat p]\ne0$.
 > 3. $\langle x^4\rangle/\sigma^4=15$ ($n=1$), $39$ ($n=2$). With $\langle x^2\rangle/\sigma^2=1,3,5$: ratios $3,\ 15/9=1.667,\ 39/25=1.56$. The value $3$ at $n=0$ is the **kurtosis of a Gaussian** ($E[Z^4]/E[Z^2]^2=3$, [[Skewness and Kurtosis]]); excited states are flatter (less than 3) because their density is more spread over the interior. As $n\to\infty$ the ratio $\to6n^2/4n^2=\tfrac32$, which is exactly the kurtosis of the classical arcsine density $1/\pi\sqrt{A^2-x^2}$ (variance $A^2/2$, fourth moment $3A^4/8$): the correspondence principle, seen in a single number.
@@ -408,13 +428,13 @@ Diagonalising the $140\times140$ matrix with $\hbar=m=\omega=1$, $\lambda=0.001$
 
 **Set-up (pp. 1, 3).** $\partial_t\psi=-\frac i\hbar\big[-\frac{\hbar^2}{2m}\psi''+V\psi\big]$ and its conjugate $\partial_t\psi^*=+\frac i\hbar\big[-\frac{\hbar^2}{2m}\psi^{*\prime\prime}+V\psi^*\big]$, $V$ real. The probability current $j=\frac\hbar{2mi}(\psi^*\psi'-\psi\psi^{*\prime})$ and $\partial_t\rho+\partial_xj=0$ come out as in [[QM02 The Schrodinger Equation and Stationary States]] §4 (the scan: "terms proportional to $V$ cancel").
 
-> [!derivation] First theorem: $\mathrm d\langle x\rangle/\mathrm dt=\langle p\rangle/m$ (the scan's route, pp. 3–5)
+> [!derivation] Derivation · First theorem: $\mathrm d\langle x\rangle/\mathrm dt=\langle p\rangle/m$ (the scan's route, pp. 3–5)
 > $\dfrac{\mathrm d\langle x\rangle}{\mathrm dt}=\displaystyle\int\mathrm dx\,\big[\partial_t\psi^*\,x\psi+\psi^*x\,\partial_t\psi\big]$. Insert the TDSE and its conjugate. **The terms proportional to $V$ cancel** ($\frac i\hbar V\psi^*x\psi+\psi^*x(-\frac i\hbar V\psi)=0$), leaving
 > $$\frac{\mathrm d\langle x\rangle}{\mathrm dt}=\frac{i\hbar}{2m}\int\mathrm dx\,\big[-\psi^{*\prime\prime}x\psi+\psi^*x\psi''\big].$$
 > Integrate by parts twice (boundary terms vanish for a normalisable state) to move both derivatives off $\psi^*$: $\int\psi^{*\prime\prime}x\psi=\int\psi^*(x\psi)''$, and $(x\psi)''=2\psi'+x\psi''$, so the $x\psi''$ terms cancel and
 > $$\frac{\mathrm d\langle x\rangle}{\mathrm dt}=\frac{i\hbar}{2m}\int\mathrm dx\,\big[-2\psi^*\psi'\big]=-\frac{i\hbar}m\int\psi^*\psi'\,\mathrm dx=\frac{\langle p\rangle}m,\qquad\langle p\rangle=-i\hbar\int\psi^*\psi'\,\mathrm dx.$$
 
-> [!derivation] Second theorem: $\mathrm d\langle p\rangle/\mathrm dt=-\langle\mathrm dV/\mathrm dx\rangle$ (pp. 6–8; Tutorial VI Q1)
+> [!derivation] Derivation · Second theorem: $\mathrm d\langle p\rangle/\mathrm dt=-\langle\mathrm dV/\mathrm dx\rangle$ (pp. 6–8; Tutorial VI Q1)
 > $\dfrac{\mathrm d\langle p\rangle}{\mathrm dt}=-i\hbar\displaystyle\int\mathrm dx\,\big[\partial_t\psi^*\,\psi'+\psi^*\,\partial_x(\partial_t\psi)\big]$. Integrate the second term by parts ("this term goes to 0": $\partial_x[\psi^*\partial_t\psi]$ is a boundary term): it becomes $-\psi^{*\prime}\partial_t\psi$. Insert the TDSE:
 > - the **kinetic parts** give $-\frac{\hbar^2}{2m}\int\big[\psi^{*\prime\prime}\psi'+\psi^{*\prime}\psi''\big]\mathrm dx=-\frac{\hbar^2}{2m}\big[\psi^{*\prime}\psi'\big]_{-\infty}^{\infty}=0$ (a total derivative);
 > - the **potential parts** give $\int\mathrm dx\,\big[V\psi^*\psi'+\psi^{*\prime}V\psi\big]=\int\big[V\psi^*\psi'-\psi^*(V\psi)'\big]\mathrm dx=-\int\psi^*V'\psi\,\mathrm dx$ (the $V\psi^*\psi'$ terms cancel).

@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Latitudinal Energy Imbalance
 
-The differential solar radiative heating across Earth's surface caused by its spherical shape, creating an energy surplus at the tropics and an energy deficit at the poles.
+> [!result] Source note
+> The differential solar radiative heating across Earth's surface caused by its spherical shape, creating an energy surplus at the tropics and an energy deficit at the poles.
 
 ## Links
 - needs:: [[zettel/atmospheric-energy-transport]] — Atmospheric and oceanic circulation systems are driven by the requirement to pump excess energy from surplus tropical zones to deficit polar zones

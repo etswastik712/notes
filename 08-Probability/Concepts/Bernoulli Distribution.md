@@ -15,11 +15,11 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[ilovepdf_merged-1.pdf#page=19|class notes 20 Aug]].
 
+> [!definition] Definition
+> $X\sim$ Bernoulli$(p)$: $P[X=1]=p$, $P[X=0]=1-p$. $E[X]=p$, $\mathrm{Var}[X]=p(1-p)$, MGF $1-p+pe^t$.
+
 > [!intuition] In one picture
 > One yes/no trial.
-
-> [!key] Definition
-> $X\sim$ Bernoulli$(p)$: $P[X=1]=p$, $P[X=0]=1-p$. $E[X]=p$, $\mathrm{Var}[X]=p(1-p)$, MGF $1-p+pe^t$.
 
 Building block of the binomial (sum of $n$ independent copies), geometric (trials until the first 1) and negative binomial. It is the same as the indicator of an event of probability $p$.
 

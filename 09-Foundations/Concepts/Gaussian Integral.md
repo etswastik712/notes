@@ -15,11 +15,11 @@ tags: [subject/foundations, type/concept, taught, src/lecture-notes, status/draf
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[PH2113_wavefunctions_potentials_schrodinger_Tutorial.pdf#page=4|Tutorial P6]] and Tutorial II Q5 ([[Tutorial2.pdf#page=2|p.2]]).
 
+> [!definition] Definition
+> $\displaystyle\int_{-\infty}^{\infty}e^{-ax^2}\mathrm dx=\sqrt{\pi/a}$ and $\displaystyle\int_{-\infty}^{\infty}e^{-ax^2+bx}\mathrm dx=\sqrt{\pi/a}\,e^{b^2/4a}$ ($\mathrm{Re}\,a>0$).
+
 > [!intuition] In one picture
 > Square the integral and go to polar coordinates; the awkward $x$-integral becomes an easy $r$-integral.
-
-> [!key] Definition
-> $\displaystyle\int_{-\infty}^{\infty}e^{-ax^2}\mathrm dx=\sqrt{\pi/a}$ and $\displaystyle\int_{-\infty}^{\infty}e^{-ax^2+bx}\mathrm dx=\sqrt{\pi/a}\,e^{b^2/4a}$ ($\mathrm{Re}\,a>0$).
 
 ## Derivation and uses
 $I^2=\iint e^{-a(x^2+y^2)}\mathrm dx\,\mathrm dy=\int_0^{2\pi}\mathrm d\theta\int_0^\infty re^{-ar^2}\mathrm dr=\pi/a$. Complete the square for the second form.

@@ -50,6 +50,17 @@ tags: [subject/climate, type/chapter, taught, extra/beyond, src/joy, status/draf
 - **Cloud radiative effect (CRE)** = (net flux, all skies) − (net flux, clear skies), separately for SW, LW and their sum; the clear-sky flux is that of the whole box with its clouds removed (the "total region" definition used by climate models). Negative = clouds make the Earth (or surface) lose energy relative to clear sky.
 - **Why it is used:** the benchmark for climate-model TOA budgets; clouds are the largest uncertainty in how much warming a given CO₂ causes; monitoring the imbalance; and the link to the ocean (the ocean is where the imbalance shows up as warming).
 
+> [!example] Worked example · How a small net flux can be significant
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> Take a global mean downward radiative flux $S$ and upward flux $L$ in the same units and over the same time window.
+>
+> **1.** The rate of energy storage per area is $N=S-L$. Increasing both fluxes by the same offset leaves the imbalance unchanged.
+>
+> **2.** For independent measurement errors, $\sigma_N^2=\sigma_S^2+\sigma_L^2$. With correlated offsets the variance instead includes $-2\operatorname{Cov}(S,L)$.
+>
+> **3.** An illustrative $N=1$ W per square metre stores $31.6$ MJ per square metre in one year. Two individually large fluxes therefore demand careful calibration to infer a small residual.
+
 ## 2. Conventions in the app
 <span class="scope-taught">taught</span> *handout §4*
 
@@ -113,7 +124,7 @@ Net effect positive (red) over Greenland and Antarctica, up to **+39 W m⁻² at
 5. **El Niño.** In Exercise 7, why does OLR drop by 92 W m⁻² at 1°S 161°W while net radiation changes by only +7?
 6. **Correlation.** Why is the net-radiation correlation with Niño-3.4 −0.23 at a 6-month lag but +0.03 in the same month?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. The net curve integrates to the global imbalance 1.26 W m⁻² × 5.1×10¹⁴ m² = 0.64 PW. Integrating from the south pole counts it in the northern flux (6.33), from the north pole it does not (5.69). Subtracting the global mean uniformly: $6.33-0.644(1+\sin36^\circ)/2=5.82$ PW (5.8 PW assumes the 0.64 PW is spread uniformly over the globe rather than left at either end).
 > 2. 1.26 × 5.1×10¹⁴ × 3.156×10⁷ = 2.0×10²² J per year, 0.52 % of the 241.95 W m⁻² absorbed. 0.91 × 2.0×10²² = 1.8×10²² J into 3.6×10¹⁴ × 700 = 2.5×10¹⁷ m³ ⇒ ΔT = 1.8×10²² / (4.1×10⁶ × 2.5×10¹⁷) = **0.018 K per year**: the ocean's inertia: a large heat uptake barely shows at the surface.
 > 3. Off Peru: low, bright stratocumulus (cloud cover 87 %) with tops at 279 K, almost as warm as the sea, so the LW effect is only +15 while the SW effect is −84. Warm pool: deep convective towers with tops at 239 K, so LW = +50, nearly cancelling SW = −59: net −9.

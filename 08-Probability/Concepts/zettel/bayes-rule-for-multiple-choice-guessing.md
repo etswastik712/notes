@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Bayes' Rule for Multiple Choice Guessing
 
-An application of Bayes' theorem and the law of total probability to infer the posterior probability that an examinee knows the answer given that they answered correctly, assuming random guessing among n options upon not knowing.
+> [!result] Source note
+> An application of Bayes' theorem and the law of total probability to infer the posterior probability that an examinee knows the answer given that they answered correctly, assuming random guessing among n options upon not knowing.
 
 $$P[R] = P[R|K]P[K] + P[R|K^c]P[K^c] = p + \frac{1}{n}(1 - p)$$
 

@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Stevenson Screen Standard Measurement
 
-A standardized meteorological instrument shelter consisting of a white, louvered box mounted at a fixed height of 1.25 to 2.0 m that shields temperature sensors from direct solar and ground radiation while permitting free air circulation.
+> [!result] Source note
+> A standardized meteorological instrument shelter consisting of a white, louvered box mounted at a fixed height of 1.25 to 2.0 m that shields temperature sensors from direct solar and ground radiation while permitting free air circulation.
 
 ## Links
 - contrasts-with:: [[zettel/surface-temperature-field-survey]] — Standardized Stevenson screen measurements intentionally shield sensors 1.25–2 m above ground to avoid radiative microclimatic surface bias measured in ground-level field surveys

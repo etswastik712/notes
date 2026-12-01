@@ -60,11 +60,12 @@ flowchart LR
 > [!intuition] A random variable is a function, the pmf is its histogram
 > The randomness lives in the experiment; $X$ just reads off a number from each outcome. The pmf says how much probability sits on each number.
 
-A **random variable** (rv) is a real-valued function of the outcome of a random experiment: when $n$ dice are rolled we may care only about the sum, not the whole outcome. A **discrete** rv takes at most countably many values $x_1,x_2,\dots$. Its **probability mass function**
-$$p(x)=P[X=x]\quad(x\in\mathbb R),\qquad p(x_i)>0,\quad\sum_ip(x_i)=1 .$$
-The **cumulative distribution function** (cdf), defined for **every** random variable, is
-$$F(a)=P[X\le a]=\sum_{x\le a}p(x).$$
-For a discrete rv it is a **step function** with a jump of height $p(x_i)$ at $x_i$.
+> [!definition] Definition
+> A **random variable** (rv) is a real-valued function of the outcome of a random experiment: when $n$ dice are rolled we may care only about the sum, not the whole outcome. A **discrete** rv takes at most countably many values $x_1,x_2,\dots$. Its **probability mass function**
+> $$p(x)=P[X=x]\quad(x\in\mathbb R),\qquad p(x_i)>0,\quad\sum_ip(x_i)=1 .$$
+> The **cumulative distribution function** (cdf), defined for **every** random variable, is
+> $$F(a)=P[X\le a]=\sum_{x\le a}p(x).$$
+> For a discrete rv it is a **step function** with a jump of height $p(x_i)$ at $x_i$.
 
 > [!key] Properties of every cdf
 > 1. **Increasing:** $x_1\le x_2\Rightarrow F(x_1)\le F(x_2)$ (the event $\{X\le x_1\}\subset\{X\le x_2\}$).
@@ -95,10 +96,13 @@ For a discrete rv it is a **step function** with a jump of height $p(x_i)$ at $x
 > [!example] The buses (27 Aug)
 > 120 students go on three buses holding 36, 40 and 44. One **student** is picked at random and $X$ is the size of their bus: $E[X]=\tfrac{36}{120}36+\tfrac{40}{120}40+\tfrac{44}{120}44=\tfrac{36^2+40^2+44^2}{120}=40.27$, which exceeds the plain average of the three bus sizes ($40$): a random student is more likely to be on a big bus (**size-biased sampling**).
 
-> [!key] Expectation of a function (LOTUS for discrete $X$, 27 Aug)
+> [!proposition] Expectation of a function (LOTUS for discrete $X$, 27 Aug)
 > If $Y=g(X)$ then $\displaystyle E[g(X)]=\sum_ig(x_i)\,p(x_i)$; no pmf of $Y$ is needed. In particular (**linearity**) $E[aX+b]=aE[X]+b$.
+
+> [!proof] Proof · Expectation of a function (LOTUS for discrete $X$, 27 Aug)
+> **1.** *Proof outline.* Let $Y$ take values $y_1,y_2,\dots$ and put $S_j=\{x_i:g(x_i)=y_j\}$; the $S_j$ partition the values of $X$ and $\{Y=y_j\}=\{X\in S_j\}$, so $P[Y=y_j]=\sum_{x_i\in S_j}p(x_i)$.
 >
-> *Proof outline.* Let $Y$ take values $y_1,y_2,\dots$ and put $S_j=\{x_i:g(x_i)=y_j\}$; the $S_j$ partition the values of $X$ and $\{Y=y_j\}=\{X\in S_j\}$, so $P[Y=y_j]=\sum_{x_i\in S_j}p(x_i)$. Then $\sum_ig(x_i)p(x_i)=\sum_j\sum_{x_i\in S_j}y_jp(x_i)=\sum_jy_jP[Y=y_j]=E[Y]$. (The class notes say the proof is not examined, but the formula is.)
+> **2.** Then $\sum_ig(x_i)p(x_i)=\sum_j\sum_{x_i\in S_j}y_jp(x_i)=\sum_jy_jP[Y=y_j]=E[Y]$. (The class notes say the proof is not examined, but the formula is.)
 
 > [!pitfall] $E[g(X)]\ne g(E[X])$ in general
 > For $X$ uniform on $\{1,\dots,6\}$: $E[X^2]=\tfrac{91}6=15.17$ while $(E[X])^2=12.25$. The two coincide only for linear $g$.
@@ -116,7 +120,7 @@ For a discrete rv it is a **step function** with a jump of height $p(x_i)$ at $x
 
 *Why the pmf is this:* a particular sequence with $k$ heads has probability $p^k(1-p)^{n-k}$ (independence), and there are $\binom nk$ such sequences (PR01).
 
-> [!derivation] Two proofs that $E[X]=np$
+> [!derivation] Derivation · Two proofs that $E[X]=np$
 > **(a) By the binomial theorem** (class notes, last page). Differentiate $(x+y)^n=\sum_r\binom nrx^ry^{n-r}$ in $x$ and multiply by $x$: $nx(x+y)^{n-1}=\sum_rr\binom nrx^ry^{n-r}$. Set $x=p$, $y=1-p$ so that $x+y=1$: $np=\sum_rr\binom nrp^r(1-p)^{n-r}=E[X]$.
 > **(b) By linearity** (2 Sep, no independence needed for the mean): $E[X]=\sum_iE[X_i]=n\,p$, since $E[X_i]=1\cdot p+0\cdot(1-p)=p$.
 
@@ -151,7 +155,7 @@ For a discrete rv it is a **step function** with a jump of height $p(x_i)$ at $x
 > [!verify] Trials here, failures in the Week 2–3 lectures
 > The post-midterm handwritten notes ([[Week2_notes.pdf#page=2|Week 2]], [[Week3_notes.pdf#page=5|Week 3]]) define $\mathrm{Geom}(p)$ by $P[X=k]=q^kp$, $k=0,1,2,\dots$ (**failures** before the first success; mean $q/p$, variance $q/p^2$, MGF $\frac p{1-qe^t}$; Homework 3 Q5 asks for exactly $q/p$ and $q/p^2$). The class notes of 2 Sep, followed above, count **trials** (mean $1/p$). The two are related by $X_{\rm trials}=1+X_{\rm fail}$. Check the support in each problem. See [[PR06 Moments Generating Functions and Limit Theorems]] §3.2.
 
-> [!derivation] $E[X]=1/p$, two ways
+> [!derivation] Derivation · $E[X]=1/p$, two ways
 > *Series:* $E[X]=\sum_{n\ge1}n\,q^{n-1}p=p\,\dfrac{d}{dq}\sum_{n\ge0}q^n=p\,\dfrac1{(1-q)^2}=\dfrac1p$.
 > *First step* 🟡 (conditioning, PR02): with probability $p$ the first trial succeeds ($X=1$); otherwise one trial is spent and the process restarts: $E[X]=p\cdot1+q(1+E[X])\Rightarrow E[X]=1/p$.
 
@@ -179,7 +183,7 @@ For a discrete rv it is a **step function** with a jump of height $p(x_i)$ at $x
 > $$P[X=n]=e^{-\lambda}\frac{\lambda^n}{n!},\ n=0,1,2,\dots;\qquad E[X]=\lambda .$$
 > The normalising constant: if $p(i)=c\lambda^i/i!$ then $1=c\sum\lambda^i/i!=ce^{\lambda}$, so $c=e^{-\lambda}$ (class problem, 27 Aug). For $\lambda=2$: $P[X=0]=e^{-2}=0.1353$ and $P[X>2]=1-e^{-2}(1+2+2)=0.3233$.
 
-> [!derivation] Poisson as the limit of Binomial$(n,c/n)$ (27 Aug; derived in class)
+> [!derivation] Derivation · Poisson as the limit of Binomial$(n,c/n)$ (27 Aug; derived in class)
 > Fix $k$ and let $n\to\infty$:
 > $$\binom nk\Big(\frac cn\Big)^k\Big(1-\frac cn\Big)^{n-k}=\frac{c^k}{k!}\cdot\underbrace{\frac{n(n-1)\cdots(n-k+1)}{n^k}}_{\to1}\cdot\underbrace{\Big(1-\frac cn\Big)^{n}}_{\to e^{-c}}\cdot\underbrace{\Big(1-\frac cn\Big)^{-k}}_{\to1}\ \longrightarrow\ e^{-c}\frac{c^k}{k!}.$$
 > So $\text{Poisson}(c)$ is the law of the number of **rare events** (many chances $n$, each of tiny probability $c/n$).
@@ -240,7 +244,7 @@ For a discrete rv it is a **step function** with a jump of height $p(x_i)$ at $x
 9. **A random walk.** A particle takes 6 independent $\pm1$ steps, $+1$ with probability $0.6$. Write the position as $Y=2X-6$ with $X\sim$ Bin$(6,0.6)$ and find $P[Y=2]$ and $E[Y]$.
 10. **Proof.** Show that $E[X]=\sum_{n\ge1}P[X\ge n]$ for a rv taking values in $\{0,1,2,\dots\}$, and use it to recover $E[X]=1/p$ for the geometric.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $P[X=2]=\binom82(\tfrac16)^2(\tfrac56)^6=28\cdot\tfrac{15625}{1\,679\,616}=0.2605$; $P[X\ge1]=1-(5/6)^8=0.7674$; $E[X]=8/6=1.333$.
 > 2. Jumps: $p(1)=0.2$, $p(2)=0.3$, $p(4)=0.5$. $P[X\ge2]=0.8$. $E[X]=0.2+0.6+2.0=2.8$.
 > 3. $E[X]=-0.3+0+1.0=0.7$; $E[X^2]=0.3+0+2.0=2.3$; $E[3X-2]=3(0.7)-2=0.1$.

@@ -14,11 +14,11 @@ tags: [subject/climate, type/concept, taught, extra/book, extra/beyond, src/suha
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** positive feedback that roughly doubles the Planck-only response (Suhas notes p.18–19) · 🟡 **extra book:** Clausius–Clapeyron 7 % K⁻¹, $f\approx0.5$, runaway greenhouse (W&H §10.3.2) · 🔵 **extra:** layer-model estimate $f=0.4$–0.7
 
+> [!result] Statement
+> The saturation vapour pressure rises about **7 % per kelvin** ([[Clausius-Clapeyron Relation]]). At roughly constant relative humidity the water-vapour content rises likewise and the longwave optical depth grows, so $\varepsilon$ increases with $T$: a **positive feedback**, $f_{\rm WV}\approx0.5$ (W&H), i.e. a **gain** $1/(1-f)=2$ on the Planck-only response ([[Climate Feedback Factor]]).
+
 > [!intuition] In one picture
 > A warmer atmosphere can hold more water vapour, a greenhouse gas, which warms it further: an amplifier wired in parallel with the thermostat. It is a feedback on the temperature fixed by the long-lived gases, not an independent driver.
-
-> [!key] Statement
-> The saturation vapour pressure rises about **7 % per kelvin** ([[Clausius-Clapeyron Relation]]). At roughly constant relative humidity the water-vapour content rises likewise and the longwave optical depth grows, so $\varepsilon$ increases with $T$: a **positive feedback**, $f_{\rm WV}\approx0.5$ (W&H), i.e. a **gain** $1/(1-f)=2$ on the Planck-only response ([[Climate Feedback Factor]]).
 
 - **Layer model** ([[CL08 Greenhouse Models]]): $f=\dfrac{\mathrm dT_s}{\mathrm d\varepsilon}\dfrac{\mathrm d\varepsilon}{\mathrm dT}$ with $\mathrm dT_s/\mathrm d\varepsilon=59$ K and $\mathrm d\varepsilon/\mathrm dT=(1-\varepsilon)\times0.07\,s\,\tau$: $f=0.41$ for a water-vapour share $s=0.3$ of the optical depth, $0.69$ for $s=0.5$.
 - **Numbers:** CO₂ doubling $F=3.7$ W m⁻²: 1.1 K without feedback, **2.2 K** with $f=0.5$.

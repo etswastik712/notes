@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Differential Coordinate Representations of Energy and Momentum
 
-The identification of energy and momentum observables with differential operators in coordinate space, originating from the action of time and space derivatives extracting frequency and wavenumber from wave functions via the Planck-de Broglie relations.
+> [!result] Source note
+> The identification of energy and momentum observables with differential operators in coordinate space, originating from the action of time and space derivatives extracting frequency and wavenumber from wave functions via the Planck-de Broglie relations.
 
 $$E \longleftrightarrow i\hbar \frac{\partial}{\partial t}$$
 

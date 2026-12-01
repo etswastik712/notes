@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Singular and Regular Points of a Vector Field
 
-A point p on a manifold is singular for a vector field V if V_p = 0, and regular if V_p != 0.
+> [!definition] Definition
+> A point p on a manifold is singular for a vector field V if V_p = 0, and regular if V_p != 0.
 
 $$V_p = 0$$
 

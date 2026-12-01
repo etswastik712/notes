@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, extra/beyond, src/slides, status/d
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the two equations, the equilibria, neutral oscillations, the assumptions, and the density-dependent version ([[05_01_Sep_2026_Predation.pdf#page=5|slide 5]])  ·  🔵 **extra · beyond:** the conserved quantity and the structural-instability argument
 
+> [!definition] Definition
+> $$\dot H=rH-pHP,\qquad \dot P=apHP-mP.$$ Equilibrium: $P^*=r/p$, $H^*=m/(ap)$. Trajectories are closed orbits around it (neutral cycles; $V=apH-m\ln H+pP-r\ln P$ is constant). With logistic prey, $\dot H=rH(1-H/K)-pHP$, the equilibrium becomes a stable spiral and the cycles die out.
+
 > [!intuition] In one picture
 > Prey grow on their own and are eaten at a rate proportional to meeting; predators grow only by eating and die at a constant rate. Each overshoots the other, giving endless cycles.
-
-> [!key] Definition
-> $$\dot H=rH-pHP,\qquad \dot P=apHP-mP.$$ Equilibrium: $P^*=r/p$, $H^*=m/(ap)$. Trajectories are closed orbits around it (neutral cycles; $V=apH-m\ln H+pP-r\ln P$ is constant). With logistic prey, $\dot H=rH(1-H/K)-pHP$, the equilibrium becomes a stable spiral and the cycles die out.
 
 ## Properties
 $\dot H=rH-pHP$, $\dot P=apHP-mP$. Equilibrium $(H^*,P^*)=(m/ap,\ r/p)$. Linearisation gives eigenvalues $\pm i\sqrt{rm}$: neutral cycles of period $2\pi/\sqrt{rm}$ for small amplitude. The function $V=apH-m\ln H+pP-r\ln P$ is conserved ($\dot V=0$), so each orbit is a closed curve and is kept for ever.

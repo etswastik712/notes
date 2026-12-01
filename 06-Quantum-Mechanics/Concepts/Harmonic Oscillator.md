@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, taught, extra/book, extra/beyond, src/lecture-n
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[Tutorial2.pdf#page=1|Tutorial II]]. · 🟡 **extra · book:** Hermite functions (Griffiths §2.3). · 🔵 **extra · beyond:** molecular numbers.
 
+> [!definition] Definition
+> $V=\tfrac12m\omega^2x^2$: $E_n=(n+\tfrac12)\hbar\omega$, $\psi_0=(m\omega/\pi\hbar)^{1/4}e^{-m\omega x^2/2\hbar}$, $\psi_n=(\hat a_+)^n\psi_0/\sqrt{n!}$; parity $(-1)^n$, $n$ nodes.
+
 > [!intuition] In one picture
 > A parabola potential is the generic shape near any minimum, and its levels are an equally spaced ladder.
-
-> [!key] Definition
-> $V=\tfrac12m\omega^2x^2$: $E_n=(n+\tfrac12)\hbar\omega$, $\psi_0=(m\omega/\pi\hbar)^{1/4}e^{-m\omega x^2/2\hbar}$, $\psi_n=(\hat a_+)^n\psi_0/\sqrt{n!}$; parity $(-1)^n$, $n$ nodes.
 
 ## Numbers
 $\Delta x\Delta p=(n+\tfrac12)\hbar$; $\langle V\rangle=\langle T\rangle=E/2$; forbidden-region probability $15.7\%$ ($n=0$). **CO:** $\hbar\omega=0.266$ eV ($2144$ cm$^{-1}$, $4.66$ µm). **CO$_2$ bend:** $0.083$ eV ($667$ cm$^{-1}$, $15.0$ µm; [[CL07 Optical Properties of the Atmosphere]]).

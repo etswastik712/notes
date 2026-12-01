@@ -34,13 +34,26 @@ tags: []   # add: subject/<x>, type/chapter, taught | extra/book | extra/beyond,
 ## 1. First section
 <span class="scope-taught">taught</span> *Source: Suhas 7 Oct p3–5*
 
-Narrative in teaching order, redundancy between lectures merged. Concept links on first use: `[[Concept]]`.
+> [!definition] Definition · Name the object
+> Define the notation and say how a reader would recognise or measure it.
+
+> [!assumption] Conditions for this argument
+> Specify the mathematical hypotheses, model idealisations or experimental conditions. Use an axiom or postulate callout when the premise is a foundational rule.
+
+> [!proposition] Proposition · Name the result
+> State what follows under those conditions. For an empirical section use an observation and an interpretation.
 
 > [!intuition] Why is this true? (analogy first)
 > A concrete picture a newcomer can hold on to.
 
-> [!derivation]- Derivation in full
-> Every step justified.
+> [!proof]+ Proof
+> **1. Set up the comparison.** Identify the definition or earlier result that permits the first move.
+>
+> **2. Work the intermediate step.** Show the calculation or implication and explain why it is valid.
+>
+> **3. Recover the claim.** Check a limiting case or identify precisely which hypothesis the proof used.
+
+Use `[!derivation]` for a calculation from a physical model. Use as many steps as the actual argument needs. Keep a missing or out-of-scope proof explicit.
 
 > [!example] Worked example
 > Numbers, units, sanity check.

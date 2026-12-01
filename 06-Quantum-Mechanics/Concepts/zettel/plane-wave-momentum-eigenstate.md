@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Plane Wave Momentum Eigenstate
 
-The complex exponential plane wave e^{ikx} is an exact eigenstate of the coordinate momentum differential operator -iℏ d/dx with eigenvalue ℏk, whereas a real standing wave cos(kx) is not an eigenstate because differentiation mixes counter-propagating components.
+> [!result] Source note
+> The complex exponential plane wave e^{ikx} is an exact eigenstate of the coordinate momentum differential operator -iℏ d/dx with eigenvalue ℏk, whereas a real standing wave cos(kx) is not an eigenstate because differentiation mixes counter-propagating components.
 
 $$\hat{p}\psi_1 = -i\hbar(ik)e^{ikx} = \hbar k e^{ikx} = \hbar k \psi_1$$
 

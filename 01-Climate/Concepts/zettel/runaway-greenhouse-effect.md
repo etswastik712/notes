@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Runaway Greenhouse Effect
 
-An unstable climate state occurring when an atmosphere becomes so optically opaque that outgoing infrared radiation reaches an asymptotic limit and cannot increase to balance surface warming, driving unchecked planetary heating.
+> [!result] Source note
+> An unstable climate state occurring when an atmosphere becomes so optically opaque that outgoing infrared radiation reaches an asymptotic limit and cannot increase to balance surface warming, driving unchecked planetary heating.
 
 ## Links
 - contrasts-with:: [[zettel/infrared-flux-temperature-feedback]] — Occurs specifically when the stabilizing negative infrared flux-temperature feedback breaks down due to radiative saturation

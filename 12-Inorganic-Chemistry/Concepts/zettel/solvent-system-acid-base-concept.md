@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Solvent System Acid-Base Concept
 
-A operational framework that defines an acid as any chemical solute that increases the concentration of the characteristic cation of the autoionizing solvent, and a base as any solute that increases the concentration of the solvent's characteristic anion.
+> [!result] Source note
+> A operational framework that defines an acid as any chemical solute that increases the concentration of the characteristic cation of the autoionizing solvent, and a base as any solute that increases the concentration of the solvent's characteristic anion.
 
 ## Links
 - generalises:: [[zettel/arrhenius-acid-base-concept]] — Solvent system theory generalizes the Arrhenius focus on aqueous H3O+/OH- to the autoionization cations and anions of any solvent

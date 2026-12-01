@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Hypergeometric Promotion Model
 
-A discrete probability model for the number of members of a designated subgroup selected when drawing a fixed sample size uniformly at random without replacement from a finite population.
+> [!result] Source note
+> A discrete probability model for the number of members of a designated subgroup selected when drawing a fixed sample size uniformly at random without replacement from a finite population.
 
 $$P[W = k] = \frac{\binom{n}{k}\binom{m}{t-k}}{\binom{m+n}{t}}$$
 

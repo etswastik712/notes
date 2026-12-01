@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, extra/beyond, src/book, src/own-notes, status/d
 > [!syllabus] In the syllabus vs extra
 > 🔵 **extra · beyond** (Glauber 1963; Sakurai and Napolitano Ch. 2 problems).
 
+> [!definition] Definition
+> $\hat a|\alpha\rangle=\alpha|\alpha\rangle$ ($\alpha\in\mathbb C$): $\ |\alpha\rangle=e^{-|\alpha|^2/2}\displaystyle\sum_n\frac{\alpha^n}{\sqrt{n!}}|n\rangle$, $\ P(n)=e^{-|\alpha|^2}\frac{|\alpha|^{2n}}{n!}$ (Poisson).
+
 > [!intuition] In one picture
 > A ground-state Gaussian pushed to a position and momentum and then left to oscillate: it keeps its shape and follows the classical orbit.
-
-> [!key] Definition
-> $\hat a|\alpha\rangle=\alpha|\alpha\rangle$ ($\alpha\in\mathbb C$): $\ |\alpha\rangle=e^{-|\alpha|^2/2}\displaystyle\sum_n\frac{\alpha^n}{\sqrt{n!}}|n\rangle$, $\ P(n)=e^{-|\alpha|^2}\frac{|\alpha|^{2n}}{n!}$ (Poisson).
 
 ## Properties (all checked with $90\times90$ matrices)
 - $\langle x\rangle=\sqrt{2\hbar/m\omega}\,\mathrm{Re}\,\alpha$, $\langle p\rangle=\sqrt{2m\hbar\omega}\,\mathrm{Im}\,\alpha$; $\langle n\rangle=\mathrm{Var}\,n=|\alpha|^2$.

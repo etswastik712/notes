@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Lie Algebra of a Lie Group
 
-The Lie algebra consisting of all left-invariant vector fields on a Lie group G, naturally isomorphic as a vector space to the tangent space at the identity.
+> [!result] Source note
+> The Lie algebra consisting of all left-invariant vector fields on a Lie group G, naturally isomorphic as a vector space to the tangent space at the identity.
 
 ## Links
 - example-of:: [[zettel/lie-algebra]] — Realises the abstract Lie algebra axioms using the Lie bracket of left-invariant vector fields

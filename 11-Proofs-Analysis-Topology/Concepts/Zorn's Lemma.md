@@ -15,11 +15,11 @@ tags: [subject/analysis, type/concept, taught, src/lecture-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[Zorn's_lemma.pdf#page=1|instructor's note]].
 
+> [!theorem] Theorem · Zorn's Lemma
+> A **non-empty** poset in which every chain has an upper bound has a maximal element. Equivalent to the Axiom of Choice.
+
 > [!intuition] In one picture
 > If every chain can be capped, something is at the very top.
-
-> [!key] Definition
-> A **non-empty** poset in which every chain has an upper bound has a maximal element. Equivalent to the Axiom of Choice.
 
 **Pattern:** (1) poset of partial objects ordered by inclusion; (2) non-empty; (3) a chain's union is an upper bound; (4) a maximal element has the property. Finite case: a finite non-empty poset has a maximal element (follow a strictly increasing sequence). $(\mathbb N,\le)$ is a chain with no upper bound and no maximal element.
 

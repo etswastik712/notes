@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Goldschmidt Geochemical Classification
 
-A geochemical grouping of chemical elements based on their natural affinity and mineral distribution within the Earth's crust. Elements partition primarily into lithophile or chalcophile forms according to their hard or soft acid-base character.
+> [!result] Source note
+> A geochemical grouping of chemical elements based on their natural affinity and mineral distribution within the Earth's crust. Elements partition primarily into lithophile or chalcophile forms according to their hard or soft acid-base character.
 
 ## Links
 - needs:: [[zettel/hard-and-soft-acids-and-bases-principle]] — The geochemical partitioning of cations into oxides or sulfides is explained by hard-hard and soft-soft thermodynamic pairings

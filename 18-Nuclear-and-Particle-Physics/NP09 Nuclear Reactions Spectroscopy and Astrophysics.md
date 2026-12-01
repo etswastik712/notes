@@ -28,6 +28,12 @@ tags: [subject/nuclear-particle, type/chapter, extra/book, extra/beyond, src/boo
 > - Use partial-wave absorption to find a reaction cross section.
 > - Calculate a stellar reaction energy scale and use lifetimes to compare nuclear transitions.
 
+> [!definition] Definition · Channel and partial wave
+> A channel specifies incoming or outgoing species and their internal states. A partial wave is the component with a definite orbital angular momentum about the scattering centre.
+
+> [!assumption] Assumption · Flux accounting
+> For the spinless central example normalise the incident partial wave to unit flux. Elastic plus nonelastic flux totals one for the complete physical set of channels.
+
 ## Interpret elastic and reaction channels together
 
 <span class="scope-extra-book">extra · book</span> *Krane chs. 10–12, 14; Martin & Shaw on nuclear reactions*
@@ -46,7 +52,14 @@ For a real elastic potential $\eta_\ell=1$ and phase shifts can still redistribu
 
 ### Recover the missing area from an elastic flux balance
 
-For a single incoming spinless partial wave, the elastic outgoing amplitude relative to a free reference is $(S_\ell-1)/(2ik)$. Its angle-integrated elastic contribution is $\pi(2\ell+1)|1-S_\ell|^2/k^2$. The reaction term is $\pi(2\ell+1)(1-|S_\ell|^2)/k^2$. Adding them leaves $2\pi(2\ell+1)(1-\operatorname{Re}S_\ell)/k^2$. This is the partial-wave total cross section recovered from the forward amplitude's imaginary part. It links elastic phases, reaction losses and unitarity in a directly checkable way.
+> [!derivation] Derivation
+> **1.** For a single incoming spinless partial wave, the elastic outgoing amplitude relative to a free reference is $(S_\ell-1)/(2ik)$. Its angle-integrated elastic contribution is $\pi(2\ell+1)|1-S_\ell|^2/k^2$.
+>
+> **2.** The reaction term is $\pi(2\ell+1)(1-|S_\ell|^2)/k^2$. Adding them leaves $2\pi(2\ell+1)(1-\operatorname{Re}S_\ell)/k^2$.
+>
+> **3.** This is the partial-wave total cross section recovered from the forward amplitude's imaginary part.
+>
+> **4.** It links elastic phases, reaction losses and unitarity in a directly checkable way.
 
 > [!example] Compare pure absorption and pure reflection phase · 🔵 Extra beyond
 > A partial wave with $S_\ell=0$ has equal elastic and reaction contributions because the scattered wave includes the difference from free propagation. A partial wave with $S_\ell=-1$ has no absorption and its elastic contribution is four times the geometric prefactor $\pi(2\ell+1)/k^2$. A small elastic cross section therefore cannot be inferred just from a small reaction rate.
@@ -68,16 +81,28 @@ Suppose two candidate E2 lines have the same efficiency-corrected branching frac
 
 <span class="scope-extra-book">extra · book</span> *Long-wavelength electric multipoles in a radiative transition*
 
-A gamma line at twice the energy can be much faster even with very similar nuclear wavefunctions. Start with an electric dipole transition. The interaction in the long-wavelength limit is $-\mathbf d\cdot\mathbf E$, where $\mathbf d$ is the nuclear dipole operator. A single photon of frequency $\omega$ in box volume $V$ has energy $\hbar\omega$. Field energy is proportional to $V|\mathbf E|^2$, so the squared electric field matrix element scales as $\hbar\omega/V$. Thus the squared transition matrix element contains $\omega|\mathbf d_{fi}|^2/V$ up to angular and universal factors.
+> [!proposition] Proposition · Energy dependence of electric multipole emission
+> At long wavelength a radiative electric transition of order L has a rate proportional to the reduced strength times the photon energy to power 2L+1.
 
-Next count the outgoing modes. The number of momenta in a shell is proportional to $V k^2 dk$. With $E_\gamma=\hbar ck$ and fixed transition energy, the energy delta function supplies $dk/dE_\gamma=1/(\hbar c)$. The available mode density therefore scales as $V\omega^2$. Fermi's golden rule multiplies this density by the squared matrix element. Volume cancels, leaving $\Gamma_{E1}\propto\omega^3|\mathbf d_{fi}|^2$. Isolating a reduced matrix element averages over initial magnetic projections and sums the final ones, giving the usual $B(E1)$.
-
-For an electric quadrupole the field must change across the nucleus. Taylor expand $E_i(\mathbf r)=E_i(0)+r_j\partial_jE_i(0)+\cdots$. A plane wave makes each extra derivative contribute $k$. Relative to E1, an electric multipole of order $L$ introduces $L-1$ such gradients into the amplitude and hence $k^{2(L-1)}$ into the rate. Together with the dipole power this gives $E_\gamma^{2L+1}B(EL)$. The expansion parameter is $kR=E_\gamma R/(\hbar c)$. For a $1$ MeV photon and $R=5$ fm it is about $0.025$, so higher multipoles usually carry a strong geometrical suppression. Symmetry can still forbid the lower one.
+> [!derivation]+ Derivation · Energy dependence of electric multipole emission
+>
+> **1. Normalise the photon field in a box.**
+>
+> A gamma line at twice the energy can be much faster even with very similar nuclear wavefunctions. Start with an electric dipole transition. The interaction in the long-wavelength limit is $-\mathbf d\cdot\mathbf E$, where $\mathbf d$ is the nuclear dipole operator. A single photon of frequency $\omega$ in box volume $V$ has energy $\hbar\omega$. Field energy is proportional to $V|\mathbf E|^2$, so the squared electric field matrix element scales as $\hbar\omega/V$. Thus the squared transition matrix element contains $\omega|\mathbf d_{fi}|^2/V$ up to angular and universal factors.
+>
+> **2. Count final modes at the transition energy.**
+>
+> Next count the outgoing modes. The number of momenta in a shell is proportional to $V k^2 dk$. With $E_\gamma=\hbar ck$ and fixed transition energy, the energy delta function supplies $dk/dE_\gamma=1/(\hbar c)$. The available mode density therefore scales as $V\omega^2$. Fermi's golden rule multiplies this density by the squared matrix element. Volume cancels, leaving $\Gamma_{E1}\propto\omega^3|\mathbf d_{fi}|^2$. Isolating a reduced matrix element averages over initial magnetic projections and sums the final ones, giving the usual $B(E1)$.
+>
+> **3. Count one gradient for each extra multipole order.**
+>
+> For an electric quadrupole the field must change across the nucleus. Taylor expand $E_i(\mathbf r)=E_i(0)+r_j\partial_jE_i(0)+\cdots$. A plane wave makes each extra derivative contribute $k$. Relative to E1, an electric multipole of order $L$ introduces $L-1$ such gradients into the amplitude and hence $k^{2(L-1)}$ into the rate. Together with the dipole power this gives $E_\gamma^{2L+1}B(EL)$. The expansion parameter is $kR=E_\gamma R/(\hbar c)$. For a $1$ MeV photon and $R=5$ fm it is about $0.025$, so higher multipoles usually carry a strong geometrical suppression. Symmetry can still forbid the lower one.
 
 > [!example] Divide away the kinematic advantage · 🔵 Extra beyond
 > Compare two pure E2 radiative partial rates. If the higher-energy line has twice the photon energy and eight times the rate, its reduced strength is only $8/2^5=1/4$ of the lower-energy line's strength. Correct branching fractions and conversion before making this inference.
 
-The long-wavelength argument establishes a scaling law. Absolute reduced matrix elements depend on the nuclear states. Computing them from realistic many-body wavefunctions is outside this spectroscopy example.
+> [!derivation] Derivation
+> The long-wavelength argument establishes a scaling law. Absolute reduced matrix elements depend on the nuclear states. Computing them from realistic many-body wavefunctions is outside this spectroscopy example.
 
 ## Average rates over a stellar energy distribution
 
@@ -144,7 +169,7 @@ flowchart LR
 1. A partial wave has $|S_\ell|=1$. What does it contribute to the reaction cross section?
 2. If two E2 transitions have equal reduced strength but one has double the photon energy, what is their rate ratio?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. Zero. Its phase can still affect elastic scattering.
 > 2. $2^5=32$ in the long-wavelength approximation.
 
@@ -154,7 +179,7 @@ flowchart LR
 
 In the same smooth-$S(E)$ model, increase $k_BT$ from 1 keV to 2 keV at fixed $E_G=500$ keV. Predict the location and local width of the Gamow window. How does that affect a narrow reaction resonance near 8 keV?
 
-> [!derivation]- Worked solution
+> [!solution]- Worked solution
 > 1. The peak scales as $E_0\propto (k_BT)^{2/3}$. Thus $E_0'=5(2^{2/3})\simeq7.94$ keV. The local variance is $2E_0'k_BT/3\simeq10.6\,\mathrm{keV^2}$ and the width estimate is $3.25$ keV.
 > 2. At the warmer condition the resonance sits near the maximum of the nonresonant weight. Its own height and width determine whether it dominates. A slowly varying $S(E)$ formula cannot describe that enhancement by itself.
 > 3. The window calculation locates energies worth investigating, but an actual rate still needs nuclear matrix elements or cross-section measurements over that range.

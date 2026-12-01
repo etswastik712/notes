@@ -58,7 +58,7 @@ flowchart LR
 ## 1. Embedded submanifolds and slice charts
 <span class="scope-taught">taught</span> *Source: DG8 (slice chart), HW5 Q1* · <span class="scope-extra-book">extra · book</span> *Lee Props. 5.1–5.7, Thm 5.8, Example 5.9*
 
-> [!key] Definition
+> [!definition] Definition
 > A subset $S\subseteq M$ of a smooth $n$-manifold is an **embedded (regular) submanifold of dimension $k$** if it is a topological manifold in the **subspace topology** with a smooth structure making the inclusion $\iota:S\hookrightarrow M$ a smooth **embedding** (immersion + subspace topology, [[DM05 Immersions, Embeddings, Submersions and Coverings]]). The number $n-k$ is the **codimension**. Images of smooth embeddings are embedded submanifolds (Lee Prop. 5.2).
 
 > [!key] Local Slice Criterion (Lee Thm 5.8; DG8)
@@ -66,8 +66,10 @@ flowchart LR
 > $$\varphi(S\cap U)=\{x\in\varphi(U):x^{k+1}=\cdots=x^n=0\}\quad(\text{a } k\text{-slice}).$$
 > Such a chart is a **slice chart**.
 
-> [!derivation]- Proof
-> ($\Leftarrow$) The restrictions of $(x^1,\dots,x^k)$ to $S\cap U$ are homeomorphisms onto open subsets of $\mathbb R^k$ and the transition maps are restrictions of smooth maps to slices, hence smooth; with this smooth structure $\iota$ is in these coordinates $(x^1,\dots,x^k)\mapsto(x^1,\dots,x^k,0,\dots,0)$, a smooth embedding. ($\Rightarrow$) Let $S$ be an embedded submanifold and $p\in S$. The inclusion is an immersion, so by the Rank Theorem there are charts in which $\iota$ is $(x^1,\dots,x^k)\mapsto(x^1,\dots,x^k,0,\dots,0)$ on a neighbourhood $V$ of $p$ in $S$; **because $S$ has the subspace topology** $V=S\cap W$ for some open $W\subseteq M$, and shrinking $W$ to the domain of the chart gives $S\cap W$ = a slice. $\square$
+> [!proof]- Proof
+> **1.** ($\Leftarrow$) The restrictions of $(x^1,\dots,x^k)$ to $S\cap U$ are homeomorphisms onto open subsets of $\mathbb R^k$ and the transition maps are restrictions of smooth maps to slices, hence smooth; with this smooth structure $\iota$ is in these coordinates $(x^1,\dots,x^k)\mapsto(x^1,\dots,x^k,0,\dots,0)$, a smooth embedding. ($\Rightarrow$) Let $S$ be an embedded submanifold and $p\in S$.
+>
+> **2.** The inclusion is an immersion, so by the Rank Theorem there are charts in which $\iota$ is $(x^1,\dots,x^k)\mapsto(x^1,\dots,x^k,0,\dots,0)$ on a neighbourhood $V$ of $p$ in $S$; **because $S$ has the subspace topology** $V=S\cap W$ for some open $W\subseteq M$, and shrinking $W$ to the domain of the chart gives $S\cap W$ = a slice. $\square$
 
 > [!intuition] Where the subspace topology is used
 > The figure-eight and the dense line of DM05 are images of immersions; the rank theorem still gives a *piece of the image* that is flat, but that piece is **not** $S\cap W$ for an open $W$ of the plane (other branches come back into $W$). That is exactly the failure of the slice condition and of the subspace topology.
@@ -78,10 +80,11 @@ flowchart LR
 ## 2. Regular level sets
 <span class="scope-taught">taught</span> *Source: HW4 Q1; DG16, DG19–DG20 (examples $O(n)$, $SL(n)$)* · <span class="scope-extra-book">extra · book</span> *Lee Thm 5.12, Cors. 5.13–5.14, Example 5.15*
 
-> [!key] Regular Level Set Theorem (HW4 Q1; Lee Cor. 5.14)
+> [!theorem] Regular Level Set Theorem (HW4 Q1; Lee Cor. 5.14)
 > Let $F:M^m\to N^n$ be smooth and $q\in N$ a **regular value**: $dF_p$ is surjective at every $p\in S=F^{-1}(q)$. Then $S$ is an **embedded submanifold of dimension $m-n$** (if nonempty) and $T_pS=\ker dF_p$.
->
-> *Proof.* The set $\{p:dF_p\text{ surjective}\}$ is **open** (surjectivity means some $n\times n$ minor of the Jacobian is nonzero, an open condition), so $F$ restricted to an open $U\supseteq S$ is a submersion, of constant rank $n$. By the Rank Theorem, around each $p\in S$ there are charts with $F(x^1,\dots,x^m)=(x^1,\dots,x^n)$ and $q=(0,\dots,0)$; hence $S\cap U=\{x^1=\dots=x^n=0\}$, a slice (after reordering coordinates) of dimension $m-n$: a slice chart. Tangent space: $F\circ\iota$ is constant, so $dF_p\circ d\iota_p=0$ and $d\iota_p(T_pS)\subseteq\ker dF_p$; both have dimension $m-n$ (Rank–Nullity: $\dim\ker dF_p=m-n$), so equal. $\square$
+
+> [!proof] Proof · Regular Level Set Theorem (HW4 Q1; Lee Cor. 5.14)
+> The set $\{p:dF_p\text{ surjective}\}$ is **open** (surjectivity means some $n\times n$ minor of the Jacobian is nonzero, an open condition), so $F$ restricted to an open $U\supseteq S$ is a submersion, of constant rank $n$. By the Rank Theorem, around each $p\in S$ there are charts with $F(x^1,\dots,x^m)=(x^1,\dots,x^n)$ and $q=(0,\dots,0)$; hence $S\cap U=\{x^1=\dots=x^n=0\}$, a slice (after reordering coordinates) of dimension $m-n$: a slice chart. Tangent space: $F\circ\iota$ is constant, so $dF_p\circ d\iota_p=0$ and $d\iota_p(T_pS)\subseteq\ker dF_p$; both have dimension $m-n$ (Rank–Nullity: $\dim\ker dF_p=m-n$), so equal. $\square$
 
 > [!example] The sphere
 > $F(x)=|x|^2:\mathbb R^{n+1}\to\mathbb R$, $dF_x=2x^T\ne0$ for $x\ne0$, so $1$ is a regular value and $S^n=F^{-1}(1)$ is an embedded $n$-submanifold with $T_pS^n=\ker dF_p=p^\perp$. At $p=(\tfrac14,\tfrac12,\tfrac{\sqrt{11}}4)$ the velocity $\alpha'(\tfrac14)=(1,2,-\tfrac5{\sqrt{11}})$ of the curve of HW3 Q1 satisfies $dF_p(\alpha'(\tfrac14))=2(\tfrac14+1-\tfrac54)=0$: it lies in $T_pS^2$ (figure C).
@@ -104,8 +107,12 @@ For an embedded submanifold $S\subseteq M$ the differential of the inclusion $d\
 > (c) **Annihilator of functions vanishing on $S$ (Prop. 5.37; DG10):**
 > $$T_pS=\{v\in T_pM:\ vf=0\ \text{whenever }f\in C^\infty(M)\text{ and }f|_S\equiv0\}.$$
 
-> [!derivation]- Proof of (c), including the converse the lecture left as homework
-> ($\subseteq$) If $v=d\iota_p(v')$ and $f|_S\equiv0$, then $vf=v'(f\circ\iota)=v'(0)=0$. ($\supseteq$) Let $v=\sum v^i\partial/\partial x^i|_p\in T_pM$ in a slice chart with $\varphi(S\cap U)=\{x^{k+1}=\dots=x^n=0\}$ and suppose $vf=0$ for all $f$ vanishing on $S$. For $j>k$ the function $f_j=\psi\,x^j$ (with a bump function $\psi$, $\psi=1$ near $p$, supported in $U$, [[DM02 Smooth Maps and Partitions of Unity]] §2) is smooth on $M$ and vanishes on $S$, so $0=vf_j=v(x^j)=v^j$. Hence $v^j=0$ for $j>k$, i.e. $v\in\operatorname{span}\{\partial_1,\dots,\partial_k\}=T_pS$. $\square$
+> [!proof]- Proof of (c), including the converse the lecture left as homework
+> **1.** ($\subseteq$) If $v=d\iota_p(v')$ and $f|_S\equiv0$, then $vf=v'(f\circ\iota)=v'(0)=0$. ($\supseteq$) Let $v=\sum v^i\partial/\partial x^i|_p\in T_pM$ in a slice chart with $\varphi(S\cap U)=\{x^{k+1}=\dots=x^n=0\}$ and suppose $vf=0$ for all $f$ vanishing on $S$.
+>
+> **2.** For $j>k$ the function $f_j=\psi\,x^j$ (with a bump function $\psi$, $\psi=1$ near $p$, supported in $U$, [[DM02 Smooth Maps and Partitions of Unity]] §2) is smooth on $M$ and vanishes on $S$, so $0=vf_j=v(x^j)=v^j$.
+>
+> **3.** Hence $v^j=0$ for $j>k$, i.e. $v\in\operatorname{span}\{\partial_1,\dots,\partial_k\}=T_pS$. $\square$
 
 > [!example] A vector field tangent to a submanifold (DG10, Prop 8.22)
 > Using (c): a vector field $X$ on $M$ is **tangent to $S$** iff $(Xf)|_S=0$ whenever $f|_S=0$. This is how one checks that a vector field is tangent to a sphere: the rotation field $X=x\partial_y-y\partial_x$ on $\mathbb R^3$ kills $|x|^2$, so it is tangent to every level $S^2_r$ ([[DM10 Vector Fields and Lie Brackets]]).
@@ -113,9 +120,11 @@ For an embedded submanifold $S\subseteq M$ the differential of the inclusion $d\
 ## 4. Immersed submanifolds
 <span class="scope-taught">taught</span> *Source: DG12, HW5* · <span class="scope-extra-book">extra · book</span> *Lee Props. 5.18, 5.21–5.23, Thms 5.27, 5.29, Cor. 5.30, Thm 5.31*
 
-> [!key] Definition and Prop. 5.18 (DG12)
+> [!definition] Definition and Prop. 5.18 (DG12)
 > An **immersed submanifold** of $M$ is a subset $S\subseteq M$ with a topology (**not necessarily the subspace topology**) and a smooth structure making it a smooth manifold such that the inclusion $S\hookrightarrow M$ is an **immersion**. **Proposition 5.18:** if $F:P\to M$ is an injective immersion, then $S=F(P)$ with the topology "$U$ open iff $F^{-1}(U)$ open" and the smooth structure making $F:P\to S$ a diffeomorphism is an immersed submanifold of $M$.
-> *Proof.* By construction $F:P\to S$ is a homeomorphism for the new topology and, with the transported charts, a diffeomorphism; the inclusion $S\to M$ is $F\circ(F:P\to S)^{-1}$, which is the immersion $F$ read on $S$. $\square$
+
+> [!proof] Proof · Definition and Prop. 5.18 (DG12)
+> By construction $F:P\to S$ is a homeomorphism for the new topology and, with the transported charts, a diffeomorphism; the inclusion $S\to M$ is $F\circ(F:P\to S)^{-1}$, which is the immersion $F$ read on $S$. $\square$
 
 Examples: the figure-eight (with the topology of $(-\pi,\pi)$) and the **dense line on the torus** are immersed, not embedded; they are immersed submanifolds of dimension $1$ in the dimension-2 spaces $\mathbb R^2$ and $T^2$, whose images are *not* closed or not locally flat ([[DM05 Immersions, Embeddings, Submersions and Coverings]]). **Immersed submanifolds are locally embedded** (Prop. 5.22, from the Local Embedding Theorem): each point has a neighbourhood in $S$ that is an embedded submanifold. An immersed submanifold is embedded iff its own topology is the subspace topology (Prop. 5.21).
 
@@ -164,7 +173,7 @@ Examples: the figure-eight (with the topology of $(-\pi,\pi)$) and the **dense l
 9. **Restricting the codomain.** Show that if $S$ is embedded and $F:N\to M$ is smooth with image in $S$, then $F:N\to S$ is smooth.
 10. **Graphs.** Show the graph of a smooth $f:\mathbb R^n\to\mathbb R^k$ is a closed embedded $n$-submanifold of $\mathbb R^{n+k}$ and that its tangent space at $(a,f(a))$ is the graph of $Df(a)$.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $dF_x=2x^T\ne0$ on $S^n$, so $1$ is regular; $T_pS^n=\{v:p\cdot v=0\}$. Near $N=(0,0,1)$ on $S^2$: $\varphi(x,y,z)=(x,y,z-\sqrt{1-x^2-y^2})$ is a chart (invertible, $D\varphi$ has determinant $1$) with $S^2\cap U=\{\varphi^3=0\}$.
 > 2. See §2. Reordering coordinates so that the first $n$ components are the free ones (the rank theorem charts) turns $\{x^1=\dots=x^n=0\}$ into a slice.
 > 3. Given $C\in\operatorname{Sym}(n)$ and $A\in GL(n)$, $B=\tfrac12C(A^T)^{-1}$ gives $d\Phi_A(B)=\tfrac12C+\tfrac12A\,A^{-1}C^T=\tfrac12C+\tfrac12C=C$ (using $C^T=C$). So $\dim O(n)=n^2-n(n+1)/2=n(n-1)/2$ and $T_IO(n)=\ker d\Phi_I=\{B+B^T=0\}$. For $n=2$: $B=\begin{pmatrix}0&-\theta\\\theta&0\end{pmatrix}$ spans a $1$-dimensional space ✓ (rotations).

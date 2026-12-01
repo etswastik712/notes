@@ -124,8 +124,14 @@ What the reading adds ([[Eutrophication_Limnoecology.pdf#page=3|pp. 253–255]])
 - **Hypolimnion and sediments.** The main effect is higher oxygen consumption by decaying algae. Anoxia impoverishes the deep-water fauna and eliminates natural reproduction of fish that spawn on the bottom (lake whitefish). It also starts a chain of anaerobic reactions (nitrate ammonification, denitrification, desulfurication, methane formation). "**The release of phosphorus from the anoxic sediments (internal loading) is extremely important, as this sets in motion the self-acceleration of eutrophication**" ([[Internal Phosphorus Loading]]).
 - **Fish kills.** Summer kills can follow a high pH from intense photosynthesis in lakes with high ammonium, which converts the harmless ammonium ion into toxic ammonia; winter kills occur under ice when decomposition consumes the oxygen.
 
-> [!derivation] Why internal loading is a *feedback*
-> Under oxygen the iron(III)-phosphate in the sediment holds the phosphorus; anoxia reduces Fe(III) to Fe(II) and releases phosphate (Mortimer's mechanism; the reading only says "anoxic sediments", the iron chemistry is background, see [[Inorganic Chemistry - Course Map]]). The loop is: more phosphorus → more algae → more sinking organic matter → more oxygen consumption in the hypolimnion → more anoxia → more phosphorus release → more algae. Because the effect of the phosphorus on itself has the **same sign** (+) all the way round, the loop is **reinforcing**: the lake pumps itself. The same logic as the ice-albedo feedback in [[Ice-Albedo Feedback]], with phosphorus in place of temperature.
+> [!derivation] Derivation · Why internal loading is a *feedback*
+> **1.** Under oxygen the iron(III)-phosphate in the sediment holds the phosphorus; anoxia reduces Fe(III) to Fe(II) and releases phosphate (Mortimer's mechanism; the reading only says "anoxic sediments", the iron chemistry is background, see [[Inorganic Chemistry - Course Map]]).
+>
+> **2.** The loop is: more phosphorus → more algae → more sinking organic matter → more oxygen consumption in the hypolimnion → more anoxia → more phosphorus release → more algae.
+>
+> **3.** Because the effect of the phosphorus on itself has the **same sign** (+) all the way round, the loop is **reinforcing**: the lake pumps itself.
+>
+> **4.** The same logic as the ice-albedo feedback in [[Ice-Albedo Feedback]], with phosphorus in place of temperature.
 
 > [!connection] Stratification matters
 > The anoxic hypolimnion exists only when a lake stratifies in summer (a warm, lit, mixed epilimnion above a cold, dark hypolimnion that is cut off from the air; see [[Thermal Stratification of Lakes]]), which is why deep lakes with a large hypolimnion (Lake Constance) tolerate more phosphorus than shallow stratified ones (Schöhsee).
@@ -301,7 +307,7 @@ Slide 25 ("Summary"): fresh water is one of the most important resources on Eart
 9. **Methods.** For each lake choose a method and give its drawback: (i) a deep stratified lake with an anoxic hypolimnion; (ii) a shallow lake with a large stock of phosphorus in the mud; (iii) a lake with a large phosphorus-poor river nearby.
 10. **Exam-style.** "Reducing phosphate alone is often not enough to restore a lake." Explain with the shallow-lake model, one data set and one remedy.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. 7: oligotrophic (5–10); 25: mesotrophic (10–30); 60: eutrophic (30–100); 140: hypereutrophic (> 100). The 25 lake (Schöhsee-like) may have an anoxic hypolimnion (clinograde oxygen profile), which in the traditional scheme makes it *eutrophic*: trophic state is a biological phenomenon, not a single concentration.
 > 2. $\sqrt2=1.414$; $P_{in}/(1+\sqrt2)=80/2.414=33.1$; $33.1^{0.82}=e^{0.82\ln33.1}=e^{2.867}=17.6$; $P_L=1.55\times17.6=27$ µg L⁻¹ (mesotrophic). With $\tau_w=0.25$ yr: $\sqrt{0.25}=0.5$, $80/1.5=53.3$, $53.3^{0.82}=26.1$, $P_L=40.5$ (eutrophic): less time for sedimentation, so a higher concentration.
 > 3. P enrichment → algal/cyanobacterial bloom → reduced light (and, when the algae die and sink, more oxygen demand) → anoxic hypolimnion → internal P release (and fish kill as a consequence). **Internal P release** feeds back to enrichment: it makes the process self-accelerating.

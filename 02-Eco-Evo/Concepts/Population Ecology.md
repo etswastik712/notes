@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** what a population is, the three things population ecologists study, and why (conservation, management of useful and harmful species, the unit of evolution) ([[02_StageStructuredDynamics_11-Aug-2026.pdf#page=7|slide 7]])
 
+> [!definition] Definition
+> A **population** is a group of similar individuals inhabiting a defined space at a given time. Population ecology studies their **distribution** (spread over space), **demography** (age structure, survivorship, birth rate) and **dynamics** (how numbers change in time and space). Human demography is the same study applied to people.
+
 > [!intuition] In one picture
 > Individuals are born, die and move. A population is where these add up to a number that rises, falls or holds steady, so population ecology asks *where* the individuals are, *who* they are (age, stage) and *how their number changes*.
-
-> [!key] Definition
-> A **population** is a group of similar individuals inhabiting a defined space at a given time. Population ecology studies their **distribution** (spread over space), **demography** (age structure, survivorship, birth rate) and **dynamics** (how numbers change in time and space). Human demography is the same study applied to people.
 
 ## The three questions, and the one equation
 Distribution, demography and dynamics are one question at three levels of detail. **Distribution** asks *where* the individuals are (clumped, regular or random over space); **demography** asks *who* they are (age, stage, sex, and the rates attached to each); **dynamics** asks how the total changes. They are linked by the ledger

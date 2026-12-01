@@ -164,7 +164,7 @@ whose general solutions are real exponentials:
 ### Boundary conditions: continuity of $\psi$ and $\psi'$
 At the well boundaries $x = \pm a$, the potential $V(x)$ experiences a finite step jump of magnitude $V_0$. What conditions must $\psi(x)$ satisfy across these boundaries?
 
-> [!derivation] Continuity of $\psi$ and $\psi'$, and the finite jump of $\psi''$
+> [!derivation] Derivation · Continuity of $\psi$ and $\psi'$, and the finite jump of $\psi''$
 > Consider integrating the TISE $-\frac{\hbar^2}{2m}\psi''(x) + V(x)\psi(x) = E\psi(x)$ across an infinitesimal interval $[a-\epsilon, a+\epsilon]$ centered at the boundary $x=a$:
 > $$\int_{a-\epsilon}^{a+\epsilon} \psi''(x)\,dx = \frac{2m}{\hbar^2}\int_{a-\epsilon}^{a+\epsilon} [V(x) - E]\psi(x)\,dx.$$
 > The left-hand side is the exact derivative difference:
@@ -187,10 +187,14 @@ The potential is symmetric under spatial inversion: $V(-x) = V(x)$. By the parit
 $$[\hat{P}, \hat{H}] = 0.$$
 Bound states in a one-dimensional potential are non-degenerate. ([[QM05 The Harmonic Oscillator]] §7 proves this only for a nodeless ground state; the general argument is the following.)
 
-> [!derivation] No degeneracy for 1-D bound states (the Wronskian argument)
-> Let $\psi_1,\psi_2$ be bound states with the same $E$, so $\psi_i''=\frac{2m}{\hbar^2}(V-E)\psi_i$. Their Wronskian $W=\psi_1\psi_2'-\psi_2\psi_1'$ has $W'=\psi_1\psi_2''-\psi_2\psi_1''=\frac{2m}{\hbar^2}(V-E)(\psi_1\psi_2-\psi_2\psi_1)=0$, so $W$ is constant in $x$.
-> Both states decay at infinity, so $W\to0$ there, and hence $W=0$ everywhere. Then $(\psi_2/\psi_1)'=W/\psi_1^2=0$ wherever $\psi_1\ne0$, so $\psi_2=c\,\psi_1$: the two are the same state.
-> The argument fails for scattering states (no decay, $W\ne0$; $e^{\pm ikx}$ are degenerate) and on a ring (no infinity), which is why both of those have degeneracies.
+> [!derivation] Derivation · No degeneracy for 1-D bound states (the Wronskian argument)
+> **1.** Let $\psi_1,\psi_2$ be bound states with the same $E$, so $\psi_i''=\frac{2m}{\hbar^2}(V-E)\psi_i$. Their Wronskian $W=\psi_1\psi_2'-\psi_2\psi_1'$ has $W'=\psi_1\psi_2''-\psi_2\psi_1''=\frac{2m}{\hbar^2}(V-E)(\psi_1\psi_2-\psi_2\psi_1)=0$, so $W$ is constant in $x$.
+>
+> **2.** Both states decay at infinity, so $W\to0$ there, and hence $W=0$ everywhere.
+>
+> **3.** Then $(\psi_2/\psi_1)'=W/\psi_1^2=0$ wherever $\psi_1\ne0$, so $\psi_2=c\,\psi_1$: the two are the same state.
+>
+> **4.** The argument fails for scattering states (no decay, $W\ne0$; $e^{\pm ikx}$ are degenerate) and on a ring (no infinity), which is why both of those have degeneracies.
 
 So the parity image $\psi(-x)$, which has the same energy, must be a multiple of $\psi(x)$, and every energy eigenstate is also an eigenstate of the parity operator $\hat{P}$:
 $$\psi(-x) = \pm \psi(x).$$
@@ -218,7 +222,7 @@ Thanks to symmetry, matching the boundary conditions at $x = +a$ automatically s
 We now match $\psi$ and $\psi'$ across the interface $x = a$ to obtain the quantization condition for the allowed energies.
 
 ### Derivation for even-parity states
-> [!derivation] Step-by-step derivation of the even transcendental equation
+> [!derivation] Derivation · Step-by-step derivation of the even transcendental equation
 > For even parity, the wavefunction and its derivative at $x = a$ are:
 > - Interior ($x \to a^-$):
 >   $$\psi(a^-) = B\cos(la), \qquad \psi'(a^-) = -l B\sin(la).$$
@@ -251,7 +255,7 @@ We now match $\psi$ and $\psi'$ across the interface $x = a$ to obtain the quant
 > $$\boxed{z\tan z = \sqrt{z_0^2 - z^2}} \qquad \text{(Even states)}$$
 
 ### Derivation for odd-parity states
-> [!derivation] Step-by-step derivation of the odd transcendental equation
+> [!derivation] Derivation · Step-by-step derivation of the odd transcendental equation
 > For odd parity, the interior solution is $\psi_\mathrm{II}(x) = A\sin(lx)$. The matching equations at $x = a$ are:
 > - Interior ($x \to a^-$):
 >   $$\psi(a^-) = A\sin(la), \qquad \psi'(a^-) = l A\cos(la).$$
@@ -324,9 +328,10 @@ $$z_{0,\mathrm{crit}} = m \frac{\pi}{2}, \qquad m = 1, 2, 3, \dots$$
 Even states appear at $m = 0, 2, 4, \dots$ ($z_0 = 0, \pi, 2\pi, \dots$), and odd states appear at $m = 1, 3, 5, \dots$ ($z_0 = \pi/2, 3\pi/2, \dots$).
 
 ### Proof: There is ALWAYS at least one bound state in 1-D
-A fundamental question in quantum mechanics is whether an extremely shallow ($V_0 \to 0$) or extremely narrow ($a \to 0$) well can fail to trap a particle.
+> [!proof] Proof
+> A fundamental question in quantum mechanics is whether an extremely shallow ($V_0 \to 0$) or extremely narrow ($a \to 0$) well can fail to trap a particle.
 
-> [!derivation] Proof of guaranteed binding in 1-D
+> [!proof] Proof of guaranteed binding in 1-D
 > Consider the even-parity equation $f(z) \equiv \sqrt{z_0^2 - z^2} - z\tan z = 0$ on the domain $z \in (0, \min(z_0, \pi/2))$.
 > 1. At the lower limit $z \to 0^+$:
 >    $$\sqrt{z_0^2 - z^2} \to z_0 > 0, \qquad z\tan z \to 0.$$
@@ -370,9 +375,10 @@ Recalling that $z = la$, this gives $l_n a \approx n\pi/2$, or $l_n \approx \fra
 $$E_n + V_0 = \frac{\hbar^2 l_n^2}{2m} \approx \frac{n^2\pi^2\hbar^2}{2m(2a)^2} = E_n^\mathrm{box},$$
 which is the exact spectrum of a particle in an infinite rigid box of full width $L = 2a$!
 
-> [!derivation] Leading asymptotic correction for deep wells
-> Let $z_n = \frac{n\pi}{2} - \delta_n$, where $\delta_n \ll 1$ is a small positive offset.
-> For even states, $z\tan z = \left(\frac{n\pi}{2} - \delta_n\right)\tan\left(\frac{n\pi}{2} - \delta_n\right) = \left(\frac{n\pi}{2} - \delta_n\right)\cot\delta_n \approx \frac{n\pi}{2\delta_n}$.
+> [!derivation] Derivation · Leading asymptotic correction for deep wells
+> **1.** Let $z_n = \frac{n\pi}{2} - \delta_n$, where $\delta_n \ll 1$ is a small positive offset.
+>
+> **2.** For even states, $z\tan z = \left(\frac{n\pi}{2} - \delta_n\right)\tan\left(\frac{n\pi}{2} - \delta_n\right) = \left(\frac{n\pi}{2} - \delta_n\right)\cot\delta_n \approx \frac{n\pi}{2\delta_n}$.
 > Setting this equal to $\sqrt{z_0^2 - z_n^2} \approx z_0$:
 > $$\frac{n\pi}{2\delta_n} \approx z_0 \implies \delta_n \approx \frac{n\pi}{2z_0}.$$
 > Thus:
@@ -422,7 +428,7 @@ We now construct the full, normalised wavefunctions and investigate their spatia
 For an even-parity state, boundary matching at $x = a$ gave $B\cos(la) = G e^{-\kappa a}$, which determines the ratio of the exterior decay amplitude to the interior oscillation amplitude:
 $$\frac{G}{B} = e^{\kappa a}\cos(la) \implies G = B\cos(la)e^{\kappa a}.$$
 
-> [!derivation] Full normalisation of even-parity wavefunctions
+> [!derivation] Derivation · Full normalisation of even-parity wavefunctions
 > The normalization condition requires $\int_{-\infty}^\infty |\psi(x)|^2 dx = 1$. By symmetry:
 > $$2\int_0^a B^2 \cos^2(lx)\,dx + 2\int_a^\infty G^2 e^{-2\kappa x}\,dx = 1.$$
 >
@@ -590,7 +596,7 @@ $$V_0 \to \infty, \quad a \to 0, \quad \text{with} \quad \alpha \equiv 2V_0 a = 
 In this limit, the potential approaches the attractive Dirac delta well:
 $$V(x) \to -\alpha\,\delta(x).$$
 
-> [!derivation] Step-by-step derivation of the delta-potential bound state
+> [!derivation] Derivation · Step-by-step derivation of the delta-potential bound state
 > 1. Express $z_0$ in terms of the fixed parameter $\alpha$:
 >    $$z_0 = \frac{a}{\hbar}\sqrt{2mV_0} = \frac{a}{\hbar}\sqrt{2m\frac{\alpha}{2a}} = \frac{1}{\hbar}\sqrt{m\alpha a}.$$
 >    As $a \to 0$, $z_0 \to 0$.
@@ -631,7 +637,7 @@ $$\langle p|\hat{H}|E\rangle = \langle p|\frac{\hat{p}^2}{2m}|E\rangle + \langle
 Defining the **momentum-space wavefunction** $\phi(p) \equiv \langle p|E\rangle$:
 $$\frac{p^2}{2m}\phi(p) + \int_{-\infty}^\infty dp' \langle p|V(\hat{x})|p'\rangle \phi(p') = E\phi(p).$$
 
-> [!derivation] Deriving the momentum-space potential matrix element
+> [!derivation] Derivation · Deriving the momentum-space potential matrix element
 > To evaluate $\langle p|V(\hat{x})|p'\rangle$, insert the position-space completeness relation $\hat{I} = \int_{-\infty}^\infty dx |x\rangle\langle x|$:
 > $$\langle p|V(\hat{x})|p'\rangle = \int_{-\infty}^\infty dx \langle p|x\rangle V(x) \langle x|p'\rangle.$$
 > Using the Dirac transformation bracket between position and momentum eigenstates:
@@ -673,13 +679,15 @@ $$-\frac{\hbar^2}{2m}\psi''=E\psi\ \Rightarrow\ \psi_{\rm II}=F\sin k_0x+G\cos k
 
 **Parity.** $V(-x)=V(x)$, so the solutions are even or odd and *it is enough to solve for $x>0$* (the lecture's boxed remark).
 
-> [!derivation] Even eigenfunctions (lecture p.3)
-> Even: $\psi_{\rm II}=G\cos k_0x$ ($F=0$), outside $\psi_{\rm I}=Ae^{\kappa x}$, $\psi_{\rm III}=Ae^{-\kappa x}$ ($A=B$). At $x=a$ continuity of $\psi$ and $\psi'$ give
+> [!derivation] Derivation · Even eigenfunctions (lecture p.3)
+> **1.** Even: $\psi_{\rm II}=G\cos k_0x$ ($F=0$), outside $\psi_{\rm I}=Ae^{\kappa x}$, $\psi_{\rm III}=Ae^{-\kappa x}$ ($A=B$).
+>
+> **2.** At $x=a$ continuity of $\psi$ and $\psi'$ give
 > $$G\cos k_0a=Ae^{-\kappa a},\qquad -k_0G\sin k_0a=-\kappa Ae^{-\kappa a}.$$
 > Dividing the second by the first removes $G$ and $A$:
 > $$\boxed{\frac{\kappa}{k_0}=\tan(k_0a)}\qquad\text{(the quantisation equation, even states).}$$
 
-> [!derivation] Odd eigenfunctions (lecture p.4)
+> [!derivation] Derivation · Odd eigenfunctions (lecture p.4)
 > Odd: $\psi_{\rm II}=F\sin k_0x$ ($G=0$), outside $\psi_{\rm I}=-Ae^{\kappa x}$, $\psi_{\rm III}=Ae^{-\kappa x}$. Matching at $x=a$:
 > $$F\sin k_0a=Ae^{-\kappa a},\qquad k_0F\cos k_0a=-\kappa Ae^{-\kappa a}\ \Rightarrow\ \boxed{\frac{\kappa}{k_0}=-\cot(k_0a)}.$$
 
@@ -706,7 +714,7 @@ $$\boxed{\frac{\kappa}{k_0}=\sqrt{\frac{z_0^2}{z^2}-1}=\sqrt{\frac{V_0}{E}-1}}$$
 **Set up.** With $z=k_0a$ and the fixed parameter $z_0$,
 $$f(z)\equiv\frac{\kappa}{k_0}=\sqrt{\frac{z_0^2}{z^2}-1},\qquad 0<z\le z_0.$$
 
-> [!derivation] Values, slope, curvature
+> [!derivation] Derivation · Values, slope, curvature
 > **Values.** $z\to0^+$: $f\simeq z_0/z\to\infty$ (a hyperbola: the wave has almost no energy, so the exterior is a hugely steep exponential relative to the interior wavenumber). $z=z_0$ ($E=V_0$): $f=0$.
 > **First derivative.**
 > $$f'(z)=\frac{1}{2f}\cdot\left(-\frac{2z_0^2}{z^3}\right)=-\frac{z_0^2}{z^2\sqrt{z_0^2-z^2}}<0\quad\text{for all }0<z<z_0:$$
@@ -741,7 +749,7 @@ For $E>V_0$ the particle is "classically free" (lecture p.7): the solutions osci
 > $$k=\sqrt{2m(E-V_0)}/\hbar\ \ (\text{outside}),\qquad k_0=\sqrt{2mE}/\hbar\ \ (\text{inside, } k_0>k).$$
 > No wave arrives from the right, hence only $Fe^{ikx}$ in III. The incident amplitude $A$ is "in our control", so $B,C,D,F$ are expressed through $A$.
 
-> [!derivation] Matching, step by step (pp.9–12)
+> [!derivation] Derivation · Matching, step by step (pp.9–12)
 > **At $x=a$** ($\psi$ and $\psi'$ continuous):
 > $$Ce^{ik_0a}+De^{-ik_0a}=Fe^{ika},\qquad k_0\big[Ce^{ik_0a}-De^{-ik_0a}\big]=kFe^{ika}.$$
 > Adding/subtracting gives $2k_0Ce^{ik_0a}=(k_0+k)Fe^{ika}$ and $2k_0De^{-ik_0a}=(k_0-k)Fe^{ika}$, i.e.
@@ -761,7 +769,7 @@ $$\boxed{T=\frac{1}{1+\dfrac{(k^2-k_0^2)^2}{4k^2k_0^2}\sin^2(2k_0a)}=\frac{1}{1+
 
 (Lecture p.13 writes $(k^2-k_0^2)$ without the square in the first form; the next line, with $V_0^2$, is the correct one — `[verify]`: $k^2-k_0^2=-2mV_0/\hbar^2$ and $k^2k_0^2=(2m/\hbar^2)^2E(E-V_0)$ give $V_0^2/4E(E-V_0)$ only if the numerator is squared.)
 
-> [!derivation] $T+R=1$ checked two ways
+> [!derivation] Derivation · $T+R=1$ checked two ways
 > *Analytically:* $R=|B/A|^2=\dfrac{4(k^2-k_0^2)^2\sin^2(2k_0a)}{16k^2k_0^2+4(k^2-k_0^2)^2\sin^2(2k_0a)}$ (same denominator as $|F/A|^2$ above), so $T+R=\dfrac{16k^2k_0^2+4(k^2-k_0^2)^2\sin^2}{16k^2k_0^2+4(k^2-k_0^2)^2\sin^2}=1$. *Numerically:* solving the four matching equations directly (`scripts/qm07_numbers.py`) at $E/V_0=1.2,\,2.0,\,3.7$ gives $T=0.490219,\,0.888891,\,0.996468$ and $T+R=1.000000$ to six decimals, equal to the formula.
 
 > [!key] Resonances and threshold (lecture p.13)
@@ -814,7 +822,7 @@ $$\boxed{T=\frac{1}{1+\dfrac{(k^2-k_0^2)^2}{4k^2k_0^2}\sin^2(2k_0a)}=\frac{1}{1+
 15. **Bound-state count in practice.** A GaAs well ($m^*=0.067m_e$, $V_0=0.30$ eV) of width 10 nm holds 3 bound states (§6); how many for width 20 nm?
 16. **The lecture's claim.** Show that "there will always be an even bound state; there may not be an odd one" follows from the graph with $\kappa/k_0$.
 
-> [!example]- Solutions to 11–16
+> [!solution]- Solutions to 11–16
 > 11. $k_0a=z_0\sqrt{E/V_0}=5\sqrt2=7.0711$, $\sin^2(2k_0a)=\sin^2(14.142)=\sin^2(14.142-4\pi)=\sin^2(1.5756)=0.99998$; $V_0^2/4E(E-V_0)=1/(4\cdot2\cdot1)=0.125$, so $T=1/(1+0.125\times0.99998)=\mathbf{0.8889}$.
 > 12. $E_n=n^2\pi^2\hbar^2/2mL^2$ with $L=2a=0.5$ nm: $\hbar^2/2m=3.81\ \mathrm{eV\,\AA^2}$, so $\pi^2\hbar^2/2m=37.6\ \mathrm{eV\,\AA^2}$ and $E_1=37.6/(5\ \mathrm{\AA})^2=1.50$ eV; hence $E_n=1.50\,n^2$ eV $=1.50,\ 6.01,\ 13.5$ eV. All exceed $V_0=1$ eV, so all three are resonances.
 > 13. $f=\sqrt{z_0^2/z^2-1}$, $f'=-z_0^2/(z^2\sqrt{z_0^2-z^2})<0$ on $(0,z_0)$ (decreasing); $f''=z_0^2(2z_0^2-3z^2)/[z^3(z_0^2-z^2)^{3/2}]$ changes sign only at $z^2=\tfrac23z_0^2$: one inflection at $z=z_0\sqrt{2/3}=0.8165z_0$, $E=\tfrac23V_0$, $f=1/\sqrt2$.
@@ -896,7 +904,7 @@ $$\boxed{T=\frac{1}{1+\dfrac{(k^2-k_0^2)^2}{4k^2k_0^2}\sin^2(2k_0a)}=\frac{1}{1+
     (a) Express the time-dependent probability density $|\Psi(x, t)|^2$ in terms of $\psi_1, \psi_2$ and the Bohr angular frequency $\omega_{21} = (E_2 - E_1)/\hbar$.
     (b) Derive the expectation value $\langle x\rangle(t)$ and show that the particle oscillates back and forth across the well. For the GaAs quantum well of §6, calculate the oscillation period $\tau$.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. **(a)** $z_0 = \pi \approx 3.1416$. The formula gives $N = \lfloor \pi / (\pi/2) \rfloor + 1 = \lfloor 2.0 \rfloor + 1 = 3$ bound states if $z_0 > \pi$, but at $z_0 = \pi$ exactly, the circle intersects the boundary of the second even branch where $E = 0$. For strictly bound states ($E < 0$), there are **2 bound states**: $n=1$ (Even) and $n=2$ (Odd).
 >    **(b)** We solve $z\tan z = \sqrt{\pi^2 - z^2}$ on $(0, \pi/2)$. Testing values: at $z = 1.18$, $1.18\tan(1.18) = 2.879$, $\sqrt{\pi^2 - 1.18^2} = 2.911$. Bisection converges to $\boxed{z_1 = 1.1843}$.
 >    **(c)** The energy ratio is $\frac{E_1+V_0}{V_0} = \left(\frac{z_1}{z_0}\right)^2 = \left(\frac{1.1843}{\pi}\right)^2 = 0.1421$. Thus $\boxed{E_1 / V_0 = -0.8579}$ (the ground state lies $85.79\%$ below the continuum).

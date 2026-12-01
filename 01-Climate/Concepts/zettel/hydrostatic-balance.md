@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Hydrostatic Balance
 
-The vertical mechanical equilibrium in a fluid column where the downward gravitational weight of a slab of air is balanced precisely by the net upward pressure gradient force.
+> [!result] Source note
+> The vertical mechanical equilibrium in a fluid column where the downward gravitational weight of a slab of air is balanced precisely by the net upward pressure gradient force.
 
 $$\frac{dp}{dz} = -\rho g$$
 

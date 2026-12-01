@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Continuous Random Variable
 
-A real-valued random variable whose cumulative distribution function is absolutely continuous everywhere, or equivalently, one whose probability over any measurable subset is given by the integral of a non-negative function.
+> [!result] Source note
+> A real-valued random variable whose cumulative distribution function is absolutely continuous everywhere, or equivalently, one whose probability over any measurable subset is given by the integral of a non-negative function.
 
 $$P[X \in B] = \int_B f(x) dx$$
 

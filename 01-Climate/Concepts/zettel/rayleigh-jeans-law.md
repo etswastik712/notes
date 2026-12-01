@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Rayleigh-Jeans Law
 
-A classical approximation of blackbody spectral radiance valid at long wavelengths and high temperatures, scaling inversely with the fourth power of wavelength.
+> [!result] Source note
+> A classical approximation of blackbody spectral radiance valid at long wavelengths and high temperatures, scaling inversely with the fourth power of wavelength.
 
 $$B_\lambda(T) \approx \frac{2 c k T}{\lambda^4}$$
 

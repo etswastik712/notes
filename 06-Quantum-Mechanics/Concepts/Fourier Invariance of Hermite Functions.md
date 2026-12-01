@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, extra/beyond, src/own-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught (the $n=0$ case):** Fourier transform of a Gaussian is a Gaussian ([[PH2113_wavefunctions_potentials_schrodinger_Tutorial.pdf#page=3|Tutorial Note P5–P6]]). · 🔵 **extra · beyond:** all $n$.
 
+> [!definition] Definition
+> $\tilde\psi_n(p)=(-i)^n(m\hbar\omega)^{-1/4}u_n\big(p/\sqrt{m\hbar\omega}\big)$ where $\psi_n(x)=(m\omega/\hbar)^{1/4}u_n(\xi)$: the Fourier transform has eigenvalues $(-i)^n\in\{1,-i,-1,i\}$ on the Hermite functions.
+
 > [!intuition] In one picture
 > Position and momentum play the same role in $\hat H$, so the oscillator looks the same in both pictures, up to a phase.
-
-> [!key] Definition
-> $\tilde\psi_n(p)=(-i)^n(m\hbar\omega)^{-1/4}u_n\big(p/\sqrt{m\hbar\omega}\big)$ where $\psi_n(x)=(m\omega/\hbar)^{1/4}u_n(\xi)$: the Fourier transform has eigenvalues $(-i)^n\in\{1,-i,-1,i\}$ on the Hermite functions.
 
 ## Proof by ladders
 In momentum space $\hat x=i\hbar\,\mathrm d/\mathrm dp$: $\hat a=\frac i{\sqrt2}(\eta+\partial_\eta)$ and $\hat a^\dagger=\frac{-i}{\sqrt2}(\eta-\partial_\eta)$, the position-space forms times $i$ and $-i$. The ground state ($\hat a\tilde\psi_0=0$) is $e^{-\eta^2/2}$; each $\hat a^\dagger$ contributes a factor $-i$.

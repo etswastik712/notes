@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Two-Dimensional Schrödinger Equation in Polar Coordinates
 
-The stationary Schrödinger equation expressed in planar polar coordinates (r, θ) for a particle of mass m in an arbitrary potential V(r, θ). It rewrites the kinetic energy operator via the 2D Laplacian transformed through the chain rule.
+> [!result] Source note
+> The stationary Schrödinger equation expressed in planar polar coordinates (r, θ) for a particle of mass m in an arbitrary potential V(r, θ). It rewrites the kinetic energy operator via the 2D Laplacian transformed through the chain rule.
 
 $$-\frac{\hbar^2}{2m} \left( \frac{\partial^2 \psi}{\partial r^2} + \frac{1}{r}\frac{\partial\psi}{\partial r} + \frac{1}{r^2}\frac{\partial^2 \psi}{\partial \theta^2} \right) + V(r, \theta)\psi = E\psi$$
 

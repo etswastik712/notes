@@ -14,12 +14,12 @@ tags: [subject/climate, type/concept, taught, extra/beyond, src/argha, status/dr
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** $f_i$ and $\Lambda=\Lambda_P/(1-\sum f_i)$ (Argha L4) · 🔵 **extra:** geometric-series reading, IPCC conversion
 
-> [!intuition] In one picture
-> A microphone next to its loudspeaker: part of the output is fed back to the input. If the fed-back fraction $f$ is below 1 the sound is just louder by $1/(1-f)$; at $f\ge1$ it howls.
-
-> [!key] Definition
+> [!definition] Definition
 > If an auxiliary variable $y_i$ (water vapour, albedo, cloud, …) depends on global temperature, its **feedback factor** is $f_i=\dfrac{\partial T}{\partial y_i}\dfrac{\mathrm dy_i}{\mathrm dT}$ (dimensionless). Factors add, and the total sensitivity is
 > $$\Lambda=\frac{\Lambda_P}{1-\sum_if_i}.$$
+
+> [!intuition] In one picture
+> A microphone next to its loudspeaker: part of the output is fed back to the input. If the fed-back fraction $f$ is below 1 the sound is just louder by $1/(1-f)$; at $f\ge1$ it howls.
 
 $f_i>0$ amplifies, $f_i<0$ damps, $f\ge1$ is runaway in the linear model. Interpretation as an **iteration**: warming $\Delta T_0=\Lambda_PF$ changes $y_i$, which adds $f\Delta T_0$, which changes $y_i$ again … so $\Delta T=\Lambda_PF(1+f+f^2+\cdots)=\Lambda_PF/(1-f)$ for $|f|<1$.
 

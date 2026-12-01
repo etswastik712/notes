@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Permutation
 
-A permutation of a non-empty set is a bijective function from the set to itself, representing a rearrangement of its elements.
+> [!result] Source note
+> A permutation of a non-empty set is a bijective function from the set to itself, representing a rearrangement of its elements.
 
 $$f : X \to X$$
 

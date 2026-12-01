@@ -28,6 +28,12 @@ tags: [subject/nuclear-particle, type/chapter, extra/book, extra/beyond, src/boo
 > - Use colour and charges to estimate the hadronic annihilation ratio.
 > - Extract a Bjorken variable from kinematic invariants and interpret scaling violations.
 
+> [!definition] Definition · Parton distribution and Bjorken variable
+> A PDF describes the longitudinal fraction carried by a specified parton at a specified factorisation scale. The lepton kinematics define $x_B=Q^2/(2P\cdot q)$ independently of a PDF fit.
+
+> [!model] Model · Resolved, nearly collinear partons
+> Use a hard scale large compared with hadronic scales, and treat masses and transverse momenta as small where the leading parton approximation is invoked.
+
 ## Annihilation counts available charges
 
 <span class="scope-extra-book">extra · book</span> *Griffiths ch. 8; Peskin–Schroeder ch. 17*
@@ -99,19 +105,36 @@ Quark and gluon jets are objects reconstructed from many hadrons. An observable 
 
 <span class="scope-extra-book">extra · book</span> *Leading collinear evolution in a flavour non-singlet channel*
 
-Suppose a parent quark carries fraction $y$ of the proton's longitudinal momentum. After it emits a gluon the daughter quark retains fraction $z$ of the parent's momentum. The fraction seen by the next probe is $x=yz$. If $q(y)dy$ counts parent quarks in a small interval and $P(z)dz$ is the real splitting weight, the gain at $x$ contains
-$$
-\int_0^1dy\,q(y)\int_0^1dz\,P(z)\delta(x-yz)
-=\int_x^1\frac{dy}{y}q(y)P(x/y).
-$$
-The $1/y$ converts a daughter interval into a proton fraction interval. The lower bound arises because a parent with $y<x$ cannot supply a daughter at $x$. A nearly collinear emission has measure $dk_\perp^2/k_\perp^2$. Extending the resolution from $Q^2$ to $Q^2+dQ^2$ adds a logarithmic slice $d\ln Q^2$. This explains why the convolution gives a derivative with respect to $\ln Q^2$, multiplied by $\alpha_s/(2\pi)$ at leading order.
-
-Real emissions alone overcount. Track a valence difference $q_v=q-\bar q$ so gluon production of pairs cannot change the total count. One possible notation for the full lowest-order non-singlet kernel is $P(z)=C_F[(1+z^2)/(1-z)]_+$, with the plus applied to the *whole* fraction. Its definition is $\int P f=C_F\int (1+z^2)[f(z)-f(1)]/(1-z)\,dz$. The subtraction is the unresolved and virtual contribution. Integrate the evolution equation over all $x$. Interchanging the integrals and putting $x=yz$ leaves $(\int q_v dy)(\int P dz)=0$. Thus the number sum rule is preserved. Repeat with weight $x$. Now $\int zP(z)dz=-C_F\int(1+z^2)dz=-4C_F/3$. The quark can lose momentum as the resolution rises. Gluons carry the complementary momentum in the full coupled system.
+> [!proposition] Proposition · Valence number in leading parton evolution
+> With the leading non-singlet splitting kernel and its virtual subtraction, changes in resolution preserve the integrated valence number while redistributing momentum.
 
 > [!intuition] Which part needs data?
 > A splitting law says how an existing distribution changes when the probe resolves more radiation. It still needs the distribution at one starting scale. A histogram of hadrons from a single collision cannot supply a proton PDF by identifying each hadron with a parent parton.
 
-The leading splitting numerator is the spin-summed QCD emission kernel used in [[QF14 Radiative and Collider Calculations]]. An all-orders factorisation proof and a global PDF fit are outside this derivation.
+> [!derivation]+ Derivation · Valence number in leading parton evolution
+>
+> **1. Transform daughter and parent momentum fractions.**
+>
+> Suppose a parent quark carries fraction $y$ of the proton's longitudinal momentum. After it emits a gluon the daughter quark retains fraction $z$ of the parent's momentum. The fraction seen by the next probe is $x=yz$. If $q(y)dy$ counts parent quarks in a small interval and $P(z)dz$ is the real splitting weight, the gain at $x$ contains
+> $$
+> \int_0^1dy\,q(y)\int_0^1dz\,P(z)\delta(x-yz)
+> =\int_x^1\frac{dy}{y}q(y)P(x/y).
+> $$
+>
+> **2. Relate the convolution to a resolution change.**
+>
+> The $1/y$ converts a daughter interval into a proton fraction interval. The lower bound arises because a parent with $y<x$ cannot supply a daughter at $x$. A nearly collinear emission has measure $dk_\perp^2/k_\perp^2$. Extending the resolution from $Q^2$ to $Q^2+dQ^2$ adds a logarithmic slice $d\ln Q^2$. This explains why the convolution gives a derivative with respect to $\ln Q^2$, multiplied by $\alpha_s/(2\pi)$ at leading order.
+>
+> **3. Include the virtual term and integrate the kernel.**
+>
+> Real emissions alone overcount. Track a valence difference $q_v=q-\bar q$ so gluon production of pairs cannot change the total count. One possible notation for the full lowest-order non-singlet kernel is $P(z)=C_F[(1+z^2)/(1-z)]_+$, with the plus applied to the *whole* fraction. Its definition is $\int P f=C_F\int (1+z^2)[f(z)-f(1)]/(1-z)\,dz$. The subtraction is the unresolved and virtual contribution. Integrate the evolution equation over all $x$. Interchanging the integrals and putting $x=yz$ leaves $(\int q_v dy)(\int P dz)=0$. Thus the number sum rule is preserved.
+>
+> **4. Test the momentum moment separately.**
+>
+> Repeat with weight $x$. Now $\int zP(z)dz=-C_F\int(1+z^2)dz=-4C_F/3$. The quark can lose momentum as the resolution rises. Gluons carry the complementary momentum in the full coupled system.
+
+> [!derivation] Derivation
+> The leading splitting numerator is the spin-summed QCD emission kernel used in [[QF14 Radiative and Collider Calculations]]. An all-orders factorisation proof and a global PDF fit are outside this derivation.
 
 ## Connect parton fractions to a measured hadron-collider final state
 
@@ -154,7 +177,7 @@ flowchart LR
 1. What is the valence number sum rule for proton $u$ quarks?
 2. Why use infrared-safe jet definitions?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $\int_0^1(u-\bar u)dx=2$.
 > 2. Unresolved soft emission or collinear splitting should leave the observable continuously unchanged.
 
@@ -164,7 +187,7 @@ flowchart LR
 
 A table lists two events with $Q^2=4\,\mathrm{GeV^2}$. The first has $x_B=1$, the second $x_B=0.2$. With nucleon mass near $0.94$ GeV, find the permitted invariant masses and decide which event could be elastic.
 
-> [!derivation]- Worked solution
+> [!solution]- Worked solution
 > 1. Use $W^2=M^2+Q^2(1/x_B-1)$. The first event gives $W=M$. It can correspond to elastic scattering on the stated target, subject to detector smearing and selection.
 > 2. The second has $1/x_B-1=4$, so $W^2=0.94^2+16\simeq16.88\,\mathrm{GeV^2}$ and $W\simeq4.11$ GeV. Multiple hadrons can share the final energy. An elastic form-factor prediction alone is incomplete in this kinematic region.
 > 3. Both points have the same nominal spacelike resolution $Q^2$. The difference comes from energy transfer and available hadronic invariant mass. Classify the regime using both variables instead of treating every high-$Q^2$ event as deep inelastic.

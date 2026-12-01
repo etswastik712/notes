@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Vertical Pressure Gradient
 
-The steep decrease of atmospheric pressure with increasing altitude, which exceeds typical horizontal synoptic pressure gradients by four to five orders of magnitude.
+> [!result] Source note
+> The steep decrease of atmospheric pressure with increasing altitude, which exceeds typical horizontal synoptic pressure gradients by four to five orders of magnitude.
 
 ## Links
 - used-in:: [[zettel/hydrostatic-balance]] — The extreme vertical gradient of ~125 hPa/km is balanced almost entirely by gravity, validating hydrostatic balance

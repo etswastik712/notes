@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Angular Wavefunction Representations in Circular Wells
 
-The selection between complex exponential basis states and standing trigonometric wave superpositions for the degenerate +/- l energy levels in a circularly symmetric potential. Complex exponentials yield circularly symmetric ring probability densities with definite angular momentum, whereas trigonometric linear combinations break angular rotational invariance into 2l spatial lobes.
+> [!result] Source note
+> The selection between complex exponential basis states and standing trigonometric wave superpositions for the degenerate +/- l energy levels in a circularly symmetric potential. Complex exponentials yield circularly symmetric ring probability densities with definite angular momentum, whereas trigonometric linear combinations break angular rotational invariance into 2l spatial lobes.
 
 $$|e^{il\theta}|^2 = 1$$
 

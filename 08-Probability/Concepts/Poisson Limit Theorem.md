@@ -15,11 +15,11 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[ilovepdf_merged-1.pdf#page=21|class notes 27 Aug, 'derived in class']].
 
+> [!theorem] Theorem · Poisson Limit Theorem
+> For fixed $c>0$ and $k$: $\binom nk(\tfrac cn)^k(1-\tfrac cn)^{n-k}\to e^{-c}\frac{c^k}k!$ as $n\to\infty$.
+
 > [!intuition] In one picture
 > Many tiny chances add up to a Poisson count.
-
-> [!key] Definition
-> For fixed $c>0$ and $k$: $\binom nk(\tfrac cn)^k(1-\tfrac cn)^{n-k}\to e^{-c}\frac{c^k}k!$ as $n\to\infty$.
 
 ## Proof
 $\frac{c^k}{k!}\cdot\frac{n(n-1)\cdots(n-k+1)}{n^k}\cdot(1-\tfrac cn)^n\cdot(1-\tfrac cn)^{-k}\to\frac{c^k}{k!}\cdot1\cdot e^{-c}\cdot1$. Via MGFs: $(1+\tfrac cn(e^t-1))^n\to e^{c(e^t-1)}$.

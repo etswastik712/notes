@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Bertrand's Box Marble Paradox
 
-A conditional probability problem where a bag contains one marble (equally likely blue or green), a green marble is added, and a randomly drawn marble is green; Bayes' rule determines the posterior probability that the remaining marble is green.
+> [!result] Source note
+> A conditional probability problem where a bag contains one marble (equally likely blue or green), a green marble is added, and a randomly drawn marble is green; Bayes' rule determines the posterior probability that the remaining marble is green.
 
 ## Links
 - example-of:: [[zettel/bayes-rule-for-a-finite-partition]] — Conditioning on drawing a green marble updates the prior equal likelihood of the initial marble's colour via Bayes' rule

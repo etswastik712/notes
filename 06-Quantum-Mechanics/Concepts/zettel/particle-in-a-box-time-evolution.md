@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Particle in a Box Time Evolution
 
-The temporal progression of an energy eigenstate inside the box, governed by the multiplication of the spatial mode by a stationary phase factor e^{-i E_n t / \hbar}. Because the time dependence is purely a phase factor, the state remains stationary with a static spatial probability distribution.
+> [!result] Source note
+> The temporal progression of an energy eigenstate inside the box, governed by the multiplication of the spatial mode by a stationary phase factor e^{-i E_n t / \hbar}. Because the time dependence is purely a phase factor, the state remains stationary with a static spatial probability distribution.
 
 $$\Psi(x, t) = \psi(x) e^{-i E_n t / \hbar} = A_n \sin\left(\frac{n\pi x}{a}\right) e^{-i E_n t / \hbar}$$
 

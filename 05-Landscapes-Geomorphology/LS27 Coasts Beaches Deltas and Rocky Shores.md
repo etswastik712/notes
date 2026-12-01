@@ -48,7 +48,7 @@ flowchart LR
 ### 1.1 The longshore energy flux
 Waves that break at an angle $\alpha_b$ to the shoreline rush up the beach face as swash along their direction of travel and run back down the fall line as backwash, so each grain follows a zig-zag and the sand is passed along the beach "one little hop at a time", with the breaking-wave-driven longshore current moving sediment suspended by the turbulence ([[LS26 Sea Level and Ocean Waves]] §3). Its rate, the **longshore (littoral) drift**, is the most studied sediment flux on coasts.
 
-> [!derivation] 🔵 Extra · beyond (checked): rederiving the CERC formula
+> [!derivation] Derivation · 🔵 Extra · beyond (checked): rederiving the CERC formula
 > The component of wave power directed *along* the shore at the breaker line, the **longshore energy flux**, is
 >
 > $$P_\ell=(E\,C_g)_b\sin\alpha_b\cos\alpha_b,\qquad E=\frac{\rho gH_b^2}8,\ \ C_g=\sqrt{gh_b},\ \ h_b=\frac{H_b}{\gamma}\ (\gamma=0.78),$$
@@ -73,7 +73,8 @@ Three properties follow from $Q\propto H_b^{5/2}\sin2\alpha_b$ (figure A):
 Direct measurement is very hard. Short-term tracer experiments inject dyed sand along a line across the surf zone and measure how far it moves downdrift in a fixed time: the volume flux is the mean speed times the surf-zone width $L$ times the thickness $d$ of the moving layer (Komar and Inman 1970). Long-term values come from the *accretion behind jetties and groins*, from the shoreline change, or from cosmogenic nuclides in the littoral sand (Perg et al. 2003, Santa Cruz).
 
 ## 2. The littoral cell budget
-A **littoral cell** is a self-contained length of coast within which the sources and sinks of sand are included: its upcoast end is a line across which no sand is transported (a headland), its downcoast end commonly a **submarine canyon** that intercepts the drift and carries sand to the deep sea. Balance the volume of *sand* (grains larger than a cutoff of $\sim0.2$ mm, below which grains are lost to the shelf in suspension); conservation of sand in a coastal segment $dx$ with beach cross-section $A$ gives
+> [!definition] Definition
+> A **littoral cell** is a self-contained length of coast within which the sources and sinks of sand are included: its upcoast end is a line across which no sand is transported (a headland), its downcoast end commonly a **submarine canyon** that intercepts the drift and carries sand to the deep sea. Balance the volume of *sand* (grains larger than a cutoff of $\sim0.2$ mm, below which grains are lost to the shelf in suspension); conservation of sand in a coastal segment $dx$ with beach cross-section $A$ gives
 
 $$\frac{\partial A}{\partial t}=-\frac{\partial Q_{litt}}{\partial x}+\underbrace{\dot e_{cliff}f_{cliff}H_{cliff}}_{\text{cliff retreat supplies sand}}+\underbrace{\frac{Q_{river}}{\rho_{litt}}\,\delta(x-x_r)}_{\text{river mouth}}-q_{shelf}-q_{dunes},$$
 
@@ -87,7 +88,7 @@ a **linear rise** of the drift down-coast, with a **step** of size $Q_r$ at each
 ### 3.1 Shoreline evolution as a diffusion equation
 On a scale of kilometres to tens of kilometres, sandy coasts are punctuated by capes and spits (the Carolina capes, of which Cape Hatteras is one, are spaced at about 150 km intervals; A&A p.513, "one of the largest-scale examples of self-organization in geomorphology"). Ashton, Murray and Arnoult (2001) showed that they arise from the angle dependence of the flux. Let the shoreline be $y(x,t)$ (offshore distance), its local angle to the mean trend $\theta=\partial_xy$, the deep-water wave angle (to the mean trend) $\alpha_0$, and the flux $Q=Q_0\sin2(\alpha_0-\theta)$.
 
-> [!derivation] 🔵 Extra · beyond (checked): a diffusion that changes sign at $45^\circ$
+> [!derivation] Derivation · 🔵 Extra · beyond (checked): a diffusion that changes sign at $45^\circ$
 > Conservation of sand over the active profile of height $D$ (from the dune crest to the closure depth, $\sim10$ m): $D\,\partial_ty=-\partial_xQ$. For small $\theta$, $Q\approx Q_0\sin2\alpha_0-2Q_0\cos2\alpha_0\,\theta$, so
 >
 > $$\boxed{\frac{\partial y}{\partial t}=\kappa\frac{\partial^2y}{\partial x^2},\qquad\kappa=\frac{2Q_0\cos2\alpha_0}{D}}.$$
@@ -110,7 +111,7 @@ $$r=r_0\,e^{\theta\cot\alpha},$$
 
 where the ray from the bay's centre (near the headland where the waves diffract) makes a **constant angle $\alpha$** with the shoreline (A&A p.523, Fig. 16.24; fitting $r_0$ and $\alpha$ with a rotation gives "remarkably good fits"). 
 
-> [!derivation] 🔵 Extra · beyond (checked): why a spiral is the equilibrium shape
+> [!derivation] Derivation · 🔵 Extra · beyond (checked): why a spiral is the equilibrium shape
 > At steady state the cross-sectional area of the beach is constant, $\partial A/\partial t=0$, and with no sources $dQ_{litt}/dx=0$: the **drift is the same at every point**. From $Q\propto H_b^{5/2}\sin2\alpha_b$, that requires the breaker height and the breaker-to-shore angle to be constant (or to compensate each other) along the bay. Waves diffracted around the headland have crests that are arcs about it, so the *rays* are radial; if the shoreline meets every radial ray at the same angle $\alpha$, the breaker angle is the same everywhere ($90^\circ-\alpha$). A curve that cuts all rays from a point at a constant angle satisfies $dr/(r\,d\theta)=\cot\alpha$, i.e. $r=r_0e^{\theta\cot\alpha}$, the logarithmic spiral. I verified the property numerically: the angle between ray and tangent is $70.000^\circ$ everywhere for $\alpha=70^\circ$, and the radius grows by a factor $e^{2\pi\cot70^\circ}=9.8$ per full turn. **Read in reverse, the shape of a bay records the dominant wave direction**: the asymmetry of a pocket beach points to the upcoast and downcoast sides (A&A: "can easily be read for the dominant wave direction").
 
 ![[fig_ls27_littoral.png]]
@@ -125,7 +126,7 @@ G. K. Gilbert (1890) described the basic architecture in the Bonneville basin: a
 ### 5.2 Shape of the delta front: a translating exponential
 Once on the subaqueous front, sediment is redistributed by slumping and by granular creep under waves. Kenyon and Turcotte (1985) treat it as slope-driven transport, as for hillslopes:
 
-> [!derivation] 🟡 Extra · book + 🔵 verified: the front is $z=z_0e^{-u_0x/K}$
+> [!derivation] Derivation · 🟡 Extra · book + 🔵 verified: the front is $z=z_0e^{-u_0x/K}$
 > Let the delta front advance seaward at speed $u_0$ and transport be diffusive, $\partial_tz=K\partial_x^2z$. In the frame moving with the front, $x'=x-u_0t$, a steady shape satisfies $-u_0\,dz/dx'=K\,d^2z/dx'^2$, with decaying solution
 >
 > $$z=z_0\exp\Big(-\frac{u_0x'}{K}\Big),\qquad\text{length scale }\ \ell=\frac K{u_0}.$$
@@ -187,7 +188,7 @@ Over the Quaternary every continental shelf has been repeatedly swept by coastal
 > 10. A cliff base is in 3 m of water at low tide and 5 m at high tide: the ratio of the energy of the largest unbroken waves.
 > 11. Cusp spacing from $\lambda=gT^2\sin\beta/\pi$ for $T=10$ s and a $6^\circ$ beach.
 
-> [!example]- Answers
+> [!solution]- Answers
 > 1. $P_\ell=0.0707\,\rho g^{3/2}H_b^{5/2}\sin16^\circ=0.0707\times1025\times30.72\times2.756\times0.2756=1693$ W/m; $Q=0.39\times1693/[(1625)(9.81)(0.6)]=0.069$ m³/s $=2.2$ Mm³/yr.
 > 2. $2^{5/2}=5.66$; $\sin90^\circ/\sin40^\circ=1/0.643=1.56$.
 > 3. $45^\circ$ ($\sin2\alpha=1$). At larger angles the component of wave power along the shore falls because the waves arrive more nearly parallel to the shore: $\sin\alpha\cos\alpha$ decreases.

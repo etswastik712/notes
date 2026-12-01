@@ -73,7 +73,7 @@ flowchart LR
 ![[fig_ch08_rings.png]]
 *Figure CH8.1. Borazine and its relatives. A: Hückel π levels for six π electrons: benzene (left) has the pattern $2,1,1,-1,-1,-2$ (units $|\beta|$) with a HOMO–LUMO gap of $2.00|\beta|$; borazine (right; parameters $h_{\mathrm B}=-1$, $h_{\mathrm N}=1.5$, $k=0.8$, illustrative) has the same degeneracy pattern but a **larger gap, $2.97|\beta|$**, the reason borazine is colourless. B: the π charge distribution of borazine: 0.23 on each B and 1.77 on each N (benzene: 1.00 on every C), and a π bond order of 0.44 against 0.67: the density is concentrated on the nitrogens. C: the route from the $\mathrm{(NPCl_2)_3}$ ring to polyphosphazenes (§5).*
 
-> [!derivation] How delocalised is borazine? Two estimates (🔵)
+> [!derivation] Derivation · How delocalised is borazine? Two estimates (🔵)
 > **Bond order from length.** Pauling's relation $d(n)=d(1)-c\log_{10}n$ with the slide's $d(1)=1.51$ Å, $d(2)=1.31$ Å gives $c=(1.51-1.31)/\log_{10}2=0.664$ Å and for the observed $1.436$ Å: $n=10^{(1.51-1.436)/0.664}=\mathbf{1.29}$; with Pauling's usual $c=0.60$ the order is 1.33, the linear interpolation gives 1.37. **The B–N bond order is about 1.3: one σ bond plus roughly a third of a π bond.** (If the six π electrons were shared equally over six bonds each would carry $\tfrac13$ of a π bond, i.e. exactly 1.33.)
 > **Hückel.** The ring has $\mathrm{B}$ with a lower electron-attracting parameter than $\mathrm{N}$ (the higher-energy B $2p_z$ orbital is empty-like, the N $2p_z$ filled): the six π electrons occupy the three lowest MOs, which are **mostly nitrogen in character**: $q_{\mathrm B}=0.23$, $q_{\mathrm N}=1.77$ electrons; each B–N π bond order is only 0.44 (benzene 0.67). *Same electron count, same shape, but the electrons sit on N*: a polar, **partially localised** π system with a large HOMO–LUMO gap. Hence **borazine "has the same colligative properties as benzene"** (similar b.p., m.p., density) **yet is chemically very different** (slide 112): *"the electron density along the B–N bond is not distributed evenly, due to the difference in electronegativities... the molecular orbitals are lumpy"*, which **makes borazine prone to addition reactions**.
 
@@ -146,7 +146,7 @@ Heating $(\mathrm{NPCl_2})_3$ at **210–250 °C** causes **ring-opening polymer
 9. **Phosphazene reactivity.** Write the products of $\mathrm{P_3N_3Cl_6}$ with excess NaF/MeCN, with excess $\mathrm{CF_3CH_2ONa}$, and the polymer formed by heating at 230 °C.
 10. **Polymer substitution.** Compute the mass of $[\mathrm{N{=}P(OCH_2CF_3)_2}]_n$ obtainable from 1 kg of $[\mathrm{NPCl_2}]_n$.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. B (3) + N (5) = 8 = C + C; $3\times8+6=30$ valence electrons vs $6\times4+6=30$. Similar: planar hexagon, 6 π electrons, similar b.p./m.p./density. Different: polar π (B 0.23 / N 1.77), larger HOMO–LUMO gap (colourless), adds HCl/Br$_2$, weaker π bond order (0.44 vs 0.67).
 > 2. $n=10^{(1.51-1.436)/0.664}=1.29$ (≈1.3, one σ plus ~⅓ π).
 > 3. $\mathrm{B_3N_3H_6+3HCl\to B_3N_3H_9Cl_3}$ (Cl on B$^{\delta+}$, H on N$^{\delta-}$). Benzene's non-polar π system does not polarise HCl; the π cloud is neither nucleophilic nor electrophilic enough, and the aromatic stabilisation is lost on addition.

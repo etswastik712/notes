@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, extra/beyond, src/own-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught (the content):** expansion $\Psi=\sum c_n\psi_n$ with $\sum|c_n|^2=1$ ([[PH2113_states_operators_notes.pdf#page=2|SO §2.1]]). · 🔵 **extra · beyond:** the operator statement and its uses.
 
+> [!definition] Definition
+> $\displaystyle\sum_n|n\rangle\langle n|=\hat 1$ (discrete), $\displaystyle\int|x\rangle\langle x|\,\mathrm dx=\hat 1$ (continuous). Hence $|\psi\rangle=\sum_nc_n|n\rangle$, $c_n=\langle n|\psi\rangle$, and $\sum|c_n|^2=\langle\psi|\psi\rangle$ (Parseval).
+
 > [!intuition] In one picture
 > The rungs of the ladder together span the whole space: nothing is missing, so you may insert "a sum over all rungs" anywhere.
-
-> [!key] Definition
-> $\displaystyle\sum_n|n\rangle\langle n|=\hat 1$ (discrete), $\displaystyle\int|x\rangle\langle x|\,\mathrm dx=\hat 1$ (continuous). Hence $|\psi\rangle=\sum_nc_n|n\rangle$, $c_n=\langle n|\psi\rangle$, and $\sum|c_n|^2=\langle\psi|\psi\rangle$ (Parseval).
 
 ## Uses
 - **Expansion and probabilities:** $c_n=\langle n|\psi\rangle$, $P(n)=|c_n|^2$.

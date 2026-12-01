@@ -61,19 +61,19 @@ $$\langle x\rangle=0,\qquad\langle x^2\rangle=\sum_i\langle\xi_i^2\rangle+\sum_{
 > [!intuition] A pile flattens because more material flows out than in
 > A slope gives the local flux. The difference between the outgoing and incoming fluxes gives the local rate of accumulation, which is why the diffusion equation uses the curvature.
 ### 2.1 From the walk (the master equation)
-> [!derivation] 🔵 Extra · beyond: the limit $\ell,\tau\to0$
-> Let $P(x,t)$ be the probability of being at $x$ at time $t$. Half of the walkers at $x\mp\ell$ step to $x$:
+> [!derivation] Derivation · 🔵 Extra · beyond: the limit $\ell,\tau\to0$
+> **1.** Let $P(x,t)$ be the probability of being at $x$ at time $t$. Half of the walkers at $x\mp\ell$ step to $x$:
 >
 > $$P(x,t+\tau)=\tfrac12P(x-\ell,t)+\tfrac12P(x+\ell,t).$$
 >
-> Taylor expand both sides, $P(x,t+\tau)=P+\tau\,\partial_tP+\dots$ and $P(x\pm\ell,t)=P\pm\ell\,\partial_xP+\tfrac12\ell^2\partial_x^2P+\dots$; the odd terms cancel, so $\tau\,\partial_tP=\tfrac12\ell^2\partial_x^2P$, i.e.
+> **2.** Taylor expand both sides, $P(x,t+\tau)=P+\tau\,\partial_tP+\dots$ and $P(x\pm\ell,t)=P\pm\ell\,\partial_xP+\tfrac12\ell^2\partial_x^2P+\dots$; the odd terms cancel, so $\tau\,\partial_tP=\tfrac12\ell^2\partial_x^2P$, i.e.
 >
 > $$\boxed{\frac{\partial P}{\partial t}=D\,\frac{\partial^2P}{\partial x^2}},\qquad D=\frac{\ell^2}{2\tau}\ \ \text{held fixed as }\ell,\tau\to0.$$
 >
-> A walker with a **bias** (probabilities $p\ne\frac12$) gains a drift term $-v\,\partial_xP$ with $v=(2p-1)\ell/\tau$: the **advection–diffusion equation** of §6.
+> **3.** A walker with a **bias** (probabilities $p\ne\frac12$) gains a drift term $-v\,\partial_xP$ with $v=(2p-1)\ell/\tau$: the **advection–diffusion equation** of §6.
 
 ### 2.2 From conservation and a flux–gradient law
-> [!derivation] 🟡 Extra · book (the Landscapes version is LS12 §"Hillslope diffusion"): conservation + linear flux
+> [!derivation] Derivation · 🟡 Extra · book (the Landscapes version is LS12 §"Hillslope diffusion"): conservation + linear flux
 > *Conservation* of a quantity of density $u$ (heat, mass, soil, probability) with flux $J$: $\partial_tu=-\nabla\cdot J$. *Constitutive laws*: the flux runs **down the gradient** at a rate proportional to it:
 >
 > - **Fick's law**: $J=-D\nabla c$ (molecules; $D$ in m²/s, salt in water $1.6\times10^{-9}$, gases in air $\sim2\times10^{-5}$);
@@ -98,12 +98,16 @@ A step (boundary held at a new value at $t=0$) gives $u=u_0\,\operatorname{erfc}
 Try $u=e^{ikx}f(t)$: $\dot f=-Dk^2f$. Features of wavenumber $k$ (wavelength $2\pi/k$) decay with rate $Dk^2$ and time constant $\tau_k=1/Dk^2$: **diffusion kills short wavelengths fastest** (it is a low-pass filter, [[Fourier Transform]]). A 40 m wavelength ripple on a hillslope with $\kappa_h=0.005$ m²/yr ($=5$ m²/kyr) has $\tau=1/(0.005\times0.157^2)=8.1$ kyr; one of 400 m, 100 times longer. That is why sharp scarps round off first and broad hills linger.
 
 ### 3.4 A periodic boundary: the skin depth
-> [!derivation] 🔵 Extra · beyond (finite-difference checked): thermal waves in the ground
-> Let the surface temperature oscillate, $T(0,t)=T_0\cos\omega t$. Seek $T=\operatorname{Re}[T_0e^{i\omega t-qz}]$: substituting gives $i\omega=\kappa q^2$, $q=(1+i)/\delta$ with
+> [!derivation] Derivation · 🔵 Extra · beyond (finite-difference checked): thermal waves in the ground
+> **1.** Let the surface temperature oscillate, $T(0,t)=T_0\cos\omega t$. Seek $T=\operatorname{Re}[T_0e^{i\omega t-qz}]$: substituting gives $i\omega=\kappa q^2$, $q=(1+i)/\delta$ with
 >
 > $$\boxed{\delta=\sqrt{\frac{2\kappa}\omega}},\qquad T(z,t)=T_0\,e^{-z/\delta}\cos\!\Big(\omega t-\frac z\delta\Big):$$
 >
-> the wave decays exponentially with depth and lags by one radian per $\delta$. For rock with $\kappa=10^{-6}$ m²/s $=31.6$ m²/yr: **diurnal 0.17 m, annual 3.2 m, 41-kyr glacial cycle 640 m, 100-kyr cycle 1.0 km**. At twice $\delta$ the amplitude is $e^{-2}=0.135$ of the surface; at 5 m depth, 20.7 % of the annual amplitude (finite-difference run agrees to four digits). *Consequences:* the temperature at 10 m depth is *constant through the year* (the cellar, the cave); ice-age surface temperature changes reach to $\sim1$–2 km and are measurable in boreholes (the basis of borehole palaeothermometry, [[Climate - Course Map]]); and the *higher the frequency, the shallower the penetration*, $\delta\propto\omega^{-1/2}$.
+> the wave decays exponentially with depth and lags by one radian per $\delta$.
+>
+> **2.** For rock with $\kappa=10^{-6}$ m²/s $=31.6$ m²/yr: **diurnal 0.17 m, annual 3.2 m, 41-kyr glacial cycle 640 m, 100-kyr cycle 1.0 km**.
+>
+> **3.** At twice $\delta$ the amplitude is $e^{-2}=0.135$ of the surface; at 5 m depth, 20.7 % of the annual amplitude (finite-difference run agrees to four digits). *Consequences:* the temperature at 10 m depth is *constant through the year* (the cellar, the cave); ice-age surface temperature changes reach to $\sim1$–2 km and are measurable in boreholes (the basis of borehole palaeothermometry, [[Climate - Course Map]]); and the *higher the frequency, the shallower the penetration*, $\delta\propto\omega^{-1/2}$.
 
 ## 4. How big is diffusion? A table of times
 $t=L^2/2D$ for the 1-D walk:
@@ -123,12 +127,14 @@ $t=L^2/2D$ for the 1-D walk:
 > A particle gets random momentum from its surroundings while friction damps motion. Their balance sets how fast the particle spreads at a given temperature.
 Brown saw pollen grains jitter; Einstein (1905) explained it: a heavy particle is hit by light, thermally moving molecules, so it executes a random walk, and its $D$ is related to its mobility. This is the first *measurement* of a molecular quantity from a macroscopic diffusion.
 
-> [!derivation] 🔵 Extra · beyond: $D=\mu k_BT$ from equilibrium
-> A particle in a potential $U(x)$ has drift velocity $\mu F=-\mu U'$ (mobility $\mu$, force $F$) and diffusion; the flux is $J=-Dc'+\mu Fc$. In equilibrium $J=0$ and the Boltzmann distribution holds, $c\propto e^{-U/k_BT}$, so $c'=-(U'/k_BT)c=(F/k_BT)c$. Then $0=-D(F/k_BT)c+\mu Fc$, so
+> [!derivation] Derivation · 🔵 Extra · beyond: $D=\mu k_BT$ from equilibrium
+> **1.** A particle in a potential $U(x)$ has drift velocity $\mu F=-\mu U'$ (mobility $\mu$, force $F$) and diffusion; the flux is $J=-Dc'+\mu Fc$. In equilibrium $J=0$ and the Boltzmann distribution holds, $c\propto e^{-U/k_BT}$, so $c'=-(U'/k_BT)c=(F/k_BT)c$.
 >
-> $$\boxed{D=\mu\,k_BT}\qquad(\text{Einstein}),\qquad\text{and for a sphere of radius }a:\ \ D=\frac{k_BT}{6\pi\eta a}\ \ (\text{Stokes–Einstein}).$$
+> **2.** Then $0=-D(F/k_BT)c+\mu Fc$, so
 >
-> The same friction that **damps** the motion ($\mu^{-1}$) is what **drives** the jitter (the **fluctuation–dissipation** relation): no friction, no thermal kicks, and conversely. *Numbers* (water at 20 °C, $\eta=10^{-3}$ Pa s): a 1 µm sphere has $D=2.1\times10^{-13}$ m²/s and moves by $\sqrt{2Dt}=0.66$ µm in 1 s; a 10 nm particle $D=4.3\times10^{-11}$, 9.3 µm in 1 s. Perrin used $D$ to measure Avogadro's number. For the equipartition and Boltzmann statistics behind the equilibrium step, see [[Equipartition of Energy]] and [[Maxwell-Boltzmann Distribution]].
+> $$\boxed{D=\mu\,k_BT}\qquad(\text{Einstein}),\qquad\text{and for a sphere of radius }a:\ \ D=\frac{k_BT}{6\pi\eta a}\ \ (\text{Stokes–Einstein}).$$ The same friction that **damps** the motion ($\mu^{-1}$) is what **drives** the jitter (the **fluctuation–dissipation** relation): no friction, no thermal kicks, and conversely. *Numbers* (water at 20 °C, $\eta=10^{-3}$ Pa s): a 1 µm sphere has $D=2.1\times10^{-13}$ m²/s and moves by $\sqrt{2Dt}=0.66$ µm in 1 s; a 10 nm particle $D=4.3\times10^{-11}$, 9.3 µm in 1 s. Perrin used $D$ to measure Avogadro's number.
+>
+> **3.** For the equipartition and Boltzmann statistics behind the equilibrium step, see [[Equipartition of Energy]] and [[Maxwell-Boltzmann Distribution]].
 
 ## 6. Advection and diffusion: the Péclet number
 
@@ -159,8 +165,10 @@ $$\frac{\partial\phi}{\partial t}=\frac12\frac{\partial^2}{\partial p^2}\Big[\fr
 (The small-$t$ slope is $p(1-p)/2N=1.25\times10^{-3}$ per generation: $0.0125$ at $t=10$, to 2 %.) *The time scale of drift is set by the population size*: the diffusion time is $\sim2N$ to $4N$ generations (a standard result for the mean time to fixation of a neutral allele, `[verify]`), so a population of 100 loses its neutral variation in a few hundred generations while one of $10^{6}$ takes millions. This is why **small populations lose genetic variation** ([[Genetic Drift and Inbreeding Depression]], [[EE07 Conservation Biology]]), and why *drift is stronger the smaller the population*, the exact analogue of $x\sim\sqrt{Dt}$ with $D\propto1/N$.
 
 ## 8. Diffusion raises entropy; the quantum cousin
-> [!derivation] 🔵 Extra · beyond: entropy of the spreading kernel
-> The Shannon (differential) entropy of a Gaussian of variance $\sigma^2$ is $S=\tfrac12\ln(2\pi e\sigma^2)$; with $\sigma^2=2Dt$, $S(t)=\tfrac12\ln(4\pi eDt)$, so $dS/dt=1/2t>0$. **A diffusing distribution always gains entropy, by $\ln2$ nats every time $t$ quadruples** (1.7655, 2.4587, 3.1518 nats at $t=1,4,16$ for $D=1$). The microscopic dynamics are reversible, yet the *coarse* description is not: this is the statistical meaning of the second law ([[Entropy]], [[Statistical Entropy]], [[TH04 The Second Law Carnot Engines and Entropy]]). Diffusion is the standard example of an irreversible process, and its arrow is the spreading of a probability distribution.
+> [!derivation] Derivation · 🔵 Extra · beyond: entropy of the spreading kernel
+> **1.** The Shannon (differential) entropy of a Gaussian of variance $\sigma^2$ is $S=\tfrac12\ln(2\pi e\sigma^2)$; with $\sigma^2=2Dt$, $S(t)=\tfrac12\ln(4\pi eDt)$, so $dS/dt=1/2t>0$. **A diffusing distribution always gains entropy, by $\ln2$ nats every time $t$ quadruples** (1.7655, 2.4587, 3.1518 nats at $t=1,4,16$ for $D=1$).
+>
+> **2.** The microscopic dynamics are reversible, yet the *coarse* description is not: this is the statistical meaning of the second law ([[Entropy]], [[Statistical Entropy]], [[TH04 The Second Law Carnot Engines and Entropy]]). Diffusion is the standard example of an irreversible process, and its arrow is the spreading of a probability distribution.
 
 > [!connection] The same kernel in quantum mechanics
 > The free-particle Schrödinger equation $i\hbar\partial_t\psi=-\frac{\hbar^2}{2m}\partial_x^2\psi$ is the diffusion equation with an **imaginary** diffusion constant, $D\to i\hbar/2m$. The heat kernel therefore becomes the **free propagator** $K(x,t)=\sqrt{m/2\pi i\hbar t}\,e^{imx^2/2\hbar t}$: the same Gaussian, but with a phase instead of a decay, so the wave packet *spreads* ($\sigma(t)=\sigma_0\sqrt{1+(\hbar t/2m\sigma_0^2)^2}$) without losing norm ([[Free Particle]], [[Gaussian Wave Packet]], [[QM01 From Waves to Probabilities]]). Going the other way, Euclidean ("imaginary-time") quantum mechanics *is* a diffusion, and a Wiener path integral over random walks gives the ground state of the Hamiltonian: the bridge between this chapter and the oscillator of [[QM05 The Harmonic Oscillator]].
@@ -185,7 +193,7 @@ $$\frac{\partial\phi}{\partial t}=\frac12\frac{\partial^2}{\partial p^2}\Big[\fr
 > 9. $v=2$ mm/yr, $L=5$ km, $\kappa_T=31.6$ m²/yr: $Pe$? Is the geotherm perturbed?
 > 10. The free-particle wave packet: what plays the role of $D$, and does the norm decay? Why?
 
-> [!example]- Answers
+> [!solution]- Answers
 > 1. $\langle x^2\rangle=\langle(\sum\xi_i)^2\rangle=n\ell^2$ (cross terms vanish), $=(\ell^2/\tau)t=2Dt$. $D=10^{-12}/(2\times10^{-3})=5\times10^{-10}$ m²/s; $t=L^2/2D=10^{-8}/10^{-9}=10$ s.
 > 2. §2.1.
 > 3. $t=L^2/2\kappa=1/(2\times10^{-6})=5\times10^{5}$ s $=5.8$ days.

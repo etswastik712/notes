@@ -15,11 +15,11 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[week1_mt2113.pdf#page=8|week 1 p.8]], [[week1_mt2113.pdf#page=9|p.9]].
 
+> [!definition] Definition
+> $\varphi(z)=\frac1{\sqrt{2\pi}}e^{-z^2/2}$; $\Phi(z)=\int_{-\infty}^z\varphi$. $E[Z]=0$, $\mathrm{Var}[Z]=E[Z^2]=1$, $E[Z^4]=3$.
+
 > [!intuition] In one picture
 > The bell curve with mean 0 and variance 1; every other normal is a stretch and shift of it.
-
-> [!key] Definition
-> $\varphi(z)=\frac1{\sqrt{2\pi}}e^{-z^2/2}$; $\Phi(z)=\int_{-\infty}^z\varphi$. $E[Z]=0$, $\mathrm{Var}[Z]=E[Z^2]=1$, $E[Z^4]=3$.
 
 ## $\int\varphi=1$ via polar coordinates
 $I=\int e^{-x^2/2}dx$, $I^2=\iint e^{-(x^2+y^2)/2}dx\,dy=\int_0^{2\pi}\int_0^\infty e^{-r^2/2}r\,dr\,d\theta=2\pi$, so $I=\sqrt{2\pi}$ ([[Gaussian Integral]]).

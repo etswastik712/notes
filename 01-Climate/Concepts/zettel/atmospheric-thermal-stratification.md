@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Atmospheric Thermal Stratification
 
-The vertical subdivision of Earth's atmosphere into distinct layers based on the sign of the temperature lapse rate with altitude. The troposphere exhibits a decrease in temperature with height due to surface heating, whereas the stratosphere exhibits a temperature inversion driven by ozone UV absorption.
+> [!result] Source note
+> The vertical subdivision of Earth's atmosphere into distinct layers based on the sign of the temperature lapse rate with altitude. The troposphere exhibits a decrease in temperature with height due to surface heating, whereas the stratosphere exhibits a temperature inversion driven by ozone UV absorption.
 
 ## Links
 - needs:: [[zettel/shortwave-radiation-partitioning]] — Stratospheric inversion requires absorption of ultraviolet shortwave radiation by molecular oxygen and ozone

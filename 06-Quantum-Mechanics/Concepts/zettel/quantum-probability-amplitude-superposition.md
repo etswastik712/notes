@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Quantum Probability Amplitude Superposition
 
-The quantum mechanical principle stating that for indistinguishable physical alternatives, probability amplitudes are added first and then squared in magnitude to yield the observable probability distribution.
+> [!result] Source note
+> The quantum mechanical principle stating that for indistinguishable physical alternatives, probability amplitudes are added first and then squared in magnitude to yield the observable probability distribution.
 
 $$p_{AB}(x) = |\psi_A(x) + \psi_B(x)|^2$$
 

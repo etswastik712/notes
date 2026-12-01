@@ -12,11 +12,11 @@ tags: [subject/thermo, type/concept, src/book, src/own-notes, status/draft]
 > [!info] Source
 > Kardar §4.4; Pathria §1.4; [[SM02 Phase Space Liouville and the Microcanonical Ensemble]] §6 and [[SM03 The Canonical Ensemble]] §4.1.
 
+> [!result] Key facts
+> $\lambda=h/\sqrt{2\pi mk_BT}$. Classical regime: $n\lambda^3\ll1$. Ideal gas: $Z=(V/\lambda^3)^N/N!$, $\mu=k_BT\ln n\lambda^3$, $S=Nk_B[\ln(V/N\lambda^3)+\tfrac52]$.
+
 > [!intuition] In one picture
 > The de Broglie wavelength of a particle with thermal momentum: when it is comparable to the spacing between particles, quantum statistics takes over.
-
-> [!key] Key facts
-> $\lambda=h/\sqrt{2\pi mk_BT}$. Classical regime: $n\lambda^3\ll1$. Ideal gas: $Z=(V/\lambda^3)^N/N!$, $\mu=k_BT\ln n\lambda^3$, $S=Nk_B[\ln(V/N\lambda^3)+\tfrac52]$.
 
 > [!example] Values (recomputed)
 > | system | $\lambda$ (nm) | $n\lambda^3$ |

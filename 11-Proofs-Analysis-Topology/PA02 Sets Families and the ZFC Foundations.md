@@ -66,7 +66,7 @@ A set is determined by its elements. $A\subseteq B$ means $\forall x\,(x\in A\Ri
 > [!key] Power set
 > $\mathcal P(A)=\{S:S\subseteq A\}$. If $|A|=n$ then $|\mathcal P(A)|=2^n$ (Assignment 3 Q3).
 
-> [!derivation] Why $2^n$
+> [!derivation] Derivation · Why $2^n$
 > A subset $S\subseteq A=\{a_1,\dots,a_n\}$ is determined by deciding, for each $a_i$, whether $a_i\in S$: $n$ independent yes/no choices, so $2\cdot2\cdots2=2^n$ subsets (formally: $S\mapsto(\mathbf 1_S(a_1),\dots,\mathbf 1_S(a_n))$ is a bijection to $\{0,1\}^n$). Check: $n=0$: $\mathcal P(\varnothing)=\{\varnothing\}$ has $1=2^0$ element; verified by listing all subsets for $n\le8$.
 
 ## 2. The algebra of sets
@@ -87,7 +87,7 @@ $A\cup B$, $A\cap B$, $A\setminus B$ (written $A-B$ in the assignments), $A^c=X\
 >
 > Here $\{P\}$ is short for the **truth set** $\{x\in X:P(x)\}$ of a predicate $P$ (not the singleton). Every identity of PA01 becomes a set identity; every set identity is proved by **chasing an element** through the corresponding logical equivalence.
 
-> [!derivation] De Morgan, direct method (Q5)
+> [!derivation] Derivation · De Morgan, direct method (Q5)
 > $x\in(A\cap B)^c\iff\neg(x\in A\wedge x\in B)\iff x\notin A\vee x\notin B\iff x\in A^c\cup B^c$. The step in the middle is De Morgan's law for statements. Likewise $x\in(A\cup B)^c\iff x\notin A\wedge x\notin B\iff x\in A^c\cap B^c$.
 
 > [!example] Products (Q6)
@@ -109,7 +109,7 @@ For sets $A_n$, $n\in\mathbb N$ (an **indexed family**): $\bigcup_nA_n=\{x:\exis
 | 9 | $[-n,\,1-\tfrac1n)$ | $(-\infty,1)$ | $[-1,0)$ | $A_n\subseteq A_{n+1}$, so $\bigcap=A_1$ |
 | 10 | $H_n=\{(x,y):y\ge-n\}\subset\mathbb R^2$ | $\mathbb R^2$ | $H_1=\{y\ge-1\}$ | increasing: $\bigcap=H_1$ |
 
-> [!derivation] Q7 and Q9 in detail
+> [!derivation] Derivation · Q7 and Q9 in detail
 > *Q7.* $x\in\bigcup A_n$ iff $|x|<1/n$ for some $n$; the largest interval is $A_1=(-1,1)$ (they are nested), so $\bigcup=(-1,1)$. $x\in\bigcap A_n$ iff $|x|<1/n$ for all $n$; by the Archimedean property only $x=0$ qualifies.
 > *Q9.* $A_n=[-n,1-\tfrac1n)$ increases with $n$. Given $x<1$, pick $n\ge-x$ and $n>1/(1-x)$; then $x\in A_n$. And $1\notin A_n$ for any $n$. So $\bigcup=(-\infty,1)$ while $\bigcap=A_1=[-1,0)$.
 
@@ -143,9 +143,15 @@ An ordered pair must satisfy one property:
 > [!key] The Kuratowski pair
 > $(A,B):=\{\{A\},\{A,B\}\}$. $A$ occurs in both inner sets; $B$ only in $\{A,B\}$. The roles are asymmetric.
 
-> [!derivation] Proof of (OP) for Kuratowski (the instructor's proof)
-> Write $\bigcap\mathcal F=\{x:x\in E\ \forall E\in\mathcal F\}$, $\bigcup\mathcal F=\{x:\exists E\in\mathcal F\ x\in E\}$. For $\mathcal F=\{\{A\},\{A,B\}\}$: $\bigcap\mathcal F=\{A\}\cap\{A,B\}=\{A\}$ and $\bigcup\mathcal F=\{A,B\}$ (also when $A=B$). Equal families have equal $\bigcap$ and $\bigcup$.
-> Assume $\{\{A\},\{A,B\}\}=\{\{C\},\{C,D\}\}$. Intersections: $\{A\}=\{C\}$, so $A=C$. Unions: $\{A,B\}=\{C,D\}=\{A,D\}$. Now $B\in\{A,D\}$ gives $B=A$ or $B=D$. If $B=D$ done. If $B=A$ then $\{A,D\}=\{A,B\}=\{A\}$, forcing $D=A=B$. So $B=D$. The converse is substitution. $\square$
+> [!proof] Proof of (OP) for Kuratowski (the instructor's proof)
+> **1.** Write $\bigcap\mathcal F=\{x:x\in E\ \forall E\in\mathcal F\}$, $\bigcup\mathcal F=\{x:\exists E\in\mathcal F\ x\in E\}$. For $\mathcal F=\{\{A\},\{A,B\}\}$: $\bigcap\mathcal F=\{A\}\cap\{A,B\}=\{A\}$ and $\bigcup\mathcal F=\{A,B\}$ (also when $A=B$). Equal families have equal $\bigcap$ and $\bigcup$.
+> Assume $\{\{A\},\{A,B\}\}=\{\{C\},\{C,D\}\}$. Intersections: $\{A\}=\{C\}$, so $A=C$. Unions: $\{A,B\}=\{C,D\}=\{A,D\}$.
+>
+> **2.** Now $B\in\{A,D\}$ gives $B=A$ or $B=D$. If $B=D$ done.
+>
+> **3.** If $B=A$ then $\{A,D\}=\{A,B\}=\{A\}$, forcing $D=A=B$.
+>
+> **4.** So $B=D$. The converse is substitution. $\square$
 > Two bonuses: $\bigcap(A,B)=\{A\}$ recovers the first coordinate; $\bigcup(A,B)=\{A,B\}$ recovers the unordered pair.
 
 > [!key] Another valid pair, and what it costs
@@ -219,7 +225,7 @@ An ordered pair must satisfy one property:
 9. **Kuratowski.** Using $\bigcap$ and $\bigcup$, compute the first and second coordinate of $\{\{1\},\{1,2\}\}$ and of $\{\{3\}\}$.
 10. **Russell.** Explain why $\{x\in A:x\notin x\}$ **is** a set for any set $A$ and prove that it is not an element of $A$ (hint: assume it is).
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $x\in A\setminus(B\cup C)\iff x\in A\wedge\neg(x\in B\vee x\in C)\iff x\in A\wedge x\notin B\wedge x\notin C\iff x\in(A\setminus B)\cap(A\setminus C)$.
 > 2. $x\in A\triangle B\iff$ exactly one of $x\in A$, $x\in B$ $\iff x\in A\cup B\wedge x\notin A\cap B$. For the example, $\{1,4,5\}$.
 > 3. Even-sized subsets: half of $2^6=64$, i.e. $32$ ($\sum_{k\text{ even}}\binom6k=1+15+15+1$). Containing 1 but not 2: choose freely among the other 4 elements, $2^4=16$.

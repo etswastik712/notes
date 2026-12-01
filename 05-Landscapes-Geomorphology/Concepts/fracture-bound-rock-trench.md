@@ -20,7 +20,7 @@ tags: [subject/landscapes, type/concept, taught, src/slides, status/draft]
 
 ![[dec_033.jpg|360]]
 
-> [!key] Key facts
+> [!result] Key facts
 > - Constriction raises hydraulic head, kinetic energy and velocity in monsoon floods (slide 33).
 > - With Q conserved, squeezing 200 m to 20 m raises depth ×4 and speed ×2.5, stream power per unit area ×10 (`scripts/ls_numbers.py`).
 > - Host of the Nighoj potholes (Kukadi river).

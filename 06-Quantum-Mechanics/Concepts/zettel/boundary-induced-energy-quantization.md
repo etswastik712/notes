@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Boundary-Induced Energy Quantization
 
-The physical mechanism whereby discrete energy spectra emerge not from the differential Schrödinger equation itself, but exclusively from spatial boundary conditions that permit only discrete standing wavelengths.
+> [!result] Source note
+> The physical mechanism whereby discrete energy spectra emerge not from the differential Schrödinger equation itself, but exclusively from spatial boundary conditions that permit only discrete standing wavelengths.
 
 $$E = \frac{\hbar^2 k^2}{2m}$$
 

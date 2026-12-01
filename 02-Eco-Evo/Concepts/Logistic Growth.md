@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the continuous logistic (Verhulst-Pearl) model, with the empirical checks on the USA census (Pearl and Reed 1920) and the rotifer *Brachionus plicatilis* (Yoshinaga et al. 2001) ([[04_PopDyn_Chaos_18Aug_2026.pdf#page=18|slide 18]])
 
+> [!definition] Definition
+> $$\frac{dN}{dt}=rN\Big(1-\frac NK\Big),\qquad N(t)=\frac{K}{1+\frac{K-N_0}{N_0}e^{-rt}}.$$ The inflection point is at $N=K/2$ (fastest growth). Fixed points: $N^*=0$ (unstable, slope $r$) and $N^*=K$ (stable, slope $-r$), see [[Fixed Points and Linear Stability]].
+
 > [!intuition] In one picture
 > Growth starts exponential, then slows as the population fills its environment and levels off at $K$: an S-curve.
-
-> [!key] Definition
-> $$\frac{dN}{dt}=rN\Big(1-\frac NK\Big),\qquad N(t)=\frac{K}{1+\frac{K-N_0}{N_0}e^{-rt}}.$$ The inflection point is at $N=K/2$ (fastest growth). Fixed points: $N^*=0$ (unstable, slope $r$) and $N^*=K$ (stable, slope $-r$), see [[Fixed Points and Linear Stability]].
 
 ## Solution and properties
 Separating variables with $\frac1{N(1-N/K)}=\frac1N+\frac{1/K}{1-N/K}$ gives $\ln\frac N{K-N}=rt+C$ and

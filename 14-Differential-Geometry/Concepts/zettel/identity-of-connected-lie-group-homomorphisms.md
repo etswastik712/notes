@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Identity of Connected Lie Group Homomorphisms
 
-Two Lie group homomorphisms from a connected Lie group to another Lie group are identical across the entire group if they agree on any non-empty open subset.
+> [!result] Source note
+> Two Lie group homomorphisms from a connected Lie group to another Lie group are identical across the entire group if they agree on any non-empty open subset.
 
 $$F_1 = F_2$$
 

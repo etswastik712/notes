@@ -14,12 +14,12 @@ tags: [subject/climate, type/concept, taught, src/argha, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** $\Lambda_P=1/4\sigma T^3$ (Argha L4) · 🔵 **extra:** IPCC feedback-parameter language
 
-> [!intuition] In one picture
-> When you push on a stiff spring it moves a little; the stiffness is $4\sigma T^3$, the extra radiation each kelvin buys. $\Lambda_P$ is the *compliance*, the inverse: how many kelvin per extra W m⁻².
-
-> [!key] Definition
+> [!definition] Definition
 > The **Planck sensitivity** $\Lambda_P$ is the equilibrium warming per unit radiative forcing when nothing but blackbody emission responds:
 > $$\Lambda_P=\frac{\partial T}{\partial F}=\frac{1}{4\sigma T^{3}}\approx0.27\ \mathrm{K\,(W\,m^{-2})^{-1}}\quad(T=255\ \mathrm K).$$
+
+> [!intuition] In one picture
+> When you push on a stiff spring it moves a little; the stiffness is $4\sigma T^3$, the extra radiation each kelvin buys. $\Lambda_P$ is the *compliance*, the inverse: how many kelvin per extra W m⁻².
 
 - Equivalent: **3.76 W m⁻² per kelvin** of extra emission, $4\sigma T^3$. Argha writes 0.28 (slide 43); Wallace & Hobbs Ex. 10.3 gets 0.266. See [[CL04 Feedback and Multiple Steady States]].
 - It falls as $T^{-3}$: 0.27 at 255 K, 0.18 at 288 K.

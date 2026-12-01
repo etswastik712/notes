@@ -11,7 +11,7 @@ tags: [subject/climate, type/concept, taught, extra/book, src/suhas-pre, src/boo
 
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span>
 
-> [!key] Definition
+> [!definition] Definition
 > **Convection** is vertical transport of heat (and moisture, momentum) by buoyancy-driven fluid motion: warm, light parcels rise and cool, heavy parcels sink. It occurs when the environment is statically unstable ([[Atmospheric Stability]]).
 
 - **Dry** convection (unsaturated; limit $\Gamma_d$) vs **moist** convection (condensing; limit $\Gamma_s$, much stronger because of latent heat); **shallow** (cumulus, boundary layer) vs **deep** (cumulonimbus reaching the tropopause: heavy rain, thunderstorms).

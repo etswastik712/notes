@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Global Rank Theorem
 
-For a smooth map F between manifolds with constant rank r, F is a submersion if r equals the dimension of the target, an immersion if r equals the dimension of the domain, and a diffeomorphism if it is a smooth bijection.
+> [!theorem] Theorem
+> For a smooth map F between manifolds with constant rank r, F is a submersion if r equals the dimension of the target, an immersion if r equals the dimension of the domain, and a diffeomorphism if it is a smooth bijection.
 
 ## Links
 - generalises:: [[zettel/rank-theorem]] — The Global Rank Theorem characterizes global geometric properties (submersion, immersion, diffeomorphism) from the local constant rank condition

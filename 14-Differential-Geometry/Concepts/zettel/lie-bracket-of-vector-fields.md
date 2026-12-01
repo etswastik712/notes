@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Lie Bracket of Vector Fields
 
-The Lie bracket of two smooth vector fields X and Y is the unique vector field acting on smooth functions as the commutator derivation [X, Y]f = X(Y f) - Y(X f). It measures the failure of the directional derivatives along X and Y to commute.
+> [!result] Source note
+> The Lie bracket of two smooth vector fields X and Y is the unique vector field acting on smooth functions as the commutator derivation [X, Y]f = X(Y f) - Y(X f). It measures the failure of the directional derivatives along X and Y to commute.
 
 $$[X, Y]f = X(Y f) - Y(X f)$$
 

@@ -20,7 +20,7 @@ tags: [subject/landscapes, type/concept, taught, src/slides, status/draft]
 
 ![[dec_018.jpg|360]] ![[dec_019.jpg|360]] ![[dec_020.jpg|360]]
 
-> [!key] Key facts
+> [!result] Key facts
 > - Crust (UVZ): glassy rind, flow-top breccia (FTB), vesicle sheet, vesicle banding. Core: compact, columnar-jointed. Base (LVZ): pipe vesicles, glassy base.
 > - Lobe types: 'a'ā, pāhoehoe, hummocky, sheet, rubbly (slide 18).
 > - Emplacement is endogenous: the molten interior spreads inside a chilled crust.

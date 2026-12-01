@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Wave Function Physical Acceptability Conditions
 
-The standard mathematical criteria a candidate wave function must fulfill to represent a physically viable quantum state in a finite, non-singular potential: square-integrability (normalizability as |x| -> infinity), continuity of the wave function across all coordinates, and single-valuedness.
+> [!result] Source note
+> The standard mathematical criteria a candidate wave function must fulfill to represent a physically viable quantum state in a finite, non-singular potential: square-integrability (normalizability as |x| -> infinity), continuity of the wave function across all coordinates, and single-valuedness.
 
 $$\psi_A(x) = N e^{-x^2/a^2}$$
 

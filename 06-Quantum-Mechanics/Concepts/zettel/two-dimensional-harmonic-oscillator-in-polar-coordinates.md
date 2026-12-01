@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Two-Dimensional Harmonic Oscillator in Polar Coordinates
 
-A two-dimensional quantum mechanical harmonic oscillator governed by a circularly symmetric quadratic potential V(r) = (1/2)mω^2 r^2. Separation of variables yields angular momentum eigenstates Θ(θ) = e^{i l θ} and a differential equation for the radial function R(r).
+> [!result] Source note
+> A two-dimensional quantum mechanical harmonic oscillator governed by a circularly symmetric quadratic potential V(r) = (1/2)mω^2 r^2. Separation of variables yields angular momentum eigenstates Θ(θ) = e^{i l θ} and a differential equation for the radial function R(r).
 
 $$V(x, y) = \frac{1}{2}m\omega^2 (x^2 + y^2)$$
 

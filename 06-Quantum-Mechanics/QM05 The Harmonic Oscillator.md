@@ -65,10 +65,16 @@ Classically a mass on a spring of constant $k=m\omega^2$ oscillates with angular
 
 The lecture opens with a classical question: ***what is the classical probability of finding the mass at $x$, and where is it peaked?***
 
-> [!derivation] The classical probability density (🔵, answers the lecture's question)
-> Take $x(t)=A\cos\omega t$, so the speed is $|v|=\omega A|\sin\omega t|=\omega\sqrt{A^2-x^2}$. The mass spends the time $\mathrm dt=\mathrm dx/|v|$ in $[x,x+\mathrm dx]$ and passes each $x$ twice per period $T=2\pi/\omega$, so
+> [!derivation] Derivation · The classical probability density (🔵, answers the lecture's question)
+> **1.** Take $x(t)=A\cos\omega t$, so the speed is $|v|=\omega A|\sin\omega t|=\omega\sqrt{A^2-x^2}$. The mass spends the time $\mathrm dt=\mathrm dx/|v|$ in $[x,x+\mathrm dx]$ and passes each $x$ twice per period $T=2\pi/\omega$, so
 > $$P_{\rm cl}(x)\,\mathrm dx=\frac{2\,\mathrm dt}{T}=\frac{2\,\mathrm dx}{T\,\omega\sqrt{A^2-x^2}}\ \Longrightarrow\ \boxed{\ P_{\rm cl}(x)=\frac1{\pi\sqrt{A^2-x^2}},\quad|x|<A\ }$$
-> It is normalised ($\int_{-A}^{A}P_{\rm cl}\,\mathrm dx=1$), **peaked at the turning points** $x=\pm A$ (the mass is slowest there; the density diverges but integrably) and **smallest at the centre**, where it is fastest. Sanity numbers: $P(|x|<A/2)=\tfrac2\pi\arcsin\tfrac12=\tfrac13$ and $P(|x|>0.9A)=0.287$ (a simulation of $2\times10^6$ random times gives $0.3332$ and $0.2875$). The amplitude for energy $E$ is $A=\sqrt{2E/m\omega^2}$, i.e. $x_t=\sqrt{(2n+1)\hbar/m\omega}$ for $E_n$. The quantum ground state is the opposite: one hump **at the centre**. For high $n$ the quantum density oscillates about $P_{\rm cl}$ (Fig. QM5.1B); for $n=20$ the quantum $P(|x|<x_t/2)=0.344$ against the classical $0.333$ ([[Classical Probability Density of the Oscillator]], [[Correspondence Principle]]).
+> It is normalised ($\int_{-A}^{A}P_{\rm cl}\,\mathrm dx=1$), **peaked at the turning points** $x=\pm A$ (the mass is slowest there; the density diverges but integrably) and **smallest at the centre**, where it is fastest. Sanity numbers: $P(|x|<A/2)=\tfrac2\pi\arcsin\tfrac12=\tfrac13$ and $P(|x|>0.9A)=0.287$ (a simulation of $2\times10^6$ random times gives $0.3332$ and $0.2875$).
+>
+> **2.** The amplitude for energy $E$ is $A=\sqrt{2E/m\omega^2}$, i.e. $x_t=\sqrt{(2n+1)\hbar/m\omega}$ for $E_n$.
+>
+> **3.** The quantum ground state is the opposite: one hump **at the centre**.
+>
+> **4.** For high $n$ the quantum density oscillates about $P_{\rm cl}$ (Fig. QM5.1B); for $n=20$ the quantum $P(|x|<x_t/2)=0.344$ against the classical $0.333$ ([[Classical Probability Density of the Oscillator]], [[Correspondence Principle]]).
 
 ## 2. The ladder operators
 <span class="scope-taught">taught</span> *[[Harmonic_oscillator.pdf#page=2|oscillator lecture p.2]]; [[Tutorial2.pdf|Tutorial II]] preamble (eqs. 1–5); [[Tutorial3.pdf#page=1|Tutorial III]] eqs. (1)–(6)*
@@ -82,7 +88,7 @@ The lecture opens with a classical question: ***what is the classical probabilit
 $$\boxed{\ \hat a_+=\frac1{\sqrt{2\hbar m\omega}}\big(m\omega\hat x-i\hat p\big),\qquad\hat a_-=\frac1{\sqrt{2\hbar m\omega}}\big(m\omega\hat x+i\hat p\big)\ }$$
 They are Hermitian conjugates of one another, $\int f^*\,\hat a_\mp g\,\mathrm dx=\int(\hat a_\pm f)^*g\,\mathrm dx$ (Tutorial eq. 5; the lecture proves it on p.9 by integrating by parts, see §5), and they are **not** Hermitian themselves, so they are not observables.
 
-> [!derivation] The commutator $[\hat a_-,\hat a_+]=1$ (Tutorial eq. 3)
+> [!derivation] Derivation · The commutator $[\hat a_-,\hat a_+]=1$ (Tutorial eq. 3)
 > $$[\hat a_-,\hat a_+]=\frac1{2\hbar m\omega}\big[m\omega\hat x+i\hat p,\ m\omega\hat x-i\hat p\big]=\frac1{2\hbar m\omega}\Big(-im\omega[\hat x,\hat p]+im\omega[\hat p,\hat x]\Big)=\frac{-2im\omega\,(i\hbar)}{2\hbar m\omega}=1 .$$
 > (Only the cross terms survive and each gives $m\omega\hbar$.) I checked it on $\psi_0$ symbolically.
 
@@ -94,16 +100,20 @@ $$\hat x=\sqrt{\frac\hbar{2m\omega}}\,(\hat a_++\hat a_-),\qquad\hat p=i\sqrt{\f
 
 $$\boxed{\ \hat H=\hbar\omega\Big(\hat a_+\hat a_-+\tfrac12\Big)=\hbar\omega\Big(\hat a_-\hat a_+-\tfrac12\Big)\ }$$
 
-> [!derivation] Why: the lecture's route through $\hat a_-\hat a_+$ (p.3)
-> Multiply the factors in the order $\hat a_-\hat a_+$:
+> [!derivation] Derivation · Why: the lecture's route through $\hat a_-\hat a_+$ (p.3)
+> **1.** Multiply the factors in the order $\hat a_-\hat a_+$:
 > $$\hat a_-\hat a_+=\frac1{2\hbar m\omega}\Big[\hat p^2+(m\omega\hat x)^2\Big]-\frac{im\omega}{2\hbar m\omega}\big[\hat x\hat p-\hat p\hat x\big]=\frac{\hat H}{\hbar\omega}-\frac i{2\hbar}[\hat x,\hat p]=\frac{\hat H}{\hbar\omega}-\frac i{2\hbar}(i\hbar)=\frac{\hat H}{\hbar\omega}+\frac12 ,$$
-> so $\hat H=\hbar\omega(\hat a_-\hat a_+-\tfrac12)$. The same steps in the other order give $\hat H=\hbar\omega(\hat a_+\hat a_-+\tfrac12)$, and subtracting the two,
+> so $\hat H=\hbar\omega(\hat a_-\hat a_+-\tfrac12)$.
+>
+> **2.** The same steps in the other order give $\hat H=\hbar\omega(\hat a_+\hat a_-+\tfrac12)$, and subtracting the two,
 > $$[\hat a_-,\hat a_+]=\hat a_-\hat a_+-\hat a_+\hat a_-=\Big(\frac{\hat H}{\hbar\omega}+\frac12\Big)-\Big(\frac{\hat H}{\hbar\omega}-\frac12\Big)=1$$
 > (the lecture gets the commutator this way, as a corollary, rather than directly as in §2).
 
-> [!derivation] The other order, written out (🔵)
-> $$\hat a_+\hat a_-=\frac1{2\hbar m\omega}\big(m\omega\hat x-i\hat p\big)\big(m\omega\hat x+i\hat p\big)=\frac1{2\hbar m\omega}\Big(m^2\omega^2\hat x^2+\hat p^2+im\omega[\hat x,\hat p]\Big)=\frac1{2\hbar m\omega}\Big(m^2\omega^2\hat x^2+\hat p^2\Big)-\frac12 ,$$
-> using $[\hat x,\hat p]=i\hbar$. Multiply by $\hbar\omega$: $\hbar\omega\,\hat a_+\hat a_-=\frac{\hat p^2}{2m}+\tfrac12m\omega^2\hat x^2-\tfrac12\hbar\omega=\hat H-\tfrac12\hbar\omega$. The second form follows from $\hat a_-\hat a_+=\hat a_+\hat a_-+1$.
+> [!derivation] Derivation · The other order, written out (🔵)
+> **1.** $$\hat a_+\hat a_-=\frac1{2\hbar m\omega}\big(m\omega\hat x-i\hat p\big)\big(m\omega\hat x+i\hat p\big)=\frac1{2\hbar m\omega}\Big(m^2\omega^2\hat x^2+\hat p^2+im\omega[\hat x,\hat p]\Big)=\frac1{2\hbar m\omega}\Big(m^2\omega^2\hat x^2+\hat p^2\Big)-\frac12 ,$$
+> using $[\hat x,\hat p]=i\hbar$. Multiply by $\hbar\omega$: $\hbar\omega\,\hat a_+\hat a_-=\frac{\hat p^2}{2m}+\tfrac12m\omega^2\hat x^2-\tfrac12\hbar\omega=\hat H-\tfrac12\hbar\omega$.
+>
+> **2.** The second form follows from $\hat a_-\hat a_+=\hat a_+\hat a_-+1$.
 
 The operator $\hat N=\hat a_+\hat a_-$ is the **number operator**: $\hat H=\hbar\omega(\hat N+\tfrac12)$, so $\hat H$ and $\hat N$ share eigenstates, with $\hat N\psi_n=n\psi_n$ (checked for $n=0,1,2,3$).
 
@@ -118,17 +128,28 @@ The operator $\hat N=\hat a_+\hat a_-$ is the **number operator**: $\hat H=\hbar
 > $$\hat H(\hat a_-\psi)=(E-\hbar\omega)(\hat a_-\psi),\qquad\hat H(\hat a_+\psi)=(E+\hbar\omega)(\hat a_+\psi).$$
 > So $\hat a_-$ **lowers** the energy by $\hbar\omega$ and $\hat a_+$ **raises** it by $\hbar\omega$ (unless the result is zero).
 
-> [!derivation] Proof of Problem 1
+> [!proof] Proof of Problem 1
 > From $[\hat a_-,\hat a_+]=1$ we have $[\hat a_+,\hat a_-]=-1$, and with $\hat H=\hbar\omega(\hat a_+\hat a_-+\tfrac12)$,
 > $$[\hat H,\hat a_-]=\hbar\omega[\hat a_+\hat a_-,\hat a_-]=\hbar\omega[\hat a_+,\hat a_-]\hat a_-=-\hbar\omega\,\hat a_- .$$
 > Therefore $\hat H\hat a_-\psi=\hat a_-\hat H\psi-\hbar\omega\hat a_-\psi=(E-\hbar\omega)\hat a_-\psi$. In the same way $[\hat H,\hat a_+]=+\hbar\omega\hat a_+$ gives the raising property. (Both verified symbolically on $\psi_2$.) $\square$
 
-> [!derivation] The lecture's direct proof, with no commutators of $\hat H$ (pp.4–5)
+> [!proof] Proof · The lecture's direct proof, with no commutators of $\hat H$ (pp.4–5)
 > Let $\psi_n$ be *any* eigenstate, $\hat H\psi_n=E_n\psi_n$ (the lecture stresses: "we haven't actually found them" yet). Use $\hat H=\hbar\omega(\hat a_+\hat a_-+\tfrac12)$ on $\hat a_+\psi_n$, move $\hat a_+$ to the left with $\hat a_-\hat a_+=\hat a_+\hat a_-+1$, and recognise $\hat H$ again:
 > $$\begin{aligned}\hat H(\hat a_+\psi_n)&=\hbar\omega\big(\hat a_+\hat a_-+\tfrac12\big)\hat a_+\psi_n=\hbar\omega\,\hat a_+\big(\hat a_-\hat a_++\tfrac12\big)\psi_n=\hbar\omega\,\hat a_+\big(\hat a_+\hat a_-+1+\tfrac12\big)\psi_n\\&=\hat a_+\big(\hat H+\hbar\omega\big)\psi_n=(E_n+\hbar\omega)\,(\hat a_+\psi_n).\end{aligned}$$
 > For $\hat a_-$ use $\hat H=\hbar\omega(\hat a_-\hat a_+-\tfrac12)$ and $\hat a_+\hat a_-=\hat a_-\hat a_+-1$ to get $\hat H(\hat a_-\psi_n)=(E_n-\hbar\omega)(\hat a_-\psi_n)$.
 >
 > **Consequences stated in the lecture.** (1) If $\psi_n$ is an eigenstate, so are $\hat a_+\psi_n$, $\hat a_-\psi_n$ and every $(\hat a_\pm)^k\psi_n$. (2) The eigenvalues are separated by $\hbar\omega$, "the energy unit of the system". The argument assumes an eigenstate exists and never says it is normalised or non-zero: both are settled in §5.
+
+> [!example] Worked example · Why repeated lowering must eventually stop
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> Take a normalisable energy eigenvector of the harmonic oscillator. From the canonical commutator, $H=\hbar\omega(a^\dagger a+1/2)$.
+>
+> **1.** For any normalised state, $\langle a^\dagger a\rangle=\|a\psi\|^2\ge0$. Therefore no energy eigenvalue can be below $\hbar\omega/2$.
+>
+> **2.** The relation $[H,a]=-\hbar\omega a$ means that whenever $a\psi$ is nonzero it is an eigenvector one spacing lower. Infinite nonzero lowering would contradict the bound after finitely many steps.
+>
+> **3.** Hence a last nonzero vector satisfies $a\psi_0=0$. Substitution in the Hamiltonian gives $E_0=\hbar\omega/2$. This establishes the bottom rung from positivity without guessing a wavefunction.
 
 ## 5. The spectrum and the wavefunctions
 <span class="scope-taught">taught</span> *[[Harmonic_oscillator.pdf#page=6|oscillator lecture pp.6–11]]; Tutorial II, Problem 2*
@@ -140,19 +161,25 @@ The operator $\hat N=\hat a_+\hat a_-$ is the **number operator**: $\hat H=\hbar
 
 **Why there is only one ladder.** Start from *any* eigenstate and lower it repeatedly: you must reach a state annihilated by $\hat a_-$. Below we find that $\hat a_-\psi=0$ is a first-order equation with exactly **one** normalisable solution, the Gaussian. So every eigenstate lies on the ladder built on that one Gaussian, every energy is $E_0+n\hbar\omega$ with $n$ a whole number, and no level is degenerate. Without this step the algebra would allow several ladders offset from each other, say one at $0.3\hbar\omega,\ 1.3\hbar\omega,\dots$.
 
-> [!derivation] The ground state
-> $\hat a_-\psi_0=0$ means $\big(m\omega x+\hbar\,\tfrac{\mathrm d}{\mathrm dx}\big)\psi_0=0$, i.e. $\dfrac{\mathrm d\psi_0}{\psi_0}=-\dfrac{m\omega}\hbar\,x\,\mathrm dx$ (lecture pp.6–7: "we solved a first-order differential equation", not the second-order Schrödinger equation). Integrating, $\ln\psi_0=-\dfrac{m\omega x^2}{2\hbar}+c$, so $\psi_0=A\,e^{-m\omega x^2/2\hbar}$, and normalisation $|A|^2\int e^{-m\omega x^2/\hbar}\mathrm dx=|A|^2\sqrt{\pi\hbar/m\omega}=1$ fixes $A$:
+> [!derivation] Derivation · The ground state
+> **1.** $\hat a_-\psi_0=0$ means $\big(m\omega x+\hbar\,\tfrac{\mathrm d}{\mathrm dx}\big)\psi_0=0$, i.e. $\dfrac{\mathrm d\psi_0}{\psi_0}=-\dfrac{m\omega}\hbar\,x\,\mathrm dx$ (lecture pp.6–7: "we solved a first-order differential equation", not the second-order Schrödinger equation).
+>
+> **2.** Integrating, $\ln\psi_0=-\dfrac{m\omega x^2}{2\hbar}+c$, so $\psi_0=A\,e^{-m\omega x^2/2\hbar}$, and normalisation $|A|^2\int e^{-m\omega x^2/\hbar}\mathrm dx=|A|^2\sqrt{\pi\hbar/m\omega}=1$ fixes $A$:
 > $$\boxed{\ \psi_0(x)=\Big(\frac{m\omega}{\pi\hbar}\Big)^{1/4}e^{-m\omega x^2/2\hbar},\qquad E_0=\hbar\omega\big(0+\tfrac12\big)=\tfrac12\hbar\omega\ }$$
 > (the form given in Tutorial II eq. 7; $\int\psi_0^2\mathrm dx=1$). Climbing the ladder:
 > $$\boxed{\ E_n=\Big(n+\tfrac12\Big)\hbar\omega,\qquad\psi_n=\frac1{\sqrt{n!}}(\hat a_+)^n\psi_0,\qquad n=0,1,2,\dots\ }$$
 > The factor $1/\sqrt{n!}$ keeps $\psi_n$ normalised, because $\hat a_+\psi_n=\sqrt{n+1}\,\psi_{n+1}$ and $\hat a_-\psi_n=\sqrt n\,\psi_{n-1}$: indeed $\|\hat a_+\psi_n\|^2=\langle\hat a_-\hat a_+\rangle=\langle\hat N+1\rangle=n+1$ (checked: $\hat a_+\psi_1/\psi_2=\sqrt2$).
 
-> [!derivation] The constants $c_n,d_n$ the lecture's way (pp.9–11)
-> The lecture first proves the **adjoint identity** by integrating by parts (the boundary term vanishes because the functions decay), for $\hat a_\pm=\frac1{\sqrt{2\hbar m\omega}}\big(\mp\hbar\,\partial_x+m\omega x\big)$:
+> [!derivation] Derivation · The constants $c_n,d_n$ the lecture's way (pp.9–11)
+> **1.** The lecture first proves the **adjoint identity** by integrating by parts (the boundary term vanishes because the functions decay), for $\hat a_\pm=\frac1{\sqrt{2\hbar m\omega}}\big(\mp\hbar\,\partial_x+m\omega x\big)$:
 > $$\int f^*\big(\hat a_+g\big)\mathrm dx=\int\big(\hat a_-f\big)^*g\,\mathrm dx,\qquad\int f^*\big(\hat a_-g\big)\mathrm dx=\int\big(\hat a_+f\big)^*g\,\mathrm dx .$$
-> Write $\hat a_+\psi_n=c_n\psi_{n+1}$ and $\hat a_-\psi_n=d_n\psi_{n-1}$ (allowed by §4: the result is again an eigenfunction, one rung up or down, and unit norm is imposed on all $\psi_k$). Now $\langle\hat H\rangle=E_n=\hbar\omega(n+\tfrac12)$ and $\hat H=\hbar\omega(\hat a_+\hat a_-+\tfrac12)$ give $\int\psi_n^*\hat a_+\hat a_-\psi_n\,\mathrm dx=n$, and the identity turns the left side into a norm:
+> Write $\hat a_+\psi_n=c_n\psi_{n+1}$ and $\hat a_-\psi_n=d_n\psi_{n-1}$ (allowed by §4: the result is again an eigenfunction, one rung up or down, and unit norm is imposed on all $\psi_k$).
+>
+> **2.** Now $\langle\hat H\rangle=E_n=\hbar\omega(n+\tfrac12)$ and $\hat H=\hbar\omega(\hat a_+\hat a_-+\tfrac12)$ give $\int\psi_n^*\hat a_+\hat a_-\psi_n\,\mathrm dx=n$, and the identity turns the left side into a norm:
 > $$\int(\hat a_-\psi_n)^*(\hat a_-\psi_n)\,\mathrm dx=|d_n|^2\int\psi_{n-1}^*\psi_{n-1}\,\mathrm dx=|d_n|^2=n\ \Rightarrow\ \boxed{d_n=\sqrt n},\qquad|c_n|^2=n+1\ \Rightarrow\ \boxed{c_n=\sqrt{n+1}}$$
-> (phases chosen real). Hence $\psi_{n+1}=\hat a_+\psi_n/\sqrt{n+1}$, so $\psi_1=\hat a_+\psi_0$, $\psi_2=\frac1{\sqrt2}\hat a_+\psi_1=\frac1{\sqrt2}(\hat a_+)^2\psi_0$, $\psi_3=\frac1{\sqrt{3\cdot2}}(\hat a_+)^3\psi_0$ and, by induction, $\psi_n=\dfrac1{\sqrt{n!}}(\hat a_+)^n\psi_0$. Checked with `sympy` for $n\le6$: $\hat a_+\psi_n/\psi_{n+1}=\sqrt{n+1}$ and $\hat a_-\psi_n/\psi_{n-1}=\sqrt n$; the identity holds for all $n,m\le4$.
+> (phases chosen real).
+>
+> **3.** Hence $\psi_{n+1}=\hat a_+\psi_n/\sqrt{n+1}$, so $\psi_1=\hat a_+\psi_0$, $\psi_2=\frac1{\sqrt2}\hat a_+\psi_1=\frac1{\sqrt2}(\hat a_+)^2\psi_0$, $\psi_3=\frac1{\sqrt{3\cdot2}}(\hat a_+)^3\psi_0$ and, by induction, $\psi_n=\dfrac1{\sqrt{n!}}(\hat a_+)^n\psi_0$. Checked with `sympy` for $n\le6$: $\hat a_+\psi_n/\psi_{n+1}=\sqrt{n+1}$ and $\hat a_-\psi_n/\psi_{n-1}=\sqrt n$; the identity holds for all $n,m\le4$.
 
 > [!verify] A sign slip on page 9 of the lecture
 > The first line of the identity on [[Harmonic_oscillator.pdf#page=9|p.9]] writes the raising operator as $\hbar\,\partial_x+m\omega x$ (and drops the $1/\sqrt{2\hbar m\omega}$). With $\hat p=-i\hbar\partial_x$ the definition on p.2, $\hat a_+\propto-i\hat p+m\omega\hat x$, gives $-\hbar\,\partial_x+m\omega x$; the page's plus sign is the sign of $\hat a_-$ (p.6 uses it correctly for $\hat a_-\psi_0=0$). The **conclusions** on p.9 are right. With the page's sign the identity fails: $\int\psi_0\,(\hat a'\psi_1)\,\mathrm dx-\int(\hat a_-\psi_0)\psi_1\,\mathrm dx=1\ne0$ (`scripts/qm_numbers.py`). The sign used here is the one that makes the identity true.
@@ -184,8 +211,10 @@ using $\langle\psi_0|\hat x|\psi_1\rangle=\sqrt{\hbar/2m\omega}$ (from $\hat x=\
 > $$\langle x^2\rangle(t)=\frac\hbar{2m\omega}\big(3+\sqrt2\cos2\omega t\big),$$
 > oscillating at $2\omega=(E_2-E_0)/\hbar$.
 
-> [!derivation] $\langle x^2\rangle$ and $\langle p^2\rangle$ by ladders (lecture pp.12–13)
-> $\hat x^2=\dfrac\hbar{2m\omega}\big(\hat a_+^2+\hat a_-^2+\hat a_+\hat a_-+\hat a_-\hat a_+\big)$. In $\int\psi_n^*(\cdots)\psi_n\,\mathrm dx$ the terms $\hat a_\pm^2$ shift $n$ by $\pm2$ and give $0$ by orthogonality; $\hat a_+\hat a_-\psi_n=n\psi_n$ and $\hat a_-\hat a_+\psi_n=(n+1)\psi_n$ give $n$ and $n+1$. Hence $\langle x^2\rangle=\dfrac\hbar{2m\omega}(2n+1)$. Likewise $\hat p^2=-\dfrac{m\hbar\omega}2(\hat a_+-\hat a_-)^2$ $=-\dfrac{m\hbar\omega}2\big(\hat a_+^2+\hat a_-^2-\hat a_+\hat a_--\hat a_-\hat a_+\big)$ has its cross terms with a minus sign inside the bracket **and** an overall minus in front, so the diagonal part is $+\big(n+(n+1)\big)$ and $\langle p^2\rangle=\dfrac{m\hbar\omega}2(2n+1)$ (the lecture's last line).
+> [!derivation] Derivation · $\langle x^2\rangle$ and $\langle p^2\rangle$ by ladders (lecture pp.12–13)
+> **1.** $\hat x^2=\dfrac\hbar{2m\omega}\big(\hat a_+^2+\hat a_-^2+\hat a_+\hat a_-+\hat a_-\hat a_+\big)$. In $\int\psi_n^*(\cdots)\psi_n\,\mathrm dx$ the terms $\hat a_\pm^2$ shift $n$ by $\pm2$ and give $0$ by orthogonality; $\hat a_+\hat a_-\psi_n=n\psi_n$ and $\hat a_-\hat a_+\psi_n=(n+1)\psi_n$ give $n$ and $n+1$.
+>
+> **2.** Hence $\langle x^2\rangle=\dfrac\hbar{2m\omega}(2n+1)$. Likewise $\hat p^2=-\dfrac{m\hbar\omega}2(\hat a_+-\hat a_-)^2$ $=-\dfrac{m\hbar\omega}2\big(\hat a_+^2+\hat a_-^2-\hat a_+\hat a_--\hat a_-\hat a_+\big)$ has its cross terms with a minus sign inside the bracket **and** an overall minus in front, so the diagonal part is $+\big(n+(n+1)\big)$ and $\langle p^2\rangle=\dfrac{m\hbar\omega}2(2n+1)$ (the lecture's last line).
 
 > [!example] Uncertainties of $\psi_n$ (checked)
 > $\langle x^2\rangle=(n+\tfrac12)\dfrac\hbar{m\omega}$, $\langle p^2\rangle=(n+\tfrac12)m\hbar\omega$ (`sympy`, $n\le5$: both equal $(2n+1)$ times $\hbar/2m\omega$ and $m\hbar\omega/2$), so
@@ -197,15 +226,19 @@ using $\langle\psi_0|\hat x|\psi_1\rangle=\sqrt{\hbar/2m\omega}$ (from $\hat x=\
 
 **Claim.** If the ground state of $\hat H=-\frac{\hbar^2}{2m}\frac{\mathrm d^2}{\mathrm dx^2}+V(x)$ has **no nodes** (no zeros in the interior), then it is unique.
 
-> [!derivation] Proof by contradiction
-> Suppose two linearly independent ground states $\psi_1,\psi_2$ with the same energy $E_0$ exist. Without loss of generality both are positive everywhere. (a) Pick any point $x_0$ and define $\phi=\psi_1-c\,\psi_2$ with $c=\psi_1(x_0)/\psi_2(x_0)>0$. Then $\phi(x_0)=0$: **$\phi$ has a node**, and $\phi\not\equiv0$ because $\psi_1,\psi_2$ are independent. (b) But $\hat H$ is linear, so $\phi$ is again an eigenfunction with energy $E_0$, i.e. **a ground state**, and by assumption every ground state is nodeless. Contradiction. Hence the ground state is unique. $\square$
+> [!proof] Proof by contradiction
+> **1.** Suppose two linearly independent ground states $\psi_1,\psi_2$ with the same energy $E_0$ exist. Without loss of generality both are positive everywhere. (a) Pick any point $x_0$ and define $\phi=\psi_1-c\,\psi_2$ with $c=\psi_1(x_0)/\psi_2(x_0)>0$.
+>
+> **2.** Then $\phi(x_0)=0$: **$\phi$ has a node**, and $\phi\not\equiv0$ because $\psi_1,\psi_2$ are independent. (b) But $\hat H$ is linear, so $\phi$ is again an eigenfunction with energy $E_0$, i.e. **a ground state**, and by assumption every ground state is nodeless. Contradiction.
+>
+> **3.** Hence the ground state is unique. $\square$
 
 That the ground state has no nodes is a standard property of the lowest state of a 1-D potential (the Sturm-Liouville oscillation theorem; not proved or checked in the folder) and is visible for the oscillator and the box by direct solution. It is the reason the **Gaussian** is the single ground state of the oscillator.
 
 ## 8. Gaussian integrals and the Fourier transform
 <span class="scope-taught">taught</span> *Tutorial II, Problem 5; Tutorial Note P5–P6 ([[PH2113_wavefunctions_potentials_schrodinger_Tutorial.pdf#page=3|pp.3–4]])*
 
-> [!derivation] (a) $I=\int_{-\infty}^\infty e^{-ax^2}\mathrm dx$ for $a>0$
+> [!derivation] Derivation · (a) $I=\int_{-\infty}^\infty e^{-ax^2}\mathrm dx$ for $a>0$
 > Square it and go to polar coordinates:
 > $$I^2=\iint e^{-a(x^2+y^2)}\mathrm dx\,\mathrm dy=\int_0^{2\pi}\!\mathrm d\theta\int_0^\infty re^{-ar^2}\mathrm dr=2\pi\cdot\frac1{2a}=\frac\pi a\quad\Rightarrow\quad I=\sqrt{\frac\pi a}.$$
 > **(b) $J=\int e^{-ax^2+bx}\mathrm dx$.** Complete the square: $-ax^2+bx=-a\big(x-\tfrac b{2a}\big)^2+\tfrac{b^2}{4a}$, so
@@ -308,7 +341,7 @@ For the normalised packet $\psi=(2\pi\sigma_x^2)^{-1/4}e^{-x^2/4\sigma_x^2}$ (Tu
 9. **Uniqueness.** Show that the ground state of the infinite box is non-degenerate using the nodeless argument. Why can the excited levels of the ring ($V=0$, periodic) be degenerate even though its ground state is not?
 10. **Fourier.** Using the Gaussian transform, find the momentum-space wavefunction of $\psi_0$ and verify $\Delta x\,\Delta p=\hbar/2$.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $[\hat a_-,\hat a_+]=\frac{1}{2\hbar m\omega}(-im\omega[\hat x,\hat p]+im\omega[\hat p,\hat x])=\frac{1}{2\hbar m\omega}(m\omega\hbar+m\omega\hbar)=1$. Hence $\hat a_-\hat a_+=\hat a_+\hat a_-+1$, so $\hbar\omega(\hat a_+\hat a_-+\frac12)=\hbar\omega(\hat a_-\hat a_+-\frac12)$.
 > 2. $[\hat H,\hat a_+]=\hbar\omega[\hat a_+\hat a_-,\hat a_+]=\hbar\omega\hat a_+[\hat a_-,\hat a_+]=\hbar\omega\hat a_+$, so $\hat H\hat a_+\psi=(E+\hbar\omega)\hat a_+\psi$. $\hat a_-\psi_0=0$ is the zero vector, which has no energy; the ladder property applies only to non-zero results, and this is exactly how the ladder terminates.
 > 3. $\|\hat a_+\psi_n\|^2=\langle\psi_n|\hat a_-\hat a_+|\psi_n\rangle=\langle\hat N+1\rangle=n+1$; $\|\hat a_-\psi_n\|^2=\langle\hat a_+\hat a_-\rangle=n$. $\hat a_+\psi_n$ is proportional to $\psi_{n+1}$ (it has energy $E_{n+1}$, non-degenerate), so $\hat a_+\psi_n=\sqrt{n+1}\psi_{n+1}$ up to a phase.

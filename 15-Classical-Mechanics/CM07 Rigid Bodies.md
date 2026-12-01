@@ -55,19 +55,21 @@ flowchart LR
 ## 1. Configuration and angular velocity (LL §31)
 <span class="scope-taught">taught</span>
 
-A **rigid body** is a system of particles whose mutual distances do not change (LL §31). Two coordinate systems are used: a fixed (inertial) system $XYZ$ and a moving system $x_1x_2x_3$ rigidly attached to the body, whose origin $O$ is conveniently placed at the centre of mass. The position of the body is fixed by the three components of $\mathbf R$ (the origin $O$) and three angles that orient the moving axes: **six degrees of freedom**.
+> [!definition] Definition
+> A **rigid body** is a system of particles whose mutual distances do not change (LL §31). Two coordinate systems are used: a fixed (inertial) system $XYZ$ and a moving system $x_1x_2x_3$ rigidly attached to the body, whose origin $O$ is conveniently placed at the centre of mass. The position of the body is fixed by the three components of $\mathbf R$ (the origin $O$) and three angles that orient the moving axes: **six degrees of freedom**.
 
-An infinitesimal displacement is a translation $d\mathbf R$ of the centre of mass plus a rotation $d\boldsymbol\phi$ about it, so the displacement of a point with position $\mathbf r$ in the moving system is $d\mathbf R+d\boldsymbol\phi\times\mathbf r$. Dividing by $dt$, with $\mathbf V=d\mathbf R/dt$ and $\boldsymbol\Omega=d\boldsymbol\phi/dt$ (31.1),
-
-$$\mathbf v=\mathbf V+\boldsymbol\Omega\times\mathbf r.$$
-
-This is (31.2). The vector $\boldsymbol\Omega$ is the **angular velocity**, directed along the instantaneous axis of rotation. (A footnote of LL stresses that $\boldsymbol\Omega$ exists as a vector only because the rotation is infinitesimal; finite rotations do not add like vectors.)
-
-**Shifting the origin.** If the origin of the body system is moved to $O'$ at $\mathbf a$ from $O$ (31.3),
-
-$$\mathbf V'=\mathbf V+\boldsymbol\Omega\times\mathbf a,\qquad \boldsymbol\Omega'=\boldsymbol\Omega.$$
-
-The angular velocity is the same for every body-fixed system: it is an "absolute" property of the body, whereas the translational velocity is not. If $\mathbf V\perp\boldsymbol\Omega$ for one origin it is so for all, and then an origin with $\mathbf V=0$ exists: the motion at that instant is a pure rotation about the **instantaneous axis** (which may lie outside the body).
+> [!derivation] Derivation · Configuration and angular velocity (LL §31)
+> **1.** An infinitesimal displacement is a translation $d\mathbf R$ of the centre of mass plus a rotation $d\boldsymbol\phi$ about it, so the displacement of a point with position $\mathbf r$ in the moving system is $d\mathbf R+d\boldsymbol\phi\times\mathbf r$. Dividing by $dt$, with $\mathbf V=d\mathbf R/dt$ and $\boldsymbol\Omega=d\boldsymbol\phi/dt$ (31.1),
+>
+> $$\mathbf v=\mathbf V+\boldsymbol\Omega\times\mathbf r.$$
+>
+> **2.** This is (31.2). The vector $\boldsymbol\Omega$ is the **angular velocity**, directed along the instantaneous axis of rotation. (A footnote of LL stresses that $\boldsymbol\Omega$ exists as a vector only because the rotation is infinitesimal; finite rotations do not add like vectors.)
+>
+> **3.** **Shifting the origin.** If the origin of the body system is moved to $O'$ at $\mathbf a$ from $O$ (31.3),
+>
+> $$\mathbf V'=\mathbf V+\boldsymbol\Omega\times\mathbf a,\qquad \boldsymbol\Omega'=\boldsymbol\Omega.$$
+>
+> **4.** The angular velocity is the same for every body-fixed system: it is an "absolute" property of the body, whereas the translational velocity is not. If $\mathbf V\perp\boldsymbol\Omega$ for one origin it is so for all, and then an origin with $\mathbf V=0$ exists: the motion at that instant is a pure rotation about the **instantaneous axis** (which may lie outside the body).
 
 > [!example] Worked example 1: the rolling wheel
 > A wheel of radius $R$ rolls without slipping along a straight line; its centre moves with speed $V$. The contact point is at rest, so the instantaneous axis passes through it and $\Omega=V/R$ (the same for any parallel axis, by $\boldsymbol\Omega'=\boldsymbol\Omega$). A rim point at angle $\alpha$ from the contact point is at distance $2R\sin(\alpha/2)$ from the contact point, so its speed is $\Omega\cdot2R\sin(\alpha/2)=2V\sin(\alpha/2)$. At the contact point $\alpha=0$ the speed is $0$; at the horizontal point ($\alpha=90^\circ$) it is $\sqrt2\,V=1.4142\,V$; at the top ($\alpha=180^\circ$) it is $2V$ (`scripts/cm07_numbers.py` §1). The top of a rolling wheel moves at twice the speed of its axle.
@@ -75,23 +77,24 @@ The angular velocity is the same for every body-fixed system: it is an "absolute
 ## 2. Kinetic energy and the inertia tensor (LL §32)
 <span class="scope-taught">taught</span>
 
-Treat the body as particles of mass $m$ at positions $\mathbf r$ about the centre of mass. Substituting (31.2),
-
-$$T=\sum\tfrac12m(\mathbf V+\boldsymbol\Omega\times\mathbf r)^2=\tfrac12\mu V^2+\mathbf V\cdot\boldsymbol\Omega\times\sum m\mathbf r+\tfrac12\sum m(\boldsymbol\Omega\times\mathbf r)^2,$$
-
-where $\mu$ is the total mass. The cross term vanishes because $\sum m\mathbf r=0$ **only when the origin is the centre of mass**; that is why the origin is placed there. Expanding $(\boldsymbol\Omega\times\mathbf r)^2=\Omega^2r^2-(\boldsymbol\Omega\cdot\mathbf r)^2$ gives (32.1)
-
-$$T=\tfrac12\mu V^2+\tfrac12\sum m\left[\Omega^2r^2-(\boldsymbol\Omega\cdot\mathbf r)^2\right],$$
-
-the kinetic energy of the centre of mass plus the kinetic energy of rotation about it. In tensor form, with $\Omega^2=\Omega_i\Omega_k\delta_{ik}$,
-
-$$T=\tfrac12\mu V^2+\tfrac12I_{ik}\Omega_i\Omega_k,\qquad I_{ik}=\sum m\left(x_i^2\delta_{ik}-x_ix_k\right).\qquad(32.2),(32.3)$$
-
-For a continuous body $I_{ik}=\int\rho\,(x_i^2\delta_{ik}-x_ix_k)\,dV$ (32.7). The Lagrangian is $L=\tfrac12\mu V^2+\tfrac12I_{ik}\Omega_i\Omega_k-U$ (32.4), with $U$ a function of the six coordinates. The **inertia tensor** is symmetric, additive over parts of the body, and has components
-
-$$I=\begin{pmatrix}\sum m(y^2+z^2)&-\sum mxy&-\sum mxz\\-\sum mxy&\sum m(x^2+z^2)&-\sum myz\\-\sum mxz&-\sum myz&\sum m(x^2+y^2)\end{pmatrix}\qquad(32.6)$$
-
-with the diagonal entries the **moments of inertia** about the axes.
+> [!derivation] Derivation · Kinetic energy and the inertia tensor (LL §32)
+> **1.** Treat the body as particles of mass $m$ at positions $\mathbf r$ about the centre of mass. Substituting (31.2),
+>
+> $$T=\sum\tfrac12m(\mathbf V+\boldsymbol\Omega\times\mathbf r)^2=\tfrac12\mu V^2+\mathbf V\cdot\boldsymbol\Omega\times\sum m\mathbf r+\tfrac12\sum m(\boldsymbol\Omega\times\mathbf r)^2,$$
+>
+> where $\mu$ is the total mass. The cross term vanishes because $\sum m\mathbf r=0$ **only when the origin is the centre of mass**; that is why the origin is placed there. Expanding $(\boldsymbol\Omega\times\mathbf r)^2=\Omega^2r^2-(\boldsymbol\Omega\cdot\mathbf r)^2$ gives (32.1)
+>
+> $$T=\tfrac12\mu V^2+\tfrac12\sum m\left[\Omega^2r^2-(\boldsymbol\Omega\cdot\mathbf r)^2\right],$$
+>
+> **2.** the kinetic energy of the centre of mass plus the kinetic energy of rotation about it. In tensor form, with $\Omega^2=\Omega_i\Omega_k\delta_{ik}$,
+>
+> $$T=\tfrac12\mu V^2+\tfrac12I_{ik}\Omega_i\Omega_k,\qquad I_{ik}=\sum m\left(x_i^2\delta_{ik}-x_ix_k\right).\qquad(32.2),(32.3)$$
+>
+> **3.** For a continuous body $I_{ik}=\int\rho\,(x_i^2\delta_{ik}-x_ix_k)\,dV$ (32.7). The Lagrangian is $L=\tfrac12\mu V^2+\tfrac12I_{ik}\Omega_i\Omega_k-U$ (32.4), with $U$ a function of the six coordinates. The **inertia tensor** is symmetric, additive over parts of the body, and has components
+>
+> $$I=\begin{pmatrix}\sum m(y^2+z^2)&-\sum mxy&-\sum mxz\\-\sum mxy&\sum m(x^2+z^2)&-\sum myz\\-\sum mxz&-\sum myz&\sum m(x^2+y^2)\end{pmatrix}\qquad(32.6)$$
+>
+> with the diagonal entries the **moments of inertia** about the axes.
 
 ### 2.1 Principal axes
 Like any real symmetric tensor, $I_{ik}$ can be diagonalised by a choice of axes, the **principal axes**, with **principal moments** $I_1,I_2,I_3$, and then (32.8)
@@ -125,6 +128,17 @@ $$T_{\rm rot}=\tfrac12\left(I_1\Omega_1^2+I_2\Omega_2^2+I_3\Omega_3^2\right).$$
 
 > [!example] Worked example 4: a diatomic molecule as a rotator (LL §32 Problem 1a)
 > For collinear atoms $I_1=I_2=\sum_{a<b}\dfrac{m_am_b}{\mu}\,l_{ab}^2$, $I_3=0$; for two atoms this is the **reduced mass times the squared separation**: $I=\dfrac{m_1m_2}{m_1+m_2}\,l^2$. The molecule has only the two rotational degrees of freedom of a rotator, and its rotational energy is $\tfrac12I\Omega^2$.
+
+> [!example] Worked example · Why translating the rotation axis adds a mass-times-distance term
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> Take parallel axes separated by transverse vector $\mathbf d$, one through the centre of mass. Denote transverse particle coordinates from the centre by $\mathbf r_i$.
+>
+> **1.** By definition $I'=\sum_i m_i|\mathbf r_i-\mathbf d|^2$. Expand the square into a centre term, a cross term and $d^2\sum_i m_i$.
+>
+> **2.** The cross term is $-2\mathbf d\cdot\sum_i m_i\mathbf r_i=0$ by the centre-of-mass definition. Thus $I'=I_{\rm cm}+Md^2$.
+>
+> **3.** The cross term need not vanish for a starting axis through an arbitrary point. Keeping the two axes parallel is also essential to this form.
 
 ## 3. Angular momentum (LL §33)
 <span class="scope-taught">taught</span>
@@ -211,21 +225,22 @@ $$M_3^2>4I'_1\mu gl\quad\text{i.e.}\quad I_3^2\Omega_3^2>4I'_1\mu gl.$$
 ## 6. Euler's equations (LL §36)
 <span class="scope-taught">taught</span>
 
-Equations (34.1) and (34.3) refer to the fixed system; the simplest relation $M_i=I_i\Omega_i$ holds on the principal axes of the body. For any vector $\mathbf A$ the rates in the fixed and moving systems are related by (36.1)
-
-$$\frac{d\mathbf A}{dt}=\frac{d'\mathbf A}{dt}+\boldsymbol\Omega\times\mathbf A,$$
-
-so (36.2) $\dfrac{d'\mathbf P}{dt}+\boldsymbol\Omega\times\mathbf P=\mathbf F$ and $\dfrac{d'\mathbf M}{dt}+\boldsymbol\Omega\times\mathbf M=\mathbf K$. Taking components along the principal axes with $M_i=I_i\Omega_i$ gives **Euler's equations** (36.4):
-
-$$I_1\dot\Omega_1+(I_3-I_2)\Omega_2\Omega_3=K_1,\quad I_2\dot\Omega_2+(I_1-I_3)\Omega_3\Omega_1=K_2,\quad I_3\dot\Omega_3+(I_2-I_1)\Omega_1\Omega_2=K_3,$$
-
-and for free rotation $\mathbf K=0$ (36.5): $\dot\Omega_1+\dfrac{I_3-I_2}{I_1}\Omega_2\Omega_3=0$, etc. They conserve $E=\tfrac12\sum I_i\Omega_i^2$ and $M^2=\sum I_i^2\Omega_i^2$ (check by multiplying by $I_i\Omega_i$ and by $I_i^2\Omega_i$ and adding).
-
-**The free symmetric top, in the body frame.** With $I_1=I_2$ the third equation gives $\Omega_3=$ const, and the first two become $\dot\Omega_1=-\omega\Omega_2$, $\dot\Omega_2=\omega\Omega_1$ with (36.6)
-
-$$\omega=\Omega_3\,\frac{I_3-I_1}{I_1},$$
-
-so (36.7) $\Omega_1=A\cos\omega t$, $\Omega_2=A\sin\omega t$: the transverse part of $\boldsymbol\Omega$ rotates with frequency $\omega$ at constant length, and $\boldsymbol\Omega$ and $\mathbf M$ both sweep cones about the axis of the top. LL checks that this equals the Euler-angle description: $-\dot\psi=\Omega_3(I_3-I_1)/I_1$. For $I_3>I_1$ (oblate, disc-like) the sense is the same as the spin; for $I_3<I_1$ (prolate, cigar-like) it is opposite. (For a thin disc, $I_3=2I_1$, $\omega=\Omega_3$.)
+> [!derivation] Derivation · Euler's equations (LL §36)
+> **1.** Equations (34.1) and (34.3) refer to the fixed system; the simplest relation $M_i=I_i\Omega_i$ holds on the principal axes of the body. For any vector $\mathbf A$ the rates in the fixed and moving systems are related by (36.1)
+>
+> $$\frac{d\mathbf A}{dt}=\frac{d'\mathbf A}{dt}+\boldsymbol\Omega\times\mathbf A,$$
+>
+> **2.** so (36.2) $\dfrac{d'\mathbf P}{dt}+\boldsymbol\Omega\times\mathbf P=\mathbf F$ and $\dfrac{d'\mathbf M}{dt}+\boldsymbol\Omega\times\mathbf M=\mathbf K$. Taking components along the principal axes with $M_i=I_i\Omega_i$ gives **Euler's equations** (36.4):
+>
+> $$I_1\dot\Omega_1+(I_3-I_2)\Omega_2\Omega_3=K_1,\quad I_2\dot\Omega_2+(I_1-I_3)\Omega_3\Omega_1=K_2,\quad I_3\dot\Omega_3+(I_2-I_1)\Omega_1\Omega_2=K_3,$$
+>
+> **3.** and for free rotation $\mathbf K=0$ (36.5): $\dot\Omega_1+\dfrac{I_3-I_2}{I_1}\Omega_2\Omega_3=0$, etc. They conserve $E=\tfrac12\sum I_i\Omega_i^2$ and $M^2=\sum I_i^2\Omega_i^2$ (check by multiplying by $I_i\Omega_i$ and by $I_i^2\Omega_i$ and adding).
+>
+> **4.** **The free symmetric top, in the body frame.** With $I_1=I_2$ the third equation gives $\Omega_3=$ const, and the first two become $\dot\Omega_1=-\omega\Omega_2$, $\dot\Omega_2=\omega\Omega_1$ with (36.6)
+>
+> $$\omega=\Omega_3\,\frac{I_3-I_1}{I_1},$$
+>
+> **5.** so (36.7) $\Omega_1=A\cos\omega t$, $\Omega_2=A\sin\omega t$: the transverse part of $\boldsymbol\Omega$ rotates with frequency $\omega$ at constant length, and $\boldsymbol\Omega$ and $\mathbf M$ both sweep cones about the axis of the top. LL checks that this equals the Euler-angle description: $-\dot\psi=\Omega_3(I_3-I_1)/I_1$. For $I_3>I_1$ (oblate, disc-like) the sense is the same as the spin; for $I_3<I_1$ (prolate, cigar-like) it is opposite. (For a thin disc, $I_3=2I_1$, $\omega=\Omega_3$.)
 
 ## 7. The asymmetrical top (LL §37)
 <span class="scope-extra-book">extra · book</span>
@@ -239,15 +254,16 @@ The tip of $\mathbf M$ moves (in the body) on the **intersection** of the energy
 ![[fig_cm07_rigid.png|940]]
 *Figure CM7.1. A: polhodes of $\mathbf M$ on the unit sphere in the body frame for $I=(1,2,3)$; the red curves near the $x_2$ poles are the separatrix ($M^2=2EI_2$). B: tip paths of a heavy symmetric top (units $\mu gl=I'_1=1$, $M_3=3.2$, $\theta_0=60^\circ$): monotone precession with nutation ($\dot\phi_0=2.5$), loops ($-0.9$), cusps ($0$). C: a perturbation of $10^{-3}$ stays small about $x_1$ and $x_3$ and grows exponentially about $x_2$ (then oscillates).*
 
-**Time dependence.** Eliminating $\Omega_1,\Omega_3$ in favour of $\Omega_2$ and integrating the second Euler equation gives an elliptic integral; with $M^2>2EI_2$ (otherwise interchange the suffixes 1 and 3), $k^2<1$ defined by (37.9) and $\tau$ a rescaled time, LL finds (37.10)
-
-$$\Omega_1=\sqrt{\frac{2EI_3-M^2}{I_1(I_3-I_1)}}\ \mathrm{cn}\,\tau,\quad\Omega_2=\sqrt{\frac{2EI_3-M^2}{I_2(I_3-I_2)}}\ \mathrm{sn}\,\tau,\quad\Omega_3=\sqrt{\frac{M^2-2EI_1}{I_3(I_3-I_1)}}\ \mathrm{dn}\,\tau,$$
-
-Jacobian elliptic functions with period $4K$ in $\tau$, $K$ the complete elliptic integral of the first kind (37.11), so the period in $t$ is (37.12)
-
-$$T=4K\sqrt{\frac{I_1I_2I_3}{(I_3-I_2)(M^2-2EI_1)}},\qquad k^2=\frac{(I_2-I_1)(2EI_3-M^2)}{(I_3-I_2)(M^2-2EI_1)}.$$
-
-For $I_1=I_2$, $k^2\to0$, $K\to\pi/2$ and the functions become circular, recovering §6. At $M^2=2EI_3$ or $2EI_1$ the rotation is uniform about $x_3$ or $x_1$. **Absolute motion.** With $Z$ along $\mathbf M$ the angles $\theta,\psi$ are periodic with the same period $T$ ((37.13)-(37.15)), but $\phi(t)$ is the sum of two periodic motions with incommensurable periods (37.17)-(37.20), so **the top never returns exactly to its original orientation**.
+> [!derivation] Derivation · The asymmetrical top (LL §37)
+> **1.** **Time dependence.** Eliminating $\Omega_1,\Omega_3$ in favour of $\Omega_2$ and integrating the second Euler equation gives an elliptic integral; with $M^2>2EI_2$ (otherwise interchange the suffixes 1 and 3), $k^2<1$ defined by (37.9) and $\tau$ a rescaled time, LL finds (37.10)
+>
+> $$\Omega_1=\sqrt{\frac{2EI_3-M^2}{I_1(I_3-I_1)}}\ \mathrm{cn}\,\tau,\quad\Omega_2=\sqrt{\frac{2EI_3-M^2}{I_2(I_3-I_2)}}\ \mathrm{sn}\,\tau,\quad\Omega_3=\sqrt{\frac{M^2-2EI_1}{I_3(I_3-I_1)}}\ \mathrm{dn}\,\tau,$$
+>
+> **2.** Jacobian elliptic functions with period $4K$ in $\tau$, $K$ the complete elliptic integral of the first kind (37.11), so the period in $t$ is (37.12)
+>
+> $$T=4K\sqrt{\frac{I_1I_2I_3}{(I_3-I_2)(M^2-2EI_1)}},\qquad k^2=\frac{(I_2-I_1)(2EI_3-M^2)}{(I_3-I_2)(M^2-2EI_1)}.$$
+>
+> **3.** For $I_1=I_2$, $k^2\to0$, $K\to\pi/2$ and the functions become circular, recovering §6. At $M^2=2EI_3$ or $2EI_1$ the rotation is uniform about $x_3$ or $x_1$. **Absolute motion.** With $Z$ along $\mathbf M$ the angles $\theta,\psi$ are periodic with the same period $T$ ((37.13)-(37.15)), but $\phi(t)$ is the sum of two periodic motions with incommensurable periods (37.17)-(37.20), so **the top never returns exactly to its original orientation**.
 
 > [!example] Worked example 7: an asymmetrical top, checked (🔵)
 > $I=(1,2,3)$, $\boldsymbol\Omega_0=(0.5,0.9,0.4)$. Then $E=1.175$, $M^2=4.93$; $2EI_1=2.35<4.93<7.05=2EI_3$ ✓ and $M^2>2EI_2=4.70$, so the formulas apply as printed. $k^2=0.821705$, $K(k)=2.309586$, so (37.12) gives $T=14.088340$. Integrating Euler's equations numerically gives a period of $\Omega_1(t)$ of **$14.088333$**, and the maximum of $\Omega_2$ is $\sqrt{(2EI_3-M^2)/I_2(I_3-I_2)}=1.02956$ in both. For the other branch ($M^2<2EI_2$, $\boldsymbol\Omega_0=(1,0.3,0.2)$, suffixes $1\leftrightarrow3$ interchanged in $k^2$ and $T$) the formula gives $10.98886$ and the integration $10.98883$. The period of $\Omega_3\propto\mathrm{dn}$ is $T/2$, which is why the check above times $\Omega_1,\Omega_2$.

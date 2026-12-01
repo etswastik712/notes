@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Ring-Opening Polymerization of Hexachlorocyclotriphosphazene
 
-The uncatalyzed thermal conversion of cyclic hexachlorocyclotriphosphazene at 210–250 °C into linear poly(dichlorophosphazene), providing a reactive precursor backbone that readily undergoes macromolecular nucleophilic substitution.
+> [!result] Source note
+> The uncatalyzed thermal conversion of cyclic hexachlorocyclotriphosphazene at 210–250 °C into linear poly(dichlorophosphazene), providing a reactive precursor backbone that readily undergoes macromolecular nucleophilic substitution.
 
 ## Links
 - needs:: [[zettel/cyclophosphazenes]] — Hexachlorocyclotriphosphazene (NPCl2)3 is the cyclic monomer cleaved to generate linear polymer chains

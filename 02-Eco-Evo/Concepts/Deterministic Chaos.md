@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, extra/book, src/slides, src/paper,
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** chaos as one outcome of simple density-dependent maps; the slides' 'does chaos exist in nature?' puzzle ([[04_PopDyn_Chaos_18Aug_2026.pdf#page=3|slide 3]])  ·  🟡 **extra · book:** May (1976); Crichton's *Jurassic Park* extracts on SDIC and fractals (fun, non-technical)
 
+> [!definition] Definition
+> **Deterministic chaos** is bounded, aperiodic behaviour of a deterministic system with **sensitive dependence on initial conditions (SDIC)**: two nearby trajectories separate roughly as $e^{\Lambda t}$ with Lyapunov exponent $\Lambda>0$. The system has no noise; the unpredictability is the system's own.
+
 > [!intuition] In one picture
 > A rule with no randomness can still be unpredictable in practice: any tiny error in the starting value doubles again and again until the forecast is worthless.
-
-> [!key] Definition
-> **Deterministic chaos** is bounded, aperiodic behaviour of a deterministic system with **sensitive dependence on initial conditions (SDIC)**: two nearby trajectories separate roughly as $e^{\Lambda t}$ with Lyapunov exponent $\Lambda>0$. The system has no noise; the unpredictability is the system's own.
 
 ## Lyapunov exponent and forecast horizon
 Two orbits starting $\delta_0$ apart separate as $\delta_t\approx\delta_0e^{\Lambda t}$; $\Lambda=\lim\frac1T\sum\ln|g'(n_t)|$. Ricker, $K=100$: $\Lambda=-1.20,\ -0.90,\ -0.58$ at $r=1.3,\ 2.3,\ 2.6$ (stable point or cycles); $+0.39$ at $r=3.0$; $+0.42$ at $r=3.3$; $-0.07$ at $r=3.6$ (a window). A forecast loses its value when the error reaches the size of the attractor, after $t^*\approx\ln(\Delta/\delta_0)/\Lambda$.

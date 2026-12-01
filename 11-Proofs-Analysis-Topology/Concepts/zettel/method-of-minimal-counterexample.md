@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Method of Minimal Counterexample
 
-A proof technique where one assumes the set of counterexamples to a proposition is non-empty, invokes the Well-Ordering Principle to choose its minimal element, and produces a strictly smaller counterexample to achieve a contradiction.
+> [!result] Source note
+> A proof technique where one assumes the set of counterexamples to a proposition is non-empty, invokes the Well-Ordering Principle to choose its minimal element, and produces a strictly smaller counterexample to achieve a contradiction.
 
 $$S = \{n \in \mathbb{N} : P(n) \text{ is false}\}, \quad m = \min S$$
 

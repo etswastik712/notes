@@ -79,7 +79,8 @@ Expand $S[q+\epsilon\eta]$ to first order (LL (2.4)-(2.5); Alam §1.1):
 
 $$\delta S=\int_{t_1}^{t_2}\Bigl(\frac{\partial L}{\partial q}\,\delta q+\frac{\partial L}{\partial\dot q}\,\delta\dot q\Bigr)\mathrm dt .$$
 
-Since variation and time derivative commute, $\delta\dot q=\tfrac{\mathrm d}{\mathrm dt}\delta q$, and integrating the second term by parts gives
+> [!derivation] Derivation
+> Since variation and time derivative commute, $\delta\dot q=\tfrac{\mathrm d}{\mathrm dt}\delta q$, and integrating the second term by parts gives
 
 $$\delta S=\Bigl[\frac{\partial L}{\partial\dot q}\,\delta q\Bigr]_{t_1}^{t_2}+\int_{t_1}^{t_2}\Bigl(\frac{\partial L}{\partial q}-\frac{\mathrm d}{\mathrm dt}\frac{\partial L}{\partial\dot q}\Bigr)\delta q\,\mathrm dt .\tag{2.2}$$
 
@@ -87,8 +88,13 @@ The boundary term vanishes because $\delta q(t_1)=\delta q(t_2)=0$. What remains
 
 > [!theorem] Fundamental lemma of the calculus of variations
 > If $f$ is continuous on $[t_1,t_2]$ and $\int_{t_1}^{t_2}f\,\eta\,\mathrm dt=0$ for every smooth $\eta$ with $\eta(t_1)=\eta(t_2)=0$, then $f\equiv0$.
+
+> [!proof] Proof · Fundamental lemma of the calculus of variations
+> **1.** If $f(t_0)>0$ at an interior point, then $f>0$ on a small interval $I\ni t_0$.
 >
-> *Proof.* If $f(t_0)>0$ at an interior point, then $f>0$ on a small interval $I\ni t_0$. Choose a smooth bump $\eta\ge0$ supported in $I$ with $\eta(t_0)>0$. Then $\int f\eta>0$, a contradiction; the case $f(t_0)<0$ is identical, and continuity extends the result to the endpoints. ∎
+> **2.** Choose a smooth bump $\eta\ge0$ supported in $I$ with $\eta(t_0)>0$.
+>
+> **3.** Then $\int f\eta>0$, a contradiction; the case $f(t_0)<0$ is identical, and continuity extends the result to the endpoints. ∎
 
 The **Euler-Lagrange equation** (LL (2.6), "Lagrange's equations" in mechanics):
 
@@ -121,6 +127,17 @@ These two are the seeds of CM03.
 * **Second derivatives.** For $L(q,\dot q,\ddot q)$ integrate by parts twice (requiring $\delta q=\delta\dot q=0$ at the ends):
 $$\frac{\partial L}{\partial q}-\frac{\mathrm d}{\mathrm dt}\frac{\partial L}{\partial\dot q}+\frac{\mathrm d^2}{\mathrm dt^2}\frac{\partial L}{\partial\ddot q}=0 .$$
 The equations of motion are then fourth order, so Newtonian mechanics (second order) corresponds to $L$ depending on $q,\dot q$ only.
+
+> [!example] Worked example · Why the endpoint term is a physical condition
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> Compare nearby trajectories $q+\varepsilon h$ in a one-dimensional mechanical action. The allowed endpoint variations specify which experiment is being modelled.
+>
+> **1.** At first order the velocity-dependent term is $\int L_{\dot q}\dot h\,dt$. Product differentiation gives $[L_{\dot q}h]_{t_i}^{t_f}-\int (dL_{\dot q}/dt)h\,dt$.
+>
+> **2.** When both endpoints are fixed, $h=0$ there and a bump in the interior tests only $L_q-dL_{\dot q}/dt$. Vanishing for all such bumps gives the Euler–Lagrange equation.
+>
+> **3.** If the last endpoint is freely variable at fixed time and the action has no end cost, the remaining independent variation instead requires $L_{\dot q}(t_f)=0$. The interior equation survives the changed experiment.
 
 ## 3. Three classic problems (🟡)
 ### 3.1 Shortest path in the plane
@@ -264,13 +281,14 @@ $$\boxed{\;S[q+\epsilon\eta_n]-S[q]=\tfrac12\epsilon^2\delta^2S=\frac{mT}{4}\,\e
 > The fact that stationarity, not minimality, is what matters is why the same principle survives into quantum mechanics: in a path integral all paths contribute with phase $e^{iS/\hbar}$, and as $\hbar\to0$ only paths with $\delta S=0$ survive constructively.
 
 ## 7. Why this Lagrangian? Inertial frames (LL §§3-4)
-Choose an **inertial frame**, one in which space is homogeneous and isotropic and time homogeneous (LL p. 5). For a free particle $L$ then cannot depend on $\mathbf r$ or $t$ (homogeneity) nor on the direction of $\mathbf v$ (isotropy): $L=L(v^2)$ (LL (3.1)). Since $\partial L/\partial\mathbf r=0$, (2.3) reads $\tfrac{\mathrm d}{\mathrm dt}\,\partial L/\partial\mathbf v=0$, so $\partial L/\partial\mathbf v$ is constant; being a function of $\mathbf v$ only, this means $\mathbf v$ is constant: the **law of inertia**.
-
-Now impose **Galileo's relativity principle**: the laws of mechanics are the same in all inertial frames related by $\mathbf r=\mathbf r'+\mathbf Vt$, $t=t'$ (LL (3.3)-(3.4)). For an infinitesimal boost $\mathbf v'=\mathbf v+\boldsymbol\epsilon$ the Lagrangian may change only by a total time derivative of a function of coordinates and time (LL §4):
-
-$$L(v'^2)=L(v^2+2\mathbf v\cdot\boldsymbol\epsilon+\epsilon^2)\simeq L(v^2)+\frac{\partial L}{\partial v^2}\,2\mathbf v\cdot\boldsymbol\epsilon .$$
-
-The last term is linear in $\mathbf v$; it is a total derivative ($\mathbf v\cdot\boldsymbol\epsilon=\mathrm d(\mathbf r\cdot\boldsymbol\epsilon)/\mathrm dt$) only if its coefficient $\partial L/\partial v^2$ is independent of $\mathbf v$. Hence $L=\tfrac12mv^2$ with a constant $m$. A finite boost checks this: $\tfrac12m(\mathbf v+\mathbf V)^2=\tfrac12mv^2+\tfrac{\mathrm d}{\mathrm dt}\bigl(m\mathbf V\cdot\mathbf r+\tfrac12mV^2t\bigr)$ ✓. For a closed system of interacting particles, LL §5 adds $-U$ to the sum of free Lagrangians, giving (5.1) above.
+> [!derivation] Derivation · Why this Lagrangian? Inertial frames (LL §§3-4)
+> **1.** Choose an **inertial frame**, one in which space is homogeneous and isotropic and time homogeneous (LL p. 5). For a free particle $L$ then cannot depend on $\mathbf r$ or $t$ (homogeneity) nor on the direction of $\mathbf v$ (isotropy): $L=L(v^2)$ (LL (3.1)). Since $\partial L/\partial\mathbf r=0$, (2.3) reads $\tfrac{\mathrm d}{\mathrm dt}\,\partial L/\partial\mathbf v=0$, so $\partial L/\partial\mathbf v$ is constant; being a function of $\mathbf v$ only, this means $\mathbf v$ is constant: the **law of inertia**.
+>
+> **2.** Now impose **Galileo's relativity principle**: the laws of mechanics are the same in all inertial frames related by $\mathbf r=\mathbf r'+\mathbf Vt$, $t=t'$ (LL (3.3)-(3.4)). For an infinitesimal boost $\mathbf v'=\mathbf v+\boldsymbol\epsilon$ the Lagrangian may change only by a total time derivative of a function of coordinates and time (LL §4):
+>
+> $$L(v'^2)=L(v^2+2\mathbf v\cdot\boldsymbol\epsilon+\epsilon^2)\simeq L(v^2)+\frac{\partial L}{\partial v^2}\,2\mathbf v\cdot\boldsymbol\epsilon .$$
+>
+> **3.** The last term is linear in $\mathbf v$; it is a total derivative ($\mathbf v\cdot\boldsymbol\epsilon=\mathrm d(\mathbf r\cdot\boldsymbol\epsilon)/\mathrm dt$) only if its coefficient $\partial L/\partial v^2$ is independent of $\mathbf v$. Hence $L=\tfrac12mv^2$ with a constant $m$. A finite boost checks this: $\tfrac12m(\mathbf v+\mathbf V)^2=\tfrac12mv^2+\tfrac{\mathrm d}{\mathrm dt}\bigl(m\mathbf V\cdot\mathbf r+\tfrac12mV^2t\bigr)$ ✓. For a closed system of interacting particles, LL §5 adds $-U$ to the sum of free Lagrangians, giving (5.1) above.
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: Brachistochrone: which path is fastest?

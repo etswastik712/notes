@@ -12,12 +12,12 @@ tags: [subject/group-theory, type/concept, status/draft]
 > [!info] Source
 > Kurzweil–Stellmacher; written up in [[GT05 Actions Conjugation and Sylow Theorems]].
 
-> [!intuition] In one picture
-> $|G|=|Z(G)|+\sum|G:C_G(x_i)|$ over non-central classes.
-
-> [!key] Key facts
+> [!result] Key facts
 > - Gives $Z(P)\ne1$ for $p$-groups, so order $p^2$ is Abelian.
 > - Used in the induction proof of Sylow existence.
+
+> [!intuition] In one picture
+> $|G|=|Z(G)|+\sum|G:C_G(x_i)|$ over non-central classes.
 
 Used in: [[GT05 Actions Conjugation and Sylow Theorems]]. Related: [[Conjugacy Class]] · [[Sylow Theorems]].
 

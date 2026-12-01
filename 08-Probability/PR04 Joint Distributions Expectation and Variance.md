@@ -86,7 +86,7 @@ $$P[X_1=a_i]=\sum_jp(a_i,b_j),\qquad P[X_2=b_j]=\sum_ip(a_i,b_j).$$
 > For any random variables $X_1,X_2$ on the same sample space (discrete or not, **dependent or not**),
 > $$E[X_1+X_2]=E[X_1]+E[X_2],\qquad\text{hence}\quad E\Big[\sum_{i=1}^na_iX_i+b\Big]=\sum_ia_iE[X_i]+b .$$
 
-> [!derivation] Proof for discrete variables (class notes)
+> [!proof] Proof for discrete variables (class notes)
 > With joint pmf $p$,
 > $$E[X_1+X_2]=\sum_i\sum_j(a_i+b_j)p(a_i,b_j)=\sum_ia_i\underbrace{\sum_jp(a_i,b_j)}_{=P[X_1=a_i]}+\sum_jb_j\underbrace{\sum_ip(a_i,b_j)}_{=P[X_2=b_j]}=E[X_1]+E[X_2],$$
 > where the order of the (absolutely convergent) sums was interchanged and the marginals were recognised. No independence was used.
@@ -112,13 +112,14 @@ $$P[X_1=a_i]=\sum_jp(a_i,b_j),\qquad P[X_2=b_j]=\sum_ip(a_i,b_j).$$
 > [!intuition] Variance is the typical squared distance from the mean
 > It measures spread in *squared* units; the standard deviation takes the root to get back to the units of $X$. $\mathrm{Var}(X)=E[X^2]-(E[X])^2$ is the shortcut.
 
-> [!key] Definitions
+> [!definition] Definitions
 > The **$n$-th (raw) moment** is $E[X^n]=\sum_ix_i^np(x_i)$ ($E[X]$ is the first moment); the **$n$-th central moment** is $E[(X-E[X])^n]$. The **variance** is the second central moment,
 > $$\mathrm{Var}[X]=E\big[(X-\mu)^2\big]=E[X^2]-(E[X])^2,\qquad\sigma=\sqrt{\mathrm{Var}[X]}\ (\text{standard deviation}).$$
 
-> [!derivation] The shortcut and the scaling rule
-> With $\mu=E[X]$: $E[(X-\mu)^2]=E[X^2-2\mu X+\mu^2]=E[X^2]-2\mu E[X]+\mu^2=E[X^2]-\mu^2$ (linearity, $\mu$ constant).
-> For constants $a,b$: $E[aX+b]=a\mu+b$, so $(aX+b)-E[aX+b]=a(X-\mu)$ and $\mathrm{Var}[aX+b]=a^2\mathrm{Var}[X]$. A shift does not change the spread; a scale $a$ multiplies it by $a^2$.
+> [!derivation] Derivation · The shortcut and the scaling rule
+> **1.** With $\mu=E[X]$: $E[(X-\mu)^2]=E[X^2-2\mu X+\mu^2]=E[X^2]-2\mu E[X]+\mu^2=E[X^2]-\mu^2$ (linearity, $\mu$ constant).
+>
+> **2.** For constants $a,b$: $E[aX+b]=a\mu+b$, so $(aX+b)-E[aX+b]=a(X-\mu)$ and $\mathrm{Var}[aX+b]=a^2\mathrm{Var}[X]$. A shift does not change the spread; a scale $a$ multiplies it by $a^2$.
 
 > [!example] A fair die
 > $E[X]=\tfrac72$, $E[X^2]=\tfrac{91}6$, $\mathrm{Var}[X]=\tfrac{91}6-\tfrac{49}4=\tfrac{35}{12}=2.917$. For the sum of two independent dice, $\mathrm{Var}=2\cdot\tfrac{35}{12}=\tfrac{35}6=5.833$ (recomputed from the 36-point space), and $\mathrm{Var}[2X+3]=4\cdot\tfrac{35}{12}=11.67$.
@@ -134,23 +135,25 @@ $$P[X_1=a_i]=\sum_jp(a_i,b_j),\qquad P[X_2=b_j]=\sum_ip(a_i,b_j).$$
 
 The trick: compute $E[X(X-1)]$ (the second **factorial moment**) because $x(x-1)$ cancels against $x!$; then $E[X^2]=E[X(X-1)]+E[X]$.
 
-> [!derivation] Binomial$(n,p)$, $q=1-p$
+> [!derivation] Derivation · Binomial$(n,p)$, $q=1-p$
 > $E[X(X-1)]=\sum_{k\ge2}k(k-1)\binom nkp^kq^{n-k}=n(n-1)p^2\sum_{k\ge2}\binom{n-2}{k-2}p^{k-2}q^{n-k}=n(n-1)p^2$, using $k(k-1)\binom nk=n(n-1)\binom{n-2}{k-2}$. Hence $E[X^2]=n(n-1)p^2+np$ and
 > $$\mathrm{Var}[X]=n(n-1)p^2+np-n^2p^2=np(1-p).$$
 
-> [!derivation] Poisson$(\lambda)$
+> [!derivation] Derivation · Poisson$(\lambda)$
 > $E[X(X-1)]=\sum_{k\ge2}k(k-1)e^{-\lambda}\dfrac{\lambda^k}{k!}=\lambda^2e^{-\lambda}\sum_{k\ge2}\dfrac{\lambda^{k-2}}{(k-2)!}=\lambda^2$. So $E[X^2]=\lambda^2+\lambda$ and $\mathrm{Var}[X]=\lambda$: **mean = variance**.
 > **Recursion** (sheet problem 6): $E[X^n]=\sum_{k\ge1}k^ne^{-\lambda}\tfrac{\lambda^k}{k!}=\lambda\sum_{k\ge1}k^{n-1}e^{-\lambda}\tfrac{\lambda^{k-1}}{(k-1)!}=\lambda E[(X+1)^{n-1}]$. Hence $E[X^2]=\lambda(E[X]+1)=\lambda^2+\lambda$ and
 > $$E[X^3]=\lambda E[(X+1)^2]=\lambda\big(E[X^2]+2E[X]+1\big)=\lambda^3+3\lambda^2+\lambda .$$
 > For $\lambda=2$: $E[X^3]=22$ (series check: $22.000$).
 
-> [!derivation] Geometric$(p)$
+> [!derivation] Derivation · Geometric$(p)$
 > $E[X(X-1)]=\sum_{n\ge2}n(n-1)q^{n-1}p=pq\dfrac{d^2}{dq^2}\sum_{n\ge0}q^n=pq\cdot\dfrac2{(1-q)^3}=\dfrac{2q}{p^2}$, so $E[X^2]=\dfrac{2q}{p^2}+\dfrac1p$ and
 > $$\mathrm{Var}[X]=\frac{2q}{p^2}+\frac1p-\frac1{p^2}=\frac{q}{p^2}=\frac{1-p}{p^2}.$$
 > For $p=0.25$: $12$.
 
-> [!derivation] Negative binomial$(r,p)$ (trials to the $r$-th success)
-> Use $n\binom{n-1}{r-1}=r\binom nr$. Then $E[Y^m]=\sum_{n\ge r}n^m\binom{n-1}{r-1}p^rq^{n-r}=\dfrac rp\sum_{n\ge r}n^{m-1}\binom nrp^{r+1}q^{n-r}=\dfrac rpE[(Z-1)^{m-1}]$ with $Z\sim$ NegBin$(r+1,p)$ (shift $n=z-1$). So $E[Y]=r/p$ and $E[Y^2]=\dfrac rp\big(E[Z]-1\big)=\dfrac rp\Big(\dfrac{r+1}p-1\Big)$, giving
+> [!derivation] Derivation · Negative binomial$(r,p)$ (trials to the $r$-th success)
+> **1.** Use $n\binom{n-1}{r-1}=r\binom nr$. Then $E[Y^m]=\sum_{n\ge r}n^m\binom{n-1}{r-1}p^rq^{n-r}=\dfrac rp\sum_{n\ge r}n^{m-1}\binom nrp^{r+1}q^{n-r}=\dfrac rpE[(Z-1)^{m-1}]$ with $Z\sim$ NegBin$(r+1,p)$ (shift $n=z-1$).
+>
+> **2.** So $E[Y]=r/p$ and $E[Y^2]=\dfrac rp\big(E[Z]-1\big)=\dfrac rp\Big(\dfrac{r+1}p-1\Big)$, giving
 > $$\mathrm{Var}[Y]=\frac{r(r+1)}{p^2}-\frac rp-\frac{r^2}{p^2}=\frac{r(1-p)}{p^2}.$$
 > For $r=3$, $p=0.4$: $11.25$ (series check: $11.250$).
 
@@ -184,7 +187,7 @@ Unless $g$ is one-to-one, several $x_i$ map to the same $y$ and their masses add
 > $$\mathrm{Var}\Big[\sum_iX_i\Big]=\sum_i\mathrm{Var}[X_i]+2\sum_{i<j}\mathrm{Cov}(X_i,X_j).$$
 > If $X,Y$ are **independent**, then $E[XY]=E[X]E[Y]$, so $\mathrm{Cov}=0$ and the variance of a sum is the sum of the variances. Zero covariance does **not** imply independence (the $X$, $X^2$ example above).
 
-> [!derivation] Proof of the formula for two variables
+> [!proof] Proof of the formula for two variables
 > $\mathrm{Var}[X+Y]=E[(X+Y)^2]-(E[X]+E[Y])^2=E[X^2]-E[X]^2+E[Y^2]-E[Y]^2+2\big(E[XY]-E[X]E[Y]\big)$. For independent discrete $X,Y$: $E[XY]=\sum_{i,j}a_ib_jp(a_i)p(b_j)=E[X]E[Y]$.
 
 > [!example] What it buys
@@ -230,7 +233,7 @@ Unless $g$ is one-to-one, several $x_i$ map to the same $y$ and their masses add
 9. **A transformation.** $X$ is uniform on $\{-1,0,1,2\}$. Find the pmf, mean and variance of $Y=X^2$ and of $Z=|X-1|$.
 10. **Coupons.** There are 8 equally likely coupon types. Find the expected number of draws to complete the set, the expected number of distinct types after 12 draws, and the expected number of draws needed to obtain 5 distinct types.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. Ordered pair $(2,5)$ or $(5,2)$: $P[X=2,Y=5]=\tfrac2{36}=\tfrac1{18}$. $P[X=Y]=\tfrac6{36}=\tfrac16$. $P[X=1]=\tfrac{11}{36}$, $P[X=6]=\tfrac1{36}$.
 > 2. Marginals: $P[X=0]=0.5$, $P[X=1]=0.5$; $P[Y=0]=0.6$, $P[Y=1]=0.4$; every cell equals the product ($0.5\cdot0.6=0.3$, $0.5\cdot0.4=0.2$): independent. For dependence take $p(0,0)=0.4$, $p(0,1)=0.1$, $p(1,0)=0.2$, $p(1,1)=0.3$: then $P[X=0]P[Y=0]=0.5\cdot0.6=0.3\ne0.4$.
 > 3. Each draw is red w.p. $0.4$: $E=5\cdot0.4=2$. Reds before the first blue: let $I_i$ = "red ball $i$ comes before all 6 blue balls", probability $\tfrac17$ (it is first among that ball and the 6 blues); $E=4\cdot\tfrac17=0.571$.

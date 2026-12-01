@@ -12,7 +12,7 @@ tags: [subject/climate, type/concept, taught, extra/book, extra/beyond, src/suha
 
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
-> [!key] Definition
+> [!definition] Definition
 > The **subtropical jet** is a narrow band of strong westerly wind near **30° latitude** at **~200 hPa (~10 km)**, on the poleward flank of the Hadley cell. It is strongest in the **winter** hemisphere.
 
 - **Strength:** zonal-mean speed ~30 m s⁻¹; instantaneous local maxima ~50 m s⁻¹ (the jet meanders in longitude and time, so averaging smooths it). A weaker jet (~20 m s⁻¹) lies near 45° in the summer hemisphere.

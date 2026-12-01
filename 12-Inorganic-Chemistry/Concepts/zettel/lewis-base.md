@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Lewis Base
 
-An electron pair donor that supplies an electron pair to an acceptor species to form a coordination bond or adduct.
+> [!result] Source note
+> An electron pair donor that supplies an electron pair to an acceptor species to form a coordination bond or adduct.
 
 ## Links
 - contrasts-with:: [[zettel/lewis-acid]] — Lewis bases supply the electron pair accepted by Lewis acids in coordinate complexation

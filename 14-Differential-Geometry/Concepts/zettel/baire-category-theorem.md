@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Baire Category Theorem
 
-In a locally compact Hausdorff space or a complete metric space, any countable union of nowhere dense subsets has empty interior.
+> [!theorem] Theorem
+> In a locally compact Hausdorff space or a complete metric space, any countable union of nowhere dense subsets has empty interior.
 
 ## Links
 - used-in:: [[zettel/global-rank-theorem]] — Used in the proof of the Global Rank Theorem to show that a smooth map of deficient rank cannot have a surjective image with non-empty interior

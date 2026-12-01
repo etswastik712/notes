@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, taught, extra/beyond, src/lecture-notes, src/ow
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[PH2113_states_operators_notes.pdf#page=7|SO §7]], [[PH2113_matrices_expectation_uncertainty.pdf#page=2|MX §4, §6]], the oscillator values in [[Harmonic_oscillator.pdf#page=12|lecture pp.12–13]] and [[Tutorial3.pdf#page=1|Tutorial III]]. · 🔵 **extra · beyond:** the probability dictionary, time dependence, the oscillator recipe.
 
+> [!definition] Definition
+> $\langle A\rangle=\sum_a|c_a|^2a=\displaystyle\int\Psi^*\hat A\Psi\,\mathrm dx=\langle\Psi|\hat A|\Psi\rangle$. E.g. $\langle x\rangle=\int x|\Psi|^2\mathrm dx$, $\ \langle p\rangle=\int\Psi^*(-i\hbar\partial_x)\Psi\,\mathrm dx$, $\ \langle E\rangle=\sum|c_n|^2E_n$.
+
 > [!intuition] In one picture
 > The average of many measurements on identically prepared systems; it need not be a result that any single measurement can give.
-
-> [!key] Definition
-> $\langle A\rangle=\sum_a|c_a|^2a=\displaystyle\int\Psi^*\hat A\Psi\,\mathrm dx=\langle\Psi|\hat A|\Psi\rangle$. E.g. $\langle x\rangle=\int x|\Psi|^2\mathrm dx$, $\ \langle p\rangle=\int\Psi^*(-i\hbar\partial_x)\Psi\,\mathrm dx$, $\ \langle E\rangle=\sum|c_n|^2E_n$.
 
 ## Three equivalent forms
 - **Spectral:** expand $\Psi=\sum c_a\phi_a$ in eigenstates of $\hat A$; then $\langle A\rangle=\sum|c_a|^2a$ (Born rule weights).

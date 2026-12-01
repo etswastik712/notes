@@ -20,7 +20,7 @@ tags: [subject/landscapes, type/concept, taught, src/slides, status/draft]
 
 ![[dec_036.jpg|360]]
 
-> [!key] Key facts
+> [!result] Key facts
 > - Product of intense tropical weathering: silica and bases leached, Fe/Al oxides remain (slide 36, Ollier and Sheth 2008).
 > - The duricrust armours the surface, so mesa tops are often laterite caps on planation surfaces.
 > - Links to chemical weathering in [[LS11 Weathering and Regolith]].

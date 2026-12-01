@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, extra/beyond, src/slides, src/own,
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the slide's 'social facilitation in food finding' as a possible cause of the pigeon's collapse ([[07_Conservation Biology.pdf#page=12|slide 12]])  ·  🔵 **extra · beyond:** the strong Allee effect and its model
 
+> [!definition] Definition
+> An **Allee effect** is positive density dependence at low density: per capita growth *increases* with $N$ for small $N$. A strong Allee effect has a threshold $A$ below which the population declines to extinction, e.g. $\dot N=rN\,(N/A-1)(1-N/K)$, which is bistable (0 and $K$ stable, $A$ unstable).
+
 > [!intuition] In one picture
 > Some species do worse when rare: it is harder to find mates, defend against predators or find food.
-
-> [!key] Definition
-> An **Allee effect** is positive density dependence at low density: per capita growth *increases* with $N$ for small $N$. A strong Allee effect has a threshold $A$ below which the population declines to extinction, e.g. $\dot N=rN\,(N/A-1)(1-N/K)$, which is bistable (0 and $K$ stable, $A$ unstable).
 
 ## The model, thresholds and a harvest fold
 Per-capita growth with a strong Allee effect: $g(N)=r(N/A-1)(1-N/K)$, negative for $N<A$, positive for $A<N<K$, with equilibria $0$ (stable), $A$ (unstable) and $K$ (stable). A **weak** Allee effect has $g$ rising with $N$ at low density but positive throughout (slower, no threshold). Mechanisms: difficulty finding mates, cooperative defence or feeding, **social facilitation in food finding** (passenger pigeon), predator saturation, and conspecific-dependent habitat modification.

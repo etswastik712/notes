@@ -14,12 +14,12 @@ tags: [subject/climate, type/concept, taught, extra/beyond, src/suhas-pre, statu
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** $T_v=T/[1-(e/p)(1-\varepsilon)]$ and its meaning (Suhas pre-midsem; W&H §3.1.1) · 🔵 **extra:** the exact form $T_v=T(1+0.608\,q)$, buoyancy use
 
-> [!intuition] In one picture
-> Water vapour molecules (18) replace heavier N₂/O₂ (28–32), so humid air is **lighter** than dry air at the same $p$ and $T$. $T_v$ is the temperature dry air would need to be that light.
-
-> [!key] Definition
+> [!definition] Definition
 > $T_v$ is the temperature that dry air would need to have in order to have the density of the actual moist air at the same pressure, so that $p=\rho R_dT_v$:
 > $$T_v=\frac{T}{1-\dfrac ep(1-\varepsilon)}=T(1+0.608\,q),\qquad\varepsilon=\frac{M_w}{M_d}=0.622.$$
+
+> [!intuition] In one picture
+> Water vapour molecules (18) replace heavier N₂/O₂ (28–32), so humid air is **lighter** than dry air at the same $p$ and $T$. $T_v$ is the temperature dry air would need to be that light.
 
 - $T_v\ge T$, equal only for dry air. $R_m=R_d(1+0.608\,q)$.
 - Saturated tropical air at 30 °C, 1000 hPa: $q=26.8$ g kg⁻¹ ⇒ $T_v-T=4.95$ K, density 1.6 % lower than dry.

@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Diagonal Traversal Enumeration
 
-A technique to enumerate pairs of natural numbers or fractions m/n by traversing an infinite 2D array along successive finite anti-diagonals where m + n is constant.
+> [!result] Source note
+> A technique to enumerate pairs of natural numbers or fractions m/n by traversing an infinite 2D array along successive finite anti-diagonals where m + n is constant.
 
 $$m + n = k$$
 

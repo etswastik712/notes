@@ -12,7 +12,7 @@ tags: [subject/climate, type/concept, taught, extra/book, src/suhas-post, status
 
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span>
 
-> [!key] Definition
+> [!definition] Definition
 > The low-level zonal-mean winds are **easterly in the tropics** (equatorward of ~30°) and **westerly in mid-latitudes** (poleward of ~30°), but much weaker than the winds aloft (a few m s⁻¹, weakened by surface friction). The low-level tropical easterlies are the **trade winds**: north-easterly in the Northern Hemisphere, south-easterly in the Southern.
 
 - **Why NE?** The return branch of the [[Hadley Cell]] flows toward the equator; Coriolis turns it to its right in the NH (westward component), so equatorward + westward = north-easterly. In the angular-momentum picture the air comes from where the ground moves slowly to where it moves fast, so it **lags** the ground (easterly).

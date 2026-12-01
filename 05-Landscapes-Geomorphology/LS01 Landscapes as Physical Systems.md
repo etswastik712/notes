@@ -68,7 +68,7 @@ Slide 8 adds the *language* of the model: mass conservation, force balance, stea
 > 2. **Transport rules.** Material is moved by body forces (gravity) and surface tractions (stresses); *how fast* depends on the **rheology**, the relation between strain rate and stress. Different materials have different rheologies (see the table below).
 > 3. **Event size and frequency.** A landscape feels many small events and a few huge ones; the question is which do the *work* (§ "Which events build the landscape?" below).
 
-> [!derivation] 🔵 Extra (my derivation): the master equation behind principle 1
+> [!derivation] Derivation · 🔵 Extra (my derivation): the master equation behind principle 1
 > Take a control volume with cross-section $A$ and length $\mathrm dx$ along $x$, containing a quantity of density $c$ (per unit volume). Let $q(x,t)$ be the flux (quantity per unit area per unit time) in $+x$ and $P$ the net production per unit volume per time (negative for decay). In $\mathrm dt$: change $=$ in $-$ out $+$ production, so
 > $$\frac{\partial(cA\,\mathrm dx)}{\partial t}=A\big[q(x)-q(x+\mathrm dx)\big]+PA\,\mathrm dx\ \Longrightarrow\ \boxed{\frac{\partial c}{\partial t}=-\frac{\partial q}{\partial x}+P}\qquad\text{(in 3D: }\partial_tc=-\nabla\!\cdot\!\mathbf q+P).$$
 > **Every equation of this course is this equation with a particular $c$, $\mathbf q$ and $P$:**
@@ -100,12 +100,12 @@ Slide 8 adds the *language* of the model: mass conservation, force balance, stea
 Slide 8 lists what changes a landscape: *uplift, exhumation and subsidence* (vertical mass flux caused by force imbalance), *weathering* (physical and chemical), and *erosion and deposition* (“horizontal” mass transport by viscous flow of mantle/ice/water/air, by deformation and fracture of solids in earthquakes, and by gravity-driven flow of solids in landslides). To use these words rigorously we need precise definitions.
 
 
-> [!key] Definition: Uplift, exhumation, denudation
+> [!definition] Definition: Uplift, exhumation, denudation
 > Let $z_s(x,y,t)$ be the surface elevation above the geoid and let a particle of rock initially at the surface have elevation $z_r(t)$.
 > *Rock uplift* is $U=\mathrm{d} z_r/\mathrm{d} t$ (motion of rock relative to the geoid). *Denudation* is $\mathcal{E}$, the rate at which the surface is lowered relative to the rock beneath it (physical removal + chemical loss). *Exhumation* is the rock's motion toward the surface, i.e. $\mathcal{E}$ measured following the rock. *Surface uplift* is $\partial_tz_s$.
 
 
-> [!derivation] 🔵 Extra (not derived in the slides): Surface uplift $=$ rock uplift $-$ denudation
+> [!derivation] Derivation · 🔵 Extra (not derived in the slides): Surface uplift $=$ rock uplift $-$ denudation
 > Consider a column of rock. In a time $\mathrm{d} t$ the rock at the top rises by $U \mathrm{d} t$ (relative to the geoid); at the same time a layer of thickness $\mathcal{E} \mathrm{d} t$ is removed from the top. The surface therefore moves by $(U-\mathcal{E})\mathrm{d} t$:
 >
 >
@@ -122,7 +122,7 @@ Slide 8 lists what changes a landscape: *uplift, exhumation and subsidence* (ver
 
 
 <!-- ls-depth:LS01:2 -->
-> [!derivation] 🔵 Extra (my derivation): how fast does a landscape forget? Response time and the low-pass filter
+> [!derivation] Derivation · 🔵 Extra (my derivation): how fast does a landscape forget? Response time and the low-pass filter
 > A landscape that is pushed away from its equilibrium form $z_{eq}$ relaxes back at a rate proportional to the distance (this is exactly what diffusion, stream-power incision or ice flow do to a small perturbation; see the response times in LS12, LS14, LS16):
 > $$\frac{\mathrm dz}{\mathrm dt}=-\frac{z-z_{eq}(t)}{\tau}.$$
 > **Step forcing.** If $z_{eq}$ jumps by $\Delta$ at $t=0$ then $z-z_{eq}$ decays as $e^{-t/\tau}$: after $\tau$ the adjustment is $63\,\%$ complete, after $3\tau$ it is $95\,\%$. **Periodic forcing** $z_{eq}=A\sin\omega t$: the steady response is $z=\dfrac{A}{\sqrt{1+\omega^2\tau^2}}\sin(\omega t-\phi)$ with $\phi=\arctan\omega\tau$. (*Proof:* try $z=B\sin(\omega t-\phi)$; $\omega\tau B\cos(\omega t-\phi)+B\sin(\omega t-\phi)=A\sin\omega t$; write $\sin\omega t=\sin\big((\omega t-\phi)+\phi\big)$ and match the $\sin(\omega t-\phi)$ and $\cos(\omega t-\phi)$ parts: $B=A\cos\phi$ and $\omega\tau B=A\sin\phi$, so $\tan\phi=\omega\tau$ and $B=A\cos\phi=A/\sqrt{1+\omega^2\tau^2}$.)
@@ -182,7 +182,7 @@ Reading down the table: for the *continuous* processes, bigger features take lon
 
 
 <!-- ls-depth:LS01:3 -->
-> [!derivation] 🔵 Extra (my illustration): which events build a landscape? Magnitude, frequency and work
+> [!derivation] Derivation · 🔵 Extra (my illustration): which events build a landscape? Magnitude, frequency and work
 > Let events of size $q$ (a flood discharge, a rainstorm, an earthquake) occur with probability density $f(q)$, and let one event of size $q$ do work $W(q)$. The **total work** done by events of size near $q$ is $W(q)f(q)\,\mathrm dq$; the **effective** (formative) event is where this product peaks. Take a log-normal $f$ (median 1, $\sigma_{\ln q}=1$, a reasonable model for river peaks) and a transport law $W\propto q^b$ (for sediment transport $b\sim2$–3; with a threshold $W\propto(q-q_c)^b$). Then $q^bf(q)\,q$ (per unit $\ln q$) is again a Gaussian in $\ln q$ centred at $\ln q^*=b\sigma^2$, so
 > $$q^*=e^{b\sigma^2}\times\text{median}:\qquad b=1:\ 2.7;\quad b=2:\ 7.4;\quad b=3:\ 20\ \text{times the median}$$
 > (computed numerically: `scripts/ls_depth_numbers.py` reproduces $2.72$, $7.39$, $20.1$). **The steeper the transport law, the larger and rarer the formative event:** with $b=3$ about **74 %** of the total work comes from events more than ten times the median, with $b=1$ only **10 %**. If instead event sizes follow a power law (heavy tail) $P(Q>q)\propto q^{-\alpha}$, the integral $\int q^bf\,\mathrm dq$ converges at large $q$ only if $b<\alpha$: for $b\ge\alpha$ the **largest events dominate without limit**, which is the mathematical content of A&A's "neo-catastrophist" remark that single huge floods, tsunamis or impacts can write a signature that thousands to millions of years cannot erase. (The classic study is Wolman and Miller 1960, quoted from memory; A&A discuss the idea on p. 7 = PDF p. 25.)

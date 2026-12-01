@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Joint Probability Mass Function
 
-The joint probability mass function of two discrete random variables assigns probabilities to the simultaneous realization of specific values for both variables, defined as the probability of the intersection of the two corresponding pre-image events.
+> [!result] Source note
+> The joint probability mass function of two discrete random variables assigns probabilities to the simultaneous realization of specific values for both variables, defined as the probability of the intersection of the two corresponding pre-image events.
 
 $$p(a_i, b_j) = P[X_1 = a_i, X_2 = b_j] = P(\{X_1 = a_i\} \cap \{X_2 = b_j\})$$
 

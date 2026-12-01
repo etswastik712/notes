@@ -15,11 +15,11 @@ tags: [subject/chemistry, type/concept, taught, src/slides, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[chem pre-ms .pdf#page=68|slides 68–69]].
 
+> [!definition] Definition and key results
+> $\mathrm{XO}_n(\mathrm{OH})_m$; strength rises with $n$, with the electronegativity of X, and with electron-withdrawing substituents ($\mathrm{O_2SF(OH)}>\mathrm{O_2S(NH_2)(OH)}$).
+
 > [!intuition] In one picture
 > More oxygens on the central atom means the negative charge of the conjugate base spreads over more atoms, so the acid is stronger.
-
-> [!key] Definition and key results
-> $\mathrm{XO}_n(\mathrm{OH})_m$; strength rises with $n$, with the electronegativity of X, and with electron-withdrawing substituents ($\mathrm{O_2SF(OH)}>\mathrm{O_2S(NH_2)(OH)}$).
 
 Count acidic protons on oxygen: $\mathrm{H_3PO_3}=\mathrm{HP(O)(OH)_2}$ is diprotic.
 

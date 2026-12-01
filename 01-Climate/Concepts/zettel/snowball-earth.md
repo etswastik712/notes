@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Snowball Earth
 
-An extreme paleoclimate state during the Cryogenian (~720–635 Ma) where Earth's surface was fully or nearly fully glaciated to the equator, evidenced by low-latitude glacial deposits, cap carbonates, and negative δ13C excursions.
+> [!result] Source note
+> An extreme paleoclimate state during the Cryogenian (~720–635 Ma) where Earth's surface was fully or nearly fully glaciated to the equator, evidenced by low-latitude glacial deposits, cap carbonates, and negative δ13C excursions.
 
 ## Links
 - example-of:: [[zettel/multiple-climate-equilibria-in-energy-balance-models]] — Represents the realization of the stable low-temperature equilibrium point (Point 1) in Earth history

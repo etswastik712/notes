@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Product Order on Z x Z
 
-A partial order defined on pairs of integers where one pair precedes another if and only if both coordinates independently satisfy the standard integer inequality.
+> [!result] Source note
+> A partial order defined on pairs of integers where one pair precedes another if and only if both coordinates independently satisfy the standard integer inequality.
 
 $$(a, b) \le (c, d) \iff a \le c \text{ and } b \le d$$
 

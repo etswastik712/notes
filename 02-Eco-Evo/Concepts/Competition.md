@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the definition, intra- versus interspecific competition, and the features of interspecific competition ([[04-Competition_25-Aug_2026.pdf#page=3|slide 3]])
 
+> [!definition] Definition
+> **Competition** is any use or defence of a resource by one individual that reduces its availability to others. **Intraspecific** (same species): density-dependent growth, competition for mates. **Interspecific** (different species): a *non-trophic* interaction (neither eats the other) that lowers the growth rate or equilibrium size of at least one population. If the species do not affect each other there is no competition (slide).
+
 > [!intuition] In one picture
 > Two users of the same limited thing: whatever one takes, the other cannot have.
-
-> [!key] Definition
-> **Competition** is any use or defence of a resource by one individual that reduces its availability to others. **Intraspecific** (same species): density-dependent growth, competition for mates. **Interspecific** (different species): a *non-trophic* interaction (neither eats the other) that lowers the growth rate or equilibrium size of at least one population. If the species do not affect each other there is no competition (slide).
 
 ## How competition enters a growth equation
 Intraspecific competition is already in the logistic: growth of species 1 is $\dot N_1=r_1N_1(1-N_1/K_1)$, and each conspecific subtracts $1/K_1$ from the per-capita factor. Interspecific competition adds a second term, $-\alpha_{12}N_2/K_1$: individuals of species 2 count as $\alpha_{12}$ conspecifics ([[Lotka-Volterra Competition Model]]).

@@ -47,7 +47,7 @@ The physical model (Egozi and Ashmore 2009) is a sand-filled flume 18 m long and
 > [!intuition] Why two indices?
 > A water-filled channel that carries no sediment is not shaping the bed. BIT counts every wet channel, BIA only the active ones, so BIA $\le$ BIT; the gap between them is the "dormant" part of the braid plain.
 
-> [!derivation] 🔵 Extra (computed, `scripts/fr_numbers.py`): the dimensionless numbers of the flume
+> [!derivation] Derivation · 🔵 Extra (computed, `scripts/fr_numbers.py`): the dimensionless numbers of the flume
 > With the initial channel ($W=0.5$ m, $h=1.5$ cm, $S=0.015$, $Q=1.4$ L/s):
 > | Quantity | Formula | Value | Meaning |
 > |---|---|---|---|

@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Lie Group Homomorphism
 
-A smooth map between Lie groups that is simultaneously an abstract group homomorphism.
+> [!result] Source note
+> A smooth map between Lie groups that is simultaneously an abstract group homomorphism.
 
 ## Links
 - needs:: [[zettel/lie-group]] — The domain and codomain of a Lie group homomorphism must both be Lie groups

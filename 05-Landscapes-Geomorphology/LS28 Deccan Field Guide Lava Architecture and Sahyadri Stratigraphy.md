@@ -79,6 +79,17 @@ The guide's **southern leg** (Jambhulwadi, Khandala, Pargaon, Mandhardev Ghat, K
 4. **Fracture or joint?** Cooling joints bound columns; **structural fracture zones** and dykes steer drainage (right-angle tributaries).
 5. **Rejuvenation?** Knick zones, entrenched meanders, natural arch, potholes and cascades: recent incision into a rigid bedrock ([[LS23 Bedrock Channels and River Incision]]).
 
+> [!example] Worked example · From a field texture to a testable interpretation
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> Consider a dark massive outcrop beside a vesicular layer. Start by separating what the eye records from what is inferred about the flow.
+>
+> **1.** Log the position and orientation of the contact, changes in vesicle size, and the geometry of any columns. These are observations one can revisit.
+>
+> **2.** A massive core beneath a vesicular upper crust is consistent with cooling within one flow. A repeated basal texture, weathered contact or discordant geometry motivates testing a second-flow explanation.
+>
+> **3.** Trace the boundary laterally. A single photograph can support a candidate interpretation but cannot by itself establish which named regional flow is present.
+
 ## Map of this chapter
 > [!connection] How LS28 connects
 > **Builds on:** [[LS18 Deccan Traps Terrain]] (the terrain and its four controls), [[LS16 Fluvial Landscapes]], [[LS23 Bedrock Channels and River Incision]] (knickpoints, potholes), [[LS11 Weathering and Regolith]] (differential weathering, boles).
@@ -99,7 +110,7 @@ The guide's **southern leg** (Jambhulwadi, Khandala, Pargaon, Mandhardev Ghat, K
 5. From the guide's ages and the $>3000$ m thickness estimate the mean accumulation rate. What does a $20$ m flow thickness imply for the recurrence of flows?
 6. Why would a river parallel to a strike-slip fault show potholes and a cascade (NL4)?
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. Crust: tachylitic rind, vesicles (flow-top breccia); core: massive, columnar jointing; base: pipe vesicles. Cooling from top and base meets at the medial isotherm, which cools last, so crystals grow longest there.
 > 2. Emplacement rate, substrate topography/structure, viscosity and internal strain; a high rate favours tabular sheets that bury topography, a low rate favours braided or ponded lobes controlled by the substrate.
 > 3. Salher, Nashik, Malshej (Kalsubai); Indrayani, Bushe (Lonavala); Poladpur, Purandargarh, Mahabaleshwar (Wai); GPB M1 (Thalghat), M2 (Ghoti), M3 (Giravali; M3a Manchar below, Bhimashankar Member between), M4 (Rajgad).

@@ -58,7 +58,8 @@ flowchart LR
 ## 1. What thermodynamics is
 <span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=1|Arijit, Kardar p. 1]]*
 
-**Thermodynamics** is a **phenomenological** description of the **equilibrium** properties of **macroscopic** systems. It rests on a few empirical laws; a coherent logical and mathematical structure is built on them, giving useful concepts and testable relations between measurable quantities. The laws can only be *justified* by a more fundamental microscopic theory: statistical mechanics tries to obtain them from the classical or quantum mechanics of many particles ([[TH06 From Kinetic Theory to Statistical Mechanics]]).
+> [!definition] Definition
+> **Thermodynamics** is a **phenomenological** description of the **equilibrium** properties of **macroscopic** systems. It rests on a few empirical laws; a coherent logical and mathematical structure is built on them, giving useful concepts and testable relations between measurable quantities. The laws can only be *justified* by a more fundamental microscopic theory: statistical mechanics tries to obtain them from the classical or quantum mechanics of many particles ([[TH06 From Kinetic Theory to Statistical Mechanics]]).
 
 > [!key] Equilibrium is timescale-relative
 > A system is in **equilibrium** when its properties do not change appreciably over the intervals of interest. Window glass is in equilibrium as a solid over decades but flows over millennia; matter and radiation in the first minutes of the Big Bang can be treated as in equilibrium. The observation time makes the concept partly subjective.
@@ -76,12 +77,20 @@ A system in equilibrium is described by a few **thermodynamic coordinates**, als
 
 Its consequence is a new state function: the **empirical temperature** $\Theta$, such that systems in equilibrium have the same $\Theta$.
 
-> [!derivation] Proof that $\Theta$ exists (L1)
-> Let the coordinates of A, B, C be $\{A_1,A_2,\dots\}$, $\{B_i\}$, $\{C_i\}$. Equilibrium of A with C is a constraint $f_{AC}(A_1,A_2,\dots;C_1,C_2,\dots)=0$, and of B with C a constraint $f_{BC}(B_i;C_i)=0$. Solve each for $C_1$:
+> [!proof] Proof that $\Theta$ exists (L1)
+> **1.** Let the coordinates of A, B, C be $\{A_1,A_2,\dots\}$, $\{B_i\}$, $\{C_i\}$. Equilibrium of A with C is a constraint $f_{AC}(A_1,A_2,\dots;C_1,C_2,\dots)=0$, and of B with C a constraint $f_{BC}(B_i;C_i)=0$.
+>
+> **2.** Solve each for $C_1$:
 > $$C_1=F_{AC}(A_1,A_2,\dots;C_2,\dots),\qquad C_1=F_{BC}(B_1,B_2,\dots;C_2,\dots).$$
-> If C is in equilibrium with both, $F_{AC}=F_{BC}$. The zeroth law says A and B are also in equilibrium: $f_{AB}(A_i;B_i)=0$, a relation that **does not contain** the coordinates of C. So the equation $F_{AC}(A;C_2,\dots)=F_{BC}(B;C_2,\dots)$ must hold or fail independently of $C_2,\dots$: the $C$-dependence has to cancel between the two sides. (For instance both could have the form $\alpha(C_2,\dots)\,\Theta(\cdot)+\beta(C_2,\dots)$, with the same $\alpha,\beta$; then $\alpha$ and $\beta$ drop out.) After cancelling $C$'s coordinates the condition is
+> If C is in equilibrium with both, $F_{AC}=F_{BC}$.
+>
+> **3.** The zeroth law says A and B are also in equilibrium: $f_{AB}(A_i;B_i)=0$, a relation that **does not contain** the coordinates of C.
+>
+> **4.** So the equation $F_{AC}(A;C_2,\dots)=F_{BC}(B;C_2,\dots)$ must hold or fail independently of $C_2,\dots$: the $C$-dependence has to cancel between the two sides. (For instance both could have the form $\alpha(C_2,\dots)\,\Theta(\cdot)+\beta(C_2,\dots)$, with the same $\alpha,\beta$; then $\alpha$ and $\beta$ drop out.) After cancelling $C$'s coordinates the condition is
 > $$\Theta_A(A_1,A_2,\dots)=\Theta_B(B_1,B_2,\dots).$$
-> Equilibrium is therefore characterised by a **function $\Theta$ of the coordinates**. The relation $\Theta_A(A_1,A_2,\dots)=\Theta$ (fixed) defines an **isotherm** of A, and the function is its **equation of state**.
+> Equilibrium is therefore characterised by a **function $\Theta$ of the coordinates**.
+>
+> **5.** The relation $\Theta_A(A_1,A_2,\dots)=\Theta$ (fixed) defines an **isotherm** of A, and the function is its **equation of state**.
 
 > [!pitfall] The zeroth law gives isotherms, not a scale
 > It says a temperature function exists but not which numbers to assign. Any monotonic function of $\Theta$ would do; a practical scale needs a reference system (§4) or, better, a material-independent definition ([[TH04 The Second Law Carnot Engines and Entropy]]).
@@ -132,7 +141,8 @@ $$\boxed{\ T(\mathrm K)\equiv273.16\times\frac{\lim_{P\to0}(PV)_{\rm system}}{\l
 ## 5. Thermometers: why empirical scales disagree
 <span class="scope-extra-book">extra · book</span> *Zemansky Ch. 1, §1.5–1.8 ([[Heat and thermodynamics an intermediate textbook (Mark Waldo Zemansky Richard Dittman) (z-library.sk, 1lib.sk, z-lib.sk).pdf#page=25|PDF pp.25–47]]; book page = PDF − 20)*
 
-A **thermometer** is a system with a coordinate $X$ that changes monotonically with temperature (the mercury length, a resistance, the pressure of a gas at constant volume). Assign $\theta(X)=aX$ with $a$ fixed by the triple point. Two different thermometers (different substances or different coordinates) agree at the fixed points but **not in between**, because a linear relation in one is not linear in the other: an empirical scale is **thermometer-dependent**. The constant-volume dilute-gas thermometer is the standard because every sufficiently dilute gas gives the same limit (§4); and the **thermodynamic** scale of [[TH04 The Second Law Carnot Engines and Entropy]], defined through Carnot engines, depends on no substance at all and coincides with it.
+> [!definition] Definition
+> A **thermometer** is a system with a coordinate $X$ that changes monotonically with temperature (the mercury length, a resistance, the pressure of a gas at constant volume). Assign $\theta(X)=aX$ with $a$ fixed by the triple point. Two different thermometers (different substances or different coordinates) agree at the fixed points but **not in between**, because a linear relation in one is not linear in the other: an empirical scale is **thermometer-dependent**. The constant-volume dilute-gas thermometer is the standard because every sufficiently dilute gas gives the same limit (§4); and the **thermodynamic** scale of [[TH04 The Second Law Carnot Engines and Entropy]], defined through Carnot engines, depends on no substance at all and coincides with it.
 
 ## 6. State functions, exact differentials and response coefficients
 <span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=1|Arijit, August notebook p. 1]]* · <span class="scope-extra-book">extra · book</span> *Zemansky Ch. 2, §2.3–2.4 ([[Heat and thermodynamics an intermediate textbook (Mark Waldo Zemansky Richard Dittman) (z-library.sk, 1lib.sk, z-lib.sk).pdf#page=52|PDF pp.52–58]])*
@@ -209,7 +219,7 @@ The ideal-gas law of [[Ideal Gas Law]] is the equation of state used in [[CL05 T
 9. **Isotherms.** For a paramagnet at $B=1$ T sketch $M(T)$ from the Curie law. For which temperatures is the law (valid for small $B/T$) unreliable?
 10. **Equilibrium.** Give an example of a system that is in equilibrium for the experiment you are doing but not forever, and say what sets the observation time.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. The zeroth law would be violated: for systems with equilibrium transitive, A~C and B~C force A~B. The experiment must have an error (A and B not truly in thermal contact, or a non-equilibrium state). If it held, no $\Theta$ could exist: the relation "equal $\Theta$" would not be transitive.
 > 2. The wire and paramagnet of §3 share a $\Theta\propto(P+a/V^2)(V-b)$ with the gas. For a given $\Theta$ the gas isotherm is $P=\Theta'/(V-b)-a/V^2$ where $\Theta'=Nk_BT$: a hyperbola-like curve $\Theta'/(V-b)$ lowered by the $a/V^2$ term; for the rubber, $F=(K+DT)(L-L_0)$ with $T\propto\Theta$.
 > 3. $T=273.16\times81.9/60.0=372.9$ K $=99.7$ °C. For a dense gas the $P\to0$ extrapolation is not taken and different gases give slightly different numbers.

@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Hydrogen Ground-State Scale from Uncertainty
 
-An order-of-magnitude estimate of the hydrogen atom's ground-state radius and binding energy derived by balancing the localization kinetic energy against the attractive Coulomb potential.
+> [!result] Source note
+> An order-of-magnitude estimate of the hydrogen atom's ground-state radius and binding energy derived by balancing the localization kinetic energy against the attractive Coulomb potential.
 
 $$E(r) \sim \frac{\hbar^2}{2m_e r^2} - \frac{e^2}{4\pi\epsilon_0 r}$$
 

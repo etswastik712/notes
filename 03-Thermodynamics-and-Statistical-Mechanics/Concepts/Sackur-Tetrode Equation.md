@@ -15,11 +15,11 @@ tags: [subject/thermo, type/concept, extra/book, extra/beyond, src/lecture-notes
 > [!syllabus] In the syllabus vs extra
 > 🟡 **extra · book:** `Thermo_StatMech_Notes.pdf` §4.3. · 🔵 **extra · beyond:** the comparison with measured entropies.
 
+> [!definition] Definition
+> $S=Nk_B\Big[\ln\Big(\dfrac VN\Big(\dfrac{2\pi mk_BT}{h^2}\Big)^{3/2}\Big)+\dfrac52\Big]$.
+
 > [!intuition] In one picture
 > The entropy of a monatomic gas from first principles: the one place where thermodynamics and quantum mechanics meet in a number.
-
-> [!key] Definition
-> $S=Nk_B\Big[\ln\Big(\dfrac VN\Big(\dfrac{2\pi mk_BT}{h^2}\Big)^{3/2}\Big)+\dfrac52\Big]$.
 
 ## Check against calorimetry
 At 298.15 K, 1 bar: He $126.15$, Ne $146.33$, Ar $154.85$, Kr $164.09$, Xe $169.69$ J mol$^{-1}$K$^{-1}$ (measured $126.15$, $146.33$, $154.85$, $164.08$, $169.68$, recalled from tables). Doubling $T$ at fixed $P$: $\tfrac52R\ln2=14.4$ J mol$^{-1}$K$^{-1}$.

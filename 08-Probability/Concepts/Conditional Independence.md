@@ -15,11 +15,11 @@ tags: [subject/probability, type/concept, extra/book, src/lecture-notes, status/
 > [!syllabus] In the syllabus vs extra
 > 🟡 **extra · book:** Blitzstein and Hwang, Ch. 2 (the 21 Aug sheet's marble problem is an instance).
 
+> [!definition] Definition
+> $E,F$ are **conditionally independent given $G$** if $P[E\cap F\mid G]=P[E\mid G]P[F\mid G]$.
+
 > [!intuition] In one picture
 > Two events can be unrelated once you know a third thing, even if they are related before.
-
-> [!key] Definition
-> $E,F$ are **conditionally independent given $G$** if $P[E\cap F\mid G]=P[E\mid G]P[F\mid G]$.
 
 ## Neither implies the other
 Two tosses of a coin with unknown bias are conditionally independent given the bias, but not independent: the first toss is evidence about the bias and hence about the second. Conversely, independent events can become dependent after conditioning (**explaining away**): two independent fair coins become dependent given that at least one landed heads.

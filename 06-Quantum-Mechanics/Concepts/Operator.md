@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, taught, src/lecture-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[PH2113_states_operators_notes.pdf#page=3|SO §3]], [[PH2113_states_operators_notes.pdf#page=12|SO §12–13]].
 
+> [!definition] Definition
+> Observables correspond to **linear** operators: $\hat x=x$, $\hat p=-i\hbar\,\mathrm d/\mathrm dx$, $\hat H=-\frac{\hbar^2}{2m}\frac{\mathrm d^2}{\mathrm dx^2}+V$, parity $\hat P\psi(x)=\psi(-x)$. $\hat A(c_1\psi_1+c_2\psi_2)=c_1\hat A\psi_1+c_2\hat A\psi_2$.
+
 > [!intuition] In one picture
 > An operator is a question put to a state: it acts on the wavefunction and returns another function.
-
-> [!key] Definition
-> Observables correspond to **linear** operators: $\hat x=x$, $\hat p=-i\hbar\,\mathrm d/\mathrm dx$, $\hat H=-\frac{\hbar^2}{2m}\frac{\mathrm d^2}{\mathrm dx^2}+V$, parity $\hat P\psi(x)=\psi(-x)$. $\hat A(c_1\psi_1+c_2\psi_2)=c_1\hat A\psi_1+c_2\hat A\psi_2$.
 
 ## Actions
 $\hat pe^{ikx}=\hbar k\,e^{ikx}$ (same function times a number); $\hat p\cos kx=i\hbar k\sin kx$ (different function); $\hat H\cos kx=\frac{\hbar^2k^2}{2m}\cos kx$ ($V=0$); $\hat P\cos kx=+\cos kx$, $\hat P\sin kx=-\sin kx$.

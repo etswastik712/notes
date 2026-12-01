@@ -11,7 +11,7 @@ tags: [subject/climate, type/concept, taught, extra/beyond, src/suhas-post, stat
 
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-beyond">extra · beyond</span>
 
-> [!key] Definition
+> [!definition] Definition
 > The **poleward energy transport** $F(\varphi)$ is the total northward flux of energy (W) by the atmosphere plus ocean across latitude $\varphi$, required to balance the net top-of-atmosphere radiation:
 > $$F(\varphi)=2\pi a^{2}\int_{-\pi/2}^{\varphi}R_{TOA}(\varphi')\cos\varphi'\,\mathrm d\varphi'.$$
 

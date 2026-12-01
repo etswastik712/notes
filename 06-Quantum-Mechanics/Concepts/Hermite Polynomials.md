@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, taught, extra/book, extra/beyond, src/lecture-n
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the first excited states are built explicitly by the ladder ([[Tutorial2.pdf#page=1|Tutorial II Q2]], [[Harmonic_oscillator.pdf#page=11|lecture p.11]]). · 🟡 **extra · book:** general $H_n$, the series solution, the recursion and the Rodrigues formula (Griffiths §2.3.2, [[Griffiths - Introduction to quantum mechanics.pdf#page=52|PDF pp.52–59]]). · 🔵 **extra · beyond:** generating-function proofs, zeros, the link to probability.
 
+> [!definition] Definition
+> $\psi_n(x)=\Big(\dfrac{m\omega}{\pi\hbar}\Big)^{1/4}\dfrac1{\sqrt{2^nn!}}\,H_n(\xi)\,e^{-\xi^2/2}$, $\ \xi=\sqrt{m\omega/\hbar}\,x$; $\ H_n(\xi)=(-1)^ne^{\xi^2}\dfrac{\mathrm d^n}{\mathrm d\xi^n}e^{-\xi^2}$; $\ e^{2\xi t-t^2}=\sum H_n\frac{t^n}{n!}$.
+
 > [!intuition] In one picture
 > Each rung adds one more oscillation: a polynomial of degree $n$ times the same Gaussian.
-
-> [!key] Definition
-> $\psi_n(x)=\Big(\dfrac{m\omega}{\pi\hbar}\Big)^{1/4}\dfrac1{\sqrt{2^nn!}}\,H_n(\xi)\,e^{-\xi^2/2}$, $\ \xi=\sqrt{m\omega/\hbar}\,x$; $\ H_n(\xi)=(-1)^ne^{\xi^2}\dfrac{\mathrm d^n}{\mathrm d\xi^n}e^{-\xi^2}$; $\ e^{2\xi t-t^2}=\sum H_n\frac{t^n}{n!}$.
 
 ## Facts to keep (all checked symbolically)
 | Property | Statement |

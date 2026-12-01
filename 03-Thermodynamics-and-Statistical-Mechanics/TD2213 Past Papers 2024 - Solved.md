@@ -23,7 +23,7 @@ tags: [subject/thermo, type/practice, taught, extra/beyond, src/exam-paper, stat
 > No keys; solutions mine. Numbers: `scripts/td_qp_archive_numbers.py`.
 
 ## Quiz (06 Feb 2024)
-> [!example]- Answers ([[TH02 Work Heat and the First Law]], [[TH03 The Ideal Gas and Adiabatic Processes]])
+> [!solution]- Answers ([[TH02 Work Heat and the First Law]], [[TH03 The Ideal Gas and Adiabatic Processes]])
 > 1. **Adiabatic free expansion of an ideal gas.** There is no external pressure, so w = 0. The process is adiabatic, so q = 0. Hence ΔU = 0, T is unchanged, and ΔH = Δ(U + PV) = nRΔT = 0.
 > 2. **Reversible adiabatic process.** $dU=-PdV$ gives $C_VdT=-\frac{RT}VdV$, so $TV^{\gamma-1}$ = const. Substituting $V\propto T/P$ gives $TP^{(1-\gamma)/\gamma}$ = const.
 > 3. **dV is exact.** With $V=nRT/P$, $\frac{\partial}{\partial P}\big(\frac{nR}P\big)=-\frac{nR}{P^2}=\frac{\partial}{\partial T}\big(-\frac{nRT}{P^2}\big)$, so the mixed partials agree.
@@ -31,13 +31,13 @@ tags: [subject/thermo, type/practice, taught, extra/beyond, src/exam-paper, stat
 > 5. **van der Waals at high T, fixed P.** The attraction term a/V² becomes negligible next to the kinetic pressure, leaving $P(V-b)=RT$. Repulsion dominates, so Z > 1 (above the Boyle temperature).
 
 ## Mid-semester (19 Feb 2024)
-> [!example]- Q1–Q4
+> [!solution]- Worked solution · Q1–Q4
 > 1. **$C_P-C_V$ of water** on either side of 4 °C. $C_P-C_V=TV\alpha^2/\kappa_T$. Because α appears **squared**, the difference is **positive in both ranges**: α < 0 between 0 and 4 °C, α > 0 between 4 and 7 °C. It is exactly **zero at 4 °C** (α = 0). ([[TH05 Potentials Maxwell Relations Stability and the Third Law]])
 > 2. **Large a (H₂O) against small a (He).** A large a means strong attractions: larger μ_JT and a higher inversion temperature ($T_{inv}\approx2a/Rb$). So **H₂O cools** on Joule–Thomson expansion. He is above its inversion temperature at room temperature (μ < 0), so it **warms**.
 > 3. **Why $C_{p,m}$ depends on T for ethane but not argon.** Ethane has rotational, torsional and vibrational modes that become excited progressively as T rises. Argon is monatomic, with translation only, so $C_P=\tfrac52R$ is constant. ([[SM07 Equipartition the Virial Theorem and Magnetic Systems]])
 > 4. **Heat is not a state function.** $q=\Delta U-w$. ΔU is fixed by the end states, but w depends on the path (e.g. reversible against free expansion between the same states), so q does too.
 
-> [!example]- Q5–Q11 ([[TH03 The Ideal Gas and Adiabatic Processes]], [[TH04 The Second Law Carnot Engines and Entropy]])
+> [!solution]- Worked solution · Q5–Q11 ([[TH03 The Ideal Gas and Adiabatic Processes]], [[TH04 The Second Law Carnot Engines and Entropy]])
 > 5. **1 mol monatomic gas, reversible adiabatic, 10 → 20 dm³ from 27 °C.**
 >    - $T_2=300.15\times(1/2)^{2/3}=189.1$ K.
 >    - **q = 0**; **ΔU = w = −1.39 kJ**; **ΔH = −2.31 kJ**.
@@ -49,7 +49,7 @@ tags: [subject/thermo, type/practice, taught, extra/beyond, src/exam-paper, stat
 > 11. **Enthalpy and Gibbs energy.** H = U + PV and G = H − TS. Enthalpy is the heat exchanged at constant P (with only PV work). From $dH=TdS+VdP$, the Maxwell relation is $\Big(\frac{\partial T}{\partial P}\Big)_S=\Big(\frac{\partial V}{\partial S}\Big)_P$. ([[TH07 Enthalpy Thermochemistry and Calorimetry]])
 
 ## End-semester (23 Apr 2024)
-> [!example]- Q1–Q5
+> [!solution]- Worked solution · Q1–Q5
 > 1. **Show $\Big(\frac{\partial H}{\partial V}\Big)_T=-V^2\Big(\frac{\partial P}{\partial T}\Big)_V\Big(\frac{\partial(T/V)}{\partial V}\Big)_P$.**
 >    - Expand the right side: $-V^2(\partial P/\partial T)_V\big[-T/V^2+\tfrac1V(\partial T/\partial V)_P\big]=T(\partial P/\partial T)_V-V(\partial P/\partial T)_V(\partial T/\partial V)_P$.
 >    - By the cyclic relation, $(\partial P/\partial T)_V(\partial T/\partial V)_P=-(\partial P/\partial V)_T$.
@@ -61,7 +61,7 @@ tags: [subject/thermo, type/practice, taught, extra/beyond, src/exam-paper, stat
 > 4. **Brayton cycle**: two isentropes and two isobars. On a T–S diagram the isobars are exponential curves rising with S. The efficiency is $\eta=1-\frac{T_1}{T_2}=1-\Big(\frac{P_{low}}{P_{high}}\Big)^{(\gamma-1)/\gamma}$, with heat absorbed on the high-P isobar and rejected on the low-P one. ([[TH04 The Second Law Carnot Engines and Entropy]])
 > 5. **Body brought to a reservoir's temperature**: $\Delta S_{univ}=C_P[\ln x-1+1/x]>0$ ([[TD2213 Past Papers 2022 - Solved|2022]] Q5).
 
-> [!example]- Q6–Q11
+> [!solution]- Worked solution · Q6–Q11
 > 6. **50 g ice at 0 °C, warmed to 20 °C by a reservoir at 20 °C.**
 >    - Ice: $\Delta S=\frac{50\times336}{273.15}+50\times4.19\ln\frac{293.15}{273.15}=61.5+14.8=$ **76.3 J/K**.
 >    - Reservoir: it gives up 20.99 kJ, so $\Delta S=-71.6$ J/K.

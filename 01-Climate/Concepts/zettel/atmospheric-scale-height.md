@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Atmospheric Scale Height
 
-An exponential vertical pressure distribution model relating pressure at any altitude or depth to sea-level pressure using a characteristic vertical e-folding length scale. It enables pressure and density estimates away from reference levels.
+> [!result] Source note
+> An exponential vertical pressure distribution model relating pressure at any altitude or depth to sea-level pressure using a characteristic vertical e-folding length scale. It enables pressure and density estimates away from reference levels.
 
 $$P = P_0 e^{-z/H}$$
 

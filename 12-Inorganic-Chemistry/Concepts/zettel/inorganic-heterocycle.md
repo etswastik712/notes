@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Inorganic Heterocycle
 
-Cyclic molecular systems formed by the complete replacement of all carbon atoms in a ring by two or more distinct p-block elements. They exhibit bonding motifs different from their organic counterparts and frequently serve as precursors to inorganic polymers.
+> [!result] Source note
+> Cyclic molecular systems formed by the complete replacement of all carbon atoms in a ring by two or more distinct p-block elements. They exhibit bonding motifs different from their organic counterparts and frequently serve as precursors to inorganic polymers.
 
 ## Links
 - generalises:: [[zettel/cyclophosphazenes]] — Cyclophosphazenes represent a major homologous family of inorganic heterocycles composed of alternating phosphorus and nitrogen atoms

@@ -24,7 +24,7 @@ tags: [subject/thermo, type/practice, taught, extra/beyond, src/exam-paper, stat
 > No keys exist; the solutions are mine. Numbers: `scripts/td_qp_archive_numbers.py`.
 
 ## Quiz 1 (06 Feb 2023)
-> [!example]- Answers ([[TH02 Work Heat and the First Law]], [[TH03 The Ideal Gas and Adiabatic Processes]])
+> [!solution]- Answers ([[TH02 Work Heat and the First Law]], [[TH03 The Ideal Gas and Adiabatic Processes]])
 > 1. **$C_{p,m}-C_{V,m}$.** Start from $C_P-C_V=\big[(\partial U/\partial V)_T+P\big](\partial V/\partial T)_P$. For an ideal gas, $(\partial U/\partial V)_T=0$ and $(\partial V/\partial T)_P=R/P$, so the difference is **R**: the extra heat at constant P pays for the expansion work. For solids, α is tiny, so $C_P\approx C_V$ (the exact relation is $TV\alpha^2/\kappa_T$).
 > 2. **$\Delta U=q_V$ is not a contradiction.** It holds only on a constant-volume path with no other work. U remains a state function; q happens to equal ΔU on that one path.
 > 3. **van der Waals, PV against P.** Expanding at low P, $Z\approx1+(b-a/RT)P/RT$.
@@ -40,7 +40,7 @@ tags: [subject/thermo, type/practice, taught, extra/beyond, src/exam-paper, stat
 >    Same n and T give the same KE, whatever the molar mass.
 
 ## Quiz 2 (Spring 2023)
-> [!example]- Answers ([[SM06 Entropy Information and the Arrow of Time]], [[SM03 The Canonical Ensemble]])
+> [!solution]- Answers ([[SM06 Entropy Information and the Arrow of Time]], [[SM03 The Canonical Ensemble]])
 > 1. **Dipoles.** S = 1.386k without the field and 1.228k with it, so the system becomes **more ordered** ([[TD2213 End-Semester 2021 - Solved|2021]] Q1).
 > 2. **A particle drops from level 2 to level 1.**
 >    - System: $\Delta S=k\ln\frac{n_2}{n_1+1}\approx k\ln\frac{n_2}{n_1}$.
@@ -51,7 +51,7 @@ tags: [subject/thermo, type/practice, taught, extra/beyond, src/exam-paper, stat
 > 4. **Free expansion in an isolated chamber.** (a) Ideal gas: **T unchanged**. (b) Real gas: **T usually drops**, because work is done against the intermolecular attractions.
 
 ## Mid-semester (18 Feb 2023)
-> [!example]- Q1–Q5 ([[TH03 The Ideal Gas and Adiabatic Processes]], [[TH07 Enthalpy Thermochemistry and Calorimetry]])
+> [!solution]- Worked solution · Q1–Q5 ([[TH03 The Ideal Gas and Adiabatic Processes]], [[TH07 Enthalpy Thermochemistry and Calorimetry]])
 > 1. Ar and He at 27 °C:
 >    - (a) Same RMS speed: **false**, since $v_{rms}=\sqrt{3RT/M}$ and Ar is slower by $\sqrt{10}$.
 >    - (b) Same average kinetic energy: **true**, $\tfrac32kT$ for both.
@@ -60,7 +60,7 @@ tags: [subject/thermo, type/practice, taught, extra/beyond, src/exam-paper, stat
 > 4. **Fast processes are nearly adiabatic.** Heat transfer needs time (conduction is slow), while work is done as fast as the boundary moves.
 > 5. **Heat of vaporisation ≠ ΔU.** At constant P the heat is ΔH. Part of it is the expansion work $P\Delta V\approx RT$ per mole, so $\Delta U=\Delta H-P\Delta V$.
 
-> [!example]- Q6–Q12 ([[TH04 The Second Law Carnot Engines and Entropy]], [[TH05 Potentials Maxwell Relations Stability and the Third Law]])
+> [!solution]- Worked solution · Q6–Q12 ([[TH04 The Second Law Carnot Engines and Entropy]], [[TH05 Potentials Maxwell Relations Stability and the Third Law]])
 > 6. **Joule–Thomson expansion of N₂, 6.0 → 2.0 MPa at 573 K**, with $\mu_{JT}=0.140-2.533\times10^{-2}P$ (K/MPa):
 >    $$\Delta T=\int_{6}^{2}\mu\,dP=-0.56+0.405=\mathbf{-0.155\ K},$$
 >    so $T_f\approx$ **572.85 K**.
@@ -79,7 +79,7 @@ tags: [subject/thermo, type/practice, taught, extra/beyond, src/exam-paper, stat
 > 12. **Mountains: wet windward, dry leeward (Foehn).** Air forced up the windward side expands adiabatically and cools. Once saturated, its water condenses and rains out, while latent heat release makes it cool only at the moist rate. Descending the leeward side, the now-dry air is compressed adiabatically and warms at the dry rate (~9.8 K/km). It arrives warmer and drier than at the same height on the windward side: a rain shadow and arid land in region B. ([[CL09 Radiative-Convective Equilibrium]])
 
 ## End-semester (25 Apr 2023)
-> [!example]- Q1–Q6
+> [!solution]- Worked solution · Q1–Q6
 > 1. **2 mol, isothermal, 100 → 300 L at 300 K (irreversible).**
 >    - $\Delta S_{sys}=nR\ln3=$ **18.3 J/K**. S is a state function, so the irreversibility does not matter.
 >    - $\Delta G=-nRT\ln3=$ **−5.48 kJ**.
@@ -91,7 +91,7 @@ tags: [subject/thermo, type/practice, taught, extra/beyond, src/exam-paper, stat
 >    $$\Big(\frac{\partial T}{\partial V}\Big)_U=-\frac1{C_V}\Big[T\Big(\frac{\partial P}{\partial T}\Big)_V-P\Big]=-\frac{a}{C_VV^2}<0.$$
 > 6. **Spontaneity at low or high T.** (i) PCl₃ + Cl₂ → PCl₅: ΔH < 0 and ΔS < 0 (2 mol of gas → 1), so it is **spontaneous at low T**. (ii) H₂O(g) + ½O₂ → H₂O₂(g): ΔH > 0 and ΔS < 0, so it is **never spontaneous**. ([[TH08 Gibbs Energy Equilibrium Constants and Phase Boundaries]])
 
-> [!example]- Q7–Q11 ([[TH09 Microstates Macrostates and Multiplicity]], [[TH10 Open Systems Mixing and Reacting Gases]])
+> [!solution]- Worked solution · Q7–Q11 ([[TH09 Microstates Macrostates and Multiplicity]], [[TH10 Open Systems Mixing and Reacting Gases]])
 > 7. **Two lattices, green and red particles.**
 >    - (a) $W_A=\binom Nn\binom Mm$.
 >    - (b) With the colours distinguishable and all sites open: $W_B=\binom{N+M}{n+m}$.

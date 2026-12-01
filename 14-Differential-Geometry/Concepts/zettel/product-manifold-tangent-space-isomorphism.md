@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Product Manifold Tangent Space Isomorphism
 
-The tangent space of a smooth product manifold M x N at a point (p, q) is canonically isomorphic to the direct sum of the tangent spaces T_p M and T_q N via the differential of the canonical coordinate projections.
+> [!result] Source note
+> The tangent space of a smooth product manifold M x N at a point (p, q) is canonically isomorphic to the direct sum of the tangent spaces T_p M and T_q N via the differential of the canonical coordinate projections.
 
 $$\alpha : T_{(p,q)} (M \times N) \to T_p M \oplus T_q N$$
 

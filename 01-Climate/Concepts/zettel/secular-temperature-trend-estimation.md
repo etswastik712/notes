@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Secular Temperature Trend Estimation
 
-A statistical procedure fitting an ordinary least squares linear regression model to annualized mean temperature series to extract the multi-decadal rate of temperature rise.
+> [!result] Source note
+> A statistical procedure fitting an ordinary least squares linear regression model to annualized mean temperature series to extract the multi-decadal rate of temperature rise.
 
 ## Links
 - used-in:: [[zettel/area-weighted-mean-temperature]] — Calculates the secular rate of rise from aggregated annual mean temperatures that originate from gridded surface observations

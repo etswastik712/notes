@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, extra/beyond, src/slides, src/pape
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the word and its role in Huffaker's result: extinction-recolonisation promotes prey survivorship ([[05_01_Sep_2026_Predation.pdf#page=13|slide 13]])  ·  🔵 **extra · beyond:** Levins' model $\dot p=cp(1-p)-ep$
 
+> [!definition] Definition
+> A **metapopulation** is a set of local populations linked by dispersal. In Levins' model the fraction of occupied patches $p$ obeys $\dot p=cp(1-p)-ep$ (colonisation rate $c$, local extinction rate $e$) with equilibrium $p^*=1-e/c$, positive only if $c>e$.
+
 > [!intuition] In one picture
 > A 'population of populations': each patch can go extinct, but dispersal from other patches refills it.
-
-> [!key] Definition
-> A **metapopulation** is a set of local populations linked by dispersal. In Levins' model the fraction of occupied patches $p$ obeys $\dot p=cp(1-p)-ep$ (colonisation rate $c$, local extinction rate $e$) with equilibrium $p^*=1-e/c$, positive only if $c>e$.
 
 ## Levins' model and the extinction threshold
 Let $p$ be the fraction of habitat patches occupied, $c$ the colonisation rate and $e$ the local extinction rate: $\dot p=cp(1-p)-ep$. This is a logistic equation with $r=c-e$ and "carrying capacity" $p^*=1-e/c$, positive only if $c>e$ (the metapopulation persists while each occupied patch produces on average more than one newly occupied patch).

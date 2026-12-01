@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Conjugate Acid-Base Pair
 
-A pair of chemical species related by the loss or gain of a single proton; a conjugate base is the species remaining after an acid donates a proton, while a conjugate acid is formed when a base accepts one.
+> [!result] Source note
+> A pair of chemical species related by the loss or gain of a single proton; a conjugate base is the species remaining after an acid donates a proton, while a conjugate acid is formed when a base accepts one.
 
 ## Links
 

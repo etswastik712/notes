@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Dynamical Probability Density from Non-Degenerate Superposition
 
-A superposition of states with different energy eigenvalues generates an evolving spatial probability density due to time-dependent cross terms. For a ring state composed of ground and first excited states, this manifests as a propagating cosine probability wave.
+> [!result] Source note
+> A superposition of states with different energy eigenvalues generates an evolving spatial probability density due to time-dependent cross terms. For a ring state composed of ground and first excited states, this manifests as a propagating cosine probability wave.
 
 $$\Psi(x, t) = \frac{1}{\sqrt{2L}} [1 + e^{i(kx-\omega t)}]$$
 

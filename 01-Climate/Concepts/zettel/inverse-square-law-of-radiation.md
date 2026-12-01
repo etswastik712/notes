@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Inverse-Square Law of Radiation
 
-A geometric conservation law stating that radiative flux intensity decreases inversely with the square of radial distance from a spherical radiating source due to conservation of energy across expanding spherical shells.
+> [!result] Source note
+> A geometric conservation law stating that radiative flux intensity decreases inversely with the square of radial distance from a spherical radiating source due to conservation of energy across expanding spherical shells.
 
 $$S = S_0 \left(\frac{r_0}{r}\right)^2$$
 

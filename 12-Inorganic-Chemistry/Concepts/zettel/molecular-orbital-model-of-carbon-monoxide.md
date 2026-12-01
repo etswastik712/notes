@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Molecular Orbital Model of Carbon Monoxide
 
-The molecular orbital electronic structure of CO wherein the 3sigma HOMO is largely non-bonding and localized on carbon (C 2s character) while the 2pi LUMO is localized on carbon (C 2p character), enabling metal coordination via simultaneous sigma-donation and pi-back-donation.
+> [!result] Source note
+> The molecular orbital electronic structure of CO wherein the 3sigma HOMO is largely non-bonding and localized on carbon (C 2s character) while the 2pi LUMO is localized on carbon (C 2p character), enabling metal coordination via simultaneous sigma-donation and pi-back-donation.
 
 ## Links
 - special-case-of:: [[zettel/heteronuclear-diatomic-molecular-orbital-scheme]] — Illustrates how frontier orbital polarization onto the electropositive atom controls chemical coordination properties

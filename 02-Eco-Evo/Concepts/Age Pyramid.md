@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, extra/book, src/slides, status/dra
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the rule on the slide: greater $\lambda$, broader base; narrow base, declining population ([[02_StageStructuredDynamics_11-Aug-2026.pdf#page=29|slide 29]])  ·  🟡 **extra · book:** UN *World Population Prospects 2024* and the India growth report in the course folder (not on the reading slide)
 
+> [!definition] Definition
+> An **age pyramid** shows the number (or share) of people in each age class, males and females back to back. A broad base signals a large $\lambda$ (growing population), a narrow base a falling one, near-vertical sides a roughly stable one.
+
 > [!intuition] In one picture
 > Stack the age classes sideways: a wide bottom means many children relative to adults, so tomorrow's parents outnumber today's.
-
-> [!key] Definition
-> An **age pyramid** shows the number (or share) of people in each age class, males and females back to back. A broad base signals a large $\lambda$ (growing population), a narrow base a falling one, near-vertical sides a roughly stable one.
 
 ## Reading and computing a pyramid
 Each bar is the share of the population in an age class. If a population has been growing at a steady $r$, the age distribution is the stable one ([[Stable Age Distribution]]): shares fall with age like $l_xe^{-rx}$. A broad base means $r>0$, near-vertical sides $r\approx0$, a narrow base $r<0$ (slide 29).

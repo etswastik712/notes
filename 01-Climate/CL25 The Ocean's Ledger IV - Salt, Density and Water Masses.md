@@ -47,6 +47,17 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/joy,
 
 The ledgers come in a chain. To explain the heat budget we needed the momentum budget; momentum is **mass × velocity**, and the mass in a cubic metre of seawater is its **density**, which depends on **temperature, salinity and (slightly) pressure**. We have done heat; now salt. And the hook from the Antarctic Circumpolar Current ([[CL24 The Ocean's Ledger III - Wind and the Momentum Ledger]] §9): under the current with no coast, deep water comes up: why was it down there?
 
+> [!example] Worked example · Why evaporating water raises salinity
+> <span class="scope-extra-beyond">extra · beyond</span>
+>
+> Use a closed salt budget for a well-mixed layer. The evaporating water is taken to carry negligible salt.
+>
+> **1.** Write salt mass $m_s$ and total initial mass $M$ with mass fraction $S=m_s/M$. If $\delta M$ evaporates, the new fraction is $S'=m_s/(M-\delta M)$.
+>
+> **2.** Form the ratio $S'/S=1/(1-\delta M/M)$. Its first-order increase is $\delta M/M$. The salt mass is unchanged throughout.
+>
+> **3.** Evaporating one percent of total mass multiplies the fraction by $1/0.99\simeq1.0101$. The shortcut assumes no compensating inflow or mixing during the comparison.
+
 ## 2. The salt ledger: the accountant's hat
 <span class="scope-taught">taught</span> *O5 deck frame 2; O5 handout §2* · <span class="scope-extra-book">extra · book</span> *Hartmann p. 196; Stewart p. 80 (as in the handout)*
 
@@ -191,7 +202,7 @@ AABW is **colder and denser but not saltier** than NADW: cold water's density de
 7. **Sea ice.** Sea ice forms in winter and melts in summer. Over a full year does it change the salt ledger of the polar ocean? Where might the answer differ if the ice is blown away from where it formed? (Joy's question.)
 8. **A lid.** Why does a freshwater lid make the surface warmer rather than spreading the same heat over a deeper layer and leaving the total unchanged? (Joy's question.)
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $\Delta S=35\times(1\ \text{mm/day}\times365.25)/50\ \text{m}=0.26$ g/kg per year (🔵). It does not keep rising because currents and mixing carry salt away as fast as evaporation concentrates it (and rain, rivers and ice melt offset it elsewhere).
 > 2. Warming 2 °C: $\Delta\rho=-0.62$ kg m⁻³ (🔵); freshening 0.5 g/kg: $-0.38$ kg m⁻³. **Warming wins** (temperature rules in warm water: $\rho\alpha=0.30$ vs $\rho\beta=0.76$ but T changes by 2 K against 0.5 g/kg).
 > 3. NADW (4 °C, 35.0) σ = 27.79; AABW (0.4 °C, 34.67) σ = 27.82 (🔵). Going from NADW to AABW: cooling by 3.6 K at S = 35 adds +0.30 kg m⁻³ and freshening by 0.33 g/kg subtracts 0.27 kg m⁻³ (🔵), net +0.03: the cold wins narrowly. In terms of the σ lines: near freezing they are steep (salt dominates) but not vertical. At these temperatures 1 K of cooling is worth $0.30/3.6\approx0.083$ kg m⁻³ and 1 g/kg of salt $0.27/0.33\approx0.82$, so the 0.33 g/kg that AABW lacks is "worth" only $0.27/0.083\approx3.3$ K of cooling. AABW is 3.6 K colder, which more than pays for it, so the point for AABW (below and slightly to the left of NADW) still lies on a higher σ line.

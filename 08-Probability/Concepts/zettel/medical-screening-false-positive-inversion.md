@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Medical Screening False Positive Inversion
 
-An application of Bayes' rule showing that when disease prevalence is very low, a test with high sensitivity and specificity still yields a substantial false discovery rate.
+> [!result] Source note
+> An application of Bayes' rule showing that when disease prevalence is very low, a test with high sensitivity and specificity still yields a substantial false discovery rate.
 
 $$P[A] = \frac{1}{100}$$
 

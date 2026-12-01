@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Independence of Complements
 
-The property that if two events are independent, their complements are also pairwise independent with the other event and with each other.
+> [!definition] Definition
+> The property that if two events are independent, their complements are also pairwise independent with the other event and with each other.
 
 ## Links
 

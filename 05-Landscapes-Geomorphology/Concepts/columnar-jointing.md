@@ -20,7 +20,7 @@ tags: [subject/landscapes, type/concept, taught, src/slides, status/draft]
 
 ![[dec_017.jpg|360]]
 
-> [!key] Key facts
+> [!result] Key facts
 > - Cause: thermal contraction; a fully constrained basalt cooling by 900 K would reach ≈670 MPa, ≈50 × its tensile strength, so it fractures (`scripts/ls_numbers.py`).
 > - Colonnade = tall regular columns formed by slow cooling; entablature = narrower curved columns formed by faster/wetter cooling (Singhania, Madhya Pradesh).
 > - Controls how cliffs collapse, how scarps retreat and how vertical faces persist.

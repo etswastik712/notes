@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Greatest Lower Bound
 
-The largest element among all lower bounds of a subset in a partially ordered set, if it exists.
+> [!result] Source note
+> The largest element among all lower bounds of a subset in a partially ordered set, if it exists.
 
 ## Links
 - special-case-of:: [[zettel/lower-bound-in-a-poset]] — glb(S) is an element belonging to the collection of lower bounds of S that bounds all other lower bounds from above

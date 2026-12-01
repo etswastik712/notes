@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Existence of Extremal Elements in Finite Posets
 
-Every non-empty finite partially ordered set contains at least one maximal element and at least one minimal element.
+> [!result] Source note
+> Every non-empty finite partially ordered set contains at least one maximal element and at least one minimal element.
 
 ## Links
 - used-in:: [[zettel/maximal-element-in-a-poset]] — The theorem guarantees the existence of maximal elements under the finiteness condition

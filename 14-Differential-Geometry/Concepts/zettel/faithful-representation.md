@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Faithful Representation
 
-A Lie group representation that is injective as a group homomorphism.
+> [!result] Source note
+> A Lie group representation that is injective as a group homomorphism.
 
 ## Links
 

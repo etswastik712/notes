@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Coulson-Type Hybridization Bond Angle Relation
 
-A mathematical relationship equating the inter-orbital bond angle between equivalent s-p hybrid orbitals to their fractional s and p characters.
+> [!result] Source note
+> A mathematical relationship equating the inter-orbital bond angle between equivalent s-p hybrid orbitals to their fractional s and p characters.
 
 $$\cos \theta = \frac{S}{S - 1} = \frac{P - 1}{P}$$
 

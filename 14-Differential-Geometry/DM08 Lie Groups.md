@@ -57,7 +57,7 @@ flowchart LR
 ## 1. Lie groups
 <span class="scope-taught">taught</span> *Source: DG10–DG11, HW4 Q5–Q6, HW5 Q2, Q4* · <span class="scope-extra-book">extra · book</span> *Lee Prop. 7.1 and Examples 7.2–7.3*
 
-> [!key] Definition
+> [!definition] Definition
 > A **Lie group** is a smooth manifold $G$ that is also a group such that **multiplication** $m:G\times G\to G$, $(g,h)\mapsto gh$, and **inversion** $i:G\to G$, $g\mapsto g^{-1}$, are smooth. For $g\in G$: **left translation** $L_g(h)=gh$, **right translation** $R_g(h)=hg$, **conjugation** $c_g(h)=ghg^{-1}$. A **Lie group homomorphism** is a smooth group homomorphism; an **isomorphism** is a diffeomorphism that is a homomorphism.
 
 **Left translation is a diffeomorphism** (DG10): $L_g=m\circ(g,\cdot)$ is smooth with smooth inverse $L_{g^{-1}}$. So for any $g,h$ the diffeomorphism $L_{hg^{-1}}$ carries $g$ to $h$: **a Lie group looks the same near every point** (homogeneous), and the differentials $d(L_g)_e:T_eG\to T_gG$ are isomorphisms.
@@ -65,15 +65,24 @@ flowchart LR
 > [!example] Examples (all taught in DG10–DG13 and HW6 except where marked)
 > $(\mathbb R^n,+)$ and $(M(m\times n,\mathbb R),+)$; $(\mathbb R^\times,\cdot)$, $(\mathbb R_{>0},\cdot)$; $S^1\cong U(1)\cong\mathbb R/\mathbb Z$ and the **torus** $T^n=(S^1)^n$ (products of Lie groups); $GL(n,\mathbb R)$, open in $M(n,\mathbb R)$ (inversion is smooth by Cramer: $A^{-1}=\operatorname{adj}A/\det A$), of dimension $n^2$; $GL(n,\mathbb C)$ of dimension $2n^2$; $\mathbb C^\times\cong GL(1,\mathbb C)$; $SL(n,\mathbb R)=\ker\det$ (dimension $n^2-1$), $O(n)$ (dimension $n(n-1)/2$), $SO(n)$ ([[DM06 Submanifolds]] §2: embedded subgroups); $U(n)\subset GL(n,\mathbb C)$ of dimension $n^2$ (HW6 Q2, stabiliser of $I$ under $A\cdot X=AXA^*$); 🟡 $SU(2)\cong S^3$, the unit quaternions. $S^3$ and $S^1$ are Lie groups, $S^2$ is not (not parallelizable, [[DM04 The Tangent Bundle and the Rank Theorem]] §1).
 
-> [!key] Inversion is automatically smooth (HW5 Q2; Lee Prop. 7.1)
+> [!proposition] Inversion is automatically smooth (HW5 Q2; Lee Prop. 7.1)
 > If $G$ is a smooth manifold with a group structure such that **multiplication is smooth**, then $G$ is a Lie group.
->
-> *Proof.* $F:G\times G\to G\times G$, $F(g,h)=(g,gh)$ is a smooth **bijection** with smooth inverse **candidate** $(g,k)\mapsto(g,g^{-1}k)$ (not yet known smooth). Its differential at $(g,h)$ is $(X,Y)\mapsto(X,\,d(R_h)_gX+d(L_g)_hY)$, which is invertible (given $(X,Z)$ solve $Y=d(L_g)_h^{-1}(Z-d(R_h)_gX)$; $L_g,R_h$ are diffeomorphisms). So $F$ is a bijective local diffeomorphism, hence a diffeomorphism (IFT). Then $i(g)=\pi_2\big(F^{-1}(g,e)\big)$ is smooth. $\square$ (Check on $GL(2)$: the $8\times8$ Jacobian of $F$ has rank $8$ and determinant $\det(g)^2$, $2.2315$ numerically and by formula.)
 
-> [!key] Differentials of the group operations at the identity (HW4 Q5–Q6)
+> [!proof] Proof · Inversion is automatically smooth (HW5 Q2; Lee Prop. 7.1)
+> **1.** $F:G\times G\to G\times G$, $F(g,h)=(g,gh)$ is a smooth **bijection** with smooth inverse **candidate** $(g,k)\mapsto(g,g^{-1}k)$ (not yet known smooth). Its differential at $(g,h)$ is $(X,Y)\mapsto(X,\,d(R_h)_gX+d(L_g)_hY)$, which is invertible (given $(X,Z)$ solve $Y=d(L_g)_h^{-1}(Z-d(R_h)_gX)$; $L_g,R_h$ are diffeomorphisms).
+>
+> **2.** So $F$ is a bijective local diffeomorphism, hence a diffeomorphism (IFT).
+>
+> **3.** Then $i(g)=\pi_2\big(F^{-1}(g,e)\big)$ is smooth. $\square$ (Check on $GL(2)$: the $8\times8$ Jacobian of $F$ has rank $8$ and determinant $\det(g)^2$, $2.2315$ numerically and by formula.)
+
+> [!proposition] Differentials of the group operations at the identity (HW4 Q5–Q6)
 > (a) **$m$ is a submersion**: with $a_g(h)=(g,h)$, $m\circ a_g=L_g$, so $dm\circ da_g=dL_g$ is onto. (b) Using $T_{(e,e)}(G\times G)\cong T_eG\oplus T_eG$ ([[DM03 Tangent Vectors and the Differential]] §5):
 > $$dm_{(e,e)}(X,Y)=X+Y,\qquad di_e(X)=-X.$$
-> *Proof.* $m(g,e)=g=m(e,g)$ gives $dm_{(e,e)}(X,0)=X$ and $dm_{(e,e)}(0,Y)=Y$, so by linearity $X+Y$. Then $m\circ(\mathrm{id},i)\equiv e$ is constant, so $0=dm(X,di_eX)=X+di_e(X)$. $\square$ (Numerically on $GL(3)$: $m(I+tX,I+tY)=I+t(X+Y)+O(t^2)$ and $(I+tX)^{-1}=I-tX+O(t^2)$: errors $9.6\times10^{-11}$ and $6.9\times10^{-11}$.)
+
+> [!proof] Proof · Differentials of the group operations at the identity (HW4 Q5–Q6)
+> **1.** $m(g,e)=g=m(e,g)$ gives $dm_{(e,e)}(X,0)=X$ and $dm_{(e,e)}(0,Y)=Y$, so by linearity $X+Y$.
+>
+> **2.** Then $m\circ(\mathrm{id},i)\equiv e$ is constant, so $0=dm(X,di_eX)=X+di_e(X)$. $\square$ (Numerically on $GL(3)$: $m(I+tX,I+tY)=I+t(X+Y)+O(t^2)$ and $(I+tX)^{-1}=I-tX+O(t^2)$: errors $9.6\times10^{-11}$ and $6.9\times10^{-11}$.)
 
 > [!key] A neighbourhood with $gh^{-1}\in U$ (HW5 Q4)
 > For every neighbourhood $U$ of $e$ there is a neighbourhood $V\subseteq U$ of $e$ with $gh^{-1}\in U$ for all $g,h\in V$. *Proof.* $\mu(g,h)=gh^{-1}$ is continuous with $\mu(e,e)=e$, so $\mu^{-1}(U)\supseteq V_1\times V_2$ for neighbourhoods $V_i\ni e$; take $V=V_1\cap V_2\cap U$. $\square$ In $(\mathbb R_{>0},\cdot)$ with $U=(0.95,1.05)$ the largest $V=(1-\delta,1+\delta)$ has $\delta=0.02439$ ($g/h\in[0.95238,1.05]$).
@@ -81,10 +90,13 @@ flowchart LR
 ## 2. Lie group homomorphisms have constant rank
 <span class="scope-taught">taught</span> *Source: DG11 (Thm 7.5, Cor 7.6), DG12–DG13 (Props 7.16–7.17)* · <span class="scope-extra-book">extra · book</span> *Lee Thm 7.5, Cor. 7.6, Props. 7.16–7.17*
 
-> [!key] Theorem 7.5 (DG11)
+> [!theorem] Theorem 7.5 (DG11)
 > Every Lie group homomorphism $F:G\to H$ has **constant rank**.
+
+> [!proof] Proof of Theorem 7.5
+> **1.** $F(gh)=F(g)F(h)$ means $F\circ L_g=L_{F(g)}\circ F$. Differentiating at $e$: $dF_g\circ d(L_g)_e=d(L_{F(g)})_e\circ dF_e$.
 >
-> *Proof.* $F(gh)=F(g)F(h)$ means $F\circ L_g=L_{F(g)}\circ F$. Differentiating at $e$: $dF_g\circ d(L_g)_e=d(L_{F(g)})_e\circ dF_e$. Both $d(L_g)_e$ and $d(L_{F(g)})_e$ are isomorphisms, so $\operatorname{rank}dF_g=\operatorname{rank}dF_e$ for every $g$. $\square$
+> **2.** Both $d(L_g)_e$ and $d(L_{F(g)})_e$ are isomorphisms, so $\operatorname{rank}dF_g=\operatorname{rank}dF_e$ for every $g$. $\square$
 
 > [!intuition] Why this is the right statement
 > A homomorphism is "the same map everywhere" in the sense that translating the source by $g$ and the target by $F(g)$ turns the neighbourhood of $e$ into that of $g$. So its rank cannot vary. This is the entire reason the *Global Rank Theorem* ([[DM04 The Tangent Bundle and the Rank Theorem]] §4) is so powerful for groups: constant rank is automatic.
@@ -101,20 +113,28 @@ flowchart LR
 ## 3. Lie subgroups, the identity component, the subgroup generated by a neighbourhood
 <span class="scope-taught">taught</span> *Source: DG12–DG13 (Lemma 7.12, Props 7.14–7.15), DG14* · <span class="scope-extra-book">extra · book</span> *Lee Props. 7.11–7.15, Thm 7.21*
 
-> [!key] Definition (DG13)
+> [!definition] Definition (DG13)
 > A **Lie subgroup** of $G$ is a subgroup $H\subseteq G$ endowed with a topology and smooth structure making it a Lie group and an **immersed** submanifold of $G$. It is **embedded** if it is an embedded submanifold; **Thm 7.21 (DG13–DG14)**: a Lie subgroup is closed iff it is embedded; the **Closed Subgroup Theorem** (Thm 20.12: a subgroup is closed iff it is an embedded Lie subgroup) is proved in [[DM15 Closed Subgroups and the Lie Correspondence]].
 
-> [!key] An open subgroup is closed (Lemma 7.12; DG13)
+> [!proposition] An open subgroup is closed (Lemma 7.12; DG13)
 > If $H\le G$ is an **open** subgroup of a Lie group (or topological group), then $H$ is also **closed**.
-> *Proof.* Each coset $gH=L_g(H)$ is open ($L_g$ is a diffeomorphism), so $G\setminus H=\bigcup_{g\notin H}gH$ is open. $\square$ Hence an open subgroup is a union of connected components of $G$.
 
-> [!key] The subgroup generated by a neighbourhood (Prop. 7.14; DG13)
+> [!proof] Proof · An open subgroup is closed (Lemma 7.12; DG13)
+> Each coset $gH=L_g(H)$ is open ($L_g$ is a diffeomorphism), so $G\setminus H=\bigcup_{g\notin H}gH$ is open. $\square$ Hence an open subgroup is a union of connected components of $G$.
+
+> [!proposition] The subgroup generated by a neighbourhood (Prop. 7.14; DG13)
 > Let $W$ be a neighbourhood of $e$ with $W=W^{-1}$ (replace $W$ by $W\cap W^{-1}$), and $\langle W\rangle=\bigcup_kW^k$ the subgroup it generates. Then (a) if $W$ is **open**, $\langle W\rangle$ is **open**; (b) if $W$ is **connected**, $\langle W\rangle$ is **connected**; (c) if $G$ is **connected**, $\langle W\rangle=G$.
-> *Proof.* (a) $W^k=\bigcup_{w\in W^{k-1}}L_w(W)$ is open, as a union of translates of open sets. (b) $W^k$ is the continuous image of the connected $W\times\dots\times W$ under multiplication; all $W^k$ contain $e$, so their union is connected. (c) By (a) $\langle W\rangle$ is an open subgroup, hence also closed by the previous lemma; $G$ connected forces $\langle W\rangle=G$ (a nonempty clopen set). $\square$
 
-> [!key] The identity component (Prop. 7.15; DG13)
+> [!proof] Proof · The subgroup generated by a neighbourhood (Prop. 7.14; DG13)
+> (a) $W^k=\bigcup_{w\in W^{k-1}}L_w(W)$ is open, as a union of translates of open sets. (b) $W^k$ is the continuous image of the connected $W\times\dots\times W$ under multiplication; all $W^k$ contain $e$, so their union is connected. (c) By (a) $\langle W\rangle$ is an open subgroup, hence also closed by the previous lemma; $G$ connected forces $\langle W\rangle=G$ (a nonempty clopen set). $\square$
+
+> [!proposition] The identity component (Prop. 7.15; DG13)
 > The identity component $G_0$ is a **normal, open, connected subgroup**; it is the **only** connected open subgroup, and the connected components of $G$ are exactly the **cosets** $gG_0$ (each diffeomorphic to $G_0$ by $L_g$).
-> *Proof.* Take $W$ a connected open neighbourhood of $e$ (a coordinate ball) with $W=W^{-1}$; by Prop. 7.14, $\langle W\rangle$ is connected and open, contained in and open in $G_0$, hence $=G_0$ (as $G_0$ is the largest connected set containing $e$ and $\langle W\rangle$ is also closed). So $G_0$ is a subgroup; it is normal because $c_g(G_0)$ is connected and contains $e$. Components are cosets since $gG_0$ is connected, open and closed. $\square$
+
+> [!proof] Proof · The identity component (Prop. 7.15; DG13)
+> **1.** Take $W$ a connected open neighbourhood of $e$ (a coordinate ball) with $W=W^{-1}$; by Prop. 7.14, $\langle W\rangle$ is connected and open, contained in and open in $G_0$, hence $=G_0$ (as $G_0$ is the largest connected set containing $e$ and $\langle W\rangle$ is also closed).
+>
+> **2.** So $G_0$ is a subgroup; it is normal because $c_g(G_0)$ is connected and contains $e$. Components are cosets since $gG_0$ is connected, open and closed. $\square$
 
 > [!example] Components, with numbers
 > $GL(n,\mathbb R)$ has **two** components, $\det>0$ (the identity component $GL^+(n)$) and $\det<0$: among $10^5$ random $3\times3$ matrices $49.9\%$ have $\det>0$ and $50.1\%$ have $\det<0$ (a connected set cannot contain both, since $\det$ is continuous with values in $\mathbb R^\times$). $O(n)$ has two components, $SO(n)=\{\det=+1\}$ being the identity component: $\det$ of $2000$ random orthogonal $3\times3$ matrices is $+1$ for $49.6\%$ and $-1$ for $50.3\%$ (with $|\det|=1$ to $10^{-15}$), figure B for $n=2$. $\mathbb R^\times$ has components $(0,\infty)$ and $(-\infty,0)$; $GL(n,\mathbb C)$ and $SL(n,\mathbb R)$ are connected. $SO(n)$ is open and closed in $O(n)$, compact and of the same dimension $n(n-1)/2$.
@@ -170,7 +190,7 @@ flowchart LR
 9. **Identity component (Prop 7.15).** Prove $G_0$ is a normal subgroup and the components are its cosets; identify $O(n)_0$ and $GL(n,\mathbb R)_0$.
 10. **Dimension of the kernel.** Compute $\dim\ker F$ and rank for $F=\det:GL(n,\mathbb C)\to\mathbb C^\times$ and for $F:S^3\to SO(3)$.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $m$ is polynomial in the matrix entries, smooth; $i(A)=\operatorname{adj}A/\det A$ is rational with nonvanishing denominator on $GL$, smooth. $\mathbb C^\times=\{z\ne0\}$ open in $\mathbb C=\mathbb R^2$ with smooth multiplication and inversion $1/z=\bar z/|z|^2$. $T^n=(S^1)^n$ and $S^3$ (unit quaternions, multiplication polynomial) are Lie groups.
 > 2. §1: $dF_{(g,h)}(X,Y)=(X,\,dR_h X+dL_gY)$ is invertible; bijective local diffeomorphism $\Rightarrow$ diffeomorphism; $i(g)=\pi_2F^{-1}(g,e)$.
 > 3. §1.

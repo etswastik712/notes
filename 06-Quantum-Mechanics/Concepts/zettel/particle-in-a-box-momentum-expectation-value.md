@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Particle in a Box Momentum Expectation Value
 
-The expected value of momentum for a stationary state in an infinite square well. Acting with the derivative operator on the sinusoidal standing wave converts it to a cosine, producing an integrand whose integral over [0, a] identically vanishes.
+> [!result] Source note
+> The expected value of momentum for a stationary state in an infinite square well. Acting with the derivative operator on the sinusoidal standing wave converts it to a cosine, producing an integrand whose integral over [0, a] identically vanishes.
 
 $$\hat{p} = -i\hbar \frac{d}{dx}$$
 

@@ -27,19 +27,19 @@ tags: [subject/landscapes, type/practice, taught, extra/beyond, src/exam-paper, 
 > [!question] Q1 · Joint distribution of elevation and slope (1.5 + 1.5 + 1)
 > A 2-D histogram of slope angle (0–60°) against elevation (0–1650 m) for an unspecified region: a dense cluster at **low elevation (~100–200 m) and low slope (< 10°)**, a broad band of moderate-to-steep slopes (10–40°) from 200 to ~1200 m, and a second, weaker concentration of low slopes near **~800–1000 m**. (a) Draw the slope distribution. (b) Draw the hypsometry. (c) Comment on the landscape.
 
-> [!example]- Solution ([[LS03 Digital Elevation Models and Terrain Analysis]])
+> [!solution]- Solution ([[LS03 Digital Elevation Models and Terrain Analysis]])
 > (a) Integrate over elevation: a distribution **peaked at small slopes** (a few degrees), falling steadily to a long tail at 30–40° and beyond (sketch: area/freq decreasing with slope; mode below 10°). (b) Integrate over slope: **bimodal** hypsometry — a tall peak near 100–200 m and a smaller one near ~900 m, with a low plateau of frequency in between. (c) A **two-level landscape**: a low, gently sloping plain and an elevated, gently sloping upland, joined by a belt of steep (~20°+) slopes — an **escarpment** such as the Western Ghats (Konkan coastal plain, Ghat scarp, Deccan plateau). **[RS]**: "a bi-planar topography (similar to Western Ghats escarpment?), with gently sloping/flat (< 10°) areas at ~100 m and ~900 m elevation and intervening steep (~20°) slopes"; his sketches show the decreasing slope histogram and the two-peaked hypsometry.
 
 > [!question] Q2 · Faults of High Mountain Asia (4)
 > A map of the major faults of High Mountain Asia (three types by symbol, not identified) with GPS convergence/deformation rates (arrows: ~21.5 ± 1.5 mm/yr across the Himalaya, 13 ± 7 and 10 ± 3 in the Tien Shan, 30 ± 20 on the ATF, 20 ± 20, 15 ± 5 and 21 ± 5 in Tibet and to its east). Explain the distribution of the fault types given the pattern of deformation.
 
-> [!example]- Solution ([[LS09 Faults and Earthquakes]], [[LS10 Folds Flexure and Mountain Building]])
+> [!solution]- Solution ([[LS09 Faults and Earthquakes]], [[LS10 Folds Flexure and Mountain Building]])
 > India converges on Eurasia roughly N–S. (1) **Thrust (reverse) faults** strike perpendicular to the shortening: the Himalayan front (MFT, MBT, MCT/MHT along the Indo-Gangetic plain), and around the Tarim basin and Tien Shan, Qilian Shan — where crust is shortened and thickened. (2) **Strike-slip faults** (Altyn Tagh, Kunlun, Karakoram, Xianshuihe) let blocks of thickened Tibetan crust **escape eastward** away from the indenter; differences in escape rate between blocks are taken up on these block-bounding faults. (3) **Normal faults** strike roughly **N–S** in southern and central Tibet: the high, thick plateau spreads **E–W** under its own weight (gravitational collapse), extending perpendicular to the convergence. **[RS]**: "thrusting and convergence" at the margins; "N–S trending normal faulting due to extension along E–W"; "escaping blocks of Tibetan crust"; "differential escape rate causing transfer faults at the block borders". *(Fault names are general knowledge; the map labels only abbreviations such as ATF, KF, MBT.)*
 
 > [!question] Q3 · Stress on a diagonal (4)
 > A unit cube in equilibrium with normal stress $\sigma_1$ on the top and bottom faces and $\sigma_1+\Delta\sigma_1$ on the left and right faces. Compute the normal and shear stresses on the diagonal plane AC (balance the forces on triangle ABC).
 
-> [!example]- Solution ([[LS08 Plate Tectonics Strain Stress and Convection]])
+> [!solution]- Solution ([[LS08 Plate Tectonics Strain Stress and Convection]])
 > The diagonal has length $\sqrt2$ (unit depth). Balance forces on ABC along $x$ and $y$: $\frac{\sqrt2\sigma}{\sqrt2}+\frac{\sqrt2\tau}{\sqrt2}=\sigma_1+\Delta\sigma_1$ and $\frac{\sqrt2\sigma}{\sqrt2}-\frac{\sqrt2\tau}{\sqrt2}=\sigma_1$, so
 > $$\sigma=\sigma_1+\frac{\Delta\sigma_1}2,\qquad \tau=\frac{\Delta\sigma_1}2 .$$
 > (Mohr's circle: centre $\sigma_1+\Delta\sigma_1/2$, radius $\Delta\sigma_1/2$; the 45° plane is at $2\theta=90°$, the maximum shear.) **[RS]** gives exactly these, and adds: "even if we applied shear on the cube surfaces, $\tau\ne0$ within it as long as $\sigma_{xx}\ne\sigma_{yy}$."
@@ -47,28 +47,28 @@ tags: [subject/landscapes, type/practice, taught, extra/beyond, src/exam-paper, 
 > [!question] Q4 · Uplift of the Himalaya (2.5 + 1.5)
 > India moves toward Eurasia at ~3 cm/yr; the speed drops to zero across the ~200 km-wide Himalaya. (a) With a 35 km crust, estimate the mean uplift rate. (b) Limitations?
 
-> [!example]- Solution ([[LS10 Folds Flexure and Mountain Building]], [[LS07 Isostasy]])
+> [!solution]- Solution ([[LS10 Folds Flexure and Mountain Building]], [[LS07 Isostasy]])
 > (a) **Mass conservation** (incompressible crust): the crust entering per unit length of the range, $vH$, thickens a belt of width $W$: $\dfrac{dH}{dt}\approx\dfrac{vH}{W}=\dfrac{0.03\times35}{200}\ \text{m/yr}=\mathbf{0.5\ cm/yr}$. **[RS]**: "$\sim(0.03\ \text{m/yr})\times35\ \text{km}/200\ \text{km}\sim\tfrac12$ cm/yr".
 > (b) **[RS]**: the equation assumes an **incompressible, homogeneous** crust; there may be additional **mantle flow**; there will be **isostatic adjustment**. Quantitatively: only about $1-\rho_c/\rho_m\approx0.18$ of the thickening appears as surface uplift (the root grows too): ~1 mm/yr of rock uplift by Airy isostasy; erosion removes material; not all convergence is absorbed in the Himalaya (some goes to Tibet and beyond, Q2); and the crust is not thickened uniformly across the 200 km.
 
 > [!question] Q5 · Contour map of the Netrabati headwaters (1.5 + 2.5)
 > A 40 m contour map (12.66–12.79 N, 75.55–75.69 E) with the Netrabati river. (a) Locate the highest peak (and elevation), the confluence of the Netrabati with a major tributary, and the steepest slope (location and value). (b) Sketch the hypsometry and the river's long profile.
 
-> [!example]- Solution ([[LS03 Digital Elevation Models and Terrain Analysis]], [[LS20 GIS and TopoToolbox Practicals]], [[LS28 Deccan Field Guide Lava Architecture and Sahyadri Stratigraphy]])
+> [!solution]- Solution ([[LS03 Digital Elevation Models and Terrain Analysis]], [[LS20 GIS and TopoToolbox Practicals]], [[LS28 Deccan Field Guide Lava Architecture and Sahyadri Stratigraphy]])
 > (a) **Highest peak**: the closed summit in the **south-east corner**, ≈ **12.665 N, 75.685 E**, inside the 1400 m contour (≈ 1400–1440 m). **[RS]**: "12.66, 75.67?" (with "apologies for the confusing contour markings"). **Confluence**: where the blue river from the north meets the branch from the north-east, ≈ **12.77 N, 75.67 E** (near 700 m) — read off the figure. **Steepest slope**: around the SE summit, where 40 m contours crowd: ~300 m in ~0.5 km, **slope ≈ 0.6 (≈ 30°)** — any tightly packed spot read honestly earns the mark.
 > (b) **Hypsometry**: much of the area low (100–300 m, the western half), a broad middle (400–900 m, the dissected eastern hills), little above 1000 m (only the SE corner): a curve falling steeply from the minimum and with a long thin tail above 1000 m. **Long profile**: from ~700 m at the northern edge, a **steep upper reach** (≈ 500 m of drop in the first ~10 km, through the gorge between the 900 m ridges) then a **gentle lower reach** (≈ 100–200 m over the last ~12 km to the western edge): concave up, the Western Ghats escarpment profile ([[LS23 Bedrock Channels and River Incision]]).
 
 > [!question] Q6 · Sea-level rise from land-ice loss (2 + 2)
 > A world map of sea-level change from the loss of land ice over two decades (colour scale −5 to +5 mm/yr). (a) Two important features and why. (b) Greenland's ice sheet is ~2.5 km thick; long-term bedrock uplift if it all melts?
 
-> [!example]- Solution ([[LS15 Glacial Deposits Rebound and Sea Level]], [[LS26 Sea Level and Ocean Waves]])
+> [!solution]- Solution ([[LS15 Glacial Deposits Rebound and Sea Level]], [[LS26 Sea Level and Ocean Waves]])
 > (a) **[RS]**: (i) glacier loss raises mean sea level globally, by ~2 mm/yr on the map; (ii) local sea level is affected by **isostatic rebound** where ice is lost. Read off the map: the rise is **not uniform** — largest far from the melting ice (southern oceans, ~3–4 mm/yr) and **negative (falling) near Greenland and around Antarctica**, because (1) the shrinking ice sheet's **gravitational pull** on the ocean weakens, so water moves away from it, and (2) the unloaded crust **rebounds** (the self-attraction "fingerprint" is general knowledge, not in the rough solutions).
 > (b) Airy isostasy, mass balance of the column: $\rho_m\,\delta r=\rho_i h$ ⇒ $\delta r=\frac{\rho_i}{\rho_m}h=\frac{917}{3300}\times2.5\ \text{km}=\mathbf{0.69\ km}$ (with $\rho_i\approx1000$: 0.76 km; **[RS]**: "$\sim0.8$ km").
 
 > [!question] Q7 · The 2015 Gorkha earthquake (2.5 + 1.5)
 > Slip of ~2 m over 100 km × 50 km at 8 km depth (slip map with aftershocks). (a) Energy released by frictional heating if the friction coefficient is 0.05 (seismic energy is likely a fraction of this). (b) Why are the aftershocks mostly south of the block that moved?
 
-> [!example]- Solution ([[LS09 Faults and Earthquakes]])
+> [!solution]- Solution ([[LS09 Faults and Earthquakes]])
 > (a) Normal stress ≈ overburden $\sigma_n=\rho gh=2700\times9.8\times8000=2.1\times10^8$ Pa; area $A=10^5\times5\times10^4=5\times10^9$ m²; friction $F=\mu\sigma_nA=0.05\times2.1\times10^8\times5\times10^9=\mathbf{5.3\times10^{16}}$ **N**; heat $E=F\times\text{slip}=\mathbf{1.1\times10^{17}}$ **J**. For comparison the radiated energy of an $M_w$ 7.8 event, $\log E=1.5M+4.8$, is $3\times10^{16}$ J — about 30 % of the frictional heat, consistent with the question's remark.
 > > [!warning] [!verify] The rough solution's area
 > > **[RS]** writes $A$ as "500 × 10⁶" m² and gets $F\sim5\times10^{15}$ N, $E\sim10^{16}$ J. But 100 km × 50 km $=5\times10^9$ m², so those values are **10× too small**; the correct order is $10^{17}$ J.
@@ -77,14 +77,14 @@ tags: [subject/landscapes, type/practice, taught, extra/beyond, src/exam-paper, 
 > [!question] Q8 · Earth's temperature profile (2 + 2)
 > A plot of temperature against depth through Earth. (a) Why is the gradient in the lithosphere an order of magnitude larger than in the mantle? (b) Lithostatic pressure at the core–mantle boundary?
 
-> [!example]- Solution ([[LS08 Plate Tectonics Strain Stress and Convection]])
+> [!solution]- Solution ([[LS08 Plate Tectonics Strain Stress and Convection]])
 > (a) Heat crosses the lithosphere by **conduction**, which needs a steep gradient to carry the flux; the mantle **convects**, mixing heat efficiently, so its temperature follows a nearly adiabatic, shallow gradient. **[RS]**: "mantle convection transfers heat efficiently (better mixing) and lowers the gradient; in comparison, conductive transfer is less efficient."
 > (b) $P\approx\bar\rho gh=5000\times9.8\times2.9\times10^6\approx\mathbf{1.4\times10^{11}}$ **Pa ≈ 140 GPa** (**[RS]**: "$\sim1.5\times10^{11}$ Pa, ~150 GPa (maybe a bit of overestimate)"; PREM gives 136 GPa).
 
 ## Quiz 1 (2022; lectures 1–6; 13 marks)
 *Useful numbers given: $R\approx6400$ km, core radius ≈ 3000 km, mean density ≈ 5000 kg m⁻³, core density ≈ 10 000 kg m⁻³, $G=6.7\times10^{-11}$.* ([[LS01 Landscapes as Physical Systems]], [[LS05 Shape of Planets]], [[LS06 Maximum Topography]])
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. (1) $\omega=2\pi/(\text{sidereal day }86\,164\ \text{s})=\mathbf{7.29\times10^{-5}}$ rad s⁻¹.
 > 2. (2) Equator: $\omega^2R/g$. With the given numbers $g=\tfrac43\pi G\rho R=8.98$ m s⁻², ratio $=3.8\times10^{-3}$ (with $g=9.8$: $3.47\times10^{-3}\approx1/288$). **Pole: 0** (on the axis, no centrifugal acceleration).
 > 3. (2) Flattening $\propto\omega^2$ (LS05 eq. 15, $\Delta R/R=\bar\rho\omega^2R/2g\rho_s$): $f_{\text{then}}=f_{\text{now}}(24/19)^2=0.00335\times1.596=\mathbf{0.0053}\approx1/187$.
@@ -93,7 +93,7 @@ tags: [subject/landscapes, type/practice, taught, extra/beyond, src/exam-paper, 
 
 ## Quiz 2 (2022; lectures 11–15B; 10 marks)
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. (3) **Two crustal blocks** (crust 2.5, mantle 3.0 g/cc; freeboards $h$ and $h/2$). Freeboard is $1-\rho_c/\rho_m=\tfrac16$ of the thickness, so the blocks are $6h$ and $3h$ thick. Eroding $h/2$ from the top of the taller leaves $5.5h$, freeboard $0.917h$: it rebounds by $5/12$ of what was removed. **Final difference $=\tfrac{11h}{12}-\tfrac h2=\mathbf{5h/12}$** (from $h/2$). ([[LS07 Isostasy]])
 > 2. (2) A 1 m³ cube has 6 m²; each cut plane adds 2 m². Six blocks from **five parallel cuts**: 16 m², **×2.67**; from one cut in one direction and two in another (2 × 3 blocks): 12 m², **×2**. The *positions* of the planes don't matter (each adds 2 m² wherever it is); their *arrangement* does. ([[LS11 Weathering and Regolith]])
 > 3. (3) $N=N_0e^{-\lambda t}$, $\lambda=0.693/6930=10^{-4}$ yr⁻¹. Carbon from the ocean is already "old": it starts with $N_0e^{-\lambda\cdot1000}$, so the measured age is ≈ 5000 + 1000 = 6000 yr (a well-mixed-box treatment gives a 953-yr offset). The age is **off by a factor ≈ 1.2** — but **over**estimated, not under. [!verify] The question says "underestimated"; the reservoir effect makes marine radiocarbon ages too *old*, so either the wording is reversed or "factor" means that the true age is ≈ 0.83 of the apparent one. ([[LSX1 Clocks in Rocks]])
@@ -105,7 +105,7 @@ tags: [subject/landscapes, type/practice, taught, extra/beyond, src/exam-paper, 
 > [!question] Q1 (1 + 1 + 2 + 2) · Himalayan sediment budget
 > A satellite image of the Himalaya and the Indo-Gangetic plains (67.5–97.5°E, 22.5–37.5°N). (a) Estimate the sediment volume stored in the Indo-Gangetic plains. (b) Estimate the volume of rock removed by denudation of the Himalaya. (c) Do they match, or is something missing? (d) Is the present sediment load of the Ganga–Brahmaputra and Indus comparable to the long-term value?
 
-> [!example]- Solution ([[LS10 Folds Flexure and Mountain Building]], [[LS16 Fluvial Landscapes]], [[LS27 Coasts Beaches Deltas and Rocky Shores]])
+> [!solution]- Solution ([[LS10 Folds Flexure and Mountain Building]], [[LS16 Fluvial Landscapes]], [[LS27 Coasts Beaches Deltas and Rocky Shores]])
 > (a) The plains run ~2500 km along the mountains (Indus to Brahmaputra) and are ~250–400 km wide. As a flexural foreland basin, the fill is a **wedge** up to ~5–6 km deep at the mountain front, thinning to zero at the southern edge: mean thickness ~2.5 km. $V\approx2500\times300\times2.5\approx\mathbf{2\times10^6}$ **km³**.
 > (b) The belt is ~2500 km × ~250 km. The rocks at the surface (Higher Himalayan gneisses, metamorphosed at 20–30 km depth) show **~10–20 km of exhumation**. $V\approx2500\times250\times15\approx\mathbf{10^7}$ **km³** (more if Tibet's southern rim is counted).
 > (c) **No: the plains hold only ~20 % of it.** The rest went past the plains to the **Bengal Fan** (the world's largest submarine fan, of order 10⁷ km³) and the **Indus Fan**, the deltas and the shelves, with some dissolved (chemical denudation, ~10–20 %). The basin is a transfer zone, not the final store. Also, some foreland fill has itself been thrust up and recycled (the Siwaliks).
@@ -114,7 +114,7 @@ tags: [subject/landscapes, type/practice, taught, extra/beyond, src/exam-paper, 
 > [!question] Q2 (1 + 2 + 2 + 1) · An idealised weathering profile near Pune
 > A 1 m regolith. At its base bedrock fractures into ~1 m cubes; each cube splits into 8 equal cubes every 10 cm of exhumation towards the surface. (a) Particle size at the top? (b) Plot free surface area per unit volume against depth. (c) Plot chemical weathering rate per unit volume against depth; assumptions and departures? (d) Expected deviations in real profiles around campus?
 
-> [!example]- Solution ([[LS11 Weathering and Regolith]], [[LS28 Deccan Field Guide Lava Architecture and Sahyadri Stratigraphy]], [[laterite-cappings]])
+> [!solution]- Solution ([[LS11 Weathering and Regolith]], [[LS28 Deccan Field Guide Lava Architecture and Sahyadri Stratigraphy]], [[laterite-cappings]])
 > (a) Ten halvings of the side: $1\ \text{m}/2^{10}\approx\mathbf{1\ mm}$ (coarse sand).
 > (b) A cube of side $a$ has $S/V=6/a$. At depth $z$ (m, from the top) the side is $2^{-(10-\lfloor10(1-z)\rfloor)}$ m, so $S/V=6\times2^{\,n}$ with $n$ the number of halvings: a **staircase**, **doubling every 10 cm upward**, from **6 m⁻¹ at the base to 6144 m⁻¹ at the top**. On a log axis it is a straight (stepped) line, i.e. $S/V\approx6\times2^{10(1-z)}$: exponential in height.
 > (c) If the dissolution rate per unit mineral area is constant (water everywhere far from saturation, same mineralogy), the rate per volume ∝ $S/V$: the **same exponential staircase**, ~10³× faster at the top. Assumptions that fail:
@@ -134,7 +134,7 @@ tags: [subject/landscapes, type/practice, taught, extra/beyond, src/exam-paper, 
 > [!question] Q3 (2 + 2 + 1) · Isostasy and sediment accommodation
 > Block A: continental crust 35 km thick, 2700 kg m⁻³, floating on mantle of 3300 kg m⁻³. (a) Ignoring the loads of the ocean water (~4 km) and of basaltic oceanic crust, compute A's elevation above mean sea level. (b) Surrounding blocks stand 1 km higher and shed sediment (2000 kg m⁻³) at 1 mm/yr uniformly over A. How long can A keep receiving sediment? (c) When could A accommodate more?
 
-> [!example]- Solution ([[LS07 Isostasy]], [[LS10 Folds Flexure and Mountain Building]])
+> [!solution]- Solution ([[LS07 Isostasy]], [[LS10 Folds Flexure and Mountain Building]])
 > (a) The block floats with freeboard $H(1-\rho_c/\rho_m)=35\times600/3300=\mathbf{6.4}$ **km** above the free mantle surface. Ignoring water and crust means the ocean floor (4 km below sea level) is bare mantle at that free level, so A stands at $6.4-4\approx\mathbf{2.4}$ **km** above sea level. (Including 4 km of water and a 7 km, 2900 kg m⁻³ oceanic crust, the pressure balance at A's base gives 2.7 km. Both are higher than real continents (~0.8 km) because real crust is denser and thinner on average.) [!verify] The reading of "ignoring the loads" as "free mantle level at the ocean floor" is mine.
 > (b) Sediment of thickness $s$ adds load, and A sinks by $s\rho_s/\rho_m$, so the surface rises only $s(1-\rho_s/\rho_m)=0.394s$. Filling the 1 km height difference needs $s=1/0.394=\mathbf{2.5}$ **km** of sediment: **~2.5 Myr** at 1 mm/yr. After that the sediment bypasses A.
 > (c) More room appears if A **subsides for other reasons**:
@@ -147,26 +147,26 @@ tags: [subject/landscapes, type/practice, taught, extra/beyond, src/exam-paper, 
 > [!question] Q4 (3 + 2) · Steady-state ¹⁰Be
 > Surface production $P\approx10$ atoms/yr per g of quartz, decaying exponentially with depth (scale $z^*\approx1$ m), steady erosion $e\approx1$ mm/yr. (a) Steady-state ¹⁰Be concentration at the surface? (b) How to interpret an observed value lower or higher than this?
 
-> [!example]- Solution ([[Cosmogenic Erosion Rate]], [[Cosmogenic Nuclides]], [[LSX1 Clocks in Rocks]])
+> [!solution]- Solution ([[Cosmogenic Erosion Rate]], [[Cosmogenic Nuclides]], [[LSX1 Clocks in Rocks]])
 > (a) A grain approaching the surface at speed $e$ accumulates $\int P e^{-z/z^*}dz/e=Pz^*/e$ (radioactive decay is negligible: $\lambda=5\times10^{-7}$/yr ≪ $e/z^*=10^{-3}$/yr): $N=10\times1/10^{-3}=\mathbf{10^4}$ **atoms/g**.
 > (b) $N\propto1/e$, so **lower $N$ ⇒ faster erosion** than 1 mm/yr. It can also mean deep-seated sediment from **landslides** (shielded material), a surface not yet at steady state, or lower production (lower altitude or latitude, shielding by snow or topography). **Higher $N$ ⇒ slower erosion.** It can also mean **inheritance** from earlier exposure (recycled sediment), or a long-exposed stable surface (approaching the decay limit $P/\lambda$).
 
 > [!question] Q5 (2) · Steady circular hill
 > A regolith-covered hill with circular contours; regolith production $w$ mm/yr, downhill flux per unit contour length $Q(r)=-K\,\partial_rz$. For a steady landscape, find and plot the radial profile.
 
-> [!example]- Solution ([[LS12 Hillslope Transport and the Diffusion Equation]])
+> [!solution]- Solution ([[LS12 Hillslope Transport and the Diffusion Equation]])
 > At steady state, everything produced inside radius $r$ (the surface lowers at $w$ everywhere and is balanced by uplift, i.e. regolith produced at $w$) must leave through the circle: $2\pi rQ=\pi r^2w$ ⇒ $Q=wr/2$ ⇒ $\partial_rz=-wr/(2K)$ ⇒ $\boxed{z=z_0-\dfrac{w}{4K}r^2}$. A **paraboloid**, convex-up, with curvature $-w/2K$ in each direction. (The 1-D ridge gives $w/2K$ for its single curvature; here $\nabla^2z=-w/K$ is shared between two directions.)
 
 > [!question] Q6 (2) · Tree throw
 > One tree per 10 m², mean lifespan 30 yr; each throw moves 1 m³ of soil 0.3 m. Regolith flux?
 
-> [!example]- Solution ([[LS12 Hillslope Transport and the Diffusion Equation]])
+> [!solution]- Solution ([[LS12 Hillslope Transport and the Diffusion Equation]])
 > Throws per unit area per year $=1/(10\ \text{m}^2\times30\ \text{yr})=3.3\times10^{-3}$ m⁻² yr⁻¹. Flux per unit contour width = (rate per area) × volume × distance $=3.3\times10^{-3}\times1\times0.3=\mathbf{10^{-3}\ m^2/yr}$ (10 cm²/yr). This assumes every tree dies by uprooting and the displacement is net downslope; on real slopes only a fraction falls downhill, so the net flux is smaller and grows with slope (giving a diffusivity).
 
 > [!question] Q7 (2) · Filling the oceans
 > With a mean sediment load of 50 t km⁻² yr⁻¹ in global rivers, how long would sediment take to fill the ocean basins? Implications?
 
-> [!example]- Solution ([[LS27 Coasts Beaches Deltas and Rocky Shores]], [[LS07 Isostasy]])
+> [!solution]- Solution ([[LS27 Coasts Beaches Deltas and Rocky Shores]], [[LS07 Isostasy]])
 > Flux $=50\times1.49\times10^8\ \text{km}^2\approx7.5\times10^9$ t/yr (all land; ~2/3 drains to the sea). Ocean volume $1.34\times10^{9}$ km³; at a deposited bulk density ~2 t/m³ that holds $2.7\times10^{18}$ t: **~350 Myr** (~500 Myr at rock density).
 > **Implications:**
 > - Oceans have existed ~4 Gyr yet are not full, so sediment must be **removed**: subduction of the sea floor (no ocean crust is older than ~200 Myr) and accretion and uplift back onto the continents (the rock cycle).
@@ -178,7 +178,7 @@ tags: [subject/landscapes, type/practice, taught, extra/beyond, src/exam-paper, 
 > [!question] Q1 (3 + 2 + 3 + 2 + 2 + 2) · Bedrock rivers of the Bhutan Himalaya
 > (a) Major processes by which bedrock rivers erode, and their dependence on sediment concentration. (b) The plot of main-stream length (km) against catchment area (km²) for Bhutan (log–log, blue line fit from ~(1 km², ~1.4 km) to (10⁵ km², ~10³ km)): find an empirical $A(x)$. (c) For bedrock rivers, uniform uplift and $q=cA(x)$, solve the steady profile $z(x)$, ignoring variations in rock strength. (d) Plot it. (e) Plot it for uplift $u_1$ upstream and $u_2$ downstream. (f) Cross-sections of a meandering bedrock river at two times, and a mechanism.
 
-> [!example]- Solution ([[LS23 Bedrock Channels and River Incision]], [[Stream Power Law]], [[Knickpoint]], [[bedrock-gorges-and-entrenched-meanders]], [[Strath Terrace]])
+> [!solution]- Solution ([[LS23 Bedrock Channels and River Incision]], [[Stream Power Law]], [[Knickpoint]], [[bedrock-gorges-and-entrenched-meanders]], [[Strath Terrace]])
 > (a) Main processes:
 > - **plucking (quarrying)** of joint-bounded blocks;
 > - **abrasion** by saltating bedload, and by suspended load at high transport stages;
@@ -201,7 +201,7 @@ tags: [subject/landscapes, type/practice, taught, extra/beyond, src/exam-paper, 
 > [!question] Q2 (2 + 2 + 2 + 1) · Post-glacial sea-level rise
 > A plot of relative sea level from ~−125 m at the LGM to 0 today, with Meltwater Pulse 1A. (a) Why was sea level so low ~18 kyr ago? (b) Why did raised beaches form on islands near the Arctic Circle even as global sea level rose? (c) Sketch a coral atoll at the LGM, with the LGM and present sea levels. (d) Sea-level rise near Kolkata has been ~75 % faster than near Mumbai. Why?
 
-> [!example]- Solution ([[LS15 Glacial Deposits Rebound and Sea Level]], [[LS26 Sea Level and Ocean Waves]], [[Relative Sea Level]], [[Marine Terrace]])
+> [!solution]- Solution ([[LS15 Glacial Deposits Rebound and Sea Level]], [[LS26 Sea Level and Ocean Waves]], [[Relative Sea Level]], [[Marine Terrace]])
 > (a) Water was **locked on land in ice sheets** (Laurentide, Fennoscandian, Antarctic growth): ~120–130 m of global sea level, ~5 × 10⁷ km³ of ice.
 > (b) **Glacio-isostatic rebound.** The land under the former ice sheets rose faster than the global sea rose, so *relative* sea level fell there and successive beaches were lifted above the sea (a staircase of raised beaches, the youngest lowest). The eustatic rise slowed after ~7 kyr, while the rebound continued (τ ~ 3–5 kyr).
 > (c) At the LGM the sea stood ~120 m lower. The atoll's reef rim and lagoon floor became a **flat-topped limestone island ~100 m high** with cliffs. Rain dissolved it (karst), so the old lagoon became a closed depression, and live reefs survived only as a fringe ~120 m down the steep outer slopes. Sketch: a volcanic core sinking slowly beneath a thick carbonate cap; the present reef growing back on the karstified LGM surface; the two sea levels marked 120 m apart. (This karst-rim origin also explains the dish shape of atolls.)
@@ -210,7 +210,7 @@ tags: [subject/landscapes, type/practice, taught, extra/beyond, src/exam-paper, 
 > [!question] Q3 (3 + 1 + 2 + 1) · A Himalayan glacier and its proglacial lake
 > A contour map (5400–6400 m) of a glacier with a ~4 km proglacial lake at its snout (3 km scale bar). (a) Draw the hypsometry of the glacier and of the lake (axes, ticks, values). (b) Why did the lake form? (c) Does the lake affect the glacier's retreat? (d) Snow-line elevation on the day of the image?
 
-> [!example]- Solution ([[LS14 Glaciers Mass Balance and Ice Flow]], [[LS19 Glacial and Aeolian Landforms]], [[LS15 Glacial Deposits Rebound and Sea Level]])
+> [!solution]- Solution ([[LS14 Glaciers Mass Balance and Ice Flow]], [[LS19 Glacial and Aeolian Landforms]], [[LS15 Glacial Deposits Rebound and Sea Level]])
 > (a) **Lake:** a single **spike** at its surface elevation (~5500 m on the map), holding all of its area, of order 4 km × 1 km ≈ 3–4 km². **Glacier:** area spread from the terminus (~5550 m) to ~6400 m. Most of it lies in a broad band at ~5800–6200 m (the wide upper basin), with a narrow tongue lower down and steep headwalls near the top. Sketch: area (km² per 100 m bin, peak ~1–2 km²) against elevation. [!verify] The values are read approximately from the scanned contours.
 > (b) As the glacier **retreated** from its Little Ice Age extent, meltwater ponded in the **overdeepened basin** it had carved, dammed by its own **terminal and lateral moraines** (moraine-dammed proglacial lake).
 > (c) **Yes, it speeds retreat.**

@@ -69,8 +69,10 @@ flowchart LR
 > [!example] 🖼 Slides 8–9: Raster → Analysis → Slope
 > **Slide 8** shows the menu path **Raster → Analysis** (slope, aspect, hillshade, roughness, terrain ruggedness…) on a Western Ghats satellite basemap. **Slide 9** is the **Raster Analysis – Slope** dialog: *input layer* (the DEM, here `WG.tif` / `WG_rp`, the reprojected copy), *band number* (1), *ratio of vertical units to horizontal* (1.0, correct only when both are in metres: a DEM in degrees needs reprojection first), options *express slope as percent instead of degrees*, *compute edges*, and *use Zevenbergen–Thorne formula instead of Horn's* (the two finite-difference stencils: Horn uses all 8 neighbours with weights 1-2-1, Zevenbergen–Thorne the 4 nearest), then **Run**. The Layers panel shows the results already produced: **Contours, Aspect, Hillshade, Slope, WG_rp, WG.tif**.
 
-> [!derivation] Horn's slope (the algorithm behind the dialog)
-> With a 3×3 window $z_1\ldots z_9$ (rows from the top) and cell size $\Delta$: $\partial z/\partial x=[(z_3+2z_6+z_9)-(z_1+2z_4+z_7)]/(8\Delta)$, $\partial z/\partial y$ likewise; **slope** $=\arctan\sqrt{(\partial_xz)^2+(\partial_yz)^2}$, **aspect** $=\operatorname{atan2}(\partial_yz,-\partial_xz)$ (direction of steepest descent). This is the discrete version of the gradient in [[LS02 Mechanics and Mathematics Toolkit]]. (Aspect formulas differ between programs only in where the angle is measured from and in which sense, mathematical or compass; [[LS03 Digital Elevation Models and Terrain Analysis]] uses the compass convention, clockwise from north. Check the convention before comparing numbers.)
+> [!derivation] Derivation · Horn's slope (the algorithm behind the dialog)
+> **1.** With a 3×3 window $z_1\ldots z_9$ (rows from the top) and cell size $\Delta$: $\partial z/\partial x=[(z_3+2z_6+z_9)-(z_1+2z_4+z_7)]/(8\Delta)$, $\partial z/\partial y$ likewise; **slope** $=\arctan\sqrt{(\partial_xz)^2+(\partial_yz)^2}$, **aspect** $=\operatorname{atan2}(\partial_yz,-\partial_xz)$ (direction of steepest descent).
+>
+> **2.** This is the discrete version of the gradient in [[LS02 Mechanics and Mathematics Toolkit]]. (Aspect formulas differ between programs only in where the angle is measured from and in which sense, mathematical or compass; [[LS03 Digital Elevation Models and Terrain Analysis]] uses the compass convention, clockwise from north. Check the convention before comparing numbers.)
 
 ![[qgis_10_1.jpg|320]] ![[qgis_11_1.jpg|320]] ![[qgis_12_1.jpg|320]]
 
@@ -104,8 +106,10 @@ flowchart LR
 > ```
 > **Slide 8**: what the variable is: a **GRIDobj** with properties `Z` (matrix of elevations, here **3038×1459 single**), `cellsize` **2.7778×10⁻⁴** (degrees, i.e. 1 arc-second), `wf` (world file), `size`, `name`, `zunit`, `xyunit`, `georef` (a *GeographicCellsReference*: lat/lon). **`DEM.Z` stores the value of each grid cell (elevation)**; the picture is a hillshade of the region (axes in degrees, 73–74° E, 18–19° N).
 
-> [!derivation] 🔵 Extra: what is that grid in metres? (computed)
-> $2.7778\times10^{-4\circ}=1''$. One degree of latitude is 111.2 km, so $\Delta y=\mathbf{30.9}$ m; one degree of longitude is $111.3\cos\phi$ km, so at $\phi=18.5^\circ$ N, $\Delta x=\mathbf{29.3}$ m: **the cells are not square on the ground** in a lat/lon grid. The grid 3038 rows × 1459 columns spans $0.844^\circ\times0.405^\circ\approx\mathbf{94\times43}$ km. TopoToolbox handles this by computing distances from the georeference, but area and slope are cleaner in UTM (§5).
+> [!derivation] Derivation · 🔵 Extra: what is that grid in metres? (computed)
+> **1.** $2.7778\times10^{-4\circ}=1''$. One degree of latitude is 111.2 km, so $\Delta y=\mathbf{30.9}$ m; one degree of longitude is $111.3\cos\phi$ km, so at $\phi=18.5^\circ$ N, $\Delta x=\mathbf{29.3}$ m: **the cells are not square on the ground** in a lat/lon grid.
+>
+> **2.** The grid 3038 rows × 1459 columns spans $0.844^\circ\times0.405^\circ\approx\mathbf{94\times43}$ km. TopoToolbox handles this by computing distances from the georeference, but area and slope are cleaner in UTM (§5).
 
 ![[tt_009.jpg|320]] ![[tt_010.jpg|320]] ![[tt_011.jpg|320]]
 
@@ -119,8 +123,10 @@ flowchart LR
 > ```
 > The picture is a DEM (Koyna region, colour = height 200–1400 m, Sahyadri escarpment on the west side) with the white stream line starting at the middle cell. *"How is a channel stored in MATLAB?"* as a list of cell indices ordered downstream plus coordinates and distances, not as a polyline.
 
-> [!derivation] 🔵 Extra: how much of the grid is stream? (computed)
-> From the printouts: stream cells/all cells $=408{,}148/4{,}431{,}886=\mathbf{9.2\,\%}$ for `minarea` = 50 cells. A cell's drainage area is $\approx 30.9\times29.3\approx900$ m²; 50 cells ≈ **0.045 km²**: *any cell draining at least 4.5 ha becomes a stream*, a very dense network. Raising `minarea` to 1000 cells (as in the code of slide 14: **0.9 km²**) removes the small hillslope-scale channels. The threshold is a modelling choice tied to the area at which channels begin (the slope–area break of [[LS16 Fluvial Landscapes]]), not a physical constant.
+> [!derivation] Derivation · 🔵 Extra: how much of the grid is stream? (computed)
+> **1.** From the printouts: stream cells/all cells $=408{,}148/4{,}431{,}886=\mathbf{9.2\,\%}$ for `minarea` = 50 cells. A cell's drainage area is $\approx 30.9\times29.3\approx900$ m²; 50 cells ≈ **0.045 km²**: *any cell draining at least 4.5 ha becomes a stream*, a very dense network. Raising `minarea` to 1000 cells (as in the code of slide 14: **0.9 km²**) removes the small hillslope-scale channels.
+>
+> **2.** The threshold is a modelling choice tied to the area at which channels begin (the slope–area break of [[LS16 Fluvial Landscapes]]), not a physical constant.
 
 ## 5. Cell referencing and the worked example (slides 12–15)
 <span class="scope-taught">taught</span> *TopoToolbox deck slides 12–15*

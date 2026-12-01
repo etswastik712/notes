@@ -15,11 +15,11 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[ilovepdf_merged-1.pdf#page=25|class notes 2 Sep]], [[ilovepdf_merged-1.pdf#page=31|p.31 'reason for the name']].
 
+> [!definition] Definition
+> (Class convention, trials) $P[Y=n]=\binom{n-1}{k-1}p^k(1-p)^{n-k}$, $n\ge k$. $E[Y]=\frac kp$, $\mathrm{Var}[Y]=\frac{k(1-p)}{p^2}$.
+
 > [!intuition] In one picture
 > The wait for the $k$-th success: a sum of $k$ independent geometric waits.
-
-> [!key] Definition
-> (Class convention, trials) $P[Y=n]=\binom{n-1}{k-1}p^k(1-p)^{n-k}$, $n\ge k$. $E[Y]=\frac kp$, $\mathrm{Var}[Y]=\frac{k(1-p)}{p^2}$.
 
 ## The name
 With $f=n-k$ failures, $\binom{f+k-1}f=(-1)^f\binom{-k}f$ is the coefficient of $q^f$ in $(1-q)^{-k}$ (generalised binomial theorem).

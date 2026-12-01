@@ -15,11 +15,11 @@ tags: [subject/climate, type/concept, taught, src/neena, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** Neena Lecture 23, p. 20 (2025).
 
+> [!definition] Definition
+> 'The natural interannual variability over the Pacific that results from unstable interactions between the ocean and atmosphere' (L23); teleconnections carry its impacts worldwide.
+
 > [!intuition] In one picture
 > The Pacific's own year-to-year swing, born from unstable ocean–atmosphere coupling.
-
-> [!key] Definition
-> 'The natural interannual variability over the Pacific that results from unstable interactions between the ocean and atmosphere' (L23); teleconnections carry its impacts worldwide.
 
 The switching mechanism is not covered on the slides.
 

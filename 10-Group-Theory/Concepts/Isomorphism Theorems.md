@@ -12,12 +12,12 @@ tags: [subject/group-theory, type/concept, status/draft]
 > [!info] Source
 > Kurzweil–Stellmacher; written up in [[GT02 Homomorphisms Normal Subgroups and Quotients]].
 
-> [!intuition] In one picture
-> $G/\operatorname{Ker}\varphi\cong\operatorname{Im}\varphi$; $UN/N\cong U/(U\cap N)$; $(G/N)/(M/N)\cong G/M$.
-
-> [!key] Key facts
+> [!result] Key facts
 > - Proofs: apply the homomorphism theorem to $U\to G/N$ and $G/N\to G/M$.
 > - Counting form: $|G|=|\operatorname{Ker}||\operatorname{Im}|$.
+
+> [!intuition] In one picture
+> $G/\operatorname{Ker}\varphi\cong\operatorname{Im}\varphi$; $UN/N\cong U/(U\cap N)$; $(G/N)/(M/N)\cong G/M$.
 
 Used in: [[GT02 Homomorphisms Normal Subgroups and Quotients]]. Related: [[Quotient Group]] · [[Homomorphism]].
 

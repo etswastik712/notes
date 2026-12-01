@@ -82,9 +82,10 @@ A quantum system is described by a **state**. In the position representation it 
 ## 2. Operators
 <span class="scope-taught">taught</span> *SO §3 ([[PH2113_states_operators_notes.pdf#page=3|pp.3–4]])*
 
-An **operator** is a rule that acts on a state and produces another state-like function. Observables are represented by operators; in one dimension
-$$\hat x=x,\qquad \hat p=-i\hbar\frac{\mathrm d}{\mathrm dx},\qquad \hat H=-\frac{\hbar^2}{2m}\frac{\mathrm d^2}{\mathrm dx^2}+V(x),\qquad \hat H=\frac{\hat p^2}{2m}\ \ (V=0).$$
-The action is literal: $\hat x\psi=x\psi$, $\hat p\psi=-i\hbar\psi'$. The operators are **linear**, $\hat A(c_1\psi_1+c_2\psi_2)=c_1\hat A\psi_1+c_2\hat A\psi_2$: this is what makes superposition useful.
+> [!definition] Definition
+> An **operator** is a rule that acts on a state and produces another state-like function. Observables are represented by operators; in one dimension
+> $$\hat x=x,\qquad \hat p=-i\hbar\frac{\mathrm d}{\mathrm dx},\qquad \hat H=-\frac{\hbar^2}{2m}\frac{\mathrm d^2}{\mathrm dx^2}+V(x),\qquad \hat H=\frac{\hat p^2}{2m}\ \ (V=0).$$
+> The action is literal: $\hat x\psi=x\psi$, $\hat p\psi=-i\hbar\psi'$. The operators are **linear**, $\hat A(c_1\psi_1+c_2\psi_2)=c_1\hat A\psi_1+c_2\hat A\psi_2$: this is what makes superposition useful.
 
 > [!example] Operators acting (free particle or ring, $V=0$)
 > - $\hat pe^{ikx}=\hbar k\,e^{ikx}$: returns the **same function times a number**.
@@ -150,18 +151,32 @@ In an eigenstate $\langle A^2\rangle=a^2$ so $\Delta A=0$: **a definite value an
 The ring states $\psi_n$ are eigenstates of **both** $\hat p$ and $\hat H$; the box states are eigenstates of $\hat H$ only. What decides this is the **commutator**
 $$[\hat A,\hat B]\equiv\hat A\hat B-\hat B\hat A .$$
 
-> [!derivation] The canonical commutation relation
-> Acting on an arbitrary $\psi(x)$:
+> [!derivation] Derivation · The canonical commutation relation
+> **1.** Acting on an arbitrary $\psi(x)$:
 > $$\hat x\hat p\,\psi=-i\hbar x\psi',\qquad \hat p\hat x\,\psi=-i\hbar(x\psi)'=-i\hbar\psi-i\hbar x\psi'.$$
-> Subtracting, $[\hat x,\hat p]\psi=i\hbar\psi$. Since this holds for every $\psi$,
+> Subtracting, $[\hat x,\hat p]\psi=i\hbar\psi$.
+>
+> **2.** Since this holds for every $\psi$,
 > $$\boxed{\ [\hat x,\hat p]=i\hbar\ }$$
-> a fixed non-zero number. The order matters because the derivative in $\hat p$ acts on the factor $x$ as well as on $\psi$.
+> a fixed non-zero number.
+>
+> **3.** The order matters because the derivative in $\hat p$ acts on the factor $x$ as well as on $\psi$.
 
 > [!key] Compatible and incompatible observables
 > If $[\hat A,\hat B]=0$ the observables are **compatible**: they have a common set of eigenstates and both can be given definite values. If $[\hat A,\hat B]\ne0$ they are **incompatible**: no state (except special cases) has both sharp. Measurement order then matters: measuring $A$ then $B$ leaves the system in a different state from $B$ then $A$.
 
-> [!derivation] Why commuting operators share eigenstates
-> Let $\hat A\phi=a\phi$ and $[\hat A,\hat B]=0$. Then $\hat A(\hat B\phi)=\hat B(\hat A\phi)=a(\hat B\phi)$: the state $\hat B\phi$ is *also* an eigenstate of $\hat A$ with the same eigenvalue $a$. If $a$ is non-degenerate, only one direction has that eigenvalue, so $\hat B\phi$ must be a multiple of $\phi$, i.e. $\hat B\phi=b\phi$: $\phi$ is an eigenstate of $\hat B$ as well. If $a$ is degenerate, $\hat B$ maps the degenerate subspace into itself, and one can choose a basis of that subspace that diagonalises $\hat B$. The ring is this case: $E_n$ is doubly degenerate ($\pm n$). The cosine and the sine are both energy eigenstates, but only the combinations $e^{\pm ik_nx}$ also diagonalise $\hat p$. Conversely, if $[\hat A,\hat B]\ne0$, the general uncertainty relation below forbids a state in which both spreads vanish (unless $\langle[\hat A,\hat B]\rangle=0$ in that state).
+> [!derivation] Derivation · Why commuting operators share eigenstates
+> **1.** Let $\hat A\phi=a\phi$ and $[\hat A,\hat B]=0$. Then $\hat A(\hat B\phi)=\hat B(\hat A\phi)=a(\hat B\phi)$: the state $\hat B\phi$ is *also* an eigenstate of $\hat A$ with the same eigenvalue $a$.
+>
+> **2.** If $a$ is non-degenerate, only one direction has that eigenvalue, so $\hat B\phi$ must be a multiple of $\phi$, i.e. $\hat B\phi=b\phi$: $\phi$ is an eigenstate of $\hat B$ as well.
+>
+> **3.** If $a$ is degenerate, $\hat B$ maps the degenerate subspace into itself, and one can choose a basis of that subspace that diagonalises $\hat B$.
+>
+> **4.** The ring is this case: $E_n$ is doubly degenerate ($\pm n$).
+>
+> **5.** The cosine and the sine are both energy eigenstates, but only the combinations $e^{\pm ik_nx}$ also diagonalise $\hat p$.
+>
+> **6.** Conversely, if $[\hat A,\hat B]\ne0$, the general uncertainty relation below forbids a state in which both spreads vanish (unless $\langle[\hat A,\hat B]\rangle=0$ in that state).
 
 Examples: **free particle or ring:** $\hat H=\hat p^2/2m$ and any operator commutes with a function of itself, so $[\hat H,\hat p]=0$: $e^{ikx}$ has definite $E$ and $p$. **Box:** $\hat H$ contains $\hat p^2$ and $[\hat x,\hat p]\ne0$, so $[\hat H,\hat x]\ne0$: energy eigenstates have an uncertain position.
 
@@ -249,10 +264,14 @@ The TDSE is $i\hbar\,\partial_t\Psi=\hat H\Psi$. In the energy basis:
 ### Why is time not an operator?
 $x,p,H$ are properties the system **has** at a given instant; $t$ is the parameter that labels the instants and sits **outside** the state. One might still look for an operator $\hat T$ conjugate to energy, $[\hat T,\hat H]=i\hbar$, by analogy with $[\hat x,\hat p]=i\hbar$. It cannot exist for a system whose energy is bounded below.
 
-> [!derivation] No time operator for a bounded-below spectrum
-> Suppose $[\hat T,\hat H]=i\hbar$ (so $[\hat H,\hat T]=-i\hbar$) and $\hat H|E\rangle=E|E\rangle$. For any real $a$, $[\hat H,e^{ia\hat T/\hbar}]=\tfrac{ia}\hbar[\hat H,\hat T]e^{ia\hat T/\hbar}=a\,e^{ia\hat T/\hbar}$, so
+> [!derivation] Derivation · No time operator for a bounded-below spectrum
+> **1.** Suppose $[\hat T,\hat H]=i\hbar$ (so $[\hat H,\hat T]=-i\hbar$) and $\hat H|E\rangle=E|E\rangle$. For any real $a$, $[\hat H,e^{ia\hat T/\hbar}]=\tfrac{ia}\hbar[\hat H,\hat T]e^{ia\hat T/\hbar}=a\,e^{ia\hat T/\hbar}$, so
 > $$\hat H\big(e^{ia\hat T/\hbar}|E\rangle\big)=(E+a)\big(e^{ia\hat T/\hbar}|E\rangle\big).$$
-> Every eigenvalue $E$ would need a partner at $E+a$ for **all** real $a$: the spectrum would have to be continuous and unbounded **below**. But almost every system has a lowest energy (the ring's $E_0=0$, the box's $E_1=\pi^2\hbar^2/2mL^2$). So no such $\hat T$ exists for any bounded-below system. Momentum on the ring is discrete **and** unbounded in both directions because $x$ is periodic; time has no such periodicity.
+> Every eigenvalue $E$ would need a partner at $E+a$ for **all** real $a$: the spectrum would have to be continuous and unbounded **below**.
+>
+> **2.** But almost every system has a lowest energy (the ring's $E_0=0$, the box's $E_1=\pi^2\hbar^2/2mL^2$).
+>
+> **3.** So no such $\hat T$ exists for any bounded-below system. Momentum on the ring is discrete **and** unbounded in both directions because $x$ is periodic; time has no such periodicity.
 
 ## 8. Why we need operators at all
 <span class="scope-taught">taught</span> *SO §11–13 ([[PH2113_states_operators_notes.pdf#page=12|pp.12–14]])*
@@ -311,7 +330,7 @@ Operators are the answer to "**which superposition basis is physically meaningfu
 9. **Parity.** For a symmetric $V(x)=V(-x)$ show $[\hat P,\hat H]=0$. What follows for the eigenfunctions? Which of $\cos kx$, $\sin kx$, $e^{ikx}$ are parity eigenstates?
 10. **Stationary?** State whether each is stationary and give $|\Psi|^2$: (a) $\psi_2$; (b) $\frac1{\sqrt2}(\psi_2+\psi_{-2})$; (c) $\frac1{\sqrt2}(\psi_1+\psi_2)$ on the ring.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. $e^{ikx}$: $\hat p$ ($\hbar k$), $\hat H$ ($\hbar^2k^2/2m$); not $\hat P$. $\cos kx$: $\hat H$ and $\hat P$ ($+1$); not $\hat p$ ($\hat p\cos kx=i\hbar k\sin kx$). $\sin(\pi x/L)$ (in a box, $V=0$ inside): $\hat H$ ($\pi^2\hbar^2/2mL^2$); not $\hat p$; about the box centre it is a $\hat P$ eigenstate with $+1$ (relative to the centre $x=L/2$), not about $x=0$.
 > 2. $P(+p_n)=\tfrac34$, $P(-p_n)=\tfrac14$; $\langle p\rangle=p_n/2$; $\langle p^2\rangle=p_n^2$, $\Delta p=\sqrt{p_n^2-p_n^2/4}=\tfrac{\sqrt3}2|p_n|$; both components have energy $E_n$: $\langle E\rangle=E_n$, $\Delta E=0$.
 > 3. $E_0=0$, $E_1$ equally likely: $\langle E\rangle=E_1/2$, $\Delta E=E_1/2$. The pattern moves at $\omega/k=\hbar k/2m$, half the velocity $\hbar k/m$ of the $\psi_1$ state.

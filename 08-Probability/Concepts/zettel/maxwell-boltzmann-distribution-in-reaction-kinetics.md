@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Maxwell-Boltzmann Distribution in Reaction Kinetics
 
-A continuous probability distribution describing the speeds of fluid molecules, used to calculate the reactive fraction of molecules possessing kinetic energy exceeding the activation energy threshold at a given temperature.
+> [!result] Source note
+> A continuous probability distribution describing the speeds of fluid molecules, used to calculate the reactive fraction of molecules possessing kinetic energy exceeding the activation energy threshold at a given temperature.
 
 ## Links
 

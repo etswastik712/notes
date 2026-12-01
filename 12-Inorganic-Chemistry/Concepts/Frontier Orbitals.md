@@ -15,11 +15,11 @@ tags: [subject/chemistry, type/concept, taught, src/slides, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[chem pre-ms .pdf#page=84|slides 84–85]].
 
+> [!definition] Definition and key results
+> Hard species: low HOMO, high LUMO, large gap (electrostatic bonding); soft species: high HOMO, low LUMO, small gap (covalent bonding). Stabilisation $\sim\beta^2/(E_{\rm LUMO}-E_{\rm HOMO})$.
+
 > [!intuition] In one picture
 > Reactions between molecules are governed by the highest filled and lowest empty orbitals: the nearer they are in energy, the stronger the interaction.
-
-> [!key] Definition and key results
-> Hard species: low HOMO, high LUMO, large gap (electrostatic bonding); soft species: high HOMO, low LUMO, small gap (covalent bonding). Stabilisation $\sim\beta^2/(E_{\rm LUMO}-E_{\rm HOMO})$.
 
 CO: HOMO and LUMO on C. NH$_3\to$BF$_3$: N lone pair into B $2p_z$.
 

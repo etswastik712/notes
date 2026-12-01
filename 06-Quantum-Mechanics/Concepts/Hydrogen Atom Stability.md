@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, taught, extra/beyond, src/lecture-notes, status
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[PH2113_Wavefunction_to_Uncertainty (1).pdf#page=3|WU §10]], [[PH2113_Lecture6-7.pdf#page=3|L7 §6]]. · 🔵 **extra · beyond:** the general $A/r^2-B/r$ result and the ions.
 
+> [!definition] Definition
+> $E(r)\sim\dfrac{\hbar^2}{2m_er^2}-\dfrac{e^2}{4\pi\varepsilon_0r}$ is minimised at $r=a_0=\dfrac{4\pi\varepsilon_0\hbar^2}{m_ee^2}=0.529$ Å with $E=-13.6$ eV.
+
 > [!intuition] In one picture
 > Squeezing the electron closer costs kinetic energy faster ($1/r^2$) than the Coulomb attraction pays back ($1/r$): the atom stops collapsing at a definite size.
-
-> [!key] Definition
-> $E(r)\sim\dfrac{\hbar^2}{2m_er^2}-\dfrac{e^2}{4\pi\varepsilon_0r}$ is minimised at $r=a_0=\dfrac{4\pi\varepsilon_0\hbar^2}{m_ee^2}=0.529$ Å with $E=-13.6$ eV.
 
 ## Derivation and caution
 $\mathrm dE/\mathrm dr=0\Rightarrow r_{\min}=a_0$, $E_{\min}=-\hbar^2/2m_ea_0^2=-2.18\times10^{-18}$ J $=-13.61$ eV (measured $13.606$ eV).

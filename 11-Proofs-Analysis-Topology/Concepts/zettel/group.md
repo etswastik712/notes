@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Group
 
-A group is a pair of a non-empty set and a binary operation satisfying associativity, the existence of a unique identity element, and the existence of a unique inverse for every element.
+> [!definition] Definition
+> A group is a pair of a non-empty set and a binary operation satisfying associativity, the existence of a unique identity element, and the existence of a unique inverse for every element.
 
 $$(a * b) * c = a * (b * c)$$
 

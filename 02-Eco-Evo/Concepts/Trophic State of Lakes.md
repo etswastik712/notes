@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the classical Naumann-Thienemann types, the modern continuum bounded by total phosphorus at spring circulation, and the factors that set trophic status ([[06_04-Sep-2026_Biotic-Abiotic Interactions.pdf#page=2|slide 2]])
 
+> [!definition] Definition
+> **Classical view** (Naumann, Thienemann): *oligotrophic* (little productivity, clear water), *eutrophic* (high productivity, greenish water from phytoplankton), *dystrophic* (low conductivity, brown water from humic substances), then extinction (infilling). **Modern view:** oligotrophic and eutrophic are regions of a **trophic continuum** separated by limits such as the total phosphorus $P_{tot}$ at spring circulation; the condition is biological, so several criteria are used.
+
 > [!intuition] In one picture
 > A lake's 'diet': how much nutrient it receives sets how much algae it grows, hence how clear and productive it is.
-
-> [!key] Definition
-> **Classical view** (Naumann, Thienemann): *oligotrophic* (little productivity, clear water), *eutrophic* (high productivity, greenish water from phytoplankton), *dystrophic* (low conductivity, brown water from humic substances), then extinction (infilling). **Modern view:** oligotrophic and eutrophic are regions of a **trophic continuum** separated by limits such as the total phosphorus $P_{tot}$ at spring circulation; the condition is biological, so several criteria are used.
 
 ## Classes, the retention-time relation and an example
 Quantitative classes from total phosphorus at spring circulation (Lampert and Sommer): ultra-oligotrophic $<5$, oligotrophic 5–10, mesotrophic 10–30, eutrophic 30–100, hypereutrophic $>100$ µg L⁻¹. The phosphorus a lake holds follows the inflow concentration and the hydraulic retention time $\tau_w$: $P_L=1.55\,[P_{in}/(1+\sqrt{\tau_w})]^{0.82}$ (OECD, $n=87$, $r^2=0.86$).

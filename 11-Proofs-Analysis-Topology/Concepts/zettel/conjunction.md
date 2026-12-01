@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Conjunction
 
-A compound mathematical statement formed by joining two statements, which evaluates to true if and only if both constituent statements are true.
+> [!result] Source note
+> A compound mathematical statement formed by joining two statements, which evaluates to true if and only if both constituent statements are true.
 
 $$P \land Q$$
 

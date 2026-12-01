@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Diurnal Thermal Inertia Model
 
-A transient zero-dimensional energy balance model governing the diurnal surface temperature cycle of an airless body by balancing surface layer heat storage against periodic solar insolation and quartic longwave emission.
+> [!result] Source note
+> A transient zero-dimensional energy balance model governing the diurnal surface temperature cycle of an airless body by balancing surface layer heat storage against periodic solar insolation and quartic longwave emission.
 
 $$C \frac{dT_s}{dt} = S_0 (1 - \alpha) \sin\left(\frac{2\pi t}{86400}\right) \Theta\left(\sin\left(\frac{2\pi t}{86400}\right)\right) - \sigma T_s^4$$
 

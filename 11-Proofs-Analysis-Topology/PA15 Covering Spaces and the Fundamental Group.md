@@ -56,7 +56,7 @@ flowchart LR
 ## 1. Homotopy and the fundamental group
 <span class="scope-extra-book">extra · book</span> *Lee App. A, Props. A.62–A.69, Thm A.71; Hatcher §1.1*
 
-> [!key] Definitions
+> [!definition] Definitions
 > Two maps $f_0,f_1:X\to Y$ are **homotopic** ($f_0\simeq f_1$) if there is a continuous $H:X\times[0,1]\to Y$ with $H(\cdot,0)=f_0$, $H(\cdot,1)=f_1$. Two **paths** $\gamma_0,\gamma_1:[0,1]\to X$ with the same endpoints are **path-homotopic** ($\simeq_p$) if the homotopy fixes the endpoints. The **fundamental group** $\pi_1(X,x_0)$ is the set of path-homotopy classes of **loops** based at $x_0$, with product $[\alpha][\beta]=[\alpha\cdot\beta]$ (first $\alpha$, then $\beta$), identity the constant loop and inverse the reversed loop. $X$ is **simply connected** if it is path-connected and $\pi_1(X,x_0)=1$.
 
 > [!intuition] Loops you cannot pull tight
@@ -72,7 +72,7 @@ Computations: $\pi_1(\mathbb R^n)=1$ and every convex or star-shaped set is simp
 ## 2. Covering maps
 <span class="scope-extra-book">extra · book</span> *Lee App. A, "Covering Maps", p. 615; Hatcher §1.3*
 
-> [!key] Definition
+> [!definition] Definition
 > A continuous surjective $\pi:E\to X$ is a **covering map** if every point of $X$ has an open neighbourhood $U$ that is **evenly covered**: $\pi^{-1}(U)=\bigsqcup_\alpha\widetilde U_\alpha$ is a disjoint union of open sets (**sheets**) each mapped *homeomorphically* onto $U$ by $\pi$. ($E$ and $X$ are usually required to be connected, locally path-connected.) The set $\pi^{-1}(x)$ is the **fibre**; it is discrete.
 
 > [!intuition] A parking garage over the base
@@ -88,10 +88,13 @@ A covering map is a local homeomorphism, hence an **open map**, and a quotient m
 ## 3. Lifting
 <span class="scope-extra-book">extra · book</span> *Lee Props. A.77–A.79; Hatcher Props. 1.30, 1.33*
 
-> [!key] Unique path lifting
+> [!proposition] Unique path lifting
 > Let $\pi:E\to X$ be a covering, $\gamma:[0,1]\to X$ a path and $e_0\in\pi^{-1}(\gamma(0))$. Then there is a **unique** path $\tilde\gamma:[0,1]\to E$ with $\pi\circ\tilde\gamma=\gamma$ and $\tilde\gamma(0)=e_0$.
+
+> [!proof] Proof · Unique path lifting
+> **1.** *Existence.* Cover $X$ by evenly covered sets; by compactness of $[0,1]$ (Lebesgue number lemma, [[Compact Space]]) there is a partition $0=t_0<\dots<t_N=1$ with $\gamma([t_{i-1},t_i])\subseteq U_i$ evenly covered. Having defined $\tilde\gamma$ up to $t_{i-1}$, let $\widetilde U$ be the sheet over $U_i$ containing $\tilde\gamma(t_{i-1})$ and set $\tilde\gamma=(\pi|_{\widetilde U})^{-1}\circ\gamma$ on $[t_{i-1},t_i]$; the pieces are continuous and agree at the endpoints, so by the gluing lemma ([[Gluing Lemma]]) $\tilde\gamma$ is continuous. *Uniqueness.* If $l_1,l_2$ are two lifts, $S=\{t:l_1(t)=l_2(t)\}$ is nonempty. **Open:** if $l_1(t)=l_2(t)=e$, take the sheet $\widetilde U\ni e$ over an evenly covered $U\ni\gamma(t)$; for $s$ near $t$ both $l_i(s)\in\widetilde U$ and $\pi$ is injective there. **Closed:** if $l_1(t)\neq l_2(t)$, both lie over $\gamma(t)$ in *different* sheets (each sheet contains exactly one point over $\gamma(t)$), and near $t$ they stay in those disjoint sheets.
 >
-> *Proof.* *Existence.* Cover $X$ by evenly covered sets; by compactness of $[0,1]$ (Lebesgue number lemma, [[Compact Space]]) there is a partition $0=t_0<\dots<t_N=1$ with $\gamma([t_{i-1},t_i])\subseteq U_i$ evenly covered. Having defined $\tilde\gamma$ up to $t_{i-1}$, let $\widetilde U$ be the sheet over $U_i$ containing $\tilde\gamma(t_{i-1})$ and set $\tilde\gamma=(\pi|_{\widetilde U})^{-1}\circ\gamma$ on $[t_{i-1},t_i]$; the pieces are continuous and agree at the endpoints, so by the gluing lemma ([[Gluing Lemma]]) $\tilde\gamma$ is continuous. *Uniqueness.* If $l_1,l_2$ are two lifts, $S=\{t:l_1(t)=l_2(t)\}$ is nonempty. **Open:** if $l_1(t)=l_2(t)=e$, take the sheet $\widetilde U\ni e$ over an evenly covered $U\ni\gamma(t)$; for $s$ near $t$ both $l_i(s)\in\widetilde U$ and $\pi$ is injective there. **Closed:** if $l_1(t)\neq l_2(t)$, both lie over $\gamma(t)$ in *different* sheets (each sheet contains exactly one point over $\gamma(t)$), and near $t$ they stay in those disjoint sheets. So $S$ is clopen in the connected $[0,1]$. $\square$
+> **2.** So $S$ is clopen in the connected $[0,1]$. $\square$
 
 > [!key] Homotopy lifting and consequences (Lee A.77, A.79)
 > A homotopy $H:[0,1]\times[0,1]\to X$ with $H(0,0)=x$ lifts uniquely to $\tilde H$ with a prescribed $\tilde H(0,0)\in\pi^{-1}(x)$. Hence:
@@ -107,10 +110,11 @@ A covering map is a local homeomorphism, hence an **open map**, and a quotient m
 ## 4. $\pi_1(S^1)\cong\mathbb Z$ by lifting
 <span class="scope-extra-book">extra · book</span> *Lee Prop. A.68; Hatcher Thm 1.7*
 
-> [!key] Theorem
+> [!theorem] Theorem
 > The map $\Phi:\pi_1(S^1,1)\to\mathbb Z$, $\Phi[\gamma]=\tilde\gamma(1)$, where $\tilde\gamma$ is the lift through $p(t)=e^{2\pi it}$ with $\tilde\gamma(0)=0$, is an **isomorphism**. The integer $\Phi[\gamma]$ is the **winding number** of $\gamma$.
->
-> *Proof.* **Well defined** by homotopy lifting (a). **A homomorphism:** if $\tilde\alpha(1)=m$ then the lift of $\alpha\cdot\beta$ is $\tilde\alpha$ followed by $m+\tilde\beta$ (translating $\tilde\beta$ by $m$ lifts $\beta$ starting at $m$), ending at $m+\tilde\beta(1)$. **Surjective:** the loop $\omega_n(t)=e^{2\pi int}$ lifts to $t\mapsto nt$, ending at $n$. **Injective:** if $\tilde\gamma(1)=0$, then $\tilde\gamma$ is a loop in $\mathbb R$ and $H(s,t)=(1-t)\tilde\gamma(s)$ is a null-homotopy; composing with $p$ gives a path-homotopy from $\gamma$ to the constant loop. $\square$
+
+> [!proof] Proof · Theorem
+> **Well defined** by homotopy lifting (a). **A homomorphism:** if $\tilde\alpha(1)=m$ then the lift of $\alpha\cdot\beta$ is $\tilde\alpha$ followed by $m+\tilde\beta$ (translating $\tilde\beta$ by $m$ lifts $\beta$ starting at $m$), ending at $m+\tilde\beta(1)$. **Surjective:** the loop $\omega_n(t)=e^{2\pi int}$ lifts to $t\mapsto nt$, ending at $n$. **Injective:** if $\tilde\gamma(1)=0$, then $\tilde\gamma$ is a loop in $\mathbb R$ and $H(s,t)=(1-t)\tilde\gamma(s)$ is a null-homotopy; composing with $p$ gives a path-homotopy from $\gamma$ to the constant loop. $\square$
 
 > [!example] Winding numbers computed by lifting (numbers)
 > Lifting the loop and reading the end of the lift ($2\times10^5$ sample points, `pa15_numbers.py`): $e^{2\pi i\,3t}\mapsto+3$; $e^{-2\pi i\,2t}\mapsto-2$; the wobbly loop $e^{2\pi i(3t+0.2\sin2\pi t)}\mapsto+3$ (a homotopy-invariant: the wobble does not change it). **Around the origin:** the unit circle centred at $0.5$ has winding number $1$ (it encloses $0$); the circle of radius $0.3$ centred at $0.5$ has $0$ (it does not); the *radius-1* circles centred at $0.99$ and $1.01$ have winding numbers $1$ and $0$ respectively: the number jumps exactly when $0$ crosses the curve. The loop $(e^{2\pi it},e^{4\pi it})$ in $T^2=S^1\times S^1$ has class $(1,2)\in\mathbb Z^2$. The map $z\mapsto z^k$ sends the generator to the class $k$ ($k=2,3,5$ checked): **it induces multiplication by $k$ on $\pi_1(S^1)=\mathbb Z$**.
@@ -187,7 +191,7 @@ Examples. $\mathbb Z\curvearrowright\mathbb R$ by translation gives $S^1$; $\mat
 9. **Deck group.** Show that the deck group of $\mathbb R\to S^1$ is $\mathbb Z$ and that of $S^n\to\mathbb{RP}^n$ is $\mathbb Z/2$.
 10. **Rotation group.** Using $SU(2)\to SO(3)$ explain why $\pi_1(SO(3))=\mathbb Z/2$ and why $\mathfrak{so}(3)\cong\mathfrak{su}(2)$ does not distinguish the two groups.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. For $x\in S^1$ let $U=S^1\setminus\{-x\}$. Then $p^{-1}(U)=\bigsqcup_{n\in\mathbb Z}(a+n-\tfrac12,\,a+n+\tfrac12)$ with $p(a)=x$, each interval mapped homeomorphically onto $U$ (strictly monotone argument): evenly covered. At $1$: $U=S^1\setminus\{-1\}$, sheets $(n-\tfrac12,n+\tfrac12)$; at $-1$: $U=S^1\setminus\{1\}$, sheets $(n,n+1)$. For $p|_{(0,2)}$: see §2 (the arc around $1$ has preimage consisting of three pieces, two of which cover only half of it).
 > 2. $+3$. $0$ (the circle does not enclose $0$). For $e^{2\pi it}+0.5e^{-4\pi it}$: $|e^{2\pi it}|=1>0.5$, so the curve stays within $0.5$ of the unit circle, never passes through $0$, and is homotopic (via $e^{2\pi it}+s\cdot0.5e^{-4\pi it}$, never $0$) to $e^{2\pi it}$: winding number $+1$.
 > 3. See the uniqueness half of the proof in §3: the coincidence set is open (injectivity of $\pi$ on a sheet) and closed (distinct points over the same point lie in disjoint sheets) in the connected $[0,1]$.

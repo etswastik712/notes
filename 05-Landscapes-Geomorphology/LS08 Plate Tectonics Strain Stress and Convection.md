@@ -105,8 +105,12 @@ Isostasy describes a mantle-supported *equilibrium*. Plate tectonics is the smal
 > The photograph shows a shallow layer of oil heated from below: polygonal convection cells. In each cell hot fluid rises (typically at the centre), spreads at the top, cools and sinks at the cell edges. The cell width is comparable to the layer thickness. The lower picture repeats the plate-motion map: the same physics, at scale $10^{6}$ m, is what moves plates.
 
 
-> [!derivation] 🟢 In the slides: Slide 71–72: the Rayleigh number as (buoyant force/viscous force)$\times$(advection/diffusion)
-> A fluid layer of depth $b$ has temperature difference $\Delta T$ across it, density $\rho=\rho_0[1-\alpha_v(T-T_0)]$, viscosity $\mu$ and thermal diffusivity $\kappa$. A parcel hotter by $\Delta T$ is lighter by $\Delta\rho=\rho_0\alpha_v\Delta T$ and feels a buoyant force per volume $\Delta\rho g$. If it rises at speed $u$ through the layer, the viscous force per volume is $\sim\mu u/b^2$. The ratio
+> [!derivation] Derivation · 🟢 In the slides: Slide 71–72: the Rayleigh number as (buoyant force/viscous force)$\times$(advection/diffusion)
+> **1.** A fluid layer of depth $b$ has temperature difference $\Delta T$ across it, density $\rho=\rho_0[1-\alpha_v(T-T_0)]$, viscosity $\mu$ and thermal diffusivity $\kappa$. A parcel hotter by $\Delta T$ is lighter by $\Delta\rho=\rho_0\alpha_v\Delta T$ and feels a buoyant force per volume $\Delta\rho g$.
+>
+> **2.** If it rises at speed $u$ through the layer, the viscous force per volume is $\sim\mu u/b^2$.
+>
+> **3.** The ratio
 >
 >
 > $$
@@ -114,15 +118,18 @@ Isostasy describes a mantle-supported *equilibrium*. Plate tectonics is the smal
 > $$
 >
 >
-> is one in a balanced flow, giving $u\sim\Delta\rho gb^2/\mu$. Second, heat carried by the rising parcel over the time $b/u$ is lost by diffusion over a distance $\ell_d=\sqrt{\kappa b/u}$. Rising is efficient only if $b\gg\ell_d$; the dimensionless measure is $(b/\ell_d)^2=b^2/(\kappa b/u)=ub/\kappa$ (the P\'eclet number). The product is the slide's expression, in which the unknown speed $u$ cancels:
+> is one in a balanced flow, giving $u\sim\Delta\rho gb^2/\mu$. Second, heat carried by the rising parcel over the time $b/u$ is lost by diffusion over a distance $\ell_d=\sqrt{\kappa b/u}$. Rising is efficient only if $b\gg\ell_d$; the dimensionless measure is $(b/\ell_d)^2=b^2/(\kappa b/u)=ub/\kappa$ (the P\'eclet number).
+>
+> **4.** The product is the slide's expression, in which the unknown speed $u$ cancels:
 >
 >
 > $$
 > \mathrm{Ra}=\frac{\Delta\rho\,g}{\mu u/b^2}\times\frac{b^2}{\kappa b/u}=\frac{\rho_0g\alpha_v\Delta T\,b^3}{\mu\kappa}. \tag{19}
 > $$
 >
+> **5.** A cleaner reading of the same number: a hot blob rises at the buoyancy-driven speed $u_b=\Delta\rho gb^2/\mu$, so it crosses the layer in a time $b/u_b$. Meanwhile diffusion erases its temperature excess in a time $b^2/\kappa$.
 >
-> A cleaner reading of the same number: a hot blob rises at the buoyancy-driven speed $u_b=\Delta\rho gb^2/\mu$, so it crosses the layer in a time $b/u_b$. Meanwhile diffusion erases its temperature excess in a time $b^2/\kappa$. So $\mathrm{Ra}=u_bb/\kappa=\dfrac{b^2/\kappa}{b/u_b}$, the ratio of the time to *forget* the heat to the time to *carry* it across. Large $\mathrm{Ra}$ means blobs arrive still hot and still buoyant, so convection sustains itself. Small $\mathrm{Ra}$ means blobs lose their buoyancy before they get anywhere, and the layer simply conducts. **Slide 72's estimate**: $\rho_0=10^3$, $g=10$, $\alpha_v=10^{-5}$, $\Delta T=10^3$, $b=10^6$ m, $\mu=10^{20}$, $\kappa=10^{-6}$:
+> **6.** So $\mathrm{Ra}=u_bb/\kappa=\dfrac{b^2/\kappa}{b/u_b}$, the ratio of the time to *forget* the heat to the time to *carry* it across. Large $\mathrm{Ra}$ means blobs arrive still hot and still buoyant, so convection sustains itself. Small $\mathrm{Ra}$ means blobs lose their buoyancy before they get anywhere, and the layer simply conducts. **Slide 72's estimate**: $\rho_0=10^3$, $g=10$, $\alpha_v=10^{-5}$, $\Delta T=10^3$, $b=10^6$ m, $\mu=10^{20}$, $\kappa=10^{-6}$:
 >
 >
 > $$
@@ -133,7 +140,7 @@ Isostasy describes a mantle-supported *equilibrium*. Plate tectonics is the smal
 > (With mantle values $\rho_0=3300$, $\alpha_v=3\times10^{-5}$, $\Delta T=3000$ K, $b=2900$ km, $\mu=10^{21}$: $\mathrm{Ra}\approx7\times10^7$.) The mantle is far above the threshold $\mathrm{Ra}_c\sim10^3$ derived next.
 
 
-> [!derivation] 🔵 Extra (not derived in the slides): The critical Rayleigh number: linear stability of a layer heated from below
+> [!derivation] Derivation · 🔵 Extra (not derived in the slides): The critical Rayleigh number: linear stability of a layer heated from below
 > Consider 2-D motion $(u,w)$ in $x,z$ in a layer $0<z<b$ heated from below (hot bottom, temperature drop $\Delta T$), Boussinesq fluid: density varies only in the buoyancy term. The background state is conductive: $T_0=\Delta T(1-z/b)$. Let $T'$, $w$ be small perturbations. *Momentum* (Stokes, no inertia; $P'$ perturbation pressure; buoyancy $+\rho_0g\alpha_vT'$ upward): $0=-\partial_zP'+\mu\nabla^2w+\rho_0g\alpha_vT'$ and $0=-\partial_xP'+\mu\nabla^2u$, with $\partial_xu+\partial_zw=0$. Eliminating $P'$ (differentiate the first by $\partial_x^2$, the second by $\partial_x\partial_z$, subtract; use $\partial_x\partial_zu=-\partial_z^2w$):
 >
 >
@@ -170,7 +177,7 @@ Isostasy describes a mantle-supported *equilibrium*. Plate tectonics is the smal
 > Convection as the engine of continental drift was proposed by Arthur Holmes in **1931**, on the strength of exactly this estimate: a mantle with $\mu\sim10^{21}$ Pa s (from postglacial rebound, [[LS07 Isostasy]]) still has a Rayleigh number thousands of times the critical value. T&S's version of the calculation (T&S §6.19, Bookos copy, PDF pp.511–514) uses **internal heat generation** ($H=9\times10^{-12}$ W/kg) and finds $\mathrm{Ra}_H=2\times10^6$ for the upper mantle ($b=700$ km) and $2\times10^9$ for the whole mantle ($b=2880$ km), against minimum critical values of **867.8** (free-slip) and **2772** (no-slip) for an *internally heated* layer.
 > **A cross-check of the numbers.** The critical values in this chapter's derivation ($\mathrm{Ra}_c=657.5$ for free-slip, and 1708 for two no-slip boundaries) are for a layer heated **from below** with fixed temperature at the base; T&S's 867.8 and 2772 are for **internal heating** (a different definition, $\mathrm{Ra}_H=\alpha_v\rho_0^2gHb^5/k\mu\kappa$). They are not in conflict: the two Rayleigh numbers answer slightly different physical set-ups. In both, the mantle is supercritical by factors of $10^3$–$10^6$.
 
-> [!derivation] 🔵 Extra (computed): what a supercritical Rayleigh number implies: lithosphere thickness and plate speed
+> [!derivation] Derivation · 🔵 Extra (computed): what a supercritical Rayleigh number implies: lithosphere thickness and plate speed
 > For $\mathrm{Ra}\gg\mathrm{Ra}_c$ convection is confined to thin **thermal boundary layers** of thickness $\delta\sim b\,(\mathrm{Ra}_c/\mathrm{Ra})^{1/3}$ (the layer just stays marginally stable), with an overturn velocity scale $u\sim(\kappa/b)(\mathrm{Ra}/\mathrm{Ra}_c)^{2/3}$ (all coefficients are $O(1)$ in scaling arguments; see [[LS02 Mechanics and Mathematics Toolkit]]). With the slide's mantle values ($\rho_0=3300$, $\alpha_v=3\times10^{-5}$, $\Delta T=3000$ K, $b=2900$ km, $\mu=10^{21}$, $\kappa=10^{-6}$): $\mathrm{Ra}=7.1\times10^7$ and, for $\mathrm{Ra}_c=657$–$1708$,
 > $$\delta\approx61\text{–}84\ \mathrm{km},\qquad u\approx1.3\text{–}2.5\ \mathrm{cm\,yr^{-1}}.$$
 > *Both land on the right scales:* the thickness of the oceanic **lithosphere** (the cold upper boundary layer) is $\sim100$ km ([[LS07 Isostasy]], half-space cooling) and plate speeds are $\sim$ a few cm/yr. The Péclet number $uL/\kappa\approx4600$ (for $5$ cm/yr over $2900$ km) says advection beats diffusion everywhere except inside the boundary layers: the plate is a **cold lid that moves with the flow and loses heat by conduction across it**. (This is a scaling consistency check; real plate speeds also depend on slab pull and ridge push, see the force balance of slides 73–75.)
@@ -198,16 +205,19 @@ Isostasy describes a mantle-supported *equilibrium*. Plate tectonics is the smal
 > Slide 73 (left): global heat flow (mW m$^{-2}$, $4$ to $919$): highest (red, $>130$) along mid-ocean ridges where new hot lithosphere forms, lowest ($<60$) over old continents and old ocean; (bottom) a cartoon section from a ridge to a trench: hot rock rises at the ridge, cold lithosphere sinks at the trench and mantle flows in a convection cell, cold outside, hot inside, above the core. Slide 75: the PB2002 plate-boundary model (Bird) on a colour elevation map: all plates and the diffuse boundary zones.
 
 
-> [!derivation] 🟢 In the slides: Slide 74: plate speed from buoyancy against viscous resistance
-> The cold sinking lithosphere (slab) is denser than the mantle by $\Delta\rho\sim100$ kg m$^{-3}$ and extends $W\sim10^5$ m; its excess weight produces a driving stress $\sim\Delta\rho g W=100\times10\times10^5=10^8$ Pa (the LHS on the slide, $10^5\times100\times10$). It is resisted by viscous stress in the flowing mantle: for a plate at speed $V$ dragging fluid over a length scale $R$, the strain rate is $\sim V/R$ and the stress $\sim2\mu V/R$:
+> [!derivation] Derivation · 🟢 In the slides: Slide 74: plate speed from buoyancy against viscous resistance
+> **1.** The cold sinking lithosphere (slab) is denser than the mantle by $\Delta\rho\sim100$ kg m$^{-3}$ and extends $W\sim10^5$ m; its excess weight produces a driving stress $\sim\Delta\rho g W=100\times10\times10^5=10^8$ Pa (the LHS on the slide, $10^5\times100\times10$).
+>
+> **2.** It is resisted by viscous stress in the flowing mantle: for a plate at speed $V$ dragging fluid over a length scale $R$, the strain rate is $\sim V/R$ and the stress $\sim2\mu V/R$:
 >
 >
 > $$
 > W\Delta\rho g\sim R\times\frac{2\mu V}{R^2} \Longrightarrow 10^5\times100\times10\sim\frac{2\times10^{21\text{–}23}V}{6\times10^6} \Longrightarrow V\sim\frac{3\times10^{14}}{10^{21\text{–}23}} \mathrm{m s^{-1}} .
 > $$
 >
+> **3.** Using $1 \mathrm{yr}\approx3\times10^7$ s, $V\sim10^{22}/10^{21\text{–}23} \mathrm{m yr^{-1}}\sim10^{1}\text{–}10^{-1} \mathrm{m yr^{-1}}$. Why the answer needs more than the rebound value: post-glacial rebound gave $\mu\approx10^{21}$ Pa s ([[LS07 Isostasy]]), which here would give an absurd 10 m/yr.
 >
-> Using $1 \mathrm{yr}\approx3\times10^7$ s, $V\sim10^{22}/10^{21\text{–}23} \mathrm{m yr^{-1}}\sim10^{1}\text{–}10^{-1} \mathrm{m yr^{-1}}$. Why the answer needs more than the rebound value: post-glacial rebound gave $\mu\approx10^{21}$ Pa s ([[LS07 Isostasy]]), which here would give an absurd 10 m/yr. The two numbers measure different parts of the mantle. Rebound loads of ~$10^3$ km mostly probe the **upper** mantle. A sinking slab and the plate-scale flow it drives ($R\sim6000$ km) reach into the **lower** mantle, which is 10–100 times more viscous. In addition, much of the resistance comes from bending the stiff plate at the trench and from friction on the plate boundary, neither of which this estimate includes. *Interpretation*: for the high end of the mantle-viscosity range the estimate falls at $0.1$ m yr$^{-1}$ ($10$ cm yr$^{-1}$), the fastest observed plate speed; the observed range is $1$–$10$ cm yr$^{-1}$, so the scaling identifies the correct physics (slab buoyancy vs viscous drag) and puts the plausible mantle viscosity at $\gtrsim10^{22}$ Pa s, but is only an order-of-magnitude estimate (the resistance also includes bending of the plate and friction at the boundaries, and $R$ is not well defined).
+> **4.** The two numbers measure different parts of the mantle. Rebound loads of ~$10^3$ km mostly probe the **upper** mantle. A sinking slab and the plate-scale flow it drives ($R\sim6000$ km) reach into the **lower** mantle, which is 10–100 times more viscous. In addition, much of the resistance comes from bending the stiff plate at the trench and from friction on the plate boundary, neither of which this estimate includes. *Interpretation*: for the high end of the mantle-viscosity range the estimate falls at $0.1$ m yr$^{-1}$ ($10$ cm yr$^{-1}$), the fastest observed plate speed; the observed range is $1$–$10$ cm yr$^{-1}$, so the scaling identifies the correct physics (slab buoyancy vs viscous drag) and puts the plausible mantle viscosity at $\gtrsim10^{22}$ Pa s, but is only an order-of-magnitude estimate (the resistance also includes bending of the plate and friction at the boundaries, and $R$ is not well defined).
 
 ## Further slides explained one by one
 <span class="scope-taught">taught</span> *the slides of this chapter's range that carry no derivation of their own; each image is followed by what it shows*

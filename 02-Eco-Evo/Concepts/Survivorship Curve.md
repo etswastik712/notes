@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the three idealised types and why the y-axis is logarithmic ([[02_StageStructuredDynamics_11-Aug-2026.pdf#page=11|slide 11]])
 
+> [!definition] Definition
+> A **survivorship curve** plots $\log l_x$ against age. **Type I:** mortality low until late in life. **Type II:** constant per-capita mortality; $l_x=(1-q)^x$, a straight line on the log axis. **Type III:** very high early mortality, then low. Real curves are mixtures and approximations (slide).
+
 > [!intuition] In one picture
 > On a linear axis, losing 60 % of 1000 looks worse than losing 60 % of 400 although the risk is identical. A log axis turns equal *proportions* into equal vertical steps, so constant risk becomes a straight line.
-
-> [!key] Definition
-> A **survivorship curve** plots $\log l_x$ against age. **Type I:** mortality low until late in life. **Type II:** constant per-capita mortality; $l_x=(1-q)^x$, a straight line on the log axis. **Type III:** very high early mortality, then low. Real curves are mixtures and approximations (slide).
 
 ## Why log, and how steep
 Constant risk gives a straight line: if each interval kills a fraction $q$, then $n_x=n_0(1-q)^x$ and $\ln n_x=\ln n_0+x\ln(1-q)$. The slope of a log-survivorship curve is therefore the per-capita **hazard** $-\mu$ (continuous time: $n=n_0e^{-\mu x}$), and *a bend in the curve is a change in risk*. A linear axis shows how many die; a log axis shows how likely each individual is to die.

@@ -53,7 +53,7 @@ flowchart LR
 > [!intuition] Three rules make a notion of nearness
 > Positive (distinct points are apart), symmetric, and the triangle inequality (a detour is never shorter). Anything that satisfies them, from city blocks to functions to words, supports limits and continuity.
 
-> [!key] Definition
+> [!definition] Definition
 > A **metric** on $X$ is $d:X\times X\to\mathbb R$ with (M1) $d(x,y)\ge0$, $=0$ iff $x=y$; (M2) $d(x,y)=d(y,x)$; (M3) $d(x,z)\le d(x,y)+d(y,z)$ (**triangle inequality**). Examples: $|x-y|$ on $\mathbb R$; the Euclidean metric on $\mathbb R^n$; the **taxicab** $\ell^1$ and **max** $\ell^\infty$ metrics; the **discrete metric** ($1$ if $x\ne y$); the **sup metric** $\sup_a|f(a)-g(a)|$ on bounded functions; any subset with the restricted metric.
 
 > [!example] 🔵 Which "distances" are metrics?
@@ -78,7 +78,7 @@ flowchart LR
 > [!key] Convergence and continuity
 > $x_n\to L$ in $(X,d)$ iff $d(x_n,L)\to0$ (PA06). $f:X\to Y$ is **continuous at $a$** if $\forall\varepsilon>0\,\exists\delta>0\,\forall x\ (d_X(x,a)<\delta\Rightarrow d_Y(f(x),f(a))<\varepsilon)$.
 
-> [!key] Theorem (three equivalent descriptions of continuity)
+> [!theorem] Theorem (three equivalent descriptions of continuity)
 > For $f:X\to Y$ metric spaces: (a) $f$ is continuous; (b) $f^{-1}(V)$ is **open** for every open $V\subseteq Y$; (c) $x_n\to x$ implies $f(x_n)\to f(x)$.
 > *(a)⇒(b):* $a\in f^{-1}(V)$, $B(f(a),\varepsilon)\subseteq V$, take $\delta$ from (a): $B(a,\delta)\subseteq f^{-1}(V)$. *(b)⇒(a):* preimage of the open ball $B(f(a),\varepsilon)$ is open and contains $a$. *(a)⇒(c):* eventually $d(x_n,x)<\delta$. *(c)⇒(a):* if (a) fails at $a$, choose $\delta=1/n$ to get $x_n\to a$ with $d(f(x_n),f(a))\ge\varepsilon$ (using the negation of PA01).
 > Also: $F$ is **closed** iff every sequence in $F$ converging in $X$ has its limit in $F$.
@@ -92,7 +92,7 @@ flowchart LR
 > [!intuition] Topology keeps only 'who is near whom'
 > You can bend, stretch and squash a space; as long as neighbourhoods are preserved, topology does not notice. A coffee cup and a doughnut are the same.
 
-> [!key] Definition
+> [!definition] Definition
 > A **topology** on $X$ is a family $\tau\subseteq\mathcal P(X)$ with (T1) $\varnothing,X\in\tau$; (T2) closed under **arbitrary unions**; (T3) closed under **finite intersections**. Members of $\tau$ are **open**; complements are **closed**. A map is **continuous** if preimages of open sets are open; every metric gives a topology $\tau_d$ (§1), a topology of that form is **metrisable**.
 
 > [!example] Examples
@@ -116,13 +116,13 @@ flowchart LR
 > [!intuition] Compact: no escape to infinity or to a missing boundary point
 > In $\mathbb R^n$ that is exactly closed and bounded (Heine–Borel). Its great consequence: a continuous function on a compact set attains its maximum.
 
-> [!key] Definition
+> [!definition] Definition
 > An **open cover** of $A\subseteq X$ is a family of open sets whose union contains $A$. $A$ is **compact** if every open cover has a **finite subcover**. Every finite set is compact.
 
 > [!example] $(0,1)$ is not compact (Figure PA7.1 C)
 > $\{(\frac1n,1):n\ge2\}$ covers $(0,1)$ but any finite subfamily is contained in $(\frac1N,1)$ for the largest $N$ used, and misses $\frac1{2N}$.
 
-> [!key] Theorem (Heine–Borel). $A\subseteq\mathbb R$ is compact iff it is closed and bounded.
+> [!theorem] Theorem (Heine–Borel). $A\subseteq\mathbb R$ is compact iff it is closed and bounded.
 > *Compact ⇒ bounded:* $\{(-n,n)\}$ covers $\mathbb R$; a finite subcover has a largest $n$. *Compact ⇒ closed:* for $y\notin A$ cover $A$ by balls $B(x,\frac{|x-y|}2)$, $x\in A$; a finite subcover with minimum radius $r$ gives $B(y,r)\cap A=\varnothing$.
 > *$[a,b]$ is compact:* let $S=\{x\in[a,b]:[a,x]\text{ has a finite subcover}\}$; $a\in S$, $S$ is bounded; let $s=\sup S$ and pick $U_0\ni s$ in the cover with $B(s,\delta)\subseteq U_0$. Some $x_0\in S$ exceeds $s-\delta$; a finite subcover of $[a,x_0]$ together with $U_0$ covers $[a,\min(s+\delta/2,b)]$ (the part beyond $x_0$ lies in $B(s,\delta)\subseteq U_0$). If $s<b$ this puts the point $\min(s+\delta/2,b)>s$ in $S$, contradicting $s=\sup S$; so $s=b$, and the same finitely many sets then cover $[a,b]$, i.e. $b\in S$. *Closed and bounded ⇒ compact:* $A\subseteq[a,b]$; add the open set $\mathbb R\setminus A$ to a cover of $A$ to cover $[a,b]$, extract a finite subcover, and drop $\mathbb R\setminus A$.
 > (The sup argument is exactly the completeness of PA06 at work.)
@@ -137,10 +137,10 @@ flowchart LR
 > [!intuition] Connected: in one piece
 > A set that cannot be split into two disjoint open parts. The intermediate value theorem is the statement that a continuous image of an interval is connected: it cannot jump over a value.
 
-> [!key] Definition
+> [!definition] Definition
 > $X$ is **disconnected** if $X=U\cup V$ with $U,V$ disjoint, non-empty and open (equivalently some non-empty proper subset is both open and closed); otherwise **connected**. $A\subseteq X$ is connected if it is connected in the subspace topology.
 
-> [!key] Theorem. $A\subseteq\mathbb R$ is connected iff it is an interval
+> [!theorem] Theorem. $A\subseteq\mathbb R$ is connected iff it is an interval
 > (i.e. $x,y\in A$, $x<z<y\Rightarrow z\in A$.) *Not an interval ⇒ disconnected:* if $z\notin A$ lies between $x,y\in A$ then $A\cap(-\infty,z)$ and $A\cap(z,\infty)$ separate it. *Interval ⇒ connected:* if $A=U\cup V$ separated, $x\in U$, $y\in V$, $x<y$, put $s=\sup(U\cap[x,y])$. Then $x\le s\le y$, so $s\in A$ (interval), so $s$ is in $U$ or in $V$. *If $s\in U$:* $s\ne y$ (as $y\in V$), so $s<y$; $U$ is open in $A$, so $(s-\varepsilon,s+\varepsilon)\cap A\subseteq U$ for some $\varepsilon>0$, and since $[x,y]\subseteq A$ the points of $(s,\min(s+\varepsilon,y))$ are in $U\cap[x,y]$, contradicting that $s$ is an upper bound. *If $s\in V$:* $s>x$; $V$ is open in $A$, so $(s-\varepsilon,s]\cap[x,y]\subseteq V$ contains no point of $U$; every element of $U\cap[x,y]$ is then $\le s-\varepsilon$, so $s-\varepsilon$ is a smaller upper bound, contradicting leastness. Both cases are impossible, so no separation exists.
 > $\mathbb Z$ and $\mathbb Q$ are disconnected ($\mathbb Q=(\mathbb Q\cap(-\infty,\sqrt2))\cup(\mathbb Q\cap(\sqrt2,\infty))$); $[0,1]\cup[2,3]$ is disconnected; $\mathbb R$ and $[a,b]$ are connected.
 
@@ -198,7 +198,7 @@ flowchart LR
 9. **Disconnected.** Show $\mathbb Z\subset\mathbb R$ and $[0,1]\cup[2,3]$ are disconnected and that $\mathbb R\setminus\{0\}$ is.
 10. **IVT.** Show $x^3+x-1=0$ has a root in $(0,1)$; locate it to two decimals by bisection. Show also that every continuous $f:[0,1]\to[0,1]$ has a fixed point.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. (M1) and (M2) clear; (M3): if either $\min$ is 1 the right side $\ge1\ge\rho(x,z)$; else $|x-z|\le|x-y|+|y-z|$. Same open sets: $B_\rho(x,r)=B(x,r)$ for $r\le1$, and every ball contains a ball of radius $\le1$ about each of its points.
 > 2. $\ell^1$: the open diamond $|x-1|+|y-2|<2$, area $2r^2=8$. $\ell^\infty$: the open square $(−1,3)\times(0,4)$, area $16$.
 > 3. Open: $(0,1)$, $\mathbb R$, $\varnothing$. Closed: $[0,1]$, $\mathbb Z$, $\{0\}\cup\{\frac1n\}$ (it contains its only limit point 0), $\mathbb R$, $\varnothing$. Both: $\mathbb R,\varnothing$. Neither: $[0,1)$, $\mathbb Q$.

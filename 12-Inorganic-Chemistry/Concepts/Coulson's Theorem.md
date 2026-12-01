@@ -15,11 +15,11 @@ tags: [subject/chemistry, type/concept, taught, extra/beyond, src/slides, src/ow
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[chem pre-ms .pdf#page=19|slides 19–22]] (the relation, water, the take-home exercises). · 🔵 **extra · beyond:** derivation, ammonia, heavy hydrides.
 
+> [!theorem] Theorem · Coulson's Theorem
+> Two equivalent $s$–$p$ hybrids with $s$ fraction $S$: $\ \cos\theta=\dfrac S{S-1}=-\dfrac SP$, $\ P=1-S$. Hybridisation index $sp^n$, $n=(1-S)/S$.
+
 > [!intuition] In one picture
 > The more $s$ character a pair of equivalent hybrids has, the wider the angle between them, and orthogonality fixes the exchange rate exactly.
-
-> [!key] Definition
-> Two equivalent $s$–$p$ hybrids with $s$ fraction $S$: $\ \cos\theta=\dfrac S{S-1}=-\dfrac SP$, $\ P=1-S$. Hybridisation index $sp^n$, $n=(1-S)/S$.
 
 ## Derivation
 $h_a=\sqrt S\,s+\sqrt P\,p_{\hat a}$, $h_b$ likewise; orthogonality $\langle h_a|h_b\rangle=S+P\cos\theta=0$.

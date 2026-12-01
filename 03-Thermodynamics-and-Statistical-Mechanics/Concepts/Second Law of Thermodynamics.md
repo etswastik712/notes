@@ -19,11 +19,11 @@ tags: [subject/thermo, type/concept, taught, src/lecture-notes, status/draft, qu
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[1a131e225246d9749a298f49675c5fe5_MIT8_333F13_Lec2.pdf#page=1|MIT L2 §I.D]].
 
+> [!definition] Definition
+> Kelvin: no process has as its sole result the complete conversion of heat into work. Clausius: none has as sole result the transfer of heat from a colder to a hotter body. Equivalent forms: $\oint\bar\mathrm dQ/T\le0$; $\mathrm dS\ge\bar\mathrm dQ/T$; $\delta S\ge0$ for isolated systems.
+
 > [!intuition] In one picture
 > Heat runs downhill by itself; going uphill costs work. Everything else (engine limits, entropy) follows.
-
-> [!key] Definition
-> Kelvin: no process has as its sole result the complete conversion of heat into work. Clausius: none has as sole result the transfer of heat from a colder to a hotter body. Equivalent forms: $\oint\bar\mathrm dQ/T\le0$; $\mathrm dS\ge\bar\mathrm dQ/T$; $\delta S\ge0$ for isolated systems.
 
 ## What it gives
 A temperature scale independent of any substance ($\eta=1-T_C/T_H$), the entropy $S$, the arrow of time and the equilibrium criteria of [[TH05 Potentials Maxwell Relations Stability and the Third Law]]. Statistical meaning: the macrostate with most microstates is overwhelmingly probable.

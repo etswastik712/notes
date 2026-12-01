@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** Rosen's modelling relationship (Simeonov 2010, Fig. 1) as the frame for the whole lecture ([[04_PopDyn_Chaos_18Aug_2026.pdf#page=5|slide 5]])
 
+> [!definition] Definition
+> In Rosen's **modelling relation** a natural system $N$ (events $A\to B$ linked by causal entailment) is mapped by an *encoding* to a formal system (states $A'\to B'$ linked by inference) and the result is *decoded* back. The model is good when the diagram commutes: $\mathrm{decode}(\mathrm{infer}(\mathrm{encode}(A)))\approx B$.
+
 > [!intuition] In one picture
 > A model is a second system built so that its *reasoning* mirrors nature's *causation*. We translate nature in, reason inside the model, translate the answer back, and check that it matches what nature does.
-
-> [!key] Definition
-> In Rosen's **modelling relation** a natural system $N$ (events $A\to B$ linked by causal entailment) is mapped by an *encoding* to a formal system (states $A'\to B'$ linked by inference) and the result is *decoded* back. The model is good when the diagram commutes: $\mathrm{decode}(\mathrm{infer}(\mathrm{encode}(A)))\approx B$.
 
 ## The diagram as a test
 Write $c$ for causal entailment in the natural system $N$ (what the world does), $\varepsilon$ for encoding $N\to F$, $i$ for inference inside the formal system $F$, and $\delta$ for decoding $F\to N$. A model is good when the diagram **commutes approximately**: $\delta\circ i\circ\varepsilon\approx c$. Two kinds of failure are different in kind and are repaired differently. *Encoding failures* drop a variable that matters (space, age structure, delays, integer numbers). *Inference failures* use an equation form that does not follow from the assumptions.

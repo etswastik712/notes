@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Position-Dependent Phase and Momentum Content
 
-Multiplying a wavefunction by a spatially varying phase factor e^{i k x} preserves the local position probability density but modifies the momentum expectation value and action of the momentum operator. Consequently, two quantum states with identical spatial probability distributions can possess completely different momentum content.
+> [!result] Source note
+> Multiplying a wavefunction by a spatially varying phase factor e^{i k x} preserves the local position probability density but modifies the momentum expectation value and action of the momentum operator. Consequently, two quantum states with identical spatial probability distributions can possess completely different momentum content.
 
 $$|\psi_1(x)|^2 = |\psi_2(x)|^2$$
 

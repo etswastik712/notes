@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Canonical Commutation Relations in Two Dimensions
 
-The generalization of Heisenberg commutation brackets to two Cartesian degrees of freedom, asserting that coordinate and conjugate momentum along the same axis satisfy canonical commutation while operators along orthogonal axes commute.
+> [!result] Source note
+> The generalization of Heisenberg commutation brackets to two Cartesian degrees of freedom, asserting that coordinate and conjugate momentum along the same axis satisfy canonical commutation while operators along orthogonal axes commute.
 
 $$[x, p_x] = i\hbar$$
 

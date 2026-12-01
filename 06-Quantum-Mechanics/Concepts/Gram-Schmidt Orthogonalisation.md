@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, extra/beyond, src/own-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🔵 **extra · beyond.**
 
+> [!definition] Definition
+> $\displaystyle e_k\ \propto\ v_k-\sum_{j<k}\langle e_j|v_k\rangle\,e_j$, then normalise. Applied to an eigenspace of a Hermitian operator it gives an orthonormal basis of the *same* eigenspace.
+
 > [!intuition] In one picture
 > Take vectors one at a time and subtract the part already covered by the earlier ones.
-
-> [!key] Definition
-> $\displaystyle e_k\ \propto\ v_k-\sum_{j<k}\langle e_j|v_k\rangle\,e_j$, then normalise. Applied to an eigenspace of a Hermitian operator it gives an orthonormal basis of the *same* eigenspace.
 
 ## Where it is needed
 Eigenfunctions of different eigenvalues are automatically orthogonal ([[Orthonormality of Eigenfunctions]], Tutorial III Q3), but within a **degenerate** level orthogonality is a choice. Example: on the ring $e^{\pm ik_nx}$ are already orthogonal; $\cos k_nx$ and $\sin k_nx$ are another orthogonal pair in the same eigenspace. In the 3-D oscillator a level of degeneracy $g_N$ needs $g_N$ orthonormal states.

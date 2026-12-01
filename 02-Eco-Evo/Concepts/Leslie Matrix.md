@@ -15,11 +15,11 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** the 4-class example: $P=(0.5,0.2,0.1,0)$, $F=(0,2,1,1)$, 200 newborns, 200 steps, $\lambda=1.05082$ ([[02_StageStructuredDynamics_11-Aug-2026.pdf#page=15|slide 15]])
 
+> [!definition] Definition
+> $\mathbf n_{t+1}=\mathbf L\,\mathbf n_t$ where the first row of $\mathbf L$ holds the fecundities $F_x$, the sub-diagonal holds the survival probabilities $P_x$ (class $x\to x+1$) and every other entry is 0. After transients the total grows by a fixed factor $\lambda$ per step and the age proportions become constant ([[Stable Age Distribution]]).
+
 > [!intuition] In one picture
 > Keep a separate count for each age. Each year every age class either moves up one step (if it survives) or has babies that land in the first class. A matrix is just the book-keeping for that.
-
-> [!key] Definition
-> $\mathbf n_{t+1}=\mathbf L\,\mathbf n_t$ where the first row of $\mathbf L$ holds the fecundities $F_x$, the sub-diagonal holds the survival probabilities $P_x$ (class $x\to x+1$) and every other entry is 0. After transients the total grows by a fixed factor $\lambda$ per step and the age proportions become constant ([[Stable Age Distribution]]).
 
 ## Anatomy and use
 For age classes $1,\dots,k$ the projection is $\mathbf n_{t+1}=\mathbf L\mathbf n_t$ with fecundities $F_x$ in the first row and survival probabilities $P_x$ on the sub-diagonal. In a *post-breeding* census (counted just after reproduction, as Crowder et al. do) $F_x=P_x\cdot m_{x+1}$ and newborns are counted at the next census; in a *pre-breeding* census the roles shift by one class. Different conventions give different but equivalent matrices.

@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, extra/book, extra/beyond, src/book, src/own-not
 > [!syllabus] In the syllabus vs extra
 > 🟡 **Extra · book:** Sakurai §5.3, §5.5.4 (spin energies in $B$); Griffiths §4.4.2. 🔵 **Extra · beyond:** the scales ([[QM09 The Stern-Gerlach Experiment and Spin|QM09]] §6, §13).
 
+> [!definition] Definition and key results
+> $E=-\boldsymbol\mu\cdot\mathbf B=g_J\mu_B\,m_J\,B$; spin-½ ($g\approx2$): $E_\pm=\pm\mu_BB$, splitting $2\mu_BB=115.8\ \mu$eV/T $=27.99$ GHz/T; at 1 T $h\nu/k_B=1.35$ K. Thermal population ratio $e^{-2\mu B/k_BT}$; $P=\tanh(\mu B/k_BT)$.
+
 > [!intuition] In one picture
 > A magnetic field splits every level with magnetic quantum number $m$ by $g\mu_BBm$: a spin-½ becomes a two-level system.
-
-> [!key] Definition and key results
-> $E=-\boldsymbol\mu\cdot\mathbf B=g_J\mu_B\,m_J\,B$; spin-½ ($g\approx2$): $E_\pm=\pm\mu_BB$, splitting $2\mu_BB=115.8\ \mu$eV/T $=27.99$ GHz/T; at 1 T $h\nu/k_B=1.35$ K. Thermal population ratio $e^{-2\mu B/k_BT}$; $P=\tanh(\mu B/k_BT)$.
 
 The Zeeman splitting is what an SG magnet converts into a *force*, since $\mathbf F=-\nabla E$; and what resonance spectroscopy reads out. The SG magnet makes the splitting position-dependent: $E_\pm(z)=\pm\mu(B_0+B'z)$.
 

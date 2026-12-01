@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, extra/beyond, src/own-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🔵 **extra · beyond.**
 
+> [!definition] Definition
+> In $\xi=x\sqrt{m\omega/\hbar}$, $\eta=p/\sqrt{m\hbar\omega}$: $H=\tfrac12\hbar\omega(\xi^2+\eta^2)$, a circle of radius $\sqrt{2E/\hbar\omega}$ traversed at angular speed $\omega$.
+
 > [!intuition] In one picture
 > Plot position against momentum: a classical oscillator walks around a circle, a stationary quantum state is the whole ring.
-
-> [!key] Definition
-> In $\xi=x\sqrt{m\omega/\hbar}$, $\eta=p/\sqrt{m\hbar\omega}$: $H=\tfrac12\hbar\omega(\xi^2+\eta^2)$, a circle of radius $\sqrt{2E/\hbar\omega}$ traversed at angular speed $\omega$.
 
 ## Pictures
 - **Classical:** $E$ fixes the radius; the point moves clockwise, $\langle x\rangle=A\cos\omega t$.

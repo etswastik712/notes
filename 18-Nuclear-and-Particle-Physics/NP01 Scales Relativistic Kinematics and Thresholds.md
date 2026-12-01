@@ -29,6 +29,12 @@ tags: [subject/nuclear-particle, type/chapter, extra/book, extra/beyond, src/boo
 > - Use $s$ to calculate thresholds in any inertial frame.
 > - Predict decay-product momenta and reconstruct a parent mass.
 
+> [!definition] Definition · Invariant mass and threshold
+> Invariant mass is the total energy in the centre-of-momentum frame, divided by $c^2$. A kinematic threshold is the lowest incident energy permitting final particles on their mass shells.
+
+> [!postulate] Postulate · Four-momentum conservation
+> The total incoming four-momentum equals the total outgoing four-momentum in an isolated reaction. At threshold the available centre-of-momentum energy just supplies the final rest masses for a massive final state.
+
 ## Choose a description by the scale of the experiment
 
 <span class="scope-extra-book">extra · book</span> *Griffiths §§3.1–3.5; Krane ch. 2; Avtar group.lorentz-group*
@@ -74,8 +80,12 @@ Real momenta and positive outgoing energies require $M\ge m_1+m_2$. The result d
 
 The Källén expression can be written as $p_\star=\sqrt{\lambda(M^2,m_1^2,m_2^2)}/(2M)$, where $\lambda(x,y,z)=x^2+y^2+z^2-2xy-2xz-2yz$. It appears because $E_1^2-m_1^2$ is a difference of two terms that factors into physical and pseudothreshold pieces. Positive energies and conservation select $M\ge m_1+m_2$. A formal nonnegative square root at $M\le|m_1-m_2|$ would assign an unacceptable outgoing energy for that decay.
 
-> [!derivation] Derive the momentum without using the Källén formula as a lookup
-> With $P=(M,0)$ and $p_2=P-p_1$, the identity $p_2^2=M^2+m_1^2-2ME_1$ immediately gives $E_1$. Then $4M^2p_\star^2=(M^2+m_1^2-m_2^2)^2-4M^2m_1^2$. Factor the difference of squares as $[(M-m_1)^2-m_2^2][(M+m_1)^2-m_2^2]$. Multiplying the four linear factors in pairs gives the two bracketed factors stated above.
+> [!derivation] Derivation · Derive the momentum without using the Källén formula as a lookup
+> **1.** With $P=(M,0)$ and $p_2=P-p_1$, the identity $p_2^2=M^2+m_1^2-2ME_1$ immediately gives $E_1$.
+>
+> **2.** Then $4M^2p_\star^2=(M^2+m_1^2-m_2^2)^2-4M^2m_1^2$. Factor the difference of squares as $[(M-m_1)^2-m_2^2][(M+m_1)^2-m_2^2]$.
+>
+> **3.** Multiplying the four linear factors in pairs gives the two bracketed factors stated above.
 
 > [!example] An asymmetric decay and its lab energies · 🔵 Extra beyond
 > A parent of mass $8$ decays to masses $3$ and $1$. In its rest frame $E_1=4.5$, $E_2=3.5$ and $p_\star=\sqrt{4.5^2-3^2}\simeq3.354$. If its lab speed is $0.6$, particle 1 emitted parallel to the boost has $E_{1,\max}=\gamma(E_1+\beta p_\star)\simeq8.14$. Emission directly backward gives $E_{1,\min}\simeq3.11$. The two-body momentum is fixed in the parent frame, while a detector can see a range of energies from differently oriented decays.
@@ -89,14 +99,30 @@ The photon formula is the $m_1=m_2=0$ special case in any lab frame. Halve the a
 
 <span class="scope-extra-beyond">extra · beyond</span> *Worked derivation for a spin-zero parent decaying to two photons*
 
-A rest-frame decay has just one photon energy, $E_\star=M/2$. Why does a moving sample produce a *band* of energies? Choose the lab $z$ axis along the parent's motion. In its rest frame the photon has $p_\star^z=E_\star\cos\theta_\star$ in $c=1$ units. A boost to the lab mixes time and longitudinal momentum, giving
-$$
-E_\gamma=\gamma E_\star(1+\beta\cos\theta_\star),\qquad
-p_\gamma^z=\gamma E_\star(\cos\theta_\star+\beta).
-$$
-Transverse momentum is unchanged. Dividing the second formula by the first gives the lab angle's cosine and shows why directions crowd forward for a fast parent. The other photon has $\cos\theta_\star$ reversed, so their measured energies add to $2\gamma E_\star=\gamma M$ at every angle. This is an immediate conservation check.
+> [!proposition] Proposition · Lab energy spectrum of a boosted two-photon decay
+> For isotropic decay at fixed boost, the lab energy of a randomly selected photon is uniform between two endpoints whose product is the squared rest-frame photon energy.
 
-For a spin-zero parent there is no preferred direction in its rest frame. A uniform solid angle gives probability $dP=d\cos\theta_\star/2$ after integrating over azimuth using the positive integration measure. The linear energy relation then gives $dP/dE_\gamma=1/(2\gamma\beta E_\star)$ between endpoints $E_\pm=\gamma E_\star(1\pm\beta)$ for a randomly chosen photon. The density integrates to one because the interval width is $2\gamma\beta E_\star$. The endpoint product $E_+E_-=E_\star^2$ is independent of boost. When $\beta\to0$ the band collapses to the single rest-frame line.
+> [!derivation]+ Derivation · Lab energy spectrum of a boosted two-photon decay
+>
+> **1. Boost a photon from the parent rest frame.**
+>
+> A rest-frame decay has just one photon energy, $E_\star=M/2$. Why does a moving sample produce a *band* of energies? Choose the lab $z$ axis along the parent's motion. In its rest frame the photon has $p_\star^z=E_\star\cos\theta_\star$ in $c=1$ units. A boost to the lab mixes time and longitudinal momentum, giving
+> $$
+> E_\gamma=\gamma E_\star(1+\beta\cos\theta_\star),\qquad
+> p_\gamma^z=\gamma E_\star(\cos\theta_\star+\beta).
+> $$
+>
+> **2. Check angles and total energy.**
+>
+> Transverse momentum is unchanged. Dividing the second formula by the first gives the lab angle's cosine and shows why directions crowd forward for a fast parent. The other photon has $\cos\theta_\star$ reversed, so their measured energies add to $2\gamma E_\star=\gamma M$ at every angle. This is an immediate conservation check.
+>
+> **3. Transform the probability density.**
+>
+> For a spin-zero parent there is no preferred direction in its rest frame. A uniform solid angle gives probability $dP=d\cos\theta_\star/2$ after integrating over azimuth using the positive integration measure. The linear energy relation then gives $dP/dE_\gamma=1/(2\gamma\beta E_\star)$ between endpoints $E_\pm=\gamma E_\star(1\pm\beta)$ for a randomly chosen photon. The density integrates to one because the interval width is $2\gamma\beta E_\star$.
+>
+> **4. Recover the invariant scale.**
+>
+> The endpoint product $E_+E_-=E_\star^2$ is independent of boost. When $\beta\to0$ the band collapses to the single rest-frame line.
 
 > [!example] Reconstruct a parent without knowing its speed in advance
 > Suppose ideal monoenergetic parents give endpoints at $50$ and $200$ MeV. Then $M=2\sqrt{E_+E_-}=200$ MeV, the lab energy of each parent is $250$ MeV, and $\beta=(200-50)/(200+50)=0.60$. A photon at the centre of the band came out sideways in the parent rest frame. Its lab angle has $\cos\theta=0.60$.
@@ -140,8 +166,12 @@ For a target at rest and a light projectile such as a photon, $s=m_b^2+2m_bE_\ga
 
 For the proton beam example, the lab momentum near threshold is $p_a=\sqrt{K(K+2m_p)}$. With $K\simeq279.67$ MeV, $p_a\simeq776.6$ MeV and $E_a+m_p\simeq2156.2$ MeV. Their ratio gives centre-of-momentum speed about $0.360c$. In that frame every product can be at rest at threshold. Boosting back makes all products move together.
 
-> [!derivation] Recover a familiar nonrelativistic rule for endothermic reactions
-> Write the outgoing mass sum as $m_a+m_b+\Delta$ with $\Delta>0$. Then the exact expression is $K_{\rm th}=\Delta(1+m_a/m_b)+\Delta^2/(2m_b)$. To leading order in a small energy deficit, the first factor is the usual threshold-recoil correction. The full formula keeps the term quadratic in the deficit.
+> [!derivation] Derivation · Recover a familiar nonrelativistic rule for endothermic reactions
+> **1.** Write the outgoing mass sum as $m_a+m_b+\Delta$ with $\Delta>0$.
+>
+> **2.** Then the exact expression is $K_{\rm th}=\Delta(1+m_a/m_b)+\Delta^2/(2m_b)$. To leading order in a small energy deficit, the first factor is the usual threshold-recoil correction.
+>
+> **3.** The full formula keeps the term quadratic in the deficit.
 
 > [!connection] Kinematics is only the first step
 > [[NP03 Nuclear Decay and Reaction Rates]] takes the allowed final states and asks how often transitions occur. [[QF06 Perturbation Theory and QED Scattering]] turns interaction amplitudes into rates with the same Lorentz-invariant phase space. [[Natural and Geometrised Units]] keeps the conversion between MeV, centimetres and femtometres explicit when needed.
@@ -180,7 +210,7 @@ flowchart LR
 2. For a parent of mass $10$ decaying to masses $3$ and $4$, find both rest-frame energies and the momentum.
 3. Show the high-energy scaling of fixed-target $\sqrt{s}$.
 
-> [!example]- Solutions
+> [!solution]- Solutions
 > 1. Head-on gives $60\,\mathrm{MeV}$. Parallel gives zero and has no massive centre-of-momentum frame.
 > 2. $E_1=4.65$, $E_2=5.35$ and $|\mathbf p|=\sqrt{4.65^2-3^2}\simeq3.55$ in the same energy units.
 > 3. For $E_a\gg (m_a^2+m_b^2)/(2m_b)$, $\sqrt{s}\simeq\sqrt{2m_bE_a}$.
@@ -191,7 +221,7 @@ flowchart LR
 
 A photon strikes a resting proton and produces a proton plus a neutral pion. Use the rounded masses in this chapter. At threshold calculate the incident photon energy and the pion's lab energy. Explain why the threshold photon energy exceeds the final pion energy. Then predict how the result changes if the target is assumed infinitely heavy.
 
-> [!derivation]- Worked solution
+> [!solution]- Worked solution
 > 1. Set $m=m_p$, $m_\pi=\mu$. The initial invariant is $m^2+2mE_\gamma$; the final invariant at threshold is $(m+\mu)^2$. Hence $E_\gamma=\mu+\mu^2/(2m)\simeq144.69$ MeV.
 > 2. In the centre-of-momentum frame both products are at rest at threshold. The final system's boost factor to the lab is $\gamma_{\rm cm}=(m+E_\gamma)/(m+\mu)\simeq1.00905$. Thus the pion’s lab energy is about $136.20$ MeV and the proton’s lab energy is about $946.76$ MeV.
 > 3. Energy used above the pion's rest energy is the *combined* recoil kinetic energy. Of approximately $9.71$ MeV above $\mu$, about $1.22$ goes to pion kinetic energy and $8.49$ to proton recoil. The same boost gives the two their shared velocity. Taking a much heavier target of unchanged mass before and after keeps its recoil momentum but reduces the kinetic price, so $E_\gamma\to\mu$ in that limit.

@@ -15,11 +15,11 @@ tags: [subject/qm, type/concept, extra/beyond, src/own-notes, status/draft]
 > [!syllabus] In the syllabus vs extra
 > 🔵 **extra · beyond:** the cross-subject bridge between [[Hermite Polynomials]] and probability.
 
+> [!definition] Definition
+> $\mathrm{He}_n(x)=2^{-n/2}H_n(x/\sqrt2)$; $\ \mathrm{He}_2=x^2-1$, $\mathrm{He}_3=x^3-3x$, $\mathrm{He}_4=x^4-6x^2+3$; generating function $e^{xt-t^2/2}$; $\ E[\mathrm{He}_m(Z)\mathrm{He}_n(Z)]=n!\,\delta_{mn}$ for $Z\sim N(0,1)$.
+
 > [!intuition] In one picture
 > The same polynomials, rescaled so that they are orthogonal under the standard normal density.
-
-> [!key] Definition
-> $\mathrm{He}_n(x)=2^{-n/2}H_n(x/\sqrt2)$; $\ \mathrm{He}_2=x^2-1$, $\mathrm{He}_3=x^3-3x$, $\mathrm{He}_4=x^4-6x^2+3$; generating function $e^{xt-t^2/2}$; $\ E[\mathrm{He}_m(Z)\mathrm{He}_n(Z)]=n!\,\delta_{mn}$ for $Z\sim N(0,1)$.
 
 ## Links
 - **MGF:** $e^{xt-t^2/2}=e^{xt}/M_Z(t)$ with $M_Z(t)=e^{t^2/2}$ ([[Moment Generating Function]], [[PR06 Moments Generating Functions and Limit Theorems]]).

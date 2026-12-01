@@ -20,11 +20,11 @@ tags: [subject/thermo, type/concept, taught, src/lecture-notes, status/draft, qu
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** [[df0c4e121858c0be246b496dd8c39d2c_MIT8_333F13_Lec3.pdf#page=2|MIT L3 eqs. I.38–I.39]].
 
+> [!definition] Definition
+> $G=E-TS-J\!\cdot\!x$ (fluid $E-TS+PV$); $\mathrm dG=-S\,\mathrm dT-x\!\cdot\!\mathrm dJ$; $\delta G\le0$ at constant $T,J$. For a one-component fluid $G=\mu N$.
+
 > [!intuition] In one picture
 > The potential that is minimal when temperature and pressure are held fixed, as in most laboratories and in the atmosphere.
-
-> [!key] Definition
-> $G=E-TS-J\!\cdot\!x$ (fluid $E-TS+PV$); $\mathrm dG=-S\,\mathrm dT-x\!\cdot\!\mathrm dJ$; $\delta G\le0$ at constant $T,J$. For a one-component fluid $G=\mu N$.
 
 ## Use
 $(\partial G/\partial P)_T=V$, so ideal-gas $G=G_0(T)+Nk_BT\ln(P/P_0)$. Phase equilibrium: $G_l=G_g$, i.e. $\mu_l=\mu_g$, gives Clausius–Clapeyron.

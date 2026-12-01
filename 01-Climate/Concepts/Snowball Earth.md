@@ -14,11 +14,11 @@ tags: [subject/climate, type/concept, taught, extra/book, extra/beyond, src/argh
 > [!syllabus] In the syllabus vs extra
 > 🟢 **taught:** evidence, trigger, escape (Argha L4 sl. 48) · 🟡 **extra book:** Earth System Ch. 12 · 🔵 **extra:** hard vs slushball, escape CO₂
 
+> [!model] Model · Hypothesis
+> During the **Cryogenian Period** (~720–635 Ma, two glaciations: Sturtian and Marinoan) ice extended to the equator and the surface was globally frozen (a "snowball"). It is the end state of the [[Ice-Albedo Feedback]] runaway.
+
 > [!intuition] In one picture
 > A planet that has frozen into a white mirror can't warm up by ordinary means. Only a slow build-up of volcanic CO₂ (nothing is removing it) eventually overpowers the mirror.
-
-> [!key] Hypothesis
-> During the **Cryogenian Period** (~720–635 Ma, two glaciations: Sturtian and Marinoan) ice extended to the equator and the surface was globally frozen (a "snowball"). It is the end state of the [[Ice-Albedo Feedback]] runaway.
 
 **Evidence** (Argha L4, slide 48): glacial sediments at paleolatitudes $<15^\circ$; **cap carbonates** on top; a negative $\delta^{13}$C excursion (productivity crash). **Trigger:** CO₂ drawdown (supercontinent break-up; a large igneous province exposing fresh basalt to weathering). **Escape:** ice stops silicate weathering while volcanism continues, so CO₂ builds up until the greenhouse effect exceeds the albedo effect.
 

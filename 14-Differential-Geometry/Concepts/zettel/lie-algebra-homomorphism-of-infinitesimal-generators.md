@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Lie Algebra Homomorphism of Infinitesimal Generators
 
-The map assigning each element of the Lie algebra g to its infinitesimal generator on M is a Lie algebra homomorphism into the vector fields on M.
+> [!result] Source note
+> The map assigning each element of the Lie algebra g to its infinitesimal generator on M is a Lie algebra homomorphism into the vector fields on M.
 
 ## Links
 

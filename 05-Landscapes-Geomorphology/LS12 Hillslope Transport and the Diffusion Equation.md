@@ -77,16 +77,15 @@ Weathered particles move down hillslopes by many processes (slide 117): rain-spl
 > *Left column*: (a,b) detached mass (mg) against the kinetic energy of the impacting drop (mJ) for dry and moist soils: detachment grows with kinetic energy, and is far larger for loamy sand than for clay (cohesion resists splash), and different for dry and wet soils. (c) percent of total rain volume against drop diameter (mm) for rainfall intensities $2$, $12.7$ and $101.8$ mm h$^{-1}$: heavier rain has larger drops. (d) kinetic energy flux of rainfall against rain intensity for several climates (India, USA, Rhodesia, Trinidad, Japan): higher for monsoon thunderstorms. *Middle*: high-speed photographs of a single drop impact (time $0$ to $24$ ms) showing the splash crown; (b,c) probability density of the radial angle of ejected grains for slopes $0$, $0.2$, $0.4$, $0.6$: on a flat surface the distribution is symmetric, on a slope it is skewed downslope; polar plots of splash directions. *Right*: the geometry used for transport: a drop falls (red), grains fly with speed $V_0$ and land at $L_\mathrm{up}$ upslope or $L_\mathrm{down}$ downslope of the impact; the net displacement is $L_\mathrm{net}=(L_\mathrm{down}-L_\mathrm{up})/2$.
 
 
-> [!derivation] 🔵 Extra (not derived in the slides): Net rain-splash transport is proportional to slope
-> Consider a grain ejected with speed $v$ at angle $\beta$ above the horizontal, half the grains going down-slope and half up-slope, from a plane sloping down at angle $\theta$. Horizontal coordinate $x$ measured toward the down-slope side; the trajectory is $y=x\tan\beta-gx^2/(2v^2\cos^2\beta)$ and the ground is $y=-x\tan\theta$. Down-slope launch: landing where $x\tan\beta-gx^2/(2v^2\cos^2\beta)=-x\tan\theta$, i.e.
+> [!derivation] Derivation · 🔵 Extra (not derived in the slides): Net rain-splash transport is proportional to slope
+> **1.** Consider a grain ejected with speed $v$ at angle $\beta$ above the horizontal, half the grains going down-slope and half up-slope, from a plane sloping down at angle $\theta$. Horizontal coordinate $x$ measured toward the down-slope side; the trajectory is $y=x\tan\beta-gx^2/(2v^2\cos^2\beta)$ and the ground is $y=-x\tan\theta$. Down-slope launch: landing where $x\tan\beta-gx^2/(2v^2\cos^2\beta)=-x\tan\theta$, i.e.
 >
 >
 > $$
 > x_\mathrm{down}=\frac{2v^2\cos^2\beta}{g}(\tan\beta+\tan\theta)=\frac{2v^2\cos\beta \sin(\beta+\theta)}{g\cos\theta}.
 > $$
 >
->
-> Up-slope launch at the same $\beta$ (ground rising): $x_\mathrm{up}=\dfrac{2v^2\cos\beta \sin(\beta-\theta)}{g\cos\theta}$. Net:
+> **2.** Up-slope launch at the same $\beta$ (ground rising): $x_\mathrm{up}=\dfrac{2v^2\cos\beta \sin(\beta-\theta)}{g\cos\theta}$. Net:
 >
 >
 > $$
@@ -107,8 +106,10 @@ Weathered particles move down hillslopes by many processes (slide 117): rain-spl
 > Slide 119 (left, A&A Fig. 10.22): a tree falls, pulling a root plate (soil clinging to roots) up; as the trunk rots the soil falls back: a pit and a mound, with a net downslope displacement because the root plate rotates about its uphill edge (a,b,c). Right (Figs. 10.20, 10.21): burrowing animals push fresh debris to the surface ($V_i$, $L_i$: volume and travel length) and it slumps downslope; plan view of burrow holes and debris piles between contours. Bottom: measured flux $Q$ ($\mathrm{m^2 kyr^{-1}}$, $0$ to $10$) against slope tangent ($0$ to $1$): nearly linear for small slopes ($\sim3$ m$^2$ kyr$^{-1}$ at $S\sim0.2$, i.e. $\kappa_h\approx0.015$ m$^2$yr$^{-1}$) and rising steeply toward the angle of repose (dashed line at $S\approx0.7$). Slide 120: Mars (Mars Express image of craters of many sizes) and the cumulative number of micrometeorite impacts above diameter $D$ per year per km$^2$ (left axis; $10^8$ for $1 \mu$m down to $10^{-12}$ for $1$ km) and over the whole Earth (right axis): small impacts are common, large ones rare, following a power law; each impact throws material downhill.
 
 
-> [!derivation] 🔵 Extra (not derived in the slides): Nonlinear diffusion near the angle of repose; crater degradation
-> The measured $Q(S)$ curve is fitted by $q=-\dfrac{\kappa_h S}{1-(S/S_c)^2}$ (quoted, after Roering et al. 1999): linear for $S\ll S_c$, divergent as $S\to S_c$ (the flux becomes unlimited: a slope cannot exceed the angle of repose without failing). *Crater rims* and *scarps* degrade by the linear part: an initially sharp topography of relief $h$ and horizontal size $\ell$ relaxes with the diffusion time $t\sim\ell^2/(4\kappa_h)$. With the lunar value $\kappa_h\sim5\times10^{-6}$ m$^2$yr$^{-1}$ (5 m$^2$Myr$^{-1}$, order of magnitude), a crater of radius $50$ m is smoothed in $\sim10^8$ yr, a $500$ m crater in $10^{10}$ yr — which is why small lunar craters are subdued and big ones are fresh, and why crater degradation can be used as a clock (Mars: slide 117 and 120).
+> [!derivation] Derivation · 🔵 Extra (not derived in the slides): Nonlinear diffusion near the angle of repose; crater degradation
+> **1.** The measured $Q(S)$ curve is fitted by $q=-\dfrac{\kappa_h S}{1-(S/S_c)^2}$ (quoted, after Roering et al. 1999): linear for $S\ll S_c$, divergent as $S\to S_c$ (the flux becomes unlimited: a slope cannot exceed the angle of repose without failing). *Crater rims* and *scarps* degrade by the linear part: an initially sharp topography of relief $h$ and horizontal size $\ell$ relaxes with the diffusion time $t\sim\ell^2/(4\kappa_h)$.
+>
+> **2.** With the lunar value $\kappa_h\sim5\times10^{-6}$ m$^2$yr$^{-1}$ (5 m$^2$Myr$^{-1}$, order of magnitude), a crater of radius $50$ m is smoothed in $\sim10^8$ yr, a $500$ m crater in $10^{10}$ yr — which is why small lunar craters are subdued and big ones are fresh, and why crater degradation can be used as a clock (Mars: slide 117 and 120).
 
 
 ## Conservation of mass and the diffusion equation (slides 121–122)
@@ -117,16 +118,17 @@ Weathered particles move down hillslopes by many processes (slide 117): rain-spl
 > ![[pre_121.jpg|300]] ![[pre_122.jpg|300]]
 
 
-> [!derivation] 🟢 In the slides: Slide 121: hillslope diffusion (A&A Eq. 10.8, 10.9)
-> Take a vertical slice of hillslope of width $\mathrm{d} x$ (unit width in $y$): surface elevation $z(x,t)$, regolith thickness $R$. Regolith has bulk density $\rho_b$; rock has density $\rho_r$. Per unit map area, the regolith mass is $\rho_bR$. Mass enters from below by weathering of bedrock at the rate $\rho_r\dot W$ ($\dot W$: rate of downward migration of the bedrock–regolith interface, slide 121's $W$), and is carried laterally with mass flux $Q_x$ (kg m$^{-1}$yr$^{-1}$, flux through a vertical section over the full depth). Conservation, exactly like (3):
+> [!derivation] Derivation · 🟢 In the slides: Slide 121: hillslope diffusion (A&A Eq. 10.8, 10.9)
+> **1.** Take a vertical slice of hillslope of width $\mathrm{d} x$ (unit width in $y$): surface elevation $z(x,t)$, regolith thickness $R$. Regolith has bulk density $\rho_b$; rock has density $\rho_r$. Per unit map area, the regolith mass is $\rho_bR$. Mass enters from below by weathering of bedrock at the rate $\rho_r\dot W$ ($\dot W$: rate of downward migration of the bedrock–regolith interface, slide 121's $W$), and is carried laterally with mass flux $Q_x$ (kg m$^{-1}$yr$^{-1}$, flux through a vertical section over the full depth). Conservation, exactly like (3):
 >
 >
 > $$
 > \rho_b \partial_tR=\rho_r\dot W-\partial_xQ_x .
 > $$
 >
+> **2.** The slow processes above give $Q_x=-k \partial_xz$ ($k$ the “hillslope efficiency constant” in kg m$^{-1}$yr$^{-1}$, the slide's $-k(\partial z/\partial x)$).
 >
-> The slow processes above give $Q_x=-k \partial_xz$ ($k$ the “hillslope efficiency constant” in kg m$^{-1}$yr$^{-1}$, the slide's $-k(\partial z/\partial x)$). Then
+> **3.** Then
 >
 >
 > $$
@@ -140,7 +142,7 @@ Weathered particles move down hillslopes by many processes (slide 117): rain-spl
 > \partial_tz=U-\dot W+\frac{\rho_r}{\rho_b}\dot W+\kappa_h\partial_x^2z=U+\Big(\frac{\rho_r}{\rho_b}-1\Big)\dot W+\kappa_h\partial_x^2z .
 > $$
 >
-> The middle term is the swelling of rock as it turns into looser regolith: a 2650 kg m$^{-3}$ rock becomes ~1600 kg m$^{-3}$ soil and lifts the surface. Ignore it (equal densities), or fold it into an effective uplift, and the result is the general *hillslope diffusion equation*
+> **4.** The middle term is the swelling of rock as it turns into looser regolith: a 2650 kg m$^{-3}$ rock becomes ~1600 kg m$^{-3}$ soil and lifts the surface. Ignore it (equal densities), or fold it into an effective uplift, and the result is the general *hillslope diffusion equation*
 >
 >
 > $$
@@ -168,19 +170,20 @@ Weathered particles move down hillslopes by many processes (slide 117): rain-spl
 > $\kappa_h=0.005$ m$^2$yr$^{-1}$, $\mathcal{E}=3\times10^{-5}$ m yr$^{-1}$ ($30$ m Myr$^{-1}$), hillslope half-length $L=100$ m. Relief above the base $=\mathcal{E}L^2/(2\kappa_h)=3\times10^{-5}\times10^4/0.01=30$ m; slope at the base $S=\mathcal{E}L/\kappa_h=0.6$ ($31^\circ$); the response time $L^2/\kappa_h=2\times10^{6}$ yr. Such hillslopes need millions of years to adjust to a change in baselevel.
 
 
-> [!derivation] 🔵 Extra (not derived in the slides): Time-dependent solution: degradation of a scarp (erf profile)
-> An initially vertical step of height $h$ (fault scarp, terrace riser or the edge of a lava flow), $z=+h/2$ for $x<0$ and $-h/2$ for $x>0$, obeys $\partial_tz=\kappa_h\partial_x^2z$ ($U=0$). By the similarity solution (5): $z=-\tfrac h2 \mathrm{erf}\!\big(x/2\sqrt{\kappa_ht}\big)$. The steepest slope at $x=0$ is $|S_\mathrm{max}|=h/(2\sqrt{\pi\kappa_ht})$, decaying as $t^{-1/2}$. A measured maximum slope thus gives the scarp's age in units of $\kappa_ht$:
+> [!derivation] Derivation · 🔵 Extra (not derived in the slides): Time-dependent solution: degradation of a scarp (erf profile)
+> **1.** An initially vertical step of height $h$ (fault scarp, terrace riser or the edge of a lava flow), $z=+h/2$ for $x<0$ and $-h/2$ for $x>0$, obeys $\partial_tz=\kappa_h\partial_x^2z$ ($U=0$). By the similarity solution (5): $z=-\tfrac h2 \mathrm{erf}\!\big(x/2\sqrt{\kappa_ht}\big)$.
+>
+> **2.** The steepest slope at $x=0$ is $|S_\mathrm{max}|=h/(2\sqrt{\pi\kappa_ht})$, decaying as $t^{-1/2}$. A measured maximum slope thus gives the scarp's age in units of $\kappa_ht$:
 >
 >
 > $$
 > \kappa_ht=\frac{h^2}{4\pi S_\mathrm{max}^2}.
 > $$
 >
->
-> Example: $h=4$ m, $S_\mathrm{max}=0.2$: $\kappa_ht=16/(4\pi\times0.04)=32$ m$^2$; with $\kappa_h=0.005$, $t=6400$ yr.
+> **3.** Example: $h=4$ m, $S_\mathrm{max}=0.2$: $\kappa_ht=16/(4\pi\times0.04)=32$ m$^2$; with $\kappa_h=0.005$, $t=6400$ yr.
 
 <!-- ls-depth:LS12:2 -->
-> [!derivation] 🔵 Extra (computed): reading the age of a fault scarp from its shape
+> [!derivation] Derivation · 🔵 Extra (computed): reading the age of a fault scarp from its shape
 > A fault or terrace riser that offsets the ground by a vertical step of height $h$ at $t=0$ is smoothed by $\partial_tz=D\,\partial_x^2z$. By the Fourier solution ([[Fourier and Laplace Transforms]] §6.1) the **slope** of the profile is the step's derivative (a delta function) convolved with the heat kernel, i.e. a **Gaussian of variance $2Dt$ and area $h$**:
 > $$\frac{\partial z}{\partial x}=-\frac{h}{\sqrt{4\pi Dt}}\,e^{-x^2/4Dt},\qquad S_{max}=\frac{h}{\sqrt{4\pi Dt}},\qquad\text{width}\sim4\sqrt{Dt}.$$
 > *So the maximum slope falls as $t^{-1/2}$ and the scarp widens as $t^{1/2}$.* For $h=10$ m and $D=0.01\ \mathrm{m^2yr^{-1}}$ (`scripts/ls_depth_numbers.py`):

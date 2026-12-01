@@ -7,7 +7,8 @@ trust_tier: agent_written
 
 # Atmospheric Convection Cell
 
-A large-scale closed loop of fluid circulation driven by differential heating, where warm air rises in regions of maximum insolation, travels aloft, and sinks in colder regions.
+> [!result] Source note
+> A large-scale closed loop of fluid circulation driven by differential heating, where warm air rises in regions of maximum insolation, travels aloft, and sinks in colder regions.
 
 ## Links
 - part-of:: [[zettel/atmospheric-energy-transport]] — Convection cells provide the overturning circulation mechanism carrying excess equatorial heat toward the poles
