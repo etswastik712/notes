@@ -11,5 +11,12 @@
     "Assets/latex/build/",
     "00-Home/Templates/"
   ],
-  "readableLineLength": true
+  "readableLineLength": true,
+  "pdfExportSettings": {
+    "includeName": true,
+    "pageSize": "Letter",
+    "landscape": false,
+    "margin": "0",
+    "downscalePercent": 50
+  }
 }
