@@ -61,8 +61,17 @@ In $d=4-\epsilon$, the scalar one-loop flow adds $-\epsilon\lambda$. Its nontriv
 
 ### Compute how two perturbations compete
 
-> [!derivation] Derivation
-> **1.** For a Gaussian scalar in four dimensions $[\phi]=1$. A mass-squared term has $y=4-2=2$, a quartic is marginal at the classical level, and $\phi^6$ has $y=-2$. Under a coarse-graining step $x\to b x$, dimensionless coefficients in the linearised flow multiply by $b^y$. A mass defect therefore grows by $4$ for $b=2$, while a small sextic coupling shrinks to $1/4$ of its previous value.
+> [!derivation]+ Read a scaling exponent from the action
+> **1.** For a Gaussian scalar in four dimensions $[\phi]=1$. A mass-squared term has $y=4-2=2$, a quartic is marginal at the classical level, and $\phi^6$ has $y=-2$. To compare descriptions at the same cutoff after coarse graining, write the old coordinate as $x=b x'$ with $b>1$. Preserving the free kinetic term requires $\phi(x)=b^{-1}\phi'(x')$ in four dimensions. For a perturbation $g_n\phi^n$ this gives
+> $$
+> \begin{aligned}
+> d^4x&=b^4 d^4x',\qquad \partial_x\phi=b^{-2}\partial_{x'}\phi',\\
+> \int d^4x\,(\partial_x\phi)^2&=b^{4-4}\int d^4x'\,(\partial_{x'}\phi')^2,\\
+> \int d^4x\,g_n\phi^n&=\int d^4x'\,(b^{4-n}g_n)(\phi')^n,\\
+> g_n'&=b^{y_n}g_n,\qquad y_n=4-n .
+> \end{aligned}
+> $$
+> The volume factor competes with one inverse power of $b$ per field. A mass defect therefore grows by $4$ for $b=2$, while a small sextic coupling shrinks to $1/4$ of its previous value.
 >
 > **2.** The identification depends on the fixed point and definitions, because interacting fixed points include anomalous dimensions.
 

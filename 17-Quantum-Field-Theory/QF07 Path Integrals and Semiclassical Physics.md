@@ -53,7 +53,14 @@ Complete the square in $p$ to obtain a phase with $m(q'-q)^2/(2\epsilon)-\epsilo
 
 ### Keep the factor that turns a phase into a propagator
 
-For the free particle the single short-time momentum integral is Gaussian after giving the time a small negative imaginary part. Completing the square gives
+For the free particle the single short-time momentum integral is Gaussian after giving the time a small negative imaginary part. Let $d=q'-q$. In units $\hbar=1$ the short-time integral is $\int dp\,(2\pi)^{-1}\exp[i(pd-\epsilon p^2/2m)]$. Find its centre by factoring the quadratic coefficient:
+$$
+\begin{aligned}
+pd-\epsilon p^2/(2m)&=-\frac{\epsilon}{2m}\left[(p-md/\epsilon)^2-(md/\epsilon)^2\right],\\
+&=-\frac{\epsilon}{2m}(p-md/\epsilon)^2+\frac{md^2}{2\epsilon}.
+\end{aligned}
+$$
+For positive Euclidean duration $s$, $\int dp\,e^{-s p^2/(2m)}/(2\pi)=\sqrt{m/(2\pi s)}$. Continue $s$ to $i\epsilon+0^+$ to fix the square-root phase. The constant term in the completed square then gives
 $$
 K_0(q',q;\epsilon)=\left(\frac{m}{2\pi i\epsilon}\right)^{1/2}
 \exp\left[i\,\frac{m(q'-q)^2}{2\epsilon}\right]

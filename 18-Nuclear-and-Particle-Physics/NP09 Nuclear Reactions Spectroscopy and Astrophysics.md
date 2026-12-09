@@ -52,10 +52,19 @@ For a real elastic potential $\eta_\ell=1$ and phase shifts can still redistribu
 
 ### Recover the missing area from an elastic flux balance
 
-> [!derivation] Derivation
+> [!derivation]+ Add the elastic and reaction probabilities
 > **1.** For a single incoming spinless partial wave, the elastic outgoing amplitude relative to a free reference is $(S_\ell-1)/(2ik)$. Its angle-integrated elastic contribution is $\pi(2\ell+1)|1-S_\ell|^2/k^2$.
 >
-> **2.** The reaction term is $\pi(2\ell+1)(1-|S_\ell|^2)/k^2$. Adding them leaves $2\pi(2\ell+1)(1-\operatorname{Re}S_\ell)/k^2$.
+> **2.** The reaction term is $\pi(2\ell+1)(1-|S_\ell|^2)/k^2$. Factor out $C_\ell=\pi(2\ell+1)/k^2$. Expanding the modulus keeps track of the interference with the incoming reference wave:
+> $$
+> \begin{aligned}
+> |1-S_\ell|^2&=(1-S_\ell)(1-S_\ell^*)=1-S_\ell-S_\ell^*+|S_\ell|^2,\\
+> (\sigma_{\rm el,\ell}+\sigma_{\rm reac,\ell})/C_\ell
+> &=1-S_\ell-S_\ell^*+|S_\ell|^2+1-|S_\ell|^2\\
+> &=2-(S_\ell+S_\ell^*)=2(1-\operatorname{Re}S_\ell).
+> \end{aligned}
+> $$
+> As a check, a free wave has $S_\ell=1$ and both contributions vanish.
 >
 > **3.** This is the partial-wave total cross section recovered from the forward amplitude's imaginary part.
 >

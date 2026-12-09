@@ -51,7 +51,16 @@ The approximate radii $R=r_0A^{1/3}$ with $r_0\simeq1.2\,\mathrm{fm}$ imply near
 
 ### Work from atomic masses to a separation energy
 
-The one-neutron separation energy compares $M(Z,N-1)+m_n$ with $M(Z,N)$ at fixed $Z$. The electron count is the same for the atomic parents, so the electron rest-mass bookkeeping is particularly simple. A proton separation energy using atomic masses adds a neutral hydrogen mass instead, so the atom on the product side has the same total electron count as the initial atom. Leaving an excited daughter raises the threshold by its excitation energy. A binding energy quoted per particle cannot reveal this feature without differences between neighbouring masses.
+**Definition.** $S_n$ is the energy needed to remove a neutron and leave the products infinitely separated, at rest in their centre-of-momentum frame. Write the nuclear binding energy as $B(Z,N)=[Zm_p+Nm_n-M_{\rm nuc}(Z,N)]c^2$ and subtract the two inventories:
+$$
+\begin{aligned}
+S_n &=B(Z,N)-B(Z,N-1)\\
+&=\big[Zm_p+Nm_n-M_{\rm nuc}(Z,N)\\
+&\qquad{}-Zm_p-(N-1)m_n+M_{\rm nuc}(Z,N-1)\big]c^2\\
+&=\big[M_{\rm nuc}(Z,N-1)+m_n-M_{\rm nuc}(Z,N)\big]c^2 .
+\end{aligned}
+$$
+A positive separation energy means the separated ground-state products have higher rest energy. In neutral atomic masses the electron masses cancel at fixed $Z$, up to small isotope-dependent electronic binding corrections. The electron count is the same for the atomic parents, so the electron rest-mass bookkeeping is particularly simple. A proton separation energy using atomic masses adds a neutral hydrogen mass instead, so the atom on the product side has the same total electron count as the initial atom. Leaving an excited daughter raises the threshold by its excitation energy. A binding energy quoted per particle cannot reveal this feature without differences between neighbouring masses.
 
 > [!example] A marginal binding estimate with rounded inputs · 🔵 Extra beyond
 > Using $M({}^{12}\mathrm C)=12\,\mathrm u$, $M({}^{13}\mathrm C)\simeq13.003355\,\mathrm u$, and $m_n\simeq1.008665\,\mathrm u$, the final minus initial mass for neutron removal from carbon-13 is $0.005310\,\mathrm u$. Multiply by $931.494\,\mathrm{MeV/u}$ to get $S_n\simeq4.946\,\mathrm{MeV}$. An excited carbon-12 daughter would require more. In capture by ground-state carbon-12 the same mass difference appears as released energy, less any recoil.

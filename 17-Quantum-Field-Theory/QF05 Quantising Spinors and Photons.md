@@ -52,12 +52,21 @@ A Weyl spinor has two complex components of one chirality. A massive Dirac field
 
 ### Derive the spin sums from explicit plane waves
 
-> [!derivation] Derivation
+> [!derivation]+ Solve the block equations and sum over spins
 > **1.** In the Dirac basis use $\gamma^0=\operatorname{diag}(I,-I)$ and $\boldsymbol\gamma=\left(\begin{smallmatrix}0&\boldsymbol\sigma\\-\boldsymbol\sigma&0\end{smallmatrix}\right)$.
 >
 > **2.** For a two-component orthonormal spin basis $\xi_s$, let $u_s(\mathbf p)=\sqrt{E+m}\big(\xi_s,\,\boldsymbol\sigma\cdot\mathbf p\,\xi_s/(E+m)\big)^T$.
 >
-> **3.** The lower two components follow from the lower block of $(\slashed p-m)u=0$.
+> **3.** Write $u=(\chi,\eta)^T$ and $P=\boldsymbol\sigma\cdot\mathbf p$. The Dirac equation is a pair of two-component equations,
+> $$
+> \begin{pmatrix}(E-m)I&-P\\ P&-(E+m)I\end{pmatrix}
+> \binom{\chi}{\eta}=0
+> \quad\Longrightarrow\quad
+> P\chi-(E+m)\eta=0
+> \quad\Longrightarrow\quad
+> \eta=\frac{P\chi}{E+m}.
+> $$
+> For a positive-energy massive solution $E+m>0$, so this division is legitimate. Inserting the answer in the upper row gives $(E-m)\chi=P^2\chi/(E+m)$.
 >
 > **4.** The upper block then gives $(E-m)(E+m)=p^2$. In the spin sum use $\sum_s\xi_s\xi_s^\dagger=I$ and $(\boldsymbol\sigma\cdot\mathbf p)^2=p^2I$.
 >

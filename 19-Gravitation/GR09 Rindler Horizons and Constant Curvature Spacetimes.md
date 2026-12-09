@@ -48,10 +48,19 @@ Set $c=1$ and in the Minkowski right wedge write $T=\rho\sinh\eta$, $X=\rho\cosh
 
 ### Derive the near-horizon metric rather than assuming it
 
-> [!derivation] Derivation
+> [!derivation]+ Measure distance before expanding the lapse
 > **1.** For a static nonextremal horizon with $f(r_h)=0$ and $f'(r_h)>0$ on the exterior side, put $\delta=r-r_h$ and approximate $f\simeq f'(r_h)\delta$.
 >
-> **2.** The proper radial distance from the horizon on a static slice is $\rho\simeq2\sqrt{\delta/f'(r_h)}$.
+> **2.** On a static slice $dt=d\Omega=0$, so the radial length element is $ds=dr/\sqrt{f(r)}$. Integrate outward from $r_h$, putting $u=r-r_h$ inside the integral:
+> $$
+> \begin{aligned}
+> \rho(\delta)&=\int_0^\delta\frac{du}{\sqrt{f(r_h+u)}}
+> \simeq \frac{1}{\sqrt{f'(r_h)}}\int_0^\delta u^{-1/2}\,du\\
+> &=2\sqrt{\delta/f'(r_h)},\qquad
+> \delta\simeq \tfrac14 f'(r_h)\rho^2 .
+> \end{aligned}
+> $$
+> A simple zero is crucial. A double zero would instead give a logarithmically divergent distance integral.
 >
 > **3.** Hence $f\simeq[f'(r_h)\rho/2]^2$ and $f^{-1}dr^2=d\rho^2$ to leading order.
 >

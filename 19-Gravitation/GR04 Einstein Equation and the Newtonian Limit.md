@@ -98,10 +98,21 @@ Use $S_g=(c^3/16\pi G)\int d^4x\sqrt{-g}(R-2\Lambda)$. Define the matter variati
 
 ### Work out the surface term in the metric variation
 
-> [!derivation] Derivation
+> [!derivation]+ Separate the bulk and boundary variations
 > **1.** In the chosen curvature convention, the Palatini identity is $\delta R_{\mu\nu}=\nabla_\rho\delta\Gamma^\rho_{\nu\mu}-\nabla_\nu\delta\Gamma^\rho_{\rho\mu}$.
 >
-> **2.** The difference $\delta\Gamma$ is a tensor because the inhomogeneous transformation of each connection cancels in the difference. Contracting the identity with $g^{\mu\nu}$ and using $\nabla g=0$ gives an ordinary covariant divergence.
+> **2.** The difference $\delta\Gamma$ is a tensor because the inhomogeneous transformation of each connection cancels in the difference. Metric compatibility lets the inverse metric move inside each derivative. Relabel the dummy derivative in the second term to put both under $\nabla_\rho$:
+> $$
+> \begin{aligned}
+> g^{\mu\nu}\delta R_{\mu\nu}
+> &=\nabla_\rho(g^{\mu\nu}\delta\Gamma^\rho_{\nu\mu})
+> -\nabla_\nu(g^{\mu\nu}\delta\Gamma^\rho_{\rho\mu})\\
+> &=\nabla_\rho\!\left(g^{\mu\nu}\delta\Gamma^\rho_{\nu\mu}
+> -g^{\mu\rho}\delta\Gamma^\nu_{\nu\mu}\right)
+> \equiv\nabla_\rho V^\rho .
+> \end{aligned}
+> $$
+> The quantity in parentheses is a vector. In coordinates its divergence is $\nabla_\rho V^\rho=(\sqrt{-g})^{-1}\partial_\rho(\sqrt{-g}V^\rho)$, which explains the measure in the next step.
 >
 > **3.** Integrating against $\sqrt{-g}$ converts it into a surface integral.
 >

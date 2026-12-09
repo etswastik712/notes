@@ -47,8 +47,15 @@ At short distance a nonrelativistic one-gluon exchange gives $V_R(r)=\alpha_s(T_
 
 ### Work out singlet colour without choosing red, green or blue axes
 
-> [!derivation] Derivation
-> **1.** For generators in the fundamental normalisation, add $T^0=I/\sqrt{2N}$ to form an orthonormal basis of all $N\times N$ Hermitian matrices under $2\operatorname{tr}(T^AT^B)$. Completeness then gives $\sum_A(T^A)_{ij}(T^A)_{kl}=\delta_{il}\delta_{jk}/2$. Subtract the identity term to get
+> [!derivation]+ Resolve a colour exchange into two index contractions
+> **1.** For generators in the fundamental normalisation, add $T^0=I/\sqrt{2N}$ to form an orthonormal basis of all $N\times N$ Hermitian matrices under $2\operatorname{tr}(T^AT^B)$. For any matrix $M$, expand in that basis. The coefficients follow by multiplying by $T^A$ and taking the trace:
+> $$
+> \begin{aligned}
+> M&=\sum_A c_AT^A,\qquad c_A=2\operatorname{tr}(T^A M),\\
+> M_{ij}&=2\sum_{A,k,l}(T^A)_{ij}(T^A)_{kl}M_{lk}.
+> \end{aligned}
+> $$
+> Choose $M$ with just its $lk$ entry equal to one. Its $ij$ entry is $\delta_{il}\delta_{jk}$, so comparing the two expressions gives $\sum_A(T^A)_{ij}(T^A)_{kl}=\delta_{il}\delta_{jk}/2$. Subtract the identity term to get
 > $$
 > \sum_a(T^a)_{ij}(T^a)_{kl}
 > =\tfrac12(\delta_{il}\delta_{jk}-\delta_{ij}\delta_{kl}/N).

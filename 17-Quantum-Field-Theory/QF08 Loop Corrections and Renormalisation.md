@@ -72,7 +72,17 @@ To derive the gamma factor, insert $1/(k^2+\Delta)^2=\int_0^\infty ds\,s e^{-s(k
 >
 > **1. Combine two propagator denominators.**
 >
-> Let the two propagator denominators be $A=k^2+m^2$ and $B=(k+p)^2+m^2$. Why is an integral over an unphysical number $x$ useful? Differentiate $1/[B+x(A-B)]$ with respect to $x$ and integrate from zero to one. The endpoint difference gives exactly $1/(AB)=\int_0^1dx/[xA+(1-x)B]^2$, including $A=B$ by continuity. Now expand the square in the combined denominator:
+> Let the two propagator denominators be $A=k^2+m^2$ and $B=(k+p)^2+m^2$. Why is an integral over an unphysical number $x$ useful? Let $D(x)=B+x(A-B)$ with positive Euclidean $A,B$. The chain rule and the endpoint values give
+> $$
+> \begin{aligned}
+> \frac{d}{dx}\frac1{D(x)}&=-\frac{A-B}{D(x)^2},\\
+> \int_0^1\frac{dx}{D(x)^2}
+> &=-\frac{1}{A-B}\left[\frac1{D(x)}\right]_0^1
+> =\frac{1/B-1/A}{A-B}
+> =\frac{(A-B)/(AB)}{A-B}=\frac1{AB}.
+> \end{aligned}
+> $$
+> For $A=B$ the integrand is the constant $1/A^2$. The endpoint difference gives exactly $1/(AB)=\int_0^1dx/[xA+(1-x)B]^2$, including $A=B$ by continuity. Now expand the square in the combined denominator:
 > $$
 > xA+(1-x)B=[k+(1-x)p]^2+m^2+x(1-x)p^2 .
 > $$

@@ -61,7 +61,17 @@ An overall sign tracks the chosen phase generator. A real scalar has no such con
 
 ### An on-shell identity becomes an observable balance
 
-“On shell” here means the classical field obeys its Euler–Lagrange equation. The variation formula can be tested on any candidate field before putting it on shell. With $E_a=\partial\mathcal L/\partial\phi_a-\partial_\mu\Pi^\mu_a$, it reads $E_a X_a+\partial_\mu j^\mu=0$. This explains how an equation of motion enters the conservation law. If you add a symmetry-breaking source, the same calculation traces the lost charge to that term.
+“On shell” here means the classical field obeys its Euler–Lagrange equation. The variation formula can be tested on any candidate field before putting it on shell. With $E_a=\partial\mathcal L/\partial\phi_a-\partial_\mu\Pi^\mu_a$, it reads $E_a X_a+\partial_\mu j^\mu=0$. To see which part supplies the divergence, take a fixed-coordinate internal variation $\delta\phi_a=\epsilon X_a$ and write its symmetry variation as $\delta\mathcal L=\epsilon\partial_\mu K^\mu$. The product rule gives
+$$
+\begin{aligned}
+\epsilon^{-1}\delta\mathcal L
+&=\mathcal L_{,\phi_a}X_a+\Pi_a^\mu\partial_\mu X_a\\
+&=(\mathcal L_{,\phi_a}-\partial_\mu\Pi_a^\mu)X_a+\partial_\mu(\Pi_a^\mu X_a),\\
+j^\mu&=\Pi_a^\mu X_a-K^\mu,\qquad
+\partial_\mu j^\mu=-E_aX_a .
+\end{aligned}
+$$
+The first equality uses the chain rule for a density depending on fields and first derivatives. Moving the symmetry divergence to the left defines the current. Only now set $E_a=0$ to obtain local conservation. If you add a symmetry-breaking source, the same calculation traces the lost charge to that term.
 
 > [!derivation] Derivation · Expose a global current with a space-dependent test parameter
 > **1.** Replace the constant by $\epsilon(x)$ for the derivation of a strict internal symmetry.

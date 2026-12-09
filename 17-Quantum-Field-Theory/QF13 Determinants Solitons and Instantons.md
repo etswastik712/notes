@@ -50,7 +50,14 @@ A transfer matrix for the zero-field one-dimensional Ising chain has $T_{ss'}=\e
 
 ### See the transfer matrix working as a calculation
 
-In spin basis $s=\pm1$, each diagonal entry of $T$ is $e^K$ and each off-diagonal entry $e^{-K}$. The symmetric and antisymmetric vectors $(1,\pm1)/\sqrt2$ therefore have eigenvalues $\lambda_\pm=e^K\pm e^{-K}$. For a periodic chain, summing products of adjacent Boltzmann factors gives $Z_N=\operatorname{tr}T^N=\lambda_+^N+\lambda_-^N$. A spin insertion acts as $\operatorname{diag}(1,-1)$ in the original basis and exchanges the transfer eigenvectors. For a separation $r$, $N\gg r$ and positive $K$, the correlation thus tends to $(\lambda_-/\lambda_+)^r$. Entropy of domain walls keeps the one-dimensional short-range model from having a finite-temperature ordered phase. As $K\to\infty$, $\tanh K$ approaches one and the correlation length grows.
+In spin basis $s=\pm1$, each diagonal entry of $T$ is $e^K$ and each off-diagonal entry $e^{-K}$. Define $v_\pm=(1,\pm1)^T/\sqrt2$. Multiply each vector by the transfer matrix, component by component:
+$$
+T v_\pm=\frac1{\sqrt2}
+\begin{pmatrix}e^K&e^{-K}\\ e^{-K}&e^K\end{pmatrix}\binom{1}{\pm1}
+=\frac1{\sqrt2}\binom{e^K\pm e^{-K}}{e^{-K}\pm e^K}
+=(e^K\pm e^{-K})v_\pm .
+$$
+Thus $T^Nv_\pm=\lambda_\pm^Nv_\pm$ with $\lambda_\pm=e^K\pm e^{-K}$. A trace in this basis adds the two diagonal entries. For a periodic chain, summing products of adjacent Boltzmann factors gives $Z_N=\operatorname{tr}T^N=\lambda_+^N+\lambda_-^N$. A spin insertion acts as $\operatorname{diag}(1,-1)$ in the original basis and exchanges the transfer eigenvectors. For a separation $r$, $N\gg r$ and positive $K$, the correlation thus tends to $(\lambda_-/\lambda_+)^r$. Entropy of domain walls keeps the one-dimensional short-range model from having a finite-temperature ordered phase. As $K\to\infty$, $\tanh K$ approaches one and the correlation length grows.
 
 > [!intuition] Follow which eigenvector carries the long-distance signal
 > Each transfer step suppresses a subleading eigenvector relative to the largest one. An insertion can place the system in that subleading sector for part of the journey. The length of that segment is what the correlator remembers.

@@ -45,7 +45,16 @@ Far from thresholds and the $Z$ pole, photon exchange dominates $e^+e^-\to f\bar
 
 ### Separate the plateau estimate from threshold data
 
-Well below the $Z$ and sufficiently far above masses, divide by the measured or calculated muon-pair process at the same $s$. The common photon propagator and incoming electromagnetic coupling cancel in the leading ratio. For each accessible quark count its possible final colours and weight by its squared electric charge. This provides a clean leading test of the colour multiplier, while the first QCD correction is the same inclusive relative correction of order $\alpha_s/\pi$ for massless flavours.
+Well below the $Z$ and sufficiently far above masses, divide by the measured or calculated muon-pair process at the same $s$. The common photon propagator and incoming electromagnetic coupling cancel in the leading ratio. For a quark flavour $f$ the photon amplitude picks up one factor $Q_f$ relative to a unit-charge final lepton. Orthogonal final colours are summed as probabilities. With $\sigma_\mu$ the leading massless muon-pair cross section,
+$$
+\begin{aligned}
+\sigma_{f,c}&=|Q_f|^2\sigma_\mu\quad\text{for one colour }c,\\
+\sigma_{\rm had}^{(0)}&=\sum_{f\ \mathrm{open}}\sum_{c=1}^{N_c}\sigma_{f,c}
+=\sigma_\mu\,N_c\sum_{f\ \mathrm{open}}Q_f^2,\\
+R_0&=\sigma_{\rm had}^{(0)}/\sigma_\mu=N_c\sum_f Q_f^2 .
+\end{aligned}
+$$
+Squaring a sum of colour amplitudes would count interference between distinguishable final states. This provides a clean leading test of the colour multiplier, while the first QCD correction is the same inclusive relative correction of order $\alpha_s/\pi$ for massless flavours.
 
 > [!example] Put the ratios on the same scale · 🔵 Extra beyond
 > With $u,d,s,c,b$ treated as massless, $R_0=3(4+1+1+4+1)/9=11/3$. At illustrative $\alpha_s=0.18$, its leading radiative factor is $1.0573$, giving $R\simeq3.88$. A broad averaged high-energy bin can support this comparison. A bin centred on a narrow quarkonium resonance or close to threshold is a different measurement.

@@ -48,7 +48,18 @@ Use $c=\hbar=1$ in relativistic calculations. Thus energy, mass and momentum sha
 
 ### Convert the scale estimate before plugging numbers in
 
-In ordinary units a plane wave with momentum $p$ has spatial phase $px/\hbar$. Two scattering centres separated by $d$ generally pick up a phase difference $\mathbf q\cdot\mathbf d/\hbar$. If $qd/\hbar\ll1$ all contributions add almost in phase and it is difficult to distinguish their locations. This is the reason for using $\hbar/q$ as the resolution scale rather than the full wavelength $h/q$. Details of the target, kinematics and instrumental acceptance determine how much information is recoverable near that scale.
+In ordinary units a plane wave with momentum $p$ has spatial phase $px/\hbar$. Compare two equal weak scatterers at $\mathbf r$ and $\mathbf r+\mathbf d$. With momentum transfer $\mathbf q=\mathbf p_{\rm in}-\mathbf p_{\rm out}$, the incident and outgoing plane-wave phases at each centre combine as follows:
+$$
+\begin{aligned}
+A_1&=a\,e^{i\mathbf q\cdot\mathbf r/\hbar},&
+A_2&=a\,e^{i\mathbf q\cdot(\mathbf r+\mathbf d)/\hbar},\\
+A_1+A_2&=A_1(1+e^{i\delta}),&
+\delta&=\mathbf q\cdot\mathbf d/\hbar,\\
+|A_1+A_2|^2&=|a|^2(1+e^{i\delta})(1+e^{-i\delta})
+=2|a|^2(1+\cos\delta).
+\end{aligned}
+$$
+For $|\delta|\ll1$, $\cos\delta=1-\delta^2/2+\cdots$. The measured intensity then changes only quadratically with separation. If $qd/\hbar\ll1$ all contributions add almost in phase and it is difficult to distinguish their locations. This is the reason for using $\hbar/q$ as the resolution scale rather than the full wavelength $h/q$. Details of the target, kinematics and instrumental acceptance determine how much information is recoverable near that scale.
 
 > [!example] Convert fm to a characteristic energy · 🔵 Extra beyond
 > A charge distribution with radius $R=4$ fm is beginning to be resolved when $qR/\hbar\sim1$, or $qc\sim197.33/4\simeq49.3$ MeV. For $qc=5$ MeV the dimensionless phase is near $0.10$ across one radius. For $qc=500$ MeV it is about $10$, so substantial cancellation is possible. [[NP04 Scattering Form Factors and Detectors]] turns this phase into a measurable form factor.

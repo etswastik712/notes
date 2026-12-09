@@ -49,7 +49,17 @@ At extremality the two roots merge and surface gravity vanishes in these station
 
 ### Construct finite coordinates that preserve light directions
 
-For Schwarzschild, introduce $r_*=r+2M\ln|r/(2M)-1|$, so the radial metric is $f(-dt^2+dr_*^2)=-f\,du\,dv$ with $u=t-r_*$ and $v=t+r_*$. In the exterior set $U=-e^{-u/(4M)}$ and $V=e^{v/(4M)}$. Since $-UV=e^{r_*/(2M)}=(r/(2M)-1)e^{r/(2M)}$, the resulting metric is
+For Schwarzschild, introduce $r_*=r+2M\ln|r/(2M)-1|$, so the radial metric is $f(-dt^2+dr_*^2)=-f\,du\,dv$ with $u=t-r_*$ and $v=t+r_*$. In the exterior set $U=-e^{-u/(4M)}$ and $V=e^{v/(4M)}$. Differentiate the exponentials, then eliminate their product using $r_*$:
+$$
+\begin{aligned}
+du&=-4M\,dU/U,&dv&=4M\,dV/V,\\
+-UV&=\exp[(v-u)/(4M)]=\exp[r_*/(2M)]
+=(r/2M-1)e^{r/(2M)},\\
+-f\,du\,dv&=\frac{16M^2 f}{UV}\,dU\,dV\\
+&=-16M^2\frac{(r-2M)/r}{(r-2M)/(2M)}e^{-r/(2M)}\,dU\,dV .
+\end{aligned}
+$$
+The factor $r-2M$ cancels before taking the horizon limit. Restoring the angular term gives
 $$
 ds^2=-\frac{32M^3}{r} e^{-r/(2M)}\,dU\,dV+r^2d\Omega^2 .
 $$

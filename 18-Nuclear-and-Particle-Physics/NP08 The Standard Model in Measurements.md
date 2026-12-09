@@ -47,7 +47,16 @@ The gluon, photon, and $W/Z$ interactions play very different roles at low energ
 
 ### Read one generation entry by entry
 
-The doublet $Q_L$ has components with $T_3=\pm1/2$, which give $Q_u=+2/3$ and $Q_d=-1/3$ from the common $Y=1/6$. In the right singlets $T_3=0$ and $Y$ is the electric charge. That keeps photon couplings to both chiralities of the same charged fermion equal. Weak charged generators $T^\pm$ connect doublet components. They do not connect right-handed singlets in the minimal electroweak interaction. The left lepton doublet gives $Q_\nu=0$ and $Q_e=-1$. The neutrino can still interact through $W$ and $Z$ because its weak isospin is nonzero.
+The convention here is $Q=T_3+Y$. A doublet shares one hypercharge $Y$ but its upper and lower components have opposite $T_3$. Substitute the two hypercharges into that same rule:
+$$
+\begin{aligned}
+Q(u_L)&=\tfrac12+\tfrac16=\tfrac46=\tfrac23,&
+Q(d_L)&=-\tfrac12+\tfrac16=-\tfrac26=-\tfrac13,\\
+Q(\nu_L)&=\tfrac12-\tfrac12=0,&
+Q(e_L)&=-\tfrac12-\tfrac12=-1 .
+\end{aligned}
+$$
+In each row the two charges differ by one unit, the charge transported by the charged weak boson. In the right singlets $T_3=0$ and $Y$ is the electric charge. That keeps photon couplings to both chiralities of the same charged fermion equal. Weak charged generators $T^\pm$ connect doublet components. They do not connect right-handed singlets in the minimal electroweak interaction. The left lepton doublet gives $Q_\nu=0$ and $Q_e=-1$. The neutrino can still interact through $W$ and $Z$ because its weak isospin is nonzero.
 
 > [!example] Use the charges to predict an interference difference · 🔵 Extra beyond
 > In $e^+e^-\to\mu^+\mu^-$, photon exchange couples to both left and right muons with the same charge. A $Z$ contribution distinguishes them through $T_3-\sin^2\theta_WQ$. The observable can then depend on angle or beam polarisation. Ignoring the distinction would discard information even if a total cross section looked roughly correct.

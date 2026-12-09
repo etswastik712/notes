@@ -45,10 +45,20 @@ Charged currents couple the left-chiral members of weak doublets. A factor $P_L=
 
 ### Work out the weak propagator's regime
 
-> [!derivation] Derivation
+> [!derivation]+ Match the low-momentum weak interaction
 > **1.** The charged-current leptonic vertex can be written $(g/\sqrt2)\bar\nu_L\gamma^\mu e_L W_\mu^+$ plus the conjugate.
 >
-> **2.** Since $\bar\nu_L\gamma^\mu e_L=\bar\nu\gamma^\mu P_L e$, replacing both $P_L$ by $(1-\gamma^5)/2$ introduces two factors of $1/2$. Together with the two $g/\sqrt2$ factors and the inverse mass square, that gives $g^2/(8m_W^2)$ multiplying two $V-A$ currents.
+> **2.** Since $\bar\nu_L\gamma^\mu e_L=\bar\nu\gamma^\mu P_L e$, replacing both $P_L$ by $(1-\gamma^5)/2$ introduces two factors of $1/2$. For $|q^2|\ll m_W^2$, factor the mass out of the denominator and expand the geometric series. Working with the magnitude of the coefficient in the usual Fermi interaction gives
+> $$
+> \begin{aligned}
+> \frac1{q^2-m_W^2}&=-\frac1{m_W^2}\left(1+\frac{q^2}{m_W^2}+\cdots\right),\\
+> \frac{G_F}{\sqrt2}
+> &=\left(\frac{g}{\sqrt2}\right)^2\frac1{m_W^2}
+> \left(\frac12\right)^2
+> =\frac{g^2}{8m_W^2}.
+> \end{aligned}
+> $$
+> Each half comes from expressing one left-handed current in terms of a $V-A$ current. The next term in the propagator gives the relative size $|q^2|/m_W^2$ of this approximation's first momentum correction.
 >
 > **3.** This makes the normalisation meaningful instead of just comparing the dimensions of $G_F$.
 

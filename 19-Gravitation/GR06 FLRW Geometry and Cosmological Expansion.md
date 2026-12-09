@@ -63,7 +63,25 @@ For constant $w=p/(\rho c^2)$, integration gives $\rho\propto a^{-3(1+w)}$. Pres
 
 ### Connect the curvature equations to expanding rulers
 
-For the flat model in Cartesian comoving coordinates and $c=1$, $g_{ij}=a^2\delta_{ij}$. The nonzero time-dependent connection coefficients are $\Gamma^0_{ij}=a\dot a\delta_{ij}$ and $\Gamma^i_{0j}=H\delta^i_j$ together with the lower-index interchange. Substitution into the curvature formula gives $R_{00}=-3\ddot a/a$ and $R_{ij}=(a\ddot a+2\dot a^2)\delta_{ij}$. Contract to obtain $R=6(\ddot a/a+H^2)$, then $G_{00}=3H^2$. The spatial equation contains $-(2\ddot a/a+H^2)g_{ij}$. In the curved spatial case the intrinsic three-curvature adds the $k/a^2$ contribution to the first equation. This explicit flat calculation shows why the first equation is first order in time and the spatial one involves acceleration.
+For the flat model in Cartesian comoving coordinates and $c=1$, $g_{ij}=a^2\delta_{ij}$. The nonzero time-dependent connection coefficients are $\Gamma^0_{ij}=a\dot a\delta_{ij}$ and $\Gamma^i_{0j}=H\delta^i_j$ together with the lower-index interchange. **Compute both contractions before forming the Einstein tensor.** In $R_{00}$, only the derivative of $\Gamma^i_{i0}=3H$ (summed) and the product of the two time–space connections survive. In $R_{ij}$ the spatial derivatives vanish by homogeneity:
+$$
+\begin{aligned}
+R_{00}&=-\partial_t(3H)-3H^2=-3(\dot H+H^2)=-3\ddot a/a,\\
+R_{ij}&=\left[\partial_t(a\dot a)+(3H)a\dot a-2H a\dot a\right]\delta_{ij}\\
+&=(\dot a^2+a\ddot a+3\dot a^2-2\dot a^2)\delta_{ij}
+=(a\ddot a+2\dot a^2)\delta_{ij}.
+\end{aligned}
+$$
+The factor three counts spatial directions. The last two equal negative product terms in $R_{ij}$ place the time index in opposite connections. Trace with $g^{00}=-1$, $g^{ij}=a^{-2}\delta^{ij}$:
+$$
+\begin{aligned}
+R&=(-1)(-3\ddot a/a)+3a^{-2}(a\ddot a+2\dot a^2)
+=6(\ddot a/a+H^2),\\
+G_{00}&=R_{00}-\tfrac12g_{00}R
+=-3\ddot a/a+3(\ddot a/a+H^2)=3H^2 .
+\end{aligned}
+$$
+The acceleration cancels from this component. The spatial equation contains $-(2\ddot a/a+H^2)g_{ij}$. In the curved spatial case the intrinsic three-curvature adds the $k/a^2$ contribution to the first equation. This explicit flat calculation shows why the first equation is first order in time and the spatial one involves acceleration.
 
 > [!derivation] Derivation · Derive the redshift law for radiation density two ways
 > **1.** Energy conservation gives $\dot\epsilon+3H(\epsilon+p)=0$ with $c=1$.

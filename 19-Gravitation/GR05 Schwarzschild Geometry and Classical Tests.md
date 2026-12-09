@@ -46,7 +46,17 @@ With the ansatz $g_{rr}=(1-2m(r)/r)^{-1}$, the time–time vacuum equation gives
 
 ### Where spherical symmetry simplifies the field equations
 
-Write a static spherical metric with $ds^2=-e^{2\psi(r)}dt^2+dr^2/(1-2m(r)/r)+r^2d\Omega^2$. The coordinate $r$ measures sphere area, so it cannot be redefined arbitrarily without changing that part of the ansatz. The Einstein equations reduce to $m'(r)=4\pi r^2\epsilon$ and $\psi'=(m+4\pi r^3p)/[r(r-2m)]$ for a static spherical perfect-fluid source. Outside the source both $\epsilon$ and $p$ vanish. Thus $m=M$ and $\psi'=M/[r(r-2M)]=\tfrac12 f'/f$. Integration and time normalisation at infinity yield $e^{2\psi}=f$. With $r$ large, $g_{00}\approx-(1-2M/r)$ corresponds to $\Phi=-M/r$ in geometrised units. This recovers the earlier Newtonian check.
+Write a static spherical metric with $ds^2=-e^{2\psi(r)}dt^2+dr^2/(1-2m(r)/r)+r^2d\Omega^2$. The coordinate $r$ measures sphere area, so it cannot be redefined arbitrarily without changing that part of the ansatz. The Einstein equations reduce to $m'(r)=4\pi r^2\epsilon$ and $\psi'=(m+4\pi r^3p)/[r(r-2m)]$ for a static spherical perfect-fluid source. Outside the source both $\epsilon$ and $p$ vanish. Thus $m=M$ and $\psi'=M/[r(r-2M)]=\tfrac12 f'/f$. On the static exterior $f(r)=1-2M/r>0$. Integrate from infinity, where the coordinate clock is chosen to tick at the proper rate:
+$$
+\begin{aligned}
+f'&=2M/r^2,\qquad \frac{f'}{2f}=\frac{M}{r(r-2M)},\\
+\psi(r)-\psi(\infty)&=\frac12\int_\infty^r\frac{f'(s)}{f(s)}\,ds
+=\frac12\ln\frac{f(r)}{f(\infty)},\\
+f(\infty)&=1,\quad\psi(\infty)=0
+\quad\Longrightarrow\quad e^{2\psi(r)}=f(r).
+\end{aligned}
+$$
+The boundary condition fixes the multiplicative freedom in the time coordinate. With $r$ large, $g_{00}\approx-(1-2M/r)$ corresponds to $\Phi=-M/r$ in geometrised units. This recovers the earlier Newtonian check.
 
 > [!intuition] Spherical exterior clocks carry one mass scale
 > Closing a spherical surface farther out encloses the same mass. In GR the mass function is likewise constant in the vacuum exterior. The radial shape of clocks and distances still changes with $r$ even though there is no local material density there.

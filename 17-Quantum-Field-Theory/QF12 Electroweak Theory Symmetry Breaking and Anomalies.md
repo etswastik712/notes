@@ -73,7 +73,16 @@ With a complex scalar potential $V=-\mu^2|\phi|^2+\lambda|\phi|^4$ ($\mu^2,\lamb
 >
 > **4. Count physical polarisations.**
 >
-> Under a local transformation $\pi\to\pi+v\alpha$ and $A_\mu\to A_\mu+\partial_\mu\alpha/g$. Define $B_\mu=A_\mu-\partial_\mu\pi/(gv)$. This combination is invariant and $F(B)=F(A)$ because mixed partials commute. The square becomes $g^2v^2B_\mu B^\mu/2$. For a free massive vector its equation is $\partial_\mu F^{\mu\nu}+g^2v^2B^\nu=0$. Taking a divergence enforces $\partial_\nu B^\nu=0$. In its rest frame this sets $B^0=0$, leaving three independent spatial polarisations. Originally we had two photon polarisations plus two real scalar components. Afterwards there are three vector polarisations and one radial scalar. All four degrees of freedom are accounted for.
+> Under a local transformation $\pi\to\pi+v\alpha$ and $A_\mu\to A_\mu+\partial_\mu\alpha/g$. Define $B_\mu=A_\mu-\partial_\mu\pi/(gv)$. This combination is invariant and $F(B)=F(A)$ because mixed partials commute. The square becomes $g^2v^2B_\mu B^\mu/2$. For a free massive vector its equation is $\partial_\mu F^{\mu\nu}+g^2v^2B^\nu=0$. Take a divergence. Commuting partial derivatives makes their product symmetric, while $F^{\mu\nu}$ is antisymmetric. Relabelling the two dummy indices proves the contraction vanishes:
+> $$
+> \begin{aligned}
+> D&=\partial_\nu\partial_\mu F^{\mu\nu}
+> =\partial_\mu\partial_\nu F^{\nu\mu}=-D\quad\Longrightarrow\quad D=0,\\
+> 0&=D+g^2v^2\partial_\nu B^\nu
+> \quad\Longrightarrow\quad \partial_\nu B^\nu=0\qquad(gv\ne0).
+> \end{aligned}
+> $$
+> This last division is exactly where the vector mass is needed. In its rest frame this sets $B^0=0$, leaving three independent spatial polarisations. Originally we had two photon polarisations plus two real scalar components. Afterwards there are three vector polarisations and one radial scalar. All four degrees of freedom are accounted for.
 
 The anomalous triangle coefficient used later is a quantum loop input. Charge sums test whether its gauge-breaking part cancels. Deriving that coefficient with a regulated chiral fermion measure is outside the scalar symmetry-breaking proof.
 

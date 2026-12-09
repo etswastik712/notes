@@ -117,16 +117,30 @@ The relative vector and axial coupling strengths are physical inputs for the nuc
 
 ### Derive the allowed beta spectrum shape in a simple limit
 
-> [!derivation] Derivation
-> **1.** Ignore recoil and neutrino mass. Energy conservation fixes $E_\nu=E_0-E_e$.
+> [!model] Allowed beta decay and its energy budget
+> Use $c=1$, a massless neutrino and a heavy daughter whose recoil energy can be neglected. Write $E_e$ for the electron's *total* energy and $E_0$ for its largest allowed value. In the allowed approximation the nuclear transition strength is independent of lepton momentum over the spectrum. Integrate over directions and absorb angular factors and couplings in a constant $C$.
 >
-> **2.** At fixed electron energy the neutrino momentum phase-space density contains $p_\nu^2dp_\nu$ and its energy delta turns the radial integral into a factor $p_\nu^2$.
->
-> **3.** The electron measure $p_e^2dp_e=p_eE_e\,dE_e$ gives the other phase-space factor.
->
-> **4.** For an allowed transition environmental wave corrections enter through $F(Z,E_e)$, giving the shape stated above. Spin sums, the weak coupling and the reduced nuclear matrix element set the strength.
->
-> **5.** If recoil or neutrino mass matters near the endpoint, use the complete relation between neutrino momentum and energy.
+> [!derivation]+ Count momentum shells before imposing the energy constraint
+> **1. Write the two radial measures.** In three dimensions $d^3p=p^2dp\,d\Omega$. The count of final states, with the electron Coulomb correction $F$, therefore gives
+> $$
+> d\lambda=C F(Z,E_e)\,p_e^2dp_e\,p_\nu^2dp_\nu\,\delta(E_0-E_e-E_\nu).
+> $$
+> **2. Fix the neutrino energy.** For a massless neutrino $E_\nu=p_\nu$. Put $a=E_0-E_e$. The function $a-p_\nu$ has derivative $-1$, so the absolute Jacobian of its simple zero is one:
+> $$
+> \int_0^\infty p_\nu^2\delta(a-p_\nu)\,dp_\nu
+> =\begin{cases}a^2,&a>0,\\0,&a<0.\end{cases}
+> $$
+> **3. Change the horizontal axis from momentum to electron energy.** Differentiate the mass-shell condition:
+> $$
+> E_e^2=p_e^2+m_e^2
+> \ \Longrightarrow\ 2E_e\,dE_e=2p_e\,dp_e
+> \ \Longrightarrow\ p_e^2dp_e=p_eE_e\,dE_e .
+> $$
+> **4. Combine the two factors.** For $m_e\le E_e\le E_0$,
+> $$
+> \frac{d\lambda}{dE_e}=C\,F(Z,E_e)\,p_eE_e(E_0-E_e)^2 .
+> $$
+> Close to the upper endpoint the neutrino shell shrinks to zero. If neutrino mass matters, $dE_\nu/dp_\nu=p_\nu/E_\nu$ turns the neutrino factor into $p_\nu E_\nu$. Recoil changes the energy constraint itself. The reduced nuclear matrix element and spin sums set the overall normalisation.
 
 > [!intuition] Why a three-body decay gives a continuous spectrum
 > The electron and neutrino can share the available kinetic energy in many ways while the daughter carries recoil. Near the endpoint the neutrino has little available momentum and its phase space shrinks. Two-body alpha decay instead fixes a definite kinetic-energy split for each resolved daughter level.

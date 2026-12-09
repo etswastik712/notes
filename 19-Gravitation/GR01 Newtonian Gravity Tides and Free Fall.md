@@ -163,8 +163,30 @@ The inverse-square force, its superposition and the equality of inertial and pas
 
 ### Derive the point-mass matrix and test its approximation
 
-> [!derivation] Derivation
-> Differentiate $\Phi=-GM/r$. First $\partial_i\Phi=GM x_i/r^3$. Now $\partial_j x_i=\delta_{ij}$ and $\partial_j(r^{-3})=-3x_j/r^5$, so $\partial_i\partial_j\Phi=(GM/r^3)(\delta_{ij}-3n_i n_j)$. Introduce a local axis along $\mathbf n$ and two perpendicular axes. In that basis $\mathcal T=(GM/r^3)\operatorname{diag}(2,-1,-1)$. An arbitrary offset decomposes into radial and transverse pieces, which are independently stretched or compressed to first order.
+> [!derivation]+ Differentiate the force in the direction of the separation
+> **1. Specify the observable.** Release two small test masses at $\mathbf x$ and $\mathbf x+\boldsymbol\xi$. To first order in separation their relative acceleration is $\delta a_i=\mathcal T_{ij}\xi_j$, where $\mathcal T_{ij}=\partial_j a_i=-\partial_j\partial_i\Phi$. Evaluate outside a point mass, where $r>0$.
+>
+> **2. Differentiate the distance.** In Cartesian coordinates $r^2=\sum_k x_k^2$. The chain rule gives
+> $$
+> 2r\,\partial_j r=2x_j,\qquad
+> \partial_j r=\frac{x_j}{r},\qquad
+> \partial_j r^{-n}=-n r^{-n-1}\frac{x_j}{r}.
+> $$
+> **3. Differentiate the potential twice.** Put $\Phi=-GM r^{-1}$ and $n_i=x_i/r$. On the second line differentiate the numerator and denominator separately.
+> $$
+> \begin{aligned}
+> \partial_i\Phi&=(-GM)(-r^{-2})(x_i/r)=GM x_i r^{-3},\\
+> \partial_j\partial_i\Phi&=GM\big[(\partial_j x_i)r^{-3}+x_i(\partial_j r^{-3})\big]\\
+> &=GM\left[\frac{\delta_{ij}}{r^3}-3\frac{x_ix_j}{r^5}\right],\\
+> \mathcal T_{ij}&=\frac{GM}{r^3}(3n_i n_j-\delta_{ij}).
+> \end{aligned}
+> $$
+> **4. Read the stretch along an actual rod.** A radial unit rod has $\mathbf n\cdot\mathbf n=1$. A transverse unit rod $\mathbf e$ has $\mathbf n\cdot\mathbf e=0$. Therefore
+> $$
+> \mathcal T\mathbf n=(GM/r^3)(3\mathbf n-\mathbf n)=2(GM/r^3)\mathbf n,\qquad
+> \mathcal T\mathbf e=(GM/r^3)(0-\mathbf e)=-(GM/r^3)\mathbf e .
+> $$
+> In a radial–transverse basis the diagonal is $(GM/r^3)(2,-1,-1)$. Any short separation decomposes along those directions. The trace check $2-1-1=0$ applies in vacuum.
 
 > [!intuition] A tiny square changes shape before its area tells you much
 > Think of three small rods in mutually perpendicular directions. The radial rod stretches twice as fast, in its initial relative acceleration per length, as either tangential rod contracts. The trace therefore vanishes outside the source. Its zero value encodes the summed change, while the distorted shape exposes individual tidal eigenvalues.

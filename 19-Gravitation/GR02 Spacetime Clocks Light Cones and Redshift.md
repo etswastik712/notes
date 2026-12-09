@@ -55,10 +55,18 @@ If $ds^2<0$ the separation is timelike. A sufficiently slow physical traveller c
 
 ### Build and read a spacetime diagram
 
-> [!derivation] Derivation
+> [!derivation]+ Construct the axes from the boost
 > **1.** Use horizontal $x$ in light-seconds and vertical $t$ in seconds. A light ray has slope $\pm1$ in these units.
 >
-> **2.** The origin and a point $(t,x)$ determine the signed interval $-t^2+x^2$. Hyperbolae of constant negative interval lie in the time cones. Hyperbolae of constant positive interval lie outside. A boost changes the components along a hyperbola while preserving its norm.
+> **2.** The origin and a point $(t,x)$ determine the signed interval $-t^2+x^2$. Hyperbolae of constant negative interval lie in the time cones. Hyperbolae of constant positive interval lie outside. For $c=1$, substitute $t'=\gamma(t-\beta x)$ and $x'=\gamma(x-\beta t)$. Track the mixed term explicitly:
+> $$
+> \begin{aligned}
+> -t'^2+x'^2
+> &=\gamma^2[-t^2+2\beta tx-\beta^2x^2+x^2-2\beta tx+\beta^2t^2]\\
+> &=\gamma^2(1-\beta^2)(-t^2+x^2)=-t^2+x^2 .
+> \end{aligned}
+> $$
+> Thus the coordinates of an event can move along a constant-interval hyperbola under a boost.
 >
 > **3.** For a frame moving at $+\beta$, the new time axis is $x=\beta t$ because $x'=0$ there. Its simultaneity axis is $t=\beta x$ because $t'=0$ there.
 >

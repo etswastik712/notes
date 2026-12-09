@@ -52,14 +52,29 @@ Spin, spatial, flavour and colour factors together give the correct exchange sym
 
 ### Derive an isospin amplitude ratio with ladder operators
 
-Take the pion states as an isospin triplet with $m=+1,0,-1$, and $(p,n)$ as a spin-like doublet in isospin space. The combined highest weight $|I=3/2,I_3=3/2\rangle=|\pi^+p\rangle$. Lower it with $I_-=I_{-,\pi}+I_{-,N}$. Since lowering from $3/2$ gives $\sqrt3$, while the pion and nucleon terms give $\sqrt2$ and $1$ respectively,
-$$
-|3/2,1/2\rangle=\sqrt{2/3}\,|\pi^0p\rangle+\sqrt{1/3}\,|\pi^+n\rangle
-$$
-> [!derivation] Derivation
-> **1.** up to a consistent phase convention.
+> [!definition] Coupled and charge bases
+> Pions form an isospin triplet with $I_\pi=1$ and $m_\pi=1,0,-1$. The proton and neutron form a doublet with $I_N=1/2$ and $m_N=\pm1/2$. The only product with maximal projection $M=3/2$ is $|\pi^+p\rangle=|3/2,3/2\rangle$.
 >
-> **2.** If an isospin-$3/2$ resonance couples only via the strong interaction and phase space is approximately equal, these coefficients predict a ratio of rates $2:1$ into the two charge channels. Physical masses and electromagnetic effects perturb the equal-phase-space estimate.
+> [!derivation]+ Lower the same state in the two bases
+> **1. Lower the total isospin.** In units $\hbar=1$, the ladder coefficient is $\sqrt{(I+M)(I-M+1)}$. Starting at $I=M=3/2$ gives
+> $$
+> I_-|3/2,3/2\rangle=\sqrt{(3)(1)}\,|3/2,1/2\rangle .
+> $$
+> **2. Lower the pion and the nucleon separately.** The product rule for the total generator is $I_-=I_{-,\pi}\otimes1+1\otimes I_{-,N}$. Its two terms have coefficients $\sqrt{(2)(1)}$ and $\sqrt{(1)(1)}$:
+> $$
+> I_-|\pi^+p\rangle=\sqrt2|\pi^0p\rangle+|\pi^+n\rangle .
+> $$
+> **3. Equate the two calculations.** Divide by $\sqrt3$ to normalise the result:
+> $$
+> |3/2,1/2\rangle=\sqrt{2/3}|\pi^0p\rangle+\sqrt{1/3}|\pi^+n\rangle,\qquad
+> 2/3+1/3=1 .
+> $$
+> **4. Translate to a measured rate.** For a pure $I=3/2$ strong decay with common reduced amplitude $A$ and equal phase space,
+> $$
+> \frac{\Gamma(\pi^0p)}{\Gamma(\pi^+n)}
+> =\frac{|A|^2(2/3)}{|A|^2(1/3)}=2 .
+> $$
+> A consistent phase convention can change signs in step 3. The squared ratios survive. Different physical masses or electromagnetic amplitudes can change the measured ratio.
 
 > [!example] Follow charges and flavour through both products · 🔵 Extra beyond
 > Both $\pi^0p$ and $\pi^+n$ carry charge $+1$ and baryon number one. Isospin does more than reject forbidden total charges. The normalised product decomposition fixes relative amplitudes for the allowed charge modes under its symmetry assumptions.

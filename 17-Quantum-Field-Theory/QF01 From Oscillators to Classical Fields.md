@@ -129,16 +129,45 @@ A plane wave $u_j\propto e^{i(kja-\omega t)}$ in the exact discrete equation yie
 
 ### Where the discrete stiffness comes from
 
-A taut segment with horizontal length $a$ and height difference $\Delta u$ has length $\sqrt{a^2+(\Delta u)^2}$. The increase over $a$ is $(\Delta u)^2/(2a)+O((\Delta u)^4/a^3)$. Work against tension is $T$ times this increase, which gives $K=T/a$. This is the stiffness seen by transverse displacements around a taut configuration. As we refine the same physical string, the mass per bead decreases, while the effective stiffness of each shorter segment increases.
+> [!model] Energy stored by one taut segment
+> Take a uniform string of tension $T$ and mass per length $\rho$. The reference bead spacing is $a$, and $\Delta u=u_{j+1}-u_j$. Assume $|\Delta u|/a\ll1$ so the leading change in length suffices.
+>
+> $$
+> \begin{aligned}
+> \ell_j&=\sqrt{a^2+(\Delta u)^2}=a\sqrt{1+(\Delta u/a)^2},\\
+> \ell_j-a&=a\left[\tfrac12(\Delta u/a)^2+O((\Delta u/a)^4)\right],\\
+> U_j&=T(\ell_j-a)\simeq\tfrac12(T/a)(\Delta u)^2 .
+> \end{aligned}
+> $$
+> The second line uses the Taylor expansion of the square root at 1. Comparison with a spring energy $\tfrac12 K(\Delta u)^2$ identifies $K=T/a$. Refining the same string makes the shorter link stiffer while its mass $m_b=\rho a$ decreases.
 
-> [!derivation] Derivation · Differentiate the chain Lagrangian one bead at a time
-> **1.** The terms containing $u_j$ are $-K(u_{j+1}-u_j)^2/2$ and $-K(u_j-u_{j-1})^2/2$.
->
-> **2.** Differentiating gives $+K(u_{j+1}-u_j)-K(u_j-u_{j-1})$. The derivative of the momentum is $m_b\ddot u_j$. Insert $m_b=\rho a$ and $K=T/a$.
->
-> **3.** The result for $\ddot u_j$ contains $(u_{j+1}-2u_j+u_{j-1})/a^2$. In the Taylor series the odd terms cancel and the two second-order contributions add.
->
-> **4.** The next error in the second difference is $a^2u_{xxxx}/12$.
+> [!derivation]+ From the bead equation to the wave equation
+> **1. Vary just one coordinate.** The two adjacent links are the only potential terms containing $u_j$. The two chain-rule signs are opposite because $u_j$ sits at opposite ends of the links.
+> $$
+> \begin{aligned}
+> L&=\sum_j\left[\tfrac12m_b\dot u_j^2-\tfrac12K(u_{j+1}-u_j)^2\right],\\
+> \frac{\partial L}{\partial u_j}
+> &=-K(u_j-u_{j-1})(1)-K(u_{j+1}-u_j)(-1)\\
+> &=K(u_{j+1}-2u_j+u_{j-1}).
+> \end{aligned}
+> $$
+> **2. Balance force and inertia.** Apply the Euler–Lagrange equation to $u_j$. Dividing by $m_b=\rho a$ gives the second factor of $1/a$.
+> $$
+> \frac{d}{dt}\frac{\partial L}{\partial\dot u_j}
+> =m_b\ddot u_j=\frac{\partial L}{\partial u_j}
+> \quad\Longrightarrow\quad
+> \ddot u_j=\frac{T}{\rho}\frac{u_{j+1}-2u_j+u_{j-1}}{a^2}.
+> $$
+> **3. Take the limit at fixed physical wavelength.** At $x=ja$, expand a smooth profile on both sides. Odd powers of $a$ have opposite signs.
+> $$
+> \begin{aligned}
+> u(x\pm a)&=u\pm au_x+\tfrac{a^2}{2}u_{xx}\pm\tfrac{a^3}{6}u_{xxx}+\tfrac{a^4}{24}u_{xxxx}+O(a^5),\\
+> \frac{u(x+a)-2u(x)+u(x-a)}{a^2}
+> &=u_{xx}+\tfrac{a^2}{12}u_{xxxx}+O(a^4),\\
+> a\to0:\qquad u_{tt}&=(T/\rho)u_{xx}.
+> \end{aligned}
+> $$
+> At a rounded crest $u_{xx}<0$, the acceleration points down. A straight tilted string has $u_{xx}=0$ even though each segment is under tension. It is the change of slope across the bead that produces a transverse force.
 
 > [!pitfall] Small slope and long wavelength answer different questions
 > Small slope justifies the geometric energy expansion. Long wavelength justifies replacing neighbouring differences by derivatives. An extremely small amplitude wave can still vary so fast across one spacing that the continuum equation is inaccurate.

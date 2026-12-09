@@ -47,10 +47,21 @@ If a Killing vector $K$ obeys $\nabla_\mu K_\nu+\nabla_\nu K_\mu=0$, its contrac
 
 ### Derive the equation in coordinates and then interpret it
 
-> [!derivation] Derivation
+> [!derivation]+ Derive the affine geodesic equation
 > **1.** Differentiate $g_{\rho\nu}\dot x^\nu$ to obtain $g_{\rho\nu}\ddot x^\nu+(\partial_\mu g_{\rho\nu})\dot x^\mu\dot x^\nu$. Subtract $(\partial_\rho g_{\mu\nu})\dot x^\mu\dot x^\nu/2$.
 >
-> **2.** Because $\dot x^\mu\dot x^\nu$ is symmetric, the first derivative term can be averaged with its $\mu,\nu$ interchange. Raising $\rho$ with the inverse metric gives exactly the Levi-Civita connection. Equivalently, the tangent is parallel transported along itself. Coordinate second derivatives and connection terms change under a chart change together, leaving this statement about the curve intact.
+> **2.** The summed indices $\mu,\nu$ are dummy indices. Swapping them in half of the first derivative term leaves the contraction unchanged:
+> $$
+> \begin{aligned}
+> (\partial_\mu g_{\rho\nu})\dot x^\mu\dot x^\nu
+> &=\tfrac12(\partial_\mu g_{\rho\nu}+\partial_\nu g_{\rho\mu})\dot x^\mu\dot x^\nu,\\
+> 0&=g_{\rho\nu}\ddot x^\nu+
+> \tfrac12(\partial_\mu g_{\rho\nu}+\partial_\nu g_{\rho\mu}-\partial_\rho g_{\mu\nu})\dot x^\mu\dot x^\nu,\\
+> 0&=\ddot x^\lambda+\underbrace{\tfrac12 g^{\lambda\rho}
+> (\partial_\mu g_{\rho\nu}+\partial_\nu g_{\rho\mu}-\partial_\rho g_{\mu\nu})}_{\Gamma^\lambda_{\mu\nu}}\dot x^\mu\dot x^\nu .
+> \end{aligned}
+> $$
+> The last line uses $g^{\lambda\rho}g_{\rho\nu}=\delta^\lambda_\nu$. It identifies the connection coefficient directly from the variational equation. Equivalently, the tangent is parallel transported along itself. Coordinate second derivatives and connection terms change under a chart change together, leaving this statement about the curve intact.
 
 > [!intuition] A curved chart can make constant motion look accelerated
 > Walk in a straight line past a pole while you carry a compass and measure distance from the pole. Near closest approach, both the radial speed and direction change rapidly. An accelerometer still reads zero. What bent was the coordinate description of your constant-velocity path.

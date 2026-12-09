@@ -50,7 +50,15 @@ $$
 F_2(0)=\frac{\alpha}{2\pi}\int_0^1 dx\,
 \frac{2x(1-x)^2}{(1-x)^2+x(\lambda_{\rm IR}/m)^2}.
 $$
-For fixed $x<1$ the factor of $(1-x)^2$ cancels in the regulator-free limit. The integrand is bounded by $2x$ throughout the interval and has pointwise limit $2x$ except at the endpoint, so its integral tends to one. This explains why the finite Pauli contribution persists when the regulator is removed. The Dirac form factor and its momentum dependence must still be treated with vertex, external-leg and real-emission effects for inclusive observables.
+Set $\eta=\lambda_{\rm IR}/m$. For $0\le x<1$ write the integrand as $f_\eta(x)=2x/[1+x\eta^2/(1-x)^2]$.
+- For each fixed interior $x$, $x\eta^2/(1-x)^2\to0$ as $\eta\to0$, hence $f_\eta(x)\to2x$.
+- The denominator is at least one. Thus $0\le f_\eta(x)\le2x$ uniformly in $\eta$. Changing one endpoint has zero effect on the integral.
+- Dominated convergence now licenses moving the limit inside:
+$$
+F_2(0)=\frac{\alpha}{2\pi}\lim_{\eta\to0}\int_0^1 f_\eta(x)\,dx
+=\frac{\alpha}{2\pi}\int_0^1 2x\,dx
+=\frac{\alpha}{2\pi}[x^2]_0^1=\frac{\alpha}{2\pi}.
+$$ This explains why the finite Pauli contribution persists when the regulator is removed. The Dirac form factor and its momentum dependence must still be treated with vertex, external-leg and real-emission effects for inclusive observables.
 
 > [!intuition] Different tensor structures expose different physics
 > Charge normalisation fixes the electrostatic response at zero momentum transfer. A term linear in momentum can survive in a magnetic coupling after extracting its coefficient. Project onto the structure appropriate to the measurement before interpreting a loop result.

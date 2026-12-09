@@ -46,12 +46,22 @@ Relativistic electron scattering requires spin and recoil corrections. For finit
 
 ### Check the map from a beam spot to a differential rate
 
-> [!derivation] Derivation
+> [!derivation]+ Convert an incoming annulus into an outgoing solid angle
 > **1.** For an incident beam with uniform flux density, particles with impact parameter between $b$ and $b+db$ fill an annulus of area $2\pi b\,db$.
 >
 > **2.** When each trajectory scatters to a unique angle, these particles emerge into solid angle $2\pi\sin\theta\,d\theta$.
 >
-> **3.** The differential area divided by that solid angle gives $b|db/d\theta|/\sin\theta$. Insert the Coulomb deflection function; $db/d\theta=-(K/4E)\csc^2(\theta/2)$ and $\sin\theta=2\sin(\theta/2)\cos(\theta/2)$. Cancelling the cosine and combining powers reproduces the fourth power of $\csc(\theta/2)$.
+> **3.** The differential area divided by that solid angle gives $b|db/d\theta|/\sin\theta$. Insert the Coulomb deflection function; $db/d\theta=-(K/4E)\csc^2(\theta/2)$ and $\sin\theta=2\sin(\theta/2)\cos(\theta/2)$. Set $u=\theta/2$, $b=(K/2E)\cot u$ and use the magnitude of $db/d\theta$. A wider incoming annulus scatters into a larger solid angle. Their ratio is
+> $$
+> \begin{aligned}
+> \frac{d\sigma}{d\Omega}
+> &=\frac{2\pi b\,|db|}{2\pi\sin\theta\,d\theta}
+> =\frac{(K/2E)\cot u}{2\sin u\cos u}\frac{K}{4E}\csc^2 u\\
+> &=\frac{K^2}{16E^2}\frac{\cos u}{\sin u}\frac{1}{\sin u\cos u}\frac1{\sin^2 u}
+> =\left(\frac K{4E}\right)^2\csc^4(\theta/2).
+> \end{aligned}
+> $$
+> The absolute value matters because the deflection decreases as $b$ increases.
 
 > [!example] Angular sensitivity before adding finite size · 🔵 Extra beyond
 > Compare equal narrow solid-angle bins about $30^\circ$ and $90^\circ$. In the same ideal Rutherford measurement the ratio is $[\sin 45^\circ/\sin15^\circ]^4\simeq55.7$. Near a forward angle, small acceptance or screening changes have a disproportionate effect on the count.

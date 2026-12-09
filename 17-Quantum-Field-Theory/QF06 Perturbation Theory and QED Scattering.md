@@ -47,7 +47,11 @@ LSZ states that the on-shell amplitude is recovered from the residues of the ext
 
 ### See a Wick contraction on a small example
 
-For a free scalar Gaussian vacuum, the time-ordered product of four fields has six single contractions and three complete pairings. Its vacuum expectation is exactly $D_{12}D_{34}+D_{13}D_{24}+D_{14}D_{23}$ when $\langle\phi\rangle=0$, where $D_{ij}=\langle0|T\phi(x_i)\phi(x_j)|0\rangle$. At first order in $\lambda\phi^4$, the connected correction to a four-point correlator has every external field paired with one at a common integration point $z$. All $4!$ permutations give the same product $D(x_1-z)\cdots D(x_4-z)$, leaving $-i\lambda\int d^4z$ times that product. Fourier transform in the external coordinates. The $z$ integral now gives $(2\pi)^4\delta^4(\sum p_{\rm in}-\sum p_{\rm out})$, while the four external propagators remain explicit. Removing them gives the vertex rule.
+For a free scalar Gaussian vacuum, the time-ordered product of four fields has six single contractions and three complete pairings. Its vacuum expectation is exactly $D_{12}D_{34}+D_{13}D_{24}+D_{14}D_{23}$ when $\langle\phi\rangle=0$, where $D_{ij}=\langle0|T\phi(x_i)\phi(x_j)|0\rangle$. At first order in $\lambda\phi^4$, the connected correction to a four-point correlator has every external field paired with one at a common integration point $z$. For the first external field there are four choices at the vertex, then three, then two, then one. With interaction density $-\lambda\phi^4/4!$, their common coefficient is
+$$
+\frac{-i\lambda}{4!}\;(4\cdot3\cdot2\cdot1)=-i\lambda .
+$$
+The common product of propagators is $D(x_1-z)\cdots D(x_4-z)$, leaving $-i\lambda\int d^4z$ times that product. Fourier transform in the external coordinates. The $z$ integral now gives $(2\pi)^4\delta^4(\sum p_{\rm in}-\sum p_{\rm out})$, while the four external propagators remain explicit. Removing them gives the vertex rule.
 
 > [!derivation] Derivation · Why LSZ removes poles rather than deleting arbitrary graphs
 > **1.** Interacting two-point functions near an isolated stable pole have $D(p)\simeq iZ/(p^2-m_{\rm phys}^2+i0)$. One factor of $\sqrt Z$ connects the chosen field operator to a normalised one-particle state. A fully connected correlator contains an external propagation pole for each scattered particle.

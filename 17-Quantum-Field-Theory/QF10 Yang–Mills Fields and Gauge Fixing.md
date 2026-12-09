@@ -57,7 +57,16 @@ The trace $\mathcal L=-\tfrac12\operatorname{tr}F_{\mu\nu}F^{\mu\nu}=-\tfrac14F^
 
 ### Carry the commutator through an infinitesimal loop
 
-For a constant matrix connection along each segment, small transport lengths $\delta x,\delta y$ give exponentials of $X=ig A_x\delta x$ and $Y=ig A_y\delta y$. One orientation of the completed loop is $e^X e^Y e^{-X}e^{-Y}$. Expand each exponential to second order. Terms linear in $X$ or $Y$ cancel, as do the pure quadratic terms. The mixed terms leave $[X,Y]$. Reversing the loop reverses the sign. For slowly varying components along the loop, evaluating the opposite segments at slightly displaced points supplies derivative differences. The combined correction is proportional to $F_{xy}\delta x\delta y$ with orientation determining its sign.
+For a constant matrix connection along each segment, small transport lengths $\delta x,\delta y$ give exponentials of $X=ig A_x\delta x$ and $Y=ig A_y\delta y$. One orientation of the completed loop is $e^X e^Y e^{-X}e^{-Y}$. **Multiply in the order travelled.** Let $O(3)$ collect products of total degree at least three in the side lengths. In each product keep $XY$ distinct from $YX$:
+$$
+\begin{aligned}
+e^Xe^Y&=1+X+Y+\tfrac12X^2+XY+\tfrac12Y^2+O(3),\\
+e^Xe^Ye^{-X}&=1+Y+XY-YX+\tfrac12Y^2+O(3),\\
+e^Xe^Ye^{-X}e^{-Y}&=1+XY-YX+O(3)\\
+&=1-g^2[A_x,A_y]\delta x\,\delta y+O(3).
+\end{aligned}
+$$
+In the second line, the rightmost $-X$ multiplies the existing $Y$ from the right and produces $-YX$. This is precisely where noncommutativity enters. Reversing the loop reverses the sign. For slowly varying components along the loop, evaluating the opposite segments at slightly displaced points supplies derivative differences. The combined correction is proportional to $F_{xy}\delta x\delta y$ with orientation determining its sign.
 
 > [!intuition] Only the full circuit comes back to a comparable place
 > A basis at the end of an open path changes independently of the initial basis. For a loop the endpoints share the same local basis, so the holonomy changes only by conjugation. Taking a trace eliminates that remaining basis rotation.

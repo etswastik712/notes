@@ -54,7 +54,16 @@ tags: [subject/gravitation, type/chapter, extra/book, extra/beyond, src/book, st
 
 ### Expose the linear terms and the freedom that removes the others
 
-The inverse metric is $\eta^{\mu\nu}-h^{\mu\nu}+O(h^2)$. Insert it into the connection formula and neglect products of small quantities:
+To find the inverse, write $g^{\mu\nu}=\eta^{\mu\nu}+k^{\mu\nu}$ and impose the defining equation. Keep first powers of each perturbation:
+$$
+\begin{aligned}
+\delta^\mu_\nu&=(\eta^{\mu\alpha}+k^{\mu\alpha})(\eta_{\alpha\nu}+h_{\alpha\nu})\\
+&=\delta^\mu_\nu+h^\mu{}_\nu+k^\mu{}_\nu+O(h^2),\\
+k^\mu{}_\nu&=-h^\mu{}_\nu
+\quad\Longrightarrow\quad g^{\mu\nu}=\eta^{\mu\nu}-h^{\mu\nu}+O(h^2).
+\end{aligned}
+$$
+Indices on the perturbation here are raised with the background metric. Insert it into the connection formula and neglect products of small quantities:
 $$
 \Gamma^{(1)\rho}_{\mu\nu}
 =\tfrac12(\partial_\mu h^\rho{}_\nu+\partial_\nu h^\rho{}_\mu-\partial^\rho h_{\mu\nu}).

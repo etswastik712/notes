@@ -56,12 +56,30 @@ The canonical energy density for $J=0$ is $\frac12(\dot\phi^2+|\nabla\phi|^2+m^2
 
 ### Build the invariant one algebraic step at a time
 
-> [!derivation] Derivation
-> **1.** For a boost of speed $\beta$ along $x$, the derivatives in the new coordinates are $\partial_{t'}=\gamma(\partial_t+\beta\partial_x)$ and $\partial_{x'}=\gamma(\partial_x+\beta\partial_t)$ acting on the transformed scalar.
+> [!proposition] Lorentz invariance of the wave operator
+> A twice continuously differentiable scalar satisfies $\Box'\phi'(t',\mathbf x')=\Box\phi(t,\mathbf x)$ at corresponding events. Use $c=1$, signature $(+---)$ and an $x$ boost of speed $\beta$, with $\gamma=(1-\beta^2)^{-1/2}$.
 >
-> **2.** The inverse transformation gives the plus signs. Squaring and subtracting cancels the mixed derivatives and uses $\gamma^2(1-\beta^2)=1$. Transverse derivatives are unchanged.
->
-> **3.** Hence $\Box' \phi'(x')=\Box\phi(x)$ and the mass term already transforms as a scalar. A term with $\partial_t^2$ alone would not survive this check.
+> [!proof]+ Change the differentiation variables before squaring
+> **1. Use the inverse boost.** At fixed $x'$, changing $t'$ changes both original coordinates. Apply the chain rule to $\phi'(t',x')=\phi(t,x)$.
+> $$
+> \begin{aligned}
+> t&=\gamma(t'+\beta x'),&x&=\gamma(x'+\beta t'),\\
+> \partial_{t'}&=\frac{\partial t}{\partial t'}\partial_t+\frac{\partial x}{\partial t'}\partial_x
+> =\gamma(\partial_t+\beta\partial_x),\\
+> \partial_{x'}&=\frac{\partial t}{\partial x'}\partial_t+\frac{\partial x}{\partial x'}\partial_x
+> =\gamma(\beta\partial_t+\partial_x).
+> \end{aligned}
+> $$
+> **2. Apply each derivative twice.** The boost coefficients are constant. Smoothness lets us interchange the mixed derivatives.
+> $$
+> \begin{aligned}
+> \partial_{t'}^2&=\gamma^2(\partial_t^2+2\beta\partial_t\partial_x+\beta^2\partial_x^2),\\
+> \partial_{x'}^2&=\gamma^2(\beta^2\partial_t^2+2\beta\partial_t\partial_x+\partial_x^2),\\
+> \partial_{t'}^2-\partial_{x'}^2&=\gamma^2(1-\beta^2)(\partial_t^2-\partial_x^2)
+> =\partial_t^2-\partial_x^2 .
+> \end{aligned}
+> $$
+> **3. Restore the transverse directions.** The boost leaves $y,z$ unchanged. Subtract $\partial_y^2+\partial_z^2$ on both sides to obtain $\Box'=\Box$. Adding $m^2\phi$ preserves the transformation law because $m$ is a fixed scalar. The uncancelled mixed term in the first line shows what would go wrong if a field equation contained $\partial_t^2$ alone.
 
 > [!derivation] Derivation · Work out dimensions before naming the constants
 > **1.** An inverse coordinate has dimension of energy when $\hbar=c=1$, so $[d^4x]=-4$. Unitless $S/\hbar$ fixes $[\mathcal L]=4$.

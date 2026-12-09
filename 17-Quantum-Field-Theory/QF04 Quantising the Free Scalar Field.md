@@ -57,7 +57,18 @@ Hermiticity pairs creation and annihilation in a real field. Taking $\pi=\partia
 
 ### Start with a box and count the modes before passing to an integral
 
-Take a cubic box of side $L$ with periodic boundaries and volume $V=L^3$. Each component of momentum is $2\pi n_i/L$ because $e^{ip_iL}=1$. A real scalar has the Fourier coefficients of its *classical shape* related by $\tilde\phi_{-\mathbf p}=\tilde\phi_{\mathbf p}^*$. For each pair $\pm\mathbf p$ this leaves a real cosine coordinate and a real sine coordinate. Each has a conjugate velocity. Two real oscillators can equally be described with travelling-mode ladder operators for $+\mathbf p$ and $-\mathbf p$. Those operators are independent. Hermiticity already connects the coefficients of $e^{-ipx}$ and $e^{ipx}$ for each momentum in the field expansion.
+Take a cubic box of side $L$ with periodic boundaries and volume $V=L^3$. **Count one cell in momentum space.** Periodicity of a plane wave fixes one integer per direction. In units $\hbar=1$,
+$$
+\begin{aligned}
+e^{ip_i(x_i+L)}&=e^{ip_ix_i}
+\ \Longrightarrow\ p_iL=2\pi n_i,\qquad \Delta p_i=2\pi/L,\\
+\Delta^3p&=(2\pi/L)^3=(2\pi)^3/V,\\
+\frac1V\sum_{\mathbf p}F(\mathbf p)
+&=\frac1{(2\pi)^3}\sum_{\mathbf p}\Delta^3p\,F(\mathbf p)
+\ \longrightarrow\ \int\frac{d^3p}{(2\pi)^3}F(\mathbf p).
+\end{aligned}
+$$
+The last step is a Riemann sum for a smooth, integrable test function. The factor $V$ counts how many independent momenta fit into a fixed momentum interval. A real scalar has the Fourier coefficients of its *classical shape* related by $\tilde\phi_{-\mathbf p}=\tilde\phi_{\mathbf p}^*$. For each pair $\pm\mathbf p$ this leaves a real cosine coordinate and a real sine coordinate. Each has a conjugate velocity. Two real oscillators can equally be described with travelling-mode ladder operators for $+\mathbf p$ and $-\mathbf p$. Those operators are independent. Hermiticity already connects the coefficients of $e^{-ipx}$ and $e^{ipx}$ for each momentum in the field expansion.
 
 > [!derivation] Derivation · Normalisation controls the delta function
 > **1.** Replace $\int d^3p/(2\pi)^3$ by $V^{-1}\sum_{\mathbf p}$ and use $a^{\rm continuum}_{\mathbf p}\to\sqrt V\,a^{\rm box}_{\mathbf p}$. The field coefficients are $1/\sqrt{2VE_{\mathbf p}}$ and box oscillators obey $[a_{\mathbf p},a^\dagger_{\mathbf q}]=\delta_{\mathbf p\mathbf q}$.
