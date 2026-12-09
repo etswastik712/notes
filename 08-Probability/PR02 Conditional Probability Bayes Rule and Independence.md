@@ -67,7 +67,8 @@ flowchart LR
 When all outcomes are equally likely, work in the **reduced sample space** $F$ and count: $P[E\mid F]=|E\cap F|/|F|$.
 
 > [!example] Cards (class, 13 Aug)
-> The 52 cards are dealt equally to North, South, East and West. North and South together hold 8 spades. What is the probability East has 3 spades? Given the 8 spades, the other 26 cards (West and East) contain exactly 5 spades, and East's 13 cards are a random $13$-subset of those 26: $P=\dfrac{\binom53\binom{21}{10}}{\binom{26}{13}}=0.339$. (Conditioning removed North and South's cards from the sample space.)
+> - The 52 cards are dealt equally to North, South, East and West. North and South together hold 8 spades. What is the probability East has 3 spades?
+> - Given the 8 spades, the other 26 cards (West and East) contain exactly 5 spades, and East's 13 cards are a random $13$-subset of those 26: $P=\dfrac{\binom53\binom{21}{10}}{\binom{26}{13}}=0.339$. (Conditioning removed North and South's cards from the sample space.)
 
 > [!proposition] The multiplication rule for $n$ events ($P[E_i]>0$, 19 Aug)
 > $$P\Big[\bigcap_{i=1}^nE_i\Big]=P[E_1]\,P[E_2\mid E_1]\,P[E_3\mid E_1\cap E_2]\cdots P\Big[E_n\ \Big|\ \bigcap_{i=1}^{n-1}E_i\Big].$$
@@ -76,7 +77,17 @@ When all outcomes are equally likely, work in the **reduced sample space** $F$ a
 > Proof: apply $P[A\cap B]=P[A\mid B]P[B]$ repeatedly with $B=E_1\cap\dots\cap E_{n-1}$.
 
 > [!example] Four piles, one ace each (class, 19 Aug)
-> Deal a shuffled deck into 4 piles of 13. What is the probability each pile has exactly one ace? **By conditioning**: let $E_1$ = "the ace of spades is in some pile" (certain); $E_2$ = "the ace of hearts is in a different pile" ($\tfrac{39}{51}$); $E_3$ = "the ace of diamonds is in a third pile" ($\tfrac{26}{50}$); $E_4$ = "the ace of clubs is in the last pile" ($\tfrac{13}{49}$). Hence $P=1\cdot\tfrac{39}{51}\cdot\tfrac{26}{50}\cdot\tfrac{13}{49}=0.1055$. **By counting**: $\dfrac{4!\,48!/(12!)^4}{52!/(13!)^4}$ gives the same $0.1055$ (a simulation of 20,000 deals gives $0.107$).
+> - Deal a shuffled deck into 4 piles of 13. What is the probability each pile has exactly one ace?
+> - **By conditioning**: let $E_1$ = "the ace of spades is in some pile" (certain); $E_2$ = "the ace of hearts is in a different pile" ($\tfrac{39}{51}$); $E_3$ = "the ace of diamonds is in a third pile" ($\tfrac{26}{50}$); $E_4$ = "the ace of clubs is in the last pile" ($\tfrac{13}{49}$).
+> - Hence
+>
+>   $$
+>   \begin{aligned}
+>   P&=1\cdot\tfrac{39}{51}\cdot\tfrac{26}{50}\cdot\tfrac{13}{49}\\
+>   &=0.1055
+>   \end{aligned}.
+>   $$
+> - **By counting**: $\dfrac{4!\,48!/(12!)^4}{52!/(13!)^4}$ gives the same $0.1055$ (a simulation of 20,000 deals gives $0.107$).
 
 > [!pitfall] $P[E\mid F]$ is not $P[F\mid E]$
 > $P[\text{positive test}\mid\text{ill}]=0.95$ says nothing by itself about $P[\text{ill}\mid\text{positive test}]$; the two differ by the prior (see §2). In the courtroom this confusion is called the **prosecutor's fallacy**.
@@ -100,7 +111,13 @@ More generally, if $E_1,\dots,E_n$ are pairwise disjoint with $\bigcup E_i=\Omeg
 
 > [!example] The disease test (class, 19 Aug)
 > A test detects the disease (D) in 95 % of the ill and gives a false positive for 1 % of the healthy; 0.5 % of the population is ill. Then
-> $$P[D\mid+]=\frac{0.95\times0.005}{0.95\times0.005+0.01\times0.995}=\frac{0.00475}{0.01470}=0.323 .$$
+> $$
+> \begin{aligned}
+> P[D\mid+]&=\frac{0.95\times0.005}{0.95\times0.005+0.01\times0.995}\\
+> &=\frac{0.00475}{0.01470}\\
+> &=0.323 .
+> \end{aligned}
+> $$
 > Only about **one positive in three** is a real case, because the healthy are so numerous that even 1 % false positives (99.5 per 10,000) outnumber the 47.5 true ones. 🔵 The posterior rises quickly with prevalence: for this 95 %/1 % test it is $0.91$ at 10 % prevalence and $0.99$ at 50 %; for the weaker 95 %/5 % test of the next example, $0.68$ and $0.95$ (Fig. PR2.1A).
 
 > [!example] Plane search (class, 19 Aug)
@@ -129,7 +146,23 @@ An urn has $b$ black and $w$ white balls; draw sequentially **without replacemen
 > $$\frac{b(b-1)\cdots(b-\ell+1)\;w(w-1)\cdots(w-k+\ell+1)}{(b+w)(b+w-1)\cdots(b+w-k+1)},$$
 > **the same for every order** of the colours (the denominator counts the balls left at each draw and does not depend on the colours; the numerator multiplies the black and white balls left in the order they are used). This is called **exchangeability**.
 
-For two draws, $P[B_1W_2]=\frac{b}{b+w}\frac{w}{b+w-1}=P[W_1B_2]$. For $b=5$, $w=3$: both equal $\tfrac{5}{8}\cdot\tfrac37=\tfrac{15}{56}=0.268$.
+For two draws,
+
+$$
+\begin{aligned}
+P[B_1W_2]&=\frac{b}{b+w}\frac{w}{b+w-1}\\
+&=P[W_1B_2]
+\end{aligned}.
+$$
+
+For $b=5$, $w=3$: both equal
+
+$$
+\begin{aligned}
+\tfrac{5}{8}\cdot\tfrac37&=\tfrac{15}{56}\\
+&=0.268
+\end{aligned}.
+$$
 
 > [!example] Given $k$ blacks in $n$ draws, is the first black? (21 Aug, problem 1)
 > By exchangeability every position is equally likely to hold the black balls, so $P[B_1\mid B_k]=k/n$. Check with Bayes: with $B$ = first ball black, $B_k$ = exactly $k$ blacks in the $n$ draws,
@@ -137,7 +170,16 @@ For two draws, $P[B_1W_2]=\frac{b}{b+w}\frac{w}{b+w-1}=P[W_1B_2]$. For $b=5$, $w
 > For $b=5$, $w=3$, $n=4$, $k=2$ both routes give $\tfrac12$ (recomputed).
 
 > [!example] A weighted urn (21 Aug, problem 5)
-> 8 red and 4 white balls, 2 drawn without replacement. Equal chance: $\frac8{12}\cdot\frac7{11}=\frac{14}{33}=0.424$. If a red ball has weight $r$, a white ball weight $w$ and the next ball is chosen with probability proportional to its weight: $\dfrac{8r}{8r+4w}\cdot\dfrac{7r}{7r+4w}$; for $r=2$, $w=1$ this is $0.622$; for $r=1$, $w=3$ it is $0.147$.
+> - 8 red and 4 white balls, 2 drawn without replacement.
+> - Equal chance:
+>
+>   $$
+>   \begin{aligned}
+>   \frac8{12}\cdot\frac7{11}&=\frac{14}{33}\\
+>   &=0.424
+>   \end{aligned}.
+>   $$
+> - If a red ball has weight $r$, a white ball weight $w$ and the next ball is chosen with probability proportional to its weight: $\dfrac{8r}{8r+4w}\cdot\dfrac{7r}{7r+4w}$; for $r=2$, $w=1$ this is $0.622$; for $r=1$, $w=3$ it is $0.147$.
 
 ## 4. Independence
 <span class="scope-taught">taught</span> *19 Aug ([[ilovepdf_merged-1.pdf#page=16|p.16]]); sheet 21 Aug, problems 6–8*
@@ -148,7 +190,13 @@ For two draws, $P[B_1W_2]=\frac{b}{b+w}\frac{w}{b+w-1}=P[W_1B_2]$. For $b=5$, $w
 > [!definition] Definitions
 > Events $E,F$ ($P[F]>0$) are **independent** if $P[E\mid F]=P[E]$, equivalently
 > $$P[E\cap F]=P[E]\,P[F].$$
-> Events $E_1,\dots,E_r$ are **(mutually) independent** if for **every** non-empty sub-collection $\{i_1,\dots,i_s\}$, $P\big[\bigcap_jE_{i_j}\big]=\prod_jP[E_{i_j}]$. An infinite family is independent if every finite sub-family is.
+> Events $E_1,\dots,E_r$ are **(mutually) independent** if for **every** non-empty sub-collection $\{i_1,\dots,i_s\}$,
+>
+> $$
+> P\big[\bigcap_jE_{i_j}\big]=\prod_jP[E_{i_j}].
+> $$
+>
+> An infinite family is independent if every finite sub-family is.
 
 - If $E,F$ are independent so are $E,F^c$; $E^c,F$; and $E^c,F^c$ (sheet problem 8). Proof of the first: $P[E\cap F^c]=P[E]-P[E\cap F]=P[E](1-P[F])$.
 - Independence is **not** mutual exclusivity. If $E\cap F=\varnothing$ and both have positive probability then $P[E\cap F]=0\ne P[E]P[F]$: disjoint events are strongly **dependent** (if one occurs the other cannot).
@@ -169,7 +217,13 @@ For fixed $F$ with $P[F]>0$, the function $A\mapsto P[A\mid F]$ satisfies the th
 
 > [!example] "5 before 7" (21 Aug, problem 11)
 > Two fair dice are rolled repeatedly; the outcome is the sum. $P[5]=\tfrac4{36}$, $P[7]=\tfrac6{36}$. Let $E_n$ be "no 5 or 7 in the first $n-1$ trials and a 5 at trial $n$". By independence of trials, $P[E_n]=(1-\tfrac{10}{36})^{n-1}\tfrac4{36}$. The $E_n$ are disjoint and their union is "a 5 appears before a 7", so by the third axiom
-> $$P=\sum_{n\ge1}\Big(\frac{26}{36}\Big)^{n-1}\frac{4}{36}=\frac{4/36}{10/36}=\frac25 .$$
+> $$
+> \begin{aligned}
+> P&=\sum_{n\ge1}\Big(\frac{26}{36}\Big)^{n-1}\frac{4}{36}\\
+> &=\frac{4/36}{10/36}\\
+> &=\frac25 .
+> \end{aligned}
+> $$
 > This says: ignore every trial that is neither, and condition on the first trial that is: $P[5\mid5\text{ or }7]=\tfrac4{4+6}$.
 
 > [!example] Gambler's ruin (21 Aug, problem 9; 🟡 not formally in the syllabus)
@@ -178,7 +232,8 @@ For fixed $F$ with $P[F]>0$, the function $A\mapsto P[A\mid F]$ satisfies the th
 > Numbers ($i=3$, $n=10$): $p=\tfrac12$: bankrupt $0.70$, success $0.30$; $p=0.6$: bankrupt $0.284$; $p=0.4$: bankrupt $0.958$ (all recomputed).
 
 > [!extra-beyond]- 🔵 Extra (beyond): solving the recursion
-> Put $d_i=p_i-p_{i-1}$. Then $d_{i+1}=\rho d_i$, so $d_i=\rho^{i-1}d_1$ and $p_i=1+d_1(1+\rho+\dots+\rho^{i-1})$. The condition $p_n=0$ fixes $d_1=-(1-\rho)/(1-\rho^n)$ for $\rho\ne1$; for $\rho=1$, $d_i=d_1=-1/n$, which gives $p_i=1-i/n$.
+> - Put $d_i=p_i-p_{i-1}$. Then $d_{i+1}=\rho d_i$, so $d_i=\rho^{i-1}d_1$ and $p_i=1+d_1(1+\rho+\dots+\rho^{i-1})$.
+> - The condition $p_n=0$ fixes $d_1=-(1-\rho)/(1-\rho^n)$ for $\rho\ne1$; for $\rho=1$, $d_i=d_1=-1/n$, which gives $p_i=1-i/n$.
 
 ## 6. The Monty Hall problem and conditional independence
 <span class="scope-taught">taught</span> (Monty Hall: solved in class, 14 Aug sheet problem 4; named again on 19 Aug) · <span class="scope-extra-book">extra · book</span> (conditional independence)
@@ -191,7 +246,9 @@ $$P[C_2\mid H_3]=\frac{1\cdot\frac13}{\frac12\cdot\frac13+1\cdot\frac13+0}=\frac
 **Switching wins with probability $2/3$** (simulated: $0.666$ over 100,000 plays). The point is that the host's action is **not independent of the prize**; with 100 doors and 98 opened, switching wins with probability $0.99$.
 
 > [!extra-book]- 🟡 Extra (book): conditional independence
-> $E$ and $F$ are **conditionally independent given $G$** if $P[E\cap F\mid G]=P[E\mid G]P[F\mid G]$. This neither implies nor is implied by ordinary independence: two coin tosses are independent given the coin's bias, but not independent unconditionally if the bias is unknown (the first toss tells you about the coin). Marble problem (21 Aug, problem 10): one marble, blue or green with equal probability, a green one is added and one is drawn at random, found green: $P[\text{other is green}]=\tfrac23$, not $\tfrac12$, because the draw favours the bag with two greens.
+> - $E$ and $F$ are **conditionally independent given $G$** if $P[E\cap F\mid G]=P[E\mid G]P[F\mid G]$.
+> - This neither implies nor is implied by ordinary independence: two coin tosses are independent given the coin's bias, but not independent unconditionally if the bias is unknown (the first toss tells you about the coin).
+> - Marble problem (21 Aug, problem 10): one marble, blue or green with equal probability, a green one is added and one is drawn at random, found green: $P[\text{other is green}]=\tfrac23$, not $\tfrac12$, because the draw favours the bag with two greens.
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: Bayes' rule as a picture: why a positive test is often a false alarm

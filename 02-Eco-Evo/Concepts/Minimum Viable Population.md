@@ -22,7 +22,8 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > How many animals are enough? Enough that, accounting for bad luck, the population has an acceptable chance of lasting for a stated time.
 
 ## From extinction times to a number
-MVP is relative to a *risk level* and a *time horizon*. Shaffer's (1981) convention: 99 % chance of persistence for 1,000 years; other studies use 95 % over 100 years. A population-viability analysis combines the three stochasticities, the Allee threshold and the effect of age or stage structure ([[Sensitivity and Elasticity of Growth Rate]]), then reads the smallest $N$ that meets the target.
+- MVP is relative to a *risk level* and a *time horizon*. Shaffer's (1981) convention: 99 % chance of persistence for 1,000 years; other studies use 95 % over 100 years.
+- A population-viability analysis combines the three stochasticities, the Allee threshold and the effect of age or stage structure ([[Sensitivity and Elasticity of Growth Rate]]), then reads the smallest $N$ that meets the target.
 
 > [!example] MVP for a toy population
 > The birth-death model with $b/d=1.2$ has mean extinction times $T=17,\ 72,\ 294,\ 1{,}299,\ 6{,}193$ for $K=10,\ 20,\ 30,\ 40,\ 50$. Taking one time unit as one year, the persistence probability over $t$ years is about $e^{-t/T}$: for a **1,000-year** horizon this is $e^{-1000/1299}=0.46$ at $K=40$ and $e^{-1000/6193}=0.85$ at $K=50$; reaching 99 % ($t/T\le0.01$) needs $T\ge100{,}000$, i.e. $K\approx65$ to 70 in this model. The MVP is far above the "average survival" size and depends strongly on assumed rates.

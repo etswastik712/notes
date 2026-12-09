@@ -64,12 +64,18 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/suha
 *8 Oct, p5: the single-cell picture. W/E mark the zonal winds this circulation would produce on a rotating Earth (we test this in §4).*
 
 > [!intuition] The room-heater picture
-> A radiator in a cold room: warm air rises along the heater, spreads out under the ceiling, sinks at the far cold wall and creeps back along the floor. The tropics are the radiator, the poles the cold wall, the tropopause the ceiling. If the Earth did not rotate, this is exactly what we would see: **one cell in each hemisphere, thermally direct** (warm air rises, cold air sinks).
+> - A radiator in a cold room: warm air rises along the heater, spreads out under the ceiling, sinks at the far cold wall and creeps back along the floor.
+> - The tropics are the radiator, the poles the cold wall, the tropopause the ceiling.
+> - If the Earth did not rotate, this is exactly what we would see: **one cell in each hemisphere, thermally direct** (warm air rises, cold air sinks).
 
 **Does energetics allow it?** The slide answers yes ([[8th Oct.pdf#page=14|p13–14]]): "because tropical regions are much warmer than polar regions, the **thickness** of the air column between any two pressure levels is greater in the tropics. This creates a height gradient on constant-pressure surfaces that can drive an upper-level meridional circulation from the equator toward the poles."
 
 > [!derivation]- Derivation · Why warm columns are thick (hypsometric equation)
-> **1.** Hydrostatic balance $\mathrm dp=-\rho g\,\mathrm dz$ and the ideal gas law $p=\rho R_dT$ ([[Ideal Gas Law]]) give $\mathrm dz=-\dfrac{R_dT}{g}\,\dfrac{\mathrm dp}{p}$.
+> **1.** Hydrostatic balance $\mathrm dp=-\rho g\,\mathrm dz$ and the ideal gas law $p=\rho R_dT$ ([[Ideal Gas Law]]) give
+>
+> $$
+> \mathrm dz=-\dfrac{R_dT}{g}\,\dfrac{\mathrm dp}{p}.
+> $$
 >
 > **2.** Integrating between two pressure levels,
 > $$z_2-z_1=\frac{R_d\bar T}{g}\ln\frac{p_1}{p_2},$$
@@ -78,24 +84,33 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/suha
 > **3.** The same pressure drop needs a *taller* layer when the air is warmer, because warm air is less dense.
 
 > [!intuition] Stacks of pancakes
-> A pressure level is a particular weight of air above you. A stack with a fixed weight is **taller if the pancakes are fluffy (warm) and shorter if they are dense (cold)**. At the same ground pressure, the 500 hPa surface therefore sits higher over the tropics than over the poles: the upper-level pressure surfaces slope *down toward the pole*, and air starts to slide downhill, i.e. poleward.
+> - A pressure level is a particular weight of air above you. A stack with a fixed weight is **taller if the pancakes are fluffy (warm) and shorter if they are dense (cold)**.
+> - At the same ground pressure, the 500 hPa surface therefore sits higher over the tropics than over the poles: the upper-level pressure surfaces slope *down toward the pole*, and air starts to slide downhill, i.e. poleward.
 
 > [!extra-beyond]- 🔵 Extra (beyond): the numbers
-> For the 1000–500 hPa layer, $T=300$ K gives $z_2-z_1=6.09$ km and $T=250$ K gives 5.07 km: **about 1 km higher** over the tropics. Spread over an equator-to-pole distance of $10^4$ km, and ignoring rotation, the poleward pressure-gradient force on a unit mass aloft is $g\,\Delta z/\Delta y\approx10^{-3}$ m s⁻². An unbalanced force of that size would accelerate air to 10 m s⁻¹ in about three hours, so the response is fast: the real question is what *balances* the force, which is the subject of [[CL12 Rotating Frames and the Coriolis Force|the next two chapters]].
+> - For the 1000–500 hPa layer, $T=300$ K gives $z_2-z_1=6.09$ km and $T=250$ K gives 5.07 km: **about 1 km higher** over the tropics.
+> - Spread over an equator-to-pole distance of $10^4$ km, and ignoring rotation, the poleward pressure-gradient force on a unit mass aloft is $g\,\Delta z/\Delta y\approx10^{-3}$ m s⁻².
+> - An unbalanced force of that size would accelerate air to 10 m s⁻¹ in about three hours, so the response is fast: the real question is what *balances* the force, which is the subject of [[CL12 Rotating Frames and the Coriolis Force|the next two chapters]].
 
-So energetics *allows* a single cell. The slide then asks "how do we verify the hypothesis?" ([[8th Oct.pdf#page=6|p6]]) and, on 14 Oct, adds the test: *does the hypothesised motion follow the principle of angular-momentum conservation?* ([[14th Oct.pdf#page=1|14 Oct, p1]]). The plan of this chapter: first describe what the atmosphere actually does (§2–3), then run the angular-momentum test (§4).
+- So energetics *allows* a single cell.
+- The slide then asks "how do we verify the hypothesis?" ([[8th Oct.pdf#page=6|p6]]) and, on 14 Oct, adds the test: *does the hypothesised motion follow the principle of angular-momentum conservation?* ([[14th Oct.pdf#page=1|14 Oct, p1]]).
+- The plan of this chapter: first describe what the atmosphere actually does (§2–3), then run the angular-momentum test (§4).
 
 ## 2. Measuring a circulation: the mass stream function
 <span class="scope-taught">taught</span> *Suhas 7 Oct p20, 8 Oct p7–8; handwritten notes p.3 (χ and its winds)*
 
-Averaged around a latitude circle, the 3-D wind becomes a 2-D flow in the latitude–height plane: $([v],[\omega])$, with $\omega=\mathrm Dp/\mathrm Dt$ the vertical velocity in pressure coordinates. Two numbers per point is awkward. The **mass stream function** packs both into one scalar ([[8th Oct.pdf#page=8|8 Oct, p8]]):
+- Averaged around a latitude circle, the 3-D wind becomes a 2-D flow in the latitude–height plane: $([v],[\omega])$, with $\omega=\mathrm Dp/\mathrm Dt$ the vertical velocity in pressure coordinates.
+- Two numbers per point is awkward. The **mass stream function** packs both into one scalar ([[8th Oct.pdf#page=8|8 Oct, p8]]):
 
 $$\boxed{\psi(\varphi,p)=\frac{2\pi a\cos\varphi}{g}\int_0^{p}[v]\,\mathrm dp'}\qquad[\mathrm{kg\,s^{-1}}]\tag{CL11.1}$$
 
-$a$ is the Earth's radius, $g$ gravity, $[v]$ the zonal-mean northward wind. The slide says it "captures the **northward mass flux above a particular pressure $p$**" ([[8th Oct.pdf#page=7|p7]]). See [[Mass Stream Function]].
+- $a$ is the Earth's radius, $g$ gravity, $[v]$ the zonal-mean northward wind. The slide says it "captures the **northward mass flux above a particular pressure $p$**" ([[8th Oct.pdf#page=7|p7]]).
+- See [[Mass Stream Function]].
 
 > [!intuition] A contour map of the flow
-> $\psi$ works like the **contour lines on a map of a hill**, except that air moves *along* the contours instead of up them. Where contours bunch together, the flow is fast (like a river narrowing); a closed set of contours is a circulation cell; the number on a contour is how much mass is carried **between that contour and the top (equivalently the ground)**. The *difference* between two contours is the mass flux in the channel between them.
+> - $\psi$ works like the **contour lines on a map of a hill**, except that air moves *along* the contours instead of up them.
+> - Where contours bunch together, the flow is fast (like a river narrowing); a closed set of contours is a circulation cell; the number on a contour is how much mass is carried **between that contour and the top (equivalently the ground)**.
+> - The *difference* between two contours is the mass flux in the channel between them.
 
 **Building $\psi$ by hand.** Take one latitude, 15° N, and an idealised profile of $[v]$: poleward aloft, equatorward below, and **no net mass flux** (otherwise the latitude circle would pile up air). Then (CL11.1) is just a running total from the top down.
 
@@ -104,13 +119,24 @@ $a$ is the Earth's radius, $g$ gravity, $[v]$ the zonal-mean northward wind. The
 
 > [!example] Worked example: mass flux of the upper branch
 > At 15° N, $2\pi a\cos\varphi/g=2\pi(6.371\times10^6)\cos15^\circ/9.81=3.94\times10^{6}$ s² (units: metres divided by m s⁻², i.e. s²). Multiplying by a wind (m s⁻¹) and a pressure depth (Pa = kg m⁻¹ s⁻²) gives kg s⁻¹, a mass flux, as it should. A poleward wind of 2 m s⁻¹ through 200 hPa ($=2\times10^4$ Pa) carries
-> $$\psi=3.94\times10^6\times2\times2\times10^4=1.58\times10^{11}\ \mathrm{kg\,s^{-1}}=158\times10^9\ \mathrm{kg\,s^{-1}}.$$
-> The same mass must come back equatorward below. If the return flow occupies the lowest 100 hPa it needs 4 m s⁻¹; spread over 700 hPa it needs only **0.6 m s⁻¹**. That is why the return flow is "weaker" but thick (§3.3). For comparison the Hadley cells in Marshall & Plumb's Fig. 5.21 peak at order $10^2\times10^9$ kg s⁻¹ (colour bar to ±200).
+> $$
+> \begin{aligned}
+> \psi&=3.94\times10^6\times2\times2\times10^4\\
+> &=1.58\times10^{11}\ \mathrm{kg\,s^{-1}}\\
+> &=158\times10^9\ \mathrm{kg\,s^{-1}}.
+> \end{aligned}
+> $$
+> - The same mass must come back equatorward below. If the return flow occupies the lowest 100 hPa it needs 4 m s⁻¹; spread over 700 hPa it needs only **0.6 m s⁻¹**.
+> - That is why the return flow is "weaker" but thick (§3.3). For comparison the Hadley cells in Marshall & Plumb's Fig. 5.21 peak at order $10^2\times10^9$ kg s⁻¹ (colour bar to ±200).
 
 **Sign convention.** Positive $\psi$ = northward flux above, southward below = a **clockwise** loop when latitude increases to the right. So the Northern-Hemisphere Hadley cell has $\psi>0$, the Southern one $\psi<0$ (Marshall & Plumb: "flow circulates around positive (negative) centres in a clockwise (anticlockwise) sense").
 
 > [!extra-beyond]- 🔵 Extra (beyond): why this works (continuity)
-> Zonal-mean mass continuity in pressure coordinates is $\dfrac{1}{a\cos\varphi}\dfrac{\partial([v]\cos\varphi)}{\partial\varphi}+\dfrac{\partial[\omega]}{\partial p}=0$. Because of it, defining $[v]=\dfrac{g}{2\pi a\cos\varphi}\dfrac{\partial\psi}{\partial p}$ and $[\omega]=-\dfrac{g}{2\pi a^2\cos\varphi}\dfrac{\partial\psi}{\partial\varphi}$ satisfies continuity identically (the mixed second derivatives cancel). Then $\mathrm D\psi/\mathrm Dt=[v]\partial_\varphi\psi/a+[\omega]\partial_p\psi=0$: **a parcel keeps its value of $\psi$**, i.e. it moves along a contour. Ascent ($[\omega]<0$) sits where $\psi$ increases poleward; descent where it decreases poleward. Marshall & Plumb's $\chi$ is the height-coordinate version, $v=-(\rho a\cos\varphi)^{-1}\partial\chi/\partial z$, $w=(\rho a^2\cos\varphi)^{-1}\partial\chi/\partial\varphi$, plotted in units of $10^9$ kg s⁻¹ (Sverdrups, §11.5.2).
+> - Zonal-mean mass continuity in pressure coordinates is $\dfrac{1}{a\cos\varphi}\dfrac{\partial([v]\cos\varphi)}{\partial\varphi}+\dfrac{\partial[\omega]}{\partial p}=0$.
+> - Because of it, defining $[v]=\dfrac{g}{2\pi a\cos\varphi}\dfrac{\partial\psi}{\partial p}$ and $[\omega]=-\dfrac{g}{2\pi a^2\cos\varphi}\dfrac{\partial\psi}{\partial\varphi}$ satisfies continuity identically (the mixed second derivatives cancel).
+> - Then $\mathrm D\psi/\mathrm Dt=[v]\partial_\varphi\psi/a+[\omega]\partial_p\psi=0$: **a parcel keeps its value of $\psi$**, i.e. it moves along a contour.
+> - Ascent ($[\omega]<0$) sits where $\psi$ increases poleward; descent where it decreases poleward.
+> - Marshall & Plumb's $\chi$ is the height-coordinate version, $v=-(\rho a\cos\varphi)^{-1}\partial\chi/\partial z$, $w=(\rho a^2\cos\varphi)^{-1}\partial\chi/\partial\varphi$, plotted in units of $10^9$ kg s⁻¹ (Sverdrups, §11.5.2).
 
 > [!pitfall] Common slips
 > - $\psi$ is a **mass flux** (kg s⁻¹), not a velocity and not a mass.
@@ -138,7 +164,9 @@ See [[Hadley Cell]] and [[Ferrel Cell and Polar Cell]]. "Thermally direct" means
 *Figure CL11.2. A **schematic** three-cell structure built from a simple analytic $\psi$ (relative strengths only, not a fit to data; script `fig_cl11_three_cells.py`). Streamlines follow from $\psi$ via the formulas of §2. Blue = clockwise, red = anticlockwise. Compare 8 Oct p9 and Marshall & Plumb Fig. 5.21.*
 
 > [!intuition] Engines and refrigerators
-> A **direct** cell is a heat engine: it turns the heat contrast into the kinetic energy of the wind (like a convection cell in a pot). An **indirect** cell has the opposite sign: it moves air against the buoyancy, like a refrigerator, and needs a motor. The motor is the **mid-latitude eddies** (§7). So the Ferrel cell is not "driven by the tropics' heat" the way the Hadley cell is.
+> - A **direct** cell is a heat engine: it turns the heat contrast into the kinetic energy of the wind (like a convection cell in a pot).
+> - An **indirect** cell has the opposite sign: it moves air against the buoyancy, like a refrigerator, and needs a motor.
+> - The motor is the **mid-latitude eddies** (§7). So the Ferrel cell is not "driven by the tropics' heat" the way the Hadley cell is.
 
 ### 3.2 It follows the Sun
 In **DJF** air rises just *south* of the equator and sinks at ~30° N; in **JJA** it rises just north and sinks at ~30° S. The ascent is on the **summer side**, where the warm surface triggers convection; the descent is strong on the winter side. The annual mean therefore shows two weaker, roughly symmetric cells, with ascent a little north of the equator (caption of M&P Fig. 5.21).
@@ -150,7 +178,9 @@ In **DJF** air rises just *south* of the equator and sinks at ~30° N; in **JJA*
 > The ascent follows the **summer hemisphere**; at the equator only in the annual mean (roughly) and at the equinoxes.
 
 ### 3.3 Winds that go with it
-Zonal-mean meridional winds are weak, $<1$ m s⁻¹, **except in the tropics**: in the upper troposphere (≈200 hPa, 20° N–20° S) they blow toward the winter hemisphere at up to ~3 m s⁻¹; the **return flow** in the lower troposphere is weaker and directed mostly toward the summer hemisphere (handwritten notes p.2; M&P p.77). Weaker because it is spread over a deeper layer (worked example in §2). Vertical motion is much smaller than horizontal ($w\ll u,v$, a consequence of the thinness of the atmosphere), so it is *inferred* rather than measured, which is exactly why $\psi$ is computed from $[v]$.
+- Zonal-mean meridional winds are weak, $<1$ m s⁻¹, **except in the tropics**: in the upper troposphere (≈200 hPa, 20° N–20° S) they blow toward the winter hemisphere at up to ~3 m s⁻¹; the **return flow** in the lower troposphere is weaker and directed mostly toward the summer hemisphere (handwritten notes p.2; M&P p.77).
+- Weaker because it is spread over a deeper layer (worked example in §2).
+- Vertical motion is much smaller than horizontal ($w\ll u,v$, a consequence of the thinness of the atmosphere), so it is *inferred* rather than measured, which is exactly why $\psi$ is computed from $[v]$.
 
 > [!extra-book]+ 🟡 Extra (book): magnitudes and units
 > In M&P Fig. 5.21 the overturning is drawn in units of $10^9$ kg s⁻¹ (Sverdrups); the solstice Hadley cells reach about 100–200 on that scale. The first part of the excerpt (p.74) describes Hadley's picture of *rings* of air that sink and "expand outward" at low levels, producing the near-equatorial easterlies: "as attractive as this simple circulation may seem, ... it is not in accord with observations."
@@ -162,13 +192,16 @@ Mean **ascent** coincides with the wet tropics (cold cloud tops in the outgoing 
 *14 Oct, p2. The ITCZ is introduced on p3 as the signature of "tropics defined by the dynamics of air".*
 
 > [!intuition] Why sinking air is dry (the bicycle pump)
-> Pump a bicycle tyre and the pump heats up: compressing air warms it. Sinking air is compressed by the increasing pressure, so it **warms** and its relative humidity **drops**; any cloud evaporates. In addition, the air aloft has already lost most of its water as rain in the ITCZ. Together: warm, dry, clear.
+> - Pump a bicycle tyre and the pump heats up: compressing air warms it. Sinking air is compressed by the increasing pressure, so it **warms** and its relative humidity **drops**; any cloud evaporates.
+> - In addition, the air aloft has already lost most of its water as rain in the ITCZ. Together: warm, dry, clear.
 
 > [!extra-beyond]- 🔵 Extra (beyond): a number
 > Dry-adiabatic compression (Poisson's law, $T\propto p^{0.286}$): air at 255 K and 500 hPa sinking to 900 hPa arrives at $255\times(900/500)^{0.286}=302$ K (29 °C). Radiative cooling on the way down lowers this, but the sign and size of the warming explain why the descent zones are hot and dry.
 
 > [!pitfall] Not every desert belongs to the Hadley cell
-> The map also shows the Takla Makan and Gobi, which lie far from the ocean behind mountains. Hartmann (§6.5.2, [[Large-scale_patterns_Hartmann.pdf#page=5|pp.184–186]]) lists several causes of aridity: subtropical **subsidence**, **rain shadows** (Patagonia, the Great Basin), and **distance from moisture** (inland Asia), plus cold-coastal-current deserts (Atacama, Namib). The poleward cells give the *polar* deserts (cold, dry descent). 🟡 *extra · book*.
+> - The map also shows the Takla Makan and Gobi, which lie far from the ocean behind mountains.
+> - Hartmann (§6.5.2, [[Large-scale_patterns_Hartmann.pdf#page=5|pp.184–186]]) lists several causes of aridity: subtropical **subsidence**, **rain shadows** (Patagonia, the Great Basin), and **distance from moisture** (inland Asia), plus cold-coastal-current deserts (Atacama, Namib).
+> - The poleward cells give the *polar* deserts (cold, dry descent). 🟡 *extra · book*.
 
 ### 3.5 The ITCZ
 <span class="scope-taught">taught</span> *Suhas 14 Oct p3*
@@ -191,15 +224,28 @@ $$\boxed{A=\Omega a^2\cos^2\varphi+u\,a\cos\varphi}\tag{CL11.2}$$
 > [!derivation]- Derivation
 > **1.** $A=L_z/m=(\mathbf r\times\mathbf v)_z$. A parcel at distance $r=a\cos\varphi$ from the axis, seen from the **inertial** frame, moves eastward at the sum of the ground's speed $\Omega r$ and its own wind $u$: $v_{\rm in}=\Omega r+u$.
 >
-> **2.** The lever arm is $r$, so $A=r(\Omega r+u)=\Omega a^2\cos^2\varphi+ua\cos\varphi$. The first term is the angular momentum the parcel carries just by being on the rotating Earth; the second is due to the wind. (The slides first write $A=\Omega a^2+ua$ with $a$ the perpendicular distance from the axis, then substitute $a\to R\cos\varphi$.) Called "absolute" because it is measured in the inertial frame: [[Absolute Angular Momentum of Air]], [[Rotating Reference Frames]].
+> **2.** The lever arm is $r$, so
+>
+> $$
+> \begin{aligned}
+> A&=r(\Omega r+u)\\
+> &=\Omega a^2\cos^2\varphi+ua\cos\varphi
+> \end{aligned}.
+> $$
+>
+> The first term is the angular momentum the parcel carries just by being on the rotating Earth; the second is due to the wind. (The slides first write $A=\Omega a^2+ua$ with $a$ the perpendicular distance from the axis, then substitute $a\to R\cos\varphi$.) Called "absolute" because it is measured in the inertial frame: [[Absolute Angular Momentum of Air]], [[Rotating Reference Frames]].
 
 > [!intuition] The ice skater
-> A skater spins slowly with arms out. Pulling the arms in shrinks the circle the mass moves on; angular momentum $mvr$ cannot change, so $v$ must go **up**. A ring of air drifting poleward is exactly this: its circle around the axis shrinks, so unless something takes angular momentum away it must **spin faster**.
+> - A skater spins slowly with arms out. Pulling the arms in shrinks the circle the mass moves on; angular momentum $mvr$ cannot change, so $v$ must go **up**.
+> - A ring of air drifting poleward is exactly this: its circle around the axis shrinks, so unless something takes angular momentum away it must **spin faster**.
 
 Reference speeds ($\Omega a=464.6$ m s⁻¹): the **ground** moves east at $\Omega a\cos\varphi=$ 464.6, 402.3, 328.5 and 232.3 m s⁻¹ at 0°, 30°, 45°, 60°. The slide quotes ≈ 460 and ≈ 330 m s⁻¹ for the equator and 45° N ([[15th Oct.pdf#page=20|15 Oct p20]], see [[CL12 Rotating Frames and the Coriolis Force]]).
 
 ### 4.2 The ring of air
-Take a ring of air that is **at rest at the equator**: $u=0$, $\varphi=0$, so $A_0=\Omega a^2$ ([[8th Oct.pdf#page=17|p17]]). Let the upper branch of the Hadley cell carry it poleward. Above the boundary layer there is no friction, and for an axisymmetric flow there are no east–west pressure forces to give a torque, so $A$ is **conserved**. At latitude $\varphi$:
+- Take a ring of air that is **at rest at the equator**: $u=0$, $\varphi=0$, so $A_0=\Omega a^2$ ([[8th Oct.pdf#page=17|p17]]).
+- Let the upper branch of the Hadley cell carry it poleward.
+- Above the boundary layer there is no friction, and for an axisymmetric flow there are no east–west pressure forces to give a torque, so $A$ is **conserved**.
+- At latitude $\varphi$:
 
 $$\Omega a^2\cos^2\varphi+ua\cos\varphi=\Omega a^2\ \Longrightarrow\ \boxed{u(\varphi)=\Omega a\,\frac{1-\cos^2\varphi}{\cos\varphi}=\Omega a\,\frac{\sin^2\varphi}{\cos\varphi}}\tag{CL11.3}$$
 
@@ -213,10 +259,14 @@ $$\Omega a^2\cos^2\varphi+ua\cos\varphi=\Omega a^2\ \Longrightarrow\ \boxed{u(\v
 *Figure CL11.3. (a) Winds needed to conserve $A$ for rings starting at rest at the equator and at 5°, 10°, 15°; the band is the observed subtropical-jet speed. (b) In the inertial frame the ground slows as it nears the axis (blue) while the ring speeds up (orange); the gap is the wind $u$.*
 
 > [!intuition] Why infinity at the pole?
-> Figure CL11.3b: the ring's speed in space is $\Omega a/\cos\varphi$. As $\varphi\to90^\circ$ the circle shrinks to a point; to keep its angular momentum a parcel would have to whirl round a vanishingly small circle at infinite speed. Nature will not allow that, so the cell **must end**.
+> - Figure CL11.3b: the ring's speed in space is $\Omega a/\cos\varphi$.
+> - As $\varphi\to90^\circ$ the circle shrinks to a point; to keep its angular momentum a parcel would have to whirl round a vanishingly small circle at infinite speed.
+> - Nature will not allow that, so the cell **must end**.
 
 > [!verify] 130 or 134 m s⁻¹ at 30°?
-> Marshall & Plumb print $u(10^\circ,20^\circ,30^\circ)=(14,58,130)$ m s⁻¹. Recomputing Eq. 8-2 with $\Omega=7.292\times10^{-5}$ s⁻¹ and $a=6371$ km gives **(14.2, 57.8, 134.1)**; the book's 130 is a rounded (or approximate) value, and a table of exact numbers is in the AI book-notes. This chapter uses **134**. (It does not change the argument: both are far above the observed ~30–50 m s⁻¹.)
+> - Marshall & Plumb print $u(10^\circ,20^\circ,30^\circ)=(14,58,130)$ m s⁻¹.
+> - Recomputing Eq. 8-2 with $\Omega=7.292\times10^{-5}$ s⁻¹ and $a=6371$ km gives **(14.2, 57.8, 134.1)**; the book's 130 is a rounded (or approximate) value, and a table of exact numbers is in the AI book-notes.
+> - This chapter uses **134**. (It does not change the argument: both are far above the observed ~30–50 m s⁻¹.)
 
 > [!pitfall] Quiz trap: what the formula applies to
 > Eq. (CL11.3) is for the **upper branch**: frictionless, axisymmetric, starting from $u=0$ at the equator. It does **not** apply near the surface, where friction dominates, nor to the return flow.
@@ -224,19 +274,28 @@ $$\Omega a^2\cos^2\varphi+ua\cos\varphi=\Omega a^2\ \Longrightarrow\ \boxed{u(\v
 **Why the conclusion is robust.** The assumptions — axisymmetry, no friction, start from rest at the equator, thin atmosphere ($r\approx a\cos\varphi$) — each fail a little, but not by a factor of 5. Even a ring that starts at 10° would need 118 m s⁻¹ at 30°.
 
 ### 4.3 Coriolis turns the flow east: the subtropical jet
-Near the equator $f=2\Omega\sin\varphi$ is small, so the Coriolis force hardly constrains the flow: the equatorial atmosphere acts as if the Earth rotated slowly. Moving poleward, $f$ grows and turns the northward flow to its **right** (east), giving a westerly component. At the poleward edge of the cell we therefore expect strong westerlies, and there they are: the **[[Subtropical Jet]]**, "driven in large part by the advection from the equator of large values of absolute angular momentum by the Hadley circulation" (M&P p.143; handwritten notes p.3). Two descriptions of the same fact: [[Coriolis Force|Coriolis]] force turning the flow, or angular-momentum conservation (CL12 §4.3 shows they are equivalent: $\mathrm Du/\mathrm Dt=2\Omega\sin\varphi\,v+uv\tan\varphi/a$).
+- Near the equator $f=2\Omega\sin\varphi$ is small, so the Coriolis force hardly constrains the flow: the equatorial atmosphere acts as if the Earth rotated slowly.
+- Moving poleward, $f$ grows and turns the northward flow to its **right** (east), giving a westerly component.
+- At the poleward edge of the cell we therefore expect strong westerlies, and there they are: the **[[Subtropical Jet]]**, "driven in large part by the advection from the equator of large values of absolute angular momentum by the Hadley circulation" (M&P p.143; handwritten notes p.3).
+- Two descriptions of the same fact: [[Coriolis Force|Coriolis]] force turning the flow, or angular-momentum conservation (CL12 §4.3 shows they are equivalent: $\mathrm Du/\mathrm Dt=2\Omega\sin\varphi\,v+uv\tan\varphi/a$).
 
 > [!definition] Definition
 > **The observed jet** is ~30 m s⁻¹ in the zonal mean (~50 m s⁻¹ instantaneous) at ~200 hPa near 30° in the winter hemisphere, much weaker than the 134 m s⁻¹ of Eq. (CL11.3). The ring-of-air number is an *upper bound*: the real cell terminates earlier, and eddies, friction and horizontal mixing remove westerly momentum (§5, §7, and the Held–Hou estimate of 59 m s⁻¹ in §8).
 
 ### 4.4 The trade winds
-Near the surface the equatorward return flow is also turned right in the NH: equatorward + westward = **north-easterly** (south-easterly in the SH): the **[[Trade Winds and Westerlies|trade winds]]**. They are much weaker than the winds aloft because friction acts on the near-surface flow. In angular-momentum language: air that comes from higher latitudes, where the ground moves slowly, arrives at the equator where the ground moves fast, so it **lags** the ground (easterly) — and the ground drags it forward, giving the air angular momentum (§5).
+- Near the surface the equatorward return flow is also turned right in the NH: equatorward + westward = **north-easterly** (south-easterly in the SH): the **[[Trade Winds and Westerlies|trade winds]]**.
+- They are much weaker than the winds aloft because friction acts on the near-surface flow.
+- In angular-momentum language: air that comes from higher latitudes, where the ground moves slowly, arrives at the equator where the ground moves fast, so it **lags** the ground (easterly) — and the ground drags it forward, giving the air angular momentum (§5).
 
 ### 4.5 Where the Hadley cell stops
 M&P: "such an axisymmetric circulation cannot extend all the way to the pole in the way envisaged by Hadley; it must terminate somewhere before it reaches the pole. Just how far ... depends on many factors." The handwritten notes record the same. How far it goes *can* be estimated: §8 derives the Held–Hou result $\varphi_H=(5R/3)^{1/2}\approx20^\circ$.
 
 > [!extra-beyond]- 🔵 Extra (beyond): absolute vorticity and the Rossby number of the ring
-> The absolute vorticity of a zonal flow is $\zeta_a=f+\zeta=2\Omega\sin\varphi-\dfrac{1}{a\cos\varphi}\dfrac{\partial(u\cos\varphi)}{\partial\varphi}$. Differentiating (CL11.2) gives the identity $\zeta_a=-\dfrac{1}{a^2\cos\varphi}\dfrac{\partial A}{\partial\varphi}$. For a motionless atmosphere $A=\Omega a^2\cos^2\varphi$ and $\zeta_a=f$. For the angular-momentum-conserving wind $A$ is *uniform* in latitude, so $\zeta_a=0$: **the relative vorticity exactly cancels the planetary one**, $\zeta=-f$, i.e. a local Rossby number $\mathrm{Ro}=-\zeta/f=1$. Geostrophic balance requires $\mathrm{Ro}\ll1$ ([[CL13 Horizontal Motion - Geostrophic Balance and Friction]]), so in the Hadley-cell upper branch the flow is *not* in geostrophic balance: another way to say that the tropics are a different dynamical regime from mid-latitudes.
+> - The absolute vorticity of a zonal flow is $\zeta_a=f+\zeta=2\Omega\sin\varphi-\dfrac{1}{a\cos\varphi}\dfrac{\partial(u\cos\varphi)}{\partial\varphi}$.
+> - Differentiating (CL11.2) gives the identity $\zeta_a=-\dfrac{1}{a^2\cos\varphi}\dfrac{\partial A}{\partial\varphi}$.
+> - For a motionless atmosphere $A=\Omega a^2\cos^2\varphi$ and $\zeta_a=f$.
+> - For the angular-momentum-conserving wind $A$ is *uniform* in latitude, so $\zeta_a=0$: **the relative vorticity exactly cancels the planetary one**, $\zeta=-f$, i.e. a local Rossby number $\mathrm{Ro}=-\zeta/f=1$.
+> - Geostrophic balance requires $\mathrm{Ro}\ll1$ ([[CL13 Horizontal Motion - Geostrophic Balance and Friction]]), so in the Hadley-cell upper branch the flow is *not* in geostrophic balance: another way to say that the tropics are a different dynamical regime from mid-latitudes.
 
 ## 5. The angular-momentum budget of the whole atmosphere
 <span class="scope-taught">taught</span> *handwritten notes p.3 (M&P §8.1: diagram of friction signs); Suhas 21 Oct p2*
@@ -247,19 +306,27 @@ At the surface the zonal-mean wind is **easterly in the tropics and westerly in 
 - **Tropics, $u<0$:** the ground moves east faster than the air; friction drags the air eastward, so the air **gains** westerly angular momentum from the Earth.
 - **Mid-latitudes, $u>0$:** the air moves east faster than the ground; friction slows it, so the air **loses** angular momentum to the Earth.
 
-In steady state the **net frictional torque on the whole atmosphere must be zero** (handwritten notes; M&P p.143): otherwise the total angular momentum would drift. Gain in the tropics equals loss in mid-latitudes, so there must be a **poleward transport of westerly angular momentum** from the tropics to the mid-latitudes. A zonal wind cannot do this (it moves nothing north–south): it needs meridional flow. In the tropics the mean meridional circulation does it (the Hadley cell advects angular momentum up and poleward); in mid-latitudes the mean flow is weak and **eddies** do it (M&P p.141; Hartmann Fig. 6.17).
+- In steady state the **net frictional torque on the whole atmosphere must be zero** (handwritten notes; M&P p.143): otherwise the total angular momentum would drift.
+- Gain in the tropics equals loss in mid-latitudes, so there must be a **poleward transport of westerly angular momentum** from the tropics to the mid-latitudes.
+- A zonal wind cannot do this (it moves nothing north–south): it needs meridional flow.
+- In the tropics the mean meridional circulation does it (the Hadley cell advects angular momentum up and poleward); in mid-latitudes the mean flow is weak and **eddies** do it (M&P p.141; Hartmann Fig. 6.17).
 
 ![[CL11 Angular Momentum Cycle.svg|720]]
 *Figure CL11.4. The cycle: picked up where the surface wind is easterly, carried up and poleward by the Hadley cell and by eddies, and returned to the solid Earth where the surface wind is westerly. Editable source: [[CL11 Angular Momentum Cycle.excalidraw]].*
 
 > [!intuition] A relay race, with the Earth as the baton store
-> Imagine the Earth as a giant flywheel with a pipeline of air wrapped around it. In the tropics the spinning ground feeds momentum into the air; the circulation relays it poleward; in mid-latitudes the air hands it back by rubbing against the ground. If the hand-in at one end were not equal to the hand-out at the other, the flywheel (the whole planet) would speed up or slow down, and the day would lengthen or shorten.
+> - Imagine the Earth as a giant flywheel with a pipeline of air wrapped around it.
+> - In the tropics the spinning ground feeds momentum into the air; the circulation relays it poleward; in mid-latitudes the air hands it back by rubbing against the ground.
+> - If the hand-in at one end were not equal to the hand-out at the other, the flywheel (the whole planet) would speed up or slow down, and the day would lengthen or shorten.
 
 > [!extra-book]+ 🟡 Extra (book): the length of the day
 > M&P footnote 3 (p.143): the length of the day does vary through exchange of angular momentum between the atmosphere and the solid Earth: by about **1 ms** on seasonal timescales and by about **0.1 ms from day to day**. Hartmann's Fig. 6.17 ([[Large-scale_patterns_Hartmann.pdf#page=1|p.180]]) draws the same cycle for January: "westerly angular momentum to atmosphere in easterlies" and "to Earth in westerlies", with wavy arrows for the poleward *and downward* transport by eddies.
 
 > [!extra-beyond]- 🔵 Extra (beyond): how big is the atmosphere's angular momentum?
-> Let the atmosphere (mass $5.3\times10^{18}$ kg) rotate rigidly with the Earth: $L_{\rm atm}\approx\tfrac23Ma^2\Omega\approx1.0\times10^{28}$ kg m² s⁻¹. The solid Earth has $I\Omega=8.0\times10^{37}\times7.29\times10^{-5}=5.8\times10^{33}$. A length-of-day change of 1 ms ($\Delta\Omega/\Omega\approx1.2\times10^{-8}$) therefore needs the atmosphere to swap $\Delta L\approx6.8\times10^{25}$ kg m² s⁻¹, only 0.7 % of the first number. In wind terms: changing the mass-weighted zonal-mean wind by $\Delta\bar u$ changes the angular momentum by $M\,a\langle\cos\varphi\rangle\Delta\bar u=2.6\times10^{25}\,\Delta\bar u$ (with $\langle\cos\varphi\rangle=\pi/4$ for mass-weighting), so **1 m s⁻¹ ≈ 0.4 ms** of length of day: a seasonal swing of ~2.6 m s⁻¹ in the global zonal-mean wind accounts for the 1 ms. (Besides friction, mountains exert a *pressure torque* on the atmosphere: Peixoto & Oort, *Physics of Climate*.)
+> - Let the atmosphere (mass $5.3\times10^{18}$ kg) rotate rigidly with the Earth: $L_{\rm atm}\approx\tfrac23Ma^2\Omega\approx1.0\times10^{28}$ kg m² s⁻¹.
+> - The solid Earth has $I\Omega=8.0\times10^{37}\times7.29\times10^{-5}=5.8\times10^{33}$.
+> - A length-of-day change of 1 ms ($\Delta\Omega/\Omega\approx1.2\times10^{-8}$) therefore needs the atmosphere to swap $\Delta L\approx6.8\times10^{25}$ kg m² s⁻¹, only 0.7 % of the first number.
+> - In wind terms: changing the mass-weighted zonal-mean wind by $\Delta\bar u$ changes the angular momentum by $M\,a\langle\cos\varphi\rangle\Delta\bar u=2.6\times10^{25}\,\Delta\bar u$ (with $\langle\cos\varphi\rangle=\pi/4$ for mass-weighting), so **1 m s⁻¹ ≈ 0.4 ms** of length of day: a seasonal swing of ~2.6 m s⁻¹ in the global zonal-mean wind accounts for the 1 ms. (Besides friction, mountains exert a *pressure torque* on the atmosphere: Peixoto & Oort, *Physics of Climate*.)
 
 ## 6. Anatomy of the Hadley cell
 <span class="scope-taught">taught</span> *handwritten notes p.3 (M&P §8.2.1, Figs. 8.4–8.5); 8 Oct p10; 14 Oct p2*
@@ -288,12 +355,19 @@ Following one parcel round the loop (Figs. CL11.2 and 8.4):
 <span class="scope-taught">taught</span> *handwritten notes p.2–3 (M&P §5.4 "eddies and waves", §8.2 assumptions)*
 <span class="scope-extra-book">extra · book</span> *M&P p.77–78, Fig. 5.22*
 
-The theory so far assumed an **axisymmetric** atmosphere responding to an axisymmetric heating. It "works for the tropics, fails in the extratropics (symmetry broken by hydrodynamical instability)" (handwritten notes p.3; M&P p.142). On any weather map (M&P Fig. 5.22) the mid-latitude flow is full of localised highs and lows, instantaneous structure that the zonal average hides. These **eddies** are "the key agency of meridional heat and moisture transport in the middle to high latitudes" (M&P p.77), and of the poleward angular-momentum transport of §5. They arise from an instability of the thermal-wind shear produced by the pole-to-equator temperature gradient (**baroclinic instability**, M&P §8.2.2, not covered in the excerpt).
+- The theory so far assumed an **axisymmetric** atmosphere responding to an axisymmetric heating. It "works for the tropics, fails in the extratropics (symmetry broken by hydrodynamical instability)" (handwritten notes p.3; M&P p.142).
+- On any weather map (M&P Fig. 5.22) the mid-latitude flow is full of localised highs and lows, instantaneous structure that the zonal average hides.
+- These **eddies** are "the key agency of meridional heat and moisture transport in the middle to high latitudes" (M&P p.77), and of the poleward angular-momentum transport of §5.
+- They arise from an instability of the thermal-wind shear produced by the pole-to-equator temperature gradient (**baroclinic instability**, M&P §8.2.2, not covered in the excerpt).
 
 > [!intuition] Stirring versus overturning
-> Heat a pan of water on one side and cool it on the other. Near the heater a neat convection cell forms (the Hadley cell). Further out the flow breaks into swirls that stir hot into cold. The swirls move more heat than the tidy overturning does. Mid-latitudes are the swirly part, and the "Ferrel cell" is just what the *average* of the swirls looks like.
+> - Heat a pan of water on one side and cool it on the other. Near the heater a neat convection cell forms (the Hadley cell).
+> - Further out the flow breaks into swirls that stir hot into cold. The swirls move more heat than the tidy overturning does.
+> - Mid-latitudes are the swirly part, and the "Ferrel cell" is just what the *average* of the swirls looks like.
 
-**Reynolds split.** Write $v=[v]+v'$ and $T=[T]+T'$. The zonal-mean poleward heat flux is $[vT]=[v][T]+[v'T']$: the first term is the mean overturning (strong in the tropics), the second the **eddy covariance** (strong in mid-latitudes; see [[Probability - Course Map]] for covariance). The same split applies to angular momentum, $[vA]=[v][A]+[v'A']$.
+- **Reynolds split.** Write $v=[v]+v'$ and $T=[T]+T'$.
+- The zonal-mean poleward heat flux is $[vT]=[v][T]+[v'T']$: the first term is the mean overturning (strong in the tropics), the second the **eddy covariance** (strong in mid-latitudes; see [[Probability - Course Map]] for covariance).
+- The same split applies to angular momentum, $[vA]=[v][A]+[v'A']$.
 
 ## 8. How far does the Hadley cell reach? The Held–Hou model
 <span class="scope-extra-beyond">extra · beyond</span> *Held & Hou (1980), J. Atmos. Sci. 37, 515–533; derivation re-done here and checked against Vallis, AOFD §11.2*
@@ -337,7 +411,10 @@ The theory so far assumed an **axisymmetric** atmosphere responding to an axisym
 > The Hadley cell is a heat engine (heat in at the warm surface, out by radiation aloft): [[Thermodynamics and Statistical Mechanics - Course Map]]; sinking air warms by compression ([[Ideal Gas Law]]). Mid-latitude eddies are baroclinic waves; Rossby waves and the thermal wind belong to [[Waves - Course Map]].
 
 > [!connection] Landscapes, deep time, ecology
-> Desert belts at ±30°, rain shadows and dust sources shape landscapes: [[Landscapes and Geomorphology - Course Map]]. The position of the ITCZ and the deserts shifts with climate in deep time: [[Evolution of Earth and Life - Course Map]]. In a globally frozen [[Snowball Earth]], the small thermal inertia of the surface is argued to reverse the annual-mean tropical circulation and produce an equatorial desert (Hoffman et al. 2017). Rainforest under the ITCZ, savanna and desert under the sinking branch are the template for the world's biomes: [[Ecology and Evolution - Course Map]].
+> - Desert belts at ±30°, rain shadows and dust sources shape landscapes: [[Landscapes and Geomorphology - Course Map]].
+> - The position of the ITCZ and the deserts shifts with climate in deep time: [[Evolution of Earth and Life - Course Map]].
+> - In a globally frozen [[Snowball Earth]], the small thermal inertia of the surface is argued to reverse the annual-mean tropical circulation and produce an equatorial desert (Hoffman et al. 2017).
+> - Rainforest under the ITCZ, savanna and desert under the sinking branch are the template for the world's biomes: [[Ecology and Evolution - Course Map]].
 
 > [!connection] Foundations
 > Conservation laws and symmetry (axisymmetry removes the pressure torque): [[Rotating Reference Frames]]; log-derivative scaling of $\varphi_H$: [[Linearisation and Sensitivity]]; eddy flux as a covariance: [[Probability - Course Map]].

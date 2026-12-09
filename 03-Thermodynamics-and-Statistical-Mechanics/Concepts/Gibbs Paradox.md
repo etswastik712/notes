@@ -13,7 +13,8 @@ tags: [subject/thermo, type/concept, src/book, src/own-notes, status/draft]
 > Kardar §4.5 (p.107); Pathria §1.5–1.6; [[SM02 Phase Space Liouville and the Microcanonical Ensemble]] §7.
 
 > [!result] Key facts
-> Without $1/N!$: $S(2V,2N)-2S(V,N)=2Nk_B\ln2\ne0$. With $\mathrm d\Gamma\to\mathrm d\Gamma/N!$ the entropy depends on $V/N$ and is extensive. Different gases: $\Delta S_{\rm mix}=-Nk_B\sum x_i\ln x_i$; identical gases: $0$.
+> - Without $1/N!$: $S(2V,2N)-2S(V,N)=2Nk_B\ln2\ne0$. With $\mathrm d\Gamma\to\mathrm d\Gamma/N!$ the entropy depends on $V/N$ and is extensive.
+> - Different gases: $\Delta S_{\rm mix}=-Nk_B\sum x_i\ln x_i$; identical gases: $0$.
 
 > [!intuition] In one picture
 > Mixing two samples of the *same* gas should create no entropy, but a naive count says it does: the fix is that identical particles are indistinguishable.

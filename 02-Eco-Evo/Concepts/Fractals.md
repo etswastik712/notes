@@ -22,7 +22,9 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > Zoom into a small piece of the bifurcation diagram and you find a copy of the whole.
 
 ## Self-similarity and what it means here
-A fractal has structure at all scales; its dimension need not be an integer. One-humped maps give fractal bifurcation diagrams: a magnified period-3 window of the logistic map (starting near $a=3.83$) contains three branches that split to 6, 12, ... and repeat the whole tree on a smaller scale. The geometry is tied to the **universality** of the period-doubling cascade: the ratio of successive gaps is $\delta=4.669$ and the ratio of branch widths is $\alpha=2.503$ (both properties of the *class* of single-hump maps).
+- A fractal has structure at all scales; its dimension need not be an integer.
+- One-humped maps give fractal bifurcation diagrams: a magnified period-3 window of the logistic map (starting near $a=3.83$) contains three branches that split to 6, 12, ... and repeat the whole tree on a smaller scale.
+- The geometry is tied to the **universality** of the period-doubling cascade: the ratio of successive gaps is $\delta=4.669$ and the ratio of branch widths is $\alpha=2.503$ (both properties of the *class* of single-hump maps).
 
 > [!example] Box-counting in one line
 > Cover a set with squares of side $\epsilon$; if $N(\epsilon)\propto\epsilon^{-D}$ then $D$ is its box-counting dimension: a line has $D=1$, a plane $D=2$, the middle-thirds Cantor set $D=\ln2/\ln3=0.63$. The attractor of a chaotic map is a Cantor-like set in the state space: infinitely many layers, zero length in the one-dimensional case.

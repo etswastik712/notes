@@ -65,7 +65,8 @@ flowchart LR
 > [!intuition] The potential is the thing nature minimises under your constraints
 > Hold $T$ and $V$ fixed and the system minimises $F=U-TS$; hold $T$ and $P$ and it minimises $G=U-TS+PV$. Same physics, different bookkeeping for the surroundings.
 
-Evolution towards equilibrium obeys the second law: for an adiabatically isolated system $\delta S\ge0$. For systems that are not isolated one can define **other thermodynamic potentials** that are extremal in equilibrium. A ball of mass $m$ on a spring (constant $K$, extension $x$) settles where $\tfrac12Kx^2-mgx$ is minimal, at $x_{\rm eq}=mg/K$, after oscillating and losing energy to friction: the same logic for thermodynamics.
+- Evolution towards equilibrium obeys the second law: for an adiabatically isolated system $\delta S\ge0$. For systems that are not isolated one can define **other thermodynamic potentials** that are extremal in equilibrium.
+- A ball of mass $m$ on a spring (constant $K$, extension $x$) settles where $\tfrac12Kx^2-mgx$ is minimal, at $x_{\rm eq}=mg/K$, after oscillating and losing energy to friction: the same logic for thermodynamics.
 
 **Enthalpy** $H=E-J\cdot x$ (for a fluid $H=E+PV$). No heat exchange ($\bar\mathrm dQ=0$) and constant generalised forces: $\bar\mathrm dW\le J\cdot\delta x$ (equality if reversible, otherwise friction loses some work), so $\delta E\le J\cdot\delta x$ and
 $$\delta H\le0,\qquad\mathrm dH=T\,\mathrm dS-x\,\mathrm dJ,\qquad x_i=-\Big(\frac{\partial H}{\partial J_i}\Big)_S,\qquad C_P=\Big(\frac{\partial H}{\partial T}\Big)_P .$$
@@ -96,13 +97,20 @@ minimised at equilibrium at fixed $(T,\mu,x)$.
 
 > [!example] Steam condensing (L3)
 > $N$ molecules of supersaturated steam in volume $V$ at temperature $T$: the fixed coordinates are $V,T,N$ so use $F(V,T,N)$, $\mathrm dF=-S\mathrm dT-P\mathrm dV+\mu\,\mathrm dN$. Away from equilibrium, with $N_w$ in liquid and $N-N_w$ in vapour, $F(V,T,N|N_w)=F_w(T,N_w)+F_s(V,T,N-N_w)$. Minimising over $N_w$:
-> $$\delta F=\Big(\frac{\partial F_w}{\partial N_w}-\frac{\partial F_s}{\partial N_s}\Big)\delta N_w=0\ \Longrightarrow\ \boxed{\ \mu_w(V,T)=\mu_s(V,T)\ }$$
+> $$
+> \begin{aligned}
+> \delta F&=\Big(\frac{\partial F_w}{\partial N_w}-\frac{\partial F_s}{\partial N_s}\Big)\delta N_w\\
+> &=0\ \Longrightarrow\ \boxed{\ \mu_w(V,T)=\mu_s(V,T)\ }
+> \end{aligned}
+> $$
 > **Equality of chemical potentials is the condition for chemical (phase) equilibrium.** To go further one needs expressions for $\mu_w,\mu_s$.
 
 > [!extra-beyond]- 🔵 Extra (beyond): Clausius-Clapeyron from $\mu_l=\mu_g$
 > Along the coexistence curve $\mu_l(T,P)=\mu_g(T,P)$, so $\mathrm d\mu_l=\mathrm d\mu_g$. With $\mathrm d\mu=-s\,\mathrm dT+v\,\mathrm dP$ per unit mass (Gibbs-Duhem below): $-s_l\mathrm dT+v_l\mathrm dP=-s_g\mathrm dT+v_g\mathrm dP$, hence
 > $$\frac{\mathrm dP}{\mathrm dT}=\frac{s_g-s_l}{v_g-v_l}=\frac L{T\,\Delta v},\qquad L=T\Delta s .$$
-> For a vapour far from critical, $v_g\gg v_l$ and $v_g\approx R_vT/P$: $\dfrac{\mathrm dP}{\mathrm dT}=\dfrac{LP}{R_vT^2}$, so $\ln P=-L/(R_vT)+$ const. **Numbers** (water; $R_v=461.5$ J kg$^{-1}$K$^{-1}$): at 100 °C, $L=2.257\times10^6$ J kg$^{-1}$, $\mathrm dP/\mathrm dT=3559$ Pa K$^{-1}$ (steam-table $v_g=1.673$ gives $3618$); the fractional rate $\mathrm d\ln P/\mathrm dT=L/R_vT^2=6.3\%$ per K at 15 °C. Fitting a constant $L_{\rm eff}=2.404\times10^6$ J kg$^{-1}$ to the triple point and boiling point reproduces the saturation pressure within $4\%$ at 20 °C ($2245$ Pa vs $2339$) and $5\%$ at 40 °C; with $L$ of 100 °C alone the error is $+21\%$ at 20 °C (Fig. TH5.2). **Boiling at altitude:** at 70 kPa (about 3000 m) the fit gives $T_b=90.4$ °C. This is the equation behind [[Clausius-Clapeyron Relation]] in the climate notes: saturation vapour pressure rises $\approx6$–$7\%$ per kelvin.
+> - For a vapour far from critical, $v_g\gg v_l$ and $v_g\approx R_vT/P$: $\dfrac{\mathrm dP}{\mathrm dT}=\dfrac{LP}{R_vT^2}$, so $\ln P=-L/(R_vT)+$ const.
+> - **Numbers** (water; $R_v=461.5$ J kg$^{-1}$K$^{-1}$): at 100 °C, $L=2.257\times10^6$ J kg$^{-1}$, $\mathrm dP/\mathrm dT=3559$ Pa K$^{-1}$ (steam-table $v_g=1.673$ gives $3618$); the fractional rate $\mathrm d\ln P/\mathrm dT=L/R_vT^2=6.3\%$ per K at 15 °C. Fitting a constant $L_{\rm eff}=2.404\times10^6$ J kg$^{-1}$ to the triple point and boiling point reproduces the saturation pressure within $4\%$ at 20 °C ($2245$ Pa vs $2339$) and $5\%$ at 40 °C; with $L$ of 100 °C alone the error is $+21\%$ at 20 °C (Fig. TH5.2).
+> - **Boiling at altitude:** at 70 kPa (about 3000 m) the fit gives $T_b=90.4$ °C. This is the equation behind [[Clausius-Clapeyron Relation]] in the climate notes: saturation vapour pressure rises $\approx6$–$7\%$ per kelvin.
 
 ![[fig_th05_cc.png]]
 *Figure TH5.2. A: integrating $\mathrm dP/\mathrm dT=LP/R_vT^2$ with a constant $L$. B: the fractional growth rate. (Tabulated points are recalled standard values.)*
@@ -120,7 +128,12 @@ For a fluid $G=\mu N$ and $\mathrm d\mu=-s\,\mathrm dT+v\,\mathrm dP$ (per parti
 
 > [!example] Chemical potential of an ideal gas (L3 eqs. I.50–I.51; numbers 🔵)
 > Fixed $N$ and constant $T$: Gibbs-Duhem gives $-V\mathrm dP+N\mathrm d\mu=0$, so $\mathrm d\mu=\dfrac VN\mathrm dP=k_BT\dfrac{\mathrm dP}P$ and
-> $$\mu=\mu_0+k_BT\ln\frac P{P_0}=\mu_0-k_BT\ln\frac V{V_0}.$$
+> $$
+> \begin{aligned}
+> \mu&=\mu_0+k_BT\ln\frac P{P_0}\\
+> &=\mu_0-k_BT\ln\frac V{V_0}.
+> \end{aligned}
+> $$
 > At 300 K a doubling of pressure raises $\mu$ by $k_BT\ln2=2.87\times10^{-21}$ J per molecule, i.e. $1729$ J mol$^{-1}$ (the same number as the isothermal work $RT\ln2$).
 
 ## 4. Maxwell relations
@@ -135,19 +148,34 @@ Mixed second derivatives of a state function do not depend on the order of diffe
 - From $F=E-TS$, $\mathrm dF=-S\mathrm dT+J\mathrm dx$: $\ \boxed{-\Big(\frac{\partial S}{\partial x}\Big)_T=\Big(\frac{\partial J}{\partial T}\Big)_x}$ (I.55).
 - From $G$ (or $E-TS-Jx$), $\mathrm dG=-S\mathrm dT-x\mathrm dJ$: $\ \boxed{\Big(\frac{\partial S}{\partial J}\Big)_T=\Big(\frac{\partial x}{\partial T}\Big)_J}$ (I.56).
 
-Fluid forms ($J=-P$, $x=V$): $\ (\partial S/\partial V)_T=(\partial P/\partial T)_V$ and $(\partial S/\partial P)_T=-(\partial V/\partial T)_P$. The lecture's advice: do not memorise mnemonics (magic squares, Jacobians); remember $\mathrm dE=T\mathrm dS+J\mathrm dx$ and manipulate it. It also gives the chain-rule identity $(\partial S/\partial V)_E(\partial E/\partial S)_V(\partial V/\partial E)_S=-1$ (I.59).
+- Fluid forms ($J=-P$, $x=V$): $\ (\partial S/\partial V)_T=(\partial P/\partial T)_V$ and $(\partial S/\partial P)_T=-(\partial V/\partial T)_P$.
+- The lecture's advice: do not memorise mnemonics (magic squares, Jacobians); remember $\mathrm dE=T\mathrm dS+J\mathrm dx$ and manipulate it.
+- It also gives the chain-rule identity $(\partial S/\partial V)_E(\partial E/\partial S)_V(\partial V/\partial E)_S=-1$ (I.59).
 
 > [!example] The ideal gas satisfies it (checked symbolically)
 > $S=\tfrac32R\ln T+R\ln V$: $(\partial S/\partial V)_T=R/V$ and $(\partial P/\partial T)_V=\partial_T(RT/V)=R/V$. Equal.
 
 > [!derivation] Derivation · Why $E=E(T)$ for the ideal gas, and $C_P-C_V$ in general (🔵)
-> $$\Big(\frac{\partial E}{\partial V}\Big)_T=T\Big(\frac{\partial S}{\partial V}\Big)_T-P=T\Big(\frac{\partial P}{\partial T}\Big)_V-P .$$
+> $$
+> \begin{aligned}
+> \Big(\frac{\partial E}{\partial V}\Big)_T&=T\Big(\frac{\partial S}{\partial V}\Big)_T-P\\
+> &=T\Big(\frac{\partial P}{\partial T}\Big)_V-P .
+> \end{aligned}
+> $$
 > **Ideal gas** $P=Nk_BT/V$: $T\cdot Nk_B/V-P=0$: $E$ is independent of $V$ (the content of **Joule's experiment**, [[TH02 Work Heat and the First Law]]). **Van der Waals** $P=RT/(V-b)-a/V^2$: $T\,R/(V-b)-P=a/V^2$, so $E=C_VT-a/V$ (internal pressure $a/V^2$; free expansion cools). For any substance the general relation
-> $$C_P-C_V=T\Big(\frac{\partial P}{\partial T}\Big)_V\Big(\frac{\partial V}{\partial T}\Big)_P=\frac{TV\alpha_P^2}{\kappa_T}\ \ge0$$
-> follows from the cyclic identity of [[TH01 Temperature and the Zeroth Law]] ($(\partial P/\partial T)_V=\alpha_P/\kappa_T$). Ideal gas: $TV(1/T)^2P=PV/T=Nk_B$ (Mayer). **Liquid water** at 20 °C ($V=18.0$ cm$^3$ mol$^{-1}$, recalled $\alpha=2.07\times10^{-4}$ K$^{-1}$, $\kappa_T=4.59\times10^{-10}$ Pa$^{-1}$): $C_P-C_V=0.49$ J mol$^{-1}$K$^{-1}$, under 1% of $C_P=75.3$.
+> $$
+> \begin{aligned}
+> C_P-C_V&=T\Big(\frac{\partial P}{\partial T}\Big)_V\Big(\frac{\partial V}{\partial T}\Big)_P\\
+> &=\frac{TV\alpha_P^2}{\kappa_T}\ \ge0
+> \end{aligned}
+> $$
+> - follows from the cyclic identity of [[TH01 Temperature and the Zeroth Law]] ($(\partial P/\partial T)_V=\alpha_P/\kappa_T$).
+> - Ideal gas: $TV(1/T)^2P=PV/T=Nk_B$ (Mayer).
+> - **Liquid water** at 20 °C ($V=18.0$ cm$^3$ mol$^{-1}$, recalled $\alpha=2.07\times10^{-4}$ K$^{-1}$, $\kappa_T=4.59\times10^{-10}$ Pa$^{-1}$): $C_P-C_V=0.49$ J mol$^{-1}$K$^{-1}$, under 1% of $C_P=75.3$.
 
 > [!pitfall] A Maxwell relation needs the right potential
-> To get $(\partial S/\partial x)_T$ you need a potential whose differential contains $S\,\mathrm dT$ and $J\,\mathrm dx$: that is $F$. For $(\partial S/\partial J)_T$ it is $G$. Choosing a potential whose natural variables do not include the two you hold fixed gives nothing.
+> - To get $(\partial S/\partial x)_T$ you need a potential whose differential contains $S\,\mathrm dT$ and $J\,\mathrm dx$: that is $F$.
+> - For $(\partial S/\partial J)_T$ it is $G$. Choosing a potential whose natural variables do not include the two you hold fixed gives nothing.
 
 ## 5. Stability conditions
 <span class="scope-extra-book">extra · book</span> *MIT 8.333 L4 §I.I for the additional response-function criteria. The equilibrium minimum is taught by [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=4|Arijit, Kardar p. 4]]*
@@ -198,10 +226,15 @@ agrees with $S_A(0)=S_B(0)=0$ in the experiments.
 3. **Thermal expansivities vanish:** $\alpha_J=\frac1x(\partial x/\partial T)_J=\frac1x(\partial S/\partial J)_T$ by the Maxwell relation, and this $\to0$ by (1).
 4. **Absolute zero is unattainable in a finite number of steps.** Cooling by adiabatic pressure reduction follows curves of $S(T)$ at different $P$ which must meet at $T=0$, so each step gets smaller; equivalently $S(0,P)$ is independent of $P$.
 
-**Microscopic meaning.** Statistical mechanics gives $S=k_B\ln g$, $g$ the degeneracy (number of microstates of the same energy), so the third law says $g=1$ at $T=0$: **the ground state is unique**. This fails in classical statistical mechanics (an ideal gas has a degenerate ground state; frustrated spins on a triangular antiferromagnet have a finite zero-temperature entropy) but classical mechanics fails at low $T$ where quantum effects matter; the third law is then the statement that the quantum ground state is unique (provable for non-interacting systems; no general proof with interactions). The temperature at which quantum effects set in is system-specific. The law does **not** apply to **glasses**, frozen supercooled liquids that are effectively but not truly in equilibrium.
+- **Microscopic meaning.** Statistical mechanics gives $S=k_B\ln g$, $g$ the degeneracy (number of microstates of the same energy), so the third law says $g=1$ at $T=0$: **the ground state is unique**.
+- This fails in classical statistical mechanics (an ideal gas has a degenerate ground state; frustrated spins on a triangular antiferromagnet have a finite zero-temperature entropy) but classical mechanics fails at low $T$ where quantum effects matter; the third law is then the statement that the quantum ground state is unique (provable for non-interacting systems; no general proof with interactions).
+- The temperature at which quantum effects set in is system-specific. The law does **not** apply to **glasses**, frozen supercooled liquids that are effectively but not truly in equilibrium.
 
 > [!example] The two-level system respects it (🔵, recomputed)
-> $N$ independent two-level particles with splitting $\varepsilon$ (per particle, $k_B=1$): $S/k_B=\ln(1+e^{-x})+x/(e^x+1)$, $x=\varepsilon/k_BT$. As $T\to0$: $S\to0$ (the unique ground state, $g=1$); as $T\to\infty$: $S\to\ln2$ (both levels equally likely). The heat capacity $C/k_B=x^2e^x/(e^x+1)^2$ vanishes at both ends and peaks at $0.439$ at $k_BT=0.417\varepsilon$ (the **Schottky anomaly**); the vanishing at low $T$ is consequence 2. See [[TH06 From Kinetic Theory to Statistical Mechanics]].
+> - $N$ independent two-level particles with splitting $\varepsilon$ (per particle, $k_B=1$): $S/k_B=\ln(1+e^{-x})+x/(e^x+1)$, $x=\varepsilon/k_BT$.
+> - As $T\to0$: $S\to0$ (the unique ground state, $g=1$); as $T\to\infty$: $S\to\ln2$ (both levels equally likely).
+> - The heat capacity $C/k_B=x^2e^x/(e^x+1)^2$ vanishes at both ends and peaks at $0.439$ at $k_BT=0.417\varepsilon$ (the **Schottky anomaly**); the vanishing at low $T$ is consequence 2.
+> - See [[TH06 From Kinetic Theory to Statistical Mechanics]].
 
 > [!pitfall] Zero is not the target but the limit
 > The third law concerns the **limit** $T\to0$ with equilibrium maintained; it says nothing about glasses or about systems whose ground state is degenerate for exact symmetry reasons. Unattainability is a separate (weaker) statement that follows from the entropy curves meeting at $T=0$.
@@ -227,7 +260,14 @@ $$
 (\partial_x S)_T=-(\partial_T J)_x,\quad
 (\partial_J S)_T=(\partial_T x)_J .
 $$
-For pressure work $x=V$ and $J=-P$. At fixed $T$, the mixed derivatives of $G(T,P,n)$ yield $(\partial\mu/\partial P)_{T,n}=(\partial V/\partial n)_{T,P}$. In a pure extensive phase the latter is $V/n$. For a mixture it is the [[Partial Molar Property|partial molar volume]]. The scaling argument behind this step is the [[Euler Relation and Extensivity|Euler relation]].
+- For pressure work $x=V$ and $J=-P$.
+- At fixed $T$, the mixed derivatives of $G(T,P,n)$ yield
+
+  $$
+  (\partial\mu/\partial P)_{T,n}=(\partial V/\partial n)_{T,P}.
+  $$
+- In a pure extensive phase the latter is $V/n$. For a mixture it is the [[Partial Molar Property|partial molar volume]].
+- The scaling argument behind this step is the [[Euler Relation and Extensivity|Euler relation]].
 
 ## Map of this chapter
 > [!connection] How TH05 connects

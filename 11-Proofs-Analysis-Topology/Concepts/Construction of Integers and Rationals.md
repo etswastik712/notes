@@ -16,7 +16,8 @@ tags: [subject/analysis, type/concept, extra/book, src/ai-notes, status/draft]
 > 🟡 **extra · book:** [[proofs-prems-topo.pdf#page=64|AI notes ch. 14]].
 
 > [!definition] Definition
-> $\mathbb Z=(\mathbb N\times\mathbb N)/{\sim}$, $(a,b)\sim(c,d)\iff a+d=c+b$. $\mathbb Q=\{(a,b):b\ne0\}/{\sim}$, $(a,b)\sim(c,d)\iff ad=bc$. Operations are defined on representatives and checked to be well defined.
+> - $\mathbb Z=(\mathbb N\times\mathbb N)/{\sim}$, $(a,b)\sim(c,d)\iff a+d=c+b$. $\mathbb Q=\{(a,b):b\ne0\}/{\sim}$, $(a,b)\sim(c,d)\iff ad=bc$.
+> - Operations are defined on representatives and checked to be well defined.
 
 > [!intuition] In one picture
 > Integers are differences $a-b$ and rationals are fractions $a/b$, with different pairs naming the same number.

@@ -16,7 +16,13 @@ tags: [subject/diff-geometry, type/concept, taught, src/lecture-notes, src/book,
 > 🟢 **taught:** week 2 post: tangent spaces 'calculated in local coordinates'; HW2 Q3; HW3 Q1.
 
 > [!definition] Definition
-> For a chart $(U,\varphi=(x^i))$: $\dfrac{\partial}{\partial x^i}\Big|_pf=\dfrac{\partial(f\circ\varphi^{-1})}{\partial x^i}(\varphi(p))$. They form a basis of $T_pM$; the components of $v$ are $v^i=v(x^i)$.
+> For a chart $(U,\varphi=(x^i))$:
+>
+> $$
+> \dfrac{\partial}{\partial x^i}\Big|_pf=\dfrac{\partial(f\circ\varphi^{-1})}{\partial x^i}(\varphi(p)).
+> $$
+>
+> They form a basis of $T_pM$; the components of $v$ are $v^i=v(x^i)$.
 
 > [!intuition] In one picture
 > The $n$ rules 'differentiate along the $i$-th coordinate line', one for each coordinate of the chart.

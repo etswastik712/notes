@@ -61,7 +61,9 @@ flowchart LR
 > Every smooth potential looks like a parabola at its bottom, so every small vibration (molecular bonds, lattice phonons, light modes) is an oscillator. Solve this and you have solved the leading behaviour of all of them.
 
 $$V(x)=\tfrac12m\omega^2x^2,\qquad\hat H=\frac{\hat p^2}{2m}+\tfrac12m\omega^2\hat x^2 .$$
-Classically a mass on a spring of constant $k=m\omega^2$ oscillates with angular frequency $\omega$ and energy $E=\tfrac12m\omega^2A^2$ for **any** amplitude $A$. The potential is the first useful approximation to **any** smooth well: near a minimum $x_0$, $V(x)\approx V(x_0)+\tfrac12V''(x_0)(x-x_0)^2$, so small vibrations of molecules, crystals and fields all look like oscillators with $\omega=\sqrt{V''(x_0)/m}$. The quantum problem asks which energies are allowed and what the states look like.
+- Classically a mass on a spring of constant $k=m\omega^2$ oscillates with angular frequency $\omega$ and energy $E=\tfrac12m\omega^2A^2$ for **any** amplitude $A$.
+- The potential is the first useful approximation to **any** smooth well: near a minimum $x_0$, $V(x)\approx V(x_0)+\tfrac12V''(x_0)(x-x_0)^2$, so small vibrations of molecules, crystals and fields all look like oscillators with $\omega=\sqrt{V''(x_0)/m}$.
+- The quantum problem asks which energies are allowed and what the states look like.
 
 The lecture opens with a classical question: ***what is the classical probability of finding the mass at $x$, and where is it peaked?***
 
@@ -83,13 +85,22 @@ The lecture opens with a classical question: ***what is the classical probabilit
 > $\hat a_+$ adds one quantum $\hbar\omega$ of energy, $\hat a_-$ removes one. The algebra $[\hat a_-,\hat a_+]=1$ is the statement that the steps are all the same height.
 
 > [!intuition] Why these operators? (the lecture's factorisation, p.2)
-> $\hat H=\frac1{2m}\big[\hat p^2+(m\omega\hat x)^2\big]$ is a **sum of two squares**, and a sum of squares factorises over the complex numbers: $a^2+b^2=(ia+b)(-ia+b)$. Put $a=\hat p$, $b=m\omega\hat x$ and the two factors are exactly $\hat a_\mp$ up to the constant $\sqrt{2\hbar m\omega}$. Because $\hat x$ and $\hat p$ do not commute the factorisation is not exact: the cross terms leave the commutator, which is the $\pm\tfrac12$ in $\hat H=\hbar\omega(\hat a_\pm\hat a_\mp\pm\tfrac12)$ (§3).
+> - $\hat H=\frac1{2m}\big[\hat p^2+(m\omega\hat x)^2\big]$ is a **sum of two squares**, and a sum of squares factorises over the complex numbers: $a^2+b^2=(ia+b)(-ia+b)$.
+> - Put $a=\hat p$, $b=m\omega\hat x$ and the two factors are exactly $\hat a_\mp$ up to the constant $\sqrt{2\hbar m\omega}$.
+> - Because $\hat x$ and $\hat p$ do not commute the factorisation is not exact: the cross terms leave the commutator, which is the $\pm\tfrac12$ in $\hat H=\hbar\omega(\hat a_\pm\hat a_\mp\pm\tfrac12)$ (§3).
 
 $$\boxed{\ \hat a_+=\frac1{\sqrt{2\hbar m\omega}}\big(m\omega\hat x-i\hat p\big),\qquad\hat a_-=\frac1{\sqrt{2\hbar m\omega}}\big(m\omega\hat x+i\hat p\big)\ }$$
 They are Hermitian conjugates of one another, $\int f^*\,\hat a_\mp g\,\mathrm dx=\int(\hat a_\pm f)^*g\,\mathrm dx$ (Tutorial eq. 5; the lecture proves it on p.9 by integrating by parts, see §5), and they are **not** Hermitian themselves, so they are not observables.
 
 > [!derivation] Derivation · The commutator $[\hat a_-,\hat a_+]=1$ (Tutorial eq. 3)
-> $$[\hat a_-,\hat a_+]=\frac1{2\hbar m\omega}\big[m\omega\hat x+i\hat p,\ m\omega\hat x-i\hat p\big]=\frac1{2\hbar m\omega}\Big(-im\omega[\hat x,\hat p]+im\omega[\hat p,\hat x]\Big)=\frac{-2im\omega\,(i\hbar)}{2\hbar m\omega}=1 .$$
+> $$
+> \begin{aligned}
+> [\hat a_-,\hat a_+]&=\frac1{2\hbar m\omega}\big[m\omega\hat x+i\hat p,\ m\omega\hat x-i\hat p\big]\\
+> &=\frac1{2\hbar m\omega}\Big(-im\omega[\hat x,\hat p]+im\omega[\hat p,\hat x]\Big)\\
+> &=\frac{-2im\omega\,(i\hbar)}{2\hbar m\omega}\\
+> &=1 .
+> \end{aligned}
+> $$
 > (Only the cross terms survive and each gives $m\omega\hbar$.) I checked it on $\psi_0$ symbolically.
 
 Inverting (add and subtract the two definitions), which is needed for expectation values (§6, §9, §10; lecture p.12, Tutorial III eqs. 5–6):
@@ -103,15 +114,31 @@ $$\boxed{\ \hat H=\hbar\omega\Big(\hat a_+\hat a_-+\tfrac12\Big)=\hbar\omega\Big
 > [!derivation] Derivation · Why: the lecture's route through $\hat a_-\hat a_+$ (p.3)
 > **1.** Multiply the factors in the order $\hat a_-\hat a_+$:
 > $$\hat a_-\hat a_+=\frac1{2\hbar m\omega}\Big[\hat p^2+(m\omega\hat x)^2\Big]-\frac{im\omega}{2\hbar m\omega}\big[\hat x\hat p-\hat p\hat x\big]=\frac{\hat H}{\hbar\omega}-\frac i{2\hbar}[\hat x,\hat p]=\frac{\hat H}{\hbar\omega}-\frac i{2\hbar}(i\hbar)=\frac{\hat H}{\hbar\omega}+\frac12 ,$$
-> so $\hat H=\hbar\omega(\hat a_-\hat a_+-\tfrac12)$.
+> so
+>
+> $$
+> \hat H=\hbar\omega(\hat a_-\hat a_+-\tfrac12).
+> $$
 >
 > **2.** The same steps in the other order give $\hat H=\hbar\omega(\hat a_+\hat a_-+\tfrac12)$, and subtracting the two,
-> $$[\hat a_-,\hat a_+]=\hat a_-\hat a_+-\hat a_+\hat a_-=\Big(\frac{\hat H}{\hbar\omega}+\frac12\Big)-\Big(\frac{\hat H}{\hbar\omega}-\frac12\Big)=1$$
+> $$
+> \begin{aligned}
+> [\hat a_-,\hat a_+]&=\hat a_-\hat a_+-\hat a_+\hat a_-\\
+> &=\Big(\frac{\hat H}{\hbar\omega}+\frac12\Big)-\Big(\frac{\hat H}{\hbar\omega}-\frac12\Big)\\
+> &=1
+> \end{aligned}
+> $$
 > (the lecture gets the commutator this way, as a corollary, rather than directly as in §2).
 
 > [!derivation] Derivation · The other order, written out (🔵)
 > **1.** $$\hat a_+\hat a_-=\frac1{2\hbar m\omega}\big(m\omega\hat x-i\hat p\big)\big(m\omega\hat x+i\hat p\big)=\frac1{2\hbar m\omega}\Big(m^2\omega^2\hat x^2+\hat p^2+im\omega[\hat x,\hat p]\Big)=\frac1{2\hbar m\omega}\Big(m^2\omega^2\hat x^2+\hat p^2\Big)-\frac12 ,$$
-> using $[\hat x,\hat p]=i\hbar$. Multiply by $\hbar\omega$: $\hbar\omega\,\hat a_+\hat a_-=\frac{\hat p^2}{2m}+\tfrac12m\omega^2\hat x^2-\tfrac12\hbar\omega=\hat H-\tfrac12\hbar\omega$.
+> using $[\hat x,\hat p]=i\hbar$.
+>
+> Multiply by $\hbar\omega$:
+>
+> $$
+> \hbar\omega\,\hat a_+\hat a_-=\frac{\hat p^2}{2m}+\tfrac12m\omega^2\hat x^2-\tfrac12\hbar\omega=\hat H-\tfrac12\hbar\omega.
+> $$
 >
 > **2.** The second form follows from $\hat a_-\hat a_+=\hat a_+\hat a_-+1$.
 
@@ -136,7 +163,11 @@ The operator $\hat N=\hat a_+\hat a_-$ is the **number operator**: $\hat H=\hbar
 > [!proof] Proof · The lecture's direct proof, with no commutators of $\hat H$ (pp.4–5)
 > Let $\psi_n$ be *any* eigenstate, $\hat H\psi_n=E_n\psi_n$ (the lecture stresses: "we haven't actually found them" yet). Use $\hat H=\hbar\omega(\hat a_+\hat a_-+\tfrac12)$ on $\hat a_+\psi_n$, move $\hat a_+$ to the left with $\hat a_-\hat a_+=\hat a_+\hat a_-+1$, and recognise $\hat H$ again:
 > $$\begin{aligned}\hat H(\hat a_+\psi_n)&=\hbar\omega\big(\hat a_+\hat a_-+\tfrac12\big)\hat a_+\psi_n=\hbar\omega\,\hat a_+\big(\hat a_-\hat a_++\tfrac12\big)\psi_n=\hbar\omega\,\hat a_+\big(\hat a_+\hat a_-+1+\tfrac12\big)\psi_n\\&=\hat a_+\big(\hat H+\hbar\omega\big)\psi_n=(E_n+\hbar\omega)\,(\hat a_+\psi_n).\end{aligned}$$
-> For $\hat a_-$ use $\hat H=\hbar\omega(\hat a_-\hat a_+-\tfrac12)$ and $\hat a_+\hat a_-=\hat a_-\hat a_+-1$ to get $\hat H(\hat a_-\psi_n)=(E_n-\hbar\omega)(\hat a_-\psi_n)$.
+> For $\hat a_-$ use $\hat H=\hbar\omega(\hat a_-\hat a_+-\tfrac12)$ and $\hat a_+\hat a_-=\hat a_-\hat a_+-1$ to get
+>
+> $$
+> \hat H(\hat a_-\psi_n)=(E_n-\hbar\omega)(\hat a_-\psi_n).
+> $$
 >
 > **Consequences stated in the lecture.** (1) If $\psi_n$ is an eigenstate, so are $\hat a_+\psi_n$, $\hat a_-\psi_n$ and every $(\hat a_\pm)^k\psi_n$. (2) The eigenvalues are separated by $\hbar\omega$, "the energy unit of the system". The argument assumes an eigenstate exists and never says it is normalised or non-zero: both are settled in §5.
 
@@ -149,7 +180,9 @@ The operator $\hat N=\hat a_+\hat a_-$ is the **number operator**: $\hat H=\hbar
 >
 > **2.** The relation $[H,a]=-\hbar\omega a$ means that whenever $a\psi$ is nonzero it is an eigenvector one spacing lower. Infinite nonzero lowering would contradict the bound after finitely many steps.
 >
-> **3.** Hence a last nonzero vector satisfies $a\psi_0=0$. Substitution in the Hamiltonian gives $E_0=\hbar\omega/2$. This establishes the bottom rung from positivity without guessing a wavefunction.
+> **3.** Hence a last nonzero vector satisfies $a\psi_0=0$.
+>
+> - Substitution in the Hamiltonian gives $E_0=\hbar\omega/2$. This establishes the bottom rung from positivity without guessing a wavefunction.
 
 ## 5. The spectrum and the wavefunctions
 <span class="scope-taught">taught</span> *[[Harmonic_oscillator.pdf#page=6|oscillator lecture pp.6–11]]; Tutorial II, Problem 2*
@@ -157,9 +190,19 @@ The operator $\hat N=\hat a_+\hat a_-$ is the **number operator**: $\hat H=\hbar
 > [!intuition] Equal spacing
 > $E_n=(n+\tfrac12)\hbar\omega$ is a ruler with evenly spaced marks, the quantum image of 'the period does not depend on the amplitude'.
 
-**The ladder must stop at the bottom.** Applying $\hat a_-$ repeatedly lowers $E$ by $\hbar\omega$ each time, but energy cannot go below the bottom of the potential ($E>V_{\min}=0$, [[QM04 The Particle in a Box]]). More directly, $\langle\psi|\hat H|\psi\rangle=\hbar\omega\big(\|\hat a_-\psi\|^2+\tfrac12\big)\ge\tfrac12\hbar\omega$. So the descent must end at some state $\psi_0$. The only way it can end is $\hat a_-\psi_0=0$: by §4, if $\hat a_-\psi_0$ were non-zero it would be an eigenstate with energy $E_0-\hbar\omega$, one more rung down, and $\psi_0$ would not be the bottom.
+- **The ladder must stop at the bottom.** Applying $\hat a_-$ repeatedly lowers $E$ by $\hbar\omega$ each time, but energy cannot go below the bottom of the potential ($E>V_{\min}=0$, [[QM04 The Particle in a Box]]).
+- More directly,
 
-**Why there is only one ladder.** Start from *any* eigenstate and lower it repeatedly: you must reach a state annihilated by $\hat a_-$. Below we find that $\hat a_-\psi=0$ is a first-order equation with exactly **one** normalisable solution, the Gaussian. So every eigenstate lies on the ladder built on that one Gaussian, every energy is $E_0+n\hbar\omega$ with $n$ a whole number, and no level is degenerate. Without this step the algebra would allow several ladders offset from each other, say one at $0.3\hbar\omega,\ 1.3\hbar\omega,\dots$.
+  $$
+  \langle\psi|\hat H|\psi\rangle=\hbar\omega\big(\|\hat a_-\psi\|^2+\tfrac12\big)\ge\tfrac12\hbar\omega.
+  $$
+- So the descent must end at some state $\psi_0$.
+- The only way it can end is $\hat a_-\psi_0=0$: by §4, if $\hat a_-\psi_0$ were non-zero it would be an eigenstate with energy $E_0-\hbar\omega$, one more rung down, and $\psi_0$ would not be the bottom.
+
+- **Why there is only one ladder.** Start from *any* eigenstate and lower it repeatedly: you must reach a state annihilated by $\hat a_-$.
+- Below we find that $\hat a_-\psi=0$ is a first-order equation with exactly **one** normalisable solution, the Gaussian.
+- So every eigenstate lies on the ladder built on that one Gaussian, every energy is $E_0+n\hbar\omega$ with $n$ a whole number, and no level is degenerate.
+- Without this step the algebra would allow several ladders offset from each other, say one at $0.3\hbar\omega,\ 1.3\hbar\omega,\dots$.
 
 > [!derivation] Derivation · The ground state
 > **1.** $\hat a_-\psi_0=0$ means $\big(m\omega x+\hbar\,\tfrac{\mathrm d}{\mathrm dx}\big)\psi_0=0$, i.e. $\dfrac{\mathrm d\psi_0}{\psi_0}=-\dfrac{m\omega}\hbar\,x\,\mathrm dx$ (lecture pp.6–7: "we solved a first-order differential equation", not the second-order Schrödinger equation).
@@ -179,10 +222,20 @@ The operator $\hat N=\hat a_+\hat a_-$ is the **number operator**: $\hat H=\hbar
 > $$\int(\hat a_-\psi_n)^*(\hat a_-\psi_n)\,\mathrm dx=|d_n|^2\int\psi_{n-1}^*\psi_{n-1}\,\mathrm dx=|d_n|^2=n\ \Rightarrow\ \boxed{d_n=\sqrt n},\qquad|c_n|^2=n+1\ \Rightarrow\ \boxed{c_n=\sqrt{n+1}}$$
 > (phases chosen real).
 >
-> **3.** Hence $\psi_{n+1}=\hat a_+\psi_n/\sqrt{n+1}$, so $\psi_1=\hat a_+\psi_0$, $\psi_2=\frac1{\sqrt2}\hat a_+\psi_1=\frac1{\sqrt2}(\hat a_+)^2\psi_0$, $\psi_3=\frac1{\sqrt{3\cdot2}}(\hat a_+)^3\psi_0$ and, by induction, $\psi_n=\dfrac1{\sqrt{n!}}(\hat a_+)^n\psi_0$. Checked with `sympy` for $n\le6$: $\hat a_+\psi_n/\psi_{n+1}=\sqrt{n+1}$ and $\hat a_-\psi_n/\psi_{n-1}=\sqrt n$; the identity holds for all $n,m\le4$.
+> **3.** Hence $\psi_{n+1}=\hat a_+\psi_n/\sqrt{n+1}$, so $\psi_1=\hat a_+\psi_0$, $\psi_2=\frac1{\sqrt2}\hat a_+\psi_1=\frac1{\sqrt2}(\hat a_+)^2\psi_0$, $\psi_3=\frac1{\sqrt{3\cdot2}}(\hat a_+)^3\psi_0$ and, by induction,
+>
+> $$
+> \psi_n=\dfrac1{\sqrt{n!}}(\hat a_+)^n\psi_0.
+> $$
+>
+> Checked with `sympy` for $n\le6$: $\hat a_+\psi_n/\psi_{n+1}=\sqrt{n+1}$ and $\hat a_-\psi_n/\psi_{n-1}=\sqrt n$; the identity holds for all $n,m\le4$.
 
 > [!verify] A sign slip on page 9 of the lecture
-> The first line of the identity on [[Harmonic_oscillator.pdf#page=9|p.9]] writes the raising operator as $\hbar\,\partial_x+m\omega x$ (and drops the $1/\sqrt{2\hbar m\omega}$). With $\hat p=-i\hbar\partial_x$ the definition on p.2, $\hat a_+\propto-i\hat p+m\omega\hat x$, gives $-\hbar\,\partial_x+m\omega x$; the page's plus sign is the sign of $\hat a_-$ (p.6 uses it correctly for $\hat a_-\psi_0=0$). The **conclusions** on p.9 are right. With the page's sign the identity fails: $\int\psi_0\,(\hat a'\psi_1)\,\mathrm dx-\int(\hat a_-\psi_0)\psi_1\,\mathrm dx=1\ne0$ (`scripts/qm_numbers.py`). The sign used here is the one that makes the identity true.
+> - The first line of the identity on [[Harmonic_oscillator.pdf#page=9|p.9]] writes the raising operator as $\hbar\,\partial_x+m\omega x$ (and drops the $1/\sqrt{2\hbar m\omega}$).
+> - With $\hat p=-i\hbar\partial_x$ the definition on p.2, $\hat a_+\propto-i\hat p+m\omega\hat x$, gives $-\hbar\,\partial_x+m\omega x$; the page's plus sign is the sign of $\hat a_-$ (p.6 uses it correctly for $\hat a_-\psi_0=0$).
+> - The **conclusions** on p.9 are right.
+> - With the page's sign the identity fails: $\int\psi_0\,(\hat a'\psi_1)\,\mathrm dx-\int(\hat a_-\psi_0)\psi_1\,\mathrm dx=1\ne0$ (`scripts/qm_numbers.py`).
+> - The sign used here is the one that makes the identity true.
 
 **Explicit states** (Problem 2). With $\xi=\sqrt{m\omega/\hbar}\,x$ and $\hat a_+=\frac1{\sqrt2}\big(\xi-\mathrm d/\mathrm d\xi\big)$:
 $$\psi_1=\Big(\frac{m\omega}{\pi\hbar}\Big)^{1/4}\sqrt2\,\xi\,e^{-\xi^2/2},\qquad\psi_2=\Big(\frac{m\omega}{\pi\hbar}\Big)^{1/4}\frac{2\xi^2-1}{\sqrt2}\,e^{-\xi^2/2}.$$
@@ -200,11 +253,15 @@ $$\psi_1=\Big(\frac{m\omega}{\pi\hbar}\Big)^{1/4}\sqrt2\,\xi\,e^{-\xi^2/2},\qqua
 ## 6. Sketches, $\langle x\rangle$ and a superposition
 <span class="scope-taught">taught</span> *Tutorial II, Problem 3; [[Harmonic_oscillator.pdf#page=12|oscillator lecture pp.12–13]] for the expectation values* · <span class="scope-extra-beyond">extra · beyond</span> *the superposition dynamics (not in the lecture)*
 
-**Eigenstates.** $\psi_0,\psi_1,\psi_2$ are real; $|\psi_n|^2$ is **symmetric** about the origin (even $\times$ even, or odd $\times$ odd), so $\int x|\psi_n|^2\mathrm dx=0$: $\langle x\rangle=0$ for every $n$ (the same follows from parity: $\hat x$ is odd, $\psi_n^2$ even). The lecture (p.12) gets $\langle x\rangle=\langle p\rangle=0$ **algebraically**: $\hat x\propto\hat a_++\hat a_-$ and $\hat p\propto\hat a_+-\hat a_-$ map $\psi_n$ to multiples of $\psi_{n\pm1}$, which are orthogonal to $\psi_n$, so $\int\psi_n^*(\hat a_+\pm\hat a_-)\psi_n\,\mathrm dx=0$ (this also covers $\langle p\rangle$, which parity alone does not give as quickly). $\psi_0$ has no node and one hump; $\psi_1$ is odd with a node at $0$ and two humps; $\psi_2$ is even with nodes at $x=\pm\sqrt{\hbar/2m\omega}$ and three humps (the outer two larger).
+- **Eigenstates.** $\psi_0,\psi_1,\psi_2$ are real; $|\psi_n|^2$ is **symmetric** about the origin (even $\times$ even, or odd $\times$ odd), so $\int x|\psi_n|^2\mathrm dx=0$: $\langle x\rangle=0$ for every $n$ (the same follows from parity: $\hat x$ is odd, $\psi_n^2$ even).
+- The lecture (p.12) gets $\langle x\rangle=\langle p\rangle=0$ **algebraically**: $\hat x\propto\hat a_++\hat a_-$ and $\hat p\propto\hat a_+-\hat a_-$ map $\psi_n$ to multiples of $\psi_{n\pm1}$, which are orthogonal to $\psi_n$, so $\int\psi_n^*(\hat a_+\pm\hat a_-)\psi_n\,\mathrm dx=0$ (this also covers $\langle p\rangle$, which parity alone does not give as quickly).
+- $\psi_0$ has no node and one hump; $\psi_1$ is odd with a node at $0$ and two humps; $\psi_2$ is even with nodes at $x=\pm\sqrt{\hbar/2m\omega}$ and three humps (the outer two larger).
 
 **A superposition.** $\psi=\frac1{\sqrt2}(\psi_0+\psi_1)$ is not an energy eigenstate. At $t=0$ it is **not symmetric**: $\psi_0$ and $\psi_1$ add on the side $x>0$ (both positive) and nearly cancel on $x<0$, so the density is shifted to the right and $\langle x\rangle>0$. With the time factors,
 $$|\Psi|^2=\tfrac12\psi_0^2+\tfrac12\psi_1^2+\psi_0\psi_1\cos\omega t,\qquad\langle x\rangle(t)=\sqrt{\frac\hbar{2m\omega}}\ \cos\omega t ,$$
-using $\langle\psi_0|\hat x|\psi_1\rangle=\sqrt{\hbar/2m\omega}$ (from $\hat x=\sqrt{\hbar/2m\omega}(\hat a_++\hat a_-)$; checked). So the answer to "will you get the same $\langle x\rangle$ as for $\psi_0$ or $\psi_1$?" is **no**: the expectation oscillates at the classical frequency $\omega$, as a classical oscillator would (Fig. QM5.1C). A stationary state never moves; **two energies are needed for motion**.
+- using $\langle\psi_0|\hat x|\psi_1\rangle=\sqrt{\hbar/2m\omega}$ (from $\hat x=\sqrt{\hbar/2m\omega}(\hat a_++\hat a_-)$; checked).
+- So the answer to "will you get the same $\langle x\rangle$ as for $\psi_0$ or $\psi_1$?" is **no**: the expectation oscillates at the classical frequency $\omega$, as a classical oscillator would (Fig. QM5.1C).
+- A stationary state never moves; **two energies are needed for motion**.
 
 > [!example] A superposition of two even states (🔵)
 > For $\psi=(\psi_0+\psi_2)/\sqrt2$ the parity of both is even, so $\langle x\rangle=0$ at all times, but the **width** breathes: with $\langle\psi_0|\hat x^2|\psi_2\rangle=\frac{\sqrt2\hbar}{2m\omega}$ and $\langle x^2\rangle_{0,2}=\frac\hbar{2m\omega}\{1,5\}$,
@@ -214,7 +271,13 @@ using $\langle\psi_0|\hat x|\psi_1\rangle=\sqrt{\hbar/2m\omega}$ (from $\hat x=\
 > [!derivation] Derivation · $\langle x^2\rangle$ and $\langle p^2\rangle$ by ladders (lecture pp.12–13)
 > **1.** $\hat x^2=\dfrac\hbar{2m\omega}\big(\hat a_+^2+\hat a_-^2+\hat a_+\hat a_-+\hat a_-\hat a_+\big)$. In $\int\psi_n^*(\cdots)\psi_n\,\mathrm dx$ the terms $\hat a_\pm^2$ shift $n$ by $\pm2$ and give $0$ by orthogonality; $\hat a_+\hat a_-\psi_n=n\psi_n$ and $\hat a_-\hat a_+\psi_n=(n+1)\psi_n$ give $n$ and $n+1$.
 >
-> **2.** Hence $\langle x^2\rangle=\dfrac\hbar{2m\omega}(2n+1)$. Likewise $\hat p^2=-\dfrac{m\hbar\omega}2(\hat a_+-\hat a_-)^2$ $=-\dfrac{m\hbar\omega}2\big(\hat a_+^2+\hat a_-^2-\hat a_+\hat a_--\hat a_-\hat a_+\big)$ has its cross terms with a minus sign inside the bracket **and** an overall minus in front, so the diagonal part is $+\big(n+(n+1)\big)$ and $\langle p^2\rangle=\dfrac{m\hbar\omega}2(2n+1)$ (the lecture's last line).
+> **2.** Hence
+>
+> $$
+> \langle x^2\rangle=\dfrac\hbar{2m\omega}(2n+1).
+> $$
+>
+> Likewise $\hat p^2=-\dfrac{m\hbar\omega}2(\hat a_+-\hat a_-)^2$ $=-\dfrac{m\hbar\omega}2\big(\hat a_+^2+\hat a_-^2-\hat a_+\hat a_--\hat a_-\hat a_+\big)$ has its cross terms with a minus sign inside the bracket **and** an overall minus in front, so the diagonal part is $+\big(n+(n+1)\big)$ and $\langle p^2\rangle=\dfrac{m\hbar\omega}2(2n+1)$ (the lecture's last line).
 
 > [!example] Uncertainties of $\psi_n$ (checked)
 > $\langle x^2\rangle=(n+\tfrac12)\dfrac\hbar{m\omega}$, $\langle p^2\rangle=(n+\tfrac12)m\hbar\omega$ (`sympy`, $n\le5$: both equal $(2n+1)$ times $\hbar/2m\omega$ and $m\hbar\omega/2$), so
@@ -247,7 +310,9 @@ That the ground state has no nodes is a standard property of the lowest state of
 > $$\tilde f(k)=\frac1{\sqrt{2\pi}}\sqrt{2\pi\sigma^2}\;e^{(-ik)^2\sigma^2/2}=\sigma\,e^{-\sigma^2k^2/2}.$$
 > It is **again a Gaussian**, with width parameter $1/\sigma$: a narrow $f$ (small $\sigma$) has a broad $\tilde f$, and the product of the two width parameters is $1$.
 
-For the normalised packet $\psi=(2\pi\sigma_x^2)^{-1/4}e^{-x^2/4\sigma_x^2}$ (Tutorial P6), $\tilde\psi=(2\sigma_x^2/\pi)^{1/4}e^{-\sigma_x^2k^2}$, $\Delta x=\sigma_x$, $\Delta p=\hbar/2\sigma_x$ and $\Delta x\,\Delta p=\hbar/2$, which is why the Gaussian is the canonical packet. The oscillator ground state is exactly this Gaussian with $\sigma_x=\sqrt{\hbar/2m\omega}$; its momentum-space wavefunction is also a Gaussian with $\Delta p=\sqrt{m\hbar\omega/2}$. **The ground state treats $x$ and $p$ symmetrically** (in units where $m\omega=\hbar$ it is its own Fourier transform).
+- For the normalised packet $\psi=(2\pi\sigma_x^2)^{-1/4}e^{-x^2/4\sigma_x^2}$ (Tutorial P6), $\tilde\psi=(2\sigma_x^2/\pi)^{1/4}e^{-\sigma_x^2k^2}$, $\Delta x=\sigma_x$, $\Delta p=\hbar/2\sigma_x$ and $\Delta x\,\Delta p=\hbar/2$, which is why the Gaussian is the canonical packet.
+- The oscillator ground state is exactly this Gaussian with $\sigma_x=\sqrt{\hbar/2m\omega}$; its momentum-space wavefunction is also a Gaussian with $\Delta p=\sqrt{m\hbar\omega/2}$.
+- **The ground state treats $x$ and $p$ symmetrically** (in units where $m\omega=\hbar$ it is its own Fourier transform).
 
 ## 9. Quantum versus classical, and real vibrations
 <span class="scope-extra-beyond">extra · beyond</span> *all numbers recomputed here*
@@ -255,7 +320,10 @@ For the normalised packet $\psi=(2\pi\sigma_x^2)^{-1/4}e^{-x^2/4\sigma_x^2}$ (Tu
 > [!intuition] Where the classical picture reappears
 > For large $n$ the quantum density, averaged over its fast wiggles, matches the classical probability to be found at $x$, $\propto1/\sqrt{x_t^2-x^2}$: a swinging mass spends most time at the turning points where it moves slowest.
 
-**Forbidden regions.** A classical oscillator with energy $E_n$ cannot go beyond the turning points $x_t=\sqrt{(2n+1)\hbar/m\omega}$. The quantum state does: for $\psi_0$, $P(|x|>x_t)=\operatorname{erfc}(1)=15.7\%$; for $n=1,2,5$ it is $11.2\%,\ 9.5\%,\ 7.4\%$. The penetration is the same effect that makes finite wells lower than infinite wells ([[QM04 The Particle in a Box]]) and, for barriers, produces tunnelling. As $n$ grows the density approaches the classical $1/\pi\sqrt{x_t^2-x^2}$ on average (Fig. QM5.1B): the **correspondence principle**.
+- **Forbidden regions.** A classical oscillator with energy $E_n$ cannot go beyond the turning points $x_t=\sqrt{(2n+1)\hbar/m\omega}$.
+- The quantum state does: for $\psi_0$, $P(|x|>x_t)=\operatorname{erfc}(1)=15.7\%$; for $n=1,2,5$ it is $11.2\%,\ 9.5\%,\ 7.4\%$.
+- The penetration is the same effect that makes finite wells lower than infinite wells ([[QM04 The Particle in a Box]]) and, for barriers, produces tunnelling.
+- As $n$ grows the density approaches the classical $1/\pi\sqrt{x_t^2-x^2}$ on average (Fig. QM5.1B): the **correspondence principle**.
 
 > [!example] A real vibration (CO), with numbers
 > The carbon monoxide bond has force constant $k\approx1857$ N m$^{-1}$ and reduced mass $\mu=1.14\times10^{-26}$ kg, so $\omega=\sqrt{k/\mu}=4.04\times10^{14}$ rad s$^{-1}$, $\hbar\omega=0.266$ eV ($2144$ cm$^{-1}$, $4.66$ µm; the measured fundamental is about $2143$ cm$^{-1}$). The zero-point amplitude is $\sqrt{\hbar/2\mu\omega}=0.034$ Å, a few per cent of the bond length. At 300 K the population ratio of $n=1$ to $n=0$ is $e^{-\hbar\omega/k_BT}=3\times10^{-5}$: almost every CO molecule is in its vibrational ground state.
@@ -281,7 +349,13 @@ For the normalised packet $\psi=(2\pi\sigma_x^2)^{-1/4}e^{-x^2/4\sigma_x^2}$ (Tu
 > - **$\langle x^2\rangle$: the same method fails.** The integrand $x^2e^{-ax^2}$ is **even**, so symmetry gives nothing, and it has **no elementary antiderivative** (it involves the error function). Use one of the two tricks the sheet suggests:
 >   *by parts*, $u=x$, $\mathrm dv=x\,e^{-ax^2}\mathrm dx$, $v=-e^{-ax^2}/2a$: $\displaystyle\int x^2e^{-ax^2}\mathrm dx=\Big[-\tfrac{x\,e^{-ax^2}}{2a}\Big]_{-\infty}^{\infty}+\frac1{2a}\int e^{-ax^2}\mathrm dx=\frac1{2a}\sqrt{\frac\pi a}$;
 >   or *differentiate under the integral sign*, $\displaystyle\int x^2e^{-ax^2}\mathrm dx=-\frac{\mathrm d}{\mathrm da}\int e^{-ax^2}\mathrm dx=-\frac{\mathrm d}{\mathrm da}\sqrt{\frac\pi a}=\frac{\sqrt\pi}{2a^{3/2}}$.
-> $$\langle x^2\rangle=\sqrt{\frac a\pi}\cdot\frac{\sqrt\pi}{2a^{3/2}}=\frac1{2a}=\boxed{\frac\hbar{2m\omega}}$$
+> $$
+> \begin{aligned}
+> \langle x^2\rangle&=\sqrt{\frac a\pi}\cdot\frac{\sqrt\pi}{2a^{3/2}}\\
+> &=\frac1{2a}\\
+> &=\boxed{\frac\hbar{2m\omega}}
+> \end{aligned}
+> $$
 > in agreement with the ladder result at $n=0$ (§6), and $\Delta x\,\Delta p=\sqrt{\tfrac\hbar{2m\omega}}\sqrt{\tfrac{m\hbar\omega}2}=\tfrac\hbar2$: the ground state saturates the uncertainty principle. (The Gaussian integral itself is [[Gaussian Integral]]; §8.)
 
 > [!example] Problem 3: eigenfunctions of different energies are orthogonal
@@ -292,12 +366,20 @@ For the normalised packet $\psi=(2\pi\sigma_x^2)^{-1/4}e^{-x^2/4\sigma_x^2}$ (Tu
 > 3. By Hermiticity the left sides are equal; subtract: $\big(E_n-E_m^*\big)\int\psi_m^*\psi_n\,\mathrm dx=0$.
 > 4. Taking $m=n$ gives $(E_n-E_n^*)\int|\psi_n|^2\mathrm dx=0$, so $E_n$ is **real**; hence $E_m^*=E_m$, and step 3 reads $(E_n-E_m)\int\psi_m^*\psi_n\,\mathrm dx=0$.
 >
-> Since $E_n\ne E_m$: $\displaystyle\int\psi_m^*\psi_n\,\mathrm dx=0$. $\square$
+> Since $E_n\ne E_m$:
+>
+> $$
+> \displaystyle\int\psi_m^*\psi_n\,\mathrm dx=0.
+> $$
+>
+> $\square$
 >
 > **For the oscillator the ladders give a second proof.** With $\psi_m\propto(\hat a_+)^m\psi_0$ and $m<n$, move the $m$ lowering operators across with the adjoint identity: $\langle\psi_m|\psi_n\rangle\propto\langle\psi_0|(\hat a_-)^m(\hat a_+)^n\psi_0\rangle$. Each $\hat a_-$ passes through the raising operators by $[\hat a_-,\hat a_+]=1$, i.e. $\hat a_-(\hat a_+)^k\psi_0=k(\hat a_+)^{k-1}\psi_0+(\hat a_+)^k\hat a_-\psi_0=k(\hat a_+)^{k-1}\psi_0$, so the expression is $\propto\langle\psi_0|(\hat a_+)^{n-m}\psi_0\rangle=\langle\hat a_-\psi_0|(\hat a_+)^{n-m-1}\psi_0\rangle=0$ because $\hat a_-\psi_0=0$. (`sympy`: $\langle\psi_m|\psi_n\rangle=0$ for all $0\le m<n\le6$, $\langle\psi_n|\psi_n\rangle=1$.)
 
 > [!pitfall] The proof needs $E_n\ne E_m$
-> If two independent eigenfunctions share an energy (a **degenerate** level, like $\pm n$ on the ring, [[QM04 The Particle in a Box]]), the argument says nothing; orthogonal combinations can be chosen (Gram–Schmidt) but are not forced. The 1-D oscillator has no degeneracy, because every eigenstate sits on the single ladder above the unique Gaussian (§5; §7 shows the uniqueness of the ground state from a different angle, [[Ground State Uniqueness]]). So every pair is orthogonal.
+> - If two independent eigenfunctions share an energy (a **degenerate** level, like $\pm n$ on the ring, [[QM04 The Particle in a Box]]), the argument says nothing; orthogonal combinations can be chosen (Gram–Schmidt) but are not forced.
+> - The 1-D oscillator has no degeneracy, because every eigenstate sits on the single ladder above the unique Gaussian (§5; §7 shows the uniqueness of the ground state from a different angle, [[Ground State Uniqueness]]).
+> - So every pair is orthogonal.
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: The harmonic oscillator: eigenstates and a coherent state

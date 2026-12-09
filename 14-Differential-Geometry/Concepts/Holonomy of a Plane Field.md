@@ -16,7 +16,8 @@ tags: [subject/diff-geometry, type/concept, extra/beyond, src/own-notes, status/
 > 🔵 **extra · beyond:** my explanation of the obstruction to integrability (DM16 §3); the interactive tool `dm_contact_holonomy`.
 
 > [!definition] Definition
-> For $D=\ker(dz-A)$, $A=A_1dx+A_2dy$, the horizontal lift of a closed loop ends at $\Delta z=\oint A=\iint dA$ (Stokes). Integrable $\iff dA=0$. For $dA=k\,dx\wedge dy$: $\Delta z=k\cdot$(signed area), quadratic in the loop size.
+> - For $D=\ker(dz-A)$, $A=A_1dx+A_2dy$, the horizontal lift of a closed loop ends at $\Delta z=\oint A=\iint dA$ (Stokes).
+> - Integrable $\iff dA=0$. For $dA=k\,dx\wedge dy$: $\Delta z=k\cdot$(signed area), quadratic in the loop size.
 
 > [!intuition] In one picture
 > Walk once round a loop in the $(x,y)$-plane while staying tangent to the planes: if the planes had integral surfaces you would come back to the same height; if not, you do not.

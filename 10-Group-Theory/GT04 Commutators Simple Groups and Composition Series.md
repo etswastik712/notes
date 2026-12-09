@@ -15,7 +15,9 @@ tags: [subject/group-theory, type/chapter, src/book, src/own-notes, status/draft
 ◀ [[GT03 Cyclic and Abelian Groups and Direct Products]] · [[Group Theory - Course Map|Course Map]] · next: [[GT05 Actions Conjugation and Sylow Theorems]]
 
 > [!info] Source and approach
-> Follows K–S §1.5 (commutators, [[Kurzweil-Stellmacher_Theory of finite groups.pdf#page=37|PDF p.37]]), §1.7 (minimal normal subgroups, PDF p.49) and §1.8 (composition series, PDF p.52); PDF page = printed page + 13. The Jordan–Hölder proof below is the standard induction written out in full; all examples are computed (`scripts/gt_numbers2.py`). Exact theorem numbers of K–S were not re-checked.
+> - Follows K–S §1.5 (commutators, [[Kurzweil-Stellmacher_Theory of finite groups.pdf#page=37|PDF p.37]]), §1.7 (minimal normal subgroups, PDF p.49) and §1.8 (composition series, PDF p.52); PDF page = printed page + 13.
+> - The Jordan–Hölder proof below is the standard induction written out in full; all examples are computed (`scripts/gt_numbers2.py`).
+> - Exact theorem numbers of K–S were not re-checked.
 
 > [!tip] Start here (first read)
 > - **The picture.** Chemists build every molecule from atoms; group theorists try to build every finite group from **simple groups**, the groups that cannot be broken by a quotient ("atoms"). The **commutator subgroup** measures how non-commutative a group is; **composition series** is the recipe that lists the atoms of a group.
@@ -49,7 +51,8 @@ flowchart LR
 
 ## 1. Commutators
 > [!definition] Definitions
-> The **commutator** of $x,y\in G$ is $[x,y]=x^{-1}y^{-1}xy$; it equals $1$ iff $x,y$ commute ($xy=yx\iff x^{-1}y^{-1}xy=1$). The **commutator subgroup** (or **derived subgroup**) is $G'=\langle[x,y]:x,y\in G\rangle$. Notation: $x^g=g^{-1}xg$.
+> - The **commutator** of $x,y\in G$ is $[x,y]=x^{-1}y^{-1}xy$; it equals $1$ iff $x,y$ commute ($xy=yx\iff x^{-1}y^{-1}xy=1$).
+> - The **commutator subgroup** (or **derived subgroup**) is $G'=\langle[x,y]:x,y\in G\rangle$. Notation: $x^g=g^{-1}xg$.
 
 > [!theorem] Theorem 1.1. (a) $G'$ is a **characteristic** (hence normal) subgroup. (b) $G/G'$ is Abelian. (c) For $N\trianglelefteq G$: $G/N$ is Abelian $\iff G'\le N$. Hence **$G/G'$ is the largest Abelian quotient**, and every homomorphism from $G$ to an Abelian group factors uniquely through $G/G'$.
 > *What the proof is doing:* a commutator is *by definition* the thing that measures failure of commutativity, so killing all commutators is exactly what makes the quotient Abelian.
@@ -78,14 +81,17 @@ flowchart LR
 > **3.** Conversely $C_p$ has no subgroups other than $1,C_p$ (Lagrange). ∎
 
 > [!example] The non-Abelian simple groups you will meet
-> $A_5$ (order 60, simple: proved in [[GT05 Actions Conjugation and Sylow Theorems]] by the class-size argument) and, for all $n\ge5$, $A_n$ ([[GT06 Permutation Groups]]). **Hölder (1892): $A_5$ is the smallest non-Abelian simple group**; every non-Abelian group of order $<60$ has a proper non-trivial normal subgroup (Sylow arguments as in the order-12 and order-56 examples of GT05). Next: $|PSL_2(7)|=168$, $|A_6|=360$, $|PSL_2(8)|=504$ (recalled).
+> - $A_5$ (order 60, simple: proved in [[GT05 Actions Conjugation and Sylow Theorems]] by the class-size argument) and, for all $n\ge5$, $A_n$ ([[GT06 Permutation Groups]]).
+> - **Hölder (1892): $A_5$ is the smallest non-Abelian simple group**; every non-Abelian group of order $<60$ has a proper non-trivial normal subgroup (Sylow arguments as in the order-12 and order-56 examples of GT05).
+> - Next: $|PSL_2(7)|=168$, $|A_6|=360$, $|PSL_2(8)|=504$ (recalled).
 
 > [!key] The classification of finite simple groups (statement only)
 > *Every finite simple group is isomorphic to one of: (1) a cyclic group $C_p$; (2) an alternating group $A_n$, $n\ge5$; (3) a finite group of **Lie type** (matrix groups over finite fields, e.g. $PSL_n(q)$ and their cousins); (4) one of **26 sporadic groups**, the largest being the **Monster** of order $\approx8\times10^{53}$ (recalled).* The proof, completed in the early 21st century, is tens of thousands of journal pages by many authors; the K–S preface places the book in this context ("an impressive and convincing demonstration of the strength of its methods") and its later chapters develop techniques used in the classification. It is not proved or used here.
 
 ## 3. Minimal normal subgroups
 > [!definition] Definition
-> A **minimal normal subgroup** of $G$ is a normal subgroup $N\ne1$ such that no normal subgroup of $G$ lies strictly between $1$ and $N$. Every finite $G\ne1$ has one (take a non-trivial normal subgroup of smallest order). Examples (computed): $S_4$: $V_4$; $A_4$: $V_4$; $S_3$: $A_3$; $D_4$: $Z(D_4)=\langle r^2\rangle$.
+> - A **minimal normal subgroup** of $G$ is a normal subgroup $N\ne1$ such that no normal subgroup of $G$ lies strictly between $1$ and $N$.
+> - Every finite $G\ne1$ has one (take a non-trivial normal subgroup of smallest order). Examples (computed): $S_4$: $V_4$; $A_4$: $V_4$; $S_3$: $A_3$; $D_4$: $Z(D_4)=\langle r^2\rangle$.
 
 > [!theorem] Theorem 3.1 (Abelian minimal normal subgroups). If $N$ is an **Abelian** minimal normal subgroup of $G$, then $N$ is an **elementary Abelian $p$-group** ($N\cong C_p^k$) for some prime $p$.
 > *What the proof is doing:* the elements of order dividing $p$ form a subgroup that every automorphism preserves, so it is normal in $G$, and minimality leaves only one possibility.
@@ -106,7 +112,8 @@ flowchart LR
 > **3.** If $G/M$ had a proper non-trivial normal subgroup, its preimage would be a normal subgroup of $G$ strictly between $M$ and $G$ (correspondence theorem), contradicting the choice of $M$; so $G/M$ is simple. Append $G$ to a composition series of $M$ (induction). ∎
 
 > [!theorem] Theorem 4.1 (Jordan–Hölder). Any two composition series of $G$ have the same length, and their composition factors agree up to isomorphism and order.
-> *What the proof is doing:* compare the two largest proper terms $A,B$. If they are equal, induct. If not, they must multiply to the whole group and the two "diamond" quotients $G/A\cong B/(A\cap B)$, $G/B\cong A/(A\cap B)$ match up the factors.
+> - *What the proof is doing:* compare the two largest proper terms $A,B$. If they are equal, induct.
+> - If not, they must multiply to the whole group and the two "diamond" quotients $G/A\cong B/(A\cap B)$, $G/B\cong A/(A\cap B)$ match up the factors.
 
 > [!proof] Proof of Theorem 4.1
 > Induction on $|G|$; $|G|=1$ is trivial. Let $1=G_0<\dots<G_r=G$ and $1=H_0<\dots<H_s=G$ be composition series, $A=G_{r-1}$, $B=H_{s-1}$, both normal in $G$ with $G/A$, $G/B$ simple.
@@ -126,7 +133,9 @@ flowchart LR
 > The factor orders multiply to $|G|$ ($2\cdot2\cdot3\cdot2=24$ for $S_4$).
 
 > [!pitfall] Same atoms, different molecule: the extension problem
-> $C_6$ and $S_3$ both have composition factors $\{C_2,C_3\}$ but are not isomorphic ($C_6$ is Abelian, $S_3$ is not); likewise $D_4$ and $Q_8$ and $C_8$ all have factors $C_2,C_2,C_2$. **The composition factors do not determine the group**: how the factors are glued together is the *extension problem* (semidirect products, [[GT08 Solvable Groups and Complements]]). Nor is the series unique: $C_6$ has two series ($1<C_2<C_6$ and $1<C_3<C_6$) with the same factors in a different order.
+> - $C_6$ and $S_3$ both have composition factors $\{C_2,C_3\}$ but are not isomorphic ($C_6$ is Abelian, $S_3$ is not); likewise $D_4$ and $Q_8$ and $C_8$ all have factors $C_2,C_2,C_2$.
+> - **The composition factors do not determine the group**: how the factors are glued together is the *extension problem* (semidirect products, [[GT08 Solvable Groups and Complements]]).
+> - Nor is the series unique: $C_6$ has two series ($1<C_2<C_6$ and $1<C_3<C_6$) with the same factors in a different order.
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: Permutations: cycles, order and sign

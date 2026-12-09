@@ -16,7 +16,8 @@ tags: [subject/analysis, type/concept, extra/book, src/book, status/draft]
 > 🟡 **extra · book:** Hatcher §1.3.
 
 > [!definition] Definition
-> A homeomorphism $\varphi:E\to E$ with $\pi\circ\varphi=\pi$. They form a group; for a universal covering it is isomorphic to $\pi_1(X)$. A free properly discontinuous action of a discrete group $\Gamma$ has $X\to X/\Gamma$ as covering with deck group $\Gamma$.
+> - A homeomorphism $\varphi:E\to E$ with $\pi\circ\varphi=\pi$. They form a group; for a universal covering it is isomorphic to $\pi_1(X)$.
+> - A free properly discontinuous action of a discrete group $\Gamma$ has $X\to X/\Gamma$ as covering with deck group $\Gamma$.
 
 > [!intuition] In one picture
 > A symmetry of the covering space that shuffles the floors without changing what lies below.

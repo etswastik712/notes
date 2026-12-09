@@ -18,13 +18,19 @@ tags: [subject/qm, type/concept, extra/book, src/book, status/draft]
 > [!result] Result · The bound state
 > For $V(x)=-\alpha\delta(x)$ ($\alpha>0$), the unique bound state has
 > $$E=-\frac{m\alpha^2}{2\hbar^2},\qquad\psi(x)=\sqrt{\frac{m\alpha}{\hbar^2}}\,e^{-m\alpha|x|/\hbar^2}.$$
-> The wavefunction is continuous at $x=0$ but $\psi'$ has a jump: $\psi'(0^+)-\psi'(0^-)=-2m\alpha\psi(0)/\hbar^2$.
+> The wavefunction is continuous at $x=0$ but $\psi'$ has a jump:
+>
+> $$
+> \psi'(0^+)-\psi'(0^-)=-2m\alpha\psi(0)/\hbar^2.
+> $$
 
 > [!intuition] In one picture
 > An infinitely deep, infinitesimally thin attractive well: it supports exactly **one** bound state, whose size is set by $\hbar^2/m\alpha$.
 
 ## Derivation
-Outside $x=0$: $\psi=Be^{-\kappa|x|}$ with $\kappa=\sqrt{-2mE}/\hbar$. Integrate the TISE over $(-\varepsilon,\varepsilon)$ and take $\varepsilon\to0$: the kinetic term gives $\psi'(0^+)-\psi'(0^-)$; the potential term gives $-2m\alpha\psi(0)/\hbar^2$. So $-2\kappa=-2m\alpha/\hbar^2$, fixing $\kappa=m\alpha/\hbar^2$ and $E=-m\alpha^2/2\hbar^2$.
+- Outside $x=0$: $\psi=Be^{-\kappa|x|}$ with $\kappa=\sqrt{-2mE}/\hbar$.
+- Integrate the TISE over $(-\varepsilon,\varepsilon)$ and take $\varepsilon\to0$: the kinetic term gives $\psi'(0^+)-\psi'(0^-)$; the potential term gives $-2m\alpha\psi(0)/\hbar^2$.
+- So $-2\kappa=-2m\alpha/\hbar^2$, fixing $\kappa=m\alpha/\hbar^2$ and $E=-m\alpha^2/2\hbar^2$.
 
 > [!pitfall] Only one bound state
 > The odd wavefunction $\sim\operatorname{sgn}(x)e^{-\kappa|x|}$ is discontinuous at $x=0$ and fails the jump condition: the delta potential in 1-D has **exactly one** bound state.

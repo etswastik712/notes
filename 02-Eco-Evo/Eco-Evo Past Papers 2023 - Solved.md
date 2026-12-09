@@ -35,12 +35,16 @@ tags: [subject/eco-evo, type/practice, taught, extra/beyond, src/exam-paper, sta
 > [!question] Q2 (2) · "All populations (plants, animals, microbes) are under some form of environmental control (biotic or abiotic or both)." Agree or disagree?
 
 > [!solution]- Solution ([[Density Dependence]], [[Exponential Growth]])
-> **Agree.** No population grows exponentially for long: at even modest $r$ it would outstrip any finite resource within a few hundred generations. Every population that persists is therefore bounded by something: resources, predators, disease (biotic), or weather and disturbance (abiotic). The control need not be **density-dependent regulation** towards a fixed equilibrium. Some populations fluctuate widely under density-independent weather and stay bounded only on average. But some control always exists.
+> - **Agree.** No population grows exponentially for long: at even modest $r$ it would outstrip any finite resource within a few hundred generations.
+> - Every population that persists is therefore bounded by something: resources, predators, disease (biotic), or weather and disturbance (abiotic).
+> - The control need not be **density-dependent regulation** towards a fixed equilibrium. Some populations fluctuate widely under density-independent weather and stay bounded only on average.
+> - But some control always exists.
 
 > [!question] Q3 (2) · Must a prey trait that helps avoid detection by predators be a product of coevolution?
 
 > [!solution]- Solution
-> **No.** Coevolution needs reciprocal adaptation in both lineages. The trait could have evolved against other predators, or for other reasons. Same question as [[Eco-Evo Past Papers 2022 - Solved|2022]] MS Q3.
+> - **No.** Coevolution needs reciprocal adaptation in both lineages. The trait could have evolved against other predators, or for other reasons.
+> - Same question as [[Eco-Evo Past Papers 2022 - Solved|2022]] MS Q3.
 
 > [!question] Q4 (2) · The return map ($x_{t+1}$ against $x_t$) of the discrete logistic $x_{t+1}=rx_t(1-x_t)$, with the 45° line meeting it at A. The coordinates of A in terms of $r$?
 
@@ -50,7 +54,9 @@ tags: [subject/eco-evo, type/practice, taught, extra/beyond, src/exam-paper, sta
 > [!question] Q5 (2) · In tropical areas birds generally have lower population densities than mammals of the same size. Why?
 
 > [!solution]- Solution
-> **Energetics.** Birds have higher body temperatures and mass-specific metabolic rates than mammals of the same mass, plus the cost of flight. Each individual needs more energy, so the same resource supports fewer of them. Many tropical birds are also **territorial**, and many feed on fruit or insects (patchy, higher trophic levels), which lowers density further. [!verify] General knowledge; not in this year's slides.
+> - **Energetics.** Birds have higher body temperatures and mass-specific metabolic rates than mammals of the same mass, plus the cost of flight.
+> - Each individual needs more energy, so the same resource supports fewer of them.
+> - Many tropical birds are also **territorial**, and many feed on fruit or insects (patchy, higher trophic levels), which lowers density further. [!verify] General knowledge; not in this year's slides.
 
 > [!question] Q6 (2) · Two beetle populations of one species, one from Central African rainforest, one from Canadian fields, which show the *reverse* temperature-size rule. How do you tell them apart?
 
@@ -65,12 +71,23 @@ tags: [subject/eco-evo, type/practice, taught, extra/beyond, src/exam-paper, sta
 > [!question] Q8 (2) · Why are large carnivores typically rare?
 
 > [!solution]- Solution ([[EE07 Conservation Biology]])
-> Only ~10 % of the energy at one trophic level reaches the next, so very little energy is available at the top. Large bodies need a lot of energy each. Together these give **few individuals spread over large home ranges**, which also makes large carnivores vulnerable to extinction (Project Tiger's reasoning).
+> - Only ~10 % of the energy at one trophic level reaches the next, so very little energy is available at the top.
+> - Large bodies need a lot of energy each.
+> - Together these give **few individuals spread over large home ranges**, which also makes large carnivores vulnerable to extinction (Project Tiger's reasoning).
 
 > [!question] Q9 (3) · A campus butterfly breeds once a year (adults die after laying; eggs hatch next year). Larvae: 16 000 m⁻² in 2022, 20 000 m⁻² in 2023; spraying starts at 100 000 m⁻². Density-independent growth at a constant rate: in which year does spraying start?
 
 > [!solution]- Solution ([[Exponential Growth]])
-> Discrete, non-overlapping generations: $\lambda=20000/16000=1.25$. $20000\times1.25^n\ge100000$ ⇒ $n\ge\ln5/\ln1.25=7.21$ ⇒ $n=8$. (2030: 95 367 < 10⁵; 2031: 119 209.) **2031.**
+> Discrete, non-overlapping generations:
+>
+> $$
+> \begin{aligned}
+> \lambda&=20000/16000\\
+> &=1.25
+> \end{aligned}.
+> $$
+>
+> $20000\times1.25^n\ge100000$ ⇒ $n\ge\ln5/\ln1.25=7.21$ ⇒ $n=8$. (2030: 95 367 < 10⁵; 2031: 119 209.) **2031.**
 
 > [!question] Q10 (3) · Species X (model) and Y (Batesian mimic) share no resources. A virus makes X decline drastically. Effect on Y?
 
@@ -80,7 +97,9 @@ tags: [subject/eco-evo, type/practice, taught, extra/beyond, src/exam-paper, sta
 > [!question] Q11 (3) · How does integerisation kill deterministic chaos in simple models, and why does it not rule out complex dynamics?
 
 > [!solution]- Solution ([[Lattice Effect]], [[Deterministic Chaos]])
-> Population sizes are integers and bounded, so the model has **finitely many states**. A deterministic trajectory must eventually **revisit a state**, and then repeats forever: it is **periodic** (pigeonhole). Strict chaos (aperiodic for ever) is impossible. But the cycles can have **very long periods and long transients** that look chaotic. With noise (demographic stochasticity), a nonlinear model near a chaotic regime still produces irregular, complex fluctuations (Henson et al. 2001's lattice effect in *Tribolium*).
+> - Population sizes are integers and bounded, so the model has **finitely many states**. A deterministic trajectory must eventually **revisit a state**, and then repeats forever: it is **periodic** (pigeonhole).
+> - Strict chaos (aperiodic for ever) is impossible. But the cycles can have **very long periods and long transients** that look chaotic.
+> - With noise (demographic stochasticity), a nonlinear model near a chaotic regime still produces irregular, complex fluctuations (Henson et al. 2001's lattice effect in *Tribolium*).
 
 > [!question] Q12 (3) · Butterflies, continuous logistic, $K=500$, $r=0.1$: maximum $dN/dt$ (derive the $N$ first).
 
@@ -132,7 +151,9 @@ tags: [subject/eco-evo, type/practice, taught, extra/beyond, src/exam-paper, sta
 > [!question] Q4 (2) · What role did the Dalai Lama play in tiger conservation in India?
 
 > [!solution]- Solution ([[Project Tiger]])
-> In **2006** the Dalai Lama publicly urged Tibetans **not to wear or trade the skins of tigers, leopards and otters** (used as trim on traditional *chuba* robes). Tibetans responded with mass **burnings of skins** in Tibet and exile communities. This cut a major market that was driving the poaching of Indian tigers and leopards (much of it smuggled through Nepal to Tibet). [!verify] General knowledge; not in this year's slides.
+> - In **2006** the Dalai Lama publicly urged Tibetans **not to wear or trade the skins of tigers, leopards and otters** (used as trim on traditional *chuba* robes).
+> - Tibetans responded with mass **burnings of skins** in Tibet and exile communities.
+> - This cut a major market that was driving the poaching of Indian tigers and leopards (much of it smuggled through Nepal to Tibet). [!verify] General knowledge; not in this year's slides.
 
 > [!question] Q5 (2) · The Serengeti's millions of wildebeest were expected to harm other species, yet they increased biodiversity. How?
 
@@ -159,7 +180,9 @@ tags: [subject/eco-evo, type/practice, taught, extra/beyond, src/exam-paper, sta
 > [!question] Q7 (2) · Protecting turtle eggs and helping hatchlings reach the sea is unlikely to conserve the turtles (Crowder et al. 1994). Why?
 
 > [!solution]- Solution ([[Loggerhead Turtle and Turtle Excluder Devices]], [[Sensitivity and Elasticity of Growth Rate]])
-> In the stage matrix, $\lambda$ is **least sensitive to egg and hatchling survival and most sensitive to large-juvenile (and subadult) survival**. The early stages already have high losses that are compensated by huge numbers, and each egg has low reproductive value. Even 100 % egg survival cannot make $\lambda>1$. The decline comes from large juveniles drowning in shrimp trawls; **turtle excluder devices** target that stage.
+> - In the stage matrix, $\lambda$ is **least sensitive to egg and hatchling survival and most sensitive to large-juvenile (and subadult) survival**.
+> - The early stages already have high losses that are compensated by huge numbers, and each egg has low reproductive value.
+> - Even 100 % egg survival cannot make $\lambda>1$. The decline comes from large juveniles drowning in shrimp trawls; **turtle excluder devices** target that stage.
 
 > [!question] Q8 (2 + 1) · Two ways hypolimnetic oxygenation helps restore eutrophic lakes. Why is it not a preferred method?
 
@@ -174,7 +197,9 @@ tags: [subject/eco-evo, type/practice, taught, extra/beyond, src/exam-paper, sta
 > [!question] Q9 (3) · Mendel's first law (segregation of the two alleles in gamete formation) resolved which critical issue with Darwin's theory?
 
 > [!solution]- Solution ([[Blending Inheritance]], [[Hardy-Weinberg Equilibrium]])
-> The **loss of variation under blending inheritance** (Jenkin's objection). If offspring were the average of their parents, the variance of a trait would **halve every generation** under random mating. A new favourable variant would be diluted out before selection could act, and the variation selection needs would vanish. With particulate genes that segregate intact, alleles are **not diluted**: a recessive allele reappears unchanged, and allele frequencies (and so variation) are conserved from generation to generation (Hardy–Weinberg) unless selection or drift change them.
+> - The **loss of variation under blending inheritance** (Jenkin's objection). If offspring were the average of their parents, the variance of a trait would **halve every generation** under random mating.
+> - A new favourable variant would be diluted out before selection could act, and the variation selection needs would vanish.
+> - With particulate genes that segregate intact, alleles are **not diluted**: a recessive allele reappears unchanged, and allele frequencies (and so variation) are conserved from generation to generation (Hardy–Weinberg) unless selection or drift change them.
 
 > [!question] Q10 (3) · HWE; pink-eyed heterozygotes are 34.32 % of the population; red is the more common homozygote colour. Frequency of the red allele?
 
@@ -205,7 +230,17 @@ tags: [subject/eco-evo, type/practice, taught, extra/beyond, src/exam-paper, sta
 > [!question] Q13 (4) · Mice coat colour: black (homozygote) 0.0625, grey (heterozygote) 0.3750, white (homozygote) 0.5625; survival to adulthood 0.8, 0.2, 0.5. Long-run phenotype frequencies?
 
 > [!solution]- Solution ([[EE10 Natural Selection]], [[Modes of Selection]])
-> Black-allele frequency $p=0.25$. The heterozygote has the lowest fitness, which is **underdominance**. The unstable equilibrium is $\hat p=\dfrac{w_{12}-w_{22}}{2w_{12}-w_{11}-w_{22}}=\dfrac{-0.3}{-0.9}=0.333$. Starting at $p=0.25<0.333$, the black allele declines to **0**. In the long run all mice are **white: black 0, grey 0, white 1**.
+> - Black-allele frequency $p=0.25$. The heterozygote has the lowest fitness, which is **underdominance**.
+> - The unstable equilibrium is
+>
+>   $$
+>   \begin{aligned}
+>   \hat p&=\dfrac{w_{12}-w_{22}}{2w_{12}-w_{11}-w_{22}}\\
+>   &=\dfrac{-0.3}{-0.9}\\
+>   &=0.333
+>   \end{aligned}.
+>   $$
+> - Starting at $p=0.25<0.333$, the black allele declines to **0**. In the long run all mice are **white: black 0, grey 0, white 1**.
 
 > [!question] Q14 (2 + 2) · *Paramecium caudatum* ($K=70$/ml) and *Stylonychia mytilus* ($K=11$/ml); $\alpha_{PS}=5.5$ (effect of *Stylonychia* on *Paramecium*), $\alpha_{SP}=0.12$. (a) The outcome. (b) With $K_S=20$ and $\alpha_{SP}=0.2$?
 

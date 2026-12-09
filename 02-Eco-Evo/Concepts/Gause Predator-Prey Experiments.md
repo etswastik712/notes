@@ -34,10 +34,14 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 Molles adds that in an earlier successful system Gause obtained cycles with *Paramecium aurelia* feeding on the yeast *Saccharomyces exiguus*. His conclusion on the slide: left to itself the system goes extinct; oscillations need constant interference from outside.
 
 > [!example] Reading it through the model
-> The Lotka-Volterra equations predict cycles forever; Gause saw that a *closed* microcosm cannot do that: stochastic extinction of the small predator population, and a prey refuge that stops the prey from ever being limited. With immigration the system is "rescued" at each low, which in the equations is the same as adding constant terms $+I_H$, $+I_P$ and so changes the extinction-prone orbit into a persistent one. Lotka (1932) already noted that refuges lower the capture coefficient $p$, raising $H^*=m/ap$.
+> - The Lotka-Volterra equations predict cycles forever; Gause saw that a *closed* microcosm cannot do that: stochastic extinction of the small predator population, and a prey refuge that stops the prey from ever being limited.
+> - With immigration the system is "rescued" at each low, which in the equations is the same as adding constant terms $+I_H$, $+I_P$ and so changes the extinction-prone orbit into a persistent one.
+> - Lotka (1932) already noted that refuges lower the capture coefficient $p$, raising $H^*=m/ap$.
 
 > [!pitfall] Which extinction?
-> Slide 10 says only "extinction" for (b); Molles' text says the predator. In (a) *both* go extinct. Lesson for conservation: small closed populations rarely sustain interactions; compare [[Metapopulation]], [[Demographic Genetic and Environmental Stochasticity]]. Gause also did the competition experiments of [[Competitive Exclusion Principle]].
+> - Slide 10 says only "extinction" for (b); Molles' text says the predator. In (a) *both* go extinct.
+> - Lesson for conservation: small closed populations rarely sustain interactions; compare [[Metapopulation]], [[Demographic Genetic and Environmental Stochasticity]].
+> - Gause also did the competition experiments of [[Competitive Exclusion Principle]].
 
 Used in: [[EE05 Predation]]. Related: [[Huffaker Mite Experiment]] · [[Lotka-Volterra Predator-Prey Model]] · [[Predator-Prey Cycles]].
 

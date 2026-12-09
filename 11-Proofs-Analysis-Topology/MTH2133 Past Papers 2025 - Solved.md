@@ -20,7 +20,24 @@ tags: [subject/proofs, type/practice, taught, extra/beyond, src/exam-paper, stat
 > [!question] Q.I · $f:(0,\infty)\to\mathbb R$ differentiable with $xf'(x)=f(x)$ for all $x>0$. Prove $\exists C$ with $f(x)=Cx$ for all $x>0$ (no moving differentials around).
 
 > [!solution]- Solution ([[PA13 The Derivative and the Inverse Function Theorem]])
-> Let $g(x)=f(x)/x$ on $(0,\infty)$. It is differentiable, with $g'(x)=\dfrac{xf'(x)-f(x)}{x^2}=0$. By the **mean value theorem**, for any $0<a<b$, $g(b)-g(a)=g'(\xi)(b-a)=0$. So $g$ is constant, $g\equiv C$ (e.g. $C=f(1)$), and $f(x)=Cx$. ∎
+> - Let $g(x)=f(x)/x$ on $(0,\infty)$.
+> - It is differentiable, with
+>
+>   $$
+>   \begin{aligned}
+>   g'(x)&=\dfrac{xf'(x)-f(x)}{x^2}\\
+>   &=0
+>   \end{aligned}.
+>   $$
+> - By the **mean value theorem**, for any $0<a<b$,
+>
+>   $$
+>   \begin{aligned}
+>   g(b)-g(a)&=g'(\xi)(b-a)\\
+>   &=0
+>   \end{aligned}.
+>   $$
+> - So $g$ is constant, $g\equiv C$ (e.g. $C=f(1)$), and $f(x)=Cx$. ∎
 
 > [!question] Q.II · $A,B,C\subseteq X$: is $A\cap B\cap C\subseteq(A\triangle B)\triangle C$? (a) Venn diagram; (b) reduce to propositional logic.
 
@@ -42,7 +59,8 @@ tags: [subject/proofs, type/practice, taught, extra/beyond, src/exam-paper, stat
 > [!question] Q.IV · Prove no rational number has square 2/3.
 
 > [!solution]- Solution ([[PA05 Induction and the Number Systems]])
-> Suppose $(p/q)^2=2/3$ with $p,q$ integers, $q>0$, $\gcd(p,q)=1$. Then $3p^2=2q^2$. So $2\mid3p^2$, and since 2 is prime and $2\nmid3$, $2\mid p$. Write $p=2m$: $12m^2=2q^2$ ⇒ $q^2=6m^2$ ⇒ $2\mid q^2$ ⇒ $2\mid q$, contradicting $\gcd(p,q)=1$. ∎ (Alternatively, use $3\mid2q^2$ ⇒ $3\mid q$, then $3\mid p$.)
+> - Suppose $(p/q)^2=2/3$ with $p,q$ integers, $q>0$, $\gcd(p,q)=1$. Then $3p^2=2q^2$. So $2\mid3p^2$, and since 2 is prime and $2\nmid3$, $2\mid p$.
+> - Write $p=2m$: $12m^2=2q^2$ ⇒ $q^2=6m^2$ ⇒ $2\mid q^2$ ⇒ $2\mid q$, contradicting $\gcd(p,q)=1$. ∎ (Alternatively, use $3\mid2q^2$ ⇒ $3\mid q$, then $3\mid p$.)
 
 > [!question] Q.V · (a) A positive *left* integer has a prime factor that is also a left integer. (b) There are infinitely many left primes.
 
@@ -54,7 +72,7 @@ tags: [subject/proofs, type/practice, taught, extra/beyond, src/exam-paper, stat
 > [!question] Q.VI · How many decimal digits does $3^{20}$ have? Prove it.
 
 > [!solution]- Solution
-> **10 digits**; equivalently, $10^9\le3^{20}<10^{10}$. Upper bound: $3^{20}=9^{10}<10^{10}$. Lower bound: $3^{20}=81^5>80^5=2^{20}\cdot5^5=3\,276\,800\,000>10^9$. (Indeed $3^{20}=3\,486\,784\,401$.) ∎
+> - **10 digits**; equivalently, $10^9\le3^{20}<10^{10}$. Upper bound: $3^{20}=9^{10}<10^{10}$. Lower bound: $3^{20}=81^5>80^5=2^{20}\cdot5^5=3\,276\,800\,000>10^9$. (Indeed $3^{20}=3\,486\,784\,401$.) ∎
 
 > [!question] Q.VII · $x\in(0,1)$ with an eventually periodic decimal expansion. (a) Define it. (b) A formula for $x$ as a rational. (c) If $n>0$ is not divisible by 2 or 5, prove $\exists k>0$ with $n\mid10^k-1$ (use $1/n$).
 

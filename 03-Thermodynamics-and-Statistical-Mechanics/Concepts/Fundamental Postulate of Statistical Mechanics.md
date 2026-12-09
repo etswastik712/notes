@@ -21,7 +21,9 @@ tags: [subject/thermo, type/concept, extra/book, src/book, src/own-notes, status
 > 🟢 **taught (pointer only):** [[TH09 Microstates Macrostates and Multiplicity]] §2 (pointer only: MIT L4 §I.J).
 
 > [!result] Key facts
-> $P(M)=\Omega(M)/\Omega_{\rm tot}$. Justifications: no state favoured; the uniform density is stationary (Liouville; $\hat\rho=\Pi/\Omega$ commutes with $\hat H$); ergodicity; maximum entropy (least bias). It says nothing about *how fast* equilibrium is reached.
+> - $P(M)=\Omega(M)/\Omega_{\rm tot}$.
+> - Justifications: no state favoured; the uniform density is stationary (Liouville; $\hat\rho=\Pi/\Omega$ commutes with $\hat H$); ergodicity; maximum entropy (least bias).
+> - It says nothing about *how fast* equilibrium is reached.
 
 > [!intuition] In one picture
 > An isolated system in equilibrium is equally likely to be in any accessible microstate; everything else is counting.

@@ -18,7 +18,10 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/suha
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!note] Neena 2025 cross-reference (2026-11-13)
-> The 2025 course (Neena) covered this ground too: Neena 2025 **L18–L19** (atmospheric general circulation); the January/July pressure centres and the Halley-to-Hadley story of **L12–13** are in [[CL10 Global Energy Balance and Meridional Structure]] §7 (`earth-and-climate/climate/lecture-notes-slides/ec2113_neena`, PDFs listed in [[Climate - Course Map]]). This chapter is built from **this year's** Argha/Suhas material, which stays primary here. In the earlier new-source comparison (PROGRESS, 2026-11-07) those lectures were judged to **repeat** this chapter's content; **no Neena-specific content has been added to this chapter** beyond this pointer, and it has **not been re-read line by line** for differences (L18-L19, L12-13). Where a Neena lecture was found to add material, it is added and labelled in the chapter that needed it (for example CL10 §7).
+> - The 2025 course (Neena) covered this ground too: Neena 2025 **L18–L19** (atmospheric general circulation); the January/July pressure centres and the Halley-to-Hadley story of **L12–13** are in [[CL10 Global Energy Balance and Meridional Structure]] §7 (`earth-and-climate/climate/lecture-notes-slides/ec2113_neena`, PDFs listed in [[Climate - Course Map]]).
+> - This chapter is built from **this year's** Argha/Suhas material, which stays primary here.
+> - In the earlier new-source comparison (PROGRESS, 2026-11-07) those lectures were judged to **repeat** this chapter's content; **no Neena-specific content has been added to this chapter** beyond this pointer, and it has **not been re-read line by line** for differences (L18-L19, L12-13).
+> - Where a Neena lecture was found to add material, it is added and labelled in the chapter that needed it (for example CL10 §7).
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
 > 🟢 **In syllabus (taught)**
@@ -51,7 +54,9 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/suha
 ## 1. The question: why are there zonal winds at all?
 <span class="scope-taught">taught</span> *Suhas 14 Oct p4–7 and 21 Oct p1–3; notes pp.2–3*
 
-By the end of [[CL11 Mean Meridional Circulation and Angular Momentum|CL11]] the energy budget ([[CL10 Global Energy Balance and Meridional Structure|CL10]]) had given us a *meridional* circulation, and angular-momentum conservation had forbidden a single pole-to-pole cell. [[CL12 Rotating Frames and the Coriolis Force|CL12]] then showed that on a rotating Earth every meridional motion is turned sideways. Suhas summarises the chain on 21 Oct ([[21st Oct.pdf#page=2|p2]]):
+- By the end of [[CL11 Mean Meridional Circulation and Angular Momentum|CL11]] the energy budget ([[CL10 Global Energy Balance and Meridional Structure|CL10]]) had given us a *meridional* circulation, and angular-momentum conservation had forbidden a single pole-to-pole cell.
+- [[CL12 Rotating Frames and the Coriolis Force|CL12]] then showed that on a rotating Earth every meridional motion is turned sideways.
+- Suhas summarises the chain on 21 Oct ([[21st Oct.pdf#page=2|p2]]):
 
 1. the spatial gradient in the energy balance explains the meridional circulation and the vertical winds;
 2. conservation of angular momentum does not permit a single meridional cell;
@@ -60,7 +65,9 @@ By the end of [[CL11 Mean Meridional Circulation and Angular Momentum|CL11]] the
 On 14 Oct he had put the question to the class ([[14th Oct.pdf#page=4|p4–5]]): *what actually causes zonal (east–west) winds?* Land–ocean contrast, topography and vegetation certainly can, **but "even if the Earth were zonally homogeneous, zonal winds would be found in the atmosphere."** The next slide asks the observational question this chapter answers: *do the zonal winds observed in the atmosphere show a clear form and structure?* ([[14th Oct.pdf#page=7|p7]]: "we try to explain the main features of observed wind regimes in the atmosphere and their impact on the climate.")
 
 > [!intuition] Weather map vs climate map
-> A weather map is a photograph: swirling lows, ribbons of fast air, a wind that changes every hour. A climate map is a long-exposure photograph: average the wind over many years and over all longitudes and the swirls blur out, leaving only the structure that is always there, the *skeleton* of the circulation. This chapter studies the skeleton (§§3–6), then adds back the flesh: the longitude-dependent parts (§7).
+> - A weather map is a photograph: swirling lows, ribbons of fast air, a wind that changes every hour.
+> - A climate map is a long-exposure photograph: average the wind over many years and over all longitudes and the swirls blur out, leaving only the structure that is always there, the *skeleton* of the circulation.
+> - This chapter studies the skeleton (§§3–6), then adds back the flesh: the longitude-dependent parts (§7).
 
 ```mermaid
 flowchart LR
@@ -74,7 +81,10 @@ flowchart LR
 ## 2. Describing and averaging the wind
 <span class="scope-taught">taught</span> *Suhas 21 Oct p3–8; handwritten notes p.2* · <span class="scope-extra-beyond">extra · beyond</span> *what a reanalysis is*
 
-**Notation.** Wind is a vector $\mathbf u=(u,v,w)$ (eastward, northward, upward; "westerly" means *from* the west, i.e. $u>0$). It is a function of longitude, latitude, pressure and time: $u=u(\lambda,\varphi,p,t)$ ([[21st Oct.pdf#page=7|21 Oct p7]]). The vertical component is tiny, $w\ll u,v$ except in violent disturbances (a consequence of the atmosphere's thinness), so it **cannot be measured directly** and is inferred from the horizontal wind via mass continuity (handwritten notes p.2; M&P §5.4.1; see Practice 6). Pressure is the natural vertical coordinate because pressure surfaces are the natural surfaces of the hydrostatic atmosphere ([[CL06 Hydrostatic Balance and Vertical Structure]]); 200 hPa is about 12 km.
+- **Notation.** Wind is a vector $\mathbf u=(u,v,w)$ (eastward, northward, upward; "westerly" means *from* the west, i.e. $u>0$).
+- It is a function of longitude, latitude, pressure and time: $u=u(\lambda,\varphi,p,t)$ ([[21st Oct.pdf#page=7|21 Oct p7]]).
+- The vertical component is tiny, $w\ll u,v$ except in violent disturbances (a consequence of the atmosphere's thinness), so it **cannot be measured directly** and is inferred from the horizontal wind via mass continuity (handwritten notes p.2; M&P §5.4.1; see Practice 6).
+- Pressure is the natural vertical coordinate because pressure surfaces are the natural surfaces of the hydrostatic atmosphere ([[CL06 Hydrostatic Balance and Vertical Structure]]); 200 hPa is about 12 km.
 
 **Snapshots.** The slides open with a live snapshot: the 100 m wind and mean sea-level pressure at 18 UTC on 19 October 2026, and the 200 hPa wind field ([[21st Oct.pdf#page=4|p4–6]]). A snapshot is dominated by *weather*: lows and highs, fronts, jets that wiggle.
 
@@ -90,13 +100,18 @@ flowchart LR
 > The **zonal mean** is $\overline u(\varphi,p)=\dfrac1{2\pi}\oint u\,\mathrm d\lambda$ (an average along a latitude circle), the **time mean** is an average over the chosen period; together they reduce $u(\lambda,\varphi,p,t)$ to a *latitude–pressure picture* $\overline u(\varphi,p)$ for each season.
 
 > [!example] Worked example: what averaging hides
-> Eight values of $u$ (m s⁻¹) around one latitude circle at 200 hPa: 14, −3, 22, 8, 31, 5, −2, 19. The zonal mean is $\overline u=11.75$ m s⁻¹. The strongest sample is 31 m s⁻¹ and the standard deviation is 11 m s⁻¹, so the "jet" of 31 is invisible in the mean. That is exactly the effect behind the numbers quoted by M&P: the **mean** subtropical jet is ~30 m s⁻¹, but local **instantaneous** maxima approach **50 m s⁻¹** because the jet wiggles in longitude and time and is smoothed out by the averaging.
+> - Eight values of $u$ (m s⁻¹) around one latitude circle at 200 hPa: 14, −3, 22, 8, 31, 5, −2, 19. The zonal mean is $\overline u=11.75$ m s⁻¹.
+> - The strongest sample is 31 m s⁻¹ and the standard deviation is 11 m s⁻¹, so the "jet" of 31 is invisible in the mean.
+> - That is exactly the effect behind the numbers quoted by M&P: the **mean** subtropical jet is ~30 m s⁻¹, but local **instantaneous** maxima approach **50 m s⁻¹** because the jet wiggles in longitude and time and is smoothed out by the averaging.
 
 > [!intuition] Averaging a wiggling garden hose
 > A jet of water that sweeps from side to side wets the whole lawn lightly; a long-exposure photograph shows a broad faint band, never the thin hard jet you see in a single frame. Time- and zonal-averaging a meandering atmospheric jet does the same: the average is broader and weaker than the instantaneous reality.
 
 > [!extra-beyond]- 🔵 Extra (beyond): where do these maps come from? Reanalysis
-> The maps are from **ERA5** reanalysis (ECMWF, 0.5° × 0.5°), shown through the University of Maine "Climate Reanalyzer". A [[Reanalysis Data|reanalysis]] re-runs a fixed weather model over decades and *assimilates* every observation (balloons, aircraft, satellites, surface stations) at each step, giving a gap-free, physically consistent estimate of $u,v,T,p,\dots$ everywhere, including where nobody measured. It is also how $w$ is obtained: not by measuring it, but as the vertical motion consistent with the observed horizontal winds and mass continuity. Think of the observations as GPS fixes, and the model as the road map that fills the gaps between fixes.
+> - The maps are from **ERA5** reanalysis (ECMWF, 0.5° × 0.5°), shown through the University of Maine "Climate Reanalyzer".
+> - A [[Reanalysis Data|reanalysis]] re-runs a fixed weather model over decades and *assimilates* every observation (balloons, aircraft, satellites, surface stations) at each step, giving a gap-free, physically consistent estimate of $u,v,T,p,\dots$ everywhere, including where nobody measured.
+> - It is also how $w$ is obtained: not by measuring it, but as the vertical motion consistent with the observed horizontal winds and mass continuity.
+> - Think of the observations as GPS fixes, and the model as the road map that fills the gaps between fixes.
 
 ## 3. The zonal-mean zonal wind
 <span class="scope-taught">taught</span> *Suhas 21 Oct p9–12; notes p.2; M&P §5.4.1, Fig. 5.20*
@@ -113,10 +128,14 @@ flowchart LR
 **What your handwritten notes add** ([[Suhas post midsem.pdf#page=2|p.2]], after Marshall & Plumb §5.4.1): zonal-mean winds are eastward (westerly) *almost everywhere except close to the equator*; the strongest winds lie at the core of the **subtropical jets**, the strongest of which is near **30° in the winter hemisphere**, with a weaker jet near **45° in the summer hemisphere**; near the ground the winds are much weaker but have the same pattern.
 
 > [!verify] 30° or 35°?
-> Slide 11 says the maximum is at "200 hPa and 35° N/S", Marshall & Plumb and your notes say the strongest jet is near **30°** in the winter hemisphere (summer jet near 45°). Both are right for different averages: the latitude of the zonal-mean maximum shifts with season (≈ 30° in winter, ≈ 40–45° in summer) and with the dataset, so the **annual-mean maximum lies between**, at ≈ 35°. Quote "~30–35°" unless a question specifies the season.
+> - Slide 11 says the maximum is at "200 hPa and 35° N/S", Marshall & Plumb and your notes say the strongest jet is near **30°** in the winter hemisphere (summer jet near 45°).
+> - Both are right for different averages: the latitude of the zonal-mean maximum shifts with season (≈ 30° in winter, ≈ 40–45° in summer) and with the dataset, so the **annual-mean maximum lies between**, at ≈ 35°.
+> - Quote "~30–35°" unless a question specifies the season.
 
 > [!intuition] Reading a latitude–pressure section
-> Stand on the equator and imagine the atmosphere sliced like a layer cake along a meridian. The vertical axis is height (pressure falls upward), the horizontal axis is latitude, the colour is the eastward speed of the average wind. Two green "mountains" of strong westerlies rise on either side of a low, flat brown "plateau" of weak easterlies over the equator. The summits are the jets; the foot of each mountain at the ground is where the surface winds change from easterly to westerly.
+> - Stand on the equator and imagine the atmosphere sliced like a layer cake along a meridian. The vertical axis is height (pressure falls upward), the horizontal axis is latitude, the colour is the eastward speed of the average wind.
+> - Two green "mountains" of strong westerlies rise on either side of a low, flat brown "plateau" of weak easterlies over the equator.
+> - The summits are the jets; the foot of each mountain at the ground is where the surface winds change from easterly to westerly.
 
 **Numbers worth knowing:** summit ≈ 200 hPa (≈ 12 km); mean speed ≈ 30 m s⁻¹ (annual-mean; winter hemisphere larger); weaker jet ≈ 20 m s⁻¹ near 45° in the summer hemisphere; meridional winds are weak (< 1 m s⁻¹) except in the tropical upper troposphere, where they reach ≈ 3 m s⁻¹ toward the winter hemisphere (notes p.2).
 
@@ -127,12 +146,18 @@ flowchart LR
 ## 4. Why jets? Thermal wind
 <span class="scope-taught">taught</span> *the hint on 21 Oct p12; M&P §5.4 closing paragraph* · <span class="scope-extra-book">extra · book</span> *thermal-wind equation: Webster & Fasullo p.8* · <span class="scope-extra-beyond">extra · beyond</span> *full derivation, numbers, weak-temperature-gradient tropics*
 
-Slide 12 ends with a suggestion: **jet strength and the latitudinal temperature gradient are linked.** Marshall & Plumb finish §5.4 with the same message: warming the tropics and cooling the poles, through hydrostatic balance, tilts the pressure surfaces; the resulting pressure-gradient force is balanced on the large scale by the Coriolis force on the winds. The quantitative statement that ties the wind to the temperature is the **thermal wind**. This section makes the link exact.
+- Slide 12 ends with a suggestion: **jet strength and the latitudinal temperature gradient are linked.** Marshall & Plumb finish §5.4 with the same message: warming the tropics and cooling the poles, through hydrostatic balance, tilts the pressure surfaces; the resulting pressure-gradient force is balanced on the large scale by the Coriolis force on the winds.
+- The quantitative statement that ties the wind to the temperature is the **thermal wind**. This section makes the link exact.
 
-**Recap from [[CL13 Horizontal Motion - Geostrophic Balance and Friction|CL13]] (three lines).** Away from the ground and the equator, the horizontal pressure-gradient force balances the Coriolis force: **geostrophic balance**, $fu_g=-\dfrac1\rho\dfrac{\partial p}{\partial y}$, $fv_g=\dfrac1\rho\dfrac{\partial p}{\partial x}$, with $f=2\Omega\sin\varphi$ ([[Coriolis Parameter]]). The wind blows *along* the isobars, with low pressure on its left (NH). Pressure is hydrostatic: $\partial p/\partial z=-\rho g$ ([[CL06 Hydrostatic Balance and Vertical Structure]]).
+- **Recap from [[CL13 Horizontal Motion - Geostrophic Balance and Friction|CL13]] (three lines).** Away from the ground and the equator, the horizontal pressure-gradient force balances the Coriolis force: **geostrophic balance**, $fu_g=-\dfrac1\rho\dfrac{\partial p}{\partial y}$, $fv_g=\dfrac1\rho\dfrac{\partial p}{\partial x}$, with $f=2\Omega\sin\varphi$ ([[Coriolis Parameter]]).
+- The wind blows *along* the isobars, with low pressure on its left (NH). Pressure is hydrostatic: $\partial p/\partial z=-\rho g$ ([[CL06 Hydrostatic Balance and Vertical Structure]]).
 
 > [!intuition] Why the wind must grow with height: a staircase of ramps
-> A warm air column is **puffed up** (less dense, so it takes more height to get from 1000 to 500 hPa); a cold column is **squashed**. So between warm tropics and cold pole the layer *thickness* shrinks poleward, and every pressure surface tilts downward toward the pole. The tilt is **cumulative**: the 1000 hPa surface is nearly flat, the 700 hPa surface a bit tilted, the 500 hPa more, the 300 hPa most (Fig. CL14.2a). Each is a steeper ramp than the one below. A steeper ramp means a bigger pressure-gradient force, hence a bigger geostrophic wind. **Temperature differences on the horizontal make the wind increase with height**, without any need for a strong wind at the bottom (where friction anyway keeps winds weak).
+> - A warm air column is **puffed up** (less dense, so it takes more height to get from 1000 to 500 hPa); a cold column is **squashed**.
+> - So between warm tropics and cold pole the layer *thickness* shrinks poleward, and every pressure surface tilts downward toward the pole.
+> - The tilt is **cumulative**: the 1000 hPa surface is nearly flat, the 700 hPa surface a bit tilted, the 500 hPa more, the 300 hPa most (Fig. CL14.2a).
+> - Each is a steeper ramp than the one below. A steeper ramp means a bigger pressure-gradient force, hence a bigger geostrophic wind.
+> - **Temperature differences on the horizontal make the wind increase with height**, without any need for a strong wind at the bottom (where friction anyway keeps winds weak).
 
 ![[fig_cl14_thermal_wind.png|760]]
 *Figure CL14.2. (a) Warm tropics (left) and cold pole (right) tilt the pressure surfaces more and more with height (vertical scale and contrast exaggerated). The pressure-gradient force points poleward; Coriolis must balance it, so the wind is a westerly (out of the page) that grows with height. (b) The resulting wind profile for the two gradients used in this chapter: winter 14.5 K per 2000 km, summer 8.5 K per 2000 km, at 35°. Script `fig_cl14_thermal_wind.py`.*
@@ -149,7 +174,14 @@ Slide 12 ends with a suggestion: **jet strength and the latitudinal temperature 
 
 > [!example] Worked example 1: how big a jet does a typical gradient give?
 > Take 35° N: $f=2\Omega\sin35^\circ=8.37\times10^{-5}$ s⁻¹, mean layer temperature $T=250$ K, a mid-latitude contrast $\Delta T=13$ K over $L=2000$ km. Then
-> $$\frac{\partial u_g}{\partial z}=\frac{g}{fT}\frac{\Delta T}{L}=\frac{9.81}{8.37\times10^{-5}\cdot250}\cdot\frac{13}{2\times10^{6}}=3.05\times10^{-3}\ \mathrm{s^{-1}}=3.0\ \mathrm{m\,s^{-1}\,km^{-1}}.$$
+> $$
+> \begin{aligned}
+> \frac{\partial u_g}{\partial z}&=\frac{g}{fT}\frac{\Delta T}{L}\\
+> &=\frac{9.81}{8.37\times10^{-5}\cdot250}\cdot\frac{13}{2\times10^{6}}\\
+> &=3.05\times10^{-3}\ \mathrm{s^{-1}}\\
+> &=3.0\ \mathrm{m\,s^{-1}\,km^{-1}}.
+> \end{aligned}
+> $$
 > Over the 10 km of the troposphere: $u_g\approx\mathbf{30\ m\,s^{-1}}$, exactly the observed mean subtropical jet. The mean temperature difference across the jet region needed is only ~13 K, a modest fraction of the ≈ 40 K equator–pole contrast, because the contrast is concentrated in a belt.
 
 > [!example] Worked example 2: winter vs summer
@@ -159,23 +191,39 @@ Slide 12 ends with a suggestion: **jet strength and the latitudinal temperature 
 > *Figure CL14.3. (a) Jet speed at 10 km versus the temperature contrast for three jet widths $L$ at 35° (the dotted levels are the observed mean 30 m s⁻¹ and the weaker summer jet 20 m s⁻¹). (b) For a fixed contrast the speed falls as $1/\sin\varphi$ poleward, and the formula (like geostrophy) fails near the equator ($f\to0$). Script `fig_cl14_jet_scaling.py`.*
 
 > [!example] Worked example 3: the pressure-coordinate form
-> The same relation in pressure coordinates, $\partial u_g/\partial\ln p=(R/f)\,\partial T/\partial y$, is handy for layers. At 45° N with $\partial T/\partial y=-10\ \mathrm K/1000\ \mathrm{km}$: $R/f=287/1.03\times10^{-4}=2.78\times10^{6}$ m² s⁻¹ K⁻¹; $\partial u_g/\partial\ln p=-27.8\ \mathrm{m\,s^{-1}}$ per unit $\ln p$. Between 850 and 250 hPa ($\ln(850/250)=1.22$): $u_g(250)-u_g(850)=+34\ \mathrm{m\,s^{-1}}$ (the wind *increases* upward because pressure decreases).
+> - The same relation in pressure coordinates, $\partial u_g/\partial\ln p=(R/f)\,\partial T/\partial y$, is handy for layers.
+> - At 45° N with $\partial T/\partial y=-10\ \mathrm K/1000\ \mathrm{km}$: $R/f=287/1.03\times10^{-4}=2.78\times10^{6}$ m² s⁻¹ K⁻¹; $\partial u_g/\partial\ln p=-27.8\ \mathrm{m\,s^{-1}}$ per unit $\ln p$.
+> - Between 850 and 250 hPa ($\ln(850/250)=1.22$): $u_g(250)-u_g(850)=+34\ \mathrm{m\,s^{-1}}$ (the wind *increases* upward because pressure decreases).
 
 > [!intuition] Why no jets (and persistent easterlies) at the equator?
-> Two reasons come from (CL14.1). First $f\to0$ at the equator, so the pressure gradient is not balanced by Coriolis and the relation breaks down. Second, and more physical: the tropical atmosphere cannot sustain horizontal temperature differences. Rapid convection and fast gravity waves flatten them (the **weak-temperature-gradient** regime: temperature is nearly uniform across the tropics at a given height). Little horizontal gradient ⇒ little shear ⇒ the tropical *surface* easterlies (§5) simply persist upward through the troposphere, which is exactly the broad brown plateau between the jets in the observed sections.
+> - Two reasons come from (CL14.1). First $f\to0$ at the equator, so the pressure gradient is not balanced by Coriolis and the relation breaks down.
+> - Second, and more physical: the tropical atmosphere cannot sustain horizontal temperature differences.
+> - Rapid convection and fast gravity waves flatten them (the **weak-temperature-gradient** regime: temperature is nearly uniform across the tropics at a given height).
+> - Little horizontal gradient ⇒ little shear ⇒ the tropical *surface* easterlies (§5) simply persist upward through the troposphere, which is exactly the broad brown plateau between the jets in the observed sections.
 
 > [!extra-beyond]- 🔵 Extra (beyond): two kinds of jet, one picture
-> The subtropical jet appears in two complementary explanations that must agree. **Angular momentum** ([[CL11 Mean Meridional Circulation and Angular Momentum]]): poleward-moving upper-level air conserves its large equatorial absolute angular momentum, so it is turned eastward and arrives at 30° with a strong westerly ($134$ m s⁻¹ in the frictionless ring of air, reduced to ~30–50 by eddies and friction). **Thermal wind** (this section): the Hadley cell's edge is where the temperature gradient steepens, and (CL14.1) says that gradient *requires* a westerly shear. The two are the same physics seen from the momentum and from the thermodynamic side: the Held–Hou model of CL11 uses both. A *different*, **eddy-driven** jet forms near 50–60° where the temperature gradient is also large and the mid-latitude eddies (storm tracks, §7) stir momentum into it; M&P note that the real surface westerlies peak near 50° N and S, well poleward of the subtropical jet, "explained by eddies" ([[climate-suhas merged.pdf#page=24|M&P §8.2.1, p.144]]). The two jets merge in some seasons and longitudes.
+> - The subtropical jet appears in two complementary explanations that must agree.
+> - **Angular momentum** ([[CL11 Mean Meridional Circulation and Angular Momentum]]): poleward-moving upper-level air conserves its large equatorial absolute angular momentum, so it is turned eastward and arrives at 30° with a strong westerly ($134$ m s⁻¹ in the frictionless ring of air, reduced to ~30–50 by eddies and friction).
+> - **Thermal wind** (this section): the Hadley cell's edge is where the temperature gradient steepens, and (CL14.1) says that gradient *requires* a westerly shear.
+> - The two are the same physics seen from the momentum and from the thermodynamic side: the Held–Hou model of CL11 uses both.
+> - A *different*, **eddy-driven** jet forms near 50–60° where the temperature gradient is also large and the mid-latitude eddies (storm tracks, §7) stir momentum into it; M&P note that the real surface westerlies peak near 50° N and S, well poleward of the subtropical jet, "explained by eddies" ([[climate-suhas merged.pdf#page=24|M&P §8.2.1, p.144]]).
+> - The two jets merge in some seasons and longitudes.
 
 ## 5. Trade winds, westerlies and the surface
 <span class="scope-taught">taught</span> *notes pp.2–3 (M&P §5.4.1)* · <span class="scope-extra-book">extra · book</span> *M&P footnote 7 and the link to the ocean (Ch. 10)*
 
-Near the ground the zonal-mean wind has the same sign pattern as aloft but much weaker amplitude (notes p.2): **westerlies poleward of ~30°, easterlies equatorward**. The tropical easterlies are really **north-easterlies** in the NH and **south-easterlies** in the SH, because the low-level return flow of the Hadley cell is directed toward the equator (and weakly toward the summer hemisphere) and is turned **right** (NH) / **left** (SH) by the Coriolis force. These are the **trade winds** ([[Trade Winds and Westerlies]]).
+- Near the ground the zonal-mean wind has the same sign pattern as aloft but much weaker amplitude (notes p.2): **westerlies poleward of ~30°, easterlies equatorward**.
+- The tropical easterlies are really **north-easterlies** in the NH and **south-easterlies** in the SH, because the low-level return flow of the Hadley cell is directed toward the equator (and weakly toward the summer hemisphere) and is turned **right** (NH) / **left** (SH) by the Coriolis force.
+- These are the **trade winds** ([[Trade Winds and Westerlies]]).
 
 > [!intuition] Why north-*east*: Coriolis does the "east" part
-> The Hadley return flow at the surface moves toward the equator, southward in the NH. Facing south, the Coriolis deflection is to the right, i.e. toward the **west**. So the air arrives from the north (northerly component) and the east (easterly component): a *north-easterly*. In the SH the same flow moves north and is deflected left, again toward the west: a *south-easterly*. The east–west part of the trade wind is the signature of the Earth's rotation ([[CL12 Rotating Frames and the Coriolis Force]]).
+> - The Hadley return flow at the surface moves toward the equator, southward in the NH. Facing south, the Coriolis deflection is to the right, i.e. toward the **west**.
+> - So the air arrives from the north (northerly component) and the east (easterly component): a *north-easterly*.
+> - In the SH the same flow moves north and is deflected left, again toward the west: a *south-easterly*. The east–west part of the trade wind is the signature of the Earth's rotation ([[CL12 Rotating Frames and the Coriolis Force]]).
 
-**Angular-momentum bookkeeping** (notes p.3, [[CL11 Mean Meridional Circulation and Angular Momentum|CL11]]). The Earth rotates west→east. Where the surface wind is easterly, the ground moves *east faster than the air*, so friction drags the air forward and the atmosphere **gains** angular momentum; where the surface wind is westerly the air runs east faster than the ground and friction pulls it back: the atmosphere **loses** angular momentum to the Earth. In steady state the gains in the tropics and the losses in mid-latitudes must balance (the net frictional torque on the whole atmosphere is zero, else the day length would drift): this is why the atmosphere needs *both* belts.
+- **Angular-momentum bookkeeping** (notes p.3, [[CL11 Mean Meridional Circulation and Angular Momentum|CL11]]). The Earth rotates west→east.
+- Where the surface wind is easterly, the ground moves *east faster than the air*, so friction drags the air forward and the atmosphere **gains** angular momentum; where the surface wind is westerly the air runs east faster than the ground and friction pulls it back: the atmosphere **loses** angular momentum to the Earth.
+- In steady state the gains in the tropics and the losses in mid-latitudes must balance (the net frictional torque on the whole atmosphere is zero, else the day length would drift): this is why the atmosphere needs *both* belts.
 
 > [!extra-book]+ 🟡 Extra (book): where "trade" comes from and why it matters for the ocean
 > M&P footnote 7: the term "trade winds" comes from the days of sailing ships, when these winds together with the mid-latitude westerlies let ships complete a circuit of the North Atlantic. They also note that this pattern of surface winds and the stress it exerts is a **primary driver of ocean circulation** (their Chapter 10): the trades and westerlies drive the sub-tropical ocean gyres ([[Landscapes and Geomorphology - Course Map]] for the coastal consequences).
@@ -189,12 +237,20 @@ Near the ground the zonal-mean wind has the same sign pattern as aloft but much 
 *Figure CL14.4. The ITCZ is a self-reinforcing loop: convergence feeds ascent, condensation heats the column and deepens the low, which draws in more convergence. Editable version: [[CL14 ITCZ Convergence Loop.excalidraw]].*
 
 > [!intuition] A drain in the sky
-> Think of a bathtub drain: the surrounding water flows in toward the drain from all sides (convergence) and then has to go down. The ITCZ is a drain for the lowest kilometre of air, except that it is also a heater: the water vapour in the rising air condenses, releasing latent heat that warms the column and keeps the drain low and open. The "drain" is bounded north and south by the sinking dry air of the subtropical highs; those belts contain the world's deserts ([[Hadley Cell]]).
+> - Think of a bathtub drain: the surrounding water flows in toward the drain from all sides (convergence) and then has to go down.
+> - The ITCZ is a drain for the lowest kilometre of air, except that it is also a heater: the water vapour in the rising air condenses, releasing latent heat that warms the column and keeps the drain low and open.
+> - The "drain" is bounded north and south by the sinking dry air of the subtropical highs; those belts contain the world's deserts ([[Hadley Cell]]).
 
-**Where is the ITCZ?** Near the equator but not on it: it follows the summer hemisphere. In DJF air rises just *south* of the equator and sinks around 30° N; in JJA it rises just *north* and sinks around 30° S (notes p.2; M&P Fig. 5.21): "strong upward motion on the summer side of the equator, where the warm surface triggers convection, strong descent on the winter side". The clean slides show the migrating rainfall band month by month (CliSci [[22nd Oct CliSci slides.pdf#page=7|p7–10]]: accumulated precipitation maps). ITCZ concept note: [[Intertropical Convergence Zone]].
+- **Where is the ITCZ?** Near the equator but not on it: it follows the summer hemisphere.
+- In DJF air rises just *south* of the equator and sinks around 30° N; in JJA it rises just *north* and sinks around 30° S (notes p.2; M&P Fig. 5.21): "strong upward motion on the summer side of the equator, where the warm surface triggers convection, strong descent on the winter side".
+- The clean slides show the migrating rainfall band month by month (CliSci [[22nd Oct CliSci slides.pdf#page=7|p7–10]]: accumulated precipitation maps).
+- ITCZ concept note: [[Intertropical Convergence Zone]].
 
 > [!example] Worked example: how fast does the air rise? (🔵 beyond)
-> Mass continuity in the lowest layer: $\partial u/\partial x+\partial v/\partial y=-\partial w/\partial z$ (nearly incompressible at low levels). A horizontal convergence $\nabla\!\cdot\!\mathbf V=-4\times10^{-6}$ s⁻¹ (winds changing by 4 m s⁻¹ over 1000 km) acting through a 1 km layer gives $w\approx4\times10^{-6}\times10^{3}=4\ \mathrm{mm\,s^{-1}}\approx0.35$ km day⁻¹: slow (it would take about a month to rise 10 km). Deep convective towers do it in an hour by concentrating the ascent in a few percent of the area at ≈ 1–10 m s⁻¹; the mean is slow but the clouds are fast. The same equation is why $w$ is *inferred* from $u,v$ (§2).
+> - Mass continuity in the lowest layer: $\partial u/\partial x+\partial v/\partial y=-\partial w/\partial z$ (nearly incompressible at low levels).
+> - A horizontal convergence $\nabla\!\cdot\!\mathbf V=-4\times10^{-6}$ s⁻¹ (winds changing by 4 m s⁻¹ over 1000 km) acting through a 1 km layer gives $w\approx4\times10^{-6}\times10^{3}=4\ \mathrm{mm\,s^{-1}}\approx0.35$ km day⁻¹: slow (it would take about a month to rise 10 km).
+> - Deep convective towers do it in an hour by concentrating the ascent in a few percent of the area at ≈ 1–10 m s⁻¹; the mean is slow but the clouds are fast.
+> - The same equation is why $w$ is *inferred* from $u,v$ (§2).
 
 **The three-dimensional structure** (22 Oct p7, [[22nd Oct.pdf#page=7|slide]]). The schematic stacks the pieces of CL11 and this chapter into one picture: the **Hadley cell** with deep convection at the equator and descent near 30°; the **subtropical jet** at the poleward edge of the Hadley cell (near 30°, high up); the **polar front** and **polar jet** near 60° where cold polar air meets warmer air; and the **tropopause** (≈ 16 km in the tropics, ≈ 10 km poleward), above which is the stratosphere. 22 Oct p3 ([[22nd Oct.pdf#page=3|slide]]) adds the jets seen from above: bands wrapped around each hemisphere, subtropical and polar, the latter meandering most.
 
@@ -213,7 +269,9 @@ The zonal mean is a **construction**. 21 Oct p13 asks to "look at the longitude�
 - **500 hPa, month by month** (22 Oct p1–2, CliSci p1): the same structure evolves seasonally; the winter-hemisphere jet is the strongest.
 
 > [!intuition] A river with islands
-> The zonal mean says "there is a river of westerlies at 35°". The map says: yes, but the river is fast through some channels (over East Asia and the West Pacific in northern winter) and slow in others, meanders, and sometimes splits around obstacles. Mountains and warm/cold ocean–land contrasts are the rocks and islands; the weather systems that grow in the fast stretches are the whirlpools.
+> - The zonal mean says "there is a river of westerlies at 35°".
+> - The map says: yes, but the river is fast through some channels (over East Asia and the West Pacific in northern winter) and slow in others, meanders, and sometimes splits around obstacles.
+> - Mountains and warm/cold ocean–land contrasts are the rocks and islands; the weather systems that grow in the fast stretches are the whirlpools.
 
 **What breaks the symmetry** (and why the *slides* have already hinted at it on 14 Oct p5: land–ocean contrast, topography, vegetation):
 

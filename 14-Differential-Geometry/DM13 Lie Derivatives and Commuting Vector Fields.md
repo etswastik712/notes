@@ -18,7 +18,12 @@ tags: [subject/diff-geometry, type/chapter, taught, extra/book, extra/beyond, sr
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!warning] What the lecture source says
-> The Lie derivative is the last topic of **week 11** (slide DG24: motivation by directional derivatives on $\mathbb R^n$, the definition by the flow, **Lemma 9.36**, **Thm 9.38** $\mathcal L_VW=[V,W]$) and of **week 12** (first page of DG25: the proof of Thm 9.38 by cases using the straightening chart, and a list of properties (a)–(d)). Homework: **HW8 Q5–Q6** (the Lie derivative on $\mathbb R^n$ is the directional derivative; the Lie derivative depends on $V$ off its integral curves) and **HW9 Q4** (commuting flows; done in [[DM14 One-Parameter Subgroups and the Exponential Map]]). Sources: [[mt3184-differential-geometry-and-lie-groups/2026-10-16-october-12-16|Oct 12–16]], [[mt3184-differential-geometry-and-lie-groups/2026-10-24-october-19-24|Oct 19–24]] notes. Book: Lee Ch. 9 §§ Lie Derivatives, Commuting Vector Fields ([[John M. Lee - Introduction to Smooth Manifolds.pdf#page=246|Lee pp. 227–236]]; printed page = PDF page − 18). The OCR of DG24 stops after the statement of Thm 9.38 and the properties on DG25 are illegible (`[!verify]`): the statements below follow Lee Cor. 9.39. The **commuting-fields** material (§3–§4) is **not** on the slides' legible pages and is marked extra · book.
+> - The Lie derivative is the last topic of **week 11** (slide DG24: motivation by directional derivatives on $\mathbb R^n$, the definition by the flow, **Lemma 9.36**, **Thm 9.38** $\mathcal L_VW=[V,W]$) and of **week 12** (first page of DG25: the proof of Thm 9.38 by cases using the straightening chart, and a list of properties (a)–(d)).
+> - Homework: **HW8 Q5–Q6** (the Lie derivative on $\mathbb R^n$ is the directional derivative; the Lie derivative depends on $V$ off its integral curves) and **HW9 Q4** (commuting flows; done in [[DM14 One-Parameter Subgroups and the Exponential Map]]).
+> - Sources: [[mt3184-differential-geometry-and-lie-groups/2026-10-16-october-12-16|Oct 12–16]], [[mt3184-differential-geometry-and-lie-groups/2026-10-24-october-19-24|Oct 19–24]] notes.
+> - Book: Lee Ch. 9 §§ Lie Derivatives, Commuting Vector Fields ([[John M. Lee - Introduction to Smooth Manifolds.pdf#page=246|Lee pp. 227–236]]; printed page = PDF page − 18).
+> - The OCR of DG24 stops after the statement of Thm 9.38 and the properties on DG25 are illegible (`[!verify]`): the statements below follow Lee Cor. 9.39.
+> - The **commuting-fields** material (§3–§4) is **not** on the slides' legible pages and is marked extra · book.
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
 > 🟢 **In syllabus (taught: DG24–DG25, HW8 Q5–Q6)**
@@ -37,7 +42,9 @@ tags: [subject/diff-geometry, type/chapter, taught, extra/book, extra/beyond, sr
 > - recognise when a frame is a **coordinate frame** (commuting) and straighten commuting fields simultaneously.
 
 > [!intuition] The one-sentence story
-> To differentiate $W$ along $V$ you must compare $W$ at two *nearby* points, but their tangent spaces are different vector spaces. The flow of $V$ supplies the missing identification: it carries one tangent space to the other, so $d\theta_{-t}$ can **pull $W_{\theta_t(p)}$ back to $T_pM$**. The resulting derivative turns out to be the **bracket**, which therefore has a geometric meaning: it is the first-order obstruction to the flows of $V$ and $W$ commuting, and the infinitesimal change of $W$ as seen by an observer riding on the flow of $V$.
+> - To differentiate $W$ along $V$ you must compare $W$ at two *nearby* points, but their tangent spaces are different vector spaces.
+> - The flow of $V$ supplies the missing identification: it carries one tangent space to the other, so $d\theta_{-t}$ can **pull $W_{\theta_t(p)}$ back to $T_pM$**.
+> - The resulting derivative turns out to be the **bracket**, which therefore has a geometric meaning: it is the first-order obstruction to the flows of $V$ and $W$ commuting, and the infinitesimal change of $W$ as seen by an observer riding on the flow of $V$.
 
 ```mermaid
 flowchart LR
@@ -63,7 +70,9 @@ flowchart LR
 > (For a function $f$ the same recipe gives $\mathcal L_Vf=\frac d{dt}|_0f\circ\theta_t=Vf$.)
 
 > [!intuition] Why not just differentiate $W$?
-> On $\mathbb R^n$ one writes $D_vW(p)=\frac d{dt}|_0W(p+tv)$ because every $T_q\mathbb R^n$ is canonically $\mathbb R^n$. On a manifold $W_{\gamma(t)}$ and $W_{\gamma(0)}$ lie in *different* vector spaces and there is no canonical isomorphism; the flow of a *field* $V$ (not just a vector $v$) provides one. This is also why $\mathcal L_VW$ depends on $V$ in a *neighbourhood* of $p$, not only on $V_p$ (HW8 Q6 below).
+> - On $\mathbb R^n$ one writes $D_vW(p)=\frac d{dt}|_0W(p+tv)$ because every $T_q\mathbb R^n$ is canonically $\mathbb R^n$.
+> - On a manifold $W_{\gamma(t)}$ and $W_{\gamma(0)}$ lie in *different* vector spaces and there is no canonical isomorphism; the flow of a *field* $V$ (not just a vector $v$) provides one.
+> - This is also why $\mathcal L_VW$ depends on $V$ in a *neighbourhood* of $p$, not only on $V_p$ (HW8 Q6 below).
 
 > [!proposition] Existence and smoothness (Lee Lemma 9.36)
 > $(\mathcal L_VW)_p$ exists for every $p$ and $\mathcal L_VW$ is a smooth vector field.
@@ -89,7 +98,10 @@ flowchart LR
 > [!proof] Proof of Theorem 9.38
 > Let $R(V)=\{V\ne0\}$ (open). *Case 1: $p\in R(V)$.* By the canonical form near a regular point ([[DM12 Integral Curves, Flows and Flowouts]] §4, Thm 9.22) choose coordinates $u^i$ near $p$ with $V=\partial/\partial u^1$; the flow is $\theta_t(u)=(u^1+t,u^2,\dots,u^n)$, whose Jacobian is the identity, so
 > $$(\mathcal L_VW)_u=\frac d{dt}\Big|_0W^j\big(u^1+t,u^2,\dots,u^n\big)\frac\partial{\partial u^j}=\frac{\partial W^j}{\partial u^1}\frac\partial{\partial u^j},$$
-> which equals $[V,W]_u=\big(V(W^j)-W(V^j)\big)\partial_j$ (coordinate formula, [[DM10 Vector Fields and Lie Brackets]] §3; $V^j$ are constants). *Case 2: $p\in\operatorname{supp}V=\overline{R(V)}$:* both sides are continuous, so equality passes to the closure. *Case 3: $p\notin\operatorname{supp}V$:* $V\equiv0$ near $p$, so $\theta_t=\mathrm{id}$ near $p$ and $(\mathcal L_VW)_p=0=[V,W]_p$. $\square$
+> - which equals $[V,W]_u=\big(V(W^j)-W(V^j)\big)\partial_j$ (coordinate formula, [[DM10 Vector Fields and Lie Brackets]] §3; $V^j$ are constants).
+> - *Case 2: $p\in\operatorname{supp}V=\overline{R(V)}$:* both sides are continuous, so equality passes to the closure.
+> - *Case 3: $p\notin\operatorname{supp}V$:* $V\equiv0$ near $p$, so $\theta_t=\mathrm{id}$ near $p$ and $(\mathcal L_VW)_p=0=[V,W]_p$.
+> - $\square$
 
 > [!example] Checking the theorem from the definition
 > * **Shear and a linear field.** $V=y\partial_x+\partial_y$ (flow $\theta_t(x,y)=(x+yt+t^2/2,\,y+t)$, $d\theta_t=\begin{pmatrix}1&t\\0&1\end{pmatrix}$) and $W=x\partial_y$. Then $d(\theta_{-t})W_{\theta_t(p)}=\begin{pmatrix}1&-t\\0&1\end{pmatrix}\begin{pmatrix}0\\w(t)\end{pmatrix}=(-t\,w(t),\,w(t))$ with $w(t)=x+yt+t^2/2$, whose $t$-derivative at $0$ is $(-x,\,y)$; and $[V,W]=\big(V(0)-W(y),\,V(x)-W(1)\big)=(-x,\,y)$ ✓ (figure A). Finite differences of the *definition* agree with this at $100$ random points to $3.4\times10^{-10}$.
@@ -116,13 +128,18 @@ flowchart LR
 > **Theorem 9.42.** The following are equivalent: (a) $[V,W]=0$; (b) $W$ is invariant under the flow of $V$; (c) $V$ is invariant under the flow of $W$. **Cor. 9.43:** every vector field is invariant under its own flow ($[V,V]=0$).
 
 > [!proof] Proof · Invariance and commuting (Lee Prop. 9.41, Thm 9.42, Cor. 9.43)
-> Put $X(t)=d(\theta_{-t})_{\theta_t(p)}W_{\theta_t(p)}\in T_pM$. **Prop 9.41:** $X'(t_0)=d(\theta_{-t_0})\big((\mathcal L_VW)_{\theta_{t_0}(p)}\big)$ (substitute $t=t_0+s$ and use the group law). (b)$\Rightarrow$(a): invariance says $X(t)\equiv W_p$, so $\mathcal L_VW=X'(0)=0$. (a)$\Rightarrow$(b): if $\mathcal L_VW=0$ everywhere then $X'\equiv0$ by Prop 9.41, so $X(t)=X(0)=W_p$, which is invariance. (a)$\Leftrightarrow$(c): swap the roles, $[V,W]=-[W,V]$. $\square$
+> - Put $X(t)=d(\theta_{-t})_{\theta_t(p)}W_{\theta_t(p)}\in T_pM$.
+> - **Prop 9.41:** $X'(t_0)=d(\theta_{-t_0})\big((\mathcal L_VW)_{\theta_{t_0}(p)}\big)$ (substitute $t=t_0+s$ and use the group law). (b)$\Rightarrow$(a): invariance says $X(t)\equiv W_p$, so $\mathcal L_VW=X'(0)=0$. (a)$\Rightarrow$(b): if $\mathcal L_VW=0$ everywhere then $X'\equiv0$ by Prop 9.41, so $X(t)=X(0)=W_p$, which is invariance. (a)$\Leftrightarrow$(c): swap the roles, $[V,W]=-[W,V]$.
+> - $\square$
 
 > [!theorem] Theorem 9.44: commuting fields $\iff$ commuting flows
 > Smooth vector fields $V,W$ commute iff their flows $\theta,\psi$ commute: $\theta_t\circ\psi_s=\psi_s\circ\theta_t$ wherever both sides are defined (for complete fields: for all $s,t$).
 
 > [!proof] Proof of Theorem 9.44
-> *Proof ($\Rightarrow$).* By Thm 9.42, $V$ is invariant under $\psi$. Fix $s$; the curve $\gamma(t)=\psi_s(\theta_t(p))$ has $\gamma(0)=\psi_s(p)$ and $\gamma'(t)=d(\psi_s)(V_{\theta_t(p)})=V_{\gamma(t)}$, so it is the integral curve of $V$ from $\psi_s(p)$, i.e. $\gamma(t)=\theta_t(\psi_s(p))$. *($\Leftarrow$).* Differentiate $\theta_t(\psi_s(p))=\psi_s(\theta_t(p))$ in $s$ at $s=0$: $d(\theta_t)_p(W_p)=W_{\theta_t(p)}$, i.e. $W$ is invariant under $\theta$, so $[V,W]=0$ by Thm 9.42. $\square$ (For non-complete fields the domain bookkeeping needs care; Lee's definition of "flows commute" handles it.)
+> - *Proof ($\Rightarrow$).* By Thm 9.42, $V$ is invariant under $\psi$.
+> - Fix $s$; the curve $\gamma(t)=\psi_s(\theta_t(p))$ has $\gamma(0)=\psi_s(p)$ and $\gamma'(t)=d(\psi_s)(V_{\theta_t(p)})=V_{\gamma(t)}$, so it is the integral curve of $V$ from $\psi_s(p)$, i.e. $\gamma(t)=\theta_t(\psi_s(p))$.
+> - *($\Leftarrow$).* Differentiate $\theta_t(\psi_s(p))=\psi_s(\theta_t(p))$ in $s$ at $s=0$: $d(\theta_t)_p(W_p)=W_{\theta_t(p)}$, i.e. $W$ is invariant under $\theta$, so $[V,W]=0$ by Thm 9.42.
+> - $\square$ (For non-complete fields the domain bookkeeping needs care; Lee's definition of "flows commute" handles it.)
 
 > [!example] Commuting and non-commuting flows, with numbers
 > * **Non-commuting.** $V=\partial_x$ (flow $\theta_t(x,y)=(x+t,y)$) and $W=x\partial_y$ (flow $\psi_s(x,y)=(x,y+sx)$) have $[V,W]=\partial_y$. Exactly, $\theta_t\psi_s(p)=(x+t,\,y+sx)$ but $\psi_s\theta_t(p)=(x+t,\,y+s(x+t))$, so
@@ -135,9 +152,17 @@ flowchart LR
 
 > [!theorem] Theorem 9.46 (Lee)
 > A local frame is **commuting** if $[E_i,E_j]=0$. If $(V_1,\dots,V_k)$ are **linearly independent commuting** fields on an open set $W$, then every $p\in W$ has a chart $(U,s^i)$ centred at $p$ with $V_i=\partial/\partial s^i$ for $i=1,\dots,k$ (and, if $S$ is a codimension-$k$ submanifold through $p$ transverse to the span, with $S=\{s^1=\dots=s^k=0\}$).
-> *Idea.* Flow out of $S$ along all $V_i$ at once: $\Phi(s^1,\dots,s^n)=(\theta^1)_{s^1}\circ\cdots\circ(\theta^k)_{s^k}(0,\dots,0,s^{k+1},\dots,s^n)$. Commutation of the flows (Thm 9.44) makes $\partial/\partial s^i$ $\Phi$-related to $V_i$ for **every** $i$ (not only the last flow), and $\Phi$ is a local diffeomorphism by the Flowout argument. $\square$
+> - *Idea.* Flow out of $S$ along all $V_i$ at once:
 >
-> Consequence: **a frame is a coordinate frame iff it is commuting** (necessity: $[\partial_i,\partial_j]=0$; sufficiency: Thm 9.46 with $k=n$). **Example:** $E=r\partial_r$ and $R=\partial_\theta$ commute and are independent on $\mathbb R^2\setminus\{0\}$; $\Phi(s^1,s^2)=(e^{s^1}\cos s^2,\,e^{s^1}\sin s^2)$ (log-polar) has $d\Phi(\partial_{s^1})=E$ and $d\Phi(\partial_{s^2})=R$ exactly (figure C). By contrast the orthonormal polar frame $\big(\partial_r,\tfrac1r\partial_\theta\big)$ does **not** commute ($[E_1,E_2]=-\tfrac1{r^2}\,\partial_\theta\ne0$ in Lee's Example 9.45(b)) and so is not a coordinate frame for any chart.
+>   $$
+>   \Phi(s^1,\dots,s^n)=(\theta^1)_{s^1}\circ\cdots\circ(\theta^k)_{s^k}(0,\dots,0,s^{k+1},\dots,s^n).
+>   $$
+> - Commutation of the flows (Thm 9.44) makes $\partial/\partial s^i$ $\Phi$-related to $V_i$ for **every** $i$ (not only the last flow), and $\Phi$ is a local diffeomorphism by the Flowout argument.
+> - $\square$
+>
+> - Consequence: **a frame is a coordinate frame iff it is commuting** (necessity: $[\partial_i,\partial_j]=0$; sufficiency: Thm 9.46 with $k=n$).
+> - **Example:** $E=r\partial_r$ and $R=\partial_\theta$ commute and are independent on $\mathbb R^2\setminus\{0\}$; $\Phi(s^1,s^2)=(e^{s^1}\cos s^2,\,e^{s^1}\sin s^2)$ (log-polar) has $d\Phi(\partial_{s^1})=E$ and $d\Phi(\partial_{s^2})=R$ exactly (figure C).
+> - By contrast the orthonormal polar frame $\big(\partial_r,\tfrac1r\partial_\theta\big)$ does **not** commute ($[E_1,E_2]=-\tfrac1{r^2}\,\partial_\theta\ne0$ in Lee's Example 9.45(b)) and so is not a coordinate frame for any chart.
 
 > [!pitfall] Commuting is much stronger than being independent
 > Any single non-vanishing field can be straightened (Thm 9.22), but two independent fields can be straightened **simultaneously** only if they commute: $[\partial_x,x\partial_y]=\partial_y\neq0$ shows $(\partial_x,x\partial_y)$ is not a coordinate frame (it is not even a frame at $x=0$, where $x\partial_y$ vanishes). The obstruction to simultaneous straightening of a $k$-tuple that span a *distribution* is exactly the Frobenius condition ([[DM15 Closed Subgroups and the Lie Correspondence]]).

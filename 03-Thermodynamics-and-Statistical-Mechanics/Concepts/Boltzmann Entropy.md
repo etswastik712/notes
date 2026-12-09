@@ -19,7 +19,13 @@ tags: [subject/thermo, type/concept, src/book, src/own-notes, status/draft, quiz
 > Boltzmann (1877), Kardar §4.2, Blundell §14.5; [[SM06 Entropy Information and the Arrow of Time]] §1.
 
 > [!result] Key facts
-> $S_B(M)=k_B\ln|\Gamma_M|$ with $\Gamma_M$ the set of microstates compatible with macrostate $M$ (measure $\mathrm d\Gamma/N!h^{3N}$). Equilibrium macrostate $\approx$ the whole energy shell: $S_B=k_B\ln\Omega$. Coarse-grained: $S_{\rm cg}=\langle S_B\rangle+H[p_M]\ge S_G$.
+> - $S_B(M)=k_B\ln|\Gamma_M|$ with $\Gamma_M$ the set of microstates compatible with macrostate $M$ (measure $\mathrm d\Gamma/N!h^{3N}$).
+> - Equilibrium macrostate $\approx$ the whole energy shell: $S_B=k_B\ln\Omega$.
+> - Coarse-grained:
+>
+>   $$
+>   S_{\rm cg}=\langle S_B\rangle+H[p_M]\ge S_G.
+>   $$
 
 > [!intuition] In one picture
 > How many microscopic ways the world can be while looking the way it looks at your resolution.

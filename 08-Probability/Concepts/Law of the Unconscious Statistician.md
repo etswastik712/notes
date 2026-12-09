@@ -22,10 +22,24 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 > To average $g(X)$, average $g$ against the distribution of $X$; you never need the distribution of $g(X)$.
 
 ## Proof (discrete)
-Group the $x_i$ by the value $y_j=g(x_i)$: $\sum_ig(x_i)p(x_i)=\sum_jy_j\sum_{x_i\in S_j}p(x_i)=\sum_jy_jP[Y=y_j]=E[Y]$.
+Group the $x_i$ by the value $y_j=g(x_i)$:
+
+$$
+\begin{aligned}
+\sum_ig(x_i)p(x_i)&=\sum_jy_j\sum_{x_i\in S_j}p(x_i)\\
+&=\sum_jy_jP[Y=y_j]\\
+&=E[Y]
+\end{aligned}.
+$$
 
 ## Proof (continuous, $g\ge0$)
-Use the lemma $E[Y]=\int_0^\infty P[Y>y]\,\mathrm dy$ and swap the order of integration: $\int_0^\infty\!\int_{\{g>y\}}f\,\mathrm dx\,\mathrm dy=\int f(x)\,g(x)\,\mathrm dx$. For general $g$ split $g=g^+-g^-$.
+Use the lemma $E[Y]=\int_0^\infty P[Y>y]\,\mathrm dy$ and swap the order of integration:
+
+$$
+\int_0^\infty\!\int_{\{g>y\}}f\,\mathrm dx\,\mathrm dy=\int f(x)\,g(x)\,\mathrm dx.
+$$
+
+For general $g$ split $g=g^+-g^-$.
 
 > [!example] Random circle
 > $R\sim U(0,1)$, $A=\pi R^2$: $E[A]=\int_0^1\pi r^2\mathrm dr=\frac\pi3$, $E[A^2]=\frac{\pi^2}5$, $\mathrm{Var}=\frac{4\pi^2}{45}$, without finding the density of $A$.

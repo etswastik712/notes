@@ -22,7 +22,8 @@ tags: [subject/chemistry, type/concept, taught, extra/book, src/slides, src/book
 > You pay to lift an electron, and you get it back many times over if the lifted electron lets you make more bonds.
 
 ## Consequences
-Carbon: four bonds instead of two, and relief of the $2s$ repulsion, repay the promotion. Nitrogen and oxygen: no promotion, so $\mathrm{NH_3}$ and $\mathrm{H_2O}$ keep their lone pairs in $s$-rich orbitals. The promotion energy is independent of how the promoted state is then hybridised (slide 24), which is why $sp^3$ costs carbon nothing extra ([[Bent's Rule]]).
+- Carbon: four bonds instead of two, and relief of the $2s$ repulsion, repay the promotion. Nitrogen and oxygen: no promotion, so $\mathrm{NH_3}$ and $\mathrm{H_2O}$ keep their lone pairs in $s$-rich orbitals.
+- The promotion energy is independent of how the promoted state is then hybridised (slide 24), which is why $sp^3$ costs carbon nothing extra ([[Bent's Rule]]).
 
 Used in: [[CH01 VSEPR and Valence Bond Theory]]. Related: [[Hybridisation]] · [[Valence Bond Theory]] · [[Lone Pair Stereochemical Activity]].
 

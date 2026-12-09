@@ -22,7 +22,9 @@ tags: [subject/probability, type/practice, taught, extra/beyond, src/exam-paper,
 >
 > In this copy **some options are printed grey**, apparently the marked or keyed answers. Below, "key" means the grey option.
 >
-> I agree with the key everywhere except **II.11 and II.12, where the keyed answer is wrong**, and **II.1, whose keyed answer is right only for disjoint events**, although the question says the events are independent. Three questions on Markov chains (I.10, II.12, III.3) go beyond this year's course ([[Probability - Course Map]]). Checks: `scripts/pr_qp_archive_numbers.py`.
+> - I agree with the key everywhere except **II.11 and II.12, where the keyed answer is wrong**, and **II.1, whose keyed answer is right only for disjoint events**, although the question says the events are independent.
+> - Three questions on Markov chains (I.10, II.12, III.3) go beyond this year's course ([[Probability - Course Map]]).
+> - Checks: `scripts/pr_qp_archive_numbers.py`.
 
 ## Part I (single answer)
 
@@ -41,7 +43,16 @@ tags: [subject/probability, type/practice, taught, extra/beyond, src/exam-paper,
 | 11 | 980 | $\binom82\binom73=28\times35$ |
 
 > [!solution]- Worked solution · I.10 · Expected return time to green
-> From green, the light stays green with probability $\tfrac23$ (returns in 1 step) or turns red ($\tfrac13$). From red, the time to turn green is geometric with mean $1/\tfrac23=\tfrac32$. So $E=\tfrac23\cdot1+\tfrac13(1+\tfrac32)=\tfrac32$. Equivalently, the stationary law has $\pi_G\cdot\tfrac13=\pi_R\cdot\tfrac23$, so $\pi_G=\tfrac23$, and the mean return time is $1/\pi_G=\tfrac32$.
+> - From green, the light stays green with probability $\tfrac23$ (returns in 1 step) or turns red ($\tfrac13$). From red, the time to turn green is geometric with mean $1/\tfrac23=\tfrac32$.
+> - So
+>
+>   $$
+>   \begin{aligned}
+>   E&=\tfrac23\cdot1+\tfrac13(1+\tfrac32)\\
+>   &=\tfrac32
+>   \end{aligned}.
+>   $$
+> - Equivalently, the stationary law has $\pi_G\cdot\tfrac13=\pi_R\cdot\tfrac23$, so $\pi_G=\tfrac23$, and the mean return time is $1/\pi_G=\tfrac32$.
 
 ## Part II (single answer)
 
@@ -71,7 +82,9 @@ tags: [subject/probability, type/practice, taught, extra/beyond, src/exam-paper,
 > so $E=42$ (the general formula is $1/p+1/p^2=6+36$; a simulation of 40 000 runs gives 41.8). None of the options (6, 36, 37, 41) is correct; the keyed 41 is wrong.
 
 > [!warning] II.12 · Returns to a transient state: $E[N]=9$
-> Each time the chain is at $s$, it returns again with probability $\tfrac9{10}$, independently of the past (the Markov property). So the number of **returns** is geometric: $P(N=k)=(\tfrac9{10})^k\tfrac1{10}$, $k=0,1,\dots$, with mean $\frac{9/10}{1/10}=9$. The keyed 10 counts the visit at time 0 too (it is $E[N]+1$), but the question defines $N$ over $i\ge1$.
+> - Each time the chain is at $s$, it returns again with probability $\tfrac9{10}$, independently of the past (the Markov property).
+> - So the number of **returns** is geometric: $P(N=k)=(\tfrac9{10})^k\tfrac1{10}$, $k=0,1,\dots$, with mean $\frac{9/10}{1/10}=9$.
+> - The keyed 10 counts the visit at time 0 too (it is $E[N]+1$), but the question defines $N$ over $i\ge1$.
 
 ## Part III (multiple answers)
 

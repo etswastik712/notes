@@ -37,12 +37,16 @@ tags: [subject/eco-evo, type/practice, taught, extra/beyond, src/exam-paper, sta
 > [!question] Q2 (2) · A stage-structured Leslie-type matrix (fecundities $F_1$–$F_4$ in row 1, $P_1$–$P_3$ on the sub-diagonal); the entry in **row 2, column 3** is marked. What does it mean if it were 0.4 instead of 0?
 
 > [!solution]- Solution ([[Lefkovitch Stage-Structured Matrix]])
-> Entry $(2,3)$ sends individuals **from stage 3 to stage 2**. A value of 0.4 means **40 % of stage-3 individuals go back to stage 2** at the next step: regression to an earlier stage (as when a plant shrinks to a smaller size class after damage or drought). This is possible only in a *stage* model, never in an age model.
+> - Entry $(2,3)$ sends individuals **from stage 3 to stage 2**.
+> - A value of 0.4 means **40 % of stage-3 individuals go back to stage 2** at the next step: regression to an earlier stage (as when a plant shrinks to a smaller size class after damage or drought).
+> - This is possible only in a *stage* model, never in an age model.
 
 > [!question] Q3 (2) · Five bird species eat fifteen fish species in an island lake; the fish are regulated top-down. The manager exterminates two bird species, yet fish diversity soon drops to five species. Why (birds reproduce much more slowly than fish)?
 
 > [!solution]- Solution ([[Predation]], [[Competitive Exclusion Principle]])
-> The birds were acting as **keystone predators**. Predation kept the competitively dominant fish below their carrying capacities, so many species could coexist. With less predation, the strongest competitors increased and **excluded the weaker species** by competition. The remaining birds cannot increase fast enough to compensate. The same logic as Paine's *Pisaster* removal: predation can *raise* diversity.
+> - The birds were acting as **keystone predators**. Predation kept the competitively dominant fish below their carrying capacities, so many species could coexist.
+> - With less predation, the strongest competitors increased and **excluded the weaker species** by competition. The remaining birds cannot increase fast enough to compensate.
+> - The same logic as Paine's *Pisaster* removal: predation can *raise* diversity.
 
 > [!question] Q4 (2) · $\lambda=0.98$ at equilibrium: steps to fall to 50 %?
 
@@ -59,7 +63,8 @@ tags: [subject/eco-evo, type/practice, taught, extra/beyond, src/exam-paper, sta
 
 > [!solution]- Solution ([[Predator Satiation]], [[EE01 Introduction to Biology and Ecological Thinking]])
 > **Predator swamping (satiation):** ~80 % of calves are born within about three weeks (≈ 500 an hour at the peak). Predators can kill only a limited number per day, so the *fraction* of calves taken falls, and the calves soon outrun them. Precocial calves stand within minutes.
-> **Stationary population: much less effective.** Swamping works when the predators' numbers are set by the lean part of the year and cannot follow the prey's pulse. Resident predators live alongside a stationary herd all year, so their numbers are adjusted to that herd. A resident herd is also small (tens of thousands), so its calf pulse cannot exceed the predators' capacity by much.
+> - **Stationary population: much less effective.** Swamping works when the predators' numbers are set by the lean part of the year and cannot follow the prey's pulse.
+> - Resident predators live alongside a stationary herd all year, so their numbers are adjusted to that herd. A resident herd is also small (tens of thousands), so its calf pulse cannot exceed the predators' capacity by much.
 
 > [!question] Q7 (3) · Two hypotheses (besides hunting and the genetic-diversity work) for the extinction of the passenger pigeon, and how likely each is.
 
@@ -73,7 +78,8 @@ tags: [subject/eco-evo, type/practice, taught, extra/beyond, src/exam-paper, sta
 > [!question] Q8 (3) · From one *Azolla*, 10 000 plants cover the pond in 30 days (continuous, density-independent growth). The gardener says two plants would cover it in 15 days. Right? How many are needed for 15 days?
 
 > [!solution]- Solution ([[Exponential Growth]])
-> $r=\ln(10^4)/30=0.307$ day⁻¹, so in 15 days the population grows by $e^{15r}=100$. Two plants give only **200** by day 15: **the gardener is wrong** (doubling the start saves only one doubling time, 2.3 days). Needed: $N_0=10^4/100=$ **100 plants**.
+> - $r=\ln(10^4)/30=0.307$ day⁻¹, so in 15 days the population grows by $e^{15r}=100$. Two plants give only **200** by day 15: **the gardener is wrong** (doubling the start saves only one doubling time, 2.3 days).
+> - Needed: $N_0=10^4/100=$ **100 plants**.
 
 > [!question] Q9 (2 + 2) · Why must each woman have about 2.1 children for a stable population? Two components; two big assumptions.
 
@@ -87,7 +93,9 @@ tags: [subject/eco-evo, type/practice, taught, extra/beyond, src/exam-paper, sta
 > [!question] Q10 (4) · Pixies ($K=250$) and gnomes ($K=300$) alone; mixed from 10 each, they stop at 125 pixies and 250 gnomes. Stable?
 
 > [!solution]- Solution ([[Lotka-Volterra Competition Model]])
-> At equilibrium $N_P=K_P-\alpha_{PG}N_G$ ⇒ $125=250-250\alpha_{PG}$ ⇒ $\alpha_{PG}=0.5$; $N_G=K_G-\alpha_{GP}N_P$ ⇒ $250=300-125\alpha_{GP}$ ⇒ $\alpha_{GP}=0.4$. The pixie isocline runs $(250,0)$–$(0,500)$; the gnome isocline $(750,0)$–$(0,300)$. Each is outer on the other's axis ($K_P=250<750$, $K_G=300<500$): **stable** ($\alpha\alpha=0.2<1$). Intraspecific competition dominates.
+> - At equilibrium $N_P=K_P-\alpha_{PG}N_G$ ⇒ $125=250-250\alpha_{PG}$ ⇒ $\alpha_{PG}=0.5$; $N_G=K_G-\alpha_{GP}N_P$ ⇒ $250=300-125\alpha_{GP}$ ⇒ $\alpha_{GP}=0.4$.
+> - The pixie isocline runs $(250,0)$–$(0,500)$; the gnome isocline $(750,0)$–$(0,300)$. Each is outer on the other's axis ($K_P=250<750$, $K_G=300<500$): **stable** ($\alpha\alpha=0.2<1$).
+> - Intraspecific competition dominates.
 
 > [!question] Q11 (3 + 3) · Lotka–Volterra predator–prey with density-independent and with logistic prey growth: equations, labelled phase planes (isocline intercepts) and vectors.
 
@@ -116,7 +124,9 @@ tags: [subject/eco-evo, type/practice, taught, extra/beyond, src/exam-paper, sta
 > [!question] Q2 (2) · Long-winged island birds always produce long-winged offspring, so Dr Hypotheticus infers wing length is genetic. Agree?
 
 > [!solution]- Solution ([[Heritability]])
-> **No.** Parent–offspring resemblance can be **environmental**: the same island, food or rearing conditions, or maternal effects. Showing a genetic basis needs a **common-garden** or **cross-fostering** experiment (raise offspring of long- and short-winged parents in the same environment), or crosses. Also, "always long" with no variation tells nothing about heritability *within* the population.
+> - **No.** Parent–offspring resemblance can be **environmental**: the same island, food or rearing conditions, or maternal effects.
+> - Showing a genetic basis needs a **common-garden** or **cross-fostering** experiment (raise offspring of long- and short-winged parents in the same environment), or crosses.
+> - Also, "always long" with no variation tells nothing about heritability *within* the population.
 
 > [!question] Q3 (2) · Mouse coat: BB brown, bb white, Bb black. Brown is three times as common as black; HWE. Frequency of B?
 
@@ -126,17 +136,22 @@ tags: [subject/eco-evo, type/practice, taught, extra/beyond, src/exam-paper, sta
 > [!question] Q4 (2) · A zoo population of rabbits, with enough genetic variation, is released into the wild with no further intervention. After several generations, will it age faster or slower than the zoo ancestors?
 
 > [!solution]- Solution
-> **Faster.** In the wild, extrinsic mortality (predators, disease, weather) is high, so few individuals reach old age. Selection on late-life traits weakens, and alleles with early benefits and late costs, or late-acting deleterious mutations, spread. Early reproduction is favoured. This is the mirror of [[Eco-Evo Past Papers 2022 - Solved|2022]] ES Q7.
+> - **Faster.** In the wild, extrinsic mortality (predators, disease, weather) is high, so few individuals reach old age.
+> - Selection on late-life traits weakens, and alleles with early benefits and late costs, or late-acting deleterious mutations, spread.
+> - Early reproduction is favoured. This is the mirror of [[Eco-Evo Past Papers 2022 - Solved|2022]] ES Q7.
 
 > [!question] Q5 (2) · Human mating is non-random (socio-economic factors, height, behaviour, often with a genetic basis), yet many human loci are in HWE. How?
 
 > [!solution]- Solution ([[Hardy-Weinberg Equilibrium]])
-> Non-random mating violates HWE **only at loci that affect the traits mates are chosen on** (and loci linked to them). For the great majority of loci (blood groups, most enzymes, neutral markers) mating is **effectively random**: nobody chooses a partner by ABO type. Those loci show HW proportions. And one generation of random mating with respect to a locus restores HWE there.
+> - Non-random mating violates HWE **only at loci that affect the traits mates are chosen on** (and loci linked to them).
+> - For the great majority of loci (blood groups, most enzymes, neutral markers) mating is **effectively random**: nobody chooses a partner by ABO type.
+> - Those loci show HW proportions. And one generation of random mating with respect to a locus restores HWE there.
 
 > [!question] Q6 (2) · Two recessive alleles at the Valar Morgulis locus, VMA and VMB, each cut survival by ~30 % in homozygotes. VMA acts at ages 15–35, VMB at 35–55; no other fitness effects. Both at equal frequency (0.2) now. Which will be commoner in the long run?
 
 > [!solution]- Solution
-> **VMB.** Its harm comes later, after much of a carrier's reproduction is complete, so it costs less fitness: the **force of selection declines with age** (the logic of mutation accumulation). VMA strikes during the main reproductive years and is selected against more strongly. Both decline, VMA faster.
+> - **VMB.** Its harm comes later, after much of a carrier's reproduction is complete, so it costs less fitness: the **force of selection declines with age** (the logic of mutation accumulation).
+> - VMA strikes during the main reproductive years and is selected against more strongly. Both decline, VMA faster.
 
 > [!question] Q7 (2) · How does mapping the nutrient distribution of agricultural fields help combat eutrophication?
 
@@ -155,7 +170,9 @@ tags: [subject/eco-evo, type/practice, taught, extra/beyond, src/exam-paper, sta
 > [!question] Q9 (2) · How does horizontal gene transfer complicate the study of phylogeny?
 
 > [!solution]- Solution ([[EE08 Evolution - An Introduction]], [[Extended Evolutionary Synthesis]])
-> Phylogenies assume genes pass **vertically**, so a gene's tree tracks the species tree. With HGT a gene can come from a distantly related organism, so **different genes give conflicting trees**. Relationships inferred from one gene can be wrong, and especially among prokaryotes the "tree of life" becomes a **web** (network). Transferred genes must be identified and removed, or networks used.
+> - Phylogenies assume genes pass **vertically**, so a gene's tree tracks the species tree. With HGT a gene can come from a distantly related organism, so **different genes give conflicting trees**.
+> - Relationships inferred from one gene can be wrong, and especially among prokaryotes the "tree of life" becomes a **web** (network).
+> - Transferred genes must be identified and removed, or networks used.
 
 > [!question] Q10 (2) · Alcohol tolerance by a dominant allele (AA, Aa tolerant), HWE, 19 % tolerant. Fraction of homozygotes among the tolerant?
 
@@ -165,17 +182,22 @@ tags: [subject/eco-evo, type/practice, taught, extra/beyond, src/exam-paper, sta
 > [!question] Q11 (2) · Why does a new recessive beneficial allele take a very long time to fix?
 
 > [!solution]- Solution ([[EE10 Natural Selection]])
-> When rare, it exists almost only in **heterozygotes, where it is not expressed**, so selection cannot see it. Its increase per generation is $\Delta q\approx sq^2(1-q)$, which is tiny when $q$ is small. It is also likely to be **lost by drift** while rare. (A dominant beneficial allele, by contrast, rises fast at first and slows near fixation, because the recessive allele hides in heterozygotes.)
+> - When rare, it exists almost only in **heterozygotes, where it is not expressed**, so selection cannot see it. Its increase per generation is $\Delta q\approx sq^2(1-q)$, which is tiny when $q$ is small.
+> - It is also likely to be **lost by drift** while rare. (A dominant beneficial allele, by contrast, rises fast at first and slows near fixation, because the recessive allele hides in heterozygotes.)
 
 > [!question] Q12 (2) · Why does inbreeding in captive populations lower mean fitness?
 
 > [!solution]- Solution ([[Genetic Drift and Inbreeding Depression]])
-> Inbreeding **increases homozygosity**. Rare **deleterious recessive alleles**, normally hidden in heterozygotes, are expressed in homozygotes (inbreeding depression), and any **heterozygote advantage** is lost. Captive populations are small and founded by few individuals, so relatedness accumulates.
+> - Inbreeding **increases homozygosity**.
+> - Rare **deleterious recessive alleles**, normally hidden in heterozygotes, are expressed in homozygotes (inbreeding depression), and any **heterozygote advantage** is lost.
+> - Captive populations are small and founded by few individuals, so relatedness accumulates.
 
 > [!question] Q13 (3) · Mars colonists: a disease allele has incidence 1/6000 in the funding ethnic group and 1/500 000 in the rest of the world (both in HWE). The first settlers are all children of ethnic-group fathers and rest-of-the-world mothers; they then mate among themselves (HWE). Frequency of the condition among their offspring? (Round each step to 4 decimals.)
 
 > [!solution]- Solution
-> $q_E=\sqrt{1/6000}=0.0129$; $q_W=\sqrt{1/500000}=0.0014$. Each settler got one allele from each parent's population, so the settlers' allele frequency is $q=\tfrac12(0.0129+0.0014)=0.0072$ (0.00715). In HWE their offspring are affected at $q^2=0.0072^2=$ **5.2 × 10⁻⁵ ≈ 1 in 19 300**. [!verify] Rounding $q^2$ itself to 4 decimals gives 0.0001; the unrounded value is $5.1\times10^{-5}$ (1 in 19 500). (The settlers themselves are only affected at $q_Eq_W\approx1.8\times10^{-5}$.)
+> - $q_E=\sqrt{1/6000}=0.0129$; $q_W=\sqrt{1/500000}=0.0014$.
+> - Each settler got one allele from each parent's population, so the settlers' allele frequency is $q=\tfrac12(0.0129+0.0014)=0.0072$ (0.00715).
+> - In HWE their offspring are affected at $q^2=0.0072^2=$ **5.2 × 10⁻⁵ ≈ 1 in 19 300**. [!verify] Rounding $q^2$ itself to 4 decimals gives 0.0001; the unrounded value is $5.1\times10^{-5}$ (1 in 19 500). (The settlers themselves are only affected at $q_Eq_W\approx1.8\times10^{-5}$.)
 
 > [!question] Q14 (3) · Sheep horns: one autosomal locus, the horned allele dominant in males and recessive in females. 96 % of males are horned (HWE). Fraction of horned females?
 
@@ -186,7 +208,11 @@ tags: [subject/eco-evo, type/practice, taught, extra/beyond, src/exam-paper, sta
 
 > [!solution]- Solution ([[Shallow Lake Regime Shift]], [[Alternative Stable States]], [[EE06 Eutrophication and Alternative Stable States]])
 > **The puzzle:** cutting the nutrient load back to the level at which a lake used to be clear often does **not** restore clear water. Lakes **switch abruptly** between clear and turbid at similar nutrient levels; lakes with the same nutrients can be in either state.
-> **The explanation:** vegetation lowers turbidity (it stabilises sediment, takes up nutrients and shelters zooplankton), and turbidity above a critical value kills the vegetation. Over a **range of nutrient levels there are two stable states**: the clear, vegetated branch and the turbid branch. As nutrients rise, the lake stays clear until turbidity on the vegetated branch reaches the critical value, then **jumps** to the turbid branch. To return, nutrients must fall much **lower** (to where the turbid branch drops below the critical value): **hysteresis**. Hence restoration needs a push (biomanipulation) as well as nutrient cuts.
+> - **The explanation:** vegetation lowers turbidity (it stabilises sediment, takes up nutrients and shelters zooplankton), and turbidity above a critical value kills the vegetation.
+> - Over a **range of nutrient levels there are two stable states**: the clear, vegetated branch and the turbid branch.
+> - As nutrients rise, the lake stays clear until turbidity on the vegetated branch reaches the critical value, then **jumps** to the turbid branch.
+> - To return, nutrients must fall much **lower** (to where the turbid branch drops below the critical value): **hysteresis**.
+> - Hence restoration needs a push (biomanipulation) as well as nutrient cuts.
 
 ## Assignment 1 (Aug 2024, 20 marks)
 
@@ -218,7 +244,18 @@ tags: [subject/eco-evo, type/practice, taught, extra/beyond, src/exam-paper, sta
 > [!question] A4 (3) · 10 Namibian cheetahs and 30 Sangai deer go into Gandhi Sagar in Jan 2025; LV predator–prey $\dot N=r_1N-CNP$, $\dot P=-d_2P+gCNP$ with $r_1=1.05$, $C=0.1$, $d_2=0.6$, $g=0.45$ per year. The celebration needs exactly 15 cheetahs and 18 sangai. In which year does it first happen?
 
 > [!solution]- Solution ([[Lotka-Volterra Predator-Prey Model]])
-> **Never.** The LV system conserves $V=gCN-d_2\ln N+CP-r_1\ln P$ along every orbit (neutral cycles). Equilibrium: $N^*=d_2/gC=13.3$, $P^*=r_1/C=10.5$. The starting point has $V(30,10)=-2.108$; the target has $V(18,15)=-2.268$. These are **different orbits**, so the trajectory never passes through (18, 15). The target lies on an inner cycle. Numerically, the orbit from (30, 10) comes closest at about **(19.2 sangai, 18.8 cheetahs) after ~1.1 yr** (early 2026) and every period (~8.4 yr) after that, but never exactly. [!verify] If approximate numbers were acceptable, the answer would be 2026.
+> - **Never.** The LV system conserves $V=gCN-d_2\ln N+CP-r_1\ln P$ along every orbit (neutral cycles).
+> - Equilibrium: $N^*=d_2/gC=13.3$,
+>
+>   $$
+>   \begin{aligned}
+>   P^*&=r_1/C\\
+>   &=10.5
+>   \end{aligned}.
+>   $$
+> - The starting point has $V(30,10)=-2.108$; the target has $V(18,15)=-2.268$. These are **different orbits**, so the trajectory never passes through (18, 15).
+> - The target lies on an inner cycle.
+> - Numerically, the orbit from (30, 10) comes closest at about **(19.2 sangai, 18.8 cheetahs) after ~1.1 yr** (early 2026) and every period (~8.4 yr) after that, but never exactly. [!verify] If approximate numbers were acceptable, the answer would be 2026.
 
 ## Topic map
 | question | topic | vault |

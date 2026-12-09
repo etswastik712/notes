@@ -16,7 +16,9 @@ tags: [subject/analysis, type/concept, taught, extra/beyond, src/lecture-notes, 
 > 🟢 **taught:** the least element argument in [[Assignment-7.pdf#page=1|Assignment 7 Q4]] and Lecture 18. 🔵 the examples are mine ([[PA10 Well-Ordering and Well-Ordered Pairs]] §3).
 
 > [!method] Method · Method
-> Suppose $P(n)$ fails for some $n$; by [[Well-Ordering Principle]] take the least such $n_0$; derive a contradiction or a smaller counterexample. Uses: $\sqrt2\notin\mathbb Q$ (least denominator), $a^3+2b^3+4c^3=0$ only trivially, $x^2+y^2=3z^2$ only trivially, the division algorithm, Bézout, unique factorisation. Works only in a well-ordered quantity ($\mathbb N$, not $\mathbb Q_{>0}$).
+> - Suppose $P(n)$ fails for some $n$; by [[Well-Ordering Principle]] take the least such $n_0$; derive a contradiction or a smaller counterexample.
+> - Uses: $\sqrt2\notin\mathbb Q$ (least denominator), $a^3+2b^3+4c^3=0$ only trivially, $x^2+y^2=3z^2$ only trivially, the division algorithm, Bézout, unique factorisation.
+> - Works only in a well-ordered quantity ($\mathbb N$, not $\mathbb Q_{>0}$).
 
 > [!intuition] In one picture
 > If any counterexample exists there is a **smallest** one; show it forces a still smaller one.

@@ -53,7 +53,9 @@ flowchart LR
 
 ## 1. Floods: which flow builds the channel?
 ### 1.1 Magnitude and frequency
-Small flows are common and large flows rare; sediment transport is **thresholded and nonlinear** in the flow (LS24), so large flows do disproportionately more work. The work done by flows of size $Q$ is the product of *how often* they occur, $p(Q)$, and *how much they move*, $q_s(Q)$. This is the Wolman and Miller (1960) argument (A&A pp.396–397, their figure 12.15): the peak of the product is displaced from the commonest event toward the larger, rarer ones.
+- Small flows are common and large flows rare; sediment transport is **thresholded and nonlinear** in the flow (LS24), so large flows do disproportionately more work.
+- The work done by flows of size $Q$ is the product of *how often* they occur, $p(Q)$, and *how much they move*, $q_s(Q)$.
+- This is the Wolman and Miller (1960) argument (A&A pp.396–397, their figure 12.15): the peak of the product is displaced from the commonest event toward the larger, rarer ones.
 
 > [!derivation] Derivation · 🔵 Extra · beyond (verified numerically): the effective discharge for a lognormal flow record
 > **1.** Let daily discharge be lognormal, $x=\ln(Q/Q_{med})\sim\mathcal N(0,\sigma^2)$, and let the load rate be a power law $q_s\propto Q^{j}$ (the *sediment rating curve* of §1.3; $j\approx2$–3 for suspended load, higher for bedload).
@@ -83,15 +85,21 @@ Flood frequency analysis fits the *annual maximum* discharge to an asymmetric di
 > [!derivation] Derivation · 🔵 Extra · beyond: why the mean annual flood has $T=2.33$ yr
 > **1.** The Gumbel mean is $\mu+\gamma\beta$ with Euler's constant $\gamma=0.5772$.
 >
-> **2.** At the mean the reduced variate is $y=\gamma$, so $F=\exp(-e^{-\gamma})=0.5704$ and $T=1/(1-0.5704)=\boxed{2.33\ \text{yr}}$. A&A (Box 12.3) state that the average annual flood "will plot at a recurrence interval of 2.3 years" on probability paper; this is *why*, and it holds for any Gumbel-distributed record, independent of $\mu$ and $\beta$. Bankfull flow, measured from channel cross-sections, indeed corresponds to $T\approx1.5$–2.5 yr in many rivers, close to the mean annual flood.
+> **2.** At the mean the reduced variate is $y=\gamma$, so $F=\exp(-e^{-\gamma})=0.5704$ and $T=1/(1-0.5704)=\boxed{2.33\ \text{yr}}$.
+>
+> - A&A (Box 12.3) state that the average annual flood "will plot at a recurrence interval of 2.3 years" on probability paper; this is *why*, and it holds for any Gumbel-distributed record, independent of $\mu$ and $\beta$.
+> - Bankfull flow, measured from channel cross-sections, indeed corresponds to $T\approx1.5$–2.5 yr in many rivers, close to the mean annual flood.
 
 The upper tail of **daily** flows is well fitted by a power law (A&A p.397, Molnar et al. 2006): the exceedance count $N(Q)\propto Q^{-\alpha+1}$ for a pdf $\propto Q^{-\alpha}$, and the exponent $\alpha$ **decreases with aridity** (heavier tails: dry catchments are flashier). In a dry climate the extreme floods are relatively larger, which moves $Q_e$ to a rarer event.
 
 ### 1.3 The sediment rating curve
-Suspended-sediment load against discharge is a power law $Q_s=aQ^{j}$ with $j$ typically 2–3 (A&A p.399, Leopold and Maddock's Powder River data, $j$ slightly below 2): **doubling the discharge multiplies the sediment load by $2^j=4$–8**. For bedload the exponent is higher still, because of the threshold (LS24). This is the $j$ of §1.1.
+- Suspended-sediment load against discharge is a power law $Q_s=aQ^{j}$ with $j$ typically 2–3 (A&A p.399, Leopold and Maddock's Powder River data, $j$ slightly below 2): **doubling the discharge multiplies the sediment load by $2^j=4$–8**.
+- For bedload the exponent is higher still, because of the threshold (LS24). This is the $j$ of §1.1.
 
 ## 2. Floodplains and levees
-When discharge exceeds the channel capacity the flow spills onto the **floodplain**, "a part of the river" used less often than the rest (A&A p.397). The water is *decanted* from the top of the channel (A&A figure 12.19), where suspended concentration is lowest and the grains are finest (Rouse profile, [[LS24 Sediment Transport Mechanics]] §4). On the floodplain the flow is shallow and rough, so $u_*$ falls, the **Rouse number** $P=w_s/\kappa u_*$ rises, and grains drop out of suspension in order of size:
+- When discharge exceeds the channel capacity the flow spills onto the **floodplain**, "a part of the river" used less often than the rest (A&A p.397).
+- The water is *decanted* from the top of the channel (A&A figure 12.19), where suspended concentration is lowest and the grains are finest (Rouse profile, [[LS24 Sediment Transport Mechanics]] §4).
+- On the floodplain the flow is shallow and rough, so $u_*$ falls, the **Rouse number** $P=w_s/\kappa u_*$ rises, and grains drop out of suspension in order of size:
 
 - the **coarsest grains settle first, at the bank**, building a **natural levee** that raises the channel above its plain;
 - finer silt and clay go farther and make the floodplain (the world's agricultural alluvium).
@@ -117,7 +125,10 @@ $$(1-\lambda)\,\frac{\partial z}{\partial t}=-\frac{\partial q_s}{\partial x}$$
 (with $\lambda$ the bed porosity) says the bed rises where the sediment flux *decreases downstream* ($\partial_xq_s<0$: more sand arrives than leaves) and falls where it increases. Where the flow **diverges** (expands around a bar), speed and stress fall, transport falls downstream, so $\partial_xq_s<0$ and sediment is **deposited**: the bar grows and splits the flow; where flow **converges** the bed is scoured. The process is self-sustaining even for steady discharge; fluctuating discharge matters mainly by *removing vegetation* that would otherwise cohere the banks.
 
 ## 4. Meandering rivers
-Rivers with **cohesive banks** (silt, clay, roots) keep a single thread that snakes. This is the braiding argument of §3 run in reverse. A cohesive bank can stand even when the bed stress exceeds the threshold for moving grains, so the channel is free to deepen and stay narrow instead of widening. Deep, narrow flow is concentrated in one thread, and that thread then bends (§4.1). The **sinuosity** is the ratio of channel length to valley length. Meander wavelengths cluster tightly around **11 channel widths** (Leopold and Wolman 1960; A&A figure 12.23), with radius of curvature a few widths: the planform scales with the channel, so a map of a meander without a scale bar cannot tell you its size ($W$ from 1 m to 1 km).
+- Rivers with **cohesive banks** (silt, clay, roots) keep a single thread that snakes. This is the braiding argument of §3 run in reverse.
+- A cohesive bank can stand even when the bed stress exceeds the threshold for moving grains, so the channel is free to deepen and stay narrow instead of widening.
+- Deep, narrow flow is concentrated in one thread, and that thread then bends (§4.1). The **sinuosity** is the ratio of channel length to valley length.
+- Meander wavelengths cluster tightly around **11 channel widths** (Leopold and Wolman 1960; A&A figure 12.23), with radius of curvature a few widths: the planform scales with the channel, so a map of a meander without a scale bar cannot tell you its size ($W$ from 1 m to 1 km).
 
 ### 4.1 Helical flow
 > [!derivation] Derivation · 🔵 Extra · beyond (numbers checked): super-elevation and secondary flow
@@ -133,7 +144,9 @@ Rivers with **cohesive banks** (silt, clay, roots) keep a single thread that sna
 >
 > **5.** The result is a **helical secondary flow**: outward at the surface, inward at the bed (A&A figure 12.24).
 
-The inward near-bed flow carries bedload to the **point bar** on the inside, and the outer bank, where the thalweg (deepest line) and highest bed stress lie, is undercut and fails. The bend therefore migrates outward and downvalley; the abandoned inner side is vegetated and left as **scroll bars**. The deposit is a point-bar sequence that fines upward (coarse grains travel at the thalweg; only fines reach high on the bar), capped by overbank silt: the classic fining-upward cycle of the rock record.
+- The inward near-bed flow carries bedload to the **point bar** on the inside, and the outer bank, where the thalweg (deepest line) and highest bed stress lie, is undercut and fails.
+- The bend therefore migrates outward and downvalley; the abandoned inner side is vegetated and left as **scroll bars**.
+- The deposit is a point-bar sequence that fines upward (coarse grains travel at the thalweg; only fines reach high on the bar), capped by overbank silt: the classic fining-upward cycle of the rock record.
 
 ### 4.2 Sinuosity and cutoffs
 Lengthening alone would make sinuosity grow without bound; it does not, because **cutoffs** shorten the river: a **neck cutoff** when migration pinches off a loop, or a **chute cutoff** when a flood carves a shortcut across it. The cut-off loops are **oxbow lakes**, ecologically important and filled slowly by overbank deposition (A&A p.404; Constantine and Dunne 2008 show that oxbow lengths are lognormal with a mean that rises with sinuosity).
@@ -151,36 +164,51 @@ Lengthening alone would make sinuosity grow without bound; it does not, because 
 *Figure LS22.1. A: the daily-flow pdf (blue) and the load carried by flows of each size for two rating exponents; the dotted lines are $Q_e=Q_{med}e^{j\sigma^2}$. B: Gumbel annual maxima against recurrence; the mean annual flood is the 2.33-yr event, within the bankfull band. C: sinuosity of the sine-generated meander ($1/J_0$); insets show $\omega=29^\circ$ and $66^\circ$.*
 
 ## 5. The long profile of an alluvial river
-Alluvial rivers are **concave up**: steep near the source, nearly flat at the mouth (A&A figure 12.27). Hillslopes are the opposite (convex hilltops, [[LS12 Hillslope Transport and the Diffusion Equation]]). *Why?* Three independent arguments all give a profile that flattens downstream.
+- Alluvial rivers are **concave up**: steep near the source, nearly flat at the mouth (A&A figure 12.27). Hillslopes are the opposite (convex hilltops, [[LS12 Hillslope Transport and the Diffusion Equation]]).
+- *Why?* Three independent arguments all give a profile that flattens downstream.
 
 **(a) Hack's stream gradient index.** Define $SL=S\,L$ with $L$ the distance from the divide. If $SL$ is roughly constant along the river, $dz/dx=-SL/x$ and, with $z(L_{tot})=z_b$ at the base level,
 
 $$z(x)=z_b+SL\,\ln\frac{L_{tot}}{x},\tag{5.1}$$
 
-a **logarithmic** profile (A&A figure 12.28). The numerical content: for $SL=50$ m and $L_{tot}=100$ km, the river falls 230 m between $x=1$ km and the mouth. $SL$ is a proxy for stream power, so a constant $SL$ means constant power along the profile (the bedrock analogue is LS23's steady state).
+- a **logarithmic** profile (A&A figure 12.28). The numerical content: for $SL=50$ m and $L_{tot}=100$ km, the river falls 230 m between $x=1$ km and the mouth.
+- $SL$ is a proxy for stream power, so a constant $SL$ means constant power along the profile (the bedrock analogue is LS23's steady state).
 
 **(b) Sediment capacity.** The load increases downstream roughly with drainage area, $Q_s\propto A^{n}$, while the capacity is $Q_s=\beta QS$ with $Q\propto A^{m}$; at grade $S\propto A^{\,n-m}$, which declines downstream if $n<m$ (the sediment load grows more slowly than the water discharge). Slope exponents: $0$ for $n=m=1$, $-0.2$ for $n=0.8$, $-0.5$ for $n=0.5$.
 
-**(c) Competence and fining.** The bed grain size decreases downstream; the stress needed to move it falls, $\tau_c\propto D$; and $\tau_b=\rho gHS$ with $H$ *increasing* downstream (hydraulic geometry, LS21). Both force $S$ to decrease. A&A (p.408) identify two causes of the fining: **abrasion and breakage** and **selective deposition** of the coarse fraction; both occur.
+- **(c) Competence and fining.** The bed grain size decreases downstream; the stress needed to move it falls, $\tau_c\propto D$; and $\tau_b=\rho gHS$ with $H$ *increasing* downstream (hydraulic geometry, LS21).
+- Both force $S$ to decrease. A&A (p.408) identify two causes of the fining: **abrasion and breakage** and **selective deposition** of the coarse fraction; both occur.
 
 > [!derivation] Derivation · 🟡 Extra · book (Sternberg's law) and 🔵 numbers: exponential fining gives an exponential profile
-> Sternberg (1875): the weight of a clast decays as $dW/dx=-aW$, so $W=W_0e^{-x/x_*}$; as $W\propto D^3$ the diameter falls as $D=D_0e^{-x/(3x_*)}$. Write the diameter's own e-folding length as $\ell=3x_*$. If a river's slope tracks the grain size (competence argument, $S\propto D$), $S=S_0e^{-x/\ell}$ and
+> - Sternberg (1875): the weight of a clast decays as $dW/dx=-aW$, so $W=W_0e^{-x/x_*}$; as $W\propto D^3$ the diameter falls as $D=D_0e^{-x/(3x_*)}$.
+> - Write the diameter's own e-folding length as $\ell=3x_*$. If a river's slope tracks the grain size (competence argument, $S\propto D$), $S=S_0e^{-x/\ell}$ and
 >
 > $$z(x)=z_0-S_0\ell\,(1-e^{-x/\ell}).$$
 >
 > *Numbers:* gravel falling from 100 mm to 1 mm over 300 km needs $\ell=300/\ln100=65$ km, and with $S_0=10^{-3}$ the profile has $S_0\ell(1-0.01)=64$ m of relief. The measured Mississippi bed (A&A figure 12.30) shows exactly this kind of decline, with step-ups where the Arkansas River dumps coarse sediment.
 
 > [!key] The gravel–sand transition is sharp
-> Median bed size falls smoothly by abrasion, yet the change from gravel to sand takes only $\sim100$ m in small rivers and $\sim30$ km in large ones: far too short for abrasion. Ferguson (2003; A&A p.408) explains it by **selective transport**: sand hidden among gravel is hard to move, but gravel sticking up from a sand bed rolls easily, so at the low excess stress of a gravel river sand is winnowed out, and the bed stays gravel until the sand fraction jumps. It is another example of self-organisation in a landscape.
+> - Median bed size falls smoothly by abrasion, yet the change from gravel to sand takes only $\sim100$ m in small rivers and $\sim30$ km in large ones: far too short for abrasion.
+> - Ferguson (2003; A&A p.408) explains it by **selective transport**: sand hidden among gravel is hard to move, but gravel sticking up from a sand bed rolls easily, so at the low excess stress of a gravel river sand is winnowed out, and the bed stays gravel until the sand fraction jumps.
+> - It is another example of self-organisation in a landscape.
 
 ### Very low slopes and avulsion
-Big rivers have tiny slopes: the **lower Mississippi** drops 95 m over 1000 km ($9.5\times10^{-5}$, then half that over the next 500 km), the **Amazon** about 2 cm per km ($2\times10^{-5}$). Slopes this small make the river sensitive to any process that tilts the land, and they allow **avulsion**: if a levee breaches and a steeper route to the sea is available, the river can abandon its channel altogether. The Mississippi has done so repeatedly during the Holocene, and the engineers who keep it out of the steeper Atchafalaya route are holding up an avulsion; the Huang He ("Yellow River") has moved its mouth by hundreds of kilometres and its levees now stand about 7 m above the floodplain (A&A p.409). For the Mississippi at $H=15$ m, $S=9.5\times10^{-5}$ the bed stress is only $\tau_b=\rho gHS=14$ Pa, enough to move all sand but little gravel (compare $\tau_c=0.17$ Pa for 0.2 mm sand and $18$ Pa for 20 mm gravel, [[LS24 Sediment Transport Mechanics]]): the bed is sand because only sand can be moved by that stress.
+- Big rivers have tiny slopes: the **lower Mississippi** drops 95 m over 1000 km ($9.5\times10^{-5}$, then half that over the next 500 km), the **Amazon** about 2 cm per km ($2\times10^{-5}$).
+- Slopes this small make the river sensitive to any process that tilts the land, and they allow **avulsion**: if a levee breaches and a steeper route to the sea is available, the river can abandon its channel altogether.
+- The Mississippi has done so repeatedly during the Holocene, and the engineers who keep it out of the steeper Atchafalaya route are holding up an avulsion; the Huang He ("Yellow River") has moved its mouth by hundreds of kilometres and its levees now stand about 7 m above the floodplain (A&A p.409).
+- For the Mississippi at $H=15$ m, $S=9.5\times10^{-5}$ the bed stress is only $\tau_b=\rho gHS=14$ Pa, enough to move all sand but little gravel (compare $\tau_c=0.17$ Pa for 0.2 mm sand and $18$ Pa for 20 mm gravel, [[LS24 Sediment Transport Mechanics]]): the bed is sand because only sand can be moved by that stress.
 
 ## 6. Base-level change: an alluvial river diffuses
 The mouth elevation, **base level**, is that of the lake or sea (relative to the land: sea level plus uplift or subsidence), and it also *moves horizontally* as shorelines migrate (A&A p.409). A fall of base level creates a steep corner at the mouth; how does the river respond?
 
 > [!derivation] Derivation · 🟡 Extra · book: the alluvial river as a diffusion equation
-> **1.** Conservation of sediment (Exner) with bulk density $\rho_b$: $\partial_tz=-\rho_b^{-1}\partial_xQ_s$. Take a transport law proportional to water discharge times slope, $Q_s=\alpha Q\,S=-\alpha Q\,\partial_xz$.
+> **1.** Conservation of sediment (Exner) with bulk density $\rho_b$: $\partial_tz=-\rho_b^{-1}\partial_xQ_s$.
+>
+> Take a transport law proportional to water discharge times slope,
+>
+> $$
+> Q_s=\alpha Q\,S=-\alpha Q\,\partial_xz.
+> $$
 >
 > **2.** For a reach of uniform $Q$:
 >
@@ -195,7 +223,9 @@ The mouth elevation, **base level**, is that of the lake or sea (relative to the
 > **4.** I solved the equation by an explicit finite-difference scheme and compared: the maximum difference to the erfc solution is $10^{-4}$ m for $h=20$ m (script). *Numbers* ($\kappa=10^{5}$ m²/yr, an illustrative value): the drop is felt to 10 % of its size out to $x=2\sqrt{\kappa t}\,\operatorname{erfc}^{-1}(0.1)=2.33\sqrt{\kappa t}$, i.e. **23 km** after 1 kyr, **74 km** after 10 kyr and **230 km** after 100 kyr.
 
 > [!intuition] Diffusion versus a wave
-> The signal of a base-level fall spreads *diffusively* in an alluvial river, $x\sim\sqrt{\kappa t}$, rounding the corner and slowing as it spreads. In a **bedrock** river (LS23) it is carried as a **kinematic wave**, $x=Ct$, at a speed set by the *discharge*, keeping its sharp shape as a knickpoint. The difference is the difference between transport-limited ($\partial_tz\propto\partial_x^2z$) and detachment-limited ($\partial_tz\propto\partial_xz$) systems, and it controls how rivers record tectonic history (LS23 §9).
+> - The signal of a base-level fall spreads *diffusively* in an alluvial river, $x\sim\sqrt{\kappa t}$, rounding the corner and slowing as it spreads.
+> - In a **bedrock** river (LS23) it is carried as a **kinematic wave**, $x=Ct$, at a speed set by the *discharge*, keeping its sharp shape as a knickpoint.
+> - The difference is the difference between transport-limited ($\partial_tz\propto\partial_x^2z$) and detachment-limited ($\partial_tz\propto\partial_xz$) systems, and it controls how rivers record tectonic history (LS23 §9).
 
 ![[fig_ls22_profiles.png]]
 *Figure LS22.2. A: the three concave-up arguments, normalised (Hack's logarithmic profile, Sternberg fining with $\ell=65$ km, and the capacity argument with $S\propto A^{-0.5}$ and $A\propto x^{1.67}$). B: the diffusive response to a 20 m base-level fall, for $\kappa=10^{5}$ m²/yr. C: the Amazon's sediment budget.*
@@ -207,7 +237,12 @@ A&A (pp.411–414) close the chapter with the largest river on Earth, studied fo
 > Drainage area $6.15\times10^{6}$ km²; water $6300$ km³/yr, so mean discharge $6300\times10^{9}\ \text{m}^3/3.156\times10^{7}\ \text{s}=\mathbf{2.0\times10^{5}\ m^3/s}$ and a runoff depth of $1.02$ m/yr; channel slope $2$ cm/km; width 2–4 km, depths of tens of metres; sediment $\sim1200$ Mt/yr delivered to the ocean, i.e. $1200\times10^{9}\ \text{kg}/1700\ \text{kg m}^{-3}=0.7$ km³/yr of bed-density sediment; the annual flood load depresses the crust of the basin by $\sim10$ cm.
 
 > [!example] 🧮 The budget arithmetic
-> The mass balance for a reach is: change of storage = (upstream bedload and suspended load in) + (tributary input) + (bank erosion) − (downstream load out) − (deposition on bars) − (deposition on the floodplain). Between São Paulo de Olivença and Óbidos, the measured inputs are 616 (the Amazon proper), 715 (the Madeira, from the Bolivian Andes) and 117 Mt/yr (small tributaries): **1448 Mt/yr**. The output at Óbidos is **1239 Mt/yr**. The difference, **209 Mt/yr** ($14.4\,\%$ of the input), is stored, mostly on the floodplain. The black-water Rio Negro contributes almost nothing because it drains low-relief shield. So the system is a **net sink**, and the river exchanges large amounts of mass with its banks and floodplain (bank erosion and floodplain deposition each large compared to the net). Over the 6.15 million km², the output of 1239 Mt/yr is a yield of $0.20$ kg m⁻² yr⁻¹, equal to a **denudation of 0.075 mm/yr** at rock density 2700 kg/m³ (my arithmetic; the budget is for a reach, not the whole basin, so this is indicative).
+> - The mass balance for a reach is: change of storage = (upstream bedload and suspended load in) + (tributary input) + (bank erosion) − (downstream load out) − (deposition on bars) − (deposition on the floodplain).
+> - Between São Paulo de Olivença and Óbidos, the measured inputs are 616 (the Amazon proper), 715 (the Madeira, from the Bolivian Andes) and 117 Mt/yr (small tributaries): **1448 Mt/yr**.
+> - The output at Óbidos is **1239 Mt/yr**. The difference, **209 Mt/yr** ($14.4\,\%$ of the input), is stored, mostly on the floodplain.
+> - The black-water Rio Negro contributes almost nothing because it drains low-relief shield.
+> - So the system is a **net sink**, and the river exchanges large amounts of mass with its banks and floodplain (bank erosion and floodplain deposition each large compared to the net).
+> - Over the 6.15 million km², the output of 1239 Mt/yr is a yield of $0.20$ kg m⁻² yr⁻¹, equal to a **denudation of 0.075 mm/yr** at rock density 2700 kg/m³ (my arithmetic; the budget is for a reach, not the whole basin, so this is indicative).
 
 ### 7.1 The Ganga–Brahmaputra and the Bengal Fan (lecture, slide 29)
 <span class="scope-taught">taught</span> *[[l_fluvial.pdf#page=27|l_fluvial slides 27]], [[l_fluvial.pdf#page=29|29]]; arithmetic mine (`scripts/ls_fluvial_lecture_numbers.py`)*
@@ -215,14 +250,21 @@ A&A (pp.411–414) close the chapter with the largest river on Earth, studied fo
 The lecture follows the Amazon budget with the Indian case: the Ganga and Brahmaputra carry **~700 Mt/yr** (slide 27), and the **Bengal Fan** is ~3000 km long, up to 1430 km wide, $3\times10^6$ km² in area with a sediment volume of **12.5 million km³** (slide 29, with a link to the EOS feature *The search for the severed head of the Himalayas*). The slide asks: *how much is stored in the floodplain (Indo-Gangetic Plains), and how much is evacuated or deposited per year?*
 
 > [!example] 🧮 How many years of Himalayan erosion is the fan?
-> Mass $=V\rho_b$ with a bulk density for compacted fan sediment of $1800$–$2200$ kg/m³ (an assumption, porosity ~20–35 %): $2.25$–$2.75\times10^{19}$ kg. At the present 700 Mt/yr: **32–39 Myr**; at 1 Gt/yr: **22–28 Myr**. Mean thickness $V/A=4.2$ km. So the fan stores tens of Myr of the present Himalayan sediment flux, the right order for a fan fed since the Himalaya rose (Eocene onward). *The fan's age and any long-term flux history are not in the sources; this only shows the numbers are mutually consistent.* The floodplain-storage question is the Amazon's §7 question again: there **14 %** of the input (209 of 1448 Mt/yr) stays on the floodplain each year; nothing on the slide gives the Indo-Gangetic number.
+> - Mass $=V\rho_b$ with a bulk density for compacted fan sediment of $1800$–$2200$ kg/m³ (an assumption, porosity ~20–35 %): $2.25$–$2.75\times10^{19}$ kg.
+> - At the present 700 Mt/yr: **32–39 Myr**; at 1 Gt/yr: **22–28 Myr**. Mean thickness $V/A=4.2$ km.
+> - So the fan stores tens of Myr of the present Himalayan sediment flux, the right order for a fan fed since the Himalaya rose (Eocene onward).
+> - *The fan's age and any long-term flux history are not in the sources; this only shows the numbers are mutually consistent.* The floodplain-storage question is the Amazon's §7 question again: there **14 %** of the input (209 of 1448 Mt/yr) stays on the floodplain each year; nothing on the slide gives the Indo-Gangetic number.
 
 > [!warning] [!verify] 1290 vs 1239 Mt/yr
-> Slide 27 writes **1290 Mt/yr** beside the "bank erosion and tributaries" panel of A&A fig 12.34, with 616 and 209. A&A's text (p.412, [[geomorphology-the-mechanics-and-chemistry-of-landscapes-9780521519786-0521519780_compress.pdf#page=430|PDF p.430]], read) gives the output at Óbidos as **1239 Mt/yr**, inputs 616 + 715 + 117 = 1448 Mt/yr and storage 209 Mt/yr. The 1290 is probably read off the figure's cumulative curve; this chapter keeps A&A's text values.
+> - Slide 27 writes **1290 Mt/yr** beside the "bank erosion and tributaries" panel of A&A fig 12.34, with 616 and 209.
+> - A&A's text (p.412, [[geomorphology-the-mechanics-and-chemistry-of-landscapes-9780521519786-0521519780_compress.pdf#page=430|PDF p.430]], read) gives the output at Óbidos as **1239 Mt/yr**, inputs 616 + 715 + 117 = 1448 Mt/yr and storage 209 Mt/yr.
+> - The 1290 is probably read off the figure's cumulative curve; this chapter keeps A&A's text values.
 
 ## 8. Worked examples
 > [!example] 🧮 Example 1: which flood shapes a channel with $\sigma=1.2$, $j=2$?
-> $Q_e/Q_{med}=e^{j\sigma^2}=e^{2.88}=17.8$, exceeded on a fraction $1-\Phi(j\sigma)=1-\Phi(2.4)=0.0082$ of days $=3.0$ days per year *on average*. Those days cluster in a few flood events, and some years have none. On the annual-maximum (Gumbel) scale this is a flood of the size of the mean annual flood, returning every ~2 years, consistent with the 1.5–2.5 yr bankfull recurrence. (Exceedance days per year and recurrence interval measure different things: one counts days, the other counts years with at least one such flood.)
+> - $Q_e/Q_{med}=e^{j\sigma^2}=e^{2.88}=17.8$, exceeded on a fraction $1-\Phi(j\sigma)=1-\Phi(2.4)=0.0082$ of days $=3.0$ days per year *on average*.
+> - Those days cluster in a few flood events, and some years have none.
+> - On the annual-maximum (Gumbel) scale this is a flood of the size of the mean annual flood, returning every ~2 years, consistent with the 1.5–2.5 yr bankfull recurrence. (Exceedance days per year and recurrence interval measure different things: one counts days, the other counts years with at least one such flood.)
 
 > [!example] 🧮 Example 2: a meander from its map
 > A reach has $W=80$ m. Expected wavelength $\lambda\approx11W=880$ m. If the maximum angle between the channel and the valley axis is $80^\circ$, then $J_0(1.396)=0.569$ and the sinuosity is $1/0.569=1.76$. At $U=2$ m/s and $R=240$ m the outer surface is $\Delta h=U^2W/gR=0.136$ m higher than the inner.

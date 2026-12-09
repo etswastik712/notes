@@ -20,7 +20,9 @@ tags: [subject/classical-mechanics, type/chapter, taught, extra/book, extra/beyo
 > [!warning] Source status (every citation below was read in this session)
 > Overview block 3: "then we would move on to rigid bodies and non-inertial frames" (this chapter is the first half; non-inertial frames are CM08). No IISERP lecture notes exist in the folder.
 >
-> **Read directly:** Landau-Lifshitz Vol. 1, Chapter VI: §31 (angular velocity, printed pp. 96-98), §32 (the inertia tensor, pp. 98-105, including Problems 1-10), §33 (angular momentum, pp. 105-107), §34 (equations of motion, pp. 107-109), §35 (Eulerian angles, pp. 110-114, including Problems 1-3 on the heavy top), §36 (Euler's equations, pp. 114-116), §37 (the asymmetrical top, pp. 116-120, including Problem 1). on these pages the running headers give pdf = printed + 29 (the page ranges quoted are the printed numbers read from the headers). **Not cited because not read:** §38 (rigid bodies in contact) and everything after §39. **Scan note:** the text layer garbles several printed formulas (the results of §32 Problem 2, the closed form of the symmetric-top frequency in §37 Problem 1, a few exponents); wherever a printed formula could not be read with certainty it is **re-derived here and checked numerically** (`scripts/cm07_numbers.py`), never quoted.
+> - **Read directly:** Landau-Lifshitz Vol. 1, Chapter VI: §31 (angular velocity, printed pp. 96-98), §32 (the inertia tensor, pp. 98-105, including Problems 1-10), §33 (angular momentum, pp. 105-107), §34 (equations of motion, pp. 107-109), §35 (Eulerian angles, pp. 110-114, including Problems 1-3 on the heavy top), §36 (Euler's equations, pp. 114-116), §37 (the asymmetrical top, pp. 116-120, including Problem 1). on these pages the running headers give pdf = printed + 29 (the page ranges quoted are the printed numbers read from the headers).
+> - **Not cited because not read:** §38 (rigid bodies in contact) and everything after §39.
+> - **Scan note:** the text layer garbles several printed formulas (the results of §32 Problem 2, the closed form of the symmetric-top frequency in §37 Problem 1, a few exponents); wherever a printed formula could not be read with certainty it is **re-derived here and checked numerically** (`scripts/cm07_numbers.py`), never quoted.
 
 > [!syllabus] Syllabus map
 > 🟢 **In course overview** (block 3, "rigid bodies"): §1 angular velocity, §2 kinetic energy and the inertia tensor, §3 angular momentum, §4 equations of motion, §5 Euler angles, §6 Euler's equations and the free symmetric top.
@@ -56,7 +58,9 @@ flowchart LR
 <span class="scope-taught">taught</span>
 
 > [!definition] Definition
-> A **rigid body** is a system of particles whose mutual distances do not change (LL §31). Two coordinate systems are used: a fixed (inertial) system $XYZ$ and a moving system $x_1x_2x_3$ rigidly attached to the body, whose origin $O$ is conveniently placed at the centre of mass. The position of the body is fixed by the three components of $\mathbf R$ (the origin $O$) and three angles that orient the moving axes: **six degrees of freedom**.
+> - A **rigid body** is a system of particles whose mutual distances do not change (LL §31).
+> - Two coordinate systems are used: a fixed (inertial) system $XYZ$ and a moving system $x_1x_2x_3$ rigidly attached to the body, whose origin $O$ is conveniently placed at the centre of mass.
+> - The position of the body is fixed by the three components of $\mathbf R$ (the origin $O$) and three angles that orient the moving axes: **six degrees of freedom**.
 
 > [!derivation] Derivation · Configuration and angular velocity (LL §31)
 > **1.** An infinitesimal displacement is a translation $d\mathbf R$ of the centre of mass plus a rotation $d\boldsymbol\phi$ about it, so the displacement of a point with position $\mathbf r$ in the moving system is $d\mathbf R+d\boldsymbol\phi\times\mathbf r$. Dividing by $dt$, with $\mathbf V=d\mathbf R/dt$ and $\boldsymbol\Omega=d\boldsymbol\phi/dt$ (31.1),
@@ -72,7 +76,15 @@ flowchart LR
 > **4.** The angular velocity is the same for every body-fixed system: it is an "absolute" property of the body, whereas the translational velocity is not. If $\mathbf V\perp\boldsymbol\Omega$ for one origin it is so for all, and then an origin with $\mathbf V=0$ exists: the motion at that instant is a pure rotation about the **instantaneous axis** (which may lie outside the body).
 
 > [!example] Worked example 1: the rolling wheel
-> A wheel of radius $R$ rolls without slipping along a straight line; its centre moves with speed $V$. The contact point is at rest, so the instantaneous axis passes through it and $\Omega=V/R$ (the same for any parallel axis, by $\boldsymbol\Omega'=\boldsymbol\Omega$). A rim point at angle $\alpha$ from the contact point is at distance $2R\sin(\alpha/2)$ from the contact point, so its speed is $\Omega\cdot2R\sin(\alpha/2)=2V\sin(\alpha/2)$. At the contact point $\alpha=0$ the speed is $0$; at the horizontal point ($\alpha=90^\circ$) it is $\sqrt2\,V=1.4142\,V$; at the top ($\alpha=180^\circ$) it is $2V$ (`scripts/cm07_numbers.py` §1). The top of a rolling wheel moves at twice the speed of its axle.
+> - A wheel of radius $R$ rolls without slipping along a straight line; its centre moves with speed $V$.
+> - The contact point is at rest, so the instantaneous axis passes through it and $\Omega=V/R$ (the same for any parallel axis, by $\boldsymbol\Omega'=\boldsymbol\Omega$).
+> - A rim point at angle $\alpha$ from the contact point is at distance $2R\sin(\alpha/2)$ from the contact point, so its speed is
+>
+>   $$
+>   \Omega\cdot2R\sin(\alpha/2)=2V\sin(\alpha/2).
+>   $$
+> - At the contact point $\alpha=0$ the speed is $0$; at the horizontal point ($\alpha=90^\circ$) it is $\sqrt2\,V=1.4142\,V$; at the top ($\alpha=180^\circ$) it is $2V$ (`scripts/cm07_numbers.py` §1).
+> - The top of a rolling wheel moves at twice the speed of its axle.
 
 ## 2. Kinetic energy and the inertia tensor (LL §32)
 <span class="scope-taught">taught</span>
@@ -82,7 +94,8 @@ flowchart LR
 >
 > $$T=\sum\tfrac12m(\mathbf V+\boldsymbol\Omega\times\mathbf r)^2=\tfrac12\mu V^2+\mathbf V\cdot\boldsymbol\Omega\times\sum m\mathbf r+\tfrac12\sum m(\boldsymbol\Omega\times\mathbf r)^2,$$
 >
-> where $\mu$ is the total mass. The cross term vanishes because $\sum m\mathbf r=0$ **only when the origin is the centre of mass**; that is why the origin is placed there. Expanding $(\boldsymbol\Omega\times\mathbf r)^2=\Omega^2r^2-(\boldsymbol\Omega\cdot\mathbf r)^2$ gives (32.1)
+> - where $\mu$ is the total mass. The cross term vanishes because $\sum m\mathbf r=0$ **only when the origin is the centre of mass**; that is why the origin is placed there.
+> - Expanding $(\boldsymbol\Omega\times\mathbf r)^2=\Omega^2r^2-(\boldsymbol\Omega\cdot\mathbf r)^2$ gives (32.1)
 >
 > $$T=\tfrac12\mu V^2+\tfrac12\sum m\left[\Omega^2r^2-(\boldsymbol\Omega\cdot\mathbf r)^2\right],$$
 >
@@ -90,7 +103,10 @@ flowchart LR
 >
 > $$T=\tfrac12\mu V^2+\tfrac12I_{ik}\Omega_i\Omega_k,\qquad I_{ik}=\sum m\left(x_i^2\delta_{ik}-x_ix_k\right).\qquad(32.2),(32.3)$$
 >
-> **3.** For a continuous body $I_{ik}=\int\rho\,(x_i^2\delta_{ik}-x_ix_k)\,dV$ (32.7). The Lagrangian is $L=\tfrac12\mu V^2+\tfrac12I_{ik}\Omega_i\Omega_k-U$ (32.4), with $U$ a function of the six coordinates. The **inertia tensor** is symmetric, additive over parts of the body, and has components
+> **3.** For a continuous body $I_{ik}=\int\rho\,(x_i^2\delta_{ik}-x_ix_k)\,dV$ (32.7).
+>
+> - The Lagrangian is $L=\tfrac12\mu V^2+\tfrac12I_{ik}\Omega_i\Omega_k-U$ (32.4), with $U$ a function of the six coordinates.
+> - The **inertia tensor** is symmetric, additive over parts of the body, and has components
 >
 > $$I=\begin{pmatrix}\sum m(y^2+z^2)&-\sum mxy&-\sum mxz\\-\sum mxy&\sum m(x^2+z^2)&-\sum myz\\-\sum mxz&-\sum myz&\sum m(x^2+y^2)\end{pmatrix}\qquad(32.6)$$
 >
@@ -119,7 +135,17 @@ $$T_{\rm rot}=\tfrac12\left(I_1\Omega_1^2+I_2\Omega_2^2+I_3\Omega_3^2\right).$$
 > | cone, base radius $R$, height $h$ | $I_3=\tfrac3{10}\mu R^2,\ I_1=I_2=\tfrac3{20}\mu(R^2+\tfrac14h^2)$ | $R=h=1$: $0.300000,\ 0.187500$ |
 > | ellipsoid, semi-axes $a,b,c$ | $I_1=\tfrac15\mu(b^2+c^2)$ and cyclic | $(3,2,1)$: $1.002,1.999,2.601$ vs $1,2,2.6$ (Monte Carlo) |
 >
-> The cone follows LL's route (the scan shows the method: compute the tensor about the apex, then shift to the centre of mass with (32.12)). About the apex $I'_1=\tfrac35\mu(\tfrac14R^2+h^2)$; the centre of mass lies at $\tfrac34h$ from the apex ($0.750000$ numerically), so $I_1=I'_1-\mu(\tfrac34h)^2=\tfrac3{20}\mu(R^2+\tfrac14h^2)$ ($0.750000-0.5625=0.1875$ for $R=h=1$). The ellipsoid is the unit sphere stretched, $x=a\xi$ etc., which turns $\int(y^2+z^2)dV$ into $\tfrac15\mu(b^2+c^2)$. Triangle inequality for the ellipsoid: $I_3=2.6\le I_1+I_2=3.0$.
+> - The cone follows LL's route (the scan shows the method: compute the tensor about the apex, then shift to the centre of mass with (32.12)).
+> - About the apex $I'_1=\tfrac35\mu(\tfrac14R^2+h^2)$; the centre of mass lies at $\tfrac34h$ from the apex ($0.750000$ numerically), so $I_1=I'_1-\mu(\tfrac34h)^2=\tfrac3{20}\mu(R^2+\tfrac14h^2)$ ($0.750000-0.5625=0.1875$ for $R=h=1$).
+> - The ellipsoid is the unit sphere stretched, $x=a\xi$ etc., which turns $\int(y^2+z^2)dV$ into $\tfrac15\mu(b^2+c^2)$.
+> - Triangle inequality for the ellipsoid:
+>
+>   $$
+>   \begin{aligned}
+>   I_3&=2.6\le I_1+I_2\\
+>   &=3.0
+>   \end{aligned}.
+>   $$
 
 > [!example] Worked example 3: the compound pendulum (LL §32 Problem 3)
 > A body swings about a fixed horizontal axis; $l$ is the distance of the centre of mass from the axis and $\alpha,\beta,\gamma$ the angles between the principal axes and the rotation axis. With the angle $\varphi$ between the vertical and the perpendicular dropped from the centre of mass to the axis, $V=l\dot\varphi$ and the angular-velocity components along the principal axes are $\dot\varphi\cos\alpha,\dot\varphi\cos\beta,\dot\varphi\cos\gamma$, so
@@ -149,25 +175,35 @@ $$M_i=I_{ik}\Omega_k,\qquad\text{and on principal axes}\qquad M_1=I_1\Omega_1,\ 
 
 For a **spherical top** $\mathbf M=I\boldsymbol\Omega$ (33.3): parallel. In general $\mathbf M$ is **not** parallel to $\boldsymbol\Omega$; this happens only when the body rotates about a principal axis.
 
-**Free motion.** With no external forces $\mathbf M$ is constant. Spherical top: $\boldsymbol\Omega$ is constant: uniform rotation about a fixed axis. Rotator: $\boldsymbol\Omega\perp$ the rotator and $\mathbf M=I\boldsymbol\Omega$: uniform rotation in one plane. **Symmetric top**: choose $x_2\perp$ the plane of $\mathbf M$ and the $x_3$-axis; then $M_2=0$, so $\Omega_2=0$ by (33.2): $\mathbf M$, $\boldsymbol\Omega$ and the axis of the top are always coplanar. The velocity of every point of the axis is perpendicular to that plane, so the axis turns uniformly about $\mathbf M$ on a cone: **regular precession**, while the body spins about its own axis. With $\theta$ the angle between the axis and $\mathbf M$,
+- **Free motion.** With no external forces $\mathbf M$ is constant. Spherical top: $\boldsymbol\Omega$ is constant: uniform rotation about a fixed axis.
+- Rotator: $\boldsymbol\Omega\perp$ the rotator and $\mathbf M=I\boldsymbol\Omega$: uniform rotation in one plane.
+- **Symmetric top**: choose $x_2\perp$ the plane of $\mathbf M$ and the $x_3$-axis; then $M_2=0$, so $\Omega_2=0$ by (33.2): $\mathbf M$, $\boldsymbol\Omega$ and the axis of the top are always coplanar.
+- The velocity of every point of the axis is perpendicular to that plane, so the axis turns uniformly about $\mathbf M$ on a cone: **regular precession**, while the body spins about its own axis.
+- With $\theta$ the angle between the axis and $\mathbf M$,
 
 $$\Omega_3=\frac{M_3}{I_3}=\frac M{I_3}\cos\theta\ \ (33.4),\qquad \Omega_{\rm pr}=\frac M{I_1}\ \ (33.5),$$
 
 the second because the component of $\boldsymbol\Omega$ transverse to the axis is $\Omega_1=(M/I_1)\sin\theta$ and $\Omega_{\rm pr}\sin\theta=\Omega_1$.
 
 > [!example] Worked example 5: numbers for a free symmetric top (🔵 full integration)
-> $I_1=I_2=1$, $I_3=1.5$, initial $\boldsymbol\Omega=(0.3,0,1)$. Then $\mathbf M=(0.3,0,1.5)$, $M=1.5297$, and the axis makes the constant angle $\theta=\arctan(0.3/1.5)=11.31^\circ$ with $\mathbf M$. Integrating the full rigid body (rotation matrix and Euler's equations, `cm07_numbers.py` §4) gives: $|\mathbf M|$ and $E$ conserved to $10^{-15}$; angle $11.3099^\circ$ throughout; **precession rate $1.5297=M/I_1$** (33.5); axis spin $\Omega_3=(M/I_3)\cos\theta=1.0000$ (33.4); and body-frame frequency $\omega=\Omega_3(I_3-I_1)/I_1=0.5000$ (36.6, §6), measured $0.5000$.
+> - $I_1=I_2=1$, $I_3=1.5$, initial $\boldsymbol\Omega=(0.3,0,1)$. Then $\mathbf M=(0.3,0,1.5)$, $M=1.5297$, and the axis makes the constant angle $\theta=\arctan(0.3/1.5)=11.31^\circ$ with $\mathbf M$.
+> - Integrating the full rigid body (rotation matrix and Euler's equations, `cm07_numbers.py` §4) gives: $|\mathbf M|$ and $E$ conserved to $10^{-15}$; angle $11.3099^\circ$ throughout; **precession rate $1.5297=M/I_1$** (33.5); axis spin $\Omega_3=(M/I_3)\cos\theta=1.0000$ (33.4); and body-frame frequency $\omega=\Omega_3(I_3-I_1)/I_1=0.5000$ (36.6, §6), measured $0.5000$.
 
 ## 4. The equations of motion (LL §34)
 <span class="scope-taught">taught</span>
 
-Six equations are needed. Summing $\dot{\mathbf p}=\mathbf f$ over the particles gives (34.1) $d\mathbf P/dt=\mathbf F$, with $\mathbf F$ the total **external** force (internal forces cancel); for a body in a potential $\mathbf F=-\partial U/\partial\mathbf R$ (34.2), which is also Lagrange's equation for the centre-of-mass coordinates. For the rotation, choose the inertial frame in which the centre of mass is momentarily at rest; then $\dot{\mathbf r}=\mathbf v$, $\dot{\mathbf r}\times\mathbf p=0$ and (34.3)
+- Six equations are needed.
+- Summing $\dot{\mathbf p}=\mathbf f$ over the particles gives (34.1) $d\mathbf P/dt=\mathbf F$, with $\mathbf F$ the total **external** force (internal forces cancel); for a body in a potential $\mathbf F=-\partial U/\partial\mathbf R$ (34.2), which is also Lagrange's equation for the centre-of-mass coordinates.
+- For the rotation, choose the inertial frame in which the centre of mass is momentarily at rest; then $\dot{\mathbf r}=\mathbf v$, $\dot{\mathbf r}\times\mathbf p=0$ and (34.3)
 
 $$\frac{d\mathbf M}{dt}=\mathbf K,\qquad\mathbf K=\sum\mathbf r\times\mathbf f\qquad(34.4),$$
 
 the **torque** about the centre of mass; by Galileo's principle it holds in every inertial frame. It is Lagrange's equation for the rotational coordinates: $\partial L/\partial\boldsymbol\Omega=\mathbf M$ and $\mathbf K=-\partial U/\partial\boldsymbol\phi$ (34.6).
 
-**Moving the origin** by $\mathbf a$: $\mathbf K=\mathbf K'+\mathbf a\times\mathbf F$ (34.5), so the torque is independent of the origin if $\mathbf F=0$ (a **couple**). If $\mathbf F\perp\mathbf K$ there is a line of points (34.7) such that the whole effect of the forces is one force $\mathbf F$ applied on it. **Uniform field** (force on a particle $\mathbf f=e\mathbf E$ with $\mathbf E$ constant): $\mathbf F=\mathbf E\sum e$, $\mathbf K=\sum e\mathbf r\times\mathbf E$, and with $\mathbf r_0=\sum e\mathbf r/\sum e$ (34.8) the total torque is $\mathbf K=\mathbf r_0\times\mathbf F$ (34.9): the field acts as a single force at $\mathbf r_0$. For gravity $e=m$, so $\mathbf r_0$ is the **centre of mass**: a body in a uniform gravitational field behaves as if gravity acted at its centre of mass.
+- **Moving the origin** by $\mathbf a$: $\mathbf K=\mathbf K'+\mathbf a\times\mathbf F$ (34.5), so the torque is independent of the origin if $\mathbf F=0$ (a **couple**).
+- If $\mathbf F\perp\mathbf K$ there is a line of points (34.7) such that the whole effect of the forces is one force $\mathbf F$ applied on it.
+- **Uniform field** (force on a particle $\mathbf f=e\mathbf E$ with $\mathbf E$ constant): $\mathbf F=\mathbf E\sum e$, $\mathbf K=\sum e\mathbf r\times\mathbf E$, and with $\mathbf r_0=\sum e\mathbf r/\sum e$ (34.8) the total torque is $\mathbf K=\mathbf r_0\times\mathbf F$ (34.9): the field acts as a single force at $\mathbf r_0$.
+- For gravity $e=m$, so $\mathbf r_0$ is the **centre of mass**: a body in a uniform gravitational field behaves as if gravity acted at its centre of mass.
 
 ## 5. Euler angles and the symmetric top (LL §35)
 <span class="scope-taught">taught</span> (the heavy top, §5.2: <span class="scope-extra-book">extra · book</span>)
@@ -181,7 +217,13 @@ For a symmetric top the axes $x_1,x_2$ may be chosen freely, e.g. $x_1$ along $O
 
 $$T_{\rm rot}=\tfrac12I_1(\dot\theta^2+\dot\phi^2\sin^2\theta)+\tfrac12I_3(\dot\psi+\dot\phi\cos\theta)^2.$$
 
-**Free top.** Take $Z$ along the constant $\mathbf M$ and $x_1$ along $ON$. Then $M_1=I_1\dot\theta=0$, $M_2=I_1\dot\phi\sin\theta=M\sin\theta$, $M_3=I_3(\dot\phi\cos\theta+\dot\psi)=M\cos\theta$ (35.4): $\theta$ is constant, the precession rate is $\dot\phi=M/I_1$ (33.5) and the spin is $\dot\psi+\dot\phi\cos\theta=(M/I_3)\cos\theta$.
+**Free top.** Take $Z$ along the constant $\mathbf M$ and $x_1$ along $ON$.
+
+Then $M_1=I_1\dot\theta=0$, $M_2=I_1\dot\phi\sin\theta=M\sin\theta$, $M_3=I_3(\dot\phi\cos\theta+\dot\psi)=M\cos\theta$ (35.4): $\theta$ is constant, the precession rate is $\dot\phi=M/I_1$ (33.5) and the spin is
+
+$$
+\dot\psi+\dot\phi\cos\theta=(M/I_3)\cos\theta.
+$$
 
 ### 5.2 The heavy symmetric top (LL §35 Problems 1-3)
 <span class="scope-extra-book">extra · book</span>
@@ -198,13 +240,18 @@ Eliminating $\dot\phi$ and $\dot\psi$ ($\dot\phi=(M_z-M_3\cos\theta)/I'_1\sin^2\
 
 $$E'=\tfrac12I'_1\dot\theta^2+U_{\rm eff}(\theta),\qquad U_{\rm eff}(\theta)=\frac{(M_z-M_3\cos\theta)^2}{2I'_1\sin^2\theta}-\mu gl(1-\cos\theta),$$
 
-so $\theta(t)$ follows from an elliptic integral $t=\int d\theta/\sqrt{2[E'-U_{\rm eff}]/I'_1}$. $U_{\rm eff}\to\infty$ at $\theta\to0,\pi$ (if $M_z\ne M_3$) and has a minimum between, so $\theta$ oscillates between two roots $\theta_1,\theta_2$: **nutation**. The azimuth of the axis advances at $\dot\phi=(M_z-M_3\cos\theta)/I'_1\sin^2\theta$ and there are three kinds of path of the tip on a sphere around $O$ (LL Fig. 49): if $M_z-M_3\cos\theta$ keeps one sign over $[\theta_1,\theta_2]$ the axis **precesses monotonically** while nodding; if it changes sign the precession reverses between the limiting circles and the tip draws **loops**; if one of $\theta_{1,2}$ is a zero of $M_z-M_3\cos\theta$ then $\dot\theta$ and $\dot\phi$ vanish together there and the path has **cusps** (this is the case of a top released from rest). The three types are the panels of Fig. CM7.1 B and the first tool below.
+- so $\theta(t)$ follows from an elliptic integral $t=\int d\theta/\sqrt{2[E'-U_{\rm eff}]/I'_1}$.
+- $U_{\rm eff}\to\infty$ at $\theta\to0,\pi$ (if $M_z\ne M_3$) and has a minimum between, so $\theta$ oscillates between two roots $\theta_1,\theta_2$: **nutation**.
+- The azimuth of the axis advances at $\dot\phi=(M_z-M_3\cos\theta)/I'_1\sin^2\theta$ and there are three kinds of path of the tip on a sphere around $O$ (LL Fig. 49): if $M_z-M_3\cos\theta$ keeps one sign over $[\theta_1,\theta_2]$ the axis **precesses monotonically** while nodding; if it changes sign the precession reverses between the limiting circles and the tip draws **loops**; if one of $\theta_{1,2}$ is a zero of $M_z-M_3\cos\theta$ then $\dot\theta$ and $\dot\phi$ vanish together there and the path has **cusps** (this is the case of a top released from rest).
+- The three types are the panels of Fig. CM7.1 B and the first tool below.
 
 **Problem 2 (vertical top).** For $\theta=0$ the axes coincide, $M_z=M_3$, $E'=0$; rotation about the vertical is stable if $\theta=0$ is a minimum of $U_{\rm eff}$. For small $\theta$, $(M_3(1-\cos\theta))^2/(2I'_1\sin^2\theta)\to M_3^2\theta^2/8I'_1$ and $-\mu gl(1-\cos\theta)\to-\tfrac12\mu gl\,\theta^2$, so $U_{\rm eff}\simeq\left(\dfrac{M_3^2}{8I'_1}-\dfrac{\mu gl}2\right)\theta^2$: stable iff
 
 $$M_3^2>4I'_1\mu gl\quad\text{i.e.}\quad I_3^2\Omega_3^2>4I'_1\mu gl.$$
 
-**Problem 3 (fast top).** When the rotational energy about the axis is large compared with the gravitational energy, neglect gravity first: free precession of the axis about $\mathbf M$ is the *nutation*, with $\Omega_{\rm nu}=M/I'_1$ (1). In the next order $\mathbf M$ itself precesses slowly about the vertical: averaging the torque $\mathbf K=\mu l\,\mathbf n_3\times\mathbf g$ over a nutation cone replaces $\mathbf n_3$ by its component along $\mathbf M$, $(\mathbf M/M)\cos\alpha$, so $d\mathbf M/dt=-(\mu l/M)\,\mathbf g\times\mathbf M\cos\alpha$ and the mean precession rate is $\Omega_{\rm pr}=-(\mu l/M)\,g\cos\alpha$ (2), small compared with $\Omega_{\rm nu}$. The magnitude is $\mu gl/M$ (for $\alpha$ small), **inversely proportional to the spin**.
+- **Problem 3 (fast top).** When the rotational energy about the axis is large compared with the gravitational energy, neglect gravity first: free precession of the axis about $\mathbf M$ is the *nutation*, with $\Omega_{\rm nu}=M/I'_1$ (1).
+- In the next order $\mathbf M$ itself precesses slowly about the vertical: averaging the torque $\mathbf K=\mu l\,\mathbf n_3\times\mathbf g$ over a nutation cone replaces $\mathbf n_3$ by its component along $\mathbf M$, $(\mathbf M/M)\cos\alpha$, so $d\mathbf M/dt=-(\mu l/M)\,\mathbf g\times\mathbf M\cos\alpha$ and the mean precession rate is $\Omega_{\rm pr}=-(\mu l/M)\,g\cos\alpha$ (2), small compared with $\Omega_{\rm nu}$.
+- The magnitude is $\mu gl/M$ (for $\alpha$ small), **inversely proportional to the spin**.
 
 > [!example] Worked example 6: the heavy top by full simulation (🔵)
 > Units $\mu gl=1$, $I'_1=1$, $I_3=0.4$. I integrate the **complete rigid body** (rotation matrix, Euler's equations with the gravity torque), not the reduced equation, so the reduction is itself checked (`cm07_numbers.py` §6).
@@ -240,7 +287,10 @@ $$M_3^2>4I'_1\mu gl\quad\text{i.e.}\quad I_3^2\Omega_3^2>4I'_1\mu gl.$$
 >
 > $$\omega=\Omega_3\,\frac{I_3-I_1}{I_1},$$
 >
-> **5.** so (36.7) $\Omega_1=A\cos\omega t$, $\Omega_2=A\sin\omega t$: the transverse part of $\boldsymbol\Omega$ rotates with frequency $\omega$ at constant length, and $\boldsymbol\Omega$ and $\mathbf M$ both sweep cones about the axis of the top. LL checks that this equals the Euler-angle description: $-\dot\psi=\Omega_3(I_3-I_1)/I_1$. For $I_3>I_1$ (oblate, disc-like) the sense is the same as the spin; for $I_3<I_1$ (prolate, cigar-like) it is opposite. (For a thin disc, $I_3=2I_1$, $\omega=\Omega_3$.)
+> **5.** so (36.7) $\Omega_1=A\cos\omega t$, $\Omega_2=A\sin\omega t$: the transverse part of $\boldsymbol\Omega$ rotates with frequency $\omega$ at constant length, and $\boldsymbol\Omega$ and $\mathbf M$ both sweep cones about the axis of the top.
+>
+> - LL checks that this equals the Euler-angle description: $-\dot\psi=\Omega_3(I_3-I_1)/I_1$.
+> - For $I_3>I_1$ (oblate, disc-like) the sense is the same as the spin; for $I_3<I_1$ (prolate, cigar-like) it is opposite. (For a thin disc, $I_3=2I_1$, $\omega=\Omega_3$.)
 
 ## 7. The asymmetrical top (LL §37)
 <span class="scope-extra-book">extra · book</span>
@@ -249,7 +299,12 @@ Let $I_3>I_2>I_1$ (37.1). Two integrals are known: $\sum I_i\Omega_i^2=2E$ and $
 
 $$\frac{M_1^2}{2I_1E}+\frac{M_2^2}{2I_2E}+\frac{M_3^2}{2I_3E}=1\ \ (\text{ellipsoid}),\qquad M_1^2+M_2^2+M_3^2=M^2\ \ (\text{sphere}).$$
 
-The tip of $\mathbf M$ moves (in the body) on the **intersection** of the energy ellipsoid, with semi-axes $\sqrt{2EI_1},\sqrt{2EI_2},\sqrt{2EI_3}$, and the momentum sphere of radius $M$; the intersection exists iff $2EI_1<M^2<2EI_3$ (37.5). The curves traced by the tip of $\boldsymbol\Omega$ are called **polhodes**. Following LL's description (Fig. 51): when $M^2$ is slightly above $2EI_1$ the sphere cuts the ellipsoid in two small closed curves round the $x_1$ poles, which shrink to points as $M^2\to2EI_1$; as $M^2$ grows the curves grow; at $M^2=2EI_2$ they become two plane curves (ellipses) crossing at the poles on $x_2$; beyond that, two closed curves appear round the $x_3$ poles, which shrink to points as $M^2\to2EI_3$. The paths are closed, so the motion of $\mathbf M$ relative to the body is **periodic**. Near the $x_1$ and $x_3$ axes the paths stay close to the poles; the paths that pass near the poles on $x_2$ go far away: **rotation about the axes of least and greatest moment is stable, rotation about the intermediate axis is unstable** (LL). Fig. CM7.1 A draws them for $I=(1,2,3)$, panel C shows the instability.
+- The tip of $\mathbf M$ moves (in the body) on the **intersection** of the energy ellipsoid, with semi-axes $\sqrt{2EI_1},\sqrt{2EI_2},\sqrt{2EI_3}$, and the momentum sphere of radius $M$; the intersection exists iff $2EI_1<M^2<2EI_3$ (37.5).
+- The curves traced by the tip of $\boldsymbol\Omega$ are called **polhodes**.
+- Following LL's description (Fig. 51): when $M^2$ is slightly above $2EI_1$ the sphere cuts the ellipsoid in two small closed curves round the $x_1$ poles, which shrink to points as $M^2\to2EI_1$; as $M^2$ grows the curves grow; at $M^2=2EI_2$ they become two plane curves (ellipses) crossing at the poles on $x_2$; beyond that, two closed curves appear round the $x_3$ poles, which shrink to points as $M^2\to2EI_3$.
+- The paths are closed, so the motion of $\mathbf M$ relative to the body is **periodic**.
+- Near the $x_1$ and $x_3$ axes the paths stay close to the poles; the paths that pass near the poles on $x_2$ go far away: **rotation about the axes of least and greatest moment is stable, rotation about the intermediate axis is unstable** (LL).
+- Fig. CM7.1 A draws them for $I=(1,2,3)$, panel C shows the instability.
 
 ![[fig_cm07_rigid.png|940]]
 *Figure CM7.1. A: polhodes of $\mathbf M$ on the unit sphere in the body frame for $I=(1,2,3)$; the red curves near the $x_2$ poles are the separatrix ($M^2=2EI_2$). B: tip paths of a heavy symmetric top (units $\mu gl=I'_1=1$, $M_3=3.2$, $\theta_0=60^\circ$): monotone precession with nutation ($\dot\phi_0=2.5$), loops ($-0.9$), cusps ($0$). C: a perturbation of $10^{-3}$ stays small about $x_1$ and $x_3$ and grows exponentially about $x_2$ (then oscillates).*
@@ -263,10 +318,17 @@ The tip of $\mathbf M$ moves (in the body) on the **intersection** of the energy
 >
 > $$T=4K\sqrt{\frac{I_1I_2I_3}{(I_3-I_2)(M^2-2EI_1)}},\qquad k^2=\frac{(I_2-I_1)(2EI_3-M^2)}{(I_3-I_2)(M^2-2EI_1)}.$$
 >
-> **3.** For $I_1=I_2$, $k^2\to0$, $K\to\pi/2$ and the functions become circular, recovering §6. At $M^2=2EI_3$ or $2EI_1$ the rotation is uniform about $x_3$ or $x_1$. **Absolute motion.** With $Z$ along $\mathbf M$ the angles $\theta,\psi$ are periodic with the same period $T$ ((37.13)-(37.15)), but $\phi(t)$ is the sum of two periodic motions with incommensurable periods (37.17)-(37.20), so **the top never returns exactly to its original orientation**.
+> **3.** For $I_1=I_2$, $k^2\to0$, $K\to\pi/2$ and the functions become circular, recovering §6.
+>
+> - At $M^2=2EI_3$ or $2EI_1$ the rotation is uniform about $x_3$ or $x_1$.
+> - **Absolute motion.** With $Z$ along $\mathbf M$ the angles $\theta,\psi$ are periodic with the same period $T$ ((37.13)-(37.15)), but $\phi(t)$ is the sum of two periodic motions with incommensurable periods (37.17)-(37.20), so **the top never returns exactly to its original orientation**.
 
 > [!example] Worked example 7: an asymmetrical top, checked (🔵)
-> $I=(1,2,3)$, $\boldsymbol\Omega_0=(0.5,0.9,0.4)$. Then $E=1.175$, $M^2=4.93$; $2EI_1=2.35<4.93<7.05=2EI_3$ ✓ and $M^2>2EI_2=4.70$, so the formulas apply as printed. $k^2=0.821705$, $K(k)=2.309586$, so (37.12) gives $T=14.088340$. Integrating Euler's equations numerically gives a period of $\Omega_1(t)$ of **$14.088333$**, and the maximum of $\Omega_2$ is $\sqrt{(2EI_3-M^2)/I_2(I_3-I_2)}=1.02956$ in both. For the other branch ($M^2<2EI_2$, $\boldsymbol\Omega_0=(1,0.3,0.2)$, suffixes $1\leftrightarrow3$ interchanged in $k^2$ and $T$) the formula gives $10.98886$ and the integration $10.98883$. The period of $\Omega_3\propto\mathrm{dn}$ is $T/2$, which is why the check above times $\Omega_1,\Omega_2$.
+> - $I=(1,2,3)$, $\boldsymbol\Omega_0=(0.5,0.9,0.4)$. Then $E=1.175$, $M^2=4.93$; $2EI_1=2.35<4.93<7.05=2EI_3$ ✓ and $M^2>2EI_2=4.70$, so the formulas apply as printed.
+> - $k^2=0.821705$, $K(k)=2.309586$, so (37.12) gives $T=14.088340$.
+> - Integrating Euler's equations numerically gives a period of $\Omega_1(t)$ of **$14.088333$**, and the maximum of $\Omega_2$ is $\sqrt{(2EI_3-M^2)/I_2(I_3-I_2)}=1.02956$ in both.
+> - For the other branch ($M^2<2EI_2$, $\boldsymbol\Omega_0=(1,0.3,0.2)$, suffixes $1\leftrightarrow3$ interchanged in $k^2$ and $T$) the formula gives $10.98886$ and the integration $10.98883$.
+> - The period of $\Omega_3\propto\mathrm{dn}$ is $T/2$, which is why the check above times $\Omega_1,\Omega_2$.
 >
 > **Stability (perturbation $10^{-4}$, $I=(1,2,3)$, spin $1$):** about $x_1$ the transverse part stays $10^{-4}$; about $x_3$ it stays $10^{-4}$; about $x_2$ it grows to $1.155$. **Rates** (🔵, small-amplitude analysis of Euler's equations, LL §37 Problem 1 gives the stable cases): about $x_3$ the transverse motion is an ellipse in $(M_1,M_2)$ with $\omega=\Omega_3\sqrt{(I_3/I_2-1)(I_3/I_1-1)}=1.00000$, measured $1.00001$; about $x_1$, $\omega=\Omega_1\sqrt{(I_1-I_2)(I_1-I_3)/(I_2I_3)}=0.57735$, measured $0.57735$; about $x_2$ the square root becomes imaginary, so the deviation grows as $e^{\lambda t}$ with $\lambda=\Omega_2\sqrt{(I_2-I_1)(I_3-I_2)/(I_1I_3)}=0.57735$, measured $0.57727$ over $t=6..13$.
 
@@ -337,7 +399,7 @@ flowchart TD
 > [!question]- P3. Can this body exist?
 > Can a rigid body have principal moments $(1,1,3)$? And $(1,1,2)$?
 >
-> **Solution.** (32.9): $I_3\le I_1+I_2$. For $(1,1,3)$: $3\le2$ is false: impossible. For $(1,1,2)$: $2\le2$: possible, but only for a **planar** body (equality), e.g. a thin disc or ring.
+> - **Solution.** (32.9): $I_3\le I_1+I_2$. For $(1,1,3)$: $3\le2$ is false: impossible. For $(1,1,2)$: $2\le2$: possible, but only for a **planar** body (equality), e.g. a thin disc or ring.
 
 > [!question]- P4. Parallel axes
 > Moment of inertia of a uniform sphere (mass $\mu$, radius $R$) about a tangent axis.
@@ -352,7 +414,8 @@ flowchart TD
 > [!question]- P6. $\mathbf M$ is not parallel to $\boldsymbol\Omega$
 > $I=(1,2,3)$ and $\boldsymbol\Omega=(1,1,1)$. Find $\mathbf M$ and the angle between $\mathbf M$ and $\boldsymbol\Omega$.
 >
-> **Solution.** $M_i=I_i\Omega_i$ (33.2): $\mathbf M=(1,2,3)$, $|\mathbf M|=3.7417$. $\cos\vartheta=\mathbf M\cdot\boldsymbol\Omega/(M\Omega)=6/(\sqrt{14}\sqrt3)=0.92582$, so $\vartheta=22.21^\circ$. They are parallel only if all $I_i$ are equal or $\boldsymbol\Omega$ lies on a principal axis.
+> - **Solution.** $M_i=I_i\Omega_i$ (33.2): $\mathbf M=(1,2,3)$, $|\mathbf M|=3.7417$. $\cos\vartheta=\mathbf M\cdot\boldsymbol\Omega/(M\Omega)=6/(\sqrt{14}\sqrt3)=0.92582$, so $\vartheta=22.21^\circ$.
+> - They are parallel only if all $I_i$ are equal or $\boldsymbol\Omega$ lies on a principal axis.
 
 > [!question]- P7. Prolate top
 > A symmetric top has $I_1=I_2=2$, $I_3=1$ (prolate) and $\Omega_3=10$ rad/s. Find the body-frame frequency (36.6) and its sense.
@@ -392,12 +455,16 @@ flowchart TD
 > [!question]- P14. Symmetric limit of the period
 > Show that (37.12) reduces to the symmetric-top period when $I_1=I_2<I_3$.
 >
-> **Solution.** $k^2\to0$, $K\to\pi/2$. For a symmetric top $M^2-2EI_1=I_3(I_3-I_1)\Omega_3^2$ (since $M^2=I_1^2(\Omega_1^2+\Omega_2^2)+I_3^2\Omega_3^2$ and $2EI_1=I_1^2(\Omega_1^2+\Omega_2^2)+I_1I_3\Omega_3^2$). Then $T=2\pi\sqrt{\dfrac{I_1^2I_3}{(I_3-I_1)\,I_3(I_3-I_1)\Omega_3^2}}=\dfrac{2\pi I_1}{(I_3-I_1)\Omega_3}=\dfrac{2\pi}{\omega}$ with $\omega$ from (36.6).
+> - **Solution.** $k^2\to0$, $K\to\pi/2$.
+> - For a symmetric top $M^2-2EI_1=I_3(I_3-I_1)\Omega_3^2$ (since $M^2=I_1^2(\Omega_1^2+\Omega_2^2)+I_3^2\Omega_3^2$ and $2EI_1=I_1^2(\Omega_1^2+\Omega_2^2)+I_1I_3\Omega_3^2$).
+> - Then $T=2\pi\sqrt{\dfrac{I_1^2I_3}{(I_3-I_1)\,I_3(I_3-I_1)\Omega_3^2}}=\dfrac{2\pi I_1}{(I_3-I_1)\Omega_3}=\dfrac{2\pi}{\omega}$ with $\omega$ from (36.6).
 
 > [!question]- P15. Turning points of a heavy top
 > $\mu gl=I'_1=1$, $M_3=3.2$, released at $\theta_0=60^\circ$ with $\dot\theta=0$, $\dot\phi_0=2.5$. Find $M_z$, $E'$ and the other turning angle, and say whether the precession is monotone.
 >
-> **Solution.** $M_z=I'_1\sin^2\theta_0\,\dot\phi_0+M_3\cos\theta_0=0.75\cdot2.5+1.6=3.475$. $E'=U_{\rm eff}(60^\circ)=\dfrac{(3.475-1.6)^2}{2\cdot0.75}-0.5=1.84375$. The equation $U_{\rm eff}(\theta)=E'$ has the second root $\theta_1=9.53^\circ$ (found numerically), where $\dot\phi=(M_z-M_3\cos\theta_1)/\sin^2\theta_1=11.64$ rad/s against $2.5$ at $60^\circ$. Since $M_z=3.475>M_3\ge M_3\cos\theta$, $\dot\phi>0$ throughout: monotone precession with nutation.
+> - **Solution.** $M_z=I'_1\sin^2\theta_0\,\dot\phi_0+M_3\cos\theta_0=0.75\cdot2.5+1.6=3.475$. $E'=U_{\rm eff}(60^\circ)=\dfrac{(3.475-1.6)^2}{2\cdot0.75}-0.5=1.84375$.
+> - The equation $U_{\rm eff}(\theta)=E'$ has the second root $\theta_1=9.53^\circ$ (found numerically), where $\dot\phi=(M_z-M_3\cos\theta_1)/\sin^2\theta_1=11.64$ rad/s against $2.5$ at $60^\circ$.
+> - Since $M_z=3.475>M_3\ge M_3\cos\theta$, $\dot\phi>0$ throughout: monotone precession with nutation.
 
 ## Zettel notes
 <!-- zettel:start -->

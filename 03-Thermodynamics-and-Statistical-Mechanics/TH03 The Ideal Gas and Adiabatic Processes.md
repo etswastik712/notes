@@ -70,7 +70,8 @@ For atmospheric work the same law appears per unit mass as $P=\rho R_dT$ with $R
 <span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=3|Arijit, August notebook p. 3]] for heat capacities and their ratio* · <span class="scope-extra-beyond">extra · beyond</span> *equipartition is derived in [[TH06 From Kinetic Theory to Statistical Mechanics]]; stated here*
 
 > [!intuition] $\gamma$ counts the ways a molecule can hold energy
-> Monatomic gas: 3 ways (translation), $\gamma=5/3$. Diatomic at room temperature: 5 (add 2 rotations), $\gamma=7/5$. The more storage modes, the more heat it takes per kelvin and the closer $\gamma$ is to 1.
+> - Monatomic gas: 3 ways (translation), $\gamma=5/3$. Diatomic at room temperature: 5 (add 2 rotations), $\gamma=7/5$.
+> - The more storage modes, the more heat it takes per kelvin and the closer $\gamma$ is to 1.
 
 An ideal gas of molecules with $f$ **active quadratic degrees of freedom** (translations, rotations, and vibrations that are not frozen out) has $E=\tfrac f2Nk_BT$ (**equipartition**), so
 $$C_V=\frac f2Nk_B,\qquad C_P=C_V+Nk_B=\frac{f+2}2Nk_B,\qquad\boxed{\ \gamma\equiv\frac{C_P}{C_V}=1+\frac2f\ }$$
@@ -82,7 +83,9 @@ $$C_V=\frac f2Nk_B,\qquad C_P=C_V+Nk_B=\frac{f+2}2Nk_B,\qquad\boxed{\ \gamma\equ
 | polyatomic non-linear (rotating), vibrations frozen | 6 | 3 | 4 | $4/3=1.333$ |
 
 > [!definition] Definition
-> **Air** is mostly N$_2$ and O$_2$, so $\gamma=1.40$, $c_v=\tfrac52R_d=717.5$ and $c_p=\tfrac72R_d=1004.5$ J kg$^{-1}$K$^{-1}$ (checked). The vibrational modes of N$_2$ and O$_2$ are frozen at ordinary temperatures because $\hbar\omega\gg k_BT$; whether a mode counts is decided by the ratio $x=\hbar\omega/k_BT$ ([[QM05 The Harmonic Oscillator]], [[TH06 From Kinetic Theory to Statistical Mechanics]]). In CO$_2$ the $15\,\mu$m bend has $x=3.3$ at 288 K, so it is **partly** excited: $0.43k_B$ of heat capacity per mode, and the bend is doubly degenerate, so about $0.86k_B$ per molecule in all.
+> - **Air** is mostly N$_2$ and O$_2$, so $\gamma=1.40$, $c_v=\tfrac52R_d=717.5$ and $c_p=\tfrac72R_d=1004.5$ J kg$^{-1}$K$^{-1}$ (checked).
+> - The vibrational modes of N$_2$ and O$_2$ are frozen at ordinary temperatures because $\hbar\omega\gg k_BT$; whether a mode counts is decided by the ratio $x=\hbar\omega/k_BT$ ([[QM05 The Harmonic Oscillator]], [[TH06 From Kinetic Theory to Statistical Mechanics]]).
+> - In CO$_2$ the $15\,\mu$m bend has $x=3.3$ at 288 K, so it is **partly** excited: $0.43k_B$ of heat capacity per mode, and the bend is doubly degenerate, so about $0.86k_B$ per molecule in all.
 
 ![[fig_th03_gas.png]]
 *Figure TH3.1. A: temperature after reversible adiabatic compression of a gas initially at 300 K. B: the speed of sound in air, adiabatic and isothermal. C: $\gamma=1+2/f$.*
@@ -102,7 +105,16 @@ The adiabats are distinct from the isotherms ($PV=$ const) and steeper; two of e
 > [!derivation] Derivation · Compare slopes at the same state
 > **1.** The [[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=4|notebook, p. 4]] compares an isotherm and an adiabat through the same $(P,V)$.
 >
-> **2.** Differentiating $PV=\mathrm{const}$ gives $(\partial P/\partial V)_T=-P/V$. Differentiating $PV^\gamma=\mathrm{const}$ along the reversible adiabat gives $(\partial P/\partial V)_S=-\gamma P/V$ for constant $\gamma$.
+> **2.** Hold the temperature fixed, then hold entropy fixed, taking a tangent in each case at the same $P,V$. The ideal gas has fixed composition and constant $\gamma$ here.
+> $$
+> \begin{aligned}
+> d(PV)=0&\ \Longrightarrow\ V\,dP+P\,dV=0
+> \ \Longrightarrow\ (\partial P/\partial V)_T=-P/V,\\
+> d(PV^\gamma)=0&\ \Longrightarrow\ V^\gamma dP+\gamma PV^{\gamma-1}dV=0\\
+> &\ \Longrightarrow\ (\partial P/\partial V)_S=-\gamma P V^{\gamma-1}/V^\gamma=-\gamma P/V .
+> \end{aligned}
+> $$
+> The factor $\gamma$ appears when differentiating $V^\gamma$. It compares the two slopes only when the gas is at the same state.
 >
 > **3.** For an ideal gas with positive heat capacities, $\gamma>1$, so the adiabat is steeper in magnitude. These are the same two compressibilities used in the sound-speed calculation.
 
@@ -117,7 +129,15 @@ The adiabats are distinct from the isotherms ($PV=$ const) and steeper; two of e
 > $$\boxed{\ TV^{\gamma-1}=\text{const},\qquad PV^\gamma=\text{const},\qquad T^\gamma P^{1-\gamma}=\text{const}\ }$$
 > (the last two follow with $PV=Nk_BT$).
 >
-> **4.** The **work** done by the gas along the adiabat is $W_{\rm by}=-\Delta E=C_V(T_1-T_2)=\dfrac{P_1V_1-P_2V_2}{\gamma-1}$.
+> **4.** The **work** done by the gas along the adiabat is
+>
+> $$
+> \begin{aligned}
+> W_{\rm by}&=-\Delta E\\
+> &=C_V(T_1-T_2)\\
+> &=\dfrac{P_1V_1-P_2V_2}{\gamma-1}
+> \end{aligned}.
+> $$
 
 > [!example] Compressing air (recomputed)
 > Reversible adiabatic compression of air ($\gamma=1.4$) from 300 K and 1 atm by a **volume ratio 10**: $T_2=300\times10^{0.4}=754$ K, $P_2=10^{1.4}=25.1$ atm. By a ratio **15** (a diesel engine): $T_2=886$ K and $P_2=44.3$ atm, well above the ignition temperature of diesel fuel; the work done **on** the gas per mole is $C_V(T_2-T_1)=20.79\times586=12.2$ kJ. A bicycle pump heats by the same mechanism: compression is fast compared with heat loss, so it is nearly adiabatic.
@@ -134,7 +154,8 @@ $$F=A\,\mathrm dP=-\frac{\gamma PA^2}{V}\,x\ \Longrightarrow\ \omega=A\sqrt{\fra
 (Here $P$ is the equilibrium gas pressure, atmospheric plus the weight of the ball over $A$.) Measuring the period gives $\gamma$.
 
 > [!example] Numbers
-> $m=20$ g, $V=10$ L, $A=1$ cm$^2$, $P=1$ atm: $T=2.36$ s for $\gamma=1.40$ (air). A period of $2.36$ s gives back $\gamma=1.40$. A monatomic gas would oscillate faster: $T\propto\gamma^{-1/2}$, so $2.36\sqrt{1.4/1.667}=2.16$ s.
+> - $m=20$ g, $V=10$ L, $A=1$ cm$^2$, $P=1$ atm: $T=2.36$ s for $\gamma=1.40$ (air). A period of $2.36$ s gives back $\gamma=1.40$.
+> - A monatomic gas would oscillate faster: $T\propto\gamma^{-1/2}$, so $2.36\sqrt{1.4/1.667}=2.16$ s.
 
 ## 5. The speed of sound
 <span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=4|Arijit, August notebook p. 4]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=5|Arijit, August notebook p. 5]]* · <span class="scope-extra-book">extra · book</span> *Zemansky §5.7 ([[Heat and thermodynamics an intermediate textbook (Mark Waldo Zemansky Richard Dittman) (z-library.sk, 1lib.sk, z-lib.sk).pdf#page=141|PDF pp.141–146]]); numbers recomputed*
@@ -150,10 +171,12 @@ $$\boxed{\ c=\sqrt{\frac{\gamma P}\rho}=\sqrt{\frac{\gamma RT}M}\ }$$
 | Newton (isothermal) | $\sqrt{RT/M}$ | $280.0$ m s$^{-1}$ | $290.1$ m s$^{-1}$ |
 | Laplace (adiabatic) | $\sqrt{\gamma RT/M}$ | $331.3$ m s$^{-1}$ | $343.2$ m s$^{-1}$ |
 
-The ratio is $\sqrt\gamma=1.183$. Sound speed depends on temperature only (not on pressure): $c\propto\sqrt T$. In helium at 20 °C ($\gamma=5/3$, $M=4.003$ g mol$^{-1}$) $c=1007$ m s$^{-1}$, $2.9$ times larger than in air, which is why a voice sounds higher in helium (the vocal-tract resonances scale with $c$).
+- The ratio is $\sqrt\gamma=1.183$. Sound speed depends on temperature only (not on pressure): $c\propto\sqrt T$.
+- In helium at 20 °C ($\gamma=5/3$, $M=4.003$ g mol$^{-1}$) $c=1007$ m s$^{-1}$, $2.9$ times larger than in air, which is why a voice sounds higher in helium (the vocal-tract resonances scale with $c$).
 
 > [!pitfall] Isothermal versus adiabatic compressibility
-> $\kappa_S=1/K_S=\kappa_T/\gamma$ for the ideal gas. The difference is the whole reason the speed of sound is not $\sqrt{RT/M}$. Very slow oscillations (frequency below the thermal-diffusion rate) would be isothermal; audible sound is not.
+> - $\kappa_S=1/K_S=\kappa_T/\gamma$ for the ideal gas. The difference is the whole reason the speed of sound is not $\sqrt{RT/M}$.
+> - Very slow oscillations (frequency below the thermal-diffusion rate) would be isothermal; audible sound is not.
 
 ## 6. The adiabat in the atmosphere
 <span class="scope-extra-beyond">extra · beyond</span> *links to the climate chapters*
@@ -193,9 +216,13 @@ the **dry adiabatic lapse rate** (with $g=9.807$ m s$^{-2}$, $c_p=1004$ J kg$^{-
 <span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=4|Arijit, August notebook p. 4]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=5|Arijit, August notebook p. 5]]* · <span class="scope-extra-beyond">extra · beyond</span> *air speeds recomputed here*
 
 > [!intuition] A moving piston launches a compression front
-> If a piston of area $A$ moves at speed $u$ for time $\Delta t$, the front travels $c\Delta t$. To first order the compressed column gains momentum $\rho A c\Delta t\,u$, supplied by the excess pressure impulse $\Delta P\,A\Delta t$. The fractional compression is $u/c$. Thus $\Delta P=\rho c u$ and $c^2=(1/\rho)(-\Delta P/(\Delta V/V))$ in the small-amplitude limit.
+> - If a piston of area $A$ moves at speed $u$ for time $\Delta t$, the front travels $c\Delta t$. To first order the compressed column gains momentum $\rho A c\Delta t\,u$, supplied by the excess pressure impulse $\Delta P\,A\Delta t$.
+> - The fractional compression is $u/c$. Thus $\Delta P=\rho c u$ and $c^2=(1/\rho)(-\Delta P/(\Delta V/V))$ in the small-amplitude limit.
 
-In an ordinary sound wave with negligible heat diffusion over a cycle, the compression follows the isentrope and $c^2=\gamma P/\rho$. An isothermal comparison gives $c_T^2=P/\rho$. For ideal dry air at $293.15$ K with $R_{\rm air}=287.05\ \mathrm{J\,kg^{-1}\,K^{-1}}$ and $\gamma=1.40$, the speeds are about $343$ and $290\ \mathrm{m\,s^{-1}}$, respectively. See [[Speed of Sound]].
+- In an ordinary sound wave with negligible heat diffusion over a cycle, the compression follows the isentrope and $c^2=\gamma P/\rho$.
+- An isothermal comparison gives $c_T^2=P/\rho$.
+- For ideal dry air at $293.15$ K with $R_{\rm air}=287.05\ \mathrm{J\,kg^{-1}\,K^{-1}}$ and $\gamma=1.40$, the speeds are about $343$ and $290\ \mathrm{m\,s^{-1}}$, respectively.
+- See [[Speed of Sound]].
 
 > [!verify] The notebook's closing label
 > The final handwritten line calls $\sqrt{P/\rho}$ adiabatic. Its preceding derivation correctly identifies this expression as isothermal and $\sqrt{\gamma P/\rho}$ as adiabatic.

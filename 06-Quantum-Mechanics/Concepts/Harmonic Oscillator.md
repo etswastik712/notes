@@ -22,7 +22,9 @@ tags: [subject/qm, type/concept, taught, extra/book, extra/beyond, src/lecture-n
 > A parabola potential is the generic shape near any minimum, and its levels are an equally spaced ladder.
 
 ## Numbers
-$\Delta x\Delta p=(n+\tfrac12)\hbar$; $\langle V\rangle=\langle T\rangle=E/2$; forbidden-region probability $15.7\%$ ($n=0$). **CO:** $\hbar\omega=0.266$ eV ($2144$ cm$^{-1}$, $4.66$ µm). **CO$_2$ bend:** $0.083$ eV ($667$ cm$^{-1}$, $15.0$ µm; [[CL07 Optical Properties of the Atmosphere]]).
+- $\Delta x\Delta p=(n+\tfrac12)\hbar$; $\langle V\rangle=\langle T\rangle=E/2$; forbidden-region probability $15.7\%$ ($n=0$).
+- **CO:** $\hbar\omega=0.266$ eV ($2144$ cm$^{-1}$, $4.66$ µm).
+- **CO$_2$ bend:** $0.083$ eV ($667$ cm$^{-1}$, $15.0$ µm; [[CL07 Optical Properties of the Atmosphere]]).
 
 > [!pitfall] Superposition moves, eigenstates do not
 > $\langle x\rangle=0$ in every $\psi_n$, but $(\psi_0+\psi_1)/\sqrt2$ has $\langle x\rangle=\sqrt{\hbar/2m\omega}\cos\omega t$.

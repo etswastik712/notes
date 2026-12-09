@@ -18,7 +18,10 @@ tags: [subject/analysis, type/chapter, extra/book, extra/beyond, src/book, src/o
 <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!warning] Why this chapter exists, and what it rests on
-> Written 2026-10-30 as the **analytic input of [[DM12 Integral Curves, Flows and Flowouts]]**: the MT3184 lectures quote "Prop 9.2: *there is an integral curve starting at $p$* (existence and uniqueness from ODE theory)" and build the **Fundamental Theorem on Flows** (Lee Thm 9.12) from it. This chapter proves that ODE input. **No lecture of this course covers it.** Proofs follow Lee, *Introduction to Smooth Manifolds*, Appendix D ([[John M. Lee - Introduction to Smooth Manifolds.pdf#page=681|Lee App. D, pp. 663–674]]; Thms. D.1–D.6) and the contraction principle of [[PA13 The Derivative and the Inverse Function Theorem]]; the smoothness part of the dependence theorem is **stated and sketched, not fully proved** (Lee Thm D.5). Numbers recomputed in `scripts/pa14_numbers.py`.
+> - Written 2026-10-30 as the **analytic input of [[DM12 Integral Curves, Flows and Flowouts]]**: the MT3184 lectures quote "Prop 9.2: *there is an integral curve starting at $p$* (existence and uniqueness from ODE theory)" and build the **Fundamental Theorem on Flows** (Lee Thm 9.12) from it.
+> - This chapter proves that ODE input.
+> - **No lecture of this course covers it.** Proofs follow Lee, *Introduction to Smooth Manifolds*, Appendix D ([[John M. Lee - Introduction to Smooth Manifolds.pdf#page=681|Lee App. D, pp. 663–674]]; Thms. D.1–D.6) and the contraction principle of [[PA13 The Derivative and the Inverse Function Theorem]]; the smoothness part of the dependence theorem is **stated and sketched, not fully proved** (Lee Thm D.5).
+> - Numbers recomputed in `scripts/pa14_numbers.py`.
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
 > 🟡 **Extra · book** (Lee App. D; Hirsch–Smale; Teschl *ODEs and Dynamical Systems* Ch. 2)
@@ -36,7 +39,9 @@ tags: [subject/analysis, type/chapter, extra/book, extra/beyond, src/book, src/o
 > - explain exactly how existence fails (blow-up) and uniqueness fails (non-Lipschitz).
 
 > [!intuition] The one-sentence story
-> A vector field is a rule "move this way from here"; an ODE asks for a path that always moves the way the rule says. Smooth rules give exactly one such path through each point (follow the arrows in tiny steps and the errors shrink: a contraction), the path may only be defined for a finite time (it can run off to infinity), and nearby starting points give nearby paths that depend smoothly on the start. Collecting all the paths gives the **flow**.
+> - A vector field is a rule "move this way from here"; an ODE asks for a path that always moves the way the rule says.
+> - Smooth rules give exactly one such path through each point (follow the arrows in tiny steps and the errors shrink: a contraction), the path may only be defined for a finite time (it can run off to infinity), and nearby starting points give nearby paths that depend smoothly on the start.
+> - Collecting all the paths gives the **flow**.
 
 ```mermaid
 flowchart LR
@@ -58,7 +63,9 @@ flowchart LR
 <span class="scope-extra-book">extra · book</span> *Lee App. D intro; Teschl §1.1*
 
 > [!definition] Definitions
-> Let $U\subseteq\mathbb R^n$ be open and $V:U\to\mathbb R^n$ a (smooth, or just continuous) vector field. A **solution** (integral curve) of $x'=V(x)$ is a differentiable curve $x:J\to U$ on an interval $J$ with $x'(t)=V(x(t))$ for all $t\in J$; an **initial value problem** adds $x(t_0)=p$. Equivalently (for continuous $x$) $x(t)=p+\int_{t_0}^tV(x(s))\,ds$.
+> - Let $U\subseteq\mathbb R^n$ be open and $V:U\to\mathbb R^n$ a (smooth, or just continuous) vector field.
+> - A **solution** (integral curve) of $x'=V(x)$ is a differentiable curve $x:J\to U$ on an interval $J$ with $x'(t)=V(x(t))$ for all $t\in J$; an **initial value problem** adds $x(t_0)=p$.
+> - Equivalently (for continuous $x$) $x(t)=p+\int_{t_0}^tV(x(s))\,ds$.
 
 > [!intuition] Every ODE is a vector field on a bigger space
 > * **Higher order $\to$ first order.** $\theta''=-\sin\theta$ becomes $(\theta,\omega)'=(\omega,-\sin\theta)$ on $\mathbb R^2$: the point of the state space records position *and* velocity.
@@ -66,7 +73,10 @@ flowchart LR
 > So it is enough to study autonomous first-order systems: **vector fields and their integral curves** ([[DM12 Integral Curves, Flows and Flowouts]]).
 
 > [!example] The pendulum as a first-order system, with numbers
-> With $g/l=1$ the state $(\theta,\omega)$ satisfies $(\theta,\omega)'=(\omega,-\sin\theta)$ (figure C). Energy $E=\tfrac12\omega^2-\cos\theta$ is conserved; the level $E=1$, i.e. $\omega=\pm2\cos(\theta/2)$, is the separatrix between oscillation and rotation. Period of oscillation of amplitude $\theta_0$: $T=4K(\sin^2(\theta_0/2))$ (complete elliptic integral). Integrating numerically to turning points: $\theta_0=0.1$ rad: $T=6.287115$; $\theta_0=90^\circ$: $T=7.416299$; $\theta_0=143^\circ$: $T=10.323163$, each equal to $4K$ (`pa14_numbers.py`); the small-angle value $2\pi=6.2832$ is only the first term. (The same reduction appears in the climate notes: [[zettel/simple-pendulum-differential-equation|the pendulum equation]], [[zettel/state-space-reduction-for-pendulum-simulation|its state-space reduction]] and [[zettel/lorenz-system|the Lorenz system]].)
+> - With $g/l=1$ the state $(\theta,\omega)$ satisfies $(\theta,\omega)'=(\omega,-\sin\theta)$ (figure C).
+> - Energy $E=\tfrac12\omega^2-\cos\theta$ is conserved; the level $E=1$, i.e. $\omega=\pm2\cos(\theta/2)$, is the separatrix between oscillation and rotation.
+> - Period of oscillation of amplitude $\theta_0$: $T=4K(\sin^2(\theta_0/2))$ (complete elliptic integral).
+> - Integrating numerically to turning points: $\theta_0=0.1$ rad: $T=6.287115$; $\theta_0=90^\circ$: $T=7.416299$; $\theta_0=143^\circ$: $T=10.323163$, each equal to $4K$ (`pa14_numbers.py`); the small-angle value $2\pi=6.2832$ is only the first term. (The same reduction appears in the climate notes: [[zettel/simple-pendulum-differential-equation|the pendulum equation]], [[zettel/state-space-reduction-for-pendulum-simulation|its state-space reduction]] and [[zettel/lorenz-system|the Lorenz system]].)
 
 ## 2. Existence and uniqueness
 <span class="scope-extra-book">extra · book</span> *Lee Thms. D.1, D.3, D.4, D.2 (comparison); Prop. C.29*
@@ -80,7 +90,9 @@ flowchart LR
 > [!proof] Proof · Theorem (Picard–Lindelöf, local existence and uniqueness)
 > Let $X=C([-\varepsilon,\varepsilon],\overline B_r(p))$ with the sup norm: a **complete** metric space (uniform limits of continuous maps are continuous). Define the **Picard operator**
 > $$(Px)(t)=p+\int_0^tV(x(s))\,ds .$$
-> *$P$ maps $X$ to $X$:* $|(Px)(t)-p|\le M|t|\le M\varepsilon<r$. *$P$ is a contraction:* $|(Px)(t)-(Py)(t)|\le\int_0^{|t|}L|x(s)-y(s)|\,ds\le\varepsilon L\|x-y\|_\infty$, and $\varepsilon L<1$. By the contraction principle ([[PA13 The Derivative and the Inverse Function Theorem]] §3) $P$ has a unique fixed point; a continuous fixed point of $P$ satisfies the integral equation, hence is differentiable with $x'=V(x)$ by the fundamental theorem of calculus. $\square$
+> - *$P$ maps $X$ to $X$:* $|(Px)(t)-p|\le M|t|\le M\varepsilon<r$. *$P$ is a contraction:* $|(Px)(t)-(Py)(t)|\le\int_0^{|t|}L|x(s)-y(s)|\,ds\le\varepsilon L\|x-y\|_\infty$, and $\varepsilon L<1$.
+> - By the contraction principle ([[PA13 The Derivative and the Inverse Function Theorem]] §3) $P$ has a unique fixed point; a continuous fixed point of $P$ satisfies the integral equation, hence is differentiable with $x'=V(x)$ by the fundamental theorem of calculus.
+> - $\square$
 
 > [!example] Picard iterates of $x'=x$, $x(0)=1$ are the Taylor polynomials of $e^t$
 > $x_0\equiv1$, $x_{k+1}(t)=1+\int_0^tx_k$ gives $x_1=1+t$, $x_2=1+t+\tfrac{t^2}2$, $x_3=1+t+\tfrac{t^2}2+\tfrac{t^3}6,\dots$; at $t=1$ the iterates are $1,\,2,\,2.5,\,2.6667,\,2.7083,\,2.7167,\,2.7181$ with errors against $e$ of $1.72,\,0.718,\,0.218,\,0.0516,\,0.00995,\,0.00162,\,0.000226$ (`pa14_numbers.py`; figure A). For $x'=1+x^2$, $x(0)=0$ the iterates are $t,\ t+\tfrac{t^3}3,\ t+\tfrac{t^3}3+\tfrac{2t^5}{15}+\tfrac{t^7}{63},\dots$, converging to $\tan t$ (whose series is $t+\tfrac{t^3}3+\tfrac{2t^5}{15}+\tfrac{17t^7}{315}+\cdots$): the third iterate is correct through $t^5$.
@@ -91,7 +103,10 @@ flowchart LR
 > [!proof] Proof · Gronwall's inequality and uniqueness
 > Put $w(t)=C+L\int_0^tu$. Then $w'=Lu\le Lw$, so $(e^{-Lt}w)'\le0$ and $w(t)\le w(0)e^{Lt}=Ce^{Lt}$; and $u\le w$. $\square$
 >
-> **Corollary (uniqueness).** If $x,y:J\to U$ are two solutions of $x'=V(x)$ with $V$ locally Lipschitz and $x(t_0)=y(t_0)$, then $x=y$ on all of $J$. *Proof.* On a compact subinterval where both stay in a compact set $K$ on which $V$ is $L$-Lipschitz, $u=|x-y|$ satisfies $u(t)\le L\int_{t_0}^tu$, so $u\equiv0$ near $t_0$ (Gronwall with $C=0$). The set $\{t:x(t)=y(t)\}$ is therefore closed (continuity) and open (the argument at each of its points), nonempty, hence all of the interval $J$. $\square$
+> - **Corollary (uniqueness).** If $x,y:J\to U$ are two solutions of $x'=V(x)$ with $V$ locally Lipschitz and $x(t_0)=y(t_0)$, then $x=y$ on all of $J$.
+> - *Proof.* On a compact subinterval where both stay in a compact set $K$ on which $V$ is $L$-Lipschitz, $u=|x-y|$ satisfies $u(t)\le L\int_{t_0}^tu$, so $u\equiv0$ near $t_0$ (Gronwall with $C=0$).
+> - The set $\{t:x(t)=y(t)\}$ is therefore closed (continuity) and open (the argument at each of its points), nonempty, hence all of the interval $J$.
+> - $\square$
 >
 > The same estimate with $C=|p-q|$ gives **continuous dependence**: two solutions with initial points $p,q$ satisfy $|x(t)-y(t)|\le|p-q|e^{L|t|}$ as long as both stay in $K$.
 
@@ -103,7 +118,9 @@ flowchart LR
 <span class="scope-extra-book">extra · book</span> *Lee Thms. D.1, D.6; Lemma 9.19 (escape lemma)*
 
 > [!key] Maximal solutions
-> For $V$ locally Lipschitz and $p\in U$ there is a unique **maximal** solution $\gamma_p:(a_p,b_p)\to U$ with $\gamma_p(0)=p$: every other solution through $p$ is a restriction of it. *Proof.* Take the union of the domains of all solutions through $p$; any two agree on the intersection of their domains by the Gronwall corollary, so they glue to one solution on an open interval (open because each solution can be extended a little by the local theorem). $\square$
+> - For $V$ locally Lipschitz and $p\in U$ there is a unique **maximal** solution $\gamma_p:(a_p,b_p)\to U$ with $\gamma_p(0)=p$: every other solution through $p$ is a restriction of it.
+> - *Proof.* Take the union of the domains of all solutions through $p$; any two agree on the intersection of their domains by the Gronwall corollary, so they glue to one solution on an open interval (open because each solution can be extended a little by the local theorem).
+> - $\square$
 
 > [!theorem] Escape lemma
 > If $b_p<\infty$, then for every compact $K\subseteq U$ there is $t_K<b_p$ with $\gamma_p(t)\notin K$ for $t\in(t_K,b_p)$. In words: a maximal solution that stops in finite time **leaves every compact set**.
@@ -116,7 +133,10 @@ flowchart LR
 > **3.** For $n$ so large that $b_p-t_n<\varepsilon$, the solution starting at $\gamma_p(t_n)$ at time $t_n$ is defined beyond $b_p$ and, by uniqueness, extends $\gamma_p$: a contradiction with maximality. $\square$
 
 > [!example] $x'=x^2$ again, and a corollary
-> The maximal solution through $x_0>0$ has $b=1/x_0$ and $\gamma(t)\to\infty$: it leaves every compact set, as the lemma demands. **Corollary.** If $V$ has *compact support* then every maximal solution is defined on all of $\mathbb R$. Indeed if $\gamma$ ever meets the zero set of $V$ it is constant; otherwise it stays inside the compact set $\operatorname{supp}V$ (outside it $V=0$, so a solution that left would have been constant), and the escape lemma forbids $b<\infty$. This is exactly the statement "compactly supported vector fields are complete" (MT3184 HW8 Q2, Lee Thm 9.16).
+> - The maximal solution through $x_0>0$ has $b=1/x_0$ and $\gamma(t)\to\infty$: it leaves every compact set, as the lemma demands.
+> - **Corollary.** If $V$ has *compact support* then every maximal solution is defined on all of $\mathbb R$.
+> - Indeed if $\gamma$ ever meets the zero set of $V$ it is constant; otherwise it stays inside the compact set $\operatorname{supp}V$ (outside it $V=0$, so a solution that left would have been constant), and the escape lemma forbids $b<\infty$.
+> - This is exactly the statement "compactly supported vector fields are complete" (MT3184 HW8 Q2, Lee Thm 9.16).
 
 ## 4. Smooth dependence and the flow
 <span class="scope-extra-book">extra · book</span> *Lee Thm D.5, Thm D.1; Hirsch–Smale Ch. 8*
@@ -131,10 +151,15 @@ $$Y'(t)=DV(\theta(t,p))\,Y(t),\qquad Y(0)=I,$$
 and a Gronwall-type argument shows that this $Y$ really is the derivative; applying the same reasoning to the system $(\theta,Y)$ (itself a smooth first-order system) gives $C^2$, then $C^k$, for every $k$. Openness of $\mathcal D$ follows from the uniform existence time near a point.
 
 > [!example] The variational equation for $x'=x^2$, checked
-> The flow is $\theta(t,x_0)=x_0/(1-x_0t)$, so $\partial_{x_0}\theta=1/(1-x_0t)^2$; at $x_0=1,\,t=\tfrac12$ it equals $4$. Numerically: a central difference of the integrated solution gives $4.000000$, and integrating the variational equation $y'=2xy$ alongside $x'=x^2$ gives $y(\tfrac12)=4.000000$. At the equilibrium $p=1$ of $x'=x-x^3$ one gets $Y'=DV(1)Y=-2Y$, $Y=e^{-2t}$: linear stability read off from the variational equation.
+> - The flow is $\theta(t,x_0)=x_0/(1-x_0t)$, so $\partial_{x_0}\theta=1/(1-x_0t)^2$; at $x_0=1,\,t=\tfrac12$ it equals $4$.
+> - Numerically: a central difference of the integrated solution gives $4.000000$, and integrating the variational equation $y'=2xy$ alongside $x'=x^2$ gives $y(\tfrac12)=4.000000$.
+> - At the equilibrium $p=1$ of $x'=x-x^3$ one gets $Y'=DV(1)Y=-2Y$, $Y=e^{-2t}$: linear stability read off from the variational equation.
 
 > [!key] Group law
-> $\theta(s,\theta(t,p))=\theta(s+t,p)$ whenever the left side is defined. *Proof.* Both $s\mapsto\theta(s,\theta(t,p))$ and $s\mapsto\theta(s+t,p)$ solve $x'=V(x)$ with the same value $\theta(t,p)$ at $s=0$; uniqueness. $\square$ Hence each $\theta_t:M_t\to M_{-t}$ is a bijection with inverse $\theta_{-t}$, smooth with smooth inverse: **a diffeomorphism**. This is the Euclidean case of the **Fundamental Theorem on Flows** (Lee Thm 9.12), proved on manifolds in [[DM12 Integral Curves, Flows and Flowouts]].
+> - $\theta(s,\theta(t,p))=\theta(s+t,p)$ whenever the left side is defined.
+> - *Proof.* Both $s\mapsto\theta(s,\theta(t,p))$ and $s\mapsto\theta(s+t,p)$ solve $x'=V(x)$ with the same value $\theta(t,p)$ at $s=0$; uniqueness.
+> - $\square$ Hence each $\theta_t:M_t\to M_{-t}$ is a bijection with inverse $\theta_{-t}$, smooth with smooth inverse: **a diffeomorphism**.
+> - This is the Euclidean case of the **Fundamental Theorem on Flows** (Lee Thm 9.12), proved on manifolds in [[DM12 Integral Curves, Flows and Flowouts]].
 
 > [!example] Two flows computed exactly and checked
 > * $V=y\,\partial_x+\partial_y$ ($\dot x=y,\ \dot y=1$): $\theta_t(a,b)=(a+bt+\tfrac{t^2}2,\ b+t)$. Compared with a numerical integrator at nine test points the maximum error is $6.7\times10^{-16}$. (MT3184 HW7 Q5.)

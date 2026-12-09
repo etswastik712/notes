@@ -22,7 +22,8 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 > A 0–1 counter that fires when an event happens; adding indicators counts events.
 
 ## Counting by indicators
-$X=\sum_i\mathbf 1_{A_i}\Rightarrow E[X]=\sum_iP[A_i]$, even if the $A_i$ are dependent. Binomial: $np$. Hypergeometric: $n\frac w{w+b}$. Fixed points of a permutation: $n\cdot\frac1n=1$. Distinct coupon types after $n$ draws: $N[1-(1-\frac1N)^n]$.
+- $X=\sum_i\mathbf 1_{A_i}\Rightarrow E[X]=\sum_iP[A_i]$, even if the $A_i$ are dependent. Binomial: $np$. Hypergeometric: $n\frac w{w+b}$.
+- Fixed points of a permutation: $n\cdot\frac1n=1$. Distinct coupon types after $n$ draws: $N[1-(1-\frac1N)^n]$.
 
 Also $\mathbf 1_A^2=\mathbf 1_A$, so $\mathrm{Var}[\mathbf 1_A]=P[A](1-P[A])$.
 

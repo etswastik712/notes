@@ -112,7 +112,15 @@ Forms $\Phi,\Psi$ are **logically equivalent** ($\Phi\sim\Psi$) if they have the
 > [!derivation] Derivation · Why $(P\Rightarrow Q)\sim\neg P\vee Q$ (Assignment 1 Q3(d))
 > **1.** Both are false only when $P$ is true and $Q$ is false: $\neg P\vee Q$ is false iff $\neg P$ and $Q$ are both false, i.e. $P$ true and $Q$ false.
 >
-> **2.** The rows of the two columns agree, row by row.
+> **2.** Evaluate the only assignment at which the implication could fail, then check every alternative. Rows are ordered $(T,T),(T,F),(F,T),(F,F)$:
+> $$
+> \begin{aligned}
+> (P\Rightarrow Q)&=(T,F,T,T),\\
+> \neg P&=(F,F,T,T),\qquad Q=(T,F,T,F),\\
+> (\neg P)\vee Q&=(F\vee T,F\vee F,T\vee T,T\vee F)=(T,F,T,T).
+> \end{aligned}
+> $$
+> Equality of all four entries proves equivalence for every truth assignment.
 
 > [!example] 🔵 How many forms are there?
 > A form in $n$ variables has a truth table with $2^n$ rows and each row can carry T or F, so there are $2^{2^n}$ distinct truth functions: $4,16,256,65536$ for $n=1,\dots,4$. In two variables, starting from $P,Q$ and closing under $\neg,\wedge$ one reaches **all 16** truth functions (checked by closure), so $\{\neg,\wedge\}$ is **adequate**; closing under $\wedge,\vee$ alone gives only 4 (no negation, so only monotone functions).
@@ -140,7 +148,9 @@ A form is a **tautology** if true under every assignment, a **contradiction** if
 > $0\ne1$ and $5<7$ are true, but their truth comes from the axioms of the number system, not from their form; they are **not** tautologies. $(P\wedge Q)\Rightarrow P$ is a tautology: every statement of that shape is true.
 > Hence **true statement $\not\Rightarrow$ tautology**, while tautology $\Rightarrow$ true.
 
-If $P$ is any true statement then $P$ and $0\ne1$ have the same truth value, so the statement $P\Leftrightarrow(0\ne1)$ is true. This is **material equivalence**: two particular statements happen to have the same truth value. It is weaker than logical equivalence $\sim$, which requires two *forms* to agree on every row of the truth table (so $\sim$ should not be written here).
+- If $P$ is any true statement then $P$ and $0\ne1$ have the same truth value, so the statement $P\Leftrightarrow(0\ne1)$ is true.
+- This is **material equivalence**: two particular statements happen to have the same truth value.
+- It is weaker than logical equivalence $\sim$, which requires two *forms* to agree on every row of the truth table (so $\sim$ should not be written here).
 
 | notion | applies to | decided by |
 |---|---|---|
@@ -157,7 +167,8 @@ If $P$ is any true statement then $P$ and $0\ne1$ have the same truth value, so 
 For $P\Rightarrow Q$ the following all say the same thing: "if $P$ then $Q$"; "$Q$ if $P$"; "$P$ **only if** $Q$"; "$P$ is **sufficient** for $Q$"; "$Q$ is **necessary** for $P$". The **converse** is $Q\Rightarrow P$ (not equivalent); the **contrapositive** is $\neg Q\Rightarrow\neg P$ (equivalent).
 
 > [!example] Assignment 2 Q1
-> $P$: "$n$ is divisible by 6"; $Q$: "$n$ is divisible by 3". (a) If $n$ is divisible by 6 then $n$ is divisible by 3. (b) $n$ is divisible by 6 only if it is divisible by 3. (c) Divisibility by 6 is sufficient for divisibility by 3. (d) Divisibility by 3 is necessary for divisibility by 6. Converse: if $n$ is divisible by 3 then by 6 (**false**: $n=3$). Contrapositive: if $n$ is not divisible by 3 then it is not divisible by 6 (true, and equivalent to the original).
+> - $P$: "$n$ is divisible by 6"; $Q$: "$n$ is divisible by 3". (a) If $n$ is divisible by 6 then $n$ is divisible by 3. (b) $n$ is divisible by 6 only if it is divisible by 3. (c) Divisibility by 6 is sufficient for divisibility by 3. (d) Divisibility by 3 is necessary for divisibility by 6.
+> - Converse: if $n$ is divisible by 3 then by 6 (**false**: $n=3$). Contrapositive: if $n$ is not divisible by 3 then it is not divisible by 6 (true, and equivalent to the original).
 
 > [!key] Negating a conditional says exactly how it can fail
 > $\neg(P\Rightarrow Q)\sim P\wedge\neg Q$. Do not write "it is not true that…".
@@ -178,7 +189,8 @@ A **predicate** $P(x)$ becomes a statement once $x$ is given a value in its **do
 > To **disprove** a "for all" statement one counterexample suffices; to disprove an "exists" statement one must treat every $x$.
 
 > [!pitfall] Order of quantifiers matters
-> $A:\ \forall x\in\mathbb R\ \exists y\in\mathbb R\ (y>x)$ is **true** (take $y=x+1$). $B:\ \exists y\in\mathbb R\ \forall x\in\mathbb R\ (y>x)$ is **false** (take $x=y$). In $A$ the witness $y$ may depend on $x$; in $B$ it must work for all $x$ at once. Negations: $\neg A\sim\exists x\,\forall y\,(y\le x)$ (false); $\neg B\sim\forall y\,\exists x\,(x\ge y)$ (true).
+> - $A:\ \forall x\in\mathbb R\ \exists y\in\mathbb R\ (y>x)$ is **true** (take $y=x+1$). $B:\ \exists y\in\mathbb R\ \forall x\in\mathbb R\ (y>x)$ is **false** (take $x=y$).
+> - In $A$ the witness $y$ may depend on $x$; in $B$ it must work for all $x$ at once. Negations: $\neg A\sim\exists x\,\forall y\,(y\le x)$ (false); $\neg B\sim\forall y\,\exists x\,(x\ge y)$ (true).
 
 > [!example] Assignment 2 Q3: translations
 > (a) $\forall x\in\mathbb Z\ \exists y\in\mathbb Z\ (x+y=0)$. (b) $\exists q\in\mathbb Q\ (q^2=2)$ (false). (c) $\forall x\in\mathbb R\ (x^2\ne-1)$, i.e. $\neg\exists x\,(x^2=-1)$. (d) $\neg\forall x\in\mathbb R\,(x>x^2)\sim\exists x\in\mathbb R\,(x\le x^2)$; true, $x=0$.
@@ -205,7 +217,10 @@ A **predicate** $P(x)$ becomes a statement once $x$ is given a value in its **do
 An integer $p\ge2$ is **prime** if its only divisors are 1 and $p$. (a) "Whenever $p$ is prime, $2^p-1$ is prime" is **false**: $p=11$ gives $2^{11}-1=2047=23\cdot89$. (b) "There are infinitely many primes" is **true** (Euclid: if $p_1,\dots,p_k$ were all of them, $N=p_1\cdots p_k+1$ has a prime factor, since every integer $\ge2$ does. That factor cannot be any $p_i$, because dividing $N$ by $p_i$ leaves remainder 1. So it is a prime missing from the list, a contradiction). (c) "Every prime ends in 1, 3, 7 or 9" is **false** ($2$ and $5$); the correct statement is that every prime other than 2 and 5 ends in 1, 3, 7 or 9, since a number ending in an even digit or 5 is divisible by 2 or by 5.
 
 > [!note] Goldbach and twin primes
-> **Goldbach:** every even integer $>2$ is a sum of two primes. **Twin prime:** there are infinitely many primes $p$ with $p+2$ prime. Both are **open**. Numerically: every even $n$ from 4 to 20,000 is a sum of two primes, and there are 8169 twin-prime pairs below $10^6$ (checked); this is evidence, not proof. Known: Goldbach has been verified by computer far beyond $10^{18}$; Zhang (2013) proved bounded gaps between primes, now reduced to 246.
+> - **Goldbach:** every even integer $>2$ is a sum of two primes.
+> - **Twin prime:** there are infinitely many primes $p$ with $p+2$ prime. Both are **open**.
+> - Numerically: every even $n$ from 4 to 20,000 is a sum of two primes, and there are 8169 twin-prime pairs below $10^6$ (checked); this is evidence, not proof.
+> - Known: Goldbach has been verified by computer far beyond $10^{18}$; Zhang (2013) proved bounded gaps between primes, now reduced to 246.
 
 ## 8. Methods of proof
 <span class="scope-extra-book">extra · book</span> *AI notes Part I ch. 3; Sundstrom Ch. 3*

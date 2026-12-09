@@ -16,7 +16,9 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, src/book, status/draft
 > 🟢 **taught:** [[Selection_Class Lecture.pdf#page=1|EE10 slides 1, 8–15]]; Freeman & Herron Ch. 3 (mandatory)
 
 > [!definition] Definition
-> **Differential survival and reproduction of individuals due to differences in phenotype** (Zimmer & Emlen 2013). Darwin's postulates: variation, heritability, differential success, non-random success → the population changes. Acts on individuals and phenotypes; evolution is the change in populations and allele frequencies. Always behind, not progressive, works with what is available, yet mutation + recombination let new traits evolve.
+> - **Differential survival and reproduction of individuals due to differences in phenotype** (Zimmer & Emlen 2013).
+> - Darwin's postulates: variation, heritability, differential success, non-random success → the population changes.
+> - Acts on individuals and phenotypes; evolution is the change in populations and allele frequencies. Always behind, not progressive, works with what is available, yet mutation + recombination let new traits evolve.
 
 > [!intuition] In one picture
 > Some heritable variants survive and reproduce better than others, so the next generation is made more of them.

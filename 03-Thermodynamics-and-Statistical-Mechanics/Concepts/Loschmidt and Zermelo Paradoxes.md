@@ -13,7 +13,9 @@ tags: [subject/thermo, type/concept, src/book, src/own-notes, status/draft]
 > Huang §4.4–4.5 (pp. 85–92); Kardar §3.5; [[SM04 Kinetic Theory and the Boltzmann Equation]] §7; [[SM02 Phase Space Liouville and the Microcanonical Ensemble]] §2.1.
 
 > [!result] Key facts
-> **Loschmidt (1876):** reversing all velocities reverses the motion, so $H$ would increase. **Zermelo (1896):** by Poincaré recurrence the system returns near its initial state. **Resolution (Boltzmann):** the reversed and recurrent states are atypical (measure $\sim e^{-\Delta S/k_B}$), the recurrence time $\sim e^{N\cdot\text{const}}\tau$; molecular chaos for incoming pairs is the asymmetric, statistical input.
+> - **Loschmidt (1876):** reversing all velocities reverses the motion, so $H$ would increase.
+> - **Zermelo (1896):** by Poincaré recurrence the system returns near its initial state.
+> - **Resolution (Boltzmann):** the reversed and recurrent states are atypical (measure $\sim e^{-\Delta S/k_B}$), the recurrence time $\sim e^{N\cdot\text{const}}\tau$; molecular chaos for incoming pairs is the asymmetric, statistical input.
 
 > [!intuition] In one picture
 > If the laws are reversible and the system is bounded, how can $H$ decrease for ever? Answer: it does so for *typical* states, and the exceptions are exponentially rare.

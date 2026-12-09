@@ -17,7 +17,10 @@ tags: [subject/landscapes, type/chapter, extra/book, src/papers, src/ai-notes, s
 <span class="scope-extra-book">extra · paper (not examinable, read for understanding)</span>
 
 > [!summary] The paper in one paragraph
-> K. J. Njenga, K. J. Kioko and G. P. Wanjiru, **"Secondary Current and Classification of River Channels"**, *Applied Mathematics* 4 (2013) 70–78 ([[Secondary_Current_and_Classification_of_River_Chan.pdf]]). It is an **analytical** paper, a pencil-and-paper counterpart of the computer study in [[FR01 Braided Rivers in 3D (Olsen 2021)]]. Starting from the force-momentum (Navier–Stokes-type) equations in a curved channel, the authors do a **small-perturbation stability analysis** of a straight channel with a sinuous disturbance and ask how the **secondary current** (the spiral flow in a bend) feeds back on the channel. Their main claim: the **phase shift angle** between the secondary current and the displacement of the channel axis controls the planform; as that angle decreases the river passes **from straight, to meandering, to braided**, and meander **growth** dominates meander **migration** at small phase shift.
+> - K. J. Njenga, K. J. Kioko and G. P. Wanjiru, **"Secondary Current and Classification of River Channels"**, *Applied Mathematics* 4 (2013) 70–78 ([[Secondary_Current_and_Classification_of_River_Chan.pdf]]).
+> - It is an **analytical** paper, a pencil-and-paper counterpart of the computer study in [[FR01 Braided Rivers in 3D (Olsen 2021)]].
+> - Starting from the force-momentum (Navier–Stokes-type) equations in a curved channel, the authors do a **small-perturbation stability analysis** of a straight channel with a sinuous disturbance and ask how the **secondary current** (the spiral flow in a bend) feeds back on the channel.
+> - Their main claim: the **phase shift angle** between the secondary current and the displacement of the channel axis controls the planform; as that angle decreases the river passes **from straight, to meandering, to braided**, and meander **growth** dominates meander **migration** at small phase shift.
 
 > [!key] After this chapter you can
 > - define secondary currents and explain the transverse force balance that creates them (superelevation of the water surface),
@@ -26,12 +29,20 @@ tags: [subject/landscapes, type/chapter, extra/book, src/papers, src/ai-notes, s
 > - judge the claim critically: what the analysis assumes and what it leaves out.
 
 > [!intuition] The picture in words
-> Water in a bend feels a **centrifugal** push outward. The water *surface* tilts up toward the outer bank until the pressure difference balances the push on the average flow (superelevation). Near the bed, however, the water moves more slowly (friction), so the centrifugal push is weaker there while the pressure gradient (set by the surface tilt) is the same: **near the bed the water flows inward, at the surface outward**, a spiral superimposed on the downstream flow. The spiral carries bed sediment toward the **inner bank** (bar building) while the surface flow presses on the **outer bank** (erosion): the bend grows. The paper asks: *does the spiral help the bend grow, or move it, or stabilise it?*
+> - Water in a bend feels a **centrifugal** push outward. The water *surface* tilts up toward the outer bank until the pressure difference balances the push on the average flow (superelevation).
+> - Near the bed, however, the water moves more slowly (friction), so the centrifugal push is weaker there while the pressure gradient (set by the surface tilt) is the same: **near the bed the water flows inward, at the surface outward**, a spiral superimposed on the downstream flow.
+> - The spiral carries bed sediment toward the **inner bank** (bar building) while the surface flow presses on the **outer bank** (erosion): the bend grows.
+> - The paper asks: *does the spiral help the bend grow, or move it, or stabilise it?*
 
 ## 1. The physics the paper starts from
 > [!derivation] Derivation · Transverse force balance and the superelevation (my worked example of the paper's assumption)
 > The abstract states the assumption: *the transverse force from the bed is negligible, so the pressure force from the transverse surface inclination is balanced by the centripetal force.* For a channel bend of radius $r$ with depth-mean downstream velocity $u$ and transverse surface slope $S_r$ this is $gS_r=u^2/r$, so across a channel of width $B$ the water level on the outside is higher by
-> $$\Delta h=S_rB=\frac{u^2B}{gr}.$$
+> $$
+> \begin{aligned}
+> \Delta h&=S_rB\\
+> &=\frac{u^2B}{gr}.
+> \end{aligned}
+> $$
 > For the Gomati bend of [[FR03 Flow at a River Bend with CCHE2D (Das and Biswal 2023)]] ($B=42.7$ m, $r=60.2$ m) and $u=0.56$ m/s: $\Delta h=2.3$ cm; for $u=0.77$ m/s: $4.3$ cm (`scripts/fr_numbers.py`). *A few centimetres of tilt is all it takes to drive the helical flow.* The paper's two momentum equations (their Eqs. 1–2, for the downstream and transverse directions in cylindrical coordinates) contain exactly these terms plus the shear stresses; after dropping time derivatives (steady flow) and the small vertical velocity, only the **transverse** component $v$ of the secondary current matters.
 
 ## 2. What a small-perturbation stability analysis does
@@ -52,7 +63,9 @@ tags: [subject/landscapes, type/chapter, extra/book, src/papers, src/ai-notes, s
 > - **Triggers:** anything that generates secondary currents (a change in slope, a change in width, ripples) can destabilise a channel.
 
 > [!intuition] The empirical background the paper cites
-> Before the analysis the paper reviews older, *empirical* classifications: slope–discharge diagrams (Leopold and Wolman), the finding that **larger width-to-depth ratios** characterise braided rivers, a lower limit of **sinuosity $\approx1.5$** for meandering rivers, and rules built from the depth–width ratio $H/B$, the slope $S$ and the Froude number $F$ (the Simons-type diagram, their Fig. 1) that separate braided, meandering, transitional and straight channels. Their contribution is to give such classifications a **mechanistic** basis through the secondary-current phase shift. The same slope–discharge diagram is discussed in the AI notes (the chapter on quantifying braided patterns).
+> - Before the analysis the paper reviews older, *empirical* classifications: slope–discharge diagrams (Leopold and Wolman), the finding that **larger width-to-depth ratios** characterise braided rivers, a lower limit of **sinuosity $\approx1.5$** for meandering rivers, and rules built from the depth–width ratio $H/B$, the slope $S$ and the Froude number $F$ (the Simons-type diagram, their Fig. 1) that separate braided, meandering, transitional and straight channels.
+> - Their contribution is to give such classifications a **mechanistic** basis through the secondary-current phase shift.
+> - The same slope–discharge diagram is discussed in the AI notes (the chapter on quantifying braided patterns).
 
 ## 4. Reading it critically
 > [!pitfall] Limits of the analysis

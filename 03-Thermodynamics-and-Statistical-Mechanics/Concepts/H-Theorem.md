@@ -13,7 +13,8 @@ tags: [subject/thermo, type/concept, src/book, src/own-notes, status/draft]
 > Kardar §3.5 (pp. 71–75); Huang §4.1 (p. 73); [[SM04 Kinetic Theory and the Boltzmann Equation]] §6.
 
 > [!theorem] Theorem · H-Theorem
-> $H=\int f\ln f\,\mathrm d^3q\,\mathrm d^3p$, $\dot H=-\tfrac14\int w\,(f_1'f_2'-f_1f_2)\ln\frac{f_1'f_2'}{f_1f_2}\le0$ (since $(x-y)\ln(x/y)\ge0$). $\dot H=0\iff\ln f$ collision invariant $\iff$ Maxwell–Boltzmann. $S_B=-k_B\int f(\ln h^3f-1)$ increases; at equilibrium it is the **Sackur–Tetrode** entropy $Nk_B[-\ln n\lambda^3+\tfrac52]$.
+> - $H=\int f\ln f\,\mathrm d^3q\,\mathrm d^3p$, $\dot H=-\tfrac14\int w\,(f_1'f_2'-f_1f_2)\ln\frac{f_1'f_2'}{f_1f_2}\le0$ (since $(x-y)\ln(x/y)\ge0$).
+> - $\dot H=0\iff\ln f$ collision invariant $\iff$ Maxwell–Boltzmann. $S_B=-k_B\int f(\ln h^3f-1)$ increases; at equilibrium it is the **Sackur–Tetrode** entropy $Nk_B[-\ln n\lambda^3+\tfrac52]$.
 
 > [!intuition] In one picture
 > A functional of the one-particle distribution that never increases under collisions and stops changing only at the Maxwell distribution: the arrow of time of a dilute gas.

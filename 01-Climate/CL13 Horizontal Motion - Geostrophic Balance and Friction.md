@@ -18,7 +18,10 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/suha
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!note] Neena 2025 cross-reference (2026-11-13)
-> The 2025 course (Neena) covered this ground too: Neena 2025 **L14–L17** (forces controlling atmospheric motion) (`earth-and-climate/climate/lecture-notes-slides/ec2113_neena`, PDFs listed in [[Climate - Course Map]]). This chapter is built from **this year's** Argha/Suhas material, which stays primary here. In the earlier new-source comparison (PROGRESS, 2026-11-07) those lectures were judged to **repeat** this chapter's content; **no Neena-specific content has been added to this chapter** beyond this pointer, and it has **not been re-read line by line** for differences (L14-L17). Where a Neena lecture was found to add material, it is added and labelled in the chapter that needed it (for example CL10 §7).
+> - The 2025 course (Neena) covered this ground too: Neena 2025 **L14–L17** (forces controlling atmospheric motion) (`earth-and-climate/climate/lecture-notes-slides/ec2113_neena`, PDFs listed in [[Climate - Course Map]]).
+> - This chapter is built from **this year's** Argha/Suhas material, which stays primary here.
+> - In the earlier new-source comparison (PROGRESS, 2026-11-07) those lectures were judged to **repeat** this chapter's content; **no Neena-specific content has been added to this chapter** beyond this pointer, and it has **not been re-read line by line** for differences (L14-L17).
+> - Where a Neena lecture was found to add material, it is added and labelled in the chapter that needed it (for example CL10 §7).
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
 > 🟢 **In syllabus (taught)**
@@ -59,10 +62,15 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/suha
 <span class="scope-taught">taught</span> *Suhas pre-midsem notes p.12*
 
 > [!intuition] Only differences push
-> Stand at the bottom of a swimming pool. Water presses on you from every side with enormous force, yet you are not accelerated: the pushes cancel. If you stand in a river whose water is deeper upstream, the push on your upstream side is slightly bigger than on your downstream side and you feel a net shove. Air is the same: a uniform pressure of 1000 hPa moves nothing; it is the **spatial change** of pressure across a parcel that pushes it, from high toward low.
+> - Stand at the bottom of a swimming pool. Water presses on you from every side with enormous force, yet you are not accelerated: the pushes cancel.
+> - If you stand in a river whose water is deeper upstream, the push on your upstream side is slightly bigger than on your downstream side and you feel a net shove.
+> - Air is the same: a uniform pressure of 1000 hPa moves nothing; it is the **spatial change** of pressure across a parcel that pushes it, from high toward low.
 
 > [!derivation] Derivation · The pressure-gradient force
-> **1.** Take a box of air of size $\delta x\,\delta y\,\delta z$ centred at $(x_0,y_0,z_0)$ where the pressure is $p_0$. Expand $p$ to first order. On the face at $x_0+\delta x/2$ the pressure is $p_0+\tfrac12\frac{\partial p}{\partial x}\delta x$ and the force it exerts (area $\delta y\,\delta z$) points in $-x$; on the face at $x_0-\delta x/2$ the pressure is $p_0-\tfrac12\frac{\partial p}{\partial x}\delta x$ and the force points in $+x$:
+> **1.** Take a box of air of size $\delta x\,\delta y\,\delta z$ centred at $(x_0,y_0,z_0)$ where the pressure is $p_0$.
+>
+> - Expand $p$ to first order.
+> - On the face at $x_0+\delta x/2$ the pressure is $p_0+\tfrac12\frac{\partial p}{\partial x}\delta x$ and the force it exerts (area $\delta y\,\delta z$) points in $-x$; on the face at $x_0-\delta x/2$ the pressure is $p_0-\tfrac12\frac{\partial p}{\partial x}\delta x$ and the force points in $+x$:
 >
 > $$F_x=-\Big(p_0+\tfrac12\tfrac{\partial p}{\partial x}\delta x\Big)\delta y\,\delta z+\Big(p_0-\tfrac12\tfrac{\partial p}{\partial x}\delta x\Big)\delta y\,\delta z=-\frac{\partial p}{\partial x}\,\delta x\,\delta y\,\delta z .$$
 >
@@ -73,12 +81,16 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/suha
 > **3.** The force per unit mass points from high to low pressure, its magnitude is the pressure *gradient* divided by density, and the absolute value of $p$ does not appear ([[Pressure Gradient Force]]). Its vertical component, combined with gravity, gives hydrostatic balance ([[CL06 Hydrostatic Balance and Vertical Structure]]).
 
 > [!example] How big is it?
-> Surface weather charts are drawn with isobars every 4 hPa. If they are 300 km apart at mid-latitude, $|\nabla p|=400\ \mathrm{Pa}/3\times10^5\ \mathrm m=1.33\times10^{-3}$ Pa m⁻¹ and, with $\rho=1.2$ kg m⁻³, the force per unit mass is $1.1\times10^{-3}$ m s⁻², about $10^{-4}\,g$. It is a tiny force, but it acts on the air for days over thousands of kilometres.
+> - Surface weather charts are drawn with isobars every 4 hPa.
+> - If they are 300 km apart at mid-latitude, $|\nabla p|=400\ \mathrm{Pa}/3\times10^5\ \mathrm m=1.33\times10^{-3}$ Pa m⁻¹ and, with $\rho=1.2$ kg m⁻³, the force per unit mass is $1.1\times10^{-3}$ m s⁻², about $10^{-4}\,g$.
+> - It is a tiny force, but it acts on the air for days over thousands of kilometres.
 
 ### 1.2 Gravity and the other forces
 <span class="scope-taught">taught</span> *Suhas pre-midsem notes p.12*
 
-True gravity per unit mass is $\mathbf g^*=-\dfrac{GM}{r^2}\hat{\mathbf r}$ (Newton). On the rotating Earth it merges with the centrifugal term into the effective gravity $\mathbf g$ of [[Centrifugal Force and Effective Gravity]]. Friction $\mathbf F$ is a surface force that depends on the shear and is concentrated near the ground (§3). Coriolis is the apparent force of the rotating frame ([[Coriolis Force]]).
+- True gravity per unit mass is $\mathbf g^*=-\dfrac{GM}{r^2}\hat{\mathbf r}$ (Newton).
+- On the rotating Earth it merges with the centrifugal term into the effective gravity $\mathbf g$ of [[Centrifugal Force and Effective Gravity]].
+- Friction $\mathbf F$ is a surface force that depends on the shear and is concentrated near the ground (§3). Coriolis is the apparent force of the rotating frame ([[Coriolis Force]]).
 
 ### 1.3 The horizontal momentum equations
 <span class="scope-taught">taught</span> *22 Oct p9–12*
@@ -92,10 +104,16 @@ Its horizontal components are $-2\Omega v\sin\varphi$ and $+2\Omega u\sin\varphi
 $$\boxed{\frac{\mathrm Du}{\mathrm Dt}=-\frac1\rho\frac{\partial p}{\partial x}+fv+F_x,\qquad\frac{\mathrm Dv}{\mathrm Dt}=-\frac1\rho\frac{\partial p}{\partial y}-fu+F_y}\tag{CL13.2}$$
 
 > [!intuition] What $+fv$ and $-fu$ do
-> Ignore the pressure force and friction: $\dot u=fv$, $\dot v=-fu$. Then the velocity vector $(u,v)$ simply **rotates clockwise at angular rate $f$** (in the NH) without changing its length: a Coriolis-only parcel moves in an "inertial circle" of period $2\pi/f\approx17$ h at 45° (see [[Foucault Pendulum]] and chapter 12). So Coriolis is a steering wheel, not an engine: it can only turn the wind, never speed it up. Everything interesting in this chapter is what happens when the pressure force tries to accelerate the wind while the steering wheel keeps turning it.
+> - Ignore the pressure force and friction: $\dot u=fv$, $\dot v=-fu$.
+> - Then the velocity vector $(u,v)$ simply **rotates clockwise at angular rate $f$** (in the NH) without changing its length: a Coriolis-only parcel moves in an "inertial circle" of period $2\pi/f\approx17$ h at 45° (see [[Foucault Pendulum]] and chapter 12).
+> - So Coriolis is a steering wheel, not an engine: it can only turn the wind, never speed it up.
+> - Everything interesting in this chapter is what happens when the pressure force tries to accelerate the wind while the steering wheel keeps turning it.
 
 > [!example] Why is the vertical equation different?
-> In the vertical, the pressure-gradient force $-\rho^{-1}\partial p/\partial z\approx g$ almost exactly cancels gravity (hydrostatic balance). Large-scale vertical velocities are $w\sim1$ cm s⁻¹ varying over a day, so $\mathrm Dw/\mathrm Dt\sim10^{-2}/10^{5}=10^{-7}$ m s⁻², roughly $10^{-8}\,g$: negligible. The vertical component of Coriolis, $2\Omega u\cos\varphi\sim10^{-3}$ m s⁻², is also $10^{-4}\,g$ and is absorbed into the hydrostatic balance ([[Eotvos Effect]]). That is why only the horizontal equations (CL13.2) carry the dynamics.
+> - In the vertical, the pressure-gradient force $-\rho^{-1}\partial p/\partial z\approx g$ almost exactly cancels gravity (hydrostatic balance).
+> - Large-scale vertical velocities are $w\sim1$ cm s⁻¹ varying over a day, so $\mathrm Dw/\mathrm Dt\sim10^{-2}/10^{5}=10^{-7}$ m s⁻², roughly $10^{-8}\,g$: negligible.
+> - The vertical component of Coriolis, $2\Omega u\cos\varphi\sim10^{-3}$ m s⁻², is also $10^{-4}\,g$ and is absorbed into the hydrostatic balance ([[Eotvos Effect]]).
+> - That is why only the horizontal equations (CL13.2) carry the dynamics.
 
 ## 2. Scales of motion and the Rossby number
 <span class="scope-taught">taught</span> *Suhas pre-midsem notes p.14 (table of scales)* · <span class="scope-extra-book">extra · book</span> *M&P §7.1, p.110 (Rossby number)* · <span class="scope-extra-beyond">extra · beyond</span> *chart and numbers*
@@ -110,7 +128,11 @@ Which terms of (CL13.2) matter depends on the size of the motion. The pre-midsem
 > The "Rossby number" is named for Carl-Gustaf Rossby (1898–1957), founder of modern dynamical meteorology. The footnote adds that near the equator, where $f\to0$, the assumption of small $Ro$ breaks down.
 
 > [!intuition] Does the Earth have time to bend you?
-> $Ro=(L/U)^{-1}/f$ compares two clocks: how long the motion takes to do its own business ($L/U$) and how long the Earth takes to turn it ($1/f$, about 3 hours at 45°). Small $Ro$ means the motion is *slow* compared with the Earth's clock, so rotation has time to act. A baseball flight lasts a second: the Earth hardly turns it. A bathtub drains in a minute, far shorter than 3 hours, so the Earth's rotation does not set the direction of the drain vortex (only in careful experiments, with water left to settle for a day, does it show). A weather system takes about a day to cross its own width ($10^6$ m at 10 m s⁻¹): longer than 3 hours, so the Earth bends it fully. A hurricane's winds go round its 100 km core in under an hour, shorter than the Earth's clock, so the curvature (centrifugal) term beats Coriolis ($Ro\approx5$).
+> - $Ro=(L/U)^{-1}/f$ compares two clocks: how long the motion takes to do its own business ($L/U$) and how long the Earth takes to turn it ($1/f$, about 3 hours at 45°).
+> - Small $Ro$ means the motion is *slow* compared with the Earth's clock, so rotation has time to act. A baseball flight lasts a second: the Earth hardly turns it.
+> - A bathtub drains in a minute, far shorter than 3 hours, so the Earth's rotation does not set the direction of the drain vortex (only in careful experiments, with water left to settle for a day, does it show).
+> - A weather system takes about a day to cross its own width ($10^6$ m at 10 m s⁻¹): longer than 3 hours, so the Earth bends it fully.
+> - A hurricane's winds go round its 100 km core in under an hour, shorter than the Earth's clock, so the curvature (centrifugal) term beats Coriolis ($Ro\approx5$).
 
 ![[fig_cl13_rossby_scales.png|660]]
 *Figure CL13.1. Rossby number $U/fL$ against horizontal scale (45°, lines of constant $U$). See: synoptic and planetary scales sit well below the dashed $Ro=1$ line (rotation dominates), hurricanes and thunderstorms above it, tornadoes far above; the ocean gyre is deep in the rotating regime. Script `fig_cl13_rossby_scales.py`.*
@@ -133,7 +155,8 @@ Which terms of (CL13.2) matter depends on the size of the motion. The pre-midsem
 The slide's statement: **surface roughness and friction (wind drag) is strongest in the planetary boundary layer (PBL), which extends to about 1–2 km; above it the surface's influence declines** ([[22nd Oct.pdf#page=8|22 Oct, p8]]). The wind profile on the slide shows speed increasing with height from near zero at the ground to a steady value at the top of the layer.
 
 > [!intuition] A rug on a rough floor
-> Slide a thick rug across a rough floor. The bottom fibres cling to the floor, the ones above are dragged along less and less, and the top moves freely. Friction at the ground is passed upward by turbulence (swirling eddies mixing slow air up and fast air down). Above a kilometre or two the eddies fade and the air moves as if the ground did not exist: that is the **free atmosphere**.
+> - Slide a thick rug across a rough floor. The bottom fibres cling to the floor, the ones above are dragged along less and less, and the top moves freely.
+> - Friction at the ground is passed upward by turbulence (swirling eddies mixing slow air up and fast air down). Above a kilometre or two the eddies fade and the air moves as if the ground did not exist: that is the **free atmosphere**.
 
 ### 3.2 Free atmosphere versus near surface: the equations
 <span class="scope-taught">taught</span> *22 Oct p13–15*
@@ -158,7 +181,10 @@ $$\frac{\mathrm Du}{\mathrm Dt}=-\frac1\rho\frac{\partial p}{\partial x}+fv+F_x,
 *Figure CL13.2. Left: free atmosphere, two forces cancel and the wind runs along the isobars (Buys-Ballot: low on the left). Right: in the boundary layer friction opposes the wind; the three forces close a triangle (checked numerically in `fig_cl13_force_triangles.py`), the wind is turned about 30° toward low pressure and is 87 % of the geostrophic speed. See: the three arrows form a closed triangle.*
 
 > [!example] Worked example: turning angle and speed
-> Take the 4 hPa per 300 km case at 45° N: $P=1.11\times10^{-3}$ m s⁻², $f=1.03\times10^{-4}$ s⁻¹, so $V_g=P/f=10.8$ m s⁻¹. Choose $\psi=30^\circ$ (typical of land). Then $\kappa=f\tan\psi=5.95\times10^{-5}$ s⁻¹ (a drag time $1/\kappa=4.7$ h); $V_s=V_g\cos30^\circ=9.3$ m s⁻¹, of which $V_s\sin\psi=4.7$ m s⁻¹ blows **across** the isobars toward low pressure, and the frictional force is $\kappa V_s=5.6\times10^{-4}$ m s⁻², half of the pressure force. Over the sea, where roughness is less, $\psi\approx10$–$15^\circ$ and the wind is 96–98 % of $V_g$.
+> - Take the 4 hPa per 300 km case at 45° N: $P=1.11\times10^{-3}$ m s⁻², $f=1.03\times10^{-4}$ s⁻¹, so $V_g=P/f=10.8$ m s⁻¹.
+> - Choose $\psi=30^\circ$ (typical of land).
+> - Then $\kappa=f\tan\psi=5.95\times10^{-5}$ s⁻¹ (a drag time $1/\kappa=4.7$ h); $V_s=V_g\cos30^\circ=9.3$ m s⁻¹, of which $V_s\sin\psi=4.7$ m s⁻¹ blows **across** the isobars toward low pressure, and the frictional force is $\kappa V_s=5.6\times10^{-4}$ m s⁻², half of the pressure force.
+> - Over the sea, where roughness is less, $\psi\approx10$–$15^\circ$ and the wind is 96–98 % of $V_g$.
 
 ## 4. Geostrophic balance
 <span class="scope-taught">taught</span> *22 Oct p16–18 (CliSci p19–21)* · <span class="scope-extra-book">extra · book</span> *M&P §7.1, pp.110–115*
@@ -176,7 +202,11 @@ These are exactly the two equations on the slide. In vector form $\mathbf u_g=\d
 - $|\mathbf u_g|=\dfrac{|\nabla p|}{\rho|f|}$: the closer the isobars, the faster the wind.
 
 > [!intuition] Why the wind does not just run downhill
-> Picture the pressure field as a landscape and the air as a ball. Left alone, the ball would roll downhill (from high to low). But the instant it moves, Coriolis starts to turn it to the right. It keeps turning until the Coriolis force points exactly back against the pressure push; at that point the ball moves at right angles to the slope, i.e. along the **contour lines**, like a hiker who never wants to lose or gain height. The slope force is cancelled by the "steering" force, and what remains is motion along the contours at a speed that makes the two equal. A steep hillside (closely spaced isobars) needs a faster ball to cancel it.
+> - Picture the pressure field as a landscape and the air as a ball. Left alone, the ball would roll downhill (from high to low).
+> - But the instant it moves, Coriolis starts to turn it to the right.
+> - It keeps turning until the Coriolis force points exactly back against the pressure push; at that point the ball moves at right angles to the slope, i.e. along the **contour lines**, like a hiker who never wants to lose or gain height.
+> - The slope force is cancelled by the "steering" force, and what remains is motion along the contours at a speed that makes the two equal.
+> - A steep hillside (closely spaced isobars) needs a faster ball to cancel it.
 
 > [!pitfall] Three traps
 > 1. Geostrophic is **not** the same as "the wind blows from high to low". It blows *along* isobars; only friction gives a component toward low pressure (§3).
@@ -187,7 +217,10 @@ These are exactly the two equations on the slide. In vector form $\mathbf u_g=\d
 <span class="scope-extra-book">extra · book</span> *M&P pp.111–112*
 
 > [!extra-book]+ 🟡 Extra (book): reading a map
-> Marshall & Plumb note that the force balance requires $\mathbf u_g$ to be normal to the pressure gradient, giving **Buys-Ballot's law** (the 19th-century Dutch meteorologist): *in the Northern Hemisphere, if you stand with your back to the wind, low pressure is on your left* (left→right in the SH). The flow is clockwise around a high and anticlockwise around a low in the NH ([[Geostrophic_motion_Marshall_and_Plumb.pdf#page=2|M&P Fig. 7.1, p.111]]). Because the geostrophic flow does not cross isobars, the isobars act like the **banks of a river**: where they are close together the flow is fast, where they are far apart it is slow (p.112, Fig. 7.2). This is why meteorologists are traditionally preoccupied with pressure maps: *the pressure field determines the winds*.
+> - Marshall & Plumb note that the force balance requires $\mathbf u_g$ to be normal to the pressure gradient, giving **Buys-Ballot's law** (the 19th-century Dutch meteorologist): *in the Northern Hemisphere, if you stand with your back to the wind, low pressure is on your left* (left→right in the SH).
+> - The flow is clockwise around a high and anticlockwise around a low in the NH ([[Geostrophic_motion_Marshall_and_Plumb.pdf#page=2|M&P Fig. 7.1, p.111]]).
+> - Because the geostrophic flow does not cross isobars, the isobars act like the **banks of a river**: where they are close together the flow is fast, where they are far apart it is slow (p.112, Fig. 7.2).
+> - This is why meteorologists are traditionally preoccupied with pressure maps: *the pressure field determines the winds*.
 
 ### 4.3 Numbers and the synoptic chart
 <span class="scope-taught">taught</span> *22 Oct p18 (the 500 mb chart 12Z 8 Nov 1999)* · <span class="scope-extra-book">extra · book</span> *M&P pp.114–115 (24 m/s example, Rossby-number map)*
@@ -234,7 +267,10 @@ The slides show a **500 mb chart** (contours of height every 60 m, isotherms in 
 ### 5.1 Drawing the geostrophic flow
 <span class="scope-taught">taught</span> *22 Oct p19–22*
 
-The slides pose it as a drawing exercise. A **low** ("L") with isobars 995, 1000, 1005 hPa increasing outward ([[22nd Oct.pdf#page=19|p19]]) is annotated with dashed arrows at the four compass points ([[22nd Oct.pdf#page=20|p20]]): at the top the arrow points **west** (left), on the right **north** (up), at the bottom **east**, on the left **south**. That is **anticlockwise** flow around a low. A **high** ("H", isobars 1010, 1005, 1000 hPa decreasing outward, [[22nd Oct.pdf#page=22|p22]]) has arrows east at the top, south on the right, west at the bottom, north on the left: **clockwise**.
+- The slides pose it as a drawing exercise.
+- A **low** ("L") with isobars 995, 1000, 1005 hPa increasing outward ([[22nd Oct.pdf#page=19|p19]]) is annotated with dashed arrows at the four compass points ([[22nd Oct.pdf#page=20|p20]]): at the top the arrow points **west** (left), on the right **north** (up), at the bottom **east**, on the left **south**.
+- That is **anticlockwise** flow around a low.
+- A **high** ("H", isobars 1010, 1005, 1000 hPa decreasing outward, [[22nd Oct.pdf#page=22|p22]]) has arrows east at the top, south on the right, west at the bottom, north on the left: **clockwise**.
 
 You can derive both with (CL13.4) or with Buys-Ballot: at the east side of a low, pressure rises to the east, so $\partial_xp>0$ and $v_g=\frac1{\rho f}\partial_xp>0$: the wind blows north; on the west side it blows south; and so on round the circle.
 
@@ -249,18 +285,27 @@ You can derive both with (CL13.4) or with Buys-Ballot: at the east side of a low
 "Cyclonic" means *in the same sense as the planet's own rotation* seen from above the pole of that hemisphere (M&P p.93 footnote), so the word is the same in both hemispheres even though the direction on the page is not.
 
 > [!intuition] Every low is a valley, every high a hill
-> Think of the pressure map as a relief map. Winds circle hills and valleys along the contours, with the valley (low) always on the left in the NH. So the NH anticlockwise spin round a low and clockwise round a high is not a separate rule but Buys-Ballot applied round a closed contour. In the SH the Coriolis turn flips, so the whole picture is mirror-reversed.
+> - Think of the pressure map as a relief map. Winds circle hills and valleys along the contours, with the valley (low) always on the left in the NH.
+> - So the NH anticlockwise spin round a low and clockwise round a high is not a separate rule but Buys-Ballot applied round a closed contour.
+> - In the SH the Coriolis turn flips, so the whole picture is mirror-reversed.
 
 ### 5.2 Surface and free atmosphere
 <span class="scope-taught">taught</span> *22 Oct p23 (CliSci p24)*
 
-The slide shows eight panels ([[22nd Oct.pdf#page=23|22 Oct, p23]]): for **cyclonic flow around a low** and **anticyclonic flow around a high**, each at the **surface** and in the **free atmosphere**, for the NH (a, b) and the SH (c, d). In the free atmosphere the wind circles the centre (geostrophic). At the surface the arrows **spiral**: **inward** toward a low and **outward** from a high, in the same sense of rotation. This is exactly the effect of friction (§3.3): the wind is turned across the isobars toward low pressure, so near a low it has an inward component and near a high an outward component: air flows *out of* highs and *into* lows, down the pressure gradient, as one would naively expect.
+- The slide shows eight panels ([[22nd Oct.pdf#page=23|22 Oct, p23]]): for **cyclonic flow around a low** and **anticyclonic flow around a high**, each at the **surface** and in the **free atmosphere**, for the NH (a, b) and the SH (c, d).
+- In the free atmosphere the wind circles the centre (geostrophic). At the surface the arrows **spiral**: **inward** toward a low and **outward** from a high, in the same sense of rotation.
+- This is exactly the effect of friction (§3.3): the wind is turned across the isobars toward low pressure, so near a low it has an inward component and near a high an outward component: air flows *out of* highs and *into* lows, down the pressure gradient, as one would naively expect.
 
 > [!extra-beyond]+ 🔵 Extra (beyond): friction, convergence and rising air
-> Take the worked example of §3.3 for the *cross-isobar speed*, $4.7$ m s⁻¹, as an inflow into a low of radius $r=500$ km, and suppose the inflow speed grows linearly with $r$ inside the low, $u_r\propto r$. The horizontal divergence is $\nabla\!\cdot\!\mathbf v=\frac1r\partial_r(ru_r)=2u_r/r=-1.9\times10^{-5}$ s⁻¹. Mass continuity over a boundary layer of depth $h=1$ km (air cannot pile up) forces a vertical velocity at its top $w=-h\,\nabla\!\cdot\!\mathbf v\approx1.9\times10^{-2}$ m s⁻¹ $=1.9$ cm s⁻¹ $\approx1.6$ km per day. So **friction makes a surface low a region of rising air**, with cloud and rain; the same argument with the sign reversed makes a high a region of subsiding, clear, dry air. This is why highs bring settled weather and lows bring storms.
+> - Take the worked example of §3.3 for the *cross-isobar speed*, $4.7$ m s⁻¹, as an inflow into a low of radius $r=500$ km, and suppose the inflow speed grows linearly with $r$ inside the low, $u_r\propto r$.
+> - The horizontal divergence is $\nabla\!\cdot\!\mathbf v=\frac1r\partial_r(ru_r)=2u_r/r=-1.9\times10^{-5}$ s⁻¹.
+> - Mass continuity over a boundary layer of depth $h=1$ km (air cannot pile up) forces a vertical velocity at its top $w=-h\,\nabla\!\cdot\!\mathbf v\approx1.9\times10^{-2}$ m s⁻¹ $=1.9$ cm s⁻¹ $\approx1.6$ km per day.
+> - So **friction makes a surface low a region of rising air**, with cloud and rain; the same argument with the sign reversed makes a high a region of subsiding, clear, dry air.
+> - This is why highs bring settled weather and lows bring storms.
 
 > [!pitfall] Which direction is "cyclonic" in the south?
-> Cyclonic means *with the Earth's rotation*: anticlockwise in the NH, **clockwise** in the SH. A SH low rotates clockwise, which looks "wrong" if you remember only the NH rule. Slide 24 shows both hemispheres' satellite pictures for this reason.
+> - Cyclonic means *with the Earth's rotation*: anticlockwise in the NH, **clockwise** in the SH. A SH low rotates clockwise, which looks "wrong" if you remember only the NH rule.
+> - Slide 24 shows both hemispheres' satellite pictures for this reason.
 
 ## 6. Cyclones: when curvature matters
 <span class="scope-taught">taught</span> *22 Oct p24 (satellite images of a NH and a SH cyclone)* · <span class="scope-extra-book">extra · book</span> *Wallace & Hobbs §7.2.6* · <span class="scope-extra-beyond">extra · beyond</span> *numbers*
@@ -277,7 +322,9 @@ For a system with strongly curved flow, the Rossby number is not small and the p
 > With $R=500$ km, $P=1.11\times10^{-3}$ m s⁻² (the 4 hPa/300 km case) and $f=1.03\times10^{-4}$: $V_g=10.8$, $V_{\rm low}=9.2$ m s⁻¹ (**sub**-geostrophic), $V_{\rm high}=15.3$ m s⁻¹ (**super**-geostrophic). For a high the square root must be real, so $P\le f^2R/4=1.33\times10^{-3}$ m s⁻² ($\approx1.6$ hPa per 100 km): **the pressure gradient near the centre of a high cannot exceed this limit**, which is why high-pressure centres have flat, widely spaced isobars while lows can have very sharp ones.
 
 > [!extra-beyond]- 🔵 Extra (beyond): the cyclostrophic limit (tornado, dust devil)
-> When $V^2/R\gg fV$ (large $Ro$), Coriolis drops out: $V^2/R=P$, so $V=\sqrt{RP}$ in either sense of rotation. For a hurricane with $V=50$ m s⁻¹ at $R=50$ km and $f=5\times10^{-5}$ s⁻¹ (20° N): $V^2/R=5\times10^{-2}$ m s⁻² against $fV=2.5\times10^{-3}$: Coriolis is only 5 % of the balance, so the eyewall flow is nearly **cyclostrophic**, and the required pressure gradient is $\rho(V^2/R+fV)=63$ Pa km⁻¹ ≈ 0.63 hPa km⁻¹, i.e. over 50 km a pressure drop of about 31 hPa. Rotation matters only to *initiate* the vortex (Coriolis gives the sense of rotation) and in the far field.
+> - When $V^2/R\gg fV$ (large $Ro$), Coriolis drops out: $V^2/R=P$, so $V=\sqrt{RP}$ in either sense of rotation.
+> - For a hurricane with $V=50$ m s⁻¹ at $R=50$ km and $f=5\times10^{-5}$ s⁻¹ (20° N): $V^2/R=5\times10^{-2}$ m s⁻² against $fV=2.5\times10^{-3}$: Coriolis is only 5 % of the balance, so the eyewall flow is nearly **cyclostrophic**, and the required pressure gradient is $\rho(V^2/R+fV)=63$ Pa km⁻¹ ≈ 0.63 hPa km⁻¹, i.e. over 50 km a pressure drop of about 31 hPa.
+> - Rotation matters only to *initiate* the vortex (Coriolis gives the sense of rotation) and in the far field.
 
 ## 7. The Ekman layer
 <span class="scope-extra-beyond">extra · beyond</span> *simplest closed solution of the boundary-layer momentum equation (not in the course)*
@@ -287,7 +334,8 @@ For a system with strongly curved flow, the Rossby number is not small and the p
 > $$f\,v+K\,u''=0,\qquad -f(u-u_g)+K\,v''=0 .$$
 > With no-slip at the ground ($u=v=0$ at $z=0$) and $u\to u_g$, $v\to0$ aloft the solution is
 > $$u=u_g\big[1-e^{-z/D}\cos(z/D)\big],\qquad v=u_g\,e^{-z/D}\sin(z/D),\qquad D=\sqrt{2K/f}.$$
-> The wind turns **cyclonically (toward low pressure) as it nears the ground**: at $z=0^+$ it is $45^\circ$ to the left of the geostrophic wind, and the tip of the wind vector traces the **Ekman spiral**. The layer is $\sim\pi D$ deep (where the wind first points along the geostrophic wind again). With $K=5$ m² s⁻¹ and $f=1.03\times10^{-4}$: $D=311$ m, depth $\pi D\approx980$ m, matching the "1–2 km" of the slide.
+> - The wind turns **cyclonically (toward low pressure) as it nears the ground**: at $z=0^+$ it is $45^\circ$ to the left of the geostrophic wind, and the tip of the wind vector traces the **Ekman spiral**.
+> - The layer is $\sim\pi D$ deep (where the wind first points along the geostrophic wind again). With $K=5$ m² s⁻¹ and $f=1.03\times10^{-4}$: $D=311$ m, depth $\pi D\approx980$ m, matching the "1–2 km" of the slide.
 >
 > ![[fig_cl13_ekman_spiral.png|700]]
 > *Figure CL13.5. Left: hodograph of the Ekman spiral (tip of the wind vector with height). Right: speed and components with height; the speed overshoots 10 m s⁻¹ near $\pi D$ (10.4 m s⁻¹) before settling. See: the wind starts at 45° left of the geostrophic wind at the ground. Real boundary layers have angles of 10–30° because a thin surface layer carries the stress. Script `fig_cl13_ekman_spiral.py`; $K=5$ m² s⁻¹ is illustrative.*
@@ -295,7 +343,10 @@ For a system with strongly curved flow, the Rossby number is not small and the p
 > The same balance in the *ocean* (wind stress dragging the surface water) gives the wind-driven **Ekman drift**, to the right of the wind in the NH (W&H Fig. 7.11, confined to the top ~50 m); its divergence causes coastal upwelling.
 
 > [!intuition] Why the wind rotates with height
-> The wind at each level feels the friction from the layer below (a drag backwards) and from above (a forward tug). Coriolis keeps turning whatever is moving to the right. Near the ground drag is large and the wind direction is pulled all the way round to the left of the geostrophic wind; higher up the drag shrinks and the Coriolis turning wins, spinning the wind back clockwise with height until it matches the geostrophic flow. The spiral is what you get when a "turn right" force fights a "slow down" force through a stack of layers.
+> - The wind at each level feels the friction from the layer below (a drag backwards) and from above (a forward tug).
+> - Coriolis keeps turning whatever is moving to the right.
+> - Near the ground drag is large and the wind direction is pulled all the way round to the left of the geostrophic wind; higher up the drag shrinks and the Coriolis turning wins, spinning the wind back clockwise with height until it matches the geostrophic flow.
+> - The spiral is what you get when a "turn right" force fights a "slow down" force through a stack of layers.
 
 ## 8. Where this leads
 <span class="scope-taught">taught</span> *synthesis*

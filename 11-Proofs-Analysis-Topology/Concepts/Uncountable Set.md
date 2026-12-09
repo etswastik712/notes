@@ -16,12 +16,14 @@ tags: [subject/analysis, type/concept, taught, src/lecture-notes, status/draft, 
 > 🟢 **taught:** [[Countable-Uncountable-sets.pdf#page=4|Lectures 19–20]], [[Assignment-8.pdf#page=1|Assignment 8]].
 
 > [!definition] Definition
-> Infinite and not countable. $(0,1)$, $(a,b)$, $[0,1]$, $\mathbb R$, $\mathbb R\setminus\mathbb Q$, $\{0,1\}^{\mathbb N}$, $\mathcal P(\mathbb N)$ are uncountable. A set containing an uncountable subset is uncountable.
+> - Infinite and not countable. $(0,1)$, $(a,b)$, $[0,1]$, $\mathbb R$, $\mathbb R\setminus\mathbb Q$, $\{0,1\}^{\mathbb N}$, $\mathcal P(\mathbb N)$ are uncountable.
+> - A set containing an uncountable subset is uncountable.
 
 > [!intuition] In one picture
 > Too many to list: any list misses something.
 
-$\mathbb R\setminus\mathbb Q$ is uncountable: otherwise $\mathbb R=\mathbb Q\cup(\mathbb R\setminus\mathbb Q)$ would be countable. Since the algebraic numbers are countable, **most reals are transcendental**. A continuous random variable takes values in an uncountable set, so $P[X=x]=0$ for each $x$ ([[Continuous Random Variable]]).
+- $\mathbb R\setminus\mathbb Q$ is uncountable: otherwise $\mathbb R=\mathbb Q\cup(\mathbb R\setminus\mathbb Q)$ would be countable.
+- Since the algebraic numbers are countable, **most reals are transcendental**. A continuous random variable takes values in an uncountable set, so $P[X=x]=0$ for each $x$ ([[Continuous Random Variable]]).
 
 Used in: [[PA04 Functions and Cardinality]]. Related: [[Cantor's Diagonal Argument]] · [[Cantor's Theorem]] · [[Countable Set]].
 

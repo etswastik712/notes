@@ -22,7 +22,16 @@ tags: [subject/probability, type/concept, taught, extra/beyond, src/lecture-note
 > Take the bell curve and fold the left half over onto the right: the density on $y\ge0$ doubles.
 
 ## Derivation (lecture p.1)
-$P[X\le c]=P[-c\le Z\le c]=F(c)-F(-c)$ for $c\ge0$; differentiate: $f_X(c)=f(c)+f(-c)=2f(c)$. $E[X]=\frac2{\sqrt{2\pi}}\int_0^\infty xe^{-x^2/2}\mathrm dx=\frac2{\sqrt{2\pi}}\int_0^\infty e^{-t}\mathrm dt$ with $t=x^2/2$. $E[X^2]=E[Z^2]=1$.
+- $P[X\le c]=P[-c\le Z\le c]=F(c)-F(-c)$ for $c\ge0$; differentiate:
+
+  $$
+  \begin{aligned}
+  f_X(c)&=f(c)+f(-c)\\
+  &=2f(c)
+  \end{aligned}.
+  $$
+- $E[X]=\frac2{\sqrt{2\pi}}\int_0^\infty xe^{-x^2/2}\mathrm dx=\frac2{\sqrt{2\pi}}\int_0^\infty e^{-t}\mathrm dt$ with $t=x^2/2$.
+- $E[X^2]=E[Z^2]=1$.
 
 ## MGF (Homework 3 Q6)
 Two integrals: $\int_0^\infty e^{ty}f_X(y)\mathrm dy$ and, by LOTUS, $\int_{-\infty}^\infty e^{t|z|}\varphi(z)\mathrm dz$ (equal, even integrand). Complete the square: $2e^{t^2/2}\Phi(t)$; at $t=0.7$: $1.936967$ by both integrals and by the formula.

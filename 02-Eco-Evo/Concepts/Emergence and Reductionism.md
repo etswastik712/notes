@@ -20,7 +20,8 @@ tags: [subject/eco-evo, type/concept, taught, extra/book, src/slides, src/book, 
 > **Reductionism** (three meanings): **constitutive**, organisms are made of the same matter and obey the same physical laws (accepted by all biologists); **explanatory**, understand a whole by dissecting it into parts (useful but limited); **theory**, biology's laws are special cases of physics (Mayr: never achieved).
 
 > [!intuition] A traffic jam has no cause in any single car
-> Every car obeys the same simple rules, yet a jam travels *backwards* along the road at a speed no car has. You cannot find it by dissecting one car; you can only see it when many interacting cars are studied together. That is an emergent property: a feature of the whole that is not present in, and not deducible by looking at, the parts taken separately.
+> - Every car obeys the same simple rules, yet a jam travels *backwards* along the road at a speed no car has. You cannot find it by dissecting one car; you can only see it when many interacting cars are studied together.
+> - That is an emergent property: a feature of the whole that is not present in, and not deducible by looking at, the parts taken separately.
 
 - *Why explanatory reduction fails:* components behave differently inside the ensemble than in isolation, and processes at a higher level are often largely independent of the details below. A knee joint works the same if the cartilage is replaced by plastic.
 - Emergence is **not** vitalism: modern emergentists accept constitutive reduction without reservation. It is also not inherently biological: Huxley's "aquosity" of water cannot be deduced from hydrogen and oxygen alone.

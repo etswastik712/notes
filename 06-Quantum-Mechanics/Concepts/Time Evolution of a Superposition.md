@@ -24,7 +24,13 @@ tags: [subject/qm, type/concept, taught, src/lecture-notes, status/draft]
 ## Examples
 > [!example] Box, $\tfrac1{\sqrt2}(\psi_1+\psi_2)$
 > $|\Psi|^2=\tfrac12(\psi_1^2+\psi_2^2)+\psi_1\psi_2\cos(3E_1t/\hbar)$; $\langle x\rangle=\frac a2-\frac{16a}{9\pi^2}\cos(3E_1t/\hbar)$ (amplitude $0.180a$). Left-heavy at $t=0$, symmetric at $\pi\hbar/2E_1$, right-heavy at $\pi\hbar/E_1$, back at $2\pi\hbar/E_1$.
-> **Ring, $E_0=0$:** $\tfrac1{\sqrt2}(\psi_0+\psi_1)$ gives $|\Psi|^2=\tfrac1L[1+\cos(kx-\omega t)]$, a pattern moving at $\hbar k/2m$. **Oscillator:** $\tfrac1{\sqrt2}(\psi_0+\psi_1)$: $\langle x\rangle=\sqrt{\hbar/2m\omega}\cos\omega t$.
+> **Ring, $E_0=0$:** $\tfrac1{\sqrt2}(\psi_0+\psi_1)$ gives $|\Psi|^2=\tfrac1L[1+\cos(kx-\omega t)]$, a pattern moving at $\hbar k/2m$.
+>
+> **Oscillator:** $\tfrac1{\sqrt2}(\psi_0+\psi_1)$:
+>
+> $$
+> \langle x\rangle=\sqrt{\hbar/2m\omega}\cos\omega t.
+> $$
 
 > [!pitfall] Same energy: no motion
 > $\tfrac1{\sqrt2}(\psi_n+\psi_{-n})$ has one common phase, so it is stationary.

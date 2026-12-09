@@ -21,7 +21,8 @@ tags: [subject/diff-geometry, type/concept, taught, src/lecture-notes, src/book,
 > [!intuition] In one picture
 > Push one point around with the whole group (the orbit map) and record which group elements leave it fixed (the stabiliser).
 
-$O(n)$ = stabiliser of $I$ under congruence ($\dim n^2-n(n+1)/2$), $U(n)$ = stabiliser of $I$ under $AXA^*$ ($\dim n^2$), $SO(2)$ = stabiliser of $e_3$ in $SO(3)$ acting on $S^2$. Finite case: [[Orbit-Stabiliser Theorem]]. An orbit is immersed, not necessarily embedded: the irrational flow on $T^2$.
+- $O(n)$ = stabiliser of $I$ under congruence ($\dim n^2-n(n+1)/2$), $U(n)$ = stabiliser of $I$ under $AXA^*$ ($\dim n^2$), $SO(2)$ = stabiliser of $e_3$ in $SO(3)$ acting on $S^2$.
+- Finite case: [[Orbit-Stabiliser Theorem]]. An orbit is immersed, not necessarily embedded: the irrational flow on $T^2$.
 
 Used in: [[DM09 Group Actions and Semidirect Products]]. Related: [[Smooth Action]] · [[Equivariant Rank Theorem]] · [[Orthogonal Group]] · [[Unitary Group]] · [[Homogeneous Space]].
 

@@ -27,7 +27,9 @@ tags: [subject/climate, type/concept, taught, extra/book, extra/beyond, src/suha
 
 Day-night analogue: the **sea breeze**; the monsoon is the seasonal, continental-scale version with Coriolis and moisture added ([[Cross-Equatorial Flow]]).
 
-Derivation, figures and examples: [[CL15 Monsoons]]. Hydrostatics and scale height: [[CL06 Hydrostatic Balance and Vertical Structure]]; time scales: [[Relaxation Time]]; heat capacity: [[CL03 Radiation and Planetary Energy Balance]]. See [[Monsoon]], [[Hadley Cell]].
+- Derivation, figures and examples: [[CL15 Monsoons]].
+- Hydrostatics and scale height: [[CL06 Hydrostatic Balance and Vertical Structure]]; time scales: [[Relaxation Time]]; heat capacity: [[CL03 Radiation and Planetary Energy Balance]].
+- See [[Monsoon]], [[Hadley Cell]].
 
 ## Linked from
 ```dataview

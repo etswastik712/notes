@@ -23,7 +23,8 @@ tags: [subject/climate, type/concept, taught, extra/book, extra/beyond, src/suha
 > The **Coriolis parameter** $f=2\Omega\sin\varphi$ is twice the local vertical component of the Earth's rotation. The horizontal momentum equations carry $+fv$ and $-fu$ ([[Coriolis Force]]).
 
 > [!intuition] A turntable tilted with latitude
-> At the pole the Earth is a turntable lying flat and spins horizontal motion fully ($f=2\Omega$). At the equator it stands on edge: horizontal motion is not turned ($f=0$). In between only the share $\sin\varphi$ of the spin lies along local "up". The sign changes across the equator, which is why deflection is to the right in the NH and to the left in the SH.
+> - At the pole the Earth is a turntable lying flat and spins horizontal motion fully ($f=2\Omega$). At the equator it stands on edge: horizontal motion is not turned ($f=0$).
+> - In between only the share $\sin\varphi$ of the spin lies along local "up". The sign changes across the equator, which is why deflection is to the right in the NH and to the left in the SH.
 
 | latitude | $f$ (10⁻⁴ s⁻¹) | inertial period $2\pi/f$ |
 |---|---|---|

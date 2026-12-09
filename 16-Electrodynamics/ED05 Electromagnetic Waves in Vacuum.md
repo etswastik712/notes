@@ -70,7 +70,8 @@ Jackson (§7.1) runs the same argument with harmonic time dependence $e^{-i\omeg
 
 $$k=\omega\sqrt{\mu\epsilon},\qquad v=\frac\omega k=\frac1{\sqrt{\mu\epsilon}}=\frac cn,\quad n=\sqrt{\frac{\mu\epsilon}{\mu_0\epsilon_0}}\quad(7.4)\text{-}(7.5),$$
 
-with the **index of refraction** $n$ (usually a function of frequency; ED06). In vacuum $n=1$. He also notes (7.2) contains the divergence equations: they are not independent, being obtained by taking divergences, consistent with ED03 §4.2.
+- with the **index of refraction** $n$ (usually a function of frequency; ED06). In vacuum $n=1$.
+- He also notes (7.2) contains the divergence equations: they are not independent, being obtained by taking divergences, consistent with ED03 §4.2.
 
 > [!pitfall] Wave equation ≠ Maxwell
 > "Whereas every solution to Maxwell's equations (in empty space) must obey the wave equation, the converse is not true; Maxwell's equations impose extra constraints" (Griffiths §9.2.2). A solution of $\nabla^2\mathbf E=\mu_0\epsilon_0\ddot{\mathbf E}$ need not be divergence-free, and the $\mathbf B$ associated with a given $\mathbf E$ is fixed by Faraday's law, not free.
@@ -83,15 +84,28 @@ with the **index of refraction** $n$ (usually a function of frequency; ED06). In
 >
 > In a source-free region try electric and magnetic fields proportional to $e^{i(\mathbf k\cdot\mathbf r-\omega t)}$ with $\mathbf k\ne0$.
 >
-> **1.** Spatial derivatives contribute $i\mathbf k$ and time derivatives $-i\omega$. Gauss's laws give $\mathbf k\cdot\mathbf E=\mathbf k\cdot\mathbf B=0$.
+> **1.** Spatial derivatives contribute $i\mathbf k$ and time derivatives $-i\omega$.
 >
-> **2.** Faraday gives $\mathbf k\times\mathbf E=\omega\mathbf B$. Taking another cross product gives $-k^2\mathbf E$ by transversality. Ampère–Maxwell changes the right side to $-\omega^2\mathbf E/c^2$.
+> Gauss's laws give
+>
+> $$
+> \begin{aligned}
+> \mathbf k\cdot\mathbf E&=\mathbf k\cdot\mathbf B\\
+> &=0
+> \end{aligned}.
+> $$
+>
+> **2.** Faraday gives $\mathbf k\times\mathbf E=\omega\mathbf B$.
+>
+> - Taking another cross product gives $-k^2\mathbf E$ by transversality. Ampère–Maxwell changes the right side to $-\omega^2\mathbf E/c^2$.
 >
 > **3.** A nonzero wave requires $\omega^2=c^2k^2$. The magnitude relation then gives $B=E/c$ in SI units. Polarisation is the remaining freedom within the transverse plane.
 
 ## 2. Monochromatic plane waves
 ### 2.1 The fields
-Seek fields of definite frequency depending on one Cartesian direction (Griffiths (9.43)): $\tilde{\mathbf E}=\tilde{\mathbf E}_0e^{i(kz-\omega t)}$, $\tilde{\mathbf B}=\tilde{\mathbf B}_0e^{i(kz-\omega t)}$, $\omega=ck$, the physical fields being the real parts. They are called *plane* waves because the fields are uniform over every plane perpendicular to the direction of propagation. For a general direction, with the propagation vector $\mathbf k=k\hat{\mathbf k}$ (Griffiths (9.49)), write $\tilde{\mathbf E}=\tilde E_0e^{i(\mathbf k\cdot\mathbf r-\omega t)}\hat{\mathbf n}$ (Jackson (7.8): $\mathbf E=\boldsymbol{\mathcal E}e^{ik\mathbf n\cdot\mathbf x-i\omega t}$ with $\mathbf n$ a real unit vector).
+- Seek fields of definite frequency depending on one Cartesian direction (Griffiths (9.43)): $\tilde{\mathbf E}=\tilde{\mathbf E}_0e^{i(kz-\omega t)}$, $\tilde{\mathbf B}=\tilde{\mathbf B}_0e^{i(kz-\omega t)}$, $\omega=ck$, the physical fields being the real parts.
+- They are called *plane* waves because the fields are uniform over every plane perpendicular to the direction of propagation.
+- For a general direction, with the propagation vector $\mathbf k=k\hat{\mathbf k}$ (Griffiths (9.49)), write $\tilde{\mathbf E}=\tilde E_0e^{i(\mathbf k\cdot\mathbf r-\omega t)}\hat{\mathbf n}$ (Jackson (7.8): $\mathbf E=\boldsymbol{\mathcal E}e^{ik\mathbf n\cdot\mathbf x-i\omega t}$ with $\mathbf n$ a real unit vector).
 
 ### 2.2 What Maxwell's equations require
 Replace $\nabla\to i\mathbf k$ and $\partial_t\to-i\omega$:
@@ -108,7 +122,9 @@ The real fields (Griffiths (9.51)-(9.52)):
 
 $$\mathbf E=E_0\cos(\mathbf k\!\cdot\!\mathbf r-\omega t+\delta)\,\hat{\mathbf n},\qquad\mathbf B=\frac{E_0}{c}\cos(\mathbf k\!\cdot\!\mathbf r-\omega t+\delta)\,(\hat{\mathbf k}\times\hat{\mathbf n}),$$
 
-with $\hat{\mathbf n}\!\cdot\!\hat{\mathbf k}=0$. Jackson's triad: real orthonormal $(\boldsymbol\epsilon_1,\boldsymbol\epsilon_2,\mathbf n)$ with $\boldsymbol{\mathcal E}=\boldsymbol\epsilon_1E_0$ and $\boldsymbol{\mathcal B}=\boldsymbol\epsilon_2\sqrt{\mu\epsilon}E_0$ (7.12). In terms of the magnetic field $\mathbf H$, $\mathbf H=\mathbf n\times\mathbf E/Z$ with the impedance $Z=\sqrt{\mu/\epsilon}$ (7.11'); in vacuum
+- with $\hat{\mathbf n}\!\cdot\!\hat{\mathbf k}=0$.
+- Jackson's triad: real orthonormal $(\boldsymbol\epsilon_1,\boldsymbol\epsilon_2,\mathbf n)$ with $\boldsymbol{\mathcal E}=\boldsymbol\epsilon_1E_0$ and $\boldsymbol{\mathcal B}=\boldsymbol\epsilon_2\sqrt{\mu\epsilon}E_0$ (7.12).
+- In terms of the magnetic field $\mathbf H$, $\mathbf H=\mathbf n\times\mathbf E/Z$ with the impedance $Z=\sqrt{\mu/\epsilon}$ (7.11'); in vacuum
 
 $$Z_0=\sqrt{\mu_0/\epsilon_0}=376.7\ \Omega,$$
 
@@ -128,7 +144,9 @@ Maxwell's equations are linear, so sums of solutions are solutions: an arbitrary
 If the medium is nondispersive the general one-dimensional solution is $u(x,t)=f(x-vt)+g(x+vt)$ with arbitrary $f,g$ (Jackson (7.7)); if the medium is dispersive the basic solution (7.6) still holds but the wave "changes shape as it propagates" (ED06). In vacuum there is no dispersion, so any pulse travels rigidly.
 
 > [!example] Worked example 2: an arbitrary pulse (🔵)
-> Let $\mathbf E=f(z-ct)\hat{\mathbf x}$ and $\mathbf B=\tfrac1cf(z-ct)\hat{\mathbf y}$. Then $\nabla\!\cdot\!\mathbf E=\partial_xf=0$, $\nabla\!\cdot\!\mathbf B=0$; $\nabla\times\mathbf E=\partial_zE_x\hat{\mathbf y}=f'\hat{\mathbf y}$ and $-\partial_t\mathbf B=-\tfrac1c(-cf')\hat{\mathbf y}=f'\hat{\mathbf y}$ ✓; $\nabla\times\mathbf B=-\partial_zB_y\hat{\mathbf x}=-\tfrac1cf'\hat{\mathbf x}$ and $\mu_0\epsilon_0\partial_t\mathbf E=\tfrac1{c^2}(-cf')\hat{\mathbf x}=-\tfrac1cf'\hat{\mathbf x}$ ✓. Any shape $f$ works: a Gaussian pulse, a square pulse (idealised), a single half-cycle. Its energy density is $u=\epsilon_0f^2$ and its flux $S=cu$.
+> - Let $\mathbf E=f(z-ct)\hat{\mathbf x}$ and $\mathbf B=\tfrac1cf(z-ct)\hat{\mathbf y}$.
+> - Then $\nabla\!\cdot\!\mathbf E=\partial_xf=0$, $\nabla\!\cdot\!\mathbf B=0$; $\nabla\times\mathbf E=\partial_zE_x\hat{\mathbf y}=f'\hat{\mathbf y}$ and $-\partial_t\mathbf B=-\tfrac1c(-cf')\hat{\mathbf y}=f'\hat{\mathbf y}$ ✓; $\nabla\times\mathbf B=-\partial_zB_y\hat{\mathbf x}=-\tfrac1cf'\hat{\mathbf x}$ and $\mu_0\epsilon_0\partial_t\mathbf E=\tfrac1{c^2}(-cf')\hat{\mathbf x}=-\tfrac1cf'\hat{\mathbf x}$ ✓.
+> - Any shape $f$ works: a Gaussian pulse, a square pulse (idealised), a single half-cycle. Its energy density is $u=\epsilon_0f^2$ and its flux $S=cu$.
 
 ## 3. Energy, momentum, intensity
 ### 3.1 Energy and flux
@@ -142,7 +160,9 @@ At optical frequencies only averages matter; the average of $\cos^2$ over a cycl
 
 $$\langle u\rangle=\tfrac12\epsilon_0E_0^2,\quad\langle\mathbf S\rangle=\tfrac12c\epsilon_0E_0^2\hat{\mathbf z},\quad\langle\mathbf g\rangle=\frac1{2c}\epsilon_0E_0^2\hat{\mathbf z}\quad(9.60)\text{-}(9.62),$$
 
-and the **intensity** is $I\equiv\langle S\rangle=\tfrac12c\epsilon_0E_0^2$ (9.63). Jackson, in complex notation, writes the time-averaged flux as the real part of $\tfrac12\mathbf E\times\mathbf H^*$, getting $\bar S=\tfrac12\sqrt{\epsilon/\mu}\,|\mathcal E_0|^2\mathbf n$ (7.13) and $\bar u=\tfrac\epsilon2|\mathcal E_0|^2$ (7.14); "the ratio ... shows that the speed of energy flow is $v=1/\sqrt{\mu\epsilon}$, as expected" (his words). The two books agree for vacuum.
+- and the **intensity** is $I\equiv\langle S\rangle=\tfrac12c\epsilon_0E_0^2$ (9.63).
+- Jackson, in complex notation, writes the time-averaged flux as the real part of $\tfrac12\mathbf E\times\mathbf H^*$, getting $\bar S=\tfrac12\sqrt{\epsilon/\mu}\,|\mathcal E_0|^2\mathbf n$ (7.13) and $\bar u=\tfrac\epsilon2|\mathcal E_0|^2$ (7.14); "the ratio ... shows that the speed of energy flow is $v=1/\sqrt{\mu\epsilon}$, as expected" (his words).
+- The two books agree for vacuum.
 
 ### 3.2 Radiation pressure
 When light at normal incidence falls on a **perfect absorber** it delivers its momentum: in time $\Delta t$, $\Delta p=gAc\Delta t$, so the average pressure is
@@ -164,7 +184,9 @@ Griffiths' Table 9.1 labels the bands by frequency: x-rays near $10^{18}$ Hz, mi
 
 ## 4. Polarization
 ### 4.1 The definition
-Griffiths (§9.1.4) introduces polarization for transverse waves on a string: the displacement can lie along any direction in the plane perpendicular to the propagation, $\tilde f=\tilde Ae^{i(kz-\omega t)}\hat{\mathbf n}$, with the **polarization vector** $\hat{\mathbf n}$, $\hat{\mathbf n}\!\cdot\!\hat{\mathbf z}=0$, $\hat{\mathbf n}=\cos\theta\,\hat{\mathbf x}+\sin\theta\,\hat{\mathbf y}$ (9.38); flipping the sign of $\hat{\mathbf n}$ is the same as advancing the phase by $180^\circ$ (his footnote 2). By convention the **polarization of an EM wave is the direction of $\mathbf E$** (Griffiths after Example 9.2). Electromagnetic waves are transverse, so there are exactly two independent polarization states.
+- Griffiths (§9.1.4) introduces polarization for transverse waves on a string: the displacement can lie along any direction in the plane perpendicular to the propagation, $\tilde f=\tilde Ae^{i(kz-\omega t)}\hat{\mathbf n}$, with the **polarization vector** $\hat{\mathbf n}$, $\hat{\mathbf n}\!\cdot\!\hat{\mathbf z}=0$, $\hat{\mathbf n}=\cos\theta\,\hat{\mathbf x}+\sin\theta\,\hat{\mathbf y}$ (9.38); flipping the sign of $\hat{\mathbf n}$ is the same as advancing the phase by $180^\circ$ (his footnote 2).
+- By convention the **polarization of an EM wave is the direction of $\mathbf E$** (Griffiths after Example 9.2).
+- Electromagnetic waves are transverse, so there are exactly two independent polarization states.
 
 ### 4.2 Linear, circular, elliptical
 Jackson (§7.2): the two linearly polarized waves $\mathbf E_j=E_j\boldsymbol\epsilon_je^{i\mathbf k\cdot\mathbf x-i\omega t}$ ($j=1,2$) combine into the most general homogeneous plane wave
@@ -188,13 +210,18 @@ To determine the state of polarization experimentally, Jackson introduces the fo
 
 $$s_0=a_1^2+a_2^2,\quad s_1=a_1^2-a_2^2,\quad s_2=2a_1a_2\cos(\delta_2-\delta_1),\quad s_3=2a_1a_2\sin(\delta_2-\delta_1).$$
 
-$s_0$ is the intensity measure, $s_1$ the preponderance of $x$- over $y$-linear polarization, $s_2,s_3$ carry the phase information. In the circular basis (7.28), $s_3$ becomes the difference of the positive- and negative-helicity intensities, while $s_1,s_2$ carry the phase information (Jackson's statement of the rearranged roles). Only three quantities ($a_1,a_2,\delta_2-\delta_1$) specify a fully polarized wave, so the four parameters are dependent: here $s_0^2=s_1^2+s_2^2+s_3^2$ (direct: $(a_1^2+a_2^2)^2=(a_1^2-a_2^2)^2+4a_1^2a_2^2$).
+- $s_0$ is the intensity measure, $s_1$ the preponderance of $x$- over $y$-linear polarization, $s_2,s_3$ carry the phase information.
+- In the circular basis (7.28), $s_3$ becomes the difference of the positive- and negative-helicity intensities, while $s_1,s_2$ carry the phase information (Jackson's statement of the rearranged roles).
+- Only three quantities ($a_1,a_2,\delta_2-\delta_1$) specify a fully polarized wave, so the four parameters are dependent: here $s_0^2=s_1^2+s_2^2+s_3^2$ (direct: $(a_1^2+a_2^2)^2=(a_1^2-a_2^2)^2+4a_1^2a_2^2$).
 
 > [!example] Worked example 7: Stokes parameters
-> $a_1=3$, $a_2=4$, $\delta_2-\delta_1=60^\circ$: $s_0=25$, $s_1=-7$, $s_2=12$, $s_3=20.78$, and $s_1^2+s_2^2+s_3^2=49+144+432=625=s_0^2$ ✓. Linear $45^\circ$ ($a_1=a_2$, $\delta=0$): $(s_0,s_1,s_2,s_3)=(2a^2,0,2a^2,0)$. Circular ($a_1=a_2$, $\delta=90^\circ$): $(2a^2,0,0,2a^2)$.
+> - $a_1=3$, $a_2=4$, $\delta_2-\delta_1=60^\circ$: $s_0=25$, $s_1=-7$, $s_2=12$, $s_3=20.78$, and $s_1^2+s_2^2+s_3^2=49+144+432=625=s_0^2$ ✓.
+> - Linear $45^\circ$ ($a_1=a_2$, $\delta=0$): $(s_0,s_1,s_2,s_3)=(2a^2,0,2a^2,0)$. Circular ($a_1=a_2$, $\delta=90^\circ$): $(2a^2,0,0,2a^2)$.
 
 ## 5. Inhomogeneous plane waves (🟡)
-If the unit vector $\mathbf n$ is allowed to be **complex**, $\mathbf n=\mathbf n_R+i\mathbf n_I$ (Jackson (7.15)-(7.17)), the exponential becomes $e^{ik\mathbf n_R\cdot\mathbf x}e^{-k\mathbf n_I\cdot\mathbf x}$: the wave grows or decays exponentially in some direction, with planes of constant amplitude and of constant phase no longer parallel. The conditions $\mathbf n\!\cdot\!\mathbf n=1$ become $n_R^2-n_I^2=1$ and $\mathbf n_R\!\cdot\!\mathbf n_I=0$; a convenient parametrisation is $\mathbf n=\mathbf e_1\cosh\theta+i\mathbf e_2\sinh\theta$ (7.16). Such waves reappear in total internal reflection and in refraction into conductors (ED06) and are the basis for treating boundary-value problems.
+- If the unit vector $\mathbf n$ is allowed to be **complex**, $\mathbf n=\mathbf n_R+i\mathbf n_I$ (Jackson (7.15)-(7.17)), the exponential becomes $e^{ik\mathbf n_R\cdot\mathbf x}e^{-k\mathbf n_I\cdot\mathbf x}$: the wave grows or decays exponentially in some direction, with planes of constant amplitude and of constant phase no longer parallel.
+- The conditions $\mathbf n\!\cdot\!\mathbf n=1$ become $n_R^2-n_I^2=1$ and $\mathbf n_R\!\cdot\!\mathbf n_I=0$; a convenient parametrisation is $\mathbf n=\mathbf e_1\cosh\theta+i\mathbf e_2\sinh\theta$ (7.16).
+- Such waves reappear in total internal reflection and in refraction into conductors (ED06) and are the basis for treating boundary-value problems.
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: Polarization of light: from linear through elliptical to circular

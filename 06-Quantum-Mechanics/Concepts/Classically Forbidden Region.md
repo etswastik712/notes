@@ -16,7 +16,8 @@ tags: [subject/qm, type/concept, extra/book, src/book, status/draft]
 > 🟡 **Extra · book:** Griffiths §2.6; QM05 §9 (oscillator).
 
 > [!definition] Definition and key results
-> Where $V(x)>E$. In it $\psi''=\kappa^2\psi$ with $\kappa^2>0$, so $\psi\propto e^{\pm\kappa x}$ and only the decaying one is allowed. The probability of finding the particle there is $P_{\rm out}>0$: 0.83 % for the ground state of a 5 eV, 1 nm well; 63.8 % for the deuteron.
+> - Where $V(x)>E$. In it $\psi''=\kappa^2\psi$ with $\kappa^2>0$, so $\psi\propto e^{\pm\kappa x}$ and only the decaying one is allowed.
+> - The probability of finding the particle there is $P_{\rm out}>0$: 0.83 % for the ground state of a 5 eV, 1 nm well; 63.8 % for the deuteron.
 
 > [!intuition] In one picture
 > The places where a classical particle with energy $E$ would need negative kinetic energy; a quantum wave still has a tail there.

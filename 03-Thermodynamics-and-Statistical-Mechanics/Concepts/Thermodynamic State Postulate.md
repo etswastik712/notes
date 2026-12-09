@@ -14,7 +14,8 @@ tags: [subject/thermo, type/concept, taught, src/lecture-notes, status/draft, sr
 > These pages establish the taught coverage. The other scope labels below apply to their corresponding examples and extensions.
 
 > [!definition] Definition
-> For a single-phase pure simple compressible substance at equilibrium, two independent intensive properties such as $T$ and $P$ determine the other intensive properties. Along liquid–vapour coexistence the saturation pressure and temperature are linked. A bulk two-phase mixture needs a phase fraction, such as vapour quality, to determine its overall specific volume or enthalpy.
+> - For a single-phase pure simple compressible substance at equilibrium, two independent intensive properties such as $T$ and $P$ determine the other intensive properties.
+> - Along liquid–vapour coexistence the saturation pressure and temperature are linked. A bulk two-phase mixture needs a phase fraction, such as vapour quality, to determine its overall specific volume or enthalpy.
 
 > [!intuition] In one picture
 > Two independent measurements fix the state of a simple pure fluid in one phase.

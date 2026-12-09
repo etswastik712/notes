@@ -21,7 +21,8 @@ tags: [subject/analysis, type/concept, taught, src/lecture-notes, status/draft]
 > [!intuition] In one picture
 > Sets mirror logic: $\cap\leftrightarrow\wedge$, $\cup\leftrightarrow\vee$, complement $\leftrightarrow\neg$.
 
-$A\triangle B=(A\setminus B)\cup(B\setminus A)=(A\cup B)\setminus(A\cap B)$. Complement is relative to an ambient set. Direct method: $x\in(A\cap B)^c\iff\neg(x\in A\wedge x\in B)\iff x\notin A\vee x\notin B\iff x\in A^c\cup B^c$.
+- $A\triangle B=(A\setminus B)\cup(B\setminus A)=(A\cup B)\setminus(A\cap B)$. Complement is relative to an ambient set.
+- Direct method: $x\in(A\cap B)^c\iff\neg(x\in A\wedge x\in B)\iff x\notin A\vee x\notin B\iff x\in A^c\cup B^c$.
 
 Used in: [[PA02 Sets Families and the ZFC Foundations]]. Related: [[Power Set]] · [[Indexed Family of Sets]] · [[Logical Equivalence]].
 

@@ -10,7 +10,8 @@ tags: [subject/foundations, type/concept, src/own-notes, status/draft]
 # Convolution
 
 > [!result] Key facts
-> $(f*g)(x)=\int f(y)g(x-y)\mathrm dy$. Commutative, associative. Averaging, blurring, filtering and 'response to a distributed input' are convolutions. Density of $X+Y$ for independent variables is $f_X*f_Y$.
+> - $(f*g)(x)=\int f(y)g(x-y)\mathrm dy$. Commutative, associative. Averaging, blurring, filtering and 'response to a distributed input' are convolutions.
+> - Density of $X+Y$ for independent variables is $f_X*f_Y$.
 
 > [!intuition] In one picture
 > Slide one function past another and integrate the overlap; equivalent to superposing shifted copies.

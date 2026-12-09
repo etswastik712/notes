@@ -48,7 +48,9 @@ tags: [subject/eco-evo, type/chapter, taught, extra/book, extra/beyond, src/slid
 ## 1. Two concepts: trophic condition and restoration
 <span class="scope-taught">taught</span> *[[06_04-Sep-2026_Biotic-Abiotic Interactions.pdf#page=1|slide 1]]*
 
-The lecture is organised around two ideas: **trophic conditions in lake ecosystems** (how productive a lake is, and why) and **restoration of lakes** (how to reverse unwanted change). The route runs from classification, through the mechanism of change, to a case where the obvious cure does not work, and from that to the mathematics of thresholds. It is the *ecological twin* of the climate chapter on multiple steady states ([[CL04 Feedback and Multiple Steady States]]).
+- The lecture is organised around two ideas: **trophic conditions in lake ecosystems** (how productive a lake is, and why) and **restoration of lakes** (how to reverse unwanted change).
+- The route runs from classification, through the mechanism of change, to a case where the obvious cure does not work, and from that to the mathematics of thresholds.
+- It is the *ecological twin* of the climate chapter on multiple steady states ([[CL04 Feedback and Multiple Steady States]]).
 
 ## 2. Lake types: from classical boxes to a continuum
 <span class="scope-taught">taught</span> *[[06_04-Sep-2026_Biotic-Abiotic Interactions.pdf#page=2|slides 2–3]]* · *Lampert and Sommer §8.5.4*
@@ -83,7 +85,10 @@ Lampert and Sommer give the original *qualitative* criteria: oligotrophic lakes 
 | fish | deep-water salmonids, coregonids | cyprinids, sunfish ("warm-water" fish) |
 
 > [!pitfall] A single number can mislead
-> The reading's own example: **Schöhsee** (mean depth 13 m, $P_{tot}\approx20$ µg L⁻¹) is *mesotrophic* by the OECD phosphorus criterion but has an anoxic hypolimnion, so it is *eutrophic* in the traditional sense. **Lake Constance** (mean depth about 100 m) had $P_{tot}\approx100$ µg L⁻¹ in 1980, which by phosphorus is eutrophic, yet the oxygen near the bottom was only about 50 % saturated at the end of summer, "mesotrophic" in the old scheme. The difference is **morphometry**: Lake Constance's enormous hypolimnion brings a big oxygen supply at spring overturn, enough to decompose the sinking organic matter, whereas Schöhsee's small hypolimnion has little. Thienemann already saw that lakes whose epilimnion-to-hypolimnion volume ratio exceeds 1 tend to be eutrophic.
+> - The reading's own example: **Schöhsee** (mean depth 13 m, $P_{tot}\approx20$ µg L⁻¹) is *mesotrophic* by the OECD phosphorus criterion but has an anoxic hypolimnion, so it is *eutrophic* in the traditional sense.
+> - **Lake Constance** (mean depth about 100 m) had $P_{tot}\approx100$ µg L⁻¹ in 1980, which by phosphorus is eutrophic, yet the oxygen near the bottom was only about 50 % saturated at the end of summer, "mesotrophic" in the old scheme.
+> - The difference is **morphometry**: Lake Constance's enormous hypolimnion brings a big oxygen supply at spring overturn, enough to decompose the sinking organic matter, whereas Schöhsee's small hypolimnion has little.
+> - Thienemann already saw that lakes whose epilimnion-to-hypolimnion volume ratio exceeds 1 tend to be eutrophic.
 
 > [!extra-beyond]- 🔵 Extra (beyond): the retention-time relation in numbers
 > The reading quotes the OECD study (Vollenweider and Kerekes 1982): the lake concentration $P_L$ follows the inflow concentration $P_{in}$ and the theoretical **hydraulic retention time** $\tau_w$ (years) as
@@ -103,7 +108,9 @@ Slide 4 asks the question; slide 5 answers with four factors:
 Lampert and Sommer give the reasons for the old observation that **large, deep lakes are less productive than small, shallow ones**: (i) with the same supply of nutrients per unit watershed area, the loading *per unit lake volume* depends on the ratio of lake volume to watershed area, so a lake that is large relative to its watershed has a low loading; (ii) in a deep lake only a small part of the epilimnion touches the sediment in summer, so little nutrient returns to the lit zone; (iii) larger lakes usually have longer retention times, and more of the nutrients are lost by sedimentation (the Vollenweider relation above).
 
 > [!intuition] A bathtub with a slow tap and a leaky bottom
-> The nutrient content of a lake is the balance of a *tap* (loading from the watershed), a *drain* (outflow, i.e. flushing) and a *leak into the mud* (sedimentation). Deep, slowly flushed basins with a small watershed have a small tap and a big leak: low nutrient concentration. Shallow lakes with big catchments have the reverse.
+> - The nutrient content of a lake is the balance of a *tap* (loading from the watershed), a *drain* (outflow, i.e. flushing) and a *leak into the mud* (sedimentation).
+> - Deep, slowly flushed basins with a small watershed have a small tap and a big leak: low nutrient concentration.
+> - Shallow lakes with big catchments have the reverse.
 
 ## 4. How a lake becomes eutrophic
 <span class="scope-taught">taught</span> *[[06_04-Sep-2026_Biotic-Abiotic Interactions.pdf#page=6|slides 6–9]]* · *Lampert and Sommer §8.6.1*
@@ -157,12 +164,16 @@ Slide 10 asks "how can we reverse this process?" and slide 11 tells the story of
 > Slide 11 reads "Sewage disposal in the lake → Oligotrophy → Lake Stinko". Sewage makes a lake *eutrophic*; "Lake Stinko" is the eutrophic state. 'Oligotrophy' there is a slip (the lake was oligotrophic-mesotrophic *before*).
 
 > [!key] Why the second jump?
-> The jump from 3–4 m to 10 m in 1976 "was clearly not simply a direct response to the reduced phosphorus": the cleared lake allowed the return of *Daphnia*, which graze phytoplankton. Two mechanisms are given: the **disappearance of filamentous cyanobacteria** that clog *Daphnia*'s filtering apparatus (bottom-up) and **reduced predation by mysid shrimp** (top-down). The lesson of the reading: Lake Washington shows "how the structure of the food web and biotic interactions affect the success of nutrient reduction measures".
+> - The jump from 3–4 m to 10 m in 1976 "was clearly not simply a direct response to the reduced phosphorus": the cleared lake allowed the return of *Daphnia*, which graze phytoplankton.
+> - Two mechanisms are given: the **disappearance of filamentous cyanobacteria** that clog *Daphnia*'s filtering apparatus (bottom-up) and **reduced predation by mysid shrimp** (top-down).
+> - The lesson of the reading: Lake Washington shows "how the structure of the food web and biotic interactions affect the success of nutrient reduction measures".
 
 > [!extra-book]- 🟡 Extra (book): *Rescue of Lake Stinko* in one paragraph
 > The article (University of Washington, from Lehman) credits "a unique blend of scientific judgment and public action": Edmondson's basic research on how algal mass tracks nutrient addition; his nine-page question-and-answer summary for the policy committee (15 questions such as "Why not poison the algae?"); the Washington legislature's enabling act; the second ballot; and "the most costly pollution control effort in the nation at that time". Its moral is the one the slide quotes in the reading list: basic research and public administration working together.
 
-**Lake Constance** (the second case in the reading): oligotrophic with $P_{tot}\approx6$ µg L⁻¹ until 1950, 10 µg L⁻¹ by 1957 (the first plankton shifts), rising fast in the early 1970s to **87 µg L⁻¹** (winter overturn) in the early 1980s. Tertiary sewage treatment with phosphorus precipitation was built for the catchment (now about 93 % of its 1.2 million inhabitants are connected), plus low-phosphorus detergents. $P_{tot}$ then fell almost continuously to **8 µg L⁻¹ in 2006**: in the classes of §2 the lake went from oligotrophic to eutrophic and back.
+- **Lake Constance** (the second case in the reading): oligotrophic with $P_{tot}\approx6$ µg L⁻¹ until 1950, 10 µg L⁻¹ by 1957 (the first plankton shifts), rising fast in the early 1970s to **87 µg L⁻¹** (winter overturn) in the early 1980s.
+- Tertiary sewage treatment with phosphorus precipitation was built for the catchment (now about 93 % of its 1.2 million inhabitants are connected), plus low-phosphorus detergents.
+- $P_{tot}$ then fell almost continuously to **8 µg L⁻¹ in 2006**: in the classes of §2 the lake went from oligotrophic to eutrophic and back.
 
 **Lag.** "Even after nutrient loading has been reduced, there is often a lag in the lake's response" (reading, with the Schlachtensee, Berlin, example). Four reasons: (i) it takes **time to exchange the water**; (ii) **phosphorus stored in the sediments** during the polluted years keeps being released, and may even increase as the water concentration falls (a larger diffusion gradient); (iii) at the height of eutrophication algae may have been limited by **nitrogen or light** rather than phosphorus, so phosphorus must fall a long way before it becomes limiting; (iv) **top-down** effects: planktivorous fish that thrived during the eutrophic phase live for years and keep suppressing the grazers.
 
@@ -174,7 +185,9 @@ Slide 13 introduces **Lake Erie** (a video; area 25,800 km²; Lampert and Sommer
 Slide 14: "if phosphate seems to be the major problem, then the solution should be simple: **reduce the phosphate level**…" Slide 15: *Not so simple after all…*
 
 ### 6.1 The data: Lake Veluwe
-Slide 15 shows Fig. 4 of Scheffer et al. (2001): the cover of **charophyte vegetation in the shallow Lake Veluwe** (Netherlands) against total phosphorus. As phosphorus rose, the vegetation collapsed abruptly in the late 1960s and early 1970s (red dots, the forward switch); when the nutrient loading was then gradually reduced, the vegetation returned only in the **1990s**, at a **much lower** phosphorus concentration. Scheffer et al.: "**the restoration of clear water happens at substantially lower nutrient levels than those at which the collapse of the vegetation occurred**": **hysteresis**.
+- Slide 15 shows Fig. 4 of Scheffer et al. (2001): the cover of **charophyte vegetation in the shallow Lake Veluwe** (Netherlands) against total phosphorus.
+- As phosphorus rose, the vegetation collapsed abruptly in the late 1960s and early 1970s (red dots, the forward switch); when the nutrient loading was then gradually reduced, the vegetation returned only in the **1990s**, at a **much lower** phosphorus concentration.
+- Scheffer et al.: "**the restoration of clear water happens at substantially lower nutrient levels than those at which the collapse of the vegetation occurred**": **hysteresis**.
 
 ![[06_04-Sep-2026_Biotic-Abiotic Interactions.pdf#page=15&height=330]]
 *Slide 15: Lake Veluwe (Fig. 4 of Scheffer et al. 2001).*
@@ -186,23 +199,38 @@ Slide 16 shows the shallow-lake network of Scheffer (1998): **turbidity, algae, 
 *Figure EE6.1. The loop reduced to four links. Editable: [[EE06 Shallow Lake Feedback Loop.excalidraw]].*
 
 > [!key] The sign rule applied
-> Turbidity lowers the light that reaches the bed ($-$), light drives vegetation ($+$), vegetation reduces sediment resuspension ($-$) and resuspension raises turbidity ($+$): the product $(-)(+)(-)(+)=+$ is a **reinforcing** feedback. The direct pair, vegetation $\to$ turbidity $(-)$ and turbidity $\to$ vegetation $(-)$, also gives $(-)(-)=+$. A loop with a positive sign pushes the system further in whichever direction it is already moving. On its own that would mean runaway, not stability. The two stable states come from the fact that the runaway stops at a **limit** in each direction. Plant cover cannot exceed the lake bed, and once the bed is covered and the water clear, there is no more turbidity to remove. In the other direction, once the plants are gone, the plant-mediated part of the loop has nothing left to act on. Each direction of the loop drives the lake to one of these saturated ends, and then holds it there: a small disturbance away from either end is pushed back by the same loop. So **reinforcing loop + saturation at both ends = two self-stabilising states**. Scheffer et al. list the mechanisms of the vegetation's effect: **reduction of nutrients in the water column**, **protection of grazers (*Daphnia*) against fish**, and **prevention of sediment resuspension**; **fish** maintain the turbid state because without plants they control *Daphnia* and stir the sediment while foraging.
+> - Turbidity lowers the light that reaches the bed ($-$), light drives vegetation ($+$), vegetation reduces sediment resuspension ($-$) and resuspension raises turbidity ($+$): the product $(-)(+)(-)(+)=+$ is a **reinforcing** feedback.
+> - The direct pair, vegetation $\to$ turbidity $(-)$ and turbidity $\to$ vegetation $(-)$, also gives $(-)(-)=+$.
+> - A loop with a positive sign pushes the system further in whichever direction it is already moving. On its own that would mean runaway, not stability.
+> - The two stable states come from the fact that the runaway stops at a **limit** in each direction. Plant cover cannot exceed the lake bed, and once the bed is covered and the water clear, there is no more turbidity to remove.
+> - In the other direction, once the plants are gone, the plant-mediated part of the loop has nothing left to act on.
+> - Each direction of the loop drives the lake to one of these saturated ends, and then holds it there: a small disturbance away from either end is pushed back by the same loop.
+> - So **reinforcing loop + saturation at both ends = two self-stabilising states**.
+> - Scheffer et al. list the mechanisms of the vegetation's effect: **reduction of nutrients in the water column**, **protection of grazers (*Daphnia*) against fish**, and **prevention of sediment resuspension**; **fish** maintain the turbid state because without plants they control *Daphnia* and stir the sediment while foraging.
 
 ### 6.3 The graphical model (slide 17)
-Slide 17 (Fig. 5 of the paper) is a graph of turbidity against nutrient level, built on three assumptions: **(1)** turbidity increases with the nutrient level; **(2)** submerged vegetation reduces turbidity; **(3)** vegetation disappears when a **critical turbidity** is exceeded. Assumptions 1–2 give *two* equilibrium curves, a lower one with vegetation and a higher one without. Assumption 3 chooses which applies: at **low nutrient levels only the vegetated state exists**, at **the highest only the unvegetated state**, and over an **intermediate range two alternative equilibria exist**, separated by a dashed **unstable equilibrium** ([[Alternative Stable States]], [[Shallow Lake Regime Shift]]). Slide 17 labels the jump the "**catastrophic regime shift, 'tipping point'**" and comments: "although this model is very simplistic, making it more realistic does not change the qualitative conclusions".
+- Slide 17 (Fig. 5 of the paper) is a graph of turbidity against nutrient level, built on three assumptions: **(1)** turbidity increases with the nutrient level; **(2)** submerged vegetation reduces turbidity; **(3)** vegetation disappears when a **critical turbidity** is exceeded.
+- Assumptions 1–2 give *two* equilibrium curves, a lower one with vegetation and a higher one without.
+- Assumption 3 chooses which applies: at **low nutrient levels only the vegetated state exists**, at **the highest only the unvegetated state**, and over an **intermediate range two alternative equilibria exist**, separated by a dashed **unstable equilibrium** ([[Alternative Stable States]], [[Shallow Lake Regime Shift]]).
+- Slide 17 labels the jump the "**catastrophic regime shift, 'tipping point'**" and comments: "although this model is very simplistic, making it more realistic does not change the qualitative conclusions".
 
 > [!example] Worked example 1: the minimal model of Box 1, solved
 > Scheffer et al. (Box 1) give a minimal model for an unwanted property $x$ (for lakes: nutrients suspended in phytoplankton, causing turbidity):
 > $$\frac{dx}{dt}=a-bx+r\,f(x),\qquad f(x)=\frac{x^p}{x^p+h^p},$$
 > where $a$ is the environmental driver (nutrient loading), $b$ the removal rate, $r$ the internal recycling and $p$ the steepness of the switch at the threshold $h$. For $r=0$ there is a single equilibrium $x=a/b$. Multiple stable states are possible **only if the steepest slope of the recycling term exceeds the removal rate**, $\max r f'(x)>b$: steeper Hill functions (larger $p$) give stronger hysteresis. To see why, write the equilibrium condition as $bx-a=rf(x)$: a straight line of slope $b$ meeting an S-shaped curve. A line can cut an S-curve three times only if the S-curve is somewhere steeper than the line. Otherwise the removal always outpaces the extra recycling, and there is a single crossing.
 > **Numbers** (illustrative: $b=1,\ r=1.4,\ h=1,\ p=8$; `scripts/ee06_numbers.py`). Equilibria satisfy $a=bx-rf(x)$; the folds are where $da/dx=0$, i.e. $rf'(x)=b$, at $x=0.723$ ($a=0.626$) and $x=1.268$ ($a=0.050$). So for loading $0.05<a<0.63$ there are **three** equilibria (e.g. $a=0.4$: $x=0.40$ stable, $0.95$ unstable, $1.79$ stable) and outside it only one ($a=0.02$: $x=0.02$; $a=0.7$: $x=2.10$).
-> **The jumps.** Slowly raise $a$ past 0.626 and the clear state vanishes: $x$ jumps from about 0.72 to about 2.03 (a factor of 2.8). Then lower $a$ again: the system stays turbid until $a$ falls below 0.050, where $x$ drops from 1.27 to 0.04. **To restore the clear state the loading has to be cut from 0.63 to below 0.05, i.e. by about 92 % or more**, and returning to the loading at which the collapse happened ($a=0.63$, or even 0.4) does nothing.
+> - **The jumps.** Slowly raise $a$ past 0.626 and the clear state vanishes: $x$ jumps from about 0.72 to about 2.03 (a factor of 2.8).
+> - Then lower $a$ again: the system stays turbid until $a$ falls below 0.050, where $x$ drops from 1.27 to 0.04.
+> - **To restore the clear state the loading has to be cut from 0.63 to below 0.05, i.e. by about 92 % or more**, and returning to the loading at which the collapse happened ($a=0.63$, or even 0.4) does nothing.
 
 ![[fig_ee06_hysteresis.png|860]]
 *Figure EE6.2. Box 1 with the parameters above. A: the S-shaped equilibrium curve (solid stable, dashed unstable) and a slow ramp of $a$ up (orange) and down (green); the jumps are at the two folds. B: $dx/dt$ against $x$ for three loadings (one, three and one equilibria).*
 
 > [!intuition] Resilience is the distance to the cliff
-> A ball rolls in a valley (slide 18: four pictures: *clear-water lakes*; *phosphorus accumulation in agricultural soil and lake mud*; *flooding, warming, overexploitation of predators*; *turbid-water lakes*). Piling phosphorus into soil and mud does not change the lake's appearance: it only makes the valley of the clear state **shallower**, until a modest shock (a flood, a hot summer, loss of the fish-eating fish) tips the ball over the ridge into the turbid valley. The depth of the valley is the **resilience**. Scheffer et al.'s striking point is that "such catastrophic shifts occur typically quite unannounced": there is little change in the state before the fall, and "early-warning signals… are difficult to obtain".
+> - A ball rolls in a valley (slide 18: four pictures: *clear-water lakes*; *phosphorus accumulation in agricultural soil and lake mud*; *flooding, warming, overexploitation of predators*; *turbid-water lakes*).
+> - Piling phosphorus into soil and mud does not change the lake's appearance: it only makes the valley of the clear state **shallower**, until a modest shock (a flood, a hot summer, loss of the fish-eating fish) tips the ball over the ridge into the turbid valley.
+> - The depth of the valley is the **resilience**.
+> - Scheffer et al.'s striking point is that "such catastrophic shifts occur typically quite unannounced": there is little change in the state before the fall, and "early-warning signals… are difficult to obtain".
 
 > [!connection] The same mathematics as the ice-albedo catastrophe
 > The S-curve of Fig. EE6.2A is the fold of [[Bistability and Tipping Points]]: the same shape as the energy-balance model of [[CL04 Feedback and Multiple Steady States]], with nutrient loading in place of the solar constant and clear/turbid in place of ice-free/snowball. Near a fold the restoring slope $\to0$, so the [[Relaxation Time]] diverges (critical slowing down): the one early-warning signal that theory predicts.
@@ -217,10 +245,14 @@ Slide 18 adds: "these notions have solid mathematical models backing them up; th
 <span class="scope-taught">taught</span> *[[06_04-Sep-2026_Biotic-Abiotic Interactions.pdf#page=19|slides 19–24]]* · *Søndergaard et al. 2012*
 
 ### 7.1 Biomanipulation (slides 19–20)
-If the clear and turbid states are both stable, you can try to *push* a lake across the threshold instead of waiting for the loading to fall below the lower fold. Slide 19: "back to shallow lakes… how to reverse the trophic state of lakes? **Reduce the number of fishes!**" ([[Biomanipulation]]). Slide 20: **18 lakes of different shapes and sizes in the Netherlands**, studied over ten years after biomanipulation (Meijer et al. 1999): **transparency increased** after biomanipulation.
+- If the clear and turbid states are both stable, you can try to *push* a lake across the threshold instead of waiting for the loading to fall below the lower fold.
+- Slide 19: "back to shallow lakes… how to reverse the trophic state of lakes? **Reduce the number of fishes!**" ([[Biomanipulation]]).
+- Slide 20: **18 lakes of different shapes and sizes in the Netherlands**, studied over ten years after biomanipulation (Meijer et al. 1999): **transparency increased** after biomanipulation.
 
 > [!intuition] Release the grazers
-> Fish that eat zooplankton (and bottom-feeding fish that stir the sediment) keep *Daphnia* scarce; with fewer such fish, *Daphnia* graze the phytoplankton down, the water clears, plants recolonise, and the plants then help keep it clear (the reinforcing loop of §6.2). That is why a *temporary* fish removal can have a *permanent* effect: it moves the lake into the other basin of attraction, **if the nutrient level is not too high** (Scheffer et al.). It is the same as the Lake Washington jump when *Daphnia* returned.
+> - Fish that eat zooplankton (and bottom-feeding fish that stir the sediment) keep *Daphnia* scarce; with fewer such fish, *Daphnia* graze the phytoplankton down, the water clears, plants recolonise, and the plants then help keep it clear (the reinforcing loop of §6.2).
+> - That is why a *temporary* fish removal can have a *permanent* effect: it moves the lake into the other basin of attraction, **if the nutrient level is not too high** (Scheffer et al.).
+> - It is the same as the Lake Washington jump when *Daphnia* returned.
 
 ### 7.2 How bad is it? (slide 21)
 "According to a 2018 review on phosphorus pollution: globally, due to human activities, about **1.5 teragrams** of phosphorus (1 Tg = $10^{9}$ kg) were dumped into freshwater systems **in a year**. China contributed the most with **30 %**, followed by **India (8 %)**, the **USA (7 %)** and **Spain and Brazil (6 % each)**" (Mekonnen and Hoekstra 2018). In kilograms: China $0.30\times1.5=0.45$ Tg, India 0.12 Tg, the USA 0.11 Tg. "In many areas of the world either there's not enough water to assimilate the phosphorus or the pollution load is so huge that the water system can't assimilate everything."
@@ -244,7 +276,11 @@ Three tables, each with the principle and the "possible problems":
 | introduce mussels | filter the water (often zebra mussel *Dreissena polymorpha*) | the zebra mussel is invasive and can reach very high densities with negative consequences |
 
 > [!example] Worked example 2: choosing a method
-> A shallow lake (mean depth 2 m, never stratified) has high phosphorus in the mud after decades of sewage, although the sewage has now been diverted. *Which methods address the cause?* The external load is already cut; the problem is **internal loading** from sediment P, so **sediment dredging** or **phosphorus inactivation** act on the stock. Hypolimnetic oxygenation and withdrawal are *not* options (no hypolimnion). Because the lake is shallow and probably in the turbid state, **biomanipulation** can switch it to the clear, vegetated state, and a lower water level can favour the plants. A combination is the usual answer: reduce the nutrient stock *and* push the state.
+> - A shallow lake (mean depth 2 m, never stratified) has high phosphorus in the mud after decades of sewage, although the sewage has now been diverted.
+> - *Which methods address the cause?* The external load is already cut; the problem is **internal loading** from sediment P, so **sediment dredging** or **phosphorus inactivation** act on the stock.
+> - Hypolimnetic oxygenation and withdrawal are *not* options (no hypolimnion).
+> - Because the lake is shallow and probably in the turbid state, **biomanipulation** can switch it to the clear, vegetated state, and a lower water level can favour the plants.
+> - A combination is the usual answer: reduce the nutrient stock *and* push the state.
 
 > [!connection] Invasion and restoration
 > The mussel option shows the trade-off of using one species against another: *Dreissena* filters the water but is itself an invader (the problem of [[EE04 Competition and Invasions]]).

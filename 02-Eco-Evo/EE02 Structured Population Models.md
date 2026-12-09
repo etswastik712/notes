@@ -49,7 +49,10 @@ tags: [subject/eco-evo, type/chapter, taught, extra/book, extra/beyond, src/slid
 ## 1. What ecology asks, and why start with populations
 <span class="scope-taught">taught</span> *[[02_StageStructuredDynamics_11-Aug-2026.pdf#page=1|slides 1–8]]*
 
-The word **ecology** was coined by Ernst Haeckel in 1866 from two Greek words, *oikos* (house, environment) and *logia* (study of). The deck defines it as the study of *interactions among organisms and their biophysical environments (biotic and abiotic) and how that leads to their distribution and abundance patterns* ([[02_StageStructuredDynamics_11-Aug-2026.pdf#page=2|slide 2]]). Slide 4 repeats the **domain of BI2113** from EE01 ([[Levels of Biological Organisation]]): the individual and everything above it, with the levels from population to biosphere "changing" on ecological time scales and microevolution, speciation and macroevolution on longer ones. This lecture zooms in on one rung of that ladder, the **population**.
+- The word **ecology** was coined by Ernst Haeckel in 1866 from two Greek words, *oikos* (house, environment) and *logia* (study of).
+- The deck defines it as the study of *interactions among organisms and their biophysical environments (biotic and abiotic) and how that leads to their distribution and abundance patterns* ([[02_StageStructuredDynamics_11-Aug-2026.pdf#page=2|slide 2]]).
+- Slide 4 repeats the **domain of BI2113** from EE01 ([[Levels of Biological Organisation]]): the individual and everything above it, with the levels from population to biosphere "changing" on ecological time scales and microevolution, speciation and macroevolution on longer ones.
+- This lecture zooms in on one rung of that ladder, the **population**.
 
 Slide 5 gives an *anthropocentric* reason to study populations (a short film on UN demographic projections; the slide notes that the 2019 data leave the predictions largely unchanged) and slide 6 notes that **human demography** is conceptually a subset of **population ecology**. Slide 7 supplies the definition and the agenda:
 
@@ -58,16 +61,21 @@ Slide 5 gives an *anthropocentric* reason to study populations (a short film on 
 > Population ecologists study **distribution** (how individuals are spread over space), **demography** (age structure, survivorship, birth rate) and **dynamics** (how numbers change in time and space). *Population dynamics* is the study of **how and why** numbers change ([[02_StageStructuredDynamics_11-Aug-2026.pdf#page=8|slide 8]]).
 
 > [!intuition] A population is a ledger
-> Every individual that is alive now was born, immigrated, or both; every one that vanishes died or emigrated. A population is the running balance of those entries. The whole of population ecology can be seen as asking how the entries depend on *who* the individuals are (their age, their stage), on *how many* there are, and on *what else* is around.
+> - Every individual that is alive now was born, immigrated, or both; every one that vanishes died or emigrated. A population is the running balance of those entries.
+> - The whole of population ecology can be seen as asking how the entries depend on *who* the individuals are (their age, their stage), on *how many* there are, and on *what else* is around.
 
 The ledger has one line of algebra, which EE03 will use:
 
 $$N_{t+1}=N_t+B-D+I-E,$$
 
-births, deaths, immigration and emigration in one time step ([[Population Ecology]]). If the per-capita rates are the same for every individual and do not depend on $N$, the population grows geometrically ([[Exponential Growth]]). This lecture asks the *prior* question: what if **individuals are not interchangeable**, so that an infant, a breeder and an old animal have different survival and fecundity? That is **population structure**, and the answer is a matrix.
+- births, deaths, immigration and emigration in one time step ([[Population Ecology]]).
+- If the per-capita rates are the same for every individual and do not depend on $N$, the population grows geometrically ([[Exponential Growth]]).
+- This lecture asks the *prior* question: what if **individuals are not interchangeable**, so that an infant, a breeder and an old animal have different survival and fecundity?
+- That is **population structure**, and the answer is a matrix.
 
 > [!connection] Why age and stage matter for management
-> A conservation plan has to say *which* animals to protect. If every individual counted the same, one number $r$ would be enough; with structure, protecting the wrong class can be wasted effort. The loggerhead case in §5 is the standard example.
+> - A conservation plan has to say *which* animals to protect. If every individual counted the same, one number $r$ would be enough; with structure, protecting the wrong class can be wasted effort.
+> - The loggerhead case in §5 is the standard example.
 
 > [!extra-book]- 🟡 Extra (self-study, slide 3): temperature and biogeochemical cycles
 > Slide 3 lists two **self-study** topics. They are not developed in the lecture, so they are kept short here.
@@ -111,7 +119,9 @@ The first class lumps the first 299 days (dormant seed, germination, vegetative 
 > For an **annual plant** with non-overlapping generations, each generation is one year and the growth factor per year is $\lambda=R_0=2.4177$, which is what Molles uses ([[Ch 11_Ecology _ concepts & applications_9Ed_2022_Molles.pdf#page=2|p. 238]]). When generations overlap, $R_0$ and the yearly growth factor differ and the right one is $\lambda$ from §4 (they still agree on the *threshold*: $\lambda>1$ exactly when $R_0>1$).
 
 > [!extra-beyond]- 🔵 Extra (beyond): generation time and the growth rate per day
-> The mean age at reproduction is the **generation time** $T=\sum_x x\,l_xm_x/R_0$. With class mid-points in days, $T\approx331$ d, so $r\approx\ln R_0/T=\ln2.4177/331=0.0027\ \text{d}^{-1}$. The exact rate solves the **Euler-Lotka equation** $\sum_x e^{-rx}l_xm_x=1$, which gives the same $r=0.00267\ \text{d}^{-1}$ here (`scripts/ee02_numbers.py`). Per 365 days that is a factor $e^{0.00267\times365}=2.65$.
+> - The mean age at reproduction is the **generation time** $T=\sum_x x\,l_xm_x/R_0$. With class mid-points in days, $T\approx331$ d, so $r\approx\ln R_0/T=\ln2.4177/331=0.0027\ \text{d}^{-1}$.
+> - The exact rate solves the **Euler-Lotka equation** $\sum_x e^{-rx}l_xm_x=1$, which gives the same $r=0.00267\ \text{d}^{-1}$ here (`scripts/ee02_numbers.py`).
+> - Per 365 days that is a factor $e^{0.00267\times365}=2.65$.
 
 > [!example] Worked example 2: how long can $\lambda=2.4177$ last? (Molles §11.1)
 > Geometric growth with non-overlapping generations is $N_t=N_0\lambda^t$ ([[Ch 11_Ecology _ concepts & applications_9Ed_2022_Molles.pdf#page=3|Molles pp. 238–240]]). Starting from the 996 plants:
@@ -120,7 +130,9 @@ The first class lumps the first 299 days (dormant seed, germination, vegetative 
 > |---|---|---|---|---|---|---|
 > | $N_t$ | 2,408 | 5,822 | 14,076 | $1.16\times10^{6}$ | $1.36\times10^{9}$ | $1.85\times10^{15}$ |
 >
-> Spread evenly over North America (about $24\times10^{6}$ km²) the 32-year figure is about 77 plants per square metre, and 8 years later about 90,000 per square metre. The exercise is absurd on purpose: **natural populations have a tremendous capacity for increase, and unlimited growth cannot be maintained for many generations**. Something must change as $N$ grows (density dependence, EE03).
+> - Spread evenly over North America (about $24\times10^{6}$ km²) the 32-year figure is about 77 plants per square metre, and 8 years later about 90,000 per square metre.
+> - The exercise is absurd on purpose: **natural populations have a tremendous capacity for increase, and unlimited growth cannot be maintained for many generations**.
+> - Something must change as $N$ grows (density dependence, EE03).
 
 ## 3. Survivorship curves
 <span class="scope-taught">taught</span> *[[02_StageStructuredDynamics_11-Aug-2026.pdf#page=11|slides 11–13]] · Molles §10.3*
@@ -131,7 +143,9 @@ A **survivorship curve** plots the number (or proportion) surviving against age,
 *Figure EE2.1. A: the three idealised survivorship types on a log axis (schematic). B: the slide-10 table plotted on a log axis. The segment from day 0 to day 299 is dashed because the table contains no data inside that class.*
 
 > [!key] The three types
-> **Type I:** mortality is low until late in life, then high (large mammals, humans; Molles' examples: Dall sheep, *Phlox*, the rotifer *Floscularia*). **Type II:** a constant proportion dies in each interval, so the log-curve is a straight line (birds such as the American robin and white-crowned sparrow; the common mud turtle after its first year). **Type III:** very high juvenile mortality, then high survival for those that pass that stage (marine fish such as the mackerel, the prawn *Leander*, the desert shrub *Cleome*).
+> - **Type I:** mortality is low until late in life, then high (large mammals, humans; Molles' examples: Dall sheep, *Phlox*, the rotifer *Floscularia*).
+> - **Type II:** a constant proportion dies in each interval, so the log-curve is a straight line (birds such as the American robin and white-crowned sparrow; the common mud turtle after its first year).
+> - **Type III:** very high juvenile mortality, then high survival for those that pass that stage (marine fish such as the mackerel, the prawn *Leander*, the desert shrub *Cleome*).
 
 Molles' numbers show how extreme Type III can be: of 1 million mackerel eggs more than 999,990 die in 70 days; 1 million *Leander* eggs leave about 2,000 survivors after a year; for *Cleome*, about 39 per million seeds reach age 1 (0.0039 %) ([[Section 10.3-10.4_Manuel Molles_9Ed.pdf#page=4|pp. 226–227]]).
 
@@ -148,7 +162,9 @@ Slide 12 poses the question and answers it with a hypothetical Type II populatio
 > **3.** The *losses* are $600,\ 240,\ 96$ (shrinking), but the *proportion* lost is $0.6$ each time, and the log-slope is $\ln0.4=-0.916$ each time.
 
 > [!intuition] A log axis shows rates, a linear axis shows amounts
-> On a linear axis, the fall from 1000 to 400 looks far worse than the fall from 400 to 160, although the risk to an individual is identical. Ask "how likely is *one animal* to die here?" and you want a log axis; ask "how many bodies are there to bury?" and you want a linear one. Population dynamics asks the first question.
+> - On a linear axis, the fall from 1000 to 400 looks far worse than the fall from 400 to 160, although the risk to an individual is identical.
+> - Ask "how likely is *one animal* to die here?" and you want a log axis; ask "how many bodies are there to bury?" and you want a linear one.
+> - Population dynamics asks the first question.
 
 > [!pitfall] What the types do and do not say
 > - A steep early drop (Type III) is about **juvenile survival**, not about short life: the survivors may live long. The *Phlox* curve (Fig. EE2.1B) mixes features: a large early loss like Type III, a plateau and then a rapid end like Type I. Molles files it with the Type I pattern because survival is high among the young *and* middle-aged after the initial period.
@@ -158,7 +174,9 @@ Slide 12 poses the question and answers it with a hypothetical Type II populatio
 ## 4. Age-structured dynamics: the Leslie matrix
 <span class="scope-taught">taught</span> *[[02_StageStructuredDynamics_11-Aug-2026.pdf#page=14|slides 14–21]]*
 
-Slide 14 asks how the population of *Phlox* will change, and then *removes a constraint*: **let there be kids**. A cohort life table follows only one batch of birth; it ignores that the cohort has children, who enter at age 0 in later years. To project a whole population forward we keep a count in every age class, and let each year's births join the first class.
+- Slide 14 asks how the population of *Phlox* will change, and then *removes a constraint*: **let there be kids**.
+- A cohort life table follows only one batch of birth; it ignores that the cohort has children, who enter at age 0 in later years.
+- To project a whole population forward we keep a count in every age class, and let each year's births join the first class.
 
 ### 4.1 Building the matrix
 Slide 15 shows the life-cycle graph of four age classes and the **Leslie matrix**:
@@ -171,7 +189,8 @@ $$\begin{pmatrix}n_1\\n_2\\n_3\\n_4\end{pmatrix}_{t+1}=\begin{pmatrix}F_1&F_2&F_
 *Slide 15: the life-cycle graph and the Leslie matrix.*
 
 > [!intuition] Every row is a sentence
-> Row 1 reads "this year's babies = Σ (fecundity × number in each class)". Row 2 reads "class 2 = the survivors of class 1". The matrix is only a compact way of writing a ledger with one line per age. Multiplying by it once is one year; multiplying $t$ times is $t$ years.
+> - Row 1 reads "this year's babies = Σ (fecundity × number in each class)". Row 2 reads "class 2 = the survivors of class 1".
+> - The matrix is only a compact way of writing a ledger with one line per age. Multiplying by it once is one year; multiplying $t$ times is $t$ years.
 
 ### 4.2 The simulation on slide 16, by hand and by computer
 Slide 16 gives $P=(0.5,0.2,0.1,0)$ and $F=(0,2,1,1)$, starts with **200 individuals of age class 0**, and asks for 200 time steps.
@@ -225,16 +244,23 @@ Slide 21 states the general result ("true for any biologically realistic Leslie 
 > **8.** Therefore $\lambda>1\iff R_0>1$, which links §2 to §4.
 
 > [!example] What the other eigenvalues do
-> The eigenvalues of the slide-16 matrix are $+1.0508$, $-0.9518$ and a complex pair of modulus $0.100$. Any starting state is a sum of eigen-contributions $c_i\lambda_i^t\mathbf w_i$. The second eigenvalue is **real and negative**: its sign flips every step, which is the zig-zag of Fig. EE2.2. It comes from the two-step loop class 1 → class 2 → class 1 (a newborn reaches class 2 with probability $P_1=0.5$ and leaves $F_2=2$ newborns, a gain $F_2P_1=1$ per two steps), which behaves like $\lambda^2\approx1$ and so has roots near $\pm1$. Relative to the dominant term the flip-flop decays like $(0.9518/1.0508)^t=0.906^t$ (damping ratio 0.906 per step), so after about 40 steps every age share is within 0.01 of the SAD.
+> - The eigenvalues of the slide-16 matrix are $+1.0508$, $-0.9518$ and a complex pair of modulus $0.100$. Any starting state is a sum of eigen-contributions $c_i\lambda_i^t\mathbf w_i$.
+> - The second eigenvalue is **real and negative**: its sign flips every step, which is the zig-zag of Fig. EE2.2.
+> - It comes from the two-step loop class 1 → class 2 → class 1 (a newborn reaches class 2 with probability $P_1=0.5$ and leaves $F_2=2$ newborns, a gain $F_2P_1=1$ per two steps), which behaves like $\lambda^2\approx1$ and so has roots near $\pm1$.
+> - Relative to the dominant term the flip-flop decays like $(0.9518/1.0508)^t=0.906^t$ (damping ratio 0.906 per step), so after about 40 steps every age share is within 0.01 of the SAD.
 
 > [!intuition] The matrix forgets where it started
-> Whatever mix of ages you begin with, repeated multiplication by the same matrix squeezes the population toward one shape that the matrix merely rescales. This is the same idea as relaxing to a fixed point in [[Fixed Points and Linear Stability]], except that the thing being approached is a *direction* (a proportion) rather than a number, and the growth is geometric. Caswell calls this "forgetting the past" **ergodicity**.
+> - Whatever mix of ages you begin with, repeated multiplication by the same matrix squeezes the population toward one shape that the matrix merely rescales.
+> - This is the same idea as relaxing to a fixed point in [[Fixed Points and Linear Stability]], except that the thing being approached is a *direction* (a proportion) rather than a number, and the growth is geometric.
+> - Caswell calls this "forgetting the past" **ergodicity**.
 
 ### 4.4 When the matrix is "biologically realistic": Perron-Frobenius
 Slide 21 says that because a Leslie matrix has no negative entries, "the Perron-Frobenius theorem ensures that there will be at least one real eigenvalue; if there are more, the largest is called the dominant one". That is the weak form; the strong form that makes the simulation always settle needs two more words.
 
 > [!key] Perron-Frobenius for population matrices
-> A non-negative matrix $\mathbf A$ is **irreducible** if its life-cycle graph is connected (there is a path from every class to every other) and **primitive** if the greatest common divisor of its loop lengths is 1. For a non-negative, irreducible, primitive $\mathbf A$: (1) there is a **simple, real, positive eigenvalue $\lambda_1$ strictly larger in modulus than all others**; (2) its right eigenvector $\mathbf w$ is strictly positive (the SAD); (3) its left eigenvector $\mathbf v$ is strictly positive (the reproductive values). Then the population converges to $\lambda_1^t\mathbf w$ from any non-zero start.
+> - A non-negative matrix $\mathbf A$ is **irreducible** if its life-cycle graph is connected (there is a path from every class to every other) and **primitive** if the greatest common divisor of its loop lengths is 1.
+> - For a non-negative, irreducible, primitive $\mathbf A$: (1) there is a **simple, real, positive eigenvalue $\lambda_1$ strictly larger in modulus than all others**; (2) its right eigenvector $\mathbf w$ is strictly positive (the SAD); (3) its left eigenvector $\mathbf v$ is strictly positive (the reproductive values).
+> - Then the population converges to $\lambda_1^t\mathbf w$ from any non-zero start.
 
 A Leslie matrix with fertility in two *adjacent* classes (as on the slide: $F_2,F_3,F_4>0$) has loops of lengths 2, 3, 4 and gcd 1, so it is primitive.
 
@@ -242,15 +268,21 @@ A Leslie matrix with fertility in two *adjacent* classes (as on the slide: $F_2,
 > Caswell ([[Caswell_Matrix Methods for Population Analysis.pdf#page=12|pp. 30–31]]) states the theorem exactly as above, adds that "most population-projection matrices encountered in practice are both irreducible and primitive", and names three results of **demographic ergodicity**: the population eventually grows geometrically at $\lambda_1$; its structure becomes proportional to $\mathbf w$; and the constant of proportionality is a weighted sum of the starting numbers, $\mathbf v^{T}\mathbf n(0)$, with the weights the **reproductive values** ([[Caswell_Matrix Methods for Population Analysis.pdf#page=13|p. 31]]). He stresses that $\lambda_1,\mathbf w,\mathbf v$ are "properties of the vital rates, not of the initial conditions" and are *projections of what would happen if the vital rates stayed constant*, not predictions.
 
 > [!pitfall] A matrix that does *not* settle
-> If only **one** age class reproduces, the life cycle has a single loop and the matrix is imprimitive (the example is a **semelparous** species, one that breeds once and dies). Take $F_3=6$, $P_1=0.5$, $P_2=0.4$: all three eigenvalues have the same modulus $(6\times0.5\times0.4)^{1/3}=1.063$, and the population just repeats a 3-step cycle ($N=100,\,50,\,20,\,120,\,60,\,24,\,144,\dots$). There is a growth factor per *three steps* (1.2) but no SAD and no limit for $N_{t+1}/N_t$. Practice problem 4 asks you to see why.
+> - If only **one** age class reproduces, the life cycle has a single loop and the matrix is imprimitive (the example is a **semelparous** species, one that breeds once and dies).
+> - Take $F_3=6$, $P_1=0.5$, $P_2=0.4$: all three eigenvalues have the same modulus $(6\times0.5\times0.4)^{1/3}=1.063$, and the population just repeats a 3-step cycle ($N=100,\,50,\,20,\,120,\,60,\,24,\,144,\dots$).
+> - There is a growth factor per *three steps* (1.2) but no SAD and no limit for $N_{t+1}/N_t$. Practice problem 4 asks you to see why.
 
 > [!pitfall] Indexing and census timing
-> The slides number the classes 1–4 in the matrix (slide 15–16) but 0–3 in the plots (slide 19). They are the same classes; slide 16's "age class 0" is the newborn class. Also, *when* you count matters: Crowder et al. count right **after** breeding ("post-breeding census"), so a newborn is first counted at the next census and fecundity entries include the mother's survival. Different census times give differently written but equivalent matrices.
+> - The slides number the classes 1–4 in the matrix (slide 15–16) but 0–3 in the plots (slide 19). They are the same classes; slide 16's "age class 0" is the newborn class.
+> - Also, *when* you count matters: Crowder et al. count right **after** breeding ("post-breeding census"), so a newborn is first counted at the next census and fecundity entries include the mother's survival.
+> - Different census times give differently written but equivalent matrices.
 
 ## 5. Stage-structured dynamics: the loggerhead turtle
 <span class="scope-taught">taught</span> *[[02_StageStructuredDynamics_11-Aug-2026.pdf#page=22|slides 22–28]]* · <span class="scope-extra-book">extra · book</span> *Crowder et al. 1994 (paper)*
 
-Slide 22 introduces the loggerhead sea turtle, *Caretta caretta*, as an application. The pedagogical note of slide 30 explains the move: *remove one more constraint*. For a turtle, **age is hard to measure** (animals are marked late, ages are guessed) and **size or stage drives fate** (a 10-year-old and an 18-year-old may both be "large juveniles" facing the same risks). So classify by **stage**, and let an individual either stay in its stage or move on ([[Lefkovitch Stage-Structured Matrix]]).
+- Slide 22 introduces the loggerhead sea turtle, *Caretta caretta*, as an application. The pedagogical note of slide 30 explains the move: *remove one more constraint*.
+- For a turtle, **age is hard to measure** (animals are marked late, ages are guessed) and **size or stage drives fate** (a 10-year-old and an 18-year-old may both be "large juveniles" facing the same risks).
+- So classify by **stage**, and let an individual either stay in its stage or move on ([[Lefkovitch Stage-Structured Matrix]]).
 
 ### 5.1 The model of Crouse (1987) and Crowder (1994)
 Slide 23 poses the conservation context, the long-standing practice of **protecting nests and hatchlings**, and slide 24 shows the matrix with the note "G is the probability of going to the next stage class; P is the probability of remaining in the same stage class":
@@ -271,7 +303,10 @@ Crowder et al. *reduced* the seven-stage model of Crouse et al. (1987) to five s
 | 5 adults | > 32 | 0.8091 | 76.5 |
 
 > [!pitfall] The slide's wording of $G$ and $P$
-> The slide says $G$ is "the probability of going to the next stage" and $P$ "of remaining". Crowder et al. define them more carefully as the probability of **surviving and** growing into the next stage ($G$) or **surviving and** remaining in the stage ($P$). So $P_i+G_i=\sigma_i$, the stage's annual survival, and mortality $1-\sigma_i$ is what is left out of the matrix. The numbers confirm it: $P_2+G_2=0.703+0.047=0.750=\sigma_2$.
+> - The slide says $G$ is "the probability of going to the next stage" and $P$ "of remaining".
+> - Crowder et al. define them more carefully as the probability of **surviving and** growing into the next stage ($G$) or **surviving and** remaining in the stage ($P$).
+> - So $P_i+G_i=\sigma_i$, the stage's annual survival, and mortality $1-\sigma_i$ is what is left out of the matrix.
+> - The numbers confirm it: $P_2+G_2=0.703+0.047=0.750=\sigma_2$.
 
 ### 5.2 From duration and survival to $P$ and $G$
 > [!derivation] Derivation · Why a stage of $T$ years graduates only a few percent per year
@@ -315,10 +350,14 @@ The checks against the slide-26 bars (my values, rounded; slide values read from
 | small juvenile | −0.041 / −0.010 / +0.019 | −0.041 / −0.010 / +0.020 |
 | large juvenile | −0.036 / +0.015 / **+0.060** | −0.035 / +0.015 / +0.060 |
 
-So: a 10 % cut anywhere leaves the population declining; a 50 % cut helps only in the **large juvenile** stage (then $r>0$); a 90 % cut works in every stage except eggs and hatchlings. **Even perfect egg survival** ($\sigma_1\to1$) leaves $\lambda=0.965<1$, while perfect large-juvenile survival gives $\lambda=1.073$. Reasonable increases in fecundity alone cannot reverse the decline.
+- So: a 10 % cut anywhere leaves the population declining; a 50 % cut helps only in the **large juvenile** stage (then $r>0$); a 90 % cut works in every stage except eggs and hatchlings.
+- **Even perfect egg survival** ($\sigma_1\to1$) leaves $\lambda=0.965<1$, while perfect large-juvenile survival gives $\lambda=1.073$.
+- Reasonable increases in fecundity alone cannot reverse the decline.
 
 > [!intuition] A stage matters in proportion to how long you stay and how valuable you are when you leave
-> Eggs and hatchlings last one year and become, on average, small juveniles worth only 1.4 times as much. Large juveniles last eight years, which means eight chances per animal to be lost, and each survivor is on the verge of a jump in reproductive value of more than fifteen times. Saving one extra large juvenile is therefore worth many saved eggs.
+> - Eggs and hatchlings last one year and become, on average, small juveniles worth only 1.4 times as much.
+> - Large juveniles last eight years, which means eight chances per animal to be lost, and each survivor is on the verge of a jump in reproductive value of more than fifteen times.
+> - Saving one extra large juvenile is therefore worth many saved eggs.
 
 > [!derivation] Derivation · Sensitivity of $\lambda$ to a matrix entry
 > **1.** Let $\mathbf A\mathbf w=\lambda\mathbf w$ and $\mathbf v^{T}\mathbf A=\lambda\mathbf v^{T}$. Perturb $\mathbf A\to\mathbf A+d\mathbf A$; to first order $\mathbf A\,d\mathbf w+d\mathbf A\,\mathbf w=\lambda\,d\mathbf w+d\lambda\,\mathbf w$. Multiply on the left by $\mathbf v^{T}$: the $d\mathbf w$ terms cancel because $\mathbf v^{T}\mathbf A=\lambda\mathbf v^{T}$, leaving
@@ -341,20 +380,29 @@ So: a 10 % cut anywhere leaves the population declining; a 50 % cut helps only i
 > | $F_4,\ F_5$ | 4.665, 61.9 | 0.002, 0.0008 | 0.009, 0.049 |
 >
 > By type: **$P$ 0.72, $G$ 0.22, $F$ 0.06**, matching Crowder's remark that "changes in $P$ values will have a greater effect on the population than changes in reproductive output or growth". Note the *sensitivity* of $G_3$ (2.9) is the largest of all, because $G_3$ is tiny; its *elasticity* is small. That is why elasticity is the better yardstick for comparing entries of very different size. Also curious: $e_{G_1}=e_{G_2}=e_{G_3}=e_F$ total (0.058), because every reproductive loop in the graph passes through those arrows exactly once.
-> Elasticity to *survival* $\sigma_i$ combines the effect on $P_i$ and $G_i$. Crowder's Fig. 2 puts large juveniles first, then small juveniles. Their bars (≈0.06, 0.41, 0.46, 0.32, 0.28) add up to about **1.6**, because they hold $\lambda$ fixed inside the duration formula; my recomputation, in which $\lambda$ also moves inside the formula, gives $0.04,\ 0.25,\ 0.29,\ 0.22,\ 0.21$ summing to 1. Caswell notes (his eq. 33) that elasticities with respect to lower-level parameters "do not in general sum to one". The ranking is the same in both.
+> - Elasticity to *survival* $\sigma_i$ combines the effect on $P_i$ and $G_i$. Crowder's Fig. 2 puts large juveniles first, then small juveniles.
+> - Their bars (≈0.06, 0.41, 0.46, 0.32, 0.28) add up to about **1.6**, because they hold $\lambda$ fixed inside the duration formula; my recomputation, in which $\lambda$ also moves inside the formula, gives $0.04,\ 0.25,\ 0.29,\ 0.22,\ 0.21$ summing to 1.
+> - Caswell notes (his eq. 33) that elasticities with respect to lower-level parameters "do not in general sum to one".
+> - The ranking is the same in both.
 
 > [!extra-book]+ 🟡 Extra (book): Caswell on sensitivity versus elasticity
-> Caswell ([[Caswell_Matrix Methods for Population Analysis.pdf#page=15|pp. 33–35]]) derives the same formula $\partial\lambda/\partial a_{ij}=\bar v_iw_j$ from the eigen-equations, uses the chain rule for lower-level parameters, and argues that sensitivities and elasticities are **not competitors**: they answer different questions, like plotting the same numbers on arithmetic or logarithmic axes. Sensitivity answers "what does a small *additive* change do"; elasticity "what does a small *proportional* change do". He also lists the uses: which vital rate matters most for management, how selection acts, and how much of an observed difference in $\lambda$ between two populations each rate difference explains.
+> - Caswell ([[Caswell_Matrix Methods for Population Analysis.pdf#page=15|pp. 33–35]]) derives the same formula $\partial\lambda/\partial a_{ij}=\bar v_iw_j$ from the eigen-equations, uses the chain rule for lower-level parameters, and argues that sensitivities and elasticities are **not competitors**: they answer different questions, like plotting the same numbers on arithmetic or logarithmic axes.
+> - Sensitivity answers "what does a small *additive* change do"; elasticity "what does a small *proportional* change do".
+> - He also lists the uses: which vital rate matters most for management, how selection acts, and how much of an observed difference in $\lambda$ between two populations each rate difference explains.
 
 ### 5.5 Trawling, TEDs, and why recovery is slow
 <span class="scope-taught">taught</span> *[[02_StageStructuredDynamics_11-Aug-2026.pdf#page=27|slides 27–28]]* · <span class="scope-extra-book">extra · book</span> *Crowder et al. 1994*
 
-*What causes juvenile mortality?* Slide 27: **fish trawling in general, and shrimp trawling in particular**, with on average **5.7 kg of by-catch for every kilogram of shrimp caught**. Crowder et al. add that **large juveniles are the most common size class among dead turtles stranded on beaches** and that 70–80 % of strandings are thought to be trawl-related; a National Research Council panel judged incidental capture in shrimp trawls to account for more deaths than all other human activities combined. A **turtle excluder device (TED)** is an escape hatch built into the trawl net ([[Loggerhead Turtle and Turtle Excluder Devices]]).
+- *What causes juvenile mortality?* Slide 27: **fish trawling in general, and shrimp trawling in particular**, with on average **5.7 kg of by-catch for every kilogram of shrimp caught**.
+- Crowder et al. add that **large juveniles are the most common size class among dead turtles stranded on beaches** and that 70–80 % of strandings are thought to be trawl-related; a National Research Council panel judged incidental capture in shrimp trawls to account for more deaths than all other human activities combined.
+- A **turtle excluder device (TED)** is an escape hatch built into the trawl net ([[Loggerhead Turtle and Turtle Excluder Devices]]).
 
 So if large juveniles are the most sensitive stage and trawls kill them, TEDs are the right intervention. Slide 28: *simulations showed that if used occasionally, about 70 years are needed for a substantial effect; therefore it was suggested that they be used all the time. Indian government legislation in 1996.*
 
 > [!verify] "Used occasionally" in the slide versus the paper
-> The paper's ~70 years refers to the **"seasonal offshore"** TED regulations in force in 1990–1992 (TEDs required offshore, during the shrimping season only), not literally to occasional use. In the paper, the expanded rule (all waters, all seasons, with good compliance) gives **nearly twice the speed**. The slide's wording compresses this. I could not check the 1996 Indian legislation; it is taken from the slide.
+> - The paper's ~70 years refers to the **"seasonal offshore"** TED regulations in force in 1990–1992 (TEDs required offshore, during the shrimping season only), not literally to occasional use.
+> - In the paper, the expanded rule (all waters, all seasons, with good compliance) gives **nearly twice the speed**.
+> - The slide's wording compresses this. I could not check the 1996 Indian legislation; it is taken from the slide.
 
 How the paper gets its numbers ([[Crowder+_EcolAppl_1994_Predicting the Impact of Turtle Excluder Devices on Loggerhead Sea Turtle Populations.pdf#page=6|pp. 440–441]]):
 
@@ -367,10 +415,16 @@ How the paper gets its numbers ([[Crowder+_EcolAppl_1994_Predicting the Impact o
 > **Reading:** a loggerhead population cannot recover quickly because a turtle takes more than 20 years to mature, so the effect of today's saved juvenile shows up as breeding adults only decades later.
 
 > [!extra-book]+ 🟡 Extra (book): the transient "waves" in nesting females
-> The matrix model has stable-stage dynamics. The population today does **not** have the stable distribution that the new survivals imply (it reflects decades of heavy trawling). To explore the transient, the authors expand the model into a **$54\times54$ Leslie matrix** (one row per year of life), start with $10^{6}$ turtles at the stable age distribution, and cut large-juvenile, subadult and adult mortality by 37 % at year 6. Result: the number of nesting females first **rises**, then **levels or dips 10–15 years** after TEDs, and then rises again about 25–30 years on. The reason is a "hole" in the age structure: fewer eggs were laid in the early years, and that smaller cohort reaches maturity later. The wave dissipates as the population approaches its new SAD. The practical message is for beach surveys: a flat or falling nest count a decade after TEDs is *not* evidence that TEDs failed.
+> - The matrix model has stable-stage dynamics. The population today does **not** have the stable distribution that the new survivals imply (it reflects decades of heavy trawling).
+> - To explore the transient, the authors expand the model into a **$54\times54$ Leslie matrix** (one row per year of life), start with $10^{6}$ turtles at the stable age distribution, and cut large-juvenile, subadult and adult mortality by 37 % at year 6.
+> - Result: the number of nesting females first **rises**, then **levels or dips 10–15 years** after TEDs, and then rises again about 25–30 years on.
+> - The reason is a "hole" in the age structure: fewer eggs were laid in the early years, and that smaller cohort reaches maturity later.
+> - The wave dissipates as the population approaches its new SAD. The practical message is for beach surveys: a flat or falling nest count a decade after TEDs is *not* evidence that TEDs failed.
 
 > [!pitfall] How much to trust the numbers
-> The authors call quantitative predictions "risky": the data are poor (tagging is hard; small-juvenile survival is a guess), the model is deterministic, and it assumes TED savings are **additive** (if other mortality rises to compensate, recovery is slower). They defend the model as a way to **identify which parameters matter** and so direct research and management, "not as a product in itself". Use the qualitative results (large juveniles; P-entries; recovery is slow) with confidence and the 70 years with care.
+> - The authors call quantitative predictions "risky": the data are poor (tagging is hard; small-juvenile survival is a guess), the model is deterministic, and it assumes TED savings are **additive** (if other mortality rises to compensate, recovery is slower).
+> - They defend the model as a way to **identify which parameters matter** and so direct research and management, "not as a product in itself".
+> - Use the qualitative results (large juveniles; P-entries; recovery is slow) with confidence and the 70 years with care.
 
 ### 5.6 Age or stage?
 | | age-structured (Leslie) | stage-structured (Lefkovitch) |
@@ -385,7 +439,12 @@ Both give a non-negative matrix with a dominant eigenvalue $\lambda$, stable dis
 ## 6. Back to humans: age distributions and pyramids
 <span class="scope-taught">taught</span> *[[02_StageStructuredDynamics_11-Aug-2026.pdf#page=29|slide 29]] · Molles §10.4 and §11.4*
 
-Slide 29: **greater the $\lambda$, the broader the base; a narrow base indicates a declining population and vice versa.** An **age pyramid** shows the share of the population in each age class, males and females back to back ([[Age Pyramid]]). It is the age distribution of §4 made visible, and the slide's rule follows from §4.3. At the stable age distribution, $w_{x+1}/w_x=P_x/\lambda$. Each older class is smaller than the one below it for two reasons: some of its members died ($P_x<1$), and it was born when the population was smaller (the factor $1/\lambda$). In a growing population ($\lambda>1$) the second reason makes each class narrower than survival alone would, so the pyramid has a broad base. In a declining one ($\lambda<1$) older classes were born into a *larger* population, which partly cancels the deaths, so the base is narrow and the sides nearly vertical. Survival sets the slope of the sides; $\lambda$ tilts them. The caveat is that a real population is rarely at its SAD, so a pyramid also records past booms and busts (the examples below).
+- Slide 29: **greater the $\lambda$, the broader the base; a narrow base indicates a declining population and vice versa.** An **age pyramid** shows the share of the population in each age class, males and females back to back ([[Age Pyramid]]).
+- It is the age distribution of §4 made visible, and the slide's rule follows from §4.3. At the stable age distribution, $w_{x+1}/w_x=P_x/\lambda$.
+- Each older class is smaller than the one below it for two reasons: some of its members died ($P_x<1$), and it was born when the population was smaller (the factor $1/\lambda$).
+- In a growing population ($\lambda>1$) the second reason makes each class narrower than survival alone would, so the pyramid has a broad base.
+- In a declining one ($\lambda<1$) older classes were born into a *larger* population, which partly cancels the deaths, so the base is narrow and the sides nearly vertical.
+- Survival sets the slope of the sides; $\lambda$ tilts them. The caveat is that a real population is rarely at its SAD, so a pyramid also records past booms and busts (the examples below).
 
 ![[fig_ee02_pyramids.png|860]]
 *Figure EE2.5. Stable age distributions of one Leslie model of a human-like population with fertility scaled to three values of $R_0$ (schematic, my construction). The base widens with $\lambda$.*
@@ -399,14 +458,22 @@ An age distribution is also a record of **history** (Molles §10.4, [[Section 10
 Molles §11.4 ([[Ch 11_Ecology _ concepts & applications_9Ed_2022_Molles.pdf#page=14|p. 250, Fig. 11.24]]) contrasts three countries using UN data for 2020: **Sweden** (birth rate $b=0.010$, death rate $d=0.010$, $r=b-d=0$: a stable shape), **Hungary** ($b=0.010,\ d=0.013,\ r=-0.003$: a narrow base, declining) and **Rwanda** ($b=0.037,\ d=0.010,\ r=+0.027$: a very broad base, growing).
 
 > [!example] Worked example 6: what those $r$ values mean
-> With $r$ constant the population is exponential, $N=N_0e^{rt}$ ([[Exponential Growth]]), so it doubles in $t_d=\ln2/r$. **Rwanda:** $\ln2/0.027=25.7$ years. **Hungary:** $r<0$, so it halves in $\ln2/0.003=231$ years: a slow decline. **Sweden:** $r=0$ and no change. The yearly growth factor is $\lambda=e^{r}$: Rwanda 1.027, Hungary 0.997.
+> - With $r$ constant the population is exponential, $N=N_0e^{rt}$ ([[Exponential Growth]]), so it doubles in $t_d=\ln2/r$.
+> - **Rwanda:** $\ln2/0.027=25.7$ years.
+> - **Hungary:** $r<0$, so it halves in $\ln2/0.003=231$ years: a slow decline.
+> - **Sweden:** $r=0$ and no change. The yearly growth factor is $\lambda=e^{r}$: Rwanda 1.027, Hungary 0.997.
 
 > [!extra-book]+ 🟡 Extra (book): UN *World Population Prospects 2024* and India
-> The course folder includes the WPP 2024 key messages ([[WPP2024_Key-Messages.pdf|reading]]). Several map directly onto this chapter: the world population is expected to **peak at about 10.3 billion in the mid-2080s** (from 8.2 billion in 2024); the global **fertility rate is 2.3** births per woman (3.3 in 1990), and more than half of all countries are **below 2.1**, "the level required for a population to maintain a constant size in the long run without migration"; and, most relevant here, "**the main driver of global population increase through mid-century will be the momentum created by growth in the past**": today's youthful age structure accounts for 79 % of the increase through 2054. The *Data for India* article ([[Population growth in India.pdf|reading]]) reports that India's growth has slowed sharply since the 1980s, faster in the southern states, with the UN projection of a peak near 1.7 billion in the mid-2060s. These are *news-level* readings, not on the slides, so treat them as background.
+> - The course folder includes the WPP 2024 key messages ([[WPP2024_Key-Messages.pdf|reading]]).
+> - Several map directly onto this chapter: the world population is expected to **peak at about 10.3 billion in the mid-2080s** (from 8.2 billion in 2024); the global **fertility rate is 2.3** births per woman (3.3 in 1990), and more than half of all countries are **below 2.1**, "the level required for a population to maintain a constant size in the long run without migration"; and, most relevant here, "**the main driver of global population increase through mid-century will be the momentum created by growth in the past**": today's youthful age structure accounts for 79 % of the increase through 2054.
+> - The *Data for India* article ([[Population growth in India.pdf|reading]]) reports that India's growth has slowed sharply since the 1980s, faster in the southern states, with the UN projection of a peak near 1.7 billion in the mid-2060s.
+> - These are *news-level* readings, not on the slides, so treat them as background.
 
 > [!extra-beyond]- 🔵 Extra (beyond): why replacement fertility is 2.1, and what "momentum" means
 > **Replacement.** $R_0=\text{TFR}\times(\text{share of births that are girls})\times(\text{survival to childbearing})$. With about 105 boys per 100 girls the girl share is $100/205=0.488$, so $R_0=1$ needs TFR $=2.05/s$; with $s\approx0.98$ survival to the reproductive ages this is $\approx2.09\approx2.1$.
-> **Momentum.** A young age structure keeps growing for a generation even after fertility is cut to replacement, because the large cohorts of young people have yet to have children. A four-class toy model (20-year classes; $\lambda=1.275$ per class step, $R_0=1.73$) whose fertility is instantly cut to $R_0=1$ still ends **17 % larger** (it overshoots, wobbles, then settles). This is the mechanism behind "79 % of the increase through 2054".
+> - **Momentum.** A young age structure keeps growing for a generation even after fertility is cut to replacement, because the large cohorts of young people have yet to have children.
+> - A four-class toy model (20-year classes; $\lambda=1.275$ per class step, $R_0=1.73$) whose fertility is instantly cut to $R_0=1$ still ends **17 % larger** (it overshoots, wobbles, then settles).
+> - This is the mechanism behind "79 % of the increase through 2054".
 
 ## 7. The pedagogical note, and what the readings cover
 <span class="scope-taught">taught</span> *[[02_StageStructuredDynamics_11-Aug-2026.pdf#page=30|slides 30–31]]*
@@ -426,7 +493,8 @@ Reading tiers (slide 31, using the rule of [[EE01 Introduction to Biology and Ec
 | Crowder et al. 1994; Caswell 1997 | papers: no exam weight (summarised here) |
 
 > [!verify] Where to file the rest of Molles Chapter 11
-> The deck lists the whole chapter as mandatory reading, but its first three sections (growth models, density dependence) are lectured in EE03. They are used there, not duplicated here; the Phlox projection (Worked example 2) is the bridge. Whether the exam expects them in the structured-populations context is for the instructor to say.
+> - The deck lists the whole chapter as mandatory reading, but its first three sections (growth models, density dependence) are lectured in EE03.
+> - They are used there, not duplicated here; the Phlox projection (Worked example 2) is the bridge. Whether the exam expects them in the structured-populations context is for the instructor to say.
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: Age-structured growth: the Leslie matrix settles into a stable age distribution

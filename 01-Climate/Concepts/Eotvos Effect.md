@@ -23,7 +23,8 @@ tags: [subject/climate, type/concept, extra/beyond, src/web, status/draft]
 > [!intuition] Spinning faster, flung harder
 > Moving east you rotate about the axis faster than the ground, so the outward (centrifugal) push is bigger; its vertical part reduces your weight. Moving west reduces your rotation rate and increases your weight.
 
-**Numbers.** Train east at 30 m s⁻¹ at the equator: $2\Omega u=4.4\times10^{-3}$ m s⁻² ($0.046$ % of $g$); jet at 250 m s⁻¹: $0.37$ %. Zero for north–south motion; zero effect at the poles (cos φ = 0). Used in marine and airborne gravimetry, where the speed of the ship or aircraft must be corrected for.
+- **Numbers.** Train east at 30 m s⁻¹ at the equator: $2\Omega u=4.4\times10^{-3}$ m s⁻² ($0.046$ % of $g$); jet at 250 m s⁻¹: $0.37$ %.
+- Zero for north–south motion; zero effect at the poles (cos φ = 0). Used in marine and airborne gravimetry, where the speed of the ship or aircraft must be corrected for.
 
 See [[Coriolis Force]], [[Centrifugal Force and Effective Gravity]], [[Coriolis Parameter]].
 

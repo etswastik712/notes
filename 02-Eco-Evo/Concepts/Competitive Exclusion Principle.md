@@ -22,7 +22,9 @@ tags: [subject/eco-evo, type/concept, taught, extra/beyond, src/slides, status/d
 > If two species want exactly the same thing, the one that is even slightly better at getting it will eventually take it all.
 
 ## Statements and the test
-Gause (1934) showed that *Paramecium aurelia* and *P. caudatum* each reach a plateau when grown alone, but in mixed culture *P. aurelia* continues to rise and *P. caudatum* declines (slide 7). The modern, sharper statement: **$n$ species cannot coexist at constant sizes on fewer than $n$ limiting factors**. For one resource this is the $R^*$ rule ([[Tilman R-Star Rule]]); for the competition equations it is the case $\alpha_{12}\alpha_{21}>1$ or one-sided dominance ([[Lotka-Volterra Competition Model]]).
+- Gause (1934) showed that *Paramecium aurelia* and *P. caudatum* each reach a plateau when grown alone, but in mixed culture *P. aurelia* continues to rise and *P. caudatum* declines (slide 7).
+- The modern, sharper statement: **$n$ species cannot coexist at constant sizes on fewer than $n$ limiting factors**.
+- For one resource this is the $R^*$ rule ([[Tilman R-Star Rule]]); for the competition equations it is the case $\alpha_{12}\alpha_{21}>1$ or one-sided dominance ([[Lotka-Volterra Competition Model]]).
 
 > [!example] Two ways to coexist anyway
 > *Use different resources* (two limiting factors for two species): *P. caudatum* and *P. bursaria* coexist in Gause's second experiment because one feeds in the top layers of the culture and the other in the bottom layers ([[Niche Partitioning]]). *Change the conditions:* Park's flour beetles swap winners as temperature and humidity change, so neither is permanently excluded.

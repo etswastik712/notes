@@ -20,7 +20,12 @@ tags: [subject/climate, type/concept, taught, src/argha, src/suhas-pre, status/d
 > [!intuition] In one picture
 > Think of the Sun as a lamp: standing twice as far away you get a quarter of the light (the same light spread over four times the area, $d^{-2}$). "Constant" is a misnomer only at the 0.1 % level.
 
-$$S=\frac{L_\odot}{4\pi d^2}=\sigma T_\odot^{4}\Big(\frac{R_\odot}{d}\Big)^{2}.$$
+$$
+\begin{aligned}
+S&=\frac{L_\odot}{4\pi d^2}\\
+&=\sigma T_\odot^{4}\Big(\frac{R_\odot}{d}\Big)^{2}.
+\end{aligned}
+$$
 With $T_\odot=5772$ K, $R_\odot=6.957\times10^{8}$ m, $d=1.496\times10^{11}$ m: $S=1361.2$ W m⁻².
 
 - Globally averaged over the sphere: $S/4=340$ W m⁻² ([[CL03 Radiation and Planetary Energy Balance]]).

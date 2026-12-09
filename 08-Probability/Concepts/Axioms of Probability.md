@@ -31,7 +31,11 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 The frequentist definition $P(E)=\lim n(E)/n$ leaves open whether the limit exists and is the same for every sequence of trials; the **naive** definition needs equally likely outcomes. The axioms (Kolmogorov, 1933) say only what any consistent assignment must satisfy; $P(\cdot\mid F)$ satisfies them too ([[Conditional Probability]]).
 
 > [!example] Complement
-> Ten slots, three courses placed at random: $P(\text{some two share})=1-\frac{10\cdot9\cdot8}{10^3}=0.28$.
+> Ten slots, three courses placed at random:
+>
+> $$
+> P(\text{some two share})=1-\frac{10\cdot9\cdot8}{10^3}=0.28.
+> $$
 
 Used in: [[PR01 Counting and the Axioms of Probability]]. Related: [[Sample Space and Events]] · [[Conditional Probability]] · [[Continuity of Probability]].
 

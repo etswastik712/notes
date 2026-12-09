@@ -20,7 +20,10 @@ tags: [subject/electrodynamics, type/chapter, taught, extra/book, extra/beyond, 
 > [!warning] Source status (every citation below was read in this session)
 > Overview item *"dipole radiation"* (PH3114 outline; no lecture notes in the folder). **Griffiths and Jackson carry equal weight.**
 >
-> **Read directly:** Griffiths §11.1 (what is radiation; electric dipole radiation; magnetic dipole radiation; radiation from an arbitrary source; Example 11.1 and 11.2; Problems 11.1-11.11 as stated) and the opening of §11.2.1 (the fields (11.62)-(11.64)), printed pp. 466-482 (pdf = printed + 19). Jackson §9.1 (fields and radiation of a localized oscillating source), §9.2 (electric dipole fields and radiation, with the short centre-fed antenna), the opening of §9.3 (magnetic dipole fields by duality; the electric quadrupole only as far as (9.45), not used), printed pp. 407-414, and §14.2 (Larmor's formula, first page), p. 665 (pdf = printed + 26). **Units:** Griffiths and Jackson Ch. 9 are **SI** (Ch. 9's running header ends "-SI"); Jackson §14.2 is **Gaussian** and is converted. **Not cited because not read:** the rest of Griffiths §11.2 (the derivation of Larmor's formula from the fields, radiation reaction), Jackson's multipole fields from §9.6 on, the relativistic Larmor generalisation in §14.2.
+> - **Read directly:** Griffiths §11.1 (what is radiation; electric dipole radiation; magnetic dipole radiation; radiation from an arbitrary source; Example 11.1 and 11.2; Problems 11.1-11.11 as stated) and the opening of §11.2.1 (the fields (11.62)-(11.64)), printed pp. 466-482 (pdf = printed + 19).
+> - Jackson §9.1 (fields and radiation of a localized oscillating source), §9.2 (electric dipole fields and radiation, with the short centre-fed antenna), the opening of §9.3 (magnetic dipole fields by duality; the electric quadrupole only as far as (9.45), not used), printed pp. 407-414, and §14.2 (Larmor's formula, first page), p. 665 (pdf = printed + 26).
+> - **Units:** Griffiths and Jackson Ch. 9 are **SI** (Ch. 9's running header ends "-SI"); Jackson §14.2 is **Gaussian** and is converted.
+> - **Not cited because not read:** the rest of Griffiths §11.2 (the derivation of Larmor's formula from the fields, radiation reaction), Jackson's multipole fields from §9.6 on, the relativistic Larmor generalisation in §14.2.
 
 > [!syllabus] Syllabus map
 > 🟢 **In course overview**: §1 radiation and the three zones, §2 electric dipole radiation, §3 magnetic dipole radiation, §4 radiation from a general localized source and Larmor's formula.
@@ -53,7 +56,9 @@ flowchart LR
 <span class="scope-taught">taught</span>
 
 > [!derivation] Derivation · What is radiation? The three zones (Griffiths §11.1.1, Jackson §9.1)
-> **1.** When charges accelerate their fields can transport energy irreversibly out to infinity: **radiation** (Griffiths uses the word in this restricted sense; in everyday language it covers any field with a non-zero Poynting vector). Take the source localised near the origin and a gigantic sphere of radius $r$. The power through it is (11.1)
+> **1.** When charges accelerate their fields can transport energy irreversibly out to infinity: **radiation** (Griffiths uses the word in this restricted sense; in everyday language it covers any field with a non-zero Poynting vector).
+>
+> - Take the source localised near the origin and a gigantic sphere of radius $r$. The power through it is (11.1)
 >
 > $$P(r,t)=\oint\mathbf S\cdot d\mathbf a=\frac1{\mu_0}\oint(\mathbf E\times\mathbf B)\cdot d\mathbf a,$$
 >
@@ -61,7 +66,9 @@ flowchart LR
 >
 > $$P_{\rm rad}(t_0)=\lim_{r\to\infty}P\!\left(r,\,t_0+\frac rc\right)$$
 >
-> with $t_0$ held fixed. The area is $4\pi r^2$, so **radiation requires $S$ to fall no faster than $1/r^2$**. Static fields (Coulomb, Biot-Savart) fall as $1/r^2$ or faster, $S\sim1/r^4$, and so static sources do not radiate. Jefimenko's equations (ED09 §3) show that time-dependent fields include terms containing $\dot\rho$ and $\dot{\mathbf J}$ that fall as $1/r$; these are the radiation terms. The study of radiation is picking out the parts of $\mathbf E$ and $\mathbf B$ that go as $1/r$, building the $1/r^2$ part of $S$, integrating over a large sphere and letting $r\to\infty$.
+> - with $t_0$ held fixed. The area is $4\pi r^2$, so **radiation requires $S$ to fall no faster than $1/r^2$**. Static fields (Coulomb, Biot-Savart) fall as $1/r^2$ or faster, $S\sim1/r^4$, and so static sources do not radiate.
+> - Jefimenko's equations (ED09 §3) show that time-dependent fields include terms containing $\dot\rho$ and $\dot{\mathbf J}$ that fall as $1/r$; these are the radiation terms.
+> - The study of radiation is picking out the parts of $\mathbf E$ and $\mathbf B$ that go as $1/r$, building the $1/r^2$ part of $S$, integrating over a large sphere and letting $r\to\infty$.
 >
 > **3.** **The three zones (Jackson §9.1).** A source oscillating as $e^{-i\omega t}$ has (Lorenz gauge) $\mathbf A(\mathbf x)=\frac{\mu_0}{4\pi}\int\mathbf J(\mathbf x')\frac{e^{ik|\mathbf x-\mathbf x'|}}{|\mathbf x-\mathbf x'|}d^3x'$ (9.3), $\mathbf H=\frac1{\mu_0}\nabla\times\mathbf A$ (9.4) and, outside the source, $\mathbf E=\frac{iZ_0}k\nabla\times\mathbf H$ (9.5), where $k=\omega/c$ and $Z_0=\sqrt{\mu_0/\epsilon_0}$ is the impedance of free space. If the source has size $d\ll\lambda=2\pi c/\omega$ there are three regions:
 
@@ -77,7 +84,9 @@ In the far zone (9.8) $\mathbf A\to\frac{\mu_0}{4\pi}\frac{e^{ikr}}r\int\mathbf 
 <span class="scope-taught">taught</span>
 
 ### 2.1 Griffiths' construction
-Two small metal spheres a distance $d$ apart joined by a wire carry charges $\pm q(t)$, $q=q_0\cos\omega t$: an oscillating dipole $\mathbf p(t)=p_0\cos(\omega t)\hat{\mathbf z}$, $p_0=q_0d$ (11.3)-(11.4). The retarded potential (10.26) is $V=\frac1{4\pi\epsilon_0}\left[\frac{q_0\cos\omega(t-r_+/c)}{r_+}-\frac{q_0\cos\omega(t-r_-/c)}{r_-}\right]$ (11.5), with $r_\pm=\sqrt{r^2\mp rd\cos\theta+(d/2)^2}$ (11.6). Three approximations make it a **perfect dipole in the radiation zone**:
+- Two small metal spheres a distance $d$ apart joined by a wire carry charges $\pm q(t)$, $q=q_0\cos\omega t$: an oscillating dipole $\mathbf p(t)=p_0\cos(\omega t)\hat{\mathbf z}$, $p_0=q_0d$ (11.3)-(11.4).
+- The retarded potential (10.26) is $V=\frac1{4\pi\epsilon_0}\left[\frac{q_0\cos\omega(t-r_+/c)}{r_+}-\frac{q_0\cos\omega(t-r_-/c)}{r_-}\right]$ (11.5), with $r_\pm=\sqrt{r^2\mp rd\cos\theta+(d/2)^2}$ (11.6).
+- Three approximations make it a **perfect dipole in the radiation zone**:
 
 $$d\ll r\ \ (11.7),\qquad d\ll\frac c\omega\ \ (11.10),\qquad r\gg\frac c\omega\ \ (11.13),$$
 
@@ -110,14 +119,19 @@ $$\langle\mathbf S\rangle=\frac{\mu_0p_0^2\omega^4}{32\pi^2c}\frac{\sin^2\theta}
 > $$\mathbf H=\frac{ck^2}{4\pi}(\hat{\mathbf n}\times\mathbf p)\frac{e^{ikr}}r\left(1-\frac1{ikr}\right),$$
 > $$\mathbf E=\frac1{4\pi\epsilon_0}\left\{k^2(\hat{\mathbf n}\times\mathbf p)\times\hat{\mathbf n}\frac{e^{ikr}}r+[3\hat{\mathbf n}(\hat{\mathbf n}\cdot\mathbf p)-\mathbf p]\left(\frac1{r^3}-\frac{ik}{r^2}\right)e^{ikr}\right\}.$$
 >
-> **3.** $\mathbf H$ is transverse to $\hat{\mathbf n}$ at all distances; $\mathbf E$ has components parallel and perpendicular to $\hat{\mathbf n}$. In the **radiation zone** (9.19), $\mathbf H=\frac{ck^2}{4\pi}(\hat{\mathbf n}\times\mathbf p)\frac{e^{ikr}}r$, $\mathbf E=Z_0\mathbf H\times\hat{\mathbf n}$; in the **near zone** (9.20), $\mathbf H=\frac{i\omega}{4\pi}(\hat{\mathbf n}\times\mathbf p)\frac1{r^2}$ and $\mathbf E=\frac1{4\pi\epsilon_0}[3\hat{\mathbf n}(\hat{\mathbf n}\cdot\mathbf p)-\mathbf p]\frac1{r^3}$: apart from its oscillation, the static dipole field, with $Z_0H$ smaller than $E$ by a factor $kr$, so near fields are essentially electric. The time-averaged power per solid angle is $\frac{dP}{d\Omega}=\frac12{\rm Re}[r^2\hat{\mathbf n}\cdot\mathbf E\times\mathbf H^*]$ (9.21):
+> **3.** $\mathbf H$ is transverse to $\hat{\mathbf n}$ at all distances; $\mathbf E$ has components parallel and perpendicular to $\hat{\mathbf n}$.
+>
+> - In the **radiation zone** (9.19), $\mathbf H=\frac{ck^2}{4\pi}(\hat{\mathbf n}\times\mathbf p)\frac{e^{ikr}}r$, $\mathbf E=Z_0\mathbf H\times\hat{\mathbf n}$; in the **near zone** (9.20), $\mathbf H=\frac{i\omega}{4\pi}(\hat{\mathbf n}\times\mathbf p)\frac1{r^2}$ and $\mathbf E=\frac1{4\pi\epsilon_0}[3\hat{\mathbf n}(\hat{\mathbf n}\cdot\mathbf p)-\mathbf p]\frac1{r^3}$: apart from its oscillation, the static dipole field, with $Z_0H$ smaller than $E$ by a factor $kr$, so near fields are essentially electric.
+> - The time-averaged power per solid angle is $\frac{dP}{d\Omega}=\frac12{\rm Re}[r^2\hat{\mathbf n}\cdot\mathbf E\times\mathbf H^*]$ (9.21):
 >
 > $$\frac{dP}{d\Omega}=\frac{c^2Z_0}{32\pi^2}k^4\left|(\hat{\mathbf n}\times\mathbf p)\times\hat{\mathbf n}\right|^2\ \ (9.22)\ \to\ \frac{c^2Z_0}{32\pi^2}k^4|\mathbf p|^2\sin^2\theta\ \ (9.23),\qquad P=\frac{c^2Z_0k^4}{12\pi}|\mathbf p|^2\ \ (9.24),$$
 >
 > where the vector inside the absolute value gives the **polarisation** and $P$ is independent of the relative phases of the components of $\mathbf p$. Since $c^2Z_0k^4=c^2(\mu_0c)\omega^4/c^4=\mu_0\omega^4/c$, (9.24) is exactly Griffiths' (11.22) with $|\mathbf p|=p_0$ the amplitude.
 
 > [!example] Worked example 1: how good is "the radiation zone"? (🔵 exact check of Griffiths' approximations)
-> Griffiths' result (11.18) rests on three approximations. To test them I take a **finite** oscillating dipole (charges $\pm q_0\cos\omega t$ at $z=\pm d/2$, $d=0.02\lambda$, joined by a wire carrying $-q_0\omega\sin\omega t$), compute the *exact* retarded potentials (11.5) and $\mathbf A$ by quadrature along the wire, form $-\nabla V-\partial_t\mathbf A$ by central differences, and compare $E_\theta$ at $\theta=60^\circ$ with (11.18) over 8 phases of the cycle (`ed10_numbers.py` §1, units $\mu_0/4\pi=1/4\pi\epsilon_0=c=1$). The largest discrepancy relative to the amplitude is
+> - Griffiths' result (11.18) rests on three approximations.
+> - To test them I take a **finite** oscillating dipole (charges $\pm q_0\cos\omega t$ at $z=\pm d/2$, $d=0.02\lambda$, joined by a wire carrying $-q_0\omega\sin\omega t$), compute the *exact* retarded potentials (11.5) and $\mathbf A$ by quadrature along the wire, form $-\nabla V-\partial_t\mathbf A$ by central differences, and compare $E_\theta$ at $\theta=60^\circ$ with (11.18) over 8 phases of the cycle (`ed10_numbers.py` §1, units $\mu_0/4\pi=1/4\pi\epsilon_0=c=1$).
+> - The largest discrepancy relative to the amplitude is
 >
 > | distance $r$ | relative error | $1/kr$ |
 > |---|---|---|
@@ -132,20 +146,26 @@ $$\langle\mathbf S\rangle=\frac{\mu_0p_0^2\omega^4}{32\pi^2c}\frac{\sin^2\theta}
 > A dipole with amplitude $p_0=10^{-12}$ C m oscillating at $1$ MHz ($\omega=6.283\times10^6$ s$^{-1}$, $\lambda=300$ m): Griffiths' (11.22) gives $P=1.732916\times10^{-13}$ W; Jackson's (9.24) $c^2Z_0k^4p_0^2/12\pi=1.732916\times10^{-13}$ W; and integrating $\langle S\rangle$ of (11.21) over a sphere of radius $10$ m numerically gives $1.732916\times10^{-13}$ W. At $\theta=90^\circ$ both give $dP/d\Omega=2.068516\times10^{-14}$ W/sr (`ed10_numbers.py` §2). Doubling the frequency multiplies the power by $2^4=16$.
 
 > [!example] Worked example 3: the blue sky (Griffiths Example 11.1; 🔵 numbers)
-> Sunlight stimulates atmospheric atoms to oscillate as tiny dipoles; the re-radiated power goes as $\omega^4$ (11.22), so blue is scattered more strongly than red, which is why the sky is blue: for 450 nm against 650 nm the ratio is $(650/450)^4=4.35$, and for 400 nm against 700 nm it is $9.38$. Because electromagnetic waves are transverse the atmospheric dipoles oscillate in a plane perpendicular to the sun's rays; in the arc of sky at right angles to the rays a dipole oscillating along the line of sight sends nothing toward you ($\sin^2\theta$ in (11.21)), so **the light received there is polarised perpendicular to the sun's rays**. The redness of the sunset is the other side of the coin: light arriving tangentially crosses a much longer stretch of atmosphere and has lost much of its blue (Griffiths).
+> - Sunlight stimulates atmospheric atoms to oscillate as tiny dipoles; the re-radiated power goes as $\omega^4$ (11.22), so blue is scattered more strongly than red, which is why the sky is blue: for 450 nm against 650 nm the ratio is $(650/450)^4=4.35$, and for 400 nm against 700 nm it is $9.38$.
+> - Because electromagnetic waves are transverse the atmospheric dipoles oscillate in a plane perpendicular to the sun's rays; in the arc of sky at right angles to the rays a dipole oscillating along the line of sight sends nothing toward you ($\sin^2\theta$ in (11.21)), so **the light received there is polarised perpendicular to the sun's rays**.
+> - The redness of the sunset is the other side of the coin: light arriving tangentially crosses a much longer stretch of atmosphere and has lost much of its blue (Griffiths).
 
 ### 2.3 Radiation resistance (Griffiths Problem 11.3, Jackson §9.2)
 <span class="scope-extra-book">extra · book</span>
 
 > [!definition] Definition
-> The **radiation resistance** is the resistance that would dissipate the same average power as the dipole radiates. Griffiths' dipole carries the **uniform** current $I_0=q_0\omega$ along the wire, so $P=\frac12I_0^2R$ with (11.22) gives $R=\frac{\mu_0d^2\omega^2}{6\pi c}=\frac{Z_0(kd)^2}{6\pi}=790\,(d/\lambda)^2\ \Omega$ (the value stated in Problem 11.3). Jackson's **short centre-fed antenna** of length $d\ll\lambda$ carries a current falling linearly from $I_0$ at the gap to zero at the ends (9.25), so the charge per unit length is constant on each arm, $\rho'(z)=\pm2iI_0/\omega d$ (9.26), the dipole moment is $p=-iI_0d/2\omega$ (9.27) (**half** that of the uniform-current dipole), and
+> - The **radiation resistance** is the resistance that would dissipate the same average power as the dipole radiates.
+> - Griffiths' dipole carries the **uniform** current $I_0=q_0\omega$ along the wire, so $P=\frac12I_0^2R$ with (11.22) gives $R=\frac{\mu_0d^2\omega^2}{6\pi c}=\frac{Z_0(kd)^2}{6\pi}=790\,(d/\lambda)^2\ \Omega$ (the value stated in Problem 11.3).
+> - Jackson's **short centre-fed antenna** of length $d\ll\lambda$ carries a current falling linearly from $I_0$ at the gap to zero at the ends (9.25), so the charge per unit length is constant on each arm, $\rho'(z)=\pm2iI_0/\omega d$ (9.26), the dipole moment is $p=-iI_0d/2\omega$ (9.27) (**half** that of the uniform-current dipole), and
 
 $$\frac{dP}{d\Omega}=\frac{Z_0I_0^2}{128\pi^2}(kd)^2\sin^2\theta\ \ (9.28),\qquad P=\frac{Z_0I_0^2}{48\pi}(kd)^2\ \ (9.29),$$
 
 so $R_{\rm rad}=Z_0(kd)^2/24\pi=5(kd)^2\ \Omega$ (Jackson states $R_{\rm rad}=5(kd)^2$ ohms), four times smaller than Griffiths' because the effective dipole moment per unit input current is halved.
 
 > [!example] Worked example 4: radiation resistances compared (🔵)
-> $Z_0=376.7303\ \Omega$ gives the coefficients $Z_0\cdot2\pi/3=789.02$ (Griffiths: "790") and $Z_0/24\pi=4.9965$ (Jackson: "5"). For $d/\lambda=0.01,0.05,0.1$: uniform current $0.0789,\ 1.973,\ 7.890\ \Omega$; triangular current $0.0197,\ 0.493,\ 1.973\ \Omega$ (`ed10_numbers.py` §3). For an ordinary radio wire with $d=5$ cm: at $100$ MHz ($\lambda=3$ m) $R=790(0.05/3)^2=0.22\ \Omega$, at $1$ MHz ($\lambda=300$ m) $R=2.2\times10^{-5}\ \Omega$: negligible compared to ordinary wire resistance, as Griffiths' question suggests.
+> - $Z_0=376.7303\ \Omega$ gives the coefficients $Z_0\cdot2\pi/3=789.02$ (Griffiths: "790") and $Z_0/24\pi=4.9965$ (Jackson: "5").
+> - For $d/\lambda=0.01,0.05,0.1$: uniform current $0.0789,\ 1.973,\ 7.890\ \Omega$; triangular current $0.0197,\ 0.493,\ 1.973\ \Omega$ (`ed10_numbers.py` §3).
+> - For an ordinary radio wire with $d=5$ cm: at $100$ MHz ($\lambda=3$ m) $R=790(0.05/3)^2=0.22\ \Omega$, at $1$ MHz ($\lambda=300$ m) $R=2.2\times10^{-5}\ \Omega$: negligible compared to ordinary wire resistance, as Griffiths' question suggests.
 
 ## 3. Magnetic dipole radiation (Griffiths §11.1.3, Jackson §9.3)
 <span class="scope-taught">taught</span>
@@ -176,7 +196,10 @@ and $\omega b/c$ is precisely the quantity assumed small in approximation 2, her
 ## 4. Radiation from an arbitrary localised source (Griffiths §11.1.4)
 <span class="scope-taught">taught</span>
 
-Now let the charge and current distribution be arbitrary but contained near the origin. The retarded potential is $V=\frac1{4\pi\epsilon_0}\int\frac{\rho(\mathbf r',t-\mathfrak r/c)}{\mathfrak r}d\tau'$ (11.43) with $\mathfrak r=\sqrt{r^2+r'^2-2\mathbf r\cdot\mathbf r'}$ (11.44). Assume (approximation 1) $r'\ll r$ (11.45), so $\mathfrak r\approx r\left(1-\frac{\hat{\mathbf r}\cdot\mathbf r'}r\right)$ and $\frac1{\mathfrak r}\approx\frac1r\left(1+\frac{\hat{\mathbf r}\cdot\mathbf r'}r\right)$ (11.46)-(11.47). Expanding $\rho$ about the retarded time at the origin $t_0=t-r/c$ (11.48),
+- Now let the charge and current distribution be arbitrary but contained near the origin.
+- The retarded potential is $V=\frac1{4\pi\epsilon_0}\int\frac{\rho(\mathbf r',t-\mathfrak r/c)}{\mathfrak r}d\tau'$ (11.43) with $\mathfrak r=\sqrt{r^2+r'^2-2\mathbf r\cdot\mathbf r'}$ (11.44).
+- Assume (approximation 1) $r'\ll r$ (11.45), so $\mathfrak r\approx r\left(1-\frac{\hat{\mathbf r}\cdot\mathbf r'}r\right)$ and $\frac1{\mathfrak r}\approx\frac1r\left(1+\frac{\hat{\mathbf r}\cdot\mathbf r'}r\right)$ (11.46)-(11.47).
+- Expanding $\rho$ about the retarded time at the origin $t_0=t-r/c$ (11.48),
 
 $$\rho(\mathbf r',t-\mathfrak r/c)\approx\rho(\mathbf r',t_0)+\dot\rho(\mathbf r',t_0)\frac{\hat{\mathbf r}\cdot\mathbf r'}c+\cdots\qquad(11.49),$$
 
@@ -199,7 +222,9 @@ $$P_{\rm rad}(t_0)=\frac{\mu_0}{6\pi c}\left[\ddot{\mathbf p}(t_0)\right]^2.$$
 > [!example] Worked example 6: two special cases (Griffiths Example 11.2)
 > (a) For $\mathbf p=p_0\cos(\omega t)$, $\ddot{\mathbf p}=-\omega^2p_0\cos\omega t$ and (11.60) averaged over a cycle ($\langle\cos^2\rangle=\frac12$) gives $\frac{\mu_0p_0^2\omega^4}{12\pi c}$, recovering §2. (b) For a **single point charge** $q$ at position $\mathbf d(t)$, $\mathbf p=q\mathbf d$, $\ddot{\mathbf p}=q\mathbf a$ and (11.61)
 > $$P=\frac{\mu_0q^2a^2}{6\pi c}\qquad\text{(Larmor's formula)},$$
-> proportional to the **square of the acceleration**. Numbers (`ed10_numbers.py` §6): an electron with $a=10^{15}$ m/s$^2$ radiates $5.7083\times10^{-24}$ W; at $10^{18}$ and $10^{20}$ m/s$^2$ the power scales as $a^2$ to $5.7083\times10^{-18}$ and $5.7083\times10^{-14}$ W. The monopole term does not radiate because charge is conserved; if it were not, $V_{\rm mono}=Q(t_0)/4\pi\epsilon_0r$ would give $\mathbf E_{\rm mono}=\dot Q(t_0)\hat{\mathbf r}/4\pi\epsilon_0cr$ (Griffiths). If $\ddot{\mathbf p}=0$ the next term (second order in $r'$) splits into a magnetic dipole and an electric quadrupole contribution; and so on to magnetic quadrupole and electric octopole.
+> - proportional to the **square of the acceleration**.
+> - Numbers (`ed10_numbers.py` §6): an electron with $a=10^{15}$ m/s$^2$ radiates $5.7083\times10^{-24}$ W; at $10^{18}$ and $10^{20}$ m/s$^2$ the power scales as $a^2$ to $5.7083\times10^{-18}$ and $5.7083\times10^{-14}$ W. The monopole term does not radiate because charge is conserved; if it were not, $V_{\rm mono}=Q(t_0)/4\pi\epsilon_0r$ would give $\mathbf E_{\rm mono}=\dot Q(t_0)\hat{\mathbf r}/4\pi\epsilon_0cr$ (Griffiths).
+> - If $\ddot{\mathbf p}=0$ the next term (second order in $r'$) splits into a magnetic dipole and an electric quadrupole contribution; and so on to magnetic quadrupole and electric octopole.
 
 ## 5. Larmor's formula: SI and Gaussian (Griffiths §11.2.1 opening, Jackson §14.2)
 <span class="scope-taught">taught</span>
@@ -208,7 +233,9 @@ Griffiths starts §11.2.1 from the exact fields of a point charge (ED09 (10.72)-
 
 $$\frac{dP}{d\Omega}=\frac{e^2}{4\pi c^3}|\dot{\mathbf v}|^2\sin^2\Theta,\qquad P=\frac{2e^2}{3c^3}|\dot{\mathbf v}|^2\ \ (14.22),$$
 
-with $\Theta$ the angle between $\dot{\mathbf v}$ and $\hat{\mathbf n}$: the characteristic $\sin^2\Theta$ pattern, the radiation polarised in the plane of $\dot{\mathbf v}$ and $\hat{\mathbf n}$. This is the "familiar Larmor result for a nonrelativistic, accelerated charge". **Conversion:** $e^2\to q^2/4\pi\epsilon_0$ gives $P=\frac{2q^2a^2}{3\cdot4\pi\epsilon_0c^3}=\frac{q^2a^2}{6\pi\epsilon_0c^3}=\frac{\mu_0q^2a^2}{6\pi c}$, Griffiths' (11.61) (using $\mu_0\epsilon_0c^2=1$); and $\int\sin^2\Theta\,d\Omega=8\pi/3$ turns (14.21) into (14.22) (numerically $8.377580$ for both).
+- with $\Theta$ the angle between $\dot{\mathbf v}$ and $\hat{\mathbf n}$: the characteristic $\sin^2\Theta$ pattern, the radiation polarised in the plane of $\dot{\mathbf v}$ and $\hat{\mathbf n}$.
+- This is the "familiar Larmor result for a nonrelativistic, accelerated charge".
+- **Conversion:** $e^2\to q^2/4\pi\epsilon_0$ gives $P=\frac{2q^2a^2}{3\cdot4\pi\epsilon_0c^3}=\frac{q^2a^2}{6\pi\epsilon_0c^3}=\frac{\mu_0q^2a^2}{6\pi c}$, Griffiths' (11.61) (using $\mu_0\epsilon_0c^2=1$); and $\int\sin^2\Theta\,d\Omega=8\pi/3$ turns (14.21) into (14.22) (numerically $8.377580$ for both).
 
 ![[fig_ed10_dipole.png|940]]
 *Figure ED10.1. A: the radiation pattern $\langle S\rangle\propto\sin^2\theta$ of an oscillating electric dipole (and, with $\mathbf E\leftrightarrow c\mathbf B$, of a magnetic dipole), seen in a plane containing the axis. B: the relative error of Griffiths' far-field formula (11.18) against the exact retarded fields of a finite dipole falls as $1/kr$ (points: $r=3,10,30,100\,\lambda$). C: near zone to far zone from Jackson's exact (9.18) at $\theta=45^\circ$: $|E_r|$ and $|E_\theta|$ follow the static $(kr)^{-3}$ law for $kr\ll1$; $|E_\theta|$ takes over as $1/kr$ for $kr\gg1$.*
@@ -216,7 +243,9 @@ with $\Theta$ the angle between $\dot{\mathbf v}$ and $\hat{\mathbf n}$: the cha
 > [!example] Worked example 7: does a discharging capacitor radiate? (Griffiths Problem 11.8; 🔵 numbers)
 > A parallel-plate capacitor $C$ with plate separation $d$ and initial charge $\pm Q_0$ discharges through a resistor $R$, $Q=Q_0e^{-t/RC}$. It is a dipole $p=Qd$, so (11.60) gives $P=\frac{\mu_0}{6\pi c}\left(\frac{Q_0d}{(RC)^2}\right)^2e^{-2t/RC}$ and the total radiated energy is $\frac{\mu_0Q_0^2d^2}{12\pi c(RC)^3}$, i.e. a fraction
 > $$\frac{E_{\rm rad}}{Q_0^2/2C}=\frac{\mu_0d^2}{6\pi c\,R^3C^2}$$
-> of the initial energy. For $C=1$ pF, $R=1000\ \Omega$, $d=0.1$ mm ($RC=1$ ns) numerical integration gives $E_{\rm rad}=1.1119\times10^{-15}$ J against $E_0=5.0\times10^{-7}$ J for $Q_0=1$ nC: a fraction $2.2238\times10^{-9}$, equal to the formula (`ed10_numbers.py` §7). Electronics rightly ignores radiative losses in this regime.
+> - of the initial energy.
+> - For $C=1$ pF, $R=1000\ \Omega$, $d=0.1$ mm ($RC=1$ ns) numerical integration gives $E_{\rm rad}=1.1119\times10^{-15}$ J against $E_0=5.0\times10^{-7}$ J for $Q_0=1$ nC: a fraction $2.2238\times10^{-9}$, equal to the formula (`ed10_numbers.py` §7).
+> - Electronics rightly ignores radiative losses in this regime.
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: The oscillating electric dipole: from the static near field to the radiation zone

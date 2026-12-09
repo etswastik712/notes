@@ -18,7 +18,10 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/argh
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!note] Neena 2025 cross-reference (2026-11-13)
-> The 2025 course (Neena) covered this ground too: Neena 2025 **L3** (one-layer and leaky-layer models) and **Tutorial 2** (one- and two-layer models); L7 gives the layer-model temperatures 255/303/335.6 K and 242/288 K, see [[CL10 Global Energy Balance and Meridional Structure]] §7 (`earth-and-climate/climate/lecture-notes-slides/ec2113_neena`, PDFs listed in [[Climate - Course Map]]). This chapter is built from **this year's** Argha/Suhas material, which stays primary here. In the earlier new-source comparison (PROGRESS, 2026-11-07) those lectures were judged to **repeat** this chapter's content; **no Neena-specific content has been added to this chapter** beyond this pointer, and it has **not been re-read line by line** for differences (L3, Tutorial 2, L7). Where a Neena lecture was found to add material, it is added and labelled in the chapter that needed it (for example CL10 §7).
+> - The 2025 course (Neena) covered this ground too: Neena 2025 **L3** (one-layer and leaky-layer models) and **Tutorial 2** (one- and two-layer models); L7 gives the layer-model temperatures 255/303/335.6 K and 242/288 K, see [[CL10 Global Energy Balance and Meridional Structure]] §7 (`earth-and-climate/climate/lecture-notes-slides/ec2113_neena`, PDFs listed in [[Climate - Course Map]]).
+> - This chapter is built from **this year's** Argha/Suhas material, which stays primary here.
+> - In the earlier new-source comparison (PROGRESS, 2026-11-07) those lectures were judged to **repeat** this chapter's content; **no Neena-specific content has been added to this chapter** beyond this pointer, and it has **not been re-read line by line** for differences (L3, Tutorial 2, L7).
+> - Where a Neena lecture was found to add material, it is added and labelled in the chapter that needed it (for example CL10 §7).
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
 > 🟢 **In syllabus (taught)**
@@ -60,7 +63,9 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/argh
 The slides then add the shortwave fluxes (slide 63) and the longwave fluxes (slide 64): the upward surface emission $\sigma T_s^4$, the atmosphere's own emission up and down, and any part of the surface emission that leaks straight through. All models in this chapter come from writing **zero net flux** at each place ([[Zero-Dimensional Energy Balance Model]] applied several times): the top of the atmosphere, the surface, and each layer.
 
 > [!intuition] A heated room with a ceiling
-> The floor is a heater powered by the Sun at a fixed rate $Q$. With no ceiling the floor must radiate exactly $Q$ to space. Put a **ceiling** above it that absorbs the floor's infrared and radiates *half up and half down*: the ceiling's upward half is all that escapes, so it must equal $Q$; its downward half falls back on the floor, which therefore receives $Q$ **plus** the ceiling's return, and must run hotter to give both up. Add more ceilings and the floor gets hotter again. The ceiling does not create energy; it creates an **extra route of delay** that forces the floor to run hotter to push the same power out.
+> - The floor is a heater powered by the Sun at a fixed rate $Q$. With no ceiling the floor must radiate exactly $Q$ to space.
+> - Put a **ceiling** above it that absorbs the floor's infrared and radiates *half up and half down*: the ceiling's upward half is all that escapes, so it must equal $Q$; its downward half falls back on the floor, which therefore receives $Q$ **plus** the ceiling's return, and must run hotter to give both up.
+> - Add more ceilings and the floor gets hotter again. The ceiling does not create energy; it creates an **extra route of delay** that forces the floor to run hotter to push the same power out.
 
 > [!key] Defining the greenhouse effect as a flux
 > $$G\equiv\sigma T_s^4-\mathrm{OLR}\ \ (\approx390-239=151\ \mathrm{W\,m^{-2}}),$$
@@ -83,7 +88,9 @@ $$\sigma T_s^4=\frac{S(1-\alpha)}{4}+\sigma T_a^4=2\sigma T_e^4\ \Rightarrow\ \b
 which is the slide's "$2\sigma T_a^4=\sigma T_s^4$" ([[climate_intro_L1_L6.pdf#page=67|slide 67]]). The result is **48 K above $T_e$**, compared with the observed 33 K, so the opaque layer *overestimates* the greenhouse effect: the real atmosphere is not opaque over the whole infrared (the window, [[Atmospheric Window]]).
 
 > [!intuition] Why exactly 2? Counting the flux
-> The layer must pass **one unit** ($Q$) to space, no matter what. It emits one unit up and one unit down, so the ground receives its own **one** unit of sunlight plus the **one** unit returned: **two** units in total. Because emission goes as $T^4$, the floor's temperature rises by $2^{1/4}=1.19$, not 2: the steep $T^4$ law makes the thermostat stiff ([[CL04 Feedback and Multiple Steady States]]).
+> - The layer must pass **one unit** ($Q$) to space, no matter what.
+> - It emits one unit up and one unit down, so the ground receives its own **one** unit of sunlight plus the **one** unit returned: **two** units in total.
+> - Because emission goes as $T^4$, the floor's temperature rises by $2^{1/4}=1.19$, not 2: the steep $T^4$ law makes the thermostat stiff ([[CL04 Feedback and Multiple Steady States]]).
 
 > [!extra-book]+ 🟡 Extra (book): Wallace & Hobbs Exercise 4.8
 > The same argument, in flux units $F=\sigma T_e^4$, is Exercise 4.8 of Wallace & Hobbs ([[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=138|PDF p.121–122]], Fig. 4.9): "the downward radiation at the surface is $F$ units of solar radiation plus $F$ of longwave from the atmosphere, a total of $2F$ … the temperature of the surface is **303 K, i.e., 48 K higher** than it would be in the absence of an atmosphere". Their $T_e$ is 255 K. The book then adds the second layer (§4) and notes the lowest layer is at the temperature found here.
@@ -91,7 +98,9 @@ which is the slide's "$2\sigma T_a^4=\sigma T_s^4$" ([[climate_intro_L1_L6.pdf#p
 ## 3. Model 2: the leaky layer
 <span class="scope-taught">taught</span> *Argha L6, slides 65–66 (emissivity ε<1, the three balances); Suhas notes Model 2*
 
-Relax $\varepsilon=1$. The layer now has longwave **absorptivity** $\varepsilon\in[0,1]$: it absorbs a fraction $\varepsilon$ of the radiation reaching it and **transmits** the fraction $1-\varepsilon$. By **Kirchhoff's law** (absorptivity = emissivity, [[Blackbody Radiation]]; slide 65) it also emits with efficiency $\varepsilon$: $\varepsilon\sigma T_a^4$ upward and the same downward.
+- Relax $\varepsilon=1$.
+- The layer now has longwave **absorptivity** $\varepsilon\in[0,1]$: it absorbs a fraction $\varepsilon$ of the radiation reaching it and **transmits** the fraction $1-\varepsilon$.
+- By **Kirchhoff's law** (absorptivity = emissivity, [[Blackbody Radiation]]; slide 65) it also emits with efficiency $\varepsilon$: $\varepsilon\sigma T_a^4$ upward and the same downward.
 
 **The three balances** (slide 66, with the surface a blackbody for longwave):
 
@@ -123,7 +132,9 @@ $$\boxed{T_s=\frac{T_e}{(1-\varepsilon/2)^{1/4}}=\Big(\frac{2}{2-\varepsilon}\Bi
 > **(c) Mars.** $T_e=209.8$ K, $T_s=214$ K: $\varepsilon=2[1-(209.8/214)^4]=0.15$; in terms of optical depth (below) $\tau\approx0.16$: a thin, mostly transparent atmosphere ([[CL03 Radiation and Planetary Energy Balance]] §5).
 
 > [!intuition] $T_a$ does not depend on $\varepsilon$. Why?
-> Whatever fraction the layer absorbs, it emits the same fraction in each direction (Kirchhoff). The ratio of *emitted* to *absorbed* power is fixed by $T_a$ alone: $2\varepsilon\sigma T_a^4=\varepsilon\sigma T_s^4$, and $\varepsilon$ cancels. The layer is simply the temperature at which its two-sided emission balances what it takes from below. A thin (small-$\varepsilon$) layer takes and gives little, but it still settles to $0.84\,T_s$.
+> - Whatever fraction the layer absorbs, it emits the same fraction in each direction (Kirchhoff).
+> - The ratio of *emitted* to *absorbed* power is fixed by $T_a$ alone: $2\varepsilon\sigma T_a^4=\varepsilon\sigma T_s^4$, and $\varepsilon$ cancels.
+> - The layer is simply the temperature at which its two-sided emission balances what it takes from below. A thin (small-$\varepsilon$) layer takes and gives little, but it still settles to $0.84\,T_s$.
 
 **Planet check (slide 68).** The slide concludes:
 - the model "**works for Earth (~10⁵ Pa) and Mars**": single-layer values $\varepsilon\approx0.78$ and $0.15$ reproduce the temperatures;
@@ -132,7 +143,8 @@ $$\boxed{T_s=\frac{T_e}{(1-\varepsilon/2)^{1/4}}=\Big(\frac{2}{2-\varepsilon}\Bi
 - "Can we improve the model by having **many layers**?" → §4.
 
 > [!verify] Mars's pressure on slide 68
-> Slide 68 writes Mars's surface pressure as "~10¹ Pa" and slide 39 (L3) as "~10 mbar" (= 10³ Pa). The mean surface pressure of Mars is about **6 mbar ≈ 6×10² Pa**. The conclusion (very thin atmosphere, small $\varepsilon$) is unaffected, but quote 600 Pa.
+> - Slide 68 writes Mars's surface pressure as "~10¹ Pa" and slide 39 (L3) as "~10 mbar" (= 10³ Pa). The mean surface pressure of Mars is about **6 mbar ≈ 6×10² Pa**.
+> - The conclusion (very thin atmosphere, small $\varepsilon$) is unaffected, but quote 600 Pa.
 
 > [!pitfall] The one-layer model gets the *total* right, not the *split*
 > It reproduces the missing OLR $G=152$ W m⁻² by construction (we fitted $\varepsilon$), but its back-radiation $A_\downarrow=\varepsilon\sigma T_a^4=152$ W m⁻² (equal to $G$ in this model; Fig. CL8.2, right) is less than half the observed ≈ 340 W m⁻² at the ground, and even a fully opaque layer could return only 238 W m⁻², because the real surface "sees" the warm lower air (≈ 280 K), not an isothermal layer at 242 K. The layer is not a real level: $T_a$ is an **effective temperature of the whole absorbing column**.
@@ -156,7 +168,10 @@ $$\boxed{T_s=\frac{T_e}{(1-\varepsilon/2)^{1/4}}=\Big(\frac{2}{2-\varepsilon}\Bi
 | $T_s$ (K) | 302.8 | 335.0 | 360.0 | 398.4 | 463.6 | 545.0 |
 
 > [!intuition] A bucket brigade needs a gradient
-> Think of heat passed upward from hand to hand along a chain of people, each of whom can only hand it to the next at a rate set by how much *hotter* they are than the next person. The ground-level worker must handle all the sunlight, so to push it to the person above he must be hotter; the second worker must be hotter than the third, and so on. The more people in the chain, the hotter the bottom of the chain must be to keep the same throughput. Each opaque layer is one more handover, so the ground temperature climbs, and the **steps between layers are largest at the bottom**: $T_k^4=kT_e^4$ means $\Delta T$ grows as the layer index increases.
+> - Think of heat passed upward from hand to hand along a chain of people, each of whom can only hand it to the next at a rate set by how much *hotter* they are than the next person.
+> - The ground-level worker must handle all the sunlight, so to push it to the person above he must be hotter; the second worker must be hotter than the third, and so on.
+> - The more people in the chain, the hotter the bottom of the chain must be to keep the same throughput.
+> - Each opaque layer is one more handover, so the ground temperature climbs, and the **steps between layers are largest at the bottom**: $T_k^4=kT_e^4$ means $\Delta T$ grows as the layer index increases.
 
 ![[fig_cl08_layers.png|760]]
 *Figure CL8.3. Left: the surface temperature against the number of fully opaque layers (script `cl08_layers.py`, an exact numerical solution that reproduces $(N+1)^{1/4}T_e$ to 0.01 K). Right: the layer temperatures for $N=5$. See: the temperature rises steeply downward and the **ground is hotter than the air just above it** (398 K against 381 K): the "radiative discontinuity".*
@@ -172,14 +187,21 @@ $$\boxed{T_s=\frac{T_e}{(1-\varepsilon/2)^{1/4}}=\Big(\frac{2}{2-\varepsilon}\Bi
 Two layers of $\varepsilon=0.5$ give the same surface temperature (289.3 K) as one layer of $\varepsilon=0.8$: *what matters is the total longwave optical depth*, not how it is divided.
 
 > [!extra-beyond]- 🔵 Extra (beyond): from layers to optical depth: the continuum limit
-> For a layer with optical depth $\tau$ the absorptivity is $\varepsilon=1-e^{-\tau}$ ([[CL07 Optical Properties of the Atmosphere]], Kirchhoff). Replace the $N$ steps by a continuous vertical optical depth: the grey-atmosphere radiative equilibrium derived in [[CL09 Radiative-Convective Equilibrium]] gives $T^4(\tau)=\tfrac12T_e^4(1+D\tau)$ with diffusivity factor $D=1.66$, so the ground (just above which the air has the same $T$ up to a jump) has $T_g^4=T_e^4(1+\tfrac D2\tau_s)=T_e^4(1+0.83\,\tau_s)$. Comparing with (CL8.3): **$N+1\leftrightarrow1+0.83\,\tau_s$**, i.e. one opaque layer is worth about **1.2 units of longwave optical depth**. Earth's $\varepsilon=0.78$ ↔ $\tau=1.5$ (≈ 1.3 opaque layers); Venus with $(T_s/T_e)^4=112$ needs $\tau_s\approx134$, of order $10^2$ (a crude estimate; Venus's sunlight is absorbed in cloud, not at the ground).
+> - For a layer with optical depth $\tau$ the absorptivity is $\varepsilon=1-e^{-\tau}$ ([[CL07 Optical Properties of the Atmosphere]], Kirchhoff).
+> - Replace the $N$ steps by a continuous vertical optical depth: the grey-atmosphere radiative equilibrium derived in [[CL09 Radiative-Convective Equilibrium]] gives $T^4(\tau)=\tfrac12T_e^4(1+D\tau)$ with diffusivity factor $D=1.66$, so the ground (just above which the air has the same $T$ up to a jump) has $T_g^4=T_e^4(1+\tfrac D2\tau_s)=T_e^4(1+0.83\,\tau_s)$.
+> - Comparing with (CL8.3): **$N+1\leftrightarrow1+0.83\,\tau_s$**, i.e. one opaque layer is worth about **1.2 units of longwave optical depth**.
+> - Earth's $\varepsilon=0.78$ ↔ $\tau=1.5$ (≈ 1.3 opaque layers); Venus with $(T_s/T_e)^4=112$ needs $\tau_s\approx134$, of order $10^2$ (a crude estimate; Venus's sunlight is absorbed in cloud, not at the ground).
 
-**Why the layers pile up temperature at the bottom, and why that is unphysical.** The sunlight is absorbed at the ground (an assumption), the infrared must climb out through layer after layer, and the ground ends up *much* hotter than the air above it, with a large temperature drop (a steep lapse rate) in the lowest layers. W&H state the consequence: "the radiative equilibrium lapse rate steepens with increasing depth. In effect, radiative transfer becomes less and less efficient at removing the energy absorbed at the surface… **Once the radiative equilibrium lapse rate exceeds the adiabatic lapse rate, convection becomes the primary mode of energy transfer**" ([[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=139|W&H p.122]]). That convection is the subject of [[CL09 Radiative-Convective Equilibrium]]: the surface of Earth is **not** at the radiative-equilibrium temperature (CL09's grey column has the ground at 337 K without convection, 290 K with it).
+- **Why the layers pile up temperature at the bottom, and why that is unphysical.** The sunlight is absorbed at the ground (an assumption), the infrared must climb out through layer after layer, and the ground ends up *much* hotter than the air above it, with a large temperature drop (a steep lapse rate) in the lowest layers.
+- W&H state the consequence: "the radiative equilibrium lapse rate steepens with increasing depth. In effect, radiative transfer becomes less and less efficient at removing the energy absorbed at the surface… **Once the radiative equilibrium lapse rate exceeds the adiabatic lapse rate, convection becomes the primary mode of energy transfer**" ([[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=139|W&H p.122]]).
+- That convection is the subject of [[CL09 Radiative-Convective Equilibrium]]: the surface of Earth is **not** at the radiative-equilibrium temperature (CL09's grey column has the ground at 337 K without convection, 290 K with it).
 
 ## 5. Sensitivity, feedback and CO₂ in the layer model
 <span class="scope-taught">taught</span> *Suhas pre-midsem notes pp.18–19: climate sensitivity and feedbacks (Planck, water vapour, ice–albedo, cloud)* · <span class="scope-extra-book">extra · book</span> *W&H §10.3.2* · <span class="scope-extra-beyond">extra · beyond</span> *forcing as $\Delta\varepsilon$, a water-vapour estimate*
 
-**Planck feedback (taught).** The dominant negative feedback: warming raises emission. Linearising $Q=\sigma T_e^4$: $\partial T/\partial Q=1/(4\sigma T_e^3)=0.27$ K per W m⁻² (the Suhas notes quote 0.26; [[Planck Sensitivity]], [[CL04 Feedback and Multiple Steady States]]). The layer model refines this: since OLR $=\sigma T_s^4(1-\varepsilon/2)$ the relevant slope is $4\sigma T_s^3(1-\varepsilon/2)=3.3$ W m⁻² K⁻¹ at $T_s=288$ K, so $\Lambda_P=0.30$ K per W m⁻² (as found in CL04 for $\varepsilon_{\rm eff}=0.6$).
+- **Planck feedback (taught).** The dominant negative feedback: warming raises emission.
+- Linearising $Q=\sigma T_e^4$: $\partial T/\partial Q=1/(4\sigma T_e^3)=0.27$ K per W m⁻² (the Suhas notes quote 0.26; [[Planck Sensitivity]], [[CL04 Feedback and Multiple Steady States]]).
+- The layer model refines this: since OLR $=\sigma T_s^4(1-\varepsilon/2)$ the relevant slope is $4\sigma T_s^3(1-\varepsilon/2)=3.3$ W m⁻² K⁻¹ at $T_s=288$ K, so $\Lambda_P=0.30$ K per W m⁻² (as found in CL04 for $\varepsilon_{\rm eff}=0.6$).
 
 **The feedback table of the Suhas notes (taught):**
 
@@ -191,7 +213,9 @@ Two layers of $\varepsilon=0.5$ give the same surface temperature (289.3 K) as o
 | cloud | uncertain | albedo cooling vs infrared trapping | largest source of model spread |
 
 > [!extra-book]+ 🟡 Extra (book): the water-vapour feedback factor (W&H §10.3.2)
-> At constant relative humidity the saturation vapour pressure rises ≈ 7 % K⁻¹ ([[Clausius-Clapeyron Relation]]), and the feedback factor is **$f\approx0.5$**, i.e. a gain $1/(1-f)=2$ ([[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=464|W&H p.447]]). Because of the nonlinearity of Clausius–Clapeyron, the feedback strengthens with temperature; if tropical SST rose from 28 °C to above 60 °C the factor would approach 1 and set up a **runaway greenhouse**, possibly the fate of Venus. These are the factors $f_i$ of [[Climate Feedback Factor]]; [[Water-Vapour Feedback]].
+> - At constant relative humidity the saturation vapour pressure rises ≈ 7 % K⁻¹ ([[Clausius-Clapeyron Relation]]), and the feedback factor is **$f\approx0.5$**, i.e. a gain $1/(1-f)=2$ ([[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=464|W&H p.447]]).
+> - Because of the nonlinearity of Clausius–Clapeyron, the feedback strengthens with temperature; if tropical SST rose from 28 °C to above 60 °C the factor would approach 1 and set up a **runaway greenhouse**, possibly the fate of Venus.
+> - These are the factors $f_i$ of [[Climate Feedback Factor]]; [[Water-Vapour Feedback]].
 
 **CO₂ doubling in the layer model.** *(🔵 beyond; derived here.)* A doubling of CO₂ gives a radiative forcing of about **3.7 W m⁻²** at the tropopause (empirical fit $\Delta F=5.35\ln(C/C_0)$, Myhre et al. 1998: $5.35\ln2=3.71$). In the layer model the forcing is **a rise in absorptivity** $\varepsilon$ at fixed temperatures: it reduces OLR by $\Delta\mathrm{OLR}=-\tfrac12\sigma T_s^4\,\Delta\varepsilon$, so
 
@@ -213,12 +237,16 @@ $$\Delta T_s=\frac{F}{4\sigma T_s^3(1-\varepsilon/2)}=\frac{3.7}{3.3}=\mathbf{1.
 — the same order as W&H's 0.5 (and ≈ 0.5–0.6 in climate models, [[Climate Feedback Factor]]). The total sensitivity is $\Lambda=\Lambda_P/(1-f)$ ([[Linearisation and Sensitivity]]): for $f=0.5$, **$\Delta T=1.1/(1-0.5)=2.2$ K per doubling**, the number found in CL04. The layer model supplies the *structure* of the feedback; it cannot supply the lapse-rate, cloud and ice-albedo contributions (there is no vertical structure or surface type).
 
 > [!intuition] The thermostat and its amplifier
-> The Planck response is the thermostat: heat the planet and it radiates harder. Water vapour is an **amplifier wired in parallel**: warming adds vapour, vapour thickens the blanket (higher $\varepsilon$), the thicker blanket warms the surface further. It is a positive feedback (an echo, $f=0.5$ ⇒ each loop adds half as much as the previous, the total is twice the initial kick), but not a runaway as long as $f<1$.
+> - The Planck response is the thermostat: heat the planet and it radiates harder.
+> - Water vapour is an **amplifier wired in parallel**: warming adds vapour, vapour thickens the blanket (higher $\varepsilon$), the thicker blanket warms the surface further.
+> - It is a positive feedback (an echo, $f=0.5$ ⇒ each loop adds half as much as the previous, the total is twice the initial kick), but not a runaway as long as $f<1$.
 
 ## 6. Reading the model: emission height and its limits
 <span class="scope-taught">taught</span> *synthesis of slide 68* · <span class="scope-extra-beyond">extra · beyond</span> *emission-height view*
 
-**Emission height.** Seen from space the planet radiates at $T_e$ from some effective height $z_e$ (≈ 5 km) above a surface at $T_s$. If the temperature falls with height at the lapse rate $\Gamma\approx6.5$ K km⁻¹, then $T_s\approx T_e+\Gamma z_e$ and the greenhouse effect is $G\approx\Gamma z_e$: $(288-255)/6.5\approx5$ km ✓. Increasing $\varepsilon$ raises $z_e$ (the opaque layer is higher), and the surface warms by $\Delta T_s=\Gamma\,\Delta z_e$: for the 1.1 K of §5 this needs $\Delta z_e=1.1/6.5\approx170$ m. *The one-layer model hides this inside $\varepsilon$; CL09 makes it explicit.*
+- **Emission height.** Seen from space the planet radiates at $T_e$ from some effective height $z_e$ (≈ 5 km) above a surface at $T_s$.
+- If the temperature falls with height at the lapse rate $\Gamma\approx6.5$ K km⁻¹, then $T_s\approx T_e+\Gamma z_e$ and the greenhouse effect is $G\approx\Gamma z_e$: $(288-255)/6.5\approx5$ km ✓.
+- Increasing $\varepsilon$ raises $z_e$ (the opaque layer is higher), and the surface warms by $\Delta T_s=\Gamma\,\Delta z_e$: for the 1.1 K of §5 this needs $\Delta z_e=1.1/6.5\approx170$ m. *The one-layer model hides this inside $\varepsilon$; CL09 makes it explicit.*
 
 > [!extra-beyond]- 🔵 Extra (beyond): consistency checks between CL03, CL04, CL07 and CL08
 > 1. $T_s=T_e\varepsilon_{\rm eff}^{-1/4}$ with $\varepsilon_{\rm eff}=0.6$ gives 289.3 K (CL03, CL04) and equals Eq. (CL8.2) with $\varepsilon=0.8$ ✓; with the exact $\varepsilon=0.78$ ($\varepsilon_{\rm eff}=0.61$) it gives the observed 288 K ✓.

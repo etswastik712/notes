@@ -17,7 +17,8 @@ tags: [subject/thermo, type/chapter, src/book, src/own-notes, status/draft]
 *Elementary on-ramp (counting microstates, the postulate of equal a priori probabilities, simulations): [[TH09 Microstates Macrostates and Multiplicity]]; read it first if the large-number machinery below feels abstract.*
 
 > [!info] Source and approach
-> Follows **Kardar, *Statistical Physics of Particles*, Ch. 2** (printed pp. 35–56; PDF page = printed + 12: [[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=47|PDF p.47 ff.]]), with the thermodynamic motivation from **Pathria and Beale §1.1** and the information theory from **Kardar §2.7**. The material overlaps the probability course ([[PR06 Moments Generating Functions and Limit Theorems]]) on purpose: here the point is not the theorem but **what happens to a probability when $N\sim10^{23}$**. Every number is recomputed in `scripts/sm_numbers.py`; figure `scripts/fig_sm01.py`. No course is behind this chapter, so there are no taught/extra labels, only the Provenance table at the end.
+> - Follows **Kardar, *Statistical Physics of Particles*, Ch. 2** (printed pp. 35–56; PDF page = printed + 12: [[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=47|PDF p.47 ff.]]), with the thermodynamic motivation from **Pathria and Beale §1.1** and the information theory from **Kardar §2.7**. The material overlaps the probability course ([[PR06 Moments Generating Functions and Limit Theorems]]) on purpose: here the point is not the theorem but **what happens to a probability when $N\sim10^{23}$**.
+> - Every number is recomputed in `scripts/sm_numbers.py`; figure `scripts/fig_sm01.py`. No course is behind this chapter, so there are no taught/extra labels, only the Provenance table at the end.
 
 > [!tip] Start here (first read)
 > - **The picture.** A glass of water has $10^{25}$ molecules, each with a position and a velocity. Nobody can or wants to follow them; we want a handful of numbers (energy, pressure, magnetisation). Statistical mechanics says: *treat the microscopic state as random, and ask what the average and the fluctuation of the few numbers we care about are*. This chapter is the toolbox for that: the average of a sum of $N$ things has relative fluctuation $1/\sqrt N$ (so $10^{-11.5}$ for a mole, which is why thermodynamics is deterministic); the *probability* of an unusual value is $e^{-N\times\text{something}}$ (so unusual values never happen); sums over $e^{N}$ terms are dominated by one term; and the logarithm of "number of ways" is the **entropy**.
@@ -54,7 +55,9 @@ flowchart LR
 
 ## 1. Why a theory of $10^{23}$ things is a theory of probability
 
-A **microstate** says where every particle is and how fast it moves; a **macrostate** says only a few numbers ($E,V,N,\mathbf M,\dots$). Many microstates make one macrostate; which one the system happens to be in is, for our purposes, random. Three kinds of $N$-dependence appear in the thermodynamic limit ([[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=59|K §2.6, p.47]]):
+- A **microstate** says where every particle is and how fast it moves; a **macrostate** says only a few numbers ($E,V,N,\mathbf M,\dots$).
+- Many microstates make one macrostate; which one the system happens to be in is, for our purposes, random.
+- Three kinds of $N$-dependence appear in the thermodynamic limit ([[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=59|K §2.6, p.47]]):
 
 | kind | scaling | examples |
 |---|---|---|
@@ -65,10 +68,15 @@ A **microstate** says where every particle is and how fast it moves; a **macrost
 Other scalings are not forbidden but rare in practice: the Coulomb energy of $N$ ions at fixed density would go as $Q^2/R\sim N^{5/3}$, but charges are screened by counter-ions and the energy is extensive after all (SM29, planned); the gravitational energy of a star is *not* screened, and the thermodynamics of self-gravitating systems is correspondingly strange (negative specific heats: [[SM07 Equipartition the Virial Theorem and Magnetic Systems]] §4).
 
 > [!intuition] Why "exponential" is the word that matters
-> Multiply the number of ways by 2 for each of $N$ spins and you get $2^N$. Doubling $N$ *squares* the number of states. Compare two macrostates whose entropies per particle differ by even $10^{-3}$: their state counts differ by $e^{10^{-3}N}=e^{6\times10^{20}}$ for a mole ($N=6\times10^{23}$). A system lives in the macrostate with the most microstates because the alternatives are not merely rarer, they are *incomparably* rarer. All of §5–§7 is a calculus for these numbers.
+> - Multiply the number of ways by 2 for each of $N$ spins and you get $2^N$. Doubling $N$ *squares* the number of states.
+> - Compare two macrostates whose entropies per particle differ by even $10^{-3}$: their state counts differ by $e^{10^{-3}N}=e^{6\times10^{20}}$ for a mole ($N=6\times10^{23}$).
+> - A system lives in the macrostate with the most microstates because the alternatives are not merely rarer, they are *incomparably* rarer.
+> - All of §5–§7 is a calculus for these numbers.
 
 > [!example] A first exponential (recomputed)
-> $N$ molecules, each equally likely to be in the left or right half of a box. The probability that **all** are in the left half is $2^{-N}$: $2^{-20}=9.5\times10^{-7}$; $2^{-100}=7.9\times10^{-31}$; for $N=N_A$ it is $e^{-4.2\times10^{23}}$. The *forbidden* in the second law is not forbidden by dynamics; it is forbidden by $e^{-N}$ (compare [[TH06 From Kinetic Theory to Statistical Mechanics]] §5).
+> - $N$ molecules, each equally likely to be in the left or right half of a box.
+> - The probability that **all** are in the left half is $2^{-N}$: $2^{-20}=9.5\times10^{-7}$; $2^{-100}=7.9\times10^{-31}$; for $N=N_A$ it is $e^{-4.2\times10^{23}}$.
+> - The *forbidden* in the second law is not forbidden by dynamics; it is forbidden by $e^{-N}$ (compare [[TH06 From Kinetic Theory to Statistical Mechanics]] §5).
 
 ### 1.1 What "probability" means here, and why it hardly matters at large $N$
 Statistical mechanics uses three readings of "probability", and textbooks slide between them:
@@ -76,7 +84,9 @@ Statistical mechanics uses three readings of "probability", and textbooks slide 
 - **Ensemble (Gibbs).** The probability is the fraction of an imagined ensemble of identical copies; averages are ensemble averages.
 - **Inference (Jaynes).** The probability is a rational degree of belief, constrained by what is known; the Boltzmann distribution is the one that assumes *least* beyond the energy (§7.7).
 
-For a macroscopic observable all three give the same number, because its relative fluctuation is $1/\sqrt N\approx10^{-12}$: the distribution is a delta function to twelve digits whatever its interpretation. The readings differ only (i) in the **tails** (large deviations, §6), where "never observed" and "probability $e^{-10^{23}}$" are equivalent in practice, and (ii) for **small systems** (a colloidal particle, a single molecule in an optical trap, a few hundred atoms), where the time average of one system is what you measure and whether it equals the ensemble average is a real, testable question (it does for an ergodic system, SM02 §3). Throughout Part II the working rule is: *use ensembles to compute, time averages to measure, and remember that the two agree because $N$ is large.*
+- For a macroscopic observable all three give the same number, because its relative fluctuation is $1/\sqrt N\approx10^{-12}$: the distribution is a delta function to twelve digits whatever its interpretation.
+- The readings differ only (i) in the **tails** (large deviations, §6), where "never observed" and "probability $e^{-10^{23}}$" are equivalent in practice, and (ii) for **small systems** (a colloidal particle, a single molecule in an optical trap, a few hundred atoms), where the time average of one system is what you measure and whether it equals the ensemble average is a real, testable question (it does for an ergodic system, SM02 §3).
+- Throughout Part II the working rule is: *use ensembles to compute, time averages to measure, and remember that the two agree because $N$ is large.*
 
 ## 2. Random variables, cumulants and Wick's theorem
 
@@ -90,7 +100,16 @@ $$M(t)=\langle e^{tx}\rangle=\sum_{n\ge0}\frac{t^n}{n!}\langle x^n\rangle,\qquad
 The coefficients $\kappa_n=\langle x^n\rangle_c$ are the **cumulants** (or connected moments). Kardar works with the *characteristic function* $\tilde p(k)=\langle e^{-ikx}\rangle$ ([[Characteristic Function]]), which is $M(t)$ at $t=-ik$ and always exists; nothing below changes except the factor $(-i)^n$.
 
 > [!derivation] Derivation · Cumulants in terms of moments (to fourth order)
-> Expand $\ln(1+u)=u-u^2/2+u^3/3-\dots$ with $u=M-1=t\langle x\rangle+\tfrac{t^2}2\langle x^2\rangle+\tfrac{t^3}6\langle x^3\rangle+\tfrac{t^4}{24}\langle x^4\rangle+\dots$ and collect powers of $t$:
+> Expand $\ln(1+u)=u-u^2/2+u^3/3-\dots$ with $u=M-1=t\langle x\rangle+\tfrac{t^2}2\langle x^2\rangle+\tfrac{t^3}6\langle x^3\rangle+\tfrac{t^4}{24}\langle x^4\rangle+\dots$. To see which products enter each order, centre $x$ first. Write $y=x-\mu$, $m_j=\langle y^j\rangle$ and $\langle y\rangle=0$. The generating functions satisfy $M_x(t)=e^{\mu t}M_y(t)$, so $\log M_x=\mu t+\log M_y$.
+> $$
+> \begin{aligned}
+> v=M_y-1&=\tfrac12m_2t^2+\tfrac16m_3t^3+\tfrac1{24}m_4t^4+O(t^5),\\
+> v^2&=\tfrac14m_2^2t^4+O(t^5),\qquad v^3=O(t^6),\\
+> \log M_x&=\mu t+v-\tfrac12v^2+O(t^5)\\
+> &=\mu t+\tfrac12m_2t^2+\tfrac16m_3t^3+\tfrac1{24}(m_4-3m_2^2)t^4+O(t^5).
+> \end{aligned}
+> $$
+> Compare coefficients with $\log M_x=\sum_{j\ge1}\kappa_jt^j/j!$. The factor three comes from $24/(2\cdot4)$ in the squared term. This gives
 > $$\kappa_1=\langle x\rangle,\quad\kappa_2=\langle x^2\rangle-\langle x\rangle^2=\sigma^2,\quad\kappa_3=\langle(x-\mu)^3\rangle,\quad\kappa_4=\langle(x-\mu)^4\rangle-3\sigma^4 .$$
 > So $\kappa_1$ is the mean, $\kappa_2$ the variance, $\kappa_3/\sigma^3$ the **skewness**, $\kappa_4/\sigma^4$ the **excess kurtosis**. Inverting, for a zero-mean variable $\langle x^4\rangle=\kappa_4+3\kappa_2^2$: a fourth moment is a "connected" part plus all ways of pairing the variable with itself.
 
@@ -114,14 +133,18 @@ For *dependent* variables the cross cumulants $\langle x_ix_j\rangle_c=\langle x
 
 Because all connected moments beyond the second vanish, every moment of a zero-mean Gaussian is built from pairings of the variance. This is **Wick's theorem** ([[Wick's Theorem]]):
 $$\langle x^{2k}\rangle=(2k-1)!!\,\sigma^{2k},\qquad\langle x^4\rangle=3\sigma^4,\qquad\langle x^6\rangle=15\sigma^6 ,$$
-and for several zero-mean jointly Gaussian variables $\langle x_ax_bx_cx_d\rangle=C_{ab}C_{cd}+C_{ac}C_{bd}+C_{ad}C_{bc}$ ([[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=57|K §2.4, p.45]]). *Proof for one variable:* from $M(t)=e^{\sigma^2t^2/2}=\sum_k\frac{(\sigma^2t^2/2)^k}{k!}$ the coefficient of $t^{2k}/(2k)!$ is $\frac{(2k)!}{2^kk!}\sigma^{2k}=(2k-1)!!\,\sigma^{2k}$ because $\frac{(2k)!}{2^kk!}$ is the number of ways to split $2k$ objects into $k$ pairs. In field theory the same statement is the rule that all Feynman diagrams of a free field are products of propagators.
+- and for several zero-mean jointly Gaussian variables $\langle x_ax_bx_cx_d\rangle=C_{ab}C_{cd}+C_{ac}C_{bd}+C_{ad}C_{bc}$ ([[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=57|K §2.4, p.45]]).
+- *Proof for one variable:* from $M(t)=e^{\sigma^2t^2/2}=\sum_k\frac{(\sigma^2t^2/2)^k}{k!}$ the coefficient of $t^{2k}/(2k)!$ is $\frac{(2k)!}{2^kk!}\sigma^{2k}=(2k-1)!!\,\sigma^{2k}$ because $\frac{(2k)!}{2^kk!}$ is the number of ways to split $2k$ objects into $k$ pairs.
+- In field theory the same statement is the rule that all Feynman diagrams of a free field are products of propagators.
 
 ### 2.4 Moments from cumulants: the sum over partitions
 Expanding $M(t)=e^{K(t)}$ with $K=\sum_k\kappa_kt^k/k!$ gives the **moment–cumulant formula**
 $$\langle x^n\rangle=\sum_{\pi\in\Pi_n}\ \prod_{B\in\pi}\kappa_{|B|},$$
 a sum over all **set partitions** $\pi$ of $\{1,\dots,n\}$, one factor $\kappa_{|B|}$ for each block $B$. *Why:* the coefficient of $t^n/n!$ in $\sum_mK^m/m!$ counts the ways to split $n$ labelled objects into unlabelled blocks (the $1/m!$ removes the ordering of the blocks; the $1/k!$ in each $K$ is absorbed by the labelled counting). The fourth moment has $B_4=15$ partitions:
 $$\langle x^4\rangle=\underbrace{\kappa_4}_{\{1234\}}+\underbrace{4\kappa_3\kappa_1}_{\{123\}\{4\}}+\underbrace{3\kappa_2^2}_{\{12\}\{34\}}+\underbrace{6\kappa_2\kappa_1^2}_{\{12\}\{3\}\{4\}}+\underbrace{\kappa_1^4}_{\text{singletons}}\qquad(1+4+3+6+1=15).$$
-For a zero-mean Gaussian only blocks of size 2 survive and the $3$ pairings of Wick's theorem remain. *Check:* an exponential variable of rate 1 has $\kappa_n=(n-1)!$, so $\langle x^4\rangle=6+4\cdot2\cdot1+3+6+1=24=4!$ ✓; a Poisson variable has $\kappa_n=\lambda$ and $\langle x^4\rangle=\lambda^4+6\lambda^3+7\lambda^2+\lambda$. **Cumulants are the *connected* parts** of the moments: a block is a cluster of variables that cannot be factorised. This is the origin of the connected diagrams (Mayer clusters) in the virial expansion of interacting gases (SM14, planned) and of the Feynman diagrams of field theory.
+- For a zero-mean Gaussian only blocks of size 2 survive and the $3$ pairings of Wick's theorem remain.
+- *Check:* an exponential variable of rate 1 has $\kappa_n=(n-1)!$, so $\langle x^4\rangle=6+4\cdot2\cdot1+3+6+1=24=4!$ ✓; a Poisson variable has $\kappa_n=\lambda$ and $\langle x^4\rangle=\lambda^4+6\lambda^3+7\lambda^2+\lambda$. **Cumulants are the *connected* parts** of the moments: a block is a cluster of variables that cannot be factorised.
+- This is the origin of the connected diagrams (Mayer clusters) in the virial expansion of interacting gases (SM14, planned) and of the Feynman diagrams of field theory.
 
 ## 3. The three distributions of statistical mechanics: binomial, Poisson, Gaussian
 
@@ -166,10 +189,20 @@ Three facts to keep:
 3. The first correction is controlled by the third and fourth cumulants: skewness falls as $N^{-1/2}$ and excess kurtosis as $N^{-1}$ (Problem 10). Tails are *always* non-Gaussian at large enough distance (§6).
 
 > [!example] 100 spins (recomputed)
-> $N=100$ spins $\pm1$, $n$ = number up, $\sigma_n=\sqrt N/2=5$. Exact $P(n=50)=\binom{100}{50}2^{-100}=0.07959$; Gaussian $1/\sqrt{2\pi\cdot25}=0.07979$ (0.25 % high). $P(45\le n\le55)=0.7287$ exactly; Gaussian with the continuity correction ($\pm5.5$): 0.7287. Relative width $\sigma_n/\langle n\rangle=0.10$; for a mole it is $\sqrt{N_A}/2/(N_A/2)=1.3\times10^{-12}$.
+> - $N=100$ spins $\pm1$, $n$ = number up,
+>
+>   $$
+>   \begin{aligned}
+>   \sigma_n&=\sqrt N/2\\
+>   &=5
+>   \end{aligned}.
+>   $$
+> - Exact $P(n=50)=\binom{100}{50}2^{-100}=0.07959$; Gaussian $1/\sqrt{2\pi\cdot25}=0.07979$ (0.25 % high). $P(45\le n\le55)=0.7287$ exactly; Gaussian with the continuity correction ($\pm5.5$): 0.7287.
+> - Relative width $\sigma_n/\langle n\rangle=0.10$; for a mole it is $\sqrt{N_A}/2/(N_A/2)=1.3\times10^{-12}$.
 
 > [!intuition] Why many independent sums have a Gaussian centre
-> Each term contributes a little skew, a little kurtosis, and so on; a sum of $N$ terms has $N$ times as much, but the *spread* in units of the standard deviation grows only as $\sqrt N$, so in those units the skew is diluted by $N^{-1/2}$, the kurtosis by $N^{-1}$. Whatever is left is a parabola in $\ln p$, i.e. a Gaussian. The pattern "connected moments of order $n$ scale as $N^{1-n/2}$" is the template for every large-$N$ expansion in Part II.
+> - Each term contributes a little skew, a little kurtosis, and so on; a sum of $N$ terms has $N$ times as much, but the *spread* in units of the standard deviation grows only as $\sqrt N$, so in those units the skew is diluted by $N^{-1/2}$, the kurtosis by $N^{-1}$.
+> - Whatever is left is a parabola in $\ln p$, i.e. a Gaussian. The pattern "connected moments of order $n$ scale as $N^{1-n/2}$" is the template for every large-$N$ expansion in Part II.
 
 ### 4.2 The Gaussian of the sum is also the Gaussian of the vector
 For several variables the same argument gives the **joint Gaussian**
@@ -179,7 +212,9 @@ $C$ is symmetric and positive definite; its determinant is the product of its ei
 ### 4.3 When the central limit theorem fails: Cauchy and Lévy
 If the single-variable density falls like $|x|^{-1-\alpha}$ with $0<\alpha\le2$ then $\langle x^2\rangle=\infty$ and $K(t)$ does not exist near zero. The characteristic function has a **non-analytic** small-$k$ behaviour $\tilde p_1(k)\approx1-a|k|^\alpha$, so for the sum
 $$\ln\tilde p_X(k)=N\ln\tilde p_1(k)\approx-Na|k|^\alpha\ \Rightarrow\ y=X/N^{1/\alpha}\ \text{has}\ \tilde p_y(k)=e^{-a|k|^\alpha},$$
-a **Lévy stable law** ([[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=58|K pp.46–47]]). The case $\alpha=1$ is the **Cauchy** (Lorentzian) distribution $p(x)=\frac{a/\pi}{x^2+a^2}$ ([[Cauchy Distribution]]): the *mean of $N$ Cauchy variables has exactly the same distribution as one*, for every $N$, because $\tilde p_{\bar x}(k)=\big(e^{-a|k|/N}\big)^N=e^{-a|k|}$. Averaging does not help.
+- a **Lévy stable law** ([[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=58|K pp.46–47]]).
+- The case $\alpha=1$ is the **Cauchy** (Lorentzian) distribution $p(x)=\frac{a/\pi}{x^2+a^2}$ ([[Cauchy Distribution]]): the *mean of $N$ Cauchy variables has exactly the same distribution as one*, for every $N$, because $\tilde p_{\bar x}(k)=\big(e^{-a|k|/N}\big)^N=e^{-a|k|}$.
+- Averaging does not help.
 
 > [!example] Simulation (recomputed; Fig. SM1.1C)
 > 1000 replicates for each $N$: the half-width of the middle 50 % of the sample mean is $0.6745/\sqrt N$ for Gaussian variables (from 0.67 at $N=1$ to 0.0067 at $N=10^4$) but stays at $1.0$ for Cauchy variables for **every** $N$ from 1 to 10 000. The fraction with $|\bar x|>10$ is 0.062, 0.069, 0.066, 0.067 for $N=1,10,100,10^4$; theory $1-\tfrac2\pi\arctan10=0.0635$.
@@ -190,7 +225,9 @@ a **Lévy stable law** ([[Mehran Kardar - Statistical Physics of Particles (2007
 ### 4.4 How fast, and how wrong: Berry–Esseen and Edgeworth
 The CLT is a limit; how good is it at finite $N$?
 
-**A rigorous bound (Berry–Esseen, quoted).** For i.i.d. variables with $\rho=\langle|x-\mu|^3\rangle<\infty$, $\ \sup_y|F_N(y)-\Phi(y)|\le C\,\rho/(\sigma^3\sqrt N)$ with $C<0.48$. The error is **$O(N^{-1/2})$** and is controlled by the *third* cumulant. For fair coins $\rho/\sigma^3=1$: at $N=100$ the bound is $0.048$ and the true supremum is $0.040$ (half the largest atom of the discrete distribution, $\tfrac12P(n=50)$).
+- **A rigorous bound (Berry–Esseen, quoted).** For i.i.d. variables with $\rho=\langle|x-\mu|^3\rangle<\infty$, $\ \sup_y|F_N(y)-\Phi(y)|\le C\,\rho/(\sigma^3\sqrt N)$ with $C<0.48$.
+- The error is **$O(N^{-1/2})$** and is controlled by the *third* cumulant.
+- For fair coins $\rho/\sigma^3=1$: at $N=100$ the bound is $0.048$ and the true supremum is $0.040$ (half the largest atom of the discrete distribution, $\tfrac12P(n=50)$).
 
 **An asymptotic series (Edgeworth).** Now standardise to unit variance, $y=(X-N\kappa_1)/\sqrt{N\kappa_2}$ (§4.1 divided only by $\sqrt N$, so there $y$ had variance $\kappa_2$). Keep the next terms of $K_y(t)=\tfrac12t^2+\frac{\gamma_1t^3}{6\sqrt N}+\frac{\gamma_2t^4}{24N}+\cdots$ (with $\gamma_1=\kappa_3/\kappa_2^{3/2}$ the skewness and $\gamma_2=\kappa_4/\kappa_2^2$ the excess kurtosis of *one* variable) and invert term by term; $t^n\leftrightarrow(-\partial_y)^n$ acting on $\phi(y)$ gives the (probabilists') Hermite polynomials $He_n$ ([[Probabilists' Hermite Polynomials]]):
 $$p(y)=\phi(y)\Big[1+\frac{\gamma_1}{6\sqrt N}He_3(y)+\frac1N\Big(\frac{\gamma_2}{24}He_4(y)+\frac{\gamma_1^2}{72}He_6(y)\Big)+O(N^{-3/2})\Big],\qquad F(y)\simeq\Phi(y)-\frac{\gamma_1}{6\sqrt N}(y^2-1)\phi(y)+\dots$$
@@ -226,7 +263,9 @@ because $\ln\mathcal N/N\to0$ ([[Mehran Kardar - Statistical Physics of Particle
 ### 5.2 The saddle point (Laplace) method
 For an integral $\mathcal I=\int\mathrm dx\,e^{N\varphi(x)}$ with $\varphi$ having a single maximum at $x^*$ ($\varphi'(x^*)=0$, $\varphi''(x^*)<0$) expand to second order:
 $$\mathcal I\approx e^{N\varphi(x^*)}\int\mathrm dx\,e^{-\frac N2|\varphi''(x^*)|(x-x^*)^2}=\boxed{\ e^{N\varphi(x^*)}\sqrt{\frac{2\pi}{N|\varphi''(x^*)|}}\ }\Big(1+O(\tfrac1N)\Big),$$
-extending the limits to $\pm\infty$ because the Gaussian is negligible outside a neighbourhood of width $N^{-1/2}$ ([[Saddle Point Method]]; [[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=60|K pp.48–49]]). A second, lower maximum at $x'$ adds a contribution smaller by $e^{-N[\varphi(x^*)-\varphi(x')]}$: negligible. For a complex integrand the same method deforms the path through a *saddle* of $\varphi$ in the complex plane, which is the form used to invert Laplace transforms in SM03.
+- extending the limits to $\pm\infty$ because the Gaussian is negligible outside a neighbourhood of width $N^{-1/2}$ ([[Saddle Point Method]]; [[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=60|K pp.48–49]]).
+- A second, lower maximum at $x'$ adds a contribution smaller by $e^{-N[\varphi(x^*)-\varphi(x')]}$: negligible.
+- For a complex integrand the same method deforms the path through a *saddle* of $\varphi$ in the complex plane, which is the form used to invert Laplace transforms in SM03.
 
 ### 5.3 Stirling's formula in three lines
 > [!derivation] Derivation · $N!$ from the Gamma function
@@ -244,7 +283,9 @@ extending the limits to $\pm\infty$ because the Gaussian is negligible outside a
 > | 100 | 363.739 | 3.222 | 0.00083 | 0.083 % |
 > | 1000 | 5912.128 | 4.373 | 0.000083 | 0.0083 % |
 >
-> The *relative* error of $\ln N!$ from the crude form $N\ln N-N$ is 0.89 % at $N=100$ and $7\times10^{-4}$ at $N=1000$. That is what the physicist needs: for $N\sim10^{23}$, $\ln N!$ per particle is $\ln N-1$ with error $\ln N/N\sim10^{-22}$. The *prefactor* $\sqrt{2\pi N}$ matters only for **probabilities** (§6) and for sub-extensive corrections.
+> - The *relative* error of $\ln N!$ from the crude form $N\ln N-N$ is 0.89 % at $N=100$ and $7\times10^{-4}$ at $N=1000$.
+> - That is what the physicist needs: for $N\sim10^{23}$, $\ln N!$ per particle is $\ln N-1$ with error $\ln N/N\sim10^{-22}$.
+> - The *prefactor* $\sqrt{2\pi N}$ matters only for **probabilities** (§6) and for sub-extensive corrections.
 
 ### 5.4 The binomial coefficient and the entropy function
 With Stirling, for $n=xN$ ($0<x<1$):
@@ -269,7 +310,9 @@ $$N!=\sqrt{2\pi N}\Big(\frac Ne\Big)^N\Big[1+\frac1{12N}+\frac1{288N^2}-\dots\Bi
 ### 6.1 The coin
 The probability that $N$ fair coins give a fraction $m$ of heads is $\binom N{mN}2^{-N}$, and §5.4 gives
 $$P(m)\approx\frac{e^{-NI(m)}}{\sqrt{2\pi Nm(1-m)}},\qquad\boxed{\ I(m)=\ln2-s(m)=\ln2+m\ln m+(1-m)\ln(1-m)\ }$$
-The **rate function** $I(m)$ is $\ge0$, zero only at $m=\tfrac12$, and $\to\ln2$ at $m\to0,1$ (all tails: $P=2^{-N}$, as in §1). Near $\tfrac12$ it is parabolic: $I\approx2(m-\tfrac12)^2$, which reproduces the Gaussian of the CLT with $\sigma^2=1/4N$. The exponential form $P\sim e^{-NI(m)}$ with a *non-quadratic* $I$ is the **large-deviation principle** ([[Large Deviation Principle]]).
+- The **rate function** $I(m)$ is $\ge0$, zero only at $m=\tfrac12$, and $\to\ln2$ at $m\to0,1$ (all tails: $P=2^{-N}$, as in §1).
+- Near $\tfrac12$ it is parabolic: $I\approx2(m-\tfrac12)^2$, which reproduces the Gaussian of the CLT with $\sigma^2=1/4N$.
+- The exponential form $P\sim e^{-NI(m)}$ with a *non-quadratic* $I$ is the **large-deviation principle** ([[Large Deviation Principle]]).
 
 ![[fig_sm01_limits.png]]
 *(Panel D above: dots $-\tfrac1N\ln P$ for $N=20,100,1000$ converge to the black rate function; the Gaussian parabola underestimates $I$, hence overestimates the tail, away from $\tfrac12$.)*
@@ -291,14 +334,23 @@ The **rate function** $I(m)$ is $\ge0$, zero only at $m=\tfrac12$, and $\to\ln2$
 > *Why a supremum.* The inversion contour runs parallel to the imaginary $t$-axis through the real point $t^*$, and the integrand there is $e^{-N[t^*s-K(t^*)]}$. Along the **real** axis $K(t)-ts$ is convex ($K''=\kappa_2(t)>0$, a variance), so the saddle is its *minimum* in the real direction (and a maximum along the contour, as a saddle should be). Minimising $K(t)-ts$ over real $t$ is the same as maximising $ts-K(t)$; hence $I(s)=t^*s-K(t^*)=\sup_t[ts-K(t)]$.
 > **Check on the spins $\pm1$:** $K=\ln\cosh t$, $s=\tanh t^*$, so $I=s\,\mathrm{artanh}\,s-\ln\cosh t^*=\tfrac12[(1+s)\ln(1+s)+(1-s)\ln(1-s)]$; with $m=\tfrac{1+s}2$ this is $\ln2+m\ln m+(1-m)\ln(1-m)$, the rate function of §6.1. $\square$
 
-So **$I$ is the Legendre transform of the cumulant generating function** ([[Legendre Transform]], [[TH05 Potentials Maxwell Relations Stability and the Third Law]]). The same structure returns twice more: the entropy $S(E)$ is the Legendre transform of $\ln Z(\beta)$ (SM03), and a thermodynamic potential is the transform of another ([[Helmholtz Free Energy]]). The theorem (Cramér) holds whenever $K(t)$ exists in a neighbourhood of zero, which excludes the heavy tails of §4.3.
+- So **$I$ is the Legendre transform of the cumulant generating function** ([[Legendre Transform]], [[TH05 Potentials Maxwell Relations Stability and the Third Law]]).
+- The same structure returns twice more: the entropy $S(E)$ is the Legendre transform of $\ln Z(\beta)$ (SM03), and a thermodynamic potential is the transform of another ([[Helmholtz Free Energy]]).
+- The theorem (Cramér) holds whenever $K(t)$ exists in a neighbourhood of zero, which excludes the heavy tails of §4.3.
 
 > [!connection] The rate function is an entropy deficit
-> For $N$ particles in two halves the macrostate "fraction $m$ on the left" has $\Omega\propto e^{Ns(m)}$ microstates, out of $2^N=e^{N\ln2}$ in total, so $P(m)=\Omega/2^N=e^{-N[\ln2-s(m)]}=e^{-[S_{\max}-S(m)]/k_B}$, where $S(m)=k_BNs(m)$ is the total entropy of the macrostate and $S_{\max}=k_BN\ln2$. **Probability of a fluctuation $=e^{-\Delta S/k_B}$ with $\Delta S$ the entropy deficit**: Einstein's fluctuation formula (SM02, SM19). The numbers of §1 ($2^{-N}$) are the case $m=1$.
+> - For $N$ particles in two halves the macrostate "fraction $m$ on the left" has $\Omega\propto e^{Ns(m)}$ microstates, out of $2^N=e^{N\ln2}$ in total, so $P(m)=\Omega/2^N=e^{-N[\ln2-s(m)]}=e^{-[S_{\max}-S(m)]/k_B}$, where $S(m)=k_BNs(m)$ is the total entropy of the macrostate and $S_{\max}=k_BN\ln2$.
+> - **Probability of a fluctuation $=e^{-\Delta S/k_B}$ with $\Delta S$ the entropy deficit**: Einstein's fluctuation formula (SM02, SM19).
+> - The numbers of §1 ($2^{-N}$) are the case $m=1$.
 
 ### 6.3 A rigorous bound (Chernoff) and Sanov's theorem
 The exponent is not just an estimate; it is a **bound valid at every $N$**. For $s>\langle x\rangle$ and any $t>0$, Markov's inequality applied to $e^{tN\bar x}$ gives
-$$P(\bar x\ge s)=P\big(e^{tN\bar x}\ge e^{tNs}\big)\le e^{-tNs}\langle e^{tN\bar x}\rangle=e^{-N[ts-K(t)]}\ \Longrightarrow\ \boxed{\ P(\bar x\ge s)\le e^{-NI(s)}\ }$$
+$$
+\begin{aligned}
+P(\bar x\ge s)&=P\big(e^{tN\bar x}\ge e^{tNs}\big)\le e^{-tNs}\langle e^{tN\bar x}\rangle\\
+&=e^{-N[ts-K(t)]}\ \Longrightarrow\ \boxed{\ P(\bar x\ge s)\le e^{-NI(s)}\ }
+\end{aligned}
+$$
 after optimising over $t$ ([[Large Deviation Principle]]). The matching *lower* bound $e^{-NI-o(N)}$ comes from the tilted distribution $p_{t^*}\propto p\,e^{t^*x}$, whose mean is $s$ so that the CLT applies to it (Cramér's theorem; quoted).
 
 ![[fig_sm01b_rigour.png]]
@@ -309,7 +361,8 @@ after optimising over $t$ ([[Large Deviation Principle]]). The matching *lower* 
 
 **Sanov's theorem (quoted, finite alphabet).** For $N$ i.i.d. draws from $p$, the probability that the *empirical distribution* is $q$ is
 $$P(\hat p\approx q)\asymp e^{-N\,D(q\|p)}\qquad(D\text{ the relative entropy of §7.3}),$$
-a rate function on the space of distributions. For the coin it reproduces $I(m)$: $D\big((0.6,0.4)\|(\tfrac12,\tfrac12)\big)=0.02014=I(0.6)$ ✓. **The relative entropy is the large-deviation rate function for sampling**: it appears again as the free-energy excess $F[q]-F=k_BT\,D(q\|p)$ ([[SM03 The Canonical Ensemble]] §2.2) and as the Lyapunov function of the Boltzmann equation ($H-H_{\rm eq}$, [[SM04 Kinetic Theory and the Boltzmann Equation]] §6).
+- a rate function on the space of distributions. For the coin it reproduces $I(m)$: $D\big((0.6,0.4)\|(\tfrac12,\tfrac12)\big)=0.02014=I(0.6)$ ✓.
+- **The relative entropy is the large-deviation rate function for sampling**: it appears again as the free-energy excess $F[q]-F=k_BT\,D(q\|p)$ ([[SM03 The Canonical Ensemble]] §2.2) and as the Lyapunov function of the Boltzmann equation ($H-H_{\rm eq}$, [[SM04 Kinetic Theory and the Boltzmann Equation]] §6).
 
 ## 7. Information, entropy and the Boltzmann factor in embryo
 
@@ -319,14 +372,19 @@ $$g=\frac{N!}{\prod_iN_i!}\ \Longrightarrow\ \ln g\approx-N\sum_ip_i\ln p_i\qqua
 because $\sum_iN_i=N$ makes the linear terms cancel. Another way to the same result: $1=(\sum p_i)^N=\sum_{\{N_i\}}\frac{N!}{\prod N_i!}\prod p_i^{N_i}\approx g\prod_ip_i^{Np_i}$ by §5.1 (one term dominates), so $\ln g=-N\sum p_i\ln p_i$ again.
 
 > [!example] A biased coin (recomputed)
-> $p(\text{heads})=0.1$, $N=1000$. Messages without structure: $2^{1000}=e^{693.1}$. Typical messages: $\ln g\approx NH=1000\times0.3251=325.1$ nats ($=469$ bits); the exact $\ln\binom{1000}{100}=321.9$ (the $-\tfrac12\ln2\pi Nm(1-m)$ accounts for the 3.2). So only a fraction $e^{-368}$ of all sequences is *typical*, and Shannon's theorem says that $NH$ bits suffice to name any of them with vanishing error: **469 bits, not 1000, to store 1000 such flips.**
+> - $p(\text{heads})=0.1$, $N=1000$. Messages without structure: $2^{1000}=e^{693.1}$.
+> - Typical messages: $\ln g\approx NH=1000\times0.3251=325.1$ nats ($=469$ bits); the exact $\ln\binom{1000}{100}=321.9$ (the $-\tfrac12\ln2\pi Nm(1-m)$ accounts for the 3.2).
+> - So only a fraction $e^{-368}$ of all sequences is *typical*, and Shannon's theorem says that $NH$ bits suffice to name any of them with vanishing error: **469 bits, not 1000, to store 1000 such flips.**
 
 ### 7.2 Shannon entropy
 > [!key] Entropy of a distribution
 > $$\boxed{\ S[p]=-\sum_{i=1}^Mp_i\ln p_i=-\langle\ln p\rangle\ }\qquad0\le S\le\ln M$$
 > ([[Shannon Entropy]], [[Statistical Entropy]].) $S=0$ for a certain outcome, $S=\ln M$ for the uniform distribution, and no distribution on $M$ outcomes does better (proof in §7.3, from $D\ge0$). It does not depend on the *values* $x_i$, only on the probabilities; it is unchanged by relabelling, **additive** for independent variables ($S_{12}=S_1+S_2$), and **decreases** if distinct outcomes are merged (many-to-one mapping): merging $x_1,x_2$ into one changes $S$ by $p_1\ln\frac{p_1}{p_1+p_2}+p_2\ln\frac{p_2}{p_1+p_2}<0$. In bits ($\log_2$): a fair coin 1 bit, a fair die $\log_26=2.585$ bits, the $p=0.1$ coin $0.469$ bit.
 
-Two readings that will be used all through Part II. **Counting:** $S[p]=\tfrac1N\ln(\text{number of typical sequences})$. **Surprise:** $-\ln p_i$ is the information gained when $i$ occurs, and $S$ is its average. When all $\Omega$ microstates are equally likely, $S=\ln\Omega$, **Boltzmann's entropy** (times $k_B$); for general $p_i$ it is **Gibbs's** $-k_B\sum p_i\ln p_i$ ([[SM02 Phase Space Liouville and the Microcanonical Ensemble]], [[SM03 The Canonical Ensemble]]).
+- Two readings that will be used all through Part II.
+- **Counting:** $S[p]=\tfrac1N\ln(\text{number of typical sequences})$.
+- **Surprise:** $-\ln p_i$ is the information gained when $i$ occurs, and $S$ is its average.
+- When all $\Omega$ microstates are equally likely, $S=\ln\Omega$, **Boltzmann's entropy** (times $k_B$); for general $p_i$ it is **Gibbs's** $-k_B\sum p_i\ln p_i$ ([[SM02 Phase Space Liouville and the Microcanonical Ensemble]], [[SM03 The Canonical Ensemble]]).
 
 ### 7.3 Relative entropy and Gibbs' inequality
 > [!proposition] Relative entropy (Kullback–Leibler divergence)
@@ -342,8 +400,15 @@ It measures how badly you do by assuming $q$ when the truth is $p$ (the extra bi
 
 ### 7.4 Maximum entropy: the Boltzmann factor appears
 Suppose all we know is $\langle F\rangle=f$. The least-biased assignment maximises $S$ subject to this and to normalisation (Lagrange multipliers $\lambda_0,\lambda_1$; [[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=63|K p.51]]):
-$$\frac{\partial}{\partial p_i}\Big[-\sum p\ln p-\lambda_0\sum p-\lambda_1\sum pF\Big]=-\ln p_i-1-\lambda_0-\lambda_1F_i=0\ \Longrightarrow\ \boxed{\ p_i=\frac{e^{-\lambda_1F_i}}{\sum_je^{-\lambda_1F_j}}\ }.$$
-With no constraint beyond normalisation $p_i=1/M$. With $F_i=E_i$ the energy, this **is the Boltzmann distribution** and $\lambda_1=\beta=1/k_BT$: SM03 derives it from a bath, SM06 develops the whole maximum-entropy programme (Jaynes) and its limits. The second derivative $-1/p_i<0$ shows that the stationary point is a **maximum**.
+$$
+\begin{aligned}
+\frac{\partial}{\partial p_i}\Big[-\sum p\ln p-\lambda_0\sum p-\lambda_1\sum pF\Big]&=-\ln p_i-1-\lambda_0-\lambda_1F_i\\
+&=0\ \Longrightarrow\ \boxed{\ p_i=\frac{e^{-\lambda_1F_i}}{\sum_je^{-\lambda_1F_j}}\ }.
+\end{aligned}
+$$
+- With no constraint beyond normalisation $p_i=1/M$.
+- With $F_i=E_i$ the energy, this **is the Boltzmann distribution** and $\lambda_1=\beta=1/k_BT$: SM03 derives it from a bath, SM06 develops the whole maximum-entropy programme (Jaynes) and its limits.
+- The second derivative $-1/p_i<0$ shows that the stationary point is a **maximum**.
 
 > [!example] Two levels with a known mean (recomputed)
 > Energies $0$ and $\varepsilon$, with $\langle E\rangle=0.2\,\varepsilon$ known. Then $p_1=0.2$ and $e^{-\beta\varepsilon}=p_1/p_0=0.25$, i.e. $\beta\varepsilon=\ln4=1.386$, $k_BT=0.721\,\varepsilon$ ✓: **temperature is the Lagrange multiplier that enforces the energy constraint** (compare the two-level system in [[TH06 From Kinetic Theory to Statistical Mechanics]] §6).
@@ -351,16 +416,24 @@ With no constraint beyond normalisation $p_i=1/M$. With $F_i=E_i$ the energy, th
 ### 7.5 Joint entropy, mutual information and subadditivity
 For two variables with joint law $p(x,y)$: $S(X,Y)=-\sum p\ln p(x,y)$ and the **chain rule** $S(X,Y)=S(X)+S(Y|X)$, $S(Y|X)=-\sum p(x,y)\ln p(y|x)$. The **mutual information**
 $$I(X;Y)=S(X)+S(Y)-S(X,Y)=D\big(p(x,y)\,\big\|\,p(x)p(y)\big)\ \ge0$$
-is the relative entropy of the joint law to the product of its marginals. Hence **subadditivity** $S(X,Y)\le S(X)+S(Y)$, with equality iff $X,Y$ are independent; for $N$ variables, $S(\text{joint})\le\sum_iS(\text{marginal}_i)$, the gap being the *total correlation*. This is the inequality used in [[SM04 Kinetic Theory and the Boltzmann Equation]] §6: the Boltzmann entropy of $f_1$ (a sum of one-particle entropies) is at least the Gibbs entropy of the full $N$-body density, and the difference is the information stored in molecular correlations. **Data processing:** $I(X;g(Y))\le I(X;Y)$ for any function $g$ (coarse-graining cannot create information).
+- is the relative entropy of the joint law to the product of its marginals.
+- Hence **subadditivity** $S(X,Y)\le S(X)+S(Y)$, with equality iff $X,Y$ are independent; for $N$ variables, $S(\text{joint})\le\sum_iS(\text{marginal}_i)$, the gap being the *total correlation*.
+- This is the inequality used in [[SM04 Kinetic Theory and the Boltzmann Equation]] §6: the Boltzmann entropy of $f_1$ (a sum of one-particle entropies) is at least the Gibbs entropy of the full $N$-body density, and the difference is the information stored in molecular correlations.
+- **Data processing:** $I(X;g(Y))\le I(X;Y)$ for any function $g$ (coarse-graining cannot create information).
 
 > [!example] A noisy channel (recomputed)
 > Binary symmetric channel, flip probability $\varepsilon=0.1$, uniform input: $I(X;Y)=\ln2-H(0.1)=0.368$ nats $=0.531$ bit per use, which equals the **channel capacity** $1-H_2(0.1)$ (Shannon: reliable communication is possible at any rate below it).
 
 ### 7.6 Typical sets and Shannon's source-coding theorem
-For i.i.d. symbols $-\tfrac1N\ln p(x_1\dots x_N)=\tfrac1N\sum_i(-\ln p(x_i))$ is a sample mean of i.i.d. variables with mean $S$ and finite variance; by Chebyshev it converges to $S$ (the **asymptotic equipartition property**, AEP). Define the **typical set** $T_\epsilon=\{x:|-\tfrac1N\ln p(x)-S|<\epsilon\}$. Then (i) $P(T_\epsilon)\to1$; (ii) every member has probability between $e^{-N(S+\epsilon)}$ and $e^{-N(S-\epsilon)}$, so $|T_\epsilon|\le e^{N(S+\epsilon)}$ and, for large $N$, $|T_\epsilon|\ge\tfrac12e^{N(S-\epsilon)}$. **Source-coding theorem:** $NS/\ln2$ bits suffice to name a typical sequence, and no scheme does asymptotically better.
+- For i.i.d. symbols $-\tfrac1N\ln p(x_1\dots x_N)=\tfrac1N\sum_i(-\ln p(x_i))$ is a sample mean of i.i.d. variables with mean $S$ and finite variance; by Chebyshev it converges to $S$ (the **asymptotic equipartition property**, AEP).
+- Define the **typical set** $T_\epsilon=\{x:|-\tfrac1N\ln p(x)-S|<\epsilon\}$.
+- Then (i) $P(T_\epsilon)\to1$; (ii) every member has probability between $e^{-N(S+\epsilon)}$ and $e^{-N(S-\epsilon)}$, so $|T_\epsilon|\le e^{N(S+\epsilon)}$ and, for large $N$, $|T_\epsilon|\ge\tfrac12e^{N(S-\epsilon)}$.
+- **Source-coding theorem:** $NS/\ln2$ bits suffice to name a typical sequence, and no scheme does asymptotically better.
 
 > [!example] $p=0.1$, $N=1000$, $\epsilon=0.05$ (recomputed)
-> $S=0.3251$ nats. Typical sequences have $78\le k\le122$ ones; $P(T_\epsilon)=0.982$; $\ln|T_\epsilon|=367.8\le N(S+\epsilon)=375.1$, against $N\ln2=693.1$ for all sequences. **Statistical mechanics is the same statement**: the microcanonical entropy counts the typical microstates, and $S=k_B\ln\Omega$ and $S=-k_B\sum p\ln p$ agree for the same reason that the shell and the ball have the same logarithm ([[SM02 Phase Space Liouville and the Microcanonical Ensemble]] §4.1).
+> - $S=0.3251$ nats.
+> - Typical sequences have $78\le k\le122$ ones; $P(T_\epsilon)=0.982$; $\ln|T_\epsilon|=367.8\le N(S+\epsilon)=375.1$, against $N\ln2=693.1$ for all sequences.
+> - **Statistical mechanics is the same statement**: the microcanonical entropy counts the typical microstates, and $S=k_B\ln\Omega$ and $S=-k_B\sum p\ln p$ agree for the same reason that the shell and the ball have the same logarithm ([[SM02 Phase Space Liouville and the Microcanonical Ensemble]] §4.1).
 
 ### 7.7 Maximum entropy in full
 Maximise $S[p]$ subject to $\sum_ip_i=1$ and $\sum_ip_if_a(i)=F_a$, $a=1\dots m$. Since $-p\ln p$ is strictly concave, the stationary point is the **unique global maximum** (the Hessian is $-\mathrm{diag}(1/p_i)\prec0$). It is
@@ -368,10 +441,14 @@ $$p_i=\frac{e^{-\sum_a\lambda_af_a(i)}}{Z(\boldsymbol\lambda)},\qquad Z=\sum_ie^
 The last relation is a **Legendre transform**, and the one before it has the form of $\langle E\rangle=-\partial_\beta\ln Z$: *the structure of thermodynamics* ($S=\ln Z+\beta E$, [[SM03 The Canonical Ensemble]] §2.1) is the structure of maximum entropy, with $\beta$ the Lagrange multiplier of the energy and, for a gas that also constrains $N$ and $V$, $\beta\mu$ and $\beta P$.
 
 > [!example] Jaynes' die with mean 4.5 (recomputed; Fig. SM1.2C)
-> A six-sided die is known to average $4.5$ instead of $3.5$. Maximum entropy gives $p_i\propto e^{-\lambda i}$ with $\lambda=-0.3710$, i.e. $p=(0.054,\,0.079,\,0.114,\,0.165,\,0.240,\,0.348)$ and $S=1.6136$ nats against $\ln6=1.7918$ for the unbiased die; for mean $5.5$, $\lambda=-1.087$. Nothing else is assumed: no other distribution with that mean has a larger entropy.
+> - A six-sided die is known to average $4.5$ instead of $3.5$.
+> - Maximum entropy gives $p_i\propto e^{-\lambda i}$ with $\lambda=-0.3710$, i.e. $p=(0.054,\,0.079,\,0.114,\,0.165,\,0.240,\,0.348)$ and $S=1.6136$ nats against $\ln6=1.7918$ for the unbiased die; for mean $5.5$, $\lambda=-1.087$.
+> - Nothing else is assumed: no other distribution with that mean has a larger entropy.
 
 > [!pitfall] What maximum entropy does and does not say
-> It is a rule for *assigning* probabilities from constraints, not a theorem about dynamics. The physics lies in **which constraints are declared** ($E$, $N$, $V$: the conserved quantities), and that it suffices to constrain only those is a *dynamical* statement (mixing, SM02 §3). A different constraint set gives a different "equilibrium" (a generalised Gibbs ensemble for integrable systems).
+> - It is a rule for *assigning* probabilities from constraints, not a theorem about dynamics.
+> - The physics lies in **which constraints are declared** ($E$, $N$, $V$: the conserved quantities), and that it suffices to constrain only those is a *dynamical* statement (mixing, SM02 §3).
+> - A different constraint set gives a different "equilibrium" (a generalised Gibbs ensemble for integrable systems).
 
 > [!pitfall] Four traps
 > 1. **Moments are not additive, cumulants are.** The variance of a sum of independent variables adds; the fourth moment does not.

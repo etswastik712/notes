@@ -22,7 +22,13 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 > Learn that $F$ happened and shrink the world to $F$; the conditional probability of $E$ is the share of $F$ that lies in $E$.
 
 ## Reduced sample space
-With equally likely outcomes, $P[E\mid F]=|E\cap F|/|F|$. North and South hold 8 spades; East has 3 of the remaining 5 in the other 26 cards: $\frac{\binom53\binom{21}{10}}{\binom{26}{13}}=0.339$.
+With equally likely outcomes, $P[E\mid F]=|E\cap F|/|F|$.
+
+North and South hold 8 spades; East has 3 of the remaining 5 in the other 26 cards:
+
+$$
+\frac{\binom53\binom{21}{10}}{\binom{26}{13}}=0.339.
+$$
 
 > [!pitfall] $P[E\mid F]\ne P[F\mid E]$
 > $P[+\mid\text{ill}]=0.95$ does not mean $P[\text{ill}\mid+]=0.95$ (it is $0.323$ for the class example): the prosecutor's fallacy. See [[Bayes' Theorem]].

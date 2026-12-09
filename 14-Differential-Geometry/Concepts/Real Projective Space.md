@@ -21,7 +21,8 @@ tags: [subject/diff-geometry, type/concept, extra/book, src/book, status/draft]
 > [!intuition] In one picture
 > The space of lines through the origin in $\mathbb R^{n+1}$: directions without orientation; equivalently the sphere with antipodal points identified.
 
-Hausdorff, second-countable and compact as a quotient of $S^n$ by a 2-to-1 open covering map ([[PA11 Subspaces, Products and Quotients]]). Transition on $\mathbb{RP}^2$: $(a,b)\mapsto(1/a,b/a)$, $\det=-1/a^3$. $\pi_1=\mathbb Z/2$ ($n\ge2$), $\mathbb{RP}^3\cong SO(3)$ ([[PA15 Covering Spaces and the Fundamental Group]]).
+- Hausdorff, second-countable and compact as a quotient of $S^n$ by a 2-to-1 open covering map ([[PA11 Subspaces, Products and Quotients]]).
+- Transition on $\mathbb{RP}^2$: $(a,b)\mapsto(1/a,b/a)$, $\det=-1/a^3$. $\pi_1=\mathbb Z/2$ ($n\ge2$), $\mathbb{RP}^3\cong SO(3)$ ([[PA15 Covering Spaces and the Fundamental Group]]).
 
 Used in: [[DM01 Smooth Manifolds]], [[PA11 Subspaces, Products and Quotients]]. Related: [[Smooth Manifold]] · [[Quotient Topology]] · [[Stereographic Projection]].
 

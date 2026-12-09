@@ -25,10 +25,21 @@ tags: [subject/qm, type/concept, taught, src/lecture-notes, status/draft]
 **Amplitudes add, probabilities do not.** With two paths, $|\psi_A+\psi_B|^2=|\psi_A|^2+|\psi_B|^2+2\,\mathrm{Re}(\psi_A^*\psi_B)$; the last term is interference.
 
 > [!example] Normalise, then ask a probability
-> $\psi=Ae^{-|x|/a}$: $\int A^2e^{-2|x|/a}\mathrm dx=A^2a=1\Rightarrow A=a^{-1/2}$. Then $P(|x|<a/2)=\int_{-a/2}^{a/2}\tfrac1ae^{-2|x|/a}\mathrm dx=1-e^{-1}=0.632$.
+> $\psi=Ae^{-|x|/a}$:
+>
+> $$
+> \int A^2e^{-2|x|/a}\mathrm dx=A^2a=1\Rightarrow A=a^{-1/2}.
+> $$
+>
+> Then
+>
+> $$
+> P(|x|<a/2)=\int_{-a/2}^{a/2}\tfrac1ae^{-2|x|/a}\mathrm dx=1-e^{-1}=0.632.
+> $$
 
 > [!pitfall] A density, not a probability
-> $|\psi|^2$ has units of 1/length (in 1-D); only $|\psi|^2\mathrm dx$ is a probability. $|\psi|^2$ can exceed 1 (a narrow packet) without any contradiction. The overall phase of $\psi$ drops out; the relative phase between two terms does not.
+> - $|\psi|^2$ has units of 1/length (in 1-D); only $|\psi|^2\mathrm dx$ is a probability. $|\psi|^2$ can exceed 1 (a narrow packet) without any contradiction.
+> - The overall phase of $\psi$ drops out; the relative phase between two terms does not.
 
 Used in: [[QM01 From Waves to Probabilities]], [[QM02 The Schrodinger Equation and Stationary States]], [[QM03 States Operators and Measurement]]. Related: [[Wavefunction]] · [[Normalisation of a Wavefunction]] · [[Measurement Postulate]] · [[Wave-Particle Duality]].
 

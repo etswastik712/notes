@@ -17,7 +17,10 @@ tags: [subject/diff-geometry, type/concept, taught, extra/book, src/lecture-note
 > 🟡 **extra · book:** [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=549|Lee Thm 20.21, p. 531]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=550|Lee Thm 20.22, p. 532]].
 
 > [!definition] Definition
-> $G\mapsto\mathrm{Lie}(G)$ is a **bijection** between isomorphism classes of simply connected Lie groups and finite-dimensional real Lie algebras. Injective: [[Homomorphism Theorem for Lie Groups]]. Surjective (**Lie's third theorem**): Ado $\Rightarrow\mathfrak g\subseteq\mathfrak{gl}(n)$, Thm 19.26 gives a connected subgroup, take the universal cover. All connected groups with algebra $\mathfrak g$: $\tilde G/\Gamma$, $\Gamma$ discrete central (Thm 21.32).
+> - $G\mapsto\mathrm{Lie}(G)$ is a **bijection** between isomorphism classes of simply connected Lie groups and finite-dimensional real Lie algebras.
+> - Injective: [[Homomorphism Theorem for Lie Groups]].
+> - Surjective (**Lie's third theorem**): Ado $\Rightarrow\mathfrak g\subseteq\mathfrak{gl}(n)$, Thm 19.26 gives a connected subgroup, take the universal cover.
+> - All connected groups with algebra $\mathfrak g$: $\tilde G/\Gamma$, $\Gamma$ discrete central (Thm 21.32).
 
 > [!intuition] In one picture
 > Up to topology, groups and algebras are the same thing: the Lie algebra remembers the group exactly when the group is simply connected.

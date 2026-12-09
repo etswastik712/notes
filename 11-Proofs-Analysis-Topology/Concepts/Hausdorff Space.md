@@ -21,7 +21,8 @@ tags: [subject/analysis, type/concept, extra/book, src/book, status/draft]
 > [!intuition] In one picture
 > Any two distinct points can be put in separate open 'rooms': disjoint neighbourhoods.
 
-Consequences: limits of sequences are unique, compact sets are closed, continuous maps into $X$ have closed graphs. Metric spaces and compact subsets of Hausdorff spaces are Hausdorff. Fails for the cofinite topology and the [[Line with Two Origins]]; the manifold definition requires it ([[DM01 Smooth Manifolds]]).
+- Consequences: limits of sequences are unique, compact sets are closed, continuous maps into $X$ have closed graphs.
+- Metric spaces and compact subsets of Hausdorff spaces are Hausdorff. Fails for the cofinite topology and the [[Line with Two Origins]]; the manifold definition requires it ([[DM01 Smooth Manifolds]]).
 
 Used in: [[PA12 Separation, Countability and Local Compactness]]. Related: [[Separation Axioms]] · [[Compact Space]] · [[Quotient Topology]].
 

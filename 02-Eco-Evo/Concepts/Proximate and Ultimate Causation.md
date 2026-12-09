@@ -16,10 +16,13 @@ tags: [subject/eco-evo, type/concept, taught, extra/book, src/slides, src/book, 
 > 🟢 **taught:** the two classes of question about the wildebeest, *how* (mechanism) and *why* (benefit): [[01-IntroToBiology_-07-Aug-2026.pdf#page=5|slides 5]] and [[01-IntroToBiology_-07-Aug-2026.pdf#page=7|7]] · 🟡 **extra · book:** Mayr's names for them, *proximate* and *ultimate*, and the warbler example ([[Extract from Growth of Biological Thought_Mayr.pdf#page=47|Mayr, PDF p.47–48]]).
 
 > [!definition] Definition
-> **Proximate causes** explain how a trait works or is triggered in an individual *now*: physiology, development, the immediate environmental cue. **Ultimate (evolutionary) causes** explain why the trait exists: the selective advantage that shaped the genetic program in earlier generations (Mayr 1961, 1982). Every biological phenomenon has both, and the two answers do not compete.
+> - **Proximate causes** explain how a trait works or is triggered in an individual *now*: physiology, development, the immediate environmental cue.
+> - **Ultimate (evolutionary) causes** explain why the trait exists: the selective advantage that shaped the genetic program in earlier generations (Mayr 1961, 1982).
+> - Every biological phenomenon has both, and the two answers do not compete.
 
 > [!intuition] Two honest answers to "why does the kettle whistle?"
-> Because steam is forced through a narrow slot (how it works now). And because somebody designed it to signal that the water has boiled (why it exists). A living thing has both kinds of answer because it carries a **genetic program** that was shaped by selection over many generations and is *read out* in each individual's lifetime.
+> - Because steam is forced through a narrow slot (how it works now). And because somebody designed it to signal that the water has boiled (why it exists).
+> - A living thing has both kinds of answer because it carries a **genetic program** that was shaped by selection over many generations and is *read out* in each individual's lifetime.
 
 | | asks | warbler leaves on 25 Aug | wildebeest |
 |---|---|---|---|

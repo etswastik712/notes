@@ -22,7 +22,9 @@ tags: [subject/qm, type/concept, taught, src/lecture-notes, status/draft]
 > Before checking a candidate against the equation, check it can be a probability amplitude at all.
 
 ## Verdicts (on $(-\infty,\infty)$)
-Allowed: $e^{-ax^2}$, $e^{-a|x|}$ (cusp), $1/(1+|x|)$. Not allowed: $e^{ax^2}$, $1/\sqrt{1+|x|}$ ($|\psi|^2\sim1/|x|$, log divergence), $1/x$ through the origin, $e^{ikx}$ (not normalisable), $e^{i\phi/2}$ on a ring (not single-valued). A top hat is normalisable but has infinite kinetic energy (discontinuity).
+- Allowed: $e^{-ax^2}$, $e^{-a|x|}$ (cusp), $1/(1+|x|)$.
+- Not allowed: $e^{ax^2}$, $1/\sqrt{1+|x|}$ ($|\psi|^2\sim1/|x|$, log divergence), $1/x$ through the origin, $e^{ikx}$ (not normalisable), $e^{i\phi/2}$ on a ring (not single-valued).
+- A top hat is normalisable but has infinite kinetic energy (discontinuity).
 
 > [!pitfall] "Tends to zero" is not enough
 > Normalisability needs the tail to fall fast enough; and the verdict depends on the domain: a constant is not normalisable on the line but is on $[0,L]$.

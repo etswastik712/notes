@@ -48,10 +48,16 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/argh
 ## 1. What "vertical structure" asks
 <span class="scope-taught">taught</span> *Argha L5, slide 51; Suhas pre-midsem notes p.8*
 
-In [[CL05 Thermodynamic State of the Atmosphere]] we tied $p$, $\rho$ and $T$ together at one level. Now ask: *how do they change with height?* Atmospheric pressure at sea level is about 1000 hPa; on the summit of Everest it is about 315 hPa; at 30 km it is a few hPa. A great simplification is that the vertical variation is **huge** compared with horizontal variations: pressure falls by a factor 3 in 9 km vertically but changes by only a few per cent over 1000 km horizontally. So, to first order, the atmosphere is stratified, and we need a law for the vertical profile.
+- In [[CL05 Thermodynamic State of the Atmosphere]] we tied $p$, $\rho$ and $T$ together at one level.
+- Now ask: *how do they change with height?* Atmospheric pressure at sea level is about 1000 hPa; on the summit of Everest it is about 315 hPa; at 30 km it is a few hPa.
+- A great simplification is that the vertical variation is **huge** compared with horizontal variations: pressure falls by a factor 3 in 9 km vertically but changes by only a few per cent over 1000 km horizontally.
+- So, to first order, the atmosphere is stratified, and we need a law for the vertical profile.
 
 > [!intuition] A stack of mattresses
-> Stack mattresses. The one at the bottom is squashed by the weight of all the others; the one on top feels almost nothing. The *pressure* at any level is the weight, per unit area, of everything stacked above it. Air behaves the same way: each layer of air supports the layers above, and the bottom is squashed hardest, so the air is densest and pressure highest at the ground. That is all hydrostatic balance says.
+> - Stack mattresses. The one at the bottom is squashed by the weight of all the others; the one on top feels almost nothing.
+> - The *pressure* at any level is the weight, per unit area, of everything stacked above it.
+> - Air behaves the same way: each layer of air supports the layers above, and the bottom is squashed hardest, so the air is densest and pressure highest at the ground.
+> - That is all hydrostatic balance says.
 
 ## 2. The hydrostatic equation
 <span class="scope-taught">taught</span> *Argha L5, slide 51; Suhas pre-midsem notes p.8*
@@ -69,14 +75,19 @@ $$\boxed{\frac{\partial p}{\partial z}=-\rho g}\qquad\Longleftrightarrow\qquad g
 The minus sign says pressure *decreases* with height. See [[Hydrostatic Balance]].
 
 > [!intuition] Why pressure itself must fall: a tug of war that exactly cancels
-> The slab feels two huge forces: the pressure force upward (the pressure *difference* across it) and gravity downward. They are each of order 10 N per kg of air but cancel almost perfectly, which is why we can write an equation with them equal. Anything left over would accelerate the air vertically; section 8 shows that for synoptic-scale flow the leftover is about $10^{8}$ times smaller than either force (and still $\sim10^{3}$ times smaller in deep convection).
+> - The slab feels two huge forces: the pressure force upward (the pressure *difference* across it) and gravity downward.
+> - They are each of order 10 N per kg of air but cancel almost perfectly, which is why we can write an equation with them equal.
+> - Anything left over would accelerate the air vertically; section 8 shows that for synoptic-scale flow the leftover is about $10^{8}$ times smaller than either force (and still $\sim10^{3}$ times smaller in deep convection).
 
 **Pressure as a weight.** Integrate (CL6.1) upward from $z$ to the top of the atmosphere, where $p=0$:
 
 $$p(z)=\int_z^\infty\rho g\,\mathrm dz'.\tag{CL6.2}$$
 
 > [!example] Worked example: the weight of the atmosphere
-> At the ground $\rho g=1.225\times9.807=12.0$ Pa m⁻¹, so $p$ falls about 1 hPa per **8.3 m** of ascent near sea level. With $p_0=1013.25$ hPa the mass above each square metre is $p_0/g=\mathbf{10\,330}$ kg: the same as a **10.3 m column of water**. Multiplying by the area of the Earth ($5.10\times10^{14}$ m²) gives $5.27\times10^{18}$ kg; Wallace & Hobbs quote $5.10\times10^{18}$ kg ([[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=24|W&H p.7–8]]) because they use the *mean surface* pressure 985 hPa, lower than 1013 hPa since continents stand above sea level. Pressure is also a mass coordinate: 1 hPa corresponds to $100/9.807=10.2$ kg m⁻² of air above you.
+> - At the ground $\rho g=1.225\times9.807=12.0$ Pa m⁻¹, so $p$ falls about 1 hPa per **8.3 m** of ascent near sea level.
+> - With $p_0=1013.25$ hPa the mass above each square metre is $p_0/g=\mathbf{10\,330}$ kg: the same as a **10.3 m column of water**.
+> - Multiplying by the area of the Earth ($5.10\times10^{14}$ m²) gives $5.27\times10^{18}$ kg; Wallace & Hobbs quote $5.10\times10^{18}$ kg ([[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=24|W&H p.7–8]]) because they use the *mean surface* pressure 985 hPa, lower than 1013 hPa since continents stand above sea level.
+> - Pressure is also a mass coordinate: 1 hPa corresponds to $100/9.807=10.2$ kg m⁻² of air above you.
 
 ## 3. Geopotential and geopotential height
 <span class="scope-taught">taught</span> *Suhas pre-midsem notes pp.8–9*
@@ -85,10 +96,14 @@ The **geopotential** $\Phi(z)$ is the work needed to lift 1 kg from sea level to
 
 $$\mathrm d\Phi=g\,\mathrm dz\quad\Rightarrow\quad\Phi(z)=\int_0^zg(z')\,\mathrm dz',\qquad\text{and by (CL6.1)}\quad\mathrm d\Phi=-\alpha\,\mathrm dp.\tag{CL6.3}$$
 
-Units J kg⁻¹ = m² s⁻². The second form is the useful one: radiosondes measure $p$ and $T$, from which $\Phi$ follows without measuring height. The **geopotential height** expresses it in length units with a fixed standard gravity $g_0=9.80665$ m s⁻²: $Z\equiv\Phi/g_0$ (unit: geopotential metre, gpm). See [[Geopotential]].
+- Units J kg⁻¹ = m² s⁻². The second form is the useful one: radiosondes measure $p$ and $T$, from which $\Phi$ follows without measuring height.
+- The **geopotential height** expresses it in length units with a fixed standard gravity $g_0=9.80665$ m s⁻²: $Z\equiv\Phi/g_0$ (unit: geopotential metre, gpm).
+- See [[Geopotential]].
 
 > [!intuition] An honest ruler for energy
-> Gravity weakens slightly with height ($g\propto1/r^2$), so lifting 1 kg through the same 1 km costs a little less energy higher up. Geometric height $z$ is therefore a slightly dishonest measure of *energy*. $Z$ is defined so that **equal steps in $Z$ cost equal energy** ($9.807$ J kg⁻¹ per metre). Weather maps use $Z$ because the physics (pressure forces, potential energy) is written in terms of $\Phi$.
+> - Gravity weakens slightly with height ($g\propto1/r^2$), so lifting 1 kg through the same 1 km costs a little less energy higher up.
+> - Geometric height $z$ is therefore a slightly dishonest measure of *energy*. $Z$ is defined so that **equal steps in $Z$ cost equal energy** ($9.807$ J kg⁻¹ per metre).
+> - Weather maps use $Z$ because the physics (pressure forces, potential energy) is written in terms of $\Phi$.
 
 | $z$ (km) | 1 | 10 | 100 | 500 |
 |---|---|---|---|---|
@@ -112,13 +127,18 @@ Units J kg⁻¹ = m² s⁻². The second form is the useful one: radiosondes mea
 >
 > $$\boxed{p(z)=p_0\,e^{-z/H},\qquad H=\frac{R_dT}{g}=\frac{k_BT}{mg}}\tag{CL6.5}$$
 >
-> where $m=M_d/N_A=4.81\times10^{-26}$ kg is the mean molecular mass; $R_d=k_B/m$ shows that Argha's molecular form is identical to the gas-constant form ([[climate_intro_L1_L6.pdf#page=51|slide 51]]). Density follows the same law, $\rho=\rho_0e^{-z/H}$ (since $p=\rho R_dT$ at constant $T$). See [[Scale Height]].
+> - where $m=M_d/N_A=4.81\times10^{-26}$ kg is the mean molecular mass; $R_d=k_B/m$ shows that Argha's molecular form is identical to the gas-constant form ([[climate_intro_L1_L6.pdf#page=51|slide 51]]).
+> - Density follows the same law, $\rho=\rho_0e^{-z/H}$ (since $p=\rho R_dT$ at constant $T$). See [[Scale Height]].
 
 > [!verify] 7.5 km with $m=5\times10^{-26}$ kg?
-> Slides 52 and 55 quote $H=k_BT/(mg)\approx7.5$ km for $T=255$ K, $g=9.8$ m s⁻², $m=5\times10^{-26}$ kg. With exactly $m=5\times10^{-26}$ the result is **7.19 km**; 7.5 km corresponds to the true mean molecular mass $m=4.81\times10^{-26}$ kg ($H=7.47$ km at 255 K). The slide's $m$ is a rounding of 29 u. The conclusion stands: $H\approx7.5$ km; but if you compute it with 5×10⁻²⁶ you will get 7.2.
+> - Slides 52 and 55 quote $H=k_BT/(mg)\approx7.5$ km for $T=255$ K, $g=9.8$ m s⁻², $m=5\times10^{-26}$ kg.
+> - With exactly $m=5\times10^{-26}$ the result is **7.19 km**; 7.5 km corresponds to the true mean molecular mass $m=4.81\times10^{-26}$ kg ($H=7.47$ km at 255 K).
+> - The slide's $m$ is a rounding of 29 u. The conclusion stands: $H\approx7.5$ km; but if you compute it with 5×10⁻²⁶ you will get 7.2.
 
 > [!intuition] Why exponential? The pressure supports its own weight
-> At each height the *rate* at which pressure falls is proportional to the density, and the density is proportional to the pressure itself (gas law). A quantity whose rate of decrease is proportional to its own size decays exponentially: the same maths as radioactive decay or a draining bucket whose outflow is proportional to the water in it. $H$ is the "decay length": in a height $H$ the pressure falls to $1/e$ (37 %). Equivalently, pressure **halves every $H\ln2\approx5.5$ km** (use 8 km) and falls by a factor 10 every ~17 km.
+> - At each height the *rate* at which pressure falls is proportional to the density, and the density is proportional to the pressure itself (gas law).
+> - A quantity whose rate of decrease is proportional to its own size decays exponentially: the same maths as radioactive decay or a draining bucket whose outflow is proportional to the water in it.
+> - $H$ is the "decay length": in a height $H$ the pressure falls to $1/e$ (37 %). Equivalently, pressure **halves every $H\ln2\approx5.5$ km** (use 8 km) and falls by a factor 10 every ~17 km.
 
 ![[fig_cl06_pressure_profiles.png|760]]
 *Figure CL6.1. (a) On a log-pressure axis the isothermal atmospheres are straight lines; the Standard Atmosphere (black) bends because the temperature changes with height. (b) The scale height is proportional to $T$: 6.4 km at 220 K, 7.5 km at 255 K, 8.4 km at 288 K, within the observed 7–8.5 km. See: the 5.5 km, 8.85 km (Everest) and 11 km points all lie along the standard curve.*
@@ -134,10 +154,15 @@ Units J kg⁻¹ = m² s⁻². The second form is the useful one: radiosondes mea
 *Figure CL6.2. (a) Cumulative mass below a height (black = Standard Atmosphere): 50 % below 5.5 km, 78 % below the 11 km tropopause, 95 % below 20 km. (b) Mass in successive scale heights: 63 %, 23 %, 8.6 %, 3.1 %, … (each is $1/e$ of the one below; W&H Ex. 1.4). See: nearly all the atmosphere is within three scale heights of the ground.*
 
 > [!pitfall] Scale height is not "the height of the atmosphere"
-> There is no sharp top. $H$ is an e-folding depth. The assumption "$T$ and $g$ constant" (slide 52) is a first approximation: $T$ changes by 70 K over the troposphere and stratosphere, which is why the black curve in Fig. CL6.1(a) is not straight. §5 removes the isothermal assumption.
+> - There is no sharp top. $H$ is an e-folding depth.
+> - The assumption "$T$ and $g$ constant" (slide 52) is a first approximation: $T$ changes by 70 K over the troposphere and stratosphere, which is why the black curve in Fig. CL6.1(a) is not straight. §5 removes the isothermal assumption.
 
 > [!extra-book]- 🟡 Extra (book): composition above the turbopause
-> *Below* ~105 km (the **turbopause**), turbulent mixing keeps the gas well mixed and all species share the mixture scale height. *Above* it molecular diffusion wins and each species $i$ follows its own barometric law with $H_i=R^*T/(M_ig_0)$ (lighter gases have larger $H_i$ and thin out more slowly), so the composition changes with height (the **heterosphere**). Example (W&H §3.2.2, consolidated Suhas notes): at 2000 K, $H_{\rm O}=106$ km and $H_{\rm H}=1700$ km; a factor $10^5$ excess of O over H at 200 km falls to only 2.5 by 1400 km. W&H Ch. 1 ([[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=26|p.9–10]]) introduces the terms; I found no evidence this was shown in class, so it is extra. Relates to the well-mixed vs short-lived discussion of Argha slide 55 in [[CL05 Thermodynamic State of the Atmosphere]].
+> - *Below* ~105 km (the **turbopause**), turbulent mixing keeps the gas well mixed and all species share the mixture scale height.
+> - *Above* it molecular diffusion wins and each species $i$ follows its own barometric law with $H_i=R^*T/(M_ig_0)$ (lighter gases have larger $H_i$ and thin out more slowly), so the composition changes with height (the **heterosphere**).
+> - Example (W&H §3.2.2, consolidated Suhas notes): at 2000 K, $H_{\rm O}=106$ km and $H_{\rm H}=1700$ km; a factor $10^5$ excess of O over H at 200 km falls to only 2.5 by 1400 km.
+> - W&H Ch. 1 ([[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=26|p.9–10]]) introduces the terms; I found no evidence this was shown in class, so it is extra.
+> - Relates to the well-mixed vs short-lived discussion of Argha slide 55 in [[CL05 Thermodynamic State of the Atmosphere]].
 
 ## 5. The real atmosphere is not isothermal: the hypsometric equation
 <span class="scope-taught">taught</span> *Suhas pre-midsem notes pp.9–10* · <span class="scope-extra-book">extra · book</span> *thickness examples: W&H §3.2.2–3.2.3*
@@ -151,10 +176,15 @@ Units J kg⁻¹ = m² s⁻². The second form is the useful one: radiosondes mea
 >
 > $$\boxed{Z_2-Z_1=\frac{R_d\overline{T_v}}{g_0}\,\ln\frac{p_1}{p_2}=\overline H\,\ln\frac{p_1}{p_2}}\tag{CL6.6}$$
 >
-> **3.** the **hypsometric equation**; $Z_2-Z_1$ is the **thickness** of the layer between the pressure surfaces. See [[Hypsometric Equation]]. Notice that thickness depends only on the pressure ratio and the mean virtual temperature.
+> **3.** the **hypsometric equation**; $Z_2-Z_1$ is the **thickness** of the layer between the pressure surfaces.
+>
+> - See [[Hypsometric Equation]]. Notice that thickness depends only on the pressure ratio and the mean virtual temperature.
 
 > [!intuition] Warm air is fluffy
-> Heat a column of air and it expands: the same mass (the same pressure drop between the ground and the top) now occupies *more height*. Thickness is "how tall the same amount of air stands", and it grows in proportion to the mean temperature. That is why a warm, tropical column has high pressure surfaces aloft and a cold polar column has them sagging low, even if the *surface* pressure is the same. This is the root of the upper-level pressure gradients that drive the jet streams ([[CL14 Observed Winds - Jets, Trades and the ITCZ]]).
+> - Heat a column of air and it expands: the same mass (the same pressure drop between the ground and the top) now occupies *more height*.
+> - Thickness is "how tall the same amount of air stands", and it grows in proportion to the mean temperature.
+> - That is why a warm, tropical column has high pressure surfaces aloft and a cold polar column has them sagging low, even if the *surface* pressure is the same.
+> - This is the root of the upper-level pressure gradients that drive the jet streams ([[CL14 Observed Winds - Jets, Trades and the ITCZ]]).
 
 ![[fig_cl06_thickness.png|760]]
 *Figure CL6.3. (a) The 1000–500 hPa thickness is 20.29 m per kelvin of mean virtual temperature. (b) Two columns with the same surface pressure and a 40 K contrast: the 500 hPa surface is 812 m higher over the warm one, so at any fixed height aloft the pressure is higher over the warm air. See: the isobars fan out toward the warm side and their spacing is the temperature.*
@@ -189,14 +219,24 @@ Units J kg⁻¹ = m² s⁻². The second form is the useful one: radiosondes mea
 > **2.** Without it every hill station would look like a deep low. Weather maps therefore show sea-level-reduced pressure.
 
 > [!example] Worked example: a station on the Deccan plateau
-> Pune is at about 560 m. A station pressure of 950 hPa and a layer-mean temperature of 300 K give $p_0=950\exp\big(9.807\times560/(287.05\times300)\big)=950\times1.0659=\mathbf{1012.6}$ hPa. At Shimla (2200 m, $p_g=780$ hPa, $\overline T=285$ K) the same formula gives 1015 hPa. The correction is large at height and rests on an assumed $\overline T$, so reduced pressure over high terrain is only approximate.
+> - Pune is at about 560 m. A station pressure of 950 hPa and a layer-mean temperature of 300 K give $p_0=950\exp\big(9.807\times560/(287.05\times300)\big)=950\times1.0659=\mathbf{1012.6}$ hPa.
+> - At Shimla (2200 m, $p_g=780$ hPa, $\overline T=285$ K) the same formula gives 1015 hPa. The correction is large at height and rests on an assumed $\overline T$, so reduced pressure over high terrain is only approximate.
 
-**Pressure surfaces as the natural coordinate.** Meteorologists plot the **height of constant-pressure surfaces** (500 hPa ≈ 5.5 km, "half the atmosphere below") instead of pressure at constant height. Reasons: (i) pressure is what radiosondes and aircraft measure; (ii) hydrostatic balance turns the map of $Z(x,y)$ on a pressure surface into a map of the horizontal pressure force; (iii) the density disappears from the equations (next box). Warm regions bulge the surfaces upward, cold regions let them sag: a map of $Z_{500}$ is a map of the mean temperature below plus the surface pressure pattern.
+- **Pressure surfaces as the natural coordinate.** Meteorologists plot the **height of constant-pressure surfaces** (500 hPa ≈ 5.5 km, "half the atmosphere below") instead of pressure at constant height.
+- Reasons: (i) pressure is what radiosondes and aircraft measure; (ii) hydrostatic balance turns the map of $Z(x,y)$ on a pressure surface into a map of the horizontal pressure force; (iii) the density disappears from the equations (next box).
+- Warm regions bulge the surfaces upward, cold regions let them sag: a map of $Z_{500}$ is a map of the mean temperature below plus the surface pressure pattern.
 
 > [!extra-book]+ 🟡 Extra (book): the pressure-gradient force on a pressure surface is $-\nabla_p\Phi$
 > Marshall & Plumb §7.1 (Eqs. 7-6 to 7-8, [[Geostrophic_motion_Marshall_and_Plumb.pdf#page=4|p.113]]) derive what makes pressure coordinates so convenient. Take two points at the same height $z_0$; the pressure surface through $A$ rises to a different height at $B$. By hydrostatic balance, $(\partial p/\partial x)_z=-(\partial p/\partial z)(\partial z/\partial x)_p=\rho g\,(\partial z/\partial x)_p$, hence
-> $$-\frac1\rho\Big(\frac{\partial p}{\partial x}\Big)_{\!z}=-g\Big(\frac{\partial z}{\partial x}\Big)_{\!p}=-\Big(\frac{\partial\Phi}{\partial x}\Big)_{\!p}.$$
-> The horizontal pressure-gradient force per unit mass is the **gradient of geopotential on a pressure surface**, with no $\rho$. So geostrophic balance (CL13) becomes $f\mathbf k\times\mathbf u_g=-\nabla_p\Phi$: wind blows along the height contours of the 500 hPa chart, stronger where they are packed. That is why upper-air charts are height maps.
+> $$
+> \begin{aligned}
+> -\frac1\rho\Big(\frac{\partial p}{\partial x}\Big)_{\!z}&=-g\Big(\frac{\partial z}{\partial x}\Big)_{\!p}\\
+> &=-\Big(\frac{\partial\Phi}{\partial x}\Big)_{\!p}.
+> \end{aligned}
+> $$
+> - The horizontal pressure-gradient force per unit mass is the **gradient of geopotential on a pressure surface**, with no $\rho$.
+> - So geostrophic balance (CL13) becomes $f\mathbf k\times\mathbf u_g=-\nabla_p\Phi$: wind blows along the height contours of the 500 hPa chart, stronger where they are packed.
+> - That is why upper-air charts are height maps.
 
 ## 7. Layers of the atmosphere: the standard atmosphere
 <span class="scope-extra-book">extra · book</span> *W&H Ch. 1 (Fig. 1.8–1.9; §1.3.4)* · <span class="scope-extra-beyond">extra · beyond</span> *computed here*
@@ -228,9 +268,21 @@ These are the names behind the lapse-rate and emission-height arguments of the e
 
 Slides 53–54 ask: *Is the atmosphere really in hydrostatic equilibrium? Check the pressure differences that drive monsoons and cyclones (the picture spans ~8000 km). What do you compare them with? What is the vertical pressure gradient? What are typical horizontal gradients?* ([[climate_intro_L1_L6.pdf#page=53|slide 53]].)
 
-**Step 1: compare the pressure forces.** Vertical: $\rho^{-1}\partial p/\partial z=g=9.8$ m s⁻². Horizontal: a strong synoptic gradient is 10 hPa per 1000 km, giving $\rho^{-1}\partial p/\partial x=1000/(10^6\times1.2)=8\times10^{-4}$ m s⁻². The ratio is about $\mathbf{1.2\times10^{4}}$: the pressure gradient is a **vertical** gradient to better than 1 part in $10^4$.
+- **Step 1: compare the pressure forces.** Vertical: $\rho^{-1}\partial p/\partial z=g=9.8$ m s⁻².
+- Horizontal: a strong synoptic gradient is 10 hPa per 1000 km, giving $\rho^{-1}\partial p/\partial x=1000/(10^6\times1.2)=8\times10^{-4}$ m s⁻².
+- The ratio is about $\mathbf{1.2\times10^{4}}$: the pressure gradient is a **vertical** gradient to better than 1 part in $10^4$.
 
-**Step 2: ask what is left over.** The vertical equation of motion is $\mathrm Dw/\mathrm Dt=-\rho^{-1}\partial p/\partial z-g$. Write $p=\bar p(z)+p'$ where $\bar p$ is a reference state in *exact* hydrostatic balance: it cancels $g$ identically. What remains are perturbation terms, $\mathrm Dw/\mathrm Dt=-\rho^{-1}\partial p'/\partial z+(\text{buoyancy})$.
+- **Step 2: ask what is left over.** The vertical equation of motion is
+
+  $$
+  \mathrm Dw/\mathrm Dt=-\rho^{-1}\partial p/\partial z-g.
+  $$
+- Write $p=\bar p(z)+p'$ where $\bar p$ is a reference state in *exact* hydrostatic balance: it cancels $g$ identically.
+- What remains are perturbation terms,
+
+  $$
+  \mathrm Dw/\mathrm Dt=-\rho^{-1}\partial p'/\partial z+(\text{buoyancy}).
+  $$
 
 - *Synoptic scale* ($L\sim1000$ km, depth $H\sim10$ km, $U\sim10$ m s⁻¹, $W\sim1$ cm s⁻¹): $\mathrm Dw/\mathrm Dt\sim WU/L=10^{-7}$ m s⁻² against terms of order $10^{-1}$ m s⁻² in the perturbation pressure force: balanced to **1 part in $10^{6}$**. Hydrostatic balance is superb.
 - *Deep convection* ($W\sim10$ m s⁻¹, $L\sim10$ km): $W^2/L\sim10^{-2}$ m s⁻², comparable with the buoyancy of a 1 K virtual-temperature excess ($0.033$ m s⁻²): the vertical acceleration **cannot** be neglected, so convection is *non-hydrostatic*.
@@ -239,9 +291,13 @@ Slides 53–54 ask: *Is the atmosphere really in hydrostatic equilibrium? Check 
 *Figure CL6.5. Order-of-magnitude accelerations (scale estimates, not data). See: gravity and the vertical pressure force (10 m s⁻²) dwarf everything; the vertical acceleration of large-scale motion is $10^{-7}$; only in deep convection does it approach the buoyancy terms.*
 
 > [!intuition] A tightrope walker: enormous forces, tiny wobble
-> Two hands pull on the rope with enormous, equal and opposite forces. The walker's *acceleration* is the minuscule difference between them. Hydrostatic balance is the statement that the up and down forces cancel to a part in a million; the weather in the vertical is the tiny leftover. Whether that leftover can be neglected depends on how big it is compared with the *other* terms that matter at the scale you care about.
+> - Two hands pull on the rope with enormous, equal and opposite forces. The walker's *acceleration* is the minuscule difference between them.
+> - Hydrostatic balance is the statement that the up and down forces cancel to a part in a million; the weather in the vertical is the tiny leftover.
+> - Whether that leftover can be neglected depends on how big it is compared with the *other* terms that matter at the scale you care about.
 
-**Rule of thumb.** Hydrostatic balance holds when the horizontal scale $L$ is much greater than the vertical depth $H$ (small *aspect ratio* $H/L\ll1$): synoptic systems, monsoons, the general circulation. It fails for deep convection ($L\sim H$), steep orography, and for **sound waves** travelling vertically (the hydrostatic approximation filters them out, which is why weather models use it for large scales). Large-scale models therefore treat the vertical with hydrostatic balance and the horizontal with the full momentum equations ([[CL13 Horizontal Motion - Geostrophic Balance and Friction]]).
+- **Rule of thumb.** Hydrostatic balance holds when the horizontal scale $L$ is much greater than the vertical depth $H$ (small *aspect ratio* $H/L\ll1$): synoptic systems, monsoons, the general circulation.
+- It fails for deep convection ($L\sim H$), steep orography, and for **sound waves** travelling vertically (the hydrostatic approximation filters them out, which is why weather models use it for large scales).
+- Large-scale models therefore treat the vertical with hydrostatic balance and the horizontal with the full momentum equations ([[CL13 Horizontal Motion - Geostrophic Balance and Friction]]).
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: Atmospheric pressure, scale height and the lapse rate
@@ -263,7 +319,9 @@ Slides 53–54 ask: *Is the atmosphere really in hydrostatic equilibrium? Check 
 > **Other subjects:** [[Thermodynamics and Statistical Mechanics - Course Map]] (barometric law, equilibrium) · [[Fixed Points and Linear Stability]] (hydrostatic equilibrium is a stable steady state of the vertical momentum equation) · [[Landscapes and Geomorphology - Course Map]] (elevation and climate) · [[Ecology and Evolution - Course Map]] (altitude zonation, hypoxia at height)
 
 > [!connection] Equilibrium and exponentials
-> The exponential law (CL6.5) is the **barometric formula** of statistical mechanics: in an isothermal gas in a gravitational field, number density follows the Boltzmann factor $e^{-mgz/k_BT}$. The scale height is the height at which the potential energy $mgz$ equals the thermal energy $k_BT$. This is also why heavier gases (CO₂, Ar) are slightly more concentrated near the ground above the turbopause: [[Thermodynamics and Statistical Mechanics - Course Map]].
+> - The exponential law (CL6.5) is the **barometric formula** of statistical mechanics: in an isothermal gas in a gravitational field, number density follows the Boltzmann factor $e^{-mgz/k_BT}$.
+> - The scale height is the height at which the potential energy $mgz$ equals the thermal energy $k_BT$.
+> - This is also why heavier gases (CO₂, Ar) are slightly more concentrated near the ground above the turbopause: [[Thermodynamics and Statistical Mechanics - Course Map]].
 
 > [!connection] Altitude and organisms
 > Pressure at 5000 m is 53 % of sea-level pressure: the *fraction* of oxygen is unchanged (21 %) but its partial pressure falls to 113 hPa, which sets the physiology of altitude and the vertical limits of plants and animals ([[Ecology and Evolution - Course Map]]).

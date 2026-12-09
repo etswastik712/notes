@@ -21,7 +21,8 @@ tags: [subject/analysis, type/concept, taught, src/lecture-notes, status/draft]
 > [!intuition] In one picture
 > A linearly independent set that spans: coordinates for the whole space.
 
-$V=\{0\}$: $\varnothing$ is a basis ($\mathrm{span}\varnothing=\bigcap W=\{0\}$). In general a maximal independent set spans: otherwise $B\cup\{v\}$ is still independent. $\{e_1,e_2,\dots\}$ is **not** a basis of $\prod_{n\ge1}\mathbb R$ ($(1,1,1,\dots)$ is not a finite combination); a basis exists but is non-constructive, as is a Hamel basis of $\mathbb R$ over $\mathbb Q$ (uncountable).
+- $V=\{0\}$: $\varnothing$ is a basis ($\mathrm{span}\varnothing=\bigcap W=\{0\}$). In general a maximal independent set spans: otherwise $B\cup\{v\}$ is still independent.
+- $\{e_1,e_2,\dots\}$ is **not** a basis of $\prod_{n\ge1}\mathbb R$ ($(1,1,1,\dots)$ is not a finite combination); a basis exists but is non-constructive, as is a Hamel basis of $\mathbb R$ over $\mathbb Q$ (uncountable).
 
 Used in: [[PA03 Relations Equivalence and Order]]. Related: [[Zorn's Lemma]] · [[Axiom of Choice]] · [[Indexed Family of Sets]].
 

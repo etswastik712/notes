@@ -14,7 +14,12 @@ $$R(r) = A J_l(kr) + B Y_l(kr)$$
 
 $$E = \frac{\hbar^2 k_{n,l}^2}{2m}$$
 
-$$\psi(r, \theta) = R(r)\Theta(\theta) = J_l(k_{n,l} r) e^{i l \theta}$$
+$$
+\begin{aligned}
+\psi(r, \theta)&=R(r)\Theta(\theta)\\
+&=J_l(k_{n,l} r) e^{i l \theta}
+\end{aligned}
+$$
 
 ## Links
 - special-case-of:: [[zettel/circular-infinite-well-potential-in-two-dimensions]] — Constitutes the exact quantum spectrum and stationary wavefunctions of the 2D circular infinite well model

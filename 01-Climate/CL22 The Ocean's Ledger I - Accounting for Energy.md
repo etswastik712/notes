@@ -18,7 +18,10 @@ tags: [subject/climate, type/chapter, taught, extra/beyond, src/joy, status/draf
 <span class="scope-taught">taught · in syllabus (2026 Joy, ocean module, O1 and the start of O2/O3)</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!warning] Where this chapter comes from (added 2026-11-13)
-> **Joy Monteiro's 2026 ocean module is the primary source for Joy's part**, in the priority order the user set: (1) the slide decks on the course site, (2) the readings, (3) the lecture and tutorial handouts, (4) Neena's 2025 slides. This chapter uses **slides** (Week 1 deck, O1, and the Week 2 deck's heat-transport frames; PDFs of the decks are in `earth-and-climate/climate/lecture-notes-slides/joy_slides_pdf/`), the **O1 handout**, the **CERES tutorial handout** and **the CERES data behind it**, which I re-computed (`scripts/joy_ceres_numbers.py`). The O1 core reading (Hartmann 2016 §2.8–2.9, pp. 40–48) is on Joy's list but **was not read in this pass**, so nothing here is cited to it. Neena's 2025 treatment of the same ground is in [[CL10 Global Energy Balance and Meridional Structure]] and [[CL18 The Ocean as the Climate System's Heat Reservoir]]; CL22 does not replace them, it re-frames them as Joy teaches it.
+> - **Joy Monteiro's 2026 ocean module is the primary source for Joy's part**, in the priority order the user set: (1) the slide decks on the course site, (2) the readings, (3) the lecture and tutorial handouts, (4) Neena's 2025 slides.
+> - This chapter uses **slides** (Week 1 deck, O1, and the Week 2 deck's heat-transport frames; PDFs of the decks are in `earth-and-climate/climate/lecture-notes-slides/joy_slides_pdf/`), the **O1 handout**, the **CERES tutorial handout** and **the CERES data behind it**, which I re-computed (`scripts/joy_ceres_numbers.py`).
+> - The O1 core reading (Hartmann 2016 §2.8–2.9, pp. 40–48) is on Joy's list but **was not read in this pass**, so nothing here is cited to it.
+> - Neena's 2025 treatment of the same ground is in [[CL10 Global Energy Balance and Meridional Structure]] and [[CL18 The Ocean as the Climate System's Heat Reservoir]]; CL22 does not replace them, it re-frames them as Joy teaches it.
 
 > [!syllabus] Syllabus map
 > 🟢 **Taught (Joy, 2026)**
@@ -80,13 +83,22 @@ CERES (EBAF Ed4.2.1, 2° grid, **2010–2024 annual mean**; recomputed from the 
 > [!derivation] Derivation · Earth's map: no place is in balance
 > **1.** **Why the curves cross.** Sunlight arrives almost head-on in the tropics and glances off the poles, so ASR varies a lot with latitude; OLR depends on the temperature of whatever emits it (σT⁴), and emitting temperatures vary much less: partly because the transport this chapter is about already warms the poles and cools the tropics, and partly because the humid tropics radiate from high, cold cloud tops and vapour layers. The Sahara loses energy *despite* being hot and sunny: its bright sand reflects a third of the sunlight, and its dry, cloudless air lets the hot surface radiate straight to space (Practice 5).
 >
-> **2.** **The accounting thought experiment (Joy O1).** Put the tropical gain (+72 W m⁻²) into the top 10 m of ocean and carry nothing away: in 20 years ΔT = 72 × 20 × 3.156×10⁷ / (4.2×10⁶ × 10) ≈ **1,080 K** (🔵 recomputed; Joy: "about 1,100 K"). Put the polar loss (−126 W m⁻²) on 10 m of water and it would be 273 K colder after 273 × 4.2×10⁷ / 126 / 3.156×10⁷ ≈ **2.9 yr**, i.e. down to absolute zero (Joy: "about 3 years"). Neither has happened, so energy is **moved**. (Joy's caveat: this asks where the energy *went*, not what would happen if transport stopped. If it stopped, temperatures would change, the radiation would change and each latitude would find its own balance: the tutorial's first-principles runs.)
+> **2.** **The accounting thought experiment (Joy O1).** Put the tropical gain (+72 W m⁻²) into the top 10 m of ocean and carry nothing away: in 20 years ΔT = 72 × 20 × 3.156×10⁷ / (4.2×10⁶ × 10) ≈ **1,080 K** (🔵 recomputed; Joy: "about 1,100 K").
+>
+> - Put the polar loss (−126 W m⁻²) on 10 m of water and it would be 273 K colder after 273 × 4.2×10⁷ / 126 / 3.156×10⁷ ≈ **2.9 yr**, i.e. down to absolute zero (Joy: "about 3 years").
+> - Neither has happened, so energy is **moved**. (Joy's caveat: this asks where the energy *went*, not what would happen if transport stopped. If it stopped, temperatures would change, the radiation would change and each latitude would find its own balance: the tutorial's first-principles runs.)
 >
 > **3.** **The transport.** Integrate the net curve from a pole: northward transport across latitude φ is
 >
 > $$F(\varphi)=2\pi R^2\int_{-90^\circ}^{\varphi}\overline{N}(\varphi')\cos\varphi'\,d\varphi' .$$
 >
-> **4.** 🔵 **Convention (my finding).** Integrating the raw net curve gives **6.3 PW** at 36°N (from the south pole) or **5.7 PW** (from the north pole). The reason: the global imbalance (+1.26 W m⁻² × the Earth's area = 0.64 PW) is energy the planet is *storing*, mostly in the ocean, not carrying anywhere. Integrated all the way from one pole, the raw curve would arrive at the other pole with 0.64 PW still "in transit", which is impossible (nothing crosses a point). Whichever pole you start from decides on which side that stored energy is wrongly booked as transport. Subtracting the global mean **uniformly** first gives **5.82 PW northward at 36°N** and **5.74 PW southward at 36°S**: these are the "5.8 and 5.7 PW" of Joy's handout and slides. Treat the third digit as convention, not measurement.
+> **4.** 🔵 **Convention (my finding).** Integrating the raw net curve gives **6.3 PW** at 36°N (from the south pole) or **5.7 PW** (from the north pole).
+>
+> - The reason: the global imbalance (+1.26 W m⁻² × the Earth's area = 0.64 PW) is energy the planet is *storing*, mostly in the ocean, not carrying anywhere.
+> - Integrated all the way from one pole, the raw curve would arrive at the other pole with 0.64 PW still "in transit", which is impossible (nothing crosses a point).
+> - Whichever pole you start from decides on which side that stored energy is wrongly booked as transport.
+> - Subtracting the global mean **uniformly** first gives **5.82 PW northward at 36°N** and **5.74 PW southward at 36°S**: these are the "5.8 and 5.7 PW" of Joy's handout and slides.
+> - Treat the third digit as convention, not measurement.
 
 ## 4. Moving energy means moving mass and momentum
 <span class="scope-taught">taught</span> *O1 handout §5*
@@ -99,7 +111,10 @@ CERES (EBAF Ed4.2.1, 2° grid, **2010–2024 annual mean**; recomputed from the 
 ## 5. "It depends": every answer has a scale
 <span class="scope-taught">taught</span> *O1 handout §6*
 
-Atmosphere: days to weeks. Ocean, land, vegetation, ice: years to millennia (El Niño, ice ages, Milankovitch cycles). The slow parts set the conditions the fast parts respond to; an ice sheet looks still but changes albedo, heat capacity and the fresh water the ocean sees. So the right first words to "is X important for climate?" are **"it depends"** on the space and time scale. Newton's laws are scale-free; climate's "laws" are not. For the ice ages ignore the atmosphere; for next week's weather ignore the ice sheets.
+- Atmosphere: days to weeks. Ocean, land, vegetation, ice: years to millennia (El Niño, ice ages, Milankovitch cycles).
+- The slow parts set the conditions the fast parts respond to; an ice sheet looks still but changes albedo, heat capacity and the fresh water the ocean sees.
+- So the right first words to "is X important for climate?" are **"it depends"** on the space and time scale. Newton's laws are scale-free; climate's "laws" are not.
+- For the ice ages ignore the atmosphere; for next week's weather ignore the ice sheets.
 
 ## 6. Who absorbs the sunlight
 <span class="scope-taught">taught</span> *O1 handout §8; Week 2 deck, frame 1*
@@ -116,7 +131,10 @@ Sunlight comes in; the sea loses energy as **infrared**, **conduction** (sensibl
 > - At RH = 0.80: ≈ **110 W m⁻²**, close to Hartmann's 120. Each percentage point of RH is worth ≈ **5.5 W m⁻²**; drying the air from 80 % to 70 % would add ≈ 55 W m⁻² of evaporation, which sunlight cannot pay, so the sea would cool and moisten the air back.
 > - Humid air shuts evaporation off, the unspent sunlight warms the sea, and evaporation resumes. So the surface budget **pins** $1-\mathrm{RH}\approx 110/550\approx 0.2$. Joy's caveat: back-of-envelope with typical numbers, not a full theory; winds, air temperature and dry air mixed down move it by a few per cent.
 
-**Why evaporation peaks in the subtropics (15–30°).** Evaporation ∝ wind × (vapour the air could hold − vapour it holds). The **sinking Hadley branch** brings very dry air over a warm sea with steady trades; at the ITCZ the near-surface air is already humid and winds are weak. The dip in sunlight just north of the equator is the ITCZ cloud ([[CL14 Observed Winds - Jets, Trades and the ITCZ]]). Concept notes: [[Sea Surface Energy Budget]], [[Bulk Aerodynamic Formulas]].
+- **Why evaporation peaks in the subtropics (15–30°).** Evaporation ∝ wind × (vapour the air could hold − vapour it holds).
+- The **sinking Hadley branch** brings very dry air over a warm sea with steady trades; at the ITCZ the near-surface air is already humid and winds are weak.
+- The dip in sunlight just north of the equator is the ITCZ cloud ([[CL14 Observed Winds - Jets, Trades and the ITCZ]]).
+- Concept notes: [[Sea Surface Energy Budget]], [[Bulk Aerodynamic Formulas]].
 
 ## 8. Who carries the heat: mass × contrast
 <span class="scope-taught">taught</span> *Week 2 deck frames 46–50; O3 handout §7*

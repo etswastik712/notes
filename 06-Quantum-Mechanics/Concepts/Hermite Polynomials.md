@@ -34,13 +34,21 @@ tags: [subject/qm, type/concept, taught, extra/book, extra/beyond, src/lecture-n
 | values at 0 | $H_{2k}(0)=(-1)^k(2k)!/k!$, $H_{2k+1}(0)=0$ |
 
 ## Why they appear
-Writing $\psi=he^{-\xi^2/2}$ turns the Schrödinger equation into the Hermite equation $h''-2\xi h'+(K-1)h=0$; a power series is normalisable only when it terminates, which forces $K=2n+1$, i.e. $E_n=(n+\tfrac12)\hbar\omega$ ([[Hermite Equation and Series Solution]]). The same polynomials come out of the **ladder**: $\hat a^\dagger(H_ne^{-\xi^2/2})=\tfrac1{\sqrt2}H_{n+1}e^{-\xi^2/2}$.
+Writing $\psi=he^{-\xi^2/2}$ turns the Schrödinger equation into the Hermite equation $h''-2\xi h'+(K-1)h=0$; a power series is normalisable only when it terminates, which forces $K=2n+1$, i.e. $E_n=(n+\tfrac12)\hbar\omega$ ([[Hermite Equation and Series Solution]]).
+
+The same polynomials come out of the **ladder**:
+
+$$
+\hat a^\dagger(H_ne^{-\xi^2/2})=\tfrac1{\sqrt2}H_{n+1}e^{-\xi^2/2}.
+$$
 
 ## Shape
 $n$ real simple zeros (the nodes): $H_2$: $\pm0.7071$; $H_3$: $0,\pm1.2247$; $H_4$: $\pm0.5246,\pm1.6507$; $H_5$: $0,\pm0.9586,\pm2.0202$. Parity $(-1)^n$; the outermost node lies inside the turning point $\sqrt{2n+1}$ ([[Node of a Wavefunction]], [[Parity Operator]]).
 
 ## Cross-links
-Fourier transform: $\tilde\psi_n=(-i)^n\psi_n$ in scaled variables ([[Fourier Invariance of Hermite Functions]]). Probability: $\mathrm{He}_n(x)=2^{-n/2}H_n(x/\sqrt2)$ is orthogonal under the normal density ([[Probabilists' Hermite Polynomials]], [[PR06 Moments Generating Functions and Limit Theorems]]). General theory: [[Orthogonal Polynomials]].
+- Fourier transform: $\tilde\psi_n=(-i)^n\psi_n$ in scaled variables ([[Fourier Invariance of Hermite Functions]]).
+- Probability: $\mathrm{He}_n(x)=2^{-n/2}H_n(x/\sqrt2)$ is orthogonal under the normal density ([[Probabilists' Hermite Polynomials]], [[PR06 Moments Generating Functions and Limit Theorems]]).
+- General theory: [[Orthogonal Polynomials]].
 
 > [!pitfall] Three different "Hermite" objects
 > The **polynomial** $H_n$ (weight $e^{-\xi^2}$), the **function** $\psi_n=N_nH_ne^{-\xi^2/2}$ (orthonormal on $\mathbb R$) and the probabilists' $\mathrm{He}_n$. Quote which one.

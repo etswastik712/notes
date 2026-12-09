@@ -13,7 +13,8 @@ tags: [subject/thermo, type/concept, src/book, src/own-notes, status/draft]
 > [[SM01 Probability Large Numbers and Information]] §7.6; Shannon (1948).
 
 > [!result] Key facts
-> $T_\epsilon=\{x:|-\tfrac1N\ln p(x)-S|<\epsilon\}$; $P(T_\epsilon)\to1$, $|T_\epsilon|\le e^{N(S+\epsilon)}$. Source coding: $NS/\ln2$ bits suffice and are necessary. Statistical mechanics: the microcanonical shell and the canonical ensemble have the same logarithm.
+> - $T_\epsilon=\{x:|-\tfrac1N\ln p(x)-S|<\epsilon\}$; $P(T_\epsilon)\to1$, $|T_\epsilon|\le e^{N(S+\epsilon)}$. Source coding: $NS/\ln2$ bits suffice and are necessary.
+> - Statistical mechanics: the microcanonical shell and the canonical ensemble have the same logarithm.
 
 > [!intuition] In one picture
 > Almost all the probability sits on about $e^{NS}$ sequences that all have nearly the same probability $e^{-NS}$.

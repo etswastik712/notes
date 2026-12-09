@@ -15,7 +15,8 @@ tags: [subject/climate, type/concept, taught, extra/book, extra/beyond, src/suha
 > 🟢 **taught:** mass mixing ratio, mole fraction, conserved tracers, vapour pressure (Suhas pre-midsem) · 🟡 **extra book:** RH, dew point (W&H §3.5.1) · 🔵 **extra:** Bolton's formula
 
 > [!definition] Definitions
-> Mass mixing ratio $r_i=m_i/m_d$; for water vapour $w=m_v/m_d=\varepsilon e/(p-e)$ and specific humidity $q=m_v/(m_v+m_d)=w/(1+w)$. Mole fraction $x_i=r_iM_d/M_i$. Relative humidity $\mathrm{RH}=e/e_s(T)\approx w/w_s$; dew point $T_d$: $e_s(T_d)=e$.
+> - Mass mixing ratio $r_i=m_i/m_d$; for water vapour $w=m_v/m_d=\varepsilon e/(p-e)$ and specific humidity $q=m_v/(m_v+m_d)=w/(1+w)$.
+> - Mole fraction $x_i=r_iM_d/M_i$. Relative humidity $\mathrm{RH}=e/e_s(T)\approx w/w_s$; dew point $T_d$: $e_s(T_d)=e$.
 
 > [!intuition] In one picture
 > Concentration is 'grams per cubic metre' and changes when a parcel is stretched; a mixing ratio is 'grams per gram of dry air' and travels with the parcel. Relative humidity is how full the air's sponge is, and the sponge doubles in size every 10 K.

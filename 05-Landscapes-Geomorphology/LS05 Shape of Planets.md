@@ -61,7 +61,10 @@ flowchart LR
 >
 > **4.** The weight of a lump, per unit area of its base, is then of order $\rho gR\sim P_c$.
 >
-> **5.** The rock must support that load by shear, so lumps of size $\sim R$ survive only if $\sigma_y\gtrsim P_c$. More generally, the relief that strength can hold up is roughly $R\,\sigma_y/P_c$. A small body with $P_c<\sigma_y$ can therefore keep any shape (potato-shaped asteroids), while a large one with $P_c\gg\sigma_y$ is forced to be round, apart from bumps much smaller than its radius.
+> **5.** The rock must support that load by shear, so lumps of size $\sim R$ survive only if $\sigma_y\gtrsim P_c$.
+>
+> - More generally, the relief that strength can hold up is roughly $R\,\sigma_y/P_c$.
+> - A small body with $P_c<\sigma_y$ can therefore keep any shape (potato-shaped asteroids), while a large one with $P_c\gg\sigma_y$ is forced to be round, apart from bumps much smaller than its radius.
 >
 > **6.** The crossover is $P_c\approx\sigma_y$. Solving $P_c=\sigma_y$:
 >
@@ -88,7 +91,14 @@ A rotating planet is nearly in hydrostatic equilibrium. The argument of slide 42
 
 
 > [!derivation] Derivation · 🟢 In the slides: Slides 41–42: equatorial bulge from pressure balance
-> In hydrostatic equilibrium the pressure at the centre must be the same computed along any radius (otherwise the fluid would flow). *Polar column*: no centrifugal effect, $P_\mathrm{pole}=\int_0^{R}\rho g \mathrm{d} r$. *Equatorial column* (length $R+\Delta R$): the radial force per unit volume is reduced by the centrifugal term $\rho\omega^2r$ (a mass element at distance $r$ from the axis, moving in a circle at angular speed $\omega$, needs the centripetal force $\rho\omega^2r$; equivalently, in the rotating frame an outward force $\rho\omega^2r$ acts). Hence
+> - In hydrostatic equilibrium the pressure at the centre must be the same computed along any radius (otherwise the fluid would flow).
+> - *Polar column*: no centrifugal effect,
+>
+>   $$
+>   P_\mathrm{pole}=\int_0^{R}\rho g \mathrm{d} r.
+>   $$
+> - *Equatorial column* (length $R+\Delta R$): the radial force per unit volume is reduced by the centrifugal term $\rho\omega^2r$ (a mass element at distance $r$ from the axis, moving in a circle at angular speed $\omega$, needs the centripetal force $\rho\omega^2r$; equivalently, in the rotating frame an outward force $\rho\omega^2r$ acts).
+> - Hence
 >
 >
 > $$
@@ -126,7 +136,11 @@ A rotating planet is nearly in hydrostatic equilibrium. The argument of slide 42
 > [!derivation] Derivation · 🔵 Extra (not derived in the slides): An independent check with the effective potential; where the factor $\bar\rho/\rho_s$ comes from
 > **1.** Define $q=\omega^2R/g$ (ratio of centrifugal to gravitational acceleration at the equator; Earth: $q=3.45\times10^{-3}$). On a fluid surface, the *potential energy per unit mass* $\Phi=-GM/r-\tfrac12\omega^2r^2\cos^2\varphi$ (gravity of a spherical body + centrifugal potential, $\varphi$ latitude) is constant.
 >
-> **2.** Put $r=R+\delta(\varphi)$ and expand to first order: $GM \delta/R^2-\tfrac12\omega^2R^2\cos^2\varphi=\text{const}$, so $\delta=\frac{\omega^2R^4}{2GM}\cos^2\varphi+\text{const}=\frac{\omega^2R^2}{2g}\cos^2\varphi+\text{const}$.
+> **2.** Put $r=R+\delta(\varphi)$ and expand to first order: $GM \delta/R^2-\tfrac12\omega^2R^2\cos^2\varphi=\text{const}$, so
+>
+> $$
+> \delta=\frac{\omega^2R^4}{2GM}\cos^2\varphi+\text{const}=\frac{\omega^2R^2}{2g}\cos^2\varphi+\text{const}.
+> $$
 >
 > **3.** Equator minus pole:
 >
@@ -154,7 +168,9 @@ A rotating planet is nearly in hydrostatic equilibrium. The argument of slide 42
 
 
 > [!example] 🖼 Reading the diagram: Slide 44: predicted versus observed bulge
-> Each point is a planet: the horizontal axis is the predicted bulge $\delta_\mathrm{pred}=0.001R^2\omega^2/(2g)$ km, the vertical axis the observed $R_\mathrm{eq}-R_\mathrm{pol}$ (log–log, from about $10$ km to $10^4$ km). Mars and Earth lie near $10$–$20$ km, Uranus and Neptune near a few hundred km, Jupiter and Saturn at a few thousand km. The points fall on a straight line parallel to (and above) the equality line: the physics is right (a $\propto$ scaling) and only a constant $\mathcal{O}\!\left(1\right)$ factor is missing.
+> - Each point is a planet: the horizontal axis is the predicted bulge $\delta_\mathrm{pred}=0.001R^2\omega^2/(2g)$ km, the vertical axis the observed $R_\mathrm{eq}-R_\mathrm{pol}$ (log–log, from about $10$ km to $10^4$ km).
+> - Mars and Earth lie near $10$–$20$ km, Uranus and Neptune near a few hundred km, Jupiter and Saturn at a few thousand km.
+> - The points fall on a straight line parallel to (and above) the equality line: the physics is right (a $\propto$ scaling) and only a constant $\mathcal{O}\!\left(1\right)$ factor is missing.
 
 
 <!-- ls-depth:LS05:1 -->
@@ -162,17 +178,24 @@ A rotating planet is nearly in hydrostatic equilibrium. The argument of slide 42
 > **The puzzle.** The exact hydrostatic theory for a *uniform-density* fluid Earth (the Maclaurin spheroid; the slides' pressure-balance argument is a cruder version of it) gives a flattening $f_h=\tfrac54q$ with $q=\omega^2a^3/GM=3.4616\times10^{-3}$ (the ratio of centrifugal to gravitational acceleration at the equator), i.e. $f_h=4.33\times10^{-3}=1/231$ and an equatorial bulge $f_ha=27.6$ km. The observed flattening is $f=1/298.257=3.353\times10^{-3}$ (bulge $21.4$ km, computed from the WGS84 axes in [[LS04 Map Projections and Reference Surfaces]]): **the real bulge is 22 % smaller.**
 > **Resolution.** The Earth is *not* uniform: its dense core makes it **centrally condensed**, so there is less mass at large radius to be pushed outwards by rotation. The measure is the **moment-of-inertia factor** $C/MR^2$ ($C$ = moment about the spin axis): $0.4$ for a uniform sphere, smaller if the mass is concentrated towards the centre. T&S tabulate it (PDF p.389): **Earth $0.3307$** (Moon $\approx0.393$, Mars $\approx0.366$, Venus $\approx0.33$ as extracted). The **Darwin–Radau relation** links the flattening of a slowly rotating *fluid* planet in hydrostatic equilibrium to this factor:
 > $$\frac{C}{MR^2}=\frac23\Big[1-\frac25\sqrt{\frac{5q}{2f}-1}\Big]\quad\Longleftrightarrow\quad f=\frac{\tfrac52q}{1+\tfrac{25}{4}\big(1-\tfrac32\tfrac{C}{MR^2}\big)^2}.$$
-> *Checks:* uniform sphere $C/MR^2=0.4$: $1-0.6=0.4$, $\tfrac{25}4\cdot0.16=1$, $f=\tfrac52q/2=\tfrac54q$ ✓. Earth, $C/MR^2=0.3307$: $f=3.345\times10^{-3}=1/299.0$ (observed $1/298.26$), i.e. **within 0.25 %**; inverting the observed $f$ gives $C/MR^2=0.3313$ (computed; `scripts/ls_depth_numbers.py`). So a measurement of *shape* tells you the *radial density profile*: the Earth behaves as a fluid in hydrostatic balance on long time scales (this is the same mantle viscosity statement as in [[LS02 Mechanics and Mathematics Toolkit]]: $\tau_M\sim450$ yr) and its mass is concentrated at the centre. (T&S derive the relation via Clairaut's equation; I quote the result, `[verify]` the exact form against T&S §5, PDF pp.384–389.)
+> - *Checks:* uniform sphere $C/MR^2=0.4$: $1-0.6=0.4$, $\tfrac{25}4\cdot0.16=1$, $f=\tfrac52q/2=\tfrac54q$ ✓.
+> - Earth, $C/MR^2=0.3307$: $f=3.345\times10^{-3}=1/299.0$ (observed $1/298.26$), i.e. **within 0.25 %**; inverting the observed $f$ gives $C/MR^2=0.3313$ (computed; `scripts/ls_depth_numbers.py`).
+> - So a measurement of *shape* tells you the *radial density profile*: the Earth behaves as a fluid in hydrostatic balance on long time scales (this is the same mantle viscosity statement as in [[LS02 Mechanics and Mathematics Toolkit]]: $\tau_M\sim450$ yr) and its mass is concentrated at the centre. (T&S derive the relation via Clairaut's equation; I quote the result, `[verify]` the exact form against T&S §5, PDF pp.384–389.)
 
 > [!key] The gravitational quadrupole $J_2$ and the same flattening
-> To first order in the small quantities, the oblateness couples to the **quadrupole coefficient** $J_2=(C-A)/Ma^2$ (difference of the polar and equatorial moments of inertia): $f\simeq\tfrac32J_2+\tfrac12q$. With the satellite value $J_2=1.08263\times10^{-3}$ (T&S PDF p.389) this gives $f=3.355\times10^{-3}$, matching $1/298.26=3.353\times10^{-3}$ to 0.06 %. So the shape of the Earth can be obtained either from *geometry* (surveying the radius) or from *satellite orbits*, which precess at a rate set by $J_2$: the two agree because the Earth is in hydrostatic equilibrium.
+> - To first order in the small quantities, the oblateness couples to the **quadrupole coefficient** $J_2=(C-A)/Ma^2$ (difference of the polar and equatorial moments of inertia): $f\simeq\tfrac32J_2+\tfrac12q$.
+> - With the satellite value $J_2=1.08263\times10^{-3}$ (T&S PDF p.389) this gives $f=3.355\times10^{-3}$, matching $1/298.26=3.353\times10^{-3}$ to 0.06 %.
+> - So the shape of the Earth can be obtained either from *geometry* (surveying the radius) or from *satellite orbits*, which precess at a rate set by $J_2$: the two agree because the Earth is in hydrostatic equilibrium.
 
 
 ## Beyond the ellipsoid: the geoid (slides 33, 51)
 
 
 > [!definition] Definition: Geoid
-> The *geopotential* $W(\vect r)=V_\mathrm{grav}+\Phi_\mathrm{cf}$ combines the gravitational potential of the Earth's mass and the centrifugal potential. Its level surfaces (equipotentials) are everywhere perpendicular to the plumb line, and water at rest sits on one. The *geoid* is the equipotential surface that best fits mean sea level. The *geoid height* $N=h-H$ is the height of the geoid above the reference ellipsoid ($h$: ellipsoidal height, what GPS gives; $H$: orthometric height, height above the geoid, what maps and DEMs give).
+> - The *geopotential* $W(\vect r)=V_\mathrm{grav}+\Phi_\mathrm{cf}$ combines the gravitational potential of the Earth's mass and the centrifugal potential.
+> - Its level surfaces (equipotentials) are everywhere perpendicular to the plumb line, and water at rest sits on one.
+> - The *geoid* is the equipotential surface that best fits mean sea level.
+> - The *geoid height* $N=h-H$ is the height of the geoid above the reference ellipsoid ($h$: ellipsoidal height, what GPS gives; $H$: orthometric height, height above the geoid, what maps and DEMs give).
 
 
 The ellipsoid follows from §5.2 for a body in hydrostatic equilibrium. The real Earth contains density anomalies (subducting slabs, mantle plumes, continents, ice-age loads), so the geoid departs from the ellipsoid by $-106$ m (south of India) to $+85$ m (New Guinea) — $\sim10^{-2}$ of the ellipsoid–sphere difference of $21$ km.
@@ -182,11 +205,18 @@ The ellipsoid follows from §5.2 for a body in hydrostatic equilibrium. The real
 
 
 > [!example] 🖼 Reading the diagram: Slide 51: EGM96 and its spherical harmonics
-> Left: the global geoid-height map EGM96, colours from $-100$ m (blue) to $+80$ m (red). The blue minimum lies over the Indian Ocean south of India (a broad mass deficit), the reds over the North Atlantic, New Guinea and the Andes. Middle: the same shown as an exaggerated 3-D globe. Right: the six real spherical harmonics of degree $n=5$, $m=0,\dots,5$. A spherical harmonic of degree $n$ and order $m$ is $P_n^m(\cos\theta)\cos m\lambda$ (or $\sin m\lambda$): it has $n-m$ nodal circles of latitude and $2m$ nodal meridians. $m=0$ (*zonal*) depends on latitude only; $m=n$ (*sectoral*) has only meridian nodes; the rest are *tesseral* (a chequerboard). Any smooth function on the sphere is a sum of these, as a function on a line is a sum of sines.
+> - Left: the global geoid-height map EGM96, colours from $-100$ m (blue) to $+80$ m (red).
+> - The blue minimum lies over the Indian Ocean south of India (a broad mass deficit), the reds over the North Atlantic, New Guinea and the Andes.
+> - Middle: the same shown as an exaggerated 3-D globe. Right: the six real spherical harmonics of degree $n=5$, $m=0,\dots,5$.
+> - A spherical harmonic of degree $n$ and order $m$ is $P_n^m(\cos\theta)\cos m\lambda$ (or $\sin m\lambda$): it has $n-m$ nodal circles of latitude and $2m$ nodal meridians.
+> - $m=0$ (*zonal*) depends on latitude only; $m=n$ (*sectoral*) has only meridian nodes; the rest are *tesseral* (a chequerboard).
+> - Any smooth function on the sphere is a sum of these, as a function on a line is a sum of sines.
 
 
 > [!example] ❓ Question on the slides: Slide 51: how many spherical-harmonic terms are involved in the EGMs?
-> Degree $n$ has $2n+1$ real harmonics ($\cos m\lambda$ for $m=0,\dots,n$; $\sin m\lambda$ for $m=1,\dots,n$). Summing degrees $0$ to $N$: $\sum_{n=0}^{N}(2n+1)=(N+1)^2$ coefficients. EGM96 is complete to degree/order $N=360$: $361^2=130 321$ ($\approx1.3\times10^5$) coefficients; its smallest half-wavelength is $\pi R/N\approx55$ km. EGM2008 is complete to $N=2159$: $2160^2\approx4.7\times10^6$ coefficients ($\approx9$ km half-wavelength). (Figures quoted from the models' documentation; check for the current model.)
+> - Degree $n$ has $2n+1$ real harmonics ($\cos m\lambda$ for $m=0,\dots,n$; $\sin m\lambda$ for $m=1,\dots,n$). Summing degrees $0$ to $N$: $\sum_{n=0}^{N}(2n+1)=(N+1)^2$ coefficients.
+> - EGM96 is complete to degree/order $N=360$: $361^2=130 321$ ($\approx1.3\times10^5$) coefficients; its smallest half-wavelength is $\pi R/N\approx55$ km.
+> - EGM2008 is complete to $N=2159$: $2160^2\approx4.7\times10^6$ coefficients ($\approx9$ km half-wavelength). (Figures quoted from the models' documentation; check for the current model.)
 
 <!-- ls-depth:LS05:2 -->
 > [!derivation] Derivation · 🔵 Extra (my derivation): how small is the geoid compared with the bulge? Bruns' formula
@@ -212,7 +242,9 @@ The ellipsoid follows from §5.2 for a body in hydrostatic equilibrium. The real
 ![[pre_043.jpg|520]]
 
 > [!example] 🖼 Reading the diagram: Slide 43: Earth's oblateness to scale
-> A quarter-outline of the Earth (Wikipedia 'Figure of the Earth': *Earth oblateness to scale*). The yellow circle is a perfect sphere, the pink line the true ellipsoid: at this scale (flattening ≈ 1/298) the two are practically indistinguishable, which is why the oblateness is a small perturbation. The slide also gives references on the history of measuring the Earth's shape and the recommended book (Chandrasekhar's *Newton's Principia for the Common Reader*).
+> - A quarter-outline of the Earth (Wikipedia 'Figure of the Earth': *Earth oblateness to scale*).
+> - The yellow circle is a perfect sphere, the pink line the true ellipsoid: at this scale (flattening ≈ 1/298) the two are practically indistinguishable, which is why the oblateness is a small perturbation.
+> - The slide also gives references on the history of measuring the Earth's shape and the recommended book (Chandrasekhar's *Newton's Principia for the Common Reader*).
 
 
 <!-- ls-depth:LS05:3 -->

@@ -18,7 +18,9 @@ tags: [subject/analysis, type/chapter, extra/book, extra/beyond, src/ai-notes, s
 <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!warning] Scope of this chapter
-> **No lecture note or assignment in the folder covers metric or topological spaces.** The course's title ("Proofs, Analysis and Topology") and the books supplied (Munkres, Hatcher, Kumaresan et al., Sundstrom) point here, and the AI-written monograph `proofs-prems-topo.pdf` ends with this material, but there is no instructor source. Everything below is 🟡/🔵: proofs follow the AI notes (read and rechecked) and Munkres/Hatcher; the numbers are my own computations. **Ask the instructor** how far the course goes (perhaps only to the definition of a metric and open sets).
+> - **No lecture note or assignment in the folder covers metric or topological spaces.** The course's title ("Proofs, Analysis and Topology") and the books supplied (Munkres, Hatcher, Kumaresan et al., Sundstrom) point here, and the AI-written monograph `proofs-prems-topo.pdf` ends with this material, but there is no instructor source.
+> - Everything below is 🟡/🔵: proofs follow the AI notes (read and rechecked) and Munkres/Hatcher; the numbers are my own computations.
+> - **Ask the instructor** how far the course goes (perhaps only to the definition of a metric and open sets).
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
 > 🟡 **Extra · book** (AI notes ch. 17–18; Munkres Ch. 2–3; Hatcher §§1–3)
@@ -84,7 +86,8 @@ flowchart LR
 > Also: $F$ is **closed** iff every sequence in $F$ converging in $X$ has its limit in $F$.
 
 > [!key] Completeness
-> A metric space is **complete** if every Cauchy sequence converges in it. $\mathbb R$ is complete (PA06). $\mathbb Q$ is not ($1,1.4,1.41,\dots$); $(0,1)$ is not ($\frac1n$ is Cauchy with limit $0\notin(0,1)$); any discrete space is. A closed subspace of a complete space is complete, and a complete subspace of any metric space is closed.
+> - A metric space is **complete** if every Cauchy sequence converges in it. $\mathbb R$ is complete (PA06). $\mathbb Q$ is not ($1,1.4,1.41,\dots$); $(0,1)$ is not ($\frac1n$ is Cauchy with limit $0\notin(0,1)$); any discrete space is.
+> - A closed subspace of a complete space is complete, and a complete subspace of any metric space is closed.
 
 ## 3. Topological spaces
 <span class="scope-extra-book">extra · book</span> *AI notes ch. 18.1–18.3; Munkres §12–§17*
@@ -93,14 +96,18 @@ flowchart LR
 > You can bend, stretch and squash a space; as long as neighbourhoods are preserved, topology does not notice. A coffee cup and a doughnut are the same.
 
 > [!definition] Definition
-> A **topology** on $X$ is a family $\tau\subseteq\mathcal P(X)$ with (T1) $\varnothing,X\in\tau$; (T2) closed under **arbitrary unions**; (T3) closed under **finite intersections**. Members of $\tau$ are **open**; complements are **closed**. A map is **continuous** if preimages of open sets are open; every metric gives a topology $\tau_d$ (§1), a topology of that form is **metrisable**.
+> - A **topology** on $X$ is a family $\tau\subseteq\mathcal P(X)$ with (T1) $\varnothing,X\in\tau$; (T2) closed under **arbitrary unions**; (T3) closed under **finite intersections**.
+> - Members of $\tau$ are **open**; complements are **closed**.
+> - A map is **continuous** if preimages of open sets are open; every metric gives a topology $\tau_d$ (§1), a topology of that form is **metrisable**.
 
 > [!example] Examples
 > **Discrete** $\tau=\mathcal P(X)$ (metrisable); **indiscrete** $\{\varnothing,X\}$ (not metrisable if $|X|\ge2$: a metric separates points by open balls); **cofinite** (complements finite, plus $\varnothing$) on an infinite $X$; the **subspace topology** on $S\subseteq X$: $\{U\cap S:U\in\tau\}$; a **basis** $\mathcal B$ generates the topology of all unions of its members (open balls form a basis in a metric space).
 > A concrete one on $X=\{1,2,3\}$: $\tau=\{\varnothing,\{1\},\{3\},\{1,2\},\{1,3\},X\}$ (checked: closed under all pairwise unions and intersections). Its closed sets are $X,\{2,3\},\{1,2\},\{3\},\{2\},\varnothing$; $\mathrm{cl}\{1\}=\{1,2\}$ (the smallest closed set containing 1), $\mathrm{int}\{2\}=\varnothing$ although $\{2\}$ is closed.
 
 > [!key] Closure, interior, boundary
-> $\mathrm{int}(A)=\bigcup\{U\text{ open}:U\subseteq A\}$ (the largest open subset), $\mathrm{cl}(A)=\bigcap\{F\text{ closed}:A\subseteq F\}$ (the smallest closed superset), $\mathrm{bd}(A)=\mathrm{cl}(A)\setminus\mathrm{int}(A)$. $A$ is open iff $A=\mathrm{int}A$, closed iff $A=\mathrm{cl}A$. In $\mathbb R$: $\mathrm{int}[0,1]=(0,1)$, $\mathrm{cl}(0,1)=[0,1]$, $\mathrm{bd}[0,1]=\{0,1\}$, $\mathrm{int}\,\mathbb Q=\varnothing$, $\mathrm{cl}\,\mathbb Q=\mathbb R$ (density, PA06), so $\mathrm{bd}\,\mathbb Q=\mathbb R$.
+> - $\mathrm{int}(A)=\bigcup\{U\text{ open}:U\subseteq A\}$ (the largest open subset), $\mathrm{cl}(A)=\bigcap\{F\text{ closed}:A\subseteq F\}$ (the smallest closed superset), $\mathrm{bd}(A)=\mathrm{cl}(A)\setminus\mathrm{int}(A)$.
+> - $A$ is open iff $A=\mathrm{int}A$, closed iff $A=\mathrm{cl}A$.
+> - In $\mathbb R$: $\mathrm{int}[0,1]=(0,1)$, $\mathrm{cl}(0,1)=[0,1]$, $\mathrm{bd}[0,1]=\{0,1\}$, $\mathrm{int}\,\mathbb Q=\varnothing$, $\mathrm{cl}\,\mathbb Q=\mathbb R$ (density, PA06), so $\mathrm{bd}\,\mathbb Q=\mathbb R$.
 
 > [!example] 🔵 How many topologies are there on a small set?
 > By brute force (a family of subsets is a topology iff it contains $\varnothing,X$ and is closed under pairwise unions and intersections):

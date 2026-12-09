@@ -81,19 +81,23 @@ Throughout $\mathbb N=\{1,2,3,\dots\}$.
 > *Base* $n=1$: $1=2!-1$. *Step:* $(k+1)!-1+(k+1)(k+1)!=(k+1)!\,(1+k+1)-1=(k+2)!-1$. (Checked for $n<40$.)
 
 > [!example] Q6(c) $6\mid n^3+5n$
-> *Base* $n=1$: $6$. *Step:* $(k+1)^3+5(k+1)=(k^3+5k)+3k(k+1)+6$. By hypothesis $6\mid k^3+5k$; $k(k+1)$ is even so $6\mid3k(k+1)$; and $6\mid6$. The values $n^3+5n=6,18,42,84,150,246,\dots$ are $6\times1,3,7,14,25,41,\dots$.
+> - *Base* $n=1$: $6$. *Step:* $(k+1)^3+5(k+1)=(k^3+5k)+3k(k+1)+6$. By hypothesis $6\mid k^3+5k$; $k(k+1)$ is even so $6\mid3k(k+1)$; and $6\mid6$.
+> - The values $n^3+5n=6,18,42,84,150,246,\dots$ are $6\times1,3,7,14,25,41,\dots$.
 
 > [!example] Q6(d) $2^n>n^2$ for every integer $n\ge5$
-> *The base case is $n=5$*: $32>25$. For $n=2,3,4$ the claim **fails** ($4=4$, $8<9$, $16=16$; Figure PA5.1 A). *Step:* if $2^k>k^2$ with $k\ge5$ then $2^{k+1}>2k^2\ge(k+1)^2$, the last because $k^2\ge2k+1$ holds for $k\ge3$ ($9-6-1=2$).
+> - *The base case is $n=5$*: $32>25$. For $n=2,3,4$ the claim **fails** ($4=4$, $8<9$, $16=16$; Figure PA5.1 A). *Step:* if $2^k>k^2$ with $k\ge5$ then $2^{k+1}>2k^2\ge(k+1)^2$, the last because $k^2\ge2k+1$ holds for $k\ge3$ ($9-6-1=2$).
 
 ![[fig_pa05_induction.png]]
 *Figure PA5.1. A: $2^n$ against $n^2$; the red circles mark $n=2,3,4$ where the inequality fails, which is why the base case must be $n=5$. B: the integers as differences of naturals: each diagonal $a-b=\text{const}$ of $\mathbb N\times\mathbb N$ is one integer (§5).*
 
 > [!example] Q7(a) The "theorem" $n=n+1$
-> Assume $P(k)$: $k=k+1$. Add 1 to both sides: $k+1=k+2$, which is $P(k+1)$. **The inductive step is valid**, but the **base case** $P(1)$: $1=2$ is false. PMI requires both hypotheses; with the base case missing nothing is proved. (If you check $P(n)\Rightarrow P(n+1)$ for all $n$, you still have not proved $P(n)$ for any $n$.)
+> - Assume $P(k)$: $k=k+1$. Add 1 to both sides: $k+1=k+2$, which is $P(k+1)$.
+> - **The inductive step is valid**, but the **base case** $P(1)$: $1=2$ is false.
+> - PMI requires both hypotheses; with the base case missing nothing is proved. (If you check $P(n)\Rightarrow P(n+1)$ for all $n$, you still have not proved $P(n)$ for any $n$.)
 
 > [!example] Q7(b) Induction does not work on $\mathbb Q$
-> Let $P(x)$ be "$x\ge1$" for $x\in\mathbb Q$. Then $P(1)$ is true and $P(x)\Rightarrow P(x+1)$ for every $x\in\mathbb Q$, yet $P(\tfrac12)$ is false. PMI is a statement about $\mathbb N$: its proof uses the **well-ordering of $\mathbb N$** (§3), and $\mathbb Q$ lacks it: the "orbit" $\{1,2,3,\dots\}$ of $1$ under $x\mapsto x+1$ does not exhaust $\mathbb Q$, and the set $\{x\in\mathbb Q:x>0\}$ has no least element.
+> - Let $P(x)$ be "$x\ge1$" for $x\in\mathbb Q$. Then $P(1)$ is true and $P(x)\Rightarrow P(x+1)$ for every $x\in\mathbb Q$, yet $P(\tfrac12)$ is false.
+> - PMI is a statement about $\mathbb N$: its proof uses the **well-ordering of $\mathbb N$** (§3), and $\mathbb Q$ lacks it: the "orbit" $\{1,2,3,\dots\}$ of $1$ under $x\mapsto x+1$ does not exhaust $\mathbb Q$, and the set $\{x\in\mathbb Q:x>0\}$ has no least element.
 
 > [!example] 🔵 The horses fallacy
 > "All horses have the same colour": $P(n)$ = "any $n$ horses have one colour". $P(1)$ is true. The step takes $k+1$ horses, removes one, removes another, and uses the overlap of the two groups of $k$. For $k=1$ the two groups $\{h_1\}$, $\{h_2\}$ **do not overlap**, so the step fails from $P(1)$ to $P(2)$. An inductive step must hold for **every** $k\ge$ base, including the first.
@@ -115,7 +119,9 @@ It is equivalent to PMI.
 > **2.** Then $\mathbb N\setminus S\ne\varnothing$ has a least element $m$. $m\ne1$ (as $1\in S$), so $m-1\in\mathbb N$ and $m-1\in S$ (by leastness of $m$); inductiveness gives $m=(m-1)+1\in S$, a contradiction.
 
 > [!example] 🔵 $\sqrt2$ is irrational by well-ordering
-> If $\sqrt2=p/q$ with positive integers, let $q$ be the **least** positive integer for which $q\sqrt2$ is an integer (it exists by WOP). Then $p=q\sqrt2$ and $\sqrt2=\dfrac{2q-p}{p-q}$ (substitute $p=q\sqrt2$: $\dfrac{2-\sqrt2}{\sqrt2-1}=\dfrac{\sqrt2(\sqrt2-1)}{\sqrt2-1}=\sqrt2$). Since $1<\sqrt2<2$ we have $0<p-q<q$, and $(p-q)\sqrt2=2q-p$ is an integer: a smaller denominator, contradiction.
+> - If $\sqrt2=p/q$ with positive integers, let $q$ be the **least** positive integer for which $q\sqrt2$ is an integer (it exists by WOP).
+> - Then $p=q\sqrt2$ and $\sqrt2=\dfrac{2q-p}{p-q}$ (substitute $p=q\sqrt2$: $\dfrac{2-\sqrt2}{\sqrt2-1}=\dfrac{\sqrt2(\sqrt2-1)}{\sqrt2-1}=\sqrt2$).
+> - Since $1<\sqrt2<2$ we have $0<p-q<q$, and $(p-q)\sqrt2=2q-p$ is an integer: a smaller denominator, contradiction.
 
 ## 4. Strong induction and the finite-set black boxes #quiz/pa-induction #quiz/pa-wop
 <span class="scope-extra-book">extra · book</span> *AI notes ch. 12–13; Sundstrom Ch. 4*

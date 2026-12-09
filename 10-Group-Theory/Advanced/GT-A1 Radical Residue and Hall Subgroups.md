@@ -28,7 +28,9 @@ tags: [subject/group-theory, type/chapter, src/book, src/own-notes, status/draft
 
 ## 1. Radical and residue
 > [!definition] Definitions
-> Let $\pi$ be a set of primes and $\pi'$ its complement. A **$\pi$-group** has all prime divisors of its order in $\pi$. $O_\pi(G)$ is the **largest normal $\pi$-subgroup** of $G$ (the product of all normal $\pi$-subgroups; it is a $\pi$-group because a product of two normal $\pi$-subgroups $A,B$ has order $|A||B|/|A\cap B|$). $O^\pi(G)$ is the **smallest normal subgroup $N$ with $G/N$ a $\pi$-group**. For one prime: $O_p(G)$, $O_{p'}(G)$, $O^p(G)$.
+> - Let $\pi$ be a set of primes and $\pi'$ its complement. A **$\pi$-group** has all prime divisors of its order in $\pi$.
+> - $O_\pi(G)$ is the **largest normal $\pi$-subgroup** of $G$ (the product of all normal $\pi$-subgroups; it is a $\pi$-group because a product of two normal $\pi$-subgroups $A,B$ has order $|A||B|/|A\cap B|$).
+> - $O^\pi(G)$ is the **smallest normal subgroup $N$ with $G/N$ a $\pi$-group**. For one prime: $O_p(G)$, $O_{p'}(G)$, $O^p(G)$.
 
 > [!proposition] Proposition 1.1. $O_p(G)$ equals the intersection of all Sylow $p$-subgroups of $G$.
 > **1.** *Proof.* A normal $p$-subgroup $N$ lies in some Sylow $p$-subgroup $P$ (Sylow (a)); since $N$ is normal it is contained in all conjugates of $P$, i.e. in every Sylow $p$-subgroup.
@@ -38,17 +40,32 @@ tags: [subject/group-theory, type/chapter, src/book, src/own-notes, status/draft
 > **3.** So it lies in $O_p(G)$. ∎
 
 > [!example] Computed
-> $O_2(S_4)=V_4$ (the three Sylow 2-subgroups $D_4$ meet exactly in $V_4$); $O_3(S_4)=1$; $O_2(A_4)=V_4$; $O_3(A_4)=1$. The Fitting subgroup is $F(G)=\prod_pO_p(G)$ (the largest nilpotent normal subgroup, [[GT07 p-Groups and Nilpotent Groups]]): $F(S_4)=O_2\cdot O_3=V_4$.
+> $O_2(S_4)=V_4$ (the three Sylow 2-subgroups $D_4$ meet exactly in $V_4$); $O_3(S_4)=1$; $O_2(A_4)=V_4$; $O_3(A_4)=1$.
+>
+> The Fitting subgroup is $F(G)=\prod_pO_p(G)$ (the largest nilpotent normal subgroup, [[GT07 p-Groups and Nilpotent Groups]]):
+>
+> $$
+> \begin{aligned}
+> F(S_4)&=O_2\cdot O_3\\
+> &=V_4
+> \end{aligned}.
+> $$
 
 ## 2. Hall subgroups and $\pi$-separable groups
 > [!definition] Definitions
-> A **Hall $\pi$-subgroup** $H\le G$ is a $\pi$-group with $|G:H|$ a $\pi'$-number (so $|H|=|G|_\pi$, the $\pi$-part). $G$ is **$\pi$-separable** if it has a normal series $1=G_0\le\cdots\le G_r=G$ whose factors are each a $\pi$-group or a $\pi'$-group. Solvable groups are $\pi$-separable for **every** $\pi$ (their composition factors have prime order); $A_5$ is not $\{2\}$-separable (its single composition factor is neither a 2-group nor of odd order).
+> - A **Hall $\pi$-subgroup** $H\le G$ is a $\pi$-group with $|G:H|$ a $\pi'$-number (so $|H|=|G|_\pi$, the $\pi$-part).
+> - $G$ is **$\pi$-separable** if it has a normal series $1=G_0\le\cdots\le G_r=G$ whose factors are each a $\pi$-group or a $\pi'$-group.
+> - Solvable groups are $\pi$-separable for **every** $\pi$ (their composition factors have prime order); $A_5$ is not $\{2\}$-separable (its single composition factor is neither a 2-group nor of odd order).
 
 > [!theorem] Theorem 2.1 (Hall). A **solvable** group $G$ has a Hall $\pi$-subgroup for every set of primes $\pi$ (all of which are conjugate: stated).
 > *What the proof is doing:* induct using a minimal normal subgroup $M$ (an elementary Abelian $p$-group, [[GT04 Commutators Simple Groups and Composition Series]]): pull back a Hall subgroup of $G/M$; if $p\in\pi$ the pull-back is already Hall, if $p\notin\pi$ it has $M$ as a normal Sylow subgroup of coprime index, so Schur–Zassenhaus splits it and the complement is Hall.
 
 > [!proof] Proof of Theorem 2.1
-> **1.** Induct on $|G|$. Let $M$ be a minimal normal subgroup: elementary Abelian $p$-group. By induction $G/M$ has a Hall $\pi$-subgroup $H/M$ (with $M\le H$). *Case $p\in\pi$:* $|H|=|M||H/M|$ is a $\pi$-number and $|G:H|=|G/M:H/M|$ is a $\pi'$-number: $H$ is a Hall $\pi$-subgroup of $G$. *Case $p\notin\pi$:* $|H|=|M|\cdot(\pi\text{-number})$ with $M$ an Abelian normal subgroup of order a power of $p\notin\pi$, coprime to $|H:M|$; by Schur–Zassenhaus for Abelian $M$ ([[GT08 Solvable Groups and Complements]], §3) $M$ has a complement $L$ in $H$, $|L|=|H/M|$ a $\pi$-number, and $|G:L|=|G:H||M|$ is a $\pi'$-number.
+> **1.** Induct on $|G|$.
+>
+> - Let $M$ be a minimal normal subgroup: elementary Abelian $p$-group. By induction $G/M$ has a Hall $\pi$-subgroup $H/M$ (with $M\le H$).
+> - *Case $p\in\pi$:* $|H|=|M||H/M|$ is a $\pi$-number and $|G:H|=|G/M:H/M|$ is a $\pi'$-number: $H$ is a Hall $\pi$-subgroup of $G$.
+> - *Case $p\notin\pi$:* $|H|=|M|\cdot(\pi\text{-number})$ with $M$ an Abelian normal subgroup of order a power of $p\notin\pi$, coprime to $|H:M|$; by Schur–Zassenhaus for Abelian $M$ ([[GT08 Solvable Groups and Complements]], §3) $M$ has a complement $L$ in $H$, $|L|=|H/M|$ a $\pi$-number, and $|G:L|=|G:H||M|$ is a $\pi'$-number.
 >
 > **2.** So $L$ is a Hall $\pi$-subgroup. ∎
 

@@ -51,19 +51,27 @@ The opening slides give three reasons [[climate_intro_L1_L6.pdf#page=2|(slides 2
 2. **Hazards**: extreme rain, storms and cyclones, floods, landslides, heatwaves, glacier loss, water security, sea-level rise.
 3. **Keep within planetary boundaries**: Earth is already beyond six of nine of them (Richardson et al. 2023, slide 3).
 
-Plus a fourth, more personal: *feel it and be curious* (slide 4). The deck's own illustration of the stakes is the **fluctuation of Indian food-grain production with monsoon deficit** (Gadgil & Gadgil 2006, slide 2): a year of weak monsoon rain is visible in the national harvest. Climate is not abstract.
+- Plus a fourth, more personal: *feel it and be curious* (slide 4).
+- The deck's own illustration of the stakes is the **fluctuation of Indian food-grain production with monsoon deficit** (Gadgil & Gadgil 2006, slide 2): a year of weak monsoon rain is visible in the national harvest.
+- Climate is not abstract.
 
 > [!intuition] Climate as the weather you can budget for
-> Weather is whether you need an umbrella *today*. Climate is whether you should *build a drain, plant rice, or buy a heater* in the place where you live: the pattern that repeats and that you design your life around. We study it because small shifts in the pattern (a warmer average, a more erratic monsoon) change what is a sensible way to live.
+> - Weather is whether you need an umbrella *today*.
+> - Climate is whether you should *build a drain, plant rice, or buy a heater* in the place where you live: the pattern that repeats and that you design your life around.
+> - We study it because small shifts in the pattern (a warmer average, a more erratic monsoon) change what is a sensible way to live.
 
 > [!extra-beyond]+ 🔵 Extra (beyond): "Anthropocene" and the nine planetary boundaries
 > **Anthropocene** is the proposed name for a period in which human activity is a dominant influence on Earth's state (Crutzen & Stoermer 2000; Crutzen 2002). It is a widely used scientific term, but in March 2024 the International Union of Geological Sciences declined to formalise it as an epoch of the geological time scale (the vote by the Subcommission on Quaternary Stratigraphy was rejected; objectors cited the long history of human impact and the very short span) `[verify]` details of the vote.
-> **Planetary boundaries** (Rockström et al. 2009; updated by Richardson et al. 2023): nine Earth-system processes with proposed safe limits: climate change, biosphere integrity, land-system change, freshwater change, biogeochemical flows (N, P), ocean acidification, atmospheric aerosol loading, stratospheric ozone depletion, novel entities. The 2023 assessment finds **six of nine transgressed** (climate change, biosphere integrity, land-system change, freshwater change, biogeochemical flows, novel entities), ocean acidification near its limit, ozone slightly recovered, aerosol loading exceeded regionally. Only the first, climate change, is the subject of this course, but all nine interact: the idea of a *safe operating space* is a systems idea.
+> - **Planetary boundaries** (Rockström et al. 2009; updated by Richardson et al. 2023): nine Earth-system processes with proposed safe limits: climate change, biosphere integrity, land-system change, freshwater change, biogeochemical flows (N, P), ocean acidification, atmospheric aerosol loading, stratospheric ozone depletion, novel entities.
+> - The 2023 assessment finds **six of nine transgressed** (climate change, biosphere integrity, land-system change, freshwater change, biogeochemical flows, novel entities), ocean acidification near its limit, ozone slightly recovered, aerosol loading exceeded regionally.
+> - Only the first, climate change, is the subject of this course, but all nine interact: the idea of a *safe operating space* is a systems idea.
 
 ## 2. The Earth system
 <span class="scope-taught">taught</span> *Argha L1, slides 5–8* · <span class="scope-extra-book">extra · book</span> *Kump et al. Ch. 1–2* · <span class="scope-extra-beyond">extra · beyond</span> *reservoirs, residence times, Stommel diagram*
 
-The slide's one-line definition [[climate_intro_L1_L6.pdf#page=5|(slide 5)]]: the Earth system is a set of **interacting "spheres" exchanging matter and energy**. The working agenda is to understand **processes and their scales**, to use **observation and Newtonian physics** to understand and predict, and always to remember **interaction and feedback**. The worked example in the deck is the **Indian summer monsoon**, a coupling of ocean, land, atmosphere, topography and snow cover (see [[CL15 Monsoons]]).
+- The slide's one-line definition [[climate_intro_L1_L6.pdf#page=5|(slide 5)]]: the Earth system is a set of **interacting "spheres" exchanging matter and energy**.
+- The working agenda is to understand **processes and their scales**, to use **observation and Newtonian physics** to understand and predict, and always to remember **interaction and feedback**.
+- The worked example in the deck is the **Indian summer monsoon**, a coupling of ocean, land, atmosphere, topography and snow cover (see [[CL15 Monsoons]]).
 
 | sphere | what it contains | typical exchanges with the others |
 |---|---|---|
@@ -90,14 +98,22 @@ flowchart LR
 *Figure CL1.1. The Earth system as a network. See: every sphere touches the atmosphere, which is why the atmosphere is where the coupled response shows up first; closed loops (e.g. atmosphere–cryosphere via albedo) are feedbacks.*
 
 > [!intuition] A body with organs
-> A human body is a system of organs (heart, lungs, brain) that exchange blood, oxygen and signals. You can study the heart alone, but you cannot understand a fever, or why a heart attack stops the lungs, without the coupling. Likewise you can study ice, ocean or forest alone, but "why did the monsoon fail this year?" involves all of them. A system is more than the sum of its parts because the **links** carry the interesting behaviour: delays, amplifications and thresholds.
+> - A human body is a system of organs (heart, lungs, brain) that exchange blood, oxygen and signals. You can study the heart alone, but you cannot understand a fever, or why a heart attack stops the lungs, without the coupling.
+> - Likewise you can study ice, ocean or forest alone, but "why did the monsoon fail this year?" involves all of them.
+> - A system is more than the sum of its parts because the **links** carry the interesting behaviour: delays, amplifications and thresholds.
 
 **Two framing documents.** Slide 6 names two: the **Amsterdam Declaration (2001)** on global change, whose core statement is that the Earth system behaves as a single, self-regulating system comprising physical, chemical, biological *and human* components; and the **planetary boundaries** framework. It also cites **tipping points** (Lenton et al. 2019, "Climate tipping points — too risky to bet against"), a thread picked up in [[CL04 Feedback and Multiple Steady States]] and [[Bistability and Tipping Points]].
 
-**Course layout** [[climate_intro_L1_L6.pdf#page=8|(slide 8)]]: *Part 1 (Argha)*: the atmosphere's **mean state** (this chapter through [[CL08 Greenhouse Models]]); *Part 2 (Suhas)*: **forces and circulation** (the energy balance on the sphere, circulation, winds, monsoons: CL09–CL15); *Part 3 (Joy)*: **ocean processes**. The slide suggests reading about the **Stommel diagram** (below). **Course objectives** [[climate_intro_L1_L6.pdf#page=7|(slide 7)]]: a *feeling* for numbers and processes; climate variables and their variability in space and time; the Newtonian view of the processes; how to measure, access, visualise, analyse, compute and predict; and to *think about problems around us*. The slide recommends **earth.nullschool.net** to watch atmospheric processes live.
+- **Course layout** [[climate_intro_L1_L6.pdf#page=8|(slide 8)]]: *Part 1 (Argha)*: the atmosphere's **mean state** (this chapter through [[CL08 Greenhouse Models]]); *Part 2 (Suhas)*: **forces and circulation** (the energy balance on the sphere, circulation, winds, monsoons: CL09–CL15); *Part 3 (Joy)*: **ocean processes**.
+- The slide suggests reading about the **Stommel diagram** (below).
+- **Course objectives** [[climate_intro_L1_L6.pdf#page=7|(slide 7)]]: a *feeling* for numbers and processes; climate variables and their variability in space and time; the Newtonian view of the processes; how to measure, access, visualise, analyse, compute and predict; and to *think about problems around us*.
+- The slide recommends **earth.nullschool.net** to watch atmospheric processes live.
 
 > [!extra-book]+ 🟡 Extra (book): systems, feedback loops and Daisyworld
-> *The Earth System* (Kump, Kasting & Crane) Chapter 2, "Daisyworld: an introduction to systems" ([[vdoc.pub_the-earth-system.pdf#page=29|PDF p.29 ff.]]) builds the vocabulary used here: a **system** is a set of interacting components; its **state** is the set of important attributes at a given time; **feedback loops** are *positive* (amplifying) or *negative* (stabilising); equilibrium states may be stable or unstable. The chapter's electric-blanket example is worth remembering: a dual-control blanket with two independent *negative* loops keeps each sleeper comfortable, but if the couple **swap controllers** the two loops merge into one *positive* loop and the bed runs away to hot and cold extremes ([[vdoc.pub_the-earth-system.pdf#page=31|p.23, Fig. 2-2]]). Daisyworld (black and white daisies regulating a planet's temperature through albedo) is developed from p.26 on; we meet it again in [[CL04 Feedback and Multiple Steady States]]. Chapter 1 ([[vdoc.pub_the-earth-system.pdf#page=10|PDF p.10 ff.]]) surveys global change on short and long time scales.
+> - *The Earth System* (Kump, Kasting & Crane) Chapter 2, "Daisyworld: an introduction to systems" ([[vdoc.pub_the-earth-system.pdf#page=29|PDF p.29 ff.]]) builds the vocabulary used here: a **system** is a set of interacting components; its **state** is the set of important attributes at a given time; **feedback loops** are *positive* (amplifying) or *negative* (stabilising); equilibrium states may be stable or unstable.
+> - The chapter's electric-blanket example is worth remembering: a dual-control blanket with two independent *negative* loops keeps each sleeper comfortable, but if the couple **swap controllers** the two loops merge into one *positive* loop and the bed runs away to hot and cold extremes ([[vdoc.pub_the-earth-system.pdf#page=31|p.23, Fig. 2-2]]).
+> - Daisyworld (black and white daisies regulating a planet's temperature through albedo) is developed from p.26 on; we meet it again in [[CL04 Feedback and Multiple Steady States]].
+> - Chapter 1 ([[vdoc.pub_the-earth-system.pdf#page=10|PDF p.10 ff.]]) surveys global change on short and long time scales.
 
 > [!extra-beyond]- 🔵 Extra (beyond): reservoirs, fluxes and residence times
 > A useful way to think about any sphere is as a **reservoir** (amount $M$) with **inflow** and **outflow** (fluxes $F$). In a steady state the **residence time** is
@@ -128,10 +144,23 @@ flowchart LR
 > $$\bar x(t)=\bar x(t_0)+\bar v(t_0)(t-t_0)+\frac1m\int_{t_0}^{t}\!\!\int_{t_0}^{t'}\bar F\big(\bar x(t''),t''\big)\,\mathrm dt''\,\mathrm dt'.$$
 
 > [!intuition] The law is a compression algorithm
-> The ball's future is a list of infinitely many Taylor coefficients, yet two numbers and one rule regenerate all of them. That is what a *physical law* is: a short rule that decompresses into the entire future. A model of the atmosphere is the same idea with more numbers: instead of one ball, billions of tiny air parcels, each obeying the same laws.
+> - The ball's future is a list of infinitely many Taylor coefficients, yet two numbers and one rule regenerate all of them.
+> - That is what a *physical law* is: a short rule that decompresses into the entire future.
+> - A model of the atmosphere is the same idea with more numbers: instead of one ball, billions of tiny air parcels, each obeying the same laws.
 
 > [!example] Worked example: the ball, exactly
-> Launch at $v_0=30$ m s⁻¹ at 45° above the horizontal, no air drag. The force is constant ($-mg$ vertically), so the third and higher derivatives vanish and the *second-order* Taylor polynomial is **exact**: $z(t)=v_0\sin45^\circ\,t-\tfrac12gt^2$. Flight time $T=2v_0\sin45^\circ/g=4.33$ s; range $=v_0^2\sin90^\circ/g=91.7$ m. With air drag $F$ depends on the velocity and the problem needs a numerical integration, but the recipe is unchanged.
+> Launch at $v_0=30$ m s⁻¹ at 45° above the horizontal, no air drag. The force is constant ($-mg$ vertically), so the third and higher derivatives vanish and the *second-order* Taylor polynomial is **exact**: $z(t)=v_0\sin45^\circ\,t-\tfrac12gt^2$. **Solve for the second ground crossing.** Put $z(T)=0$ and factor out $T$. The root $T=0$ describes launch. The other root is the landing time:
+> $$
+> \begin{aligned}
+> 0&=T(v_0\sin45^\circ-gT/2),\\
+> T&=2v_0\sin45^\circ/g=4.33\ \mathrm{s},\\
+> x(T)&=v_0\cos45^\circ\,T
+> =\frac{2v_0^2\sin45^\circ\cos45^\circ}{g}
+> =\frac{v_0^2\sin90^\circ}{g}=91.7\ \mathrm{m}.
+> \end{aligned}
+> $$
+> - The horizontal velocity is constant because gravity points vertically. The range calculation assumes the landing and launch heights agree.
+> - With air drag $F$ depends on the velocity and the problem needs a numerical integration, but the recipe is unchanged.
 
 **Do the same for the atmosphere, ocean or Earth system? "Yes, but not quite!"** The slide lists why:
 - **the number of variables is too large**: even one equation per parcel means astronomically many numbers;
@@ -142,7 +171,10 @@ flowchart LR
 The state variables and conservation laws are the ones listed on slide 30 of the deck (see [[CL03 Radiation and Planetary Energy Balance]]): wind $(u,v,w)$ from momentum, density from mass, humidity from water, pressure from the [[Ideal Gas Law]], temperature from energy.
 
 > [!example] Worked example: how many numbers is "too large"?
-> A modern reanalysis such as ERA5 ([[Reanalysis Data]]) uses horizontal spacing ≈ 31 km and 137 vertical levels. The Earth's surface is $5.1\times10^{8}$ km², so there are $5.1\times10^{8}/31^{2}\approx5.3\times10^{5}$ columns, hence $5.3\times10^{5}\times137\approx7\times10^{7}$ grid cells. With seven variables per cell $(u,v,w,\rho,p,T,q)$ that is about $5\times10^{8}$ numbers, to be updated every few minutes. Every number is a "cricket ball". *(🔵 my arithmetic; ERA5 resolution from Hersbach et al. 2020.)*
+> - A modern reanalysis such as ERA5 ([[Reanalysis Data]]) uses horizontal spacing ≈ 31 km and 137 vertical levels.
+> - The Earth's surface is $5.1\times10^{8}$ km², so there are $5.1\times10^{8}/31^{2}\approx5.3\times10^{5}$ columns, hence $5.3\times10^{5}\times137\approx7\times10^{7}$ grid cells.
+> - With seven variables per cell $(u,v,w,\rho,p,T,q)$ that is about $5\times10^{8}$ numbers, to be updated every few minutes.
+> - Every number is a "cricket ball". *(🔵 my arithmetic; ERA5 resolution from Hersbach et al. 2020.)*
 
 > [!extra-beyond]+ 🔵 Extra (beyond): weather is chaotic, climate is statistical
 > Edward Lorenz (1963) found that a three-variable caricature of convection,
@@ -150,10 +182,13 @@ The state variables and conservation laws are the ones listed on slide 30 of the
 > already has *sensitive dependence on initial conditions*: two runs that start $10^{-8}$ apart separate exponentially, at rate (the Lyapunov exponent) ≈ 0.9 per time unit in the standard textbook value (≈ 0.7 in my fit of the two runs below), until they are as different as two random states.
 > ![[fig_cl01_lorenz.png|760]]
 > *Figure CL1.4. See: left, the two runs agree and then part ways (after about 15 time units); middle, the error grows over eight orders of magnitude, a straight line on a log axis; right, the **long-term averages** (running mean of $z$) of the two runs agree to 24.0 vs 24.0.*
-> The atmosphere has the same property (small errors roughly double in a day or two), so detailed *weather* forecasts lose skill after about two weeks no matter how good the models. But the **statistics** (the average, the spread, the storm tracks) are properties of the attractor and are *not* lost. That is the dividing line between weather prediction (an **initial-value** problem) and climate prediction (a **boundary-value / forced response** problem): see [[Climate vs Weather]].
+> - The atmosphere has the same property (small errors roughly double in a day or two), so detailed *weather* forecasts lose skill after about two weeks no matter how good the models.
+> - But the **statistics** (the average, the spread, the storm tracks) are properties of the attractor and are *not* lost.
+> - That is the dividing line between weather prediction (an **initial-value** problem) and climate prediction (a **boundary-value / forced response** problem): see [[Climate vs Weather]].
 
 > [!intuition] Dice
-> You cannot predict the next roll of a die, but you can predict, with great confidence, that 1000 rolls average 3.5. Weather is the roll; climate is the average and the shape of the distribution. Adding a loaded die (a change in greenhouse gases) shifts the average even though every single roll remains unpredictable.
+> - You cannot predict the next roll of a die, but you can predict, with great confidence, that 1000 rolls average 3.5.
+> - Weather is the roll; climate is the average and the shape of the distribution. Adding a loaded die (a change in greenhouse gases) shifts the average even though every single roll remains unpredictable.
 
 ## 4. First signs of climate in the spheres
 <span class="scope-taught">taught</span> *Argha L1, slides 12–15* · <span class="scope-extra-beyond">extra · beyond</span> *glacial cycles, Huronian glaciation*
@@ -183,47 +218,72 @@ Two points of detail:
 These are the basics from the shared Suhas pre-midsem document. (The document also contains a student-edited question-and-answer section; items taken from it are marked and checked below.)
 
 ### 5.1 How the Earth got its shape
-**Formation.** Millions of years ago a star exploded; its gas and dust clumped under gravity. The original cloud had a small random rotation. As it contracted, it was *easy to collapse parallel to the rotation axis* but *hard perpendicular to it* (one must work against the centrifugal force), so the material flattened into a **disc**. Random collisions in the disc then built larger clumps: planets.
+- **Formation.** Millions of years ago a star exploded; its gas and dust clumped under gravity. The original cloud had a small random rotation.
+- As it contracted, it was *easy to collapse parallel to the rotation axis* but *hard perpendicular to it* (one must work against the centrifugal force), so the material flattened into a **disc**.
+- Random collisions in the disc then built larger clumps: planets.
 
 > [!intuition] Pizza dough
-> Spin a ball of pizza dough: it flattens into a disc. Contracting rotating material does the same, for the same reason: spinning resists squeezing sideways but not along the axis. And the mechanism is exactly angular-momentum conservation, which returns in [[CL11 Mean Meridional Circulation and Angular Momentum]].
+> - Spin a ball of pizza dough: it flattens into a disc. Contracting rotating material does the same, for the same reason: spinning resists squeezing sideways but not along the axis.
+> - And the mechanism is exactly angular-momentum conservation, which returns in [[CL11 Mean Meridional Circulation and Angular Momentum]].
 
 > [!derivation]- Derivation · Why a rotating cloud ends up flat (a two-line argument)
-> **1.** A mass element at distance $R$ from the rotation axis has angular momentum $L=mR^{2}\omega$, conserved. In the plane perpendicular to the axis gravity ($GM/R^{2}$) competes with the centrifugal acceleration $\omega^{2}R=L^{2}/(m^{2}R^{3})$, which grows steeply as $R$ shrinks, so contraction stops at the radius where the two balance. **Along the axis there is no centrifugal term**, so gravity keeps pulling and the cloud collapses without limit in that direction.
+> **1.** A mass element at distance $R$ from the rotation axis has angular momentum $L=mR^{2}\omega$, conserved.
+>
+> - In the plane perpendicular to the axis gravity ($GM/R^{2}$) competes with the centrifugal acceleration $\omega^{2}R=L^{2}/(m^{2}R^{3})$, which grows steeply as $R$ shrinks, so contraction stops at the radius where the two balance.
+> - **Along the axis there is no centrifugal term**, so gravity keeps pulling and the cloud collapses without limit in that direction.
 >
 > **2.** The end state: a thin disc in which orbits are circular, $\omega^{2}=GM/R^{3}$ (Kepler's third law).
 
-**Round.** The collisions delivered a lot of energy: planets were hot molten blobs. A liquid blob in space takes the **lowest potential-energy shape**, a sphere. A spinning planet ends up slightly **ellipsoidal** (oblate): the centrifugal force makes the equator bulge, see [[Centrifugal Force and Effective Gravity]] and [[CL12 Rotating Frames and the Coriolis Force]]. (Rocky bodies larger than a few hundred kilometres are round because their gravity exceeds the strength of rock `[verify]`.)
+- **Round.** The collisions delivered a lot of energy: planets were hot molten blobs. A liquid blob in space takes the **lowest potential-energy shape**, a sphere.
+- A spinning planet ends up slightly **ellipsoidal** (oblate): the centrifugal force makes the equator bulge, see [[Centrifugal Force and Effective Gravity]] and [[CL12 Rotating Frames and the Coriolis Force]]. (Rocky bodies larger than a few hundred kilometres are round because their gravity exceeds the strength of rock `[verify]`.)
 
 > [!example] Worked example: a scale model
-> Textbook pictures of the solar system are not to scale. Make the Sun a **1 m ball**. The Earth is then $12{,}742/1{,}392{,}700=0.0092$ m: a **9 mm bead**, at a distance $1.496\times10^{8}\ \text{km}/1.3927\times10^{6}\ \text{km}=107$ m: roughly the length of a football pitch. Almost all of the space is empty. *(🔵 my arithmetic from standard values.)*
+> - Textbook pictures of the solar system are not to scale. Make the Sun a **1 m ball**.
+> - The Earth is then $12{,}742/1{,}392{,}700=0.0092$ m: a **9 mm bead**, at a distance $1.496\times10^{8}\ \text{km}/1.3927\times10^{6}\ \text{km}=107$ m: roughly the length of a football pitch.
+> - Almost all of the space is empty. *(🔵 my arithmetic from standard values.)*
 
 ### 5.2 Rotation and orbit
 - **Rotation:** once every 24 hours about its axis, anticlockwise seen from above the North Pole. The speed of a point on the equator is $\Omega a=7.29\times10^{-5}\ \text{s}^{-1}\times6.371\times10^{6}\ \text{m}=465$ m s⁻¹; at Pune ($18.5^\circ$N) it is $465\cos18.5^\circ=441$ m s⁻¹. (This number matters in [[CL11 Mean Meridional Circulation and Angular Momentum]].)
 - **Revolution:** once around the Sun in ≈ 365 days, at $2\pi\times1.496\times10^{11}\text{ m}/3.156\times10^{7}\text{ s}=29.8$ km s⁻¹.
 
 > [!extra-beyond]- 🔵 Extra (beyond): the day is not quite 24 hours
-> The document's "24 hours" is the **solar day** (noon to noon). In 24 h the Earth also moves 1/365.25 of the way round its orbit, so it must rotate through an extra $360^\circ/365.25=0.986^\circ$ for the Sun to return to the same place. The **sidereal** rotation period (relative to the fixed stars) is therefore $86400/(1+1/365.25)=86{,}164$ s $=23$ h 56 min 4 s. The rotation rate $\Omega=2\pi/86164=7.292\times10^{-5}$ s⁻¹ used throughout the course is the sidereal one.
+> - The document's "24 hours" is the **solar day** (noon to noon).
+> - In 24 h the Earth also moves 1/365.25 of the way round its orbit, so it must rotate through an extra $360^\circ/365.25=0.986^\circ$ for the Sun to return to the same place.
+> - The **sidereal** rotation period (relative to the fixed stars) is therefore $86400/(1+1/365.25)=86{,}164$ s $=23$ h 56 min 4 s. The rotation rate $\Omega=2\pi/86164=7.292\times10^{-5}$ s⁻¹ used throughout the course is the sidereal one.
 
 ### 5.3 Flux, and why latitude matters
-The document defines **flux**: *the amount of a quantity passing through a given surface in unit time per unit area*. Example: the mass flux of water from a garden hose is the mass leaving the nozzle per second divided by the cross-sectional area. Units: **W m⁻²** for energy flux.
+- The document defines **flux**: *the amount of a quantity passing through a given surface in unit time per unit area*.
+- Example: the mass flux of water from a garden hose is the mass leaving the nozzle per second divided by the cross-sectional area.
+- Units: **W m⁻²** for energy flux.
 
 > [!example] Worked examples with flux
 > (a) **Hose.** 0.5 kg of water per second through a nozzle of area 2 cm² $=2\times10^{-4}$ m²: mass flux $=0.5/2\times10^{-4}=2{,}500$ kg m⁻² s⁻¹.
 > (b) **Light bulb.** A 100 W lamp radiates equally in all directions. At 2 m the same power spreads over $4\pi(2)^{2}=50.3$ m²: flux $=2.0$ W m⁻². At 4 m it is a quarter ($1/r^{2}$), exactly the dilution that makes $S=\sigma T_\odot^{4}(R_\odot/d)^{2}$ in [[CL03 Radiation and Planetary Energy Balance]].
 > (c) **Tilted panel.** Sunlight of flux $S=1361$ W m⁻² hits a flat surface at angle $\theta$ from the normal. The *flux through the surface* is $S\cos\theta$ because the same beam is spread over a larger area. At $\theta=60^\circ$: $680$ W m⁻².
 
-**Parallel rays.** The Sun is a point source to a good approximation, and the Earth is so far away that the rays are parallel: the Sun's disc subtends $2R_\odot/d=2\times6.957\times10^{8}/1.496\times10^{11}=0.0093$ rad $=0.53^\circ$, and rays from its two edges differ by that angle across the Earth. Near the equator the rays strike the surface almost perpendicularly (maximum flux per unit area); near the poles they strike at a glancing angle and are spread over a larger area. A one-dimensional energy balance by latitude therefore makes the equator hottest and the poles coldest: the origin of everything in [[CL10 Global Energy Balance and Meridional Structure]] and the circulation chapters. See [[Insolation]].
+- **Parallel rays.** The Sun is a point source to a good approximation, and the Earth is so far away that the rays are parallel: the Sun's disc subtends $2R_\odot/d=2\times6.957\times10^{8}/1.496\times10^{11}=0.0093$ rad $=0.53^\circ$, and rays from its two edges differ by that angle across the Earth.
+- Near the equator the rays strike the surface almost perpendicularly (maximum flux per unit area); near the poles they strike at a glancing angle and are spread over a larger area.
+- A one-dimensional energy balance by latitude therefore makes the equator hottest and the poles coldest: the origin of everything in [[CL10 Global Energy Balance and Meridional Structure]] and the circulation chapters.
+- See [[Insolation]].
 
 ### 5.4 Tilt and seasons
 The rotation axis is **tilted 23.5°** to the orbital axis. As the Earth goes round the Sun, the latitude where the Sun is overhead oscillates between 23.5° N and 23.5° S, and this north–south oscillation is the **seasons**. Two effects of the tilt work together:
 - the hemisphere tilted toward the Sun receives its rays **more directly**, so the $\cos\theta$ factor of §5.3 is larger;
 - its days are **longer**, so it collects that flux for more hours.
 
-Distance from the Sun is *not* the cause. The Earth is closest to the Sun in early January, during the northern winter, and the orbit's eccentricity changes the flux by only about ±3 %. Seasons on a planet with no tilt would be almost absent. In the Northern Hemisphere December–January–February (**DJF**) is the coldest (**boreal winter**) and June–July–August (**JJA**) the hottest (**boreal summer**); in the Southern Hemisphere it is the reverse (**austral** summer in DJF). The document's glossary: **insolation** = incoming solar radiation (W m⁻²); **zonal** = along latitude circles; **meridional** = along meridians (north–south); **boreal/austral** = northern/southern; **subtropics** = about 23.4° to 35–40°; **ITCZ** = the equatorial belt where the trade winds meet. See [[Seasons and Earth's Orbit]].
+- Distance from the Sun is *not* the cause.
+- The Earth is closest to the Sun in early January, during the northern winter, and the orbit's eccentricity changes the flux by only about ±3 %.
+- Seasons on a planet with no tilt would be almost absent.
+- In the Northern Hemisphere December–January–February (**DJF**) is the coldest (**boreal winter**) and June–July–August (**JJA**) the hottest (**boreal summer**); in the Southern Hemisphere it is the reverse (**austral** summer in DJF).
+- The document's glossary: **insolation** = incoming solar radiation (W m⁻²); **zonal** = along latitude circles; **meridional** = along meridians (north–south); **boreal/austral** = northern/southern; **subtropics** = about 23.4° to 35–40°; **ITCZ** = the equatorial belt where the trade winds meet.
+- See [[Seasons and Earth's Orbit]].
 
 > [!verify] Two slips in the student-edited part of the document
-> The document's Q&A section says that "an air at the equator travels $2\pi R$ in 24 hours, an air at 30° latitude just $\pi R$". The circumference at latitude $\varphi$ is $2\pi R\cos\varphi$, so at 30° it is $2\pi R\times0.866=0.87\times2\pi R$; the value $\pi R$ (half) is for 60°. The reasoning (the equator moves fastest, so air moving poleward outruns the ground) is right and is derived properly in [[CL12 Rotating Frames and the Coriolis Force]]. Also "Trade winds ... between 300 latitude and equator" is a typo for 30°. The same section's counts of circulation cells on other planets are the author's own statements and are not verified here (the document itself says "believe at your own risk"); the Earth's three-cell structure is in [[CL11 Mean Meridional Circulation and Angular Momentum]].
+> - The document's Q&A section says that "an air at the equator travels $2\pi R$ in 24 hours, an air at 30° latitude just $\pi R$".
+> - The circumference at latitude $\varphi$ is $2\pi R\cos\varphi$, so at 30° it is $2\pi R\times0.866=0.87\times2\pi R$; the value $\pi R$ (half) is for 60°.
+> - The reasoning (the equator moves fastest, so air moving poleward outruns the ground) is right and is derived properly in [[CL12 Rotating Frames and the Coriolis Force]].
+> - Also "Trade winds ... between 300 latitude and equator" is a typo for 30°.
+> - The same section's counts of circulation cells on other planets are the author's own statements and are not verified here (the document itself says "believe at your own risk"); the Earth's three-cell structure is in [[CL11 Mean Meridional Circulation and Angular Momentum]].
 
 ## Map of this chapter
 > [!connection] How CL01 connects

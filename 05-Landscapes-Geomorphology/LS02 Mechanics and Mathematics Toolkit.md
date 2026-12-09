@@ -50,17 +50,29 @@ A **scaling argument** finds how a quantity depends on the parameters by balanci
 
 
 > [!example] 🧮 Worked example: Speed of a viscous film from dimensions alone
-> A viscous layer of thickness $H$ on a slope $\theta$ has parameters $\rho g\sin\theta [\mathrm{kg m^{-2}s^{-2}}]$, $H [\mathrm m]$, $\mu [\mathrm{kg m^{-1}s^{-1}}]$. A speed $[\mathrm{m s^{-1}}]$ can be formed in only one way: $v\sim(\rho g\sin\theta)^aH^b\mu^c$. Matching kg: $a+c=0$; s: $-2a-c=-1$ gives $a=1, c=-1$; m: $-2a+b-c=1\Rightarrow b=2$. So $v\sim\rho g\sin\theta H^2/\mu$, exactly the result of slide 48 obtained there by force balance. The exact solution (§2.6) differs only by the factor $1/2$.
+> - A viscous layer of thickness $H$ on a slope $\theta$ has parameters $\rho g\sin\theta [\mathrm{kg m^{-2}s^{-2}}]$, $H [\mathrm m]$, $\mu [\mathrm{kg m^{-1}s^{-1}}]$.
+> - A speed $[\mathrm{m s^{-1}}]$ can be formed in only one way: $v\sim(\rho g\sin\theta)^aH^b\mu^c$.
+> - Matching kg: $a+c=0$; s: $-2a-c=-1$ gives $a=1, c=-1$; m:
+>
+>   $$
+>   -2a+b-c=1\Rightarrow b=2.
+>   $$
+> - So $v\sim\rho g\sin\theta H^2/\mu$, exactly the result of slide 48 obtained there by force balance. The exact solution (§2.6) differs only by the factor $1/2$.
 
 
 <!-- ls-depth:LS02:1 -->
 > [!intuition] Context: why this toolkit comes first
-> Almost every result in this course is a *scaling*: how a speed, a time or a height changes when a length or a viscosity is changed. Dimensional analysis gives such scalings **before** any differential equation is solved, tells you which *dimensionless numbers* decide the regime (viscous or turbulent, elastic or viscous, advective or diffusive), and later becomes a check on every formula. T&S use exactly this reasoning, e.g. to show that the only length that can appear in cooling of a half-space is $\sqrt{\kappa t}$ (T&S, Bookos copy, PDF p.323) and, in their Problem 6.22, to show that the Stokes drag on a sphere can only be $\propto\mu aU$.
+> - Almost every result in this course is a *scaling*: how a speed, a time or a height changes when a length or a viscosity is changed.
+> - Dimensional analysis gives such scalings **before** any differential equation is solved, tells you which *dimensionless numbers* decide the regime (viscous or turbulent, elastic or viscous, advective or diffusive), and later becomes a check on every formula.
+> - T&S use exactly this reasoning, e.g. to show that the only length that can appear in cooling of a half-space is $\sqrt{\kappa t}$ (T&S, Bookos copy, PDF p.323) and, in their Problem 6.22, to show that the Stokes drag on a sphere can only be $\propto\mu aU$.
 
 > [!proof] Proof · 🟡 Extra · book / 🔵 beyond: the Buckingham Π theorem, with a proof idea and the Stokes drag example
 > **Statement.** If a physical law relates $n$ variables $q_1,\dots,q_n$ that involve $k$ independent base dimensions (M, L, T, ...), it can be rewritten as a relation among $n-k$ **dimensionless** combinations $\Pi_1,\dots,\Pi_{n-k}$.
 > **Why.** A dimension of the variable $q_j$ is a vector $\mathbf d_j\in\mathbb Z^k$ (exponents of M, L, T). A product $\prod q_j^{a_j}$ is dimensionless iff $\sum_ja_j\mathbf d_j=0$: the exponent vectors $\mathbf a$ form the null space of the $k\times n$ matrix $[\mathbf d_1\cdots\mathbf d_n]$, whose dimension is $n-\operatorname{rank}\ge n-k$. Changing the units rescales each variable independently; a law must be invariant, so it can depend on the variables only through these invariants.
-> **Example (Stokes drag).** A sphere of radius $a$ moves slowly at speed $U$ through a fluid of viscosity $\mu$; at very low Reynolds number inertia (density $\rho$) drops out. Variables: $F\,[\mathrm{M\,L\,T^{-2}}]$, $\mu\,[\mathrm{M\,L^{-1}T^{-1}}]$, $a\,[\mathrm L]$, $U\,[\mathrm{L\,T^{-1}}]$: $n=4$, $k=3$, so exactly **one** $\Pi=F/(\mu aU)$ must be a constant: $F=C\mu aU$. The full solution of the Stokes equations gives $C=6\pi$ ($18.8$); dimensions alone cannot give the number, only the *scaling*: double the radius and the drag doubles; double the viscosity and it doubles. This is the settling law behind sediment transport ([[LS16 Fluvial Landscapes]], [[LS19 Glacial and Aeolian Landforms]]) and magma-ascent estimates.
+> - **Example (Stokes drag).** A sphere of radius $a$ moves slowly at speed $U$ through a fluid of viscosity $\mu$; at very low Reynolds number inertia (density $\rho$) drops out.
+> - Variables: $F\,[\mathrm{M\,L\,T^{-2}}]$, $\mu\,[\mathrm{M\,L^{-1}T^{-1}}]$, $a\,[\mathrm L]$, $U\,[\mathrm{L\,T^{-1}}]$: $n=4$, $k=3$, so exactly **one** $\Pi=F/(\mu aU)$ must be a constant: $F=C\mu aU$.
+> - The full solution of the Stokes equations gives $C=6\pi$ ($18.8$); dimensions alone cannot give the number, only the *scaling*: double the radius and the drag doubles; double the viscosity and it doubles.
+> - This is the settling law behind sediment transport ([[LS16 Fluvial Landscapes]], [[LS19 Glacial and Aeolian Landforms]]) and magma-ascent estimates.
 
 > [!key] 🟡 Extra · book: the dimensionless numbers used in this course
 > | Number | Meaning | Value in the course | Decides |
@@ -72,7 +84,9 @@ A **scaling argument** finds how a quantity depends on the parameters by balanci
 > *(Reynolds numbers computed in `scripts/ls_depth_numbers.py` with $\eta_{ice}=10^{13}$, $\eta_{mantle}=10^{21}$ Pa s, $\eta_{lava}=100$ Pa s. A&A p. 265 (PDF) give the low-$Re$ drag coefficient $24/Re$ and p. 400 the open-channel turbulence threshold $Re\approx2000$.)*
 
 > [!intuition] Why the Reynolds number is the "regime switch"
-> Both forces on a fluid blob scale with a length $L$: inertia as $\rho U^2L^2$ and viscous drag as $\eta UL$. Their ratio is $\rho UL/\eta=Re$. If $Re\ll1$ viscosity wins, *everything is slow and reversible-looking* (a glacier or the mantle: fluid mechanics reduces to the Stokes equation $\eta\nabla^2\mathbf u=\nabla p-\rho\mathbf g$, which is **linear** and has no inertia). If $Re\gg1$ inertia wins and the flow becomes turbulent, so that the effective mixing viscosity is orders of magnitude larger and one must use empirical friction laws (Manning, Chézy).
+> - Both forces on a fluid blob scale with a length $L$: inertia as $\rho U^2L^2$ and viscous drag as $\eta UL$. Their ratio is $\rho UL/\eta=Re$.
+> - If $Re\ll1$ viscosity wins, *everything is slow and reversible-looking* (a glacier or the mantle: fluid mechanics reduces to the Stokes equation $\eta\nabla^2\mathbf u=\nabla p-\rho\mathbf g$, which is **linear** and has no inertia).
+> - If $Re\gg1$ inertia wins and the flow becomes turbulent, so that the effective mixing viscosity is orders of magnitude larger and one must use empirical friction laws (Manning, Chézy).
 
 
 ## Taylor series and Newton's laws (slides 35–36)
@@ -98,7 +112,10 @@ A **scaling argument** finds how a quantity depends on the parameters by balanci
 > $$
 >
 >
-> If $t$ is small the terms shrink rapidly and truncation after the first neglected term gives an error of the size of that term. **Partial derivatives**: for $f(x,y)$, $\partial_xf$ is the derivative with $y$ held fixed. Applying (2) first along $x$ and then along $y$, $f(x+\mathrm{d} x,y+\mathrm{d} y)\approx f+\partial_xf \mathrm{d} x+\partial_yf \mathrm{d} y$ (to first order). This is the only multivariable calculus needed in this text.
+> - If $t$ is small the terms shrink rapidly and truncation after the first neglected term gives an error of the size of that term.
+> - **Partial derivatives**: for $f(x,y)$, $\partial_xf$ is the derivative with $y$ held fixed.
+> - Applying (2) first along $x$ and then along $y$, $f(x+\mathrm{d} x,y+\mathrm{d} y)\approx f+\partial_xf \mathrm{d} x+\partial_yf \mathrm{d} y$ (to first order).
+> - This is the only multivariable calculus needed in this text.
 
 
 > [!derivation] Derivation · 🟢 In the slides: Slide 35–36: a particle's whole trajectory from a force law
@@ -110,13 +127,15 @@ A **scaling argument** finds how a quantity depends on the parameters by balanci
 > $$
 >
 >
-> Differentiating the law once more gives $\dddot x(0)=\frac1m\frac{\mathrm{d}}{\mathrm{d} t}\sum f_i$ evaluated at $t=0$, again in terms of $x(0),\dot x(0)$; and so on. Hence *the initial position, initial velocity and the force law determine the entire trajectory*. This is the “time-dependent motion” of slide 36: $\{x(0),\dot x(0),\ddot x(t)\}$ with $m\ddot x=\sum f_i$.
+> - Differentiating the law once more gives $\dddot x(0)=\frac1m\frac{\mathrm{d}}{\mathrm{d} t}\sum f_i$ evaluated at $t=0$, again in terms of $x(0),\dot x(0)$; and so on.
+> - Hence *the initial position, initial velocity and the force law determine the entire trajectory*. This is the “time-dependent motion” of slide 36: $\{x(0),\dot x(0),\ddot x(t)\}$ with $m\ddot x=\sum f_i$.
 >
 > *Time-independent case, a particle at rest.* If $\dot x(0)=0$ and $\sum_if_i=0$ at $x(0)$ then $\ddot x(0)=0$ and all higher derivatives vanish too (if the forces do not depend on time), so $x(t)=x(0)$ for all $t$. For a landscape one accepts $\sum f_i\approx0$ with error small compared with the individual forces, as the slide's “$\sum f_i\approx0$” indicates.
 
 
 > [!derivation] Derivation · 🟢 In the slides: Slide 36: a steady state may or may not be stable
-> Let the net force depend on position only, $F(x)$, with $F(x_*)=0$ (equilibrium). For a small displacement $\delta=x-x_*$, expand by (2): $F\approx F'(x_*)\delta$. Then $m\ddot\delta=F'(x_*)\delta$.
+> - Let the net force depend on position only, $F(x)$, with $F(x_*)=0$ (equilibrium). For a small displacement $\delta=x-x_*$, expand by (2): $F\approx F'(x_*)\delta$.
+> - Then $m\ddot\delta=F'(x_*)\delta$.
 >
 >
 > - If $F'(x_*)=-k<0$ (restoring force), $\delta=\delta_0\cos(\sqrt{k/m} t)$: the displacement stays bounded — **stable**.
@@ -154,7 +173,13 @@ A **scaling argument** finds how a quantity depends on the parameters by balanci
 > $$
 >
 >
-> Taylor: $Q(x+\mathrm{d} x)=Q(x)+\partial_xQ \mathrm{d} x$. Dividing by $\mathrm{d} x$:
+> Taylor:
+>
+> $$
+> Q(x+\mathrm{d} x)=Q(x)+\partial_xQ \mathrm{d} x.
+> $$
+>
+> Dividing by $\mathrm{d} x$:
 >
 >
 > $$
@@ -165,7 +190,14 @@ A **scaling argument** finds how a quantity depends on the parameters by balanci
 > Nothing else is assumed except that the quantity is neither created nor destroyed except through $s$. In steady state, $\partial_xQ=s$: flux changes only where there is a source.
 >
 >
-> *Closure by gradients.* Many transport mechanisms move material *down a gradient*, from high to low $n$, at a rate proportional to the steepness of the gradient: $Q\propto-\partial_xn$ (the slide writes $Q_x\propto\partial_xn$, the minus sign is implied by direction). Why down-gradient, and why proportional to it? Suppose each particle (or grain, or parcel of heat) jiggles back and forth at random, with no preferred direction. Across any point, the number moving right comes from the left neighbourhood and the number moving left from the right one. Each side sends its particles across at a rate proportional to how many it has. The *net* flux is therefore proportional to the difference in content between the two sides, $n(x-\Delta)-n(x+\Delta)\approx-2\Delta\,\partial_xn$. No force pushes anything "downhill"; the crowded side simply has more particles to lose. For soil creep the random kicks are freeze–thaw, wetting–drying and burrowing, and the slope gives each kick a downhill bias, which leads to the same linear law ([[LS12 Hillslope Transport and the Diffusion Equation]]). Writing $Q=-D \partial_xn$ with $D>0$,
+> - *Closure by gradients.* Many transport mechanisms move material *down a gradient*, from high to low $n$, at a rate proportional to the steepness of the gradient: $Q\propto-\partial_xn$ (the slide writes $Q_x\propto\partial_xn$, the minus sign is implied by direction).
+> - Why down-gradient, and why proportional to it? Suppose each particle (or grain, or parcel of heat) jiggles back and forth at random, with no preferred direction.
+> - Across any point, the number moving right comes from the left neighbourhood and the number moving left from the right one.
+> - Each side sends its particles across at a rate proportional to how many it has.
+> - The *net* flux is therefore proportional to the difference in content between the two sides, $n(x-\Delta)-n(x+\Delta)\approx-2\Delta\,\partial_xn$.
+> - No force pushes anything "downhill"; the crowded side simply has more particles to lose.
+> - For soil creep the random kicks are freeze–thaw, wetting–drying and burrowing, and the slope gives each kick a downhill bias, which leads to the same linear law ([[LS12 Hillslope Transport and the Diffusion Equation]]).
+> - Writing $Q=-D \partial_xn$ with $D>0$,
 >
 >
 > $$
@@ -177,13 +209,18 @@ A **scaling argument** finds how a quantity depends on the parameters by balanci
 
 
 > [!intuition] What $\partial_x^2n$ means
-> By the Taylor series, $n(x+\mathrm{d} x)+n(x-\mathrm{d} x)-2n(x)\approx\partial_x^2n \mathrm{d} x^2$. So $\partial_x^2n>0$ means $n(x)$ is *below* the average of its neighbours: diffusion fills that local dip. Diffusion therefore smooths: it removes curvature, flattens hills, warms the cold neighbour.
+> - By the Taylor series, $n(x+\mathrm{d} x)+n(x-\mathrm{d} x)-2n(x)\approx\partial_x^2n \mathrm{d} x^2$. So $\partial_x^2n>0$ means $n(x)$ is *below* the average of its neighbours: diffusion fills that local dip.
+> - Diffusion therefore smooths: it removes curvature, flattens hills, warms the cold neighbour.
 
 
 > [!key] 🛠 Tool: Three solutions of the diffusion equation used later
 > **(a) Steady, uniform source.** $\partial_tn=0$: $Dn”=-s$, so $n=n_0-\tfrac{s}{2D}x^2$: a parabola (used for hillslopes, §12.4).
 >
-> **(b) Similarity solution: spreading from a step or a fixed boundary value.** Suppose $n(x,0)=0$ for $x>0$ and $n(0,t)=n_s$, $n(\infty,t)=0$, with $s=0$. The problem contains no length except through $\sqrt{Dt}$ (dimensions: $D t$ is a length squared), so $n=f(\eta)$ with $\eta=x/(2\sqrt{Dt})$. Then $\partial_tn=f' \partial_t\eta=-\tfrac{\eta}{2t}f'$ and $\partial_x^2n=f”/(4Dt)$. Insert in (4): $f”=-2\eta f'$. Write $g=f'$: $g'/g=-2\eta$, so $g=A\mathrm{e}^{-\eta^2}$ and $f=B+A\int_0^\eta\mathrm{e}^{-s^2}\mathrm{d} s$. Define $\mathrm{erf}(\eta)=\frac2{\sqrt\pi}\int_0^\eta\mathrm{e}^{-s^2}\mathrm{d} s$. (Its limit $\mathrm{erf}(\infty)=1$ follows from $I^2=\iint\mathrm{e}^{-(x^2+y^2)}\mathrm{d} x\mathrm{d} y=\int_0^{2\pi}\!\!\int_0^\infty\mathrm{e}^{-r^2}r \mathrm{d} r\mathrm{d}\theta=\pi$, so $I=\int_0^\infty\mathrm{e}^{-s^2}\mathrm{d} s=\sqrt\pi/2$.) The boundary conditions $f(0)=n_s$, $f(\infty)=0$ fix $B=n_s$, $A=-n_s\frac{2}{\sqrt\pi}$:
+> - **(b) Similarity solution: spreading from a step or a fixed boundary value.** Suppose $n(x,0)=0$ for $x>0$ and $n(0,t)=n_s$, $n(\infty,t)=0$, with $s=0$.
+> - The problem contains no length except through $\sqrt{Dt}$ (dimensions: $D t$ is a length squared), so $n=f(\eta)$ with $\eta=x/(2\sqrt{Dt})$.
+> - Then $\partial_tn=f' \partial_t\eta=-\tfrac{\eta}{2t}f'$ and $\partial_x^2n=f”/(4Dt)$. Insert in (4): $f”=-2\eta f'$.
+> - Write $g=f'$: $g'/g=-2\eta$, so $g=A\mathrm{e}^{-\eta^2}$ and $f=B+A\int_0^\eta\mathrm{e}^{-s^2}\mathrm{d} s$.
+> - Define $\mathrm{erf}(\eta)=\frac2{\sqrt\pi}\int_0^\eta\mathrm{e}^{-s^2}\mathrm{d} s$. (Its limit $\mathrm{erf}(\infty)=1$ follows from $I^2=\iint\mathrm{e}^{-(x^2+y^2)}\mathrm{d} x\mathrm{d} y=\int_0^{2\pi}\!\!\int_0^\infty\mathrm{e}^{-r^2}r \mathrm{d} r\mathrm{d}\theta=\pi$, so $I=\int_0^\infty\mathrm{e}^{-s^2}\mathrm{d} s=\sqrt\pi/2$.) The boundary conditions $f(0)=n_s$, $f(\infty)=0$ fix $B=n_s$, $A=-n_s\frac{2}{\sqrt\pi}$:
 >
 >
 > $$
@@ -193,7 +230,9 @@ A **scaling argument** finds how a quantity depends on the parameters by balanci
 >
 > The profile spreads with the *diffusion length* $\ell\sim2\sqrt{Dt}$ (Fig. (erfc)): time to diffuse a distance $\ell$ is $t\sim\ell^2/4D$. A step initially at $x=0$ (high on the left, $n_0$; zero on the right) similarly gives $n=\frac{n_0}2\mathrm{erfc}(x/2\sqrt{Dt})$.
 >
-> **(c) Periodic forcing.** If $n(0,t)=a\cos\omega t$, try $n=a \mathrm{e}^{-x/\delta}\cos(\omega t-x/\delta)$. Put $\psi=\omega t-x/\delta$. Then $\partial_tn=-a\omega\mathrm{e}^{-x/\delta}\sin\psi$, and differentiating twice in $x$ gives $\partial_x^2n=-\tfrac{2a}{\delta^2}\mathrm{e}^{-x/\delta}\sin\psi$. The equation $\partial_tn=D\partial_x^2n$ holds if and only if $\omega=2D/\delta^2$, i.e.
+> - **(c) Periodic forcing.** If $n(0,t)=a\cos\omega t$, try $n=a \mathrm{e}^{-x/\delta}\cos(\omega t-x/\delta)$. Put $\psi=\omega t-x/\delta$.
+> - Then $\partial_tn=-a\omega\mathrm{e}^{-x/\delta}\sin\psi$, and differentiating twice in $x$ gives $\partial_x^2n=-\tfrac{2a}{\delta^2}\mathrm{e}^{-x/\delta}\sin\psi$.
+> - The equation $\partial_tn=D\partial_x^2n$ holds if and only if $\omega=2D/\delta^2$, i.e.
 >
 >
 > $$
@@ -239,7 +278,12 @@ A **scaling argument** finds how a quantity depends on the parameters by balanci
 
 
 > [!example] ❓ Question on the slides: Slide 38: show that this gives a buoyant force equal to the weight of the displaced liquid
-> Immerse a body occupying volume $V$ with its boundary $\partial V$ in a fluid at rest with pressure $P(z)$. The force on the body from the fluid is $\vect F_P=-\oint_{\partial V}P \hat{\vect n} \mathrm{d} A$, where the pressure pushes *into* the surface. The $z$-component is $F_{P,z}=-\oint P n_z \mathrm{d} A$. Choose a thin vertical column of horizontal cross-section $\mathrm{d} a$ that cuts the body at a top point $z_t$ and a bottom point $z_b$ (for a body convex in $z$). On its top face $n_z \mathrm{d} A=+\mathrm{d} a$ (upward normal) and on its bottom face $n_z \mathrm{d} A=-\mathrm{d} a$. The column contributes
+> - Immerse a body occupying volume $V$ with its boundary $\partial V$ in a fluid at rest with pressure $P(z)$.
+> - The force on the body from the fluid is $\vect F_P=-\oint_{\partial V}P \hat{\vect n} \mathrm{d} A$, where the pressure pushes *into* the surface.
+> - The $z$-component is $F_{P,z}=-\oint P n_z \mathrm{d} A$.
+> - Choose a thin vertical column of horizontal cross-section $\mathrm{d} a$ that cuts the body at a top point $z_t$ and a bottom point $z_b$ (for a body convex in $z$).
+> - On its top face $n_z \mathrm{d} A=+\mathrm{d} a$ (upward normal) and on its bottom face $n_z \mathrm{d} A=-\mathrm{d} a$.
+> - The column contributes
 >
 >
 > $$
@@ -247,7 +291,11 @@ A **scaling argument** finds how a quantity depends on the parameters by balanci
 > $$
 >
 >
-> using (7). Summing over columns, $F_{P,z}=\rho_fgV$ (for uniform fluid density $\rho_f$): **the upward force equals the weight of the displaced fluid**. This is Archimedes' principle. The key point: the pressure field that balances the fluid's own weight is *independent of what occupies the region*; replacing the displaced fluid by the body leaves the pressure forces unchanged. Isostasy (Chapter 7) is exactly this with mantle as fluid.
+> - using (7).
+> - Summing over columns, $F_{P,z}=\rho_fgV$ (for uniform fluid density $\rho_f$): **the upward force equals the weight of the displaced fluid**.
+> - This is Archimedes' principle.
+> - The key point: the pressure field that balances the fluid's own weight is *independent of what occupies the region*; replacing the displaced fluid by the body leaves the pressure forces unchanged.
+> - Isostasy (Chapter 7) is exactly this with mantle as fluid.
 
 
 > [!derivation] Derivation · 🔵 Extra (not derived in the slides): Stability of a stratified fluid (energy argument) and Rayleigh–Taylor growth rate
@@ -261,7 +309,26 @@ A **scaling argument** finds how a quantity depends on the parameters by balanci
 >
 > If the heavier fluid is below ($\rho_1>\rho_2$) then $\Delta E>0$: any overturn raises the energy, so hydrostatic equilibrium is **stable**. If the heavier fluid is on top, $\Delta E<0$: overturn releases energy and the equilibrium is **unstable** (slide 39: unstable density stratification is “in equilibrium, but unstable to perturbation”).
 >
-> **Growth rate (inviscid, small amplitude).** Let fluid 1 (density $\rho_1$) occupy $z>0$ above fluid 2 ($\rho_2$) at $z<0$; interface $z=\eta=\eta_0\mathrm{e}^{\sigma t}\cos kx$. Describe each fluid by a velocity potential $\varphi$ ($\vect v=\nabla\varphi$, $\nabla^2\varphi=0$, decaying away from the interface): $\varphi_1=B_1\mathrm{e}^{-kz}\cos kx \mathrm{e}^{\sigma t}$, $\varphi_2=B_2\mathrm{e}^{kz}\cos kx \mathrm{e}^{\sigma t}$. *Kinematic condition* (interface moves with the fluid): $\partial_t\eta=\partial_z\varphi$ at $z=0$, so $\sigma\eta_0=-kB_1=kB_2$. *Dynamic condition*: pressure is continuous; from the linearised Bernoulli law $P=-\rho(\partial_t\varphi+g\eta)$ at $z=0$, $\rho_1(\sigma B_1+g\eta_0)=\rho_2(\sigma B_2+g\eta_0)$. Substituting $B_1=-\sigma\eta_0/k$, $B_2=\sigma\eta_0/k$:
+> - **Growth rate (inviscid, small amplitude).** Let fluid 1 (density $\rho_1$) occupy $z>0$ above fluid 2 ($\rho_2$) at $z<0$; interface $z=\eta=\eta_0\mathrm{e}^{\sigma t}\cos kx$.
+> - Describe each fluid by a velocity potential $\varphi$ ($\vect v=\nabla\varphi$, $\nabla^2\varphi=0$, decaying away from the interface): $\varphi_1=B_1\mathrm{e}^{-kz}\cos kx \mathrm{e}^{\sigma t}$,
+>
+>   $$
+>   \varphi_2=B_2\mathrm{e}^{kz}\cos kx \mathrm{e}^{\sigma t}.
+>   $$
+> - *Kinematic condition* (interface moves with the fluid): $\partial_t\eta=\partial_z\varphi$ at $z=0$, so
+>
+>   $$
+>   \begin{aligned}
+>   \sigma\eta_0&=-kB_1\\
+>   &=kB_2
+>   \end{aligned}.
+>   $$
+> - *Dynamic condition*: pressure is continuous; from the linearised Bernoulli law $P=-\rho(\partial_t\varphi+g\eta)$ at $z=0$,
+>
+>   $$
+>   \rho_1(\sigma B_1+g\eta_0)=\rho_2(\sigma B_2+g\eta_0).
+>   $$
+> - Substituting $B_1=-\sigma\eta_0/k$, $B_2=\sigma\eta_0/k$:
 >
 >
 > $$
@@ -269,14 +336,18 @@ A **scaling argument** finds how a quantity depends on the parameters by balanci
 > $$
 >
 >
-> If $\rho_1>\rho_2$ (heavy over light) $\sigma$ is real and positive: exponential growth with rate $\sqrt{Agk}$, fastest at the *shortest* wavelengths (viscosity and surface tension cut this off in reality). If $\rho_1<\rho_2$, $\sigma$ is imaginary: interfacial gravity waves. For a salt layer under sediment or a dense lithospheric root above mantle the same physics governs sinking (salt domes, slide 13).
+> - If $\rho_1>\rho_2$ (heavy over light) $\sigma$ is real and positive: exponential growth with rate $\sqrt{Agk}$, fastest at the *shortest* wavelengths (viscosity and surface tension cut this off in reality).
+> - If $\rho_1<\rho_2$, $\sigma$ is imaginary: interfacial gravity waves. For a salt layer under sediment or a dense lithospheric root above mantle the same physics governs sinking (salt domes, slide 13).
 
 
 ![[pre_038.jpg|460]] ![[pre_039.jpg|460]]
 
 
 > [!example] 🖼 Reading the diagram: Slides 38–39: Rayleigh–Taylor images
-> Slide 38 shows a still from a laboratory video of green fluid structures growing from a boundary layer while the growth “decelerates due to the effect of the stable stratification”: the ambient is stable, so as the plumes rise they do work against buoyancy and slow down. Slide 39 (left) shows four snapshots of a numerical Rayleigh–Taylor simulation (yellow = heavy fluid below? blue = fluid above): a sinusoidal perturbation of the interface grows into a downgoing finger of one fluid and rising bubbles of the other, whose heads roll up into mushroom shapes (secondary Kelvin–Helmholtz instability) until the region mixes. Slide 39 (right) is a glass of water with a layer of dyed fluid: the coloured layer breaks into finger-like drips. In all cases the initial exponential growth $\mathrm{e}^{\sigma t}$ is followed by nonlinear, mixing behaviour.
+> - Slide 38 shows a still from a laboratory video of green fluid structures growing from a boundary layer while the growth “decelerates due to the effect of the stable stratification”: the ambient is stable, so as the plumes rise they do work against buoyancy and slow down.
+> - Slide 39 (left) shows four snapshots of a numerical Rayleigh–Taylor simulation (yellow = heavy fluid below? blue = fluid above): a sinusoidal perturbation of the interface grows into a downgoing finger of one fluid and rising bubbles of the other, whose heads roll up into mushroom shapes (secondary Kelvin–Helmholtz instability) until the region mixes.
+> - Slide 39 (right) is a glass of water with a layer of dyed fluid: the coloured layer breaks into finger-like drips.
+> - In all cases the initial exponential growth $\mathrm{e}^{\sigma t}$ is followed by nonlinear, mixing behaviour.
 
 
 ### Stress in a solid at rest (slides 45–46)
@@ -286,7 +357,9 @@ A **scaling argument** finds how a quantity depends on the parameters by balanci
 
 
 > [!key] 🛠 Tool: Stress and traction; equilibrium of a 2-D element
-> Inside a material, the force per unit area exerted across an imaginary surface is the *traction*. Cutting a small square element with edges $\mathrm{d} x,\mathrm{d} y$ (unit depth $\mathrm{d} z$) produces four faces. Let $\sigma_{xx}$ denote the traction component normal to a face perpendicular to $x$ (compressive positive) and $\sigma_{xy}$ the component along $x$ acting on a face perpendicular to $y$ (and $\sigma_{yx}$ the component along $y$ on a face perpendicular to $x$). These four numbers $\sigma_{xx},\sigma_{xy},\sigma_{yx},\sigma_{yy}$ (the *stress tensor*) determine the traction on any face.
+> - Inside a material, the force per unit area exerted across an imaginary surface is the *traction*. Cutting a small square element with edges $\mathrm{d} x,\mathrm{d} y$ (unit depth $\mathrm{d} z$) produces four faces.
+> - Let $\sigma_{xx}$ denote the traction component normal to a face perpendicular to $x$ (compressive positive) and $\sigma_{xy}$ the component along $x$ acting on a face perpendicular to $y$ (and $\sigma_{yx}$ the component along $y$ on a face perpendicular to $x$).
+> - These four numbers $\sigma_{xx},\sigma_{xy},\sigma_{yx},\sigma_{yy}$ (the *stress tensor*) determine the traction on any face.
 
 
 ![[ls_fig06.png]]
@@ -294,7 +367,9 @@ A **scaling argument** finds how a quantity depends on the parameters by balanci
 
 
 > [!derivation] Derivation · 🟢 In the slides: Slides 45–46: Stokes' (equilibrium) equations for a solid at rest
-> *Along $x$* (panel a). The left face at $x$ is pushed in $+x$ by $\sigma_{xx}(x) \mathrm{d} y \mathrm{d} z$, the right face in $-x$ by $\sigma_{xx}(x+\mathrm{d} x) \mathrm{d} y \mathrm{d} z$; the bottom face is dragged in $+x$ by $\sigma_{xy}(y)\mathrm{d} x \mathrm{d} z$ and the top face in $-x$ by $\sigma_{xy}(y+\mathrm{d} y)\mathrm{d} x \mathrm{d} z$. Sum $=0$ (the slide's equation):
+> - *Along $x$* (panel a).
+> - The left face at $x$ is pushed in $+x$ by $\sigma_{xx}(x) \mathrm{d} y \mathrm{d} z$, the right face in $-x$ by $\sigma_{xx}(x+\mathrm{d} x) \mathrm{d} y \mathrm{d} z$; the bottom face is dragged in $+x$ by $\sigma_{xy}(y)\mathrm{d} x \mathrm{d} z$ and the top face in $-x$ by $\sigma_{xy}(y+\mathrm{d} y)\mathrm{d} x \mathrm{d} z$.
+> - Sum $=0$ (the slide's equation):
 >
 >
 > $$
@@ -322,11 +397,20 @@ A **scaling argument** finds how a quantity depends on the parameters by balanci
 
 
 > [!example] ❓ Question on the slides: Slide 46: solid at rest with zero net *torque*?
-> Take moments about the centre of the element. The vertical shear tractions on the two $x$-faces (each of size $\sigma_{yx}\mathrm{d} y\mathrm{d} z$, lever arm $\mathrm{d} x/2$, both turning the element the same way) give a moment $\sigma_{yx} \mathrm{d} x \mathrm{d} y \mathrm{d} z$ in one sense; the horizontal shear tractions on the two $y$-faces give $\sigma_{xy} \mathrm{d} x \mathrm{d} y \mathrm{d} z$ in the opposite sense. The normal tractions and the weight act through (or symmetrically about) the centre and give no moment to leading order; the rotational inertia of the element is of size $\mathrm{d} V (\mathrm{d} x^2+\mathrm{d} y^2)$, negligible compared with $\mathrm{d} V$ as the element shrinks. Hence $\sigma_{xy}=\sigma_{yx}$: **the stress tensor is symmetric**, which is why the slide can use a single shear stress $\sigma_{xy}$ throughout.
+> - Take moments about the centre of the element.
+> - The vertical shear tractions on the two $x$-faces (each of size $\sigma_{yx}\mathrm{d} y\mathrm{d} z$, lever arm $\mathrm{d} x/2$, both turning the element the same way) give a moment $\sigma_{yx} \mathrm{d} x \mathrm{d} y \mathrm{d} z$ in one sense; the horizontal shear tractions on the two $y$-faces give $\sigma_{xy} \mathrm{d} x \mathrm{d} y \mathrm{d} z$ in the opposite sense.
+> - The normal tractions and the weight act through (or symmetrically about) the centre and give no moment to leading order; the rotational inertia of the element is of size $\mathrm{d} V (\mathrm{d} x^2+\mathrm{d} y^2)$, negligible compared with $\mathrm{d} V$ as the element shrinks.
+> - Hence $\sigma_{xy}=\sigma_{yx}$: **the stress tensor is symmetric**, which is why the slide can use a single shear stress $\sigma_{xy}$ throughout.
 
 
 > [!derivation] Derivation · 🔵 Extra (not derived in the slides): The “one missing equation”: statical indeterminacy and the Airy stress function
-> **1.** The slide notes: “one missing equation! Add a compatibility condition”. Count: three unknown fields $\sigma_{xx},\sigma_{xy},\sigma_{yy}$ but only two equations ((8)–(9)). Force balance alone cannot determine stress: many stress fields balance the same loads. Extra information about *how the material deforms* must be added. A neat way to see the structure: define a scalar $\Phi(x,y)$ (Airy stress function) with $\sigma_{xx}=\partial_y^2\Phi$, $\sigma_{xy}=-\partial_x\partial_y\Phi$, $\sigma_{yy}=\partial_x^2\Phi-\rho gy$. Direct substitution shows both (8) and (9) are satisfied identically ($\partial_x\partial_y^2\Phi-\partial_x\partial_y^2\Phi=0$ and $\rho g-\rho g=0$). Equilibrium therefore fixes nothing about $\Phi$.
+> **1.** The slide notes: “one missing equation! Add a compatibility condition”.
+>
+> - Count: three unknown fields $\sigma_{xx},\sigma_{xy},\sigma_{yy}$ but only two equations ((8)–(9)). Force balance alone cannot determine stress: many stress fields balance the same loads.
+> - Extra information about *how the material deforms* must be added.
+> - A neat way to see the structure: define a scalar $\Phi(x,y)$ (Airy stress function) with $\sigma_{xx}=\partial_y^2\Phi$, $\sigma_{xy}=-\partial_x\partial_y\Phi$, $\sigma_{yy}=\partial_x^2\Phi-\rho gy$.
+> - Direct substitution shows both (8) and (9) are satisfied identically ($\partial_x\partial_y^2\Phi-\partial_x\partial_y^2\Phi=0$ and $\rho g-\rho g=0$).
+> - Equilibrium therefore fixes nothing about $\Phi$.
 >
 > **2.** The missing condition is that the strains derived from the stresses (through Hooke's law for an elastic solid) come from a single-valued displacement field — the *compatibility condition*, which for plane strain reads $\nabla^4\Phi=\partial_x^4\Phi+2\partial_x^2\partial_y^2\Phi+\partial_y^4\Phi=0$ (T&S Ch. 3, 8).
 >
@@ -351,7 +435,9 @@ A **scaling argument** finds how a quantity depends on the parameters by balanci
 
 
 > [!definition] Definition: Newtonian viscosity
-> Shear a fluid layer between a fixed plate and a plate moving at speed $V$, gap $H$. The velocity varies linearly, $v_x=Vy/H$. A fluid is *Newtonian* if the shear stress needed is proportional to the velocity gradient: $\tau=\mu \mathrm{d} v_x/\mathrm{d} y$, the constant $\mu$ being the *dynamic viscosity* (Pa s). Other viscosities ($\eta$ in some books) are the same $\mu$. In the slides' sign convention (compression positive), $\sigma_{xy}=-\mu \partial_yv_x$.
+> - Shear a fluid layer between a fixed plate and a plate moving at speed $V$, gap $H$. The velocity varies linearly, $v_x=Vy/H$.
+> - A fluid is *Newtonian* if the shear stress needed is proportional to the velocity gradient: $\tau=\mu \mathrm{d} v_x/\mathrm{d} y$, the constant $\mu$ being the *dynamic viscosity* (Pa s).
+> - Other viscosities ($\eta$ in some books) are the same $\mu$. In the slides' sign convention (compression positive), $\sigma_{xy}=-\mu \partial_yv_x$.
 
 
 | Material | $\mu$ (Pa s) | Material | $\mu$ (Pa s) |
@@ -369,7 +455,8 @@ A **scaling argument** finds how a quantity depends on the parameters by balanci
 
 
 > [!derivation] Derivation · 🟢 In the slides: Slides 47–49: exact solution for steady Newtonian flow down a slope
-> Axes: $x$ down-slope, $y$ normal to the bed; the layer has thickness $H$ and nothing varies with $x$ (“infinite slab”). Gravity has components $+g\sin\theta$ along $x$ and $-g\cos\theta$ along $y$. Equilibrium of an element (with weight components, (8)–(9) and $\partial_x=0$):
+> - Axes: $x$ down-slope, $y$ normal to the bed; the layer has thickness $H$ and nothing varies with $x$ (“infinite slab”).
+> - Gravity has components $+g\sin\theta$ along $x$ and $-g\cos\theta$ along $y$. Equilibrium of an element (with weight components, (8)–(9) and $\partial_x=0$):
 >
 >
 > $$
@@ -388,7 +475,13 @@ A **scaling argument** finds how a quantity depends on the parameters by balanci
 > $$
 >
 >
-> *Boundary conditions*: no slip at the bed, $v_x(0)=0\Rightarrow c_0=0$; at the free surface the shear traction of the air is zero, $\sigma_{xy}(H)=0\Rightarrow\partial_yv_x(H)=0\Rightarrow c_1=\rho g\sin\theta H/\mu$. Hence
+> *Boundary conditions*: no slip at the bed, $v_x(0)=0\Rightarrow c_0=0$; at the free surface the shear traction of the air is zero,
+>
+> $$
+> \sigma_{xy}(H)=0\Rightarrow\partial_yv_x(H)=0\Rightarrow c_1=\rho g\sin\theta H/\mu.
+> $$
+>
+> Hence
 >
 >
 > $$
@@ -407,7 +500,8 @@ A **scaling argument** finds how a quantity depends on the parameters by balanci
 
 
 > [!intuition] Why inertia can be dropped
-> The ratio of inertial to viscous forces is the Reynolds number $\mathrm{Re}=\rho UL/\mu$. For the slab above $\mathrm{Re}\sim917\cdot10^{-7}\cdot100/10^{13}\sim10^{-15}$; for mantle flow $\mathrm{Re}\sim10^{-20}$. Acceleration terms $\rho \mathrm{d}\vect v/\mathrm{d} t$ are then utterly negligible, which is why the force balance of slides 45–49 has no acceleration: the flow is always in instantaneous equilibrium with its driving forces (Stokes flow).
+> - The ratio of inertial to viscous forces is the Reynolds number $\mathrm{Re}=\rho UL/\mu$. For the slab above $\mathrm{Re}\sim917\cdot10^{-7}\cdot100/10^{13}\sim10^{-15}$; for mantle flow $\mathrm{Re}\sim10^{-20}$.
+> - Acceleration terms $\rho \mathrm{d}\vect v/\mathrm{d} t$ are then utterly negligible, which is why the force balance of slides 45–49 has no acceleration: the flow is always in instantaneous equilibrium with its driving forces (Stokes flow).
 
 <!-- ls-depth:LS02:3 -->
 > [!derivation] Derivation · 🟡 Extra · book: the same rock is elastic fast and viscous slow (Maxwell model, Deborah number)

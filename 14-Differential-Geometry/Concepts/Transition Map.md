@@ -21,7 +21,8 @@ tags: [subject/diff-geometry, type/concept, taught, src/lecture-notes, src/book,
 > [!intuition] In one picture
 > How to convert coordinates from one page of the atlas to the next on their overlap.
 
-$S^2$ stereographic charts: $w\mapsto w/|w|^2$, $\det=-1/|w|^4$. $S^2$ graph charts: $(y,z)\mapsto(\sqrt{1-y^2-z^2},y)$, $\det=z/x$. $\mathbb{RP}^2$: $(a,b)\mapsto(1/a,b/a)$, $\det=-1/a^3$. The Jacobian of a transition map is the change-of-basis matrix of tangent vectors ([[DM03 Tangent Vectors and the Differential]]).
+- $S^2$ stereographic charts: $w\mapsto w/|w|^2$, $\det=-1/|w|^4$. $S^2$ graph charts: $(y,z)\mapsto(\sqrt{1-y^2-z^2},y)$, $\det=z/x$.
+- $\mathbb{RP}^2$: $(a,b)\mapsto(1/a,b/a)$, $\det=-1/a^3$. The Jacobian of a transition map is the change-of-basis matrix of tangent vectors ([[DM03 Tangent Vectors and the Differential]]).
 
 Used in: [[DM01 Smooth Manifolds]]. Related: [[Coordinate Chart]] · [[Smooth Atlas]] · [[Stereographic Projection]].
 

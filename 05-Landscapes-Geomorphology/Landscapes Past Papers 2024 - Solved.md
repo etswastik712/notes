@@ -19,7 +19,8 @@ tags: [subject/landscapes, type/practice, taught, extra/beyond, src/exam-paper, 
 > - **Mid-sem**, 23 Sep 2024, 2 h, 30 marks: [[Page - 1 of 2.jpg]], [[Page - 2 of 2.jpg]] (`Mid Sem/EC2123 - Landscapes/`). The header still reads "End-Semester Examination, 2022 January Semester", a template leftover.
 > - **End-sem**, 22 Nov 2024, 2 h, 30 marks: `End Sem/ECS - Elective (Landscapes)/Pg-1` and `Pg-2` (JPEGs without an extension).
 >
-> Instructor Argha Banerjee; open hand-written notes allowed. No key: solutions mine; numbers in `scripts/ls_qp_archive_numbers.py`. The end-sem's Q2 refers to the 2024 group presentations, which are not in the vault, so those answers are from general geomorphology.
+> - Instructor Argha Banerjee; open hand-written notes allowed. No key: solutions mine; numbers in `scripts/ls_qp_archive_numbers.py`.
+> - The end-sem's Q2 refers to the 2024 group presentations, which are not in the vault, so those answers are from general geomorphology.
 
 ## Mid-semester (23 Sep 2024)
 
@@ -46,7 +47,9 @@ tags: [subject/landscapes, type/practice, taught, extra/beyond, src/exam-paper, 
 > - Stress drop $\Delta\tau\approx E\,d/W=70\ \text{GPa}\times10^{-4}\approx7$–9 MPa.
 > - Normal stress at the mean depth of the locked MHT (~10 km): $\rho gz=3\times10^3\times10\times10^4=300$ MPa.
 >
-> If the fault slips when the shear stress reaches $\mu\sigma_n$, then $\mu\approx\Delta\tau/\sigma_n\approx\mathbf{0.02\text{–}0.03}$. **The MHT is extremely weak** compared with Byerlee friction (0.6–0.85, [[LS06 Maximum Topography]]). This points to near-lithostatic pore pressure (fluids released by the underthrust plate) or weak clay and gouge on the décollement. [!verify] This treats the stress drop as the whole frictional strength; any residual shear stress would raise $\mu$.
+> - If the fault slips when the shear stress reaches $\mu\sigma_n$, then $\mu\approx\Delta\tau/\sigma_n\approx\mathbf{0.02\text{–}0.03}$.
+> - **The MHT is extremely weak** compared with Byerlee friction (0.6–0.85, [[LS06 Maximum Topography]]).
+> - This points to near-lithostatic pore pressure (fluids released by the underthrust plate) or weak clay and gouge on the décollement. [!verify] This treats the stress drop as the whole frictional strength; any residual shear stress would raise $\mu$.
 
 ### Q2 (2 + 1 + 2 + 1) · A dense liquid over a light one
 > [!question] (a) Two horizontal layers of immiscible liquids, the upper one denser. Can this be in equilibrium? Plot $p(z)$. (b) Force balance on a small square at the interface. (c) Repeat for a slightly tilted interface: what does it say about stability? (d) How is this related to the evenly spaced volcanoes of the South Georgia / South Sandwich Islands?
@@ -83,7 +86,14 @@ tags: [subject/landscapes, type/practice, taught, extra/beyond, src/exam-paper, 
 > [!question] Compressive stresses $\sigma_1$ (vertical) and $\sigma_1+\delta\sigma$ (horizontal). On a plane at angle $\theta$, $\sigma=\sigma_1+\tfrac12\delta\sigma(1+\cos2\theta)$ [the sheet's $\sigma_1+\tfrac12\delta\sigma\cos2\theta$ omits the mean term] and $\tau=-\tfrac12\delta\sigma\sin2\theta$. Plot all possible $(\sigma,\tau)$.
 
 > [!solution]- Solution ([[LS06 Maximum Topography]] eq. (16), Mohr circle)
-> Eliminate $2\theta$: $\big(\sigma-(\sigma_1+\tfrac12\delta\sigma)\big)^2+\tau^2=(\tfrac12\delta\sigma)^2$. This is the **Mohr circle**: centre $(\sigma_1+\delta\sigma/2,\,0)$, radius $\delta\sigma/2$. It passes through $(\sigma_1,0)$ and $(\sigma_1+\delta\sigma,0)$, the planes with no shear. The maximum shear $\delta\sigma/2$ acts on planes at 45°. Going once round the circle corresponds to $\theta$ running through 180°. [!verify] As printed, the normal-stress formula's centre is $\sigma_1$; with principal stresses $\sigma_1$ and $\sigma_1+\delta\sigma$, the mean stress $\sigma_1+\delta\sigma/2$ must be the centre (the student's annotation "$\cos2\theta=\cos^2\theta-\sin^2\theta$" is the step that recovers it).
+> - Eliminate $2\theta$:
+>
+>   $$
+>   \big(\sigma-(\sigma_1+\tfrac12\delta\sigma)\big)^2+\tau^2=(\tfrac12\delta\sigma)^2.
+>   $$
+> - This is the **Mohr circle**: centre $(\sigma_1+\delta\sigma/2,\,0)$, radius $\delta\sigma/2$. It passes through $(\sigma_1,0)$ and $(\sigma_1+\delta\sigma,0)$, the planes with no shear.
+> - The maximum shear $\delta\sigma/2$ acts on planes at 45°.
+> - Going once round the circle corresponds to $\theta$ running through 180°. [!verify] As printed, the normal-stress formula's centre is $\sigma_1$; with principal stresses $\sigma_1$ and $\sigma_1+\delta\sigma$, the mean stress $\sigma_1+\delta\sigma/2$ must be the centre (the student's annotation "$\cos2\theta=\cos^2\theta-\sin^2\theta$" is the step that recovers it).
 
 ## End-semester (22 Nov 2024)
 
@@ -159,7 +169,10 @@ tags: [subject/landscapes, type/practice, taught, extra/beyond, src/exam-paper, 
 > - excess or inherited argon;
 > - argon loss by weathering or alteration.
 >
-> **Landscapes:** a rock cools as erosion brings it towards the surface. With a geothermal gradient of 25–30 °C/km, the 300 °C isotherm lies ~10–12 km down, so a biotite cooling age $t$ gives a long-term **exhumation rate ≈ 10–12 km / $t$**. **Young** Ar–Ar biotite ages (a few Myr) in the Higher Himalaya mean exhumation of several mm/yr. Old ages on cratons mean slow erosion. Maps of ages show where erosion has been concentrated (e.g. above the MHT ramp, mid-sem Q1d). Combined with lower-temperature clocks (apatite fission track and (U-Th)/He) they give a cooling path.
+> - **Landscapes:** a rock cools as erosion brings it towards the surface.
+> - With a geothermal gradient of 25–30 °C/km, the 300 °C isotherm lies ~10–12 km down, so a biotite cooling age $t$ gives a long-term **exhumation rate ≈ 10–12 km / $t$**.
+> - **Young** Ar–Ar biotite ages (a few Myr) in the Higher Himalaya mean exhumation of several mm/yr. Old ages on cratons mean slow erosion.
+> - Maps of ages show where erosion has been concentrated (e.g. above the MHT ramp, mid-sem Q1d). Combined with lower-temperature clocks (apatite fission track and (U-Th)/He) they give a cooling path.
 
 ## Topic map
 | question | topic | vault |

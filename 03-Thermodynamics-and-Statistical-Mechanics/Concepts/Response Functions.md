@@ -26,7 +26,9 @@ tags: [subject/thermo, type/concept, taught, extra/book, src/lecture-notes, stat
 > How much a coordinate moves when you poke the system: the measurable derivatives of the equation of state.
 
 ## Relations and numbers
-Ideal gas: $\kappa_T=1/P$, $\alpha_P=1/T$. General: $(\partial P/\partial T)_V=\alpha_P/\kappa_T$ (water at 20 °C: $4.5$ bar K$^{-1}$) and $C_P-C_V=TV\alpha_P^2/\kappa_T\ge0$ (water: $0.49$ J mol$^{-1}$K$^{-1}$). Stability demands $C_V\ge0$, $\kappa_T\ge0$.
+- Ideal gas: $\kappa_T=1/P$, $\alpha_P=1/T$.
+- General: $(\partial P/\partial T)_V=\alpha_P/\kappa_T$ (water at 20 °C: $4.5$ bar K$^{-1}$) and $C_P-C_V=TV\alpha_P^2/\kappa_T\ge0$ (water: $0.49$ J mol$^{-1}$K$^{-1}$).
+- Stability demands $C_V\ge0$, $\kappa_T\ge0$.
 
 > [!pitfall] Signs
 > $\kappa_T$ is positive by stability; a negative value signals an unstable (spinodal) state, not a response.

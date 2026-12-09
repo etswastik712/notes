@@ -42,7 +42,17 @@ $$\varepsilon=\frac{m_e}{\hbar^2}\Big(\frac{e^2}{4\pi\epsilon_0}\Big)^2=27.211\ 
 The energy scale is **exactly twice the ionisation energy** of hydrogen; the length is the **Bohr radius**. (The same two numbers came out of the uncertainty-principle estimate in [[QM01 From Waves to Probabilities]] §6.)
 
 > [!example]- 🔵 How to find the combination (extra · beyond)
-> Write $\varepsilon=m^\alpha(e^2/4\pi\epsilon_0)^\beta\hbar^\gamma$ with $[e^2/4\pi\epsilon_0]=\text{J m}$, $[\hbar]=\text{J s}$, $[m]=\text{kg}=\text{J s}^2\text{m}^{-2}$. Matching J, m, s: $\alpha+\beta+\gamma=1$, $-2\alpha+\beta=0$, $2\alpha+\gamma=0$ → $\alpha=1,\beta=2,\gamma=-2$. For a length: $\alpha=-1,\beta=-1,\gamma=2$.
+> - Write $\varepsilon=m^\alpha(e^2/4\pi\epsilon_0)^\beta\hbar^\gamma$ with $[e^2/4\pi\epsilon_0]=\text{J m}$, $[\hbar]=\text{J s}$,
+>
+>   $$
+>   [m]=\text{kg}=\text{J s}^2\text{m}^{-2}.
+>   $$
+> - Matching J, m, s: $\alpha+\beta+\gamma=1$, $-2\alpha+\beta=0$, $2\alpha+\gamma=0$ → $\alpha=1,\beta=2,\gamma=-2$.
+> - For a length:
+>
+>   $$
+>   \alpha=-1,\beta=-1,\gamma=2.
+>   $$
 
 ## 2. Spherical coordinates and the Laplacian
 <span class="scope-taught">taught</span> *[[Hydrogen_atom.pdf#page=2|notes pp.1–3]]*
@@ -83,7 +93,8 @@ $$\boxed{\Big[-\frac{\hbar^2}{2m}\Big(\frac{d^2}{dr^2}+\frac2r\frac{d}{dr}\Big)+
 Compared with 2D (QM11 §4), $\frac1r\to\frac2r$ and $l^2\to l(l+1)$. The **effective potential** $\frac{\hbar^2l(l+1)}{2mr^2}-\frac{e^2}{4\pi\epsilon_0r}$ has a centrifugal wall for $l\ge1$; with $u=rR$ the equation becomes a 1D Schrödinger equation for $u$ in that potential (the substitution Griffiths uses).
 
 > [!assumption] The hydrogen length scale · 🔵 Extra beyond
-> Use the relative electron–nucleus coordinate $r$, reduced mass $\mu$ and point-charge attraction $-k/r$. For an $s$ state the spatial wavefunction depends only on $r$. Normalisability at infinity fixes the sign of a decaying exponential.
+> - Use the relative electron–nucleus coordinate $r$, reduced mass $\mu$ and point-charge attraction $-k/r$. For an $s$ state the spatial wavefunction depends only on $r$.
+> - Normalisability at infinity fixes the sign of a decaying exponential.
 
 > [!example] Worked example · Why the hydrogen ground state has an exponential length scale
 > <span class="scope-extra-beyond">extra · beyond</span>
@@ -92,7 +103,9 @@ Compared with 2D (QM11 §4), $\frac1r\to\frac2r$ and $l^2\to l(l+1)$. The **effe
 >
 > **1.** Apply the radial Laplacian $r^{-2}\partial_r(r^2\partial_r)$ to obtain $(a^{-2}-2/(ar))\psi$ away from the origin.
 >
-> **2.** In $H\psi$ the coefficient of $1/r$ is $\hbar^2/(\mu a)-k$. An energy eigenvalue is constant in space, so set this coefficient to zero. This gives $a=\hbar^2/(\mu k)$ and $E=-\hbar^2/(2\mu a^2)$.
+> **2.** In $H\psi$ the coefficient of $1/r$ is $\hbar^2/(\mu a)-k$.
+>
+> - An energy eigenvalue is constant in space, so set this coefficient to zero. This gives $a=\hbar^2/(\mu k)$ and $E=-\hbar^2/(2\mu a^2)$.
 >
 > **3.** A stronger attraction decreases the spatial extent and makes the energy more negative. Normalisation fixes only $A$, independently of that cancellation.
 
@@ -101,17 +114,31 @@ Compared with 2D (QM11 §4), $\frac1r\to\frac2r$ and $l^2\to l(l+1)$. The **effe
 
 Normalisable solutions exist only for
 $$\boxed{E_n=-\frac{m e^4}{2(4\pi\epsilon_0)^2\hbar^2}\frac1{n^2}=-\frac{13.6\ \text{eV}}{n^2}},\qquad n=1,2,3,\dots$$
-*Why only these energies* (the step the notes skip; Griffiths §4.2 does it in full). The mechanism is the oscillator's ([[QM06 The Oscillator Toolbox]] §4.1). For a bound state $E<0$, so far out the solution behaves as $e^{\pm\kappa r}$ with $\kappa=\sqrt{-2mE}/\hbar$. Normalisability keeps $e^{-\kappa r}$, and we write $u=rR=r^{l+1}e^{-\kappa r}\times(\text{power series})$. The recursion for the series coefficients makes it grow like $e^{2\kappa r}$, which would undo the decay, unless the series **stops**. It stops at degree $n_r$ only if $\kappa=1/(na)$ with $n=n_r+l+1$ a positive integer. Then $E=-\hbar^2\kappa^2/2m=-\hbar^2/(2ma^2n^2)$, which is the formula above. Energy quantisation is again "the equation plus the demand of a normalisable solution". The count $n=n_r+l+1$ is also why the radial node number is $n-l-1$.
+- *Why only these energies* (the step the notes skip; Griffiths §4.2 does it in full). The mechanism is the oscillator's ([[QM06 The Oscillator Toolbox]] §4.1).
+- For a bound state $E<0$, so far out the solution behaves as $e^{\pm\kappa r}$ with $\kappa=\sqrt{-2mE}/\hbar$.
+- Normalisability keeps $e^{-\kappa r}$, and we write
+
+  $$
+  u=rR=r^{l+1}e^{-\kappa r}\times(\text{power series}).
+  $$
+- The recursion for the series coefficients makes it grow like $e^{2\kappa r}$, which would undo the decay, unless the series **stops**.
+- It stops at degree $n_r$ only if $\kappa=1/(na)$ with $n=n_r+l+1$ a positive integer. Then $E=-\hbar^2\kappa^2/2m=-\hbar^2/(2ma^2n^2)$, which is the formula above.
+- Energy quantisation is again "the equation plus the demand of a normalisable solution". The count $n=n_r+l+1$ is also why the radial node number is $n-l-1$.
 
 - **Negative**: bound states.
 - **No $l$ or $m$ in $E_n$**: for given $n$, $l=0,1,\dots,n-1$, and each $l$ has $2l+1$ values of $m$: degeneracy $\sum_{l=0}^{n-1}(2l+1)=\boxed{n^2}$ (spin not yet included; with it $2n^2$).
 - The levels crowd together toward $E=0$ as $n\to\infty$ (Fig. QM12.1A; the notes' Figure 3).
 
 > [!example] 🔵 Numbers (extra · beyond)
-> $E_1=-13.606$, $E_2=-3.401$, $E_3=-1.512$, $E_4=-0.850$ eV. Lines: **Lyman α** ($2\to1$) 10.20 eV, 121.5 nm (UV); **Balmer α** ($3\to2$) 1.890 eV, **656.1 nm** (the red H-α line); Balmer β ($4\to2$) 2.551 eV, 486.0 nm. Using the electron–proton **reduced mass** instead of $m_e$ multiplies all energies by 0.999456: $E_1=-13.598$ eV. A finite-difference solution of §4's equation (units $\hbar=m_e=e^2/4\pi\epsilon_0=1$) gives $E=-0.49998,-0.12500,-0.05556$ Hartree for $l=0$, i.e. $n=1.000,2.000,3.000$, and the $l=1$ and $l=2$ ladders start at $n=2$ and $n=3$: the $l$-degeneracy found numerically.
+> - $E_1=-13.606$, $E_2=-3.401$, $E_3=-1.512$, $E_4=-0.850$ eV.
+> - Lines: **Lyman α** ($2\to1$) 10.20 eV, 121.5 nm (UV); **Balmer α** ($3\to2$) 1.890 eV, **656.1 nm** (the red H-α line); Balmer β ($4\to2$) 2.551 eV, 486.0 nm.
+> - Using the electron–proton **reduced mass** instead of $m_e$ multiplies all energies by 0.999456: $E_1=-13.598$ eV.
+> - A finite-difference solution of §4's equation (units $\hbar=m_e=e^2/4\pi\epsilon_0=1$) gives $E=-0.49998,-0.12500,-0.05556$ Hartree for $l=0$, i.e. $n=1.000,2.000,3.000$, and the $l=1$ and $l=2$ ladders start at $n=2$ and $n=3$: the $l$-degeneracy found numerically.
 
 > [!intuition] Why the $l$-degeneracy is special
-> In a generic central potential (the 2D circular well of QM11, or a screened Coulomb potential in a many-electron atom) levels with the same number of nodes but different $l$ have **different** energies: the centrifugal wall pushes higher-$l$ states up. For the pure $1/r$ potential the extra symmetry of the Kepler problem (the conserved Runge–Lenz vector; *named from general knowledge, not in the notes*) makes $E$ depend on $n=n_r+l+1$ alone. This is why chemistry's $2s$ and $2p$ split only in multi-electron atoms.
+> - In a generic central potential (the 2D circular well of QM11, or a screened Coulomb potential in a many-electron atom) levels with the same number of nodes but different $l$ have **different** energies: the centrifugal wall pushes higher-$l$ states up.
+> - For the pure $1/r$ potential the extra symmetry of the Kepler problem (the conserved Runge–Lenz vector; *named from general knowledge, not in the notes*) makes $E$ depend on $n=n_r+l+1$ alone.
+> - This is why chemistry's $2s$ and $2p$ split only in multi-electron atoms.
 
 ## 6. Wavefunctions and the radial probability density
 <span class="scope-taught">taught</span> *[[Hydrogen_atom.pdf#page=5|notes pp.5–8]]*
@@ -122,13 +149,18 @@ with $L^{p}_{q}$ the **associated Laguerre polynomials**; the exponential makes 
 $$R_{1,0}=2\,a^{-3/2}e^{-r/a},\qquad R_{2,0}=\frac1{\sqrt2}a^{-3/2}\Big(1-\frac r{2a}\Big)e^{-r/2a},\qquad R_{2,1}=\frac1{\sqrt{24}}a^{-3/2}\frac ra\,e^{-r/2a}.$$
 
 > [!warning] [!verify] A factor of 2 in the notes' $R_{2,0}$ (Eq. 29)
-> The notes print $R_{2,0}=\frac1{\sqrt2}\big(\frac1a\big)^{3/2}\big(2-\frac ra\big)e^{-r/2a}$ (checked on the page image). With $(2-r/a)$ this has $\int R^2r^2dr=4$, not 1; the normalised form is $\frac1{\sqrt2}a^{-3/2}(1-\frac r{2a})e^{-r/2a}=\frac{1}{2\sqrt2}a^{-3/2}(2-\frac ra)e^{-r/2a}$ (Griffiths' form). The notes' **plot** (Fig. 4) starts $R_{2,0}$ at $\approx0.7=1/\sqrt2$, i.e. it uses the correct normalisation: the slip is in the typed equation only. $R_{1,0}$ and $R_{2,1}$ as printed integrate to 1.
+> - The notes print $R_{2,0}=\frac1{\sqrt2}\big(\frac1a\big)^{3/2}\big(2-\frac ra\big)e^{-r/2a}$ (checked on the page image).
+> - With $(2-r/a)$ this has $\int R^2r^2dr=4$, not 1; the normalised form is $\frac1{\sqrt2}a^{-3/2}(1-\frac r{2a})e^{-r/2a}=\frac{1}{2\sqrt2}a^{-3/2}(2-\frac ra)e^{-r/2a}$ (Griffiths' form).
+> - The notes' **plot** (Fig. 4) starts $R_{2,0}$ at $\approx0.7=1/\sqrt2$, i.e. it uses the correct normalisation: the slip is in the typed equation only.
+> - $R_{1,0}$ and $R_{2,1}$ as printed integrate to 1.
 
 The probability density $|\psi_{nlm}|^2$ does not depend on $\varphi$ (since $|e^{im\varphi}|=1$). In a volume element $dV=r^2\sin\theta\,dr\,d\theta\,d\varphi$ the probability is $|\psi|^2r^2\sin\theta\,dr\,d\theta\,d\varphi$, and the shell probability (QM11 §7) is
 $$P(r)=\int_0^{2\pi}\!\!d\varphi\int_0^\pi\!\sin\theta\,d\theta\,|\psi|^2r^2=r^2|R_{nl}(r)|^2\quad(\text{for normalised }Y_{lm}).$$
 
 > [!example] The notes' question: where does the 1s radial density peak?
-> $|R_{1,0}|^2$ is largest at $r=0$, but $P(r)=4\pi r^2|\psi_{100}|^2=r^2R_{10}^2=\frac{4}{a^3}r^2e^{-2r/a}$ vanishes at the nucleus. $\frac{dP}{dr}\propto\big(2r-\frac{2r^2}{a}\big)e^{-2r/a}=0$ gives $\boxed{r=a}$: **the most probable distance is the Bohr radius** (numerically 1.0000 a). The mean is larger, $\langle r\rangle=\tfrac32a$, because the tail is long. For 2p: peak $4a$, $\langle r\rangle=5a$; for 2s: outer peak $5.24a$, $\langle r\rangle=6a$, a node at $r=2a$.
+> - $|R_{1,0}|^2$ is largest at $r=0$, but $P(r)=4\pi r^2|\psi_{100}|^2=r^2R_{10}^2=\frac{4}{a^3}r^2e^{-2r/a}$ vanishes at the nucleus.
+> - $\frac{dP}{dr}\propto\big(2r-\frac{2r^2}{a}\big)e^{-2r/a}=0$ gives $\boxed{r=a}$: **the most probable distance is the Bohr radius** (numerically 1.0000 a).
+> - The mean is larger, $\langle r\rangle=\tfrac32a$, because the tail is long. For 2p: peak $4a$, $\langle r\rangle=5a$; for 2s: outer peak $5.24a$, $\langle r\rangle=6a$, a node at $r=2a$.
 
 Fig. 6 of the notes shows the familiar orbital density pictures (from Wikipedia). Patterns in Fig. 4 (the notes ask): at fixed $l$, increasing $n$ adds radial nodes ($n-l-1$) and spreads the function out ($\propto n^2a$); at fixed $n$, increasing $l$ removes nodes and pushes the function away from the origin ($\propto r^l$).
 

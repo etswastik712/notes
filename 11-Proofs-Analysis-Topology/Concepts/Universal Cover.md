@@ -16,7 +16,9 @@ tags: [subject/analysis, type/concept, extra/book, src/book, status/draft]
 > 🟡 **extra · book:** [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=634|Lee Prop. A.80, p. 616]]; Hatcher §1.3.
 
 > [!definition] Definition
-> A covering $\widetilde X\to X$ with $\widetilde X$ simply connected. It exists for connected, locally path-connected, semilocally simply connected $X$ (every manifold), is unique up to isomorphism, and $\operatorname{Deck}(\widetilde X\to X)\cong\pi_1(X)$. The universal cover of a connected Lie group is a Lie group.
+> - A covering $\widetilde X\to X$ with $\widetilde X$ simply connected.
+> - It exists for connected, locally path-connected, semilocally simply connected $X$ (every manifold), is unique up to isomorphism, and $\operatorname{Deck}(\widetilde X\to X)\cong\pi_1(X)$.
+> - The universal cover of a connected Lie group is a Lie group.
 
 > [!intuition] In one picture
 > The most unwrapped version of a space: all its loops cut open, so the cover is simply connected.

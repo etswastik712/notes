@@ -16,7 +16,13 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 > 🟢 **taught:** [[ilovepdf_merged-1.pdf#page=19|class notes 20 Aug]].
 
 > [!definition] Definition
-> $X\sim$ Bernoulli$(p)$: $P[X=1]=p$, $P[X=0]=1-p$. $E[X]=p$, $\mathrm{Var}[X]=p(1-p)$, MGF $1-p+pe^t$.
+> $X\sim$ Bernoulli$(p)$: $P[X=1]=p$,
+>
+> $$
+> P[X=0]=1-p.
+> $$
+>
+> $E[X]=p$, $\mathrm{Var}[X]=p(1-p)$, MGF $1-p+pe^t$.
 
 > [!intuition] In one picture
 > One yes/no trial.

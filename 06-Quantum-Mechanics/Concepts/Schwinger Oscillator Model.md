@@ -21,7 +21,8 @@ tags: [subject/qm, type/concept, extra/book, extra/beyond, src/book, src/own-not
 > [!intuition] In one picture
 > Angular momentum as the way two oscillators trade quanta: moving a quantum from $b$ to $a$ raises $J_z$.
 
-One quantum shared between two modes is spin-½ (for light: $H$ and $V$ polarisation, with the Stokes parameters as $J_x,J_y,J_z$). Two quanta: spin 1. Checked numerically on a truncated two-mode Fock space.
+- One quantum shared between two modes is spin-½ (for light: $H$ and $V$ polarisation, with the Stokes parameters as $J_x,J_y,J_z$).
+- Two quanta: spin 1. Checked numerically on a truncated two-mode Fock space.
 
 > [!pitfall] Pitfall
 > $N$ is conserved; $J_\pm$ never changes it, so each $j$ is a separate representation.

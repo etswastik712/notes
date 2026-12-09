@@ -16,7 +16,8 @@ tags: [subject/qm, type/concept, extra/book, extra/beyond, src/book, src/own-not
 > 🟡 **Extra · book:** Sakurai §5.5.4 ([[modern-quantum-mechanics-3nbsped-9781108473224-1108473229_compress.pdf#page=345|PDF p.345]]) incl. the Nobel Prizes (Rabi 1944, Bloch and Purcell 1952). 🔵 **Extra · beyond:** the Boltzmann-polarisation numbers ([[QM09 The Stern-Gerlach Experiment and Spin|QM09]] §6, §7.5).
 
 > [!definition] Definition and key results
-> Resonance when $\omega=|\gamma|B_0$. In the rotating frame the effective field is $B_0+\omega/\gamma$, zero on resonance. Proton: $63.87$ MHz at 1.5 T, $127.7$ MHz at 3 T; electron: $28.03$ GHz at 1 T. Signal $\propto$ polarisation $P=\tanh(\mu B/k_BT)$.
+> - Resonance when $\omega=|\gamma|B_0$. In the rotating frame the effective field is $B_0+\omega/\gamma$, zero on resonance.
+> - Proton: $63.87$ MHz at 1.5 T, $127.7$ MHz at 3 T; electron: $28.03$ GHz at 1 T. Signal $\propto$ polarisation $P=\tanh(\mu B/k_BT)$.
 
 > [!intuition] In one picture
 > Shine radio waves at exactly the Larmor frequency of the spins and they flip: Rabi's method turned into NMR, ESR and MRI.

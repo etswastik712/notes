@@ -37,7 +37,9 @@ tags: [subject/classical-mechanics, type/chapter, taught, extra/book, extra/beyo
 > - use the method on hoops, pulleys, spheres and charged particles, with numbers.
 
 > [!intuition] The one-sentence story
-> CM01 showed that stationary action gives $\tfrac{\mathrm d}{\mathrm dt}\partial_{\dot q}L=\partial_qL$ for *independent* coordinates $q$. Real systems are tied together by constraints (strings, wires, surfaces). The trick of Lagrange is to choose coordinates that **already respect the constraints**, so the forces of constraint, unknown a priori, never enter the equations; and when you *want* them, a multiplier brings them back.
+> - CM01 showed that stationary action gives $\tfrac{\mathrm d}{\mathrm dt}\partial_{\dot q}L=\partial_qL$ for *independent* coordinates $q$.
+> - Real systems are tied together by constraints (strings, wires, surfaces).
+> - The trick of Lagrange is to choose coordinates that **already respect the constraints**, so the forces of constraint, unknown a priori, never enter the equations; and when you *want* them, a multiplier brings them back.
 
 ```mermaid
 flowchart LR
@@ -51,7 +53,9 @@ flowchart LR
 ```
 
 ## 1. Generalised coordinates and degrees of freedom
-LL §1 (p. 1): to fix the position of $N$ particles one needs $3N$ coordinates, and the number of independent quantities needed to define the position of a system uniquely is its number of **degrees of freedom**. Any $s$ quantities $q_1,\dots,q_s$ that completely define the position are **generalised coordinates**, and the $\dot q_i$ are **generalised velocities**. Specifying the $q_i$ alone does *not* fix the later motion; specifying $q$ **and** $\dot q$ does, which means the accelerations are then determined: this is why the Lagrangian contains $q$ and $\dot q$ and no higher derivatives (LL §1-§2, p. 2).
+- LL §1 (p. 1): to fix the position of $N$ particles one needs $3N$ coordinates, and the number of independent quantities needed to define the position of a system uniquely is its number of **degrees of freedom**.
+- Any $s$ quantities $q_1,\dots,q_s$ that completely define the position are **generalised coordinates**, and the $\dot q_i$ are **generalised velocities**.
+- Specifying the $q_i$ alone does *not* fix the later motion; specifying $q$ **and** $\dot q$ does, which means the accelerations are then determined: this is why the Lagrangian contains $q$ and $\dot q$ and no higher derivatives (LL §1-§2, p. 2).
 
 Goldstein (§1.3) gives the transformation equations from Cartesian positions to generalised coordinates,
 
@@ -60,7 +64,10 @@ $$\mathbf r_i=\mathbf r_i(q_1,\dots,q_s,t),\qquad i=1,\dots,N,\tag{1.1}$$
 which contain the constraints implicitly, and assumes they can be inverted (the $q$'s are functions of the $\mathbf r_i$ and $t$). He stresses that generalised coordinates "will not divide into convenient groups of three" and need not be lengths: examples are the latitude and longitude of a particle constrained to a sphere, the two angles $\theta_1,\theta_2$ of a planar double pendulum, or even the amplitudes of a Fourier expansion of $\mathbf r_i$.
 
 > [!example] Worked example 1: counting
-> A system of $N$ particles with $k$ holonomic constraints has $s=3N-k$ degrees of freedom (Goldstein). Three particles in space: $9$ coordinates; joined by two inextensible rods in a chain, $k=2$ so $s=7$; joined into a rigid triangle, $k=3$ so $s=6$. A particle on a sphere: $s=2$. A planar double pendulum: the two bobs have $4$ planar coordinates and $2$ rod constraints, so $s=2$ (Goldstein's choice $\theta_1,\theta_2$).
+> - A system of $N$ particles with $k$ holonomic constraints has $s=3N-k$ degrees of freedom (Goldstein).
+> - Three particles in space: $9$ coordinates; joined by two inextensible rods in a chain, $k=2$ so $s=7$; joined into a rigid triangle, $k=3$ so $s=6$.
+> - A particle on a sphere: $s=2$.
+> - A planar double pendulum: the two bobs have $4$ planar coordinates and $2$ rod constraints, so $s=2$ (Goldstein's choice $\theta_1,\theta_2$).
 
 ## 2. Constraints
 Goldstein §1.3 classifies constraints.
@@ -76,11 +83,17 @@ Constraints cause two difficulties (Goldstein): the coordinates are no longer in
 >
 > $$\mathrm dx-a\sin\theta\,\mathrm d\phi=0,\qquad\mathrm dy+a\cos\theta\,\mathrm d\phi=0\quad(\text{Goldstein (1.39)}).$$
 >
-> Goldstein says no integrating factor exists. Here is a short proof (mine). The allowed velocity directions are spanned by $X_1=\partial_\theta$ and $X_2=a\sin\theta\,\partial_x-a\cos\theta\,\partial_y+\partial_\phi$. Their commutator is
+> - Goldstein says no integrating factor exists. Here is a short proof (mine).
+> - The allowed velocity directions are spanned by $X_1=\partial_\theta$ and $X_2=a\sin\theta\,\partial_x-a\cos\theta\,\partial_y+\partial_\phi$.
+> - Their commutator is
 >
 > $$[X_1,X_2]=a\cos\theta\,\partial_x+a\sin\theta\,\partial_y ,$$
 >
-> which is *not* a combination of $X_1,X_2$ (no $\partial_\theta$ or $\partial_\phi$ part, and the $\partial_x,\partial_y$ parts do not match the $\sin\theta,-\cos\theta$ pattern). If the constraints could be integrated, the allowed directions would be tangent to submanifolds and closed under the bracket. They are not, so the constraints are nonholonomic. Physically: by rolling and turning you can reach *any* position and heading (parallel parking), even though only 2 of the 4 velocity directions are allowed at each instant. The number of coordinates ($4$) cannot be reduced.
+> - which is *not* a combination of $X_1,X_2$ (no $\partial_\theta$ or $\partial_\phi$ part, and the $\partial_x,\partial_y$ parts do not match the $\sin\theta,-\cos\theta$ pattern).
+> - If the constraints could be integrated, the allowed directions would be tangent to submanifolds and closed under the bracket.
+> - They are not, so the constraints are nonholonomic.
+> - Physically: by rolling and turning you can reach *any* position and heading (parallel parking), even though only 2 of the 4 velocity directions are allowed at each instant.
+> - The number of coordinates ($4$) cannot be reduced.
 
 > [!example] Worked example · Why an ideal pendulum tension disappears in the angular equation
 > <span class="scope-extra-beyond">extra · beyond</span>
@@ -101,13 +114,22 @@ Constraints cause two difficulties (Goldstein): the coordinates are no longer in
 >
 > $$T_2=\tfrac12\sum_{jk}a_{jk}\dot q_j\dot q_k,\quad a_{jk}=\sum_im_i\frac{\partial\mathbf r_i}{\partial q_j}\!\cdot\!\frac{\partial\mathbf r_i}{\partial q_k};\qquad T_1=\sum_jb_j\dot q_j,\ \ b_j=\sum_im_i\frac{\partial\mathbf r_i}{\partial q_j}\!\cdot\!\frac{\partial\mathbf r_i}{\partial t};\qquad T_0=\tfrac12\sum_im_i\Bigl|\frac{\partial\mathbf r_i}{\partial t}\Bigr|^2 .$$
 >
-> **2.** If the transformation does not depend on $t$ (scleronomic), $T=T_2$ is a quadratic form in the velocities with coefficients depending on $q$ only: LL (5.5), $L=\tfrac12\sum a_{ik}(q)\dot q_i\dot q_k-U(q)$. LL add: the kinetic energy is "still a quadratic function of the velocities, but it may depend on the co-ordinates also". For a time-dependent transformation the linear and constant parts $T_1,T_0$ appear (see the rotating hoop, §7).
+> **2.** If the transformation does not depend on $t$ (scleronomic), $T=T_2$ is a quadratic form in the velocities with coefficients depending on $q$ only: LL (5.5),
+>
+> $$
+> L=\tfrac12\sum a_{ik}(q)\dot q_i\dot q_k-U(q).
+> $$
+>
+> - LL add: the kinetic energy is "still a quadratic function of the velocities, but it may depend on the co-ordinates also".
+> - For a time-dependent transformation the linear and constant parts $T_1,T_0$ appear (see the rotating hoop, §7).
 >
 > **3.** **Systems in a given external field** (LL §5, pp. 9-10): if system $A$ moves in the field of a system $B$ whose motion is prescribed, take the Lagrangian of $A+B$ and substitute the *given* functions of time for $q_B$; the term $T_B[q_B(t),\dot q_B(t)]$ depends on time only, is a total derivative, and drops out. So $L_A=T_A(q_A,\dot q_A)-U[q_A,q_B(t)]$: "a Lagrangian of the usual type, the only difference being that the potential energy may depend explicitly on time".
 
 ## 4. D'Alembert's principle and Lagrange's equations
 ### 4.1 Virtual work
-A **virtual displacement** $\delta\mathbf r_i$ is an infinitesimal change of the configuration consistent with the constraints *at the given instant*, with **no change of time** ($\delta t=0$): it is distinguished from an actual displacement during $\mathrm dt$, when forces and constraints may change (Goldstein §1.4). Decompose the force on each particle as $\mathbf F_i=\mathbf F_i^{(a)}+\mathbf f_i$ (applied plus constraint). In *equilibrium* $\sum_i\mathbf F_i\!\cdot\!\delta\mathbf r_i=0$; for systems in which the constraint forces do no net virtual work (a particle on a smooth surface: the constraint force is normal and $\delta\mathbf r$ is tangent; also rigid bodies and rolling without slipping, but **not** sliding friction) this reduces to the **principle of virtual work**
+- A **virtual displacement** $\delta\mathbf r_i$ is an infinitesimal change of the configuration consistent with the constraints *at the given instant*, with **no change of time** ($\delta t=0$): it is distinguished from an actual displacement during $\mathrm dt$, when forces and constraints may change (Goldstein §1.4).
+- Decompose the force on each particle as $\mathbf F_i=\mathbf F_i^{(a)}+\mathbf f_i$ (applied plus constraint).
+- In *equilibrium* $\sum_i\mathbf F_i\!\cdot\!\delta\mathbf r_i=0$; for systems in which the constraint forces do no net virtual work (a particle on a smooth surface: the constraint force is normal and $\delta\mathbf r$ is tangent; also rigid bodies and rolling without slipping, but **not** sliding friction) this reduces to the **principle of virtual work**
 
 $$\sum_i\mathbf F_i^{(a)}\!\cdot\!\delta\mathbf r_i=0 .$$
 
@@ -145,24 +167,37 @@ in which the forces of constraint no longer appear.
 > **6.** exactly the equations obtained from Hamilton's principle in CM01 §2.3. (Goldstein remarks that the Lagrangian is not unique: $L'=L+\mathrm dF(q,t)/\mathrm dt$ gives the same equations; CM01 §5 proves it.) The route here is *Newtonian*; CM01's was *variational*; the two agree, and that is the content of the statement "Lagrange's equations are Newton's equations in generalised coordinates".
 
 > [!pitfall] The term $\partial T/\partial q_j$ is the curvature of the coordinates
-> In Cartesian coordinates $\partial T/\partial q_j=0$. In curvilinear coordinates it supplies the inertial ("centripetal") terms. For polar coordinates $T=\tfrac12m(\dot r^2+r^2\dot\theta^2)$ gives $\partial T/\partial r=mr\dot\theta^2$: the radial equation is $m\ddot r-mr\dot\theta^2=-U'(r)$ and $p_\theta=mr^2\dot\theta$ is conserved.
+> - In Cartesian coordinates $\partial T/\partial q_j=0$. In curvilinear coordinates it supplies the inertial ("centripetal") terms.
+> - For polar coordinates $T=\tfrac12m(\dot r^2+r^2\dot\theta^2)$ gives $\partial T/\partial r=mr\dot\theta^2$: the radial equation is $m\ddot r-mr\dot\theta^2=-U'(r)$ and $p_\theta=mr^2\dot\theta$ is conserved.
 
 ## 5. Constraint forces by Lagrange multipliers (🟡)
 Goldstein §2.4: if there are $n$ variables $q_i$ and $m$ holonomic constraint equations $f_\alpha(q,t)=0$, modify the action to $I=\int(L+\sum_\alpha\lambda_\alpha f_\alpha)\,\mathrm dt$ and vary the $q_i$ and $\lambda_\alpha$ *independently*, giving $n+m$ equations:
 
 $$\frac{\mathrm d}{\mathrm dt}\frac{\partial L}{\partial\dot q_k}-\frac{\partial L}{\partial q_k}+\sum_\alpha\lambda_\alpha\frac{\partial f_\alpha}{\partial q_k}=0\ \ (k=1,\dots,n),\qquad f_\alpha(q,t)=0.\tag{5.1}$$
 
-The $\lambda_\alpha$ are fixed by the requirement that the $m$ equations in which the dependent variations sit are satisfied; the remaining $n-m$ then follow from the independent variations. The terms $\sum\lambda_\alpha\partial f_\alpha/\partial q_k$ are the **generalised forces of constraint**. Goldstein warns that the sign of the multiplier term is arbitrary, so mathematics gives only the *magnitude*: "you need to understand the physics to determine their directions".
+- The $\lambda_\alpha$ are fixed by the requirement that the $m$ equations in which the dependent variations sit are satisfied; the remaining $n-m$ then follow from the independent variations.
+- The terms $\sum\lambda_\alpha\partial f_\alpha/\partial q_k$ are the **generalised forces of constraint**.
+- Goldstein warns that the sign of the multiplier term is arbitrary, so mathematics gives only the *magnitude*: "you need to understand the physics to determine their directions".
 
 **Nonholonomic constraints** generally cannot be handled by a variational principle (Goldstein). The exception is the *semi-holonomic* class $f_\alpha=\sum_ka_{\alpha k}\dot q_k+a_{\alpha0}=0$ with non-integrable coefficients: here too multipliers $\mu_\alpha(t)$ produce equations $\frac{\mathrm d}{\mathrm dt}\partial_{\dot q_k}L-\partial_{q_k}L=-\sum\mu_\alpha a_{\alpha k}$, and the constraints are the other $m$ equations (his (2.26)-(2.27)).
 
 > [!example] Worked example 3: Atwood's machine, with the tension (🔵)
-> Two masses on a string over a frictionless pulley, $x_1,x_2$ measured downward, constraint $f=x_1+x_2-\ell=0$. $L=\tfrac12m_1\dot x_1^2+\tfrac12m_2\dot x_2^2+m_1gx_1+m_2gx_2$. By (5.1): $m_1\ddot x_1-m_1g+\lambda=0$ and $m_2\ddot x_2-m_2g+\lambda=0$. With $\ddot x_1=-\ddot x_2=a$: $a=\dfrac{m_1-m_2}{m_1+m_2}g$ and $\lambda=\dfrac{2m_1m_2}{m_1+m_2}g=T$, the string tension. For $m_1=3$ kg, $m_2=1$ kg: $a=4.905$ m/s² and $T=14.715$ N. (Eliminating the constraint instead: $x_2=\ell-x_1$, $L=\tfrac12(m_1+m_2)\dot x^2+(m_1-m_2)gx$, same $a$, no tension: that is the benefit and the cost of choosing coordinates that respect the constraint.)
+> - Two masses on a string over a frictionless pulley, $x_1,x_2$ measured downward, constraint $f=x_1+x_2-\ell=0$.
+> - $L=\tfrac12m_1\dot x_1^2+\tfrac12m_2\dot x_2^2+m_1gx_1+m_2gx_2$. By (5.1): $m_1\ddot x_1-m_1g+\lambda=0$ and $m_2\ddot x_2-m_2g+\lambda=0$.
+> - With $\ddot x_1=-\ddot x_2=a$: $a=\dfrac{m_1-m_2}{m_1+m_2}g$ and $\lambda=\dfrac{2m_1m_2}{m_1+m_2}g=T$, the string tension.
+> - For $m_1=3$ kg, $m_2=1$ kg: $a=4.905$ m/s² and $T=14.715$ N. (Eliminating the constraint instead: $x_2=\ell-x_1$, $L=\tfrac12(m_1+m_2)\dot x^2+(m_1-m_2)gx$, same $a$, no tension: that is the benefit and the cost of choosing coordinates that respect the constraint.)
 
 > [!example] Worked example 4: the mass on a hemisphere (Goldstein's example, derived)
-> A mass $M$ starts at the top of a smooth hemisphere of radius $a$ and slides off. Coordinates $(r,\theta)$, $\theta$ from the vertical, constraint $f=r-a=0$. $L=\tfrac12M(\dot r^2+r^2\dot\theta^2)-Mgr\cos\theta$. By (5.1): the $\theta$ equation (with $r=a$) is $a^2\ddot\theta=ga\sin\theta$, so $\dot\theta^2=\tfrac{2g}{a}(1-\cos\theta)$ by integrating from rest at the top; the $r$ equation (with $\ddot r=0$) gives
+> - A mass $M$ starts at the top of a smooth hemisphere of radius $a$ and slides off. Coordinates $(r,\theta)$, $\theta$ from the vertical, constraint $f=r-a=0$.
+> - $L=\tfrac12M(\dot r^2+r^2\dot\theta^2)-Mgr\cos\theta$.
+> - By (5.1): the $\theta$ equation (with $r=a$) is $a^2\ddot\theta=ga\sin\theta$, so $\dot\theta^2=\tfrac{2g}{a}(1-\cos\theta)$ by integrating from rest at the top; the $r$ equation (with $\ddot r=0$) gives
 >
-> $$\lambda=Ma\dot\theta^2-Mg\cos\theta=Mg(2-3\cos\theta).$$
+> $$
+> \begin{aligned}
+> \lambda&=Ma\dot\theta^2-Mg\cos\theta\\
+> &=Mg(2-3\cos\theta).
+> \end{aligned}
+> $$
 >
 > The physical normal force pushing outward is $N=-\lambda=Mg(3\cos\theta-2)$, which agrees with Goldstein's $\lambda=Mg(3\cos\theta-2)$ (his sign convention). $N$ vanishes at $\cos\theta=\tfrac23$, **$\theta=48.19^\circ$**, where the mass **leaves** the sphere (for $N<0$ the constraint would have to pull); there $v^2=a^2\dot\theta^2=\tfrac23ga$. (Panel B of the figure.) This is Goldstein's point that "particle on a sphere" is an *inequality* (nonholonomic), solved here by treating it as an equality until the multiplier changes sign.
 
@@ -172,10 +207,22 @@ Goldstein §1.5: Lagrange's equations keep the form (1.57) if the generalised fo
 
 $$U=q\phi-q\,\mathbf A\!\cdot\!\mathbf v,\qquad L=\tfrac12mv^2-q\phi+q\,\mathbf A\!\cdot\!\mathbf v.\tag{6.1}$$
 
-**Check** (Goldstein (1.64)-(1.66), reproduced): the $x$ Lagrange equation is $\dfrac{\mathrm d}{\mathrm dt}(m\dot x+qA_x)=-q\,\partial_x\phi+q\,\mathbf v\!\cdot\!\partial_x\mathbf A$. With $\dfrac{\mathrm dA_x}{\mathrm dt}=\partial_tA_x+\mathbf v\!\cdot\!\nabla A_x$ this becomes $m\ddot x=q\bigl(-\partial_x\phi-\partial_tA_x\bigr)+q\bigl[\mathbf v\!\cdot\!\partial_x\mathbf A-\mathbf v\!\cdot\!\nabla A_x\bigr]=qE_x+q(\mathbf v\times\mathbf B)_x$, since $[\mathbf v\times(\nabla\times\mathbf A)]_x=\mathbf v\!\cdot\!\partial_x\mathbf A-\mathbf v\!\cdot\!\nabla A_x$. ∎ The Lagrangian involves the **potentials**, not the fields: this is why gauge invariance (CMX2, ED08) is a symmetry of $L$ up to a total derivative (P9). The canonical momentum is $\mathbf p=\partial L/\partial\mathbf v=m\mathbf v+q\mathbf A$, not $m\mathbf v$ (P15).
+- **Check** (Goldstein (1.64)-(1.66), reproduced): the $x$ Lagrange equation is
+
+  $$
+  \dfrac{\mathrm d}{\mathrm dt}(m\dot x+qA_x)=-q\,\partial_x\phi+q\,\mathbf v\!\cdot\!\partial_x\mathbf A.
+  $$
+- With $\dfrac{\mathrm dA_x}{\mathrm dt}=\partial_tA_x+\mathbf v\!\cdot\!\nabla A_x$ this becomes $m\ddot x=q\bigl(-\partial_x\phi-\partial_tA_x\bigr)+q\bigl[\mathbf v\!\cdot\!\partial_x\mathbf A-\mathbf v\!\cdot\!\nabla A_x\bigr]=qE_x+q(\mathbf v\times\mathbf B)_x$, since $[\mathbf v\times(\nabla\times\mathbf A)]_x=\mathbf v\!\cdot\!\partial_x\mathbf A-\mathbf v\!\cdot\!\nabla A_x$. ∎ The Lagrangian involves the **potentials**, not the fields: this is why gauge invariance (CMX2, ED08) is a symmetry of $L$ up to a total derivative (P9).
+- The canonical momentum is $\mathbf p=\partial L/\partial\mathbf v=m\mathbf v+q\mathbf A$, not $m\mathbf v$ (P15).
 
 > [!example] Worked example 5: the cyclotron orbit from (6.1)
-> Uniform $\mathbf B=B\hat{\mathbf z}$, $\phi=0$, $\mathbf A=\tfrac12\mathbf B\times\mathbf r$: $L=\tfrac12m(\dot x^2+\dot y^2)+\tfrac12qB(x\dot y-y\dot x)$. The Lagrange equations are $m\ddot x=qB\dot y$, $m\ddot y=-qB\dot x$, so $\mathbf v$ rotates at $\omega=qB/m$ with radius $v_\perp/\omega$ and period $2\pi m/qB$. Numerically ($q=m=1$, $B=2$, $v_\perp=1$): period $=3.1416$, radius $=0.5$, confirmed by integrating the equations.
+> - Uniform $\mathbf B=B\hat{\mathbf z}$, $\phi=0$, $\mathbf A=\tfrac12\mathbf B\times\mathbf r$:
+>
+>   $$
+>   L=\tfrac12m(\dot x^2+\dot y^2)+\tfrac12qB(x\dot y-y\dot x).
+>   $$
+> - The Lagrange equations are $m\ddot x=qB\dot y$, $m\ddot y=-qB\dot x$, so $\mathbf v$ rotates at $\omega=qB/m$ with radius $v_\perp/\omega$ and period $2\pi m/qB$.
+> - Numerically ($q=m=1$, $B=2$, $v_\perp=1$): period $=3.1416$, radius $=0.5$, confirmed by integrating the equations.
 
 ### 6.2 Rayleigh's dissipation function
 For frictional forces proportional to velocity, $\mathbf F_{f,i}=-k\mathbf v_i$ (in Goldstein, componentwise $F_{fx}=-k_xv_x$) define
@@ -189,7 +236,8 @@ $$\frac{\mathrm d}{\mathrm dt}\frac{\partial L}{\partial\dot q_j}-\frac{\partial
 Goldstein's example is Stokes' drag $\mathbf F_f=-6\pi\eta a\mathbf v$ on a sphere.
 
 > [!example] Worked example 6: the damped oscillator
-> $L=\tfrac12m\dot x^2-\tfrac12kx^2$, $\mathcal F=\tfrac12b\dot x^2$: (6.2) gives $m\ddot x+b\dot x+kx=0$. The energy $E=\tfrac12m\dot x^2+\tfrac12kx^2$ obeys $\dot E=\dot x(m\ddot x+kx)=-b\dot x^2=-2\mathcal F$. Numerically ($m=1$, $k=4$, $b=0.4$, $x(0)=1$): damped frequency $\sqrt{4-0.01}=1.9975$, amplitude decay rate $b/2m=0.2$; $E(0)-E(10)=1.9596$ equals $\int_0^{10}b\dot x^2\,\mathrm dt=1.9596$ ✓ (panel C).
+> - $L=\tfrac12m\dot x^2-\tfrac12kx^2$, $\mathcal F=\tfrac12b\dot x^2$: (6.2) gives $m\ddot x+b\dot x+kx=0$. The energy $E=\tfrac12m\dot x^2+\tfrac12kx^2$ obeys $\dot E=\dot x(m\ddot x+kx)=-b\dot x^2=-2\mathcal F$.
+> - Numerically ($m=1$, $k=4$, $b=0.4$, $x(0)=1$): damped frequency $\sqrt{4-0.01}=1.9975$, amplitude decay rate $b/2m=0.2$; $E(0)-E(10)=1.9596$ equals $\int_0^{10}b\dot x^2\,\mathrm dt=1.9596$ ✓ (panel C).
 
 ## 7. A rheonomic example: the bead on a rotating hoop
 A bead of mass $m$ slides on a smooth circular hoop of radius $R$ that rotates about its vertical diameter at constant $\Omega$. The constraint is rheonomic (the hoop moves) but there is only one coordinate, $\theta$ measured from the downward vertical:

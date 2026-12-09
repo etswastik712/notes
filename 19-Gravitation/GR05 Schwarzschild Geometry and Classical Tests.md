@@ -22,7 +22,9 @@ tags: [subject/gravitation, type/chapter, extra/book, extra/beyond, src/book, st
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
 > [!intuition] Starting point
-> Outside a static, spherical body choose the radial coordinate so that each sphere has measured area $4\pi r^2$. Its radial coordinate difference need not equal a ruler distance. Solve for clock rates and radial distances first. Then read the motion of light and massive probes using that same metric.
+> - Outside a static, spherical body choose the radial coordinate so that each sphere has measured area $4\pi r^2$.
+> - Its radial coordinate difference need not equal a ruler distance. Solve for clock rates and radial distances first.
+> - Then read the motion of light and massive probes using that same metric.
 
 > [!key] After this chapter you can
 > - Compute the circular-orbit or null effective potential.
@@ -42,7 +44,8 @@ Use geometrised units $G=c=1$, so $M=GM_{\rm SI}/c^2$ has units of length. For t
 $$
 ds^2=-f\,dt^2+f^{-1}dr^2+r^2d\Omega^2,\qquad f=1-\frac{2M}{r}.
 $$
-With the ansatz $g_{rr}=(1-2m(r)/r)^{-1}$, the time–time vacuum equation gives $m'(r)=0$. The radial equation then gives $(\ln(-g_{tt}))'=f'/f$, and normalising $t$ at infinity fixes $g_{tt}=-f$. Birkhoff's theorem states that a spherically symmetric vacuum region is locally Schwarzschild and fixes this exterior even when the spherical source changes in time.
+- With the ansatz $g_{rr}=(1-2m(r)/r)^{-1}$, the time–time vacuum equation gives $m'(r)=0$. The radial equation then gives $(\ln(-g_{tt}))'=f'/f$, and normalising $t$ at infinity fixes $g_{tt}=-f$.
+- Birkhoff's theorem states that a spherically symmetric vacuum region is locally Schwarzschild and fixes this exterior even when the spherical source changes in time.
 
 ### Where spherical symmetry simplifies the field equations
 
@@ -56,10 +59,12 @@ f(\infty)&=1,\quad\psi(\infty)=0
 \quad\Longrightarrow\quad e^{2\psi(r)}=f(r).
 \end{aligned}
 $$
-The boundary condition fixes the multiplicative freedom in the time coordinate. With $r$ large, $g_{00}\approx-(1-2M/r)$ corresponds to $\Phi=-M/r$ in geometrised units. This recovers the earlier Newtonian check.
+- The boundary condition fixes the multiplicative freedom in the time coordinate. With $r$ large, $g_{00}\approx-(1-2M/r)$ corresponds to $\Phi=-M/r$ in geometrised units.
+- This recovers the earlier Newtonian check.
 
 > [!intuition] Spherical exterior clocks carry one mass scale
-> Closing a spherical surface farther out encloses the same mass. In GR the mass function is likewise constant in the vacuum exterior. The radial shape of clocks and distances still changes with $r$ even though there is no local material density there.
+> - Closing a spherical surface farther out encloses the same mass. In GR the mass function is likewise constant in the vacuum exterior.
+> - The radial shape of clocks and distances still changes with $r$ even though there is no local material density there.
 
 ### Calculate the vacuum radial equations from the connection
 
@@ -69,13 +74,26 @@ The boundary condition fixes the multiplicative freedom in the time coordinate. 
 > With zero cosmological constant, areal radius and time normalised at infinity, the static vacuum equations give the Schwarzschild metric.
 
 > [!intuition] What is empty outside the star?
-> The three Ricci equations above vanish at every exterior event. Their solutions still contain a constant fixed by the mass inside. A pair of falling bodies measures tidal curvature proportional to $M/r^3$ there. The curvature carrying that information in vacuum is the part of Riemann left after removing its Ricci traces.
+> - The three Ricci equations above vanish at every exterior event. Their solutions still contain a constant fixed by the mass inside.
+> - A pair of falling bodies measures tidal curvature proportional to $M/r^3$ there. The curvature carrying that information in vacuum is the part of Riemann left after removing its Ricci traces.
 
 > [!derivation]+ Derivation · Static spherical vacuum exterior
 >
 > **1. Compute the connection of a two-function metric.**
 >
-> Write $ds^2=-e^{2\psi}dt^2+e^{2\lambda}dr^2+r^2d\Omega^2$. Using two functions here makes it clear that $g_{tt}g_{rr}=-1$ has to be earned. A prime denotes $d/dr$. Applying the metric connection formula gives $\Gamma^t_{tr}=\psi'$, $\Gamma^r_{tt}=e^{2(\psi-\lambda)}\psi'$, $\Gamma^r_{rr}=\lambda'$, $\Gamma^r_{\theta\theta}=-r e^{-2\lambda}$ and $\Gamma^\theta_{r\theta}=\Gamma^\phi_{r\phi}=1/r$. The remaining angular coefficients are those of the ordinary sphere, with $\Gamma^r_{\phi\phi}=\sin^2\theta\,\Gamma^r_{\theta\theta}$. These last terms are essential even when the matter is spherically symmetric.
+> - Write
+>
+>   $$
+>   ds^2=-e^{2\psi}dt^2+e^{2\lambda}dr^2+r^2d\Omega^2.
+>   $$
+> - Using two functions here makes it clear that $g_{tt}g_{rr}=-1$ has to be earned. A prime denotes $d/dr$.
+> - Applying the metric connection formula gives $\Gamma^t_{tr}=\psi'$, $\Gamma^r_{tt}=e^{2(\psi-\lambda)}\psi'$, $\Gamma^r_{rr}=\lambda'$, $\Gamma^r_{\theta\theta}=-r e^{-2\lambda}$ and $\Gamma^\theta_{r\theta}=\Gamma^\phi_{r\phi}=1/r$.
+> - The remaining angular coefficients are those of the ordinary sphere, with
+>
+>   $$
+>   \Gamma^r_{\phi\phi}=\sin^2\theta\,\Gamma^r_{\theta\theta}.
+>   $$
+> - These last terms are essential even when the matter is spherically symmetric.
 >
 > **2. Form the independent Ricci components.**
 >
@@ -88,11 +106,14 @@ The boundary condition fixes the multiplicative freedom in the time coordinate. 
 >
 > **3. Eliminate second derivatives and integrate.**
 >
-> In vacuum with $\Lambda=0$ all three vanish. Adding $e^{2(\lambda-\psi)}R_{tt}+R_{rr}$ removes $A$ and gives $\psi'+\lambda'=0$. Asymptotic flatness with time normalised at infinity sets the sum to zero. Put $f=e^{-2\lambda}=e^{2\psi}$. Then $R_{\theta\theta}=0$ becomes $1-f-rf'=0$, or $(rf)'=1$. Integrating yields $f=1+C/r$.
+> - In vacuum with $\Lambda=0$ all three vanish. Adding $e^{2(\lambda-\psi)}R_{tt}+R_{rr}$ removes $A$ and gives $\psi'+\lambda'=0$.
+> - Asymptotic flatness with time normalised at infinity sets the sum to zero. Put $f=e^{-2\lambda}=e^{2\psi}$. Then $R_{\theta\theta}=0$ becomes $1-f-rf'=0$, or $(rf)'=1$.
+> - Integrating yields $f=1+C/r$.
 >
 > **4. Fix the integration constant with the Newtonian limit.**
 >
-> Match $g_{tt}\simeq-(1+2\Phi)$ and $\Phi=-M/r$ in the weak exterior to find $C=-2M$. This fixes the coefficient and the sign in the Schwarzschild metric. At $M=0$ both functions reduce to their flat values, including in spherical coordinates.
+> - Match $g_{tt}\simeq-(1+2\Phi)$ and $\Phi=-M/r$ in the weak exterior to find $C=-2M$. This fixes the coefficient and the sign in the Schwarzschild metric.
+> - At $M=0$ both functions reduce to their flat values, including in spherical coordinates.
 
 ## Turn orbits into a one-dimensional problem
 
@@ -119,13 +140,17 @@ The boundary condition fixes the multiplicative freedom in the time coordinate. 
 >
 > **8.** It shifts the radial frequency from $1$ to $1-3M/p$ at first order and yields periapsis advance $6\pi M/p$ per orbit.
 >
-> **9.** For light $u''+u=3Mu^2$. A straight-ray zeroth order $u_0=\sin\phi/b$ produces first-order deflection $4M/b$ after adjusting both asymptotes. Static clock redshift and additional light-travel time (Shapiro delay) test other aspects of the same metric.
+> **9.** For light $u''+u=3Mu^2$.
+>
+> - A straight-ray zeroth order $u_0=\sin\phi/b$ produces first-order deflection $4M/b$ after adjusting both asymptotes.
+> - Static clock redshift and additional light-travel time (Shapiro delay) test other aspects of the same metric.
 
 > [!example] Solar-limb bending · 🔵 Extra beyond
 > With rounded solar $M=1.477\,\mathrm{km}$ and radius $6.96\times10^5\,\mathrm{km}$, $4M/b\simeq8.49\times10^{-6}\,\mathrm{rad}$, about $1.75$ arcseconds in this weak-field limit.
 
 > [!example] Orbital scales for a toy black hole · 🔵 Extra beyond
-> For mass $10M_\odot$, $M\simeq14.77\,\mathrm{km}$. The horizon, photon sphere and timelike innermost stable circular orbit have areal radii $29.5$, $44.3$ and $88.6$ km. Each corresponds to a different geometric question.
+> - For mass $10M_\odot$, $M\simeq14.77\,\mathrm{km}$. The horizon, photon sphere and timelike innermost stable circular orbit have areal radii $29.5$, $44.3$ and $88.6$ km.
+> - Each corresponds to a different geometric question.
 
 ### Classify a circular orbit without plotting first
 
@@ -138,10 +163,13 @@ The boundary condition fixes the multiplicative freedom in the time coordinate. 
 >
 > **2.** Differentiate again, substitute this relation, and find $V''_{\rm eff}=2M(r-6M)/[r^3(r-3M)]$. A local minimum is stable against sufficiently small radial perturbations at fixed angular momentum.
 >
-> **3.** At $6M$ the second derivative vanishes and the stable and unstable branches meet. A null circular orbit has no term $f$ alone in the potential, so the extremum of $f/r^2$ is at $3M$. These are separate radii from the event horizon at $2M$.
+> **3.** At $6M$ the second derivative vanishes and the stable and unstable branches meet.
+>
+> - A null circular orbit has no term $f$ alone in the potential, so the extremum of $f/r^2$ is at $3M$. These are separate radii from the event horizon at $2M$.
 
 > [!example] Predict the two extrema for the interactive default · 🔵 Extra beyond
-> Put $\ell/M=3.8$ and $x=r/M$. Solve $x^2-(3.8)^2x+3(3.8)^2=0$. The roots are $x\simeq4.252$ and $10.188$. The inner one is unstable and the outer one stable. An orbit at $x=10.188$ sits in a local well; a small radial disturbance need not escape or plunge. For $\ell<\sqrt{12}M$ the discriminant is negative and no timelike circular orbit exists.
+> - Put $\ell/M=3.8$ and $x=r/M$. Solve $x^2-(3.8)^2x+3(3.8)^2=0$. The roots are $x\simeq4.252$ and $10.188$. The inner one is unstable and the outer one stable.
+> - An orbit at $x=10.188$ sits in a local well; a small radial disturbance need not escape or plunge. For $\ell<\sqrt{12}M$ the discriminant is negative and no timelike circular orbit exists.
 
 ### Get the factor of four in the bending angle and the factor of six in perihelion advance
 
@@ -151,19 +179,30 @@ For a photon write $u=1/r$ and $b=\ell/E$. The radial first integral is $(du/d\p
 $$
 \delta u=\frac{M}{2b^2}(3+\cos2\phi),
 $$
-since differentiating $\cos2\phi$ twice multiplies it by $-4$. Homogeneous $\sin\phi,\cos\phi$ terms correspond to resetting the leading amplitude and rotating the reference axes. With the symmetric choice displayed, the incoming asymptote has $u\simeq\phi/b+2M/b^2=0$, or $\phi_{\rm in}\simeq-2M/b$. The outgoing asymptote near $\pi$ has $\phi_{\rm out}\simeq\pi+2M/b$. Subtract the straight-line change $\pi$. The excess is $4M/b$. Restoring units gives $4GM_{\rm phys}/(bc^2)$. Counting only the displacement at one end misses a factor of two.
+- since differentiating $\cos2\phi$ twice multiplies it by $-4$. Homogeneous $\sin\phi,\cos\phi$ terms correspond to resetting the leading amplitude and rotating the reference axes.
+- With the symmetric choice displayed, the incoming asymptote has $u\simeq\phi/b+2M/b^2=0$, or $\phi_{\rm in}\simeq-2M/b$.
+- The outgoing asymptote near $\pi$ has $\phi_{\rm out}\simeq\pi+2M/b$. Subtract the straight-line change $\pi$.
+- The excess is $4M/b$. Restoring units gives $4GM_{\rm phys}/(bc^2)$. Counting only the displacement at one end misses a factor of two.
 
-For a bound massive orbit the unperturbed solution is $u_0=(1+e\cos\phi)/p$, with $p=\ell^2/M$. The relativistic correction is driven by $3Mu_0^2$. In its Fourier expansion the term at the orbit's own frequency is $(6Me/p^2)\cos\phi$. Because $(d^2/d\phi^2+1)(\phi\sin\phi)=2\cos\phi$, this source contributes $(3Me/p^2)\phi\sin\phi$. The constant and double-frequency pieces alter the shape without accumulating phase. Compare the growing term with the expansion of $(e/p)\cos[(1-\delta)\phi]$. Matching the coefficients gives $\delta=3M/p$. Consecutive perihelia are separated by $2\pi/(1-\delta)$, hence advance by $6\pi M/p$ to first order.
+- For a bound massive orbit the unperturbed solution is $u_0=(1+e\cos\phi)/p$, with $p=\ell^2/M$. The relativistic correction is driven by $3Mu_0^2$.
+- In its Fourier expansion the term at the orbit's own frequency is $(6Me/p^2)\cos\phi$. Because $(d^2/d\phi^2+1)(\phi\sin\phi)=2\cos\phi$, this source contributes $(3Me/p^2)\phi\sin\phi$.
+- The constant and double-frequency pieces alter the shape without accumulating phase. Compare the growing term with the expansion of $(e/p)\cos[(1-\delta)\phi]$.
+- Matching the coefficients gives $\delta=3M/p$. Consecutive perihelia are separated by $2\pi/(1-\delta)$, hence advance by $6\pi M/p$ to first order.
 
 > [!intuition] A small shift per cycle can become a measurable angle
-> A correction at the natural frequency keeps arriving in step with the radial oscillation. Its apparently growing perturbation is the first term in a shifted-frequency cosine. The radius stays bounded while the azimuth of minimum radius drifts.
+> - A correction at the natural frequency keeps arriving in step with the radial oscillation. Its apparently growing perturbation is the first term in a shifted-frequency cosine.
+> - The radius stays bounded while the azimuth of minimum radius drifts.
 
-Both calculations require weak curvature on the sampled orbit. Light near the photon sphere can wind around the mass, and an orbit near the last stable orbit requires the full effective potential. A general proof of Birkhoff's theorem for time-dependent spherical coordinates is outside these static-exterior tests.
+- Both calculations require weak curvature on the sampled orbit. Light near the photon sphere can wind around the mass, and an orbit near the last stable orbit requires the full effective potential.
+- A general proof of Birkhoff's theorem for time-dependent spherical coordinates is outside these static-exterior tests.
 
 ### Compute one other classical observable
 
 > [!derivation] Derivation
-> **1.** For a nearly radial photon in the weak exterior, $dt/dr=f^{-1}\simeq1+2M/r$ in magnitude. Along a radial segment from $r_1$ to $r_2>r_1$, integrating the correction gives extra coordinate travel time $2M\ln(r_2/r_1)$ in time units with $c=1$. A realistic solar Shapiro-delay calculation uses a nonradial trajectory and endpoint geometry, so this radial example illustrates the origin of the logarithm.
+> **1.** For a nearly radial photon in the weak exterior, $dt/dr=f^{-1}\simeq1+2M/r$ in magnitude.
+>
+> - Along a radial segment from $r_1$ to $r_2>r_1$, integrating the correction gives extra coordinate travel time $2M\ln(r_2/r_1)$ in time units with $c=1$.
+> - A realistic solar Shapiro-delay calculation uses a nonradial trajectory and endpoint geometry, so this radial example illustrates the origin of the logarithm.
 >
 > **2.** Compare coordinates normalised consistently, rather than calling the coordinate delay a local reduction of light speed.
 
@@ -171,10 +210,13 @@ Both calculations require weak curvature on the sampled orbit. Light near the ph
 
 <span class="scope-extra-book">extra · book</span> *Schutz chs. 10–11; Carroll §7*
 
-Ingoing Eddington–Finkelstein time $v=t+r_*$, with $dr_*/dr=f^{-1}$, converts the radial metric to $-f\,dv^2+2\,dv\,dr$. Coefficients are regular at $r=2M$. Outgoing radial null curves obey $dr/dv=f/2$ and point to smaller $r$ once inside. The invariant $R_{\mu\nu\rho\sigma}R^{\mu\nu\rho\sigma}=48M^2/r^6$ is finite at the horizon and diverges at $r=0$.
+- Ingoing Eddington–Finkelstein time $v=t+r_*$, with $dr_*/dr=f^{-1}$, converts the radial metric to $-f\,dv^2+2\,dv\,dr$.
+- Coefficients are regular at $r=2M$. Outgoing radial null curves obey $dr/dv=f/2$ and point to smaller $r$ once inside.
+- The invariant $R_{\mu\nu\rho\sigma}R^{\mu\nu\rho\sigma}=48M^2/r^6$ is finite at the horizon and diverges at $r=0$.
 
 > [!intuition] Separate an awkward clock from the causal boundary
-> The original static coordinate network encounters a breakdown at the horizon. The ingoing chart shows trajectories crossing it. Inside, even outward-pointed future light signals cannot escape to exterior infinity.
+> - The original static coordinate network encounters a breakdown at the horizon. The ingoing chart shows trajectories crossing it.
+> - Inside, even outward-pointed future light signals cannot escape to exterior infinity.
 
 
 ![[fig_gr05_orbit.png|650]]
@@ -194,7 +236,9 @@ Ingoing Eddington–Finkelstein time $v=t+r_*$, with $dr_*/dr=f^{-1}$, converts 
 
 ### Separate three kinds of horizon test
 
-A static clock rate tends to zero relative to infinity at $r=2M$. A freely falling clock can reach and cross it in finite proper time. The Eddington–Finkelstein null equation explains why those observations coexist with the loss of outward causal access. Finally, a local scalar made of curvature stays finite at the horizon. Use all three checks to distinguish a coordinate chart failure, an actual causal boundary, and a curvature singularity.
+- A static clock rate tends to zero relative to infinity at $r=2M$. A freely falling clock can reach and cross it in finite proper time.
+- The Eddington–Finkelstein null equation explains why those observations coexist with the loss of outward causal access.
+- Finally, a local scalar made of curvature stays finite at the horizon. Use all three checks to distinguish a coordinate chart failure, an actual causal boundary, and a curvature singularity.
 
 > [!connection] One exterior metric, several downstream calculations
 > [[GR02 Spacetime Clocks Light Cones and Redshift]] uses $N=\sqrt f$ for held clocks. [[GR08 Horizons Kerr Geometry and Compact Stars]] joins a stellar interior to this exterior and treats rotating solutions. [[GR09 Rindler Horizons and Constant Curvature Spacetimes]] asks how local acceleration horizons connect to this geometry.
@@ -232,7 +276,8 @@ flowchart LR
 
 <span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
 
-Find $E$ and $\ell$ for the marginal circular orbit of a massive test particle around a nonrotating body. Compute its angular frequency in the time coordinate measured at infinity. State the physical regime in which a central object actually exposes this orbit.
+- Find $E$ and $\ell$ for the marginal circular orbit of a massive test particle around a nonrotating body. Compute its angular frequency in the time coordinate measured at infinity.
+- State the physical regime in which a central object actually exposes this orbit.
 
 > [!solution]- Worked solution
 > 1. At $r=6M$, $\ell^2=Mr^2/(r-3M)=12M^2$. With no radial motion $E^2=f(1+\ell^2/r^2)=(2/3)(4/3)=8/9$. So $E=\sqrt{8/9}$ per unit rest mass.

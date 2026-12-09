@@ -22,10 +22,17 @@ tags: [subject/qm, type/concept, taught, extra/book, extra/beyond, src/lecture-n
 > The more the commutator of two observables averages to, the less sharp both can be together.
 
 ## Proof idea and examples
-Let $f=(\hat A-\langle A\rangle)\psi$, $g=(\hat B-\langle B\rangle)\psi$. Cauchy–Schwarz: $(\Delta A)^2(\Delta B)^2\ge|\langle f|g\rangle|^2\ge(\mathrm{Im}\langle f|g\rangle)^2=\tfrac14|\langle[\hat A,\hat B]\rangle|^2$.
+Let $f=(\hat A-\langle A\rangle)\psi$, $g=(\hat B-\langle B\rangle)\psi$.
+
+Cauchy–Schwarz:
+
+$$
+(\Delta A)^2(\Delta B)^2\ge|\langle f|g\rangle|^2\ge(\mathrm{Im}\langle f|g\rangle)^2=\tfrac14|\langle[\hat A,\hat B]\rangle|^2.
+$$
 
 > [!example] Two-level checks
-> $|{+z}\rangle$: $\Delta X\,\Delta Y=1=\tfrac12|\langle[X,Y]\rangle|$ (saturated). $(\tfrac{\sqrt3}2,\tfrac12)$: $\Delta Z\,\Delta X=\tfrac{\sqrt3}4=0.433$ vs bound $|\langle Y\rangle|=0$ (satisfied). The family $\cos\frac\theta2|{+z}\rangle+\sin\frac\theta2|{-z}\rangle$ saturates the $X,Y$ bound for every $\theta$.
+> - $|{+z}\rangle$: $\Delta X\,\Delta Y=1=\tfrac12|\langle[X,Y]\rangle|$ (saturated). $(\tfrac{\sqrt3}2,\tfrac12)$: $\Delta Z\,\Delta X=\tfrac{\sqrt3}4=0.433$ vs bound $|\langle Y\rangle|=0$ (satisfied).
+> - The family $\cos\frac\theta2|{+z}\rangle+\sin\frac\theta2|{-z}\rangle$ saturates the $X,Y$ bound for every $\theta$.
 
 > [!pitfall] The bound depends on the state
 > The right side is $\langle[\hat A,\hat B]\rangle$, a state-dependent number unless the commutator is a constant ($x,p$). If it vanishes in that state the bound is empty, not violated.

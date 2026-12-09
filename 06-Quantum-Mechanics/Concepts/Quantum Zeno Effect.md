@@ -16,7 +16,13 @@ tags: [subject/qm, type/concept, extra/beyond, src/own-notes, status/draft]
 > 🔵 **Extra · beyond:** the chain of [[QM09 The Stern-Gerlach Experiment and Spin|QM09]] §5.6; Misra and Sudarshan (1977) recalled.
 
 > [!definition] Definition and key results
-> Survival after $N$ equally spaced measurements of a spin precessing by $\Delta\phi$: $P=\cos^{2N}(\Delta\phi/2N)\to1-\Delta\phi^2/4N\to1$. Dragging: $+z\to-z$ through $N$ analysers turned by $\pi/N$: $P_N=\cos^{2N}(\pi/2N)$: $0.25$ ($N=2$), $0.78$ (10), $0.976$ (100), $0.9975$ (1000).
+> Survival after $N$ equally spaced measurements of a spin precessing by $\Delta\phi$:
+>
+> $$
+> P=\cos^{2N}(\Delta\phi/2N)\to1-\Delta\phi^2/4N\to1.
+> $$
+>
+> Dragging: $+z\to-z$ through $N$ analysers turned by $\pi/N$: $P_N=\cos^{2N}(\pi/2N)$: $0.25$ ($N=2$), $0.78$ (10), $0.976$ (100), $0.9975$ (1000).
 
 > [!intuition] In one picture
 > Measure a changing state often enough and it stops changing: or, with a slowly rotating axis, measure it into a new state.

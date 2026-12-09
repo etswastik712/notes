@@ -85,7 +85,8 @@ $$\boxed{\ f(v)=4\pi\Big(\frac m{2\pi k_BT}\Big)^{3/2}v^2\,e^{-mv^2/2k_BT}\ }$$
 
 > [!example] Numbers (recomputed)
 > N$_2$ at 300 K: $v_{mp},\langle v\rangle,v_{rms}=422,\ 476,\ 517$ m s$^{-1}$ (402.7, 454.4, 493.2 at 273 K). Helium: $1116,\ 1260,\ 1367$ m s$^{-1}$.
-> **Atmospheric escape** (🔵). The escape speed from Earth is $11.2$ km s$^{-1}$. $v_{rms}/v_{esc}=0.046$ for N$_2$, $0.12$ for He and $0.17$ for H$_2$ (at 300 K; the upper atmosphere is hotter): only the **tail** of the distribution can escape, and the lighter the molecule the fatter the tail at a given speed ratio, which is why Earth keeps N$_2$ and O$_2$ but loses H$_2$ and He.
+> - **Atmospheric escape** (🔵). The escape speed from Earth is $11.2$ km s$^{-1}$.
+> - $v_{rms}/v_{esc}=0.046$ for N$_2$, $0.12$ for He and $0.17$ for H$_2$ (at 300 K; the upper atmosphere is hotter): only the **tail** of the distribution can escape, and the lighter the molecule the fatter the tail at a given speed ratio, which is why Earth keeps N$_2$ and O$_2$ but loses H$_2$ and He.
 
 ## 3. Collisions, effusion and the mean free path
 <span class="scope-extra-book">extra · book</span> *`KTG_Chapter.pdf` §1.4, §1.7*
@@ -96,7 +97,8 @@ $$\boxed{\ f(v)=4\pi\Big(\frac m{2\pi k_BT}\Big)^{3/2}v^2\,e^{-mv^2/2k_BT}\ }$$
 $$\boxed{\ \lambda=\frac1{\sqrt2\,n\sigma}=\frac{k_BT}{\sqrt2\,\pi d^2P}\ ,\qquad\text{collision rate}=\frac{\langle v\rangle}\lambda}$$
 
 > [!example] Air (🔵, recomputed with $d=3.7$ Å)
-> At 300 K and 1 atm: $\lambda=67$ nm ($\approx180$ molecular diameters) and the collision rate is $7.1\times10^9$ s$^{-1}$. At 10 km (265 hPa, 223 K): $\lambda=191$ nm. The mean free path exceeds the molecular size by two orders of magnitude, which is why the **ideal gas** is a good model.
+> - At 300 K and 1 atm: $\lambda=67$ nm ($\approx180$ molecular diameters) and the collision rate is $7.1\times10^9$ s$^{-1}$.
+> - At 10 km (265 hPa, 223 K): $\lambda=191$ nm. The mean free path exceeds the molecular size by two orders of magnitude, which is why the **ideal gas** is a good model.
 
 The mean free path also sets the **transport coefficients** (viscosity, thermal conductivity, diffusion; $\propto\lambda\langle v\rangle$): the AI chapter §1.8 treats them; the surprising fact that gas viscosity is independent of density (since $\lambda\propto1/n$ and the number of carriers $\propto n$) holds while $\lambda\ll$ the container.
 
@@ -112,7 +114,9 @@ The mean free path also sets the **transport coefficients** (viscosity, thermal 
 *Proof for one term.* With weight $e^{-\kappa x^2/2k_BT}$, $\langle\tfrac12\kappa x^2\rangle=\dfrac{\int\frac12\kappa x^2e^{-\kappa x^2/2k_BT}\mathrm dx}{\int e^{-\kappa x^2/2k_BT}\mathrm dx}=\tfrac12k_BT$ ([[Gaussian Integral]]). An oscillator has two quadratic terms (kinetic and potential), so $E=k_BT$ and $C=k_B$.
 
 > [!pitfall] Freeze-out
-> A degree of freedom with level spacing $\hbar\omega\gg k_BT$ cannot be excited and contributes nothing to $C_V$. At room temperature N$_2$ and O$_2$ have $f=5$ (vibrations frozen), giving $\gamma=1.40$; and the CO$_2$ bend ($x=3.3$) contributes only $0.43k_B$ per mode (§6; the bend is doubly degenerate, so $0.86k_B$ per molecule). Equipartition is the classical limit $x\to0$ of the quantum results.
+> - A degree of freedom with level spacing $\hbar\omega\gg k_BT$ cannot be excited and contributes nothing to $C_V$.
+> - At room temperature N$_2$ and O$_2$ have $f=5$ (vibrations frozen), giving $\gamma=1.40$; and the CO$_2$ bend ($x=3.3$) contributes only $0.43k_B$ per mode (§6; the bend is doubly degenerate, so $0.86k_B$ per molecule).
+> - Equipartition is the classical limit $x\to0$ of the quantum results.
 
 ## 5. Microstates and the Sackur-Tetrode entropy
 <span class="scope-taught">taught</span> *Arun: microstates and Boltzmann entropy · [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=4|notebook p. 4]]* · <span class="scope-extra-book">extra · book</span> *`Thermo_StatMech_Notes.pdf` §3–4; formulas checked below*
@@ -134,7 +138,8 @@ $$\boxed{\ S=Nk_B\Big[\ln\Big(\frac VN\Big(\frac{2\pi mk_BT}{h^2}\Big)^{3/2}\Big
 > | $S$ (J mol$^{-1}$K$^{-1}$), formula | 126.15 | 146.33 | 154.85 | 164.09 | 169.69 |
 > | measured (recalled, NIST-JANAF) | 126.15 | 146.33 | 154.85 | 164.08 | 169.68 |
 >
-> The formula reproduces calorimetric entropies (obtained from heat capacities integrated down to $T\to0$ using the **third law**) to $0.01$ J mol$^{-1}$K$^{-1}$. This is a strong check that $S=k_B\ln\Omega$ and Planck's constant belong in the counting. The entropy grows with $m$ (heavier molecules have more states, $S\propto\tfrac32\ln m$) and with $T$ and $V$.
+> - The formula reproduces calorimetric entropies (obtained from heat capacities integrated down to $T\to0$ using the **third law**) to $0.01$ J mol$^{-1}$K$^{-1}$.
+> - This is a strong check that $S=k_B\ln\Omega$ and Planck's constant belong in the counting. The entropy grows with $m$ (heavier molecules have more states, $S\propto\tfrac32\ln m$) and with $T$ and $V$.
 
 ## 6. The canonical ensemble
 <span class="scope-taught">taught</span> *Arun: canonical weights and partition function · [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=13|notebook p. 13]]* · <span class="scope-extra-book">extra · book</span> *`Thermo_StatMech_Notes.pdf` §5; re-derived*
@@ -164,7 +169,9 @@ Each normal mode of the electromagnetic field in a cavity is a harmonic oscillat
 $$\bar\varepsilon(\omega)=\frac{\hbar\omega}{e^{\hbar\omega/k_BT}-1}\ \xrightarrow{\ x\to0\ }\ k_BT\ \text{(classical)},\qquad\to\hbar\omega\,e^{-x}\ (x\gg1).$$
 Multiplying by the number of modes per unit volume and frequency $\omega^2/\pi^2c^3$ (two polarisations; stated) gives the **spectral energy density**
 $$u(\omega)=\frac{\hbar\omega^3}{\pi^2c^3}\frac1{e^{\hbar\omega/k_BT}-1}.$$
-Integrating gives $u=aT^4$ with $a=\dfrac{\pi^2k_B^4}{15\hbar^3c^3}=7.566\times10^{-16}$ J m$^{-3}$K$^{-4}$ and the flux $\sigma T^4$ with $\sigma=ac/4=\dfrac{2\pi^5k_B^4}{15h^3c^2}=5.670\times10^{-8}$ W m$^{-2}$K$^{-4}$ (two forms agree). The maximum of $\lambda$-spectrum gives Wien's constant $b=hc/(4.9651k_B)=2.898$ mm K. At 288 K: $u=5.2\times10^{-6}$ J m$^{-3}$, flux $390$ W m$^{-2}$ (and $240$ W m$^{-2}$ at 255 K, the effective emission temperature of [[CL03 Radiation and Planetary Energy Balance]]), peak at $10.1$ µm. A mode at 15 µm (CO$_2$) at 288 K has $x=3.33$ and mean energy $0.123\,k_BT$, i.e. it is **barely populated**: radiation at 15 µm is quantum, not classical.
+- Integrating gives $u=aT^4$ with $a=\dfrac{\pi^2k_B^4}{15\hbar^3c^3}=7.566\times10^{-16}$ J m$^{-3}$K$^{-4}$ and the flux $\sigma T^4$ with $\sigma=ac/4=\dfrac{2\pi^5k_B^4}{15h^3c^2}=5.670\times10^{-8}$ W m$^{-2}$K$^{-4}$ (two forms agree).
+- The maximum of $\lambda$-spectrum gives Wien's constant $b=hc/(4.9651k_B)=2.898$ mm K. At 288 K: $u=5.2\times10^{-6}$ J m$^{-3}$, flux $390$ W m$^{-2}$ (and $240$ W m$^{-2}$ at 255 K, the effective emission temperature of [[CL03 Radiation and Planetary Energy Balance]]), peak at $10.1$ µm.
+- A mode at 15 µm (CO$_2$) at 288 K has $x=3.33$ and mean energy $0.123\,k_BT$, i.e. it is **barely populated**: radiation at 15 µm is quantum, not classical.
 
 > [!connection] Why $\sigma$ and $T$ are fundamental
 > The $T^4$ law is a thermodynamic consequence (Stefan-Boltzmann follows from $P=u/3$ and the first and second laws); only the **constant** $\sigma$ needs quantum mechanics ($\hbar$) and statistical mechanics ($k_B$), via the oscillator calculation above.
@@ -172,7 +179,9 @@ Integrating gives $u=aT^4$ with $a=\dfrac{\pi^2k_B^4}{15\hbar^3c^3}=7.566\times1
 ## 8. The grand canonical ensemble (statement only)
 <span class="scope-extra-book">extra · book</span> *`Thermo_StatMech_Notes.pdf` §6*
 
-If the system also exchanges particles with a reservoir at chemical potential $\mu$, $p_i\propto e^{-\beta(E_i-\mu N_i)}$ with $Z_G=\sum e^{-\beta(E_i-\mu N_i)}$ and grand potential $\tilde G=-k_BT\ln Z_G$ (equal to $-PV$ for a uniform system), the potential minimised in [[TH05 Potentials Maxwell Relations Stability and the Third Law]] §2. For the ideal gas $\mu=k_BT\ln(n\lambda^3)$ with $\lambda=h/\sqrt{2\pi mk_BT}$, consistent with $\mu=\mu_0+k_BT\ln P/P_0$. I do not derive these here.
+- If the system also exchanges particles with a reservoir at chemical potential $\mu$, $p_i\propto e^{-\beta(E_i-\mu N_i)}$ with $Z_G=\sum e^{-\beta(E_i-\mu N_i)}$ and grand potential $\tilde G=-k_BT\ln Z_G$ (equal to $-PV$ for a uniform system), the potential minimised in [[TH05 Potentials Maxwell Relations Stability and the Third Law]] §2.
+- For the ideal gas $\mu=k_BT\ln(n\lambda^3)$ with $\lambda=h/\sqrt{2\pi mk_BT}$, consistent with $\mu=\mu_0+k_BT\ln P/P_0$.
+- I do not derive these here.
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: The Boltzmann distribution: populations, energy, entropy and heat capacity

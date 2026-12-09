@@ -16,7 +16,9 @@ tags: [subject/landscapes, type/concept, extra/book, src/book, src/own-notes, st
 > 🟡 **Extra · book:** A&A = Anderson and Anderson, *Geomorphology* (PDF page = printed page + 18). Ch. 11, printed pp.350–351 ([[LS25 Water in the Landscape]] §1).
 
 > [!definition] Definition and key results
-> Strahler order $j$; $N_j=N_1R_b^{-(j-1)}$ with bifurcation ratio $R_b\approx3$–$4$ (random-topology networks give $3.99$). Drainage density $D_d=\sum L_i/A$ (1/length). For parallel channels $w=1/D_d$ apart: hillslope (divide-to-channel) length $=1/2D_d$, mean distance to the nearest channel $=1/4D_d$. High $D_d$ means short hillslopes and flashy rivers.
+> - Strahler order $j$; $N_j=N_1R_b^{-(j-1)}$ with bifurcation ratio $R_b\approx3$–$4$ (random-topology networks give $3.99$).
+> - Drainage density $D_d=\sum L_i/A$ (1/length). For parallel channels $w=1/D_d$ apart: hillslope (divide-to-channel) length $=1/2D_d$, mean distance to the nearest channel $=1/4D_d$.
+> - High $D_d$ means short hillslopes and flashy rivers.
 
 > [!intuition] In one picture
 > Little streams join to make big ones in a branching tree whose number of branches falls by a fixed factor with each order; how closely the channels are spaced sets the length of the hillslopes.

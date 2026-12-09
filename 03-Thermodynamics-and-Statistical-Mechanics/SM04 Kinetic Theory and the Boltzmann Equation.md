@@ -15,7 +15,12 @@ tags: [subject/thermo, type/chapter, src/book, src/own-notes, status/draft]
 ◀ [[SM03 The Canonical Ensemble]] · [[Thermodynamics and Statistical Mechanics - Course Map|Course Map]] · next ▶ [[SM05 The Grand Canonical Ensemble and Chemical Equilibrium]]
 
 > [!info] Source and approach
-> Follows **Kardar, *Statistical Physics of Particles*, Ch. 3** (printed pp. 57–97; PDF page = printed + 12: [[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=69|PDF p.69 ff.]]), whose route (reduced densities → BBGKY hierarchy → truncation by time-scale separation → Boltzmann equation → H-theorem → conservation laws → hydrodynamics at zeroth and first order) is kept. Cross-checked with **Huang, *Statistical Mechanics*, Ch. 3–5** (`physics/thermodynamics-stat-mech/books/Kerson Huang - Statistical Mechanics (1987).djvu`, now readable with `djvutxt`: djvu page = printed + 9; §3.3–3.5 pp. 60–72, §4.1 p. 73, §5.1–5.8 pp. 93–117) and **Reif, *Fundamentals of Statistical and Thermal Physics*, §12.2–12.3** (scattering cross section, viscosity; djvu page = printed + 17). The Chapman–Enskog numerical coefficients are quoted from the standard theory (Chapman and Cowling) and *checked against measured data* in §10, not rederived. Landau–Lifshitz Vol. 10 was not reread. This chapter **replaces nothing**: [[TH06 From Kinetic Theory to Statistical Mechanics]] §1–§4 is the elementary (mean-free-path) account, kept as the first pass; this is the second pass with the equation underneath it. The simulations (Kac ring, Kac collision model) are my own (`scripts/sm04_sims.py`, `sm04_numbers.py`, `fig_sm04.py`). No course is behind it: no taught/extra labels.
+> - Follows **Kardar, *Statistical Physics of Particles*, Ch. 3** (printed pp. 57–97; PDF page = printed + 12: [[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=69|PDF p.69 ff.]]), whose route (reduced densities → BBGKY hierarchy → truncation by time-scale separation → Boltzmann equation → H-theorem → conservation laws → hydrodynamics at zeroth and first order) is kept. Cross-checked with **Huang, *Statistical Mechanics*, Ch. 3–5** (`physics/thermodynamics-stat-mech/books/Kerson Huang - Statistical Mechanics (1987).djvu`, now readable with `djvutxt`: djvu page = printed + 9; §3.3–3.5 pp. 60–72, §4.1 p. 73, §5.1–5.8 pp. 93–117) and **Reif, *Fundamentals of Statistical and Thermal Physics*, §12.2–12.3** (scattering cross section, viscosity; djvu page = printed + 17).
+> - The Chapman–Enskog numerical coefficients are quoted from the standard theory (Chapman and Cowling) and *checked against measured data* in §10, not rederived.
+> - Landau–Lifshitz Vol. 10 was not reread.
+> - This chapter **replaces nothing**: [[TH06 From Kinetic Theory to Statistical Mechanics]] §1–§4 is the elementary (mean-free-path) account, kept as the first pass; this is the second pass with the equation underneath it.
+> - The simulations (Kac ring, Kac collision model) are my own (`scripts/sm04_sims.py`, `sm04_numbers.py`, `fig_sm04.py`).
+> - No course is behind it: no taught/extra labels.
 
 > [!tip] Start here (first read)
 > - **The picture.** The ensembles of SM02–SM03 describe a gas *at rest*. Kinetic theory asks: what if it is not at rest? A gas poured into one corner, a shear flow, a hot plate beside a cold one. The one tool is the **one-particle distribution function** $f(\mathbf p,\mathbf q,t)$, the density of molecules in the six-dimensional $(\mathbf q,\mathbf p)$ space, and one equation for it: free streaming on the left, **collisions** on the right. Streaming alone would conserve everything; the collisions are what make $f$ relax to the Maxwell distribution, and, once they are treated *statistically*, they make the relaxation **one-way** (the H-theorem). Out of the same equation come the equations of fluid mechanics, with the **viscosity and thermal conductivity computed from molecular properties**.
@@ -79,7 +84,9 @@ $$n=\int f_1\,\mathrm d^3p,\qquad\mathbf u=\frac1n\int\mathbf vf_1\,\mathrm d^3p
 ### 3.1 The hierarchy
 Take the Hamiltonian of a weakly interacting gas,
 $$\mathcal H=\sum_i\Big[\frac{\mathbf p_i^2}{2m}+U(\mathbf q_i)\Big]+\tfrac12\sum_{i\ne j}V(\mathbf q_i-\mathbf q_j),$$
-an external potential $U$ plus a **two-body** interaction $V$ (three-body terms are negligible in a dilute gas). Liouville's equation $\partial_t\rho=\{\mathcal H,\rho\}$ is exact. To get an equation for $f_s$, integrate it over the coordinates of the other $N-s$ particles. Split $\mathcal H=\mathcal H_s+\mathcal H_{N-s}+\Delta\mathcal H$, where $\mathcal H_s$ and $\mathcal H_{N-s}$ contain everything internal to each group and $\Delta\mathcal H=\sum_{n\le s}\sum_{i>s}V(\mathbf q_n-\mathbf q_i)$ couples them.
+- an external potential $U$ plus a **two-body** interaction $V$ (three-body terms are negligible in a dilute gas).
+- Liouville's equation $\partial_t\rho=\{\mathcal H,\rho\}$ is exact. To get an equation for $f_s$, integrate it over the coordinates of the other $N-s$ particles.
+- Split $\mathcal H=\mathcal H_s+\mathcal H_{N-s}+\Delta\mathcal H$, where $\mathcal H_s$ and $\mathcal H_{N-s}$ contain everything internal to each group and $\Delta\mathcal H=\sum_{n\le s}\sum_{i>s}V(\mathbf q_n-\mathbf q_i)$ couples them.
 
 > [!derivation] Derivation · The three terms ([[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=75|K pp. 63–64]])
 > 1. $\int\prod_{i>s}\mathrm dV_i\{\mathcal H_s,\rho\}=\{\mathcal H_s,\int\prod\mathrm dV_i\,\rho\}$, because $\mathcal H_s$ does not depend on the integration variables. This gives the streaming of the $s$-particle group.
@@ -109,7 +116,11 @@ the probability of finding a second molecule inside the interaction volume of th
 *(Panel F above: the three scales for air; "hydrodynamics lives" between $\tau_\times$ and $\tau_U$.)*
 
 > [!intuition] Why the hierarchy closes
-> Compare the right-hand sides of the first two equations with their streaming terms. In the **$s=2$** equation the collision-type terms on the right are smaller than the streaming terms (which contain $1/\tau_c$, the rate at which two nearby molecules swing around each other) by the factor $\tau_c/\tau_\times\sim nd^3\ll1$. In the **$s=1$** equation, however, there are *no* large streaming terms for the interaction (a single molecule does not scatter off itself): the right-hand side is the *only* thing that changes $f_1$ over times $\sim\tau_\times$. So the first equation must be kept exactly, and the second can be truncated: set its right-hand side to zero, i.e. let a pair of molecules evolve in isolation as a two-body problem. That is a closed, solvable problem.
+> - Compare the right-hand sides of the first two equations with their streaming terms.
+> - In the **$s=2$** equation the collision-type terms on the right are smaller than the streaming terms (which contain $1/\tau_c$, the rate at which two nearby molecules swing around each other) by the factor $\tau_c/\tau_\times\sim nd^3\ll1$.
+> - In the **$s=1$** equation, however, there are *no* large streaming terms for the interaction (a single molecule does not scatter off itself): the right-hand side is the *only* thing that changes $f_1$ over times $\sim\tau_\times$.
+> - So the first equation must be kept exactly, and the second can be truncated: set its right-hand side to zero, i.e. let a pair of molecules evolve in isolation as a two-body problem.
+> - That is a closed, solvable problem.
 
 > [!pitfall] When $nd^3\ll1$ fails
 > For **long-range** forces (Coulomb in a plasma, gravity) a molecule interacts with many others at once, $nd^3$ is not small, and the collision term is replaced by a *mean-field* force (the **Vlasov equation**, which has no collision integral) plus small corrections (Landau, Balescu–Lenard collision integrals). For a **dense** gas or liquid three-body collisions matter (Enskog theory, virial corrections: SM14, planned).
@@ -121,7 +132,9 @@ Drop the right side of the $s=2$ equation and look at times $\gg\tau_c$ (but pos
 $$\frac{\mathbf p_2-\mathbf p_1}m\cdot\frac{\partial f_2}{\partial\mathbf q}=\frac{\partial V(\mathbf q_1-\mathbf q_2)}{\partial\mathbf q_1}\cdot\Big(\frac\partial{\partial\mathbf p_1}-\frac\partial{\partial\mathbf p_2}\Big)f_2 ,$$
 so $f_2$ is **constant along the trajectories of the isolated two-body collision** ([[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=79|K eqs. (3.33)–(3.34), pp. 67–68]]). Substituting into the right side of (BBGKY-1) and using that the added $\partial_{\mathbf p_2}$ term is a total derivative:
 $$\Big(\frac{\mathrm df_1}{\mathrm dt}\Big)_{\rm coll}=\int\mathrm d^3p_2\,\mathrm d^3q\ \frac{\mathbf p_2-\mathbf p_1}m\cdot\frac{\partial f_2(\mathbf p_1,\mathbf q_1;\mathbf p_2,\mathbf q_1+\mathbf q)}{\partial\mathbf q}.$$
-The integrand is a *derivative of $f_2$ along the direction of relative motion*. Choose coordinates $\mathbf q=(a,\mathbf b)$ with $a$ along $\mathbf v_{\rm rel}=\mathbf v_2-\mathbf v_1$ ($a<0$ before the collision, $a>0$ after) and $\mathbf b$ the two-dimensional **impact parameter**. Then $\int\mathrm d^3q\,\mathbf v_{\rm rel}\cdot\nabla_{\mathbf q}f_2=\int\mathrm d^2b\,|\mathbf v_{\rm rel}|\big[f_2^{\rm after}-f_2^{\rm before}\big]$, and $\mathrm d^2b=\frac{\mathrm d\sigma}{\mathrm d\Omega}\mathrm d\Omega$ defines the differential **scattering cross section** ([[Scattering Cross Section]]; Reif §12.2, pp. 468–470, gives $\sigma=\pi d^2$ for identical hard spheres of diameter $d$).
+- The integrand is a *derivative of $f_2$ along the direction of relative motion*.
+- Choose coordinates $\mathbf q=(a,\mathbf b)$ with $a$ along $\mathbf v_{\rm rel}=\mathbf v_2-\mathbf v_1$ ($a<0$ before the collision, $a>0$ after) and $\mathbf b$ the two-dimensional **impact parameter**.
+- Then $\int\mathrm d^3q\,\mathbf v_{\rm rel}\cdot\nabla_{\mathbf q}f_2=\int\mathrm d^2b\,|\mathbf v_{\rm rel}|\big[f_2^{\rm after}-f_2^{\rm before}\big]$, and $\mathrm d^2b=\frac{\mathrm d\sigma}{\mathrm d\Omega}\mathrm d\Omega$ defines the differential **scattering cross section** ([[Scattering Cross Section]]; Reif §12.2, pp. 468–470, gives $\sigma=\pi d^2$ for identical hard spheres of diameter $d$).
 
 ### 4.2 Molecular chaos
 Two inputs remain: $f_2$ before and after the collision.
@@ -133,13 +146,19 @@ Two inputs remain: $f_2$ before and after the collision.
 > ([[Boltzmann Equation]]; [[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=83|K eq. (3.41), p.71]]; Huang §3.3, p. 60.) *Left:* free streaming in the external potential. *Right:* the **collision integral** $C[f_1]$: the **loss** of molecules with momentum $\mathbf p_1$ in collisions with $\mathbf p_2$ (rate $=$ flux $|\mathbf v_1-\mathbf v_2|\times$ cross section $\times$ pair density $f_1f_1$), **plus the gain** from *inverse* collisions $(\mathbf p_1',\mathbf p_2')\to(\mathbf p_1,\mathbf p_2)$ with the same cross section (time-reversal invariance of the two-body problem).
 
 > [!intuition] Counting collisions like a physicist
-> In a time $\mathrm dt$ a molecule moving at relative speed $|\mathbf v_{\rm rel}|$ sweeps out a cylinder of cross-section $\mathrm d\sigma$ and length $|\mathbf v_{\rm rel}|\mathrm dt$; the expected number of $\mathbf p_2$-molecules inside is $f_1(\mathbf p_2)\,\mathrm d^3p_2\cdot|\mathbf v_{\rm rel}|\mathrm dt\,\mathrm d\sigma$. Multiply by the number $f_1(\mathbf p_1)\mathrm d^3p_1$ of $\mathbf p_1$ molecules: that is the loss. *Writing "the number of pairs is the product of the numbers" is exactly the molecular-chaos assumption.* The gain term is the same count for the reversed process.
+> - In a time $\mathrm dt$ a molecule moving at relative speed $|\mathbf v_{\rm rel}|$ sweeps out a cylinder of cross-section $\mathrm d\sigma$ and length $|\mathbf v_{\rm rel}|\mathrm dt$; the expected number of $\mathbf p_2$-molecules inside is $f_1(\mathbf p_2)\,\mathrm d^3p_2\cdot|\mathbf v_{\rm rel}|\mathrm dt\,\mathrm d\sigma$.
+> - Multiply by the number $f_1(\mathbf p_1)\mathrm d^3p_1$ of $\mathbf p_1$ molecules: that is the loss.
+> - *Writing "the number of pairs is the product of the numbers" is exactly the molecular-chaos assumption.* The gain term is the same count for the reversed process.
 
 > [!example] Numbers behind the assumptions (recomputed)
-> Air at 300 K and 1 atm: $nd^3=1.2\times10^{-3}$ (dilute ✓), $\tau_c/\tau_\times=5.5\times10^{-3}$ ✓, thermal wavelength $0.019$ nm $\ll d=0.37$ nm (classical scattering of wavepackets, fine). Helium (d = 2.2 Å): $\lambda=190$ nm, $\tau_\times=1.5\times10^{-10}$ s, $nd^3=2.6\times10^{-4}$. Conditions of validity: **(i)** dilute, binary collisions: $nd^3\ll1$; **(ii)** fields varying slowly on $d$ and $\tau_c$; **(iii)** molecular chaos for incoming pairs; **(iv)** the scattering is treated by two-body mechanics (quantum cross sections are used for light gases at low $T$; statistics stays classical until $n\lambda^3\sim1$: [[Thermal Wavelength]]).
+> - Air at 300 K and 1 atm: $nd^3=1.2\times10^{-3}$ (dilute ✓), $\tau_c/\tau_\times=5.5\times10^{-3}$ ✓, thermal wavelength $0.019$ nm $\ll d=0.37$ nm (classical scattering of wavepackets, fine).
+> - Helium (d = 2.2 Å): $\lambda=190$ nm, $\tau_\times=1.5\times10^{-10}$ s, $nd^3=2.6\times10^{-4}$.
+> - Conditions of validity: **(i)** dilute, binary collisions: $nd^3\ll1$; **(ii)** fields varying slowly on $d$ and $\tau_c$; **(iii)** molecular chaos for incoming pairs; **(iv)** the scattering is treated by two-body mechanics (quantum cross sections are used for light gases at low $T$; statistics stays classical until $n\lambda^3\sim1$: [[Thermal Wavelength]]).
 
 > [!pitfall] Where the arrow of time enters
-> The BBGKY hierarchy is time-reversal invariant. The *only* place where time asymmetry enters is the choice "uncorrelated **before** the collision". If instead you had assumed "uncorrelated **after**", you would obtain the same equation with the sign of the collision integral reversed, and $H$ would *increase*. The assumption is true for the *forward* evolution of an ordinary initial state (molecules that have not yet met) and false for its time-reverse (molecules that are about to undo their past collisions). §7 returns to this.
+> - The BBGKY hierarchy is time-reversal invariant. The *only* place where time asymmetry enters is the choice "uncorrelated **before** the collision".
+> - If instead you had assumed "uncorrelated **after**", you would obtain the same equation with the sign of the collision integral reversed, and $H$ would *increase*.
+> - The assumption is true for the *forward* evolution of an ordinary initial state (molecules that have not yet met) and false for its time-reverse (molecules that are about to undo their past collisions). §7 returns to this.
 
 ## 5. Collision invariants and the conservation laws
 
@@ -176,32 +195,49 @@ $$\chi=1\ \ (\text{particle number}),\qquad\chi=\mathbf p\ \ (\text{3 momentum c
 > (recomputed for He at 298.15 K and 1 bar: $15.173\,Nk_B$ $=126.15$ J mol$^{-1}$K$^{-1}$ ✓). So the **Maxwell distribution is the entropy maximum at fixed $n,\mathbf u,T$**: for any $f$ with the same three moments, $H[f]-H[f_{\rm MB}]=\int f\ln(f/f_{\rm MB})\ge0$ because $\int f\ln f_{\rm MB}$ depends only on the conserved moments (Problem 5; [[Relative Entropy]]). The entropy produced is the relative entropy to equilibrium.
 
 > [!intuition] How $S_B$ differs from the Gibbs entropy of SM02
-> The Gibbs entropy of the full $N$-body density is *constant* under Liouville flow (SM02 §2.1). $S_B$ is built from $f_1$ alone and **grows**. Their difference, $S_B-S_G\ge0$, is the information stored in **correlations between molecules** (the entropy of a joint distribution never exceeds the sum of the entropies of its marginals, [[Shannon Entropy]]). Each collision creates correlations between the two molecules that have just met; the Boltzmann equation, by *assuming* incoming pairs are uncorrelated, throws the correlations away at the next collision. That one-way discarding is the arrow of time. For a dilute gas the correlations are never recovered in practice: reversing them needs the exact reversal of $10^{23}$ momenta.
+> - The Gibbs entropy of the full $N$-body density is *constant* under Liouville flow (SM02 §2.1). $S_B$ is built from $f_1$ alone and **grows**.
+> - Their difference, $S_B-S_G\ge0$, is the information stored in **correlations between molecules** (the entropy of a joint distribution never exceeds the sum of the entropies of its marginals, [[Shannon Entropy]]).
+> - Each collision creates correlations between the two molecules that have just met; the Boltzmann equation, by *assuming* incoming pairs are uncorrelated, throws the correlations away at the next collision.
+> - That one-way discarding is the arrow of time. For a dilute gas the correlations are never recovered in practice: reversing them needs the exact reversal of $10^{23}$ momenta.
 
 ## 7. Irreversibility: Loschmidt, Zermelo, and two models you can run
 
 **Loschmidt's objection (1876).** Reverse every velocity at time $t_0$; the equations of motion retrace the history, so the reversed motion has $H$ *increasing*. **Zermelo's objection (1896).** A bounded system returns arbitrarily close to its initial state (Poincaré): so $H$ must eventually go back up ([[Loschmidt and Zermelo Paradoxes]]; [[SM02 Phase Space Liouville and the Microcanonical Ensemble]] §2.1; Huang §4.5, p. 90).
 
 > [!key] The resolution (Boltzmann)
-> The H-theorem is a statement about **typical** (overwhelmingly probable) initial conditions: starting from an uncorrelated state, $H$ decreases for all but a set of initial conditions of exponentially small measure. The reversed state of Loschmidt is *exactly* such an atypical state (it has built-in correlations that conspire to undo collisions). The recurrence of Zermelo takes a time of order $e^{N\cdot\text{const}}$ molecular times ([[SM01 Probability Large Numbers and Information]] §1, §6): $\sim10^{600}\tau$ for 100 molecules, meaningless for $10^{23}$. Fluctuations of $H$ above its minimum have probability $e^{-\Delta S/k_B}$ ([[Large Deviation Principle]]): visible for a few molecules, never for a mole.
+> - The H-theorem is a statement about **typical** (overwhelmingly probable) initial conditions: starting from an uncorrelated state, $H$ decreases for all but a set of initial conditions of exponentially small measure.
+> - The reversed state of Loschmidt is *exactly* such an atypical state (it has built-in correlations that conspire to undo collisions).
+> - The recurrence of Zermelo takes a time of order $e^{N\cdot\text{const}}$ molecular times ([[SM01 Probability Large Numbers and Information]] §1, §6): $\sim10^{600}\tau$ for 100 molecules, meaningless for $10^{23}$.
+> - Fluctuations of $H$ above its minimum have probability $e^{-\Delta S/k_B}$ ([[Large Deviation Principle]]): visible for a few molecules, never for a mole.
 
 ### 7.1 The Kac ring: exactly reversible, exactly periodic, and still irreversible
 > [!example] The model (Kac 1956; recomputed)
-> $N$ sites on a ring, each holding a ball coloured white or black. Between $k$ of the $N$ edges there is a marker. In one time step every ball moves to the next site clockwise; **a ball crossing a marked edge changes colour**. The dynamics is deterministic, reversible, and **periodic**: after $N$ steps every ball has crossed every edge exactly once, so it has changed colour $k$ times; hence if **$k$ is even** the whole configuration returns at $t=N$ (if $k$ is odd, at $t=2N$). Simulation: $N=400$, $k=80$: $m_t=0$-ish noise for $15\le t\le300$ (rms $0.088$; the theory value $\sqrt{2.1/N}=0.072$ derived below holds for $t\ll N$; once $t>N/2$ the paths of distant balls also overlap round the ring, which adds correlation and raises the noise) and exactly $m_{400}=m_{800}=1$; $N=101$, $k=21$ (odd): $m_{101}=-1$, $m_{202}=+1$ (Fig. SM4.1B).
+> - $N$ sites on a ring, each holding a ball coloured white or black. Between $k$ of the $N$ edges there is a marker.
+> - In one time step every ball moves to the next site clockwise; **a ball crossing a marked edge changes colour**.
+> - The dynamics is deterministic, reversible, and **periodic**: after $N$ steps every ball has crossed every edge exactly once, so it has changed colour $k$ times; hence if **$k$ is even** the whole configuration returns at $t=N$ (if $k$ is odd, at $t=2N$).
+> - Simulation: $N=400$, $k=80$: $m_t=0$-ish noise for $15\le t\le300$ (rms $0.088$; the theory value $\sqrt{2.1/N}=0.072$ derived below holds for $t\ll N$; once $t>N/2$ the paths of distant balls also overlap round the ring, which adds correlation and raises the noise) and exactly $m_{400}=m_{800}=1$; $N=101$, $k=21$ (odd): $m_{101}=-1$, $m_{202}=+1$ (Fig. SM4.1B).
 >
 > **Stosszahlansatz:** assume that the colour of the ball arriving at a marker is uncorrelated with whether the marker is there. Then the imbalance $m_t=(N_{\rm white}-N_{\rm black})/N$ changes by the factor $(1-2\mu)$, $\mu=k/N$, at each step: $m_t=(1-2\mu)^t$ (the Boltzmann equation of the ring), and $H=\frac{1+m}2\ln\frac{1+m}2+\frac{1-m}2\ln\frac{1-m}2$ decreases from 0 to $-\ln2$.
 >
-> **This is exact on average:** place the markers independently with probability $\mu$ per edge. A ball that has crossed $t\le N$ *distinct* edges has flipped $(-1)^{\#\text{marked}}$, whose expectation is $(1-2\mu)^t$; summing over balls, $\langle m_t\rangle=(1-2\mu)^t$ **exactly**, for $t\le N$. *The noise.* Two balls a distance $j<t$ apart share $t-j$ edges; on a shared edge the two sign factors multiply to $(\pm1)^2=1$, so the pair correlation is $r^{2j}-r^{2t}$ with $r=1-2\mu$. Summing over pairs, $\mathrm{Var}\,m_t\simeq\frac1N\big[1+2\sum_{j\ge1}r^{2j}\big]=\frac1N\,\frac{1+r^2}{1-r^2}$ for $1\ll t\ll N$: $2.1/N$ for $\mu=0.2$ and $4.6/N$ for $\mu=0.1$. At $N=10^4$, $k=1000$ ($\mu=0.1$, noise $\sqrt{4.6\times10^{-4}}=0.02$) the measured $m_5=0.328$, $m_{10}=0.092$ match $0.8^5=0.328$, $0.8^{10}=0.107$ within that noise (Fig. SM4.1A).
+> - **This is exact on average:** place the markers independently with probability $\mu$ per edge.
+> - A ball that has crossed $t\le N$ *distinct* edges has flipped $(-1)^{\#\text{marked}}$, whose expectation is $(1-2\mu)^t$; summing over balls, $\langle m_t\rangle=(1-2\mu)^t$ **exactly**, for $t\le N$.
+> - *The noise.* Two balls a distance $j<t$ apart share $t-j$ edges; on a shared edge the two sign factors multiply to $(\pm1)^2=1$, so the pair correlation is $r^{2j}-r^{2t}$ with $r=1-2\mu$.
+> - Summing over pairs, $\mathrm{Var}\,m_t\simeq\frac1N\big[1+2\sum_{j\ge1}r^{2j}\big]=\frac1N\,\frac{1+r^2}{1-r^2}$ for $1\ll t\ll N$: $2.1/N$ for $\mu=0.2$ and $4.6/N$ for $\mu=0.1$.
+> - At $N=10^4$, $k=1000$ ($\mu=0.1$, noise $\sqrt{4.6\times10^{-4}}=0.02$) the measured $m_5=0.328$, $m_{10}=0.092$ match $0.8^5=0.328$, $0.8^{10}=0.107$ within that noise (Fig. SM4.1A).
 >
 > **Both paradoxes in 30 lines of code:** Loschmidt: run the dynamics backwards and the imbalance *grows* from noise back to 1 (the ring is invertible). Zermelo: the return time is $N$: for $N=10^4$ it is $10^4$ steps against a relaxation time $\ln(100)/(-\ln0.8)=20.6$ steps, a factor $500$; for $N\sim10^{23}$ the ratio is astronomical.
 
 ### 7.2 A caricature with a real H-theorem: the Kac collision model
 > [!example] Velocities that relax (recomputed; Fig. SM4.1C–D)
-> $N=10^5$ particles with scalar velocities. At each collision, a random pair $(v_1,v_2)$ is rotated by a random angle $\theta\in[0,2\pi)$: $v_1'=v_1\cos\theta+v_2\sin\theta$, $v_2'=-v_1\sin\theta+v_2\cos\theta$, which conserves $v_1^2+v_2^2$ (energy) and is reversible. Time is measured so that each particle suffers one collision per unit time. The mean-field limit obeys a Boltzmann-type equation with an H-theorem (McKean 1966; quoted, not derived here).
+> - $N=10^5$ particles with scalar velocities.
+> - At each collision, a random pair $(v_1,v_2)$ is rotated by a random angle $\theta\in[0,2\pi)$: $v_1'=v_1\cos\theta+v_2\sin\theta$, $v_2'=-v_1\sin\theta+v_2\cos\theta$, which conserves $v_1^2+v_2^2$ (energy) and is reversible.
+> - Time is measured so that each particle suffers one collision per unit time. The mean-field limit obeys a Boltzmann-type equation with an H-theorem (McKean 1966; quoted, not derived here).
 >
 > **Prediction of the relaxation rate.** For a pair drawn independently from $f$, $\langle v_1'^4+v_2'^4\rangle=\tfrac34(a^4+b^4)+\tfrac32a^2b^2$ because $\langle\cos^4\theta\rangle=\tfrac38$ and $\langle\cos^2\theta\sin^2\theta\rangle=\tfrac18$ and odd terms average to zero; so a collision changes $\sum v^4$ by $-\tfrac12\big(m_4-3\sigma^4\big)$ on average, and
 > $$\frac{\mathrm dm_4}{\mathrm dt}=-\tfrac14\big(m_4-3\sigma^4\big)\ \Rightarrow\ \text{excess kurtosis}\ =\ \kappa_0\,e^{-t/4}.$$
-> **Simulation** starting from the uniform law on $[-\sqrt3,\sqrt3]$ (variance 1, $\kappa_0=-1.2$): excess kurtosis $-0.920,\ -0.705,\ -0.421,\ -0.149,\ -0.049,\ -0.0045$ at $t=1,2,4,8,12,20$ against the prediction $-0.935,-0.728,-0.442,-0.162,-0.060,-0.008$: agreement to $0.01$–$0.02$. The simulation runs consistently slightly *ahead* of the prediction; I have not traced the cause (the sampling noise of a kurtosis estimate from $N=10^5$ values, $\sqrt{24/N}=0.015$, is of the same size, but noise would not be one-signed). **$H$ falls monotonically** from $-1.26$ to $-1.4195$, reaching the Gaussian value $-\tfrac12\ln2\pi e=-1.4189$ (the histogram estimator has a bias of $\sim0.02$) with no step upward larger than the noise.
+> - **Simulation** starting from the uniform law on $[-\sqrt3,\sqrt3]$ (variance 1, $\kappa_0=-1.2$): excess kurtosis $-0.920,\ -0.705,\ -0.421,\ -0.149,\ -0.049,\ -0.0045$ at $t=1,2,4,8,12,20$ against the prediction $-0.935,-0.728,-0.442,-0.162,-0.060,-0.008$: agreement to $0.01$–$0.02$.
+> - The simulation runs consistently slightly *ahead* of the prediction; I have not traced the cause (the sampling noise of a kurtosis estimate from $N=10^5$ values, $\sqrt{24/N}=0.015$, is of the same size, but noise would not be one-signed).
+> - **$H$ falls monotonically** from $-1.26$ to $-1.4195$, reaching the Gaussian value $-\tfrac12\ln2\pi e=-1.4189$ (the histogram estimator has a bias of $\sim0.02$) with no step upward larger than the noise.
 
 > [!connection] Boltzmann's H and SM01's rate function
 > The relative entropy of SM01 §7.3 is the *Lyapunov function* of these dynamics: $H[f]-H_{\rm eq}=\int f\ln(f/f_{\rm eq})=D(f\|f_{\rm eq})$ decays to zero. Compare [[SM03 The Canonical Ensemble]] §2.2, where $F[q]-F=k_BT\,D(q\|p)$: the same quantity governs *equilibrium* (minimisation) and *relaxation* (monotone decrease). "Maximum entropy" and "second law" are one statement read in two time directions.
@@ -231,7 +267,8 @@ $$P^{(0)}_{\alpha\beta}=nk_BT\,\delta_{\alpha\beta},\qquad\mathbf h^{(0)}=0\ \ \
 - **Two shear (transverse) modes**, $\mathbf u\perp\mathbf k$: $\omega=0$ (undamped).
 - **One entropy (heat) mode**: $\delta P=0$, $\omega=0$ (undamped).
 
-Five modes for five conserved densities ($n$, three momenta, energy) ([[Hydrodynamic Modes]]). *At zeroth order none of the non-sound modes relaxes*: a shear flow or a temperature bump lives forever. That is wrong, and fixing it is the next order.
+- Five modes for five conserved densities ($n$, three momenta, energy) ([[Hydrodynamic Modes]]). *At zeroth order none of the non-sound modes relaxes*: a shear flow or a temperature bump lives forever.
+- That is wrong, and fixing it is the next order.
 
 ## 10. First-order hydrodynamics: viscosity and heat conduction
 
@@ -264,7 +301,9 @@ Use the Gaussian moments of $f_0$ (Wick's theorem, [[Wick's Theorem]]): $\langle
 > **Fourier's law** ([[Fick's and Fourier's Laws]]). In the single-time approximation $\tau=\tau_K$ and $\kappa=\tfrac52\frac{k_B}m\eta$: **Prandtl number** $\mathrm{Pr}=c_p\eta/\kappa=\tfrac52\frac{k_B}m\eta/\kappa=1$ ([[Prandtl Number]]).
 
 > [!key] Maxwell's paradox
-> $\eta=nk_BT\tau$ with $\tau\sim\tau_\times=1/(\sqrt2n\sigma\bar v)\propto1/n$: **the viscosity of a gas is independent of its density** (and, for hard spheres, $\propto\sqrt T$, $\propto\sqrt m$, $\propto1/d^2$). More carriers means more momentum transported, but also shorter free paths. Maxwell found this so surprising that he tested it by damping a pendulum in air at different pressures; it held (Huang §5.6, p. 110). It fails when $\lambda$ becomes comparable to the container ($\mathrm{Kn}\gtrsim0.1$, §11).
+> - $\eta=nk_BT\tau$ with $\tau\sim\tau_\times=1/(\sqrt2n\sigma\bar v)\propto1/n$: **the viscosity of a gas is independent of its density** (and, for hard spheres, $\propto\sqrt T$, $\propto\sqrt m$, $\propto1/d^2$).
+> - More carriers means more momentum transported, but also shorter free paths. Maxwell found this so surprising that he tested it by damping a pendulum in air at different pressures; it held (Huang §5.6, p. 110).
+> - It fails when $\lambda$ becomes comparable to the container ($\mathrm{Kn}\gtrsim0.1$, §11).
 
 ### 10.3 What the exact first approximation says
 The single-time approximation cannot capture both mechanisms with one $\tau$: the linearised collision operator $\mathcal C_L$ has *different* eigenvalues on the shear mode ($\ell=2$, $\tau$) and the heat-flux mode ($\ell=1$). The **Chapman–Enskog** solution (first approximation, hard spheres; stated, from Chapman and Cowling) gives
@@ -282,10 +321,15 @@ $$\boxed{\ \eta=\frac5{16}\,\frac{\sqrt{mk_BT/\pi}}{d^2},\qquad\kappa=\frac{15}4
 > | Kr | 4.07 | 0.00953 | 0.00949 | 1.004 | 0.669 |
 > | Xe | 4.78 | 0.00551 | 0.00569 | 0.968 | 0.646 |
 >
-> The ratio $\kappa/\eta=\tfrac{15}4k_B/m$ involves no adjustable parameter and no molecular size: agreement is **0.3–3 %**, and the single-time value $\tfrac52\frac{k_B}m\eta$ would be low by a third (the orange bars). *Diatomic gases* need the **modified Eucken** formula $\kappa=\eta(c_v+\tfrac94\frac{R}{M})$: N$_2$: $0.0252$ against $0.0260$ W m$^{-1}$K$^{-1}$ (3 % low); air has $\mathrm{Pr}=0.71$, close to the monatomic $2/3$. *Air diffusion and momentum:* $\nu=\eta/\rho=1.57\times10^{-5}$ m$^2$ s$^{-1}$, thermal diffusivity $\kappa/\rho c_p=2.2\times10^{-5}$ m$^2$ s$^{-1}$, self-diffusion $D\approx\tfrac65\nu=1.9\times10^{-5}$ m$^2$ s$^{-1}$: all three are $\sim\bar v\lambda/3$, the *same number* because momentum, heat and particles are all carried by the same free flights ([[Diffusion Equation]], [[THX1 Diffusion Random Walks and the Heat Equation]]).
+> - The ratio $\kappa/\eta=\tfrac{15}4k_B/m$ involves no adjustable parameter and no molecular size: agreement is **0.3–3 %**, and the single-time value $\tfrac52\frac{k_B}m\eta$ would be low by a third (the orange bars).
+> - *Diatomic gases* need the **modified Eucken** formula $\kappa=\eta(c_v+\tfrac94\frac{R}{M})$: N$_2$: $0.0252$ against $0.0260$ W m$^{-1}$K$^{-1}$ (3 % low); air has $\mathrm{Pr}=0.71$, close to the monatomic $2/3$.
+> - *Air diffusion and momentum:* $\nu=\eta/\rho=1.57\times10^{-5}$ m$^2$ s$^{-1}$, thermal diffusivity $\kappa/\rho c_p=2.2\times10^{-5}$ m$^2$ s$^{-1}$, self-diffusion $D\approx\tfrac65\nu=1.9\times10^{-5}$ m$^2$ s$^{-1}$: all three are $\sim\bar v\lambda/3$, the *same number* because momentum, heat and particles are all carried by the same free flights ([[Diffusion Equation]], [[THX1 Diffusion Random Walks and the Heat Equation]]).
 
 > [!verify] What is checked and what is quoted
-> The *structure* ($\eta=nk_BT\tau$, $\kappa=\frac52nk_B^2T\tau_K/m$, $\mathrm{Pr}=1$ in the single-time model) is derived above. The *coefficients* $\frac5{16}$, $\frac{15}4$, $\frac65$ of the exact first approximation are quoted from the standard theory (I could not read Chapman–Enskog in the folder; Huang's §5 is a single-time treatment). The test above checks the **ratio** $\kappa/\eta$ and $\mathrm{Pr}=\tfrac23$ against data to 1–3 %; it does not check the $\tfrac5{16}$ (the viscosity-derived diameters 2.2–4.8 Å are reasonable but are *outputs*). Measured $\eta$, $\kappa$ are from memory of standard tables.
+> - The *structure* ($\eta=nk_BT\tau$, $\kappa=\frac52nk_B^2T\tau_K/m$, $\mathrm{Pr}=1$ in the single-time model) is derived above.
+> - The *coefficients* $\frac5{16}$, $\frac{15}4$, $\frac65$ of the exact first approximation are quoted from the standard theory (I could not read Chapman–Enskog in the folder; Huang's §5 is a single-time treatment).
+> - The test above checks the **ratio** $\kappa/\eta$ and $\mathrm{Pr}=\tfrac23$ against data to 1–3 %; it does not check the $\tfrac5{16}$ (the viscosity-derived diameters 2.2–4.8 Å are reasonable but are *outputs*).
+> - Measured $\eta$, $\kappa$ are from memory of standard tables.
 
 ## 11. Navier–Stokes, Knudsen and the limits of the continuum
 
@@ -299,10 +343,17 @@ $$\text{shear: }\ \omega=-i\,\nu k^2,\ \ \nu=\frac\eta{mn};\qquad\text{heat: }\ 
 The shear and heat modes **diffuse**: the damping rate grows as $k^2$, the signature of diffusive transport. Every perturbation of the five conserved densities dies out ($\Gamma>0$), which is the approach to *global* equilibrium promised by the H-theorem.
 
 > [!example] Numbers for air (recomputed)
-> A shear (momentum) perturbation of wavelength 1 cm ($k=628$ m$^{-1}$) decays at $\nu k^2=6.2$ s$^{-1}$ ($\tau=0.16$ s); a temperature bump of the same size at $D_Tk^2=8.8$ s$^{-1}$ ($0.11$ s). The classical (viscous plus heat-conduction) absorption of 1 kHz sound is $\Gamma\omega^2/c^3=1.5\times10^{-5}$ Np m$^{-1}=1.3\times10^{-4}$ dB m$^{-1}$, about 40 times *below* the measured $\approx5\times10^{-3}$ dB m$^{-1}$ (recalled): the excess is **molecular relaxation of rotation and vibration**, which this monatomic theory excludes. Flow past a 1 m body at 10 m s$^{-1}$: $\mathrm{Re}=U L/\nu=6.4\times10^5$, $\mathrm{Ma}=0.029$, $\mathrm{Kn}=6.7\times10^{-8}$.
+> - A shear (momentum) perturbation of wavelength 1 cm ($k=628$ m$^{-1}$) decays at $\nu k^2=6.2$ s$^{-1}$ ($\tau=0.16$ s); a temperature bump of the same size at $D_Tk^2=8.8$ s$^{-1}$ ($0.11$ s).
+> - The classical (viscous plus heat-conduction) absorption of 1 kHz sound is $\Gamma\omega^2/c^3=1.5\times10^{-5}$ Np m$^{-1}=1.3\times10^{-4}$ dB m$^{-1}$, about 40 times *below* the measured $\approx5\times10^{-3}$ dB m$^{-1}$ (recalled): the excess is **molecular relaxation of rotation and vibration**, which this monatomic theory excludes.
+> - Flow past a 1 m body at 10 m s$^{-1}$: $\mathrm{Re}=U L/\nu=6.4\times10^5$, $\mathrm{Ma}=0.029$, $\mathrm{Kn}=6.7\times10^{-8}$.
 
 ### 11.1 When the continuum fails: the Knudsen number
-The expansion is in $\tau_\times/\tau_U\sim\lambda/L$. The **Knudsen number** $\mathrm{Kn}=\lambda/L$ ([[Knudsen Number]]) sorts the regimes (Schaaf–Chambré classification, quoted): $\mathrm{Kn}\lesssim10^{-2}$ continuum (Navier–Stokes); $10^{-2}$–$10^{-1}$ slip flow (wall boundary conditions modified: *velocity slip* and *temperature jump* of order $\lambda$); $10^{-1}$–$10$ transition (use the Boltzmann equation, or its DSMC simulation); $>10$ free molecular flow (collisionless). For air at 1 atm ($\lambda=67$ nm): a 1 µm channel has $\mathrm{Kn}=0.067$ (slip), a 1 cm tube $6.7\times10^{-6}$. $\lambda=1$ cm requires $P=0.68$ Pa; at that pressure the **conductivity of a vacuum flask** (gap $\sim1$ cm) begins to fall linearly with $P$, which is the point of the vacuum. At 100 km altitude $\lambda\approx0.14$ m (recalled $n\approx1.2\times10^{19}$ m$^{-3}$), so a 1 m satellite flies in the transition regime ($\mathrm{Kn}\approx0.14$). The von Kármán relation $\mathrm{Kn}\sim\mathrm{Ma}/\mathrm{Re}$ ties the three dimensionless numbers together (order-of-magnitude, from $\nu\sim\lambda\bar v$).
+- The expansion is in $\tau_\times/\tau_U\sim\lambda/L$.
+- The **Knudsen number** $\mathrm{Kn}=\lambda/L$ ([[Knudsen Number]]) sorts the regimes (Schaaf–Chambré classification, quoted): $\mathrm{Kn}\lesssim10^{-2}$ continuum (Navier–Stokes); $10^{-2}$–$10^{-1}$ slip flow (wall boundary conditions modified: *velocity slip* and *temperature jump* of order $\lambda$); $10^{-1}$–$10$ transition (use the Boltzmann equation, or its DSMC simulation); $>10$ free molecular flow (collisionless).
+- For air at 1 atm ($\lambda=67$ nm): a 1 µm channel has $\mathrm{Kn}=0.067$ (slip), a 1 cm tube $6.7\times10^{-6}$.
+- $\lambda=1$ cm requires $P=0.68$ Pa; at that pressure the **conductivity of a vacuum flask** (gap $\sim1$ cm) begins to fall linearly with $P$, which is the point of the vacuum.
+- At 100 km altitude $\lambda\approx0.14$ m (recalled $n\approx1.2\times10^{19}$ m$^{-3}$), so a 1 m satellite flies in the transition regime ($\mathrm{Kn}\approx0.14$).
+- The von Kármán relation $\mathrm{Kn}\sim\mathrm{Ma}/\mathrm{Re}$ ties the three dimensionless numbers together (order-of-magnitude, from $\nu\sim\lambda\bar v$).
 
 > [!connection] Climate and the upper atmosphere
 > The barometric and Maxwell factors of SM03 set the exosphere's density and the *Jeans escape* of H and He from the tail of the Maxwell distribution ([[TH06 From Kinetic Theory to Statistical Mechanics]] §2); the growth of $\lambda$ with height ($191$ nm at 10 km, $0.14$ m at 100 km) is why the *turbopause* near 100 km separates a well-mixed turbulent atmosphere below from diffusive separation by mass above (SM03 §4.2, [[CL06 Hydrostatic Balance and Vertical Structure]]).

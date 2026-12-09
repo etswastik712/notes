@@ -18,7 +18,10 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/suha
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!note] Neena 2025 cross-reference (2026-11-13)
-> The 2025 course (Neena) covered this ground too: Neena 2025 **L11** (advection and convection in the atmosphere) (`earth-and-climate/climate/lecture-notes-slides/ec2113_neena`, PDFs listed in [[Climate - Course Map]]). This chapter is built from **this year's** Argha/Suhas material, which stays primary here. In the earlier new-source comparison (PROGRESS, 2026-11-07) those lectures were judged to **repeat** this chapter's content; **no Neena-specific content has been added to this chapter** beyond this pointer, and it has **not been re-read line by line** for differences (L11). Where a Neena lecture was found to add material, it is added and labelled in the chapter that needed it (for example CL10 §7).
+> - The 2025 course (Neena) covered this ground too: Neena 2025 **L11** (advection and convection in the atmosphere) (`earth-and-climate/climate/lecture-notes-slides/ec2113_neena`, PDFs listed in [[Climate - Course Map]]).
+> - This chapter is built from **this year's** Argha/Suhas material, which stays primary here.
+> - In the earlier new-source comparison (PROGRESS, 2026-11-07) those lectures were judged to **repeat** this chapter's content; **no Neena-specific content has been added to this chapter** beyond this pointer, and it has **not been re-read line by line** for differences (L11).
+> - Where a Neena lecture was found to add material, it is added and labelled in the chapter that needed it (for example CL10 §7).
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
 > 🟢 **In syllabus (taught)**
@@ -58,10 +61,17 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/suha
 ## 1. The problem: radiation alone makes the ground too hot
 <span class="scope-taught">taught</span> *Suhas notes pp.16–21 (multilayer model → discontinuity); M&P §4.7, p.56* · <span class="scope-extra-beyond">extra · beyond</span> *the box derives the numbers*
 
-In [[CL08 Greenhouse Models]] the atmosphere was stacked layer by layer. In the idealisation used here, all sunlight passes straight through and is absorbed **at the ground** (in reality about two-thirds of the absorbed solar energy; [[CL07 Optical Properties of the Atmosphere]]); the ground can only get rid of that energy by emitting infrared, which the air absorbs and re-emits layer after layer on its way to space. Imagine the atmosphere *never moves*: only radiation moves energy. The temperature structure that results is called **radiative equilibrium** (RE). It has a striking feature: the ground is radiatively **much warmer than the air immediately above it**, a *temperature discontinuity at the surface* (M&P Fig. 3.4: "the radiative equilibrium temperature of the ground is considerably warmer than that of the air above"). That profile cools with height far faster than a rising parcel would, so it is **unstable** and convection must occur.
+- In [[CL08 Greenhouse Models]] the atmosphere was stacked layer by layer.
+- In the idealisation used here, all sunlight passes straight through and is absorbed **at the ground** (in reality about two-thirds of the absorbed solar energy; [[CL07 Optical Properties of the Atmosphere]]); the ground can only get rid of that energy by emitting infrared, which the air absorbs and re-emits layer after layer on its way to space.
+- Imagine the atmosphere *never moves*: only radiation moves energy. The temperature structure that results is called **radiative equilibrium** (RE).
+- It has a striking feature: the ground is radiatively **much warmer than the air immediately above it**, a *temperature discontinuity at the surface* (M&P Fig. 3.4: "the radiative equilibrium temperature of the ground is considerably warmer than that of the air above").
+- That profile cools with height far faster than a rising parcel would, so it is **unstable** and convection must occur.
 
 > [!intuition] A hot plate under a blanket
-> Think of a CPU under a heat-sink, or a sunlit tarmac road under still air: the surface is heated *directly* by absorbed sunlight but can lose that heat only through a poor, slow channel (here: the bucket-brigade of absorption and re-emission through the atmosphere). To push 240 W m⁻² through a poor channel the source must sit at a much higher temperature than the stuff next to it. A fluid cannot hold that situation: hot, light air sits *under* cooler, heavier air. It overturns (shimmering air over a road is exactly this). The atmosphere's answer is convection.
+> - Think of a CPU under a heat-sink, or a sunlit tarmac road under still air: the surface is heated *directly* by absorbed sunlight but can lose that heat only through a poor, slow channel (here: the bucket-brigade of absorption and re-emission through the atmosphere).
+> - To push 240 W m⁻² through a poor channel the source must sit at a much higher temperature than the stuff next to it.
+> - A fluid cannot hold that situation: hot, light air sits *under* cooler, heavier air. It overturns (shimmering air over a road is exactly this).
+> - The atmosphere's answer is convection.
 
 > [!extra-beyond]+ 🔵 Extra (beyond): radiative equilibrium of a grey atmosphere, derived
 > **Set-up.** Shortwave all absorbed at the ground, flux $F=\sigma T_e^4=S(1-\alpha)/4=238$ W m⁻² ($T_e=254.6$ K). Longwave: a **grey** absorber with vertical optical depth $\tau$ measured *downward from the top of the atmosphere*, and the two-stream equations with diffusivity factor $D\approx1.66$ (a slanted beam sees optical depth $D\tau$):
@@ -89,7 +99,12 @@ In [[CL08 Greenhouse Models]] the atmosphere was stacked layer by layer. In the 
 > [!definition] Definition
 > Define the **lapse rate** $\Gamma\equiv-\mathrm dT/\mathrm dz$ (positive when temperature falls with height; see [[Lapse Rate]]). A rising unsaturated parcel cools by expansion at the **dry adiabatic lapse rate**
 
-$$\Gamma_d=\frac{g}{c_p}=\frac{9.81}{1004}\approx9.8\ \mathrm{K\,km^{-1}}$$
+$$
+\begin{aligned}
+\Gamma_d&=\frac{g}{c_p}\\
+&=\frac{9.81}{1004}\approx9.8\ \mathrm{K\,km^{-1}}
+\end{aligned}
+$$
 (the [[Dry Adiabatic Lapse Rate]]).
 
 | environment lapse rate | verdict | what a parcel pushed up does |
@@ -101,7 +116,10 @@ $$\Gamma_d=\frac{g}{c_p}=\frac{9.81}{1004}\approx9.8\ \mathrm{K\,km^{-1}}$$
 The radiative-equilibrium profile of §1 has $\Gamma\approx23\gg9.8$ at the ground: **unstable** ([[Atmospheric Stability]]).
 
 > [!intuition] A ball on a landscape
-> Static stability is a ball on a surface. Stable = ball in a bowl (push it, it rolls back); neutral = ball on a flat table (stays wherever you leave it); unstable = ball on top of a hill (any push and it accelerates away). The parcel is the ball; the environment's lapse rate is the shape of the landscape. In the language of [[Fixed Points and Linear Stability]] the three cases are a *centre*, a *marginal* case and a *saddle*; §2.4 shows this literally.
+> - Static stability is a ball on a surface.
+> - Stable = ball in a bowl (push it, it rolls back); neutral = ball on a flat table (stays wherever you leave it); unstable = ball on top of a hill (any push and it accelerates away).
+> - The parcel is the ball; the environment's lapse rate is the shape of the landscape.
+> - In the language of [[Fixed Points and Linear Stability]] the three cases are a *centre*, a *marginal* case and a *saddle*; §2.4 shows this literally.
 
 ### 2.2 Where $\Gamma_d=g/c_p$ comes from
 <span class="scope-extra-book">extra · book</span> *W&H §3.4.2, [[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=94|p.77]]*
@@ -109,10 +127,14 @@ The radiative-equilibrium profile of §1 has $\Gamma\approx23\gg9.8$ at the grou
 > [!extra-book]+ 🟡 Extra (book): derivation from the first law
 > Apply the [[First Law of Thermodynamics]] to a unit mass of air: $\mathrm dq=c_p\,\mathrm dT-\alpha\,\mathrm dp$ ($\alpha=1/\rho$). A parcel that exchanges no heat with its surroundings is **adiabatic**, $\mathrm dq=0$ ([[Adiabatic Process and Potential Temperature]]). Its pressure always equals that of the environment, which is in hydrostatic balance, $\mathrm dp=-\rho g\,\mathrm dz$ ([[CL06 Hydrostatic Balance and Vertical Structure]]). Then
 > $$c_p\,\mathrm dT=\alpha\,\mathrm dp=-g\,\mathrm dz\ \Rightarrow\ \Big(\frac{\mathrm dT}{\mathrm dz}\Big)_{\rm parcel}=-\frac{g}{c_p}=-\Gamma_d .\tag{CL9.3}$$
-> Equivalently $\mathrm d(c_pT+gz)=0$: the **dry static energy** $c_pT+gz$ is conserved. With $c_p=1004$ J kg⁻¹ K⁻¹, $\Gamma_d=9.77$ K km⁻¹. The *observed* mean lapse rate of the troposphere is 6–7 K km⁻¹ (W&H p.77); the parcel value is a property of the parcel, the observed one a property of the environment.
+> - Equivalently $\mathrm d(c_pT+gz)=0$: the **dry static energy** $c_pT+gz$ is conserved. With $c_p=1004$ J kg⁻¹ K⁻¹, $\Gamma_d=9.77$ K km⁻¹.
+> - The *observed* mean lapse rate of the troposphere is 6–7 K km⁻¹ (W&H p.77); the parcel value is a property of the parcel, the observed one a property of the environment.
 
 > [!intuition] An energy ledger
-> Lifting 1 kg of air by $\mathrm dz$ costs $g\,\mathrm dz$ of potential energy. A parcel that exchanges no heat must pay from its own internal (thermal) energy, $c_p\,\mathrm dT$. So **rising air spends its warmth to climb**, at the exchange rate $g/c_p\approx10$ K per kilometre. Everyday versions: a bicycle pump gets hot when you compress air (the work you do becomes heat), and the nozzle of a spray can gets cold as the gas expands. Same physics, run backwards for a parcel that rises into thinner air.
+> - Lifting 1 kg of air by $\mathrm dz$ costs $g\,\mathrm dz$ of potential energy. A parcel that exchanges no heat must pay from its own internal (thermal) energy, $c_p\,\mathrm dT$.
+> - So **rising air spends its warmth to climb**, at the exchange rate $g/c_p\approx10$ K per kilometre.
+> - Everyday versions: a bicycle pump gets hot when you compress air (the work you do becomes heat), and the nozzle of a spray can gets cold as the gas expands.
+> - Same physics, run backwards for a parcel that rises into thinner air.
 
 ### 2.3 Potential temperature: a label that rising parcels keep
 <span class="scope-extra-book">extra · book</span> *W&H §3.4.3, p.77–78*
@@ -126,7 +148,9 @@ The radiative-equilibrium profile of §1 has $\Gamma\approx23\gg9.8$ at the grou
 > So the layer is stable ⇔ $\Gamma<\Gamma_d$ ⇔ $\theta$ **increases with height**; a neutral (well-mixed, convective) layer has constant $\theta$.
 
 > [!intuition] $\theta$ is a pressure-corrected temperature
-> Weather maps correct station pressure to sea level so that places at different heights can be compared. $\theta$ is the same trick for temperature: it removes the cooling that comes merely from rising to lower pressure. A parcel moving adiabatically never changes its $\theta$ label; its real temperature changes only because pressure does. Mixing a layer thoroughly sets *one* $\theta$ for all of it, which is what "neutral" means.
+> - Weather maps correct station pressure to sea level so that places at different heights can be compared. $\theta$ is the same trick for temperature: it removes the cooling that comes merely from rising to lower pressure.
+> - A parcel moving adiabatically never changes its $\theta$ label; its real temperature changes only because pressure does.
+> - Mixing a layer thoroughly sets *one* $\theta$ for all of it, which is what "neutral" means.
 
 ### 2.4 The buoyancy frequency
 <span class="scope-extra-book">extra · book</span> *M&P Problem 1 ([[climate-suhas merged.pdf#page=2|p.57]]); W&H §3.6.1, [[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=106|p.89]], Eqs. 3.73–3.75*
@@ -145,13 +169,21 @@ The radiative-equilibrium profile of §1 has $\Gamma\approx23\gg9.8$ at the grou
 *Figure CL9.1. Left: a parcel lifted 0.5 km along its dry adiabat (dashed) arrives colder than the stable environment (blue), equal in the neutral one, warmer in the unstable one (orange). Right: the resulting motion for 100 m initial displacement at $T=280$ K. Script `fig_cl09_stability.py`.*
 
 > [!intuition] A spring made of stratification
-> A stably stratified atmosphere is a spring. Lift a parcel, it is heavier than its surroundings and is pulled back; it overshoots, becomes lighter than its new surroundings, rises again: it **oscillates**. The frequency $N$ is the stiffness of the spring: steeper $\theta$ increase = stiffer spring. In the stratosphere ($\theta$ rises steeply) the oscillation is fast, in a neutral convective layer the spring has zero stiffness. The same $N$ sets the speed of internal gravity waves ([[Waves - Course Map]]).
+> - A stably stratified atmosphere is a spring.
+> - Lift a parcel, it is heavier than its surroundings and is pulled back; it overshoots, becomes lighter than its new surroundings, rises again: it **oscillates**.
+> - The frequency $N$ is the stiffness of the spring: steeper $\theta$ increase = stiffer spring. In the stratosphere ($\theta$ rises steeply) the oscillation is fast, in a neutral convective layer the spring has zero stiffness.
+> - The same $N$ sets the speed of internal gravity waves ([[Waves - Course Map]]).
 
 > [!example] Worked example: how fast does the troposphere "ring"?
-> Take $T=260$ K and the typical tropospheric $\Gamma=6.5$ K km⁻¹. Then $N^2=\dfrac{9.81}{260}\,(9.77-6.5)\times10^{-3}=1.25\times10^{-4}\ \mathrm{s^{-2}}$, $N=0.0111$ s⁻¹ and the period is $2\pi/N=563$ s $\approx9.4$ min. A parcel in the mid-troposphere pushed up a little oscillates with a period of about ten minutes. For the radiative-equilibrium layer of §1 ($\Gamma=23$, $T=322$): $N^2=(9.81/322)(9.77-23)\times10^{-3}=-4.0\times10^{-4}$, an overturning e-folding time $1/\sqrt{4.0\times10^{-4}}=50$ s.
+> - Take $T=260$ K and the typical tropospheric $\Gamma=6.5$ K km⁻¹.
+> - Then $N^2=\dfrac{9.81}{260}\,(9.77-6.5)\times10^{-3}=1.25\times10^{-4}\ \mathrm{s^{-2}}$, $N=0.0111$ s⁻¹ and the period is $2\pi/N=563$ s $\approx9.4$ min.
+> - A parcel in the mid-troposphere pushed up a little oscillates with a period of about ten minutes.
+> - For the radiative-equilibrium layer of §1 ($\Gamma=23$, $T=322$): $N^2=(9.81/322)(9.77-23)\times10^{-3}=-4.0\times10^{-4}$, an overturning e-folding time $1/\sqrt{4.0\times10^{-4}}=50$ s.
 
 > [!pitfall] Which lapse rate? Dry vs saturated
-> Eq. (CL9.6) with $\Gamma_d$ holds for **unsaturated** parcels. Once a parcel condenses (§4.2) replace $\Gamma_d$ by the smaller $\Gamma_s$. A profile with $\Gamma_s<\Gamma<\Gamma_d$ is stable to dry but **unstable to saturated** displacements: *conditional instability* (W&H §3.6.3, [[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=108|p.91]], Fig. 3.16). This is why a moist tropical atmosphere convects even though its lapse rate is well below 9.8 K km⁻¹. Also: stability tells you a parcel *can* rise, not that it *will*; a trigger (heating, lifting, cooling aloft: §6) is still needed.
+> - Eq. (CL9.6) with $\Gamma_d$ holds for **unsaturated** parcels. Once a parcel condenses (§4.2) replace $\Gamma_d$ by the smaller $\Gamma_s$.
+> - A profile with $\Gamma_s<\Gamma<\Gamma_d$ is stable to dry but **unstable to saturated** displacements: *conditional instability* (W&H §3.6.3, [[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=108|p.91]], Fig. 3.16).
+> - This is why a moist tropical atmosphere convects even though its lapse rate is well below 9.8 K km⁻¹. Also: stability tells you a parcel *can* rise, not that it *will*; a trigger (heating, lifting, cooling aloft: §6) is still needed.
 
 ---
 
@@ -169,7 +201,9 @@ The radiative-equilibrium profile of §1 has $\Gamma\approx23\gg9.8$ at the grou
 ## 3. Convective adjustment and radiative–convective equilibrium
 <span class="scope-taught">taught</span> *Suhas notes p.20–21; M&P p.56* · <span class="scope-extra-beyond">extra · beyond</span> *numerical column and the "pinning" argument*
 
-**What convection does.** Unstable parcels rise, carrying heat upward (the ground's warmth is moved by bulk motion, not by radiation). Rising parcels mix with their surroundings; this *warms the environment aloft and cools the ground-level air* until the environment itself approaches **neutrality**, i.e. $\Gamma\to\Gamma_d$ for dry air or constant *moist* potential temperature in the moist tropics. This process, imposing a *maximum* lapse rate, is called **convective adjustment** ([[Convective Adjustment]], [[Convection]]).
+- **What convection does.** Unstable parcels rise, carrying heat upward (the ground's warmth is moved by bulk motion, not by radiation).
+- Rising parcels mix with their surroundings; this *warms the environment aloft and cools the ground-level air* until the environment itself approaches **neutrality**, i.e. $\Gamma\to\Gamma_d$ for dry air or constant *moist* potential temperature in the moist tropics.
+- This process, imposing a *maximum* lapse rate, is called **convective adjustment** ([[Convective Adjustment]], [[Convection]]).
 
 **Radiative–convective equilibrium (RCE).** Combine the two controls: where convection reaches, it fixes the profile (near-neutral, a lapse rate $\Gamma_c$); above it, radiation alone sets the profile. The join is the **tropopause**, $z_T$ (in the tropics, the height reached by deep convection):
 
@@ -177,12 +211,17 @@ The radiative-equilibrium profile of §1 has $\Gamma\approx23\gg9.8$ at the grou
 > **RCE** = convectively determined state below $z_T$ + radiative-equilibrium state above $z_T$ (M&P Fig. 3.4: the blue curve versus the dashed pure-radiative curve).
 
 > [!intuition] A speed limiter, a roof and a floor
-> Radiation *wants* a profile that is far too steep near the ground. Convection acts as a **speed limiter** on the lapse rate: whenever radiation pushes $\Gamma$ above $\Gamma_c$, overturning clips it back (like a governor on an engine). The profile then has three anchors: a **roof** (the skin temperature 214 K, set by radiation in the thin air at the top), a **slope** below (set by convection) and a **floor**, the ground temperature, which is *whatever the slope delivers when the emission level sits where the planet's OLR must be 238 W m⁻²*. Next, the quantitative version.
+> - Radiation *wants* a profile that is far too steep near the ground.
+> - Convection acts as a **speed limiter** on the lapse rate: whenever radiation pushes $\Gamma$ above $\Gamma_c$, overturning clips it back (like a governor on an engine).
+> - The profile then has three anchors: a **roof** (the skin temperature 214 K, set by radiation in the thin air at the top), a **slope** below (set by convection) and a **floor**, the ground temperature, which is *whatever the slope delivers when the emission level sits where the planet's OLR must be 238 W m⁻²*.
+> - Next, the quantitative version.
 
 > [!extra-beyond]+ 🔵 Extra (beyond): the pinning argument — greenhouse effect = lapse rate × emission height
 > Outgoing radiation leaves from a level $z_e$ where, loosely, the atmosphere becomes transparent (the level of roughly unit optical depth, which W&H identify with the tropopause region, p.421). OLR must equal absorbed sunlight, so $T(z_e)\approx T_e=255$ K. **Below** $z_e$ convection fixes the slope $\Gamma$, therefore
 > $$T_s\approx T_e+\Gamma\,z_e\qquad(255+6.5\times5\approx288\ \mathrm K).$$
-> Read backwards: $z_e\approx(288-255)/6.5=5.1$ km, and **the 33 K greenhouse effect is the lapse rate times the emission height**. More greenhouse gas lifts $z_e$ (the layers that can still radiate to space are higher up, and colder), the roof stays at $T_e$, so the whole column below warms. To warm the surface by $0.99$ K (the no-feedback doubling of CO₂, $3.7/4\sigma T_e^3$, see [[Planck Sensitivity]]) the emission level must rise by $0.99/6.5\approx150$ m. This is how [[Greenhouse Effect]] and [[Zero-Dimensional Energy Balance Model]] connect to the vertical structure.
+> - Read backwards: $z_e\approx(288-255)/6.5=5.1$ km, and **the 33 K greenhouse effect is the lapse rate times the emission height**.
+> - More greenhouse gas lifts $z_e$ (the layers that can still radiate to space are higher up, and colder), the roof stays at $T_e$, so the whole column below warms.
+> - To warm the surface by $0.99$ K (the no-feedback doubling of CO₂, $3.7/4\sigma T_e^3$, see [[Planck Sensitivity]]) the emission level must rise by $0.99/6.5\approx150$ m. This is how [[Greenhouse Effect]] and [[Zero-Dimensional Energy Balance Model]] connect to the vertical structure.
 
 ### A numerical RCE column
 <span class="scope-extra-beyond">extra · beyond</span> *model in `scripts/cl09_rce.py` (my own code); compare W&H Fig. 10.4, [[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=439|p.422]]*
@@ -218,7 +257,9 @@ The surface temperature of the 6.5 K/km run (290 K) is close to the observed 288
 ### 4.1 Neutral for *moist* convection (what was taught)
 <span class="scope-taught">taught</span> *M&P p.56: "constant moist potential temperature"*
 
-Observations show that the **tropical troposphere is close to neutral for moist convection** all the way up to the tropopause (M&P cite their Fig. 4.9). Convection is frequent and deep enough in the tropics to keep the whole column near the **moist adiabat**. Hence: *below $z_T$ the state is convectively determined, above $z_T$ radiative*; the profile is the RCE structure of §3, and is a good first-order description of the mean tropical temperature profile.
+- Observations show that the **tropical troposphere is close to neutral for moist convection** all the way up to the tropopause (M&P cite their Fig. 4.9).
+- Convection is frequent and deep enough in the tropics to keep the whole column near the **moist adiabat**.
+- Hence: *below $z_T$ the state is convectively determined, above $z_T$ radiative*; the profile is the RCE structure of §3, and is a good first-order description of the mean tropical temperature profile.
 
 How the tropical structure reaches **mid-latitudes** is "less certain": local convection is unlikely to be the main control there; **large-scale (synoptic) systems** transport heat both vertically and horizontally ([[CL10 Global Energy Balance and Meridional Structure]], [[CL11 Mean Meridional Circulation and Angular Momentum]]).
 
@@ -226,14 +267,19 @@ How the tropical structure reaches **mid-latitudes** is "less certain": local co
 <span class="scope-extra-book">extra · book</span> *W&H §3.5.2–3.5.4, [[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=101|p.84]]; §3.7.3, [[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=114|p.97]]*
 
 > [!intuition] A heater inside the parcel
-> A parcel that rises keeps cooling by expansion. When it cools enough that the water vapour it carries **condenses** (cloud forms), condensation releases latent heat, a small heater switched on *inside* the parcel. The parcel still cools as it rises, but more slowly than a dry one. The warmer and more humid the air, the more vapour there is to condense (the [[Clausius-Clapeyron Relation]]: saturation vapour pressure rises ~7 % per kelvin), so the heater is stronger in the warm tropics than in cold air near the tropopause.
+> - A parcel that rises keeps cooling by expansion.
+> - When it cools enough that the water vapour it carries **condenses** (cloud forms), condensation releases latent heat, a small heater switched on *inside* the parcel.
+> - The parcel still cools as it rises, but more slowly than a dry one.
+> - The warmer and more humid the air, the more vapour there is to condense (the [[Clausius-Clapeyron Relation]]: saturation vapour pressure rises ~7 % per kelvin), so the heater is stronger in the warm tropics than in cold air near the tropopause.
 
 > [!extra-book]+ 🟡 Extra (book): the saturated adiabatic lapse rate
 > With condensation the first law reads $c_p\,\mathrm dT+g\,\mathrm dz=-L\,\mathrm dr_s$ ($r_s$ the saturation mixing ratio, $L$ the latent heat of vaporisation, $2.5\times10^6$ J kg⁻¹). Take $r_s\simeq\varepsilon e_s/p$ with $\varepsilon=0.622$ and use Clausius–Clapeyron, $\mathrm d\ln e_s/\mathrm dT=L/(R_vT^2)$, and hydrostatics, $\mathrm d\ln p=-g\,\mathrm dz/(R_dT)$:
 > $$\mathrm dr_s=r_s\Big[\frac{L}{R_vT^2}\mathrm dT+\frac{g\,\mathrm dz}{R_dT}\Big].$$
 > Substituting and collecting $\mathrm dT$ and $\mathrm dz$ terms:
 > $$\boxed{\Gamma_s=\frac{g\,\big(1+\dfrac{L\,r_s}{R_dT}\big)}{c_p+\dfrac{L^2r_s\,\varepsilon}{R_dT^2}}}\qquad(\Gamma_s<\Gamma_d).\tag{CL9.7}$$
-> Evaluated with the Bolton (1980) saturation formula: $\Gamma_s=4.3$ K km⁻¹ at 20 °C, 1000 hPa; 6.0 at 0 °C, 800 hPa; 7.7 at −20 °C, 500 hPa; 9.0 at −40 °C, 300 hPa. W&H quote 4 K km⁻¹ near the ground in warm humid air to 6–7 K km⁻¹ in the middle troposphere, "only slightly less than $\Gamma_d$" near the tropopause. A saturated parcel that leaves a 300 K, 1000 hPa surface follows the blue curve below; it reaches 220 K at **13.8 km** (168 hPa), where a dry parcel would have reached 220 K at only 8.2 km.
+> - Evaluated with the Bolton (1980) saturation formula: $\Gamma_s=4.3$ K km⁻¹ at 20 °C, 1000 hPa; 6.0 at 0 °C, 800 hPa; 7.7 at −20 °C, 500 hPa; 9.0 at −40 °C, 300 hPa.
+> - W&H quote 4 K km⁻¹ near the ground in warm humid air to 6–7 K km⁻¹ in the middle troposphere, "only slightly less than $\Gamma_d$" near the tropopause.
+> - A saturated parcel that leaves a 300 K, 1000 hPa surface follows the blue curve below; it reaches 220 K at **13.8 km** (168 hPa), where a dry parcel would have reached 220 K at only 8.2 km.
 
 ![[fig_cl09_moist_adiabat.png|760]]
 *Figure CL9.3. Left: $\Gamma_s(T,p)$: small for warm moist air, approaching $\Gamma_d$ for cold air. Right: a saturated tropical parcel (blue) against the dry adiabat (orange) and the observed-mean 6.5 K/km (dashed). Script `fig_cl09_moist_adiabat.py`.*
@@ -261,13 +307,19 @@ $$\frac{\sigma T_s^4}{\sigma T_c^4}=\Big(\frac{300}{220}\Big)^4=3.46,\qquad\sigm
 *Figure CL9.4 (after M&P Fig. 4.27). Editable version: [[Tropical OLR Contrast.excalidraw]].*
 
 > [!intuition] Infrared goggles
-> Look at the Earth through infrared goggles: cold things look dark, warm things bright. A thundercloud top is a cold lid over the warm ground: dark. The cloudless desert shows the hot ground directly: bright. That is why "OLR low" is used operationally to find the tropical convection (the ITCZ appears as a dark band: [[Intertropical Convergence Zone]]).
+> - Look at the Earth through infrared goggles: cold things look dark, warm things bright. A thundercloud top is a cold lid over the warm ground: dark.
+> - The cloudless desert shows the hot ground directly: bright.
+> - That is why "OLR low" is used operationally to find the tropical convection (the ITCZ appears as a dark band: [[Intertropical Convergence Zone]]).
 
 > [!pitfall] The ground does not radiate 459 W m⁻² to space even in clear sky
-> The book's "radiation from the warm surface" is the idealisation $\varepsilon=1$. In reality water vapour and CO₂ absorb part of the surface emission even in a cloud-free sky: the global mean OLR is 240 W m⁻² against $\sigma(288)^4=390$ W m⁻², i.e. an **effective emissivity of $\approx0.62$**, the 0.6 used in the multiple-steady-state model of [[CL04 Feedback and Multiple Steady States]]. The *contrast* between cold cloud tops and the warm surface survives.
+> - The book's "radiation from the warm surface" is the idealisation $\varepsilon=1$.
+> - In reality water vapour and CO₂ absorb part of the surface emission even in a cloud-free sky: the global mean OLR is 240 W m⁻² against $\sigma(288)^4=390$ W m⁻², i.e. an **effective emissivity of $\approx0.62$**, the 0.6 used in the multiple-steady-state model of [[CL04 Feedback and Multiple Steady States]].
+> - The *contrast* between cold cloud tops and the warm surface survives.
 
 > [!example] Worked example: reading OLR as a temperature
-> A pixel with OLR = 150 W m⁻² has brightness temperature $(150/\sigma)^{1/4}=226.8$ K: a deep cloud top, convection under way. A pixel with OLR = 280 W m⁻² has $T=265$ K: clear sky (or low warm cloud) over a hot surface whose emission is partly absorbed by water vapour. Using §4.2, 227 K on the moist adiabat of a 300 K surface corresponds to a height of ≈13 km.
+> - A pixel with OLR = 150 W m⁻² has brightness temperature $(150/\sigma)^{1/4}=226.8$ K: a deep cloud top, convection under way.
+> - A pixel with OLR = 280 W m⁻² has $T=265$ K: clear sky (or low warm cloud) over a hot surface whose emission is partly absorbed by water vapour.
+> - Using §4.2, 227 K on the moist adiabat of a 300 K surface corresponds to a height of ≈13 km.
 
 ---
 
@@ -285,7 +337,9 @@ In mid-latitudes *shallow* convection (cumulus) is frequent; *deep* convection (
 > A convective storm needs: an *unstable profile* (fuel: $\Gamma$ steeper than the relevant adiabat), *moisture* (oxygen: latent heat release is the engine of deep convection, §4.2) and a *trigger* (spark: surface heating, fronts, convergence, mountains). The two routes above are two ways of getting the first ingredient.
 
 > [!extra-book]+ 🟡 Extra (book): the trigger and the level of free convection
-> A parcel lifted by a front or mountain cools dry-adiabatically until it saturates (the lifting condensation level), then along the moist adiabat; if it reaches a level warmer than its environment (the **level of free convection**, W&H Fig. 3.16, [[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=108|p.91]]) it rises on its own. Until then lifting must do the work; the energy "debt" before the LFC is why convection often waits for a trigger. See [[Atmospheric Stability]].
+> - A parcel lifted by a front or mountain cools dry-adiabatically until it saturates (the lifting condensation level), then along the moist adiabat; if it reaches a level warmer than its environment (the **level of free convection**, W&H Fig. 3.16, [[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=108|p.91]]) it rises on its own.
+> - Until then lifting must do the work; the energy "debt" before the LFC is why convection often waits for a trigger.
+> - See [[Atmospheric Stability]].
 
 ---
 
@@ -317,7 +371,9 @@ Full worked solutions are in *Practice*.
 *Figure CL9.5. Illustrative numbers ($T_z=50$ K/m, $H=500$ W/m², water): after 10 min the mixed layer is 5.4 cm deep and 2.7 K warmer; four times as long gives only twice the depth. Script `fig_cl09_lab_convection.py`.*
 
 > [!intuition] Why does it slow down? A bulldozer on a slope
-> Each new layer the mixed region swallows is *colder* than the layer on top of the mixed region yet needs to be brought up to the new, warmer mixed temperature. As the mixed layer deepens, more water must be heated per unit of extra depth, so the same heating moves the boundary more slowly. Equivalent: the energy needed to mix to depth $h$ grows as $h^2$.
+> - Each new layer the mixed region swallows is *colder* than the layer on top of the mixed region yet needs to be brought up to the new, warmer mixed temperature.
+> - As the mixed layer deepens, more water must be heated per unit of extra depth, so the same heating moves the boundary more slowly.
+> - Equivalent: the energy needed to mix to depth $h$ grows as $h^2$.
 
 > [!extra-beyond]- 🔵 Extra (beyond): the same law runs the daytime boundary layer
 > In the atmosphere, daytime heating of the ground by a sensible heat flux $H$ makes a convective boundary layer that burrows up into the stable *residual layer* left over from the previous night: $h\approx(2Ht/\rho c_pT_z)^{1/2}$ (the "encroachment" model). With $H=200$ W m⁻², $\rho=1.2$ kg m⁻³, $T_z=3$ K km⁻¹ (stable residual layer): $h=630$ m after 1 h, 1.1 km after 3 h, 1.5 km after 6 h: the observed order of magnitude of mid-day boundary-layer depths. (This idealisation ignores entrainment at the top, which adds ~20 % to the heat budget.)
@@ -337,11 +393,15 @@ Full worked solutions are in *Practice*.
 
 ### 9.2 The greenhouse "paradox"
 > [!extra-book]+ 🟡 Extra (book): greenhouse gases cool the air yet warm the surface (W&H p.421)
-> Greenhouse gases make the *atmosphere* lose energy radiatively (net longwave cooling of the troposphere), yet they make the *surface* warmer. RCE resolves this: in pure RE a transparent-to-sunlight atmosphere would neither gain nor lose energy radiatively; in RCE the troposphere is **warmer than radiative equilibrium** (Fig. CL9.2: blue to the right of orange above 2.6 km), kept warm by latent-heat release and sensible-heat transport. Because it is warm, it emits *more* infrared than it absorbs, so it cools radiatively, and the convective heat flux from the ground replaces what it loses.
+> - Greenhouse gases make the *atmosphere* lose energy radiatively (net longwave cooling of the troposphere), yet they make the *surface* warmer.
+> - RCE resolves this: in pure RE a transparent-to-sunlight atmosphere would neither gain nor lose energy radiatively; in RCE the troposphere is **warmer than radiative equilibrium** (Fig. CL9.2: blue to the right of orange above 2.6 km), kept warm by latent-heat release and sensible-heat transport.
+> - Because it is warm, it emits *more* infrared than it absorbs, so it cools radiatively, and the convective heat flux from the ground replaces what it loses.
 
 ### 9.3 RCE and climate sensitivity
 > [!extra-book]+ 🟡 Extra (book): what RCE models give for doubled CO₂ (W&H §10.3, [[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=474|p.457]])
-> One-dimensional RCE models give a forcing $F=3.7$ W m⁻² for doubling CO₂ and a surface warming of $0.96$ K without feedbacks ($=3.7\times0.266$, [[Planck Sensitivity]]); including the water-vapour feedback at fixed relative humidity roughly doubles it, and with ice-albedo feedback as well the feedback factor rises to ≈0.6, giving ≈2.5 K ([[Climate Feedback Factor]], [[CL04 Feedback and Multiple Steady States]]). The convective part of RCE is what makes the *lapse-rate feedback* negative: if the surface warms, the moist-adiabatic troposphere warms *more* aloft (because $\Gamma_s$ decreases with temperature, Fig. CL9.3), which radiates more to space (W&H state this in footnote 3 to Fig. 10.4, [[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=439|p.422]]: if $\Gamma$ stays close to $\Gamma_s$ as the surface warms, the upper troposphere warms faster than the surface). They also note that the **stratosphere** is close to radiative equilibrium: raising CO₂ *cools* it.
+> - One-dimensional RCE models give a forcing $F=3.7$ W m⁻² for doubling CO₂ and a surface warming of $0.96$ K without feedbacks ($=3.7\times0.266$, [[Planck Sensitivity]]); including the water-vapour feedback at fixed relative humidity roughly doubles it, and with ice-albedo feedback as well the feedback factor rises to ≈0.6, giving ≈2.5 K ([[Climate Feedback Factor]], [[CL04 Feedback and Multiple Steady States]]).
+> - The convective part of RCE is what makes the *lapse-rate feedback* negative: if the surface warms, the moist-adiabatic troposphere warms *more* aloft (because $\Gamma_s$ decreases with temperature, Fig. CL9.3), which radiates more to space (W&H state this in footnote 3 to Fig. 10.4, [[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=439|p.422]]: if $\Gamma$ stays close to $\Gamma_s$ as the surface warms, the upper troposphere warms faster than the surface).
+> - They also note that the **stratosphere** is close to radiative equilibrium: raising CO₂ *cools* it.
 
 ### 9.4 Back to CL08 and forward to CL10–11
 In [[CL08 Greenhouse Models]] a layer model gave $T_s$ without any vertical transport; RCE shows that **a greenhouse atmosphere is a convecting one**. Forward: the tropics are in near-RCE, so the *vertical* structure here is the vertical branch of the tropical circulation: air rises in convective towers (low OLR), spreads poleward aloft and sinks in the subtropics ([[Hadley Cell]], [[CL11 Mean Meridional Circulation and Angular Momentum]]); the cold-cloud-top picture of §5 is the same picture as the ITCZ of [[Intertropical Convergence Zone]].
@@ -350,7 +410,11 @@ In [[CL08 Greenhouse Models]] a layer model gave $T_s$ without any vertical tran
 <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!extra-beyond]- 🔵 Extra (beyond): Manabe, Strickler and the limits of one dimension
-> The radiative-convective model was introduced by Manabe & Strickler (1964) and used by Manabe & Wetherald (1967) to compute the response of surface temperature to CO₂ and water vapour: it was the first quantitative demonstration of the warming from rising CO₂ and of the water-vapour feedback. Its assumptions are exactly those of this chapter: radiation + a convective-adjustment lapse rate. **What it leaves out:** horizontal transport (the tropics export heat to the poles: [[Poleward Energy Transport]]); clouds; a lapse rate that is *prescribed* rather than computed from moist convection; a surface that is a single heat reservoir; the diurnal and seasonal cycles. A convecting planet with these missing pieces is the subject of the next chapters and of full climate models. Pure "radiative–convective equilibrium" with no large-scale circulation is also a standard idealised experiment in modern cloud-resolving simulations (Wing et al. 2018).
+> - The radiative-convective model was introduced by Manabe & Strickler (1964) and used by Manabe & Wetherald (1967) to compute the response of surface temperature to CO₂ and water vapour: it was the first quantitative demonstration of the warming from rising CO₂ and of the water-vapour feedback.
+> - Its assumptions are exactly those of this chapter: radiation + a convective-adjustment lapse rate.
+> - **What it leaves out:** horizontal transport (the tropics export heat to the poles: [[Poleward Energy Transport]]); clouds; a lapse rate that is *prescribed* rather than computed from moist convection; a surface that is a single heat reservoir; the diurnal and seasonal cycles.
+> - A convecting planet with these missing pieces is the subject of the next chapters and of full climate models.
+> - Pure "radiative–convective equilibrium" with no large-scale circulation is also a standard idealised experiment in modern cloud-resolving simulations (Wing et al. 2018).
 
 ---
 

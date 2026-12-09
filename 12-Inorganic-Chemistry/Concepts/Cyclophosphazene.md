@@ -16,7 +16,8 @@ tags: [subject/chemistry, type/concept, taught, src/slides, status/draft]
 > 🟢 **taught:** [[chem pre-ms .pdf#page=116|slides 116–118]].
 
 > [!definition] Definition and key results
-> $(\mathrm{NPX_2})_n$, $n=3$–40; $\mathrm{PCl_5+NH_4Cl}\to(\mathrm{NPCl_2})_3+(\mathrm{NPCl_2})_4+4\mathrm{HCl}$ (≈50 % trimer). P–N ≈1.58 Å (single ≈1.77, recalled). Substituted by NaF/MeCN, RONa, RNH$_2$, RMgX.
+> - $(\mathrm{NPX_2})_n$, $n=3$–40; $\mathrm{PCl_5+NH_4Cl}\to(\mathrm{NPCl_2})_3+(\mathrm{NPCl_2})_4+4\mathrm{HCl}$ (≈50 % trimer).
+> - P–N ≈1.58 Å (single ≈1.77, recalled). Substituted by NaF/MeCN, RONa, RNH$_2$, RMgX.
 
 > [!intuition] In one picture
 > A planar ring of alternating P and N with all P–N bonds equal and short.

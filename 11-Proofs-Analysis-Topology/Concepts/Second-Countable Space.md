@@ -21,7 +21,8 @@ tags: [subject/analysis, type/concept, extra/book, src/book, status/draft]
 > [!intuition] In one picture
 > A countable list of open sets describes the whole topology (rational balls in $\mathbb R^n$).
 
-$\mathbb R^n$ is; an uncountable discrete space, $\mathbb R_\ell$ and the long line are not. A second-countable locally connected space has countably many components. The manifold definition requires it ([[DM01 Smooth Manifolds]]): it gives a countable atlas, exhaustions and partitions of unity.
+- $\mathbb R^n$ is; an uncountable discrete space, $\mathbb R_\ell$ and the long line are not. A second-countable locally connected space has countably many components.
+- The manifold definition requires it ([[DM01 Smooth Manifolds]]): it gives a countable atlas, exhaustions and partitions of unity.
 
 Used in: [[PA12 Separation, Countability and Local Compactness]]. Related: [[First-Countable Space]] · [[Compact Exhaustion]] · [[Paracompact Space]] · [[Basis for a Topology]].
 

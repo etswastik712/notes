@@ -55,13 +55,24 @@ flowchart LR
 <span class="scope-taught">taught</span> *2 Sep ([[ilovepdf_merged-1.pdf#page=23|pp.23–24]])*
 
 For discrete rvs $X_1,X_2$ **on the same sample space**, taking values $a_i$ and $b_j$, the **joint pmf** is
-$$p(a_i,b_j)=P[X_1=a_i,\,X_2=b_j]=P\big[\{X_1=a_i\}\cap\{X_2=b_j\}\big].$$
+$$
+\begin{aligned}
+p(a_i,b_j)&=P[X_1=a_i,\,X_2=b_j]\\
+&=P\big[\{X_1=a_i\}\cap\{X_2=b_j\}\big].
+\end{aligned}
+$$
 The **marginals** come from the third axiom (the events $\{X_2=b_j\}$ partition the space):
 $$P[X_1=a_i]=\sum_jp(a_i,b_j),\qquad P[X_2=b_j]=\sum_ip(a_i,b_j).$$
 
 > [!example] Sum and maximum of two dice (2 Sep)
 > Roll two distinguishable fair dice; $X_1$ = sum ($2,\dots,12$), $X_2$ = maximum ($1,\dots,6$). Necessarily $X_1>X_2$ when the dice are different or $X_1=2X_2$ when they agree. For instance
-> $$P[X_1=7,X_2=5]=P[\{(2,5),(5,2)\}]=\tfrac2{36}=\tfrac1{18}.$$
+> $$
+> \begin{aligned}
+> P[X_1=7,X_2=5]&=P[\{(2,5),(5,2)\}]\\
+> &=\tfrac2{36}\\
+> &=\tfrac1{18}.
+> \end{aligned}
+> $$
 > The whole table (in 36ths) is Figure PR4.1 A: each cell is $1$ (a double, e.g. $(4,4)$) or $2$ (a pair of orders). Row sums give the pmf of the maximum, column sums that of the sum.
 
 ![[fig_pr04_joint.png]]
@@ -104,7 +115,10 @@ $$P[X_1=a_i]=\sum_jp(a_i,b_j),\qquad P[X_2=b_j]=\sum_ip(a_i,b_j).$$
 > - **Typos** (4 Sep sheet, problem 5): Fred and George catch each of $n$ typos independently with probabilities $p_1,p_2$; a typo is caught by at least one with probability $1-(1-p_1)(1-p_2)$, so $X\sim$ Bin$\big(n,1-(1-p_1)(1-p_2)\big)$. For $n=100$, $p_1=0.7$, $p_2=0.6$: $X\sim$ Bin$(100,0.88)$, mean $88$, variance $10.56$.
 
 > [!example] Size-biased birth ranks (4 Sep sheet, problem 8)
-> A town has 100 families: 30 with one child, 50 with two, 20 with three. **(a)** Pick a family uniformly, then a child of that family uniformly: $P[\text{rank}=1]=0.3\cdot1+0.5\cdot\tfrac12+0.2\cdot\tfrac13=0.6167$, $P[\text{rank}=2]=0.5\cdot\tfrac12+0.2\cdot\tfrac13=0.3167$, $P[\text{rank}=3]=0.2\cdot\tfrac13=0.0667$, $E[\text{rank}]=1.45$. **(b)** Pick a child uniformly out of the $30+100+60=190$ children: $P[1]=\tfrac{100}{190}=0.5263$, $P[2]=\tfrac{70}{190}=0.3684$, $P[3]=\tfrac{20}{190}=0.1053$, $E=1.579$. Larger families are over-represented when children, not families, are sampled (compare the buses of PR03).
+> - A town has 100 families: 30 with one child, 50 with two, 20 with three.
+> - **(a)** Pick a family uniformly, then a child of that family uniformly: $P[\text{rank}=1]=0.3\cdot1+0.5\cdot\tfrac12+0.2\cdot\tfrac13=0.6167$, $P[\text{rank}=2]=0.5\cdot\tfrac12+0.2\cdot\tfrac13=0.3167$, $P[\text{rank}=3]=0.2\cdot\tfrac13=0.0667$, $E[\text{rank}]=1.45$.
+> - **(b)** Pick a child uniformly out of the $30+100+60=190$ children: $P[1]=\tfrac{100}{190}=0.5263$, $P[2]=\tfrac{70}{190}=0.3684$, $P[3]=\tfrac{20}{190}=0.1053$, $E=1.579$.
+> - Larger families are over-represented when children, not families, are sampled (compare the buses of PR03).
 
 ## 3. Moments and variance
 <span class="scope-taught">taught</span> *9 Sep ([[ilovepdf_merged-1.pdf#page=27|p.27]])*
@@ -122,7 +136,17 @@ $$P[X_1=a_i]=\sum_jp(a_i,b_j),\qquad P[X_2=b_j]=\sum_ip(a_i,b_j).$$
 > **2.** For constants $a,b$: $E[aX+b]=a\mu+b$, so $(aX+b)-E[aX+b]=a(X-\mu)$ and $\mathrm{Var}[aX+b]=a^2\mathrm{Var}[X]$. A shift does not change the spread; a scale $a$ multiplies it by $a^2$.
 
 > [!example] A fair die
-> $E[X]=\tfrac72$, $E[X^2]=\tfrac{91}6$, $\mathrm{Var}[X]=\tfrac{91}6-\tfrac{49}4=\tfrac{35}{12}=2.917$. For the sum of two independent dice, $\mathrm{Var}=2\cdot\tfrac{35}{12}=\tfrac{35}6=5.833$ (recomputed from the 36-point space), and $\mathrm{Var}[2X+3]=4\cdot\tfrac{35}{12}=11.67$.
+> $E[X]=\tfrac72$, $E[X^2]=\tfrac{91}6$,
+>
+> $$
+> \begin{aligned}
+> \mathrm{Var}[X]&=\tfrac{91}6-\tfrac{49}4\\
+> &=\tfrac{35}{12}\\
+> &=2.917
+> \end{aligned}.
+> $$
+>
+> For the sum of two independent dice, $\mathrm{Var}=2\cdot\tfrac{35}{12}=\tfrac{35}6=5.833$ (recomputed from the 36-point space), and $\mathrm{Var}[2X+3]=4\cdot\tfrac{35}{12}=11.67$.
 
 > [!pitfall] $\mathrm{Var}[X+Y]\ne\mathrm{Var}[X]+\mathrm{Var}[Y]$ in general
 > It holds when $X,Y$ are independent (§6). For a dependent pair such as (sum, max) a **covariance** term must be added: $\mathrm{Var}[S+M]=\mathrm{Var}[S]+\mathrm{Var}[M]+2\,\mathrm{Cov}(S,M)$, with $\mathrm{Cov}=\tfrac{35}{12}$ here (§6).
@@ -137,24 +161,46 @@ The trick: compute $E[X(X-1)]$ (the second **factorial moment**) because $x(x-1)
 
 > [!derivation] Derivation · Binomial$(n,p)$, $q=1-p$
 > $E[X(X-1)]=\sum_{k\ge2}k(k-1)\binom nkp^kq^{n-k}=n(n-1)p^2\sum_{k\ge2}\binom{n-2}{k-2}p^{k-2}q^{n-k}=n(n-1)p^2$, using $k(k-1)\binom nk=n(n-1)\binom{n-2}{k-2}$. Hence $E[X^2]=n(n-1)p^2+np$ and
-> $$\mathrm{Var}[X]=n(n-1)p^2+np-n^2p^2=np(1-p).$$
+> $$
+> \begin{aligned}
+> \mathrm{Var}[X]&=n(n-1)p^2+np-n^2p^2\\
+> &=np(1-p).
+> \end{aligned}
+> $$
 
 > [!derivation] Derivation · Poisson$(\lambda)$
 > $E[X(X-1)]=\sum_{k\ge2}k(k-1)e^{-\lambda}\dfrac{\lambda^k}{k!}=\lambda^2e^{-\lambda}\sum_{k\ge2}\dfrac{\lambda^{k-2}}{(k-2)!}=\lambda^2$. So $E[X^2]=\lambda^2+\lambda$ and $\mathrm{Var}[X]=\lambda$: **mean = variance**.
 > **Recursion** (sheet problem 6): $E[X^n]=\sum_{k\ge1}k^ne^{-\lambda}\tfrac{\lambda^k}{k!}=\lambda\sum_{k\ge1}k^{n-1}e^{-\lambda}\tfrac{\lambda^{k-1}}{(k-1)!}=\lambda E[(X+1)^{n-1}]$. Hence $E[X^2]=\lambda(E[X]+1)=\lambda^2+\lambda$ and
-> $$E[X^3]=\lambda E[(X+1)^2]=\lambda\big(E[X^2]+2E[X]+1\big)=\lambda^3+3\lambda^2+\lambda .$$
+> $$
+> \begin{aligned}
+> E[X^3]&=\lambda E[(X+1)^2]\\
+> &=\lambda\big(E[X^2]+2E[X]+1\big)\\
+> &=\lambda^3+3\lambda^2+\lambda .
+> \end{aligned}
+> $$
 > For $\lambda=2$: $E[X^3]=22$ (series check: $22.000$).
 
 > [!derivation] Derivation · Geometric$(p)$
 > $E[X(X-1)]=\sum_{n\ge2}n(n-1)q^{n-1}p=pq\dfrac{d^2}{dq^2}\sum_{n\ge0}q^n=pq\cdot\dfrac2{(1-q)^3}=\dfrac{2q}{p^2}$, so $E[X^2]=\dfrac{2q}{p^2}+\dfrac1p$ and
-> $$\mathrm{Var}[X]=\frac{2q}{p^2}+\frac1p-\frac1{p^2}=\frac{q}{p^2}=\frac{1-p}{p^2}.$$
+> $$
+> \begin{aligned}
+> \mathrm{Var}[X]&=\frac{2q}{p^2}+\frac1p-\frac1{p^2}\\
+> &=\frac{q}{p^2}\\
+> &=\frac{1-p}{p^2}.
+> \end{aligned}
+> $$
 > For $p=0.25$: $12$.
 
 > [!derivation] Derivation · Negative binomial$(r,p)$ (trials to the $r$-th success)
 > **1.** Use $n\binom{n-1}{r-1}=r\binom nr$. Then $E[Y^m]=\sum_{n\ge r}n^m\binom{n-1}{r-1}p^rq^{n-r}=\dfrac rp\sum_{n\ge r}n^{m-1}\binom nrp^{r+1}q^{n-r}=\dfrac rpE[(Z-1)^{m-1}]$ with $Z\sim$ NegBin$(r+1,p)$ (shift $n=z-1$).
 >
 > **2.** So $E[Y]=r/p$ and $E[Y^2]=\dfrac rp\big(E[Z]-1\big)=\dfrac rp\Big(\dfrac{r+1}p-1\Big)$, giving
-> $$\mathrm{Var}[Y]=\frac{r(r+1)}{p^2}-\frac rp-\frac{r^2}{p^2}=\frac{r(1-p)}{p^2}.$$
+> $$
+> \begin{aligned}
+> \mathrm{Var}[Y]&=\frac{r(r+1)}{p^2}-\frac rp-\frac{r^2}{p^2}\\
+> &=\frac{r(1-p)}{p^2}.
+> \end{aligned}
+> $$
 > For $r=3$, $p=0.4$: $11.25$ (series check: $11.250$).
 
 > [!example] Summary of variances (checked numerically)
@@ -168,13 +214,17 @@ $$P[Y=y]=\sum_{i:\,g(x_i)=y}p(x_i),\qquad F_Y(y)=P[g(X)\le y]=\sum_{i:\,g(x_i)\l
 Unless $g$ is one-to-one, several $x_i$ map to the same $y$ and their masses add.
 
 > [!example] A symmetric walk (27 Aug)
-> A particle takes $n$ independent steps $\pm1$ on the integers, $+1$ with probability $p$. With $X$ = number of $+1$ steps, $X\sim$ Bin$(n,p)$ and the position is $Y=2X-n$ (a linear, hence one-to-one, function), so $P[Y=2k-n]=\binom nkp^k(1-p)^{n-k}$, $E[Y]=n(2p-1)$, $\mathrm{Var}[Y]=4np(1-p)$. For $n=6$, $p=0.6$: $P[Y=2]=\binom64(0.6)^4(0.4)^2=0.3110$, $E[Y]=1.2$, $\mathrm{Var}=5.76$. (Compare the gambler's ruin of PR02.)
+> - A particle takes $n$ independent steps $\pm1$ on the integers, $+1$ with probability $p$.
+> - With $X$ = number of $+1$ steps, $X\sim$ Bin$(n,p)$ and the position is $Y=2X-n$ (a linear, hence one-to-one, function), so $P[Y=2k-n]=\binom nkp^k(1-p)^{n-k}$, $E[Y]=n(2p-1)$, $\mathrm{Var}[Y]=4np(1-p)$.
+> - For $n=6$, $p=0.6$: $P[Y=2]=\binom64(0.6)^4(0.4)^2=0.3110$, $E[Y]=1.2$, $\mathrm{Var}=5.76$. (Compare the gambler's ruin of PR02.)
 
 > [!example] A non-injective $g$ (🔵)
 > $X$ uniform on $\{-2,-1,0,1,2\}$ and $Y=X^2$: $P[Y=0]=\tfrac15$, $P[Y=1]=\tfrac25$, $P[Y=4]=\tfrac25$; $E[Y]=\tfrac{10}5=2$ (equal to $\sum x^2p(x)$ without forming the pmf of $Y$). Note that $X$ and $Y$ are **not** independent although $E[XY]=0=E[X]E[Y]$.
 
 > [!example] The maximum of five prizes (4 Sep sheet, problem 4)
-> 100 boxes with prizes $1,\dots,100$; pick 5 without replacement; $X$ = largest prize. $P[X\le k]=\binom k5/\binom{100}5$ so $P[X=k]=\binom{k-1}4/\binom{100}5$ for $5\le k\le100$ (the maximum is $k$ and the other four are among the $k-1$ smaller). For example $P[X=100]=\tfrac5{100}=0.05$, $P[X=96]=0.0423$ and $E[X]=\tfrac{5\cdot101}6=84.17$.
+> - 100 boxes with prizes $1,\dots,100$; pick 5 without replacement; $X$ = largest prize.
+> - $P[X\le k]=\binom k5/\binom{100}5$ so $P[X=k]=\binom{k-1}4/\binom{100}5$ for $5\le k\le100$ (the maximum is $k$ and the other four are among the $k-1$ smaller).
+> - For example $P[X=100]=\tfrac5{100}=0.05$, $P[X=96]=0.0423$ and $E[X]=\tfrac{5\cdot101}6=84.17$.
 
 ## 6. Variance of a sum, covariance
 <span class="scope-extra-book">extra · book</span> *the sheet remarks that (1.1) "will not be proved in class (and possibly, in this course at all)"; Blitzstein and Hwang Ch. 7*
@@ -188,10 +238,21 @@ Unless $g$ is one-to-one, several $x_i$ map to the same $y$ and their masses add
 > If $X,Y$ are **independent**, then $E[XY]=E[X]E[Y]$, so $\mathrm{Cov}=0$ and the variance of a sum is the sum of the variances. Zero covariance does **not** imply independence (the $X$, $X^2$ example above).
 
 > [!proof] Proof of the formula for two variables
-> $\mathrm{Var}[X+Y]=E[(X+Y)^2]-(E[X]+E[Y])^2=E[X^2]-E[X]^2+E[Y^2]-E[Y]^2+2\big(E[XY]-E[X]E[Y]\big)$. For independent discrete $X,Y$: $E[XY]=\sum_{i,j}a_ib_jp(a_i)p(b_j)=E[X]E[Y]$.
+> $\mathrm{Var}[X+Y]=E[(X+Y)^2]-(E[X]+E[Y])^2=E[X^2]-E[X]^2+E[Y^2]-E[Y]^2+2\big(E[XY]-E[X]E[Y]\big)$.
+>
+> For independent discrete $X,Y$:
+>
+> $$
+> \begin{aligned}
+> E[XY]&=\sum_{i,j}a_ib_jp(a_i)p(b_j)\\
+> &=E[X]E[Y]
+> \end{aligned}.
+> $$
 
 > [!example] What it buys
-> Binomial: $\mathrm{Var}[\sum X_i]=n\,p(1-p)$ with $X_i$ independent Bernoulli. Negative binomial: $r\cdot\tfrac{1-p}{p^2}$ (agrees with §4). Ten dice: $10\cdot\tfrac{35}{12}=29.17$ (simulation $29.16$). Dependent pair 🔵: for (sum, max) of two dice $\mathrm{Cov}=\tfrac{35}{12}=2.917$, $\mathrm{Var}[\text{max}]=1.971$, correlation $\rho=\mathrm{Cov}/\sqrt{\mathrm{Var}[S]\mathrm{Var}[M]}=0.860$.
+> - Binomial: $\mathrm{Var}[\sum X_i]=n\,p(1-p)$ with $X_i$ independent Bernoulli. Negative binomial: $r\cdot\tfrac{1-p}{p^2}$ (agrees with §4).
+> - Ten dice: $10\cdot\tfrac{35}{12}=29.17$ (simulation $29.16$).
+> - Dependent pair 🔵: for (sum, max) of two dice $\mathrm{Cov}=\tfrac{35}{12}=2.917$, $\mathrm{Var}[\text{max}]=1.971$, correlation $\rho=\mathrm{Cov}/\sqrt{\mathrm{Var}[S]\mathrm{Var}[M]}=0.860$.
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: Joint, marginal and conditional distributions

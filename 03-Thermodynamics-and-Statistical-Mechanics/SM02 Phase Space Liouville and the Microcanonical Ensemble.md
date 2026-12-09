@@ -17,7 +17,9 @@ tags: [subject/thermo, type/chapter, src/book, src/own-notes, status/draft]
 *Elementary version of §1–§4 (coins, Einstein solids, a gas in a box, temperature from $\partial S/\partial U$, with simulations): [[TH09 Microstates Macrostates and Multiplicity]].*
 
 > [!info] Source and approach
-> Follows **Kardar Ch. 3 §3.1–3.2 (pp. 57–62) and Ch. 4 §4.1–4.5 (pp. 98–110)** ([[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=69|PDF p.69 ff.]]; PDF = printed + 12) and **Pathria and Beale Ch. 1–2** (printed pp. 1–38, PDF = printed + 27; read by OCR: [[R. K. Pathria, Paul D. Beale - Statistical Mechanics (2011).pdf#page=28|PDF p.28 ff.]]). The Einstein-solid example is in the spirit of Schroeder Ch. 2 (not reread); every number is recomputed in `scripts/sm_numbers.py`, figure `scripts/fig_sm02.py`. No course is behind this chapter: no taught/extra labels, only the Provenance table.
+> - Follows **Kardar Ch. 3 §3.1–3.2 (pp. 57–62) and Ch. 4 §4.1–4.5 (pp. 98–110)** ([[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=69|PDF p.69 ff.]]; PDF = printed + 12) and **Pathria and Beale Ch. 1–2** (printed pp. 1–38, PDF = printed + 27; read by OCR: [[R. K. Pathria, Paul D. Beale - Statistical Mechanics (2011).pdf#page=28|PDF p.28 ff.]]).
+> - The Einstein-solid example is in the spirit of Schroeder Ch. 2 (not reread); every number is recomputed in `scripts/sm_numbers.py`, figure `scripts/fig_sm02.py`.
+> - No course is behind this chapter: no taught/extra labels, only the Provenance table.
 
 > [!tip] Start here (first read)
 > - **The picture.** Take a box of gas, isolated, with total energy $E$. The microscopic state is a point in a $6N$-dimensional space (all positions and momenta). The energy fixes a thin *shell* in that space. The **one postulate** of equilibrium statistical mechanics: *all the points of the shell are equally likely*. The volume of the shell, $\Omega$, is the number of microstates; $S=k_B\ln\Omega$ is the entropy; and every thermodynamic fact (temperature, pressure, the second law) is a fact about how $\Omega$ changes when you change $E,V,N$.
@@ -60,7 +62,9 @@ A **macrostate** (a few measured numbers) corresponds to a *region* of $\Gamma$.
 $$\langle\mathcal O\rangle=\int\mathrm d\Gamma\,\rho(\mu,t)\,\mathcal O(\mu).$$
 
 > [!intuition] Phase space as a map of "everything this gas could be doing"
-> One point = one complete snapshot of every molecule. A typical room of air is one point in a space of dimension $\approx10^{27}\times6$; "the room has pressure 1 atm and temperature 288 K" is a region of that space so huge that the system, whatever it does, never leaves it. We study the *size* of regions, not individual points.
+> - One point = one complete snapshot of every molecule.
+> - A typical room of air is one point in a space of dimension $\approx10^{27}\times6$; "the room has pressure 1 atm and temperature 288 K" is a region of that space so huge that the system, whatever it does, never leaves it.
+> - We study the *size* of regions, not individual points.
 
 ## 2. Liouville's theorem
 
@@ -83,7 +87,11 @@ $$\langle\mathcal O\rangle=\int\mathrm d\Gamma\,\rho(\mu,t)\,\mathcal O(\mu).$$
 > The quantum counterpart is the von Neumann equation $\partial_t\hat\rho=-\tfrac i\hbar[\hat{\mathcal H},\hat\rho]$ (replace $\{\,,\}\to\tfrac1{i\hbar}[\,,]$): see SM08.
 
 > [!example] A pendulum blob (recomputed; Fig. SM2.1A)
-> $\mathcal H=p^2/2+(1-\cos q)$ ($m=\ell=g=1$). A disc of radius 0.35 centred at $(q,p)=(1.6,0)$ is evolved with a high-accuracy integrator and its boundary (400 points) is stretched into a long thin spiral by $t=30$, because the pendulum's period depends on amplitude (points at larger $q$ rotate more slowly: **shear**). The polygon area is $0.38483,\ 0.38483,\ 0.38483,\ 0.38482,\ 0.38478$ at $t=0,4,8,16,32$ against the exact initial $\pi(0.35)^2=0.38485$ (the small deficit is the 400-gon, not the flow). **Stretching without squeezing is what makes mixing possible**: a coarse grid looking at the filament sees it fill a region of $\Gamma$ of larger area. A *harmonic* oscillator, whose period does not depend on amplitude, only rotates the blob and never mixes it.
+> - $\mathcal H=p^2/2+(1-\cos q)$ ($m=\ell=g=1$).
+> - A disc of radius 0.35 centred at $(q,p)=(1.6,0)$ is evolved with a high-accuracy integrator and its boundary (400 points) is stretched into a long thin spiral by $t=30$, because the pendulum's period depends on amplitude (points at larger $q$ rotate more slowly: **shear**).
+> - The polygon area is $0.38483,\ 0.38483,\ 0.38483,\ 0.38482,\ 0.38478$ at $t=0,4,8,16,32$ against the exact initial $\pi(0.35)^2=0.38485$ (the small deficit is the 400-gon, not the flow).
+> - **Stretching without squeezing is what makes mixing possible**: a coarse grid looking at the filament sees it fill a region of $\Gamma$ of larger area.
+> - A *harmonic* oscillator, whose period does not depend on amplitude, only rotates the blob and never mixes it.
 
 ### 2.1 Consequences
 1. **Stationarity.** $\rho$ is time-independent if $\{\rho,\mathcal H\}=0$. Any function of the Hamiltonian, $\rho=f(\mathcal H)$, qualifies, and so does any function of other conserved quantities ($\mathbf P$, $\mathbf L$). This is why the equilibrium ensembles of SM02–SM05 are functions of the energy ($\delta(E-\mathcal H)$ in §4, $e^{-\beta\mathcal H}$ in SM03).
@@ -91,24 +99,44 @@ $$\langle\mathcal O\rangle=\int\mathrm d\Gamma\,\rho(\mu,t)\,\mathcal O(\mu).$$
 3. **Poincaré recurrence.** In a bounded phase space of finite volume an incompressible flow returns arbitrarily close to its starting point. The *time* is the point: to return within 10 % in each of the $6N$ coordinates takes of the order of $10^{6N}$ times a molecular time, $10^{600}$ for $N=100$, a number that has no meaning for $N=10^{23}$ (an *estimate*, not a theorem). Recurrence is not forbidden, it is astronomically improbable, which is how the "reversibility paradox" (Loschmidt) and the "recurrence paradox" (Zermelo) are answered: the second law is probabilistic, with probabilities $e^{-N\cdot\text{something}}$ (SM01 §1, §6).
 
 ### 2.2 The sharper statement: the flow is symplectic
-Let $\phi_t:\Gamma\to\Gamma$ be the Hamiltonian flow with vector field $X=(\partial\mathcal H/\partial\mathbf p,\,-\partial\mathcal H/\partial\mathbf q)$. Its Jacobian obeys Liouville's formula $\frac{\mathrm d}{\mathrm dt}\det D\phi_t=\big[(\nabla\cdot X)\circ\phi_t\big]\det D\phi_t$ (from $\frac{\mathrm d}{\mathrm dt}D\phi_t=DX\,D\phi_t$), and $\nabla\cdot X=0$ (§2). Hence $\det D\phi_t\equiv1$: **the volume of every set is preserved**, the integral form of Liouville's theorem. A Hamiltonian flow is in fact **symplectic**, $(D\phi_t)^{\!\top}J\,D\phi_t=J$ with $J=\begin{pmatrix}0&1\\-1&0\end{pmatrix}$, which preserves much more than the $6N$-volume: all the **Poincaré integral invariants** (the areas of the projections onto each $(q_i,p_i)$ plane, summed over any surface). One consequence matters conceptually: **a Hamiltonian flow has no attractors** (an asymptotically stable fixed point or limit cycle would contract volume). "The system approaches equilibrium" can therefore never mean that *trajectories* converge; it can only mean that *coarse-grained observables* do (§3.1).
+- Let $\phi_t:\Gamma\to\Gamma$ be the Hamiltonian flow with vector field $X=(\partial\mathcal H/\partial\mathbf p,\,-\partial\mathcal H/\partial\mathbf q)$.
+- Its Jacobian obeys Liouville's formula $\frac{\mathrm d}{\mathrm dt}\det D\phi_t=\big[(\nabla\cdot X)\circ\phi_t\big]\det D\phi_t$ (from $\frac{\mathrm d}{\mathrm dt}D\phi_t=DX\,D\phi_t$), and $\nabla\cdot X=0$ (§2).
+- Hence $\det D\phi_t\equiv1$: **the volume of every set is preserved**, the integral form of Liouville's theorem.
+- A Hamiltonian flow is in fact **symplectic**, $(D\phi_t)^{\!\top}J\,D\phi_t=J$ with $J=\begin{pmatrix}0&1\\-1&0\end{pmatrix}$, which preserves much more than the $6N$-volume: all the **Poincaré integral invariants** (the areas of the projections onto each $(q_i,p_i)$ plane, summed over any surface).
+- One consequence matters conceptually: **a Hamiltonian flow has no attractors** (an asymptotically stable fixed point or limit cycle would contract volume). "The system approaches equilibrium" can therefore never mean that *trajectories* converge; it can only mean that *coarse-grained observables* do (§3.1).
 
 ### 2.3 Poincaré recurrence and Kac's lemma
 > [!theorem] Theorem
-> **Theorem (Poincaré).** If $\phi$ preserves a finite measure $\mu$ (Liouville measure on a compact energy shell) then for every $A$ with $\mu(A)>0$, almost every point of $A$ returns to $A$ infinitely often. *Proof (time-$\tau$ map).* The sets $A,\phi^{-1}A,\phi^{-2}A,\dots$ all have measure $\mu(A)>0$ in a space of finite measure, so they cannot be pairwise disjoint: some $\phi^{-j}A\cap\phi^{-k}A$ has positive measure ($j<k$); since $\phi^{-j}A\cap\phi^{-k}A=\phi^{-j}\big(A\cap\phi^{-(k-j)}A\big)$ and $\phi$ preserves measure, $\mu\big(A\cap\phi^{-(k-j)}A\big)>0$: a positive fraction of $A$ returns after $k-j$ steps. *Almost every point:* let $B\subseteq A$ be the points that **never** return to $A$. The sets $B,\phi^{-1}B,\phi^{-2}B,\dots$ are pairwise disjoint (if $x\in\phi^{-j}B\cap\phi^{-k}B$ with $j<k$, then $y=\phi^jx\in B$ and $\phi^{k-j}y\in B\subseteq A$, so $y$ returns, a contradiction) and all have measure $\mu(B)$; infinitely many disjoint sets of equal measure fit in a finite space only if $\mu(B)=0$. Applying the same argument to $\phi^n$ for every $n$ shows that almost every point returns infinitely often. $\square$
+> - **Theorem (Poincaré).** If $\phi$ preserves a finite measure $\mu$ (Liouville measure on a compact energy shell) then for every $A$ with $\mu(A)>0$, almost every point of $A$ returns to $A$ infinitely often.
+> - *Proof (time-$\tau$ map).* The sets $A,\phi^{-1}A,\phi^{-2}A,\dots$ all have measure $\mu(A)>0$ in a space of finite measure, so they cannot be pairwise disjoint: some $\phi^{-j}A\cap\phi^{-k}A$ has positive measure ($j<k$); since $\phi^{-j}A\cap\phi^{-k}A=\phi^{-j}\big(A\cap\phi^{-(k-j)}A\big)$ and $\phi$ preserves measure, $\mu\big(A\cap\phi^{-(k-j)}A\big)>0$: a positive fraction of $A$ returns after $k-j$ steps.
+> - *Almost every point:* let $B\subseteq A$ be the points that **never** return to $A$.
+> - The sets $B,\phi^{-1}B,\phi^{-2}B,\dots$ are pairwise disjoint (if $x\in\phi^{-j}B\cap\phi^{-k}B$ with $j<k$, then $y=\phi^jx\in B$ and $\phi^{k-j}y\in B\subseteq A$, so $y$ returns, a contradiction) and all have measure $\mu(B)$; infinitely many disjoint sets of equal measure fit in a finite space only if $\mu(B)=0$.
+> - Applying the same argument to $\phi^n$ for every $n$ shows that almost every point returns infinitely often. $\square$
 
-The theorem says *that* the system returns, not *when*. **Kac's lemma** (quoted) gives the mean return time exactly for an ergodic flow: $\langle T_A\rangle=\tau\,\mu(\Gamma)/\mu(A)$, the time scale divided by the fraction of the shell occupied by $A$. Applied to the macrostate "all $N$ molecules in the left half" ($\mu(A)/\mu(\Gamma)=2^{-N}$):
+- The theorem says *that* the system returns, not *when*.
+- **Kac's lemma** (quoted) gives the mean return time exactly for an ergodic flow: $\langle T_A\rangle=\tau\,\mu(\Gamma)/\mu(A)$, the time scale divided by the fraction of the shell occupied by $A$.
+- Applied to the macrostate "all $N$ molecules in the left half" ($\mu(A)/\mu(\Gamma)=2^{-N}$):
 
 > [!example] Recurrence of a macroscopic fluctuation (recomputed)
-> $\langle T\rangle=2^N\tau$. With $\tau\sim10^{-13}$ s: $N=100$: $1.3\times10^{17}$ s, about $0.3$ of the age of the Universe ($4.4\times10^{17}$ s); $N=200$: $1.6\times10^{47}$ s; $N=10^3$: $10^{288}$ s; for a mole, $\log_{10}$ of the time is $1.8\times10^{23}$ ([[Loschmidt and Zermelo Paradoxes]]). *A few dozen molecules fluctuate visibly; a hundred do so on cosmological time scales; a mole never does.* This replaces the cruder $10^{6N}$ estimate of §2.1 by an exact statement about the macrostate that matters.
+> - $\langle T\rangle=2^N\tau$.
+> - With $\tau\sim10^{-13}$ s: $N=100$: $1.3\times10^{17}$ s, about $0.3$ of the age of the Universe ($4.4\times10^{17}$ s); $N=200$: $1.6\times10^{47}$ s; $N=10^3$: $10^{288}$ s; for a mole, $\log_{10}$ of the time is $1.8\times10^{23}$ ([[Loschmidt and Zermelo Paradoxes]]).
+> - *A few dozen molecules fluctuate visibly; a hundred do so on cosmological time scales; a mole never does.* This replaces the cruder $10^{6N}$ estimate of §2.1 by an exact statement about the macrostate that matters.
 
 ## 3. Equilibrium, ergodicity and the postulate
 
 > [!definition] Definition
-> **Equilibrium** means that macroscopic averages do not depend on time. A measurement takes a long time on the molecular scale, so what we measure is a **time average** along a trajectory, $\bar{\mathcal O}=\lim_{T\to\infty}\frac1T\int_0^T\mathcal O(\mu(t))\,\mathrm dt$. The **ergodic hypothesis** says that the trajectory visits every point of the energy surface in a "uniform" way, so $\bar{\mathcal O}$ equals the average over the *energy surface* with equal weights.
+> - **Equilibrium** means that macroscopic averages do not depend on time.
+> - A measurement takes a long time on the molecular scale, so what we measure is a **time average** along a trajectory,
+>
+>   $$
+>   \bar{\mathcal O}=\lim_{T\to\infty}\frac1T\int_0^T\mathcal O(\mu(t))\,\mathrm dt.
+>   $$
+> - The **ergodic hypothesis** says that the trajectory visits every point of the energy surface in a "uniform" way, so $\bar{\mathcal O}$ equals the average over the *energy surface* with equal weights.
 
 > [!pitfall] The ergodic hypothesis is not what we use, and it is not literally true
-> Strictly ergodic Hamiltonian systems are rare: integrable systems stay on invariant tori; the KAM theorem says that weakly perturbed systems keep many tori; and even when a system is ergodic, the time to sample the surface is astronomical (§2.1). What is actually needed is (i) **mixing** (the stretching of §2) and (ii) that almost all of the energy surface looks the same to a macroscopic observable (concentration of measure, SM01 §6). Most textbooks (Kardar §4.1; Pathria §1.2, §2.3) therefore **postulate** the result:
+> - Strictly ergodic Hamiltonian systems are rare: integrable systems stay on invariant tori; the KAM theorem says that weakly perturbed systems keep many tori; and even when a system is ergodic, the time to sample the surface is astronomical (§2.1).
+> - What is actually needed is (i) **mixing** (the stretching of §2) and (ii) that almost all of the energy surface looks the same to a macroscopic observable (concentration of measure, SM01 §6).
+> - Most textbooks (Kardar §4.1; Pathria §1.2, §2.3) therefore **postulate** the result:
 >
 > > [!key] Postulate of equal a priori probabilities
 > > For an **isolated** system in equilibrium with energy between $E$ and $E+\delta E$, every accessible microstate is equally probable:
@@ -125,7 +153,11 @@ It is area preserving, stretches along the unstable direction by $e^{\lambda}=2.
 *Figure SM2.2. A: the cat map applied to a $0.05\times0.05$ square at $t=0,2,4,7$. B: the **coarse-grained** entropy (40×40 cells) rises at about the Lyapunov rate and saturates at $\ln1600$, while the fine-grained entropy stays constant. C: the marginal of one momentum component on the $3N$-sphere against the Gaussian (§3.2).*
 
 > [!example] Fine-grained versus coarse-grained entropy (recomputed; Fig. SM2.2B)
-> $2\times10^5$ points uniform in the square; cells of side $1/40$ (1600 cells). The Gibbs entropy of the density is constant (area is preserved), but $S_{cg}=-\sum_cp_c\ln p_c$ ($p_c$ the fraction in cell $c$) is $1.386,\ 2.186,\ 2.963,\ 3.885,\ 4.838,\ 5.799,\ 6.753,\ 7.337,\ 7.373$ for $t=0\ldots8$: **linear growth with slope $\approx\lambda$** ($0.956$ between $t=3$ and $6$) until saturation at $\ln1600=7.378$. The saturation time is $\ln(1600/4)/\lambda=6.2$ steps (4 cells are occupied initially). In general the rate of coarse-grained entropy production of a mixing system is the **Kolmogorov–Sinai entropy**, the sum of the positive Lyapunov exponents (Pesin; quoted). For hard spheres this is $\sim1/\tau_\times$ per molecule: the physical origin of the H-theorem ([[SM04 Kinetic Theory and the Boltzmann Equation]] §6).
+> - $2\times10^5$ points uniform in the square; cells of side $1/40$ (1600 cells).
+> - The Gibbs entropy of the density is constant (area is preserved), but $S_{cg}=-\sum_cp_c\ln p_c$ ($p_c$ the fraction in cell $c$) is $1.386,\ 2.186,\ 2.963,\ 3.885,\ 4.838,\ 5.799,\ 6.753,\ 7.337,\ 7.373$ for $t=0\ldots8$: **linear growth with slope $\approx\lambda$** ($0.956$ between $t=3$ and $6$) until saturation at $\ln1600=7.378$.
+> - The saturation time is $\ln(1600/4)/\lambda=6.2$ steps (4 cells are occupied initially).
+> - In general the rate of coarse-grained entropy production of a mixing system is the **Kolmogorov–Sinai entropy**, the sum of the positive Lyapunov exponents (Pesin; quoted).
+> - For hard spheres this is $\sim1/\tau_\times$ per molecule: the physical origin of the H-theorem ([[SM04 Kinetic Theory and the Boltzmann Equation]] §6).
 
 ### 3.2 Why the postulate is plausible: the Maxwell distribution from the sphere
 Apply the postulate to $N$ free particles: the momenta are uniformly distributed on the sphere $\sum_{i=1}^{3N}p_i^2=2mE$ of radius $R=\sqrt{2mE}$ in $n=3N$ dimensions. Slicing the sphere at a given value of one coordinate: the remaining $n-1$ coordinates lie on a sphere in $n-1$ dimensions of radius $r=\sqrt{R^2-p_x^2}$, whose surface area is $\propto r^{n-2}$; the strip of the big sphere between $p_x$ and $p_x+\mathrm dp_x$ is tilted, so its width along the surface is $\mathrm dp_x\,R/r$. The product $r^{n-2}\cdot R/r\propto r^{n-3}$ gives the marginal density
@@ -145,10 +177,13 @@ $$\boxed{\ S(E,V,N)=k_B\ln\Omega\ }\qquad\text{(up to an additive constant that 
 In a quantum system $\Omega$ is the number of eigenstates with energy in the shell ([[Statistical Entropy]], [[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=110|K §4.2, p.98]]).
 
 > [!key] The shell thickness does not matter
-> $\ln(\Omega\delta E)$, $\ln\Sigma$ and $\ln\Omega$ differ by terms of order $\ln N$, against $S\sim N$. For an energy $E\sim N\epsilon$ and any shell width between $\delta E\sim E$ and, say, $\delta E\sim E/N^{10}$, the term $\ln\delta E$ changes $S$ by at most $O(\ln N)$. This is the "largest term" argument of SM01 §5.1: volume in $6N$ dimensions is concentrated at the *outer surface*, so the whole ball below $E$ and its outermost shell have the same logarithm. (Exact check for the ideal gas in §6.)
+> - $\ln(\Omega\delta E)$, $\ln\Sigma$ and $\ln\Omega$ differ by terms of order $\ln N$, against $S\sim N$.
+> - For an energy $E\sim N\epsilon$ and any shell width between $\delta E\sim E$ and, say, $\delta E\sim E/N^{10}$, the term $\ln\delta E$ changes $S$ by at most $O(\ln N)$.
+> - This is the "largest term" argument of SM01 §5.1: volume in $6N$ dimensions is concentrated at the *outer surface*, so the whole ball below $E$ and its outermost shell have the same logarithm. (Exact check for the ideal gas in §6.)
 
 > [!example] The volume lives on the surface (recomputed)
-> In $n$ dimensions the fraction of a ball's volume within an outer shell of relative thickness $\epsilon$ is $1-(1-\epsilon)^n$: for $n=30$ it is $0.26$ ($\epsilon=0.01$) and $0.96$ ($\epsilon=0.1$); for $n=300$, $0.951$ and $1.0000$. For $n=3N$ with $N=10^{23}$ a shell of $\epsilon=10^{-20}$ already contains $1-e^{-3000}$ of the ball. That is why $\ln\Sigma$ and $\ln(\Omega\,\delta E)$ agree.
+> - In $n$ dimensions the fraction of a ball's volume within an outer shell of relative thickness $\epsilon$ is $1-(1-\epsilon)^n$: for $n=30$ it is $0.26$ ($\epsilon=0.01$) and $0.96$ ($\epsilon=0.1$); for $n=300$, $0.951$ and $1.0000$.
+> - For $n=3N$ with $N=10^{23}$ a shell of $\epsilon=10^{-20}$ already contains $1-e^{-3000}$ of the ball. That is why $\ln\Sigma$ and $\ln(\Omega\,\delta E)$ agree.
 
 ### 4.2 Temperature, pressure and chemical potential from $S$
 Define, for the isolated system, the three derivatives of $S(E,V,N)$:
@@ -169,7 +204,11 @@ which is the **fundamental relation** of thermodynamics ([[Fundamental Thermodyn
 > **5.** With $T_A=T_B$, **equal pressure and equal chemical potential**. $\square$
 
 > [!derivation] Derivation · The second law as a counting statement
-> **1.** Removing a constraint (a partition, an insulating wall, a valve) can only *enlarge* the set of accessible microstates: $\Omega_{\rm after}\ge\Omega_{\rm before}$, so $\Delta S=k_B\ln(\Omega_{\rm after}/\Omega_{\rm before})\ge0$.
+> **1.** Removing a constraint (a partition, an insulating wall, a valve) can only *enlarge* the set of accessible microstates: $\Omega_{\rm after}\ge\Omega_{\rm before}$, so
+>
+> $$
+> \Delta S=k_B\ln(\Omega_{\rm after}/\Omega_{\rm before})\ge0.
+> $$
 >
 > **2.** If the volume available to $N$ ideal-gas molecules doubles, $\Omega$ grows by $2^N$ and $\Delta S=Nk_B\ln2$ (compare TH06 §5: $5.763$ J K$^{-1}$ per mole).
 >
@@ -202,10 +241,16 @@ $$\frac1T=\frac{\partial S}{\partial E}=\frac{k_B}{\varepsilon}\ln\frac{1-x}{x}\
 > A finite-$N$ check ($N=100$, $n=25$): $\ln\Omega=53.845$ against $Ns=56.234$, the difference $-2.388$ being the Stirling prefactor $-\tfrac12\ln2\pi Nx(1-x)=-2.385$ (SM01).
 
 > [!key] Negative temperature
-> For $x>\tfrac12$ the entropy *decreases* with energy, so $1/T<0$: **$T<0$ is real**, provided (i) the energy spectrum has an **upper bound** (two levels do; a gas, whose kinetic energy is unbounded, does not) and (ii) the spin system is isolated from the lattice for long enough to equilibrate internally. Purcell and Pound (1951) produced it by suddenly reversing the magnetic field on the nuclear spins of LiF. A negative-$T$ system is **hotter than any positive $T$**: in terms of $\beta=1/k_BT$ the order from cold to hot is $\beta=+\infty$ ($T=0^+$), through $\beta=0$ ($T=\pm\infty$, maximum entropy), to $\beta=-\infty$ ($T=0^-$). Heat flows from a negative-$T$ system into any positive-$T$ system: the negative-$T$ system *gains* entropy when it loses energy ($\partial S/\partial E<0$) and the positive-$T$ system gains entropy when it receives it, so both changes raise the total. The Boltzmann factor $e^{-\beta E}$ then *weights high energy more*: a population inversion, the physics of a **laser medium**.
+> - For $x>\tfrac12$ the entropy *decreases* with energy, so $1/T<0$: **$T<0$ is real**, provided (i) the energy spectrum has an **upper bound** (two levels do; a gas, whose kinetic energy is unbounded, does not) and (ii) the spin system is isolated from the lattice for long enough to equilibrate internally.
+> - Purcell and Pound (1951) produced it by suddenly reversing the magnetic field on the nuclear spins of LiF.
+> - A negative-$T$ system is **hotter than any positive $T$**: in terms of $\beta=1/k_BT$ the order from cold to hot is $\beta=+\infty$ ($T=0^+$), through $\beta=0$ ($T=\pm\infty$, maximum entropy), to $\beta=-\infty$ ($T=0^-$).
+> - Heat flows from a negative-$T$ system into any positive-$T$ system: the negative-$T$ system *gains* entropy when it loses energy ($\partial S/\partial E<0$) and the positive-$T$ system gains entropy when it receives it, so both changes raise the total.
+> - The Boltzmann factor $e^{-\beta E}$ then *weights high energy more*: a population inversion, the physics of a **laser medium**.
 
 > [!intuition] Why temperature is $\partial S/\partial E$ and not "average kinetic energy"
-> Temperature measures how much entropy you gain per unit of energy you add. In a gas, extra energy always opens up more states: $S$ increases with $E$ forever. In a two-level system the states run out: once most spins are up, adding energy forces them into a *more ordered* configuration, and $S$ falls. The sign of $\partial S/\partial E$ is the sign of $T$. (Heat capacity, $C=\partial E/\partial T$, of a *bounded* system must vanish both as $T\to0$ and $T\to\infty$; see the Schottky anomaly in SM03.)
+> - Temperature measures how much entropy you gain per unit of energy you add. In a gas, extra energy always opens up more states: $S$ increases with $E$ forever.
+> - In a two-level system the states run out: once most spins are up, adding energy forces them into a *more ordered* configuration, and $S$ falls.
+> - The sign of $\partial S/\partial E$ is the sign of $T$. (Heat capacity, $C=\partial E/\partial T$, of a *bounded* system must vanish both as $T\to0$ and $T\to\infty$; see the Schottky anomaly in SM03.)
 
 ## 6. The ideal gas
 
@@ -232,7 +277,9 @@ the **Sackur–Tetrode entropy** ([[Sackur-Tetrode Equation]]; the same formula 
 > The shell gives $\ln\Omega\,\delta E=\ln\Sigma+\ln(3N\delta E/2E)$; for $\delta E=E$ this adds $\ln(3N/2)$ and the net difference from $S_{ST}/k_B$ is the **constant** $\ln\frac3{2\pi\sqrt6}=-1.635$ for every $N$. All three definitions of the entropy agree to $O(1)$ out of $\sim10^3$ to $10^{23}$.
 
 > [!connection] $\lambda$ and the classical criterion
-> $S_{ST}$ is meaningful only if $V/N\lambda^3\gg1$, the *classical* regime. Recomputed: $n\lambda^3=1.7\times10^{-7}$ for N$_2$ at 300 K and 1 atm; $0.13$ for He gas at 4.2 K; $4.5$ for liquid He-4 at 2.17 K; $6.8\times10^{3}$ for conduction electrons in copper at 300 K. When $n\lambda^3\gtrsim1$ the formula fails (for $n\lambda^3>e^{5/2}\approx12$ it would even give a negative entropy) and quantum statistics must be used (SM08, SM12, SM13). The third law ($S\to0$ as $T\to0$) is violated by the classical result for the same reason.
+> - $S_{ST}$ is meaningful only if $V/N\lambda^3\gg1$, the *classical* regime.
+> - Recomputed: $n\lambda^3=1.7\times10^{-7}$ for N$_2$ at 300 K and 1 atm; $0.13$ for He gas at 4.2 K; $4.5$ for liquid He-4 at 2.17 K; $6.8\times10^{3}$ for conduction electrons in copper at 300 K. When $n\lambda^3\gtrsim1$ the formula fails (for $n\lambda^3>e^{5/2}\approx12$ it would even give a negative entropy) and quantum statistics must be used (SM08, SM12, SM13).
+> - The third law ($S\to0$ as $T\to0$) is violated by the classical result for the same reason.
 
 ## 7. Mixing, indistinguishability and the Gibbs paradox
 
@@ -255,11 +302,16 @@ If the gases are the **same**, nothing macroscopic happens and thermodynamics sa
 > $0.21$ O$_2$ + $0.79$ N$_2$ per mole of mixture: $\Delta S_{\rm mix}=-R(0.21\ln0.21+0.79\ln0.79)=0.514\,R=4.27$ J mol$^{-1}$K$^{-1}$ (the $x_i=\tfrac12$ maximum is $R\ln2=5.76$). The same formula with $x_i$ the mole fractions of any ideal-gas mixture is the origin of the "$RT\ln x_i$" term of chemical potentials in [[TH05 Potentials Maxwell Relations Stability and the Third Law]] and of the atmospheric partial pressures of [[CL05 Thermodynamic State of the Atmosphere]].
 
 > [!pitfall] Is the mixing entropy discontinuous?
-> Molecules that differ by an *arbitrarily small* property (isotopes, nuclear-spin states) are still "different" if you can separate them, giving $2Nk_B\ln2$; molecules that are exactly the same give 0. There is no continuous interpolation in the formula. The resolution (Jaynes) is that the entropy depends on **which macroscopic variables you are able to measure or control**; if you cannot tell the two gases apart, they are the same gas for you. Entropy is a property of the system *and* the description (SM06, planned).
+> - Molecules that differ by an *arbitrarily small* property (isotopes, nuclear-spin states) are still "different" if you can separate them, giving $2Nk_B\ln2$; molecules that are exactly the same give 0.
+> - There is no continuous interpolation in the formula.
+> - The resolution (Jaynes) is that the entropy depends on **which macroscopic variables you are able to measure or control**; if you cannot tell the two gases apart, they are the same gas for you.
+> - Entropy is a property of the system *and* the description (SM06, planned).
 
 ## 8. Quantum counting and the Einstein solid
 
-Why $h$? In quantum mechanics a state occupies a minimal phase-space cell $\Delta q\,\Delta p\gtrsim h$ ([[Heisenberg Uncertainty Principle]]), and the number of states below $E$ equals $\Sigma(E)$ *with* the factor $1/h^{3N}$. For one particle in a box $L^3$ the number of standing waves with $|\mathbf k|\le k_E=\sqrt{2mE}/\hbar$ is the volume of an octant of a sphere in $\mathbf n$-space, $\frac18\frac{4\pi}{3}(k_EL/\pi)^3=\frac{4\pi}3\frac{V(2mE)^{3/2}}{h^3}$: exactly the classical phase-space volume divided by $h^3$ (Problem 10).
+- Why $h$?
+- In quantum mechanics a state occupies a minimal phase-space cell $\Delta q\,\Delta p\gtrsim h$ ([[Heisenberg Uncertainty Principle]]), and the number of states below $E$ equals $\Sigma(E)$ *with* the factor $1/h^{3N}$.
+- For one particle in a box $L^3$ the number of standing waves with $|\mathbf k|\le k_E=\sqrt{2mE}/\hbar$ is the volume of an octant of a sphere in $\mathbf n$-space, $\frac18\frac{4\pi}{3}(k_EL/\pi)^3=\frac{4\pi}3\frac{V(2mE)^{3/2}}{h^3}$: exactly the classical phase-space volume divided by $h^3$ (Problem 10).
 
 The **Einstein solid**: $N$ distinguishable oscillators of the same frequency, energies $n\hbar\omega$ with $n=0,1,2,\dots$ ([[QM05 The Harmonic Oscillator]]); drop the zero-point. A state with $q$ quanta in total is one of
 $$\Omega(N,q)=\binom{q+N-1}{q}$$
@@ -281,7 +333,10 @@ $$\Omega(N,q)=\binom{q+N-1}{q}$$
 > For two blocks of a mole of copper ($N=3N_A\approx1.8\times10^{24}$ oscillators each) the energy of one fluctuates by about $10^{-12}$ of its value: **the "equal temperature" of thermodynamics is an equality to about twelve digits.**
 
 > [!intuition] Energy flows because there are more ways
-> Put all the quanta in A: B has exactly one arrangement (every oscillator empty), so $\Omega_A\Omega_B=\Omega_A(100)$. Moving quanta to B costs A fewer ways than it gives B, until the 60:40 split. The macrostate "shared 60:40" has $0.0741/1.8\times10^{-20}=4\times10^{18}$ times more microstates than "all in A" (and $2\times10^{33}$ times more than "all in B"). Nothing pushes the energy across; there is simply almost nowhere else for the system to be. This is the content of "heat flows from hot to cold".
+> - Put all the quanta in A: B has exactly one arrangement (every oscillator empty), so $\Omega_A\Omega_B=\Omega_A(100)$.
+> - Moving quanta to B costs A fewer ways than it gives B, until the 60:40 split.
+> - The macrostate "shared 60:40" has $0.0741/1.8\times10^{-20}=4\times10^{18}$ times more microstates than "all in A" (and $2\times10^{33}$ times more than "all in B").
+> - Nothing pushes the energy across; there is simply almost nowhere else for the system to be. This is the content of "heat flows from hot to cold".
 
 > [!pitfall] Four traps
 > 1. **$S$ is defined up to a constant** in classical mechanics ($h$, $N!$ fix it; the third law needs quantum mechanics to say that it vanishes at $T=0$). Only *differences* are physical until SM08.

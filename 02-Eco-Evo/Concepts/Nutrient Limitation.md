@@ -16,13 +16,16 @@ tags: [subject/eco-evo, type/concept, extra/book, extra/beyond, src/own, status/
 > 🟡 **extra · book:** Lampert and Sommer (mandatory reading) discuss phosphorus as the limiting nutrient; Liebig and Redfield are standard background  ·  🔵 **extra · beyond:** Redfield ratio as a check on N versus P limitation
 
 > [!definition] Definition
-> **Liebig's law of the minimum:** growth is limited by the resource in shortest supply relative to need. In most temperate lakes this is phosphorus, which is why P control restores lakes. Algae take up nutrients in roughly the **Redfield ratio** C:N:P $\approx$ 106:16:1 (by atoms), so N:P above about 16 suggests P limitation.
+> - **Liebig's law of the minimum:** growth is limited by the resource in shortest supply relative to need. In most temperate lakes this is phosphorus, which is why P control restores lakes.
+> - Algae take up nutrients in roughly the **Redfield ratio** C:N:P $\approx$ 106:16:1 (by atoms), so N:P above about 16 suggests P limitation.
 
 > [!intuition] In one picture
 > A plant (or alga) grows only as fast as its scarcest ingredient allows, like a barrel that leaks at its shortest stave.
 
 ## Liebig, Redfield and a ratio test
-Growth is limited by the resource that is scarcest *relative to need* (Liebig's law of the minimum). Phytoplankton take up elements near the **Redfield ratio** C:N:P $=106:16:1$ by atoms. In mass terms N:P $=16\times14.01/30.97=7.2$. A rule of thumb: N:P (mass) above about 7 suggests phosphorus limitation, below it nitrogen limitation, with the usual caveats about the *available* fractions.
+- Growth is limited by the resource that is scarcest *relative to need* (Liebig's law of the minimum). Phytoplankton take up elements near the **Redfield ratio** C:N:P $=106:16:1$ by atoms.
+- In mass terms N:P $=16\times14.01/30.97=7.2$.
+- A rule of thumb: N:P (mass) above about 7 suggests phosphorus limitation, below it nitrogen limitation, with the usual caveats about the *available* fractions.
 
 > [!example] Which nutrient limits?
 > A lake has 200 µg N L⁻¹ and 10 µg P L⁻¹: N:P $=20$ by mass ($20\times30.97/14.01=44$ by atoms), far above the Redfield value: **phosphorus-limited**, so cutting P is the lever. Domestic sewage (N:P $\approx4:1$, basis not stated in the reading) lowers the water's ratio; if the ratio falls below 16 nitrogen can limit, and **nitrogen-fixing cyanobacteria** (*Anabaena*, *Aphanizomenon*) can supply their own N: a reason why controlling P rather than N is the standard strategy in freshwater (the reading's emphasis).

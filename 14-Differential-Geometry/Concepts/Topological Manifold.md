@@ -22,7 +22,8 @@ tags: [subject/diff-geometry, type/concept, taught, extra/book, src/lecture-note
 > [!intuition] In one picture
 > A space that near every point looks like an open piece of $\mathbb R^n$, with enough separation (Hausdorff) and smallness (second-countable) to do analysis.
 
-Consequences ([[PA12 Separation, Countability and Local Compactness]]): locally compact, paracompact, countably many components, countable $\pi_1$. Non-examples: [[Line with Two Origins]] (not Hausdorff), the long line (not second-countable). Dimension is well defined (invariance of dimension, Lee Thm 1.2).
+- Consequences ([[PA12 Separation, Countability and Local Compactness]]): locally compact, paracompact, countably many components, countable $\pi_1$.
+- Non-examples: [[Line with Two Origins]] (not Hausdorff), the long line (not second-countable). Dimension is well defined (invariance of dimension, Lee Thm 1.2).
 
 Used in: [[DM01 Smooth Manifolds]]. Related: [[Coordinate Chart]] · [[Smooth Manifold]] · [[Hausdorff Space]] · [[Second-Countable Space]].
 

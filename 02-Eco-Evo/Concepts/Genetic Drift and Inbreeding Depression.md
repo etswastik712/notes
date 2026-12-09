@@ -16,7 +16,8 @@ tags: [subject/eco-evo, type/concept, taught, extra/beyond, src/slides, status/d
 > 🟢 **taught:** the slide's one line: genetic drift leading to inbreeding depression and loss of heterozygosity ([[07_Conservation Biology.pdf#page=15|slide 15]])  ·  🔵 **extra · beyond:** the heterozygosity decay formula
 
 > [!definition] Definition
-> **Genetic drift:** random change of allele frequencies, strongest in small populations. Expected heterozygosity decays as $H_t=H_0\big(1-\tfrac{1}{2N_e}\big)^t$ for effective size $N_e$. **Inbreeding depression:** reduced fitness caused by mating among relatives (expression of deleterious recessives).
+> - **Genetic drift:** random change of allele frequencies, strongest in small populations. Expected heterozygosity decays as $H_t=H_0\big(1-\tfrac{1}{2N_e}\big)^t$ for effective size $N_e$.
+> - **Inbreeding depression:** reduced fitness caused by mating among relatives (expression of deleterious recessives).
 
 > [!intuition] In one picture
 > In a small population allele frequencies wander by chance, rare variants vanish, and relatives mate; harmful recessives then show up more often.
@@ -31,7 +32,8 @@ With $2N_e$ gene copies sampled each generation, the expected heterozygosity dec
 **Link to extinction.** Inbreeding lowers survival and fecundity, which makes the population smaller, which increases drift: a feedback, part of the "extinction vortex" ([[Demographic Genetic and Environmental Stochasticity]]). The passenger pigeon genome paper (Murray et al. 2017) is cited on slide 13 without a claim about its role in the extinction.
 
 > [!pitfall] Drift is not selection
-> Drift changes allele frequencies by chance, not adaptively; its strength depends on $N_e$ and on time. Gene flow (a few migrants per generation) can offset it, one reason for corridors ([[Reserve Design and Management]]). Figure: [[Minimum Viable Population]].
+> - Drift changes allele frequencies by chance, not adaptively; its strength depends on $N_e$ and on time. Gene flow (a few migrants per generation) can offset it, one reason for corridors ([[Reserve Design and Management]]).
+> - Figure: [[Minimum Viable Population]].
 
 Used in: [[EE07 Conservation Biology]]. Related: [[Demographic Genetic and Environmental Stochasticity]] · [[Minimum Viable Population]].
 

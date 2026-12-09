@@ -22,7 +22,12 @@ tags: [subject/diff-geometry, type/concept, taught, extra/book, src/lecture-note
 > [!intuition] In one picture
 > Every Lie subalgebra of $\mathfrak g$ is the Lie algebra of exactly one connected Lie subgroup (generally immersed, not closed).
 
-$\mathrm{Aff}(1)^+$, $\mathfrak h=\mathrm{span}\{X_1+X_2\}$: $H=\{b=a-1\}$. $T^2$, $\mathfrak h=\mathrm{span}(1,\sqrt2)$: the dense line. This is the step of the Lie correspondence (DM15) that produces a subgroup from a subalgebra.
+- $\mathrm{Aff}(1)^+$, $\mathfrak h=\mathrm{span}\{X_1+X_2\}$:
+
+  $$
+  H=\{b=a-1\}.
+  $$
+- $T^2$, $\mathfrak h=\mathrm{span}(1,\sqrt2)$: the dense line. This is the step of the Lie correspondence (DM15) that produces a subgroup from a subalgebra.
 
 Used in: [[DM17 Foliations, Weakly Embedded Submanifolds and Lie Subgroups]], [[DM15 Closed Subgroups and the Lie Correspondence]]. Related: [[Left-Invariant Distribution of a Subalgebra]] · [[Lie Subgroup]] · [[Weakly Embedded Submanifold]] · [[Closed Subgroup Theorem]] · [[Lie Correspondence]] · [[Dense Line on the Torus]].
 

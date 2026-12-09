@@ -18,7 +18,11 @@ tags: [subject/analysis, type/chapter, taught, extra/book, extra/beyond, src/lec
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!warning] How this chapter relates to PA05
-> **Added 2026-10-29** at the user's request (chapters on mathematical induction, strong induction and well-ordering). [[PA05 Induction and the Number Systems]] §1–§2 states the principle, gives the four-part write-up and solves the four exercises and the two warnings of Assignment 8. This chapter is the **working manual**: why the principle holds, how to write a proof, the variants (shifted base, two-step, backward, two variables), the main families of problems with their standard tricks (above all **strengthening the hypothesis**), and the ways an induction proof fails. Strong induction is [[PA09 Strong Induction and Recursion]]; the well-ordering principle and well-ordered pairs are [[PA10 Well-Ordering and Well-Ordered Pairs]]. **No lecture beyond Assignment 8 is in the folder** for induction (Lectures 1–16 are missing), so §1 and §2 are 🟢 and the rest is textbook and my own.
+> - **Added 2026-10-29** at the user's request (chapters on mathematical induction, strong induction and well-ordering).
+> - [[PA05 Induction and the Number Systems]] §1–§2 states the principle, gives the four-part write-up and solves the four exercises and the two warnings of Assignment 8.
+> - This chapter is the **working manual**: why the principle holds, how to write a proof, the variants (shifted base, two-step, backward, two variables), the main families of problems with their standard tricks (above all **strengthening the hypothesis**), and the ways an induction proof fails.
+> - Strong induction is [[PA09 Strong Induction and Recursion]]; the well-ordering principle and well-ordered pairs are [[PA10 Well-Ordering and Well-Ordered Pairs]].
+> - **No lecture beyond Assignment 8 is in the folder** for induction (Lectures 1–16 are missing), so §1 and §2 are 🟢 and the rest is textbook and my own.
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
 > 🟢 **Taught** ([[Assignment-8.pdf#page=1|Assignment 8]]: Definition 2 inductive set and PMI, Example 1 statement and extended form, the Remark on the four parts, Problems 6–7)
@@ -58,7 +62,8 @@ flowchart LR
 > Two different hypotheses are proved in two different places: the **base case** proves $P(1)$, the **inductive step** proves the *conditional* $P(k)\Rightarrow P(k+1)$.
 
 > [!intuition] What "assume $P(k)$" means
-> The step is a **conditional proof** (PA01): to prove $A\Rightarrow B$ you *assume* $A$ and derive $B$. You are not assuming the thing you want; you are showing that **if** the $k$-th domino falls **then** the $(k+1)$-st does. Bloch puts it sharply: to prove Part (b) "we do not show directly that $n\in G$, nor that $n+1\in G$, but only that $n\in G$ implies $n+1\in G$" (Bloch §6.3).
+> - The step is a **conditional proof** (PA01): to prove $A\Rightarrow B$ you *assume* $A$ and derive $B$. You are not assuming the thing you want; you are showing that **if** the $k$-th domino falls **then** the $(k+1)$-st does.
+> - Bloch puts it sharply: to prove Part (b) "we do not show directly that $n\in G$, nor that $n+1\in G$, but only that $n\in G$ implies $n+1\in G$" (Bloch §6.3).
 
 > [!key] The write-up (four parts, every time)
 > 1. **State** $P(n)$ exactly (with its quantifiers): "Let $P(n)$ be the statement that …".
@@ -67,12 +72,17 @@ flowchart LR
 > 4. **Conclude:** "By PMI, $P(n)$ holds for every $n$."
 
 > [!example] A model proof: $1+2+\dots+n=\dfrac{n(n+1)}2$
-> *$P(n)$:* $1+2+\dots+n=\frac{n(n+1)}2$. *Base* $n=1$: $1=\frac{1\cdot2}2$. *Step:* let $k\ge1$ and assume $1+\dots+k=\frac{k(k+1)}2$. Then $1+\dots+k+(k+1)=\frac{k(k+1)}2+(k+1)$ **(hypothesis used here)** $=\frac{(k+1)(k+2)}2$, which is $P(k+1)$. *Conclusion:* by PMI the formula holds for all $n$. (Gauss's pairing proof gives the same result without induction; induction **verifies** a formula you already have, it does not discover it.)
+> - *$P(n)$:* $1+2+\dots+n=\frac{n(n+1)}2$. *Base* $n=1$: $1=\frac{1\cdot2}2$. *Step:* let $k\ge1$ and assume $1+\dots+k=\frac{k(k+1)}2$.
+> - Then $1+\dots+k+(k+1)=\frac{k(k+1)}2+(k+1)$ **(hypothesis used here)** $=\frac{(k+1)(k+2)}2$, which is $P(k+1)$.
+> - *Conclusion:* by PMI the formula holds for all $n$. (Gauss's pairing proof gives the same result without induction; induction **verifies** a formula you already have, it does not discover it.)
 
 > [!derivation] Derivation · The extended form from the basic form
 > **1.** Suppose $P(m)$ holds and $P(k)\Rightarrow P(k+1)$ for every integer $k\ge m$ ($m\in\mathbb Z$).
 >
-> **2.** Let $S=\{n\in\mathbb N:P(m-1+n)\}$. Then $1\in S$ because $P(m)$ holds, and if $n\in S$, i.e. $P(m-1+n)$, then $k=m-1+n\ge m$ and the step gives $P(k+1)=P(m-1+(n+1))$, so $n+1\in S$. By PMI $S=\mathbb N$, i.e. $P(j)$ for all $j\ge m$. (Bloch's PMI-V1, Theorem 6.3.6, with $k_0=m$.)
+> **2.** Let $S=\{n\in\mathbb N:P(m-1+n)\}$.
+>
+> - Then $1\in S$ because $P(m)$ holds, and if $n\in S$, i.e. $P(m-1+n)$, then $k=m-1+n\ge m$ and the step gives $P(k+1)=P(m-1+(n+1))$, so $n+1\in S$.
+> - By PMI $S=\mathbb N$, i.e. $P(j)$ for all $j\ge m$. (Bloch's PMI-V1, Theorem 6.3.6, with $k_0=m$.)
 
 ## 2. Variants, all reducible to PMI #quiz/pa-induction
 <span class="scope-extra-book">extra · book</span> *Bloch Theorems 6.3.6–6.3.9; Tao Exercise 2.2.6; Sundstrom §4.2*
@@ -87,7 +97,9 @@ flowchart LR
 > | **strong** | $P(j)$ for all $j\le k$ $\Rightarrow$ $P(k+1)$ | the step needs an unknown smaller case ([[PA09 Strong Induction and Recursion]]) |
 
 > [!derivation] Derivation · Two-step induction is PMI applied to the pair $Q(n)=P(n)\wedge P(n+1)$
-> Given $P(1)$, $P(2)$ and $P(k)\wedge P(k+1)\Rightarrow P(k+2)$: $Q(1)=P(1)\wedge P(2)$ holds, and $Q(k)\Rightarrow Q(k+1)$ because $Q(k)$ gives $P(k)$ and $P(k+1)$, hence $P(k+2)$, which together with $P(k+1)$ is $Q(k+1)$. By PMI $Q(n)$ for all $n$, so $P(n)$ for all $n$. **Both** base cases are needed: with only $P(1)$ the step from $Q(1)$ is not available.
+> - Given $P(1)$, $P(2)$ and $P(k)\wedge P(k+1)\Rightarrow P(k+2)$: $Q(1)=P(1)\wedge P(2)$ holds, and $Q(k)\Rightarrow Q(k+1)$ because $Q(k)$ gives $P(k)$ and $P(k+1)$, hence $P(k+2)$, which together with $P(k+1)$ is $Q(k+1)$.
+> - By PMI $Q(n)$ for all $n$, so $P(n)$ for all $n$.
+> - **Both** base cases are needed: with only $P(1)$ the step from $Q(1)$ is not available.
 
 > [!example] Two-step: if $x+\frac1x$ is an integer then so is $x^n+\frac1{x^n}$ for every $n\ge1$ ($x\ne0$)
 > $P(1)$ is the hypothesis, $P(2)$: $x^2+x^{-2}=(x+x^{-1})^2-2\in\mathbb Z$. For $n\ge2$ the identity
@@ -102,26 +114,59 @@ flowchart LR
 > **3.** Since $2^j$ is arbitrarily large, every $n$ lies below some $2^j$, so $P(n)$ holds for all $n\ge2$. (Random test: 18,000 draws for $n=2,\dots,9$, no violation.)
 
 > [!example] Two variables: lattice paths. The number of shortest paths from $(0,0)$ to $(m,n)$ is $\binom{m+n}m$
-> Induct on $s=m+n$. For $s=0$ there is one (empty) path, $\binom00=1$. Assume the claim for all pairs with $m+n=s$ and take $m+n=s+1$ with $m,n\ge1$: the last step arrives from $(m-1,n)$ or $(m,n-1)$, so the count is $\binom{m+n-1}{m-1}+\binom{m+n-1}m=\binom{m+n}m$ (Pascal). If $m=0$ or $n=0$ there is one path and $\binom{m+n}{m}=1$. (Dynamic-programming check for all $m,n\le12$.)
+> - Induct on $s=m+n$. For $s=0$ there is one (empty) path, $\binom00=1$.
+> - Assume the claim for all pairs with $m+n=s$ and take $m+n=s+1$ with $m,n\ge1$: the last step arrives from $(m-1,n)$ or $(m,n-1)$, so the count is $\binom{m+n-1}{m-1}+\binom{m+n-1}m=\binom{m+n}m$ (Pascal).
+> - If $m=0$ or $n=0$ there is one path and $\binom{m+n}{m}=1$. (Dynamic-programming check for all $m,n\le12$.)
 
 > [!connection] Induction on something other than a number
-> The "$n$" of PMI need not be the obvious one. Induct on the **degree** of a polynomial ("a nonzero polynomial of degree $n$ has at most $n$ roots": factor out a root, apply the case $n-1$), on the **number of elements** of a set ($|\mathcal P(A)|=2^n$, PR01), on the **number of vertices** of a graph, on **dimension**, on the **length** of a formula (PA01). Choosing what to induct on is half the proof.
+> - The "$n$" of PMI need not be the obvious one.
+> - Induct on the **degree** of a polynomial ("a nonzero polynomial of degree $n$ has at most $n$ roots": factor out a root, apply the case $n-1$), on the **number of elements** of a set ($|\mathcal P(A)|=2^n$, PR01), on the **number of vertices** of a graph, on **dimension**, on the **length** of a formula (PA01).
+> - Choosing what to induct on is half the proof.
 
 ## 3. The main families of problems #quiz/pa-induction
 <span class="scope-extra-book">extra · book</span> *Sundstrom §4.1; AI notes §3.4* · <span class="scope-extra-beyond">extra · beyond</span> *the examples marked 🔵*
 
 > [!example] Sums and identities: $\sum_{k=1}^nk^3=\Big(\dfrac{n(n+1)}2\Big)^2$
-> Base $n=1$: $1=1$. Step: $\Big(\frac{k(k+1)}2\Big)^2+(k+1)^3=(k+1)^2\Big(\frac{k^2}4+k+1\Big)=(k+1)^2\frac{(k+2)^2}4=\Big(\frac{(k+1)(k+2)}2\Big)^2$. The same pattern (add the next term to the closed form and factor) proves $\sum k\cdot k!=(n+1)!-1$, $\sum k(k+1)=\frac{n(n+1)(n+2)}3$ and the geometric sum $1+r+\dots+r^n=\frac{r^{n+1}-1}{r-1}$. *Where do the closed forms come from?* Not from induction: from differences, a guess fitted to small cases, or a clever pairing. **Induction is the check, not the discovery.**
+> Base $n=1$: $1=1$.
+>
+> Step:
+>
+> $$
+> \begin{aligned}
+> \Big(\frac{k(k+1)}2\Big)^2+(k+1)^3&=(k+1)^2\Big(\frac{k^2}4+k+1\Big)\\
+> &=(k+1)^2\frac{(k+2)^2}4\\
+> &=\Big(\frac{(k+1)(k+2)}2\Big)^2
+> \end{aligned}.
+> $$
+>
+> The same pattern (add the next term to the closed form and factor) proves $\sum k\cdot k!=(n+1)!-1$, $\sum k(k+1)=\frac{n(n+1)(n+2)}3$ and the geometric sum $1+r+\dots+r^n=\frac{r^{n+1}-1}{r-1}$.
+>
+> *Where do the closed forms come from?* Not from induction: from differences, a guess fitted to small cases, or a clever pairing.
+>
+> **Induction is the check, not the discovery.**
 
 > [!example] Divisibility: $9\mid4^n+6n-1$ for every $n\ge1$ (🔵)
-> Base $n=1$: $4+6-1=9$. Step: write $4^{k+1}+6(k+1)-1=4\big(4^k+6k-1\big)+\big(6k+5-24k+4\big)=4\big(4^k+6k-1\big)+9(1-2k)$. Both terms are multiples of $9$ (the first by the hypothesis). The values $9,27,81,279,1053$ are all multiples of $9$. **Trick:** isolate $4\times$ the hypothesis, and show the *remainder* is divisible too.
+> - Base $n=1$: $4+6-1=9$.
+> - Step: write
+>
+>   $$
+>   \begin{aligned}
+>   4^{k+1}+6(k+1)-1&=4\big(4^k+6k-1\big)+\big(6k+5-24k+4\big)\\
+>   &=4\big(4^k+6k-1\big)+9(1-2k)
+>   \end{aligned}.
+>   $$
+> - Both terms are multiples of $9$ (the first by the hypothesis). The values $9,27,81,279,1053$ are all multiples of $9$.
+> - **Trick:** isolate $4\times$ the hypothesis, and show the *remainder* is divisible too.
 
 > [!example] Inequalities (🔵)
 > - $\sum_{k=1}^n\dfrac1{\sqrt k}\ge\sqrt n$. Base: $1\ge1$. Step: it suffices that $\sqrt n+\frac1{\sqrt{n+1}}\ge\sqrt{n+1}$, i.e. $\frac1{\sqrt{n+1}}\ge\sqrt{n+1}-\sqrt n=\frac1{\sqrt{n+1}+\sqrt n}$, true because the denominator on the right is larger. ($n=100$: the sum is $18.59\ge10$.)
 > - $2^n>n^3$ for $n\ge10$. It **fails** for $n=2,\dots,9$ ($2^9=512<729$), so the base case is $n=10$ ($1024>1000$). Step for $k\ge10$: $2^{k+1}>2k^3\ge(k+1)^3$, the last because $\big(1+\tfrac1k\big)^3\le2$ once $k\ge4$ ($1.25^3=1.95$, but $\big(\tfrac43\big)^3=2.37$ for $k=3$).
 
 > [!key] 🔵 Strengthen the hypothesis
-> **Claim:** $s_n=\sum_{k=1}^n\dfrac1{k^2}<2$. A direct induction fails: $s_k<2$ gives only $s_{k+1}<2+\frac1{(k+1)^2}$, which is not $<2$; the hypothesis has **no room left** for the new term. **Fix:** prove the stronger $P(n):\ s_n\le2-\dfrac1n$. Base: $1\le1$. Step: $s_{k+1}\le2-\frac1k+\frac1{(k+1)^2}\le2-\frac1{k+1}$ because $\frac1{(k+1)^2}\le\frac1{k(k+1)}=\frac1k-\frac1{k+1}$. The stronger statement is easier to *use* in the step because its hypothesis is stronger. Lesson: **to prove more, assume more**. (Checked for $n\le3000$; the true limit is $\pi^2/6=1.645$, Figure PA8.1 B.)
+> - **Claim:** $s_n=\sum_{k=1}^n\dfrac1{k^2}<2$.
+> - A direct induction fails: $s_k<2$ gives only $s_{k+1}<2+\frac1{(k+1)^2}$, which is not $<2$; the hypothesis has **no room left** for the new term.
+> - **Fix:** prove the stronger $P(n):\ s_n\le2-\dfrac1n$. Base: $1\le1$. Step: $s_{k+1}\le2-\frac1k+\frac1{(k+1)^2}\le2-\frac1{k+1}$ because $\frac1{(k+1)^2}\le\frac1{k(k+1)}=\frac1k-\frac1{k+1}$.
+> - The stronger statement is easier to *use* in the step because its hypothesis is stronger. Lesson: **to prove more, assume more**. (Checked for $n\le3000$; the true limit is $\pi^2/6=1.645$, Figure PA8.1 B.)
 
 > [!example] 🔵 Counting and geometry
 > - **Lines in the plane.** $n$ lines, no two parallel and no three through one point, cut the plane into $L_n=\frac{n(n+1)}2+1$ regions. Step: the $(n+1)$-st line meets the $n$ old lines in $n$ distinct points, which cut it into $n+1$ pieces; each piece splits one old region in two, so $L_{n+1}=L_n+(n+1)$. ($1,2,4,7,11,16,22,29$.)
@@ -218,16 +263,43 @@ flowchart LR
 *Source: [[Assignment-8.pdf#page=2|Assignment 8]] Problems 6 and 7 (statements from the other tool's note [[intro-to-proofs/2026-10-22-assignment-8]]; Problems 1–5 of that sheet are cardinality, see [[PA04 Functions and Cardinality]]). Each proof follows the sheet's **four mandatory parts**: say what $P(n)$ is, prove the base case, assume $P(k)$ for an arbitrary $k\ge m$ and prove $P(k+1)$, state the conclusion by PMI. All identities were checked by machine (`scripts/quiz_numbers.py`).* #quiz/pa-induction
 
 > [!example] Problem 6(a): $\sum_{i=1}^n(2i-1)=n^2$
-> $P(n)$: that equality. **Base** $n=1$: $1=1^2$. **Step:** assume $P(k)$. Then $\sum_{i=1}^{k+1}(2i-1)=k^2+(2k+1)=(k+1)^2$. **Conclusion:** $P(n)$ for all $n\in\mathbb N$ by PMI.
+> $P(n)$: that equality.
+>
+> **Base** $n=1$: $1=1^2$.
+>
+> **Step:** assume $P(k)$.
+>
+> Then
+>
+> $$
+> \begin{aligned}
+> \sum_{i=1}^{k+1}(2i-1)&=k^2+(2k+1)\\
+> &=(k+1)^2
+> \end{aligned}.
+> $$
+>
+> **Conclusion:** $P(n)$ for all $n\in\mathbb N$ by PMI.
 
 > [!example] Problem 6(b): $\sum_{i=1}^ni\cdot i!=(n+1)!-1$
-> **Base** $n=1$: $1\cdot1!=1=2!-1$. **Step:** $\sum_{i=1}^{k+1}i\cdot i!=\big((k+1)!-1\big)+(k+1)(k+1)!=(k+1)!\,(1+k+1)-1=(k+2)!-1$.
+> **Base** $n=1$:
+>
+> $$
+> 1\cdot1!=1=2!-1.
+> $$
+>
+> **Step:** $\sum_{i=1}^{k+1}i\cdot i!=\big((k+1)!-1\big)+(k+1)(k+1)!=(k+1)!\,(1+k+1)-1=(k+2)!-1$.
 
 > [!example] Problem 6(c): $6\mid n^3+5n$
-> **Base** $n=1$: $6$. **Step:** $(k+1)^3+5(k+1)=\big(k^3+5k\big)+3k(k+1)+6$. The first bracket is divisible by $6$ (hypothesis), $k(k+1)$ is even so $3k(k+1)$ is divisible by $6$, and $6$ is. *(The other tool's note writes this identity without the final $+6$; with $k=1$ the left side is $18$ and "$k^3+5k+3k(k+1)$" is $12$, so the $+6$ is needed. It does not affect the conclusion because $6\mid6$.)*
+> - **Base** $n=1$: $6$.
+> - **Step:** $(k+1)^3+5(k+1)=\big(k^3+5k\big)+3k(k+1)+6$. The first bracket is divisible by $6$ (hypothesis), $k(k+1)$ is even so $3k(k+1)$ is divisible by $6$, and $6$ is.
+> - *(The other tool's note writes this identity without the final $+6$; with $k=1$ the left side is $18$ and "$k^3+5k+3k(k+1)$" is $12$, so the $+6$ is needed. It does not affect the conclusion because $6\mid6$.)*
 
 > [!example] Problem 6(d): $2^n>n^2$ for every integer $n\ge5$ (extended PMI, base $m=5$)
 > **Base** $n=5$: $32>25$. (The base cannot be earlier: $2^2=4=2^2$, $2^3=8<9$, $2^4=16=4^2$, so $P(2),P(3),P(4)$ are false.) **Step** ($k\ge5$): $2^{k+1}=2\cdot2^k>2k^2$, and $2k^2\ge(k+1)^2\iff k^2-2k-1\ge0$, which holds for $k\ge3$ (at $k=5$: $14>0$). So $2^{k+1}>(k+1)^2$.
 
 > [!example] Problem 7: what induction does *not* prove
-> **(a)** "Theorem": $n=n+1$ for all $n$. The **step is valid**: if $k=k+1$ then adding $1$ gives $k+1=(k+1)+1$. But $P(1)$: $1=2$ is false, so no base case, and the induction proves nothing. *Lesson: the step alone is worthless.* **(b)** For $x\in\mathbb Q$ let $P(x)$ be "$x\ge1$": $P(1)$ is true and $P(x)\Rightarrow P(x+1)$ for every $x\in\mathbb Q$. This does **not** show every rational is $\ge1$: PMI is a statement about subsets of $\mathbb N$ ("if $1\in S$ and $k\in S\Rightarrow k+1\in S$ then $S=\mathbb N$"); starting from $1$ and adding $1$ reaches only $\{1,2,3,\dots\}$, never $\tfrac12$ or $0$. The set $\{x\in\mathbb Q:x\ge1\}$ is closed under $+1$ and contains $1$, and it is not $\mathbb Q$: **$\mathbb Q$ has no "successor from a start" structure** (it is dense and has no first element; see [[PA16 Peano's Axioms and the Natural Numbers]], axiom P3).
+> - **(a)** "Theorem": $n=n+1$ for all $n$. The **step is valid**: if $k=k+1$ then adding $1$ gives $k+1=(k+1)+1$.
+> - But $P(1)$: $1=2$ is false, so no base case, and the induction proves nothing.
+> - *Lesson: the step alone is worthless.* **(b)** For $x\in\mathbb Q$ let $P(x)$ be "$x\ge1$": $P(1)$ is true and $P(x)\Rightarrow P(x+1)$ for every $x\in\mathbb Q$.
+> - This does **not** show every rational is $\ge1$: PMI is a statement about subsets of $\mathbb N$ ("if $1\in S$ and $k\in S\Rightarrow k+1\in S$ then $S=\mathbb N$"); starting from $1$ and adding $1$ reaches only $\{1,2,3,\dots\}$, never $\tfrac12$ or $0$.
+> - The set $\{x\in\mathbb Q:x\ge1\}$ is closed under $+1$ and contains $1$, and it is not $\mathbb Q$: **$\mathbb Q$ has no "successor from a start" structure** (it is dense and has no first element; see [[PA16 Peano's Axioms and the Natural Numbers]], axiom P3).

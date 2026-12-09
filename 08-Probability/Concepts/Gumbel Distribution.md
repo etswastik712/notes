@@ -16,7 +16,13 @@ tags: [subject/probability, type/concept, taught, extra/beyond, src/lecture-note
 > 🟢 **taught (as a homework problem):** Homework 2 Q2 ([[Week2_notes.pdf#page=5|Week 2, p.5]]): the cdf and the limit of $M_n-\ln n$. · 🔵 **extra · beyond:** mean, variance, return periods, the extreme-value theorem.
 
 > [!definition] Definition
-> $Y=-\ln X$, $X\sim\mathrm{Expo}(1)$: $F(y)=e^{-e^{-y}}$, $f(y)=e^{-y}e^{-e^{-y}}$. If $X_i$ are i.i.d. Expo$(1)$ and $M_n=\max X_i$: $P[M_n-\ln n\le y]=\big(1-\tfrac{e^{-y}}n\big)^n\to e^{-e^{-y}}$.
+> $Y=-\ln X$, $X\sim\mathrm{Expo}(1)$: $F(y)=e^{-e^{-y}}$, $f(y)=e^{-y}e^{-e^{-y}}$.
+>
+> If $X_i$ are i.i.d. Expo$(1)$ and $M_n=\max X_i$:
+>
+> $$
+> P[M_n-\ln n\le y]=\big(1-\tfrac{e^{-y}}n\big)^n\to e^{-e^{-y}}.
+> $$
 
 > [!intuition] In one picture
 > The law of the largest of many exponential-tailed values, once you subtract $\ln n$: the shape of floods, record rainfalls and record highs.

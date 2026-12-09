@@ -22,7 +22,8 @@ tags: [subject/diff-geometry, type/concept, taught, extra/book, src/lecture-note
 > [!intuition] In one picture
 > Topology forces smoothness: a subgroup that is merely a closed set is automatically cut out by a linear subspace of $\mathfrak g$ near $e$.
 
-Closed: $SL(n)$, $O(n)$, $U(n)$, centres, $\mathbb Z\subset\mathbb R$, the circle $\{(2t,3t)\}\subset T^2$. Not closed: $\mathbb Q\subset\mathbb R$, the dense line in $T^2$. HW9 Q6: the closure of any Lie subgroup is an embedded Lie subgroup, so a Lie subgroup is embedded or dense in an embedded one.
+- Closed: $SL(n)$, $O(n)$, $U(n)$, centres, $\mathbb Z\subset\mathbb R$, the circle $\{(2t,3t)\}\subset T^2$. Not closed: $\mathbb Q\subset\mathbb R$, the dense line in $T^2$.
+- HW9 Q6: the closure of any Lie subgroup is an embedded Lie subgroup, so a Lie subgroup is embedded or dense in an embedded one.
 
 Used in: [[DM15 Closed Subgroups and the Lie Correspondence]], [[DM08 Lie Groups]]. Related: [[Lie Subgroup]] · [[Trotter Product Formula]] · [[Exponential Map]] · [[Embedded Submanifold]].
 

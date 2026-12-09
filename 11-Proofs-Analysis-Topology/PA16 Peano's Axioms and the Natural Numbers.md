@@ -18,7 +18,12 @@ tags: [subject/analysis, type/chapter, taught, extra/beyond, src/lecture-notes, 
 <span class="scope-taught">taught · in syllabus (Lecture 25)</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!warning] Scope of this chapter (added 2026-11-12)
-> New source: the **Lecture 25 handout** ([[L-25.pdf]], 3 pages, Supriya Pisolkar; read in full this session; the other tool's note is [[intro-to-proofs/2026-11-10-peano-s-axioms|Peano's axioms]]). It answers the question left open in Lecture 24 ("$\mathbb N$ was taken as given and PMI accepted as a fact"): **where does induction come from?** The handout takes $(N,1,s)$ with three axioms and *derives* addition, order, multiplication and (what Lecture 24 used) the two facts behind PMI ⇔ WOP. PA05 §5 only mentioned Peano in one line and PA08–PA10 take $+$, $<$ and $\mathbb N$ as known; so this is a **new chapter** (new-material rule). The proofs of Theorems 3–5 and Lemma 1 are the handout's; commutativity, cancellation, $a+z\ne a$, and the five exercises are **proved here in full** (the handout lists them without proof, `🔵`). Every statement was also **checked by brute force** on $\{1,\dots,40\}$ with arithmetic built only from the successor (`scripts/pa16_numbers.py`). Lecture 24 itself is not in the folder.
+> - New source: the **Lecture 25 handout** ([[L-25.pdf]], 3 pages, Supriya Pisolkar; read in full this session; the other tool's note is [[intro-to-proofs/2026-11-10-peano-s-axioms|Peano's axioms]]).
+> - It answers the question left open in Lecture 24 ("$\mathbb N$ was taken as given and PMI accepted as a fact"): **where does induction come from?** The handout takes $(N,1,s)$ with three axioms and *derives* addition, order, multiplication and (what Lecture 24 used) the two facts behind PMI ⇔ WOP.
+> - PA05 §5 only mentioned Peano in one line and PA08–PA10 take $+$, $<$ and $\mathbb N$ as known; so this is a **new chapter** (new-material rule).
+> - The proofs of Theorems 3–5 and Lemma 1 are the handout's; commutativity, cancellation, $a+z\ne a$, and the five exercises are **proved here in full** (the handout lists them without proof, `🔵`).
+> - Every statement was also **checked by brute force** on $\{1,\dots,40\}$ with arithmetic built only from the successor (`scripts/pa16_numbers.py`).
+> - Lecture 24 itself is not in the folder.
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
 > 🟢 **Taught (Lecture 25)**
@@ -72,7 +77,13 @@ $N$, $1$ and $s$ are **not assumed to be anything in advance**; "1" is a name fo
 - $X=\mathbb N\cup\mathbb N'$ ($\mathbb N'=\{1',2',\dots\}$ a disjoint copy), $s(n)=n+1$, $s(n')=(n+1)'$: (P1), (P2) hold; $S=\mathbb N$ satisfies $1\in S$, $s(S)\subseteq S$ but $S\ne X$: **(P3) fails**. The second copy is a "number line you can never reach from 1".
 
 > [!example] Why no finite set is a Peano system 🔵
-> If $N$ is finite and $s$ is injective then $s$ is a **bijection** of $N$ (an injection of a finite set into itself is onto), so $1\in\mathrm{Im}(s)$ and (P1) fails. Check: on $\{1,2,3\}$ with $1\to2\to3\to1$ the axioms read $(\text{P1},\text{P2},\text{P3})=(\text{False},\text{True},\text{True})$. So a Peano system is **infinite**: that is what (P1)+(P2) buy, and (P3) says it is the *smallest* such thing.
+> - If $N$ is finite and $s$ is injective then $s$ is a **bijection** of $N$ (an injection of a finite set into itself is onto), so $1\in\mathrm{Im}(s)$ and (P1) fails.
+> - Check: on $\{1,2,3\}$ with $1\to2\to3\to1$ the axioms read
+>
+>   $$
+>   (\text{P1},\text{P2},\text{P3})=(\text{False},\text{True},\text{True}).
+>   $$
+> - So a Peano system is **infinite**: that is what (P1)+(P2) buy, and (P3) says it is the *smallest* such thing.
 
 ## 2. The predecessor lemma
 <span class="scope-taught">taught</span> *Lecture 25 p. 1*
@@ -96,13 +107,18 @@ $N$, $1$ and $s$ are **not assumed to be anything in advance**; "1" is a name fo
 > "Adding 1 = successor once; adding $s(m)$ = add $m$, then successor once more." *Example:* with $2=s(1)$, $3=s(2)$, $4=s(3)$: $2+2=2+s(1)=s(2+1)=s(s(2))=s(3)=4$. Two rules suffice because of (P3): the set of $m$ for which $n+m$ is specified contains 1 and is closed under $s$. That the values **fit into a single well-defined function** $N\times N\to N$ is the **Recursion Theorem**, taken as given ([[PA09 Strong Induction and Recursion]]). Writing $m+1$ for $s(m)$, the second rule reads $\boxed{n+(m+1)=(n+m)+1}$: a **definition, not associativity**: it says what adding $m+1$ means, and is the base case of Theorem 4.
 
 > [!theorem] Theorem 3 (handout): $1+n=n+1$
-> Induction on $n$. $n=1$: both sides are $1+1$. If $1+k=k+1$, then $1+(k+1)=(1+k)+1=(k+1)+1$: the first equality is the second rule ($n=1$, $m=k$), the second substitutes the hypothesis. $\square$
+> - Induction on $n$. $n=1$: both sides are $1+1$. If $1+k=k+1$, then $1+(k+1)=(1+k)+1=(k+1)+1$: the first equality is the second rule ($n=1$, $m=k$), the second substitutes the hypothesis.
+> - $\square$
 
 > [!theorem] Theorem 4 (handout): associativity, $(a+b)+c=a+(b+c)$
-> Fix $a,b$; induct on $c$. $c=1$: $(a+b)+1=a+(b+1)$ is the second rule ($n=a$, $m=b$). Step: $(a+b)+(c+1)=((a+b)+c)+1=(a+(b+c))+1=a+((b+c)+1)=a+(b+(c+1))$, by the second rule ($n=a+b$, $m=c$); the hypothesis, substituted; the second rule ($n=a$, $m=b+c$) read right to left; the second rule ($n=b$, $m=c$) inside the parentheses. $\square$
+> - Fix $a,b$; induct on $c$. $c=1$: $(a+b)+1=a+(b+1)$ is the second rule ($n=a$, $m=b$).
+> - Step: $(a+b)+(c+1)=((a+b)+c)+1=(a+(b+c))+1=a+((b+c)+1)=a+(b+(c+1))$, by the second rule ($n=a+b$, $m=c$); the hypothesis, substituted; the second rule ($n=a$, $m=b+c$) read right to left; the second rule ($n=b$, $m=c$) inside the parentheses.
+> - $\square$
 
 > [!key] Commutativity, $a+b=b+a$ 🔵 (listed in the handout, proved here)
-> Induct on $b$. $b=1$: $a+1=1+a$ is Theorem 3. Step: $a+(b+1)=(a+b)+1=(b+a)+1=b+(a+1)=b+(1+a)=(b+1)+a$: second rule; hypothesis; second rule ($n=b$, $m=a$) right to left; Theorem 3 ($a+1=1+a$); Theorem 4 ($b+(1+a)=(b+1)+a$). $\square$
+> - Induct on $b$. $b=1$: $a+1=1+a$ is Theorem 3.
+> - Step: $a+(b+1)=(a+b)+1=(b+a)+1=b+(a+1)=b+(1+a)=(b+1)+a$: second rule; hypothesis; second rule ($n=b$, $m=a$) right to left; Theorem 3 ($a+1=1+a$); Theorem 4 ($b+(1+a)=(b+1)+a$).
+> - $\square$
 
 > [!key] Cancellation, $a+c=b+c\Rightarrow a=b$ 🔵 (uses (P2))
 > Induct on $c$. $c=1$: $a+1=b+1$ means $s(a)=s(b)$, so $a=b$ by (P2). Step: $a+(c+1)=b+(c+1)$ gives $s(a+c)=s(b+c)$, so $a+c=b+c$ by (P2), so $a=b$ by the hypothesis. $\square$
@@ -121,7 +137,9 @@ $N$, $1$ and $s$ are **not assumed to be anything in advance**; "1" is a name fo
 Theorem 5 and Lemma 1 are the two facts used in Lecture 24 to prove **WOP from PMI**; so **PMI ⇔ WOP now rests only on (P1)–(P3) and the definitions of $+$ and $<$** ([[PA10 Well-Ordering and Well-Ordered Pairs]] §2). Checked: Theorem 5 for all $a,b\le40$; trichotomy (exactly one of $a<b$, $a=b$, $b<a$) for all pairs $\le30$.
 
 > [!theorem] Lemma 🔵: $a+z\ne a$ for all $a,z$ (this contains $s(n)\ne n$)
-> Induct on $a$. $a=1$: $1+z=1$ is impossible: for $z=1$, $1+1=s(1)\ne1$ by (P1); for $z=y+1$, $1+(y+1)=s(1+y)\ne1$ by (P1). Step: suppose $(a+1)+z=a+1$. Then $(a+1)+z=a+(1+z)=a+(z+1)=(a+z)+1$ (Theorems 4, 3, second rule), so $s(a+z)=s(a)$ and by (P2) $a+z=a$, contradicting the hypothesis. $\square$
+> - Induct on $a$. $a=1$: $1+z=1$ is impossible: for $z=1$, $1+1=s(1)\ne1$ by (P1); for $z=y+1$, $1+(y+1)=s(1+y)\ne1$ by (P1).
+> - Step: suppose $(a+1)+z=a+1$. Then $(a+1)+z=a+(1+z)=a+(z+1)=(a+z)+1$ (Theorems 4, 3, second rule), so $s(a+z)=s(a)$ and by (P2) $a+z=a$, contradicting the hypothesis.
+> - $\square$
 
 **Exercises (d), (e) of the handout, proved** 🔵.
 - **(d) No $n$ satisfies $n<1$.** If $1=n+x$: $x=1$ gives $1=s(n)$, contradicting (P1); $x=y+1$ gives $1=(n+y)+1=s(n+y)$, again (P1). $\square$

@@ -10,7 +10,12 @@ trust_tier: agent_written
 > [!result] Source note
 > A mathematical relationship equating the inter-orbital bond angle between equivalent s-p hybrid orbitals to their fractional s and p characters.
 
-$$\cos \theta = \frac{S}{S - 1} = \frac{P - 1}{P}$$
+$$
+\begin{aligned}
+\cos \theta&=\frac{S}{S - 1}\\
+&=\frac{P - 1}{P}
+\end{aligned}
+$$
 
 ## Links
 - used-in:: [[zettel/hybridization]] — It derives quantitative fractional orbital contributions from observed or geometric inter-orbital angles

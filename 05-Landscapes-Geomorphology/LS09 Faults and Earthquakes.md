@@ -57,14 +57,22 @@ flowchart LR
 
 
 > [!derivation] Derivation · 🔵 Extra (not derived in the slides): Coulomb failure and Anderson's fault angles
-> **1.** Failure on a plane occurs when $\tau=C+f\sigma_n$ (slide 52). Using the Mohr circle of (16), at failure the circle of radius $\tfrac12(\sigma_1-\sigma_3)$ touches the straight line $\tau=C+\sigma_n\tan\phi$ ($f=\tan\phi$) at a single point; the radius from the centre to the tangent point is perpendicular to the line, so it makes angle $90^\circ+\phi$ with the $\sigma_n$ axis. That angle equals $2\theta$ in (16), hence the plane whose normal makes $\theta=45^\circ+\phi/2$ with $\sigma_1$ fails first; the plane itself makes
+> **1.** Failure on a plane occurs when $\tau=C+f\sigma_n$ (slide 52).
+>
+> - Using the Mohr circle of (16), at failure the circle of radius $\tfrac12(\sigma_1-\sigma_3)$ touches the straight line $\tau=C+\sigma_n\tan\phi$ ($f=\tan\phi$) at a single point; the radius from the centre to the tangent point is perpendicular to the line, so it makes angle $90^\circ+\phi$ with the $\sigma_n$ axis.
+> - That angle equals $2\theta$ in (16), hence the plane whose normal makes $\theta=45^\circ+\phi/2$ with $\sigma_1$ fails first; the plane itself makes
 >
 >
 > $$
 > \beta=\frac\pi2-\theta=45^\circ-\frac\phi2\quad\text{with }\sigma_1 .
 > $$
 >
-> **2.** For $f=0.6$ ($\phi=31^\circ$): $\beta\approx30^\circ$. From the geometry of the circle, $\sin\phi=\dfrac{\tfrac12(\sigma_1-\sigma_3)}{\tfrac12(\sigma_1+\sigma_3)+C\cot\phi}$; for $C=0$: $\sigma_1/\sigma_3=(1+\sin\phi)/(1-\sin\phi)=3.1$ ($f=0.6$) or $4.7$ ($f=0.85$, Byerlee): the maximum stress ratio a fractured crust can sustain. **Anderson's theory**: the earth's surface is free, so it carries no shear traction and the vertical direction is a principal axis. Three cases: (i) $\sigma_1$ vertical $\Rightarrow$ the fault plane is $30^\circ$ from vertical, dip $60^\circ$: *normal fault*; (ii) $\sigma_3$ vertical $\Rightarrow$ plane $30^\circ$ from horizontal: *thrust* (low angle); (iii) $\sigma_2$ vertical $\Rightarrow$ vertical plane: *strike-slip*. Thrusts are thus low-angle, normal faults steep — as on slide 85 and the World Stress Map regimes of slide 70.
+> **2.** For $f=0.6$ ($\phi=31^\circ$): $\beta\approx30^\circ$.
+>
+> - From the geometry of the circle, $\sin\phi=\dfrac{\tfrac12(\sigma_1-\sigma_3)}{\tfrac12(\sigma_1+\sigma_3)+C\cot\phi}$; for $C=0$: $\sigma_1/\sigma_3=(1+\sin\phi)/(1-\sin\phi)=3.1$ ($f=0.6$) or $4.7$ ($f=0.85$, Byerlee): the maximum stress ratio a fractured crust can sustain.
+> - **Anderson's theory**: the earth's surface is free, so it carries no shear traction and the vertical direction is a principal axis.
+> - Three cases: (i) $\sigma_1$ vertical $\Rightarrow$ the fault plane is $30^\circ$ from vertical, dip $60^\circ$: *normal fault*; (ii) $\sigma_3$ vertical $\Rightarrow$ plane $30^\circ$ from horizontal: *thrust* (low angle); (iii) $\sigma_2$ vertical $\Rightarrow$ vertical plane: *strike-slip*.
+> - Thrusts are thus low-angle, normal faults steep — as on slide 85 and the World Stress Map regimes of slide 70.
 
 
 ![[ls_fig19.png]]
@@ -82,7 +90,10 @@ flowchart LR
 
 
 > [!derivation] Derivation · 🟢 In the slides: Slide 86: block–spring model of an earthquake cycle
-> The driver moves at $u_0$; the spring force on the block is $F_k=k(u_0t-x)$. *Stick*: the block is at rest as long as $F_k<F_s$ (static friction). *Slip*: when $F_k=F_s$ at $t=t_s$ the block starts to move against the smaller dynamic friction $F_d<F_s$ (the essence: friction weakens once slip begins). Take the driver's advance during the rapid slip as negligible. Then $m\ddot x=k(u_0t_s-x)-F_d$. Let $x_e=u_0t_s-F_d/k$ be the position where spring and dynamic friction balance and $\xi=x-x_e$: $m\ddot\xi=-k\xi$. At the start $\xi(0)=x_s-x_e=-(F_s-F_d)/k$ (from $F_k=F_s$) and $\dot\xi(0)=0$, so
+> - The driver moves at $u_0$; the spring force on the block is $F_k=k(u_0t-x)$. *Stick*: the block is at rest as long as $F_k<F_s$ (static friction).
+> - *Slip*: when $F_k=F_s$ at $t=t_s$ the block starts to move against the smaller dynamic friction $F_d<F_s$ (the essence: friction weakens once slip begins).
+> - Take the driver's advance during the rapid slip as negligible. Then $m\ddot x=k(u_0t_s-x)-F_d$. Let $x_e=u_0t_s-F_d/k$ be the position where spring and dynamic friction balance and $\xi=x-x_e$: $m\ddot\xi=-k\xi$.
+> - At the start $\xi(0)=x_s-x_e=-(F_s-F_d)/k$ (from $F_k=F_s$) and $\dot\xi(0)=0$, so
 >
 >
 > $$
@@ -118,7 +129,9 @@ flowchart LR
 
 
 > [!example] 🧮 Worked example: San Andreas Fault (slides 87)
-> Slide 87 (A&A Fig. 4.9): a stream channel crossing the fault has been offset right-laterally; an older, abandoned segment allows the long-term rate to be found: offset $D_1$ accumulated in time $T_1$ gives the slip rate $D_1/T_1$; at Wallace Creek $D_1=130$ m and $T_1=3800$ yr give $34 \mathrm{mm yr^{-1}}$. Slide 87 (Fig. 4.11): the palaeoseismic record at Pallett Creek, dated by well-preserved organic layers, shows $\sim12$ events (black bars: age ranges) in $\sim2000$ years, with the last being the 1857 Fort Tejon earthquake and an average recurrence interval of $145\pm8$ yr. Slip per event, from the model above ($\Delta=u_0T$): $34 \mathrm{mm yr^{-1}}\times145 \mathrm{yr}=4.9$ m, in line with the offsets of a few metres seen in large strike-slip earthquakes.
+> - Slide 87 (A&A Fig. 4.9): a stream channel crossing the fault has been offset right-laterally; an older, abandoned segment allows the long-term rate to be found: offset $D_1$ accumulated in time $T_1$ gives the slip rate $D_1/T_1$; at Wallace Creek $D_1=130$ m and $T_1=3800$ yr give $34 \mathrm{mm yr^{-1}}$.
+> - Slide 87 (Fig. 4.11): the palaeoseismic record at Pallett Creek, dated by well-preserved organic layers, shows $\sim12$ events (black bars: age ranges) in $\sim2000$ years, with the last being the 1857 Fort Tejon earthquake and an average recurrence interval of $145\pm8$ yr.
+> - Slip per event, from the model above ($\Delta=u_0T$): $34 \mathrm{mm yr^{-1}}\times145 \mathrm{yr}=4.9$ m, in line with the offsets of a few metres seen in large strike-slip earthquakes.
 
 
 > [!derivation] Derivation · 🔵 Extra (not derived in the slides): Seismic moment and moment magnitude
@@ -154,7 +167,9 @@ flowchart LR
 
 
 > [!example] 🖼 Reading the diagram: Slide 88: vertical displacement patterns of finite faults (A&A Figs. 4.2, 4.8)
-> Top: for a dip-slip fault (normal fault dipping $60^\circ$) the surface is uplifted on the footwall side and down-dropped on the hanging-wall side (profile with a sign change at the fault trace, amplitude cm); centre: the map of the vertical displacement field, a pair of lobes (red up, blue down) closing at the two ends of the fault where slip tapers to zero. The two lobed diagrams on the right plot further components of the displacement field around the fault (see the A&A figure caption), again alternating in sign. The message written on the slide: *faults are finite in size, so a transform fault can create topography*: the quadrants around the tips are alternately uplifted and depressed, so repeated events build ridges and depressions even though the average slip is horizontal.
+> - Top: for a dip-slip fault (normal fault dipping $60^\circ$) the surface is uplifted on the footwall side and down-dropped on the hanging-wall side (profile with a sign change at the fault trace, amplitude cm); centre: the map of the vertical displacement field, a pair of lobes (red up, blue down) closing at the two ends of the fault where slip tapers to zero.
+> - The two lobed diagrams on the right plot further components of the displacement field around the fault (see the A&A figure caption), again alternating in sign.
+> - The message written on the slide: *faults are finite in size, so a transform fault can create topography*: the quadrants around the tips are alternately uplifted and depressed, so repeated events build ridges and depressions even though the average slip is horizontal.
 
 
 > [!derivation] Derivation · 🔵 Extra (not derived in the slides): InSAR: why one colour cycle is $\lambda/2$
@@ -174,7 +189,9 @@ flowchart LR
 
 
 > [!example] 🖼 Reading the diagram: Slide 89: the East African Rift and normal-fault growth
-> Left: Google-Earth view of the Horn of Africa (Red Sea, Gulf of Aden, Afar, East African Rift). Middle: block diagram: normal faulting, extension, hanging wall drops relative to footwall, forming a scarp and a basin (lake). Right (A&A Fig. 4.5, after Cowie 1998): (a) many small fault segments each with an elliptical slip profile; (b) growth enhances slip in overlap zones; (c) linkage: a few large faults take all the slip and abandon the others. An observed empirical result (quoted): the maximum slip $d$ scales with fault length $L$ as $d\approx\gamma L$, $\gamma\sim10^{-2}$–$10^{-1}$.
+> - Left: Google-Earth view of the Horn of Africa (Red Sea, Gulf of Aden, Afar, East African Rift). Middle: block diagram: normal faulting, extension, hanging wall drops relative to footwall, forming a scarp and a basin (lake).
+> - Right (A&A Fig. 4.5, after Cowie 1998): (a) many small fault segments each with an elliptical slip profile; (b) growth enhances slip in overlap zones; (c) linkage: a few large faults take all the slip and abandon the others.
+> - An observed empirical result (quoted): the maximum slip $d$ scales with fault length $L$ as $d\approx\gamma L$, $\gamma\sim10^{-2}$–$10^{-1}$.
 
 
 **Thrust faults** (slide 91): compression makes the hanging wall move *up* relative to the footwall (a low-angle reverse fault, Fig. above). The Himalaya is the largest example, treated next.
@@ -187,11 +204,17 @@ flowchart LR
 
 
 > [!example] 🖼 Reading the diagram: Slide 91: map and section
-> The map (Wikipedia) divides the Himalaya into E–W belts: **Lesser Himalaya** (yellow), the **High Himalayan Crystalline Sequence** (orange), the **Tethys Himalaya** (blue), the Indus–Yarlung **suture zone**/ophiolites (green), the **Trans-Himalaya** batholith (red), and **leucogranites** (black), with the **Main Central Thrust (MCT)** and **Main Boundary Thrust (MBT)**. The cross-section (A&A) at the bottom shows India (dark arrow) underthrusting beneath Tibet along the **Main Himalayan Thrust**; a stack of thrusts developed in sequence, each step towards the south (foreland): **MCT** $\sim23$–$12$ Ma, **MBT** $\sim11$–$5$ Ma, **Main Frontal Thrust (MFT)** $\sim2$ Ma to present. Depth axis: $0$ to $-100$ km (Moho at $\sim70$ km beneath Himalaya).
+> - The map (Wikipedia) divides the Himalaya into E–W belts: **Lesser Himalaya** (yellow), the **High Himalayan Crystalline Sequence** (orange), the **Tethys Himalaya** (blue), the Indus–Yarlung **suture zone**/ophiolites (green), the **Trans-Himalaya** batholith (red), and **leucogranites** (black), with the **Main Central Thrust (MCT)** and **Main Boundary Thrust (MBT)**.
+> - The cross-section (A&A) at the bottom shows India (dark arrow) underthrusting beneath Tibet along the **Main Himalayan Thrust**; a stack of thrusts developed in sequence, each step towards the south (foreland): **MCT** $\sim23$–$12$ Ma, **MBT** $\sim11$–$5$ Ma, **Main Frontal Thrust (MFT)** $\sim2$ Ma to present.
+> - Depth axis: $0$ to $-100$ km (Moho at $\sim70$ km beneath Himalaya).
 
 
 > [!derivation] Derivation · 🔵 Extra (not derived in the slides): From terrace ages to uplift and fault slip
-> **1.** Slide 92 shows the recent Himalayan uplift ($10^{3}$–$10^{4}$ yr) recorded by river terraces of the Sutlej (labels T1, T2, T3, T4, T6; ages $2.2$, $6.1$, $9.1$ ka on the plot). A river cuts a strath, is then lifted and incises a new one: the height $H_t$ of a terrace above the modern riverbed divided by its age $t$ is the rock-uplift rate if the river's own incision keeps pace with uplift: $u=H_t/t$. Example: $H_t=22$ m at $2.2$ ka: $u=10 \mathrm{mm yr^{-1}}$, the peak of the uplift-rate profile (panel b, $\sim10$ mm yr$^{-1}$ at $\sim5$–$10$ km north of the MFT). Panel (c): a rigid hanging wall moving up a ramp of dip $\theta$ at slip rate $d$ rises at $u=d\sin\theta$ and shifts horizontally at $d\cos\theta$.
+> **1.** Slide 92 shows the recent Himalayan uplift ($10^{3}$–$10^{4}$ yr) recorded by river terraces of the Sutlej (labels T1, T2, T3, T4, T6; ages $2.2$, $6.1$, $9.1$ ka on the plot).
+>
+> - A river cuts a strath, is then lifted and incises a new one: the height $H_t$ of a terrace above the modern riverbed divided by its age $t$ is the rock-uplift rate if the river's own incision keeps pace with uplift: $u=H_t/t$.
+> - Example: $H_t=22$ m at $2.2$ ka: $u=10 \mathrm{mm yr^{-1}}$, the peak of the uplift-rate profile (panel b, $\sim10$ mm yr$^{-1}$ at $\sim5$–$10$ km north of the MFT).
+> - Panel (c): a rigid hanging wall moving up a ramp of dip $\theta$ at slip rate $d$ rises at $u=d\sin\theta$ and shifts horizontally at $d\cos\theta$.
 >
 > **2.** With $d=21.5$ mm yr$^{-1}$ (convergence absorbed by the MFT, slide) and $u=10$ mm yr$^{-1}$: $\sin\theta=0.47$, $\theta=28^\circ$, just the dip predicted by Anderson theory for a thrust.
 
@@ -200,11 +223,17 @@ flowchart LR
 
 
 > [!example] 🖼 Reading the diagram: Slide 93: the seismic cycle in the Himalaya (Gorkha 2015, $10^{0}$–$10^{2}$ yr)
-> The upper panel of (a) tabulates behaviours along the section from the Gangetic plain (S) to Tibet (N); (b) plots against distance from the MFT (km): the topography (grey), long-term net structural uplift rate (blue steps), interseismic uplift rate from InSAR (thin blue), denudation rate (purple: high at the front), co-seismic (red: Gorkha, slip $\sim$ metres, uplift over the rupture and subsidence to the north) and post-seismic movement, and the “interseismic locking line” at $\sim100$ km. Between the locking line and the MFT the fault is locked and stores strain (surface goes up slowly, like the block–spring model between events); north of it the fault creeps continuously. In the earthquake the locked patch slips, uplifting the region above it. Over many cycles the net uplift is $\sum$ interseismic $+\sum$ coseismic movements, which must equal the long-term uplift pattern.
+> - The upper panel of (a) tabulates behaviours along the section from the Gangetic plain (S) to Tibet (N); (b) plots against distance from the MFT (km): the topography (grey), long-term net structural uplift rate (blue steps), interseismic uplift rate from InSAR (thin blue), denudation rate (purple: high at the front), co-seismic (red: Gorkha, slip $\sim$ metres, uplift over the rupture and subsidence to the north) and post-seismic movement, and the “interseismic locking line” at $\sim100$ km.
+> - Between the locking line and the MFT the fault is locked and stores strain (surface goes up slowly, like the block–spring model between events); north of it the fault creeps continuously.
+> - In the earthquake the locked patch slips, uplifting the region above it. Over many cycles the net uplift is $\sum$ interseismic $+\sum$ coseismic movements, which must equal the long-term uplift pattern.
 
 
 > [!example] ❓ Question on the slides: Slide 94: pending mega-earthquakes? “aseismic creep”?
-> Great earthquakes recur where strain has accumulated. If plate convergence $V_c\approx20$ mm yr$^{-1}$ is accommodated on a fault segment that has not ruptured for $T_\mathrm{elapsed}$ years, the slip deficit is $D_\mathrm{def}=\chi V_cT_\mathrm{elapsed}$ where $\chi\le1$ is the fraction of convergence stored elastically (seismic coupling). A&A Fig. 4.21 shows for the Himalayan arc, coloured yellow, the “slip potential” (m) of segments from Kabul to Bhutan with the maximum magnitude ($7.6$–$8.6$) each could produce, together with historical events (1505, 1555, 1803, 1833, 1905, 1934, 1950) and the population centres at risk. Example: a segment $200\times100$ km unbroken for $500$ yr at $\chi=1$: $D_\mathrm{def}=0.02\times500=10$ m, $M_0=3\times10^{10}\times2\times10^{10}\times10=6\times10^{21}$ N m, $M_w=8.4$. If part of the convergence is taken up by *aseismic creep* or by many small earthquakes, $\chi<1$ and the potential is smaller ($\chi=0.5$ gives $M_w=8.2$); geodetic data show the Himalayan front is largely locked ($\chi\approx1$) up-dip of the locking line, creeping below — the “(?)” on the slide is the question of how much is in fact unlocked.
+> - Great earthquakes recur where strain has accumulated.
+> - If plate convergence $V_c\approx20$ mm yr$^{-1}$ is accommodated on a fault segment that has not ruptured for $T_\mathrm{elapsed}$ years, the slip deficit is $D_\mathrm{def}=\chi V_cT_\mathrm{elapsed}$ where $\chi\le1$ is the fraction of convergence stored elastically (seismic coupling).
+> - A&A Fig. 4.21 shows for the Himalayan arc, coloured yellow, the “slip potential” (m) of segments from Kabul to Bhutan with the maximum magnitude ($7.6$–$8.6$) each could produce, together with historical events (1505, 1555, 1803, 1833, 1905, 1934, 1950) and the population centres at risk.
+> - Example: a segment $200\times100$ km unbroken for $500$ yr at $\chi=1$: $D_\mathrm{def}=0.02\times500=10$ m, $M_0=3\times10^{10}\times2\times10^{10}\times10=6\times10^{21}$ N m, $M_w=8.4$.
+> - If part of the convergence is taken up by *aseismic creep* or by many small earthquakes, $\chi<1$ and the potential is smaller ($\chi=0.5$ gives $M_w=8.2$); geodetic data show the Himalayan front is largely locked ($\chi\approx1$) up-dip of the locking line, creeping below — the “(?)” on the slide is the question of how much is in fact unlocked.
 
 ## Further slides explained one by one
 <span class="scope-taught">taught</span> *the slides of this chapter's range that carry no derivation of their own; each image is followed by what it shows*

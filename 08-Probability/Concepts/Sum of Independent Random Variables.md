@@ -16,7 +16,8 @@ tags: [subject/probability, type/concept, taught, extra/book, src/lecture-notes,
 > 🟢 **taught:** the formula $f_{X+Y}(z)=\int f_X(x)f_Y(z-x)\mathrm dx$ is quoted on [[hw4.pdf#page=1|Homework 4]]; the MGF route is PR06. 🟡 the derivation from the cdf (Ross §6.3).
 
 > [!result] Key facts
-> Independent $X,Y$: $f_{X+Y}=f_X*f_Y$ (continuous), $p_{X+Y}(s)=\sum_kp_X(k)p_Y(s-k)$ (discrete), $M_{X+Y}=M_XM_Y$. Means and variances add. Closed families: normal, Poisson, Gamma with a common rate, Cauchy (scales add).
+> - Independent $X,Y$: $f_{X+Y}=f_X*f_Y$ (continuous), $p_{X+Y}(s)=\sum_kp_X(k)p_Y(s-k)$ (discrete), $M_{X+Y}=M_XM_Y$.
+> - Means and variances add. Closed families: normal, Poisson, Gamma with a common rate, Cauchy (scales add).
 
 > [!intuition] In one picture
 > To reach $z$ the first variable must be $x$ and the second exactly $z-x$: add up all the ways, each weighted by its likelihood.

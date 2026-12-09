@@ -26,7 +26,8 @@ $$\Big(\bigcup_iE_i\Big)^c=\bigcap_iE_i^c,\qquad\Big(\bigcap_iE_i\Big)^c=\bigcup
 "Not (A or B)" is "not A and not B": the complement trick for "at least one" events (see [[Inclusion-Exclusion Principle]]).
 
 ## Examples from class
-Three coin tosses: $S=\{HHH,\dots,TTT\}$ with 8 points. Two dice: 36 ordered pairs; "the sum is even" has 18, "the sum is divisible by 3" has 12. A light bulb known to last at least 1000 h: $S=[1000,\infty)$, a continuous space.
+- Three coin tosses: $S=\{HHH,\dots,TTT\}$ with 8 points. Two dice: 36 ordered pairs; "the sum is even" has 18, "the sum is divisible by 3" has 12.
+- A light bulb known to last at least 1000 h: $S=[1000,\infty)$, a continuous space.
 
 > [!pitfall] Choose the space whose outcomes are equally likely
 > The sum of two dice can take 11 values but they are not equally likely; work in the 36 ordered pairs ([[Naive Definition of Probability]]).

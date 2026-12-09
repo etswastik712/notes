@@ -34,7 +34,8 @@ For large-scale flow only $+fv$ and $-fu$ survive, with the [[Coriolis Parameter
 **Numbers.** 40 m s⁻¹ jet at 45°: $4.1\times10^{-3}$ m s⁻² (≈ $4\times10^{-4}g$); 10 m s⁻¹ wind at 30°: $7.3\times10^{-4}$ m s⁻²; 100 m s⁻¹ shell over 100 km at 45°: 3.6 km deflection.
 
 > [!pitfall] Common mistakes
-> It does not accelerate a parcel, only turns it. A resting parcel feels none. "Right in the NH" is relative to the direction of motion. The factor is 2. It is not what makes bathtubs drain one way (Rossby number $\gg1$ there).
+> - It does not accelerate a parcel, only turns it. A resting parcel feels none. "Right in the NH" is relative to the direction of motion.
+> - The factor is 2. It is not what makes bathtubs drain one way (Rossby number $\gg1$ there).
 
 Used in: [[CL13 Horizontal Motion - Geostrophic Balance and Friction]] (geostrophic balance), [[CL11 Mean Meridional Circulation and Angular Momentum]] (ring of air), [[CL14 Observed Winds - Jets, Trades and the ITCZ]] (trades and westerlies). See [[Centrifugal Force and Effective Gravity]], [[Rotating Reference Frames]], [[Eotvos Effect]], [[Foucault Pendulum]].
 

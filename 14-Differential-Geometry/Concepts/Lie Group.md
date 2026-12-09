@@ -21,7 +21,8 @@ tags: [subject/diff-geometry, type/concept, taught, src/lecture-notes, src/book,
 > [!intuition] In one picture
 > A group of symmetries that can be varied continuously: a manifold in which multiplication and inversion are smooth maps.
 
-$\mathbb R^n$, $S^1$, $T^n$, $S^3=SU(2)$, $GL(n,\mathbb R)$, $SL$, $O(n)$, $SO(n)$, $U(n)$; not $S^2$ (not parallelizable). Every Lie group is parallelizable (left-invariant frame, [[DM11 The Lie Algebra of a Lie Group]]). Homogeneous: $L_g$ moves any point to any other ([[Left Translation]]).
+- $\mathbb R^n$, $S^1$, $T^n$, $S^3=SU(2)$, $GL(n,\mathbb R)$, $SL$, $O(n)$, $SO(n)$, $U(n)$; not $S^2$ (not parallelizable).
+- Every Lie group is parallelizable (left-invariant frame, [[DM11 The Lie Algebra of a Lie Group]]). Homogeneous: $L_g$ moves any point to any other ([[Left Translation]]).
 
 Used in: [[DM08 Lie Groups]], [[DM09 Group Actions and Semidirect Products]]. Related: [[Left Translation]] · [[Lie Group Homomorphism]] · [[Lie Subgroup]] · [[General Linear Group]].
 

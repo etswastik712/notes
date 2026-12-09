@@ -59,7 +59,9 @@ flowchart LR
 ## 1. Why the octet rule is not enough
 <span class="scope-taught">taught</span> *[[chem pre-ms .pdf#page=1|slide 1]]*
 
-The Lewis/octet picture fails in three ways: **(1) incomplete octets** ($\mathrm{LiCl}$, $\mathrm{BeH_2}$, $\mathrm{BCl_3}$), **(2) odd-electron molecules** (NO, $\mathrm{NO_2}$) and **(3) expanded octets** ($\mathrm{PCl_5}$, $\mathrm{SF_6}$, $\mathrm{H_2SO_4}$). It also cannot account for the **noble-gas compounds**, says nothing about **shape**, and says nothing about **relative stabilities or energies**. Three models repair this ([[Octet Rule and Its Limits]]): VSEPR for shape, valence bond (VB) theory for localised bonds and their energies, molecular orbital (MO) theory for delocalised orbitals, spectra and magnetism (Diagram CH1.1).
+- The Lewis/octet picture fails in three ways: **(1) incomplete octets** ($\mathrm{LiCl}$, $\mathrm{BeH_2}$, $\mathrm{BCl_3}$), **(2) odd-electron molecules** (NO, $\mathrm{NO_2}$) and **(3) expanded octets** ($\mathrm{PCl_5}$, $\mathrm{SF_6}$, $\mathrm{H_2SO_4}$).
+- It also cannot account for the **noble-gas compounds**, says nothing about **shape**, and says nothing about **relative stabilities or energies**.
+- Three models repair this ([[Octet Rule and Its Limits]]): VSEPR for shape, valence bond (VB) theory for localised bonds and their energies, molecular orbital (MO) theory for delocalised orbitals, spectra and magnetism (Diagram CH1.1).
 
 ## 2. VSEPR: electron pairs repel
 <span class="scope-taught">taught</span> *slides 2–7, [[chem pre-ms .pdf#page=2|from slide 2]]* · <span class="scope-extra-book">extra · book</span> *Shriver and Atkins §2.3, PDF pp.63–66*
@@ -79,7 +81,9 @@ The Lewis/octet picture fails in three ways: **(1) incomplete octets** ($\mathrm
 **Steps** (slide 4): (1) count the valence electrons of the central and peripheral atoms that take part in bonding; (2) divide by two to get the electron pairs and read off the basic shape; (3) place the $\sigma$ bonds, lone pairs and multiple bonds; (4) a multiple bond is **one** region, along its $\sigma$ bond. The lecture's examples: $\mathrm{POCl_3}$ ($5+2+3=10$ electrons, minus one pair for the $\mathrm{P=O}$ double bond's second pair: **4 regions, tetrahedral**) and $\mathrm{SO_3^{2-}}$ ($6+6+2=14$ electrons, 7 pairs, minus 3 pairs for the three oxide ligands: 4 regions, basic tetrahedron, **trigonal pyramidal** shape).
 
 > [!derivation] Derivation · A counting formula for the steric number (consistent with slide 17)
-> The number of regions $Z$ around the central atom is $Z=\tfrac12\,(V+M+A-C)$, where $V$ = valence electrons of the central atom, $M$ = number of monovalent atoms (H, F, Cl, ...), $A$ = anion charge, $C$ = cation charge; divalent atoms such as O count as 0. Slide 17 writes it in exactly this form: $\mathrm{SO_4^{2-}}$: $Z=\frac{6+0+2-0}2=4$; $\mathrm{CO_3^{2-}}$: $\frac{4+0+2-0}2=3$; $\mathrm{H_2O}$: bonding pairs 2 and lone pairs $\frac{6-1\times2}2=2$. The number of lone pairs is $Z$ minus the number of atoms attached. Applied to 29 species it reproduces 28 observed shapes (the exception is deliberate, see the end of this section):
+> - The number of regions $Z$ around the central atom is $Z=\tfrac12\,(V+M+A-C)$, where $V$ = valence electrons of the central atom, $M$ = number of monovalent atoms (H, F, Cl, ...), $A$ = anion charge, $C$ = cation charge; divalent atoms such as O count as 0.
+> - Slide 17 writes it in exactly this form: $\mathrm{SO_4^{2-}}$: $Z=\frac{6+0+2-0}2=4$; $\mathrm{CO_3^{2-}}$: $\frac{4+0+2-0}2=3$; $\mathrm{H_2O}$: bonding pairs 2 and lone pairs $\frac{6-1\times2}2=2$.
+> - The number of lone pairs is $Z$ minus the number of atoms attached. Applied to 29 species it reproduces 28 observed shapes (the exception is deliberate, see the end of this section):
 >
 > | Species | $Z$ | Lone pairs | Shape |
 > |---|---|---|---|
@@ -112,7 +116,9 @@ The basic shape is then adjusted for the **unequal repulsions**: lone pair/lone 
 > ($(\mathrm{ll},\mathrm{lb})$ = number of 90° contacts; checked by enumerating all placements, `scripts/ch_numbers.py`.) This is a crude energy proxy, not a calculation, but it ranks the arrangements correctly because a lone pair/lone pair contact at 90° costs the most.
 
 > [!example] The slide's three trigonal-bipyramid-derived structures
-> Slide 6 lists axial F–S–F angles of $179^\circ,\ 178.5^\circ,\ 170^\circ$ and equatorial angles $103^\circ,\ 110^\circ,\ 97^\circ$ for three drawn structures. The structures are **images** (no labels in the text layer), so I cannot say which species they are; the trend shown is that the axial bonds bend **away** from the equatorial lone pair, and the angles fall below the ideal 180° and 120°. `[verify]` against the original slide.
+> - Slide 6 lists axial F–S–F angles of $179^\circ,\ 178.5^\circ,\ 170^\circ$ and equatorial angles $103^\circ,\ 110^\circ,\ 97^\circ$ for three drawn structures.
+> - The structures are **images** (no labels in the text layer), so I cannot say which species they are; the trend shown is that the axial bonds bend **away** from the equatorial lone pair, and the angles fall below the ideal 180° and 120°.
+> - `[verify]` against the original slide.
 
 ### 2.2 Summary of the lecture's rules (slide 7)
 Pairs minimise repulsion; ll $>$ lb $>$ bb; lone pairs make angles smaller than predicted and choose the **larger sites**; **double bonds occupy more space**; **electronegative substituents occupy less space** than electropositive ones (Bent's rule, §7); and **lone pairs are stereochemically less influential in heavy elements**: octahedral $[\mathrm{SeF_6}]^{2-}$ and $[\mathrm{TeCl_6}]^{2-}$ have a lone pair that sits in a spherical, non-directional $s$ orbital, whereas $[\mathrm{XeF_5}]^-$ is **pentagonal planar** with two axial lone pairs (steric number 7, $Z=\frac{8+5+1}2$). The counting formula gives $Z=7$ and one lone pair for $[\mathrm{SeF_6}]^{2-}$, so a purely "VSEPR" prediction would be a distorted octahedron; the observed regular octahedron is the one exception in the table ([[Lone Pair Stereochemical Activity]]).
@@ -134,7 +140,16 @@ VB theory is "the first quantum-mechanical theory of bonding", a way of writing 
 > By Pauli's principle only **paired spins** can be described by this (spatially symmetric) function; it is the $\sigma$ bond, which has cylindrical symmetry and zero orbital angular momentum about the axis ([[Heitler-London Wavefunction]]).
 
 > [!derivation] Derivation · Normalisation and the overlap integral (🔵)
-> **1.** With $S=\langle\chi_A|\chi_B\rangle$ and normalised $1s$ orbitals, $\langle\psi|\psi\rangle=2(1+S^2)$, so $N=1/\sqrt{2(1+S^2)}$.
+> **1.** Write $u=\chi_A(1)\chi_B(2)$ and $v=\chi_B(1)\chi_A(2)$. The spatial state above is $u+v$. The orbitals are normalised and real, and their overlap is $S=\langle\chi_A|\chi_B\rangle$. Each two-electron inner product factors into one integral per electron:
+> $$
+> \begin{aligned}
+> \langle u|u\rangle&=\langle\chi_A|\chi_A\rangle\langle\chi_B|\chi_B\rangle=1,\qquad \langle v|v\rangle=1,\\
+> \langle u|v\rangle&=\langle\chi_A|\chi_B\rangle\langle\chi_B|\chi_A\rangle=S^2=\langle v|u\rangle,\\
+> \|u+v\|^2&=1+S^2+S^2+1=2(1+S^2),\\
+> 1&=N^2\|u+v\|^2\quad\Longrightarrow\quad N=[2(1+S^2)]^{-1/2}.
+> \end{aligned}
+> $$
+> The two cross terms are why a pair of overlapping orbitals has a different normalisation from two orthogonal ones.
 >
 > **2.** For $1s$ orbitals $S(R)=e^{-R}\big(1+R+\tfrac{R^2}3\big)$ ($R$ in Bohr radii). I checked this closed form against a numerical 3-D integral: $S=0.858385,\ 0.752943,\ 0.586453,\ 0.189262$ at $R=1,\ 1.4,\ 2,\ 4\,a_0$ (identical to six digits).
 >
@@ -144,9 +159,12 @@ VB theory is "the first quantum-mechanical theory of bonding", a way of writing 
 
 **The energy curve** (slide 10, [[Shriver and Atkins Inorganic Chemistry 5th Ed.pdf#page=67|S&A p.40]]): the energy falls when the atoms are close enough for each electron to wander onto the other atom, and rises steeply at short range because of nuclear repulsion; "the deeper the minimum, the stronger the bond". The lecture quotes a dissociation energy of **4.5 eV (434 kJ/mol)** for $\mathrm H_2$ ($4.5\times96.485=434.2$ ✓).
 
-**$\mathrm N_2$ (slide 11).** Each N has $2s^22p_x^12p_y^12p_z^1$; take $z$ as the axis. Spin-pairing of the two opposed $2p_z$ electrons gives the $\sigma$ bond. The $2p_x$ and $2p_y$ orbitals are perpendicular to the axis, **cannot** give cylindrical $\sigma$ overlap, and overlap side-by-side to give **two $\pi$ bonds**: $\mathrm{N{\equiv}N}$ = one $\sigma$ + two $\pi$.
+- **$\mathrm N_2$ (slide 11).** Each N has $2s^22p_x^12p_y^12p_z^1$; take $z$ as the axis. Spin-pairing of the two opposed $2p_z$ electrons gives the $\sigma$ bond.
+- The $2p_x$ and $2p_y$ orbitals are perpendicular to the axis, **cannot** give cylindrical $\sigma$ overlap, and overlap side-by-side to give **two $\pi$ bonds**: $\mathrm{N{\equiv}N}$ = one $\sigma$ + two $\pi$.
 
-**The first problem (slide 12).** Each $\sigma$ bond forms by spin pairing of electrons in neighbouring atomic orbitals of the right symmetry. For $\mathrm{H_2O}$ ($2s^22p_x^22p_y^12p_z^1$) the two half-filled $2p$ orbitals are at 90°, so VB without refinement predicts $\mathrm{H{-}O{-}H}=90^\circ$; $\mathrm{NH_3}$ would also give 90°. The observed angles are 104.5° and 107°. The discrepancy is the reason for hybridisation.
+- **The first problem (slide 12).** Each $\sigma$ bond forms by spin pairing of electrons in neighbouring atomic orbitals of the right symmetry.
+- For $\mathrm{H_2O}$ ($2s^22p_x^22p_y^12p_z^1$) the two half-filled $2p$ orbitals are at 90°, so VB without refinement predicts $\mathrm{H{-}O{-}H}=90^\circ$; $\mathrm{NH_3}$ would also give 90°.
+- The observed angles are 104.5° and 107°. The discrepancy is the reason for hybridisation.
 
 ## 4. Promotion and hybridisation
 <span class="scope-taught">taught</span> *slides 13–17* · <span class="scope-extra-book">extra · book</span> *Shriver and Atkins Ch. 2, "Valence bond theory": promotion PDF p.68, hybridization p.69*
@@ -154,12 +172,15 @@ VB theory is "the first quantum-mechanical theory of bonding", a way of writing 
 > [!intuition] Hybrids are orbitals pointed at the bonds
 > Mixing $s$ and $p$ on one atom gives lobes that point towards the neighbours and overlap better than pure $s$ or $p$; the energy cost of promotion is repaid by the stronger bonds.
 
-**Promotion (slide 13).** Carbon's ground configuration $2s^22p^2$ suggests two bonds; $\mathrm{CH_4}$ needs four. Promoting an electron, $2s^22p^2\to2s^12p_x^12p_y^12p_z^1$, "requires an investment of energy, [but] it is worthwhile if the energy can be more than recovered from the greater strength of the number of bonds". For carbon the cost is small and is repaid by forming four bonds and by relieving the $2s$ electron–electron repulsion ([[Promotion Energy]]).
+- **Promotion (slide 13).** Carbon's ground configuration $2s^22p^2$ suggests two bonds; $\mathrm{CH_4}$ needs four.
+- Promoting an electron, $2s^22p^2\to2s^12p_x^12p_y^12p_z^1$, "requires an investment of energy, [but] it is worthwhile if the energy can be more than recovered from the greater strength of the number of bonds".
+- For carbon the cost is small and is repaid by forming four bonds and by relieving the $2s$ electron–electron repulsion ([[Promotion Energy]]).
 
 > [!key] Hybridisation (slide 14, the "ripples" picture)
 > For $\mathrm{AB_4}$ one would expect three equal bonds from $A\,2p$ and one different bond from $A\,2s$. All the evidence (bond length, strength, shape) says the four are **equivalent**. The electron density of the promoted atom is the same as that from each electron occupying a **hybrid** formed by interference of $A\,2s$ and $A\,2p$ (constructive and destructive interference of "ripples" gives four new shapes) ([[Hybridisation]]):
 > $$h_1=s+p_x+p_y+p_z,\quad h_2=s-p_x-p_y+p_z,\quad h_3=s-p_x+p_y-p_z,\quad h_4=s+p_x-p_y-p_z$$
-> each with a normalisation factor $\tfrac12$ (the slide omits it). Each is a large lobe along one corner of a tetrahedron plus a small lobe on the other side. The axes of the lobes make $\theta=\cos^{-1}(-\tfrac13)=109.47^\circ$.
+> - each with a normalisation factor $\tfrac12$ (the slide omits it). Each is a large lobe along one corner of a tetrahedron plus a small lobe on the other side.
+> - The axes of the lobes make $\theta=\cos^{-1}(-\tfrac13)=109.47^\circ$.
 
 > [!derivation] Derivation · Orthonormality and angles, checked (🔵)
 > **1.** The coefficient matrix $\tfrac12\begin{pmatrix}1&1&1&1\\1&-1&-1&1\\1&-1&1&-1\\1&1&-1&-1\end{pmatrix}$ satisfies $HH^{\mathsf T}=I$ (checked), so the four $sp^3$ hybrids are **orthonormal**, each is 25 % $s$ and 75 % $p$, and the $p$-direction vectors $(1,1,1),(-1,-1,1),(-1,1,-1),(1,-1,-1)$ all make $109.47^\circ$ with each other.
@@ -201,7 +222,10 @@ Most hybridisations give **equivalent** orbitals (identical $s$/$p$ composition 
 > ([[Coulson's Theorem]]). For $\mathrm{CH_4}$ ($S=0.25$): $\cos\theta=\frac{0.25}{-0.75}=-0.333$, $\theta=109.5^\circ$.
 
 > [!derivation] Derivation · Where it comes from (🔵)
-> Write two hybrids pointing along unit vectors $\hat a,\hat b$ at angle $\theta$: $h_a=\sqrt S\,s+\sqrt P\,p_{\hat a}$ and $h_b=\sqrt S\,s+\sqrt P\,p_{\hat b}$, where $p_{\hat a}$ is the $p$ orbital along $\hat a$. They must be **orthogonal** (different orbitals of the same atom): $\langle h_a|h_b\rangle=S+P\,(\hat a\cdot\hat b)=S+(1-S)\cos\theta=0$, i.e. $\cos\theta=-S/(1-S)$. Limits: $S=\tfrac12$ gives $180^\circ$ ($sp$), $S=\tfrac13$ gives $120^\circ$ ($sp^2$), $S=\tfrac14$ gives $109.47^\circ$ ($sp^3$), $S=0$ gives $90^\circ$ (pure $p$) (Fig. CH1.1 A). Hybridisation index: $sp^n$ with $n=(1-S)/S$, so $n=1,2,3,\infty$.
+> - Write two hybrids pointing along unit vectors $\hat a,\hat b$ at angle $\theta$: $h_a=\sqrt S\,s+\sqrt P\,p_{\hat a}$ and $h_b=\sqrt S\,s+\sqrt P\,p_{\hat b}$, where $p_{\hat a}$ is the $p$ orbital along $\hat a$.
+> - They must be **orthogonal** (different orbitals of the same atom): $\langle h_a|h_b\rangle=S+P\,(\hat a\cdot\hat b)=S+(1-S)\cos\theta=0$, i.e. $\cos\theta=-S/(1-S)$.
+> - Limits: $S=\tfrac12$ gives $180^\circ$ ($sp$), $S=\tfrac13$ gives $120^\circ$ ($sp^2$), $S=\tfrac14$ gives $109.47^\circ$ ($sp^3$), $S=0$ gives $90^\circ$ (pure $p$) (Fig. CH1.1 A).
+> - Hybridisation index: $sp^n$ with $n=(1-S)/S$, so $n=1,2,3,\infty$.
 
 ![[fig_ch01_hybrids.png]]
 *Figure CH1.1. A: the angle between two equivalent hybrids against their $s$ character (Coulson); the water points are computed in the next callout. B: the polar shape $|h(\vartheta)|^2$ of $sp$, $sp^2$, $sp^3$ and $p$: less $s$ character, smaller back lobe. C: the angle falls as lone pairs are added to the tetrahedral family, with the $s$ character of the bonds.*
@@ -213,10 +237,17 @@ Most hybridisations give **equivalent** orbitals (identical $s$/$p$ composition 
 > (slide; exact values $S_{\rm lp}=0.2998$ and $115.35^\circ$). So the lone pairs are **$s$-richer** than the bonds. This is the result that makes Bent's rule (§7) quantitative.
 
 > [!example] Take-home 1: ammonia (my answer)
-> $\mathrm{NH_3}$ has three equivalent bonding hybrids and one lone pair. With $\angle\mathrm{HNH}=107^\circ$ (slide): $S_{\rm bond}=\frac{\cos107^\circ}{\cos107^\circ-1}=0.2262$, i.e. **22.6 % $s$, 77.4 % $p$** ($sp^{3.42}$). The lone pair takes what is left, $1-3(0.2262)=0.3214$: **32.1 % $s$, 67.9 % $p$** ($sp^{2.11}$). With the more precise $107.8^\circ$ (recalled, `[verify]`): bonds $23.4\%$ $s$, lone pair $29.8\%$ $s$. The lone pair is again the $s$-richer hybrid, which is why it is the **HOMO** and concentrated on N (the photoelectron assignment of CH03).
+> - $\mathrm{NH_3}$ has three equivalent bonding hybrids and one lone pair.
+> - With $\angle\mathrm{HNH}=107^\circ$ (slide): $S_{\rm bond}=\frac{\cos107^\circ}{\cos107^\circ-1}=0.2262$, i.e. **22.6 % $s$, 77.4 % $p$** ($sp^{3.42}$).
+> - The lone pair takes what is left, $1-3(0.2262)=0.3214$: **32.1 % $s$, 67.9 % $p$** ($sp^{2.11}$). With the more precise $107.8^\circ$ (recalled, `[verify]`): bonds $23.4\%$ $s$, lone pair $29.8\%$ $s$.
+> - The lone pair is again the $s$-richer hybrid, which is why it is the **HOMO** and concentrated on N (the photoelectron assignment of CH03).
 
 > [!example] Take-home 2: $\mathrm{CH_2F_2}$ with VSEPR and with Bent's rule (my answer)
-> **VSEPR:** four regions, tetrahedral; there is no lone pair, so the only effect is the different repulsion of the C–F and C–H bond pairs. **Bent's rule (§7):** the electronegative F draws the C–F bonding pair towards F and uses a carbon hybrid **poor in $s$** (more $p$); the C–H bonds therefore use hybrids **richer in $s$**. Poorer-$s$ hybrids close the angle (Coulson), richer-$s$ hybrids open it: **$\angle\mathrm{FCF}<109.5^\circ<\angle\mathrm{HCH}$**. Numbers: if $\angle\mathrm{FCF}=108.3^\circ$ (recalled `[verify]`), $S_{\rm CF}=0.239$, so the C–H hybrids have $S=\frac{1-2(0.239)}2=0.261$ and $\angle\mathrm{HCH}=110.7^\circ$. The literature value is larger (about $113^\circ$, recalled `[verify]`); the simple model gets the **direction** and the order of magnitude right, not the full size.
+> - **VSEPR:** four regions, tetrahedral; there is no lone pair, so the only effect is the different repulsion of the C–F and C–H bond pairs.
+> - **Bent's rule (§7):** the electronegative F draws the C–F bonding pair towards F and uses a carbon hybrid **poor in $s$** (more $p$); the C–H bonds therefore use hybrids **richer in $s$**.
+> - Poorer-$s$ hybrids close the angle (Coulson), richer-$s$ hybrids open it: **$\angle\mathrm{FCF}<109.5^\circ<\angle\mathrm{HCH}$**.
+> - Numbers: if $\angle\mathrm{FCF}=108.3^\circ$ (recalled `[verify]`), $S_{\rm CF}=0.239$, so the C–H hybrids have $S=\frac{1-2(0.239)}2=0.261$ and $\angle\mathrm{HCH}=110.7^\circ$.
+> - The literature value is larger (about $113^\circ$, recalled `[verify]`); the simple model gets the **direction** and the order of magnitude right, not the full size.
 
 > [!pitfall] Coulson's relation needs equivalent hybrids and pure $s$–$p$
 > If $d$ orbitals take part, or no two orbitals are equivalent (the trigonal bipyramid), "the calculation of $s$ and $p$ character is more difficult" (slide 22). There is no unique symmetric set of equivalent orbitals for five-coordination.
@@ -224,7 +255,10 @@ Most hybridisations give **equivalent** orbitals (identical $s$/$p$ composition 
 ## 6. Hypervalence
 <span class="scope-taught">taught</span> *slide 23*
 
-Period-2 elements obey the octet; later ones do not: P in $\mathrm{PCl_5}$ has 10 electrons, S in $\mathrm{SF_6}$ 12 ([[12-Inorganic-Chemistry/Concepts/Hypervalence|Hypervalence]]). The **traditional** explanation uses low-lying $d$ orbitals (P can exceed eight electrons by using $3d$). The lecture adds two cautions: the **absence of a $2d$ shell is not the only reason** the effect is rare in period 2 (**geometric difficulty of packing more than four atoms** round a small atom matters too), and **MO theory describes hypervalent compounds without invoking $d$-orbital participation** (CH03, $\mathrm{SF_6}$ by ligand-group orbitals). The modern view is that $d$ orbitals are energetically too high to be important.
+- Period-2 elements obey the octet; later ones do not: P in $\mathrm{PCl_5}$ has 10 electrons, S in $\mathrm{SF_6}$ 12 ([[12-Inorganic-Chemistry/Concepts/Hypervalence|Hypervalence]]).
+- The **traditional** explanation uses low-lying $d$ orbitals (P can exceed eight electrons by using $3d$).
+- The lecture adds two cautions: the **absence of a $2d$ shell is not the only reason** the effect is rare in period 2 (**geometric difficulty of packing more than four atoms** round a small atom matters too), and **MO theory describes hypervalent compounds without invoking $d$-orbital participation** (CH03, $\mathrm{SF_6}$ by ligand-group orbitals).
+- The modern view is that $d$ orbitals are energetically too high to be important.
 
 ## 7. Bent's rule and the energy of hybridisation
 <span class="scope-taught">taught</span> *slides 24–26* · <span class="scope-extra-beyond">extra · beyond</span> *the heavy-hydride numbers*
@@ -235,7 +269,13 @@ Period-2 elements obey the octet; later ones do not: P in $\mathrm{PCl_5}$ has 1
 > [!key] Bent's rule (slide 26)
 > **More electronegative substituents prefer hybrid orbitals with less $s$ character, and more electropositive substituents prefer hybrids with more $s$ character.** ([[Bent's Rule]])
 
-**The energy argument (slides 24–25).** The energy of a hybrid set is the **weighted average** of the energies of its atomic orbitals. For **carbon** a promotion energy is paid anyway, independent of the hybridisation, so $sp^3$ costs nothing extra. For **phosphorus** there is little or no promotion energy: hybridising raises the filled $3s$ and lowers the half-filled $3p$ for no gain. *Why the occupation matters:* each hybrid's energy is the weighted average of the $s$ and $p$ energies, so mixing changes the total only if the orbitals hold different numbers of electrons. In promoted carbon ($2s^12p^3$) every orbital holds one electron, so redistributing them into four equal hybrids leaves the total unchanged. In phosphorus ($3s^23p^3$) the $3s$ holds **two** electrons and each $3p$ **one**: mixing lifts the $s$ pair up towards the hybrid energy (two electrons raised) while lowering only one electron per $p$ orbital, so the total energy rises and must be repaid by better bonds. The "energy of hybridisation" is of the order of a bond energy (the lecture quotes **about 600 kJ/mol** to hybridise a central P atom, and higher for heavier congeners) and so decides structures; it is also why **some lone pairs prefer the spherical, non-directional $s$ orbital** to a hybrid.
+- **The energy argument (slides 24–25).** The energy of a hybrid set is the **weighted average** of the energies of its atomic orbitals.
+- For **carbon** a promotion energy is paid anyway, independent of the hybridisation, so $sp^3$ costs nothing extra.
+- For **phosphorus** there is little or no promotion energy: hybridising raises the filled $3s$ and lowers the half-filled $3p$ for no gain.
+- *Why the occupation matters:* each hybrid's energy is the weighted average of the $s$ and $p$ energies, so mixing changes the total only if the orbitals hold different numbers of electrons.
+- In promoted carbon ($2s^12p^3$) every orbital holds one electron, so redistributing them into four equal hybrids leaves the total unchanged.
+- In phosphorus ($3s^23p^3$) the $3s$ holds **two** electrons and each $3p$ **one**: mixing lifts the $s$ pair up towards the hybrid energy (two electrons raised) while lowering only one electron per $p$ orbital, so the total energy rises and must be repaid by better bonds.
+- The "energy of hybridisation" is of the order of a bond energy (the lecture quotes **about 600 kJ/mol** to hybridise a central P atom, and higher for heavier congeners) and so decides structures; it is also why **some lone pairs prefer the spherical, non-directional $s$ orbital** to a hybrid.
 
 - **High promotion energy and good overlap: $s$-rich hybrids. Poor overlap and low promotion energy: $p$-rich hybrids.**
 - The $sp^3d$ set can be viewed as $p_zd_{z^2}$ **axial** hybrids (two linear, weaker bonds) plus $sp_xp_y$ **equatorial** ($sp^2$, three trigonal, stronger bonds).
@@ -244,7 +284,10 @@ Period-2 elements obey the octet; later ones do not: P in $\mathrm{PCl_5}$ has 1
 > The more electronegative F occupies the **axial** ($dp$, 0 % $s$) positions, the less electronegative Cl the **equatorial** ($sp^2$, 33 % $s$) positions: $\mathrm{PCl_2F_3}$ has **two axial F**, one equatorial F and two equatorial Cl (the structure observed for this molecule). That is Bent's rule: F takes the orbitals with least $s$ character.
 
 > [!example] Heavy hydrides: nearly pure $p$ (🔵, computed)
-> With Coulson's relation and literature angles (recalled, `[verify]`): $\mathrm{NH_3}$ 107.8°: bonds $23.4\%$ $s$, lone pair $29.8\%$ $s$. $\mathrm{PH_3}$ 93.5°: bonds $5.8\%$ $s$ ($sp^{16}$), **lone pair $82.7\%$ $s$**. $\mathrm{AsH_3}$ 92.0°: bonds $3.4\%$ $s$, lone pair $89.9\%$ $s$. The bonds are almost pure $p$ (angles near 90°) and the lone pair is almost a pure, spherical $s$ orbital: the lecture's statements that P has no promotion energy to repay, and that lone pairs of heavy elements are "stereochemically less influential" ([[Lone Pair Stereochemical Activity]]). **Bent's rule in a single molecule:** $\mathrm{NF_3}$ (102.3°, recalled `[verify]`) has bonds of only $17.6\%$ $s$ against $23.4\%$ for $\mathrm{NH_3}$: F draws the bond towards itself, the N–F hybrids are $p$-richer, and the angle closes by about 5°.
+> - With Coulson's relation and literature angles (recalled, `[verify]`): $\mathrm{NH_3}$ 107.8°: bonds $23.4\%$ $s$, lone pair $29.8\%$ $s$.
+> - $\mathrm{PH_3}$ 93.5°: bonds $5.8\%$ $s$ ($sp^{16}$), **lone pair $82.7\%$ $s$**. $\mathrm{AsH_3}$ 92.0°: bonds $3.4\%$ $s$, lone pair $89.9\%$ $s$.
+> - The bonds are almost pure $p$ (angles near 90°) and the lone pair is almost a pure, spherical $s$ orbital: the lecture's statements that P has no promotion energy to repay, and that lone pairs of heavy elements are "stereochemically less influential" ([[Lone Pair Stereochemical Activity]]).
+> - **Bent's rule in a single molecule:** $\mathrm{NF_3}$ (102.3°, recalled `[verify]`) has bonds of only $17.6\%$ $s$ against $23.4\%$ for $\mathrm{NH_3}$: F draws the bond towards itself, the N–F hybrids are $p$-richer, and the angle closes by about 5°.
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: VSEPR in 3D: electron domains, lone pairs and molecular shape

@@ -21,7 +21,10 @@ tags: [subject/probability, type/concept, taught, extra/book, src/lecture-notes,
 > [!intuition] In one picture
 > Skewness says which tail is longer; kurtosis says how heavy both tails are compared with the normal.
 
-Normal: $0$, $0$. Exponential: $2$, $6$ (every $\lambda$; HW3 Q3: $E[(X-\mu)^3]=2/\lambda^3$, long right tail, scale-invariant). Uniform: $0$, $-1.2$. Bernoulli$(\tfrac12)$: $0$, $-2$. Poisson$(\lambda)$: $\lambda^{-1/2}$, $\lambda^{-1}$ ($3.2$: $0.559$, $0.3125$). Gumbel: $1.1395$, $2.4$. Symmetric laws have $\gamma_1=0$. For the oscillator, the position kurtosis $\langle x^4\rangle/\langle x^2\rangle^2$ is $3$ for $n=0$ and $\to1.5$ (arcsine) as $n\to\infty$ ([[Oscillator Expectation Values]]).
+- Normal: $0$, $0$. Exponential: $2$, $6$ (every $\lambda$; HW3 Q3: $E[(X-\mu)^3]=2/\lambda^3$, long right tail, scale-invariant).
+- Uniform: $0$, $-1.2$. Bernoulli$(\tfrac12)$: $0$, $-2$. Poisson$(\lambda)$: $\lambda^{-1/2}$, $\lambda^{-1}$ ($3.2$: $0.559$, $0.3125$).
+- Gumbel: $1.1395$, $2.4$. Symmetric laws have $\gamma_1=0$.
+- For the oscillator, the position kurtosis $\langle x^4\rangle/\langle x^2\rangle^2$ is $3$ for $n=0$ and $\to1.5$ (arcsine) as $n\to\infty$ ([[Oscillator Expectation Values]]).
 
 > [!pitfall] Which kurtosis?
 > Books differ by $3$: "kurtosis $=3$" (normal) versus "excess $=0$". The course's lecture uses the excess form; state the convention.

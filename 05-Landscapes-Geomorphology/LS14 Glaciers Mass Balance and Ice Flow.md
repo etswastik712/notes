@@ -46,10 +46,14 @@ flowchart LR
 
 
 > [!definition] Definition: Glacier terms
-> A *glacier* is a perennial body of ice that flows under its own weight. *Accumulation*: mass gain (snowfall, avalanching, refreezing). *Ablation*: mass loss (melt, sublimation, calving into water). The *specific mass balance* $b(x,t)$ is the net mass gain per unit area per year, expressed as thickness of ice or water equivalent (positive in the *accumulation zone*, negative in the *ablation zone*). The *equilibrium line* (ELA, equilibrium-line altitude) is the contour where $b=0$ averaged over a year.
+> - A *glacier* is a perennial body of ice that flows under its own weight. *Accumulation*: mass gain (snowfall, avalanching, refreezing).
+> - *Ablation*: mass loss (melt, sublimation, calving into water).
+> - The *specific mass balance* $b(x,t)$ is the net mass gain per unit area per year, expressed as thickness of ice or water equivalent (positive in the *accumulation zone*, negative in the *ablation zone*).
+> - The *equilibrium line* (ELA, equilibrium-line altitude) is the contour where $b=0$ averaged over a year.
 
 
-Slide 141: a glacier is a *non-equilibrium open system* with accumulation, flow and ablation. Its **steady state** (slide 141): *total accumulation $=$ total ablation $=$ the flux across the ELA*. The size of a glacier tracks the ELA, which varies with precipitation $P$, temperature $T$, radiation.
+- Slide 141: a glacier is a *non-equilibrium open system* with accumulation, flow and ablation. Its **steady state** (slide 141): *total accumulation $=$ total ablation $=$ the flux across the ELA*.
+- The size of a glacier tracks the ELA, which varies with precipitation $P$, temperature $T$, radiation.
 
 
 ![[pre_138.jpg|300]] ![[pre_139.jpg|300]] ![[pre_140.jpg|300]]
@@ -67,7 +71,9 @@ Slide 141: a glacier is a *non-equilibrium open system* with accumulation, flow 
 
 
 > [!example] 🧮 Worked example: Sea-level equivalent of the ice-age ice
-> Ocean area $A_o=3.6\times10^{14}$ m$^2$. The LGM sea level was $\sim120$ m lower, so water volume $V_w=120\times3.6\times10^{14}=4.3\times10^{16}$ m$^3$ was stored on land as ice of volume $V_i=V_w\rho_w/\rho_i=4.7\times10^{16}$ m$^3$ ($\approx47$ million km$^3$). Conversely, 
+> - Ocean area $A_o=3.6\times10^{14}$ m$^2$.
+> - The LGM sea level was $\sim120$ m lower, so water volume $V_w=120\times3.6\times10^{14}=4.3\times10^{16}$ m$^3$ was stored on land as ice of volume $V_i=V_w\rho_w/\rho_i=4.7\times10^{16}$ m$^3$ ($\approx47$ million km$^3$).
+> - Conversely, 
 >
 > $$
 > \Delta h_\mathrm{sea}=\rho_iV_i/(\rho_wA_o).
@@ -101,7 +107,9 @@ Slide 141: a glacier is a *non-equilibrium open system* with accumulation, flow 
 
 
 > [!example] 🧮 Worked example: A worked glacier
-> Uniform width $W=1$ km and $b(x)=\gamma(x_E-x)$ with $x_E=3$ km and balance gradient $\gamma=2 \mathrm{m yr^{-1} km^{-1}}$ ($=2\times10^{-3}$ yr$^{-1}$). Then $Q(x)=W\gamma (x_Ex-x^2/2)$, zero again at $x=2x_E=6$ km (terminus). $Q_\mathrm{max}=W\gamma x_E^2/2=10^3\times2\times10^{-3}\times(3\times10^3)^2/2=9\times10^6 \mathrm{m^3 yr^{-1}}$. With thickness $H=100$ m: $\bar u=Q/(WH)=90$ m yr$^{-1}$ at the ELA: the flux and the flow speed are linked (see §14.3).
+> - Uniform width $W=1$ km and $b(x)=\gamma(x_E-x)$ with $x_E=3$ km and balance gradient $\gamma=2 \mathrm{m yr^{-1} km^{-1}}$ ($=2\times10^{-3}$ yr$^{-1}$).
+> - Then $Q(x)=W\gamma (x_Ex-x^2/2)$, zero again at $x=2x_E=6$ km (terminus). $Q_\mathrm{max}=W\gamma x_E^2/2=10^3\times2\times10^{-3}\times(3\times10^3)^2/2=9\times10^6 \mathrm{m^3 yr^{-1}}$.
+> - With thickness $H=100$ m: $\bar u=Q/(WH)=90$ m yr$^{-1}$ at the ELA: the flux and the flow speed are linked (see §14.3).
 
 
 ![[ls_fig30.png]]
@@ -158,7 +166,10 @@ Slide 144: ice flows by *viscous deformation plus sliding at the bed*. It differ
 >
 > **4.** Discharge per unit width: $q=\int_0^HU \mathrm{d} z=\dfrac{A\tau_b^nH^2}{n+2}=\dfrac{A}{5}(\rho_ig\sin\theta)^3H^5$ for $n=3$.
 >
-> **5.** For $n=1$, $A=1/\mu$ this reduces to the Newtonian result. **Consequences**: (i) the effective viscosity $\mu_\mathrm{eff}=1/(A\tau^{n-1})$ *decreases* as stress increases: near the surface, where $\tau\to0$, the ice is a stiff plug; the deformation is concentrated near the bed (figure); (ii) $U_s\propto H^{n+1}\sin^n\theta$: doubling the thickness raises the speed $16\times$ for $n=3$ (against $4\times$ for Newtonian). *Numbers*: $H=200$ m, $\theta=3^\circ$: $\tau_b=917\times9.8\times0.0523\times200=94$ kPa; $U_s=\tfrac14(2.4\times10^{-24})(470)^3(200)^4=1.0\times10^{-7}$ m s$^{-1}=3$ m yr$^{-1}$; the effective viscosity at $\tau_b=10^5$ Pa is $1/(2.4\times10^{-24}\times10^{10})=4\times10^{13}$ Pa s.
+> **5.** For $n=1$, $A=1/\mu$ this reduces to the Newtonian result.
+>
+> - **Consequences**: (i) the effective viscosity $\mu_\mathrm{eff}=1/(A\tau^{n-1})$ *decreases* as stress increases: near the surface, where $\tau\to0$, the ice is a stiff plug; the deformation is concentrated near the bed (figure); (ii) $U_s\propto H^{n+1}\sin^n\theta$: doubling the thickness raises the speed $16\times$ for $n=3$ (against $4\times$ for Newtonian).
+> - *Numbers*: $H=200$ m, $\theta=3^\circ$: $\tau_b=917\times9.8\times0.0523\times200=94$ kPa; $U_s=\tfrac14(2.4\times10^{-24})(470)^3(200)^4=1.0\times10^{-7}$ m s$^{-1}=3$ m yr$^{-1}$; the effective viscosity at $\tau_b=10^5$ Pa is $1/(2.4\times10^{-24}\times10^{10})=4\times10^{13}$ Pa s.
 >
 > **6.** Since ice cannot support a shear stress $\gtrsim0.1$ MPa (flow rate becomes huge), $\tau_b\approx50$–$150$ kPa: glaciers adjust their thickness so that $H\approx\tau_b/(\rho_ig\sin\theta)$: $H\approx222$ m for $\theta=3^\circ$, $\tau_b=100$ kPa.
 >
@@ -214,7 +225,9 @@ Slide 144: ice flows by *viscous deformation plus sliding at the bed*. It differ
 ![[pre_144.jpg|520]]
 
 > [!example] 🖼 Reading the diagram: Slide 144: Ice flow: viscous deformation plus sliding
-> *Top left:* Newtonian viscous flow over an inclined plane: $dU/dz=\rho g\sin\theta\,(H-z)/\mu$ with parabolic profile $U(z)=(\rho g\sin\theta/\mu)(Hz-z^2/2)$ (A&A Eq. 8.8). *Below:* ice differs because it follows a power law with $n\approx3$ (Glen): $dU/dz=A\tau^n$, giving $U(z)=A[\rho g\sin\theta]^3[H^3z-\tfrac32z^2H^2+z^3H-\tfrac14z^4]$ (Eq. 8.16). *Right:* the sketch of an ice slab of thickness $H$ and width $w$ over planar bedrock with the velocity profile $u(z)$ made of a sliding part $U_s$ at the bed plus the deformation part $U_{\rm def}$, and the flux $Q_x$ into and out of the element (A&A Fig. 8.7).
+> - *Top left:* Newtonian viscous flow over an inclined plane: $dU/dz=\rho g\sin\theta\,(H-z)/\mu$ with parabolic profile $U(z)=(\rho g\sin\theta/\mu)(Hz-z^2/2)$ (A&A Eq. 8.8).
+> - *Below:* ice differs because it follows a power law with $n\approx3$ (Glen): $dU/dz=A\tau^n$, giving $U(z)=A[\rho g\sin\theta]^3[H^3z-\tfrac32z^2H^2+z^3H-\tfrac14z^4]$ (Eq. 8.16).
+> - *Right:* the sketch of an ice slab of thickness $H$ and width $w$ over planar bedrock with the velocity profile $u(z)$ made of a sliding part $U_s$ at the bed plus the deformation part $U_{\rm def}$, and the flux $Q_x$ into and out of the element (A&A Fig. 8.7).
 
 
 ## Rigour layer: ice-sheet profiles and glacial abrasion (A&A Ch. 8; added 2026-10-29)

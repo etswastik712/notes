@@ -14,7 +14,12 @@ $$\Psi = \frac{1}{\sqrt{2}} (\psi_+ + \psi_-)$$
 
 $$\hat{p}\psi_\pm = \pm \hbar k \psi_\pm$$
 
-$$E = \frac{p^2}{2m} = \frac{\hbar^2 k^2}{2m}$$
+$$
+\begin{aligned}
+E&=\frac{p^2}{2m}\\
+&=\frac{\hbar^2 k^2}{2m}
+\end{aligned}
+$$
 
 ## Links
 - example-of:: [[zettel/schrodinger-equation-linearity-and-superposition]] — Linear superposition of two solutions with degenerate energy eigenvalues E(+k) = E(-k) forms an overall stationary energy eigenstate

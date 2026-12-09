@@ -69,16 +69,25 @@ A&A (printed p.121, summary p.157) say it twice: "once again we find the utility
 > **4.** The **age** from a measurement of the remaining fraction is $t=\tau\ln(N_0/N)$.
 
 > [!example] 🧮 Radiocarbon in numbers
-> $t_{1/2}(^{14}\text{C})=5730$ yr, so $\lambda=1.21\times10^{-4}$ yr$^{-1}$, $\tau=8267$ yr. After 1, 2, 5, 9 half-lives: $\tfrac12,\ \tfrac14,\ 3\%,\ 0.2\%$ remain, at ages 5.7, 11.5, 28.7 and 51.6 kyr: the **practical limit of $\sim50$ kyr** is nine half-lives. A 1 % error in $N$ gives $\delta t=\tau\,\delta N/N=83$ yr whatever the age (413 yr for 5 %): relative errors in $N$ turn into *absolute* errors in $t$, independent of how old the sample is, until $N$ is so small that counting dominates.
+> - $t_{1/2}(^{14}\text{C})=5730$ yr, so $\lambda=1.21\times10^{-4}$ yr$^{-1}$, $\tau=8267$ yr.
+> - After 1, 2, 5, 9 half-lives: $\tfrac12,\ \tfrac14,\ 3\%,\ 0.2\%$ remain, at ages 5.7, 11.5, 28.7 and 51.6 kyr: the **practical limit of $\sim50$ kyr** is nine half-lives.
+> - A 1 % error in $N$ gives $\delta t=\tau\,\delta N/N=83$ yr whatever the age (413 yr for 5 %): relative errors in $N$ turn into *absolute* errors in $t$, independent of how old the sample is, until $N$ is so small that counting dominates.
 
 ### 2.2 Why decay is a probability problem
-The derivation above is the *expected* behaviour of a huge population. For one atom, "the probability of decaying in $dt$ is $\lambda dt$ whatever its age" is exactly the **memoryless property** ([[Memoryless Property]]) of the **exponential distribution** ([[Exponential Distribution]]): the lifetime $T$ is exponential, $P(T>t)=e^{-\lambda t}$, with mean $\tau=1/\lambda$ and $P(T>t_{1/2})=\tfrac12$. The *count* of decays in an interval, for a large sample, is **Poisson** ([[Poisson Distribution]]) with mean and variance both equal to $\lambda N\Delta t$, so counting $n$ events gives a relative error $1/\sqrt n$. I checked both by simulation: $2\times10^{5}$ atoms with exponential lifetimes, mean life 8231 yr (theory 8267) and surviving fraction 0.4982 after one half-life.
+- The derivation above is the *expected* behaviour of a huge population.
+- For one atom, "the probability of decaying in $dt$ is $\lambda dt$ whatever its age" is exactly the **memoryless property** ([[Memoryless Property]]) of the **exponential distribution** ([[Exponential Distribution]]): the lifetime $T$ is exponential, $P(T>t)=e^{-\lambda t}$, with mean $\tau=1/\lambda$ and $P(T>t_{1/2})=\tfrac12$.
+- The *count* of decays in an interval, for a large sample, is **Poisson** ([[Poisson Distribution]]) with mean and variance both equal to $\lambda N\Delta t$, so counting $n$ events gives a relative error $1/\sqrt n$.
+- I checked both by simulation: $2\times10^{5}$ atoms with exponential lifetimes, mean life 8231 yr (theory 8267) and surviving fraction 0.4982 after one half-life.
 
 > [!example] 🧮 Counting statistics: why accelerator mass spectrometry won
-> 1 g of modern carbon contains $5.0\times10^{22}$ atoms, of which a fraction $1.2\times10^{-12}$ are $^{14}$C: $N=6.0\times10^{10}$ atoms, with activity $\lambda N=0.23$ Bq $=13.8$ decays/min (the textbook value is about 13.6). Counting decays to **1 %** needs $10^{4}$ counts, $\mathbf{12}$ **hours** on a gram of carbon; to 5 %, 0.5 h; and old, low-activity samples take days or need grams. **AMS counts the atoms**, not their decays: 1 mg holds $6\times10^{7}$ atoms of $^{14}$C and the counting error is $1/\sqrt N\sim10^{-4}$, so milligram samples and 0.1 % statistics become possible (A&A p.134; the limit is then the machine and the blank).
+> - 1 g of modern carbon contains $5.0\times10^{22}$ atoms, of which a fraction $1.2\times10^{-12}$ are $^{14}$C: $N=6.0\times10^{10}$ atoms, with activity $\lambda N=0.23$ Bq $=13.8$ decays/min (the textbook value is about 13.6).
+> - Counting decays to **1 %** needs $10^{4}$ counts, $\mathbf{12}$ **hours** on a gram of carbon; to 5 %, 0.5 h; and old, low-activity samples take days or need grams.
+> - **AMS counts the atoms**, not their decays: 1 mg holds $6\times10^{7}$ atoms of $^{14}$C and the counting error is $1/\sqrt N\sim10^{-4}$, so milligram samples and 0.1 % statistics become possible (A&A p.134; the limit is then the machine and the blank).
 
 ## 3. Why the decay constant is constant: tunnelling
-Chemists and geologists use $\lambda$ as a fixed number: no known temperature, pressure or chemical environment changes the decay constant of an alpha or beta emitter by more than $\sim10^{-4}$ (electron-capture rates change slightly with the electron density at the nucleus). The reason is that $\lambda$ is set inside the nucleus. For **alpha decay** it is a **quantum tunnelling** rate ([[QM08 Quantum Tunnelling]], [[Gamow Factor]]): the alpha particle, of energy $Q$, rattles about inside the nucleus, hitting its edge at a rate $f\sim v/2R\sim10^{21}\ \text{s}^{-1}$, and each hit has the Gamow probability $e^{-2G}$ of tunnelling through the Coulomb barrier:
+- Chemists and geologists use $\lambda$ as a fixed number: no known temperature, pressure or chemical environment changes the decay constant of an alpha or beta emitter by more than $\sim10^{-4}$ (electron-capture rates change slightly with the electron density at the nucleus).
+- The reason is that $\lambda$ is set inside the nucleus.
+- For **alpha decay** it is a **quantum tunnelling** rate ([[QM08 Quantum Tunnelling]], [[Gamow Factor]]): the alpha particle, of energy $Q$, rattles about inside the nucleus, hitting its edge at a rate $f\sim v/2R\sim10^{21}\ \text{s}^{-1}$, and each hit has the Gamow probability $e^{-2G}$ of tunnelling through the Coulomb barrier:
 
 $$\lambda\approx f\,e^{-2G},\qquad G=\frac1\hbar\int_R^b\sqrt{2\mu\Big(\frac{2Z_de^2}{4\pi\varepsilon_0r}-Q\Big)}\,dr,\qquad b=\frac{2Z_de^2}{4\pi\varepsilon_0Q}.$$
 
@@ -93,7 +102,9 @@ $$\lambda\approx f\,e^{-2G},\qquad G=\frac1\hbar\int_R^b\sqrt{2\mu\Big(\frac{2Z_
 > | $^{222}$Rn | 5.590 | 60.8 | $7.5\times10^{4}$ s | 3.82 d | 0.23 |
 > | $^{212}$Po | 8.954 | 32.3 | $2.8\times10^{-8}$ s | $2.99\times10^{-7}$ s | 0.095 |
 >
-> **The model is within a factor of 3 to 10 of the observation for half-lives that span $\log_{10}(4.7\times10^{23})\approx24$ decades** (model span $1.7\times10^{24}$): the exponential in $G$ does all the work. A **10 % increase in $Q$ shortens the $^{238}$U half-life by a factor 2300** ($3\times10^{3}$): this is the **Geiger–Nuttall law**, and it explains why nuclear decay is a clock (the barrier is a property of the nucleus and the few-MeV energy of the alpha is insensitive to anything chemical) and why the same few elements give half-lives from nanoseconds ($^{212}$Po) to the age of the Earth ($^{238}$U). U–Pb dating of zircons ($^{238}$U, $^{235}$U) rests on this.
+> - **The model is within a factor of 3 to 10 of the observation for half-lives that span $\log_{10}(4.7\times10^{23})\approx24$ decades** (model span $1.7\times10^{24}$): the exponential in $G$ does all the work.
+> - A **10 % increase in $Q$ shortens the $^{238}$U half-life by a factor 2300** ($3\times10^{3}$): this is the **Geiger–Nuttall law**, and it explains why nuclear decay is a clock (the barrier is a property of the nucleus and the few-MeV energy of the alpha is insensitive to anything chemical) and why the same few elements give half-lives from nanoseconds ($^{212}$Po) to the age of the Earth ($^{238}$U).
+> - U–Pb dating of zircons ($^{238}$U, $^{235}$U) rests on this.
 
 ## 4. Cosmogenic nuclides: clocks that start when rock meets sky
 High-energy cosmic rays (mostly protons) strike the atmosphere and the top metre or so of rock; their secondary neutrons break nuclei apart (*spallation*) and make rare isotopes inside minerals. In **quartz** (SiO$_2$) the products $^{10}$Be (half-life 1.387 Myr) and $^{26}$Al (0.705 Myr) are not otherwise present, so a measured concentration is a clock for how long the rock has been near the surface (A&A pp.136–145; see also [[LS23 Bedrock Channels and River Incision]] §2).
@@ -103,7 +114,9 @@ Each reaction uses up energy, so the production rate falls off exponentially wit
 
 $$P(z)=P_0\,e^{-\rho z/\Lambda},\qquad\Lambda\approx160\ \text{g cm}^{-2}\ \Rightarrow\ z_*=\Lambda/\rho=59\ \text{cm in rock}\ (\rho=2.7).$$
 
-The rate also depends on altitude and latitude and on shielding by snow, water or topography. Each attenuation length of air removed multiplies the production by $e$: at 5 km altitude the air column is about 540 g/cm² instead of 1033 g/cm² at sea level, so production is higher by $e^{(1033-540)/160}\approx22$ (my arithmetic with a standard-atmosphere column mass, ignoring the geomagnetic latitude effect; `[verify]`); the surface rate for $^{10}$Be at sea level and high latitude is of order $5$ atoms g$^{-1}$yr$^{-1}$ (recalled, `[verify]`; calibrated in practice on surfaces of known age). At a depth of 0.6 m the production is 36 % of the surface value, at 1.2 m 13 %, at 3 m 0.6 %.
+- The rate also depends on altitude and latitude and on shielding by snow, water or topography.
+- Each attenuation length of air removed multiplies the production by $e$: at 5 km altitude the air column is about 540 g/cm² instead of 1033 g/cm² at sea level, so production is higher by $e^{(1033-540)/160}\approx22$ (my arithmetic with a standard-atmosphere column mass, ignoring the geomagnetic latitude effect; `[verify]`); the surface rate for $^{10}$Be at sea level and high latitude is of order $5$ atoms g$^{-1}$yr$^{-1}$ (recalled, `[verify]`; calibrated in practice on surfaces of known age).
+- At a depth of 0.6 m the production is 36 % of the surface value, at 1.2 m 13 %, at 3 m 0.6 %.
 
 ### 4.2 The balance equation
 > [!derivation] Derivation · 🟡 Extra · book + 🔵 checked: exposure age and erosion rate
@@ -131,10 +144,15 @@ The rate also depends on altitude and latitude and on shielding by snow, water o
 The geomorphic point (A&A pp.139–142): the **concentration in river sand** is the *catchment-average* of the concentrations on its hillslopes (sediment is a mixture), so a stream-sediment sample gives a basin-wide erosion rate averaged over $z_*/\varepsilon$, an extraordinarily useful number that no field measurement gave before ($10$–$10^{3}$ m/Myr is the usual range). Problems: *inheritance* (a surface exposed before the event being dated carries extra nuclides; A&A discuss LGM surfaces in the San Juan Mountains with twice the expected $^{10}$Be, interpreted as having lost less than 3 m in 30 kyr, $<0.1$ mm/yr: glaciers erode slowly in cold-based, hard-rock settings), shielding, and the uncertainty of the production rate.
 
 ### 4.3 Burial dating
-Quartz buried deeply enough to be shielded from cosmic rays stops producing nuclides, and both decay, but $^{26}$Al faster. The ratio falls as $R=R_0e^{-t/\tau}$ with $1/\tau=1/\tau_{26}-1/\tau_{10}$, $\tau=2.07$ Myr ([[LS23 Bedrock Channels and River Incision]] §2.1), $R_0\approx6.75$ (the production ratio). From a measured $R$: $t=\tau\ln(R_0/R)$; for $R=3,\ 1.5,\ 0.6$ the burial ages are $1.7,\ 3.1,\ 5.0$ Myr; the method dates cave sediments and glacial tills over $\sim0.5$–5 Myr, the gap between $^{14}$C and thermochronology.
+- Quartz buried deeply enough to be shielded from cosmic rays stops producing nuclides, and both decay, but $^{26}$Al faster.
+- The ratio falls as $R=R_0e^{-t/\tau}$ with $1/\tau=1/\tau_{26}-1/\tau_{10}$, $\tau=2.07$ Myr ([[LS23 Bedrock Channels and River Incision]] §2.1), $R_0\approx6.75$ (the production ratio).
+- From a measured $R$: $t=\tau\ln(R_0/R)$; for $R=3,\ 1.5,\ 0.6$ the burial ages are $1.7,\ 3.1,\ 5.0$ Myr; the method dates cave sediments and glacial tills over $\sim0.5$–5 Myr, the gap between $^{14}$C and thermochronology.
 
 ## 5. Thermochronology: clocks that start when rock cools
-Uranium and thorium in minerals such as apatite and zircon decay by chains of alpha emissions; each alpha particle becomes a **helium** atom, which **diffuses out** of the grain when it is warm. Fission of $^{238}$U leaves a **trail of lattice damage** (a *fission track*) which **anneals** when warm. In both, the clock "starts" when the mineral has cooled enough to keep its product, so the age is the *time since the rock cooled through a characteristic temperature*, the **closure temperature**. A&A quote about **110 °C for apatite fission tracks** and **75 °C for apatite (U–Th)/He**; $^{40}$Ar/$^{39}$Ar in micas and feldspar close at higher temperatures (A&A pp.146–152).
+- Uranium and thorium in minerals such as apatite and zircon decay by chains of alpha emissions; each alpha particle becomes a **helium** atom, which **diffuses out** of the grain when it is warm.
+- Fission of $^{238}$U leaves a **trail of lattice damage** (a *fission track*) which **anneals** when warm.
+- In both, the clock "starts" when the mineral has cooled enough to keep its product, so the age is the *time since the rock cooled through a characteristic temperature*, the **closure temperature**.
+- A&A quote about **110 °C for apatite fission tracks** and **75 °C for apatite (U–Th)/He**; $^{40}$Ar/$^{39}$Ar in micas and feldspar close at higher temperatures (A&A pp.146–152).
 
 ### 5.1 Dodson's closure temperature
 > [!derivation] Derivation · 🔵 Extra · beyond (iterated numerically): why a mineral "closes" at a temperature
@@ -157,10 +175,18 @@ Uranium and thorium in minerals such as apatite and zircon decay by chains of al
 so a factor of 10 in cooling rate shifts $T_c$ by $\sim16$ K. The agreement of the chosen 70 °C with A&A's 75 °C is therefore a *calibration*, not a test; what *is* tested is the structure, a weak logarithmic dependence.
 
 ### 5.2 From age to exhumation
-Rock cools because it is brought towards the cold surface by erosion. A closure temperature $T_c$ lies at depth $z_c=(T_c-T_s)/G$ for a geothermal gradient $G$ and surface temperature $T_s$, so an age $t$ means a mean exhumation rate $\varepsilon\approx z_c/t$. *Numbers:* an apatite He age of 4 Ma with $T_c=70\,^\circ$C, $T_s=10\,^\circ$C and $G=25\ ^\circ$C/km gives $z_c=2.4$ km and $\varepsilon=0.6$ mm/yr. This is the rate of exhumation of the *mountain range* ([[LS10 Folds Flexure and Mountain Building]], [[FR04 Building the Himalaya (Dal Zilio et al 2021)]]). A&A show it for the eastern margin of Tibet: slow cooling through the Mesozoic and early Cenozoic, with **rapid cooling in the Mio-Pliocene**, from several chronometers at once.
+- Rock cools because it is brought towards the cold surface by erosion.
+- A closure temperature $T_c$ lies at depth $z_c=(T_c-T_s)/G$ for a geothermal gradient $G$ and surface temperature $T_s$, so an age $t$ means a mean exhumation rate $\varepsilon\approx z_c/t$.
+- *Numbers:* an apatite He age of 4 Ma with $T_c=70\,^\circ$C, $T_s=10\,^\circ$C and $G=25\ ^\circ$C/km gives $z_c=2.4$ km and $\varepsilon=0.6$ mm/yr.
+- This is the rate of exhumation of the *mountain range* ([[LS10 Folds Flexure and Mountain Building]], [[FR04 Building the Himalaya (Dal Zilio et al 2021)]]).
+- A&A show it for the eastern margin of Tibet: slow cooling through the Mesozoic and early Cenozoic, with **rapid cooling in the Mio-Pliocene**, from several chronometers at once.
 
 ### 5.3 Heat conduction complicates it
-The assumption "horizontal isotherms" is fine for high-temperature systems, but at 70–110 °C **the Earth's surface bends the isotherms**: they are **compressed beneath valleys and expanded beneath ridges**, to depths of order twice the relief (A&A Fig. 6.45, Safran 2003). In A&A's example a valley-floor sample crosses the fission-track closure temperature at 4.5 Ma but the He closure at 2 Ma. The heat equation with erosion has a **Péclet number** $Pe=\varepsilon L/\kappa_T$ ($\kappa_T=10^{-6}$ m²/s $=31.6$ m²/yr): for $\varepsilon=1$ mm/yr and $L=10$ km, $Pe=0.32$; at 5 mm/yr, $1.6$, the regime in which rapid exhumation *advects* heat upward and compresses the isotherms ([[THX1 Diffusion Random Walks and the Heat Equation]] §6). The thermal diffusion time $L^2/\kappa_T$ is 32 kyr for 1 km, 3.2 Myr for 10 km and 317 Myr for 100 km (lithosphere). Modern codes solve heat and topography together (Braun 2005; Ehlers 2005).
+- The assumption "horizontal isotherms" is fine for high-temperature systems, but at 70–110 °C **the Earth's surface bends the isotherms**: they are **compressed beneath valleys and expanded beneath ridges**, to depths of order twice the relief (A&A Fig. 6.45, Safran 2003).
+- In A&A's example a valley-floor sample crosses the fission-track closure temperature at 4.5 Ma but the He closure at 2 Ma.
+- The heat equation with erosion has a **Péclet number** $Pe=\varepsilon L/\kappa_T$ ($\kappa_T=10^{-6}$ m²/s $=31.6$ m²/yr): for $\varepsilon=1$ mm/yr and $L=10$ km, $Pe=0.32$; at 5 mm/yr, $1.6$, the regime in which rapid exhumation *advects* heat upward and compresses the isotherms ([[THX1 Diffusion Random Walks and the Heat Equation]] §6).
+- The thermal diffusion time $L^2/\kappa_T$ is 32 kyr for 1 km, 3.2 Myr for 10 km and 317 Myr for 100 km (lithosphere).
+- Modern codes solve heat and topography together (Braun 2005; Ehlers 2005).
 
 ## 6. Choosing a clock
 | question | clock | principle | needs |

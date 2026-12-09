@@ -14,7 +14,9 @@ tags: [subject/group-theory, type/chapter, src/book, src/own-notes, status/draft
 ◀ [[Advanced Group Theory]] · [[GT06 Permutation Groups]] · [[Group Theory - Course Map|Course Map]]
 
 > [!info] Source and approach
-> Corresponds to K–S §6.6 ([[Kurzweil-Stellmacher_Theory of finite groups.pdf#page=158|PDF p.158]]); PDF page = printed page + 13. **Guide chapter**: the section text was not read. The reduction "maximal subgroup $\Rightarrow$ primitive action with kernel the core" is proved (it is Theorem 2.1 of GT06); the structure theorem for solvable primitive groups is stated.
+> - Corresponds to K–S §6.6 ([[Kurzweil-Stellmacher_Theory of finite groups.pdf#page=158|PDF p.158]]); PDF page = printed page + 13.
+> - **Guide chapter**: the section text was not read.
+> - The reduction "maximal subgroup $\Rightarrow$ primitive action with kernel the core" is proved (it is Theorem 2.1 of GT06); the structure theorem for solvable primitive groups is stated.
 
 > [!tip] Start here
 > - **The picture.** Every maximal subgroup $M$ of a finite group $G$ gives a *primitive permutation action* of $G$ on the cosets $G/M$; its kernel is the **core** $M_G$. So *the study of maximal subgroups is the study of primitive groups*. For solvable groups the answer is clean: a solvable primitive group is an **affine group** $V\rtimes H$ with $V$ an elementary Abelian group acted on faithfully and irreducibly by $H$.
@@ -40,7 +42,9 @@ tags: [subject/group-theory, type/chapter, src/book, src/own-notes, status/draft
 > *Examples (all consistent):* $S_3=C_3\rtimes C_2$ on 3 points; $A_4=V_4\rtimes C_3$ and $S_4=V_4\rtimes S_3$ on 4 points ($p^d=2^2$); $F_{20}=C_5\rtimes C_4$ and $D_5=C_5\rtimes C_2$ on 5 points; $AGL(d,p)=\mathbb F_p^d\rtimes GL_d(p)$ on $p^d$ points. The non-solvable primitive groups ($A_n$, $S_n$ on $n$ points, ...) are the subject of the O'Nan–Scott theorem (outside this vault).
 
 > [!connection] In other subjects
-> **Crystals:** a space group is $\mathbb Z^3\rtimes P$, an *affine* group of exactly this shape (translations normal, point group acting); the classification of finite primitive affine groups is the finite-field version of the classification of crystal systems. **Landscapes and GIS:** the affine maps of the plane acting on a DEM grid ([[LS04 Map Projections and Reference Surfaces]]). **Concept notes:** [[Core of a Subgroup]] · [[Primitive Action and Blocks]] · [[Affine Group]]
+> - **Crystals:** a space group is $\mathbb Z^3\rtimes P$, an *affine* group of exactly this shape (translations normal, point group acting); the classification of finite primitive affine groups is the finite-field version of the classification of crystal systems.
+> - **Landscapes and GIS:** the affine maps of the plane acting on a DEM grid ([[LS04 Map Projections and Reference Surfaces]]).
+> - **Concept notes:** [[Core of a Subgroup]] · [[Primitive Action and Blocks]] · [[Affine Group]]
 
 ## Provenance
 > [!provenance]- Source map

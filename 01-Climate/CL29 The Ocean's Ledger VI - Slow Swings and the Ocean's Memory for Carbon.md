@@ -39,12 +39,20 @@ tags: [subject/climate, type/chapter, taught, extra/beyond, src/joy, status/draf
 ## 1. Is there an El Niño right now?
 <span class="scope-taught">taught</span> *O7 notes §1*
 
-Yes, a strong one. Normally the tropical Pacific's **east is cold and the west warm**; in the week of 8–14 November 2026 the eastern Pacific was **3–5 °C warmer than usual** (+3.1 °C in the central Niño-3.4 box, +5.4 °C off Peru; NOAA OISST against 1991–2020). These are **anomalies**: deviations from the mean state (here the 1991–2020 average for the same week). Changes of 5 K normally separate the equator from the pole, driven by sunlight; to have one **at the same place with no change in sunlight** is huge. Peruvians knew El Niño long before scientists: rain on the desert coast in warm years (Stewart p. 241's 1895 account, as Joy cites). The effects reach the Amazon (rainfall, wildfires), the Indian monsoon, North America and Europe: **teleconnections**. NOAA's CPC (12 Nov) expected this El Niño to last into March 2027 — how can anyone forecast that? (§6, §12.)
+- Yes, a strong one.
+- Normally the tropical Pacific's **east is cold and the west warm**; in the week of 8–14 November 2026 the eastern Pacific was **3–5 °C warmer than usual** (+3.1 °C in the central Niño-3.4 box, +5.4 °C off Peru; NOAA OISST against 1991–2020).
+- These are **anomalies**: deviations from the mean state (here the 1991–2020 average for the same week).
+- Changes of 5 K normally separate the equator from the pole, driven by sunlight; to have one **at the same place with no change in sunlight** is huge.
+- Peruvians knew El Niño long before scientists: rain on the desert coast in warm years (Stewart p. 241's 1895 account, as Joy cites).
+- The effects reach the Amazon (rainfall, wildfires), the Indian monsoon, North America and Europe: **teleconnections**.
+- NOAA's CPC (12 Nov) expected this El Niño to last into March 2027 — how can anyone forecast that? (§6, §12.)
 
 ## 2. The whole planet feels it
 <span class="scope-taught">taught</span> *O7 notes §2 (Monteiro 2024, Fig. 2)*
 
-Monthly 1980–2023: the **enthalpy** (heat content) of the entire atmosphere and the global-mean near-surface air temperature both **spike with the strong El Niños** (1997–98, 2015–16, 2023; smaller in 2009–10). In late 2023 the monthly global mean was close to **1 °C above the figure's reference**, the highest on record — not from more sunlight, but from the tropical Pacific, **on top of** a warming trend (the running mean climbs through the record; clearer in temperature than in enthalpy). A **running mean** averages over a window that slides along.
+- Monthly 1980–2023: the **enthalpy** (heat content) of the entire atmosphere and the global-mean near-surface air temperature both **spike with the strong El Niños** (1997–98, 2015–16, 2023; smaller in 2009–10).
+- In late 2023 the monthly global mean was close to **1 °C above the figure's reference**, the highest on record — not from more sunlight, but from the tropical Pacific, **on top of** a warming trend (the running mean climbs through the record; clearer in temperature than in enthalpy).
+- A **running mean** averages over a window that slides along.
 
 ## 3. Where slow swings come from: two ways
 <span class="scope-taught">taught</span> *O7 notes §3* · <span class="scope-extra-beyond">extra · beyond</span> *the $1/\sqrt w$ arithmetic*
@@ -60,16 +68,25 @@ The atmosphere forgets in about a week, yet climate varies over years. "The ocea
 ## 4. Why the tropics, and why the east is cold
 <span class="scope-taught">taught</span> *O7 notes §4* · *read: Hartmann pp. 246–247*
 
-**The equator pulls cold water up.** The trades blow from the east. North of the equator the Ekman transport is to the right of the wind (northward), south of it to the left ($f$ changes sign; southward): water is pushed **away from the equator on both sides** and water rises from below ([[CL24 The Ocean's Ledger III - Wind and the Momentum Ledger]]). So the warm surface layer is thin. A thin layer is easy to change, but not by sunlight: §13 Q2 counts the joules and finds that even a month of all the tropical sunlight would barely warm it by 5 K. What changes it is the **wind**, which moves the warm water and the thermocline around (the rest of this section and §5).
+- **The equator pulls cold water up.** The trades blow from the east.
+- North of the equator the Ekman transport is to the right of the wind (northward), south of it to the left ($f$ changes sign; southward): water is pushed **away from the equator on both sides** and water rises from below ([[CL24 The Ocean's Ledger III - Wind and the Momentum Ledger]]).
+- So the warm surface layer is thin.
+- A thin layer is easy to change, but not by sunlight: §13 Q2 counts the joules and finds that even a month of all the tropical sunlight would barely warm it by 5 K. What changes it is the **wind**, which moves the warm water and the thermocline around (the rest of this section and §5).
 
 **The equatorial books.** In steady state the equatorial ocean **loses heat** poleward (carried by the diverging water) and gains it from the sun; it **loses mass** poleward and gains it from below, water that sank in the subtropics returning a few hundred metres down: the **subtropical cells** (shallow overturning loops; not covered in detail).
 
-**Why the Pacific tilts.** Upwelling happens all along the equator, so it does not explain the east–west contrast. **On** the equator rotation plays no role ($f=0$), so the wind's westward push cannot be balanced by Coriolis; it must be balanced by a **pressure gradient**: the trades pile water up in the west (sea surface higher there; Stewart pp. 239–240 as Joy cites) and the **thermocline tilts**, deep in the west, shallow in the east. In the east the upwelled water is cold: the **cold tongue**; in the west, the **warm pool** under the ITCZ's rain. Hartmann (p. 246, read) states the same: "The thermocline slopes downward toward the west, with a deep, warm mixed layer in the western Pacific and a shallow mixed layer and shallow thermocline in the east. This sloping thermocline is maintained in large measure by the easterly wind stress." The Pacific trades are strong partly because the basin is **wide**: nothing interrupts them for thousands of kilometres. (Neena's 2025 lecture gave the same mean state with a 0.5 m sea-level difference: [[CL20 ENSO and the Walker Circulation]] §1.)
+- **Why the Pacific tilts.** Upwelling happens all along the equator, so it does not explain the east–west contrast.
+- **On** the equator rotation plays no role ($f=0$), so the wind's westward push cannot be balanced by Coriolis; it must be balanced by a **pressure gradient**: the trades pile water up in the west (sea surface higher there; Stewart pp. 239–240 as Joy cites) and the **thermocline tilts**, deep in the west, shallow in the east.
+- In the east the upwelled water is cold: the **cold tongue**; in the west, the **warm pool** under the ITCZ's rain.
+- Hartmann (p. 246, read) states the same: "The thermocline slopes downward toward the west, with a deep, warm mixed layer in the western Pacific and a shallow mixed layer and shallow thermocline in the east. This sloping thermocline is maintained in large measure by the easterly wind stress." The Pacific trades are strong partly because the basin is **wide**: nothing interrupts them for thousands of kilometres. (Neena's 2025 lecture gave the same mean state with a 0.5 m sea-level difference: [[CL20 ENSO and the Walker Circulation]] §1.)
 
 ## 5. How El Niño grows: the Bjerknes feedback
 <span class="scope-taught">taught</span> *O7 notes §5, Figs. 1–3* · *read: Hartmann p. 247, Stewart p. 244*
 
-Something weakens the trades (a westerly wind burst, a wave, chance). The push that held the water in the west is gone but the **pressure gradient it built remains**, now unbalanced: over weeks to months the tilted warm layer relaxes toward a flatter one. The cold water in the east is no longer near the surface, and **the east warms**. The rain follows the warm water to the central Pacific; rising air there draws air in, disrupting the trades further. El Niño is **coupled**: in the normal state the strong trades keep the rain in the west, and the rising air over the rain reinforces the trades — the pattern is locked; once broken, the winds weaken further and it is hard to get back.
+- Something weakens the trades (a westerly wind burst, a wave, chance).
+- The push that held the water in the west is gone but the **pressure gradient it built remains**, now unbalanced: over weeks to months the tilted warm layer relaxes toward a flatter one.
+- The cold water in the east is no longer near the surface, and **the east warms**. The rain follows the warm water to the central Pacific; rising air there draws air in, disrupting the trades further.
+- El Niño is **coupled**: in the normal state the strong trades keep the rain in the west, and the rising air over the rain reinforces the trades — the pattern is locked; once broken, the winds weaken further and it is hard to get back.
 
 ```mermaid
 flowchart LR
@@ -81,14 +98,22 @@ flowchart LR
 *The Bjerknes feedback, after Joy's Figure 3: "two ledgers in one loop" — the winds are the **momentum** ledger, the temperatures the **energy** ledger.*
 
 > [!definition] Definition
-> A **positive feedback**: a change that produces more of itself, like the salt feedback in Stommel's boxes ([[CL26 The Ocean's Ledger V - Mass, the Overturning and the Switch]]). Hartmann (p. 247, read): "The positive feedback between warm SST in the west and cool in the east that drive easterlies that drive cool SST in the east and warm in the west is called 'Bjerknes feedback.' If these easterlies weaken, then pressure forces would begin to flatten the thermocline and warm surface water would flow toward the eastern Pacific… This is the basic idea behind the warm ENSO, or El Niño event, which employs the Bjerknes feedback in reverse." He adds that the system has "a lot of available potential energy when the thermocline is steeply sloped, as during La Niña conditions, and an instability can occur then". On its own, the feedback would push the Pacific into a permanently different state. But it comes back. Why?
+> - A **positive feedback**: a change that produces more of itself, like the salt feedback in Stommel's boxes ([[CL26 The Ocean's Ledger V - Mass, the Overturning and the Switch]]).
+> - Hartmann (p. 247, read): "The positive feedback between warm SST in the west and cool in the east that drive easterlies that drive cool SST in the east and warm in the west is called 'Bjerknes feedback.' If these easterlies weaken, then pressure forces would begin to flatten the thermocline and warm surface water would flow toward the eastern Pacific… This is the basic idea behind the warm ENSO, or El Niño event, which employs the Bjerknes feedback in reverse." He adds that the system has "a lot of available potential energy when the thermocline is steeply sloped, as during La Niña conditions, and an instability can occur then".
+> - On its own, the feedback would push the Pacific into a permanently different state. But it comes back. Why?
 
 ## 6. Why it turns around, and why it isn't a clock
 <span class="scope-taught">taught</span> *O7 notes §6* · *read: Stewart pp. 244–245*
 
-The wind change sends an equatorial **Kelvin wave** **east** along the equator in the ocean; it deepens the warm layer in the east. It also sends **Rossby waves** **west**, off the equator, thinning the warm layer there. These **reflect off the western boundary** and come back east with the **opposite** effect: they thin the eastern warm layer and cool the east. The reversal arrives about **six months** after the warming began (Zebiak et al. 2015 p. 20, as Joy cites); a full event takes about a year. **A fast loop that feeds itself (Bjerknes) + a slow, delayed loop that undoes it (the waves, the ocean's memory) = a swing of its own** (the *delayed oscillator*).
+- The wind change sends an equatorial **Kelvin wave** **east** along the equator in the ocean; it deepens the warm layer in the east.
+- It also sends **Rossby waves** **west**, off the equator, thinning the warm layer there.
+- These **reflect off the western boundary** and come back east with the **opposite** effect: they thin the eastern warm layer and cool the east.
+- The reversal arrives about **six months** after the warming began (Zebiak et al. 2015 p. 20, as Joy cites); a full event takes about a year.
+- **A fast loop that feeds itself (Bjerknes) + a slow, delayed loop that undoes it (the waves, the ocean's memory) = a swing of its own** (the *delayed oscillator*).
 
-Stewart (p. 244, read) gives the sequence: strong trades for two years build up water in the west; when they relax (sometimes reversing as **westerly wind bursts**), "the deepening of the thermocline launches an eastward propagating Kelvin wave and a westward propagating Rossby wave", the Kelvin wave carries warm water east and the east warms 2–4 K "a few months after the wave is launched", and "the strong positive feedback between sea-surface temperature and the trade winds causes rapid development of El Niño". He quotes Wyrtki (1985): a complete cycle discharges heat from the tropical Pacific, which "can only be restored by the slow accumulation of warm water in the western Pacific by the normal trade winds", so the time scale is set by that **recharge**. When the Kelvin wave reaches Ecuador, part reflects as a westward Rossby wave and part travels north and south as **coastal Kelvin waves** (in 1957 the warm water reached California and Alaska).
+- Stewart (p. 244, read) gives the sequence: strong trades for two years build up water in the west; when they relax (sometimes reversing as **westerly wind bursts**), "the deepening of the thermocline launches an eastward propagating Kelvin wave and a westward propagating Rossby wave", the Kelvin wave carries warm water east and the east warms 2–4 K "a few months after the wave is launched", and "the strong positive feedback between sea-surface temperature and the trade winds causes rapid development of El Niño".
+- He quotes Wyrtki (1985): a complete cycle discharges heat from the tropical Pacific, which "can only be restored by the slow accumulation of warm water in the western Pacific by the normal trade winds", so the time scale is set by that **recharge**.
+- When the Kelvin wave reaches Ecuador, part reflects as a westward Rossby wave and part travels north and south as **coastal Kelvin waves** (in 1957 the warm water reached California and Alaska).
 
 **Not a clock.** Simple harmonic motion would have one frequency; ENSO "comes back at intervals from 2–7 years, with an average near four years" (Stewart p. 246, as Joy cites), and the record is noisier than a sine. But the physics is understood well enough to **forecast** it; the ocean's memory makes that possible.
 
@@ -137,7 +162,9 @@ El Niño uses only the upper ocean. The **deep ocean** hears from the surface on
 ## 9. If we stopped today
 <span class="scope-taught">taught</span> *O7 notes §9, Fig. 7*
 
-Stop all emissions at the start of 2025: CO₂ falls but **does not return to 280 ppm**; it settles at **≈ 334 ppm**: **22 %** of the added carbon stays in the air once the whole ocean has caught up (centuries). **Where it settles depends only on the chemistry and the size of the ocean, not on how fast it gets there**: 334 ppm with 1000-year or 200-year turnover (the exchange rates drop out of the equilibrium conditions; CL30 §2.3). Over those centuries the ocean gives carbon back in some places, so "is the ocean a sink?" — "on certain timescales"; over the past century, yes.
+- Stop all emissions at the start of 2025: CO₂ falls but **does not return to 280 ppm**; it settles at **≈ 334 ppm**: **22 %** of the added carbon stays in the air once the whole ocean has caught up (centuries).
+- **Where it settles depends only on the chemistry and the size of the ocean, not on how fast it gets there**: 334 ppm with 1000-year or 200-year turnover (the exchange rates drop out of the equilibrium conditions; CL30 §2.3).
+- Over those centuries the ocean gives carbon back in some places, so "is the ocean a sink?" — "on certain timescales"; over the past century, yes.
 
 **The more we add, the more stays**: the buffer weakens as the ocean takes carbon, so **24 %** of a 1000 GtC pulse stays once settled, **42 %** of a 5000 GtC pulse. Meanwhile the CO₂ left in the air keeps trapping heat, century after century.
 

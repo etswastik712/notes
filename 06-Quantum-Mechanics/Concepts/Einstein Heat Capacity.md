@@ -22,7 +22,8 @@ tags: [subject/qm, type/concept, extra/beyond, src/own-notes, status/draft]
 > A vibration that cannot absorb a quantum $\hbar\omega$ from the heat bath is frozen out; one that can contributes the full classical $k_B$.
 
 ## Values of $C/k_B$
-$x=0.1$: $0.99917$; $x=1$: $0.92067$; $x=3$: $0.49627$; $x=10$: $0.00454$. At 288 K: CO stretch $0.0026$ (frozen), CO$_2$ bend $0.426$ (partly active). Diatomic gases such as N$_2$, O$_2$ keep $C_V=\frac52R$ at room temperature for this reason.
+- $x=0.1$: $0.99917$; $x=1$: $0.92067$; $x=3$: $0.49627$; $x=10$: $0.00454$. At 288 K: CO stretch $0.0026$ (frozen), CO$_2$ bend $0.426$ (partly active).
+- Diatomic gases such as N$_2$, O$_2$ keep $C_V=\frac52R$ at room temperature for this reason.
 
 ## Meaning
 High $T$: the two quadratic terms (kinetic and potential, $\tfrac12k_BT$ each) give the **equipartition** value $k_B$ ([[Equipartition of Energy]]). Low $T$: the exponential freeze-out; Einstein's 1907 insight that a solid's heat capacity falls at low $T$ because lattice vibrations are quantised. (The real $T^3$ law needs a spread of frequencies, the Debye model; not in the folder.)

@@ -19,14 +19,24 @@ tags: [subject/probability, type/practice, taught, extra/beyond, src/exam-paper,
 > - **Mid-sem**, 25 Sep 2025, 40 points, capped at 35.
 > - **End-sem**, 25 Nov 2025, 5 × 7 points.
 >
-> Both are scans read as images. Numbers: `scripts/pr_qp_archive_numbers.py`. Mid-sem Q4 and Q7 repeat class and quiz problems word for word: the CDF of [[PR03 Discrete Random Variables and Distributions]] §1, and the buses of 2024 Quiz 3.
+> - Both are scans read as images. Numbers: `scripts/pr_qp_archive_numbers.py`.
+> - Mid-sem Q4 and Q7 repeat class and quiz problems word for word: the CDF of [[PR03 Discrete Random Variables and Distributions]] §1, and the buses of 2024 Quiz 3.
 
 ## Mid-semester examination (25 September 2025)
 
 > [!question] Q1 · Three people each toss a coin; the game ends when one outcome differs from the other two. Probability it ends on the first round with fair coins? With $P(H)=\tfrac14$?
 
 > [!solution]- Solution
-> The round fails only if all three agree. Fair: $1-2(\tfrac12)^3=\mathbf{\tfrac34}$. Biased: $1-(\tfrac14)^3-(\tfrac34)^3=1-\tfrac1{64}-\tfrac{27}{64}=\mathbf{\tfrac9{16}}$. Bias makes "all tails" likely, so the game is *less* likely to end.
+> - The round fails only if all three agree. Fair: $1-2(\tfrac12)^3=\mathbf{\tfrac34}$.
+> - Biased:
+>
+>   $$
+>   \begin{aligned}
+>   1-(\tfrac14)^3-(\tfrac34)^3&=1-\tfrac1{64}-\tfrac{27}{64}\\
+>   &=\mathbf{\tfrac9{16}}
+>   \end{aligned}.
+>   $$
+> - Bias makes "all tails" likely, so the game is *less* likely to end.
 
 > [!question] Q2 · 100 students; Spanish 28, French 26, German 16; S∩F 12, S∩G 4, F∩G 6, all three 2. (a) $P(\text{no class})$; (b) $P(\text{exactly one})$; (c) two distinct students: $P(\text{at least one takes a class})$.
 
@@ -40,7 +50,13 @@ tags: [subject/probability, type/practice, taught, extra/beyond, src/exam-paper,
 
 > [!solution]- Solution ([[PR02 Conditional Probability Bayes Rule and Independence]])
 > $P(R_2)=\frac b{b+r}\cdot\frac r{b+r+c}+\frac r{b+r}\cdot\frac{r+c}{b+r+c}=\frac{r(b+r+c)}{(b+r)(b+r+c)}=\frac r{b+r}$: the second draw is red with the same probability as the first (exchangeability). Then
-> $$P(B_1\mid R_2)=\frac{P(R_2\mid B_1)P(B_1)}{P(R_2)}=\frac{\frac r{b+r+c}\cdot\frac b{b+r}}{\frac r{b+r}}=\frac b{b+r+c}.\ ∎$$
+> $$
+> \begin{aligned}
+> P(B_1\mid R_2)&=\frac{P(R_2\mid B_1)P(B_1)}{P(R_2)}\\
+> &=\frac{\frac r{b+r+c}\cdot\frac b{b+r}}{\frac r{b+r}}\\
+> &=\frac b{b+r+c}.\ ∎
+> \end{aligned}
+> $$
 > The reading: a red second ball is mild evidence that the first was red, which would have added $c$ reds, so the posterior for black falls from $\frac b{b+r}$ to $\frac b{b+r+c}$.
 
 > [!question] Q4 · The CDF $F$ jumps to $\tfrac12,\tfrac35,\tfrac45,\tfrac9{10},1$ at $0,1,2,3,3.5$. Find the pmf.
@@ -63,7 +79,16 @@ tags: [subject/probability, type/practice, taught, extra/beyond, src/exam-paper,
 > [!question] Q7 · Buses with 40, 33, 25, 50 students: $E[X]$ for a random student's bus, $E[Y]$ for a random driver's.
 
 > [!solution]- Solution
-> $E[Y]=37$, $E[X]=\sum n^2/148=39.28$. A random student is more likely to be on a big bus; see [[MT2113 Past Papers 2024 - Solved|2024]] Quiz 3.
+> $E[Y]=37$,
+>
+> $$
+> \begin{aligned}
+> E[X]&=\sum n^2/148\\
+> &=39.28
+> \end{aligned}.
+> $$
+>
+> A random student is more likely to be on a big bus; see [[MT2113 Past Papers 2024 - Solved|2024]] Quiz 3.
 
 ## End-semester examination (25 November 2025)
 
@@ -79,7 +104,8 @@ tags: [subject/probability, type/practice, taught, extra/beyond, src/exam-paper,
 > [!question] Q2 · $X\sim\text{Exp}(2)$, $Y\sim\text{Exp}(8)$ independent, $M=\min$. Joint density, CDF, density and mean of $M$.
 
 > [!solution]- Solution ([[PR08 Order Statistics and the Multinomial Distribution]])
-> $f(x,y)=16e^{-2x-8y}$ on $x,y>0$. $P(M>m)=e^{-2m}e^{-8m}$, so $F_M(m)=1-e^{-10m}$, $f_M=10e^{-10m}$, $E[M]=\tfrac1{10}$. The minimum of independent exponentials is exponential with the **sum of the rates**: two clocks racing ring at the combined rate.
+> - $f(x,y)=16e^{-2x-8y}$ on $x,y>0$. $P(M>m)=e^{-2m}e^{-8m}$, so $F_M(m)=1-e^{-10m}$, $f_M=10e^{-10m}$, $E[M]=\tfrac1{10}$.
+> - The minimum of independent exponentials is exponential with the **sum of the rates**: two clocks racing ring at the combined rate.
 
 > [!question] Q3 · $A,B$ i.i.d. $U[0,1]$. (a) $P(|A-B|\le\tfrac12)$. (b) Density of $|A-B|$.
 
@@ -93,7 +119,12 @@ tags: [subject/probability, type/practice, taught, extra/beyond, src/exam-paper,
 > (a) $\int_0^1\!\int_0^yce^{-y}dx\,dy=c\int_0^1ye^{-y}dy=c(1-2e^{-1})$, so $c=\dfrac{e}{e-2}=3.784$.
 > (b) $f_X(x)=c\int_x^1e^{-y}dy=c(e^{-x}-e^{-1})$ for $0\le x\le1$.
 > (c) Since $X\le Y$, the event $\{Y<\tfrac12\}$ is contained in $\{X<\tfrac12\}$, so the ratio is $P(Y<\tfrac12)/P(X<\tfrac12)$:
-> $$\frac{c\int_0^{1/2}ye^{-y}dy}{c\int_0^{1/2}(e^{-x}-e^{-1})dx}=\frac{1-\tfrac32e^{-1/2}}{1-e^{-1/2}-\tfrac12e^{-1}}=\mathbf{0.4305}.$$
+> $$
+> \begin{aligned}
+> \frac{c\int_0^{1/2}ye^{-y}dy}{c\int_0^{1/2}(e^{-x}-e^{-1})dx}&=\frac{1-\tfrac32e^{-1/2}}{1-e^{-1/2}-\tfrac12e^{-1}}\\
+> &=\mathbf{0.4305}.
+> \end{aligned}
+> $$
 
 > [!question] Q5 · Scores have mean 70, variance 16. (a) Chebyshev bound for $P(62<\text{score}<78)$. (b) By the CLT, how many students for $P(|\bar X-70|\le2)\ge0.95$? ($\Phi(1.96)=0.975$.)
 

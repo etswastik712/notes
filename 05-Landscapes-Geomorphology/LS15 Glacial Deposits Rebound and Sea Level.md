@@ -45,7 +45,16 @@ flowchart LR
 
 
 > [!example] ❓ Question on the slides: Slide 145: what happens to a rock (or a glaciologist) that falls onto the glacier in the accumulation zone?
-> It is buried by later snowfall and carried *down and forward* along a flow line, crossing the ELA at depth; in the ablation zone the flow line rises and the ice above it melts away, so the object emerges at the surface (or at the margin) and is then carried to the terminus and dropped. *Kinematics*: in steady state the ice surface $z_s(x)$ does not change; a surface point moves with the ice velocity $(u_s,w_s)$ and the surface is lifted by accumulation at rate $b$ (or lowered by ablation), so $\partial_tz_s=b+w_s-u_s\partial_xz_s=0$. Hence the velocity of the ice *relative to the surface* is
+> - It is buried by later snowfall and carried *down and forward* along a flow line, crossing the ELA at depth; in the ablation zone the flow line rises and the ice above it melts away, so the object emerges at the surface (or at the margin) and is then carried to the terminus and dropped.
+> - *Kinematics*: in steady state the ice surface $z_s(x)$ does not change; a surface point moves with the ice velocity $(u_s,w_s)$ and the surface is lifted by accumulation at rate $b$ (or lowered by ablation), so
+>
+>   $$
+>   \begin{aligned}
+>   \partial_tz_s&=b+w_s-u_s\partial_xz_s\\
+>   &=0
+>   \end{aligned}.
+>   $$
+> - Hence the velocity of the ice *relative to the surface* is
 >
 >
 > $$
@@ -53,14 +62,18 @@ flowchart LR
 > $$
 >
 >
-> For $b>0$ (accumulation zone) ice moves *down through the surface* at speed $b$ (submergence, burial); for $b<0$ (ablation zone) it moves *up through the surface* at speed $|b|$ (emergence). The rock crosses from burial to emergence near the ELA. Travel time from the head to the terminus is $\sim L/\bar u$: for $L=6$ km, $\bar u=50$ m yr$^{-1}$, about $120$ yr; so a glaciologist lost on the upper glacier is found (Fig. 14.2, flow lines) in the lower half of the glacier about a century later.
+> - For $b>0$ (accumulation zone) ice moves *down through the surface* at speed $b$ (submergence, burial); for $b<0$ (ablation zone) it moves *up through the surface* at speed $|b|$ (emergence).
+> - The rock crosses from burial to emergence near the ELA.
+> - Travel time from the head to the terminus is $\sim L/\bar u$: for $L=6$ km, $\bar u=50$ m yr$^{-1}$, about $120$ yr; so a glaciologist lost on the upper glacier is found (Fig. 14.2, flow lines) in the lower half of the glacier about a century later.
 
 
 ![[pre_146.jpg|300]] ![[pre_147.jpg|300]] ![[pre_148.jpg|300]]
 
 
 > [!example] 🖼 Reading the diagram: Slides 146–148: glacial landforms in the pictures
-> Slide 146: (left) an alpine lateral moraine (Tschierva glacier) – a ridge of debris along the glacier margin, in the ablation zone; (right) Google-Earth view of the ridge system left by an ice tongue. Slide 147: *erratics*: giant boulders foreign to the underlying bedrock (the split “Big Rock” in a prairie, and boulders resting on smooth polished granite in Yosemite), together with a glacier-surface image of scattered boulders. Slide 148: *subglacial deposits*: flutes, drumlins, crag-and-tail, eskers and lineations: a DEM view of streamlined hills and a photograph of a glaciated plain with lakes between ridges.
+> - Slide 146: (left) an alpine lateral moraine (Tschierva glacier) – a ridge of debris along the glacier margin, in the ablation zone; (right) Google-Earth view of the ridge system left by an ice tongue.
+> - Slide 147: *erratics*: giant boulders foreign to the underlying bedrock (the split “Big Rock” in a prairie, and boulders resting on smooth polished granite in Yosemite), together with a glacier-surface image of scattered boulders.
+> - Slide 148: *subglacial deposits*: flutes, drumlins, crag-and-tail, eskers and lineations: a DEM view of streamlined hills and a photograph of a glaciated plain with lakes between ridges.
 
 
 | Landform | Description | Formation |
@@ -91,7 +104,10 @@ flowchart LR
 
 
 > [!example] 🖼 Reading the diagram: Slide 149–150
-> Slide 149: the imprint of the last (Weichselian) ice sheet on Fennoscandia: red lines are eskers, radiating outward from the ice-sheet centre near the Gulf of Bothnia, showing the direction of former ice flow; the grey lines are ice-marginal positions with ages in calendar kyr BP (from $\sim22$ ka at the outer limit to $\sim10$ ka inside), showing the stages of the retreat. Slide 150 (left): a *dropstone* (a lone pebble, scale in cm) in fine sediment near Talcher (Odisha, India): a stone dropped from floating ice into muddy sediment deforms the laminations beneath it: evidence of glaciation $\sim300$ Myr ago (Late Palaeozoic ice age, Chakraborty and Ghosh 2006). Middle: map of Gondwana mountain belts and coalfields (Peninsular India). Right: reconstruction of Gondwana at $\sim300$ Ma: an ice cap centred near South Africa/Antarctica with outlines of India, Australia, Africa, South America and the distribution of the fossil plants *Glossopteris* and *Gangamopteris* (green symbols) across all these continents: the same plants and glacial deposits on separate continents are evidence that the continents were joined — Wegener's argument for continental drift, now plate tectonics.
+> - Slide 149: the imprint of the last (Weichselian) ice sheet on Fennoscandia: red lines are eskers, radiating outward from the ice-sheet centre near the Gulf of Bothnia, showing the direction of former ice flow; the grey lines are ice-marginal positions with ages in calendar kyr BP (from $\sim22$ ka at the outer limit to $\sim10$ ka inside), showing the stages of the retreat.
+> - Slide 150 (left): a *dropstone* (a lone pebble, scale in cm) in fine sediment near Talcher (Odisha, India): a stone dropped from floating ice into muddy sediment deforms the laminations beneath it: evidence of glaciation $\sim300$ Myr ago (Late Palaeozoic ice age, Chakraborty and Ghosh 2006).
+> - Middle: map of Gondwana mountain belts and coalfields (Peninsular India).
+> - Right: reconstruction of Gondwana at $\sim300$ Ma: an ice cap centred near South Africa/Antarctica with outlines of India, Australia, Africa, South America and the distribution of the fossil plants *Glossopteris* and *Gangamopteris* (green symbols) across all these continents: the same plants and glacial deposits on separate continents are evidence that the continents were joined — Wegener's argument for continental drift, now plate tectonics.
 
 
 ## Glacial isostatic adjustment (slide 152)
@@ -101,11 +117,18 @@ flowchart LR
 
 
 > [!example] 🖼 Reading the diagram: Slide 151–152: ice sheets then and now; the model of rebound
-> Slide 151: two globes, Pleistocene ($18 000$ yr ago) and today: white = glacial ice, lighter = sea ice; the northern ice sheets have vanished except Greenland. Below: a model map (Milne and Shennan) of present-day radial crustal deformation in mm yr$^{-1}$ (scale $-7$ to $+10$): uplift centred on Hudson Bay, Scandinavia, and the Antarctic; a blue rim of subsidence around the old ice sheets (the collapsing peripheral bulge). Slide 152: Google-Earth view and terrace photograph (T&S Fig. 6-15): elevated beach terraces on Östergransholm, eastern Gotland, Sweden: the contemporary uplift is about $2$ mm yr$^{-1}$ — old shorelines now high above the sea.
+> - Slide 151: two globes, Pleistocene ($18 000$ yr ago) and today: white = glacial ice, lighter = sea ice; the northern ice sheets have vanished except Greenland.
+> - Below: a model map (Milne and Shennan) of present-day radial crustal deformation in mm yr$^{-1}$ (scale $-7$ to $+10$): uplift centred on Hudson Bay, Scandinavia, and the Antarctic; a blue rim of subsidence around the old ice sheets (the collapsing peripheral bulge).
+> - Slide 152: Google-Earth view and terrace photograph (T&S Fig. 6-15): elevated beach terraces on Östergransholm, eastern Gotland, Sweden: the contemporary uplift is about $2$ mm yr$^{-1}$ — old shorelines now high above the sea.
 
 
 > [!example] ❓ Question on the slides: Slide 152: how was the viscosity of the mantle estimated from the uplift of raised beaches on an island near $60^\circ$N?
-> **Idea**: after the ice load is removed the mantle flows back and the land rises exponentially. *Data*: each raised beach dated by $^{14}$C has an elevation above present sea level: the uplift that has occurred since its age. The plotted points (slide 152: uplift $w$ in metres against age; left axis $0$–$400$ m, bottom axis age in years before present) fall on a decaying curve: $\sim310$ m at $9000$ yr ago, $\sim115$ m at $6700$, $\sim50$ m at $4100$, $\sim26$ m at $2300$, $\sim4$ m at $500$ yr. *Model*: the remaining displacement from equilibrium decays as $w(t)=w_0\mathrm{e}^{-t/\tau_r}$ (top axis of the plot: time $t$ since deglaciation), with the relaxation time (relax). *Extraction of $\tau_r$*: take logarithms; the slope of $\ln w$ against $t$ is $-1/\tau_r$; e.g. from $115$ to $50$ m over $2600$ yr, $\tau_r=2600/\ln(115/50)=3100$ yr; from $50$ to $26$ m over $1800$ yr, $\tau_r=2750$ yr; the drawn curve corresponds to $\tau_r\approx3$–$3.5$ kyr. *Viscosity*: with $\tau_r=4\pi\mu/(\rho g\lambda)$ (Chapter 7), $\mu=\rho g\lambda\tau_r/4\pi$; for a load of horizontal scale $\lambda\approx3000$ km ($\sim$ the Fennoscandian ice sheet, wavelength assumed here) and $\tau_r=3.3$ kyr $=1.04\times10^{11}$ s: $\mu=3300\times9.8\times3\times10^6\times1.04\times10^{11}/(4\pi)=8\times10^{20}$ Pa s $\sim10^{21}$ Pa s: the value of the mantle viscosity used in Chapters 7 and 8. The present rate: with $w_\mathrm{now}$ remaining uplift, $\dot w=-w_\mathrm{now}/\tau_r$; $2$ mm yr$^{-1}$ at Gotland corresponds to $w_\mathrm{now}\approx2\times10^{-3}\times3300\approx7$ m still to come. (The exact wavelength dependence of $\tau_r$ and the elastic lithosphere make real GIA models use a spectrum of relaxation times.)
+> - **Idea**: after the ice load is removed the mantle flows back and the land rises exponentially. *Data*: each raised beach dated by $^{14}$C has an elevation above present sea level: the uplift that has occurred since its age.
+> - The plotted points (slide 152: uplift $w$ in metres against age; left axis $0$–$400$ m, bottom axis age in years before present) fall on a decaying curve: $\sim310$ m at $9000$ yr ago, $\sim115$ m at $6700$, $\sim50$ m at $4100$, $\sim26$ m at $2300$, $\sim4$ m at $500$ yr.
+> - *Model*: the remaining displacement from equilibrium decays as $w(t)=w_0\mathrm{e}^{-t/\tau_r}$ (top axis of the plot: time $t$ since deglaciation), with the relaxation time (relax).
+> - *Extraction of $\tau_r$*: take logarithms; the slope of $\ln w$ against $t$ is $-1/\tau_r$; e.g. from $115$ to $50$ m over $2600$ yr, $\tau_r=2600/\ln(115/50)=3100$ yr; from $50$ to $26$ m over $1800$ yr, $\tau_r=2750$ yr; the drawn curve corresponds to $\tau_r\approx3$–$3.5$ kyr.
+> - *Viscosity*: with $\tau_r=4\pi\mu/(\rho g\lambda)$ (Chapter 7), $\mu=\rho g\lambda\tau_r/4\pi$; for a load of horizontal scale $\lambda\approx3000$ km ($\sim$ the Fennoscandian ice sheet, wavelength assumed here) and $\tau_r=3.3$ kyr $=1.04\times10^{11}$ s: $\mu=3300\times9.8\times3\times10^6\times1.04\times10^{11}/(4\pi)=8\times10^{20}$ Pa s $\sim10^{21}$ Pa s: the value of the mantle viscosity used in Chapters 7 and 8.
+> - The present rate: with $w_\mathrm{now}$ remaining uplift, $\dot w=-w_\mathrm{now}/\tau_r$; $2$ mm yr$^{-1}$ at Gotland corresponds to $w_\mathrm{now}\approx2\times10^{-3}\times3300\approx7$ m still to come. (The exact wavelength dependence of $\tau_r$ and the elastic lithosphere make real GIA models use a spectrum of relaxation times.)
 
 
 > [!derivation] Derivation · 🔵 Extra (not derived in the slides): Relaxation time recalled
@@ -130,7 +153,9 @@ flowchart LR
 
 
 > [!example] 🖼 Reading the diagram: Slide 153: coral-reef records of sea-level change
-> Left: relative sea level (depth in m, $-140$ to $+40$) against age (ka, $0$ to $500$) from the Waelbroeck et al. (2002) compilation (dark curve) and Rohling et al. (2009) (grey band) with individual reef ages (red dots). The curve oscillates with a period of $\sim100$ kyr between the present level ($0$) at interglacial highstands and about $-120$ to $-130$ m at glacial lowstands; the numbers on top mark marine isotope stages: MIS $11$ ($\sim400$ ka), $9$, $7$, $5e$ ($\sim125$ ka, the last interglacial, when sea level was a few metres above present), $5c$ and $5a$ ($\sim100$ and $\sim80$ ka, sea level $\sim-20$ m). Right: a coral reef grows at sea level (SL) at each highstand; if the coast has been *uplifting*, older reef terraces are lifted progressively higher (uplifting $0$–$5$ mm yr$^{-1}$: terraces $5a$, $5c$, $5e$, $7$ step up the slope), if *stable* they cluster near SL, and if *subsiding* ($0$–$1$ and $0$–$5$ mm yr$^{-1}$) they are progressively submerged; the scale bars are $20$ m.
+> - Left: relative sea level (depth in m, $-140$ to $+40$) against age (ka, $0$ to $500$) from the Waelbroeck et al. (2002) compilation (dark curve) and Rohling et al. (2009) (grey band) with individual reef ages (red dots).
+> - The curve oscillates with a period of $\sim100$ kyr between the present level ($0$) at interglacial highstands and about $-120$ to $-130$ m at glacial lowstands; the numbers on top mark marine isotope stages: MIS $11$ ($\sim400$ ka), $9$, $7$, $5e$ ($\sim125$ ka, the last interglacial, when sea level was a few metres above present), $5c$ and $5a$ ($\sim100$ and $\sim80$ ka, sea level $\sim-20$ m).
+> - Right: a coral reef grows at sea level (SL) at each highstand; if the coast has been *uplifting*, older reef terraces are lifted progressively higher (uplifting $0$–$5$ mm yr$^{-1}$: terraces $5a$, $5c$, $5e$, $7$ step up the slope), if *stable* they cluster near SL, and if *subsiding* ($0$–$1$ and $0$–$5$ mm yr$^{-1}$) they are progressively submerged; the scale bars are $20$ m.
 
 
 > [!derivation] Derivation · 🔵 Extra (not derived in the slides): Uplift rate from a dated reef terrace

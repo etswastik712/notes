@@ -17,7 +17,9 @@ tags: [subject/landscapes, type/chapter, extra/book, src/papers, src/ai-notes, s
 <span class="scope-extra-book">extra · paper (not examinable, read for understanding)</span>
 
 > [!summary] The paper in one paragraph
-> N. R. B. Olsen, **"3D numerical modelling of braided channel formation"**, *Geomorphology* 375 (2021) 107528 ([[1-s2.0-S0169555X20305018-main.pdf]]). The author takes a **laboratory flume experiment** (Egozi and Ashmore 2009) in which a single straight sand channel *spontaneously breaks up into a braided network*, and reproduces it on a computer with a **fully three-dimensional** solution of the Navier–Stokes equations coupled to a sediment-transport formula, using the author's own code **SSIIM**. The model reproduces the growth of the *braiding intensity*, and the numerical experiments show two things: the braiding depends strongly on **which sediment-transport formula** is used, and on the **strength of the secondary (spiral) currents**, a 3D effect that depth-averaged (2D) models must approximate.
+> - N. R. B. Olsen, **"3D numerical modelling of braided channel formation"**, *Geomorphology* 375 (2021) 107528 ([[1-s2.0-S0169555X20305018-main.pdf]]).
+> - The author takes a **laboratory flume experiment** (Egozi and Ashmore 2009) in which a single straight sand channel *spontaneously breaks up into a braided network*, and reproduces it on a computer with a **fully three-dimensional** solution of the Navier–Stokes equations coupled to a sediment-transport formula, using the author's own code **SSIIM**.
+> - The model reproduces the growth of the *braiding intensity*, and the numerical experiments show two things: the braiding depends strongly on **which sediment-transport formula** is used, and on the **strength of the secondary (spiral) currents**, a 3D effect that depth-averaged (2D) models must approximate.
 
 > [!key] After this chapter you can
 > - say what a braided river is and why it is a good *test* for a numerical model,
@@ -27,7 +29,10 @@ tags: [subject/landscapes, type/chapter, extra/book, src/papers, src/ai-notes, s
 > - say where the paper's model sits relative to the vault's other river material (stream power, LS16; the SSIIM-Landlab vault).
 
 > [!intuition] Why braiding is the hard case
-> A meandering river is one channel that slowly migrates. A **braided river** is a network of many channels, separated by bars, that split and rejoin and *change every flood*: channels abandon, new ones cut across (an **avulsion**), banks collapse. Because the pattern is complex, rough and changes in time, any numerical model that can reproduce it has passed a hard test ("it is therefore well suited for testing new algorithms for modelling sediment transport", the paper says). Beyond curiosity: braiding appears when **reservoirs are flushed or dams removed**, when the water level falls and sediment is released through a wide braided channel instead of one deep channel, so the erodible volume depends on the braiding.
+> - A meandering river is one channel that slowly migrates.
+> - A **braided river** is a network of many channels, separated by bars, that split and rejoin and *change every flood*: channels abandon, new ones cut across (an **avulsion**), banks collapse.
+> - Because the pattern is complex, rough and changes in time, any numerical model that can reproduce it has passed a hard test ("it is therefore well suited for testing new algorithms for modelling sediment transport", the paper says).
+> - Beyond curiosity: braiding appears when **reservoirs are flushed or dams removed**, when the water level falls and sediment is released through a wide braided channel instead of one deep channel, so the erodible volume depends on the braiding.
 
 ## 1. Background you already have
 > [!connection] What this paper uses from the vault
@@ -72,7 +77,10 @@ The physical model (Egozi and Ashmore 2009) is a sand-filled flume 18 m long and
 > **Cost:** $4$ s time step, $210$ h $\Rightarrow189\,000$ steps; five days on a 3.6 GHz PC (coarse grid, $380\times100$ cells) or eight days (fine grid, $450\times120$ cells of $4\times2.5$ cm). *(Checked: $18\ \mathrm m/4\ \mathrm{cm}=450$, $3\ \mathrm m/2.5\ \mathrm{cm}=120$, $210\times3600/4=189\,000$.)*
 
 > [!intuition] Secondary currents: why 3D matters
-> In a bend the water on the surface is pushed outward by centrifugal force and the water near the bed spirals inward: a **helical (secondary) flow** that carries sediment toward the inner bank and builds bars. A depth-averaged 2D model cannot compute it and must use a closure such as $\tan\delta=-K_1h/R$ (Eq. 1: the angle between bed-load and depth-averaged flow, $h$ = depth, $R$ = streamline radius of curvature, $K_1\approx7$ in many studies). That closure gives the secondary flow only from the *local* curvature, but a spiral born in one bend persists downstream; the 3D model carries it automatically. *Worked example (mine):* with the Gomati bend of [[FR03 Flow at a River Bend with CCHE2D (Das and Biswal 2023)]] ($h=2.8$ m, $R=60$ m) $K_1h/R=0.33$, i.e. a deflection of about $18^\circ$.
+> - In a bend the water on the surface is pushed outward by centrifugal force and the water near the bed spirals inward: a **helical (secondary) flow** that carries sediment toward the inner bank and builds bars.
+> - A depth-averaged 2D model cannot compute it and must use a closure such as $\tan\delta=-K_1h/R$ (Eq. 1: the angle between bed-load and depth-averaged flow, $h$ = depth, $R$ = streamline radius of curvature, $K_1\approx7$ in many studies).
+> - That closure gives the secondary flow only from the *local* curvature, but a spiral born in one bend persists downstream; the 3D model carries it automatically.
+> - *Worked example (mine):* with the Gomati bend of [[FR03 Flow at a River Bend with CCHE2D (Das and Biswal 2023)]] ($h=2.8$ m, $R=60$ m) $K_1h/R=0.33$, i.e. a deflection of about $18^\circ$.
 
 ## 4. What the experiments showed
 > [!example] Results of Olsen's runs (paper §§4–7)

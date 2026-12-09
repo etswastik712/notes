@@ -10,7 +10,8 @@ tags: [subject/foundations, type/concept, src/own-notes, status/draft]
 # Fourier Series
 
 > [!result] Key facts
-> $f=\sum c_ne^{inx}$, $c_n=\frac1{2\pi}\int_{-\pi}^{\pi}fe^{-inx}\mathrm dx$; Parseval $\frac1{2\pi}\int\lvert f\rvert^2=\sum\lvert c_n\rvert^2$. Square wave: $\frac4\pi\sum_{\text{odd}}\sin nx/n$. Coefficients decay like $1/n^{m+1}$ if the first $m$ derivatives are continuous.
+> - $f=\sum c_ne^{inx}$, $c_n=\frac1{2\pi}\int_{-\pi}^{\pi}fe^{-inx}\mathrm dx$; Parseval $\frac1{2\pi}\int\lvert f\rvert^2=\sum\lvert c_n\rvert^2$.
+> - Square wave: $\frac4\pi\sum_{\text{odd}}\sin nx/n$. Coefficients decay like $1/n^{m+1}$ if the first $m$ derivatives are continuous.
 
 > [!intuition] In one picture
 > A periodic function written as a sum of sines and cosines (or $e^{inx}$); the coefficients are projections onto an orthonormal basis.

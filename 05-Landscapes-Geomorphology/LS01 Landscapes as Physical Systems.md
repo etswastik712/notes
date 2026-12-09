@@ -69,7 +69,15 @@ Slide 8 adds the *language* of the model: mass conservation, force balance, stea
 > 3. **Event size and frequency.** A landscape feels many small events and a few huge ones; the question is which do the *work* (§ "Which events build the landscape?" below).
 
 > [!derivation] Derivation · 🔵 Extra (my derivation): the master equation behind principle 1
-> Take a control volume with cross-section $A$ and length $\mathrm dx$ along $x$, containing a quantity of density $c$ (per unit volume). Let $q(x,t)$ be the flux (quantity per unit area per unit time) in $+x$ and $P$ the net production per unit volume per time (negative for decay). In $\mathrm dt$: change $=$ in $-$ out $+$ production, so
+> Take a control volume with cross-section $A$ and length $\mathrm dx$ along $x$, containing a quantity of density $c$ (per unit volume). Let $q(x,t)$ be the flux (quantity per unit area per unit time) in $+x$ and $P$ the net production per unit volume per time (negative for decay). During $\mathrm dt$, the left face admits $Aq(x)\,\mathrm dt$ and the right face loses $Aq(x+\mathrm dx)\,\mathrm dt$. Internal production supplies $PA\,\mathrm dx\,\mathrm dt$. Divide by $\mathrm dt$ and by the fixed cell volume before taking its length to zero:
+> $$
+> \begin{aligned}
+> A\,\mathrm dx\,\partial_t c&=Aq(x)-Aq(x+\mathrm dx)+PA\,\mathrm dx,\\
+> \partial_t c&=-\frac{q(x+\mathrm dx)-q(x)}{\mathrm dx}+P
+> \ \longrightarrow\ -\partial_x q+P .
+> \end{aligned}
+> $$
+> An increasing outward flux therefore depletes this cell when production is zero. In the original notation the balance is
 > $$\frac{\partial(cA\,\mathrm dx)}{\partial t}=A\big[q(x)-q(x+\mathrm dx)\big]+PA\,\mathrm dx\ \Longrightarrow\ \boxed{\frac{\partial c}{\partial t}=-\frac{\partial q}{\partial x}+P}\qquad\text{(in 3D: }\partial_tc=-\nabla\!\cdot\!\mathbf q+P).$$
 > **Every equation of this course is this equation with a particular $c$, $\mathbf q$ and $P$:**
 > | Chapter | $c$ | flux $q$ (the *transport rule*) | $P$ | result |
@@ -83,7 +91,10 @@ Slide 8 adds the *language* of the model: mass conservation, force balance, stea
 > The **transport rule** is the only place where the *physics of the material* enters, and it is the only part that differs between chapters. (The river row is the one exception to the flux form: when the bed can only be *cut*, not buried, the transport law enters directly as a sink term rather than through $-\partial_xq$. If sediment can also be deposited, the river returns to the flux form, the Exner equation of [[LS24 Sediment Transport Mechanics]].)
 
 > [!example] 🟡 Extra · book: transport rules differ because rheologies differ
-> Why the rheology decides the transport rule: a **force balance** fixes the *stress* in a moving layer (for any material on a slope, the basal shear stress is $\rho g h S$, weight times slope), but it says nothing about how fast the material moves under that stress. The **rheology** converts stress into strain rate, and integrating the strain rate through the layer gives the velocity and hence the flux. So the same slope and thickness move water in minutes, ice in years and regolith in millennia: the stress is the same, the stress-to-rate conversion is not. Two examples of how the rheology then shapes the landscape: for ice, $\dot\varepsilon\propto\tau^3$ and $\tau$ grows linearly with depth, so the velocity grows as $H^{n+1}=H^4$ and a glacier that thins by half flows 16 times slower; for regolith, a linear creep law gives a flux $\propto$ slope and hence the diffusion equation (convex hilltops, LS12), but once the stress exceeds the strength the response becomes failure, not faster creep (landslides, LS13).
+> - Why the rheology decides the transport rule: a **force balance** fixes the *stress* in a moving layer (for any material on a slope, the basal shear stress is $\rho g h S$, weight times slope), but it says nothing about how fast the material moves under that stress.
+> - The **rheology** converts stress into strain rate, and integrating the strain rate through the layer gives the velocity and hence the flux.
+> - So the same slope and thickness move water in minutes, ice in years and regolith in millennia: the stress is the same, the stress-to-rate conversion is not.
+> - Two examples of how the rheology then shapes the landscape: for ice, $\dot\varepsilon\propto\tau^3$ and $\tau$ grows linearly with depth, so the velocity grows as $H^{n+1}=H^4$ and a glacier that thins by half flows 16 times slower; for regolith, a linear creep law gives a flux $\propto$ slope and hence the diffusion equation (convex hilltops, LS12), but once the stress exceeds the strength the response becomes failure, not faster creep (landslides, LS13).
 >
 > | Material | How it responds to stress (rheology) | Consequence in this course |
 > |---|---|---|
@@ -102,11 +113,14 @@ Slide 8 lists what changes a landscape: *uplift, exhumation and subsidence* (ver
 
 > [!definition] Definition: Uplift, exhumation, denudation
 > Let $z_s(x,y,t)$ be the surface elevation above the geoid and let a particle of rock initially at the surface have elevation $z_r(t)$.
-> *Rock uplift* is $U=\mathrm{d} z_r/\mathrm{d} t$ (motion of rock relative to the geoid). *Denudation* is $\mathcal{E}$, the rate at which the surface is lowered relative to the rock beneath it (physical removal + chemical loss). *Exhumation* is the rock's motion toward the surface, i.e. $\mathcal{E}$ measured following the rock. *Surface uplift* is $\partial_tz_s$.
+> - *Rock uplift* is $U=\mathrm{d} z_r/\mathrm{d} t$ (motion of rock relative to the geoid). *Denudation* is $\mathcal{E}$, the rate at which the surface is lowered relative to the rock beneath it (physical removal + chemical loss).
+> - *Exhumation* is the rock's motion toward the surface, i.e. $\mathcal{E}$ measured following the rock. *Surface uplift* is $\partial_tz_s$.
 
 
 > [!derivation] Derivation · 🔵 Extra (not derived in the slides): Surface uplift $=$ rock uplift $-$ denudation
-> Consider a column of rock. In a time $\mathrm{d} t$ the rock at the top rises by $U \mathrm{d} t$ (relative to the geoid); at the same time a layer of thickness $\mathcal{E} \mathrm{d} t$ is removed from the top. The surface therefore moves by $(U-\mathcal{E})\mathrm{d} t$:
+> - Consider a column of rock.
+> - In a time $\mathrm{d} t$ the rock at the top rises by $U \mathrm{d} t$ (relative to the geoid); at the same time a layer of thickness $\mathcal{E} \mathrm{d} t$ is removed from the top.
+> - The surface therefore moves by $(U-\mathcal{E})\mathrm{d} t$:
 >
 >
 > $$
@@ -114,11 +128,17 @@ Slide 8 lists what changes a landscape: *uplift, exhumation and subsidence* (ver
 > $$
 >
 >
-> **Steady state** of the surface elevation ($\partial_tz_s=0$) requires $U=\mathcal{E}$: uplift is exactly balanced by denudation. Then material still passes through the landscape (the rock is exhumed at rate $\mathcal{E}=U$) although the form does not change. This distinction between *form* being steady and *mass* being in transit is used repeatedly (hillslope steady state, glacier steady state, ocean-floor depth).
+> - **Steady state** of the surface elevation ($\partial_tz_s=0$) requires $U=\mathcal{E}$: uplift is exactly balanced by denudation.
+> - Then material still passes through the landscape (the rock is exhumed at rate $\mathcal{E}=U$) although the form does not change.
+> - This distinction between *form* being steady and *mass* being in transit is used repeatedly (hillslope steady state, glacier steady state, ocean-floor depth).
 
 
 > [!example] 🧮 Worked example: Is a mountain range near steady state?
-> Take $U=2\times10^{-3} \mathrm{m yr^{-1}}$ ($2$ mm/yr, typical of active orogens). At that rate, turning over a whole crustal thickness of $35$ km takes $35 000/0.002=1.75\times10^7$ yr. Why that number matters: when uplift starts, $\mathcal E$ is small (gentle slopes erode slowly), so the surface rises; as relief grows, slopes steepen and $\mathcal E$ increases, until $\mathcal E$ catches up with $U$ and eq. (1) gives $\partial_tz_s=0$. That catch-up can only be complete once the landscape has had time to adjust, which is at least the time for erosion to remove a substantial thickness of rock at rate $U$. The Himalaya has been rising for $\sim5\times10^7$ yr, about three times $1.75\times10^7$ yr, so a steady state is *possible* there. Whether it has actually been reached depends on how fast each part of the landscape responds (rivers, hillslopes, glaciers: the response times $\tau$ of the next box and of Chapters 12–16), and on whether $U$ itself has stayed constant.
+> - Take $U=2\times10^{-3} \mathrm{m yr^{-1}}$ ($2$ mm/yr, typical of active orogens). At that rate, turning over a whole crustal thickness of $35$ km takes $35 000/0.002=1.75\times10^7$ yr.
+> - Why that number matters: when uplift starts, $\mathcal E$ is small (gentle slopes erode slowly), so the surface rises; as relief grows, slopes steepen and $\mathcal E$ increases, until $\mathcal E$ catches up with $U$ and eq. (1) gives $\partial_tz_s=0$.
+> - That catch-up can only be complete once the landscape has had time to adjust, which is at least the time for erosion to remove a substantial thickness of rock at rate $U$.
+> - The Himalaya has been rising for $\sim5\times10^7$ yr, about three times $1.75\times10^7$ yr, so a steady state is *possible* there.
+> - Whether it has actually been reached depends on how fast each part of the landscape responds (rivers, hillslopes, glaciers: the response times $\tau$ of the next box and of Chapters 12–16), and on whether $U$ itself has stayed constant.
 
 
 <!-- ls-depth:LS01:2 -->
@@ -156,7 +176,13 @@ Slide 8 lists what changes a landscape: *uplift, exhumation and subsidence* (ver
 *Landscape-forming processes (slide 8) and the chapters in which each is treated quantitatively.*
 
 
-**Earth-system feedbacks** (slide 8, “an earth-system approach is necessary”). A landscape is affected by, *and feeds back on*, the atmosphere (precipitation, temperature), hydrosphere (rivers, ocean), cryosphere (ice), biosphere (vegetation, burrowing), lithosphere (tectonics, isostasy) and human activity. A closed feedback loop that the deck develops is: uplift $\to$ orography $\to$ rain and glaciers $\to$ erosion $\to$ unloading $\to$ isostatic uplift. Be careful with the last step. Isostasy replaces only part of the eroded mass (about $\rho_c/\rho_m\approx5/6$ of the eroded thickness is restored by rebound, [[LS07 Isostasy]]), so the **mean elevation still falls**. **Peaks** can nevertheless **rise** if erosion is concentrated in the valleys: the whole block rebounds, but only the valleys lost material, so the summits are lifted while the valleys deepen and the relief grows. A second loop is the *hypothesis* (Raymo and Ruddiman) that tectonic uplift $\to$ enhanced silicate weathering $\to$ lower CO$_2$ $\to$ global cooling (Chapter 10; [[CL16 Atmospheric Evolution Greenhouse Gases and the Carbon Cycle]]).
+- **Earth-system feedbacks** (slide 8, “an earth-system approach is necessary”).
+- A landscape is affected by, *and feeds back on*, the atmosphere (precipitation, temperature), hydrosphere (rivers, ocean), cryosphere (ice), biosphere (vegetation, burrowing), lithosphere (tectonics, isostasy) and human activity.
+- A closed feedback loop that the deck develops is: uplift $\to$ orography $\to$ rain and glaciers $\to$ erosion $\to$ unloading $\to$ isostatic uplift.
+- Be careful with the last step.
+- Isostasy replaces only part of the eroded mass (about $\rho_c/\rho_m\approx5/6$ of the eroded thickness is restored by rebound, [[LS07 Isostasy]]), so the **mean elevation still falls**.
+- **Peaks** can nevertheless **rise** if erosion is concentrated in the valleys: the whole block rebounds, but only the valleys lost material, so the summits are lifted while the valleys deepen and the relief grows.
+- A second loop is the *hypothesis* (Raymo and Ruddiman) that tectonic uplift $\to$ enhanced silicate weathering $\to$ lower CO$_2$ $\to$ global cooling (Chapter 10; [[CL16 Atmospheric Evolution Greenhouse Gases and the Carbon Cycle]]).
 
 
 ## Scales in space and time
@@ -178,7 +204,10 @@ Every chapter below quotes a length and a time; their orders of magnitude organi
 
 *Orders of magnitude of the scales on the slides.*
 
-Reading down the table: for the *continuous* processes, bigger features take longer. Diffusion-like processes need a time $\tau\sim L^2/D$ to smooth a feature of size $L$, and advective ones (ice flow, plate motion) need $\tau\sim L/v$; both grow with $L$. The exceptions are the *threshold* events, earthquakes and landslides. Each happens in seconds to minutes, because strain or weight builds up slowly until a strength is exceeded and is then released at once. So for them the relevant long time is the **recurrence interval**, not the duration of the event.
+- Reading down the table: for the *continuous* processes, bigger features take longer.
+- Diffusion-like processes need a time $\tau\sim L^2/D$ to smooth a feature of size $L$, and advective ones (ice flow, plate motion) need $\tau\sim L/v$; both grow with $L$.
+- The exceptions are the *threshold* events, earthquakes and landslides. Each happens in seconds to minutes, because strain or weight builds up slowly until a strength is exceeded and is then released at once.
+- So for them the relevant long time is the **recurrence interval**, not the duration of the event.
 
 
 <!-- ls-depth:LS01:3 -->
@@ -231,7 +260,8 @@ Slide 9 says “let's explore interesting landscapes on Earth (and Mars)”. Sli
 > [!figure]- 🖼 Slides 20–24: open to see the slides this section explains
 > ![[pre_020.jpg|300]] ![[pre_021.jpg|300]] ![[pre_022.jpg|300]] ![[pre_023.jpg|300]] ![[pre_024.jpg|300]]
 
-The syllabus (slide 20) lists blocks numbered 1–8 (the slide's numbering skips 4, so there are seven): (1) Google-Earth tour, DEMs, contour maps, spatial/temporal scales, force balance and mass conservation; (2) planetary-scale landforms (oblateness, maximum topography, hypsometry, isostasy, plate boundaries, folds, faults, earthquakes); (3) erosional processes (physical and chemical weathering, climate–erosion–uplift linkage); (5) hillslope processes and landslides; (6) fluvial landscapes; (7) glacial landscapes; (8) aeolian landscapes. The slides cover 1, 2, 3, 5 and part of 7; Part IX of these notes covers 6 and 8. Assessment is open-notes, relatively graded.
+- The syllabus (slide 20) lists blocks numbered 1–8 (the slide's numbering skips 4, so there are seven): (1) Google-Earth tour, DEMs, contour maps, spatial/temporal scales, force balance and mass conservation; (2) planetary-scale landforms (oblateness, maximum topography, hypsometry, isostasy, plate boundaries, folds, faults, earthquakes); (3) erosional processes (physical and chemical weathering, climate–erosion–uplift linkage); (5) hillslope processes and landslides; (6) fluvial landscapes; (7) glacial landscapes; (8) aeolian landscapes.
+- The slides cover 1, 2, 3, 5 and part of 7; Part IX of these notes covers 6 and 8. Assessment is open-notes, relatively graded.
 
 Slides 21–24 show the landscape around the campus: the Deccan Traps of the Sahyadri, with the mapped dyke swarms (Narmada–Tapi, Pune–Nashik and the Western coastal swarm) and the Western Ghat escarpment; spheroidal (onion-skin) weathering of basalt; and a hillshade of the region. They anticipate Chapters 3 and 11.
 
@@ -241,12 +271,16 @@ Slides 21–24 show the landscape around the campus: the Deccan Traps of the Sah
 ![[pre_001.jpg|520]]
 
 > [!example] 🖼 Reading the diagram: Slide 1: Ganglas, Leh: stories behind landscapes
-> Two photographs open the course. *Left:* a wide view from the Ganglas pass down to the Leh valley, the flat floor of the Indus valley with fields and the town, and behind it the snow-capped Stok–Zanskar range: a high-altitude, arid mountain landscape. *Right:* a group photograph of the LIGSS 2026 field party on the ridge. The caption sets the tone of the whole course: every landscape has a story (uplift, glaciation, rivers) that classical mechanics can read.
+> - Two photographs open the course.
+> - *Left:* a wide view from the Ganglas pass down to the Leh valley, the flat floor of the Indus valley with fields and the town, and behind it the snow-capped Stok–Zanskar range: a high-altitude, arid mountain landscape.
+> - *Right:* a group photograph of the LIGSS 2026 field party on the ridge. The caption sets the tone of the whole course: every landscape has a story (uplift, glaciation, rivers) that classical mechanics can read.
 
 ![[pre_002.jpg|520]]
 
 > [!example] 🖼 Reading the diagram: Slide 2: Ladakh strata and the India–Eurasia collision
-> A desert ridge of tilted, light-coloured sedimentary strata dips steeply to the right: bedding rotated by collision-related folding and thrusting. The inset (Martin et al., PNAS 2020) is a tectonic map of the India–Eurasia collision zone: pink = Eurasian-affinity units, blue = Indian-affinity units, the dark line between them the Indus–Yarlung suture where the Tethys ocean closed. It links what you see in the photograph (rock tilted and folded) with the plate-scale cause (§LS08–LS10).
+> - A desert ridge of tilted, light-coloured sedimentary strata dips steeply to the right: bedding rotated by collision-related folding and thrusting.
+> - The inset (Martin et al., PNAS 2020) is a tectonic map of the India–Eurasia collision zone: pink = Eurasian-affinity units, blue = Indian-affinity units, the dark line between them the Indus–Yarlung suture where the Tethys ocean closed.
+> - It links what you see in the photograph (rock tilted and folded) with the plate-scale cause (§LS08–LS10).
 
 ![[pre_003.jpg|520]]
 
@@ -256,7 +290,9 @@ Slides 21–24 show the landscape around the campus: the Deccan Traps of the Sah
 ![[pre_014.jpg|520]]
 
 > [!example] 🖼 Reading the diagram: Slide 14: Google-Earth tour: Himalayan glaciers
-> A Google-Earth view at about 5,300 m (lat 27.97° N, lon 86.8° E, Khumbu region; the label 'Mt Everest' is cut off at the right edge): several debris-covered glacier tongues flow from the snow-covered peaks, with turquoise supraglacial and proglacial lakes. The debris cover (grey-brown) is rock that has fallen onto and out of the ice ([[LS15 Glacial Deposits Rebound and Sea Level]]). Part of the exercise set of slides 10–20.
+> - A Google-Earth view at about 5,300 m (lat 27.97° N, lon 86.8° E, Khumbu region; the label 'Mt Everest' is cut off at the right edge): several debris-covered glacier tongues flow from the snow-covered peaks, with turquoise supraglacial and proglacial lakes.
+> - The debris cover (grey-brown) is rock that has fallen onto and out of the ice ([[LS15 Glacial Deposits Rebound and Sea Level]]).
+> - Part of the exercise set of slides 10–20.
 
 ![[pre_015.jpg|520]]
 

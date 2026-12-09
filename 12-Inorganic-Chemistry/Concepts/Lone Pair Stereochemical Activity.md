@@ -22,7 +22,9 @@ tags: [subject/chemistry, type/concept, taught, extra/beyond, src/slides, src/ow
 > In heavy atoms the lone pair hides in a round $s$ orbital and no longer pushes the other atoms around.
 
 ## Why
-Hybridising a filled $ns$ with $np$ costs energy that is not repaid (no promotion energy to recover, [[Promotion Energy]]); for P the lecture quotes about 600 kJ/mol to hybridise the central atom, higher for heavier congeners. **Numbers (Coulson, computed):** $\mathrm{NH_3}$ (107.8°) lone pair 29.8 % $s$; $\mathrm{PH_3}$ (93.5°) bonds 5.8 % $s$, lone pair **82.7 % $s$**; $\mathrm{AsH_3}$ (92.0°) lone pair 89.9 % $s$ (angles recalled). [[Coulson's Theorem]]
+- Hybridising a filled $ns$ with $np$ costs energy that is not repaid (no promotion energy to recover, [[Promotion Energy]]); for P the lecture quotes about 600 kJ/mol to hybridise the central atom, higher for heavier congeners.
+- **Numbers (Coulson, computed):** $\mathrm{NH_3}$ (107.8°) lone pair 29.8 % $s$; $\mathrm{PH_3}$ (93.5°) bonds 5.8 % $s$, lone pair **82.7 % $s$**; $\mathrm{AsH_3}$ (92.0°) lone pair 89.9 % $s$ (angles recalled).
+- [[Coulson's Theorem]]
 
 ## Contrast
 $[\mathrm{XeF_5}]^-$ ($Z=7$, two lone pairs) is **pentagonal planar** with the lone pairs axial: here they *are* active. The activity depends on the element and ligand, not on $Z$ alone.

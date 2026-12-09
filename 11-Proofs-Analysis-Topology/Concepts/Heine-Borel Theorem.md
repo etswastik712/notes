@@ -21,7 +21,8 @@ tags: [subject/analysis, type/concept, extra/book, src/ai-notes, status/draft]
 > [!intuition] In one picture
 > In $\mathbb R$ (and $\mathbb R^n$), compact means closed and bounded.
 
-Compact $\Rightarrow$ bounded ($\{(-n,n)\}$) and closed (balls of half the distance to an outside point). Closed and bounded $\Rightarrow$ compact: embed in $[a,b]$ and add the open complement to a cover. Fails in infinite-dimensional spaces (closed unit ball is not compact).
+- Compact $\Rightarrow$ bounded ($\{(-n,n)\}$) and closed (balls of half the distance to an outside point). Closed and bounded $\Rightarrow$ compact: embed in $[a,b]$ and add the open complement to a cover.
+- Fails in infinite-dimensional spaces (closed unit ball is not compact).
 
 Used in: [[PA07 Metric and Topological Spaces]]. Related: [[Compact Space]] · [[Least Upper Bound Property]] · [[Open and Closed Sets]].
 

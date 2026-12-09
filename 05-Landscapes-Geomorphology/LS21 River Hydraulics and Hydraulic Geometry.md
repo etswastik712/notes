@@ -51,7 +51,9 @@ flowchart LR
 ## 1. Why the physics of a river is worth deriving
 Hillslopes deliver water and sediment to channels, and the channels, the "gutters of the continents" (Leopold et al. 1964), carry it to the sea. A&A (printed p.381) stress that the thin threads of the rivers *set the base level of the hillslopes*, so a landscape model needs the river's physics: how fast the water moves, how much stress it exerts on the bed (the input to every incision and transport law of [[LS23 Bedrock Channels and River Incision]] and [[LS24 Sediment Transport Mechanics]]), and how the channel's shape responds to discharge.
 
-Two kinds of channel exist (A&A p.382). **Alluvial** channels are cut in sediment that the river itself deposited and so are *self-formed*: the river sets its own width, depth, slope and floodplain. **Bedrock** channels are cut in rock (LS23). This chapter is about the flow in either; LS22 is about the alluvial forms that result.
+- Two kinds of channel exist (A&A p.382).
+- **Alluvial** channels are cut in sediment that the river itself deposited and so are *self-formed*: the river sets its own width, depth, slope and floodplain.
+- **Bedrock** channels are cut in rock (LS23). This chapter is about the flow in either; LS22 is about the alluvial forms that result.
 
 The strategy is the one A&A use throughout the book (printed p.383): **start from the stress profile, relate stress to strain rate through a rheology, integrate the strain rate to get velocity.** For water the rheology is the only difficult step, because in a river the effective viscosity is made by the flow itself.
 
@@ -85,7 +87,9 @@ At $Re\gtrsim2000$ momentum is carried by macroscopic eddies, not molecular coll
 $$\tau=\rho\,\nu_t\,\frac{dU}{dz}.$$
 
 > [!derivation] Derivation · 🟡 Extra · book: the law of the wall
-> **Near the bed** the stress is close to its bed value $\tau_b$ (the stress falls linearly with height, but over the lowest few per cent of the depth it has barely changed). Define the **shear velocity** $u_*=\sqrt{\tau_b/\rho}=\sqrt{gHS}$. Eddies near a wall cannot be larger than their distance from it, so the eddy viscosity must grow linearly with height (Prandtl's mixing-length argument):
+> - **Near the bed** the stress is close to its bed value $\tau_b$ (the stress falls linearly with height, but over the lowest few per cent of the depth it has barely changed).
+> - Define the **shear velocity** $u_*=\sqrt{\tau_b/\rho}=\sqrt{gHS}$.
+> - Eddies near a wall cannot be larger than their distance from it, so the eddy viscosity must grow linearly with height (Prandtl's mixing-length argument):
 >
 > $$\nu_t=\kappa u_*z,\qquad \kappa\approx0.4\ \ (\text{von Kármán's constant}).$$
 >
@@ -93,12 +97,16 @@ $$\tau=\rho\,\nu_t\,\frac{dU}{dz}.$$
 >
 > $$\frac{dU}{dz}=\frac{u_*}{\kappa z}\quad\Longrightarrow\quad\boxed{U(z)=\frac{u_*}{\kappa}\ln\frac{z}{z_0}}\qquad(z\gtrsim z_0).$$
 >
-> The constant of integration is written as $z_0$, the height at which the *extrapolated* profile reaches zero ("$z$-nought", Nikuradse's roughness). Two facts follow at once. The strain rate falls as $1/z$, **hyperbolically** rather than linearly as in the laminar case, because the eddies get more efficient with height; and the profile is **straight on a plot of $U$ against $\ln z$** with slope $u_*/\kappa$ and intercept $z_0$ (figure A, B).
+> - The constant of integration is written as $z_0$, the height at which the *extrapolated* profile reaches zero ("$z$-nought", Nikuradse's roughness).
+> - Two facts follow at once.
+> - The strain rate falls as $1/z$, **hyperbolically** rather than linearly as in the laminar case, because the eddies get more efficient with height; and the profile is **straight on a plot of $U$ against $\ln z$** with slope $u_*/\kappa$ and intercept $z_0$ (figure A, B).
 
 > [!pitfall] Why not $U=0$ at $z=0$?
 > $\ln0$ is undefined, and physically the turbulent closure fails within a viscous sublayer of a fraction of a millimetre to a few millimetres at the bed (A&A p.385). $z_0$ is a **fitting length**, not the height of anything; it is set by the roughness of the bed, below.
 
-**What sets $z_0$?** Nikuradse glued sand to the walls of pipes and found $z_0=D/30$ for sand-grain diameter $D$. Natural beds behave similarly with the grain size replaced by a high percentile ($D_{84}$, Whiting and Dietrich 1990; the numerical factor printed in A&A p.387 is lost in the text layer, `[!verify]`). Bedforms and vegetation add roughness. **Higher $u_*$** (deeper or steeper) raises the speed at all heights; **higher $z_0$** lowers it (figure B).
+- **What sets $z_0$?** Nikuradse glued sand to the walls of pipes and found $z_0=D/30$ for sand-grain diameter $D$.
+- Natural beds behave similarly with the grain size replaced by a high percentile ($D_{84}$, Whiting and Dietrich 1990; the numerical factor printed in A&A p.387 is lost in the text layer, `[!verify]`).
+- Bedforms and vegetation add roughness. **Higher $u_*$** (deeper or steeper) raises the speed at all heights; **higher $z_0$** lowers it (figure B).
 
 > [!key] Numbers for a gravel-bed river
 > $H=2$ m, $S=10^{-3}$: $u_*=\sqrt{gHS}=0.14$ m/s. A bed of 30 mm gravel has $z_0=D/30=1$ mm, $H/z_0=2000$, so the depth-mean speed (§4) is $\langle U\rangle=\frac{u_*}{\kappa}[\ln(H/z_0)-1]=2.31$ m/s. The depth-mean eddy viscosity is $\kappa u_*H/6=0.019$ m²/s, $1.9\times10^{4}$ times the molecular value, and $Re=H\langle U\rangle/\nu=4.6\times10^{6}$.
@@ -120,7 +128,11 @@ $$\tau=\rho\,\nu_t\,\frac{dU}{dz}.$$
 >
 > **4.** This is why a single current-meter reading is taken at $0.4H$ above the bed (A&A p.393, the USGS protocol), and why the answer **does not depend on the bed roughness or the slope**.
 >
-> **5.** The surface velocity exceeds the mean by $U_s/\langle U\rangle=\ln(H/z_0)/[\ln(H/z_0)-1]$.
+> **5.** The surface velocity exceeds the mean by
+>
+> $$
+> U_s/\langle U\rangle=\ln(H/z_0)/[\ln(H/z_0)-1].
+> $$
 
 | $H/z_0$ | $z_m/H$ (numerical) | $U_{surface}/\langle U\rangle$ |
 |---|---|---|
@@ -128,7 +140,9 @@ $$\tau=\rho\,\nu_t\,\frac{dU}{dz}.$$
 | $10^{3}$ | 0.370 | 1.17 |
 | $10^{4}$ | 0.368 | 1.12 |
 
-The table is computed by quadrature in `scripts/ls_rivers_numbers.py`, which also confirms the limit $1/e=0.3679$. *Reading it:* a float on the surface of a gravel river ($H/z_0\sim10^{3}$) moves $\sim17\%$ faster than the depth-mean flow, so the mean is $\sim0.85$ of the float speed. For the laminar parabola the mean is found slightly *above* $0.4H$ (it is $0.42H$), for the turbulent log law slightly *below*; this is the comparison of A&A figure 12.5.
+- The table is computed by quadrature in `scripts/ls_rivers_numbers.py`, which also confirms the limit $1/e=0.3679$.
+- *Reading it:* a float on the surface of a gravel river ($H/z_0\sim10^{3}$) moves $\sim17\%$ faster than the depth-mean flow, so the mean is $\sim0.85$ of the float speed.
+- For the laminar parabola the mean is found slightly *above* $0.4H$ (it is $0.42H$), for the turbulent log law slightly *below*; this is the comparison of A&A figure 12.5.
 
 > [!derivation] Derivation · 🔵 Extra · beyond: a parabolic eddy viscosity gives *exactly* the log law over the whole depth
 > **1.** The log law was derived for the near-bed region only.
@@ -140,7 +154,8 @@ The table is computed by quadrature in `scripts/ls_rivers_numbers.py`, which als
 > **4.** The log law is therefore exact for this closure at *all* heights, which is why extending it to the surface (as A&A do for the integral above) is a good approximation. A&A's Box 12.2 (printed p.388) instead patches a constant interior eddy viscosity $\nu_t=(\kappa/6.27)u_*H$ (which gives a parabolic *velocity-defect* profile) onto the near-bed log law; the two differ only slightly in the mean and the discharge.
 
 ## 5. Mean-velocity formulas: Chézy, Manning, Darcy–Weisbach
-Hydrologists want $\langle U\rangle$ over the whole cross-section from quantities that can be surveyed. Three formulas dominate (A&A pp.389–391). Let $R_h=A/P$ be the **hydraulic radius** (flow area over wetted perimeter; for $W\gg H$, $R_h\approx H$; for $W/H=10$, $R_h=0.83H$).
+- Hydrologists want $\langle U\rangle$ over the whole cross-section from quantities that can be surveyed. Three formulas dominate (A&A pp.389–391).
+- Let $R_h=A/P$ be the **hydraulic radius** (flow area over wetted perimeter; for $W\gg H$, $R_h\approx H$; for $W/H=10$, $R_h=0.83H$).
 
 $$\text{Chézy:}\ \langle U\rangle=C\sqrt{R_hS},\qquad\text{Manning:}\ \langle U\rangle=\frac1nR_h^{2/3}S^{1/2},\qquad\text{Darcy–Weisbach:}\ \langle U\rangle=\sqrt{\frac{8gR_hS}f}.$$
 
@@ -163,7 +178,9 @@ $$\text{Chézy:}\ \langle U\rangle=C\sqrt{R_hS},\qquad\text{Manning:}\ \langle U
 > **2.** So $f$ is **not a constant**: it falls as the flow deepens over a given roughness (figure C), and what matters is the *relative* roughness $H/z_0$. Rough shallow flow ($H/z_0=100$) has $f=0.099$; deep flow over the same bed ($H/z_0=10^{4}$) has $f=0.019$.
 
 ### 5.3 Manning's $H^{1/6}$ is the log law, locally
-Manning's equation implies $\langle U\rangle/u_*=H^{1/6}/(n\sqrt g)$, an *extra* dependence $H^{1/6}$ on depth on top of $u_*\propto H^{1/2}$ (so $\langle U\rangle\propto H^{2/3}$ at fixed slope). A&A (p.390) observe that the logarithm in the log law "looks very much like $H^{1/6}$" over a range of depths. The comparison can be made exact:
+- Manning's equation implies $\langle U\rangle/u_*=H^{1/6}/(n\sqrt g)$, an *extra* dependence $H^{1/6}$ on depth on top of $u_*\propto H^{1/2}$ (so $\langle U\rangle\propto H^{2/3}$ at fixed slope).
+- A&A (p.390) observe that the logarithm in the log law "looks very much like $H^{1/6}$" over a range of depths.
+- The comparison can be made exact:
 
 > [!derivation] Derivation · 🔵 Extra · beyond (checked numerically): where the log law equals $H^{2/3}$
 > **1.** At fixed slope $u_*\propto H^{1/2}$, so from $\langle U\rangle=\frac{u_*}{\kappa}[\ln(H/z_0)-1]$
@@ -204,7 +221,10 @@ $Re$ = inertia/viscosity: rivers are almost always turbulent ($Re>2000$; typical
 
 ### 6.2 The hydraulic jump
 > [!derivation] Derivation · 🔵 Extra · beyond (conservation checked numerically): conjugate depths
-> **1.** Where supercritical flow of depth $H_1$ meets a subcritical downstream state it **jumps**, becoming deeper and slower in a short turbulent roller. Mass: $U_1H_1=U_2H_2$. Momentum per unit width (hydrostatic pressure force plus momentum flux is conserved across the jump; the energy is *not*, it is dissipated):
+> **1.** Where supercritical flow of depth $H_1$ meets a subcritical downstream state it **jumps**, becoming deeper and slower in a short turbulent roller.
+>
+> - Mass: $U_1H_1=U_2H_2$.
+> - Momentum per unit width (hydrostatic pressure force plus momentum flux is conserved across the jump; the energy is *not*, it is dissipated):
 >
 > $$\tfrac12gH_1^2+U_1^2H_1=\tfrac12gH_2^2+U_2^2H_2.$$
 >
@@ -268,20 +288,35 @@ the sum rules following because $Q=WHU$ identically.
 | **at a station** (one site through floods) | 0.26 | 0.40 | 0.34 | 1.82, 2.51, 2.19 |
 
 > [!intuition] What the numbers say
-> Downstream, a river carries ten times the water by being $\sim3\times$ wider and $\sim2.5\times$ deeper and only $\sim25\%$ faster: **widening and deepening share the work, speed hardly changes**. The reason speed is so stable: by Manning, $U\propto H^{2/3}S^{1/2}$. Going downstream the river gets deeper, which speeds it up, but its slope falls (the concave long profile, [[LS16 Fluvial Landscapes]]), which slows it down. The two effects nearly cancel. That is why almost any river in the world runs at about 1 m/s. At a site through a flood, depth takes the largest share (exponent 0.40) and speed more than downstream, because the slope and roughness are fixed over a single event and a deeper flow is a faster one.
+> - Downstream, a river carries ten times the water by being $\sim3\times$ wider and $\sim2.5\times$ deeper and only $\sim25\%$ faster: **widening and deepening share the work, speed hardly changes**.
+> - The reason speed is so stable: by Manning, $U\propto H^{2/3}S^{1/2}$.
+> - Going downstream the river gets deeper, which speeds it up, but its slope falls (the concave long profile, [[LS16 Fluvial Landscapes]]), which slows it down.
+> - The two effects nearly cancel.
+> - That is why almost any river in the world runs at about 1 m/s. At a site through a flood, depth takes the largest share (exponent 0.40) and speed more than downstream, because the slope and roughness are fixed over a single event and a deeper flow is a faster one.
 
 > [!derivation] Derivation · 🟡 Extra · book (and 🔵 checked): why $m<f$ at a station
-> At a station the slope is fixed on the time scale of a flood. Manning gives $U\propto R_h^{2/3}\approx H^{2/3}$, so with $H\propto Q^{0.4}$ the speed exponent should be $m=\frac23\times0.4=0.27$; from the law of the wall, $U\propto H^{1/2}\ln H$ (§5.3), $m=0.4(\frac12+\frac1{\ln(H/z_0)-1})=0.31$ at $H/z_0=100$ and $0.25$ at $10^{4}$. Observed: 0.34. In every case $m<f$, as observed: the speed exponent is below the depth exponent because the velocity depends on depth only through $H^{1/2}\times$(a slowly varying log), not linearly. A&A add that in some rivers (the Colorado in the Grand Canyon) scour of the bed during a flood makes the depth rise by as much as the stage (their figure 12.14: the San Juan River at Bluff, Utah, scoured 3 m below the low-flow bed during the 1941 flood), so $H$ is not a simple function of discharge.
+> - At a station the slope is fixed on the time scale of a flood.
+> - Manning gives $U\propto R_h^{2/3}\approx H^{2/3}$, so with $H\propto Q^{0.4}$ the speed exponent should be $m=\frac23\times0.4=0.27$; from the law of the wall, $U\propto H^{1/2}\ln H$ (§5.3), $m=0.4(\frac12+\frac1{\ln(H/z_0)-1})=0.31$ at $H/z_0=100$ and $0.25$ at $10^{4}$.
+> - Observed: 0.34.
+> - In every case $m<f$, as observed: the speed exponent is below the depth exponent because the velocity depends on depth only through $H^{1/2}\times$(a slowly varying log), not linearly.
+> - A&A add that in some rivers (the Colorado in the Grand Canyon) scour of the bed during a flood makes the depth rise by as much as the stage (their figure 12.14: the San Juan River at Bluff, Utah, scoured 3 m below the low-flow bed during the 1941 flood), so $H$ is not a simple function of discharge.
 
 > [!pitfall] Braided rivers break the at-a-station law
-> A braided river (§7.3) keeps $H$ pinned at the threshold depth and takes up discharge by opening more threads: its width exponent $b\to1$, and its depth and speed exponents $f,m\to0$. The same is why width is a good proxy for $Q$. In the triangle of figure LS21.2B it sits at the width vertex.
+> - A braided river (§7.3) keeps $H$ pinned at the threshold depth and takes up discharge by opening more threads: its width exponent $b\to1$, and its depth and speed exponents $f,m\to0$.
+> - The same is why width is a good proxy for $Q$. In the triangle of figure LS21.2B it sits at the width vertex.
 
 > [!example] 🧮 Worked example: reading a gauging record
-> A reach has $W=25$ m, $H=1.2$ m, $U=1.0$ m/s ($Q=30$ m³/s) at median flow. A flood raises $Q$ tenfold ($300$ m³/s). Downstream-type adjustment (a different, larger river) would give $W=79$ m, $H=3.0$ m, $U=1.26$ m/s ($Q=300$ ✓). A flood at *this* station gives $W=45$ m, $H=3.0$ m, $U=2.19$ m/s ($Q=300$ ✓). Both satisfy $WHU=Q$ by construction. The two differ in *what is bigger*: the larger downstream river is wider and a little faster; the same station in flood gets deeper and much faster, with the same depth. The depth comes out the same in both (3.0 m) because the depth exponent is $f=0.4$ in both cases. That common depth response is why stage is a reliable proxy for $Q$ even where the width barely changes.
+> - A reach has $W=25$ m, $H=1.2$ m, $U=1.0$ m/s ($Q=30$ m³/s) at median flow. A flood raises $Q$ tenfold ($300$ m³/s).
+> - Downstream-type adjustment (a different, larger river) would give $W=79$ m, $H=3.0$ m, $U=1.26$ m/s ($Q=300$ ✓).
+> - A flood at *this* station gives $W=45$ m, $H=3.0$ m, $U=2.19$ m/s ($Q=300$ ✓). Both satisfy $WHU=Q$ by construction.
+> - The two differ in *what is bigger*: the larger downstream river is wider and a little faster; the same station in flood gets deeper and much faster, with the same depth.
+> - The depth comes out the same in both (3.0 m) because the depth exponent is $f=0.4$ in both cases. That common depth response is why stage is a reliable proxy for $Q$ even where the width barely changes.
 
 ## 9. A full worked example
 > [!example] 🧮 A cobble-bed reach, start to finish
-> $D=100$ mm, $S=0.002$, $H=1.8$ m, $W=60$ m. (1) $u_*=\sqrt{gHS}=0.188$ m/s. (2) $z_0=D/30=3.3$ mm, $H/z_0=540$, $\ln-1=5.29$. (3) $\langle U\rangle=\frac{0.188}{0.4}\times5.29=2.49$ m/s. (4) $Q=WH\langle U\rangle=268$ m³/s. (5) $f=8(u_*/\langle U\rangle)^2=0.046$, $C=\sqrt{8g/f}=41.4$, Manning $n=H^{1/6}/C=0.027$ (a typical natural channel). (6) $Fr=\langle U\rangle/\sqrt{gH}=0.59$: subcritical. (7) Is the bed mobile? $\tau_b=\rho gHS=35$ Pa; $\tau_c=0.045(\rho_s-\rho)gD=73$ Pa, so $\tau_b/\tau_c=0.48$: the bed is **immobile** at this stage. It moves when $H\geq\tau_c/(\rho gS)=3.7$ m, twice the present depth: such a bed is moved only by a flood, which is why *large floods build the channel* ([[LS22 Floods Planform and River Profiles]], §1).
+> - $D=100$ mm, $S=0.002$, $H=1.8$ m, $W=60$ m. (1) $u_*=\sqrt{gHS}=0.188$ m/s. (2) $z_0=D/30=3.3$ mm, $H/z_0=540$, $\ln-1=5.29$. (3) $\langle U\rangle=\frac{0.188}{0.4}\times5.29=2.49$ m/s. (4) $Q=WH\langle U\rangle=268$ m³/s. (5) $f=8(u_*/\langle U\rangle)^2=0.046$, $C=\sqrt{8g/f}=41.4$, Manning $n=H^{1/6}/C=0.027$ (a typical natural channel). (6) $Fr=\langle U\rangle/\sqrt{gH}=0.59$: subcritical. (7) Is the bed mobile?
+> - $\tau_b=\rho gHS=35$ Pa; $\tau_c=0.045(\rho_s-\rho)gD=73$ Pa, so $\tau_b/\tau_c=0.48$: the bed is **immobile** at this stage.
+> - It moves when $H\geq\tau_c/(\rho gS)=3.7$ m, twice the present depth: such a bed is moved only by a flood, which is why *large floods build the channel* ([[LS22 Floods Planform and River Profiles]], §1).
 
 ## 10. Check yourself
 > [!question] Problems (answers in the folded box)

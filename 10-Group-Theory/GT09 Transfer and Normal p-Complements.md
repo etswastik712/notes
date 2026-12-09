@@ -15,7 +15,9 @@ tags: [subject/group-theory, type/chapter, src/book, src/own-notes, status/draft
 ◀ [[GT08 Solvable Groups and Complements]] · [[Group Theory - Course Map|Course Map]] · next: [[GT10 Symmetry Representations and Characters]]
 
 > [!info] Source and approach
-> Follows K–S chapter 7: §7.1 the transfer homomorphism ([[Kurzweil-Stellmacher_Theory of finite groups.pdf#page=176|PDF p.176]]) and §7.2 normal $p$-complements (PDF p.182); PDF page = printed page + 13. The definition and well-definedness of the transfer, its evaluation formula, Burnside's normal $p$-complement theorem, and its two classical corollaries (Cayley's even-order criterion and the smallest-prime criterion) are written out in full; every example is computed (`scripts/gt_numbers2.py`). Chapter 7 of K–S was **not read**; the statements are the standard ones.
+> - Follows K–S chapter 7: §7.1 the transfer homomorphism ([[Kurzweil-Stellmacher_Theory of finite groups.pdf#page=176|PDF p.176]]) and §7.2 normal $p$-complements (PDF p.182); PDF page = printed page + 13.
+> - The definition and well-definedness of the transfer, its evaluation formula, Burnside's normal $p$-complement theorem, and its two classical corollaries (Cayley's even-order criterion and the smallest-prime criterion) are written out in full; every example is computed (`scripts/gt_numbers2.py`).
+> - Chapter 7 of K–S was **not read**; the statements are the standard ones.
 
 > [!tip] Start here (first read)
 > - **The picture.** A **normal $p$-complement** is a normal subgroup $K$ with $G=K\rtimes P$, $P$ a Sylow $p$-subgroup: the group "splits off" its $p$-part. Is there a quick test? **Burnside's theorem**: yes, if the Sylow subgroup $P$ is *central in its own normaliser*. The tool is a clever homomorphism, the **transfer**, which converts information about the *subgroup* $P$ into a homomorphism defined on all of $G$.
@@ -67,7 +69,10 @@ flowchart LR
 > [!proof] Proof of Lemma 2.1
 > **1.** Choose the transversal adapted to $g$: for each orbit $Ht_j,Ht_jg,Ht_jg^2,\ldots,Ht_jg^{f_j-1}$ use the representatives $t_j,t_jg,\ldots,t_jg^{f_j-1}$ (allowed by independence of the transversal).
 >
-> **2.** Then for $i=t_jg^k$ with $k<f_j-1$: $t_ig=t_jg^{k+1}$ is itself the next representative, so $h_i(g)=1$; for the last one $k=f_j-1$: $t_ig=t_jg^{f_j}\in Ht_j$, so $h_i(g)=t_jg^{f_j}t_j^{-1}$. Multiply over all $i$. ∎ *Meaning:* each $g$-cycle on the cosets contributes the $f$-th power $g^f$ (which lies in a conjugate of $H$), conjugated back into $H$. In particular if $H\le Z(G)$ then every conjugation is trivial and $V(g)=g^n$ (for $g\in H$ the cycles all have length 1).
+> **2.** Then for $i=t_jg^k$ with $k<f_j-1$: $t_ig=t_jg^{k+1}$ is itself the next representative, so $h_i(g)=1$; for the last one $k=f_j-1$: $t_ig=t_jg^{f_j}\in Ht_j$, so $h_i(g)=t_jg^{f_j}t_j^{-1}$.
+>
+> - Multiply over all $i$. ∎ *Meaning:* each $g$-cycle on the cosets contributes the $f$-th power $g^f$ (which lies in a conjugate of $H$), conjugated back into $H$.
+> - In particular if $H\le Z(G)$ then every conjugation is trivial and $V(g)=g^n$ (for $g\in H$ the cycles all have length 1).
 
 ## 3. Burnside's normal $p$-complement theorem
 > [!definition] Definition
@@ -81,16 +86,34 @@ flowchart LR
 > **3.** Put $c=gc'$. Then $c\in N_G(P)$ and $c^{-1}xc=c'^{-1}(g^{-1}xg)c'=c'^{-1}yc'=y$. ∎
 
 > [!theorem] Theorem 3.2 (Burnside). If a Sylow $p$-subgroup $P$ of $G$ satisfies $P\le Z(N_G(P))$ (equivalently $P$ is Abelian and $N_G(P)=C_G(P)$), then $G$ has a **normal $p$-complement**.
-> *What the proof is doing:* transfer into the Abelian group $P$. The centrality hypothesis forces conjugate elements of $P$ to be *equal*, so the cycle formula collapses to $V(x)=x^n$ with $n=|G:P|$ prime to $p$: the restriction of the transfer to $P$ is a bijection of $P$. So $V$ maps $G$ *onto* $P$ and its kernel is a normal complement.
+> - *What the proof is doing:* transfer into the Abelian group $P$.
+> - The centrality hypothesis forces conjugate elements of $P$ to be *equal*, so the cycle formula collapses to $V(x)=x^n$ with $n=|G:P|$ prime to $p$: the restriction of the transfer to $P$ is a bijection of $P$.
+> - So $V$ maps $G$ *onto* $P$ and its kernel is a normal complement.
 
 > [!proof] Proof of Theorem 3.2
-> **1.** $P\le Z(N_G(P))$ implies $P$ is Abelian, so $P'=1$ and $\bar P=P$; take the transfer $V:G\to P$. *Step 1: conjugate elements of $P$ are equal.* If $y=g^{-1}xg$ with $x,y\in P$, the fusion lemma gives $y=c^{-1}xc$ with $c\in N_G(P)$; but $P$ is central in $N_G(P)$, so $y=x$. *Step 2: $V(x)=x^n$ for $x\in P$.* In the cycle formula, each term $t_jx^{f_j}t_j^{-1}$ is a $G$-conjugate of $x^{f_j}\in P$ *and lies in $P$* (it is an element of $H=P$); by Step 1 it equals $x^{f_j}$.
+> **1.** $P\le Z(N_G(P))$ implies $P$ is Abelian, so $P'=1$ and $\bar P=P$; take the transfer $V:G\to P$.
 >
-> **2.** So $V(x)=\prod_jx^{f_j}=x^{\sum f_j}=x^n$. *Step 3.* $n=|G:P|$ is prime to $p$, so $x\mapsto x^n$ is an automorphism of the $p$-group $P$.
+> - *Step 1: conjugate elements of $P$ are equal.* If $y=g^{-1}xg$ with $x,y\in P$, the fusion lemma gives $y=c^{-1}xc$ with $c\in N_G(P)$; but $P$ is central in $N_G(P)$, so $y=x$.
+> - *Step 2: $V(x)=x^n$ for $x\in P$.* In the cycle formula, each term $t_jx^{f_j}t_j^{-1}$ is a $G$-conjugate of $x^{f_j}\in P$ *and lies in $P$* (it is an element of $H=P$); by Step 1 it equals $x^{f_j}$.
+>
+> **2.** So
+>
+> $$
+> \begin{aligned}
+> V(x)&=\prod_jx^{f_j}\\
+> &=x^{\sum f_j}\\
+> &=x^n
+> \end{aligned}.
+> $$
+>
+> *Step 3.* $n=|G:P|$ is prime to $p$, so $x\mapsto x^n$ is an automorphism of the $p$-group $P$.
 >
 > **3.** Thus $V(P)=P$, $V$ is onto, and $K=\ker V$ is a normal subgroup with $K\cap P=1$ (as $V|_P$ is injective) and $|G:K|=|P|$.
 >
-> **4.** Hence $|K|=|G|/|P|$ is prime to $p$: **$K$ is a normal $p$-complement**. ∎ *Checks (computed):* $S_3$, $p=2$: $N_G(P)=P$ is Abelian, $P\le Z$ ✓, normal 2-complement $A_3$. $A_4$, $p=3$: $N_G(P)=P=C_3$, central ✓, normal 3-complement $V_4$. $A_4$, $p=2$: $N_G(V_4)=A_4$ with trivial centre ✗ (no normal 2-complement: $A_4$ has no normal subgroup of order 3). $S_4$, $p=2$ and $p=3$: $N_G(P)$ of orders $8$ and $6$, not centralising ✗.
+> **4.** Hence $|K|=|G|/|P|$ is prime to $p$: **$K$ is a normal $p$-complement**. ∎ *Checks (computed):* $S_3$, $p=2$: $N_G(P)=P$ is Abelian, $P\le Z$ ✓, normal 2-complement $A_3$.
+>
+> - $A_4$, $p=3$: $N_G(P)=P=C_3$, central ✓, normal 3-complement $V_4$. $A_4$, $p=2$: $N_G(V_4)=A_4$ with trivial centre ✗ (no normal 2-complement: $A_4$ has no normal subgroup of order 3).
+> - $S_4$, $p=2$ and $p=3$: $N_G(P)$ of orders $8$ and $6$, not centralising ✗.
 
 ## 4. Consequences
 > [!corollary] Corollary 4.1 (Cayley). Let $|G|=2^km$ with $m$ odd and a **cyclic** Sylow 2-subgroup $P=\langle g\rangle$, $k\ge1$. Then $G$ has a **normal 2-complement**: a normal subgroup $K$ of odd order $m$ with $G=K\rtimes P$ (so $|G:K|=2^k$; for $k=1$ this is a subgroup of index 2).
@@ -103,7 +126,10 @@ flowchart LR
 >
 > **3.** Hence the composite $G\to S_{|G|}\xrightarrow{\ \mathrm{sgn}\ }\{\pm1\}$ is onto, with kernel $G_1\trianglelefteq G$ of index 2.
 >
-> **4.** The Sylow 2-subgroup of $G_1$ is $\langle g^2\rangle$, cyclic of order $2^{k-1}$. Induct on $k$ (for $k=1$ put $K=G_1$, of odd order): $G_1$ has a normal 2-complement $K$ of order $m$. $K$ is the set of all elements of odd order in $G_1$ (an element of odd order maps to an element of odd order in the 2-group $G_1/K$, hence to $1$), so $K$ is characteristic in $G_1$ and therefore normal in $G$ (conjugation by $g\in G$ restricts to an automorphism of $G_1\trianglelefteq G$).
+> **4.** The Sylow 2-subgroup of $G_1$ is $\langle g^2\rangle$, cyclic of order $2^{k-1}$.
+>
+> - Induct on $k$ (for $k=1$ put $K=G_1$, of odd order): $G_1$ has a normal 2-complement $K$ of order $m$.
+> - $K$ is the set of all elements of odd order in $G_1$ (an element of odd order maps to an element of odd order in the 2-group $G_1/K$, hence to $1$), so $K$ is characteristic in $G_1$ and therefore normal in $G$ (conjugation by $g\in G$ restricts to an automorphism of $G_1\trianglelefteq G$).
 >
 > **5.** It is a normal 2-complement of $G$. ∎ *Check:* the regular representation of $S_3$ sends each of the three elements of order 2 to a product of three transpositions: sign $-1$ ✓ (computed).
 

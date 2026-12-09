@@ -21,7 +21,8 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 > [!intuition] In one picture
 > $E[X^n]$ describes the shape: mean, spread, lopsidedness, tail weight.
 
-$\mu_2=E[X^2]-\mu^2$, $\mu_3=E[X^3]-3\mu E[X^2]+2\mu^3$. If $E|X|^s<\infty$ then $E|X|^r<\infty$ for $r<s$. For $N(0,1)$ all odd moments vanish and $E[Z^{2k}]=\frac{(2k)!}{2^kk!}$; for Exp$(\lambda)$, $E[X^k]=k!/\lambda^k$; for the Poisson, $E[X^3]=\lambda^3+3\lambda^2+\lambda$.
+- $\mu_2=E[X^2]-\mu^2$, $\mu_3=E[X^3]-3\mu E[X^2]+2\mu^3$. If $E|X|^s<\infty$ then $E|X|^r<\infty$ for $r<s$.
+- For $N(0,1)$ all odd moments vanish and $E[Z^{2k}]=\frac{(2k)!}{2^kk!}$; for Exp$(\lambda)$, $E[X^k]=k!/\lambda^k$; for the Poisson, $E[X^3]=\lambda^3+3\lambda^2+\lambda$.
 
 Used in: [[PR04 Joint Distributions Expectation and Variance]], [[PR06 Moments Generating Functions and Limit Theorems]]. Related: [[08-Probability/Concepts/Variance|Variance]] · [[Skewness and Kurtosis]] · [[Moment Generating Function]] · [[Factorial Moments]].
 

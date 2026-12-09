@@ -14,7 +14,12 @@ $$\exp(X) = \gamma(1)$$
 
 $$\Phi(\exp(X)) = \exp(\Phi_*(X))$$
 
-$$\theta_t(g) = g \exp(tX) = R_{\exp(tX)}(g)$$
+$$
+\begin{aligned}
+\theta_t(g)&=g \exp(tX)\\
+&=R_{\exp(tX)}(g)
+\end{aligned}
+$$
 
 ## Links
 

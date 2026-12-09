@@ -76,11 +76,15 @@ flowchart LR
 | $V_4=\mathbb Z_2\times\mathbb Z_2$ | $\{1,a,b,ab\}$, $a^2=b^2=1$ | 4 | yes |
 
 > [!pitfall] Composition order for permutations
-> I compose permutations **right to left**: $(pq)(i)=p(q(i))$ (do $q$ first), as in calculus and in the code in `scripts/gt_numbers.py`. `[verify]` K–S write maps on the **right** ($\alpha^{\sigma\tau}$ means "first $\sigma$, then $\tau$"; see their List of Symbols, $X^\varphi$), so a product such as $(123)(12)$ is a *different* permutation in the two conventions. Always check which convention a source uses before comparing a worked product.
+> - I compose permutations **right to left**: $(pq)(i)=p(q(i))$ (do $q$ first), as in calculus and in the code in `scripts/gt_numbers.py`.
+> - `[verify]` K–S write maps on the **right** ($\alpha^{\sigma\tau}$ means "first $\sigma$, then $\tau$"; see their List of Symbols, $X^\varphi$), so a product such as $(123)(12)$ is a *different* permutation in the two conventions.
+> - Always check which convention a source uses before comparing a worked product.
 
 ## 2. Symmetry: where groups come from
 > [!intuition] The group of a square and the group of a triangle
-> Rotate an equilateral triangle by $120^\circ$ ($r$) or flip it about the axis through a vertex ($s$): it looks unchanged. All such moves form $D_3\cong S_3$ with $r^3=s^2=1$ and $srs=r^{-1}$. The six elements are $e,r,r^2,s,sr,sr^2$. The **Cayley table** below records every product; the group is non-Abelian because $rs\neq sr$ ($rs=sr^2$).
+> - Rotate an equilateral triangle by $120^\circ$ ($r$) or flip it about the axis through a vertex ($s$): it looks unchanged.
+> - All such moves form $D_3\cong S_3$ with $r^3=s^2=1$ and $srs=r^{-1}$. The six elements are $e,r,r^2,s,sr,sr^2$.
+> - The **Cayley table** below records every product; the group is non-Abelian because $rs\neq sr$ ($rs=sr^2$).
 
 ![[fig_gt01_cayley.png]]
 *Figure GT1.1. Left: Cayley table of $S_3\cong D_3$ (each element has its own colour: each row and column is a permutation of the colours, which is cancellation). Right: the three **left cosets** of $H=\{e,s\}$; they are disjoint, equal in size and cover $G$.*
@@ -94,28 +98,44 @@ flowchart LR
 *K–S 1.1.3–1.1.6*
 
 > [!key] Subgroup, generated subgroup
-> $U\subseteq G$ is a **subgroup** ($U\le G$) if it is a group under the same product. **Test (1.1.3).** *A nonempty finite subset $U$ is a subgroup iff $xy\in U$ for all $x,y\in U$.* For an arbitrary subset $X$, $\langle X\rangle$ is the **smallest subgroup containing $X$** (the intersection of all subgroups containing $X$, 1.1.4). $\langle g\rangle=\{g^k\}$ is **cyclic** and has $|\langle g\rangle|=o(g)$.
+> - $U\subseteq G$ is a **subgroup** ($U\le G$) if it is a group under the same product.
+> - **Test (1.1.3).** *A nonempty finite subset $U$ is a subgroup iff $xy\in U$ for all $x,y\in U$.* For an arbitrary subset $X$, $\langle X\rangle$ is the **smallest subgroup containing $X$** (the intersection of all subgroups containing $X$, 1.1.4).
+> - $\langle g\rangle=\{g^k\}$ is **cyclic** and has $|\langle g\rangle|=o(g)$.
 
 > [!proof] Proof of the finite test
-> **1.** Take $x\in U$. The powers $x,x^2,x^3,\dots$ all lie in $U$ (closure), which is finite, so $x^i=x^j$ for some $i<j$; cancel to get $x^{j-i}=1$.
+> **1.** Take $x\in U$. The powers $x,x^2,x^3,\dots$ all lie in $U$ (closure), which is finite, so $x^i=x^j$ for some $i<j$; perform the cancellation in the *ambient* group $G$. Its inverse elements are already available there:
+> $$
+> \begin{aligned}
+> x^i&=x^j=x^i x^{j-i},\\
+> (x^i)^{-1}x^i&=(x^i)^{-1}(x^ix^{j-i})
+> =\big[(x^i)^{-1}x^i\big]x^{j-i},\\
+> 1&=1\,x^{j-i}=x^{j-i}.
+> \end{aligned}
+> $$
+> Since $j-i>0$ and $U$ is closed under multiplication, this positive power belongs to $U$. This proves membership of the identity without assuming that an inverse was already available inside $U$.
 >
 > **2.** Hence $1\in U$ ($=x^{j-i}$), and $x^{-1}=x^{j-i-1}\in U$ (take $j-i=1$ to get $x=1$, whose inverse is itself). Associativity is inherited. ∎ For infinite $G$ the test fails: $\mathbb N\subset\mathbb Z$ is closed under $+$ but is not a subgroup.
 
 > [!derivation] Derivation · When is $AB$ a subgroup, and how big is it? (K–S 1.1.5–1.1.6)
 > For subgroups $A,B$ of $G$, $AB=\{ab\}$ is a subgroup **iff $AB=BA$**. (If $AB$ is a subgroup then $ba=(a^{-1}b^{-1})^{-1}\in(AB)^{-1}=AB$ shows $BA\subseteq AB$ and vice versa; conversely if $AB=BA$ then $(ab)(a'b')=a(ba')b'=a(a''b'')b'\in AB$ and $(ab)^{-1}=b^{-1}a^{-1}\in BA=AB$.)
-> **Product formula:** $|AB|=\dfrac{|A||B|}{|A\cap B|}$. *Proof.* The map $A\times B\to AB$, $(a,b)\mapsto ab$ is onto. If $ab=a'b'$ then $c=a^{-1}a'=b\,b'^{-1}\in A\cap B$ and $(a',b')=(ac,\,c^{-1}b)$; conversely every $c\in A\cap B$ gives such a pair. So each element of $AB$ has exactly $|A\cap B|$ preimages. ∎ (This is a statement about sets; it holds even if $AB$ is not a subgroup.)
+> - **Product formula:** $|AB|=\dfrac{|A||B|}{|A\cap B|}$. *Proof.* The map $A\times B\to AB$, $(a,b)\mapsto ab$ is onto.
+> - If $ab=a'b'$ then $c=a^{-1}a'=b\,b'^{-1}\in A\cap B$ and $(a',b')=(ac,\,c^{-1}b)$; conversely every $c\in A\cap B$ gives such a pair.
+> - So each element of $AB$ has exactly $|A\cap B|$ preimages. ∎ (This is a statement about sets; it holds even if $AB$ is not a subgroup.)
 
 ![[fig_gt01_lattice.png]]
 *Figure GT1.2. Subgroup lattices (a line goes up from a subgroup to one that contains it). $S_3$ has **6** subgroups: $1$, three of order 2 (the reflections), $A_3=\langle r\rangle$ of order 3, and $S_3$. $D_4$ has **10**: $1$, five of order 2, three of order 4 ($C_4$, and two Klein four-groups $V_4,V_4'$) and $D_4$. Both counts are brute-forced in `scripts/gt_numbers.py`.*
 
 > [!example] Reading the lattice
-> In $D_4$ the centre $Z=\langle r^2\rangle$ (rotation by $180^\circ$) is the only order-2 subgroup lying inside all three order-4 subgroups; each reflection lies in exactly one Klein group. In $S_3$ every order-2 subgroup has no larger proper subgroup above it: the lattice is a "diamond" and $A_3$ is the only non-reflection subgroup. The sizes $1,2,3,4,6,8$ all divide the group orders $6$, $8$, as Lagrange (next section) demands.
+> - In $D_4$ the centre $Z=\langle r^2\rangle$ (rotation by $180^\circ$) is the only order-2 subgroup lying inside all three order-4 subgroups; each reflection lies in exactly one Klein group.
+> - In $S_3$ every order-2 subgroup has no larger proper subgroup above it: the lattice is a "diamond" and $A_3$ is the only non-reflection subgroup.
+> - The sizes $1,2,3,4,6,8$ all divide the group orders $6$, $8$, as Lagrange (next section) demands.
 
 ## 4. Cosets and Lagrange's theorem
 *K–S 1.1.7–1.1.9*
 
 > [!key] Cosets, index, transversal
-> For $U\le G$ and $g\in G$ the **left coset** is $gU=\{gu:u\in U\}$ (and $Ug$ the right coset). The number of left cosets is the **index** $|G:U|$. A **transversal** of $U$ in $G$ is a set $S$ containing exactly one element from each coset (1.1.9).
+> - For $U\le G$ and $g\in G$ the **left coset** is $gU=\{gu:u\in U\}$ (and $Ug$ the right coset). The number of left cosets is the **index** $|G:U|$.
+> - A **transversal** of $U$ in $G$ is a set $S$ containing exactly one element from each coset (1.1.9).
 
 > [!theorem] Theorem (Lagrange, 1.1.7). If $U\le G$ with $G$ finite, then $|G|=|U|\cdot|G:U|$; in particular $|U|$ divides $|G|$.
 > **1.** *Proof.* (i) **The cosets partition $G$.** Define $x\sim y$ iff $x^{-1}y\in U$.
@@ -133,7 +153,10 @@ flowchart LR
 > 4. **Tower for products:** with $A,B\le G$, $|G|\ge|AB|=|A||B|/|A\cap B|$, so $|A\cap B|\ge|A||B|/|G|$: two subgroups of more than half the group always meet non-trivially.
 
 > [!pitfall] The converse of Lagrange is false
-> A divisor of $|G|$ need not be the order of a subgroup. $A_4$ (the 12 even permutations of four points) has **no subgroup of order 6**; this is checked by brute force over all subgroups generated by at most three elements in `scripts/gt_numbers.py` (`False`). A one-line reason: a subgroup of order 6 would have index 2 and therefore contain the square of every element; $A_4$ has 8 elements of order 3 and every one of them is the square of another ($g=(g^{2})^{2}$), so all 8 would be in the subgroup, which has only 6 elements. The converse *does* hold for prime powers dividing $|G|$ (Sylow, [[GT05 Actions Conjugation and Sylow Theorems]]) and for cyclic groups.
+> - A divisor of $|G|$ need not be the order of a subgroup.
+> - $A_4$ (the 12 even permutations of four points) has **no subgroup of order 6**; this is checked by brute force over all subgroups generated by at most three elements in `scripts/gt_numbers.py` (`False`).
+> - A one-line reason: a subgroup of order 6 would have index 2 and therefore contain the square of every element; $A_4$ has 8 elements of order 3 and every one of them is the square of another ($g=(g^{2})^{2}$), so all 8 would be in the subgroup, which has only 6 elements.
+> - The converse *does* hold for prime powers dividing $|G|$ (Sylow, [[GT05 Actions Conjugation and Sylow Theorems]]) and for cyclic groups.
 
 > [!example] Counting with Lagrange
 > In $S_4$ ($|G|=24$) the possible subgroup orders are among $1,2,3,4,6,8,12,24$; all occur ($S_3$ gives 6, $D_4$ gives 8, $A_4$ gives 12). In a group of order 10 an element of order 4 is impossible, and in a group of order 6 elements have order 1, 2, 3 or 6, so a group of order 6 with no element of order 6 has an element of order 2 and one of order 3 (Cauchy, [[GT05 Actions Conjugation and Sylow Theorems]]).
@@ -147,7 +170,9 @@ flowchart LR
 >
 > **2.** By the definition of $gH$, every member is $gh$ for some $h\in H$. Thus the map is also onto and gives equally many elements on both sides.
 >
-> **3.** If two left cosets intersect, write $g_1h_1=g_2h_2$, so $g_2^{-1}g_1=h_2h_1^{-1}\in H$. Multiplying by all of $H$ shows the cosets coincide. Finite $G$ therefore splits into whole equal-sized cosets.
+> **3.** If two left cosets intersect, write $g_1h_1=g_2h_2$, so $g_2^{-1}g_1=h_2h_1^{-1}\in H$.
+>
+> - Multiplying by all of $H$ shows the cosets coincide. Finite $G$ therefore splits into whole equal-sized cosets.
 
 ## 5. Summary and practice
 > [!summary] Cheat-sheet
@@ -215,7 +240,9 @@ flowchart LR
 | rectangle (not a square), vertices $1,2,3,4$ cyclically | identity; $(1\,3)(2\,4)$ (half turn); $(1\,2)(3\,4)$ and $(1\,4)(2\,3)$ (the two axis reflections) | 4 | yes: the **Klein four-group** (every element has order $\le2$) |
 | square, vertices $1,2,3,4$ cyclically | identity; $(1\,2\,3\,4)$, $(1\,3)(2\,4)$, $(1\,4\,3\,2)$; reflections $(1\,2)(3\,4)$, $(1\,4)(2\,3)$, $(2\,4)$, $(1\,3)$ | 8 = $|D_4|$ | **no** |
 
-*Why the triangle gives all of $S_3$ but the rectangle and square do not give $S_4$:* every permutation of three vertices preserves "adjacent" (all pairs are adjacent), so $\Delta$ has all $3!=6$; for four vertices a symmetry must preserve adjacency and (for the rectangle) the unequal side lengths, which cuts $24$ down to $4$ or $8$. *Non-commutativity of the triangle:* with $f=(1\,2\,3)$ and $g=(1\,2)$, $f\circ g=(1\,3)$ but $g\circ f=(2\,3)$. The computer search over all permutations of the vertices that preserve all pairwise distances reproduces exactly these three lists.
+- *Why the triangle gives all of $S_3$ but the rectangle and square do not give $S_4$:* every permutation of three vertices preserves "adjacent" (all pairs are adjacent), so $\Delta$ has all $3!=6$; for four vertices a symmetry must preserve adjacency and (for the rectangle) the unequal side lengths, which cuts $24$ down to $4$ or $8$.
+- *Non-commutativity of the triangle:* with $f=(1\,2\,3)$ and $g=(1\,2)$, $f\circ g=(1\,3)$ but $g\circ f=(2\,3)$.
+- The computer search over all permutations of the vertices that preserve all pairwise distances reproduces exactly these three lists.
 
 > [!verify] Note
 > The sheet says only that the symmetries of a triangle "form a group... this group is all of $S_3$"; the table entries for the rectangle and square are my answers to Q4(c), obtained by the distance-preserving search described above and by direct inspection, not copied from an answer key (the file contains none).
@@ -253,16 +280,36 @@ flowchart LR
 > | $-1$ | $-1$ | $-i$ | $1$ | $i$ |
 > | $-i$ | $-i$ | $1$ | $i$ | $-1$ |
 >
-> **Closure:** every entry lies in $\mu_4$. **Identity:** the row and column of $1$ repeat the labels. **Inverses:** each row contains a $1$: $1\cdot1$, $i\cdot(-i)$, $(-1)(-1)$, $(-i)\cdot i$, so $1^{-1}=1$, $i^{-1}=-i$, $(-1)^{-1}=-1$, $(-i)^{-1}=i$. **Associativity:** inherited from $\mathbb C$. **Abelian:** the table is symmetric about its diagonal. **Order** $4$. (Also $\mu_4=\langle i\rangle=\{i,i^2,i^3,i^4\}$ is cyclic.)
+> - **Closure:** every entry lies in $\mu_4$.
+> - **Identity:** the row and column of $1$ repeat the labels.
+> - **Inverses:** each row contains a $1$: $1\cdot1$, $i\cdot(-i)$, $(-1)(-1)$, $(-i)\cdot i$, so $1^{-1}=1$, $i^{-1}=-i$, $(-1)^{-1}=-1$, $(-i)^{-1}=i$.
+> - **Associativity:** inherited from $\mathbb C$.
+> - **Abelian:** the table is symmetric about its diagonal.
+> - **Order** $4$. (Also $\mu_4=\langle i\rangle=\{i,i^2,i^3,i^4\}$ is cyclic.)
 
 > [!example] Problem 1(b): $\mu_n=\{z\in\mathbb C:z^n=1\}$ is an abelian group of order $n$
-> Closure: $z^n=w^n=1\Rightarrow(zw)^n=z^nw^n=1$. Identity: $1^n=1$. Inverses: $z\ne0$ (as $z^n=1$) and $(z^{-1})^n=(z^n)^{-1}=1$. Associativity and commutativity: inherited from $\mathbb C$. Order: by the hint $z^n=1$ has exactly the $n$ solutions $z_k=\cos\frac{2\pi k}n+i\sin\frac{2\pi k}n$, $k=0,\dots,n-1$, so $|\mu_n|=n$. (Checked for $n=1,\dots,20$; $z_k=z_1^k$, so $\mu_n$ is cyclic, generated by $e^{2\pi i/n}$.)
+> - Closure:
+>
+>   $$
+>   z^n=w^n=1\Rightarrow(zw)^n=z^nw^n=1.
+>   $$
+> - Identity: $1^n=1$. Inverses: $z\ne0$ (as $z^n=1$) and $(z^{-1})^n=(z^n)^{-1}=1$. Associativity and commutativity: inherited from $\mathbb C$.
+> - Order: by the hint $z^n=1$ has exactly the $n$ solutions $z_k=\cos\frac{2\pi k}n+i\sin\frac{2\pi k}n$, $k=0,\dots,n-1$, so $|\mu_n|=n$. (Checked for $n=1,\dots,20$; $z_k=z_1^k$, so $\mu_n$ is cyclic, generated by $e^{2\pi i/n}$.)
 
 > [!example] Problem 2: $S^1=\{z\in\mathbb C:|z|=1\}$ under multiplication
-> Closure: $|zw|=|z||w|=1$. Identity: $|1|=1$. Inverse: from $z\bar z=|z|^2=1$ we get $z^{-1}=\bar z$, and $|\bar z|=|z|=1$ so $z^{-1}\in S^1$. Associativity, commutativity: inherited from $\mathbb C$. The group is **infinite** (it contains $\mu_n$ for every $n$), hence not isomorphic to any $\mu_n$; $t\mapsto e^{2\pi it}$ identifies it with $\mathbb R/\mathbb Z$.
+> - Closure:
+>
+>   $$
+>   |zw|=|z||w|=1.
+>   $$
+> - Identity: $|1|=1$. Inverse: from $z\bar z=|z|^2=1$ we get $z^{-1}=\bar z$, and $|\bar z|=|z|=1$ so $z^{-1}\in S^1$.
+> - Associativity, commutativity: inherited from $\mathbb C$.
+> - The group is **infinite** (it contains $\mu_n$ for every $n$), hence not isomorphic to any $\mu_n$; $t\mapsto e^{2\pi it}$ identifies it with $\mathbb R/\mathbb Z$.
 
 > [!example] Problem 3: $T=\Big\{\begin{pmatrix}1&a\\0&1\end{pmatrix}:a\in\mathbb R\Big\}$ under matrix multiplication
-> Write $T(a)$. Then $T(a)T(b)=\begin{pmatrix}1&a+b\\0&1\end{pmatrix}=T(a+b)\in T$ (closure); $T(0)=I$ is the identity; $T(a)T(-a)=T(0)=I$ (inverse $T(-a)$); associativity is that of matrix multiplication; $T(a)T(b)=T(a+b)=T(b)T(a)$ (abelian). The map $a\mapsto T(a)$ is an **isomorphism** $(\mathbb R,+)\to T$. (Contrast: the group of *all* invertible $2\times2$ matrices is non-abelian.)
+> - Write $T(a)$.
+> - Then $T(a)T(b)=\begin{pmatrix}1&a+b\\0&1\end{pmatrix}=T(a+b)\in T$ (closure); $T(0)=I$ is the identity; $T(a)T(-a)=T(0)=I$ (inverse $T(-a)$); associativity is that of matrix multiplication; $T(a)T(b)=T(a+b)=T(b)T(a)$ (abelian).
+> - The map $a\mapsto T(a)$ is an **isomorphism** $(\mathbb R,+)\to T$. (Contrast: the group of *all* invertible $2\times2$ matrices is non-abelian.)
 
 > [!example] Problem 4(a): the equilateral triangle $\Delta$ has exactly six symmetries
 > Label the vertices $1,2,3$ counterclockwise; side length $1$. A **symmetry** is an isometry $\varphi$ of the plane with $\varphi(\Delta)=\Delta$.
@@ -275,7 +322,17 @@ flowchart LR
 > ($s_i$ is the reflection fixing vertex $i$; $r$ is the rotation by $120^\circ$). Counting check: $3$ choices for $\varphi(1)$ times $2$ for $\varphi(2)$ $=6$; machine search over all $3!$ vertex permutations preserving distances finds all six.
 
 > [!example] Problem 4(b): the symmetries form a group, namely all of $S_3$; it is not abelian
-> **Group:** the composition of two symmetries is an isometry carrying $\Delta$ onto $\Delta$ (closure); $\mathrm{id}$ is a symmetry; the inverse of a symmetry is an isometry with $\varphi^{-1}(\Delta)=\Delta$; composition of functions is associative. **It is all of $S_3$:** $\varphi\mapsto\sigma_\varphi$ is injective (step 2) and surjective (step 3) and $\sigma_{\varphi\circ\psi}=\sigma_\varphi\circ\sigma_\psi$, so $\mathrm{Sym}(\Delta)\cong S_3$ (the sheet's "this group is all of $S_3$"). **Not abelian:** with $f=r=(1\,2\,3)$ and $g=s_3=(1\,2)$, $f\circ g$ sends $1\mapsto2\mapsto3$, $2\mapsto1\mapsto2$, $3\mapsto3\mapsto1$: $f\circ g=(1\,3)=s_2$, whereas $g\circ f$ sends $1\mapsto2\mapsto1$, $2\mapsto3\mapsto3$, $3\mapsto1\mapsto2$: $g\circ f=(2\,3)=s_1$. Geometrically "rotate then reflect" differs from "reflect then rotate". With $s=s_3$: $r^3=s^2=e$, $srs=r^{-1}$, and the elements are $e,r,r^2,s,sr,sr^2$.
+> - **Group:** the composition of two symmetries is an isometry carrying $\Delta$ onto $\Delta$ (closure); $\mathrm{id}$ is a symmetry; the inverse of a symmetry is an isometry with $\varphi^{-1}(\Delta)=\Delta$; composition of functions is associative.
+> - **It is all of $S_3$:** $\varphi\mapsto\sigma_\varphi$ is injective (step 2) and surjective (step 3) and $\sigma_{\varphi\circ\psi}=\sigma_\varphi\circ\sigma_\psi$, so $\mathrm{Sym}(\Delta)\cong S_3$ (the sheet's "this group is all of $S_3$").
+> - **Not abelian:** with $f=r=(1\,2\,3)$ and $g=s_3=(1\,2)$, $f\circ g$ sends $1\mapsto2\mapsto3$, $2\mapsto1\mapsto2$, $3\mapsto3\mapsto1$: $f\circ g=(1\,3)=s_2$, whereas $g\circ f$ sends $1\mapsto2\mapsto1$, $2\mapsto3\mapsto3$, $3\mapsto1\mapsto2$:
+>
+>   $$
+>   \begin{aligned}
+>   g\circ f&=(2\,3)\\
+>   &=s_1
+>   \end{aligned}.
+>   $$
+> - Geometrically "rotate then reflect" differs from "reflect then rotate". With $s=s_3$: $r^3=s^2=e$, $srs=r^{-1}$, and the elements are $e,r,r^2,s,sr,sr^2$.
 >
 > | $\circ$ (row after column) | $e$ | $r$ | $r^2$ | $s$ | $sr$ | $sr^2$ |
 > |---|---|---|---|---|---|---|
@@ -289,7 +346,11 @@ flowchart LR
 > (here $sr=(2\,3)$, $sr^2=(1\,3)$, and $r\circ s=sr^2\ne sr=s\circ r$).
 
 > [!example] Problem 4(c): the rectangle (not a square) and the square
-> **Rectangle** with vertices $1,2,3,4$ in cyclic order, sides $|12|=|34|=a$, $|23|=|41|=b$, $a\ne b$. As in 4(a) a symmetry permutes the vertices and preserves distances; adjacent vertices at distance $a$ must go to adjacent vertices at distance $a$ (the pairs $\{1,2\},\{3,4\}$), and likewise for $b$. So once $\varphi(1)$ is chosen ($4$ ways) the image of $2$ is forced (the neighbour of $\varphi(1)$ across a side of length $a$): **$4$ symmetries**: $e$, the half-turn $(1\,3)(2\,4)$, and the two reflections $(1\,2)(3\,4)$, $(1\,4)(2\,3)$ in the perpendicular bisectors of the sides. The quarter-turn $(1\,2\,3\,4)$ and the diagonal reflections are **not** symmetries (they send a side of length $a$ to one of length $b$). Every element satisfies $x^2=e$ and the product of two different non-identity elements is the third, so the group is the **Klein four-group** $V_4\cong\mathbb Z_2\times\mathbb Z_2$ and is **abelian** (not cyclic: no element of order $4$):
+> - **Rectangle** with vertices $1,2,3,4$ in cyclic order, sides $|12|=|34|=a$, $|23|=|41|=b$, $a\ne b$.
+> - As in 4(a) a symmetry permutes the vertices and preserves distances; adjacent vertices at distance $a$ must go to adjacent vertices at distance $a$ (the pairs $\{1,2\},\{3,4\}$), and likewise for $b$.
+> - So once $\varphi(1)$ is chosen ($4$ ways) the image of $2$ is forced (the neighbour of $\varphi(1)$ across a side of length $a$): **$4$ symmetries**: $e$, the half-turn $(1\,3)(2\,4)$, and the two reflections $(1\,2)(3\,4)$, $(1\,4)(2\,3)$ in the perpendicular bisectors of the sides.
+> - The quarter-turn $(1\,2\,3\,4)$ and the diagonal reflections are **not** symmetries (they send a side of length $a$ to one of length $b$).
+> - Every element satisfies $x^2=e$ and the product of two different non-identity elements is the third, so the group is the **Klein four-group** $V_4\cong\mathbb Z_2\times\mathbb Z_2$ and is **abelian** (not cyclic: no element of order $4$):
 >
 > | $\circ$ | $e$ | $(1\,2)(3\,4)$ | $(1\,3)(2\,4)$ | $(1\,4)(2\,3)$ |
 > |---|---|---|---|---|
@@ -298,4 +359,7 @@ flowchart LR
 > | $(1\,3)(2\,4)$ | $(1\,3)(2\,4)$ | $(1\,4)(2\,3)$ | $e$ | $(1\,2)(3\,4)$ |
 > | $(1\,4)(2\,3)$ | $(1\,4)(2\,3)$ | $(1\,3)(2\,4)$ | $(1\,2)(3\,4)$ | $e$ |
 >
-> **Square:** all sides are equal, so any vertex can go to any vertex ($4$ ways) and then the image of vertex $2$ is either of the two neighbours of $\varphi(1)$ ($2$ ways): **$8$ symmetries**: the rotations $e,\ r=(1\,2\,3\,4),\ r^2=(1\,3)(2\,4),\ r^3=(1\,4\,3\,2)$ and four reflections, two through opposite vertices, $(2\,4)$ and $(1\,3)$, and two through midpoints of opposite sides, $(1\,2)(3\,4)$ and $(1\,4)(2\,3)$. They form a group of order $8$, the **dihedral group $D_4$**, which is **not abelian**: with $f=r$, $g=(2\,4)$, $f\circ g=(1\,2)(3\,4)$ but $g\circ f=(1\,4)(2\,3)$ (also $r^4=s^2=e$, $srs=r^{-1}$ with $s=(2\,4)$). Counts: the triangle gives $6=2\cdot3$, the square $8=2\cdot4$, a regular $n$-gon $2n$ (checked for $n=3,\dots,6$); only $4$ of the $24$ permutations of four vertices are symmetries of the rectangle and $8$ of the square (those preserving distances). See [[Dihedral Group]], [[Klein Four-Group]], [[Symmetric Group]].
+> - **Square:** all sides are equal, so any vertex can go to any vertex ($4$ ways) and then the image of vertex $2$ is either of the two neighbours of $\varphi(1)$ ($2$ ways): **$8$ symmetries**: the rotations $e,\ r=(1\,2\,3\,4),\ r^2=(1\,3)(2\,4),\ r^3=(1\,4\,3\,2)$ and four reflections, two through opposite vertices, $(2\,4)$ and $(1\,3)$, and two through midpoints of opposite sides, $(1\,2)(3\,4)$ and $(1\,4)(2\,3)$.
+> - They form a group of order $8$, the **dihedral group $D_4$**, which is **not abelian**: with $f=r$, $g=(2\,4)$, $f\circ g=(1\,2)(3\,4)$ but $g\circ f=(1\,4)(2\,3)$ (also $r^4=s^2=e$, $srs=r^{-1}$ with $s=(2\,4)$).
+> - Counts: the triangle gives $6=2\cdot3$, the square $8=2\cdot4$, a regular $n$-gon $2n$ (checked for $n=3,\dots,6$); only $4$ of the $24$ permutations of four vertices are symmetries of the rectangle and $8$ of the square (those preserving distances).
+> - See [[Dihedral Group]], [[Klein Four-Group]], [[Symmetric Group]].

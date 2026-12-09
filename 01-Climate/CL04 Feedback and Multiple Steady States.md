@@ -53,7 +53,9 @@ Take logarithms and differentiate (slide 41, "Derive"): $\ln S+\ln(1-\alpha)-\ln
 $$\boxed{4\,\frac{\Delta T}{T}=\frac{\Delta S}{S}-\frac{\Delta\alpha}{1-\alpha}}\tag{CL4.1}$$
 
 > [!intuition] Why the factor $\tfrac14$? Temperature is a "gear-down"
-> Because emission goes as the *fourth power* of $T$, a small change in temperature changes the outgoing flux four times as fast, in fractional terms. Turn it round: to rebalance a 1 % change in absorbed sunlight the planet only has to change its temperature by **0.25 %** (≈ 0.64 K). The same planet is a stiff, well-damped thermostat. (Logarithmic differentiation of a power law $y\propto x^{p}$ always gives $\Delta y/y=p\,\Delta x/x$: see [[Linearisation and Sensitivity]].)
+> - Because emission goes as the *fourth power* of $T$, a small change in temperature changes the outgoing flux four times as fast, in fractional terms.
+> - Turn it round: to rebalance a 1 % change in absorbed sunlight the planet only has to change its temperature by **0.25 %** (≈ 0.64 K).
+> - The same planet is a stiff, well-damped thermostat. (Logarithmic differentiation of a power law $y\propto x^{p}$ always gives $\Delta y/y=p\,\Delta x/x$: see [[Linearisation and Sensitivity]].)
 
 Fractional changes in $S$ and in $(1-\alpha)$ are equivalent. Numbers from the slides [[climate_intro_L1_L6.pdf#page=41|(slides 41–42)]], $T=255$ K:
 
@@ -64,10 +66,13 @@ Fractional changes in $S$ and in $(1-\alpha)$ are equivalent. Numbers from the s
 | sunspot cycle $\Delta S\sim1$ W m⁻² | $T/4\cdot\Delta S/S$ | ≈ 0.05 K, negligible |
 | warming of +1.5 K | needs $\Delta S\approx32$ W m⁻², i.e. absorbed $\Delta S(1-\alpha)/4\approx6$ W m⁻² | — |
 
-The last row is the useful one: it compares with the **observed radiative forcing since 1750, ~3 W m⁻²** (Forster et al. 2023, slide 41; IPCC AR6 SPM, slide 42). The observed warming is ≈ 1.1–1.2 K, i.e. ≈ 0.4 K per W m⁻² (my arithmetic, and a transient rather than equilibrium value), **more than the 0.27 K per W m⁻² this model gives**. The model therefore *underestimates* the sensitivity — the missing piece is feedback.
+- The last row is the useful one: it compares with the **observed radiative forcing since 1750, ~3 W m⁻²** (Forster et al. 2023, slide 41; IPCC AR6 SPM, slide 42).
+- The observed warming is ≈ 1.1–1.2 K, i.e. ≈ 0.4 K per W m⁻² (my arithmetic, and a transient rather than equilibrium value), **more than the 0.27 K per W m⁻² this model gives**.
+- The model therefore *underestimates* the sensitivity — the missing piece is feedback.
 
 > [!example] Worked example: the cost of a cloudier planet
-> If a small increase in low cloud raised Earth's albedo from 0.30 to 0.31, (CL4.1) gives $\Delta T=-\tfrac{255}{4}\cdot\tfrac{0.01}{0.70}=-0.9$ K, equivalent to a sudden loss of $\Delta S(1-\alpha)/4=\tfrac{1361\times0.01}{4}=3.4$ W m⁻² of absorbed sunlight. That is roughly the size of the whole anthropogenic forcing since 1750 with the opposite sign. A one-percent change in albedo is climatically large.
+> - If a small increase in low cloud raised Earth's albedo from 0.30 to 0.31, (CL4.1) gives $\Delta T=-\tfrac{255}{4}\cdot\tfrac{0.01}{0.70}=-0.9$ K, equivalent to a sudden loss of $\Delta S(1-\alpha)/4=\tfrac{1361\times0.01}{4}=3.4$ W m⁻² of absorbed sunlight.
+> - That is roughly the size of the whole anthropogenic forcing since 1750 with the opposite sign. A one-percent change in albedo is climatically large.
 
 ## 2. Forcing, the Planck response, and feedback factors
 <span class="scope-taught">taught</span> *Argha L4, slides 43–44; Wallace & Hobbs Eqs. 10.5–10.10 (cited on slide 44)*
@@ -85,7 +90,9 @@ $$\frac{S(1-\alpha)}{4}+F=\sigma T^{4}.$$
 > **2.** i.e. about **3.76 W m⁻² per kelvin** ([[climate_intro_L1_L6.pdf#page=43|slide 43]]). Physically the planet "pays" $4\sigma T^3$ more emission per degree, and this restoring term is why the steady state is stable ([[Planck Sensitivity]]).
 
 > [!verify] 0.28 or 0.27?
-> Slide 43 writes $\Lambda_P=0.28$ K (W m⁻²)⁻¹ together with "1 K needs 3.8 W m⁻²". The two are inconsistent by 4 %: $1/(4\sigma(255)^3)=0.2659$ and $4\sigma(255)^3=3.76$. Wallace & Hobbs Exercise 10.3 (the source the slides cite) gets 0.266 K (W m⁻²)⁻¹ and 3.76 W m⁻² per K ([[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=462|p.445]]). **This vault uses 0.27.** For the real surface ($T_s=288$ K) the same formula gives only 0.18.
+> - Slide 43 writes $\Lambda_P=0.28$ K (W m⁻²)⁻¹ together with "1 K needs 3.8 W m⁻²". The two are inconsistent by 4 %: $1/(4\sigma(255)^3)=0.2659$ and $4\sigma(255)^3=3.76$.
+> - Wallace & Hobbs Exercise 10.3 (the source the slides cite) gets 0.266 K (W m⁻²)⁻¹ and 3.76 W m⁻² per K ([[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=462|p.445]]).
+> - **This vault uses 0.27.** For the real surface ($T_s=288$ K) the same formula gives only 0.18.
 
 **With feedbacks.** Let auxiliary variables $y_i$ (albedo, water vapour, clouds, …) depend on temperature, $y_i=y_i(T)$. The total sensitivity by the chain rule [[climate_intro_L1_L6.pdf#page=44|(slide 44)]]:
 
@@ -102,7 +109,9 @@ $$\boxed{\Lambda=\frac{\Lambda_P}{1-\sum_if_i}},\qquad f_i\equiv\frac{\partial T
 > [!intuition] Feedback is an echo, or a microphone near its loudspeaker
 > You warm the planet by $\Delta T_0=\Lambda_PF$. That warming changes the ice, humidity or clouds, which warms it again by a fraction $f$ of the original kick; that second warming triggers a third of size $f^2$, and so on:
 > $$\Delta T=\Delta T_0\,(1+f+f^2+f^3+\cdots)=\frac{\Delta T_0}{1-f}\qquad(|f|<1).$$
-> Each pass round the loop is an echo that is weaker if $f<1$. If $f\ge1$ each echo is as loud as or louder than the last: the series diverges. That is the **howl** of a microphone placed too near its loudspeaker: the loop gain exceeds 1 and the amplifier saturates, i.e. moves to a quite different state. A negative $f$ is the opposite: the echo comes back with a flipped sign and *cancels* part of the original (the thermostat).
+> - Each pass round the loop is an echo that is weaker if $f<1$. If $f\ge1$ each echo is as loud as or louder than the last: the series diverges.
+> - That is the **howl** of a microphone placed too near its loudspeaker: the loop gain exceeds 1 and the amplifier saturates, i.e. moves to a quite different state.
+> - A negative $f$ is the opposite: the echo comes back with a flipped sign and *cancels* part of the original (the thermostat).
 
 ![[fig_cl04_feedback_gain.png|760]]
 *Figure CL4.1. Left: gain $\Lambda/\Lambda_P=1/(1-f)$. See: it is nearly linear near $f=0$, doubles at $f=0.5$, diverges at $f\to1$. Right: the Planck sensitivity falls as $T^{-3}$, so cold planets are touchier than warm ones.*
@@ -117,7 +126,9 @@ Less than 3.8 W m⁻² then suffices for a 1 K rise, which is the slide's conclu
 *Figure CL4.2. The ice–albedo feedback ($f_\alpha>0$) and the Planck response (stabilising) that it fights. See: the four "+" links make a loop that reinforces itself. Editable version: [[Ice-Albedo Feedback Loop.excalidraw]].*
 
 > [!example] Worked example: total sensitivity with realistic feedback factors
-> Take $f_{\rm water\ vapour}=0.5$, $f_{\rm albedo}=0.1$, $f_{\rm cloud}=0.1$, $f_{\rm lapse\ rate}=-0.2$ (illustrative values of the right size; see [[Climate Feedback Factor]]). Then $f=0.5$, so $\Lambda=2\Lambda_P$. With $\Lambda_P=0.27$ (airless) $\Lambda=0.54$ K/(W m⁻²); a CO₂ doubling ($F=3.7$ W m⁻²) gives 2.0 K. Using the greenhouse-corrected Planck value $\Lambda_P=0.30$ (see the box on $\varepsilon=0.6$ below) gives $2\times0.30\times3.7=2.2$ K. Both are in the right range (the IPCC likely range is 2.5–4 K): the sum of feedbacks is what separates models.
+> - Take $f_{\rm water\ vapour}=0.5$, $f_{\rm albedo}=0.1$, $f_{\rm cloud}=0.1$, $f_{\rm lapse\ rate}=-0.2$ (illustrative values of the right size; see [[Climate Feedback Factor]]).
+> - Then $f=0.5$, so $\Lambda=2\Lambda_P$.
+> - With $\Lambda_P=0.27$ (airless) $\Lambda=0.54$ K/(W m⁻²); a CO₂ doubling ($F=3.7$ W m⁻²) gives 2.0 K. Using the greenhouse-corrected Planck value $\Lambda_P=0.30$ (see the box on $\varepsilon=0.6$ below) gives $2\times0.30\times3.7=2.2$ K. Both are in the right range (the IPCC likely range is 2.5–4 K): the sum of feedbacks is what separates models.
 
 > [!extra-book]+ 🟡 Extra (book): what Wallace & Hobbs §10.3 adds beyond the slides
 > The slides take Eqs. 10.5–10.10 (chain rule, $f_i$, gain $1/(1-f)$) from this section. The book continues with material that was **not** shown:
@@ -129,17 +140,23 @@ Less than 3.8 W m⁻² then suffices for a 1 K rise, which is the slide's conclu
 ## 3. Multiple steady states
 <span class="scope-taught">taught</span> *Argha L4, slides 45–47* · <span class="scope-extra-beyond">extra · beyond</span> *potential picture, hysteresis, slowing down: derived here*
 
-Suppose $\alpha$ itself depends on $T$ ([[climate_intro_L1_L6.pdf#page=45|slide 45]]). Motivation: when the planet is cold, snow and ice cover a lot of it and $\alpha$ is large (0.7); when it is warm, it is ice-free (ocean, land, cloud: 0.2); in between the ice line retreats gradually. A piece-wise linear model:
+- Suppose $\alpha$ itself depends on $T$ ([[climate_intro_L1_L6.pdf#page=45|slide 45]]).
+- Motivation: when the planet is cold, snow and ice cover a lot of it and $\alpha$ is large (0.7); when it is warm, it is ice-free (ocean, land, cloud: 0.2); in between the ice line retreats gradually.
+- A piece-wise linear model:
 
 $$\alpha(T)=\begin{cases}0.7&T<253\ \mathrm K\\[2pt]0.7-\dfrac{0.5\,(T-253)}{40}&253\le T\le293\ \mathrm K\\[4pt]0.2&T>293\ \mathrm K\end{cases}$$
 
 Steady states are the crossings of **absorbed solar** $S(1-\alpha(T))/4$ and **emitted** $\varepsilon\sigma T^4$.
 
 > [!intuition] Why a *ramp*, and why does it make two climates possible?
-> Cold planet: white ⇒ reflects ⇒ stays cold. Warm planet: dark ⇒ absorbs ⇒ stays warm. Both are self-confirming. In the middle the ice edge moves: every kelvin of warming removes a strip of ice, raising absorbed sunlight faster than emission rises: *positive* feedback stronger than the Planck damping. Positive feedback in the middle + damping at the ends = two stable states with an unstable divider, exactly a light switch with a spring: it rests firmly "on" or "off", and the halfway position is where you can only balance for an instant.
+> - Cold planet: white ⇒ reflects ⇒ stays cold. Warm planet: dark ⇒ absorbs ⇒ stays warm. Both are self-confirming.
+> - In the middle the ice edge moves: every kelvin of warming removes a strip of ice, raising absorbed sunlight faster than emission rises: *positive* feedback stronger than the Planck damping.
+> - Positive feedback in the middle + damping at the ends = two stable states with an unstable divider, exactly a light switch with a spring: it rests firmly "on" or "off", and the halfway position is where you can only balance for an instant.
 
 > [!pitfall] The slide's formula omits a factor 0.6
-> Slides 45–47 state the steady-state condition as $S(1-\alpha)/4=\sigma T^4$, but the Mathematica code printed on slide 45 plots `.6 σ T^4`, i.e. an **effective emissivity $\varepsilon=0.6$**, and the plot on slide 47 (circles at ≈235, 274 and 299 K) uses it. With $\varepsilon=1$ and the albedo above, $S(1-\alpha)/4\le272$ W m⁻² can never reach $\sigma T^4$ for $T>260$ K and **only the snowball state exists** (206 K). So a greenhouse effect is *required* for the ice-free state. This vault uses $\varepsilon=0.6$ (script `fig_cl04_steady_states.py` prints both cases).
+> - Slides 45–47 state the steady-state condition as $S(1-\alpha)/4=\sigma T^4$, but the Mathematica code printed on slide 45 plots `.6 σ T^4`, i.e. an **effective emissivity $\varepsilon=0.6$**, and the plot on slide 47 (circles at ≈235, 274 and 299 K) uses it.
+> - With $\varepsilon=1$ and the albedo above, $S(1-\alpha)/4\le272$ W m⁻² can never reach $\sigma T^4$ for $T>260$ K and **only the snowball state exists** (206 K).
+> - So a greenhouse effect is *required* for the ice-free state. This vault uses $\varepsilon=0.6$ (script `fig_cl04_steady_states.py` prints both cases).
 
 > [!extra-beyond]+ 🔵 Extra (beyond): what $\varepsilon=0.6$ means, and why it is the *right* number
 > $\varepsilon$ is the fraction of the surface's blackbody emission that actually reaches space (the rest is absorbed by the atmosphere and re-emitted from colder levels). Balance with $\varepsilon$: $\tfrac S4(1-\alpha)=\varepsilon\sigma T_s^4$, so $T_s=T_e\,\varepsilon^{-1/4}$. At today's albedo $T_e=254.6$ K and $\varepsilon=0.6$ give $T_s=289$ K, close to the real 288 K. So $\varepsilon=0.6$ is not arbitrary: it is the value that reproduces the observed greenhouse effect (a one-layer atmosphere absorbing 80 % of surface emission has $\varepsilon=1-0.8/2=0.6$, [[CL08 Greenhouse Models]]).
@@ -155,10 +172,14 @@ Steady states are the crossings of **absorbed solar** $S(1-\alpha(T))/4$ and **e
 | ice-free | 299 | 0.20 | −3.64 | **stable** |
 
 ### Stability of a steady state
-Write $T=T^*+\theta$ and linearise $C\,\dot T=N(T)$: $C\dot\theta=N'(T^*)\,\theta$, so $\theta\propto e^{N'(T^*)t/C}$. The steady state is **stable iff $N'(T^*)<0$**: warmer than $T^*$ ⇒ net loss ⇒ cools back. Graphically, a stable crossing is where emitted crosses absorbed *from below* (emission rises faster). This is the general test of [[Fixed Points and Linear Stability]].
+- Write $T=T^*+\theta$ and linearise $C\,\dot T=N(T)$: $C\dot\theta=N'(T^*)\,\theta$, so $\theta\propto e^{N'(T^*)t/C}$.
+- The steady state is **stable iff $N'(T^*)<0$**: warmer than $T^*$ ⇒ net loss ⇒ cools back. Graphically, a stable crossing is where emitted crosses absorbed *from below* (emission rises faster).
+- This is the general test of [[Fixed Points and Linear Stability]].
 
 > [!intuition] The ball in the valley
-> Write the dynamics as $C\dot T=N(T)=-\mathrm dU/\mathrm dT$. Then the temperature is a **ball rolling downhill on a landscape $U(T)$ with strong friction**. Stable steady states are **valley bottoms**; the unstable one is the **hilltop** between two valleys; $N'<0$ means the valley is curved up (a restoring slope), $N'>0$ means a hill (a nudge grows). Which valley you end up in depends on which side of the hill you start. As the Sun dims, the landscape tilts and the warm valley becomes shallower and then disappears (next figure).
+> - Write the dynamics as $C\dot T=N(T)=-\mathrm dU/\mathrm dT$. Then the temperature is a **ball rolling downhill on a landscape $U(T)$ with strong friction**.
+> - Stable steady states are **valley bottoms**; the unstable one is the **hilltop** between two valleys; $N'<0$ means the valley is curved up (a restoring slope), $N'>0$ means a hill (a nudge grows).
+> - Which valley you end up in depends on which side of the hill you start. As the Sun dims, the landscape tilts and the warm valley becomes shallower and then disappears (next figure).
 
 ![[fig_cl04_potential.png|760]]
 *Figure CL4.4. The potential $U(T)=-\int N\,\mathrm dT$ at three values of the solar constant (script `fig_cl04_potential.py`). See: with today's Sun there are two valleys separated by a hill; at 94 % the warm valley is a shallow dimple; at 90 % it has been filled in and the ball can only roll into the snowball valley.*
@@ -198,7 +219,9 @@ Implications (the slide's "Implication?"): (i) the same external conditions can 
 > (the warm state disappears just below 0.89). See [[Bistability and Tipping Points]] and [[Relaxation Time]].
 
 > [!extra-beyond]- 🔵 Extra (beyond): the real history of this idea
-> Budyko (1969) and Sellers (1969) built latitude-dependent energy-balance models with an ice line and found that a ~2 % decrease in the solar constant could drive the model to a completely ice-covered state; North (1975) analysed the stability of these models analytically (the "small ice cap instability"). The zero-dimensional toy of the slides cannot represent the ice line, but it captures the topology: a fold bifurcation pair. Beyond the slides, notice the asymmetry in Fig. CL4.5: leaving the snowball needs a much larger perturbation than entering it, which is why a CO₂ build-up (a greenhouse forcing, shifting $\varepsilon$), not the Sun, ends the glaciation in §4.
+> - Budyko (1969) and Sellers (1969) built latitude-dependent energy-balance models with an ice line and found that a ~2 % decrease in the solar constant could drive the model to a completely ice-covered state; North (1975) analysed the stability of these models analytically (the "small ice cap instability").
+> - The zero-dimensional toy of the slides cannot represent the ice line, but it captures the topology: a fold bifurcation pair.
+> - Beyond the slides, notice the asymmetry in Fig. CL4.5: leaving the snowball needs a much larger perturbation than entering it, which is why a CO₂ build-up (a greenhouse forcing, shifting $\varepsilon$), not the Sun, ends the glaciation in §4.
 
 > [!extra-book]- 🟡 Extra (book): Daisyworld, a biological albedo feedback
 > *The Earth System* (Kump, Kasting & Crane) Chapter 2 introduces **Daisyworld**, a planet with black and white daisies whose growth depends on temperature and whose albedo changes the temperature: a feedback loop between a population and a planet ([[vdoc.pub_the-earth-system.pdf#page=34|PDF p.34 ff.]]). It is the cleanest link between this chapter and the population models of [[Ecology and Evolution - Course Map]].
@@ -217,7 +240,9 @@ Implications (the slide's "Implication?"): (i) the same external conditions can 
 The slide links the review by Hoffman et al. (2017, *Science Advances* 3, e1600983), "Snowball Earth climate dynamics and Cryogenian geology–geobiology".
 
 > [!intuition] A planet-sized mirror and a slow trickle
-> Once the planet is a white mirror it throws 60–70 % of the sunlight back, so no amount of ordinary warming will thaw it. But volcanoes keep breathing CO₂ and nothing (no rock weathering under ice, no rain) removes it. The CO₂ builds up for millions of years, like water filling behind a dam, until the greenhouse effect is strong enough to melt the ice at the equator; then the albedo feedback runs in reverse, *fast*, and the planet snaps to the hot state (the cap carbonates are the aftermath of an extremely hot, CO₂-rich, acid-rain world).
+> - Once the planet is a white mirror it throws 60–70 % of the sunlight back, so no amount of ordinary warming will thaw it.
+> - But volcanoes keep breathing CO₂ and nothing (no rock weathering under ice, no rain) removes it.
+> - The CO₂ builds up for millions of years, like water filling behind a dam, until the greenhouse effect is strong enough to melt the ice at the equator; then the albedo feedback runs in reverse, *fast*, and the planet snaps to the hot state (the cap carbonates are the aftermath of an extremely hot, CO₂-rich, acid-rain world).
 
 > [!extra-beyond]- 🔵 Extra (beyond): order-of-magnitude of the escape greenhouse
 > Because $\alpha\approx0.6$–0.7 when frozen, absorbed sunlight is only $\sim100$ W m⁻², and the surface must warm to $\sim273$ K before ice melts; the CO₂ needed is of order **0.1 bar**, i.e. hundreds of times the present level (Pierrehumbert 2004; Hoffman & Schrag 2002) `[verify]` exact value. Accumulation at a volcanic outgassing rate of order $10^{12}$–$10^{13}$ mol yr⁻¹ takes millions of years (0.1 bar ≈ $1.2\times10^{19}$ mol; at $6\times10^{12}$ mol yr⁻¹ that is ~2 Myr), which fits the ~5–58 Myr durations of the Cryogenian glaciations quoted by Hoffman et al. 2017.

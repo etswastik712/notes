@@ -92,7 +92,12 @@ flowchart LR
 >
 > $$n_{A_1}=\tfrac16(1\cdot3\cdot1+2\cdot0\cdot1+3\cdot1\cdot1)=1,\quad n_{A_2}=\tfrac16(3+0-3)=0,\quad n_E=\tfrac16(1\cdot3\cdot2+0+0)=1.$$
 >
-> **2.** So $\Gamma(\mathrm H\,1s)=A_1+E$ (computed: `[1, 0, 1]`). The $A_1$ combination is $\tfrac1{\sqrt3}(\phi_1+\phi_2+\phi_3)$; $E$ is the two-fold degenerate pair $\tfrac1{\sqrt6}(2\phi_1-\phi_2-\phi_3)$, $\tfrac1{\sqrt2}(\phi_2-\phi_3)$. The N orbitals transform as $2s$: $A_1$; $2p_z$: $A_1$; $(2p_x,2p_y)$: $E$. Symmetry therefore allows N 2s/$2p_z$ to mix with the H $A_1$ SALC and $(2p_x,2p_y)$ with the H $E$ SALC, and nothing else: the MO diagram of CH03 follows. A lone pair on N is the leftover $A_1$.
+> **2.** So $\Gamma(\mathrm H\,1s)=A_1+E$ (computed: `[1, 0, 1]`).
+>
+> - The $A_1$ combination is $\tfrac1{\sqrt3}(\phi_1+\phi_2+\phi_3)$; $E$ is the two-fold degenerate pair $\tfrac1{\sqrt6}(2\phi_1-\phi_2-\phi_3)$, $\tfrac1{\sqrt2}(\phi_2-\phi_3)$.
+> - The N orbitals transform as $2s$: $A_1$; $2p_z$: $A_1$; $(2p_x,2p_y)$: $E$.
+> - Symmetry therefore allows N 2s/$2p_z$ to mix with the H $A_1$ SALC and $(2p_x,2p_y)$ with the H $E$ SALC, and nothing else: the MO diagram of CH03 follows.
+> - A lone pair on N is the leftover $A_1$.
 
 ## 4. Worked example 2: vibrations, IR and Raman
 > [!derivation] Derivation · Recipe
@@ -137,7 +142,9 @@ So the five d orbitals split into a two-fold ($e_g$: $d_{z^2},d_{x^2-y^2}$) and 
 > Lie groups, Lie algebras, the exponential map and $SO(3)\cong SU(2)/\{\pm1\}$ are written up in [[Differential Geometry - Course Map]]: [[DM08 Lie Groups]], [[DM09 Group Actions and Semidirect Products]] (actions, $SO(3)\curvearrowright S^2$, semidirect products), [[DM11 The Lie Algebra of a Lie Group]] ($\mathfrak{so}(3)\cong(\mathbb R^3,\times)$, $\mathfrak{su}(2)$), [[DM14 One-Parameter Subgroups and the Exponential Map]] ($e^{tA}$ and Rodrigues), [[DM15 Closed Subgroups and the Lie Correspondence]].
 
 > [!key] Same ideas, infinitely many symmetries
-> The rotation group $SO(3)$ is a **Lie group**: a group that is also a manifold, whose product and inverse are smooth. Its irreps are the $(2\ell+1)$-dimensional spaces spanned by the spherical harmonics $Y_\ell^m$; the character $\chi_\ell(\theta)$ above is the trace of rotation by $\theta$ on that space, and the **reduction of $\chi_\ell$ in a finite subgroup** (the table in §5) is exactly the "breaking of rotational symmetry to a lattice symmetry" that splits a free-atom level in a crystal. The **one-parameter subgroups** $t\mapsto\exp(tL_z)$ of the MT3184 lectures are the rotations about an axis; their generators are the angular-momentum operators of [[Quantum Mechanics - Course Map]], and "$[L_x,L_y]=i\hbar L_z$" is the Lie algebra of $SO(3)$.
+> - The rotation group $SO(3)$ is a **Lie group**: a group that is also a manifold, whose product and inverse are smooth.
+> - Its irreps are the $(2\ell+1)$-dimensional spaces spanned by the spherical harmonics $Y_\ell^m$; the character $\chi_\ell(\theta)$ above is the trace of rotation by $\theta$ on that space, and the **reduction of $\chi_\ell$ in a finite subgroup** (the table in §5) is exactly the "breaking of rotational symmetry to a lattice symmetry" that splits a free-atom level in a crystal.
+> - The **one-parameter subgroups** $t\mapsto\exp(tL_z)$ of the MT3184 lectures are the rotations about an axis; their generators are the angular-momentum operators of [[Quantum Mechanics - Course Map]], and "$[L_x,L_y]=i\hbar L_z$" is the Lie algebra of $SO(3)$.
 
 > [!example] What the finite and continuous pictures share
 > Selection rules: an integral $\int\psi_a\,\hat O\,\psi_b$ is non-zero only if $\Gamma_a\otimes\Gamma_O\otimes\Gamma_b$ contains the totally symmetric irrep (for $SO(3)$ this is $\Delta\ell=\pm1$ for a dipole). The product of irreps is a reducible rep, to be reduced with the same formula.

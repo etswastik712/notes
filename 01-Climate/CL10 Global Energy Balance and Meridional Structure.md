@@ -56,7 +56,11 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/suha
 In [[CL03 Radiation and Planetary Energy Balance]] the whole planet was one number: absorbed sunlight in, emitted infrared out, $T_e=255$ K. That is true **globally and over a year**, but it hides a geographical imbalance. Suhas puts it in one sentence ([[7th Oct.pdf#page=1|7 Oct, p1]]): *atmospheric columns cannot exist in a thermodynamic balance without communicating with their surroundings; such a communication occurs through circulation.* There are regions where the atmosphere has a surplus of energy and regions where it has a deficit ([[7th Oct.pdf#page=2|p2]]).
 
 > [!intuition] A city's budget
-> Think of each latitude belt as a neighbourhood. Some neighbourhoods earn more than they spend, others the reverse; the *city* is balanced because money moves between them (wages, taxes, welfare). A neighbourhood that could not trade would go bankrupt or pile up cash without limit. The atmosphere–ocean system is the same: the tropics earn a net radiative surplus, the poles run a deficit, and **winds and ocean currents are the transfer payments**. Without them the tropics would keep warming and the poles keep cooling until the *local* books balanced by temperature alone (§3.5 puts a number on that).
+> - Think of each latitude belt as a neighbourhood.
+> - Some neighbourhoods earn more than they spend, others the reverse; the *city* is balanced because money moves between them (wages, taxes, welfare).
+> - A neighbourhood that could not trade would go bankrupt or pile up cash without limit.
+> - The atmosphere–ocean system is the same: the tropics earn a net radiative surplus, the poles run a deficit, and **winds and ocean currents are the transfer payments**.
+> - Without them the tropics would keep warming and the poles keep cooling until the *local* books balanced by temperature alone (§3.5 puts a number on that).
 
 > [!derivation] Derivation · Why the atmosphere has to move
 > **1.** To keep the problem tractable Suhas drops all longitude dependence: *the Earth's surface is very inhomogeneous (mountain ranges, land–ocean contrasts, vegetation…); we neglect such variations and assume that energy distribution is largely in the latitudinal direction* ([[7th Oct.pdf#page=7|p7]]). Everything below is therefore **zonal mean**: an average around a latitude circle,
@@ -83,15 +87,19 @@ flowchart LR
 ## 2. Incoming sunlight and the geometry of insolation
 <span class="scope-taught">taught</span> *Suhas 7 Oct p3–9; handwritten notes p.1; M&P §5.1.1 (pp.62–63)*
 
-Incoming solar radiation at the top of the atmosphere varies geographically for **three reasons** ([[7th Oct.pdf#page=4|7 Oct, p3–4]]): the **sphericity** of the Earth, the **tilt** of its rotation axis, and the **shape of its orbit** around the Sun. We take them one at a time. The resulting field is called [[Insolation]].
+- Incoming solar radiation at the top of the atmosphere varies geographically for **three reasons** ([[7th Oct.pdf#page=4|7 Oct, p3–4]]): the **sphericity** of the Earth, the **tilt** of its rotation axis, and the **shape of its orbit** around the Sun.
+- We take them one at a time. The resulting field is called [[Insolation]].
 
 ### 2.1 Sphericity and the factor $\cos\varphi$
 <span class="scope-taught">taught</span> *7 Oct p5; handwritten notes p.1; M&P p.62*
 
-The Earth is so far from the Sun that it intercepts an essentially **parallel beam** ([[7th Oct.pdf#page=5|p5]]). A beam of cross-section $\mathrm dA_\perp$ that strikes a surface whose normal is tilted by the angle $\varphi$ from the beam covers the larger area $\mathrm dA=\mathrm dA_\perp/\cos\varphi$, so the flux per unit surface area is the "normal component" $S\cos\varphi$ ([[Suhas post midsem.pdf#page=1|notes p.1]]). At the **sub-solar point** the rays are perpendicular, there is no shadow, and the flux is $S$.
+- The Earth is so far from the Sun that it intercepts an essentially **parallel beam** ([[7th Oct.pdf#page=5|p5]]).
+- A beam of cross-section $\mathrm dA_\perp$ that strikes a surface whose normal is tilted by the angle $\varphi$ from the beam covers the larger area $\mathrm dA=\mathrm dA_\perp/\cos\varphi$, so the flux per unit surface area is the "normal component" $S\cos\varphi$ ([[Suhas post midsem.pdf#page=1|notes p.1]]).
+- At the **sub-solar point** the rays are perpendicular, there is no shadow, and the flux is $S$.
 
 > [!intuition] The tilted torch
-> Shine a torch straight at a wall: a bright small circle. Tilt the wall: the *same* light smears over a long ellipse and each square centimetre gets less. The poles are the part of the planet that the Sun-beam meets at a grazing angle. That alone makes the equator warmer and, as the chapter shows, ultimately drives winds and ocean currents.
+> - Shine a torch straight at a wall: a bright small circle. Tilt the wall: the *same* light smears over a long ellipse and each square centimetre gets less.
+> - The poles are the part of the planet that the Sun-beam meets at a grazing angle. That alone makes the equator warmer and, as the chapter shows, ultimately drives winds and ocean currents.
 
 > [!derivation] Derivation · The daily mean for an untilted Earth: $S_0/\pi$
 > **1.** Take the Sun over the equator (equinox geometry, no tilt) and follow the equator through one rotation.
@@ -114,7 +122,8 @@ The Earth is so far from the Sun that it intercepts an essentially **parallel be
 > The same $S_0/4=340$ W m⁻² that [[CL03 Radiation and Planetary Energy Balance]] obtained from the disc-to-sphere area ratio. Two routes, one answer.
 
 > [!verify] 1361 or 1367, 433 or 435?
-> M&P and Hartmann (and the AI notes on them) use $S_0=1367$ W m⁻², giving $S_0/\pi=435$ W m⁻². Lecture material and this vault use 1361 W m⁻² ([[Solar Constant]]), giving 433. Both are fine; do not mix them in one calculation.
+> - M&P and Hartmann (and the AI notes on them) use $S_0=1367$ W m⁻², giving $S_0/\pi=435$ W m⁻². Lecture material and this vault use 1361 W m⁻² ([[Solar Constant]]), giving 433.
+> - Both are fine; do not mix them in one calculation.
 
 ### 2.2 Tilt, the polar-day maximum and the annual mean
 <span class="scope-taught">taught</span> *7 Oct p6, p8–9; notes p.1; M&P p.62* · <span class="scope-extra-book">extra · book</span> *dip at the edge of polar day (Fig. 5.2 caption)*
@@ -141,18 +150,25 @@ $$\overline Q(\varphi)\simeq\frac{S}{4}\Big[1-0.477\,P_2(\sin\varphi)\Big],\qqua
 the dotted green line in Fig. CL10.1. (Careful: the maximum of the annual mean is **416**, *not* $S/\pi=433$: $S/\pi$ is the *no-tilt* maximum.)
 
 > [!verify] The slide's annual curve at the poles
-> The annual-mean curve printed on slide 8 reads about 150 W m⁻² at 90° S and about 125 W m⁻² at 90° N, i.e. lower than and asymmetric about the equator. My exact calculation gives **172 W m⁻² at both poles**; the annual mean is hemispherically symmetric because Kepler's second law makes it independent of the date of perihelion (§2.4). I take the slide value as a read-off or plotting artefact; the asymmetric solstice maxima (559 vs 524) *are* real.
+> - The annual-mean curve printed on slide 8 reads about 150 W m⁻² at 90° S and about 125 W m⁻² at 90° N, i.e. lower than and asymmetric about the equator.
+> - My exact calculation gives **172 W m⁻² at both poles**; the annual mean is hemispherically symmetric because Kepler's second law makes it independent of the date of perihelion (§2.4).
+> - I take the slide value as a read-off or plotting artefact; the asymmetric solstice maxima (559 vs 524) *are* real.
 
 > [!extra-book]+ 🟡 Extra (book): the dip at the edge of polar day
-> M&P's Fig. 5.2 caption explains the small dip in the solstice curves near ±66°: "the slight dip … corresponds to the edge of the polar day" ([[climate-suhas merged.pdf#page=4|p.62]]). It is visible in the left panel above: poleward of 66.6° the Sun never sets, but the extra hours are low-Sun hours, so the daily mean rises only slowly. The figure was shown in class; the explanation was not.
+> - M&P's Fig. 5.2 caption explains the small dip in the solstice curves near ±66°: "the slight dip … corresponds to the edge of the polar day" ([[climate-suhas merged.pdf#page=4|p.62]]).
+> - It is visible in the left panel above: poleward of 66.6° the Sun never sets, but the extra hours are low-Sun hours, so the daily mean rises only slowly.
+> - The figure was shown in class; the explanation was not.
 
 ### 2.3 The orbit
 <span class="scope-taught">taught</span> *7 Oct p6; notes p.1; M&P p.62–63* · <span class="scope-extra-beyond">extra · beyond</span> *numbers for Milankovitch variations*
 
-The orbit is not a circle ([[7th Oct.pdf#page=6|p6]], M&P Fig. 5.4): the Earth is **closest** to the Sun (*perihelion*) about **3 January**, shortly after the northern winter solstice, and **farthest** (*aphelion*) about **4 July**. The Earth–Sun distance varies by **less than ±2 %**. Because flux goes as $r^{-2}$ the corresponding flux variation is about ±3.4 % ($1407$ W m⁻² at perihelion, $1317$ at aphelion): *not negligible*, but its contribution to the annual cycle of the local flux at any latitude is **much smaller than that of the tilt** (notes p.1).
+- The orbit is not a circle ([[7th Oct.pdf#page=6|p6]], M&P Fig. 5.4): the Earth is **closest** to the Sun (*perihelion*) about **3 January**, shortly after the northern winter solstice, and **farthest** (*aphelion*) about **4 July**.
+- The Earth–Sun distance varies by **less than ±2 %**.
+- Because flux goes as $r^{-2}$ the corresponding flux variation is about ±3.4 % ($1407$ W m⁻² at perihelion, $1317$ at aphelion): *not negligible*, but its contribution to the annual cycle of the local flux at any latitude is **much smaller than that of the tilt** (notes p.1).
 
 > [!intuition] Why northern summer is *not* when we are closest
-> If distance made the seasons, the whole planet would be warm in January and cool in July. Instead January is winter in the north and summer in the south. Seasons follow **which pole leans towards the Sun**, a statement about direction, not distance. The orbit's only effect is to make southern summers ~7 % more intense at the pole (559 vs 524 W m⁻²) and shorter.
+> - If distance made the seasons, the whole planet would be warm in January and cool in July. Instead January is winter in the north and summer in the south.
+> - Seasons follow **which pole leans towards the Sun**, a statement about direction, not distance. The orbit's only effect is to make southern summers ~7 % more intense at the pole (559 vs 524 W m⁻²) and shorter.
 
 Tilt and orbit are **not constant**: they change slowly, on $10^4$–$10^5$ yr scales (**Milankovitch cycles**), and are thought to pace glacial–interglacial cycles (M&P p.63; notes p.1; M&P §12.3.5 is out of the excerpt).
 
@@ -191,7 +207,13 @@ Tilt and orbit are **not constant**: they change slowly, on $10^4$–$10^5$ yr s
 > the number quoted in (CL10.2) (North 1975). With the P₂ truncation the equator-to-pole ratio is $(1+0.477/2)/(1-0.477)=2.37$ (exact 2.41).
 
 > [!example] Worked example 2: 65° N on 21 June
-> $\delta=23.44^\circ$, so $\cos h_0=-\tan65^\circ\tan23.44^\circ=-2.1445\times0.4336=-0.9298$, giving $h_0=158.4^\circ$ (day length $2h_0/(15^\circ\,\mathrm h^{-1})=21.1$ h). The bracket in (CL10.3) is $2.7646\times0.9063\times0.3978+0.4226\times0.9175\times0.3681=1.1394$. With $\rho^2=0.968$ (near aphelion): $\overline Q=\frac{1361}{\pi}\times0.968\times1.1394=\mathbf{478}$ W m⁻², matching the exact calculation used for Fig. CL10.2.
+> - $\delta=23.44^\circ$, so $\cos h_0=-\tan65^\circ\tan23.44^\circ=-2.1445\times0.4336=-0.9298$, giving $h_0=158.4^\circ$ (day length $2h_0/(15^\circ\,\mathrm h^{-1})=21.1$ h).
+> - The bracket in (CL10.3) is
+>
+>   $$
+>   2.7646\times0.9063\times0.3978+0.4226\times0.9175\times0.3681=1.1394.
+>   $$
+> - With $\rho^2=0.968$ (near aphelion): $\overline Q=\frac{1361}{\pi}\times0.968\times1.1394=\mathbf{478}$ W m⁻², matching the exact calculation used for Fig. CL10.2.
 
 ## 3. Outgoing and absorbed radiation: the TOA budget
 <span class="scope-taught">taught</span> *7 Oct p10; notes pp.1–2 (Hartmann §2.8, M&P §5.1.2); Hartmann pp.40–44*
@@ -204,7 +226,8 @@ $$R_{TOA}=Q_{abs}-\mathrm{OLR},\qquad Q_{abs}=S_{TOA}(1-\alpha)\tag{CL10.4}$$
 where $S_{TOA}$ is the insolation of §2 and $\alpha$ the albedo ([[Top-of-Atmosphere Radiation Budget]]). Globally: 340 W m⁻² in, ≈ 100 reflected (planetary albedo ≈ 0.29; ≈ 0.30 elsewhere), ≈ 240 absorbed, ≈ 240 = $\sigma T_e^4$ emitted: $\langle R_{TOA}\rangle\approx0$.
 
 > [!intuition] A bank statement
-> $S_{TOA}$ is gross income; the albedo takes a tax ($\alpha S$); $Q_{abs}$ is take-home pay; OLR is what you spend; $R_{TOA}$ is the monthly balance. Averaged over the world the balance is zero. Within each latitude it is not.
+> - $S_{TOA}$ is gross income; the albedo takes a tax ($\alpha S$); $Q_{abs}$ is take-home pay; OLR is what you spend; $R_{TOA}$ is the monthly balance.
+> - Averaged over the world the balance is zero. Within each latitude it is not.
 
 ### 3.2 Albedo: where and why
 <span class="scope-taught">taught</span> *notes p.1; Hartmann p.40* · <span class="scope-extra-book">extra · book</span> *global albedo maps (Fig. 2.9)*
@@ -212,10 +235,14 @@ where $S_{TOA}$ is the insolation of §2 and $\alpha$ the albedo ([[Top-of-Atmos
 Albedo is **highest in the polar regions** (plentiful cloud and snow cover, and a large average solar zenith angle), has **secondary maxima** in the tropics and subtropics under thick cloud and over bright surfaces such as the Sahara, and is **smallest over tropical oceans** with few clouds, where the sea surface is intrinsically dark (8–10 %).
 
 > [!intuition] Low Sun, more glare
-> Sunlight at a grazing angle bounces off water far better than overhead light (the sun-glint on the sea at sunset), and a low Sun also takes a longer path through cloud and haze. So even the same surface is brighter at high latitude. Add snow, ice and more cloud and the polar albedo climbs to ~0.65 (my calibrated profile: 0.23 at the equator, 0.46 at 60°, 0.65 at the pole).
+> - Sunlight at a grazing angle bounces off water far better than overhead light (the sun-glint on the sea at sunset), and a low Sun also takes a longer path through cloud and haze.
+> - So even the same surface is brighter at high latitude.
+> - Add snow, ice and more cloud and the polar albedo climbs to ~0.65 (my calibrated profile: 0.23 at the equator, 0.46 at 60°, 0.65 at the pole).
 
 > [!pitfall] The planetary albedo is *insolation-weighted*, not area-weighted
-> The global albedo is $\alpha_p=\langle Q\alpha\rangle/\langle Q\rangle$: reflected power over incident power. Bright polar surfaces receive little sun, so they count less than their area. For the profile used below the area mean of $\alpha(\varphi)$ is **0.313** but the insolation-weighted value is **0.290**. This is a (mild) case of averaging a product, cf. [[Jensen Inequality]].
+> - The global albedo is $\alpha_p=\langle Q\alpha\rangle/\langle Q\rangle$: reflected power over incident power. Bright polar surfaces receive little sun, so they count less than their area.
+> - For the profile used below the area mean of $\alpha(\varphi)$ is **0.313** but the insolation-weighted value is **0.290**.
+> - This is a (mild) case of averaging a product, cf. [[Jensen Inequality]].
 
 ### 3.3 OLR: the temperature of the emitter
 <span class="scope-taught">taught</span> *notes p.2; Hartmann p.40* · <span class="scope-extra-book">extra · book</span> *OLR dip from cloud tops (M&P Fig. 5.5 caption); OLR maps (Fig. 2.10)*
@@ -223,7 +250,8 @@ Albedo is **highest in the polar regions** (plentiful cloud and snow cover, and 
 [[Outgoing Longwave Radiation]] is **greatest over warm deserts and over tropical oceans where clouds are infrequent**, and **lowest at the poles and in regions of persistent high cloud in the tropics.** The reason is [[Stefan-Boltzmann Law]]: what escapes to space is emitted by the *top of the radiating layer*, and $\mathrm{OLR}\propto T_{emit}^4$. Cold poles and cold cloud tops therefore give low OLR; a warm surface under a dry, cloud-free atmosphere gives high OLR.
 
 > [!intuition] Cloud tops as cold radiators
-> A cloud as seen from space replaces the warm ground by its own cold top. A tall tropical thunderhead tops out near 220 K (vs ~300 K at the ground): $\sigma(220)^4=133$ W m⁻² against $\sigma(300)^4=459$ W m⁻². Deep clouds therefore *reduce* OLR, while the reflected sunlight they add *increases* albedo; both lower the net radiation (cf. [[CL07 Optical Properties of the Atmosphere]]).
+> - A cloud as seen from space replaces the warm ground by its own cold top. A tall tropical thunderhead tops out near 220 K (vs ~300 K at the ground): $\sigma(220)^4=133$ W m⁻² against $\sigma(300)^4=459$ W m⁻².
+> - Deep clouds therefore *reduce* OLR, while the reflected sunlight they add *increases* albedo; both lower the net radiation (cf. [[CL07 Optical Properties of the Atmosphere]]).
 
 > [!extra-book]+ 🟡 Extra (book): the equatorial OLR dip
 > The caption of M&P Fig. 5.5 attributes the slight dip in zonal-mean OLR at the equator to "radiation from the (cold) tops of deep convecting clouds" (cf. Fig. 4.26; [[climate-suhas merged.pdf#page=5|p.63]]). The figure appears on slide 10; the explanation does not.
@@ -233,7 +261,9 @@ Albedo is **highest in the polar regions** (plentiful cloud and snow cover, and 
 
 The net radiation is **negative near the poles and positive in the tropics**. The highest positive values, about **140 W m⁻²**, are over the **subtropical oceans of the summer hemisphere** (large insolation + low albedo = large $Q_{abs}$); the greatest losses are in the **polar darkness of the winter hemisphere**, where OLR is uncompensated by sunshine.
 
-**The desert puzzle.** Dry deserts such as the Sahara are subtropical, yet *lose* energy in the annual mean: a high surface albedo plus a large OLR (a warm surface under a dry, cloudless atmosphere). Land cannot move heat laterally, so the radiative loss is balanced by **horizontal heat transport by the atmosphere into the region**: high-altitude, high-energy air sinks over the desert and warms adiabatically as it is compressed. That air has low relative humidity, which **reinforces the dryness**. (This is the descending branch of the Hadley circulation, [[CL11 Mean Meridional Circulation and Angular Momentum]].)
+- **The desert puzzle.** Dry deserts such as the Sahara are subtropical, yet *lose* energy in the annual mean: a high surface albedo plus a large OLR (a warm surface under a dry, cloudless atmosphere).
+- Land cannot move heat laterally, so the radiative loss is balanced by **horizontal heat transport by the atmosphere into the region**: high-altitude, high-energy air sinks over the desert and warms adiabatically as it is compressed.
+- That air has low relative humidity, which **reinforces the dryness**. (This is the descending branch of the Hadley circulation, [[CL11 Mean Meridional Circulation and Angular Momentum]].)
 
 > [!pitfall] Net radiation is not temperature
 > A negative $R_{TOA}$ means the *column* exports more infrared than it absorbs, not that it is freezing. The Sahara has a net TOA deficit and is among the hottest places on Earth; it survives because dynamics supplies the energy.
@@ -254,7 +284,8 @@ Averaging around latitude circles ([[7th Oct.pdf#page=10|slide 10]], M&P Fig. 5.
 *Figure CL10.3. Annual-mean zonal-mean TOA budget. **This is an idealised profile, not satellite data**: I calibrated simple analytic curves (script `fig_cl10_toa_budget.py`, `cl10lib.py`) to the numbers quoted in the sources: planetary albedo 0.29; absorbed solar ≈ 320 (tropics) and ≈ 60 W m⁻² (poles), ratio 5.2; OLR dip at the equator; net radiation +75 W m⁻² at the equator and −116 at the poles, changing sign at 37°; peak poleward flux 5.6 PW. It reproduces the shape of slide 10, M&P Fig. 5.5 and Hartmann Fig. 2.12.*
 
 > [!verify] Where does the net radiation change sign?
-> Slide 10 shows the zero crossing near ±33°, Hartmann's text says "about 40°" (and M&P's notes "≈ 40°"). Reading a curve by eye cannot settle this, and the exact value depends on the data set. My profile uses 37°. For the exam, quote "roughly 35–40°".
+> - Slide 10 shows the zero crossing near ±33°, Hartmann's text says "about 40°" (and M&P's notes "≈ 40°"). Reading a curve by eye cannot settle this, and the exact value depends on the data set.
+> - My profile uses 37°. For the exam, quote "roughly 35–40°".
 
 > [!example] Worked example 3: what would the temperature gradient be *without* transport?
 > M&P: "the actual pole-to-equator temperature difference is smaller than it would be if the atmosphere was in thermodynamic balance at each latitude, column by column". Quantify it with the idealised profile. If each latitude balanced alone, its emission temperature would be set by $\sigma T^4=Q_{abs}$:
@@ -277,7 +308,9 @@ and the observed $R_{TOA}$ lets us *infer* the transport.
 *Figure CL10.4. One latitude belt: net radiation $R_{TOA}$ enters from above, flux $F$ enters on the equator side and leaves on the pole side. Editable: [[Column Energy Budget.excalidraw]].*
 
 > [!intuition] Bathtub and drain
-> The tub (the column) has a tap (the net radiation $R_{TOA}$, which can be negative: a leak) and a drain-and-inflow pair (the lateral flux). The water level (the energy content $E$) stays constant in the long run only if tap = net outflow. A tropical tub has a running tap, so water must leave sideways towards the polar tubs, whose taps are shut and which would otherwise empty. *Divergence* is just "more leaves the box than enters".
+> - The tub (the column) has a tap (the net radiation $R_{TOA}$, which can be negative: a leak) and a drain-and-inflow pair (the lateral flux).
+> - The water level (the energy content $E$) stays constant in the long run only if tap = net outflow. A tropical tub has a running tap, so water must leave sideways towards the polar tubs, whose taps are shut and which would otherwise empty.
+> - *Divergence* is just "more leaves the box than enters".
 
 > [!pitfall] Seasonal storage is not small
 > "$\partial E/\partial t\approx0$" is an **annual-mean** statement. Over a season the ocean stores and releases large amounts of heat (that is why summer is warmest after the solstice); the identity (CL10.6) fails for individual months and for the diurnal cycle.
@@ -314,7 +347,10 @@ Slides 15–16 pose a puzzle: *if you look closely at the latitudinal distributi
 *Figure CL10.5. (a) $R_{TOA}$ plotted against latitude: the polar deficit area is 3.0 times the tropical surplus area. (b) Weighted by $\cos\varphi$ the two areas are equal (44.1 vs 44.1 W m⁻² rad): zero global mean. (c) The running total $F(\varphi)$ (CL10.7): zero at both poles, maximum 5.6 PW at 37° (idealised profile; the atmosphere/ocean split is a schematic curve through the quoted values, not data; script `fig_cl10_flux_integral.py`).*
 
 > [!intuition] Mercator maps and running totals
-> A Mercator map makes Greenland look as large as Africa, because it stretches high latitudes: area on the page is not area on the globe. Plotting $R_{TOA}$ against latitude does the same to the polar caps. Multiplying by $\cos\varphi$ is switching to an equal-area map (Hartmann's Hammer projection does it for you). And $F(\varphi)$ is a **running balance**: start at the south pole with an empty account, add each belt's surplus as you walk north (the account grows to a maximum where the surplus ends), then subtract each deficit (the account falls back to zero at the north pole). The peak of the account is the largest sum of money anyone has to carry across a single border: the **peak flux**.
+> - A Mercator map makes Greenland look as large as Africa, because it stretches high latitudes: area on the page is not area on the globe.
+> - Plotting $R_{TOA}$ against latitude does the same to the polar caps. Multiplying by $\cos\varphi$ is switching to an equal-area map (Hartmann's Hammer projection does it for you).
+> - And $F(\varphi)$ is a **running balance**: start at the south pole with an empty account, add each belt's surplus as you walk north (the account grows to a maximum where the surplus ends), then subtract each deficit (the account falls back to zero at the north pole).
+> - The peak of the account is the largest sum of money anyone has to carry across a single border: the **peak flux**.
 
 > [!example] Worked example 4: the flux by hand (M&P Problem 5.1)
 > Suppose $R_{TOA}\approx+50$ W m⁻² on $0$–$20^\circ$ and $\approx+20$ W m⁻² on $20^\circ$–$37^\circ$. By hemispheric symmetry $F(0)=0$. Using (CL10.7) with $\int\cos\varphi\,\mathrm d\varphi=\sin\varphi$:
@@ -335,10 +371,15 @@ Using satellite measurements of $R_{TOA}$ the northward flux peaks in mid-latitu
 So the **ocean is prominent in the tropics**, the **atmosphere dominates beyond ≈ 30°**. "If the fluid envelope of the Earth did not transport heat poleward the tropics would be warmer and the polar regions much colder; transport … makes the climate of Earth much more equable" (Hartmann).
 
 > [!intuition] How big is 5.8 PW?
-> The Earth absorbs $\pi a^2S(1-\alpha)\approx123$ PW of sunlight, so only ≈ **5 %** is redistributed. Human primary energy use is ≈ 19 TW (`[verify]` current figure), so the natural poleward heat flow is ≈ **300 times** all human energy use. Climate is a *global heat engine* of enormous throughput, and a 1 % change in it dwarfs anything we generate directly.
+> - The Earth absorbs $\pi a^2S(1-\alpha)\approx123$ PW of sunlight, so only ≈ **5 %** is redistributed. Human primary energy use is ≈ 19 TW (`[verify]` current figure), so the natural poleward heat flow is ≈ **300 times** all human energy use.
+> - Climate is a *global heat engine* of enormous throughput, and a 1 % change in it dwarfs anything we generate directly.
 
 > [!extra-beyond]- 🔵 Extra (beyond): what is actually being carried?
-> The atmospheric flux is the transport of **moist static energy** per unit mass, $h=c_pT+gz+Lq$ (sensible heat + potential energy + latent heat). Near the equator the Hadley cell exports it: rising air is hot and moist (large $h$) and its upper poleward branch carries more $h$ than the equatorward return flow. Beyond ≈ 30° transient eddies (highs and lows) dominate, converting the pole-to-equator temperature difference into poleward heat flux ([[CL11 Mean Meridional Circulation and Angular Momentum]], [[CL14 Observed Winds - Jets, Trades and the ITCZ]]). In one-dimensional energy-balance models this is parametrised as a diffusion of temperature, $F\propto-\cos\varphi\,\mathrm dT/\mathrm d\varphi$ (Budyko 1969, Sellers 1969, North 1975; cf. [[CL04 Feedback and Multiple Steady States]]). Ocean transport is by the wind-driven gyres and the overturning (thermohaline) circulation.
+> - The atmospheric flux is the transport of **moist static energy** per unit mass, $h=c_pT+gz+Lq$ (sensible heat + potential energy + latent heat).
+> - Near the equator the Hadley cell exports it: rising air is hot and moist (large $h$) and its upper poleward branch carries more $h$ than the equatorward return flow.
+> - Beyond ≈ 30° transient eddies (highs and lows) dominate, converting the pole-to-equator temperature difference into poleward heat flux ([[CL11 Mean Meridional Circulation and Angular Momentum]], [[CL14 Observed Winds - Jets, Trades and the ITCZ]]).
+> - In one-dimensional energy-balance models this is parametrised as a diffusion of temperature, $F\propto-\cos\varphi\,\mathrm dT/\mathrm d\varphi$ (Budyko 1969, Sellers 1969, North 1975; cf. [[CL04 Feedback and Multiple Steady States]]).
+> - Ocean transport is by the wind-driven gyres and the overturning (thermohaline) circulation.
 
 > [!verify] Present-day Earth energy imbalance
 > "Any global-mean net imbalance will heat or cool the Earth" (Hartmann). The observed present-day global-mean imbalance is of order +0.5–1 W m⁻² (satellites and ocean heat content); I quote it from memory and have not verified the figure against a source here. For scale: it is < 1 % of the 100 W m⁻² reflected and tiny compared with the ±100 W m⁻² of the latitudinal pattern.
@@ -366,10 +407,14 @@ Constant-$\theta$ surfaces are called **isentropic**: $\mathrm d\theta=0\Rightar
 - $\theta$, **unlike $T$, always increases with height**, reflecting the **stability** of the atmosphere to dry processes (§4.3.2 of M&P, [[CL09 Radiative-Convective Equilibrium]]).
 
 > [!intuition] A fair comparison and a stable stack
-> Air at 5 km is colder than air at the ground simply because pressure is lower and the air expanded. $\theta$ removes that trivial effect: "how warm would this parcel be if I carried it down to sea level without letting heat in or out?" With the effect of altitude removed we can compare parcels honestly. $\theta$ increasing upward means the lower air is *denser* than anything that could be pushed there from above, and a parcel nudged upward arrives colder (denser) than its surroundings and **sinks back**: a stably layered atmosphere, like oil floating on water. If $\theta$ decreased with height the stack would overturn: convection ([[CL09 Radiative-Convective Equilibrium]]).
+> - Air at 5 km is colder than air at the ground simply because pressure is lower and the air expanded.
+> - $\theta$ removes that trivial effect: "how warm would this parcel be if I carried it down to sea level without letting heat in or out?" With the effect of altitude removed we can compare parcels honestly.
+> - $\theta$ increasing upward means the lower air is *denser* than anything that could be pushed there from above, and a parcel nudged upward arrives colder (denser) than its surroundings and **sinks back**: a stably layered atmosphere, like oil floating on water.
+> - If $\theta$ decreased with height the stack would overturn: convection ([[CL09 Radiative-Convective Equilibrium]]).
 
 > [!extra-beyond]- 🔵 Extra (beyond): why $\theta=T(p_0/p)^{R/c_p}$
-> For a dry parcel moving adiabatically the first law reads $c_p\,\mathrm dT-\alpha\,\mathrm dp=0$ with specific volume $\alpha=RT/p$ ([[Ideal Gas Law]]). Divide by $T$: $c_p\,\mathrm d\ln T=R\,\mathrm d\ln p$, so $T/p^{R/c_p}$ is constant along the motion. Evaluate it at $p_0$ to get (CL10.8).
+> - For a dry parcel moving adiabatically the first law reads $c_p\,\mathrm dT-\alpha\,\mathrm dp=0$ with specific volume $\alpha=RT/p$ ([[Ideal Gas Law]]).
+> - Divide by $T$: $c_p\,\mathrm d\ln T=R\,\mathrm d\ln p$, so $T/p^{R/c_p}$ is constant along the motion. Evaluate it at $p_0$ to get (CL10.8).
 
 ### 5.3 Troposphere, stratosphere, tropopause
 <span class="scope-taught">taught</span> *notes p.1* · <span class="scope-extra-book">extra · book</span> *tropopause height*
@@ -382,7 +427,9 @@ Constant-$\theta$ surfaces are called **isentropic**: $\mathrm d\theta=0\Rightar
 ![[fig_cl10_temperature_structure.png|900]]
 *Figure CL10.6. Idealised annual-mean zonal-mean $T$ and $\theta$ (script `fig_cl10_temperature_structure.py`): $T_s=300-40\sin^2\varphi$, lapse rate 6.5 K km⁻¹ to a tropopause at $8+8\cos^2\varphi$ km, then +1 K km⁻¹; pressure by hydrostatic integration. It reproduces 27 °C at the equator, −3 °C at 60°, a 40 K pole–equator contrast at 5 km, a 16 km tropical vs 8 km polar tropopause and, as stated, isentropes rising poleward with $\theta$ increasing with height everywhere (checked: $\theta=330$ K at 8 km in the tropics vs 291 K over the pole). **Not observational data.***
 
-Why do isentropes rise poleward? Because the tropical column is warm: at a given height $\theta$ is *larger* in the tropics (330 K vs 291 K at 8 km), so to reach a fixed value such as 300 K you have to go **lower** in the tropics. Sloping isentropes are the signature of a horizontal temperature gradient and the source of the *available potential energy* that mid-latitude storms tap ([[CL14 Observed Winds - Jets, Trades and the ITCZ]]).
+- Why do isentropes rise poleward?
+- Because the tropical column is warm: at a given height $\theta$ is *larger* in the tropics (330 K vs 291 K at 8 km), so to reach a fixed value such as 300 K you have to go **lower** in the tropics.
+- Sloping isentropes are the signature of a horizontal temperature gradient and the source of the *available potential energy* that mid-latitude storms tap ([[CL14 Observed Winds - Jets, Trades and the ITCZ]]).
 
 ### 5.5 From a temperature gradient to a pressure gradient
 <span class="scope-taught">taught</span> *7 Oct p1; notes p.1; M&P p.61–62 intro* · <span class="scope-extra-book">extra · book</span> *Fig. 5.1 caption (rings of air, P vs C)* · <span class="scope-extra-beyond">extra · beyond</span> *thickness numbers*
@@ -390,7 +437,9 @@ Why do isentropes rise poleward? Because the tropical column is warm: at a given
 "These horizontal temperature gradients induce horizontal pressure gradients, resulting in atmospheric wind patterns (and ocean currents) that transport heat from the warm tropics to the cool high latitudes" (notes p.1; M&P intro). The link is **hydrostatic balance** ([[CL06 Hydrostatic Balance and Vertical Structure]]): the layer between two pressure surfaces is *thicker* where it is warmer, by the hypsometric equation $z_2-z_1=(R_dT/g)\ln(p_1/p_2)$.
 
 > [!example] Worked example 5: how much do pressure surfaces tilt?
-> Take the 1000–500 hPa layer with mean temperature $\bar T=285$ K in the tropics and $245$ K near the pole: thickness $\frac{287}{9.81}\bar T\ln2=\mathbf{5.78}$ km vs $\mathbf{4.97}$ km, a difference of **0.8 km**. At the same pressure the 500 hPa surface therefore sits ≈ 800 m higher over the tropics than over the pole. Aloft, pressure at a fixed height is highest in the tropics, so the pressure-gradient force points **poleward**. At 45° ($f=1.03\times10^{-4}$ s⁻¹) a 800 m drop over 5000 km corresponds to a Coriolis-balanced wind $u=\frac gf\frac{\Delta z}{L}=9.5\times10^{4}\times1.6\times10^{-4}=\mathbf{15}$ m s⁻¹: the westerlies ([[CL13 Horizontal Motion - Geostrophic Balance and Friction]]).
+> - Take the 1000–500 hPa layer with mean temperature $\bar T=285$ K in the tropics and $245$ K near the pole: thickness $\frac{287}{9.81}\bar T\ln2=\mathbf{5.78}$ km vs $\mathbf{4.97}$ km, a difference of **0.8 km**.
+> - At the same pressure the 500 hPa surface therefore sits ≈ 800 m higher over the tropics than over the pole. Aloft, pressure at a fixed height is highest in the tropics, so the pressure-gradient force points **poleward**.
+> - At 45° ($f=1.03\times10^{-4}$ s⁻¹) a 800 m drop over 5000 km corresponds to a Coriolis-balanced wind $u=\frac gf\frac{\Delta z}{L}=9.5\times10^{4}\times1.6\times10^{-4}=\mathbf{15}$ m s⁻¹: the westerlies ([[CL13 Horizontal Motion - Geostrophic Balance and Friction]]).
 
 > [!extra-book]+ 🟡 Extra (book): Fig. 5.1, "rings of air"
 > M&P's Fig. 5.1 sketches the mechanism: the warm equatorial atmosphere is thicker than over the poles; the resulting pressure-gradient force "P" drives rings of air **poleward**; conservation of angular momentum accelerates them **eastward** until the Coriolis force "C" balances "P" ([[climate-suhas merged.pdf#page=4|p.62]]). That is the story of [[CL11 Mean Meridional Circulation and Angular Momentum]] ([[Absolute Angular Momentum of Air]]) and [[CL12 Rotating Frames and the Coriolis Force]]; it was not taken up in class until 8 Oct.
@@ -426,7 +475,9 @@ Why do isentropes rise poleward? Because the tropical column is warm: at a given
 ## 7. Neena (2025) supplement: Lectures 7 and 12–13
 <span class="scope-taught">taught · 2025 course (Neena)</span> *added 2026-11-13 in response to the instruction to use Neena's slides for Argha's and Suhas' parts, labelled by source. Sources: Neena L7 (22 pp) and L12&13 (32 pp), **text layer only, figures, maps and the pressure-centre charts not seen**; the earlier sweep had noted them as only partly covered here. This section adds to, and does not replace, the Suhas-based chapter above.*
 
-**7.1 The budget as Neena draws it (L7).** Of the **340 W m⁻²** of incoming solar flux: **30 %** reflected (23 % by scattering and reflection by clouds and atmospheric constituents, 7 % from the surface), **22 %** absorbed by atmospheric gases, dust and clouds, **48 %** absorbed at the surface. The surface loses its heat as IR (79 % of the surface budget; 90 % of that absorbed by the atmosphere, 10 % through the **atmospheric window**), and by **latent** and **sensible** heat (the slide says 17 % and 4 %). The three balances:
+- **7.1 The budget as Neena draws it (L7).** Of the **340 W m⁻²** of incoming solar flux: **30 %** reflected (23 % by scattering and reflection by clouds and atmospheric constituents, 7 % from the surface), **22 %** absorbed by atmospheric gases, dust and clouds, **48 %** absorbed at the surface.
+- The surface loses its heat as IR (79 % of the surface budget; 90 % of that absorbed by the atmosphere, 10 % through the **atmospheric window**), and by **latent** and **sensible** heat (the slide says 17 % and 4 %).
+- The three balances:
 
 | Balance (L7, W m⁻²) | In | Out | Net |
 |---|---|---|---|
@@ -438,7 +489,9 @@ Why do isentropes rise poleward? Because the tropical column is warm: at a given
 🔵 **Against CERES** (the data of [[CL22 The Ocean's Ledger I - Accounting for Energy]] and [[CL28 Tutorials II - Earth's Energy Budget from Space (CERES)]], 2010–2024): incoming 340.5, reflected **98.6 (28.9 %)**, OLR **240.7**, absorbed 241.9; atmospheric column radiative loss **−110.4** (Neena −105), surface gain **+111.6** (Neena +105); latent + sensible estimates **97 to 112** (Joy's CERES handout, Trenberth et al. 2009 and Stephens et al. 2012). Neena's 105 sits inside that bracket.
 
 *The layer models (L7, as in [[CL08 Greenhouse Models]]):* one layer: top 255 K, surface 303 K; two layers: top 255, bottom 303, surface **335.6 K**; one leaky layer: top 242 K, surface 288 K (🔵 $2^{1/4}\times255=303.2$, $3^{1/4}\times255=335.6$). "What can you infer about the vertical variation of temperature with height in all the models?" It decreases upward. Each layer has to pass the same net upward flux on towards space, and a layer can send a net flux upward only if it is warmer than the layer above it. So temperature must fall step by step from the surface to the top layer, which radiates to space at 255 K (the bucket brigade of [[CL08 Greenhouse Models]] §4).
-*Thermal structure (L7):* troposphere surface to ≈ 10–15 km, heated from the ground, lapse rate ≈ **6.5 K km⁻¹** modulated by convection, the highest water-vapour concentration, clouds and weather; stratosphere ≈ 10–50 km, ozone absorbs UV and heats it, the **tropopause** separates them; mesosphere ≈ 50–90 km, temperature decreases with height (little ozone). The slide's question: maximum ozone concentration is at ≈ 30 km but the maximum stratospheric temperature is at ≈ 50 km: why? *My answer (not from the slide, unchecked against a source):* the heating per unit mass is the absorbed energy divided by the mass of air; at 50 km the UV is less attenuated and the air far thinner, so a smaller ozone amount heats each kilogram more than at 30 km.
+- *Thermal structure (L7):* troposphere surface to ≈ 10–15 km, heated from the ground, lapse rate ≈ **6.5 K km⁻¹** modulated by convection, the highest water-vapour concentration, clouds and weather; stratosphere ≈ 10–50 km, ozone absorbs UV and heats it, the **tropopause** separates them; mesosphere ≈ 50–90 km, temperature decreases with height (little ozone).
+- The slide's question: maximum ozone concentration is at ≈ 30 km but the maximum stratospheric temperature is at ≈ 50 km: why?
+- *My answer (not from the slide, unchecked against a source):* the heating per unit mass is the absorbed energy divided by the mass of air; at 50 km the UV is less attenuated and the air far thinner, so a smaller ozone amount heats each kilogram more than at 30 km.
 
 **7.2 Clouds, zonal means and the pressure centres (L12–13).**
 - **Equatorial climate and the ITCZ:** warm conditions favour convection; the band of organised cloudiness and heavy rain is the ITCZ; temperatures 25–30 °C with only a few degrees of annual variation, high humidity, daily thunderstorms, over 2,000 mm of rain per year, dense tropical rainforest. Planetary **albedo** is high over cloud (ITCZ, high-latitude oceans) and low over cloud-free deserts and subtropical oceans; **OLR** is low under cloud and high over deserts and subtropical oceans.

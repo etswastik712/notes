@@ -53,10 +53,15 @@ The first lecture opens with three complaints that nearly every student has:
 2. Why is it so **description-heavy**?
 3. Why is there **no apparent structure**, "a few nice equations from which the rest can be derived"?
 
-The slide promises an answer from the *philosophy of biology* and sets out a deliberate detour ([[01-IntroToBiology_-07-Aug-2026.pdf#page=2|slide 2]]): do not defend or attack the subject; ask instead **what biologists do and study, and what kinds of question they ask**. That leads to a *framework* (the levels of life, §3), then to some *peculiarities* of biological systems (§4), and from those the answers (§5). In between comes a long worked example, the wildebeest (§2), so that the abstractions have something to be about.
+- The slide promises an answer from the *philosophy of biology* and sets out a deliberate detour ([[01-IntroToBiology_-07-Aug-2026.pdf#page=2|slide 2]]): do not defend or attack the subject; ask instead **what biologists do and study, and what kinds of question they ask**.
+- That leads to a *framework* (the levels of life, §3), then to some *peculiarities* of biological systems (§4), and from those the answers (§5).
+- In between comes a long worked example, the wildebeest (§2), so that the abstractions have something to be about.
 
 > [!intuition] Physics learns the rules of chess; biology studies one game that has been running for four billion years
-> Once you know the rules of chess you can derive a great deal. Now suppose you were handed a single game in the middle of play, with a die rolled at every move, and asked to explain why the position is what it is. You would have to *describe* the pieces, *reconstruct* the history, and give *probabilistic* rules of thumb. That is much closer to ecology and evolution than a set of equations is. Sections 4–6 turn this picture into the four features and the two ways of coping.
+> - Once you know the rules of chess you can derive a great deal.
+> - Now suppose you were handed a single game in the middle of play, with a die rolled at every move, and asked to explain why the position is what it is.
+> - You would have to *describe* the pieces, *reconstruct* the history, and give *probabilistic* rules of thumb. That is much closer to ecology and evolution than a set of equations is.
+> - Sections 4–6 turn this picture into the four features and the two ways of coping.
 
 ## 2. A case study: the Serengeti wildebeest
 <span class="scope-taught">taught</span> *[[01-IntroToBiology_-07-Aug-2026.pdf#page=3|slides 3–11]]* · <span class="scope-extra-book">extra · book</span> *Holdo 2009, Hopcraft 2015*
@@ -75,7 +80,13 @@ Slide 5 splits the migration into **two major kinds of question, *how* and *why*
 *Figure EE1.1. Both questions about one behaviour. Blue boxes answer "how", green boxes "why"; the grey box is what the migration does to its surroundings (§2.5). Editable: [[EE01 How and Why of the Migration.excalidraw]].*
 
 > [!extra-book]+ 🟡 Extra (book): Mayr's names for the two questions
-> The instructor's "how" and "why" are Ernst Mayr's **proximate** and **ultimate** causation (*detailed reading*, [[Extract from Growth of Biological Thought_Mayr.pdf#page=47|PDF p.47–48]]). His example is a warbler that leaves North America on 25 August. *Proximate:* day length has fallen below a threshold and the weather favours departure. *Ultimate:* an insect-eater that stayed would starve in winter, so selection favoured a genotype that migrates. A screech owl in the same wood sees the same days and the same weather but stays, because its genotype differs. Every biological phenomenon has both kinds of cause, because organisms (unlike rocks) carry a **genetic program**: proximate causes concern its *decoding* in one individual, ultimate causes the *changes of programs through time* and why they changed. Mayr calls the two enterprises the two biologies: **functional** (mechanism, usually experimental, "How?") and **evolutionary** (history, usually comparative, "Why?"). See [[Proximate and Ultimate Causation]].
+> - The instructor's "how" and "why" are Ernst Mayr's **proximate** and **ultimate** causation (*detailed reading*, [[Extract from Growth of Biological Thought_Mayr.pdf#page=47|PDF p.47–48]]).
+> - His example is a warbler that leaves North America on 25 August. *Proximate:* day length has fallen below a threshold and the weather favours departure.
+> - *Ultimate:* an insect-eater that stayed would starve in winter, so selection favoured a genotype that migrates.
+> - A screech owl in the same wood sees the same days and the same weather but stays, because its genotype differs.
+> - Every biological phenomenon has both kinds of cause, because organisms (unlike rocks) carry a **genetic program**: proximate causes concern its *decoding* in one individual, ultimate causes the *changes of programs through time* and why they changed.
+> - Mayr calls the two enterprises the two biologies: **functional** (mechanism, usually experimental, "How?") and **evolutionary** (history, usually comparative, "Why?").
+> - See [[Proximate and Ultimate Causation]].
 
 > [!intuition] The kettle again
 > "Why does the kettle whistle?" has two honest answers: steam forced through a slot (how it works now) and a designer who wanted a signal (why it exists). A living thing has both because its design was built by selection and is read out afresh in each life.
@@ -86,7 +97,15 @@ Slide 5 splits the migration into **two major kinds of question, *how* and *why*
 **Muscles.** Slide 5: wildebeest have "the most efficient muscles known among mammals": **62.6 %** efficiency, against **41.8 %** in cows and **34 %** in mice (Curtin et al. 2018, *Nature* 563, 393–396). *Efficiency* here is the fraction of the chemical energy used by the muscle that comes out as mechanical work; the rest leaves as heat.
 
 > [!example] Worked example: what 62.6 % buys
-> For a given mechanical work $W$ the muscle must burn $E=W/\eta$ and releases heat $E-W=W(1/\eta-1)$.
+> For a fixed mechanical work $W$, measure efficiency as work delivered per unit fuel energy. Heat is the energy left over. To reproduce the first row of the table, work per unit $W$:
+> $$
+> \begin{aligned}
+> \eta&=W/E &&\Longrightarrow E/W=1/\eta,\\
+> Q&=E-W &&\Longrightarrow Q/W=(E/W)-1=1/\eta-1,\\
+> \eta&=0.626 &&\Longrightarrow E/W=1/0.626\simeq1.60,\quad Q/W\simeq0.60 .
+> \end{aligned}
+> $$
+> The reference quantity in both columns is the same mechanical work. Comparing heats per unit fuel instead would answer a different physiological question.
 >
 > | | $\eta$ | fuel per unit work | heat per unit work |
 > |---|---|---|---|
@@ -94,10 +113,14 @@ Slide 5 splits the migration into **two major kinds of question, *how* and *why*
 > | cow | 0.418 | 2.39 | 1.39 |
 > | mouse | 0.340 | 2.94 | 1.94 |
 >
-> A cow needs **1.50×** the fuel of a wildebeest for the same work, a mouse 1.84×. The heat to be got rid of differs far more: **2.3×** (cow) and **3.3×** (mouse), because heat is what is *left over*. In a hot dry habitat, where shedding heat costs water, that is the point of the adaptation (`scripts/ee01_numbers.py`, §2).
+> - A cow needs **1.50×** the fuel of a wildebeest for the same work, a mouse 1.84×. The heat to be got rid of differs far more: **2.3×** (cow) and **3.3×** (mouse), because heat is what is *left over*.
+> - In a hot dry habitat, where shedding heat costs water, that is the point of the adaptation (`scripts/ee01_numbers.py`, §2).
 
 > [!verify] What the 62.6 % is, and who was measured
-> The numbers are copied from the slide. From the abstract and the Royal Veterinary College summary I could confirm that the 62.6 % comes from **muscle biopsies** (forelimb *flexor carpi ulnaris*) compared with the same muscle of cattle, and that the animals were **desert-dwelling wildebeest in northern Botswana** (up to 80 km in five days without drinking), not Serengeti migrants. The mouse value I could not check. So 62.6 % is a property of *muscle tissue*, not of the whole animal's cost of walking. This vault quotes the slide.
+> - The numbers are copied from the slide.
+> - From the abstract and the Royal Veterinary College summary I could confirm that the 62.6 % comes from **muscle biopsies** (forelimb *flexor carpi ulnaris*) compared with the same muscle of cattle, and that the animals were **desert-dwelling wildebeest in northern Botswana** (up to 80 km in five days without drinking), not Serengeti migrants.
+> - The mouse value I could not check. So 62.6 % is a property of *muscle tissue*, not of the whole animal's cost of walking.
+> - This vault quotes the slide.
 
 **Two other adaptations** (slide 5, then slide 7 after a video):
 
@@ -105,12 +128,17 @@ Slide 5 splits the migration into **two major kinds of question, *how* and *why*
 2. **Wildebeest babies are precocious.** A calf stands within about **6 minutes** and walks within **30**, and can outrun a hyena within a day; topi and hartebeest calves can take 30 minutes or more to stand, and hartebeest calves cannot keep up with their mothers until they are more than a week old ([[Hopcraft+_Why are Wildebeest the most abundant herbivore.pdf#page=13|PDF p.13]]). A herd that must keep moving cannot afford helpless young.
 
 > [!pitfall] Do not confuse the cause of synchrony with its benefit
-> *How* the females synchronise (Hopcraft's hypothesis: a fall in forage protein starts the diestrus cycle, a silent first ovulation cues the bulls and other females) is a **proximate** question. *Why* synchrony pays (swamping predators) is **ultimate**. They are different answers to different questions about the same trait. And as Hopcraft notes there is a rival ultimate hypothesis: synchrony may be a by-product of the migration, since February might be the only month with enough food and time to calve ([[Hopcraft+_Why are Wildebeest the most abundant herbivore.pdf#page=10|PDF p.10]]).
+> - *How* the females synchronise (Hopcraft's hypothesis: a fall in forage protein starts the diestrus cycle, a silent first ovulation cues the bulls and other females) is a **proximate** question.
+> - *Why* synchrony pays (swamping predators) is **ultimate**. They are different answers to different questions about the same trait.
+> - And as Hopcraft notes there is a rival ultimate hypothesis: synchrony may be a by-product of the migration, since February might be the only month with enough food and time to calve ([[Hopcraft+_Why are Wildebeest the most abundant herbivore.pdf#page=10|PDF p.10]]).
 
 ### 2.3 The "why": a landscape with opposing gradients
 <span class="scope-taught">taught</span> *[[01-IntroToBiology_-07-Aug-2026.pdf#page=7|slide 7]]: "we need to look at where these animals are found, the Serengeti plains…"* · <span class="scope-extra-book">extra · book</span> *Holdo et al. 2009*
 
-The "why" cannot be answered from the animal alone; the slide sends us to the landscape. Holdo et al. (2009, *Am. Nat.* 173, 431; the **paper** the instructor marks "do not get awed by the details, read the intro and the discussion") ask a sharper question. The seasonal rainfall gradient from the short-grass plains in the south-east to the tall-grass woodland in the north and west explains why the herds *leave* the plains when they dry out. What is *not* obvious is what draws them onto the plains at the start of the rains, since **rain is higher in the woodland all year**.
+- The "why" cannot be answered from the animal alone; the slide sends us to the landscape.
+- Holdo et al. (2009, *Am. Nat.* 173, 431; the **paper** the instructor marks "do not get awed by the details, read the intro and the discussion") ask a sharper question.
+- The seasonal rainfall gradient from the short-grass plains in the south-east to the tall-grass woodland in the north and west explains why the herds *leave* the plains when they dry out.
+- What is *not* obvious is what draws them onto the plains at the start of the rains, since **rain is higher in the woodland all year**.
 
 > [!extra-book]+ 🟡 Extra (book): Holdo, Holt & Fryxell (2009) in brief
 > - **Landscape** ([[Holdo_2009_Opposing rainfall and nutritional gradients best explain the wildebeest migration in the Serengeti.pdf#page=2|p.432–433]]): ecosystem 30,700 km²; rainfall from < 400 mm (rain shadow of Ngorongoro) to > 1,200 mm near Lake Victoria; plains soils are shallow, nutrient-rich volcanic ash, northern soils sandier and poorer.
@@ -121,7 +149,9 @@ The "why" cannot be answered from the animal alone; the slide sends us to the la
 > - **Versus the earlier model** (Boone et al. 2006, built on rainfall and NDVI): at 5 km, the overlap between modelled and observed occupied cells was **27.4 %** against **13.4 %** (an index of the cells occupied in both divided by those occupied in either, where *occupied* means ≥ 250 animals).
 
 > [!intuition] The best grass, not the most grass
-> Imagine two restaurants: the one on the wet side serves huge portions of dry rice; the one on the dry side serves small portions of rich food, but only for a few weeks after the rains. A diner that needs *protein* heads for the second when it opens, and moves to the first when it closes. Rain and fertility run in **opposite** directions across the Serengeti, so no single place is best all year, and a herd that can see far enough must keep moving.
+> - Imagine two restaurants: the one on the wet side serves huge portions of dry rice; the one on the dry side serves small portions of rich food, but only for a few weeks after the rains.
+> - A diner that needs *protein* heads for the second when it opens, and moves to the first when it closes.
+> - Rain and fertility run in **opposite** directions across the Serengeti, so no single place is best all year, and a herd that can see far enough must keep moving.
 
 ![[fig_ee01_gradients.png|760]]
 *Figure EE1.2. **Toy model** (my construction, not Holdo's model or data). **A:** rainfall rises and plant nitrogen falls from the south-east plains to the north-west woodland. **B:** if a site's attraction is *intake × N³*, the best site starts on the plains and the herd moves north-west as the dry season advances (black line). **C:** if only intake counts, the best site is always the wet woodland: no migration. See: the migration needs both gradients, as the paper concludes.*
@@ -162,10 +192,16 @@ Wildebeest outnumber all other mammal populations of the Serengeti combined; the
 *Figure EE1.4. Population sizes quoted by Hopcraft et al. (log axis). See: the one migratory herd is 30 to 240 times bigger than any resident herd of the same species, though all share the same biology.*
 
 > [!extra-book]+ 🟡 Extra (book): the conclusion in one paragraph
-> The superabundance is "a tight feedback between the organism and its environment": a species whose diet and reproduction are fitted to a landscape that has a **unique countergradient of soil fertility and rainfall**, creating more than **3,500 km²** of high-quality grass at a scale the herds can reach. Grazing may even feed back positively, raising the grass's protein. The general recipe for migratory superabundance has three parts: **refuge areas**, **ephemeral high-quality resources**, and **connectivity** between patches. In Boma-Jonglei (southern Sudan) the same recipe favours kob and tiang, not wildebeest ([[Hopcraft+_Why are Wildebeest the most abundant herbivore.pdf#page=41|PDF p.41]]).
+> - The superabundance is "a tight feedback between the organism and its environment": a species whose diet and reproduction are fitted to a landscape that has a **unique countergradient of soil fertility and rainfall**, creating more than **3,500 km²** of high-quality grass at a scale the herds can reach.
+> - Grazing may even feed back positively, raising the grass's protein.
+> - The general recipe for migratory superabundance has three parts: **refuge areas**, **ephemeral high-quality resources**, and **connectivity** between patches.
+> - In Boma-Jonglei (southern Sudan) the same recipe favours kob and tiang, not wildebeest ([[Hopcraft+_Why are Wildebeest the most abundant herbivore.pdf#page=41|PDF p.41]]).
 
 > [!verify] "5 km radius of perception"
-> Hopcraft et al. (p.157) say that models based on historic data give wildebeest a "5 km radius zone of perception (roughly 80 km²)" and cite Holdo et al. (2009). Holdo et al.'s own result is that fit improves up to a tracking radius of **80–100 km**. The two statements cannot both describe the same quantity; I could not find "5 km" as a perception radius in Holdo et al. (5 km appears there only as a lattice resolution); it may be a mix-up with 80 km and 80 km². This vault uses Holdo's 80–100 km.
+> - Hopcraft et al. (p.157) say that models based on historic data give wildebeest a "5 km radius zone of perception (roughly 80 km²)" and cite Holdo et al. (2009).
+> - Holdo et al.'s own result is that fit improves up to a tracking radius of **80–100 km**.
+> - The two statements cannot both describe the same quantity; I could not find "5 km" as a perception radius in Holdo et al. (5 km appears there only as a lattice resolution); it may be a mix-up with 80 km and 80 km².
+> - This vault uses Holdo's 80–100 km.
 
 ### 2.6 Why synchronous births help: a toy bound
 <span class="scope-extra-beyond">extra · beyond</span> *my construction; calving numbers from Hopcraft et al.*
@@ -173,7 +209,9 @@ Wildebeest outnumber all other mammal populations of the Serengeti combined; the
 > [!extra-beyond]+ 🔵 Extra (beyond): how much can a fixed set of predators take?
 > Let $N$ calves be born over a window of $w$ days, and let the predators together kill at most $K$ calves a day (a *capacity*: the time to chase, kill and eat). Then in the window at most $Kw$ calves are lost, so
 > $$f_{\max}=\min\!\left(1,\frac{Kw}{N}\right).$$
-> The actual wildebeest values: $N=250{,}000$, $w=21$ d, so the births arrive at $N/w\approx11{,}900$ a day. **If** $K=1{,}000$ per day (an *assumed* value of the right order for ~300 lions with access to the calving grounds plus up to about 7,000 commuting hyena), then $f_{\max}=21{,}000/250{,}000=\mathbf{8.4\,\%}$ at $w=21$ d, $36\,\%$ at 90 d (about topi's three months), and $100\,\%$ once $w\ge N/K=250$ d, i.e. nearly year-round calving (hartebeest). The same calves spread over a year can all be taken.
+> - The actual wildebeest values: $N=250{,}000$, $w=21$ d, so the births arrive at $N/w\approx11{,}900$ a day.
+> - **If** $K=1{,}000$ per day (an *assumed* value of the right order for ~300 lions with access to the calving grounds plus up to about 7,000 commuting hyena), then $f_{\max}=21{,}000/250{,}000=\mathbf{8.4\,\%}$ at $w=21$ d, $36\,\%$ at 90 d (about topi's three months), and $100\,\%$ once $w\ge N/K=250$ d, i.e. nearly year-round calving (hartebeest).
+> - The same calves spread over a year can all be taken.
 >
 > ![[fig_ee01_swamping.png|720]]
 > *Figure EE1.5. Left: births per day against the assumed kill capacity. Right: the cap on losses. A shorter window lowers the cap in proportion, as long as $K<N/w$.*
@@ -181,7 +219,8 @@ Wildebeest outnumber all other mammal populations of the Serengeti combined; the
 > **Limits.** $K$ is assumed; real predators also *learn to follow* the herd; if $N/w<K$ (small herds) there is no cap at all and, as Hopcraft notes, synchrony can even attract predators. The bound shows the *logic* of the argument, not the size of the effect.
 
 > [!model] A survey with incomplete detection · 🔵 Extra beyond
-> Suppose each present individual has one chance $p$ of being recorded, with correct identification and no double counts. For abundance $N$, the expected count is $pN$. One count therefore leaves two quantities to be inferred.
+> - Suppose each present individual has one chance $p$ of being recorded, with correct identification and no double counts.
+> - For abundance $N$, the expected count is $pN$. One count therefore leaves two quantities to be inferred.
 
 > [!example] Worked example · From an observation to a discriminating prediction
 > <span class="scope-extra-beyond">extra · beyond</span>
@@ -228,16 +267,23 @@ Slide 15 lists what a student of biological systems should watch for:
 4. **Emergence**: "reductionism often fails": properties of the whole are not found by dissecting the parts.
 
 > [!example] The wildebeest has all four
-> **Diversity/interconnection:** 29 other large herbivores, predators, grass, soils, rain and rinderpest interact; a virus changes fire regimes (§2.4). **Stochasticity:** which year the rains fail, which calf is caught. **Historicity:** residents and migrants once shared a gene pool; the Maasai Mara herd fell 70 % after the 1970s when mechanised farming took the Loita calving plains ([[Hopcraft+_Why are Wildebeest the most abundant herbivore.pdf#page=23|PDF p.23]]). **Emergence:** a migration appears in Holdo's model only when individuals' simple movement rules act on a big enough landscape.
+> - **Diversity/interconnection:** 29 other large herbivores, predators, grass, soils, rain and rinderpest interact; a virus changes fire regimes (§2.4).
+> - **Stochasticity:** which year the rains fail, which calf is caught.
+> - **Historicity:** residents and migrants once shared a gene pool; the Maasai Mara herd fell 70 % after the 1970s when mechanised farming took the Loita calving plains ([[Hopcraft+_Why are Wildebeest the most abundant herbivore.pdf#page=23|PDF p.23]]).
+> - **Emergence:** a migration appears in Holdo's model only when individuals' simple movement rules act on a big enough landscape.
 
 > [!extra-book]+ 🟡 Extra (book): Mayr's list of what is special about life
 > Mayr gives eight characteristics (his own list, "incomplete and somewhat redundant"): **complexity and organisation**; **chemical uniqueness** of the macromolecules; a world of **quality** rather than only quantity (relational properties such as species or ecosystems); **uniqueness and variability** (populations of unique individuals); a **genetic program**; a **historical nature** (classes defined by common descent, not by similarity); **natural selection**; and **indeterminacy** (randomness of a mutation with respect to its significance, uniqueness, the size of stochastic perturbations, complexity, emergence) ([[Extract from Growth of Biological Thought_Mayr.pdf#page=31|PDF p.31–38]]). He adds that *none* conflicts with a strictly mechanistic world: life is not outside physics, only more than physics (see [[Emergence and Reductionism]]).
 
 > [!extra-book]+ 🟡 Extra (book): why "reductionism fails" is a precise statement
-> Mayr distinguishes three claims. **Constitutive** reductionism (organisms are made of ordinary matter and break no law of physics) is accepted. **Explanatory** reductionism (understand a whole by dissecting it) is often useful but limited: parts behave differently inside the whole, and higher-level processes are often independent of the details below. **Theory** reductionism (biological laws are special cases of physical laws) he says has never succeeded: the concepts of genetics (gene, mutation, segregation) "are not chemical concepts at all" ([[Extract from Growth of Biological Thought_Mayr.pdf#page=39|PDF p.39–43]]).
+> - Mayr distinguishes three claims.
+> - **Constitutive** reductionism (organisms are made of ordinary matter and break no law of physics) is accepted.
+> - **Explanatory** reductionism (understand a whole by dissecting it) is often useful but limited: parts behave differently inside the whole, and higher-level processes are often independent of the details below.
+> - **Theory** reductionism (biological laws are special cases of physical laws) he says has never succeeded: the concepts of genetics (gene, mutation, segregation) "are not chemical concepts at all" ([[Extract from Growth of Biological Thought_Mayr.pdf#page=39|PDF p.39–43]]).
 
 > [!intuition] A traffic jam has no cause in any single car
-> Every car follows the same simple rules, yet a jam can travel backwards along a motorway at a speed no car has. You cannot find it by taking one car apart. Emergence is that: a property of the interacting whole.
+> - Every car follows the same simple rules, yet a jam can travel backwards along a motorway at a speed no car has.
+> - You cannot find it by taking one car apart. Emergence is that: a property of the interacting whole.
 
 > [!extra-book]- 🟡 Extra (book): population thinking
 > Mayr contrasts *essentialism* (a fixed type; variation is noise; the mean is real) with **population thinking** (every individual is unique; the mean is an abstraction). The course's unit, the *population*, embodies the second view: [[Population Thinking]].
@@ -269,7 +315,9 @@ and accepts a **fundamental trade-off between breadth and depth: "we choose brea
 *Figure EE1.7. Slides 15–17 as one argument: four features → a hard-to-formalise subject → two approaches → the approach of BI2113. Editable: [[EE01 Why Biology Resists Laws.excalidraw]].*
 
 > [!pitfall] "Oversimplified" is a method, not an apology
-> The course calls its models *oversimplified* on purpose. A model is judged by what it teaches, not by how realistic it is: the logistic equation is an idealisation of every real population and still explains why populations level off. So the models of EE02–EE06 are to be understood, not believed; always ask what each one leaves out.
+> - The course calls its models *oversimplified* on purpose.
+> - A model is judged by what it teaches, not by how realistic it is: the logistic equation is an idealisation of every real population and still explains why populations level off.
+> - So the models of EE02–EE06 are to be understood, not believed; always ask what each one leaves out.
 
 This is also the reply to the three burning questions of §1: *mugging up* and *description* are what you get from a subject with huge diversity and history; *no apparent structure* is what you get when mathematics works only locally, with caveats, and the connecting threads are concepts and narrative.
 

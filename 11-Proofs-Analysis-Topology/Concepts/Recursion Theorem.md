@@ -21,7 +21,8 @@ tags: [subject/analysis, type/concept, extra/book, src/ai-notes, status/draft, q
 > [!intuition] In one picture
 > You may define a sequence by giving its start and a rule for the next term.
 
-Factorial, powers, finite sums, iterates of a map (a discrete-time population model $N_{t+1}=g(N_t)$) are defined this way. Uniqueness is proved by induction; existence uses the Axiom of Infinity. $x_{n+1}=\sqrt{2+x_n}$ and Newton's iteration for $\sqrt2$ are recursive sequences.
+- Factorial, powers, finite sums, iterates of a map (a discrete-time population model $N_{t+1}=g(N_t)$) are defined this way.
+- Uniqueness is proved by induction; existence uses the Axiom of Infinity. $x_{n+1}=\sqrt{2+x_n}$ and Newton's iteration for $\sqrt2$ are recursive sequences.
 
 Used in: [[PA05 Induction and the Number Systems]]. Related: [[Principle of Mathematical Induction]] · [[Natural Numbers]] · [[Sequence and Limit]].
 

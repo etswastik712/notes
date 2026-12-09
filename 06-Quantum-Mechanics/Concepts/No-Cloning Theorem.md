@@ -21,7 +21,8 @@ tags: [subject/qm, type/concept, extra/beyond, src/own-notes, status/draft]
 > [!intuition] In one picture
 > You cannot copy an unknown quantum state: if you could, a Stern–Gerlach analysis of the copies would reveal all three spin components.
 
-$|{+z}\rangle$ and $|{+x}\rangle$ have overlap $1/\sqrt2$: contradiction. Orthogonal states *can* be copied (classical bits); non-orthogonal ones cannot. The basis of the security of [[BB84 Protocol]].
+- $|{+z}\rangle$ and $|{+x}\rangle$ have overlap $1/\sqrt2$: contradiction. Orthogonal states *can* be copied (classical bits); non-orthogonal ones cannot.
+- The basis of the security of [[BB84 Protocol]].
 
 > [!pitfall] Pitfall
 > This is about *unknown* states and one unitary for all of them; one can copy a *known* state, or teleport (destroying the original).

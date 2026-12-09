@@ -21,7 +21,8 @@ tags: [subject/qm, type/concept, extra/beyond, src/own-notes, status/draft]
 > [!intuition] In one picture
 > A good measurement is a unitary interaction that entangles the system (spin) with a pointer (position); ignoring the pointer leaves the spin in a mixture.
 
-Silver: $\Delta p=5.9\times10^{-25}$ kg m/s, $\sigma_p=2.6\times10^{-30}$ (for $\sigma_z=20\ \mu$m), $\Delta p/\sigma_p=2.2\times10^5$: $\mathcal O=e^{-2.5\times10^{10}}$. Reversing the gradient restores $\mathcal O=1$ (Humpty-Dumpty). Free electrons: Lorentz/spin force $\sim4\pi w/\lambda\sim10^5$ (Bohr–Mott).
+- Silver: $\Delta p=5.9\times10^{-25}$ kg m/s, $\sigma_p=2.6\times10^{-30}$ (for $\sigma_z=20\ \mu$m), $\Delta p/\sigma_p=2.2\times10^5$: $\mathcal O=e^{-2.5\times10^{10}}$.
+- Reversing the gradient restores $\mathcal O=1$ (Humpty-Dumpty). Free electrons: Lorentz/spin force $\sim4\pi w/\lambda\sim10^5$ (Bohr–Mott).
 
 > [!pitfall] Pitfall
 > Decoherence of $\rho_{\rm spin}$ is not collapse: the superposition lives on in the correlation until a macroscopic plate fixes the outcome.

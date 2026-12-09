@@ -26,7 +26,8 @@ tags: [subject/thermo, type/concept, taught, src/lecture-notes, status/draft, qu
 > A quantity that depends only on where the system is, not how it got there.
 
 ## Test and examples
-A differential $\mathrm dz=M\mathrm dx+N\mathrm dy$ is exact iff $\partial_yM=\partial_xN$. $E$ and $S$ pass; $\bar\mathrm dQ$ and $\bar\mathrm dW$ fail (the bar). For an ideal gas $\bar\mathrm dQ_{\rm rev}/T=C_V\mathrm dT/T+R\mathrm dV/V$ **is** exact (integrating factor $1/T$), which defines $S$.
+- A differential $\mathrm dz=M\mathrm dx+N\mathrm dy$ is exact iff $\partial_yM=\partial_xN$. $E$ and $S$ pass; $\bar\mathrm dQ$ and $\bar\mathrm dW$ fail (the bar).
+- For an ideal gas $\bar\mathrm dQ_{\rm rev}/T=C_V\mathrm dT/T+R\mathrm dV/V$ **is** exact (integrating factor $1/T$), which defines $S$.
 
 > [!pitfall] "The heat in the gas" has no meaning
 > One can ask how much heat was *added* on a given process, never how much a system *contains*. The ledger ([[Internal Energy]]) stores only the balance.

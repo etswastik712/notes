@@ -13,7 +13,14 @@ tags: [subject/climate, type/concept, taught, extra/book, src/suhas-pre, src/boo
 
 > [!definition] Definition
 > The **dry adiabatic lapse rate** is the rate at which an unsaturated air parcel cools as it rises without exchanging heat:
-> $$\Gamma_d=-\Big(\frac{\mathrm dT}{\mathrm dz}\Big)_{\rm parcel}=\frac{g}{c_p}=\frac{9.81}{1004}=9.8\ \mathrm{K\,km^{-1}}.$$
+> $$
+> \begin{aligned}
+> \Gamma_d&=-\Big(\frac{\mathrm dT}{\mathrm dz}\Big)_{\rm parcel}\\
+> &=\frac{g}{c_p}\\
+> &=\frac{9.81}{1004}\\
+> &=9.8\ \mathrm{K\,km^{-1}}.
+> \end{aligned}
+> $$
 
 - **Taught as a reference value** (Suhas pre-midsem notes: "used, not derived"): a layer whose environmental lapse rate exceeds $\Gamma_d$ is statically unstable and convects ([[CL09 Radiative-Convective Equilibrium]], §2.1).
 - **Derivation** (W&H §3.4.2): $\mathrm dq=0$, $c_p\,\mathrm dT=\alpha\,\mathrm dp$ and $\mathrm dp=-\rho g\,\mathrm dz$ give $c_p\,\mathrm dT=-g\,\mathrm dz$ ([[First Law of Thermodynamics]]). Equivalent: dry static energy $c_pT+gz$ is conserved.

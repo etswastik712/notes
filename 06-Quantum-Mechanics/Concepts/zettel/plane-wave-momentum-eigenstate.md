@@ -10,7 +10,13 @@ trust_tier: agent_written
 > [!result] Source note
 > The complex exponential plane wave e^{ikx} is an exact eigenstate of the coordinate momentum differential operator -iℏ d/dx with eigenvalue ℏk, whereas a real standing wave cos(kx) is not an eigenstate because differentiation mixes counter-propagating components.
 
-$$\hat{p}\psi_1 = -i\hbar(ik)e^{ikx} = \hbar k e^{ikx} = \hbar k \psi_1$$
+$$
+\begin{aligned}
+\hat{p}\psi_1&=-i\hbar(ik)e^{ikx}\\
+&=\hbar k e^{ikx}\\
+&=\hbar k \psi_1
+\end{aligned}
+$$
 
 $$\hat{p}\psi_2 = \frac{\hbar k}{2}(e^{ikx} - e^{-ikx})$$
 

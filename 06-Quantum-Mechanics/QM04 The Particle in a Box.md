@@ -62,7 +62,9 @@ flowchart LR
 > Classically the particle bounces back and forth at constant speed with any energy. Quantum mechanically the *wave* must vanish at both walls, so the allowed shapes are the notes of a clamped string.
 
 $$V(x)=\begin{cases}0,&0\le x\le a\\\infty,&\text{elsewhere.}\end{cases}$$
-**Classically**, a particle of mass $m$ and fixed kinetic energy $p^2/2m$ bounces between the walls at speed $|p|/m$; higher energy means more bounces per unit time. **Any** value of $p$ is allowed: there is no quantisation of energy. The lecture's question, "what is the probability density of finding the particle at some $x$ with $0<x<a$?", has the classical answer **uniform**: because the speed is constant, the particle spends equal times in equal intervals, so $P_{\rm cl}(x)=1/a$.
+- **Classically**, a particle of mass $m$ and fixed kinetic energy $p^2/2m$ bounces between the walls at speed $|p|/m$; higher energy means more bounces per unit time.
+- **Any** value of $p$ is allowed: there is no quantisation of energy.
+- The lecture's question, "what is the probability density of finding the particle at some $x$ with $0<x<a$?", has the classical answer **uniform**: because the speed is constant, the particle spends equal times in equal intervals, so $P_{\rm cl}(x)=1/a$.
 
 ## 2. The quantum solution
 <span class="scope-taught">taught</span> *handwritten pp.3–5 ([[Particle_in_a_box.pdf#page=3|pp.3–5]])*
@@ -70,7 +72,9 @@ $$V(x)=\begin{cases}0,&0\le x\le a\\\infty,&\text{elsewhere.}\end{cases}$$
 > [!intuition] Why $E\propto n^2$
 > Wavelength $\lambda=2a/n$ so momentum $p=h/\lambda=nh/2a$ and kinetic energy $p^2/2m\propto n^2$. Halve the box and every level quadruples: confinement costs energy.
 
-**Outside** the box ($x\le0$ or $x\ge a$), $V=\infty$ and the TISE can be satisfied by a well-behaved (finite, normalisable) wavefunction only if $\psi(x)=0$ there: the particle cannot be found beyond the walls. The reason is the limit of a finite wall of height $V_0$ ([[QM07 The Finite Square Well]]). There the wavefunction outside decays as $e^{-\kappa x}$ with $\kappa=\sqrt{2m(V_0-E)}/\hbar$, so it penetrates a distance $1/\kappa$. As $V_0\to\infty$ that penetration depth goes to zero, and nothing is left outside.
+- **Outside** the box ($x\le0$ or $x\ge a$), $V=\infty$ and the TISE can be satisfied by a well-behaved (finite, normalisable) wavefunction only if $\psi(x)=0$ there: the particle cannot be found beyond the walls.
+- The reason is the limit of a finite wall of height $V_0$ ([[QM07 The Finite Square Well]]). There the wavefunction outside decays as $e^{-\kappa x}$ with $\kappa=\sqrt{2m(V_0-E)}/\hbar$, so it penetrates a distance $1/\kappa$.
+- As $V_0\to\infty$ that penetration depth goes to zero, and nothing is left outside.
 
 **Inside** ($V=0$): $-\frac{\hbar^2}{2m}\psi''=E\psi$, i.e. $\psi''=-k^2\psi$ with $k=\sqrt{2mE}/\hbar$ (for $E>0$), so
 $$\psi(x)=A\sin kx+B\cos kx ,$$
@@ -93,13 +97,16 @@ $E_1,E_2,E_3=E_1,\,4E_1,\,9E_1$: the levels spread as $n^2$ and the **lowest ene
 <span class="scope-taught">taught</span> *handwritten pp.5–8 ([[Particle_in_a_box.pdf#page=6|pp.6–8]])*
 
 > [!intuition] Count the nodes
-> The $n$th state has $n-1$ interior nodes. More nodes means more curvature, more kinetic energy. The ground state has none but still has energy: a wave cannot be perfectly flat *and* vanish at the walls ([[Zero-Point Energy]]).
+> - The $n$th state has $n-1$ interior nodes. More nodes means more curvature, more kinetic energy. The ground state has none but still has energy: a wave cannot be perfectly flat *and* vanish at the walls ([[Zero-Point Energy]]).
 
 > [!derivation] Derivation · Normalisation, orthogonality, nodes and parity
 > **1.** **Normalisation.** $\int_0^a|\psi_n|^2\mathrm dx=|A_n|^2\int_0^a\sin^2\frac{n\pi x}a\,\mathrm dx=|A_n|^2\,\frac a2=1$, using $\sin^2u=\tfrac12(1-\cos2u)$ and $\int_0^a\cos(2n\pi x/a)\mathrm dx=0$. So
 > $$\boxed{\ A_n=\sqrt{\frac2a},\qquad\psi_n(x)=\sqrt{\frac2a}\sin\frac{n\pi x}a\ }$$
 >
-> **2.** **Orthonormality.** $\displaystyle\int_0^a\psi_m^*\psi_n\,\mathrm dx=\delta_{mn}$. For $m\ne n$ use $\sin A\sin B=\tfrac12[\cos(A-B)-\cos(A+B)]$: both cosines integrate to zero over $[0,a]$. Orthogonality of eigenfunctions with different eigenvalues is a general property of Hermitian operators ([[QM03 States Operators and Measurement]]); here it also lets us extract expansion coefficients $c_n=\int\psi_n^*\Psi\,\mathrm dx$.
+> **2.** **Orthonormality.** $\displaystyle\int_0^a\psi_m^*\psi_n\,\mathrm dx=\delta_{mn}$.
+>
+> - For $m\ne n$ use $\sin A\sin B=\tfrac12[\cos(A-B)-\cos(A+B)]$: both cosines integrate to zero over $[0,a]$.
+> - Orthogonality of eigenfunctions with different eigenvalues is a general property of Hermitian operators ([[QM03 States Operators and Measurement]]); here it also lets us extract expansion coefficients $c_n=\int\psi_n^*\Psi\,\mathrm dx$.
 >
 > **3.** **Nodes and parity.** $\psi_n$ has $n-1$ **nodes** (interior zeros): going up one level adds one node. About the **centre** $x=a/2$, $\psi_n$ is even for odd $n$ and odd for even $n$: parity $(-1)^{n+1}$ (the lecture draws "even" and "odd" families).
 
@@ -107,7 +114,9 @@ $E_1,E_2,E_3=E_1,\,4E_1,\,9E_1$: the levels spread as $n^2$ and the **lowest ene
 *Figure QM4.1. A: the first four levels with $\psi_n$ drawn on each (scaled for visibility). B: $a|\psi_n|^2$ for $n=1,2,5$ against the classical uniform $1/a$ (dashed): the quantum density has zeros, but its local average tends to $1/a$ as $n$ grows. C: $\Delta x\,\Delta p/\hbar$ against $n$; the dashed line is the bound $1/2$.*
 
 > [!example] Numbers: an electron in a nanometre box ($a=1$ nm)
-> $E_1=\pi^2\hbar^2/2m_ea^2=6.02\times10^{-20}$ J $=0.376$ eV (a standard benchmark for confinement at the nanometre scale), $E_2=1.504$ eV, $E_3=3.384$ eV. The $1\to2$ gap is $3E_1=1.128$ eV, corresponding to a photon of wavelength $hc/\Delta E=1.10$ µm (near infrared). Halving the box quadruples every energy.
+> - $E_1=\pi^2\hbar^2/2m_ea^2=6.02\times10^{-20}$ J $=0.376$ eV (a standard benchmark for confinement at the nanometre scale), $E_2=1.504$ eV, $E_3=3.384$ eV.
+> - The $1\to2$ gap is $3E_1=1.128$ eV, corresponding to a photon of wavelength $hc/\Delta E=1.10$ µm (near infrared).
+> - Halving the box quadruples every energy.
 
 > [!example] Numbers: a marble (to see the classical limit)
 > $m=1$ g in a box $a=10$ cm: $E_1=5.5\times10^{-63}$ J. At 1 cm s$^{-1}$ its kinetic energy is $5\times10^{-8}$ J, so $n=\sqrt{E/E_1}\approx3\times10^{27}$ and the fractional level spacing $\Delta E/E\approx2/n\approx7\times10^{-28}$. Quantisation is present but utterly unobservable: the **correspondence principle**.
@@ -117,7 +126,9 @@ $E_1,E_2,E_3=E_1,\,4E_1,\,9E_1$: the levels spread as $n^2$ and the **lowest ene
 
 Each energy eigenstate evolves as
 $$\Psi_n(x,t)=\psi_n(x)\,e^{-iE_nt/\hbar}=\sqrt{\frac2a}\sin\frac{n\pi x}a\;e^{-i\omega_nt},\qquad\omega_n=\frac{E_n}\hbar .$$
-$|\Psi_n|^2=|\psi_n|^2$ is time-independent: a **stationary state**. The real part $\psi_n(x)\cos\omega_nt$ oscillates in amplitude (the lecture's dashed sketch shows the shape flipped sign at $t=\pi/\omega_n$) but the nodes do not move. A general state $\Psi=\sum_nc_n\psi_ne^{-iE_nt/\hbar}$ has constant probabilities $|c_n|^2$ for the energy outcomes ([[QM03 States Operators and Measurement]]); only the **relative phases** change.
+- $|\Psi_n|^2=|\psi_n|^2$ is time-independent: a **stationary state**.
+- The real part $\psi_n(x)\cos\omega_nt$ oscillates in amplitude (the lecture's dashed sketch shows the shape flipped sign at $t=\pi/\omega_n$) but the nodes do not move.
+- A general state $\Psi=\sum_nc_n\psi_ne^{-iE_nt/\hbar}$ has constant probabilities $|c_n|^2$ for the energy outcomes ([[QM03 States Operators and Measurement]]); only the **relative phases** change.
 
 ## 5. Expectation values and the uncertainty product
 <span class="scope-taught">taught</span> *handwritten p.9 ([[Particle_in_a_box.pdf#page=9|p.9]]); SO §8.2 ([[PH2113_states_operators_notes.pdf#page=9|p.9]])*
@@ -147,7 +158,11 @@ $$\langle p^2\rangle=-\hbar^2\!\int\psi_n\psi_n''\,\mathrm dx=\hbar^2k_n^2=2mE_n
 ## 6. Tutorial I (6 October 2026)
 <span class="scope-taught">taught</span> *[[tutorial1.pdf|Tutorial I]]; my solutions are checked against the AI worked solutions `quantum_notes.pdf`, which agree*
 
-**Q1. $\langle x^2\rangle$ and $\Delta x\,\Delta p$ for the $n$-th state.** Done above: $\Delta x\,\Delta p=\hbar\sqrt{n^2\pi^2/12-1/2}$.
+**Q1. $\langle x^2\rangle$ and $\Delta x\,\Delta p$ for the $n$-th state.** Done above:
+
+$$
+\Delta x\,\Delta p=\hbar\sqrt{n^2\pi^2/12-1/2}.
+$$
 
 **Q2. Energy outcomes.** $\psi=\frac1{\sqrt3}(\psi_1+\psi_2+\psi_3)$. A measurement of $E$ gives $E_1$, $4E_1$ or $9E_1$, each with probability $\tfrac13$, and
 $$\langle E\rangle=\tfrac13(1+4+9)E_1=\tfrac{14}3E_1=4.67E_1,\qquad\langle E^2\rangle=\tfrac13(1+16+81)E_1^2=32.67E_1^2,\ \ \Delta E=3.30E_1 .$$
@@ -188,14 +203,24 @@ The density oscillates with period $2\pi\hbar/3E_1$; the **full** wavefunction (
 > **1.** The TISE is real, so take $\psi$ real.
 >
 > **2.** Suppose $E<V_{\min}$. Then wherever $\psi\ne0$,
-> $$\frac{\psi''}\psi=\frac{2m}{\hbar^2}\big(V-E\big)\ \ge\ \kappa_0^2=\frac{2m}{\hbar^2}(V_{\min}-E)>0 .$$
-> Pick $x_0$ with $\psi(x_0)>0$. **If $\psi'(x_0)\ge0$:** while $\psi>0$, $\psi''\ge\kappa_0^2\psi>0$, so $\psi'$ increases strictly, $\psi$ keeps growing, and $\psi(x)\ge\psi(x_0)\cosh\kappa_0(x-x_0)$ for $x>x_0$: it diverges. **If $\psi'(x_0)<0$:** run the same argument toward $x\to-\infty$ (there $\psi$ increases as $x$ decreases). Either way $\psi$ blows up at one end and cannot be normalised.
+> $$
+> \begin{aligned}
+> \frac{\psi''}\psi&=\frac{2m}{\hbar^2}\big(V-E\big)\ \ge\ \kappa_0^2\\
+> &=\frac{2m}{\hbar^2}(V_{\min}-E)>0 .
+> \end{aligned}
+> $$
+> - Pick $x_0$ with $\psi(x_0)>0$.
+> - **If $\psi'(x_0)\ge0$:** while $\psi>0$, $\psi''\ge\kappa_0^2\psi>0$, so $\psi'$ increases strictly, $\psi$ keeps growing, and $\psi(x)\ge\psi(x_0)\cosh\kappa_0(x-x_0)$ for $x>x_0$: it diverges.
+> - **If $\psi'(x_0)<0$:** run the same argument toward $x\to-\infty$ (there $\psi$ increases as $x$ decreases). Either way $\psi$ blows up at one end and cannot be normalised.
 >
 > **3.** Hence **no** normalisable eigenstate has $E<V_{\min}$. $\square$
 > A slightly more careful version of the argument excludes $E=V_{\min}$ too, so $E>V_{\min}$ for every normalisable state (Griffiths Problem 2.2, [[Griffiths - Introduction to quantum mechanics.pdf#page=39|PDF p.39]]): the **zero-point energy** (for the box, $V_{\min}=0$ but $E_1=\pi^2\hbar^2/2ma^2>0$).
 
 > [!extra-beyond]- 🔵 Extra (beyond): a numerical check with a finite well
-> In units $\hbar=m=1$ take $V=0$ for $|x|<1$ and $V=20$ outside (width 2). Solving the TISE numerically on a grid gives the lowest energies $0.917,\ 3.645,\ 8.088,\ 14.00$ against $1.234,\ 4.935,\ 11.10,\ 19.74$ for an infinite well of the same width. All are above $V_{\min}=0$ and **below** the infinite-well values (the wavefunction leaks into the walls, so the effective box is wider); the states alternate even, odd, even. Griffiths §2.6 treats the finite well analytically.
+> - In units $\hbar=m=1$ take $V=0$ for $|x|<1$ and $V=20$ outside (width 2).
+> - Solving the TISE numerically on a grid gives the lowest energies $0.917,\ 3.645,\ 8.088,\ 14.00$ against $1.234,\ 4.935,\ 11.10,\ 19.74$ for an infinite well of the same width.
+> - All are above $V_{\min}=0$ and **below** the infinite-well values (the wavefunction leaks into the walls, so the effective box is wider); the states alternate even, odd, even.
+> - Griffiths §2.6 treats the finite well analytically.
 
 > [!connection] Same mathematics, different systems
 > The box levels $E\propto n^2/a^2$ model a conjugated electron in a molecule or a semiconductor quantum dot; the same standing-wave idea gives the harmonics of a string ([[Waves - Course Map]]) and the modes of an atmospheric layer. The ring of [[QM02 The Schrodinger Equation and Stationary States]] differs only in the boundary condition (periodic, giving $n^2$ levels doubly degenerate).

@@ -35,7 +35,8 @@ Isoclines: $N_1=K_1-\alpha_{12}N_2$ (intercepts $K_1$, $K_1/\alpha_{12}$) and $N
 **$\alpha$ from niche overlap.** For bell-shaped resource use of width $\sigma$ whose centres are $d$ apart, $\alpha=\exp(-d^2/4\sigma^2)$: 1 for equal species, 0.78 at $d=\sigma$, 0.37 at $d=2\sigma$. Partitioning lowers $\alpha$ ([[Niche Partitioning]]).
 
 > [!pitfall] The usual slips
-> Index order: $\alpha_{12}$ is the effect of 2 *on* 1. "3 of 4 regions give exclusion" does not mean exclusion is common in nature; it means a model with one shared resource and linear effects needs *self-limitation to exceed cross-limitation* for coexistence. Slide 11 shows three of the four panels; the fourth is the mirror of the first. Phase-plane method: [[Phase Plane and Isoclines]].
+> - Index order: $\alpha_{12}$ is the effect of 2 *on* 1. "3 of 4 regions give exclusion" does not mean exclusion is common in nature; it means a model with one shared resource and linear effects needs *self-limitation to exceed cross-limitation* for coexistence.
+> - Slide 11 shows three of the four panels; the fourth is the mirror of the first. Phase-plane method: [[Phase Plane and Isoclines]].
 
 Used in: [[EE04 Competition and Invasions]]. Related: [[Phase Plane and Isoclines]] · [[Competitive Exclusion Principle]] · [[Logistic Growth]] · [[Niche Partitioning]].
 

@@ -22,7 +22,8 @@ tags: [subject/eco-evo, type/concept, taught, extra/beyond, src/slides, status/d
 > Prey grow on their own and are eaten at a rate proportional to meeting; predators grow only by eating and die at a constant rate. Each overshoots the other, giving endless cycles.
 
 ## Properties
-$\dot H=rH-pHP$, $\dot P=apHP-mP$. Equilibrium $(H^*,P^*)=(m/ap,\ r/p)$. Linearisation gives eigenvalues $\pm i\sqrt{rm}$: neutral cycles of period $2\pi/\sqrt{rm}$ for small amplitude. The function $V=apH-m\ln H+pP-r\ln P$ is conserved ($\dot V=0$), so each orbit is a closed curve and is kept for ever.
+- $\dot H=rH-pHP$, $\dot P=apHP-mP$. Equilibrium $(H^*,P^*)=(m/ap,\ r/p)$. Linearisation gives eigenvalues $\pm i\sqrt{rm}$: neutral cycles of period $2\pi/\sqrt{rm}$ for small amplitude.
+- The function $V=apH-m\ln H+pP-r\ln P$ is conserved ($\dot V=0$), so each orbit is a closed curve and is kept for ever.
 
 > [!example] Numbers ($r=1,\ p=0.02,\ a=0.5,\ m=0.5$)
 > $H^*=P^*=50$; small-cycle period $8.9$; the orbit started at $(30,30)$ ranges over $H\in[19.5,102.5]$ and $P\in[26.4,84.6]$ with period 9.25 (large cycles are slower) and the predator peak 1.7 after the prey peak (a quarter period for small cycles). Doubling $r$ gives $P^*=100$ but leaves $H^*=50$.

@@ -57,7 +57,9 @@ flowchart LR
 *Concept map: every box is a section.*
 
 > [!intuition] Why symmetry is not decoration
-> Overlap between two orbitals of different symmetry is *exactly zero* because the positive and negative parts cancel by symmetry, however close they are in energy. So the huge $N\times N$ problem splits into small independent blocks, one per symmetry label: for $\mathrm{H_2O}$ a $6\times6$ problem becomes $3\times3$ ($a_1$), $2\times2$ ($b_1$) and $1\times1$ ($b_2$). That is why the lecture's diagrams are drawn in columns labelled $A_1,B_1,B_2$ ([[Group Theory - Course Map]]).
+> - Overlap between two orbitals of different symmetry is *exactly zero* because the positive and negative parts cancel by symmetry, however close they are in energy.
+> - So the huge $N\times N$ problem splits into small independent blocks, one per symmetry label: for $\mathrm{H_2O}$ a $6\times6$ problem becomes $3\times3$ ($a_1$), $2\times2$ ($b_1$) and $1\times1$ ($b_2$).
+> - That is why the lecture's diagrams are drawn in columns labelled $A_1,B_1,B_2$ ([[Group Theory - Course Map]]).
 
 ## 1. From diatomics to polyatomics
 <span class="scope-taught">taught</span> *slides 40, 42*
@@ -68,7 +70,9 @@ MOT is useful for triatomic molecules, for finite groups of atoms and for almost
 3. *interactions between non-nearest neighbours are weakly bonding or weakly antibonding depending on the signs of their lobes.*
 
 > [!verify] Rule 1 as printed
-> The first half is right: **more nodes means higher energy** (more curvature, more kinetic energy: [[QM04 The Particle in a Box]]). "Higher symmetry" is not a general consequence of more nodes (the totally symmetric $a_1$ MO can have nodes too: the $3a_1^*$ of $\mathrm{NH_3}$). The intended meaning is probably the contrast *between the nodeless, fully symmetric, bonding combination and the alternating, antibonding one*. Flagged for the instructor.
+> - The first half is right: **more nodes means higher energy** (more curvature, more kinetic energy: [[QM04 The Particle in a Box]]). "Higher symmetry" is not a general consequence of more nodes (the totally symmetric $a_1$ MO can have nodes too: the $3a_1^*$ of $\mathrm{NH_3}$).
+> - The intended meaning is probably the contrast *between the nodeless, fully symmetric, bonding combination and the alternating, antibonding one*.
+> - Flagged for the instructor.
 
 **Labels (slide 42).** $a,b$ denote a **non-degenerate** orbital (singly), $e$ a **doubly degenerate** pair, $t$ a **triply degenerate** set; subscripts and superscripts ($a_1,b_2,e_g,t_{1u},\dots$) record how the orbital behaves under the other symmetry operations. It is "**always not appropriate** to use $\sigma$ and $\pi$ in polyatomic systems as in linear molecules", but they are convenient to describe the *local* shape of an orbital: **the language of VBT survives in MOT.**
 
@@ -102,10 +106,13 @@ This is the first example of the rule you will use all chapter: **the shape that
 > $h$ = order of the group. (3) Each $n_i$ is the number of LGOs of symmetry $i$.
 
 > [!example] $\mathrm{NH_3}$ ($C_{3v}$, $h=6$): the three H 1s give $a_1+e$
-> Characters of $\Gamma$ for $(E,2C_3,3\sigma_v)$: $(3,0,1)$. Then $n(A_1)=\tfrac16(3+0+3)=1$, $n(A_2)=\tfrac16(3+0-3)=0$, $n(E)=\tfrac16(6+0+0)=1$: **$\Gamma=a_1+e$**. N 2s and $2p_z$ are $a_1$, $2p_{x},2p_y$ are $e$.
+> - Characters of $\Gamma$ for $(E,2C_3,3\sigma_v)$: $(3,0,1)$. Then $n(A_1)=\tfrac16(3+0+3)=1$, $n(A_2)=\tfrac16(3+0-3)=0$, $n(E)=\tfrac16(6+0+0)=1$: **$\Gamma=a_1+e$**.
+> - N 2s and $2p_z$ are $a_1$, $2p_{x},2p_y$ are $e$.
 
 > [!example] $\mathrm{H_2O}$ ($C_{2v}$, $h=4$): the two H 1s give $a_1+b_1$
-> For $(E,C_2,\sigma_v(xz),\sigma_v'(yz))$, with the molecule in the $xz$ plane as on slides 47–48: $\Gamma=(2,0,2,0)$. Then $n(A_1)=\tfrac14(2+0+2+0)=1$, $n(A_2)=\tfrac14(2+0-2+0)=0$, $n(B_1)=\tfrac14(2-0+2-0)=1$, $n(B_2)=0$: **$\Gamma=a_1+b_1$** — the in-phase LGO $\mathrm{H_a+H_b}$ is $A_1$, the out-of-phase $\mathrm{H_a-H_b}$ is $B_1$ (slide 48's two rows of drawings). O contributes $2s$ ($a_1$), $2p_z$ ($a_1$), $2p_x$ ($b_1$, in the plane) and $2p_y$ ($b_2$, perpendicular to the plane; **no H LGO has this symmetry**).
+> - For $(E,C_2,\sigma_v(xz),\sigma_v'(yz))$, with the molecule in the $xz$ plane as on slides 47–48: $\Gamma=(2,0,2,0)$.
+> - Then $n(A_1)=\tfrac14(2+0+2+0)=1$, $n(A_2)=\tfrac14(2+0-2+0)=0$, $n(B_1)=\tfrac14(2-0+2-0)=1$, $n(B_2)=0$: **$\Gamma=a_1+b_1$** — the in-phase LGO $\mathrm{H_a+H_b}$ is $A_1$, the out-of-phase $\mathrm{H_a-H_b}$ is $B_1$ (slide 48's two rows of drawings).
+> - O contributes $2s$ ($a_1$), $2p_z$ ($a_1$), $2p_x$ ($b_1$, in the plane) and $2p_y$ ($b_2$, perpendicular to the plane; **no H LGO has this symmetry**).
 
 > [!example] $\mathrm{SF_6}$ ($O_h$): the six F $\sigma$ orbitals give $a_{1g}+e_g+t_{1u}$
 > $\Gamma_\sigma=(6,0,0,2,2,0,0,0,4,2)$ over the ten classes of $O_h$; the reduction gives one $a_{1g}$, one $e_g$ (two orbitals) and one $t_{1u}$ (three): $1+2+3=6$ ✓. S $3s$ is $a_{1g}$, S $3p$ is $t_{1u}$, and the S $3d$ would be $e_g+t_{2g}$ (not used on the slides).
@@ -113,9 +120,14 @@ This is the first example of the rule you will use all chapter: **the shape that
 ## 4. $\mathrm{NH_3}$
 <span class="scope-taught">taught</span> *slides 43–44* · <span class="scope-extra-book">extra · book</span> *S&A [[Shriver and Atkins Inorganic Chemistry 5th Ed.pdf#page=79|PDF p.79]]*
 
-**Construction (slide 43).** N $2s$ and $2p_z$ with the three H 1s ($a_1$ LGO) give **three $\sigma$ orbitals along the axis**, labelled $1a_1,2a_1,3a_1$. N $2p_x,2p_y$ combine with the $e$ pair of H combinations (the slide's shorthand is $\psi=c_1\chi_{N2p_x}+c_2(\chi_{H1sA}+\chi_{H1sB})$; the actual $e$ ligand combinations are $\tfrac1{\sqrt6}(2\chi_A-\chi_B-\chi_C)$, matching N $2p_x$ when H$_A$ lies along $x$, and $\tfrac1{\sqrt2}(\chi_B-\chi_C)$, matching $2p_y$; the totally symmetric $\tfrac1{\sqrt3}(\chi_A+\chi_B+\chi_C)$ is the $a_1$ one) to give the **doubly degenerate bonding pair $1e$ and antibonding pair $2e$**. 7 MOs from 4 + 3 = 7 AOs. **Eight electrons fill the MOs in order of energy:** $1a_1^2\,1e^4\,2a_1^2$.
+- **Construction (slide 43).** N $2s$ and $2p_z$ with the three H 1s ($a_1$ LGO) give **three $\sigma$ orbitals along the axis**, labelled $1a_1,2a_1,3a_1$.
+- N $2p_x,2p_y$ combine with the $e$ pair of H combinations (the slide's shorthand is $\psi=c_1\chi_{N2p_x}+c_2(\chi_{H1sA}+\chi_{H1sB})$; the actual $e$ ligand combinations are $\tfrac1{\sqrt6}(2\chi_A-\chi_B-\chi_C)$, matching N $2p_x$ when H$_A$ lies along $x$, and $\tfrac1{\sqrt2}(\chi_B-\chi_C)$, matching $2p_y$; the totally symmetric $\tfrac1{\sqrt3}(\chi_A+\chi_B+\chi_C)$ is the $a_1$ one) to give the **doubly degenerate bonding pair $1e$ and antibonding pair $2e$**. 7 MOs from 4 + 3 = 7 AOs.
+- **Eight electrons fill the MOs in order of energy:** $1a_1^2\,1e^4\,2a_1^2$.
 
-**The photoelectron spectrum (slide 44).** The actual orbital energies can be found by computation or by **photoelectron spectroscopy**: He I radiation (21.2 eV) ejects an electron from each filled MO and the ionisation energy is the orbital energy (Koopmans' theorem). **The 11 eV and 16 eV peaks are assigned to $2a_1$ and $1e$**; the $1a_1$ is out of range of the 21 eV radiation (it is near 27 eV, an N 2s-like level). The **HOMO is $2a_1$**: largely confined to the N atom and makes only a small contribution to bonding, *consistent with the fact that the lone pairs play a considerable role in determining the shape of the molecule*. The **vibrational structure** of the 11 eV band comes from the shape change on removing a lone-pair electron: NH$_3^+$ is planar, NH$_3$ pyramidal.
+- **The photoelectron spectrum (slide 44).** The actual orbital energies can be found by computation or by **photoelectron spectroscopy**: He I radiation (21.2 eV) ejects an electron from each filled MO and the ionisation energy is the orbital energy (Koopmans' theorem).
+- **The 11 eV and 16 eV peaks are assigned to $2a_1$ and $1e$**; the $1a_1$ is out of range of the 21 eV radiation (it is near 27 eV, an N 2s-like level).
+- The **HOMO is $2a_1$**: largely confined to the N atom and makes only a small contribution to bonding, *consistent with the fact that the lone pairs play a considerable role in determining the shape of the molecule*.
+- The **vibrational structure** of the 11 eV band comes from the shape change on removing a lone-pair electron: NH$_3^+$ is planar, NH$_3$ pyramidal.
 
 > [!key] What the diagram says in words
 > * Three of the N–H *bonds* live in $1a_1$ (one bonding, spread over all three H) and $1e$ (the other two): **6 electrons in bonding MOs over 3 bonds: bond order 1 each**, exactly the Lewis picture.
@@ -128,19 +140,28 @@ This is the first example of the rule you will use all chapter: **the shape that
 ## 5. Hypervalence in the MO picture: $\mathrm{SF_6}$
 <span class="scope-taught">taught</span> *slide 45* · <span class="scope-extra-beyond">extra · beyond</span> *bond order*
 
-VBT explains hypervalence by invoking $d$ orbitals ([[12-Inorganic-Chemistry/Concepts/Hypervalence|Hypervalence]], CH01 §6). In MO theory it is easy *without* them. In the octahedron the six F ligands give six LGOs, one **non-degenerate** ($a_{1g}$), one **doubly degenerate** ($e_g$), one **triply degenerate** ($t_{1u}$). S $3s$ interacts with the $a_{1g}$ LGO to give **one bonding and one non-bonding** orbital in the slide's wording (strictly the second is the *antibonding* $2a_{1g}^*$); S $3p$ interacts with the $t_{1u}$ set to give **two triply degenerate sets** ($1t_{1u}$ bonding, $2t_{1u}^*$ antibonding). *There is no S orbital to match the $e_g$ LGOs, so they are non-bonding.* **The 12 valence electrons** of $\mathrm{SF_6}$ ($6$ from S + $6\times1$ from F) occupy the bonding ($1a_{1g},1t_{1u}$) and non-bonding ($1e_g$) MOs and **all antibonding MOs are empty, so the molecule is stable.** (The slide labels these $1a_1,1t_1,1e$; the standard $O_h$ labels $a_{1g},t_{1u},e_g$ are used here.)
+- VBT explains hypervalence by invoking $d$ orbitals ([[12-Inorganic-Chemistry/Concepts/Hypervalence|Hypervalence]], CH01 §6).
+- In MO theory it is easy *without* them.
+- In the octahedron the six F ligands give six LGOs, one **non-degenerate** ($a_{1g}$), one **doubly degenerate** ($e_g$), one **triply degenerate** ($t_{1u}$).
+- S $3s$ interacts with the $a_{1g}$ LGO to give **one bonding and one non-bonding** orbital in the slide's wording (strictly the second is the *antibonding* $2a_{1g}^*$); S $3p$ interacts with the $t_{1u}$ set to give **two triply degenerate sets** ($1t_{1u}$ bonding, $2t_{1u}^*$ antibonding).
+- *There is no S orbital to match the $e_g$ LGOs, so they are non-bonding.* **The 12 valence electrons** of $\mathrm{SF_6}$ ($6$ from S + $6\times1$ from F) occupy the bonding ($1a_{1g},1t_{1u}$) and non-bonding ($1e_g$) MOs and **all antibonding MOs are empty, so the molecule is stable.** (The slide labels these $1a_1,1t_1,1e$; the standard $O_h$ labels $a_{1g},t_{1u},e_g$ are used here.)
 
 > [!derivation] Derivation · How many S–F bonds is that? (🔵)
 > **1.** Electrons in the **bonding** MOs: $2$ ($1a_{1g}$) $+\,6$ ($1t_{1u}$) $=8$, shared over **six** S–F bonds: $\tfrac{8}{2\times6}=\mathbf{0.67}$ electron pairs per S–F bond.
 >
-> **2.** The Lewis octet-expanded picture puts 12 electrons in 6 bonds (order 1). MO theory says: **four bonding MOs (not six) hold the bonding electrons; the four-orbital limit is the octet rule**, and the "extra" bonds are three-centre $\mathrm{F{-}S{-}F}$ bonds of fractional order. Hypervalence is a **delocalisation effect**, not an expanded octet, which is why period-2 elements ($\mathrm{NF_6^-}$ does not exist; no $2d$ shell, small size) are rarely hypervalent.
+> **2.** The Lewis octet-expanded picture puts 12 electrons in 6 bonds (order 1).
+>
+> - MO theory says: **four bonding MOs (not six) hold the bonding electrons; the four-orbital limit is the octet rule**, and the "extra" bonds are three-centre $\mathrm{F{-}S{-}F}$ bonds of fractional order.
+> - Hypervalence is a **delocalisation effect**, not an expanded octet, which is why period-2 elements ($\mathrm{NF_6^-}$ does not exist; no $2d$ shell, small size) are rarely hypervalent.
 
 ## 6. $\mathrm{H_2O}$
 <span class="scope-taught">taught</span> *slides 46–52* (all image-only; the text below reads the pictures) · <span class="scope-extra-beyond">extra · beyond</span> *the PES assignment and the lone-pair story*
 
 **The set-up (slides 46–48).** Split the molecule into **oxygen** (one $2s$, three $2p$) and the **two hydrogens**; classify everything in $C_{2v}$ (slide 47's character table: rows $A_1$ (1,1,1,1), $A_2$ (1,1,−1,−1), $B_1$ (1,−1,1,−1), $B_2$ (1,−1,−1,1) over $E,C_2,\sigma_v(xz),\sigma_v'(yz)$). The O $2p_y$ is **$B_2$**, $2p_x$ **$B_1$**, $2p_z$ and $2s$ **$A_1$** (slide 47's coloured $p$-orbital rows); the two-hydrogen combinations are **$H_a+H_b$: $A_1$** and **$H_a-H_b$: $B_1$** (slide 48), the *LGOs*.
 
-**The diagram (slides 49–52, built up step by step).** Slide 49 places the O orbitals (left: three $p$ levels and the $2s$ below, $A_1$) and the LGOs (right: $B_1$ above $A_1$). Slide 50 mixes the three $A_1$ orbitals (O 2s, O $2p_z$, $H_a+H_b$): three MOs **$2A_1$ (lowest), $3A_1$, $4A_1$ (highest)**; slide 51 mixes the two $B_1$ orbitals (O $2p_x$ and $H_a-H_b$): **$1B_1$ (bonding), $2B_1$ (antibonding)**; the O $2p_y$ ($B_2$) has no partner and stays as the **non-bonding $1B_2$**. Slide 52 assembles the six MOs.
+- **The diagram (slides 49–52, built up step by step).** Slide 49 places the O orbitals (left: three $p$ levels and the $2s$ below, $A_1$) and the LGOs (right: $B_1$ above $A_1$).
+- Slide 50 mixes the three $A_1$ orbitals (O 2s, O $2p_z$, $H_a+H_b$): three MOs **$2A_1$ (lowest), $3A_1$, $4A_1$ (highest)**; slide 51 mixes the two $B_1$ orbitals (O $2p_x$ and $H_a-H_b$): **$1B_1$ (bonding), $2B_1$ (antibonding)**; the O $2p_y$ ($B_2$) has no partner and stays as the **non-bonding $1B_2$**.
+- Slide 52 assembles the six MOs.
 
 | MO (slide labels) | Character | $\mathrm{IE}$ (eV, recalled) | Electrons |
 |---|---|---|---|
@@ -153,7 +174,10 @@ VBT explains hypervalence by invoking $d$ orbitals ([[12-Inorganic-Chemistry/Con
 (The slides' labelling places the molecule in the $xz$ plane; the common textbook convention puts it in the $yz$ plane and **swaps the labels $b_1\leftrightarrow b_2$**: the HOMO is then called $1b_1$. The *content* is the same: the HOMO is the pure $p$ orbital perpendicular to the plane.)
 
 > [!key] The two lone pairs of water are different
-> VSEPR draws two equivalent "rabbit-ear" lone pairs ($sp^3$). The MO picture (and the photoelectron spectrum: **separate bands at 12.6 eV and 14.7 eV**) says there is one **pure-$p$ lone pair** ($1B_2$, out of the plane, symmetric about it) and one **$s$-rich lone pair** ($3A_1$, in the plane). The two descriptions are equivalent for *total* energy and density (a unitary mixing of occupied orbitals does not change them) but only the MO ones are the *energy eigenstates* seen in spectroscopy. This is the same message as CH01's Coulson analysis of water (lone-pair hybrids 30 % $s$): the lone-pair orbitals are not $p$-pure on average, because the in-plane one carries the $s$.
+> - VSEPR draws two equivalent "rabbit-ear" lone pairs ($sp^3$).
+> - The MO picture (and the photoelectron spectrum: **separate bands at 12.6 eV and 14.7 eV**) says there is one **pure-$p$ lone pair** ($1B_2$, out of the plane, symmetric about it) and one **$s$-rich lone pair** ($3A_1$, in the plane).
+> - The two descriptions are equivalent for *total* energy and density (a unitary mixing of occupied orbitals does not change them) but only the MO ones are the *energy eigenstates* seen in spectroscopy.
+> - This is the same message as CH01's Coulson analysis of water (lone-pair hybrids 30 % $s$): the lone-pair orbitals are not $p$-pure on average, because the in-plane one carries the $s$.
 
 > [!pitfall] A lone pair is not an orbital you can "see" in the photoelectron spectrum as one peak
 > Koopmans' theorem gives one band per *canonical* MO, not one per Lewis lone pair. Water has two bands for its two Lewis lone pairs, and methane (§7) has two bands for its four equivalent C–H bonds.
@@ -167,7 +191,11 @@ VBT explains hypervalence by invoking $d$ orbitals ([[12-Inorganic-Chemistry/Con
 ## 8. Why is water bent? The Walsh idea (🔵)
 <span class="scope-extra-beyond">extra · beyond</span> *qualitative; the figure is conceptual*
 
-Follow the MO energies of $\mathrm{AH_2}$ as the $\mathrm{H{-}A{-}H}$ angle closes from 180° to 90°. The orbitals that gain **$s$-character** or lose antibonding overlap fall in energy; those that lose bonding overlap rise. For a 4-electron molecule ($\mathrm{BeH_2}$) the occupied $\sigma_g,\sigma_u$ are best at 180°: linear. For **8 electrons** ($\mathrm{H_2O}$) the additional pair sits in the orbital that was the pure $p_z$ (non-bonding, $\pi_u$) at 180° and becomes the $s$-mixed $3a_1$ on bending: **it drops sharply in energy**, outweighing the rise of the others: **bent**. For $\mathrm{AH_2}$ with 5–6 electrons the optimum is intermediate, 130°–120° (e.g. $\mathrm{BH_2}$, $\mathrm{CH_2}$ singlet). The bent shape and its angle follow from filling the right orbitals, **not** from lone-pair repulsion alone ([[VSEPR Model]] gets the same shape by a different route).
+- Follow the MO energies of $\mathrm{AH_2}$ as the $\mathrm{H{-}A{-}H}$ angle closes from 180° to 90°. The orbitals that gain **$s$-character** or lose antibonding overlap fall in energy; those that lose bonding overlap rise.
+- For a 4-electron molecule ($\mathrm{BeH_2}$) the occupied $\sigma_g,\sigma_u$ are best at 180°: linear.
+- For **8 electrons** ($\mathrm{H_2O}$) the additional pair sits in the orbital that was the pure $p_z$ (non-bonding, $\pi_u$) at 180° and becomes the $s$-mixed $3a_1$ on bending: **it drops sharply in energy**, outweighing the rise of the others: **bent**.
+- For $\mathrm{AH_2}$ with 5–6 electrons the optimum is intermediate, 130°–120° (e.g. $\mathrm{BH_2}$, $\mathrm{CH_2}$ singlet).
+- The bent shape and its angle follow from filling the right orbitals, **not** from lone-pair repulsion alone ([[VSEPR Model]] gets the same shape by a different route).
 
 ## Map of this chapter
 > [!connection] How CH03 connects

@@ -14,7 +14,12 @@ $$\Delta x \approx a$$
 
 $$\sin\theta = \lambda / a$$
 
-$$\Delta p_x \approx p \sin\theta = (h/\lambda)(\lambda/a) = h/a$$
+$$
+\begin{aligned}
+\Delta p_x \approx p \sin\theta&=(h/\lambda)(\lambda/a)\\
+&=h/a
+\end{aligned}
+$$
 
 $$\Delta x \Delta p_x \approx a \cdot (h/a) = h$$
 

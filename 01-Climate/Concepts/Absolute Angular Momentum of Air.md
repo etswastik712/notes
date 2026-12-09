@@ -24,9 +24,13 @@ tags: [subject/climate, type/concept, taught, extra/book, src/suhas-post, src/bo
 > The first term is carried by the rotating Earth, the second by the wind. Absent torques (pressure and friction), $A$ is conserved following a parcel.
 
 > [!intuition] The ice skater
-> Pull the arms in and you spin faster. A parcel moving poleward has its "arms" (distance $a\cos\varphi$ from the axis) pulled in, so it must gain eastward speed; moving equatorward, it lags and drifts west. In both cases it ends to the **right** of its path in the NH: this *is* the Coriolis effect ([[CL12 Rotating Frames and the Coriolis Force]] §4.3).
+> - Pull the arms in and you spin faster.
+> - A parcel moving poleward has its "arms" (distance $a\cos\varphi$ from the axis) pulled in, so it must gain eastward speed; moving equatorward, it lags and drifts west.
+> - In both cases it ends to the **right** of its path in the NH: this *is* the Coriolis effect ([[CL12 Rotating Frames and the Coriolis Force]] §4.3).
 
-**Ring of air from the equator** (frictionless upper branch, $u=0$ at the equator, $A_0=\Omega a^2$): $u(\varphi)=\Omega a\sin^2\varphi/\cos\varphi$ = 14, 58, 134 m s⁻¹ at 10°, 20°, 30° (the book rounds the last to 130); 329 at 45°; $\to\infty$ at the pole. So a single pole-to-pole cell cannot exist ([[CL11 Mean Meridional Circulation and Angular Momentum]]). **Equatorward** from 30° N at rest: $u=\Omega a(\cos^2\varphi_0-1)=-116$ m s⁻¹.
+- **Ring of air from the equator** (frictionless upper branch, $u=0$ at the equator, $A_0=\Omega a^2$): $u(\varphi)=\Omega a\sin^2\varphi/\cos\varphi$ = 14, 58, 134 m s⁻¹ at 10°, 20°, 30° (the book rounds the last to 130); 329 at 45°; $\to\infty$ at the pole.
+- So a single pole-to-pole cell cannot exist ([[CL11 Mean Meridional Circulation and Angular Momentum]]).
+- **Equatorward** from 30° N at rest: $u=\Omega a(\cos^2\varphi_0-1)=-116$ m s⁻¹.
 
 Differentiating gives $\mathrm Du/\mathrm Dt=2\Omega\sin\varphi\,v+uv\tan\varphi/a$: the Coriolis term plus a curvature term.
 

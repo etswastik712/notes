@@ -16,7 +16,11 @@ tags: [subject/probability, type/concept, extra/book, src/lecture-notes, status/
 > 🟡 **extra · book:** AI notes Example 2.8 and §1.5 (Lyapunov); Ross Ch. 8.
 
 > [!theorem] Theorem · Central Limit Theorem
-> For iid $X_i$ with mean $\mu$ and variance $\sigma^2>0$: $S_n^*=\frac{\sum X_i-n\mu}{\sigma\sqrt n}\xrightarrow{d}N(0,1)$.
+> For iid $X_i$ with mean $\mu$ and variance $\sigma^2>0$:
+>
+> $$
+> S_n^*=\frac{\sum X_i-n\mu}{\sigma\sqrt n}\xrightarrow{d}N(0,1).
+> $$
 
 > [!intuition] In one picture
 > Sums of many small independent pieces look normal, whatever the pieces look like.

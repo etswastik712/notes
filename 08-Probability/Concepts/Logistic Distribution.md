@@ -16,13 +16,21 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 > 🟢 **taught:** [[week1_mt2113.pdf#page=4|week 1 p.4 (pdf, cdf)]], [[week1_mt2113.pdf#page=5|p.5 (mean)]].
 
 > [!definition] Definition
-> $f(x)=\frac{e^x}{(1+e^x)^2}$, $F(x)=\frac{e^x}{1+e^x}$, symmetric about 0; $E[X]=0$, $\mathrm{Var}[X]=\frac{\pi^2}3=3.290$.
+> $f(x)=\frac{e^x}{(1+e^x)^2}$, $F(x)=\frac{e^x}{1+e^x}$, symmetric about 0; $E[X]=0$,
+>
+> $$
+> \begin{aligned}
+> \mathrm{Var}[X]&=\frac{\pi^2}3\\
+> &=3.290
+> \end{aligned}.
+> $$
 
 > [!intuition] In one picture
 > A bell-shaped law whose cdf is the logistic curve $\frac{e^x}{1+e^x}$.
 
 ## Checks
-Substitute $u=1+e^x$ to get $\int f=\int_1^\infty u^{-2}du=1$ and $F(x)=1-\frac1{1+e^x}$. $f(-x)=f(x)$, so $\int xf=0$ (odd integrand). Median 0; $P[X>1]=\frac1{1+e}=0.269$. The variance $\frac{\pi^2}3$ is a numerical result (simulation $3.292$).
+- Substitute $u=1+e^x$ to get $\int f=\int_1^\infty u^{-2}du=1$ and $F(x)=1-\frac1{1+e^x}$. $f(-x)=f(x)$, so $\int xf=0$ (odd integrand).
+- Median 0; $P[X>1]=\frac1{1+e}=0.269$. The variance $\frac{\pi^2}3$ is a numerical result (simulation $3.292$).
 
 Used in: [[PR05 Continuous Random Variables]]. Related: [[Probability Density Function]] · [[Normal Distribution]] · [[Cumulative Distribution Function]].
 

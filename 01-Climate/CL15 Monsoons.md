@@ -18,7 +18,10 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/suha
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!note] Neena 2025 cross-reference (2026-11-13)
-> The 2025 course (Neena) covered this ground too: Neena 2025 **L18–L19** (atmospheric general circulation) for the circulation background (`earth-and-climate/climate/lecture-notes-slides/ec2113_neena`, PDFs listed in [[Climate - Course Map]]). This chapter is built from **this year's** Argha/Suhas material, which stays primary here. In the earlier new-source comparison (PROGRESS, 2026-11-07) those lectures were judged to **repeat** this chapter's content; **no Neena-specific content has been added to this chapter** beyond this pointer, and it has **not been re-read line by line** for differences (L18-L19). Where a Neena lecture was found to add material, it is added and labelled in the chapter that needed it (for example CL10 §7).
+> - The 2025 course (Neena) covered this ground too: Neena 2025 **L18–L19** (atmospheric general circulation) for the circulation background (`earth-and-climate/climate/lecture-notes-slides/ec2113_neena`, PDFs listed in [[Climate - Course Map]]).
+> - This chapter is built from **this year's** Argha/Suhas material, which stays primary here.
+> - In the earlier new-source comparison (PROGRESS, 2026-11-07) those lectures were judged to **repeat** this chapter's content; **no Neena-specific content has been added to this chapter** beyond this pointer, and it has **not been re-read line by line** for differences (L18-L19).
+> - Where a Neena lecture was found to add material, it is added and labelled in the chapter that needed it (for example CL10 §7).
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
 > 🟢 **In syllabus (taught)**
@@ -43,13 +46,21 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/suha
 ## 1. What is a monsoon?
 <span class="scope-taught">taught</span> *Suhas 22 Oct p25–26, 30–31; 21 Oct p17–19* · <span class="scope-extra-book">extra · book</span> *Webster & Fasullo p.151; Hartmann §6.5.1, p.183*
 
-The word comes from the Arabic *mausim*, "season". A **monsoon** is a regular **seasonal change in wind speed and direction**, accompanied by a shift between very dry and very rainy conditions ([[22nd Oct.pdf#page=25|22 Oct p25]]: "seasonal variations in the wind speed and direction"). The slide lists the systems: **South Asian (Indian), Australian, North American, South American and African** monsoons ([[22nd Oct.pdf#page=26|p26]]), and shows the 850 hPa winds, 200 hPa streamlines and outgoing longwave radiation (a convection proxy) for each ([[22nd Oct.pdf#page=30|p30–31]]; the clean copy is [[22nd Oct CliSci slides.pdf#page=31|CliSci p31]]). The same pattern appears on the 850 hPa map shown on 21 Oct ([[21st Oct.pdf#page=19|p19]], "monsoon winds").
+- The word comes from the Arabic *mausim*, "season".
+- A **monsoon** is a regular **seasonal change in wind speed and direction**, accompanied by a shift between very dry and very rainy conditions ([[22nd Oct.pdf#page=25|22 Oct p25]]: "seasonal variations in the wind speed and direction").
+- The slide lists the systems: **South Asian (Indian), Australian, North American, South American and African** monsoons ([[22nd Oct.pdf#page=26|p26]]), and shows the 850 hPa winds, 200 hPa streamlines and outgoing longwave radiation (a convection proxy) for each ([[22nd Oct.pdf#page=30|p30–31]]; the clean copy is [[22nd Oct CliSci slides.pdf#page=31|CliSci p31]]).
+- The same pattern appears on the 850 hPa map shown on 21 Oct ([[21st Oct.pdf#page=19|p19]], "monsoon winds").
 
 > [!intuition] A sea breeze with a seasonal clock
-> On a sunny afternoon the land warms faster than the sea, the air above it rises, and a cool breeze blows in from the sea: a **sea breeze**. At night it reverses. A monsoon is the same idea stretched out: the *continent* warms for a whole summer, the air is drawn in from the *ocean* for months, and because the inflow has travelled thousands of kilometres over warm water it arrives loaded with vapour, enough to rain for a season. Two things must be added to the sea-breeze picture: **rotation** (the scale is too big to ignore it, §4) and **moisture** (the latent heat of the rain becomes the engine, §5).
+> - On a sunny afternoon the land warms faster than the sea, the air above it rises, and a cool breeze blows in from the sea: a **sea breeze**.
+> - At night it reverses.
+> - A monsoon is the same idea stretched out: the *continent* warms for a whole summer, the air is drawn in from the *ocean* for months, and because the inflow has travelled thousands of kilometres over warm water it arrives loaded with vapour, enough to rain for a season.
+> - Two things must be added to the sea-breeze picture: **rotation** (the scale is too big to ignore it, §4) and **moisture** (the latent heat of the rain becomes the engine, §5).
 
 > [!example] Why rotation matters for a monsoon but hardly for a sea breeze 🔵
-> The Rossby number $\mathrm{Ro}=U/(fL)$ ([[CL13 Horizontal Motion - Geostrophic Balance and Friction]]) compares the acceleration with the Coriolis term. Sea breeze at 30° N: $U=5$ m s⁻¹, $L=30$ km, $f=7.3\times10^{-5}$ s⁻¹: $\mathrm{Ro}\approx2.3$, rotation is weak. Monsoon at 15° N: $U=10$ m s⁻¹, $L=3000$ km, $f=3.8\times10^{-5}$ s⁻¹: $\mathrm{Ro}\approx0.09\ll1$: rotation dominates the large-scale flow, **except** right at the equator where $f\to0$.
+> - The Rossby number $\mathrm{Ro}=U/(fL)$ ([[CL13 Horizontal Motion - Geostrophic Balance and Friction]]) compares the acceleration with the Coriolis term.
+> - Sea breeze at 30° N: $U=5$ m s⁻¹, $L=30$ km, $f=7.3\times10^{-5}$ s⁻¹: $\mathrm{Ro}\approx2.3$, rotation is weak.
+> - Monsoon at 15° N: $U=10$ m s⁻¹, $L=3000$ km, $f=3.8\times10^{-5}$ s⁻¹: $\mathrm{Ro}\approx0.09\ll1$: rotation dominates the large-scale flow, **except** right at the equator where $f\to0$.
 
 **Features of a monsoon** (Webster & Fasullo 2003, [[Dynamical_theory_of_Monsoon_Webster.pdf#page=1|p.151]]):
 - In summer, **low-level winds blow towards the heated continent**, away from the cooler ocean of the winter hemisphere; in the **upper troposphere the flow is reversed**.
@@ -70,7 +81,10 @@ The word comes from the Arabic *mausim*, "season". A **monsoon** is a regular **
 ## 2. The Indian monsoon: rain, orography and the annual cycle
 <span class="scope-taught">taught</span> *Suhas 22 Oct p27–29* · <span class="scope-extra-book">extra · book</span> *Hartmann pp.183–184 & Fig. 6.21; Webster & Fasullo p.156* · <span class="scope-extra-beyond">extra · beyond</span> *rain-rate estimate derived here*
 
-**What the slides show.** January and July maps of precipitation (mm per month) with winds over South Asia ([[22nd Oct.pdf#page=27|p27]]; Hartmann's version is Fig. 6.21, [[Large-scale_patterns_Hartmann.pdf#page=6|p.185]]). Text on the slide: the **west coast of India, north-east India (Meghalaya) and the west coast of Burma** receive large amounts of precipitation. Next slide ([[22nd Oct.pdf#page=28|p28]]): "regional distribution of monsoon precipitation is strongly influenced by **orography**" (relief map of the Himalaya, Western Ghats and Burma ranges, and a schematic of air rising over a mountain). Then the **annual cycle of rainfall over India** ([[22nd Oct.pdf#page=29|p29]]): a bar chart with a single, bell-shaped maximum in mid-summer (July–August) and very little rain in winter.
+- **What the slides show.** January and July maps of precipitation (mm per month) with winds over South Asia ([[22nd Oct.pdf#page=27|p27]]; Hartmann's version is Fig. 6.21, [[Large-scale_patterns_Hartmann.pdf#page=6|p.185]]).
+- Text on the slide: the **west coast of India, north-east India (Meghalaya) and the west coast of Burma** receive large amounts of precipitation.
+- Next slide ([[22nd Oct.pdf#page=28|p28]]): "regional distribution of monsoon precipitation is strongly influenced by **orography**" (relief map of the Himalaya, Western Ghats and Burma ranges, and a schematic of air rising over a mountain).
+- Then the **annual cycle of rainfall over India** ([[22nd Oct.pdf#page=29|p29]]): a bar chart with a single, bell-shaped maximum in mid-summer (July–August) and very little rain in winter.
 
 In winter the situation reverses: the Himalaya cool dramatically, air flows from land to the Indian Ocean at low levels, and India has a dry season (Hartmann p.183). The switch from dry to wet is **abrupt**, at monsoon onset, typically around the middle of June in Hartmann's account; the date of onset, the intensity and duration of the rains vary from year to year and decide flood or drought (p.184).
 
@@ -78,10 +92,14 @@ In winter the situation reverses: the Himalaya cool dramatically, air flows from
 > Hartmann says onset is "typically around the middle of June"; Webster & Fasullo (p.154) say "late May or early June" for the sudden onset over South Asia. The difference is largely *where* onset is defined: the operational onset over the southern tip (Kerala) is about 1 June, and the rains reach central and north-west India weeks later (India Meteorological Department normals; `[verify]` the current dates before quoting them in an exam answer).
 
 ### Orographic precipitation
-Monsoon air arrives at the coast warm and moist, and the mountains force it **up**. Rising air expands and cools: at the dry adiabatic rate $\Gamma_d=g/c_p\approx9.8$ K km⁻¹ ([[Dry Adiabatic Lapse Rate]]) until it is saturated, at the **lifting condensation level** $z_{\rm LCL}\approx125\ \mathrm{m\,K^{-1}}\times(T-T_d)$; above it the parcel cools more slowly, along the **moist adiabat**, and the vapour in excess of saturation condenses ([[Clausius-Clapeyron Relation]], [[Atmospheric Stability]]). On the lee side the air descends, warms and dries: a **rain shadow** (Hartmann p.186: the Gobi, the Patagonian desert, the Deccan interior).
+- Monsoon air arrives at the coast warm and moist, and the mountains force it **up**.
+- Rising air expands and cools: at the dry adiabatic rate $\Gamma_d=g/c_p\approx9.8$ K km⁻¹ ([[Dry Adiabatic Lapse Rate]]) until it is saturated, at the **lifting condensation level** $z_{\rm LCL}\approx125\ \mathrm{m\,K^{-1}}\times(T-T_d)$; above it the parcel cools more slowly, along the **moist adiabat**, and the vapour in excess of saturation condenses ([[Clausius-Clapeyron Relation]], [[Atmospheric Stability]]).
+- On the lee side the air descends, warms and dries: a **rain shadow** (Hartmann p.186: the Gobi, the Patagonian desert, the Deccan interior).
 
 > [!intuition] The wet sponge
-> Squeeze a wet sponge and water comes out. Lifting air over a mountain "squeezes" it: the lower the temperature, the less vapour it can hold ([[Clausius-Clapeyron Relation]]: ≈ 7 % less per kelvin), so the excess has to leave as cloud droplets and rain. Once the air has gone over the top it is a dry sponge: the lee side stays dry.
+> - Squeeze a wet sponge and water comes out.
+> - Lifting air over a mountain "squeezes" it: the lower the temperature, the less vapour it can hold ([[Clausius-Clapeyron Relation]]: ≈ 7 % less per kelvin), so the excess has to leave as cloud droplets and rain.
+> - Once the air has gone over the top it is a dry sponge: the lee side stays dry.
 
 > [!example] Worked example 🔵: how much rain from a mountain wall?
 > Take boundary-layer air at $T=27$ °C, $p=1000$ hPa, RH $=85$ %: mixing ratio $q_0=19.5$ g kg⁻¹, dew point 24.3 °C, so $z_{\rm LCL}\approx125\times(27-24.3)=340$ m (the parcel calculation in `fig_cl15_orographic.py` gives 340 m ✓).
@@ -93,7 +111,10 @@ Monsoon air arrives at the coast warm and moist, and the mountains force it **up
 > | 1500 m | 19.1 °C | 2.74 g kg⁻¹ | 78 mm day⁻¹ |
 > | 2000 m | 17.1 °C | 3.88 g kg⁻¹ | 111 mm day⁻¹ |
 >
-> The rain rate assumes a layer of depth $D=1500$ m moving at $U=10$ m s⁻¹ over a windward slope of length $L=50$ km: $P=\rho U D\,\Delta q/L$ (kg m⁻² s⁻¹, ×86 400 for mm per day). At 1000 m: $1.1\times10\times1500\times1.58\times10^{-3}/(5\times10^{4})=5.2\times10^{-4}$ kg m⁻² s⁻¹ $=45$ mm day⁻¹. This is an **upper bound** (no evaporation, perfect efficiency), but it shows why the windward slopes of the Western Ghats and Meghalaya, which lift the air by a kilometre or more, receive metres of rain in a season (45 mm day⁻¹ for 120 days is 5.4 m). The rain rate is linear in the wind speed ($U$ doubled gives twice the rain), and zero below the condensation level.
+> - The rain rate assumes a layer of depth $D=1500$ m moving at $U=10$ m s⁻¹ over a windward slope of length $L=50$ km: $P=\rho U D\,\Delta q/L$ (kg m⁻² s⁻¹, ×86 400 for mm per day).
+> - At 1000 m: $1.1\times10\times1500\times1.58\times10^{-3}/(5\times10^{4})=5.2\times10^{-4}$ kg m⁻² s⁻¹ $=45$ mm day⁻¹.
+> - This is an **upper bound** (no evaporation, perfect efficiency), but it shows why the windward slopes of the Western Ghats and Meghalaya, which lift the air by a kilometre or more, receive metres of rain in a season (45 mm day⁻¹ for 120 days is 5.4 m).
+> - The rain rate is linear in the wind speed ($U$ doubled gives twice the rain), and zero below the condensation level.
 
 ![[fig_cl15_orographic.png|860]]
 *Figure CL15.1. Left: the parcel cools along the dry adiabat to the condensation level (340 m) and then more slowly along the moist adiabat. Middle: its water vapour is constant until then, then decreases. Right: the resulting windward-slope rain rate. See: the rain rate is zero below 340 m and rises steadily with the lift (script `fig_cl15_orographic.py`; illustrative parcel numbers, not observations).*
@@ -111,7 +132,9 @@ Suhas's explanation on 22 Oct is qualitative and drawn by hand: a Sun over a con
 
 The surface layer heats according to the flux divergence in it (Webster Eq. [1]):
 $$\frac{\mathrm dT}{\mathrm dt}=-\frac{1}{\rho c_p}\frac{\mathrm dF}{\mathrm dz}\approx\frac{F_{z=0}}{\rho c_p\,\Delta z},$$
-with the surface flux $F_{z=0}=I_{\rm net}-H_s-H_e$ (net radiation minus sensible and latent heat loss; Eqs. [2]–[3]). Two factors make land respond more: the **specific heat** is lower (dry land ≈ 1300 vs 4218 J kg⁻¹ K⁻¹ for water: a factor ≈ 3–4), and above all the **active depth** $\Delta z$ is tiny: the soil is opaque and conducts heat slowly, so the seasonal signal reaches only about **1 m**, whereas sunlight penetrates the ocean to an e-folding depth of ≈ 10 m and wind mixing spreads the heat deeper. Dry land even has the higher albedo (20–40 % vs ≈ 10 %), so it absorbs *less* sunlight, yet it still warms faster: the small heat capacity of a shallow layer wins. (Halley, 1686, was the first to propose this differential heating of land and sea as the cause of monsoons.)
+- with the surface flux $F_{z=0}=I_{\rm net}-H_s-H_e$ (net radiation minus sensible and latent heat loss; Eqs. [2]–[3]).
+- Two factors make land respond more: the **specific heat** is lower (dry land ≈ 1300 vs 4218 J kg⁻¹ K⁻¹ for water: a factor ≈ 3–4), and above all the **active depth** $\Delta z$ is tiny: the soil is opaque and conducts heat slowly, so the seasonal signal reaches only about **1 m**, whereas sunlight penetrates the ocean to an e-folding depth of ≈ 10 m and wind mixing spreads the heat deeper.
+- Dry land even has the higher albedo (20–40 % vs ≈ 10 %), so it absorbs *less* sunlight, yet it still warms faster: the small heat capacity of a shallow layer wins. (Halley, 1686, was the first to propose this differential heating of land and sea as the cause of monsoons.)
 
 > [!derivation]- Derivation · Seasonal response of a slab (periodic steady state)
 > **1.** Let $T$ be the departure from the annual mean, $C=\rho c_p\Delta z$ the heat capacity per unit area, $\lambda=4\varepsilon\sigma T_0^3\approx3.3$ W m⁻² K⁻¹ the linearised loss ([[Planck Sensitivity]], with $\varepsilon=0.6$, $T_0=289$ K) and $F_0\cos\omega(t-t_s)$ the seasonal forcing (maximum at the solstice $t_s$):
@@ -132,7 +155,9 @@ with the surface flux $F_{z=0}=I_{\rm net}-H_s-H_e$ (net radiation minus sensibl
 *Figure CL15.2. Land and ocean slabs forced by the same seasonal flux ($F_0=50$ W m⁻², illustrative, not a measurement; only the ratios matter). See: land (orange) follows the Sun within a week; the 50 m ocean (blue) barely changes and lags by almost a quarter year. Script `fig_cl15_slab.py`.*
 
 > [!intuition] A thimble and a swimming pool
-> Put the same heater under a thimble of water and under a swimming pool. The thimble warms at once and cools at once; the pool hardly changes in a day and peaks long after the heater is turned down. Land is the thimble (1 m), the ocean the pool (tens of metres). So by May the continent is already hot while the sea is still cool: there is a **temperature difference exactly when the Sun moves north**. In winter the contrast reverses.
+> - Put the same heater under a thimble of water and under a swimming pool. The thimble warms at once and cools at once; the pool hardly changes in a day and peaks long after the heater is turned down.
+> - Land is the thimble (1 m), the ocean the pool (tens of metres). So by May the continent is already hot while the sea is still cool: there is a **temperature difference exactly when the Sun moves north**.
+> - In winter the contrast reverses.
 
 > [!pitfall] A 10 m ocean is too responsive
 > Webster notes that using the 10 m e-folding depth gives ocean temperature variations much larger than observed (our 5.4 K vs the observed 1–2 K); realistic amplitudes need a **deeper active layer** (here 50 m gives 1.2 K) because the ocean mixes and transports heat (§7).
@@ -145,7 +170,10 @@ with the surface flux $F_{z=0}=I_{\rm net}-H_s-H_e$ (net radiation minus sensibl
 >
 > $$\frac{\partial\ln p}{\partial z}=-\frac{g}{RT}.$$
 >
-> **2.** The rate at which pressure falls with height is **inversely proportional to the column temperature**: in warm air pressure falls more slowly. Integrate from the surface to $z_1$ for a mean column temperature $\bar T$: $p(z_1)=p(0)\,e^{-gz_1/R\bar T}$ ([[CL06 Hydrostatic Balance and Vertical Structure]]; the scale height $H=R\bar T/g$ is 7.76 km for 265 K and 8.05 km for 275 K: the warm column is 4 % "taller"). The difference between the warm (land, $T_w$) and cold (ocean, $T_c$) columns at height $z_1$ is Webster's Eq. [5]
+> **2.** The rate at which pressure falls with height is **inversely proportional to the column temperature**: in warm air pressure falls more slowly.
+>
+> - Integrate from the surface to $z_1$ for a mean column temperature $\bar T$: $p(z_1)=p(0)\,e^{-gz_1/R\bar T}$ ([[CL06 Hydrostatic Balance and Vertical Structure]]; the scale height $H=R\bar T/g$ is 7.76 km for 265 K and 8.05 km for 275 K: the warm column is 4 % "taller").
+> - The difference between the warm (land, $T_w$) and cold (ocean, $T_c$) columns at height $z_1$ is Webster's Eq. [5]
 >
 > $$\boxed{\Delta\ln p(z_1)=\frac{g\,z_1}{R}\Big(\frac{1}{T_c}-\frac{1}{T_w}\Big)+\Delta\ln p(0)}\tag{CL15.1}$$
 >
@@ -155,11 +183,24 @@ with the surface flux $F_{z=0}=I_{\rm net}-H_s-H_e$ (net radiation minus sensibl
 *Figure CL15.3. Left: two columns with equal surface pressure, 265 K and 275 K. Middle: pressure difference vs height for ΔT = 3, 6, 10 K (maximum 4.1, 8.2, 13.6 hPa at about 8 km). Right: the height above which the gradient is reversed when the warm column has a surface low (Eq. CL15.2). Script `fig_cl15_columns.py`.*
 
 > [!intuition] Two stacks of bricks and a spring
-> Imagine two columns of air, each holding the same weight at the bottom. Heat one: it expands, its upper layers rise (it is a *taller* column), and at any fixed height there is *more* air above that level in the warm column than in the cold one, so the pressure there is higher. Air aloft is pushed from the warm column towards the cold one. That removes mass from the warm column, so its **surface pressure falls**: a thermal low. Down below the surface pressure gradient points the other way, and air flows from the cold ocean into the warm land ("low pressure draws the air in"). This is exactly the hand-drawn picture: **L at the surface and H aloft over the warm column**.
+> - Imagine two columns of air, each holding the same weight at the bottom.
+> - Heat one: it expands, its upper layers rise (it is a *taller* column), and at any fixed height there is *more* air above that level in the warm column than in the cold one, so the pressure there is higher.
+> - Air aloft is pushed from the warm column towards the cold one. That removes mass from the warm column, so its **surface pressure falls**: a thermal low.
+> - Down below the surface pressure gradient points the other way, and air flows from the cold ocean into the warm land ("low pressure draws the air in").
+> - This is exactly the hand-drawn picture: **L at the surface and H aloft over the warm column**.
 
 > [!example] Worked example 🔵: how big is the pressure difference aloft?
 > $T_c=265$ K, $T_w=275$ K, equal surface pressure, $z_1=10$ km:
-> $\Delta\ln p=\dfrac{9.81\times10^4}{287}\Big(\dfrac1{265}-\dfrac1{275}\Big)=341.8\times1.372\times10^{-4}=0.0469$, so $p_w/p_c=e^{0.0469}=1.048$. With $p_c(10\ \mathrm{km})=275$ hPa the warm column has $p_w=289$ hPa: **13 hPa more**, in the sense that sends air from land to sea aloft.
+> $\Delta\ln p=\dfrac{9.81\times10^4}{287}\Big(\dfrac1{265}-\dfrac1{275}\Big)=341.8\times1.372\times10^{-4}=0.0469$, so
+>
+> $$
+> \begin{aligned}
+> p_w/p_c&=e^{0.0469}\\
+> &=1.048
+> \end{aligned}.
+> $$
+>
+> With $p_c(10\ \mathrm{km})=275$ hPa the warm column has $p_w=289$ hPa: **13 hPa more**, in the sense that sends air from land to sea aloft.
 
 **But the surface low undoes some of this.** Over the heated continent the surface pressure falls (by up to ≈ 20 hPa relative to the winter-hemisphere subtropics, Webster p.154), so $\Delta\ln p(0)<0$ and the sign of $\Delta\ln p(z_1)$ is no longer obvious. Setting (CL15.1) to zero gives the height above which the upper-level gradient is **reversed**:
 
@@ -168,12 +209,18 @@ $$z^*=-\frac{R\,\Delta\ln p(0)}{g\,(1/T_c-1/T_w)}\ \ (\text{Webster's Eq. [6] re
 For $T_c=265$ K, $T_w=275$ K and a surface low of 10 hPa ($\Delta\ln p(0)=-0.0100$): $z^*=287\times0.0100/(9.81\times1.372\times10^{-4})=2.1$ km. With a 20 hPa low it is 4.3 km; to bring $z^*$ down to the mid-troposphere (5.5 km) with a 10 hPa low needs only $\Delta T=3.8$ K.
 
 > [!extra-book]+ 🟡 Extra (book): a threshold, and the sudden onset
-> Webster & Fasullo point out that (CL15.2) is a **threshold**: until the mean temperature of the warm column exceeds that of the cold column by enough, there is no reversed gradient aloft and no deep circulation. They suggest this may explain the **sudden onset** of the South Asian monsoon in late May or early June, when deep convection and heavy rain begin (p.154). In their Fig. 2 (panels (i) circulation, (ii) temperature profiles, (iii) mass distribution in the columns, (iv) pressure vs height) the dry and the moist cases are compared; the moist monsoon fills the whole troposphere (§5).
+> - Webster & Fasullo point out that (CL15.2) is a **threshold**: until the mean temperature of the warm column exceeds that of the cold column by enough, there is no reversed gradient aloft and no deep circulation.
+> - They suggest this may explain the **sudden onset** of the South Asian monsoon in late May or early June, when deep convection and heavy rain begin (p.154).
+> - In their Fig. 2 (panels (i) circulation, (ii) temperature profiles, (iii) mass distribution in the columns, (iv) pressure vs height) the dry and the moist cases are compared; the moist monsoon fills the whole troposphere (§5).
 
 ### 3.3 The dry monsoon loop and its size
 <span class="scope-extra-book">extra · book</span> *Webster & Fasullo p.154* · <span class="scope-extra-beyond">extra · beyond</span> *worked example*
 
-Once the gradient is reversed aloft the circulation is **thermally direct**: surface air flows cold → warm, rises over the heat source, flows warm → cold aloft, and sinks over the ocean, the same overturning as the [[Hadley Cell]] but seasonal and longitudinally localised (compare [[CL11 Mean Meridional Circulation and Angular Momentum]]). In steady state the heat gained at the surface must be radiated to space. The **horizontal scale** is the distance an upper-level parcel travels before it has radiated away its excess heat; radiative damping is slow (e-folding ≈ 20 days). For a parcel speed of 1 m s⁻¹ that is $1\times20\times86400\approx1.7\times10^{3}$ km; at 10 m s⁻¹ it is 17,000 km, longer than the 10,000 km from equator to pole, so upper-level air crosses the whole ocean basin before it has cooled enough to sink. The efficiency of radiation therefore sets the *longitudinal extent* of the monsoon.
+- Once the gradient is reversed aloft the circulation is **thermally direct**: surface air flows cold → warm, rises over the heat source, flows warm → cold aloft, and sinks over the ocean, the same overturning as the [[Hadley Cell]] but seasonal and longitudinally localised (compare [[CL11 Mean Meridional Circulation and Angular Momentum]]).
+- In steady state the heat gained at the surface must be radiated to space.
+- The **horizontal scale** is the distance an upper-level parcel travels before it has radiated away its excess heat; radiative damping is slow (e-folding ≈ 20 days).
+- For a parcel speed of 1 m s⁻¹ that is $1\times20\times86400\approx1.7\times10^{3}$ km; at 10 m s⁻¹ it is 17,000 km, longer than the 10,000 km from equator to pole, so upper-level air crosses the whole ocean basin before it has cooled enough to sink.
+- The efficiency of radiation therefore sets the *longitudinal extent* of the monsoon.
 
 ![[Monsoon Circulation Loop.svg|640]]
 *Figure CL15.4. The monsoon as a land–sea circulation loop (static copy; editable version [[Monsoon Circulation Loop.excalidraw]]). See: the heating contrast sets a pressure contrast, which drives the loop; moisture imported at low levels returns as latent heat aloft (§5).*
@@ -181,7 +228,10 @@ Once the gradient is reversed aloft the circulation is **thermally direct**: sur
 ## 4. Crossing the equator: rotation and friction
 <span class="scope-taught">taught</span> *Suhas 22 Oct p32–33, 36–40 (the PG–C–F panels, lower and upper troposphere; hand-drawn hemisphere sketch)* · <span class="scope-extra-book">extra · book</span> *Webster & Fasullo pp.157–158, Eqs. [8]–[10]* · <span class="scope-extra-beyond">extra · beyond</span> *explicit steady solution and numbers*
 
-**The question** ([[22nd Oct.pdf#page=32|p32–33]], over a 3-D relief map of South Asia with winds): *how do we explain the cross-equatorial flow over South Asia during the monsoon?* In northern summer the low pressure is over the heated continent (north of the equator) and high pressure over the cool subtropical Indian Ocean in the south. A flow from the southern high to the northern low must **cross the equator**. But with rotation we normally expect flow **along** the isobars (geostrophic balance, [[CL13 Horizontal Motion - Geostrophic Balance and Friction]]), and near the equator $f=2\Omega\sin\varphi\to0$ so geostrophy cannot hold. What decides the flow there? Answer: the balance of **pressure gradient (PG), Coriolis force (C) and friction (F)**.
+- **The question** ([[22nd Oct.pdf#page=32|p32–33]], over a 3-D relief map of South Asia with winds): *how do we explain the cross-equatorial flow over South Asia during the monsoon?* In northern summer the low pressure is over the heated continent (north of the equator) and high pressure over the cool subtropical Indian Ocean in the south.
+- A flow from the southern high to the northern low must **cross the equator**.
+- But with rotation we normally expect flow **along** the isobars (geostrophic balance, [[CL13 Horizontal Motion - Geostrophic Balance and Friction]]), and near the equator $f=2\Omega\sin\varphi\to0$ so geostrophy cannot hold.
+- What decides the flow there? Answer: the balance of **pressure gradient (PG), Coriolis force (C) and friction (F)**.
 
 ### 4.1 The force-balance panels
 The slides reproduce Webster's Fig. 5 ([[22nd Oct.pdf#page=37|p37]] lower troposphere, [[22nd Oct.pdf#page=38|p38]] a zoom, [[22nd Oct.pdf#page=39|p39]] upper troposphere). Each has two columns: **(i) non-rotating** and **(ii) rotating** planet, with a constant pressure gradient in latitude, Coriolis effects (C) and friction (F) proportional to the speed, drawn at several latitudes between 30° S and 30° N ($p_0\dots p_4$ label the isobars).
@@ -203,10 +253,14 @@ $$\frac{\mathrm Du}{\mathrm Dt}=fv-\alpha u,\qquad\frac{\mathrm Dv}{\mathrm Dt}=
 
 $$\boxed{v=\frac{G\alpha}{\alpha^2+f^2},\qquad u=\frac{G f}{\alpha^2+f^2}},\qquad\tan\theta=\frac{f}{\alpha}\tag{CL15.4}$$
 
-where $\theta$ is the angle by which the wind is turned away from the pressure-gradient direction ($\theta=0$ is down the gradient, $\theta=90^\circ$ is geostrophic). At the equator $f=0$: $v=G/\alpha$, $u=0$, the frictional balance of Webster's Eq. [9]. For $f\gg\alpha$ the flow tends to geostrophy: $u\to G/f$, $v\to G\alpha/f^2$.
+- where $\theta$ is the angle by which the wind is turned away from the pressure-gradient direction ($\theta=0$ is down the gradient, $\theta=90^\circ$ is geostrophic).
+- At the equator $f=0$: $v=G/\alpha$, $u=0$, the frictional balance of Webster's Eq. [9]. For $f\gg\alpha$ the flow tends to geostrophy: $u\to G/f$, $v\to G\alpha/f^2$.
 
 > [!intuition] A trolley on a slope with the brake half on
-> Push a trolley down a long slope with the handbrake half on: the brake (friction) makes it go **down the slope** at a modest speed rather than accelerating. Now add steering that gets stronger the farther you are from the equator and always pulls to the right (in the north) or to the left (in the south): the trolley still heads down the slope but **veers sideways**, more so where the steering is strong. At the equator there is no steering at all: it goes straight. Cross the equator and the steering flips, so the track bends the other way: that is the "S" of the monsoon wind, **south-easterly → southerly → south-westerly**.
+> - Push a trolley down a long slope with the handbrake half on: the brake (friction) makes it go **down the slope** at a modest speed rather than accelerating.
+> - Now add steering that gets stronger the farther you are from the equator and always pulls to the right (in the north) or to the left (in the south): the trolley still heads down the slope but **veers sideways**, more so where the steering is strong.
+> - At the equator there is no steering at all: it goes straight.
+> - Cross the equator and the steering flips, so the track bends the other way: that is the "S" of the monsoon wind, **south-easterly → southerly → south-westerly**.
 
 > [!example] Worked example 🔵: the monsoon flow numerically
 > Take a 10 hPa pressure difference over 3000 km and $\rho=1.15$ kg m⁻³: $G=10^{3}/(3\times10^{6}\times1.15)=2.9\times10^{-4}$ m s⁻². Boundary-layer friction with e-folding time 0.5 day: $\alpha=2.31\times10^{-5}$ s⁻¹. Then $v_{\rm eq}=G/\alpha=12.5$ m s⁻¹ and
@@ -224,12 +278,15 @@ where $\theta$ is the angle by which the wind is turned away from the pressure-g
 *Figure CL15.5. Top: eastward ($u$) and northward ($v$) components of the steady wind for a constant pressure gradient; bottom: the corresponding wind vectors. See: $u$ changes sign at the equator and $v$ is largest there. Script `fig_cl15_crossequator.py` (illustrative $G$, $\alpha$).*
 
 > [!pitfall] Flow crosses the isobars, towards low pressure
-> In (CL15.4) the wind has a component **down the pressure gradient** ($v>0$ means towards the low). That is what makes the monsoon work: friction lets the flow fall into the low and **converge** there, where it must rise. In the free atmosphere, with weak friction, the flow follows the isobars instead and does not fill the low.
+> - In (CL15.4) the wind has a component **down the pressure gradient** ($v>0$ means towards the low). That is what makes the monsoon work: friction lets the flow fall into the low and **converge** there, where it must rise.
+> - In the free atmosphere, with weak friction, the flow follows the isobars instead and does not fill the low.
 
 ### 4.3 The upper troposphere: the easterly jet
 <span class="scope-taught">taught</span> *the upper-troposphere panel, 22 Oct p39* · <span class="scope-extra-book">extra · book</span> *Webster & Fasullo pp.157–159*
 
-With the pressure gradient reversed and $\alpha$ an order of magnitude smaller, (CL15.4) gives $\theta=\arctan(f/\alpha_{\rm up})\approx85^\circ$ at 10° N: the flow is almost geostrophic. In the Northern Hemisphere geostrophic flow circulates **clockwise around high pressure**, so on the southern side of the upper-level anticyclone over South Asia the wind is **westward**: the **Tropical Easterly Jet**, extending from South Asia across Africa with speeds of 40–50 m s⁻¹ (Webster). The vertical change of the geostrophic wind follows from the **thermal wind** relation (differentiate geostrophic balance in the vertical): easterly shear above south-westerlies means the layer-mean temperature must **increase towards the pole**, which is the case in boreal summer over South Asia: the 500–200 hPa layer over the Tibetan Plateau is the warmest on Earth, more than 5 °C warmer than the equator at the same longitude (§7, [[Tibetan Plateau and Monsoon Heating]], [[CL14 Observed Winds - Jets, Trades and the ITCZ]]).
+- With the pressure gradient reversed and $\alpha$ an order of magnitude smaller, (CL15.4) gives $\theta=\arctan(f/\alpha_{\rm up})\approx85^\circ$ at 10° N: the flow is almost geostrophic.
+- In the Northern Hemisphere geostrophic flow circulates **clockwise around high pressure**, so on the southern side of the upper-level anticyclone over South Asia the wind is **westward**: the **Tropical Easterly Jet**, extending from South Asia across Africa with speeds of 40–50 m s⁻¹ (Webster).
+- The vertical change of the geostrophic wind follows from the **thermal wind** relation (differentiate geostrophic balance in the vertical): easterly shear above south-westerlies means the layer-mean temperature must **increase towards the pole**, which is the case in boreal summer over South Asia: the 500–200 hPa layer over the Tibetan Plateau is the warmest on Earth, more than 5 °C warmer than the equator at the same longitude (§7, [[Tibetan Plateau and Monsoon Heating]], [[CL14 Observed Winds - Jets, Trades and the ITCZ]]).
 
 > [!extra-book]- 🟡 Extra (book): the Somali jet
 > Where the East African highlands block the south-east trades of the southern Indian Ocean, they concentrate the cross-equatorial flow into the **Somali (Somalia) jet**, with a core above 20–25 m s⁻¹ (Webster p.161, Fig. 9). It drives a strong Somali current and intense coastal upwelling and a drop in sea surface temperature of 3–4 °C; it is the low-level counterpart of the upper easterly jet.
@@ -244,17 +301,27 @@ $$B_q=\int_0^\infty q\,\mathbf V\,\mathrm dz\tag{CL15.5}$$
 (Eq. [7]); because $q$ decreases roughly exponentially with height, the boundary layer dominates. In boreal summer the moisture sources lie in the *winter-hemisphere* ocean south of Asia, and in boreal winter north of Australia: only the Asian–Australian monsoon has a truly **interhemispheric moisture collector** (Webster, Fig. 4). The boundary-layer air warms along its path as sea surface temperature increases towards the continent, and saturation vapour pressure rises ([[Clausius-Clapeyron Relation]]), so the air arrives loaded.
 
 > [!intuition] The ocean is the boiler, the monsoon trough the steam outlet
-> Over the long track across the Indian Ocean the wind keeps evaporating water: the **sun's heat is stored as latent heat in the vapour**. When that air rises over the continent the vapour condenses and releases the stored heat *in the middle of the troposphere*, concentrated on a small region. The whole ocean's collected sunshine is delivered to the monsoon trough: a **solar collector**.
+> - Over the long track across the Indian Ocean the wind keeps evaporating water: the **sun's heat is stored as latent heat in the vapour**.
+> - When that air rises over the continent the vapour condenses and releases the stored heat *in the middle of the troposphere*, concentrated on a small region.
+> - The whole ocean's collected sunshine is delivered to the monsoon trough: a **solar collector**.
 
 > [!example] Worked example 🔵: latent heating in W m⁻²
-> Condensing 1 kg m⁻² of water releases $L_v=2.5\times10^{6}$ J m⁻². Rain of **1 mm per day** ($=1$ kg m⁻² day⁻¹) therefore heats the atmospheric column by $2.5\times10^{6}/86\,400=29$ W m⁻². A monsoon region with 8 mm day⁻¹ (illustrative) receives about **230 W m⁻²** of latent heating, comparable to the *global-mean* absorbed sunshine (≈ 240 W m⁻², [[CL03 Radiation and Planetary Energy Balance]]). That is why, once the rains are established, latent heating rather than surface heating dominates the driving of the circulation.
+> - Condensing 1 kg m⁻² of water releases $L_v=2.5\times10^{6}$ J m⁻². Rain of **1 mm per day** ($=1$ kg m⁻² day⁻¹) therefore heats the atmospheric column by $2.5\times10^{6}/86\,400=29$ W m⁻².
+> - A monsoon region with 8 mm day⁻¹ (illustrative) receives about **230 W m⁻²** of latent heating, comparable to the *global-mean* absorbed sunshine (≈ 240 W m⁻², [[CL03 Radiation and Planetary Energy Balance]]).
+> - That is why, once the rains are established, latent heating rather than surface heating dominates the driving of the circulation.
 
-**Dry versus moist monsoon** (Webster & Fasullo, Fig. 2a vs 2b; the slide shows panel b(i)). Before the rains the circulation is shallow, driven by surface heat. Once there is enough imported vapour, the rising air releases latent heat and the circulation fills the whole troposphere; the lapse rate moves towards the **moist adiabat** ([[CL09 Radiative-Convective Equilibrium]], [[Convection]], [[Lapse Rate]]), so the *mean tropospheric temperature rises even though the surface cools*. Because so much more heat is added aloft, the time needed to radiate it away is longer and the circulation spreads over a larger horizontal scale. Surface winds that were weak before onset exceed 10 m s⁻¹ afterwards, and the sea surface temperature of the north Indian Ocean falls by 1–2 °C (evaporation and mixing).
+- **Dry versus moist monsoon** (Webster & Fasullo, Fig. 2a vs 2b; the slide shows panel b(i)). Before the rains the circulation is shallow, driven by surface heat.
+- Once there is enough imported vapour, the rising air releases latent heat and the circulation fills the whole troposphere; the lapse rate moves towards the **moist adiabat** ([[CL09 Radiative-Convective Equilibrium]], [[Convection]], [[Lapse Rate]]), so the *mean tropospheric temperature rises even though the surface cools*.
+- Because so much more heat is added aloft, the time needed to radiate it away is longer and the circulation spreads over a larger horizontal scale.
+- Surface winds that were weak before onset exceed 10 m s⁻¹ afterwards, and the sea surface temperature of the north Indian Ocean falls by 1–2 °C (evaporation and mixing).
 
 **The monsoon as a migrated ITCZ.** Seen on the global scale (CL11, CL14) the rain belt follows the Sun into the summer hemisphere: the monsoon trough is the part of the [[Intertropical Convergence Zone]] that has moved onto the heated continent, far poleward of its oceanic position, because the land surface can heat strongly and the inflow supplies moisture. This is why the Indian monsoon falls at the latitudes of the Sahara ([[Hadley Cell]], [[Trade Winds and Westerlies]], [[Meridional Temperature Structure]]).
 
 > [!extra-book]+ 🟡 Extra (book): a positive feedback that makes the onset sudden
-> Webster & Fasullo describe the feedback loop: stronger winds import more vapour; more vapour means more latent heating aloft; that strengthens the upper-level temperature gradient (and the pressure contrast); which strengthens the winds. Against it, the rain cools the land surface and the sea, which weakens the *surface* gradient. After onset the driving passes from the surface temperature gradient to latent heating aloft, so the cooling at the surface no longer matters (p.155). This explains why the transition is abrupt rather than gradual.
+> - Webster & Fasullo describe the feedback loop: stronger winds import more vapour; more vapour means more latent heating aloft; that strengthens the upper-level temperature gradient (and the pressure contrast); which strengthens the winds.
+> - Against it, the rain cools the land surface and the sea, which weakens the *surface* gradient.
+> - After onset the driving passes from the surface temperature gradient to latent heating aloft, so the cooling at the surface no longer matters (p.155).
+> - This explains why the transition is abrupt rather than gradual.
 
 ## 6. Other monsoons, deserts and wet climates
 <span class="scope-taught">taught</span> *the five systems on 22 Oct p26 and 30–31* · <span class="scope-extra-book">extra · book</span> *Hartmann §6.5.2–6.5.4, pp.184–192, Figs. 6.22–6.25*

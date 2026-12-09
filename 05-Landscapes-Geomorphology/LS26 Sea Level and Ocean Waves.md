@@ -46,16 +46,23 @@ flowchart LR
 ```
 
 ## 1. Relative sea level
-Coasts differ with the *relative motion* of land and sea. Where rock rises faster than the sea, coasts are **rocky**, crenulated cliff lines with pockets of sand; where the sea rises relative to the land, coasts are **sandy**, with sand smeared along them by littoral processes and organised into barrier islands, spits and deltas (A&A p.504). Both interfaces move, and both relative to the centre of the Earth (the geoid). With $SL$ the rate of sea-level change and $R$ the rate of change of land elevation ($R>0$ uplift, $R<0$ subsidence),
+- Coasts differ with the *relative motion* of land and sea.
+- Where rock rises faster than the sea, coasts are **rocky**, crenulated cliff lines with pockets of sand; where the sea rises relative to the land, coasts are **sandy**, with sand smeared along them by littoral processes and organised into barrier islands, spits and deltas (A&A p.504).
+- Both interfaces move, and both relative to the centre of the Earth (the geoid). With $SL$ the rate of sea-level change and $R$ the rate of change of land elevation ($R>0$ uplift, $R<0$ subsidence),
 
 $$\boxed{RSL=SL-R},$$
 
 and the ocean attacks rock only where $RSL<0$ (uplift beats sea-level rise). *Numbers:* $SL=+3$ mm/yr with $R=+5$ mm/yr gives $RSL=-2$ mm/yr (the coast emerges: terraces); $R=-5$ mm/yr gives $RSL=+8$ mm/yr (the coast drowns).
 
 ### 1.1 The Pleistocene record and the last deglaciation
-The best continuous history is the oxygen-isotope record of benthic foraminifera in deep-sea cores ([[LS15 Glacial Deposits Rebound and Sea Level]], A&A Figs. 1.3–1.4). Calibrating it to sea level uses the **LGM** shorelines at $-120$ m on tectonically quiet coasts. The transformation from $\delta^{18}\mathrm{O}$ to sea level is **not linear**, because the ocean is not a vertical-walled bathtub: the water volume change is $dV=A(z)\,dz$ with $A$ the ocean area at level $z$ (A&A eq. 16.1). The correction is small for $-120$ m ($\lesssim5\,\%$: the shelves are only $\sim100$ km wide against ocean basins of radius $\sim3000$ km), but the ice also has a different isotopic composition from the ocean, so the isotope record is only the *best continuous* proxy, not the truth.
+- The best continuous history is the oxygen-isotope record of benthic foraminifera in deep-sea cores ([[LS15 Glacial Deposits Rebound and Sea Level]], A&A Figs. 1.3–1.4).
+- Calibrating it to sea level uses the **LGM** shorelines at $-120$ m on tectonically quiet coasts.
+- The transformation from $\delta^{18}\mathrm{O}$ to sea level is **not linear**, because the ocean is not a vertical-walled bathtub: the water volume change is $dV=A(z)\,dz$ with $A$ the ocean area at level $z$ (A&A eq. 16.1).
+- The correction is small for $-120$ m ($\lesssim5\,\%$: the shelves are only $\sim100$ km wide against ocean basins of radius $\sim3000$ km), but the ice also has a different isotopic composition from the ocean, so the isotope record is only the *best continuous* proxy, not the truth.
 
-**Corals give the real deglacial curve.** *Acropora palmata* lives within 5 m of the surface and grows fast enough to keep pace with sea-level rise; cores through Caribbean reefs date it by U/Th and $^{14}$C ([[LSX1 Clocks in Rocks]]). Sea level began at $-120$ m at $\sim26$ ka (LGM), rose at an increasing rate from 18 to 10 ka, and flattened near $-6$ m at 10 ka. Punctuating it are abrupt rises, the largest **melt-water pulse 1A** ($\sim25$ m between 14.7 and 14.2 ka).
+- **Corals give the real deglacial curve.** *Acropora palmata* lives within 5 m of the surface and grows fast enough to keep pace with sea-level rise; cores through Caribbean reefs date it by U/Th and $^{14}$C ([[LSX1 Clocks in Rocks]]).
+- Sea level began at $-120$ m at $\sim26$ ka (LGM), rose at an increasing rate from 18 to 10 ka, and flattened near $-6$ m at 10 ka.
+- Punctuating it are abrupt rises, the largest **melt-water pulse 1A** ($\sim25$ m between 14.7 and 14.2 ka).
 
 > [!derivation] Derivation · 🔵 Extra · beyond (arithmetic checked): what a 5 cm/yr rise demands
 > **1.** The ocean covers $0.75\times4\pi R_E^2=3.82\times10^{14}$ m² ($R_E=6370$ km). A rise of 25 m in 500 yr is $5$ cm/yr, so the volume of water added per unit time is
@@ -72,18 +79,26 @@ Tide gauges measure *relative* sea level (the gauge sits on rock that may move).
 - **added water**, the other half, mostly from glaciers (Meier et al. 2007: shrinkage of small glaciers is about 60 % of the non-steric rise; Alaskan glaciers lose volume especially fast).
 
 ### 1.3 Rock uplift and marine terraces
-Coastal landforms are the best uplift gauges because **marine terraces and beaches are scribed horizontal**, unlike river terraces whose initial slope is unknown. A sea cliff meets the **wave-cut platform** at the **wave-cut angle**, a proxy for mean sea level at the time. If a terrace of age $T$ formed when sea level was $z_{sl}$ and now stands at height $z$, the mean uplift rate is
+- Coastal landforms are the best uplift gauges because **marine terraces and beaches are scribed horizontal**, unlike river terraces whose initial slope is unknown.
+- A sea cliff meets the **wave-cut platform** at the **wave-cut angle**, a proxy for mean sea level at the time.
+- If a terrace of age $T$ formed when sea level was $z_{sl}$ and now stands at height $z$, the mean uplift rate is
 
 $$\boxed{U=\frac{z-z_{sl}}T}.$$
 
-*Numbers:* the last interglacial (MIS 5e, 125 ka) had sea level $+6$ m, so a terrace at 30 m has $U=(30-6)/125\ \text{kyr}=0.19$ mm/yr, and one at 95 m has 0.71 mm/yr. On the **Huon Peninsula** (Papua New Guinea), uplifting at 1–3 mm/yr, the 125 ka coral terrace stands $\sim130$ to $380$ m high (figure B). The age comes from fossils, from cosmogenic nuclides in the platform sediment ([[LSX1 Clocks in Rocks]]) or, in the tropics, from U/Th dating of the corals. Sandy coasts record sea level in old **strandlines** (rising coasts) and in the depths of peats in cores (subsiding coasts).
+- *Numbers:* the last interglacial (MIS 5e, 125 ka) had sea level $+6$ m, so a terrace at 30 m has $U=(30-6)/125\ \text{kyr}=0.19$ mm/yr, and one at 95 m has 0.71 mm/yr.
+- On the **Huon Peninsula** (Papua New Guinea), uplifting at 1–3 mm/yr, the 125 ka coral terrace stands $\sim130$ to $380$ m high (figure B).
+- The age comes from fossils, from cosmogenic nuclides in the platform sediment ([[LSX1 Clocks in Rocks]]) or, in the tropics, from U/Th dating of the corals.
+- Sandy coasts record sea level in old **strandlines** (rising coasts) and in the depths of peats in cores (subsiding coasts).
 
 ![[fig_ls26_sealevel.png]]
 *Figure LS26.1. A: rates of sea-level rise on a log scale (present, Holocene mean, deglaciation mean, melt-water pulse 1A). B: elevation of a 125 ka and a 6 ka marine terrace against uplift rate; the green band is the Huon Peninsula range. C: the period of swell arriving from a storm at three distances (T = 4πD/gt, §2.2).*
 
 ## 2. Waves at sea
 ### 2.1 Origin
-Except for **tsunamis** (generated by earthquakes and landslides), waves are generated by wind. A flat sea is *unstable* to wind: the air streamlines compress over an incipient crest (low pressure, by Bernoulli) and spread over a trough (high pressure), lifting the crest and pushing down the trough, a feedback that makes waves inevitable. Wave height grows with **wind speed** (roughly as its square in a fully developed sea), **duration** and **fetch** (the distance the wind blows unobstructed, A&A Fig. 16.6). A storm broadcasts a *spectrum* of waves, which then disperse.
+- Except for **tsunamis** (generated by earthquakes and landslides), waves are generated by wind.
+- A flat sea is *unstable* to wind: the air streamlines compress over an incipient crest (low pressure, by Bernoulli) and spread over a trough (high pressure), lifting the crest and pushing down the trough, a feedback that makes waves inevitable.
+- Wave height grows with **wind speed** (roughly as its square in a fully developed sea), **duration** and **fetch** (the distance the wind blows unobstructed, A&A Fig. 16.6).
+- A storm broadcasts a *spectrum* of waves, which then disperse.
 
 ### 2.2 The dispersion relation, phase speed and group speed
 A small-amplitude surface gravity wave of wavelength $\lambda=2\pi/k$ and period $T=2\pi/\omega$ in water of depth $h$ obeys
@@ -144,7 +159,9 @@ The shoreward end of an obliquely approaching wave front reaches shallow water f
 
 $$\frac{\sin\alpha}{C}=\text{constant along a ray}\ \ \Longleftrightarrow\ \ \sin\alpha=\sin\alpha_0\frac C{C_0}.$$
 
-Because $C$ falls monotonically with decreasing depth, $\alpha\to0$ near the shore, whatever the offshore angle (the **waves arrive nearly parallel to the beach**). On an irregular bottom the rays **focus on headlands** (where they converge) and **defocus over submarine canyons** (A&A Fig. 16.7): converging rays raise wave height and power on promontories, as in the numbers below: rays focused $2:1$ raise $H$ by $\sqrt2=1.41$ and power by 2. This is why headlands erode and bays accumulate sand.
+- Because $C$ falls monotonically with decreasing depth, $\alpha\to0$ near the shore, whatever the offshore angle (the **waves arrive nearly parallel to the beach**).
+- On an irregular bottom the rays **focus on headlands** (where they converge) and **defocus over submarine canyons** (A&A Fig. 16.7): converging rays raise wave height and power on promontories, as in the numbers below: rays focused $2:1$ raise $H$ by $\sqrt2=1.41$ and power by 2.
+- This is why headlands erode and bays accumulate sand.
 
 ### 3.2 Shoaling: energy flux conservation
 In the absence of dissipation the energy flux through a strip between two rays is conserved: $b\,E\,C_g=\text{const}$ with $b$ the spacing of the rays. With $E=\rho gH^2/8$,
@@ -168,10 +185,15 @@ In very shallow water $C_g=\sqrt{gh}$, so $K_s\propto h^{-1/4}$ (**Green's law**
 > **The height first *decreases* slightly** (at 50 m depth $C_g$ rises above its deep value, since $n$ goes from $\tfrac12$ toward 1 faster than $C$ falls) and then grows, reaching $K_s=1.34$ by 3 m; between 2 m and 3 m the ratio $K_s(2)/K_s(3)=1.089$ against Green's $(3/2)^{1/4}=1.107$ (within 2 %). The wave angle falls from $30^\circ$ to $8^\circ$.
 
 ### 3.3 Breaking
-When the wave is steep enough it topples. A common criterion is $H_b\approx\gamma h_b$ with $\gamma\approx0.78$ (a solitary-wave result, `[verify]`). Solving $H(h)=0.78h$ along the table above gives **breaking at $h_b=3.2$ m with $H_b=2.5$ m and $C_b=5.5$ m/s, at $\alpha_b=8.5^\circ$** (the $30^\circ$ deep-water wave has turned to the shore through $C_0/C_b=3.4$: $\sin\alpha_b=\sin30^\circ/3.4$). The plunging wave thrusts water up the shoreface as **swash** and returns it as **backwash**; if the wave arrives at an angle, this drives sand along the beach (**longshore drift**, [[LS27 Coasts Beaches Deltas and Rocky Shores]]).
+- When the wave is steep enough it topples. A common criterion is $H_b\approx\gamma h_b$ with $\gamma\approx0.78$ (a solitary-wave result, `[verify]`).
+- Solving $H(h)=0.78h$ along the table above gives **breaking at $h_b=3.2$ m with $H_b=2.5$ m and $C_b=5.5$ m/s, at $\alpha_b=8.5^\circ$** (the $30^\circ$ deep-water wave has turned to the shore through $C_0/C_b=3.4$: $\sin\alpha_b=\sin30^\circ/3.4$).
+- The plunging wave thrusts water up the shoreface as **swash** and returns it as **backwash**; if the wave arrives at an angle, this drives sand along the beach (**longshore drift**, [[LS27 Coasts Beaches Deltas and Rocky Shores]]).
 
 ### 3.4 Setup, longshore current, undertow and rips
-The water delivered to the shoreface raises the mean surface (**wave setup**). Obliquely breaking waves drive a **longshore current** confined to the surf zone, peaking about halfway between the breaker line and the top of the swash, with speeds of "large fractions of 1 m/s" (A&A Fig. 16.8). What runs up must run off (mass conservation): in the vertical, a slow seaward **undertow** at depth balances the shoreward surface flow, and along the shore, **rip currents** return the water in discrete fast jets that interrupt the breaker line (swimmers should swim *across* them, not against). The mean position of the breakers can be mapped by averaging video frames, since the foam of breaking is white against dark water.
+- The water delivered to the shoreface raises the mean surface (**wave setup**).
+- Obliquely breaking waves drive a **longshore current** confined to the surf zone, peaking about halfway between the breaker line and the top of the swash, with speeds of "large fractions of 1 m/s" (A&A Fig. 16.8).
+- What runs up must run off (mass conservation): in the vertical, a slow seaward **undertow** at depth balances the shoreward surface flow, and along the shore, **rip currents** return the water in discrete fast jets that interrupt the breaker line (swimmers should swim *across* them, not against).
+- The mean position of the breakers can be mapped by averaging video frames, since the foam of breaking is white against dark water.
 
 ![[fig_ls26_waves.png]]
 *Figure LS26.2. A: phase speed against depth for four periods, with the shallow-water limit $\sqrt{gh}$. B: shoaling and refraction of a 12 s, 2 m wave arriving at $30^\circ$: height (blue), breaking limit (orange dashed) and wave angle (green); the wave breaks at 3.2 m depth. C: for a Rayleigh sea the largest 10% of waves carry 33% of the energy.*
@@ -182,7 +204,11 @@ Waves deposit their energy along the line where sea meets land, and that line is
 
 ### 4.2 Storm surge
 > [!derivation] Derivation · 🟡 Extra · book and 🔵 numbers: two contributions to a hurricane surge
-> **1.** (a) **Pressure (inverse barometer).** The atmosphere weighs $P_0=1.013\times10^{5}$ Pa, which is a column of fresh water $P_0/\rho g=10.3$ m ("pure coincidence", A&A p.511). Lowering the pressure under the eye by $\Delta P$ lets the sea surface dome up so that the pressure at depth is equalised: $\Delta z=\Delta P/\rho g$. A category-5 eye at 900 hPa has $\Delta P\approx113$ hPa, giving **$\Delta z\approx1.1$ m**: the pressure drop is one-tenth of an atmosphere, one-tenth of 10 m. (b) **Wind setup.** A wind stress $\tau_w=\rho_aC_dU^2$ acting over a shelf of width $L$ and depth $h$ piles water against the coast. Balancing it against the surface slope, $\rho gh\,\partial_x\eta=\tau_w$, gives
+> **1.** (a) **Pressure (inverse barometer).** The atmosphere weighs $P_0=1.013\times10^{5}$ Pa, which is a column of fresh water $P_0/\rho g=10.3$ m ("pure coincidence", A&A p.511).
+>
+> - Lowering the pressure under the eye by $\Delta P$ lets the sea surface dome up so that the pressure at depth is equalised: $\Delta z=\Delta P/\rho g$.
+> - A category-5 eye at 900 hPa has $\Delta P\approx113$ hPa, giving **$\Delta z\approx1.1$ m**: the pressure drop is one-tenth of an atmosphere, one-tenth of 10 m. (b) **Wind setup.** A wind stress $\tau_w=\rho_aC_dU^2$ acting over a shelf of width $L$ and depth $h$ piles water against the coast.
+> - Balancing it against the surface slope, $\rho gh\,\partial_x\eta=\tau_w$, gives
 >
 > $$\Delta\eta=\frac{\tau_wL}{\rho gh}.$$
 >
@@ -208,10 +234,13 @@ A swell of 10–20 s period means 4000–8000 waves a day and $\sim2$–$3$ mill
 
 ## 5. Worked examples
 > [!example] 🧮 Example 1: a drowning or an emerging coast?
-> Global sea level rises 2.9 mm/yr. A coast with uplift $R=+1.5$ mm/yr has $RSL=+1.4$ mm/yr: it is still being slowly drowned; one that subsides at 4 mm/yr has $RSL=+6.9$ mm/yr and the barrier islands migrate landward. A terrace at 40 m dated at 125 ka means the land rose $40-6=34$ m in 125 kyr, $R=0.27$ mm/yr; against a modern $SL=2.9$ mm/yr that gives $RSL=2.6$ mm/yr, so this coast is *drowning today* even though a raised terrace stands behind it: the uplift that built the terrace is ten times too slow to outpace the present rise.
+> - Global sea level rises 2.9 mm/yr.
+> - A coast with uplift $R=+1.5$ mm/yr has $RSL=+1.4$ mm/yr: it is still being slowly drowned; one that subsides at 4 mm/yr has $RSL=+6.9$ mm/yr and the barrier islands migrate landward.
+> - A terrace at 40 m dated at 125 ka means the land rose $40-6=34$ m in 125 kyr, $R=0.27$ mm/yr; against a modern $SL=2.9$ mm/yr that gives $RSL=2.6$ mm/yr, so this coast is *drowning today* even though a raised terrace stands behind it: the uplift that built the terrace is ten times too slow to outpace the present rise.
 
 > [!example] 🧮 Example 2: when does a swell arrive?
-> A storm 3000 km away generates 16 s waves. Their group speed is $gT/4\pi=12.5$ m/s ($1080$ km/day), so they arrive after $3\times10^{6}/12.5=2.4\times10^{5}$ s $=2.8$ days. The 12 s waves arrive after $3\times10^{6}/9.4=3.7$ days, the 8 s waves after 5.6 days: the sea off the coast rises with a long-period swell, then the period shortens day by day.
+> - A storm 3000 km away generates 16 s waves. Their group speed is $gT/4\pi=12.5$ m/s ($1080$ km/day), so they arrive after $3\times10^{6}/12.5=2.4\times10^{5}$ s $=2.8$ days.
+> - The 12 s waves arrive after $3\times10^{6}/9.4=3.7$ days, the 8 s waves after 5.6 days: the sea off the coast rises with a long-period swell, then the period shortens day by day.
 
 > [!example] 🧮 Example 3: breaking depth of a small swell
 > $T=8$ s, $H_0=1$ m, normal incidence: solving $H(h)=0.78h$ with $H=H_0\sqrt{C_{g0}/C_g(h)}$ gives $h_b=1.64$ m and $H_b=1.28$ m. A 10 s swell with $H_0=1.5$ m has shoaling coefficients $K_s=0.98,\ 1.11,\ 1.24$ at 10, 5 and 3 m depth, so $H=1.48,\ 1.67,\ 1.85$ m.

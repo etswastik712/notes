@@ -22,7 +22,8 @@ tags: [subject/diff-geometry, type/concept, taught, extra/book, src/lecture-note
 > [!intuition] In one picture
 > Smooth weights $\psi_\alpha\ge0$, each living in one patch, that sum to $1$ everywhere: a way to blend local constructions into a global one.
 
-Example on $\mathbb R$ subordinate to $\{(-\infty,1),(0,\infty)\}$: $\psi_2=h(3x-1)$, $\psi_1=1-\psi_2$. Supports are closures: check them, not zero sets. Used for extension, smooth Urysohn, Riemannian metrics, integration.
+- Example on $\mathbb R$ subordinate to $\{(-\infty,1),(0,\infty)\}$: $\psi_2=h(3x-1)$, $\psi_1=1-\psi_2$. Supports are closures: check them, not zero sets.
+- Used for extension, smooth Urysohn, Riemannian metrics, integration.
 
 Used in: [[DM02 Smooth Maps and Partitions of Unity]]. Related: [[Bump Function]] · [[Locally Finite Family]] · [[Paracompact Space]].
 

@@ -21,7 +21,9 @@ tags: [subject/qm, type/concept, extra/book, src/book, src/own-notes, status/dra
 > [!intuition] In one picture
 > A magnetic moment in a field behaves like a spinning top in gravity: its axis circles the field at a fixed rate.
 
-Quantum result equals the classical torque law ([[Ehrenfest Theorem]]). Larmor's theorem: in a frame rotating at $\omega_L$ a uniform weak field disappears, the Lorentz–Coriolis analogy of [[Rotating Reference Frames]]. In an SG magnet the transverse force averages away over $1.8\times10^5$ turns.
+- Quantum result equals the classical torque law ([[Ehrenfest Theorem]]).
+- Larmor's theorem: in a frame rotating at $\omega_L$ a uniform weak field disappears, the Lorentz–Coriolis analogy of [[Rotating Reference Frames]].
+- In an SG magnet the transverse force averages away over $1.8\times10^5$ turns.
 
 > [!pitfall] Pitfall
 > $\omega_L$ is the frequency of $\langle\mathbf S\rangle$, not of the ket; the level splitting $\hbar\omega_L$ equals $2\mu B$ for spin-½.

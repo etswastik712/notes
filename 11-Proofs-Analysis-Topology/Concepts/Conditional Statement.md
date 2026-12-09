@@ -22,7 +22,8 @@ tags: [subject/analysis, type/concept, taught, src/lecture-notes, status/draft]
 > A promise: broken only when the condition holds and the conclusion fails.
 
 > [!example] Divisibility
-> $P$: $6\mid n$; $Q$: $3\mid n$. $P\Rightarrow Q$ true; converse false ($n=3$); contrapositive "$3\nmid n\Rightarrow6\nmid n$" true. Negating "if $n$ is prime then $n$ is odd" gives "$n$ is prime and even": $n=2$.
+> - $P$: $6\mid n$; $Q$: $3\mid n$. $P\Rightarrow Q$ true; converse false ($n=3$); contrapositive "$3\nmid n\Rightarrow6\nmid n$" true.
+> - Negating "if $n$ is prime then $n$ is odd" gives "$n$ is prime and even": $n=2$.
 
 Used in: [[PA01 Logic and Methods of Proof]]. Related: [[Logical Equivalence]] · [[Quantifiers and Their Negation]] · [[Counterexample]].
 

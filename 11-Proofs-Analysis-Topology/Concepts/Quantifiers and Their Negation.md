@@ -16,7 +16,8 @@ tags: [subject/analysis, type/concept, taught, src/lecture-notes, status/draft]
 > 🟢 **taught:** [[Assignment-prems_merged.pdf#page=5|Assignment 2, Q3–Q8]].
 
 > [!definition] Definition
-> $\neg\forall x\,P(x)\sim\exists x\,\neg P(x)$; $\neg\exists x\,P(x)\sim\forall x\,\neg P(x)$. $\forall x\in A\,P\equiv\forall x(x\in A\Rightarrow P)$; $\exists x\in A\,P\equiv\exists x(x\in A\wedge P)$. $\forall x\exists y\ne\exists y\forall x$.
+> - $\neg\forall x\,P(x)\sim\exists x\,\neg P(x)$; $\neg\exists x\,P(x)\sim\forall x\,\neg P(x)$. $\forall x\in A\,P\equiv\forall x(x\in A\Rightarrow P)$; $\exists x\in A\,P\equiv\exists x(x\in A\wedge P)$.
+> - $\forall x\exists y\ne\exists y\forall x$.
 
 > [!intuition] In one picture
 > $\forall$ must hold for every case; $\exists$ needs just one witness; negation swaps them.

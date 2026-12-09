@@ -21,7 +21,8 @@ tags: [subject/analysis, type/concept, taught, src/lecture-notes, status/draft, 
 > [!intuition] In one picture
 > No set is as large as its set of subsets.
 
-If $B=f(a_0)$: $a_0\in B\Rightarrow a_0\notin f(a_0)=B$; $a_0\notin B\Rightarrow a_0\in B$. Contradiction either way. Verified on 2000 random $f$ on a 6-set. The tower $\aleph_0<|\mathcal P(\mathbb N)|<|\mathcal P(\mathcal P(\mathbb N))|<\cdots$ and $|\mathcal P(\mathbb N)|=\mathfrak c$.
+- If $B=f(a_0)$: $a_0\in B\Rightarrow a_0\notin f(a_0)=B$; $a_0\notin B\Rightarrow a_0\in B$. Contradiction either way.
+- Verified on 2000 random $f$ on a 6-set. The tower $\aleph_0<|\mathcal P(\mathbb N)|<|\mathcal P(\mathcal P(\mathbb N))|<\cdots$ and $|\mathcal P(\mathbb N)|=\mathfrak c$.
 
 Used in: [[PA04 Functions and Cardinality]]. Related: [[Power Set]] · [[Russell's Paradox]] · [[Continuum Hypothesis]].
 

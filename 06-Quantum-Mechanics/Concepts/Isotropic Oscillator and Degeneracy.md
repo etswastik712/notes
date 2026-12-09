@@ -27,7 +27,8 @@ tags: [subject/qm, type/concept, extra/beyond, src/own-notes, status/draft]
 | 2-D | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
 | 3-D | 1 | 3 | 6 | 10 | 15 | 21 | 28 |
 
-It is a **stars-and-bars** count of non-negative solutions of $n_x+n_y+n_z=N$ ([[Counting Principles]]). At $N=3$: $(3,0,0)\times3$, $(2,1,0)\times6$, $(1,1,1)\times1$. The degeneracy comes from the rotation symmetry and a larger hidden symmetry.
+- It is a **stars-and-bars** count of non-negative solutions of $n_x+n_y+n_z=N$ ([[Counting Principles]]). At $N=3$: $(3,0,0)\times3$, $(2,1,0)\times6$, $(1,1,1)\times1$.
+- The degeneracy comes from the rotation symmetry and a larger hidden symmetry.
 
 > [!pitfall] The 1-D oscillator has no degeneracy
 > Degeneracy needs more than one degree of freedom ([[Ground State Uniqueness]]).

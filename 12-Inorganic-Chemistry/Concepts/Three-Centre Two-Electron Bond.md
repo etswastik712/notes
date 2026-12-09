@@ -16,7 +16,8 @@ tags: [subject/chemistry, type/concept, taught, src/slides, status/draft]
 > 🟢 **taught:** [[chem pre-ms .pdf#page=96|slide 96]].
 
 > [!definition] Definition and key results
-> Three AOs (two B $sp^3$, one H 1s) give a bonding, a non-bonding and an antibonding MO; the 2 electrons fill the bonding one. Hückel levels $\alpha\pm\sqrt2\beta,\alpha$: stabilisation $2.83|\beta|$. Bridge bond order ½; B–H$_b$ 1.31 Å vs B–H$_t$ 1.19 Å.
+> - Three AOs (two B $sp^3$, one H 1s) give a bonding, a non-bonding and an antibonding MO; the 2 electrons fill the bonding one.
+> - Hückel levels $\alpha\pm\sqrt2\beta,\alpha$: stabilisation $2.83|\beta|$. Bridge bond order ½; B–H$_b$ 1.31 Å vs B–H$_t$ 1.19 Å.
 
 > [!intuition] In one picture
 > Two electrons hold three atoms together when there are not enough electrons for ordinary two-electron bonds.

@@ -20,10 +20,13 @@ tags: [subject/climate, type/concept, taught, extra/book, extra/beyond, src/argh
 > [!intuition] In one picture
 > A planet that has frozen into a white mirror can't warm up by ordinary means. Only a slow build-up of volcanic CO₂ (nothing is removing it) eventually overpowers the mirror.
 
-**Evidence** (Argha L4, slide 48): glacial sediments at paleolatitudes $<15^\circ$; **cap carbonates** on top; a negative $\delta^{13}$C excursion (productivity crash). **Trigger:** CO₂ drawdown (supercontinent break-up; a large igneous province exposing fresh basalt to weathering). **Escape:** ice stops silicate weathering while volcanism continues, so CO₂ builds up until the greenhouse effect exceeds the albedo effect.
+- **Evidence** (Argha L4, slide 48): glacial sediments at paleolatitudes $<15^\circ$; **cap carbonates** on top; a negative $\delta^{13}$C excursion (productivity crash).
+- **Trigger:** CO₂ drawdown (supercontinent break-up; a large igneous province exposing fresh basalt to weathering).
+- **Escape:** ice stops silicate weathering while volcanism continues, so CO₂ builds up until the greenhouse effect exceeds the albedo effect.
 
 > [!extra-beyond]- Extra (beyond)
-> Debate: "hard snowball" (ice everywhere) vs "slushball" (open water near the equator). Geochemical data summarised by Hoffman et al. (2017, *Sci. Adv.* 3, e1600983) support global ice cover during both events. The coined term is due to Kirschvink (1992). Termination needs of order 0.1 bar CO₂ `[verify]` (Pierrehumbert 2004).
+> - Debate: "hard snowball" (ice everywhere) vs "slushball" (open water near the equator). Geochemical data summarised by Hoffman et al. (2017, *Sci. Adv.* 3, e1600983) support global ice cover during both events.
+> - The coined term is due to Kirschvink (1992). Termination needs of order 0.1 bar CO₂ `[verify]` (Pierrehumbert 2004).
 
 > [!extra-book]- Extra (book)
 > *The Earth System*, Ch. 12 ([[vdoc.pub_the-earth-system.pdf#page=251|PDF p.251 ff.]]).

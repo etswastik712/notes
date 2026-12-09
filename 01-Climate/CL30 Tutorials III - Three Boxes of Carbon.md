@@ -18,7 +18,10 @@ tags: [subject/climate, type/chapter, taught, extra/beyond, src/joy, status/draf
 <span class="scope-taught">taught · in syllabus (2026 Joy, O7 app, handout and exercise; "understanding the model is part of the course, and it may come up in the exam")</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!warning] Where this chapter comes from (added 2026-11-21)
-> Joy's handout *Three Boxes of Carbon: a guide to the app* (11 pp.) and *exercise* (3 pp.), both read in full (`tutorials/carbon-boxes/handout.pdf`, `exercise.pdf` in the site mirror; also `books/joy_lecture_readings/O7_Three-Boxes-of-Carbon_exercise.pdf` from the Dropbox folder). The app's "How it works" text and constants were read from the mirrored page. **Every number below was recomputed** with an independent Python coding of the model (`scripts/cl_carbon_boxes.py`: same equations and constants, the app's emissions series read as data, but a stiff ODE solver instead of the app's RK4): it reproduces the handout's tables to the last digit except where noted. No tutorial session (exercise for self-study).
+> - Joy's handout *Three Boxes of Carbon: a guide to the app* (11 pp.) and *exercise* (3 pp.), both read in full (`tutorials/carbon-boxes/handout.pdf`, `exercise.pdf` in the site mirror; also `books/joy_lecture_readings/O7_Three-Boxes-of-Carbon_exercise.pdf` from the Dropbox folder).
+> - The app's "How it works" text and constants were read from the mirrored page.
+> - **Every number below was recomputed** with an independent Python coding of the model (`scripts/cl_carbon_boxes.py`: same equations and constants, the app's emissions series read as data, but a stiff ODE solver instead of the app's RK4): it reproduces the handout's tables to the last digit except where noted.
+> - No tutorial session (exercise for self-study).
 
 > [!syllabus] Syllabus map
 > 🟢 **Taught**: §1 why the model exists (Bolin–Eriksson 1959, DICE, Glotter et al. 2014); §2 the model: three boxes, the equations, the chemistry ($A$, $B$, Revelle), where it settles and how fast, what it leaves out; §3 testing against the past and the 200-year fix; §4 the seven runs; §5 take-aways.
@@ -36,7 +39,11 @@ tags: [subject/climate, type/chapter, taught, extra/beyond, src/joy, status/draf
 
 The question (lecture): of 752 GtC emitted 1750–2024, 41 % is in the air, 28 % in the ocean, 25 % in the land. (1) The ocean holds ~50× the air's carbon: why has it taken only a quarter? (2) If we stopped today, would CO₂ return to 280 ppm, and how fast?
 
-**History** (as Glotter et al. tell it; Joy did not read the originals): **Bolin & Eriksson (1959)** split carbon into air, top of the ocean and deep ocean, using the carbonate chemistry Revelle & Suess pointed to in 1957, but held the coefficients fixed: a **linear** model. Fifty years later economists priced the damage from CO₂ with linear models of the same form, notably **DICE** (Nordhaus). **Glotter, Pierrehumbert, Moyer et al. (2014)** showed that DICE-2007, run with high emissions falling to zero after 300 years, pulled nearly all the CO₂ out within a few hundred years, where fuller models keep about half for millennia: an error of ~1000 ppm and ~6 °C on millennial timescales. The cause is the chemistry: a more acidic ocean holds less carbon, so the ocean's **appetite falls as it eats**; a linear model tuned to today's rate keeps eating forever. Their fix, keeping the three boxes but letting the chemistry change, is **BEAM** (Bolin and Eriksson Adjusted Model); over 2000 years it tracks two much larger models.
+- **History** (as Glotter et al. tell it; Joy did not read the originals): **Bolin & Eriksson (1959)** split carbon into air, top of the ocean and deep ocean, using the carbonate chemistry Revelle & Suess pointed to in 1957, but held the coefficients fixed: a **linear** model.
+- Fifty years later economists priced the damage from CO₂ with linear models of the same form, notably **DICE** (Nordhaus).
+- **Glotter, Pierrehumbert, Moyer et al. (2014)** showed that DICE-2007, run with high emissions falling to zero after 300 years, pulled nearly all the CO₂ out within a few hundred years, where fuller models keep about half for millennia: an error of ~1000 ppm and ~6 °C on millennial timescales.
+- The cause is the chemistry: a more acidic ocean holds less carbon, so the ocean's **appetite falls as it eats**; a linear model tuned to today's rate keeps eating forever.
+- Their fix, keeping the three boxes but letting the chemistry change, is **BEAM** (Bolin and Eriksson Adjusted Model); over 2000 years it tracks two much larger models.
 
 ## 2. The model
 <span class="scope-taught">taught</span> *handout Part 2; app "How it works"*
@@ -51,12 +58,16 @@ The question (lecture): of 752 GtC emitted 1750–2024, 41 % is in the air, 28 %
 $$\frac{dM_{AT}}{dt}=E(t)-k_a\big(M_{AT}-AB\,M_{UP}\big),\qquad
 \frac{dM_{UP}}{dt}=k_a\big(M_{AT}-AB\,M_{UP}\big)-k_d\Big(M_{UP}-\frac{M_{LO}}{\delta}\Big),\qquad
 \frac{dM_{LO}}{dt}=k_d\Big(M_{UP}-\frac{M_{LO}}{\delta}\Big).$$
-Each bracket is a **difference** between neighbouring boxes and each exchange **wears it away** (like the heat and salt exchanges of Stommel's boxes, [[Stommel Two-Box Model]]). $M_{UP}-M_{LO}/\delta=0$ when both parts of the ocean hold the same carbon per litre ($\delta=50$); the **deep turnover** is $\delta/k_d=1000$ yr with the paper's $k_d=0.05$ yr⁻¹ (Hartmann's value, met in O6). $M_{AT}-AB\,M_{UP}=0$ when air and upper ocean are in balance; $1/k_a=5$ yr.
+- Each bracket is a **difference** between neighbouring boxes and each exchange **wears it away** (like the heat and salt exchanges of Stommel's boxes, [[Stommel Two-Box Model]]).
+- $M_{UP}-M_{LO}/\delta=0$ when both parts of the ocean hold the same carbon per litre ($\delta=50$); the **deep turnover** is $\delta/k_d=1000$ yr with the paper's $k_d=0.05$ yr⁻¹ (Hartmann's value, met in O6).
+- $M_{AT}-AB\,M_{UP}=0$ when air and upper ocean are in balance; $1/k_a=5$ yr.
 
 ### 2.2 The chemistry
 $AB$ is the air's carbon, in balance, per GtC in the upper ocean. **$A$ is Henry's law** (dissolved CO₂ ∝ CO₂ above). **$B$ is the catch**: only a small part of seawater carbon is dissolved CO₂; the rest is ions,
 $$\frac1B=1+\frac{k_1}{[\mathrm H^+]}+\frac{k_1k_2}{[\mathrm H^+]^2}\quad(\text{all carbon per unit dissolved CO}_2).$$
-Pre-industrial $1/B\approx170$ (re-implementation: 170.8): for each CO₂ molecule dissolved as gas the upper ocean holds ~170 carbon atoms as ions, so the whole system holds ~**60×** the air's carbon (62.2). Adding CO₂ releases H⁺, pushes the reactions left, and **$1/B$ falls**: the **Revelle (buffer) factor**, the one thing that separates BEAM from DICE. The app finds $[\mathrm H^+]$ from the upper-ocean carbon at fixed **alkalinity** (767 GtC ≈ 2317 μmol kg⁻¹) and reports the surface pH (8.29 at the start).
+- Pre-industrial $1/B\approx170$ (re-implementation: 170.8): for each CO₂ molecule dissolved as gas the upper ocean holds ~170 carbon atoms as ions, so the whole system holds ~**60×** the air's carbon (62.2).
+- Adding CO₂ releases H⁺, pushes the reactions left, and **$1/B$ falls**: the **Revelle (buffer) factor**, the one thing that separates BEAM from DICE.
+- The app finds $[\mathrm H^+]$ from the upper-ocean carbon at fixed **alkalinity** (767 GtC ≈ 2317 μmol kg⁻¹) and reports the surface pH (8.29 at the start).
 
 ### 2.3 Where the carbon settles, and two timescales
 **Where.** Wait long enough and every bracket vanishes; neither $k_a$ nor $k_d$ appears in those two conditions, so **the settled level depends only on the chemistry and the size of the ocean**, not on how fast it gets there. (The app draws it as a blue dashed line.)
@@ -72,7 +83,8 @@ Pre-industrial $1/B\approx170$ (re-implementation: 170.8): for each CO₂ molecu
 Presets along the top; **What goes in** (*Our emissions*: the carbon that went into air or sea each year 1750–2024, then today's 8.8 GtC yr⁻¹ until *Emissions stop in*; *One pulse* into a pre-industrial world); **Ocean** (chemistry on/off, the two exchange times); **Show** (time span, *Keep this run*); four charts: CO₂ with Mauna Loa dots, where the added carbon is, ocean uptake with the GCB dots, surface pH.
 
 > [!definition] A box turnover time · 🔵 Extra beyond
-> A box of volume $V$ exchanging water at rate $Q$ has turnover time $V/Q$. This is the time to pass one box volume through the exchange. Erasing a concentration difference also depends on the size of the partner box.
+> - A box of volume $V$ exchanging water at rate $Q$ has turnover time $V/Q$. This is the time to pass one box volume through the exchange.
+> - Erasing a concentration difference also depends on the size of the partner box.
 
 > [!example] Worked example · Why a large deep box responds slowly
 > <span class="scope-extra-beyond">extra · beyond</span>
@@ -140,10 +152,21 @@ Presets along the top; **What goes in** (*Our emissions*: the carbon that went i
 > | 1000 GtC | 94 % | 80 % | 28 % | 24 % |
 > | 5000 GtC | 98 % | 91 % | 54 % (re-impl. 55 %) | 42 % |
 >
-> A bigger pulse acidifies more (surface pH **7.4** after 5000 GtC vs **7.9** after 1000), so the ocean holds a smaller share, for longer. On a log time axis the uptake shows **two stages**: a plateau for decades while the top keeps up, then a fall over centuries as the deep ocean catches up. Joos et al. (2013), many larger models with land, 100 GtC into today's air: **25 ± 9 %** left after 1000 years; BEAM 21 %.
+> - A bigger pulse acidifies more (surface pH **7.4** after 5000 GtC vs **7.9** after 1000), so the ocean holds a smaller share, for longer.
+> - On a log time axis the uptake shows **two stages**: a plateau for decades while the top keeps up, then a fall over centuries as the deep ocean catches up.
+> - Joos et al. (2013), many larger models with land, 100 GtC into today's air: **25 ± 9 %** left after 1000 years; BEAM 21 %.
 
 > [!example]- Run 6 · no buffer (the linear model)
-> 1000 GtC pulse with the chemistry off: only **2 %** stays (re-impl. 1.6 %), and it leaves within decades (41 % after 10 yr, 5 % after 100). **Pencil check**: with $AB$ fixed at 0.83 and the deep box holding $\delta=50$ GtC per GtC in the top, the air's settled share is $\dfrac{AB}{AB+1+\delta}=\dfrac{0.83}{51.83}=1.6\%$. *Why can't you do the same sum with the chemistry on?* Because $AB$ then depends on $M_{UP}$, which depends on how much was added: the share must be found by solving a nonlinear equation (the app's `settle` does it by bisection).
+> - 1000 GtC pulse with the chemistry off: only **2 %** stays (re-impl. 1.6 %), and it leaves within decades (41 % after 10 yr, 5 % after 100).
+> - **Pencil check**: with $AB$ fixed at 0.83 and the deep box holding $\delta=50$ GtC per GtC in the top, the air's settled share is
+>
+>   $$
+>   \begin{aligned}
+>   \dfrac{AB}{AB+1+\delta}&=\dfrac{0.83}{51.83}\\
+>   &=1.6\%
+>   \end{aligned}.
+>   $$
+> - *Why can't you do the same sum with the chemistry on?* Because $AB$ then depends on $M_{UP}$, which depends on how much was added: the share must be found by solving a nonlinear equation (the app's `settle` does it by bisection).
 
 > [!example]- Run 7 · on paper: a better deep ocean
 > 1. Four boxes: air ↔ upper ocean ↔ **thermocline** ↔ **abyss** (and possibly upper ↔ abyss directly at the deep-water formation sites: the North Atlantic and Antarctic shortcut).
@@ -201,7 +224,10 @@ Presets along the top; **What goes in** (*Our emissions*: the carbon that went i
 > (a) Off: **independent** of the pulse (linear: $AB/(AB+1+\delta)$). On: grows with the pulse. (b) A "chemistry-off" model **underestimates** how much CO₂ stays (and for how long), so it underestimates long-run warming and damage; the error grows with cumulative emissions because acidification, which it ignores, grows with them (Glotter et al.: ~1000 ppm, ~6 °C on millennial scales for high emissions).
 
 > [!example]- Q8 · in your own words (≈150 words)
-> No. If we stopped all emissions tomorrow, CO₂ (about 425 ppm now) would fall, quickly at first, as the ocean keeps absorbing it — but not to 280 ppm. The ocean's surface layer keeps up with the air within months, but most of the carbon has to go into the deep ocean, whose water is replaced only about every thousand years, so the decline takes centuries: in a simple three-box model CO₂ gets halfway to its final level by the 2060s but needs until well after 2150 for most of the rest. And it settles around **334 ppm**: about **22 %** of the carbon we added stays in the air, because seawater becomes more acidic as it absorbs CO₂ and less able to take more. The model leaves out the land and the sea floor: over 3000–7000 years, dissolving carbonate sediments would draw CO₂ down further, and over hundreds of thousands of years the weathering of rocks would remove the rest.
+> - No. If we stopped all emissions tomorrow, CO₂ (about 425 ppm now) would fall, quickly at first, as the ocean keeps absorbing it — but not to 280 ppm.
+> - The ocean's surface layer keeps up with the air within months, but most of the carbon has to go into the deep ocean, whose water is replaced only about every thousand years, so the decline takes centuries: in a simple three-box model CO₂ gets halfway to its final level by the 2060s but needs until well after 2150 for most of the rest.
+> - And it settles around **334 ppm**: about **22 %** of the carbon we added stays in the air, because seawater becomes more acidic as it absorbs CO₂ and less able to take more.
+> - The model leaves out the land and the sea floor: over 3000–7000 years, dissolving carbonate sediments would draw CO₂ down further, and over hundreds of thousands of years the weathering of rocks would remove the rest.
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: Three boxes of carbon: air, upper ocean, deep ocean (BEAM)

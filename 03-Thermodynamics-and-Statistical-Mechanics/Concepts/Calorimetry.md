@@ -22,7 +22,8 @@ tags: [subject/thermo, type/concept, taught, extra/book, src/lecture-notes, src/
 > 🟡 **extra · book:** Schroeder §1.6 (heat capacities, calorimetry data).
 
 > [!result] Key facts
-> $q=C\Delta T$; bomb: $\Delta_cU=-q/n$ ($q_V=\Delta U$); cup: $\Delta H=-q/n$ ($q_P=\Delta H$), $q=mc\Delta T$. Calibrate with electrical heating $IVt$ or a standard (benzoic acid). Correct for heat loss by extrapolating the pre- and post-reaction drift to the ignition time.
+> - $q=C\Delta T$; bomb: $\Delta_cU=-q/n$ ($q_V=\Delta U$); cup: $\Delta H=-q/n$ ($q_P=\Delta H$), $q=mc\Delta T$.
+> - Calibrate with electrical heating $IVt$ or a standard (benzoic acid). Correct for heat loss by extrapolating the pre- and post-reaction drift to the ignition time.
 
 > [!intuition] In one picture
 > Measure a temperature rise in a vessel of known heat capacity: $q=C\Delta T$. Constant volume gives $\Delta U$, constant pressure gives $\Delta H$.

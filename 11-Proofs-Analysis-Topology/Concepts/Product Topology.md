@@ -21,7 +21,8 @@ tags: [subject/analysis, type/concept, extra/book, src/book, status/draft]
 > [!intuition] In one picture
 > Open means: pin down finitely many coordinates approximately, and ignore the rest.
 
-$\mathbb R^n$ is the $n$-fold product of $\mathbb R$; $T^n=(S^1)^n$; $GL(n,\mathbb R)$ is a topological group ([[DM08 Lie Groups]]). $X$ is Hausdorff iff the diagonal is closed in $X\times X$. Compact $\times$ compact is compact ([[Tube Lemma]]).
+- $\mathbb R^n$ is the $n$-fold product of $\mathbb R$; $T^n=(S^1)^n$; $GL(n,\mathbb R)$ is a topological group ([[DM08 Lie Groups]]).
+- $X$ is Hausdorff iff the diagonal is closed in $X\times X$. Compact $\times$ compact is compact ([[Tube Lemma]]).
 
 Used in: [[PA11 Subspaces, Products and Quotients]]. Related: [[Subspace Topology]] · [[Tube Lemma]] · [[Basis for a Topology]].
 

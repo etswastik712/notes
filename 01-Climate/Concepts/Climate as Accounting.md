@@ -16,7 +16,9 @@ tags: [subject/climate, type/concept, taught, src/joy, status/draft]
 > 🟢 **taught:** Joy O1 handout §1, §7 (2026)
 
 > [!definition] Definition
-> Four ledgers, one a week: energy, momentum, mass and salt, carbon. Each with three hats: **accountant** (which budget, what goes in and out), **data scientist** (what does it look like), **physicist/biologist** (why). The budgets are coupled: salt ↔ water ↔ latent heat ↔ momentum.
+> - Four ledgers, one a week: energy, momentum, mass and salt, carbon.
+> - Each with three hats: **accountant** (which budget, what goes in and out), **data scientist** (what does it look like), **physicist/biologist** (why).
+> - The budgets are coupled: salt ↔ water ↔ latent heat ↔ momentum.
 
 > [!intuition] In one picture
 > A planet's climate is a set of account books (energy, momentum, mass, salt, carbon); winds and currents are how they are kept balanced.

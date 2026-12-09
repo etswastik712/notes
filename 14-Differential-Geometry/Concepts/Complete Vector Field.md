@@ -17,12 +17,15 @@ tags: [subject/diff-geometry, type/concept, taught, extra/book, src/lecture-note
 > 🟡 **extra · book:** [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=234|Lee Lemma 9.15, Thm 9.16, Thm 9.18, p. 216]].
 
 > [!definition] Definition
-> $\mathcal D=\mathbb R\times M$. **Uniform Time Lemma:** if $(-\varepsilon,\varepsilon)\subseteq\mathcal D^{(p)}$ for all $p$ then $V$ is complete. Hence: compactly supported fields are complete (HW8 Q2); on a compact manifold every field is complete; **every left-invariant field on a Lie group is complete** (Thm 9.18).
+> - $\mathcal D=\mathbb R\times M$.
+> - **Uniform Time Lemma:** if $(-\varepsilon,\varepsilon)\subseteq\mathcal D^{(p)}$ for all $p$ then $V$ is complete.
+> - Hence: compactly supported fields are complete (HW8 Q2); on a compact manifold every field is complete; **every left-invariant field on a Lie group is complete** (Thm 9.18).
 
 > [!intuition] In one picture
 > A field whose particles never escape to infinity in finite time, so the flow exists for all time.
 
-Complete: $x\partial_x$, translations, rotation field, $\sin x\,\partial_x$, left-invariant $\tilde A$ on $GL(n)$. Not complete: $x^2\partial_x$ (blow-up at $1/x_0$), $\partial_x$ on $\mathbb R^2\setminus\{0\}$ (hole). Detection of incompleteness: [[Escape Lemma]].
+- Complete: $x\partial_x$, translations, rotation field, $\sin x\,\partial_x$, left-invariant $\tilde A$ on $GL(n)$.
+- Not complete: $x^2\partial_x$ (blow-up at $1/x_0$), $\partial_x$ on $\mathbb R^2\setminus\{0\}$ (hole). Detection of incompleteness: [[Escape Lemma]].
 
 Used in: [[DM12 Integral Curves, Flows and Flowouts]], [[DM14 One-Parameter Subgroups and the Exponential Map]]. Related: [[Flow of a Vector Field]] · [[Escape Lemma]] · [[Left-Invariant Vector Field]] · [[Integral Curve]].
 

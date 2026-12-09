@@ -13,7 +13,8 @@ tags: [subject/climate, type/concept, taught, extra/book, extra/beyond, src/suha
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!definition] Definition
-> In mid-latitudes (≈30–60°) the zonal-mean circulation is a weak **Ferrel cell**: air *rises* at ~60° and *sinks* at ~30°, i.e. flows poleward near the ground and equatorward aloft. It is **thermally indirect**: warm air sinks and cold air rises, the opposite of a heat engine. Poleward of ~60° a weak **Polar cell** is again thermally direct: rising at ~60°, sinking over the pole, equatorward at the surface.
+> - In mid-latitudes (≈30–60°) the zonal-mean circulation is a weak **Ferrel cell**: air *rises* at ~60° and *sinks* at ~30°, i.e. flows poleward near the ground and equatorward aloft.
+> - It is **thermally indirect**: warm air sinks and cold air rises, the opposite of a heat engine. Poleward of ~60° a weak **Polar cell** is again thermally direct: rising at ~60°, sinking over the pole, equatorward at the surface.
 
 - **Surface winds:** the poleward surface branch of the Ferrel cell is turned east (westerlies); the equatorward branch of the Polar cell is turned west (polar easterlies).
 - **Strength:** much weaker than the Hadley cell (Marshall & Plumb call them the "(much) weaker reverse cells"); named after William Ferrel (1817–1891).

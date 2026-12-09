@@ -59,18 +59,26 @@ flowchart LR
 <span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=1|Arijit, Kardar p. 1]]*
 
 > [!definition] Definition
-> **Thermodynamics** is a **phenomenological** description of the **equilibrium** properties of **macroscopic** systems. It rests on a few empirical laws; a coherent logical and mathematical structure is built on them, giving useful concepts and testable relations between measurable quantities. The laws can only be *justified* by a more fundamental microscopic theory: statistical mechanics tries to obtain them from the classical or quantum mechanics of many particles ([[TH06 From Kinetic Theory to Statistical Mechanics]]).
+> - **Thermodynamics** is a **phenomenological** description of the **equilibrium** properties of **macroscopic** systems.
+> - It rests on a few empirical laws; a coherent logical and mathematical structure is built on them, giving useful concepts and testable relations between measurable quantities.
+> - The laws can only be *justified* by a more fundamental microscopic theory: statistical mechanics tries to obtain them from the classical or quantum mechanics of many particles ([[TH06 From Kinetic Theory to Statistical Mechanics]]).
 
 > [!key] Equilibrium is timescale-relative
-> A system is in **equilibrium** when its properties do not change appreciably over the intervals of interest. Window glass is in equilibrium as a solid over decades but flows over millennia; matter and radiation in the first minutes of the Big Bang can be treated as in equilibrium. The observation time makes the concept partly subjective.
+> - A system is in **equilibrium** when its properties do not change appreciably over the intervals of interest.
+> - Window glass is in equilibrium as a solid over decades but flows over millennia; matter and radiation in the first minutes of the Big Bang can be treated as in equilibrium.
+> - The observation time makes the concept partly subjective.
 
-A system in equilibrium is described by a few **thermodynamic coordinates**, also called **state functions**: pressure and volume for a fluid; surface tension and area for a film; tension and length for a wire; electric field and polarisation for a dielectric. A **closed** system is an idealisation (like a point mass in mechanics): it is isolated by **adiabatic** walls that allow no heat exchange. **Diathermic** walls allow heat exchange, so the system is not isolated thermally. The laws imply further state functions beyond the mechanical ones: temperature ([[Zeroth Law]]), internal energy ([[TH02 Work Heat and the First Law]]) and entropy ([[TH04 The Second Law Carnot Engines and Entropy]]).
+- A system in equilibrium is described by a few **thermodynamic coordinates**, also called **state functions**: pressure and volume for a fluid; surface tension and area for a film; tension and length for a wire; electric field and polarisation for a dielectric.
+- A **closed** system is an idealisation (like a point mass in mechanics): it is isolated by **adiabatic** walls that allow no heat exchange.
+- **Diathermic** walls allow heat exchange, so the system is not isolated thermally.
+- The laws imply further state functions beyond the mechanical ones: temperature ([[Zeroth Law]]), internal energy ([[TH02 Work Heat and the First Law]]) and entropy ([[TH04 The Second Law Carnot Engines and Entropy]]).
 
 ## 2. The zeroth law and the existence of temperature
 <span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=1|Arijit, Kardar p. 1]]*
 
 > [!intuition] Why temperature is a label, not a stuff
-> If A is in equilibrium with C and B is in equilibrium with C then A and B are in equilibrium. So one number (what C reads) can label every body that is in mutual equilibrium: that number is temperature. The law says *nothing* about how it should be scaled.
+> - If A is in equilibrium with C and B is in equilibrium with C then A and B are in equilibrium. So one number (what C reads) can label every body that is in mutual equilibrium: that number is temperature.
+> - The law says *nothing* about how it should be scaled.
 
 > [!key] Zeroth law
 > If two systems A and B are separately in equilibrium with a third system C, then they are also in equilibrium with one another (**thermal equilibrium is transitive**).
@@ -129,10 +137,14 @@ $$\boxed{\ T(\mathrm K)\equiv273.16\times\frac{\lim_{P\to0}(PV)_{\rm system}}{\l
 > At constant volume $PV\propto P$, so $T=273.16\,P/P_{\rm tp}$. With $P_{\rm tp}=80$ kPa and a reading $P=109.3$ kPa: $T=273.16\times109.3/80=373.2$ K. In practice one repeats at lower and lower gas pressures and extrapolates $P\to0$, because real gases differ slightly at finite density.
 
 > [!extra-beyond]- 🔵 Extra (beyond): the kelvin since 2019
-> The lecture states the 1954 convention (the triple point of water is **defined** as $273.16$ K). Since the 2019 redefinition of the SI the Boltzmann constant $k_B=1.380649\times10^{-23}$ J K$^{-1}$ is fixed and the triple point of water is a **measured** quantity, equal to $273.16$ K to within about $0.1$ mK. For everything here the two agree.
+> - The lecture states the 1954 convention (the triple point of water is **defined** as $273.16$ K).
+> - Since the 2019 redefinition of the SI the Boltzmann constant $k_B=1.380649\times10^{-23}$ J K$^{-1}$ is fixed and the triple point of water is a **measured** quantity, equal to $273.16$ K to within about $0.1$ mK.
+> - For everything here the two agree.
 
 > [!intuition] The intercept is the thermometer reading
-> At the same bath temperature, two gases can give different $PV_m$ values at finite pressure. Dilution suppresses intermolecular corrections, and both curves approach $RT$. Arijit sketches this with the van der Waals terms: as $V_m$ grows, $a/V_m^2$ becomes small relative to $P$, and $V_m-b\approx V_m$. See [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=1|Arijit, p. 1]].
+> - At the same bath temperature, two gases can give different $PV_m$ values at finite pressure. Dilution suppresses intermolecular corrections, and both curves approach $RT$.
+> - Arijit sketches this with the van der Waals terms: as $V_m$ grows, $a/V_m^2$ becomes small relative to $P$, and $V_m-b\approx V_m$.
+> - See [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=1|Arijit, p. 1]].
 
 ![[fig_th01_gas_thermometry.png]]
 
@@ -142,13 +154,17 @@ $$\boxed{\ T(\mathrm K)\equiv273.16\times\frac{\lim_{P\to0}(PV)_{\rm system}}{\l
 <span class="scope-extra-book">extra · book</span> *Zemansky Ch. 1, §1.5–1.8 ([[Heat and thermodynamics an intermediate textbook (Mark Waldo Zemansky Richard Dittman) (z-library.sk, 1lib.sk, z-lib.sk).pdf#page=25|PDF pp.25–47]]; book page = PDF − 20)*
 
 > [!definition] Definition
-> A **thermometer** is a system with a coordinate $X$ that changes monotonically with temperature (the mercury length, a resistance, the pressure of a gas at constant volume). Assign $\theta(X)=aX$ with $a$ fixed by the triple point. Two different thermometers (different substances or different coordinates) agree at the fixed points but **not in between**, because a linear relation in one is not linear in the other: an empirical scale is **thermometer-dependent**. The constant-volume dilute-gas thermometer is the standard because every sufficiently dilute gas gives the same limit (§4); and the **thermodynamic** scale of [[TH04 The Second Law Carnot Engines and Entropy]], defined through Carnot engines, depends on no substance at all and coincides with it.
+> - A **thermometer** is a system with a coordinate $X$ that changes monotonically with temperature (the mercury length, a resistance, the pressure of a gas at constant volume).
+> - Assign $\theta(X)=aX$ with $a$ fixed by the triple point.
+> - Two different thermometers (different substances or different coordinates) agree at the fixed points but **not in between**, because a linear relation in one is not linear in the other: an empirical scale is **thermometer-dependent**.
+> - The constant-volume dilute-gas thermometer is the standard because every sufficiently dilute gas gives the same limit (§4); and the **thermodynamic** scale of [[TH04 The Second Law Carnot Engines and Entropy]], defined through Carnot engines, depends on no substance at all and coincides with it.
 
 ## 6. State functions, exact differentials and response coefficients
 <span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=1|Arijit, August notebook p. 1]]* · <span class="scope-extra-book">extra · book</span> *Zemansky Ch. 2, §2.3–2.4 ([[Heat and thermodynamics an intermediate textbook (Mark Waldo Zemansky Richard Dittman) (z-library.sk, 1lib.sk, z-lib.sk).pdf#page=52|PDF pp.52–58]])*
 
 > [!intuition] State function versus path
-> Altitude is a state function (it depends on where you are); distance walked is not. $dU$ is exact: integrating around any closed loop gives zero. $\delta Q$ and $\delta W$ are not, which is why they get a $\delta$.
+> - Altitude is a state function (it depends on where you are); distance walked is not. $dU$ is exact: integrating around any closed loop gives zero.
+> - $\delta Q$ and $\delta W$ are not, which is why they get a $\delta$.
 
 For a simple (hydrostatic) system the state is fixed by two of $(P,V,T)$ and the third follows from the equation of state, e.g. $P=P(T,V)$. A quantity $z(x,y)$ is a **state function** if its change depends only on the endpoints. Its differential
 $$\mathrm dz=M\,\mathrm dx+N\,\mathrm dy\quad(M=\partial_xz,\ N=\partial_yz)$$
@@ -167,7 +183,9 @@ $$\boxed{\ \Big(\frac{\partial P}{\partial T}\Big)_V=\frac\beta{\kappa_T}\ }$$
 so the pressure rise on heating at fixed volume follows from two table values.
 
 > [!example] Ideal gas, and water sealed in a rigid vessel
-> Ideal gas: $\beta=1/T$, $\kappa_T=1/P$, so $(\partial P/\partial T)_V=P/T$: at 300 K and 1 atm, $338$ Pa K$^{-1}$ (1 part in 300 per kelvin). **Liquid water at 20 °C** (recalled literature values $\beta=2.07\times10^{-4}$ K$^{-1}$, $\kappa_T=4.59\times10^{-10}$ Pa$^{-1}$): $(\partial P/\partial T)_V=4.5\times10^{5}$ Pa K$^{-1}$, i.e. **$4.5$ bar per kelvin**: heat a completely full, rigid, sealed container of water by 10 K and the pressure rises by about 45 bar. Liquids are nearly incompressible, so even a small expansion is resisted enormously. (Cyclic check for the ideal gas: $(\partial P/\partial V)_T(\partial V/\partial T)_P(\partial T/\partial P)_V=-1$ verified.)
+> - Ideal gas: $\beta=1/T$, $\kappa_T=1/P$, so $(\partial P/\partial T)_V=P/T$: at 300 K and 1 atm, $338$ Pa K$^{-1}$ (1 part in 300 per kelvin).
+> - **Liquid water at 20 °C** (recalled literature values $\beta=2.07\times10^{-4}$ K$^{-1}$, $\kappa_T=4.59\times10^{-10}$ Pa$^{-1}$): $(\partial P/\partial T)_V=4.5\times10^{5}$ Pa K$^{-1}$, i.e. **$4.5$ bar per kelvin**: heat a completely full, rigid, sealed container of water by 10 K and the pressure rises by about 45 bar.
+> - Liquids are nearly incompressible, so even a small expansion is resisted enormously. (Cyclic check for the ideal gas: $(\partial P/\partial V)_T(\partial V/\partial T)_P(\partial T/\partial P)_V=-1$ verified.)
 
 > [!pitfall] $(\partial x/\partial y)_z$ is not a ratio of changes at fixed anything
 > What is held constant matters: $(\partial P/\partial T)_V\ne(\partial P/\partial T)_S$. State the subscript every time, and do not "cancel" partial derivatives with different subscripts.

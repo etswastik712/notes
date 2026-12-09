@@ -18,7 +18,9 @@ tags: [subject/analysis, type/chapter, extra/book, extra/beyond, src/book, src/o
 <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!warning] Why this chapter exists, and what it rests on
-> Written 2026-10-30 as a **prerequisite for [[DM02 Smooth Maps and Partitions of Unity]], [[DM03 Tangent Vectors and the Differential]] and [[DM04 The Tangent Bundle and the Rank Theorem]]**: smooth structures, differentials and the rank theorem on manifolds are *the Euclidean statements below transported by charts*. **No lecture of this course covers it.** Proofs follow Lee, *Introduction to Smooth Manifolds*, Appendix C ([[John M. Lee - Introduction to Smooth Manifolds.pdf#page=660|Lee App. C, pp. 642–662]]; printed page = PDF page − 18) and Spivak, *Calculus on Manifolds*, Ch. 2; the Euclidean rank theorem is Lee Thm 4.12 specialised to $\mathbb R^m$. The numbers are recomputed in `scripts/pa13_numbers.py`, and the matrix derivatives of §1 are the ones used in MT3184 homework 5 and 7.
+> - Written 2026-10-30 as a **prerequisite for [[DM02 Smooth Maps and Partitions of Unity]], [[DM03 Tangent Vectors and the Differential]] and [[DM04 The Tangent Bundle and the Rank Theorem]]**: smooth structures, differentials and the rank theorem on manifolds are *the Euclidean statements below transported by charts*.
+> - **No lecture of this course covers it.** Proofs follow Lee, *Introduction to Smooth Manifolds*, Appendix C ([[John M. Lee - Introduction to Smooth Manifolds.pdf#page=660|Lee App. C, pp. 642–662]]; printed page = PDF page − 18) and Spivak, *Calculus on Manifolds*, Ch. 2; the Euclidean rank theorem is Lee Thm 4.12 specialised to $\mathbb R^m$.
+> - The numbers are recomputed in `scripts/pa13_numbers.py`, and the matrix derivatives of §1 are the ones used in MT3184 homework 5 and 7.
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
 > 🟡 **Extra · book** (Lee App. C: Props. C.3, C.4, C.10, C.29, Thm C.34, Lemma C.35, Thm C.40; Spivak Ch. 2; Munkres *Analysis on Manifolds*)
@@ -35,7 +37,9 @@ tags: [subject/analysis, type/chapter, extra/book, extra/beyond, src/book, src/o
 > - state and prove the **constant-rank theorem** in $\mathbb R^m$, and deduce the normal forms of immersions and submersions.
 
 > [!intuition] The one-sentence story
-> A differentiable map *looks like its derivative* near a point. The inverse function theorem says that if the derivative is invertible, the map itself is invertible near the point; the implicit function theorem says the same for solving equations; the rank theorem says that if the derivative has constant rank $r$, the map looks, in suitable coordinates, like the standard projection-then-inclusion $(x^1,\dots,x^m)\mapsto(x^1,\dots,x^r,0,\dots,0)$. Differential geometry is these three theorems applied chart by chart.
+> - A differentiable map *looks like its derivative* near a point.
+> - The inverse function theorem says that if the derivative is invertible, the map itself is invertible near the point; the implicit function theorem says the same for solving equations; the rank theorem says that if the derivative has constant rank $r$, the map looks, in suitable coordinates, like the standard projection-then-inclusion $(x^1,\dots,x^m)\mapsto(x^1,\dots,x^r,0,\dots,0)$.
+> - Differential geometry is these three theorems applied chart by chart.
 
 ```mermaid
 flowchart LR
@@ -58,7 +62,8 @@ flowchart LR
 > [!definition] Definition
 > $F:U\to\mathbb R^m$ ($U\subseteq\mathbb R^n$ open) is **differentiable at $a$** if there is a linear map $DF(a):\mathbb R^n\to\mathbb R^m$ with
 > $$\lim_{h\to0}\frac{|F(a+h)-F(a)-DF(a)h|}{|h|}=0 .$$
-> $DF(a)$ is unique; in the standard bases its matrix is the **Jacobian** $\big(\partial F^i/\partial x^j(a)\big)$. If all partial derivatives exist and are continuous ($F\in C^1$) then $F$ is differentiable (Lee C.10). $F$ is **smooth** ($C^\infty$) if all partial derivatives of all orders exist and are continuous.
+> - $DF(a)$ is unique; in the standard bases its matrix is the **Jacobian** $\big(\partial F^i/\partial x^j(a)\big)$.
+> - If all partial derivatives exist and are continuous ($F\in C^1$) then $F$ is differentiable (Lee C.10). $F$ is **smooth** ($C^\infty$) if all partial derivatives of all orders exist and are continuous.
 
 > [!intuition] Best linear approximation
 > $DF(a)h$ is what $F$ does to a small displacement $h$, to first order: the graph of $F$ near $(a,F(a))$ is the tangent plane of $DF(a)$. Differentiability is exactly the statement that the error is *smaller than linear* in $|h|$.
@@ -84,7 +89,13 @@ flowchart LR
 > [!proof] Proof · Lipschitz estimate (Lee C.29)
 > Put $g(t)=F(y+t(x-y))$. Then $F(x)-F(y)=\int_0^1g'(t)\,dt=\int_0^1DF(y+t(x-y))(x-y)\,dt$, of norm at most $M|x-y|$. $\square$
 
-**Equality of mixed partials** (Lee C.6): if the second partials of $F$ exist and are continuous, $\partial^2F/\partial x^i\partial x^j=\partial^2F/\partial x^j\partial x^i$. This is what makes $d\circ d=0$ for differential forms and the Lie bracket of coordinate fields vanish ($[\partial_i,\partial_j]=0$, [[DM10 Vector Fields and Lie Brackets]]).
+**Equality of mixed partials** (Lee C.6): if the second partials of $F$ exist and are continuous,
+
+$$
+\partial^2F/\partial x^i\partial x^j=\partial^2F/\partial x^j\partial x^i.
+$$
+
+This is what makes $d\circ d=0$ for differential forms and the Lie bracket of coordinate fields vanish ($[\partial_i,\partial_j]=0$, [[DM10 Vector Fields and Lie Brackets]]).
 
 ## 3. The contraction mapping principle
 <span class="scope-extra-book">extra · book</span> *Lee Lemma C.35 ([[John M. Lee - Introduction to Smooth Manifolds.pdf#page=675|p. 657]])*
@@ -93,14 +104,25 @@ flowchart LR
 > Let $X$ be a nonempty **complete** metric space and $T:X\to X$ with $d(Tx,Ty)\le L\,d(x,y)$ for some $L<1$. Then $T$ has a **unique** fixed point $x^*$, and for every $x_0$ the iterates $x_{n+1}=Tx_n$ converge to $x^*$ with $d(x_n,x^*)\le\dfrac{L^n}{1-L}d(x_1,x_0)$.
 
 > [!proof] Proof · Contraction Lemma
-> **1.** $d(x_{n+1},x_n)\le L^nd(x_1,x_0)$, so for $m>n$, $d(x_m,x_n)\le\dfrac{L^n}{1-L}d(x_1,x_0)$: the sequence is Cauchy and converges to some $x^*$. $T$ is continuous, so $Tx^*=\lim Tx_n=x^*$.
+> **1.** $d(x_{n+1},x_n)\le L^nd(x_1,x_0)$, so for $m>n$, $d(x_m,x_n)\le\dfrac{L^n}{1-L}d(x_1,x_0)$: the sequence is Cauchy and converges to some $x^*$.
+>
+> $T$ is continuous, so
+>
+> $$
+> \begin{aligned}
+> Tx^*&=\lim Tx_n\\
+> &=x^*
+> \end{aligned}.
+> $$
 >
 > **2.** If $y$ is another fixed point, $d(x^*,y)=d(Tx^*,Ty)\le L\,d(x^*,y)$ forces $d(x^*,y)=0$.
 >
 > **3.** The error bound follows by letting $m\to\infty$. $\square$
 
 > [!example] $\cos x=x$
-> $T=\cos$ maps $[0,1]$ into $[0,1]$ with $|T'|=|\sin x|\le\sin1=0.841471$, so it is a contraction on the complete space $[0,1]$. From $x_0=1$ the iterates reach error $<10^{-12}$ after **67** steps; the limit is $x^*=0.7390851332\ldots$. The a-priori bound $n\ge\ln\!\big(\varepsilon(1-L)/|x_1-x_0|\big)/\ln L$ is **166** (conservative); the actual error ratios $0.596,0.716,0.642,0.693,0.660$ oscillate towards $|\sin x^*|=0.6736$, the *local* contraction rate. (Figure A.)
+> - $T=\cos$ maps $[0,1]$ into $[0,1]$ with $|T'|=|\sin x|\le\sin1=0.841471$, so it is a contraction on the complete space $[0,1]$.
+> - From $x_0=1$ the iterates reach error $<10^{-12}$ after **67** steps; the limit is $x^*=0.7390851332\ldots$.
+> - The a-priori bound $n\ge\ln\!\big(\varepsilon(1-L)/|x_1-x_0|\big)/\ln L$ is **166** (conservative); the actual error ratios $0.596,0.716,0.642,0.693,0.660$ oscillate towards $|\sin x^*|=0.6736$, the *local* contraction rate. (Figure A.)
 
 > [!pitfall] Completeness matters
 > $T(x)=x/2$ is a contraction of $(0,1]$ into itself without a fixed point: $(0,1]$ is not complete. $T(x)=x+1/x$ on $[1,\infty)$ satisfies $d(Tx,Ty)<d(x,y)$ for $x\ne y$ but not with a uniform $L<1$, and has no fixed point.
@@ -122,10 +144,14 @@ flowchart LR
 > **Step 4 (differentiable).** For $|x|\le\delta$, $\|I-DF(x)\|=\|DG(x)\|\le\tfrac12$, so $DF(x)$ is invertible (Neumann series) with $\|DF(x)^{-1}\|\le2$. Let $y,y'\in V_0$, $x=H(y)$, $x'=H(y')$. Then
 > $$H(y')-H(y)-DF(x)^{-1}(y'-y)=-DF(x)^{-1}\big[F(x')-F(x)-DF(x)(x'-x)\big],$$
 > of norm $\le2\,\varepsilon(|x'-x|)\,|x'-x|\le4\,\varepsilon(2|y'-y|)\,|y'-y|$, where $\varepsilon(\rho)\to0$ as $\rho\to0$ is the differentiability error of $F$ at $x$. So $H$ is differentiable at $y$ with $DH(y)=DF(H(y))^{-1}$.
-> **Step 5 (smooth).** $DH=\mathrm{inv}\circ DF\circ H$, where $\mathrm{inv}$ is matrix inversion, smooth on the invertible matrices (Cramer's rule). Since $DF$ is smooth and $H$ continuous, $DH$ is continuous: $H\in C^1$. If $H\in C^k$ then $DH=\mathrm{inv}\circ DF\circ H\in C^k$, so $H\in C^{k+1}$; by induction $H$ is smooth. $\square$
+> - **Step 5 (smooth).** $DH=\mathrm{inv}\circ DF\circ H$, where $\mathrm{inv}$ is matrix inversion, smooth on the invertible matrices (Cramer's rule).
+> - Since $DF$ is smooth and $H$ continuous, $DH$ is continuous: $H\in C^1$. If $H\in C^k$ then $DH=\mathrm{inv}\circ DF\circ H\in C^k$, so $H\in C^{k+1}$; by induction $H$ is smooth.
+> - $\square$
 
 > [!example] The inverse of $z\mapsto z^2$ by contraction
-> $F(x,y)=(x^2-y^2,\,2xy)$ is $z\mapsto z^2$. At $a=(1,0)$, $DF(a)=2I$. To solve $F(p)=(1.1,0.2)$ iterate $p\mapsto p-DF(a)^{-1}(F(p)-y)$ from $p=a$: the errors against the exact root $\sqrt{1.1+0.2i}=1.0530987581+0.0949578558\,i$ are $5.9\times10^{-3},6.5\times10^{-4},7.1\times10^{-5},\ldots,1.1\times10^{-9}$ after 8 steps, a geometric rate $0.109=\|I-DF(a)^{-1}DF(p^*)\|$ (figure B). The theorem's local inverse is the **principal square root**.
+> - $F(x,y)=(x^2-y^2,\,2xy)$ is $z\mapsto z^2$. At $a=(1,0)$, $DF(a)=2I$.
+> - To solve $F(p)=(1.1,0.2)$ iterate $p\mapsto p-DF(a)^{-1}(F(p)-y)$ from $p=a$: the errors against the exact root $\sqrt{1.1+0.2i}=1.0530987581+0.0949578558\,i$ are $5.9\times10^{-3},6.5\times10^{-4},7.1\times10^{-5},\ldots,1.1\times10^{-9}$ after 8 steps, a geometric rate $0.109=\|I-DF(a)^{-1}DF(p^*)\|$ (figure B).
+> - The theorem's local inverse is the **principal square root**.
 
 > [!pitfall] A local diffeomorphism need not be injective
 > $F(x,y)=(e^x\cos y,\,e^x\sin y)$ has $\det DF=e^{2x}>0$ at every point, so it is a local diffeomorphism everywhere, yet $F(x,y+2\pi)=F(x,y)$: it is **not** injective (it is the exponential $\mathbb C\to\mathbb C^\times$, a *covering map*, [[DM05 Immersions, Embeddings, Submersions and Coverings]]). And the condition $\det DF(a)\neq0$ is sufficient, not necessary for $F$ to be a homeomorphism: $F(x,y)=(x^3,y)$ is a smooth homeomorphism of $\mathbb R^2$ with $DF(0)$ singular, and its inverse is not differentiable at $0$.
@@ -142,10 +168,22 @@ flowchart LR
 >
 > **2.** Write the inverse as $F^{-1}(x,z)=(x,h(x,z))$ with $h$ smooth and set $g(x)=h(x,c)$.
 >
-> **3.** For $(x,y)\in U_0$: $\Phi(x,y)=c\iff F(x,y)=(x,c)\iff(x,y)=F^{-1}(x,c)\iff y=g(x)$. Differentiating $\Phi(x,g(x))=c$ gives the formula for $g'$. $\square$
+> **3.** For $(x,y)\in U_0$:
+>
+> $$
+> \Phi(x,y)=c\iff F(x,y)=(x,c)\iff(x,y)=F^{-1}(x,c)\iff y=g(x).
+> $$
+>
+> Differentiating $\Phi(x,g(x))=c$ gives the formula for $g'$.
+>
+> $\square$
 
 > [!example] The circle, with numbers
-> $\Phi(x,y)=x^2+y^2-1$, $c=0$. At $(0,1)$, $\partial_y\Phi=2\ne0$: near $(0,1)$ the circle is the graph of $g(x)=\sqrt{1-x^2}$, and $g'(0.6)=-x/g=-0.75$ (central difference $-0.750000$). At $(1,0)$, $\partial_y\Phi=0$: the tangent is vertical and the circle is **not** a graph over the $x$-axis there; but $\partial_x\Phi=2\ne0$, so near $(1,0)$ it is a graph $x=g(y)$ over the $y$-axis. In general the theorem says: where *some* partial derivative of $\Phi$ is nonzero, the level set is locally a graph over the other coordinates. This is the regular level set theorem of [[DM06 Submanifolds]].
+> - $\Phi(x,y)=x^2+y^2-1$, $c=0$.
+> - At $(0,1)$, $\partial_y\Phi=2\ne0$: near $(0,1)$ the circle is the graph of $g(x)=\sqrt{1-x^2}$, and $g'(0.6)=-x/g=-0.75$ (central difference $-0.750000$).
+> - At $(1,0)$, $\partial_y\Phi=0$: the tangent is vertical and the circle is **not** a graph over the $x$-axis there; but $\partial_x\Phi=2\ne0$, so near $(1,0)$ it is a graph $x=g(y)$ over the $y$-axis.
+> - In general the theorem says: where *some* partial derivative of $\Phi$ is nonzero, the level set is locally a graph over the other coordinates.
+> - This is the regular level set theorem of [[DM06 Submanifolds]].
 
 ## 6. The rank theorem in $\mathbb R^m$
 <span class="scope-extra-book">extra · book</span> *Lee Thm 4.12 (manifold version); Spivak Problem 2-32; Munkres Analysis on Manifolds*
@@ -155,7 +193,8 @@ flowchart LR
 > $$\psi\circ F\circ\varphi^{-1}(x^1,\dots,x^m)=(x^1,\dots,x^r,0,\dots,0).$$
 
 > [!intuition] Constant rank means "one picture everywhere"
-> A linear map of rank $r$ is, in suitable bases, the identity on $r$ coordinates and zero on the rest. The rank theorem says a *nonlinear* map of constant rank is this, up to **nonlinear** changes of coordinates in domain and target. If the rank jumps (e.g. $x\mapsto x^2$, rank $1$ except at $0$) there is no normal form.
+> - A linear map of rank $r$ is, in suitable bases, the identity on $r$ coordinates and zero on the rest. The rank theorem says a *nonlinear* map of constant rank is this, up to **nonlinear** changes of coordinates in domain and target.
+> - If the rank jumps (e.g. $x\mapsto x^2$, rank $1$ except at $0$) there is no normal form.
 
 > [!proof]- Proof
 > After permuting coordinates in the domain and in the target we may assume the $r\times r$ block $\partial(F^1,\dots,F^r)/\partial(x^1,\dots,x^r)$ is invertible at $a$.
@@ -164,10 +203,13 @@ flowchart LR
 > **Step 2 ($H$ depends only on $u'=(u^1,\dots,u^r)$).** $\operatorname{rank}DG=\operatorname{rank}DF=r$ because $\varphi$ is a diffeomorphism, and
 > $$DG(u)=\begin{pmatrix}I_r&0\\\partial H/\partial u'&\partial H/\partial u''\end{pmatrix}\quad\Rightarrow\quad\operatorname{rank}DG=r+\operatorname{rank}\frac{\partial H}{\partial u''}.$$
 > So $\partial H/\partial u''\equiv0$. On a product of balls (convex in $u''$) the Lipschitz estimate gives $H(u)=H(u')$.
-> **Step 3 (straighten the target).** Define $\psi(w)=(w^1,\dots,w^r,\;w^{r+1}-H^{r+1}(w'),\dots,w^n-H^n(w'))$. Its Jacobian is lower unitriangular, hence invertible, so $\psi$ is a diffeomorphism (inverse $w\mapsto(w',w''+H(w'))$). Then $\psi\circ G(u)=(u',0)$, i.e. $\psi\circ F\circ\varphi^{-1}(u)=(u^1,\dots,u^r,0,\dots,0)$. $\square$
+> - **Step 3 (straighten the target).** Define $\psi(w)=(w^1,\dots,w^r,\;w^{r+1}-H^{r+1}(w'),\dots,w^n-H^n(w'))$. Its Jacobian is lower unitriangular, hence invertible, so $\psi$ is a diffeomorphism (inverse $w\mapsto(w',w''+H(w'))$).
+> - Then $\psi\circ G(u)=(u',0)$, i.e. $\psi\circ F\circ\varphi^{-1}(u)=(u^1,\dots,u^r,0,\dots,0)$. $\square$
 
 > [!example] A rank-one map normalised, checked symbolically
-> $F(u,v)=(u+v,(u+v)^2)$ has $DF=\begin{pmatrix}1&1\\2(u+v)&2(u+v)\end{pmatrix}$, rank $1$ everywhere. Take $\varphi(u,v)=(u+v,v)$ (so $\varphi^{-1}(s,t)=(s-t,t)$): then $F\circ\varphi^{-1}(s,t)=(s,s^2)$, so $H(s)=s^2$ does not depend on $t$, and $\psi(a,b)=(a,b-a^2)$ gives $\psi\circ F\circ\varphi^{-1}(s,t)=(s,0)$ (`pa13_numbers.py`, sympy). Geometrically $F$ collapses the lines $u+v=\text{const}$ to points and maps the quotient onto the parabola $b=a^2$.
+> - $F(u,v)=(u+v,(u+v)^2)$ has $DF=\begin{pmatrix}1&1\\2(u+v)&2(u+v)\end{pmatrix}$, rank $1$ everywhere.
+> - Take $\varphi(u,v)=(u+v,v)$ (so $\varphi^{-1}(s,t)=(s-t,t)$): then $F\circ\varphi^{-1}(s,t)=(s,s^2)$, so $H(s)=s^2$ does not depend on $t$, and $\psi(a,b)=(a,b-a^2)$ gives $\psi\circ F\circ\varphi^{-1}(s,t)=(s,0)$ (`pa13_numbers.py`, sympy).
+> - Geometrically $F$ collapses the lines $u+v=\text{const}$ to points and maps the quotient onto the parabola $b=a^2$.
 
 > [!key] The two extreme cases (used constantly)
 > * **Submersion** ($r=n\le m$, rank $n$): $\psi$ is not needed, $F\circ\varphi^{-1}(u)=(u^1,\dots,u^n)$ is the projection.

@@ -24,7 +24,14 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 ## Consequences
 $E[XY]=E[X]E[Y]$, $\mathrm{Cov}=0$, $\mathrm{Var}[X+Y]=\mathrm{Var}[X]+\mathrm{Var}[Y]$, $M_{X+Y}=M_XM_Y$. The converse of the covariance statement is false: $X$ uniform on $\{-2,\dots,2\}$ and $Y=X^2$ have $E[XY]=0=E[X]E[Y]$ yet $Y$ is a function of $X$.
 
-A single failing cell disproves independence: for (sum, max) of two dice, $P[7,5]=\frac1{18}\ne\frac6{36}\cdot\frac9{36}=\frac1{24}$.
+A single failing cell disproves independence: for (sum, max) of two dice,
+
+$$
+\begin{aligned}
+P[7,5]&=\frac1{18}\ne\frac6{36}\cdot\frac9{36}\\
+&=\frac1{24}
+\end{aligned}.
+$$
 
 Used in: [[PR04 Joint Distributions Expectation and Variance]]. Related: [[Independence of Events]] · [[Joint Distribution]] · [[Covariance and Correlation]].
 

@@ -10,7 +10,12 @@ trust_tier: agent_written
 > [!result] Source note
 > The distribution of the net difference between successes and failures in n coin tosses, constrained to values of the form 2k - n where k is the number of successes.
 
-$$X = X_H - X_T = 2X_H - n$$
+$$
+\begin{aligned}
+X&=X_H - X_T\\
+&=2X_H - n
+\end{aligned}
+$$
 
 ## Links
 

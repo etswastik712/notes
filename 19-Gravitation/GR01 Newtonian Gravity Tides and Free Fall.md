@@ -22,7 +22,8 @@ tags: [subject/gravitation, type/chapter, extra/book, extra/beyond, src/book, st
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
 > [!intuition] Starting point
-> Compare two experiments. Drop one accelerometer and read its internal force sensor. Drop two nearby test masses with equal velocities and measure how their separation changes. These measurements already distinguish a uniform gravitational pull from a tide before introducing spacetime curvature.
+> - Compare two experiments. Drop one accelerometer and read its internal force sensor. Drop two nearby test masses with equal velocities and measure how their separation changes.
+> - These measurements already distinguish a uniform gravitational pull from a tide before introducing spacetime curvature.
 
 > [!key] After this chapter you can
 > - Derive the Newtonian field and its flux from a gravitational potential.
@@ -30,7 +31,8 @@ tags: [subject/gravitation, type/chapter, extra/book, extra/beyond, src/book, st
 > - Separate accelerometer readings, tidal measurements and coordinate acceleration.
 
 > [!definition] Definition · Field and tide
-> The gravitational field is acceleration per unit test mass in Newtonian motion. A tide is the difference in acceleration across a small spatial separation. It is measured by comparing two falling bodies.
+> - The gravitational field is acceleration per unit test mass in Newtonian motion. A tide is the difference in acceleration across a small spatial separation.
+> - It is measured by comparing two falling bodies.
 
 > [!postulate] Postulate · Newtonian gravitational model
 > Use inverse-square attraction, superposition and equal gravitational-to-inertial mass ratio for the test bodies.
@@ -39,22 +41,35 @@ tags: [subject/gravitation, type/chapter, extra/book, extra/beyond, src/book, st
 
 <span class="scope-extra-book">extra · book</span> *Schutz §8.4; Carroll §4; Avtar vector calculus*
 
-Drop two balls side by side from a short distance above Earth. Relative to the floor they both accelerate downward. Relative to a tiny freely falling laboratory, they are momentarily almost at rest. A precision measurement then shows them draw slightly closer together. Release them one above the other and they separate. The two observations distinguish a common acceleration from a gravitational gradient.
+- Drop two balls side by side from a short distance above Earth. Relative to the floor they both accelerate downward.
+- Relative to a tiny freely falling laboratory, they are momentarily almost at rest. A precision measurement then shows them draw slightly closer together.
+- Release them one above the other and they separate. The two observations distinguish a common acceleration from a gravitational gradient.
 
 > [!intuition] Compare the two instruments
-> A supported accelerometer reads roughly $g$ because the floor pushes on it. An ideal falling accelerometer reads zero. Two falling accelerometers separated by a baseline still register a changing separation if the field varies across the baseline. A constellation of freely moving masses measures tides.
+> - A supported accelerometer reads roughly $g$ because the floor pushes on it. An ideal falling accelerometer reads zero.
+> - Two falling accelerometers separated by a baseline still register a changing separation if the field varies across the baseline.
+> - A constellation of freely moving masses measures tides.
 
-In Newtonian notation a particle feels $m_g\mathbf g$ and responds with $m_i\mathbf a$. If $m_g/m_i$ is universal, choose units in which it is one and both masses fall with $\mathbf a=\mathbf g$, independent of composition within the test-body approximation. The weak equivalence principle concerns universal free fall. The Einstein equivalence principle adds that local non-gravitational physics in a freely falling frame has its special-relativistic form. Here local means a small enough spacetime region that tidal corrections are negligible for the measurement in question.
+- In Newtonian notation a particle feels $m_g\mathbf g$ and responds with $m_i\mathbf a$.
+- If $m_g/m_i$ is universal, choose units in which it is one and both masses fall with $\mathbf a=\mathbf g$, independent of composition within the test-body approximation.
+- The weak equivalence principle concerns universal free fall. The Einstein equivalence principle adds that local non-gravitational physics in a freely falling frame has its special-relativistic form.
+- Here local means a small enough spacetime region that tidal corrections are negligible for the measurement in question.
 
 ### The scale of the free-fall claim
 
-An ideal accelerometer measures the non-gravitational force per unit inertial mass acting to keep its parts together. On the floor, the restoring force is nonzero. When the laboratory and instrument are released together, their common gravitational acceleration disappears from this relative reading. The approximation uses a small test body, negligible self-gravity, and brief times or small regions over which gradients cannot noticeably separate its parts.
+- An ideal accelerometer measures the non-gravitational force per unit inertial mass acting to keep its parts together.
+- On the floor, the restoring force is nonzero. When the laboratory and instrument are released together, their common gravitational acceleration disappears from this relative reading.
+- The approximation uses a small test body, negligible self-gravity, and brief times or small regions over which gradients cannot noticeably separate its parts.
 
 > [!intuition] Compare riding a lift and spanning an entire planet
-> A tiny falling lift can compare its own clock, accelerometer and ruler. It cannot remove differences between free fall on opposite sides of Earth. “Local” measures the range of the apparatus relative to the scale on which the gravitational field varies.
+> - A tiny falling lift can compare its own clock, accelerometer and ruler. It cannot remove differences between free fall on opposite sides of Earth.
+> - “Local” measures the range of the apparatus relative to the scale on which the gravitational field varies.
 
 > [!example] What each reading means · 🔵 Extra beyond
-> Hold a $0.20\,\mathrm{kg}$ accelerometer near Earth's surface. A stand supplies $1.96\,\mathrm N$ of upward force. Release it in vacuum. Its Newtonian downward acceleration is still $9.81\,\mathrm{m\,s^{-2}}$, but its accelerometer reading changes from about $9.81$ to about zero. This translates directly to the proper acceleration distinction in GR. Its own worldline can be geodesic even as nearby free bodies drift relative to it.
+> - Hold a $0.20\,\mathrm{kg}$ accelerometer near Earth's surface. A stand supplies $1.96\,\mathrm N$ of upward force.
+> - Release it in vacuum.
+> - Its Newtonian downward acceleration is still $9.81\,\mathrm{m\,s^{-2}}$, but its accelerometer reading changes from about $9.81$ to about zero.
+> - This translates directly to the proper acceleration distinction in GR. Its own worldline can be geodesic even as nearby free bodies drift relative to it.
 
 ## Potential, flux and spherical symmetry
 
@@ -70,10 +85,13 @@ $$
 \nabla\cdot\mathbf g=-4\pi G\rho,\qquad
 \nabla^2\Phi=4\pi G\rho.
 $$
-Dimensions agree because $\Phi$ is energy per mass in $\mathrm{m^2\,s^{-2}}$. Its Laplacian and $G\rho$ both have units $\mathrm{s^{-2}}$. In a spherical system with total radius $R$, symmetry implies $g_r(r)=-GM(<r)/r^2$. A uniform sphere has $g_r=-GM r/R^3$ inside and $-GM/r^2$ outside. A hollow spherical shell has zero interior field and a constant interior potential. Adding a constant to $\Phi$ leaves $\mathbf g$ independent of the chosen potential origin.
+- Dimensions agree because $\Phi$ is energy per mass in $\mathrm{m^2\,s^{-2}}$. Its Laplacian and $G\rho$ both have units $\mathrm{s^{-2}}$.
+- In a spherical system with total radius $R$, symmetry implies $g_r(r)=-GM(<r)/r^2$. A uniform sphere has $g_r=-GM r/R^3$ inside and $-GM/r^2$ outside.
+- A hollow spherical shell has zero interior field and a constant interior potential. Adding a constant to $\Phi$ leaves $\mathbf g$ independent of the chosen potential origin.
 
 > [!intuition] A flux integral counts enclosed source
-> Outside a spherical source, each larger sphere collects exactly the same total inward flux through more area. This is the origin of $r^{-2}$. In a uniform sphere, the enclosed mass grows as $r^3$ and wins over the growing area, so the field increases linearly toward the surface.
+> - Outside a spherical source, each larger sphere collects exactly the same total inward flux through more area. This is the origin of $r^{-2}$.
+> - In a uniform sphere, the enclosed mass grows as $r^3$ and wins over the growing area, so the field increases linearly toward the surface.
 
 ### Derive the shell theorem directly from the inverse-square law
 
@@ -98,16 +116,21 @@ Dimensions agree because $\Phi$ is energy per mass in $\mathrm{m^2\,s^{-2}}$. It
 >
 > **2. Compare the radial integrals inside and outside.**
 >
-> The second step used $s\,ds=rR\sin\theta\,d\theta$. Outside, the length of the integration interval is $2R$, giving $\Phi=-GM/r$. Inside it is $2r$, giving $\Phi=-GM/R$. At the centre that value follows by continuity or directly since every mass element is at distance $R$. The potential is continuous at the surface. Its radial derivative jumps because the ideal thin shell places finite mass on a surface of zero thickness.
+> - The second step used $s\,ds=rR\sin\theta\,d\theta$. Outside, the length of the integration interval is $2R$, giving $\Phi=-GM/r$.
+> - Inside it is $2r$, giving $\Phi=-GM/R$. At the centre that value follows by continuity or directly since every mass element is at distance $R$.
+> - The potential is continuous at the surface. Its radial derivative jumps because the ideal thin shell places finite mass on a surface of zero thickness.
 
 > [!derivation] Derivation
-> **1.** Now build an extended spherical body out of shells. Exterior shells add constants to the interior potential and disappear upon differentiation. Interior shells act like point masses at the centre.
+> **1.** Now build an extended spherical body out of shells.
+>
+> - Exterior shells add constants to the interior potential and disappear upon differentiation. Interior shells act like point masses at the centre.
 >
 > **2.** This proves the $M(<r)$ rule independently of using Gauss's law.
 >
 > **3.** It also states exactly where symmetry entered: at fixed $\theta$ each ring was uniformly weighted. An irregular shell generally produces an interior field.
 
-The inverse-square force, its superposition and the equality of inertial and passive gravitational mass are physical inputs to Newtonian gravity. This shell proof does not establish the equivalence principle experimentally. Strong-field relativistic gravity is outside the Newtonian approximation.
+- The inverse-square force, its superposition and the equality of inertial and passive gravitational mass are physical inputs to Newtonian gravity.
+- This shell proof does not establish the equivalence principle experimentally. Strong-field relativistic gravity is outside the Newtonian approximation.
 
 ### Integrate inward to get the continuous potential
 
@@ -125,12 +148,26 @@ The inverse-square force, its superposition and the equality of inertial and pas
 > **4.** The Poisson equation holds in each region. There is no surface delta because the first derivative is continuous.
 
 > [!derivation] Derivation · Check the local differential equation at the centre
-> **1.** In spherical symmetry $\nabla^2\Phi=r^{-2}\partial_r(r^2\partial_r\Phi)$. For the interior, $r^2\partial_r\Phi=GM r^3/R^3$, hence $\nabla^2\Phi=3GM/R^3=4\pi G\rho$.
+> **1.** In spherical symmetry $\nabla^2\Phi=r^{-2}\partial_r(r^2\partial_r\Phi)$.
+>
+> For the interior, $r^2\partial_r\Phi=GM r^3/R^3$, hence
+>
+> $$
+> \begin{aligned}
+> \nabla^2\Phi&=3GM/R^3\\
+> &=4\pi G\rho
+> \end{aligned}.
+> $$
 >
 > **2.** At $r=0$ the limit is finite. Outside, $r^2\partial_r\Phi=GM$ is constant and the Laplacian vanishes.
 
 > [!example] Energy and local acceleration in the same model · 🔵 Extra beyond
-> Using $GM/R=gR$ for the adopted Earth model, the surface-to-centre potential difference in magnitude is $GM/(2R)=3.13\times10^7\,\mathrm{J\,kg^{-1}}$. The acceleration *at* the centre is zero. A potential difference integrates the field along a path, so these two facts are compatible.
+> - Using $GM/R=gR$ for the adopted Earth model, the surface-to-centre potential difference in magnitude is
+>
+>   $$
+>   GM/(2R)=3.13\times10^7\,\mathrm{J\,kg^{-1}}.
+>   $$
+> - The acceleration *at* the centre is zero. A potential difference integrates the field along a path, so these two facts are compatible.
 
 ## Differentiate the field to find tides
 
@@ -150,21 +187,35 @@ The inverse-square force, its superposition and the equality of inertial and pas
 >
 > **2.** The radial eigenvalue is $2GM/r^3$, and both transverse eigenvalues are $-GM/r^3$.
 >
-> **3.** The trace is zero in vacuum even though each relative acceleration can be measurable. In general $\operatorname{tr}\mathcal T=-4\pi G\rho$. Inside a uniform sphere all three eigenvalues equal $-GM/R^3$.
+> **3.** The trace is zero in vacuum even though each relative acceleration can be measurable.
+>
+> - In general $\operatorname{tr}\mathcal T=-4\pi G\rho$. Inside a uniform sphere all three eigenvalues equal $-GM/R^3$.
 
 ![[fig_gr01_tides.png|680]]
 *Arrows show relative acceleration in a frame falling with the centre of a small cloud outside a spherical body. Radial separations increase and transverse separations decrease.*
 
 > [!example] Two masses 10 m apart near Earth · 🔵 Extra beyond
-> Approximate Earth by a sphere with $R=6.371\times10^6\,\mathrm m$ and $GM/R^2=9.81\,\mathrm{m\,s^{-2}}$. For radial separation $10\,\mathrm m$, $\Delta a\simeq 2g\Delta r/R=3.08\times10^{-5}\,\mathrm{m\,s^{-2}}$ outward relative to the reference. For a transverse baseline of the same size the relative acceleration points inward and has half that magnitude. These are small corrections to the common $9.81\,\mathrm{m\,s^{-2}}$ shared by the two masses.
+> - Approximate Earth by a sphere with $R=6.371\times10^6\,\mathrm m$ and $GM/R^2=9.81\,\mathrm{m\,s^{-2}}$.
+> - For radial separation $10\,\mathrm m$, $\Delta a\simeq 2g\Delta r/R=3.08\times10^{-5}\,\mathrm{m\,s^{-2}}$ outward relative to the reference.
+> - For a transverse baseline of the same size the relative acceleration points inward and has half that magnitude.
+> - These are small corrections to the common $9.81\,\mathrm{m\,s^{-2}}$ shared by the two masses.
 
 > [!example] A two-kilometre-altitude check in a toy uniform Earth · 🔵 Extra beyond
-> At $r=R/2$ inside this model, the field magnitude is $4.905\,\mathrm{m\,s^{-2}}$. For a radial distance change of $2.0\,\mathrm{km}$, the field magnitude rises by $g\Delta r/R=3.08\times10^{-3}\,\mathrm{m\,s^{-2}}$. Just above the surface the field magnitude instead falls at slope $-2g/R$. The model joins continuously at the surface, where its idealised density jumps.
+> - At $r=R/2$ inside this model, the field magnitude is $4.905\,\mathrm{m\,s^{-2}}$.
+> - For a radial distance change of $2.0\,\mathrm{km}$, the field magnitude rises by
+>
+>   $$
+>   g\Delta r/R=3.08\times10^{-3}\,\mathrm{m\,s^{-2}}.
+>   $$
+> - Just above the surface the field magnitude instead falls at slope $-2g/R$. The model joins continuously at the surface, where its idealised density jumps.
 
 ### Derive the point-mass matrix and test its approximation
 
 > [!derivation]+ Differentiate the force in the direction of the separation
-> **1. Specify the observable.** Release two small test masses at $\mathbf x$ and $\mathbf x+\boldsymbol\xi$. To first order in separation their relative acceleration is $\delta a_i=\mathcal T_{ij}\xi_j$, where $\mathcal T_{ij}=\partial_j a_i=-\partial_j\partial_i\Phi$. Evaluate outside a point mass, where $r>0$.
+> **1. Specify the observable.** Release two small test masses at $\mathbf x$ and $\mathbf x+\boldsymbol\xi$.
+>
+> - To first order in separation their relative acceleration is $\delta a_i=\mathcal T_{ij}\xi_j$, where $\mathcal T_{ij}=\partial_j a_i=-\partial_j\partial_i\Phi$.
+> - Evaluate outside a point mass, where $r>0$.
 >
 > **2. Differentiate the distance.** In Cartesian coordinates $r^2=\sum_k x_k^2$. The chain rule gives
 > $$
@@ -189,7 +240,8 @@ The inverse-square force, its superposition and the equality of inertial and pas
 > In a radial–transverse basis the diagonal is $(GM/r^3)(2,-1,-1)$. Any short separation decomposes along those directions. The trace check $2-1-1=0$ applies in vacuum.
 
 > [!intuition] A tiny square changes shape before its area tells you much
-> Think of three small rods in mutually perpendicular directions. The radial rod stretches twice as fast, in its initial relative acceleration per length, as either tangential rod contracts. The trace therefore vanishes outside the source. Its zero value encodes the summed change, while the distorted shape exposes individual tidal eigenvalues.
+> - Think of three small rods in mutually perpendicular directions. The radial rod stretches twice as fast, in its initial relative acceleration per length, as either tangential rod contracts.
+> - The trace therefore vanishes outside the source. Its zero value encodes the summed change, while the distorted shape exposes individual tidal eigenvalues.
 
 > [!derivation] Derivation · Compare with an exact finite-baseline difference
 > **1.** For a radial offset $h$, let the positive direction point outward.
@@ -206,19 +258,32 @@ The inverse-square force, its superposition and the equality of inertial and pas
 
 ### Apply the result to a second physical setting
 
-A distant source pulls on both Earth and its oceans. For a far point mass $M_s$ at distance $D$, its common acceleration is $GM_s/D^2$, but its tidal coefficient is $GM_s/D^3$. This extra inverse distance changes how the Moon and Sun compare. Using rounded mass and distance ratios $M_{\rm Sun}/M_{\rm Moon}\simeq2.71\times10^7$ and $D_{\rm Sun}/D_{\rm Moon}\simeq389$, the ratio of solar to lunar tidal coefficients is about $0.46$. This is an illustrative static gradient comparison. Real ocean tides also depend on Earth rotation, coastlines and fluid response.
+- A distant source pulls on both Earth and its oceans. For a far point mass $M_s$ at distance $D$, its common acceleration is $GM_s/D^2$, but its tidal coefficient is $GM_s/D^3$.
+- This extra inverse distance changes how the Moon and Sun compare.
+- Using rounded mass and distance ratios $M_{\rm Sun}/M_{\rm Moon}\simeq2.71\times10^7$ and $D_{\rm Sun}/D_{\rm Moon}\simeq389$, the ratio of solar to lunar tidal coefficients is about $0.46$.
+- This is an illustrative static gradient comparison. Real ocean tides also depend on Earth rotation, coastlines and fluid response.
 
 > [!connection] A tide is the bridge shared by this and the geometry chapter
-> Near the surface, normal forces and Newtonian acceleration are distinct. Near a relativistic body, a falling observer sets the connection to zero along the reference trajectory in a suitable frame. Read [[GR03 Geodesics Curvature and Geodesic Deviation]] to see why that observer still measures curvature using a separation vector.
+> - Near the surface, normal forces and Newtonian acceleration are distinct. Near a relativistic body, a falling observer sets the connection to zero along the reference trajectory in a suitable frame.
+> - Read [[GR03 Geodesics Curvature and Geodesic Deviation]] to see why that observer still measures curvature using a separation vector.
 
 ## Transform to a freely falling frame
 
 <span class="scope-extra-book">extra · book</span> *Schutz §8.4; Carroll §4; Avtar vector calculus*
 
-Let $\mathbf r=\mathbf X(t)+\mathbf x$, with $\ddot{\mathbf X}=\mathbf g(\mathbf X)$ and fixed axes. Then $\ddot{\mathbf x}=\mathbf g(\mathbf X+\mathbf x)-\mathbf g(\mathbf X)$. A uniform $\mathbf g$ has disappeared from these equations. Its derivatives have survived. The GR replacement for this reasoning is a local inertial frame on a geodesic, where the connection vanishes at a point and the Riemann tensor controls relative acceleration. [[GR03 Geodesics Curvature and Geodesic Deviation]] makes the replacement explicit.
+- Let $\mathbf r=\mathbf X(t)+\mathbf x$, with $\ddot{\mathbf X}=\mathbf g(\mathbf X)$ and fixed axes.
+- Then
+
+  $$
+  \ddot{\mathbf x}=\mathbf g(\mathbf X+\mathbf x)-\mathbf g(\mathbf X).
+  $$
+- A uniform $\mathbf g$ has disappeared from these equations. Its derivatives have survived.
+- The GR replacement for this reasoning is a local inertial frame on a geodesic, where the connection vanishes at a point and the Riemann tensor controls relative acceleration.
+- [[GR03 Geodesics Curvature and Geodesic Deviation]] makes the replacement explicit.
 
 > [!pitfall] Potential, field and tide answer three measurements
-> Potential differences set an energy change per unit mass. First derivatives give the local Newtonian acceleration. Second derivatives give relative acceleration. Vacuum around a mass requires $\nabla^2\Phi=0$, a constraint on the trace, and still permits nonzero tides.
+> - Potential differences set an energy change per unit mass. First derivatives give the local Newtonian acceleration.
+> - Second derivatives give relative acceleration. Vacuum around a mass requires $\nabla^2\Phi=0$, a constraint on the trace, and still permits nonzero tides.
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: Tides in a falling frame
@@ -234,13 +299,19 @@ Let $\mathbf r=\mathbf X(t)+\mathbf x$, with $\ddot{\mathbf X}=\mathbf g(\mathbf
 
 ### From a uniform-field frame to a potential expansion
 
-In the translated frame expand $\Phi(\mathbf X+\mathbf x)=\Phi(\mathbf X)+x_i\partial_i\Phi(\mathbf X)+\frac12x_ix_j\partial_i\partial_j\Phi(\mathbf X)+\cdots$. The constant contributes no force. The term linear in $\mathbf x$ is exactly cancelled by the frame's inertial acceleration because $\ddot{\mathbf X}=-\nabla\Phi(\mathbf X)$. The effective local potential begins at quadratic order, and its gradient gives the relative acceleration $\mathcal T\mathbf x$. This argument also separates an arbitrary offset of $\Phi$ from genuine local information.
+- In the translated frame expand $\Phi(\mathbf X+\mathbf x)=\Phi(\mathbf X)+x_i\partial_i\Phi(\mathbf X)+\frac12x_ix_j\partial_i\partial_j\Phi(\mathbf X)+\cdots$.
+- The constant contributes no force. The term linear in $\mathbf x$ is exactly cancelled by the frame's inertial acceleration because $\ddot{\mathbf X}=-\nabla\Phi(\mathbf X)$.
+- The effective local potential begins at quadratic order, and its gradient gives the relative acceleration $\mathcal T\mathbf x$.
+- This argument also separates an arbitrary offset of $\Phi$ from genuine local information.
 
 > [!example]- Predict the separation for a general initial offset
-> Keep the near-Earth tidal matrix constant during a short fall. For an initially comoving offset $(10,10,0)$ m, both components start at rest. The radial adjustment in two seconds is about $+61.6\,\mu\mathrm m$; the transverse adjustment is $-30.8\,\mu\mathrm m$. The vector need not keep pointing in the same direction because the eigenvalues differ. If the apparatus instead begins with relative velocity, add $\dot{\boldsymbol\xi}(0)t$ before comparing the curvature-induced change.
+> - Keep the near-Earth tidal matrix constant during a short fall. For an initially comoving offset $(10,10,0)$ m, both components start at rest.
+> - The radial adjustment in two seconds is about $+61.6\,\mu\mathrm m$; the transverse adjustment is $-30.8\,\mu\mathrm m$.
+> - The vector need not keep pointing in the same direction because the eigenvalues differ. If the apparatus instead begins with relative velocity, add $\dot{\boldsymbol\xi}(0)t$ before comparing the curvature-induced change.
 
 > [!pitfall] Compare directions before assigning a sign
-> In the radial direction gravity gets *weaker* farther out, so the more distant member accelerates outward relative to the reference even though both accelerate inward in the ground frame. A positive tidal eigenvalue means stretching. It does not change the sign of the total gravitational force.
+> - In the radial direction gravity gets *weaker* farther out, so the more distant member accelerates outward relative to the reference even though both accelerate inward in the ground frame.
+> - A positive tidal eigenvalue means stretching. It does not change the sign of the total gravitational force.
 
 ## Map of this chapter
 
@@ -260,7 +331,8 @@ flowchart LR
 <span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
 
 > [!summary]
-> $\mathbf g=-\nabla\Phi$ and $\nabla^2\Phi=4\pi G\rho$. A falling frame removes the uniform acceleration in its neighbourhood. The Hessian of the potential determines tidal forces. For a point mass it stretches radially and compresses transversely.
+> - $\mathbf g=-\nabla\Phi$ and $\nabla^2\Phi=4\pi G\rho$. A falling frame removes the uniform acceleration in its neighbourhood.
+> - The Hessian of the potential determines tidal forces. For a point mass it stretches radially and compresses transversely.
 
 ## Practice
 
@@ -279,7 +351,8 @@ flowchart LR
 
 <span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
 
-A freely falling lab releases three marker pairs at equal initial length $\ell_b$, with mutually perpendicular separation directions. Show what the sum of their fractional relative accelerations measures. Then compare two ideal measurements of the same sphere's source, one inside a constant-density region and one just outside.
+- A freely falling lab releases three marker pairs at equal initial length $\ell_b$, with mutually perpendicular separation directions.
+- Show what the sum of their fractional relative accelerations measures. Then compare two ideal measurements of the same sphere's source, one inside a constant-density region and one just outside.
 
 > [!solution]- Worked solution
 > 1. Let each initial separation be $\boldsymbol\xi_a=\ell_b\mathbf e_a$ in an orthonormal frame. Its longitudinal relative acceleration per length is $e_a^i\mathcal T_{ij}e_a^j$. Summing uses $\sum_a e_a^i e_a^j=\delta^{ij}$, giving $\operatorname{tr}\mathcal T=-4\pi G\rho$ independently of the apparatus orientation.

@@ -20,7 +20,10 @@ tags: [subject/classical-mechanics, type/chapter, taught, extra/book, extra/beyo
 > [!warning] Source status (every citation below was read in this session)
 > Overview block 4: "Liouville's Theorem, canonical transformation". No IISERP lecture notes exist in the folder.
 >
-> **Read directly:** Landau-Lifshitz Vol. 1 §45 (canonical transformations, printed pp. 143-146) and §46 (Liouville's theorem, pp. 146-147); on these pages the running headers give pdf = printed + 29. I also read the end of §44 (Jacobi's form of the principle, p. 142). **Also read afterwards (while writing CM11):** §43 (the action as a function of the coordinates, pp. 138-140), including (43.2)-(43.7): the statements about (45.4) and (43.7) used below are therefore taken from pages I have read. §47 onward belongs to CM11. LL's bracket $[f,g]=\sum(\partial_pf\,\partial_qg-\partial_qf\,\partial_pg)$ has the opposite sign to the one in most books (see [[CM09 Hamilton's Equations and Poisson Brackets]]); this chapter uses LL's.
+> - **Read directly:** Landau-Lifshitz Vol. 1 §45 (canonical transformations, printed pp. 143-146) and §46 (Liouville's theorem, pp. 146-147); on these pages the running headers give pdf = printed + 29.
+> - I also read the end of §44 (Jacobi's form of the principle, p. 142).
+> - **Also read afterwards (while writing CM11):** §43 (the action as a function of the coordinates, pp. 138-140), including (43.2)-(43.7): the statements about (45.4) and (43.7) used below are therefore taken from pages I have read. §47 onward belongs to CM11.
+> - LL's bracket $[f,g]=\sum(\partial_pf\,\partial_qg-\partial_qf\,\partial_pg)$ has the opposite sign to the one in most books (see [[CM09 Hamilton's Equations and Poisson Brackets]]); this chapter uses LL's.
 
 > [!syllabus] Syllabus map
 > 🟢 **In course overview** (block 4): §1 canonical transformations and generating functions, §3 Liouville's theorem.
@@ -57,7 +60,9 @@ $$Q_i=Q_i(p,q,t),\qquad P_i=P_i(p,q,t).$$
 
 The equations of motion do not keep their canonical form under every such transformation. We ask for those after which they read $\dot Q_i=\partial H'/\partial P_i$, $\dot P_i=-\partial H'/\partial Q_i$ (45.3) for some new Hamiltonian $H'(P,Q,t)$: these are the **canonical transformations**.
 
-Hamilton's equations follow from the principle of least action in the form $\delta\int\left(\sum p_i\,dq_i-H\,dt\right)=0$ with all $p,q$ varied independently (45.4), LL's result of §43. If the new variables also satisfy Hamilton's equations then $\delta\int\left(\sum P_i\,dQ_i-H'dt\right)=0$ (45.5). The two are certainly equivalent if the integrands differ by the total differential of a function $F$ of coordinates, momenta and time:
+- Hamilton's equations follow from the principle of least action in the form $\delta\int\left(\sum p_i\,dq_i-H\,dt\right)=0$ with all $p,q$ varied independently (45.4), LL's result of §43.
+- If the new variables also satisfy Hamilton's equations then $\delta\int\left(\sum P_i\,dQ_i-H'dt\right)=0$ (45.5).
+- The two are certainly equivalent if the integrands differ by the total differential of a function $F$ of coordinates, momenta and time:
 
 $$\sum p_i\,dq_i-H\,dt=\sum P_i\,dQ_i-H'dt+dF.$$
 
@@ -71,7 +76,10 @@ $$p_i=\frac{\partial\Phi}{\partial q_i},\qquad Q_i=\frac{\partial\Phi}{\partial 
 
 (LL note that generating functions depending on $p,Q$ or on $p,P$ follow in the same way.) The relation between the two Hamiltonians is always the same: **$H'-H$ is the partial time derivative of the generating function**, so for a time-independent generating function $H'=H$ expressed in the new variables.
 
-**Special cases** (LL). $\Phi=\sum f_i(q,t)P_i$ gives $Q_i=f_i(q,t)$: a point transformation, a particular canonical one. $\Phi=\sum q_iP_i$ is the identity. $F=\sum q_iQ_i$ gives $Q_i=p_i$, $P_i=-q_i$ (45.7): the coordinates and momenta simply exchange names, and the equations keep their form. This shows that **the distinction between $Q$ and $P$ is essentially one of nomenclature**; the variables are called **canonically conjugate**. A footnote adds that the form of the equations is also preserved when the two integrands differ by a constant factor $a$, e.g. $P_i=ap_i$, $Q_i=q_i$, $H'=aH$ (not canonical in the strict sense).
+- **Special cases** (LL). $\Phi=\sum f_i(q,t)P_i$ gives $Q_i=f_i(q,t)$: a point transformation, a particular canonical one.
+- $\Phi=\sum q_iP_i$ is the identity. $F=\sum q_iQ_i$ gives $Q_i=p_i$, $P_i=-q_i$ (45.7): the coordinates and momenta simply exchange names, and the equations keep their form.
+- This shows that **the distinction between $Q$ and $P$ is essentially one of nomenclature**; the variables are called **canonically conjugate**.
+- A footnote adds that the form of the equations is also preserved when the two integrands differ by a constant factor $a$, e.g. $P_i=ap_i$, $Q_i=q_i$, $H'=aH$ (not canonical in the strict sense).
 
 > [!example] Worked example 1: simple maps and their brackets (🔵 symbolic)
 > Using LL's condition $[P,Q]=1$ (one degree of freedom; $[Q,Q]=[P,P]=0$ is then automatic) I check each map symbolically (`cm10_numbers.py` §1):
@@ -91,17 +99,31 @@ $$p_i=\frac{\partial\Phi}{\partial q_i},\qquad Q_i=\frac{\partial\Phi}{\partial 
 > [!example] Worked example 2: the oscillator in action-angle variables (🔵)
 > For $H=p^2/2m+\tfrac12m\omega^2q^2$ use $F(q,Q)=\tfrac12m\omega q^2\cot Q$. Then (45.7) $p=\partial F/\partial q=m\omega q\cot Q$ and $P=-\partial F/\partial Q=m\omega q^2/(2\sin^2Q)$, i.e.
 > $$q=\sqrt{\frac{2P}{m\omega}}\sin Q,\qquad p=\sqrt{2m\omega P}\cos Q,\qquad H'=H=\omega P.$$
-> $F$ is time-independent so $H'=H$, and the new Hamiltonian depends **only on $P$**: $\dot Q=\partial H'/\partial P=\omega$, $\dot P=0$, so $Q=\omega t+Q_0$ and $P=E/\omega$ is the constant. Symbolically (`cm10_numbers.py` §2): $[P,Q]=1$, Jacobian $=1$ and $H-\omega P=0$ identically. The level curves of $H$ (ellipses) become horizontal lines $P=$ const (Fig. CM10.1 B); $P$ times $2\pi$ is the area enclosed by the orbit, the **action variable** of CM11.
+> - $F$ is time-independent so $H'=H$, and the new Hamiltonian depends **only on $P$**: $\dot Q=\partial H'/\partial P=\omega$, $\dot P=0$, so $Q=\omega t+Q_0$ and $P=E/\omega$ is the constant.
+> - Symbolically (`cm10_numbers.py` §2): $[P,Q]=1$, Jacobian $=1$ and $H-\omega P=0$ identically.
+> - The level curves of $H$ (ellipses) become horizontal lines $P=$ const (Fig. CM10.1 B); $P$ times $2\pi$ is the area enclosed by the orbit, the **action variable** of CM11.
 
 ## 2. Invariance of Poisson brackets (LL §45)
 <span class="scope-extra-book">extra · book</span>
 
-LL prove that the Poisson bracket of two quantities is **the same whichever canonical variables are used** (45.9): $[f,g]_{p,q}=[f,g]_{P,Q}$. Argument: time enters the transformations (45.7)-(45.8) only as a parameter, so it suffices to take $f,g$ without explicit time dependence. Regard $g$ formally as the Hamiltonian of a fictitious system; by (42.1) $[f,g]_{p,q}=-df/dt$ along its motion, and $df/dt$ depends only on the properties of that motion, not on the choice of variables. Combined with the fundamental brackets (42.13) this gives the **conditions for a transformation to be canonical** (45.10)
+- LL prove that the Poisson bracket of two quantities is **the same whichever canonical variables are used** (45.9): $[f,g]_{p,q}=[f,g]_{P,Q}$.
+- Argument: time enters the transformations (45.7)-(45.8) only as a parameter, so it suffices to take $f,g$ without explicit time dependence.
+- Regard $g$ formally as the Hamiltonian of a fictitious system; by (42.1) $[f,g]_{p,q}=-df/dt$ along its motion, and $df/dt$ depends only on the properties of that motion, not on the choice of variables.
+- Combined with the fundamental brackets (42.13) this gives the **conditions for a transformation to be canonical** (45.10)
 
 $$[Q_i,Q_k]_{p,q}=0,\qquad[P_i,P_k]_{p,q}=0,\qquad[P_i,Q_k]_{p,q}=\delta_{ik}.$$
 
 > [!example] Worked example 3: bracket invariance, numerically (🔵)
-> Take $f=q^2p$ and $g=p^2+q$ and the oscillator map above with $m=\omega=1$. At the point $(q,p)=(0.8,0.5)$, $[f,g]_{p,q}=-0.160000$. Expressing $f,g$ through $Q,P$ and computing the bracket in the new variables at the image point $(Q,P)=(1.0122,0.4450)$ gives $[f,g]_{P,Q}=-0.160000$ (`cm10_numbers.py` §4): equal, as (45.9) says.
+> - Take $f=q^2p$ and $g=p^2+q$ and the oscillator map above with
+>
+>   $$
+>   \begin{aligned}
+>   m&=\omega\\
+>   &=1
+>   \end{aligned}.
+>   $$
+> - At the point $(q,p)=(0.8,0.5)$, $[f,g]_{p,q}=-0.160000$.
+> - Expressing $f,g$ through $Q,P$ and computing the bracket in the new variables at the image point $(Q,P)=(1.0122,0.4450)$ gives $[f,g]_{P,Q}=-0.160000$ (`cm10_numbers.py` §4): equal, as (45.9) says.
 
 ## 3. Time evolution is a canonical transformation (LL §45)
 <span class="scope-extra-book">extra · book</span>
@@ -109,13 +131,21 @@ $$[Q_i,Q_k]_{p,q}=0,\qquad[P_i,P_k]_{p,q}=0,\qquad[P_i,Q_k]_{p,q}=\delta_{ik}.$$
 Let $q_t,p_t$ be the canonical variables at time $t$ and $q_{t+\tau},p_{t+\tau}$ their values a time $\tau$ later: the latter are functions of the former and of $\tau$. **Regarded as a transformation from $(q_t,p_t)$ to $(q_{t+\tau},p_{t+\tau})$ it is canonical**, and LL show that **$-S$ is its generating function**, where $S(q_{t+\tau},q_t,t,\tau)$ is the action along the true path through the two points (from the differential $dS=\sum(p_{t+\tau}dq_{t+\tau}-p_t\,dq_t)-(H_{t+\tau}-H_t)\,dt$, eq. (43.7), compared with (45.6)).
 
 > [!example] Worked example 4: the generating function of the oscillator's flow (🔵 check)
-> For $m=\omega=1$ the action along the true path from $q_0$ to $q_t$ in time $T$ is $S=\dfrac{(q_t^2+q_0^2)\cos T-2q_tq_0}{2\sin T}$. Take $q_0=0.8$, $p_0=0.5$, $T=1.1$: the exact motion gives $q_t=0.808481$, $p_t=-0.486168$. Then $\partial S/\partial q_t=-0.486168=p_t$ and $-\partial S/\partial q_0=0.500000=p_0$ (central differences), and the integral $\int L\,dt$ along the true path, evaluated by quadrature, equals $-0.396529$, the closed form (`cm10_numbers.py` §3). So $p_t=\partial S/\partial q_t$ and $p_0=-\partial S/\partial q_0$: $-S$ generates the flow as the generating function $F(q_t,q_{t+\tau})$ of (45.7), as LL state.
+> - For $m=\omega=1$ the action along the true path from $q_0$ to $q_t$ in time $T$ is
+>
+>   $$
+>   S=\dfrac{(q_t^2+q_0^2)\cos T-2q_tq_0}{2\sin T}.
+>   $$
+> - Take $q_0=0.8$, $p_0=0.5$, $T=1.1$: the exact motion gives $q_t=0.808481$, $p_t=-0.486168$.
+> - Then $\partial S/\partial q_t=-0.486168=p_t$ and $-\partial S/\partial q_0=0.500000=p_0$ (central differences), and the integral $\int L\,dt$ along the true path, evaluated by quadrature, equals $-0.396529$, the closed form (`cm10_numbers.py` §3).
+> - So $p_t=\partial S/\partial q_t$ and $p_0=-\partial S/\partial q_0$: $-S$ generates the flow as the generating function $F(q_t,q_{t+\tau})$ of (45.7), as LL state.
 
 ## 4. Liouville's theorem (LL §46)
 <span class="scope-taught">taught</span>
 
 > [!definition] Definition
-> **Phase space** is the $2s$-dimensional space with axes $q_1\dots q_s,p_1\dots p_s$; each point is a state, and the representative point of a moving system traces a **phase path**. The element of volume is $d\Gamma=dq_1\dots dq_s\,dp_1\dots dp_s$. LL first show that **the volume of a region is invariant under canonical transformations** (46.1):
+> - **Phase space** is the $2s$-dimensional space with axes $q_1\dots q_s,p_1\dots p_s$; each point is a state, and the representative point of a moving system traces a **phase path**.
+> - The element of volume is $d\Gamma=dq_1\dots dq_s\,dp_1\dots dp_s$. LL first show that **the volume of a region is invariant under canonical transformations** (46.1):
 
 $$\int\!\!\cdots\!\!\int dq_1\dots dq_s\,dp_1\dots dp_s=\int\!\!\cdots\!\!\int dQ_1\dots dQ_s\,dP_1\dots dP_s.$$
 
@@ -135,7 +165,10 @@ $$\int\!\!\cdots\!\!\int dq_1\dots dq_s\,dp_1\dots dp_s=\int\!\!\cdots\!\!\int d
 > **5.** **Direct check** (my remark, consistent with the above). The flow field is $(\dot q,\dot p)=(\partial H/\partial p,-\partial H/\partial q)$ and $\nabla\cdot(\dot q,\dot p)=\partial^2H/\partial q\partial p-\partial^2H/\partial p\partial q=0$: a divergence-free flow, an incompressible fluid.
 
 > [!example] Worked example 5: area conserved, coarse-grained area grows (🔵)
-> A small disc of initial conditions (radius $0.4$, centre $(q,p)=(1.5,0.3)$) of the pendulum $H=p^2/2-\cos q$ is stretched into a thin filament that winds around the phase portrait (Fig. CM10.1 A). I integrate its boundary (4000 points) with a tight-tolerance integrator: the enclosed area is $0.502655$ at $t=0$ and **$0.502655$ at $t=2,5,10,15$** (ratio $1.000000$). Counting occupied $0.12\times0.12$ cells of 4000 interior points ("coarse-grained" area) gives $0.7200,\ 0.7488,\ 0.8352,\ 0.9504,\ 1.1520$: the fine-grained area is exactly conserved while the **coarse-grained** area grows as the filament spreads (`cm10_numbers.py` §5). This is the mechanical origin of the arrow of time in [[SM02 Phase Space Liouville and the Microcanonical Ensemble]] and [[SM06 Entropy Information and the Arrow of Time]].
+> - A small disc of initial conditions (radius $0.4$, centre $(q,p)=(1.5,0.3)$) of the pendulum $H=p^2/2-\cos q$ is stretched into a thin filament that winds around the phase portrait (Fig. CM10.1 A).
+> - I integrate its boundary (4000 points) with a tight-tolerance integrator: the enclosed area is $0.502655$ at $t=0$ and **$0.502655$ at $t=2,5,10,15$** (ratio $1.000000$).
+> - Counting occupied $0.12\times0.12$ cells of 4000 interior points ("coarse-grained" area) gives $0.7200,\ 0.7488,\ 0.8352,\ 0.9504,\ 1.1520$: the fine-grained area is exactly conserved while the **coarse-grained** area grows as the filament spreads (`cm10_numbers.py` §5).
+> - This is the mechanical origin of the arrow of time in [[SM02 Phase Space Liouville and the Microcanonical Ensemble]] and [[SM06 Entropy Information and the Arrow of Time]].
 
 ![[fig_cm10_canonical.png|940]]
 *Figure CM10.1. A: a disc of initial conditions of the pendulum after $t=0,4,8,12$: a filament with the same boundary area $0.5027$. B: the oscillator in action-angle variables: circles (blue) and rays (orange) of the $(q,p)$ plane become straight lines in $(Q,P)$. C: the unit square under a canonical shear, the canonical map $Q=q^2,P=p/2q$ and the non-canonical $Q=q^2,P=p$: areas $1,1,2$.*
@@ -267,7 +300,9 @@ flowchart TD
 > [!question]- P15. Four types of generating function
 > List the four standard types and their relations to $p,q$ for $s=1$.
 >
-> **Solution.** From (45.6)-(45.8): $F_1(q,Q)$: $p=\partial_qF_1$, $P=-\partial_QF_1$. $F_2=\Phi(q,P)$: $p=\partial_q\Phi$, $Q=\partial_P\Phi$. $F_3(p,Q)$: $q=-\partial_pF_3$, $P=-\partial_QF_3$. $F_4(p,P)$: $q=-\partial_pF_4$, $Q=\partial_PF_4$. In every case $H'=H+\partial F/\partial t$ (LL write down the first two; the other two follow "in the same way" and are derived by the same Legendre transformation).
+> - **Solution.** From (45.6)-(45.8): $F_1(q,Q)$: $p=\partial_qF_1$, $P=-\partial_QF_1$. $F_2=\Phi(q,P)$: $p=\partial_q\Phi$, $Q=\partial_P\Phi$.
+> - $F_3(p,Q)$: $q=-\partial_pF_3$, $P=-\partial_QF_3$. $F_4(p,P)$: $q=-\partial_pF_4$, $Q=\partial_PF_4$.
+> - In every case $H'=H+\partial F/\partial t$ (LL write down the first two; the other two follow "in the same way" and are derived by the same Legendre transformation).
 
 ## Zettel notes
 <!-- zettel:start -->

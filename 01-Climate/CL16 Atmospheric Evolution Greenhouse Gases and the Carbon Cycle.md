@@ -18,7 +18,12 @@ tags: [subject/climate, type/chapter, taught, extra/beyond, src/neena, status/dr
 <span class="scope-taught">taught · in syllabus (2025 lectures, Neena)</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!warning] Where this chapter comes from (added 2026-11-07)
-> The folder `earth-and-climate/climate/lecture-notes-slides/ec2113_neena/` holds the **2025 course** (Neena taught EC2113 *until last year*; this year it is Argha, Suhas and Joy, see `instructors info.txt`: "make sure none of the context is missed … add parts which are specific to last year and ofc this year"). The folder was not used by earlier chapters (CL01–CL15 are built on Argha, Suhas and the books), so this chapter and CL17–CL21 add what is **specific to the 2025 lectures**. Here: **Lecture 4** (atmospheric composition and evolution) and **Lecture 6** (greenhouse-gas absorption, water vapour, carbon cycle, methane, nitrous oxide, Venus). Overlaps are kept short and point to the chapters that already cover them: molecular absorption and the greenhouse effect ([[CL07 Optical Properties of the Atmosphere]], [[CL08 Greenhouse Models]]), the one-layer models of Lectures 3–4 and the Tutorial 2 problems ([[CL08 Greenhouse Models]] Practice), composition and scale height ([[CL05 Thermodynamic State of the Atmosphere]], [[CL06 Hydrostatic Balance and Vertical Structure]]), silicate weathering and the snowball ([[CL04 Feedback and Multiple Steady States]]). Slides are **text-layer PDFs**; the figures on them (the carbon-cycle diagrams, the planet comparison) were not seen as images, only their text. Whether the 2025 syllabus is this year's syllabus is **not stated**: treat "taught" as *taught in 2025*.
+> - The folder `earth-and-climate/climate/lecture-notes-slides/ec2113_neena/` holds the **2025 course** (Neena taught EC2113 *until last year*; this year it is Argha, Suhas and Joy, see `instructors info.txt`: "make sure none of the context is missed … add parts which are specific to last year and ofc this year").
+> - The folder was not used by earlier chapters (CL01–CL15 are built on Argha, Suhas and the books), so this chapter and CL17–CL21 add what is **specific to the 2025 lectures**.
+> - Here: **Lecture 4** (atmospheric composition and evolution) and **Lecture 6** (greenhouse-gas absorption, water vapour, carbon cycle, methane, nitrous oxide, Venus).
+> - Overlaps are kept short and point to the chapters that already cover them: molecular absorption and the greenhouse effect ([[CL07 Optical Properties of the Atmosphere]], [[CL08 Greenhouse Models]]), the one-layer models of Lectures 3–4 and the Tutorial 2 problems ([[CL08 Greenhouse Models]] Practice), composition and scale height ([[CL05 Thermodynamic State of the Atmosphere]], [[CL06 Hydrostatic Balance and Vertical Structure]]), silicate weathering and the snowball ([[CL04 Feedback and Multiple Steady States]]).
+> - Slides are **text-layer PDFs**; the figures on them (the carbon-cycle diagrams, the planet comparison) were not seen as images, only their text.
+> - Whether the 2025 syllabus is this year's syllabus is **not stated**: treat "taught" as *taught in 2025*.
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
 > 🟢 **Taught (2025: Lectures 4 and 6)**
@@ -54,7 +59,9 @@ tags: [subject/climate, type/chapter, taught, extra/beyond, src/neena, status/dr
 > [!key] The escape criterion (L4 p. 11)
 > The composition of a planet's atmosphere is set by its **gravity and escape velocity**. If the mean speed of the gas molecules in the outer atmosphere exceeds **1/6 of the escape velocity**, they escape in significant amounts. "Earth can thus lose hydrogen but hold water. Mars can lose water but hold CO₂."
 
-**Why one sixth?** Molecular speeds follow the Maxwell distribution ([[SM04 Kinetic Theory and the Boltzmann Equation]], [[Maxwell-Boltzmann Distribution]]): even if the *mean* speed is well below $v_\text{esc}$, a **tail** of fast molecules exceeds it, and over geological time the tail is replenished by collisions. The factor $\frac16$ (the lecture's rule of thumb; the full Jeans calculation is not in the lecture) says that when $\bar v\approx v_\text{esc}/6$ the tail has been drained over the age of the planet. The mean speed is $\bar v=\sqrt{8k_BT/\pi m}$, so lighter molecules escape first.
+- **Why one sixth?** Molecular speeds follow the Maxwell distribution ([[SM04 Kinetic Theory and the Boltzmann Equation]], [[Maxwell-Boltzmann Distribution]]): even if the *mean* speed is well below $v_\text{esc}$, a **tail** of fast molecules exceeds it, and over geological time the tail is replenished by collisions.
+- The factor $\frac16$ (the lecture's rule of thumb; the full Jeans calculation is not in the lecture) says that when $\bar v\approx v_\text{esc}/6$ the tail has been drained over the age of the planet.
+- The mean speed is $\bar v=\sqrt{8k_BT/\pi m}$, so lighter molecules escape first.
 
 > [!example] The rule in numbers 🔵
 > At an assumed **exospheric temperature of 1000 K** (my assumption: the lecture states no temperature):
@@ -67,7 +74,9 @@ tags: [subject/climate, type/chapter, taught, extra/beyond, src/neena, status/dr
 > | N₂ | 28.01 | 869 | no | marginal (869 vs 838) | no |
 > | CO₂ | 44.01 | 694 | no | **no** | no |
 >
-> with $v_\text{esc}=11.19,\ 5.03,\ 10.36$ km/s for Earth, Mars, Venus. The lecture's two statements come out: Earth keeps H₂O and loses H₂; Mars loses H₂O and holds CO₂. The result is **sensitive to $T$**: at $1500$ K the mean speed of CO₂ is $850$ m/s, just above Mars's threshold, so "holds CO₂" is a statement about *the order of magnitude*, not a sharp line. Only the ratio $v_\text{esc}/\bar v$ matters: **$v_\text{esc}^2\propto M/R$**, so a heavy, cold planet keeps light gases (Jupiter keeps H₂), a small, hot one loses almost everything.
+> - with $v_\text{esc}=11.19,\ 5.03,\ 10.36$ km/s for Earth, Mars, Venus. The lecture's two statements come out: Earth keeps H₂O and loses H₂; Mars loses H₂O and holds CO₂.
+> - The result is **sensitive to $T$**: at $1500$ K the mean speed of CO₂ is $850$ m/s, just above Mars's threshold, so "holds CO₂" is a statement about *the order of magnitude*, not a sharp line.
+> - Only the ratio $v_\text{esc}/\bar v$ matters: **$v_\text{esc}^2\propto M/R$**, so a heavy, cold planet keeps light gases (Jupiter keeps H₂), a small, hot one loses almost everything.
 
 ## 3. How the atmosphere evolved
 <span class="scope-taught">taught</span> *Neena L4 pp. 12–15: [[Lecture4_Atmospheric_composition_evolution_250828_142428 (1).pdf#page=12|pp. 12–14]], [[Lecture4_Atmospheric_composition_evolution_250828_142428 (1).pdf#page=15|p. 15]]* · <span class="scope-extra-beyond">extra · beyond</span> *planet comparison numbers*

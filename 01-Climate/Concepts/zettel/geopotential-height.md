@@ -10,7 +10,12 @@ trust_tier: agent_written
 > [!result] Source note
 > A gravity-adjusted vertical coordinate defined as the geopotential divided by standard sea-level gravitational acceleration. It closely approximates geometric height in the lower atmosphere while accounting for gravitational variation with altitude.
 
-$$Z = \frac{\Phi(z)}{g_0} = \frac{1}{g_0} \int_0^z g dz$$
+$$
+\begin{aligned}
+Z&=\frac{\Phi(z)}{g_0}\\
+&=\frac{1}{g_0} \int_0^z g dz
+\end{aligned}
+$$
 
 ## Links
 - used-in:: [[zettel/hypsometric-equation]] — The difference in geopotential height Z_2 - Z_1 defines layer thickness in the hypsometric equation

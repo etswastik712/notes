@@ -41,10 +41,18 @@ tags: [subject/probability, subject/eco-evo, type/concept, taught, extra/book, e
 > $P(D)=0.2175$. Belief in "intake + protein" rises from 0.25 to 0.69, in "biomass" falls from 0.35 to 0.08; no hypothesis is eliminated. (`scripts/ee01_numbers.py`, §7.)
 
 ## In the probability course (MT2113)
-With a **partition** $E_1,\dots,E_n$ of $\Omega$: $P[E_i\mid F]=\dfrac{P[F\mid E_i]P[E_i]}{\sum_jP[F\mid E_j]P[E_j]}$. Odds form: posterior odds = likelihood ratio × prior odds.
+With a **partition** $E_1,\dots,E_n$ of $\Omega$:
+
+$$
+P[E_i\mid F]=\dfrac{P[F\mid E_i]P[E_i]}{\sum_jP[F\mid E_j]P[E_j]}.
+$$
+
+Odds form: posterior odds = likelihood ratio × prior odds.
 
 > [!example] The class disease test
-> Sensitivity $0.95$, false positives $0.01$, prevalence $0.5\%$: $P[D\mid+]=\frac{0.95\times0.005}{0.95\times0.005+0.01\times0.995}=0.323$ (Figure PR2.1). With a $95\%/95\%$ test at $1\%$ prevalence the posterior is only $0.161$. Plane search: after a failed search of region 1, $P[R_1]=\frac{\beta_1}{\beta_1+2}$ and $P[R_2]=P[R_3]=\frac1{\beta_1+2}$. Monty Hall: switching wins with probability $\tfrac23$ ([[Monty Hall Problem]]).
+> - Sensitivity $0.95$, false positives $0.01$, prevalence $0.5\%$: $P[D\mid+]=\frac{0.95\times0.005}{0.95\times0.005+0.01\times0.995}=0.323$ (Figure PR2.1).
+> - With a $95\%/95\%$ test at $1\%$ prevalence the posterior is only $0.161$. Plane search: after a failed search of region 1, $P[R_1]=\frac{\beta_1}{\beta_1+2}$ and $P[R_2]=P[R_3]=\frac1{\beta_1+2}$.
+> - Monty Hall: switching wins with probability $\tfrac23$ ([[Monty Hall Problem]]).
 
 Used in: [[PR02 Conditional Probability Bayes Rule and Independence]] · [[EE01 Introduction to Biology and Ecological Thinking]] · [[Strong Inference]] · [[Akaike Information Criterion]].
 Connections: [[Probability - Course Map]].

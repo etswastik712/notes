@@ -17,7 +17,8 @@ tags: [subject/probability, type/concept, taught, extra/beyond, src/lecture-note
 > 🔵 **extra · beyond:** the $k$-th order statistic for general $n$ (my derivation, simulation-checked).
 
 > [!definition] Definition
-> $Y_{(1)}\le\dots\le Y_{(n)}$ the sorted iid sample (cdf $F$, density $f$). $Y_{(1)}=\min$, $Y_{(n)}=\max$; $f_{Y_{(k)}}=\frac{n!}{(k-1)!(n-k)!}F^{k-1}(1-F)^{n-k}f$; $F_{\max}=F^n$, $F_{\min}=1-(1-F)^n$. Uniform$(0,1)$: $Y_{(k)}\sim\mathrm{Beta}(k,n-k+1)$, mean $\frac{k}{n+1}$.
+> - $Y_{(1)}\le\dots\le Y_{(n)}$ the sorted iid sample (cdf $F$, density $f$). $Y_{(1)}=\min$, $Y_{(n)}=\max$; $f_{Y_{(k)}}=\frac{n!}{(k-1)!(n-k)!}F^{k-1}(1-F)^{n-k}f$; $F_{\max}=F^n$, $F_{\min}=1-(1-F)^n$.
+> - Uniform$(0,1)$: $Y_{(k)}\sim\mathrm{Beta}(k,n-k+1)$, mean $\frac{k}{n+1}$.
 
 > [!intuition] In one picture
 > Sort $n$ independent draws: the sorted values are *dependent* (each is squeezed between its neighbours) even though the draws were independent.

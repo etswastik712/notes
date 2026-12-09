@@ -17,7 +17,8 @@ tags: [subject/probability, type/concept, taught, extra/beyond, src/lecture-note
 > 🔵 **extra · beyond:** the chord interpretation and the numerical Bayes check (mine).
 
 > [!definition] Definition
-> $f_{Y\mid X}(y\mid x)=\dfrac{f_{X,Y}(x,y)}{f_X(x)}$ where $f_X(x)>0$; $\int f_{Y\mid X}(y\mid x)\,\mathrm dy=1$. **Bayes:** $f_{Y\mid X}(y\mid x)=\dfrac{f_{X\mid Y}(x\mid y)\,f_Y(y)}{f_X(x)}$. Independence $\iff f_{Y\mid X}(y\mid x)=f_Y(y)$ for all $x$.
+> - $f_{Y\mid X}(y\mid x)=\dfrac{f_{X,Y}(x,y)}{f_X(x)}$ where $f_X(x)>0$; $\int f_{Y\mid X}(y\mid x)\,\mathrm dy=1$.
+> - **Bayes:** $f_{Y\mid X}(y\mid x)=\dfrac{f_{X\mid Y}(x\mid y)\,f_Y(y)}{f_X(x)}$. Independence $\iff f_{Y\mid X}(y\mid x)=f_Y(y)$ for all $x$.
 
 > [!intuition] In one picture
 > Take the joint density, cut it along the line $X=x$, and **rescale the slice so that its area is 1**: the denominator $f_X(x)$ is exactly the area of the slice.

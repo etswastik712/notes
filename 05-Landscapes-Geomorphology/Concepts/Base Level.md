@@ -16,7 +16,8 @@ tags: [subject/landscapes, type/concept, extra/book, src/book, src/own-notes, st
 > 🟢 **In the slides** ([[LS16 Fluvial Landscapes]]) and 🟡 **extra · book:** A&A = Anderson and Anderson, *Geomorphology* (PDF page = printed page + 18). Ch. 12, printed pp.405–411 ([[LS22 Floods Planform and River Profiles]] §5–§6).
 
 > [!definition] Definition and key results
-> Alluvial: $\partial_tz=\kappa\,\partial_x^2z$, $\kappa=\alpha Q/\rho_b$; a drop $h$ is felt as $z=-h\operatorname{erfc}(x/2\sqrt{\kappa t})$ (23 km after 1 kyr, 74 km after 10 kyr for $\kappa=10^5$ m²/yr). Bedrock: kinematic wave. Backwater length $\sim H/S$.
+> - Alluvial: $\partial_tz=\kappa\,\partial_x^2z$, $\kappa=\alpha Q/\rho_b$; a drop $h$ is felt as $z=-h\operatorname{erfc}(x/2\sqrt{\kappa t})$ (23 km after 1 kyr, 74 km after 10 kyr for $\kappa=10^5$ m²/yr).
+> - Bedrock: kinematic wave. Backwater length $\sim H/S$.
 
 > [!intuition] In one picture
 > The level a river grades to; change it and the river readjusts, diffusively if alluvial and as a wave if bedrock.

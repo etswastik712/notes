@@ -16,7 +16,11 @@ tags: [subject/qm, type/concept, extra/beyond, src/own-notes, status/draft]
 > 🟢 **taught (the problem):** a plane wave cannot be normalised on a line ([[PH2113_Wavefunction_to_Uncertainty (1).pdf|WU]]). · 🔵 **extra · beyond:** the standard fix.
 
 > [!definition] Definition
-> $\phi_k(x)=\dfrac{e^{ikx}}{\sqrt{2\pi}}$: $\ \langle\phi_k|\phi_{k\prime}\rangle=\displaystyle\int\frac{e^{i(k\prime-k)x}}{2\pi}\mathrm dx=\delta(k-k\prime)$; in momentum, $\phi_p=e^{ipx/\hbar}/\sqrt{2\pi\hbar}$, $\langle\phi_p|\phi_{p\prime}\rangle=\delta(p-p\prime)$.
+> $\phi_k(x)=\dfrac{e^{ikx}}{\sqrt{2\pi}}$: $\ \langle\phi_k|\phi_{k\prime}\rangle=\displaystyle\int\frac{e^{i(k\prime-k)x}}{2\pi}\mathrm dx=\delta(k-k\prime)$; in momentum, $\phi_p=e^{ipx/\hbar}/\sqrt{2\pi\hbar}$,
+>
+> $$
+> \langle\phi_p|\phi_{p\prime}\rangle=\delta(p-p\prime).
+> $$
 
 > [!intuition] In one picture
 > Plane waves are not states but a basis for states; their "norm" is a spike, not a number.

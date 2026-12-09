@@ -10,7 +10,12 @@ trust_tier: agent_written
 > [!result] Source note
 > The principle that the Schrödinger differential equation does not intrinsically enforce discrete energies; quantization arises only when global boundary conditions, single-valuedness, or square-integrability filter the continuous family of solutions.
 
-$$e^{i 2\pi \alpha} = 1 \implies \alpha = n$$
+$$
+\begin{aligned}
+e^{i 2\pi \alpha}&=1 \implies \alpha\\
+&=n
+\end{aligned}
+$$
 
 ## Links
 - contrasts-with:: [[zettel/free-particle-on-an-infinite-line]] — Absence of boundary constraints preserves a continuous energy spectrum

@@ -73,7 +73,8 @@ A **relation** on $A$ is a subset $R\subseteq A\times A$; write $xRy$ for $(x,y)
 > | 3 | 512 | 64 | 64 | 5 | 19 | 29 | 10 |
 > | 4 | 65 536 | 4096 | 1024 | 15 | 219 | 355 | 37 |
 >
-> Reflexive: $2^{n^2-n}$; symmetric: $2^{n(n+1)/2}$. The counts of equivalence relations are the **Bell numbers** $1,2,5,15,52,203$ (§2). The counts 29 and 355 of preorders reappear as the numbers of topologies on 3 and 4 points in [[PA07 Metric and Topological Spaces]].
+> - Reflexive: $2^{n^2-n}$; symmetric: $2^{n(n+1)/2}$. The counts of equivalence relations are the **Bell numbers** $1,2,5,15,52,203$ (§2).
+> - The counts 29 and 355 of preorders reappear as the numbers of topologies on 3 and 4 points in [[PA07 Metric and Topological Spaces]].
 
 ## 2. Equivalence relations, classes, partitions, congruences
 <span class="scope-taught">taught</span> *Assignment 4 questions 5, 8(c), 9; Assignment 5*
@@ -93,13 +94,18 @@ An **equivalence relation** $\sim$ is reflexive, symmetric and transitive. The *
 > (c) $x\sim y\iff n\mid x-y$ (congruence mod $n$): an equivalence relation with exactly $n$ classes $[0],\dots,[n-1]$.
 
 > [!verify] Assignment 4 Q5(a)
-> The relation as written is trivial (all of $\mathbb R^2$ is one class). If your lecture notes say "through the origin" or "parallel lines", the answer changes (classes = lines through the origin, resp. parallel classes). Check against the original wording.
+> - The relation as written is trivial (all of $\mathbb R^2$ is one class).
+> - If your lecture notes say "through the origin" or "parallel lines", the answer changes (classes = lines through the origin, resp. parallel classes).
+> - Check against the original wording.
 
 > [!key] Congruence modulo $n$ (Assignment 5)
-> $a\equiv b\pmod n$ iff $n\mid a-b$. It is an equivalence relation; $\mathbb Z=\bigcup_{j=0}^{n-1}[j]$ (division with remainder, Q7), the classes being disjoint. It respects sums and products (Q4): if $a\equiv b$ and $c\equiv d$ then $a+c\equiv b+d$ and $ac\equiv bd$ [since $ac-bd=a(c-d)+d(a-b)$], hence $a^m\equiv b^m$ for $m\in\mathbb N$.
+> - $a\equiv b\pmod n$ iff $n\mid a-b$. It is an equivalence relation; $\mathbb Z=\bigcup_{j=0}^{n-1}[j]$ (division with remainder, Q7), the classes being disjoint.
+> - It respects sums and products (Q4): if $a\equiv b$ and $c\equiv d$ then $a+c\equiv b+d$ and $ac\equiv bd$ [since $ac-bd=a(c-d)+d(a-b)$], hence $a^m\equiv b^m$ for $m\in\mathbb N$.
 
 > [!example] Assignment 5, computed
-> Classes mod 11: $[30]=[8]$, $[-1]=[10]$, $[5]=[5]$. Integers congruent to $121\pmod{13}$: $121=9\cdot13+4$, so $4$ and $17$; to $23\pmod9$: $23=2\cdot9+5$, so $5$ and $14$. $[-50]=[1]=[-2]$ mod 3 since $-50=-51+1$ and $-2=-3+1$. $3^{16}\bmod4$: $3\equiv-1$, so $3^{16}\equiv(-1)^{16}=1$. In $\mathbb Z/{\equiv_5}$: $[5]+[-1]=[4]$ and $[2]\cdot[5]=[10]=[0]$.
+> - Classes mod 11: $[30]=[8]$, $[-1]=[10]$, $[5]=[5]$. Integers congruent to $121\pmod{13}$: $121=9\cdot13+4$, so $4$ and $17$; to $23\pmod9$: $23=2\cdot9+5$, so $5$ and $14$.
+> - $[-50]=[1]=[-2]$ mod 3 since $-50=-51+1$ and $-2=-3+1$. $3^{16}\bmod4$: $3\equiv-1$, so $3^{16}\equiv(-1)^{16}=1$.
+> - In $\mathbb Z/{\equiv_5}$: $[5]+[-1]=[4]$ and $[2]\cdot[5]=[10]=[0]$.
 
 > [!pitfall] Well-definedness
 > $[a]+[b]:=[a+b]$ is a definition on **classes**; one must check it does not depend on the representatives chosen. That is exactly what (a) and (b) of Q4 prove.
@@ -167,7 +173,10 @@ An **equivalence relation** $\sim$ is reflexive, symmetric and transitive. The *
 > **Case $V\ne\{0\}$.** Let $\mathcal P=\{S\subseteq V:S\text{ is linearly independent}\}$ ordered by $\subseteq$.
 > *Non-empty:* $\varnothing\in\mathcal P$.
 > *Chains have upper bounds:* let $\mathcal C\subseteq\mathcal P$ be a chain and $U=\bigcup_{S\in\mathcal C}S$. If $a_1v_1+\dots+a_nv_n=0$ with $v_i\in U$, pick $S_i\in\mathcal C$ with $v_i\in S_i$. The $S_i$ are finitely many members of a chain, so one of them, $S_j$, contains the others; all $v_i\in S_j$, which is independent, so all $a_i=0$. Thus $U\in\mathcal P$ and $U\supseteq S$ for every $S\in\mathcal C$.
-> *Zorn* gives a maximal independent set $B$. **Claim:** $\mathrm{span}(B)=V$. If not, take $v\notin\mathrm{span}(B)$ and suppose $a_1b_1+\dots+a_nb_n+\lambda v=0$. If $\lambda\ne0$ then $v=-\lambda^{-1}\sum a_ib_i\in\mathrm{span}(B)$, a contradiction; so $\lambda=0$ and then all $a_i=0$ by independence of $B$. Hence $B\cup\{v\}\in\mathcal P$ strictly contains $B$, contradicting maximality. $\square$
+> - *Zorn* gives a maximal independent set $B$.
+> - **Claim:** $\mathrm{span}(B)=V$. If not, take $v\notin\mathrm{span}(B)$ and suppose $a_1b_1+\dots+a_nb_n+\lambda v=0$.
+> - If $\lambda\ne0$ then $v=-\lambda^{-1}\sum a_ib_i\in\mathrm{span}(B)$, a contradiction; so $\lambda=0$ and then all $a_i=0$ by independence of $B$.
+> - Hence $B\cup\{v\}\in\mathcal P$ strictly contains $B$, contradicting maximality. $\square$
 
 > [!key] The pattern of a Zorn argument
 > 1. Choose the poset $\mathcal P$ of partial objects of the kind you want (here: independent sets), ordered by inclusion.

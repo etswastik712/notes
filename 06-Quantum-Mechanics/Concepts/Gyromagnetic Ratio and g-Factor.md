@@ -21,7 +21,8 @@ tags: [subject/qm, type/concept, extra/book, extra/beyond, src/book, src/own-not
 > [!intuition] In one picture
 > How big a magnetic moment per unit angular momentum a particle has: the factor that turns spin into a precession frequency.
 
-$\gamma_e/\gamma_p=(g_e/g_p)(\mu_B/\mu_N)=658.2$. A neutron has a moment although it is neutral: evidence for quark substructure. For a level of total angular momentum $j$ built from $l$ and $s$, the weak-field Landé factor is $g_J=1+\frac{j(j+1)+s(s+1)-l(l+1)}{2j(j+1)}$ ($=2$ for $^2S_{1/2}$).
+- $\gamma_e/\gamma_p=(g_e/g_p)(\mu_B/\mu_N)=658.2$. A neutron has a moment although it is neutral: evidence for quark substructure.
+- For a level of total angular momentum $j$ built from $l$ and $s$, the weak-field Landé factor is $g_J=1+\frac{j(j+1)+s(s+1)-l(l+1)}{2j(j+1)}$ ($=2$ for $^2S_{1/2}$).
 
 > [!pitfall] Pitfall
 > Sign matters: $\gamma<0$ for electron and neutron (the moment is antiparallel to the spin), so they precess counter-clockwise about $\mathbf B$.

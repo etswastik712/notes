@@ -17,12 +17,16 @@ tags: [subject/diff-geometry, type/concept, taught, extra/book, src/lecture-note
 > 🟡 **extra · book:** [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=198|Lee Prop. 8.14, p. 180]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=199|Lee Prop. 8.15, p. 181]].
 
 > [!definition] Definition
-> A smooth section $X:M\to TM$ of $\pi:TM\to M$; in a chart $X=\sum X^i\partial/\partial x^i$ with $X^i$ smooth. A rough field is smooth iff $Xf\in C^\infty(M)$ for all $f\in C^\infty(M)$ (Prop 8.14). **Vector fields = derivations of $C^\infty(M)$** ($\mathbb R$-linear, $D(fg)=fDg+gDf$; Prop 8.15). $\mathfrak X(M)$ is a $C^\infty(M)$-module and, with the bracket, a Lie algebra.
+> - A smooth section $X:M\to TM$ of $\pi:TM\to M$; in a chart $X=\sum X^i\partial/\partial x^i$ with $X^i$ smooth.
+> - A rough field is smooth iff $Xf\in C^\infty(M)$ for all $f\in C^\infty(M)$ (Prop 8.14).
+> - **Vector fields = derivations of $C^\infty(M)$** ($\mathbb R$-linear, $D(fg)=fDg+gDf$; Prop 8.15). $\mathfrak X(M)$ is a $C^\infty(M)$-module and, with the bracket, a Lie algebra.
 
 > [!intuition] In one picture
 > An arrow attached to every point of the manifold, varying smoothly: equivalently, a rule $f\mapsto Xf$ that differentiates functions.
 
-Examples: coordinate fields, Euler field $\sum x^i\partial_i$, rotation fields $x\partial_y-y\partial_x$, $\partial_\theta$ on $S^1$ and $T^n$; a vector $v\in T_pM$ extends to a global field (bump function, HW4 Q2). $|x|\partial_x$ is not smooth. The Hairy Ball Theorem forbids a non-vanishing field on $S^{2k}$ ([[Hairy Ball Theorem]]); Lie groups have global frames ([[DM11 The Lie Algebra of a Lie Group]]).
+- Examples: coordinate fields, Euler field $\sum x^i\partial_i$, rotation fields $x\partial_y-y\partial_x$, $\partial_\theta$ on $S^1$ and $T^n$; a vector $v\in T_pM$ extends to a global field (bump function, HW4 Q2).
+- $|x|\partial_x$ is not smooth.
+- The Hairy Ball Theorem forbids a non-vanishing field on $S^{2k}$ ([[Hairy Ball Theorem]]); Lie groups have global frames ([[DM11 The Lie Algebra of a Lie Group]]).
 
 Used in: [[DM10 Vector Fields and Lie Brackets]], [[DM04 The Tangent Bundle and the Rank Theorem]]. Related: [[Tangent Bundle]] · [[Local Frame]] · [[Lie Bracket of Vector Fields]] · [[F-Related Vector Fields]] · [[Tangent Vector]].
 

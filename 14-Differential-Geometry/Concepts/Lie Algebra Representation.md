@@ -22,7 +22,8 @@ tags: [subject/diff-geometry, type/concept, taught, extra/book, src/lecture-note
 > [!intuition] In one picture
 > Realise the abstract algebra as honest matrices: a bracket-preserving linear map into $\mathfrak{gl}(V)$.
 
-HW7 Q1 realises the 1- and 2-dimensional algebras in $\mathfrak{gl}(2,\mathbb R)$ by hand. Not every Lie group has a faithful representation: the universal cover of $SL(2,\mathbb R)$ has none. Group-theory side: [[GT10 Symmetry Representations and Characters]].
+- HW7 Q1 realises the 1- and 2-dimensional algebras in $\mathfrak{gl}(2,\mathbb R)$ by hand. Not every Lie group has a faithful representation: the universal cover of $SL(2,\mathbb R)$ has none.
+- Group-theory side: [[GT10 Symmetry Representations and Characters]].
 
 Used in: [[DM11 The Lie Algebra of a Lie Group]]. Related: [[Lie Algebra]] · [[Lie Group Homomorphism]] · [[Induced Lie Algebra Homomorphism]].
 

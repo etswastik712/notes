@@ -21,7 +21,7 @@ tags: [subject/chemistry, type/practice, taught, extra/beyond, src/exam-paper, s
 > - **End-sem**, 28 Nov 2024, 40 marks: the photo `End Sem/Chemistry`.
 > - [[IntroInorgChem-Quiz-1+Midsem+Endsem-Boomi_Nirmalya.pdf]] (`CH2113/`): a 4-page scan of the same three papers (going by its title).
 >
-> No keys; solutions mine. Numbers: `scripts/ch_qp_archive_numbers.py`. This year's end-sem was mostly Ballav's part (redox, organometallics, ligand fields), the same instructor pair as this year's course.
+> - No keys; solutions mine. Numbers: `scripts/ch_qp_archive_numbers.py`. This year's end-sem was mostly Ballav's part (redox, organometallics, ligand fields), the same instructor pair as this year's course.
 
 ## Quiz 1 (05 Sep 2024)
 > [!solution]- Answers ([[CH01 VSEPR and Valence Bond Theory]], [[CH02 Molecular Orbital Theory Diatomics]])

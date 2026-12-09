@@ -16,7 +16,8 @@ tags: [subject/analysis, type/concept, taught, src/lecture-notes, status/draft, 
 > 🟢 **taught:** [[Countable-Uncountable-sets.pdf#page=1|Lecture 17]], [[Assignment-7.pdf#page=1|Assignment 7]].
 
 > [!definition] Definition
-> Finite or in bijection with $\mathbb N$. Countable: $\mathbb Z$, $\mathbb Q$, $\mathbb N\times\mathbb N$, algebraic numbers, finite subsets of $\mathbb N$. Closed under subsets, finite products, countable unions.
+> - Finite or in bijection with $\mathbb N$. Countable: $\mathbb Z$, $\mathbb Q$, $\mathbb N\times\mathbb N$, algebraic numbers, finite subsets of $\mathbb N$.
+> - Closed under subsets, finite products, countable unions.
 
 > [!intuition] In one picture
 > Its elements can be listed $a_1,a_2,a_3,\dots$ with none repeated and none left out.

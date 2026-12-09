@@ -22,7 +22,9 @@ tags: [subject/thermo, type/concept, taught, extra/book, src/lecture-notes, src/
 > 🟡 **extra · book:** Schroeder §5.6 (pp. 208–219); statistical derivation in [[SM05 The Grand Canonical Ensemble and Chemical Equilibrium]] §7.
 
 > [!result] Key facts
-> $\Delta_rG=\Delta_rG^\circ+RT\ln Q$; at equilibrium $Q=K$ and $\Delta_rG^\circ=-RT\ln K$; $\Delta_rG=RT\ln(Q/K)$. $\Delta G^\circ=-5.71$ kJ mol$^{-1}$ at 298.15 K is $K=10$; $-50$ kJ is $K=5.7\times10^8$. ATPase: $\Delta G^\circ=+3.02$ kJ mol$^{-1}$, $\Delta H^\circ=-10.4$; at pH 7, $K'=2.95\times10^6$, $\Delta G^{\circ\prime}=-36.9$ kJ mol$^{-1}$.
+> - $\Delta_rG=\Delta_rG^\circ+RT\ln Q$; at equilibrium $Q=K$ and $\Delta_rG^\circ=-RT\ln K$; $\Delta_rG=RT\ln(Q/K)$.
+> - $\Delta G^\circ=-5.71$ kJ mol$^{-1}$ at 298.15 K is $K=10$; $-50$ kJ is $K=5.7\times10^8$.
+> - ATPase: $\Delta G^\circ=+3.02$ kJ mol$^{-1}$, $\Delta H^\circ=-10.4$; at pH 7, $K'=2.95\times10^6$, $\Delta G^{\circ\prime}=-36.9$ kJ mol$^{-1}$.
 
 > [!intuition] In one picture
 > The value of the reaction quotient at which the Gibbs energy is stationary; large $K$ means a very negative standard Gibbs energy.

@@ -22,7 +22,9 @@ tags: [subject/thermo, type/concept, extra/book, extra/beyond, src/lecture-notes
 > At equilibrium every independent quadratic way of storing energy gets the same share, $\tfrac12k_BT$.
 
 ## Proof for one term and its limit
-$\langle\tfrac12\kappa x^2\rangle$ with weight $e^{-\kappa x^2/2k_BT}$ equals $\tfrac12k_BT$ ([[Gaussian Integral]]). Quantum: a mode with $x=\hbar\omega/k_BT\gg1$ is **frozen** ($C\to k_Bx^2e^{-x}$); $x\to0$ recovers equipartition. CO$_2$ bend at 288 K: $x=3.33$, $C=0.43k_B$.
+- $\langle\tfrac12\kappa x^2\rangle$ with weight $e^{-\kappa x^2/2k_BT}$ equals $\tfrac12k_BT$ ([[Gaussian Integral]]).
+- Quantum: a mode with $x=\hbar\omega/k_BT\gg1$ is **frozen** ($C\to k_Bx^2e^{-x}$); $x\to0$ recovers equipartition.
+- CO$_2$ bend at 288 K: $x=3.33$, $C=0.43k_B$.
 
 > [!pitfall] Not valid at low $T$
 > Heat capacities of solids and diatomic vibrations fall below the equipartition value at low $T$ (and must vanish at $T\to0$: third law).

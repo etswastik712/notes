@@ -21,7 +21,8 @@ tags: [subject/diff-geometry, type/concept, taught, src/lecture-notes, src/book,
 > [!intuition] In one picture
 > A value that the map approaches 'transversally': at every preimage the differential is onto.
 
-$F=x^2-y^2$: every $c\neq0$ is regular, $0$ is critical (level set a cross). Sard's theorem: critical values have measure zero ([[DM07 Sard Whitney and Transversality]]). Regular values of $\det$: all of $\mathbb R^\times$.
+- $F=x^2-y^2$: every $c\neq0$ is regular, $0$ is critical (level set a cross). Sard's theorem: critical values have measure zero ([[DM07 Sard Whitney and Transversality]]).
+- Regular values of $\det$: all of $\mathbb R^\times$.
 
 Used in: [[DM06 Submanifolds]]. Related: [[Regular Level Set Theorem]] · [[Immersion and Submersion]].
 

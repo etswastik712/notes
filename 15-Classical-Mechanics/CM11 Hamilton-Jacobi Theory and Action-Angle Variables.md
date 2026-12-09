@@ -20,7 +20,10 @@ tags: [subject/classical-mechanics, type/chapter, taught, extra/book, extra/beyo
 > [!warning] Source status (every citation below was read in this session)
 > Overview block 4: "Hamilton-Jacobi equation and its solution and some ideas of Action-angle variables". No IISERP lecture notes exist in the folder.
 >
-> **Read directly:** Landau-Lifshitz Vol. 1 §43 (the action as a function of the coordinates, printed pp. 138-140), §47 (the Hamilton-Jacobi equation, pp. 147-149), §48 (separation of the variables, pp. 149-152: the general method, the cyclic coordinate, spherical coordinates, and the opening of the parabolic-coordinate example), §49 from p. 155 (adiabatic invariants: the averaging argument, $I=\oint p\,dq/2\pi$, the oscillator), §50 (canonical variables, pp. 157-158). On these pages the running headers give pdf = printed + 29. **Not cited because not read:** the first page of §49 (p. 154), the end of §48 (parabolic coordinates beyond (48.15)) and the problems of §48-§50, §51-§52. The garbled printed formula (48.9) is checked below by quadrature.
+> - **Read directly:** Landau-Lifshitz Vol. 1 §43 (the action as a function of the coordinates, printed pp. 138-140), §47 (the Hamilton-Jacobi equation, pp. 147-149), §48 (separation of the variables, pp. 149-152: the general method, the cyclic coordinate, spherical coordinates, and the opening of the parabolic-coordinate example), §49 from p. 155 (adiabatic invariants: the averaging argument, $I=\oint p\,dq/2\pi$, the oscillator), §50 (canonical variables, pp. 157-158).
+> - On these pages the running headers give pdf = printed + 29.
+> - **Not cited because not read:** the first page of §49 (p. 154), the end of §48 (parabolic coordinates beyond (48.15)) and the problems of §48-§50, §51-§52.
+> - The garbled printed formula (48.9) is checked below by quadrature.
 
 > [!syllabus] Syllabus map
 > 🟢 **In course overview** (block 4): §1 the Hamilton-Jacobi equation and its complete integral, §2 separation of variables, §3 action-angle variables ("some ideas").
@@ -36,7 +39,9 @@ tags: [subject/classical-mechanics, type/chapter, taught, extra/book, extra/beyo
 > - define the **adiabatic invariant** $I=\frac1{2\pi}\oint p\,dq$ and the canonical **action-angle variables** $(I,w)$, with $\dot I=0$, $\dot w=\omega(I)=dE/dI$.
 
 > [!intuition] The one-sentence story
-> The action of the true path, regarded as a function of where it ends, is a wave-like function on configuration space whose gradient is the momentum and whose time derivative is minus the energy; finding that function solves mechanics. A complete solution is a canonical transformation to variables in which nothing moves ($H'=0$), so the old coordinates are read off from the constants. For a periodic system the best constants are the **action** (the area of the orbit in phase space, $2\pi I$), which stays constant even when the system is changed slowly, and the **angle** that increases uniformly at the frequency $dE/dI$.
+> - The action of the true path, regarded as a function of where it ends, is a wave-like function on configuration space whose gradient is the momentum and whose time derivative is minus the energy; finding that function solves mechanics.
+> - A complete solution is a canonical transformation to variables in which nothing moves ($H'=0$), so the old coordinates are read off from the constants.
+> - For a periodic system the best constants are the **action** (the area of the orbit in phase space, $2\pi I$), which stays constant even when the system is changed slowly, and the **angle** that increases uniformly at the frequency $dE/dI$.
 
 ```mermaid
 flowchart LR
@@ -52,15 +57,32 @@ flowchart LR
 ## 1. The action as a function of the coordinates (LL §43)
 <span class="scope-taught">taught</span>
 
-So far the action $S=\int_{t_1}^{t_2}L\,dt$ was compared for neighbouring paths with the same end points. Now regard $S$ as a property of the **true** path (a solution of Lagrange's equations) and compare paths that start at the same point $q^{(1)}$ but end at different points $q^{(2)}=q$ at the time $t$: $S=S(q,t)$. The variation of the action between two such neighbouring true paths is, since the integral of the Lagrange-equation bracket vanishes and only the end-point term survives, $\delta S=p\,\delta q$ or in general (43.2)
+- So far the action $S=\int_{t_1}^{t_2}L\,dt$ was compared for neighbouring paths with the same end points.
+- Now regard $S$ as a property of the **true** path (a solution of Lagrange's equations) and compare paths that start at the same point $q^{(1)}$ but end at different points $q^{(2)}=q$ at the time $t$: $S=S(q,t)$.
+- The variation of the action between two such neighbouring true paths is, since the integral of the Lagrange-equation bracket vanishes and only the end-point term survives, $\delta S=p\,\delta q$ or in general (43.2)
 
 $$\delta S=\sum_ip_i\,\delta q_i\qquad\Longrightarrow\qquad\frac{\partial S}{\partial q_i}=p_i\ \ (43.3).$$
 
-For the time derivative: along the path $dS/dt=L$ (43.4), while regarding $S$ as a function of $q$ and $t$, $dS/dt=\partial S/\partial t+\sum\frac{\partial S}{\partial q_i}\dot q_i=\partial S/\partial t+\sum p_i\dot q_i$. Comparing, $\partial S/\partial t=L-\sum p_i\dot q_i$, i.e. (43.5)
+For the time derivative: along the path $dS/dt=L$ (43.4), while regarding $S$ as a function of $q$ and $t$,
+
+$$
+\begin{aligned}
+dS/dt&=\partial S/\partial t+\sum\frac{\partial S}{\partial q_i}\dot q_i\\
+&=\partial S/\partial t+\sum p_i\dot q_i
+\end{aligned}.
+$$
+
+Comparing, $\partial S/\partial t=L-\sum p_i\dot q_i$, i.e. (43.5)
 
 $$\frac{\partial S}{\partial t}=-H,\qquad dS=\sum_ip_i\,dq_i-H\,dt\ \ (43.6).$$
 
-If the beginning of the path is also varied (43.7), $dS=\sum p_i^{(2)}dq_i^{(2)}-H^{(2)}dt^{(2)}-\sum p_i^{(1)}dq_i^{(1)}+H^{(1)}dt^{(1)}$. LL remark that this expression must be a perfect differential for every possible motion: **the principle of least action restricts which final states can follow from which initial states**, independently of the form of the Lagrangian (the result used in CM10 to identify $-S$ as the generating function of the flow).
+If the beginning of the path is also varied (43.7),
+
+$$
+dS=\sum p_i^{(2)}dq_i^{(2)}-H^{(2)}dt^{(2)}-\sum p_i^{(1)}dq_i^{(1)}+H^{(1)}dt^{(1)}.
+$$
+
+LL remark that this expression must be a perfect differential for every possible motion: **the principle of least action restricts which final states can follow from which initial states**, independently of the form of the Lagrangian (the result used in CM10 to identify $-S$ as the generating function of the flow).
 
 ## 2. The Hamilton-Jacobi equation (LL §47)
 <span class="scope-taught">taught</span>
@@ -70,13 +92,30 @@ If the beginning of the path is also varied (43.7), $dS=\sum p_i^{(2)}dq_i^{(2)}
 >
 > $$\boxed{\frac{\partial S}{\partial t}+H\!\left(q_1,\dots,q_s;\frac{\partial S}{\partial q_1},\dots,\frac{\partial S}{\partial q_s};t\right)=0}$$
 >
-> **2.** a first-order partial differential equation for $S(q,t)$, "the basis of a general method of integrating the equations of motion" (LL). Every first-order PDE has a **general integral** (containing an arbitrary function), but in mechanics the **complete integral** matters: one with as many arbitrary constants as independent variables, here $s+1$ ($s$ coordinates and time). Since $S$ enters only through its derivatives one constant is additive:
+> **2.** a first-order partial differential equation for $S(q,t)$, "the basis of a general method of integrating the equations of motion" (LL).
+>
+> - Every first-order PDE has a **general integral** (containing an arbitrary function), but in mechanics the **complete integral** matters: one with as many arbitrary constants as independent variables, here $s+1$ ($s$ coordinates and time).
+> - Since $S$ enters only through its derivatives one constant is additive:
 >
 > $$S=f(t,q_1,\dots,q_s;\alpha_1,\dots,\alpha_s)+A\qquad(47.2).$$
 >
-> **3.** **How it solves the motion.** Make a canonical transformation from $(q,p)$ to new variables taking $f(t,q;\alpha)$ as the generating function and the constants $\alpha_i$ as the new momenta; the new coordinates are $\beta_i$. By (45.8), $p_i=\partial f/\partial q_i$, $\beta_i=\partial f/\partial\alpha_i$, $H'=H+\partial f/\partial t$. But $f$ satisfies (47.1), so $H'=H+\partial S/\partial t=0$. Hamilton's equations in the new variables are $\dot\alpha_i=0$, $\dot\beta_i=0$ (47.3): **all the new variables are constants.** The $s$ equations $\partial f/\partial\alpha_i=\beta_i$ (47.4) can be solved for $q_i(t;\alpha,\beta)$, the general solution with its $2s$ constants; then $p_i=\partial S/\partial q_i$.
+> **3.** **How it solves the motion.** Make a canonical transformation from $(q,p)$ to new variables taking $f(t,q;\alpha)$ as the generating function and the constants $\alpha_i$ as the new momenta; the new coordinates are $\beta_i$.
 >
-> **4.** **Recipe** (LL). Form (47.1) from $H$; find a complete integral; differentiate with respect to the constants $\alpha$ and set the results equal to new constants $\beta$ (47.4); solve for $q(t)$; get $p=\partial S/\partial q$. An incomplete integral with fewer than $s$ constants gives only some relations among $q_i$ and $t$.
+> - By (45.8), $p_i=\partial f/\partial q_i$, $\beta_i=\partial f/\partial\alpha_i$, $H'=H+\partial f/\partial t$.
+> - But $f$ satisfies (47.1), so
+>
+>   $$
+>   \begin{aligned}
+>   H'&=H+\partial S/\partial t\\
+>   &=0
+>   \end{aligned}.
+>   $$
+> - Hamilton's equations in the new variables are $\dot\alpha_i=0$, $\dot\beta_i=0$ (47.3): **all the new variables are constants.** The $s$ equations $\partial f/\partial\alpha_i=\beta_i$ (47.4) can be solved for $q_i(t;\alpha,\beta)$, the general solution with its $2s$ constants; then $p_i=\partial S/\partial q_i$.
+>
+> **4.** **Recipe** (LL).
+>
+> - Form (47.1) from $H$; find a complete integral; differentiate with respect to the constants $\alpha$ and set the results equal to new constants $\beta$ (47.4); solve for $q(t)$; get $p=\partial S/\partial q$.
+> - An incomplete integral with fewer than $s$ constants gives only some relations among $q_i$ and $t$.
 >
 > **5.** **Conservative systems.** If $H$ does not depend on $t$, the time enters only through $-Et$ (47.5): $S=S_0(q)-Et$, and the abbreviated action satisfies (47.6)
 >
@@ -86,13 +125,29 @@ If the beginning of the path is also varied (43.7), $dS=\sum p_i^{(2)}dq_i^{(2)}
 <span class="scope-taught">taught</span>
 
 > [!derivation] Derivation · Separation of variables (LL §48)
-> **1.** A complete integral can often be found by **separating variables**. Suppose a coordinate $q_1$ and its derivative $\partial S/\partial q_1$ enter the Hamilton-Jacobi equation only through a combination $\phi(q_1,\partial S/\partial q_1)$ (48.1). Try $S=S'(q_{\rm rest},t)+S_1(q_1)$ (48.2). Substituting gives (48.3) an equation which must hold for every value of $q_1$; since $q_1$ appears only in $\phi$, $\phi$ must be a constant:
+> **1.** A complete integral can often be found by **separating variables**.
+>
+> - Suppose a coordinate $q_1$ and its derivative $\partial S/\partial q_1$ enter the Hamilton-Jacobi equation only through a combination $\phi(q_1,\partial S/\partial q_1)$ (48.1).
+> - Try $S=S'(q_{\rm rest},t)+S_1(q_1)$ (48.2).
+> - Substituting gives (48.3) an equation which must hold for every value of $q_1$; since $q_1$ appears only in $\phi$, $\phi$ must be a constant:
 >
 > $$\phi\!\left(q_1,\frac{dS_1}{dq_1}\right)=\alpha_1,\qquad\text{and the rest}=\alpha_1\ \text{(an equation with fewer variables)}\qquad(48.4),(48.5).$$
 >
-> **2.** The first is an ordinary differential equation integrated by quadrature. If all $s$ coordinates separate in a conservative system, the complete integral is (48.6) $S=\sum_kS_k(q_k;\alpha_1,\dots,\alpha_s)-E(\alpha_1,\dots,\alpha_s)\,t$, the energy being obtained by inserting $S_0=\sum S_k$ in (47.6). **A cyclic coordinate** $q_1$ is a special case: $\phi=\partial S/\partial q_1$, so $S_1=\alpha_1q_1$ and (48.7) $S=S'(q_{\rm rest},t)+\alpha_1q_1$ with $\alpha_1=p_1$ the constant momentum. The $-Et$ term is the separation of the "cyclic variable" $t$. All the simplifications by cyclic variables of the earlier chapters are therefore special cases of separation, and (LL) **the Hamilton-Jacobi method is the most powerful method of finding the general integral**.
+> **2.** The first is an ordinary differential equation integrated by quadrature.
 >
-> **3.** **Spherical coordinates (LL example 1).** The Hamiltonian is $H=\frac1{2m}\left(p_r^2+\frac{p_\theta^2}{r^2}+\frac{p_\phi^2}{r^2\sin^2\theta}\right)+U$. The variables separate for $U=a(r)+b(\theta)/r^2+c(\phi)/(r^2\sin^2\theta)$; LL take $U=a(r)+b(\theta)/r^2$ (48.8). Since $\phi$ is cyclic put $S_0=p_\phi\phi+S_1(r)+S_2(\theta)$:
+> - If all $s$ coordinates separate in a conservative system, the complete integral is (48.6) $S=\sum_kS_k(q_k;\alpha_1,\dots,\alpha_s)-E(\alpha_1,\dots,\alpha_s)\,t$, the energy being obtained by inserting $S_0=\sum S_k$ in (47.6).
+> - **A cyclic coordinate** $q_1$ is a special case: $\phi=\partial S/\partial q_1$, so $S_1=\alpha_1q_1$ and (48.7) $S=S'(q_{\rm rest},t)+\alpha_1q_1$ with $\alpha_1=p_1$ the constant momentum.
+> - The $-Et$ term is the separation of the "cyclic variable" $t$.
+> - All the simplifications by cyclic variables of the earlier chapters are therefore special cases of separation, and (LL) **the Hamilton-Jacobi method is the most powerful method of finding the general integral**.
+>
+> **3.** **Spherical coordinates (LL example 1).** The Hamiltonian is
+>
+> $$
+> H=\frac1{2m}\left(p_r^2+\frac{p_\theta^2}{r^2}+\frac{p_\phi^2}{r^2\sin^2\theta}\right)+U.
+> $$
+>
+> - The variables separate for $U=a(r)+b(\theta)/r^2+c(\phi)/(r^2\sin^2\theta)$; LL take $U=a(r)+b(\theta)/r^2$ (48.8).
+> - Since $\phi$ is cyclic put $S_0=p_\phi\phi+S_1(r)+S_2(\theta)$:
 >
 > $$\left(\frac{dS_2}{d\theta}\right)^2+2mb(\theta)+\frac{p_\phi^2}{\sin^2\theta}=\beta,\qquad\frac1{2m}\left(\frac{dS_1}{dr}\right)^2+a(r)+\frac{\beta}{2mr^2}=E,$$
 >
@@ -103,20 +158,36 @@ If the beginning of the path is also varied (43.7), $dS=\sum p_i^{(2)}dq_i^{(2)}
 > **5.** The constants are $p_\phi$, $\beta$ and $E$; differentiating with respect to them and setting the results equal to new constants gives the general solution.
 
 > [!example] Worked example 1: a free particle and the oscillator (🔵 checked)
-> **Free particle**, $H=p^2/2m$: $S=-Et+\sqrt{2mE}\,q$ with $\alpha=p=\sqrt{2mE}$ gives $S=pq-\dfrac{p^2}{2m}t$; (47.4) $\beta=\partial S/\partial p=q-pt/m$, so $q=\beta+pt/m$. **Harmonic oscillator**, $H=p^2/2m+\tfrac12m\omega^2q^2$: (47.6) $S_0=\int\sqrt{2mE-m^2\omega^2q^2}\,dq$ and $\beta=\partial S/\partial E=\int\dfrac{m\,dq}{\sqrt{2mE-m^2\omega^2q^2}}-t$, i.e. $t+\beta=\dfrac1\omega\arcsin\dfrac qA$ with $A=\sqrt{2E/m\omega^2}$: $q=A\sin\omega(t+\beta)$, the exact motion. Numerically ($m=1$, $\omega=2$, $E=3$, $A=1.224745$): the integral at $q=0.4,0.9,1.2$ is $0.166351,\ 0.412720,\ 0.684719$, identical to $\frac1\omega\arcsin(q/A)$ (`cm11_numbers.py` §1).
+> - **Free particle**, $H=p^2/2m$: $S=-Et+\sqrt{2mE}\,q$ with $\alpha=p=\sqrt{2mE}$ gives $S=pq-\dfrac{p^2}{2m}t$; (47.4) $\beta=\partial S/\partial p=q-pt/m$, so $q=\beta+pt/m$.
+> - **Harmonic oscillator**, $H=p^2/2m+\tfrac12m\omega^2q^2$: (47.6) $S_0=\int\sqrt{2mE-m^2\omega^2q^2}\,dq$ and $\beta=\partial S/\partial E=\int\dfrac{m\,dq}{\sqrt{2mE-m^2\omega^2q^2}}-t$, i.e. $t+\beta=\dfrac1\omega\arcsin\dfrac qA$ with $A=\sqrt{2E/m\omega^2}$: $q=A\sin\omega(t+\beta)$, the exact motion.
+> - Numerically ($m=1$, $\omega=2$, $E=3$, $A=1.224745$): the integral at $q=0.4,0.9,1.2$ is $0.166351,\ 0.412720,\ 0.684719$, identical to $\frac1\omega\arcsin(q/A)$ (`cm11_numbers.py` §1).
 
 > [!example] Worked example 2: Kepler's problem by Hamilton-Jacobi (🔵 numerical check of (48.9))
-> Take $a(r)=-k/r$ and $b=0$ in (48.9). The $\theta$-equation then says $p_\theta^2+p_\phi^2/\sin^2\theta=\beta$, so $\beta=M^2$ is the squared total angular momentum, and $S=-Et+p_\phi\phi+\dots+\int\sqrt{2m(E+k/r)-M^2/r^2}\,dr$. The orbit follows from $\partial S/\partial M=$ const; in the orbital plane this gives $\phi-\phi_0=\int\dfrac{M\,dr}{r^2\sqrt{2m(E+k/r)-M^2/r^2}}$. For $m=k=1$, $E=-0.3$, $M=1.1$: the conic parameters are $p=M^2/mk=1.21$, $e=\sqrt{1+2EM^2/mk^2}=0.52345$, $r_{\min}=0.79425$, $r_{\max}=2.53908$, and the quadrature from $r_{\min}$ gives $\phi-\phi_0=0.852600,\ 1.703444,\ 2.247450,\ 2.605441$ at $r=0.90,1.30,1.80,2.20$, exactly equal to $\arccos\!\big[(p/r-1)/e\big]$ at the same radii (`cm11_numbers.py` §2). So the HJ orbit is the conic $p/r=1+e\cos(\phi-\phi_0)$ ([[CM04 Central Forces and Effective One-Dimensional Motion]]).
+> - Take $a(r)=-k/r$ and $b=0$ in (48.9).
+> - The $\theta$-equation then says $p_\theta^2+p_\phi^2/\sin^2\theta=\beta$, so $\beta=M^2$ is the squared total angular momentum, and $S=-Et+p_\phi\phi+\dots+\int\sqrt{2m(E+k/r)-M^2/r^2}\,dr$.
+> - The orbit follows from $\partial S/\partial M=$ const; in the orbital plane this gives
+>
+>   $$
+>   \phi-\phi_0=\int\dfrac{M\,dr}{r^2\sqrt{2m(E+k/r)-M^2/r^2}}.
+>   $$
+> - For $m=k=1$, $E=-0.3$, $M=1.1$: the conic parameters are $p=M^2/mk=1.21$, $e=\sqrt{1+2EM^2/mk^2}=0.52345$, $r_{\min}=0.79425$, $r_{\max}=2.53908$, and the quadrature from $r_{\min}$ gives $\phi-\phi_0=0.852600,\ 1.703444,\ 2.247450,\ 2.605441$ at $r=0.90,1.30,1.80,2.20$, exactly equal to $\arccos\!\big[(p/r-1)/e\big]$ at the same radii (`cm11_numbers.py` §2).
+> - So the HJ orbit is the conic $p/r=1+e\cos(\phi-\phi_0)$ ([[CM04 Central Forces and Effective One-Dimensional Motion]]).
 
 ## 4. Adiabatic invariants (LL §49)
 <span class="scope-extra-book">extra · book</span>
 
 > [!derivation] Derivation · Adiabatic invariants (LL §49)
-> **1.** Let a one-dimensional system have a Hamiltonian $H(q,p;\lambda)$ with a parameter $\lambda(t)$ that varies **slowly** compared with the period of the motion. If $\lambda$ were constant the motion would be periodic with energy $E$ and period $T(E)$; with $\lambda(t)$ the energy changes, $dE/dt=\dfrac{\partial H}{\partial\lambda}\dot\lambda$ (49.2). Averaging over a period (taking the slowly varying $\dot\lambda$ outside) and over the unperturbed motion (49.3)-(49.5), then using two identities (replace $dt$ by $dq/(\partial H/\partial p)$, and $\partial H/\partial\lambda\,/\,\partial H/\partial p=-\partial p/\partial\lambda$ at fixed $E$), LL arrive at $\overline{dI/dt}=0$ (49.6) with
+> **1.** Let a one-dimensional system have a Hamiltonian $H(q,p;\lambda)$ with a parameter $\lambda(t)$ that varies **slowly** compared with the period of the motion.
+>
+> - If $\lambda$ were constant the motion would be periodic with energy $E$ and period $T(E)$; with $\lambda(t)$ the energy changes, $dE/dt=\dfrac{\partial H}{\partial\lambda}\dot\lambda$ (49.2).
+> - Averaging over a period (taking the slowly varying $\dot\lambda$ outside) and over the unperturbed motion (49.3)-(49.5), then using two identities (replace $dt$ by $dq/(\partial H/\partial p)$, and $\partial H/\partial\lambda\,/\,\partial H/\partial p=-\partial p/\partial\lambda$ at fixed $E$), LL arrive at $\overline{dI/dt}=0$ (49.6) with
 >
 > $$I=\frac1{2\pi}\oint p\,dq\qquad(49.7),$$
 >
-> **2.** the integral taken over the orbit for given $E$ and $\lambda$. **$I$ is the adiabatic invariant**: in the approximation of slow variation it stays constant. It is a function of $E$ and $\lambda$; its derivative gives the period, $dE/dI=\omega=2\pi/T$ (49.9). Geometrically $I$ is the **area enclosed by the phase path divided by $2\pi$**, $I=\iint dp\,dq/2\pi$ (49.10).
+> **2.** the integral taken over the orbit for given $E$ and $\lambda$.
+>
+> - **$I$ is the adiabatic invariant**: in the approximation of slow variation it stays constant. It is a function of $E$ and $\lambda$; its derivative gives the period, $dE/dI=\omega=2\pi/T$ (49.9).
+> - Geometrically $I$ is the **area enclosed by the phase path divided by $2\pi$**, $I=\iint dp\,dq/2\pi$ (49.10).
 >
 > **3.** **Oscillator.** For $H=p^2/2m+\tfrac12m\omega^2q^2$ the phase path is an ellipse with semi-axes $\sqrt{2mE}$ and $\sqrt{2E/m\omega^2}$; its area divided by $2\pi$ is (49.12)
 >
@@ -139,7 +210,9 @@ If the beginning of the path is also varied (43.7), $dS=\sum p_i^{(2)}dq_i^{(2)}
 ## 5. Canonical variables: action and angle (LL §50)
 <span class="scope-extra-book">extra · book</span>
 
-Now hold $\lambda$ constant (a closed system) and transform to variables with $I$ as the new "momentum". The generating function is the abbreviated action $S_0(q,E;\lambda)=\int p(q,E;\lambda)\,dq$ (50.1); since $I$ depends on $E$ alone, $S_0$ may be written $S_0(q,I;\lambda)$ and $(\partial S_0/\partial q)_E=(\partial S_0/\partial q)_I$. By (45.8):
+- Now hold $\lambda$ constant (a closed system) and transform to variables with $I$ as the new "momentum".
+- The generating function is the abbreviated action $S_0(q,E;\lambda)=\int p(q,E;\lambda)\,dq$ (50.1); since $I$ depends on $E$ alone, $S_0$ may be written $S_0(q,I;\lambda)$ and $(\partial S_0/\partial q)_E=(\partial S_0/\partial q)_I$.
+- By (45.8):
 
 $$p=\frac{\partial S_0(q,I;\lambda)}{\partial q}\ \ (50.2),\qquad w=\frac{\partial S_0(q,I;\lambda)}{\partial I}\ \ (50.3).$$
 
@@ -147,7 +220,10 @@ $I$ is the **action variable**, $w$ the **angle variable**. $S_0$ is time-indepe
 
 $$\dot I=0,\qquad\dot w=\frac{dE(I)}{dI}=\omega(I)\ \Longrightarrow\ w=\omega(I)\,t+\text{const}:$$
 
-the angle is the phase of the oscillation. $S_0$ is many-valued: over a period it increases by $\Delta S_0=2\pi I$ (50.6) and so $\Delta w=\partial(\Delta S_0)/\partial I=2\pi$ (50.7). Conversely any single-valued function $F(q,p)$ expressed through $(I,w)$ is **periodic in $w$ with period $2\pi$**. If $\lambda$ depends on time, the same formulae (50.2)-(50.3) define the transformation with $S_0$ evaluated as if $\lambda$ were fixed and then replaced by $\lambda(t)$; $S_0$ now depends explicitly on $t$, and (50.8) $H'=E(I;\lambda)+\partial S_0/\partial t=E(I;\lambda)+\dfrac{\partial S_0}{\partial\lambda}\dot\lambda$.
+- the angle is the phase of the oscillation.
+- $S_0$ is many-valued: over a period it increases by $\Delta S_0=2\pi I$ (50.6) and so $\Delta w=\partial(\Delta S_0)/\partial I=2\pi$ (50.7).
+- Conversely any single-valued function $F(q,p)$ expressed through $(I,w)$ is **periodic in $w$ with period $2\pi$**.
+- If $\lambda$ depends on time, the same formulae (50.2)-(50.3) define the transformation with $S_0$ evaluated as if $\lambda$ were fixed and then replaced by $\lambda(t)$; $S_0$ now depends explicitly on $t$, and (50.8) $H'=E(I;\lambda)+\partial S_0/\partial t=E(I;\lambda)+\dfrac{\partial S_0}{\partial\lambda}\dot\lambda$.
 
 > [!example] Worked example 4: the oscillator in action-angle form (🔵) and the pendulum (🔵 numerics)
 > **Oscillator.** $S_0(q,I)=\int\sqrt{2m\omega I-m^2\omega^2q^2}\,dq$ and $w=\partial S_0/\partial I=\int\dfrac{m\omega\,dq}{\sqrt{2m\omega I-m^2\omega^2q^2}}=\arcsin\!\Big(q\sqrt{m\omega/2I}\Big)$: $q=\sqrt{2I/m\omega}\,\sin w$, $p=\sqrt{2m\omega I}\cos w$, $E=\omega I$, $\dot w=\omega$: the transformation of [[CM10 Liouville's Theorem and Canonical Transformations]] §1 (there $P=I$, $Q=w$). For $m=1$, $\omega=2$, $E=3$: $I=1.5$ and the orbit area is $2\pi I=9.4248$.

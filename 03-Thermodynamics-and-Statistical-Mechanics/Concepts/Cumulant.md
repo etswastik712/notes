@@ -13,7 +13,8 @@ tags: [subject/thermo, type/concept, src/book, src/own-notes, status/draft]
 > Kardar §2.2–2.5; written up in [[SM01 Probability Large Numbers and Information]] §2.
 
 > [!result] Key facts
-> $K(t)=\ln\langle e^{tx}\rangle=\sum_n\kappa_nt^n/n!$. $\kappa_1=\mu$, $\kappa_2=\sigma^2$, $\kappa_3=\langle(x-\mu)^3\rangle$, $\kappa_4=\langle(x-\mu)^4\rangle-3\sigma^4$. For independent variables $\kappa_n(x+y)=\kappa_n(x)+\kappa_n(y)$; the Gaussian has only $\kappa_1,\kappa_2$; the Poisson has $\kappa_n=\lambda$ for all $n$.
+> - $K(t)=\ln\langle e^{tx}\rangle=\sum_n\kappa_nt^n/n!$. $\kappa_1=\mu$, $\kappa_2=\sigma^2$, $\kappa_3=\langle(x-\mu)^3\rangle$, $\kappa_4=\langle(x-\mu)^4\rangle-3\sigma^4$.
+> - For independent variables $\kappa_n(x+y)=\kappa_n(x)+\kappa_n(y)$; the Gaussian has only $\kappa_1,\kappa_2$; the Poisson has $\kappa_n=\lambda$ for all $n$.
 
 > [!intuition] In one picture
 > Moments with the pieces that factorise subtracted off: what is left is the genuinely *joint* information, and it adds for independent variables.

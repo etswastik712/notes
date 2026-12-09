@@ -90,7 +90,11 @@ $$\bar\mathrm dW=\sum_iJ_i\,\mathrm dx_i .$$
 | $Q$ means | heat **added** | heat **added** |
 
 > [!pitfall] Same physics, opposite sign of $W$
-> The two conventions describe the same experiment; only the sign of the symbol $W$ differs. A gas that expands against its surroundings does $+500$ J of work **by** it ($W_{\rm Zem}=+500$ J) and has $W_{\rm MIT}=-500$ J done **on** it. Always state which you use. In this note set, TH02–TH05 use the **MIT** convention $\mathrm dE=\bar\mathrm dQ+\bar\mathrm dW$, with $\bar\mathrm dW=-P\mathrm dV$, and **say so** when quoting a "work by the gas" ($W_{\rm by}=-W_{\rm MIT}=\int P\,\mathrm dV$). The existing climate notes ([[First Law of Thermodynamics]]) use the Zemansky convention.
+> - The two conventions describe the same experiment; only the sign of the symbol $W$ differs.
+> - A gas that expands against its surroundings does $+500$ J of work **by** it ($W_{\rm Zem}=+500$ J) and has $W_{\rm MIT}=-500$ J done **on** it.
+> - Always state which you use.
+> - In this note set, TH02–TH05 use the **MIT** convention $\mathrm dE=\bar\mathrm dQ+\bar\mathrm dW$, with $\bar\mathrm dW=-P\mathrm dV$, and **say so** when quoting a "work by the gas" ($W_{\rm by}=-W_{\rm MIT}=\int P\,\mathrm dV$).
+> - The existing climate notes ([[First Law of Thermodynamics]]) use the Zemansky convention.
 
 ## 3. The first law
 <span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=1|Arijit, Kardar p. 1]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=2|Arijit, August notebook p. 2]]*
@@ -105,10 +109,13 @@ Hence there exists a state function, the **internal energy** $E(X)$, determined 
 $$\Delta W=E(X_f)-E(X_i)\qquad(\text{adiabatic transformation}).$$
 In a generic (non-adiabatic) transformation the work does **not** equal $\Delta E$. The difference is **defined** as the heat taken in from the surroundings:
 $$\boxed{\ \Delta Q\equiv\Delta E-\Delta W\ ,\qquad\bar\mathrm dQ=\mathrm dE-\bar\mathrm dW\ }$$
-$Q$ and $W$ are **not** separately functions of state: they depend on the way the work is applied, not only on the endpoints. For a differential change we therefore write $\bar\mathrm dQ$ and $\bar\mathrm dW$ with a bar, to emphasise they are **inexact** differentials, while $\mathrm dE=\sum_i\partial_iE\,\mathrm dX_i$ is exact. The sign convention counts energy **added to** the system.
+- $Q$ and $W$ are **not** separately functions of state: they depend on the way the work is applied, not only on the endpoints.
+- For a differential change we therefore write $\bar\mathrm dQ$ and $\bar\mathrm dW$ with a bar, to emphasise they are **inexact** differentials, while $\mathrm dE=\sum_i\partial_iE\,\mathrm dX_i$ is exact.
+- The sign convention counts energy **added to** the system.
 
 > [!intuition] An energy ledger
-> The internal energy is the balance in an account. Work and heat are two kinds of deposit; the ledger remembers only the **balance**, not the deposits. This is why "how much heat does the gas have?" is a meaningless question while "how much did it absorb on this process?" is a good one.
+> - The internal energy is the balance in an account. Work and heat are two kinds of deposit; the ledger remembers only the **balance**, not the deposits.
+> - This is why "how much heat does the gas have?" is a meaningless question while "how much did it absorb on this process?" is a good one.
 
 ## 4. Joule's free expansion
 <span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=2|Arijit, Kardar p. 2]]*
@@ -121,7 +128,9 @@ $$E(V,T)=E(T)\qquad\text{for the ideal gas}.$$
 This is a consequence of the equation of state $PV\propto T$: in [[TH05 Potentials Maxwell Relations Stability and the Third Law]] we prove $(\partial E/\partial V)_T=T(\partial P/\partial T)_V-P$, which vanishes for $P=Nk_BT/V$.
 
 > [!example] Free expansion, numbers (🔵)
-> 1 mol of ideal gas doubling its volume: $\Delta E=0$, $\Delta T=0$, $Q=W=0$, yet the process is **irreversible**: its entropy rises by $R\ln2=5.76$ J K$^{-1}$ ([[TH04 The Second Law Carnot Engines and Entropy]]). The "no work" is because there is no piston to push. A real gas cools slightly: for van der Waals gas $E=C_VT-a/V+\text{const}$, so $\Delta T=-(a/C_V)(1/V_1-1/V_2)$: for CO$_2$ ($a=0.364$ Pa m$^6$ mol$^{-2}$, $C_V\approx28.8$ J mol$^{-1}$K$^{-1}$) going from 1 L to 2 L, $\Delta T\approx-6.3$ K.
+> - 1 mol of ideal gas doubling its volume: $\Delta E=0$, $\Delta T=0$, $Q=W=0$, yet the process is **irreversible**: its entropy rises by $R\ln2=5.76$ J K$^{-1}$ ([[TH04 The Second Law Carnot Engines and Entropy]]).
+> - The "no work" is because there is no piston to push.
+> - A real gas cools slightly: for van der Waals gas $E=C_VT-a/V+\text{const}$, so $\Delta T=-(a/C_V)(1/V_1-1/V_2)$: for CO$_2$ ($a=0.364$ Pa m$^6$ mol$^{-2}$, $C_V\approx28.8$ J mol$^{-1}$K$^{-1}$) going from 1 L to 2 L, $\Delta T\approx-6.3$ K.
 
 ## 5. Response functions, heat capacities and Mayer's relation
 <span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=3|Arijit, August notebook p. 3]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=1|Arijit, Kardar p. 1]]*
@@ -165,7 +174,8 @@ In the Zemansky convention the work done **by** a fluid in a quasi-static volume
 For the **isothermal** case $\Delta E=0$ (ideal gas), so $Q=W_{\rm by}$; for the **adiabatic** case $Q=0$ and $W_{\rm by}=-\Delta E=C_V(T_1-T_2)$: the gas does work at the expense of its internal energy and cools.
 
 > [!example] Same endpoints, different heat and work (Fig. TH2.1B)
-> Take $A=(2\text{ atm},10\text{ L})\to B=(1\text{ atm},20\text{ L})$. $PV$ is the same at both ends so $T_A=T_B$ and $\Delta E=0$ (monatomic: $E=\tfrac32PV$). **Path 1** (isochoric cool to 1 atm, then isobaric expansion): $W_{\rm by}=P_2\Delta V=1013$ J. **Path 2** (isobaric expansion at 2 atm, then isochoric cool): $W_{\rm by}=P_1\Delta V=2026$ J. A straight line gives $1520$ J. In each case $Q=W_{\rm by}$ since $\Delta E=0$: **heat is not a state function either**.
+> - Take $A=(2\text{ atm},10\text{ L})\to B=(1\text{ atm},20\text{ L})$. $PV$ is the same at both ends so $T_A=T_B$ and $\Delta E=0$ (monatomic: $E=\tfrac32PV$).
+> - **Path 1** (isochoric cool to 1 atm, then isobaric expansion): $W_{\rm by}=P_2\Delta V=1013$ J. **Path 2** (isobaric expansion at 2 atm, then isochoric cool): $W_{\rm by}=P_1\Delta V=2026$ J. A straight line gives $1520$ J. In each case $Q=W_{\rm by}$ since $\Delta E=0$: **heat is not a state function either**.
 
 > [!pitfall] Closed cycles do net work
 > Around a closed loop $\Delta E=0$ exactly, but $W$ and $Q$ do not vanish: a clockwise loop in the $PV$ plane converts heat into work (the heat engine of [[TH04 The Second Law Carnot Engines and Entropy]]). A rectangular loop between 1 and 2 atm and 10 to 20 L does net work $(P_1-P_2)(V_2-V_1)=1013$ J per cycle.
@@ -175,7 +185,8 @@ For the **isothermal** case $\Delta E=0$ (ideal gas), so $Q=W_{\rm by}$; for the
 
 For one mole of ideal gas, $\bar\mathrm dQ=C_V\mathrm dT+P\,\mathrm dV=C_V\mathrm dT+\dfrac{RT}V\mathrm dV$. Test exactness with $M=C_V$, $N=RT/V$: $\partial_VM=0$ but $\partial_TN=R/V\ne0$: **inexact**. Multiply by $1/T$:
 $$\frac{\bar\mathrm dQ_{\rm rev}}T=C_V\frac{\mathrm dT}T+R\frac{\mathrm dV}V,$$
-whose cross derivatives are both zero: **exact**. So $1/T$ is an **integrating factor** and $\mathrm dS=\bar\mathrm dQ_{\rm rev}/T$ defines a state function. This is the content of the second law, [[TH04 The Second Law Carnot Engines and Entropy]]; see also the entropy of the ideal gas, $S=C_V\ln T+R\ln V+S_0$, which is path-independent (checked: $\Delta S=14.19$ J K$^{-1}$ for $300\to450$ K and $V\to3V$ in either order).
+- whose cross derivatives are both zero: **exact**. So $1/T$ is an **integrating factor** and $\mathrm dS=\bar\mathrm dQ_{\rm rev}/T$ defines a state function.
+- This is the content of the second law, [[TH04 The Second Law Carnot Engines and Entropy]]; see also the entropy of the ideal gas, $S=C_V\ln T+R\ln V+S_0$, which is path-independent (checked: $\Delta S=14.19$ J K$^{-1}$ for $300\to450$ K and $V\to3V$ in either order).
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: First law on a P–V diagram: work, heat and internal energy for four processes

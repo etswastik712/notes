@@ -29,7 +29,14 @@ For $n=0,\dots,4$ at $p=0.4,1.3$ the ratio $\tilde\psi_n/\psi_n$ equals $1,-i,-1
 
 ## Meaning
 The Fourier transform $\mathcal F$ commutes with $\hat H$; $\mathcal F^2=$ parity, $\mathcal F^4=\hat1$. Time evolution for a quarter period is $e^{-i\hat H T/4\hbar}$ with eigenvalue $e^{-i\pi/4}(-i)^n$: **a quarter period of oscillator time is a Fourier transform** (up to a global phase), the rotation of phase space by $90^\circ$ ($x\to p$) ([[Phase Space Picture of the Oscillator]], [[Time Evolution Operator]]).
-Consequences: $\langle p^2\rangle_n=m\hbar\omega\langle\xi^2\rangle_n=(n+\tfrac12)m\hbar\omega$.
+Consequences:
+
+$$
+\begin{aligned}
+\langle p^2\rangle_n&=m\hbar\omega\langle\xi^2\rangle_n\\
+&=(n+\tfrac12)m\hbar\omega
+\end{aligned}.
+$$
 
 > [!pitfall] Phases depend on the transform convention
 > With $e^{+ipx/\hbar}$ in the transform the eigenvalues become $i^n$; the physics (same shape) does not change.

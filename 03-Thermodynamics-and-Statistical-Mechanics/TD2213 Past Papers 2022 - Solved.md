@@ -23,7 +23,12 @@ tags: [subject/thermo, type/practice, taught, extra/beyond, src/exam-paper, stat
 
 > [!solution]- Worked solution · Q1 (5) · 4N coin flips: $p(N)/p(2N)$ shrinks as N grows ([[SM01 Probability Large Numbers and Information]], [[TH09 Microstates Macrostates and Multiplicity]])
 > The ratio is
-> $$\frac{p(N)}{p(2N)}=\frac{\binom{4N}{N}}{\binom{4N}{2N}}=\frac{[(2N)!]^2}{N!\,(3N)!}.$$
+> $$
+> \begin{aligned}
+> \frac{p(N)}{p(2N)}&=\frac{\binom{4N}{N}}{\binom{4N}{2N}}\\
+> &=\frac{[(2N)!]^2}{N!\,(3N)!}.
+> \end{aligned}
+> $$
 > Apply Stirling's approximation, $\ln n!\approx n\ln n-n$:
 > $$\ln\frac{p(N)}{p(2N)}\approx4N\ln2N-N\ln N-3N\ln3N=N\ln\frac{16}{27}.$$
 > So the ratio is $\approx(16/27)^N$, which falls **exponentially** with N.
@@ -31,15 +36,37 @@ tags: [subject/thermo, type/practice, taught, extra/beyond, src/exam-paper, stat
 > Exact values: 0.667 at N = 1, 0.084 at N = 5, 3.3 × 10⁻⁵ at N = 20. The Stirling form gives 0.59, 0.073 and 2.9 × 10⁻⁵, the right trend with an O(√N) prefactor missing.
 
 > [!solution]- Worked solution · Q2 (5) · Birthday problem, 25 students
-> $$P=1-\prod_{k=0}^{24}\frac{365-k}{365}=\mathbf{0.569}.$$
+> $$
+> \begin{aligned}
+> P&=1-\prod_{k=0}^{24}\frac{365-k}{365}\\
+> &=\mathbf{0.569}.
+> \end{aligned}
+> $$
 
 > [!solution]- Worked solution · Q3 (5) · Show $\kappa_S=\dfrac{C_V}{C_P}\kappa_T$ with Jacobians ([[TH05 Potentials Maxwell Relations Stability and the Third Law]])
-> $$\frac{\kappa_S}{\kappa_T}=\frac{(\partial V/\partial P)_S}{(\partial V/\partial P)_T}=\frac{\partial(V,S)/\partial(P,S)}{\partial(V,T)/\partial(P,T)}.$$
+> $$
+> \begin{aligned}
+> \frac{\kappa_S}{\kappa_T}&=\frac{(\partial V/\partial P)_S}{(\partial V/\partial P)_T}\\
+> &=\frac{\partial(V,S)/\partial(P,S)}{\partial(V,T)/\partial(P,T)}.
+> \end{aligned}
+> $$
 > Swap the denominators:
-> $$\frac{\kappa_S}{\kappa_T}=\frac{\partial(V,S)}{\partial(V,T)}\cdot\frac{\partial(P,T)}{\partial(P,S)}=\Big(\frac{\partial S}{\partial T}\Big)_V\Big(\frac{\partial T}{\partial S}\Big)_P=\frac{C_V/T}{C_P/T}=\frac{C_V}{C_P}.$$
+> $$
+> \begin{aligned}
+> \frac{\kappa_S}{\kappa_T}&=\frac{\partial(V,S)}{\partial(V,T)}\cdot\frac{\partial(P,T)}{\partial(P,S)}\\
+> &=\Big(\frac{\partial S}{\partial T}\Big)_V\Big(\frac{\partial T}{\partial S}\Big)_P\\
+> &=\frac{C_V/T}{C_P/T}\\
+> &=\frac{C_V}{C_P}.
+> \end{aligned}
+> $$
 
 > [!solution]- Worked solution · Q4 (3) · Entropy against volume at constant P, sign set by α
-> $$\Big(\frac{\partial S}{\partial V}\Big)_P=\Big(\frac{\partial S}{\partial T}\Big)_P\Big(\frac{\partial T}{\partial V}\Big)_P=\frac{C_P}{T}\cdot\frac1{V\alpha}.$$
+> $$
+> \begin{aligned}
+> \Big(\frac{\partial S}{\partial V}\Big)_P&=\Big(\frac{\partial S}{\partial T}\Big)_P\Big(\frac{\partial T}{\partial V}\Big)_P\\
+> &=\frac{C_P}{T}\cdot\frac1{V\alpha}.
+> \end{aligned}
+> $$
 > Since $C_P>0$, S **increases** with V when α > 0 and **decreases** when α < 0 (e.g. water between 0 and 4 °C).
 
 > [!solution]- Worked solution · Q5 (4) · A body ($C_P$, $T_i$) reaches equilibrium with a reservoir at $T_f>T_i$ ([[TH04 The Second Law Carnot Engines and Entropy]])
@@ -70,10 +97,17 @@ tags: [subject/thermo, type/practice, taught, extra/beyond, src/exam-paper, stat
 > - At +10 °C: +0.91 J/K, **spontaneous**.
 
 > [!solution]- Worked solution · Q10 (2) · van der Waals gas: U depends on V ([[TH05 Potentials Maxwell Relations Stability and the Third Law]])
-> $$\Big(\frac{\partial U}{\partial V}\Big)_T=T\Big(\frac{\partial P}{\partial T}\Big)_V-P=\frac{RT}{V-b}-P=\frac a{V^2}>0.$$
+> $$
+> \begin{aligned}
+> \Big(\frac{\partial U}{\partial V}\Big)_T&=T\Big(\frac{\partial P}{\partial T}\Big)_V-P\\
+> &=\frac{RT}{V-b}-P\\
+> &=\frac a{V^2}>0.
+> \end{aligned}
+> $$
 
 > [!solution]- Worked solution · Q11 (2) · Adiabatic expansion into vacuum, V → 2V
-> T is constant. Compute ΔS along a reversible isotherm: **ΔS = nR ln 2** (5.76 J/K per mol), with $\Delta S_{surr}=0$. So $\Delta S_{univ}>0$: **spontaneous** and irreversible. See also [[TD2213 End-Semester 2021 - Solved|2021]] §3 Q3.
+> - T is constant. Compute ΔS along a reversible isotherm: **ΔS = nR ln 2** (5.76 J/K per mol), with $\Delta S_{surr}=0$.
+> - So $\Delta S_{univ}>0$: **spontaneous** and irreversible. See also [[TD2213 End-Semester 2021 - Solved|2021]] §3 Q3.
 
 > [!solution]- Worked solution · Q12 (2) · Isothermal work exceeds adiabatic work for the same start ([[TH03 The Ideal Gas and Adiabatic Processes]])
 > On a P–V diagram the adiabat through the starting point is steeper ($PV^\gamma$ = const), so it lies **below** the isotherm.

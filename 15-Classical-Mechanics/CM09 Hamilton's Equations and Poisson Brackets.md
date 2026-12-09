@@ -20,7 +20,12 @@ tags: [subject/classical-mechanics, type/chapter, taught, extra/book, extra/beyo
 > [!warning] Source status (every citation below was read in this session)
 > Overview block 4: "we will look at the problems from the standpoint of Hamilton's equations, Liouville's theorem, canonical transformation, Hamilton-Jacobi equation ... action-angle variables". No IISERP lecture notes exist in the folder.
 >
-> **Read directly:** Landau-Lifshitz Vol. 1, Chapter VII: §40 (Hamilton's equations, printed pp. 131-133, with Problems 1-3), §41 (the Routhian, pp. 133-135, with its Problem), §42 (Poisson brackets, pp. 135-138, with Problems 1-4). On these pages the running headers give pdf = printed + 29. **Not cited because not read:** §43 onward (action as a function of the coordinates, Maupertuis, canonical transformations, Liouville's theorem, Hamilton-Jacobi), which belong to CM10-CM11. **Convention warning:** LL define the bracket $[f,g]=\sum_k\left(\frac{\partial f}{\partial p_k}\frac{\partial g}{\partial q_k}-\frac{\partial f}{\partial q_k}\frac{\partial g}{\partial p_k}\right)$ (42.5), which has the **opposite sign** of the bracket $\{f,g\}=\sum_k\left(\frac{\partial f}{\partial q_k}\frac{\partial g}{\partial p_k}-\frac{\partial f}{\partial p_k}\frac{\partial g}{\partial q_k}\right)$ used in most other books (so LL's $[M_x,M_y]=-M_z$ is $\{M_x,M_y\}=+M_z$ elsewhere). This chapter uses LL's convention throughout and says so where it matters. Where the scan garbles a printed formula (the cylindrical and spherical Hamiltonians of Problem 1) the standard result is re-derived and checked symbolically.
+> - **Read directly:** Landau-Lifshitz Vol. 1, Chapter VII: §40 (Hamilton's equations, printed pp. 131-133, with Problems 1-3), §41 (the Routhian, pp. 133-135, with its Problem), §42 (Poisson brackets, pp. 135-138, with Problems 1-4).
+> - On these pages the running headers give pdf = printed + 29.
+> - **Not cited because not read:** §43 onward (action as a function of the coordinates, Maupertuis, canonical transformations, Liouville's theorem, Hamilton-Jacobi), which belong to CM10-CM11.
+> - **Convention warning:** LL define the bracket $[f,g]=\sum_k\left(\frac{\partial f}{\partial p_k}\frac{\partial g}{\partial q_k}-\frac{\partial f}{\partial q_k}\frac{\partial g}{\partial p_k}\right)$ (42.5), which has the **opposite sign** of the bracket $\{f,g\}=\sum_k\left(\frac{\partial f}{\partial q_k}\frac{\partial g}{\partial p_k}-\frac{\partial f}{\partial p_k}\frac{\partial g}{\partial q_k}\right)$ used in most other books (so LL's $[M_x,M_y]=-M_z$ is $\{M_x,M_y\}=+M_z$ elsewhere).
+> - This chapter uses LL's convention throughout and says so where it matters.
+> - Where the scan garbles a printed formula (the cylindrical and spherical Hamiltonians of Problem 1) the standard result is re-derived and checked symbolically.
 
 > [!syllabus] Syllabus map
 > 🟢 **In course overview** (block 4): §1 Hamilton's equations, §3 Poisson brackets and integrals of motion.
@@ -53,7 +58,9 @@ flowchart LR
 ## 1. Hamilton's equations (LL §40)
 <span class="scope-taught">taught</span>
 
-The Lagrangian description fixes the state by generalised coordinates and **velocities**. A description in coordinates and **momenta** is better for many general questions, and the change of independent variables is a **Legendre transformation** (LL). The total differential of $L(q,\dot q,t)$ is, since $\partial L/\partial\dot q_i=p_i$ by definition and $\partial L/\partial q_i=\dot p_i$ by Lagrange's equations (40.1),
+- The Lagrangian description fixes the state by generalised coordinates and **velocities**.
+- A description in coordinates and **momenta** is better for many general questions, and the change of independent variables is a **Legendre transformation** (LL).
+- The total differential of $L(q,\dot q,t)$ is, since $\partial L/\partial\dot q_i=p_i$ by definition and $\partial L/\partial q_i=\dot p_i$ by Lagrange's equations (40.1),
 
 $$dL=\sum_i\dot p_i\,dq_i+\sum_ip_i\,d\dot q_i.$$
 
@@ -84,7 +91,16 @@ They are $2s$ first-order equations replacing $s$ second-order ones, and are cal
 > Check with the numbers of [[CM08 Non-Inertial Frames]] (free particle, $m=1.3$, $\boldsymbol\Omega=(0,0,0.7)$, evaluated at $t=2$ with $\mathbf p=m\mathbf v_0$ expressed in the rotating components): $H=-0.314600$, the value of $E=E_0-\mathbf M\cdot\boldsymbol\Omega$ found there (`cm09_numbers.py` §4). The term $-\boldsymbol\Omega\cdot\mathbf M$ is the "rotation of the frame" in the Hamiltonian.
 
 > [!example] Worked example 3: phase portraits (🔵)
-> $H=p^2/2m+m\omega^2q^2/2$: the level curves are ellipses and the area enclosed by $H=E$ is $2\pi E/\omega$, so the period is $T=dA/dE=2\pi/\omega$. For the pendulum, $H=p^2/2-\cos q$ (units $ml^2=1$, $g/l=1$): the level curve $H=1$ is the **separatrix** through the unstable equilibria $q=\pm\pi$; inside it the motion librates, outside it rotates (Fig. CM9.1 A). A libration with amplitude $\theta_0=90^\circ$ has period $4K(\sin45^\circ)=7.4163$ in units of $\sqrt{l/g}$, i.e. $1.1803$ times the small-amplitude value $2\pi$.
+> - $H=p^2/2m+m\omega^2q^2/2$: the level curves are ellipses and the area enclosed by $H=E$ is $2\pi E/\omega$, so the period is
+>
+>   $$
+>   \begin{aligned}
+>   T&=dA/dE\\
+>   &=2\pi/\omega
+>   \end{aligned}.
+>   $$
+> - For the pendulum, $H=p^2/2-\cos q$ (units $ml^2=1$, $g/l=1$): the level curve $H=1$ is the **separatrix** through the unstable equilibria $q=\pm\pi$; inside it the motion librates, outside it rotates (Fig. CM9.1 A).
+> - A libration with amplitude $\theta_0=90^\circ$ has period $4K(\sin45^\circ)=7.4163$ in units of $\sqrt{l/g}$, i.e. $1.1803$ times the small-amplitude value $2\pi$.
 
 > [!example] Worked example 4: the heavy top in canonical variables (🔵 check of CM07)
 > Take the symmetric-top Lagrangian of [[CM07 Rigid Bodies]] §5.2, $L=\tfrac12I'_1(\dot\theta^2+\dot\phi^2\sin^2\theta)+\tfrac12I_3(\dot\psi+\dot\phi\cos\theta)^2-\mu gl\cos\theta$. The momenta are $p_\theta=I'_1\dot\theta$, $p_\psi=I_3(\dot\psi+\dot\phi\cos\theta)$, $p_\phi=(I'_1\sin^2\theta+I_3\cos^2\theta)\dot\phi+I_3\dot\psi\cos\theta$, and the Legendre transform is
@@ -105,22 +121,33 @@ They are $2s$ first-order equations replacing $s$ second-order ones, and are cal
 ## 2. The Routhian (LL §41)
 <span class="scope-extra-book">extra · book</span>
 
-Sometimes only **some** of the velocities should be traded for momenta. Take two coordinates $q$ and $\xi$ (the generalisation to several is evident) and replace $\dot q$ by $p=\partial L/\partial\dot q$ but keep $\dot\xi$. From $d(L-p\dot q)=\dot p\,dq-\dot q\,dp+\dots$ the **Routhian** is defined by (41.1)
+- Sometimes only **some** of the velocities should be traded for momenta.
+- Take two coordinates $q$ and $\xi$ (the generalisation to several is evident) and replace $\dot q$ by $p=\partial L/\partial\dot q$ but keep $\dot\xi$.
+- From $d(L-p\dot q)=\dot p\,dq-\dot q\,dp+\dots$ the **Routhian** is defined by (41.1)
 
 $$R(q,p,\xi,\dot\xi,t)=p\dot q-L,$$
 
-with $\dot q$ eliminated by $p=\partial L/\partial\dot q$. Its differential gives (41.3)-(41.4) $\dot q=\partial R/\partial p$, $\dot p=-\partial R/\partial q$, $\partial L/\partial\xi=-\partial R/\partial\xi$, $\partial L/\partial\dot\xi=-\partial R/\partial\dot\xi$, and the equation for $\xi$ becomes (41.5) $\dfrac d{dt}\dfrac{\partial R}{\partial\dot\xi}=\dfrac{\partial R}{\partial\xi}$. **The Routhian is a Hamiltonian with respect to $q$ and a Lagrangian with respect to $\xi$**; the energy is $E=R-\dot\xi\,\partial R/\partial\dot\xi$ (41.6).
+- with $\dot q$ eliminated by $p=\partial L/\partial\dot q$.
+- Its differential gives (41.3)-(41.4) $\dot q=\partial R/\partial p$, $\dot p=-\partial R/\partial q$, $\partial L/\partial\xi=-\partial R/\partial\xi$, $\partial L/\partial\dot\xi=-\partial R/\partial\dot\xi$, and the equation for $\xi$ becomes (41.5) $\dfrac d{dt}\dfrac{\partial R}{\partial\dot\xi}=\dfrac{\partial R}{\partial\xi}$.
+- **The Routhian is a Hamiltonian with respect to $q$ and a Lagrangian with respect to $\xi$**; the energy is $E=R-\dot\xi\,\partial R/\partial\dot\xi$ (41.6).
 
 **Use.** If $q$ is cyclic, $R$ does not depend on it, so $p$ is a constant and $\dot p=-\partial R/\partial q$ says nothing new. Replacing $p$ by its constant value in (41.5) gives equations for $\xi$ alone: **the cyclic coordinates are eliminated.** After solving for $\xi(t)$, $q(t)$ follows by direct integration of $\dot q=\partial R(p,\xi,\dot\xi)/\partial p$.
 
 **The symmetric top (LL's problem).** For $L=\tfrac12I'_1(\dot\theta^2+\dot\phi^2\sin^2\theta)+\tfrac12I_3(\dot\psi+\dot\phi\cos\theta)^2-U(\phi,\theta)$ eliminate the cyclic $\psi$ with $p_\psi=I_3(\dot\psi+\dot\phi\cos\theta)$, i.e. $\dot\psi=p_\psi/I_3-\dot\phi\cos\theta$:
 
-$$R=p_\psi\dot\psi-L=\frac{p_\psi^2}{2I_3}-p_\psi\dot\phi\cos\theta-\tfrac12I'_1(\dot\theta^2+\dot\phi^2\sin^2\theta)+U(\phi,\theta).$$
+$$
+\begin{aligned}
+R&=p_\psi\dot\psi-L\\
+&=\frac{p_\psi^2}{2I_3}-p_\psi\dot\phi\cos\theta-\tfrac12I'_1(\dot\theta^2+\dot\phi^2\sin^2\theta)+U(\phi,\theta).
+\end{aligned}
+$$
 
 The first term is constant and may be dropped (LL's remark). With $\phi$ cyclic too, eliminating it as well gives $R=\tfrac12I'_1\dot\theta^2-U_{\rm eff}(\theta)$ (up to the sign convention of $R$): exactly the reduction of CM07.
 
 > [!example] Worked example 5: the Routhian of a central-force problem (🔵)
-> $L=\tfrac12m(\dot r^2+r^2\dot\varphi^2)-U(r)$ with $\varphi$ cyclic and $p_\varphi=mr^2\dot\varphi$. Then $R=p_\varphi\dot\varphi-L=\dfrac{p_\varphi^2}{2mr^2}-\tfrac12m\dot r^2+U(r)=-\left[\tfrac12m\dot r^2-U_{\rm eff}(r)\right]$ with $U_{\rm eff}=U+p_\varphi^2/2mr^2$: the effective one-dimensional potential of [[CM04 Central Forces and Effective One-Dimensional Motion]], obtained mechanically. For the Kepler potential $U=-1/r$ with $m=1$ and $p_\varphi=1.2$ the minimum of $U_{\rm eff}$ is at $r=1.4403$ (analytically $p_\varphi^2/m=1.44$) with value $-0.3472=-m/2p_\varphi^2$ (`cm09_numbers.py` §5).
+> - $L=\tfrac12m(\dot r^2+r^2\dot\varphi^2)-U(r)$ with $\varphi$ cyclic and $p_\varphi=mr^2\dot\varphi$.
+> - Then $R=p_\varphi\dot\varphi-L=\dfrac{p_\varphi^2}{2mr^2}-\tfrac12m\dot r^2+U(r)=-\left[\tfrac12m\dot r^2-U_{\rm eff}(r)\right]$ with $U_{\rm eff}=U+p_\varphi^2/2mr^2$: the effective one-dimensional potential of [[CM04 Central Forces and Effective One-Dimensional Motion]], obtained mechanically.
+> - For the Kepler potential $U=-1/r$ with $m=1$ and $p_\varphi=1.2$ the minimum of $U_{\rm eff}$ is at $r=1.4403$ (analytically $p_\varphi^2/m=1.44$) with value $-0.3472=-m/2p_\varphi^2$ (`cm09_numbers.py` §5).
 
 ## 3. Poisson brackets (LL §42)
 <span class="scope-taught">taught</span>
@@ -138,18 +165,27 @@ The first term is constant and may be dropped (LL's remark). With $\phi$ cyclic 
 >
 > **4.** **Jacobi's identity** (42.14): $[f,[g,h]]+[g,[h,f]]+[h,[f,g]]=0$. LL's proof: the left side is a linear homogeneous function of the second derivatives of $f,g,h$; collecting those of $f$, the first bracket has none, and the other two give $D_1D_2-D_2D_1$ with $D_1=[g,\cdot]$ and $D_2=[h,\cdot]$, a first-order differential operator with no second derivatives, so they cancel; the same holds for $g$ and $h$.
 >
-> **5.** **Poisson's theorem** (42.15): *if $f$ and $g$ are integrals of the motion, so is $[f,g]$.* For $f,g$ without explicit time dependence, put $h=H$ in Jacobi: $[H,[f,g]]=-[f,[g,H]]-[g,[H,f]]=0$ if $[H,f]=[H,g]=0$. The time-dependent case works the same way through (42.16). LL cautions that the theorem does not always give a new integral: there are only $2s-1$ independent ones, and the bracket may be a constant or a function of $f$ and $g$.
+> **5.** **Poisson's theorem** (42.15): *if $f$ and $g$ are integrals of the motion, so is $[f,g]$.* For $f,g$ without explicit time dependence, put $h=H$ in Jacobi: $[H,[f,g]]=-[f,[g,H]]-[g,[H,f]]=0$ if $[H,f]=[H,g]=0$.
+>
+> - The time-dependent case works the same way through (42.16).
+> - LL cautions that the theorem does not always give a new integral: there are only $2s-1$ independent ones, and the bracket may be a constant or a function of $f$ and $g$.
 >
 > **6.** **Problems (LL §42).** Define $\mathbf M=\mathbf r\times\mathbf p$. (1) $[M_x,p_y]=-\partial M_x/\partial y=-p_z$, $[M_x,p_x]=0$, $[M_x,p_z]=p_y$, and cyclic permutations. (2) $[M_x,M_y]=-M_z$, $[M_y,M_z]=-M_x$, $[M_z,M_x]=-M_y$ (valid for the total angular momentum of any system). (3) For any function $\phi$ spherically symmetric about the origin (depending only on $r^2$, $p^2$, $\mathbf r\cdot\mathbf p$), $[\phi,M_z]=0$. (4) For a vector function $\mathbf f(\mathbf r,\mathbf p)$, $[\mathbf f,M_z]=\mathbf f\times\mathbf n$ with $\mathbf n$ the unit vector along $z$.
 
 > [!example] Worked example 6: the bracket algebra checked symbolically (🔵)
-> All of these are verified with computer algebra (`cm09_numbers.py` §1). The fundamental brackets give $[x,p_x]=-1$ and $[p_x,x]=+1$ (42.13); $[M_x,p_y]=-p_z$, $[M_x,p_z]=p_y$, $[M_x,p_x]=0$ (Problem 1); $[M_x,M_y]+M_z=0$, $[M_y,M_z]+M_x=0$, $[M_z,M_x]+M_y=0$ (Problem 2); $[\phi(r^2,p^2,\mathbf r\cdot\mathbf p),M_z]=0$ (Problem 3); $[\mathbf r,M_z]=(y,-x,0)=\mathbf r\times\mathbf n$ (Problem 4); Jacobi's identity vanishes identically for three arbitrary test functions. For a central force, $[H,M_z]=0$ with $H=p^2/2m+U(r)$ ($M_z$ conserved), and Poisson's theorem applied to the integrals $M_x,M_y$ returns $[M_x,M_y]=-M_z$, an integral we already knew (LL's "trivial" case).
+> - All of these are verified with computer algebra (`cm09_numbers.py` §1).
+> - The fundamental brackets give $[x,p_x]=-1$ and $[p_x,x]=+1$ (42.13); $[M_x,p_y]=-p_z$, $[M_x,p_z]=p_y$, $[M_x,p_x]=0$ (Problem 1); $[M_x,M_y]+M_z=0$, $[M_y,M_z]+M_x=0$, $[M_z,M_x]+M_y=0$ (Problem 2); $[\phi(r^2,p^2,\mathbf r\cdot\mathbf p),M_z]=0$ (Problem 3); $[\mathbf r,M_z]=(y,-x,0)=\mathbf r\times\mathbf n$ (Problem 4); Jacobi's identity vanishes identically for three arbitrary test functions.
+> - For a central force, $[H,M_z]=0$ with $H=p^2/2m+U(r)$ ($M_z$ conserved), and Poisson's theorem applied to the integrals $M_x,M_y$ returns $[M_x,M_y]=-M_z$, an integral we already knew (LL's "trivial" case).
 
 > [!example] Worked example 7: Poisson's theorem generates the Runge-Lenz components (🔵)
 > For the Kepler problem ($m=k=1$, $H=p^2/2-1/r$) the vector $\mathbf A=\mathbf p\times\mathbf M-\hat{\mathbf r}$ is an integral (CM04). Taking the integrals $M_z$ and $A_x$ and forming their bracket in LL's convention, symbolic algebra gives $[M_z,A_x]=-A_y$ exactly (`cm09_numbers.py` §6): Poisson's theorem produces the **next component** of the Runge-Lenz vector from the first, the mechanism by which the hidden symmetry of the Kepler problem closes the algebra of angular momentum and $\mathbf A$.
 
 ### 3.1 Numerical consequences: why the structure matters (🔵)
-Hamilton's equations generate a map of phase space with **unit Jacobian**: $\partial\dot q/\partial q+\partial\dot p/\partial p=\partial^2H/\partial q\partial p-\partial^2H/\partial p\partial q=0$, so areas are preserved (Liouville's theorem, CM10). A numerical integrator that shares this property is called **symplectic**. For $H=\tfrac12(p^2+q^2)$ with step $h=0.1$ the one-step Jacobian determinant is $1.0100$ for explicit Euler (exactly $1+h^2$), $0.99999999$ for RK4 and $1.00000000$ for the leapfrog (velocity Verlet) map. The consequence for the energy (Fig. CM9.1 B): after $10^5$ periods RK4 has lost $8.3\,\%$ of $H$ ($H=0.4583$ for $H_0=0.5$), explicit Euler has exploded, whereas leapfrog's energy error stays within $1.25\times10^{-3}$ forever, because it conserves a nearby Hamiltonian exactly. Fig. CM9.1 C shows the blob of initial conditions: after 45 steps of $h=0.3$ its area has become $18.6$ with explicit Euler ($0.385\to18.597$) while RK4 and leapfrog keep $0.385$.
+- Hamilton's equations generate a map of phase space with **unit Jacobian**: $\partial\dot q/\partial q+\partial\dot p/\partial p=\partial^2H/\partial q\partial p-\partial^2H/\partial p\partial q=0$, so areas are preserved (Liouville's theorem, CM10).
+- A numerical integrator that shares this property is called **symplectic**.
+- For $H=\tfrac12(p^2+q^2)$ with step $h=0.1$ the one-step Jacobian determinant is $1.0100$ for explicit Euler (exactly $1+h^2$), $0.99999999$ for RK4 and $1.00000000$ for the leapfrog (velocity Verlet) map.
+- The consequence for the energy (Fig. CM9.1 B): after $10^5$ periods RK4 has lost $8.3\,\%$ of $H$ ($H=0.4583$ for $H_0=0.5$), explicit Euler has exploded, whereas leapfrog's energy error stays within $1.25\times10^{-3}$ forever, because it conserves a nearby Hamiltonian exactly.
+- Fig. CM9.1 C shows the blob of initial conditions: after 45 steps of $h=0.3$ its area has become $18.6$ with explicit Euler ($0.385\to18.597$) while RK4 and leapfrog keep $0.385$.
 
 ![[fig_cm09_hamilton.png|940]]
 *Figure CM9.1. A: phase portrait of the pendulum, $H=p^2/2-\cos q$; the red level curve $H=1$ is the separatrix through the saddles at $q=\pm\pi$. B: relative energy error of three integrators for the oscillator ($h=0.1$) against the number of periods. C: a blob of initial conditions after 45 steps with $h=0.3$: explicit Euler inflates it, RK4 and leapfrog keep its area.*
@@ -271,7 +307,8 @@ flowchart TD
 > [!question]- P13. Jacobi by example
 > Verify Jacobi's identity for $f=q$, $g=p$, $h=q^2$.
 >
-> **Solution.** $[g,h]=[p,q^2]=\partial_pp\,\partial_qq^2=2q$; $[f,[g,h]]=[q,2q]=0$. $[h,f]=[q^2,q]=0$ so $[g,[h,f]]=0$. $[f,g]=[q,p]=-1$; $[h,[f,g]]=[q^2,-1]=0$ (42.7). The sum is $0$ ✓.
+> - **Solution.** $[g,h]=[p,q^2]=\partial_pp\,\partial_qq^2=2q$; $[f,[g,h]]=[q,2q]=0$. $[h,f]=[q^2,q]=0$ so $[g,[h,f]]=0$.
+> - $[f,g]=[q,p]=-1$; $[h,[f,g]]=[q^2,-1]=0$ (42.7). The sum is $0$ ✓.
 
 > [!question]- P14. Rotating-frame Hamiltonian at rest
 > A particle at rest in the rotating frame at distance $\rho$ from the axis: find $H$.

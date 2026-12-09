@@ -18,7 +18,11 @@ tags: [subject/probability, type/chapter, taught, extra/beyond, src/lecture-note
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!warning] Scope of this chapter
-> **Added 2026-11-07.** The instructor posted **Homework 5** ([[hw5.pdf#page=1|the sheet]], two handwritten pages, three problems) and, separately, a handwritten **solution of Problem 1** ([[HW-5, Q.1.jpg|the instructor's Q1 solution]]). No chapter covered **order statistics** (the joint law of the sorted sample) or the **multinomial distribution as a random vector**; so this is a **new chapter**, not extra Practice items (new-material rule: compare first, add a chapter only for uncovered topics). The sheet is the only taught source: it announces "lecture notes on the weekend" which are **not in the folder**; Problem 2(a) and 2(e) are marked "done in class". Everything beyond the three problems (the general-$n$ formulas, the Rényi gaps, Poissonisation) is **mine** (extra · beyond), verified by simulation and exact enumeration in `scripts/pr08_numbers.py`; no book was consulted for this chapter. Overlap with earlier chapters is deliberate and small: the memoryless property and $\min\sim\mathrm{Expo}(2\lambda)$ ([[PR05 Continuous Random Variables]], HW2), indicators and covariance ([[PR04 Joint Distributions Expectation and Variance]]), covariance matrices ([[PR07 Sums of Independent Variables Covariance and Correlation]] §5).
+> - **Added 2026-11-07.** The instructor posted **Homework 5** ([[hw5.pdf#page=1|the sheet]], two handwritten pages, three problems) and, separately, a handwritten **solution of Problem 1** ([[HW-5, Q.1.jpg|the instructor's Q1 solution]]).
+> - No chapter covered **order statistics** (the joint law of the sorted sample) or the **multinomial distribution as a random vector**; so this is a **new chapter**, not extra Practice items (new-material rule: compare first, add a chapter only for uncovered topics).
+> - The sheet is the only taught source: it announces "lecture notes on the weekend" which are **not in the folder**; Problem 2(a) and 2(e) are marked "done in class".
+> - Everything beyond the three problems (the general-$n$ formulas, the Rényi gaps, Poissonisation) is **mine** (extra · beyond), verified by simulation and exact enumeration in `scripts/pr08_numbers.py`; no book was consulted for this chapter.
+> - Overlap with earlier chapters is deliberate and small: the memoryless property and $\min\sim\mathrm{Expo}(2\lambda)$ ([[PR05 Continuous Random Variables]], HW2), indicators and covariance ([[PR04 Joint Distributions Expectation and Variance]]), covariance matrices ([[PR07 Sums of Independent Variables Covariance and Correlation]] §5).
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
 > 🟢 **In syllabus (taught: Homework 5)**
@@ -36,7 +40,9 @@ tags: [subject/probability, type/chapter, taught, extra/beyond, src/lecture-note
 > - derive the multinomial means, variances, covariances and covariance matrix **from indicators**, and explain why the covariance is negative and the matrix singular.
 
 > [!intuition] The one-sentence story
-> Sorting a sample throws away *which* variable was which, and that costs exactly a factor $n!$ in the density: the sorted vector lives on the ordered region $y_1<\dots<y_n$, which has $1/n!$ of the volume of the cube, so the density there is $n!$ times the product. For exponentials sorting does something magical: waiting for the **first** of $n$ clocks, then (by the memoryless property) restarting the $n-1$ survivors, turns the order statistics into a **sum of independent exponentials**. The multinomial is the other face of "labelling": $k$ labels, $n$ independent trials, and the counts must **add up to $n$**, which is the whole reason their covariances are negative.
+> - Sorting a sample throws away *which* variable was which, and that costs exactly a factor $n!$ in the density: the sorted vector lives on the ordered region $y_1<\dots<y_n$, which has $1/n!$ of the volume of the cube, so the density there is $n!$ times the product.
+> - For exponentials sorting does something magical: waiting for the **first** of $n$ clocks, then (by the memoryless property) restarting the $n-1$ survivors, turns the order statistics into a **sum of independent exponentials**.
+> - The multinomial is the other face of "labelling": $k$ labels, $n$ independent trials, and the counts must **add up to $n$**, which is the whole reason their covariances are negative.
 
 ![[fig_pr08_order_multinomial.png]]
 *A: the two preimages $(y_1,y_2)$, $(y_2,y_1)$ of a point of the ordered region (§1). B: for exponentials the minimum and the gap are independent (§3; 2500 samples, contours of the product density). C: the joint pmf of two multinomial counts, $n=10$, $p=(0.2,0.3,0.5)$, with the $2\sigma$ ellipse of $n(\mathrm{diag}\,p-pp^{\mathsf T})$ (§4). Numbers: `scripts/pr08_numbers.py`; `scripts/fig_pr08.py`.*
@@ -53,7 +59,14 @@ Let $X_1,X_2$ be iid with pdf $f$ and cdf $F$, $Y_1=\min\{X_1,X_2\}$, $Y_2=\max\
 > For $y_1<y_2$: $\quad f_{Y_1,Y_2}(y_1,y_2)=2\,f(y_1)f(y_2)$, and $f_{Y_1,Y_2}=0$ for $y_1>y_2$.
 
 > [!proof] Proof
-> **1.** **Proof 1: two preimages (the sheet's schematic).** A small rectangle $[y_1,y_1+dy_1]\times[y_2,y_2+dy_2]$ with $y_1<y_2$ in the $(y_1,y_2)$-plane is the image of **two** small rectangles of the $(x_1,x_2)$-plane: $\{x_1\approx y_1,\,x_2\approx y_2\}$ (where $x_1$ is the min) and $\{x_1\approx y_2,\,x_2\approx y_1\}$ (where $x_1$ is the max). They are disjoint (since $y_1\ne y_2$) and each has probability $f(y_1)f(y_2)\,dy_1dy_2$ (independence). Adding, $P(Y_1\in dy_1,Y_2\in dy_2)=2f(y_1)f(y_2)\,dy_1dy_2$.
+> **1.** **Proof 1: two preimages (the sheet's schematic).** A small rectangle $[y_1,y_1+dy_1]\times[y_2,y_2+dy_2]$ with $y_1<y_2$ in the $(y_1,y_2)$-plane is the image of **two** small rectangles of the $(x_1,x_2)$-plane: $\{x_1\approx y_1,\,x_2\approx y_2\}$ (where $x_1$ is the min) and $\{x_1\approx y_2,\,x_2\approx y_1\}$ (where $x_1$ is the max).
+>
+> - They are disjoint (since $y_1\ne y_2$) and each has probability $f(y_1)f(y_2)\,dy_1dy_2$ (independence).
+> - Adding,
+>
+>   $$
+>   P(Y_1\in dy_1,Y_2\in dy_2)=2f(y_1)f(y_2)\,dy_1dy_2.
+>   $$
 >
 > **2.** The map $(x_1,x_2)\mapsto(\min,\max)$ is a reflection on each half-plane (Jacobian $\pm1$), which is why only the number of preimages matters. $\square$
 
@@ -68,7 +81,9 @@ Let $X_1,X_2$ be iid with pdf $f$ and cdf $F$, $Y_1=\min\{X_1,X_2\}$, $Y_2=\max\
 > [!key] The general statement (HW5, stated on the sheet)
 > If $X_1,\dots,X_n$ are iid with density $f$ and $Y_1<\dots<Y_n$ is the sorted sample, then
 > $$f_{Y_1,\dots,Y_n}(y_1,\dots,y_n)=n!\,f(y_1)\cdots f(y_n)\quad\text{for }y_1<y_2<\dots<y_n,$$
-> and $0$ elsewhere. *Why:* the $n!$ orderings of the $n$ labels each map the ordered region from a different region of $\mathbb R^n$ with the same density $\prod f$ (the same two-preimage count: $n!$ preimages). *Check:* the ordered region has volume $1/n!$ in $[0,1]^n$ so $n!\cdot\frac1{n!}=1$ (total mass $1$).
+> - and $0$ elsewhere.
+> - *Why:* the $n!$ orderings of the $n$ labels each map the ordered region from a different region of $\mathbb R^n$ with the same density $\prod f$ (the same two-preimage count: $n!$ preimages).
+> - *Check:* the ordered region has volume $1/n!$ in $[0,1]^n$ so $n!\cdot\frac1{n!}=1$ (total mass $1$).
 
 ## 2. The $k$-th order statistic 🔵 #quiz/pr-hw5
 <span class="scope-extra-beyond">extra · beyond</span> *my derivation, checked by simulation*
@@ -97,7 +112,13 @@ Let $X_1,X_2\sim\mathrm{Expo}(\lambda)$ be independent, $Y_1=\min$, $Y_2=\max$ (
 
 > [!example] (e) variance and correlation — done in class
 > $Y_2=Y_1+G$ with independent summands, so $\mathrm{Var}(Y_2)=\mathrm{Var}(Y_1)+\mathrm{Var}(G)=\dfrac1{4\lambda^2}+\dfrac1{\lambda^2}=\dfrac5{4\lambda^2}$; $\mathrm{Cov}(Y_1,Y_2)=\mathrm{Var}(Y_1)+\mathrm{Cov}(Y_1,G)=\dfrac1{4\lambda^2}$; hence
-> $$\mathrm{Corr}(Y_1,Y_2)=\frac{1/4\lambda^2}{\sqrt{1/4\lambda^2}\sqrt{5/4\lambda^2}}=\frac1{\sqrt5}=0.4472.$$
+> $$
+> \begin{aligned}
+> \mathrm{Corr}(Y_1,Y_2)&=\frac{1/4\lambda^2}{\sqrt{1/4\lambda^2}\sqrt{5/4\lambda^2}}\\
+> &=\frac1{\sqrt5}\\
+> &=0.4472.
+> \end{aligned}
+> $$
 > *Numbers ($\lambda=2$, $2\times10^6$ samples):* $\mathrm{Var}\,Y_1=0.06266$ ($0.0625$), $\mathrm{Var}\,Y_2=0.31257$ ($0.3125$), $\mathrm{Cov}=0.06256$, $\mathrm{Corr}=0.44703$.
 > > [!verify] A reading problem on the sheet
 > > The sheet reads "Show $\mathrm{Var}(Y_\cdot)=5/(4\lambda^2)$ and that $\mathrm{Corr}(Y_1,Y_2)=1/\sqrt5$". The value $\frac5{4\lambda^2}$ is $\mathrm{Var}(Y_2)$; with $Y_1\sim\mathrm{Expo}(2\lambda)$ one has $\mathrm{Var}(Y_1)=\frac1{4\lambda^2}$ (the OCR of the other tool wrote $Y_1$; the subscript in the handwriting is ambiguous). The correlation $1/\sqrt5$ is consistent only with $\mathrm{Var}(Y_2)=\frac5{4\lambda^2}$.
@@ -105,7 +126,11 @@ Let $X_1,X_2\sim\mathrm{Expo}(\lambda)$ be independent, $Y_1=\min$, $Y_2=\max$ (
 **Reliability reading** 🔵. Two components in parallel with independent lifetimes $\mathrm{Expo}(\lambda)$, $\lambda=0.1$ per hour: the first failure comes at mean $\frac1{2\lambda}=5$ h, the system fails at $E[Y_2]=\frac3{2\lambda}=15$ h, and $P(\text{second fails more than 10 h after the first})=e^{-\lambda\cdot10}=e^{-1}=0.3679$ **whatever the time of the first failure** (independence).
 
 > [!key] The Rényi gaps for $n$ exponentials 🔵
-> For $n$ iid $\mathrm{Expo}(\lambda)$ variables, the **spacings** $Y_{(1)},\ Y_{(2)}-Y_{(1)},\dots,Y_{(n)}-Y_{(n-1)}$ are **independent** and $Y_{(k)}-Y_{(k-1)}\sim\mathrm{Expo}\big((n-k+1)\lambda\big)$ ($Y_{(0)}=0$). *Argument (memorylessness, repeated):* $n$ clocks, the first rings at rate $n\lambda$; the $n-1$ survivors restart afresh, the next ring is at rate $(n-1)\lambda$, and so on. Hence $E[Y_{(k)}]=\frac1\lambda\sum_{j=1}^k\frac1{n-j+1}$ and $E[\max]=\frac{H_n}\lambda$, the harmonic number. *Numbers* ($n=5$, $\lambda=1$, $10^6$ samples): mean gaps $0.2001,0.2497,0.3331,0.5005,1.0000$ against $\frac15,\frac14,\frac13,\frac12,1$; $E[\max]=2.2835$ against $H_5=2.2833$; the largest sample correlation between distinct gaps is $0.0020$ (independence). The case $n=2$ is Problem 2.
+> - For $n$ iid $\mathrm{Expo}(\lambda)$ variables, the **spacings** $Y_{(1)},\ Y_{(2)}-Y_{(1)},\dots,Y_{(n)}-Y_{(n-1)}$ are **independent** and $Y_{(k)}-Y_{(k-1)}\sim\mathrm{Expo}\big((n-k+1)\lambda\big)$ ($Y_{(0)}=0$).
+> - *Argument (memorylessness, repeated):* $n$ clocks, the first rings at rate $n\lambda$; the $n-1$ survivors restart afresh, the next ring is at rate $(n-1)\lambda$, and so on.
+> - Hence $E[Y_{(k)}]=\frac1\lambda\sum_{j=1}^k\frac1{n-j+1}$ and $E[\max]=\frac{H_n}\lambda$, the harmonic number.
+> - *Numbers* ($n=5$, $\lambda=1$, $10^6$ samples): mean gaps $0.2001,0.2497,0.3331,0.5005,1.0000$ against $\frac15,\frac14,\frac13,\frac12,1$; $E[\max]=2.2835$ against $H_5=2.2833$; the largest sample correlation between distinct gaps is $0.0020$ (independence).
+> - The case $n=2$ is Problem 2.
 
 ## 4. Problem 3: the multinomial distribution through indicators #quiz/pr-hw5
 <span class="scope-taught">taught</span> *Source: HW5 Q3* · <span class="scope-extra-beyond">extra · beyond</span> *rank, conditionals, Poissonisation*
@@ -117,7 +142,16 @@ $$P(X_1=x_1,\dots,X_k=x_k)=\frac{n!}{x_1!\cdots x_k!}\,p_1^{x_1}\cdots p_k^{x_k}
 > [!example] (a) means and covariances of the indicators
 > $E(Y_{ij})=P(\text{trial }j\text{ gives outcome }i)=p_i$. Within **one trial** exactly one outcome occurs, so $Y_{ij}Y_{kj}=0$ for $i\ne k$ and
 > $$\mathrm{Cov}(Y_{ij},Y_{kj})=E[Y_{ij}Y_{kj}]-p_ip_k=0-p_ip_k=-p_ip_k\quad(i\ne k),$$
-> while for $i=k$, $Y_{ij}^2=Y_{ij}$ gives $\mathrm{Var}(Y_{ij})=p_i-p_i^2=p_i(1-p_i)$. Indicators from **different trials** are independent: $\mathrm{Cov}(Y_{ij},Y_{kj'})=0$ for $j\ne j'$.
+> while for $i=k$, $Y_{ij}^2=Y_{ij}$ gives
+>
+> $$
+> \begin{aligned}
+> \mathrm{Var}(Y_{ij})&=p_i-p_i^2\\
+> &=p_i(1-p_i)
+> \end{aligned}.
+> $$
+>
+> Indicators from **different trials** are independent: $\mathrm{Cov}(Y_{ij},Y_{kj'})=0$ for $j\ne j'$.
 
 > [!example] (b) the counts
 > $X_i=Y_{i1}+\dots+Y_{in}$ ($n$ trials). Linearity: $E(X_i)=np_i$. Bilinearity of covariance and the vanishing across trials give

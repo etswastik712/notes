@@ -18,11 +18,18 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/neen
 <span class="scope-taught">taught · in syllabus (2025 Neena L24)</span> <span class="scope-extra-book">extra · book (Joy optional reading)</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!warning] Where this chapter comes from (added 2026-11-07)
-> **Neena Lecture 24** (2025: water masses, deep-water formation, sea ice, the Southern Ocean, the thermohaline circulation and its role; 24 slides, text layer only) and the **optional** reading **Hartmann 2016 pp. 227–231** (this year's list; OCR; the Southern Ocean, the Southern-Ocean/North-Atlantic link and the ocean's energy transport). The lecture's figures (SST and salinity maps, the T–S diagram, the conveyor, the sea-ice stages, the ACC map) were **not seen**. The T–S diagram and the density values below use a **linearised teaching equation of state with assumed coefficients** and **illustrative** $(T,S)$ points of mine: the real equation of state is nonlinear (L24 p. 5) and the lecture gives no table. The glacial-cycle role of the deep ocean is only touched here; see [[CL17 Orbital Forcing and Glacial Cycles]].
+> - **Neena Lecture 24** (2025: water masses, deep-water formation, sea ice, the Southern Ocean, the thermohaline circulation and its role; 24 slides, text layer only) and the **optional** reading **Hartmann 2016 pp. 227–231** (this year's list; OCR; the Southern Ocean, the Southern-Ocean/North-Atlantic link and the ocean's energy transport).
+> - The lecture's figures (SST and salinity maps, the T–S diagram, the conveyor, the sea-ice stages, the ACC map) were **not seen**.
+> - The T–S diagram and the density values below use a **linearised teaching equation of state with assumed coefficients** and **illustrative** $(T,S)$ points of mine: the real equation of state is nonlinear (L24 p. 5) and the lecture gives no table.
+> - The glacial-cycle role of the deep ocean is only touched here; see [[CL17 Orbital Forcing and Glacial Cycles]].
 
 > [!note] Joy-primary update (2026-11-13), including a correction
 > For **Joy's part** the primary treatment is now **[[CL25 The Ocean's Ledger IV - Salt, Density and Water Masses]]** (E − P and the salt ledger, an actual equation of state, T–S fingerprints of NADW, AAIW, AABW, the Atlantic and Pacific sections) and **[[CL26 The Ocean's Ledger V - Mass, the Overturning and the Switch]]** (where water sinks, why not the North Pacific, the Southern Ocean return, the ≈ 1,000-year turnover, RAPID, the Stommel two-box switch and hysteresis, IPCC AR6).
-> **Correction to this chapter (my own illustrative numbers, kept below unchanged).** The T–S table in §2 and Practice 2 used a **linearised assumed** equation of state. With the UNESCO EOS-80 equation of state at surface pressure (validated in CL25) the same points give: tropical surface (27 °C, 35.5) **1023.10**, subtropical salty (25, 37.0) **1024.86**, subpolar (5, 33.5) **1026.49**, North Atlantic winter (2, 35.1) **1028.05**, Weddell shelf brine (−1.8, 34.8) **1028.02** kg m⁻³ (teaching values 1023.9, 1025.5, 1026.9, 1028.7, 1029.3). So the claim that the Weddell brine water is 0.55 kg m⁻³ denser than the North Atlantic winter water **does not hold**: at surface pressure the two are equal to 0.03 kg m⁻³ (the brine point is slightly *lighter*). The real reasons AABW lies under NADW are its lower temperature (compressibility and the curvature of the equation of state at depth) and the actual fingerprints (AABW 0.4 °C/34.67, σ 27.82; NADW 4 °C/35.0, σ 27.79). The ACC value I recalled as ≈ 130–150 Sv and did not read is **125 ± 11 Sv** (Stewart p. 229, read in CL24). Joy's overturning time is ≈ 1,000 years (Hartmann p. 225, as cited), Neena's 600 years is the ventilation time.
+> - **Correction to this chapter (my own illustrative numbers, kept below unchanged).** The T–S table in §2 and Practice 2 used a **linearised assumed** equation of state.
+> - With the UNESCO EOS-80 equation of state at surface pressure (validated in CL25) the same points give: tropical surface (27 °C, 35.5) **1023.10**, subtropical salty (25, 37.0) **1024.86**, subpolar (5, 33.5) **1026.49**, North Atlantic winter (2, 35.1) **1028.05**, Weddell shelf brine (−1.8, 34.8) **1028.02** kg m⁻³ (teaching values 1023.9, 1025.5, 1026.9, 1028.7, 1029.3).
+> - So the claim that the Weddell brine water is 0.55 kg m⁻³ denser than the North Atlantic winter water **does not hold**: at surface pressure the two are equal to 0.03 kg m⁻³ (the brine point is slightly *lighter*).
+> - The real reasons AABW lies under NADW are its lower temperature (compressibility and the curvature of the equation of state at depth) and the actual fingerprints (AABW 0.4 °C/34.67, σ 27.82; NADW 4 °C/35.0, σ 27.79).
+> - The ACC value I recalled as ≈ 130–150 Sv and did not read is **125 ± 11 Sv** (Stewart p. 229, read in CL24). Joy's overturning time is ≈ 1,000 years (Hartmann p. 225, as cited), Neena's 600 years is the ventilation time.
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
 > 🟢 **Taught (2025: L24)**
@@ -42,7 +49,9 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/neen
 > - list the **climate roles** of the circulation and why high-latitude **salinity** changes matter.
 
 > [!intuition] The one-sentence story
-> The wind stirs the top 200 m; **density** moves the rest. Where the surface becomes cold **and** salty (North Atlantic, the Antarctic shelves, helped by the salt left behind when sea ice forms) the water sinks to the bottom and spreads; elsewhere it must **rise** slowly (mostly in the Southern Ocean), so each parcel of deep water returns to the surface about once in **600 years**. That slow loop stores heat and carbon for centuries and links the two poles.
+> - The wind stirs the top 200 m; **density** moves the rest.
+> - Where the surface becomes cold **and** salty (North Atlantic, the Antarctic shelves, helped by the salt left behind when sea ice forms) the water sinks to the bottom and spreads; elsewhere it must **rise** slowly (mostly in the Southern Ocean), so each parcel of deep water returns to the surface about once in **600 years**.
+> - That slow loop stores heat and carbon for centuries and links the two poles.
 
 ![[fig_cl21_thermohaline.png]]
 *A: a T–S diagram with density contours from a linearised teaching equation of state, and five illustrative water types (§2). B: salinity of the water left after freezing a fraction $f$ of 35 psu seawater (§3). C: the deep overturning as a cartoon after L24's NADW/AABW slide. Numbers: `scripts/cl_neena_numbers.py` (cl21).*
@@ -60,7 +69,13 @@ As in [[CL19 Wind-Driven Ocean Circulation]] §1: the **wind-driven** circulatio
 >
 > Consider small temperature and salinity perturbations at the same pressure. Local seawater coefficients $\alpha,\beta$ are positive in this illustration.
 >
-> **1.** Linearising gives $\delta\rho/\rho_0=-\alpha\delta T+\beta\delta S$. Warming makes the first contribution negative and salinification makes the second positive.
+> **1.** Linearising gives
+>
+> $$
+> \delta\rho/\rho_0=-\alpha\delta T+\beta\delta S.
+> $$
+>
+> Warming makes the first contribution negative and salinification makes the second positive.
 >
 > **2.** Set the sum to zero to obtain $\delta S=\alpha\delta T/\beta$. A saltier, warmer parcel can therefore initially match the density of its surroundings.
 >
@@ -83,7 +98,9 @@ As in [[CL19 Wind-Driven Ocean Circulation]] §1: the **wind-driven** circulatio
 
 **The subpolar ocean** (L24 pp. 9–11): low surface temperatures (much cooler SST in the upwelling regions of the cyclonic subpolar gyres); the subpolar front; high precipitation, riverine flux and glacier melt give **low surface salinity**, which keeps the polar ocean **stable**. The **wind-driven** circulation matters here: the northward **Gulf Stream continues as the North Atlantic Drift and the Norwegian Current**, bringing **cold-but-salty** water to the polar ocean (warm subtropical water has lost heat to the air, and in the warm subtropics evaporation exceeds precipitation, so it is salty): in winter the polar cooling then makes it dense enough to sink. (See [[CL19 Wind-Driven Ocean Circulation]] §3 and [[CL18 The Ocean as the Climate System's Heat Reservoir]] §6.)
 
-**Fresh water vs sea water** (L24 pp. 12–14): pure water has its **maximum density ($1000$ kg m⁻³) at $4\,^\circ$C**; cooling from 4 to $0\,^\circ$C is an **anomalous expansion**, which is why lakes freeze from the surface and fish survive below. **Sea water** freezes too, at lower temperature: salinity depresses the freezing point to about **$-1.8\,^\circ$C** (for 35 psu; $0.05$ K per unit of salinity 🔵); at least **15 %** of the ocean is covered by sea ice for part of the year. The density **maximum of sea water lies below the freezing point**: the anomalous expansion is **offset by the salinity** increase when freezing starts.
+- **Fresh water vs sea water** (L24 pp. 12–14): pure water has its **maximum density ($1000$ kg m⁻³) at $4\,^\circ$C**; cooling from 4 to $0\,^\circ$C is an **anomalous expansion**, which is why lakes freeze from the surface and fish survive below.
+- **Sea water** freezes too, at lower temperature: salinity depresses the freezing point to about **$-1.8\,^\circ$C** (for 35 psu; $0.05$ K per unit of salinity 🔵); at least **15 %** of the ocean is covered by sea ice for part of the year.
+- The density **maximum of sea water lies below the freezing point**: the anomalous expansion is **offset by the salinity** increase when freezing starts.
 
 > [!key] Brine rejection (L24 pp. 14–16)
 > In the polar ocean density increases with **salinity** with depth; the stable (fresh) upper layer **restricts convective mixing to a shallow layer**. Once convection has cooled it to a uniform temperature, **freezing commences at the surface**; ice excludes salt: the **dissolved salts are rejected** into the water below ("**brine rejection**"), **raising its salinity and density**. Where sea ice forms, surface density increases and **plumes of dense water sink** to form the deep and bottom water masses.
@@ -95,7 +112,9 @@ As in [[CL19 Wind-Driven Ocean Circulation]] §1: the **wind-driven** circulatio
 - **More than half of the ocean's volume is filled by cold water from these two sources.**
 - **The Southern Ocean and ACC** (L24 p. 19): the **southern-hemisphere westerlies** drive the **Antarctic Circumpolar Current**, the most important current of the Southern Ocean, flowing **west to east** at **less than 20 cm s⁻¹**, from the surface to **2000–4000 m**, up to **2000 km wide**; at ~40–60°S it separates the cold Southern Ocean from the Atlantic, Pacific and Indian oceans. 🔵 Using all three maxima together ($0.2$ m s⁻¹, $2000$ km, $3000$ m) gives an **upper bound** of $1200$ Sv; the real transport is an order of magnitude smaller (recalled ≈ 130–150 Sv, **not read**) because the speed is far below the maximum over most of the section.
 
-**Return flow** (Hartmann, optional pp. 227–231): the **Southern Ocean is the key region where deep water returns to the surface**, whereas **upwelling of less dense water** is important in the tropical Pacific, and deep water forms in both the North Atlantic and around Antarctica; hence the North-Atlantic overturning and the Southern-Ocean upwelling are **closely linked**. The wind-driven circulation there raises the **slope of the isopycnals**, which makes the Southern Ocean **vigorously eddying** (horizontal scale ~100 km); the return of deep water means the **warming of the Southern Ocean lags the globe**. In an ice age the strongest westerlies may move equatorward, and **sea ice extending equatorward** may suppress ventilation of the deep ocean and the return of **carbon** to the surface, contributing to lower glacial CO₂; reversing these changes may contribute to the return of CO₂ during interglacials (Hartmann's careful wording: "may"; [[CL17 Orbital Forcing and Glacial Cycles]], [[CL16 Atmospheric Evolution Greenhouse Gases and the Carbon Cycle]]).
+- **Return flow** (Hartmann, optional pp. 227–231): the **Southern Ocean is the key region where deep water returns to the surface**, whereas **upwelling of less dense water** is important in the tropical Pacific, and deep water forms in both the North Atlantic and around Antarctica; hence the North-Atlantic overturning and the Southern-Ocean upwelling are **closely linked**.
+- The wind-driven circulation there raises the **slope of the isopycnals**, which makes the Southern Ocean **vigorously eddying** (horizontal scale ~100 km); the return of deep water means the **warming of the Southern Ocean lags the globe**.
+- In an ice age the strongest westerlies may move equatorward, and **sea ice extending equatorward** may suppress ventilation of the deep ocean and the return of **carbon** to the surface, contributing to lower glacial CO₂; reversing these changes may contribute to the return of CO₂ during interglacials (Hartmann's careful wording: "may"; [[CL17 Orbital Forcing and Glacial Cycles]], [[CL16 Atmospheric Evolution Greenhouse Gases and the Carbon Cycle]]).
 
 ## 4. Time scales and why the circulation matters
 <span class="scope-taught">taught</span> *Neena L24 pp. 21–24: [[Lecture24_Ocean_Thermohaline circulation_251123_105138 (1).pdf#page=21|p. 21]]*

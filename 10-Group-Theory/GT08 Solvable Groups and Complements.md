@@ -15,7 +15,10 @@ tags: [subject/group-theory, type/chapter, src/book, src/own-notes, status/draft
 ◀ [[GT07 p-Groups and Nilpotent Groups]] · [[Group Theory - Course Map|Course Map]] · next: [[GT09 Transfer and Normal p-Complements]]
 
 > [!info] Source and approach
-> Follows K–S §6.1 (solvable groups, [[Kurzweil-Stellmacher_Theory of finite groups.pdf#page=134|PDF p.134]]), §6.2 (Schur–Zassenhaus, PDF p.138), §6.7 (subnormal subgroups, PDF p.169) and §3.3 (complements of normal subgroups, PDF p.84); PDF page = printed page + 13. The equivalence of the definitions of "solvable", the closure properties, the semidirect-product construction, the proof of Schur–Zassenhaus **for Abelian $N$** and the intersection property of subnormal subgroups are written out in full. The general Schur–Zassenhaus theorem, conjugacy of complements, Burnside's $p^aq^b$ theorem and the Feit–Thompson theorem are stated. All examples are computed (`scripts/gt_numbers2.py`). Exact theorem numbers of K–S were not re-checked.
+> - Follows K–S §6.1 (solvable groups, [[Kurzweil-Stellmacher_Theory of finite groups.pdf#page=134|PDF p.134]]), §6.2 (Schur–Zassenhaus, PDF p.138), §6.7 (subnormal subgroups, PDF p.169) and §3.3 (complements of normal subgroups, PDF p.84); PDF page = printed page + 13.
+> - The equivalence of the definitions of "solvable", the closure properties, the semidirect-product construction, the proof of Schur–Zassenhaus **for Abelian $N$** and the intersection property of subnormal subgroups are written out in full.
+> - The general Schur–Zassenhaus theorem, conjugacy of complements, Burnside's $p^aq^b$ theorem and the Feit–Thompson theorem are stated.
+> - All examples are computed (`scripts/gt_numbers2.py`). Exact theorem numbers of K–S were not re-checked.
 
 > [!tip] Start here (first read)
 > - **The picture.** A **solvable** group is one that can be built from cyclic pieces of prime order by repeatedly "gluing". The word comes from Galois: an equation is solvable by radicals exactly when its Galois group is solvable. A **semidirect product** $N\rtimes H$ is the gluing recipe: two groups together with an action of one on the other. A **complement** is "the other half" of such a gluing.
@@ -63,7 +66,7 @@ flowchart LR
 > **3.** Then $G^{(i+1)}=(G')^{(i)}\le M^{(i)}$, so $G^{(k+1)}=1$. ∎
 
 > [!proof] Proof of Theorem 1.2
-> $H\le G\Rightarrow H^{(i)}\le G^{(i)}$. For $N\trianglelefteq G$: $(G/N)^{(i)}=G^{(i)}N/N$. For the extension: if $(G/N)^{(a)}=1$ then $G^{(a)}\le N$, and then $G^{(a+b)}\le N^{(b)}=1$ for $b$ the derived length of $N$. ∎
+> - $H\le G\Rightarrow H^{(i)}\le G^{(i)}$. For $N\trianglelefteq G$: $(G/N)^{(i)}=G^{(i)}N/N$. For the extension: if $(G/N)^{(a)}=1$ then $G^{(a)}\le N$, and then $G^{(a+b)}\le N^{(b)}=1$ for $b$ the derived length of $N$. ∎
 
 > [!example] Which groups are solvable?
 > | Group | derived series (orders) | solvable? |
@@ -73,7 +76,9 @@ flowchart LR
 > | $A_4$ | $12>4>1$ | yes (derived length 2) |
 > | $S_4$ | $24>12>4>1$ | **yes** (derived length 3) |
 > | $A_5$, $S_5$, $S_n$ ($n\ge5$) | $A_5$ is perfect: $A_5'=A_5$ | **no** |
-> $A_5$ is non-Abelian simple and its derived series is stuck at $A_5$ (computed: $A_5'=A_5$, $S_5'=A_5$). **Every group of order $<60$ is solvable**: a non-solvable group has a non-Abelian simple composition factor (Theorem 1.1(c)), of order at most $|G|$, but the smallest such is $A_5$ with 60 elements (Hölder, GT04). *Deeper theorems (stated):* **Burnside's $p^aq^b$ theorem**: every group of order $p^aq^b$ ($p,q$ primes) is solvable; **Feit–Thompson**: every group of **odd order** is solvable (a proof of about 250 pages).
+> - $A_5$ is non-Abelian simple and its derived series is stuck at $A_5$ (computed: $A_5'=A_5$, $S_5'=A_5$).
+> - **Every group of order $<60$ is solvable**: a non-solvable group has a non-Abelian simple composition factor (Theorem 1.1(c)), of order at most $|G|$, but the smallest such is $A_5$ with 60 elements (Hölder, GT04).
+> - *Deeper theorems (stated):* **Burnside's $p^aq^b$ theorem**: every group of order $p^aq^b$ ($p,q$ primes) is solvable; **Feit–Thompson**: every group of **odd order** is solvable (a proof of about 250 pages).
 
 > [!intuition] Galois and the quintic
 > An equation is solvable by radicals iff its Galois group is solvable. The Galois group of a general polynomial of degree $n$ is $S_n$; $S_n$ is solvable for $n\le4$ (the quadratic, cubic and quartic formulas) and **not** for $n\ge5$ (because $A_n$ is simple non-Abelian; [[GT06 Permutation Groups]]): hence no general formula for the quintic. (Galois theory itself is not in the vault; this is the origin of the word "solvable".)
@@ -111,22 +116,37 @@ flowchart LR
 > All five tuples differ, so these groups are pairwise non-isomorphic; that there are *no others* is a standard fact (recalled, `[verify]`; [[GT05 Actions Conjugation and Sylow Theorems]] shows each has a normal Sylow 2- or 3-subgroup, the start of the classification).
 
 > [!pitfall] Not every extension splits
-> $N\trianglelefteq G$ does not imply a complement exists. $C_4$ has the normal subgroup $\{0,2\}$ but no element of order 2 outside it, so no complement; $Q_8$ has the normal subgroup $\langle i\rangle\cong C_4$ but only one element of order 2 (inside $\langle i\rangle$), so no complement. These are **non-split extensions**: $C_6$ and $S_3$ are the two ways of gluing $C_3$ and $C_2$ (trivial and inversion action); $C_4$ and $C_2\times C_2$ the two (one split, one not) ways of gluing $C_2$ and $C_2$. The general problem of listing all ways to glue given factors is the **extension problem** (group cohomology).
+> - $N\trianglelefteq G$ does not imply a complement exists.
+> - $C_4$ has the normal subgroup $\{0,2\}$ but no element of order 2 outside it, so no complement; $Q_8$ has the normal subgroup $\langle i\rangle\cong C_4$ but only one element of order 2 (inside $\langle i\rangle$), so no complement.
+> - These are **non-split extensions**: $C_6$ and $S_3$ are the two ways of gluing $C_3$ and $C_2$ (trivial and inversion action); $C_4$ and $C_2\times C_2$ the two (one split, one not) ways of gluing $C_2$ and $C_2$.
+> - The general problem of listing all ways to glue given factors is the **extension problem** (group cohomology).
 
 ## 3. The Schur–Zassenhaus theorem
 > [!theorem] Theorem 3.1 (Schur–Zassenhaus)
-> Let $N\trianglelefteq G$ with $\gcd(|N|,|G:N|)=1$. Then $N$ has a complement in $G$. Moreover all complements are conjugate in $G$ (true when $N$ or $G/N$ is solvable, which by Feit–Thompson is always the case). *We prove the existence part when $N$ is Abelian; the general case is reduced to it via a Sylow subgroup and the Frattini argument (K–S §6.2), and is stated here.*
+> - Let $N\trianglelefteq G$ with $\gcd(|N|,|G:N|)=1$. Then $N$ has a complement in $G$. Moreover all complements are conjugate in $G$ (true when $N$ or $G/N$ is solvable, which by Feit–Thompson is always the case).
+> - *We prove the existence part when $N$ is Abelian; the general case is reduced to it via a Sylow subgroup and the Frattini argument (K–S §6.2), and is stated here.*
 
 > [!proof] Proof for Abelian $N$ (Gaschütz-type counting)
 > *What the proof is doing:* consider all transversals $T$ of $N$ in $G$ (one element from each coset). Compare two transversals by multiplying the "differences" of corresponding elements; because $\gcd(|N|,m)=1$ ($m=|G:N|$) the $m$-th power map on $N$ is a bijection, which makes $N$ act regularly on the set of equivalence classes of transversals; then $G$ acts transitively on that set, and the stabiliser of a class has the size and the intersection property of a complement.
-> *Proof.* Let $m=|G:N|$ and $\mathcal T$ the set of transversals $T=\{t_1,\ldots,t_m\}$ (one element of each coset $tN$; since $N\trianglelefteq G$ left and right cosets agree). For $T,T'\in\mathcal T$ pair $t\in T$ with the unique $t'\in T'$ in the same coset and put $d(T,T')=\prod_{t\in T}t\,t'^{-1}$; each factor lies in $N$ ($t\,t'^{-1}\in N$ as $tN=t'N$), and since $N$ is **Abelian** the product does not depend on the order. Then $d(T,T')d(T',T'')=d(T,T'')$ and $d(T,T)=1$ (check: telescoping). Define $T\sim T'$ iff $d(T,T')=1$: an equivalence relation. *Actions.* (i) $G$ acts on $\mathcal T$ by $T\mapsto gT=\{gt\}$ (transversal again), and $d(gT,gT')=g\,d(T,T')\,g^{-1}$, so $G$ permutes the classes. (ii) $N$ acts on $\mathcal T$ by $T\mapsto nT$ (an $n\in N$ multiplies each $t$ on the left; $nt\in tN$) and $d(nT,T)=n^m$. Since $\gcd(|N|,m)=1$, $n\mapsto n^m$ is a bijection $N\to N$. *Therefore $N$ acts regularly on the set $\mathcal C=\mathcal T/{\sim}$ of classes:* given classes $[T],[T']$ there is a unique $n$ with $n^m=d(T',T)$, and then $d(nT,T')=n^md(T,T')=1$, i.e. $[nT]=[T']$ (uniqueness of $n$ from bijectivity of $n\mapsto n^m$), so $|\mathcal C|=|N|$. Hence $G$ acts transitively on $\mathcal C$ ($N\le G$ already does). By orbit–stabiliser the stabiliser $H$ of a class has order $|G|/|N|=m$, and $H\cap N=1$ because $N$ acts regularly (a non-trivial $n$ fixes no class). So $|HN|=|H||N|=|G|$: **$H$ is a complement of $N$**. ∎ *Check (computed, $G=A_4$, $N=V_4$, $m=3$):* the cocycle identity $d(T_1,T_2)d(T_2,T_3)=d(T_1,T_3)$ and $d(T,T)=1$ hold for random transversals; $n\mapsto n^3$ is a bijection of $V_4$; and $A_4$ has $4$ complements to $V_4$ (its four Sylow 3-subgroups), all conjugate.
+> - *Proof.* Let $m=|G:N|$ and $\mathcal T$ the set of transversals $T=\{t_1,\ldots,t_m\}$ (one element of each coset $tN$; since $N\trianglelefteq G$ left and right cosets agree).
+> - For $T,T'\in\mathcal T$ pair $t\in T$ with the unique $t'\in T'$ in the same coset and put $d(T,T')=\prod_{t\in T}t\,t'^{-1}$; each factor lies in $N$ ($t\,t'^{-1}\in N$ as $tN=t'N$), and since $N$ is **Abelian** the product does not depend on the order.
+> - Then $d(T,T')d(T',T'')=d(T,T'')$ and $d(T,T)=1$ (check: telescoping). Define $T\sim T'$ iff $d(T,T')=1$: an equivalence relation.
+> - *Actions.* (i) $G$ acts on $\mathcal T$ by $T\mapsto gT=\{gt\}$ (transversal again), and $d(gT,gT')=g\,d(T,T')\,g^{-1}$, so $G$ permutes the classes. (ii) $N$ acts on $\mathcal T$ by $T\mapsto nT$ (an $n\in N$ multiplies each $t$ on the left; $nt\in tN$) and $d(nT,T)=n^m$.
+> - Since $\gcd(|N|,m)=1$, $n\mapsto n^m$ is a bijection $N\to N$.
+> - *Therefore $N$ acts regularly on the set $\mathcal C=\mathcal T/{\sim}$ of classes:* given classes $[T],[T']$ there is a unique $n$ with $n^m=d(T',T)$, and then $d(nT,T')=n^md(T,T')=1$, i.e. $[nT]=[T']$ (uniqueness of $n$ from bijectivity of $n\mapsto n^m$), so $|\mathcal C|=|N|$.
+> - Hence $G$ acts transitively on $\mathcal C$ ($N\le G$ already does).
+> - By orbit–stabiliser the stabiliser $H$ of a class has order $|G|/|N|=m$, and $H\cap N=1$ because $N$ acts regularly (a non-trivial $n$ fixes no class).
+> - So $|HN|=|H||N|=|G|$: **$H$ is a complement of $N$**. ∎ *Check (computed, $G=A_4$, $N=V_4$, $m=3$):* the cocycle identity $d(T_1,T_2)d(T_2,T_3)=d(T_1,T_3)$ and $d(T,T)=1$ hold for random transversals; $n\mapsto n^3$ is a bijection of $V_4$; and $A_4$ has $4$ complements to $V_4$ (its four Sylow 3-subgroups), all conjugate.
 
 > [!example] Using Schur–Zassenhaus
-> $A_4\supseteq V_4$ (indices coprime: $4$ and $3$): complement $C_3$. $S_3\supseteq A_3$ (3 and 2): complement $C_2$. A group of order $pq$ with a normal Sylow $q$-subgroup, $p\ne q$, is $C_q\rtimes C_p$. When $\gcd\ne1$ it can fail: $C_4\supseteq C_2$ ($2$ and $2$), $Q_8\supseteq C_4$.
+> - $A_4\supseteq V_4$ (indices coprime: $4$ and $3$): complement $C_3$. $S_3\supseteq A_3$ (3 and 2): complement $C_2$.
+> - A group of order $pq$ with a normal Sylow $q$-subgroup, $p\ne q$, is $C_q\rtimes C_p$. When $\gcd\ne1$ it can fail: $C_4\supseteq C_2$ ($2$ and $2$), $Q_8\supseteq C_4$.
 
 ## 4. Subnormal subgroups
 > [!definition] Definition
-> $A$ is **subnormal** in $G$ ($A\trianglelefteq\!\trianglelefteq G$) if there is a chain $A=A_0\trianglelefteq A_1\trianglelefteq\cdots\trianglelefteq A_r=G$. Terms of a composition series are subnormal; a normal subgroup is subnormal (take $r=1$). In a nilpotent group **every** subgroup is subnormal (Theorem 1.2(b) of [[GT07 p-Groups and Nilpotent Groups]]: the chain $H<N_G(H)<N_G(N_G(H))<\cdots$ ends at $G$).
+> - $A$ is **subnormal** in $G$ ($A\trianglelefteq\!\trianglelefteq G$) if there is a chain $A=A_0\trianglelefteq A_1\trianglelefteq\cdots\trianglelefteq A_r=G$.
+> - Terms of a composition series are subnormal; a normal subgroup is subnormal (take $r=1$).
+> - In a nilpotent group **every** subgroup is subnormal (Theorem 1.2(b) of [[GT07 p-Groups and Nilpotent Groups]]: the chain $H<N_G(H)<N_G(N_G(H))<\cdots$ ends at $G$).
 
 > [!theorem] Theorem 4.1 (K–S 1.2.8). If $A,B$ are subnormal in $G$, so is $A\cap B$.
 > **1.** *Proof.* Let $A=A_0\trianglelefteq\cdots\trianglelefteq A_r=G$. Intersecting with $B$ gives $A_i\cap B\trianglelefteq A_{i+1}\cap B$ (a normal subgroup intersected with a subgroup is normal in the intersection), so $A\cap B=A_0\cap B\trianglelefteq A_1\cap B\trianglelefteq\cdots\trianglelefteq A_r\cap B=B$: $A\cap B$ is subnormal in $B$.

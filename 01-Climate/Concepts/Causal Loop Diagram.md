@@ -16,7 +16,8 @@ tags: [subject/climate, type/concept, taught, src/joy, status/draft]
 > 🟢 **taught:** Joy Daisyworld part 2 handout §1.2 (2026)
 
 > [!definition] Definition
-> An arrow A → B with + means they move together, − opposite. A loop with an odd number of − signs is **balancing** (resists change), even or none is **reinforcing**. ‖ marks a delay. A balancing loop with a long delay overshoots and cycles (the shower with a long pipe).
+> - An arrow A → B with + means they move together, − opposite. A loop with an odd number of − signs is **balancing** (resists change), even or none is **reinforcing**. ‖ marks a delay.
+> - A balancing loop with a long delay overshoots and cycles (the shower with a long pipe).
 
 > [!intuition] In one picture
 > Arrows with + or − show how variables push each other; the count of minus signs round a loop tells you if it pushes back.

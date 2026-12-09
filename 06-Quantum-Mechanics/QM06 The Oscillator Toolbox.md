@@ -18,7 +18,9 @@ tags: [subject/qm, type/chapter, taught, extra/book, extra/beyond, src/lecture-n
 <span class="scope-taught">taught · in syllabus (restated)</span> <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!warning] Scope of this chapter
-> The instructor's oscillator material ([[Harmonic_oscillator.pdf|lecture]], [[Tutorial2.pdf|Tutorial II]], [[Tutorial3.pdf|Tutorial III]]) is complete in [[QM05 The Harmonic Oscillator]]. **This chapter goes beyond it on purpose**: it collects everything that sits next to the ladder operators, expectation values, normalisation and the Hermite polynomials, so that nothing related is missing from the vault. Each section says whether it is 🟢 a restatement of taught material, 🟡 from a book, or 🔵 mine. Nothing here is known to be examinable.
+> - The instructor's oscillator material ([[Harmonic_oscillator.pdf|lecture]], [[Tutorial2.pdf|Tutorial II]], [[Tutorial3.pdf|Tutorial III]]) is complete in [[QM05 The Harmonic Oscillator]].
+> - **This chapter goes beyond it on purpose**: it collects everything that sits next to the ladder operators, expectation values, normalisation and the Hermite polynomials, so that nothing related is missing from the vault.
+> - Each section says whether it is 🟢 a restatement of taught material, 🟡 from a book, or 🔵 mine. Nothing here is known to be examinable.
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
 > 🟢 **Taught (restated for reference, all in QM05)**: the ladder algebra $[\hat a_-,\hat a_+]=1$, $\hat a_\pm\psi_n=\sqrt{n+1}\psi_{n+1},\sqrt n\,\psi_{n-1}$, $\psi_n=(\hat a_+)^n\psi_0/\sqrt{n!}$, the adjoint identity ([[Harmonic_oscillator.pdf#page=9|lecture p.9]]), $\langle x\rangle,\langle p\rangle,\langle x^2\rangle,\langle p^2\rangle$, orthogonality of eigenfunctions ([[Tutorial3.pdf#page=2|Tutorial III Q3]]), the normalisation of $\psi_0$.
@@ -60,7 +62,13 @@ flowchart LR
 ## 1. Normalisation: the complete picture
 <span class="scope-taught">taught</span> *[[PH2113_Wavefunction_to_Uncertainty (1).pdf#page=1|WU §2]], box lecture, [[Harmonic_oscillator.pdf#page=7|oscillator lecture p.7]]* · <span class="scope-extra-beyond">extra · beyond</span> *the table, three derivations, continuum normalisation*
 
-**Why normalise.** The Born rule says $|\psi|^2$ is a probability density, so $\langle\psi|\psi\rangle=\int|\psi|^2\mathrm dx=1$. Because the Schrödinger equation is linear, $\psi$ and $c\,\psi$ solve it together; normalising fixes $|c|$ and leaves the global phase free ([[Global and Relative Phase]]). The evolution keeps the norm fixed: $\frac{\mathrm d}{\mathrm dt}\int|\Psi|^2\mathrm dx=-[j]_{-\infty}^{\infty}=0$ ([[Probability Current]]).
+- **Why normalise.** The Born rule says $|\psi|^2$ is a probability density, so
+
+  $$
+  \langle\psi|\psi\rangle=\int|\psi|^2\mathrm dx=1.
+  $$
+- Because the Schrödinger equation is linear, $\psi$ and $c\,\psi$ solve it together; normalising fixes $|c|$ and leaves the global phase free ([[Global and Relative Phase]]).
+- The evolution keeps the norm fixed: $\frac{\mathrm d}{\mathrm dt}\int|\Psi|^2\mathrm dx=-[j]_{-\infty}^{\infty}=0$ ([[Probability Current]]).
 
 > [!key] Normalisation constants met so far
 > | State | Wavefunction $N\times\dots$ | $N$ | Integral used |
@@ -105,10 +113,13 @@ The $|n\rangle$ are **orthonormal** ($\langle m|n\rangle=\delta_{mn}$) and **com
 
 > [!key] The operators as matrices ($A_{mn}=\langle m|\hat A|n\rangle$, rows $m$, columns $n$)
 > $$\hat a=\begin{pmatrix}0&1&0&0&\cdots\\0&0&\sqrt2&0&\cdots\\0&0&0&\sqrt3&\cdots\\0&0&0&0&\cdots\\\vdots&&&&\ddots\end{pmatrix},\quad\hat a^\dagger=\hat a^{\mathsf T},\quad\hat x=\sqrt{\tfrac\hbar{2m\omega}}\begin{pmatrix}0&1&0&\cdots\\1&0&\sqrt2&\cdots\\0&\sqrt2&0&\cdots\\\vdots&&&\ddots\end{pmatrix},\quad\hat p=i\sqrt{\tfrac{m\hbar\omega}2}\begin{pmatrix}0&-1&0&\cdots\\1&0&-\sqrt2&\cdots\\0&\sqrt2&0&\cdots\\\vdots&&&\ddots\end{pmatrix}$$
-> and $\hat H=\hbar\omega\,\mathrm{diag}(\tfrac12,\tfrac32,\tfrac52,\dots)$. $\hat x$ is real symmetric and $\hat p$ is imaginary antisymmetric, so both are Hermitian. Compare the $2\times2$ matrices $X,Y,Z$ of [[QM03 States Operators and Measurement]]: this is the same machinery with infinitely many levels (Figure QM6.1 A).
+> - and $\hat H=\hbar\omega\,\mathrm{diag}(\tfrac12,\tfrac32,\tfrac52,\dots)$. $\hat x$ is real symmetric and $\hat p$ is imaginary antisymmetric, so both are Hermitian.
+> - Compare the $2\times2$ matrices $X,Y,Z$ of [[QM03 States Operators and Measurement]]: this is the same machinery with infinitely many levels (Figure QM6.1 A).
 
 > [!pitfall] A finite truncation cannot satisfy $[\hat a,\hat a^\dagger]=1$
-> The trace of a commutator of finite matrices is $0$ but the trace of $\hat 1$ is the matrix size, so $[\hat a,\hat a^\dagger]=\hat 1$ is impossible in finite dimension. Numerically, in a $200\times200$ truncation the diagonal of $[\hat a,\hat a^\dagger]$ is $1,1,1,\dots$ but the **last entry is $-199$**; the same corruption spoils the top rows of $\hat x^2$ and $\hat p^2$. Use $n\ll N$. (This is also a hint that $\hat x,\hat p$ with $[\hat x,\hat p]=i\hbar$ must act on an infinite-dimensional space.)
+> - The trace of a commutator of finite matrices is $0$ but the trace of $\hat 1$ is the matrix size, so $[\hat a,\hat a^\dagger]=\hat 1$ is impossible in finite dimension.
+> - Numerically, in a $200\times200$ truncation the diagonal of $[\hat a,\hat a^\dagger]$ is $1,1,1,\dots$ but the **last entry is $-199$**; the same corruption spoils the top rows of $\hat x^2$ and $\hat p^2$.
+> - Use $n\ll N$. (This is also a hint that $\hat x,\hat p$ with $[\hat x,\hat p]=i\hbar$ must act on an infinite-dimensional space.)
 
 ![[fig_qm06_fock.png]]
 *Figure QM6.1. A: $|\langle m|\hat x|n\rangle|$ in units $\sqrt{\hbar/m\omega}$, $\sqrt{(n+1)/2}$ on the two off-diagonals (§3). B: a coherent state is a fixed-size blob riding the classical circle, a Fock state is a ring (§7). C: photon statistics (§7–§8). D: Einstein heat capacity (§8).*
@@ -119,7 +130,10 @@ The $|n\rangle$ are **orthonormal** ($\langle m|n\rangle=\delta_{mn}$) and **com
 > [!intuition] Only terms that come back survive
 > $\langle n|\hat x^2|n\rangle$ contains products of two ladders; since $\langle n|m\rangle=\delta_{nm}$ only those with one raise and one lower return to $|n\rangle$. That is why $\langle x^2\rangle=(n+\tfrac12)\hbar/m\omega$ costs one line.
 
-**The recipe** ([[Expectation Value]], [[Oscillator Expectation Values]]). Write the observable as a polynomial in $\hat a,\hat a^\dagger$ using $\hat x=\sqrt{\hbar/2m\omega}(\hat a+\hat a^\dagger)$ and $\hat p=i\sqrt{m\hbar\omega/2}(\hat a^\dagger-\hat a)$. A word of $\hat a$'s and $\hat a^\dagger$'s moves $|n\rangle$ to $|n+(\#\hat a^\dagger-\#\hat a)\rangle$, so it has a non-zero **diagonal** element only if it contains equally many of each. Each step contributes the factor $\sqrt{\text{(the larger of the two indices)}}$.
+- **The recipe** ([[Expectation Value]], [[Oscillator Expectation Values]]).
+- Write the observable as a polynomial in $\hat a,\hat a^\dagger$ using $\hat x=\sqrt{\hbar/2m\omega}(\hat a+\hat a^\dagger)$ and $\hat p=i\sqrt{m\hbar\omega/2}(\hat a^\dagger-\hat a)$.
+- A word of $\hat a$'s and $\hat a^\dagger$'s moves $|n\rangle$ to $|n+(\#\hat a^\dagger-\#\hat a)\rangle$, so it has a non-zero **diagonal** element only if it contains equally many of each.
+- Each step contributes the factor $\sqrt{\text{(the larger of the two indices)}}$.
 
 > [!example] $\langle\hat x^4\rangle$, worked
 > $(\hat a+\hat a^\dagger)^4$ has six words with two $\hat a$ and two $\hat a^\dagger$. Reading each from the right:
@@ -141,9 +155,13 @@ The $|n\rangle$ are **orthonormal** ($\langle m|n\rangle=\delta_{mn}$) and **com
 
 **Superpositions.** For $\Psi=\sum c_n|n\rangle$ only **neighbouring** components interfere in $\langle x\rangle$:
 $$\langle x\rangle=\sqrt{\tfrac{2\hbar}{m\omega}}\ \sum_n\sqrt{n+1}\ \mathrm{Re}\big(c_n^*c_{n+1}\big).$$
-With time dependence $c_n\to c_ne^{-i(n+\frac12)\omega t}$ every product $c_n^*c_{n+1}$ picks up the **same** factor $e^{-i\omega t}$, so $\langle x\rangle(t)$ oscillates at exactly $\omega$ for **every** state: the equal spacing of the levels is the quantum reason ([[Time Evolution of a Superposition]], §6). In $\langle x^2\rangle$ the components $n,n\pm2$ interfere, giving frequencies $0$ and $2\omega$ (the "breathing" of QM05 §6). With an anharmonic $V$ the spacings differ and many frequencies appear.
+- With time dependence $c_n\to c_ne^{-i(n+\frac12)\omega t}$ every product $c_n^*c_{n+1}$ picks up the **same** factor $e^{-i\omega t}$, so $\langle x\rangle(t)$ oscillates at exactly $\omega$ for **every** state: the equal spacing of the levels is the quantum reason ([[Time Evolution of a Superposition]], §6).
+- In $\langle x^2\rangle$ the components $n,n\pm2$ interfere, giving frequencies $0$ and $2\omega$ (the "breathing" of QM05 §6).
+- With an anharmonic $V$ the spacings differ and many frequencies appear.
 
-**Selection rule.** The elements $\langle m|\hat x|n\rangle=\sqrt{\tfrac\hbar{2m\omega}}\big(\sqrt n\,\delta_{m,n-1}+\sqrt{n+1}\,\delta_{m,n+1}\big)$ vanish unless $|m-n|=1$ (checked for $m,n<12$). The rate for absorbing light through the dipole $\propto\hat x$ is $\propto|\langle m|\hat x|n\rangle|^2$, so only $\Delta n=\pm1$ occurs and the oscillator absorbs **one line** at $\omega$: this *derives* the rule that QM05 §9 stated without proof ([[Selection Rules]], [[Matrix Elements of Position and Momentum]]). A real molecule also needs a dipole moment that changes with the vibration (the symmetric stretch of CO$_2$ does not change it, so it is infrared-inactive; the bend does), which is why the bend matters in [[CL07 Optical Properties of the Atmosphere]].
+- **Selection rule.** The elements $\langle m|\hat x|n\rangle=\sqrt{\tfrac\hbar{2m\omega}}\big(\sqrt n\,\delta_{m,n-1}+\sqrt{n+1}\,\delta_{m,n+1}\big)$ vanish unless $|m-n|=1$ (checked for $m,n<12$).
+- The rate for absorbing light through the dipole $\propto\hat x$ is $\propto|\langle m|\hat x|n\rangle|^2$, so only $\Delta n=\pm1$ occurs and the oscillator absorbs **one line** at $\omega$: this *derives* the rule that QM05 §9 stated without proof ([[Selection Rules]], [[Matrix Elements of Position and Momentum]]).
+- A real molecule also needs a dipole moment that changes with the vibration (the symmetric stretch of CO$_2$ does not change it, so it is infrared-inactive; the bend does), which is why the bend matters in [[CL07 Optical Properties of the Atmosphere]].
 
 > [!derivation] Derivation · A sum rule from completeness (Thomas–Reiche–Kuhn)
 > **1.** Insert $\sum_n|n\rangle\langle n|$ into $\langle m|\hat x^2|m\rangle=\sum_n|x_{nm}|^2$ (checked for $m=3$: $3.5=3.5$). A sharper identity uses $[\hat H,\hat x]=-i\hbar\hat p/m$:
@@ -179,7 +197,10 @@ For $\xi\to\infty$ the constant $K$ is negligible: $\psi''\approx\xi^2\psi$ is s
 > **5.** Then $h''-2\xi h'+2nh=0$ has the polynomial solution $\propto H_n(\xi)$. Examples from the recursion: $K=5$ gives $1-2\xi^2=-\tfrac12H_2$; $K=9$ gives $1-4\xi^2+\tfrac43\xi^4=\tfrac1{12}H_4$.
 
 > [!intuition] Quantisation is the same story as in the box
-> The equation has a solution for **every** $E$; most of them grow at infinity. Demanding a normalisable wavefunction picks out a discrete set, exactly as demanding $\psi(0)=\psi(a)=0$ did for the box ([[Boundary Conditions and Quantisation]]). Panel B of Figure QM6.2 shows it by *shooting*: integrate $\psi''=(\xi^2-K)\psi$ outwards from $\xi=0$ and look at $\psi(6)$. It changes sign (the solution flips from $+\infty$ to $-\infty$ at $\xi\to\infty$) at $K=1,5,9$ (even starts) and $K=3,7$ (odd starts), i.e. $E=\tfrac12,\tfrac32,\tfrac52,\tfrac72,\tfrac92$ in units of $\hbar\omega$, with the sign flips marking the allowed values ([[Hermite Equation and Series Solution]]).
+> - The equation has a solution for **every** $E$; most of them grow at infinity.
+> - Demanding a normalisable wavefunction picks out a discrete set, exactly as demanding $\psi(0)=\psi(a)=0$ did for the box ([[Boundary Conditions and Quantisation]]).
+> - Panel B of Figure QM6.2 shows it by *shooting*: integrate $\psi''=(\xi^2-K)\psi$ outwards from $\xi=0$ and look at $\psi(6)$.
+> - It changes sign (the solution flips from $+\infty$ to $-\infty$ at $\xi\to\infty$) at $K=1,5,9$ (even starts) and $K=3,7$ (odd starts), i.e. $E=\tfrac12,\tfrac32,\tfrac52,\tfrac72,\tfrac92$ in units of $\hbar\omega$, with the sign flips marking the allowed values ([[Hermite Equation and Series Solution]]).
 
 ### 4.2 Definition and properties
 The (physicists') Hermite polynomial $H_n$ is defined by the **generating function**
@@ -245,7 +266,9 @@ Three connections ([[Probabilists' Hermite Polynomials]]): **(i)** $e^{xt-t^2/2}
 **Consequences.** (1) $\langle p^2\rangle_n=m\hbar\omega\langle\xi^2\rangle_n=(n+\tfrac12)m\hbar\omega$ by scaling from $\langle x^2\rangle_n$: a third derivation of Tutorial III Q1. (2) $x$ and $p$ enter $\hat H=\frac{\hbar\omega}2(\xi^2+\eta^2)$ on an equal footing: the Fourier transform $\mathcal F$ (a unitary operator) commutes with $\hat H$, $\mathcal F^2$ is the parity operator, $\mathcal F^4=\hat 1$, and its eigenvalues are $(-i)^n$ ([[Fourier Invariance of Hermite Functions]], [[Parity Operator]]).
 
 > [!intuition] Phase space
-> Classically $E=\frac{p^2}{2m}+\frac12m\omega^2x^2$ is an ellipse in the $(x,p)$ plane, a **circle** in $(\xi,\eta)$ of radius $\sqrt{2E/\hbar\omega}$, traversed at angular speed $\omega$. For $\psi_n$ the radius is $\sqrt{2n+1}$ (the red ring in Fig. QM6.1 B). A stationary state is a rotation-invariant ring, so $\langle x\rangle=\langle p\rangle=0$ at all times; time evolution is a rigid rotation in phase space by $\omega t$ ([[Phase Space Picture of the Oscillator]]).
+> - Classically $E=\frac{p^2}{2m}+\frac12m\omega^2x^2$ is an ellipse in the $(x,p)$ plane, a **circle** in $(\xi,\eta)$ of radius $\sqrt{2E/\hbar\omega}$, traversed at angular speed $\omega$.
+> - For $\psi_n$ the radius is $\sqrt{2n+1}$ (the red ring in Fig. QM6.1 B).
+> - A stationary state is a rotation-invariant ring, so $\langle x\rangle=\langle p\rangle=0$ at all times; time evolution is a rigid rotation in phase space by $\omega t$ ([[Phase Space Picture of the Oscillator]]).
 
 ## 6. Dynamics: Ehrenfest, Heisenberg, virial, and the uncertainty estimate
 <span class="scope-extra-book">extra · book</span> *Ehrenfest: Griffiths §1.5 (the equations for $\mathrm d\langle x\rangle/\mathrm dt$ and $\mathrm d\langle p\rangle/\mathrm dt$; page not checked); Sakurai Ch. 2* · <span class="scope-extra-beyond">extra · beyond</span> *the general commutator form, the oscillator specialisations, the virial and uncertainty arguments*
@@ -256,11 +279,20 @@ Three connections ([[Probabilists' Hermite Polynomials]]): **(i)** $e^{xt-t^2/2}
 > $$\frac{\mathrm d}{\mathrm dt}\langle\Psi|\hat A\Psi\rangle=\langle\partial_t\Psi|\hat A\Psi\rangle+\langle\Psi|\hat A\partial_t\Psi\rangle+\langle\partial_t\hat A\rangle=\frac i\hbar\big(\langle\hat H\Psi|\hat A\Psi\rangle-\langle\Psi|\hat A\hat H\Psi\rangle\big)+\dots=\frac i\hbar\langle[\hat H,\hat A]\rangle+\dots$$
 > With $[\hat H,\hat x]=-i\hbar\hat p/m$ and $[\hat H,\hat p]=i\hbar V'(\hat x)$:
 > $$\frac{\mathrm d\langle x\rangle}{\mathrm dt}=\frac{\langle p\rangle}m,\qquad\frac{\mathrm d\langle p\rangle}{\mathrm dt}=-\big\langle V'(x)\big\rangle .$$
-> Two consequences. **Stationary states:** $\langle n|[\hat H,\hat A]|n\rangle=(E_n-E_n)\langle n|\hat A|n\rangle=0$, so **no** expectation value changes ([[Stationary State]]). **Energy:** $\hat A=\hat H$ gives conservation of $\langle\hat H\rangle$.
+> - Two consequences.
+> - **Stationary states:** $\langle n|[\hat H,\hat A]|n\rangle=(E_n-E_n)\langle n|\hat A|n\rangle=0$, so **no** expectation value changes ([[Stationary State]]).
+> - **Energy:** $\hat A=\hat H$ gives conservation of $\langle\hat H\rangle$.
 
 For the oscillator $V'=m\omega^2x$ is **linear**, so $\langle V'(x)\rangle=m\omega^2\langle x\rangle$ and the equations close:
-$$\frac{\mathrm d^2\langle x\rangle}{\mathrm dt^2}=-\omega^2\langle x\rangle\ \Longrightarrow\ \langle x\rangle(t)=\langle x\rangle_0\cos\omega t+\frac{\langle p\rangle_0}{m\omega}\sin\omega t$$
-**exactly, for every state**, not only for wave packets. Check with $(\psi_0+\psi_1)/\sqrt2$ (symbolic): $\langle x\rangle=\sqrt{\hbar/2m\omega}\cos\omega t$, $\langle p\rangle=-\sqrt{m\hbar\omega/2}\sin\omega t$, and both Ehrenfest equations hold identically. For a non-linear $V$ one only has $\langle V'(x)\rangle\ne V'(\langle x\rangle)$, so the averages do **not** follow the classical orbit and a packet spreads ([[Ehrenfest Theorem]]).
+$$
+\begin{aligned}
+\frac{\mathrm d^2\langle x\rangle}{\mathrm dt^2}&=-\omega^2\langle x\rangle\ \Longrightarrow\ \langle x\rangle(t)\\
+&=\langle x\rangle_0\cos\omega t+\frac{\langle p\rangle_0}{m\omega}\sin\omega t
+\end{aligned}
+$$
+- **exactly, for every state**, not only for wave packets.
+- Check with $(\psi_0+\psi_1)/\sqrt2$ (symbolic): $\langle x\rangle=\sqrt{\hbar/2m\omega}\cos\omega t$, $\langle p\rangle=-\sqrt{m\hbar\omega/2}\sin\omega t$, and both Ehrenfest equations hold identically.
+- For a non-linear $V$ one only has $\langle V'(x)\rangle\ne V'(\langle x\rangle)$, so the averages do **not** follow the classical orbit and a packet spreads ([[Ehrenfest Theorem]]).
 
 ### 6.2 The Heisenberg picture
 Move the time dependence from states to operators: $\hat A_H(t)=e^{i\hat Ht/\hbar}\hat Ae^{-i\hat Ht/\hbar}$, $\ \dfrac{\mathrm d\hat A_H}{\mathrm dt}=\dfrac i\hbar[\hat H,\hat A_H]$ ([[Heisenberg Picture]], [[Time Evolution Operator]]). Since $[\hat H,\hat a]=-\hbar\omega\hat a$,
@@ -297,7 +329,14 @@ For $s=2$: $\langle T\rangle=\langle V\rangle=\frac12E$ ✓ (the oscillator valu
 > - **Overlap.** $|\langle\alpha|\beta\rangle|=e^{-|\alpha-\beta|^2/2}$ (numerically $0.250324$ for $\alpha=1.2+0.9i$, $\beta=0.3-0.5i$): coherent states are **not orthogonal**, and are **overcomplete**, $\frac1\pi\int|\alpha\rangle\langle\alpha|\,\mathrm d^2\alpha=\hat 1$ (stated).
 
 > [!example] A sudden force makes a coherent state (🔵)
-> The ground state of $\hat H_0=\hat p^2/2m+\frac12m\omega^2x^2$ is at rest at $x=0$. Switch on a constant force $F$ suddenly: $\hat H_0+(-F x)=\frac12m\omega^2\big(x-\tfrac F{m\omega^2}\big)^2-\frac{F^2}{2m\omega^2}$, an oscillator centred at $x_{\rm eq}=F/m\omega^2$ with the same $\omega$ and the same eigenfunctions, shifted. The old ground state is a Gaussian displaced by $x_{\rm eq}$ from the new centre, i.e. a **coherent state** with $|\alpha|^2=\dfrac{m\omega x_{\rm eq}^2}{2\hbar}=\dfrac{F^2}{2\hbar m\omega^3}$. It then oscillates about $x_{\rm eq}$ with amplitude $x_{\rm eq}$ and unchanged width, and the quantum numbers of the new Hamiltonian are Poisson-distributed with mean $|\alpha|^2$ (the "shake-up" of a molecule when its equilibrium bond length changes in an electronic transition is the same mathematics: the Franck–Condon factors).
+> - The ground state of $\hat H_0=\hat p^2/2m+\frac12m\omega^2x^2$ is at rest at $x=0$.
+> - Switch on a constant force $F$ suddenly: $\hat H_0+(-F x)=\frac12m\omega^2\big(x-\tfrac F{m\omega^2}\big)^2-\frac{F^2}{2m\omega^2}$, an oscillator centred at $x_{\rm eq}=F/m\omega^2$ with the same $\omega$ and the same eigenfunctions, shifted.
+> - The old ground state is a Gaussian displaced by $x_{\rm eq}$ from the new centre, i.e. a **coherent state** with
+>
+>   $$
+>   |\alpha|^2=\dfrac{m\omega x_{\rm eq}^2}{2\hbar}=\dfrac{F^2}{2\hbar m\omega^3}.
+>   $$
+> - It then oscillates about $x_{\rm eq}$ with amplitude $x_{\rm eq}$ and unchanged width, and the quantum numbers of the new Hamiltonian are Poisson-distributed with mean $|\alpha|^2$ (the "shake-up" of a molecule when its equilibrium bond length changes in an electronic transition is the same mathematics: the Franck–Condon factors).
 
 **Why they matter.** A laser is (to good approximation) in a coherent state of the light field; the relative spread of the quantum number is $\Delta n/\langle n\rangle=1/|\alpha|\to0$, so a large $\alpha$ is a classical oscillation with a fixed, unavoidable quantum fuzz $\sqrt{\hbar/2m\omega}$: the best possible compromise between $x$ and $p$ ([[Correspondence Principle]], [[Photon Statistics]]).
 
@@ -337,7 +376,9 @@ The number of triples with sum $N$ is a **stars-and-bars count** ([[Counting Pri
 
 **Anharmonic corrections** ([[Anharmonic Oscillator]]). For $\hat H=\hat H_{\rm osc}+\lambda\hat x^4$ the first-order shift of level $n$ is the expectation value of §3,
 $$\Delta E_n^{(1)}=\lambda\langle n|\hat x^4|n\rangle=\lambda\Big(\frac\hbar{2m\omega}\Big)^2(6n^2+6n+3).$$
-Diagonalising the $140\times140$ matrix with $\hbar=m=\omega=1$, $\lambda=0.001$: $E_0-\tfrac12=0.0007474$ against $3\lambda/4=0.00075$; adding the second-order term $-\frac{21}8\lambda^2$ (the standard value, confirmed here to $3\times10^{-8}$) gives $0.0007474$ ✓; $E_1-\tfrac32=0.0037296$ against $15\lambda/4=0.00375$. A $+\lambda x^4$ stiffens the well and the spacing grows with $n$; real bonds soften (a $-x^3$ or Morse term) and the spacing shrinks, which is why overtones sit slightly below integer multiples of the fundamental. Perturbation theory is **not in this course**; it appears here only to show what $\langle x^4\rangle$ is used for.
+- Diagonalising the $140\times140$ matrix with $\hbar=m=\omega=1$, $\lambda=0.001$: $E_0-\tfrac12=0.0007474$ against $3\lambda/4=0.00075$; adding the second-order term $-\frac{21}8\lambda^2$ (the standard value, confirmed here to $3\times10^{-8}$) gives $0.0007474$ ✓; $E_1-\tfrac32=0.0037296$ against $15\lambda/4=0.00375$.
+- A $+\lambda x^4$ stiffens the well and the spacing grows with $n$; real bonds soften (a $-x^3$ or Morse term) and the spacing shrinks, which is why overtones sit slightly below integer multiples of the fundamental.
+- Perturbation theory is **not in this course**; it appears here only to show what $\langle x^4\rangle$ is used for.
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: The harmonic oscillator: eigenstates and a coherent state
@@ -438,9 +479,22 @@ Diagonalising the $140\times140$ matrix with $\hbar=m=\omega=1$, $\lambda=0.001$
 > $\dfrac{\mathrm d\langle p\rangle}{\mathrm dt}=-i\hbar\displaystyle\int\mathrm dx\,\big[\partial_t\psi^*\,\psi'+\psi^*\,\partial_x(\partial_t\psi)\big]$. Integrate the second term by parts ("this term goes to 0": $\partial_x[\psi^*\partial_t\psi]$ is a boundary term): it becomes $-\psi^{*\prime}\partial_t\psi$. Insert the TDSE:
 > - the **kinetic parts** give $-\frac{\hbar^2}{2m}\int\big[\psi^{*\prime\prime}\psi'+\psi^{*\prime}\psi''\big]\mathrm dx=-\frac{\hbar^2}{2m}\big[\psi^{*\prime}\psi'\big]_{-\infty}^{\infty}=0$ (a total derivative);
 > - the **potential parts** give $\int\mathrm dx\,\big[V\psi^*\psi'+\psi^{*\prime}V\psi\big]=\int\big[V\psi^*\psi'-\psi^*(V\psi)'\big]\mathrm dx=-\int\psi^*V'\psi\,\mathrm dx$ (the $V\psi^*\psi'$ terms cancel).
-> Hence $\boxed{\mathrm d\langle p\rangle/\mathrm dt=-\langle V'\rangle}$. *For quadratic potentials* $\langle V'\rangle=V'(\langle x\rangle)$ ($V'$ is linear in $x$), so the mean obeys the classical law, "for special cases $\partial_t\langle p\rangle=-V'(\langle x\rangle)$": **Tutorial VI Q1:** $V=\frac12kx^2$ gives $\mathrm d\langle p\rangle/\mathrm dt=-k\langle x\rangle$ and, with the first theorem, $m\,\mathrm d^2\langle x\rangle/\mathrm dt^2=-k\langle x\rangle$.
+> Hence
+>
+> $$
+> \boxed{\mathrm d\langle p\rangle/\mathrm dt=-\langle V'\rangle}.
+> $$
+>
+> *For quadratic potentials* $\langle V'\rangle=V'(\langle x\rangle)$ ($V'$ is linear in $x$), so the mean obeys the classical law, "for special cases $\partial_t\langle p\rangle=-V'(\langle x\rangle)$": **Tutorial VI Q1:** $V=\frac12kx^2$ gives $\mathrm d\langle p\rangle/\mathrm dt=-k\langle x\rangle$ and, with the first theorem,
+>
+> $$
+> m\,\mathrm d^2\langle x\rangle/\mathrm dt^2=-k\langle x\rangle.
+> $$
 
-*Numerical check on the TDSE* (hbar $=m=1$, split-step Fourier, $\Delta t=5\times10^{-4}$, Gaussian packet of width $\sigma=0.5$ centred at $x_0=1.5$ with $p_0=0$): in $V=x^4/4$ the largest deviations over $0<t<2$ are $3.2\times10^{-5}$ for $\mathrm d\langle x\rangle/\mathrm dt-\langle p\rangle$ and $1.8\times10^{-4}$ for $\mathrm d\langle p\rangle/\mathrm dt+\langle x^3\rangle$ (finite-difference level). At $t=0$: $\langle V'\rangle=\langle x^3\rangle=x_0^3+3x_0\sigma^2=\mathbf{4.5000}$, whereas the "classical force" $V'(\langle x\rangle)=x_0^3=3.3750$: **$\langle V'(x)\rangle\ne V'(\langle x\rangle)$**, and the measured $\mathrm d\langle p\rangle/\mathrm dt$ at $t=0$ is $-4.4998$, not $-3.375$. In $V=x^2/2$ the mean follows $x_0\cos t$ to $3\times10^{-8}$. The continuity equation holds to $3\times10^{-3}$ against $|\partial_t\rho|\sim3$ at $t=0.5$, and the other tool's route $\mathrm d\langle x\rangle/\mathrm dt=\int j\,\mathrm dx$ agrees with $\langle p\rangle/m$ ($-1.63781$ both).
+- *Numerical check on the TDSE* (hbar $=m=1$, split-step Fourier, $\Delta t=5\times10^{-4}$, Gaussian packet of width $\sigma=0.5$ centred at $x_0=1.5$ with $p_0=0$): in $V=x^4/4$ the largest deviations over $0<t<2$ are $3.2\times10^{-5}$ for $\mathrm d\langle x\rangle/\mathrm dt-\langle p\rangle$ and $1.8\times10^{-4}$ for $\mathrm d\langle p\rangle/\mathrm dt+\langle x^3\rangle$ (finite-difference level).
+- At $t=0$: $\langle V'\rangle=\langle x^3\rangle=x_0^3+3x_0\sigma^2=\mathbf{4.5000}$, whereas the "classical force" $V'(\langle x\rangle)=x_0^3=3.3750$: **$\langle V'(x)\rangle\ne V'(\langle x\rangle)$**, and the measured $\mathrm d\langle p\rangle/\mathrm dt$ at $t=0$ is $-4.4998$, not $-3.375$.
+- In $V=x^2/2$ the mean follows $x_0\cos t$ to $3\times10^{-8}$.
+- The continuity equation holds to $3\times10^{-3}$ against $|\partial_t\rho|\sim3$ at $t=0.5$, and the other tool's route $\mathrm d\langle x\rangle/\mathrm dt=\int j\,\mathrm dx$ agrees with $\langle p\rangle/m$ ($-1.63781$ both).
 
 > [!pitfall] Where the boundary terms are used
 > Every "integrate by parts" above discards $[\ \ ]_{-\infty}^{\infty}$; this needs $\psi$ and $\psi'$ to vanish at $\pm\infty$ (a normalisable state). For a wave that does not decay (a plane wave) the equations hold for the *densities* but not for the integrated averages.

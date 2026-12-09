@@ -18,7 +18,9 @@ tags: [subject/diff-geometry, type/chapter, taught, extra/book, extra/beyond, sr
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!warning] What the lecture source says
-> MT3184 **weeks 4–5** (slides DG11–DG12, readable): consequences of the rank theorem, "a submersion is an open map", the examples of an **injective immersion that is not an embedding** (the figure-eight and the **dense line on the torus** $t\mapsto(e^{it},e^{i\alpha t})$), and immersed submanifolds ([[mt3184-differential-geometry-and-lie-groups/2026-09-03-august-31-september-4|Aug 31–Sep 4 note]]); **HW5 Q1** (immersion $\Rightarrow$ embedding if $\dim S=\dim M$, proper, or compact). **Smooth covering maps** are *not* in the slides as such (they appear implicitly in $\mathbb R\to S^1$, $\mathbb C\to\mathbb C^\times$ in the Lie group examples), so §3 is 🟡. Book: Lee Ch. 4 §§ Embeddings, Submersions, Smooth Covering Maps ([[John M. Lee - Introduction to Smooth Manifolds.pdf#page=103|Lee pp. 85–94]]; printed page = PDF page − 18).
+> - MT3184 **weeks 4–5** (slides DG11–DG12, readable): consequences of the rank theorem, "a submersion is an open map", the examples of an **injective immersion that is not an embedding** (the figure-eight and the **dense line on the torus** $t\mapsto(e^{it},e^{i\alpha t})$), and immersed submanifolds ([[mt3184-differential-geometry-and-lie-groups/2026-09-03-august-31-september-4|Aug 31–Sep 4 note]]); **HW5 Q1** (immersion $\Rightarrow$ embedding if $\dim S=\dim M$, proper, or compact).
+> - **Smooth covering maps** are *not* in the slides as such (they appear implicitly in $\mathbb R\to S^1$, $\mathbb C\to\mathbb C^\times$ in the Lie group examples), so §3 is 🟡.
+> - Book: Lee Ch. 4 §§ Embeddings, Submersions, Smooth Covering Maps ([[John M. Lee - Introduction to Smooth Manifolds.pdf#page=103|Lee pp. 85–94]]; printed page = PDF page − 18).
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
 > 🟢 **In syllabus (taught: DG11–DG12, HW5)**
@@ -37,7 +39,9 @@ tags: [subject/diff-geometry, type/chapter, taught, extra/book, extra/beyond, sr
 > - recognise **smooth covering maps**, lift maps through them, and state the **universal covering manifold**.
 
 > [!intuition] The one-sentence story
-> The rank theorem says an immersion is locally an inclusion and a submersion locally a projection. *Locally* is the key word: an immersion can still wrap around and come arbitrarily close to itself far away (a line winding densely on a torus), so its image need not be a nice subset. An **embedding** is an immersion that is also a homeomorphism onto its image; a **submersion** is a map with a smooth family of local sections, hence open; a **covering** is a submersion that is a local diffeomorphism with uniform sheets.
+> - The rank theorem says an immersion is locally an inclusion and a submersion locally a projection.
+> - *Locally* is the key word: an immersion can still wrap around and come arbitrarily close to itself far away (a line winding densely on a torus), so its image need not be a nice subset.
+> - An **embedding** is an immersion that is also a homeomorphism onto its image; a **submersion** is a map with a smooth family of local sections, hence open; a **covering** is a submersion that is a local diffeomorphism with uniform sheets.
 
 ```mermaid
 flowchart LR
@@ -62,7 +66,9 @@ flowchart LR
 > A smooth map $F:M\to N$ is an **immersion** if $dF_p$ is injective for all $p$ (rank $m$); a **submersion** if $dF_p$ is surjective for all $p$ (rank $n$). A **smooth embedding** is an immersion that is also a **topological embedding**, i.e. a homeomorphism onto its image $F(M)$ with the subspace topology ([[PA11 Subspaces, Products and Quotients]] §2).
 
 > [!intuition] Immersion versus embedding
-> An immersion has no *corners or cusps* (the velocity never vanishes), but it may cross itself or accumulate on itself. An embedding additionally forbids any such behaviour: the image looks exactly like the domain, with the same open sets. Two requirements: **no singular points** (immersion) and **no global accumulation** (topological embedding).
+> - An immersion has no *corners or cusps* (the velocity never vanishes), but it may cross itself or accumulate on itself.
+> - An embedding additionally forbids any such behaviour: the image looks exactly like the domain, with the same open sets.
+> - Two requirements: **no singular points** (immersion) and **no global accumulation** (topological embedding).
 
 > [!example] Examples and counter-examples
 > * **Embeddings:** inclusions of open subsets; the maps $M_j\to M_1\times\dots\times M_k$, $x\mapsto(p_1,\dots,x,\dots,p_k)$; the graph map $x\mapsto(x,f(x))$; $t\mapsto(t^3,t)$ (it has a global left inverse, the second coordinate, which is continuous).
@@ -72,7 +78,10 @@ flowchart LR
 > * **(2): the dense line on the torus** (DG12, Lee Ex. 4.20): $F(t)=(e^{it},e^{i\alpha t})$, $\alpha=\sqrt2$.
 
 > [!example] The dense line on the torus, with numbers
-> $F:\mathbb R\to T^2$ is a smooth immersion ($F'(t)=(ie^{it},i\alpha e^{i\alpha t})\ne0$) and **injective** ($F(t)=F(s)$ forces $t-s\in2\pi\mathbb Z$ and $\alpha(t-s)\in2\pi\mathbb Z$, hence $\alpha\in\mathbb Q$ unless $t=s$). It is **not** an embedding: by Dirichlet's approximation theorem (Lee Lemma 4.21) there are integers $p,q$ with $|\alpha q-p|$ arbitrarily small, so $F(2\pi q)=(1,e^{2\pi i\alpha q})$ gets arbitrarily close to $F(0)=(1,1)$ while $2\pi q\to\infty$; $F^{-1}$ is not continuous at $F(0)$. Numerically (`dm_numbers.py`, DM05) the smallest distance $|F(t)-F(0)|$ on the torus for $1\le t\le T$ is $1.50,\ 0.107,\ 0.0183,\ 0.00153$ for $T=10,10^2,10^3,10^4$ (at $t=5.06,\,75.5,\,439.8,\,6188.9$), and at $t=2\pi q$ with $q=1,2,5,12,29,70,169,408,985$ (denominators of the convergents of $\sqrt2$) it is $2.6,\ 1.1,\ 0.45,\ 0.18,\ 0.077,\ 0.032,\ 0.013,\ 0.0054,\ \mathbf{0.0023}$, decaying like $2\pi/(2\sqrt2q)$ (figure B). The image is **dense** in $T^2$: an immersed, dense, one-dimensional "submanifold" of a two-dimensional manifold, the standard example of a **Lie subgroup that is not closed** ([[DM08 Lie Groups]], [[DM15 Closed Subgroups and the Lie Correspondence]]).
+> - $F:\mathbb R\to T^2$ is a smooth immersion ($F'(t)=(ie^{it},i\alpha e^{i\alpha t})\ne0$) and **injective** ($F(t)=F(s)$ forces $t-s\in2\pi\mathbb Z$ and $\alpha(t-s)\in2\pi\mathbb Z$, hence $\alpha\in\mathbb Q$ unless $t=s$).
+> - It is **not** an embedding: by Dirichlet's approximation theorem (Lee Lemma 4.21) there are integers $p,q$ with $|\alpha q-p|$ arbitrarily small, so $F(2\pi q)=(1,e^{2\pi i\alpha q})$ gets arbitrarily close to $F(0)=(1,1)$ while $2\pi q\to\infty$; $F^{-1}$ is not continuous at $F(0)$.
+> - Numerically (`dm_numbers.py`, DM05) the smallest distance $|F(t)-F(0)|$ on the torus for $1\le t\le T$ is $1.50,\ 0.107,\ 0.0183,\ 0.00153$ for $T=10,10^2,10^3,10^4$ (at $t=5.06,\,75.5,\,439.8,\,6188.9$), and at $t=2\pi q$ with $q=1,2,5,12,29,70,169,408,985$ (denominators of the convergents of $\sqrt2$) it is $2.6,\ 1.1,\ 0.45,\ 0.18,\ 0.077,\ 0.032,\ 0.013,\ 0.0054,\ \mathbf{0.0023}$, decaying like $2\pi/(2\sqrt2q)$ (figure B).
+> - The image is **dense** in $T^2$: an immersed, dense, one-dimensional "submanifold" of a two-dimensional manifold, the standard example of a **Lie subgroup that is not closed** ([[DM08 Lie Groups]], [[DM15 Closed Subgroups and the Lie Correspondence]]).
 
 > [!proposition] When is an injective immersion an embedding? (HW5 Q1; Lee Prop. 4.22)
 > Let $F:M\to N$ be an **injective immersion**. If any one of (a) $F$ is an **open** or **closed** map, (b) $F$ is **proper**, (c) $M$ is **compact**, (d) $\dim M=\dim N$, holds, then $F$ is a smooth embedding.
@@ -90,7 +99,9 @@ flowchart LR
 <span class="scope-taught">taught</span> *Source: DG12 (a submersion is an open map)* · <span class="scope-extra-book">extra · book</span> *Lee Thm 4.26, Prop. 4.28, Thms 4.29–4.31*
 
 > [!key] Submersions are open (DG12; Lee Prop. 4.28)
-> A submersion $\pi:M\to N$ is an **open map**; if surjective it is a **quotient map**. In particular $\pi(M)$ is open in $N$. *Proof.* By the Rank Theorem $\pi$ is locally $(x^1,\dots,x^m)\mapsto(x^1,\dots,x^n)$, and projections are open, so $\pi$ maps small open sets to open sets. $\square$
+> - A submersion $\pi:M\to N$ is an **open map**; if surjective it is a **quotient map**. In particular $\pi(M)$ is open in $N$.
+> - *Proof.* By the Rank Theorem $\pi$ is locally $(x^1,\dots,x^m)\mapsto(x^1,\dots,x^n)$, and projections are open, so $\pi$ maps small open sets to open sets.
+> - $\square$
 
 > [!theorem] Local Section Theorem (Lee Thm 4.26)
 > A smooth map $\pi:M\to N$ is a submersion iff every point of $M$ lies in the image of a **smooth local section** $\sigma:V\to M$ ($V\subseteq N$ open, $\pi\circ\sigma=\mathrm{id}_V$).
@@ -105,7 +116,9 @@ flowchart LR
 > Locally $F=(F\circ\pi)\circ\sigma$ with a smooth local section $\sigma$; and $\widehat G(q)=G(\sigma(q))$ is smooth and independent of the section. $\square$
 
 > [!example] Examples of submersions, with numbers
-> Projections $M\times N\to M$ (rank $=\dim M$). **The determinant** $\det:GL(n,\mathbb R)\to\mathbb R^\times$ is a submersion: $d(\det)_X(B)=\det X\,\mathrm{tr}(X^{-1}B)$ ([[PA13 The Derivative and the Inverse Function Theorem]] §1), and $B=X$ gives $d(\det)_X(X)=n\det X\ne0$ (for a random $3\times3$ matrix: $92.910318$ by finite difference and by the formula), so $d(\det)_X$ is onto $\mathbb R$ at every $X$ (HW5 Q3, HW6 Q7); hence every fibre, e.g. $SL(n,\mathbb R)=\det^{-1}(1)$, is a submanifold of dimension $n^2-1$ ([[DM06 Submanifolds]]). The quotient map $S^n\to\mathbb{RP}^n$ is a local diffeomorphism. A submersion cannot lower dimension: $\dim M\ge\dim N$.
+> - Projections $M\times N\to M$ (rank $=\dim M$).
+> - **The determinant** $\det:GL(n,\mathbb R)\to\mathbb R^\times$ is a submersion: $d(\det)_X(B)=\det X\,\mathrm{tr}(X^{-1}B)$ ([[PA13 The Derivative and the Inverse Function Theorem]] §1), and $B=X$ gives $d(\det)_X(X)=n\det X\ne0$ (for a random $3\times3$ matrix: $92.910318$ by finite difference and by the formula), so $d(\det)_X$ is onto $\mathbb R$ at every $X$ (HW5 Q3, HW6 Q7); hence every fibre, e.g. $SL(n,\mathbb R)=\det^{-1}(1)$, is a submanifold of dimension $n^2-1$ ([[DM06 Submanifolds]]).
+> - The quotient map $S^n\to\mathbb{RP}^n$ is a local diffeomorphism. A submersion cannot lower dimension: $\dim M\ge\dim N$.
 
 > [!pitfall] Openness needs full rank in the target
 > An **immersion** $\mathbb R\to\mathbb R^2$ (rank $1<2$) is never open, and a smooth map whose differential drops rank can fail to be open: $F(x,y)=x^2+y^2$ sends the ball $B_r(0)$ to $[0,r^2)$, not open in $\mathbb R$, because $dF_{(0,0)}=0$. Submersions are open *because* $dF_p$ is onto at every point.
@@ -120,7 +133,9 @@ flowchart LR
 > (a) Every smooth covering map is a **local diffeomorphism**, a **submersion**, an **open** map and a **quotient map**. (b) An **injective** smooth covering map is a diffeomorphism. (c) A **topological covering map** is a smooth covering map iff it is a **local diffeomorphism**. *Proof of (c):* each sheet $\widetilde U\to U$ is a homeomorphism and a local diffeomorphism, hence a diffeomorphism (its inverse is smooth locally). $\square$
 
 > [!key] Smooth structure on a cover (Lee Prop. 4.40, Cor. 4.43)
-> If $M$ is a connected smooth $n$-manifold and $\pi:E\to M$ is a **topological covering** with $E$ connected, then $E$ is a topological $n$-manifold with a **unique smooth structure** making $\pi$ a smooth covering. In particular, **every connected smooth manifold has a universal covering manifold** $\widetilde M\to M$ ([[PA15 Covering Spaces and the Fundamental Group]] §5). **Lifting:** a continuous lift of a smooth map through a smooth covering is smooth (locally it is $F=\sigma^{-1}\circ f$ with a smooth local inverse of $\pi$).
+> - If $M$ is a connected smooth $n$-manifold and $\pi:E\to M$ is a **topological covering** with $E$ connected, then $E$ is a topological $n$-manifold with a **unique smooth structure** making $\pi$ a smooth covering.
+> - In particular, **every connected smooth manifold has a universal covering manifold** $\widetilde M\to M$ ([[PA15 Covering Spaces and the Fundamental Group]] §5).
+> - **Lifting:** a continuous lift of a smooth map through a smooth covering is smooth (locally it is $F=\sigma^{-1}\circ f$ with a smooth local inverse of $\pi$).
 
 > [!example] Smooth coverings, with numbers
 > $p:\mathbb R\to S^1$, $t\mapsto e^{it}$ (velocity $ie^{it}\ne0$); $\mathbb R^n\to T^n$; $z\mapsto z^k$ on $S^1$ ($k$ sheets; derivative $k$ in the angle coordinate): the fibre of $z\mapsto z^3$ over $e^{0.7i}$ is the three points with arguments $0.2333,\ 2.3277,\ -1.8611$, and each cubes back to $e^{0.7i}$ to $10^{-15}$; $S^n\to\mathbb{RP}^n$ (2 sheets); $\exp:\mathbb C\to\mathbb C^\times$ ($\det D\exp=e^{2x}\neq0$, [[PA13 The Derivative and the Inverse Function Theorem]] §4); and, anticipating [[DM08 Lie Groups]], $SU(2)\to SO(3)$, a smooth covering *homomorphism* with kernel $\{\pm1\}$ ([[PA15 Covering Spaces and the Fundamental Group]] §5). **Non-example:** $(0,2)\to S^1$ is a local diffeomorphism but not evenly covered.

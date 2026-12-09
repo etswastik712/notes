@@ -18,7 +18,11 @@ tags: [subject/diff-geometry, type/chapter, taught, extra/book, extra/beyond, sr
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!warning] What the lecture source says
-> Vector fields appear in **week 3** (slide DG8: sections of $TM$, Hairy Ball) and are developed in **week 4** (slides DG9–DG10: components, $\mathfrak X(M)$ as a $C^\infty(M)$-module, **Prop 8.14** smoothness criterion, derivations of $C^\infty(M)$, **$F$-related fields**, **Prop 8.19** pushforward by a diffeomorphism, tangency to a submanifold). The **Lie bracket** $[X,Y]=XY-YX$ is introduced in **week 6** (slides DG16–DG17) and used in **HW6 Q4–Q5**; earlier homework: **HW3 Q3** (a field with one zero, in [[DM04 The Tangent Bundle and the Rank Theorem]]), **HW4 Q2–Q4** (extension of a vector to a field, pushing a field forward, global frames). Sources: [[mt3184-differential-geometry-and-lie-groups/2026-08-20-august-17-21|Aug 17–21]], [[mt3184-differential-geometry-and-lie-groups/2026-08-27-august-24-28|Aug 24–28]], [[mt3184-differential-geometry-and-lie-groups/2026-09-10-september-7-12|Sep 7–12]] notes. Book: Lee Ch. 8 §§ Vector Fields on Manifolds, Vector Fields and Smooth Maps, Lie Brackets ([[John M. Lee - Introduction to Smooth Manifolds.pdf#page=192|Lee pp. 174–189]]; printed page = PDF page − 18). The weeks 3–4 slides were readable only by OCR and the DG16 slide only in part (`[!verify]`).
+> - Vector fields appear in **week 3** (slide DG8: sections of $TM$, Hairy Ball) and are developed in **week 4** (slides DG9–DG10: components, $\mathfrak X(M)$ as a $C^\infty(M)$-module, **Prop 8.14** smoothness criterion, derivations of $C^\infty(M)$, **$F$-related fields**, **Prop 8.19** pushforward by a diffeomorphism, tangency to a submanifold).
+> - The **Lie bracket** $[X,Y]=XY-YX$ is introduced in **week 6** (slides DG16–DG17) and used in **HW6 Q4–Q5**; earlier homework: **HW3 Q3** (a field with one zero, in [[DM04 The Tangent Bundle and the Rank Theorem]]), **HW4 Q2–Q4** (extension of a vector to a field, pushing a field forward, global frames).
+> - Sources: [[mt3184-differential-geometry-and-lie-groups/2026-08-20-august-17-21|Aug 17–21]], [[mt3184-differential-geometry-and-lie-groups/2026-08-27-august-24-28|Aug 24–28]], [[mt3184-differential-geometry-and-lie-groups/2026-09-10-september-7-12|Sep 7–12]] notes.
+> - Book: Lee Ch. 8 §§ Vector Fields on Manifolds, Vector Fields and Smooth Maps, Lie Brackets ([[John M. Lee - Introduction to Smooth Manifolds.pdf#page=192|Lee pp. 174–189]]; printed page = PDF page − 18).
+> - The weeks 3–4 slides were readable only by OCR and the DG16 slide only in part (`[!verify]`).
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
 > 🟢 **In syllabus (taught: DG8–DG10, DG16–DG17, HW4 Q2–Q4, HW6 Q4–Q5)**
@@ -37,7 +41,9 @@ tags: [subject/diff-geometry, type/chapter, taught, extra/book, extra/beyond, sr
 > - use **bilinearity, antisymmetry, Jacobi, the product rule** and **naturality** of the bracket.
 
 > [!intuition] The one-sentence story
-> A smooth vector field is the same thing as a way of **differentiating functions** ($f\mapsto Xf$, a derivation). Two derivations can be composed, but the composition $XY$ is no longer a derivation (it involves second derivatives); its **antisymmetric part** $XY-YX$ cancels all second derivatives and is again a vector field. That is the Lie bracket: it measures the failure of the two derivatives to commute, which is the failure of the two flows to commute (DM13).
+> - A smooth vector field is the same thing as a way of **differentiating functions** ($f\mapsto Xf$, a derivation).
+> - Two derivations can be composed, but the composition $XY$ is no longer a derivation (it involves second derivatives); its **antisymmetric part** $XY-YX$ cancels all second derivatives and is again a vector field.
+> - That is the Lie bracket: it measures the failure of the two derivatives to commute, which is the failure of the two flows to commute (DM13).
 
 ```mermaid
 flowchart LR
@@ -84,7 +90,9 @@ $$(Xf)(p)=X_pf,\qquad X(fg)=f\,Xg+g\,Xf,\quad X(af+bg)=aXf+bXg.$$
 > * **Not smooth:** $X=|x|\,\partial_x$ on $\mathbb R$ is a rough field with continuous components, but $Xf=|x|f'$ is not smooth for $f=x$: by Prop 8.14 $X\notin\mathfrak X(\mathbb R)$.
 
 > [!pitfall] Derivations of $C^\infty(M)$ must map into $C^\infty(M)$
-> The criterion (b) is *about the output*. A rough field with discontinuous components still defines a derivation at each point; it fails to be a derivation of $C^\infty(M)$ only because $Xf$ can leave $C^\infty(M)$. This is also why the **composite** $XY$ of two vector fields is not a vector field (§3): it maps $C^\infty(M)\to C^\infty(M)$ but violates the Leibniz rule.
+> - The criterion (b) is *about the output*.
+> - A rough field with discontinuous components still defines a derivation at each point; it fails to be a derivation of $C^\infty(M)$ only because $Xf$ can leave $C^\infty(M)$.
+> - This is also why the **composite** $XY$ of two vector fields is not a vector field (§3): it maps $C^\infty(M)\to C^\infty(M)$ but violates the Leibniz rule.
 
 ## 2. Vector fields and smooth maps
 <span class="scope-taught">taught</span> *Source: DG10, HW4 Q3* · <span class="scope-extra-book">extra · book</span> *[[John M. Lee - Introduction to Smooth Manifolds.pdf#page=200|Lee Prop. 8.16, p. 182]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=201|Lee Prop. 8.19, p. 183]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=202|Lee Prop. 8.22, p. 184]]*
@@ -134,7 +142,12 @@ A field on $M$ need **not** have an $F$-related field on $N$ (if $F$ is not inje
 
 > [!proposition] Coordinate formula (DG16; Lee Prop. 8.26)
 > If $X=X^i\partial_i$ and $Y=Y^j\partial_j$ in a chart then
-> $$[X,Y]=\big(X(Y^j)-Y(X^j)\big)\frac{\partial}{\partial x^j}=\Big(X^i\frac{\partial Y^j}{\partial x^i}-Y^i\frac{\partial X^j}{\partial x^i}\Big)\frac{\partial}{\partial x^j}.$$
+> $$
+> \begin{aligned}
+> [X,Y]&=\big(X(Y^j)-Y(X^j)\big)\frac{\partial}{\partial x^j}\\
+> &=\Big(X^i\frac{\partial Y^j}{\partial x^i}-Y^i\frac{\partial X^j}{\partial x^i}\Big)\frac{\partial}{\partial x^j}.
+> \end{aligned}
+> $$
 
 > [!proof] Proof · Coordinate formula (DG16; Lee Prop. 8.26)
 > $[X,Y]f=X^i\partial_i(Y^j\partial_jf)-Y^j\partial_j(X^i\partial_if)$; the second-derivative terms $X^iY^j\partial_i\partial_jf$ and $Y^jX^i\partial_j\partial_if$ cancel (equality of mixed partials), leaving $(X^i\partial_iY^j-Y^i\partial_iX^j)\partial_jf$. $\square$ In particular **coordinate fields commute**: $[\partial_i,\partial_j]=0$.
@@ -155,7 +168,11 @@ A field on $M$ need **not** have an $F$-related field on $N$ (if $F$ is not inje
 > (1) and (2) are clear from the definition. (3): expanding each of the three terms on a function $h$ gives twelve terms of the form $XYZh$; they cancel in pairs. (4): $[fX,gY]h=fX(gYh)-gY(fXh)=fg\,XYh+f(Xg)Yh-gf\,YXh-g(Yf)Xh$. $\square$ (Checked exactly on three fields on $\mathbb R^3$ with polynomial and trigonometric components: both sides of (3) and of (4) agree identically.)
 
 > [!intuition] The second-order cancellation, in a picture
-> Flow along $X$ for time $\varepsilon$, then along $Y$, then back along $-X$ and $-Y$. If the vector fields commute you return to the start; otherwise you are off by $\varepsilon^2[X,Y]$ to leading order. For $X=\partial_x$, $Y=x\partial_y$ (flows $(x,y)\mapsto(x+t,y)$ and $(x,y)\mapsto(x,y+tx)$) the exact end point from $(0,0)$ with $\varepsilon=\tfrac12$ is $(0,\tfrac14)=\varepsilon^2\partial_y$ (figure B). For $E=r\partial_r$ and $R=\partial_\theta$ (dilation and rotation) the quadrilateral closes (figure C): $[E,R]=0$. *Formal derivation:* the operator of the composite is $e^{\varepsilon X}e^{\varepsilon Y}e^{-\varepsilon X}e^{-\varepsilon Y}=1+\varepsilon^2[X,Y]+O(\varepsilon^3)$. This is made rigorous with flows in [[DM13 Lie Derivatives and Commuting Vector Fields]].
+> - Flow along $X$ for time $\varepsilon$, then along $Y$, then back along $-X$ and $-Y$. If the vector fields commute you return to the start; otherwise you are off by $\varepsilon^2[X,Y]$ to leading order.
+> - For $X=\partial_x$, $Y=x\partial_y$ (flows $(x,y)\mapsto(x+t,y)$ and $(x,y)\mapsto(x,y+tx)$) the exact end point from $(0,0)$ with $\varepsilon=\tfrac12$ is $(0,\tfrac14)=\varepsilon^2\partial_y$ (figure B).
+> - For $E=r\partial_r$ and $R=\partial_\theta$ (dilation and rotation) the quadrilateral closes (figure C): $[E,R]=0$.
+> - *Formal derivation:* the operator of the composite is $e^{\varepsilon X}e^{\varepsilon Y}e^{-\varepsilon X}e^{-\varepsilon Y}=1+\varepsilon^2[X,Y]+O(\varepsilon^3)$.
+> - This is made rigorous with flows in [[DM13 Lie Derivatives and Commuting Vector Fields]].
 
 ## 4. Naturality of the bracket
 <span class="scope-extra-book">extra · book</span> *[[John M. Lee - Introduction to Smooth Manifolds.pdf#page=206|Lee Prop. 8.30, p. 188]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=207|Lee Cor. 8.31, Cor. 8.32, p. 189]]* · taught as a tool in DG17 (the induced map $F_*$ preserves brackets)
@@ -164,7 +181,8 @@ A field on $M$ need **not** have an $F$-related field on $N$ (if $F$ is not inje
 > Let $F:M\to N$ be smooth and let $X_i\in\mathfrak X(M)$ be $F$-related to $Y_i\in\mathfrak X(N)$ for $i=1,2$. Then $[X_1,X_2]$ is $F$-related to $[Y_1,Y_2]$.
 
 > [!proof] Proof · Naturality (Lee Prop. 8.30)
-> By Prop 8.16, $X_1X_2(f\circ F)=X_1\big((Y_2f)\circ F\big)=(Y_1Y_2f)\circ F$, and likewise $X_2X_1(f\circ F)=(Y_2Y_1f)\circ F$. Subtracting, $[X_1,X_2](f\circ F)=\big([Y_1,Y_2]f\big)\circ F$, which is the $F$-relatedness of Prop 8.16. $\square$
+> - By Prop 8.16, $X_1X_2(f\circ F)=X_1\big((Y_2f)\circ F\big)=(Y_1Y_2f)\circ F$, and likewise $X_2X_1(f\circ F)=(Y_2Y_1f)\circ F$.
+> - Subtracting, $[X_1,X_2](f\circ F)=\big([Y_1,Y_2]f\big)\circ F$, which is the $F$-relatedness of Prop 8.16. $\square$
 
 > [!key] Corollaries (DG17; Lee Cor. 8.31, 8.32)
 > (a) **Diffeomorphism:** $F_*[X_1,X_2]=[F_*X_1,F_*X_2]$; thus $F_*:\mathfrak X(M)\to\mathfrak X(N)$ preserves brackets. This is what makes $F_*:\mathrm{Lie}(G)\to\mathrm{Lie}(H)$ a Lie algebra homomorphism ([[DM11 The Lie Algebra of a Lie Group]]) and shows left-invariant fields are closed under brackets. (b) **Submanifolds:** if $Y_1,Y_2\in\mathfrak X(M)$ are tangent to an immersed submanifold $S$, so is $[Y_1,Y_2]$ (apply Prop 8.30 to the inclusion). This is the *necessity* half of the Frobenius theorem ([[DM15 Closed Subgroups and the Lie Correspondence]], statement only).

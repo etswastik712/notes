@@ -14,7 +14,9 @@ tags: [subject/foundations, type/chapter, src/own-notes, status/draft]
 [[09-Foundations|Foundations]] · used by [[Quantum Mechanics - Course Map|QM]], [[Waves - Course Map|Waves]], [[Probability - Course Map|Probability]], [[Climate - Course Map|Climate]], [[Landscapes and Geomorphology - Course Map|Landscapes]], [[Thermodynamics and Statistical Mechanics - Course Map|Thermodynamics]], [[Group Theory - Course Map|Group Theory]]
 
 > [!summary] What this chapter is
-> A self-contained, beginner-accessible but rigorous account of the two transforms that appear in almost every subject of this vault: **Fourier** (waves, spectra, diffusion, uncertainty, sampling) and **Laplace** (initial-value problems, relaxation, stability, transfer functions). Nothing here is a course of its own; it exists so that every other chapter can say "Fourier" or "Laplace" and point to one place. There is **no lecture source** for this material in the repository; it is standard mathematics written out in the vault's style, and *every number quoted was checked by computation* (`scripts/ft_numbers.py`, 20 checks; figures from `scripts/fig_ft.py`).
+> - A self-contained, beginner-accessible but rigorous account of the two transforms that appear in almost every subject of this vault: **Fourier** (waves, spectra, diffusion, uncertainty, sampling) and **Laplace** (initial-value problems, relaxation, stability, transfer functions).
+> - Nothing here is a course of its own; it exists so that every other chapter can say "Fourier" or "Laplace" and point to one place.
+> - There is **no lecture source** for this material in the repository; it is standard mathematics written out in the vault's style, and *every number quoted was checked by computation* (`scripts/ft_numbers.py`, 20 checks; figures from `scripts/fig_ft.py`).
 
 > [!key] After this chapter you can
 > - expand a periodic function in a **Fourier series**, read its coefficients off, and say how fast they decay and why (smoothness), including the **Gibbs phenomenon** and its exact size (8.95 % of the jump),
@@ -55,14 +57,20 @@ flowchart LR
 > | **vault / quantum (unitary, $k$)** | $\frac1{\sqrt{2\pi}}\int f e^{-ikx}\mathrm dx$ | $\frac1{\sqrt{2\pi}}\int\tilde fe^{ikx}\mathrm dk$ | $(2\pi)^{-1/2}e^{-k^2/4\pi}$ |
 > | physics/engineering ($\omega$, non-unitary) | $\int f e^{-i\omega t}\mathrm dt$ | $\frac1{2\pi}\int F e^{i\omega t}\mathrm d\omega$ | $e^{-\omega^2/4\pi}$ |
 > | mathematics / signal processing (frequency $\nu$) | $\int fe^{-2\pi i\nu t}\mathrm dt$ | $\int\hat fe^{2\pi i\nu t}\mathrm d\nu$ | $e^{-\pi\nu^2}$ (self-dual) |
-> To convert, remember $k=2\pi\nu$ and that the factor $2\pi$ sits wherever the convention puts it; a **Plancherel check** ($\int\lvert f\rvert^2=\int\lvert\tilde f\rvert^2$, up to the same factor) catches mistakes. *Sign of the exponent:* physicists often use $e^{-i\omega t}$ for a wave travelling right ($e^{i(kx-\omega t)}$); the forward transform of a time signal then carries $e^{+i\omega t}$. Always check which sign a source uses.
+> - To convert, remember $k=2\pi\nu$ and that the factor $2\pi$ sits wherever the convention puts it; a **Plancherel check** ($\int\lvert f\rvert^2=\int\lvert\tilde f\rvert^2$, up to the same factor) catches mistakes.
+> - *Sign of the exponent:* physicists often use $e^{-i\omega t}$ for a wave travelling right ($e^{i(kx-\omega t)}$); the forward transform of a time signal then carries $e^{+i\omega t}$.
+> - Always check which sign a source uses.
 
 > [!pitfall] Which Gaussian is "self-dual"?
-> With the unitary convention the Gaussian $e^{-x^2/2\sigma^2}$ maps to $\sigma e^{-\sigma^2k^2/2}$ (checked numerically in §3.3), so the self-dual one is $e^{-x^2/2}$. The function $e^{-\pi x^2}$ is self-dual only in the **frequency ($\nu$) convention** (third row); in the unitary $k$-convention it maps to $(2\pi)^{-1/2}e^{-k^2/4\pi}$ (row 1). Do not mix the two.
+> - With the unitary convention the Gaussian $e^{-x^2/2\sigma^2}$ maps to $\sigma e^{-\sigma^2k^2/2}$ (checked numerically in §3.3), so the self-dual one is $e^{-x^2/2}$.
+> - The function $e^{-\pi x^2}$ is self-dual only in the **frequency ($\nu$) convention** (third row); in the unitary $k$-convention it maps to $(2\pi)^{-1/2}e^{-k^2/4\pi}$ (row 1).
+> - Do not mix the two.
 
 ## 1. The big idea: exponentials diagonalise calculus
 > [!intuition] A chord and its notes
-> A sound wave is a single curve $p(t)$, but your ear splits it into *notes*: sinusoids of different frequencies and amplitudes. Fourier analysis is exactly that splitting; Fourier synthesis is adding the notes back. A prism does it for light. The reason it is useful and not just pretty is the next calculation.
+> - A sound wave is a single curve $p(t)$, but your ear splits it into *notes*: sinusoids of different frequencies and amplitudes.
+> - Fourier analysis is exactly that splitting; Fourier synthesis is adding the notes back. A prism does it for light.
+> - The reason it is useful and not just pretty is the next calculation.
 
 > [!derivation] Derivation · Exponentials are eigenfunctions of every linear time-invariant (LTI) operation
 > **Derivative.** $\dfrac{\mathrm d}{\mathrm dt}e^{st}=s\,e^{st}$: the function comes back multiplied by a number. **Shift.** $e^{s(t-a)}=e^{-sa}e^{st}$. **Any LTI system** (one whose output for a time-shifted input is the same output shifted, e.g. a spring–damper, a river reach, an electric filter): let $L$ commute with shifts $T_a[f](t)=f(t-a)$ and suppose $L[e^{st}]=g(t)$. Then
@@ -71,7 +79,9 @@ flowchart LR
 > *Fourier:* $s=ik$ or $s=i\omega$ (pure oscillations); *Laplace:* general complex $s$ (oscillation **and** growth/decay).
 
 > [!example] What "diagonalise" buys you
-> The relaxation law $\tau\dot z+z=z_{eq}(t)$ of [[LS01 Landscapes as Physical Systems]]. Put $z_{eq}=e^{i\omega t}$ and look for $z=H\,e^{i\omega t}$: $(i\omega\tau+1)H=1$, so $H(i\omega)=\dfrac1{1+i\omega\tau}$ with $\lvert H\rvert=1/\sqrt{1+\omega^2\tau^2}$ and phase lag $\arctan\omega\tau$: *exactly* the low-pass filter derived there by hand. No integration was done: only algebra.
+> - The relaxation law $\tau\dot z+z=z_{eq}(t)$ of [[LS01 Landscapes as Physical Systems]].
+> - Put $z_{eq}=e^{i\omega t}$ and look for $z=H\,e^{i\omega t}$: $(i\omega\tau+1)H=1$, so $H(i\omega)=\dfrac1{1+i\omega\tau}$ with $\lvert H\rvert=1/\sqrt{1+\omega^2\tau^2}$ and phase lag $\arctan\omega\tau$: *exactly* the low-pass filter derived there by hand.
+> - No integration was done: only algebra.
 
 ## 2. Fourier series: periodic functions
 ### 2.1 Orthogonality and the coefficients
@@ -87,7 +97,13 @@ flowchart LR
 > $$a_n=\frac1\pi\int_{-\pi}^{\pi}f(x)\cos nx\,\mathrm dx,\qquad b_n=\frac1\pi\int_{-\pi}^{\pi}f(x)\sin nx\,\mathrm dx.$$
 > **Complex form (cleaner, and the one that becomes the Fourier transform).** With $\cos nx=\tfrac12(e^{inx}+e^{-inx})$, $\sin nx=\tfrac1{2i}(e^{inx}-e^{-inx})$:
 > $$f(x)=\sum_{n=-\infty}^{\infty}c_ne^{inx},\qquad c_n=\frac1{2\pi}\int_{-\pi}^{\pi}f(x)e^{-inx}\,\mathrm dx,\qquad c_n=\tfrac12(a_n-ib_n),\ c_{-n}=\overline{c_n}\ \text{if $f$ is real.}$$
-> Orthogonality in the complex form: $\frac1{2\pi}\int_{-\pi}^{\pi}e^{i(m-n)x}\mathrm dx=\delta_{mn}$. **Symmetry shortcuts:** even $f$ has only cosines ($b_n=0$), odd $f$ only sines ($a_n=0$).
+> Orthogonality in the complex form:
+>
+> $$
+> \frac1{2\pi}\int_{-\pi}^{\pi}e^{i(m-n)x}\mathrm dx=\delta_{mn}.
+> $$
+>
+> **Symmetry shortcuts:** even $f$ has only cosines ($b_n=0$), odd $f$ only sines ($a_n=0$).
 
 > [!intuition] Vectors in a very long list
 > A periodic function is a vector with one component per point; the exponentials $e^{inx}$ are an **orthonormal basis** (with the inner product $\langle f,g\rangle=\frac1{2\pi}\int\bar fg$), and $c_n=\langle e^{inx},f\rangle$ is the component along the $n$-th basis vector, exactly as $v_i=\mathbf e_i\cdot\mathbf v$ in $\mathbb R^3$. All the formulae of Dirac notation ([[Dirac Algebra]]) apply: $c_n=\langle n|f\rangle$, completeness $\sum_n|n\rangle\langle n|=1$.
@@ -99,7 +115,8 @@ flowchart LR
 > *Meaning:* the lowest note carries most of the energy, and harmonics fade like $1/n$: the discontinuity makes the series converge slowly.
 
 > [!example] Sawtooth $f=x$ on $(-\pi,\pi)$
-> Odd: $b_n=\frac2\pi\int_0^\pi x\sin nx\,\mathrm dx=\frac{2(-1)^{n+1}}{n}$, so $x=2\sum_{n\ge1}\dfrac{(-1)^{n+1}}n\sin nx$. At $x=\pi/2$ this gives **Leibniz's series** $\tfrac\pi4=1-\tfrac13+\tfrac15-\cdots$. The jump at $x=\pm\pi$ (the periodic extension is discontinuous there) again gives $1/n$ decay.
+> - Odd: $b_n=\frac2\pi\int_0^\pi x\sin nx\,\mathrm dx=\frac{2(-1)^{n+1}}{n}$, so $x=2\sum_{n\ge1}\dfrac{(-1)^{n+1}}n\sin nx$.
+> - At $x=\pi/2$ this gives **Leibniz's series** $\tfrac\pi4=1-\tfrac13+\tfrac15-\cdots$. The jump at $x=\pm\pi$ (the periodic extension is discontinuous there) again gives $1/n$ decay.
 
 > [!example] Triangle wave $f=\lvert x\rvert$ on $(-\pi,\pi)$
 > Even: $a_0=\pi$, $a_n=\frac2\pi\int_0^\pi x\cos nx\,\mathrm dx=\frac{2}{\pi n^2}\big((-1)^n-1\big)=-\frac{4}{\pi n^2}$ (odd $n$), $0$ (even $n$). Here the function is continuous with only a *kink*, and the coefficients decay like $1/n^2$ (compare the square wave's $1/n$).
@@ -107,7 +124,12 @@ flowchart LR
 ### 2.3 Parseval's identity and sums you can now do
 > [!derivation] Derivation · Parseval: energy is the same in either description
 > Multiply the series by $\bar f$ and integrate (completeness lets one exchange sum and integral in $L^2$): 
-> $$\frac1{2\pi}\int_{-\pi}^{\pi}\lvert f\rvert^2\mathrm dx=\sum_{n=-\infty}^{\infty}\lvert c_n\rvert^2=\frac{a_0^2}4+\frac12\sum_{n\ge1}(a_n^2+b_n^2).$$
+> $$
+> \begin{aligned}
+> \frac1{2\pi}\int_{-\pi}^{\pi}\lvert f\rvert^2\mathrm dx&=\sum_{n=-\infty}^{\infty}\lvert c_n\rvert^2\\
+> &=\frac{a_0^2}4+\frac12\sum_{n\ge1}(a_n^2+b_n^2).
+> \end{aligned}
+> $$
 > **Check (square wave):** left side $=1$; right side $\tfrac12\sum_{\text{odd }n}16/\pi^2n^2=\tfrac8{\pi^2}\cdot\tfrac{\pi^2}8=1$ ✓ (numerically $0.9999980$ with $10^5$ terms), which *proves* $\sum_{\text{odd}}1/n^2=\pi^2/8$. **Basel problem:** for the sawtooth, $\frac1{2\pi}\int x^2\,\mathrm dx=\pi^2/3=\tfrac12\sum b_n^2=2\sum1/n^2$, so $\displaystyle\sum_{n=1}^\infty\frac1{n^2}=\frac{\pi^2}6$ (computed: $1.644932$ with $4\times10^5$ terms; $\zeta(2)=1.644934$).
 
 ### 2.4 Convergence: what the series actually does
@@ -135,7 +157,9 @@ flowchart LR
 > $$S_N(x_N)=\int_0^{\pi/2N}\frac2\pi\frac{\sin2Nx}{\sin x}\,\mathrm dx\ \xrightarrow{N\to\infty}\ \frac2\pi\int_0^{\pi}\frac{\sin u}{u}\,\mathrm du=\frac2\pi\,\mathrm{Si}(\pi)=1.17898\ldots$$
 > (substitute $u=2Nx$, $\sin x\approx x$).
 >
-> **4.** The target is $1$, so the **overshoot is $0.179$, i.e. $8.95\,\%$ of the full jump of 2**, *independent of $N$*: more terms squeeze the overshoot into a narrower region next to the jump, but never lower it. Computed values: $N=1$: $13.7\,\%$; $N=3$: $9.42\,\%$; $N=10$: $8.99\,\%$; $N=200$: $8.949\,\%$. Mean-square error tends to zero (middle and right panels) but the maximum error does not: **$L^2$ convergence is not uniform convergence.**
+> **4.** The target is $1$, so the **overshoot is $0.179$, i.e. $8.95\,\%$ of the full jump of 2**, *independent of $N$*: more terms squeeze the overshoot into a narrower region next to the jump, but never lower it.
+>
+> - Computed values: $N=1$: $13.7\,\%$; $N=3$: $9.42\,\%$; $N=10$: $8.99\,\%$; $N=200$: $8.949\,\%$. Mean-square error tends to zero (middle and right panels) but the maximum error does not: **$L^2$ convergence is not uniform convergence.**
 
 ![[fig_ft01_gibbs.png]]
 *Figure F1. Left: the first, third and tenth partial sums of the square wave. Middle: zoom at the jump; the overshoot stays at $1.179$. Right: the rms error shrinks, the peak overshoot does not (both computed).*
@@ -146,7 +170,13 @@ flowchart LR
 ## 3. The Fourier transform
 ### 3.1 From the series to the transform
 > [!derivation] Derivation · Let the period go to infinity
-> **1.** Take period $2L$: $f(x)=\sum_nc_ne^{in\pi x/L}$ with $c_n=\frac1{2L}\int_{-L}^{L}f(x)e^{-in\pi x/L}\mathrm dx$. Put $k_n=n\pi/L$, spacing $\Delta k=\pi/L$, and define $\tilde f(k)=\frac1{\sqrt{2\pi}}\int_{-L}^{L}f(x)e^{-ikx}\mathrm dx$ so that $c_n=\frac{\Delta k}{\sqrt{2\pi}}\tilde f(k_n)$ (since $\frac1{2L}=\frac{\Delta k}{2\pi}$).
+> **1.** Take period $2L$: $f(x)=\sum_nc_ne^{in\pi x/L}$ with
+>
+> $$
+> c_n=\frac1{2L}\int_{-L}^{L}f(x)e^{-in\pi x/L}\mathrm dx.
+> $$
+>
+> Put $k_n=n\pi/L$, spacing $\Delta k=\pi/L$, and define $\tilde f(k)=\frac1{\sqrt{2\pi}}\int_{-L}^{L}f(x)e^{-ikx}\mathrm dx$ so that $c_n=\frac{\Delta k}{\sqrt{2\pi}}\tilde f(k_n)$ (since $\frac1{2L}=\frac{\Delta k}{2\pi}$).
 >
 > **2.** Then
 > $$f(x)=\frac1{\sqrt{2\pi}}\sum_n\tilde f(k_n)e^{ik_nx}\Delta k\ \xrightarrow{L\to\infty}\ \frac1{\sqrt{2\pi}}\int_{-\infty}^{\infty}\tilde f(k)e^{ikx}\mathrm dk,$$
@@ -161,7 +191,17 @@ flowchart LR
 
 ### 3.3 Standard pairs (all numerically verified)
 > [!derivation] Derivation · The Gaussian: three ways to the same answer
-> Let $f=e^{-x^2/2\sigma^2}$. **(i) Complete the square:** $-\frac{x^2}{2\sigma^2}-ikx=-\frac1{2\sigma^2}(x+i\sigma^2k)^2-\frac{\sigma^2k^2}2$, shift the contour (the integrand is entire and decays), and use $\int e^{-u^2/2\sigma^2}\mathrm du=\sigma\sqrt{2\pi}$ ([[Gaussian Integral]]): $\tilde f(k)=\sigma\,e^{-\sigma^2k^2/2}$. **(ii) Differential equation:** $f'=-\frac{x}{\sigma^2}f$; transform ($x\to i\,\mathrm d/\mathrm dk$, $\mathrm d/\mathrm dx\to ik$; §3.4): $ik\tilde f=-\frac{i}{\sigma^2}\tilde f'$, i.e. $\tilde f'=-\sigma^2k\tilde f$, so $\tilde f=\tilde f(0)e^{-\sigma^2k^2/2}$ with $\tilde f(0)=\frac1{\sqrt{2\pi}}\sigma\sqrt{2\pi}=\sigma$. **(iii) Uniqueness of the shape:** the Gaussian is the only family that equals its own transform up to scale. *A narrow Gaussian in $x$ is a broad Gaussian in $k$; the width product is fixed.*
+> - Let $f=e^{-x^2/2\sigma^2}$.
+> - **(i) Complete the square:** $-\frac{x^2}{2\sigma^2}-ikx=-\frac1{2\sigma^2}(x+i\sigma^2k)^2-\frac{\sigma^2k^2}2$, shift the contour (the integrand is entire and decays), and use $\int e^{-u^2/2\sigma^2}\mathrm du=\sigma\sqrt{2\pi}$ ([[Gaussian Integral]]): $\tilde f(k)=\sigma\,e^{-\sigma^2k^2/2}$.
+> - **(ii) Differential equation:** $f'=-\frac{x}{\sigma^2}f$; transform ($x\to i\,\mathrm d/\mathrm dk$, $\mathrm d/\mathrm dx\to ik$; §3.4): $ik\tilde f=-\frac{i}{\sigma^2}\tilde f'$, i.e. $\tilde f'=-\sigma^2k\tilde f$, so $\tilde f=\tilde f(0)e^{-\sigma^2k^2/2}$ with
+>
+>   $$
+>   \begin{aligned}
+>   \tilde f(0)&=\frac1{\sqrt{2\pi}}\sigma\sqrt{2\pi}\\
+>   &=\sigma
+>   \end{aligned}.
+>   $$
+> - **(iii) Uniqueness of the shape:** the Gaussian is the only family that equals its own transform up to scale. *A narrow Gaussian in $x$ is a broad Gaussian in $k$; the width product is fixed.*
 
 | $f(x)$ | $\tilde f(k)$ | Notes |
 |---|---|---|
@@ -204,7 +244,10 @@ flowchart LR
 > **Why it matters:** a *response to a distributed input* $y=h*u$ (superposition of shifted impulse responses) becomes, in frequency space, a plain **product** $\tilde y=\sqrt{2\pi}\,\tilde h\tilde u$: the transfer function of §1. And *averaging, smoothing and blurring are convolutions*, so each acts on the spectrum as a multiplication.
 
 > [!example] A triangle is a rectangle convolved with itself
-> The density of $X_1+X_2$ for independent uniforms on $(0,1)$ is the convolution of two rectangles: a triangle with peak $1$ (checked numerically, `max = 1.000`). Up to a shift, this is the triangle of the table with $a=1$. Check with the convolution theorem: the rectangle of half-width $\tfrac12$ has transform $\sqrt{2/\pi}\,\sin(k/2)/k=\tfrac1{\sqrt{2\pi}}\mathrm{sinc}(k/2)$, and $\sqrt{2\pi}\times\big(\tfrac1{\sqrt{2\pi}}\mathrm{sinc}(k/2)\big)^2=\tfrac1{\sqrt{2\pi}}\mathrm{sinc}^2(k/2)$, which is the table entry. This is the first step of the **central limit theorem** (§9): adding variables convolves densities, i.e. multiplies characteristic functions.
+> - The density of $X_1+X_2$ for independent uniforms on $(0,1)$ is the convolution of two rectangles: a triangle with peak $1$ (checked numerically, `max = 1.000`).
+> - Up to a shift, this is the triangle of the table with $a=1$.
+> - Check with the convolution theorem: the rectangle of half-width $\tfrac12$ has transform $\sqrt{2/\pi}\,\sin(k/2)/k=\tfrac1{\sqrt{2\pi}}\mathrm{sinc}(k/2)$, and $\sqrt{2\pi}\times\big(\tfrac1{\sqrt{2\pi}}\mathrm{sinc}(k/2)\big)^2=\tfrac1{\sqrt{2\pi}}\mathrm{sinc}^2(k/2)$, which is the table entry.
+> - This is the first step of the **central limit theorem** (§9): adding variables convolves densities, i.e. multiplies characteristic functions.
 
 ### 3.5 The uncertainty principle, proved
 > [!derivation] Derivation · $\Delta x\,\Delta k\ge\tfrac12$ for any function
@@ -233,11 +276,25 @@ flowchart LR
 
 > [!derivation] Derivation · The Dirac comb, its transform, and the Poisson summation formula
 > The **comb** $\operatorname{Ш}_T(x)=\sum_{n\in\mathbb Z}\delta(x-nT)$ is periodic; its Fourier series coefficients are $c_m=\frac1T\int_{-T/2}^{T/2}\delta(x)e^{-2\pi imx/T}\mathrm dx=\frac1T$ for every $m$, so
-> $$\sum_n\delta(x-nT)=\frac1T\sum_me^{2\pi imx/T}\ \Longrightarrow\ \widetilde{\operatorname{Ш}_T}(k)=\frac{\sqrt{2\pi}}T\sum_m\delta\big(k-\tfrac{2\pi m}T\big):$$
-> **the transform of a comb of spacing $T$ is a comb of spacing $2\pi/T$**: dense sampling in $x$ $\Leftrightarrow$ sparse copies in $k$. Pairing both sides with a test function gives the **Poisson summation formula** $\sum_nf(nT)=\frac1T\sum_m\hat f(m/T)$ (with $\hat f$ in the $\nu$ convention). **Check** with $f=e^{-\pi t x^2}$ (self-dual): $\sum_ne^{-\pi tn^2}=t^{-1/2}\sum_ne^{-\pi n^2/t}$ (a Jacobi theta identity): at $t=0.7$ both sides equal $1.2221051$ (computed, 16 digits). This identity is the engine of the sampling theorem next.
+> $$
+> \begin{aligned}
+> \sum_n\delta(x-nT)&=\frac1T\sum_me^{2\pi imx/T}\ \Longrightarrow\ \widetilde{\operatorname{Ш}_T}(k)\\
+> &=\frac{\sqrt{2\pi}}T\sum_m\delta\big(k-\tfrac{2\pi m}T\big):
+> \end{aligned}
+> $$
+> - **the transform of a comb of spacing $T$ is a comb of spacing $2\pi/T$**: dense sampling in $x$ $\Leftrightarrow$ sparse copies in $k$.
+> - Pairing both sides with a test function gives the **Poisson summation formula** $\sum_nf(nT)=\frac1T\sum_m\hat f(m/T)$ (with $\hat f$ in the $\nu$ convention).
+> - **Check** with $f=e^{-\pi t x^2}$ (self-dual): $\sum_ne^{-\pi tn^2}=t^{-1/2}\sum_ne^{-\pi n^2/t}$ (a Jacobi theta identity): at $t=0.7$ both sides equal $1.2221051$ (computed, 16 digits).
+> - This identity is the engine of the sampling theorem next.
 
 > [!example] Transforms of other generalised functions
-> $\widetilde{\cos k_0x}=\sqrt{\tfrac\pi2}[\delta(k-k_0)+\delta(k+k_0)]$; the **step** $\theta(x)$ has $\tilde\theta=\frac1{\sqrt{2\pi}}\big[\pi\delta(k)+\mathrm{P}\tfrac1{ik}\big]$ ($\mathrm P$ = principal value), because $\theta=\tfrac12(1+\operatorname{sgn})$ and $\operatorname{sgn}'=2\delta$ gives $ik\,\widetilde{\operatorname{sgn}}=2/\sqrt{2\pi}$. The $1/k$ tail of the step's transform is the same slow decay as the square wave's coefficients.
+> $\widetilde{\cos k_0x}=\sqrt{\tfrac\pi2}[\delta(k-k_0)+\delta(k+k_0)]$; the **step** $\theta(x)$ has $\tilde\theta=\frac1{\sqrt{2\pi}}\big[\pi\delta(k)+\mathrm{P}\tfrac1{ik}\big]$ ($\mathrm P$ = principal value), because $\theta=\tfrac12(1+\operatorname{sgn})$ and $\operatorname{sgn}'=2\delta$ gives
+>
+> $$
+> ik\,\widetilde{\operatorname{sgn}}=2/\sqrt{2\pi}.
+> $$
+>
+> The $1/k$ tail of the step's transform is the same slow decay as the square wave's coefficients.
 
 ## 5. Sampling, aliasing, the DFT and the FFT
 ### 5.1 The sampling theorem
@@ -251,7 +308,8 @@ flowchart LR
 > **3.** The folding rule: apparent frequency $=\big\lvert\nu-f_s\,\mathrm{round}(\nu/f_s)\big\rvert$ (the **Nyquist frequency** $f_s/2$ is the largest frequency that survives).
 
 > [!example] A 9 Hz wave sampled at 10 Hz masquerades as 1 Hz
-> $\sin(2\pi\cdot9\,t_n)$ at $t_n=n/10$ equals $-\sin(2\pi\cdot1\,t_n)$ for every $n$ (since $9=10-1$): the samples cannot tell the two apart. The numerical FFT of the samples has its peak at **1.0 Hz** (checked). *Wagon wheels look like they turn backwards in films for the same reason.*
+> - $\sin(2\pi\cdot9\,t_n)$ at $t_n=n/10$ equals $-\sin(2\pi\cdot1\,t_n)$ for every $n$ (since $9=10-1$): the samples cannot tell the two apart.
+> - The numerical FFT of the samples has its peak at **1.0 Hz** (checked). *Wagon wheels look like they turn backwards in films for the same reason.*
 
 > [!example] A DEM is a sampled landscape
 > A grid of spacing $\Delta=30$ m has a Nyquist wavelength of $2\Delta=60$ m. A real ridge–valley pattern of wavelength $40$ m is aliased: $1/\lambda_a=1/30-1/40=1/120$, i.e. it appears as a spurious **$120$ m** undulation (computed). This is the Fourier explanation of why slope and curvature from a coarse DEM are wrong ([[LS03 Digital Elevation Models and Terrain Analysis]]: the $\operatorname{sinc}(k\Delta)$ attenuation of finite differences is the transfer function of the stencil) and why a DEM should be low-pass filtered *before* subsampling, never after.
@@ -263,15 +321,23 @@ flowchart LR
 > [!definition] Definition
 > For $N$ samples $x_0,\ldots,x_{N-1}$ taken at spacing $T$ over a record of duration $\mathcal T=NT$:
 > $$X_m=\sum_{n=0}^{N-1}x_n\,e^{-2\pi imn/N},\qquad x_n=\frac1N\sum_{m=0}^{N-1}X_me^{+2\pi imn/N}.$$
-> $X_m$ is the amplitude at frequency $\nu_m=m/\mathcal T$ (resolution $\Delta\nu=1/\mathcal T$; $m>N/2$ are the negative frequencies); **the DFT is the Fourier series of the periodic extension of the record**. In matrix form $X=Fx$ with $F_{mn}=\omega^{mn}$, $\omega=e^{-2\pi i/N}$, and $FF^\dagger=N\,\mathbf 1$ (columns orthogonal; checked for $N=8$: `True`). The **convolution theorem** is for *cyclic* convolution: $\mathrm{IDFT}(X\cdot Y)=x\circledast y$ (checked); to get ordinary convolution pad with zeros.
+> - $X_m$ is the amplitude at frequency $\nu_m=m/\mathcal T$ (resolution $\Delta\nu=1/\mathcal T$; $m>N/2$ are the negative frequencies); **the DFT is the Fourier series of the periodic extension of the record**.
+> - In matrix form $X=Fx$ with $F_{mn}=\omega^{mn}$, $\omega=e^{-2\pi i/N}$, and $FF^\dagger=N\,\mathbf 1$ (columns orthogonal; checked for $N=8$: `True`).
+> - The **convolution theorem** is for *cyclic* convolution: $\mathrm{IDFT}(X\cdot Y)=x\circledast y$ (checked); to get ordinary convolution pad with zeros.
 
 ### 5.3 The FFT
 > [!intuition] Why it is called "fast"
-> Evaluating $N$ sums of $N$ terms costs $N^2$ operations. The Cooley–Tukey idea: for even $N$ split the sum into even and odd samples, $X_m=E_m+\omega^mO_m$, where $E,O$ are DFTs of length $N/2$ (and they repeat with period $N/2$, so each is computed once). Recursing gives $\log_2N$ levels each costing $N$: **$N\log_2N$ operations**. For $N=2^{10}$ the speed-up over the direct sum is $102$; for $N=2^{20}\approx10^6$ it is **52 429** ($1.1\times10^{12}$ versus $2.1\times10^{7}$ operations). The FFT is what makes spectral methods, convolution of large images and DEM filtering practical.
+> - Evaluating $N$ sums of $N$ terms costs $N^2$ operations.
+> - The Cooley–Tukey idea: for even $N$ split the sum into even and odd samples, $X_m=E_m+\omega^mO_m$, where $E,O$ are DFTs of length $N/2$ (and they repeat with period $N/2$, so each is computed once).
+> - Recursing gives $\log_2N$ levels each costing $N$: **$N\log_2N$ operations**.
+> - For $N=2^{10}$ the speed-up over the direct sum is $102$; for $N=2^{20}\approx10^6$ it is **52 429** ($1.1\times10^{12}$ versus $2.1\times10^{7}$ operations).
+> - The FFT is what makes spectral methods, convolution of large images and DEM filtering practical.
 
 ### 5.4 Practical spectral analysis
 > [!example] Leakage and windows
-> A record of finite length is the true signal multiplied by a **rectangular window**; by the convolution theorem its spectrum is the true spectrum convolved with the window's transform, a sinc with side-lobes. A strong tone therefore **leaks** into neighbouring bins and can bury a weak tone nearby. The highest side-lobe of the rectangular window is $-13.3$ dB; tapering the record smoothly to zero (**Hann** window) lowers it to $-31.5$ dB (computed) at the cost of a wider main lobe (poorer resolution): the same Gibbs/sharpness trade-off as in §2.5.
+> - A record of finite length is the true signal multiplied by a **rectangular window**; by the convolution theorem its spectrum is the true spectrum convolved with the window's transform, a sinc with side-lobes.
+> - A strong tone therefore **leaks** into neighbouring bins and can bury a weak tone nearby.
+> - The highest side-lobe of the rectangular window is $-13.3$ dB; tapering the record smoothly to zero (**Hann** window) lowers it to $-31.5$ dB (computed) at the cost of a wider main lobe (poorer resolution): the same Gibbs/sharpness trade-off as in §2.5.
 
 ![[fig_ft05_window.png]]
 *Figure F5. A strong tone at 20.3 cycles per record and a weak one ($-40$ dB) at 27. With the rectangular window the weak tone is lost in the side-lobes; with a Hann window it is visible.*
@@ -292,13 +358,18 @@ flowchart LR
 
 ## 6. Fourier methods for differential equations
 > [!key] The master recipe
-> For a **linear, constant-coefficient** equation, transform in the translation-invariant variable. Each term $\partial_x^n$ becomes $(ik)^n$, so the PDE becomes an **ODE in the other variable for each $k$**, solved independently ("mode by mode"). The $k$-dependence of the solution's time behaviour, $e^{-i\omega(k)t}$, is the **dispersion relation** $\omega(k)$, which contains all the physics.
+> - For a **linear, constant-coefficient** equation, transform in the translation-invariant variable.
+> - Each term $\partial_x^n$ becomes $(ik)^n$, so the PDE becomes an **ODE in the other variable for each $k$**, solved independently ("mode by mode").
+> - The $k$-dependence of the solution's time behaviour, $e^{-i\omega(k)t}$, is the **dispersion relation** $\omega(k)$, which contains all the physics.
 
 ### 6.1 Diffusion
 > [!derivation] Derivation · The heat/hillslope equation $\partial_tu=D\,\partial_x^2u$
 > Transform in $x$: $\partial_t\tilde u=-Dk^2\tilde u$, so $\tilde u(k,t)=\tilde u(k,0)\,e^{-Dk^2t}$: **every mode decays at its own rate $Dk^2$, short wavelengths first.** Multiplying by $e^{-Dk^2t}$ is convolving with the transform of that Gaussian, which is again a Gaussian,
 > $$u(x,t)=\int G(x-y,t)\,u(y,0)\,\mathrm dy,\qquad G=\frac1{\sqrt{4\pi Dt}}\,e^{-x^2/4Dt}\qquad(\sigma^2=2Dt).$$
-> A delta-function initial condition spreads into this **Gaussian kernel**; any initial shape is a superposition of such spreading spikes. *Numbers:* a sinusoidal hillslope of wavelength $\lambda$ decays with time constant $\tau=1/Dk^2=\lambda^2/4\pi^2D$; for $D=0.01\ \mathrm{m^2yr^{-1}}$: $\lambda=10$ m: $253$ yr; $\lambda=100$ m: **$2.5\times10^4$ yr**; $\lambda=1$ km: $2.5\times10^6$ yr (computed). A Gaussian ridge of initial width $5$ m spreads to $15$ m after $10^4$ yr ($\sigma^2=\sigma_0^2+2Dt$); a spectral (FFT) solution reproduced the analytic Gaussian to $10^{-16}$. **This is the quantitative content of "diffusion smooths short wavelengths faster"** used for hillslopes in [[LS12 Hillslope Transport and the Diffusion Equation]], for heat in [[Thermodynamics and Statistical Mechanics - Course Map]] (the erf solution of half-space cooling is the integral of this kernel) and for the relaxation time of [[Relaxation Time]] ($\tau\propto\lambda^2$).
+> - A delta-function initial condition spreads into this **Gaussian kernel**; any initial shape is a superposition of such spreading spikes.
+> - *Numbers:* a sinusoidal hillslope of wavelength $\lambda$ decays with time constant $\tau=1/Dk^2=\lambda^2/4\pi^2D$; for $D=0.01\ \mathrm{m^2yr^{-1}}$: $\lambda=10$ m: $253$ yr; $\lambda=100$ m: **$2.5\times10^4$ yr**; $\lambda=1$ km: $2.5\times10^6$ yr (computed).
+> - A Gaussian ridge of initial width $5$ m spreads to $15$ m after $10^4$ yr ($\sigma^2=\sigma_0^2+2Dt$); a spectral (FFT) solution reproduced the analytic Gaussian to $10^{-16}$.
+> - **This is the quantitative content of "diffusion smooths short wavelengths faster"** used for hillslopes in [[LS12 Hillslope Transport and the Diffusion Equation]], for heat in [[Thermodynamics and Statistical Mechanics - Course Map]] (the erf solution of half-space cooling is the integral of this kernel) and for the relaxation time of [[Relaxation Time]] ($\tau\propto\lambda^2$).
 
 ### 6.2 Waves and dispersion
 > [!derivation] Derivation · Phase and group velocity
@@ -326,7 +397,10 @@ flowchart LR
 > [!definition] Definition and region of convergence
 > For $f(t)$ defined for $t\ge0$ (a signal that *starts* at $t=0$):
 > $$F(s)=\mathcal L\{f\}(s)=\int_0^\infty f(t)\,e^{-st}\,\mathrm dt,\qquad s=\sigma+i\omega\in\mathbb C.$$
-> The integral converges for $\operatorname{Re}s>\sigma_a$ (the **abscissa of convergence**; if $\lvert f\rvert\le Me^{\sigma_at}$, any $\operatorname{Re}s>\sigma_a$ works). The weight $e^{-\sigma t}$ **tames growth**: $e^{3t}$ has no Fourier transform but has $\mathcal L=1/(s-3)$ for $\operatorname{Re}s>3$. Setting $\sigma=0$ ($s=i\omega$) in $F(s)$ gives the Fourier transform of $f(t)\theta(t)$ *provided* the abscissa is negative (the signal decays). **Laplace is Fourier with a built-in convergence factor and a built-in starting time:** the right tool for *initial-value problems* ("a system is switched on at $t=0$ with given initial conditions").
+> - The integral converges for $\operatorname{Re}s>\sigma_a$ (the **abscissa of convergence**; if $\lvert f\rvert\le Me^{\sigma_at}$, any $\operatorname{Re}s>\sigma_a$ works).
+> - The weight $e^{-\sigma t}$ **tames growth**: $e^{3t}$ has no Fourier transform but has $\mathcal L=1/(s-3)$ for $\operatorname{Re}s>3$.
+> - Setting $\sigma=0$ ($s=i\omega$) in $F(s)$ gives the Fourier transform of $f(t)\theta(t)$ *provided* the abscissa is negative (the signal decays).
+> - **Laplace is Fourier with a built-in convergence factor and a built-in starting time:** the right tool for *initial-value problems* ("a system is switched on at $t=0$ with given initial conditions").
 
 > [!intuition] Fourier versus Laplace in one line
 > Fourier asks "which pure oscillations make up this signal for all time?"; Laplace asks "which **oscillating-and-growing-or-decaying** modes, $e^{(\sigma+i\omega)t}$, does the system respond with after being switched on?", the right question when stability or decay matters.
@@ -372,15 +446,22 @@ flowchart LR
 
 ### 7.5 Solving ODEs: three worked examples from this vault
 > [!example] (a) Relaxation, again ([[LS01 Landscapes as Physical Systems]], [[Relaxation Time]])
-> $\tau\dot z+z=A\,\theta(t)$, $z(0)=0$. Transform: $\tau sZ+Z=A/s$, so $Z=\dfrac A{s(\tau s+1)}=A\Big[\dfrac1s-\dfrac1{s+1/\tau}\Big]$ and $z(t)=A(1-e^{-t/\tau})$: the step response, 63 % complete at $t=\tau$. The transfer function is $H(s)=1/(1+\tau s)$ with a single **pole at $s=-1/\tau$**: *the relaxation time is minus the inverse of the pole.* On the imaginary axis $\lvert H(i\omega)\rvert=1/\sqrt{1+\omega^2\tau^2}$, the low-pass filter ($\tau=10^6$ yr, 41 kyr forcing: $0.0065$, phase $89.6^\circ$, as in LS01).
+> - $\tau\dot z+z=A\,\theta(t)$, $z(0)=0$.
+> - Transform: $\tau sZ+Z=A/s$, so $Z=\dfrac A{s(\tau s+1)}=A\Big[\dfrac1s-\dfrac1{s+1/\tau}\Big]$ and $z(t)=A(1-e^{-t/\tau})$: the step response, 63 % complete at $t=\tau$.
+> - The transfer function is $H(s)=1/(1+\tau s)$ with a single **pole at $s=-1/\tau$**: *the relaxation time is minus the inverse of the pole.* On the imaginary axis $\lvert H(i\omega)\rvert=1/\sqrt{1+\omega^2\tau^2}$, the low-pass filter ($\tau=10^6$ yr, 41 kyr forcing: $0.0065$, phase $89.6^\circ$, as in LS01).
 
 > [!example] (b) A Maxwell viscoelastic material, solved by Laplace ([[LS02 Mechanics and Mathematics Toolkit]])
-> Model: $\dot\varepsilon=\dot\sigma/G+\sigma/\eta$. **Stress relaxation** (strain step $\varepsilon(t)=\varepsilon_0\theta(t)$, so $\tilde\varepsilon=\varepsilon_0/s$ and $\dot\varepsilon\to s\tilde\varepsilon=\varepsilon_0$): transforming the model gives $s\tilde\varepsilon=\tilde\sigma\,(s/G+1/\eta)$, hence $\tilde\sigma=\dfrac{G\varepsilon_0}{s+G/\eta}$ and $\sigma(t)=G\varepsilon_0e^{-t/\tau_M}$ with $\tau_M=\eta/G$. **Creep** (stress step $\sigma_0$): $\tilde\varepsilon=\sigma_0\big(\frac1{Gs}+\frac1{\eta s^2}\big)$, so $\varepsilon(t)=\sigma_0\big(\frac1G+\frac t\eta\big)$: an instantaneous elastic jump followed by steady viscous flow. The single pole at $-1/\tau_M$ is why the mantle ($\tau_M\approx450$ yr) behaves elastically for seismic waves and as a fluid for ice-age rebound.
+> - Model: $\dot\varepsilon=\dot\sigma/G+\sigma/\eta$.
+> - **Stress relaxation** (strain step $\varepsilon(t)=\varepsilon_0\theta(t)$, so $\tilde\varepsilon=\varepsilon_0/s$ and $\dot\varepsilon\to s\tilde\varepsilon=\varepsilon_0$): transforming the model gives $s\tilde\varepsilon=\tilde\sigma\,(s/G+1/\eta)$, hence $\tilde\sigma=\dfrac{G\varepsilon_0}{s+G/\eta}$ and $\sigma(t)=G\varepsilon_0e^{-t/\tau_M}$ with $\tau_M=\eta/G$.
+> - **Creep** (stress step $\sigma_0$): $\tilde\varepsilon=\sigma_0\big(\frac1{Gs}+\frac1{\eta s^2}\big)$, so $\varepsilon(t)=\sigma_0\big(\frac1G+\frac t\eta\big)$: an instantaneous elastic jump followed by steady viscous flow.
+> - The single pole at $-1/\tau_M$ is why the mantle ($\tau_M\approx450$ yr) behaves elastically for seismic waves and as a fluid for ice-age rebound.
 
 > [!example] (c) The damped, driven oscillator and resonance ([[QM05 The Harmonic Oscillator]], [[Waves - Course Map]])
 > $\ddot x+2\zeta\omega_0\dot x+\omega_0^2x=\omega_0^2u(t)$, rest initially. $X=\dfrac{\omega_0^2}{s^2+2\zeta\omega_0s+\omega_0^2}\,U$, with poles
 > $$s_\pm=-\zeta\omega_0\pm i\omega_0\sqrt{1-\zeta^2}\quad(\zeta<1).$$
-> *Underdamped* ($\zeta<1$): oscillation at $\omega_d=\omega_0\sqrt{1-\zeta^2}$ inside an envelope $e^{-\zeta\omega_0t}$; the **step response overshoots by $e^{-\pi\zeta/\sqrt{1-\zeta^2}}$**: $\zeta=0.1$: $73\%$; $0.2$: $52.7\%$; $0.5$: $16.3\%$; $0.707$: $4.3\%$; $\zeta\ge1$: none (all checked against numerical step responses to four digits). *Critically damped* ($\zeta=1$): double pole at $-\omega_0$, $x\propto1-(1+\omega_0t)e^{-\omega_0t}$. *Overdamped*: two real poles, the slow one dominates. **Resonance:** the frequency response $\lvert H(i\omega)\rvert=\omega_0^2/\lvert\omega_0^2-\omega^2+2i\zeta\omega_0\omega\rvert$ peaks near $\omega_0$ for small $\zeta$ (the orange curve in Fig. F8).
+> - *Underdamped* ($\zeta<1$): oscillation at $\omega_d=\omega_0\sqrt{1-\zeta^2}$ inside an envelope $e^{-\zeta\omega_0t}$; the **step response overshoots by $e^{-\pi\zeta/\sqrt{1-\zeta^2}}$**: $\zeta=0.1$: $73\%$; $0.2$: $52.7\%$; $0.5$: $16.3\%$; $0.707$: $4.3\%$; $\zeta\ge1$: none (all checked against numerical step responses to four digits).
+> - *Critically damped* ($\zeta=1$): double pole at $-\omega_0$, $x\propto1-(1+\omega_0t)e^{-\omega_0t}$. *Overdamped*: two real poles, the slow one dominates.
+> - **Resonance:** the frequency response $\lvert H(i\omega)\rvert=\omega_0^2/\lvert\omega_0^2-\omega^2+2i\zeta\omega_0\omega\rvert$ peaks near $\omega_0$ for small $\zeta$ (the orange curve in Fig. F8).
 
 ### 7.6 Transfer functions, poles and stability
 > [!derivation] Derivation · Everything about a linear system is in its poles
@@ -394,11 +475,16 @@ flowchart LR
 *Figure F8. Left: poles of $1/(s^2+2\zeta s+1)$ for three damping ratios (all in the left half-plane = stable). Middle: the corresponding step responses with the predicted overshoot. Right: frequency responses $\lvert H(i\omega)\rvert$: the first-order relaxation filter of LS01 and the second-order oscillator with a resonant peak for small $\zeta$.*
 
 > [!example] Critical slowing down: a pole creeping to the imaginary axis ([[Bistability and Tipping Points]])
-> Near a tipping point (fold bifurcation) the single dominant eigenvalue $s=-(1-r)/\tau_0$ approaches $0$ as the control parameter $r\to1$. The relaxation time $1/\lvert s\rvert=\tau_0/(1-r)$ **diverges**: it is $2\tau_0$ at $1-r=0.5$, $10\tau_0$ at $0.1$, $100\tau_0$ at $0.01$ (computed). Hence the early-warning signals of a system approaching a tipping point (slower recovery from perturbations, higher variance and autocorrelation) are simply *the pole approaching the origin*. Observing a climate or ecosystem time series recover ever more slowly is observing $\operatorname{Re}s\to0^-$.
+> - Near a tipping point (fold bifurcation) the single dominant eigenvalue $s=-(1-r)/\tau_0$ approaches $0$ as the control parameter $r\to1$.
+> - The relaxation time $1/\lvert s\rvert=\tau_0/(1-r)$ **diverges**: it is $2\tau_0$ at $1-r=0.5$, $10\tau_0$ at $0.1$, $100\tau_0$ at $0.01$ (computed).
+> - Hence the early-warning signals of a system approaching a tipping point (slower recovery from perturbations, higher variance and autocorrelation) are simply *the pole approaching the origin*.
+> - Observing a climate or ecosystem time series recover ever more slowly is observing $\operatorname{Re}s\to0^-$.
 
 ### 7.7 Green's functions and the delta function
 > [!key] The impulse response is the Green's function
-> $\mathcal L\{\delta\}=1$, so $H(s)$ *is* the transform of the system's response to a unit impulse; the response to an arbitrary forcing is $y(t)=\int_0^th(t-t')u(t')\,\mathrm dt'$ (convolution = Laplace product). In space the same idea gives the **Green's function** of a PDE: the diffusion kernel $G$ of §6.1 is the response to a point source, and any source distribution is superposed. *Causality* ($h(t)=0$ for $t<0$) is what makes the Laplace transform analytic in a right half-plane; it is also the content of the Kramers–Kronig relations linking the real and imaginary parts of a response function.
+> - $\mathcal L\{\delta\}=1$, so $H(s)$ *is* the transform of the system's response to a unit impulse; the response to an arbitrary forcing is $y(t)=\int_0^th(t-t')u(t')\,\mathrm dt'$ (convolution = Laplace product).
+> - In space the same idea gives the **Green's function** of a PDE: the diffusion kernel $G$ of §6.1 is the response to a point source, and any source distribution is superposed.
+> - *Causality* ($h(t)=0$ for $t<0$) is what makes the Laplace transform analytic in a right half-plane; it is also the content of the Kramers–Kronig relations linking the real and imaginary parts of a response function.
 
 ## 8. Fourier, Laplace and their relatives
 | Transform | Kernel | Domain | Best for |
@@ -415,7 +501,9 @@ flowchart LR
 ## 9. Link to probability: characteristic functions and the CLT
 > [!derivation] Derivation · The characteristic function is a Fourier transform; the MGF is a Laplace transform
 > For a random variable $X$ with density $f$: the **characteristic function** $\varphi_X(t)=E[e^{itX}]=\int f(x)e^{itx}\mathrm dx$ is (up to $\sqrt{2\pi}$ and the sign convention) the Fourier transform of the density, and it **always exists**; the **moment-generating function** $M_X(t)=E[e^{tX}]$ is the (two-sided) Laplace transform at $s=-t$ and may not exist ([[Moment Generating Function]]). *Check:* for the exponential density $\lambda e^{-\lambda x}$, $\mathcal L(s)=\lambda/(\lambda+s)$ and $M(t)=\lambda/(\lambda-t)$ ✓ (numerical integral $0.60606=2/3.3$). Properties inherited from §3.4: $\varphi_{X+Y}=\varphi_X\varphi_Y$ **for independent $X,Y$ (convolution theorem)**; $\varphi_{aX+b}(t)=e^{ibt}\varphi_X(at)$; moments are derivatives at $0$ ($E[X^n]=i^{-n}\varphi^{(n)}(0)$); a density is recovered by the inversion formula; the Gaussian is its own transform up to scale, so **a sum of independent normals is normal** ([[Normal Distribution]]).
-> **The central limit theorem in three lines.** Let $X_i$ be i.i.d. with mean 0 and variance 1; then $\varphi_{S_n/\sqrt n}(t)=\big[\varphi(t/\sqrt n)\big]^n$ and, by Taylor, $\varphi(u)=1-\tfrac12u^2+o(u^2)$, so $\big[1-\tfrac{t^2}{2n}+o(1/n)\big]^n\to e^{-t^2/2}$, which is the characteristic function of the standard normal ([[Central Limit Theorem]]). **Numerical check:** $X$ uniform with variance 1 has $\varphi(u)=\mathrm{sinc}(\sqrt3u)$; for $n=10$, $t=1$: $\varphi(t/\sqrt{10})^{10}=0.60345$ against $e^{-1/2}=0.60653$ (0.5 % apart after only ten terms). *Why Cauchy variables do not obey it:* $\varphi(t)=e^{-\lvert t\rvert}$ is not smooth at 0, so there is no second-moment Taylor term; the sum of $n$ Cauchys scaled by $1/n$ is again Cauchy.
+> - **The central limit theorem in three lines.** Let $X_i$ be i.i.d. with mean 0 and variance 1; then $\varphi_{S_n/\sqrt n}(t)=\big[\varphi(t/\sqrt n)\big]^n$ and, by Taylor, $\varphi(u)=1-\tfrac12u^2+o(u^2)$, so $\big[1-\tfrac{t^2}{2n}+o(1/n)\big]^n\to e^{-t^2/2}$, which is the characteristic function of the standard normal ([[Central Limit Theorem]]).
+> - **Numerical check:** $X$ uniform with variance 1 has $\varphi(u)=\mathrm{sinc}(\sqrt3u)$; for $n=10$, $t=1$: $\varphi(t/\sqrt{10})^{10}=0.60345$ against $e^{-1/2}=0.60653$ (0.5 % apart after only ten terms).
+> - *Why Cauchy variables do not obey it:* $\varphi(t)=e^{-\lvert t\rvert}$ is not smooth at 0, so there is no second-moment Taylor term; the sum of $n$ Cauchys scaled by $1/n$ is again Cauchy.
 
 ## 10. Where these transforms are used in the vault
 | Subject | Where | What the transform does there |

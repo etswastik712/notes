@@ -18,7 +18,9 @@ tags: [subject/analysis, type/chapter, taught, extra/book, extra/beyond, src/lec
 <span class="scope-taught">taught (a little)</span> <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!warning] Scope of this chapter
-> The lecture notes in the folder (Lectures 17–20, Assignments 1–8) use the real numbers only **in passing**: decimal expansions and the geometric series in Lecture 19, "$\mathbb R$ is complete", intervals and the uncountability of $\mathbb R$. **No lecture or assignment treats sequences, limits or completeness theorems.** This chapter is therefore 🟡: it follows the AI-written `proofs-prems-topo.pdf` (Part IV ch. 15 and Part V ch. 16, proofs checked) and standard texts. Ask the instructor whether analysis of sequences is part of this course.
+> - The lecture notes in the folder (Lectures 17–20, Assignments 1–8) use the real numbers only **in passing**: decimal expansions and the geometric series in Lecture 19, "$\mathbb R$ is complete", intervals and the uncountability of $\mathbb R$.
+> - **No lecture or assignment treats sequences, limits or completeness theorems.** This chapter is therefore 🟡: it follows the AI-written `proofs-prems-topo.pdf` (Part IV ch. 15 and Part V ch. 16, proofs checked) and standard texts.
+> - Ask the instructor whether analysis of sequences is part of this course.
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
 > 🟢 **Used in class** ([[Countable-Uncountable-sets.pdf#page=4|Lecture 19]]): decimal expansions as convergent series (the partial sums $1-10^{-n}\to1$), $0.4999\dots=0.5000\dots$, geometric series, "$\mathbb R$ is complete", intervals $(a,b)$.
@@ -79,7 +81,9 @@ The rationals $1,\tfrac32,\tfrac{17}{12},\tfrac{577}{408},\tfrac{665857}{470832}
 > Every nonempty set that is bounded above has a *least* upper bound in $\mathbb R$. This one property separates $\mathbb R$ from $\mathbb Q$ and is behind every theorem of calculus.
 
 > [!key] Completeness (least-upper-bound property)
-> An ordered field $F$ is **complete** if every non-empty subset $S\subseteq F$ that is bounded above has a **least upper bound** $\sup S$ in $F$ (the lub of PA03). $\mathbb R$ is *the* complete ordered field: any two complete ordered fields are isomorphic by a unique order- and field-isomorphism. Similarly every non-empty set bounded below has an infimum.
+> - An ordered field $F$ is **complete** if every non-empty subset $S\subseteq F$ that is bounded above has a **least upper bound** $\sup S$ in $F$ (the lub of PA03).
+> - $\mathbb R$ is *the* complete ordered field: any two complete ordered fields are isomorphic by a unique order- and field-isomorphism.
+> - Similarly every non-empty set bounded below has an infimum.
 
 > [!key] Dedekind cuts (the construction)
 > A **cut** is a set $\alpha\subseteq\mathbb Q$ with (i) $\varnothing\ne\alpha\ne\mathbb Q$; (ii) $p\in\alpha,\ q<p\Rightarrow q\in\alpha$; (iii) $\alpha$ has no greatest element. Let $\mathbb R$ be the set of cuts ordered by $\alpha<\beta\iff\alpha\subsetneq\beta$. The rational $q$ is the cut $q^*=\{p:p<q\}$; $\sqrt2$ is the cut $\{p\in\mathbb Q:p\le0\ \text{or}\ p^2<2\}$, which is not of the form $q^*$: it fills the hole of §1.
@@ -95,7 +99,9 @@ The rationals $1,\tfrac32,\tfrac{17}{12},\tfrac{577}{408},\tfrac{665857}{470832}
 > If $\mathbb N$ were bounded above, $s=\sup\mathbb N$ exists; $s-1$ is not an upper bound, so some $n>s-1$, and $n+1>s$ with $n+1\in\mathbb N$: contradiction.
 
 > [!key] Density of $\mathbb Q$
-> For $x>0$ there is $n$ with $\frac1n<x$; and between any two reals $x<y$ there is a rational. *Proof.* Choose $n$ with $n(y-x)>1$, let $m$ be the least integer with $m>nx$ (well-ordering); then $m-1\le nx<m\le nx+1<ny$, so $x<\frac mn<y$. Likewise there is an irrational between any two reals (add $\sqrt2/N$ to a rational).
+> - For $x>0$ there is $n$ with $\frac1n<x$; and between any two reals $x<y$ there is a rational.
+> - *Proof.* Choose $n$ with $n(y-x)>1$, let $m$ be the least integer with $m>nx$ (well-ordering); then $m-1\le nx<m\le nx+1<ny$, so $x<\frac mn<y$.
+> - Likewise there is an irrational between any two reals (add $\sqrt2/N$ to a rational).
 
 > [!derivation] Derivation · Square roots exist
 > **1.** For $a>0$ let $S=\{t>0:t^2<a\}$. $S\ne\varnothing$ ($t=\frac a{1+a}<1$ and $t^2<t<a$) and is bounded above by $1+a$.
@@ -124,10 +130,17 @@ A **sequence** in $X$ is a function $\mathbb N\to X$, $n\mapsto x_n$ (a definiti
 
 > [!key] The $\varepsilon$–$N$ definition
 > $x_n\to L$ iff $\ \forall\varepsilon>0\ \exists N\in\mathbb N\ \forall n\ge N:\ |x_n-L|<\varepsilon$.
-> **Negation (PA01):** $x_n\not\to L$ iff $\exists\varepsilon>0\ \forall N\ \exists n\ge N:\ |x_n-L|\ge\varepsilon$. A sequence **diverges** if it converges to no $L$. It is **bounded** if $\exists M\,\forall n\,|x_n|\le M$ and **Cauchy** if $\forall\varepsilon>0\,\exists N\,\forall m,n\ge N:\ |x_m-x_n|<\varepsilon$.
+> - **Negation (PA01):** $x_n\not\to L$ iff $\exists\varepsilon>0\ \forall N\ \exists n\ge N:\ |x_n-L|\ge\varepsilon$.
+> - A sequence **diverges** if it converges to no $L$.
+> - It is **bounded** if $\exists M\,\forall n\,|x_n|\le M$ and **Cauchy** if $\forall\varepsilon>0\,\exists N\,\forall m,n\ge N:\ |x_m-x_n|<\varepsilon$.
 
 > [!example] A limit from the definition
-> $x_n=\frac{3n+1}{n+2}\to3$: $\big|\frac{3n+1}{n+2}-3\big|=\frac5{n+2}<\varepsilon\iff n>\frac5\varepsilon-2$. Take $N>\frac5\varepsilon$. E.g. $\varepsilon=10^{-3}$ needs $n>4998$ (indeed $x_{10^6}=2.999995$). And $(-1)^n$ diverges: for any candidate $L$ take $\varepsilon=\tfrac12$; the terms $\pm1$ cannot both be within $\tfrac12$ of $L$.
+> - $x_n=\frac{3n+1}{n+2}\to3$:
+>
+>   $$
+>   \big|\frac{3n+1}{n+2}-3\big|=\frac5{n+2}<\varepsilon\iff n>\frac5\varepsilon-2.
+>   $$
+> - Take $N>\frac5\varepsilon$. E.g. $\varepsilon=10^{-3}$ needs $n>4998$ (indeed $x_{10^6}=2.999995$). And $(-1)^n$ diverges: for any candidate $L$ take $\varepsilon=\tfrac12$; the terms $\pm1$ cannot both be within $\tfrac12$ of $L$.
 
 > [!key] Limit laws
 > If $x_n\to a$ and $y_n\to b$: (a) limits are **unique**; (b) $(x_n)$ is **bounded**; (c) $x_n+y_n\to a+b$, $x_ny_n\to ab$; (d) $x_n\le y_n\ \forall n\Rightarrow a\le b$; (e) **squeeze**: $x_n\le z_n\le y_n$ and $a=b$ give $z_n\to a$.
@@ -160,7 +173,8 @@ A **sequence** in $X$ is a function $\mathbb N\to X$, $n\mapsto x_n$ (a definiti
 > $\bigcap_{n}[0,\tfrac1n]=\{0\}$ but $\bigcap_n(0,\tfrac1n)=\varnothing$ (nested open intervals can shrink to nothing). Completeness (via sup) delivers a point only in the closed case; this is the seed of **compactness** ([[PA07 Metric and Topological Spaces]]).
 
 > [!note] The equivalences
-> Each of least-upper-bound, monotone convergence (with Archimedean), nested intervals (with Archimedean) and Cauchy completeness (with Archimedean) characterises $\mathbb R$ among Archimedean ordered fields. $\mathbb Q$ satisfies none of them ($1,1.4,1.41,\dots$ is Cauchy without a limit). Without the Archimedean property some are strictly weaker.
+> - Each of least-upper-bound, monotone convergence (with Archimedean), nested intervals (with Archimedean) and Cauchy completeness (with Archimedean) characterises $\mathbb R$ among Archimedean ordered fields.
+> - $\mathbb Q$ satisfies none of them ($1,1.4,1.41,\dots$ is Cauchy without a limit). Without the Archimedean property some are strictly weaker.
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: The ε–δ game: continuity and limits made visible

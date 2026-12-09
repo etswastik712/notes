@@ -25,7 +25,8 @@ tags: [subject/climate, type/concept, taught, extra/book, src/suhas-post, status
 - Valid when the Rossby number is small, away from the ground and from the equator ([[Rossby Number]]).
 - Example: 4 hPa per 300 km at 45° N gives 10.8 m s⁻¹.
 
-Details, figures and exercises in [[CL13 Horizontal Motion - Geostrophic Balance and Friction]]. Ingredients: [[Pressure Gradient Force]], [[Coriolis Parameter]], [[Coriolis Force]]. Departures: [[Planetary Boundary Layer and Friction]], [[Cyclones and Anticyclones]] (curvature).
+- Details, figures and exercises in [[CL13 Horizontal Motion - Geostrophic Balance and Friction]]. Ingredients: [[Pressure Gradient Force]], [[Coriolis Parameter]], [[Coriolis Force]].
+- Departures: [[Planetary Boundary Layer and Friction]], [[Cyclones and Anticyclones]] (curvature).
 
 ## Linked from
 ```dataview

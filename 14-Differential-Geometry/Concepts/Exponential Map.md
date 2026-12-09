@@ -17,12 +17,15 @@ tags: [subject/diff-geometry, type/concept, taught, extra/book, src/lecture-note
 > 🟡 **extra · book:** [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=537|Lee Prop. 20.8, p. 519]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=539|Lee Prop. 20.9, p. 521]].
 
 > [!definition] Definition
-> $\exp X=\gamma_X(1)$; $\exp sX=\gamma_X(s)$. Smooth; $\exp(s+t)X=\exp sX\exp tX$; $(\exp X)^{-1}=\exp(-X)$; $d\exp_0=\mathrm{id}$ so $\exp$ is a **local diffeomorphism** near $0$; natural: $\Phi\circ\exp=\exp\circ\Phi_*$; flow of $\tilde X$ is $R_{\exp tX}$. $\mathrm{Lie}(H)=\{X:\exp tX\in H\ \forall t\}$.
+> - $\exp X=\gamma_X(1)$; $\exp sX=\gamma_X(s)$.
+> - Smooth; $\exp(s+t)X=\exp sX\exp tX$; $(\exp X)^{-1}=\exp(-X)$; $d\exp_0=\mathrm{id}$ so $\exp$ is a **local diffeomorphism** near $0$; natural: $\Phi\circ\exp=\exp\circ\Phi_*$; flow of $\tilde X$ is $R_{\exp tX}$.
+> - $\mathrm{Lie}(H)=\{X:\exp tX\in H\ \forall t\}$.
 
 > [!intuition] In one picture
 > Follow the infinitesimal symmetry $X$ for one unit of time: the dictionary from the Lie algebra to the group.
 
-**Not** additive ($\exp(X+Y)=\exp X\exp Y$ for all $X,Y$ iff $G_0$ abelian), not injective ($\mathbb R\to S^1$), not onto ($\mathfrak{sl}(2,\mathbb R)\to SL(2,\mathbb R)$: $\operatorname{tr}e^A\ge-2$). $[X,Y]=0\iff$ exps commute. $\exp X\exp Y$ as coordinates (HW9 Q3).
+- **Not** additive ($\exp(X+Y)=\exp X\exp Y$ for all $X,Y$ iff $G_0$ abelian), not injective ($\mathbb R\to S^1$), not onto ($\mathfrak{sl}(2,\mathbb R)\to SL(2,\mathbb R)$: $\operatorname{tr}e^A\ge-2$).
+- $[X,Y]=0\iff$ exps commute. $\exp X\exp Y$ as coordinates (HW9 Q3).
 
 Used in: [[DM14 One-Parameter Subgroups and the Exponential Map]], [[DM15 Closed Subgroups and the Lie Correspondence]]. Related: [[One-Parameter Subgroup]] · [[Matrix Exponential]] · [[Lie Algebra of a Lie Group]] · [[Trotter Product Formula]].
 

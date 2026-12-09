@@ -25,7 +25,13 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 $F=\bigcup_j(F\cap E_j)$ is a disjoint union, so $P[F]=\sum_jP[F\cap E_j]$ and each term is $P[F\mid E_j]P[E_j]$.
 
 > [!example] Defective items
-> Machines make 50 %, 30 %, 20 % of the output with defect rates 2 %, 3 %, 5 %: $P[\text{defective}]=0.01+0.009+0.01=0.029$. Inverting gives the machine posteriors $0.345,0.310,0.345$ ([[Bayes' Theorem]]).
+> Machines make 50 %, 30 %, 20 % of the output with defect rates 2 %, 3 %, 5 %:
+>
+> $$
+> P[\text{defective}]=0.01+0.009+0.01=0.029.
+> $$
+>
+> Inverting gives the machine posteriors $0.345,0.310,0.345$ ([[Bayes' Theorem]]).
 
 It is the "first-step analysis" engine: condition on the first trial to get a recursion ([[Gambler's Ruin]], the geometric mean).
 

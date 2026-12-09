@@ -45,7 +45,8 @@ Problems are grouped by chapter; each states what is given and asks for a specif
 
 > [!example] 🧮 Worked example: P2.1 — Stability from a Taylor expansion
 > A particle sits in a potential $V(x)=\tfrac14kx^4-\tfrac12k L^2x^2$ ($k,L>0$). Find all equilibria and classify their stability.\\[4pt]
-> **Solution.** $F=-V'=-kx^3+kL^2x=kx(L^2-x^2)$. Zero at $x=0,\pm L$. $F'(x)=k(L^2-3x^2)$: at $x=0$, $F'=kL^2>0$ (unstable, as in §2.2); at $x=\pm L$, $F'=k(L^2-3L^2)=-2kL^2<0$ (stable). Physically: a symmetric double-well; the centre is a local energy maximum, the two flanks are minima.
+> - **Solution.** $F=-V'=-kx^3+kL^2x=kx(L^2-x^2)$. Zero at $x=0,\pm L$. $F'(x)=k(L^2-3x^2)$: at $x=0$, $F'=kL^2>0$ (unstable, as in §2.2); at $x=\pm L$, $F'=k(L^2-3L^2)=-2kL^2<0$ (stable).
+> - Physically: a symmetric double-well; the centre is a local energy maximum, the two flanks are minima.
 
 
 > [!example] 🧮 Worked example: P2.2 — Diffusive penetration depth
@@ -57,17 +58,41 @@ Problems are grouped by chapter; each states what is given and asks for a specif
 
 > [!example] 🧮 Worked example: P3.1 — Buoyant force by direct pressure integration
 > A cube of side $a$ is fully submerged in a fluid of density $\rho_f$ with its top face at depth $d$. Compute the net vertical force from pressure directly (not by quoting Archimedes) and check it equals the weight of displaced fluid.\\[4pt]
-> **Solution.** $P(z)=\rho_fg z$ (depth $z$). Top face at depth $d$: downward force $P(d)a^2=\rho_fgd a^2$. Bottom face at depth $d+a$: upward force $\rho_fg(d+a)a^2$. Side faces: horizontal forces cancel by symmetry (and contribute nothing vertically). Net upward: $\rho_fg(d+a)a^2-\rho_fgd a^2=\rho_fg a^3$, exactly $\rho_fg\times(\text{volume})$: the weight of displaced fluid, matching the general proof of §2.4.
+> - **Solution.** $P(z)=\rho_fg z$ (depth $z$). Top face at depth $d$: downward force $P(d)a^2=\rho_fgd a^2$. Bottom face at depth $d+a$: upward force $\rho_fg(d+a)a^2$.
+> - Side faces: horizontal forces cancel by symmetry (and contribute nothing vertically).
+> - Net upward: $\rho_fg(d+a)a^2-\rho_fgd a^2=\rho_fg a^3$, exactly $\rho_fg\times(\text{volume})$: the weight of displaced fluid, matching the general proof of §2.4.
 
 
 > [!example] 🧮 Worked example: P4.1 — Oblateness of a hypothetical planet
 > A planet has $R=5000$ km, $\bar\rho=4500  \mathrm{kg m^{-3}}$, rotation period $18$ h, surface density $\rho_s=2700  \mathrm{kg m^{-3}}$. Estimate its flattening and the equator–pole radius difference.\\[4pt]
-> **Solution.** $\omega=2\pi/(18\times3600)=9.70\times10^{-5} \mathrm{s^{-1}}$. $g=\tfrac43\pi G\bar\rho R=\tfrac43\pi\times6.674\times10^{-11}\times4500\times5\times10^6=6.29 \mathrm{m s^{-2}}$. By (15): $\Delta R/R=\bar\rho\omega^2R/(2g\rho_s)=4500\times(9.70\times10^{-5})^2\times5\times10^6/(2\times6.29\times2700)=0.0117$. $\Delta R=58.5$ km.
+> - **Solution.** $\omega=2\pi/(18\times3600)=9.70\times10^{-5} \mathrm{s^{-1}}$. $g=\tfrac43\pi G\bar\rho R=\tfrac43\pi\times6.674\times10^{-11}\times4500\times5\times10^6=6.29 \mathrm{m s^{-2}}$.
+> - By (15):
+>
+>   $$
+>   \begin{aligned}
+>   \Delta R/R&=\bar\rho\omega^2R/(2g\rho_s)\\
+>   &=4500\times(9.70\times10^{-5})^2\times5\times10^6/(2\times6.29\times2700)\\
+>   &=0.0117
+>   \end{aligned}.
+>   $$
+> - $\Delta R=58.5$ km.
 
 
 > [!example] 🧮 Worked example: P4.2 — Maximum topography of a hypothetical icy moon
 > An icy moon has $R=800$ km, $\bar\rho=1600  \mathrm{kg m^{-3}}$, crust density $\rho_c=950  \mathrm{kg m^{-3}}$ (ice), and rock/ice strength $\tau_y=5 \mathrm{MPa}$ (ice is weaker than rock). Estimate its maximum relief, and compare $R$ with the friction-limited transition radius $R_*$ (§6.3) using $f=0.5$.\\[4pt]
-> **Solution.** By (17): $\Delta h_\mathrm{max}=3\tau_y/(2\pi G\rho_c\bar\rho R)=3\times5\times10^6/(2\pi\times6.674\times10^{-11}\times950\times1600\times8\times10^5)=1.5\times10^7/(5.09\times10^2)\cdot 10^{-?}$. Compute denominator: $2\pi\times6.674\times10^{-11}=4.193\times10^{-10}$; $\times950=3.98\times10^{-7}$; $\times1600=6.37\times10^{-4}$; $\times8\times10^5=509.5$. So $\Delta h_\mathrm{max}=1.5\times10^7/509.5=2.94\times10^4$ m $\approx29$ km. $R_*=\sqrt{3\tau_y/(2\pi G\rho_c\bar\rho f)}=\sqrt{1.5\times10^7/(6.37\times10^{-4}\times0.5)}=\sqrt{4.71\times10^{10}}=2.17\times10^5$ m $=217$ km. Since $R=800 \mathrm{km}\gg R_*=217$ km, this moon is comfortably in the strength-limited (not friction-limited) regime, and 29 km is a genuine upper bound, though a $800$-km icy body this relief-capable would be unusual (Melosh's real data, slide 55, show icy bodies with much lower relief/radius, implying weaker effective $\tau_y$ from fracturing).
+> - **Solution.** By (17):
+>
+>   $$
+>   \begin{aligned}
+>   \Delta h_\mathrm{max}&=3\tau_y/(2\pi G\rho_c\bar\rho R)\\
+>   &=3\times5\times10^6/(2\pi\times6.674\times10^{-11}\times950\times1600\times8\times10^5)\\
+>   &=1.5\times10^7/(5.09\times10^2)\cdot 10^{-?}
+>   \end{aligned}.
+>   $$
+> - Compute denominator: $2\pi\times6.674\times10^{-11}=4.193\times10^{-10}$; $\times950=3.98\times10^{-7}$; $\times1600=6.37\times10^{-4}$; $\times8\times10^5=509.5$.
+> - So $\Delta h_\mathrm{max}=1.5\times10^7/509.5=2.94\times10^4$ m $\approx29$ km.
+> - $R_*=\sqrt{3\tau_y/(2\pi G\rho_c\bar\rho f)}=\sqrt{1.5\times10^7/(6.37\times10^{-4}\times0.5)}=\sqrt{4.71\times10^{10}}=2.17\times10^5$ m $=217$ km.
+> - Since $R=800 \mathrm{km}\gg R_*=217$ km, this moon is comfortably in the strength-limited (not friction-limited) regime, and 29 km is a genuine upper bound, though a $800$-km icy body this relief-capable would be unusual (Melosh's real data, slide 55, show icy bodies with much lower relief/radius, implying weaker effective $\tau_y$ from fracturing).
 
 
 > [!example] 🧮 Worked example: P5.1 — Airy root for the Andes
@@ -87,7 +112,16 @@ Problems are grouped by chapter; each states what is given and asks for a specif
 
 > [!example] 🧮 Worked example: P7.1 — Rayleigh number and convective vigour
 > A magma chamber of thickness $b=2$ km has $\Delta T=200$ K, $\rho_0=2700  \mathrm{kg m^{-3}}$, $\alpha_v=5\times10^{-5} \mathrm{K^{-1}}$, $\mu=10^{6}$ Pa s, $\kappa=10^{-6} \mathrm{m^2s^{-1}}$. Is it convecting?\\[4pt]
-> **Solution.** By (19): $\mathrm{Ra}=\dfrac{2700\times9.8\times5\times10^{-5}\times200\times(2000)^3}{10^6\times10^{-6}}=\dfrac{2700\times9.8\times5\times10^{-5}\times200\times8\times10^9}{1}$. Compute stepwise: $2700\times9.8=26 460$; $\times5\times10^{-5}=1.323$; $\times200=264.6$; $\times8\times10^9=2.12\times10^{12}$. So $\mathrm{Ra}\approx2\times10^{12}\gg\mathrm{Ra}_c\approx658$: vigorously convecting (as expected for a magma chamber of this size).
+> - **Solution.** By (19):
+>
+>   $$
+>   \begin{aligned}
+>   \mathrm{Ra}&=\dfrac{2700\times9.8\times5\times10^{-5}\times200\times(2000)^3}{10^6\times10^{-6}}\\
+>   &=\dfrac{2700\times9.8\times5\times10^{-5}\times200\times8\times10^9}{1}
+>   \end{aligned}.
+>   $$
+> - Compute stepwise: $2700\times9.8=26 460$; $\times5\times10^{-5}=1.323$; $\times200=264.6$; $\times8\times10^9=2.12\times10^{12}$.
+> - So $\mathrm{Ra}\approx2\times10^{12}\gg\mathrm{Ra}_c\approx658$: vigorously convecting (as expected for a magma chamber of this size).
 
 
 > [!example] 🧮 Worked example: P8.1 — Fault slip and moment magnitude
@@ -127,7 +161,9 @@ Problems are grouped by chapter; each states what is given and asks for a specif
 
 > [!example] 🧮 Worked example: P12.1 — Infinite-slope factor of safety
 > A colluvial layer, $h=2.5$ m thick, $\rho=1900  \mathrm{kg m^{-3}}$, $\phi=32^\circ$, $C=5$ kPa, rests on a slope $\theta=28^\circ$. Compute FS dry, and again if the layer is saturated with seepage parallel to the slope ($\rho_w=1000$).\\[4pt]
-> **Solution.** $\rho gh=1900\times9.8\times2.5=46 550$ Pa. $\sigma=\rho gh\cos^2\theta=46550\times\cos^228^\circ=46550\times0.7796=36 290$ Pa. $\tau=\rho gh\sin\theta\cos\theta=46550\times0.4695\times0.8829=19 300$ Pa. Dry: $\mathrm{FS}=(C+\sigma\tan\phi)/\tau=(5000+36290\times0.625)/19300=(5000+22 680)/19300=27 680/19300=1.43$ (stable). Saturated: $P_w=\rho_wgh\cos^2\theta=1000\times9.8\times2.5\times0.7796=19 100$ Pa. $\mathrm{FS}=(5000+(36290-19100)\times0.625)/19300=(5000+10 740)/19300=15 740/19300=0.82<1$: fails when saturated.
+> - **Solution.** $\rho gh=1900\times9.8\times2.5=46 550$ Pa. $\sigma=\rho gh\cos^2\theta=46550\times\cos^228^\circ=46550\times0.7796=36 290$ Pa.
+> - $\tau=\rho gh\sin\theta\cos\theta=46550\times0.4695\times0.8829=19 300$ Pa. Dry: $\mathrm{FS}=(C+\sigma\tan\phi)/\tau=(5000+36290\times0.625)/19300=(5000+22 680)/19300=27 680/19300=1.43$ (stable).
+> - Saturated: $P_w=\rho_wgh\cos^2\theta=1000\times9.8\times2.5\times0.7796=19 100$ Pa. $\mathrm{FS}=(5000+(36290-19100)\times0.625)/19300=(5000+10 740)/19300=15 740/19300=0.82<1$: fails when saturated.
 
 
 > [!example] 🧮 Worked example: P12.2 — Newmark critical acceleration
@@ -137,7 +173,19 @@ Problems are grouped by chapter; each states what is given and asks for a specif
 
 > [!example] 🧮 Worked example: P13.1 — Glacier surface speed and basal shear stress
 > A glacier is $150$ m thick on a $4^\circ$ slope, ice density $917  \mathrm{kg m^{-3}}$, $A=2.1\times10^{-24} \mathrm{Pa^{-3}s^{-1}}$, $n=3$; assume no sliding. Find the basal shear stress and the surface (deformation) speed.\\[4pt]
-> **Solution.** $\tau_b=\rho_igH\sin\theta=917\times9.8\times150\times\sin4^\circ=917\times9.8\times150\times0.0698=94 050\times0.0698\approx... $ compute: $917\times9.8=8987$; $\times150=1.348\times10^6$; $\times0.0698=9.41\times10^4$ Pa $=94.1$ kPa. $U_s=\tfrac14A\tau_b^3H=\tfrac14\times2.1\times10^{-24}\times(9.41\times10^4)^3\times150$. $(9.41\times10^4)^3=8.33\times10^{14}$. So $U_s=0.25\times2.1\times10^{-24}\times8.33\times10^{14}\times150=0.25\times2.1\times8.33\times150\times10^{-10}=655.5\times10^{-10}=6.6\times10^{-8} \mathrm{m s^{-1}}=2.1 \mathrm{m yr^{-1}}$.
+> - **Solution.** $\tau_b=\rho_igH\sin\theta=917\times9.8\times150\times\sin4^\circ=917\times9.8\times150\times0.0698=94 050\times0.0698\approx... $ compute: $917\times9.8=8987$; $\times150=1.348\times10^6$; $\times0.0698=9.41\times10^4$ Pa $=94.1$ kPa.
+> - $U_s=\tfrac14A\tau_b^3H=\tfrac14\times2.1\times10^{-24}\times(9.41\times10^4)^3\times150$. $(9.41\times10^4)^3=8.33\times10^{14}$.
+> - So
+>
+>   $$
+>   \begin{aligned}
+>   U_s&=0.25\times2.1\times10^{-24}\times8.33\times10^{14}\times150\\
+>   &=0.25\times2.1\times8.33\times150\times10^{-10}\\
+>   &=655.5\times10^{-10}\\
+>   &=6.6\times10^{-8} \mathrm{m s^{-1}}\\
+>   &=2.1 \mathrm{m yr^{-1}}
+>   \end{aligned}.
+>   $$
 
 
 > [!example] 🧮 Worked example: P13.2 — Mass balance and glacier length
@@ -155,7 +203,8 @@ Problems are grouped by chapter; each states what is given and asks for a specif
 > **Solution.** $u_d=Q_s/H=12/3=4 \mathrm{m yr^{-1}}$; in $10$ yr, $40$ m. The larger dune: $u_d=12/15=0.8 \mathrm{m yr^{-1}}$, $8$ m in a decade – five times slower, illustrating $u_d\propto1/H$ (§17.3).
 
 > [!definition] Basin-mean lowering rate · 🔵 Extra beyond
-> Divide the solid volume removed per unit time by the basin area. Inferring that volume from exported sediment requires accounting for sediment storage. A porous bulk sample can also require a density correction.
+> - Divide the solid volume removed per unit time by the basin area. Inferring that volume from exported sediment requires accounting for sediment storage.
+> - A porous bulk sample can also require a density correction.
 
 > [!example] Worked example · Check an erosion-rate answer with two independent units
 > <span class="scope-extra-beyond">extra · beyond</span>

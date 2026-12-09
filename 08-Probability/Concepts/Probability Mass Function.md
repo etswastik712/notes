@@ -22,7 +22,8 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 > The table of probabilities, one per possible value of a discrete random variable.
 
 ## Reading a pmf
-A frequency distribution is the empirical pmf of an experiment. From a step cdf, the pmf is the **jump** at each step: $p(x)=F(x)-F(x^-)$. Example: $F=\tfrac12,\tfrac35,\tfrac45,\tfrac9{10},1$ at $0,1,2,3,3.5$ gives $p=\tfrac12,\tfrac1{10},\tfrac15,\tfrac1{10},\tfrac1{10}$, mean $1.15$.
+- A frequency distribution is the empirical pmf of an experiment. From a step cdf, the pmf is the **jump** at each step: $p(x)=F(x)-F(x^-)$.
+- Example: $F=\tfrac12,\tfrac35,\tfrac45,\tfrac9{10},1$ at $0,1,2,3,3.5$ gives $p=\tfrac12,\tfrac1{10},\tfrac15,\tfrac1{10},\tfrac1{10}$, mean $1.15$.
 
 > [!pitfall] A pmf is a probability; a pdf is not
 > $p(x)\le1$ always, whereas a density may exceed 1 ([[Probability Density Function]]).

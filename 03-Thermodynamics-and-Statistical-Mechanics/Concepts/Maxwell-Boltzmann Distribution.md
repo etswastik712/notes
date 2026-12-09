@@ -22,7 +22,8 @@ tags: [subject/thermo, type/concept, extra/book, extra/beyond, src/lecture-notes
 > Most molecules move near the typical speed; few are very slow or very fast, with a Gaussian-in-velocity tail.
 
 ## Numbers
-N$_2$, 300 K: $422$, $476$, $517$ m s$^{-1}$; $4.6\%$ above $2v_{mp}$, $0.044\%$ above $3v_{mp}$. He: $1116$, $1260$, $1367$. $v_{rms}/v_{esc}$: N$_2$ $0.046$, He $0.12$, H$_2$ $0.17$: why Earth loses H$_2$.
+- N$_2$, 300 K: $422$, $476$, $517$ m s$^{-1}$; $4.6\%$ above $2v_{mp}$, $0.044\%$ above $3v_{mp}$. He: $1116$, $1260$, $1367$.
+- $v_{rms}/v_{esc}$: N$_2$ $0.046$, He $0.12$, H$_2$ $0.17$: why Earth loses H$_2$.
 
 > [!pitfall] Speed, not velocity
 > The $v^2$ factor comes from the volume of the velocity shell; the *velocity* distribution is a Gaussian peaked at $0$.

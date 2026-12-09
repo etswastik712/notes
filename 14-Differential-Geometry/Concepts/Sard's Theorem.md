@@ -21,7 +21,8 @@ tags: [subject/diff-geometry, type/concept, extra/book, src/book, status/draft]
 > [!intuition] In one picture
 > Critical values are rare: almost every level of a smooth map is a regular level, hence a manifold.
 
-$f=x^3-3x$: critical values $\pm2$ only (all $5000$ random levels regular). Critical *points* may be numerous even though critical *values* are null. Makes the [[Regular Level Set Theorem]] apply to almost every level.
+- $f=x^3-3x$: critical values $\pm2$ only (all $5000$ random levels regular). Critical *points* may be numerous even though critical *values* are null.
+- Makes the [[Regular Level Set Theorem]] apply to almost every level.
 
 Used in: [[DM07 Sard Whitney and Transversality]]. Related: [[Regular Value]] · [[Set of Measure Zero]] · [[Regular Level Set Theorem]].
 

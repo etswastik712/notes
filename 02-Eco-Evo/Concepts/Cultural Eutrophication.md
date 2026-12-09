@@ -16,7 +16,9 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > 🟢 **taught:** the chain: nutrient (esp. P) enrichment, algal blooms, loss of light, oxygen loss in the hypolimnion, P release, fish kills; the global phosphorus numbers ([[06_04-Sep-2026_Biotic-Abiotic Interactions.pdf#page=7|slide 7]])
 
 > [!definition] Definition
-> **Cultural eutrophication** is human-driven nutrient enrichment (fertiliser, domestic and industrial waste). Chain: P enrichment, blooms (the cyanobacteria *Anabaena*, *Microcystis*), less light, less dissolved oxygen especially in the hypolimnion (anoxic reactions that release more P, [[Internal Phosphorus Loading]]), higher pH, fish kills (Caspian Sea 2003). Globally about 1.5 Tg P per year is discharged into fresh water (China 30 %, India 8 %, USA 7 %, Spain and Brazil 6 % each; Mekonnen and Hoekstra 2018).
+> - **Cultural eutrophication** is human-driven nutrient enrichment (fertiliser, domestic and industrial waste).
+> - Chain: P enrichment, blooms (the cyanobacteria *Anabaena*, *Microcystis*), less light, less dissolved oxygen especially in the hypolimnion (anoxic reactions that release more P, [[Internal Phosphorus Loading]]), higher pH, fish kills (Caspian Sea 2003).
+> - Globally about 1.5 Tg P per year is discharged into fresh water (China 30 %, India 8 %, USA 7 %, Spain and Brazil 6 % each; Mekonnen and Hoekstra 2018).
 
 > [!intuition] In one picture
 > Feed a lake and it turns green: more algae, then more dead algae, then less oxygen, then dead fish.

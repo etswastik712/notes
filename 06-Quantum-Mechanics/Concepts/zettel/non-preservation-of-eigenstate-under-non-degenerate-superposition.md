@@ -10,7 +10,12 @@ trust_tier: agent_written
 > [!result] Source note
 > A linear superposition of eigenstates corresponding to distinct eigenvalues is not an eigenstate of the operator. When the operator acts on the superposition, each constituent is scaled by its own distinct eigenvalue, altering their relative coefficients and yielding a resulting state that is not proportional to the original vector.
 
-$$\hat{A}v = \frac{1}{\sqrt{2}}(\hat{A}u_+ + \hat{A}u_-) = \frac{1}{\sqrt{2}}(u_+ - u_-)$$
+$$
+\begin{aligned}
+\hat{A}v&=\frac{1}{\sqrt{2}}(\hat{A}u_+ + \hat{A}u_-)\\
+&=\frac{1}{\sqrt{2}}(u_+ - u_-)
+\end{aligned}
+$$
 
 $$\frac{1}{\sqrt{2}}(u_+ + u_-) \longrightarrow \frac{1}{\sqrt{2}}(u_+ - u_-)$$
 

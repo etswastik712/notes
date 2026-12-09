@@ -16,10 +16,14 @@ tags: [subject/eco-evo, type/concept, extra/book, src/book, src/paper, status/dr
 > 🟡 **extra · book:** Pigliucci (2002) and Mayr's *detailed readings* ([[Pigliucci_Philosophy of Ecology.pdf#page=2|Pigliucci, p.88]]; [[Extract from Growth of Biological Thought_Mayr.pdf#page=51|Mayr, PDF p.51]]). Not examinable, but it is the reasoning behind the slide "Why is there no apparent structure to the subject?" ([[01-IntroToBiology_-07-Aug-2026.pdf#page=1|slide 1]]).
 
 > [!definition] Definitions (Windelband 1894)
-> **Nomothetic:** seeks general *laws* (physics, chemistry). **Idiographic:** describes the *unique and individual* and reconstructs events as a coherent narrative (history, palaeontology). Pigliucci's thesis: ecology and evolutionary biology sit **between** the two, and feeling like a "soft science" comes from not appreciating that.
+> - **Nomothetic:** seeks general *laws* (physics, chemistry).
+> - **Idiographic:** describes the *unique and individual* and reconstructs events as a coherent narrative (history, palaeontology).
+> - Pigliucci's thesis: ecology and evolutionary biology sit **between** the two, and feeling like a "soft science" comes from not appreciating that.
 
 > [!intuition] A physics lab and a detective
-> A physicist splits an atom on Monday or on Friday, in Delhi or in Oslo, and gets the same answer: the atom has no history. A detective reconstructs one unrepeatable crime from traces. Ecology and evolution are a mixture: their organisms are the outcome of a long history (detective work), yet they also obey regularities (physics-like).
+> - A physicist splits an atom on Monday or on Friday, in Delhi or in Oslo, and gets the same answer: the atom has no history.
+> - A detective reconstructs one unrepeatable crime from traces.
+> - Ecology and evolution are a mixture: their organisms are the outcome of a long history (detective work), yet they also obey regularities (physics-like).
 
 - Consequences of historicity: generalisations have **short half-lives** (Pigliucci); context changes; generalisations are probabilistic, and Mayr quotes the wit that "all biological laws have exceptions". Physics is not free of the problem either: the three-body problem has no closed-form solution because of its sensitivity to initial conditions.
 - **Meehl's list** (Pigliucci Box 1) of shared difficulties with psychology includes: non-linear divergent causality, contingency, unknown critical events, feedback loops, sheer number of variables, limited correspondence of lab and field results, inconsistent results across labs, importance of outliers ([[Pigliucci_Philosophy of Ecology.pdf#page=4|PDF p.4]]).

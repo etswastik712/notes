@@ -34,7 +34,8 @@ tags: [subject/qm, type/chapter, taught, extra/beyond, src/lecture-notes, src/ow
 *Figure QM10.1. A: $|\psi|^2$ for $V_0=1$, $a=1$ ($\hbar^2/2m=1$) at $E=0.5V_0$ ($T=0.211$) and $0.2V_0$ ($T=0.070$): standing-wave ripples on the left (incident plus reflected), decay in the shaded barrier, a flat tail on the right (only a transmitted wave). B: $T(E)$ for three widths is continuous through $E=V_0$; above the top $T=1$ resonances appear. C: $T$ against width on a log axis is a straight line of slope $-4\kappa$ per unit $a$, i.e. $-2\kappa$ per unit width; dashed = thick-barrier formula.*
 
 ## 1. Setup and classical expectation
-Region I $x<-a$ and III $x>a$: $V=0$; region II $|x|<a$: $V=V_0$ (lecture p.2). Throw a particle from $-\infty$: for $E<V_0$ it reflects, for $E>V_0$ it crosses. Quantum mechanics changes the first statement.
+- Region I $x<-a$ and III $x>a$: $V=0$; region II $|x|<a$: $V=V_0$ (lecture p.2). Throw a particle from $-\infty$: for $E<V_0$ it reflects, for $E>V_0$ it crosses.
+- Quantum mechanics changes the first statement.
 
 **Region I, III** ($-\tfrac{\hbar^2}{2m}\psi''=E\psi$, $k=\sqrt{2mE}/\hbar$):
 $$\psi_{\rm I}=Ae^{ikx}+Be^{-ikx},\qquad \psi_{\rm III}=Fe^{ikx}$$
@@ -97,7 +98,10 @@ The middle row reproduces QM08's $0.0235$ for $L=0.5$ nm.
 >
 > **3.** **Existence.** Even states satisfy $\tan z=\sqrt{z_0^2/z^2-1}$, odd $-\cot z=\sqrt{z_0^2/z^2-1}$ (QM07 §3). The $n$-th state is born at $z_0=(n-1)\pi/2$ (at the birth $E=V_0$, $\kappa=0$). Three states therefore need
 > $$z_0>\pi\iff\frac{2mV_0a^2}{\hbar^2}>\pi^2\iff\boxed{V_0a^2>\frac{\pi^2\hbar^2}{2m}}.$$
-> It is strict ($z_0=\pi$ puts the third state exactly at $E=V_0$, unbound). Roots confirm it: $z_0=\pi-10^{-6}$ gives 2 states, $z_0=3.3$ gives 3 ($k_0a=1.199,\ 2.349,\ 3.272$; third node at $|x|/a=0.480$), $z_0=5$ gives 4 (the count is $\lceil2z_0/\pi\rceil$). **Numbers (electron):** $\pi^2\hbar^2/2m_e=0.3760$ eV nm$^2$, so $a=0.5$ nm needs $V_0>1.504$ eV, $a=0.2$ nm needs $V_0>9.40$ eV, $a=1$ nm needs $0.376$ eV. Physical reading: the threshold is when $V_0$ equals the *second* level of the rigid box of width $2a$, $\pi^2\hbar^2/2ma^2$.
+> - It is strict ($z_0=\pi$ puts the third state exactly at $E=V_0$, unbound).
+> - Roots confirm it: $z_0=\pi-10^{-6}$ gives 2 states, $z_0=3.3$ gives 3 ($k_0a=1.199,\ 2.349,\ 3.272$; third node at $|x|/a=0.480$), $z_0=5$ gives 4 (the count is $\lceil2z_0/\pi\rceil$).
+> - **Numbers (electron):** $\pi^2\hbar^2/2m_e=0.3760$ eV nm$^2$, so $a=0.5$ nm needs $V_0>1.504$ eV, $a=0.2$ nm needs $V_0>9.40$ eV, $a=1$ nm needs $0.376$ eV.
+> - Physical reading: the threshold is when $V_0$ equals the *second* level of the rigid box of width $2a$, $\pi^2\hbar^2/2ma^2$.
 
 ## 5. Tutorial V Question 3: $E>V_0$ for the well ($F/A$ and $T$)
 <span class="scope-taught">taught</span> · also in [[QM07 The Finite Square Well]] §11
@@ -123,12 +127,19 @@ Two wells of width $w$ ($V=0$) separated by a barrier of width $d$ and height $V
 * **(a) $d\ll w$.** The thin barrier is a small perturbation of one well of width $2w$: the ground state looks like the single wide-well ground state (a half-sine hump) with a small **dip** at the centre where the barrier cuts the wave, and exponential tails outside. Numerically ($V_0=20$, $w=1$, $\hbar^2/2m=1$): at $d=10^{-4}$, $E_0=1.641$ against $1.639$ for a single well of width $2w$.
 * **(b) $d\gg w$.** The wells decouple: the ground state is two *equal* humps, one per well, each like the single-well ground state of width $w$ ($E=4.590$), with a tiny, node-free exponential bridge across the barrier. The **odd** partner has the same humps with opposite signs and a node at the centre. Fig. QM10.2B, C.
 
-**Why the even state is the lower one.** The odd state must pass through zero at the centre, so across the barrier it has to bend from $+$ to $-$. The even state only has to sag between two humps of the same sign. More bending means more kinetic energy, so even lies below odd. The cost of the node depends on how much amplitude there is in the barrier to bend. That amplitude is the overlap of the two single-well tails, $\sim e^{-\kappa d}$, so the splitting shrinks exponentially as the wells separate. This is the ammonia inversion doublet of [[QM08 Quantum Tunnelling]] §6, and the bonding/antibonding split of [[CH02 Molecular Orbital Theory Diatomics]].
+- **Why the even state is the lower one.** The odd state must pass through zero at the centre, so across the barrier it has to bend from $+$ to $-$.
+- The even state only has to sag between two humps of the same sign. More bending means more kinetic energy, so even lies below odd.
+- The cost of the node depends on how much amplitude there is in the barrier to bend.
+- That amplitude is the overlap of the two single-well tails, $\sim e^{-\kappa d}$, so the splitting shrinks exponentially as the wells separate.
+- This is the ammonia inversion doublet of [[QM08 Quantum Tunnelling]] §6, and the bonding/antibonding split of [[CH02 Molecular Orbital Theory Diatomics]].
 
 > [!derivation] Derivation · Why the two lowest levels split
 > **1.** The even state in the barrier is $\cosh\kappa x$, the odd one $\sinh\kappa x$. Matching the log-derivative at $x=d/2$ to the well solution gives for the exact levels $\psi'/\psi=\kappa\tanh(\kappa d/2)$ (even) and $\kappa\coth(\kappa d/2)$ (odd).
 >
-> **2.** For $\kappa d\gg1$ they differ by $\approx 4\kappa e^{-\kappa d}$, so the energy splitting is $\propto e^{-\kappa d}$. Verified: from $d=2$ to $5$, the slope of $\ln(E_1-E_0)$ versus $d$ is $-3.92556$, against $-\kappa=-3.92556$ ($\kappa=\sqrt{V_0-E}$ at the single-well energy). Values: $d=1$: $E_0=4.5429$, $E_1=4.6371$ (splitting $0.0942$); $d=3$: $3.67\times10^{-5}$; $d=5$: $1.43\times10^{-8}$.
+> **2.** For $\kappa d\gg1$ they differ by $\approx 4\kappa e^{-\kappa d}$, so the energy splitting is $\propto e^{-\kappa d}$.
+>
+> - Verified: from $d=2$ to $5$, the slope of $\ln(E_1-E_0)$ versus $d$ is $-3.92556$, against $-\kappa=-3.92556$ ($\kappa=\sqrt{V_0-E}$ at the single-well energy).
+> - Values: $d=1$: $E_0=4.5429$, $E_1=4.6371$ (splitting $0.0942$); $d=3$: $3.67\times10^{-5}$; $d=5$: $1.43\times10^{-8}$.
 >
 > **3.** The even state is the lower one: the ground state of the double well lies **below** the single-well level ($E_0<4.590$): that is the energy lowering that makes covalent bonds (H$_2^+$) and the ammonia inversion doublet.
 
@@ -216,6 +227,8 @@ Two wells of width $w$ ($V=0$) separated by a barrier of width $d$ and height $V
 
 $R+T=1$ to $10^{-12}$ in every row. **Resonances** ($T=1$, no reflection) at $2ka=n\pi$, i.e. $E/V_0=1+(n\pi/2a)^2/V_0=3.467,\ 10.870$ for $n=1,2$ ($a=V_0=1$): the wave fits a whole number of half-wavelengths into the barrier width (the optical analogue is a transparent film of thickness $n\lambda/2$); between them $T$ dips, and $T\to1$ for $a\to0$ or $E\gg V_0$.
 
-**(b) Sketch of $\mathrm{Re}\,\psi$ and which wavenumber is larger.** $k^2=k_0^2-2mV_0/\hbar^2<k_0^2$, so **$k<k_0$**: the **wavelength inside the barrier, $2\pi/k$, is longer than outside, $2\pi/k_0$** (the particle is slower there: kinetic energy $E-V_0$). $E\to V_0^+$: $k\to0$, the inner wavelength $\to\infty$ and $\psi_{II}$ flattens (at $E=1.001V_0$: $k_0/k=31.6$) while $T\to\tfrac12$ for this $a$ (not $0$: unlike tunnelling, a wave is still partially transmitted); $E\gg V_0$: $k/k_0\to1$ ($E=100V_0$: $1.005$), both wavelengths agree and the barrier is invisible ($T\to1$). Drawing: region I a cosine of wavenumber $k_0$ whose envelope oscillates between $|A|-|B|$ and $|A|+|B|$ (incident plus reflected: a partial standing wave, minima of $|\psi|^2$ equal to $(1-\sqrt R)^2|A|^2$); region II a stretched cosine of wavenumber $k$; region III a pure travelling wave of constant amplitude $|F|$ and wavenumber $k_0$; value and slope continuous at $\pm a$.
+- **(b) Sketch of $\mathrm{Re}\,\psi$ and which wavenumber is larger.** $k^2=k_0^2-2mV_0/\hbar^2<k_0^2$, so **$k<k_0$**: the **wavelength inside the barrier, $2\pi/k$, is longer than outside, $2\pi/k_0$** (the particle is slower there: kinetic energy $E-V_0$).
+- $E\to V_0^+$: $k\to0$, the inner wavelength $\to\infty$ and $\psi_{II}$ flattens (at $E=1.001V_0$: $k_0/k=31.6$) while $T\to\tfrac12$ for this $a$ (not $0$: unlike tunnelling, a wave is still partially transmitted); $E\gg V_0$: $k/k_0\to1$ ($E=100V_0$: $1.005$), both wavelengths agree and the barrier is invisible ($T\to1$).
+- Drawing: region I a cosine of wavenumber $k_0$ whose envelope oscillates between $|A|-|B|$ and $|A|+|B|$ (incident plus reflected: a partial standing wave, minima of $|\psi|^2$ equal to $(1-\sqrt R)^2|A|^2$); region II a stretched cosine of wavenumber $k$; region III a pure travelling wave of constant amplitude $|F|$ and wavenumber $k_0$; value and slope continuous at $\pm a$.
 
 **Check (Tutorial VI Q2, numbers).** For $E=2V_0$, $a=1$: with $V_0=1$ in units $\hbar^2/2m=1$, $k_0=\sqrt2$, $k=1$, $a=1$: $2ka=2$, $\sin^2 2=0.8268$, $V_0^2/4E(E-V_0)=1/8$, $T=1/(1+0.1034)=0.9063$ (table above).

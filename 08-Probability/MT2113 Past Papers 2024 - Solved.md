@@ -27,18 +27,35 @@ tags: [subject/probability, type/practice, taught, extra/beyond, src/exam-paper,
 > [!question] Q1 · 1000 subscribers: 312 professionals, 470 married, 525 graduates; 42 professional graduates, 147 married graduates, 86 married professionals, 25 all three. Show the data are wrong.
 
 > [!solution]- Solution ([[PR01 Counting and the Axioms of Probability]])
-> Inclusion–exclusion: $|P\cup M\cup C|=312+470+525-42-147-86+25=\mathbf{1057}>1000$. A union cannot contain more people than were surveyed. (Matches the key.)
+> Inclusion–exclusion:
+>
+> $$
+> |P\cup M\cup C|=312+470+525-42-147-86+25=\mathbf{1057}>1000.
+> $$
+>
+> A union cannot contain more people than were surveyed. (Matches the key.)
 
 > [!question] Q2 · 8 indistinguishable rooks placed at random on a chessboard. Probability no two attack each other?
 
 > [!solution]- Solution
 > There are $\binom{64}8$ equally likely sets of squares. Non-attacking means exactly one rook per row and per column. Row $i$'s rook sits in column $a_i$, and $(a_1,\dots,a_8)$ must be a permutation, so there are $8!$ good placements:
-> $$P=\frac{8!}{\binom{64}{8}}=\mathbf{9.11\times10^{-6}}.$$
+> $$
+> \begin{aligned}
+> P&=\frac{8!}{\binom{64}{8}}\\
+> &=\mathbf{9.11\times10^{-6}}.
+> \end{aligned}
+> $$
 
 > [!question] Q3 · Accident probabilities 0.05 / 0.15 / 0.30 for good / average / bad risks (20 / 50 / 30 %). A policyholder had no accident: probability they are good-risk?
 
 > [!solution]- Solution ([[PR02 Conditional Probability Bayes Rule and Independence]])
-> $$P(G\mid E^c)=\frac{0.95\times0.2}{0.95\times0.2+0.85\times0.5+0.70\times0.3}=\frac{0.19}{0.825}=\mathbf{0.230}.$$
+> $$
+> \begin{aligned}
+> P(G\mid E^c)&=\frac{0.95\times0.2}{0.95\times0.2+0.85\times0.5+0.70\times0.3}\\
+> &=\frac{0.19}{0.825}\\
+> &=\mathbf{0.230}.
+> \end{aligned}
+> $$
 > It is only slightly above the prior 0.2, because a quiet year is common for every class.
 
 > [!question] Q4 · On day: each examiner passes him with probability 0.8; off day 0.4; off days twice as likely as on days. Majority needed. 3 examiners or 5?
@@ -53,7 +70,16 @@ tags: [subject/probability, type/practice, taught, extra/beyond, src/exam-paper,
 > [!question] Q5 · Average 3.5 commercial crashes per month. $P(\ge2\text{ next month})$, stating assumptions.
 
 > [!solution]- Solution ([[PR03 Discrete Random Variables and Distributions]])
-> Model: each of a very large number $N$ of flights crashes independently with a tiny probability $3.5/N$. Then the count is Bin$(N,3.5/N)\approx$ Poisson$(3.5)$ (the Poisson limit). So $P(\ge2)=1-e^{-3.5}(1+3.5)=\mathbf{0.864}$. The assumptions to state are independence of crashes and a constant rate over the month.
+> - Model: each of a very large number $N$ of flights crashes independently with a tiny probability $3.5/N$. Then the count is Bin$(N,3.5/N)\approx$ Poisson$(3.5)$ (the Poisson limit).
+> - So
+>
+>   $$
+>   \begin{aligned}
+>   P(\ge2)&=1-e^{-3.5}(1+3.5)\\
+>   &=\mathbf{0.864}
+>   \end{aligned}.
+>   $$
+> - The assumptions to state are independence of crashes and a constant rate over the month.
 
 > [!question] Q6 · A coin with $P(H)=p$ is flipped until the 10th head. pmf of $X$ = number of tails?
 
@@ -91,7 +117,8 @@ tags: [subject/probability, type/practice, taught, extra/beyond, src/exam-paper,
 > (a) $e^{-2\lambda}$. (b) $1-e^{-4\lambda}(1+4\lambda)$. (c) $\lambda e^{-\lambda t}$, $t>0$. (d) $20/\lambda$ (same reasoning as [[MT2113 Past Papers 2023 - Solved|2023]] Q2).
 >
 > [!warning] Key mismatch
-> The official solutions answer (a) as "one announcement in a **three**-day period", $3\lambda e^{-3\lambda}$. The paper asks for **no** announcements in **two** days. Answer the paper: $e^{-2\lambda}$.
+> - The official solutions answer (a) as "one announcement in a **three**-day period", $3\lambda e^{-3\lambda}$. The paper asks for **no** announcements in **two** days.
+> - Answer the paper: $e^{-2\lambda}$.
 
 > [!question] Q5 · 15 % support abolishing exams; class of 200, independent opinions. By the CLT, which is true: $P(\ge35)$ in $[0.15,0.16]$; $\ge0.16$; $\ge0.2$; $\ge0.22$? ($0.8389\le\Phi(5\sqrt{10}/\sqrt{255})\le0.839$.)
 

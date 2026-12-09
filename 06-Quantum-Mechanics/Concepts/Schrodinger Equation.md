@@ -22,7 +22,8 @@ tags: [subject/qm, type/concept, taught, src/lecture-notes, status/draft]
 > The law of motion of the wavefunction: it rotates in phase at a rate set by the energy, so it never decays, only evolves.
 
 ## What it does
-Given $\psi(x,0)$ it fixes $\psi(x,t)$. It is **linear** (superpositions solve it) and, for real $V$, **unitary**: probability is conserved ([[Probability Current]]). The $i$ makes $\psi$ oscillate rather than diffuse.
+- Given $\psi(x,0)$ it fixes $\psi(x,t)$. It is **linear** (superpositions solve it) and, for real $V$, **unitary**: probability is conserved ([[Probability Current]]).
+- The $i$ makes $\psi$ oscillate rather than diffuse.
 
 > [!example] Free-particle check
 > $\psi=Ae^{i(kx-\omega t)}$, $V=0$: $\hbar\omega=\hbar^2k^2/2m$, i.e. $\omega=\hbar k^2/2m$. This is a **check** that the equation reproduces $E=p^2/2m$, not a derivation of it.

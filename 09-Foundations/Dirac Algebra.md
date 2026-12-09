@@ -71,11 +71,15 @@ tags: [subject/foundations, type/chapter, extra/book, extra/beyond, src/book, sr
 <span class="scope-extra-book">extra · book</span> *Sakurai §1.2 ([[modern-quantum-mechanics-3nbsped-9781108473224-1108473229_compress.pdf|Sakurai PDF Ch. 1]]); Griffiths §3.1–3.2 ([[Griffiths - Introduction to quantum mechanics.pdf|PDF pp.95–115]]); Shankar §1.1–1.3*
 
 > [!intuition] Why abstract at all?
-> Because the same physical state can be handed to you as a function of $x$, a function of $p$, or a list of numbers $c_n$, and no one of these is *the* state. The ket is what they have in common. It is like speaking of a vector in the plane rather than of its coordinates: coordinates change when you rotate the axes, the vector does not.
+> - Because the same physical state can be handed to you as a function of $x$, a function of $p$, or a list of numbers $c_n$, and no one of these is *the* state.
+> - The ket is what they have in common.
+> - It is like speaking of a vector in the plane rather than of its coordinates: coordinates change when you rotate the axes, the vector does not.
 
 ### Physical motivation: why abstract Hilbert space?
 
-In wave mechanics (Schrödinger), a physical state is described by a complex spatial wave function $\psi(x)$. In matrix mechanics (Heisenberg), the same state is described by an infinite column vector of energy or number-basis amplitudes $(c_0, c_1, c_2, \dots)^{\mathsf T}$. In momentum space, it is represented by a Fourier profile $\tilde\psi(p)$. 
+- In wave mechanics (Schrödinger), a physical state is described by a complex spatial wave function $\psi(x)$.
+- In matrix mechanics (Heisenberg), the same state is described by an infinite column vector of energy or number-basis amplitudes $(c_0, c_1, c_2, \dots)^{\mathsf T}$.
+- In momentum space, it is represented by a Fourier profile $\tilde\psi(p)$. 
 
 These three descriptions appear mathematically distinct:
 1. **Position space:** continuous functions $\psi(x) \in L^2(\mathbb{R})$, with differential operators $\hat p = -i\hbar\frac{\partial}{\partial x}$.
@@ -113,7 +117,9 @@ The set of all state kets forms a vector space over the field of complex numbers
 8. **Unitary scalar:** $1|\alpha\rangle = |\alpha\rangle$.
 
 > [!pitfall] The null ket is not a physical state
-> The null ket $0$ represents the absence of a system; its norm is $\langle 0|0\rangle = 0$. Because the Born probability rule requires states to be normalised to unity ($\langle\alpha|\alpha\rangle = 1$), the null ket does not represent any physically realisable state. When we write an eigenvalue equation $\hat A|a'\rangle - a'|a'\rangle = 0$, the right-hand side is the null ket $0 \in \mathcal{H}$, meaning the equation is satisfied non-trivially.
+> - The null ket $0$ represents the absence of a system; its norm is $\langle 0|0\rangle = 0$.
+> - Because the Born probability rule requires states to be normalised to unity ($\langle\alpha|\alpha\rangle = 1$), the null ket does not represent any physically realisable state.
+> - When we write an eigenvalue equation $\hat A|a'\rangle - a'|a'\rangle = 0$, the right-hand side is the null ket $0 \in \mathcal{H}$, meaning the equation is satisfied non-trivially.
 
 ### The superposition principle
 
@@ -168,7 +174,9 @@ This expansion is the foundation of quantum measurement: the complex coefficient
 > Strict Hilbert space $\mathcal{H} = L^2(\mathbb{R})$ contains only square-integrable functions: $\int |\psi|^2 dx < \infty$. Continuous eigenkets like position $|x'\rangle$ and momentum $|p'\rangle$ are normalised to Dirac delta functions ($\langle x'|x''\rangle = \delta(x'-x'')$), which have infinite $L^2$-norm and therefore do not strictly belong to $\mathcal{H}$. 
 > Rigorous mathematical physics resolves this using a **Gel'fand triplet** (Rigged Hilbert Space):
 > $$\Phi \subset \mathcal{H} \subset \Phi^*$$
-> where $\Phi$ is the space of smooth, rapidly decreasing test functions (Schwartz space), $\mathcal{H}$ is the physical Hilbert space $L^2$, and $\Phi^*$ is the dual space of tempered distributions. Physical wave packets live in $\mathcal{H}$, while idealised eigenkets $|x'\rangle$ and $|p'\rangle$ live in the distribution space $\Phi^*$. Dirac algebra operates seamlessly across this triplet.
+> - where $\Phi$ is the space of smooth, rapidly decreasing test functions (Schwartz space), $\mathcal{H}$ is the physical Hilbert space $L^2$, and $\Phi^*$ is the dual space of tempered distributions.
+> - Physical wave packets live in $\mathcal{H}$, while idealised eigenkets $|x'\rangle$ and $|p'\rangle$ live in the distribution space $\Phi^*$.
+> - Dirac algebra operates seamlessly across this triplet.
 
 ---
 
@@ -225,7 +233,9 @@ The Cauchy–Schwarz inequality is the single most important inequality in quant
 > \end{aligned}$$
 > Multiplying both sides by the positive scalar $\langle\beta|\beta\rangle > 0$:
 > $$\langle\alpha|\alpha\rangle\langle\beta|\beta\rangle - |\langle\alpha|\beta\rangle|^2 \ge 0 \implies \boxed{\ |\langle\alpha|\beta\rangle|^2 \le \langle\alpha|\alpha\rangle\langle\beta|\beta\rangle\ }$$
-> Equality holds if and only if $\langle\gamma|\gamma\rangle = 0$, which by Axiom 4 implies $|\gamma\rangle = 0$. From our definition of $|\gamma\rangle$, this requires $|\alpha\rangle = c|\beta\rangle$ for some complex constant $c$. That is, **equality holds if and only if $|\alpha\rangle$ and $|\beta\rangle$ are linearly dependent**. $\square$
+> - Equality holds if and only if $\langle\gamma|\gamma\rangle = 0$, which by Axiom 4 implies $|\gamma\rangle = 0$.
+> - From our definition of $|\gamma\rangle$, this requires $|\alpha\rangle = c|\beta\rangle$ for some complex constant $c$.
+> - That is, **equality holds if and only if $|\alpha\rangle$ and $|\beta\rangle$ are linearly dependent**. $\square$
 
 ### Orthonormality: discrete vs continuous
 
@@ -275,7 +285,8 @@ Because all physical observables and probabilities depend solely on absolute squ
 <span class="scope-extra-book">extra · book</span> *Sakurai §1.3 ([[modern-quantum-mechanics-3nbsped-9781108473224-1108473229_compress.pdf|Sakurai PDF pp.19–26]]); Griffiths §3.2–3.3; Shankar §1.3; Dirac Ch. 1*
 
 > [!intuition] $|\beta\rangle\langle\alpha|$ is the atom of all operators
-> It reads out the $\alpha$-component of whatever you feed it and re-emits that amount along $|\beta\rangle$. Every operator is a sum of such atoms, $X=\sum_{a'',a'}|a''\rangle X_{a''a'}\langle a'|$, which is exactly what a matrix is. The projector $P_n=|n\rangle\langle n|$ is the atom with $\beta=\alpha$: *keep only the $n$-th component*.
+> - It reads out the $\alpha$-component of whatever you feed it and re-emits that amount along $|\beta\rangle$. Every operator is a sum of such atoms, $X=\sum_{a'',a'}|a''\rangle X_{a''a'}\langle a'|$, which is exactly what a matrix is.
+> - The projector $P_n=|n\rangle\langle n|$ is the atom with $\beta=\alpha$: *keep only the $n$-th component*.
 
 ### Linear operators
 
@@ -354,7 +365,9 @@ Its fundamental properties:
 <span class="scope-extra-book">extra · book</span> *Sakurai §1.3 ([[modern-quantum-mechanics-3nbsped-9781108473224-1108473229_compress.pdf|Sakurai PDF pp.26–32]]); Griffiths §3.2; Shankar §1.4; Dirac Ch. 2*
 
 > [!intuition] Why observables must be Hermitian
-> A measuring stick must give real numbers and its readings for different outcomes must not overlap. Both are exactly the two theorems proved here: real eigenvalues and orthogonal eigenkets. Geometrically a Hermitian operator stretches (or flips) a set of perpendicular axes by real factors, and nothing else. A non-Hermitian operator such as the ladder $\hat a$ also rotates and shears; that is why it can *move* between eigenstates and cannot be *measured*.
+> - A measuring stick must give real numbers and its readings for different outcomes must not overlap. Both are exactly the two theorems proved here: real eigenvalues and orthogonal eigenkets.
+> - Geometrically a Hermitian operator stretches (or flips) a set of perpendicular axes by real factors, and nothing else.
+> - A non-Hermitian operator such as the ladder $\hat a$ also rotates and shears; that is why it can *move* between eigenstates and cannot be *measured*.
 
 ### Definition of the adjoint (Hermitian conjugate)
 > [!derivation] Derivation · Definition of the adjoint (Hermitian conjugate)
@@ -472,7 +485,9 @@ This is why all physical observables are required to be Hermitian operators.
 <span class="scope-extra-book">extra · book</span> *Sakurai §1.3–1.4 ([[modern-quantum-mechanics-3nbsped-9781108473224-1108473229_compress.pdf|Sakurai PDF pp.19–26, 33–42]]); Griffiths §3.3–3.4; Shankar §1.5–1.8*
 
 > [!intuition] Change of basis = rotating your ruler
-> A unitary $U_{b'a'}=\langle b'|a'\rangle$ is the table of the new axes' shadows on the old. The state does not change; its list of numbers does. Operators change as $X\to UXU^\dagger$ so that every physical number $\langle\beta|X|\alpha\rangle$ stays the same. Diagonalising an operator is just choosing the rotation in which it is a pure stretch.
+> - A unitary $U_{b'a'}=\langle b'|a'\rangle$ is the table of the new axes' shadows on the old. The state does not change; its list of numbers does.
+> - Operators change as $X\to UXU^\dagger$ so that every physical number $\langle\beta|X|\alpha\rangle$ stays the same.
+> - Diagonalising an operator is just choosing the rotation in which it is a pure stretch.
 
 ### Expanding states in a complete basis
 
@@ -556,7 +571,10 @@ $$|\alpha\rangle = \frac{1}{\sqrt{2}}|0\rangle + \frac{1}{\sqrt{2}}|1\rangle.$$
 <span class="scope-extra-book">extra · book</span> *Sakurai §1.6–1.7 ([[modern-quantum-mechanics-3nbsped-9781108473224-1108473229_compress.pdf|Sakurai PDF pp.47–60]]); Griffiths §3.4; Shankar §1.10*
 
 > [!intuition] $p=-i\hbar\,d/dx$ is not a definition, it is a consequence
-> Momentum is *what moves the wave sideways*. If shifting by $\ell$ is $e^{-ip\ell/\hbar}$, then for small $\ell$ the change of $\psi(x)$ is $-\ell\,\psi'(x)$, so $p\leftrightarrow-i\hbar\,d/dx$. A plane wave $e^{ipx/\hbar}$ is the one shape a shift leaves unchanged except for a phase: it is the eigenfunction. The Fourier transform is the change of ruler from $x$ to $p$ (Figure DA.1 B).
+> - Momentum is *what moves the wave sideways*.
+> - If shifting by $\ell$ is $e^{-ip\ell/\hbar}$, then for small $\ell$ the change of $\psi(x)$ is $-\ell\,\psi'(x)$, so $p\leftrightarrow-i\hbar\,d/dx$.
+> - A plane wave $e^{ipx/\hbar}$ is the one shape a shift leaves unchanged except for a phase: it is the eigenfunction.
+> - The Fourier transform is the change of ruler from $x$ to $p$ (Figure DA.1 B).
 
 ### Continuous spectrum and position eigenkets
 
@@ -646,7 +664,8 @@ $$\psi(x') = \langle x'|\hat 1|\alpha\rangle = \int_{-\infty}^\infty dp'\, \lang
 <span class="scope-extra-book">extra · book</span> *Sakurai §1.6 ([[modern-quantum-mechanics-3nbsped-9781108473224-1108473229_compress.pdf|Sakurai PDF pp.47–54]]); Griffiths §3.2; Shankar §1.6*
 
 > [!intuition] Why $[\hat x,\hat p]=i\hbar$ is a statement about geometry
-> Slide a particle by $\ell$ and then read its position: you find $x+\ell$. Read its position and then slide: you find $x$ and then move the *answer*. The two orders differ by $\ell$, and $\ell$ is exactly what the generator $\hat p$ multiplies. The canonical commutator is the statement that **space has translation symmetry** written in the language of operators.
+> - Slide a particle by $\ell$ and then read its position: you find $x+\ell$. Read its position and then slide: you find $x$ and then move the *answer*.
+> - The two orders differ by $\ell$, and $\ell$ is exactly what the generator $\hat p$ multiplies. The canonical commutator is the statement that **space has translation symmetry** written in the language of operators.
 
 ### Unitary operators preserve geometry
 
@@ -677,7 +696,8 @@ $$\boxed{\ \mathcal{T}(\ell) = \exp\!\left(-\frac{i\hat p\ell}{\hbar}\right)\ }$
 > $$[\hat x, \hat 1 - \frac{i}{\hbar}\hat p\,dx'] = -\frac{i}{\hbar}[\hat x, \hat p]\,dx' = dx'\,\hat 1.$$
 > Dividing by $dx'$ and multiplying by $i\hbar$:
 > $$\boxed{\ [\hat x, \hat p] = i\hbar\hat 1\ }$$
-> So the canonical commutation relation follows once momentum is identified as the generator of translations (step 2 of the previous derivation). The commutator encodes the fact that translating a state shifts the outcome of a position measurement. $\square$
+> - So the canonical commutation relation follows once momentum is identified as the generator of translations (step 2 of the previous derivation).
+> - The commutator encodes the fact that translating a state shifts the outcome of a position measurement. $\square$
 
 ### The Hadamard lemma and shift of position
 > [!derivation] Derivation · The Hadamard lemma and shift of position
@@ -699,7 +719,8 @@ $$\boxed{\ \mathcal{T}(\ell) = \exp\!\left(-\frac{i\hat p\ell}{\hbar}\right)\ }$
 <span class="scope-extra-book">extra · book</span> *Sakurai §1.4–1.5 ([[modern-quantum-mechanics-3nbsped-9781108473224-1108473229_compress.pdf|Sakurai PDF pp.33–47]]); Griffiths §3.4–3.5; Shankar §1.9–1.10*
 
 > [!intuition] Commuting observables share a ruler; non-commuting ones do not
-> If $[A,B]=0$ there is a basis in which both are diagonal: read both at once. If not, the best you can do is trade: a state sharp in $A$ (an eigenket of $A$) is a superposition of $B$-eigenkets, so $B$ is spread. Robertson gives the exact exchange rate, $\Delta A\,\Delta B\ge\frac12|\langle[A,B]\rangle|$, and Figure DA.3 shows the Gaussian that pays no extra.
+> - If $[A,B]=0$ there is a basis in which both are diagonal: read both at once. If not, the best you can do is trade: a state sharp in $A$ (an eigenket of $A$) is a superposition of $B$-eigenkets, so $B$ is spread.
+> - Robertson gives the exact exchange rate, $\Delta A\,\Delta B\ge\frac12|\langle[A,B]\rangle|$, and Figure DA.3 shows the Gaussian that pays no extra.
 
 ### The measurement postulate in Dirac language
 
@@ -747,7 +768,12 @@ Examples:
 > Let $\hat A$ and $\hat B$ be two arbitrary Hermitian operators. For any state $|\alpha\rangle$, define the shifted operators:
 > $$\Delta\hat A \equiv \hat A - \langle A\rangle\hat 1, \qquad \Delta\hat B \equiv \hat B - \langle B\rangle\hat 1.$$
 > Note that $\Delta\hat A$ and $\Delta\hat B$ are Hermitian, and their commutator is identical to $[\hat A, \hat B]$:
-> $$[\Delta\hat A, \Delta\hat B] = [\hat A - \langle A\rangle, \hat B - \langle B\rangle] = [\hat A, \hat B].$$
+> $$
+> \begin{aligned}
+> [\Delta\hat A, \Delta\hat B]&=[\hat A - \langle A\rangle, \hat B - \langle B\rangle]\\
+> &=[\hat A, \hat B].
+> \end{aligned}
+> $$
 > Now construct two auxiliary kets:
 > $$|f\rangle \equiv \Delta\hat A|\alpha\rangle, \qquad |g\rangle \equiv \Delta\hat B|\alpha\rangle.$$
 > Their norms squared are the variances:
@@ -808,7 +834,9 @@ In position space for $\hat A = \hat x$ and $\hat B = \hat p$, this differential
 <span class="scope-extra-book">extra · book</span> *Sakurai §2.1 ([[modern-quantum-mechanics-3nbsped-9781108473224-1108473229_compress.pdf|Sakurai PDF pp.71–86]]); Griffiths §2.1; Shankar §4.1*
 
 > [!intuition] Time evolution is a spinning of the energy axes
-> In the energy basis $e^{-iHt/\hbar}$ multiplies the $n$-th component by $e^{-iE_nt/\hbar}$: each axis spins at its own rate $\omega_n=E_n/\hbar$. A state with one energy only changes phase (nothing observable moves: *stationary*). With two energies the components drift in relative phase and the probability sloshes at $\omega_{21}=(E_2-E_1)/\hbar$ — the quantum beat of Figure DA.4 C. Dynamics is interference between energy components.
+> - In the energy basis $e^{-iHt/\hbar}$ multiplies the $n$-th component by $e^{-iE_nt/\hbar}$: each axis spins at its own rate $\omega_n=E_n/\hbar$.
+> - A state with one energy only changes phase (nothing observable moves: *stationary*).
+> - With two energies the components drift in relative phase and the probability sloshes at $\omega_{21}=(E_2-E_1)/\hbar$ — the quantum beat of Figure DA.4 C. Dynamics is interference between energy components.
 
 ### The time-evolution operator
 
@@ -880,7 +908,8 @@ $$\omega_{mn} = \frac{E_m - E_n}{\hbar}.$$
 <span class="scope-extra-beyond">extra · beyond</span> *Sakurai §2.2 ([[modern-quantum-mechanics-3nbsped-9781108473224-1108473229_compress.pdf|Sakurai PDF pp.86–98]]); Shankar §4.3; Cohen-Tannoudji Ch. III*
 
 > [!intuition] Moving the camera or moving the scene
-> Schrödinger: the state moves, the measuring axes stay. Heisenberg: the state stays, the axes counter-rotate. Every prediction is a *relative* orientation of state and axes, so they agree on all of them (Figure DA.4 A,B). The Heisenberg form is the one that makes the classical limit obvious: $\dot x=p/m$, $\dot p=-V'(x)$ as *operator* equations.
+> - Schrödinger: the state moves, the measuring axes stay. Heisenberg: the state stays, the axes counter-rotate. Every prediction is a *relative* orientation of state and axes, so they agree on all of them (Figure DA.4 A,B).
+> - The Heisenberg form is the one that makes the classical limit obvious: $\dot x=p/m$, $\dot p=-V'(x)$ as *operator* equations.
 
 ### Defining the Heisenberg picture
 

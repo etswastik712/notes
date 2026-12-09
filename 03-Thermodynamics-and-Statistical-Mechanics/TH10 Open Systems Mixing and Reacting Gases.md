@@ -18,7 +18,8 @@ tags: [subject/thermo, type/chapter, taught, extra/beyond, src/lecture-notes, sr
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!info] Scope of this chapter
-> Bhagwat’s OneNote export and Arijit’s post-midsem photographs are taught sources. The additional model assumptions, original worked examples and multistream generalisation carry local scope labels. See [[TD2213 Taught Coverage]].
+> - Bhagwat’s OneNote export and Arijit’s post-midsem photographs are taught sources. The additional model assumptions, original worked examples and multistream generalisation carry local scope labels.
+> - See [[TD2213 Taught Coverage]].
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
 > **TD2213 taught coverage** · [[TD2213 Taught Coverage|Instructor and concept index]]
@@ -38,7 +39,9 @@ tags: [subject/thermo, type/chapter, taught, extra/beyond, src/lecture-notes, sr
 > - describe a reacting mixture by the **extent of reaction** $\varepsilon$, find the equilibrium composition from $K$, and predict the effect of pressure, inert gas and $\Delta\nu$ on it.
 
 > [!intuition] The one-sentence story
-> Treat the system as a box with a **boundary** that heat, work and matter can cross, and write down, for the whole box, what comes in minus what goes out equals what accumulates; the only thing that is *not* conserved is entropy, which can only be **generated** inside. Mixing and reacting are then the simplest "processes inside": ideal gases mix without any energy change, purely because the number of accessible arrangements grows ($\Delta S_{\rm mix}>0$, $\Delta G_{\rm mix}<0$), and for the reversible ideal-gas reactions considered here, the equilibrium extent is the interior minimum of the Gibbs energy. Its slope there is zero.
+> - Treat the system as a box with a **boundary** that heat, work and matter can cross, and write down, for the whole box, what comes in minus what goes out equals what accumulates; the only thing that is *not* conserved is entropy, which can only be **generated** inside.
+> - Mixing and reacting are then the simplest "processes inside": ideal gases mix without any energy change, purely because the number of accessible arrangements grows ($\Delta S_{\rm mix}>0$, $\Delta G_{\rm mix}<0$), and for the reversible ideal-gas reactions considered here, the equilibrium extent is the interior minimum of the Gibbs energy.
+> - Its slope there is zero.
 
 ![[fig_th10_mixing_reacting.png]]
 *A: entropy and Gibbs energy of mixing of two ideal gases against the mole fraction; the maximum is $R\ln2$ at $x=\tfrac12$ and $\Delta G_{\rm mix}=-T\Delta S_{\rm mix}$ at 298.15 K (§4). B: $[G(\varepsilon)-G(0)]/RT$ for $\mathrm{SO_2}+\tfrac12\mathrm{O_2}\rightleftharpoons\mathrm{SO_3}$ with $K=10$ (illustrative) at 0.1, 1 and 10 bar; the minima are at $\varepsilon=0.571,\ 0.764,\ 0.882$ (§5). C: equilibrium extent against pressure for $\Sigma\nu=-\tfrac12,\ 0,\ +1$ (§5). Numbers: `scripts/th10_numbers.py`; `scripts/fig_th10.py`.*
@@ -78,7 +81,9 @@ flowchart LR
 
 $$\boxed{\ \frac{\mathrm dU^{\rm t}}{\mathrm dt}=\dot Q-P_{\rm b}\frac{\mathrm dV^{\rm t}}{\mathrm dt}+\dot n H_{\rm stream}+\dot W\ }.$$
 
-The notebook writes $P$ for both pressures. Here $P_{\rm b}$ is the pressure associated with the moving-boundary work, while $H_{\rm stream}=U_{\rm stream}+P_{\rm stream}V_{\rm stream}$ uses the state at the flow port. This form neglects changes in bulk kinetic and gravitational potential energy.
+- The notebook writes $P$ for both pressures.
+- Here $P_{\rm b}$ is the pressure associated with the moving-boundary work, while $H_{\rm stream}=U_{\rm stream}+P_{\rm stream}V_{\rm stream}$ uses the state at the flow port.
+- This form neglects changes in bulk kinetic and gravitational potential energy.
 
 Term by term (the notes' annotation):
 - $\dot Q$: **heat** entering through the boundary;
@@ -105,7 +110,9 @@ Entropy enters with the heat (at the boundary temperature $T$) and with the matt
 
 **Closed system with only pressure–volume work and heat exchange at one temperature.** Combine with §2: $\dot Q=T\,\mathrm dS^{\rm t}/\mathrm dt-T\dot S^{\rm t}_{\rm gen}$ (equal to $T\,\mathrm dS^{\rm t}/\mathrm dt$ for a reversible process), hence
 $$T\dot S^{\rm t}_{\rm gen}=-\frac{\mathrm dU^{\rm t}}{\mathrm dt}+T\frac{\mathrm dS^{\rm t}}{\mathrm dt}-P_{\rm b}\frac{\mathrm dV^{\rm t}}{\mathrm dt}\ \ (\ge0).$$
-For spontaneous changes of the closed system under the stated constraints, the entropy generation is nonnegative. A negative value for a proposed direction means the direction is incompatible with those constraints. Zero entropy generation describes a reversible process, including the equilibrium limit. With the free energies $A=U-TS$ (Helmholtz) and $G=H-TS$ (Gibbs): at **constant $T,V$**, $\mathrm dA=-T\,\mathrm dS_{\rm gen}\le0$; at **constant $T,P$**, $\mathrm dG=\mathrm dU+P\,\mathrm dV-T\,\mathrm dS=\boxed{-T\,\mathrm dS_{\rm gen}}\le0$, i.e. **$G$ decreases in every spontaneous change and is minimal at equilibrium** ([[TH08 Gibbs Energy Equilibrium Constants and Phase Boundaries]] §1; TH05).
+- For spontaneous changes of the closed system under the stated constraints, the entropy generation is nonnegative.
+- A negative value for a proposed direction means the direction is incompatible with those constraints. Zero entropy generation describes a reversible process, including the equilibrium limit.
+- With the free energies $A=U-TS$ (Helmholtz) and $G=H-TS$ (Gibbs): at **constant $T,V$**, $\mathrm dA=-T\,\mathrm dS_{\rm gen}\le0$; at **constant $T,P$**, $\mathrm dG=\mathrm dU+P\,\mathrm dV-T\,\mathrm dS=\boxed{-T\,\mathrm dS_{\rm gen}}\le0$, i.e. **$G$ decreases in every spontaneous change and is minimal at equilibrium** ([[TH08 Gibbs Energy Equilibrium Constants and Phase Boundaries]] §1; TH05).
 
 ### 3.1 Three flow examples 🔵 (numbers: `scripts/th10_numbers.py`)
 > [!example] A heater (steady flow)
@@ -117,7 +124,9 @@ For spontaneous changes of the closed system under the stated constraints, the e
 > [!example] Filling a tank (unsteady)
 > An evacuated, rigid ($\mathrm dV^{\rm t}=0$), adiabatic tank is connected to a line at $T_{\rm line}$. §2 with $\dot Q=\dot W=0$: $\mathrm dU^{\rm t}/\mathrm dt=\dot nH_{\rm line}$; integrating, $U^{\rm t}_{\rm final}=N\,H_{\rm line}$, i.e. $C_vT_f=C_pT_{\rm line}$ and
 > $$T_f=\gamma\,T_{\rm line}.$$
-> Diatomic gas ($\gamma=7/5$) from a 300 K line ends at **420 K**; a monatomic gas ($\gamma=5/3$) at **500 K** ("the flow work $PV$ of the gas pushed in is turned into internal energy"). If filling stops when the tank pressure equals the line's, the entropy generated per mole admitted is $C_p\ln\gamma=9.79$ J mol$^{-1}$K$^{-1}$ (diatomic). *Check:* $C_vT_f=8730.2=C_pT_{\rm line}$ J mol$^{-1}$.
+> - Diatomic gas ($\gamma=7/5$) from a 300 K line ends at **420 K**; a monatomic gas ($\gamma=5/3$) at **500 K** ("the flow work $PV$ of the gas pushed in is turned into internal energy").
+> - If filling stops when the tank pressure equals the line's, the entropy generated per mole admitted is $C_p\ln\gamma=9.79$ J mol$^{-1}$K$^{-1}$ (diatomic).
+> - *Check:* $C_vT_f=8730.2=C_pT_{\rm line}$ J mol$^{-1}$.
 
 ## 4. Mixing of ideal gases
 <span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Bhagwat.pdf#page=3|Bhagwat, p. 3]]–4 · [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=12|Arijit, post-midsem p. 12]]–14* · <span class="scope-extra-beyond">extra · beyond</span> *numbers, $N$ components, the work to separate air*
@@ -142,7 +151,9 @@ which is the ideal-gas chemical potential of TH05 with $P_i=x_iP$.
 > | $1:3$ | $4.676$ | $-1.394$ |
 > | equimolar ternary | $R\ln3=9.134$ | $-2.723$ |
 >
-> The entropy is **maximal for equal fractions** and equals $R\ln N$ for $N$ components. The same $1.274$ kJ per mole of air is the **minimum work to separate air into pure N$_2$ and O$_2$** at 298.15 K (reversible isothermal separation; [[SM06 Entropy Information and the Arrow of Time]], availability). For $2$ mol A and $3$ mol B: $\Delta S=-R(2\ln0.4+3\ln0.6)=27.98$ J K$^{-1}$ ($5.596$ per mole), $\Delta G_{\rm mix}(300\ \mathrm K)=-8.39$ kJ.
+> - The entropy is **maximal for equal fractions** and equals $R\ln N$ for $N$ components.
+> - The same $1.274$ kJ per mole of air is the **minimum work to separate air into pure N$_2$ and O$_2$** at 298.15 K (reversible isothermal separation; [[SM06 Entropy Information and the Arrow of Time]], availability).
+> - For $2$ mol A and $3$ mol B: $\Delta S=-R(2\ln0.4+3\ln0.6)=27.98$ J K$^{-1}$ ($5.596$ per mole), $\Delta G_{\rm mix}(300\ \mathrm K)=-8.39$ kJ.
 
 > [!derivation] Derivation · The notebook's route: $\Delta G_{\rm mix}$ from $\mathrm dG=V\mathrm dP$ (pp. 12–14)
 > **1.** A mixture of $80\%$ N$_2$ and $20\%$ O$_2$, initially at $1$ atm and $300$ K: the *partial pressure* of a component is the pressure it would need to occupy the final volume $V_T$ alone, $P_i=x_iP$ (the page: $n_{\rm N_2}=P_{\rm N_2}V_{\rm N_2}/RT$ and $P\,V_T=\sum P_iV_i$ with $V_T=\sum V_i$ "volume being added" when the final pressure is $P_f=1$ atm). From $G=f(T,P)$, $\mathrm dG=V\mathrm dP-S\mathrm dT$, **at constant $T$** $\mathrm dG=V\mathrm dP$, and for an ideal gas $V=RT/P$:
@@ -175,21 +186,42 @@ which is the ideal-gas chemical potential of TH05 with $P_i=x_iP$.
 
 > [!example] $\mathrm{SO_2}+\tfrac12\mathrm{O_2}\rightleftharpoons\mathrm{SO_3}$ with $K=10$ (illustrative value, not a measured $K$) 🔵
 > Start with $1$ mol SO$_2$ and $\tfrac12$ mol O$_2$: moles $(1-\varepsilon,\ \tfrac{1-\varepsilon}2,\ \varepsilon)$, total $N=\tfrac{3-\varepsilon}2$, so $x=\big(\tfrac{2(1-\varepsilon)}{3-\varepsilon},\ \tfrac{1-\varepsilon}{3-\varepsilon},\ \tfrac{2\varepsilon}{3-\varepsilon}\big)$ and
-> $$K=\frac{x_{\rm SO_3}}{x_{\rm SO_2}\sqrt{x_{\rm O_2}}}\Big(\frac P{P^\circ}\Big)^{-1/2}=\frac{\varepsilon\sqrt{3-\varepsilon}}{(1-\varepsilon)^{3/2}}\Big(\frac P{P^\circ}\Big)^{-1/2}.$$
+> $$
+> \begin{aligned}
+> K&=\frac{x_{\rm SO_3}}{x_{\rm SO_2}\sqrt{x_{\rm O_2}}}\Big(\frac P{P^\circ}\Big)^{-1/2}\\
+> &=\frac{\varepsilon\sqrt{3-\varepsilon}}{(1-\varepsilon)^{3/2}}\Big(\frac P{P^\circ}\Big)^{-1/2}.
+> \end{aligned}
+> $$
 > | $P$ (bar) | 0.1 | 1 | 2 | 5 | 10 | 50 | 200 |
 > |---|---|---|---|---|---|---|---|
 > | $\varepsilon_{\rm eq}$ | 0.5707 | **0.7645** | 0.8074 | 0.8537 | 0.8819 | 0.9290 | 0.9547 |
 > | $x_{\rm SO_3}$ | 0.470 | 0.684 | 0.737 | 0.796 | 0.833 | 0.897 | 0.934 |
 >
-> At 1 bar: $x=(0.2107,\ 0.1054,\ 0.6839)$ for SO$_2$, O$_2$, SO$_3$. **Inert gas at constant total pressure** (1 bar) acts like a **dilution**, i.e. like lowering $P$ ($\Sigma\nu<0$ pushes back): with $0,\ 1.5,\ 3,\ 10$ mol of inert, $\varepsilon_{\rm eq}=0.7645,\ 0.7031,\ 0.6667,\ 0.5783$. At **constant volume and temperature** adding an inert gas changes no partial pressure, hence not $Q$: **no shift**. 
+> - At 1 bar: $x=(0.2107,\ 0.1054,\ 0.6839)$ for SO$_2$, O$_2$, SO$_3$.
+> - **Inert gas at constant total pressure** (1 bar) acts like a **dilution**, i.e. like lowering $P$ ($\Sigma\nu<0$ pushes back): with $0,\ 1.5,\ 3,\ 10$ mol of inert,
+>
+>   $$
+>   \varepsilon_{\rm eq}=0.7645,\ 0.7031,\ 0.6667,\ 0.5783.
+>   $$
+> - At **constant volume and temperature** adding an inert gas changes no partial pressure, hence not $Q$: **no shift**. 
 >
 > **$\Sigma\nu=0$:** $\mathrm H_2+\mathrm I_2\rightleftharpoons2\mathrm{HI}$ (start $1,1,0$): $K=\dfrac{4\varepsilon^2}{(1-\varepsilon)^2}$, so $\varepsilon_{\rm eq}=\dfrac{\sqrt K}{2+\sqrt K}$ at every pressure ($K=50$: $0.7795$). **$\Sigma\nu=+1$:** $\mathrm N_2\mathrm O_4\rightleftharpoons2\mathrm{NO_2}$ (start $1,0$): $K=\dfrac{4\varepsilon^2}{1-\varepsilon^2}\dfrac P{P^\circ}$, $\varepsilon_{\rm eq}=\sqrt{K/(K+4P/P^\circ)}$; $K=0.15$ (illustrative): $\varepsilon_{\rm eq}=0.522,\ 0.190,\ 0.061$ at $0.1,\ 1,\ 10$ bar: the dissociation *falls* as $P$ rises.
 
 > [!key] Why these ideal-gas examples have an interior equilibrium 🔵
-> $\partial G^{\rm t}/\partial\varepsilon=RT\ln(Q/K)$. As $\varepsilon\to0$ a **product** has $x\to0$, so $Q\to0$ and the slope $\to-\infty$ (the first bit of reaction always lowers $G$); as the limiting **reactant** runs out, $x\to0$ in a denominator, $Q\to\infty$ and the slope $\to+\infty$. For SO$_2$/SO$_3$ at $K=10$, $P=1$ bar: $\ln(Q/K)=-15.57$ at $\varepsilon=10^{-6}$ and $+18.77$ at $1-10^{-6}$. The **entropy of mixing** terms $n_i\ln x_i$ in $G$ give the divergent slopes in this example and place its equilibrium in the interior (Fig. B; the grid minimum $\varepsilon=0.7640$ and the root of $Q=K$, $0.76448$, coincide).
+> - $\partial G^{\rm t}/\partial\varepsilon=RT\ln(Q/K)$.
+> - As $\varepsilon\to0$ a **product** has $x\to0$, so $Q\to0$ and the slope $\to-\infty$ (the first bit of reaction always lowers $G$); as the limiting **reactant** runs out, $x\to0$ in a denominator, $Q\to\infty$ and the slope $\to+\infty$.
+> - For SO$_2$/SO$_3$ at $K=10$, $P=1$ bar: $\ln(Q/K)=-15.57$ at $\varepsilon=10^{-6}$ and $+18.77$ at $1-10^{-6}$.
+> - The **entropy of mixing** terms $n_i\ln x_i$ in $G$ give the divergent slopes in this example and place its equilibrium in the interior (Fig. B; the grid minimum $\varepsilon=0.7640$ and the root of $Q=K$, $0.76448$, coincide).
 
 > [!example] The notebook's $\Sigma\nu=0$ example: the water-gas shift $\mathrm{CO}+\mathrm{H_2O}\rightleftharpoons\mathrm{CO_2}+\mathrm{H_2}$ at 1100 K (pp. 17–18)
-> The page writes $K$ with $x_i$ and $P/P^\circ$ and notes that for $\Sigma\nu=0$ **the $P/P^\circ$ factors cancel, so pressure has no effect**. At $1100$ K it takes $\Delta G^\circ=0$ (so $K=1$) and starts with $1$ mol CO and $1$ mol steam: $n=(1-\varepsilon,\,1-\varepsilon,\,\varepsilon,\,\varepsilon)$, $\sum n=2$, $K=\dfrac{(\varepsilon/2)^2}{((1-\varepsilon)/2)^2}=1\Rightarrow\boxed{\varepsilon=\tfrac12}$. A side calculation on the page with $1$ mol CO and $2$ mol steam gives $\varepsilon^2=(1-\varepsilon)(2-\varepsilon)=2-3\varepsilon+\varepsilon^2$, so $\boxed{\varepsilon=\tfrac23}$ (both exact; more steam pushes the reaction forward). The general statement of the page: $-\dfrac{\Delta G^\circ_T}{RT}=\ln\Big(\dfrac{\text{products}}{\text{reactants}}\Big)\Big(\dfrac P{P^\circ}\Big)^{\Sigma\nu}$, so $\dfrac{\rm prod}{\rm react}=e^{-\Delta G^\circ/RT}\Big(\dfrac P{P^\circ}\Big)^{-\Sigma\nu}$ [the notebook writes the exponent as $+\Sigma\nu$ in the last line; I have corrected the sign to agree with the first line]: **for $P>P^\circ$ and $\Sigma\nu<0$ products increase with $P$; for $\Sigma\nu>0$ products decrease**. (The $\Delta G^\circ=0$ at 1100 K is the page's given, not a looked-up value.)
+> - The page writes $K$ with $x_i$ and $P/P^\circ$ and notes that for $\Sigma\nu=0$ **the $P/P^\circ$ factors cancel, so pressure has no effect**.
+> - At $1100$ K it takes $\Delta G^\circ=0$ (so $K=1$) and starts with $1$ mol CO and $1$ mol steam: $n=(1-\varepsilon,\,1-\varepsilon,\,\varepsilon,\,\varepsilon)$, $\sum n=2$,
+>
+>   $$
+>   K=\dfrac{(\varepsilon/2)^2}{((1-\varepsilon)/2)^2}=1\Rightarrow\boxed{\varepsilon=\tfrac12}.
+>   $$
+> - A side calculation on the page with $1$ mol CO and $2$ mol steam gives $\varepsilon^2=(1-\varepsilon)(2-\varepsilon)=2-3\varepsilon+\varepsilon^2$, so $\boxed{\varepsilon=\tfrac23}$ (both exact; more steam pushes the reaction forward).
+> - The general statement of the page: $-\dfrac{\Delta G^\circ_T}{RT}=\ln\Big(\dfrac{\text{products}}{\text{reactants}}\Big)\Big(\dfrac P{P^\circ}\Big)^{\Sigma\nu}$, so $\dfrac{\rm prod}{\rm react}=e^{-\Delta G^\circ/RT}\Big(\dfrac P{P^\circ}\Big)^{-\Sigma\nu}$ [the notebook writes the exponent as $+\Sigma\nu$ in the last line; I have corrected the sign to agree with the first line]: **for $P>P^\circ$ and $\Sigma\nu<0$ products increase with $P$; for $\Sigma\nu>0$ products decrease**. (The $\Delta G^\circ=0$ at 1100 K is the page's given, not a looked-up value.)
 
 > [!key] Rate versus yield: the Haber remark (p. 15)
 > "Nitrogen and hydrogen react at **low $T$: higher yield but very slow**; at **high $T$: very fast but the yield falls** (equilibrium reached)". The two halves are the thermodynamic statement ($\mathrm{N_2}+3\mathrm{H_2}\rightleftharpoons2\mathrm{NH_3}$ is exothermic, so $K$ falls as $T$ rises: van 't Hoff, [[TH08 Gibbs Energy Equilibrium Constants and Phase Boundaries]] §4, $K(298\ \mathrm K)=5.8\times10^5\to K(773\ \mathrm K)=6.9\times10^{-5}$) and the kinetic one (the rate rises with $T$); and with $\Sigma\nu=-2$ high pressure raises the yield (§5 above), the reason such a reaction is run hot, at high $P$ and on a catalyst.
@@ -206,7 +238,11 @@ which is the ideal-gas chemical potential of TH05 with $P_i=x_iP$.
 
 A closed vessel holds liquid and vapour at fixed $T,P$: $G^{\rm t}=n^vG^v+n^lG^l$ with $n^v+n^l$ constant, so $\mathrm dn^l=-\mathrm dn^v$. At fixed $T,P$ the molar $G^v,G^l$ are **intensive** and do not change, hence
 $$\mathrm dG^{\rm t}=(G^v-G^l)\,\mathrm dn^v.$$
-If $G^v<G^l$ then $\mathrm dG^{\rm t}<0$ requires $\mathrm dn^v>0$: **the liquid vaporises**; if $G^v>G^l$ the vapour condenses; **at equilibrium $G^v=G^l$** and $\mathrm dG^{\rm t}=0$. Along the coexistence curve both change together, $\mathrm dG^v=\mathrm dG^l$: $V^v\mathrm dP-S^v\mathrm dT=V^l\mathrm dP-S^l\mathrm dT$, so $\dfrac{\mathrm dP}{\mathrm dT}=\dfrac{\Delta S}{\Delta V}=\dfrac{\Delta H_{\rm vap}}{T\Delta V}$ and, for an ideal vapour with $V^v\gg V^l$ ($\Delta V\simeq RT/P$), $\dfrac{\mathrm d\ln P}{\mathrm dT}=\dfrac{\Delta H_{\rm vap}}{RT^2}$: **Clausius–Clapeyron**, the same form as van 't Hoff (notes: "similar to Clausius–Clapeyron"), derived and applied in TH08 §5. *Number from the notebook's setting* (pp. 7–8: "from a given $P_i,T_i,T_f$ you find $P_f$ for equilibrium"; then "for $0.7$ atm $=P_2$, $P_1=1$ atm"): the boiling point at $0.7$ atm, $\frac1{T_2}=\frac1{T_1}-\frac R{\Delta H_{\rm vap}}\ln0.7$ with $T_1=373.15$ K and $\Delta H_{\rm vap}=40.66$ kJ mol$^{-1}$ (recalled): $T_2=363.26$ K $=\mathbf{90.1}$ °C, about $9.9$ K lower than at 1 atm (compare the altitude example in TH08 §5). The notebook derives $\mathrm dP/\mathrm dT=\Delta H^{\rm vap}/(T\Delta V^{\rm vap})$ (the Clapeyron relation) from $\mathrm dG^v=\mathrm dG^l$ exactly as above, then notes $\Delta V^{\rm vap}\approx V^v$ is much larger than $V^l$ and $V^v=RT/P$. *Number* 🔵: water at 373.15 K and 90 kPa (below the 101.325 kPa vapour pressure): the vapour's chemical potential is lower than at saturation by $RT\ln(90/101.325)=-367.7$ J mol$^{-1}$, the liquid's by only $V\Delta P=-0.20$ J mol$^{-1}$, so $G^v-G^l=-367.5$ J mol$^{-1}<0$ and the liquid **vaporises**.
+- If $G^v<G^l$ then $\mathrm dG^{\rm t}<0$ requires $\mathrm dn^v>0$: **the liquid vaporises**; if $G^v>G^l$ the vapour condenses; **at equilibrium $G^v=G^l$** and $\mathrm dG^{\rm t}=0$.
+- Along the coexistence curve both change together, $\mathrm dG^v=\mathrm dG^l$: $V^v\mathrm dP-S^v\mathrm dT=V^l\mathrm dP-S^l\mathrm dT$, so $\dfrac{\mathrm dP}{\mathrm dT}=\dfrac{\Delta S}{\Delta V}=\dfrac{\Delta H_{\rm vap}}{T\Delta V}$ and, for an ideal vapour with $V^v\gg V^l$ ($\Delta V\simeq RT/P$), $\dfrac{\mathrm d\ln P}{\mathrm dT}=\dfrac{\Delta H_{\rm vap}}{RT^2}$: **Clausius–Clapeyron**, the same form as van 't Hoff (notes: "similar to Clausius–Clapeyron"), derived and applied in TH08 §5.
+- *Number from the notebook's setting* (pp. 7–8: "from a given $P_i,T_i,T_f$ you find $P_f$ for equilibrium"; then "for $0.7$ atm $=P_2$, $P_1=1$ atm"): the boiling point at $0.7$ atm, $\frac1{T_2}=\frac1{T_1}-\frac R{\Delta H_{\rm vap}}\ln0.7$ with $T_1=373.15$ K and $\Delta H_{\rm vap}=40.66$ kJ mol$^{-1}$ (recalled): $T_2=363.26$ K $=\mathbf{90.1}$ °C, about $9.9$ K lower than at 1 atm (compare the altitude example in TH08 §5).
+- The notebook derives $\mathrm dP/\mathrm dT=\Delta H^{\rm vap}/(T\Delta V^{\rm vap})$ (the Clapeyron relation) from $\mathrm dG^v=\mathrm dG^l$ exactly as above, then notes $\Delta V^{\rm vap}\approx V^v$ is much larger than $V^l$ and $V^v=RT/P$.
+- *Number* 🔵: water at 373.15 K and 90 kPa (below the 101.325 kPa vapour pressure): the vapour's chemical potential is lower than at saturation by $RT\ln(90/101.325)=-367.7$ J mol$^{-1}$, the liquid's by only $V\Delta P=-0.20$ J mol$^{-1}$, so $G^v-G^l=-367.5$ J mol$^{-1}<0$ and the liquid **vaporises**.
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: Reacting ideal gases: the minimum of G(ε), and how pressure and inert gas shift it

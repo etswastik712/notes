@@ -14,7 +14,8 @@ tags: [subject/thermo, type/concept, taught, src/lecture-notes, status/draft, sr
 > These pages establish the taught coverage. The other scope labels below apply to their corresponding examples and extensions.
 
 > [!definition] Definition
-> For three locally related variables, $(\partial x/\partial y)_z(\partial y/\partial z)_x(\partial z/\partial x)_y=-1$ wherever the reciprocal derivatives exist. Expand $dx=x_y\,dy+x_z\,dz$ and set $dx=0$ to obtain $(\partial y/\partial z)_x=-x_z/x_y$. For a fixed-composition fluid, $dV=V\alpha\,dT-V\kappa_T\,dP$ gives $(\partial P/\partial T)_V=\alpha/\kappa_T$.
+> - For three locally related variables, $(\partial x/\partial y)_z(\partial y/\partial z)_x(\partial z/\partial x)_y=-1$ wherever the reciprocal derivatives exist.
+> - Expand $dx=x_y\,dy+x_z\,dz$ and set $dx=0$ to obtain $(\partial y/\partial z)_x=-x_z/x_y$. For a fixed-composition fluid, $dV=V\alpha\,dT-V\kappa_T\,dP$ gives $(\partial P/\partial T)_V=\alpha/\kappa_T$.
 
 > [!intuition] In one picture
 > A state equation constrains three quantities that can be used as local coordinates.

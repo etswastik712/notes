@@ -22,7 +22,9 @@ tags: [subject/eco-evo, type/concept, taught, extra/book, src/slides, status/dra
 > Stack the age classes sideways: a wide bottom means many children relative to adults, so tomorrow's parents outnumber today's.
 
 ## Reading and computing a pyramid
-Each bar is the share of the population in an age class. If a population has been growing at a steady $r$, the age distribution is the stable one ([[Stable Age Distribution]]): shares fall with age like $l_xe^{-rx}$. A broad base means $r>0$, near-vertical sides $r\approx0$, a narrow base $r<0$ (slide 29).
+- Each bar is the share of the population in an age class.
+- If a population has been growing at a steady $r$, the age distribution is the stable one ([[Stable Age Distribution]]): shares fall with age like $l_xe^{-rx}$.
+- A broad base means $r>0$, near-vertical sides $r\approx0$, a narrow base $r<0$ (slide 29).
 
 > [!example] Three countries (Molles Fig. 11.24; UN 2020)
 > Sweden $b=d=0.010$, $r=0$; Hungary $b=0.010$, $d=0.013$, $r=-0.003$ (halving time $\ln2/0.003=231$ years); Rwanda $b=0.037$, $d=0.010$, $r=+0.027$ (doubling time 25.7 years; $\lambda=e^{r}=1.027$). My model pyramids ($R_0=2.0,\ 1.0,\ 0.6$): $\lambda=1.12,\ 1.00,\ 0.92$ per five years, and 36 %, 20 %, 12 % of the population under 15.

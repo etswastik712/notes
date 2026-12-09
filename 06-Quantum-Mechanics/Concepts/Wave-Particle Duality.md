@@ -30,7 +30,8 @@ tags: [subject/qm, type/concept, taught, src/lecture-notes, status/draft]
 > Electrons at 100 V have $\lambda=0.1226$ nm: comparable to atomic spacings, so crystals diffract them. A baseball (0.145 kg, 40 m/s) has $\lambda=1.1\times10^{-34}$ m: no wave effect can be observed.
 
 > [!pitfall] Not "sometimes a wave, sometimes a particle"
-> A single entity is described by a single $\psi$. What you *see* depends on the measurement: a position detector gives a localised hit, a set of slits gives fringes. Classical wave and classical particle are two **idealisations**; the lecture notes stress that quantum matter fits neither column ([[QM01 From Waves to Probabilities]] §5).
+> - A single entity is described by a single $\psi$. What you *see* depends on the measurement: a position detector gives a localised hit, a set of slits gives fringes.
+> - Classical wave and classical particle are two **idealisations**; the lecture notes stress that quantum matter fits neither column ([[QM01 From Waves to Probabilities]] §5).
 
 Used in: [[QM01 From Waves to Probabilities]]. Related: [[Born Rule]] · [[Wavefunction]] · [[de Broglie Relation]] · [[Compton Scattering]].
 

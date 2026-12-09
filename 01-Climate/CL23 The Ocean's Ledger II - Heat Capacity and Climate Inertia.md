@@ -18,7 +18,10 @@ tags: [subject/climate, type/chapter, taught, extra/beyond, src/joy, status/draf
 <span class="scope-taught">taught · in syllabus (2026 Joy, O2 and O3)</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!warning] Where this chapter comes from (added 2026-11-13)
-> **Primary source: Joy's Week 2 slide deck** (frames 1–40, "Where does it go?"; PDF with speaker notes in `earth-and-climate/climate/lecture-notes-slides/joy_slides_pdf/`), then the **O2 and O3 handouts**, then the **Daisyworld-with-an-Ocean tutorial** (Part 1), whose numbers I reproduced. Joy's readings for these lectures (Stewart §6.10, Hartmann §4.2–4.3, §4.9, §7.3, §10.6) are on his list but **were not read in this pass**: they appear only as Joy cites them. Neena's 2025 version of the heat-storage and mixed-layer story is [[CL18 The Ocean as the Climate System's Heat Reservoir]] §5–6; CL23 adds Joy's conduction-versus-stirring argument, the slab equation, the timescale ruler and the weather-noise (Hasselmann) result, none of which CL18 has. Every number marked 🔵 was recomputed with `scripts/joy_inertia_numbers.py`, `scripts/daisy_ocean.py` or the CERES files.
+> - **Primary source: Joy's Week 2 slide deck** (frames 1–40, "Where does it go?"; PDF with speaker notes in `earth-and-climate/climate/lecture-notes-slides/joy_slides_pdf/`), then the **O2 and O3 handouts**, then the **Daisyworld-with-an-Ocean tutorial** (Part 1), whose numbers I reproduced.
+> - Joy's readings for these lectures (Stewart §6.10, Hartmann §4.2–4.3, §4.9, §7.3, §10.6) are on his list but **were not read in this pass**: they appear only as Joy cites them.
+> - Neena's 2025 version of the heat-storage and mixed-layer story is [[CL18 The Ocean as the Climate System's Heat Reservoir]] §5–6; CL23 adds Joy's conduction-versus-stirring argument, the slab equation, the timescale ruler and the weather-noise (Hasselmann) result, none of which CL18 has.
+> - Every number marked 🔵 was recomputed with `scripts/joy_inertia_numbers.py`, `scripts/daisy_ocean.py` or the CERES files.
 
 > [!syllabus] Syllabus map
 > 🟢 **Taught (Joy, 2026)**
@@ -43,10 +46,14 @@ tags: [subject/climate, type/chapter, taught, extra/beyond, src/joy, status/draf
 ## 1. Which heat capacity?
 <span class="scope-taught">taught</span> *O2 handout §4*
 
-A continental climate has big swings, a coastal one small swings. It is not that water "retains heat" better: anything stores heat. The question is **how much the temperature changes per joule absorbed**, i.e. the heat capacity $C$. But *which* heat capacity? The ocean is 4 km deep and the rock under your feet kilometres thick; if all of it took part in every exchange no temperature would ever change. What matters is the **effective** heat capacity: that of the part the weather's push actually reaches. That depends on **how heat gets below the surface**: by **conduction** on land, by **stirring** in the ocean.
+- A continental climate has big swings, a coastal one small swings. It is not that water "retains heat" better: anything stores heat.
+- The question is **how much the temperature changes per joule absorbed**, i.e. the heat capacity $C$. But *which* heat capacity?
+- The ocean is 4 km deep and the rock under your feet kilometres thick; if all of it took part in every exchange no temperature would ever change.
+- What matters is the **effective** heat capacity: that of the part the weather's push actually reaches. That depends on **how heat gets below the surface**: by **conduction** on land, by **stirring** in the ocean.
 
 > [!definition] An adjustment time · 🔵 Extra beyond
-> Once forcing stops, a linear slab obeys $C\dot T=-\lambda T$. Separating variables gives $\ln[T(t)/T(0)]=-\lambda t/C$. The time $C/\lambda$ for an anomaly to decay to $1/e$ of its initial value is the timescale the seasonal period competes with.
+> - Once forcing stops, a linear slab obeys $C\dot T=-\lambda T$. Separating variables gives $\ln[T(t)/T(0)]=-\lambda t/C$.
+> - The time $C/\lambda$ for an anomaly to decay to $1/e$ of its initial value is the timescale the seasonal period competes with.
 
 > [!example] Worked example · Derive the lag of a heated mixed layer
 > <span class="scope-extra-beyond">extra · beyond</span>
@@ -83,7 +90,10 @@ the swing **fades** with depth and **lags** (peaks later deeper). Fast forcing g
 ## 4. Ocean: it can stir itself
 <span class="scope-taught">taught</span> *Week 2 deck frames 18–28; O2 handout §6 and "Read this part"; O3 handout §2*
 
-**If water only conducted** it would be no better than soil: its molecular diffusivity is only κ ≈ 1.4×10⁻⁷ m² s⁻¹, so a day reaches ≈ 6 cm and a year ≈ 1.2 m (🔵 6.2 cm, 1.19 m), a slab of ≈ **0.8 m** of water (🔵 0.84 m) against soil's 0.6–1.1 m. Water's large ρc only makes up for its short reach. The ocean's inertia comes from **stirring**: wind and breaking waves from above, cooling water sinking at night and in winter. Turbulent eddies mix heat **10⁴–10⁶ times faster** than molecules (Stewart ch. 8, as Joy cites it), so the top layer is at one temperature all the way down: the **mixed layer** ([[Mixed Layer]]). Conduction only: ≈ 1.2 m; soil: 1.7–3.2 m; stirred: tens to hundreds of metres.
+- **If water only conducted** it would be no better than soil: its molecular diffusivity is only κ ≈ 1.4×10⁻⁷ m² s⁻¹, so a day reaches ≈ 6 cm and a year ≈ 1.2 m (🔵 6.2 cm, 1.19 m), a slab of ≈ **0.8 m** of water (🔵 0.84 m) against soil's 0.6–1.1 m. Water's large ρc only makes up for its short reach.
+- The ocean's inertia comes from **stirring**: wind and breaking waves from above, cooling water sinking at night and in winter.
+- Turbulent eddies mix heat **10⁴–10⁶ times faster** than molecules (Stewart ch. 8, as Joy cites it), so the top layer is at one temperature all the way down: the **mixed layer** ([[Mixed Layer]]).
+- Conduction only: ≈ 1.2 m; soil: 1.7–3.2 m; stirred: tens to hundreds of metres.
 
 **What sets the depth (stirring against stratification).** Wind drags the top water, the layer below less; the shear is turbulent and eddies carry water up and down. The stirring stops where the warm light water above sits on cold dense water below, because mixing them raises the column's potential energy and the wind must supply that energy.
 
@@ -95,7 +105,9 @@ the swing **fades** with depth and **lags** (peaks later deeper). Fast forcing g
 
 Why the deepest northern mixed layers (off Japan, off North America) coincide with the starts of the **storm tracks** (storms stir, and warm water supplies the vapour that fuels them), and why the Southern Ocean's is deep and uniform (strong winds all the way round and **no land** in the way: land is "sandpaper" to the wind, the sea is smooth): O3 handout §2. The monsoon wind itself is the surface inflow replacing air that rose in the rain belt (same handout).
 
-**Below the mixed layer.** The thermocline resists stirring; the eddy diffusivity there is $K\sim10^{-5}$–$10^{-4}$ m² s⁻¹ (≈ 10⁻⁵ from the tracer-release experiment of Ledwell et al. 1993, a paper not read). With the same $d=\sqrt{2K/\omega}$ the reach **from the base of the mixed layer** is (🔵, matching the slide): 1 yr → **10 / 32 m**, 10 yr → **32 / 100 m**, 100 yr → **100 / 317 m** (for $K=10^{-5}$ / $10^{-4}$). The deep ocean joins in only at long timescales. And note Joy's point: **no water has gone anywhere**; mixing up and down alone sets the ocean's active thermal inertia.
+- **Below the mixed layer.** The thermocline resists stirring; the eddy diffusivity there is $K\sim10^{-5}$–$10^{-4}$ m² s⁻¹ (≈ 10⁻⁵ from the tracer-release experiment of Ledwell et al. 1993, a paper not read).
+- With the same $d=\sqrt{2K/\omega}$ the reach **from the base of the mixed layer** is (🔵, matching the slide): 1 yr → **10 / 32 m**, 10 yr → **32 / 100 m**, 100 yr → **100 / 317 m** (for $K=10^{-5}$ / $10^{-4}$).
+- The deep ocean joins in only at long timescales. And note Joy's point: **no water has gone anywhere**; mixing up and down alone sets the ocean's active thermal inertia.
 
 ## 5. The slab equation and the timescale ruler
 <span class="scope-taught">taught</span> *Week 2 deck frames 29–31; O3 handout §3*
@@ -152,7 +164,10 @@ Sorted by timescale (power spectrum of departures from the average year):
 ## 8. Inertia today
 <span class="scope-taught">taught</span> *Week 2 deck frame 39; O3 handout §5*
 
-Earth gains ≈ **+1.0 W m⁻²** (CERES 2010–2020, slide; 🔵 +1.26 W m⁻² for 2010–2024 with a trend of +0.61 W m⁻² per decade, [[CL22 The Ocean's Ledger I - Accounting for Energy]] §3). The slide cites WMO (State of the Global Climate 2025: > 91 % of the excess heat goes into the ocean) and Forster et al. (2026: imbalance more than doubled since 1976–1995); neither was read. The satellite global mean is **pinned to ocean thermometers** (EBAF adjusted to in-situ heat storage, Loeb et al. 2018, as Joy cites it). **Inertia is why warming lags**: most of the extra heat goes where it barely shows at the surface.
+- Earth gains ≈ **+1.0 W m⁻²** (CERES 2010–2020, slide; 🔵 +1.26 W m⁻² for 2010–2024 with a trend of +0.61 W m⁻² per decade, [[CL22 The Ocean's Ledger I - Accounting for Energy]] §3).
+- The slide cites WMO (State of the Global Climate 2025: > 91 % of the excess heat goes into the ocean) and Forster et al. (2026: imbalance more than doubled since 1976–1995); neither was read.
+- The satellite global mean is **pinned to ocean thermometers** (EBAF adjusted to in-situ heat storage, Loeb et al. 2018, as Joy cites it).
+- **Inertia is why warming lags**: most of the extra heat goes where it barely shows at the surface.
 
 *No free lunch.* The mixed layer catches up within a few τ but keeps leaking heat into the deep ocean, which takes centuries to fill; the deep circulation returns deep water only after centuries, so the whole system needs of order **1,000 years** to rebalance and the emissions of the past 150 years shape the climate for centuries (O3 handout §5). 🔵 In the tutorial model a 5 % brighter sun (ΔL = 0.05) warms the planet by **5.79 K** eventually (handout 5.8): the share reached after 10 / 100 / 500 yr is **79 / 87 / 98 %** with the deep ocean and **94 / 100 / 100 %** without (handout 80 / 87 / 98 and 95 / 100 / 100). My one-year share (26–27 %) is lower than the handout's (35 %, 37 %): the convention behind that one number is not recoverable from the handout.
 

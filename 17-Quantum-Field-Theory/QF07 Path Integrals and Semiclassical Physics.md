@@ -22,14 +22,16 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
 > [!intuition] Starting point
-> For a single coordinate the amplitude for a trip with an intermediate stop is the sum over all stop positions of the two segment amplitudes multiplied together. Repeating this composition creates a path integral. An inserted source is a mathematical knob for extracting correlations by differentiation.
+> - For a single coordinate the amplitude for a trip with an intermediate stop is the sum over all stop positions of the two segment amplitudes multiplied together.
+> - Repeating this composition creates a path integral. An inserted source is a mathematical knob for extracting correlations by differentiation.
 
 > [!key] After this chapter you can
 > - Derive the time-sliced action weighting.
 > - Generate free correlators from a Gaussian and identify a semiclassical saddle.
 
 > [!definition] Definition · Kernel and source functional
-> A kernel is the amplitude to reach one specified final configuration from an initial one. A source functional assigns a number to a whole externally chosen source profile. Differentiating it samples correlation functions.
+> - A kernel is the amplitude to reach one specified final configuration from an initial one.
+> - A source functional assigns a number to a whole externally chosen source profile. Differentiating it samples correlation functions.
 
 > [!assumption] Assumption · Time slicing
 > Use the composition law for quantum evolution and insert complete intermediate bases. For the Euclidean free Gaussian, use a regulator and a positive, invertible quadratic kernel.
@@ -43,10 +45,12 @@ $$
 \langle q'|e^{-i\epsilon H}|q\rangle\simeq
 \int\frac{dp}{2\pi}\exp i[p(q'-q)-\epsilon(p^2/2m+V(q))].
 $$
-Complete the square in $p$ to obtain a phase with $m(q'-q)^2/(2\epsilon)-\epsilon V(q)$. Multiply the slices, integrate the intermediate $q$ values, and take the limit to obtain the formal integral with weight $e^{iS}$. The prescription for convergence and endpoints is part of the definition.
+- Complete the square in $p$ to obtain a phase with $m(q'-q)^2/(2\epsilon)-\epsilon V(q)$. Multiply the slices, integrate the intermediate $q$ values, and take the limit to obtain the formal integral with weight $e^{iS}$.
+- The prescription for convergence and endpoints is part of the definition.
 
 > [!intuition] Near a stationary action, phases stay aligned
-> Nearby histories of a stationary path have almost the same phase. Away from it a first-order change in the action makes phases wind and cancel rapidly as $\hbar$ becomes small. More than one saddle can contribute.
+> - Nearby histories of a stationary path have almost the same phase. Away from it a first-order change in the action makes phases wind and cancel rapidly as $\hbar$ becomes small.
+> - More than one saddle can contribute.
 
 > [!example] Free classical saddle · 🔵 Extra beyond
 > For unit mass, duration $2$ and displacement $4$, the path $q(t)=q_i+2t$ has action $m(\Delta q)^2/(2T)=4$ in consistent units. Writing $q=q_{\rm cl}+h$ with fixed endpoints kills the mixed term $m\dot q_{\rm cl}\int\dot h\,dt$.
@@ -65,27 +69,46 @@ $$
 K_0(q',q;\epsilon)=\left(\frac{m}{2\pi i\epsilon}\right)^{1/2}
 \exp\left[i\,\frac{m(q'-q)^2}{2\epsilon}\right]
 $$
-in $\hbar=1$ units. For constant $V=0$ the formula is exact. In imaginary time the prefactor is positive and the exponent has a minus sign. Composing two such kernels is another Gaussian integral; their displacements add and their widths in imaginary time combine to the result for the sum of durations. This composition checks why the time-slice normalisation matters.
+- in $\hbar=1$ units. For constant $V=0$ the formula is exact. In imaginary time the prefactor is positive and the exponent has a minus sign.
+- Composing two such kernels is another Gaussian integral; their displacements add and their widths in imaginary time combine to the result for the sum of durations.
+- This composition checks why the time-slice normalisation matters.
 
 > [!derivation] Derivation · Free particle as a limit of a discretised path
 > **1.** The discrete stationary equation for intermediate positions is $q_{j+1}-2q_j+q_{j-1}=0$.
 >
 > **2.** With endpoints $q_i,q_f$ it picks a straight interpolation.
 >
-> **3.** Write $q_j=q_j^{\rm cl}+\eta_j$ with $\eta_0=\eta_N=0$. The mixed term is proportional to $\sum_j(\eta_{j+1}-\eta_j)$ because the classical increments are constant.
+> **3.** Write $q_j=q_j^{\rm cl}+\eta_j$ with
+>
+> $$
+> \begin{aligned}
+> \eta_0&=\eta_N\\
+> &=0
+> \end{aligned}.
+> $$
+>
+> The mixed term is proportional to $\sum_j(\eta_{j+1}-\eta_j)$ because the classical increments are constant.
 >
 > **4.** The sum telescopes to zero. This isolates the classical factor from an endpoint-independent determinant, whose exact coefficient the Gaussian composition determines.
 
 > [!example] A diffusion scale in imaginary time · 🔵 Extra beyond
-> For $m=2$ and Euclidean duration $\tau=4$, the free kernel as a function of $q'-q$ has variance $\tau/m=2$. Its spatial integral equals one. This is a mathematical heat kernel. Its width in imaginary time does not describe the real-time probability distribution of a particle initially in an exact position eigenstate.
+> - For $m=2$ and Euclidean duration $\tau=4$, the free kernel as a function of $q'-q$ has variance $\tau/m=2$. Its spatial integral equals one.
+> - This is a mathematical heat kernel.
+> - Its width in imaginary time does not describe the real-time probability distribution of a particle initially in an exact position eigenstate.
 
 ## Sources, Euclidean time and fermions
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder ch. 9; Schwartz ch. 14; IISER Pune QFT II outline*
 
-In Euclidean signature a free scalar provides a Gaussian $Z[J]\propto\int\mathcal D\phi\exp[-\frac12\phi K\phi+J\phi]$ with $K=-\partial_E^2+m^2$. Shift $\phi\to\phi+K^{-1}J$ under the integral to obtain $Z[J]/Z[0]=\exp(\frac12 J K^{-1}J)$. Functional derivatives bring down fields. The connected generator is $\log Z$. Differentiating it twice at $J=0$ yields $K^{-1}$. Expanding an interaction under this Gaussian reproduces Wick pairings. A fermion path integral uses Grassmann variables and an inverse two-point kernel too, but the Gaussian determinant appears in the numerator for complex Grassmann pairs. Each closed fermion loop supplies a minus sign from anticommutation.
+- In Euclidean signature a free scalar provides a Gaussian $Z[J]\propto\int\mathcal D\phi\exp[-\frac12\phi K\phi+J\phi]$ with $K=-\partial_E^2+m^2$.
+- Shift $\phi\to\phi+K^{-1}J$ under the integral to obtain $Z[J]/Z[0]=\exp(\frac12 J K^{-1}J)$. Functional derivatives bring down fields.
+- The connected generator is $\log Z$. Differentiating it twice at $J=0$ yields $K^{-1}$. Expanding an interaction under this Gaussian reproduces Wick pairings.
+- A fermion path integral uses Grassmann variables and an inverse two-point kernel too, but the Gaussian determinant appears in the numerator for complex Grassmann pairs.
+- Each closed fermion loop supplies a minus sign from anticommutation.
 
-With $t=-i\tau$, $e^{-iHt}$ becomes $e^{-H\tau}$. Insert energy eigenstates in a vacuum correlator. The exponentials $e^{-(E_n-E_0)\tau}$ expose gaps. At inverse temperature $\beta$, tracing $e^{-\beta H}$ identifies Euclidean endpoints for bosonic configurations. A statistical transfer matrix similarly propagates along a discrete direction, and correlation lengths follow from ratios of its eigenvalues.
+- With $t=-i\tau$, $e^{-iHt}$ becomes $e^{-H\tau}$. Insert energy eigenstates in a vacuum correlator. The exponentials $e^{-(E_n-E_0)\tau}$ expose gaps.
+- At inverse temperature $\beta$, tracing $e^{-\beta H}$ identifies Euclidean endpoints for bosonic configurations.
+- A statistical transfer matrix similarly propagates along a discrete direction, and correlation lengths follow from ratios of its eigenvalues.
 
 > [!example] Read a gap from imaginary-time data · 🔵 Extra beyond
 > If a single-state correlator falls by a factor $e^{-3}$ as $\tau$ increases by $2$, the gap is $1.5$ in reciprocal time units. Excited-state contamination limits this inference at short separations.
@@ -112,7 +135,8 @@ With $t=-i\tau$, $e^{-iHt}$ becomes $e^{-H\tau}$. Insert energy eigenstates in a
 > **3.** This is the beginning of the diagram rules for an interacting field.
 
 > [!pitfall] Compare like boundary conditions
-> Vacuum-to-vacuum propagation, thermal traces and transition kernels use different endpoint conditions. Thermal bosonic fields are periodic in Euclidean time, and fermionic fields in the thermal path integral are antiperiodic. A source calculation with the wrong periodicity changes the allowed modes and the measured spectrum.
+> - Vacuum-to-vacuum propagation, thermal traces and transition kernels use different endpoint conditions. Thermal bosonic fields are periodic in Euclidean time, and fermionic fields in the thermal path integral are antiperiodic.
+> - A source calculation with the wrong periodicity changes the allowed modes and the measured spectrum.
 
 ### Why does the fermion integral produce a determinant upstairs?
 
@@ -122,7 +146,9 @@ With $t=-i\tau$, $e^{-iHt}$ becomes $e^{-H\tau}$. Insert energy eigenstates in a
 > For finitely many pairs of complex Grassmann variables with the stated integration order, a Gaussian integral equals the determinant of its kernel. For an invertible kernel the two-point function is its inverse.
 
 > [!intuition] A zero mode is visible even before taking the continuum limit
-> If one diagonal entry is zero, the integrand has no term containing that pair. Its integral vanishes. An insertion containing the missing variables can give a nonzero numerator. Expressions with $K^{-1}$ therefore require separate treatment of zero modes. Infinite-dimensional measure theory is outside scope here. The finite-mode calculation gives the rule used with a regulator.
+> - If one diagonal entry is zero, the integrand has no term containing that pair. Its integral vanishes. An insertion containing the missing variables can give a nonzero numerator.
+> - Expressions with $K^{-1}$ therefore require separate treatment of zero modes. Infinite-dimensional measure theory is outside scope here.
+> - The finite-mode calculation gives the rule used with a regulator.
 
 > [!derivation]+ Derivation · A fermionic Gaussian gives a determinant
 >
@@ -136,17 +162,27 @@ With $t=-i\tau$, $e^{-iHt}$ becomes $e^{-H\tau}$. Insert energy eigenstates in a
 >
 > **2. Track the signs for multiple pairs.**
 >
-> Two diagonal modes with entries $a,b$ therefore give $ab$. Now let the quadratic form mix them through a matrix $K$. To saturate the integral one must pick each $\bar\eta_i$ and each $\eta_j$ exactly once. There are two choices for two modes. Pairing rows $1,2$ with columns $1,2$ yields $K_{11}K_{22}$. Pairing them with $2,1$ exchanges two Grassmann variables and yields $-K_{12}K_{21}$. The result is $\det K$. With $n$ modes the same rule yields the sum over permutations with their signs, which is the definition of the determinant.
+> - Two diagonal modes with entries $a,b$ therefore give $ab$. Now let the quadratic form mix them through a matrix $K$.
+> - To saturate the integral one must pick each $\bar\eta_i$ and each $\eta_j$ exactly once. There are two choices for two modes.
+> - Pairing rows $1,2$ with columns $1,2$ yields $K_{11}K_{22}$. Pairing them with $2,1$ exchanges two Grassmann variables and yields $-K_{12}K_{21}$.
+> - The result is $\det K$. With $n$ modes the same rule yields the sum over permutations with their signs, which is the definition of the determinant.
 >
 > **3. Differentiate to extract a correlation.**
 >
-> Where does the inverse propagator's inverse enter? Differentiate $\log\det K$ with respect to $K_{ij}$ in two ways. In the integral this inserts $-\bar\eta_i\eta_j=\eta_j\bar\eta_i$ in the normalised expectation. In the determinant use $\det(K+\delta K)=\det K\,\det(1+K^{-1}\delta K)$ and $\det(1+X)=1+\mathrm{tr}\,X+O(X^2)$. This gives $\langle\eta_j\bar\eta_i\rangle=(K^{-1})_{ji}$ for invertible $K$. The normalisation and the two-point function thus have different dependence on $K$.
+> - Where does the inverse propagator's inverse enter? Differentiate $\log\det K$ with respect to $K_{ij}$ in two ways.
+> - In the integral this inserts $-\bar\eta_i\eta_j=\eta_j\bar\eta_i$ in the normalised expectation. In the determinant use $\det(K+\delta K)=\det K\,\det(1+K^{-1}\delta K)$ and $\det(1+X)=1+\mathrm{tr}\,X+O(X^2)$.
+> - This gives $\langle\eta_j\bar\eta_i\rangle=(K^{-1})_{ji}$ for invertible $K$. The normalisation and the two-point function thus have different dependence on $K$.
 
 ## Topological sectors and tunnelling
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder ch. 9; Schwartz ch. 14; IISER Pune QFT II outline*
 
-For degenerate minima $q_\pm$, the Euclidean first integral $\tfrac12m\dot q^2-V(q)=0$ along a finite-action interpolating solution follows from time translation and the endpoint values. Therefore $S_E=\int_{q_-}^{q_+}dq\,\sqrt{2mV(q)}$ for that saddle. Expand about it for the fluctuation determinant, with a collective coordinate for its centre (a zero mode). In a double well, the leading splitting carries $e^{-S_E/\hbar}$, with prefactors and multi-instantons needed to recover the full large-time correlator. A kink is a spatial static solution with different asymptotic vacua and a topological boundary charge. In the Abelian Higgs model a vortex winds the scalar phase around its core, and finite energy forces vanishing covariant gradient at large radius, quantising flux in units $2\pi/q$. These three examples use boundary conditions in different dimensions.
+- For degenerate minima $q_\pm$, the Euclidean first integral $\tfrac12m\dot q^2-V(q)=0$ along a finite-action interpolating solution follows from time translation and the endpoint values.
+- Therefore $S_E=\int_{q_-}^{q_+}dq\,\sqrt{2mV(q)}$ for that saddle. Expand about it for the fluctuation determinant, with a collective coordinate for its centre (a zero mode).
+- In a double well, the leading splitting carries $e^{-S_E/\hbar}$, with prefactors and multi-instantons needed to recover the full large-time correlator.
+- A kink is a spatial static solution with different asymptotic vacua and a topological boundary charge.
+- In the Abelian Higgs model a vortex winds the scalar phase around its core, and finite energy forces vanishing covariant gradient at large radius, quantising flux in units $2\pi/q$.
+- These three examples use boundary conditions in different dimensions.
 
 
 ![[fig_qf07_saddle.png|650]]
@@ -171,7 +207,8 @@ flowchart LR
 <span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
 
 > [!summary]
-> Time slicing translates operator evolution into a sum weighted by the action. In Euclidean time the weight is real and spectral gaps become decay rates. Saddles organise the semiclassical approximation.
+> - Time slicing translates operator evolution into a sum weighted by the action. In Euclidean time the weight is real and spectral gaps become decay rates.
+> - Saddles organise the semiclassical approximation.
 
 ## Practice
 
@@ -188,7 +225,8 @@ flowchart LR
 
 <span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
 
-Consider $C(\tau)=2e^{-\tau}+e^{-3\tau}$ at positive Euclidean time in scaled units. Explain how to estimate the ground overlap and gap, then calculate the effective gap at $\tau=0$ and $\tau=2$. What mistake would follow from fitting the earliest data to a single exponential?
+- Consider $C(\tau)=2e^{-\tau}+e^{-3\tau}$ at positive Euclidean time in scaled units. Explain how to estimate the ground overlap and gap, then calculate the effective gap at $\tau=0$ and $\tau=2$.
+- What mistake would follow from fitting the earliest data to a single exponential?
 
 > [!solution]- Worked solution
 > 1. The spectral interpretation follows by inserting a complete set between operators in the vacuum expectation. Energies enter as gaps above the vacuum and coefficients are squared transition matrix elements for a Hermitian operator. At late time the excited term is suppressed relatively by $(1/2)e^{-2\tau}$, so $e^\tau C(\tau)\to2$.

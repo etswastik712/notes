@@ -16,7 +16,7 @@ tags: [subject/analysis, type/concept, taught, src/lecture-notes, status/draft]
 > 🟢 **taught:** [[Assignment-prems_merged.pdf#page=3|Assignment 3, Q6]].
 
 > [!definition] Definition
-> $A\times B=\{(a,b):a\in A,b\in B\}$, with $(a,b)$ the [[Ordered Pair]]. $|A\times B|=|A||B|$ for finite sets. $T\subseteq A\Rightarrow T\times B\subseteq A\times B$; $A\times(B\cup C)=(A\times B)\cup(A\times C)$.
+> - $A\times B=\{(a,b):a\in A,b\in B\}$, with $(a,b)$ the [[Ordered Pair]]. $|A\times B|=|A||B|$ for finite sets. $T\subseteq A\Rightarrow T\times B\subseteq A\times B$; $A\times(B\cup C)=(A\times B)\cup(A\times C)$.
 
 > [!intuition] In one picture
 > All ordered pairs with first entry from $A$ and second from $B$.

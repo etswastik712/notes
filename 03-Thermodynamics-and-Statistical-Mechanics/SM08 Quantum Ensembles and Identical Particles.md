@@ -16,7 +16,10 @@ tags: [subject/thermo, type/chapter, src/book, src/own-notes, status/draft, extr
 ◀ [[SM07 Equipartition the Virial Theorem and Magnetic Systems]] · [[Thermodynamics and Statistical Mechanics - Course Map|Course Map]] · next: SM09 (planned: molecular gases, rotation, vibration and nuclear spin)
 
 > [!info] Source and approach
-> Follows **Kardar §6.4–6.5 (quantum microstates, p. 170; quantum macrostates and the density matrix, p. 172) and §7.1–7.3 (the Hilbert space of identical particles p. 181, the canonical formulation p. 184, the grand canonical formulation p. 187)** ([[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=193|PDF p.193 ff.]]; PDF = printed + 12), with **Pathria and Beale Ch. 5 (formulation of quantum statistics, printed pp. 115–138: §5.1 the density matrix p. 115, §5.2 statistics of the ensembles p. 119, §5.3 examples p. 122, §5.4 indistinguishable particles p. 128, §5.5 density matrix and partition function of free particles p. 133)** (PDF = printed + 27, from the OCR'd table of contents) and **Huang Ch. 8 (§8.1 postulates p. 171, §8.2 density matrix p. 174, §8.3 ensembles p. 176, §8.5 ideal gases, microcanonical p. 179, §8.6 grand canonical p. 185; `.djvu` page = printed + 8 or 9)**. Kardar's §7.2 permutation expansion and first quantum correction (eqs. (7.15)–(7.21)) are reproduced here from the page text; the counting tables, the exact canonical recursion (a standard result, derived and checked by me), the pair-correlation numbers, the box example and the ideal-gas pressure numerics are my own (`scripts/sm08_numbers.py`, `fig_sm08.py`). The spin-½ density matrix was introduced in [[QM09 The Stern-Gerlach Experiment and Spin]] §6; this chapter extends it to thermal many-body states. No course is behind this chapter: no taught/extra labels. It opens Part II-B.
+> - Follows **Kardar §6.4–6.5 (quantum microstates, p. 170; quantum macrostates and the density matrix, p. 172) and §7.1–7.3 (the Hilbert space of identical particles p. 181, the canonical formulation p. 184, the grand canonical formulation p. 187)** ([[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=193|PDF p.193 ff.]]; PDF = printed + 12), with **Pathria and Beale Ch. 5 (formulation of quantum statistics, printed pp. 115–138: §5.1 the density matrix p. 115, §5.2 statistics of the ensembles p. 119, §5.3 examples p. 122, §5.4 indistinguishable particles p. 128, §5.5 density matrix and partition function of free particles p. 133)** (PDF = printed + 27, from the OCR'd table of contents) and **Huang Ch. 8 (§8.1 postulates p. 171, §8.2 density matrix p. 174, §8.3 ensembles p. 176, §8.5 ideal gases, microcanonical p. 179, §8.6 grand canonical p. 185; `.djvu` page = printed + 8 or 9)**.
+> - Kardar's §7.2 permutation expansion and first quantum correction (eqs. (7.15)–(7.21)) are reproduced here from the page text; the counting tables, the exact canonical recursion (a standard result, derived and checked by me), the pair-correlation numbers, the box example and the ideal-gas pressure numerics are my own (`scripts/sm08_numbers.py`, `fig_sm08.py`).
+> - The spin-½ density matrix was introduced in [[QM09 The Stern-Gerlach Experiment and Spin]] §6; this chapter extends it to thermal many-body states.
+> - No course is behind this chapter: no taught/extra labels. It opens Part II-B.
 
 > [!tip] Start here (first read)
 > - **The picture.** Classical statistical mechanics needed three patches that it could not justify: the $1/N!$ (Gibbs), Planck's constant $h$ in the phase-space measure, and the third law. Quantum mechanics supplies all three: the number of states is a number of *Hilbert-space* states; and **identical particles are not "labelled and then divided by $N!$"; their states are symmetric (bosons) or antisymmetric (fermions) under exchange**, which produces *real* effects at low temperature: Pauli repulsion, Bose bunching, and (in the next chapters) degenerate Fermi gases, Bose–Einstein condensation, blackbody radiation. Two tools do the work: the **density matrix** (the quantum version of $\rho(\mu)$, valid for statistical mixtures and for subsystems of entangled states) and the **occupation-number description** of identical particles.
@@ -56,7 +59,8 @@ flowchart LR
 > [!intuition] The spacing between particles competes with the wavelength
 > When thermal wave packets overlap, particle exchange changes the number of distinct many-body states. The ratio of wavelength to mean spacing indicates when classical counting becomes unreliable.
 
-The classical treatment treats a particle as having a position *and* a momentum to arbitrary precision, and is justified when the particles' **thermal de Broglie wavelength** $\lambda=h/\sqrt{2\pi mk_BT}$ ([[Thermal Wavelength]]) is small against their mean separation $n^{-1/3}$. The criterion is $n\lambda^3/g_s\ll1$ ($g_s$ the spin degeneracy). Values (recomputed, SM02 §6):
+- The classical treatment treats a particle as having a position *and* a momentum to arbitrary precision, and is justified when the particles' **thermal de Broglie wavelength** $\lambda=h/\sqrt{2\pi mk_BT}$ ([[Thermal Wavelength]]) is small against their mean separation $n^{-1/3}$.
+- The criterion is $n\lambda^3/g_s\ll1$ ($g_s$ the spin degeneracy). Values (recomputed, SM02 §6):
 
 | system | $\lambda$ (nm) | $n\lambda^3$ | verdict |
 |---|---|---|---|
@@ -79,10 +83,22 @@ Three things that classical statistical mechanics assumed, and quantum mechanics
 ### 2.1 Definition and properties
 A quantum system whose state is not known exactly, but is $|\psi_i\rangle$ with probability $p_i$, has the **density matrix** ([[Density Matrix]], [[Pure and Mixed States]]; K §6.5, p. 172; PB §5.1; Huang §8.2)
 $$\hat\rho=\sum_ip_i\,|\psi_i\rangle\langle\psi_i|,\qquad\langle\hat A\rangle=\mathrm{Tr}(\hat\rho\hat A),\qquad\hat\rho=\hat\rho^\dagger,\ \ \hat\rho\ge0,\ \ \mathrm{Tr}\,\hat\rho=1.$$
-The quantity $\mathrm{Tr}\,\hat\rho^{\,2}=\sum_ip_i^2\le1$ (the **purity**) equals 1 iff the state is pure. Because $\mathrm{Tr}$ is basis independent, $\langle A\rangle$ may be evaluated in any basis. The same $\hat\rho$ arises from different ensembles (the preparations $\tfrac12(|{\uparrow_z}\rangle\langle\uparrow_z|+|{\downarrow_z}\rangle\langle\downarrow_z|)$ and the same in the $x$-basis give $\tfrac12\mathbb 1$), so *only $\hat\rho$ is physical*. It also describes the state of a **subsystem of an entangled pure state** (SM06 §5): $\hat\rho_A=\mathrm{Tr}_B|\psi\rangle\langle\psi|$ has eigenvalues $\lambda_i$ and entropy $-\sum\lambda_i\ln\lambda_i$. Evolution: the **von Neumann equation** $\mathrm i\hbar\,\partial_t\hat\rho=[\hat H,\hat\rho]$ (the quantum Liouville equation, [[Liouville's Theorem]]), so any $\hat\rho=f(\hat H)$ is stationary and **$S_{\rm vN}=-k_B\mathrm{Tr}\hat\rho\ln\hat\rho$ is constant** (SM06 §5).
+- The quantity $\mathrm{Tr}\,\hat\rho^{\,2}=\sum_ip_i^2\le1$ (the **purity**) equals 1 iff the state is pure. Because $\mathrm{Tr}$ is basis independent, $\langle A\rangle$ may be evaluated in any basis.
+- The same $\hat\rho$ arises from different ensembles (the preparations $\tfrac12(|{\uparrow_z}\rangle\langle\uparrow_z|+|{\downarrow_z}\rangle\langle\downarrow_z|)$ and the same in the $x$-basis give $\tfrac12\mathbb 1$), so *only $\hat\rho$ is physical*.
+- It also describes the state of a **subsystem of an entangled pure state** (SM06 §5): $\hat\rho_A=\mathrm{Tr}_B|\psi\rangle\langle\psi|$ has eigenvalues $\lambda_i$ and entropy $-\sum\lambda_i\ln\lambda_i$.
+- Evolution: the **von Neumann equation** $\mathrm i\hbar\,\partial_t\hat\rho=[\hat H,\hat\rho]$ (the quantum Liouville equation, [[Liouville's Theorem]]), so any $\hat\rho=f(\hat H)$ is stationary and **$S_{\rm vN}=-k_B\mathrm{Tr}\hat\rho\ln\hat\rho$ is constant** (SM06 §5).
 
 > [!example] A thermal spin-½ (recomputed; QM09 numbers)
-> $\hat\rho=\tfrac12(\mathbb 1+\mathbf r\cdot\boldsymbol\sigma)$, $\mathbf r=\tanh(\mu_BB/k_BT)\,\hat z$ (the Bloch vector, [[Bloch Sphere]]). For $B=1$ T: at 1 K $|\mathbf r|=0.586$, eigenvalues $0.793,\ 0.207$, purity $\tfrac12(1+r^2)=0.672$, $S=0.510\,k_B$ (the SM07 value); at 4.2 K $|\mathbf r|=0.159$, purity $0.513$, $S=0.681$; at 300 K $|\mathbf r|=0.0022$, $S=0.6931=\ln2$. Temperature is the *length of the Bloch vector*: $T\to0$ gives a pure state on the surface of the ball, $T\to\infty$ the centre.
+> - $\hat\rho=\tfrac12(\mathbb 1+\mathbf r\cdot\boldsymbol\sigma)$, $\mathbf r=\tanh(\mu_BB/k_BT)\,\hat z$ (the Bloch vector, [[Bloch Sphere]]).
+> - For $B=1$ T: at 1 K $|\mathbf r|=0.586$, eigenvalues $0.793,\ 0.207$, purity $\tfrac12(1+r^2)=0.672$, $S=0.510\,k_B$ (the SM07 value); at 4.2 K $|\mathbf r|=0.159$, purity $0.513$, $S=0.681$; at 300 K $|\mathbf r|=0.0022$,
+>
+>   $$
+>   \begin{aligned}
+>   S&=0.6931\\
+>   &=\ln2
+>   \end{aligned}.
+>   $$
+> - Temperature is the *length of the Bloch vector*: $T\to0$ gives a pure state on the surface of the ball, $T\to\infty$ the centre.
 
 ### 2.2 The three equilibrium ensembles
 > [!key] Quantum ensembles ([[Quantum Ensembles]])
@@ -90,7 +106,9 @@ The quantity $\mathrm{Tr}\,\hat\rho^{\,2}=\sum_ip_i^2\le1$ (the **purity**) equa
 > - **canonical:** $\hat\rho=e^{-\beta\hat H}/Z$, $Z=\mathrm{Tr}\,e^{-\beta\hat H}$;
 > - **grand canonical:** $\hat\rho=e^{-\beta(\hat H-\mu\hat N)}/\mathcal Z$, $\mathcal Z=\mathrm{Tr}\,e^{-\beta(\hat H-\mu\hat N)}$ (trace over the Fock space of all particle numbers).
 
-*Derivation by maximum entropy* (SM01 §7.7, SM03 §1.1): maximise $-\mathrm{Tr}\hat\rho\ln\hat\rho$ subject to $\mathrm{Tr}\hat\rho=1$, $\mathrm{Tr}\hat\rho\hat H=E$ (add $\mathrm{Tr}\hat\rho\hat N=N$ for the grand ensemble). The variation $-\ln\hat\rho-1-\lambda_0-\beta\hat H=0$ gives $\hat\rho=e^{-\beta\hat H}/Z$ (the operators commute: $\hat\rho$ is a function of $\hat H$). All of SM03 §2 follows with $\sum_i\to\mathrm{Tr}$: $F=-k_BT\ln Z$, $S=-\partial F/\partial T$, $\mathrm{Var}\,E=k_BT^2C_V$.
+- *Derivation by maximum entropy* (SM01 §7.7, SM03 §1.1): maximise $-\mathrm{Tr}\hat\rho\ln\hat\rho$ subject to $\mathrm{Tr}\hat\rho=1$, $\mathrm{Tr}\hat\rho\hat H=E$ (add $\mathrm{Tr}\hat\rho\hat N=N$ for the grand ensemble).
+- The variation $-\ln\hat\rho-1-\lambda_0-\beta\hat H=0$ gives $\hat\rho=e^{-\beta\hat H}/Z$ (the operators commute: $\hat\rho$ is a function of $\hat H$).
+- All of SM03 §2 follows with $\sum_i\to\mathrm{Tr}$: $F=-k_BT\ln Z$, $S=-\partial F/\partial T$, $\mathrm{Var}\,E=k_BT^2C_V$.
 
 ## 3. The classical limit
 
@@ -121,13 +139,27 @@ $N$ particles distributed over $g$ single-particle states ($g\ge N$):
 $$\Omega_{\rm dist}=g^N,\qquad\Omega_{\rm bosons}=\binom{N+g-1}{N},\qquad\Omega_{\rm fermions}=\binom gN,\qquad\text{classical limit }g\gg N:\ \ \to\frac{g^N}{N!}.$$
 
 > [!example] Counting (recomputed; Fig. SM8.1B)
-> $N=2$, $g=3$: 9 distinguishable, 6 boson, 3 fermion states; the probability that *both particles are in the same orbital* is $\tfrac39=0.33$ (distinguishable), $\tfrac36=0.50$ (bosons), $0$ (fermions). $N=3$, $g=10$: 1000 / 220 / 120 against $g^N/N!=166.7$; $g=100$: $10^6$ / 171 700 / 161 700 against $166\,667$ (ratios $1.030,\ 0.970$); $N=10$, $g=1000$: ratios $1.0459$ (bosons) and $0.9559$ (fermions). The leading correction is $\Omega_\pm/(g^N/N!)\simeq1\pm N(N-1)/(2g)$ (the dotted lines): classical counting is correct only if **$g\gg N^2$** (a stronger condition than $g\gg N$: it says that the *pairs* of particles rarely occupy the same orbital, since there are $N(N-1)/2$ pairs).
+> - $N=2$, $g=3$: 9 distinguishable, 6 boson, 3 fermion states; the probability that *both particles are in the same orbital* is $\tfrac39=0.33$ (distinguishable), $\tfrac36=0.50$ (bosons), $0$ (fermions).
+> - $N=3$, $g=10$: 1000 / 220 / 120 against $g^N/N!=166.7$; $g=100$: $10^6$ / 171 700 / 161 700 against $166\,667$ (ratios $1.030,\ 0.970$); $N=10$, $g=1000$: ratios $1.0459$ (bosons) and $0.9559$ (fermions).
+> - The leading correction is $\Omega_\pm/(g^N/N!)\simeq1\pm N(N-1)/(2g)$ (the dotted lines): classical counting is correct only if **$g\gg N^2$** (a stronger condition than $g\gg N$: it says that the *pairs* of particles rarely occupy the same orbital, since there are $N(N-1)/2$ pairs).
 
 > [!example] Two particles in a box (recomputed; Fig. SM8.1D)
-> Put two particles in levels 1 and 2 of an infinite well of width $L$: $\varphi_n=\sqrt{2/L}\sin(n\pi x/L)$. Distinguishable: $\langle(x_1-x_2)^2\rangle/L^2=\langle x^2\rangle_1+\langle x^2\rangle_2-2\langle x\rangle_1\langle x\rangle_2=0.2827+0.3207-0.5=0.1033$. For the symmetric/antisymmetric combinations $\langle(x_1-x_2)^2\rangle=0.1033\mp2|\langle1|x|2\rangle|^2$ with $\langle1|x|2\rangle=-16L/(9\pi^2)=-0.1801L$: **bosons $0.0384$, fermions $0.1682$**, a ratio of $4.4$ in the mean square, i.e. $2.1$ in the rms separation. *Pure exchange symmetry, with no interaction, changes the rms separation by a factor of 2*: fermions stay apart (the exchange hole), bosons sit closer. (Why the sign: the exchange term $\mp2|\langle1|x|2\rangle|^2$ comes from the cross terms $\varphi_1(x_1)\varphi_2(x_2)\varphi_2(x_1)\varphi_1(x_2)$ of $|\psi_\pm|^2$, which are large where $x_1\approx x_2$; the $+$ combination piles probability there and the $-$ combination removes it.)
+> - Put two particles in levels 1 and 2 of an infinite well of width $L$: $\varphi_n=\sqrt{2/L}\sin(n\pi x/L)$.
+> - Distinguishable:
+>
+>   $$
+>   \begin{aligned}
+>   \langle(x_1-x_2)^2\rangle/L^2&=\langle x^2\rangle_1+\langle x^2\rangle_2-2\langle x\rangle_1\langle x\rangle_2\\
+>   &=0.2827+0.3207-0.5\\
+>   &=0.1033
+>   \end{aligned}.
+>   $$
+> - For the symmetric/antisymmetric combinations $\langle(x_1-x_2)^2\rangle=0.1033\mp2|\langle1|x|2\rangle|^2$ with $\langle1|x|2\rangle=-16L/(9\pi^2)=-0.1801L$: **bosons $0.0384$, fermions $0.1682$**, a ratio of $4.4$ in the mean square, i.e. $2.1$ in the rms separation.
+> - *Pure exchange symmetry, with no interaction, changes the rms separation by a factor of 2*: fermions stay apart (the exchange hole), bosons sit closer. (Why the sign: the exchange term $\mp2|\langle1|x|2\rangle|^2$ comes from the cross terms $\varphi_1(x_1)\varphi_2(x_2)\varphi_2(x_1)\varphi_1(x_2)$ of $|\psi_\pm|^2$, which are large where $x_1\approx x_2$; the $+$ combination piles probability there and the $-$ combination removes it.)
 
 > [!postulate] Exchange symmetry · 🔵 Extra beyond
-> Exchanging the complete labels of two identical bosons preserves their state vector. For identical fermions it reverses its sign. Include spin in the one-particle label when counting the allowed occupations.
+> - Exchanging the complete labels of two identical bosons preserves their state vector. For identical fermions it reverses its sign.
+> - Include spin in the one-particle label when counting the allowed occupations.
 
 > [!example] Worked example · Why two identical quanta change the counting
 > <span class="scope-extra-beyond">extra · beyond</span>
@@ -153,7 +185,9 @@ $$\boxed{\ g(r)=1+\epsilon\,e^{-2\pi r^2/\lambda^2}\ }\qquad([[Exchange Correlat
 Bosons: $g(0)=2$ (bunching); same-spin fermions: $g(0)=0$ (**the exchange hole**, the Pauli principle expressed as a correlation); $g\to1$ beyond $\sim\lambda$.
 
 > [!example] Numbers (recomputed; Fig. SM8.1A)
-> $r/\lambda=0,\ 0.25,\ 0.5,\ 0.75,\ 1$: $e^{-2\pi r^2/\lambda^2}=1,\ 0.675,\ 0.208,\ 0.029,\ 0.0019$; bosons $g=2,\ 1.675,\ 1.208,\ 1.029,\ 1.002$; fermions $0,\ 0.325,\ 0.792,\ 0.971,\ 0.998$. In **air** the mean spacing is $181\,\lambda$, so the exchange factor is $\exp[-2\pi\cdot181^2]\approx10^{-89\,000}$: *no exchange effects at all*. In **copper** the electron spacing is $0.053\,\lambda$: the exchange hole covers many neighbours and the gas is strongly degenerate.
+> - $r/\lambda=0,\ 0.25,\ 0.5,\ 0.75,\ 1$: $e^{-2\pi r^2/\lambda^2}=1,\ 0.675,\ 0.208,\ 0.029,\ 0.0019$; bosons $g=2,\ 1.675,\ 1.208,\ 1.029,\ 1.002$; fermions $0,\ 0.325,\ 0.792,\ 0.971,\ 0.998$.
+> - In **air** the mean spacing is $181\,\lambda$, so the exchange factor is $\exp[-2\pi\cdot181^2]\approx10^{-89\,000}$: *no exchange effects at all*.
+> - In **copper** the electron spacing is $0.053\,\lambda$: the exchange hole covers many neighbours and the gas is strongly degenerate.
 
 **Effect on pressure.** Integrate the pair term: $\int\mathrm d^3r\,e^{-2\pi r^2/\lambda^2}=\lambda^3/2^{3/2}$, so
 $$\ln Z_N\simeq\ln\frac{(V/\lambda^3)^N}{N!}+\epsilon\frac{N(N-1)}{2V}\frac{\lambda^3}{2^{3/2}},\qquad\boxed{\ P=nk_BT\Big[1-\epsilon\frac{n\lambda^3}{2^{5/2}}+\dots\Big]\ },\qquad B_2=-\epsilon\frac{\lambda^3}{2^{5/2}}$$
@@ -172,7 +206,14 @@ $PV=k_BT\ln\mathcal Z$, $N=\sum_k\langle n_k\rangle$, $E=\sum_k\varepsilon_k\lan
 > $$\ln\mathcal Z=\beta\int_0^\infty G(\varepsilon)\langle n(\varepsilon)\rangle\,\mathrm d\varepsilon=\tfrac23\beta\int_0^\infty\varepsilon\,g(\varepsilon)\langle n(\varepsilon)\rangle\,\mathrm d\varepsilon\ \Longrightarrow\ PV=k_BT\ln\mathcal Z=\tfrac23E.$$
 > It holds for FD, BE and MB (the classical limit gives $PV=Nk_BT$, $E=\tfrac32Nk_BT$) and is a consequence of the *form* $\varepsilon\propto p^2$ and $g\propto\varepsilon^{1/2}$ alone: it fixes $P=\tfrac23u$ even deep in the degenerate regime ($P_F=\tfrac25nE_F$, SM12).
 
-**Equation of state in series.** With $n=\frac{g_s}{\lambda^3}f_{3/2}(z)$ and $P/k_BT=\frac{g_s}{\lambda^3}f_{5/2}(z)$ where $f_\nu(z)=\frac1{\Gamma(\nu)}\int_0^\infty\frac{x^{\nu-1}\mathrm dx}{z^{-1}e^x-\epsilon}$ ($=\sum_{l\ge1}\epsilon^{l-1}z^l/l^\nu$), $P/(nk_BT)=f_{5/2}/f_{3/2}=1-\epsilon z/2^{5/2}+\dots$
+**Equation of state in series.** With $n=\frac{g_s}{\lambda^3}f_{3/2}(z)$ and $P/k_BT=\frac{g_s}{\lambda^3}f_{5/2}(z)$ where $f_\nu(z)=\frac1{\Gamma(\nu)}\int_0^\infty\frac{x^{\nu-1}\mathrm dx}{z^{-1}e^x-\epsilon}$ ($=\sum_{l\ge1}\epsilon^{l-1}z^l/l^\nu$),
+
+$$
+\begin{aligned}
+P/(nk_BT)&=f_{5/2}/f_{3/2}\\
+&=1-\epsilon z/2^{5/2}+\dots
+\end{aligned}
+$$
 
 > [!example] Exact against first order (recomputed; Fig. SM8.1C)
 > | $z$ | 0.1 | 0.3 | 0.6 |

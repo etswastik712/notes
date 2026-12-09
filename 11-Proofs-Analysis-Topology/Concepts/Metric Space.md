@@ -16,7 +16,8 @@ tags: [subject/analysis, type/concept, extra/book, src/ai-notes, status/draft]
 > 🟡 **extra · book:** [[proofs-prems-topo.pdf#page=73|AI notes ch. 17.1]].
 
 > [!definition] Definition
-> $d(x,y)\ge0$ ($=0$ iff $x=y$), $d(x,y)=d(y,x)$, $d(x,z)\le d(x,y)+d(y,z)$. Examples: Euclid, $\ell^1$, $\ell^\infty$, discrete, sup metric. $\|x-y\|^2$ is **not** a metric ($d(0,2)=4>2$).
+> - $d(x,y)\ge0$ ($=0$ iff $x=y$), $d(x,y)=d(y,x)$, $d(x,z)\le d(x,y)+d(y,z)$. Examples: Euclid, $\ell^1$, $\ell^\infty$, discrete, sup metric.
+> - $\|x-y\|^2$ is **not** a metric ($d(0,2)=4>2$).
 
 > [!intuition] In one picture
 > A set with a notion of distance.

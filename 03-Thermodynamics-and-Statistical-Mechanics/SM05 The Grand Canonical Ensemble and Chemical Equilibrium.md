@@ -15,7 +15,11 @@ tags: [subject/thermo, type/chapter, src/book, src/own-notes, status/draft]
 ◀ [[SM04 Kinetic Theory and the Boltzmann Equation]] · [[Thermodynamics and Statistical Mechanics - Course Map|Course Map]] · next ▶ [[SM06 Entropy Information and the Arrow of Time]]
 
 > [!info] Source and approach
-> Follows **Kardar §4.9 (pp. 118–120)** ([[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=130|PDF p.130 ff.]]; PDF = printed + 12) and **Pathria and Beale Ch. 4 (printed pp. 91–114)** and **§6.6 chemical equilibrium (pp. 170–178)** (PDF = printed + 27, read from the OCR'd table of contents). Cross-checked against **Huang §7.3–7.8 (printed pp. 149–170; `.djvu` page = printed + 8 in Part B)** and **Schroeder §5.6 (the Saha equation, printed pp. 218–219) and §7.1 (the Gibbs factor, pp. 257–263; `.djvu` page = printed + 10)**: Schroeder's numbers for the solar photosphere ($(2\pi m_ekT/h^2)^{3/2}=1.07\times10^{27}$ m$^{-3}$, $e^{-I/kT}=1.5\times10^{-12}$ at 5800 K) agree with the ones recomputed here. The cosmological Saha estimate, the number-fluctuation numbers for water and the N$_2$O$_4$ equilibrium are my own additions (`scripts/sm05_numbers.py`, `fig_sm05.py`). No course is behind this chapter: no taught/extra labels. It finishes the sketch of the grand ensemble in [[TH06 From Kinetic Theory to Statistical Mechanics]] §8 and the Saha remark in [[SM03 The Canonical Ensemble]] §6.
+> - Follows **Kardar §4.9 (pp. 118–120)** ([[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=130|PDF p.130 ff.]]; PDF = printed + 12) and **Pathria and Beale Ch. 4 (printed pp. 91–114)** and **§6.6 chemical equilibrium (pp. 170–178)** (PDF = printed + 27, read from the OCR'd table of contents).
+> - Cross-checked against **Huang §7.3–7.8 (printed pp. 149–170; `.djvu` page = printed + 8 in Part B)** and **Schroeder §5.6 (the Saha equation, printed pp. 218–219) and §7.1 (the Gibbs factor, pp. 257–263; `.djvu` page = printed + 10)**: Schroeder's numbers for the solar photosphere ($(2\pi m_ekT/h^2)^{3/2}=1.07\times10^{27}$ m$^{-3}$, $e^{-I/kT}=1.5\times10^{-12}$ at 5800 K) agree with the ones recomputed here.
+> - The cosmological Saha estimate, the number-fluctuation numbers for water and the N$_2$O$_4$ equilibrium are my own additions (`scripts/sm05_numbers.py`, `fig_sm05.py`).
+> - No course is behind this chapter: no taught/extra labels.
+> - It finishes the sketch of the grand ensemble in [[TH06 From Kinetic Theory to Statistical Mechanics]] §8 and the Saha remark in [[SM03 The Canonical Ensemble]] §6.
 
 > [!tip] Start here (first read)
 > - **The picture.** The canonical ensemble let a system trade *energy* with a reservoir; the **grand canonical ensemble** also lets it trade *particles*. This is the right description of a region of a larger gas, a surface in contact with a vapour, an electron gas in a metal, a reacting mixture, a photon cavity (SM11) and every quantum gas (SM12–SM13). It is nearly always the *easiest* ensemble to calculate in, because the particle number stops being a constraint: a sum over $N$ factorises.
@@ -62,16 +66,25 @@ $$\boxed{\ p_i=\frac{e^{-\beta(E_i-\mu N_i)}}{\mathcal Z},\qquad\mathcal Z(T,V,\
 ([[Grand Canonical Ensemble]]; [[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=130|K §4.9, eqs. (4.99)–(4.101), pp. 118–119]]; PB §4.1–4.2; Huang §7.3; Schroeder's "Gibbs factor", §7.1). The second form groups the microstates by particle number; the restricted sums are the **canonical partition functions** $Z_N$. The weight $z^N$ is the **fugacity** ($z$ plays the role of an *activity*: the chemical potential measured on an exponential scale; [[Fugacity]]).
 
 > [!intuition] What $\mu$ measures
-> $\mu=-T(\partial S/\partial N)_{E,V}$ is the **entropy price of a particle**: it tells you how much the reservoir's entropy changes when it gives one particle to the system. A system with a very negative $\mu$ (a dilute gas: $\mu=k_BT\ln n\lambda^3\ll0$) has a reservoir that is *reluctant* to part with particles, so $N$ is small; a large positive $\mu$ means that adding particles is favoured (a degenerate Fermi gas, a condensing vapour). Particles flow from high $\mu$ to low $\mu$, as heat flows from high $T$ to low $T$.
+> - $\mu=-T(\partial S/\partial N)_{E,V}$ is the **entropy price of a particle**: it tells you how much the reservoir's entropy changes when it gives one particle to the system.
+> - A system with a very negative $\mu$ (a dilute gas: $\mu=k_BT\ln n\lambda^3\ll0$) has a reservoir that is *reluctant* to part with particles, so $N$ is small; a large positive $\mu$ means that adding particles is favoured (a degenerate Fermi gas, a condensing vapour).
+> - Particles flow from high $\mu$ to low $\mu$, as heat flows from high $T$ to low $T$.
 
 > [!example] Why the grand ensemble is easy to calculate in
-> In the canonical ensemble the constraint $N=$ fixed couples the particles (the $1/N!$ and the factorials of the combinatorics). In the grand ensemble the constraint is released: for non-interacting particles $\mathcal Z=\prod_{\rm modes}\mathcal Z_{\rm mode}$ with *no* constraint, so each single-particle state is solved independently (§5). For *interacting* particles the expansion in $z$ is the **cluster (Mayer) expansion** (SM14, planned).
+> - In the canonical ensemble the constraint $N=$ fixed couples the particles (the $1/N!$ and the factorials of the combinatorics).
+> - In the grand ensemble the constraint is released: for non-interacting particles $\mathcal Z=\prod_{\rm modes}\mathcal Z_{\rm mode}$ with *no* constraint, so each single-particle state is solved independently (§5).
+> - For *interacting* particles the expansion in $z$ is the **cluster (Mayer) expansion** (SM14, planned).
 
 ## 2. Thermodynamics from $\mathcal Z$
 
 > [!definition] Definition
 > Define the **grand potential**
-> $$\Phi(T,V,\mu)=-k_BT\ln\mathcal Z=E-TS-\mu N\qquad([[Grand Potential]]).$$
+> $$
+> \begin{aligned}
+> \Phi(T,V,\mu)&=-k_BT\ln\mathcal Z\\
+> &=E-TS-\mu N\qquad([[Grand Potential]]).
+> \end{aligned}
+> $$
 > It is the Legendre transform of $F$: for large $N$ the sum $\sum_Nz^NZ_N=\sum_N e^{\beta(\mu N-F(N))}$ is dominated by its largest term (SM01 §5.1), at the $N^*$ where $\mu=\partial F/\partial N$, giving $\ln\mathcal Z=\beta(\mu N^*-F(N^*))$, i.e. $\Phi=F-\mu N$ ([[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=130|K eqs. (4.105)–(4.106)]]). Its differential is $\mathrm d\Phi=-S\,\mathrm dT-P\,\mathrm dV-N\,\mathrm d\mu$, so
 > $$\langle N\rangle=-\frac{\partial\Phi}{\partial\mu}=k_BT\frac{\partial\ln\mathcal Z}{\partial\mu}=z\frac{\partial\ln\mathcal Z}{\partial z},\qquad S=-\frac{\partial\Phi}{\partial T},\qquad P=-\frac{\partial\Phi}{\partial V}.$$
 
@@ -101,25 +114,41 @@ which is the static fluctuation–response relation of SM03 §2.6 with the field
 > [!key] Energy fluctuations differ between the ensembles
 > The law of total variance, $\mathrm{Var}\,E=\langle\mathrm{Var}(E|N)\rangle+\mathrm{Var}\langle E|N\rangle$, gives for the grand ensemble
 > $$\mathrm{Var}\,E\big|_{\rm GC}=k_BT^2C_V\big|_N+\Big(\frac{\partial\langle E\rangle}{\partial N}\Big)^2_{T,V}\mathrm{Var}\,N .$$
-> For the monatomic ideal gas the first term is $\tfrac32N(k_BT)^2$ and the second $\big(\tfrac32k_BT\big)^2N$, so $\mathrm{Var}\,E=\tfrac{15}4N(k_BT)^2$ (canonical: $\tfrac32N(k_BT)^2$). The relative energy fluctuation is $\sqrt{15/4}/(3/2)=1.29/\sqrt N$ instead of $0.816/\sqrt N$: a factor $1.58$ larger. **The ensembles differ in their fluctuations but all vanish as $1/\sqrt N$**, the content of equivalence in the thermodynamic limit.
+> - For the monatomic ideal gas the first term is $\tfrac32N(k_BT)^2$ and the second $\big(\tfrac32k_BT\big)^2N$, so $\mathrm{Var}\,E=\tfrac{15}4N(k_BT)^2$ (canonical: $\tfrac32N(k_BT)^2$).
+> - The relative energy fluctuation is $\sqrt{15/4}/(3/2)=1.29/\sqrt N$ instead of $0.816/\sqrt N$: a factor $1.58$ larger.
+> - **The ensembles differ in their fluctuations but all vanish as $1/\sqrt N$**, the content of equivalence in the thermodynamic limit.
 
 ## 4. The classical ideal gas, and the Poisson law
 
 For $N$ non-interacting classical atoms $Z_N=(V/\lambda^3)^N/N!$ (SM03 §4.1), and
 $$\mathcal Z=\sum_{N=0}^\infty\frac{1}{N!}\Big(\frac{zV}{\lambda^3}\Big)^N=\exp\Big(\frac{zV}{\lambda^3}\Big),\qquad P(N)=\frac{z^NZ_N}{\mathcal Z}=\frac{\langle N\rangle^N}{N!}e^{-\langle N\rangle},\qquad\langle N\rangle=\frac{zV}{\lambda^3}.$$
 **The number of molecules in a region of an ideal gas is Poisson-distributed** (Fig. SM5.1A): $\mathrm{Var}\,N=\langle N\rangle$ exactly, $P(0)=e^{-\langle N\rangle}$. Then $\Phi=-k_BT\,zV/\lambda^3=-\langle N\rangle k_BT=-PV$ gives $P=k_BTz/\lambda^3=nk_BT$ ✓ and
-$$\mu=k_BT\ln z=k_BT\ln\big(n\lambda^3\big)=k_BT\ln\frac{P\lambda^3}{k_BT}$$
+$$
+\begin{aligned}
+\mu&=k_BT\ln z\\
+&=k_BT\ln\big(n\lambda^3\big)\\
+&=k_BT\ln\frac{P\lambda^3}{k_BT}
+\end{aligned}
+$$
 ([[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=131|K eqs. (4.108)–(4.112), pp. 119–120]]), identical to the canonical result of SM03 §4.1: **equivalence in action**. A gas with internal structure has $z\to z\,z^{\rm int}$ with $z^{\rm int}=\sum g_ke^{-\beta\epsilon_k}$, and an ideal mixture has $\ln\mathcal Z=V\sum_iz_iz_i^{\rm int}/\lambda_i^3$ (one term per species, each with its own fugacity and thermal wavelength).
 
 > [!example] Small open regions (recomputed; Fig. SM5.1A)
-> $\langle N\rangle=3$: $P(0)=0.050$, $P(\text{peak})=0.224$ (Gaussian: $0.230$), $\sigma/\langle N\rangle=0.58$; $\langle N\rangle=10$: $P(0)=4.5\times10^{-5}$, peak $0.125$ ($0.126$); $\langle N\rangle=30$: $P(0)=9\times10^{-14}$. The Gaussian is a good description already at $\langle N\rangle\sim10$; in the far tail the Poisson is skewed (SM01 §3, §4.4). For N$_2$ at 300 K and 1 atm $z=n\lambda^3=1.69\times10^{-7}$ and $\mu/k_BT=-15.59$: the reservoir is very reluctant to give particles up (the density is low).
+> - $\langle N\rangle=3$: $P(0)=0.050$, $P(\text{peak})=0.224$ (Gaussian: $0.230$), $\sigma/\langle N\rangle=0.58$; $\langle N\rangle=10$: $P(0)=4.5\times10^{-5}$, peak $0.125$ ($0.126$); $\langle N\rangle=30$: $P(0)=9\times10^{-14}$.
+> - The Gaussian is a good description already at $\langle N\rangle\sim10$; in the far tail the Poisson is skewed (SM01 §3, §4.4).
+> - For N$_2$ at 300 K and 1 atm $z=n\lambda^3=1.69\times10^{-7}$ and $\mu/k_BT=-15.59$: the reservoir is very reluctant to give particles up (the density is low).
 
 ## 5. One mode at a time: where Fermi–Dirac and Bose–Einstein come from
 
 > [!intuition] Count what fits in one mode
 > A fermion mode has an empty and a filled option. A boson mode can hold any nonnegative occupation. This difference changes the normalising sum before it changes the mean.
 
-Consider a **single quantum state** (an orbital) of energy $\varepsilon$ in the grand canonical ensemble. If the state can hold $n$ identical particles, its weight is $z^ne^{-\beta n\varepsilon}=e^{-n(\varepsilon-\mu)/k_BT}$. With $x=(\varepsilon-\mu)/k_BT$:
+- Consider a **single quantum state** (an orbital) of energy $\varepsilon$ in the grand canonical ensemble.
+- If the state can hold $n$ identical particles, its weight is
+
+  $$
+  z^ne^{-\beta n\varepsilon}=e^{-n(\varepsilon-\mu)/k_BT}.
+  $$
+- With $x=(\varepsilon-\mu)/k_BT$:
 
 | statistics | allowed $n$ | $\mathcal Z_{\rm mode}$ | mean occupation $\langle n\rangle$ | variance |
 |---|---|---|---|---|
@@ -136,7 +165,9 @@ Consider a **single quantum state** (an orbital) of energy $\varepsilon$ in the 
 > | Bose–Einstein | 1.541 | 0.582 | 0.157 | 0.00678 | $4.5\times10^{-5}$ |
 > | Maxwell–Boltzmann | 0.607 | 0.368 | 0.135 | 0.00674 | $4.5\times10^{-5}$ |
 >
-> For $x\gtrsim5$ all three agree to 1 %: **the classical gas is the dilute limit, $\langle n\rangle\ll1$** (equivalently $n\lambda^3\ll1$, SM02 §6). For $x\lesssim2$ they differ drastically: fermions have $\langle n\rangle=\tfrac12$ exactly at $x=0$ ($\varepsilon=\mu$) and approach 1 for $x\to-\infty$ (a filled Fermi sea); bosons diverge as $x\to0^+$ (the condensation of SM13). The sign of the **variance correction** is the statistical force: fermions' occupation fluctuations are *suppressed* ($1-\langle n\rangle$: antibunching), bosons' *enhanced* ($1+\langle n\rangle$: bunching, the Hanbury Brown–Twiss effect of photons).
+> - For $x\gtrsim5$ all three agree to 1 %: **the classical gas is the dilute limit, $\langle n\rangle\ll1$** (equivalently $n\lambda^3\ll1$, SM02 §6).
+> - For $x\lesssim2$ they differ drastically: fermions have $\langle n\rangle=\tfrac12$ exactly at $x=0$ ($\varepsilon=\mu$) and approach 1 for $x\to-\infty$ (a filled Fermi sea); bosons diverge as $x\to0^+$ (the condensation of SM13).
+> - The sign of the **variance correction** is the statistical force: fermions' occupation fluctuations are *suppressed* ($1-\langle n\rangle$: antibunching), bosons' *enhanced* ($1+\langle n\rangle$: bunching, the Hanbury Brown–Twiss effect of photons).
 
 > [!pitfall] $\mu$ must lie below the lowest level for bosons
 > $\langle n\rangle=1/(e^x-1)$ is positive only for $x>0$, i.e. $\mu<\varepsilon$ for *every* mode: $\mu\le\varepsilon_{\min}$ (SM13). For fermions $\mu$ can lie anywhere (a metal has $\mu=E_F\approx$ several eV).
@@ -169,7 +200,16 @@ $$\boxed{\ \prod_in_i^{\nu_i}=K_c(T)\equiv\prod_i\Big(\frac{z_i^{\rm int}}{\lamb
 (the **law of mass action**, [[Law of Mass Action]]), and since $n_i=P_i/k_BT$, $K_p=\prod(P_i/P^\circ)^{\nu_i}=K_c(k_BT/P^\circ)^{\sum\nu_i}$. Comparison with thermodynamics ([[TH05 Potentials Maxwell Relations Stability and the Third Law]]) identifies $K_p=\exp(-\Delta_rG^\circ/RT)$, so **statistical mechanics computes $\Delta_rG^\circ$ from molecular properties** (masses, moments of inertia, vibrational frequencies, electronic levels: SM09).
 
 > [!example] N$_2$O$_4\rightleftharpoons2$NO$_2$ (recomputed; thermodynamic data recalled)
-> $\Delta_rG^\circ(298\ \mathrm K)=2(51.3)-97.9=+4.7$ kJ mol$^{-1}$ (recalled tables), so $K_p=e^{-\Delta G^\circ/RT}=0.148$. With $\alpha$ the dissociation fraction at total pressure $P$ (in bar): $K_p=4\alpha^2P/(1-\alpha^2)$, $\alpha=\sqrt{K_p/(K_p+4P)}$:
+> $\Delta_rG^\circ(298\ \mathrm K)=2(51.3)-97.9=+4.7$ kJ mol$^{-1}$ (recalled tables), so
+>
+> $$
+> \begin{aligned}
+> K_p&=e^{-\Delta G^\circ/RT}\\
+> &=0.148
+> \end{aligned}.
+> $$
+>
+> With $\alpha$ the dissociation fraction at total pressure $P$ (in bar): $K_p=4\alpha^2P/(1-\alpha^2)$, $\alpha=\sqrt{K_p/(K_p+4P)}$:
 >
 > | $P$ (bar) | 10 | 1 | 0.5 | 0.1 | 0.01 |
 > |---|---|---|---|---|---|
@@ -192,7 +232,9 @@ $$\boxed{\ \frac{n_en_p}{n_{\rm H}}=\Big(\frac{2\pi m_ek_BT}{h^2}\Big)^{3/2}e^{-
 > | $n=10^{20}$ | 0.0040 | 0.19 | 0.81 | 0.98 | 0.999 |
 >
 > **Half ionisation** at $T=14\,000$ K ($n=10^{23}$), $9000$ K ($n=10^{20}$), $4000$ K ($n=10^{10}$ m$^{-3}$): i.e. at $k_BT=0.089,\ 0.057,\ 0.025\ I$, **far below $I/k_B=158\,000$ K**. The reason is entropy: ionising frees an electron into a volume per particle $1/n\gg\lambda^3$, and the gain $k_B\ln(1/n\lambda^3)\approx k_B\cdot17$ per atom (for $n=10^{20}$) pays for $I$ when $k_BT\approx I/17$. Less dense gases ionise at lower $T$ (HII regions are fully ionised at 10 000 K).
-> *Recombination of the Universe.* Hydrogen plus photons with $n_B=\eta\,n_\gamma(T)$, $\eta=6.1\times10^{-10}$ (recalled), $n_\gamma=\frac{2\zeta(3)}{\pi^2}(k_BT/\hbar c)^3$: Saha gives half-recombination at $T=3760$ K, $z=1380$ (today $n_B=0.25$ m$^{-3}$, $n_\gamma=4.1\times10^8$ m$^{-3}$). The *observed* last scattering is at $z\approx1090$ ($T\approx2970$ K; recalled): the equilibrium estimate is too early because recombination to the ground state is blocked by the Lyman photons it emits and proceeds through slow two-photon decays, so it lags equilibrium (Peebles). A reminder that Saha is an *equilibrium* result.
+> - *Recombination of the Universe.* Hydrogen plus photons with $n_B=\eta\,n_\gamma(T)$, $\eta=6.1\times10^{-10}$ (recalled), $n_\gamma=\frac{2\zeta(3)}{\pi^2}(k_BT/\hbar c)^3$: Saha gives half-recombination at $T=3760$ K, $z=1380$ (today $n_B=0.25$ m$^{-3}$, $n_\gamma=4.1\times10^8$ m$^{-3}$).
+> - The *observed* last scattering is at $z\approx1090$ ($T\approx2970$ K; recalled): the equilibrium estimate is too early because recombination to the ground state is blocked by the Lyman photons it emits and proceeds through slow two-photon decays, so it lags equilibrium (Peebles).
+> - A reminder that Saha is an *equilibrium* result.
 
 > [!pitfall] Four traps
 > 1. **The zero of energy.** $\mu_i$'s of different species must be measured from a common zero: the ionisation energy $I$ (or $\Delta H$) enters through $e^{-\epsilon_0/kT}$ in $z^{\rm int}$ ([[SM03 The Canonical Ensemble]] §6 for the hydrogen sum).
@@ -212,7 +254,10 @@ $$\boxed{\ \frac{n_en_p}{n_{\rm H}}=\Big(\frac{2\pi m_ek_BT}{h^2}\Big)^{3/2}e^{-
 Each potential is the **Legendre transform** of the one above in the variable that is released (SM03 §3.1; [[Legendre Transform]]): $F=E-TS$, $G=F+PV$, $\Phi=F-\mu N$. The potentials $S$, $F$, $G$, $\Phi$ give the *same* thermodynamics for large $N$ because each sum is dominated by its largest term. (The combination $(T,P,\mu)$ is not an independent set: by Gibbs–Duhem $\mu=\mu(T,P)$, so the "isobaric grand ensemble" has no equilibrium.)
 
 > [!pitfall] When the ensembles are *not* equivalent
-> At a **first-order transition** the distribution $P(N)$ of the grand ensemble is **bimodal** at coexistence: one peak at the gas density and one at the liquid density, with weights depending on $\mu$ (the volume is fixed). A van der Waals isotherm has a spurious loop because that *mean-field* calculation forces the fluid to stay homogeneous; the exact free energy, in any ensemble, is the convex hull of the loop. In the grand ensemble this appears as the **Maxwell construction** (equal areas) at the $\mu$ where the two peaks have equal height (Huang §7.7–7.8, pp. 161–170; SM15, planned). Only at that $\mu$ is the pressure $P=-\Phi/V$ common to both phases.
+> - At a **first-order transition** the distribution $P(N)$ of the grand ensemble is **bimodal** at coexistence: one peak at the gas density and one at the liquid density, with weights depending on $\mu$ (the volume is fixed).
+> - A van der Waals isotherm has a spurious loop because that *mean-field* calculation forces the fluid to stay homogeneous; the exact free energy, in any ensemble, is the convex hull of the loop.
+> - In the grand ensemble this appears as the **Maxwell construction** (equal areas) at the $\mu$ where the two peaks have equal height (Huang §7.7–7.8, pp. 161–170; SM15, planned).
+> - Only at that $\mu$ is the pressure $P=-\Phi/V$ common to both phases.
 
 ## 9. The chemical potential as a measurable quantity
 

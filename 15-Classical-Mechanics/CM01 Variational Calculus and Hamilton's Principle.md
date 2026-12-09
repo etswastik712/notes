@@ -56,7 +56,9 @@ flowchart LR
 2. **Constraints and symmetry.** Forces of constraint never appear; symmetries of $L$ yield conservation laws (CM03).
 3. **Reach.** The same principle governs light rays (Fermat, P1), fields (CMX2, ED08) and quantum amplitudes (the path integral).
 
-Historically the subject began with a race. Gregory records that Johann Bernoulli posed the brachistochrone problem in 1696 as a challenge, having already found the solution; solutions came from Jakob Bernoulli, l'Hôpital, Leibniz and Newton (anonymously). Goldstein adds that Bernoulli's analysis led to the formal foundation of the calculus of variations (§3.3).
+- Historically the subject began with a race.
+- Gregory records that Johann Bernoulli posed the brachistochrone problem in 1696 as a challenge, having already found the solution; solutions came from Jakob Bernoulli, l'Hôpital, Leibniz and Newton (anonymously).
+- Goldstein adds that Bernoulli's analysis led to the formal foundation of the calculus of variations (§3.3).
 
 ## 2. Functionals and the first variation
 ### 2.1 Definitions
@@ -72,7 +74,9 @@ and write $\delta q=\bigl(\partial q/\partial\alpha\bigr)_0\,\mathrm d\alpha=\et
 >
 > $$J(\alpha)=\int_0^{2\pi}(1+\alpha\cos x)^2\,\mathrm dx=2\pi+\pi\alpha^2 ,$$
 >
-> so $\mathrm dJ/\mathrm d\alpha=2\pi\alpha=0$ at $\alpha=0$, and $J(\alpha)>J(0)$ for every $\alpha\ne0$: the path $y=x$ is a (minimum) stationary path. Numerically $J(-0.5)=7.0686$, $J(0)=6.2832$, $J(0.3)=6.5659$, $J(1)=9.4248$, all equal to $2\pi+\pi\alpha^2$ (`scripts/cm01_numbers.py`). Notice there is no linear term in $\alpha$: that absence *is* the stationarity condition.
+> - so $\mathrm dJ/\mathrm d\alpha=2\pi\alpha=0$ at $\alpha=0$, and $J(\alpha)>J(0)$ for every $\alpha\ne0$: the path $y=x$ is a (minimum) stationary path.
+> - Numerically $J(-0.5)=7.0686$, $J(0)=6.2832$, $J(0.3)=6.5659$, $J(1)=9.4248$, all equal to $2\pi+\pi\alpha^2$ (`scripts/cm01_numbers.py`).
+> - Notice there is no linear term in $\alpha$: that absence *is* the stationarity condition.
 
 ### 2.2 Derivation of the Euler-Lagrange equation
 Expand $S[q+\epsilon\eta]$ to first order (LL (2.4)-(2.5); Alam §1.1):
@@ -80,11 +84,21 @@ Expand $S[q+\epsilon\eta]$ to first order (LL (2.4)-(2.5); Alam §1.1):
 $$\delta S=\int_{t_1}^{t_2}\Bigl(\frac{\partial L}{\partial q}\,\delta q+\frac{\partial L}{\partial\dot q}\,\delta\dot q\Bigr)\mathrm dt .$$
 
 > [!derivation] Derivation
-> Since variation and time derivative commute, $\delta\dot q=\tfrac{\mathrm d}{\mathrm dt}\delta q$, and integrating the second term by parts gives
+> Take $q_\epsilon=q+\epsilon h$. Then $\delta q=h$ and $\delta\dot q=\dot h$ because differentiating $\dot q+\epsilon\dot h$ in $\epsilon$ yields $\dot h$. Write $p=\partial L/\partial\dot q$. Use the product rule and integrate it:
+> $$
+> \begin{aligned}
+> \frac{d(ph)}{dt}&=\dot p\,h+p\dot h,\\
+> \int_{t_1}^{t_2}p\dot h\,dt&=[ph]_{t_1}^{t_2}-\int_{t_1}^{t_2}\dot p\,h\,dt,\\
+> \delta S&=\int_{t_1}^{t_2}(L_{,q}h+p\dot h)\,dt
+> =[ph]_{t_1}^{t_2}+\int_{t_1}^{t_2}(L_{,q}-\dot p)h\,dt .
+> \end{aligned}
+> $$
+> Substituting back for $p$ and $h$ gives
 
 $$\delta S=\Bigl[\frac{\partial L}{\partial\dot q}\,\delta q\Bigr]_{t_1}^{t_2}+\int_{t_1}^{t_2}\Bigl(\frac{\partial L}{\partial q}-\frac{\mathrm d}{\mathrm dt}\frac{\partial L}{\partial\dot q}\Bigr)\delta q\,\mathrm dt .\tag{2.2}$$
 
-The boundary term vanishes because $\delta q(t_1)=\delta q(t_2)=0$. What remains must vanish for all $\delta q$, and the lemma below finishes the argument. Goldstein states the same lemma and justifies it by constructing an $\eta$ that is positive near a chosen point and zero elsewhere (his (2.10)-(2.11)).
+- The boundary term vanishes because $\delta q(t_1)=\delta q(t_2)=0$. What remains must vanish for all $\delta q$, and the lemma below finishes the argument.
+- Goldstein states the same lemma and justifies it by constructing an $\eta$ that is positive near a chosen point and zero elsewhere (his (2.10)-(2.11)).
 
 > [!theorem] Fundamental lemma of the calculus of variations
 > If $f$ is continuous on $[t_1,t_2]$ and $\int_{t_1}^{t_2}f\,\eta\,\mathrm dt=0$ for every smooth $\eta$ with $\eta(t_1)=\eta(t_2)=0$, then $f\equiv0$.
@@ -148,7 +162,10 @@ Area $=2\pi\int y\sqrt{1+y'^2}\,\mathrm dx$ (Goldstein example 2, Thornton Ex. 6
 
 $$h=y'\frac{yy'}{\sqrt{1+y'^2}}-y\sqrt{1+y'^2}=-\frac{y}{\sqrt{1+y'^2}}=-c\;\Longrightarrow\; y=c\cosh\frac{x-x_0}{c},$$
 
-the **catenary**; Thornton notes it is the shape of a soap film suspended between two circular rings. Goldstein stresses the sting in the tail: for some pairs of end points unique constants can be found, "But for other end points, it is possible to draw two different catenary curves through the end points, while for additional cases no possible values can be found for a and b", and a stationary catenary may be an "inflection point", not a minimum. He also notes that for some end points the absolute minimum is a discontinuous curve (two flat discs) that is not a solution of the E-L equation at all. Here are the numbers.
+- the **catenary**; Thornton notes it is the shape of a soap film suspended between two circular rings.
+- Goldstein stresses the sting in the tail: for some pairs of end points unique constants can be found, "But for other end points, it is possible to draw two different catenary curves through the end points, while for additional cases no possible values can be found for a and b", and a stationary catenary may be an "inflection point", not a minimum.
+- He also notes that for some end points the absolute minimum is a discontinuous curve (two flat discs) that is not a solution of the E-L equation at all.
+- Here are the numbers.
 
 > [!example] Worked example 2: two coaxial rings of radius 1 at $z=\pm h$
 > The film is $r(z)=c\cosh(z/c)$ with $r(\pm h)=1$, i.e.
@@ -165,7 +182,9 @@ the **catenary**; Thornton notes it is the shape of a soap film suspended betwee
 > | wide waist | 0.8483 | 5.992 |
 > | two flat discs | none | $2\pi=6.283$ |
 >
-> The narrow-waisted catenary is stationary but has *larger* area than the discs: a saddle, not a minimum. The wide catenary beats the discs ($5.992<6.283$) and is the observed soap film. As $h$ increases the wide catenoid's area rises, crossing $2\pi$ at **$h=0.5277$**; beyond that the discs are cheaper (Goldschmidt) even though a catenary still exists up to $0.6627$. Stationarity of $\delta S=0$ does not select the physical answer, which is why §6 matters. (`scripts/cm01_numbers.py`.)
+> - The narrow-waisted catenary is stationary but has *larger* area than the discs: a saddle, not a minimum. The wide catenary beats the discs ($5.992<6.283$) and is the observed soap film.
+> - As $h$ increases the wide catenoid's area rises, crossing $2\pi$ at **$h=0.5277$**; beyond that the discs are cheaper (Goldschmidt) even though a catenary still exists up to $0.6627$.
+> - Stationarity of $\delta S=0$ does not select the physical answer, which is why §6 matters. (`scripts/cm01_numbers.py`.)
 
 ![[fig_cm01_soapfilm.png]]
 
@@ -200,7 +219,9 @@ Thornton adds the caution that the calculus of variations produces only an *extr
 
 ## 4. Hamilton's principle
 > [!theorem] Hamilton's principle (stationary action)
-> A mechanical system with $s$ degrees of freedom is described by a **Lagrangian** $L(q_1,\dots,q_s,\dot q_1,\dots,\dot q_s,t)$. Between fixed configurations at $t_1$ and $t_2$ the actual motion makes the **action** $S=\int_{t_1}^{t_2}L\,\mathrm dt$ stationary: $\delta S=0$. By §2.3 this is equivalent to Lagrange's equations (2.4).
+> - A mechanical system with $s$ degrees of freedom is described by a **Lagrangian** $L(q_1,\dots,q_s,\dot q_1,\dots,\dot q_s,t)$.
+> - Between fixed configurations at $t_1$ and $t_2$ the actual motion makes the **action** $S=\int_{t_1}^{t_2}L\,\mathrm dt$ stationary: $\delta S=0$.
+> - By §2.3 this is equivalent to Lagrange's equations (2.4).
 
 LL calls it the principle of *least* action; §6 explains why "stationary" is the safe word. For a closed system of particles the Lagrangian is (LL (5.1))
 
@@ -217,7 +238,10 @@ $$\frac{\mathrm d}{\mathrm dt}\bigl(mf'^2\dot Q\bigr)=mf'f''\dot Q^2-U'f'\ \Long
 and $f'\ddot Q+f''\dot Q^2=\ddot x$, so $m\ddot x=-U'(x)$: identical physics in the new coordinate (P11).
 
 > [!example] Worked example 4: the pendulum (Alam §1.1) and its exact period
-> One coordinate $\theta$: $T=\tfrac12ml^2\dot\theta^2$, $V=-mgl\cos\theta$, $L=\tfrac12ml^2\dot\theta^2+mgl\cos\theta$. (2.3) gives $ml^2\ddot\theta+mgl\sin\theta=0$, i.e. $\ddot\theta+(g/l)\sin\theta=0$, no tension force ever appears. For small angles $\sin\theta\approx\theta$ and $T_0=2\pi\sqrt{l/g}$. The exact period from energy conservation $\dot\theta^2=(2g/l)(\cos\theta-\cos\theta_0)$ is $T=4\sqrt{l/g}\,K(k)$, $k=\sin(\theta_0/2)$, with $K$ the complete elliptic integral of the first kind. Evaluated numerically:
+> - One coordinate $\theta$: $T=\tfrac12ml^2\dot\theta^2$, $V=-mgl\cos\theta$, $L=\tfrac12ml^2\dot\theta^2+mgl\cos\theta$. (2.3) gives $ml^2\ddot\theta+mgl\sin\theta=0$, i.e. $\ddot\theta+(g/l)\sin\theta=0$, no tension force ever appears.
+> - For small angles $\sin\theta\approx\theta$ and $T_0=2\pi\sqrt{l/g}$.
+> - The exact period from energy conservation $\dot\theta^2=(2g/l)(\cos\theta-\cos\theta_0)$ is $T=4\sqrt{l/g}\,K(k)$, $k=\sin(\theta_0/2)$, with $K$ the complete elliptic integral of the first kind.
+> - Evaluated numerically:
 >
 > | $\theta_0$ (rad) | $T/T_0$ exact | series $1+\theta_0^2/16$ |
 > |---|---|---|
@@ -247,7 +271,18 @@ and since the endpoints are fixed the extra term does not vary: $\delta S'=\delt
 > If $F=F(q,\dot q,t)$, then $\mathrm dF/\mathrm dt$ contains $\ddot q$ and the boundary term involves $\dot q(t_{1,2})$, which (2.1) does *not* fix; the result is a different, higher-order equation. The invariance holds only for $F(q,t)$.
 
 > [!example] Worked example 5: shifting the oscillator Lagrangian
-> Take $L=\tfrac12m\dot x^2-\tfrac12kx^2$ and $F=\tfrac12\alpha x^2$, so $L'=L+\alpha x\dot x$. Then $\partial L'/\partial\dot x=m\dot x+\alpha x$, whose time derivative is $m\ddot x+\alpha\dot x$, and $\partial L'/\partial x=-kx+\alpha\dot x$. The $\alpha\dot x$ terms cancel: $m\ddot x=-kx$ as before ✓. But the **momentum changes**, $p'=p+\alpha x$: canonical momenta are not invariant under this freedom (it reappears as a canonical transformation in CM10). Numerical check with $k/m=4$, $x(0)=1$, $\dot x(0)=0$: $x(3)=0.96017=\cos6$.
+> - Take $L=\tfrac12m\dot x^2-\tfrac12kx^2$ and $F=\tfrac12\alpha x^2$, so $L'=L+\alpha x\dot x$.
+> - Then $\partial L'/\partial\dot x=m\dot x+\alpha x$, whose time derivative is $m\ddot x+\alpha\dot x$, and $\partial L'/\partial x=-kx+\alpha\dot x$.
+> - The $\alpha\dot x$ terms cancel: $m\ddot x=-kx$ as before ✓.
+> - But the **momentum changes**, $p'=p+\alpha x$: canonical momenta are not invariant under this freedom (it reappears as a canonical transformation in CM10).
+> - Numerical check with $k/m=4$, $x(0)=1$, $\dot x(0)=0$:
+>
+>   $$
+>   \begin{aligned}
+>   x(3)&=0.96017\\
+>   &=\cos6
+>   \end{aligned}.
+>   $$
 
 ## 6. Stationary is not always minimal (🟡)
 Expand $S[q+\epsilon\eta]=S[q]+\epsilon\,\delta S+\tfrac12\epsilon^2\delta^2S+\cdots$ with
@@ -275,20 +310,29 @@ $$\boxed{\;S[q+\epsilon\eta_n]-S[q]=\tfrac12\epsilon^2\delta^2S=\frac{mT}{4}\,\e
 **Conjugate points, in general.** Arnold (Appendix 11) puts it this way: the *second differential* of the action is a quadratic form on the space of variations with fixed ends, whose index of inertia equals the **Morse index**, the number of points conjugate to the initial point; "Thus the geodesic, up to the first conjugate point, is a minimum of the action, which justifies the name 'principle of least action' for various variational principles of mechanics". His example: the south pole of a sphere is conjugate to the north pole along any meridian.
 
 > [!example] Worked example 7: two routes on the sphere
-> Two points on a great circle separated by $170^\circ$. Both arcs of that circle are geodesics (stationary length): the short arc ($170^\circ$) and the long arc ($190^\circ$). The long arc passes through the antipode of the starting point (the conjugate point, at $180^\circ$), so it is a saddle: slightly deformed paths exist that are shorter. Only the short arc is a minimum.
+> - Two points on a great circle separated by $170^\circ$. Both arcs of that circle are geodesics (stationary length): the short arc ($170^\circ$) and the long arc ($190^\circ$).
+> - The long arc passes through the antipode of the starting point (the conjugate point, at $180^\circ$), so it is a saddle: slightly deformed paths exist that are shorter.
+> - Only the short arc is a minimum.
 
 > [!note] Looking ahead (🔵, not from a cited source)
 > The fact that stationarity, not minimality, is what matters is why the same principle survives into quantum mechanics: in a path integral all paths contribute with phase $e^{iS/\hbar}$, and as $\hbar\to0$ only paths with $\delta S=0$ survive constructively.
 
 ## 7. Why this Lagrangian? Inertial frames (LL §§3-4)
 > [!derivation] Derivation · Why this Lagrangian? Inertial frames (LL §§3-4)
-> **1.** Choose an **inertial frame**, one in which space is homogeneous and isotropic and time homogeneous (LL p. 5). For a free particle $L$ then cannot depend on $\mathbf r$ or $t$ (homogeneity) nor on the direction of $\mathbf v$ (isotropy): $L=L(v^2)$ (LL (3.1)). Since $\partial L/\partial\mathbf r=0$, (2.3) reads $\tfrac{\mathrm d}{\mathrm dt}\,\partial L/\partial\mathbf v=0$, so $\partial L/\partial\mathbf v$ is constant; being a function of $\mathbf v$ only, this means $\mathbf v$ is constant: the **law of inertia**.
+> **1.** Choose an **inertial frame**, one in which space is homogeneous and isotropic and time homogeneous (LL p. 5).
+>
+> - For a free particle $L$ then cannot depend on $\mathbf r$ or $t$ (homogeneity) nor on the direction of $\mathbf v$ (isotropy): $L=L(v^2)$ (LL (3.1)).
+> - Since $\partial L/\partial\mathbf r=0$, (2.3) reads $\tfrac{\mathrm d}{\mathrm dt}\,\partial L/\partial\mathbf v=0$, so $\partial L/\partial\mathbf v$ is constant; being a function of $\mathbf v$ only, this means $\mathbf v$ is constant: the **law of inertia**.
 >
 > **2.** Now impose **Galileo's relativity principle**: the laws of mechanics are the same in all inertial frames related by $\mathbf r=\mathbf r'+\mathbf Vt$, $t=t'$ (LL (3.3)-(3.4)). For an infinitesimal boost $\mathbf v'=\mathbf v+\boldsymbol\epsilon$ the Lagrangian may change only by a total time derivative of a function of coordinates and time (LL §4):
 >
 > $$L(v'^2)=L(v^2+2\mathbf v\cdot\boldsymbol\epsilon+\epsilon^2)\simeq L(v^2)+\frac{\partial L}{\partial v^2}\,2\mathbf v\cdot\boldsymbol\epsilon .$$
 >
-> **3.** The last term is linear in $\mathbf v$; it is a total derivative ($\mathbf v\cdot\boldsymbol\epsilon=\mathrm d(\mathbf r\cdot\boldsymbol\epsilon)/\mathrm dt$) only if its coefficient $\partial L/\partial v^2$ is independent of $\mathbf v$. Hence $L=\tfrac12mv^2$ with a constant $m$. A finite boost checks this: $\tfrac12m(\mathbf v+\mathbf V)^2=\tfrac12mv^2+\tfrac{\mathrm d}{\mathrm dt}\bigl(m\mathbf V\cdot\mathbf r+\tfrac12mV^2t\bigr)$ ✓. For a closed system of interacting particles, LL §5 adds $-U$ to the sum of free Lagrangians, giving (5.1) above.
+> **3.** The last term is linear in $\mathbf v$; it is a total derivative ($\mathbf v\cdot\boldsymbol\epsilon=\mathrm d(\mathbf r\cdot\boldsymbol\epsilon)/\mathrm dt$) only if its coefficient $\partial L/\partial v^2$ is independent of $\mathbf v$.
+>
+> - Hence $L=\tfrac12mv^2$ with a constant $m$.
+> - A finite boost checks this: $\tfrac12m(\mathbf v+\mathbf V)^2=\tfrac12mv^2+\tfrac{\mathrm d}{\mathrm dt}\bigl(m\mathbf V\cdot\mathbf r+\tfrac12mV^2t\bigr)$ ✓.
+> - For a closed system of interacting particles, LL §5 adds $-U$ to the sum of free Lagrangians, giving (5.1) above.
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: Brachistochrone: which path is fastest?
@@ -350,7 +394,8 @@ flowchart TD
 
 > [!question]- P3. Total derivatives
 > Show $L'=L+\mathrm dF/\mathrm dt$, $F=F(q,t)$, gives the same E-L equation by direct differentiation.
-> **Solution.** $\mathrm dF/\mathrm dt=F_t+F_q\dot q$. Its $\partial_{\dot q}$ is $F_q$, whose $\mathrm d/\mathrm dt$ is $F_{qt}+F_{qq}\dot q$. Its $\partial_q$ is $F_{tq}+F_{qq}\dot q$. The two are equal and cancel in (2.3). ∎
+> - **Solution.** $\mathrm dF/\mathrm dt=F_t+F_q\dot q$. Its $\partial_{\dot q}$ is $F_q$, whose $\mathrm d/\mathrm dt$ is $F_{qt}+F_{qq}\dot q$.
+> - Its $\partial_q$ is $F_{tq}+F_{qq}\dot q$. The two are equal and cancel in (2.3). ∎
 
 > [!question]- P4. Free particle is always a minimum
 > **Solution.** $\delta^2S=m\int\dot\eta^2\,\mathrm dt>0$ for non-zero $\eta$ vanishing at both ends.

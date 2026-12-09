@@ -18,7 +18,10 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/argh
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!note] Neena 2025 cross-reference (2026-11-13)
-> The 2025 course (Neena) covered this ground too: Neena 2025 **L5** (radiation absorption by atmospheric gases) (`earth-and-climate/climate/lecture-notes-slides/ec2113_neena`, PDFs listed in [[Climate - Course Map]]). This chapter is built from **this year's** Argha/Suhas material, which stays primary here. In the earlier new-source comparison (PROGRESS, 2026-11-07) those lectures were judged to **repeat** this chapter's content; **no Neena-specific content has been added to this chapter** beyond this pointer, and it has **not been re-read line by line** for differences (L5). Where a Neena lecture was found to add material, it is added and labelled in the chapter that needed it (for example CL10 §7).
+> - The 2025 course (Neena) covered this ground too: Neena 2025 **L5** (radiation absorption by atmospheric gases) (`earth-and-climate/climate/lecture-notes-slides/ec2113_neena`, PDFs listed in [[Climate - Course Map]]).
+> - This chapter is built from **this year's** Argha/Suhas material, which stays primary here.
+> - In the earlier new-source comparison (PROGRESS, 2026-11-07) those lectures were judged to **repeat** this chapter's content; **no Neena-specific content has been added to this chapter** beyond this pointer, and it has **not been re-read line by line** for differences (L5).
+> - Where a Neena lecture was found to add material, it is added and labelled in the chapter that needed it (for example CL10 §7).
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
 > 🟢 **In syllabus (taught)**
@@ -50,7 +53,8 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/argh
 ## 1. What can happen to light in the atmosphere?
 <span class="scope-taught">taught</span> *Argha L5, slide 56 ("Atmospheric gases/particles absorb and/or scatter radiation depending on wavelength, size, …")*
 
-In [[CL03 Radiation and Planetary Energy Balance]] and [[CL04 Feedback and Multiple Steady States]] the atmosphere was a black box with one number, an emissivity $\varepsilon$. To understand that number, and why it differs between sunlight and Earth's glow, we have to open the box. A beam of radiation of wavelength $\lambda$ crossing a layer of air can
+- In [[CL03 Radiation and Planetary Energy Balance]] and [[CL04 Feedback and Multiple Steady States]] the atmosphere was a black box with one number, an emissivity $\varepsilon$.
+- To understand that number, and why it differs between sunlight and Earth's glow, we have to open the box. A beam of radiation of wavelength $\lambda$ crossing a layer of air can
 
 | fate | what happens to the photon | effect on the energy budget |
 |---|---|---|
@@ -79,10 +83,21 @@ Scattering and absorption together are called **extinction**. The slide poses th
 >
 > $$\int_{I_{\lambda,0}}^{I_\lambda}\frac{\mathrm dI'}{I'}=-K_\lambda N\sigma\int_0^s\mathrm ds'\ \Rightarrow\ \ln\frac{I_\lambda}{I_{\lambda,0}}=-K_\lambda N\sigma\,s\ \Rightarrow\ \boxed{I_\lambda(s)=I_{\lambda,0}\,e^{-\tau_\lambda}},\quad\tau_\lambda=\int_0^sK_\lambda N\sigma\,\mathrm ds' .\tag{CL7.1}$$
 >
-> **3.** $\tau_\lambda$ is the **optical depth** (dimensionless): the path integral of the extinction coefficient. If the concentration varies along the path, $\tau=\int(\text{extinction coefficient})\,\mathrm ds$. Wallace & Hobbs also write the extinction coefficient in terms of the **mass absorption coefficient** $k$ (m² kg⁻¹) and the absorber mass mixing ratio $r$: $\mathrm dI=-I\,\rho\,r\,k\,\mathrm ds$ (Eq. 4.17), which is more convenient for a gas whose abundance is quoted as a mixing ratio ([[CL05 Thermodynamic State of the Atmosphere]]). Different species add: $\tau=\tau_{\rm molecules}+\tau_{\rm aerosol}+\tau_{\rm cloud}+\dots$, and so do scattering and absorption (Eq. 4.18).
+> **3.** $\tau_\lambda$ is the **optical depth** (dimensionless): the path integral of the extinction coefficient.
+>
+> - If the concentration varies along the path,
+>
+>   $$
+>   \tau=\int(\text{extinction coefficient})\,\mathrm ds.
+>   $$
+> - Wallace & Hobbs also write the extinction coefficient in terms of the **mass absorption coefficient** $k$ (m² kg⁻¹) and the absorber mass mixing ratio $r$: $\mathrm dI=-I\,\rho\,r\,k\,\mathrm ds$ (Eq. 4.17), which is more convenient for a gas whose abundance is quoted as a mixing ratio ([[CL05 Thermodynamic State of the Atmosphere]]).
+> - Different species add: $\tau=\tau_{\rm molecules}+\tau_{\rm aerosol}+\tau_{\rm cloud}+\dots$, and so do scattering and absorption (Eq. 4.18).
 
 > [!intuition] A corridor with a constant crowd: every metre removes the same *fraction*
-> Imagine walking a beam of "tennis balls" down a corridor full of people, each of whom grabs any ball that comes near. If each metre of corridor catches 10 % of the balls that reach it (not 10 % of the original number), then after 1 m you have 90 %, after 2 m 81 %, after 3 m 73 %…: an exponential. **The loss is proportional to what is left**, so the survival fraction is $e^{-\tau}$ and the loss never quite reaches 100 %. Optical depth is simply *how many e-foldings of crowd you have crossed*: $\tau=1$ means "one mean free path": the photon has on average met one target.
+> - Imagine walking a beam of "tennis balls" down a corridor full of people, each of whom grabs any ball that comes near.
+> - If each metre of corridor catches 10 % of the balls that reach it (not 10 % of the original number), then after 1 m you have 90 %, after 2 m 81 %, after 3 m 73 %…: an exponential.
+> - **The loss is proportional to what is left**, so the survival fraction is $e^{-\tau}$ and the loss never quite reaches 100 %.
+> - Optical depth is simply *how many e-foldings of crowd you have crossed*: $\tau=1$ means "one mean free path": the photon has on average met one target.
 
 | $\tau$ | 0.1 | 0.5 | 1 | 2 | 3 | 5 |
 |---|---|---|---|---|---|---|
@@ -92,10 +107,14 @@ Scattering and absorption together are called **extinction**. The slide poses th
 ![[fig_cl07_beer_lambert.png|700]]
 *Figure CL7.2. Left: transmitted fraction against optical depth. See: it is nearly linear (≈ $1-\tau$) for thin layers and flattens beyond $\tau\approx3$, when almost everything is removed. Right: the slant path through a plane-parallel atmosphere is $1/\cos\theta$ times longer, so the optical depth is multiplied by the **air mass** $m=\sec\theta$; the dashed line marks 60° from the zenith ($m=2$), where the transmission is the square of the overhead value.*
 
-**Slant paths.** For a plane-parallel atmosphere with *vertical* optical depth $\tau_0$, a ray at zenith angle $\theta$ crosses the same layers along a path longer by $\sec\theta$, so $\tau=\tau_0\sec\theta$. At 60° the air mass is 2, so the transmission is $e^{-2\tau_0}$: the *square* of the overhead value. At the horizon the flat-slab formula diverges, and the real value (including the curvature of the Earth and refraction) is about **38** `[verify]` (Kasten & Young 1989); this is why the setting Sun is dim and red.
+- **Slant paths.** For a plane-parallel atmosphere with *vertical* optical depth $\tau_0$, a ray at zenith angle $\theta$ crosses the same layers along a path longer by $\sec\theta$, so $\tau=\tau_0\sec\theta$.
+- At 60° the air mass is 2, so the transmission is $e^{-2\tau_0}$: the *square* of the overhead value.
+- At the horizon the flat-slab formula diverges, and the real value (including the curvature of the Earth and refraction) is about **38** `[verify]` (Kasten & Young 1989); this is why the setting Sun is dim and red.
 
 > [!example] Worked example: "thin" and "thick" are relative to $\tau=1$
-> A column of air with $\tau_{\rm vis}\approx0.1$ at 0.55 µm (the Rayleigh optical depth of the whole atmosphere, §3) transmits 90.7 % of green light overhead. The same atmosphere in the thermal infrared at 15 µm has $\tau\gg1$ at the CO₂ line centres: in a few tens of metres of surface air nearly all of the 15 µm photons are absorbed, then re-emitted. The *same* gas column is "transparent" in one colour and "opaque" in another. That contrast is the greenhouse effect.
+> - A column of air with $\tau_{\rm vis}\approx0.1$ at 0.55 µm (the Rayleigh optical depth of the whole atmosphere, §3) transmits 90.7 % of green light overhead.
+> - The same atmosphere in the thermal infrared at 15 µm has $\tau\gg1$ at the CO₂ line centres: in a few tens of metres of surface air nearly all of the 15 µm photons are absorbed, then re-emitted.
+> - The *same* gas column is "transparent" in one colour and "opaque" in another. That contrast is the greenhouse effect.
 
 > [!connection] Probability and ecology
 > $e^{-\tau}$ is the **survival probability** of a photon that interacts at a constant rate: the same exponential law as the lifetime of a radioactive nucleus or the waiting time of a Poisson process ($\tau$ = number of expected events; mean free path $=1/N\sigma$); see [[Probability - Course Map]]. The same law governs **light in lakes and canopies**: algae shade the water column below them with $I(z)=I_0e^{-k_dz}$, a key feedback in [[Ecology and Evolution - Course Map]] (turbid vs clear lakes: [[Bistability and Tipping Points]]).
@@ -121,7 +140,10 @@ $$x=\frac{2\pi r}{\lambda}$$
 Rayleigh scattering is divided equally into forward and backward hemispheres (W&H Fig. 4.12a); for $x\gtrsim1$ the scattered light is directed mostly forward.
 
 > [!intuition] Why short waves scatter more: a tiny antenna
-> A molecule is far smaller than a wavelength, so the passing wave simply **shakes its charges up and down**; the shaken charges act as a tiny antenna and re-radiate in all directions. A faster shake (higher frequency, shorter wavelength) radiates *much* more power: dipole radiation grows as the **fourth power of the frequency**. Hence blue (0.45 µm) scatters $(0.70/0.45)^4=5.9$ times more than red (0.70 µm), and violet (0.40 µm) 9.4 times more. Large drops are not small antennas at all: the wave sees a big transparent ball and bounces off its surface for *every* colour almost equally, so a cloud of drops looks white (thin) or grey (thick).
+> - A molecule is far smaller than a wavelength, so the passing wave simply **shakes its charges up and down**; the shaken charges act as a tiny antenna and re-radiate in all directions.
+> - A faster shake (higher frequency, shorter wavelength) radiates *much* more power: dipole radiation grows as the **fourth power of the frequency**.
+> - Hence blue (0.45 µm) scatters $(0.70/0.45)^4=5.9$ times more than red (0.70 µm), and violet (0.40 µm) 9.4 times more.
+> - Large drops are not small antennas at all: the wave sees a big transparent ball and bounces off its surface for *every* colour almost equally, so a cloud of drops looks white (thin) or grey (thick).
 
 **Answering the slide's question.**
 - **Blue sky.** Sunlight arrives in parallel from one direction; the molecules scatter the blue part sideways into your eye from every direction, so the whole dome glows blue. (Violet is scattered even more but the Sun emits less of it, ozone absorbs part of the UV end, and the eye is less sensitive to it.)
@@ -143,13 +165,18 @@ Rayleigh scattering is divided equally into forward and backward hemispheres (W&
 > Overhead the Sun's colour is almost unchanged (blue is only 20 % weaker than red); at the horizon blue is attenuated by a factor 4,000 and red by 4. (Ignores ozone, aerosols and refraction, which add reddening and change the exact values.)
 
 > [!extra-beyond]- 🔵 Extra (beyond): where $\lambda^{-4}$ comes from
-> A particle of radius $r\ll\lambda$ in a field $E_0\cos\omega t$ acquires an induced dipole $p=\alpha_pE_0\cos\omega t$ ($\alpha_p$ the polarisability, independent of $\omega$ far from resonance). An oscillating dipole radiates a power $P\propto\omega^4p_0^2$ (Larmor). The incident flux is $\propto E_0^2$, so the scattering cross-section is the ratio $\sigma_s\propto\omega^4\alpha_p^2\propto\lambda^{-4}$. For a dielectric sphere $\sigma_s=\frac{8\pi}{3}k^4r^6\big(\frac{m^2-1}{m^2+2}\big)^2$ with $k=2\pi/\lambda$ and $m$ the refractive index: strongly size dependent ($r^6$), which is why Rayleigh scattering by molecules is weak but by tiny droplets would be much stronger. Electromagnetism: see [[Waves - Course Map]].
+> - A particle of radius $r\ll\lambda$ in a field $E_0\cos\omega t$ acquires an induced dipole $p=\alpha_pE_0\cos\omega t$ ($\alpha_p$ the polarisability, independent of $\omega$ far from resonance).
+> - An oscillating dipole radiates a power $P\propto\omega^4p_0^2$ (Larmor). The incident flux is $\propto E_0^2$, so the scattering cross-section is the ratio $\sigma_s\propto\omega^4\alpha_p^2\propto\lambda^{-4}$.
+> - For a dielectric sphere $\sigma_s=\frac{8\pi}{3}k^4r^6\big(\frac{m^2-1}{m^2+2}\big)^2$ with $k=2\pi/\lambda$ and $m$ the refractive index: strongly size dependent ($r^6$), which is why Rayleigh scattering by molecules is weak but by tiny droplets would be much stronger.
+> - Electromagnetism: see [[Waves - Course Map]].
 
 > [!extra-book]+ 🟡 Extra (book): Mie theory and the extinction efficiency
 > Wallace & Hobbs §4.4.1 ([[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=140|PDF pp.140–142]]) give the scattering efficiency $K$ for a spherical particle as a function of $x$ and a complex refractive index $m=m_r+im_i$ (Fig. 4.13 for $m_r=1.5$), explain that $K$ oscillates around 2 for $x\gg1$, and show the angular patterns of Fig. 4.12. §4.4.2 treats absorption by particles (soot, mineral dust, droplets). None of this was shown beyond the size-parameter figure; the Rayleigh statement above is the examinable content.
 
 > [!pitfall] Scattering is not absorption
-> A clean, cloud-free atmosphere **scatters** about 5 % of the sun's visible light but **absorbs** very little of it. Scattered light is not lost from the energy budget: it is redirected, some of it back to space (that fraction is part of the planetary albedo, [[CL03 Radiation and Planetary Energy Balance]]), the rest downwards as diffuse skylight. Only absorption warms the air directly.
+> - A clean, cloud-free atmosphere **scatters** about 5 % of the sun's visible light but **absorbs** very little of it.
+> - Scattered light is not lost from the energy budget: it is redirected, some of it back to space (that fraction is part of the planetary albedo, [[CL03 Radiation and Planetary Energy Balance]]), the rest downwards as diffuse skylight.
+> - Only absorption warms the air directly.
 
 ## 4. Absorption: a molecule needs a suitable transition
 <span class="scope-taught">taught</span> *Argha L5, slide 57* · <span class="scope-extra-book">extra · book</span> *W&H §4.4.3* · <span class="scope-extra-beyond">extra · beyond</span> *modes, dipole rule, symmetry*
@@ -175,17 +202,29 @@ A photon of frequency $\nu$ is absorbed only if $h\nu$ equals the energy gap bet
 > Photons in the UV continuum (< 0.31 µm) are absorbed by the ionosphere and the ozone layer; photons at longer wavelengths cannot ionise or dissociate, so absorption there is by lines only. "Most of the solar radiation with wavelengths longer than 0.31 µm penetrates to the Earth's surface" ([[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=144|W&H p.127]]). The 15 µm photon energy is only 0.083 eV, a *vibrational* quantum; hence the infrared is the home of the greenhouse effect.
 
 > [!intuition] Absorption as resonance: the molecule needs a "handle" for the wave
-> A guitar string only picks up a sound if the sound contains its own notes (resonance): same for molecules, whose "notes" are the quantised vibration and rotation frequencies. And even at the right frequency the molecule must have **a handle for the electromagnetic wave to grab**: a light wave pushes charges to and fro, so it can only drive a vibration that makes the molecule's **electric dipole moment** oscillate. N₂ and O₂ are symmetric dumbbells: stretching them keeps the charge distribution symmetric, no dipole ever appears, so there is no handle. CO₂ is also symmetric when it stretches symmetrically (no handle) but its **bend** and its **asymmetric stretch** make the charges slosh (a handle appears). The wave "feels" those two and grabs them.
+> - A guitar string only picks up a sound if the sound contains its own notes (resonance): same for molecules, whose "notes" are the quantised vibration and rotation frequencies.
+> - And even at the right frequency the molecule must have **a handle for the electromagnetic wave to grab**: a light wave pushes charges to and fro, so it can only drive a vibration that makes the molecule's **electric dipole moment** oscillate.
+> - N₂ and O₂ are symmetric dumbbells: stretching them keeps the charge distribution symmetric, no dipole ever appears, so there is no handle.
+> - CO₂ is also symmetric when it stretches symmetrically (no handle) but its **bend** and its **asymmetric stretch** make the charges slosh (a handle appears).
+> - The wave "feels" those two and grabs them.
 
 ![[fig_cl07_molecule_modes.png|760]]
 *Figure CL7.4. The vibration modes of CO₂ (linear) and H₂O (bent). Arrows show how the atoms move; a "+" or "−" on the oxygen and a dipole arrow indicate whether the motion makes the dipole moment oscillate. See: the CO₂ symmetric stretch is IR-inactive (no dipole change); the bend (15 µm) and asymmetric stretch (4.26 µm) are active; all three modes of the bent H₂O molecule are active. Approximate band centres: CO₂ 15.0, 7.2 (inactive), 4.26 µm; H₂O 2.7, 2.66, 6.27 µm.*
 
 > [!extra-beyond]- 🔵 Extra (beyond): modes, selection rule and symmetry
 > A molecule of $N$ atoms has $3N-6$ vibrational modes ($3N-5$ if linear). CO₂ (linear, $N=3$): 4 modes: symmetric stretch $\nu_1$ (1388 cm⁻¹, 7.2 µm), **doubly degenerate bend** $\nu_2$ (667 cm⁻¹, 15.0 µm), asymmetric stretch $\nu_3$ (2349 cm⁻¹, 4.26 µm). H₂O (bent): 3 modes: $\nu_1$ (3657 cm⁻¹, 2.73 µm), $\nu_2$ bend (1595 cm⁻¹, 6.27 µm), $\nu_3$ (3756 cm⁻¹, 2.66 µm). O₃: $\nu_3$ at 1042 cm⁻¹ (9.6 µm); CH₄: 7.66 and 3.3 µm; N₂O: 17, 7.8 and 4.5 µm (band centres from standard tables, rounded). A photon energy: $E=1.2398\ \mathrm{eV}/\lambda[\mu\mathrm m]$: 15 µm = 0.083 eV, 4.26 µm = 0.29 eV.
-> **Selection rule (electric dipole):** a vibrational transition is infrared-active only if the mode changes the molecule's dipole moment, $\partial\mu/\partial Q\neq0$. In group-theory language the mode must transform like one of the coordinates $x,y,z$ in the molecule's symmetry group. For CO₂ ($D_{\infty h}$) the bend $\Pi_u$ and the asymmetric stretch $\Sigma_u^+$ transform like $(x,y)$ and $z$ (active), while the symmetric stretch $\Sigma_g^+$ transforms like $x^2+y^2,z^2$ only (inactive in the IR, active in Raman). Pure **rotational** lines need a *permanent* dipole: H₂O has one (strong far-infrared absorption beyond 17 µm), CO₂, N₂, O₂ do not. Vibration changes also carry rotational structure, so a band is a **comb** of lines (P, Q, R branches). Links: [[Group Theory - Course Map]] (character tables), [[Quantum Mechanics - Course Map]] (harmonic oscillator and rigid rotor), [[Inorganic Chemistry - Course Map]] (molecular symmetry, vibrational spectroscopy).
+> - **Selection rule (electric dipole):** a vibrational transition is infrared-active only if the mode changes the molecule's dipole moment, $\partial\mu/\partial Q\neq0$.
+> - In group-theory language the mode must transform like one of the coordinates $x,y,z$ in the molecule's symmetry group.
+> - For CO₂ ($D_{\infty h}$) the bend $\Pi_u$ and the asymmetric stretch $\Sigma_u^+$ transform like $(x,y)$ and $z$ (active), while the symmetric stretch $\Sigma_g^+$ transforms like $x^2+y^2,z^2$ only (inactive in the IR, active in Raman).
+> - Pure **rotational** lines need a *permanent* dipole: H₂O has one (strong far-infrared absorption beyond 17 µm), CO₂, N₂, O₂ do not.
+> - Vibration changes also carry rotational structure, so a band is a **comb** of lines (P, Q, R branches).
+> - Links: [[Group Theory - Course Map]] (character tables), [[Quantum Mechanics - Course Map]] (harmonic oscillator and rigid rotor), [[Inorganic Chemistry - Course Map]] (molecular symmetry, vibrational spectroscopy).
 
 > [!example] Worked example: why the "trace" gas matters: the CO₂ column
-> There are $p_0/g=1.0132\times10^5/9.81=1.03\times10^4$ kg of air above each square metre. CO₂ at 420 ppm by volume has a mass ratio of $420\times10^{-6}\times44.01/28.97=6.4\times10^{-4}$, so there are **6.6 kg of CO₂** (≈ $9\times10^{25}$ molecules) above every m². At 15 µm each molecule has a huge absorption cross-section at the centre of its lines, so this "trace" column is optically thick ($\tau\gg1$) at the line centres. What matters for radiation is not the *fraction* of the atmosphere (N₂ is 78 %) but the **number of absorbers times their cross-section at the wavelengths where the Earth emits**.
+> - There are $p_0/g=1.0132\times10^5/9.81=1.03\times10^4$ kg of air above each square metre.
+> - CO₂ at 420 ppm by volume has a mass ratio of $420\times10^{-6}\times44.01/28.97=6.4\times10^{-4}$, so there are **6.6 kg of CO₂** (≈ $9\times10^{25}$ molecules) above every m².
+> - At 15 µm each molecule has a huge absorption cross-section at the centre of its lines, so this "trace" column is optically thick ($\tau\gg1$) at the line centres.
+> - What matters for radiation is not the *fraction* of the atmosphere (N₂ is 78 %) but the **number of absorbers times their cross-section at the wavelengths where the Earth emits**.
 
 ## 5. The shortwave spectrum: below and above the atmosphere
 <span class="scope-taught">taught</span> *Argha L5, slide 58 (NASA solar-irradiance spectra at top of atmosphere and at the surface)*
@@ -200,10 +239,13 @@ Slide 58 compares sunlight at the top of the atmosphere (yellow) with the spectr
 *Figure CL7.5. Schematic of where the absorbing gases act (band positions rounded from standard tables; **illustrative, not a line-by-line calculation**). Top: Planck curves for the Sun (5772 K) and Earth (288 K) on a log wavelength axis, normalised. Below: the main bands of each gas, with the 8–12 µm window shaded. See: sunlight lives where almost nothing absorbs; Earth's glow lives where H₂O, CO₂ and O₃ do.*
 
 > [!verify] Which Sun temperature?
-> The Wikipedia figure on slide 59 labels the solar curve **5525 K**, while CL03 uses the effective temperature 5772 K (IAU). The difference (4 %) moves the Wien peak from 0.50 to 0.52 µm and is irrelevant for the argument. The solar spectrum is not a perfect blackbody (Fraunhofer lines, UV deficit), which is why the two numbers differ.
+> - The Wikipedia figure on slide 59 labels the solar curve **5525 K**, while CL03 uses the effective temperature 5772 K (IAU).
+> - The difference (4 %) moves the Wien peak from 0.50 to 0.52 µm and is irrelevant for the argument. The solar spectrum is not a perfect blackbody (Fraunhofer lines, UV deficit), which is why the two numbers differ.
 
 > [!example] How much sunlight does the atmosphere absorb?
-> The "transparent to shortwave" idealisation is rough: the clear and cloudy atmosphere together absorbs about 75–80 W m⁻² of the 340 W m⁻² incident, i.e. roughly **a fifth to a quarter** (Trenberth, Fasullo & Kiehl 2009: 78 W m⁻², `[verify]`); about 100 W m⁻² is reflected and about 160 W m⁻² reaches and warms the surface. Water vapour in the near-IR, ozone in the UV and clouds supply most of this absorption. In the layer model of [[CL08 Greenhouse Models]] it is neglected, which means that model puts all solar heating at the ground, exactly the assumption that makes pure radiative equilibrium unstable ([[CL09 Radiative-Convective Equilibrium]]).
+> - The "transparent to shortwave" idealisation is rough: the clear and cloudy atmosphere together absorbs about 75–80 W m⁻² of the 340 W m⁻² incident, i.e. roughly **a fifth to a quarter** (Trenberth, Fasullo & Kiehl 2009: 78 W m⁻², `[verify]`); about 100 W m⁻² is reflected and about 160 W m⁻² reaches and warms the surface.
+> - Water vapour in the near-IR, ozone in the UV and clouds supply most of this absorption.
+> - In the layer model of [[CL08 Greenhouse Models]] it is neglected, which means that model puts all solar heating at the ground, exactly the assumption that makes pure radiative equilibrium unstable ([[CL09 Radiative-Convective Equilibrium]]).
 
 ## 6. The longwave spectrum: Earth's glow, windows and bands
 <span class="scope-taught">taught</span> *Argha L5, slide 59 (Wikipedia "Atmospheric window"); Suhas pre-midsem notes p.15* · <span class="scope-extra-beyond">extra · beyond</span> *band fractions, Schwarzschild/Kirchhoff*
@@ -216,7 +258,10 @@ Slide 59 shows the same idea for the infrared: the emitted spectra of Sun (5525 
 - **N₂ contributes essentially no absorption anywhere**; O₂ only in the far UV and weakly in the near IR; the dominant absorbers, though trace constituents, are the **triatomic molecules** H₂O, CO₂, O₃ (and CH₄, N₂O).
 
 > [!intuition] A curtain with holes: the **emission level** and the fog analogy
-> Looking up from space, **what temperature you see depends on how much "fog" there is at that wavelength**. In the 8–12 µm window the fog is thin: you see all the way to the warm ground (≈ 288 K). At 15 µm the fog is thick: you only see the *top* of it, which is high and cold (≈ 220 K, the lower stratosphere). So the Earth's emitted spectrum, seen from space, is a 288 K blackbody *with a bite taken out* at each absorbing band, down to the temperature of the layer you see. The total flux out is smaller than $\sigma T_s^4$: the missing power is the **greenhouse effect** ($\approx150$ W m⁻², [[CL08 Greenhouse Models]]).
+> - Looking up from space, **what temperature you see depends on how much "fog" there is at that wavelength**. In the 8–12 µm window the fog is thin: you see all the way to the warm ground (≈ 288 K).
+> - At 15 µm the fog is thick: you only see the *top* of it, which is high and cold (≈ 220 K, the lower stratosphere).
+> - So the Earth's emitted spectrum, seen from space, is a 288 K blackbody *with a bite taken out* at each absorbing band, down to the temperature of the layer you see.
+> - The total flux out is smaller than $\sigma T_s^4$: the missing power is the **greenhouse effect** ($\approx150$ W m⁻², [[CL08 Greenhouse Models]]).
 
 > [!example] Worked example: how much of Earth's 288 K emission sits in each region? (numerical integral of the Planck curve)
 > | band | what lives there | fraction of $\sigma T^4$ at 288 K |
@@ -231,7 +276,10 @@ Slide 59 shows the same idea for the infrared: the emitted spectra of Sun (5525 
 > [!extra-beyond]- 🔵 Extra (beyond): emission, Kirchhoff and $\varepsilon=1-e^{-\tau}$
 > The reverse of absorption is emission. For a ray of intensity $I$ crossing a thin layer at temperature $T$ with optical thickness $\mathrm d\tau$, the Beer loss $-I\,\mathrm d\tau$ is joined by the layer's own emission $+B(T)\,\mathrm d\tau$, where $B$ is the Planck function ([[Planck Law]]); the factor is the same $\mathrm d\tau$ because of **Kirchhoff's law** (emissivity = absorptivity). This is **Schwarzschild's equation**
 > $$\frac{\mathrm dI}{\mathrm d\tau}=-I+B(T).$$
-> For an *isothermal* layer of total optical depth $\tau$ and incoming intensity $I_0$ the solution is $I=I_0e^{-\tau}+B\,(1-e^{-\tau})$. So the layer absorbs the fraction $1-e^{-\tau}$ of what is incident, **and** emits $(1-e^{-\tau})B$: its **absorptivity = emissivity $=\varepsilon=1-e^{-\tau}$**. This is the bridge to the next chapter: an emissivity of $\varepsilon=0.78$ (the value that gives 288 K) corresponds to a longwave optical depth $\tau=-\ln(1-\varepsilon)=1.5$; Mars ($\varepsilon\approx0.15$) has $\tau\approx0.16$; $\varepsilon\to1$ needs $\tau\gtrsim3$ ([[One-Layer Greenhouse Model]]). Radiative transfer: [[Blackbody Radiation]].
+> - For an *isothermal* layer of total optical depth $\tau$ and incoming intensity $I_0$ the solution is $I=I_0e^{-\tau}+B\,(1-e^{-\tau})$.
+> - So the layer absorbs the fraction $1-e^{-\tau}$ of what is incident, **and** emits $(1-e^{-\tau})B$: its **absorptivity = emissivity $=\varepsilon=1-e^{-\tau}$**.
+> - This is the bridge to the next chapter: an emissivity of $\varepsilon=0.78$ (the value that gives 288 K) corresponds to a longwave optical depth $\tau=-\ln(1-\varepsilon)=1.5$; Mars ($\varepsilon\approx0.15$) has $\tau\approx0.16$; $\varepsilon\to1$ needs $\tau\gtrsim3$ ([[One-Layer Greenhouse Model]]).
+> - Radiative transfer: [[Blackbody Radiation]].
 
 ## 7. Line shapes, saturation and who supplies the greenhouse effect
 <span class="scope-extra-book">extra · book</span> *W&H §4.4.3c, Eqs. 4.24–4.29 (not shown in the slides)* · <span class="scope-extra-beyond">extra · beyond</span> *attribution numbers*
@@ -240,10 +288,14 @@ Slide 59 shows the same idea for the infrared: the emitted spectra of Sun (5525 
 > Lines are not infinitely sharp. **Natural broadening** (uncertainty principle) is negligible; the width is set by the motion and the collisions of the molecules:
 > - **Doppler broadening** (random thermal motion towards/away from the photon): Gaussian profile, half-width $\alpha_D=(\nu_0/c)\sqrt{2k_BT/m}$.
 > - **Pressure (collision) broadening**: **Lorentz** profile $f(\nu-\nu_0)=\dfrac{\alpha_L/\pi}{(\nu-\nu_0)^2+\alpha_L^2}$ with $\alpha_L\propto p/T^N$ ($N$ between ½ and 1): proportional to the collision frequency, so it dominates in the lower atmosphere and pressure falls off with height.
-> The absorption coefficient near a line is $k=S\,f(\nu-\nu_0)$ with line intensity $S=\int k\,\mathrm d\nu$ (Eq. 4.24–4.25). The Lorentz profile has **long wings**: far from the line centre $k\propto S\alpha_L/(\nu-\nu_0)^2$ is small but not zero, so adding absorber keeps increasing absorption in the wings even after the centre is saturated. That is why a band keeps growing slowly (roughly logarithmically) with the amount of gas: doubling CO₂ adds a similar increment of forcing each time (about 3.7 W m⁻² per doubling, [[CL08 Greenhouse Models]]), not a doubling of the effect.
+> - The absorption coefficient near a line is $k=S\,f(\nu-\nu_0)$ with line intensity $S=\int k\,\mathrm d\nu$ (Eq. 4.24–4.25).
+> - The Lorentz profile has **long wings**: far from the line centre $k\propto S\alpha_L/(\nu-\nu_0)^2$ is small but not zero, so adding absorber keeps increasing absorption in the wings even after the centre is saturated.
+> - That is why a band keeps growing slowly (roughly logarithmically) with the amount of gas: doubling CO₂ adds a similar increment of forcing each time (about 3.7 W m⁻² per doubling, [[CL08 Greenhouse Models]]), not a doubling of the effect.
 
 > [!extra-beyond]- 🔵 Extra (beyond): who supplies the greenhouse effect, and where do the trace gases stand?
-> Single-gas attribution experiments in a global climate model (Schmidt et al. 2010, *J. Geophys. Res.* 115, D20106) give the share of the clear-and-cloudy-sky greenhouse effect as roughly **water vapour 50 %, clouds 25 %, CO₂ 19 %, the rest 6 %** (`[verify]`: shares depend on the method and overlap between gases). Water vapour dominates the *size* of the effect, but it is **a feedback** of the temperature set by the long-lived gases (CO₂, CH₄, N₂O, O₃), because its concentration is controlled by evaporation and condensation and responds within days to the temperature ([[Water-Vapour Feedback]], [[Clausius-Clapeyron Relation]]). The long-lived gases are "well mixed" ([[CL05 Thermodynamic State of the Atmosphere]], Argha slide 55), the short-lived ones concentrate near their sources.
+> - Single-gas attribution experiments in a global climate model (Schmidt et al. 2010, *J. Geophys. Res.* 115, D20106) give the share of the clear-and-cloudy-sky greenhouse effect as roughly **water vapour 50 %, clouds 25 %, CO₂ 19 %, the rest 6 %** (`[verify]`: shares depend on the method and overlap between gases).
+> - Water vapour dominates the *size* of the effect, but it is **a feedback** of the temperature set by the long-lived gases (CO₂, CH₄, N₂O, O₃), because its concentration is controlled by evaporation and condensation and responds within days to the temperature ([[Water-Vapour Feedback]], [[Clausius-Clapeyron Relation]]).
+> - The long-lived gases are "well mixed" ([[CL05 Thermodynamic State of the Atmosphere]], Argha slide 55), the short-lived ones concentrate near their sources.
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: Blackbody spectra: why sunlight is shortwave and Earth glows in the infrared

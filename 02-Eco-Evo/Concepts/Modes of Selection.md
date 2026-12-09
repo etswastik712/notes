@@ -16,7 +16,10 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > 🟢 **taught:** [[Selection_Class Lecture.pdf#page=4|EE10 slides 4–7]]
 
 > [!definition] Definition
-> **Directional**: one extreme favoured, the mean moves (finch beaks 1977 deeper, 1983/2004 smaller). **Stabilizing**: intermediates favoured, variance shrinks. **Disruptive**: both extremes favoured, variance grows and the distribution may split. One-locus analogues: directional (dominance sets the speed), heterozygote advantage (balancing, $p^*=t/(s+t)$), heterozygote disadvantage (unstable threshold).
+> - **Directional**: one extreme favoured, the mean moves (finch beaks 1977 deeper, 1983/2004 smaller).
+> - **Stabilizing**: intermediates favoured, variance shrinks.
+> - **Disruptive**: both extremes favoured, variance grows and the distribution may split.
+> - One-locus analogues: directional (dominance sets the speed), heterozygote advantage (balancing, $p^*=t/(s+t)$), heterozygote disadvantage (unstable threshold).
 
 > [!intuition] In one picture
 > Selection can push a trait one way, squeeze it toward the middle, or split it toward both extremes.

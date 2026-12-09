@@ -46,7 +46,7 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/suha
 ## 1. What has to be described
 <span class="scope-taught">taught</span> *Argha L3, slide 30*
 
-Chapters 3–4 treated the planet as a single number. To go further we need the state of the *gas* itself. Argha's slide 30 lists the basic variables and what fixes each [[climate_intro_L1_L6.pdf#page=30|(slide 30)]]:
+- Chapters 3–4 treated the planet as a single number. To go further we need the state of the *gas* itself. Argha's slide 30 lists the basic variables and what fixes each [[climate_intro_L1_L6.pdf#page=30|(slide 30)]]:
 
 | field | symbol | fixed by | note |
 |---|---|---|---|
@@ -56,10 +56,14 @@ Chapters 3–4 treated the planet as a single number. To go further we need the 
 | temperature | $T$ | **energy** conservation (first law) | $c_P\,\partial T/\partial t=$ heat supply | 
 | pressure | $p$ | the **ideal gas law** (this chapter) | closes the system |
 
-Seven unknowns $(u,v,w,\rho,q,T,p)$, seven equations (three momentum, one each for mass, water and energy, plus the equation of state). The equation of state is the *closure*: it is what ties the pressure that pushes the air around to the density and temperature that the other laws control. Water is a bit-player by mass (about 0.25 % of the atmosphere, [[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=25|W&H p.8]]) but carries ~2.5 % of its enthalpy and drives clouds, rain and much of the poleward heat transport, which is why $q$ gets its own equation ([[CL03 Radiation and Planetary Energy Balance]], [[CL10 Global Energy Balance and Meridional Structure]]).
+- Seven unknowns $(u,v,w,\rho,q,T,p)$, seven equations (three momentum, one each for mass, water and energy, plus the equation of state).
+- The equation of state is the *closure*: it is what ties the pressure that pushes the air around to the density and temperature that the other laws control.
+- Water is a bit-player by mass (about 0.25 % of the atmosphere, [[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=25|W&H p.8]]) but carries ~2.5 % of its enthalpy and drives clouds, rain and much of the poleward heat transport, which is why $q$ gets its own equation ([[CL03 Radiation and Planetary Energy Balance]], [[CL10 Global Energy Balance and Meridional Structure]]).
 
 > [!intuition] Seven unknowns need seven equations
-> Think of a spreadsheet in which every column is a field. Five of the columns have their own "rule" (a conservation law) that says how they change; the pressure column has *no* rule of its own: it is simply computed, cell by cell, from density and temperature. That "compute pressure from the other two" rule is the ideal gas law. Without it you could not tell how a warmed parcel will push on its neighbours.
+> - Think of a spreadsheet in which every column is a field.
+> - Five of the columns have their own "rule" (a conservation law) that says how they change; the pressure column has *no* rule of its own: it is simply computed, cell by cell, from density and temperature.
+> - That "compute pressure from the other two" rule is the ideal gas law. Without it you could not tell how a warmed parcel will push on its neighbours.
 
 ## 2. The ideal gas law: three forms of one statement
 <span class="scope-taught">taught</span> *Suhas pre-midsem (consolidated notes pp.4–5); Argha L5, slide 51*
@@ -68,10 +72,14 @@ For $m$ kg of gas in volume $V$ at pressure $p$ and absolute temperature $T$ ([[
 
 $$p=\rho R T,\qquad pV=mRT,\qquad p\alpha=RT\quad(\alpha=1/\rho).\tag{CL5.1}$$
 
-$R$ is the *specific* gas constant of that gas [J kg⁻¹ K⁻¹]. Holding one variable fixed gives the old laws: $T$ fixed ⇒ $pV$ const (**Boyle**); $p$ fixed ⇒ $V\propto T$ (**Charles**); $V$ fixed ⇒ $p\propto T$. See [[Ideal Gas Law]].
+- $R$ is the *specific* gas constant of that gas [J kg⁻¹ K⁻¹].
+- Holding one variable fixed gives the old laws: $T$ fixed ⇒ $pV$ const (**Boyle**); $p$ fixed ⇒ $V\propto T$ (**Charles**); $V$ fixed ⇒ $p\propto T$.
+- See [[Ideal Gas Law]].
 
 > [!intuition] Pressure is a handball court
-> Picture $N$ elastic balls flying about a court. Pressure is the *rate at which the walls are hit, times how hard*. Shrink the court (smaller $V$) and the balls hit a given wall more often ⇒ $p\propto1/V$ (Boyle). Make the balls faster (higher $T$) and each hit is harder *and* more frequent, both $\propto v$, so $p\propto v^2\propto T$ (Charles). The Argha slide is exactly this picture: $pV=Nk_BT$ so $p=\rho k_BT/m$ ([[climate_intro_L1_L6.pdf#page=51|slide 51]]).
+> - Picture $N$ elastic balls flying about a court. Pressure is the *rate at which the walls are hit, times how hard*.
+> - Shrink the court (smaller $V$) and the balls hit a given wall more often ⇒ $p\propto1/V$ (Boyle). Make the balls faster (higher $T$) and each hit is harder *and* more frequent, both $\propto v$, so $p\propto v^2\propto T$ (Charles).
+> - The Argha slide is exactly this picture: $pV=Nk_BT$ so $p=\rho k_BT/m$ ([[climate_intro_L1_L6.pdf#page=51|slide 51]]).
 
 **Three equivalent forms.** With the mole ($n=m/M$, $N_A=6.022\times10^{23}$ mol⁻¹) and the molecule:
 
@@ -85,7 +93,15 @@ $R$ is the *specific* gas constant of that gas [J kg⁻¹ K⁻¹]. Holding one v
 
 > [!extra-beyond]- 🔵 Extra (beyond): why $p=n_0k_BT$ (kinetic derivation)
 > The slides and notes take the gas law as an empirical input. Here is the molecular argument. Take molecules of mass $m$, number density $n_0$, velocities $\mathbf v$. In time $\mathrm dt$ the molecules that hit a wall patch of area $A$ with $v_x>0$ are those in a slab of volume $Av_x\mathrm dt$ (half of them have $v_x>0$). Each rebounds with momentum change $2mv_x$:
-> $$p=\frac{F}{A}=\frac{1}{A\,\mathrm dt}\sum 2mv_x=2m\cdot\tfrac12n_0\langle v_x^2\rangle=n_0m\langle v_x^2\rangle=\tfrac13n_0m\langle v^2\rangle.$$
+> $$
+> \begin{aligned}
+> p&=\frac{F}{A}\\
+> &=\frac{1}{A\,\mathrm dt}\sum 2mv_x\\
+> &=2m\cdot\tfrac12n_0\langle v_x^2\rangle\\
+> &=n_0m\langle v_x^2\rangle\\
+> &=\tfrac13n_0m\langle v^2\rangle.
+> \end{aligned}
+> $$
 > (isotropy: $\langle v_x^2\rangle=\tfrac13\langle v^2\rangle$.) Temperature is *defined* through the mean kinetic energy per degree of freedom, $\tfrac12m\langle v_x^2\rangle=\tfrac12k_BT$, so $p=n_0k_BT$. ∎
 > Numbers for N₂ at 288 K: $m=4.65\times10^{-26}$ kg, rms speed $\sqrt{3k_BT/m}=507$ m s⁻¹ (close to the 340 m s⁻¹ speed of sound, which is a molecular speed), number density $n_0=p/k_BT=2.55\times10^{25}$ m⁻³, mean free path ≈ 65 nm, ~$7\times10^{9}$ collisions per second per molecule.
 
@@ -96,7 +112,8 @@ $R$ is the *specific* gas constant of that gas [J kg⁻¹ K⁻¹]. Holding one v
 > **(d) Heating a closed box** from 288 to 300 K at constant $V$ raises $p$ by $300/288-1=4.2\,\%$.
 
 > [!pitfall] Units, always units
-> $T$ must be in kelvin, $p$ in pascal (1 hPa = 100 Pa), and *which* $R$? Per kg of dry air ($287$ J kg⁻¹ K⁻¹) is not per mole ($8.31$). A factor 1000 appears when the molar mass is quoted in g mol⁻¹: $R_d=1000R^*/M_d$ with $M_d=28.97$ g mol⁻¹.
+> - $T$ must be in kelvin, $p$ in pascal (1 hPa = 100 Pa), and *which* $R$? Per kg of dry air ($287$ J kg⁻¹ K⁻¹) is not per mole ($8.31$).
+> - A factor 1000 appears when the molar mass is quoted in g mol⁻¹: $R_d=1000R^*/M_d$ with $M_d=28.97$ g mol⁻¹.
 
 ## 3. Mixtures of gases: Dalton's law, mean molar mass and $R_d$
 <span class="scope-taught">taught</span> *Suhas pre-midsem (pp.5–6)*
@@ -109,7 +126,8 @@ $R$ is the *specific* gas constant of that gas [J kg⁻¹ K⁻¹]. Holding one v
 > **2.** (Ideal gases do not feel each other, so each obeys $p_i=n_{0,i}k_BT$ independently; $x_i=p_i/p$ follows by dividing.) For moist air $p=p_d+e$, with $e$ the vapour pressure.
 
 > [!intuition] A crowd pushing on a wall
-> A mixed crowd of runners pushes on a wall; the total push is the sum of each group's push. A group's push depends only on how many of its members there are and how fast they run, not on who else is in the room. That is why the mole fraction (the *head count*) is the natural weight for partial pressure.
+> - A mixed crowd of runners pushes on a wall; the total push is the sum of each group's push. A group's push depends only on how many of its members there are and how fast they run, not on who else is in the room.
+> - That is why the mole fraction (the *head count*) is the natural weight for partial pressure.
 
 **Mean molar mass.** For a mixture of total mass $m=\sum n_iM_i$ and total moles $n=\sum n_i$ define $\overline M=m/n=\sum x_iM_i$. Then $pV=nR^*T=m\,(R^*/\overline M)\,T$, so the mixture behaves as a single gas with
 
@@ -122,11 +140,19 @@ $$\boxed{R_{\rm mix}=\frac{R^*}{\overline M},\qquad\overline M=\sum_ix_iM_i}\tag
 
 > [!example] Worked example: $M_d$ and $R_d$ from the composition
 > $M_d=0.7808(28.013)+0.2095(32.000)+0.0093(39.95)+420{\times}10^{-6}(44.01)+\dots=21.87+6.70+0.37+0.02=\mathbf{28.97}$ g mol⁻¹ (script `fig_cl05_composition.py`: 28.966). Then
-> $$R_d=\frac{1000\,R^*}{M_d}=\frac{1000\times8.3145}{28.97}=\mathbf{287.0}\ \mathrm{J\,kg^{-1}K^{-1}}.$$
+> $$
+> \begin{aligned}
+> R_d&=\frac{1000\,R^*}{M_d}\\
+> &=\frac{1000\times8.3145}{28.97}\\
+> &=\mathbf{287.0}\ \mathrm{J\,kg^{-1}K^{-1}}.
+> \end{aligned}
+> $$
 > Partial pressures at 1013.25 hPa: N₂ 791 hPa, O₂ 212 hPa, Ar 9.4 hPa, CO₂ 0.43 hPa. **Mass** fractions differ from mole fractions: N₂ 75.5 %, O₂ 23.1 %, Ar 1.28 % (heavier molecules weigh more per head).
 
 > [!example] Worked example (from the notes): a dry-air/vapour mixture
-> At $T=273.2$ K let the partial densities be $\rho_d=1.275$ kg m⁻³ and $\rho_v=4.770\times10^{-3}$ kg m⁻³. Then $p_d=\rho_dR_dT=1.275\times287.0\times273.2=99\,970$ Pa $=999.7$ hPa and $e=\rho_vR_vT=4.77\times10^{-3}\times461.5\times273.2=601$ Pa $=6.01$ hPa. By Dalton $p=999.7+6.0=1005.7$ hPa. (This is also the worked example in W&H p.65–66, [[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=82|PDF p.82]].)
+> - At $T=273.2$ K let the partial densities be $\rho_d=1.275$ kg m⁻³ and $\rho_v=4.770\times10^{-3}$ kg m⁻³.
+> - Then $p_d=\rho_dR_dT=1.275\times287.0\times273.2=99\,970$ Pa $=999.7$ hPa and $e=\rho_vR_vT=4.77\times10^{-3}\times461.5\times273.2=601$ Pa $=6.01$ hPa.
+> - By Dalton $p=999.7+6.0=1005.7$ hPa. (This is also the worked example in W&H p.65–66, [[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=82|PDF p.82]].)
 
 > [!pitfall] Mole fraction ≠ mass fraction
 > "78 % nitrogen" is by **volume** (= by number of molecules = by partial pressure). By mass it is 75.5 %. Mixing up the two is the commonest error in this topic. Rule: *volume/number/pressure fractions go together; mass fractions are weighted by molar mass.*
@@ -139,20 +165,30 @@ Water vapour has $M_w=18.016$ g mol⁻¹, lighter than dry air (28.97). Therefor
 $$R_v=\frac{1000R^*}{M_w}=461.5\ \mathrm{J\,kg^{-1}K^{-1}},\qquad\varepsilon\equiv\frac{R_d}{R_v}=\frac{M_w}{M_d}=0.622,\qquad e\,\alpha_v=R_vT.\tag{CL5.4}$$
 
 > [!intuition] Swapping bowling balls for tennis balls
-> At the same pressure and temperature a gas always contains the **same number of molecules per cubic metre** (Avogadro). Replace a few nitrogen molecules (mass 28) by water molecules (mass 18) and the *number* of molecules is unchanged, but the total *mass* in the volume falls. Humid air is lighter than dry air at the same $p$ and $T$. This is counter-intuitive ("muggy air feels heavy") but it is a fact, and it is why a humid air mass rises more easily.
+> - At the same pressure and temperature a gas always contains the **same number of molecules per cubic metre** (Avogadro).
+> - Replace a few nitrogen molecules (mass 28) by water molecules (mass 18) and the *number* of molecules is unchanged, but the total *mass* in the volume falls.
+> - Humid air is lighter than dry air at the same $p$ and $T$. This is counter-intuitive ("muggy air feels heavy") but it is a fact, and it is why a humid air mass rises more easily.
 
 > [!derivation] Derivation
 > **1.** **Derivation of $T_v$** (following Suhas notes p.6). Take volume $V$ of moist air with $m_d$ of dry air and $m_v$ of vapour.
 >
 > **2.** Each fills all of $V$ at the common temperature $T$, with partial densities $\rho_d'=m_d/V$ and $\rho_v'=m_v/V$, so $p-e=\rho_d'R_dT$ and $e=\rho_v'R_vT$, and the density is
 
-$$\rho=\rho_d'+\rho_v'=\frac{p-e}{R_dT}+\frac{e}{R_vT}=\frac{p}{R_dT}\Big[1-\frac ep(1-\varepsilon)\Big].$$
+$$
+\begin{aligned}
+\rho&=\rho_d'+\rho_v'\\
+&=\frac{p-e}{R_dT}+\frac{e}{R_vT}\\
+&=\frac{p}{R_dT}\Big[1-\frac ep(1-\varepsilon)\Big].
+\end{aligned}
+$$
 
 Write this as $p=\rho R_dT_v$ with
 
 $$\boxed{T_v\equiv\frac{T}{1-\dfrac ep(1-\varepsilon)}}\tag{CL5.5}$$
 
-Since $0<\varepsilon<1$: $T_v\ge T$, with equality only for dry air. **$T_v$ is the temperature that dry air would need in order to have the density of the actual moist air at the same pressure**; we keep the constant $R_d$ and absorb the humidity into the temperature. See [[Virtual Temperature]].
+- Since $0<\varepsilon<1$: $T_v\ge T$, with equality only for dry air.
+- **$T_v$ is the temperature that dry air would need in order to have the density of the actual moist air at the same pressure**; we keep the constant $R_d$ and absorb the humidity into the temperature.
+- See [[Virtual Temperature]].
 
 > [!derivation]- Derivation · 🔵 The exact form in terms of specific humidity $q$
 > Specific humidity is $q=\rho_v'/\rho$ (mass of vapour per mass of moist air). Using $\rho_v'=e/(R_vT)$ and the density above,
@@ -167,18 +203,25 @@ Since $0<\varepsilon<1$: $T_v\ge T$, with equality only for dry air. **$T_v$ is 
 > [!example] Worked examples
 > **(a) Saturated tropical boundary layer** ($T=30$ °C, 1000 hPa): $e_s=42.5$ hPa, $q=26.8$ g kg⁻¹, $T_v-T=0.608\times0.0268\times303.15=\mathbf{4.95}$ K, and the density is lower than that of dry air by 1.6 %.
 > **(b) Typical humid day** (25 °C, RH 60 %): $q=11.9$ g kg⁻¹, $T_v-T=2.2$ K.
-> **(c) Why it matters:** a parcel with $T_v'$ warmer than its surroundings by 1 K has buoyancy $g\,T_v'/T_v\approx9.81/300=0.033$ m s⁻². A 3 K virtual-temperature excess is as buoyant as a 3 K *real* excess, even if the thermometer reads the same. Convection and static stability must therefore use $T_v$, not $T$ ([[Atmospheric Stability]], [[Convection]], [[CL09 Radiative-Convective Equilibrium]]).
+> - **(c) Why it matters:** a parcel with $T_v'$ warmer than its surroundings by 1 K has buoyancy $g\,T_v'/T_v\approx9.81/300=0.033$ m s⁻².
+> - A 3 K virtual-temperature excess is as buoyant as a 3 K *real* excess, even if the thermometer reads the same.
+> - Convection and static stability must therefore use $T_v$, not $T$ ([[Atmospheric Stability]], [[Convection]], [[CL09 Radiative-Convective Equilibrium]]).
 
 > [!pitfall] $T_v$ is a bookkeeping device, not a thermometer reading
-> A thermometer measures $T$. $T_v$ is *computed* so that we can keep using the dry-air constant. In the same spirit, clouds add the weight of liquid water, which can be included in a "density temperature". When a question says "temperature" and humidity is not mentioned, use $T$; when it asks about *density* or *buoyancy*, think $T_v$.
+> - A thermometer measures $T$. $T_v$ is *computed* so that we can keep using the dry-air constant. In the same spirit, clouds add the weight of liquid water, which can be included in a "density temperature".
+> - When a question says "temperature" and humidity is not mentioned, use $T$; when it asks about *density* or *buoyancy*, think $T_v$.
 
 ## 5. What the air is made of, and how to count it
 <span class="scope-taught">taught</span> *Suhas pre-midsem (p.7); Argha L5, slide 55* · <span class="scope-extra-book">extra · book</span> *W&H Table 1.1 values and molecular weights*
 
-Dry air is 78.08 % N₂, 20.95 % O₂ and 0.93 % Ar by volume; everything else is a trace ([[Atmospheric Composition]], Fig. CL5.1). W&H Table 1.1 ([[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=25|p.8]]) gives the molecular weights and fractions used above. Water vapour is listed separately because it varies by more than three orders of magnitude (from ~10 ppmv in the coldest air to ~5 % in hot, humid air), which is why abundances are customarily quoted *relative to dry air*.
+- Dry air is 78.08 % N₂, 20.95 % O₂ and 0.93 % Ar by volume; everything else is a trace ([[Atmospheric Composition]], Fig. CL5.1).
+- W&H Table 1.1 ([[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=25|p.8]]) gives the molecular weights and fractions used above.
+- Water vapour is listed separately because it varies by more than three orders of magnitude (from ~10 ppmv in the coldest air to ~5 % in hot, humid air), which is why abundances are customarily quoted *relative to dry air*.
 
 > [!extra-beyond]+ 🔵 Extra (beyond): updated values
-> The 2006 textbook table gives CO₂ = 380 ppm. At the time of writing (NOAA Global Monitoring Laboratory, annual means ≈ 2023, `[verify]` the exact numbers): CO₂ ≈ 420 ppm, CH₄ ≈ 1.9 ppm, N₂O ≈ 0.34 ppm. These grow every year, N₂ and O₂ do not.
+> - The 2006 textbook table gives CO₂ = 380 ppm.
+> - At the time of writing (NOAA Global Monitoring Laboratory, annual means ≈ 2023, `[verify]` the exact numbers): CO₂ ≈ 420 ppm, CH₄ ≈ 1.9 ppm, N₂O ≈ 0.34 ppm.
+> - These grow every year, N₂ and O₂ do not.
 
 **Measures of abundance.** Let subscript $d$ denote the dry air in the same parcel.
 
@@ -192,18 +235,28 @@ Dry air is 78.08 % N₂, 20.95 % O₂ and 0.93 % Ar by volume; everything else i
 Conversion between mole fraction and mass mixing ratio: $x_i=\dfrac{n_i}{n_d}=\dfrac{m_i/M_i}{m_d/M_d}=r_i\,\dfrac{M_d}{M_i}$, i.e. $r_i=x_i\,M_i/M_d$.
 
 > [!intuition] Why mixing ratio and not concentration? The sugar in the coffee
-> If you pour half a cup of sweet coffee into a bigger mug, the *concentration of sugar per cm³* is unchanged in the cup but changes if the coffee is stretched into a different volume. The **grams of sugar per gram of coffee** is unchanged by pouring. A rising air parcel expands (its density falls), so its CO₂ *concentration* falls even though nothing happened to the CO₂. The mixing ratio $r_i=m_i/m_d$ counts the dry-air mass that travels with the parcel, so it changes only through real sources, sinks or mixing. A quantity that a parcel keeps is a **conserved tracer**: that is why mixing ratios are the currency of atmospheric chemistry.
+> - If you pour half a cup of sweet coffee into a bigger mug, the *concentration of sugar per cm³* is unchanged in the cup but changes if the coffee is stretched into a different volume.
+> - The **grams of sugar per gram of coffee** is unchanged by pouring. A rising air parcel expands (its density falls), so its CO₂ *concentration* falls even though nothing happened to the CO₂.
+> - The mixing ratio $r_i=m_i/m_d$ counts the dry-air mass that travels with the parcel, so it changes only through real sources, sinks or mixing.
+> - A quantity that a parcel keeps is a **conserved tracer**: that is why mixing ratios are the currency of atmospheric chemistry.
 
 > [!example] Worked example: a unit conversion
 > CO₂ at 420 ppmv: $r=420\times10^{-6}\times\dfrac{44.01}{28.965}=638\times10^{-6}$ kg/kg, i.e. **638 ppm by mass**. Doubling CO₂ changes $M_d$ by only $420{\times}10^{-6}(44.01-28.97)=0.006$ g mol⁻¹ (0.02 %): $R_d$ is unaffected for all practical purposes.
 
-**Well-mixed or not?** Argha's slide 55 [[climate_intro_L1_L6.pdf#page=55|(slide 55)]]: *long-lived* gases are well mixed, *short-lived* ones sit near their sources. The reason is a race between two time scales: winds stir the troposphere in about a year (a few weeks within a hemisphere), whereas chemistry removes each gas in its own lifetime $\tau_{\rm chem}$. If $\tau_{\rm chem}\gg$ the mixing time (N₂, O₂, Ar, CO₂, CH₄), the gas is spread evenly, its mixing ratio is nearly constant with height up to ~100 km (the *turbopause*, see [[CL06 Hydrostatic Balance and Vertical Structure]]). If $\tau_{\rm chem}\ll$ the mixing time (water vapour, which rains out in about 9 days; ozone near the ground; NO₂), the gas is concentrated where it is produced.
+- **Well-mixed or not?** Argha's slide 55 [[climate_intro_L1_L6.pdf#page=55|(slide 55)]]: *long-lived* gases are well mixed, *short-lived* ones sit near their sources.
+- The reason is a race between two time scales: winds stir the troposphere in about a year (a few weeks within a hemisphere), whereas chemistry removes each gas in its own lifetime $\tau_{\rm chem}$.
+- If $\tau_{\rm chem}\gg$ the mixing time (N₂, O₂, Ar, CO₂, CH₄), the gas is spread evenly, its mixing ratio is nearly constant with height up to ~100 km (the *turbopause*, see [[CL06 Hydrostatic Balance and Vertical Structure]]).
+- If $\tau_{\rm chem}\ll$ the mixing time (water vapour, which rains out in about 9 days; ozone near the ground; NO₂), the gas is concentrated where it is produced.
 
 > [!intuition] Perfume in a room
-> Spray perfume in one corner. If it lingers for hours it ends up everywhere (well mixed); if it decomposes within seconds you smell it only near the spray. Gases are the same, with "seconds vs hours" replaced by "chemical lifetime vs the year it takes the winds to stir the troposphere". (The slide carries a note to itself, "N₂O & NO₂ to be flipped", presumably two entries to be swapped in its figure: N₂O is the long-lived gas, with a lifetime of ~100 years, NO₂ the short-lived one, lifetime of hours to days. `[verify]` which entries were meant.)
+> - Spray perfume in one corner. If it lingers for hours it ends up everywhere (well mixed); if it decomposes within seconds you smell it only near the spray.
+> - Gases are the same, with "seconds vs hours" replaced by "chemical lifetime vs the year it takes the winds to stir the troposphere". (The slide carries a note to itself, "N₂O & NO₂ to be flipped", presumably two entries to be swapped in its figure: N₂O is the long-lived gas, with a lifetime of ~100 years, NO₂ the short-lived one, lifetime of hours to days. `[verify]` which entries were meant.)
 
 > [!connection] Radiative importance is *anti*-correlated with abundance
-> The three gases that make up 99.96 % of the air do nothing to infrared radiation; the greenhouse gases are 0.04 % of the air. Diatomic molecules (N₂, O₂) have one vibrational mode, which does not change the molecule's electric dipole, so they neither absorb nor emit in the thermal infrared; triatomic and polar molecules (H₂O, CO₂, O₃, N₂O) have bending modes that do change the dipole, so a few hundred ppm are enough to matter. This is previewed in [[CL07 Optical Properties of the Atmosphere]] and used in [[CL08 Greenhouse Models]] and the [[Greenhouse Effect]]. The underlying selection rules are quantum-mechanical and symmetry-based: [[Quantum Mechanics - Course Map]], [[Group Theory - Course Map]].
+> - The three gases that make up 99.96 % of the air do nothing to infrared radiation; the greenhouse gases are 0.04 % of the air.
+> - Diatomic molecules (N₂, O₂) have one vibrational mode, which does not change the molecule's electric dipole, so they neither absorb nor emit in the thermal infrared; triatomic and polar molecules (H₂O, CO₂, O₃, N₂O) have bending modes that do change the dipole, so a few hundred ppm are enough to matter.
+> - This is previewed in [[CL07 Optical Properties of the Atmosphere]] and used in [[CL08 Greenhouse Models]] and the [[Greenhouse Effect]].
+> - The underlying selection rules are quantum-mechanical and symmetry-based: [[Quantum Mechanics - Course Map]], [[Group Theory - Course Map]].
 
 ## 6. Moisture variables
 <span class="scope-extra-book">extra · book</span> *W&H §3.5.1 (PDF p.97)* · <span class="scope-extra-beyond">extra · beyond</span> *Bolton's formula, dew-point example*
@@ -226,17 +279,24 @@ $e_s$ rises about **7 % per kelvin**, a consequence of the Clausius–Clapeyron 
 > Air at 25 °C, 1000 hPa, RH 60 %: $e=0.6\times31.67=19.0$ hPa; $w=0.622\times19.0/(1000-19.0)=12.0$ g kg⁻¹; $q=11.9$ g kg⁻¹. Dew point: invert Bolton: $T_d=243.5\ln(e/6.112)/[17.67-\ln(e/6.112)]=16.7$ °C. Cool the air to 16.7 °C and it is saturated: dew or cloud forms. (Indian monsoon air with dew point ≥ 24 °C holds ≥ 19 g kg⁻¹.)
 
 > [!intuition] Air as a sponge that gets bigger when warm
-> A cold sponge holds little water, a warm one much more: $e_s$ roughly doubles every 10 K. RH is "how full the sponge is". Cooling air with fixed water content fills the sponge (RH rises) until 100 %, then it must wring out the excess: clouds. This is the engine of every latent-heat process in the next chapters.
+> - A cold sponge holds little water, a warm one much more: $e_s$ roughly doubles every 10 K. RH is "how full the sponge is".
+> - Cooling air with fixed water content fills the sponge (RH rises) until 100 %, then it must wring out the excess: clouds.
+> - This is the engine of every latent-heat process in the next chapters.
 
 ## 7. How ideal is air?
 <span class="scope-extra-beyond">extra · beyond</span> *standard kinetic-theory estimate*
 
-The ideal gas law assumes point molecules that do not attract each other. Two checks. (1) *Volume of the molecules*: with diameter ≈ 0.37 nm and $n_0=2.5\times10^{25}$ m⁻³ the fraction of space occupied by the molecules themselves is $n_0\tfrac\pi6d^3\approx7\times10^{-4}$ (0.07 %). (2) *Mean separation* ($n_0^{-1/3}\approx3.4$ nm, about 9 molecular diameters) is large compared with the range of the intermolecular force. Deviations from ideality are therefore of order 0.1 % at sea level and smaller aloft: an excellent approximation for everything in this course. It would fail for water vapour near saturation at very high pressure, in clouds' liquid phase, or on Venus's surface (92 bar).
+- The ideal gas law assumes point molecules that do not attract each other.
+- Two checks. (1) *Volume of the molecules*: with diameter ≈ 0.37 nm and $n_0=2.5\times10^{25}$ m⁻³ the fraction of space occupied by the molecules themselves is $n_0\tfrac\pi6d^3\approx7\times10^{-4}$ (0.07 %). (2) *Mean separation* ($n_0^{-1/3}\approx3.4$ nm, about 9 molecular diameters) is large compared with the range of the intermolecular force.
+- Deviations from ideality are therefore of order 0.1 % at sea level and smaller aloft: an excellent approximation for everything in this course.
+- It would fail for water vapour near saturation at very high pressure, in clouds' liquid phase, or on Venus's surface (92 bar).
 
 ## 8. Looking ahead
 <span class="scope-taught">taught</span> *synthesis*
 
-We now have $p=\rho R_dT_v$: pressure, density and (virtual) temperature are tied together. To find *how each varies with height* we need one more principle, the balance between gravity and the vertical pressure force: **hydrostatic balance**, the subject of [[CL06 Hydrostatic Balance and Vertical Structure]]. Combined with the gas law it gives the exponential fall-off of pressure with a scale height of about 8 km. After that, [[CL07 Optical Properties of the Atmosphere]] returns to radiation with the composition we have just established.
+- We now have $p=\rho R_dT_v$: pressure, density and (virtual) temperature are tied together.
+- To find *how each varies with height* we need one more principle, the balance between gravity and the vertical pressure force: **hydrostatic balance**, the subject of [[CL06 Hydrostatic Balance and Vertical Structure]].
+- Combined with the gas law it gives the exponential fall-off of pressure with a scale height of about 8 km. After that, [[CL07 Optical Properties of the Atmosphere]] returns to radiation with the composition we have just established.
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: Atmospheric pressure, scale height and the lapse rate

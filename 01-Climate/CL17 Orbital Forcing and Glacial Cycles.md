@@ -18,7 +18,10 @@ tags: [subject/climate, type/chapter, taught, extra/beyond, src/neena, status/dr
 <span class="scope-taught">taught · in syllabus (2025 lectures, Neena)</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!warning] Where this chapter comes from (added 2026-11-07)
-> **Neena Lectures 9 (orbital cycles) and 10 (glaciations)** of the 2025 course (`ec2113_neena/`; see the warning box of [[CL16 Atmospheric Evolution Greenhouse Gases and the Carbon Cycle]] for why 2025 material is added). [[CL10 Global Energy Balance and Meridional Structure]] §2 already derives the **exact daily-mean insolation** and *names* the Milankovitch cycles with a short extra box (Suhas, 7 Oct p. 6; the numbers there came from Hays, Imbrie and Shackleton 1976, **not read**); this chapter is the full treatment of what Lectures 9–10 say, reusing the exact formula of CL10 (`scripts/cl10lib.py`) to **check the lecture's numbers**. Two numbers in the slides are inconsistent with each other (`[!verify]` in §2). The slides are text-layer PDFs; their pictures (orbit diagrams, ice-core plots, glacial landforms) were not seen. The seasonal-cycle part of Lecture 8 and **Tutorial 5** (longitude, local time, solar altitude) are in [[CL10 Global Energy Balance and Meridional Structure]] (Practice 9–12, added 2026-11-07).
+> - **Neena Lectures 9 (orbital cycles) and 10 (glaciations)** of the 2025 course (`ec2113_neena/`; see the warning box of [[CL16 Atmospheric Evolution Greenhouse Gases and the Carbon Cycle]] for why 2025 material is added).
+> - [[CL10 Global Energy Balance and Meridional Structure]] §2 already derives the **exact daily-mean insolation** and *names* the Milankovitch cycles with a short extra box (Suhas, 7 Oct p. 6; the numbers there came from Hays, Imbrie and Shackleton 1976, **not read**); this chapter is the full treatment of what Lectures 9–10 say, reusing the exact formula of CL10 (`scripts/cl10lib.py`) to **check the lecture's numbers**.
+> - Two numbers in the slides are inconsistent with each other (`[!verify]` in §2). The slides are text-layer PDFs; their pictures (orbit diagrams, ice-core plots, glacial landforms) were not seen.
+> - The seasonal-cycle part of Lecture 8 and **Tutorial 5** (longitude, local time, solar altitude) are in [[CL10 Global Energy Balance and Meridional Structure]] (Practice 9–12, added 2026-11-07).
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
 > 🟢 **Taught (2025: Lectures 9 and 10)**
@@ -42,12 +45,19 @@ tags: [subject/climate, type/chapter, taught, extra/beyond, src/neena, status/dr
 *A: perihelion flux above aphelion flux against eccentricity; the lecture's two numbers are marked (§2). B: daily insolation at 65°N on 21 June against the longitude of perihelion for three eccentricities (exact formula, obliquity 23.44°): precession matters only when $e$ is large. C: effect of tilting from 22.1° to 24.5°: a change at high latitudes, almost none (even a small fall) in the tropics. Numbers: `scripts/cl_neena_numbers.py` (cl17), `scripts/cl10lib.py`.*
 
 > [!tip] 🔬 Interactive: orbital forcing
-> Open [▶ cl_milankovitch.html](../Assets/interactive/cl_milankovitch.html) (self-contained, works offline). Choose a latitude, the obliquity (22.1°–24.5°), the eccentricity (0–0.0607) and the longitude of perihelion; the left panel shows the daily insolation through the year against today's, the right panel the June-solstice insolation against precession. Reproduce: 65°N, today: **477.9 W m⁻²**; $e=0.05$, $\varpi=90^\circ$: **547.0**; $\varpi=270^\circ$: **447.7**.
+> - Open [▶ cl_milankovitch.html](../Assets/interactive/cl_milankovitch.html) (self-contained, works offline).
+> - Choose a latitude, the obliquity (22.1°–24.5°), the eccentricity (0–0.0607) and the longitude of perihelion; the left panel shows the daily insolation through the year against today's, the right panel the June-solstice insolation against precession.
+> - Reproduce: 65°N, today: **477.9 W m⁻²**; $e=0.05$, $\varpi=90^\circ$: **547.0**; $\varpi=270^\circ$: **447.7**.
 
 ## 1. The seasons and today's orbit
 <span class="scope-taught">taught</span> *Neena L9 pp. 2–5: [[Lecture9_Orbital_cycles - Copypptx_250918_132736 (1).pdf#page=3|p. 3]]*
 
-The southern hemisphere receives **relatively more insolation in its summer** than the north does in its own. The Earth is nearest the Sun (**perihelion**) on about **3 January**, thirteen days after the northern winter solstice, and farthest (**aphelion**) on about **4 July**; the distance differs by about **3 %**, so the flux in January is about **6.8 %** higher than in July (L9 p. 3). *Check* 🔵: $\big(\tfrac{1.0167}{0.9833}\big)^2-1=6.9\,\%$ ($e=0.0167$). By Kepler's second law the planet moves **faster at perihelion**: northern winters are **somewhat milder and shorter**, northern summers (near aphelion) **somewhat milder and longer** than the southern ones. The seasons themselves are caused by **tilt, not distance** ([[CL10 Global Energy Balance and Meridional Structure]] §2: January is *summer* in the south although the Earth is closest to the Sun). The detail of daily and seasonal insolation (declination, solar altitude, daylength, the polar maximum) is in CL10 and its Practice problems from Tutorial 5.
+- The southern hemisphere receives **relatively more insolation in its summer** than the north does in its own.
+- The Earth is nearest the Sun (**perihelion**) on about **3 January**, thirteen days after the northern winter solstice, and farthest (**aphelion**) on about **4 July**; the distance differs by about **3 %**, so the flux in January is about **6.8 %** higher than in July (L9 p. 3).
+- *Check* 🔵: $\big(\tfrac{1.0167}{0.9833}\big)^2-1=6.9\,\%$ ($e=0.0167$).
+- By Kepler's second law the planet moves **faster at perihelion**: northern winters are **somewhat milder and shorter**, northern summers (near aphelion) **somewhat milder and longer** than the southern ones.
+- The seasons themselves are caused by **tilt, not distance** ([[CL10 Global Energy Balance and Meridional Structure]] §2: January is *summer* in the south although the Earth is closest to the Sun).
+- The detail of daily and seasonal insolation (declination, solar altitude, daylength, the polar maximum) is in CL10 and its Practice problems from Tutorial 5.
 
 ## 2. The three cycles
 <span class="scope-taught">taught</span> *Neena L9 pp. 6–18: [[Lecture9_Orbital_cycles - Copypptx_250918_132736 (1).pdf#page=6|p. 6]], [[Lecture9_Orbital_cycles - Copypptx_250918_132736 (1).pdf#page=9|p. 9]], [[Lecture9_Orbital_cycles - Copypptx_250918_132736 (1).pdf#page=10|p. 10]], [[Lecture9_Orbital_cycles - Copypptx_250918_132736 (1).pdf#page=11|p. 11]], [[Lecture9_Orbital_cycles - Copypptx_250918_132736 (1).pdf#page=13|p. 13]]* · <span class="scope-extra-beyond">extra · beyond</span> *checks*
@@ -62,7 +72,9 @@ The southern hemisphere receives **relatively more insolation in its summer** th
 | **axial precession** | the axis wobbles: the equatorial bulge ($21$ km, equatorial minus polar radius) feels the torque of the Sun and Moon | 25,700 yr; Polaris today, **Vega 13,000 yr ago** | moves the solstices and equinoxes around the orbit |
 | **apsidal precession** | the orbit itself rotates (pull of the planets) | 112,000 yr | moves perihelion in space |
 
-**Precession of the equinoxes.** The two precessions combine: the solstices and equinoxes move along the orbit (one full turn in $\sim$26 kyr in the lecture's phrase); **today** northern winter is near perihelion and northern summer near aphelion; **13,000 yr ago** (half a cycle) the reverse. **Every half-cycle the hemisphere with the larger seasonal contrast switches** (L9 p. 17). *Check* 🔵: $360^\circ/25{,}700\ \text{yr}=0.0140^\circ/\text{yr}$; half a cycle $=12{,}850$ yr; the combined *climatic* precession period is $1/(1/25{,}700+1/112{,}000)=20{,}900$ yr (the "$\sim$19–23 kyr" often quoted; **not on the slides**).
+- **Precession of the equinoxes.** The two precessions combine: the solstices and equinoxes move along the orbit (one full turn in $\sim$26 kyr in the lecture's phrase); **today** northern winter is near perihelion and northern summer near aphelion; **13,000 yr ago** (half a cycle) the reverse.
+- **Every half-cycle the hemisphere with the larger seasonal contrast switches** (L9 p. 17).
+- *Check* 🔵: $360^\circ/25{,}700\ \text{yr}=0.0140^\circ/\text{yr}$; half a cycle $=12{,}850$ yr; the combined *climatic* precession period is $1/(1/25{,}700+1/112{,}000)=20{,}900$ yr (the "$\sim$19–23 kyr" often quoted; **not on the slides**).
 
 > [!verify] Two numbers in the slides do not agree
 > * L9 p. 3 says the January flux is **6.8 %** above July; L10 p. 23 says "in the current near-circular orbit only a **6 %** difference between perihelion and aphelion". The exact ratio is $6.9\,\%$ ($e=0.0167$). Both are roundings.
@@ -90,7 +102,9 @@ The southern hemisphere receives **relatively more insolation in its summer** th
 **Snow and ice.** Snowfall needs winter temperature below freezing; at high latitudes and altitudes precipitation is snow, at low latitudes rain. Snow that falls in winter **melts in summer** if the summer temperature exceeds $0\,^\circ$C. Glaciers are compressed snow that moves slowly like a river; an **ice sheet** exceeds **50,000 km²**.
 
 > [!key] Glacier mass balance (L10 p. 15)
-> **Accumulation in winter, ablation in summer.** If winter accumulation is balanced by summer ablation, the annual mass change is zero and the glacier does not grow. If the summer is **mild** (low summer insolation), the snowpack does **not melt completely** and next winter's snow piles on top: the glacier grows. In the other case, warm summers turn precipitation into rain and **accelerate ablation**.
+> - **Accumulation in winter, ablation in summer.** If winter accumulation is balanced by summer ablation, the annual mass change is zero and the glacier does not grow.
+> - If the summer is **mild** (low summer insolation), the snowpack does **not melt completely** and next winter's snow piles on top: the glacier grows.
+> - In the other case, warm summers turn precipitation into rain and **accelerate ablation**.
 
 > [!key] The Milankovitch criterion (L10 pp. 16–22)
 > The critical factor for **northern continental glaciation** is **not the total insolation** but the **summer insolation at high northern latitudes**: low summer insolation → cool summers → snow survives and accumulates → glaciation; high summer insolation → rain and ablation → ice shrinks. The cycles combine as follows:
@@ -117,12 +131,18 @@ The southern hemisphere receives **relatively more insolation in its summer** th
 >
 > Exactly why the 100 kyr rhythm wins is still debated; the lecture does not claim to settle it.
 
-**The lag** (L10 p. 24). The **maximum of ice volume lags thousands of years behind the minimum of summer insolation**: the ice sheets took **tens of thousands of years** to reach their maximum extent. *Reading:* ice volume responds to the **accumulated** (time-integrated) mass imbalance rather than to the instantaneous insolation, like a slab of heat capacity forced by a seasonal heating (the slab ocean of [[CL18 The Ocean as the Climate System's Heat Reservoir]] §5 shows how a large reservoir delays and damps a forcing).
+- **The lag** (L10 p. 24).
+- The **maximum of ice volume lags thousands of years behind the minimum of summer insolation**: the ice sheets took **tens of thousands of years** to reach their maximum extent.
+- *Reading:* ice volume responds to the **accumulated** (time-integrated) mass imbalance rather than to the instantaneous insolation, like a slab of heat capacity forced by a seasonal heating (the slab ocean of [[CL18 The Ocean as the Climate System's Heat Reservoir]] §5 shows how a large reservoir delays and damps a forcing).
 
-**The next glaciation** (L10 p. 26). Northern summer falls at aphelion once per precession cycle (favourable); the tilt is decreasing and will reach a minimum in about **9,800 yr**; the eccentricity will decrease to a minimum in about **30,000 yr**. The lecture's statement: climatologists predict the **present interglacial will be long-lived (at least 1.5–2.5 precession cycles)** because the conditions needed to initiate ice-sheet growth will not occur at low eccentricity (`[verify]` the slide's wording "unusually cold winters": by the argument of the box above, what is needed is unusually **cool summers**; at low eccentricity the precession swing is small, so northern summers never get cool enough); the **CO₂ warming** is expected to delay the next glaciation further.
+- **The next glaciation** (L10 p. 26).
+- Northern summer falls at aphelion once per precession cycle (favourable); the tilt is decreasing and will reach a minimum in about **9,800 yr**; the eccentricity will decrease to a minimum in about **30,000 yr**.
+- The lecture's statement: climatologists predict the **present interglacial will be long-lived (at least 1.5–2.5 precession cycles)** because the conditions needed to initiate ice-sheet growth will not occur at low eccentricity (`[verify]` the slide's wording "unusually cold winters": by the argument of the box above, what is needed is unusually **cool summers**; at low eccentricity the precession swing is small, so northern summers never get cool enough); the **CO₂ warming** is expected to delay the next glaciation further.
 
 > [!verify] The 100,000-year puzzle (not addressed on the slides) 🔵
-> Eccentricity changes the annual insolation by only $\sim0.2\,\%$ and its direct forcing has no 41- or 26-kyr character, yet the ice-age period of the last $\sim$0.8 Myr is $\sim$100 kyr (L9 p. 19). The lecture ends with "Milankovitch theory links orbital cycles to long-term climate changes, **explaining the pacing** of Earth's ice ages" (L9 p. 26). That the *pacing*, not the full amplitude, follows from the orbit, and that the large response needs the feedbacks above, is the standard position (**recalled, not read**; Hartmann §12 and Marshall & Plumb are the natural books, not in this folder).
+> - Eccentricity changes the annual insolation by only $\sim0.2\,\%$ and its direct forcing has no 41- or 26-kyr character, yet the ice-age period of the last $\sim$0.8 Myr is $\sim$100 kyr (L9 p. 19).
+> - The lecture ends with "Milankovitch theory links orbital cycles to long-term climate changes, **explaining the pacing** of Earth's ice ages" (L9 p. 26).
+> - That the *pacing*, not the full amplitude, follows from the orbit, and that the large response needs the feedbacks above, is the standard position (**recalled, not read**; Hartmann §12 and Marshall & Plumb are the natural books, not in this folder).
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: Orbital forcing: how obliquity, eccentricity and precession change the insolation

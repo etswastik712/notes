@@ -51,7 +51,11 @@ Isostasy describes a mantle-supported *equilibrium*. Plate tectonics is the smal
 
 
 > [!example] 🖼 Reading the diagram: Slides 65–68
-> **Slide 65**: epicentres of recent earthquakes (yellow dots) plotted on a world DEM (colour: elevation $-6$ to $+6$ km). The dots do not scatter randomly; they trace narrow lines: the circum-Pacific belt (trenches), the Alpine–Himalayan belt, the mid-ocean ridges. **Slide 66**: live catalogues (USGS; the National Centre for Seismology, India, with entries for the previous 24 h; symbol size colour-coded by magnitude and age). **Slides 67–68**: volcanoes (red triangles) coincide with the same belts. The legend of slide 68 classifies the settings: I island arc, C continental arc, R rift, H hot spot, M mid-ocean ridge, with the blue “Ring of Fire” and red mid-ocean ridge lines; the five schematic cross-sections on top show each.
+> - **Slide 65**: epicentres of recent earthquakes (yellow dots) plotted on a world DEM (colour: elevation $-6$ to $+6$ km).
+> - The dots do not scatter randomly; they trace narrow lines: the circum-Pacific belt (trenches), the Alpine–Himalayan belt, the mid-ocean ridges.
+> - **Slide 66**: live catalogues (USGS; the National Centre for Seismology, India, with entries for the previous 24 h; symbol size colour-coded by magnitude and age).
+> - **Slides 67–68**: volcanoes (red triangles) coincide with the same belts.
+> - The legend of slide 68 classifies the settings: I island arc, C continental arc, R rift, H hot spot, M mid-ocean ridge, with the blue “Ring of Fire” and red mid-ocean ridge lines; the five schematic cross-sections on top show each.
 
 
 | Setting | Boundary type | Mechanism | Earthquakes / faulting | Example (slide 68) |
@@ -71,7 +75,12 @@ Isostasy describes a mantle-supported *equilibrium*. Plate tectonics is the smal
 
 
 > [!key] 🛠 Tool: Strain rate as a velocity gradient
-> Take a bar along $x$ with two marked points at $x$ and $x+\mathrm{d} x$. At time $t$ let the displacement of a point be $u_x(x,t)$. The length is $\mathrm{d} x+u_x(x+\mathrm{d} x)-u_x(x)=\mathrm{d} x+\partial_xu_x\mathrm{d} x$. The *strain* (fractional elongation) is $\epsilon_{xx}=\partial_xu_x$. Differentiating in time (points move with velocities $v$): the *strain rate* is $\dot\epsilon_{xx}=\partial_xv_x$ (slide 69 writes $\epsilon_{xx}=\partial_xu_x$ with $u$ the displacement or velocity as context needs). Hence **strain changes only when velocity varies in space**: a uniform velocity (rigid translation) has $\partial_xv_x=0$ and no deformation. In two dimensions the velocity-gradient matrix $\partial_iv_j$ splits into a symmetric part $\dot\epsilon_{ij}=\tfrac12(\partial_iv_j+\partial_jv_i)$ (deformation) and an antisymmetric part $\tfrac12(\partial_iv_j-\partial_jv_i)$ (rigid rotation, $=\tfrac12$ the spin): “minus effects of rotation” on the slide. For a rigid body $v=\vect\Omega\times\vect r$ the symmetric part is zero.
+> - Take a bar along $x$ with two marked points at $x$ and $x+\mathrm{d} x$. At time $t$ let the displacement of a point be $u_x(x,t)$.
+> - The length is $\mathrm{d} x+u_x(x+\mathrm{d} x)-u_x(x)=\mathrm{d} x+\partial_xu_x\mathrm{d} x$. The *strain* (fractional elongation) is $\epsilon_{xx}=\partial_xu_x$.
+> - Differentiating in time (points move with velocities $v$): the *strain rate* is $\dot\epsilon_{xx}=\partial_xv_x$ (slide 69 writes $\epsilon_{xx}=\partial_xu_x$ with $u$ the displacement or velocity as context needs).
+> - Hence **strain changes only when velocity varies in space**: a uniform velocity (rigid translation) has $\partial_xv_x=0$ and no deformation.
+> - In two dimensions the velocity-gradient matrix $\partial_iv_j$ splits into a symmetric part $\dot\epsilon_{ij}=\tfrac12(\partial_iv_j+\partial_jv_i)$ (deformation) and an antisymmetric part $\tfrac12(\partial_iv_j-\partial_jv_i)$ (rigid rotation, $=\tfrac12$ the spin): “minus effects of rotation” on the slide.
+> - For a rigid body $v=\vect\Omega\times\vect r$ the symmetric part is zero.
 
 
 > [!example] 🧮 Worked example: Plate interiors versus boundaries
@@ -82,7 +91,9 @@ Isostasy describes a mantle-supported *equilibrium*. Plate tectonics is the smal
 
 
 > [!example] 🖼 Reading the diagram: Slide 69: predicted plate motion
-> The map (Fig. 12.37) has arrows on each plate showing predicted motion; the reference arrow is $5$ cm yr$^{-1}$. Arrows are parallel over large regions (rigid plates), change abruptly at the white boundary lines, are longest on the Pacific ($\sim$8–10 cm yr$^{-1}$) and shortest in the Atlantic–Africa–Antarctic area ($\lesssim2$–3 cm yr$^{-1}$). On the right the blue block is stretched by the double arrows: $\epsilon_{xx}=\partial_xu_x$.
+> - The map (Fig. 12.37) has arrows on each plate showing predicted motion; the reference arrow is $5$ cm yr$^{-1}$.
+> - Arrows are parallel over large regions (rigid plates), change abruptly at the white boundary lines, are longest on the Pacific ($\sim$8–10 cm yr$^{-1}$) and shortest in the Atlantic–Africa–Antarctic area ($\lesssim2$–3 cm yr$^{-1}$).
+> - On the right the blue block is stretched by the double arrows: $\epsilon_{xx}=\partial_xu_x$.
 
 
 ## Stress in the lithosphere (slide 70)
@@ -92,7 +103,11 @@ Isostasy describes a mantle-supported *equilibrium*. Plate tectonics is the smal
 
 
 > [!example] 🖼 Reading the diagram: Slide 70: the World Stress Map
-> Each short bar is the orientation of the maximum horizontal compressive stress $S_{H}$ measured at that location; bar colour = tectonic regime (red normal faulting NF, green strike-slip SS, blue thrust faulting TF, black unknown U); bar length = quality (A best). Methods (legend, left): focal mechanisms of earthquakes, borehole breakouts, drilling-induced fractures, overcoring, hydraulic fracturing and geological indicators. The three small block diagrams (bottom right) show the regimes: **normal faulting**: vertical stress $S_V$ is the largest principal stress; **strike-slip**: $S_V$ intermediate; **thrust**: $S_V$ smallest. The pattern is coherent over thousands of kilometres (stress is transmitted through rigid plates) and is set by plate-boundary forces; the stress orientations *rotate* where the boundary conditions change. The regimes are derived in Chapter 9 (Anderson's theory).
+> - Each short bar is the orientation of the maximum horizontal compressive stress $S_{H}$ measured at that location; bar colour = tectonic regime (red normal faulting NF, green strike-slip SS, blue thrust faulting TF, black unknown U); bar length = quality (A best).
+> - Methods (legend, left): focal mechanisms of earthquakes, borehole breakouts, drilling-induced fractures, overcoring, hydraulic fracturing and geological indicators.
+> - The three small block diagrams (bottom right) show the regimes: **normal faulting**: vertical stress $S_V$ is the largest principal stress; **strike-slip**: $S_V$ intermediate; **thrust**: $S_V$ smallest.
+> - The pattern is coherent over thousands of kilometres (stress is transmitted through rigid plates) and is set by plate-boundary forces; the stress orientations *rotate* where the boundary conditions change.
+> - The regimes are derived in Chapter 9 (Anderson's theory).
 
 
 ## Why plates move: Rayleigh–B\'enard convection (slides 71–72)
@@ -102,7 +117,8 @@ Isostasy describes a mantle-supported *equilibrium*. Plate tectonics is the smal
 
 
 > [!example] 🖼 Reading the diagram: Slide 71: convection in a pan
-> The photograph shows a shallow layer of oil heated from below: polygonal convection cells. In each cell hot fluid rises (typically at the centre), spreads at the top, cools and sinks at the cell edges. The cell width is comparable to the layer thickness. The lower picture repeats the plate-motion map: the same physics, at scale $10^{6}$ m, is what moves plates.
+> - The photograph shows a shallow layer of oil heated from below: polygonal convection cells. In each cell hot fluid rises (typically at the centre), spreads at the top, cools and sinks at the cell edges.
+> - The cell width is comparable to the layer thickness. The lower picture repeats the plate-motion map: the same physics, at scale $10^{6}$ m, is what moves plates.
 
 
 > [!derivation] Derivation · 🟢 In the slides: Slide 71–72: the Rayleigh number as (buoyant force/viscous force)$\times$(advection/diffusion)
@@ -118,7 +134,8 @@ Isostasy describes a mantle-supported *equilibrium*. Plate tectonics is the smal
 > $$
 >
 >
-> is one in a balanced flow, giving $u\sim\Delta\rho gb^2/\mu$. Second, heat carried by the rising parcel over the time $b/u$ is lost by diffusion over a distance $\ell_d=\sqrt{\kappa b/u}$. Rising is efficient only if $b\gg\ell_d$; the dimensionless measure is $(b/\ell_d)^2=b^2/(\kappa b/u)=ub/\kappa$ (the P\'eclet number).
+> - is one in a balanced flow, giving $u\sim\Delta\rho gb^2/\mu$. Second, heat carried by the rising parcel over the time $b/u$ is lost by diffusion over a distance $\ell_d=\sqrt{\kappa b/u}$.
+> - Rising is efficient only if $b\gg\ell_d$; the dimensionless measure is $(b/\ell_d)^2=b^2/(\kappa b/u)=ub/\kappa$ (the P\'eclet number).
 >
 > **4.** The product is the slide's expression, in which the unknown speed $u$ cancels:
 >
@@ -129,7 +146,10 @@ Isostasy describes a mantle-supported *equilibrium*. Plate tectonics is the smal
 >
 > **5.** A cleaner reading of the same number: a hot blob rises at the buoyancy-driven speed $u_b=\Delta\rho gb^2/\mu$, so it crosses the layer in a time $b/u_b$. Meanwhile diffusion erases its temperature excess in a time $b^2/\kappa$.
 >
-> **6.** So $\mathrm{Ra}=u_bb/\kappa=\dfrac{b^2/\kappa}{b/u_b}$, the ratio of the time to *forget* the heat to the time to *carry* it across. Large $\mathrm{Ra}$ means blobs arrive still hot and still buoyant, so convection sustains itself. Small $\mathrm{Ra}$ means blobs lose their buoyancy before they get anywhere, and the layer simply conducts. **Slide 72's estimate**: $\rho_0=10^3$, $g=10$, $\alpha_v=10^{-5}$, $\Delta T=10^3$, $b=10^6$ m, $\mu=10^{20}$, $\kappa=10^{-6}$:
+> **6.** So $\mathrm{Ra}=u_bb/\kappa=\dfrac{b^2/\kappa}{b/u_b}$, the ratio of the time to *forget* the heat to the time to *carry* it across.
+>
+> - Large $\mathrm{Ra}$ means blobs arrive still hot and still buoyant, so convection sustains itself. Small $\mathrm{Ra}$ means blobs lose their buoyancy before they get anywhere, and the layer simply conducts.
+> - **Slide 72's estimate**: $\rho_0=10^3$, $g=10$, $\alpha_v=10^{-5}$, $\Delta T=10^3$, $b=10^6$ m, $\mu=10^{20}$, $\kappa=10^{-6}$:
 >
 >
 > $$
@@ -141,7 +161,10 @@ Isostasy describes a mantle-supported *equilibrium*. Plate tectonics is the smal
 
 
 > [!derivation] Derivation · 🔵 Extra (not derived in the slides): The critical Rayleigh number: linear stability of a layer heated from below
-> Consider 2-D motion $(u,w)$ in $x,z$ in a layer $0<z<b$ heated from below (hot bottom, temperature drop $\Delta T$), Boussinesq fluid: density varies only in the buoyancy term. The background state is conductive: $T_0=\Delta T(1-z/b)$. Let $T'$, $w$ be small perturbations. *Momentum* (Stokes, no inertia; $P'$ perturbation pressure; buoyancy $+\rho_0g\alpha_vT'$ upward): $0=-\partial_zP'+\mu\nabla^2w+\rho_0g\alpha_vT'$ and $0=-\partial_xP'+\mu\nabla^2u$, with $\partial_xu+\partial_zw=0$. Eliminating $P'$ (differentiate the first by $\partial_x^2$, the second by $\partial_x\partial_z$, subtract; use $\partial_x\partial_zu=-\partial_z^2w$):
+> - Consider 2-D motion $(u,w)$ in $x,z$ in a layer $0<z<b$ heated from below (hot bottom, temperature drop $\Delta T$), Boussinesq fluid: density varies only in the buoyancy term.
+> - The background state is conductive: $T_0=\Delta T(1-z/b)$. Let $T'$, $w$ be small perturbations.
+> - *Momentum* (Stokes, no inertia; $P'$ perturbation pressure; buoyancy $+\rho_0g\alpha_vT'$ upward): $0=-\partial_zP'+\mu\nabla^2w+\rho_0g\alpha_vT'$ and $0=-\partial_xP'+\mu\nabla^2u$, with $\partial_xu+\partial_zw=0$.
+> - Eliminating $P'$ (differentiate the first by $\partial_x^2$, the second by $\partial_x\partial_z$, subtract; use $\partial_x\partial_zu=-\partial_z^2w$):
 >
 >
 > $$
@@ -149,7 +172,9 @@ Isostasy describes a mantle-supported *equilibrium*. Plate tectonics is the smal
 > $$
 >
 >
-> *Heat* at marginal stability ($\partial_t=0$): $w \partial_zT_0=\kappa\nabla^2T'$, i.e. $-\dfrac{\Delta T}{b}w=\kappa\nabla^2T'$. Free-slip, isothermal boundaries: $T'=w=\partial_z^2w=0$ at $z=0,b$. Try $w=W\sin(\pi z/b)\cos kx$, $T'=\Theta\sin(\pi z/b)\cos kx$, so $\nabla^2\to-K^2$, $K^2=k^2+\pi^2/b^2$. The two equations become $\mu K^4W=\rho_0g\alpha_vk^2\Theta$ and $\kappa K^2\Theta=(\Delta T/b)W$. Eliminate $\Theta/W$:
+> - *Heat* at marginal stability ($\partial_t=0$): $w \partial_zT_0=\kappa\nabla^2T'$, i.e. $-\dfrac{\Delta T}{b}w=\kappa\nabla^2T'$.
+> - Free-slip, isothermal boundaries: $T'=w=\partial_z^2w=0$ at $z=0,b$. Try $w=W\sin(\pi z/b)\cos kx$, $T'=\Theta\sin(\pi z/b)\cos kx$, so $\nabla^2\to-K^2$, $K^2=k^2+\pi^2/b^2$.
+> - The two equations become $\mu K^4W=\rho_0g\alpha_vk^2\Theta$ and $\kappa K^2\Theta=(\Delta T/b)W$. Eliminate $\Theta/W$:
 >
 >
 > $$
@@ -175,7 +200,8 @@ Isostasy describes a mantle-supported *equilibrium*. Plate tectonics is the smal
 <!-- ls-depth:LS08:1 -->
 > [!intuition] Context: Arthur Holmes and the Rayleigh number of the mantle
 > Convection as the engine of continental drift was proposed by Arthur Holmes in **1931**, on the strength of exactly this estimate: a mantle with $\mu\sim10^{21}$ Pa s (from postglacial rebound, [[LS07 Isostasy]]) still has a Rayleigh number thousands of times the critical value. T&S's version of the calculation (T&S §6.19, Bookos copy, PDF pp.511–514) uses **internal heat generation** ($H=9\times10^{-12}$ W/kg) and finds $\mathrm{Ra}_H=2\times10^6$ for the upper mantle ($b=700$ km) and $2\times10^9$ for the whole mantle ($b=2880$ km), against minimum critical values of **867.8** (free-slip) and **2772** (no-slip) for an *internally heated* layer.
-> **A cross-check of the numbers.** The critical values in this chapter's derivation ($\mathrm{Ra}_c=657.5$ for free-slip, and 1708 for two no-slip boundaries) are for a layer heated **from below** with fixed temperature at the base; T&S's 867.8 and 2772 are for **internal heating** (a different definition, $\mathrm{Ra}_H=\alpha_v\rho_0^2gHb^5/k\mu\kappa$). They are not in conflict: the two Rayleigh numbers answer slightly different physical set-ups. In both, the mantle is supercritical by factors of $10^3$–$10^6$.
+> - **A cross-check of the numbers.** The critical values in this chapter's derivation ($\mathrm{Ra}_c=657.5$ for free-slip, and 1708 for two no-slip boundaries) are for a layer heated **from below** with fixed temperature at the base; T&S's 867.8 and 2772 are for **internal heating** (a different definition, $\mathrm{Ra}_H=\alpha_v\rho_0^2gHb^5/k\mu\kappa$).
+> - They are not in conflict: the two Rayleigh numbers answer slightly different physical set-ups. In both, the mantle is supercritical by factors of $10^3$–$10^6$.
 
 > [!derivation] Derivation · 🔵 Extra (computed): what a supercritical Rayleigh number implies: lithosphere thickness and plate speed
 > For $\mathrm{Ra}\gg\mathrm{Ra}_c$ convection is confined to thin **thermal boundary layers** of thickness $\delta\sim b\,(\mathrm{Ra}_c/\mathrm{Ra})^{1/3}$ (the layer just stays marginally stable), with an overturn velocity scale $u\sim(\kappa/b)(\mathrm{Ra}/\mathrm{Ra}_c)^{2/3}$ (all coefficients are $O(1)$ in scaling arguments; see [[LS02 Mechanics and Mathematics Toolkit]]). With the slide's mantle values ($\rho_0=3300$, $\alpha_v=3\times10^{-5}$, $\Delta T=3000$ K, $b=2900$ km, $\mu=10^{21}$, $\kappa=10^{-6}$): $\mathrm{Ra}=7.1\times10^7$ and, for $\mathrm{Ra}_c=657$–$1708$,
@@ -217,7 +243,11 @@ Isostasy describes a mantle-supported *equilibrium*. Plate tectonics is the smal
 >
 > **3.** Using $1 \mathrm{yr}\approx3\times10^7$ s, $V\sim10^{22}/10^{21\text{–}23} \mathrm{m yr^{-1}}\sim10^{1}\text{–}10^{-1} \mathrm{m yr^{-1}}$. Why the answer needs more than the rebound value: post-glacial rebound gave $\mu\approx10^{21}$ Pa s ([[LS07 Isostasy]]), which here would give an absurd 10 m/yr.
 >
-> **4.** The two numbers measure different parts of the mantle. Rebound loads of ~$10^3$ km mostly probe the **upper** mantle. A sinking slab and the plate-scale flow it drives ($R\sim6000$ km) reach into the **lower** mantle, which is 10–100 times more viscous. In addition, much of the resistance comes from bending the stiff plate at the trench and from friction on the plate boundary, neither of which this estimate includes. *Interpretation*: for the high end of the mantle-viscosity range the estimate falls at $0.1$ m yr$^{-1}$ ($10$ cm yr$^{-1}$), the fastest observed plate speed; the observed range is $1$–$10$ cm yr$^{-1}$, so the scaling identifies the correct physics (slab buoyancy vs viscous drag) and puts the plausible mantle viscosity at $\gtrsim10^{22}$ Pa s, but is only an order-of-magnitude estimate (the resistance also includes bending of the plate and friction at the boundaries, and $R$ is not well defined).
+> **4.** The two numbers measure different parts of the mantle.
+>
+> - Rebound loads of ~$10^3$ km mostly probe the **upper** mantle. A sinking slab and the plate-scale flow it drives ($R\sim6000$ km) reach into the **lower** mantle, which is 10–100 times more viscous.
+> - In addition, much of the resistance comes from bending the stiff plate at the trench and from friction on the plate boundary, neither of which this estimate includes.
+> - *Interpretation*: for the high end of the mantle-viscosity range the estimate falls at $0.1$ m yr$^{-1}$ ($10$ cm yr$^{-1}$), the fastest observed plate speed; the observed range is $1$–$10$ cm yr$^{-1}$, so the scaling identifies the correct physics (slab buoyancy vs viscous drag) and puts the plausible mantle viscosity at $\gtrsim10^{22}$ Pa s, but is only an order-of-magnitude estimate (the resistance also includes bending of the plate and friction at the boundaries, and $R$ is not well defined).
 
 ## Further slides explained one by one
 <span class="scope-taught">taught</span> *the slides of this chapter's range that carry no derivation of their own; each image is followed by what it shows*
@@ -225,7 +255,8 @@ Isostasy describes a mantle-supported *equilibrium*. Plate tectonics is the smal
 ![[pre_072.jpg|520]]
 
 > [!example] 🖼 Reading the diagram: Slide 72: Rayleigh–Bénard convection and the mantle Rayleigh number
-> *Left:* the Rayleigh number as the ratio of buoyancy to viscous resistance: $Ra=\rho g\alpha\Delta T h^3/(\mu\kappa)=(\Delta\rho\,g/\mu)\times h^2/(\kappa/h)$ (buoyant force × time to diffuse across the cell, over viscous force), with the mantle numbers $\rho\sim10^3$, $g\sim10$, $\alpha\sim10^{-5}$, $\Delta T\sim10^3$, $h\sim10^6$ m, $\mu\sim10^{20}$ Pa s, $\kappa\sim10^{-6}$ m² s$^{-1}$ giving $Ra_{\rm mantle}\sim10^6\gg Ra_{\rm crit}\sim10^3$: **the mantle convects vigorously**. *Top right:* a laboratory convection pattern (hexagonal cells in a heated fluid layer). *Bottom right:* the world map of plate motions (arrows) as the surface expression.
+> - *Left:* the Rayleigh number as the ratio of buoyancy to viscous resistance: $Ra=\rho g\alpha\Delta T h^3/(\mu\kappa)=(\Delta\rho\,g/\mu)\times h^2/(\kappa/h)$ (buoyant force × time to diffuse across the cell, over viscous force), with the mantle numbers $\rho\sim10^3$, $g\sim10$, $\alpha\sim10^{-5}$, $\Delta T\sim10^3$, $h\sim10^6$ m, $\mu\sim10^{20}$ Pa s, $\kappa\sim10^{-6}$ m² s$^{-1}$ giving $Ra_{\rm mantle}\sim10^6\gg Ra_{\rm crit}\sim10^3$: **the mantle convects vigorously**.
+> - *Top right:* a laboratory convection pattern (hexagonal cells in a heated fluid layer). *Bottom right:* the world map of plate motions (arrows) as the surface expression.
 
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->

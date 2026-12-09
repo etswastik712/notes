@@ -22,7 +22,13 @@ tags: [subject/probability, type/concept, taught, extra/beyond, src/lecture-note
 > Pushing a continuous variable through its own cdf flattens it into a uniform on $(0,1)$; run it backwards to manufacture any distribution from random numbers.
 
 ## Proof
-$P[F(X)\le u]=P[X\le F^{-1}(u)]=F(F^{-1}(u))=u$ for $0<u<1$. Hence $E[F(X)]=E[U]=\tfrac12$ (and $E[F(X)^2]=\tfrac13$); the LOTUS route gives the same, $\int F\,F'\,\mathrm dx=[\tfrac12F^2]=\tfrac12$.
+$P[F(X)\le u]=P[X\le F^{-1}(u)]=F(F^{-1}(u))=u$ for $0<u<1$.
+
+Hence $E[F(X)]=E[U]=\tfrac12$ (and $E[F(X)^2]=\tfrac13$); the LOTUS route gives the same,
+
+$$
+\int F\,F'\,\mathrm dx=[\tfrac12F^2]=\tfrac12.
+$$
 
 ## Sampling
 $X=-\ln(U)/\lambda$ is Expo$(\lambda)$ ($P[-\ln U\le y]=1-e^{-y}$); $Y=-\ln(-\ln U)$ is Gumbel; $X=U^{-1/a}$ is Pareto$(a)$. Checked by simulation for the normal, exponential, Rayleigh and uniform laws ($E[F(X)]=0.4995$–$0.5000$).

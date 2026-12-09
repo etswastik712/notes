@@ -22,7 +22,8 @@ tags: [subject/thermo, type/concept, extra/book, src/book, src/own-notes, status
 > 🟢 **taught (pointer only):** [[TH09 Microstates Macrostates and Multiplicity]] §1 (pointer: MIT L4 §I.J).
 
 > [!result] Key facts
-> Dice: the sum; coins: the number of heads; solid: $q$ (energy); gas: $(U,V,N)$ or the number in the left half. $P(M)=\Omega(M)/\Omega_{\rm tot}$. The macrostate is a property of what you measure: coarsening it merges macrostates and raises $\Omega$ and $S=k_B\ln\Omega$.
+> - Dice: the sum; coins: the number of heads; solid: $q$ (energy); gas: $(U,V,N)$ or the number in the left half.
+> - $P(M)=\Omega(M)/\Omega_{\rm tot}$. The macrostate is a property of what you measure: coarsening it merges macrostates and raises $\Omega$ and $S=k_B\ln\Omega$.
 
 > [!intuition] In one picture
 > What you specify when you give only a few macroscopic variables: all microstates that agree with them count as one macrostate.

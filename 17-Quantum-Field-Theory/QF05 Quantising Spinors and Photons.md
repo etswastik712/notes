@@ -22,7 +22,8 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
 > [!intuition] Starting point
-> A spinor carries components mixed by rotations and boosts. The bar means $\bar u=u^\dagger\gamma^0$, and a slash means $\slashed p=\gamma^\mu p_\mu$. The field has both frequency signs even when prepared particles have positive measured energy. Track the operator on each frequency branch to see why.
+> - A spinor carries components mixed by rotations and boosts. The bar means $\bar u=u^\dagger\gamma^0$, and a slash means $\slashed p=\gamma^\mu p_\mu$.
+> - The field has both frequency signs even when prepared particles have positive measured energy. Track the operator on each frequency branch to see why.
 
 > [!key] After this chapter you can
 > - Read positive-energy particle and antiparticle operators in a spinor expansion.
@@ -32,23 +33,34 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 > The anticommutator is $\{A,B\}=AB+BA$. Helicity is the component of spin along the direction of momentum. Each describes a different property of a quantum state.
 
 > [!postulate] Postulate · Free-field statistics
-> Independent fermionic modes obey the canonical anticommutation relations. Transverse photon modes obey bosonic commutation relations. The energy and occupancy tests below give consequences of these inputs.
+> - Independent fermionic modes obey the canonical anticommutation relations. Transverse photon modes obey bosonic commutation relations.
+> - The energy and occupancy tests below give consequences of these inputs.
 
 ## Spinors and antiparticle operators
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder ch. 3; Schwartz chs. 8, 10–12*
 
-Use [[QM14 Relativistic Quantum Mechanics and Dirac Spinors]]. For each momentum there are two independent positive-energy spinors $u_s$ and two independent negative-frequency spinors $v_s$, satisfying $(\slashed p-m)u_s=0$ and $(\slashed p+m)v_s=0$ for $p^0=E_{\mathbf p}>0$. Their complete spin sums are $\sum_s u_s\bar u_s=\slashed p+m$ and $\sum_s v_s\bar v_s=\slashed p-m$ in the usual relativistic normalisation. Write the quantum field with $b_s u_s e^{-ipx}$ and $d_s^\dagger v_s e^{ipx}$. $b$ annihilates a particle and $d^\dagger$ creates an antiparticle. The Hermitian adjoint appears in the charge density.
+- Use [[QM14 Relativistic Quantum Mechanics and Dirac Spinors]].
+- For each momentum there are two independent positive-energy spinors $u_s$ and two independent negative-frequency spinors $v_s$, satisfying $(\slashed p-m)u_s=0$ and $(\slashed p+m)v_s=0$ for $p^0=E_{\mathbf p}>0$.
+- Their complete spin sums are $\sum_s u_s\bar u_s=\slashed p+m$ and $\sum_s v_s\bar v_s=\slashed p-m$ in the usual relativistic normalisation.
+- Write the quantum field with $b_s u_s e^{-ipx}$ and $d_s^\dagger v_s e^{ipx}$. $b$ annihilates a particle and $d^\dagger$ creates an antiparticle.
+- The Hermitian adjoint appears in the charge density.
 
-Impose $\{\psi_\alpha(t,\mathbf x),\psi_\beta^\dagger(t,\mathbf y)\}=\delta_{\alpha\beta}\delta^3(\mathbf x-\mathbf y)$. In a box this implies $\{d,d^\dagger\}=1$ and $\{b,b^\dagger\}=1$ per mode. The pre-reordering Hamiltonian contains $E(b^\dagger b-dd^\dagger)$. Since $dd^\dagger=1-d^\dagger d$, subtracting the constant leaves $E(b^\dagger b+d^\dagger d)$. The charge operator instead has opposite signs for the two populations. A complete local relativistic theory uses spin–statistics; the single-mode reordering is one way to see the consequence in this example. Lorentz covariance and positive energy must hold alongside locality.
+- Impose $\{\psi_\alpha(t,\mathbf x),\psi_\beta^\dagger(t,\mathbf y)\}=\delta_{\alpha\beta}\delta^3(\mathbf x-\mathbf y)$.
+- In a box this implies $\{d,d^\dagger\}=1$ and $\{b,b^\dagger\}=1$ per mode. The pre-reordering Hamiltonian contains $E(b^\dagger b-dd^\dagger)$.
+- Since $dd^\dagger=1-d^\dagger d$, subtracting the constant leaves $E(b^\dagger b+d^\dagger d)$. The charge operator instead has opposite signs for the two populations.
+- A complete local relativistic theory uses spin–statistics; the single-mode reordering is one way to see the consequence in this example.
+- Lorentz covariance and positive energy must hold alongside locality.
 
 > [!intuition] Follow the changes to a shared account
-> Both excitations add energy. They have opposite effects on a conserved signed charge. A single operator field includes both possibilities, which explains why one-particle wave mechanics alone misses pair production.
+> - Both excitations add energy. They have opposite effects on a conserved signed charge. A single operator field includes both possibilities, which explains why one-particle wave mechanics alone misses pair production.
 
 > [!example] Exercise the one-mode algebra · 🔵 Extra beyond
 > For $E=2$ and unit particle charge, one particle and one antiparticle contribute energy $4$ and net charge zero. $(b^\dagger)^2|0\rangle=0$ because the anticommutator $\{b^\dagger,b^\dagger\}$ vanishes.
 
-A Weyl spinor has two complex components of one chirality. A massive Dirac field combines chiralities coupled by the mass. A Majorana condition identifies the field with its charge conjugate and removes independent particle and antiparticle operators. Electric charge forbids such a condition for an electron. A neutral massive fermion can have a Majorana mass if its symmetries allow it.
+- A Weyl spinor has two complex components of one chirality. A massive Dirac field combines chiralities coupled by the mass.
+- A Majorana condition identifies the field with its charge conjugate and removes independent particle and antiparticle operators.
+- Electric charge forbids such a condition for an electron. A neutral massive fermion can have a Majorana mass if its symmetries allow it.
 
 ### Derive the spin sums from explicit plane waves
 
@@ -75,16 +87,22 @@ A Weyl spinor has two complex components of one chirality. A massive Dirac field
 > **6.** The $v$ spinors follow from the opposite sign of the mass in the equation, with their upper and lower solutions interchanged.
 
 > [!example] Rest normalisation and what it means · 🔵 Extra beyond
-> For $m=2$ and $\mathbf p=0$, the positive-energy spin sum is $\operatorname{diag}(4,4,0,0)$. Its rank is two. A positive-energy rest solution still has two possible spin states although each has four components in this representation.
+> - For $m=2$ and $\mathbf p=0$, the positive-energy spin sum is $\operatorname{diag}(4,4,0,0)$. Its rank is two. A positive-energy rest solution still has two possible spin states although each has four components in this representation.
 
 > [!intuition] Completeness fills the allowed subspace
 > A spin sum removes the choice of spin basis while preserving the sector being summed over. When the trace over a squared amplitude later replaces a list of external spinors, the projector identity is what makes the replacement possible.
 
 ### Quantise a single fermionic state with matrices
 
-Use the basis $|0\rangle,|1\rangle$ and matrices $b=\left(\begin{smallmatrix}0&1\\0&0\end{smallmatrix}\right)$ and $b^\dagger=\left(\begin{smallmatrix}0&0\\1&0\end{smallmatrix}\right)$. Then $b^\dagger b=\operatorname{diag}(0,1)$ and $bb^\dagger=\operatorname{diag}(1,0)$, so their sum is the identity. For several states anticommutation means reordering two creators changes a sign. A convention for ordering the one-particle labels fixes a basis, while probabilities are independent of this ordering. The exchange sign is the operator version of the antisymmetric states in [[QM15 Angular Momentum Addition and Identical Particles]].
+- Use the basis $|0\rangle,|1\rangle$ and matrices $b=\left(\begin{smallmatrix}0&1\\0&0\end{smallmatrix}\right)$ and $b^\dagger=\left(\begin{smallmatrix}0&0\\1&0\end{smallmatrix}\right)$.
+- Then $b^\dagger b=\operatorname{diag}(0,1)$ and $bb^\dagger=\operatorname{diag}(1,0)$, so their sum is the identity.
+- For several states anticommutation means reordering two creators changes a sign. A convention for ordering the one-particle labels fixes a basis, while probabilities are independent of this ordering.
+- The exchange sign is the operator version of the antisymmetric states in [[QM15 Angular Momentum Addition and Identical Particles]].
 
-For the causal test at a spacelike separation, the anticommutator of the free spinor field with its barred field is obtained by applying $i\slashed\partial+m$ to the scalar commutator function, up to a convention for its overall factor. This follows from the two spin sums. It vanishes spacelike because the scalar commutator vanishes throughout that region. Even local fermionic observables, such as conserved currents, are built from bilinears and commute at spacelike separation. Positive energy and a local observable algebra are both needed for the physical interpretation.
+- For the causal test at a spacelike separation, the anticommutator of the free spinor field with its barred field is obtained by applying $i\slashed\partial+m$ to the scalar commutator function, up to a convention for its overall factor.
+- This follows from the two spin sums. It vanishes spacelike because the scalar commutator vanishes throughout that region.
+- Even local fermionic observables, such as conserved currents, are built from bilinears and commute at spacelike separation.
+- Positive energy and a local observable algebra are both needed for the physical interpretation.
 
 ### How does a negative-frequency mode give positive energy and opposite charge?
 
@@ -94,7 +112,8 @@ For the causal test at a spacelike separation, the anticommutator of the free sp
 > With fermionic anticommutation and vacuum subtraction, a free Dirac antiparticle has positive energy and the opposite phase charge to its particle.
 
 > [!intuition] Count the change caused by preparing one state
-> Compare the vacuum and the state after one positron is prepared. Energy rises, and electric charge rises by $+e$ if the particle branch describes electrons of charge $-e$. Applying the same creator twice gives zero because $\{d_s^\dagger,d_s^\dagger\}=0$. A positron of another momentum can still be added.
+> - Compare the vacuum and the state after one positron is prepared. Energy rises, and electric charge rises by $+e$ if the particle branch describes electrons of charge $-e$.
+> - Applying the same creator twice gives zero because $\{d_s^\dagger,d_s^\dagger\}=0$. A positron of another momentum can still be added.
 
 > [!derivation]+ Derivation · Antiparticles carry positive excitation energy
 >
@@ -107,19 +126,29 @@ For the causal test at a spacelike separation, the anticommutator of the free sp
 >
 > **2. Reorder one mode and measure its energy.**
 >
-> Apply the fermion algebra $d_sd_s^\dagger=1-d_s^\dagger d_s$. Subtracting the constant vacuum energy leaves $H_s^{\rm exc}=E_s(b_s^\dagger b_s+d_s^\dagger d_s)$. In particular $H_s^{\rm exc}d_s^\dagger|0\rangle=E_s d_s^\dagger|0\rangle$. If one tries the bosonic rule $dd^\dagger=1+d^\dagger d$ at this step, the excitation energy of the second branch has the wrong sign and repeatedly adding quanta would lower the energy without bound.
+> - Apply the fermion algebra $d_sd_s^\dagger=1-d_s^\dagger d_s$. Subtracting the constant vacuum energy leaves $H_s^{\rm exc}=E_s(b_s^\dagger b_s+d_s^\dagger d_s)$.
+> - In particular $H_s^{\rm exc}d_s^\dagger|0\rangle=E_s d_s^\dagger|0\rangle$.
+> - If one tries the bosonic rule $dd^\dagger=1+d^\dagger d$ at this step, the excitation energy of the second branch has the wrong sign and repeatedly adding quanta would lower the energy without bound.
 >
 > **3. Repeat the calculation for the charge.**
 >
-> The phase charge is a second measurement. With particle charge $q$, $Q=q\int\psi^\dagger\psi\,d^3x$. The identity operator between the spinors gives both branches the *same* sign before reordering. After subtracting the vacuum charge, $Q_s=q(b_s^\dagger b_s-d_s^\dagger d_s)$. Thus $d_s^\dagger|0\rangle$ has charge $-q$ at energy $+E_s$. The opposite signs for antiparticle energy and charge before the two reorderings come from the two operators being measured. Only the Hamiltonian contains the negative Dirac eigenvalue.
+> - The phase charge is a second measurement. With particle charge $q$, $Q=q\int\psi^\dagger\psi\,d^3x$. The identity operator between the spinors gives both branches the *same* sign before reordering.
+> - After subtracting the vacuum charge, $Q_s=q(b_s^\dagger b_s-d_s^\dagger d_s)$. Thus $d_s^\dagger|0\rangle$ has charge $-q$ at energy $+E_s$.
+> - The opposite signs for antiparticle energy and charge before the two reorderings come from the two operators being measured.
+> - Only the Hamiltonian contains the negative Dirac eigenvalue.
 
-This is the free-spinor energy test. The general spin–statistics theorem for all local relativistic fields takes additional assumptions about the vacuum, positivity and Lorentz symmetry. Its axiomatic proof is outside this chapter.
+- This is the free-spinor energy test.
+- The general spin–statistics theorem for all local relativistic fields takes additional assumptions about the vacuum, positivity and Lorentz symmetry.
+- Its axiomatic proof is outside this chapter.
 
 ## Photons and the gauge constraint
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder ch. 3; Schwartz chs. 8, 10–12*
 
-In radiation gauge for a free field in vacuum, $\mathbf k\cdot\boldsymbol\varepsilon_\lambda=0$, with two helicities $\lambda=\pm1$. Each transverse mode is a bosonic oscillator. In a covariant calculation, a gauge choice yields additional potential components in intermediate expressions. Gauge invariance of an on-shell amplitude enforces the Ward identity: replacing an external photon's polarisation by its momentum gives zero when the full set of contributions at that order is included. For a conserved current the longitudinal term in a covariant photon propagator drops out upon contraction.
+- In radiation gauge for a free field in vacuum, $\mathbf k\cdot\boldsymbol\varepsilon_\lambda=0$, with two helicities $\lambda=\pm1$.
+- Each transverse mode is a bosonic oscillator. In a covariant calculation, a gauge choice yields additional potential components in intermediate expressions.
+- Gauge invariance of an on-shell amplitude enforces the Ward identity: replacing an external photon's polarisation by its momentum gives zero when the full set of contributions at that order is included.
+- For a conserved current the longitudinal term in a covariant photon propagator drops out upon contraction.
 
 > [!example] Choose one representative · 🔵 Extra beyond
 > When $k=(10,0,0,10)$ a representative of each linear transverse polarisation is $\epsilon_x=(0,1,0,0)$ or $\epsilon_y=(0,0,1,0)$. Adding $0.2\,k$ changes the time and longitudinal components but $\epsilon\cdot k$ stays zero, since $k^2=0$.
@@ -130,7 +159,17 @@ In radiation gauge for a free field in vacuum, $\mathbf k\cdot\boldsymbol\vareps
 
 ### Why current conservation kills longitudinal exchange
 
-In a covariant gauge the gauge-dependent part of the propagator is proportional to $k_\mu k_\nu$. An exchanged photon between two conserved external currents contributes $J^\mu D_{\mu\nu}J'^\nu$. The gauge-dependent term vanishes because $k\cdot J=k\cdot J'=0$. For example, between on-shell Dirac spinors of equal mass $k=p'-p$ gives $\bar u(p')\slashed k u(p)=\bar u(p')(\slashed p'-\slashed p)u(p)=0$. The two Dirac equations are needed because the matrices act on different spinors. For a full amplitude with more vertices, cancellations can require adding several diagrams.
+- In a covariant gauge the gauge-dependent part of the propagator is proportional to $k_\mu k_\nu$. An exchanged photon between two conserved external currents contributes $J^\mu D_{\mu\nu}J'^\nu$.
+- The gauge-dependent term vanishes because $k\cdot J=k\cdot J'=0$.
+- For example, between on-shell Dirac spinors of equal mass $k=p'-p$ gives
+
+  $$
+  \begin{aligned}
+  \bar u(p')\slashed k u(p)&=\bar u(p')(\slashed p'-\slashed p)u(p)\\
+  &=0
+  \end{aligned}.
+  $$
+- The two Dirac equations are needed because the matrices act on different spinors. For a full amplitude with more vertices, cancellations can require adding several diagrams.
 
 > [!pitfall] A propagator numerator is a device for calculations
 > A covariant sum can contain components not seen by a physical photon detector. Count two transverse polarisations for external photons, or use a covariant polarisation sum only after checking its contractions with conserved on-shell amplitudes.
@@ -154,7 +193,8 @@ flowchart LR
 <span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
 
 > [!summary]
-> Anticommutators give positive fermion excitation energies and Pauli occupancy. Gauge constraints leave two photon helicities. Weyl describes chirality, and Majorana describes a self-conjugacy condition.
+> - Anticommutators give positive fermion excitation energies and Pauli occupancy. Gauge constraints leave two photon helicities.
+> - Weyl describes chirality, and Majorana describes a self-conjugacy condition.
 
 ## Practice
 
@@ -171,7 +211,8 @@ flowchart LR
 
 <span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
 
-An on-shell massive fermion changes momentum from $p$ to $p'$ at a photon vertex. Show why the gauge-dependent longitudinal propagator does not contribute between two such currents. Then explain why a single ordering of Compton scattering does not give the same check.
+- An on-shell massive fermion changes momentum from $p$ to $p'$ at a photon vertex. Show why the gauge-dependent longitudinal propagator does not contribute between two such currents.
+- Then explain why a single ordering of Compton scattering does not give the same check.
 
 > [!solution]- Worked solution
 > 1. Current conservation follows from $k_\mu J^\mu=\bar u(p')(\slashed p'-\slashed p)u(p)=0$. The $\slashed p'$ matrix acts on the outgoing barred spinor and $\slashed p$ on the incoming spinor. Each yields the same mass times the same scalar bilinear, so the difference vanishes.

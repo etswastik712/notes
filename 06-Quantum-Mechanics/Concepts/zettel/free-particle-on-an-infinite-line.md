@@ -14,7 +14,12 @@ $$k^2 = \frac{2mE}{\hbar^2}$$
 
 $$\psi(x) = A e^{ikx} + B e^{-ikx}$$
 
-$$E = \frac{\hbar^2 k^2}{2m} = \frac{p^2}{2m}$$
+$$
+\begin{aligned}
+E&=\frac{\hbar^2 k^2}{2m}\\
+&=\frac{p^2}{2m}
+\end{aligned}
+$$
 
 ## Links
 - example-of:: [[zettel/plane-wave-momentum-eigenstate]] — The component e^{ikx} serves as an exact momentum eigenstate with eigenvalue +hbar*k

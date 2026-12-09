@@ -22,7 +22,8 @@ tags: [subject/diff-geometry, type/concept, taught, extra/book, src/lecture-note
 > [!intuition] In one picture
 > A maximal integral curve that stops at a finite time must have run out of every compact set: it cannot be caught in a bounded region.
 
-$x^2\partial_x$ from $x_0=2$: $x\to\infty$ as $t\to\tfrac12$. The same idea gives Thm 9.16: bounded support $\Rightarrow$ complete. Compare the ODE statement in [[PA14 ODE Existence Uniqueness and Smooth Dependence]].
+- $x^2\partial_x$ from $x_0=2$: $x\to\infty$ as $t\to\tfrac12$. The same idea gives Thm 9.16: bounded support $\Rightarrow$ complete.
+- Compare the ODE statement in [[PA14 ODE Existence Uniqueness and Smooth Dependence]].
 
 Used in: [[DM12 Integral Curves, Flows and Flowouts]]. Related: [[Complete Vector Field]] · [[Integral Curve]] · [[Flow of a Vector Field]].
 

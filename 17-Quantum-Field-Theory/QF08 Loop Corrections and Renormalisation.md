@@ -22,7 +22,8 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
 > [!intuition] Starting point
-> A loop momentum is an internal variable unmeasured by the external detectors. A regulator limits or analytically defines the integration. A renormalisation condition specifies the measured quantity held fixed as that regulator is removed. Keep the regulator scale distinct from the physical external momentum.
+> - A loop momentum is an internal variable unmeasured by the external detectors. A regulator limits or analytically defines the integration.
+> - A renormalisation condition specifies the measured quantity held fixed as that regulator is removed. Keep the regulator scale distinct from the physical external momentum.
 
 > [!key] After this chapter you can
 > - Diagnose a superficially divergent graph.
@@ -38,10 +39,13 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder chs. 6–7 and 10; Schwartz Part III*
 
-A scalar propagator behaves as $1/k^2$ at large Euclidean loop momentum. For connected $4$-dimensional $\phi^4$, the superficial degree is $D=4L-2I$. The topology gives $L=I-V+1$ and leg counting gives $4V=2I+E$. Thus $D=4-E$. Candidate UV counterterms have at most four fields, with derivative terms constrained by dimension and symmetry. A six-point graph overall converges by power counting but can contain divergent two- or four-leg subdiagrams.
+- A scalar propagator behaves as $1/k^2$ at large Euclidean loop momentum. For connected $4$-dimensional $\phi^4$, the superficial degree is $D=4L-2I$.
+- The topology gives $L=I-V+1$ and leg counting gives $4V=2I+E$. Thus $D=4-E$. Candidate UV counterterms have at most four fields, with derivative terms constrained by dimension and symmetry.
+- A six-point graph overall converges by power counting but can contain divergent two- or four-leg subdiagrams.
 
 > [!intuition] A loop samples unresolved structure
-> Its integration includes wavelengths much shorter than those of external particles. The external momenta can often be expanded relative to the large loop momentum. The divergent pieces then look like local terms in the Lagrangian.
+> - Its integration includes wavelengths much shorter than those of external particles. The external momenta can often be expanded relative to the large loop momentum.
+> - The divergent pieces then look like local terms in the Lagrangian.
 
 ## Reduce a scalar bubble
 
@@ -53,10 +57,14 @@ $$
 =\frac{\mu^\epsilon\Gamma(\epsilon/2)}{(4\pi)^{2-\epsilon/2}}\Delta^{-\epsilon/2}
 =\frac{1}{16\pi^2}\left(\frac{2}{\epsilon}-\gamma_E+\ln4\pi-\ln\frac{\Delta}{\mu^2}+O(\epsilon)\right).
 $$
-To derive the gamma factor, insert $1/(k^2+\Delta)^2=\int_0^\infty ds\,s e^{-s(k^2+\Delta)}$ and do the Gaussian momentum integral. The pole is independent of $p$, so a local $\phi^4$ counterterm cancels it in the four-point function. Each of the three channels contributes a symmetry factor $1/2$. In $\overline{\rm MS}$ remove the pole and its conventional constants. In an on-shell scheme fix physical pole mass and residues by conditions directly on the propagator and amplitudes. Physical predictions agree to the calculated order after parameter conversion.
+- To derive the gamma factor, insert $1/(k^2+\Delta)^2=\int_0^\infty ds\,s e^{-s(k^2+\Delta)}$ and do the Gaussian momentum integral.
+- The pole is independent of $p$, so a local $\phi^4$ counterterm cancels it in the four-point function. Each of the three channels contributes a symmetry factor $1/2$.
+- In $\overline{\rm MS}$ remove the pole and its conventional constants. In an on-shell scheme fix physical pole mass and residues by conditions directly on the propagator and amplitudes.
+- Physical predictions agree to the calculated order after parameter conversion.
 
 > [!example] A cutoff check · 🔵 Extra beyond
-> At $p=0$ the radial bubble integral with a cutoff is $(16\pi^2)^{-1}[\ln(1+\Lambda^2/m^2)+m^2/(\Lambda^2+m^2)-1]$. With $\Lambda/m=10$ the bracket is $3.625$. Differentiating for $\Lambda\gg m$ gives $2/\Lambda$, consistent with logarithmic scaling.
+> - At $p=0$ the radial bubble integral with a cutoff is $(16\pi^2)^{-1}[\ln(1+\Lambda^2/m^2)+m^2/(\Lambda^2+m^2)-1]$.
+> - With $\Lambda/m=10$ the bracket is $3.625$. Differentiating for $\Lambda\gg m$ gives $2/\Lambda$, consistent with logarithmic scaling.
 
 ### Build the bubble integral from two elementary integrals
 
@@ -66,7 +74,8 @@ To derive the gamma factor, insert $1/(k^2+\Delta)^2=\int_0^\infty ds\,s e^{-s(k
 > In four dimensions the divergent part of the one-loop scalar bubble is independent of external Euclidean momentum. Subtraction at two momenta leaves a finite difference.
 
 > [!intuition] Why a local counterterm can fix this graph
-> Very large loop momentum sees $k$ and $k+p$ as almost identical. The leading divergent part therefore forgets $p$. In position space a momentum-independent four-field coefficient multiplies fields at the same point. This is precisely the interaction already allowed in the action.
+> - Very large loop momentum sees $k$ and $k+p$ as almost identical. The leading divergent part therefore forgets $p$.
+> - In position space a momentum-independent four-field coefficient multiplies fields at the same point. This is precisely the interaction already allowed in the action.
 
 > [!derivation]+ Derivation · The massive scalar bubble has a local ultraviolet pole
 >
@@ -98,13 +107,17 @@ To derive the gamma factor, insert $1/(k^2+\Delta)^2=\int_0^\infty ds\,s e^{-s(k
 >
 > **3. Identify the divergent end of the parameter integral.**
 >
-> The last equality follows by substituting $u=t\Delta$ in the defining gamma integral. Small $t$ allows large loop momenta. At $d=4$ its measure becomes $dt/t$, the origin of the ultraviolet logarithm. For $d=4-\epsilon$, $\Gamma(\epsilon/2)=2/\epsilon-\gamma_E+\cdots$, while $\mu^\epsilon\Delta^{-\epsilon/2}=1+(\epsilon/2)\ln(\mu^2/\Delta)+\cdots$. Their product explains both the pole and the surviving $\ln\Delta$.
+> - The last equality follows by substituting $u=t\Delta$ in the defining gamma integral. Small $t$ allows large loop momenta.
+> - At $d=4$ its measure becomes $dt/t$, the origin of the ultraviolet logarithm.
+> - For $d=4-\epsilon$, $\Gamma(\epsilon/2)=2/\epsilon-\gamma_E+\cdots$, while $\mu^\epsilon\Delta^{-\epsilon/2}=1+(\epsilon/2)\ln(\mu^2/\Delta)+\cdots$.
+> - Their product explains both the pole and the surviving $\ln\Delta$.
 >
 > **4. Identify what a local subtraction removes.**
 >
 > Only the pole and constant are independent of external momentum. Subtraction at two distinct momenta removes these common pieces and keeps a measurable difference.
 
-Analytic continuation to timelike $p$ can make $\Delta$ cross zero. There the $i0$ prescription fixes the branch of the logarithm. The positive Euclidean integral proof above has an explicit domain. An all-orders subtraction proof for overlapping divergences is outside this calculation.
+- Analytic continuation to timelike $p$ can make $\Delta$ cross zero. There the $i0$ prescription fixes the branch of the logarithm.
+- The positive Euclidean integral proof above has an explicit domain. An all-orders subtraction proof for overlapping divergences is outside this calculation.
 
 ### Carry a renormalised amplitude all the way through
 
@@ -115,7 +128,10 @@ Analytic continuation to timelike $p$ can make $\Delta$ cross zero. There the $i
 >
 > **3.** The minus sign follows from expanding the one-loop effective action's logarithm to second order in the background-dependent mass insertion.
 >
-> **4.** The local counterterm adds $+\delta\lambda$. At a common subtraction point $P_i=0$ define $\Gamma^{(4)}(0)=\lambda_R$. To this order, choose $\delta\lambda=(3/2)\lambda_R^2I(0)$ if the starting renormalised tree term is $\lambda_R$. Subtract and use $I(P)-I(0)=-(16\pi^2)^{-1}\int_0^1 dx\,\ln[1+x(1-x)P^2/m^2]$.
+> **4.** The local counterterm adds $+\delta\lambda$.
+>
+> - At a common subtraction point $P_i=0$ define $\Gamma^{(4)}(0)=\lambda_R$. To this order, choose $\delta\lambda=(3/2)\lambda_R^2I(0)$ if the starting renormalised tree term is $\lambda_R$.
+> - Subtract and use $I(P)-I(0)=-(16\pi^2)^{-1}\int_0^1 dx\,\ln[1+x(1-x)P^2/m^2]$.
 >
 > **5.** The regulator cancels in the difference.
 >
@@ -129,21 +145,29 @@ Analytic continuation to timelike $p$ can make $\Delta$ cross zero. There the $i
 > **3.** This is the same power-series logic as matching a heavy field in [[QF09 Running Couplings and Effective Actions]].
 
 > [!example] Estimate the first finite correction · 🔵 Extra beyond
-> With $P^2/m^2=0.12$ in one channel and $\lambda_R=1$, the leading correction is $0.12/(192\pi^2)\simeq6.33\times10^{-5}$ in the Euclidean vertex. If all three channels are compared at identical scales their contributions add. This small correction assumes the loop expansion is reliable and uses the low-momentum expansion of the log.
+> - With $P^2/m^2=0.12$ in one channel and $\lambda_R=1$, the leading correction is $0.12/(192\pi^2)\simeq6.33\times10^{-5}$ in the Euclidean vertex.
+> - If all three channels are compared at identical scales their contributions add. This small correction assumes the loop expansion is reliable and uses the low-momentum expansion of the log.
 
-At one loop the scalar tadpole has no external momentum through the loop. Its divergent shift changes the mass but leaves the coefficient of $p^2$ alone at that order. At higher orders such as the two-loop sunset, momentum can pass through the graph and a field-strength counterterm is needed. A divergent subgraph must be subtracted before declaring the remaining outer integral a purely new local divergence.
+- At one loop the scalar tadpole has no external momentum through the loop. Its divergent shift changes the mass but leaves the coefficient of $p^2$ alone at that order.
+- At higher orders such as the two-loop sunset, momentum can pass through the graph and a field-strength counterterm is needed.
+- A divergent subgraph must be subtracted before declaring the remaining outer integral a purely new local divergence.
 
 ### Subtract a divergent loop inside another loop
 
 <span class="scope-extra-book">extra · book</span> *QFT II · two-loop four-point graphs in massive scalar theory, after Peskin–Schroeder §10.5*
 
-At one loop the divergent part of the four-point bubble is independent of external momentum. Why can't we just subtract a constant from a two-loop graph as soon as we see it? Use a common regulator and call the one-loop scalar bubble $B(p)=D+f(p)$, suppressing channel couplings and symmetry factors. $D$ diverges and $f$ has a finite regulator-free limit. Set the subtraction momentum to zero in a massive Euclidean theory. A graph formed from two successive bubbles is proportional to $B(p)^2$. Subtracting its value at zero leaves $2D[f(p)-f(0)]$ as well as finite terms. This divergent function of momentum has no local constant counterterm.
+- At one loop the divergent part of the four-point bubble is independent of external momentum. Why can't we just subtract a constant from a two-loop graph as soon as we see it?
+- Use a common regulator and call the one-loop scalar bubble $B(p)=D+f(p)$, suppressing channel couplings and symmetry factors.
+- $D$ diverges and $f$ has a finite regulator-free limit. Set the subtraction momentum to zero in a massive Euclidean theory.
+- A graph formed from two successive bubbles is proportional to $B(p)^2$. Subtracting its value at zero leaves $2D[f(p)-f(0)]$ as well as finite terms.
+- This divergent function of momentum has no local constant counterterm.
 
 Renormalise each divergent subgraph first. In the two-bubble chain there are two ways to replace a bubble by its one-loop counterterm $-B(0)$. The sum of the graph and these insertions is
 $$
 B(p)^2-2B(0)B(p)=[B(p)-B(0)]^2-B(0)^2 .
 $$
-Now all the remaining divergence is a constant. The order-$\lambda^3$ vertex subtraction at zero removes it. The finite momentum-dependent piece of this topology is the square of the one-loop difference already calculated. This also predicts how a leading $\ln^2(p^2/m^2)$ can arise.
+- Now all the remaining divergence is a constant. The order-$\lambda^3$ vertex subtraction at zero removes it. The finite momentum-dependent piece of this topology is the square of the one-loop difference already calculated.
+- This also predicts how a leading $\ln^2(p^2/m^2)$ can arise.
 
 The other topology in this example has a bubble whose external momentum is itself integrated. A Euclidean scalar integral representing it has the form
 $$
@@ -155,23 +179,35 @@ $$
 D(k)[D(k+p)-D(k)]\,b(k+q)
 +D(k)^2[b(k+q)-b(k)] .
 $$
-For fixed external momenta, $D(k+p)-D(k)=O(|k|^{-3})$ by subtracting the fractions. The bubble difference is $O(|k|^{-1})$ by differentiating its Feynman-parameter logarithm at large $k$. Including the radial measure, the two tails are bounded by constants times $(1+\ln |k|)dk/|k|^2$, which is integrable. At small Euclidean momentum $m>0$ keeps the denominators nonsingular. This gives a convergent representation for the momentum dependence of the second topology. External permutations change $p,q$ and use the same argument. Momentum-independent terms are fixed by the coupling condition.
+- For fixed external momenta, $D(k+p)-D(k)=O(|k|^{-3})$ by subtracting the fractions. The bubble difference is $O(|k|^{-1})$ by differentiating its Feynman-parameter logarithm at large $k$.
+- Including the radial measure, the two tails are bounded by constants times $(1+\ln |k|)dk/|k|^2$, which is integrable.
+- At small Euclidean momentum $m>0$ keeps the denominators nonsingular. This gives a convergent representation for the momentum dependence of the second topology.
+- External permutations change $p,q$ and use the same argument. Momentum-independent terms are fixed by the coupling condition.
 
 > [!intuition] Ask which loop momentum is large
-> In one region a single internal momentum is huge while its neighbour stays comparable to the external momentum. The high-momentum part then multiplies a very real low-momentum function. Replacing the subgraph by its local subtraction removes exactly that combination. Only after this step is the remaining simultaneous high-momentum region local in the external data.
+> - In one region a single internal momentum is huge while its neighbour stays comparable to the external momentum.
+> - The high-momentum part then multiplies a very real low-momentum function. Replacing the subgraph by its local subtraction removes exactly that combination.
+> - Only after this step is the remaining simultaneous high-momentum region local in the external data.
 
-The Euclidean zero-momentum subtraction used here differs by finite parts from the textbook's physical threshold condition. The calculation explains finiteness for these two topologies. A full timelike amplitude at all scattering angles with all diagram symmetry factors, and the all-orders forest formula, are outside this example.
+- The Euclidean zero-momentum subtraction used here differs by finite parts from the textbook's physical threshold condition.
+- The calculation explains finiteness for these two topologies.
+- A full timelike amplitude at all scattering angles with all diagram symmetry factors, and the all-orders forest formula, are outside this example.
 
 ## QED and different origins of divergences
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder chs. 6–7 and 10; Schwartz Part III*
 
-The physical mass follows from the propagator pole, its residue fixes field strength, and the renormalised charge needs a measurement or subtraction convention. Vertex and fermion field renormalisations in QED satisfy $Z_1=Z_2$ by the Ward–Takahashi identity. The photon vacuum polarisation is transverse. In momentum space it has tensor structure $(q^2\eta_{\mu\nu}-q_\mu q_\nu)\Pi(q^2)$ up to overall sign. Gauge-respecting regularisation and consistent counterterms retain these relations.
+- The physical mass follows from the propagator pole, its residue fixes field strength, and the renormalised charge needs a measurement or subtraction convention.
+- Vertex and fermion field renormalisations in QED satisfy $Z_1=Z_2$ by the Ward–Takahashi identity. The photon vacuum polarisation is transverse.
+- In momentum space it has tensor structure $(q^2\eta_{\mu\nu}-q_\mu q_\nu)\Pi(q^2)$ up to overall sign. Gauge-respecting regularisation and consistent counterterms retain these relations.
 
-Soft photon divergences come from low energy. Real emission below experimental resolution and virtual corrections both contribute to the same inclusive rate. Their infrared singularities cancel in the combined quantity. Soft logarithms and resolution dependence can remain. UV renormalisation sets short-distance parameters; it does not perform this real–virtual combination.
+- Soft photon divergences come from low energy. Real emission below experimental resolution and virtual corrections both contribute to the same inclusive rate.
+- Their infrared singularities cancel in the combined quantity. Soft logarithms and resolution dependence can remain.
+- UV renormalisation sets short-distance parameters; it does not perform this real–virtual combination.
 
 > [!example] Identify the regulator to remove · 🔵 Extra beyond
-> $\int_m^\Lambda dk/k=\ln(\Lambda/m)$ grows as the upper limit $\Lambda$ rises. $\int_\lambda^E dk/k=\ln(E/\lambda)$ grows as the lower regulator falls. Both are logarithms, but the first models a UV effect and the second an infrared effect.
+> - $\int_m^\Lambda dk/k=\ln(\Lambda/m)$ grows as the upper limit $\Lambda$ rises. $\int_\lambda^E dk/k=\ln(E/\lambda)$ grows as the lower regulator falls.
+> - Both are logarithms, but the first models a UV effect and the second an infrared effect.
 
 
 ![[fig_qf08_loop.png|650]]
@@ -189,10 +225,12 @@ Soft photon divergences come from low energy. Real emission below experimental r
 > **4.** The residue measures how strongly a chosen field couples to the one-particle pole and enters LSZ. An on-shell field renormalisation fixes it to one for that chosen rescaled field.
 
 > [!intuition] Position, height and width are different fit questions
-> A detector spectrum may reveal where a peak sits, how steeply the inverse propagator changes and whether the state decays. These inform mass, residue and width respectively. A mass counterterm cannot generally fix the slope of a momentum-dependent self-energy.
+> - A detector spectrum may reveal where a peak sits, how steeply the inverse propagator changes and whether the state decays.
+> - These inform mass, residue and width respectively. A mass counterterm cannot generally fix the slope of a momentum-dependent self-energy.
 
 > [!pitfall] A subtracted loop is not usually zero
-> A renormalisation condition can force a loop correction to vanish at a reference point. Away from that point, the momentum dependence measures the shape the theory predicts. Compare renormalised parameters specified in the same scheme before comparing numbers.
+> - A renormalisation condition can force a loop correction to vanish at a reference point. Away from that point, the momentum dependence measures the shape the theory predicts.
+> - Compare renormalised parameters specified in the same scheme before comparing numbers.
 
 > [!connection] Why this matters in three tracks
 > [[QF06 Perturbation Theory and QED Scattering]] explains pole residues and unitarity. [[QF14 Radiative and Collider Calculations]] uses a finite magnetic form factor. [[NP08 The Standard Model in Measurements]] connects total widths to both visible and invisible channels.
@@ -201,7 +239,12 @@ Soft photon divergences come from low energy. Real emission below experimental r
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder §§6.1–6.5 and 7.4*
 
-For sufficiently soft emitted momentum $k$, a radiation amplitude factors into the amplitude with no additional photon times a sum of external-line factors proportional to $p\cdot\varepsilon/(p\cdot k)$. The line already nearly on shell gives the inverse soft energy. Squaring produces a soft-energy factor proportional to $1/\omega^2$, while the massless one-particle measure $d^3k/(2\omega)$ contributes $\omega\,d\omega\,d\Omega/2$. Thus the unresolved real emission contains a $\int_{\lambda_{\rm IR}}^\Delta d\omega/\omega$ logarithm for detector cutoff $\Delta$ in the leading soft limit. The angular coefficient depends on charges and kinematics. A massive charge regulates a separate collinear enhancement, which need not cancel in a differential massless approximation without suitable inclusive definitions.
+- For sufficiently soft emitted momentum $k$, a radiation amplitude factors into the amplitude with no additional photon times a sum of external-line factors proportional to $p\cdot\varepsilon/(p\cdot k)$.
+- The line already nearly on shell gives the inverse soft energy.
+- Squaring produces a soft-energy factor proportional to $1/\omega^2$, while the massless one-particle measure $d^3k/(2\omega)$ contributes $\omega\,d\omega\,d\Omega/2$.
+- Thus the unresolved real emission contains a $\int_{\lambda_{\rm IR}}^\Delta d\omega/\omega$ logarithm for detector cutoff $\Delta$ in the leading soft limit.
+- The angular coefficient depends on charges and kinematics.
+- A massive charge regulates a separate collinear enhancement, which need not cancel in a differential massless approximation without suitable inclusive definitions.
 
 > [!derivation] Derivation · Track both logs with their signs
 > **1.** If the coefficient for unresolved real radiation is $C>0$, the schematic real contribution is $C\ln(\Delta/\lambda_{\rm IR})$.
@@ -215,7 +258,8 @@ For sufficiently soft emitted momentum $k$, a radiation amplitude factors into t
 > **5.** The finite nonlogarithmic terms depend on the process and the definition of the cut.
 
 > [!example] A detector cut changes a finite rate · 🔵 Extra beyond
-> Reduce $\Delta$ by a factor two at fixed hard scale. The leading logarithmic contribution shifts by $-C\ln2$. Compare two calculations only after confirming they use the same inclusive definition. When $\ln(E/\Delta)$ is large, fixed-order perturbation theory can become unreliable even though the inclusive rate is finite.
+> - Reduce $\Delta$ by a factor two at fixed hard scale. The leading logarithmic contribution shifts by $-C\ln2$. Compare two calculations only after confirming they use the same inclusive definition.
+> - When $\ln(E/\Delta)$ is large, fixed-order perturbation theory can become unreliable even though the inclusive rate is finite.
 
 ## Map of this chapter
 
@@ -233,7 +277,8 @@ flowchart LR
 <span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
 
 > [!summary]
-> Power counting detects candidate UV divergences. Regularisation defines intermediate expressions. Counterterms absorb local UV contributions, while soft infrared effects cancel only in inclusive quantities with the appropriate resolution.
+> - Power counting detects candidate UV divergences. Regularisation defines intermediate expressions.
+> - Counterterms absorb local UV contributions, while soft infrared effects cancel only in inclusive quantities with the appropriate resolution.
 
 ## Practice
 

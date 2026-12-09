@@ -33,16 +33,38 @@ tags: [subject/thermo, type/practice, taught, extra/beyond, src/exam-paper, stat
 > $P(\text{at least one 2 in }k)=1-(5/6)^k\ge\tfrac23\iff(5/6)^k\le\tfrac13\iff k\ge\ln3/\ln1.2=6.03$. So **$k=7$** ($(5/6)^6=0.335$ just misses; $(5/6)^7=0.279$).
 
 > [!solution]- Worked solution · Q4 · A particle moves from level 2 to level 1 ([[TH09 Microstates Macrostates and Multiplicity]], [[SM03 The Canonical Ensemble]])
-> System: $W=\dfrac{N!}{n_1!\,n_2!}$; after the move $W'=\dfrac{N!}{(n_1+1)!(n_2-1)!}$, so $\Delta S_{sys}=k\ln\dfrac{W'}{W}=k\ln\dfrac{n_2}{n_1+1}\approx k\ln\dfrac{n_2}{n_1}$ (with $n_1,n_2\gg1$). Reservoir: it receives the energy $\varepsilon_2-\varepsilon_1$ at $T$: $\Delta S_{res}=\dfrac{\varepsilon_2-\varepsilon_1}T$. At equilibrium the total is zero, which gives the Boltzmann ratio $\dfrac{n_2}{n_1}=e^{-(\varepsilon_2-\varepsilon_1)/kT}$.
+> - System: $W=\dfrac{N!}{n_1!\,n_2!}$; after the move $W'=\dfrac{N!}{(n_1+1)!(n_2-1)!}$, so $\Delta S_{sys}=k\ln\dfrac{W'}{W}=k\ln\dfrac{n_2}{n_1+1}\approx k\ln\dfrac{n_2}{n_1}$ (with $n_1,n_2\gg1$).
+> - Reservoir: it receives the energy $\varepsilon_2-\varepsilon_1$ at $T$:
+>
+>   $$
+>   \Delta S_{res}=\dfrac{\varepsilon_2-\varepsilon_1}T.
+>   $$
+> - At equilibrium the total is zero, which gives the Boltzmann ratio $\dfrac{n_2}{n_1}=e^{-(\varepsilon_2-\varepsilon_1)/kT}$.
 
 > [!solution]- Worked solution · Q5 · Two copper blocks ([[TH04 The Second Law Carnot Engines and Entropy]])
 > Using each block's specific heat as given (1 kg at 150 °C with 0.393, 0.5 kg at 0 °C with 0.381 kJ kg⁻¹ K⁻¹): $0.393(423.15-T_f)=0.1905(T_f-273.15)$ ⇒ $T_f=\mathbf{374.2\ K\ (101.0\ °C)}$. $\Delta S_{univ}=0.393\ln\frac{374.18}{423.15}+0.1905\ln\frac{374.18}{273.15}=-48.3+60.0=\mathbf{+11.6\ J\,K^{-1}}$ (blocks isolated, so this is the universe's change; positive: irreversible).
 
 > [!solution]- Worked solution · Q6 · $C_P-C_V=TV\alpha^2/\kappa_T$ ([[TH05 Potentials Maxwell Relations Stability and the Third Law]])
-> With $S(T,V)$: $dS=\frac{C_V}TdT+\big(\frac{\partial P}{\partial T}\big)_VdV$ (Maxwell relation from $F$). At constant $P$: $C_P=T\big(\frac{\partial S}{\partial T}\big)_P=C_V+T\big(\frac{\partial P}{\partial T}\big)_V\big(\frac{\partial V}{\partial T}\big)_P$. The cyclic relation gives $\big(\frac{\partial P}{\partial T}\big)_V=-\frac{(\partial V/\partial T)_P}{(\partial V/\partial P)_T}=\frac{\alpha}{\kappa_T}$ with $\alpha=\frac1V\big(\frac{\partial V}{\partial T}\big)_P$, $\kappa_T=-\frac1V\big(\frac{\partial V}{\partial P}\big)_T$; and $\big(\frac{\partial V}{\partial T}\big)_P=V\alpha$. Hence $C_P-C_V=\dfrac{TV\alpha^2}{\kappa_T}$ (≥ 0 since $\kappa_T>0$; ideal gas: $\alpha=1/T$, $\kappa_T=1/P$ ⇒ $nR$).
+> - With $S(T,V)$: $dS=\frac{C_V}TdT+\big(\frac{\partial P}{\partial T}\big)_VdV$ (Maxwell relation from $F$).
+> - At constant $P$:
+>
+>   $$
+>   \begin{aligned}
+>   C_P&=T\big(\frac{\partial S}{\partial T}\big)_P\\
+>   &=C_V+T\big(\frac{\partial P}{\partial T}\big)_V\big(\frac{\partial V}{\partial T}\big)_P
+>   \end{aligned}.
+>   $$
+> - The cyclic relation gives $\big(\frac{\partial P}{\partial T}\big)_V=-\frac{(\partial V/\partial T)_P}{(\partial V/\partial P)_T}=\frac{\alpha}{\kappa_T}$ with $\alpha=\frac1V\big(\frac{\partial V}{\partial T}\big)_P$, $\kappa_T=-\frac1V\big(\frac{\partial V}{\partial P}\big)_T$; and $\big(\frac{\partial V}{\partial T}\big)_P=V\alpha$.
+> - Hence $C_P-C_V=\dfrac{TV\alpha^2}{\kappa_T}$ (≥ 0 since $\kappa_T>0$; ideal gas: $\alpha=1/T$, $\kappa_T=1/P$ ⇒ $nR$).
 
 > [!solution]- Worked solution · Q7 · Disulfide pairings ([[PR01 Counting and the Axioms of Probability]])
-> Count perfect matchings of $n$ cysteines: pair the first with any of $n-1$, the next unpaired with any of $n-3$, …: $(n-1)(n-3)\cdots1=(n-1)!!=\dfrac{n!}{2^{n/2}(n/2)!}$. E.g. $n=4$: 3; $n=6$: 15; $n=8$: 105.
+> Count perfect matchings of $n$ cysteines: pair the first with any of $n-1$, the next unpaired with any of $n-3$, …:
+>
+> $$
+> (n-1)(n-3)\cdots1=(n-1)!!=\dfrac{n!}{2^{n/2}(n/2)!}.
+> $$
+>
+> E.g. $n=4$: 3; $n=6$: 15; $n=8$: 105.
 
 ## Section 2 (2 marks each)
 > [!solution]- Solutions

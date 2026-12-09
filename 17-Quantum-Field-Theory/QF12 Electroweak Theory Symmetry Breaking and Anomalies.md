@@ -22,7 +22,9 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
 > [!intuition] Starting point
-> Masses of small fluctuations are read from the quadratic action about a stable vacuum. First locate that vacuum. Then test which transformations move it, and expand along those directions. The gauge coupling and scalar potential are inputs. The surviving photon and the vector mass relation follow from them.
+> - Masses of small fluctuations are read from the quadratic action about a stable vacuum. First locate that vacuum.
+> - Then test which transformations move it, and expand along those directions. The gauge coupling and scalar potential are inputs.
+> - The surviving photon and the vector mass relation follow from them.
 
 > [!key] After this chapter you can
 > - Derive electroweak gauge-boson masses from the scalar kinetic term.
@@ -38,10 +40,14 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder chs. 11, 19–21; Schwartz on electroweak interactions*
 
-With a complex scalar potential $V=-\mu^2|\phi|^2+\lambda|\phi|^4$ ($\mu^2,\lambda>0$), minima form a circle. Their radius is $v/\sqrt2$, $v^2=\mu^2/\lambda$. Write $\phi=(v+h)e^{i\theta/v}/\sqrt2$. The radial mode $h$ has mass squared $2\lambda v^2$; the global phase mode has no potential, illustrating a Goldstone boson. In a gauged version the kinetic term contains $\tfrac12(v+h)^2(\partial_\mu\theta/v-qA_\mu)^2$. Choosing a representative with $\theta=0$ produces mass $qv$ in magnitude for $A_\mu$. The scalar angular degree of freedom supplies its longitudinal polarisation.
+- With a complex scalar potential $V=-\mu^2|\phi|^2+\lambda|\phi|^4$ ($\mu^2,\lambda>0$), minima form a circle. Their radius is $v/\sqrt2$, $v^2=\mu^2/\lambda$.
+- Write $\phi=(v+h)e^{i\theta/v}/\sqrt2$. The radial mode $h$ has mass squared $2\lambda v^2$; the global phase mode has no potential, illustrating a Goldstone boson.
+- In a gauged version the kinetic term contains $\tfrac12(v+h)^2(\partial_\mu\theta/v-qA_\mu)^2$. Choosing a representative with $\theta=0$ produces mass $qv$ in magnitude for $A_\mu$.
+- The scalar angular degree of freedom supplies its longitudinal polarisation.
 
 > [!intuition] Compare a valley of configurations with a family of descriptions
-> A global symmetry connects physically different vacuum orientations and permits low-energy waves of that orientation. In the gauge theory an orientation change can be compensated by the connection. The physical spectrum now contains the massive-vector polarisation instead.
+> - A global symmetry connects physically different vacuum orientations and permits low-energy waves of that orientation.
+> - In the gauge theory an orientation change can be compensated by the connection. The physical spectrum now contains the massive-vector polarisation instead.
 
 ### Prove the massless-mode count and watch one direction become longitudinal
 
@@ -51,7 +57,8 @@ With a complex scalar potential $V=-\mu^2|\phi|^2+\lambda|\phi|^4$ ($\mu^2,\lamb
 > At a stationary vacuum of a smooth globally invariant scalar potential, every independent broken-generator tangent lies in the kernel of its Hessian. A gauged tangent can become a vector's longitudinal mode.
 
 > [!intuition] How to recognise the surviving photon
-> Apply a proposed local generator to the electroweak vacuum. If it annihilates the vacuum, its gauge potential gets no quadratic term from $|DH|^2$. The neutral mixing matrix below performs this same test in components.
+> - Apply a proposed local generator to the electroweak vacuum. If it annihilates the vacuum, its gauge potential gets no quadratic term from $|DH|^2$.
+> - The neutral mixing matrix below performs this same test in components.
 
 > [!proof]+ Proof · Broken global generators give flat potential directions
 >
@@ -64,7 +71,10 @@ With a complex scalar potential $V=-\mu^2|\phi|^2+\lambda|\phi|^4$ ($\mu^2,\lamb
 >
 > **2. Identify the null eigenvector.**
 >
-> The second term vanishes by stationarity. The Hessian in the first term is the mass-squared matrix for canonically normalised real fields, since it is the coefficient of the quadratic Taylor term. If $Tv\ne0$, it has a zero eigenvector. If $Tv=0$, the equation reads $0=0$ and predicts no new mode. Count independent tangent vectors, since different generators can point in the same direction. The proof applies at a stable vacuum in a relativistic scalar theory. A complete quantum Goldstone theorem uses current matrix elements as well.
+> - The second term vanishes by stationarity.
+> - The Hessian in the first term is the mass-squared matrix for canonically normalised real fields, since it is the coefficient of the quadratic Taylor term.
+> - If $Tv\ne0$, it has a zero eigenvector. If $Tv=0$, the equation reads $0=0$ and predicts no new mode. Count independent tangent vectors, since different generators can point in the same direction.
+> - The proof applies at a stable vacuum in a relativistic scalar theory. A complete quantum Goldstone theorem uses current matrix elements as well.
 >
 > **3. Expand the local gauge model.**
 >
@@ -82,9 +92,12 @@ With a complex scalar potential $V=-\mu^2|\phi|^2+\lambda|\phi|^4$ ($\mu^2,\lamb
 > \quad\Longrightarrow\quad \partial_\nu B^\nu=0\qquad(gv\ne0).
 > \end{aligned}
 > $$
-> This last division is exactly where the vector mass is needed. In its rest frame this sets $B^0=0$, leaving three independent spatial polarisations. Originally we had two photon polarisations plus two real scalar components. Afterwards there are three vector polarisations and one radial scalar. All four degrees of freedom are accounted for.
+> - This last division is exactly where the vector mass is needed. In its rest frame this sets $B^0=0$, leaving three independent spatial polarisations.
+> - Originally we had two photon polarisations plus two real scalar components. Afterwards there are three vector polarisations and one radial scalar.
+> - All four degrees of freedom are accounted for.
 
-The anomalous triangle coefficient used later is a quantum loop input. Charge sums test whether its gauge-breaking part cancels. Deriving that coefficient with a regulated chiral fermion measure is outside the scalar symmetry-breaking proof.
+- The anomalous triangle coefficient used later is a quantum loop input. Charge sums test whether its gauge-breaking part cancels.
+- Deriving that coefficient with a regulated chiral fermion measure is outside the scalar symmetry-breaking proof.
 
 ## Derive the electroweak masses
 
@@ -98,12 +111,24 @@ The anomalous triangle coefficient used later is a quantum loop input. Charge su
 > Z=\cos\theta_W W^3-\sin\theta_W B,\quad A=\sin\theta_W W^3+\cos\theta_W B,\quad
 > m_Z=\tfrac v2\sqrt{g^2+g'^2},\quad m_A=0 .
 > $$
-> The charge is $e=g\sin\theta_W=g'\cos\theta_W$. Yukawa terms connect left- and right-handed multiplets using $H$ or its conjugate and yield $m_f=y_f v/\sqrt2$ after symmetry breaking. Diagonalising up and down quark Yukawa matrices rotates their charged-current coupling into the CKM matrix.
+> - The charge is
+>
+>   $$
+>   \begin{aligned}
+>   e&=g\sin\theta_W\\
+>   &=g'\cos\theta_W
+>   \end{aligned}.
+>   $$
+> - Yukawa terms connect left- and right-handed multiplets using $H$ or its conjugate and yield $m_f=y_f v/\sqrt2$ after symmetry breaking.
+> - Diagonalising up and down quark Yukawa matrices rotates their charged-current coupling into the CKM matrix.
 
 > [!example] Check the scale at tree level · 🔵 Extra beyond
-> For $v=246\,\mathrm{GeV}$, $g=0.65$ and $g'=0.36$, $m_W=80.0\,\mathrm{GeV}$, $m_Z=91.4\,\mathrm{GeV}$ and $\sin^2\theta_W=0.235$. These rounded toy inputs illustrate the relation. Radiative corrections and scheme definitions matter for precision fits.
+> - For $v=246\,\mathrm{GeV}$, $g=0.65$ and $g'=0.36$, $m_W=80.0\,\mathrm{GeV}$, $m_Z=91.4\,\mathrm{GeV}$ and $\sin^2\theta_W=0.235$.
+> - These rounded toy inputs illustrate the relation. Radiative corrections and scheme definitions matter for precision fits.
 
-In $R_\xi$ gauges choose a gauge-fixing function that cancels vector–Goldstone mixing at quadratic order. Individual graphs can depend on $\xi$ while physical on-shell observables do not. At energies large compared with the vector mass, a longitudinal-vector amplitude is related to the corresponding Goldstone amplitude up to normalisation and mass-suppressed corrections. This allows a controlled high-energy description of longitudinal scattering.
+- In $R_\xi$ gauges choose a gauge-fixing function that cancels vector–Goldstone mixing at quadratic order. Individual graphs can depend on $\xi$ while physical on-shell observables do not.
+- At energies large compared with the vector mass, a longitudinal-vector amplitude is related to the corresponding Goldstone amplitude up to normalisation and mass-suppressed corrections.
+- This allows a controlled high-energy description of longitudinal scattering.
 
 ### Follow the two entries of the doublet
 
@@ -111,7 +136,9 @@ In $D_\mu=\partial_\mu-ig\,(\sigma^a/2)W_\mu^a-ig'B_\mu Y$, the vacuum has $T_3=
 $$
 \begin{pmatrix}g^2&-gg'\\-gg'&g'^2\end{pmatrix}.
 $$
-Its determinant vanishes and its trace is $g^2+g'^2$. The zero eigenvector is proportional to $(g',g)$ and the massive eigenvector to $(g,-g')$. The electric generator $Q=T_3+Y$ annihilates the vacuum, explaining the zero eigenvalue without diagonalising it. Rotating the fermion couplings by the same angle gives a photon factor $eQ$ and a $Z$ factor proportional to $T_3-\sin^2\theta_W Q$ for each chiral component.
+- Its determinant vanishes and its trace is $g^2+g'^2$. The zero eigenvector is proportional to $(g',g)$ and the massive eigenvector to $(g,-g')$.
+- The electric generator $Q=T_3+Y$ annihilates the vacuum, explaining the zero eigenvalue without diagonalising it.
+- Rotating the fermion couplings by the same angle gives a photon factor $eQ$ and a $Z$ factor proportional to $T_3-\sin^2\theta_W Q$ for each chiral component.
 
 > [!derivation] Derivation · Why the electron Yukawa term respects hypercharge
 > **1.** In $\bar L_L H e_R$, the hypercharges are $+1/2$, $+1/2$, and $-1$, so they sum to zero.
@@ -123,7 +150,8 @@ Its determinant vanishes and its trace is $g^2+g'^2$. The zero eigenvector is pr
 > **4.** The up-quark Yukawa instead needs $\tilde H=i\sigma^2H^*$, which has hypercharge $-1/2$ and a vacuum in the upper component.
 
 > [!example] Predict two different neutral couplings · 🔵 Extra beyond
-> At toy $\sin^2\theta_W=0.235$, a left electron has $T_3-\sin^2\theta_WQ=-0.265$. Its right component has $T_3=0$ and gives $+0.235$. Both have $Q=-1$ for the photon. A parity-sensitive measurement can therefore test weak chiral couplings even when charge measurements cannot distinguish the two.
+> - At toy $\sin^2\theta_W=0.235$, a left electron has $T_3-\sin^2\theta_WQ=-0.265$. Its right component has $T_3=0$ and gives $+0.235$.
+> - Both have $Q=-1$ for the photon. A parity-sensitive measurement can therefore test weak chiral couplings even when charge measurements cannot distinguish the two.
 
 ## Classical currents can acquire quantum anomalies
 
@@ -144,31 +172,52 @@ There are also mixed colour, gravitational and global $SU(2)$ consistency checks
 <span class="scope-extra-book">extra · book</span> *QFT II · spectral flow of a massless Dirac field. [Tong, Gauge Theory, ch. 3](https://davidtong.org/teaching/gauge-theory/)*
 
 > [!definition] Axial charge
-> For one massless Dirac field let $N_R,N_L$ be the right- and left-handed fermion numbers, measured relative to the filled negative-energy vacuum. Define $Q_5=N_R-N_L$. The conserved electric charge is proportional to their sum. Use $\hbar=c=1$, positive charge $q$, and uniform parallel fields along $+z$.
+> - For one massless Dirac field let $N_R,N_L$ be the right- and left-handed fermion numbers, measured relative to the filled negative-energy vacuum.
+> - Define $Q_5=N_R-N_L$. The conserved electric charge is proportional to their sum. Use $\hbar=c=1$, positive charge $q$, and uniform parallel fields along $+z$.
 
 > [!proposition] Axial charge production in parallel fields
 > With right-handed positive-energy modes travelling along $+z$ in the lowest level for $qB>0$, the axial density changes at rate $q^2\mathbf E\cdot\mathbf B/(2\pi^2)$ for this single Dirac fermion. The vector charge stays fixed.
 
 > [!derivation]+ Count levels crossing zero energy
-> **1. Find the unpaired spin channel.** For the right-handed Weyl Hamiltonian $H_R=\boldsymbol\sigma\cdot\boldsymbol\pi$, squaring as in [[QM14 Relativistic Quantum Mechanics and Dirac Spinors]] gives $H_R^2=\boldsymbol\pi^2-q\sigma_z B$. The transverse oscillator contributes $(2n+1)qB$. At $n=0$ only spin up cancels that transverse energy. On this unpaired mode $H_R=p_z$ and $H_L=-p_z$. Higher transverse levels have a gap at zero, so they cannot change the count by crossing it.
+> **1. Find the unpaired spin channel.** For the right-handed Weyl Hamiltonian $H_R=\boldsymbol\sigma\cdot\boldsymbol\pi$, squaring as in [[QM14 Relativistic Quantum Mechanics and Dirac Spinors]] gives $H_R^2=\boldsymbol\pi^2-q\sigma_z B$.
 >
-> **2. Count copies of this one-dimensional channel.** In a transverse box of area $A=L_x L_y$ with gauge $A_y=Bx$, each allowed $p_y$ labels an orbit centred at $x=p_y/(qB)$. Adjacent allowed momenta differ by $2\pi/L_y$. The number of distinct centres per area is therefore $qB/(2\pi)$, taking the large-box limit.
+> - The transverse oscillator contributes $(2n+1)qB$. At $n=0$ only spin up cancels that transverse energy. On this unpaired mode $H_R=p_z$ and $H_L=-p_z$.
+> - Higher transverse levels have a gap at zero, so they cannot change the count by crossing it.
 >
-> **3. Move the occupied momenta.** A weak electric field shifts longitudinal kinetic momentum by $dp_z=qE\,dt$. The spacing of momenta in a box of length $L_z$ is $2\pi/L_z$. Each channel therefore has $qE/(2\pi)$ states per unit length per unit time passing through $p_z=0$. Multiplying by the degeneracy per area gives $r=q^2EB/(4\pi^2)$ crossings per volume per time on each branch.
+> **2. Count copies of this one-dimensional channel.** In a transverse box of area $A=L_x L_y$ with gauge $A_y=Bx$, each allowed $p_y$ labels an orbit centred at $x=p_y/(qB)$.
 >
-> **4. Count the hole as well as the particle.** Initially the right branch has all $p_z<0$ occupied. As momenta shift right, occupied states enter the positive-energy part. The left branch initially has $p_z>0$ occupied at negative energy. The same shift leaves holes near zero there. Hence $\dot n_R=+r$, $\dot n_L=-r$, $\dot n_R+\dot n_L=0$ and $\dot n_R-\dot n_L=2r$. Reversing either field reverses the axial rate.
+> - Adjacent allowed momenta differ by $2\pi/L_y$. The number of distinct centres per area is therefore $qB/(2\pi)$, taking the large-box limit.
+>
+> **3. Move the occupied momenta.** A weak electric field shifts longitudinal kinetic momentum by $dp_z=qE\,dt$.
+>
+> - The spacing of momenta in a box of length $L_z$ is $2\pi/L_z$. Each channel therefore has $qE/(2\pi)$ states per unit length per unit time passing through $p_z=0$.
+> - Multiplying by the degeneracy per area gives $r=q^2EB/(4\pi^2)$ crossings per volume per time on each branch.
+>
+> **4. Count the hole as well as the particle.** Initially the right branch has all $p_z<0$ occupied.
+>
+> - As momenta shift right, occupied states enter the positive-energy part. The left branch initially has $p_z>0$ occupied at negative energy.
+> - The same shift leaves holes near zero there. Hence $\dot n_R=+r$, $\dot n_L=-r$, $\dot n_R+\dot n_L=0$ and $\dot n_R-\dot n_L=2r$.
+> - Reversing either field reverses the axial rate.
 
 > [!intuition] Why a classical symmetry can fail this test
-> Each one-particle branch conserves chirality during the shift. The vacuum against which particles and holes are counted extends down the entire spectrum. Defining its subtraction to preserve electric charge leaves an imbalance between right and left. This is a quantum statement about the many-body current.
+> - Each one-particle branch conserves chirality during the shift. The vacuum against which particles and holes are counted extends down the entire spectrum.
+> - Defining its subtraction to preserve electric charge leaves an imbalance between right and left. This is a quantum statement about the many-body current.
 
-The derivation fixes the Abelian axial coefficient in this background and convention. The non-Abelian triangle diagrams and the regularisation of a general chiral gauge theory require additional group traces. The cancellation tests below specify which of those traces must vanish.
+- The derivation fixes the Abelian axial coefficient in this background and convention. The non-Abelian triangle diagrams and the regularisation of a general chiral gauge theory require additional group traces.
+- The cancellation tests below specify which of those traces must vanish.
 
 ### Compare the anomaly tests rather than memorising one sum
 
-For $SU(3)^2U(1)_Y$, the left quark doublet contributes two fundamentals with $Y=1/6$. The conjugates of the right up and down singlets carry $Y=-2/3,+1/3$. The shared quadratic colour index multiplies $2(1/6)-2/3+1/3=0$. For a mixed gravitational hypercharge test sum *all* hypercharges including their multiplicities: $6(1/6)+3(-2/3)+3(1/3)+2(-1/2)+1=0$. A generation also has four left weak doublets, three coloured quark copies and one lepton copy, which avoids the odd-doublet global SU(2) anomaly. These calculations use left-handed fields throughout. Keeping right-handed fields as if they contributed identically to left-handed ones would reverse the needed conjugations and spoil the count.
+- For $SU(3)^2U(1)_Y$, the left quark doublet contributes two fundamentals with $Y=1/6$. The conjugates of the right up and down singlets carry $Y=-2/3,+1/3$.
+- The shared quadratic colour index multiplies $2(1/6)-2/3+1/3=0$. For a mixed gravitational hypercharge test sum *all* hypercharges including their multiplicities: $6(1/6)+3(-2/3)+3(1/3)+2(-1/2)+1=0$.
+- A generation also has four left weak doublets, three coloured quark copies and one lepton copy, which avoids the odd-doublet global SU(2) anomaly.
+- These calculations use left-handed fields throughout.
+- Keeping right-handed fields as if they contributed identically to left-handed ones would reverse the needed conjugations and spoil the count.
 
 > [!intuition] Classical invariance leaves work to do at the quantum level
-> A classically conserved current can acquire a loop contribution depending on how the quantum theory is regulated. A global anomaly produces a physical selection-rule modification. For a gauge redundancy the same effect would undermine the relations that remove unphysical states, so the matter representations need to cancel it.
+> - A classically conserved current can acquire a loop contribution depending on how the quantum theory is regulated.
+> - A global anomaly produces a physical selection-rule modification.
+> - For a gauge redundancy the same effect would undermine the relations that remove unphysical states, so the matter representations need to cancel it.
 
 > [!connection] Put projectors and masses back into measurements
 > [[QM14 Relativistic Quantum Mechanics and Dirac Spinors]] defines left and right chiral fields. [[NP07 Weak Interactions Mixing and Neutrinos]] uses the charged current and mixing matrices. [[QF14 Radiative and Collider Calculations]] applies the mass-proportional Higgs coupling to partial widths.
@@ -193,10 +242,12 @@ For $SU(3)^2U(1)_Y$, the left quark doublet contributes two fundamentals with $Y
 > **7.** The approximation is useful where all relevant energy scales are large compared with the gauge-boson mass and no suppressed leading term invalidates the comparison.
 
 > [!intuition] The large component tests cancellations, not extra polarisation states
-> A massive spin-one particle has three physical polarisations. The high-energy expression for the longitudinal one has large coordinate components whose contribution is constrained by the gauge theory. Using one diagram in isolation can hide the cancellation that keeps the whole prediction under control.
+> - A massive spin-one particle has three physical polarisations. The high-energy expression for the longitudinal one has large coordinate components whose contribution is constrained by the gauge theory.
+> - Using one diagram in isolation can hide the cancellation that keeps the whole prediction under control.
 
 > [!example] Estimate the polarisation difference · 🔵 Extra beyond
-> For $E=10m$, $p/m=\sqrt{99}\simeq9.95$. The individual large components are near ten, while the components of $\varepsilon_L-k/m$ have magnitudes around $0.05$. This only estimates the polarisation-vector difference. An error bound on the full amplitude also depends on its contractions and the kinematics.
+> - For $E=10m$, $p/m=\sqrt{99}\simeq9.95$. The individual large components are near ten, while the components of $\varepsilon_L-k/m$ have magnitudes around $0.05$.
+> - This only estimates the polarisation-vector difference. An error bound on the full amplitude also depends on its contractions and the kinematics.
 
 ## Map of this chapter
 
@@ -214,7 +265,8 @@ flowchart LR
 <span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
 
 > [!summary]
-> The Higgs vacuum leaves the electromagnetic generator unbroken. Gauge bosons get mass from the scalar kinetic term. Anomaly cancellation constrains gauge representations at the quantum level.
+> - The Higgs vacuum leaves the electromagnetic generator unbroken. Gauge bosons get mass from the scalar kinetic term.
+> - Anomaly cancellation constrains gauge representations at the quantum level.
 
 ## Practice
 
@@ -231,7 +283,9 @@ flowchart LR
 
 <span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
 
-Take $g=0.65$ and $g'=0.36$. Use the eigenvectors of the neutral mass matrix to compute the photon and $Z$ coefficients for the upper and lower components of the left quark doublet. Then recompute them for a left lepton doublet.
+- Take $g=0.65$ and $g'=0.36$.
+- Use the eigenvectors of the neutral mass matrix to compute the photon and $Z$ coefficients for the upper and lower components of the left quark doublet.
+- Then recompute them for a left lepton doublet.
 
 > [!solution]- Worked solution
 > 1. The massless photon axis has $\sin\theta_W=g'/\sqrt{g^2+g'^2}$ and $\cos\theta_W=g/\sqrt{g^2+g'^2}$. On a state with charges $(T_3,Y)$, the $A$ coefficient is $g\sin\theta_W T_3+g'\cos\theta_WY=eQ$. The $Z$ coefficient is $\sqrt{g^2+g'^2}(T_3-\sin^2\theta_W Q)$.

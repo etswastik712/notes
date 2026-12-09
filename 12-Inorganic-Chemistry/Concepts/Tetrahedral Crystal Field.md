@@ -16,7 +16,8 @@ tags: [subject/chemistry, type/concept, taught, src/book, status/draft]
 > 🟢 **taught (reading range):** S&A pp.480–481, Tables 20.4–20.5; Huheey pp.401–403.
 
 > [!definition] Definition and key results
-> $e=-\frac35\Delta_T=-2.67\,Dq$, $t_2=+\frac25\Delta_T=+1.78\,Dq$, $\Delta_T=\frac49\Delta_O$ (angular sum: octahedron $+\frac{12}5$, tetrahedron $-\frac{16}{15}$). The $t_2$ lobes sit $35.3^\circ$ from a ligand, the $e$ lobes $54.7^\circ$. Always high spin.
+> - $e=-\frac35\Delta_T=-2.67\,Dq$, $t_2=+\frac25\Delta_T=+1.78\,Dq$, $\Delta_T=\frac49\Delta_O$ (angular sum: octahedron $+\frac{12}5$, tetrahedron $-\frac{16}{15}$).
+> - The $t_2$ lobes sit $35.3^\circ$ from a ligand, the $e$ lobes $54.7^\circ$. Always high spin.
 
 > [!intuition] In one picture
 > Four ligands on alternate cube corners: $e$ below $t_2$, and the gap is only $\frac49$ of the octahedral one.

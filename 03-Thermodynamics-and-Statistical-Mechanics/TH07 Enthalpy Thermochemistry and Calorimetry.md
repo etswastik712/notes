@@ -86,14 +86,25 @@ For solids and liquids $P\Delta V$ is tiny ($1\ \mathrm{cm^3}$ at 1 bar is $0.1$
 >
 > **1.** In the convention of work done by the system, $\Delta U=Q-p\Delta V$. Rearranging gives $Q=\Delta U+p\Delta V$.
 >
-> **2.** Since $H=U+pV$ and the endpoint pressures agree, $\Delta H=\Delta U+p\Delta V=Q_p$. This reasoning need not assign an equilibrium pressure to every intermediate state.
+> **2.** Since $H=U+pV$ and the endpoint pressures agree,
+>
+> $$
+> \begin{aligned}
+> \Delta H&=\Delta U+p\Delta V\\
+> &=Q_p
+> \end{aligned}.
+> $$
+>
+> This reasoning need not assign an equilibrium pressure to every intermediate state.
 >
 > **3.** An additional electrical work input changes the first line. At constant pressure alone a calorimeter cannot then identify all of $\Delta H$ as heat.
 
 ## 2. Reaction enthalpy and reaction internal energy
 
 ### 2.1 Definitions
-For a reaction written with stoichiometric coefficients $\nu_i$ (positive for products, negative for reactants), the **reaction enthalpy** is $\Delta_rH=\sum_i\nu_iH_{{\rm m},i}$: the enthalpy change *per mole of reaction as written* (per unit extent of reaction $\xi$). Rewriting the equation with twice the coefficients doubles $\Delta_rH$. The **standard** values $\Delta_rH^\circ$ refer to every substance in its **standard state**: pure, at the standard pressure $P^\circ=1$ bar (the older convention is 1 atm; the difference is negligible for the numbers here), and at the stated temperature, usually 298.15 K. Exothermic: $\Delta_rH<0$; endothermic: $\Delta_rH>0$ (heat measured from the *system's* point of view, the chemistry sign).
+- For a reaction written with stoichiometric coefficients $\nu_i$ (positive for products, negative for reactants), the **reaction enthalpy** is $\Delta_rH=\sum_i\nu_iH_{{\rm m},i}$: the enthalpy change *per mole of reaction as written* (per unit extent of reaction $\xi$).
+- Rewriting the equation with twice the coefficients doubles $\Delta_rH$.
+- The **standard** values $\Delta_rH^\circ$ refer to every substance in its **standard state**: pure, at the standard pressure $P^\circ=1$ bar (the older convention is 1 atm; the difference is negligible for the numbers here), and at the stated temperature, usually 298.15 K. Exothermic: $\Delta_rH<0$; endothermic: $\Delta_rH>0$ (heat measured from the *system's* point of view, the chemistry sign).
 
 The **standard enthalpy of formation** $\Delta_fH^\circ$ of a compound is $\Delta_rH^\circ$ of the reaction that forms one mole of it from its elements in their most stable forms (graphite, O$_2$(g), H$_2$(g), …), and is **zero for the elements** by definition. For example (Schroeder's table, 298 K, kJ mol$^{-1}$): CO$_2$(g) $-393.51$; H$_2$O(l) $-285.83$; H$_2$O(g) $-241.82$; CO(g) $-110.53$; CH$_4$(g) $-74.81$; NH$_3$(g) $-46.11$; C(diamond) $+1.895$.
 
@@ -103,12 +114,16 @@ $$\boxed{\ \Delta_rH=\Delta_rU+\Delta n_g\,RT\ },\qquad\Delta n_g=\sum_{\rm gas\
 At 298.15 K, $RT=2.479$ kJ mol$^{-1}$.
 
 > [!example] When do they differ? (recomputed; Fig. TH7.1D)
-> $\mathrm N_2+3\mathrm H_2\to2\mathrm{NH}_3$: $\Delta n_g=-2$, $\Delta H-\Delta U=-4.96$ kJ (so $\Delta U=-92.22+4.96=-87.26$ kJ, a $5.4\%$ difference). CH$_4$ burning to liquid water: $-4.96$ kJ. Benzoic acid: $\Delta n_g=-\tfrac12$, $-1.24$ kJ. Glucose burning, $\Delta n_g=0$: no difference. C + H$_2$O(g) → CO + H$_2$: $+2.48$ kJ. Vaporising water ($\Delta n_g=+1$): at 373 K, $\Delta_{\rm vap}H=40.66$ kJ but $\Delta_{\rm vap}U=40.66-3.10=37.56$ kJ: the missing 3.10 kJ is the work of pushing back the atmosphere.
+> - $\mathrm N_2+3\mathrm H_2\to2\mathrm{NH}_3$: $\Delta n_g=-2$, $\Delta H-\Delta U=-4.96$ kJ (so $\Delta U=-92.22+4.96=-87.26$ kJ, a $5.4\%$ difference).
+> - CH$_4$ burning to liquid water: $-4.96$ kJ. Benzoic acid: $\Delta n_g=-\tfrac12$, $-1.24$ kJ. Glucose burning, $\Delta n_g=0$: no difference.
+> - C + H$_2$O(g) → CO + H$_2$: $+2.48$ kJ.
+> - Vaporising water ($\Delta n_g=+1$): at 373 K, $\Delta_{\rm vap}H=40.66$ kJ but $\Delta_{\rm vap}U=40.66-3.10=37.56$ kJ: the missing 3.10 kJ is the work of pushing back the atmosphere.
 
 ## 3. Hess's law #quiz/th-tut2
 
 > [!intuition] Different stairs to the same landing
-> Reversing a reaction reverses its enthalpy change, like walking down a flight of stairs. Adding reaction steps cancels intermediate landings. Only the starting and ending levels survive.
+> - Reversing a reaction reverses its enthalpy change, like walking down a flight of stairs. Adding reaction steps cancels intermediate landings.
+> - Only the starting and ending levels survive.
 
 **Hess's law:** because $H$ is a state function, the enthalpy change of a reaction depends only on its initial and final states, not on the route. Hence if reaction (3) is the sum of reactions (1) and (2), $\Delta H_3=\Delta H_1+\Delta H_2$; reversing a reaction changes the sign; multiplying it by $k$ multiplies $\Delta H$ by $k$. For a reaction with tabulated formation enthalpies,
 $$\Delta_rH^\circ=\sum_{\rm products}\nu\,\Delta_fH^\circ-\sum_{\rm reactants}|\nu|\,\Delta_fH^\circ\qquad(\text{route: reactants}\to\text{elements}\to\text{products}).$$
@@ -129,11 +144,18 @@ $$\Delta_rH^\circ=\sum_{\rm products}\nu\,\Delta_fH^\circ-\sum_{\rm reactants}|\
 ## 4. Kirchhoff's law: reaction enthalpy at another temperature #quiz/th-tut2
 
 > [!intuition] Warm the reactants or warm the products
-> Draw two paths between the same initial and final states. On one path you heat the reactants before reacting. On the other you react first and heat the products. The difference between those heating bills is the Kirchhoff correction.
+> - Draw two paths between the same initial and final states. On one path you heat the reactants before reacting. On the other you react first and heat the products.
+> - The difference between those heating bills is the Kirchhoff correction.
 
 Differentiate $\Delta_rH(T)=\sum\nu_iH_{{\rm m},i}(T)$ with respect to $T$ at constant $P$, using $(\partial H/\partial T)_P=C_p$:
 $$\boxed{\ \frac{\mathrm d\,\Delta_rH}{\mathrm dT}=\Delta_rC_p,\qquad\Delta_rH(T_2)=\Delta_rH(T_1)+\int_{T_1}^{T_2}\Delta_rC_p\,\mathrm dT\ },\qquad\Delta_rC_p=\sum_i\nu_iC_{p,i}.$$
-If $\Delta_rC_p$ is constant, $\Delta_rH(T_2)=\Delta_rH(T_1)+\Delta_rC_p(T_2-T_1)$. The law requires that **no phase transition** occurs for any reactant or product between $T_1$ and $T_2$ (otherwise add the latent heat of each transition at its own temperature). Geometrically (Fig. TH7.1B) $\Delta_rH(T)$ is the vertical gap between two enthalpy curves $H_{\rm products}(T)$ and $H_{\rm reactants}(T)$, and its slope is the difference of their slopes.
+- If $\Delta_rC_p$ is constant,
+
+  $$
+  \Delta_rH(T_2)=\Delta_rH(T_1)+\Delta_rC_p(T_2-T_1).
+  $$
+- The law requires that **no phase transition** occurs for any reactant or product between $T_1$ and $T_2$ (otherwise add the latent heat of each transition at its own temperature).
+- Geometrically (Fig. TH7.1B) $\Delta_rH(T)$ is the vertical gap between two enthalpy curves $H_{\rm products}(T)$ and $H_{\rm reactants}(T)$, and its slope is the difference of their slopes.
 
 > [!example] Tutorial 2, Q1 (taught): HCl #quiz/th-tut2
 > $\mathrm H_2+\mathrm{Cl}_2\to2\mathrm{HCl}$: $\Delta_rH(298\ \mathrm K)=-120$ kJ mol$^{-1}$, $\Delta_rC_p=+25$ J mol$^{-1}$K$^{-1}$ (independent of $T$, no phase change). Then
@@ -147,7 +169,9 @@ If $\Delta_rC_p$ is constant, $\Delta_rH(T_2)=\Delta_rH(T_1)+\Delta_rC_p(T_2-T_1
 > $$\Delta_rH^\circ(378)=131.29+15.85\times10^{-3}\times80=\boxed{+132.56\ \text{kJ mol}^{-1}}.$$
 
 > [!verify] The tutorial gives no data for Q4
-> The printed question supplies no enthalpies of formation or heat capacities. I used **Schroeder's table (pp. 404–405, 298 K, 1 bar)** for $\Delta_fH^\circ$ and $C_p$. The instructor's data sheet may differ in the last digit (e.g. $\Delta_fH^\circ(\mathrm{H_2O,g})=-241.83$), which changes the answer by $\le0.01$ kJ mol$^{-1}$. Also note that the constant-$C_p$ assumption is stated in the question; it is acceptable over 80 K but not over 700 K (below).
+> - The printed question supplies no enthalpies of formation or heat capacities. I used **Schroeder's table (pp. 404–405, 298 K, 1 bar)** for $\Delta_fH^\circ$ and $C_p$.
+> - The instructor's data sheet may differ in the last digit (e.g. $\Delta_fH^\circ(\mathrm{H_2O,g})=-241.83$), which changes the answer by $\le0.01$ kJ mol$^{-1}$.
+> - Also note that the constant-$C_p$ assumption is stated in the question; it is acceptable over 80 K but not over 700 K (below).
 
 > [!note] Update 2026-11-12: the instructor's answer sheet supplies the data for Q4 and agrees with this chapter
 > [[TDD213_Tutorial_2_Answers.pdf#page=2|Tutorial 2 Answers]] (3 pp., read in full) lists, for Q4, $\Delta_fH^\circ/\mathrm{kJ\,mol^{-1}}$ and $C_{p,m}/\mathrm{J\,K^{-1}mol^{-1}}$ at 298 K: C(graphite) $0$, $8.527$; H$_2$O(g) $-241.82$, $33.58$; CO(g) $-110.53$, $29.14$; H$_2$(g) $0$, $28.824$. These are the table values used above (to the last digit I rounded: $8.53$, $28.82$). Results: $\Delta_rH^\circ(298\ \mathrm K)=+131.29$ kJ mol$^{-1}$, $\Delta_rC_p=+15.857$ J K$^{-1}$mol$^{-1}$ (mine $15.85$), $\Delta_rH^\circ(378\ \mathrm K)=+132.56$ kJ mol$^{-1}$: **identical**. So the flag above ("no data") applies only to the printed question, not to the course. The other answers on the sheet also agree with this chapter: Q1 $-118.7$ kJ mol$^{-1}$, Q3 $-1919$ kJ mol$^{-1}$, Q5 $15.0$ kJ, $\Delta_cU=-3664$ and $\Delta_cH=-3665$ kJ mol$^{-1}$ (mine $-3663.6$, $-3664.8$: rounding), Q6 $2.80$ kJ and $-56.0$ kJ mol$^{-1}$, and Q2 $\Delta_rG^\circ=+3.02$ kJ mol$^{-1}$, $\Delta_rH^\circ=-10.4$ kJ mol$^{-1}$ ([[TH08 Gibbs Energy Equilibrium Constants and Phase Boundaries]] §3).
@@ -180,7 +204,8 @@ A strong sealed steel "bomb" holds the sample in excess O$_2$; $V$ is constant, 
 > The balanced reaction, $\mathrm C_7\mathrm H_6\mathrm O_2(\mathrm s)+\tfrac{15}2\mathrm O_2\to7\mathrm{CO}_2+3\mathrm H_2\mathrm O(\mathrm l)$, has $\Delta n_g=7-\tfrac{15}2=-\tfrac12$ (only gases count; the liquid water does not).
 
 > [!verify] The numbers are the problem's, not a measurement
-> The certified energy of combustion of benzoic acid (the calorimetric standard) is about $26.4$ kJ g$^{-1}$, i.e. $\Delta_cU\approx-3228$ kJ mol$^{-1}$ (recalled, not looked up in a file of the folder), against $30.0$ kJ g$^{-1}$ implied by the question's $C$ and $\Delta T$. The question is an exercise in method, not a calibration. The sign: heat is *released* to the calorimeter, so the reaction's $\Delta_cU$ is negative.
+> - The certified energy of combustion of benzoic acid (the calorimetric standard) is about $26.4$ kJ g$^{-1}$, i.e. $\Delta_cU\approx-3228$ kJ mol$^{-1}$ (recalled, not looked up in a file of the folder), against $30.0$ kJ g$^{-1}$ implied by the question's $C$ and $\Delta T$.
+> - The question is an exercise in method, not a calibration. The sign: heat is *released* to the calorimeter, so the reaction's $\Delta_cU$ is negative.
 
 ### 5.2 Constant pressure: the coffee-cup calorimeter #quiz/th-tut2
 In an insulated cup open to the atmosphere $P$ is constant and $q_P=\Delta H$.
@@ -192,22 +217,27 @@ In an insulated cup open to the atmosphere $P$ is constant and $q_P=\Delta H$.
 > *Remark:* the accepted standard value for a strong acid and strong base is close to $-57$ kJ mol$^{-1}$ (recalled); the small gap is the heat that leaks away and the heat taken by the cup. Because the net ionic reaction is $\mathrm H^+(\mathrm{aq})+\mathrm{OH}^-(\mathrm{aq})\to\mathrm H_2\mathrm O$, the molar enthalpy is nearly the same for any strong acid–strong base pair.
 
 ### 5.3 Heat loss #quiz/th-tut2
-No calorimeter is perfectly adiabatic. The standard cure (Fig. TH7.1C) is to record $T(t)$ for several minutes before and after the reaction, extrapolate **both straight stretches to the time of ignition** (or mixing) and read $\Delta T$ as the gap between the extrapolations. The curve in the figure is an illustrative Newton-cooling model with the tutorial's $C$ and $\Delta T$ and is not data.
+- No calorimeter is perfectly adiabatic.
+- The standard cure (Fig. TH7.1C) is to record $T(t)$ for several minutes before and after the reaction, extrapolate **both straight stretches to the time of ignition** (or mixing) and read $\Delta T$ as the gap between the extrapolations.
+- The curve in the figure is an illustrative Newton-cooling model with the tutorial's $C$ and $\Delta T$ and is not data.
 
 ## Additional thermochemistry and calorimetry examples
 <span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=2|Arun, p. 2]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=3|Arun, p. 3]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=22|Arijit, post-midsem p. 22]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=23|Arijit, post-midsem p. 23]]*
 
 > [!example] Propene combustion from three reaction steps
-> Add propene hydrogenation ($-124$ kJ mol$^{-1}$), propane combustion ($-2220$ kJ mol$^{-1}$), and decomposition of one mole of liquid water ($+286$ kJ mol$^{-1}$). Cancel propane and hydrogen, and cancel one water molecule from the four produced in propane combustion. The result is $\mathrm{C_3H_6(g)+\tfrac92 O_2(g)\to 3CO_2(g)+3H_2O(l)}$ with $\Delta_r H^\circ=-2058$ kJ mol$^{-1}$ per mole of propene.
+> - Add propene hydrogenation ($-124$ kJ mol$^{-1}$), propane combustion ($-2220$ kJ mol$^{-1}$), and decomposition of one mole of liquid water ($+286$ kJ mol$^{-1}$).
+> - Cancel propane and hydrogen, and cancel one water molecule from the four produced in propane combustion. The result is $\mathrm{C_3H_6(g)+\tfrac92 O_2(g)\to 3CO_2(g)+3H_2O(l)}$ with $\Delta_r H^\circ=-2058$ kJ mol$^{-1}$ per mole of propene.
 
 > [!verify] The two notebooks use different hydrogenation data
-> The [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=2|OneNote example]] gives $-124$ kJ mol$^{-1}$ and the [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=22|photographed example]] gives $-121$ kJ mol$^{-1}$. The Hess cycle is identical. Those inputs give $-2058$ and $-2055$ kJ mol$^{-1}$, respectively. Use the hydrogenation value supplied in the question.
+> - The [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=2|OneNote example]] gives $-124$ kJ mol$^{-1}$ and the [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=22|photographed example]] gives $-121$ kJ mol$^{-1}$.
+> - The Hess cycle is identical. Those inputs give $-2058$ and $-2055$ kJ mol$^{-1}$, respectively. Use the hydrogenation value supplied in the question.
 
 > [!intuition] Match the two heat accounts
 > A hotter initial block loses more heat before reaching 30 °C. The observed warming of the water fixes the heat it must have gained. Plot both heat magnitudes and read the initial copper temperature where they meet.
 
 > [!example] Recover the copper block's initial temperature
-> A $120$ g copper block heats $150$ g of water from $25$ to $30\,^\circ$C in an insulated cup. Neglect the cup heat capacity. The water gains $150(4.18)(5)=3135$ J. Copper gives up $120(0.39)(T_{\rm Cu,i}-30)$ J, so $T_{\rm Cu,i}=97.0\,^\circ$C.
+> - A $120$ g copper block heats $150$ g of water from $25$ to $30\,^\circ$C in an insulated cup. Neglect the cup heat capacity.
+> - The water gains $150(4.18)(5)=3135$ J. Copper gives up $120(0.39)(T_{\rm Cu,i}-30)$ J, so $T_{\rm Cu,i}=97.0\,^\circ$C.
 
 ![[fig_th07_copper_balance.png]]
 

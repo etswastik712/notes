@@ -18,7 +18,9 @@ tags: [subject/analysis, type/chapter, extra/book, extra/beyond, src/book, src/o
 <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!warning] Why this chapter exists, and what it rests on
-> Written 2026-10-30 as a **prerequisite for [[DM01 Smooth Manifolds]]** (the new `14-Differential-Geometry` vault): a manifold is a space built by gluing open subsets of $\mathbb R^n$, so the vocabulary of subspaces, products and quotients is used on every page of it. **No lecture of this course covers it**; everything is 🟡/🔵. The proofs follow Lee's *Introduction to Smooth Manifolds* Appendix A ([[John M. Lee - Introduction to Smooth Manifolds.pdf#page=614|Lee App. A, pp. 596–607]], printed page = PDF page − 18) and Munkres *Topology* §§13, 15–19, 22; the numbers are recomputed in `scripts/pa11_numbers.py`.
+> - Written 2026-10-30 as a **prerequisite for [[DM01 Smooth Manifolds]]** (the new `14-Differential-Geometry` vault): a manifold is a space built by gluing open subsets of $\mathbb R^n$, so the vocabulary of subspaces, products and quotients is used on every page of it.
+> - **No lecture of this course covers it**; everything is 🟡/🔵.
+> - The proofs follow Lee's *Introduction to Smooth Manifolds* Appendix A ([[John M. Lee - Introduction to Smooth Manifolds.pdf#page=614|Lee App. A, pp. 596–607]], printed page = PDF page − 18) and Munkres *Topology* §§13, 15–19, 22; the numbers are recomputed in `scripts/pa11_numbers.py`.
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
 > 🟡 **Extra · book** (Lee App. A; Munkres §§13, 15–19, 22, 26, 31)
@@ -70,7 +72,9 @@ flowchart LR
 >
 > **3.** If $U$ is open, $U=\bigcup_{x\in U}B_x$; conversely each $B\in\mathcal B$ is open by definition, so every union of basis sets is open.
 
-Two facts are used constantly. **(a) Comparison:** $\mathcal T_{\mathcal B}\subseteq\mathcal T'$ iff every $B\in\mathcal B$ is $\mathcal T'$-open. **(b) Continuity on a basis:** $f:X\to Y$ is continuous iff $f^{-1}(B)$ is open for every $B$ in a basis of $Y$ (a union of basis sets pulls back to a union of open sets).
+- Two facts are used constantly.
+- **(a) Comparison:** $\mathcal T_{\mathcal B}\subseteq\mathcal T'$ iff every $B\in\mathcal B$ is $\mathcal T'$-open.
+- **(b) Continuity on a basis:** $f:X\to Y$ is continuous iff $f^{-1}(B)$ is open for every $B$ in a basis of $Y$ (a union of basis sets pulls back to a union of open sets).
 
 Examples. Open balls in a metric space; open intervals in $\mathbb R$; open intervals with **rational** endpoints (a *countable* basis, so $\mathbb R$ is second-countable, see [[PA12 Separation, Countability and Local Compactness]]); in $\mathbb R^n$, balls with rational centre and radius.
 
@@ -81,7 +85,13 @@ Examples. Open balls in a metric space; open intervals in $\mathbb R$; open inte
 <span class="scope-extra-book">extra · book</span> *Lee Prop. A.17, Lemma A.20; Munkres §16*
 
 > [!definition] Definition
-> For $A\subseteq X$ the **subspace topology** is $\mathcal T_A=\{U\cap A: U\text{ open in }X\}$. It is the **coarsest** topology on $A$ making the inclusion $\iota:A\hookrightarrow X$ continuous.
+> For $A\subseteq X$ the **subspace topology** is
+>
+> $$
+> \mathcal T_A=\{U\cap A: U\text{ open in }X\}.
+> $$
+>
+> It is the **coarsest** topology on $A$ making the inclusion $\iota:A\hookrightarrow X$ continuous.
 
 > [!intuition] You inherit what you can see from outside
 > A set is open in $A$ when it is the trace of an open set of the ambient space. $[0,\tfrac12)$ is open in $[0,1]$ although it is not open in $\mathbb R$: it equals $(-1,\tfrac12)\cap[0,1]$.
@@ -92,13 +102,17 @@ Examples. Open balls in a metric space; open intervals in $\mathbb R$; open inte
 > [!proof] Proof · Universal property
 > ($\Rightarrow$) a composition of continuous maps. ($\Leftarrow$) an open set of $A$ is $U\cap A$ and $f^{-1}(U\cap A)=f^{-1}(\iota^{-1}U)=(\iota\circ f)^{-1}(U)$, open. $\square$
 
-Consequences: restrictions of continuous maps are continuous; a subspace of a metric space gets the induced metric's topology; a basis for $X$ restricted to $A$ is a basis for $A$. If $A$ is open in $X$, a subset of $A$ is open in $A$ iff open in $X$; likewise, if $A$ is closed in $X$, a subset of $A$ is closed in $A$ iff closed in $X$. **Hereditary properties:** Hausdorff, first- and second-countable pass to subspaces. **Compactness** passes to *closed* subsets, and compact subsets of a Hausdorff space are closed ([[Compact Space]]).
+- Consequences: restrictions of continuous maps are continuous; a subspace of a metric space gets the induced metric's topology; a basis for $X$ restricted to $A$ is a basis for $A$.
+- If $A$ is open in $X$, a subset of $A$ is open in $A$ iff open in $X$; likewise, if $A$ is closed in $X$, a subset of $A$ is closed in $A$ iff closed in $X$.
+- **Hereditary properties:** Hausdorff, first- and second-countable pass to subspaces.
+- **Compactness** passes to *closed* subsets, and compact subsets of a Hausdorff space are closed ([[Compact Space]]).
 
 > [!theorem] Gluing lemma (Lee A.20)
 > Let $X=A\cup B$ with $A,B$ both closed (or both open) in $X$, and $f:X\to Y$ a map with $f|_A$ and $f|_B$ continuous. Then $f$ is continuous.
 
 > [!proof] Proof · Gluing lemma (Lee A.20)
-> *Proof for closed $A,B$.* For $C\subseteq Y$ closed, $f^{-1}(C)=(f|_A)^{-1}(C)\cup(f|_B)^{-1}(C)$. Each piece is closed in $A$ (resp. $B$), hence closed in $X$ because $A$ (resp. $B$) is closed. A union of two closed sets is closed. $\square$
+> - *Proof for closed $A,B$.* For $C\subseteq Y$ closed, $f^{-1}(C)=(f|_A)^{-1}(C)\cup(f|_B)^{-1}(C)$. Each piece is closed in $A$ (resp. $B$), hence closed in $X$ because $A$ (resp. $B$) is closed.
+> - A union of two closed sets is closed. $\square$
 >
 > *Use:* paste a piecewise definition such as $f(x)=|x|$, i.e. $-x$ on $(-\infty,0]$ and $x$ on $[0,\infty)$. It **fails** for non-closed pieces: $f=0$ on $(-\infty,0]$ and $1$ on $(0,\infty)$.
 
@@ -114,7 +128,9 @@ The standard rescue is compactness (§6): a continuous injection from a **compac
 <span class="scope-extra-book">extra · book</span> *Lee Prop. A.23; Munkres §§15, 19, 26*
 
 > [!definition] Definition
-> On $X\times Y$ the **product topology** has basis the "boxes" $U\times V$, $U\subseteq X$ and $V\subseteq Y$ open. (B2) holds because $(U_1\times V_1)\cap(U_2\times V_2)=(U_1\cap U_2)\times(V_1\cap V_2)$. For finitely many factors, repeat. For **infinitely** many factors the product topology allows $U_\alpha\neq X_\alpha$ for only finitely many $\alpha$ (the *box* topology, which allows all, is finer and rarely useful).
+> - On $X\times Y$ the **product topology** has basis the "boxes" $U\times V$, $U\subseteq X$ and $V\subseteq Y$ open. (B2) holds because $(U_1\times V_1)\cap(U_2\times V_2)=(U_1\cap U_2)\times(V_1\cap V_2)$.
+> - For finitely many factors, repeat.
+> - For **infinitely** many factors the product topology allows $U_\alpha\neq X_\alpha$ for only finitely many $\alpha$ (the *box* topology, which allows all, is finer and rarely useful).
 
 > [!intuition] Open = "pin down finitely many coordinates, approximately"
 > A neighbourhood of $(x,y)$ restricts $x$ to a neighbourhood of $x$ and $y$ to a neighbourhood of $y$, and nothing else. In $\mathbb R\times\mathbb R$ the boxes are open rectangles: the product topology of $\mathbb R\times\mathbb R$ is the usual topology of $\mathbb R^2$ (rectangles and discs refine each other at every point).
@@ -125,10 +141,13 @@ The standard rescue is compactness (§6): a continuous injection from a **compac
 > [!proof] Proof · Universal property
 > ($\Leftarrow$) $f^{-1}(U\times V)=f_1^{-1}(U)\cap f_2^{-1}(V)$ is open, and boxes form a basis (§1(b)). $\square$
 
-Applications. Addition, multiplication $\mathbb R^2\to\mathbb R$ and the determinant $\mathbb R^{n^2}\to\mathbb R$ are continuous (polynomials in the coordinates), so $GL(n,\mathbb R)=\det^{-1}(\mathbb R\setminus0)$ is an open subset of $\mathbb R^{n^2}$ and matrix multiplication $GL\times GL\to GL$ is continuous: a **topological group**, the seed of [[DM08 Lie Groups]]. The torus is $T^n=(S^1)^n$ and the cylinder is $S^1\times\mathbb R$.
+- Applications.
+- Addition, multiplication $\mathbb R^2\to\mathbb R$ and the determinant $\mathbb R^{n^2}\to\mathbb R$ are continuous (polynomials in the coordinates), so $GL(n,\mathbb R)=\det^{-1}(\mathbb R\setminus0)$ is an open subset of $\mathbb R^{n^2}$ and matrix multiplication $GL\times GL\to GL$ is continuous: a **topological group**, the seed of [[DM08 Lie Groups]].
+- The torus is $T^n=(S^1)^n$ and the cylinder is $S^1\times\mathbb R$.
 
 > [!key] A space is Hausdorff iff its diagonal is closed
-> $X$ is Hausdorff iff $\Delta=\{(x,x)\}$ is closed in $X\times X$. *Proof.* $\Delta$ closed means: for $x\ne y$ some box $U\times V\ni(x,y)$ misses $\Delta$, i.e. $U\cap V=\varnothing$. $\square$
+> - $X$ is Hausdorff iff $\Delta=\{(x,x)\}$ is closed in $X\times X$. *Proof.* $\Delta$ closed means: for $x\ne y$ some box $U\times V\ni(x,y)$ misses $\Delta$, i.e. $U\cap V=\varnothing$.
+> - $\square$
 
 > [!theorem] Tube lemma and compact × compact
 > If $Y$ is compact, $x_0\in X$ and $N\subseteq X\times Y$ is open with $\{x_0\}\times Y\subseteq N$, then there is an open $W\ni x_0$ with $W\times Y\subseteq N$.
@@ -136,24 +155,36 @@ Applications. Addition, multiplication $\mathbb R^2\to\mathbb R$ and the determi
 > [!proof] Proof · Tube lemma and compact × compact
 > For each $y\in Y$ pick a box $U_y\times V_y\subseteq N$ around $(x_0,y)$. Finitely many $V_{y_1},\dots,V_{y_k}$ cover $Y$; put $W=U_{y_1}\cap\cdots\cap U_{y_k}$. $\square$
 >
-> **Corollary.** $X,Y$ compact $\Rightarrow$ $X\times Y$ compact. Given an open cover, each slice $\{x\}\times Y$ (homeomorphic to $Y$, so compact) is covered by finitely many members; their union $N_x$ is open, so $W_x\times Y\subseteq N_x$ for an open $W_x\ni x$. Finitely many $W_x$ cover $X$, so finitely many members cover $X\times Y$. $\square$ (Tychonoff's theorem extends this to arbitrary products and is equivalent to the axiom of choice; [[Axiom of Choice]].)
+> - **Corollary.** $X,Y$ compact $\Rightarrow$ $X\times Y$ compact.
+> - Given an open cover, each slice $\{x\}\times Y$ (homeomorphic to $Y$, so compact) is covered by finitely many members; their union $N_x$ is open, so $W_x\times Y\subseteq N_x$ for an open $W_x\ni x$.
+> - Finitely many $W_x$ cover $X$, so finitely many members cover $X\times Y$. $\square$ (Tychonoff's theorem extends this to arbitrary products and is equivalent to the axiom of choice; [[Axiom of Choice]].)
 
 > [!example] The product of two Sierpiński spaces has 6 open sets, not 9
-> Sierpiński space $S=\{0,1\}$ has open sets $\varnothing,\{1\},S$. The nine boxes $U\times V$ collapse: every box with $U=\varnothing$ or $V=\varnothing$ is $\varnothing$, leaving the **5** distinct boxes $\{(1,1)\}$, $\{1\}\times S$, $S\times\{1\}$, $S\times S$, $\varnothing$. Their unions add $\{1\}\times S\cup S\times\{1\}=\{(1,0),(0,1),(1,1)\}$, giving **6** open sets (`pa11_numbers.py`), the up-sets of the product order on $\{0,1\}^2$. The subspace topology of $\{(0,1),(1,1)\}\subset S\times S$ has 3 open sets: it is again a Sierpiński space.
+> - Sierpiński space $S=\{0,1\}$ has open sets $\varnothing,\{1\},S$.
+> - The nine boxes $U\times V$ collapse: every box with $U=\varnothing$ or $V=\varnothing$ is $\varnothing$, leaving the **5** distinct boxes $\{(1,1)\}$, $\{1\}\times S$, $S\times\{1\}$, $S\times S$, $\varnothing$.
+> - Their unions add $\{1\}\times S\cup S\times\{1\}=\{(1,0),(0,1),(1,1)\}$, giving **6** open sets (`pa11_numbers.py`), the up-sets of the product order on $\{0,1\}^2$.
+> - The subspace topology of $\{(0,1),(1,1)\}\subset S\times S$ has 3 open sets: it is again a Sierpiński space.
 
 ## 4. Disjoint unions and locality
 <span class="scope-extra-book">extra · book</span> *Lee Lemma A.19, Prop. A.25*
 
-The **disjoint union** $\bigsqcup X_\alpha$ has as open sets those sets whose intersection with every $X_\alpha$ is open; a map out of it is continuous iff its restriction to each piece is. More generally **continuity is local**: $f:X\to Y$ is continuous iff every point has a neighbourhood on which $f$ is continuous. This is why a smooth structure can be checked chart by chart ([[DM02 Smooth Maps and Partitions of Unity]]).
+- The **disjoint union** $\bigsqcup X_\alpha$ has as open sets those sets whose intersection with every $X_\alpha$ is open; a map out of it is continuous iff its restriction to each piece is.
+- More generally **continuity is local**: $f:X\to Y$ is continuous iff every point has a neighbourhood on which $f$ is continuous.
+- This is why a smooth structure can be checked chart by chart ([[DM02 Smooth Maps and Partitions of Unity]]).
 
 ## 5. The quotient topology
 <span class="scope-extra-book">extra · book</span> *Lee Thms. A.27, A.30, A.31; Munkres §22*
 
 > [!intuition] Glue first, ask later
-> Take a space and declare some points to be the same point. The new space has a point for each class. A set of classes is *open* when the union of its classes is open upstairs: the topology is the **finest** one that keeps the gluing map continuous. Closing up an interval end to end gives a circle; gluing the sides of a square gives a torus.
+> - Take a space and declare some points to be the same point. The new space has a point for each class.
+> - A set of classes is *open* when the union of its classes is open upstairs: the topology is the **finest** one that keeps the gluing map continuous.
+> - Closing up an interval end to end gives a circle; gluing the sides of a square gives a torus.
 
 > [!definition] Definition
-> For a surjection $\pi:X\to Y$ the **quotient topology** on $Y$ is $\{V\subseteq Y:\pi^{-1}(V)\text{ open in }X\}$; $\pi$ is then a **quotient map**. For an equivalence relation $\sim$ on $X$ write $X/{\sim}$ for the set of classes with this topology. Every surjective continuous map that is **open** or **closed** is a quotient map (if $\pi^{-1}(V)$ is open then $V=\pi(\pi^{-1}V)$ is open when $\pi$ is open). A quotient map need not be open.
+> - For a surjection $\pi:X\to Y$ the **quotient topology** on $Y$ is $\{V\subseteq Y:\pi^{-1}(V)\text{ open in }X\}$; $\pi$ is then a **quotient map**.
+> - For an equivalence relation $\sim$ on $X$ write $X/{\sim}$ for the set of classes with this topology.
+> - Every surjective continuous map that is **open** or **closed** is a quotient map (if $\pi^{-1}(V)$ is open then $V=\pi(\pi^{-1}V)$ is open when $\pi$ is open).
+> - A quotient map need not be open.
 
 > [!proposition] Characteristic property (passing to the quotient)
 > Let $\pi:X\to Y$ be a quotient map and $g:X\to Z$ constant on each fibre $\pi^{-1}(y)$. Then $g=\hat g\circ\pi$ for a unique $\hat g:Y\to Z$, and $\hat g$ is continuous **iff** $g$ is.
@@ -169,7 +200,12 @@ Two quotient maps with the same fibres give homeomorphic quotients (uniqueness, 
 > * $D^n/\partial D^n\cong S^n$.
 
 > [!example] Real projective space $\mathbb{RP}^n=S^n/(x\sim-x)$ is compact, Hausdorff, second-countable
-> Let $\pi:S^n\to\mathbb{RP}^n$. **Open:** for $U\subseteq S^n$ open, $\pi^{-1}(\pi(U))=U\cup(-U)$ is open. **Second-countable:** if $\mathcal B$ is a countable basis of $S^n$ then $\{\pi(B)\}$ is a basis of the quotient (given $V\ni\pi(x)$ open pick $B\ni x$, $B\subseteq\pi^{-1}V$). **Compact:** continuous image of $S^n$. **Hausdorff:** the relation $R=\{(x,y):y=x\text{ or }y=-x\}$ is closed in $S^n\times S^n$ (the union of the zero sets of $x-y$ and $x+y$), and the criterion below applies. The same space is $(\mathbb R^{n+1}\setminus0)/\mathbb R^\times$, the set of lines through the origin ([[Real Projective Space]]).
+> - Let $\pi:S^n\to\mathbb{RP}^n$.
+> - **Open:** for $U\subseteq S^n$ open, $\pi^{-1}(\pi(U))=U\cup(-U)$ is open.
+> - **Second-countable:** if $\mathcal B$ is a countable basis of $S^n$ then $\{\pi(B)\}$ is a basis of the quotient (given $V\ni\pi(x)$ open pick $B\ni x$, $B\subseteq\pi^{-1}V$).
+> - **Compact:** continuous image of $S^n$.
+> - **Hausdorff:** the relation $R=\{(x,y):y=x\text{ or }y=-x\}$ is closed in $S^n\times S^n$ (the union of the zero sets of $x-y$ and $x+y$), and the criterion below applies.
+> - The same space is $(\mathbb R^{n+1}\setminus0)/\mathbb R^\times$, the set of lines through the origin ([[Real Projective Space]]).
 
 > [!proposition] Hausdorff quotient criterion
 > If $\pi:X\to X/{\sim}$ is **open** and $R=\{(x,x'):x\sim x'\}$ is **closed** in $X\times X$, then $X/{\sim}$ is Hausdorff.
@@ -180,7 +216,11 @@ Two quotient maps with the same fibres give homeomorphic quotients (uniqueness, 
 > **2.** Hence $\pi(U)$ and $\pi(V)$ are disjoint, and open because $\pi$ is open. $\square$
 
 > [!example] The line with two origins: locally Euclidean, second-countable, **not Hausdorff**
-> Let $M=(\mathbb R\times\{1,-1\})/\big((x,1)\sim(x,-1)\ \text{for }x\neq0\big)$ (Lee's Problem 1-1, [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=47|Lee p. 29]]), with two "origins" $0_1=[(0,1)]$ and $0_2=[(0,-1)]$. Each of the two copies of $\mathbb R$ maps homeomorphically onto an open subset of $M$, so $M$ is locally Euclidean, and it is second-countable. But take open sets $U\ni0_1$, $V\ni0_2$: their preimages contain $(-\varepsilon,\varepsilon)\times\{1\}$ and $(-\delta,\delta)\times\{-1\}$; with $c=\min(\varepsilon,\delta)$ the point $[(c/2,1)]=[(c/2,-1)]$ lies in $U\cap V$. The gluing relation on $\mathbb R\times\{\pm1\}$ is **not closed** (points $((x,1),(x,-1))$ with $x\to0$ converge to $((0,1),(0,-1))$, which is not in it), as the criterion predicts. **This is why the definition of a manifold insists on the Hausdorff axiom** ([[DM01 Smooth Manifolds]]).
+> - Let $M=(\mathbb R\times\{1,-1\})/\big((x,1)\sim(x,-1)\ \text{for }x\neq0\big)$ (Lee's Problem 1-1, [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=47|Lee p. 29]]), with two "origins" $0_1=[(0,1)]$ and $0_2=[(0,-1)]$.
+> - Each of the two copies of $\mathbb R$ maps homeomorphically onto an open subset of $M$, so $M$ is locally Euclidean, and it is second-countable.
+> - But take open sets $U\ni0_1$, $V\ni0_2$: their preimages contain $(-\varepsilon,\varepsilon)\times\{1\}$ and $(-\delta,\delta)\times\{-1\}$; with $c=\min(\varepsilon,\delta)$ the point $[(c/2,1)]=[(c/2,-1)]$ lies in $U\cap V$.
+> - The gluing relation on $\mathbb R\times\{\pm1\}$ is **not closed** (points $((x,1),(x,-1))$ with $x\to0$ converge to $((0,1),(0,-1))$, which is not in it), as the criterion predicts.
+> - **This is why the definition of a manifold insists on the Hausdorff axiom** ([[DM01 Smooth Manifolds]]).
 
 > [!pitfall] Quotients of nice spaces can be bad
 > A quotient of a Hausdorff space need not be Hausdorff (above) or even $T_1$ (collapse a non-closed set); a quotient map need not be open; and a continuous bijection out of a quotient is a homeomorphism only under compactness/Hausdorff hypotheses.
@@ -192,7 +232,8 @@ Two quotient maps with the same fibres give homeomorphic quotients (uniqueness, 
 > If $f:X\to Y$ is continuous, $X$ compact and $Y$ Hausdorff, then $f$ is **closed**. Consequently a continuous bijection $X\to Y$ is a homeomorphism, and a continuous injection is an embedding.
 
 > [!proof] Proof · Closed Map Lemma
-> A closed $C\subseteq X$ is compact; $f(C)$ is compact in the Hausdorff space $Y$, hence closed. A closed continuous bijection has continuous inverse because $(f^{-1})^{-1}(C)=f(C)$. $\square$
+> - A closed $C\subseteq X$ is compact; $f(C)$ is compact in the Hausdorff space $Y$, hence closed. A closed continuous bijection has continuous inverse because $(f^{-1})^{-1}(C)=f(C)$.
+> - $\square$
 
 This is the engine behind "$[0,1]/(0\sim1)\cong S^1$", behind "compact submanifolds are embedded" ([[DM05 Immersions, Embeddings, Submersions and Coverings]]), and it explains why both counterexamples in §2 have a **non-compact** domain.
 

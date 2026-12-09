@@ -15,10 +15,15 @@ tags: [subject/climate, type/concept, taught, src/argha, src/suhas-pre, status/d
 > 🟢 **taught:** definition, typical values, effect on $T_e$ (Argha L3) · 🔵 **extra:** the $\Delta T_e$ rule of thumb
 
 > [!definition] Definition
-> The **albedo** $\alpha$ is the fraction of incident shortwave (solar) radiation that is reflected back to space (or from a surface) without being absorbed: $\alpha=\dfrac{\text{reflected}}{\text{incident}}\in[0,1]$.
+> The **albedo** $\alpha$ is the fraction of incident shortwave (solar) radiation that is reflected back to space (or from a surface) without being absorbed:
+>
+> $$
+> \alpha=\dfrac{\text{reflected}}{\text{incident}}\in[0,1].
+> $$
 
 > [!intuition] In one picture
-> Albedo is the planet's *paint job*. A white roof stays cool in the sun, a black roof gets hot: the same sunlight, a different fraction kept. A 1 % change in how much sunlight is reflected moves the planet by about 1 K, so small changes in ice, cloud or vegetation matter.
+> - Albedo is the planet's *paint job*. A white roof stays cool in the sun, a black roof gets hot: the same sunlight, a different fraction kept.
+> - A 1 % change in how much sunlight is reflected moves the planet by about 1 K, so small changes in ice, cloud or vegetation matter.
 
 - **Bond albedo** (all wavelengths, all angles): the one that enters the energy balance. Earth: $\alpha\approx0.30$ (NASA lists 0.294; see [[CL03 Radiation and Planetary Energy Balance]] for why the 3rd digit matters).
 - **Surface** vs **planetary (top-of-atmosphere)** albedo: the planetary value includes clouds, aerosol and atmospheric scattering, and is the global mean of a strongly varying field: highest over polar regions and bright cloud decks, lowest over tropical oceans.

@@ -16,7 +16,10 @@ tags: [subject/landscapes, type/concept, extra/beyond, src/book, src/own-notes, 
 > 🟡 **Extra · book** (the idea, A&A = Anderson and Anderson, *Geomorphology* (PDF page = printed page + 18). Ch. 16, printed pp.513-514) and 🔵 **extra · beyond** (the linear analysis, [[LS27 Coasts Beaches Deltas and Rocky Shores]] §3.1).
 
 > [!definition] Definition and key results
-> $\partial_ty=\kappa\,\partial_x^2y$, $\kappa=2Q_0\cos2\alpha_0/D$: positive below $45^\circ$, negative above. $Q_0=10^6$ m³/yr, $D=10$ m, $15^\circ$: 1.7e5 m²/yr, a 10 km bump decays in 15 yr; $60^\circ$: $-10^5$, a 10 km bump grows with e-fold time 25 yr. Checked against the full nonlinear flux (0.7104, 1.2182 in 20 yr). Ill-posed at short wavelengths; shadowing sets the minimum scale. Carolina capes $\sim150$ km apart.
+> - $\partial_ty=\kappa\,\partial_x^2y$, $\kappa=2Q_0\cos2\alpha_0/D$: positive below $45^\circ$, negative above.
+> - $Q_0=10^6$ m³/yr, $D=10$ m, $15^\circ$: 1.7e5 m²/yr, a 10 km bump decays in 15 yr; $60^\circ$: $-10^5$, a 10 km bump grows with e-fold time 25 yr.
+> - Checked against the full nonlinear flux (0.7104, 1.2182 in 20 yr). Ill-posed at short wavelengths; shadowing sets the minimum scale.
+> - Carolina capes $\sim150$ km apart.
 
 > [!intuition] In one picture
 > Low-angle waves smooth a coast; high-angle waves make every bump grow into a cape or a spit.

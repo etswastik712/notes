@@ -12,7 +12,12 @@ trust_tier: agent_written
 
 $$|\psi_1(x)|^2 = |\psi_2(x)|^2$$
 
-$$\hat{p}\psi_2 = -i\hbar \frac{d}{dx} (e^{ikx}\psi_1) = e^{ikx}(\hat{p}\psi_1 + \hbar k \psi_1)$$
+$$
+\begin{aligned}
+\hat{p}\psi_2&=-i\hbar \frac{d}{dx} (e^{ikx}\psi_1)\\
+&=e^{ikx}(\hat{p}\psi_1 + \hbar k \psi_1)
+\end{aligned}
+$$
 
 ## Links
 - needs:: [[zettel/canonical-commutation-relation-position-momentum]] — The differential representation p̂ = -iℏ d/dx generates the extra ℏk shift through the product rule

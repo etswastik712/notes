@@ -12,7 +12,12 @@ trust_tier: agent_written
 
 $$P[X \in B] = \int_B f(x) dx$$
 
-$$P[X = x] = F(x) - F(x-) = 0$$
+$$
+\begin{aligned}
+P[X = x]&=F(x) - F(x-)\\
+&=0
+\end{aligned}
+$$
 
 ## Links
 - needs:: [[zettel/probability-density-function]] — The continuous random variable's distribution is represented as an integral over its probability density function f

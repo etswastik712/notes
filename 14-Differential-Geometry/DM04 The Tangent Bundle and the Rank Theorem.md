@@ -18,7 +18,10 @@ tags: [subject/diff-geometry, type/chapter, taught, extra/book, extra/beyond, sr
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!warning] What the lecture source says
-> The tangent bundle is MT3184 **week 3** (Aug 17–21, slide DG8: **readable**: Chart Lemma, Prop 3.18, vector fields, the Hairy Ball statement); the rank theorems are **week 4** (Aug 24–28, slide DG11: **readable**: Thm 4.12, Thm 4.14, the linear-algebra model, nowhere dense sets, the Baire Category Theorem) and week 5 (DG12). Sources: [[mt3184-differential-geometry-and-lie-groups/2026-08-20-august-17-21|Aug 17–21 note]], [[mt3184-differential-geometry-and-lie-groups/2026-08-27-august-24-28|Aug 24–28 note]], [[mt3184-differential-geometry-and-lie-groups/2026-08-20-hw3|HW3]] Q2–Q3, [[mt3184-differential-geometry-and-lie-groups/2026-08-27-hw4|HW4]] Q1, Q4. Book: Lee Ch. 3 (§ The Tangent Bundle) and Ch. 4 (§ Maps of Constant Rank), [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=84|Lee pp. 65–70]] and [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=95|pp. 77–84]] (printed page = PDF page − 18). The slide's proof of the Global Rank Theorem is only an outline in the OCR (surjective case); the injective and bijective cases are completed here from the standard argument.
+> - The tangent bundle is MT3184 **week 3** (Aug 17–21, slide DG8: **readable**: Chart Lemma, Prop 3.18, vector fields, the Hairy Ball statement); the rank theorems are **week 4** (Aug 24–28, slide DG11: **readable**: Thm 4.12, Thm 4.14, the linear-algebra model, nowhere dense sets, the Baire Category Theorem) and week 5 (DG12).
+> - Sources: [[mt3184-differential-geometry-and-lie-groups/2026-08-20-august-17-21|Aug 17–21 note]], [[mt3184-differential-geometry-and-lie-groups/2026-08-27-august-24-28|Aug 24–28 note]], [[mt3184-differential-geometry-and-lie-groups/2026-08-20-hw3|HW3]] Q2–Q3, [[mt3184-differential-geometry-and-lie-groups/2026-08-27-hw4|HW4]] Q1, Q4.
+> - Book: Lee Ch. 3 (§ The Tangent Bundle) and Ch. 4 (§ Maps of Constant Rank), [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=84|Lee pp. 65–70]] and [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=95|pp. 77–84]] (printed page = PDF page − 18).
+> - The slide's proof of the Global Rank Theorem is only an outline in the OCR (surjective case); the injective and bijective cases are completed here from the standard argument.
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
 > 🟢 **In syllabus (taught: DG8, DG11, HW3, HW4)**
@@ -37,7 +40,9 @@ tags: [subject/diff-geometry, type/chapter, taught, extra/book, extra/beyond, sr
 > - prove the **Global Rank Theorem** (surjective $\Rightarrow$ submersion, injective $\Rightarrow$ immersion, bijective $\Rightarrow$ diffeomorphism) using **Baire**.
 
 > [!intuition] The one-sentence story
-> All the tangent spaces of $M$, glued together, form a new manifold $TM$ of dimension $2n$ (a point is "a position $p$ and a velocity $v$ there"): the *phase space* of motion on $M$. A smooth map $F$ then has a smooth differential $dF:TM\to TN$. If the rank of $dF_p$ is the same $r$ at every point, $F$ is, in suitable coordinates on both sides, the standard map $(x^1,\dots,x^m)\mapsto(x^1,\dots,x^r,0,\dots,0)$; the global consequences (a surjective constant-rank map must be a submersion, an injective one an immersion) are the engine of the whole theory of Lie groups.
+> - All the tangent spaces of $M$, glued together, form a new manifold $TM$ of dimension $2n$ (a point is "a position $p$ and a velocity $v$ there"): the *phase space* of motion on $M$.
+> - A smooth map $F$ then has a smooth differential $dF:TM\to TN$.
+> - If the rank of $dF_p$ is the same $r$ at every point, $F$ is, in suitable coordinates on both sides, the standard map $(x^1,\dots,x^m)\mapsto(x^1,\dots,x^r,0,\dots,0)$; the global consequences (a surjective constant-rank map must be a submersion, an injective one an immersion) are the engine of the whole theory of Lie groups.
 
 ```mermaid
 flowchart LR
@@ -72,22 +77,35 @@ flowchart LR
 > **3.** So $TM$ is a smooth $2n$-manifold with the $\tilde\varphi_\alpha$ as charts, and $\pi$ is smooth since in these charts it is $(x;v)\mapsto x$. $\square$
 
 > [!example] $TS^1$, with the transition checked
-> In the stereographic charts of the circle (coordinate $w$ from the north pole, $1/w$ from the south pole), a tangent vector $v\,\partial/\partial w$ becomes $-(v/w^2)\,\partial/\partial\tilde w$ in the other chart, so $\tilde\varphi_S\tilde\varphi_N^{-1}(w;v)=(1/w;\,-v/w^2)$. Check on the circle: for $(w,v)=(1.70,0.90)$ the formula gives $(0.588235,\,-0.311419)$ and differentiating $\psi_S\circ\psi_N^{-1}(w+tv)$ numerically gives the same pair (`dm_numbers.py`, DM04). In fact $TS^1\cong S^1\times\mathbb R$ (figure A): the rotation field $\partial_\theta$ is a global nowhere-zero vector field.
+> - In the stereographic charts of the circle (coordinate $w$ from the north pole, $1/w$ from the south pole), a tangent vector $v\,\partial/\partial w$ becomes $-(v/w^2)\,\partial/\partial\tilde w$ in the other chart, so
+>
+>   $$
+>   \tilde\varphi_S\tilde\varphi_N^{-1}(w;v)=(1/w;\,-v/w^2).
+>   $$
+> - Check on the circle: for $(w,v)=(1.70,0.90)$ the formula gives $(0.588235,\,-0.311419)$ and differentiating $\psi_S\circ\psi_N^{-1}(w+tv)$ numerically gives the same pair (`dm_numbers.py`, DM04).
+> - In fact $TS^1\cong S^1\times\mathbb R$ (figure A): the rotation field $\partial_\theta$ is a global nowhere-zero vector field.
 
 > [!key] The global differential (Lee Prop. 3.21)
 > For a smooth $F:M\to N$ the map $dF:TM\to TN$, $dF(v)=dF_p(v)$ for $v\in T_pM$, is smooth: in natural charts it reads $(x;v)\mapsto(\widehat F(x);\,D\widehat F(x)v)$. It satisfies $d(G\circ F)=dG\circ dF$, so $T$ is a **functor** from smooth manifolds to smooth manifolds.
 
-**Vector fields and frames.** A **vector field** is a smooth map $X:M\to TM$ with $\pi\circ X=\mathrm{id}_M$ (a *section* of $\pi$): in a chart $X=\sum X^i\partial/\partial x^i$ with smooth components $X^i$ (DG8, [[DM10 Vector Fields and Lie Brackets]]). A **local frame** on $U$ is $n$ vector fields $E_1,\dots,E_n$ forming a basis of $T_pM$ at each $p\in U$; a **global frame** exists iff $M$ is **parallelizable**. In that case $TM\cong M\times\mathbb R^n$ (HW4 Q4): the map $(p,c)\mapsto\sum c^iE_i(p)$ is a smooth bijection that is linear on fibres with inverse $v\mapsto(\pi(v),\text{components of }v\text{ in the frame})$, smooth because the components are smooth.
+- **Vector fields and frames.** A **vector field** is a smooth map $X:M\to TM$ with $\pi\circ X=\mathrm{id}_M$ (a *section* of $\pi$): in a chart $X=\sum X^i\partial/\partial x^i$ with smooth components $X^i$ (DG8, [[DM10 Vector Fields and Lie Brackets]]).
+- A **local frame** on $U$ is $n$ vector fields $E_1,\dots,E_n$ forming a basis of $T_pM$ at each $p\in U$; a **global frame** exists iff $M$ is **parallelizable**.
+- In that case $TM\cong M\times\mathbb R^n$ (HW4 Q4): the map $(p,c)\mapsto\sum c^iE_i(p)$ is a smooth bijection that is linear on fibres with inverse $v\mapsto(\pi(v),\text{components of }v\text{ in the frame})$, smooth because the components are smooth.
 
 > [!example] A vector field on $S^2$ with exactly one zero (HW3 Q3), in closed form
 > Take the constant field $X=\partial/\partial u^1$ on $\mathbb R^2$ and let $Y=(\varphi^{-1})_*X$ on $U=S^2\setminus\{N\}$, where $\varphi=\psi_1$ is the stereographic chart from $N$. In the chart $\psi=\psi_2$ the Jacobian of the transition $\tilde u=u/|u|^2$ applied to $e_1$ gives, after substituting $u=\tilde u/|\tilde u|^2$,
 > $$\widetilde Y(\tilde u)=\big(\tilde u_2^2-\tilde u_1^2,\ -2\tilde u_1\tilde u_2\big),\qquad|\widetilde Y|=|\tilde u|^2 .$$
-> This is a **polynomial** in $\tilde u$ (so it extends smoothly across $\tilde u=0$, i.e. over $N$, by $Y_N=0$) and it vanishes **only at $\tilde u=0$**, the north pole. Numerically the pushforward $(\psi\circ\varphi^{-1})_*e_1$ agrees with this formula at 500 random points to $4\times10^{-10}$ (figure B). So $S^2$ has a smooth vector field with exactly one zero; by the **Hairy Ball Theorem** (stated in DG8, not proved: $S^n$ has a nowhere-vanishing vector field iff $n$ is odd) it cannot have none, so $S^2$ is **not** parallelizable. By contrast Lie groups are ([[DM11 The Lie Algebra of a Lie Group]]): $S^1$, $S^3=SU(2)$ and, as an exception without a group structure, $S^7$ are parallelizable.
+> - This is a **polynomial** in $\tilde u$ (so it extends smoothly across $\tilde u=0$, i.e. over $N$, by $Y_N=0$) and it vanishes **only at $\tilde u=0$**, the north pole.
+> - Numerically the pushforward $(\psi\circ\varphi^{-1})_*e_1$ agrees with this formula at 500 random points to $4\times10^{-10}$ (figure B).
+> - So $S^2$ has a smooth vector field with exactly one zero; by the **Hairy Ball Theorem** (stated in DG8, not proved: $S^n$ has a nowhere-vanishing vector field iff $n$ is odd) it cannot have none, so $S^2$ is **not** parallelizable.
+> - By contrast Lie groups are ([[DM11 The Lie Algebra of a Lie Group]]): $S^1$, $S^3=SU(2)$ and, as an exception without a group structure, $S^7$ are parallelizable.
 
 ## 2. Rank, immersions, submersions, and the inverse function theorem
 <span class="scope-taught">taught</span> *Source: DG11, DG12* · <span class="scope-extra-book">extra · book</span> *Lee Prop. 4.1, Thm 4.5, Prop. 4.6*
 
-The **rank** of a smooth map $F$ at $p$ is $\operatorname{rank}dF_p$ (the rank of the Jacobian in any charts). $F$ has **constant rank** $r$ if the rank is $r$ at every point. It is an **immersion** if $dF_p$ is injective for all $p$ (rank $=m=\dim M$), a **submersion** if $dF_p$ is surjective for all $p$ (rank $=n=\dim N$), and a **local diffeomorphism** if every point has a neighbourhood mapped diffeomorphically onto an open set.
+- The **rank** of a smooth map $F$ at $p$ is $\operatorname{rank}dF_p$ (the rank of the Jacobian in any charts).
+- $F$ has **constant rank** $r$ if the rank is $r$ at every point.
+- It is an **immersion** if $dF_p$ is injective for all $p$ (rank $=m=\dim M$), a **submersion** if $dF_p$ is surjective for all $p$ (rank $=n=\dim N$), and a **local diffeomorphism** if every point has a neighbourhood mapped diffeomorphically onto an open set.
 
 > [!theorem] Inverse Function Theorem for manifolds (Lee Thm 4.5)
 > If $F:M\to N$ is smooth and $dF_p$ is an isomorphism, then $F$ restricts to a diffeomorphism of a neighbourhood of $p$ onto a neighbourhood of $F(p)$. Hence $F$ is a local diffeomorphism iff $dF_p$ is an isomorphism for all $p$.
@@ -96,7 +114,9 @@ The **rank** of a smooth map $F$ at $p$ is $\operatorname{rank}dF_p$ (the rank o
 > In charts $\widehat F=\psi F\varphi^{-1}$ has invertible Jacobian at $\varphi(p)$ ($dF_p$ is represented by it); apply the Euclidean IFT ([[PA13 The Derivative and the Inverse Function Theorem]] §4) and compose with the chart diffeomorphisms. $\square$
 
 > [!example] Rank can jump
-> $F(x)=x^2$ on $\mathbb R$ has rank $1$ except at $0$ (rank $0$). The height function $z:S^2\to\mathbb R$ has $dz\neq0$ except at the two poles: in the stereographic chart $z=(|w|^2-1)/(|w|^2+1)$ and $|\nabla z|=4|w|/(|w|^2+1)^2$, numerically $0,\ 4.0\times10^{-3},\ 1.0,\ 4.0\times10^{-9}$ at $|w|=0,\,10^{-3},\,1,\,10^3$: rank $0$ at the poles, rank $1$ elsewhere. The rank theorem below needs **constant** rank.
+> - $F(x)=x^2$ on $\mathbb R$ has rank $1$ except at $0$ (rank $0$).
+> - The height function $z:S^2\to\mathbb R$ has $dz\neq0$ except at the two poles: in the stereographic chart $z=(|w|^2-1)/(|w|^2+1)$ and $|\nabla z|=4|w|/(|w|^2+1)^2$, numerically $0,\ 4.0\times10^{-3},\ 1.0,\ 4.0\times10^{-9}$ at $|w|=0,\,10^{-3},\,1,\,10^3$: rank $0$ at the poles, rank $1$ elsewhere.
+> - The rank theorem below needs **constant** rank.
 
 ## 3. The Rank Theorem
 <span class="scope-taught">taught</span> *Source: DG11 (Thm 4.12 and the linear-algebra model)* · <span class="scope-extra-book">extra · book</span> *Lee Thm 4.12, Cor. 4.13*
@@ -106,19 +126,31 @@ The **rank** of a smooth map $F$ at $p$ is $\operatorname{rank}dF_p$ (the rank o
 > $$\psi\circ F\circ\varphi^{-1}(x^1,\dots,x^r,x^{r+1},\dots,x^m)=(x^1,\dots,x^r,0,\dots,0).$$
 
 > [!intuition] The linear-algebra model (DG11)
-> A linear map $A:\mathbb R^m\to\mathbb R^n$ of rank $r$ has a basis $v_1,\dots,v_m$ of $\mathbb R^m$ ($v_{r+1},\dots,v_m$ a basis of $\ker A$, extended by $v_1,\dots,v_r$) such that $Av_1,\dots,Av_r$ are independent; extending these to a basis of $\mathbb R^n$ makes $A=\begin{pmatrix}I_r&0\\0&0\end{pmatrix}$. The Rank Theorem says a *nonlinear* constant-rank map has the same normal form after nonlinear coordinate changes. **Constancy of the rank** is exactly what lets the coordinates be chosen uniformly in a neighbourhood.
+> - A linear map $A:\mathbb R^m\to\mathbb R^n$ of rank $r$ has a basis $v_1,\dots,v_m$ of $\mathbb R^m$ ($v_{r+1},\dots,v_m$ a basis of $\ker A$, extended by $v_1,\dots,v_r$) such that $Av_1,\dots,Av_r$ are independent; extending these to a basis of $\mathbb R^n$ makes $A=\begin{pmatrix}I_r&0\\0&0\end{pmatrix}$.
+> - The Rank Theorem says a *nonlinear* constant-rank map has the same normal form after nonlinear coordinate changes.
+> - **Constancy of the rank** is exactly what lets the coordinates be chosen uniformly in a neighbourhood.
 
 > [!proof]- Proof: reduce to the Euclidean theorem
 > **1.** Choose smooth charts $(U_0,\varphi_0)$ centred at $p$ and $(V_0,\psi_0)$ centred at $F(p)$ with $F(U_0)\subseteq V_0$ (shrink $U_0$ using continuity).
 >
-> **2.** The coordinate representation $\widehat F_0=\psi_0F\varphi_0^{-1}$ is a smooth map of constant rank $r$ on the open set $\varphi_0(U_0)\subseteq\mathbb R^m$. By the Euclidean Constant Rank Theorem ([[PA13 The Derivative and the Inverse Function Theorem]] §6) there are diffeomorphisms $\Phi$ (near $0\in\mathbb R^m$) and $\Psi$ (near $0\in\mathbb R^n$) with $\Psi\widehat F_0\Phi^{-1}(x)=(x^1,\dots,x^r,0,\dots,0)$.
+> **2.** The coordinate representation $\widehat F_0=\psi_0F\varphi_0^{-1}$ is a smooth map of constant rank $r$ on the open set $\varphi_0(U_0)\subseteq\mathbb R^m$.
+>
+> By the Euclidean Constant Rank Theorem ([[PA13 The Derivative and the Inverse Function Theorem]] §6) there are diffeomorphisms $\Phi$ (near $0\in\mathbb R^m$) and $\Psi$ (near $0\in\mathbb R^n$) with
+>
+> $$
+> \Psi\widehat F_0\Phi^{-1}(x)=(x^1,\dots,x^r,0,\dots,0).
+> $$
 >
 > **3.** Put $\varphi=\Phi\circ\varphi_0$, $\psi=\Psi\circ\psi_0$ on suitable neighbourhoods: these are **smooth charts** (their transitions with the charts of the smooth structure are the diffeomorphisms $\Phi,\Psi$ composed with transitions) and $\psi F\varphi^{-1}$ is the normal form. $\square$
 
-**Two extreme cases.** *Submersion* ($r=n$): in suitable charts $F(x^1,\dots,x^m)=(x^1,\dots,x^n)$, a **projection**. *Immersion* ($r=m$): $F(x^1,\dots,x^m)=(x^1,\dots,x^m,0,\dots,0)$, an **inclusion**. **Corollary (Lee 4.13):** a smooth map is a submersion (resp. immersion) iff it is locally a projection (resp. inclusion).
+- **Two extreme cases.** *Submersion* ($r=n$): in suitable charts $F(x^1,\dots,x^m)=(x^1,\dots,x^n)$, a **projection**.
+- *Immersion* ($r=m$): $F(x^1,\dots,x^m)=(x^1,\dots,x^m,0,\dots,0)$, an **inclusion**.
+- **Corollary (Lee 4.13):** a smooth map is a submersion (resp. immersion) iff it is locally a projection (resp. inclusion).
 
 > [!example] The normal form, checked
-> $F(u,v)=(u+v,(u+v)^2):\mathbb R^2\to\mathbb R^2$ has rank $1$ at all 200 sampled points (rows of $DF$ proportional). With $\varphi(u,v)=(u+v,v)$ and $\psi(a,b)=(a,b-a^2)$: $\psi\circ F\circ\varphi^{-1}(s,t)=(s,0)$, verified to $9\times10^{-16}$ at 200 random points (figure C). The fibres $\{u+v=c\}$ are lines and the image is the parabola $b=a^2$: a *rank-one map collapses each line to a point.*
+> - $F(u,v)=(u+v,(u+v)^2):\mathbb R^2\to\mathbb R^2$ has rank $1$ at all 200 sampled points (rows of $DF$ proportional).
+> - With $\varphi(u,v)=(u+v,v)$ and $\psi(a,b)=(a,b-a^2)$: $\psi\circ F\circ\varphi^{-1}(s,t)=(s,0)$, verified to $9\times10^{-16}$ at 200 random points (figure C).
+> - The fibres $\{u+v=c\}$ are lines and the image is the parabola $b=a^2$: a *rank-one map collapses each line to a point.*
 
 ## 4. The Global Rank Theorem
 <span class="scope-taught">taught</span> *Source: DG11 (statement and the surjective case outline), DG12 (restated)* · <span class="scope-extra-book">extra · book</span> *Lee Thm 4.14; Thm A.58 (Baire)*
@@ -142,7 +174,10 @@ The **rank** of a smooth map $F$ at $p$ is $\operatorname{rank}dF_p$ (the rank o
 > *(c) Bijective $\Rightarrow$ diffeomorphism.* By (a) and (b) $r=n=m$, so $dF_p$ is an isomorphism for all $p$; by the Inverse Function Theorem $F$ is a local diffeomorphism, and a bijective local diffeomorphism has smooth inverse (locally the inverse is the local inverse). $\square$
 
 > [!pitfall] Constancy of the rank is essential
-> $x\mapsto x^3:\mathbb R\to\mathbb R$ is a smooth bijection whose rank drops to $0$ at $x=0$: it is not a diffeomorphism. $t\mapsto(t^2,t^3)$ is an injective smooth map $\mathbb R\to\mathbb R^2$ with a rank-$0$ point at $t=0$; its image is a cusp, not a submanifold. In both cases the rank is **not constant**, so the theorem does not apply. The theorem is used in [[DM05 Immersions, Embeddings, Submersions and Coverings]] and, crucially, for **Lie group homomorphisms**, which always have constant rank ([[DM08 Lie Groups]], Thm 7.5): a bijective Lie group homomorphism is an isomorphism.
+> - $x\mapsto x^3:\mathbb R\to\mathbb R$ is a smooth bijection whose rank drops to $0$ at $x=0$: it is not a diffeomorphism.
+> - $t\mapsto(t^2,t^3)$ is an injective smooth map $\mathbb R\to\mathbb R^2$ with a rank-$0$ point at $t=0$; its image is a cusp, not a submanifold.
+> - In both cases the rank is **not constant**, so the theorem does not apply.
+> - The theorem is used in [[DM05 Immersions, Embeddings, Submersions and Coverings]] and, crucially, for **Lie group homomorphisms**, which always have constant rank ([[DM08 Lie Groups]], Thm 7.5): a bijective Lie group homomorphism is an isomorphism.
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: Regular level sets: when f = c is a submanifold

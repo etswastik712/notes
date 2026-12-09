@@ -16,7 +16,8 @@ tags: [subject/qm, type/concept, taught, extra/beyond, src/lecture-notes, src/ow
 > 🟢 **taught (as the identity $\int f^*\hat a_+g=\int(\hat a_-f)^*g$):** [[Harmonic_oscillator.pdf#page=9|lecture p.9]]. · 🔵 **extra · beyond:** the general definition and rules.
 
 > [!definition] Definition
-> $\langle\phi|\hat A\psi\rangle=\langle\hat A^\dagger\phi|\psi\rangle$ for all $\phi,\psi$. For matrices $(A^\dagger)_{mn}=A_{nm}^*$. $\hat A$ is **Hermitian** if $\hat A^\dagger=\hat A$.
+> - $\langle\phi|\hat A\psi\rangle=\langle\hat A^\dagger\phi|\psi\rangle$ for all $\phi,\psi$. For matrices $(A^\dagger)_{mn}=A_{nm}^*$.
+> - $\hat A$ is **Hermitian** if $\hat A^\dagger=\hat A$.
 
 > [!intuition] In one picture
 > For matrices: transpose and conjugate. For operators: the thing that can be moved to the other side of a bracket at the cost of a dagger.
@@ -25,7 +26,16 @@ tags: [subject/qm, type/concept, taught, extra/beyond, src/lecture-notes, src/ow
 $(\hat A\hat B)^\dagger=\hat B^\dagger\hat A^\dagger$, $(c\hat A)^\dagger=c^*\hat A^\dagger$, $(\hat A^\dagger)^\dagger=\hat A$. A commutator of Hermitian operators is **anti-Hermitian**: $[\hat A,\hat B]^\dagger=[\hat B,\hat A]=-[\hat A,\hat B]$, so $i[\hat A,\hat B]$ is Hermitian (consistent with $[\hat x,\hat p]=i\hbar$).
 
 ## The oscillator
-$\hat x,\hat p$ Hermitian and $\hat a=(m\omega\hat x+i\hat p)/\sqrt{2\hbar m\omega}$ give $\hat a^\dagger=(m\omega\hat x-i\hat p)/\sqrt{2\hbar m\omega}=\hat a_+$. The lecture proves $\int f^*\hat a_+g=\int(\hat a_-f)^*g$ by integrating by parts with vanishing boundary terms. So $\hat N=\hat a^\dagger\hat a$ is Hermitian and $\|\hat a\psi\|^2=\langle\psi|\hat a^\dagger\hat a|\psi\rangle=\langle N\rangle\ge0$, which is why $\hat a\psi_0=0$.
+- $\hat x,\hat p$ Hermitian and $\hat a=(m\omega\hat x+i\hat p)/\sqrt{2\hbar m\omega}$ give
+
+  $$
+  \begin{aligned}
+  \hat a^\dagger&=(m\omega\hat x-i\hat p)/\sqrt{2\hbar m\omega}\\
+  &=\hat a_+
+  \end{aligned}.
+  $$
+- The lecture proves $\int f^*\hat a_+g=\int(\hat a_-f)^*g$ by integrating by parts with vanishing boundary terms.
+- So $\hat N=\hat a^\dagger\hat a$ is Hermitian and $\|\hat a\psi\|^2=\langle\psi|\hat a^\dagger\hat a|\psi\rangle=\langle N\rangle\ge0$, which is why $\hat a\psi_0=0$.
 
 > [!pitfall] Hermitian is not the same as real
 > $\hat p=-i\hbar\,\mathrm d/\mathrm dx$ has an $i$ and is Hermitian; $\mathrm d/\mathrm dx$ alone is anti-Hermitian. Boundary terms must vanish for the integration by parts.

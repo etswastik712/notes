@@ -16,7 +16,13 @@ tags: [subject/diff-geometry, type/concept, taught, src/lecture-notes, src/book,
 > 🟢 **taught:** slide DG11; [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=99|Lee Thm 4.12, p. 81]].
 
 > [!theorem] Theorem · Rank Theorem
-> $F:M^m\to N^n$ smooth of constant rank $r$ $\Rightarrow$ around each $p$ there are charts centred at $p$ and $F(p)$ with $\psi\circ F\circ\varphi^{-1}(x^1,\dots,x^m)=(x^1,\dots,x^r,0,\dots,0)$. Submersion $\Leftrightarrow$ locally a projection; immersion $\Leftrightarrow$ locally an inclusion.
+> $F:M^m\to N^n$ smooth of constant rank $r$ $\Rightarrow$ around each $p$ there are charts centred at $p$ and $F(p)$ with
+>
+> $$
+> \psi\circ F\circ\varphi^{-1}(x^1,\dots,x^m)=(x^1,\dots,x^r,0,\dots,0).
+> $$
+>
+> Submersion $\Leftrightarrow$ locally a projection; immersion $\Leftrightarrow$ locally an inclusion.
 
 > [!intuition] In one picture
 > A map of constant rank is, in suitable coordinates on source and target, the plain map that keeps $r$ coordinates and zeroes the rest.

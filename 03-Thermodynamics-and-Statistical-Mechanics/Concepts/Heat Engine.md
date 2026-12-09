@@ -27,7 +27,7 @@ tags: [subject/thermo, type/concept, taught, src/lecture-notes, status/draft, sr
 > A device that takes heat from a hot source, turns part of it into work and must dump the rest cold.
 
 ## Numbers
-$500$ K / $300$ K: $\eta_{\max}=0.40$. Power plant $800$ K / $300$ K: $0.625$ (real $0.33$–$0.40$). Rectangular $PV$ loop of $1013$ J per cycle ($1$ to $2$ atm, $10$ to $20$ L) must run clockwise to be an engine.
+- $500$ K / $300$ K: $\eta_{\max}=0.40$. Power plant $800$ K / $300$ K: $0.625$ (real $0.33$–$0.40$). Rectangular $PV$ loop of $1013$ J per cycle ($1$ to $2$ atm, $10$ to $20$ L) must run clockwise to be an engine.
 
 > [!pitfall] 100 % is impossible
 > Even without friction a cyclic engine must reject heat; the limit is set by the two temperatures, not by engineering.

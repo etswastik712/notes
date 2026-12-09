@@ -13,7 +13,8 @@ tags: [subject/thermo, type/concept, src/book, src/own-notes, status/draft]
 > Chapman and Cowling (1939), recalled; checked against data in [[SM04 Kinetic Theory and the Boltzmann Equation]] §10.3.
 
 > [!result] Key facts
-> First approximation, hard spheres: $\eta=\frac5{16}\frac{\sqrt{mk_BT/\pi}}{d^2}$, $\kappa=\frac{15}4\frac{k_B}m\eta$, $D_{\rm self}=\frac65\frac\eta\rho$, $\mathrm{Pr}=\frac23$. The elementary estimate $\frac13nm\bar v\lambda$ has coefficient $0.2122$ instead of $0.3125$ (32 % low). Real gases: $\eta\propto T^{0.66\text{–}0.7}$ (soft repulsion), not $\sqrt T$.
+> - First approximation, hard spheres: $\eta=\frac5{16}\frac{\sqrt{mk_BT/\pi}}{d^2}$, $\kappa=\frac{15}4\frac{k_B}m\eta$, $D_{\rm self}=\frac65\frac\eta\rho$, $\mathrm{Pr}=\frac23$.
+> - The elementary estimate $\frac13nm\bar v\lambda$ has coefficient $0.2122$ instead of $0.3125$ (32 % low). Real gases: $\eta\propto T^{0.66\text{–}0.7}$ (soft repulsion), not $\sqrt T$.
 
 > [!intuition] In one picture
 > Solve the Boltzmann equation order by order in $\tau_\times/\tau_U$ around the local Maxwellian, with the exact linearised collision operator instead of a single relaxation time.

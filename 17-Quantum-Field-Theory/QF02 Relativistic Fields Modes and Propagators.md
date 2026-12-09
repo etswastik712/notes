@@ -22,7 +22,8 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
 > [!intuition] Starting point
-> A real scalar assigns one number to each event. Two observers can give that event different coordinates and still agree on the number. We want an equation that predicts the same reading in both descriptions. In this chapter $c=1$ so the time axis is measured in length units.
+> - A real scalar assigns one number to each event. Two observers can give that event different coordinates and still agree on the number.
+> - We want an equation that predicts the same reading in both descriptions. In this chapter $c=1$ so the time axis is measured in length units.
 
 > [!key] After this chapter you can
 > - Build a Lorentz scalar from field gradients.
@@ -30,7 +31,9 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 > - Distinguish the group velocity of a packet from the phase velocity of a crest.
 
 > [!definition] Definition · Real scalar and source
-> A scalar assigns one real number to an event independent of which inertial frame labels it. A source $J$ prescribes an external drive. A Green function is the response of a linear equation to a unit impulse.
+> - A scalar assigns one real number to an event independent of which inertial frame labels it.
+> - A source $J$ prescribes an external drive.
+> - A Green function is the response of a linear equation to a unit impulse.
 
 > [!model] Model · Free relativistic field
 > Choose a local action quadratic in the field and its first derivatives, invariant under Lorentz transformations when the source transforms with the field. A positive mass squared gives stable oscillations about zero.
@@ -43,13 +46,16 @@ The string singles out its rest frame. Build the simplest relativistic field by 
 $$
 S=\int d^4x\,\left(\tfrac12\partial_\mu\phi\,\partial^\mu\phi-\tfrac12m^2\phi^2+J\phi\right).
 $$
-$J$ is an external scalar source. Its profile plays the role of a driving force. The coupled action is covariant if $J$ transforms with the coordinates, even though a chosen source profile can break the symmetries of a specific system.
+- $J$ is an external scalar source. Its profile plays the role of a driving force.
+- The coupled action is covariant if $J$ transforms with the coordinates, even though a chosen source profile can break the symmetries of a specific system.
 
 Vary $\phi$ using [[Field Euler–Lagrange Equation]]. The derivative term becomes $-\Box\phi\,\delta\phi$ plus the boundary term, and the other terms give $(-m^2\phi+J)\delta\phi$. This is the [[Klein–Gordon Equation]],
 $$
 (\Box+m^2)\phi=J,\qquad \Box=\partial_t^2-\nabla^2 .
 $$
-The canonical energy density for $J=0$ is $\frac12(\dot\phi^2+|\nabla\phi|^2+m^2\phi^2)$. In four spacetime dimensions the action has mass dimension zero, so $[\mathcal L]=4$, $[\phi]=1$, $[J]=3$. A pattern $\phi$ here is an observable classical field configuration. In [[QF04 Quantising the Free Scalar Field]] it gives rise to an operator, and a quantum state specifies probabilities for field measurements.
+- The canonical energy density for $J=0$ is $\frac12(\dot\phi^2+|\nabla\phi|^2+m^2\phi^2)$. In four spacetime dimensions the action has mass dimension zero, so $[\mathcal L]=4$, $[\phi]=1$, $[J]=3$.
+- A pattern $\phi$ here is an observable classical field configuration.
+- In [[QF04 Quantising the Free Scalar Field]] it gives rise to an operator, and a quantum state specifies probabilities for field measurements.
 
 > [!intuition] A shift to a different observer changes space and time derivatives together
 > Space and time derivatives appear with opposite signs because Minkowski spacetime uses an indefinite metric. Positivity of the free energy comes from the Legendre transform and has both derivative terms with plus signs.
@@ -58,7 +64,7 @@ The canonical energy density for $J=0$ is $\frac12(\dot\phi^2+|\nabla\phi|^2+m^2
 
 > [!proposition] Lorentz invariance of the wave operator
 > A twice continuously differentiable scalar satisfies $\Box'\phi'(t',\mathbf x')=\Box\phi(t,\mathbf x)$ at corresponding events. Use $c=1$, signature $(+---)$ and an $x$ boost of speed $\beta$, with $\gamma=(1-\beta^2)^{-1/2}$.
->
+
 > [!proof]+ Change the differentiation variables before squaring
 > **1. Use the inverse boost.** At fixed $x'$, changing $t'$ changes both original coordinates. Apply the chain rule to $\phi'(t',x')=\phi(t,x)$.
 > $$
@@ -79,15 +85,22 @@ The canonical energy density for $J=0$ is $\frac12(\dot\phi^2+|\nabla\phi|^2+m^2
 > =\partial_t^2-\partial_x^2 .
 > \end{aligned}
 > $$
-> **3. Restore the transverse directions.** The boost leaves $y,z$ unchanged. Subtract $\partial_y^2+\partial_z^2$ on both sides to obtain $\Box'=\Box$. Adding $m^2\phi$ preserves the transformation law because $m$ is a fixed scalar. The uncancelled mixed term in the first line shows what would go wrong if a field equation contained $\partial_t^2$ alone.
+> **3. Restore the transverse directions.** The boost leaves $y,z$ unchanged.
+>
+> - Subtract $\partial_y^2+\partial_z^2$ on both sides to obtain $\Box'=\Box$. Adding $m^2\phi$ preserves the transformation law because $m$ is a fixed scalar.
+> - The uncancelled mixed term in the first line shows what would go wrong if a field equation contained $\partial_t^2$ alone.
 
 > [!derivation] Derivation · Work out dimensions before naming the constants
 > **1.** An inverse coordinate has dimension of energy when $\hbar=c=1$, so $[d^4x]=-4$. Unitless $S/\hbar$ fixes $[\mathcal L]=4$.
 >
-> **2.** The kinetic density gives $2+2[\phi]=4$. The mass term then gives $[m]=1$ and the source term $[J]=3$. A coefficient multiplying $\phi^4$ has mass dimension zero in four dimensions. In SI units a particle mass in the dispersion appears as $mc^2$, and $\omega^2=c^2k^2+(mc^2/\hbar)^2$ in frequency units.
+> **2.** The kinetic density gives $2+2[\phi]=4$.
+>
+> - The mass term then gives $[m]=1$ and the source term $[J]=3$. A coefficient multiplying $\phi^4$ has mass dimension zero in four dimensions.
+> - In SI units a particle mass in the dispersion appears as $mc^2$, and $\omega^2=c^2k^2+(mc^2/\hbar)^2$ in frequency units.
 
 > [!intuition] The gap is a uniform oscillator's frequency
-> Put the whole scalar field at the same displaced value. There are no gradients to pull neighbouring regions against each other. For $m>0$ there is still restoring acceleration $-m^2\phi$. For $m=0$ a constant field can sit still at any value in this free model.
+> - Put the whole scalar field at the same displaced value. There are no gradients to pull neighbouring regions against each other.
+> - For $m>0$ there is still restoring acceleration $-m^2\phi$. For $m=0$ a constant field can sit still at any value in this free model.
 
 ## Solve the field by solving its modes
 
@@ -108,7 +121,8 @@ The canonical energy density for $J=0$ is $\frac12(\dot\phi^2+|\nabla\phi|^2+m^2
 > **4.** The phase speed can exceed one for $m\ne0$, while the group speed is less than one and the principal part $\Box$ sets the signal cone.
 
 > [!example] A massive wave packet · 🔵 Extra beyond
-> With $m=2\,\mathrm{eV}$ and $k=1.5\,\mathrm{eV}$, $\omega=2.5\,\mathrm{eV}$. Group speed is $0.60c$ and phase speed is $1.67c$. Here $k$ and $\omega$ stand for $\hbar k_{\rm SI}c$ and $\hbar\omega_{\rm SI}$ in energy units. A free massless mode with the same wave number has both speeds $c$.
+> - With $m=2\,\mathrm{eV}$ and $k=1.5\,\mathrm{eV}$, $\omega=2.5\,\mathrm{eV}$. Group speed is $0.60c$ and phase speed is $1.67c$.
+> - Here $k$ and $\omega$ stand for $\hbar k_{\rm SI}c$ and $\hbar\omega_{\rm SI}$ in energy units. A free massless mode with the same wave number has both speeds $c$.
 
 ![[fig_qf02_modes.png|680]]
 *The gap at zero momentum is $m$. The slope is the group speed. The massless line has slope one throughout.*
@@ -122,7 +136,11 @@ The canonical energy density for $J=0$ is $\frac12(\dot\phi^2+|\nabla\phi|^2+m^2
 >
 > **3.** The carrier phase speed is $\omega/k$. The envelope speed is $\Delta\omega/\Delta k$ and tends to $\omega'(k)$.
 >
-> **4.** For a packet centred on $k_0$, expansion gives $\omega(k)=\omega_0+v_g(k-k_0)+\omega''(k_0)(k-k_0)^2/2+\cdots$.
+> **4.** For a packet centred on $k_0$, expansion gives
+>
+> $$
+> \omega(k)=\omega_0+v_g(k-k_0)+\omega''(k_0)(k-k_0)^2/2+\cdots.
+> $$
 >
 > **5.** The first derivative translates the envelope.
 >
@@ -138,7 +156,8 @@ The canonical energy density for $J=0$ is $\frac12(\dot\phi^2+|\nabla\phi|^2+m^2
 > **4.** This approximation assumes the cubic and higher phases are small across its bandwidth.
 
 > [!example] Separate translation and spreading · 🔵 Extra beyond
-> For $m=2, k_0=1.5$ use $\omega_0=2.5$, $v_g=0.6$ and $\omega''=0.256$ in consistent units. A band $s_k=0.25$ has a spreading parameter $t\omega''s_k^2=0.016t$. After $t=10$ the centre has moved six length units and the width factor is only $1.013$. A plane wave extends everywhere and by itself provides no test of signal speed.
+> - For $m=2, k_0=1.5$ use $\omega_0=2.5$, $v_g=0.6$ and $\omega''=0.256$ in consistent units. A band $s_k=0.25$ has a spreading parameter $t\omega''s_k^2=0.016t$.
+> - After $t=10$ the centre has moved six length units and the width factor is only $1.013$. A plane wave extends everywhere and by itself provides no test of signal speed.
 
 ## Restoring locality after Fourier decomposition
 
@@ -150,30 +169,56 @@ g_{\rm ret}(t;k)=\theta(t)\frac{\sin\omega_k t}{\omega_k},\qquad
 \tilde\phi_{\mathbf k}=\tilde\phi_{\mathbf k}^{\rm hom}
 +\int_{-\infty}^t dt'\,g_{\rm ret}(t-t';k)\tilde J_{\mathbf k}(t').
 $$
-Fourier transform back in $\mathbf k$ to obtain $G_{\rm ret}(x-x')$. In $3+1$ dimensions the massless response to a point impulse is $\theta(t)\delta(t-r)/(4\pi r)$ for $r>0$. The massive retarded response has an interior tail as well and vanishes outside the future light cone. Hyperbolic PDE evolution expresses this as a domain of dependence: only initial data and sources in the past causal cone can affect the event.
+- Fourier transform back in $\mathbf k$ to obtain $G_{\rm ret}(x-x')$. In $3+1$ dimensions the massless response to a point impulse is $\theta(t)\delta(t-r)/(4\pi r)$ for $r>0$.
+- The massive retarded response has an interior tail as well and vanishes outside the future light cone.
+- Hyperbolic PDE evolution expresses this as a domain of dependence: only initial data and sources in the past causal cone can affect the event.
 
 > [!intuition] Tell the kernel to answer the question you asked
-> To compute a signal from a switch at a specified time, impose a retarded condition. The same differential operator also has an advanced inverse and a time-ordered Green function. [[QF04 Quantising the Free Scalar Field]] uses the Feynman prescription for amplitudes. Boundary conditions are part of the choice of inverse.
+> - To compute a signal from a switch at a specified time, impose a retarded condition. The same differential operator also has an advanced inverse and a time-ordered Green function.
+> - [[QF04 Quantising the Free Scalar Field]] uses the Feynman prescription for amplitudes. Boundary conditions are part of the choice of inverse.
 
 > [!example] A mode kicked at time zero · 🔵 Extra beyond
-> In scaled time choose $\omega=2$, an impulse of strength $3$, and zero pre-existing motion. The kick changes $\dot q$ from $0$ to $3$ and leaves $q$ continuous. The displacement is $q=\tfrac32\sin 2t$ for $t>0$. At $t=\pi/4$ it first reaches $1.5$, with zero instantaneous speed.
+> - In scaled time choose $\omega=2$, an impulse of strength $3$, and zero pre-existing motion. The kick changes $\dot q$ from $0$ to $3$ and leaves $q$ continuous.
+> - The displacement is $q=\tfrac32\sin 2t$ for $t>0$. At $t=\pi/4$ it first reaches $1.5$, with zero instantaneous speed.
 
 ### A step drive and the initial-value meaning of the retarded inverse
 
-A sustained source differs from a sudden impulse. Set $J(t)=J_0\theta(t)$ for one mode with no prior motion. Convolution gives $\int_0^t J_0\sin[\omega(t-t')]/\omega\,dt'=(J_0/\omega^2)(1-\cos\omega t)$. Thus the final equation is $\ddot q+\omega^2q=J_0$ for $t>0$. The applied force shifts the oscillator's equilibrium, and the initial state still determines the oscillation around it.
+- A sustained source differs from a sudden impulse. Set $J(t)=J_0\theta(t)$ for one mode with no prior motion.
+- Convolution gives
+
+  $$
+  \int_0^t J_0\sin[\omega(t-t')]/\omega\,dt'=(J_0/\omega^2)(1-\cos\omega t).
+  $$
+- Thus the final equation is $\ddot q+\omega^2q=J_0$ for $t>0$. The applied force shifts the oscillator's equilibrium, and the initial state still determines the oscillation around it.
 
 > [!example] Follow the response through switch-on · 🔵 Extra beyond
-> For $\omega=2$ and $J_0=3$, $q(0)=\dot q(0)=0$. At $t=\pi/4$ the displacement is $0.75$ and $\dot q=1.5$. At $t=\pi/2$ the velocity vanishes and the displacement is $1.50$, twice the new equilibrium. Compare with the impulse in the previous example, which gives the same peak but reaches it sooner. In the massless zero-frequency limit the step response tends to $J_0t^2/2$ as an accelerated free coordinate should.
+> - For $\omega=2$ and $J_0=3$,
+>
+>   $$
+>   \begin{aligned}
+>   q(0)&=\dot q(0)\\
+>   &=0
+>   \end{aligned}.
+>   $$
+> - At $t=\pi/4$ the displacement is $0.75$ and $\dot q=1.5$. At $t=\pi/2$ the velocity vanishes and the displacement is $1.50$, twice the new equilibrium.
+> - Compare with the impulse in the previous example, which gives the same peak but reaches it sooner. In the massless zero-frequency limit the step response tends to $J_0t^2/2$ as an accelerated free coordinate should.
 
 > [!pitfall] A delta source does not make the coordinate jump
-> Integrating its equation across the source changes its velocity. A jump in the coordinate would introduce a derivative of a delta in the second derivative. The distribution counting is what distinguishes an impulse from a discontinuous initial condition.
+> - Integrating its equation across the source changes its velocity. A jump in the coordinate would introduce a derivative of a delta in the second derivative.
+> - The distribution counting is what distinguishes an impulse from a discontinuous initial condition.
 
 ### Recover the simple causal picture in one spatial dimension
 
 > [!derivation] Derivation
 > **1.** For $m=0$ and $J=0$, introduce $r=x-t$ and $s=x+t$.
 >
-> **2.** Then $\partial_t^2-\partial_x^2=-4\partial_r\partial_s$. The general twice-differentiable solution is $F(r)+G(s)$.
+> **2.** Then
+>
+> $$
+> \partial_t^2-\partial_x^2=-4\partial_r\partial_s.
+> $$
+>
+> The general twice-differentiable solution is $F(r)+G(s)$.
 >
 > **3.** For initial height $f$ and velocity $g$, solving $F(x)+G(x)=f(x)$ and $-F'(x)+G'(x)=g(x)$ yields
 > $$
@@ -184,7 +229,9 @@ A sustained source differs from a sudden impulse. Set $J(t)=J_0\theta(t)$ for on
 > **4.** The same principal part fixes the limiting speeds.
 
 > [!connection] The same transform and different eventual questions
-> The spatial transform is the one in [[Fourier and Laplace Transforms]]. The causal Green function answers how a field responds to a source. Quantum time ordering in [[QF04 Quantising the Free Scalar Field]] instead prepares a useful correlator for perturbation theory. Exam questions often change only the kernel while leaving the operator on the left side the same.
+> - The spatial transform is the one in [[Fourier and Laplace Transforms]]. The causal Green function answers how a field responds to a source.
+> - Quantum time ordering in [[QF04 Quantising the Free Scalar Field]] instead prepares a useful correlator for perturbation theory.
+> - Exam questions often change only the kernel while leaving the operator on the left side the same.
 
 ### Why can a Fourier integral over all space still give a causal answer?
 
@@ -194,7 +241,8 @@ A sustained source differs from a sudden impulse. Set $J(t)=J_0\theta(t)$ for on
 > Solutions with identical data in a ball and equal sources in its causal development agree throughout the shrinking ball. Set the propagation speed to one.
 
 > [!intuition] Look at what an observer can change
-> A sinusoidal Fourier component fills an entire room. Preparing a pulse changes many such components with correlated phases. A detector outside the causal cone receives their cancelling sum. The energy argument explains why giving the modes a mass can leave a signal behind the front while preserving the front speed.
+> - A sinusoidal Fourier component fills an entire room. Preparing a pulse changes many such components with correlated phases.
+> - A detector outside the causal cone receives their cancelling sum. The energy argument explains why giving the modes a mass can leave a signal behind the front while preserving the front speed.
 
 > [!proof]+ Proof · Finite propagation for the free scalar
 >
@@ -207,23 +255,33 @@ A sustained source differs from a sudden impulse. Set $J(t)=J_0\theta(t)$ for on
 >
 > **2. Recover the moving front in position space.**
 >
-> How can an integral of smooth waves give a sharp pulse? Insert a convergence factor $e^{-\varepsilon k}$. Twice the product of the sines is $\cos k(r-t)-\cos k(r+t)$. Each cosine integrates to $\varepsilon/(\varepsilon^2+s^2)$ at argument $s$. As $\varepsilon$ shrinks this peak has area $\pi$ and width of order $\varepsilon$. Against a smooth test function it tends to $\pi\delta(s)$. For $r,t>0$ only the peak at $t=r$ contributes. We recover $G_R=\delta(t-r)/(4\pi r)$. A finite source emits a delayed, spread-out signal obtained by integrating these responses at their individual travel times.
+> - How can an integral of smooth waves give a sharp pulse? Insert a convergence factor $e^{-\varepsilon k}$. Twice the product of the sines is $\cos k(r-t)-\cos k(r+t)$.
+> - Each cosine integrates to $\varepsilon/(\varepsilon^2+s^2)$ at argument $s$. As $\varepsilon$ shrinks this peak has area $\pi$ and width of order $\varepsilon$.
+> - Against a smooth test function it tends to $\pi\delta(s)$. For $r,t>0$ only the peak at $t=r$ contributes. We recover $G_R=\delta(t-r)/(4\pi r)$.
+> - A finite source emits a delayed, spread-out signal obtained by integrating these responses at their individual travel times.
 >
 > **3. Build a positive energy density.**
 >
-> What can we prove when $m>0$ without evaluating a harder transform? For a source-free real Klein–Gordon field define $e=(\dot\phi^2+|\nabla\phi|^2+m^2\phi^2)/2$ and $\mathbf j=-\dot\phi\nabla\phi$. Differentiation and the field equation give $\partial_t e+\nabla\cdot\mathbf j=0$. Moreover $|\mathbf j|\le e$ by $2ab\le a^2+b^2$.
+> - What can we prove when $m>0$ without evaluating a harder transform? For a source-free real Klein–Gordon field define $e=(\dot\phi^2+|\nabla\phi|^2+m^2\phi^2)/2$ and $\mathbf j=-\dot\phi\nabla\phi$.
+> - Differentiation and the field equation give $\partial_t e+\nabla\cdot\mathbf j=0$. Moreover $|\mathbf j|\le e$ by $2ab\le a^2+b^2$.
 >
 > **4. Bound what can enter through the moving surface.**
 >
-> Integrate $e$ over a ball of shrinking radius $R-t$. Its energy changes at rate $-\oint(\mathbf j\cdot\mathbf n+e)dA\le0$. If the ball is initially empty of field and velocity, its energy starts at zero and stays zero. Applying this to the *difference* between two solutions proves they agree inside the shrinking ball when their initial data agree there. A disturbance outside cannot outrun the moving boundary. The proof also works for the massless field with the common initial field value fixed.
+> - Integrate $e$ over a ball of shrinking radius $R-t$. Its energy changes at rate $-\oint(\mathbf j\cdot\mathbf n+e)dA\le0$.
+> - If the ball is initially empty of field and velocity, its energy starts at zero and stays zero. Applying this to the *difference* between two solutions proves they agree inside the shrinking ball when their initial data agree there.
+> - A disturbance outside cannot outrun the moving boundary. The proof also works for the massless field with the common initial field value fixed.
 
-**Scope.** This is a domain-of-dependence proof for smooth finite-energy data and the free equation. The impulse formula uses distributions. Rigorous existence theory for rough nonlinear initial data is outside this chapter.
+- **Scope.** This is a domain-of-dependence proof for smooth finite-energy data and the free equation. The impulse formula uses distributions.
+- Rigorous existence theory for rough nonlinear initial data is outside this chapter.
 
 ## Nonlinearity changes the modal story
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder §2.2–2.4; Schwartz ch. 3; Avtar Fourier transforms and Green functions*
 
-Add $-\lambda\phi^4/4!$ to $\mathcal L$. Variation adds $+\lambda\phi^3/3!$ to the left side of the field equation. A single cosine cubed contains a third harmonic. More generally Fourier space turns products into convolutions. The independent-oscillator solution refers to the quadratic theory. An interaction couples modes and transfers energy and momentum among them, which later appears in quantum calculations as many-particle processes.
+- Add $-\lambda\phi^4/4!$ to $\mathcal L$. Variation adds $+\lambda\phi^3/3!$ to the left side of the field equation.
+- A single cosine cubed contains a third harmonic. More generally Fourier space turns products into convolutions.
+- The independent-oscillator solution refers to the quadratic theory.
+- An interaction couples modes and transfers energy and momentum among them, which later appears in quantum calculations as many-particle processes.
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: Massive modes and causal response
@@ -275,7 +333,8 @@ flowchart LR
 <span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
 
 > [!summary]
-> $\Box+m^2$ has a Lorentz-invariant mass scale. Fourier modes label oscillators of frequency $\sqrt{k^2+m^2}$. Pick boundary conditions when defining a Green function. The retarded solution describes causal response.
+> - $\Box+m^2$ has a Lorentz-invariant mass scale. Fourier modes label oscillators of frequency $\sqrt{k^2+m^2}$. Pick boundary conditions when defining a Green function.
+> - The retarded solution describes causal response.
 
 ## Practice
 
@@ -294,7 +353,8 @@ flowchart LR
 
 <span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
 
-A Fourier mode has $q(0)=\dot q(0)=0$, $\omega=2$, and a source $J=3$ only for $0<t<T$. Predict its motion after switch-off for $T=\pi/4$ and for $T=\pi$. Specify any discontinuities and account for the energy left behind.
+- A Fourier mode has $q(0)=\dot q(0)=0$, $\omega=2$, and a source $J=3$ only for $0<t<T$. Predict its motion after switch-off for $T=\pi/4$ and for $T=\pi$.
+- Specify any discontinuities and account for the energy left behind.
 
 > [!solution]- Worked solution
 > 1. Represent the source by $3[\theta(t)-\theta(t-T)]$. Each step response follows from the retarded convolution. Thus $q=3[1-\cos(2t)]/4$ before switch-off, and $q=(3/4)[\cos(2(t-T))-\cos(2t)]$ thereafter.

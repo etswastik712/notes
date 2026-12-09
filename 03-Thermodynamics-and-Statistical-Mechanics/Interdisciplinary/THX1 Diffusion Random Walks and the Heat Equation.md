@@ -95,7 +95,10 @@ This is the **Green's function** of the diffusion equation ([[Impulse Response a
 A step (boundary held at a new value at $t=0$) gives $u=u_0\,\operatorname{erfc}(x/2\sqrt{Dt})$: the base-level fall of LS22, the cooling of a half-space (the age–depth law of the ocean floor, [[LS07 Isostasy]] / [[LS08 Plate Tectonics Strain Stress and Convection]]), the diffusion front of salt into fresh water. **Any such front has a width $\propto\sqrt{Dt}$.**
 
 ### 3.3 A sinusoid decays as $e^{-Dk^2t}$
-Try $u=e^{ikx}f(t)$: $\dot f=-Dk^2f$. Features of wavenumber $k$ (wavelength $2\pi/k$) decay with rate $Dk^2$ and time constant $\tau_k=1/Dk^2$: **diffusion kills short wavelengths fastest** (it is a low-pass filter, [[Fourier Transform]]). A 40 m wavelength ripple on a hillslope with $\kappa_h=0.005$ m²/yr ($=5$ m²/kyr) has $\tau=1/(0.005\times0.157^2)=8.1$ kyr; one of 400 m, 100 times longer. That is why sharp scarps round off first and broad hills linger.
+- Try $u=e^{ikx}f(t)$: $\dot f=-Dk^2f$.
+- Features of wavenumber $k$ (wavelength $2\pi/k$) decay with rate $Dk^2$ and time constant $\tau_k=1/Dk^2$: **diffusion kills short wavelengths fastest** (it is a low-pass filter, [[Fourier Transform]]).
+- A 40 m wavelength ripple on a hillslope with $\kappa_h=0.005$ m²/yr ($=5$ m²/kyr) has $\tau=1/(0.005\times0.157^2)=8.1$ kyr; one of 400 m, 100 times longer.
+- That is why sharp scarps round off first and broad hills linger.
 
 ### 3.4 A periodic boundary: the skin depth
 > [!derivation] Derivation · 🔵 Extra · beyond (finite-difference checked): thermal waves in the ground
@@ -119,7 +122,9 @@ $t=L^2/2D$ for the 1-D walk:
 | heat in rock | $10^{-6}$ m²/s | | | 5.8 d | 16 kyr | **158 Myr** |
 | soil on a hillslope | 5 m²/kyr | | | | | 10 m: 10 kyr; 100 m: **1 Myr**; 1 km: 100 Myr |
 
-*Reading it:* diffusion is *excellent over a cell* (10 µm: 30 ms for salt, hence there is no need for transport machinery inside a cell) and *useless over an organism* (1 m of water: a decade; this is why animals have circulatory systems, and why a neuron's axon needs active transport). Heat diffuses through a kilometre of rock in $\sim16$ kyr and through the lithosphere in $\sim10^{8}$ yr, so a continent's thermal state remembers events from hundreds of millions of years ago. A hillslope of 100 m takes a million years to relax: the time scale of a landscape.
+- *Reading it:* diffusion is *excellent over a cell* (10 µm: 30 ms for salt, hence there is no need for transport machinery inside a cell) and *useless over an organism* (1 m of water: a decade; this is why animals have circulatory systems, and why a neuron's axon needs active transport).
+- Heat diffuses through a kilometre of rock in $\sim16$ kyr and through the lithosphere in $\sim10^{8}$ yr, so a continent's thermal state remembers events from hundreds of millions of years ago.
+- A hillslope of 100 m takes a million years to relax: the time scale of a landscape.
 
 ## 5. Brownian motion and the Einstein relation
 
@@ -128,7 +133,16 @@ $t=L^2/2D$ for the 1-D walk:
 Brown saw pollen grains jitter; Einstein (1905) explained it: a heavy particle is hit by light, thermally moving molecules, so it executes a random walk, and its $D$ is related to its mobility. This is the first *measurement* of a molecular quantity from a macroscopic diffusion.
 
 > [!derivation] Derivation · 🔵 Extra · beyond: $D=\mu k_BT$ from equilibrium
-> **1.** A particle in a potential $U(x)$ has drift velocity $\mu F=-\mu U'$ (mobility $\mu$, force $F$) and diffusion; the flux is $J=-Dc'+\mu Fc$. In equilibrium $J=0$ and the Boltzmann distribution holds, $c\propto e^{-U/k_BT}$, so $c'=-(U'/k_BT)c=(F/k_BT)c$.
+> **1.** A particle in a potential $U(x)$ has drift velocity $\mu F=-\mu U'$ (mobility $\mu$, force $F$) and diffusion; the flux is $J=-Dc'+\mu Fc$.
+>
+> In equilibrium $J=0$ and the Boltzmann distribution holds, $c\propto e^{-U/k_BT}$, so
+>
+> $$
+> \begin{aligned}
+> c'&=-(U'/k_BT)c\\
+> &=(F/k_BT)c
+> \end{aligned}.
+> $$
 >
 > **2.** Then $0=-D(F/k_BT)c+\mu Fc$, so
 >
@@ -140,21 +154,31 @@ Brown saw pollen grains jitter; Einstein (1905) explained it: a heavy particle i
 
 > [!intuition] Compare the clock for the current with the clock for spreading
 > Over an agreed distance, a current travels in time L/U while diffusion takes roughly L²/D. Their ratio tells you whether transport is dominated by the flow or by spreading.
-If the medium also moves with velocity $v$ (water carrying salt, rock rising through a geotherm, soil lowered by erosion), $\partial_tu+v\,\partial_xu=D\,\partial_x^2u$. Compare the two terms over a length $L$: $vu/L$ against $Du/L^2$:
+If the medium also moves with velocity $v$ (water carrying salt, rock rising through a geotherm, soil lowered by erosion),
+
+$$
+\partial_tu+v\,\partial_xu=D\,\partial_x^2u.
+$$
+
+Compare the two terms over a length $L$: $vu/L$ against $Du/L^2$:
 
 $$\boxed{Pe=\frac{vL}D}.$$
 
 $Pe\ll1$: diffusion wins and fields are smooth and nearly independent of the flow; $Pe\gg1$: advection wins, with thin diffusive boundary layers. Examples (script): **geotherm**, $v=1$ mm/yr, $L=10$ km, $\kappa_T=31.6$ m²/yr: $Pe=0.32$ (isotherms barely disturbed; at 5 mm/yr, 1.6: advected upward, the regime of the rapidly exhuming ranges, [[LSX1 Clocks in Rocks]] §5.3); **hillslope** lowering at 20 m/Myr with $\kappa_h=0.005$ m²/yr over $L=100$ m: $Pe=0.4$; a **river** carries salt with $Pe\gg1$ and mixes across the channel by *turbulent* diffusion with $D_t=\kappa u_*H/6=0.019$ m²/s ([[LS21 River Hydraulics and Hydraulic Geometry]] §3), $10^{4}$ times molecular; suspended sediment is held up by turbulent diffusion against settling ([[LS24 Sediment Transport Mechanics]] §5).
 
 > [!example] 🧮 A steady hillslope as a balance of diffusion and lowering
-> Soil is lowered uniformly at $E$; steady state $\kappa_hz''=-E$ gives the parabola $z=E(L^2-x^2)/2\kappa_h$. With $E=20$ m/Myr, $\kappa_h=5$ m²/kyr and half-width $L=100$ m: relief 20 m and an edge slope $EL/\kappa_h=0.40$. Faster lowering or smaller $\kappa_h$ steepens the hill until a threshold process (landslides) takes over ([[LS13 Landslides]]).
+> - Soil is lowered uniformly at $E$; steady state $\kappa_hz''=-E$ gives the parabola $z=E(L^2-x^2)/2\kappa_h$. With $E=20$ m/Myr, $\kappa_h=5$ m²/kyr and half-width $L=100$ m: relief 20 m and an edge slope $EL/\kappa_h=0.40$.
+> - Faster lowering or smaller $\kappa_h$ steepens the hill until a threshold process (landslides) takes over ([[LS13 Landslides]]).
 
 ## 7. Genes drift as diffusion
-In a diploid population of $N$ individuals ($2N$ gene copies) with no selection, mutation or migration, the allele frequency $p$ in the next generation is a binomial sample ([[Binomial Distribution]]) of $2N$ draws with success probability $p$ (the **Wright–Fisher model**): $\langle p'\rangle=p$ (no drift of the mean) and $\operatorname{Var}(p'-p)=p(1-p)/2N$. That is a random walk in $p$ with a *position-dependent* step variance. In the diffusion limit,
+- In a diploid population of $N$ individuals ($2N$ gene copies) with no selection, mutation or migration, the allele frequency $p$ in the next generation is a binomial sample ([[Binomial Distribution]]) of $2N$ draws with success probability $p$ (the **Wright–Fisher model**): $\langle p'\rangle=p$ (no drift of the mean) and $\operatorname{Var}(p'-p)=p(1-p)/2N$.
+- That is a random walk in $p$ with a *position-dependent* step variance. In the diffusion limit,
 
 $$\frac{\partial\phi}{\partial t}=\frac12\frac{\partial^2}{\partial p^2}\Big[\frac{p(1-p)}{2N}\,\phi\Big],\qquad D(p)=\frac{p(1-p)}{4N}\ \text{per generation},$$
 
-**Kimura's diffusion equation** (the forward Kolmogorov, or Fokker–Planck, equation for $p$), with *absorbing* ends $p=0$ (lost) and $p=1$ (fixed). The consequences are exactly what a walker with absorbing walls does: the mean stays at $p_0$; the variance grows as $p_0(1-p_0)[1-(1-\frac1{2N})^t]$, linearly at first and saturating at $p_0(1-p_0)$ when every line has been lost or fixed; and **the probability that the allele is eventually fixed is $p_0$** (the mean is conserved by absorption: a *martingale*). I simulated $4\times10^{4}$ populations with $2N=200$, $p_0=\tfrac12$:
+- **Kimura's diffusion equation** (the forward Kolmogorov, or Fokker–Planck, equation for $p$), with *absorbing* ends $p=0$ (lost) and $p=1$ (fixed).
+- The consequences are exactly what a walker with absorbing walls does: the mean stays at $p_0$; the variance grows as $p_0(1-p_0)[1-(1-\frac1{2N})^t]$, linearly at first and saturating at $p_0(1-p_0)$ when every line has been lost or fixed; and **the probability that the allele is eventually fixed is $p_0$** (the mean is conserved by absorption: a *martingale*).
+- I simulated $4\times10^{4}$ populations with $2N=200$, $p_0=\tfrac12$:
 
 | generation | Var($p$) simulated | theory | alleles lost | fixed |
 |---|---|---|---|---|
@@ -171,7 +195,9 @@ $$\frac{\partial\phi}{\partial t}=\frac12\frac{\partial^2}{\partial p^2}\Big[\fr
 > **2.** The microscopic dynamics are reversible, yet the *coarse* description is not: this is the statistical meaning of the second law ([[Entropy]], [[Statistical Entropy]], [[TH04 The Second Law Carnot Engines and Entropy]]). Diffusion is the standard example of an irreversible process, and its arrow is the spreading of a probability distribution.
 
 > [!connection] The same kernel in quantum mechanics
-> The free-particle Schrödinger equation $i\hbar\partial_t\psi=-\frac{\hbar^2}{2m}\partial_x^2\psi$ is the diffusion equation with an **imaginary** diffusion constant, $D\to i\hbar/2m$. The heat kernel therefore becomes the **free propagator** $K(x,t)=\sqrt{m/2\pi i\hbar t}\,e^{imx^2/2\hbar t}$: the same Gaussian, but with a phase instead of a decay, so the wave packet *spreads* ($\sigma(t)=\sigma_0\sqrt{1+(\hbar t/2m\sigma_0^2)^2}$) without losing norm ([[Free Particle]], [[Gaussian Wave Packet]], [[QM01 From Waves to Probabilities]]). Going the other way, Euclidean ("imaginary-time") quantum mechanics *is* a diffusion, and a Wiener path integral over random walks gives the ground state of the Hamiltonian: the bridge between this chapter and the oscillator of [[QM05 The Harmonic Oscillator]].
+> - The free-particle Schrödinger equation $i\hbar\partial_t\psi=-\frac{\hbar^2}{2m}\partial_x^2\psi$ is the diffusion equation with an **imaginary** diffusion constant, $D\to i\hbar/2m$.
+> - The heat kernel therefore becomes the **free propagator** $K(x,t)=\sqrt{m/2\pi i\hbar t}\,e^{imx^2/2\hbar t}$: the same Gaussian, but with a phase instead of a decay, so the wave packet *spreads* ($\sigma(t)=\sigma_0\sqrt{1+(\hbar t/2m\sigma_0^2)^2}$) without losing norm ([[Free Particle]], [[Gaussian Wave Packet]], [[QM01 From Waves to Probabilities]]).
+> - Going the other way, Euclidean ("imaginary-time") quantum mechanics *is* a diffusion, and a Wiener path integral over random walks gives the ground state of the Hamiltonian: the bridge between this chapter and the oscillator of [[QM05 The Harmonic Oscillator]].
 
 ## 9. Worked examples
 > [!example] 🧮 Example 1: a random walker's scale
@@ -258,11 +284,16 @@ the **continuity equation** and the **inviscid momentum balance** with the momen
 
 > [!key] Symmetry: why six velocities are enough for a fluid, and four for a random walk
 > A real fluid has $\Pi^{(0)}_{\alpha\beta}=p\,\delta_{\alpha\beta}+\rho u_\alpha u_\beta$. For the lattice gas at small $\mathbf u$ the symmetry expansion gives $\Pi^{(0)}_{\alpha\beta}=p_0(\rho)\delta_{\alpha\beta}+\lambda_{\alpha\beta\gamma\delta}(\rho)u_\gamma u_\delta+O(u^4)$, and the fluid behaves like a real one only if the **fourth-rank tensor** $\sum_ic_{i\alpha}c_{i\beta}c_{i\gamma}c_{i\delta}$ is **isotropic** (invariant under rotations, $=A(\delta_{\alpha\beta}\delta_{\gamma\delta}+\delta_{\alpha\gamma}\delta_{\beta\delta}+\delta_{\alpha\delta}\delta_{\beta\gamma})$). "Surprisingly, six velocities suffice" (the notes compare elasticity: a hexagonally symmetric solid has isotropic elastic constants). For the **random walk** the relevant object is only the **second-rank** tensor $\sum_ic_{i\alpha}c_{i\beta}$ (it relates the flux vector to the concentration gradient), for which a **square** lattice already suffices.
-> *Check* ($N$ equally spaced unit vectors; the harmonics of $\cos^p(\theta-\varphi_j)$ with $m\le p$ survive the sum only if $N\mid m$): the hexagon has $\sum c_xc_x=3$, $T_{xxxx}=\tfrac94$, $T_{xxyy}=\tfrac34$ and $T=A(\delta\delta+\delta\delta+\delta\delta)$ with $A=\tfrac34$ to $10^{-15}$. The **square** ($N=4$) has $\sum c_{\alpha}c_{\beta}=2\delta_{\alpha\beta}$ (isotropic at second rank) but $T_{xxxx}=2$, $T_{xxyy}=0$ (isotropy would need $T_{xxxx}=3T_{xxyy}$): **not** isotropic at fourth rank, deviation $0.67$, i.e. the $\cos4\theta$ term of $\sum_i(\mathbf c_i\cdot\mathbf n)^4$ gives a $\pm33\%$ directional modulation. $N=3,5,6,8$ are isotropic at both ranks, $N=1,2$ at neither; $N=6$ is the smallest set that also contains $\pm\mathbf c$ (needed for head-on collisions). Tool: [[Interactive Tools]] entry *Is a lattice isotropic?* (`th_lattice_isotropy`).
+> - *Check* ($N$ equally spaced unit vectors; the harmonics of $\cos^p(\theta-\varphi_j)$ with $m\le p$ survive the sum only if $N\mid m$): the hexagon has $\sum c_xc_x=3$, $T_{xxxx}=\tfrac94$, $T_{xxyy}=\tfrac34$ and $T=A(\delta\delta+\delta\delta+\delta\delta)$ with $A=\tfrac34$ to $10^{-15}$.
+> - The **square** ($N=4$) has $\sum c_{\alpha}c_{\beta}=2\delta_{\alpha\beta}$ (isotropic at second rank) but $T_{xxxx}=2$, $T_{xxyy}=0$ (isotropy would need $T_{xxxx}=3T_{xxyy}$): **not** isotropic at fourth rank, deviation $0.67$, i.e. the $\cos4\theta$ term of $\sum_i(\mathbf c_i\cdot\mathbf n)^4$ gives a $\pm33\%$ directional modulation.
+> - $N=3,5,6,8$ are isotropic at both ranks, $N=1,2$ at neither; $N=6$ is the smallest set that also contains $\pm\mathbf c$ (needed for head-on collisions).
+> - Tool: [[Interactive Tools]] entry *Is a lattice isotropic?* (`th_lattice_isotropy`).
 
 > [!key] Separation of scales: when is a fluid a continuum?
 > Let $L_{\rm hydro}$ be the smallest length scale of the macroscopic motion and $R_{\rm mfp}$ the **mean free path**. A continuum description (PDEs) needs $L_{\rm hydro}\gg R_{\rm mfp}$. Measure the density over a box of side $R$: if $R\sim R_{\rm mfp}$ the signal is dominated by **statistical fluctuations**; these fall as $1/\sqrt N$ with $N\propto R^d$ molecules in the box; if $R\sim L_{\rm hydro}$ the variation is genuine macroscopic motion (a rising plume). A continuum exists because there is an **intermediate scale** $\ell$ with $R_{\rm mfp}\ll\ell\ll L_{\rm hydro}$ over which fluctuations are small: a **scale gap**. Both the lattice gas and real fluids have one; in many "complex" systems (flow through fractal fractures, ecological interactions) it is not obvious that a gap exists, and the notes suggest concentrating directly on **connectivity and how it varies with scale** (the next topic of that course: river networks, [[LS16 Fluvial Landscapes]]).
-> *Numbers:* in the lattice gas (occupation $p=0.25$, $6R^2$ links in an $R\times R$ box) the relative standard deviation of the box mass is $0.707,\ 0.354,\ 0.175,\ 0.087,\ 0.042,\ 0.022$ for $R=1,2,4,8,16,32$, against the theory $\sqrt{(1-p)/(Np)}=0.707,\ 0.354,\ 0.177,\ 0.088,\ 0.044,\ 0.022$. For **air** at 1 atm and 300 K, $n=P/k_BT=2.45\times10^{25}$ m$^{-3}$, so a cube of side $10$ nm holds $N=24$ molecules (fluctuation $20\%$), $100$ nm: $2.5\times10^4$ ($0.64\%$), $1$ µm: $2.5\times10^7$ ($0.02\%$); with $d=0.37$ nm (recalled) $R_{\rm mfp}=1/(\sqrt2\pi d^2n)=6.7\times10^{-8}$ m, so a $1$ mm flow has $L_{\rm hydro}/R_{\rm mfp}\approx1.5\times10^4$. Compare the derivation of transport coefficients from the mean free path in [[SM04 Kinetic Theory and the Boltzmann Equation]] and the occupation statistics of [[SM01 Probability Large Numbers and Information]] (law of large numbers: $1/\sqrt N$).
+> - *Numbers:* in the lattice gas (occupation $p=0.25$, $6R^2$ links in an $R\times R$ box) the relative standard deviation of the box mass is $0.707,\ 0.354,\ 0.175,\ 0.087,\ 0.042,\ 0.022$ for $R=1,2,4,8,16,32$, against the theory $\sqrt{(1-p)/(Np)}=0.707,\ 0.354,\ 0.177,\ 0.088,\ 0.044,\ 0.022$.
+> - For **air** at 1 atm and 300 K, $n=P/k_BT=2.45\times10^{25}$ m$^{-3}$, so a cube of side $10$ nm holds $N=24$ molecules (fluctuation $20\%$), $100$ nm: $2.5\times10^4$ ($0.64\%$), $1$ µm: $2.5\times10^7$ ($0.02\%$); with $d=0.37$ nm (recalled) $R_{\rm mfp}=1/(\sqrt2\pi d^2n)=6.7\times10^{-8}$ m, so a $1$ mm flow has $L_{\rm hydro}/R_{\rm mfp}\approx1.5\times10^4$.
+> - Compare the derivation of transport coefficients from the mean free path in [[SM04 Kinetic Theory and the Boltzmann Equation]] and the occupation statistics of [[SM01 Probability Large Numbers and Information]] (law of large numbers: $1/\sqrt N$).
 
 > [!provenance]- Source map for this addition
 > | Topic | Source | Scope |

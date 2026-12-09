@@ -18,7 +18,12 @@ tags: [subject/diff-geometry, type/chapter, taught, extra/book, extra/beyond, sr
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!warning] What the lecture source says (added 2026-11-07)
-> Slides **DG27–DG28** (weeks of 26–30 Oct) prove the properties of $\exp$ (Prop 20.10, Cor 20.11, naturality), the characterisation $\mathrm{Lie}(H)=\{X:\exp tX\in H\ \forall t\}$, the lemma on smooth maps into embedded submanifolds, the **figure-eight counterexample** and the definition of **weakly embedded**, and give the **proof of the Closed Subgroup Theorem** (Thm 20.12). **DG29–DG30** (2–6 Nov) give foliations, the global Frobenius theorem, $\Phi$-invariance (Prop 19.23, left as HW10 Q3), **Thm 19.17**, **Lemma 19.24**, **Thms 19.25–19.26** (every Lie subgroup is weakly embedded; Lie subgroups $\leftrightarrow$ Lie subalgebras). **HW10** (all five problems) is solved in §8. All slides are handwritten and were read by OCR: the proof of Thm 19.26 and the last lines of the Closed Subgroup proof are **partly garbled** (`[!verify]`; the arguments here are Lee's, p. 506–507, and agree with what is legible). Sources: [[mt3184-differential-geometry-and-lie-groups/2026-11-06-october-26-30|Oct 26–30 note (DG27–28)]], [[mt3184-differential-geometry-and-lie-groups/2026-11-06-november-2-6|Nov 2–6 note (DG29–30)]], [[mt3184-differential-geometry-and-lie-groups/2026-11-06-hw10|HW10]]. Book: [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=518|Lee pp. 500–507]] and Ch. 5 ([[John M. Lee - Introduction to Smooth Manifolds.pdf#page=131|pp. 112–115]]); printed page = PDF page − 18.
+> - Slides **DG27–DG28** (weeks of 26–30 Oct) prove the properties of $\exp$ (Prop 20.10, Cor 20.11, naturality), the characterisation $\mathrm{Lie}(H)=\{X:\exp tX\in H\ \forall t\}$, the lemma on smooth maps into embedded submanifolds, the **figure-eight counterexample** and the definition of **weakly embedded**, and give the **proof of the Closed Subgroup Theorem** (Thm 20.12).
+> - **DG29–DG30** (2–6 Nov) give foliations, the global Frobenius theorem, $\Phi$-invariance (Prop 19.23, left as HW10 Q3), **Thm 19.17**, **Lemma 19.24**, **Thms 19.25–19.26** (every Lie subgroup is weakly embedded; Lie subgroups $\leftrightarrow$ Lie subalgebras).
+> - **HW10** (all five problems) is solved in §8.
+> - All slides are handwritten and were read by OCR: the proof of Thm 19.26 and the last lines of the Closed Subgroup proof are **partly garbled** (`[!verify]`; the arguments here are Lee's, p. 506–507, and agree with what is legible).
+> - Sources: [[mt3184-differential-geometry-and-lie-groups/2026-11-06-october-26-30|Oct 26–30 note (DG27–28)]], [[mt3184-differential-geometry-and-lie-groups/2026-11-06-november-2-6|Nov 2–6 note (DG29–30)]], [[mt3184-differential-geometry-and-lie-groups/2026-11-06-hw10|HW10]].
+> - Book: [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=518|Lee pp. 500–507]] and Ch. 5 ([[John M. Lee - Introduction to Smooth Manifolds.pdf#page=131|pp. 112–115]]); printed page = PDF page − 18.
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
 > 🟢 **In syllabus (taught: DG27–DG30, HW10)**
@@ -39,7 +44,9 @@ tags: [subject/diff-geometry, type/chapter, taught, extra/book, extra/beyond, sr
 > - solve **HW10**.
 
 > [!intuition] The one-sentence story
-> A distribution is the infinitesimal data; a **foliation** is its global shadow: the whole manifold cut into **leaves** that look, in a flat chart, like parallel slices. Leaves are **immersed**, not necessarily embedded (a leaf can accumulate on itself like the irrational line on the torus), but they are still *honest* submanifolds in the **weak** sense: any smooth map into $M$ that lands in a leaf is smooth into the leaf. That single property is what makes the leaf through $e$ of a left-invariant foliation a **Lie group** (the multiplication, smooth into $G$, is smooth into $H$), and gives the **subgroup for every subalgebra**.
+> - A distribution is the infinitesimal data; a **foliation** is its global shadow: the whole manifold cut into **leaves** that look, in a flat chart, like parallel slices.
+> - Leaves are **immersed**, not necessarily embedded (a leaf can accumulate on itself like the irrational line on the torus), but they are still *honest* submanifolds in the **weak** sense: any smooth map into $M$ that lands in a leaf is smooth into the leaf.
+> - That single property is what makes the leaf through $e$ of a left-invariant foliation a **Lie group** (the multiplication, smooth into $G$, is smooth into $H$), and gives the **subgroup for every subalgebra**.
 
 ```mermaid
 flowchart LR
@@ -59,7 +66,9 @@ flowchart LR
 *A: the leaves of slope $3/5$ (closed after 5 turns) and $\sqrt2$ (dense) on the torus (§2). B: the figure eight $S$ and $G(t)=(\sin2t,\sin t)$, which leaves the end of the parameter interval and re-enters at the other end: $G:\mathbb R\to S$ is not continuous (§1). C: the foliation of $\mathbb R^3\setminus 0$ by the components of the level sets of $F=x^2+y^2-z^2$ (§5, HW10 Q5). Numbers: `scripts/dm_numbers2.py` (DM17); `scripts/fig_dm17.py`.*
 
 > [!tip] 🔬 Interactive: closed or dense leaves
-> Open [▶ dm_torus_foliation.html](../Assets/interactive/dm_torus_foliation.html) (self-contained, works offline). Choose a slope (1/2, 3/5, √2, the golden ratio, π−3, or 0.6 + 10⁻⁶) and the number of turns $N$; the left panel draws the leaf in the unrolled torus, the right panel shows how fast the crossings of the transversal $x=\tfrac12$ fill the circle. For rational slope the crossing count stops at $q$; for irrational slope it keeps growing and the largest gap decays like $1/N$.
+> - Open [▶ dm_torus_foliation.html](../Assets/interactive/dm_torus_foliation.html) (self-contained, works offline).
+> - Choose a slope (1/2, 3/5, √2, the golden ratio, π−3, or 0.6 + 10⁻⁶) and the number of turns $N$; the left panel draws the leaf in the unrolled torus, the right panel shows how fast the crossings of the transversal $x=\tfrac12$ fill the circle.
+> - For rational slope the crossing count stops at $q$; for irrational slope it keeps growing and the largest gap decays like $1/N$.
 
 ## 1. Weakly embedded submanifolds
 <span class="scope-taught">taught</span> *Source: DG28, DG30 (Thm 19.17)* · <span class="scope-extra-book">extra · book</span> *[[John M. Lee - Introduction to Smooth Manifolds.pdf#page=131|Cor 5.30, p. 113]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=132|p. 114]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=133|Thm 5.33, p. 115]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=518|Thm 19.17, p. 500]]*
@@ -67,13 +76,18 @@ flowchart LR
 **The question.** Let $S\subseteq M$ be a submanifold and $F:N\to M$ smooth with $F(N)\subseteq S$. Is $F:N\to S$ smooth? (Then restricting the codomain is harmless.)
 
 > [!key] Embedded case (DG28 Lemma; Lee Cor 5.30)
-> If $S$ is **embedded** the answer is yes. *Proof.* Let $p\in N$. Take a slice chart $(V,\psi)$ of $S$ around $F(p)$, $S\cap V=\{\psi^{k+1}=\dots=\psi^n=0\}$, and a chart $(U,\varphi)$ of $N$ at $p$ with $F(U)\subseteq V$ (possible since $F$ is continuous into $M$ and $S$ has the **subspace topology**). In these charts the last $n-k$ components of $\psi\circ F\circ\varphi^{-1}$ vanish and the first $k$ are smooth. $\square$
+> - If $S$ is **embedded** the answer is yes. *Proof.* Let $p\in N$.
+> - Take a slice chart $(V,\psi)$ of $S$ around $F(p)$, $S\cap V=\{\psi^{k+1}=\dots=\psi^n=0\}$, and a chart $(U,\varphi)$ of $N$ at $p$ with $F(U)\subseteq V$ (possible since $F$ is continuous into $M$ and $S$ has the **subspace topology**).
+> - In these charts the last $n-k$ components of $\psi\circ F\circ\varphi^{-1}$ vanish and the first $k$ are smooth.
+> - $\square$
 
 > [!key] Weakly embedded (DG28; Lee p. 113–114)
 > An **immersed** submanifold $S\subseteq M$ is **weakly embedded** (also called an *initial submanifold*) if **every** smooth map $F:N\to M$ with $F(N)\subseteq S$ is smooth as a map $N\to S$. By the lemma, **embedded ⇒ weakly embedded**.
 
 > [!example] The figure eight is *not* weakly embedded (DG28; Lee Ex. 5.28)
-> Let $S$ be the image of $\beta(t)=(\sin2t,\sin t)$ on a bounded interval of length $2\pi$, with the topology and smooth structure making $\beta$ a diffeomorphism onto $S$ (an injective immersion that is not an embedding). The map $G:\mathbb R\to\mathbb R^2$, $G(t)=(\sin2t,\sin t)$, is smooth with image in $S$, but $\beta^{-1}\circ G$ is **not continuous**: with the interval $(-\pi/2,3\pi/2)$ (my choice; the endpoints are illegible in the text layer of Lee Ex. 4.19) one finds $G(3\pi/2\mp\varepsilon)=(\pm0.002,-1)$ for $\varepsilon=10^{-3}$, essentially the same point of the plane, but $\beta^{-1}G$ equals $4.7114$ then $-1.5698$: a **jump of $2\pi$** (figure B). The figure eight is a closed *curve* that the immersion cuts open at the point $(0,-1)$.
+> - Let $S$ be the image of $\beta(t)=(\sin2t,\sin t)$ on a bounded interval of length $2\pi$, with the topology and smooth structure making $\beta$ a diffeomorphism onto $S$ (an injective immersion that is not an embedding).
+> - The map $G:\mathbb R\to\mathbb R^2$, $G(t)=(\sin2t,\sin t)$, is smooth with image in $S$, but $\beta^{-1}\circ G$ is **not continuous**: with the interval $(-\pi/2,3\pi/2)$ (my choice; the endpoints are illegible in the text layer of Lee Ex. 4.19) one finds $G(3\pi/2\mp\varepsilon)=(\pm0.002,-1)$ for $\varepsilon=10^{-3}$, essentially the same point of the plane, but $\beta^{-1}G$ equals $4.7114$ then $-1.5698$: a **jump of $2\pi$** (figure B).
+> - The figure eight is a closed *curve* that the immersion cuts open at the point $(0,-1)$.
 >
 > **Dense curve on the torus.** The dense line $t\mapsto(e^{2\pi it},e^{2\pi i\alpha t})$, $\alpha$ irrational (Lee Ex. 4.20), is *weakly embedded* (Lee, p. 114, citing Problem 5-13; also a consequence of Thm 19.17 below, since it is a leaf of an involutive distribution): any smooth map into $T^2$ that lands on the line is smooth into the line (parameter $t$).
 
@@ -92,12 +106,16 @@ flowchart LR
 <span class="scope-taught">taught</span> *Source: DG29* · <span class="scope-extra-book">extra · book</span> *[[John M. Lee - Introduction to Smooth Manifolds.pdf#page=519|Foliations, Ex. 19.18, pp. 501–502]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=520|Prop 19.19, p. 502]]*
 
 > [!key] Foliation (DG29; Lee p. 501)
-> Let $\mathcal F$ be a collection of **disjoint, connected, nonempty, immersed $k$-dimensional submanifolds** (the **leaves**) whose union is $M$. A chart $(U,\varphi)$ is **flat for $\mathcal F$** if $\varphi(U)$ is a cube and every leaf meets $U$ in the empty set or a **countable union of $k$-slices** $\{x^{k+1}=c^{k+1},\dots,x^n=c^n\}$. $\mathcal F$ is a **$k$-dimensional foliation** if $M$ is covered by charts flat for $\mathcal F$. A distribution $D$ **induces** $\mathcal F$ if $D_p=T_pL$ for the leaf $L$ through each $p$.
+> - Let $\mathcal F$ be a collection of **disjoint, connected, nonempty, immersed $k$-dimensional submanifolds** (the **leaves**) whose union is $M$.
+> - A chart $(U,\varphi)$ is **flat for $\mathcal F$** if $\varphi(U)$ is a cube and every leaf meets $U$ in the empty set or a **countable union of $k$-slices** $\{x^{k+1}=c^{k+1},\dots,x^n=c^n\}$.
+> - $\mathcal F$ is a **$k$-dimensional foliation** if $M$ is covered by charts flat for $\mathcal F$. A distribution $D$ **induces** $\mathcal F$ if $D_p=T_pL$ for the leaf $L$ through each $p$.
 
 **Examples** (Lee Ex. 19.18 and DG29): the affine subspaces parallel to $\mathbb R^k$ in $\mathbb R^n$; the open rays $\{\lambda x:\lambda>0\}$ in $\mathbb R^n\setminus0$; the spheres centred at $0$; the circles $S^1\times\{q\}$ and $\{p\}\times S^1$ of the torus (product foliations $M\times\{q\}$); and:
 
 > [!example] The linear foliation of the torus (Lee Ex. 19.18(e), Ex. 4.20; DG29)
-> $T^2=\mathbb R^2/\mathbb Z^2$, leaves $\gamma_c(t)=(t,\theta t+c)\bmod1$ (slope $\theta$). **Rational** $\theta=p/q$: every leaf is an embedded circle, closed after $q$ turns (for $\theta=3/5$ the leaf crosses the transversal circle $x=\tfrac12$ in exactly $5$ points, spacing $0.200$). **Irrational** $\theta$: no leaf closes and **each leaf is dense**. The picture in a flat chart (a small square): each leaf is a *countable union of parallel slices* (Prop 19.16), accumulating everywhere.
+> - $T^2=\mathbb R^2/\mathbb Z^2$, leaves $\gamma_c(t)=(t,\theta t+c)\bmod1$ (slope $\theta$).
+> - **Rational** $\theta=p/q$: every leaf is an embedded circle, closed after $q$ turns (for $\theta=3/5$ the leaf crosses the transversal circle $x=\tfrac12$ in exactly $5$ points, spacing $0.200$).
+> - **Irrational** $\theta$: no leaf closes and **each leaf is dense**. The picture in a flat chart (a small square): each leaf is a *countable union of parallel slices* (Prop 19.16), accumulating everywhere.
 >
 > **Numbers** 🔵 (`dm_numbers2.py`): $\theta=\sqrt2$, the $N$ crossings $\{\sqrt2(\tfrac12+k)\}$ of the transversal $x=\tfrac12$ with the circle:
 >
@@ -112,7 +130,11 @@ flowchart LR
 > The crossings never repeat, the gaps shrink like $1/N$ (density) and take **only three values** at each $N$ (an instance of the three-gap theorem, named from memory, observed here). For six random targets on the leaf's circle the worst distance to the leaf (first coordinate fixed) falls from $1.8\times10^{-2}$ ($T=10$) to $4.8\times10^{-6}$ ($T=10^5$).
 
 > [!key] Proposition 19.19 (the easy direction; HW10 Q2)
-> *The tangent spaces to the leaves of a foliation $\mathcal F$ form an involutive distribution.* **Proof.** Around any point take a chart flat for $\mathcal F$. In it, each leaf meets $U$ in open subsets of slices, so $T_pL=\mathrm{span}(\partial_1,\dots,\partial_k)|_p$ for the leaf $L$ through $p$. Hence the field of tangent spaces $D_p=T_pL_p$ is locally $\mathrm{span}\{\partial_1,\dots,\partial_k\}$, a smooth distribution with a flat chart around every point. Its local frame $\partial_1,\dots,\partial_k$ commutes, so $D$ is involutive by Lemma 19.4 (DM16 §2); equivalently it is completely integrable. $\square$
+> - *The tangent spaces to the leaves of a foliation $\mathcal F$ form an involutive distribution.* **Proof.** Around any point take a chart flat for $\mathcal F$.
+> - In it, each leaf meets $U$ in open subsets of slices, so $T_pL=\mathrm{span}(\partial_1,\dots,\partial_k)|_p$ for the leaf $L$ through $p$.
+> - Hence the field of tangent spaces $D_p=T_pL_p$ is locally $\mathrm{span}\{\partial_1,\dots,\partial_k\}$, a smooth distribution with a flat chart around every point.
+> - Its local frame $\partial_1,\dots,\partial_k$ commutes, so $D$ is involutive by Lemma 19.4 (DM16 §2); equivalently it is completely integrable.
+> - $\square$
 
 So **foliations $\to$ involutive distributions** is easy. The converse needs Frobenius.
 
@@ -127,7 +149,10 @@ So **foliations $\to$ involutive distributions** is easy. The converse needs Fro
 
 > [!proof] Proof of Lemma 19.22
 > *Proof, in outline.* (i) *Topology:* $N_\alpha\cap N_\beta$ is open in each (in a flat chart around a common point both pieces lie in the same slice and are open in it, Prop 19.16); declare $U\subseteq N$ open iff every $U\cap N_\alpha$ is open in $N_\alpha$. This is locally Euclidean, the inclusion $N\hookrightarrow M$ is continuous (so $N$ is Hausdorff). (ii) *Second countable:* cover $M$ by countably many flat charts $W_i$; every slice that meets $N$ is **accessible** from $p_0$ by a finite chain of overlapping slices (follow a path in some $N_\alpha$ from $p_0$ to the point; compactness gives a finite chain), and only countably many slices are accessible because each slice, being an integral manifold, meets only countably many slices of the next chart. (iii) *Smooth structure:* charts $(S\cap N,\ \text{projection to }x^1..x^k)$ for slices $S$; they are compatible because slices are embedded; $T_qN=D_q$ and the inclusion is an immersion. Uniqueness: integral manifolds are weakly embedded (Thm 19.17, Thm 5.33). $\square$
-> **Proof of the theorem.** For $p\in M$ let $L_p$ be the union of all connected integral manifolds through $p$: by the lemma an integral manifold, clearly maximal. Two maximal ones that meet have a union that is an integral manifold, so they coincide: the $L_p$ partition $M$. If $(U,\varphi)$ is flat, $L_p\cap U$ is a countable union of open subsets of slices (Prop 19.16); if it contained part but not all of a slice $S$, then $L_p\cup S$ would be a connected integral manifold properly containing $L_p$, contradicting maximality; so $L_p\cap U$ is a countable union of **whole slices**. $\square$
+> - **Proof of the theorem.** For $p\in M$ let $L_p$ be the union of all connected integral manifolds through $p$: by the lemma an integral manifold, clearly maximal.
+> - Two maximal ones that meet have a union that is an integral manifold, so they coincide: the $L_p$ partition $M$.
+> - If $(U,\varphi)$ is flat, $L_p\cap U$ is a countable union of open subsets of slices (Prop 19.16); if it contained part but not all of a slice $S$, then $L_p\cup S$ would be a connected integral manifold properly containing $L_p$, contradicting maximality; so $L_p\cap U$ is a countable union of **whole slices**.
+> - $\square$
 
 > [!example] What can go wrong with leaves 🔵
 > * **Leaves need not be embedded or closed**: the leaves of the irrational foliation are dense, injectively immersed lines.
@@ -145,7 +170,18 @@ So **foliations $\to$ involutive distributions** is easy. The converse needs Fro
 >
 > **2.** If $\Phi(L)\subseteq N$ with $N$ a connected integral manifold, then $\Phi^{-1}(N)$ is a connected integral manifold too (because $d\Phi^{-1}(D)=D$, from $d\Phi(D)=D$) and contains $L$, so equals $L$ by maximality: $N=\Phi(L)$.
 >
-> **3.** So $\Phi(L)$ is a **maximal** connected integral manifold, i.e. a leaf. ($\Leftarrow$) Let $p\in M$, $L$ its leaf. $\Phi(L)$ is a leaf through $\Phi(p)$, so $D_{\Phi(p)}=T_{\Phi(p)}\Phi(L)=d\Phi_p(T_pL)=d\Phi_p(D_p)$. $\square$
+> **3.** So $\Phi(L)$ is a **maximal** connected integral manifold, i.e. a leaf. ($\Leftarrow$) Let $p\in M$, $L$ its leaf.
+>
+> - $\Phi(L)$ is a leaf through $\Phi(p)$, so
+>
+>   $$
+>   \begin{aligned}
+>   D_{\Phi(p)}&=T_{\Phi(p)}\Phi(L)\\
+>   &=d\Phi_p(T_pL)\\
+>   &=d\Phi_p(D_p)
+>   \end{aligned}.
+>   $$
+> - $\square$
 
 *Example.* $D=\mathrm{span}\{\partial_x\}$ on $\mathbb R^2$ (horizontal lines): $\Phi(x,y)=(2x,y+1)$ is invariant ($d\Phi(\partial_x)=2\partial_x$; horizontal lines go to horizontal lines), the swap $\Psi(x,y)=(y,x)$ is not ($d\Psi(\partial_x)=\partial_y$; lines go to vertical lines).
 
@@ -174,7 +210,9 @@ So **foliations $\to$ involutive distributions** is easy. The converse needs Fro
 > Let $\mathfrak h$ be a Lie subalgebra of $\mathfrak g=\mathrm{Lie}(G)$ and $D_g=\{X_g:X\in\mathfrak h\}\subseteq T_gG$. Then $D$ is a **left-invariant involutive distribution**.
 
 > [!proof] Proof of Lemma 19.24
-> $D_g=d(L_g)_e(\mathfrak h_e)$, so all $D_g$ have the same dimension $k=\dim\mathfrak h$ and $dL_h(D_g)=D_{hg}$ (left-invariance). A basis $X_1,\dots,X_k$ of $\mathfrak h$ is a **global smooth frame** for $D$, so $D$ is smooth. $[X_i,X_j]\in\mathfrak h$ ($\mathfrak h$ a subalgebra), so by the frame criterion (Lemma 19.4, DM16 §2) $D$ is involutive. $\square$
+> - $D_g=d(L_g)_e(\mathfrak h_e)$, so all $D_g$ have the same dimension $k=\dim\mathfrak h$ and $dL_h(D_g)=D_{hg}$ (left-invariance).
+> - A basis $X_1,\dots,X_k$ of $\mathfrak h$ is a **global smooth frame** for $D$, so $D$ is smooth. $[X_i,X_j]\in\mathfrak h$ ($\mathfrak h$ a subalgebra), so by the frame criterion (Lemma 19.4, DM16 §2) $D$ is involutive.
+> - $\square$
 
 > [!theorem] Theorem 19.25 (DG30): Lie subgroups are weakly embedded
 > Every Lie subgroup $H\le G$ is an integral manifold of an involutive distribution, hence (Thm 19.17) **weakly embedded**.
@@ -188,7 +226,11 @@ So **foliations $\to$ involutive distributions** is easy. The converse needs Fro
 > *If $\mathfrak h$ is a Lie subalgebra of $\mathfrak g=\mathrm{Lie}(G)$, there is a **unique connected Lie subgroup** $H\le G$ with $\mathrm{Lie}(H)=\mathfrak h$.*
 > **Existence.** Let $D$ be as in Lemma 19.24, $\mathcal F$ the foliation it induces (global Frobenius), $\mathcal F_g$ the leaf through $g$, $H=\mathcal F_e$. Since $D$ is left-invariant, each $L_g$ is $d$-invariant, so by Prop 19.23 **left translations carry leaves to leaves**: $L_g(\mathcal F_{g'})=\mathcal F_{gg'}$.
 > *$H$ is a subgroup.* For $h,h'\in H$: $hh'=L_h(h')\in L_h(\mathcal F_e)=\mathcal F_h=H$. And $h^{-1}=h^{-1}e\in L_{h^{-1}}(\mathcal F_h)=\mathcal F_{h^{-1}h}=\mathcal F_e=H$. *$H$ is a Lie group.* $(h,h')\mapsto hh'^{-1}$ is smooth $H\times H\to G$ (restriction of a smooth map to a submanifold); $H\times H$ lands in $H$, and since $H$ is an integral manifold of an involutive distribution, it is **weakly embedded** (Thm 19.17), so the map is smooth into $H$. *The Lie algebra:* $T_eH=D_e=\{X_e:X\in\mathfrak h\}$, i.e. $\mathrm{Lie}(H)=\mathfrak h$.
-> **Uniqueness.** Let $\tilde H$ be a connected Lie subgroup with $\mathrm{Lie}(\tilde H)=\mathfrak h$. Then $T_h\tilde H=dL_h(\mathfrak h_e)=D_h$, so $\tilde H$ is a connected integral manifold of $D$ through $e$, hence $\tilde H\subseteq H$ by **maximality**. Conversely, in a flat chart $U$ at $e$, $\tilde H\cap U$ is a union of open subsets of slices (Prop 19.16), and the slice through $e$ is open in $H$; so $\tilde H$ contains a **neighbourhood of $e$ in $H$**. A neighbourhood of $e$ generates the connected group $H$ (Lee Prop 7.14, [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=174|p. 156]]), so $H\subseteq\tilde H$. Thus $H=\tilde H$. $\square$
+> - **Uniqueness.** Let $\tilde H$ be a connected Lie subgroup with $\mathrm{Lie}(\tilde H)=\mathfrak h$.
+> - Then $T_h\tilde H=dL_h(\mathfrak h_e)=D_h$, so $\tilde H$ is a connected integral manifold of $D$ through $e$, hence $\tilde H\subseteq H$ by **maximality**.
+> - Conversely, in a flat chart $U$ at $e$, $\tilde H\cap U$ is a union of open subsets of slices (Prop 19.16), and the slice through $e$ is open in $H$; so $\tilde H$ contains a **neighbourhood of $e$ in $H$**.
+> - A neighbourhood of $e$ generates the connected group $H$ (Lee Prop 7.14, [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=174|p. 156]]), so $H\subseteq\tilde H$.
+> - Thus $H=\tilde H$. $\square$
 
 **Examples.**
 - **$\mathrm{Aff}(1)^+$** (🔵; DM11 convention, $(a,b)(a',b')=(aa',ab'+b)$): left-invariant fields $X_1=a\partial_a$, $X_2=a\partial_b$. $\mathfrak h=\mathrm{span}\{X_1\}$: $D=\mathrm{span}\{a\partial_a\}$, the leaves are the lines $b=\text{const}$; the leaf through $e=(1,0)$ is $\{(a,0)\}$, closed under the product $(a,0)(a',0)=(aa',0)$: a subgroup. $\mathfrak h=\mathrm{span}\{X_2\}$: the leaves are $a=\text{const}$ and $H=\{(1,b)\}$, the translations (normal). $\mathfrak h=\mathrm{span}\{X_1+X_2\}$: the matrix generator $\begin{pmatrix}1&1\\0&0\end{pmatrix}$ has $\exp t(\cdot)=\begin{pmatrix}e^t&e^t-1\\0&1\end{pmatrix}$, so the subgroup is $\{b=a-1\}$ (checked at $t=0.7,-1.3$ to $10^{-16}$).
@@ -207,7 +249,10 @@ The lectures of 26–30 Oct are **consistent with, and add no new content to**, 
 <span class="scope-taught">taught</span> *Source: [[mt3184-differential-geometry-and-lie-groups/2026-11-06-hw10|HW10]]; the solutions are mine (the note records only the problem statements)*
 
 > [!example] HW10 Q1: homomorphisms with equal differentials
-> *$G$ a connected Lie group, $\Phi,\Psi:G\to H$ Lie group homomorphisms with $\Phi_*=\Psi_*$. Prove $\Phi=\Psi$.* **Solution.** By naturality (DM14) $\Phi\circ\exp_G=\exp_H\circ\Phi_*=\exp_H\circ\Psi_*=\Psi\circ\exp_G$: so $\Phi=\Psi$ on $\exp(\mathfrak g)$. This set contains a **neighbourhood of $e$** ($\exp$ is a local diffeomorphism at $0$, DM14), which **generates** the connected group $G$ (Lee Prop 7.14(c)). Two homomorphisms that agree on a generating set agree everywhere. $\square$ *Connectedness is necessary:* $G=H=\mathbb Z/2$, $\Phi$ trivial, $\Psi=\mathrm{id}$ both have $\Phi_*=\Psi_*=0$ (the Lie algebra is $0$) but $\Phi\ne\Psi$. (This is the uniqueness half of the Homomorphism Theorem, DM15 §2.)
+> - *$G$ a connected Lie group, $\Phi,\Psi:G\to H$ Lie group homomorphisms with $\Phi_*=\Psi_*$. Prove $\Phi=\Psi$.* **Solution.** By naturality (DM14) $\Phi\circ\exp_G=\exp_H\circ\Phi_*=\exp_H\circ\Psi_*=\Psi\circ\exp_G$: so $\Phi=\Psi$ on $\exp(\mathfrak g)$.
+> - This set contains a **neighbourhood of $e$** ($\exp$ is a local diffeomorphism at $0$, DM14), which **generates** the connected group $G$ (Lee Prop 7.14(c)).
+> - Two homomorphisms that agree on a generating set agree everywhere.
+> - $\square$ *Connectedness is necessary:* $G=H=\mathbb Z/2$, $\Phi$ trivial, $\Psi=\mathrm{id}$ both have $\Phi_*=\Psi_*=0$ (the Lie algebra is $0$) but $\Phi\ne\Psi$. (This is the uniqueness half of the Homomorphism Theorem, DM15 §2.)
 
 > [!example] HW10 Q2: the tangent spaces of a foliation form an involutive distribution
 > **Solution.** Proposition 19.19, §2 (flat charts give the local frame $\partial_1,\dots,\partial_k$, which commutes).

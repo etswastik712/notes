@@ -21,7 +21,13 @@ tags: [subject/thermo, type/concept, src/book, src/own-notes, status/draft]
 > [!example] A pendulum blob (recomputed)
 > A disc of radius 0.35 in the $(q,p)$ plane stays at area $0.3848$ for $t=0\ldots32$ while it is sheared into a spiral (amplitude-dependent period). An oscillator (period independent of amplitude) only rotates it, never mixes it.
 
-*Consequences:* the fine-grained Gibbs entropy $-k\int\rho\ln\rho$ is constant; the second law is a *coarse-grained* statement; Poincaré recurrence is not forbidden but takes $\sim10^{6N}$ molecular times (estimate). Quantum version: $\partial_t\hat\rho=-\tfrac i\hbar[\hat{\mathcal H},\hat\rho]$.
+*Consequences:* the fine-grained Gibbs entropy $-k\int\rho\ln\rho$ is constant; the second law is a *coarse-grained* statement; Poincaré recurrence is not forbidden but takes $\sim10^{6N}$ molecular times (estimate).
+
+Quantum version:
+
+$$
+\partial_t\hat\rho=-\tfrac i\hbar[\hat{\mathcal H},\hat\rho].
+$$
 
 Used in: [[SM02 Phase Space Liouville and the Microcanonical Ensemble]]. Related: [[Phase Space]] · [[Ergodic Hypothesis]] · [[Microcanonical Ensemble]] · [[Phase Space Picture of the Oscillator]].
 

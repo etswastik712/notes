@@ -56,7 +56,9 @@ flowchart LR
 *Concept map: each arrow is "wider than".*
 
 > [!intuition] A map of when to use which
-> *Aqueous solution, strength, buffers, pH*: Arrhenius/Brønsted. *Any protic solvent* (liquid NH$_3$, anhydrous H$_2$SO$_4$): Brønsted or solvent-system. *Molten oxides, slags, silicate melts, geochemistry*: Lux–Flood. *Coordination compounds, adducts, catalysis by BF$_3$ or AlCl$_3$*, organic mechanisms: Lewis. Use the narrowest definition that works: it is the most quantitative; use the widest when nothing narrower fits.
+> - *Aqueous solution, strength, buffers, pH*: Arrhenius/Brønsted. *Any protic solvent* (liquid NH$_3$, anhydrous H$_2$SO$_4$): Brønsted or solvent-system.
+> - *Molten oxides, slags, silicate melts, geochemistry*: Lux–Flood. *Coordination compounds, adducts, catalysis by BF$_3$ or AlCl$_3$*, organic mechanisms: Lewis.
+> - Use the narrowest definition that works: it is the most quantitative; use the widest when nothing narrower fits.
 
 ## 1. Not fundamental theories
 <span class="scope-taught">taught</span> *slide 54*
@@ -67,7 +69,9 @@ The slide's message: the acid–base definitions are **not fundamental theories*
 <span class="scope-taught">taught</span> *slides 55–57* · <span class="scope-extra-beyond">extra · beyond</span> *the $K_w$ numbers and the correction*
 
 > [!definition] Definition
-> An **acid** is a substance that, added to water, increases the concentration of $\mathrm H^+$ (hydronium $\mathrm{H_3O^+}$); a **base** increases the concentration of $\mathrm{OH^-}$ (slide 55). Equivalently acids *raise* the hydronium concentration or *lower* the hydroxide; bases the reverse. **Utility:** neutralisation, salt hydrolysis, the strength of acids and bases.
+> - An **acid** is a substance that, added to water, increases the concentration of $\mathrm H^+$ (hydronium $\mathrm{H_3O^+}$); a **base** increases the concentration of $\mathrm{OH^-}$ (slide 55).
+> - Equivalently acids *raise* the hydronium concentration or *lower* the hydroxide; bases the reverse.
+> - **Utility:** neutralisation, salt hydrolysis, the strength of acids and bases.
 
 **Autoprotolysis of water** (slide 56): $2\,\mathrm{H_2O}\rightleftharpoons\mathrm{H_3O^+}+\mathrm{OH^-}$, $K_w=[\mathrm{H_3O^+}][\mathrm{OH^-}]\approx1.0\times10^{-14}$ at 25 °C. The slide's table, with the derived columns:
 
@@ -84,7 +88,9 @@ The slide's message: the acid–base definitions are **not fundamental theories*
 
 > [!derivation] Derivation · What the $K_w$ table says about water (🔵)
 > A van't Hoff plot of $\ln K_w$ against $1/T$ gives $\Delta H^\circ=R\cdot\text{slope}=52.7$ kJ/mol (literature ≈ 55.8): autoprotolysis is **endothermic**, so $K_w$ rises with $T$. "Pure water is neutral" means $[\mathrm H_3\mathrm O^+]=[\mathrm{OH}^-]$, i.e. pH $=\mathrm pK_w/2$, not pH 7.
-> **Correction of the slide:** it says "about 1 in $10^7$ molecules are hydronium". Since $[\mathrm{H_3O^+}]=10^{-7}$ M and pure water is 55.5 M, the fraction ionised is $10^{-7}/55.5=1.8\times10^{-9}$, i.e. **1 in $5.6\times10^{8}$**; the "$10^7$" is the exponent of the concentration. `[verify]`
+> - **Correction of the slide:** it says "about 1 in $10^7$ molecules are hydronium".
+> - Since $[\mathrm{H_3O^+}]=10^{-7}$ M and pure water is 55.5 M, the fraction ionised is $10^{-7}/55.5=1.8\times10^{-9}$, i.e. **1 in $5.6\times10^{8}$**; the "$10^7$" is the exponent of the concentration.
+> - `[verify]`
 
 **Limitations (slide 57).**
 * Fails for **acidic oxides without hydrogen** ($\mathrm{CO_2},\mathrm{SO_2},\mathrm{SO_3}$) and **basic substances without OH** ($\mathrm{NH_3}$, CaO, MgO).
@@ -96,7 +102,9 @@ The slide's message: the acid–base definitions are **not fundamental theories*
 <span class="scope-taught">taught</span> *slides 58–60* · <span class="scope-extra-book">extra · book</span> *S&A [[Shriver and Atkins Inorganic Chemistry 5th Ed.pdf#page=138|PDF p.138 ff.]]* · <span class="scope-extra-beyond">extra · beyond</span> *worked pH examples*
 
 > [!definition] Definition
-> **Definition (slide 58).** Brønsted and Lowry independently: **acids are proton donors, bases are proton acceptors.** In aqueous solution this does not differ from Arrhenius, but it **handles any protic solvent** (liquid NH$_3$, anhydrous H$_2$SO$_4$). Examples: $\mathrm{HF}$ ($\mathrm{HF(g)}+\mathrm{H_2O}\to\mathrm{H_3O^+}+\mathrm F^-$), the base $\mathrm{NH_3}$ ($\mathrm{H_2O}+\mathrm{NH_3}\to\mathrm{NH_4^+}+\mathrm{OH^-}$). **Water is amphoteric**: it acts as both Brønsted acid and base.
+> - **Definition (slide 58).** Brønsted and Lowry independently: **acids are proton donors, bases are proton acceptors.** In aqueous solution this does not differ from Arrhenius, but it **handles any protic solvent** (liquid NH$_3$, anhydrous H$_2$SO$_4$).
+> - Examples: $\mathrm{HF}$ ($\mathrm{HF(g)}+\mathrm{H_2O}\to\mathrm{H_3O^+}+\mathrm F^-$), the base $\mathrm{NH_3}$ ($\mathrm{H_2O}+\mathrm{NH_3}\to\mathrm{NH_4^+}+\mathrm{OH^-}$).
+> - **Water is amphoteric**: it acts as both Brønsted acid and base.
 
 **The hydronium ion** (slide 58, images): the $\mathrm{H_3O^+}$ ion is pyramidal (as in the crystal $\mathrm{[H_3O][ClO_4]}$); in water it is H-bonded into **$\mathrm{H_9O_4^+}$** ($\mathrm{H_3O^+}$ with three $\mathrm{H_2O}$), and in the gas phase large clusters such as **$\mathrm{H^+(H_2O)_{21}}$** form.
 
@@ -106,7 +114,9 @@ The slide's message: the acid–base definitions are **not fundamental theories*
 **Conjugate pairs (slide 60).** Proton transfer is fast in both directions, so the dynamic equilibrium describes the behaviour better than the forward reaction alone: $\mathrm{Acid_1+Base_2\rightleftharpoons Base_1+Acid_2}$ ($\mathrm{Base_1}$ is the conjugate base of $\mathrm{Acid_1}$; $\mathrm{Acid_2}$ the conjugate acid of $\mathrm{Base_2}$). *The conjugate base is what remains after a proton is lost*; *there is no fundamental distinction between an acid and a conjugate acid*: "a conjugate acid is just another acid".
 
 > [!derivation] Derivation · Strength, direction and the levelling effect (🟡)
-> For a pair, $K_a K_b=K_w$, i.e. $\mathbf{p}K_a+\mathbf pK_b=\mathbf pK_w=14$ (25 °C): $\mathrm{NH_4^+/NH_3}$ $\mathrm pK_a$ 9.25 ⇒ $\mathrm{NH_3}$ $\mathrm pK_b$ 4.75; $\mathrm{CH_3COOH}$ 4.76 ⇒ acetate 9.24; $\mathrm{HF}$ 3.17 ⇒ F$^-$ 10.83. A proton moves from the stronger acid (lower $\mathrm pK_a$) to the stronger base, and the equilibrium constant is $K=10^{\Delta\mathrm pK_a}$: acetic acid + ammonia, $\Delta\mathrm pK_a=9.25-4.76=4.49$, so $K=3\times10^4$: essentially complete. **Levelling:** in water no acid stronger than $\mathrm{H_3O^+}$ ($\mathrm pK_a=0$ on this scale) and no base stronger than $\mathrm{OH^-}$ ($\mathrm pK_a=14$) can exist; HClO$_4$, HCl and H$_2$SO$_4$ (first step) all appear equally strong (Figure CH4.1 B), and to rank them one needs a less basic solvent.
+> - For a pair, $K_a K_b=K_w$, i.e. $\mathbf{p}K_a+\mathbf pK_b=\mathbf pK_w=14$ (25 °C): $\mathrm{NH_4^+/NH_3}$ $\mathrm pK_a$ 9.25 ⇒ $\mathrm{NH_3}$ $\mathrm pK_b$ 4.75; $\mathrm{CH_3COOH}$ 4.76 ⇒ acetate 9.24; $\mathrm{HF}$ 3.17 ⇒ F$^-$ 10.83.
+> - A proton moves from the stronger acid (lower $\mathrm pK_a$) to the stronger base, and the equilibrium constant is $K=10^{\Delta\mathrm pK_a}$: acetic acid + ammonia, $\Delta\mathrm pK_a=9.25-4.76=4.49$, so $K=3\times10^4$: essentially complete.
+> - **Levelling:** in water no acid stronger than $\mathrm{H_3O^+}$ ($\mathrm pK_a=0$ on this scale) and no base stronger than $\mathrm{OH^-}$ ($\mathrm pK_a=14$) can exist; HClO$_4$, HCl and H$_2$SO$_4$ (first step) all appear equally strong (Figure CH4.1 B), and to rank them one needs a less basic solvent.
 
 > [!example] The two puzzles of slide 57 solved (🔵)
 > * **HCl + NH$_3$ (equal amounts)** gives $0.1$ M $\mathrm{NH_4^+}$, a weak acid with $K_a=5.6\times10^{-10}$: $[\mathrm H^+]=\sqrt{K_aC}=7.5\times10^{-6}$ M, **pH 5.12**: slightly acidic.
@@ -141,7 +151,9 @@ The most widely used, "because of its simplicity and broad applicability, especi
 All the definitions describe the acid as **donating a positive species** (hydrogen ion) or **accepting a negative species** (an electron pair or an oxide ion); the base as donating a negative species or accepting a positive one. **Generalise:** *acidity is a positive character of a species, which is decreased by reaction with a base; basicity is a negative character, decreased by reaction with an acid.* Two advantages: it **incorporates the content of all definitions** and **gives a criterion for correlating acid–base strength with electron density and molecular structure** — the idea that is applied in CH05 (oxoacid strength, Lewis acidity trends) and CH06 (hardness).
 
 > [!extra-beyond]- 🔵 Extra (beyond): how strong can an acid be? Acidity functions
-> In concentrated and non-aqueous media pH is replaced by the Hammett acidity function $H_0$. Anhydrous H$_2$SO$_4$ has $H_0\approx-12$; fluorosulfonic acid $\approx-15$; "magic acid" ($\mathrm{HSO_3F+SbF_5}$) $\approx-23$ (recalled `[verify]`). These are **Brønsted superacids made by adding a Lewis acid** ($\mathrm{SbF_5}$ withdraws F$^-$ from HSO$_3$F leaving a very weakly basic anion): the two definitions combined (CH05 §6).
+> - In concentrated and non-aqueous media pH is replaced by the Hammett acidity function $H_0$.
+> - Anhydrous H$_2$SO$_4$ has $H_0\approx-12$; fluorosulfonic acid $\approx-15$; "magic acid" ($\mathrm{HSO_3F+SbF_5}$) $\approx-23$ (recalled `[verify]`).
+> - These are **Brønsted superacids made by adding a Lewis acid** ($\mathrm{SbF_5}$ withdraws F$^-$ from HSO$_3$F leaving a very weakly basic anion): the two definitions combined (CH05 §6).
 
 ## 7. Which definition for which problem?
 <span class="scope-taught">taught (the comparison is mine, built on the slides)</span>

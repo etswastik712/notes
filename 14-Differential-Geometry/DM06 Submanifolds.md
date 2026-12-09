@@ -18,7 +18,11 @@ tags: [subject/diff-geometry, type/chapter, taught, extra/book, extra/beyond, sr
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!warning] What the lecture source says
-> Submanifolds appear in MT3184 in three places: **week 3** (slide DG8, *partly readable*: $T_pS\subset T_pM$ via a slice chart, $T_pS^2$ as a plane orthogonal to $p$), **week 4** (DG10: Prop 5.37, $T_pS=\{v:vf=0\text{ whenever }f|_S\equiv0\}$, with the converse inclusion "set as homework"), and **weeks 5–6** (DG12: **immersed submanifolds**, Prop 5.18; DG14–DG16: stabilisers and kernels are embedded submanifolds; DG19–DG20: $SL(n)$, $O(n)$ and $\mathrm{Lie}(O(n))=\{A+A^T=0\}$). Homework: **HW4 Q1** (regular value $\Rightarrow$ submanifold, $T_pS=\ker dF_p$), HW5 Q1. Sources: [[mt3184-differential-geometry-and-lie-groups/2026-08-20-august-17-21|Aug 17–21]], [[mt3184-differential-geometry-and-lie-groups/2026-08-27-august-24-28|Aug 24–28]], [[mt3184-differential-geometry-and-lie-groups/2026-09-03-august-31-september-4|Aug 31–Sep 4]] notes. Book: Lee Ch. 5 ([[John M. Lee - Introduction to Smooth Manifolds.pdf#page=116|Lee pp. 98–123]]; printed page = PDF page − 18). The slides' statement of the local slice criterion is only partly legible (`[!verify]`).
+> - Submanifolds appear in MT3184 in three places: **week 3** (slide DG8, *partly readable*: $T_pS\subset T_pM$ via a slice chart, $T_pS^2$ as a plane orthogonal to $p$), **week 4** (DG10: Prop 5.37, $T_pS=\{v:vf=0\text{ whenever }f|_S\equiv0\}$, with the converse inclusion "set as homework"), and **weeks 5–6** (DG12: **immersed submanifolds**, Prop 5.18; DG14–DG16: stabilisers and kernels are embedded submanifolds; DG19–DG20: $SL(n)$, $O(n)$ and $\mathrm{Lie}(O(n))=\{A+A^T=0\}$).
+> - Homework: **HW4 Q1** (regular value $\Rightarrow$ submanifold, $T_pS=\ker dF_p$), HW5 Q1.
+> - Sources: [[mt3184-differential-geometry-and-lie-groups/2026-08-20-august-17-21|Aug 17–21]], [[mt3184-differential-geometry-and-lie-groups/2026-08-27-august-24-28|Aug 24–28]], [[mt3184-differential-geometry-and-lie-groups/2026-09-03-august-31-september-4|Aug 31–Sep 4]] notes.
+> - Book: Lee Ch. 5 ([[John M. Lee - Introduction to Smooth Manifolds.pdf#page=116|Lee pp. 98–123]]; printed page = PDF page − 18).
+> - The slides' statement of the local slice criterion is only partly legible (`[!verify]`).
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
 > 🟢 **In syllabus (taught: DG8, DG10, DG12, DG14–DG20, HW4, HW5)**
@@ -59,7 +63,8 @@ flowchart LR
 <span class="scope-taught">taught</span> *Source: DG8 (slice chart), HW5 Q1* · <span class="scope-extra-book">extra · book</span> *Lee Props. 5.1–5.7, Thm 5.8, Example 5.9*
 
 > [!definition] Definition
-> A subset $S\subseteq M$ of a smooth $n$-manifold is an **embedded (regular) submanifold of dimension $k$** if it is a topological manifold in the **subspace topology** with a smooth structure making the inclusion $\iota:S\hookrightarrow M$ a smooth **embedding** (immersion + subspace topology, [[DM05 Immersions, Embeddings, Submersions and Coverings]]). The number $n-k$ is the **codimension**. Images of smooth embeddings are embedded submanifolds (Lee Prop. 5.2).
+> - A subset $S\subseteq M$ of a smooth $n$-manifold is an **embedded (regular) submanifold of dimension $k$** if it is a topological manifold in the **subspace topology** with a smooth structure making the inclusion $\iota:S\hookrightarrow M$ a smooth **embedding** (immersion + subspace topology, [[DM05 Immersions, Embeddings, Submersions and Coverings]]).
+> - The number $n-k$ is the **codimension**. Images of smooth embeddings are embedded submanifolds (Lee Prop. 5.2).
 
 > [!key] Local Slice Criterion (Lee Thm 5.8; DG8)
 > $S\subseteq M$ is an embedded $k$-submanifold iff every $p\in S$ lies in the domain of a smooth chart $(U,\varphi=(x^1,\dots,x^n))$ of $M$ with
@@ -84,10 +89,22 @@ flowchart LR
 > Let $F:M^m\to N^n$ be smooth and $q\in N$ a **regular value**: $dF_p$ is surjective at every $p\in S=F^{-1}(q)$. Then $S$ is an **embedded submanifold of dimension $m-n$** (if nonempty) and $T_pS=\ker dF_p$.
 
 > [!proof] Proof · Regular Level Set Theorem (HW4 Q1; Lee Cor. 5.14)
-> The set $\{p:dF_p\text{ surjective}\}$ is **open** (surjectivity means some $n\times n$ minor of the Jacobian is nonzero, an open condition), so $F$ restricted to an open $U\supseteq S$ is a submersion, of constant rank $n$. By the Rank Theorem, around each $p\in S$ there are charts with $F(x^1,\dots,x^m)=(x^1,\dots,x^n)$ and $q=(0,\dots,0)$; hence $S\cap U=\{x^1=\dots=x^n=0\}$, a slice (after reordering coordinates) of dimension $m-n$: a slice chart. Tangent space: $F\circ\iota$ is constant, so $dF_p\circ d\iota_p=0$ and $d\iota_p(T_pS)\subseteq\ker dF_p$; both have dimension $m-n$ (Rank–Nullity: $\dim\ker dF_p=m-n$), so equal. $\square$
+> - The set $\{p:dF_p\text{ surjective}\}$ is **open** (surjectivity means some $n\times n$ minor of the Jacobian is nonzero, an open condition), so $F$ restricted to an open $U\supseteq S$ is a submersion, of constant rank $n$.
+> - By the Rank Theorem, around each $p\in S$ there are charts with $F(x^1,\dots,x^m)=(x^1,\dots,x^n)$ and $q=(0,\dots,0)$; hence $S\cap U=\{x^1=\dots=x^n=0\}$, a slice (after reordering coordinates) of dimension $m-n$: a slice chart.
+> - Tangent space: $F\circ\iota$ is constant, so $dF_p\circ d\iota_p=0$ and $d\iota_p(T_pS)\subseteq\ker dF_p$; both have dimension $m-n$ (Rank–Nullity: $\dim\ker dF_p=m-n$), so equal.
+> - $\square$
 
 > [!example] The sphere
-> $F(x)=|x|^2:\mathbb R^{n+1}\to\mathbb R$, $dF_x=2x^T\ne0$ for $x\ne0$, so $1$ is a regular value and $S^n=F^{-1}(1)$ is an embedded $n$-submanifold with $T_pS^n=\ker dF_p=p^\perp$. At $p=(\tfrac14,\tfrac12,\tfrac{\sqrt{11}}4)$ the velocity $\alpha'(\tfrac14)=(1,2,-\tfrac5{\sqrt{11}})$ of the curve of HW3 Q1 satisfies $dF_p(\alpha'(\tfrac14))=2(\tfrac14+1-\tfrac54)=0$: it lies in $T_pS^2$ (figure C).
+> $F(x)=|x|^2:\mathbb R^{n+1}\to\mathbb R$, $dF_x=2x^T\ne0$ for $x\ne0$, so $1$ is a regular value and $S^n=F^{-1}(1)$ is an embedded $n$-submanifold with
+>
+> $$
+> \begin{aligned}
+> T_pS^n&=\ker dF_p\\
+> &=p^\perp
+> \end{aligned}.
+> $$
+>
+> At $p=(\tfrac14,\tfrac12,\tfrac{\sqrt{11}}4)$ the velocity $\alpha'(\tfrac14)=(1,2,-\tfrac5{\sqrt{11}})$ of the curve of HW3 Q1 satisfies $dF_p(\alpha'(\tfrac14))=2(\tfrac14+1-\tfrac54)=0$: it lies in $T_pS^2$ (figure C).
 
 > [!example] $SL(n,\mathbb R)$ and $O(n)$, with numbers
 > * $SL(n,\mathbb R)=\det^{-1}(1)$: $d(\det)_X(B)=\det X\operatorname{tr}(X^{-1}B)$ is onto $\mathbb R$ for every $X\in GL(n)$ (DM05 §2), so $1$ is a regular value: **$SL(n,\mathbb R)$ is an embedded submanifold of dimension $n^2-1$**, $T_ISL(n)=\ker(\operatorname{tr})$ (for $n=4$: $\operatorname{tr}$ is a $1\times16$ matrix of rank $1$, kernel of dimension $15$).
@@ -110,7 +127,15 @@ For an embedded submanifold $S\subseteq M$ the differential of the inclusion $d\
 > [!proof]- Proof of (c), including the converse the lecture left as homework
 > **1.** ($\subseteq$) If $v=d\iota_p(v')$ and $f|_S\equiv0$, then $vf=v'(f\circ\iota)=v'(0)=0$. ($\supseteq$) Let $v=\sum v^i\partial/\partial x^i|_p\in T_pM$ in a slice chart with $\varphi(S\cap U)=\{x^{k+1}=\dots=x^n=0\}$ and suppose $vf=0$ for all $f$ vanishing on $S$.
 >
-> **2.** For $j>k$ the function $f_j=\psi\,x^j$ (with a bump function $\psi$, $\psi=1$ near $p$, supported in $U$, [[DM02 Smooth Maps and Partitions of Unity]] §2) is smooth on $M$ and vanishes on $S$, so $0=vf_j=v(x^j)=v^j$.
+> **2.** For $j>k$ the function $f_j=\psi\,x^j$ (with a bump function $\psi$, $\psi=1$ near $p$, supported in $U$, [[DM02 Smooth Maps and Partitions of Unity]] §2) is smooth on $M$ and vanishes on $S$, so
+>
+> $$
+> \begin{aligned}
+> 0&=vf_j\\
+> &=v(x^j)\\
+> &=v^j
+> \end{aligned}.
+> $$
 >
 > **3.** Hence $v^j=0$ for $j>k$, i.e. $v\in\operatorname{span}\{\partial_1,\dots,\partial_k\}=T_pS$. $\square$
 
@@ -126,10 +151,15 @@ For an embedded submanifold $S\subseteq M$ the differential of the inclusion $d\
 > [!proof] Proof · Definition and Prop. 5.18 (DG12)
 > By construction $F:P\to S$ is a homeomorphism for the new topology and, with the transported charts, a diffeomorphism; the inclusion $S\to M$ is $F\circ(F:P\to S)^{-1}$, which is the immersion $F$ read on $S$. $\square$
 
-Examples: the figure-eight (with the topology of $(-\pi,\pi)$) and the **dense line on the torus** are immersed, not embedded; they are immersed submanifolds of dimension $1$ in the dimension-2 spaces $\mathbb R^2$ and $T^2$, whose images are *not* closed or not locally flat ([[DM05 Immersions, Embeddings, Submersions and Coverings]]). **Immersed submanifolds are locally embedded** (Prop. 5.22, from the Local Embedding Theorem): each point has a neighbourhood in $S$ that is an embedded submanifold. An immersed submanifold is embedded iff its own topology is the subspace topology (Prop. 5.21).
+- Examples: the figure-eight (with the topology of $(-\pi,\pi)$) and the **dense line on the torus** are immersed, not embedded; they are immersed submanifolds of dimension $1$ in the dimension-2 spaces $\mathbb R^2$ and $T^2$, whose images are *not* closed or not locally flat ([[DM05 Immersions, Embeddings, Submersions and Coverings]]).
+- **Immersed submanifolds are locally embedded** (Prop. 5.22, from the Local Embedding Theorem): each point has a neighbourhood in $S$ that is an embedded submanifold.
+- An immersed submanifold is embedded iff its own topology is the subspace topology (Prop. 5.21).
 
 > [!pitfall] Restricting maps to submanifolds
-> If $S$ is **embedded** and $F:N\to M$ is smooth with $F(N)\subseteq S$, then $F$ is **automatically smooth as a map into $S$** (Lee Cor. 5.30: in a slice chart the first $k$ components of $F$ are smooth). If $S$ is only **immersed**, $F$ need not even be continuous into $S$ (Thm 5.29 requires continuity): a smooth curve in $\mathbb R^2$ running along the figure-eight, switching from one branch to the other at the crossing, is smooth in $\mathbb R^2$ but not continuous for the topology of $(-\pi,\pi)$. This is why *Lie subgroups* (immersed) need care ([[DM08 Lie Groups]], [[DM15 Closed Subgroups and the Lie Correspondence]]). Also, an embedded submanifold has a **unique** smooth structure (Thm 5.31), while an immersed one carries one tied to its topology.
+> - If $S$ is **embedded** and $F:N\to M$ is smooth with $F(N)\subseteq S$, then $F$ is **automatically smooth as a map into $S$** (Lee Cor. 5.30: in a slice chart the first $k$ components of $F$ are smooth).
+> - If $S$ is only **immersed**, $F$ need not even be continuous into $S$ (Thm 5.29 requires continuity): a smooth curve in $\mathbb R^2$ running along the figure-eight, switching from one branch to the other at the crossing, is smooth in $\mathbb R^2$ but not continuous for the topology of $(-\pi,\pi)$.
+> - This is why *Lie subgroups* (immersed) need care ([[DM08 Lie Groups]], [[DM15 Closed Subgroups and the Lie Correspondence]]).
+> - Also, an embedded submanifold has a **unique** smooth structure (Thm 5.31), while an immersed one carries one tied to its topology.
 
 > [!key] Extension of functions from submanifolds (Lee Lemma 5.34)
 > If $S\subseteq M$ is an embedded submanifold, **closed** in $M$, every smooth $f:S\to\mathbb R$ extends to a smooth function on $M$ (slice charts + partition of unity, [[DM02 Smooth Maps and Partitions of Unity]] §4). Without "closed" it extends to a neighbourhood of $S$.

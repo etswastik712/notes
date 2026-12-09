@@ -18,7 +18,10 @@ tags: [subject/diff-geometry, type/chapter, taught, extra/book, extra/beyond, sr
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!warning] What the lecture source says and does not say
-> Week 1 of MT3184 (slides DG1–DG3, **unreadable scans**) "defined smooth manifolds and smooth maps, and talked about the partition of unity" ([[mt3184-differential-geometry-and-lie-groups/2026-08-07-august-3-7|Aug 3–7 note]]). What is certain about this chapter comes from the **homework and Test 1**: smoothness checked in one pair of charts (HW1 Q3), the antipodal map and the differential in local coordinates (HW2 Q4, Test 1 Q2), **bump functions** used to prove locality of tangent vectors (HW2 Q1, Test 1 Q1) and to extend a vector to a vector field (HW4 Q2). Whether the existence theorem for partitions of unity was *proved* in class is not confirmed (`[!verify]`); the proof here follows Lee Thm 2.23 and uses the exhaustion by compact sets of [[PA12 Separation, Countability and Local Compactness]]. Primary source: Lee Ch. 2 ([[John M. Lee - Introduction to Smooth Manifolds.pdf#page=51|Lee Ch. 2, pp. 33–50]]; printed page = PDF page − 18).
+> - Week 1 of MT3184 (slides DG1–DG3, **unreadable scans**) "defined smooth manifolds and smooth maps, and talked about the partition of unity" ([[mt3184-differential-geometry-and-lie-groups/2026-08-07-august-3-7|Aug 3–7 note]]).
+> - What is certain about this chapter comes from the **homework and Test 1**: smoothness checked in one pair of charts (HW1 Q3), the antipodal map and the differential in local coordinates (HW2 Q4, Test 1 Q2), **bump functions** used to prove locality of tangent vectors (HW2 Q1, Test 1 Q1) and to extend a vector to a vector field (HW4 Q2).
+> - Whether the existence theorem for partitions of unity was *proved* in class is not confirmed (`[!verify]`); the proof here follows Lee Thm 2.23 and uses the exhaustion by compact sets of [[PA12 Separation, Countability and Local Compactness]].
+> - Primary source: Lee Ch. 2 ([[John M. Lee - Introduction to Smooth Manifolds.pdf#page=51|Lee Ch. 2, pp. 33–50]]; printed page = PDF page − 18).
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
 > 🟢 **In syllabus (taught, by post, homework and Test 1)**
@@ -59,7 +62,8 @@ flowchart LR
 > [!definition] Definition
 > Let $M,N$ be smooth manifolds. A map $F:M\to N$ is **smooth** if every $p\in M$ has smooth charts $(U,\varphi)\ni p$ and $(V,\psi)\ni F(p)$ with $F(U)\subseteq V$ such that the **coordinate representation**
 > $$\widehat F=\psi\circ F\circ\varphi^{-1}:\varphi(U)\to\psi(V)$$
-> is smooth as a map between open subsets of Euclidean spaces. A **smooth function** is a smooth map $M\to\mathbb R$; $C^\infty(M)$ is the ring of them. A **diffeomorphism** is a smooth bijection with smooth inverse; $M,N$ are **diffeomorphic** if one exists.
+> - is smooth as a map between open subsets of Euclidean spaces. A **smooth function** is a smooth map $M\to\mathbb R$; $C^\infty(M)$ is the ring of them.
+> - A **diffeomorphism** is a smooth bijection with smooth inverse; $M,N$ are **diffeomorphic** if one exists.
 
 > [!intuition] Smooth means smooth in every coordinate system, because the coordinate changes are
 > The definition asks for *some* good charts around each point, but the next proposition says that then *all* charts work: coordinates are only a way of writing the map, and the transition maps are smooth, so the property cannot depend on them.
@@ -73,9 +77,13 @@ flowchart LR
 > a composition of smooth maps (transition maps of the smooth structure, and the hypothesis). $\square$
 
 > [!pitfall] Where continuity enters
-> A smooth map is automatically continuous (the representation is continuous and $F(U)\subseteq V$ forces $F|_U=\psi^{-1}\widehat F\varphi$). But *checking* smoothness of a map of unknown regularity in one chart pair presupposes $F$ continuous so that $F^{-1}(V)$ is a neighbourhood of $p$. A step function $F:\mathbb R\to\mathbb R$ ($0$ for $x\le0$, $1$ for $x>0$) has smooth coordinate representations away from $0$ but is not smooth.
+> - A smooth map is automatically continuous (the representation is continuous and $F(U)\subseteq V$ forces $F|_U=\psi^{-1}\widehat F\varphi$).
+> - But *checking* smoothness of a map of unknown regularity in one chart pair presupposes $F$ continuous so that $F^{-1}(V)$ is a neighbourhood of $p$.
+> - A step function $F:\mathbb R\to\mathbb R$ ($0$ for $x\le0$, $1$ for $x>0$) has smooth coordinate representations away from $0$ but is not smooth.
 
-**Consequences.** Smoothness is a **local** property ($F$ is smooth iff it is smooth on each open set of an open cover). Identities and constant maps are smooth; **compositions** of smooth maps are smooth (chain rule in charts); inclusions of open subsets, the coordinate maps $\varphi:U\to\varphi(U)$ (a chart is a diffeomorphism onto its image), the projections $M\times N\to M$ and the maps $p\mapsto(p,q)$ are smooth; a map $Z\to M\times N$ is smooth iff both components are. Matrix multiplication and inversion on $GL(n,\mathbb R)$ are smooth (polynomial, resp. rational with nonvanishing denominator $\det$), which will make $GL(n,\mathbb R)$ a Lie group ([[DM08 Lie Groups]]).
+- **Consequences.** Smoothness is a **local** property ($F$ is smooth iff it is smooth on each open set of an open cover).
+- Identities and constant maps are smooth; **compositions** of smooth maps are smooth (chain rule in charts); inclusions of open subsets, the coordinate maps $\varphi:U\to\varphi(U)$ (a chart is a diffeomorphism onto its image), the projections $M\times N\to M$ and the maps $p\mapsto(p,q)$ are smooth; a map $Z\to M\times N$ is smooth iff both components are.
+- Matrix multiplication and inversion on $GL(n,\mathbb R)$ are smooth (polynomial, resp. rational with nonvanishing denominator $\det$), which will make $GL(n,\mathbb R)$ a Lie group ([[DM08 Lie Groups]]).
 
 > [!example] The antipodal map, in stereographic charts (HW2 Q4)
 > $F:S^2\to S^2$, $F(x,y,z)=(-x,-y,-z)$, at $p=(0,0,1)$ (north pole, so $F(p)=(0,0,-1)$). Use $\psi_2$ at $p$ (valid at $N$: $\psi_2(N)=(0,0)$) and $\psi_1$ at $F(p)$ (valid at $S$). With $\psi_2^{-1}(u)=\dfrac{(2u,\,1-|u|^2)}{1+|u|^2}$ one gets $F(\psi_2^{-1}(u))=\dfrac{(-2u,\,|u|^2-1)}{1+|u|^2}$, hence
@@ -83,7 +91,10 @@ flowchart LR
 > So **$F$ is smooth** and in these charts it is the linear map $u\mapsto-u$ with derivative $-I_2$ everywhere (checked: $\max|\psi_1(F(\psi_2^{-1}(u)))+u|=5\times10^{-14}$ over 2000 random $u$, `dm_numbers.py`).
 
 > [!example] A smooth bijection that is not a diffeomorphism
-> Let $M'=\mathbb R$ with the smooth structure of the single chart $\varphi(x)=x^3$ and $\mathbb R$ standard ([[DM01 Smooth Manifolds]] §5). The identity $M'\to\mathbb R$ is a homeomorphism that is **not** smooth (its representation is $y\mapsto y^{1/3}$), while $F(x)=x^3$, $M'\to\mathbb R$ is a **diffeomorphism** (representation $y\mapsto y$). And $G:\mathbb R\to\mathbb R$, $G(x)=x^3$, between the *standard* structures is a smooth bijection but not a diffeomorphism ($G^{-1}$ is not smooth at $0$, because $G'(0)=0$). Moral: **a smooth bijection with invertible differential everywhere is a diffeomorphism** (inverse function theorem, [[PA13 The Derivative and the Inverse Function Theorem]] §4); without the condition it need not be.
+> - Let $M'=\mathbb R$ with the smooth structure of the single chart $\varphi(x)=x^3$ and $\mathbb R$ standard ([[DM01 Smooth Manifolds]] §5).
+> - The identity $M'\to\mathbb R$ is a homeomorphism that is **not** smooth (its representation is $y\mapsto y^{1/3}$), while $F(x)=x^3$, $M'\to\mathbb R$ is a **diffeomorphism** (representation $y\mapsto y$).
+> - And $G:\mathbb R\to\mathbb R$, $G(x)=x^3$, between the *standard* structures is a smooth bijection but not a diffeomorphism ($G^{-1}$ is not smooth at $0$, because $G'(0)=0$).
+> - Moral: **a smooth bijection with invertible differential everywhere is a diffeomorphism** (inverse function theorem, [[PA13 The Derivative and the Inverse Function Theorem]] §4); without the condition it need not be.
 
 ## 2. Bump functions
 <span class="scope-taught">taught (as a tool)</span> *Source: HW2 Q1, Test 1 Q1, HW4 Q2* · <span class="scope-extra-book">extra · book</span> *Lee Lemmas 2.20–2.22 (pp. 41–42), Prop. 2.25 (p. 44)*
@@ -93,14 +104,18 @@ flowchart LR
 
 > [!key] The flat function, the step, the bump
 > $$f(t)=\begin{cases}e^{-1/t}&t>0\\0&t\le0\end{cases},\qquad h(t)=\frac{f(t)}{f(t)+f(1-t)},\qquad b(x)=h(2-|x|)\ (x\in\mathbb R^n).$$
-> $f$ is smooth (every derivative has the form $P(1/t)e^{-1/t}\to0$ as $t\to0^+$, so all derivatives at $0$ are $0$). $h$ is smooth with $h=0$ for $t\le0$, $h=1$ for $t\ge1$ and $0<h<1$ in between (the denominator never vanishes). $b$ is smooth ($|x|$ is smooth off $0$ and $b\equiv1$ near $0$), $b=1$ on the closed ball $\overline B_1$, $b=0$ outside $B_2$, $0\le b\le1$.
+> - $f$ is smooth (every derivative has the form $P(1/t)e^{-1/t}\to0$ as $t\to0^+$, so all derivatives at $0$ are $0$).
+> - $h$ is smooth with $h=0$ for $t\le0$, $h=1$ for $t\ge1$ and $0<h<1$ in between (the denominator never vanishes).
+> - $b$ is smooth ($|x|$ is smooth off $0$ and $b\equiv1$ near $0$), $b=1$ on the closed ball $\overline B_1$, $b=0$ outside $B_2$, $0\le b\le1$.
 
 Numbers (`dm_numbers.py`): $f(0.01)=3.7\times10^{-44}$ and $f(t)/t^k$ at $t=0.01$ is $3.7\times10^{-34},\ 3.7\times10^{-24},\ 3.7\times10^{-4}$ for $k=5,10,20$ (flat: smaller than every power); $h(0.25)=0.0650$, $h(0.5)=0.5$, $h(0.75)=0.9350$; $b(0.5)=b(1)=1$, $b(1.5)=0.5$, $b(1.9)=1.4\times10^{-4}$, $b(2)=b(3)=0$ (figure A).
 
 **On a manifold.** A *regular coordinate ball* $B=\varphi^{-1}(B_r(x_0))$ has $\overline{B_r}$ inside a larger coordinate ball $B_{r'}(x_0)\subseteq\varphi(U)$ ($r'>r$). The function $b_{x_0,r}(x)=b((x-x_0)/r)$ pulled back by $\varphi$ and **extended by zero** to $M$ is a smooth function with compact support in $U$ (smooth because the support is a compact subset of the chart domain, closed in $M$ by the Hausdorff property, [[PA12 Separation, Countability and Local Compactness]]).
 
 > [!key] Locality of tangent vectors (HW2 Q1, Test 1 Q1: preview of [[DM03 Tangent Vectors and the Differential]])
-> If $f,g$ agree on a neighbourhood $U$ of $p$ and $X$ is a derivation at $p$ ($X(fg)=f(p)Xg+g(p)Xf$), then $Xf=Xg$. *Proof.* Put $u=f-g$, $u\equiv0$ on $U$. Take a bump $\psi$ with $\psi(p)=1$, $\operatorname{supp}\psi\subseteq U$. Then $\psi u=0$ on $M$, so $0=X(\psi u)=\psi(p)Xu+u(p)X\psi=Xu$, giving $Xf=Xg$. $\square$
+> - If $f,g$ agree on a neighbourhood $U$ of $p$ and $X$ is a derivation at $p$ ($X(fg)=f(p)Xg+g(p)Xf$), then $Xf=Xg$.
+> - *Proof.* Put $u=f-g$, $u\equiv0$ on $U$. Take a bump $\psi$ with $\psi(p)=1$, $\operatorname{supp}\psi\subseteq U$.
+> - Then $\psi u=0$ on $M$, so $0=X(\psi u)=\psi(p)Xu+u(p)X\psi=Xu$, giving $Xf=Xg$. $\square$
 
 ## 3. Partitions of unity
 <span class="scope-taught">taught (discussed)</span> *Source: Aug 3–7 post* · <span class="scope-extra-book">extra · book</span> *Lee Thm 2.23, Prop. 1.19*
@@ -115,10 +130,19 @@ Numbers (`dm_numbers.py`): $f(0.01)=3.7\times10^{-44}$ and $f(t)/t^k$ at $t=0.01
 > Let $K_1\subseteq K_2\subseteq\cdots$ be a compact exhaustion of $M$ ([[PA12 Separation, Countability and Local Compactness]] §4; exists because $M$ is second-countable, locally compact, Hausdorff), $K_0=K_{-1}=\varnothing$.
 > *Step 1 (many small bumps).* For $j\ge1$ the set $A_j=K_j\setminus\operatorname{int}K_{j-1}$ is compact and lies in the open set $W_j=\operatorname{int}K_{j+1}\setminus K_{j-2}$. For each $p\in A_j$ pick $\alpha(p)$ with $p\in U_{\alpha(p)}$, and a regular coordinate ball $B_p$ around $p$ with $\overline{B_p}\subseteq U_{\alpha(p)}\cap W_j$. Let $f_p\ge0$ be a smooth bump function with $f_p>0$ exactly on $B_p$ and $\operatorname{supp}f_p=\overline{B_p}$ (§2). The open sets $B_p$ cover the compact $A_j$; choose finitely many, $f_{j,1},\dots,f_{j,N_j}$, with supports in $W_j\cap U_{\alpha(j,k)}$.
 > *Step 2 (locally finite sum).* The collection $\{f_{j,k}\}_{j,k}$ has locally finite supports: $\operatorname{int}K_m$ meets $W_j$ only for $j\le m+1$ (because $K_{j-2}\supseteq K_m$ for $j\ge m+2$), and each $j$ contributes finitely many. So $f=\sum_{j,k}f_{j,k}$ is a smooth function, and $f>0$ everywhere since each $x\in A_j$ lies in some $B_p$ with $f_{j,k}>0$ there.
-> *Step 3 (normalise and group).* Put $\psi_{j,k}=f_{j,k}/f$ and, for $\alpha\in A$, $\psi_\alpha=\sum_{(j,k):\,\alpha(j,k)=\alpha}\psi_{j,k}$ (a locally finite sum; $=0$ if the index set is empty). Then $0\le\psi_\alpha\le1$, $\sum_\alpha\psi_\alpha=\sum\psi_{j,k}=1$, the family of supports is locally finite, and $\operatorname{supp}\psi_\alpha=\bigcup\operatorname{supp}\psi_{j,k}\subseteq U_\alpha$ (a locally finite union of closed sets is closed). $\square$
+> - *Step 3 (normalise and group).* Put $\psi_{j,k}=f_{j,k}/f$ and, for $\alpha\in A$, $\psi_\alpha=\sum_{(j,k):\,\alpha(j,k)=\alpha}\psi_{j,k}$ (a locally finite sum; $=0$ if the index set is empty).
+> - Then $0\le\psi_\alpha\le1$, $\sum_\alpha\psi_\alpha=\sum\psi_{j,k}=1$, the family of supports is locally finite, and $\operatorname{supp}\psi_\alpha=\bigcup\operatorname{supp}\psi_{j,k}\subseteq U_\alpha$ (a locally finite union of closed sets is closed).
+> - $\square$
 
 > [!example] A partition of unity on $\mathbb R$, with numbers
-> Cover $\mathbb R$ by $U_1=(-\infty,1)$ and $U_2=(0,\infty)$. Put $\psi_2(x)=h(3x-1)$ and $\psi_1=1-\psi_2$. Then $\psi_2=0$ for $x\le\tfrac13$, $=1$ for $x\ge\tfrac23$, so $\operatorname{supp}\psi_2=[\tfrac13,\infty)\subseteq U_2$ and $\operatorname{supp}\psi_1=(-\infty,\tfrac23]\subseteq U_1$. Values: $\psi_2(0.4)=0.0230$, $\psi_2(0.5)=0.5000$, $\psi_2(0.6)=0.9770$ (and $\psi_1$ the complements); $\psi_1+\psi_2=1$ exactly (figure B). Note that $h(x)$ itself would *not* do: $\operatorname{supp}h=[0,\infty)\not\subseteq(0,\infty)$.
+> - Cover $\mathbb R$ by $U_1=(-\infty,1)$ and $U_2=(0,\infty)$. Put $\psi_2(x)=h(3x-1)$ and $\psi_1=1-\psi_2$.
+> - Then $\psi_2=0$ for $x\le\tfrac13$, $=1$ for $x\ge\tfrac23$, so $\operatorname{supp}\psi_2=[\tfrac13,\infty)\subseteq U_2$ and $\operatorname{supp}\psi_1=(-\infty,\tfrac23]\subseteq U_1$.
+> - Values: $\psi_2(0.4)=0.0230$, $\psi_2(0.5)=0.5000$, $\psi_2(0.6)=0.9770$ (and $\psi_1$ the complements); $\psi_1+\psi_2=1$ exactly (figure B).
+> - Note that $h(x)$ itself would *not* do:
+>
+>   $$
+>   \operatorname{supp}h=[0,\infty)\not\subseteq(0,\infty).
+>   $$
 >
 > **On the circle:** for the covering of $S^1$ by $V_1=S^1\setminus\{N\}$, $V_2=S^1\setminus\{S\}$ take $\psi_1(x,y)=h(\tfrac12-y)$, $\psi_2=1-\psi_1$: $\psi_1=0$ where $y\ge\tfrac12$ (a neighbourhood of $N$) and $=1$ where $y\le-\tfrac12$; $\operatorname{supp}\psi_1\subseteq\{y\le\tfrac12\}\subseteq V_1$ and $\operatorname{supp}\psi_2\subseteq\{y\ge-\tfrac12\}\subseteq V_2$ (verified on a grid, figure C).
 
@@ -140,7 +164,9 @@ Numbers (`dm_numbers.py`): $f(0.01)=3.7\times10^{-44}$ and $f(t)/t^k$ at $t=0.01
 > Let $A\subseteq M$ be closed and $f:A\to\mathbb R^k$ a function that extends smoothly *near each point of $A$* (i.e. $f$ is smooth in the sense that each $p\in A$ has a neighbourhood $W_p$ and a smooth $\tilde f_p:W_p\to\mathbb R^k$ with $\tilde f_p|_{W_p\cap A}=f|_{W_p\cap A}$). For every open $U\supseteq A$ there is a smooth $\tilde f:M\to\mathbb R^k$ with $\tilde f|_A=f$ and $\operatorname{supp}\tilde f\subseteq U$.
 
 > [!proof] Proof · Extension lemma for smooth functions (Lee Lemma 2.26)
-> Cover $A$ by the $W_p\cap U$ and $M$ by adding $M\setminus A$ (where define $\tilde f_0=0$). A subordinate partition of unity $\{\psi_p,\psi_0\}$ gives $\tilde f=\sum\psi_p\tilde f_p$ (extended by $0$ off $\operatorname{supp}\psi_p$); on $A$, $\psi_0=0$, $\sum\psi_p=1$ and each $\tilde f_p=f$ on $A\cap W_p$, so $\tilde f=f$. $\square$
+> - Cover $A$ by the $W_p\cap U$ and $M$ by adding $M\setminus A$ (where define $\tilde f_0=0$).
+> - A subordinate partition of unity $\{\psi_p,\psi_0\}$ gives $\tilde f=\sum\psi_p\tilde f_p$ (extended by $0$ off $\operatorname{supp}\psi_p$); on $A$, $\psi_0=0$, $\sum\psi_p=1$ and each $\tilde f_p=f$ on $A\cap W_p$, so $\tilde f=f$.
+> - $\square$
 
 > [!theorem] Smooth Urysohn lemma (a consequence of partitions of unity; compare Lee Thm 2.29: every closed set is the zero set of a smooth function)
 > Disjoint closed sets $A,B\subseteq M$ are **separated by a smooth function**: there is a smooth $f:M\to[0,1]$ with $f=0$ on $A$ and $f=1$ on $B$.

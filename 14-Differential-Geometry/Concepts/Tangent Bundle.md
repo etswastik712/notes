@@ -21,7 +21,8 @@ tags: [subject/diff-geometry, type/concept, taught, src/lecture-notes, src/book,
 > [!intuition] In one picture
 > All tangent spaces glued into one space: a point of $TM$ is a position together with a velocity at that position (phase space of motion on $M$).
 
-$TS^1\cong S^1\times\mathbb R$ ($(w,v)\mapsto(1/w,-v/w^2)$); $T\mathbb R^n=\mathbb R^{2n}$; $TS^2$ is not trivial (Hairy Ball). Vector fields are sections of $\pi$ ([[DM10 Vector Fields and Lie Brackets]]). Built with the [[Smooth Manifold Chart Lemma]].
+- $TS^1\cong S^1\times\mathbb R$ ($(w,v)\mapsto(1/w,-v/w^2)$); $T\mathbb R^n=\mathbb R^{2n}$; $TS^2$ is not trivial (Hairy Ball).
+- Vector fields are sections of $\pi$ ([[DM10 Vector Fields and Lie Brackets]]). Built with the [[Smooth Manifold Chart Lemma]].
 
 Used in: [[DM04 The Tangent Bundle and the Rank Theorem]]. Related: [[Global Differential]] · [[Local Frame]] · [[Smooth Manifold Chart Lemma]].
 

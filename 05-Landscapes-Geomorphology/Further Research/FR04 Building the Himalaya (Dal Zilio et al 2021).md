@@ -17,7 +17,10 @@ tags: [subject/landscapes, type/chapter, extra/book, src/papers, src/slides, sta
 <span class="scope-extra-book">extra · paper (a review; not examinable, read for understanding)</span>
 
 > [!summary] The paper in one paragraph
-> L. Dal Zilio, G. Hetényi, J. Hubbard and L. Bollinger, **"Building the Himalaya from tectonic to earthquake scales"**, *Nature Reviews Earth & Environment* 2 (April 2021) 251–268 ([[s43017-021-00143-1.pdf]]). A review (18 pages) of how the Himalaya grew by **millions of years** of India–Eurasia convergence *and* how that convergence is released in **earthquakes** every few hundred years. The central message: the two time scales are coupled. The plate-boundary fault, the **Main Himalayan Thrust (MHT)**, developed over millions of years; the **surface morphology** shows that most convergence is accommodated on it; **GPS (tectonic geodesy)** shows that it is locked and loading elastically between earthquakes; **partial ruptures** may mostly occur in the **downdip** part of the MHT, whereas **great ($M_w\ge8$) earthquakes** are complete megathrust ruptures that release accumulated residual strain; and structures built over millions of years (segmentation along the arc) influence **where and how far** earthquakes rupture and thus **how the mountain grows**.
+> - L. Dal Zilio, G. Hetényi, J. Hubbard and L. Bollinger, **"Building the Himalaya from tectonic to earthquake scales"**, *Nature Reviews Earth & Environment* 2 (April 2021) 251–268 ([[s43017-021-00143-1.pdf]]).
+> - A review (18 pages) of how the Himalaya grew by **millions of years** of India–Eurasia convergence *and* how that convergence is released in **earthquakes** every few hundred years.
+> - The central message: the two time scales are coupled.
+> - The plate-boundary fault, the **Main Himalayan Thrust (MHT)**, developed over millions of years; the **surface morphology** shows that most convergence is accommodated on it; **GPS (tectonic geodesy)** shows that it is locked and loading elastically between earthquakes; **partial ruptures** may mostly occur in the **downdip** part of the MHT, whereas **great ($M_w\ge8$) earthquakes** are complete megathrust ruptures that release accumulated residual strain; and structures built over millions of years (segmentation along the arc) influence **where and how far** earthquakes rupture and thus **how the mountain grows**.
 
 > [!key] After this chapter you can
 > - define orogen, megathrust, seismic cycle, interseismic strain, coupling, partial versus great rupture and segmentation,
@@ -26,7 +29,9 @@ tags: [subject/landscapes, type/chapter, extra/book, src/papers, src/slides, sta
 > - use the paper as a *reading list* for a deeper study.
 
 > [!warning] How much of this paper I read
-> This chapter is a **guided introduction**, written from the abstract, the introduction, the "Key points" box, the glossary terms in the margins and the reference to figures; I read these carefully but did **not** read the body of the review (sections on structure, geodesy, earthquake-cycle models, segmentation and the figures' details) line by line. Every statement attributed to the paper below is from the parts I read; statements marked "mine" are my own reasoning or computation. Use the chapter to know *what to look for* when reading the review.
+> - This chapter is a **guided introduction**, written from the abstract, the introduction, the "Key points" box, the glossary terms in the margins and the reference to figures; I read these carefully but did **not** read the body of the review (sections on structure, geodesy, earthquake-cycle models, segmentation and the figures' details) line by line.
+> - Every statement attributed to the paper below is from the parts I read; statements marked "mine" are my own reasoning or computation.
+> - Use the chapter to know *what to look for* when reading the review.
 
 ## 1. The setting, in the paper's own numbers
 > [!example] Facts stated in the introduction

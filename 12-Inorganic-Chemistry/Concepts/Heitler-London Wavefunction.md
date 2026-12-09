@@ -22,7 +22,8 @@ tags: [subject/chemistry, type/concept, taught, extra/beyond, src/slides, src/ow
 > Two electrons, two nuclei, and no way to say which electron belongs to which: add both possibilities.
 
 ## Numbers (checked by numerical integration)
-$S=0.858,\ 0.753,\ 0.586,\ 0.189$ at $R=1,\ 1.4,\ 2,\ 4\,a_0$. At $r_e=0.74$ Å: $S=0.7534$, $N=0.5648$. Dissociation energy quoted on the slide: 4.5 eV $=434$ kJ/mol. Only **paired spins** (singlet, symmetric spatial function) bond; the triplet has the antisymmetric spatial function and repels.
+- $S=0.858,\ 0.753,\ 0.586,\ 0.189$ at $R=1,\ 1.4,\ 2,\ 4\,a_0$. At $r_e=0.74$ Å: $S=0.7534$, $N=0.5648$. Dissociation energy quoted on the slide: 4.5 eV $=434$ kJ/mol.
+- Only **paired spins** (singlet, symmetric spatial function) bond; the triplet has the antisymmetric spatial function and repels.
 
 > [!pitfall] The sum, not the product
 > $\chi_A(1)\chi_B(2)$ alone treats the electrons as distinguishable; the exchange term $\chi_A(2)\chi_B(1)$ carries the bonding.

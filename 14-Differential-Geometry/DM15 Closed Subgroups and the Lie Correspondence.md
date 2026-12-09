@@ -21,7 +21,13 @@ tags: [subject/diff-geometry, type/chapter, taught, extra/book, extra/beyond, sr
 
 > [!note] Update 2026-11-07: the Frobenius theorem *is* now on the slides
 > After this chapter was written, the lectures of **26 Oct–6 Nov (DG27–DG30)** proved the Closed Subgroup Theorem (the proof of §1 agrees with the lecture's: $\mathfrak h$ a subspace by Trotter, the Claim $\exp(U\cap\mathfrak h)=\exp U\cap H$, slice charts) and **taught distributions, foliations, the Frobenius theorem and Thm 19.26** in full. So §3 below ("statement", labelled extra · book) is superseded as a *scope* label: the material is **taught** and is written out in [[DM16 Distributions, Involutivity and the Frobenius Theorem]] and [[DM17 Foliations, Weakly Embedded Submanifolds and Lie Subgroups]] (weakly embedded submanifolds, Lemma 19.24, Thms 19.25–19.26 with proof, HW10). Nothing in this chapter was removed.
-> The **Closed Subgroup Theorem** is stated in **week 6** (slide DG14, **Thm 20.12**), with a proof outline that, as far as it can be read, proves only the *easy* direction (an embedded subgroup is closed); the hard direction needs $\exp$ and is Lee's proof (§1, extra · book). The **Lie correspondence** is **week 7** (slide DG18: $G\mapsto\mathrm{Lie}(G)$, **Homomorphism Theorem** (the OCR numbers it "Thm 20.19; check"), well defined, injective, surjective by **Lie's third theorem**) and **weeks 6 and 10** (DG17, DG19–DG20: Ado's theorem). Homework: **HW9 Q6** (the closure of a Lie subgroup; every Lie subgroup is embedded or dense in an embedded one). The **Frobenius theorem** is *not* on the legible slides: §3 states it (extra · book) because the existence of a subgroup for each subalgebra needs it. Sources: [[mt3184-differential-geometry-and-lie-groups/2026-09-10-september-7-12|Sep 7–12]], [[mt3184-differential-geometry-and-lie-groups/2026-09-15-september-14-18|Sep 14–18]], [[mt3184-differential-geometry-and-lie-groups/2026-10-10-october-5-9|Oct 5–9]] notes, [[mt3184-differential-geometry-and-lie-groups/2026-10-26-hw9|HW9]]. Book: Lee Ch. 19 §§ The Frobenius Theorem, Lie subalgebras and Lie subgroups; Ch. 20 §§ The Closed Subgroup Theorem, The Lie Correspondence ([[John M. Lee - Introduction to Smooth Manifolds.pdf#page=523|Lee pp. 505–507, 523–533]]; printed page = PDF page − 18). DG14, DG18 are noisy OCR (`[!verify]`).
+> - The **Closed Subgroup Theorem** is stated in **week 6** (slide DG14, **Thm 20.12**), with a proof outline that, as far as it can be read, proves only the *easy* direction (an embedded subgroup is closed); the hard direction needs $\exp$ and is Lee's proof (§1, extra · book).
+> - The **Lie correspondence** is **week 7** (slide DG18: $G\mapsto\mathrm{Lie}(G)$, **Homomorphism Theorem** (the OCR numbers it "Thm 20.19; check"), well defined, injective, surjective by **Lie's third theorem**) and **weeks 6 and 10** (DG17, DG19–DG20: Ado's theorem).
+> - Homework: **HW9 Q6** (the closure of a Lie subgroup; every Lie subgroup is embedded or dense in an embedded one).
+> - The **Frobenius theorem** is *not* on the legible slides: §3 states it (extra · book) because the existence of a subgroup for each subalgebra needs it.
+> - Sources: [[mt3184-differential-geometry-and-lie-groups/2026-09-10-september-7-12|Sep 7–12]], [[mt3184-differential-geometry-and-lie-groups/2026-09-15-september-14-18|Sep 14–18]], [[mt3184-differential-geometry-and-lie-groups/2026-10-10-october-5-9|Oct 5–9]] notes, [[mt3184-differential-geometry-and-lie-groups/2026-10-26-hw9|HW9]].
+> - Book: Lee Ch. 19 §§ The Frobenius Theorem, Lie subalgebras and Lie subgroups; Ch. 20 §§ The Closed Subgroup Theorem, The Lie Correspondence ([[John M. Lee - Introduction to Smooth Manifolds.pdf#page=523|Lee pp. 505–507, 523–533]]; printed page = PDF page − 18).
+> - DG14, DG18 are noisy OCR (`[!verify]`).
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
 > 🟢 **In syllabus (taught: DG14, DG17–DG20, HW9 Q6)**
@@ -41,7 +47,9 @@ tags: [subject/diff-geometry, type/chapter, taught, extra/book, extra/beyond, sr
 > - state **Frobenius** and use it for **Lie subgroups $\leftrightarrow$ Lie subalgebras**.
 
 > [!intuition] The one-sentence story
-> The Lie algebra captures the group *near the identity*; $\exp$ is a local diffeomorphism, and the Trotter formula turns sums into products, so a **closed** subgroup is cut out near $e$ by a linear subspace of $\mathfrak g$: that is a slice chart. Globally, information is lost exactly through **topology**: $\mathbb R^n$ and $T^n$, $SU(2)$ and $SO(3)$ share a Lie algebra. On **simply connected** groups nothing is lost: Lie algebra homomorphisms integrate (the graph of $\varphi$ is a subalgebra, hence a subgroup that covers $G$, hence is $G$), and every finite-dimensional algebra occurs (Ado).
+> - The Lie algebra captures the group *near the identity*; $\exp$ is a local diffeomorphism, and the Trotter formula turns sums into products, so a **closed** subgroup is cut out near $e$ by a linear subspace of $\mathfrak g$: that is a slice chart.
+> - Globally, information is lost exactly through **topology**: $\mathbb R^n$ and $T^n$, $SU(2)$ and $SO(3)$ share a Lie algebra.
+> - On **simply connected** groups nothing is lost: Lie algebra homomorphisms integrate (the graph of $\varphi$ is a subalgebra, hence a subgroup that covers $G$, hence is $G$), and every finite-dimensional algebra occurs (Ado).
 
 ```mermaid
 flowchart LR
@@ -69,13 +77,18 @@ flowchart LR
 > [!proof] Proof · (c)$\Rightarrow$(a): an embedded subgroup is closed (DG14 outline; Lee Thm 7.21)
 > **1.** Let $g\in\overline H$, $g=\lim h_i$ with $h_i\in H$. Take a slice chart $(U,\varphi)$ for $H$ at $e$ (so $H\cap U$ is closed in $U$), an open $V\ni e$ with $\overline V$ compact $\subset U$, and an open $W\ni e$ with $W^{-1}W\subseteq V$ (continuity of $(a,b)\mapsto a^{-1}b$ at $(e,e)$; HW5 Q4, [[DM08 Lie Groups]] §1).
 >
-> **2.** Since $gW$ is a neighbourhood of $g$, $h_i\in gW$ for large $i$, so $h_i^{-1}h_j\in W^{-1}g^{-1}gW=W^{-1}W\subseteq V$ for large $i,j$. Fix such an $i$ and let $j\to\infty$: the elements $h_i^{-1}h_j\in H\cap\overline V\subseteq H\cap U$ converge to $h_i^{-1}g\in\overline V\subseteq U$; since $H\cap U$ is closed in $U$, $h_i^{-1}g\in H$, hence $g\in H$. $\square$
+> **2.** Since $gW$ is a neighbourhood of $g$, $h_i\in gW$ for large $i$, so $h_i^{-1}h_j\in W^{-1}g^{-1}gW=W^{-1}W\subseteq V$ for large $i,j$.
+>
+> - Fix such an $i$ and let $j\to\infty$: the elements $h_i^{-1}h_j\in H\cap\overline V\subseteq H\cap U$ converge to $h_i^{-1}g\in\overline V\subseteq U$; since $H\cap U$ is closed in $U$, $h_i^{-1}g\in H$, hence $g\in H$.
+> - $\square$
 
 > [!key] (a)$\Rightarrow$(b),(c): a closed subgroup is embedded (Lee's proof; uses [[DM14 One-Parameter Subgroups and the Exponential Map]])
 > Let $H$ be closed and $\mathfrak h=\{X\in\mathfrak g:\exp tX\in H\ \forall t\in\mathbb R\}$.
 > **Step 1: $\mathfrak h$ is a linear subspace.** Closed under scalars by definition. If $X,Y\in\mathfrak h$ then $\exp\tfrac tnX\,\exp\tfrac tnY\in H$ for all $n$, so $\big(\exp\tfrac tnX\exp\tfrac tnY\big)^n\in H$ and by the **Trotter formula** (DM14, Cor. 20.11) its limit $\exp t(X+Y)\in H$ because $H$ is closed: $X+Y\in\mathfrak h$.
 > **Step 2: a neighbourhood $U$ of $0$ with $\exp(U\cap\mathfrak h)=\exp U\cap H$.** Choose a complement $\mathfrak b$, $\mathfrak g=\mathfrak h\oplus\mathfrak b$. By HW9 Q3 (DM14) $\Phi(X,Y)=\exp X\exp Y$ is a diffeomorphism near $(0,0)$. Suppose no such $U$ exists: then there are $h_i\in H$, $h_i\to e$, not in $\exp\mathfrak h$; write $h_i=\exp X_i\exp Y_i$ with $(X_i,Y_i)\to(0,0)$, $X_i\in\mathfrak h$, $Y_i\in\mathfrak b$. Since $\exp X_i\in H$, $\exp Y_i=(\exp X_i)^{-1}h_i\in H$, and $Y_i\ne0$ (else $h_i\in\exp\mathfrak h$). Put $c_i=|Y_i|\to0$ and pass to a subsequence with $Y_i/c_i\to Y\in\mathfrak b$, $|Y|=1$. For $t\in\mathbb R$ let $n_i=\lfloor t/c_i\rfloor$; then $n_ic_i\to t$, $n_iY_i=(n_ic_i)(Y_i/c_i)\to tY$, and $\exp n_iY_i=(\exp Y_i)^{n_i}\in H$, so $\exp tY\in H$ since $H$ is closed. Thus $Y\in\mathfrak h\cap\mathfrak b=\{0\}$, contradicting $|Y|=1$.
-> **Step 3: slice charts.** With a linear isomorphism $E:\mathfrak g\to\mathbb R^m$, $E(\mathfrak h)=\mathbb R^k$, the map $E\circ\exp^{-1}:\exp U\to\mathbb R^m$ is a chart carrying $\exp U\cap H=\exp(U\cap\mathfrak h)$ onto a slice. For $h\in H$, $L_h(H)=H$, so $(E\circ\exp^{-1})\circ L_h^{-1}$ is a slice chart at $h$. Hence $H$ is an embedded submanifold, thus an embedded Lie subgroup (Prop. 7.11). $\square$ Moreover **$\mathrm{Lie}(H)=\mathfrak h$** (Prop. 20.9).
+> - **Step 3: slice charts.** With a linear isomorphism $E:\mathfrak g\to\mathbb R^m$, $E(\mathfrak h)=\mathbb R^k$, the map $E\circ\exp^{-1}:\exp U\to\mathbb R^m$ is a chart carrying $\exp U\cap H=\exp(U\cap\mathfrak h)$ onto a slice.
+> - For $h\in H$, $L_h(H)=H$, so $(E\circ\exp^{-1})\circ L_h^{-1}$ is a slice chart at $h$. Hence $H$ is an embedded submanifold, thus an embedded Lie subgroup (Prop. 7.11).
+> - $\square$ Moreover **$\mathrm{Lie}(H)=\mathfrak h$** (Prop. 20.9).
 
 > [!example] Closed subgroups, non-closed ones, and the picture
 > * **Closed (hence embedded Lie subgroups):** $SL(n,\mathbb R)=\det^{-1}(1)$, $O(n)$, $SO(n)$, $U(n)$, $SU(n)$ (preimages of points, closed), the centre of $G$, discrete closed subgroups such as $\mathbb Z\subset\mathbb R$ ($\mathfrak h=\{0\}$), the circle $H=\{(2t,3t)\}\subset T^2$ ($\mathfrak h=\mathrm{span}(2,3)$).
@@ -108,7 +121,17 @@ flowchart LR
 >
 > **3.** Since $K$ is connected and $G$ is **simply connected**, the covering is one-sheeted ([[PA15 Covering Spaces and the Fundamental Group]]): $\pi_1$ is a diffeomorphism.
 >
-> **4.** Put $\Phi=\pi_2\circ\pi_1^{-1}$; then $\Phi_*X=(\pi_2)_*(\pi_1)_*^{-1}X=\varphi X$. **Uniqueness.** $\Phi(\exp X)=\exp(\Phi_*X)$ (DM14, Prop. 20.8(g)) and a connected group is generated by $\exp\mathfrak g$ (a neighbourhood of $e$, DM08 Prop 7.14(c)), so $\Phi$ is determined by $\Phi_*$. $\square$ *(Lee's proof integrates the Lie algebra action $\mathfrak g\to\mathfrak X(H)$ with the Fundamental Theorem on Lie algebra actions, Thm 20.16.)*
+> **4.** Put $\Phi=\pi_2\circ\pi_1^{-1}$; then
+>
+> $$
+> \begin{aligned}
+> \Phi_*X&=(\pi_2)_*(\pi_1)_*^{-1}X\\
+> &=\varphi X
+> \end{aligned}.
+> $$
+>
+> - **Uniqueness.** $\Phi(\exp X)=\exp(\Phi_*X)$ (DM14, Prop. 20.8(g)) and a connected group is generated by $\exp\mathfrak g$ (a neighbourhood of $e$, DM08 Prop 7.14(c)), so $\Phi$ is determined by $\Phi_*$.
+> - $\square$ *(Lee's proof integrates the Lie algebra action $\mathfrak g\to\mathfrak X(H)$ with the Fundamental Theorem on Lie algebra actions, Thm 20.16.)*
 
 > [!corollary] Corollary 20.20, the Lie correspondence (Thm 20.21), Lie's third theorem (DG18–DG20)
 > (a) **Injective:** if $G,H$ are simply connected with isomorphic Lie algebras then $G\cong H$. *Proof.* A Lie algebra isomorphism $\varphi$ and its inverse integrate to $\Phi:G\to H$, $\Psi:H\to G$; $\Psi\circ\Phi$ and $\mathrm{Id}_G$ both have induced map $\mathrm{Id}$, so are equal by uniqueness; likewise $\Phi\circ\Psi=\mathrm{Id}_H$. $\square$

@@ -24,7 +24,10 @@ tags: [subject/climate, type/concept, taught, extra/beyond, src/argha, status/dr
 $f_i>0$ amplifies, $f_i<0$ damps, $f\ge1$ is runaway in the linear model. Interpretation as an **iteration**: warming $\Delta T_0=\Lambda_PF$ changes $y_i$, which adds $f\Delta T_0$, which changes $y_i$ again … so $\Delta T=\Lambda_PF(1+f+f^2+\cdots)=\Lambda_PF/(1-f)$ for $|f|<1$.
 
 > [!extra-beyond]- Extra (beyond): the same bookkeeping in IPCC language
-> IPCC uses feedback *parameters* $\lambda_i$ in W m⁻² K⁻¹ (negative = stabilising) so that $\Lambda=1/(-\lambda_{\rm net})$. The two are related by $f_i=\lambda_i/|\lambda_P|$. Approximate AR6-type values (`[verify]`): Planck −3.2, water vapour +1.8, lapse rate −0.5, surface albedo +0.35, clouds +0.4, so $\lambda_{\rm net}\approx-1.15$, gain $\approx3.2/1.15\approx2.8$ and $f_{\rm WV}\approx0.56$ (compare Wallace & Hobbs: 0.5). For $F_{2\times\mathrm{CO}_2}=3.7$ W m⁻² this gives ≈ 3.2 K.
+> - IPCC uses feedback *parameters* $\lambda_i$ in W m⁻² K⁻¹ (negative = stabilising) so that $\Lambda=1/(-\lambda_{\rm net})$.
+> - The two are related by $f_i=\lambda_i/|\lambda_P|$.
+> - Approximate AR6-type values (`[verify]`): Planck −3.2, water vapour +1.8, lapse rate −0.5, surface albedo +0.35, clouds +0.4, so $\lambda_{\rm net}\approx-1.15$, gain $\approx3.2/1.15\approx2.8$ and $f_{\rm WV}\approx0.56$ (compare Wallace & Hobbs: 0.5).
+> - For $F_{2\times\mathrm{CO}_2}=3.7$ W m⁻² this gives ≈ 3.2 K.
 
 Used in [[CL04 Feedback and Multiple Steady States]], [[CL08 Greenhouse Models]]. See [[Ice-Albedo Feedback]], [[Planck Sensitivity]], [[Linearisation and Sensitivity]].
 

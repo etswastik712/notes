@@ -74,7 +74,16 @@ tags: [subject/eco-evo, type/problems, taught, extra/beyond, src/slides, src/own
 > $\ln(100/0.01)/0.39=23.6$ generations. A hundred-fold better data adds only $\ln100/0.39=11.8$ generations (total 35.4). **Precision buys additive, not multiplicative, forecast time.**
 
 ## C. Competition
-**C1. Three outcomes from isocline intercepts (EE04 §4).** $K_1=200$, $K_2=150$, $r_1=r_2=0.5$. For each case (i) $\alpha_{12}=0.6,\ \alpha_{21}=0.9$; (ii) $0.6,\ 0.5$; (iii) $1.6,\ 0.9$: give the outcome, the interior point, and (if it exists) its stability.
+**C1. Three outcomes from isocline intercepts (EE04 §4).** $K_1=200$, $K_2=150$,
+
+$$
+\begin{aligned}
+r_1&=r_2\\
+&=0.5
+\end{aligned}.
+$$
+
+For each case (i) $\alpha_{12}=0.6,\ \alpha_{21}=0.9$; (ii) $0.6,\ 0.5$; (iii) $1.6,\ 0.9$: give the outcome, the interior point, and (if it exists) its stability.
 
 > [!solution]- Solution C1
 > Thresholds: $\alpha_{12}<K_1/K_2=1.333$ and $\alpha_{21}<K_2/K_1=0.75$ for coexistence. (i) $\alpha_{21}=0.9>0.75$ but $\alpha_{12}=0.6<1.333$: **species 1 wins**. Note $\alpha_{12}\alpha_{21}=0.54<1$, so the product test alone would wrongly predict coexistence; the interior point $(239,\,-65)$ has $N_2<0$ and is not feasible. (ii) both below: coexistence at $(157.1,\ 71.4)$, eigenvalues $-0.50,\ -0.131$: stable node. (iii) $\alpha_{12}=1.6>1.333$ and $\alpha_{21}=0.9>0.75$ (product 1.44): **priority effect**; interior point $(90.9,\ 68.2)$ is a saddle (eigenvalues $+0.046,\ -0.50$) and the winner depends on the start. (EE04 §4; [[Lotka-Volterra Competition Model]].)
@@ -87,7 +96,7 @@ tags: [subject/eco-evo, type/problems, taught, extra/beyond, src/slides, src/own
 **C3. Niche overlap (EE04 §6, 🔵).** With $\alpha=\exp(-d^2/4\sigma^2)$, find $d/\sigma$ giving $\alpha=0.5,\ 0.25,\ 0.1$, and $\alpha$ at $d/\sigma=0.5,1,2,3$.
 
 > [!solution]- Solution C3
-> $d/\sigma=2\sqrt{-\ln\alpha}=1.665,\ 2.355,\ 3.035$. $\alpha=0.939,\ 0.779,\ 0.368,\ 0.105$. Overlap falls quickly: species separated by two niche widths compete about a third as strongly as identical species.
+> - $d/\sigma=2\sqrt{-\ln\alpha}=1.665,\ 2.355,\ 3.035$. $\alpha=0.939,\ 0.779,\ 0.368,\ 0.105$. Overlap falls quickly: species separated by two niche widths compete about a third as strongly as identical species.
 
 ## D. Predation
 **D1. Equilibria and cycles (EE05 §3).** $r=0.8$, $p=0.01$, $a=0.4$, $m=0.6$. (a) $H^*,\ P^*$ and the small-cycle period. (b) Double $r$. (c) A pesticide adds a death rate $0.2$ to both species. (d) On the orbit through $(H,P)=(100,40)$, what is conserved and what are the ranges?
@@ -98,12 +107,17 @@ tags: [subject/eco-evo, type/problems, taught, extra/beyond, src/slides, src/own
 **D2. Adding a carrying capacity (EE05 §4).** In D1 let prey be logistic with $K=300$. $P^*$, stability, period. What if $K=150$?
 
 > [!solution]- Solution D2
-> $P^*=80\,(1-150/300)=40$. Jacobian $\begin{pmatrix}-0.4&-1.5\\0.16&0\end{pmatrix}$ has eigenvalues $-0.2\pm0.447i$: a **stable spiral**, period 14.05, amplitude shrinking by $e$ every 5 time units. For $K=150=H^*$ the predator equilibrium is $0$ ($K$ must exceed $m/ap=150$): the prey cannot feed a predator, which dies out.
+> - $P^*=80\,(1-150/300)=40$.
+> - Jacobian $\begin{pmatrix}-0.4&-1.5\\0.16&0\end{pmatrix}$ has eigenvalues $-0.2\pm0.447i$: a **stable spiral**, period 14.05, amplitude shrinking by $e$ every 5 time units.
+> - For $K=150=H^*$ the predator equilibrium is $0$ ($K$ must exceed $m/ap=150$): the prey cannot feed a predator, which dies out.
 
-**D3. Handling time (EE05 §6, 🟡).** A predator has $a=0.05$ per prey per day and handling time $h=0.2$ day. Compute the kill rate and the fraction of the prey density removed per predator per day for $N=2,\ 10,\ 40,\ 100,\ 400$. Max rate? Half-saturation? What does the trend of the fraction imply for stability?
+- **D3. Handling time (EE05 §6, 🟡).** A predator has $a=0.05$ per prey per day and handling time $h=0.2$ day. Compute the kill rate and the fraction of the prey density removed per predator per day for $N=2,\ 10,\ 40,\ 100,\ 400$.
+- Max rate? Half-saturation? What does the trend of the fraction imply for stability?
 
 > [!solution]- Solution D3
-> Rate $aN/(1+ahN)$: $0.098,\ 0.455,\ 1.429,\ 2.500,\ 4.000$; fraction $=\text{rate}/N$: $0.049,\ 0.0455,\ 0.0357,\ 0.025,\ 0.010$. Maximum $1/h=5$ per day; half-saturation $N=1/(ah)=100$. A **falling fraction** is inversely density-dependent mortality, destabilising: predation relaxes exactly when prey are plentiful. The linear (type I) rule $aN$ would give 5 at $N=100$ instead of 2.5.
+> - Rate $aN/(1+ahN)$: $0.098,\ 0.455,\ 1.429,\ 2.500,\ 4.000$; fraction $=\text{rate}/N$: $0.049,\ 0.0455,\ 0.0357,\ 0.025,\ 0.010$.
+> - Maximum $1/h=5$ per day; half-saturation $N=1/(ah)=100$. A **falling fraction** is inversely density-dependent mortality, destabilising: predation relaxes exactly when prey are plentiful.
+> - The linear (type I) rule $aN$ would give 5 at $N=100$ instead of 2.5.
 
 **D4. Metapopulations (EE05 §5, 🔵).** Levins' model with $c=0.5$, $e=0.2$. (a) $p^*$. (b) Predators raise local extinction to $e=0.3,\ 0.4,\ 0.5$: $p^*$? (c) Destroy a fraction $D$ of patches: $p^*$ for $D=0.2,\ 0.4,\ 0.6$ and the threshold.
 
@@ -111,7 +125,8 @@ tags: [subject/eco-evo, type/problems, taught, extra/beyond, src/slides, src/own
 > (a) $p^*=1-0.2/0.5=0.60$. (b) $0.40,\ 0.20,\ 0$: at $e=c$ the metapopulation vanishes. (c) $p^*=1-D-e/c=0.40,\ 0.20,\ 0$: threshold $D=0.6$. When 40 % of patches are gone, the metapopulation occupies only 20 % of the original network, a third of the starting 60 %.
 
 ## E. Lakes
-**E1. Retention time (EE06 §3).** $P_L=1.55[P_{in}/(1+\sqrt{\tau_w})]^{0.82}$ (µg L⁻¹). For $P_{in}=60$ and 30 µg L⁻¹ and $\tau_w=0.5,\ 4,\ 25$ yr, compute $P_L$ and classify (< 5, 5-10, 10-30, 30-100, > 100). What happens when $P_{in}$ is halved? What $P_{in}$ gives $P_L=10$ for $\tau_w=4$?
+- **E1. Retention time (EE06 §3).** $P_L=1.55[P_{in}/(1+\sqrt{\tau_w})]^{0.82}$ (µg L⁻¹). For $P_{in}=60$ and 30 µg L⁻¹ and $\tau_w=0.5,\ 4,\ 25$ yr, compute $P_L$ and classify (< 5, 5-10, 10-30, 30-100, > 100).
+- What happens when $P_{in}$ is halved? What $P_{in}$ gives $P_L=10$ for $\tau_w=4$?
 
 > [!solution]- Solution E1
 > | $\tau_w$ | $P_{in}=60$ | $P_{in}=30$ |
@@ -120,7 +135,16 @@ tags: [subject/eco-evo, type/problems, taught, extra/beyond, src/slides, src/own
 > | 4 | 18.1 (meso) | 10.2 (meso, on the boundary) |
 > | 25 | 10.2 (meso, boundary) | 5.8 (oligo) |
 >
-> Halving $P_{in}$ multiplies $P_L$ by $0.5^{0.82}=0.566$, a bit less than half. For $P_L=10$ at $\tau_w=4$: $P_{in}=(10/1.55)^{1/0.82}\times3=29.1$. A slowly flushed lake is *less* productive per unit load: retention time acts through settling.
+> - Halving $P_{in}$ multiplies $P_L$ by $0.5^{0.82}=0.566$, a bit less than half.
+> - For $P_L=10$ at $\tau_w=4$:
+>
+>   $$
+>   \begin{aligned}
+>   P_{in}&=(10/1.55)^{1/0.82}\times3\\
+>   &=29.1
+>   \end{aligned}.
+>   $$
+> - A slowly flushed lake is *less* productive per unit load: retention time acts through settling.
 
 **E2. Hysteresis in the Box 1 model (EE06 §6, 🟡/🔵).** $\dot x=a-bx+rx^8/(x^8+1)$ with $b=1$, $r=1.4$ ($x$ = turbidity, $a$ = loading). (a) Where are the folds and the bistable window? (b) Equilibria for $a=0.2,\ 0.5,\ 0.7$. (c) A clear lake at $a=0.5$ is pushed to $a=0.7$ and then relaxed. Trace $x$ when $a$ returns to 0.5, 0.2 and 0.03. (d) How large a relative cut in loading restores clarity?
 
@@ -131,7 +155,8 @@ tags: [subject/eco-evo, type/problems, taught, extra/beyond, src/slides, src/own
 **F1. Founders (EE07 §4, 🔵).** A colony has per-capita birth $b=1.2$ and death $d=1.0$. (a) $P_{ext}$ for $N_0=1,\ 2,\ 5,\ 10,\ 25$. (b) How many founders for $P_{ext}<1$ %? (c) The same for $b=1.05$ and $b=2$.
 
 > [!solution]- Solution F1
-> $P_{ext}=(d/b)^{N_0}=0.833,\ 0.694,\ 0.402,\ 0.162,\ 0.0105$. For $<1$ %: $N_0>\ln0.01/\ln(1/1.2)=25.3$, i.e. **26** founders (0.87 %). With $b=1.05$: 95; $b=1.5$: 12; $b=2$: 7. A weakly growing species needs many more founders: why propagule pressure matters for invasions and re-introductions.
+> - $P_{ext}=(d/b)^{N_0}=0.833,\ 0.694,\ 0.402,\ 0.162,\ 0.0105$. For $<1$ %: $N_0>\ln0.01/\ln(1/1.2)=25.3$, i.e. **26** founders (0.87 %).
+> - With $b=1.05$: 95; $b=1.5$: 12; $b=2$: 7. A weakly growing species needs many more founders: why propagule pressure matters for invasions and re-introductions.
 
 **F2. Harvesting with an Allee effect (EE07 §4, 🔵).** $f(N)=rN(N/A-1)(1-N/K)$ with $r=0.5$, $A=20$, $K=100$. (a) Maximum sustainable constant harvest? (b) Equilibria for $H=10,\ 20,\ 30$. (c) What happens at $H=20$ if the stock is 50? (d) Growth of 10 animals?
 
@@ -146,7 +171,8 @@ tags: [subject/eco-evo, type/problems, taught, extra/beyond, src/slides, src/own
 **F4. Camera traps (EE07 §7, 🟡/🔵).** Per-occasion capture probability $p$, $K$ occasions, $C$ animals detected. (a) $p=0.15$, $K=8$, $C=44$: $\hat N$? (b) $p=0.05$, $K=8$. (c) $p=0.15$, $K=30$.
 
 > [!solution]- Solution F4
-> Overall detection $p^*=1-(1-p)^K$: (a) 0.7275 so $\hat N=44/0.7275=60.5$; (b) 0.3366 so $\hat N=130.7$; (c) 0.9924 so $\hat N=44.3$. The correction is large when detection is poor: with $p=0.05$ the raw count is a third of the estimate. Longer surveys shrink the correction but run into the closure assumption (30-60 days in tiger surveys).
+> - Overall detection $p^*=1-(1-p)^K$: (a) 0.7275 so $\hat N=44/0.7275=60.5$; (b) 0.3366 so $\hat N=130.7$; (c) 0.9924 so $\hat N=44.3$.
+> - The correction is large when detection is poor: with $p=0.05$ the raw count is a third of the estimate. Longer surveys shrink the correction but run into the closure assumption (30-60 days in tiger surveys).
 
 **F5. Drift (EE07 §4, 🔵).** A reserve holds 5 breeding males and 45 breeding females. (a) $N_e$? (b) Heterozygosity retained after 20 generations; compare with the census-size calculation. (c) Half-life in generations? (d) $N_e$ for 25+25 and 1+49.
 
@@ -159,7 +185,9 @@ tags: [subject/eco-evo, type/problems, taught, extra/beyond, src/slides, src/own
 > $r=\ln(2967/1706)/7=0.0791$ yr$^{-1}$, doubling 8.8 yr; $\pm12.5$ %; even at the lower bound 2,603 the count is at least $1.53\times$ the 2011 figure. Using the ends of the 2018 interval alone, $r$ runs from $0.060$ (doubling 11.5 yr) to $0.096$ (7.2 yr): the rate is only as certain as the counts, and the 2011 count has its own error.
 
 ## G. Mixed problems
-**G1. Which lake intervention works? (EE06 §6-7).** In the Box 1 model of E2 a lake sits turbid ($x=1.733$) at loading $a=0.35$. Options: (i) wait; (ii) cut $a$ to 0.20; (iii) cut $a$ to 0.03; (iv) a one-off biomanipulation that removes planktivorous fish and cuts turbidity temporarily. What does each do, and how large must (iv) be?
+- **G1. Which lake intervention works? (EE06 §6-7).** In the Box 1 model of E2 a lake sits turbid ($x=1.733$) at loading $a=0.35$.
+- Options: (i) wait; (ii) cut $a$ to 0.20; (iii) cut $a$ to 0.03; (iv) a one-off biomanipulation that removes planktivorous fish and cuts turbidity temporarily.
+- What does each do, and how large must (iv) be?
 
 > [!solution]- Solution G1
 > At $a=0.35$ the equilibria are $0.35$ (clear), $0.973$ (unstable) and $1.733$ (turbid). (i) stays turbid. (ii) at $a=0.2$ the turbid branch is still at $1.561$: no recovery. (iii) at $a=0.03$ clear branch only: recovery after a 91 % cut. (iv) the push must carry $x$ below the unstable point $0.973$, a 44 % reduction of turbidity: from $0.923$ the lake relaxes to $0.35$, from $1.023$ back to $1.733$. **Biomanipulation is a threshold-crossing push, and it persists only if the loading is within the bistable window.**
@@ -167,7 +195,17 @@ tags: [subject/eco-evo, type/problems, taught, extra/beyond, src/slides, src/own
 **G2. Harvesting a chaotic population (EE03 §7, EE07; 🔵).** $N_{t+1}=(1-h)N_te^{r(1-N_t/K)}$ with $r=2.8$, $K=100$ (chaotic if $h=0$). Show that the equilibrium is $N^*=K(1+\ln(1-h)/r)$, find the harvest fraction $h$ above which it is stable, and test $h=0.3,\ 0.55,\ 0.6,\ 0.7$.
 
 > [!solution]- Solution G2
-> $g(N)=(1-h)Ne^{r(1-N/K)}$; $g(N^*)=N^*$ gives $r(1-N^*/K)=-\ln(1-h)$, i.e. $N^*=K(1+\ln(1-h)/r)$. $g'(N^*)=1-rN^*/K=1-r-\ln(1-h)$; stability needs $-1<g'$, i.e. $\ln(1-h)<2-r$, so $h>1-e^{2-r}=1-e^{-0.8}=0.551$. Tests: $h=0.3$: $N^*=87.3$, $g'=-1.44$, 2-cycle (146.8, 27.7); $h=0.55$: $g'=-1.001$, a 2-cycle (74.9, 68.1) just at the threshold; $h=0.6$: $N^*=67.3$ stable; $h=0.7$: $N^*=57.0$, $g'=-0.60$, stable, with equilibrium catch $hN^*/(1-h)=133$. **Strong harvesting can stabilise a chaotic stock**, but a low-to-moderate harvest rate leaves it cycling.
+> - $g(N)=(1-h)Ne^{r(1-N/K)}$; $g(N^*)=N^*$ gives $r(1-N^*/K)=-\ln(1-h)$, i.e. $N^*=K(1+\ln(1-h)/r)$.
+> - $g'(N^*)=1-rN^*/K=1-r-\ln(1-h)$; stability needs $-1<g'$, i.e. $\ln(1-h)<2-r$, so
+>
+>   $$
+>   \begin{aligned}
+>   h>1-e^{2-r}&=1-e^{-0.8}\\
+>   &=0.551
+>   \end{aligned}.
+>   $$
+> - Tests: $h=0.3$: $N^*=87.3$, $g'=-1.44$, 2-cycle (146.8, 27.7); $h=0.55$: $g'=-1.001$, a 2-cycle (74.9, 68.1) just at the threshold; $h=0.6$: $N^*=67.3$ stable; $h=0.7$: $N^*=57.0$, $g'=-0.60$, stable, with equilibrium catch $hN^*/(1-h)=133$.
+> - **Strong harvesting can stabilise a chaotic stock**, but a low-to-moderate harvest rate leaves it cycling.
 
 ## Provenance
 > [!provenance]- Source map

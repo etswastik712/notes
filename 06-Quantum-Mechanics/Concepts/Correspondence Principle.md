@@ -22,7 +22,8 @@ tags: [subject/qm, type/concept, taught, src/lecture-notes, status/draft]
 > Quantum rules don't switch off for big things; they become too fine to see.
 
 ## Examples (recomputed)
-Ring of 1 cm: $E_1=1.5\times10^{-14}$ eV, far below $k_BT$. Marble (1 g, 10 cm box, 1 cm/s): $n\approx3\times10^{27}$, $\Delta E/E\sim7\times10^{-28}$. Box: $a|\psi_n|^2$ averages $1$ (classical $1/a$) and $\Delta x\to a/\sqrt{12}$. Oscillator $n=10$: density oscillates about $1/\pi\sqrt{x_t^2-x^2}$.
+- Ring of 1 cm: $E_1=1.5\times10^{-14}$ eV, far below $k_BT$. Marble (1 g, 10 cm box, 1 cm/s): $n\approx3\times10^{27}$, $\Delta E/E\sim7\times10^{-28}$.
+- Box: $a|\psi_n|^2$ averages $1$ (classical $1/a$) and $\Delta x\to a/\sqrt{12}$. Oscillator $n=10$: density oscillates about $1/\pi\sqrt{x_t^2-x^2}$.
 
 > [!pitfall] Large $n$ is not the same as $\hbar\to0$
 > The principle says averages match; single eigenstates still have nodes and tunnelling into forbidden regions (oscillator ground state: $15.7\%$ beyond the turning points).

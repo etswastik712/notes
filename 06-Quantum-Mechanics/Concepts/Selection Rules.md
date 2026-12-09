@@ -22,7 +22,8 @@ tags: [subject/qm, type/concept, extra/beyond, src/own-notes, status/draft]
 > Light grabs the oscillator through $\hat x$, and $\hat x$ can only move it one rung.
 
 ## Why
-$\hat x\propto\hat a+\hat a^\dagger$ changes $n$ by exactly $\pm1$. Parity alone gives only "$n-m$ odd" (since $\hat x$ is odd and $\psi_n$ has parity $(-1)^n$); the ladder gives the stronger "$|n-m|=1$". Checked in the matrix for all $m,n<12$.
+- $\hat x\propto\hat a+\hat a^\dagger$ changes $n$ by exactly $\pm1$. Parity alone gives only "$n-m$ odd" (since $\hat x$ is odd and $\psi_n$ has parity $(-1)^n$); the ladder gives the stronger "$|n-m|=1$".
+- Checked in the matrix for all $m,n<12$.
 
 ## Consequences
 - Equal level spacing plus $\Delta n=\pm1$ means every allowed absorption has the **same frequency** $\omega$ (the fundamental).

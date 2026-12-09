@@ -66,7 +66,12 @@ The lecture asks the question from outside: an alien visiting Earth would note f
 | 3. All organisms are **complex** | human organ systems; *E. coli*: 4402 proteins predicted, 2586 detected (sl. 13–15) |
 | 4. **Environment-specific features** | puffin, fish gills (sl. 16–17) |
 
-Evolutionary biology "tries to understand how this diversity came about, and why the organisms are the way they are" (sl. 18). The four observations are not a random list. They are the facts that any explanation of life must cover, and they come in two pairs. Diversity and variation ask *where new forms come from*. Complexity and fit ask *how functional, well-suited organisms can arise at all*. The second pair was the strongest argument for a designer (§2), so a theory that explained the first pair without the second would not have been enough. Darwin's theory (§4) is judged by whether it explains all four. The obvious reply, "isn't *why organisms are the way they are* molecular biology or genetics?", is answered in §8 with Dobzhansky's dictum, *nothing in biology makes sense except in the light of evolution* (Dobzhansky 1973; sl. 20).
+- Evolutionary biology "tries to understand how this diversity came about, and why the organisms are the way they are" (sl. 18).
+- The four observations are not a random list. They are the facts that any explanation of life must cover, and they come in two pairs.
+- Diversity and variation ask *where new forms come from*. Complexity and fit ask *how functional, well-suited organisms can arise at all*.
+- The second pair was the strongest argument for a designer (§2), so a theory that explained the first pair without the second would not have been enough.
+- Darwin's theory (§4) is judged by whether it explains all four.
+- The obvious reply, "isn't *why organisms are the way they are* molecular biology or genetics?", is answered in §8 with Dobzhansky's dictum, *nothing in biology makes sense except in the light of evolution* (Dobzhansky 1973; sl. 20).
 
 ## 2. The evolution of evolutionary thought
 <span class="scope-taught">taught</span> *[[Evolution_06-Oct-2026.pdf#page=21|slides 21–34]]*
@@ -82,7 +87,13 @@ Evolutionary biology "tries to understand how this diversity came about, and why
 | **Cuvier** (1769–1832; sl. 31–32) | mammoth skeletons are species no longer found: **species go extinct** | the Great Chain is imperfect (but Cuvier rejected change of species: species are formed and destroyed) |
 | **Taoists; Buffon** (sl. 34) | constant change; all four-legged animals from **38 ancestral forms** | species *can* change |
 
-**How the table adds up.** Linnaeus and Paley codified a world that was created, complete and unchanging, with complexity as the signature of design. The first crack came from rocks, not biology. Steno showed that fossils are the remains of once-living organisms, and that rocks now on mountains were once under the sea, so **the Earth changes**. Cuvier then showed that some fossils belong to species that no longer exist anywhere, so **species go extinct**, and position (b) falls. But if species can disappear and the world is still full of species, either the original creation was vastly larger or **new species appear**, which puts pressure on (c); Buffon's 38 ancestral forms are a guess in that direction. What none of them supplied was a *mechanism* of change that also explained complexity and fit. Without one, design (a) remained the only explanation for the second pair of observations in §1, and that is the gap Lamarck (§3) and Darwin (§4) set out to fill.
+- **How the table adds up.** Linnaeus and Paley codified a world that was created, complete and unchanging, with complexity as the signature of design.
+- The first crack came from rocks, not biology.
+- Steno showed that fossils are the remains of once-living organisms, and that rocks now on mountains were once under the sea, so **the Earth changes**.
+- Cuvier then showed that some fossils belong to species that no longer exist anywhere, so **species go extinct**, and position (b) falls.
+- But if species can disappear and the world is still full of species, either the original creation was vastly larger or **new species appear**, which puts pressure on (c); Buffon's 38 ancestral forms are a guess in that direction.
+- What none of them supplied was a *mechanism* of change that also explained complexity and fit.
+- Without one, design (a) remained the only explanation for the second pair of observations in §1, and that is the gap Lamarck (§3) and Darwin (§4) set out to fill.
 
 > [!key] The recap the lecture repeats (slides 28, 33)
 > Three positions explained diversity and complexity: **(a)** a creator made all species, **(b)** no species ever went extinct, **(c)** no species changed since its origin. Palaeontology removed (b); Buffon and the Taoists doubted (c); (a) was challenged only by a theory of change with a mechanism.
@@ -98,7 +109,8 @@ The textbook caricature is "effortful striving leading to a heritable change" (t
 4. the adaptive force working through **use and disuse** of organs and the **inheritance of acquired traits** (explains variation within groups and adaptation).
 
 > [!intuition] Why the caricature is unfair
-> Lamarck's theory accounted for all four of the alien's observations (sl. 41). Inheritance of acquired characters "was a small part of his overall theory and was not even his idea". It was not accepted partly because of Cuvier's opposition and because there was **no evidence for inheritance of acquired traits** at the time (sl. 42; the lecture returns to this in §7).
+> - Lamarck's theory accounted for all four of the alien's observations (sl. 41). Inheritance of acquired characters "was a small part of his overall theory and was not even his idea".
+> - It was not accepted partly because of Cuvier's opposition and because there was **no evidence for inheritance of acquired traits** at the time (sl. 42; the lecture returns to this in §7).
 
 ## 4. Darwin's logic
 <span class="scope-taught">taught</span> *[[Evolution_06-Oct-2026.pdf#page=43|slides 43–48]]* · <span class="scope-extra-book">extra · book</span> *Freeman & Herron's four postulates, [[EE10 Natural Selection]]*
@@ -117,11 +129,19 @@ The textbook caricature is "effortful striving leading to a heritable change" (t
 - Both observations are needed. Without variation (Obs 4), deaths would be random with respect to traits and nothing would change. Without heritability (Obs 5), each generation's lucky survivors would take their advantage to the grave.
 - Natural selection is labelled both Inf 2 and *Obs 6* on the slide, because it can also be *seen* directly: in breeders' artificial selection, which Darwin used as his model (pigeons), and in wild populations ([[EE10 Natural Selection]], the Grants' finches).
 
-**Step 3: fit without a designer (Inf 2 repeated ⇒ Inf 3).** Selection acts every generation, and the environment does the "choosing". Small advantages accumulate, so populations come to carry traits that suit the conditions they live in: *Inf 3, adaptation*. This is the step that answers Paley (§2). The fit of organism to environment, which the watchmaker argument took as proof of design, is what a blind, repeated filter produces.
+- **Step 3: fit without a designer (Inf 2 repeated ⇒ Inf 3).** Selection acts every generation, and the environment does the "choosing".
+- Small advantages accumulate, so populations come to carry traits that suit the conditions they live in: *Inf 3, adaptation*.
+- This is the step that answers Paley (§2). The fit of organism to environment, which the watchmaker argument took as proof of design, is what a blind, repeated filter produces.
 
-**Step 4: divergence into new forms (Inf 3 + deep time ⇒ Inf 4).** Different places pose different conditions, so selection pushes populations of one species in different directions. Each step is tiny. But Lyell's geology (uniformitarianism: small, present-day processes acting over immense time built the landscape) gave Darwin the time scale on which tiny steps add up. Given enough time, descendants become **"very different"** from their ancestors, different enough to count as new species and eventually new groups: *Inf 4*. This step is only as strong as the time available, which is why Kelvin's young Earth (§5) was such a serious objection.
+- **Step 4: divergence into new forms (Inf 3 + deep time ⇒ Inf 4).** Different places pose different conditions, so selection pushes populations of one species in different directions.
+- Each step is tiny.
+- But Lyell's geology (uniformitarianism: small, present-day processes acting over immense time built the landscape) gave Darwin the time scale on which tiny steps add up.
+- Given enough time, descendants become **"very different"** from their ancestors, different enough to count as new species and eventually new groups: *Inf 4*.
+- This step is only as strong as the time available, which is why Kelvin's young Earth (§5) was such a serious objection.
 
-**Step 5: all of biodiversity (Inf 4 run backwards ⇒ Inf 5).** If species split and change, then tracing lineages back makes them converge. Today's species, and the extinct ones in the fossil record, are the branches of one tree grown from **one or a few ancestors**: *Inf 5*. This is **descent with modification** (sl. 46). Darwin avoided the origin of life itself, but implied that all life forms are connected through degrees of ancestry.
+- **Step 5: all of biodiversity (Inf 4 run backwards ⇒ Inf 5).** If species split and change, then tracing lineages back makes them converge.
+- Today's species, and the extinct ones in the fossil record, are the branches of one tree grown from **one or a few ancestors**: *Inf 5*.
+- This is **descent with modification** (sl. 46). Darwin avoided the origin of life itself, but implied that all life forms are connected through degrees of ancestry.
 
 The chain now accounts for the alien's four observations of §1:
 - **diversity** is Step 4–5 branching;
@@ -151,7 +171,8 @@ The lecture's warning (sl. 47): this is how Darwin *framed* the argument, "NOT h
 - **distribution patterns such as the Wallace line**: deep water that land animals could not cross separates two faunas that diverged independently on either side.
 
 > [!definition] Relative fitness over one generation · 🔵 Extra beyond
-> Give each inherited type a weight proportional to its expected contribution to the next generation. Scaling all weights by the same constant leaves the descendant frequencies unchanged. Faithful transmission is a separate biological assumption.
+> - Give each inherited type a weight proportional to its expected contribution to the next generation. Scaling all weights by the same constant leaves the descendant frequencies unchanged.
+> - Faithful transmission is a separate biological assumption.
 
 > [!example] Worked example · Separate inheritance from a change in who survives
 > <span class="scope-extra-beyond">extra · beyond</span>
@@ -181,7 +202,12 @@ Reactions (sl. 52) were diverse: many accepted that species change but not neces
 ### 5.1 Jenkin's argument as arithmetic
 <span class="scope-extra-beyond">extra · beyond</span> *Templeton (2006) pp. 34–35 for the history (read); simulation mine, `scripts/ee08_10_numbers.py`*
 
-Under **blending**, an offspring's trait is the mid-parent value $z'=\tfrac12(z_m+z_f)$. For random mating with independent parents of variance $V$, $\operatorname{Var}(z')=\tfrac14(V+V)=\tfrac12V$: **half the heritable variation is lost every generation**, $V_t=V_0/2^t$. After 10 generations less than 0.1 % remains, so selection would soon have nothing to act on unless mutation restored half the variation every generation, which Templeton notes seemed implausible and drove Darwin (1868) toward environmentally directed variation. In a simulation of 20 000 individuals the variance fell 1.000 → 0.501 → 0.252 → 0.125 → 0.062 … → 0.004 in 8 generations (theory $0.5^t$). Under **Mendelian** inheritance at 20 additive loci, the same population kept its variance (0.986–1.019 of the start over 8 generations): genes are passed on unblended, and the allele frequencies, hence the variance, do not change. That is the content of the Hardy–Weinberg law, which "finally put to rest" Jenkin's argument (Templeton p. 34): [[EE09 Hardy-Weinberg Equilibrium]].
+- Under **blending**, an offspring's trait is the mid-parent value $z'=\tfrac12(z_m+z_f)$.
+- For random mating with independent parents of variance $V$, $\operatorname{Var}(z')=\tfrac14(V+V)=\tfrac12V$: **half the heritable variation is lost every generation**, $V_t=V_0/2^t$.
+- After 10 generations less than 0.1 % remains, so selection would soon have nothing to act on unless mutation restored half the variation every generation, which Templeton notes seemed implausible and drove Darwin (1868) toward environmentally directed variation.
+- In a simulation of 20 000 individuals the variance fell 1.000 → 0.501 → 0.252 → 0.125 → 0.062 … → 0.004 in 8 generations (theory $0.5^t$).
+- Under **Mendelian** inheritance at 20 additive loci, the same population kept its variance (0.986–1.019 of the start over 8 generations): genes are passed on unblended, and the allele frequencies, hence the variance, do not change.
+- That is the content of the Hardy–Weinberg law, which "finally put to rest" Jenkin's argument (Templeton p. 34): [[EE09 Hardy-Weinberg Equilibrium]].
 
 
 ## 6. Mendel, the founders and the Modern Synthesis
@@ -216,7 +242,9 @@ Under **blending**, an offspring's trait is the mid-parent value $z'=\tfrac12(z_
 ## 7. Is an Extended Evolutionary Synthesis needed?
 <span class="scope-taught">taught</span> *[[Evolution_06-Oct-2026.pdf#page=59|slides 59–85]]* · <span class="scope-extra-book">extra · book</span> *Pigliucci 2009 (abstract and introduction read), Weaver et al. 2004 (abstract read)*
 
-In the early 2000s some evolutionary biologists asked whether the synthesis needs an overhaul: incremental changes, or a new **Extended Evolutionary Synthesis (EES)** (sl. 59). Pigliucci (2009) argues for an EES "containing among others evo–devo, an expanded theory of heredity, elements of complexity theory, ideas about evolvability, and a reevaluation of levels of selection", but as an **expansion** of the MS, not a paradigm shift (the only paradigm shift, in his view, was from natural theology to empirical science in the mid-19th century). The lecture takes three MS concepts in turn:
+- In the early 2000s some evolutionary biologists asked whether the synthesis needs an overhaul: incremental changes, or a new **Extended Evolutionary Synthesis (EES)** (sl. 59).
+- Pigliucci (2009) argues for an EES "containing among others evo–devo, an expanded theory of heredity, elements of complexity theory, ideas about evolvability, and a reevaluation of levels of selection", but as an **expansion** of the MS, not a paradigm shift (the only paradigm shift, in his view, was from natural theology to empirical science in the mid-19th century).
+- The lecture takes three MS concepts in turn:
 
 | # | Modern Synthesis concept → implication | the challenge (case studies) | EES concept → implication |
 |---|---|---|---|
@@ -233,12 +261,16 @@ In the early 2000s some evolutionary biologists asked whether the synthesis need
 Epigenetic change and HGT (sl. 85) **increase the variation** available to evolution, **complicate inheritance**, make evolution **more dynamic** than the MS portrays, and matter in practice (drug-resistant bacteria, invasive species). Organisms potentially have both options.
 
 > [!pitfall] Keep the claims at the right strength
-> Slide 58 and Pigliucci agree: no observation contradicts the synthesis; the EES question is *scope*, not *validity*. The *Elysia* case on the slides is a **retracted example**: cite it as "claimed, then not supported". And "Lamarck was right after all" is not what the epigenetic cases show: Lamarck's theory (§3) was a master plan plus a complexifying force, and inheritance of acquired traits was its minor, borrowed part.
+> - Slide 58 and Pigliucci agree: no observation contradicts the synthesis; the EES question is *scope*, not *validity*.
+> - The *Elysia* case on the slides is a **retracted example**: cite it as "claimed, then not supported".
+> - And "Lamarck was right after all" is not what the epigenetic cases show: Lamarck's theory (§3) was a master plan plus a complexifying force, and inheritance of acquired traits was its minor, borrowed part.
 
 ## 8. Proximate and ultimate: why evolution makes sense of biology
 <span class="scope-taught">taught</span> *[[Evolution_06-Oct-2026.pdf#page=86|slides 86–92]]*
 
-**Analogy 1** (sl. 89): a death has a **cause** (bullet? knife? head injury?) and a **motive** (why?). Biology has both: **proximate** reasons (how a trait works: molecular biology, physiology, genetics) and **ultimate** reasons (why it exists: evolution). So to "isn't *why organisms are the way they are* mol bio or genetics?" the answer is "yes and no": evolutionary biology supplies the **ultimate** reasoning for the whole of biology and permeates every sub-discipline (sl. 90; [[Proximate and Ultimate Causation]]).
+- **Analogy 1** (sl. 89): a death has a **cause** (bullet? knife? head injury?) and a **motive** (why?).
+- Biology has both: **proximate** reasons (how a trait works: molecular biology, physiology, genetics) and **ultimate** reasons (why it exists: evolution).
+- So to "isn't *why organisms are the way they are* mol bio or genetics?" the answer is "yes and no": evolutionary biology supplies the **ultimate** reasoning for the whole of biology and permeates every sub-discipline (sl. 90; [[Proximate and Ultimate Causation]]).
 
 **Analogy 2** (sl. 91–92): without evolution, biological observations are isolated curiosities, "much like stamps in a philately book"; evolution is the binding thread linking them. "There is no known pattern / observation in modern biology till date that is inconsistent with evolution of life forms."
 

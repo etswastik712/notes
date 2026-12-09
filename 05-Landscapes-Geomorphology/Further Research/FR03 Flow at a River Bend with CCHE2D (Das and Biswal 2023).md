@@ -17,7 +17,9 @@ tags: [subject/landscapes, type/chapter, extra/book, src/papers, status/draft]
 <span class="scope-extra-book">extra · paper (not examinable, read for understanding)</span>
 
 > [!summary] The paper in one paragraph
-> A. Das and S. K. Biswal, **"Numerical Modeling of Flow Pattern at a Right-angled River Bend Using CCHE2D Model"**, *Scientific Research Communications* 3(1) (2023), doi 10.52460/src.2023.005 ([[SRC-3-1-5-Das.pdf]]), from NIT Agartala (Tripura, India). The authors simulate the flow in a $90^\circ$ bend of the **Gomati River** (Tripura) with the software **CCHE2D** (developed at the National Center for Computational Hydroscience and Engineering, University of Mississippi), a **depth-averaged 2D** finite-volume model with $k$–$\varepsilon$ turbulence. They **calibrate the bed roughness (Manning's $n$)** against field data for two discharges ($68$ and $102$ m³/s) and report the velocity, depth, Froude number and bed shear stress through the bend, finding that the **fastest water and the highest water surface move toward the outer bank**.
+> - A. Das and S. K. Biswal, **"Numerical Modeling of Flow Pattern at a Right-angled River Bend Using CCHE2D Model"**, *Scientific Research Communications* 3(1) (2023), doi 10.52460/src.2023.005 ([[SRC-3-1-5-Das.pdf]]), from NIT Agartala (Tripura, India).
+> - The authors simulate the flow in a $90^\circ$ bend of the **Gomati River** (Tripura) with the software **CCHE2D** (developed at the National Center for Computational Hydroscience and Engineering, University of Mississippi), a **depth-averaged 2D** finite-volume model with $k$–$\varepsilon$ turbulence.
+> - They **calibrate the bed roughness (Manning's $n$)** against field data for two discharges ($68$ and $102$ m³/s) and report the velocity, depth, Froude number and bed shear stress through the bend, finding that the **fastest water and the highest water surface move toward the outer bank**.
 
 > [!key] After this chapter you can
 > - explain what a *depth-averaged* flow model solves and what Manning's $n$ does in it,
@@ -26,7 +28,9 @@ tags: [subject/landscapes, type/chapter, extra/book, src/papers, status/draft]
 > - read the paper critically (where the numbers are hard to reconcile and why that is a useful exercise).
 
 > [!intuition] Where this sits relative to [[FR01 Braided Rivers in 3D (Olsen 2021)]]
-> FR01 is a *research* 3D model run for days on an ordinary PC to study how braids form. FR03 is a *practical engineering* study: a 2D, ready-made package applied to **one bend of a real river** to predict where the flow is fastest and the bed is stressed, so that bank erosion and sedimentation can be anticipated. It is the same physics (secondary currents in a bend, [[FR02 Secondary Currents and River Channel Patterns (Njenga 2013)]]) at a much lower computational cost, with the secondary current represented by empirical closure instead of being computed.
+> - FR01 is a *research* 3D model run for days on an ordinary PC to study how braids form.
+> - FR03 is a *practical engineering* study: a 2D, ready-made package applied to **one bend of a real river** to predict where the flow is fastest and the bed is stressed, so that bank erosion and sedimentation can be anticipated.
+> - It is the same physics (secondary currents in a bend, [[FR02 Secondary Currents and River Channel Patterns (Njenga 2013)]]) at a much lower computational cost, with the secondary current represented by empirical closure instead of being computed.
 
 ## 1. The study site and the workflow
 > [!example] The Gomati River bend (paper §2.1, Table 1)
@@ -43,7 +47,13 @@ tags: [subject/landscapes, type/chapter, extra/book, src/papers, status/draft]
 >
 > **2.** With depth-averaged velocity $\mathbf U=(U,V)$:
 > $$\partial_th+\nabla\!\cdot(h\mathbf U)=0,\qquad\partial_t\mathbf U+(\mathbf U\!\cdot\nabla)\mathbf U=-g\nabla\eta-\frac{\boldsymbol\tau_b}{\rho h}+\nabla\!\cdot(\nu_T\nabla\mathbf U)\ \ (+\text{Coriolis}),$$
-> where $\eta$ is the water-surface elevation, $\nu_T$ the turbulent eddy viscosity (from the $k$–$\varepsilon$ closure) and $\boldsymbol\tau_b$ the **bed friction**, written with **Manning's coefficient** as $\boldsymbol\tau_b=\rho gn^2\lvert\mathbf U\rvert\mathbf U/h^{1/3}$. *Meaning of $n$:* a single number lumping the grain roughness, bedforms and vegetation of the channel. $n=0.015$ is a smooth channel, $0.03$ a clean natural channel, $0.04$ a weedy or cobbly one; the shear stress it produces for $n=0.03$, $U=1$ m/s, $h=2$ m is $\tau_b=1000\times9.81\times9\times10^{-4}\times1/1.26=7.0$ Pa.
+> - where $\eta$ is the water-surface elevation, $\nu_T$ the turbulent eddy viscosity (from the $k$–$\varepsilon$ closure) and $\boldsymbol\tau_b$ the **bed friction**, written with **Manning's coefficient** as
+>
+>   $$
+>   \boldsymbol\tau_b=\rho gn^2\lvert\mathbf U\rvert\mathbf U/h^{1/3}.
+>   $$
+> - *Meaning of $n$:* a single number lumping the grain roughness, bedforms and vegetation of the channel.
+> - $n=0.015$ is a smooth channel, $0.03$ a clean natural channel, $0.04$ a weedy or cobbly one; the shear stress it produces for $n=0.03$, $U=1$ m/s, $h=2$ m is $\tau_b=1000\times9.81\times9\times10^{-4}\times1/1.26=7.0$ Pa.
 >
 > **3.** The **centrifugal term** $(\mathbf U\cdot\nabla)\mathbf U$ is what tilts the water surface toward the outer bank ([[FR02 Secondary Currents and River Channel Patterns (Njenga 2013)]] §1, $\Delta h=u^2B/gr$).
 >
@@ -61,7 +71,9 @@ tags: [subject/landscapes, type/chapter, extra/book, src/papers, status/draft]
 > - **Depth from continuity,** $h=Q/(UB)$: $2.84$ m and $3.10$ m. The Froude numbers are tiny ($0.11$, $0.14$): very **deep and slow, subcritical** flow.
 > - **Uniform-flow shear stress** $\tau=\rho ghS$: $16.7$ Pa and $18.3$ Pa, against the reported $28.0$ and $35.6$ Pa: the reported values are $\approx1.7\times$ and $1.9\times$ larger.
 > - **Manning's $n$ implied by the reported velocity:** $n=h^{2/3}S^{1/2}/U=0.088$ and $0.068$, much larger than the calibrated $0.015$–$0.040$. Conversely, with $n=0.03$ and the bed slope a *uniform* flow of $68$ m³/s would have depth $1.5$ m and speed $1.07$ m/s, about twice the reported mean speed.
-> **How to read this.** The mismatch is not necessarily an error: in a tight bend with backwater from downstream the flow is *non-uniform*, the water-surface slope can differ from the bed slope $0.0006$, and a mean over the model reach is not a mean over a uniform channel; also a 2D model's reported "mean" depends on how the mean is taken. But the paper (in the parts I read) does not discuss this gap, and a student reading a result should always ask whether **simple physics reproduces the order of magnitude**. Here it reproduces the *trend* (higher discharge $\to$ higher velocity and stress) but not the *magnitudes* to better than a factor of about 2.
+> - **How to read this.** The mismatch is not necessarily an error: in a tight bend with backwater from downstream the flow is *non-uniform*, the water-surface slope can differ from the bed slope $0.0006$, and a mean over the model reach is not a mean over a uniform channel; also a 2D model's reported "mean" depends on how the mean is taken.
+> - But the paper (in the parts I read) does not discuss this gap, and a student reading a result should always ask whether **simple physics reproduces the order of magnitude**.
+> - Here it reproduces the *trend* (higher discharge $\to$ higher velocity and stress) but not the *magnitudes* to better than a factor of about 2.
 
 ## 5. Reading the paper critically
 > [!pitfall] Things to notice (and to check in a real project)

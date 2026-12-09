@@ -18,7 +18,11 @@ tags: [subject/diff-geometry, type/chapter, taught, extra/book, extra/beyond, sr
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!warning] What the lecture source says
-> Integral curves and flows start in **week 10** (slide DG21: integral curves, global flows, flow domains, **Thm 9.12**) and are developed in **week 11** (DG22–DG24: naturality (**Props 9.6, 9.13**), complete fields (**Lemma 9.15** Uniform Time, **Thm 9.16**, **Thm 9.18**), the **Flowout Theorem 9.20**, regular/singular points (**Prop 9.21**), **canonical form Thm 9.22**). Homework: **HW7 Q4–Q6** (trichotomy of maximal integral curves, the flow of $y\partial_x+\partial_y$, a fixed-point-free map homotopic to the identity) and **HW8 Q1–Q4** (rescaling, compact support $\Rightarrow$ complete, escape lemma, flowout from a compact submanifold). Sources: [[mt3184-differential-geometry-and-lie-groups/2026-10-10-october-5-9|Oct 5–9]], [[mt3184-differential-geometry-and-lie-groups/2026-10-16-october-12-16|Oct 12–16]] notes. Book: Lee Ch. 9 §§ Integral Curves, Flows, Complete Vector Fields, Flowouts, Regular and Singular Points ([[John M. Lee - Introduction to Smooth Manifolds.pdf#page=224|Lee pp. 206–221]]; printed page = PDF page − 18). The slides DG21–DG24 are noisy OCR and the Flowout proof is partly illegible (`[!verify]`).
+> - Integral curves and flows start in **week 10** (slide DG21: integral curves, global flows, flow domains, **Thm 9.12**) and are developed in **week 11** (DG22–DG24: naturality (**Props 9.6, 9.13**), complete fields (**Lemma 9.15** Uniform Time, **Thm 9.16**, **Thm 9.18**), the **Flowout Theorem 9.20**, regular/singular points (**Prop 9.21**), **canonical form Thm 9.22**).
+> - Homework: **HW7 Q4–Q6** (trichotomy of maximal integral curves, the flow of $y\partial_x+\partial_y$, a fixed-point-free map homotopic to the identity) and **HW8 Q1–Q4** (rescaling, compact support $\Rightarrow$ complete, escape lemma, flowout from a compact submanifold).
+> - Sources: [[mt3184-differential-geometry-and-lie-groups/2026-10-10-october-5-9|Oct 5–9]], [[mt3184-differential-geometry-and-lie-groups/2026-10-16-october-12-16|Oct 12–16]] notes.
+> - Book: Lee Ch. 9 §§ Integral Curves, Flows, Complete Vector Fields, Flowouts, Regular and Singular Points ([[John M. Lee - Introduction to Smooth Manifolds.pdf#page=224|Lee pp. 206–221]]; printed page = PDF page − 18).
+> - The slides DG21–DG24 are noisy OCR and the Flowout proof is partly illegible (`[!verify]`).
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
 > 🟢 **In syllabus (taught: DG21–DG24, HW7 Q4–Q6, HW8 Q1–Q4)**
@@ -60,15 +64,20 @@ flowchart LR
 <span class="scope-taught">taught</span> *Source: DG21–DG22, HW7 Q5, HW8 Q1* · <span class="scope-extra-book">extra · book</span> *[[John M. Lee - Introduction to Smooth Manifolds.pdf#page=225|Lee Prop. 9.2, p. 207]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=226|Lee Lemmas 9.3–9.4, Prop. 9.6, p. 208]]*
 
 > [!definition] Definition (DG21)
-> Let $V\in\mathfrak X(M)$. An **integral curve** of $V$ is a smooth curve $\gamma:J\to M$ ($J\subseteq\mathbb R$ an interval) with $\gamma'(t)=V_{\gamma(t)}$ for all $t\in J$. In a chart this is the first-order ODE system $\dot x^i=V^i(x)$.
+> - Let $V\in\mathfrak X(M)$.
+> - An **integral curve** of $V$ is a smooth curve $\gamma:J\to M$ ($J\subseteq\mathbb R$ an interval) with $\gamma'(t)=V_{\gamma(t)}$ for all $t\in J$.
+> - In a chart this is the first-order ODE system $\dot x^i=V^i(x)$.
 >
 > **Existence and uniqueness (Prop 9.2).** For every $p\in M$ and $t_0\in\mathbb R$ there is an integral curve starting at $p$ at time $t_0$; two integral curves starting at the same point agree on their common domain. This is the Picard–Lindelöf theorem plus smoothness ([[PA14 ODE Existence Uniqueness and Smooth Dependence]]) transported to manifolds by charts.
 
 > [!key] Rescaling and translation (Lee Lemmas 9.3–9.4; HW8 Q1)
-> If $\gamma:J\to M$ is an integral curve of $V$ then (a) $\tilde\gamma(t)=\gamma(at)$ is an integral curve of $aV$ on $\{t:at\in J\}$; (b) $\hat\gamma(t)=\gamma(t+b)$ is an integral curve of $V$ on $J-b$. *Proof.* Chain rule: $\tilde\gamma'(t)=a\gamma'(at)=aV_{\gamma(at)}$; $\hat\gamma'(t)=\gamma'(t+b)=V_{\hat\gamma(t)}$. $\square$ (Numerically for $V=-y\partial_x+x\partial_y$, $a=2.5$: $\tilde\gamma'-aV=6\times10^{-11}$.)
+> - If $\gamma:J\to M$ is an integral curve of $V$ then (a) $\tilde\gamma(t)=\gamma(at)$ is an integral curve of $aV$ on $\{t:at\in J\}$; (b) $\hat\gamma(t)=\gamma(t+b)$ is an integral curve of $V$ on $J-b$.
+> - *Proof.* Chain rule: $\tilde\gamma'(t)=a\gamma'(at)=aV_{\gamma(at)}$; $\hat\gamma'(t)=\gamma'(t+b)=V_{\hat\gamma(t)}$.
+> - $\square$ (Numerically for $V=-y\partial_x+x\partial_y$, $a=2.5$: $\tilde\gamma'-aV=6\times10^{-11}$.)
 
 > [!key] Naturality of integral curves (DG22; Lee Prop. 9.6)
-> If $X\in\mathfrak X(M)$ and $Y\in\mathfrak X(N)$ are $F$-related and $\gamma$ is an integral curve of $X$, then $F\circ\gamma$ is an integral curve of $Y$. *Proof.* $(F\circ\gamma)'(t)=dF(\gamma'(t))=dF(X_{\gamma(t)})=Y_{F(\gamma(t))}$. $\square$
+> - If $X\in\mathfrak X(M)$ and $Y\in\mathfrak X(N)$ are $F$-related and $\gamma$ is an integral curve of $X$, then $F\circ\gamma$ is an integral curve of $Y$.
+> - *Proof.* $(F\circ\gamma)'(t)=dF(\gamma'(t))=dF(X_{\gamma(t)})=Y_{F(\gamma(t))}$. $\square$
 
 > [!example] Examples (DG21, HW7 Q5)
 > * $V=-y\partial_x+x\partial_y$: from $(a,b)$, $\gamma(t)=(a\cos t-b\sin t,\;a\sin t+b\cos t)$, a rotation, defined for all $t$.
@@ -80,7 +89,10 @@ flowchart LR
 <span class="scope-taught">taught</span> *Source: DG21–DG22* · <span class="scope-extra-book">extra · book</span> *[[John M. Lee - Introduction to Smooth Manifolds.pdf#page=228|Lee Prop. 9.7, p. 210]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=230|Lee Thm 9.12, p. 212]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=233|Lee Prop. 9.13, Cor. 9.14, p. 215]]*
 
 > [!key] Global flows and generators (DG21; Lee Prop. 9.7)
-> A **global flow** is a smooth action $\theta:\mathbb R\times M\to M$ of $(\mathbb R,+)$: $\theta_0=\mathrm{id}$, $\theta_s\circ\theta_t=\theta_{s+t}$ ([[DM09 Group Actions and Semidirect Products]] §1). Its **infinitesimal generator** is $V_p=\dfrac d{dt}\Big|_{t=0}\theta(t,p)$; $V$ is smooth and each orbit curve $\theta^{(p)}$ is an integral curve of $V$ starting at $p$. *Proof.* $V=\partial\theta/\partial t|_{t=0}$ is smooth; $\frac d{dt}\theta(t,p)=\frac d{ds}|_0\theta(s,\theta(t,p))=V_{\theta(t,p)}$ by the group law. $\square$
+> - A **global flow** is a smooth action $\theta:\mathbb R\times M\to M$ of $(\mathbb R,+)$: $\theta_0=\mathrm{id}$, $\theta_s\circ\theta_t=\theta_{s+t}$ ([[DM09 Group Actions and Semidirect Products]] §1).
+> - Its **infinitesimal generator** is $V_p=\dfrac d{dt}\Big|_{t=0}\theta(t,p)$; $V$ is smooth and each orbit curve $\theta^{(p)}$ is an integral curve of $V$ starting at $p$.
+> - *Proof.* $V=\partial\theta/\partial t|_{t=0}$ is smooth; $\frac d{dt}\theta(t,p)=\frac d{ds}|_0\theta(s,\theta(t,p))=V_{\theta(t,p)}$ by the group law.
+> - $\square$
 
 A general (possibly partial) **flow** is a smooth $\theta:\mathcal D\to M$ on a **flow domain** $\mathcal D\subseteq\mathbb R\times M$, open, with $\mathcal D^{(p)}=\{t:(t,p)\in\mathcal D\}$ an open interval containing $0$, satisfying $\theta(0,p)=p$ and $\theta(s,\theta(t,p))=\theta(s+t,p)$ whenever the left side is defined.
 
@@ -90,10 +102,15 @@ A general (possibly partial) **flow** is a smooth $\theta:\mathcal D\to M$ on a 
 > (b) if $s\in\mathcal D^{(p)}$ then $\mathcal D^{(\theta(s,p))}=\mathcal D^{(p)}-s$;
 > (c) for each $t$, $M_t=\{p:(t,p)\in\mathcal D\}$ is **open** and $\theta_t:M_t\to M_{-t}$ is a **diffeomorphism** with inverse $\theta_{-t}$.
 >
-> *Sketch of proof.* Define $\mathcal D^{(p)}$ as the union of the domains of integral curves from $p$ and $\theta(t,p)=\gamma_p(t)$ for the maximal one (uniqueness, Prop 9.2). The group law follows from the translation lemma and uniqueness; openness of $\mathcal D$ and smoothness of $\theta$ come from the **smooth dependence of ODE solutions on initial data** ([[PA14 ODE Existence Uniqueness and Smooth Dependence]]), applied chart by chart and propagated along curves by the group law. (c): $\theta_{-t}$ is the inverse of $\theta_t$ by the group law, and both are smooth. $\square$ *(Full proof: Lee pp. 212–214.)*
+> - *Sketch of proof.* Define $\mathcal D^{(p)}$ as the union of the domains of integral curves from $p$ and $\theta(t,p)=\gamma_p(t)$ for the maximal one (uniqueness, Prop 9.2).
+> - The group law follows from the translation lemma and uniqueness; openness of $\mathcal D$ and smoothness of $\theta$ come from the **smooth dependence of ODE solutions on initial data** ([[PA14 ODE Existence Uniqueness and Smooth Dependence]]), applied chart by chart and propagated along curves by the group law. (c): $\theta_{-t}$ is the inverse of $\theta_t$ by the group law, and both are smooth.
+> - $\square$ *(Full proof: Lee pp. 212–214.)*
 
 > [!key] Naturality of flows (DG22; Lee Prop. 9.13, Cor. 9.14)
-> If $X\in\mathfrak X(M)$ and $Y\in\mathfrak X(N)$ are $F$-related with flows $\theta,\eta$, then $F(M_t)\subseteq N_t$ and $\eta_t\circ F=F\circ\theta_t$ on $M_t$. *Proof.* $F\circ\theta^{(p)}$ is an integral curve of $Y$ from $F(p)$ (Prop 9.6), so by maximality it is a restriction of $\eta^{(F(p))}$. $\square$ If $F$ is a diffeomorphism, the flow of $F_*X$ is $F\circ\theta_t\circ F^{-1}$. This is the mechanism by which flows of left-invariant fields commute with left translations ([[DM14 One-Parameter Subgroups and the Exponential Map]]).
+> - If $X\in\mathfrak X(M)$ and $Y\in\mathfrak X(N)$ are $F$-related with flows $\theta,\eta$, then $F(M_t)\subseteq N_t$ and $\eta_t\circ F=F\circ\theta_t$ on $M_t$.
+> - *Proof.* $F\circ\theta^{(p)}$ is an integral curve of $Y$ from $F(p)$ (Prop 9.6), so by maximality it is a restriction of $\eta^{(F(p))}$.
+> - $\square$ If $F$ is a diffeomorphism, the flow of $F_*X$ is $F\circ\theta_t\circ F^{-1}$.
+> - This is the mechanism by which flows of left-invariant fields commute with left translations ([[DM14 One-Parameter Subgroups and the Exponential Map]]).
 
 > [!example] The time-$t$ maps (HW7 Q5 continued)
 > For $V=y\partial_x+\partial_y$, $\theta_1(x,y)=(x+y+\tfrac12,y+1)$ and $\theta_2(x,y)=(x+2y+2,y+2)$ map the unit square to parallelograms of the same area (figure A: $\det d\theta_t=1$); $\theta_s\circ\theta_t=\theta_{s+t}$ holds to $8.9\times10^{-16}$ at random $(s,t,p)$. The **free $\mathbb R$-action** on $T^2$ of [[DM09 Group Actions and Semidirect Products]] §1, $t\cdot(x,y)=(x+t,y+\sqrt2t)$, is the flow of the constant field $\partial_x+\sqrt2\partial_y$.
@@ -123,7 +140,8 @@ A general (possibly partial) **flow** is a smooth $\theta:\mathcal D\to M$ on a 
 <span class="scope-taught">taught</span> *Source: DG24, HW7 Q4, Q6* · <span class="scope-extra-book">extra · book</span> *[[John M. Lee - Introduction to Smooth Manifolds.pdf#page=237|Lee Prop. 9.21, p. 219]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=238|Lee Thm 9.22, p. 220]]*
 
 > [!proposition] Singular and regular points (DG24; Lee Prop. 9.21)
-> $p$ is **singular** if $V_p=0$, **regular** otherwise. If $p$ is singular then $\mathcal D^{(p)}=\mathbb R$ and $\theta^{(p)}\equiv p$ (an **equilibrium**). If $p$ is regular, $\theta^{(p)}$ is an **immersion**.
+> - $p$ is **singular** if $V_p=0$, **regular** otherwise. If $p$ is singular then $\mathcal D^{(p)}=\mathbb R$ and $\theta^{(p)}\equiv p$ (an **equilibrium**).
+> - If $p$ is regular, $\theta^{(p)}$ is an **immersion**.
 
 > [!proof] Proof · Singular and regular points (DG24; Lee Prop. 9.21)
 > **1.** The constant curve is an integral curve from a singular $p$; uniqueness.
@@ -141,13 +159,23 @@ A general (possibly partial) **flow** is a smooth $\theta:\mathcal D\to M$ on a 
 > **3.** The set of periods of a non-constant curve is a closed subgroup of $\mathbb R$ not equal to $\mathbb R$ (else $\gamma'=0$), hence $T_0\mathbb Z$ with $T_0>0$ the minimal period. $\square$ *Examples:* rotation field: every non-zero point is periodic of minimal period $2\pi$ (numerically $|\gamma(2\pi)-\gamma(0)|=3\times10^{-16}$, $|\gamma(\pi)-\gamma(0)|=2.6$ at $(0.7,-1.3)$); $\partial_x$ on $\mathbb R$: injective; $x\partial_x$ at $0$: constant.
 
 > [!proposition] Canonical form near a regular point (DG24; Lee Thm 9.22)
-> If $p$ is a regular point of $V$ there are coordinates $(s^1,\dots,s^n)$ near $p$ in which $V=\partial/\partial s^1$. If $S$ is an embedded hypersurface through $p$ with $V_p\notin T_pS$, the coordinates can be chosen with $S=\{s^1=0\}$.
+> If $p$ is a regular point of $V$ there are coordinates $(s^1,\dots,s^n)$ near $p$ in which $V=\partial/\partial s^1$.
+>
+> If $S$ is an embedded hypersurface through $p$ with $V_p\notin T_pS$, the coordinates can be chosen with
+>
+> $$
+> S=\{s^1=0\}.
+> $$
 
 > [!proof] Proof · Canonical form near a regular point (DG24; Lee Thm 9.22)
 > *Proof idea (DG24).* Take a hypersurface $S$ through $p$ transverse to $V$ and the flowout $\Phi(t,q)=\theta_t(q)$ of §5: $\Phi$ is a diffeomorphism onto an open set near $p$ (codimension $1$), and in the coordinates $(t,\text{chart of }S)$ the field is $\partial_t$ since $\Phi_*\partial_t=V$. $\square$ Locally *all non-vanishing fields look alike*; the non-trivial local invariants are those of **several** fields (commuting frames, DM13).
 
 > [!example] HW7 Q6, with a proof by the canonical form
-> **Claim.** If a compact manifold $M$ admits a nowhere-vanishing vector field $V$, there is a smooth $F:M\to M$ homotopic to $\mathrm{id}_M$ with **no fixed point**. *Proof.* $V$ is complete (Cor. 9.17); put $F=\theta_t$ with $t>0$ small; $H(p,s)=\theta_{st}(p)$ is a smooth homotopy from $\mathrm{id}$ to $F$. Suppose for every $t>0$ small some $p_t$ is fixed by $\theta_t$: choose $t_k\to0^+$ and $p_k$ with $\theta_{t_k}(p_k)=p_k$, and (compactness) $p_k\to p$. In a flow-box chart $(s^1,\dots,s^n)$ about $p$ with $V=\partial/\partial s^1$ (all points are regular), $s^1(\theta_t(q))=s^1(q)+t$ as long as the orbit stays in the chart, and it does for $0\le t\le t_k$ when $k$ is large; so $\theta_{t_k}(p_k)\neq p_k$, a contradiction. $\square$ On $T^2$ with $V=\partial_1+\partial_2$ one sees it directly: $\theta_t(a,b)=(a+t,b+t)$ has a fixed point iff $t\in2\pi\mathbb Z$. (On $S^{2k}$ no such $V$ exists, Hairy Ball.)
+> - **Claim.** If a compact manifold $M$ admits a nowhere-vanishing vector field $V$, there is a smooth $F:M\to M$ homotopic to $\mathrm{id}_M$ with **no fixed point**.
+> - *Proof.* $V$ is complete (Cor. 9.17); put $F=\theta_t$ with $t>0$ small; $H(p,s)=\theta_{st}(p)$ is a smooth homotopy from $\mathrm{id}$ to $F$.
+> - Suppose for every $t>0$ small some $p_t$ is fixed by $\theta_t$: choose $t_k\to0^+$ and $p_k$ with $\theta_{t_k}(p_k)=p_k$, and (compactness) $p_k\to p$.
+> - In a flow-box chart $(s^1,\dots,s^n)$ about $p$ with $V=\partial/\partial s^1$ (all points are regular), $s^1(\theta_t(q))=s^1(q)+t$ as long as the orbit stays in the chart, and it does for $0\le t\le t_k$ when $k$ is large; so $\theta_{t_k}(p_k)\neq p_k$, a contradiction.
+> - $\square$ On $T^2$ with $V=\partial_1+\partial_2$ one sees it directly: $\theta_t(a,b)=(a+t,b+t)$ has a fixed point iff $t\in2\pi\mathbb Z$. (On $S^{2k}$ no such $V$ exists, Hairy Ball.)
 
 ## 5. Flowouts
 <span class="scope-taught">taught</span> *Source: DG22–DG23, HW8 Q4* · <span class="scope-extra-book">extra · book</span> *[[John M. Lee - Introduction to Smooth Manifolds.pdf#page=235|Lee Thm 9.20, p. 217]]*
@@ -174,7 +202,9 @@ A general (possibly partial) **flow** is a smooth $\theta:\mathcal D\to M$ on a 
 > If $S$ is a **compact** embedded submanifold and $V$ is nowhere tangent to $S$, there is $\varepsilon>0$ such that $\Phi:(-\varepsilon,\varepsilon)\times S\to M$ is a **smooth embedding**.
 
 > [!proof] Proof · HW8 Q4: the compact case
-> $\delta$ is continuous and positive on the compact $S$, so $\varepsilon_0=\min\delta>0$ and $(-\varepsilon_0,\varepsilon_0)\times S\subseteq\mathcal O_\delta$, where $\Phi$ is an injective immersion. Take $\varepsilon=\varepsilon_0/2$: on the compact set $[-\varepsilon,\varepsilon]\times S$ the continuous injection $\Phi$ is a homeomorphism onto its (Hausdorff) image, so $\Phi|_{(-\varepsilon,\varepsilon)\times S}$ is an immersion and a topological embedding, i.e. a smooth embedding. $\square$
+> - $\delta$ is continuous and positive on the compact $S$, so $\varepsilon_0=\min\delta>0$ and $(-\varepsilon_0,\varepsilon_0)\times S\subseteq\mathcal O_\delta$, where $\Phi$ is an injective immersion.
+> - Take $\varepsilon=\varepsilon_0/2$: on the compact set $[-\varepsilon,\varepsilon]\times S$ the continuous injection $\Phi$ is a homeomorphism onto its (Hausdorff) image, so $\Phi|_{(-\varepsilon,\varepsilon)\times S}$ is an immersion and a topological embedding, i.e. a smooth embedding.
+> - $\square$
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: The Lie bracket as the failure of flows to commute

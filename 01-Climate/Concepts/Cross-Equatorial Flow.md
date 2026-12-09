@@ -20,7 +20,8 @@ tags: [subject/climate, type/concept, taught, extra/book, extra/beyond, src/suha
 > At the equator $f=0$: $v=G/\alpha$, $u=0$ (a purely meridional flow, *across* the isobars). Poleward of it the flow turns right in the Northern Hemisphere and left in the Southern.
 
 > [!intuition] In one picture
-> Push a trolley down a slope with the brake half on. Without steering it just goes downhill. Add steering that gets stronger away from the equator (Coriolis) and it veers: to its right in the north, to its left in the south. At the equator there is no steering, so the flow runs straight along the gradient.
+> - Push a trolley down a slope with the brake half on. Without steering it just goes downhill. Add steering that gets stronger away from the equator (Coriolis) and it veers: to its right in the north, to its left in the south.
+> - At the equator there is no steering, so the flow runs straight along the gradient.
 
 For $G=2.9\times10^{-4}$ m s⁻² (10 hPa per 3000 km) and $\alpha^{-1}=0.5$ day: $v_{eq}=12.5$ m s⁻¹; at 10° N $(u,v)=(6.2,5.7)$ m s⁻¹ (a south-westerly); at 10° S $(-6.2,5.7)$ (a south-easterly).
 

@@ -21,7 +21,9 @@ tags: [subject/analysis, type/concept, taught, src/lecture-notes, status/draft, 
 > [!intuition] In one picture
 > Every non-empty collection of positive integers has a smallest member.
 
-WOP $\Rightarrow$ PMI: if $S$ is inductive, $1\in S$, $S\ne\mathbb N$, take the least $m\notin S$; then $m-1\in S$ so $m\in S$. Used for: a subset of $\mathbb N$ is countable; density of $\mathbb Q$; $\sqrt2\notin\mathbb Q$ (least denominator $q$, then $\frac{2q-p}{p-q}$ has a smaller one). There is no integer in $(0,1)$.
+- WOP $\Rightarrow$ PMI: if $S$ is inductive, $1\in S$, $S\ne\mathbb N$, take the least $m\notin S$; then $m-1\in S$ so $m\in S$.
+- Used for: a subset of $\mathbb N$ is countable; density of $\mathbb Q$; $\sqrt2\notin\mathbb Q$ (least denominator $q$, then $\frac{2q-p}{p-q}$ has a smaller one).
+- There is no integer in $(0,1)$.
 
 Used in: [[PA05 Induction and the Number Systems]]. Related: [[Principle of Mathematical Induction]] · [[Countable Set]] · [[Natural Numbers]].
 

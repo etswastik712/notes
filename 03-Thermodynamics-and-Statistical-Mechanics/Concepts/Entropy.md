@@ -28,7 +28,8 @@ tags: [subject/thermo, type/concept, taught, src/lecture-notes, status/draft, qu
 > The state function that measures irreversibility; in an isolated system it only grows.
 
 ## Numbers
-Heat flow $1000$ J, $500\to300$ K: $\Delta S=+1.333$ J K$^{-1}$. Free expansion of 1 mol, $V\to2V$: $R\ln2=5.76$. Melting 1 kg ice: $1223$ J K$^{-1}$. Heating 1 kg water $20\to80$ °C reversibly: $780$ J K$^{-1}$. Ideal gas $S=C_V\ln T+R\ln V+S_0$.
+- Heat flow $1000$ J, $500\to300$ K: $\Delta S=+1.333$ J K$^{-1}$. Free expansion of 1 mol, $V\to2V$: $R\ln2=5.76$.
+- Melting 1 kg ice: $1223$ J K$^{-1}$. Heating 1 kg water $20\to80$ °C reversibly: $780$ J K$^{-1}$. Ideal gas $S=C_V\ln T+R\ln V+S_0$.
 
 > [!pitfall] Compute along a reversible path
 > $\Delta S$ between two states uses a reversible path even if the real process is irreversible; the real $\int\bar\mathrm dQ/T$ is smaller.

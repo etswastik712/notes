@@ -27,7 +27,9 @@ tags: [subject/qm, type/concept, taught, extra/book, src/lecture-notes, status/d
 - A tennis ball / electron: $\Delta p=\hbar/2\sigma$; an electron with $\sigma=0.1$ nm has $\Delta p=5.3\times10^{-25}$ kg m/s, $\Delta p^2/2m=0.95$ eV.
 
 > [!extra-book]- 🟡 Extra (book): free spreading
-> Under the free-particle equation $\sigma(t)=\sigma_0\sqrt{1+(\hbar t/2m\sigma_0^2)^2}$ (verified numerically). Spreading time $2m\sigma_0^2/\hbar$: $1.7\times10^{-16}$ s for an electron with $\sigma_0=1$ Å; $10^{27}$ s for a 57 g ball with $\sigma_0=1$ mm. The centre moves at $v_g=\hbar k_0/m$.
+> - Under the free-particle equation $\sigma(t)=\sigma_0\sqrt{1+(\hbar t/2m\sigma_0^2)^2}$ (verified numerically).
+> - Spreading time $2m\sigma_0^2/\hbar$: $1.7\times10^{-16}$ s for an electron with $\sigma_0=1$ Å; $10^{27}$ s for a 57 g ball with $\sigma_0=1$ mm.
+> - The centre moves at $v_g=\hbar k_0/m$.
 
 > [!pitfall] Minimum only for the Gaussian
 > The box states and the oscillator excited states have $\Delta x\,\Delta p>\hbar/2$ ([[QM04 The Particle in a Box]]).

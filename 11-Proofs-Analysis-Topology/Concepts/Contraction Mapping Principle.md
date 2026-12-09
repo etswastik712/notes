@@ -21,7 +21,9 @@ tags: [subject/analysis, type/concept, extra/book, src/book, status/draft]
 > [!intuition] In one picture
 > A map that shrinks all distances by a fixed factor $L<1$ pulls every point toward one fixed point, as a photocopier reducing a photo of itself.
 
-$\cos x=x$: $L=\sin1=0.841$, 67 steps to $10^{-12}$ (a-priori bound 166). Engine of the [[Inverse Function Theorem]] and of Picard's existence theorem for ODEs ([[PA14 ODE Existence Uniqueness and Smooth Dependence]]). Completeness is essential: $x\mapsto x/2$ on $(0,1]$ has no fixed point.
+- $\cos x=x$: $L=\sin1=0.841$, 67 steps to $10^{-12}$ (a-priori bound 166).
+- Engine of the [[Inverse Function Theorem]] and of Picard's existence theorem for ODEs ([[PA14 ODE Existence Uniqueness and Smooth Dependence]]).
+- Completeness is essential: $x\mapsto x/2$ on $(0,1]$ has no fixed point.
 
 Used in: [[PA13 The Derivative and the Inverse Function Theorem]]. Related: [[Inverse Function Theorem]] · [[Cauchy Sequence]].
 

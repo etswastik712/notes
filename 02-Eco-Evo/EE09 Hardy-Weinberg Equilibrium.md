@@ -48,7 +48,9 @@ tags: [subject/eco-evo, type/chapter, taught, extra/book, extra/beyond, src/slid
 ## 1. From Mendel to populations
 <span class="scope-taught">taught</span> *[[09_Hardy-Weinberg.pdf#page=2|slides 2–4]]*
 
-Mendel's laws describe transmission **in a family**: **segregation** (each gamete receives one copy of a gene) and **independent assortment** (alleles of different genes assort independently) (sl. 2). **Population genetics** extends them to whole populations: individuals at time $t$ make gametes by reduction division, gametes fuse into zygotes, zygotes develop, and the population at $t+1$ may have different gene frequencies (sl. 3). The abstraction (sl. 4): treat individuals as **gene pairs**, gametes as **single genes**, mating as the **coming together of gametes**, and the next generation as a **sample from the pool of gametes** — "beanbag genetics".
+- Mendel's laws describe transmission **in a family**: **segregation** (each gamete receives one copy of a gene) and **independent assortment** (alleles of different genes assort independently) (sl. 2).
+- **Population genetics** extends them to whole populations: individuals at time $t$ make gametes by reduction division, gametes fuse into zygotes, zygotes develop, and the population at $t+1$ may have different gene frequencies (sl. 3).
+- The abstraction (sl. 4): treat individuals as **gene pairs**, gametes as **single genes**, mating as the **coming together of gametes**, and the next generation as a **sample from the pool of gametes** — "beanbag genetics".
 
 Templeton (p. 21) frames every model of microevolution the same way: it must make assumptions about three mechanisms, **producing gametes** (genetic architecture), **uniting gametes** (population structure) and **developing phenotypes**; evolution is "a change over time in the frequency of alleles or allele combinations in the gene pool".
 
@@ -82,12 +84,17 @@ The **random union of gametes** gives the genotypes directly: the chance that tw
 > [!example]- 🟡 Weinberg's route: random mating of *genotypes* (Hartl Table 3.1, Templeton Table 2.3)
 > Pair genotypes at random: matings occur with frequencies $P^2$ (AA×AA), $2PQ$ (AA×Aa), $2PR$ (AA×aa), $Q^2$ (Aa×Aa), $2QR$ (Aa×aa), $R^2$ (aa×aa), and Mendel's law of segregation gives the offspring. Summing:
 > $$P'=P^2+\tfrac12(2PQ)+\tfrac14Q^2=(P+\tfrac Q2)^2=p^2,\quad Q'=2(P+\tfrac Q2)(R+\tfrac Q2)=2pq,\quad R'=q^2.$$
-> The parental $P,Q,R$ were arbitrary, so **one generation of random mating gives HW proportions from any start**. Random mating of genotypes and random union of gametes give the same answer (Hartl p. 76). Weinberg's version needs one more assumption than Hardy's monoecious model: genotype frequencies equal in both sexes (Templeton p. 29).
+> - The parental $P,Q,R$ were arbitrary, so **one generation of random mating gives HW proportions from any start**.
+> - Random mating of genotypes and random union of gametes give the same answer (Hartl p. 76). Weinberg's version needs one more assumption than Hardy's monoecious model: genotype frequencies equal in both sexes (Templeton p. 29).
 
 > [!example]- 🟡 What if the sexes differ? (Hartl Problem 3.3)
-> With allele frequency $p_m$ in male and $p_f$ in female gametes, the first generation of zygotes is $p_mp_f : p_mq_f+q_mp_f : q_mq_f$ — **not** HW. But both sexes of that generation carry $\bar p=(p_m+p_f)/2$, so HW is reached in the **second** generation. Example: $p_m=0.9$, $p_f=0.3$: generation 1 is $0.27:0.66:0.07$ (HW at $\bar p=0.6$ would be $0.36:0.48:0.16$); generation 2 is $0.36:0.48:0.16$.
+> - With allele frequency $p_m$ in male and $p_f$ in female gametes, the first generation of zygotes is $p_mp_f : p_mq_f+q_mp_f : q_mq_f$ — **not** HW.
+> - But both sexes of that generation carry $\bar p=(p_m+p_f)/2$, so HW is reached in the **second** generation.
+> - Example: $p_m=0.9$, $p_f=0.3$: generation 1 is $0.27:0.66:0.07$ (HW at $\bar p=0.6$ would be $0.36:0.48:0.16$); generation 2 is $0.36:0.48:0.16$.
 
-Templeton's Table 2.1 lists the assumptions by mechanism: **gamete production** — one autosomal locus, two alleles, no mutation, Mendel's first law; **gamete union** — random mating, infinite size, no genetic exchange (one isolated population), no age structure (discrete generations); **phenotype development** — all genotypes equally able to replicate their DNA. Hartl's list adds: diploid, sexual, alleles equally frequent in the sexes, no migration, no selection. Random mating is defined **for the locus in question only**: humans mate non-randomly for height or birthplace, but if the locus does not affect those traits, mating is random *for it* (Templeton p. 24).
+- Templeton's Table 2.1 lists the assumptions by mechanism: **gamete production** — one autosomal locus, two alleles, no mutation, Mendel's first law; **gamete union** — random mating, infinite size, no genetic exchange (one isolated population), no age structure (discrete generations); **phenotype development** — all genotypes equally able to replicate their DNA.
+- Hartl's list adds: diploid, sexual, alleles equally frequent in the sexes, no migration, no selection.
+- Random mating is defined **for the locus in question only**: humans mate non-randomly for height or birthplace, but if the locus does not affect those traits, mating is random *for it* (Templeton p. 24).
 
 ## 4. The law
 <span class="scope-taught">taught</span> *[[09_Hardy-Weinberg.pdf#page=7|slides 7–8]]*
@@ -96,7 +103,9 @@ Templeton's Table 2.1 lists the assumptions by mechanism: **gamete production** 
 > In a **large random-mating population with no selection, mutation or migration**, the gene frequencies and the genotype frequencies are **constant from generation to generation**, and the genotype frequencies are related to the gene frequencies by
 > $$A_1A_1:A_1A_2:A_2A_2 \;=\; p^2:2pq:q^2 .$$
 
-Hardy's 1908 letter (sl. 8) opens: "I am reluctant to intrude in a discussion concerning matters of which I have no expert knowledge, and I should have expected the very simple point which I wish to make to have been familiar to biologists. However, some remarks of Mr. Udny Yule, to which Mr. R. C. Punnett has called my attention, suggest that it may still be worth making…" The story (Templeton p. 32; Hartl p. 79): **Yule** objected that if brachydactyly were a Mendelian dominant, one should see 3 affected : 1 unaffected in the population. Hardy showed the population ratio is $p^2+2pq:q^2$, which can take any value as $p$ varies: Yule had confused a **family** ratio (Aa × Aa) with a **population** frequency. Weinberg derived the same result independently the same year; Castle had noted it in 1903 (Hartl p. 79).
+- Hardy's 1908 letter (sl. 8) opens: "I am reluctant to intrude in a discussion concerning matters of which I have no expert knowledge, and I should have expected the very simple point which I wish to make to have been familiar to biologists. However, some remarks of Mr. Udny Yule, to which Mr. R. C. Punnett has called my attention, suggest that it may still be worth making…" The story (Templeton p. 32; Hartl p. 79): **Yule** objected that if brachydactyly were a Mendelian dominant, one should see 3 affected : 1 unaffected in the population.
+- Hardy showed the population ratio is $p^2+2pq:q^2$, which can take any value as $p$ varies: Yule had confused a **family** ratio (Aa × Aa) with a **population** frequency.
+- Weinberg derived the same result independently the same year; Castle had noted it in 1903 (Hartl p. 79).
 
 ## 5. Five properties
 <span class="scope-taught">taught</span> *[[09_Hardy-Weinberg.pdf#page=9|slides 9–10]]*
@@ -157,7 +166,8 @@ For a recessive trait only two phenotypes are visible (dominant: AA + Aa; recess
 > **Albinism** (1 in 10 000 in Europe): $q=0.01$; carriers $2(0.99)(0.01)=0.0198\approx$ **1 in 51**: about 200 carriers per affected person.
 
 > [!warning] When the square-root estimate is valid
-> $\hat q=\sqrt{\text{freq(aa)}}$ **assumes** HWE and cannot test it: two observable classes minus one for the total minus one estimated parameter leaves **0 degrees of freedom** (Templeton p. 34). When all three genotypes are distinguishable, always use $p=P+Q/2$ (true for any genotype frequencies). The square-root formula was the workhorse of 20th-century genetic counselling precisely because carriers could not be identified.
+> - $\hat q=\sqrt{\text{freq(aa)}}$ **assumes** HWE and cannot test it: two observable classes minus one for the total minus one estimated parameter leaves **0 degrees of freedom** (Templeton p. 34).
+> - When all three genotypes are distinguishable, always use $p=P+Q/2$ (true for any genotype frequencies). The square-root formula was the workhorse of 20th-century genetic counselling precisely because carriers could not be identified.
 
 ## 10. Every exercise, solved
 <span class="scope-taught">taught</span> *practice set ([[PopgenPracticeProblem_Questions only.docx|PopgenPracticeProblem]]); all numbers from `scripts/ee08_10_numbers.py`*
@@ -174,10 +184,22 @@ For a recessive trait only two phenotypes are visible (dominant: AA + Aa; recess
 > All close to the 0.5 maximum, because $p$ and $q$ are not far from ½.
 
 > [!example]- P2. Icelandic sheep, 1 in 256 yellow-fat (recessive): what proportion of *normal* sheep are carriers?
-> $q^2=1/256\Rightarrow q=1/16=0.0625$, $p=15/16$. Carriers in the flock: $2pq=30/256=0.1172$. Among **normal** sheep (excluding the affected): $\dfrac{2pq}{1-q^2}=\dfrac{30/256}{255/256}=\dfrac{30}{255}=\mathbf{0.1176}$, about 120 of the 1020 normal sheep in a flock of 1024. *The conditioning on "normal" is the trap.*
+> - $q^2=1/256\Rightarrow q=1/16=0.0625$, $p=15/16$.
+> - Carriers in the flock:
+>
+>   $$
+>   \begin{aligned}
+>   2pq&=30/256\\
+>   &=0.1172
+>   \end{aligned}.
+>   $$
+> - Among **normal** sheep (excluding the affected): $\dfrac{2pq}{1-q^2}=\dfrac{30/256}{255/256}=\dfrac{30}{255}=\mathbf{0.1176}$, about 120 of the 1020 normal sheep in a flock of 1024.
+> - *The conditioning on "normal" is the trap.*
 
 > [!example]- P3. Shorthorn cattle: 260 white, 1430 red, 1130 roan (2820). One locus, random mating?
-> Roan is the **heterozygote** (codominance: red RR, roan RW, white WW). $p_R=(2\cdot1430+1130)/5640=0.7074$, $q_W=0.2926$. Expected: red $0.5005\times2820=1411.4$, roan $1167.3$, white $241.4$. $\chi^2=0.25+1.19+1.43=2.88$, 1 df, $P=0.09$: **consistent** with one locus and random mating at the 5 % level (though not by much: slightly fewer heterozygotes than expected).
+> - Roan is the **heterozygote** (codominance: red RR, roan RW, white WW). $p_R=(2\cdot1430+1130)/5640=0.7074$, $q_W=0.2926$.
+> - Expected: red $0.5005\times2820=1411.4$, roan $1167.3$, white $241.4$.
+> - $\chi^2=0.25+1.19+1.43=2.88$, 1 df, $P=0.09$: **consistent** with one locus and random mating at the 5 % level (though not by much: slightly fewer heterozygotes than expected).
 
 > [!example]- P4. PTC tasting (Snyder 1934): 3643 people, 70 % tasters (T dominant)
 > (a) $q=\sqrt{0.30}=0.5477$, $p=0.4523$; $TT=p^2=0.2046$, $Tt=2pq=0.4954$, $tt=0.3000$.

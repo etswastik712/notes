@@ -21,7 +21,8 @@ tags: [subject/analysis, type/concept, taught, src/lecture-notes, status/draft]
 > [!intuition] In one picture
 > A sequence of sets $A_1,A_2,\dots$ and what you get by taking all of them together.
 
-$A_n=(-\frac1n,\frac1n)$: $\bigcup=(-1,1)$, $\bigcap=\{0\}$. $A_n=[-n,1-\frac1n)$: $\bigcup=(-\infty,1)$, $\bigcap=[-1,0)$. $H_n=\{y\ge-n\}$: $\bigcup=\mathbb R^2$, $\bigcap=H_1$. An empty $A_k$ makes $\bigcap$ and $\prod$ empty. $\prod_n\{0,1\}$ is uncountable ([[Cantor's Diagonal Argument]]); infinite intersections of open sets need not be open.
+- $A_n=(-\frac1n,\frac1n)$: $\bigcup=(-1,1)$, $\bigcap=\{0\}$. $A_n=[-n,1-\frac1n)$: $\bigcup=(-\infty,1)$, $\bigcap=[-1,0)$.
+- $H_n=\{y\ge-n\}$: $\bigcup=\mathbb R^2$, $\bigcap=H_1$. An empty $A_k$ makes $\bigcap$ and $\prod$ empty. $\prod_n\{0,1\}$ is uncountable ([[Cantor's Diagonal Argument]]); infinite intersections of open sets need not be open.
 
 Used in: [[PA02 Sets Families and the ZFC Foundations]]. Related: [[Cartesian Product]] · [[Set Operations and De Morgan's Laws]] · [[Open and Closed Sets]].
 

@@ -21,7 +21,8 @@ tags: [subject/analysis, type/concept, extra/book, src/book, status/draft]
 > [!intuition] In one picture
 > Guess the solution is constant, then repeatedly correct it by integrating the field along the current guess; the corrections shrink geometrically.
 
-For $x'=x$, $x(0)=1$ the iterates are the Taylor polynomials of $e^t$ (at $t=1$: $1,2,2.5,2.667,2.708,\dots$). Proof engine: [[Contraction Mapping Principle]]. Uniqueness among all solutions: [[Gronwall Inequality]].
+- For $x'=x$, $x(0)=1$ the iterates are the Taylor polynomials of $e^t$ (at $t=1$: $1,2,2.5,2.667,2.708,\dots$).
+- Proof engine: [[Contraction Mapping Principle]]. Uniqueness among all solutions: [[Gronwall Inequality]].
 
 Used in: [[PA14 ODE Existence Uniqueness and Smooth Dependence]]. Related: [[Contraction Mapping Principle]] · [[Gronwall Inequality]] · [[Initial Value Problem]].
 

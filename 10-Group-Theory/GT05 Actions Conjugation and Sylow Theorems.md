@@ -51,12 +51,23 @@ flowchart LR
 *K–S 3.1.1–3.1.6*
 
 > [!definition] Definitions
-> $G$ **acts** on a set $\Omega$ if each $g$ gives a permutation $\omega\mapsto\omega^g$ with $\omega^{1}=\omega$ and $(\omega^g)^h=\omega^{gh}$. Equivalently an action is a **homomorphism $G\to S_\Omega$** (the permutation representation). The **orbit** is $\omega^G=\{\omega^g\}$ and the **stabiliser** is $G_\omega=\{g:\omega^g=\omega\}\le G$. The orbits partition $\Omega$ (the relation "$\beta=\alpha^g$ for some $g$" is an equivalence). The kernel of the action is $\bigcap_\omega G_\omega$.
+> - $G$ **acts** on a set $\Omega$ if each $g$ gives a permutation $\omega\mapsto\omega^g$ with $\omega^{1}=\omega$ and $(\omega^g)^h=\omega^{gh}$.
+> - Equivalently an action is a **homomorphism $G\to S_\Omega$** (the permutation representation).
+> - The **orbit** is $\omega^G=\{\omega^g\}$ and the **stabiliser** is
+>
+>   $$
+>   G_\omega=\{g:\omega^g=\omega\}\le G.
+>   $$
+> - The orbits partition $\Omega$ (the relation "$\beta=\alpha^g$ for some $g$" is an equivalence). The kernel of the action is $\bigcap_\omega G_\omega$.
 
 > [!theorem] Theorem (orbit–stabiliser, 3.1.5). $|\omega^G|=|G:G_\omega|$, hence $|G|=|\omega^G|\cdot|G_\omega|$.
 > **1.** *Proof.* Map the right coset $G_\omega g$ to $\omega^g$.
 >
-> **2.** It is **well defined and injective**: $\omega^g=\omega^h\iff\omega^{gh^{-1}}=\omega\iff gh^{-1}\in G_\omega\iff G_\omega g=G_\omega h$.
+> **2.** It is **well defined and injective**:
+>
+> $$
+> \omega^g=\omega^h\iff\omega^{gh^{-1}}=\omega\iff gh^{-1}\in G_\omega\iff G_\omega g=G_\omega h.
+> $$
 >
 > **3.** It is onto the orbit by definition. ∎ Also $G_{\omega^g}=g^{-1}G_\omega g$ (3.1.3): stabilisers along one orbit are conjugate.
 
@@ -94,7 +105,9 @@ flowchart LR
 > **2.** Each orbit $O$ contributes $\sum_{\omega\in O}|G|/|O|=|G|$, so the total is $|G|\cdot\#\text{orbits}$. ∎
 
 > [!example] Necklaces (checked in `gt_numbers.py`)
-> Colour the 4 vertices of a square with $k$ colours, counting colourings equivalent under rotations $C_4=\{e,r,r^2,r^3\}$. A rotation with $c$ cycles on the vertices fixes $k^c$ colourings: $e$: $k^4$; $r,r^3$: $k$; $r^2$: $k^2$. Orbits $=\frac14(k^4+k^2+2k)$: $k=2$: $\frac14(16+4+4)=\mathbf6$; $k=3$: $\frac14(81+9+6)=\mathbf{24}$. Allowing reflections too (all of $D_4$): for $k=2$ also 6 (the extra reflections add $2k^3+2k^2$ terms: $\frac18(16+4+4+2\cdot8+2\cdot4)=6$).
+> - Colour the 4 vertices of a square with $k$ colours, counting colourings equivalent under rotations $C_4=\{e,r,r^2,r^3\}$.
+> - A rotation with $c$ cycles on the vertices fixes $k^c$ colourings: $e$: $k^4$; $r,r^3$: $k$; $r^2$: $k^2$. Orbits $=\frac14(k^4+k^2+2k)$: $k=2$: $\frac14(16+4+4)=\mathbf6$; $k=3$: $\frac14(81+9+6)=\mathbf{24}$.
+> - Allowing reflections too (all of $D_4$): for $k=2$ also 6 (the extra reflections add $2k^3+2k^2$ terms: $\frac18(16+4+4+2\cdot8+2\cdot4)=6$).
 
 ## 4. Cauchy and Sylow
 *K–S 3.2.1–3.2.9*
@@ -109,12 +122,16 @@ flowchart LR
 > **4.** This number is $\ge1$ (identity), so it is $\ge p$, and some $g\ne1$ has $g^p=1$, i.e. $o(g)=p$. ∎
 
 > [!key] Sylow's theorems (3.2.3). Let $|G|=p^em$ with $p\nmid m$. A subgroup of order $p^e$ is a **Sylow $p$-subgroup**; $\mathrm{Syl}_p(G)$ is the set of them, $n_p=|\mathrm{Syl}_p(G)|$.
-> **(a) Existence:** $\mathrm{Syl}_p(G)\neq\emptyset$ (and every $p$-subgroup lies in a Sylow one). **(b) Conjugacy:** all Sylow $p$-subgroups are conjugate. **(c) Counting:** $n_p=|G:N_G(P)|$ divides $m$ and $n_p\equiv1\pmod p$.
+> - **(a) Existence:** $\mathrm{Syl}_p(G)\neq\emptyset$ (and every $p$-subgroup lies in a Sylow one).
+> - **(b) Conjugacy:** all Sylow $p$-subgroups are conjugate.
+> - **(c) Counting:** $n_p=|G:N_G(P)|$ divides $m$ and $n_p\equiv1\pmod p$.
 
 > [!proof] Proof of Sylow
 > **(a)** Induct on $|G|$. *Case 1: $p\mid|Z(G)|$.* By Cauchy take $z\in Z$ of order $p$; $G/\langle z\rangle$ has order $p^{e-1}m$, so by induction it has a subgroup of order $p^{e-1}$; its preimage has order $p^e$. *Case 2: $p\nmid|Z(G)|$.* In the class equation $|G|=|Z|+\sum|G:C_G(x_i)|$ we have $p\mid|G|$ but $p\nmid|Z|$, so $p$ cannot divide every term of the sum, i.e. some term $|G:C_G(x_i)|$ is prime to $p$; since $|G|=|G:C_G(x_i)|\cdot|C_G(x_i)|$, $p^e$ divides $|C_G(x_i)|$ with $C_G(x_i)<G$ (as $x_i\notin Z$), and induction applies to it. ∎(a)
 > **(b)** Let $P$ be Sylow and $Q$ any $p$-subgroup. $Q$ acts on the set $\Omega=\{Pg\}$ of right cosets; $|\Omega|=m$ is prime to $p$ and $Q$-orbits have $p$-power size, so some orbit has size 1: $Pg\,q=Pg$ for all $q\in Q$, i.e. $gQg^{-1}\le P$. If $Q$ is Sylow too, orders force $gQg^{-1}=P$. ∎(b)
-> **(c)** By (b), $n_p=|G:N_G(P)|$ (orbit–stabiliser for conjugation on $\mathrm{Syl}_p$), which divides $|G:P|=m$ because $P\le N_G(P)$. Let $P$ act by conjugation on $\mathrm{Syl}_p$; a Sylow $Q$ is fixed iff $P\le N_G(Q)$. Then $P$ and $Q$ are both Sylow in $N_G(Q)$, hence conjugate there by (b), and $Q\trianglelefteq N_G(Q)$ forces $P=Q$. So $P$ is the only fixed point and all other orbits have size divisible by $p$: $n_p\equiv1\pmod p$. ∎
+> - **(c)** By (b), $n_p=|G:N_G(P)|$ (orbit–stabiliser for conjugation on $\mathrm{Syl}_p$), which divides $|G:P|=m$ because $P\le N_G(P)$.
+> - Let $P$ act by conjugation on $\mathrm{Syl}_p$; a Sylow $Q$ is fixed iff $P\le N_G(Q)$. Then $P$ and $Q$ are both Sylow in $N_G(Q)$, hence conjugate there by (b), and $Q\trianglelefteq N_G(Q)$ forces $P=Q$.
+> - So $P$ is the only fixed point and all other orbits have size divisible by $p$: $n_p\equiv1\pmod p$. ∎
 
 > [!key] Frattini argument (3.2.7). If $N\trianglelefteq G$ and $P\in\mathrm{Syl}_p(N)$ then $G=N\,N_G(P)$. *Proof.* For $g\in G$, $gPg^{-1}$ is Sylow in $N$, so $=nPn^{-1}$; then $n^{-1}g\in N_G(P)$. ∎
 
@@ -125,10 +142,13 @@ flowchart LR
 *K–S 3.2.10–3.2.12*
 
 > [!example] Order 15 is cyclic
-> $n_3\mid5$, $n_3\equiv1\pmod3$ so $n_3=1$; $n_5\mid3$, $n_5\equiv1\pmod5$ so $n_5=1$. Both Sylow subgroups $A$ (order 3), $B$ (order 5) are normal, $A\cap B=1$, $AB=G$: $G\cong\mathbb Z_3\times\mathbb Z_5\cong\mathbb Z_{15}$. The same argument shows: **if $p<q$ are primes with $q\not\equiv1\pmod p$ then every group of order $pq$ is cyclic**; if $q\equiv1\pmod p$ there is also a non-Abelian one ($S_3$ for $(2,3)$, order 21 for $(3,7)$).
+> - $n_3\mid5$, $n_3\equiv1\pmod3$ so $n_3=1$; $n_5\mid3$, $n_5\equiv1\pmod5$ so $n_5=1$. Both Sylow subgroups $A$ (order 3), $B$ (order 5) are normal, $A\cap B=1$, $AB=G$: $G\cong\mathbb Z_3\times\mathbb Z_5\cong\mathbb Z_{15}$.
+> - The same argument shows: **if $p<q$ are primes with $q\not\equiv1\pmod p$ then every group of order $pq$ is cyclic**; if $q\equiv1\pmod p$ there is also a non-Abelian one ($S_3$ for $(2,3)$, order 21 for $(3,7)$).
 
 > [!example] Order 12 always has a normal Sylow subgroup (3.2.10)
-> $n_3\in\{1,4\}$. If $n_3=4$, the four subgroups of order 3 intersect pairwise trivially (prime order), giving $4\cdot2=8$ elements of order 3, leaving 4 other elements; these must form the unique Sylow 2-subgroup, which is therefore normal. So $G$ has a normal Sylow 3- or Sylow 2-subgroup ($A_4$ has $n_3=4$ and normal $V_4$; $D_6$ has $n_3=1$).
+> - $n_3\in\{1,4\}$.
+> - If $n_3=4$, the four subgroups of order 3 intersect pairwise trivially (prime order), giving $4\cdot2=8$ elements of order 3, leaving 4 other elements; these must form the unique Sylow 2-subgroup, which is therefore normal.
+> - So $G$ has a normal Sylow 3- or Sylow 2-subgroup ($A_4$ has $n_3=4$ and normal $V_4$; $D_6$ has $n_3=1$).
 
 > [!example] No simple group of order 56 (a pattern)
 > $n_7\in\{1,8\}$; if 8 there are $8\cdot6=48$ elements of order 7, leaving 8 for the Sylow 2-subgroup (order 8), so it is unique and normal. Either way $G$ is not simple.
@@ -145,7 +165,9 @@ flowchart LR
 > **2.** For $A_5$ (classes computed by code): $60=1+15+20+12+12$, from cycle types $1^5$ ($1$), $2^21$ ($15$), $3\,1^2$ ($20$), and $5$, which has $24$ elements and **splits** into $12+12$ (distinct odd part).
 
 > [!proof] Proof · Theorem (4.3.5). $A_n$ is simple for $n\ge5$. Proof for $A_5$ by class sizes.
-> A normal subgroup is a union of conjugacy classes containing $\{e\}$, and its order divides 60. Possible orders are $1$ plus a sub-multiset sum of $\{12,12,15,20\}$: $1,13,16,21,25,28,33,36,40,45,48,60$; none other than $1$ and $60$ divides 60 (checked by enumeration in `gt_numbers.py`: `A5 simple: True`). ∎ General $n\ge5$: $A_n$ is generated by 3-cycles, all conjugate in $A_n$ for $n\ge5$, and any normal $N\ne1$ contains one (the 4.3 proof). **Consequence:** $S_n'=A_n$ and $A_n$ is perfect.
+> - A normal subgroup is a union of conjugacy classes containing $\{e\}$, and its order divides 60.
+> - Possible orders are $1$ plus a sub-multiset sum of $\{12,12,15,20\}$: $1,13,16,21,25,28,33,36,40,45,48,60$; none other than $1$ and $60$ divides 60 (checked by enumeration in `gt_numbers.py`: `A5 simple: True`). ∎ General $n\ge5$: $A_n$ is generated by 3-cycles, all conjugate in $A_n$ for $n\ge5$, and any normal $N\ne1$ contains one (the 4.3 proof).
+> - **Consequence:** $S_n'=A_n$ and $A_n$ is perfect.
 
 > [!pitfall] Four traps
 > 1. **Right versus left actions.** $x^g=g^{-1}xg$ is a *right* action ($(x^g)^h=x^{gh}$); $gxg^{-1}$ is a left action. Orbit–stabiliser and the class equation are unaffected, but the order of products in $G_{\omega^g}=g^{-1}G_\omega g$ is.

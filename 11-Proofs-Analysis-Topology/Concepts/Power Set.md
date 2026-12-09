@@ -21,7 +21,8 @@ tags: [subject/analysis, type/concept, taught, src/lecture-notes, status/draft]
 > [!intuition] In one picture
 > All the subsets of a set; each element is in or out.
 
-$\mathcal P(\varnothing)=\{\varnothing\}$ has $2^0=1$ element; $\mathcal P(\mathcal P(\{a,b\}))$ has $2^4=16$. An $n$-set has $\binom n2$ two-element subsets, $2^{n-1}$ even-sized subsets ($n\ge1$). Cantor: $|A|<|\mathcal P(A)|$ for every set, including infinite ones.
+- $\mathcal P(\varnothing)=\{\varnothing\}$ has $2^0=1$ element; $\mathcal P(\mathcal P(\{a,b\}))$ has $2^4=16$.
+- An $n$-set has $\binom n2$ two-element subsets, $2^{n-1}$ even-sized subsets ($n\ge1$). Cantor: $|A|<|\mathcal P(A)|$ for every set, including infinite ones.
 
 Used in: [[PA02 Sets Families and the ZFC Foundations]]. Related: [[Cantor's Theorem]] · [[Set Operations and De Morgan's Laws]] · [[Cartesian Product]].
 

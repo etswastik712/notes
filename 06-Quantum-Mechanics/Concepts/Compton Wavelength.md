@@ -25,7 +25,8 @@ tags: [subject/qm, type/concept, taught, extra/beyond, src/lecture-notes, status
 The only length from $\hbar$, $c$ and $m$ is $\propto\hbar/mc$ ([[Dimensional Analysis]]: $a=1$, $b=-1$, $d=-1$). Non-relativistic quantum mechanics needs $p\ll mc$, i.e. $\Delta x\gg\hbar/mc$.
 
 > [!pitfall] A validity threshold, not a size
-> The electron is not that large: scattering experiments (as stated in the lecture) reveal no structure far below it. Below $\hbar/mc$ one needs relativistic quantum theory, which is outside the course. The matching energy is $mc^2=511$ keV and the matching time $\hbar/mc^2=1.29\times10^{-21}$ s.
+> - The electron is not that large: scattering experiments (as stated in the lecture) reveal no structure far below it.
+> - Below $\hbar/mc$ one needs relativistic quantum theory, which is outside the course. The matching energy is $mc^2=511$ keV and the matching time $\hbar/mc^2=1.29\times10^{-21}$ s.
 
 Used in: [[QM01 From Waves to Probabilities]]. Related: [[Compton Scattering]] · [[Dimensional Analysis]] · [[Heisenberg Uncertainty Principle]].
 

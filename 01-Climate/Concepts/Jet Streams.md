@@ -26,7 +26,8 @@ tags: [subject/climate, type/concept, taught, extra/book, extra/beyond, src/suha
 - **Not zonally symmetric:** local maxima over East Asia/West Pacific and North America/Atlantic in northern winter; the zonal mean smooths them.
 - **Why it matters:** jets steer storms, set the position of the storm tracks, and (with the monsoon) shape regional rainfall.
 
-Chapters: [[CL14 Observed Winds - Jets, Trades and the ITCZ]], [[CL11 Mean Meridional Circulation and Angular Momentum]]. Related: [[Zonal-Mean Zonal Wind]], [[Hadley Cell]], [[Trade Winds and Westerlies]]. Other subjects: wave guide for Rossby waves, [[Waves - Course Map]].
+- Chapters: [[CL14 Observed Winds - Jets, Trades and the ITCZ]], [[CL11 Mean Meridional Circulation and Angular Momentum]].
+- Related: [[Zonal-Mean Zonal Wind]], [[Hadley Cell]], [[Trade Winds and Westerlies]]. Other subjects: wave guide for Rossby waves, [[Waves - Course Map]].
 
 ## Linked from
 ```dataview

@@ -54,7 +54,10 @@ flowchart LR
 
 ## 1. Propagation in linear media
 > [!derivation] Derivation · Propagation in linear media
-> **1.** Inside matter with no free charge or current, Maxwell's equations are (Griffiths (9.65)) $\nabla\!\cdot\!\mathbf D=0$, $\nabla\times\mathbf E=-\partial_t\mathbf B$, $\nabla\!\cdot\!\mathbf B=0$, $\nabla\times\mathbf H=\partial_t\mathbf D$. For a **linear homogeneous** medium, $\mathbf D=\epsilon\mathbf E$, $\mathbf H=\mathbf B/\mu$, they differ from the vacuum equations only in $\mu_0\epsilon_0\to\mu\epsilon$ (9.67). Hence waves travel at
+> **1.** Inside matter with no free charge or current, Maxwell's equations are (Griffiths (9.65)) $\nabla\!\cdot\!\mathbf D=0$, $\nabla\times\mathbf E=-\partial_t\mathbf B$, $\nabla\!\cdot\!\mathbf B=0$, $\nabla\times\mathbf H=\partial_t\mathbf D$.
+>
+> - For a **linear homogeneous** medium, $\mathbf D=\epsilon\mathbf E$, $\mathbf H=\mathbf B/\mu$, they differ from the vacuum equations only in $\mu_0\epsilon_0\to\mu\epsilon$ (9.67).
+> - Hence waves travel at
 >
 > $$v=\frac1{\sqrt{\epsilon\mu}}=\frac cn,\qquad n\equiv\sqrt{\frac{\epsilon\mu}{\epsilon_0\mu_0}}\simeq\sqrt{\epsilon_r}\quad(9.68)\text{-}(9.70),$$
 >
@@ -67,7 +70,16 @@ flowchart LR
 
 ## 2. Reflection and refraction at a plane interface
 ### 2.1 Kinematics: phase matching
-A wave $\mathbf E_I\propto e^{i(\mathbf k_I\cdot\mathbf r-\omega t)}$ meets the plane $z=0$ between media 1 and 2 and produces a reflected and a transmitted wave of the same frequency. The boundary conditions must hold at every point of the plane at every instant, so the phase factors must agree there (Jackson (7.34)): $(\mathbf k_I\!\cdot\!\mathbf x)_{z=0}=(\mathbf k_R\!\cdot\!\mathbf x)_{z=0}=(\mathbf k_T\!\cdot\!\mathbf x)_{z=0}$. Consequences (Jackson (7.35)-(7.36), Griffiths (9.99)-(9.100)): the three wave vectors and the normal lie in one plane (the **plane of incidence**), and
+- A wave $\mathbf E_I\propto e^{i(\mathbf k_I\cdot\mathbf r-\omega t)}$ meets the plane $z=0$ between media 1 and 2 and produces a reflected and a transmitted wave of the same frequency.
+- The boundary conditions must hold at every point of the plane at every instant, so the phase factors must agree there (Jackson (7.34)):
+
+  $$
+  \begin{aligned}
+  (\mathbf k_I\!\cdot\!\mathbf x)_{z=0}&=(\mathbf k_R\!\cdot\!\mathbf x)_{z=0}\\
+  &=(\mathbf k_T\!\cdot\!\mathbf x)_{z=0}
+  \end{aligned}.
+  $$
+- Consequences (Jackson (7.35)-(7.36), Griffiths (9.99)-(9.100)): the three wave vectors and the normal lie in one plane (the **plane of incidence**), and
 
 $$k_I\sin\theta_I=k_R\sin\theta_R=k_T\sin\theta_T,\quad\theta_I=\theta_R,\quad\frac{\sin\theta_T}{\sin\theta_I}=\frac{n_1}{n_2}\ \ (\text{Snell}).$$
 
@@ -100,10 +112,16 @@ These are **Fresnel's equations** for in-plane polarization (in Jackson's notati
 
 $$\frac{E_0'}{E_0}=\frac{2n\cos i}{n\cos i+\sqrt{n'^2-n^2\sin^2i}},\qquad\frac{E_0''}{E_0}=\frac{n\cos i-\sqrt{n'^2-n^2\sin^2i}}{n\cos i+\sqrt{n'^2-n^2\sin^2i}},$$
 
-where the square root is $n'\cos r$ with Snell's law used (Jackson). For normal incidence both polarizations reduce to (9.85) / (7.42). Jackson notes these formulas also hold for complex dielectric constants. The power striking the interface is $\mathbf S\!\cdot\!\hat{\mathbf z}$, so the intensities carry cosines: $I_I=\tfrac12\epsilon_1v_1E_{0I}^2\cos\theta_I$, $I_R=\tfrac12\epsilon_1v_1E_{0R}^2\cos\theta_R$, $I_T=\tfrac12\epsilon_2v_2E_{0T}^2\cos\theta_T$ (Griffiths (9.113)-(9.114)).
+- where the square root is $n'\cos r$ with Snell's law used (Jackson). For normal incidence both polarizations reduce to (9.85) / (7.42).
+- Jackson notes these formulas also hold for complex dielectric constants.
+- The power striking the interface is $\mathbf S\!\cdot\!\hat{\mathbf z}$, so the intensities carry cosines: $I_I=\tfrac12\epsilon_1v_1E_{0I}^2\cos\theta_I$, $I_R=\tfrac12\epsilon_1v_1E_{0R}^2\cos\theta_R$, $I_T=\tfrac12\epsilon_2v_2E_{0T}^2\cos\theta_T$ (Griffiths (9.113)-(9.114)).
 
 > [!example] Worked example 2: Fresnel at $30^\circ$, air to glass
-> $n_1=1$, $n_2=1.5$, $\theta_I=30^\circ$ so $\sin\theta_T=\tfrac13$, $\theta_T=19.47^\circ$. In-plane polarization: $\alpha=0.9427/0.8660=1.0886$, $\beta=1.5$: $E_{0R}/E_{0I}=-0.1589$ (out of phase, $\alpha<\beta$), $R=0.0252$, and with the cosine factor $T=0.9748$: $R+T=1.0000$ ✓. Perpendicular: $R=0.0578$. At normal incidence both are $0.0400$; at $70^\circ$ they are $0.0425$ (in plane) and $0.2996$ (perpendicular), at $56.3^\circ$: $0.0000$ and $0.1479$ (panel A). Jackson's two forms agree numerically with Griffiths' $(\alpha-\beta)/(\alpha+\beta)$.
+> - $n_1=1$, $n_2=1.5$, $\theta_I=30^\circ$ so $\sin\theta_T=\tfrac13$, $\theta_T=19.47^\circ$.
+> - In-plane polarization: $\alpha=0.9427/0.8660=1.0886$, $\beta=1.5$: $E_{0R}/E_{0I}=-0.1589$ (out of phase, $\alpha<\beta$), $R=0.0252$, and with the cosine factor $T=0.9748$: $R+T=1.0000$ ✓.
+> - Perpendicular: $R=0.0578$.
+> - At normal incidence both are $0.0400$; at $70^\circ$ they are $0.0425$ (in plane) and $0.2996$ (perpendicular), at $56.3^\circ$: $0.0000$ and $0.1479$ (panel A).
+> - Jackson's two forms agree numerically with Griffiths' $(\alpha-\beta)/(\alpha+\beta)$.
 
 ### 2.4 Brewster's angle, grazing incidence, total internal reflection
 * **Grazing incidence** ($\theta_I\to90^\circ$): $\alpha$ diverges and the wave is totally reflected (Griffiths: "painfully familiar to anyone who has driven at night on a wet road").
@@ -116,16 +134,24 @@ For $n'/n=1.5$, Jackson gives $\theta_B=56^\circ$. Light of mixed polarization i
 
 $$e^{i\mathbf k'\cdot\mathbf x}=e^{-k'[(\sin i/\sin i_0)^2-1]^{1/2}z}\,e^{ik'(\sin i/\sin i_0)x}\quad(7.46),$$
 
-propagating only along the surface and decaying exponentially into the second medium: an **evanescent wave** with $\delta^{-1}=k\sqrt{\sin^2i-\sin^2i_0}$. There is **no energy flow** across the surface: $\mathbf S\!\cdot\!\mathbf n=-\frac1{2\omega\mu'}\mathrm{Re}[(\mathbf n\!\cdot\!\mathbf k')|E_0'|^2]=0$ because $\mathbf n\!\cdot\!\mathbf k'=k'\cos r$ is imaginary (7.47). The Fresnel ratios have modulus one but acquire polarization-dependent phase shifts, usable to convert polarization states: **Fresnel's rhombus** turns linear light with equal in-plane and perpendicular amplitudes into circular light with two total internal reflections each giving a $45^\circ$ phase change (Jackson). The penetration of the evanescent wave is the origin of the **Goos-Hänchen effect**: a beam of finite width emerges displaced laterally; naively $D=2\delta\sin i$, and a more careful first-order calculation gives $D_\perp=\dfrac{\lambda}{\pi}\dfrac{\sin i}{\sqrt{\sin^2i-\sin^2i_0}}$ for perpendicular polarization (Jackson (7.48), with $\lambda$ the wavelength in the medium of higher index; the parallel-polarization expression is different and not quoted here).
+- propagating only along the surface and decaying exponentially into the second medium: an **evanescent wave** with $\delta^{-1}=k\sqrt{\sin^2i-\sin^2i_0}$.
+- There is **no energy flow** across the surface: $\mathbf S\!\cdot\!\mathbf n=-\frac1{2\omega\mu'}\mathrm{Re}[(\mathbf n\!\cdot\!\mathbf k')|E_0'|^2]=0$ because $\mathbf n\!\cdot\!\mathbf k'=k'\cos r$ is imaginary (7.47).
+- The Fresnel ratios have modulus one but acquire polarization-dependent phase shifts, usable to convert polarization states: **Fresnel's rhombus** turns linear light with equal in-plane and perpendicular amplitudes into circular light with two total internal reflections each giving a $45^\circ$ phase change (Jackson).
+- The penetration of the evanescent wave is the origin of the **Goos-Hänchen effect**: a beam of finite width emerges displaced laterally; naively $D=2\delta\sin i$, and a more careful first-order calculation gives $D_\perp=\dfrac{\lambda}{\pi}\dfrac{\sin i}{\sqrt{\sin^2i-\sin^2i_0}}$ for perpendicular polarization (Jackson (7.48), with $\lambda$ the wavelength in the medium of higher index; the parallel-polarization expression is different and not quoted here).
 
 > [!example] Worked example 3: TIR in glass
-> Glass $n=1.5$ to air: $i_0=\sin^{-1}(1/1.5)=41.81^\circ$ (panel B); Brewster for air to glass $\theta_B=\tan^{-1}1.5=56.31^\circ$. For light of vacuum wavelength 600 nm, $\lambda_{\rm glass}=400$ nm; at $i=60^\circ$: $\sqrt{\sin^2i-\sin^2i_0}=0.5528$, so the evanescent decay length is $\delta=1/(k\cdot0.5528)=115$ nm and the Goos-Hänchen shift (7.48) is $D_\perp=199$ nm. Less than a wavelength, as Jackson's phrase "within a very few wavelengths of the boundary" implies.
+> - Glass $n=1.5$ to air: $i_0=\sin^{-1}(1/1.5)=41.81^\circ$ (panel B); Brewster for air to glass $\theta_B=\tan^{-1}1.5=56.31^\circ$.
+> - For light of vacuum wavelength 600 nm, $\lambda_{\rm glass}=400$ nm; at $i=60^\circ$: $\sqrt{\sin^2i-\sin^2i_0}=0.5528$, so the evanescent decay length is $\delta=1/(k\cdot0.5528)=115$ nm and the Goos-Hänchen shift (7.48) is $D_\perp=199$ nm.
+> - Less than a wavelength, as Jackson's phrase "within a very few wavelengths of the boundary" implies.
 
 ![[fig_ed06_matter.png]]
 
 ## 3. Waves in conductors
 ### 3.1 The wave equation
-In a conductor $\mathbf J_f=\sigma\mathbf E$ (Ohm's law, Griffiths (9.117)), so Ampère-Maxwell reads $\nabla\times\mathbf B=\mu\sigma\mathbf E+\mu\epsilon\partial_t\mathbf E$ (9.118). First, free charge disappears: $\partial_t\rho_f=-\sigma\nabla\!\cdot\!\mathbf E=-(\sigma/\epsilon)\rho_f$, so $\rho_f(t)=e^{-(\sigma/\epsilon)t}\rho_f(0)$ (9.120), with **relaxation time** $\tau=\epsilon/\sigma$: a "good" conductor has $\tau\ll1/\omega$, a "poor" one $\tau\gg1/\omega$. Griffiths' footnote 17: for copper $\tau\sim10^{-19}$ s is absurdly short compared with the collision time $\tau_c\sim10^{-14}$ s, because Ohm's law itself fails on time scales shorter than $\tau_c$; the free charge still dissipates quickly, "exactly how long the process takes is beside the point". With $\rho_f=0$:
+- In a conductor $\mathbf J_f=\sigma\mathbf E$ (Ohm's law, Griffiths (9.117)), so Ampère-Maxwell reads $\nabla\times\mathbf B=\mu\sigma\mathbf E+\mu\epsilon\partial_t\mathbf E$ (9.118).
+- First, free charge disappears: $\partial_t\rho_f=-\sigma\nabla\!\cdot\!\mathbf E=-(\sigma/\epsilon)\rho_f$, so $\rho_f(t)=e^{-(\sigma/\epsilon)t}\rho_f(0)$ (9.120), with **relaxation time** $\tau=\epsilon/\sigma$: a "good" conductor has $\tau\ll1/\omega$, a "poor" one $\tau\gg1/\omega$.
+- Griffiths' footnote 17: for copper $\tau\sim10^{-19}$ s is absurdly short compared with the collision time $\tau_c\sim10^{-14}$ s, because Ohm's law itself fails on time scales shorter than $\tau_c$; the free charge still dissipates quickly, "exactly how long the process takes is beside the point".
+- With $\rho_f=0$:
 
 $$\nabla^2\mathbf E=\mu\epsilon\frac{\partial^2\mathbf E}{\partial t^2}+\mu\sigma\frac{\partial\mathbf E}{\partial t}\ \ (9.122),\qquad\tilde{\mathbf E}=\tilde{\mathbf E}_0e^{i(\tilde kz-\omega t)},\quad\tilde k^2=\mu\epsilon\omega^2+i\mu\sigma\omega\ \ (9.123)\text{-}(9.124).$$
 
@@ -135,7 +161,9 @@ $$k=\omega\sqrt{\frac{\epsilon\mu}2}\Bigl[\sqrt{1+\bigl(\tfrac\sigma{\epsilon\om
 
 The imaginary part attenuates the wave, $e^{-\kappa z}$; the **skin depth** is $d\equiv1/\kappa$ (9.128), and $k$ gives the wavelength $2\pi/k$, speed $\omega/k$ and index $ck/\omega$ (9.129). The fields are transverse (9.130)-(9.131) with $\tilde{\mathbf B}=(\tilde k/\omega)\tilde E_0e^{-\kappa z}e^{i(kz-\omega t)}\hat{\mathbf y}$, so **$\mathbf B$ lags $\mathbf E$ by $\phi=\tan^{-1}(\kappa/k)$** (9.134)-(9.136) and the real amplitudes are related by $B_0/E_0=K/\omega$ with $K=|\tilde k|=\omega\sqrt{\epsilon\mu}\,\bigl[1+(\sigma/\epsilon\omega)^2\bigr]^{1/4}$ (9.133), (9.137) (the scan's text layer loses the root signs; the fourth root follows from $|\tilde k^2|=\mu\epsilon\omega^2\sqrt{1+(\sigma/\epsilon\omega)^2}$ and reduces to $K=\sqrt{\mu\sigma\omega}$ for a good conductor).
 
-**Limits** (the statements are in Griffiths Problem 9.20; the derivations are mine, 🔵). *Poor conductor* $\sigma\ll\epsilon\omega$: $\kappa\simeq\tfrac\sigma2\sqrt{\mu/\epsilon}$ so $d=\tfrac2\sigma\sqrt{\epsilon/\mu}$, independent of frequency. *Good conductor* $\sigma\gg\epsilon\omega$: $\tilde k^2\simeq i\mu\sigma\omega$, $\tilde k=\sqrt{\mu\sigma\omega/2}\,(1+i)$, so $k=\kappa$,
+- **Limits** (the statements are in Griffiths Problem 9.20; the derivations are mine, 🔵).
+- *Poor conductor* $\sigma\ll\epsilon\omega$: $\kappa\simeq\tfrac\sigma2\sqrt{\mu/\epsilon}$ so $d=\tfrac2\sigma\sqrt{\epsilon/\mu}$, independent of frequency.
+- *Good conductor* $\sigma\gg\epsilon\omega$: $\tilde k^2\simeq i\mu\sigma\omega$, $\tilde k=\sqrt{\mu\sigma\omega/2}\,(1+i)$, so $k=\kappa$,
 
 $$d=\sqrt{\frac2{\omega\mu\sigma}}=\frac\lambda{2\pi},\qquad\phi=45^\circ,\qquad\frac{B_0}{E_0}=\sqrt{\frac{\mu\sigma}\omega}.$$
 
@@ -148,7 +176,9 @@ Also (Griffiths Problem 9.21, as stated): in a conductor the time-averaged magne
 > | 1 MHz | 65.2 $\mu$m | 0.410 mm | 410 m/s | 300 m |
 > | 10 GHz | 0.652 $\mu$m | 4.10 $\mu$m | $4.1\times10^4$ m/s | 3.0 cm |
 >
-> The 1 MHz row answers Griffiths Problem 9.19c: the wave is $\sim10^6$ times shorter and slower than in air. At every frequency $\phi=45^\circ$ and $B_0/E_0=\sqrt{\mu\sigma/\omega}=3.45\times10^{-3}$ s/m at 1 MHz, a million times larger than the vacuum $1/c=3.3\times10^{-9}$ s/m: inside a good conductor the wave is almost purely magnetic. Relaxation time $\tau=\epsilon_0/\sigma=1.5\times10^{-19}$ s; for a poor conductor such as glass ($\sigma\sim10^{-12}$ S/m, an order-of-magnitude figure, mine) $\tau\sim9$ s.
+> - The 1 MHz row answers Griffiths Problem 9.19c: the wave is $\sim10^6$ times shorter and slower than in air.
+> - At every frequency $\phi=45^\circ$ and $B_0/E_0=\sqrt{\mu\sigma/\omega}=3.45\times10^{-3}$ s/m at 1 MHz, a million times larger than the vacuum $1/c=3.3\times10^{-9}$ s/m: inside a good conductor the wave is almost purely magnetic.
+> - Relaxation time $\tau=\epsilon_0/\sigma=1.5\times10^{-19}$ s; for a poor conductor such as glass ($\sigma\sim10^{-12}$ S/m, an order-of-magnitude figure, mine) $\tau\sim9$ s.
 
 ### 3.2 Reflection at a conducting surface
 Griffiths §9.4.2: for ohmic conductors there is no free surface current (it would need an infinite field), and the boundary conditions give the same algebra as for dielectrics with a *complex* $\tilde\beta$:
@@ -158,7 +188,9 @@ $$\tilde E_{0R}=\frac{1-\tilde\beta}{1+\tilde\beta}\tilde E_{0I},\quad\tilde E_{
 For a perfect conductor $\sigma=\infty$, $\tilde\beta=\infty$ and $\tilde E_{0R}=-\tilde E_{0I}$, $\tilde E_{0T}=0$: total reflection with a $180^\circ$ phase shift (9.148), which is why good conductors make good mirrors (Griffiths: silver is painted on the back of a pane of glass, whose only role is to support it, and the skin depth at optical frequencies is under $100$ Å).
 
 > [!example] Worked example 5: silver in the constant-$\sigma$ model (Griffiths Problem 9.22 data; the number is mine)
-> $\sigma=6\times10^7$ S/m, $\omega=4\times10^{15}$ s⁻¹, $\epsilon=\epsilon_0$, $\mu=\mu_0$: $\sigma/\epsilon\omega=1694$, $\tilde\beta=(c/\omega)\tilde k_2=29.11+29.10i$, and $R=|(1-\tilde\beta)/(1+\tilde\beta)|^2=0.934$. Caution: the Drude model (§4.3) shows that at these frequencies $\sigma$ is itself complex and frequency-dependent, so $0.934$ is an illustration of the method, not a prediction for silver. Optical skin depth for $\sigma=10^7$ S/m, $\omega=10^{15}$ s⁻¹ is $12.6$ nm: metals are opaque.
+> - $\sigma=6\times10^7$ S/m, $\omega=4\times10^{15}$ s⁻¹, $\epsilon=\epsilon_0$, $\mu=\mu_0$: $\sigma/\epsilon\omega=1694$, $\tilde\beta=(c/\omega)\tilde k_2=29.11+29.10i$, and $R=|(1-\tilde\beta)/(1+\tilde\beta)|^2=0.934$.
+> - Caution: the Drude model (§4.3) shows that at these frequencies $\sigma$ is itself complex and frequency-dependent, so $0.934$ is an illustration of the method, not a prediction for silver.
+> - Optical skin depth for $\sigma=10^7$ S/m, $\omega=10^{15}$ s⁻¹ is $12.6$ nm: metals are opaque.
 
 ## 4. Dispersion and absorption
 ### 4.1 The Lorentz (damped oscillator) model
@@ -182,13 +214,20 @@ For a perfect conductor $\sigma=\infty$, $\tilde\beta=\infty$ and $\tilde E_{0R}
 > **6.** Near a resonance $n$ drops sharply: **anomalous dispersion**, which occurs exactly where the absorption is maximal (the material may be nearly opaque). Above the resonance $n<1$, "suggesting that the wave speed exceeds $c$", no cause for alarm since energy does not travel at the phase velocity; other resonances add a background that may keep $n>1$ (Griffiths).
 
 > [!example] Worked example 6: a dilute gas with one effective resonance (🔵 numbers)
-> $N=2.5\times10^{25}$ m⁻³ (air-like), $f=1$, $\omega_0=1.5\times10^{16}$ s⁻¹ (ultraviolet), $\gamma=10^{14}$ s⁻¹. Then $Nq^2/m\epsilon_0=7.96\times10^{28}$ s⁻², and (9.170) gives $n-1=1.96\times10^{-4}$ at 400 nm, $1.87\times10^{-4}$ at 540 nm, $1.83\times10^{-4}$ at 700 nm: the right size for air and decreasing toward the red, as in Griffiths' Fig. 9.19. At resonance (9.171) gives $\alpha=Nq^2/(m\epsilon_0c\gamma)=2.65\times10^6$ m⁻¹: an absorption length of $0.38\ \mu$m (panel C).
+> - $N=2.5\times10^{25}$ m⁻³ (air-like), $f=1$, $\omega_0=1.5\times10^{16}$ s⁻¹ (ultraviolet), $\gamma=10^{14}$ s⁻¹.
+> - Then $Nq^2/m\epsilon_0=7.96\times10^{28}$ s⁻², and (9.170) gives $n-1=1.96\times10^{-4}$ at 400 nm, $1.87\times10^{-4}$ at 540 nm, $1.83\times10^{-4}$ at 700 nm: the right size for air and decreasing toward the red, as in Griffiths' Fig. 9.19.
+> - At resonance (9.171) gives $\alpha=Nq^2/(m\epsilon_0c\gamma)=2.65\times10^6$ m⁻¹: an absorption length of $0.38\ \mu$m (panel C).
 
 ### 4.2 Group velocity
-In a dispersive medium a pulse made of many frequencies changes shape. Each sinusoidal component moves at the phase velocity $v=\omega/k$ (9.149), while the envelope moves at the **group velocity** $v_g=\mathrm d\omega/\mathrm dk$ (9.150). Griffiths' pond-ripple illustration: the packet moves at $v_g$ and the ripples within it at $v=2v_g$ for water waves. He stresses that the energy carried by a packet in a dispersive medium does not travel at the phase velocity, "so don't be too alarmed if $v$ comes out greater than $c$"; footnote 19 adds that even $v_g$ can exceed $c$ near a resonance in this model, that no causal signal can exceed $c$, and quotes a paper identifying eight distinct "velocities" of a wave.
+- In a dispersive medium a pulse made of many frequencies changes shape.
+- Each sinusoidal component moves at the phase velocity $v=\omega/k$ (9.149), while the envelope moves at the **group velocity** $v_g=\mathrm d\omega/\mathrm dk$ (9.150).
+- Griffiths' pond-ripple illustration: the packet moves at $v_g$ and the ripples within it at $v=2v_g$ for water waves.
+- He stresses that the energy carried by a packet in a dispersive medium does not travel at the phase velocity, "so don't be too alarmed if $v$ comes out greater than $c$"; footnote 19 adds that even $v_g$ can exceed $c$ near a resonance in this model, that no causal signal can exceed $c$, and quotes a paper identifying eight distinct "velocities" of a wave.
 
 ### 4.3 Conductors as dispersive media: Drude and the plasma frequency (🟡)
-Jackson §7.5 (read parts C-E). If a fraction $f_0$ of the electrons per molecule are "free", with $\omega_0=0$, the dielectric constant has a pole at $\omega=0$: $\epsilon(\omega)=\epsilon_b(\omega)+i\dfrac{Ne^2f_0}{m\omega(\gamma_0-i\omega)}$ (7.56). Comparing with Maxwell-Ampère plus Ohm's law, $\nabla\times\mathbf H=-i\omega(\epsilon_b+i\sigma/\omega)\mathbf E$ (7.57), identifies the **Drude** conductivity
+- Jackson §7.5 (read parts C-E).
+- If a fraction $f_0$ of the electrons per molecule are "free", with $\omega_0=0$, the dielectric constant has a pole at $\omega=0$: $\epsilon(\omega)=\epsilon_b(\omega)+i\dfrac{Ne^2f_0}{m\omega(\gamma_0-i\omega)}$ (7.56).
+- Comparing with Maxwell-Ampère plus Ohm's law, $\nabla\times\mathbf H=-i\omega(\epsilon_b+i\sigma/\omega)\mathbf E$ (7.57), identifies the **Drude** conductivity
 
 $$\sigma(\omega)=\frac{f_0Ne^2}{m(\gamma_0-i\omega)}\qquad(7.58).$$
 
@@ -198,10 +237,15 @@ At frequencies far above the highest resonance, $\epsilon(\omega)/\epsilon_0=1-\
 
 $$\omega_p^2=\frac{NZe^2}{\epsilon_0m}\qquad(7.60),\qquad ck=\sqrt{\omega^2-\omega_p^2}\ \Longleftrightarrow\ \omega^2=\omega_p^2+c^2k^2\ \ (7.61).$$
 
-For $\omega<\omega_p$ the wave number is purely imaginary: waves are reflected and the fields decay inside; at $\omega=0$ the attenuation constant is $\alpha_{\rm plasma}=2\omega_p/c$ (7.62). Jackson quotes laboratory densities $10^{18}$-$10^{22}$ m⁻³, giving $\omega_p=6\times10^{10}$-$6\times10^{12}$ s⁻¹ and attenuation lengths of order $0.2$ cm to $2\times10^{-3}$ cm. The reflectivity of metals at optical frequencies comes from the same behaviour with the conduction electrons' $\omega_p$ (and an effective mass $m^*$); when $\epsilon(\omega)$ becomes positive the metal suddenly transmits: the **ultraviolet transparency of metals**, from whose onset one learns the electron density or effective mass.
+- For $\omega<\omega_p$ the wave number is purely imaginary: waves are reflected and the fields decay inside; at $\omega=0$ the attenuation constant is $\alpha_{\rm plasma}=2\omega_p/c$ (7.62).
+- Jackson quotes laboratory densities $10^{18}$-$10^{22}$ m⁻³, giving $\omega_p=6\times10^{10}$-$6\times10^{12}$ s⁻¹ and attenuation lengths of order $0.2$ cm to $2\times10^{-3}$ cm.
+- The reflectivity of metals at optical frequencies comes from the same behaviour with the conduction electrons' $\omega_p$ (and an effective mass $m^*$); when $\epsilon(\omega)$ becomes positive the metal suddenly transmits: the **ultraviolet transparency of metals**, from whose onset one learns the electron density or effective mass.
 
 > [!example] Worked example 7: plasma numbers (🔵)
-> $\omega_p=\sqrt{Ne^2/\epsilon_0m}=5.64\times10^{4}\sqrt{N}$ s⁻¹ ($N$ in m⁻³). Ionosphere, $N=10^{12}$ m⁻³: $\omega_p=5.64\times10^7$ s⁻¹, $f_p=8.98$ MHz: AM radio (1 MHz) is reflected, FM (100 MHz) passes through. Laboratory plasma, $N=10^{18}$ m⁻³: $\omega_p=5.64\times10^{10}$ s⁻¹ and a static attenuation length $c/2\omega_p=2.7$ mm, matching Jackson's range. Copper's free-electron value ($N=8\times10^{28}$ m⁻³): $\omega_p=1.6\times10^{16}$ s⁻¹ (ultraviolet). At $\omega=2\omega_p$: $v_p=\omega/k=1.155c$ and $v_g=\mathrm d\omega/\mathrm dk=c^2k/\omega=0.866c$, with $v_pv_g=c^2$ for every $\omega>\omega_p$ (from $\omega^2=\omega_p^2+c^2k^2$); the phase velocity exceeds $c$ but the group velocity (and energy transport) does not (panel D).
+> - $\omega_p=\sqrt{Ne^2/\epsilon_0m}=5.64\times10^{4}\sqrt{N}$ s⁻¹ ($N$ in m⁻³). Ionosphere, $N=10^{12}$ m⁻³: $\omega_p=5.64\times10^7$ s⁻¹, $f_p=8.98$ MHz: AM radio (1 MHz) is reflected, FM (100 MHz) passes through.
+> - Laboratory plasma, $N=10^{18}$ m⁻³: $\omega_p=5.64\times10^{10}$ s⁻¹ and a static attenuation length $c/2\omega_p=2.7$ mm, matching Jackson's range.
+> - Copper's free-electron value ($N=8\times10^{28}$ m⁻³): $\omega_p=1.6\times10^{16}$ s⁻¹ (ultraviolet).
+> - At $\omega=2\omega_p$: $v_p=\omega/k=1.155c$ and $v_g=\mathrm d\omega/\mathrm dk=c^2k/\omega=0.866c$, with $v_pv_g=c^2$ for every $\omega>\omega_p$ (from $\omega^2=\omega_p^2+c^2k^2$); the phase velocity exceeds $c$ but the group velocity (and energy transport) does not (panel D).
 
 > [!example] Worked example 8: liquid water over twenty decades (Jackson §7.5E)
 > Jackson's survey: $n\simeq9$ at very low frequency, falling smoothly above $10^{10}$ Hz to the infrared structure; $n=1.34$ in the visible. The absorption coefficient rises to $10^4$ m⁻¹ near $10^{11}$ Hz (an attenuation length of $100\ \mu$m, "the well-known microwave absorption by water", which ended the trend to shorter-wavelength radar in World War II), reaches $\sim10^6$ m⁻¹ in the infrared bands, then drops over seven and a half decades to $<0.3$ m⁻¹ between $4\times10^{14}$ and $8\times10^{14}$ Hz: the visible window, rising again by more than eight decades by $2\times10^{15}$ Hz.

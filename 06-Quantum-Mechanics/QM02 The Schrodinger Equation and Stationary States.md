@@ -43,7 +43,8 @@ tags: [subject/qm, type/chapter, taught, extra/book, extra/beyond, src/lecture-n
 > - use **matching conditions** (continuity of $\psi$ and $\psi'$ for finite jumps in $V$; a jump in $\psi'$ for a delta function) and show that shifting $V$ by a constant only changes a global phase.
 
 > [!intuition] The one-sentence story
-> The Born rule says how to read probabilities out of $\psi$ and Fourier analysis says how position and momentum content are linked, but neither says **how $\psi$ changes in time**. The Schrödinger equation is that law. Its energy levels do not come from the equation alone: they come from the equation **plus the physical condition on the solutions**.
+> - The Born rule says how to read probabilities out of $\psi$ and Fourier analysis says how position and momentum content are linked, but neither says **how $\psi$ changes in time**.
+> - The Schrödinger equation is that law. Its energy levels do not come from the equation alone: they come from the equation **plus the physical condition on the solutions**.
 
 <!-- intuition-v1 -->
 ```mermaid
@@ -63,7 +64,8 @@ flowchart LR
 Given $\psi(x,0)$, we want $\psi(x,t)$ for all later $t$, including the effect of a potential $V(x)$. Newtonian mechanics has its own law for $x(t)$, but the quantum state is the wavefunction, so the law must be an equation **for $\psi$**.
 
 > [!key] A postulate, not a derivation
-> The Schrödinger equation is a **fundamental postulate** of non-relativistic quantum mechanics. The relations $E=\hbar\omega$, $p=\hbar k$ and $E=p^2/2m+V$ strongly **motivate** its form but do not logically derive a unique law. Its justification is that its predictions agree with experiment.
+> - The Schrödinger equation is a **fundamental postulate** of non-relativistic quantum mechanics. The relations $E=\hbar\omega$, $p=\hbar k$ and $E=p^2/2m+V$ strongly **motivate** its form but do not logically derive a unique law.
+> - Its justification is that its predictions agree with experiment.
 
 ## 2. Operators from a plane wave
 <span class="scope-taught">taught</span> *L7 §9 ([[PH2113_Lecture6-7.pdf#page=4|p.4]]); L8 §8–9 ([[PH2113_Lecture8_Uncertainty_Wavefunctions_Schrodinger (1).pdf#page=6|pp.6–7]])*
@@ -72,7 +74,10 @@ Take $\psi=Ae^{i(kx-\omega t)}$ and differentiate:
 $$\frac{\partial\psi}{\partial x}=ik\psi\ \Rightarrow\ -i\hbar\frac{\partial\psi}{\partial x}=\hbar k\,\psi=p\,\psi,\qquad \frac{\partial\psi}{\partial t}=-i\omega\psi\ \Rightarrow\ i\hbar\frac{\partial\psi}{\partial t}=\hbar\omega\,\psi=E\,\psi .$$
 A spatial derivative **extracts the wavenumber** and a time derivative **extracts the frequency**, and Planck and de Broglie turn these into momentum and energy:
 $$\boxed{\ \hat p=-i\hbar\frac{\partial}{\partial x},\qquad \hat E=i\hbar\frac{\partial}{\partial t}\ }$$
-Because differentiation is linear, these operators act consistently on **superpositions** of plane waves, which is why they are the right objects for a theory with superposition. On a superposition $\sum_k c_ke^{ikx}$, $\hat p$ does not return "a number times $\psi$". It multiplies **each component by its own momentum**, $\sum_k\hbar k\,c_ke^{ikx}$. So the operator carries the momentum of every component at once, and only for a single plane wave does it reduce to multiplication by one number (an eigenvalue, [[QM03 States Operators and Measurement]]). That is why the replacement $p\to\hat p$, $E\to\hat E$ can be used to build a law that holds for every state and not only for plane waves.
+- Because differentiation is linear, these operators act consistently on **superpositions** of plane waves, which is why they are the right objects for a theory with superposition.
+- On a superposition $\sum_k c_ke^{ikx}$, $\hat p$ does not return "a number times $\psi$". It multiplies **each component by its own momentum**, $\sum_k\hbar k\,c_ke^{ikx}$.
+- So the operator carries the momentum of every component at once, and only for a single plane wave does it reduce to multiplication by one number (an eigenvalue, [[QM03 States Operators and Measurement]]).
+- That is why the replacement $p\to\hat p$, $E\to\hat E$ can be used to build a law that holds for every state and not only for plane waves.
 
 ## 3. The time-dependent Schrödinger equation
 <span class="scope-taught">taught</span> *L7 §10, §12 ([[PH2113_Lecture6-7.pdf#page=5|p.5]]); L8 §7–8, §10 ([[PH2113_Lecture8_Uncertainty_Wavefunctions_Schrodinger (1).pdf#page=6|pp.6–8]])*
@@ -82,7 +87,9 @@ Because differentiation is linear, these operators act consistently on **superpo
 
 The classical energy relation $E=p^2/2m+V(x)$ with $E\to i\hbar\partial_t$ and $p\to-i\hbar\partial_x$ gives
 $$\boxed{\ i\hbar\frac{\partial\psi(x,t)}{\partial t}=-\frac{\hbar^2}{2m}\frac{\partial^2\psi(x,t)}{\partial x^2}+V(x,t)\,\psi(x,t)\ }$$
-the **time-dependent Schrödinger equation (TDSE)**. In three dimensions $\partial_x^2\to\nabla^2=\partial_x^2+\partial_y^2+\partial_z^2$ and the plane wave is $e^{i(\mathbf k\cdot\mathbf r-\omega t)}$. The factor $i$ is essential: it makes $\psi$ **rotate in phase** rather than diffuse, and for a real $V$ it leads to unitary evolution and conservation of total probability (§4).
+- the **time-dependent Schrödinger equation (TDSE)**.
+- In three dimensions $\partial_x^2\to\nabla^2=\partial_x^2+\partial_y^2+\partial_z^2$ and the plane wave is $e^{i(\mathbf k\cdot\mathbf r-\omega t)}$.
+- The factor $i$ is essential: it makes $\psi$ **rotate in phase** rather than diffuse, and for a real $V$ it leads to unitary evolution and conservation of total probability (§4).
 
 > [!example] Consistency check with a free particle
 > For $V=0$ and $\psi=Ae^{i(kx-\omega t)}$: $i\hbar\partial_t\psi=\hbar\omega\psi$ and $-\tfrac{\hbar^2}{2m}\partial_x^2\psi=\tfrac{\hbar^2k^2}{2m}\psi$. So the equation holds if
@@ -112,7 +119,9 @@ Born's rule needs a normalised state to **stay** normalised.
 > **2.** Integrating over the line, $\dfrac{\mathrm d}{\mathrm dt}\displaystyle\int|\psi|^2\mathrm dx=-\big[j\big]_{-\infty}^{\infty}=0$ for a normalisable state with vanishing boundary current.
 
 > [!example] The current of a plane wave and of a ring state
-> For $\psi=Ae^{ikx}$: $j=\dfrac{\hbar k}{m}|A|^2=v\,|A|^2$ (density times velocity). For the ring state $\psi_n=e^{ik_nx}/\sqrt L$: $j=\dfrac{\hbar k_n}{mL}=\dfrac{v_n}{L}$, constant, while $|\psi_n|^2=1/L$ is also constant, so nothing piles up. A real $\psi$ (a cosine) has $j=0$: a standing wave carries no current.
+> - For $\psi=Ae^{ikx}$: $j=\dfrac{\hbar k}{m}|A|^2=v\,|A|^2$ (density times velocity).
+> - For the ring state $\psi_n=e^{ik_nx}/\sqrt L$: $j=\dfrac{\hbar k_n}{mL}=\dfrac{v_n}{L}$, constant, while $|\psi_n|^2=1/L$ is also constant, so nothing piles up.
+> - A real $\psi$ (a cosine) has $j=0$: a standing wave carries no current.
 
 > [!pitfall] A complex potential breaks the conservation law
 > If $V=V_R+i\Gamma$ with real $\Gamma$, the same steps give $\partial_tP+\partial_xj=\dfrac{2\Gamma}{\hbar}P$: total probability grows ($\Gamma>0$) or decays ($\Gamma<0$). Such a $V$ is used as an effective model of absorption; it is **not** a closed-system potential.
@@ -151,7 +160,9 @@ Why is the energy continuous? On the infinite line **nothing restricts $k$**, so
 <span class="scope-taught">taught</span> *L9 §3, §5–6 ([[PH2113_Lecture9_FreeParticle_Ring_GeneralProperties.pdf#page=3|pp.3–6]]); numbers from the States-and-Operators notes §1.1 ([[PH2113_states_operators_notes.pdf#page=1|p.1]])*
 
 > [!intuition] Why boundaries create a ladder
-> A free wave has any wavelength. Force it to fit between two walls (or round a ring) and only whole numbers of half-waves (or full waves) survive, exactly like the notes of a guitar string. Discreteness is a *fitting* condition.
+> - A free wave has any wavelength.
+> - Force it to fit between two walls (or round a ring) and only whole numbers of half-waves (or full waves) survive, exactly like the notes of a guitar string.
+> - Discreteness is a *fitting* condition.
 
 ### 7.1 One small change: identify $x\equiv x+L$
 Keep the same equation and the right-moving solution $\psi=Ae^{ikx}$, but now identify $x$ with $x+L$ (after a distance $L$ you are back at the same physical point). Then $\psi(x+L)=\psi(x)$, so $e^{ikL}=1$:
@@ -191,7 +202,9 @@ In 3-D the TDSE has $\nabla^2$ in place of $\partial_x^2$ and the free solution 
 ## 8. Many solutions, linearity and phase
 <span class="scope-taught">taught</span> *L9 §7–9 ([[PH2113_Lecture9_FreeParticle_Ring_GeneralProperties.pdf#page=6|pp.6–7]])*
 
-**The equation does not give one wavefunction.** Even at a fixed positive energy, $Ae^{ikx}+Be^{-ikx}$ contains two independent solutions, and the preparation fixes $A$ and $B$. For a fixed $V$ there can be many stationary states $\psi_1,\psi_2,\dots$ with energies $E_1,E_2,\dots$ (and sometimes a continuous family): $V$ + the equation $\not\Rightarrow$ one wavefunction. The **initial state** tells us which is present.
+- **The equation does not give one wavefunction.** Even at a fixed positive energy, $Ae^{ikx}+Be^{-ikx}$ contains two independent solutions, and the preparation fixes $A$ and $B$.
+- For a fixed $V$ there can be many stationary states $\psi_1,\psi_2,\dots$ with energies $E_1,E_2,\dots$ (and sometimes a continuous family): $V$ + the equation $\not\Rightarrow$ one wavefunction.
+- The **initial state** tells us which is present.
 
 **Linearity and superposition.** The TDSE is linear: if $\Psi_1$ and $\Psi_2$ solve it, so does $c_1\Psi_1+c_2\Psi_2$ for complex $c_1,c_2$. This is the vector-space structure of states, the same algebra as $\mathbf v=c_1\mathbf v_1+c_2\mathbf v_2$.
 - Same energy $E$: $c_1\psi_1+c_2\psi_2$ is again a stationary state of energy $E$.
@@ -210,7 +223,9 @@ In 3-D the TDSE has $\nabla^2$ in place of $\partial_x^2$ and the free solution 
 > [!intuition] What 'allowed' means
 > The function must have finite total probability (square-integrable), and be smooth enough that the energy is finite: kinks are fine if the potential has a step or a delta, but a wavefunction with a jump has infinite kinetic energy.
 
-An ordinary localised state must be **single-valued**, **normalisable** ($\int|\psi|^2\mathrm dx<\infty$, then scale to 1), and obey the **boundary conditions** of the problem. For a **finite, nonsingular potential** the energy eigenfunctions are also **continuous with a continuous first derivative**. Square-integrability is the fundamental probability requirement; extra smoothness depends on the Hamiltonian: a function can be square-integrable yet have **infinite or ill-defined kinetic energy**.
+- An ordinary localised state must be **single-valued**, **normalisable** ($\int|\psi|^2\mathrm dx<\infty$, then scale to 1), and obey the **boundary conditions** of the problem.
+- For a **finite, nonsingular potential** the energy eigenfunctions are also **continuous with a continuous first derivative**.
+- Square-integrability is the fundamental probability requirement; extra smoothness depends on the Hamiltonian: a function can be square-integrable yet have **infinite or ill-defined kinetic energy**.
 
 ![[fig_qm02_admissible.png]]
 *Figure QM2.2. Six of the lecture's examples ($|\psi|^2$ shown). Allowed: Gaussian, the cusp $e^{-a|x|}$, $1/(1+|x|)$. Not allowed: $e^{ax^2}$, $1/\sqrt{1+|x|}$, $1/x$ through the origin.*
@@ -250,7 +265,12 @@ In ordinary closed-system quantum mechanics $V$ is **real**, so that $\hat H$ is
 
 > [!extra-book]- 🟡 Extra (book): the delta well has one bound state (Griffiths §2.5, PDF p.65)
 > For $V=-\alpha\,\delta(x)$ ($\lambda=-\alpha<0$) try $\psi=\sqrt\kappa\,e^{-\kappa|x|}$, normalised. Then $\psi'(0^+)-\psi'(0^-)=-2\kappa^{3/2}$ and the matching condition gives $-2\kappa^{3/2}=-\frac{2m\alpha}{\hbar^2}\sqrt\kappa$, so $\kappa=m\alpha/\hbar^2$ and
-> $$E=-\frac{\hbar^2\kappa^2}{2m}=-\frac{m\alpha^2}{2\hbar^2}.$$
+> $$
+> \begin{aligned}
+> E&=-\frac{\hbar^2\kappa^2}{2m}\\
+> &=-\frac{m\alpha^2}{2\hbar^2}.
+> \end{aligned}
+> $$
 > In units $\hbar=m=\alpha=1$: $\kappa=1$, $E=-\tfrac12$ (checked). A repulsive delta ($\alpha<0$) has no bound state: the condition would need $\kappa<0$, which is not normalisable.
 
 > [!derivation] Derivation · Does the zero of potential energy matter? (Tutorial Problem 4)

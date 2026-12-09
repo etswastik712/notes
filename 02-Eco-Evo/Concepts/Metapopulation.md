@@ -25,7 +25,17 @@ tags: [subject/eco-evo, type/concept, taught, extra/beyond, src/slides, src/pape
 Let $p$ be the fraction of habitat patches occupied, $c$ the colonisation rate and $e$ the local extinction rate: $\dot p=cp(1-p)-ep$. This is a logistic equation with $r=c-e$ and "carrying capacity" $p^*=1-e/c$, positive only if $c>e$ (the metapopulation persists while each occupied patch produces on average more than one newly occupied patch).
 
 > [!example] Habitat loss
-> $c=0.3$, $e=0.1$: $p^*=0.67$. Destroy a fraction $D$ of the patches: $\dot p=cp(1-D-p)-ep$ gives $p^*=1-D-e/c=0.67-D$. The metapopulation dies out when $D>1-e/c=0.67$: occupancy falls to zero while one-third of the patches are still intact. The curve lags: even at $D=0.5$ the equilibrium is $p^*=0.17$, a fraction of what the remaining habitat could hold ("extinction debt" if the patches are already declining).
+> - $c=0.3$, $e=0.1$: $p^*=0.67$.
+> - Destroy a fraction $D$ of the patches: $\dot p=cp(1-D-p)-ep$ gives
+>
+>   $$
+>   \begin{aligned}
+>   p^*&=1-D-e/c\\
+>   &=0.67-D
+>   \end{aligned}.
+>   $$
+> - The metapopulation dies out when $D>1-e/c=0.67$: occupancy falls to zero while one-third of the patches are still intact.
+> - The curve lags: even at $D=0.5$ the equilibrium is $p^*=0.17$, a fraction of what the remaining habitat could hold ("extinction debt" if the patches are already declining).
 
 **Where it applies.** Huffaker's oranges (prey metapopulation), butterflies in meadows (Molles Concept 10.2), reserves linked by corridors ([[Reserve Design and Management]]), and the movement of seeds among habitat patches. The model assumes identical patches, no spatial structure of distances and instant recolonisation, all relaxed in spatially explicit versions.
 

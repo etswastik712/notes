@@ -43,7 +43,11 @@ flowchart LR
 
 ## Why every map is distorted
 
-A sphere (or ellipsoid) cannot be flattened without stretching: no isometry (distance-preserving map) exists (Gauss's *Theorema Egregium*; result quoted). A *map projection* is a smooth map $(\lambda,\varphi)\mapsto(x,y)$ from longitude $\lambda$ and latitude $\varphi$ to plane coordinates. Its *local scale factor* in a direction is the ratio of a small map distance to the true distance. On a sphere of radius $R$, an infinitesimal displacement along a parallel has length $R\cos\varphi \mathrm{d}\lambda$ and along a meridian $R \mathrm{d}\varphi$. Three properties one may try to preserve: angles (conformal), areas (equal-area), distances (only along selected lines); no projection has all three.
+- A sphere (or ellipsoid) cannot be flattened without stretching: no isometry (distance-preserving map) exists (Gauss's *Theorema Egregium*; result quoted).
+- A *map projection* is a smooth map $(\lambda,\varphi)\mapsto(x,y)$ from longitude $\lambda$ and latitude $\varphi$ to plane coordinates.
+- Its *local scale factor* in a direction is the ratio of a small map distance to the true distance.
+- On a sphere of radius $R$, an infinitesimal displacement along a parallel has length $R\cos\varphi \mathrm{d}\lambda$ and along a meridian $R \mathrm{d}\varphi$.
+- Three properties one may try to preserve: angles (conformal), areas (equal-area), distances (only along selected lines); no projection has all three.
 
 
 <!-- ls-depth:LS04:1 -->
@@ -58,7 +62,21 @@ A sphere (or ellipsoid) cannot be flattened without stretching: no isometry (dis
 
 
 > [!derivation] Derivation · 🔵 Extra (not derived in the slides): Deriving Mercator and its scale factor
-> **1.** Take a cylinder tangent to the sphere at the equator and require (i) meridians to map to equally spaced vertical lines, $x=R\lambda$, and (ii) the map to be *conformal*: at every point the scale in the east–west direction equals the scale in the north–south direction. East–west scale: $k_\lambda=\mathrm{d} x/(R\cos\varphi \mathrm{d}\lambda)=\sec\varphi$. North–south scale: $k_\varphi=\mathrm{d} y/(R \mathrm{d}\varphi)$.
+> **1.** Take a cylinder tangent to the sphere at the equator and require (i) meridians to map to equally spaced vertical lines, $x=R\lambda$, and (ii) the map to be *conformal*: at every point the scale in the east–west direction equals the scale in the north–south direction.
+>
+> - East–west scale:
+>
+>   $$
+>   \begin{aligned}
+>   k_\lambda&=\mathrm{d} x/(R\cos\varphi \mathrm{d}\lambda)\\
+>   &=\sec\varphi
+>   \end{aligned}.
+>   $$
+> - North–south scale:
+>
+>   $$
+>   k_\varphi=\mathrm{d} y/(R \mathrm{d}\varphi).
+>   $$
 >
 > **2.** Equating,
 >
@@ -106,7 +124,9 @@ A sphere (or ellipsoid) cannot be flattened without stretching: no isometry (dis
 
 
 > [!example] 🧮 Worked example: EPSG:32643 (slide 31) — the CRS of Pune data
-> Pune is at $\lambda=73.9^\circ$E, so $N=\lfloor253.9/6\rfloor+1=43$; the zone spans $72^\circ$–$78^\circ$E with central meridian $75^\circ$E. EPSG:32643 is thus “WGS 84 / UTM zone 43N”: coordinates in metres east and north (the northern hemisphere), on the WGS 84 ellipsoid. A *geographic* coordinate system (GCS) uses angles $(\lambda,\varphi)$; a *projected* coordinate system (PCS) adds a projection and gives $(x,y)$ in metres (the ESRI article on slide 31). Slope and area calculations must be done in a PCS (metres), never in degrees.
+> - Pune is at $\lambda=73.9^\circ$E, so $N=\lfloor253.9/6\rfloor+1=43$; the zone spans $72^\circ$–$78^\circ$E with central meridian $75^\circ$E. EPSG:32643 is thus “WGS 84 / UTM zone 43N”: coordinates in metres east and north (the northern hemisphere), on the WGS 84 ellipsoid.
+> - A *geographic* coordinate system (GCS) uses angles $(\lambda,\varphi)$; a *projected* coordinate system (PCS) adds a projection and gives $(x,y)$ in metres (the ESRI article on slide 31).
+> - Slope and area calculations must be done in a PCS (metres), never in degrees.
 
 
 ![[pre_033.jpg|460]]
@@ -121,7 +141,8 @@ A sphere (or ellipsoid) cannot be flattened without stretching: no isometry (dis
 > [!figure]- 🖼 Slide 42: open to see the slides this section explains
 > ![[pre_042.jpg|300]]
 
-A projection needs a reference surface. The Earth is closely an oblate ellipsoid of semi-major axis $a$ and flattening $f=(a-c)/a$ ($c$ semi-minor axis). Slide 42 shows the well-known text (WKT) of the WGS 84 datum:
+- A projection needs a reference surface. The Earth is closely an oblate ellipsoid of semi-major axis $a$ and flattening $f=(a-c)/a$ ($c$ semi-minor axis).
+- Slide 42 shows the well-known text (WKT) of the WGS 84 datum:
 
 
 $$
@@ -129,11 +150,14 @@ $$
 $$
 
 
-meaning $a=6 378 137$ m and inverse flattening $1/f=298.257223563$. Thus $f=0.00335281$ and the difference of radii is $a-c=af=21.3847$ km — the two numbers printed at the bottom of slide 42. The polar semi-axis is $c=a(1-f)=6 356 752.3$ m. (Why $f\approx1/300$: Chapter 5.) **Datum** means the ellipsoid together with its position and orientation relative to the Earth (WGS 84 is geocentric).
+- meaning $a=6 378 137$ m and inverse flattening $1/f=298.257223563$. Thus $f=0.00335281$ and the difference of radii is $a-c=af=21.3847$ km — the two numbers printed at the bottom of slide 42.
+- The polar semi-axis is $c=a(1-f)=6 356 752.3$ m. (Why $f\approx1/300$: Chapter 5.) **Datum** means the ellipsoid together with its position and orientation relative to the Earth (WGS 84 is geocentric).
 
 
 > [!derivation] Derivation · 🔵 Extra (not derived in the slides): Radii of curvature on the ellipsoid
-> With eccentricity $e^2=2f-f^2$, the meridional and prime-vertical radii of curvature at geodetic latitude $\varphi$ are $M=a(1-e^2)/(1-e^2\sin^2\varphi)^{3/2}$ and $N=a/\sqrt{1-e^2\sin^2\varphi}$ (quoted). One degree of latitude spans $M \pi/180=110.57$ km at the equator and $111.69$ km at the pole; one degree of longitude spans $(\pi/180)N\cos\varphi$, i.e. $111.32$ km at the equator and $96.4$ km at $30^\circ$ and $105.6$ km at Pune's latitude ($18.5^\circ$). These are the numbers needed to convert a DEM given in degrees to metres before differentiating.
+> - With eccentricity $e^2=2f-f^2$, the meridional and prime-vertical radii of curvature at geodetic latitude $\varphi$ are $M=a(1-e^2)/(1-e^2\sin^2\varphi)^{3/2}$ and $N=a/\sqrt{1-e^2\sin^2\varphi}$ (quoted).
+> - One degree of latitude spans $M \pi/180=110.57$ km at the equator and $111.69$ km at the pole; one degree of longitude spans $(\pi/180)N\cos\varphi$, i.e. $111.32$ km at the equator and $96.4$ km at $30^\circ$ and $105.6$ km at Pune's latitude ($18.5^\circ$).
+> - These are the numbers needed to convert a DEM given in degrees to metres before differentiating.
 
 <!-- ls-depth:LS04:2 -->
 > [!derivation] Derivation · 🔵 Extra (computed): what the WGS84 numbers mean for a field site, and why Pune uses UTM zone 43 N
@@ -156,7 +180,9 @@ meaning $a=6 378 137$ m and inverse flattening $1/f=298.257223563$. Thus $f=0.00
 ![[pre_031.jpg|520]]
 
 > [!example] 🖼 Reading the diagram: Slide 31: Mercator and transverse Mercator
-> Google-Earth options (left) and the two cylindrical projections. *Top:* a cylinder wrapped around the globe, tangent along the equator: the Mercator map (right) has straight parallel meridians and parallels, preserving angles (conformal) but exaggerating area at high latitudes; the note says the change in spacing of parallels is less than the true Mercator spacing for the version shown, and the equator always touches the cylinder. *Bottom:* the transverse Mercator, the cylinder turned 90° so that it touches a chosen central meridian: a map accurate in direction, distance and area only within about 15° of the central meridian ('no straight rhumb lines'), the basis of UTM zones.
+> - Google-Earth options (left) and the two cylindrical projections.
+> - *Top:* a cylinder wrapped around the globe, tangent along the equator: the Mercator map (right) has straight parallel meridians and parallels, preserving angles (conformal) but exaggerating area at high latitudes; the note says the change in spacing of parallels is less than the true Mercator spacing for the version shown, and the equator always touches the cylinder.
+> - *Bottom:* the transverse Mercator, the cylinder turned 90° so that it touches a chosen central meridian: a map accurate in direction, distance and area only within about 15° of the central meridian ('no straight rhumb lines'), the basis of UTM zones.
 
 
 <!-- ls-depth:LS04:3 -->

@@ -56,12 +56,18 @@ flowchart LR
 *Concept map: every box is a section.*
 
 > [!intuition] Why a cluster is like a molecule with a "hole" in the middle
-> Each vertex atom offers three skeletal orbitals: one **radial** (pointing at the centre) and two **tangential** (lying on the surface). The $n$ radial orbitals combine into one strongly bonding, all-in-phase MO; the $2n$ tangential orbitals give $n$ bonding combinations (the rest are antibonding). So a closed deltahedron of $n$ atoms has $n+1$ bonding skeletal MOs: the $n+1$ pairs of a **closo** cluster. Removing a vertex hardly changes that set of bonding MOs: a **nido** cluster of $n$ atoms is the $(n+1)$-vertex deltahedron minus one vertex, and still needs that parent's $(n+1)+1=n+2$ pairs; an **arachno** cluster comes from the $(n+2)$-vertex parent and needs $n+3$. The pair count is fixed by the *parent* polyhedron, which is why it grows as the cage opens.
+> - Each vertex atom offers three skeletal orbitals: one **radial** (pointing at the centre) and two **tangential** (lying on the surface).
+> - The $n$ radial orbitals combine into one strongly bonding, all-in-phase MO; the $2n$ tangential orbitals give $n$ bonding combinations (the rest are antibonding).
+> - So a closed deltahedron of $n$ atoms has $n+1$ bonding skeletal MOs: the $n+1$ pairs of a **closo** cluster.
+> - Removing a vertex hardly changes that set of bonding MOs: a **nido** cluster of $n$ atoms is the $(n+1)$-vertex deltahedron minus one vertex, and still needs that parent's $(n+1)+1=n+2$ pairs; an **arachno** cluster comes from the $(n+2)$-vertex parent and needs $n+3$.
+> - The pair count is fixed by the *parent* polyhedron, which is why it grows as the cage opens.
 
 ## 1. Main group chemistry and Group 13
 <span class="scope-taught">taught</span> *slides 90–92*
 
-The challenge (slide 90) is to treat the chemistry of **non-metals and noble gases, transition metals and inner-transition metals** adequately; the tool is the **periodic table**. Down a family: size increases, ionisation energy, electron affinity and electronegativity decrease; across a period the reverse; effective nuclear charge changes smoothly but periods have different lengths (8, 18, 32). **Pronounced differences between similar elements**, e.g. between H–Ne and Na–Ar: perhaps because the lighter elements only use $1s,2s,2p$.
+- The challenge (slide 90) is to treat the chemistry of **non-metals and noble gases, transition metals and inner-transition metals** adequately; the tool is the **periodic table**.
+- Down a family: size increases, ionisation energy, electron affinity and electronegativity decrease; across a period the reverse; effective nuclear charge changes smoothly but periods have different lengths (8, 18, 32).
+- **Pronounced differences between similar elements**, e.g. between H–Ne and Na–Ar: perhaps because the lighter elements only use $1s,2s,2p$.
 
 **Group 13 (slide 91): B, Al, Ga, In, Tl.** Boron is the only non-metal; aluminium is the most abundant of the group; metallic character rises from B to Tl; **alternation** in electronegativity (Ga more electronegative than Al); B differs from the rest but shows a **diagonal relationship with Si**: both give **acidic oxides** ($\mathrm{B_2O_3}$, $\mathrm{SiO_2}$; Al gives the amphoteric $\mathrm{Al_2O_3}$), both form many polymeric oxide structures and **glasses** (hence **borosilicate glass**), and both give **flammable, gaseous hydrides** (aluminium hydride is a solid). Most Group 13 elements adopt +3; **Tl prefers +1** because of the **inert-pair effect**.
 
@@ -70,12 +76,17 @@ The challenge (slide 90) is to treat the chemistry of **non-metals and noble gas
 ## 2. Boron hydrides
 <span class="scope-taught">taught</span> *slides 93–96, Tutorial 4 Q1–Q3* · <span class="scope-extra-beyond">extra · beyond</span> *Hückel levels, geometry check, styx*
 
-**History (slide 93).** **Alfred Stock** (1912, "father of boron hydrides") prepared a series of boranes, including $\mathrm{B_2H_6}$, and **separated them using the first sophisticated vacuum manifold**: before that they could not be separated because of their very high air and moisture sensitivity and flammability; published 1933. Boiling points: $\mathrm{B_2H_6}$ −92.5 °C, $\mathrm{B_4H_{10}}$ 16 °C, $\mathrm{B_5H_9}$ 58 °C, $\mathrm{B_5H_{11}}$ 65 °C, $\mathrm{B_6H_{10}}$ 108 °C, $\mathrm{B_{10}H_{14}}$ 213 °C (m.p. 99.7 °C): the volatility falls with size. Preparation of higher boranes: $\mathrm{Mg_3B_2+H_3PO_4(aq)\to B_4H_{10},B_5H_9,B_6H_{10}}$. In the 1950s the USA and USSR spent heavily on boranes as **rocket fuels**; the lower boranes are hard to handle and burn in air with a **green flame** (slide 94).
+- **History (slide 93).** **Alfred Stock** (1912, "father of boron hydrides") prepared a series of boranes, including $\mathrm{B_2H_6}$, and **separated them using the first sophisticated vacuum manifold**: before that they could not be separated because of their very high air and moisture sensitivity and flammability; published 1933.
+- Boiling points: $\mathrm{B_2H_6}$ −92.5 °C, $\mathrm{B_4H_{10}}$ 16 °C, $\mathrm{B_5H_9}$ 58 °C, $\mathrm{B_5H_{11}}$ 65 °C, $\mathrm{B_6H_{10}}$ 108 °C, $\mathrm{B_{10}H_{14}}$ 213 °C (m.p. 99.7 °C): the volatility falls with size.
+- Preparation of higher boranes: $\mathrm{Mg_3B_2+H_3PO_4(aq)\to B_4H_{10},B_5H_9,B_6H_{10}}$.
+- In the 1950s the USA and USSR spent heavily on boranes as **rocket fuels**; the lower boranes are hard to handle and burn in air with a **green flame** (slide 94).
 
 **Diborane preparation (slide 94, Tutorial 4 Q1):** $\mathrm{NaBH_4}$ with $\mathrm{I_2}$, $\mathrm{H_3PO_4}$ or $\mathrm{BF_3}$ gives $\mathrm{B_2H_6}$; $\mathrm{BF_3}$ with $\mathrm{NaH}$, $\mathrm{LiH}$ or $\mathrm{LiAlH_4}$ gives $\mathrm{B_2H_6}$ (hydride transfer to a Lewis acid, [[CH05 Acid Strength Lewis Acidity and Reactions]]).
 
 ### 2.1 Electron deficiency of diborane (slide 95)
-Count: $2\times\mathrm B=6$ electrons, $6\times\mathrm H=6$ electrons: **12 valence electrons** in total. Draw $\mathrm{B_2H_6}$ with **four terminal B–H bonds** (each a 2-centre-2-electron bond, 8 electrons) and **two bridging B–H–B units**: the four bridging B–H *contacts* would need 8 electrons but **only 4 remain**. *Hence the molecule is electron deficient.* (The slide writes "4 B–H terminal bonds = 6 electrons"; four terminal 2c-2e bonds use **8** electrons, and $12-8=4$ leaves exactly the 4 of the next line. `[verify]`: a slip of 6 for 8.)
+- Count: $2\times\mathrm B=6$ electrons, $6\times\mathrm H=6$ electrons: **12 valence electrons** in total.
+- Draw $\mathrm{B_2H_6}$ with **four terminal B–H bonds** (each a 2-centre-2-electron bond, 8 electrons) and **two bridging B–H–B units**: the four bridging B–H *contacts* would need 8 electrons but **only 4 remain**.
+- *Hence the molecule is electron deficient.* (The slide writes "4 B–H terminal bonds = 6 electrons"; four terminal 2c-2e bonds use **8** electrons, and $12-8=4$ leaves exactly the 4 of the next line. `[verify]`: a slip of 6 for 8.)
 
 **Earlier ideas (slide 95).** A first rationalisation assumed $[\mathrm B_2\mathrm H_4]^{2-}$ is **isoelectronic with $\mathrm{C_2H_4}$** (planar, B=B) with **two $\mathrm H^+$ ions above and below the plane of the B–B bond** (a protonated double bond, the picture drawn with the ethylene and the open sandwich on the slide). It was later refined by the **3-centre-2-electron ($\mathrm{3c{-}2e^-}$) bond** model.
 
@@ -90,9 +101,14 @@ Each B–H–B bridge is a **delocalised 3c-2e bond**: the AOs of **two B atoms 
 > **Geometry.** With B–H$_b$ = 1.31 Å and B–H–B = 83°: B···B $=2\times1.31\sin41.5^\circ=1.736$ Å (experiment 1.77 Å); the other angle of the $\mathrm B_2\mathrm H_{2}$ rhombus is H$_b$–B–H$_b$ = 97°, and the four angles of a planar rhombus add up: $2(97+83)=360^\circ$ ✓ (the slide's drawing gives exactly these two angles). The bridging B–H is **longer** (1.31 Å) than the terminal (1.19 Å): bond order ½ against 1.
 
 > [!key] Lipscomb's styx number (🔵)
-> Describe a borane $\mathrm{B}_p\mathrm{H}_{p+q}$ by $s$ = number of B–H–B bridges, $t$ = number of 3c B–B–B bonds, $y$ = number of 2c B–B bonds, $x$ = number of $\mathrm{BH_2}$ groups. Balance: $s+x=q$ and $t+y=p-q/2$. Check: $\mathrm{B_2H_6}$ ($p=2,q=4$): $s=2,t=0,y=0,x=2$ → **2002**; $\mathrm{B_4H_{10}}$ ($p=4,q=6$): **4012**; $\mathrm{B_5H_9}$ ($p=5,q=4$): **4120**; $\mathrm{B_{10}H_{14}}$ ($p=10,q=4$): **4620**. It counts bonds; Wade's rules (§3) predict the *shape*.
+> - Describe a borane $\mathrm{B}_p\mathrm{H}_{p+q}$ by $s$ = number of B–H–B bridges, $t$ = number of 3c B–B–B bonds, $y$ = number of 2c B–B bonds, $x$ = number of $\mathrm{BH_2}$ groups.
+> - Balance: $s+x=q$ and $t+y=p-q/2$.
+> - Check: $\mathrm{B_2H_6}$ ($p=2,q=4$): $s=2,t=0,y=0,x=2$ → **2002**; $\mathrm{B_4H_{10}}$ ($p=4,q=6$): **4012**; $\mathrm{B_5H_9}$ ($p=5,q=4$): **4120**; $\mathrm{B_{10}H_{14}}$ ($p=10,q=4$): **4620**.
+> - It counts bonds; Wade's rules (§3) predict the *shape*.
 
-**Synthesis of higher boranes (slide 97, Tutorial 4 Q3).** Most higher boranes are made from diborane by **controlled pyrolysis** or by reactions **in the presence of hard and soft bases**: pyrolysis at 100–120 °C gives $\mathrm{B_4H_{10}}$, at 180–200 °C $\mathrm{B_5H_9}$, at 100–200 °C in $\mathrm{Me_2O}$ $\mathrm{B_{10}H_{14}}$. **Base cleavage** splits the $\mathrm B_2\mathrm H_6$ either **symmetrically** (soft/strong donor): $\mathrm{B_2H_6+2\,Et_3N\to2\,Et_3N{\cdot}BH_3}$, or **asymmetrically** (hard base such as $\mathrm{NH_3}$): $\mathrm{3\,B_2H_6+6\,NH_3\to3\,[BH_2(NH_3)_2][BH_4]}$ (heating this gives borazine, [[CH08 Main Group Rings and Polymers]]). The route to the closed ion: $\mathrm{B_4H_{10}\ \xrightarrow{190\,°C}}$ ... $[\mathrm{Et_3NH}]_2[\mathrm B_{12}\mathrm H_{12}]$ from $\mathrm{Et_3N{\cdot}BH_3}$ (slide 98).
+- **Synthesis of higher boranes (slide 97, Tutorial 4 Q3).** Most higher boranes are made from diborane by **controlled pyrolysis** or by reactions **in the presence of hard and soft bases**: pyrolysis at 100–120 °C gives $\mathrm{B_4H_{10}}$, at 180–200 °C $\mathrm{B_5H_9}$, at 100–200 °C in $\mathrm{Me_2O}$ $\mathrm{B_{10}H_{14}}$.
+- **Base cleavage** splits the $\mathrm B_2\mathrm H_6$ either **symmetrically** (soft/strong donor): $\mathrm{B_2H_6+2\,Et_3N\to2\,Et_3N{\cdot}BH_3}$, or **asymmetrically** (hard base such as $\mathrm{NH_3}$): $\mathrm{3\,B_2H_6+6\,NH_3\to3\,[BH_2(NH_3)_2][BH_4]}$ (heating this gives borazine, [[CH08 Main Group Rings and Polymers]]).
+- The route to the closed ion: $\mathrm{B_4H_{10}\ \xrightarrow{190\,°C}}$ ... $[\mathrm{Et_3NH}]_2[\mathrm B_{12}\mathrm H_{12}]$ from $\mathrm{Et_3N{\cdot}BH_3}$ (slide 98).
 
 ## 3. Polyhedral boranes and Wade's rules
 <span class="scope-taught">taught</span> *slides 98–100, Tutorial 4 Q4* · <span class="scope-extra-book">extra · book</span> *Wade 1971; S&A Ch. 13*
@@ -142,12 +158,15 @@ Each B–H–B bridge is a **delocalised 3c-2e bond**: the AOs of **two B atoms 
 | 12 | icosahedron | 30 | 20 | 50 |
 
 > [!pitfall] Wade's rules count *skeletal* electrons, not all valence electrons
-> Remove the electrons used for the *exo* (external) bonds first: for BH, two of the four. For a *bare* atom with a lone pair pointing outward (a Zintl ion) remove two as well (§4). Forgetting the charge or the bridging H is the most common error.
+> - Remove the electrons used for the *exo* (external) bonds first: for BH, two of the four. For a *bare* atom with a lone pair pointing outward (a Zintl ion) remove two as well (§4).
+> - Forgetting the charge or the bridging H is the most common error.
 
 ## 4. Zintl compounds and clusters
 <span class="scope-taught">taught</span> *slides 101–102, Tutorial 4 Q4* · <span class="scope-extra-beyond">extra · beyond</span> *the $g-2n$ table*
 
-**Zintl compounds** (slide 101): an **electropositive cationic element** (alkali or alkaline-earth metal, main-group metal) and an **anionic element of moderate electronegativity**: the product is a **polycationic or polyanionic** cluster. **The first evidence (Joannis, 1891):** reaction of sodium in liquid ammonia with a variety of metals; a **blue solution** of sodium (dissolved electrons in $\mathrm{NH_3}$) that went **green** with excess lead giving new solids of composition $\mathrm{NaPb_4}$ or $\mathrm{NaPb_2}$ depending on conditions: $(4+2x)\mathrm{Na}+x\mathrm{PbI_2}\to\mathrm{Na_4Pb_x}+2x\mathrm{NaI}$. The isolation of any *solid* derivative of the Zintl anions has been accomplished only in the last 40 years: **intact cage-like anions can be extracted from the solids by a complexing ligand for the cations**: the $\mathrm{Na^+}$ of $\mathrm{Na_2Sn_5}$ captured by **cryptand** $[\mathrm{N(C_2H_4OC_2H_4OC_2H_4)_3N}]$ gives $[\mathrm{Na(crypt)}]_2\mathrm{Sn_5}$.
+- **Zintl compounds** (slide 101): an **electropositive cationic element** (alkali or alkaline-earth metal, main-group metal) and an **anionic element of moderate electronegativity**: the product is a **polycationic or polyanionic** cluster.
+- **The first evidence (Joannis, 1891):** reaction of sodium in liquid ammonia with a variety of metals; a **blue solution** of sodium (dissolved electrons in $\mathrm{NH_3}$) that went **green** with excess lead giving new solids of composition $\mathrm{NaPb_4}$ or $\mathrm{NaPb_2}$ depending on conditions: $(4+2x)\mathrm{Na}+x\mathrm{PbI_2}\to\mathrm{Na_4Pb_x}+2x\mathrm{NaI}$.
+- The isolation of any *solid* derivative of the Zintl anions has been accomplished only in the last 40 years: **intact cage-like anions can be extracted from the solids by a complexing ligand for the cations**: the $\mathrm{Na^+}$ of $\mathrm{Na_2Sn_5}$ captured by **cryptand** $[\mathrm{N(C_2H_4OC_2H_4OC_2H_4)_3N}]$ gives $[\mathrm{Na(crypt)}]_2\mathrm{Sn_5}$.
 
 **Wade's rules for ligand-free clusters (slide 102).** If one postulates **one lone electron pair pointing outward on each of the $n$ atoms**, then **$g-2n$ electrons remain for the polyhedron skeleton** ($g$ = total number of valence electrons, including the charge). The count works also if some atoms bear ligands (instead of lone pairs) and others none.
 
@@ -162,7 +181,9 @@ Each B–H–B bridge is a **delocalised 3c-2e bond**: the AOs of **two B atoms 
 Examples from the slide: $\mathrm{Sn_5^{2-}}$ ($g=5\times4+2=22$, $g-2n=12=2n+2$: closo); $\mathrm{Sn_9^{4-}}$ ($g=40$, $g-2n=22=2n+4$: **nido**; Tutorial 4 Q4: $\mathrm{Na_4Sn_9}$ as $[\mathrm{Sn_9}]^{4-}$); $\mathrm{Bi_8^{2+}}$ ($g=38$, $22=2n+6$: arachno). The **isoelectronic cations** $\mathrm{Bi_5^{3+}}$, $\mathrm{Bi_9^{5+}}$ ($\mathrm{Bi}$ is isoelectronic with Sn$^-$) have the same shapes as the anions: Zintl ions are the main-group relatives of the boranes, with $\mathrm{Sn}^-\leftrightarrow\mathrm{BH}$. (The tutorial also lists super-hypercloso, $n-1$ pairs, and hypercloso, $n$ pairs, for clusters with *fewer* electrons than closo.)
 
 > [!connection] Why Zintl ions look like boranes: Sn is isolobal with BH
-> A bare Sn atom has 4 valence electrons; two go to the outward-pointing lone pair, leaving **2 skeletal electrons**, exactly what a BH unit contributes (4 valence electrons, 2 to the exo B–H bond). So $\mathrm{Sn_5^{2-}}$ ($g-2n=12$) and $[\mathrm{B_5H_5}]^{2-}$ ($5\times2+2=12$) have the same skeletal count, the same $n+1=6$ pairs and the same trigonal-bipyramidal shape; likewise $\mathrm{Bi^+}$ (5 − 1 = 4 valence electrons) is isoelectronic with Sn. The rule needs no new idea: Zintl ions are boranes with the BH replaced by a bare atom carrying a lone pair.
+> - A bare Sn atom has 4 valence electrons; two go to the outward-pointing lone pair, leaving **2 skeletal electrons**, exactly what a BH unit contributes (4 valence electrons, 2 to the exo B–H bond).
+> - So $\mathrm{Sn_5^{2-}}$ ($g-2n=12$) and $[\mathrm{B_5H_5}]^{2-}$ ($5\times2+2=12$) have the same skeletal count, the same $n+1=6$ pairs and the same trigonal-bipyramidal shape; likewise $\mathrm{Bi^+}$ (5 − 1 = 4 valence electrons) is isoelectronic with Sn.
+> - The rule needs no new idea: Zintl ions are boranes with the BH replaced by a bare atom carrying a lone pair.
 
 ## 5. Cages of phosphorus
 <span class="scope-taught">taught</span> *slides 103–108* · <span class="scope-extra-book">extra · book</span> *S&A Ch. 15* · <span class="scope-extra-beyond">extra · beyond</span> *masses, strain, stoichiometry*

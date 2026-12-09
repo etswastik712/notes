@@ -27,12 +27,23 @@ $$\gamma_i=\frac{x^{T_i-1}(1-x)}{1-x^{T_i}},\qquad G_i=\sigma_i\gamma_i,\quad P_
 $\lambda$ appears in $x$, so the matrix and its eigenvalue are found by iterating to a fixed point.
 
 > [!example] Loggerhead, from Table 1 to Table 2
-> Small juveniles: $\sigma=0.75$, $T=7$, $\lambda=0.9516$ give $x=0.788$, $\gamma=0.0626$, $G_2=0.047$, $P_2=0.703$ ✓ (Crowder et al.). Large juveniles ($\sigma=0.6758$, $T=8$): $G_3=0.019$, $P_3=0.657$. Fecundity with a post-breeding census: $F_5=76.5\times0.8091=61.896$, $F_4=76.5\times G_4=4.665$. The rebuilt matrix equals Table 2 to within 0.003.
+> - Small juveniles: $\sigma=0.75$, $T=7$, $\lambda=0.9516$ give $x=0.788$, $\gamma=0.0626$, $G_2=0.047$, $P_2=0.703$ ✓ (Crowder et al.).
+> - Large juveniles ($\sigma=0.6758$, $T=8$): $G_3=0.019$, $P_3=0.657$.
+> - Fecundity with a post-breeding census: $F_5=76.5\times0.8091=61.896$,
+>
+>   $$
+>   \begin{aligned}
+>   F_4&=76.5\times G_4\\
+>   &=4.665
+>   \end{aligned}.
+>   $$
+> - The rebuilt matrix equals Table 2 to within 0.003.
 
 > [!pitfall] $G$ is not "probability of growing" alone
 > The slide glosses $G$ as "probability of going to the next stage" and $P$ as "of remaining"; Crowder et al. define them with survival included, so $P_i+G_i=\sigma_i$ and mortality $1-\sigma_i$ is the part missing from the column sum. The long stage keeps a *small* $G$ (only the oldest eighth of an 8-year stage leaves each year).
 
-Age or stage? Use age when age fixes fate and is known; stage when size or development fixes fate and ages are uncertain. The analysis ([[Dominant Eigenvalue and Perron-Frobenius Theorem]], [[Sensitivity and Elasticity of Growth Rate]]) is identical.
+- Age or stage? Use age when age fixes fate and is known; stage when size or development fixes fate and ages are uncertain.
+- The analysis ([[Dominant Eigenvalue and Perron-Frobenius Theorem]], [[Sensitivity and Elasticity of Growth Rate]]) is identical.
 
 Used in: [[EE02 Structured Population Models]]. Related: [[Leslie Matrix]] · [[Loggerhead Turtle and Turtle Excluder Devices]] · [[Sensitivity and Elasticity of Growth Rate]].
 

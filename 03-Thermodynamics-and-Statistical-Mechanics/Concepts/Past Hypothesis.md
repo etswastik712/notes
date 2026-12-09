@@ -13,7 +13,8 @@ tags: [subject/thermo, type/concept, src/book, src/own-notes, status/draft]
 > Boltzmann, Feynman, Penrose, Albert (recalled); [[SM06 Entropy Information and the Arrow of Time]] §7.
 
 > [!result] Key facts
-> Without it, the second law predicts entropy increase toward the past too (a macrostate drawn uniformly is a fluctuation in both directions). With it, all irreversibility is the relaxation of the initial atypicality. Gravitationally smooth early Universe $=$ low entropy; black holes $=$ very high entropy.
+> - Without it, the second law predicts entropy increase toward the past too (a macrostate drawn uniformly is a fluctuation in both directions).
+> - With it, all irreversibility is the relaxation of the initial atypicality. Gravitationally smooth early Universe $=$ low entropy; black holes $=$ very high entropy.
 
 > [!intuition] In one picture
 > The laws are time-symmetric; the direction of time comes from the Universe starting in a very special, very low-entropy state.

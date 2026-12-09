@@ -10,7 +10,12 @@ trust_tier: agent_written
 > [!result] Source note
 > The joint probability mass function of two discrete random variables assigns probabilities to the simultaneous realization of specific values for both variables, defined as the probability of the intersection of the two corresponding pre-image events.
 
-$$p(a_i, b_j) = P[X_1 = a_i, X_2 = b_j] = P(\{X_1 = a_i\} \cap \{X_2 = b_j\})$$
+$$
+\begin{aligned}
+p(a_i, b_j)&=P[X_1 = a_i, X_2 = b_j]\\
+&=P(\{X_1 = a_i\} \cap \{X_2 = b_j\})
+\end{aligned}
+$$
 
 ## Links
 - used-in:: [[zettel/independence-of-random-variables]] — Independence of discrete random variables is formulated as the factorisation of the joint pmf into the product of marginal pmfs

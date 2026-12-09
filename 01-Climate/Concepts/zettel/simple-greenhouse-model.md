@@ -10,7 +10,12 @@ trust_tier: agent_written
 > [!result] Source note
 > An idealized planar radiative equilibrium model where the atmosphere is represented by an isothermal single layer completely transparent to incoming shortwave solar flux and completely opaque to outgoing longwave terrestrial flux.
 
-$$\sigma T_a^4 = \frac{1}{4}(1 - \alpha_p) S_0 = \sigma T_e^4$$
+$$
+\begin{aligned}
+\sigma T_a^4&=\frac{1}{4}(1 - \alpha_p) S_0\\
+&=\sigma T_e^4
+\end{aligned}
+$$
 
 $$\sigma T_s^4 = 2\sigma T_e^4$$
 

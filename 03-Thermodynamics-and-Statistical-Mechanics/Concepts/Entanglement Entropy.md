@@ -13,7 +13,15 @@ tags: [subject/thermo, type/concept, src/book, src/own-notes, status/draft]
 > Page (1993), recalled; simulated in [[SM06 Entropy Information and the Arrow of Time]] §5.
 
 > [!result] Key facts
-> For pure $|\psi\rangle_{AB}=\sum\sqrt{\lambda_i}|a_i\rangle|b_i\rangle$: $S(\rho_A)=S(\rho_B)=-\sum\lambda_i\ln\lambda_i$. Singlet: $\ln2$. Page: random pure state, $d_A\le d_B$: $\langle S_A\rangle=\ln d_A-d_A/(2d_B)$.
+> - For pure $|\psi\rangle_{AB}=\sum\sqrt{\lambda_i}|a_i\rangle|b_i\rangle$:
+>
+>   $$
+>   \begin{aligned}
+>   S(\rho_A)&=S(\rho_B)\\
+>   &=-\sum\lambda_i\ln\lambda_i
+>   \end{aligned}.
+>   $$
+> - Singlet: $\ln2$. Page: random pure state, $d_A\le d_B$: $\langle S_A\rangle=\ln d_A-d_A/(2d_B)$.
 
 > [!intuition] In one picture
 > A whole that is perfectly known can have parts that are completely uncertain: the part's entropy is its ignorance of the rest.

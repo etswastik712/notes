@@ -17,7 +17,12 @@ tags: [subject/thermo, type/concept, extra/book, src/book, src/own-notes, status
 > 🟢 **taught (pointer only):** [[TH09 Microstates Macrostates and Multiplicity]] §4.2 (Tutorial 1 Q4 is the macroscopic consequence).
 
 > [!result] Key facts
-> $1/T=(\partial S/\partial U)_{V,N}$, $S=k_B\ln\Omega$; maximising $\Omega_A\Omega_B$ gives $\partial S_A/\partial U_A=\partial S_B/\partial U_B$. Einstein solid: $k_BT/\varepsilon=1/\ln(1+N/q)$ (0.417, 0.910, 1.443, 2.466, 5.485 at $q/N=0.1,0.5,1,2,5$). Likewise $P/T=\partial S/\partial V$, $-\mu/T=\partial S/\partial N$.
+> - $1/T=(\partial S/\partial U)_{V,N}$, $S=k_B\ln\Omega$; maximising $\Omega_A\Omega_B$ gives
+>
+>   $$
+>   \partial S_A/\partial U_A=\partial S_B/\partial U_B.
+>   $$
+> - Einstein solid: $k_BT/\varepsilon=1/\ln(1+N/q)$ (0.417, 0.910, 1.443, 2.466, 5.485 at $q/N=0.1,0.5,1,2,5$). Likewise $P/T=\partial S/\partial V$, $-\mu/T=\partial S/\partial N$.
 
 > [!intuition] In one picture
 > Temperature is the exchange rate between energy and the logarithm of the number of microstates; equal temperatures are the condition for the most probable split of energy.

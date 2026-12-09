@@ -79,10 +79,14 @@ Take six ligands each with one σ orbital pointing at the metal (NH₃, F⁻). T
 $$\Gamma_\sigma=a_{1g}+e_g+t_{1u}\qquad(\text{Huheey Fig. 11.18; reduction checked in } \texttt{ch11\_numbers.py}).$$
 Unnormalised (S&A, with $\sigma_1\dots\sigma_6$ on $+x,-x,+y,-y,+z,-z$ in Huheey's labelling): $a_{1g}\propto\sigma_1+\dots+\sigma_6$ (normalised $1/\sqrt6$); $t_{1u}\propto\sigma_1-\sigma_2$ (and the $y$, $z$ analogues, $1/\sqrt2$); $e_g\propto\sigma_1+\sigma_2-\sigma_3-\sigma_4$ ($d_{x^2-y^2}$, factor ½) and $2\sigma_5+2\sigma_6-\sigma_1-\sigma_2-\sigma_3-\sigma_4$ ($d_{z^2}$, $1/\sqrt{12}$). **There is no SALC of $t_{2g}$ symmetry**, so the $t_{2g}$ orbitals stay **nonbonding** and wholly on the metal (Huheey Fig. 11.17b: no single sign choice gives net overlap with $d_{xy}$).
 
-**The MO diagram** (Fig. CH11.1A): six bonding MOs ($a_{1g}$, $t_{1u}$, $e_g$), six antibonding ($a_{1g}^*$, $t_{1u}^*$, $e_g^*$), three nonbonding $t_{2g}$. The ligand orbitals lie well below the metal d (NH₃, F⁻ are electronegative), so the **bonding MOs are mostly ligand** ($c_L^2>c_M^2$): the 12 ligand electrons stay mostly on the ligands, "just as the crystal-field theory presumes", but are **partly delocalised** onto the metal. The $4s$ and $4p$ overlap the ligands better than the diffuse $3d$, so $a_{1g}$ and $t_{1u}$ are split furthest; $e_g$ and $e_g^*$ less; $t_{2g}$ not at all (Huheey p.417).
+- **The MO diagram** (Fig. CH11.1A): six bonding MOs ($a_{1g}$, $t_{1u}$, $e_g$), six antibonding ($a_{1g}^*$, $t_{1u}^*$, $e_g^*$), three nonbonding $t_{2g}$.
+- The ligand orbitals lie well below the metal d (NH₃, F⁻ are electronegative), so the **bonding MOs are mostly ligand** ($c_L^2>c_M^2$): the 12 ligand electrons stay mostly on the ligands, "just as the crystal-field theory presumes", but are **partly delocalised** onto the metal.
+- The $4s$ and $4p$ overlap the ligands better than the diffuse $3d$, so $a_{1g}$ and $t_{1u}$ are split furthest; $e_g$ and $e_g^*$ less; $t_{2g}$ not at all (Huheey p.417).
 
 > [!key] What LFT says $\Delta_O$ is
-> The **frontier orbitals** are the nonbonding, purely metal $t_{2g}$ and the **antibonding, mainly metal $e_g^*$**: the same two sets as CFT. $\Delta_O$ is their separation. Because $e_g^*$ is antibonding, **a better σ donor (stronger overlap) pushes $e_g^*$ higher and makes $\Delta_O$ larger** (S&A p.485) — so CH₃⁻ and H⁻ are high in the spectrochemical series without any π effect.
+> - The **frontier orbitals** are the nonbonding, purely metal $t_{2g}$ and the **antibonding, mainly metal $e_g^*$**: the same two sets as CFT.
+> - $\Delta_O$ is their separation.
+> - Because $e_g^*$ is antibonding, **a better σ donor (stronger overlap) pushes $e_g^*$ higher and makes $\Delta_O$ larger** (S&A p.485) — so CH₃⁻ and H⁻ are high in the spectrochemical series without any π effect.
 
 ## 3. Filling the orbitals
 <span class="scope-taught">taught</span> *S&A p.485 and Example 20.4; Huheey p.417*
@@ -104,7 +108,10 @@ A $d^n$ complex has $12+n$ electrons: the 12 from the ligands fill $a_{1g}^2t_{1
 ## 5. π bonding
 <span class="scope-taught">taught</span> *S&A pp.486–487; Huheey pp.419–424*
 
-**Which orbitals.** A π interaction has a nodal plane containing the bond axis; up to two per ligand, twelve in all for $O_h$ (never all realised). The twelve π vectors give $\Gamma_\pi=t_{1g}+t_{2g}+t_{1u}+t_{2u}$ (Huheey Fig. 11.24; checked). The metal has only $t_{2g}$ ($d_{xy},d_{yz},d_{zx}$) and $t_{1u}$ ($p$); the $t_{1u}$ are already busy in strong σ bonds, and $t_{1g}$, $t_{2u}$ have no metal partner. **So π bonding in an octahedral complex involves the $t_{2g}$ set only** — which is exactly the set that defines the bottom of $\Delta_O$.
+- **Which orbitals.** A π interaction has a nodal plane containing the bond axis; up to two per ligand, twelve in all for $O_h$ (never all realised).
+- The twelve π vectors give $\Gamma_\pi=t_{1g}+t_{2g}+t_{1u}+t_{2u}$ (Huheey Fig. 11.24; checked).
+- The metal has only $t_{2g}$ ($d_{xy},d_{yz},d_{zx}$) and $t_{1u}$ ($p$); the $t_{1u}$ are already busy in strong σ bonds, and $t_{1g}$, $t_{2u}$ have no metal partner.
+- **So π bonding in an octahedral complex involves the $t_{2g}$ set only** — which is exactly the set that defines the bottom of $\Delta_O$.
 
 **Four kinds of metal–ligand π interaction** (Huheey Table 11.11, Fig. 11.23):
 
@@ -118,18 +125,27 @@ A $d^n$ complex has $12+n$ electrons: the 12 from the ligands fill $a_{1g}^2t_{1
 (Some ligands fit two classes: I⁻ has filled p and low empty d; R₃P can accept into empty d or P–R σ*.)
 
 ### 5.1 π donors lower $\Delta_O$
-A **π-donor** ligand has **filled** orbitals of π symmetry (Cl⁻, Br⁻, OH⁻, O²⁻, even H₂O; a π base). They lie below the metal d. Combining with the metal $t_{2g}$: the bonding combinations (mostly ligand) take the ligand π electrons, and the **metal's own $t_{2g}$ electrons now sit in the antibonding $t_{2g}^*$**, raised toward $e_g^*$: **$\Delta_O$ decreases** (S&A Fig. 20.20; Huheey Fig. 11.26 for $[\mathrm{CoF_6}]^{3-}$). This is why **F⁻ and the other halides are at the weak-field end** — weaker even than most σ-only ligands — and why **OH⁻ is weaker-field than H₂O** (a better π donor), "so puzzling in terms of a purely electrostatic model" (Huheey p.422). The net bond-energy gain is slight: the filled bonding $t_{2g}$ go down about as much as the nearly filled $t_{2g}^*$ go up.
+- A **π-donor** ligand has **filled** orbitals of π symmetry (Cl⁻, Br⁻, OH⁻, O²⁻, even H₂O; a π base).
+- They lie below the metal d. Combining with the metal $t_{2g}$: the bonding combinations (mostly ligand) take the ligand π electrons, and the **metal's own $t_{2g}$ electrons now sit in the antibonding $t_{2g}^*$**, raised toward $e_g^*$: **$\Delta_O$ decreases** (S&A Fig. 20.20; Huheey Fig. 11.26 for $[\mathrm{CoF_6}]^{3-}$).
+- This is why **F⁻ and the other halides are at the weak-field end** — weaker even than most σ-only ligands — and why **OH⁻ is weaker-field than H₂O** (a better π donor), "so puzzling in terms of a purely electrostatic model" (Huheey p.422).
+- The net bond-energy gain is slight: the filled bonding $t_{2g}$ go down about as much as the nearly filled $t_{2g}^*$ go up.
 
 ### 5.2 π acceptors raise $\Delta_O$
-A **π-acceptor** ligand has **empty** π-symmetry orbitals (a π acid), usually its LUMO: the π* of CO and N₂ (largest on C for CO), or the empty d / σ* of PR₃. These lie **above** the metal d. The bonding $t_{2g}$ combinations are then mostly metal and **lower** than the d orbitals: **$\Delta_O$ increases** (S&A Fig. 20.21; Huheey Fig. 11.27). Unlike π donation, this **adds bond energy**: the $t_{2g}$ fall at no cost because the ligand orbitals they mix with are empty.
+- A **π-acceptor** ligand has **empty** π-symmetry orbitals (a π acid), usually its LUMO: the π* of CO and N₂ (largest on C for CO), or the empty d / σ* of PR₃.
+- These lie **above** the metal d. The bonding $t_{2g}$ combinations are then mostly metal and **lower** than the d orbitals: **$\Delta_O$ increases** (S&A Fig. 20.21; Huheey Fig. 11.27).
+- Unlike π donation, this **adds bond energy**: the $t_{2g}$ fall at no cost because the ligand orbitals they mix with are empty.
 
 > [!key] Synergic bonding (Huheey p.423)
-> Electron density pushed onto a low-oxidation-state metal by σ donation is carried back to the ligand by π back-donation; "the more electron density that the π system can transfer from the metal to the ligand, the more the metal is able to accept via the σ system", and vice versa. Each system augments the other — up to a point. Back-donation is unfavourable for metals in **high** oxidation states (already positive). The increase in $\Delta_O$ can be large enough to move the $t_{2g}\to e_g^*$ band into the UV: **metal carbonyls are often colourless**.
+> - Electron density pushed onto a low-oxidation-state metal by σ donation is carried back to the ligand by π back-donation; "the more electron density that the π system can transfer from the metal to the ligand, the more the metal is able to accept via the σ system", and vice versa.
+> - Each system augments the other — up to a point. Back-donation is unfavourable for metals in **high** oxidation states (already positive).
+> - The increase in $\Delta_O$ can be large enough to move the $t_{2g}\to e_g^*$ band into the UV: **metal carbonyls are often colourless**.
 
 ### 5.3 The spectrochemical series, explained
 S&A p.487: the order is partly that of σ-donor strength (CH₃⁻ and H⁻ are very high, being very strong σ donors with no suitable π orbitals), but **where π bonding is possible it dominates**:
 $$\text{π donor}\ <\ \text{weak π donor}\ <\ \text{no π effects}\ <\ \text{π acceptor}$$
-e.g. I⁻ < Br⁻ < Cl⁻ < F⁻ < OH⁻ < H₂O < NH₃ < … < CN⁻ < CO (the series of [[CH10 Crystal Field Theory]] §3.1). Amines, CH₃⁻ and H⁻ are pure σ. The heavier halides have empty d orbitals that could accept π density, but **empirically all halides are weak-field**, so the p-donor interaction dominates (Huheey p.424). And a caution (S&A): "weak-field / strong-field" says nothing about the overall *strength* of the M–L bond.
+- e.g. I⁻ < Br⁻ < Cl⁻ < F⁻ < OH⁻ < H₂O < NH₃ < … < CN⁻ < CO (the series of [[CH10 Crystal Field Theory]] §3.1). Amines, CH₃⁻ and H⁻ are pure σ.
+- The heavier halides have empty d orbitals that could accept π density, but **empirically all halides are weak-field**, so the p-donor interaction dominates (Huheey p.424).
+- And a caution (S&A): "weak-field / strong-field" says nothing about the overall *strength* of the M–L bond.
 
 > [!example] 🔵 A two-level picture (extra · beyond)
 > Mix a metal $t_{2g}$ level at $E_d=-10$ eV with a ligand π level 4 eV below it (donor) or above it (acceptor), coupling 1 eV: the $t_{2g}$-based level moves **up by 0.24 eV** (donor) or **down by 0.24 eV** (acceptor); with $e_g^*$ untouched by π, $\Delta_O$ changes by $\mp0.24$ eV (second-order perturbation, $\beta^2/\Delta E$; `scripts/ch11_numbers.py`). The sign is set only by **which side** of the d level the ligand orbital lies.

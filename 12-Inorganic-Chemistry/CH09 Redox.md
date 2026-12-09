@@ -63,12 +63,16 @@ flowchart LR
 *Concept map: every box is a section.*
 
 > [!intuition] Why volts and joules are the same thing
-> Moving one mole of electrons through a potential difference $E$ does electrical work $FE$ (with $F=96485$ C/mol the charge of a mole of electrons). A cell at zero current is reversible, so that work equals the Gibbs energy released: $\Delta G=-\nu FE$. Everything else (the Nernst equation, $K$, temperature dependence) is the thermodynamics of [[TH05 Potentials Maxwell Relations Stability and the Third Law]] with $E$ in place of $G$.
+> - Moving one mole of electrons through a potential difference $E$ does electrical work $FE$ (with $F=96485$ C/mol the charge of a mole of electrons).
+> - A cell at zero current is reversible, so that work equals the Gibbs energy released: $\Delta G=-\nu FE$.
+> - Everything else (the Nernst equation, $K$, temperature dependence) is the thermodynamics of [[TH05 Potentials Maxwell Relations Stability and the Third Law]] with $E$ in place of $G$.
 
 ## 1. Half-reactions and balancing
 <span class="scope-taught">taught</span> *S&A §5.1, [[Shriver and Atkins Inorganic Chemistry 5th Ed-174-188.pdf#page=2|pp.148–149]]*
 
-Oxidation is the removal of electrons, reduction the addition of electrons; the species that supplies electrons is the **reducing agent**, the one that removes them the **oxidising agent**. A redox reaction is the **difference of two reduction half-reactions**, each written with the oxidised form and the electrons on the left; the oxidised and reduced species form a **redox couple**, written $\mathrm{Ox/Red}$ ($\mathrm{H^+/H_2}$, $\mathrm{Zn^{2+}/Zn}$). Oxidation numbers help: oxidation raises the oxidation number, reduction lowers it; if no element changes it the reaction is not redox.
+- Oxidation is the removal of electrons, reduction the addition of electrons; the species that supplies electrons is the **reducing agent**, the one that removes them the **oxidising agent**.
+- A redox reaction is the **difference of two reduction half-reactions**, each written with the oxidised form and the electrons on the left; the oxidised and reduced species form a **redox couple**, written $\mathrm{Ox/Red}$ ($\mathrm{H^+/H_2}$, $\mathrm{Zn^{2+}/Zn}$).
+- Oxidation numbers help: oxidation raises the oxidation number, reduction lowers it; if no element changes it the reaction is not redox.
 
 > [!key] The seven-step balancing recipe (Example 5.1)
 > 1. Write the unbalanced half-reactions as **reductions**. 2. Balance elements **other than H and O**. 3. Balance **O** by adding $\mathrm{H_2O}$ to the other side. 4. In **acid**, balance **H** with $\mathrm{H^+}$; in **base**, add $\mathrm{OH^-}$ to one side and $\mathrm{H_2O}$ to the other. 5. Balance **charge** with $\mathrm{e^-}$. 6. Multiply each half-reaction so the electrons match. 7. **Subtract** (reduction minus reduction) and cancel.
@@ -84,10 +88,16 @@ Oxidation is the removal of electrons, reduction the addition of electrons; the 
 
 A reaction is favourable in the sense $K>1$ when $\Delta_rG^\circ<0$, with
 $$\Delta_rG^\circ=-RT\ln K\quad(5.1),\qquad\Delta_rG^\circ=-\nu FE^\circ\quad(5.2),\qquad\Rightarrow\ \boxed{E^\circ>0\iff K>1.}$$
-Only differences of $\Delta_rG^\circ$ matter, so one half-reaction is set to zero by convention: $\mathrm H^+(\mathrm{aq})+e^-\to\tfrac12\mathrm H_2(\mathrm g)$, $\Delta_rG^\circ=0$, **$E^\circ(\mathrm{H^+,H_2})=0$ at all temperatures** (standard conditions: 1 bar, unit activity, pH 0). The potential of a **galvanic cell** (a cell in which a reaction drives a current) is measured with no current flowing (reversible). The **cathode** is where reduction occurs, the **anode** where oxidation occurs. For zinc: $\mathrm{Zn^{2+}+H_2\to Zn+2H^+}$ has $\Delta_rG^\circ=+147$ kJ/mol, so $E^\circ(\mathrm{Zn^{2+},Zn})=-147000/(2\times96485)=\mathbf{-0.76}$ V; the reverse, $\mathrm{Zn+2H^+\to Zn^{2+}+H_2}$, has $E^\circ_{\rm cell}=+0.76$ V: **zinc dissolves in acid** (and so does every metal with a negative couple).
+- Only differences of $\Delta_rG^\circ$ matter, so one half-reaction is set to zero by convention: $\mathrm H^+(\mathrm{aq})+e^-\to\tfrac12\mathrm H_2(\mathrm g)$, $\Delta_rG^\circ=0$, **$E^\circ(\mathrm{H^+,H_2})=0$ at all temperatures** (standard conditions: 1 bar, unit activity, pH 0).
+- The potential of a **galvanic cell** (a cell in which a reaction drives a current) is measured with no current flowing (reversible).
+- The **cathode** is where reduction occurs, the **anode** where oxidation occurs.
+- For zinc: $\mathrm{Zn^{2+}+H_2\to Zn+2H^+}$ has $\Delta_rG^\circ=+147$ kJ/mol, so $E^\circ(\mathrm{Zn^{2+},Zn})=-147000/(2\times96485)=\mathbf{-0.76}$ V; the reverse, $\mathrm{Zn+2H^+\to Zn^{2+}+H_2}$, has $E^\circ_{\rm cell}=+0.76$ V: **zinc dissolves in acid** (and so does every metal with a negative couple).
 
 > [!example] Example 5.2: the copper–zinc cell (and its self-test)
-> $E^\circ_{\rm cell}=E^\circ(\mathrm{Cu^{2+},Cu})-E^\circ(\mathrm{Zn^{2+},Zn})=0.34-(-0.76)=\mathbf{1.10}$ V (Daniell). $\nu=2$: $\Delta_rG^\circ=-2\times96485\times1.10=-212.3$ kJ/mol; $\log_{10}K=2\times1.10/0.05916=\mathbf{37.2}$. *Self-test 5.2:* does Cu dissolve in dilute HCl? $E^\circ=0-0.34=-0.34$ V: **no** (Cu is also not oxidised by the $\mathrm H^+$ of the acid); it does dissolve in HNO$_3$ or in air-saturated HCl, where $\mathrm{O_2}$ (+1.23 V) is the oxidant: $E_{\rm cell}=1.23-0.34=+0.89$ V.
+> - $E^\circ_{\rm cell}=E^\circ(\mathrm{Cu^{2+},Cu})-E^\circ(\mathrm{Zn^{2+},Zn})=0.34-(-0.76)=\mathbf{1.10}$ V (Daniell).
+> - $\nu=2$: $\Delta_rG^\circ=-2\times96485\times1.10=-212.3$ kJ/mol; $\log_{10}K=2\times1.10/0.05916=\mathbf{37.2}$.
+> - *Self-test 5.2:* does Cu dissolve in dilute HCl?
+> - $E^\circ=0-0.34=-0.34$ V: **no** (Cu is also not oxidised by the $\mathrm H^+$ of the acid); it does dissolve in HNO$_3$ or in air-saturated HCl, where $\mathrm{O_2}$ (+1.23 V) is the oxidant: $E_{\rm cell}=1.23-0.34=+0.89$ V.
 
 ## 3. Trends in standard potentials
 <span class="scope-taught">taught</span> *S&A §5.3, [[Shriver and Atkins Inorganic Chemistry 5th Ed-174-188.pdf#page=5|pp.151–153]], Table 5.1*
@@ -141,14 +151,17 @@ Order the couples by $E^\circ$: **a couple with strongly positive $E^\circ$ has 
 
 $\Delta_rG=\Delta_rG^\circ+RT\ln Q$ (5.3) with $Q$ the reaction quotient; dividing by $-\nu F$ gives
 $$\boxed{E=E^\circ-\frac{RT}{\nu F}\ln Q}\quad(5.4),\qquad\text{and at equilibrium }E=0,\ Q=K:\ \boxed{\ln K=\frac{\nu FE^\circ}{RT}}\quad(5.5).$$
-At 298.15 K, $RT/F=25.69$ mV and $(RT/F)\ln10=\mathbf{59.16}$ mV: **each factor of 10 in $Q$ changes $E$ by $59.16/\nu$ mV**. Each half-reaction has its own Nernst equation (5.6a). Electrons do not appear in $Q$.
+- At 298.15 K, $RT/F=25.69$ mV and $(RT/F)\ln10=\mathbf{59.16}$ mV: **each factor of 10 in $Q$ changes $E$ by $59.16/\nu$ mV**.
+- Each half-reaction has its own Nernst equation (5.6a). Electrons do not appear in $Q$.
 
 | $E^\circ$/V | $K$ ($\nu=1$) | | | |
 |---|---|---|---|---|
 | −2 | $10^{-34}$ | −1 | $10^{-17}$ | |
 | 0 | 1 | +1 | $10^{17}$ | +2: $10^{34}$ |
 
-The narrow range $-2$ to $+2$ V therefore spans **68 orders of magnitude** in $K$ (computed: 67.6). **Temperature dependence** (eqs 5.7): $\Delta_rG^\circ=\Delta_rH^\circ-T\Delta_rS^\circ$ and $\Delta_rG^\circ=-\nu FE^\circ$ give $\partial E^\circ/\partial T=\Delta_rS^\circ/\nu F$: the slope of $E^\circ(T)$ is the reaction entropy (largely the solvation change: reduction of an ion lowers its charge, freeing solvent, a positive entropy). For $\mathrm{Zn+2H^+\to Zn^{2+}+H_2}$ with $S^\circ(\mathrm{Zn})=41.6$, $S^\circ(\mathrm H_2)=130.7$, $S^\circ(\mathrm{Zn^{2+}})=-112.1$, $S^\circ(\mathrm H^+)=0$ J/mol K: $\Delta S^\circ=(-112.1+130.7)-41.6=-23.0$ J/mol K, so $\partial E^\circ/\partial T=-23.0/(2\times96485)=-0.12$ mV/K: the cell potential falls slowly with temperature.
+- The narrow range $-2$ to $+2$ V therefore spans **68 orders of magnitude** in $K$ (computed: 67.6).
+- **Temperature dependence** (eqs 5.7): $\Delta_rG^\circ=\Delta_rH^\circ-T\Delta_rS^\circ$ and $\Delta_rG^\circ=-\nu FE^\circ$ give $\partial E^\circ/\partial T=\Delta_rS^\circ/\nu F$: the slope of $E^\circ(T)$ is the reaction entropy (largely the solvation change: reduction of an ion lowers its charge, freeing solvent, a positive entropy).
+- For $\mathrm{Zn+2H^+\to Zn^{2+}+H_2}$ with $S^\circ(\mathrm{Zn})=41.6$, $S^\circ(\mathrm H_2)=130.7$, $S^\circ(\mathrm{Zn^{2+}})=-112.1$, $S^\circ(\mathrm H^+)=0$ J/mol K: $\Delta S^\circ=(-112.1+130.7)-41.6=-23.0$ J/mol K, so $\partial E^\circ/\partial T=-23.0/(2\times96485)=-0.12$ mV/K: the cell potential falls slowly with temperature.
 
 > [!example] Examples (🔵, all computed)
 > * **Daniell cell away from standard:** $E=1.10-\tfrac{0.0592}{2}\log Q$: $Q=10$: 1.070 V; $Q=100$: 1.041 V; $Q=10^{-3}$: 1.189 V; $E=0.5$ V needs $\log Q=20.3$; $E=0$ at $Q=K=1.5\times10^{37}$.
@@ -156,14 +169,18 @@ The narrow range $-2$ to $+2$ V therefore spans **68 orders of magnitude** in $K
 > * **The fuel cell (Example 5.4 and self-test).** $\mathrm{O_2+4H^++4e^-\to2H_2O}$ (+1.23) minus $\mathrm{2H^++2e^-\to H_2}$ (0): **$E^\circ_{\rm cell}=1.229$ V** (from $\Delta_fG^\circ(\mathrm{H_2O,l})=-237.1$ kJ/mol: $237130/(2\times96485)=1.229$ V, $\nu=2$ per mol $\mathrm{H_2}$). *Self-test 5.4* (both gases at 5.0 bar): $Q=1/(p_{\mathrm H_2}p_{\mathrm O_2}^{1/2})=5^{-1.5}$, $E=1.229+\tfrac{0.0592}{2}\log5^{1.5}=\mathbf{1.260}$ V. A real PEM cell delivers 0.7–0.9 V because the sluggish $\mathrm{O_2}$ reduction costs an **overpotential** of a few tenths of a volt (Box 5.1).
 
 > [!connection] The sign typo of eq. 5.11 (p.161)
-> The thermodynamic cycle of Fig. 5.4 sums four free-energy changes to zero. Written as terms $\Delta_rG^\circ(1)+\Delta_rG^\circ(2)+\Delta_rG^\circ(3)+\Delta_rG^\circ(4)=0$ with (1) $\mathrm M^{\nu+}+e^-\to\mathrm M^{(\nu-1)+}$: $-FE^\circ(\mathrm M)$; (2) $\mathrm L$ binding to the reduced ion: $-RT\ln K_{\rm red}$; (3) reverse of the complex's reduction: $+FE^\circ(\mathrm{ML})$; (4) reverse of $\mathrm L$ binding to the oxidised ion: $+RT\ln K_{\rm ox}$. Reordering as printed (the book's order $\mathrm M$, ox, ML, red), **the signs must read $-,\,+,\,+,\,-$**: $-FE^\circ(\mathrm M)+RT\ln K_{\rm ox}+FE^\circ(\mathrm{ML})-RT\ln K_{\rm red}=0$, which gives eq. 5.12a, $E^\circ(\mathrm{ML})=E^\circ(\mathrm M)-\tfrac{RT}{F}\ln(K_{\rm ox}/K_{\rm red})$, as the classroom note said (§10).
+> - The thermodynamic cycle of Fig. 5.4 sums four free-energy changes to zero.
+> - Written as terms $\Delta_rG^\circ(1)+\Delta_rG^\circ(2)+\Delta_rG^\circ(3)+\Delta_rG^\circ(4)=0$ with (1) $\mathrm M^{\nu+}+e^-\to\mathrm M^{(\nu-1)+}$: $-FE^\circ(\mathrm M)$; (2) $\mathrm L$ binding to the reduced ion: $-RT\ln K_{\rm red}$; (3) reverse of the complex's reduction: $+FE^\circ(\mathrm{ML})$; (4) reverse of $\mathrm L$ binding to the oxidised ion: $+RT\ln K_{\rm ox}$.
+> - Reordering as printed (the book's order $\mathrm M$, ox, ML, red), **the signs must read $-,\,+,\,+,\,-$**: $-FE^\circ(\mathrm M)+RT\ln K_{\rm ox}+FE^\circ(\mathrm{ML})-RT\ln K_{\rm red}=0$, which gives eq. 5.12a, $E^\circ(\mathrm{ML})=E^\circ(\mathrm M)-\tfrac{RT}{F}\ln(K_{\rm ox}/K_{\rm red})$, as the classroom note said (§10).
 
 ## 6. The influence of pH
 <span class="scope-taught">taught</span> *S&A §5.6, [[Shriver and Atkins Inorganic Chemistry 5th Ed-174-188.pdf#page=10|pp.156–157]]*
 
 Reduced species are usually much stronger Brønsted bases than oxidised ones. The reason is charge: reduction lowers the central atom's oxidation state, so it pulls less on the electrons of its oxo or hydroxo ligands, and they hold protons more tightly. This is the oxidation-state trend of the aqua and oxo acids in reverse ([[CH05 Acid Strength Lewis Acidity and Reactions]] §1–2). So $\mathrm H^+$ is a reactant of the half-reaction $\mathrm{Ox}+\nu_ee^-+\nu_{\mathrm H}\mathrm H^+\to\mathrm{RedH}_{\nu_{\mathrm H}}$ and the potential depends on pH:
 $$E=E'-\frac{\nu_{\mathrm H}}{\nu_e}\frac{RT\ln10}{F}\,\mathrm{pH}\ \ (5.8a),\qquad E=E'-\frac{(0.059\ \mathrm V)\,\nu_{\mathrm H}}{\nu_e}\,\mathrm{pH}\ \ (5.8b).$$
-**The potential falls as the pH rises** (in proportion to the ratio of protons to electrons). **Illustrations:** $\mathrm{ClO_4^-+2H^++2e^-\to ClO_3^-+H_2O}$: $E^\circ=1.201$ V at pH 0 becomes $1.201-(2/2)(7\times0.059)=\mathbf{0.788}$ V at pH 7: perchlorate is a *stronger* oxidant in acid. **The biological standard state** $E^{\ominus}$ (pH 7, written $E_{m7}$) for $\mathrm{H^+/H_2}$: $0-(2/2)(7\times0.059)=\mathbf{-0.41}$ V.
+- **The potential falls as the pH rises** (in proportion to the ratio of protons to electrons).
+- **Illustrations:** $\mathrm{ClO_4^-+2H^++2e^-\to ClO_3^-+H_2O}$: $E^\circ=1.201$ V at pH 0 becomes $1.201-(2/2)(7\times0.059)=\mathbf{0.788}$ V at pH 7: perchlorate is a *stronger* oxidant in acid.
+- **The biological standard state** $E^{\ominus}$ (pH 7, written $E_{m7}$) for $\mathrm{H^+/H_2}$: $0-(2/2)(7\times0.059)=\mathbf{-0.41}$ V.
 
 > [!example] pH slopes of the important couples (🔵, computed)
 > | couple | $\nu_{\mathrm H}/\nu_e$ | slope (mV/pH) | $E$ at pH 7 |
@@ -178,7 +195,10 @@ $$E=E'-\frac{\nu_{\mathrm H}}{\nu_e}\frac{RT\ln10}{F}\,\mathrm{pH}\ \ (5.8a),\qq
 ## 7. Reactions with water and the stability field
 <span class="scope-taught">taught</span> *S&A §5.7, [[Shriver and Atkins Inorganic Chemistry 5th Ed-174-188.pdf#page=11|pp.157–159]], Fig. 5.3*
 
-Water can be an **oxidant** (reduced to $\mathrm H_2$) or a **reductant** (oxidised to $\mathrm O_2$). At 1 bar: $\mathrm H^+/\mathrm H_2$: $E=-0.059\,\mathrm{pH}$ (5.9); $\mathrm O_2,\mathrm H^+/\mathrm H_2\mathrm O$: $E=1.23-0.059\,\mathrm{pH}$ (5.10). **The two lines are parallel (slope $-59$ mV/pH) and bound the stability field of water**: a couple below the lower line reduces water (liberates $\mathrm H_2$), a couple above the upper line oxidises it (liberates $\mathrm O_2$). **Natural waters** are shown by two vertical lines at pH 4 and 9 (lakes and streams): this is a **Pourbaix diagram**.
+- Water can be an **oxidant** (reduced to $\mathrm H_2$) or a **reductant** (oxidised to $\mathrm O_2$).
+- At 1 bar: $\mathrm H^+/\mathrm H_2$: $E=-0.059\,\mathrm{pH}$ (5.9); $\mathrm O_2,\mathrm H^+/\mathrm H_2\mathrm O$: $E=1.23-0.059\,\mathrm{pH}$ (5.10).
+- **The two lines are parallel (slope $-59$ mV/pH) and bound the stability field of water**: a couple below the lower line reduces water (liberates $\mathrm H_2$), a couple above the upper line oxidises it (liberates $\mathrm O_2$).
+- **Natural waters** are shown by two vertical lines at pH 4 and 9 (lakes and streams): this is a **Pourbaix diagram**.
 
 * **Oxidation of a metal by water or acid** ($\mathrm{M+H_2O\to M^+ +\tfrac12H_2+OH^-}$): favourable for $s$-block metals, 3d metals from group 3 to at least group 8–9 (Ti, V, Cr, Mn, Ni) and lanthanoids, e.g. $2\mathrm{Sc}+6\mathrm H^+\to2\mathrm{Sc^{3+}}+3\mathrm H_2$. Mg and Al survive years in moist air because of **passivation** by an impervious oxide film (anodising thickens it on Al).
 * **Reduction by water (oxidation of $\mathrm{H_2O}$ to $\mathrm O_2$):** acidified water is a poor reductant except towards strong oxidants such as $\mathrm{Co^{3+}}$ ($1.92$ V): $4\mathrm{Co^{3+}}+2\mathrm{H_2O}\to4\mathrm{Co^{2+}}+\mathrm O_2+4\mathrm H^+$, $E_{\rm cell}=1.92-1.23=\mathbf{0.69}$ V; $\mathrm{Ag^{2+}}$ is another. Couples above 1.23 V that *do* exist in water ($\mathrm{Ce^{4+}}$ 1.76, $\mathrm{Cr_2O_7^{2-}}$ 1.38, $\mathrm{MnO_4^-}$ 1.51) are **kinetically stable** because producing $\mathrm O_2$ needs a four-electron transfer and an **O–O bond**; finding catalysts for this step (Co, Ru, Ir complexes; the $\mathrm{Mn_4Ca}$ cluster of photosystem II) is the central challenge of artificial photosynthesis.
@@ -192,12 +212,20 @@ Water can be an **oxidant** (reduced to $\mathrm H_2$) or a **reductant** (oxidi
 A solution exposed to air contains $\mathrm O_2$ as well, so the solute must be tested against $\mathrm{O_2}$. $\mathrm{Fe^{2+}}$ survives under $\mathrm N_2$ ($E^\circ(\mathrm{Fe^{3+},Fe^{2+}})=0.77$ V lies inside the field and iron metal stops at Fe(II) in acid), but in air $\mathrm{4Fe^{2+}+O_2+4H^+\to4Fe^{3+}+2H_2O}$ has $E_{\rm cell}^\circ=1.23-0.77=\mathbf{0.46}$ V at pH 0 and is **spontaneous at higher pH too**: why **Fe(III) is the commonest form of iron in the Earth's crust** and why $\mathrm{Fe^{2+}}$ solutions go brown and deposit rust.
 
 > [!example] Example 5.5 and its self-test
-> **Copper roofs:** $E_{\rm cell}=[1.23-0.059\,\mathrm{pH}]-0.34=\mathbf{0.89-0.059\,pH}$: $+0.89$ V at pH 0, **+0.48 V at pH 7**, so $2\mathrm{Cu}+\mathrm O_2+4\mathrm H^+\to2\mathrm{Cu^{2+}}+2\mathrm{H_2O}$ has $K\gg1$ in both. Yet roofs last because a **passivating green layer** of hydrated basic carbonate, sulfate or (near the sea) chloride forms, in which the anion also enters the redox chemistry. *Self-test 5.5:* $\mathrm{SO_4^{2-}+4H^++2e^-\to SO_2(aq)+2H_2O}$, $E^\circ=0.16$ V. $\mathrm{SO_2}$ in fog or cloud, with $\mathrm O_2$ (1.23 V) as oxidant, gives $E_{\rm cell}=1.23-0.16=+1.07$ V: **thermodynamically, $\mathrm{SO_2}$ is oxidised to sulfate (sulfuric acid), the basis of acid rain** ([[Climate - Course Map]]).
+> - **Copper roofs:** $E_{\rm cell}=[1.23-0.059\,\mathrm{pH}]-0.34=\mathbf{0.89-0.059\,pH}$: $+0.89$ V at pH 0, **+0.48 V at pH 7**, so $2\mathrm{Cu}+\mathrm O_2+4\mathrm H^+\to2\mathrm{Cu^{2+}}+2\mathrm{H_2O}$ has $K\gg1$ in both.
+> - Yet roofs last because a **passivating green layer** of hydrated basic carbonate, sulfate or (near the sea) chloride forms, in which the anion also enters the redox chemistry.
+> - *Self-test 5.5:* $\mathrm{SO_4^{2-}+4H^++2e^-\to SO_2(aq)+2H_2O}$, $E^\circ=0.16$ V. $\mathrm{SO_2}$ in fog or cloud, with $\mathrm O_2$ (1.23 V) as oxidant, gives $E_{\rm cell}=1.23-0.16=+1.07$ V: **thermodynamically, $\mathrm{SO_2}$ is oxidised to sulfate (sulfuric acid), the basis of acid rain** ([[Climate - Course Map]]).
 
 ## 9. Disproportionation and comproportionation
 <span class="scope-taught">taught</span> *S&A §5.9, [[Shriver and Atkins Inorganic Chemistry 5th Ed-174-188.pdf#page=14|p.160]]*
 
-A species **disproportionates** when it is both oxidant and reductant for itself: its oxidation number is simultaneously raised and lowered. **Criterion:** the potential for reduction to the lower state must be *higher* than the potential for reduction of the upper state: $E_{\rm cell}^\circ=E^\circ(\text{to lower})-E^\circ(\text{from upper})>0$.
+A species **disproportionates** when it is both oxidant and reductant for itself: its oxidation number is simultaneously raised and lowered.
+
+**Criterion:** the potential for reduction to the lower state must be *higher* than the potential for reduction of the upper state:
+
+$$
+E_{\rm cell}^\circ=E^\circ(\text{to lower})-E^\circ(\text{from upper})>0.
+$$
 
 | Species | Reaction | $E^\circ_{\rm cell}$ | $K$ (computed, 298 K) |
 |---|---|---|---|

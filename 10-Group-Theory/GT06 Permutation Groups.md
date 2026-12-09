@@ -15,7 +15,9 @@ tags: [subject/group-theory, type/chapter, src/book, src/own-notes, status/draft
 ◀ [[GT05 Actions Conjugation and Sylow Theorems]] · [[Group Theory - Course Map|Course Map]] · next: [[GT07 p-Groups and Nilpotent Groups]]
 
 > [!info] Source and approach
-> Follows K–S chapter 4: §4.1 transitive groups and Frobenius groups ([[Kurzweil-Stellmacher_Theory of finite groups.pdf#page=90|PDF p.90]]), §4.2 primitive action (PDF p.97), §4.3 the symmetric group (PDF p.100), §4.4 imprimitive groups and wreath products (PDF p.104); PDF page = printed page + 13. Proofs are written out in full for the block/primitivity correspondence, 2-transitive $\Rightarrow$ primitive, the counting lemma for Frobenius groups and the simplicity of $A_n$; Frobenius's theorem and the embedding theorem for imprimitive groups are stated, not proved. All examples are computed (`scripts/gt_numbers2.py`). Exact theorem numbers of K–S were not re-checked.
+> - Follows K–S chapter 4: §4.1 transitive groups and Frobenius groups ([[Kurzweil-Stellmacher_Theory of finite groups.pdf#page=90|PDF p.90]]), §4.2 primitive action (PDF p.97), §4.3 the symmetric group (PDF p.100), §4.4 imprimitive groups and wreath products (PDF p.104); PDF page = printed page + 13.
+> - Proofs are written out in full for the block/primitivity correspondence, 2-transitive $\Rightarrow$ primitive, the counting lemma for Frobenius groups and the simplicity of $A_n$; Frobenius's theorem and the embedding theorem for imprimitive groups are stated, not proved.
+> - All examples are computed (`scripts/gt_numbers2.py`). Exact theorem numbers of K–S were not re-checked.
 
 > [!tip] Start here (first read)
 > - **The picture.** A permutation group is a group of *shuffles of a set of objects*. We ask two questions: *how much can the shuffles mix things?* (**transitive**: any object can be sent to any other; **$k$-transitive**: any $k$ objects to any $k$ objects) and *do they keep some grouping intact?* (**primitive** = no hidden grouping; **imprimitive** = objects come in blocks that are shuffled as units, like the two diagonals of a square).
@@ -50,17 +52,25 @@ flowchart LR
 
 ## 1. Transitive and $k$-transitive actions
 > [!definition] Definitions
-> Let $G$ act on $\Omega$, $|\Omega|=n$, with $\alpha^g$ the image of $\alpha$ under $g$ ([[GT05 Actions Conjugation and Sylow Theorems]]). The action is **transitive** if there is a single orbit, **regular** if moreover $G_\alpha=1$ ($|G|=n$), and **$k$-transitive** ($k\le n$) if for any two $k$-tuples of *distinct* points there is $g$ sending one to the other. By orbit–stabiliser, **transitive $\Rightarrow|G|=n\,|G_\alpha|$**; **2-transitive $\iff G$ transitive and $G_\alpha$ transitive on $\Omega\setminus\{\alpha\}$**, hence $n(n-1)\mid|G|$; generally a $k$-transitive group has $|G|$ divisible by $n(n-1)\cdots(n-k+1)$.
+> - Let $G$ act on $\Omega$, $|\Omega|=n$, with $\alpha^g$ the image of $\alpha$ under $g$ ([[GT05 Actions Conjugation and Sylow Theorems]]).
+> - The action is **transitive** if there is a single orbit, **regular** if moreover $G_\alpha=1$ ($|G|=n$), and **$k$-transitive** ($k\le n$) if for any two $k$-tuples of *distinct* points there is $g$ sending one to the other.
+> - By orbit–stabiliser, **transitive $\Rightarrow|G|=n\,|G_\alpha|$**; **2-transitive $\iff G$ transitive and $G_\alpha$ transitive on $\Omega\setminus\{\alpha\}$**, hence $n(n-1)\mid|G|$; generally a $k$-transitive group has $|G|$ divisible by $n(n-1)\cdots(n-k+1)$.
 
 > [!example] Transitivity of the symmetric and alternating groups (computed)
-> $S_n$ is $n$-transitive (obviously: any ordering of the points can be reached). **$A_n$ is $(n-2)$-transitive** (K–S 4.3): given two $(n-2)$-tuples, an element of $S_n$ sends one to the other; if it is odd, compose with the transposition of the two remaining points, which fixes the tuple. Checks: $A_4$ reaches all $12$ ordered pairs but only $12$ of $24$ ordered triples (2-transitive, not 3-transitive); $A_5$ reaches all $60$ ordered triples (3-transitive) — consistent with $|A_5|=60=5\cdot4\cdot3$, so $A_5$ is *sharply* 3-transitive on 5 points.
+> - $S_n$ is $n$-transitive (obviously: any ordering of the points can be reached).
+> - **$A_n$ is $(n-2)$-transitive** (K–S 4.3): given two $(n-2)$-tuples, an element of $S_n$ sends one to the other; if it is odd, compose with the transposition of the two remaining points, which fixes the tuple.
+> - Checks: $A_4$ reaches all $12$ ordered pairs but only $12$ of $24$ ordered triples (2-transitive, not 3-transitive); $A_5$ reaches all $60$ ordered triples (3-transitive) — consistent with $|A_5|=60=5\cdot4\cdot3$, so $A_5$ is *sharply* 3-transitive on 5 points.
 
 ## 2. Blocks and primitivity
 > [!definition] Definition
-> Let $G$ be transitive on $\Omega$. A subset $B\subseteq\Omega$ is a **block** if for every $g\in G$ either $B^g=B$ or $B^g\cap B=\emptyset$. $\Omega$ and the singletons are the **trivial blocks**; $G$ is **primitive** if it has only trivial blocks, **imprimitive** otherwise. The images of a block form a partition of $\Omega$ into blocks of equal size (a **block system**) that $G$ permutes.
+> - Let $G$ be transitive on $\Omega$. A subset $B\subseteq\Omega$ is a **block** if for every $g\in G$ either $B^g=B$ or $B^g\cap B=\emptyset$.
+> - $\Omega$ and the singletons are the **trivial blocks**; $G$ is **primitive** if it has only trivial blocks, **imprimitive** otherwise.
+> - The images of a block form a partition of $\Omega$ into blocks of equal size (a **block system**) that $G$ permutes.
 
 > [!example] A square has hidden structure
-> $D_4$ acts transitively on the 4 vertices of a square. The diagonals $\{1,3\}$ and $\{2,4\}$ form a block system (a symmetry sends a diagonal to a diagonal or to itself): $D_4$ is **imprimitive** on the vertices. $S_4$ acting on the same 4 points is primitive. The two answers differ because $S_4$ can break the diagonals apart (swap 1 and 2).
+> - $D_4$ acts transitively on the 4 vertices of a square.
+> - The diagonals $\{1,3\}$ and $\{2,4\}$ form a block system (a symmetry sends a diagonal to a diagonal or to itself): $D_4$ is **imprimitive** on the vertices.
+> - $S_4$ acting on the same 4 points is primitive. The two answers differ because $S_4$ can break the diagonals apart (swap 1 and 2).
 
 > [!theorem] Theorem 2.1 (primitivity and maximal subgroups). Let $G$ be transitive on $\Omega$ and $\alpha\in\Omega$. Blocks $B\ni\alpha$ correspond one-to-one to subgroups $H$ with $G_\alpha\le H\le G$, via $B\mapsto H_B=\{g:B^g=B\}$ and $H\mapsto\alpha^H$. Consequently **$G$ is primitive iff $G_\alpha$ is a maximal subgroup of $G$.**
 > *What the proof is doing:* a block is the set of points "reachable by a subgroup that contains the stabiliser", and the stabiliser sits inside every such subgroup because moving $\alpha$ nowhere also moves the block nowhere.
@@ -106,7 +116,10 @@ flowchart LR
 
 ## 4. The symmetric and alternating groups
 > [!theorem] Theorem 4.1 (generation, centre). (a) $S_n$ is generated by transpositions, $A_n$ by 3-cycles. (b) $Z(S_n)=1$ for $n\ge3$.
-> **1.** *Proof.* (a) Any cycle $(a_1\cdots a_k)=(a_1a_2)(a_2a_3)\cdots(a_{k-1}a_k)$ is a product of transpositions. A product of two transpositions is a product of 3-cycles: $(ab)(ac)=(acb)$ and $(ab)(cd)=(ab)(bc)\cdot(bc)(cd)$ is a product of two 3-cycles; an even permutation is a product of an even number of transpositions, grouped in pairs. (b) Let $g\ne1$, say $a^g=b\ne a$, and pick $c\notin\{a,b\}$ (possible as $n\ge3$). Conjugating the transposition $t=(a\,c)$ by $g$ relabels its points by $g$, so $g$ commutes with $t$ only if $g$ maps $\{a,c\}$ to itself; but $a^g=b\notin\{a,c\}$.
+> **1.** *Proof.* (a) Any cycle $(a_1\cdots a_k)=(a_1a_2)(a_2a_3)\cdots(a_{k-1}a_k)$ is a product of transpositions.
+>
+> - A product of two transpositions is a product of 3-cycles: $(ab)(ac)=(acb)$ and $(ab)(cd)=(ab)(bc)\cdot(bc)(cd)$ is a product of two 3-cycles; an even permutation is a product of an even number of transpositions, grouped in pairs. (b) Let $g\ne1$, say $a^g=b\ne a$, and pick $c\notin\{a,b\}$ (possible as $n\ge3$).
+> - Conjugating the transposition $t=(a\,c)$ by $g$ relabels its points by $g$, so $g$ commutes with $t$ only if $g$ maps $\{a,c\}$ to itself; but $a^g=b\notin\{a,c\}$.
 >
 > **2.** Hence $g$ does not commute with $t$ and $g\notin Z(S_n)$. ∎
 
@@ -120,11 +133,17 @@ flowchart LR
 >
 > **3.** With $\rho=(a_1a_2a_3)$: $\sigma\rho\sigma^{-1}=(a_2a_3a_4)$ and the commutator is $(a_2a_3a_4)(a_1a_3a_2)=(a_1a_4a_2)$, a **3-cycle** in $N$. **Case 2: at least two 3-cycles**, $\sigma=(a_1a_2a_3)(a_4a_5a_6)\cdots$.
 >
-> **4.** With $\rho=(a_1a_2a_4)$ the commutator is the 5-cycle $(a_1a_4a_3a_5a_2)\in N$, so Case 1 applies. **Case 3: exactly one 3-cycle**, $\sigma=(a_1a_2a_3)\tau$ with $\tau$ a product of disjoint transpositions: $\sigma^2=(a_1a_3a_2)\in N$ (since $\tau^2=1$). **Case 4: only transpositions** (an even number $\ge2$), $\sigma=(a_1a_2)(a_3a_4)\cdots$.
+> **4.** With $\rho=(a_1a_2a_4)$ the commutator is the 5-cycle $(a_1a_4a_3a_5a_2)\in N$, so Case 1 applies.
+>
+> - **Case 3: exactly one 3-cycle**, $\sigma=(a_1a_2a_3)\tau$ with $\tau$ a product of disjoint transpositions: $\sigma^2=(a_1a_3a_2)\in N$ (since $\tau^2=1$).
+> - **Case 4: only transpositions** (an even number $\ge2$), $\sigma=(a_1a_2)(a_3a_4)\cdots$.
 >
 > **5.** With $\rho=(a_1a_2a_3)$ the commutator is $c=(a_1a_3)(a_2a_4)\in N$.
 >
-> **6.** As $n\ge5$ choose $a_5$ and $\psi=(a_1a_3a_5)$: $c\cdot\psi c\psi^{-1}=(a_1a_3)(a_2a_4)(a_3a_5)(a_2a_4)=(a_1a_3a_5)$, a 3-cycle in $N$. These cases exhaust all $\sigma\ne1$ (a permutation either has a cycle of length $\ge4$, or all cycles have length $\le3$ and then contains $\ge2$, exactly $1$ or $0$ three-cycles). *In every case $N$ contains a 3-cycle.* All 3-cycles are conjugate in $A_n$ for $n\ge5$: two 3-cycles are conjugate in $S_n$, say by $\pi$; if $\pi$ is odd replace it by $\pi(d\,e)$ with $d,e$ outside the support of the 3-cycle (possible since $n\ge5$): $(d\,e)$ commutes with it and makes the parity even.
+> **6.** As $n\ge5$ choose $a_5$ and $\psi=(a_1a_3a_5)$: $c\cdot\psi c\psi^{-1}=(a_1a_3)(a_2a_4)(a_3a_5)(a_2a_4)=(a_1a_3a_5)$, a 3-cycle in $N$.
+>
+> - These cases exhaust all $\sigma\ne1$ (a permutation either has a cycle of length $\ge4$, or all cycles have length $\le3$ and then contains $\ge2$, exactly $1$ or $0$ three-cycles).
+> - *In every case $N$ contains a 3-cycle.* All 3-cycles are conjugate in $A_n$ for $n\ge5$: two 3-cycles are conjugate in $S_n$, say by $\pi$; if $\pi$ is odd replace it by $\pi(d\,e)$ with $d,e$ outside the support of the 3-cycle (possible since $n\ge5$): $(d\,e)$ commutes with it and makes the parity even.
 >
 > **7.** So $N$ contains all 3-cycles, which generate $A_n$ (Theorem 4.1): $N=A_n$. ∎ *Checks (computed):* each of the four commutator formulas was verified; and in $A_5$ and $A_6$ the normal closure of *every* non-identity element is the whole group.
 >
@@ -135,10 +154,15 @@ flowchart LR
 
 ## 5. Imprimitive groups and wreath products
 > [!key] Wreath product
-> Let $H$ be a group and $K\le S_m$ a permutation group on $\{1,\ldots,m\}$. The **wreath product** $H\wr K=H^m\rtimes K$ is the set of pairs $((h_1,\ldots,h_m),k)$ with product $((h_i),k)((h_i'),k')=((h_ih'_{i^{k^{-1}}}),kk')$ (the base group $H^m$ with $K$ permuting the coordinates). It has order $|H|^m|K|$. If $H\le S_r$, it acts on $m$ blocks of $r$ points each: the base group acts independently inside each block, $K$ permutes the blocks.
+> - Let $H$ be a group and $K\le S_m$ a permutation group on $\{1,\ldots,m\}$.
+> - The **wreath product** $H\wr K=H^m\rtimes K$ is the set of pairs $((h_1,\ldots,h_m),k)$ with product $((h_i),k)((h_i'),k')=((h_ih'_{i^{k^{-1}}}),kk')$ (the base group $H^m$ with $K$ permuting the coordinates).
+> - It has order $|H|^m|K|$. If $H\le S_r$, it acts on $m$ blocks of $r$ points each: the base group acts independently inside each block, $K$ permutes the blocks.
 
 > [!example] Wreath products you already know (orders computed)
-> $D_4\cong C_2\wr C_2$ (order $2^2\cdot2=8$): the symmetries of a square are "flip each diagonal independently, and swap the two diagonals". The stabiliser in $S_6$ of the partition $\{1,2,3\}|\{4,5,6\}$ is $S_3\wr S_2$ (order $6^2\cdot2=72$); in $S_4$ the stabiliser of $\{1,2\}|\{3,4\}$ is $S_2\wr S_2=D_4$ of order 8, a Sylow 2-subgroup. In general the stabiliser in $S_{rm}$ of a partition into $m$ blocks of size $r$ is $S_r\wr S_m$ of order $(r!)^mm!$. **Sylow subgroups of symmetric groups:** the exponent of $p$ in $n!$ is $\sum_{k\ge1}\lfloor n/p^k\rfloor$ (Legendre); for $n=p^2$ it is $p+1$, and $C_p\wr C_p$ has order $p^p\cdot p=p^{p+1}$: **a Sylow $p$-subgroup of $S_{p^2}$ is $C_p\wr C_p$** (for $p=3$: $3^3\cdot3=81=3^4$ and $v_3(9!)=4$ ✓).
+> - $D_4\cong C_2\wr C_2$ (order $2^2\cdot2=8$): the symmetries of a square are "flip each diagonal independently, and swap the two diagonals".
+> - The stabiliser in $S_6$ of the partition $\{1,2,3\}|\{4,5,6\}$ is $S_3\wr S_2$ (order $6^2\cdot2=72$); in $S_4$ the stabiliser of $\{1,2\}|\{3,4\}$ is $S_2\wr S_2=D_4$ of order 8, a Sylow 2-subgroup.
+> - In general the stabiliser in $S_{rm}$ of a partition into $m$ blocks of size $r$ is $S_r\wr S_m$ of order $(r!)^mm!$.
+> - **Sylow subgroups of symmetric groups:** the exponent of $p$ in $n!$ is $\sum_{k\ge1}\lfloor n/p^k\rfloor$ (Legendre); for $n=p^2$ it is $p+1$, and $C_p\wr C_p$ has order $p^p\cdot p=p^{p+1}$: **a Sylow $p$-subgroup of $S_{p^2}$ is $C_p\wr C_p$** (for $p=3$: $3^3\cdot3=81=3^4$ and $v_3(9!)=4$ ✓).
 
 > [!theorem] Embedding theorem (stated; K–S §4.4)
 > If $G$ is transitive and imprimitive with block system $\mathcal B$ ($m$ blocks of size $r$), $H$ is the permutation group induced on a block by its setwise stabiliser and $K$ the group induced on the set of blocks, then $G$ embeds in $H\wr K$. (So the wreath product is the "largest" group compatible with a block structure.)

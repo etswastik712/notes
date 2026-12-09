@@ -21,7 +21,8 @@ tags: [subject/analysis, type/concept, extra/book, src/book, status/draft]
 > [!intuition] In one picture
 > A box around a whole compact slice $\{x_0\}\times Y$ can be thickened to a tube $W\times Y$ inside any open set containing the slice.
 
-Proof: cover the slice by boxes $U_y\times V_y\subseteq N$, take finitely many $V_y$ covering $Y$ and $W=\bigcap U_y$. Consequence: finite products of compact spaces are compact. Fails for non-compact $Y$: $N=\{|x|<1/(1+y^2)\}\subset\mathbb R^2$.
+- Proof: cover the slice by boxes $U_y\times V_y\subseteq N$, take finitely many $V_y$ covering $Y$ and $W=\bigcap U_y$.
+- Consequence: finite products of compact spaces are compact. Fails for non-compact $Y$: $N=\{|x|<1/(1+y^2)\}\subset\mathbb R^2$.
 
 Used in: [[PA11 Subspaces, Products and Quotients]]. Related: [[Product Topology]] · [[Compact Space]].
 

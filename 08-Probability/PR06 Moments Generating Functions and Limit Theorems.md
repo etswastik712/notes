@@ -18,7 +18,11 @@ tags: [subject/probability, type/chapter, taught, extra/book, extra/beyond, src/
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!warning] Scope of this chapter
-> **Updated 2026-10-25.** The handwritten **post-midterm Week 3** notes ([[Week3_notes.pdf#page=1|pp.1–5 lecture summary, p.6 Homework 3]]) now cover the **median and mode**, **moments, skewness and kurtosis**, the **MGF** (definition, the exponential-generating-function remark, Taylor coefficients, the affine rule $M_{aX+b}=e^{tb}M_X(at)$) and the MGFs of the **uniform, exponential, standard normal, Bernoulli, binomial and geometric** laws, each derived from the integral or sum. Those parts are 🟢. **Still without a lecture source (🟡):** existence of moments (Cauchy), the Poisson and negative-binomial MGFs, sums of independent variables, uniqueness and continuity, **Markov, Chebyshev, the law of large numbers, the CLT**. The AI-written `probability_moments_and_mgf_notes.pdf` states a **course policy** (MGFs may be used in homework and exams, but the form for a named distribution must first be derived from first principles), which the Week 3 lecture follows. **Ask the instructor** whether the CLT, Chebyshev and the LLN are examinable.
+> - **Updated 2026-10-25.** The handwritten **post-midterm Week 3** notes ([[Week3_notes.pdf#page=1|pp.1–5 lecture summary, p.6 Homework 3]]) now cover the **median and mode**, **moments, skewness and kurtosis**, the **MGF** (definition, the exponential-generating-function remark, Taylor coefficients, the affine rule $M_{aX+b}=e^{tb}M_X(at)$) and the MGFs of the **uniform, exponential, standard normal, Bernoulli, binomial and geometric** laws, each derived from the integral or sum.
+> - Those parts are 🟢.
+> - **Still without a lecture source (🟡):** existence of moments (Cauchy), the Poisson and negative-binomial MGFs, sums of independent variables, uniqueness and continuity, **Markov, Chebyshev, the law of large numbers, the CLT**.
+> - The AI-written `probability_moments_and_mgf_notes.pdf` states a **course policy** (MGFs may be used in homework and exams, but the form for a named distribution must first be derived from first principles), which the Week 3 lecture follows.
+> - **Ask the instructor** whether the CLT, Chebyshev and the LLN are examinable.
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
 > 🟢 **Taught (Week 3, [[Week3_notes.pdf#page=1|handwritten notes]])**
@@ -68,10 +72,14 @@ flowchart LR
 > - **Unified definition:** $c$ is a median iff $P[X\le c]\ge\tfrac12$ **and** $P[X\ge c]\ge\tfrac12$ (equivalently $P[X<c]\le\tfrac12$).
 
 > [!verify] The instructor's correction to the discrete median (posted with Homework 3, [[hw3.png]], 22 Oct, edited 24 Oct)
-> The board had $P[X\ge c]\le\tfrac12$ **by mistake**; the correct condition is $P[X\le c]\ge\tfrac12$ and $P[X\ge c]\ge\tfrac12$, as in the unified definition above. For values $x_1<\dots<x_n$ with $p_i=P[X=x_i]$ take the first $i$ with $p_1+\dots+p_{i-1}<\tfrac12\le p_1+\dots+p_i$. Then also $p_i+\dots+p_n=1-(p_1+\dots+p_{i-1})>\tfrac12$, so $x_i$ is a median, the **smallest** one (the instructor's "taking the smallest $c$ which works").
+> - The board had $P[X\ge c]\le\tfrac12$ **by mistake**; the correct condition is $P[X\le c]\ge\tfrac12$ and $P[X\ge c]\ge\tfrac12$, as in the unified definition above.
+> - For values $x_1<\dots<x_n$ with $p_i=P[X=x_i]$ take the first $i$ with $p_1+\dots+p_{i-1}<\tfrac12\le p_1+\dots+p_i$.
+> - Then also $p_i+\dots+p_n=1-(p_1+\dots+p_{i-1})>\tfrac12$, so $x_i$ is a median, the **smallest** one (the instructor's "taking the smallest $c$ which works").
 
 > [!example] Examples (checked)
-> A **fair die**: $P[X\le3]=\tfrac12=P[X\ge4]$, so every $c\in[3,4]$ is a median; every face is a mode. $U(a,b)$: median $\tfrac{a+b}2$, **every** point of $[a,b]$ is a mode. Expo$(\lambda)$: median $\ln2/\lambda$ ($0.9902$ at $\lambda=0.7$), mode $0$. Pareto$(a)$ (homework 3): median $2^{1/a}$ ($\sqrt2=1.4142$ for $a=2$), mode $1$, mean $a/(a-1)=2$. For these **right-skewed** laws **mean $>$ median $>$ mode** (Expo$(1)$: $1>0.693>0$); for the normal all three coincide ($\mu$).
+> - A **fair die**: $P[X\le3]=\tfrac12=P[X\ge4]$, so every $c\in[3,4]$ is a median; every face is a mode. $U(a,b)$: median $\tfrac{a+b}2$, **every** point of $[a,b]$ is a mode.
+> - Expo$(\lambda)$: median $\ln2/\lambda$ ($0.9902$ at $\lambda=0.7$), mode $0$. Pareto$(a)$ (homework 3): median $2^{1/a}$ ($\sqrt2=1.4142$ for $a=2$), mode $1$, mean $a/(a-1)=2$.
+> - For these **right-skewed** laws **mean $>$ median $>$ mode** (Expo$(1)$: $1>0.693>0$); for the normal all three coincide ($\mu$).
 
 > [!pitfall] Median and mode need not be unique, and the mode can sit on the boundary
 > The uniform has infinitely many modes, the fair die has six and a discrete median can be an interval. The exponential's density is largest as $x\to0^+$; with the lecture's definition ($f(x)=0$ for $x\le0$) the supremum $\lambda$ is not attained, so the usual convention $f(0)=\lambda$ is needed to say "mode $=0$".
@@ -84,13 +92,29 @@ Raw moments $E[X^k]$ and central moments $\mu_k=E[(X-\mu)^k]=\sum_{j=0}^k\binom 
 > $\gamma_1=0$ for any distribution symmetric about its mean (the cube is an odd function); $\gamma_1>0$: long right tail. $\gamma_2=0$ for the normal; $\gamma_2>0$ means heavier tails and a sharper peak than the normal, $\gamma_2<0$ lighter tails.
 
 > [!example] Values (recomputed)
-> Exponential$(\lambda)$: $E[X^k]=k!/\lambda^k$, so $\mu_3=\tfrac6{\lambda^3}-3\tfrac1\lambda\tfrac2{\lambda^2}+2\tfrac1{\lambda^3}=\tfrac2{\lambda^3}$, $\gamma_1=2$ for every $\lambda$, $\gamma_2=6$. Normal: $E[Z^4]=3$ (by parts: $\int_0^\infty x^4e^{-x^2/2}=3\int_0^\infty x^2e^{-x^2/2}$), so $\gamma_2=0$; more generally $E[Z^{2k}]=\tfrac{(2k)!}{2^kk!}=1,3,15,105,945,\dots$ Uniform: $\gamma_2=-1.2$. Bernoulli$(\tfrac12)$: $\gamma_2=-2$. Poisson$(3.2)$: $\gamma_1=1/\sqrt\lambda=0.559$, $\gamma_2=1/\lambda=0.3125$.
+> - Exponential$(\lambda)$: $E[X^k]=k!/\lambda^k$, so $\mu_3=\tfrac6{\lambda^3}-3\tfrac1\lambda\tfrac2{\lambda^2}+2\tfrac1{\lambda^3}=\tfrac2{\lambda^3}$, $\gamma_1=2$ for every $\lambda$, $\gamma_2=6$.
+> - Normal: $E[Z^4]=3$ (by parts: $\int_0^\infty x^4e^{-x^2/2}=3\int_0^\infty x^2e^{-x^2/2}$), so $\gamma_2=0$; more generally $E[Z^{2k}]=\tfrac{(2k)!}{2^kk!}=1,3,15,105,945,\dots$ Uniform: $\gamma_2=-1.2$.
+> - Bernoulli$(\tfrac12)$: $\gamma_2=-2$.
+> - Poisson$(3.2)$: $\gamma_1=1/\sqrt\lambda=0.559$,
+>
+>   $$
+>   \begin{aligned}
+>   \gamma_2&=1/\lambda\\
+>   &=0.3125
+>   \end{aligned}.
+>   $$
 
 > [!key] Do the moments exist? (Theorem 1.9 of the AI notes)
 > If $E|X|^s<\infty$ then $E|X|^r<\infty$ for $0<r<s$, because $|X|^r\le1+|X|^s$. So existence of a high moment implies existence of all lower ones.
 
 > [!example] The Cauchy distribution has no mean
-> $f(x)=\dfrac1{\pi(1+x^2)}$: $E|X|=\dfrac2\pi\displaystyle\int_0^\infty\frac{x\,\mathrm dx}{1+x^2}=\dfrac1\pi\big[\ln(1+x^2)\big]_0^\infty=\infty$. So $E[X]$ is undefined, and so are the variance and the MGF. The running mean of Cauchy samples never settles (Figure PR6.1 B). A Pareto$(x_m,\alpha)$ density has $E[X^k]<\infty$ iff $k<\alpha$; for $\alpha=1.5$ the mean is finite ($3x_m$) and the variance infinite.
+> - $f(x)=\dfrac1{\pi(1+x^2)}$:
+>
+>   $$
+>   E|X|=\dfrac2\pi\displaystyle\int_0^\infty\frac{x\,\mathrm dx}{1+x^2}=\dfrac1\pi\big[\ln(1+x^2)\big]_0^\infty=\infty.
+>   $$
+> - So $E[X]$ is undefined, and so are the variance and the MGF. The running mean of Cauchy samples never settles (Figure PR6.1 B).
+> - A Pareto$(x_m,\alpha)$ density has $E[X^k]<\infty$ iff $k<\alpha$; for $\alpha=1.5$ the mean is finite ($3x_m$) and the variance infinite.
 
 ![[fig_pr06_limits.png]]
 *Figure PR6.1. A: the Binomial$(30,0.3)$ pmf and its normal approximation; $P(X\le10)$ exact $0.7304$, with continuity correction $0.7250$, without $0.6548$. B: running means of 5000 draws (two runs each): the normal mean converges, the Cauchy mean does not.*
@@ -102,7 +126,9 @@ Raw moments $E[X^k]$ and central moments $\mu_k=E[(X-\mu)^k]=\sum_{j=0}^k\binom 
 > Expand $e^{tX}=\sum t^kX^k/k!$: the coefficient of $t^k/k!$ is $E[X^k]$. Derivatives at $t=0$ read the moments off, and the MGF of a sum of independent variables is the *product* of their MGFs.
 
 > [!key] Why "generating function" (lecture p.2)
-> $M_X(t)=E[e^{tX}]$ is required to exist on $-\delta<t<\delta$ for some $\delta>0$. It is the **exponential generating function** of the numbers $a_n=E[X^n]$: in combinatorics the EGF of $\{a_n\}_{n\ge0}$ is the formal power series $\sum_{n\ge0}a_n\dfrac{x^n}{n!}$. Hence **$E[X^n]$ is $n!$ times the coefficient of $t^n$** in the Taylor expansion of $M_X(t)$ (the "this is $E(X^n)$" arrows in the lecture), the same statement as $E[X^n]=M_X^{(n)}(0)$ below.
+> - $M_X(t)=E[e^{tX}]$ is required to exist on $-\delta<t<\delta$ for some $\delta>0$.
+> - It is the **exponential generating function** of the numbers $a_n=E[X^n]$: in combinatorics the EGF of $\{a_n\}_{n\ge0}$ is the formal power series $\sum_{n\ge0}a_n\dfrac{x^n}{n!}$.
+> - Hence **$E[X^n]$ is $n!$ times the coefficient of $t^n$** in the Taylor expansion of $M_X(t)$ (the "this is $E(X^n)$" arrows in the lecture), the same statement as $E[X^n]=M_X^{(n)}(0)$ below.
 
 > [!definition] Definition and basic theorems
 > $$M_X(t)=E\big[e^{tX}\big]=\sum_xe^{tx}p(x)\ \text{ or }\ \int e^{tx}f(x)\,\mathrm dx,$$
@@ -146,7 +172,14 @@ Write $q=1-p$.
 > $$M_Z(t)=e^{t^2/2}\cdot\frac1{\sqrt{2\pi}}\int e^{-(x-t)^2/2}\mathrm dx=e^{t^2/2},$$
 > since the last integral is the total mass of an $N(t,1)$ density.
 >
-> **2.** With $X=\mu+\sigma Z$ and the linear-map rule, $M_X(t)=e^{\mu t}M_Z(\sigma t)=\exp\big(\mu t+\tfrac12\sigma^2t^2\big)$.
+> **2.** With $X=\mu+\sigma Z$ and the linear-map rule,
+>
+> $$
+> \begin{aligned}
+> M_X(t)&=e^{\mu t}M_Z(\sigma t)\\
+> &=\exp\big(\mu t+\tfrac12\sigma^2t^2\big)
+> \end{aligned}.
+> $$
 >
 > **3.** Differentiating gives $E[X]=\mu$, $\mathrm{Var}[X]=\sigma^2$ and $E[(X-\mu)^4]=3\sigma^4$; the series $e^{t^2/2}=\sum_k\tfrac{t^{2k}}{2^kk!}$ gives $E[Z^{2k}]=\tfrac{(2k)!}{2^kk!}$.
 
@@ -161,33 +194,77 @@ Write $q=1-p$.
 > - **$U(a,b)$:** $M=\dfrac{e^{tb}-e^{ta}}{t(b-a)}=\sum_{m\ge0}\dfrac{t^m}{m!}\cdot\dfrac{b^{m+1}-a^{m+1}}{(m+1)(b-a)}$, so $E[X^m]=\dfrac{b^m+b^{m-1}a+\dots+a^m}{m+1}$.
 
 > [!verify] Two slips in the handwritten Week 3 page (both corrected here)
-> **(1) The uniform series (p.3).** The page divides $b^m+b^{m-1}a+\dots+ba^{m-1}+a^m$ by $m$ and marks it "this is $E(X^n)$". The sum has $m+1$ terms and the correct denominator is $m+1$: the page's version is undefined for $m=0$ and gives $a+b$ instead of $\tfrac{a+b}2$ for $m=1$ (symbolic check: the Taylor coefficients of $M$ give $\tfrac{a+b}2,\ \tfrac{a^2+ab+b^2}3,\ \tfrac{(a+b)(a^2+b^2)}4$ for $m=1,2,3$). **(2) The normal MGF (p.5).** The affine-rule example ends with $M_Y(t)=e^{t\mu}e^{-(\sigma t)^2/2}=e^{t\mu-\sigma^2t^2/2}$ for $Y=\sigma X+\mu$; the exponent must be **$+\sigma^2t^2/2$** (as the page itself found for $N(0,1)$, $e^{+t^2/2}$). For $\mu=1,\sigma=2,t=0.3$: numerical integral $1.61607=e^{\mu t+\sigma^2t^2/2}$, whereas the page's sign would give $1.1275<e^{\mu t}=1.3499$, impossible by Jensen's inequality ($E[e^{tY}]\ge e^{tE[Y]}$).
+> - **(1) The uniform series (p.3).** The page divides $b^m+b^{m-1}a+\dots+ba^{m-1}+a^m$ by $m$ and marks it "this is $E(X^n)$".
+> - The sum has $m+1$ terms and the correct denominator is $m+1$: the page's version is undefined for $m=0$ and gives $a+b$ instead of $\tfrac{a+b}2$ for $m=1$ (symbolic check: the Taylor coefficients of $M$ give $\tfrac{a+b}2,\ \tfrac{a^2+ab+b^2}3,\ \tfrac{(a+b)(a^2+b^2)}4$ for $m=1,2,3$).
+> - **(2) The normal MGF (p.5).** The affine-rule example ends with $M_Y(t)=e^{t\mu}e^{-(\sigma t)^2/2}=e^{t\mu-\sigma^2t^2/2}$ for $Y=\sigma X+\mu$; the exponent must be **$+\sigma^2t^2/2$** (as the page itself found for $N(0,1)$, $e^{+t^2/2}$).
+> - For $\mu=1,\sigma=2,t=0.3$: numerical integral $1.61607=e^{\mu t+\sigma^2t^2/2}$, whereas the page's sign would give $1.1275<e^{\mu t}=1.3499$, impossible by Jensen's inequality ($E[e^{tY}]\ge e^{tE[Y]}$).
 
 ### 3.2 The geometric convention (lecture versus PR03)
 > [!verify] Failures here, trials in PR03
-> The Week 2 and Week 3 notes define $\mathrm{Geom}(p)$ by $P[X=k]=(1-p)^kp$ for $k=0,1,2,\dots$ (the number of **failures** before the first success; mean $q/p$, variance $q/p^2$, MGF $\dfrac p{1-qe^t}$, Homework 3 Q5). The typed class notes of 2 Sep that PR03 follows count **trials**, $P[X=n]=q^{n-1}p$ ($n\ge1$), with mean $1/p$ and MGF $\dfrac{pe^t}{1-qe^t}$ (derived above). They are related by $X_{\rm trials}=1+X_{\rm fail}$, so $M_{\rm trials}(t)=e^tM_{\rm fail}(t)$ (checked: both means give $1/p$ and $q/p$). **Read the support before using a formula.** The thermal-oscillator occupation of [[Thermal Harmonic Oscillator]] is Geometric in the failures convention.
+> - The Week 2 and Week 3 notes define $\mathrm{Geom}(p)$ by $P[X=k]=(1-p)^kp$ for $k=0,1,2,\dots$ (the number of **failures** before the first success; mean $q/p$, variance $q/p^2$, MGF $\dfrac p{1-qe^t}$, Homework 3 Q5).
+> - The typed class notes of 2 Sep that PR03 follows count **trials**, $P[X=n]=q^{n-1}p$ ($n\ge1$), with mean $1/p$ and MGF $\dfrac{pe^t}{1-qe^t}$ (derived above).
+> - They are related by $X_{\rm trials}=1+X_{\rm fail}$, so $M_{\rm trials}(t)=e^tM_{\rm fail}(t)$ (checked: both means give $1/p$ and $q/p$).
+> - **Read the support before using a formula.** The thermal-oscillator occupation of [[Thermal Harmonic Oscillator]] is Geometric in the failures convention.
 
 ### 3.3 Homework, week 3
 <span class="scope-taught">taught</span> *[[Week3_notes.pdf#page=6|handwritten p.6, "HW3 Problems"]]; solutions are mine, all checked in `scripts/pr_numbers.py`*
 
 > [!example] Q1 Median and mode of $U(a,b)$ and Expo$(\lambda)$
-> $U(a,b)$: $F(c)=\frac{c-a}{b-a}=\tfrac12\Rightarrow$ **median $\frac{a+b}2$**; $f=\frac1{b-a}$ is constant on $[a,b]$, so it is maximal everywhere there: **every point of $[a,b]$ is a mode**. Expo$(\lambda)$: $1-e^{-\lambda c}=\tfrac12\Rightarrow$ **median $\frac{\ln2}\lambda$**; $f=\lambda e^{-\lambda x}$ is strictly decreasing, largest as $x\to0^+$: **mode $0$** (with the convention $f(0)=\lambda$). Mean $\tfrac1\lambda>$ median $\tfrac{0.693}\lambda>$ mode $0$.
+> - $U(a,b)$: $F(c)=\frac{c-a}{b-a}=\tfrac12\Rightarrow$ **median $\frac{a+b}2$**; $f=\frac1{b-a}$ is constant on $[a,b]$, so it is maximal everywhere there: **every point of $[a,b]$ is a mode**.
+> - Expo$(\lambda)$: $1-e^{-\lambda c}=\tfrac12\Rightarrow$ **median $\frac{\ln2}\lambda$**; $f=\lambda e^{-\lambda x}$ is strictly decreasing, largest as $x\to0^+$: **mode $0$** (with the convention $f(0)=\lambda$).
+> - Mean $\tfrac1\lambda>$ median $\tfrac{0.693}\lambda>$ mode $0$.
 
 > [!example] Q2 Pareto$(a)$, $f(x)=a/x^{a+1}$ for $x\ge1$
-> $F(x)=\int_1^xat^{-a-1}\mathrm dt=1-x^{-a}$, so $F(c)=\tfrac12\Rightarrow$ **median $2^{1/a}$** ($1.4142$ for $a=2$, $2$ for $a=1$). $f$ is strictly decreasing on $[1,\infty)$, so the maximum is at the boundary: **mode $1$**, $f(1)=a$. For $a>1$ the mean is $\frac a{a-1}$ ($2$ for $a=2$): mean $>$ median $>$ mode.
+> - $F(x)=\int_1^xat^{-a-1}\mathrm dt=1-x^{-a}$, so $F(c)=\tfrac12\Rightarrow$ **median $2^{1/a}$** ($1.4142$ for $a=2$, $2$ for $a=1$).
+> - $f$ is strictly decreasing on $[1,\infty)$, so the maximum is at the boundary: **mode $1$**, $f(1)=a$. For $a>1$ the mean is $\frac a{a-1}$ ($2$ for $a=2$): mean $>$ median $>$ mode.
 
 > [!example] Q3 Skewness of Expo$(\lambda)$
-> With $\mu=\sigma=\frac1\lambda$ and $E[X^k]=k!/\lambda^k$: $E[(X-\mu)^3]=E[X^3]-3\mu E[X^2]+3\mu^2E[X]-\mu^3=\frac{6-6+3-1}{\lambda^3}=\frac2{\lambda^3}$, so $\gamma_1=\dfrac{2/\lambda^3}{1/\lambda^3}=\boxed{2}$. **Positive** because the density has a long right tail: rare large values dominate the cubed deviations. **Independent of $\lambda$** because $\lambda$ only rescales the axis ($X=W/\lambda$ with $W\sim\mathrm{Expo}(1)$) and the standardised variable $(X-\mu)/\sigma=W-1$ does not contain $\lambda$: skewness is invariant under positive scaling. (Checked: $2.000000$ for $\lambda=0.5,1,3$; excess kurtosis $6$.)
+> - With $\mu=\sigma=\frac1\lambda$ and $E[X^k]=k!/\lambda^k$: $E[(X-\mu)^3]=E[X^3]-3\mu E[X^2]+3\mu^2E[X]-\mu^3=\frac{6-6+3-1}{\lambda^3}=\frac2{\lambda^3}$, so
+>
+>   $$
+>   \begin{aligned}
+>   \gamma_1&=\dfrac{2/\lambda^3}{1/\lambda^3}\\
+>   &=\boxed{2}
+>   \end{aligned}.
+>   $$
+> - **Positive** because the density has a long right tail: rare large values dominate the cubed deviations.
+> - **Independent of $\lambda$** because $\lambda$ only rescales the axis ($X=W/\lambda$ with $W\sim\mathrm{Expo}(1)$) and the standardised variable $(X-\mu)/\sigma=W-1$ does not contain $\lambda$: skewness is invariant under positive scaling. (Checked: $2.000000$ for $\lambda=0.5,1,3$; excess kurtosis $6$.)
 
 > [!example] Q4 (postponed to the next homework) Two dice
 > *(set again as Homework 4 Q4; see also its convolution reading in [[PR07 Sums of Independent Variables Covariance and Correlation]] §6)*
-> $X,Y$ independent fair dice: $M_{X+Y}(t)=M_X(t)M_Y(t)=\Big(\frac16\sum_{k=1}^6e^{kt}\Big)^2=\frac1{36}\sum_{s=2}^{12}c_se^{st}$ with $c_s=1,2,3,4,5,6,5,4,3,2,1$ the numbers of ways to roll $s$. Check: $M'(0)=7$, $\mathrm{Var}=M''(0)-49=\tfrac{35}6=5.833$.
+> $X,Y$ independent fair dice: $M_{X+Y}(t)=M_X(t)M_Y(t)=\Big(\frac16\sum_{k=1}^6e^{kt}\Big)^2=\frac1{36}\sum_{s=2}^{12}c_se^{st}$ with $c_s=1,2,3,4,5,6,5,4,3,2,1$ the numbers of ways to roll $s$.
+>
+> Check: $M'(0)=7$,
+>
+> $$
+> \begin{aligned}
+> \mathrm{Var}&=M''(0)-49\\
+> &=\tfrac{35}6\\
+> &=5.833
+> \end{aligned}.
+> $$
 
 > [!example] Q5 The geometric mean and variance via the MGF
-> $M(t)=\sum_{k\ge0}e^{tk}q^kp=\dfrac p{1-qe^t}$ for $qe^t<1$. $M'(t)=\dfrac{pqe^t}{(1-qe^t)^2}$, so $M'(0)=\dfrac{pq}{p^2}=\dfrac qp$. $M''(t)=\dfrac{pqe^t(1+qe^t)}{(1-qe^t)^3}$, so $M''(0)=\dfrac{pq(1+q)}{p^3}=\dfrac{q(1+q)}{p^2}$ and $\mathrm{Var}=\dfrac{q(1+q)}{p^2}-\dfrac{q^2}{p^2}=\dfrac q{p^2}$ ✓ (symbolic check).
+> - $M(t)=\sum_{k\ge0}e^{tk}q^kp=\dfrac p{1-qe^t}$ for $qe^t<1$.
+> - $M'(t)=\dfrac{pqe^t}{(1-qe^t)^2}$, so
+>
+>   $$
+>   \begin{aligned}
+>   M'(0)&=\dfrac{pq}{p^2}\\
+>   &=\dfrac qp
+>   \end{aligned}.
+>   $$
+> - $M''(t)=\dfrac{pqe^t(1+qe^t)}{(1-qe^t)^3}$, so $M''(0)=\dfrac{pq(1+q)}{p^3}=\dfrac{q(1+q)}{p^2}$ and $\mathrm{Var}=\dfrac{q(1+q)}{p^2}-\dfrac{q^2}{p^2}=\dfrac q{p^2}$ ✓ (symbolic check).
 
 > [!example] Q6 The MGF of the folded normal $Y=|Z|$ in two integrals
-> **From the pdf of $Y$** ($f_Y(y)=\frac2{\sqrt{2\pi}}e^{-y^2/2}$, $y\ge0$): $M_Y(t)=\displaystyle\int_0^\infty e^{ty}\,\frac2{\sqrt{2\pi}}e^{-y^2/2}\mathrm dy$. **From the pdf of $Z$ by LOTUS:** $M_Y(t)=E[e^{t|Z|}]=\displaystyle\int_{-\infty}^\infty e^{t|z|}\frac1{\sqrt{2\pi}}e^{-z^2/2}\mathrm dz$. They agree because the integrand is even. 🔵 **Closed form:** $2\int_0^\infty e^{ty}\varphi(y)\mathrm dy=2e^{t^2/2}\int_0^\infty\varphi(y-t)\mathrm dy=\boxed{2e^{t^2/2}\Phi(t)}$; at $t=0.7$ both integrals and the formula give $1.936967$; at $t=0$ it gives $1$ ✓. The MGF exists for **every** $t$ (it is not $e^{t^2/2}$, which would be the MGF of $Z$).
+> - **From the pdf of $Y$** ($f_Y(y)=\frac2{\sqrt{2\pi}}e^{-y^2/2}$, $y\ge0$):
+>
+>   $$
+>   M_Y(t)=\displaystyle\int_0^\infty e^{ty}\,\frac2{\sqrt{2\pi}}e^{-y^2/2}\mathrm dy.
+>   $$
+> - **From the pdf of $Z$ by LOTUS:** $M_Y(t)=E[e^{t|Z|}]=\displaystyle\int_{-\infty}^\infty e^{t|z|}\frac1{\sqrt{2\pi}}e^{-z^2/2}\mathrm dz$.
+> - They agree because the integrand is even. 🔵 **Closed form:** $2\int_0^\infty e^{ty}\varphi(y)\mathrm dy=2e^{t^2/2}\int_0^\infty\varphi(y-t)\mathrm dy=\boxed{2e^{t^2/2}\Phi(t)}$; at $t=0.7$ both integrals and the formula give $1.936967$; at $t=0$ it gives $1$ ✓.
+> - The MGF exists for **every** $t$ (it is not $e^{t^2/2}$, which would be the MGF of $Z$).
 
 ## 4. Applications of MGFs
 <span class="scope-extra-book">extra · book</span> *AI notes §2.4*
@@ -212,7 +289,9 @@ Write $q=1-p$.
 > [!key] Markov and Chebyshev
 > - **Markov:** $X\ge0$, $a>0$: $P[X\ge a]\le\dfrac{E[X]}a$ (since $a\mathbf 1\{X\ge a\}\le X$).
 > - **Chebyshev:** $P\big[|X-\mu|\ge k\sigma\big]\le\dfrac1{k^2}$ (Markov applied to $(X-\mu)^2$ and $a=k^2\sigma^2$).
-> They hold for every distribution with the needed moments, and are therefore loose. For $k=2$ the bound is $0.25$ against the true tail probabilities $0.0455$ (normal) and $0.0498$ (Exp$(1)$); for $k=3$: $0.111$ against $0.0027$ and $0.0183$. Markov for Exp$(1)$ at $a=3$: $\tfrac13$ against $e^{-3}=0.0498$.
+> - They hold for every distribution with the needed moments, and are therefore loose.
+> - For $k=2$ the bound is $0.25$ against the true tail probabilities $0.0455$ (normal) and $0.0498$ (Exp$(1)$); for $k=3$: $0.111$ against $0.0027$ and $0.0183$.
+> - Markov for Exp$(1)$ at $a=3$: $\tfrac13$ against $e^{-3}=0.0498$.
 
 > [!key] Weak law of large numbers
 > If $X_1,X_2,\dots$ are independent with the same mean $\mu$ and variance $\sigma^2$, and $\bar X_n=\tfrac1n\sum X_i$, then $E[\bar X_n]=\mu$, $\mathrm{Var}[\bar X_n]=\sigma^2/n$ (PR04 §6), and by Chebyshev
@@ -234,7 +313,9 @@ Write $q=1-p$.
 *Figure PR6.2. A: standardised sums of $n$ iid Exp$(1)$ variables (Gamma$(n,1)$ densities) against the standard normal. B: the largest gap between the exact cdf and $\Phi$ falls like $1/\sqrt n$ and follows the leading Edgeworth term $\gamma_1/(6\sqrt{2\pi n})$ with $\gamma_1=2$ (🔵).*
 
 > [!example] Using the CLT: the normal approximation to a binomial
-> $X\sim$ Bin$(n,p)$ is a sum of $n$ Bernoulli variables, so $X\approx N(np,\,npq)$. Since $X$ is integer-valued, use the **continuity correction** $P[X\le k]\approx\Phi\Big(\dfrac{k+\frac12-np}{\sqrt{npq}}\Big)$. Bin$(30,0.3)$, $P[X\le10]$: exact $0.7304$; corrected $\Phi\big(\tfrac{10.5-9}{2.51}\big)=0.7250$; uncorrected $0.6548$. Bin$(100,0.5)$, $P[X\le45]$: exact $0.18410$, corrected $0.18406$, uncorrected $0.1587$. Poisson$(100)$, $P[X\le90]$: exact $0.1714$, corrected normal $0.1711$.
+> - $X\sim$ Bin$(n,p)$ is a sum of $n$ Bernoulli variables, so $X\approx N(np,\,npq)$. Since $X$ is integer-valued, use the **continuity correction** $P[X\le k]\approx\Phi\Big(\dfrac{k+\frac12-np}{\sqrt{npq}}\Big)$.
+> - Bin$(30,0.3)$, $P[X\le10]$: exact $0.7304$; corrected $\Phi\big(\tfrac{10.5-9}{2.51}\big)=0.7250$; uncorrected $0.6548$.
+> - Bin$(100,0.5)$, $P[X\le45]$: exact $0.18410$, corrected $0.18406$, uncorrected $0.1587$. Poisson$(100)$, $P[X\le90]$: exact $0.1714$, corrected normal $0.1711$.
 
 > [!pitfall] The CLT needs a finite variance
 > For Cauchy variables the sample mean has the **same** Cauchy distribution for every $n$ (its MGF does not exist), so neither the law of large numbers nor the CLT applies (Figure PR6.1 B). Likewise Pareto with $\alpha\le2$.
@@ -349,16 +430,35 @@ Write $q=1-p$.
 
 > [!key] Jensen (Week 6 p.2)
 > If $g''\ge0$ (convex), $E(g(X))\ge g(E(X))$. **Proof:** the graph lies above its tangent at $\mu=E(X)$: $g(x)\ge g(\mu)+g'(\mu)(x-\mu)$; take expectations (if $Y\ge X$ then $E Y\ge E X$): $E g(X)\ge g(\mu)+g'(\mu)\cdot0$. Example $g(x)=x^2$: $E(X^2)-(EX)^2=\mathrm{Var}X\ge0$.
-> **Markov's proof in the lecture:** reduce to $a=1$ via $X/a$; $Y=\mathbf 1\{X\ge1\}\le X$, so $P(X\ge1)=E(Y)\le E(X)$. **Chebyshev** (p.3) in the form $P\big(|\tfrac{X-\mu}\sigma|\ge a\big)\le\tfrac1{a^2}$: Markov on $Y=(X-\mu)^2/\sigma^2$, $E(Y)=1$. **WLLN** (pp.3–4): $\mathrm{Var}\bar X_n=\sigma^2/n$, so $P(|\bar X_n-\mu|\ge\varepsilon)\le\sigma^2/n\varepsilon^2\to0$ by the sandwich theorem: $\bar X_n\to\mu$ **in probability**. **Strong law** (p.4, without proof): $\bar X_n\to\mu$ **with probability 1**: $\lim_n\bar X_n(x)=\mu$ for all outcomes $x$ outside a set $B$ with $P(B)=0$.
+> - **Markov's proof in the lecture:** reduce to $a=1$ via $X/a$; $Y=\mathbf 1\{X\ge1\}\le X$, so $P(X\ge1)=E(Y)\le E(X)$.
+> - **Chebyshev** (p.3) in the form $P\big(|\tfrac{X-\mu}\sigma|\ge a\big)\le\tfrac1{a^2}$: Markov on $Y=(X-\mu)^2/\sigma^2$, $E(Y)=1$.
+> - **WLLN** (pp.3–4): $\mathrm{Var}\bar X_n=\sigma^2/n$, so $P(|\bar X_n-\mu|\ge\varepsilon)\le\sigma^2/n\varepsilon^2\to0$ by the sandwich theorem: $\bar X_n\to\mu$ **in probability**.
+> - **Strong law** (p.4, without proof): $\bar X_n\to\mu$ **with probability 1**: $\lim_n\bar X_n(x)=\mu$ for all outcomes $x$ outside a set $B$ with $P(B)=0$.
 
 > [!proof] Proof · The lecture's proof of the CLT (Week 7 pp.1–3)
 > **Lemma** (proof skipped): if $M_{Z_n}(t)\to M_Z(t)$ for all $t$, then $F_{Z_n}(x)\to F_Z(x)$ at every continuity point of $F_Z$.
 > WLOG $\mu=0$, $\sigma=1$ (replace $X_i$ by $(X_i-\mu)/\sigma$). Then $\frac{\bar X_n-\mu}{\sigma/\sqrt n}=\frac1{\sqrt n}\sum X_i$ and its MGF is $M(t/\sqrt n)^n$. Let $L(t)=\ln M(t)$: $L(0)=0$, $L'(0)=M'(0)/M(0)=0$, $L''(0)=\frac{M''(0)}{M(0)}-\frac{M'(0)^2}{M(0)^2}=1$. It suffices that $nL(t/\sqrt n)\to t^2/2$. With $y=1/\sqrt n$, two applications of l'Hôpital ($0/0$ each time, since $L(0)=L'(0)=0$):
-> $$\lim_{y\to0}\frac{L(ty)}{y^2}=\lim_{y\to0}\frac{tL'(ty)}{2y}=\lim_{y\to0}\frac{t^2L''(ty)}2=\frac{t^2}2 .$$
+> $$
+> \begin{aligned}
+> \lim_{y\to0}\frac{L(ty)}{y^2}&=\lim_{y\to0}\frac{tL'(ty)}{2y}\\
+> &=\lim_{y\to0}\frac{t^2L''(ty)}2\\
+> &=\frac{t^2}2 .
+> \end{aligned}
+> $$
 > Hence $M(t/\sqrt n)^n\to e^{t^2/2}$, the $N(0,1)$ MGF. (Same result as §5's Taylor proof; this route avoids the $o(\cdot)$ bookkeeping.)
 > **Corollary:** for large $n$, $\bar X_n$ is approximately $N(\mu,\sigma^2/n)$ — "we don't make a precise assertion".
 
 > [!example] The two lecture examples, with the exact answers
 > **Ex 1.** A fair die is rolled 10 times: $P(30\le\text{sum}\le40)$. $E(X_i)=\tfrac72$, $E(X_i^2)=\tfrac{91}6$, $\mathrm{Var}(X_i)=\tfrac{35}{12}$. With the continuity correction, $P(29.5\le X\le40.5)=P\big(2.95\le\tfrac{\sum X_i}{10}\le4.05\big)=2\Phi\Big(\dfrac{0.55}{\sqrt{35/120}}\Big)-1=2\Phi(1.018)-1=\mathbf{0.6915}$. **Exact** (convolution of 10 dice): **0.6870**; without the continuity correction the CLT gives 0.6455.
-> **Ex 2.** $X_1,\dots,X_{10}$ iid U(0,1): $P(\sum X_i>6)=P\Big(\dfrac{\bar X-0.5}{\sqrt{1/120}}>\dfrac{0.1}{\sqrt{1/120}}\Big)=1-\Phi(\sqrt{1.2})=\mathbf{0.1367}$. **Exact** (Irwin–Hall): **0.1389**.
+> **Ex 2.** $X_1,\dots,X_{10}$ iid U(0,1):
+>
+> $$
+> \begin{aligned}
+> P(\sum X_i>6)&=P\Big(\dfrac{\bar X-0.5}{\sqrt{1/120}}>\dfrac{0.1}{\sqrt{1/120}}\Big)\\
+> &=1-\Phi(\sqrt{1.2})\\
+> &=\mathbf{0.1367}
+> \end{aligned}.
+> $$
+>
+> **Exact** (Irwin–Hall): **0.1389**.
 

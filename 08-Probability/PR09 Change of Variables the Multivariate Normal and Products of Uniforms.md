@@ -18,7 +18,10 @@ tags: [subject/probability, type/chapter, taught, extra/beyond, src/lecture-note
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!warning] Scope of this chapter
-> **Added 2026-11-12.** New sources: **Week 4 notes** ([[Week4_notes.pdf]], 4 pages: Homework 4 and "Summary of Lectures Week 4"), **Week 5 notes** ([[Week5_notes.pdf]], 9 pages: Homework 5 on pp. 1–2, "Summary of Week 5 Lectures" on pp. 3–9) and **Homework 6** ([[hw6_edited.pdf]], one handwritten page, three problems); all read from the page images this session. Most of what they contain is **already in the vault**: Homework 4 is [[PR07 Sums of Independent Variables Covariance and Correlation]] §3–§6 (convolution, $E|X-Y|$, $\operatorname{Var}(\sum c_iX_i)=c^{\mathsf T}Ac$, $|\rho|\le1$, the two dice); the Week 5 covariance matrix, the two proofs of $|\rho|\le1$, the min/max lemma, Homework 5 Q2 and the multinomial are PR07 §5 and [[PR08 Order Statistics and the Multinomial Distribution]]. **What was missing, and is the content of this chapter:** (i) the **marginal / conditional density and Bayes' rule for densities** and the disc and "race" examples of Week 4 (§1); (ii) the **change-of-variables formula**, one variable and $n$ variables with the Jacobian (Week 5; §2); (iii) **Homework 6**: the multivariate normal diagonalised to independent normals (§3), $-\ln U$ and the product of uniforms (§4), the tangent line below a convex graph and Jensen's inequality (§5). So this is a **new chapter** under the new-material rule, and the covered parts are only cross-referenced. Three places where the sheets are ambiguous or inconsistent are marked `[!verify]`.
+> - **Added 2026-11-12.** New sources: **Week 4 notes** ([[Week4_notes.pdf]], 4 pages: Homework 4 and "Summary of Lectures Week 4"), **Week 5 notes** ([[Week5_notes.pdf]], 9 pages: Homework 5 on pp. 1–2, "Summary of Week 5 Lectures" on pp. 3–9) and **Homework 6** ([[hw6_edited.pdf]], one handwritten page, three problems); all read from the page images this session.
+> - Most of what they contain is **already in the vault**: Homework 4 is [[PR07 Sums of Independent Variables Covariance and Correlation]] §3–§6 (convolution, $E|X-Y|$, $\operatorname{Var}(\sum c_iX_i)=c^{\mathsf T}Ac$, $|\rho|\le1$, the two dice); the Week 5 covariance matrix, the two proofs of $|\rho|\le1$, the min/max lemma, Homework 5 Q2 and the multinomial are PR07 §5 and [[PR08 Order Statistics and the Multinomial Distribution]].
+> - **What was missing, and is the content of this chapter:** (i) the **marginal / conditional density and Bayes' rule for densities** and the disc and "race" examples of Week 4 (§1); (ii) the **change-of-variables formula**, one variable and $n$ variables with the Jacobian (Week 5; §2); (iii) **Homework 6**: the multivariate normal diagonalised to independent normals (§3), $-\ln U$ and the product of uniforms (§4), the tangent line below a convex graph and Jensen's inequality (§5).
+> - So this is a **new chapter** under the new-material rule, and the covered parts are only cross-referenced. Three places where the sheets are ambiguous or inconsistent are marked `[!verify]`.
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
 > 🟢 **In syllabus (taught: Week 4–5 lecture summaries and Homework 6)**
@@ -39,7 +42,9 @@ tags: [subject/probability, type/chapter, taught, extra/beyond, src/lecture-note
 > - prove that a tangent line to a strictly convex function lies below its graph and deduce **Jensen's inequality**.
 
 > [!intuition] The one-sentence story
-> A density is a **mass per unit volume**, so when you stretch space by a map $g$, the mass is conserved and the density is divided by the local stretching factor $|\det Dg|$; the only "new" content of a transformation is therefore one number, the Jacobian. For the Gaussian this is the whole story: an **orthogonal** map has stretching factor $1$ and turns the elliptical exponent $(x-\mu)^{\mathsf T}\Sigma^{-1}(x-\mu)$ into a **sum of squares**, which is a product of one-dimensional normal densities, i.e. independence. And $-\ln$ is the map that turns products into sums, so a product of uniforms is the exponential of a sum of exponentials.
+> - A density is a **mass per unit volume**, so when you stretch space by a map $g$, the mass is conserved and the density is divided by the local stretching factor $|\det Dg|$; the only "new" content of a transformation is therefore one number, the Jacobian.
+> - For the Gaussian this is the whole story: an **orthogonal** map has stretching factor $1$ and turns the elliptical exponent $(x-\mu)^{\mathsf T}\Sigma^{-1}(x-\mu)$ into a **sum of squares**, which is a product of one-dimensional normal densities, i.e. independence.
+> - And $-\ln$ is the map that turns products into sums, so a product of uniforms is the exponential of a sum of exponentials.
 
 ![[fig_pr09_change_of_variables.png]]
 *A: uniform on a disc of radius $2$: the marginal is a semicircle, the conditional of $X_2$ given $X_1=1$ is uniform on $\pm\sqrt3$ (§1). B: $X\sim N(\mu,\Sigma)$, $\Sigma=\begin{pmatrix}2&1\\1&2\end{pmatrix}$: rotating onto the eigenvectors gives independent $N(0,3)$ and $N(\sqrt2,1)$ (§3; 2500 samples, $1\sigma$ and $2\sigma$ contours). C: the density $(-\ln u)^{n-1}/(n-1)!$ of $U_1\cdots U_n$ for $n=1,\dots,5$; thin red steps are $3\cdot10^5$ simulated products for $n=5$ (§4). D: tangent lines below $e^x$ and the Jensen gap for $X\in\{0,1.6\}$ (§5). Numbers: `scripts/pr09_numbers.py`; `scripts/fig_pr09.py`.*
@@ -60,10 +65,17 @@ A random vector $X=(X_1,\dots,X_n):S\to\mathbb R^n$ has, "naively speaking", $P(
 > $(X_1,X_2)$ uniform on $\{x_1^2+x_2^2\le R^2\}$: $f=\frac1{\pi R^2}$ there and $0$ outside. Then
 > $$f_{X_1}(x)=\int_{-\sqrt{R^2-x^2}}^{\sqrt{R^2-x^2}}\frac{\mathrm dy}{\pi R^2}=\frac{2\sqrt{R^2-x^2}}{\pi R^2}=\frac{2}{\pi R}\sqrt{1-\Big(\frac xR\Big)^2},\qquad|x|\le R,$$
 > a **semicircle** (it integrates to $\frac2{\pi R}\cdot R\cdot\frac\pi2=1$). Not uniform: the disc is thicker through the middle. The **conditional** is $f_{X_2\mid X_1}(y\mid x)=\dfrac{1/(\pi R^2)}{2\sqrt{R^2-x^2}/(\pi R^2)}=\dfrac1{2\sqrt{R^2-x^2}}$, i.e. **uniform on the vertical chord** $|y|\le\sqrt{R^2-x^2}$.
-> *Numbers* ($R=2$, `pr09_numbers.py`): the marginal integrates to $1.000000$; $P(|X_1|<1)=\frac{\sqrt3}{2\pi}+\frac13=0.608998$ by the marginal, $0.609378$ by simulation ($2\cdot10^6$ points); at $x=1$ the chord is $\pm1.7321$ with density $0.28868$ (simulation: range $[-1.734,1.736]$, mean $0.008$); Bayes' rule at $(x,y)=(1,0.5)$: $f(y|x)f(x)/f(y)=0.258199=f(x|y)=1/(2\sqrt{R^2-y^2})$. This is the "uncorrelated but dependent" disc of [[PR07 Sums of Independent Variables Covariance and Correlation]] §1: dependence is visible in the conditional (the chord length depends on $x$).
+> *Numbers* ($R=2$, `pr09_numbers.py`): the marginal integrates to $1.000000$; $P(|X_1|<1)=\frac{\sqrt3}{2\pi}+\frac13=0.608998$ by the marginal, $0.609378$ by simulation ($2\cdot10^6$ points); at $x=1$ the chord is $\pm1.7321$ with density $0.28868$ (simulation: range $[-1.734,1.736]$, mean $0.008$); Bayes' rule at $(x,y)=(1,0.5)$:
+>
+> $$
+> f(y|x)f(x)/f(y)=0.258199=f(x|y)=1/(2\sqrt{R^2-y^2}).
+> $$
+>
+> This is the "uncorrelated but dependent" disc of [[PR07 Sums of Independent Variables Covariance and Correlation]] §1: dependence is visible in the conditional (the chord length depends on $x$).
 
 > [!verify] The constant in the sheet's last line
-> The sheet writes the middle expression $\frac{2\sqrt{R^2-x_1^2}}{\pi R^2}$ correctly and then simplifies it to a line that, as I read the handwriting, has $\frac2\pi\sqrt{1-(x_1/R)^2}$ with the factor $\frac1R$ missing or unclear. The correct simplification is $\frac2{\pi R}\sqrt{1-(x_1/R)^2}$ (the version with $R=1$ is the sheet's). Check against the file.
+> - The sheet writes the middle expression $\frac{2\sqrt{R^2-x_1^2}}{\pi R^2}$ correctly and then simplifies it to a line that, as I read the handwriting, has $\frac2\pi\sqrt{1-(x_1/R)^2}$ with the factor $\frac1R$ missing or unclear.
+> - The correct simplification is $\frac2{\pi R}\sqrt{1-(x_1/R)^2}$ (the version with $R=1$ is the sheet's). Check against the file.
 
 > [!example] Week 4's "Example 2": a race of two clocks 🔵 (the label on the sheet is wrong)
 > The sheet states *"If $X_1\sim\mathrm{Pois}(\lambda_1)$, $X_2\sim\mathrm{Pois}(\lambda_2)$ are independent, find $P(X_1<X_2)$"*, and the worked answer integrates $\int_0^\infty\!\int_{x_1}^\infty\lambda_1e^{-\lambda_1x_1}\lambda_2e^{-\lambda_2x_2}\,\mathrm dx_2\,\mathrm dx_1=\frac{\lambda_1}{\lambda_1+\lambda_2}$. Those are **exponential densities**, so the computation solves the problem for $X_i\sim\mathrm{Expo}(\lambda_i)$: condition on $X_1=x$ and use the survival function, $P(X_1<X_2)=\int_0^\infty f_{X_1}(x)\,P(X_2>x)\,\mathrm dx=\int_0^\infty\lambda_1e^{-(\lambda_1+\lambda_2)x}\mathrm dx=\frac{\lambda_1}{\lambda_1+\lambda_2}$ (the probability that the faster-rate clock rings first; compare "$\min\sim\mathrm{Expo}(\lambda_1+\lambda_2)$" in PR08 §3).
@@ -119,18 +131,37 @@ Let $Y=OX$ with $O$ an $n\times n$ matrix, $O^{-1}=O^{\mathsf T}$, and $O\Sigma 
 > a product of $N(\mu_i',\lambda_i)$ densities. A joint pdf that factorises means the coordinates are **independent** (§1). $\square$
 
 > [!verify] Notation on the sheet: two different "$\sigma_i^2$"
-> The sheet calls the variances of the $X_i$ "$\sigma_i^2$" (so $\Sigma_{ii}=\sigma_i^2$) **and** writes the diagonal matrix $O\Sigma O^{\mathsf T}=\operatorname{diag}(\sigma_1^2,\dots,\sigma_n^2)$ and the conclusion "$Y_i\sim N(\mu_i',\sigma_i^2)$". These are not the same numbers: the diagonal entries are the **eigenvalues** of $\Sigma$, not the variances of the $X_i$. Example below: $\operatorname{Var}X_i=2,2$ but $\operatorname{Var}Y_i=3,1$ (only the **trace** $\operatorname{tr}\Sigma=\sum\lambda_i$ is preserved). I use $\lambda_i$ for the second set.
+> - The sheet calls the variances of the $X_i$ "$\sigma_i^2$" (so $\Sigma_{ii}=\sigma_i^2$) **and** writes the diagonal matrix $O\Sigma O^{\mathsf T}=\operatorname{diag}(\sigma_1^2,\dots,\sigma_n^2)$ and the conclusion "$Y_i\sim N(\mu_i',\sigma_i^2)$".
+> - These are not the same numbers: the diagonal entries are the **eigenvalues** of $\Sigma$, not the variances of the $X_i$.
+> - Example below: $\operatorname{Var}X_i=2,2$ but $\operatorname{Var}Y_i=3,1$ (only the **trace** $\operatorname{tr}\Sigma=\sum\lambda_i$ is preserved).
+> - I use $\lambda_i$ for the second set.
 
 > [!example] A worked case 🔵: $\Sigma=\begin{pmatrix}2&1\\1&2\end{pmatrix}$, $\mu=(1,-1)$
-> Eigenvalues $3$ and $1$ with eigenvectors $\frac1{\sqrt2}(1,1)$ and $\frac1{\sqrt2}(1,-1)$, so $O=\frac1{\sqrt2}\begin{pmatrix}1&1\\1&-1\end{pmatrix}$, $O\Sigma O^{\mathsf T}=\operatorname{diag}(3,1)$, $\det\Sigma=3=3\cdot1$, $\mu'=O\mu=(0,\sqrt2)$. So $Y_1=\frac{X_1+X_2}{\sqrt2}\sim N(0,3)$ and $Y_2=\frac{X_1-X_2}{\sqrt2}\sim N(\sqrt2,1)$, independent. *Checks* (`pr09_numbers.py`): the largest of $1000$ random differences $|f_X(x)-\prod_if_{Y_i}((Ox)_i)|$ is $4\cdot10^{-17}$ (the pdf identity holds to rounding); simulation ($2\cdot10^6$): sample covariance of $Y$ is $\begin{pmatrix}2.996&0.003\\0.003&0.999\end{pmatrix}$, correlation $0.0015$; Kolmogorov distances to $N(0,3)$ and $N(\sqrt2,1)$ are $0.0011$ and $0.0013$. A $3\times3$ case, $\Sigma=\begin{pmatrix}3&1&0.5\\1&2&-0.7\\0.5&-0.7&1.5\end{pmatrix}$, has eigenvalues $0.5801,\,2.3,\,3.6199$ (all positive, so positive definite) and $O\Sigma O^{\mathsf T}$ is diagonal.
+> - Eigenvalues $3$ and $1$ with eigenvectors $\frac1{\sqrt2}(1,1)$ and $\frac1{\sqrt2}(1,-1)$, so $O=\frac1{\sqrt2}\begin{pmatrix}1&1\\1&-1\end{pmatrix}$, $O\Sigma O^{\mathsf T}=\operatorname{diag}(3,1)$, $\det\Sigma=3=3\cdot1$,
+>
+>   $$
+>   \begin{aligned}
+>   \mu'&=O\mu\\
+>   &=(0,\sqrt2)
+>   \end{aligned}.
+>   $$
+> - So $Y_1=\frac{X_1+X_2}{\sqrt2}\sim N(0,3)$ and $Y_2=\frac{X_1-X_2}{\sqrt2}\sim N(\sqrt2,1)$, independent.
+> - *Checks* (`pr09_numbers.py`): the largest of $1000$ random differences $|f_X(x)-\prod_if_{Y_i}((Ox)_i)|$ is $4\cdot10^{-17}$ (the pdf identity holds to rounding); simulation ($2\cdot10^6$): sample covariance of $Y$ is $\begin{pmatrix}2.996&0.003\\0.003&0.999\end{pmatrix}$, correlation $0.0015$; Kolmogorov distances to $N(0,3)$ and $N(\sqrt2,1)$ are $0.0011$ and $0.0013$.
+> - A $3\times3$ case, $\Sigma=\begin{pmatrix}3&1&0.5\\1&2&-0.7\\0.5&-0.7&1.5\end{pmatrix}$, has eigenvalues $0.5801,\,2.3,\,3.6199$ (all positive, so positive definite) and $O\Sigma O^{\mathsf T}$ is diagonal.
 
-**Geometry.** The level sets of $f_X$ are the ellipses $(x-\mu)^{\mathsf T}\Sigma^{-1}(x-\mu)=c$; their **axes are the eigenvectors** and the semi-axes are $\sqrt{c\lambda_i}$. $O$ is the rotation that lines these axes up with the coordinate axes (panel B of the figure); in the new coordinates the ellipse is $\sum(y_i-\mu_i')^2/\lambda_i=c$, with no tilt, which is exactly independence. For $\Sigma=\begin{pmatrix}1&\rho\\\rho&1\end{pmatrix}$ the eigenvalues are $1\pm\rho$: at $\rho=0.8$ the axis lengths are in the ratio $\sqrt{1.8/0.2}=3$.
+- **Geometry.** The level sets of $f_X$ are the ellipses $(x-\mu)^{\mathsf T}\Sigma^{-1}(x-\mu)=c$; their **axes are the eigenvectors** and the semi-axes are $\sqrt{c\lambda_i}$.
+- $O$ is the rotation that lines these axes up with the coordinate axes (panel B of the figure); in the new coordinates the ellipse is $\sum(y_i-\mu_i')^2/\lambda_i=c$, with no tilt, which is exactly independence.
+- For $\Sigma=\begin{pmatrix}1&\rho\\\rho&1\end{pmatrix}$ the eigenvalues are $1\pm\rho$: at $\rho=0.8$ the axis lengths are in the ratio $\sqrt{1.8/0.2}=3$.
 
 > [!connection] Why the eigenvalues must be $\ge0$ (the second proof of $|\rho|\le1$, Week 5)
-> Week 5 shows $a^{\mathsf T}\Sigma a=\operatorname{Var}(\sum a_iX_i)\ge0$ for all $a$, so every eigenvalue is $\ge0$ (take $a=O^{\mathsf T}e_i$): the covariance matrix is **positive semidefinite**; for $2\times2$ this is $\operatorname{cov}^2\le\operatorname{Var}X\operatorname{Var}Y$, i.e. $|\rho|\le1$ ([[PR07 Sums of Independent Variables Covariance and Correlation]] §5). The same fact shows what "positive definite" buys here: **no zero eigenvalue**, so $\det\Sigma>0$, $\Sigma^{-1}$ exists and the pdf above makes sense. Numbers: $\operatorname{Var}X=4,\operatorname{Var}Y=9$: $\operatorname{Cov}=3$ ($\rho=0.5$) gives eigenvalues $2.5949,\,10.4051$; $\operatorname{Cov}=6$ ($\rho=1$, $Y=1.5X$) gives $0,\,13$ (degenerate: the distribution lives on a line); $\operatorname{Cov}=7$ ($\rho=1.1667$) gives $-0.933,\,13.933$: not a covariance matrix. The instructor's remark that the same diagonalisation underlies "observables are Hermitian operators" in quantum mechanics (real eigenvalues, an orthonormal eigenbasis; unitary $U$ instead of $O$) is on the Week 5 page ([[QM03 States Operators and Measurement]]).
+> - Week 5 shows $a^{\mathsf T}\Sigma a=\operatorname{Var}(\sum a_iX_i)\ge0$ for all $a$, so every eigenvalue is $\ge0$ (take $a=O^{\mathsf T}e_i$): the covariance matrix is **positive semidefinite**; for $2\times2$ this is $\operatorname{cov}^2\le\operatorname{Var}X\operatorname{Var}Y$, i.e. $|\rho|\le1$ ([[PR07 Sums of Independent Variables Covariance and Correlation]] §5).
+> - The same fact shows what "positive definite" buys here: **no zero eigenvalue**, so $\det\Sigma>0$, $\Sigma^{-1}$ exists and the pdf above makes sense.
+> - Numbers: $\operatorname{Var}X=4,\operatorname{Var}Y=9$: $\operatorname{Cov}=3$ ($\rho=0.5$) gives eigenvalues $2.5949,\,10.4051$; $\operatorname{Cov}=6$ ($\rho=1$, $Y=1.5X$) gives $0,\,13$ (degenerate: the distribution lives on a line); $\operatorname{Cov}=7$ ($\rho=1.1667$) gives $-0.933,\,13.933$: not a covariance matrix.
+> - The instructor's remark that the same diagonalisation underlies "observables are Hermitian operators" in quantum mechanics (real eigenvalues, an orthonormal eigenbasis; unitary $U$ instead of $O$) is on the Week 5 page ([[QM03 States Operators and Measurement]]).
 
 > [!warning] Uncorrelated $\Rightarrow$ independent only here
-> The result says: for **jointly normal** variables, a diagonal covariance matrix gives independence. For general variables $\operatorname{cov}=0$ does *not* imply independence (the disc of §1, $X$ and $X^2$ for $X\sim N(0,1)$; PR07). Independent normal *marginals* do not make a jointly normal vector either; the theorem is about the joint pdf above.
+> - The result says: for **jointly normal** variables, a diagonal covariance matrix gives independence. For general variables $\operatorname{cov}=0$ does *not* imply independence (the disc of §1, $X$ and $X^2$ for $X\sim N(0,1)$; PR07).
+> - Independent normal *marginals* do not make a jointly normal vector either; the theorem is about the joint pdf above.
 
 ## 4. Homework 6, Q2: $-\ln U$ and the product of uniforms #quiz/pr-hw6
 <span class="scope-taught">taught</span> *Source: [[hw6_edited.pdf#page=1|HW6, Q2]]* · <span class="scope-extra-beyond">extra · beyond</span> *Gamma, the density of the product, the moments*
@@ -145,7 +176,9 @@ $$V\sim\mathrm{Gamma}(n,1):\qquad f_V(v)=\frac{v^{n-1}e^{-v}}{(n-1)!},\ v>0$$
 $$\boxed{f_U(u)=f_V(-\ln u)\cdot\frac1u=\frac{(-\ln u)^{n-1}\,u}{(n-1)!}\cdot\frac1u=\frac{(-\ln u)^{n-1}}{(n-1)!},\qquad0<u<1.}$$
 $n=1$ is the uniform density; $n=2$ is $-\ln u$. The density piles up at $0$ (panel C): products of uniforms are small.
 
-*Checks, $n=5$:* $f_U$ integrates to $1.000000$; $f_U(0.01)=18.7401$, histogram $18.7475$; $V$ has mean $4.9971$ and variance $4.9903$ ($=5,5$ for $\mathrm{Gamma}(5,1)$), mgf at $t=0.3$: simulation $5.94356$, $(0.7)^{-5}=5.94990$. **Moments from independence,** $E[U_j^k]=\frac1{k+1}$: $E[U^k]=(k+1)^{-n}$, so $E[U]=2^{-n}=0.03125$ (numeric $0.03125$, simulation $0.03124$), $E[U^2]=3^{-5}=0.004115$ and $\operatorname{Var}U=3^{-n}-4^{-n}=0.003139$ (simulation $0.003123$). For $n=2$, $P(U_1U_2<0.1)=\int_0^{0.1}(-\ln u)\,\mathrm du=0.1(1-\ln0.1)=0.330259$ (simulation $0.329797$).
+- *Checks, $n=5$:* $f_U$ integrates to $1.000000$; $f_U(0.01)=18.7401$, histogram $18.7475$; $V$ has mean $4.9971$ and variance $4.9903$ ($=5,5$ for $\mathrm{Gamma}(5,1)$), mgf at $t=0.3$: simulation $5.94356$, $(0.7)^{-5}=5.94990$.
+- **Moments from independence,** $E[U_j^k]=\frac1{k+1}$: $E[U^k]=(k+1)^{-n}$, so $E[U]=2^{-n}=0.03125$ (numeric $0.03125$, simulation $0.03124$), $E[U^2]=3^{-5}=0.004115$ and $\operatorname{Var}U=3^{-n}-4^{-n}=0.003139$ (simulation $0.003123$).
+- For $n=2$, $P(U_1U_2<0.1)=\int_0^{0.1}(-\ln u)\,\mathrm du=0.1(1-\ln0.1)=0.330259$ (simulation $0.329797$).
 
 ## 5. Homework 6, Q3: the tangent line lies below a convex graph; Jensen #quiz/pr-hw6
 <span class="scope-taught">taught</span> *Source: [[hw6_edited.pdf#page=1|HW6, Q3]]* · <span class="scope-extra-beyond">extra · beyond</span> *Jensen's inequality from the lemma, the quantitative form, examples*
@@ -166,7 +199,17 @@ $n=1$ is the uniform density; $n=2$ is $-\ln u$. The density piles up at $0$ (pa
 > Take $a=\mu=E[X]$ in the lemma and plug in the random variable: $g(X)\ge g(\mu)+g'(\mu)(X-\mu)$. Take expectations: $E[g(X)]\ge g(\mu)+g'(\mu)\,E[X-\mu]=g(\mu)$. Strictness: the inequality is strict wherever $X\ne\mu$. $\square$
 > **Quantitative form.** If $g''\ge m>0$ then $E[g(X)]-g(E[X])\ge\frac m2\operatorname{Var}X$ (use $\frac12g''(\xi)\ge\frac m2$ in the Taylor remainder). Example: $g=e^x$, $X\sim U(0,1)$, $m=1$: bound $\frac1{24}=0.04167$, actual gap $(e-1)-e^{1/2}=0.06956$ (simulation $0.06954$).
 
-*Numbers (`pr09_numbers.py`).* On $[-6,6]$ the gap $g(x)-\text{tangent}(x)$ has minimum exactly $0$ at $x=a$ for $e^x$ ($a=0$), $x^4$ ($a=1$), $x^2$ ($a=-2$). $X\sim N(0,1)$, $g=e^x$: $E\,e^X=e^{1/2}=1.6487\ge e^0=1$ (simulation $1.64798$). $g=1/x$ on $(1,3)$ (convex there), $X\sim U(1,3)$: $E[1/X]=\frac{\ln3}2=0.5493\ge\frac1{E X}=0.5$.
+- *Numbers (`pr09_numbers.py`).* On $[-6,6]$ the gap $g(x)-\text{tangent}(x)$ has minimum exactly $0$ at $x=a$ for $e^x$ ($a=0$), $x^4$ ($a=1$), $x^2$ ($a=-2$).
+- $X\sim N(0,1)$, $g=e^x$: $E\,e^X=e^{1/2}=1.6487\ge e^0=1$ (simulation $1.64798$).
+- $g=1/x$ on $(1,3)$ (convex there), $X\sim U(1,3)$:
+
+  $$
+  \begin{aligned}
+  E[1/X]&=\frac{\ln3}2\\
+  &=0.5493\ge\frac1{E X}\\
+  &=0.5
+  \end{aligned}.
+  $$
 
 *Consequences* 🔵: $g=x^2$ gives $E[X^2]\ge(E[X])^2$, i.e. $\operatorname{Var}X\ge0$; $g=e^{tx}$ gives $M_X(t)\ge e^{tE[X]}$; $g=-\ln$ gives the **AM–GM inequality** (a positive sample $(1,4,16)$ has geometric mean $4\le$ arithmetic mean $7$).
 

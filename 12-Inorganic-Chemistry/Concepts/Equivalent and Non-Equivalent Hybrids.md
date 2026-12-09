@@ -22,7 +22,9 @@ tags: [subject/chemistry, type/concept, taught, src/slides, status/draft]
 > Equivalent hybrids are identical twins; non-equivalent hybrids are one family with two different jobs (bonding and lone pair, or axial and equatorial).
 
 ## Rules
-Total $s$ character $=1$ and total $p$ character $=3$ over the four orbitals; within each subset Coulson's relation holds. For $\mathrm{AB_5}$ no unique symmetric set of equivalent orbitals exists, and TBP and square pyramid are interconvertible (slide 22). The square-pyramidal $dsp^3$ set is a square-planar $dsp^2$ set plus a $p_z$ (slide 19).
+- Total $s$ character $=1$ and total $p$ character $=3$ over the four orbitals; within each subset Coulson's relation holds.
+- For $\mathrm{AB_5}$ no unique symmetric set of equivalent orbitals exists, and TBP and square pyramid are interconvertible (slide 22).
+- The square-pyramidal $dsp^3$ set is a square-planar $dsp^2$ set plus a $p_z$ (slide 19).
 
 Used in: [[CH01 VSEPR and Valence Bond Theory]]. Related: [[Coulson's Theorem]] · [[Hybridisation]] · [[Trigonal Bipyramid Site Preference]].
 

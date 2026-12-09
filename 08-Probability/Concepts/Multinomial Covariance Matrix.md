@@ -17,7 +17,8 @@ tags: [subject/probability, type/concept, taught, extra/beyond, src/lecture-note
 > 🔵 **extra · beyond:** rank and eigenvalues (mine).
 
 > [!definition] Definition
-> $\Sigma=n\big(\mathrm{diag}(p)-pp^{\mathsf T}\big)$, from the indicator covariances $\mathrm{Cov}(Y_{ij},Y_{kj})=-p_ip_k$ ($i\ne k$), $p_i(1-p_i)$ ($i=k$), and independence across trials. $\Sigma\mathbf 1=0$: rank $k-1$. $\mathrm{Corr}(X_i,X_k)=-\sqrt{p_ip_k/((1-p_i)(1-p_k))}$.
+> - $\Sigma=n\big(\mathrm{diag}(p)-pp^{\mathsf T}\big)$, from the indicator covariances $\mathrm{Cov}(Y_{ij},Y_{kj})=-p_ip_k$ ($i\ne k$), $p_i(1-p_i)$ ($i=k$), and independence across trials.
+> - $\Sigma\mathbf 1=0$: rank $k-1$. $\mathrm{Corr}(X_i,X_k)=-\sqrt{p_ip_k/((1-p_i)(1-p_k))}$.
 
 > [!intuition] In one picture
 > The counts must add to $n$, so a big count forces small ones: every off-diagonal entry is negative, and the all-ones direction has zero variance.

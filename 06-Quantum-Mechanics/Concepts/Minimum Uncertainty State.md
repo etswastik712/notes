@@ -25,7 +25,9 @@ tags: [subject/qm, type/concept, taught, extra/beyond, src/lecture-notes, src/ow
 Equality in the Cauchy–Schwarz step behind $\Delta A\Delta B\ge\frac12|\langle[A,B]\rangle|$ requires $(\hat p-\langle p\rangle)\psi=i\lambda(\hat x-\langle x\rangle)\psi$ with $\lambda$ real; this is a first-order equation $-i\hbar\psi'=\langle p\rangle\psi+i\lambda(x-\langle x\rangle)\psi$ whose solution is the Gaussian above. Normalisability needs $\lambda>0$.
 
 ## Examples
-$\psi_0$ of the oscillator ($\lambda=m\omega$, $\Delta x^2=\hbar/2m\omega$); every **coherent state** (same width, displaced); a free Gaussian packet at $t=0$ (it spreads afterwards). Other $\lambda$ give **squeezed states**: $\Delta x\Delta p$ still $\hbar/2$ but $\Delta x\ne\sqrt{\hbar/2m\omega}$. Excited Fock states have $\Delta x\Delta p=(n+\tfrac12)\hbar$, not minimum.
+- $\psi_0$ of the oscillator ($\lambda=m\omega$, $\Delta x^2=\hbar/2m\omega$); every **coherent state** (same width, displaced); a free Gaussian packet at $t=0$ (it spreads afterwards).
+- Other $\lambda$ give **squeezed states**: $\Delta x\Delta p$ still $\hbar/2$ but $\Delta x\ne\sqrt{\hbar/2m\omega}$.
+- Excited Fock states have $\Delta x\Delta p=(n+\tfrac12)\hbar$, not minimum.
 
 > [!pitfall] Minimum uncertainty is not zero uncertainty
 > $\hbar/2$ is a floor; no state has $\Delta x=\Delta p=0$ ([[Heisenberg Uncertainty Principle]], [[Zero-Point Energy]]).

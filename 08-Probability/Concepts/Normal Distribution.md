@@ -22,7 +22,8 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 > The bell curve: location $\mu$, spread $\sigma$; the law of sums of many small independent effects.
 
 ## Properties
-$E[\sigma Z+\mu]=\mu$, $\mathrm{Var}[\sigma Z+\mu]=\sigma^2$. Inflection points at $\mu\pm\sigma$ (homework Q5): $f''\propto(z^2-1)\varphi(z)$. Within $\pm1,\pm2,\pm3\sigma$: $68.27\%$, $95.45\%$, $99.73\%$. Independent normals add: $N(\mu_1,\sigma_1^2)+N(\mu_2,\sigma_2^2)=N(\mu_1+\mu_2,\sigma_1^2+\sigma_2^2)$ (by MGFs).
+- $E[\sigma Z+\mu]=\mu$, $\mathrm{Var}[\sigma Z+\mu]=\sigma^2$. Inflection points at $\mu\pm\sigma$ (homework Q5): $f''\propto(z^2-1)\varphi(z)$.
+- Within $\pm1,\pm2,\pm3\sigma$: $68.27\%$, $95.45\%$, $99.73\%$. Independent normals add: $N(\mu_1,\sigma_1^2)+N(\mu_2,\sigma_2^2)=N(\mu_1+\mu_2,\sigma_1^2+\sigma_2^2)$ (by MGFs).
 
 > [!example] $N(10,4)$
 > $P[8<X<12]=P[|Z|<1]=0.6827$; $P[X>14]=P[Z>2]=0.0228$; $P[|X-10|<3.92]=0.95$.

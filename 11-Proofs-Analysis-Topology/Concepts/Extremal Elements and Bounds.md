@@ -21,7 +21,9 @@ tags: [subject/analysis, type/concept, taught, src/lecture-notes, status/draft]
 > [!intuition] In one picture
 > Minimal = nothing below it in $S$; minimum = below everything in $S$; bounds may lie outside $S$.
 
-$S=\{2,3,4,6\}$ in divisors of 24: minimal 2, 3; maximal 4, 6; lower bound 1; upper bounds 12, 24; glb 1, lub 12. In $\mathcal P(\{1,2,3,4\})$, $S=\{\{1\},\{2\},\{1,2\},\{1,3\},\{2,3\}\}$: glb $\varnothing$, lub $\{1,2,3\}$. $\mathbb Z^2$, $\{(0,1),(1,0),(1,2),(2,1)\}$: glb $(0,0)$, lub $(2,2)$.
+- $S=\{2,3,4,6\}$ in divisors of 24: minimal 2, 3; maximal 4, 6; lower bound 1; upper bounds 12, 24; glb 1, lub 12.
+- In $\mathcal P(\{1,2,3,4\})$, $S=\{\{1\},\{2\},\{1,2\},\{1,3\},\{2,3\}\}$: glb $\varnothing$, lub $\{1,2,3\}$.
+- $\mathbb Z^2$, $\{(0,1),(1,0),(1,2),(2,1)\}$: glb $(0,0)$, lub $(2,2)$.
 
 Used in: [[PA03 Relations Equivalence and Order]]. Related: [[Partially Ordered Set]] · [[Least Upper Bound Property]] · [[Zorn's Lemma]].
 

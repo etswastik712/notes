@@ -12,9 +12,19 @@ trust_tier: agent_written
 
 $$(a * b) * c = a * (b * c)$$
 
-$$e * a = a * e = a$$
+$$
+\begin{aligned}
+e * a&=a * e\\
+&=a
+\end{aligned}
+$$
 
-$$a * b = b * a = e$$
+$$
+\begin{aligned}
+a * b&=b * a\\
+&=e
+\end{aligned}
+$$
 
 ## Links
 - needs:: [[zettel/binary-operation]] — The group definition requires an underlying binary operation defined on the set

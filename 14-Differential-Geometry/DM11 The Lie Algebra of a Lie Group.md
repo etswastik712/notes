@@ -18,7 +18,11 @@ tags: [subject/diff-geometry, type/chapter, taught, extra/book, extra/beyond, sr
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!warning] What the lecture source says
-> Lie algebras and $\mathrm{Lie}(G)$ are introduced in **week 6** (slide DG17: definition, examples, $\mathfrak X(M)$, **Thm 8.37**, **Thm 8.44**) and revisited in **week 7** (DG18: the correspondence $G\mapsto\mathrm{Lie}(G)$) and **week 10** (DG19–DG20: left-invariant fields, $\mathfrak{gl}(n,\mathbb R)$, $\mathrm{Lie}(O(n))$, representations, **Ado's theorem**). Homework: **HW5 Q3** ($d(\det)_I=\operatorname{tr}$, in [[DM05 Immersions, Embeddings, Submersions and Coverings]]), **HW6 Q6–Q7** (abelian groups, $\det_*=\operatorname{tr}$), **HW7 Q1–Q3** (low-dimensional Lie algebras, $\ker F_*=\mathrm{Lie}(\ker F)$, $\mathrm{Lie}(SO(n))$ and $\mathrm{Lie}(SO(3))\cong(\mathbb R^3,\times)$). Sources: [[mt3184-differential-geometry-and-lie-groups/2026-09-10-september-7-12|Sep 7–12]], [[mt3184-differential-geometry-and-lie-groups/2026-09-15-september-14-18|Sep 14–18]], [[mt3184-differential-geometry-and-lie-groups/2026-10-10-october-5-9|Oct 5–9]] notes. Book: Lee Ch. 8 §§ The Lie Algebra of a Lie Group, Induced Lie Algebra Homomorphisms, Ado ([[John M. Lee - Introduction to Smooth Manifolds.pdf#page=207|Lee pp. 189–199]]; printed page = PDF page − 18). DG19–DG20 were read by noisy OCR and the last example on DG20 is cut off (`[!verify]`).
+> - Lie algebras and $\mathrm{Lie}(G)$ are introduced in **week 6** (slide DG17: definition, examples, $\mathfrak X(M)$, **Thm 8.37**, **Thm 8.44**) and revisited in **week 7** (DG18: the correspondence $G\mapsto\mathrm{Lie}(G)$) and **week 10** (DG19–DG20: left-invariant fields, $\mathfrak{gl}(n,\mathbb R)$, $\mathrm{Lie}(O(n))$, representations, **Ado's theorem**).
+> - Homework: **HW5 Q3** ($d(\det)_I=\operatorname{tr}$, in [[DM05 Immersions, Embeddings, Submersions and Coverings]]), **HW6 Q6–Q7** (abelian groups, $\det_*=\operatorname{tr}$), **HW7 Q1–Q3** (low-dimensional Lie algebras, $\ker F_*=\mathrm{Lie}(\ker F)$, $\mathrm{Lie}(SO(n))$ and $\mathrm{Lie}(SO(3))\cong(\mathbb R^3,\times)$).
+> - Sources: [[mt3184-differential-geometry-and-lie-groups/2026-09-10-september-7-12|Sep 7–12]], [[mt3184-differential-geometry-and-lie-groups/2026-09-15-september-14-18|Sep 14–18]], [[mt3184-differential-geometry-and-lie-groups/2026-10-10-october-5-9|Oct 5–9]] notes.
+> - Book: Lee Ch. 8 §§ The Lie Algebra of a Lie Group, Induced Lie Algebra Homomorphisms, Ado ([[John M. Lee - Introduction to Smooth Manifolds.pdf#page=207|Lee pp. 189–199]]; printed page = PDF page − 18).
+> - DG19–DG20 were read by noisy OCR and the last example on DG20 is cut off (`[!verify]`).
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
 > 🟢 **In syllabus (taught: DG17–DG20, HW5 Q3, HW6 Q6–Q7, HW7 Q1–Q3)**
@@ -38,7 +42,9 @@ tags: [subject/diff-geometry, type/chapter, taught, extra/book, extra/beyond, sr
 > - recognise **$\mathfrak{so}(3)\cong\mathfrak{su}(2)\cong(\mathbb R^3,\times)$** and classify Lie algebras of dimension $\le2$.
 
 > [!intuition] The one-sentence story
-> A Lie group is homogeneous, so a vector at the identity can be carried to every point by left translation: this produces the **left-invariant vector fields**, and a single tangent vector $v\in T_eG$ determines a whole global field. The bracket of two such fields is again left-invariant (naturality of the bracket, [[DM10 Vector Fields and Lie Brackets]] §4), so $T_eG$ inherits an algebraic structure, the **Lie algebra** $\mathfrak g$: the group's infinitesimal multiplication table. Homomorphisms of groups differentiate to homomorphisms of Lie algebras, and for simply connected groups no information is lost (DM15).
+> - A Lie group is homogeneous, so a vector at the identity can be carried to every point by left translation: this produces the **left-invariant vector fields**, and a single tangent vector $v\in T_eG$ determines a whole global field.
+> - The bracket of two such fields is again left-invariant (naturality of the bracket, [[DM10 Vector Fields and Lie Brackets]] §4), so $T_eG$ inherits an algebraic structure, the **Lie algebra** $\mathfrak g$: the group's infinitesimal multiplication table.
+> - Homomorphisms of groups differentiate to homomorphisms of Lie algebras, and for simply connected groups no information is lost (DM15).
 
 ```mermaid
 flowchart LR
@@ -83,7 +89,8 @@ flowchart LR
 > [!proof] Proof of Theorem 8.37
 > *Linear* and *injective:* a left-invariant $X$ satisfies $X_g=d(L_g)_e(X_e)$, so $X_e=0$ forces $X=0$. *Surjective:* for $v\in T_eG$ put $V_g=d(L_g)_e(v)$. It is left-invariant: $d(L_h)_g(V_g)=d(L_{hg})_e(v)=V_{hg}$. It is **smooth**: choose a curve $\gamma$ with $\gamma'(0)=v$; for $f\in C^\infty(G)$,
 > $$(Vf)(g)=d(L_g)_e(v)\,f=v(f\circ L_g)=\frac{d}{dt}\Big|_{t=0}f\big(g\gamma(t)\big),$$
-> and $(t,g)\mapsto f(g\gamma(t))$ is smooth, so its $t$-derivative at $0$ is smooth in $g$. By the smoothness criterion ([[DM10 Vector Fields and Lie Brackets]] §1, Prop 8.14), $V$ is smooth. $\square$
+> - and $(t,g)\mapsto f(g\gamma(t))$ is smooth, so its $t$-derivative at $0$ is smooth in $g$. By the smoothness criterion ([[DM10 Vector Fields and Lie Brackets]] §1, Prop 8.14), $V$ is smooth.
+> - $\square$
 
 > [!key] Consequences (Lee Cor. 8.38–8.39)
 > (a) Every left-invariant *rough* field on $G$ is smooth (the argument above shows $V$ smooth for every $v$). (b) If $E_1,\dots,E_n$ is a basis of $\mathrm{Lie}(G)$ then $(E_i)$ is a **global frame** (the values at $e$ are a basis and left translation preserves linear independence), so **every Lie group is parallelizable**: $TG\cong G\times\mathbb R^n$ ([[DM04 The Tangent Bundle and the Rank Theorem]] §1, HW4 Q4). Hence **$S^2$ (indeed every even-dimensional sphere) is not a Lie group** (Hairy Ball); $S^1$ and $S^3$ are. *Remark:* $S^7$ is parallelizable but not a Lie group (the slide DG19 asserts this; `[!verify]`).
@@ -103,7 +110,14 @@ flowchart LR
 > The composition $\mathrm{Lie}(GL(n,\mathbb R))\xrightarrow{\varepsilon}T_IGL(n,\mathbb R)\cong M(n,\mathbb R)$ is a **Lie algebra isomorphism** when $M(n,\mathbb R)$ carries the commutator $[A,B]=AB-BA$.
 
 > [!proof] Proof of Proposition 8.41
-> Use the global coordinates $x^{ij}$ on $M(n,\mathbb R)\supset GL(n)$. Left translation $L_X(Y)=XY$ is linear in $Y$, so $d(L_X)_I(A)=XA$ and the left-invariant field with $\tilde A_I=A$ is $\tilde A_X=XA=\sum_{i,j,k}x^{ik}A^{kj}\,\partial/\partial x^{ij}$. By the coordinate formula, the $(i,j)$ component of $[\tilde A,\tilde B]$ at $X$ is $\tilde A\big((XB)_{ij}\big)-\tilde B\big((XA)_{ij}\big)=(XAB)_{ij}-(XBA)_{ij}$, i.e. $[\tilde A,\tilde B]_X=X(AB-BA)$: the left-invariant field of $AB-BA$. $\square$ (Checked exactly with symbolic $2\times2$ entries and for specific integer $3\times3$ matrices.)
+> - Use the global coordinates $x^{ij}$ on $M(n,\mathbb R)\supset GL(n)$.
+> - Left translation $L_X(Y)=XY$ is linear in $Y$, so $d(L_X)_I(A)=XA$ and the left-invariant field with $\tilde A_I=A$ is
+>
+>   $$
+>   \tilde A_X=XA=\sum_{i,j,k}x^{ik}A^{kj}\,\partial/\partial x^{ij}.
+>   $$
+> - By the coordinate formula, the $(i,j)$ component of $[\tilde A,\tilde B]$ at $X$ is $\tilde A\big((XB)_{ij}\big)-\tilde B\big((XA)_{ij}\big)=(XAB)_{ij}-(XBA)_{ij}$, i.e. $[\tilde A,\tilde B]_X=X(AB-BA)$: the left-invariant field of $AB-BA$.
+> - $\square$ (Checked exactly with symbolic $2\times2$ entries and for specific integer $3\times3$ matrices.)
 
 > [!key] The classical Lie algebras as tangent spaces (HW5 Q3, HW7 Q3a; Lee Thm 8.46, Ex. 8.47)
 > If $H\le G$ is a Lie subgroup, the inclusion is an injective homomorphism, so $\mathrm{Lie}(H)\cong\{X\in\mathrm{Lie}(G):X_e\in T_eH\}$ is a **subalgebra** of $\mathfrak g$ (Thm 8.46; by Thm 8.44 below). For the embedded subgroups obtained as level sets, $T_IH$ is the **kernel of the differential at $I$** ([[DM06 Submanifolds]], [[DM09 Group Actions and Semidirect Products]]):
@@ -115,7 +129,10 @@ flowchart LR
 > | $U(n)$ | $A\mapsto A^*A$, $B\mapsto B+B^*$ | $\mathfrak u(n)=\{A+A^*=0\}$ | $n^2$ |
 > | $SU(n)$ | $\det$ on $U(n)$ | $\mathfrak{su}(n)=\mathfrak u(n)\cap\{\operatorname{tr}A=0\}$ | $n^2-1$ |
 >
-> Numerically (kernel dimensions by rank): $\dim\mathfrak{so}(n)=1,3,6$, $\dim\mathfrak{sl}(n)=3,8,15$, $\dim\mathfrak u(n)=4,9,16$, $\dim\mathfrak{su}(n)=3,8,15$ for $n=2,3,4$ ✓ (figure B). *Closure under the commutator is direct:* $[A,B]^T=B^TA^T-A^TB^T=BA-AB=-[A,B]$ for skew $A,B$; $\operatorname{tr}[A,B]=0$ always; $[A,B]^*=-[A,B]$ for skew-Hermitian $A,B$. Likewise $\mathrm{Lie}(GL(n,\mathbb C))=\mathfrak{gl}(n,\mathbb C)$ (Lee Prop. 8.48). **$d(\det)_I(A)=\operatorname{tr}A$** (HW5 Q3a): $\frac d{dt}\det(I+tA)|_0=\operatorname{tr}A$, confirmed numerically on a random $4\times4$ matrix ($-2.151591$ both ways).
+> - Numerically (kernel dimensions by rank): $\dim\mathfrak{so}(n)=1,3,6$, $\dim\mathfrak{sl}(n)=3,8,15$, $\dim\mathfrak u(n)=4,9,16$, $\dim\mathfrak{su}(n)=3,8,15$ for $n=2,3,4$ ✓ (figure B).
+> - *Closure under the commutator is direct:* $[A,B]^T=B^TA^T-A^TB^T=BA-AB=-[A,B]$ for skew $A,B$; $\operatorname{tr}[A,B]=0$ always; $[A,B]^*=-[A,B]$ for skew-Hermitian $A,B$.
+> - Likewise $\mathrm{Lie}(GL(n,\mathbb C))=\mathfrak{gl}(n,\mathbb C)$ (Lee Prop. 8.48).
+> - **$d(\det)_I(A)=\operatorname{tr}A$** (HW5 Q3a): $\frac d{dt}\det(I+tA)|_0=\operatorname{tr}A$, confirmed numerically on a random $4\times4$ matrix ($-2.151591$ both ways).
 
 ## 4. Induced Lie algebra homomorphisms
 <span class="scope-taught">taught</span> *Source: DG17–DG19, HW6 Q6–Q7, HW7 Q2* · <span class="scope-extra-book">extra · book</span> *[[John M. Lee - Introduction to Smooth Manifolds.pdf#page=213|Lee Thm 8.44, p. 195]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=214|Lee Prop. 8.45, p. 196]]*
@@ -124,7 +141,15 @@ flowchart LR
 > Let $F:G\to H$ be a Lie group homomorphism. For every $X\in\mathrm{Lie}(G)$ there is a **unique** $Y\in\mathrm{Lie}(H)$ that is $F$-related to $X$; the map $F_*:X\mapsto Y$ is a **Lie algebra homomorphism**, and under $\varepsilon$ it is the differential: $(F_*X)_e=dF_e(X_e)$.
 
 > [!proof] Proof of Theorem 8.44
-> Let $Y$ be the left-invariant field on $H$ with $Y_e=dF_e(X_e)$. $F$-relatedness: from $F\circ L_g=L_{F(g)}\circ F$, $dF_g(X_g)=dF_g\,d(L_g)_e(X_e)=d(L_{F(g)})_e\,dF_e(X_e)=Y_{F(g)}$. Uniqueness: an $F$-related $Y'\in\mathrm{Lie}(H)$ has $Y'_e=Y'_{F(e)}=dF_e(X_e)$, and a left-invariant field is determined by its value at $e$. Homomorphism: if $X_i\sim_FY_i$ then $[X_1,X_2]\sim_F[Y_1,Y_2]$ (naturality, Prop 8.30) and $[Y_1,Y_2]\in\mathrm{Lie}(H)$, so by uniqueness $F_*[X_1,X_2]=[Y_1,Y_2]$. $\square$
+> - Let $Y$ be the left-invariant field on $H$ with $Y_e=dF_e(X_e)$.
+> - $F$-relatedness: from $F\circ L_g=L_{F(g)}\circ F$,
+>
+>   $$
+>   dF_g(X_g)=dF_g\,d(L_g)_e(X_e)=d(L_{F(g)})_e\,dF_e(X_e)=Y_{F(g)}.
+>   $$
+> - Uniqueness: an $F$-related $Y'\in\mathrm{Lie}(H)$ has $Y'_e=Y'_{F(e)}=dF_e(X_e)$, and a left-invariant field is determined by its value at $e$.
+> - Homomorphism: if $X_i\sim_FY_i$ then $[X_1,X_2]\sim_F[Y_1,Y_2]$ (naturality, Prop 8.30) and $[Y_1,Y_2]\in\mathrm{Lie}(H)$, so by uniqueness $F_*[X_1,X_2]=[Y_1,Y_2]$.
+> - $\square$
 
 > [!key] Functoriality (Lee Prop. 8.45) and consequences
 > $(G\xrightarrow{F}H\xrightarrow{F'}K)_*=F'_*\circ F_*$ and $(\mathrm{Id}_G)_*=\mathrm{Id}$; hence **an isomorphism of Lie groups induces an isomorphism of Lie algebras** (DG18). Three applications:
@@ -144,7 +169,10 @@ flowchart LR
 > $[\hat\omega,\hat\eta]v=\omega\times(\eta\times v)-\eta\times(\omega\times v)=(\omega\times\eta)\times v$ by the Jacobi identity for $\times$. $\square$ So $\mathrm{Lie}(SO(3))\cong(\mathbb R^3,\times)$; with $E_k=\hat e_k$: $[E_x,E_y]=E_z$, $[E_y,E_z]=E_x$, $[E_z,E_x]=E_y$ (exact; checked also for $1000$ random pairs $\omega,\eta$, and skewness of every commutator).
 
 > [!example] $\mathfrak{su}(2)$ and the double cover
-> $\mathfrak{su}(2)$ has basis $\tau_k=-\tfrac i2\sigma_k$ (Pauli matrices) with $[\tau_1,\tau_2]=\tau_3$ and cyclic: exactly the relations of $E_x,E_y,E_z$. The covering homomorphism $\mathrm{Ad}:SU(2)\to SO(3)$, $R(U)_{jk}=\tfrac12\operatorname{tr}(\sigma_jU\sigma_kU^*)$, has $d\mathrm{Ad}_I(\tau_k)=E_k$ (numerically to $1.7\times10^{-13}$), so $\mathrm{Ad}_*:\mathfrak{su}(2)\to\mathfrak{so}(3)$ is an **isomorphism** (kernel $\{\pm1\}$ is discrete, $\mathrm{Lie}(\ker)=0$ by HW7 Q2). Yet the groups differ: $t\mapsto\exp(t\tau_3)=\operatorname{diag}(e^{-it/2},e^{it/2})$ has period $4\pi$, its image rotation by angle $t$ has period $2\pi$ (figure C). *Physics:* $S_k=i\hbar\tau_k=\tfrac\hbar2\sigma_k$ satisfy $[S_j,S_k]=i\hbar\,\epsilon_{jkl}S_l$.
+> - $\mathfrak{su}(2)$ has basis $\tau_k=-\tfrac i2\sigma_k$ (Pauli matrices) with $[\tau_1,\tau_2]=\tau_3$ and cyclic: exactly the relations of $E_x,E_y,E_z$.
+> - The covering homomorphism $\mathrm{Ad}:SU(2)\to SO(3)$, $R(U)_{jk}=\tfrac12\operatorname{tr}(\sigma_jU\sigma_kU^*)$, has $d\mathrm{Ad}_I(\tau_k)=E_k$ (numerically to $1.7\times10^{-13}$), so $\mathrm{Ad}_*:\mathfrak{su}(2)\to\mathfrak{so}(3)$ is an **isomorphism** (kernel $\{\pm1\}$ is discrete, $\mathrm{Lie}(\ker)=0$ by HW7 Q2).
+> - Yet the groups differ: $t\mapsto\exp(t\tau_3)=\operatorname{diag}(e^{-it/2},e^{it/2})$ has period $4\pi$, its image rotation by angle $t$ has period $2\pi$ (figure C).
+> - *Physics:* $S_k=i\hbar\tau_k=\tfrac\hbar2\sigma_k$ satisfy $[S_j,S_k]=i\hbar\,\epsilon_{jkl}S_l$.
 
 > [!pitfall] Same Lie algebra does not mean same group
 > $SU(2)$ and $SO(3)$ have isomorphic Lie algebras but are not isomorphic ($S^3$ versus $\mathbb{RP}^3$, [[PA15 Covering Spaces and the Fundamental Group]] §5). The correct statement (DG18, DM15): $G\mapsto\mathrm{Lie}(G)$ is a bijection **only on simply connected groups**.
@@ -156,12 +184,18 @@ flowchart LR
 > Up to isomorphism there is exactly **one** one-dimensional real Lie algebra (abelian) and **two** two-dimensional ones: the abelian $\mathbb R^2$ and the algebra with basis $f_1,f_2$ and $[f_1,f_2]=f_2$.
 
 > [!proof] Proof · HW7 Q1: dimensions 1 and 2
-> A bracket on a $1$-dimensional space is antisymmetric bilinear, hence $0$. In dimension 2, antisymmetry and bilinearity make $[\,,]$ determined by $w=[e_1,e_2]$. If $w=0$ the algebra is abelian. If $w\ne0$ put $f_2=w$ and pick any $f_1$ with $f_1,f_2$ independent; then $[f_1,f_2]=c\,w=c\,f_2$ with $c=\det$ of the change of basis $\ne0$; replace $f_1$ by $f_1/c$. $\square$ (Verified on $100$ random structure constants.)
+> - A bracket on a $1$-dimensional space is antisymmetric bilinear, hence $0$. In dimension 2, antisymmetry and bilinearity make $[\,,]$ determined by $w=[e_1,e_2]$.
+> - If $w=0$ the algebra is abelian.
+> - If $w\ne0$ put $f_2=w$ and pick any $f_1$ with $f_1,f_2$ independent; then $[f_1,f_2]=c\,w=c\,f_2$ with $c=\det$ of the change of basis $\ne0$; replace $f_1$ by $f_1/c$.
+> - $\square$ (Verified on $100$ random structure constants.)
 >
 > **Realisation in $\mathfrak{gl}(2,\mathbb R)$ without Ado:** $\mathbb R\cdot I$ (dimension 1); the diagonal matrices (abelian, dimension 2); $\mathrm{span}\{E_{11},E_{12}\}$ with $[E_{11},E_{12}]=E_{12}$ ✓ (the non-abelian one: $\mathrm{Lie}(\mathrm{Aff}(1))$, §2).
 
 > [!key] Representations and Ado (DG19–DG20; Lee Thm 8.49)
-> A **representation** of a Lie algebra $\mathfrak g$ is a Lie algebra homomorphism $\mathfrak g\to\mathfrak{gl}(V)$; if $\rho:G\to GL(V)$ is a representation of a Lie group then $\rho_*:\mathfrak g\to\mathfrak{gl}(V)$ is one (Thm 8.44). A representation is **faithful** if it is injective. **Ado's theorem** (stated, not proved): every finite-dimensional real Lie algebra has a **faithful** finite-dimensional representation; equivalently it is isomorphic to a subalgebra of $\mathfrak{gl}(n,\mathbb R)$ (Cor. 8.50). *Warning* (DG19): not every Lie *group* has a faithful representation: the universal cover of $SL(2,\mathbb R)$ has none (Lee Problem 21-26, statement only).
+> - A **representation** of a Lie algebra $\mathfrak g$ is a Lie algebra homomorphism $\mathfrak g\to\mathfrak{gl}(V)$; if $\rho:G\to GL(V)$ is a representation of a Lie group then $\rho_*:\mathfrak g\to\mathfrak{gl}(V)$ is one (Thm 8.44).
+> - A representation is **faithful** if it is injective.
+> - **Ado's theorem** (stated, not proved): every finite-dimensional real Lie algebra has a **faithful** finite-dimensional representation; equivalently it is isomorphic to a subalgebra of $\mathfrak{gl}(n,\mathbb R)$ (Cor. 8.50).
+> - *Warning* (DG19): not every Lie *group* has a faithful representation: the universal cover of $SL(2,\mathbb R)$ has none (Lee Problem 21-26, statement only).
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: The exponential map: one-parameter subgroups e^{tA} of GL(2,R)

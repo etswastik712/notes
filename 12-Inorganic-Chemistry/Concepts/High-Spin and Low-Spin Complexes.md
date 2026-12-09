@@ -16,7 +16,8 @@ tags: [subject/chemistry, type/concept, taught, src/book, status/draft]
 > 🟢 **taught (reading range):** S&A pp.476–477; Huheey pp.399–402.
 
 > [!definition] Definition and key results
-> Low spin iff $\Delta_O>P$; for all of $d^4$–$d^7$ the energy difference vanishes at $\Delta_O=P$. 3$d$ ions: high spin with weak-field ligands ($\mathrm{F^-}$), low spin with strong ($\mathrm{CN^-}$). $4d$/$5d$: almost always low spin. $d^1$–$d^3$, $d^8$–$d^{10}$: no choice. Tetrahedral: always high spin.
+> - Low spin iff $\Delta_O>P$; for all of $d^4$–$d^7$ the energy difference vanishes at $\Delta_O=P$. 3$d$ ions: high spin with weak-field ligands ($\mathrm{F^-}$), low spin with strong ($\mathrm{CN^-}$).
+> - $4d$/$5d$: almost always low spin. $d^1$–$d^3$, $d^8$–$d^{10}$: no choice. Tetrahedral: always high spin.
 
 > [!intuition] In one picture
 > In $d^4$–$d^7$ octahedral complexes the electrons either avoid $e_g$ and pair (low spin) or avoid pairing and enter $e_g$ (high spin).

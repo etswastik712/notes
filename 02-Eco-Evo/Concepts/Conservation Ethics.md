@@ -16,7 +16,9 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > 🟢 **taught:** the three historical ethics and the summary slide ([[07_Conservation Biology.pdf#page=4|slide 4]])
 
 > [!definition] Definition
-> **Preservation** (John Muir, romantic-transcendental): communion with nature is morally superior to destroying it; conclusion: preserve. **Resource conservation** (Gifford Pinchot, after Dietrich Brandis): the greatest good for the greatest number for the longest time ('Bahujan Hitay, Bahujan Sukhai'); conclusion: economic management. **Land ethic** (Aldo Leopold): 'a thing is right when it tends to preserve the integrity, stability, and beauty of the biotic community'; conclusion: conserve.
+> - **Preservation** (John Muir, romantic-transcendental): communion with nature is morally superior to destroying it; conclusion: preserve.
+> - **Resource conservation** (Gifford Pinchot, after Dietrich Brandis): the greatest good for the greatest number for the longest time ('Bahujan Hitay, Bahujan Sukhai'); conclusion: economic management.
+> - **Land ethic** (Aldo Leopold): 'a thing is right when it tends to preserve the integrity, stability, and beauty of the biotic community'; conclusion: conserve.
 
 > [!intuition] In one picture
 > Three answers to 'why bother?': nature is sacred (Muir), nature is a resource to use wisely (Pinchot), people are members of the land community (Leopold).
@@ -31,10 +33,14 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 Pinchot was a protégé of Dietrich Brandis, the first Inspector General of Forests in India; the slide's Indian phrase *Bahujan Hitay, Bahujan Sukhai* ("for the benefit and happiness of the many") renders Pinchot's principle.
 
 > [!example] One reserve, three readings
-> **Chitwan (Nepal):** local people may cut thatching grass for ten days a year (Hunter and Gibbs). A *Muir* reading objects (human use in a reserve); a *Pinchot* reading welcomes it (a resource used sustainably, goodwill for the park); a *Leopold* reading asks whether the harvest harms the community (here the cost is small logs stolen for firewood). **Project Tiger** shows all three: core areas closed (preserve), buffer zones with regulated use (resource), corridors and prey (community) ([[Project Tiger]]).
+> - **Chitwan (Nepal):** local people may cut thatching grass for ten days a year (Hunter and Gibbs).
+> - A *Muir* reading objects (human use in a reserve); a *Pinchot* reading welcomes it (a resource used sustainably, goodwill for the park); a *Leopold* reading asks whether the harvest harms the community (here the cost is small logs stolen for firewood).
+> - **Project Tiger** shows all three: core areas closed (preserve), buffer zones with regulated use (resource), corridors and prey (community) ([[Project Tiger]]).
 
 > [!pitfall] Ethics do not give numbers
-> They tell you what to value, not how big a reserve or population should be; the biological rules ([[Rabinowitz Rarity Classification]], [[Minimum Viable Population]], [[Reserve Design and Management]]) do that. Modern debate adds *ecosystem services* (instrumental value of intact ecosystems) and rights-based and justice arguments (who bears the costs: local people near reserves). Context: [[Extinction Rates]].
+> - They tell you what to value, not how big a reserve or population should be; the biological rules ([[Rabinowitz Rarity Classification]], [[Minimum Viable Population]], [[Reserve Design and Management]]) do that.
+> - Modern debate adds *ecosystem services* (instrumental value of intact ecosystems) and rights-based and justice arguments (who bears the costs: local people near reserves).
+> - Context: [[Extinction Rates]].
 
 Used in: [[EE07 Conservation Biology]]. Related: [[Extinction Rates]] · [[Project Tiger]].
 

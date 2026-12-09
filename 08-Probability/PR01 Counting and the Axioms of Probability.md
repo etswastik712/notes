@@ -66,10 +66,18 @@ flowchart LR
 > - **Stars and bars** (6 Aug). $n$ identical balls into $k$ labelled boxes: $\dbinom{n+k-1}{k-1}$; with every box non-empty: $\dbinom{n-1}{k-1}$ (equivalently, writing $n$ as an ordered sum of $k$ non-negative, respectively positive, integers).
 
 > [!proof] Proof · A story proof of Pascal's identity (practice sheet 7 Aug, problem 9)
-> Count the $r$-subsets of $\{1,\dots,n\}$ in two ways. All of them: $\binom nr$. Split by whether element $n$ is in the subset: if **not**, choose $r$ from the other $n-1$ ($\binom{n-1}r$); if **yes**, choose the other $r-1$ from the other $n-1$ ($\binom{n-1}{r-1}$). Adding gives the identity. (Blitzstein and Hwang call these **story proofs**.)
+> Count the $r$-subsets of $\{1,\dots,n\}$ in two ways. All of them: $\binom nr$. Split by whether element $n$ is in the subset: if **not**, choose $r$ from the other $n-1$ ($\binom{n-1}r$); if **yes**, choose the other $r-1$ from the other $n-1$ ($\binom{n-1}{r-1}$). Write $\mathcal S_0,\mathcal S_1$ for the families excluding and including $n$ respectively. Removing $n$ defines a bijection from $\mathcal S_1$ onto the $(r-1)$-subsets of $\{1,\ldots,n-1\}$, with inverse $T\mapsto T\cup\{n\}$. The families are disjoint, so for $1\le r\le n-1$,
+> $$
+> \binom nr=|\mathcal S_0\cup\mathcal S_1|
+> =|\mathcal S_0|+|\mathcal S_1|
+> =\binom{n-1}{r}+\binom{n-1}{r-1}.
+> $$
+> At $r=0$ or $r=n$, one family is empty. Giving its impossible binomial coefficient the value zero extends the identity to both endpoints. (Blitzstein and Hwang call these **story proofs**.)
 
 > [!example] Antennas (class, 5 Aug)
-> $n$ antennas, $m$ defective, defective ones indistinguishable, working ones indistinguishable. In how many arrangements are no two defective antennas adjacent? Place the $n-m$ working antennas first; this leaves $n-m+1$ gaps (including both ends), and a defective antenna may sit in each gap at most once. Choose which $m$ gaps are used: $\binom{n-m+1}m$. For $n=10$, $m=3$: $\binom83=56$ arrangements out of $\binom{10}3=120$, so $56/120=0.467$ if all placements are equally likely.
+> - $n$ antennas, $m$ defective, defective ones indistinguishable, working ones indistinguishable. In how many arrangements are no two defective antennas adjacent?
+> - Place the $n-m$ working antennas first; this leaves $n-m+1$ gaps (including both ends), and a defective antenna may sit in each gap at most once.
+> - Choose which $m$ gaps are used: $\binom{n-m+1}m$. For $n=10$, $m=3$: $\binom83=56$ arrangements out of $\binom{10}3=120$, so $56/120=0.467$ if all placements are equally likely.
 
 > [!example] Splitting a dozen people (sheet 7 Aug, problem 8)
 > Into teams of $2,5,5$: $\dfrac{12!}{2!\,5!\,5!}=16\,632$ ordered splits, but the two 5-teams are not distinguishable, so divide by $2$: **8316**. Into three teams of 4: $\dfrac{12!}{(4!)^3}=34\,650$, divide by $3!$ for the unlabelled teams: **5775**.
@@ -81,10 +89,13 @@ flowchart LR
 <span class="scope-taught">taught</span> *6 Aug ([[ilovepdf_merged-1.pdf#page=3|pp.3–5]])*
 
 > [!definition] Definition
-> A **random experiment** is one whose set of possible outcomes is known in advance but whose actual outcome is not (a drug given to a patient; a blood-pressure reading; the lifetime of a light bulb). The **sample space** $S$ (or $\Omega$) is the set of all possible outcomes, each element a **sample point**. An **event** is any subset $E\subset S$.
+> - A **random experiment** is one whose set of possible outcomes is known in advance but whose actual outcome is not (a drug given to a patient; a blood-pressure reading; the lifetime of a light bulb).
+> - The **sample space** $S$ (or $\Omega$) is the set of all possible outcomes, each element a **sample point**. An **event** is any subset $E\subset S$.
 
 > [!example] Sample spaces from the notes
-> Three coin tosses: $S=\{HHH,HHT,\dots,TTT\}$ ($8$ points). Two dice: $S=\{(i,j):1\le i,j\le6\}$ ($36$ points); "the sum is even" is the $18$-point subset with $i+j$ even; "the sum is divisible by 3" has $12$ points. Light bulbs known to last at least 1000 h: $S=[1000,\infty)$; "at least 2000 h" is $[2000,\infty)$, "between 2000 and 3000 h" is $[2000,3000]$.
+> - Three coin tosses: $S=\{HHH,HHT,\dots,TTT\}$ ($8$ points).
+> - Two dice: $S=\{(i,j):1\le i,j\le6\}$ ($36$ points); "the sum is even" is the $18$-point subset with $i+j$ even; "the sum is divisible by 3" has $12$ points.
+> - Light bulbs known to last at least 1000 h: $S=[1000,\infty)$; "at least 2000 h" is $[2000,\infty)$, "between 2000 and 3000 h" is $[2000,3000]$.
 
 Events combine like sets: $E\cup F$ (either or both), $E\cap F$ (both), $E^c=S\setminus E$. The commutative, associative and distributive laws hold, and **De Morgan's laws**
 $$\Big(\bigcup_{i=1}^nE_i\Big)^c=\bigcap_{i=1}^nE_i^c,\qquad\Big(\bigcap_{i=1}^nE_i\Big)^c=\bigcup_{i=1}^nE_i^c .$$
@@ -100,7 +111,9 @@ Two events with $E\cap F=\varnothing$ are **mutually exclusive** (disjoint).
 $$P[A]=\frac{|A|}{|S|}=\frac{\text{number of favourable outcomes}}{\text{total number of outcomes}} .$$
 It is useful but not abstract (it needs equal likelihood and finiteness).
 
-**Frequentist idea.** Repeat the experiment $n$ times under identical conditions and let $n(E)$ be the number of repetitions in which $E$ occurs; then $P(E)=\lim_{n\to\infty}n(E)/n$. The class notes point out two drawbacks: how do we know the sequence converges, and why to the **same** limit for every sequence of trials? So we adopt the axiomatic approach (and read the frequentist and Bayesian interpretations in Blitzstein and Hwang pp.22–23).
+- **Frequentist idea.** Repeat the experiment $n$ times under identical conditions and let $n(E)$ be the number of repetitions in which $E$ occurs; then $P(E)=\lim_{n\to\infty}n(E)/n$.
+- The class notes point out two drawbacks: how do we know the sequence converges, and why to the **same** limit for every sequence of trials?
+- So we adopt the axiomatic approach (and read the frequentist and Bayesian interpretations in Blitzstein and Hwang pp.22–23).
 
 > [!axiom] Kolmogorov probability axioms
 > To each event $E$ is attached a number $P(E)$ such that
@@ -118,7 +131,9 @@ It is useful but not abstract (it needs equal likelihood and finiteness).
 > A college has 10 time slots and assigns courses at random; there are three statistics courses. $P(\text{two or more share a slot})=1-P(\text{all different})=1-\dfrac{10\cdot9\cdot8}{10^3}=0.28$.
 
 > [!example] Seating (12 Aug)
-> Gimli, Legolas and ten others sit in a row of 12, all arrangements equally likely. Treat the pair as a block: $2$ orders of the pair, $11$ positions for the block, $10!$ arrangements of the rest: $\dfrac{2\cdot11\cdot10!}{12!}=\dfrac16$. Around a circular table with unlabelled chairs where left and right matter: fix Gimli; Legolas is equally likely to be in any of the $11$ other relative positions and $2$ are adjacent: $\dfrac2{11}=0.182$.
+> - Gimli, Legolas and ten others sit in a row of 12, all arrangements equally likely.
+> - Treat the pair as a block: $2$ orders of the pair, $11$ positions for the block, $10!$ arrangements of the rest: $\dfrac{2\cdot11\cdot10!}{12!}=\dfrac16$.
+> - Around a circular table with unlabelled chairs where left and right matter: fix Gimli; Legolas is equally likely to be in any of the $11$ other relative positions and $2$ are adjacent: $\dfrac2{11}=0.182$.
 
 > [!pitfall] The naive definition needs "equally likely"
 > The sum of two dice has 11 possible values but they are **not** equally likely (7 has probability $6/36$, 2 has $1/36$); counting the 11 values would give a wrong answer. Work in the 36-point space of ordered pairs, where the outcomes are equally likely.
@@ -150,7 +165,10 @@ and in general
 $$\boxed{\ P\Big(\bigcup_{i=1}^nE_i\Big)=\sum_iP(E_i)-\sum_{i<j}P(E_i\cap E_j)+\sum_{i<j<k}P(E_i\cap E_j\cap E_k)-\dots+(-1)^{n-1}P\Big(\bigcap_{i=1}^nE_i\Big)\ }$$
 
 > [!proof] Proof · The counting proof (sheet 14 Aug, problem 2)
-> **1.** Take an equally likely finite space and a sample point $\omega$ that belongs to **exactly $r\ge1$** of the events. On the right-hand side it is counted $\binom r1-\binom r2+\binom r3-\dots+(-1)^{r-1}\binom rr=1-(1-1)^r=1$ times (the binomial theorem). A point in none of the events is counted $0$ times, as on the left.
+> **1.** Take an equally likely finite space and a sample point $\omega$ that belongs to **exactly $r\ge1$** of the events.
+>
+> - On the right-hand side it is counted $\binom r1-\binom r2+\binom r3-\dots+(-1)^{r-1}\binom rr=1-(1-1)^r=1$ times (the binomial theorem).
+> - A point in none of the events is counted $0$ times, as on the left.
 >
 > **2.** So both sides agree point by point. (The inductive proof from $n=2,3$ is problem 1.)
 

@@ -21,7 +21,8 @@ tags: [subject/qm, type/concept, extra/book, src/book, src/own-notes, status/dra
 > [!intuition] In one picture
 > The column of two complex amplitudes that describes a spin-½: a vector that changes sign under a $2\pi$ rotation.
 
-The class of $\chi$ up to a global phase is a point on the [[Bloch Sphere]]. Pauli's two-component theory (1926) is the non-relativistic limit of Dirac's four-component spinor. The neutron-interferometer experiment shows the sign of $U(2\pi)$ directly.
+- The class of $\chi$ up to a global phase is a point on the [[Bloch Sphere]]. Pauli's two-component theory (1926) is the non-relativistic limit of Dirac's four-component spinor.
+- The neutron-interferometer experiment shows the sign of $U(2\pi)$ directly.
 
 > [!pitfall] Pitfall
 > A spinor is not a 3-vector: it needs the *half* angle, so a $2\pi$ turn flips its sign even though every observable returns.

@@ -13,7 +13,8 @@ tags: [subject/thermo, type/concept, src/book, src/own-notes, status/draft]
 > [[SM01 Probability Large Numbers and Information]] §7.3 (a standard result; proof by [[Jensen Inequality]]); used in [[SM03 The Canonical Ensemble]] §2.2.
 
 > [!result] Key facts
-> $D(p\|q)=\sum_ip_i\ln(p_i/q_i)\ge0$, with equality iff $p=q$ (Gibbs' inequality; proof: $-D\le\ln\sum q_i\le0$ by Jensen). Against the uniform distribution $D=\ln M-S[p]$. Not symmetric, not a metric.
+> - $D(p\|q)=\sum_ip_i\ln(p_i/q_i)\ge0$, with equality iff $p=q$ (Gibbs' inequality; proof: $-D\le\ln\sum q_i\le0$ by Jensen).
+> - Against the uniform distribution $D=\ln M-S[p]$. Not symmetric, not a metric.
 
 > [!intuition] In one picture
 > How many extra nats per symbol you pay for coding with the wrong distribution $q$ when the truth is $p$.

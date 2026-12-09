@@ -13,7 +13,8 @@ tags: [subject/thermo, type/concept, src/book, src/own-notes, status/draft]
 > Kardar §6.5 (p. 172); Pathria §5.1–5.2 (pp. 115–121); Huang §8.2–8.3 (pp. 174–178); [[SM08 Quantum Ensembles and Identical Particles]] §2.
 
 > [!result] Key facts
-> microcanonical $\hat\rho=\hat\Pi_{E,\delta E}/\Omega$; canonical $\hat\rho=e^{-\beta\hat H}/Z$, $Z=\mathrm{Tr}\,e^{-\beta\hat H}$; grand canonical $\hat\rho=e^{-\beta(\hat H-\mu\hat N)}/\mathcal Z$ (trace over Fock space). Each maximises $-\mathrm{Tr}\hat\rho\ln\hat\rho$ under its constraints. Non-interacting identical particles: $Z_N=\frac1N\sum_{l=1}^N(\pm1)^{l-1}Z_1(l\beta)Z_{N-l}$ ($+$ bosons, $-$ fermions).
+> - microcanonical $\hat\rho=\hat\Pi_{E,\delta E}/\Omega$; canonical $\hat\rho=e^{-\beta\hat H}/Z$, $Z=\mathrm{Tr}\,e^{-\beta\hat H}$; grand canonical $\hat\rho=e^{-\beta(\hat H-\mu\hat N)}/\mathcal Z$ (trace over Fock space).
+> - Each maximises $-\mathrm{Tr}\hat\rho\ln\hat\rho$ under its constraints. Non-interacting identical particles: $Z_N=\frac1N\sum_{l=1}^N(\pm1)^{l-1}Z_1(l\beta)Z_{N-l}$ ($+$ bosons, $-$ fermions).
 
 > [!intuition] In one picture
 > The classical phase-space density is replaced by a density matrix: a function of $\hat H$ (and $\hat N$) for equilibrium, with every sum over states becoming a trace.

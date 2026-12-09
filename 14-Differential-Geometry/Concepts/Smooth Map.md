@@ -21,7 +21,9 @@ tags: [subject/diff-geometry, type/concept, taught, src/lecture-notes, src/book,
 > [!intuition] In one picture
 > A map that is smooth when written in coordinates on both sides.
 
-Smooth $\Rightarrow$ continuous; compositions, projections, inclusions of open sets, charts, product maps are smooth. Antipodal map of $S^2$: $u\mapsto-u$ in stereographic charts. Matrix multiplication and inversion on $GL(n,\mathbb R)$ are smooth ([[DM08 Lie Groups]]). The derivative of a smooth map: [[Differential of a Smooth Map]].
+- Smooth $\Rightarrow$ continuous; compositions, projections, inclusions of open sets, charts, product maps are smooth.
+- Antipodal map of $S^2$: $u\mapsto-u$ in stereographic charts. Matrix multiplication and inversion on $GL(n,\mathbb R)$ are smooth ([[DM08 Lie Groups]]).
+- The derivative of a smooth map: [[Differential of a Smooth Map]].
 
 Used in: [[DM02 Smooth Maps and Partitions of Unity]]. Related: [[Coordinate Representation of a Map]] · [[Diffeomorphism]] · [[Smooth Function]].
 

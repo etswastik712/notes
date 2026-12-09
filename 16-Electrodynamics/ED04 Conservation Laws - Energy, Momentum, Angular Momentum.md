@@ -75,10 +75,16 @@ $$\frac{\mathrm dW}{\mathrm dt}=\int_V\mathbf E\!\cdot\!\mathbf J\,\mathrm d\tau
 >
 > $$\boxed{\;\frac{\mathrm dW}{\mathrm dt}=-\frac{\mathrm d}{\mathrm dt}\int_Vu\,\mathrm d\tau-\oint_S\mathbf S\!\cdot\!\mathrm d\mathbf a\;},\qquad u=\tfrac12\Bigl(\epsilon_0E^2+\frac{B^2}{\mu_0}\Bigr),\quad\mathbf S=\frac1{\mu_0}\mathbf E\times\mathbf B,\tag{2.1}$$
 >
-> **3.** (Griffiths (8.9)-(8.11)). In local form $\partial_tu+\nabla\!\cdot\!\mathbf S=-\mathbf J\!\cdot\!\mathbf E$ (Jackson (6.108)); in empty space $\partial_tu=-\nabla\!\cdot\!\mathbf S$ (Griffiths (8.12)), a continuity equation with $u$ playing $\rho$ and $\mathbf S$ playing $\mathbf J$. Interpretation: the work done on charges = decrease of field energy in $V$ minus the energy that flowed out. Charges and fields exchange energy back and forth; "you must include the contributions of both the matter and the fields".
+> **3.** (Griffiths (8.9)-(8.11)).
+>
+> - In local form $\partial_tu+\nabla\!\cdot\!\mathbf S=-\mathbf J\!\cdot\!\mathbf E$ (Jackson (6.108)); in empty space $\partial_tu=-\nabla\!\cdot\!\mathbf S$ (Griffiths (8.12)), a continuity equation with $u$ playing $\rho$ and $\mathbf S$ playing $\mathbf J$.
+> - Interpretation: the work done on charges = decrease of field energy in $V$ minus the energy that flowed out. Charges and fields exchange energy back and forth; "you must include the contributions of both the matter and the fields".
 
 ### 2.2 In matter (Jackson §6.7-6.8)
-Jackson takes the same steps with $\mathbf D,\mathbf H$: $\mathbf S=\mathbf E\times\mathbf H$ (6.109) and $u=\tfrac12(\mathbf E\!\cdot\!\mathbf D+\mathbf B\!\cdot\!\mathbf H)$ (6.106). He states **two assumptions**: the medium is linear *with negligible dispersion or losses*, and the sum of the static energy expressions represents the total energy density even for time-varying fields. For real media there is always dispersion with losses, then $\mathbf E\!\cdot\!\partial_t\mathbf D$ is not $\partial_t(\mathbf E\!\cdot\!\mathbf D/2)$ because $\mathbf D(t)$ is a nonlocal functional of $\mathbf E(t)$; he treats this in §6.8 (opening read: Fourier decomposition, $\mathbf D(\omega)=\epsilon(\omega)\mathbf E(\omega)$) and refers to §7.10. With the total energy of the particles in $V$ called $E_{\mathrm{mech}}$ and no particles leaving, (6.110)-(6.112) give
+- Jackson takes the same steps with $\mathbf D,\mathbf H$: $\mathbf S=\mathbf E\times\mathbf H$ (6.109) and $u=\tfrac12(\mathbf E\!\cdot\!\mathbf D+\mathbf B\!\cdot\!\mathbf H)$ (6.106).
+- He states **two assumptions**: the medium is linear *with negligible dispersion or losses*, and the sum of the static energy expressions represents the total energy density even for time-varying fields.
+- For real media there is always dispersion with losses, then $\mathbf E\!\cdot\!\partial_t\mathbf D$ is not $\partial_t(\mathbf E\!\cdot\!\mathbf D/2)$ because $\mathbf D(t)$ is a nonlocal functional of $\mathbf E(t)$; he treats this in §6.8 (opening read: Fourier decomposition, $\mathbf D(\omega)=\epsilon(\omega)\mathbf E(\omega)$) and refers to §7.10.
+- With the total energy of the particles in $V$ called $E_{\mathrm{mech}}$ and no particles leaving, (6.110)-(6.112) give
 
 $$\frac{\mathrm d}{\mathrm dt}\bigl(E_{\mathrm{mech}}+E_{\mathrm{field}}\bigr)=-\oint_S\mathbf S\!\cdot\!\mathbf n\,\mathrm da,\qquad E_{\mathrm{field}}=\frac{\epsilon_0}{2}\int_V\bigl(E^2+c^2B^2\bigr)\mathrm d^3x .$$
 
@@ -86,17 +92,41 @@ $$\frac{\mathrm d}{\mathrm dt}\bigl(E_{\mathrm{mech}}+E_{\mathrm{field}}\bigr)=-
 Only $\nabla\!\cdot\!\mathbf S$ appears, so one could add the curl of any vector field to $\mathbf S$: Jackson says such a term "can, however, have no physical consequences" and that relativistic considerations (his §12.10) show (6.109) is unique. Griffiths (footnote 3) makes the matching point: Poynting's theorem proves only that $\oint\mathbf S\!\cdot\!\mathrm d\mathbf a$ is the power through a *closed* surface; that $\mathbf S\!\cdot\!\mathrm d\mathbf a$ is the power through an *open* one is the "obvious and natural" interpretation, but "the precise location of energy is not really determined in electrodynamics" (his reference to Sect. 2.4.4).
 
 > [!example] Worked example 1 (Griffiths Example 8.1): Joule heating, seen as a Poynting flux
-> A wire of radius $a$, length $L$, carrying a uniform current $I$ with potential drop $V$: $E=V/L$ along it, $B=\mu_0I/2\pi a$ circumferential at the surface. $\mathbf S=\mathbf E\times\mathbf B/\mu_0$ points **radially inward**, $S=\dfrac{VI}{2\pi aL}$, so the power entering is $S\cdot2\pi aL=VI$, "exactly what we concluded on much more direct grounds" (Griffiths §7.1.1). Numbers for copper ($\rho=1.68\times10^{-8}\ \Omega\,$m), $a=1$ mm, $L=1$ m, $I=10$ A: $R=5.35$ m$\Omega$, $V=53.5$ mV, $S=85.1$ W/m², power $=0.535$ W $=I^2R$.
+> - A wire of radius $a$, length $L$, carrying a uniform current $I$ with potential drop $V$: $E=V/L$ along it, $B=\mu_0I/2\pi a$ circumferential at the surface.
+> - $\mathbf S=\mathbf E\times\mathbf B/\mu_0$ points **radially inward**, $S=\dfrac{VI}{2\pi aL}$, so the power entering is $S\cdot2\pi aL=VI$, "exactly what we concluded on much more direct grounds" (Griffiths §7.1.1).
+> - Numbers for copper ($\rho=1.68\times10^{-8}\ \Omega\,$m), $a=1$ mm, $L=1$ m, $I=10$ A: $R=5.35$ m$\Omega$, $V=53.5$ mV, $S=85.1$ W/m², power $=0.535$ W $=I^2R$.
 
 > [!example] Worked example 2: the charging capacitor, where does the energy come from? (setting of Griffiths Problem 8.2)
-> $R=5$ cm plates, $d=2$ mm, constant $I=2$ A (ED03 Worked example 1). In the gap $E=It/(\epsilon_0\pi R^2)$ (growing) and $B=\mu_0Ir/2\pi R^2$ (constant in time), azimuthal. $\mathbf S=\mathbf E\times\mathbf B/\mu_0$ then points **radially inward**: the energy enters the gap *through the rim*, not along the wires. Power through the rim: $S(R)\cdot2\pi Rd=\dfrac{E\,I}{2\pi R}\cdot2\pi Rd=EId$. The field energy is $U=\tfrac12\epsilon_0E^2\pi R^2d$ ($B$ is constant, so the magnetic energy does not change), $\dfrac{\mathrm dU}{\mathrm dt}=\epsilon_0E\dot E\,\pi R^2d=EId$ ✓. Numbers at $t=1$ ns: $E=2.876\times10^4$ V/m, $V=Ed=57.5$ V, power $=115.04$ W from both the Poynting flux and $\mathrm dU/\mathrm dt$ and from $VI$ (panel A). Here $W=0$ (no charge in the gap).
+> - $R=5$ cm plates, $d=2$ mm, constant $I=2$ A (ED03 Worked example 1). In the gap $E=It/(\epsilon_0\pi R^2)$ (growing) and $B=\mu_0Ir/2\pi R^2$ (constant in time), azimuthal.
+> - $\mathbf S=\mathbf E\times\mathbf B/\mu_0$ then points **radially inward**: the energy enters the gap *through the rim*, not along the wires.
+> - Power through the rim:
+>
+>   $$
+>   \begin{aligned}
+>   S(R)\cdot2\pi Rd&=\dfrac{E\,I}{2\pi R}\cdot2\pi Rd\\
+>   &=EId
+>   \end{aligned}.
+>   $$
+> - The field energy is $U=\tfrac12\epsilon_0E^2\pi R^2d$ ($B$ is constant, so the magnetic energy does not change), $\dfrac{\mathrm dU}{\mathrm dt}=\epsilon_0E\dot E\,\pi R^2d=EId$ ✓.
+> - Numbers at $t=1$ ns: $E=2.876\times10^4$ V/m, $V=Ed=57.5$ V, power $=115.04$ W from both the Poynting flux and $\mathrm dU/\mathrm dt$ and from $VI$ (panel A).
+> - Here $W=0$ (no charge in the gap).
 
 > [!example] Worked example 3 (Griffiths Example 8.3, first half): power down a coaxial cable
-> Inner radius $a$, outer $b$, charge per length $\lambda$ on the inner conductor, current $I$: $E=\dfrac{\lambda}{2\pi\epsilon_0s}\hat{\mathbf s}$, $B=\dfrac{\mu_0I}{2\pi s}\hat{\boldsymbol\phi}$, $\mathbf S=\dfrac{\lambda I}{4\pi^2\epsilon_0s^2}\hat{\mathbf z}$. Power: $P=\int_a^b\dfrac{\lambda I}{4\pi^2\epsilon_0s^2}2\pi s\,\mathrm ds=\dfrac{\lambda I}{2\pi\epsilon_0}\ln\frac ba=IV$, with $V=\dfrac{\lambda}{2\pi\epsilon_0}\ln\frac ba$: the energy flows *in the space between the conductors*.
+> Inner radius $a$, outer $b$, charge per length $\lambda$ on the inner conductor, current $I$: $E=\dfrac{\lambda}{2\pi\epsilon_0s}\hat{\mathbf s}$, $B=\dfrac{\mu_0I}{2\pi s}\hat{\boldsymbol\phi}$,
+>
+> $$
+> \mathbf S=\dfrac{\lambda I}{4\pi^2\epsilon_0s^2}\hat{\mathbf z}.
+> $$
+>
+> Power: $P=\int_a^b\dfrac{\lambda I}{4\pi^2\epsilon_0s^2}2\pi s\,\mathrm ds=\dfrac{\lambda I}{2\pi\epsilon_0}\ln\frac ba=IV$, with $V=\dfrac{\lambda}{2\pi\epsilon_0}\ln\frac ba$: the energy flows *in the space between the conductors*.
 
 ## 3. Momentum
 ### 3.1 Newton's third law fails
-Griffiths (§8.2.1): two identical charges moving at the same speed along perpendicular tracks (the $x$ and $y$ axes, approaching the origin). Each moving charge's $\mathbf E$ still points radially from its instantaneous position and $\mathbf B$ circulates around its axis (proved in his Ch. 10). The electric forces are equal and opposite, but the magnetic force of $q_1$ on $q_2$ points along $+x$ while that of $q_2$ on $q_1$ points along $+y$: "equal but not opposite". In electro- and magnetostatics the third law holds, in electrodynamics it does not. Since conservation of momentum rests on the cancellation of internal forces, *the fields must carry momentum*: "whatever momentum is lost to the particles is gained by the fields".
+- Griffiths (§8.2.1): two identical charges moving at the same speed along perpendicular tracks (the $x$ and $y$ axes, approaching the origin).
+- Each moving charge's $\mathbf E$ still points radially from its instantaneous position and $\mathbf B$ circulates around its axis (proved in his Ch. 10).
+- The electric forces are equal and opposite, but the magnetic force of $q_1$ on $q_2$ points along $+x$ while that of $q_2$ on $q_1$ points along $+y$: "equal but not opposite".
+- In electro- and magnetostatics the third law holds, in electrodynamics it does not.
+- Since conservation of momentum rests on the cancellation of internal forces, *the fields must carry momentum*: "whatever momentum is lost to the particles is gained by the fields".
 
 ### 3.2 The stress tensor
 > [!derivation] Derivation · The stress tensor
@@ -116,7 +146,10 @@ Griffiths (§8.2.1): two identical charges moving at the same speed along perpen
 >
 > $$\mathbf F=\oint_S\overleftrightarrow T\!\cdot\!\mathrm d\mathbf a-\epsilon_0\mu_0\frac{\mathrm d}{\mathrm dt}\int_V\mathbf S\,\mathrm d\tau,\qquad\mathbf F=\oint_S\overleftrightarrow T\!\cdot\!\mathrm d\mathbf a\ \ (\text{static}).\tag{3.2}$$
 >
-> **5.** **Meaning.** $T_{ij}$ is the force per unit area in direction $i$ on a surface element oriented along $j$: the diagonal entries are **pressures**, the off-diagonal ones **shears** (Griffiths). Jackson notes that $\sum_\beta T_{\alpha\beta}n_\beta$ is "the force per unit area transmitted across the surface $S$ and acting on the combined system of particles and fields inside $V$", so (6.122) "can be used to calculate the forces acting on material objects in electromagnetic fields by enclosing the objects with a boundary surface $S$". For a uniform field $E\hat{\mathbf z}$: $T_{zz}=+\tfrac12\epsilon_0E^2$ (tension along the field lines) and $T_{xx}=T_{yy}=-\tfrac12\epsilon_0E^2$ (pressure across them).
+> **5.** **Meaning.** $T_{ij}$ is the force per unit area in direction $i$ on a surface element oriented along $j$: the diagonal entries are **pressures**, the off-diagonal ones **shears** (Griffiths).
+>
+> - Jackson notes that $\sum_\beta T_{\alpha\beta}n_\beta$ is "the force per unit area transmitted across the surface $S$ and acting on the combined system of particles and fields inside $V$", so (6.122) "can be used to calculate the forces acting on material objects in electromagnetic fields by enclosing the objects with a boundary surface $S$".
+> - For a uniform field $E\hat{\mathbf z}$: $T_{zz}=+\tfrac12\epsilon_0E^2$ (tension along the field lines) and $T_{xx}=T_{yy}=-\tfrac12\epsilon_0E^2$ (pressure across them).
 
 ### 3.3 Momentum conservation
 With $\mathbf p_{\mathrm{mech}}$ the mechanical momentum in $V$ (only electromagnetic forces assumed), Griffiths (8.27) and Jackson (6.121)-(6.122) say
@@ -133,10 +166,30 @@ $$\boxed{\;\mathbf g=\epsilon_0\mu_0\mathbf S=\epsilon_0\,\mathbf E\times\mathbf
 > Griffiths stresses that $\mathbf S$ appears in two roles (energy per area per time, and $c^2\times$ momentum per volume) and $\overleftrightarrow T$ in two roles (stress, and minus the momentum current).
 
 ### 3.4 Momentum in media (🟡)
-Jackson (6.123) warns: a treatment with the macroscopic equations leads to an *apparent* momentum density $\mathbf g=\mathbf D\times\mathbf B$ (Minkowski, 1908), but "the generally accepted expression for a medium at rest" is $\mathbf g=\tfrac1{c^2}\mathbf E\times\mathbf H=\tfrac1{c^2}\mathbf S$. He adds that $\mathbf g$ is the momentum associated with the fields, and that there is an *additional co-travelling momentum within the medium* from the mechanical momentum of the electrons in the molecular dipoles; the Minkowski momentum of a plane wave is the "pseudomomentum" of the wave vector ($\hbar\mathbf k=n\hbar\omega/c$ for a photon). He also refers to Landau-Lifshitz Vol. 8 for the statistical details (§§10, 15, 16, 31, 35 of the Continuous Media volume, cited in his text; not read here).
+- Jackson (6.123) warns: a treatment with the macroscopic equations leads to an *apparent* momentum density $\mathbf g=\mathbf D\times\mathbf B$ (Minkowski, 1908), but "the generally accepted expression for a medium at rest" is
+
+  $$
+  \begin{aligned}
+  \mathbf g&=\tfrac1{c^2}\mathbf E\times\mathbf H\\
+  &=\tfrac1{c^2}\mathbf S
+  \end{aligned}.
+  $$
+- He adds that $\mathbf g$ is the momentum associated with the fields, and that there is an *additional co-travelling momentum within the medium* from the mechanical momentum of the electrons in the molecular dipoles; the Minkowski momentum of a plane wave is the "pseudomomentum" of the wave vector ($\hbar\mathbf k=n\hbar\omega/c$ for a photon).
+- He also refers to Landau-Lifshitz Vol. 8 for the statistical details (§§10, 15, 16, 31, 35 of the Continuous Media volume, cited in his text; not read here).
 
 > [!example] Worked example 4 (Griffiths Example 8.2): force on a charged half-ball
-> The northern half of a uniformly charged solid ball (radius $R$, charge $Q$). Surround it by the "bowl" (hemisphere of radius $R$) plus the equatorial disk. On the bowl $E=\dfrac{Q}{4\pi\epsilon_0R^2}\hat{\mathbf r}$ and $T_{zj}\mathrm da_j=\dfrac{\epsilon_0}{2}E^2\sin\theta\cos\theta\,R^2\,\mathrm d\theta\,\mathrm d\phi$ (Griffiths (8.22)-(8.23)): $F_{\mathrm{bowl}}=\dfrac1{4\pi\epsilon_0}\dfrac{Q^2}{8R^2}$. On the disk (inside the ball, $\mathbf E=\dfrac{Q\mathbf r}{4\pi\epsilon_0R^3}$, $T_{zz}=-\tfrac{\epsilon_0}2E_\perp^2$, $\mathrm d\mathbf a=-\hat{\mathbf z}\,r\,\mathrm dr\,\mathrm d\phi$): $F_{\mathrm{disk}}=\dfrac1{4\pi\epsilon_0}\dfrac{Q^2}{16R^2}$. Total (8.26):
+> - The northern half of a uniformly charged solid ball (radius $R$, charge $Q$). Surround it by the "bowl" (hemisphere of radius $R$) plus the equatorial disk.
+> - On the bowl $E=\dfrac{Q}{4\pi\epsilon_0R^2}\hat{\mathbf r}$ and $T_{zj}\mathrm da_j=\dfrac{\epsilon_0}{2}E^2\sin\theta\cos\theta\,R^2\,\mathrm d\theta\,\mathrm d\phi$ (Griffiths (8.22)-(8.23)):
+>
+>   $$
+>   F_{\mathrm{bowl}}=\dfrac1{4\pi\epsilon_0}\dfrac{Q^2}{8R^2}.
+>   $$
+> - On the disk (inside the ball, $\mathbf E=\dfrac{Q\mathbf r}{4\pi\epsilon_0R^3}$, $T_{zz}=-\tfrac{\epsilon_0}2E_\perp^2$, $\mathrm d\mathbf a=-\hat{\mathbf z}\,r\,\mathrm dr\,\mathrm d\phi$):
+>
+>   $$
+>   F_{\mathrm{disk}}=\dfrac1{4\pi\epsilon_0}\dfrac{Q^2}{16R^2}.
+>   $$
+> - Total (8.26):
 >
 > $$F=\frac{1}{4\pi\epsilon_0}\frac{3Q^2}{16R^2}.$$
 >
@@ -149,13 +202,22 @@ Jackson (6.123) warns: a treatment with the macroscopic equations leads to an *a
 The field's angular momentum density is $\boldsymbol\ell=\mathbf r\times\mathbf g=\epsilon_0\,\mathbf r\times(\mathbf E\times\mathbf B)$ (Griffiths (8.33)). Griffiths states the striking consequence: *"even perfectly static fields can harbor momentum and angular momentum, as long as $\mathbf E\times\mathbf B$ is non-zero"*, and the conservation laws hold only when the field contributions are included. (Jackson does not derive angular-momentum conservation in the text: he leaves it as Problem 6.10, which I have not read.)
 
 > [!example] Worked example 6 (Griffiths Example 8.4, a version of Feynman's disk paradox): where does the angular momentum come from?
-> A long solenoid (radius $R$, $n$ turns/length, current $I$). Coaxial with it, two long non-conducting cylindrical shells (length $l\gg b$): the inner one (radius $a<R$) carries $+Q$, the outer one (radius $b>R$) carries $-Q$. Switch the current down to zero slowly; the cylinders begin to rotate. Whence the angular momentum?
+> - A long solenoid (radius $R$, $n$ turns/length, current $I$).
+> - Coaxial with it, two long non-conducting cylindrical shells (length $l\gg b$): the inner one (radius $a<R$) carries $+Q$, the outer one (radius $b>R$) carries $-Q$.
+> - Switch the current down to zero slowly; the cylinders begin to rotate. Whence the angular momentum?
 >
 > *Before:* $\mathbf E=\dfrac{Q}{2\pi\epsilon_0l}\dfrac1s\hat{\mathbf s}$ between the cylinders and $\mathbf B=\mu_0nI\hat{\mathbf z}$ inside the solenoid, so in $a<s<R$ the momentum density is $\mathbf g=-\dfrac{\mu_0nIQ}{2\pi ls}\hat{\boldsymbol\phi}$ and $(\mathbf r\times\mathbf g)_z=-\dfrac{\mu_0nIQ}{2\pi l}$ (constant). Multiplying by the volume $\pi(R^2-a^2)l$ gives the field angular momentum (Griffiths (8.34))
 >
 > $$\mathbf L_{\mathrm{em}}=-\tfrac12\mu_0nIQ\,(R^2-a^2)\,\hat{\mathbf z}.$$
 >
-> *During the switch-off:* Faraday's law induces $E_\phi=-\tfrac12\mu_0n\dot I\,s$ ($s<R$) and $-\tfrac12\mu_0n\dot IR^2/s$ ($s>R$). Torques on the cylinders: $N_b=\tfrac12\mu_0nQR^2\dot I\,\hat{\mathbf z}$ and $N_a=-\tfrac12\mu_0nQa^2\dot I\,\hat{\mathbf z}$; integrating from $I$ to $0$: $\mathbf L_b=-\tfrac12\mu_0nIQR^2\hat{\mathbf z}$ and $\mathbf L_a=+\tfrac12\mu_0nIQa^2\hat{\mathbf z}$. Sum: $\mathbf L_a+\mathbf L_b=\mathbf L_{\mathrm{em}}$. The angular momentum stored in the fields is transferred to the cylinders; total conserved.
+> - *During the switch-off:* Faraday's law induces $E_\phi=-\tfrac12\mu_0n\dot I\,s$ ($s<R$) and $-\tfrac12\mu_0n\dot IR^2/s$ ($s>R$).
+> - Torques on the cylinders: $N_b=\tfrac12\mu_0nQR^2\dot I\,\hat{\mathbf z}$ and $N_a=-\tfrac12\mu_0nQa^2\dot I\,\hat{\mathbf z}$; integrating from $I$ to $0$: $\mathbf L_b=-\tfrac12\mu_0nIQR^2\hat{\mathbf z}$ and $\mathbf L_a=+\tfrac12\mu_0nIQa^2\hat{\mathbf z}$.
+> - Sum:
+>
+>   $$
+>   \mathbf L_a+\mathbf L_b=\mathbf L_{\mathrm{em}}.
+>   $$
+> - The angular momentum stored in the fields is transferred to the cylinders; total conserved.
 >
 > Numbers: $n=1000$ m⁻¹, $I=1$ A, $Q=1\ \mu$C, $R=2$ cm, $a=1$ cm: $L_{\mathrm{em}}=-1.885\times10^{-13}$ J s (panel C).
 
@@ -215,7 +277,9 @@ flowchart TD
 ## Practice
 > [!question]- P1. Poynting's theorem in a vacuum region
 > Derive $\partial_tu=-\nabla\!\cdot\!\mathbf S$ for $\rho=\mathbf J=0$.
-> **Solution.** With $\mathbf J=0$: $0=\mathbf E\!\cdot\!(\nabla\times\mathbf B)/\mu_0-\epsilon_0\mathbf E\!\cdot\!\partial_t\mathbf E$. Use $\mathbf E\!\cdot\!(\nabla\times\mathbf B)=\mathbf B\!\cdot\!(\nabla\times\mathbf E)-\nabla\!\cdot\!(\mathbf E\times\mathbf B)$ and Faraday: $\mathbf B\!\cdot\!(\nabla\times\mathbf E)=-\mathbf B\!\cdot\!\partial_t\mathbf B$. So $\partial_t(\tfrac12\epsilon_0E^2+B^2/2\mu_0)=-\nabla\!\cdot\!\mathbf S$. ∎
+> - **Solution.** With $\mathbf J=0$: $0=\mathbf E\!\cdot\!(\nabla\times\mathbf B)/\mu_0-\epsilon_0\mathbf E\!\cdot\!\partial_t\mathbf E$.
+> - Use $\mathbf E\!\cdot\!(\nabla\times\mathbf B)=\mathbf B\!\cdot\!(\nabla\times\mathbf E)-\nabla\!\cdot\!(\mathbf E\times\mathbf B)$ and Faraday: $\mathbf B\!\cdot\!(\nabla\times\mathbf E)=-\mathbf B\!\cdot\!\partial_t\mathbf B$.
+> - So $\partial_t(\tfrac12\epsilon_0E^2+B^2/2\mu_0)=-\nabla\!\cdot\!\mathbf S$. ∎
 
 > [!question]- P2. Joule heating from Poynting
 > Wire of radius 1 mm, length 1 m, $I=10$ A, $\rho=1.68\times10^{-8}\ \Omega$ m. Find $\mathbf S$ at the surface and the power.

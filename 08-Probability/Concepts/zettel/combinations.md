@@ -10,7 +10,12 @@ trust_tier: agent_written
 > [!definition] Definition
 > The number of unordered subsets of cardinality r chosen from a collection of n distinct items, evaluated by dividing the number of length-r permutations by r!.
 
-$$\binom{n}{r} = \frac{n!}{(n - r)! r!} = \frac{n(n - 1) \dots (n - r + 1)}{r!}$$
+$$
+\begin{aligned}
+\binom{n}{r}&=\frac{n!}{(n - r)! r!}\\
+&=\frac{n(n - 1) \dots (n - r + 1)}{r!}
+\end{aligned}
+$$
 
 ## Links
 - used-in:: [[zettel/pascal-s-identity]] — Pascal's identity is an additive recurrence relation between combinations of adjacent indices

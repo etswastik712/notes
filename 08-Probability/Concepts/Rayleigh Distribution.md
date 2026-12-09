@@ -24,7 +24,7 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 ## Mean by parts
 $E[X]=\int_0^\infty x\cdot xe^{-x^2/2}dx=\big[-xe^{-x^2/2}\big]+\int_0^\infty e^{-x^2/2}dx=\frac12\sqrt{2\pi}$.
 
-$P[1<X<3]=e^{-1/2}-e^{-9/2}=0.5954$. Quantiles: $q_i=\sqrt{-2\ln(1-\frac i4)}$. If $R$ is Rayleigh then $R^2/2\sim$ Exp$(1)$ and $\int_0^\infty x^2e^{-x^2/2}dx=\frac12\sqrt{2\pi}$ also gives $E[Z^2]=1$.
+- $P[1<X<3]=e^{-1/2}-e^{-9/2}=0.5954$. Quantiles: $q_i=\sqrt{-2\ln(1-\frac i4)}$. If $R$ is Rayleigh then $R^2/2\sim$ Exp$(1)$ and $\int_0^\infty x^2e^{-x^2/2}dx=\frac12\sqrt{2\pi}$ also gives $E[Z^2]=1$.
 
 Used in: [[PR05 Continuous Random Variables]]. Related: [[Normal Distribution]] · [[Exponential Distribution]] · [[Cumulative Distribution Function]].
 

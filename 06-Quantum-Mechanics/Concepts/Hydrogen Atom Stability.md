@@ -25,7 +25,8 @@ tags: [subject/qm, type/concept, taught, extra/beyond, src/lecture-notes, status
 $\mathrm dE/\mathrm dr=0\Rightarrow r_{\min}=a_0$, $E_{\min}=-\hbar^2/2m_ea_0^2=-2.18\times10^{-18}$ J $=-13.61$ eV (measured $13.606$ eV).
 
 > [!pitfall] Trust the scaling, not the prefactor
-> The estimate uses $\Delta p\sim\hbar/r$. With the strict $\Delta p\ge\hbar/2r$ the minimum is at $a_0/4$ with $-54.4$ eV. The exact agreement is a happy accident of the Coulomb problem; the scaling $a_0\propto\hbar^2/me^2$, $E\propto me^4/\hbar^2$ is robust.
+> - The estimate uses $\Delta p\sim\hbar/r$. With the strict $\Delta p\ge\hbar/2r$ the minimum is at $a_0/4$ with $-54.4$ eV.
+> - The exact agreement is a happy accident of the Coulomb problem; the scaling $a_0\propto\hbar^2/me^2$, $E\propto me^4/\hbar^2$ is robust.
 
 > [!extra-beyond]- 🔵 Extra (beyond): ions
 > $E=A/r^2-B/r\Rightarrow r=2A/B$, $E=-B^2/4A$. Nuclear charge $Ze$: $r=a_0/Z$, $E=-Z^2\times13.6$ eV; He$^+$ gives $-54.4$ eV, the exact value.

@@ -22,7 +22,8 @@ tags: [subject/gravitation, type/chapter, extra/book, extra/beyond, src/book, st
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
 > [!intuition] Starting point
-> Ask which events can send light to one observer for the entire future of that observer. Restricted access can occur even in flat spacetime for an accelerating observer. Use radial null trajectories to decide which edges of a coordinate chart are physical causal limits.
+> - Ask which events can send light to one observer for the entire future of that observer. Restricted access can occur even in flat spacetime for an accelerating observer.
+> - Use radial null trajectories to decide which edges of a coordinate chart are physical causal limits.
 
 > [!key] After this chapter you can
 > - Derive the Rindler metric directly from flat spacetime.
@@ -38,10 +39,14 @@ tags: [subject/gravitation, type/chapter, extra/book, extra/beyond, src/book, st
 
 <span class="scope-extra-book">extra · book</span> *Carroll §7–8; Tong §4 and 6; IISER Pune Advanced Gravitation outline*
 
-Set $c=1$ and in the Minkowski right wedge write $T=\rho\sinh\eta$, $X=\rho\cosh\eta$ with $\rho>0$. Differentiate and subtract to get $-dT^2+dX^2=-\rho^2d\eta^2+d\rho^2$. Constant $\rho$ observers have proper time $\tau=\rho\eta$ and worldlines $X^2-T^2=\rho^2$. Differentiating twice with respect to $\tau$ gives proper acceleration with norm $1/\rho$. The null lines $X=\pm T$ bound the chart. A worldline kept accelerated forever cannot receive all signals that inertial observers can exchange. A flat-spacetime Riemann measurement stays zero throughout the region.
+- Set $c=1$ and in the Minkowski right wedge write $T=\rho\sinh\eta$, $X=\rho\cosh\eta$ with $\rho>0$. Differentiate and subtract to get $-dT^2+dX^2=-\rho^2d\eta^2+d\rho^2$.
+- Constant $\rho$ observers have proper time $\tau=\rho\eta$ and worldlines $X^2-T^2=\rho^2$. Differentiating twice with respect to $\tau$ gives proper acceleration with norm $1/\rho$.
+- The null lines $X=\pm T$ bound the chart. A worldline kept accelerated forever cannot receive all signals that inertial observers can exchange.
+- A flat-spacetime Riemann measurement stays zero throughout the region.
 
 > [!intuition] Who has access to the signal?
-> An observer who keeps accelerating away approaches a null path but remains timelike. Some light signals can never catch that observer. Changing the observer or ending the acceleration changes this causal access.
+> - An observer who keeps accelerating away approaches a null path but remains timelike. Some light signals can never catch that observer.
+> - Changing the observer or ending the acceleration changes this causal access.
 
 > [!example] Compare two stationary clocks · 🔵 Extra beyond
 > At $\rho_2=2\rho_1$, equal increments in $\eta$ contain twice as much proper time on the upper trajectory, and its proper acceleration is half as large. Near a nonextremal stationary horizon a suitable local radial-time metric approaches this form to leading order.
@@ -73,15 +78,21 @@ Set $c=1$ and in the Minkowski right wedge write $T=\rho\sinh\eta$, $X=\rho\cosh
 > **7.** If the horizon is extremal the linear term vanishes and this particular derivation fails.
 
 > [!example] Compare acceleration and surface gravity · 🔵 Extra beyond
-> For Schwarzschild, $f'=2M/r^2$ gives $\kappa=1/(4M)$. A static observer close to the horizon has large local acceleration, proportional to $1/\rho$. Multiplying by its lapse $N\simeq\kappa\rho$ gives a finite limit $\kappa$. Surface gravity uses this redshifted quantity, rather than a local acceleration measured by an observer sitting on the horizon.
+> - For Schwarzschild, $f'=2M/r^2$ gives $\kappa=1/(4M)$. A static observer close to the horizon has large local acceleration, proportional to $1/\rho$.
+> - Multiplying by its lapse $N\simeq\kappa\rho$ gives a finite limit $\kappa$. Surface gravity uses this redshifted quantity, rather than a local acceleration measured by an observer sitting on the horizon.
 
 ## Vacuum curvature set by the cosmological constant
 
 <span class="scope-extra-book">extra · book</span> *Carroll §7–8; Tong §4 and 6; IISER Pune Advanced Gravitation outline*
 
-With $T_{\mu\nu}=0$ in four dimensions, trace-reverse the Einstein equation to obtain $R_{\mu\nu}=\Lambda g_{\mu\nu}$. Maximal symmetry further fixes $R_{\mu\nu\rho\sigma}=K(g_{\mu\rho}g_{\nu\sigma}-g_{\mu\sigma}g_{\nu\rho})$ with $K=\Lambda/3$. For $\Lambda=+3/L^2$, de Sitter has a static patch with $f=1-r^2/L^2$ and a cosmological horizon at $r=L$. Its flat expanding slicing has $a\propto e^{t/L}$ in $c=1$ units. An observer has access to a bounded region even though a global chart covers more.
+- With $T_{\mu\nu}=0$ in four dimensions, trace-reverse the Einstein equation to obtain $R_{\mu\nu}=\Lambda g_{\mu\nu}$.
+- Maximal symmetry further fixes $R_{\mu\nu\rho\sigma}=K(g_{\mu\rho}g_{\nu\sigma}-g_{\mu\sigma}g_{\nu\rho})$ with $K=\Lambda/3$.
+- For $\Lambda=+3/L^2$, de Sitter has a static patch with $f=1-r^2/L^2$ and a cosmological horizon at $r=L$. Its flat expanding slicing has $a\propto e^{t/L}$ in $c=1$ units.
+- An observer has access to a bounded region even though a global chart covers more.
 
-For $\Lambda=-3/L^2$ the anti-de Sitter static factor is $f=1+r^2/L^2$. Radial light travel from $r=0$ to the conformal boundary takes coordinate time $\int_0^\infty dr/(1+r^2/L^2)=\pi L/2$. The boundary is timelike, and a well-posed global wave evolution needs suitable boundary conditions. In the universal cover the periodic time of the simple embedding is unwrapped. De Sitter and anti-de Sitter diagram boundaries have different causal characters.
+- For $\Lambda=-3/L^2$ the anti-de Sitter static factor is $f=1+r^2/L^2$. Radial light travel from $r=0$ to the conformal boundary takes coordinate time $\int_0^\infty dr/(1+r^2/L^2)=\pi L/2$.
+- The boundary is timelike, and a well-posed global wave evolution needs suitable boundary conditions. In the universal cover the periodic time of the simple embedding is unwrapped.
+- De Sitter and anti-de Sitter diagram boundaries have different causal characters.
 
 > [!example] Sign and scale · 🔵 Extra beyond
 > For $L=10$ in length units, $R=+0.12$ in inverse-length squared for de Sitter and $-0.12$ for anti-de Sitter. The radial AdS light time from the centre to conformal infinity is $5\pi$ in the corresponding time units.
@@ -92,12 +103,18 @@ For $\Lambda=-3/L^2$ the anti-de Sitter static factor is $f=1+r^2/L^2$. Radial l
 
 ### Read the difference between the two vacuum boundaries
 
-In four dimensions the constant-curvature identity gives $R_{\mu\nu}=3K g_{\mu\nu}$ and $R=12K$. A second invariant is $R_{\mu\nu\rho\sigma}R^{\mu\nu\rho\sigma}=24K^2$, the same for both signs at the same radius $L$. Measuring only that squared invariant would not recover the sign of $\Lambda$. The Ricci scalar and causal diagrams distinguish them.
+- In four dimensions the constant-curvature identity gives $R_{\mu\nu}=3K g_{\mu\nu}$ and $R=12K$. A second invariant is $R_{\mu\nu\rho\sigma}R^{\mu\nu\rho\sigma}=24K^2$, the same for both signs at the same radius $L$.
+- Measuring only that squared invariant would not recover the sign of $\Lambda$. The Ricci scalar and causal diagrams distinguish them.
 
-For AdS write $r=L\tan\chi$, $t=L\tau$. The metric factors into $L^2\sec^2\chi$ times $-d\tau^2+d\chi^2+\sin^2\chi\,d\Omega^2$, with $0\le\chi<\pi/2$. Once the divergent positive scale is dropped for diagramming, $\chi=\pi/2$ has a timelike induced boundary and light reaches it at a finite conformal time. Boundary conditions can therefore affect later evolution in the interior. In the de Sitter static patch, $f=1-r^2/L^2$ and the radial null integral $\int dr/f$ diverges toward $r=L$ in that patch's time coordinates. A regular patch extension, rather than a timelike outer boundary condition, is needed to cover beyond the cosmological horizon.
+- For AdS write $r=L\tan\chi$, $t=L\tau$. The metric factors into $L^2\sec^2\chi$ times $-d\tau^2+d\chi^2+\sin^2\chi\,d\Omega^2$, with $0\le\chi<\pi/2$.
+- Once the divergent positive scale is dropped for diagramming, $\chi=\pi/2$ has a timelike induced boundary and light reaches it at a finite conformal time.
+- Boundary conditions can therefore affect later evolution in the interior.
+- In the de Sitter static patch, $f=1-r^2/L^2$ and the radial null integral $\int dr/f$ diverges toward $r=L$ in that patch's time coordinates.
+- A regular patch extension, rather than a timelike outer boundary condition, is needed to cover beyond the cosmological horizon.
 
 > [!pitfall] A Rindler horizon is not a curvature singularity
-> The Rindler transformation starts from exact Minkowski spacetime, where every Riemann component vanishes. Its boundary comes from the set accessible to the uniformly accelerated observer. In de Sitter the curvature is constant and finite, while the horizon again partitions causal access for a family of observers.
+> - The Rindler transformation starts from exact Minkowski spacetime, where every Riemann component vanishes. Its boundary comes from the set accessible to the uniformly accelerated observer.
+> - In de Sitter the curvature is constant and finite, while the horizon again partitions causal access for a family of observers.
 
 > [!connection] Tie the geometry back to observations
 > [[GR06 FLRW Geometry and Cosmological Expansion]] uses the expanding de Sitter slicing. [[GR08 Horizons Kerr Geometry and Compact Stars]] uses horizons from global causal structure and the surface-gravity scale for thermodynamics.
@@ -110,13 +127,17 @@ A global slicing of de Sitter with positive $\Lambda=3/L^2$ uses $ds^2=-dt^2+L^2
 $$
 ds^2=L^2\sec^2\eta\,[-d\eta^2+d\chi^2+\sin^2\chi\,d\Omega_2^2],\qquad 0\le\chi\le\pi .
 $$
-Dropping the positive prefactor for causal diagramming makes $\eta=\pm\pi/2$ finite horizontal boundaries. They are spacelike because their remaining tangent metric is positive. The AdS boundary above is instead at constant spatial coordinate $\chi=\pi/2$ and is timelike. This comparison uses global spacetime for de Sitter and the universal cover for anti-de Sitter.
+- Dropping the positive prefactor for causal diagramming makes $\eta=\pm\pi/2$ finite horizontal boundaries. They are spacelike because their remaining tangent metric is positive.
+- The AdS boundary above is instead at constant spatial coordinate $\chi=\pi/2$ and is timelike. This comparison uses global spacetime for de Sitter and the universal cover for anti-de Sitter.
 
 > [!example] Check which part of a spatial slice can signal an observer · 🔵 Extra beyond
-> Put a comoving observer at $\chi=0$, and send an inward photon from $\chi=\chi_e$ at $\eta=0$. Its radial conformal slope is $d\chi/d\eta=-1$, so arrival would be at $\eta=\chi_e$. If $\chi_e=1$ rad the signal arrives. If $\chi_e=2$ radians, the required $\eta$ exceeds future conformal infinity at $\pi/2$. The observer cannot receive the event although the global spacetime includes it.
+> - Put a comoving observer at $\chi=0$, and send an inward photon from $\chi=\chi_e$ at $\eta=0$. Its radial conformal slope is $d\chi/d\eta=-1$, so arrival would be at $\eta=\chi_e$.
+> - If $\chi_e=1$ rad the signal arrives. If $\chi_e=2$ radians, the required $\eta$ exceeds future conformal infinity at $\pi/2$.
+> - The observer cannot receive the event although the global spacetime includes it.
 
 > [!pitfall] A finite coordinate interval says little without the conformal factor
-> De Sitter proper time $t$ runs to infinity as $\eta$ approaches $\pi/2$. The finite height of the diagram is a useful representation of causal directions. It does not imply finite lifetime for a comoving clock.
+> - De Sitter proper time $t$ runs to infinity as $\eta$ approaches $\pi/2$. The finite height of the diagram is a useful representation of causal directions.
+> - It does not imply finite lifetime for a comoving clock.
 
 ### Why does anti-de Sitter space need boundary data?
 
@@ -126,7 +147,8 @@ Dropping the positive prefactor for causal diagramming makes $\eta=\pm\pi/2$ fin
 > An outgoing radial null ray approaches the conformal boundary in finite global time despite infinite spatial proper distance. Field evolution requires a boundary prescription.
 
 > [!intuition] A finite edge on a diagram does not specify a boundary condition
-> Compactifying coordinates squeezes long distances onto a page. To decide whether signals can enter, follow the limiting null rays and determine the causal character of the edge. A boundary law for waves is additional physics or mathematics.
+> - Compactifying coordinates squeezes long distances onto a page. To decide whether signals can enter, follow the limiting null rays and determine the causal character of the edge.
+> - A boundary law for waves is additional physics or mathematics.
 
 > [!derivation]+ Derivation · Causal character of the global AdS boundary
 >
@@ -150,11 +172,16 @@ Dropping the positive prefactor for causal diagramming makes $\eta=\pm\pi/2$ fin
 > ds^2=L^2\sec^2\chi\,
 > [-d\eta^2+d\chi^2+\sin^2\chi\,d\Omega^2],\quad 0\le\chi<\pi/2 .
 > $$
-> Removing the positive conformal factor preserves null directions. The surface at $\chi=\pi/2$ has a timelike direction along $\eta$. A reflected pulse can return to the origin after global time $\pi L$. Initial data in the interior alone cannot specify what comes back: a boundary condition such as reflection must also be chosen for wave evolution. The conformal boundary is an ideal limit. A reflecting condition specifies the behaviour of fields there.
+> - Removing the positive conformal factor preserves null directions. The surface at $\chi=\pi/2$ has a timelike direction along $\eta$.
+> - A reflected pulse can return to the origin after global time $\pi L$.
+> - Initial data in the interior alone cannot specify what comes back: a boundary condition such as reflection must also be chosen for wave evolution.
+> - The conformal boundary is an ideal limit. A reflecting condition specifies the behaviour of fields there.
 >
 > **4. Contrast with the static de Sitter horizon.**
 >
-> For comparison use the de Sitter static factor $1-r^2/L^2$. The analogous radial integral is $L\,\mathrm{artanh}(r/L)$ for $r<L$. It diverges as the detector's static chart approaches its horizon. In a regular global chart the light ray continues. A static observer at the origin has access to only part of the manifold. Reversing the sign of curvature has changed the causal question asked by the static chart.
+> - For comparison use the de Sitter static factor $1-r^2/L^2$. The analogous radial integral is $L\,\mathrm{artanh}(r/L)$ for $r<L$.
+> - It diverges as the detector's static chart approaches its horizon. In a regular global chart the light ray continues.
+> - A static observer at the origin has access to only part of the manifold. Reversing the sign of curvature has changed the causal question asked by the static chart.
 
 The discussion uses the universal cover of AdS, with unrestricted time. Boundary quantum theories and the AdS/CFT correspondence are outside this classical comparison.
 
@@ -175,7 +202,8 @@ flowchart LR
 <span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
 
 > [!summary]
-> A uniformly accelerated observer has a horizon even in flat spacetime. A cosmological constant sets the curvature scale of maximally symmetric spacetime. Different coordinate patches expose different parts of their causal diagrams.
+> - A uniformly accelerated observer has a horizon even in flat spacetime. A cosmological constant sets the curvature scale of maximally symmetric spacetime.
+> - Different coordinate patches expose different parts of their causal diagrams.
 
 ## Practice
 
@@ -192,7 +220,8 @@ flowchart LR
 
 <span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
 
-A worldline in Minkowski spacetime has $X^2-T^2=4$ in units with $c=1$ and stays in the right wedge. Compute its constant proper acceleration and how much proper time elapses when $\eta$ grows from 0 to 3. Locate the null asymptote and compare with a curvature invariant.
+- A worldline in Minkowski spacetime has $X^2-T^2=4$ in units with $c=1$ and stays in the right wedge. Compute its constant proper acceleration and how much proper time elapses when $\eta$ grows from 0 to 3.
+- Locate the null asymptote and compare with a curvature invariant.
 
 > [!solution]- Worked solution
 > 1. Write $\rho=2$. The transformation gives four-velocity $(\cosh\eta,\sinh\eta)$ after using $d\tau=\rho\,d\eta$. Differentiate once more to get acceleration $(\sinh\eta,\cosh\eta)/\rho$. Its squared norm is $1/\rho^2$ for the mostly-plus metric.

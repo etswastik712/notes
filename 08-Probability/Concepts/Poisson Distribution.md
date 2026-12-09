@@ -22,7 +22,8 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 > The count of rare events when there are many chances and each is unlikely.
 
 ## Normalisation and moments
-$\sum\frac{\lambda^i}{i!}=e^\lambda$ forces $c=e^{-\lambda}$. $E[X(X-1)]=\lambda^2$, so $\mathrm{Var}=\lambda$; $E[X^3]=\lambda^3+3\lambda^2+\lambda$ ($=22$ at $\lambda=2$). Mode: $\lfloor\lambda\rfloor$ (two modes if $\lambda$ is an integer).
+- $\sum\frac{\lambda^i}{i!}=e^\lambda$ forces $c=e^{-\lambda}$. $E[X(X-1)]=\lambda^2$, so $\mathrm{Var}=\lambda$; $E[X^3]=\lambda^3+3\lambda^2+\lambda$ ($=22$ at $\lambda=2$).
+- Mode: $\lfloor\lambda\rfloor$ (two modes if $\lambda$ is an integer).
 
 > [!example] Alpha particles
 > 3.2 particles per second on average; $P[X\le2]=0.3799$ (the binomial with $N$ atoms each emitting with probability $3.2/N$ gives $0.3758$ at $N=100$ and $0.3795$ at $N=1000$).

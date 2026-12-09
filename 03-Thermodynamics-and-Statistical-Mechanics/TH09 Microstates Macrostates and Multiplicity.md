@@ -72,7 +72,9 @@ flowchart LR
 
 ### 1.1 Definitions
 > [!definition] Definition
-> A **microstate** is a complete specification of the system at the finest level the physics allows: in quantum mechanics a single energy eigenstate $|i\rangle$ (all occupation numbers or quantum numbers given); in classical mechanics a point $(\mathbf q,\mathbf p)$ of phase space, or, once a cell size $h^{3N}$ is fixed, one cell of it ([[Phase Space]]). A **macrostate** is a specification by a few **macroscopic variables** (energy, volume, number of particles, the magnetisation, the number of heads, how many molecules lie in the left half…) and contains every microstate consistent with those values ([[Microstate]], [[Macrostate]]). The **multiplicity** $\Omega(M)$ of a macrostate $M$ is the number of microstates in it ([[Multiplicity]]). The word "state" alone, as Koks notes (§2.1, p. 83), means whichever of the two the context implies.
+> - A **microstate** is a complete specification of the system at the finest level the physics allows: in quantum mechanics a single energy eigenstate $|i\rangle$ (all occupation numbers or quantum numbers given); in classical mechanics a point $(\mathbf q,\mathbf p)$ of phase space, or, once a cell size $h^{3N}$ is fixed, one cell of it ([[Phase Space]]).
+> - A **macrostate** is a specification by a few **macroscopic variables** (energy, volume, number of particles, the magnetisation, the number of heads, how many molecules lie in the left half…) and contains every microstate consistent with those values ([[Microstate]], [[Macrostate]]).
+> - The **multiplicity** $\Omega(M)$ of a macrostate $M$ is the number of microstates in it ([[Multiplicity]]). The word "state" alone, as Koks notes (§2.1, p. 83), means whichever of the two the context implies.
 
 > [!example] Examples (recomputed)
 > | system | microstate | macrostate | numbers |
@@ -86,10 +88,16 @@ flowchart LR
 > | a quantum system | an eigenstate of $\hat H$ | $E$ in a window $[E,E+\delta E]$ | $\Omega(E)$ |
 
 ### 1.2 Which description is "the" macrostate depends on what you measure
-The macrostate is *not* a property of the system but of the **questions you ask**. Two shaken coins: the outcomes "both heads", "both tails", "one of each" are three macrostates (probabilities $\tfrac14,\tfrac14,\tfrac12$) of four microstates (Koks §2.1). If you cannot tell coin 1 from coin 2, the macrostate "one of each" is a single observable fact, but the microstates $\mathrm{ht}$ and $\mathrm{th}$ are still two. A six-molecule water–ink mixture in one dimension (Koks §2.1, Fig. 2.1) has $3!\times3!=36$ microstates (the three ink molecules permuted among themselves, and the three water molecules among themselves), yet only one macrostate "left half: ink, right half: water". Coarsening the macrostate (e.g. "the ink is somewhere in the glass") merges macrostates and raises $\Omega$; the **entropy $S=k_B\ln\Omega$ is the entropy of a chosen macrostate** (§4 and SM06 §2: "entropy depends on what you can distinguish").
+- The macrostate is *not* a property of the system but of the **questions you ask**.
+- Two shaken coins: the outcomes "both heads", "both tails", "one of each" are three macrostates (probabilities $\tfrac14,\tfrac14,\tfrac12$) of four microstates (Koks §2.1).
+- If you cannot tell coin 1 from coin 2, the macrostate "one of each" is a single observable fact, but the microstates $\mathrm{ht}$ and $\mathrm{th}$ are still two.
+- A six-molecule water–ink mixture in one dimension (Koks §2.1, Fig. 2.1) has $3!\times3!=36$ microstates (the three ink molecules permuted among themselves, and the three water molecules among themselves), yet only one macrostate "left half: ink, right half: water".
+- Coarsening the macrostate (e.g. "the ink is somewhere in the glass") merges macrostates and raises $\Omega$; the **entropy $S=k_B\ln\Omega$ is the entropy of a chosen macrostate** (§4 and SM06 §2: "entropy depends on what you can distinguish").
 
 ### 1.3 Accessible states and the isolated system
-For an **isolated** system with energy fixed to a window $E\le E_i\le E+\delta E$ (volume and particle number fixed), the **accessible** microstates are those in that window; $\Omega(E,V,N)$ counts them ([[Accessible States]], [[Microcanonical Ensemble]]). For a macroscopic system the answer depends negligibly on $\delta E$ because $\Omega$ grows so fast with $E$ that $\ln\Omega$ is insensitive to the width (Koks §2.5, Reif §2.5; SM02 §4). Constraints (a wall that does not conduct heat or move, a conserved quantity) *remove* microstates from the accessible set; removing a constraint *adds* microstates: that is the origin of spontaneous change (§4).
+- For an **isolated** system with energy fixed to a window $E\le E_i\le E+\delta E$ (volume and particle number fixed), the **accessible** microstates are those in that window; $\Omega(E,V,N)$ counts them ([[Accessible States]], [[Microcanonical Ensemble]]).
+- For a macroscopic system the answer depends negligibly on $\delta E$ because $\Omega$ grows so fast with $E$ that $\ln\Omega$ is insensitive to the width (Koks §2.5, Reif §2.5; SM02 §4).
+- Constraints (a wall that does not conduct heat or move, a conserved quantity) *remove* microstates from the accessible set; removing a constraint *adds* microstates: that is the origin of spontaneous change (§4).
 
 > [!example] Worked example · Why a central macrostate outnumbers an extreme one
 > <span class="scope-extra-beyond">extra · beyond</span>
@@ -111,7 +119,9 @@ For an **isolated** system with energy fixed to a window $E\le E_i\le E+\delta E
 $$\boxed{\ P(M)=\frac{\Omega(M)}{\Omega_{\rm tot}}\ }.$$
 Probability becomes counting. The equilibrium macrostate is the one with the largest multiplicity (§3–§4), and when $\Omega$ is astronomically peaked, it is the only macrostate ever seen.
 
-**What the postulate does *not* say** (Koks, p. 86). It does not say that the system jumps to any other microstate with equal probability in the next second; a fly released at a corner of a room takes time to reach a far corner, yet after a few minutes it is equally likely to be anywhere. The postulate is about the *long-time (or ensemble) distribution*, not the rate; "relaxation time" can be microseconds or centuries (Reif §2.3).
+- **What the postulate does *not* say** (Koks, p. 86).
+- It does not say that the system jumps to any other microstate with equal probability in the next second; a fly released at a corner of a room takes time to reach a far corner, yet after a few minutes it is equally likely to be anywhere.
+- The postulate is about the *long-time (or ensemble) distribution*, not the rate; "relaxation time" can be microseconds or centuries (Reif §2.3).
 
 **Why it is reasonable** (four arguments, increasing in strength; none is a proof):
 1. **No state is favoured.** Nothing in the laws of mechanics prefers one accessible microstate over another (Reif).
@@ -139,7 +149,16 @@ It peaks at $f=\tfrac12$ with $\ln\Omega_{\max}\simeq N\ln2$ and, expanding abou
 > | 1000 | 15.8 | 0.0252 | 0.4933 | 0.9986 |
 > | 10 000 | 50.0 | 0.0080 | 0.9556 | 1.0000 |
 >
-> The probability of the *single* most probable macrostate falls like $1/\sqrt N$ (more outcomes), while the probability of "within $1\%$ of it" rises to 1 like $\operatorname{erf}(0.01\sqrt{2N})$. For $N=100$: $P(k\ge60)=0.0284$, $P(k=100)=2^{-100}=7.9\times10^{-31}$.
+> The probability of the *single* most probable macrostate falls like $1/\sqrt N$ (more outcomes), while the probability of "within $1\%$ of it" rises to 1 like $\operatorname{erf}(0.01\sqrt{2N})$.
+>
+> For $N=100$: $P(k\ge60)=0.0284$,
+>
+> $$
+> \begin{aligned}
+> P(k=100)&=2^{-100}\\
+> &=7.9\times10^{-31}
+> \end{aligned}.
+> $$
 
 *Energy as the macrostate.* In a field $B$ each spin has energy $\mp\mu B$, so $U=-(N_\uparrow-N_\downarrow)\mu B$ and the energy macrostate is the same as the count of up spins: $S(U)=k_B\ln\binom N{N_\uparrow}$, and $1/T=\partial S/\partial U$ (§4) gives $kT=2\mu B/\ln\frac{N_\uparrow}{N_\downarrow}$. (Derivation: $N_\uparrow=\tfrac12(N-U/\mu B)$, so $\partial S/\partial U=k_B\ln\frac{N_\downarrow}{N_\uparrow}\cdot\frac{-1}{2\mu B}$, using $\mathrm d\ln\binom Nn/\mathrm dn=\ln\frac{N-n}{n}$.) More up spins than down (the low-energy, aligned majority) gives $T>0$; $N_\uparrow<N/2$ means $U>0$ and $T<0$ (SM02 §5; [[Negative Temperature]]).
 
@@ -174,7 +193,13 @@ $$\Omega(U,V,N)=f(N)\,V^N\,U^{3N/2}\quad\Longrightarrow\quad\Delta S=Nk_B\ln\fra
 > Passing a quantum to one solid increases its number of arrangements and reduces the donor’s. Compare the product. The favoured energy split is where that product is largest.
 
 ### 4.1 The multiplicity of the combined system
-Let two systems A and B exchange energy only with each other, the pair isolated with total energy $U$. A macrostate of the pair is specified by $U_A$ (then $U_B=U-U_A$). The microstates of the pair with that split number $\Omega_A(U_A)\Omega_B(U-U_A)$ (any microstate of A with any of B), and the total is $\Omega_{\rm tot}=\sum_{U_A}\Omega_A\Omega_B$. By the postulate $P(U_A)=\Omega_A(U_A)\Omega_B(U-U_A)/\Omega_{\rm tot}$.
+- Let two systems A and B exchange energy only with each other, the pair isolated with total energy $U$. A macrostate of the pair is specified by $U_A$ (then $U_B=U-U_A$).
+- The microstates of the pair with that split number $\Omega_A(U_A)\Omega_B(U-U_A)$ (any microstate of A with any of B), and the total is
+
+  $$
+  \Omega_{\rm tot}=\sum_{U_A}\Omega_A\Omega_B.
+  $$
+- By the postulate $P(U_A)=\Omega_A(U_A)\Omega_B(U-U_A)/\Omega_{\rm tot}$.
 
 > [!example] The smallest example (recomputed, Schroeder §2.3)
 > $N_A=N_B=3$, $q=6$: $\Omega_{\rm tot}=\binom{11}{6}=462$.
@@ -194,17 +219,26 @@ Let two systems A and B exchange energy only with each other, the pair isolated 
 ### 4.2 Temperature from counting
 The peak of $\Omega_A(U_A)\Omega_B(U-U_A)$, i.e. of $\ln\Omega_A+\ln\Omega_B=(S_A+S_B)/k_B$, satisfies
 $$\frac{\partial S_A}{\partial U_A}=\frac{\partial S_B}{\partial U_B}\qquad\Longrightarrow\qquad\boxed{\ \frac1T\equiv\frac{\partial S}{\partial U}\Big|_{V,N}\ }$$
-with $S=k_B\ln\Omega$ ([[Boltzmann Entropy]], [[Statistical Entropy]]; Koks §3.5, Schroeder §3.1). Two bodies at equilibrium therefore have equal $\partial S/\partial U$, which we *call* $1/T$: the zeroth law (TH01 §2) is a consequence of counting, and the thermodynamic entropy of TH04 (with $\mathrm dS=\delta Q_{\rm rev}/T$) agrees with $k_B\ln\Omega$ up to a constant. In the same way, exchange of volume gives $\partial S/\partial V=P/T$ (mechanical equilibrium) and exchange of particles gives $\partial S/\partial N=-\mu/T$ (diffusive equilibrium): the three equilibrium conditions of TH05 §2. Because $\Omega$ multiplies for independent parts, $S$ **adds**; this is why the logarithm is the right measure.
+- with $S=k_B\ln\Omega$ ([[Boltzmann Entropy]], [[Statistical Entropy]]; Koks §3.5, Schroeder §3.1).
+- Two bodies at equilibrium therefore have equal $\partial S/\partial U$, which we *call* $1/T$: the zeroth law (TH01 §2) is a consequence of counting, and the thermodynamic entropy of TH04 (with $\mathrm dS=\delta Q_{\rm rev}/T$) agrees with $k_B\ln\Omega$ up to a constant.
+- In the same way, exchange of volume gives $\partial S/\partial V=P/T$ (mechanical equilibrium) and exchange of particles gives $\partial S/\partial N=-\mu/T$ (diffusive equilibrium): the three equilibrium conditions of TH05 §2.
+- Because $\Omega$ multiplies for independent parts, $S$ **adds**; this is why the logarithm is the right measure.
 
 ### 4.3 Heat flow and entropy generation: Tutorial 1, Q4 from first principles
 > [!example] Entropy generated when A at $T_A$ loses heat to B at $T_B$ (microscopic version)
 > Move $\delta U$ from A to B. Then $\delta\ln\Omega_{\rm tot}=\delta\ln\Omega_A+\delta\ln\Omega_B=-\frac{\delta U}{k_BT_A}+\frac{\delta U}{k_BT_B}$, hence
 > $$\delta S_{\rm gen}=k_B\,\delta\ln\Omega_{\rm tot}=\delta U\Big(\frac1{T_B}-\frac1{T_A}\Big)>0\quad\text{if }T_A>T_B,$$
 > exactly the expression of TH08 §2. **What the counting adds:** the heat flows from A to B *because the pair has more microstates afterwards* (more positive $\delta\ln\Omega$), which is also why $T_A>T_B$ means "A has the smaller $\partial S/\partial U$". Heat flowing from B to A would **decrease** $\ln\Omega_{\rm tot}$: it is not forbidden by any force or law of motion; it is merely improbable by a factor $e^{\Delta S/k}$.
-> *Numbers (Fig. TH9.1B, with the solids of §4.1).* At $q_A=80$ (A holds 80 of the 100 quanta): $k_BT_A/\varepsilon=1/\ln(1+300/80)=0.642$ and $k_BT_B/\varepsilon=1/\ln(1+200/20)=0.417$, so A is hotter. Passing one quantum from A to B raises $S/k_B$ by $1/(k_BT_B/\varepsilon)-1/(k_BT_A/\varepsilon)=2.398-1.558=0.840$ (continuum slopes) against the exact finite-difference $\ln\Omega(79)-\ln\Omega(80)=0.794$ (the slopes are evaluated at the end point, not the mid-point). At the peak $q_A=60$ the two temperatures coincide: $k_BT_A=k_BT_B=0.558\,\varepsilon$ and the entropy is stationary.
+> - *Numbers (Fig. TH9.1B, with the solids of §4.1).* At $q_A=80$ (A holds 80 of the 100 quanta): $k_BT_A/\varepsilon=1/\ln(1+300/80)=0.642$ and $k_BT_B/\varepsilon=1/\ln(1+200/20)=0.417$, so A is hotter.
+> - Passing one quantum from A to B raises $S/k_B$ by $1/(k_BT_B/\varepsilon)-1/(k_BT_A/\varepsilon)=2.398-1.558=0.840$ (continuum slopes) against the exact finite-difference $\ln\Omega(79)-\ln\Omega(80)=0.794$ (the slopes are evaluated at the end point, not the mid-point).
+> - At the peak $q_A=60$ the two temperatures coincide: $k_BT_A=k_BT_B=0.558\,\varepsilon$ and the entropy is stationary.
 
 ### 4.4 Why this *is* the second law
-Immediately after a constraint is lifted (a partition removed, a thermal contact made), the system is in some macrostate of tiny multiplicity compared with the one it can now reach; all microstates being equally likely, it moves, in effect, to the macrostate that contains almost all of them. The entropy $k_B\ln\Omega$ therefore increases to its maximum. **The second law is not a force: it is a probability statement** whose reliability grows as $e^{N}$ (Koks §3.8: "the odds are overwhelmingly likely"). The $1/\sqrt N$ width is the quantitative content of "thermodynamic fluctuations are negligible". For small systems (a nanoparticle, 100 molecules) the probability of seeing entropy *decrease* is not negligible, which is the subject of fluctuation theorems (SM31, planned); and the problem of why the microscopic laws, which are time-reversible, give this one-way behaviour is treated in SM04 §7 (Loschmidt, Zermelo, the Kac ring) and SM06 §7 (the Past Hypothesis).
+- Immediately after a constraint is lifted (a partition removed, a thermal contact made), the system is in some macrostate of tiny multiplicity compared with the one it can now reach; all microstates being equally likely, it moves, in effect, to the macrostate that contains almost all of them.
+- The entropy $k_B\ln\Omega$ therefore increases to its maximum.
+- **The second law is not a force: it is a probability statement** whose reliability grows as $e^{N}$ (Koks §3.8: "the odds are overwhelmingly likely").
+- The $1/\sqrt N$ width is the quantitative content of "thermodynamic fluctuations are negligible".
+- For small systems (a nanoparticle, 100 molecules) the probability of seeing entropy *decrease* is not negligible, which is the subject of fluctuation theorems (SM31, planned); and the problem of why the microscopic laws, which are time-reversible, give this one-way behaviour is treated in SM04 §7 (Loschmidt, Zermelo, the Kac ring) and SM06 §7 (the Past Hypothesis).
 
 ## 5. The postulate in motion: a simulation
 
@@ -216,14 +250,23 @@ The solids A (300 oscillators) and B (200 oscillators) share $q=100$ quanta, all
 ## 6. The Boltzmann, Fermi–Dirac and Bose–Einstein laws from counting
 
 > [!intuition] The energy budget changes the relative weight of states
-> Putting energy into one particle leaves less for the rest. How quickly the bath loses possible arrangements controls how fast the Boltzmann weight falls. Quantum statistics additionally changes which occupations are allowed.
+> - Putting energy into one particle leaves less for the rest. How quickly the bath loses possible arrangements controls how fast the Boltzmann weight falls.
+> - Quantum statistics additionally changes which occupations are allowed.
 
 ### 6.1 Most probable distribution (Boltzmann's derivation; Koks §5.1 and §7.9, Reif Ch. 6 preliminaries)
 Let $N$ weakly interacting, *distinguishable* particles (localised oscillators or spins) occupy levels $\varepsilon_i$ of degeneracy $g_i$, with $N_i$ in level $i$. The macrostate is $\{N_i\}$ with $\sum N_i=N$, $\sum N_i\varepsilon_i=E$. Its multiplicity is
 $$W(\{N_i\})=\frac{N!}{\prod_iN_i!}\prod_ig_i^{N_i}\quad\text{(choose which particles go to which level, and which of the }g_i\text{ states).}$$
 Maximise $\ln W\simeq N\ln N-\sum_i[N_i\ln N_i-N_i-N_i\ln g_i]$ with Lagrange multipliers $\alpha,\beta$ for the two constraints:
-$$\frac{\partial}{\partial N_i}\Big[\ln W-\alpha\sum_jN_j-\beta\sum_jN_j\varepsilon_j\Big]=-\ln\frac{N_i}{g_i}-\alpha-\beta\varepsilon_i=0\ \Longrightarrow\ \boxed{N_i=g_i\,e^{-\alpha}\,e^{-\beta\varepsilon_i}}.$$
-The multiplier $\beta$ is identified as $1/k_BT$ by comparing $\delta S=k_B\delta\ln W=\beta k_B\,\delta E$ at fixed $N$ with $\delta S=\delta E/T$ (§4.2). $e^{-\alpha}=N/Z$ with $Z=\sum_ig_ie^{-\beta\varepsilon_i}$ the partition function ([[Method of the Most Probable Distribution]], [[Boltzmann Distribution]]; SM03 §1). *Is the most probable distribution the typical one?* Yes when $W$ is sharply peaked (it is: $\ln W_{\max}$ of order $N$, width of order $\sqrt N$ in each $N_i$, the same Gaussian mechanism as in §3.1). The numerical check below tests this directly.
+$$
+\begin{aligned}
+\frac{\partial}{\partial N_i}\Big[\ln W-\alpha\sum_jN_j-\beta\sum_jN_j\varepsilon_j\Big]&=-\ln\frac{N_i}{g_i}-\alpha-\beta\varepsilon_i\\
+&=0\ \Longrightarrow\ \boxed{N_i=g_i\,e^{-\alpha}\,e^{-\beta\varepsilon_i}}.
+\end{aligned}
+$$
+- The multiplier $\beta$ is identified as $1/k_BT$ by comparing $\delta S=k_B\delta\ln W=\beta k_B\,\delta E$ at fixed $N$ with $\delta S=\delta E/T$ (§4.2).
+- $e^{-\alpha}=N/Z$ with $Z=\sum_ig_ie^{-\beta\varepsilon_i}$ the partition function ([[Method of the Most Probable Distribution]], [[Boltzmann Distribution]]; SM03 §1).
+- *Is the most probable distribution the typical one?* Yes when $W$ is sharply peaked (it is: $\ln W_{\max}$ of order $N$, width of order $\sqrt N$ in each $N_i$, the same Gaussian mechanism as in §3.1).
+- The numerical check below tests this directly.
 
 > [!example] An exact enumeration (recomputed; Fig. TH9.2D)
 > Levels $\varepsilon=0,1,2,3,4$ (non-degenerate), total energy $E=N\varepsilon_1$ (mean energy $1$). Boltzmann with $\beta=0.5661$ predicts the fractions $(0.4594,\ 0.2608,\ 0.1481,\ 0.0841,\ 0.0477)$. Enumerate **every** occupancy vector, weight it by $N!/\prod N_i!$ (the number of microstates), and average:
@@ -274,11 +317,14 @@ each halving as the system doubles ($1/N$ convergence): the quantum distribution
 <span class="scope-taught">taught</span> *Arun for occupancy and marginal counting · Bhagwat for the Gibbs-entropy comparison · [[physics/thermodynamics-stat-mech/lecture-notes-slides/tutorials.pdf#page=4|Tutorial 4, p. 4]], [[physics/thermodynamics-stat-mech/lecture-notes-slides/tutorials.pdf#page=5|Tutorial 4, p. 5]], [[physics/thermodynamics-stat-mech/lecture-notes-slides/tutorials.pdf#page=6|Tutorial 4, p. 6]] and [[physics/thermodynamics-stat-mech/lecture-notes-slides/tutorials.pdf#page=7|Tutorial 4, p. 7]] · questions in the notebook export, counts recomputed*
 
 > [!intuition] Choose the counting rule by checking the constraint
-> Without a fixed energy, each labelled particle has a full menu of levels. With five quanta shared across everyone, each choice shrinks the remaining budget. That is why Tutorial 4 changes from a simple power to a sum over allowed occupation vectors.
+> - Without a fixed energy, each labelled particle has a full menu of levels. With five quanta shared across everyone, each choice shrinks the remaining budget.
+> - That is why Tutorial 4 changes from a simple power to a sum over allowed occupation vectors.
 
 ### Questions 1–2: unrestricted occupancy
 
-With $N$ labelled particles and $M$ equally accessible levels, each particle independently chooses a level and $W_{\rm total}=M^N$. The occupation vector has weight $N!/\prod_j n_j!$. Moving one particle from a level with occupation $a$ to one with $b$ multiplies the weight by $a/(b+1)$. Therefore any maximiser has occupations differing by at most one. All examples here have $M\mid N$.
+- With $N$ labelled particles and $M$ equally accessible levels, each particle independently chooses a level and $W_{\rm total}=M^N$.
+- The occupation vector has weight $N!/\prod_j n_j!$. Moving one particle from a level with occupation $a$ to one with $b$ multiplies the weight by $a/(b+1)$.
+- Therefore any maximiser has occupations differing by at most one. All examples here have $M\mid N$.
 
 | $N$ | $M$ | Occupation per level | $W_{\rm total}$ | $W_{\rm MPD}$ | $k_B\ln W_{\rm MPD}$ (J/K) |
 |---:|---:|---:|---:|---:|---:|
@@ -289,14 +335,18 @@ With $N$ labelled particles and $M$ equally accessible levels, each particle ind
 | 40 | 8 | 5 | $8^{40}$ | $1.8976\times10^{31}$ | $9.944\times10^{-22}$ |
 
 > [!verify] Entropy of the most probable macrostate
-> The notebook's two-level $N=40$ calculation uses $\ln W_{\rm MPD}\simeq26.6$. The exact multiplicity gives $25.6494$. The corresponding full equiprobable ensemble has entropy $k_BN\ln M$. These two entropies have the same leading extensive term at fixed $M$ as $N$ grows.
+> - The notebook's two-level $N=40$ calculation uses $\ln W_{\rm MPD}\simeq26.6$. The exact multiplicity gives $25.6494$.
+> - The corresponding full equiprobable ensemble has entropy $k_BN\ln M$. These two entropies have the same leading extensive term at fixed $M$ as $N$ grows.
 
 > [!example] Lecture comparison: keep the particle count fixed and open a third level
-> The [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=9|notebook, p. 9]] separately uses $N=10,30,60$ for two unrestricted levels. The log multiplicities at the most probable split are $5.529$, $18.860$ and $39.312$, respectively. For $N=60$, opening a third level changes the most probable occupation from $(30,30)$ to $(20,20,20)$. Thus $S_{\rm MPD}/k_B$ rises from $\ln\binom{60}{30}=39.312$ to $\ln[60!/(20!)^3]=61.621$. For the full ensembles the comparison is instead $60\ln 2$ versus $60\ln 3$.
+> - The [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=9|notebook, p. 9]] separately uses $N=10,30,60$ for two unrestricted levels.
+> - The log multiplicities at the most probable split are $5.529$, $18.860$ and $39.312$, respectively. For $N=60$, opening a third level changes the most probable occupation from $(30,30)$ to $(20,20,20)$.
+> - Thus $S_{\rm MPD}/k_B$ rises from $\ln\binom{60}{30}=39.312$ to $\ln[60!/(20!)^3]=61.621$. For the full ensembles the comparison is instead $60\ln 2$ versus $60\ln 3$.
 
 ### Question 3: total energy fixed at five quanta
 
-Write each occupation as $(n_0,\dots,n_4)$, with $\sum n_j=N$ and $\sum jn_j=5$. The table below lists the occupied *positive* levels as partitions of 5, with the remaining particles at level 0. Each column gives $N!/\prod_jn_j!$. A dash denotes a partition that requires more particles than are available.
+- Write each occupation as $(n_0,\dots,n_4)$, with $\sum n_j=N$ and $\sum jn_j=5$. The table below lists the occupied *positive* levels as partitions of 5, with the remaining particles at level 0.
+- Each column gives $N!/\prod_jn_j!$. A dash denotes a partition that requires more particles than are available.
 
 | Positive levels | $N=2$ | $N=4$ | $N=6$ |
 |---|---:|---:|---:|
@@ -308,7 +358,13 @@ Write each occupation as $(n_0,\dots,n_4)$, with $\sum n_j=N$ and $\sum jn_j=5$.
 | $1+1+1+1+1$ | — | — | 6 |
 | **Total** | **4** | **52** | **246** |
 
-For a randomly selected particle, $p_j=\sum_\alpha W_\alpha n_{j,\alpha}/(N W_{\rm total})$. Each row below gives the numerator vector and its common denominator.
+For a randomly selected particle,
+
+$$
+p_j=\sum_\alpha W_\alpha n_{j,\alpha}/(N W_{\rm total}).
+$$
+
+Each row below gives the numerator vector and its common denominator.
 
 | $N$ | $(p_0,p_1,p_2,p_3,p_4)$ | $S_B=S_G$ (J/K) |
 |---:|---|---:|
@@ -320,7 +376,11 @@ For a randomly selected particle, $p_j=\sum_\alpha W_\alpha n_{j,\alpha}/(N W_{\
 
 *Figure TH9.3. The same five quanta are spread over two, four or six labelled particles. Increasing the particle count makes level zero more likely for a tagged particle, while its mean energy falls from $5/2$ to $5/6$ of a quantum. Bars use exact enumeration. 🔵 Extra · beyond. The figure visualises the taught question.*
 
-The probabilities sum to 1 and $\sum_j jp_j=5/N$. All $W_{\rm total}$ microstates in the fixed-energy shell have probability $1/W_{\rm total}$, so the Gibbs sum gives exactly $k_B\ln W_{\rm total}$, equal to the Boltzmann entropy of that shell. The fixed-energy constraint couples particles: for $N=2$, a particle at level 1 forces the other to level 4. Adding a particle in level 0 preserves each previous assignment and makes new assignments possible, which explains the increase in entropy here. Compare [[SM02 Phase Space Liouville and the Microcanonical Ensemble]] and the [multiplicity visualisation](../Assets/interactive/sm_multiplicity.html) above.
+- The probabilities sum to 1 and $\sum_j jp_j=5/N$.
+- All $W_{\rm total}$ microstates in the fixed-energy shell have probability $1/W_{\rm total}$, so the Gibbs sum gives exactly $k_B\ln W_{\rm total}$, equal to the Boltzmann entropy of that shell.
+- The fixed-energy constraint couples particles: for $N=2$, a particle at level 1 forces the other to level 4.
+- Adding a particle in level 0 preserves each previous assignment and makes new assignments possible, which explains the increase in entropy here.
+- Compare [[SM02 Phase Space Liouville and the Microcanonical Ensemble]] and the [multiplicity visualisation](../Assets/interactive/sm_multiplicity.html) above.
 
 ### Arun’s lecture examples: energy exchange and the finite bath
 <span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=11|Arun, pp. 11–15]]* · <span class="scope-extra-beyond">extra · beyond</span> *exact checks and the unrestricted shell count*
@@ -330,20 +390,35 @@ $$p_j=\frac{\binom{q-j+N-2}{N-2}}{\binom{q+N-1}{N-1}}\qquad (0\le j\le q,\ N\ge2
 For $N=9$ and $q=7$, the total is $\binom{15}{7}=6435$. The canonical exponential comes from expanding the bath entropy in the subsystem energy, as in [[SM03 The Canonical Ensemble]].
 
 > [!example] Nine particles, seven quanta: 15 macrostates and 6,435 microstates
-> In the [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=11|notebook, pp. 11–12]], the positive-energy levels occupied are the integer partitions of seven. Group by $k$, the number of particles above level zero. For $k=1,\ldots,7$ there are $1,3,4,3,2,1,1$ occupation vectors, giving **15** in total. Independently, choosing which $k$ particles are excited and then assigning seven positive quanta to them gives $\binom9k\binom6{k-1}$ labelled microstates. The corresponding counts are $9,216,1260,2520,1890,504,36$, which sum to **6435**.
+> - In the [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=11|notebook, pp. 11–12]], the positive-energy levels occupied are the integer partitions of seven.
+> - Group by $k$, the number of particles above level zero. For $k=1,\ldots,7$ there are $1,3,4,3,2,1,1$ occupation vectors, giving **15** in total.
+> - Independently, choosing which $k$ particles are excited and then assigning seven positive quanta to them gives $\binom9k\binom6{k-1}$ labelled microstates.
+> - The corresponding counts are $9,216,1260,2520,1890,504,36$, which sum to **6435**.
 
 > [!intuition] The exact finite-bath weights change their slope
-> Adjacent levels obey $p_{j+1}/p_j=(q-j)/(q-j+N-2)$. For this shell, the first two ratios are $1/2$ and $6/13$. A canonical geometric distribution uses a constant ratio $e^{-\beta\varepsilon}$. The finite bath gets depleted as more quanta go into the tagged particle. The adjacent-ratio check is 🔵 extra · beyond.
+> - Adjacent levels obey $p_{j+1}/p_j=(q-j)/(q-j+N-2)$. For this shell, the first two ratios are $1/2$ and $6/13$.
+> - A canonical geometric distribution uses a constant ratio $e^{-\beta\varepsilon}$. The finite bath gets depleted as more quanta go into the tagged particle.
+> - The adjacent-ratio check is 🔵 extra · beyond.
 
-In the notebook's two groups of ten two-level particles, redistributing six excitations from a $(2,4)$ split to $(3,3)$ increases the multiplicity of the specified split from $\binom{10}{2}\binom{10}{4}=9450$ to $\binom{10}{3}^2=14400$. The entropy gain between those macrostates is $k_B\ln(14400/9450)=0.4212\,k_B$. If all excitation splits are allowed, the full shell has $\binom{20}{6}=38760$ microstates.
+- In the notebook's two groups of ten two-level particles, redistributing six excitations from a $(2,4)$ split to $(3,3)$ increases the multiplicity of the specified split from $\binom{10}{2}\binom{10}{4}=9450$ to $\binom{10}{3}^2=14400$.
+- The entropy gain between those macrostates is $k_B\ln(14400/9450)=0.4212\,k_B$. If all excitation splits are allowed, the full shell has $\binom{20}{6}=38760$ microstates.
 
-The same export uses a [[QM04 The Particle in a Box|particle in a box]] for translational energy. For a one-dimensional well of width $L$, $E_n=h^2n^2/(8mL^2)$ with $n\ge1$. In a two-dimensional rectangular box of sides $a,b$, separability gives $E_{n_x,n_y}=h^2(n_x^2/a^2+n_y^2/b^2)/(8m)$. For vibration in the [[QM05 The Harmonic Oscillator|harmonic approximation]], $E_n=(n+\tfrac12)h\nu$ with $n\ge0$. The notebook mentions rotational energy as a separate contribution. These spectra provide possible $\epsilon_j$ in $Z=\sum_j e^{-\beta\epsilon_j}$, with degeneracy included when summing by energy level. [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=13|Arun, p. 13]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=14|Arun, p. 14]]
+- The same export uses a [[QM04 The Particle in a Box|particle in a box]] for translational energy. For a one-dimensional well of width $L$, $E_n=h^2n^2/(8mL^2)$ with $n\ge1$.
+- In a two-dimensional rectangular box of sides $a,b$, separability gives $E_{n_x,n_y}=h^2(n_x^2/a^2+n_y^2/b^2)/(8m)$.
+- For vibration in the [[QM05 The Harmonic Oscillator|harmonic approximation]], $E_n=(n+\tfrac12)h\nu$ with $n\ge0$.
+- The notebook mentions rotational energy as a separate contribution. These spectra provide possible $\epsilon_j$ in $Z=\sum_j e^{-\beta\epsilon_j}$, with degeneracy included when summing by energy level.
+- [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=13|Arun, p. 13]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=14|Arun, p. 14]]
 
 > [!example] Adding one quantum at a time
-> Arun’s three labelled particles in levels $0,\varepsilon,2\varepsilon,\ldots$ have $1$, $3$ and $6$ microstates at total energies $0,\varepsilon,2\varepsilon$. At $2\varepsilon$, there are three choices for assigning both quanta to one particle and three choices for assigning one quantum to each of two particles. This is [[Fixed-Energy Occupancy Counting]]. [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=14|Arun, p. 14]]
+> - Arun’s three labelled particles in levels $0,\varepsilon,2\varepsilon,\ldots$ have $1$, $3$ and $6$ microstates at total energies $0,\varepsilon,2\varepsilon$.
+> - At $2\varepsilon$, there are three choices for assigning both quanta to one particle and three choices for assigning one quantum to each of two particles.
+> - This is [[Fixed-Energy Occupancy Counting]]. [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=14|Arun, p. 14]]
 
 > [!example] Start with two labelled boxes
-> For two labelled particles, the four assignments are $AA,AB,BA,BB$, where each letter is the box occupied by one particular particle. The two shapes, together and split, each have two assignments. For three labelled particles the corresponding shapes are $3+0$ and $2+1$, with $2$ and $6$ assignments. The split shape has probability $6/8$ when the eight assignments are equiprobable. See the [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=6|OneNote enumeration]] and the [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=26|parallel notebook, p. 26]].
+> - For two labelled particles, the four assignments are $AA,AB,BA,BB$, where each letter is the box occupied by one particular particle.
+> - The two shapes, together and split, each have two assignments. For three labelled particles the corresponding shapes are $3+0$ and $2+1$, with $2$ and $6$ assignments.
+> - The split shape has probability $6/8$ when the eight assignments are equiprobable.
+> - See the [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=6|OneNote enumeration]] and the [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=26|parallel notebook, p. 26]].
 
 > [!example] Three labels, three boxes and the meaning of a distribution
 > Arun and Arijit group the $3^3=27$ assignments into shapes. All three in one box gives $3$ assignments. A $2+1$ split gives $3\times2\times3=18$ across all placements of the double and single occupancies. One in each box gives $3!=6$. For a **specified** occupation vector such as $(2,1,0)$ there are only $3$ assignments. The two counts answer different questions.
@@ -454,12 +529,21 @@ The sample space is the $6\times6=36$ ordered pairs (red, blue), all equally lik
 **(a) Two levels, $N$ distinguishable particles, no energy constraint.** With $N_1$ particles in level 1 and $N-N_1$ in level 2, $W(N_1)=\dfrac{N!}{N_1!\,(N-N_1)!}$. Maximise $\ln W$ (the logarithm is monotonic and $W>0$, so it has the same maximiser) using **Stirling's approximation** $\ln x!\simeq x\ln x-x$ (valid for large $x$):
 $$\ln W\simeq N\ln N-N_1\ln N_1-(N-N_1)\ln(N-N_1),\qquad\frac{\mathrm d\ln W}{\mathrm dN_1}=-\ln N_1+\ln(N-N_1)=\ln\frac{N-N_1}{N_1}.$$
 Setting it to zero gives $N-N_1=N_1$, $\boxed{N_1=N/2}$; the second derivative $-\dfrac N{N_1(N-N_1)}=-\dfrac4N<0$ confirms a **maximum** (the sheet does not check this). Hence
-$$W_{\rm MPD}=\frac{N!}{\big[(N/2)!\big]^2}=\binom N{N/2}.$$
+$$
+\begin{aligned}
+W_{\rm MPD}&=\frac{N!}{\big[(N/2)!\big]^2}\\
+&=\binom N{N/2}.
+\end{aligned}
+$$
 *Check by hand and by machine:* $N=100$: $\binom{100}{50}=1.0089\times10^{29}$ against $2^{100}=1.2677\times10^{30}$.
 
 **(b) Three levels and $M$ levels.** For occupations $n_1,\dots,n_M$ with $\sum n_i=N$, $W=\dfrac{N!}{n_1!\cdots n_M!}$. **Lagrange multipliers:** maximise $\ln W-\lambda\big(\sum n_i-N\big)$ using Stirling: $\partial/\partial n_i$ gives $-\ln n_i-\lambda=0$, so **all $n_i$ are equal**, $n_i=N/M$ (and $\ln W$ is concave in the $n_i$, so this is the unique maximum; machine search: $M=4$, $N=12$: the integer maximiser is $(3,3,3,3)$). Therefore
 $$\boxed{W_{\rm MPD}=\frac{N!}{\big[(N/M)!\big]^M}}\quad(M=3:\ N!/[(N/3)!]^3),$$
-which requires **$N$ divisible by $M$** (the sheet says "$N$ even", which is the condition only for $M=2$). **The sheet's check "$\ln W_{\rm MPD}=\ln W_{\rm total}$":** $\ln W_{\rm MPD}\simeq N\ln N-N-M\big(\frac NM\ln\frac NM-\frac NM\big)=N\ln M=\ln M^N=\ln W_{\rm total}$ (each of the $N$ particles can be in any of the $M$ levels: $W_{\rm total}=M^N$). **Caveat** (the flag above): the *logarithms* agree to leading order, but the ratio $W_{\rm MPD}/M^N\simeq M^{M/2}/(2\pi N)^{(M-1)/2}$ tends to $0$. Numbers: $M=3$: $\ln W_{\rm MPD}/\ln W_{\rm total}=0.8904,\ 0.9821,\ 0.9975,\ 0.99996$ for $N=30,\,300,\,3000,\,3\times10^5$; $M=2$, $N=100$: ratio $0.0796$ ($\sqrt{2/\pi N}=0.0798$). *Physical content:* the most probable distribution dominates **in the entropy** ($S=k_B\ln W$), not in the count.
+- which requires **$N$ divisible by $M$** (the sheet says "$N$ even", which is the condition only for $M=2$).
+- **The sheet's check "$\ln W_{\rm MPD}=\ln W_{\rm total}$":** $\ln W_{\rm MPD}\simeq N\ln N-N-M\big(\frac NM\ln\frac NM-\frac NM\big)=N\ln M=\ln M^N=\ln W_{\rm total}$ (each of the $N$ particles can be in any of the $M$ levels: $W_{\rm total}=M^N$).
+- **Caveat** (the flag above): the *logarithms* agree to leading order, but the ratio $W_{\rm MPD}/M^N\simeq M^{M/2}/(2\pi N)^{(M-1)/2}$ tends to $0$.
+- Numbers: $M=3$: $\ln W_{\rm MPD}/\ln W_{\rm total}=0.8904,\ 0.9821,\ 0.9975,\ 0.99996$ for $N=30,\,300,\,3000,\,3\times10^5$; $M=2$, $N=100$: ratio $0.0796$ ($\sqrt{2/\pi N}=0.0798$).
+- *Physical content:* the most probable distribution dominates **in the entropy** ($S=k_B\ln W$), not in the count.
 
 ### Question 3: three distinguishable particles, five equally spaced levels, total energy $5$
 Levels $E_i=i$ ($i=0,\dots,4$) and $\sum E=5$. The occupation lists $(n_0,\dots,n_4)$ and their microstates $W=\dfrac{3!}{\prod n_i!}$; the explicit microstates (particles $A,B,C$ written as the string of their levels):
@@ -471,7 +555,9 @@ Levels $E_i=i$ ($i=0,\dots,4$) and $\sum E=5$. The occupation lists $(n_0,\dots,
 | 3 | $1+1+3$ | $(0,2,0,1,0)$ | $3$ | 113, 131, 311 |
 | 4 | $1+2+2$ | $(0,1,2,0,0)$ | $3$ | 122, 212, 221 |
 
-**Total $W=18$** ($=$ the number of ordered triples in $\{0,\dots,4\}^3$ with sum $5$; the instructor's "Answer $=18$"). Probabilities of the macrostates: $\frac6{18},\frac6{18},\frac3{18},\frac3{18}$. The sheet's closing sentence says "a constraint of *maximum* 5 quanta" but the table is solved for total energy **exactly** $5$. Identical bosons: $4$ microstates; identical fermions: $2$ ($\{0,1,4\}$, $\{0,2,3\}$).
+- **Total $W=18$** ($=$ the number of ordered triples in $\{0,\dots,4\}^3$ with sum $5$; the instructor's "Answer $=18$").
+- Probabilities of the macrostates: $\frac6{18},\frac6{18},\frac3{18},\frac3{18}$. The sheet's closing sentence says "a constraint of *maximum* 5 quanta" but the table is solved for total energy **exactly** $5$.
+- Identical bosons: $4$ microstates; identical fermions: $2$ ($\{0,1,4\}$, $\{0,2,3\}$).
 
 ### The lecture's extra examples (notebook pp. 27–28)
 - **Eight distinguishable particles in two levels:** $W(n_1)=\binom8{n_1}$; the class table lists $n_1=1,\dots,7$ with $W=8,28,56,70,56,28,8$ (total $254$, plus the two single-level distributions with $W=1$ each: $2^8=256$); $W_{\rm MPD}=70$ is $27.3\%$ of all microstates.

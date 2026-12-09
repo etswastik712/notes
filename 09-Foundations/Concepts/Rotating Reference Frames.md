@@ -19,7 +19,11 @@ tags: [subject/foundations, type/concept, taught, extra/beyond, src/suhas-post, 
 > | 🔵 **Extra · beyond** | the Euler force, general (non-constant $\Omega$) statement, other applications, the Larmor analogy |
 
 > [!result] Result · The rule
-> For any vector $\mathbf A$ and a frame rotating at $\boldsymbol\Omega$: $\left(\dfrac{\mathrm d\mathbf A}{\mathrm dt}\right)_I=\left(\dfrac{\mathrm d\mathbf A}{\mathrm dt}\right)_r+\boldsymbol\Omega\times\mathbf A$.
+> For any vector $\mathbf A$ and a frame rotating at $\boldsymbol\Omega$:
+>
+> $$
+> \left(\dfrac{\mathrm d\mathbf A}{\mathrm dt}\right)_I=\left(\dfrac{\mathrm d\mathbf A}{\mathrm dt}\right)_r+\boldsymbol\Omega\times\mathbf A.
+> $$
 
 > [!intuition] Arrows glued to a carousel
 > An arrow fixed to the carousel is frozen for the rider but turns for the outsider: its tip moves by $(\boldsymbol\Omega\,\mathrm dt)\times\mathbf A$. Add any change the rider also sees, and you have the rule.

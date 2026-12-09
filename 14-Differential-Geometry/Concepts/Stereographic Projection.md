@@ -21,7 +21,8 @@ tags: [subject/diff-geometry, type/concept, taught, src/lecture-notes, src/book,
 > [!intuition] In one picture
 > Project the sphere from a pole onto the equatorial plane along straight lines: every point except the pole gets plane coordinates.
 
-Two charts suffice for $S^n$. Numerically $|\psi_2\psi_1^{-1}(w)-w/|w|^2|<6\times10^{-13}$ on 1000 random $w$. $(\mathbb R^n)^*\cong S^n$ ([[One-Point Compactification]]). Used in [[DM03 Tangent Vectors and the Differential]] (HW2 Q3, HW3).
+- Two charts suffice for $S^n$. Numerically $|\psi_2\psi_1^{-1}(w)-w/|w|^2|<6\times10^{-13}$ on 1000 random $w$.
+- $(\mathbb R^n)^*\cong S^n$ ([[One-Point Compactification]]). Used in [[DM03 Tangent Vectors and the Differential]] (HW2 Q3, HW3).
 
 Used in: [[DM01 Smooth Manifolds]]. Related: [[Transition Map]] · [[Smooth Atlas]] · [[One-Point Compactification]].
 

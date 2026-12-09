@@ -31,7 +31,16 @@ $[\hat H,\hat x\hat p]=-i\hbar\hat p^2/m+i\hbar\hat xV'$, so $\frac{\mathrm d}{\
 | $x^4$ | 4 | 0.66799 | 4.0000 |
 | $\lvert x\rvert$ | 1 | 0.80862 | 1.0000 |
 
-Oscillator: $\langle T\rangle=\langle V\rangle=\tfrac12E_n$. Coulomb ($s=-1$, in 3-D): $\langle T\rangle=-E$, $\langle V\rangle=2E$, i.e. $13.6$ and $-27.2$ eV for hydrogen.
+Oscillator:
+
+$$
+\begin{aligned}
+\langle T\rangle&=\langle V\rangle\\
+&=\tfrac12E_n
+\end{aligned}.
+$$
+
+Coulomb ($s=-1$, in 3-D): $\langle T\rangle=-E$, $\langle V\rangle=2E$, i.e. $13.6$ and $-27.2$ eV for hydrogen.
 
 > [!pitfall] Needs a stationary (or time-averaged) state
 > For a superposition $\langle xp\rangle$ oscillates and the relation holds only on the time average.

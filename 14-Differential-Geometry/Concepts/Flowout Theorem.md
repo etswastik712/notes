@@ -22,7 +22,9 @@ tags: [subject/diff-geometry, type/concept, taught, extra/book, src/lecture-note
 > [!intuition] In one picture
 > Push a submanifold along a transverse vector field: the swept-out set is a submanifold one dimension higher.
 
-Polar coordinates: $S$ = positive $x$-axis, $W=-y\partial_x+x\partial_y$, $\Phi(t,s)=(s\cos t,s\sin t)$ ($\det=-s$). Helicoid: $S$ = half-axis in $\mathbb R^3$, $V$ helical, $\Phi(t,s)=(s\cos t,s\sin t,t)$ (immersion with $\sigma_{\min}(d\Phi)=1$). Proves the canonical form near a regular point and underlies Frobenius ([[DM15 Closed Subgroups and the Lie Correspondence]]).
+- Polar coordinates: $S$ = positive $x$-axis, $W=-y\partial_x+x\partial_y$, $\Phi(t,s)=(s\cos t,s\sin t)$ ($\det=-s$).
+- Helicoid: $S$ = half-axis in $\mathbb R^3$, $V$ helical, $\Phi(t,s)=(s\cos t,s\sin t,t)$ (immersion with $\sigma_{\min}(d\Phi)=1$).
+- Proves the canonical form near a regular point and underlies Frobenius ([[DM15 Closed Subgroups and the Lie Correspondence]]).
 
 Used in: [[DM12 Integral Curves, Flows and Flowouts]], [[DM15 Closed Subgroups and the Lie Correspondence]]. Related: [[Regular and Singular Points]] · [[Flow of a Vector Field]] · [[Immersion and Submersion]] · [[Embedded Submanifold]].
 

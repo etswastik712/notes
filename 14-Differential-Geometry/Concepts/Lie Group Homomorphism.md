@@ -16,7 +16,9 @@ tags: [subject/diff-geometry, type/concept, taught, src/lecture-notes, src/book,
 > 🟢 **taught:** slide DG11 (Thm 7.5, Cor 7.6); [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=171|Lee Thm 7.5, p. 153]].
 
 > [!definition] Definition
-> A smooth group homomorphism $F:G\to H$. **Thm 7.5:** constant rank ($F\circ L_g=L_{F(g)}\circ F$). Hence bijective $\Rightarrow$ isomorphism; $\ker F$ is an embedded Lie subgroup of dimension $\dim G-\operatorname{rank}dF$; an injective $F$ has image a Lie subgroup.
+> - A smooth group homomorphism $F:G\to H$.
+> - **Thm 7.5:** constant rank ($F\circ L_g=L_{F(g)}\circ F$).
+> - Hence bijective $\Rightarrow$ isomorphism; $\ker F$ is an embedded Lie subgroup of dimension $\dim G-\operatorname{rank}dF$; an injective $F$ has image a Lie subgroup.
 
 > [!intuition] In one picture
 > A smooth, structure-preserving map between groups: it looks the same at every point, so its rank is constant.

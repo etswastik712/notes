@@ -24,7 +24,8 @@ tags: [subject/climate, type/concept, taught, extra/beyond, src/suhas-pre, src/b
 > [!extra-beyond]- 🔵 Extra (beyond): the standard atmosphere
 > The International Standard Atmosphere uses $\Gamma=6.5$ K km⁻¹ from the ground (288.15 K) to 11 km (216.65 K), then an isothermal layer to 20 km ($\Gamma=0$), then a layer where $T$ *increases* by 1 K km⁻¹ to 32 km ($\Gamma=-1$: ozone heating).
 
-Comparing $\Gamma$ with $\Gamma_d$ or $\Gamma_s$ classifies a layer as stable, neutral or unstable ([[Atmospheric Stability]]); convection limits $\Gamma$ ([[Convective Adjustment]]). The surface temperature follows from $T_s\approx T_e+\Gamma z_e$ (CL09 §3). Related: [[CL06 Hydrostatic Balance and Vertical Structure]] (vertical structure), [[Greenhouse Effect]].
+- Comparing $\Gamma$ with $\Gamma_d$ or $\Gamma_s$ classifies a layer as stable, neutral or unstable ([[Atmospheric Stability]]); convection limits $\Gamma$ ([[Convective Adjustment]]).
+- The surface temperature follows from $T_s\approx T_e+\Gamma z_e$ (CL09 §3). Related: [[CL06 Hydrostatic Balance and Vertical Structure]] (vertical structure), [[Greenhouse Effect]].
 
 ## Linked from
 ```dataview

@@ -22,10 +22,14 @@ tags: [subject/qm, type/concept, taught, extra/beyond, src/lecture-notes, src/ow
 > A mass on a spring lingers where it moves slowly: near the turning points, almost never at the centre.
 
 ## Derivation
-For $x(t)=A\cos\omega t$ the speed is $|v|=\omega\sqrt{A^2-x^2}$. The time in $\mathrm dx$ is $\mathrm dt=\mathrm dx/|v|$, and each $x$ is passed twice per period $T=2\pi/\omega$, so $P_{\rm cl}\,\mathrm dx=2\,\mathrm dt/T$, giving the boxed result. It is normalised ($\int_{-A}^{A}=1$), diverges (integrably) at $\pm A$ and is smallest at $0$.
+- For $x(t)=A\cos\omega t$ the speed is $|v|=\omega\sqrt{A^2-x^2}$.
+- The time in $\mathrm dx$ is $\mathrm dt=\mathrm dx/|v|$, and each $x$ is passed twice per period $T=2\pi/\omega$, so $P_{\rm cl}\,\mathrm dx=2\,\mathrm dt/T$, giving the boxed result.
+- It is normalised ($\int_{-A}^{A}=1$), diverges (integrably) at $\pm A$ and is smallest at $0$.
 
 ## Numbers (simulation of $2\times10^6$ random times)
-$P(|x|<A/2)=\tfrac2\pi\arcsin\tfrac12=\tfrac13$ (simulated $0.3332$); $P(|x|>0.9A)=0.2871$ (simulated $0.2875$). Moments: variance $A^2/2$, $\langle x^4\rangle=3A^4/8$, so the kurtosis is $\tfrac32$; the quantum ratio $\langle x^4\rangle/\langle x^2\rangle^2=(6n^2+6n+3)/(2n+1)^2\to\tfrac32$ as $n\to\infty$ ($1.50004$ at $n=100$). In probability language this is the **arcsine law**, a Beta$(\tfrac12,\tfrac12)$ density.
+- $P(|x|<A/2)=\tfrac2\pi\arcsin\tfrac12=\tfrac13$ (simulated $0.3332$); $P(|x|>0.9A)=0.2871$ (simulated $0.2875$).
+- Moments: variance $A^2/2$, $\langle x^4\rangle=3A^4/8$, so the kurtosis is $\tfrac32$; the quantum ratio $\langle x^4\rangle/\langle x^2\rangle^2=(6n^2+6n+3)/(2n+1)^2\to\tfrac32$ as $n\to\infty$ ($1.50004$ at $n=100$).
+- In probability language this is the **arcsine law**, a Beta$(\tfrac12,\tfrac12)$ density.
 
 ## Quantum versus classical
 The ground state is one hump **at the centre**, the opposite of $P_{\rm cl}$. For large $n$ the quantum density oscillates about $P_{\rm cl}$ (for $n=20$: $P(|x|<x_t/2)=0.344$ against $1/3$) and leaks past the turning points ([[Correspondence Principle]]).

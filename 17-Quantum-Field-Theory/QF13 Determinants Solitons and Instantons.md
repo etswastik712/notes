@@ -22,7 +22,8 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
 > [!intuition] Starting point
-> A stationary path kills the linear term in an action expansion. The matrix of second derivatives governs Gaussian fluctuations about that path. Multiplying its eigenvalues gives a determinant. A zero eigenvalue means the Gaussian integral along that direction needs a different treatment.
+> - A stationary path kills the linear term in an action expansion. The matrix of second derivatives governs Gaussian fluctuations about that path.
+> - Multiplying its eigenvalues gives a determinant. A zero eigenvalue means the Gaussian integral along that direction needs a different treatment.
 
 > [!key] After this chapter you can
 > - Evaluate a constant-frequency determinant ratio with an initial-value problem.
@@ -38,15 +39,22 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 
 <span class="scope-extra-book">extra · book</span> *IISER Pune QFT II; Schwartz ch. 14*
 
-Write $q=q_{\rm cl}+\eta$ with fixed endpoints. For Euclidean action the quadratic variation is $\tfrac12\int d\tau\,\eta(-m\partial_\tau^2+V''(q_{\rm cl}))\eta$. Expand in the operator's eigenbasis. Each Gaussian gives a factor proportional to $\lambda_n^{-1/2}$ and the product is a determinant to power $-1/2$. Ratios to a common reference cancel the overall normalisation. In one dimension with Dirichlet data, the Gel'fand–Yaglom result for operators $-\partial_\tau^2+U$ and $-\partial_\tau^2+U_0$ gives $\det L/\det L_0=y(T)/y_0(T)$, where $Ly=0$, $y(0)=0$ and $y'(0)=1$, and likewise for $y_0$. The theorem applies to regular potentials under the stated boundary conditions with nonzero reference determinant. A zero eigenvalue requires explicit treatment and a reduced determinant.
+- Write $q=q_{\rm cl}+\eta$ with fixed endpoints. For Euclidean action the quadratic variation is $\tfrac12\int d\tau\,\eta(-m\partial_\tau^2+V''(q_{\rm cl}))\eta$.
+- Expand in the operator's eigenbasis. Each Gaussian gives a factor proportional to $\lambda_n^{-1/2}$ and the product is a determinant to power $-1/2$.
+- Ratios to a common reference cancel the overall normalisation.
+- In one dimension with Dirichlet data, the Gel'fand–Yaglom result for operators $-\partial_\tau^2+U$ and $-\partial_\tau^2+U_0$ gives $\det L/\det L_0=y(T)/y_0(T)$, where $Ly=0$, $y(0)=0$ and $y'(0)=1$, and likewise for $y_0$.
+- The theorem applies to regular potentials under the stated boundary conditions with nonzero reference determinant.
+- A zero eigenvalue requires explicit treatment and a reduced determinant.
 
 > [!intuition] Curvature around the path determines the spread
 > A saddle with a shallow direction admits larger fluctuations. A quadratic eigenvalue of zero signals a family of saddles or another breakdown of the ordinary Gaussian estimate.
 
 > [!example] Free and oscillator fluctuation ratios · 🔵 Extra beyond
-> For $U=\omega^2$, $y(T)=\sinh(\omega T)/\omega$. The free comparison $U_0=0$ gives $y_0(T)=T$. At $\omega T=2$, the ratio is $\sinh(2)/2\simeq1.8134$ and the normalised Gaussian amplitude factor is $0.743$.
+> - For $U=\omega^2$, $y(T)=\sinh(\omega T)/\omega$. The free comparison $U_0=0$ gives $y_0(T)=T$. At $\omega T=2$, the ratio is $\sinh(2)/2\simeq1.8134$ and the normalised Gaussian amplitude factor is $0.743$.
 
-A transfer matrix for the zero-field one-dimensional Ising chain has $T_{ss'}=\exp(Kss')$, $s=\pm1$. The symmetric and antisymmetric eigenvalues are $2\cosh K$ and $2\sinh K$. Inserting spin switches between these sectors, so $\langle s_0s_r\rangle=(\tanh K)^r$ in the infinite chain. At $K=1$, $\xi=-1/\ln(\tanh1)\simeq3.67$ lattice spacings. This is the discrete analogue of extracting an excitation gap from Euclidean correlator decay.
+- A transfer matrix for the zero-field one-dimensional Ising chain has $T_{ss'}=\exp(Kss')$, $s=\pm1$. The symmetric and antisymmetric eigenvalues are $2\cosh K$ and $2\sinh K$.
+- Inserting spin switches between these sectors, so $\langle s_0s_r\rangle=(\tanh K)^r$ in the infinite chain. At $K=1$, $\xi=-1/\ln(\tanh1)\simeq3.67$ lattice spacings.
+- This is the discrete analogue of extracting an excitation gap from Euclidean correlator decay.
 
 ### See the transfer matrix working as a calculation
 
@@ -57,13 +65,26 @@ T v_\pm=\frac1{\sqrt2}
 =\frac1{\sqrt2}\binom{e^K\pm e^{-K}}{e^{-K}\pm e^K}
 =(e^K\pm e^{-K})v_\pm .
 $$
-Thus $T^Nv_\pm=\lambda_\pm^Nv_\pm$ with $\lambda_\pm=e^K\pm e^{-K}$. A trace in this basis adds the two diagonal entries. For a periodic chain, summing products of adjacent Boltzmann factors gives $Z_N=\operatorname{tr}T^N=\lambda_+^N+\lambda_-^N$. A spin insertion acts as $\operatorname{diag}(1,-1)$ in the original basis and exchanges the transfer eigenvectors. For a separation $r$, $N\gg r$ and positive $K$, the correlation thus tends to $(\lambda_-/\lambda_+)^r$. Entropy of domain walls keeps the one-dimensional short-range model from having a finite-temperature ordered phase. As $K\to\infty$, $\tanh K$ approaches one and the correlation length grows.
+- Thus $T^Nv_\pm=\lambda_\pm^Nv_\pm$ with $\lambda_\pm=e^K\pm e^{-K}$. A trace in this basis adds the two diagonal entries.
+- For a periodic chain, summing products of adjacent Boltzmann factors gives
+
+  $$
+  \begin{aligned}
+  Z_N&=\operatorname{tr}T^N\\
+  &=\lambda_+^N+\lambda_-^N
+  \end{aligned}.
+  $$
+- A spin insertion acts as $\operatorname{diag}(1,-1)$ in the original basis and exchanges the transfer eigenvectors.
+- For a separation $r$, $N\gg r$ and positive $K$, the correlation thus tends to $(\lambda_-/\lambda_+)^r$. Entropy of domain walls keeps the one-dimensional short-range model from having a finite-temperature ordered phase.
+- As $K\to\infty$, $\tanh K$ approaches one and the correlation length grows.
 
 > [!intuition] Follow which eigenvector carries the long-distance signal
-> Each transfer step suppresses a subleading eigenvector relative to the largest one. An insertion can place the system in that subleading sector for part of the journey. The length of that segment is what the correlator remembers.
+> - Each transfer step suppresses a subleading eigenvector relative to the largest one. An insertion can place the system in that subleading sector for part of the journey.
+> - The length of that segment is what the correlator remembers.
 
 > [!derivation] Derivation · Check the small-potential limit of a determinant ratio
-> With $U=\omega^2$ the ratio $\sinh(\omega T)/(\omega T)=1+(\omega T)^2/6+\cdots$. The leading determinant change is positive for a positive mass term. Every Dirichlet eigenvalue $n^2\pi^2/T^2+\omega^2$ also increases, so the sign is consistent with the independent eigenvalue route.
+> - With $U=\omega^2$ the ratio $\sinh(\omega T)/(\omega T)=1+(\omega T)^2/6+\cdots$. The leading determinant change is positive for a positive mass term.
+> - Every Dirichlet eigenvalue $n^2\pi^2/T^2+\omega^2$ also increases, so the sign is consistent with the independent eigenvalue route.
 
 ### Prove the determinant rule on the same time lattice as the path integral
 
@@ -73,13 +94,16 @@ Thus $T^Nv_\pm=\lambda_\pm^Nv_\pm$ with $\lambda_\pm=e^K\pm e^{-K}$. A trace in 
 > For smooth potentials and a nonsingular reference Dirichlet operator, the regulated determinant ratio equals the ratio of the endpoint values of two specified initial-value solutions.
 
 > [!intuition] Why a zero at the far end matters
-> We already imposed zero displacement at the near end. If a nontrivial zero-eigenvalue solution also vanishes at the far end, it satisfies both fluctuation boundary conditions. That is precisely when the determinant must vanish. Along such a direction the Gaussian saddle integral needs a separate coordinate, as happens for translations of an instanton.
+> - We already imposed zero displacement at the near end. If a nontrivial zero-eigenvalue solution also vanishes at the far end, it satisfies both fluctuation boundary conditions.
+> - That is precisely when the determinant must vanish. Along such a direction the Gaussian saddle integral needs a separate coordinate, as happens for translations of an instanton.
 
 > [!proof]+ Proof · Dirichlet determinant ratio in one dimension
 >
 > **1. Represent the differential operator on a lattice.**
 >
-> Break $[0,T]$ into $N+1$ equal spacings $a=T/(N+1)$. Fluctuations at the two ends vanish, leaving $N$ unknowns. The centred representation of $a^2L$ for $L=-d^2/d\tau^2+U$ is tridiagonal, with diagonal entries $b_j=2+a^2U(ja)$ and off-diagonals $-1$. Let $D_j$ be the determinant of the first $j$ rows and columns and use $D_0=1$. Directly $D_1=b_1$ and $D_2=b_1b_2-1$.
+> - Break $[0,T]$ into $N+1$ equal spacings $a=T/(N+1)$. Fluctuations at the two ends vanish, leaving $N$ unknowns.
+> - The centred representation of $a^2L$ for $L=-d^2/d\tau^2+U$ is tridiagonal, with diagonal entries $b_j=2+a^2U(ja)$ and off-diagonals $-1$.
+> - Let $D_j$ be the determinant of the first $j$ rows and columns and use $D_0=1$. Directly $D_1=b_1$ and $D_2=b_1b_2-1$.
 >
 > **2. Obtain a recurrence for its determinant.**
 >
@@ -87,21 +111,37 @@ Thus $T^Nv_\pm=\lambda_\pm^Nv_\pm$ with $\lambda_\pm=e^K\pm e^{-K}$. A trace in 
 >
 > **3. Match the recurrence to an initial-value solution.**
 >
-> Now start a *homogeneous* difference equation with $y_0=0$, $y_1=a$ and $y_{j+1}=b_j y_j-y_{j-1}$. This is the finite-difference form of $Ly=0$ with initial derivative one. Its first two values after $y_0$ are $a$ and $ab_1$. Induction using the determinant recurrence proves $y_{j+1}=aD_j$. Thus the full determinant can be read from the value of an initial-value solution at the *other* endpoint.
+> - Now start a *homogeneous* difference equation with $y_0=0$, $y_1=a$ and $y_{j+1}=b_j y_j-y_{j-1}$. This is the finite-difference form of $Ly=0$ with initial derivative one.
+> - Its first two values after $y_0$ are $a$ and $ab_1$. Induction using the determinant recurrence proves $y_{j+1}=aD_j$.
+> - Thus the full determinant can be read from the value of an initial-value solution at the *other* endpoint.
 >
 > **4. Take the ratio before taking the continuum limit.**
 >
-> Divide by the same lattice determinant for a reference potential $U_0$. Both the factor $a$ and the $a^{-2N}$ used to undo the rescaling cancel. For smooth potentials the difference solutions converge to the ODE solutions as $a\to0$. The ratio becomes $y(T)/y_0(T)$ provided the reference determinant is nonzero.
+> - Divide by the same lattice determinant for a reference potential $U_0$. Both the factor $a$ and the $a^{-2N}$ used to undo the rescaling cancel.
+> - For smooth potentials the difference solutions converge to the ODE solutions as $a\to0$. The ratio becomes $y(T)/y_0(T)$ provided the reference determinant is nonzero.
 
-This derivation establishes the ratio for these Dirichlet operators. Boundary conditions involving derivatives change the endpoint expression. General spectral regularisation for higher-dimensional operators is outside this argument.
+- This derivation establishes the ratio for these Dirichlet operators. Boundary conditions involving derivatives change the endpoint expression.
+- General spectral regularisation for higher-dimensional operators is outside this argument.
 
 ## Static kinks and tunnelling trajectories
 
 <span class="scope-extra-book">extra · book</span> *IISER Pune QFT II; Schwartz ch. 14*
 
-For $V(\phi)=\tfrac{\lambda}{4}(\phi^2-v^2)^2$ in one space dimension, finite energy permits different signs at spatial infinity. Multiply the static equation $\phi''=V'(\phi)$ by $\phi'$ to get $\phi'^2/2=V$. The kink satisfies $\phi'= \sqrt{\lambda/2}(v^2-\phi^2)$ between the minima. Separation yields $\phi(x)=v\tanh[v\sqrt{\lambda/2}(x-x_0)]$. Its energy is $\int_{-v}^v d\phi\,\sqrt{2V}=(2\sqrt2/3)\sqrt\lambda\,v^3$. Endpoints fix the topological charge $(\phi(+\infty)-\phi(-\infty))/(2v)$, unchanged by smooth finite-energy deformations with fixed vacuum endpoints. The centre $x_0$ is a collective coordinate. Quantising small vibrations about a kink uses its stability operator and treats this translation separately.
+- For $V(\phi)=\tfrac{\lambda}{4}(\phi^2-v^2)^2$ in one space dimension, finite energy permits different signs at spatial infinity.
+- Multiply the static equation $\phi''=V'(\phi)$ by $\phi'$ to get $\phi'^2/2=V$. The kink satisfies $\phi'= \sqrt{\lambda/2}(v^2-\phi^2)$ between the minima.
+- Separation yields $\phi(x)=v\tanh[v\sqrt{\lambda/2}(x-x_0)]$.
+- Its energy is
 
-For an instanton in Euclidean time the same shape interpolates between minima for a unit-mass double well. Different centres give one integration over time per event. In the dilute limit $n$ ordered centres contribute a volume $T^n/n!$ times $K^n e^{-nS_0/\hbar}$, with fluctuation factor $K$. Same-well histories take even $n$, giving a cosh; opposite-well histories take odd $n$, giving a sinh. Their even and odd combinations carry the two exponents of energies $E_0\mp\hbar K e^{-S_0/\hbar}$ at leading order. The kink energy here is classical. The instanton action appears in a quantum tunnelling amplitude.
+  $$
+  \int_{-v}^v d\phi\,\sqrt{2V}=(2\sqrt2/3)\sqrt\lambda\,v^3.
+  $$
+- Endpoints fix the topological charge $(\phi(+\infty)-\phi(-\infty))/(2v)$, unchanged by smooth finite-energy deformations with fixed vacuum endpoints.
+- The centre $x_0$ is a collective coordinate. Quantising small vibrations about a kink uses its stability operator and treats this translation separately.
+
+- For an instanton in Euclidean time the same shape interpolates between minima for a unit-mass double well. Different centres give one integration over time per event.
+- In the dilute limit $n$ ordered centres contribute a volume $T^n/n!$ times $K^n e^{-nS_0/\hbar}$, with fluctuation factor $K$.
+- Same-well histories take even $n$, giving a cosh; opposite-well histories take odd $n$, giving a sinh. Their even and odd combinations carry the two exponents of energies $E_0\mp\hbar K e^{-S_0/\hbar}$ at leading order.
+- The kink energy here is classical. The instanton action appears in a quantum tunnelling amplitude.
 
 > [!example] Compare two sectors · 🔵 Extra beyond
 > In the scaled kink with $\lambda=2,v=1$, the inverse width is one and its energy is $4/3$ in consistent units. An antikink has equal energy and the opposite topological charge.
@@ -117,18 +157,26 @@ For an instanton in Euclidean time the same shape interpolates between minima fo
 >
 > **2.** The second term integrates to the fixed endpoint difference of an antiderivative.
 >
-> **3.** Therefore a monotonically increasing solution saturates the bound when $\phi'=\sqrt{2V}$. Translation of the solution preserves the energy, giving a zero mode proportional to $\phi'$ in its fluctuation operator. In Euclidean time integrating the instanton centre replaces the corresponding singular Gaussian factor.
+> **3.** Therefore a monotonically increasing solution saturates the bound when $\phi'=\sqrt{2V}$.
+>
+> - Translation of the solution preserves the energy, giving a zero mode proportional to $\phi'$ in its fluctuation operator.
+> - In Euclidean time integrating the instanton centre replaces the corresponding singular Gaussian factor.
 >
 > **4.** For two wells at large separation in time, the approximate addition of independent actions justifies the dilute exponentials. Close pairs change the prefactor and can require interactions between saddles.
 >
-> **5.** For an Abelian Higgs vortex in two spatial dimensions, write $\phi(r,\theta)\to(v/\sqrt2)e^{in\theta}$ at large $r$. To have finite energy, angular covariant gradients must vanish asymptotically, hence $\oint q\,\mathbf A\cdot d\mathbf l=2\pi n$. Stokes's theorem gives flux $2\pi n/q$ in the present sign convention. Continuity forces the order parameter to vanish at a nonzero-winding core in a regular gauge. Far from the core the magnetic field is screened on the vector mass scale.
+> **5.** For an Abelian Higgs vortex in two spatial dimensions, write $\phi(r,\theta)\to(v/\sqrt2)e^{in\theta}$ at large $r$.
+>
+> - To have finite energy, angular covariant gradients must vanish asymptotically, hence $\oint q\,\mathbf A\cdot d\mathbf l=2\pi n$.
+> - Stokes's theorem gives flux $2\pi n/q$ in the present sign convention. Continuity forces the order parameter to vanish at a nonzero-winding core in a regular gauge.
+> - Far from the core the magnetic field is screened on the vector mass scale.
 >
 > **6.** The scalar amplitude heals over a scale controlled by its radial mass.
 >
 > **7.** This example links a topological integer, a gauge field and a measurable flux.
 
 > [!example] Two windings and one control calculation · 🔵 Extra beyond
-> For an illustrative natural-unit charge $q=0.5$, one winding has flux $4\pi$, while $n=-2$ has flux $-8\pi$. The sign is orientation. Changing the scalar potential changes the core profile but leaves the asymptotic integrality statement intact as long as the same finite-energy conditions apply.
+> - For an illustrative natural-unit charge $q=0.5$, one winding has flux $4\pi$, while $n=-2$ has flux $-8\pi$. The sign is orientation.
+> - Changing the scalar potential changes the core profile but leaves the asymptotic integrality statement intact as long as the same finite-energy conditions apply.
 
 > [!connection] This calculation uses two chapters' inputs
 > [[QF07 Path Integrals and Semiclassical Physics]] supplies the saddle expansion and source formalism. [[QF12 Electroweak Theory Symmetry Breaking and Anomalies]] supplies the gauge mass mechanism, reused here to understand the two characteristic lengths.
@@ -167,7 +215,8 @@ flowchart LR
 
 <span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
 
-Set $\lambda=2,v=1$ in the double-well example. Find the spatial derivative at the centre of the kink and check its energy by integrating its profile. Then estimate the effect on tunnelling of changing the action in units of $\hbar$ from 4 to 6.
+- Set $\lambda=2,v=1$ in the double-well example. Find the spatial derivative at the centre of the kink and check its energy by integrating its profile.
+- Then estimate the effect on tunnelling of changing the action in units of $\hbar$ from 4 to 6.
 
 > [!solution]- Worked solution
 > 1. The kink shape is $\tanh(x-x_0)$, so its derivative at the centre is one. It solves $\phi'=1-\phi^2$. Along this solution the gradient energy and potential energy are equal, and their sum is $\operatorname{sech}^4(x-x_0)$.

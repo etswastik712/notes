@@ -21,7 +21,8 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 > [!intuition] In one picture
 > A quantity that can take any value in an interval, so no single value has positive probability.
 
-$P[a<X<b]=P[a\le X\le b]$: endpoints do not matter. The cdf is more fundamental (it exists for every random variable); the pdf only for continuous ones and the pmf only for discrete ones. To find a distribution, find $F$ first and differentiate ([[Cdf Method for Transformations]]).
+- $P[a<X<b]=P[a\le X\le b]$: endpoints do not matter. The cdf is more fundamental (it exists for every random variable); the pdf only for continuous ones and the pmf only for discrete ones.
+- To find a distribution, find $F$ first and differentiate ([[Cdf Method for Transformations]]).
 
 > [!example] Why zero
 > A measurement error of exactly $0.000\ldots$ has probability zero; only intervals ("within 0.01 of the true value") have positive probability.

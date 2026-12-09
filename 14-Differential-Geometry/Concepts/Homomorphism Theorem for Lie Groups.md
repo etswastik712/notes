@@ -17,7 +17,9 @@ tags: [subject/diff-geometry, type/concept, taught, extra/book, src/lecture-note
 > 🟡 **extra · book:** [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=548|Lee Thm 20.19, p. 530]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=549|Lee Cor. 20.20, p. 531]].
 
 > [!theorem] Theorem · Homomorphism Theorem for Lie Groups
-> $G$ simply connected, $\varphi:\mathfrak g\to\mathfrak h$ a Lie algebra homomorphism $\Rightarrow$ $\exists!\ \Phi:G\to H$ with $\Phi_*=\varphi$. Proof via the graph $\{(X,\varphi X)\}$, a subalgebra of $\mathfrak g\oplus\mathfrak h$: the corresponding subgroup $K\le G\times H$ projects by a covering $K\to G$ which is a diffeomorphism since $G$ is simply connected; $\Phi=\pi_2\pi_1^{-1}$. Uniqueness: $\Phi(\exp X)=\exp\Phi_*X$. Corollary: simply connected groups with isomorphic algebras are isomorphic.
+> - $G$ simply connected, $\varphi:\mathfrak g\to\mathfrak h$ a Lie algebra homomorphism $\Rightarrow$ $\exists!\ \Phi:G\to H$ with $\Phi_*=\varphi$.
+> - Proof via the graph $\{(X,\varphi X)\}$, a subalgebra of $\mathfrak g\oplus\mathfrak h$: the corresponding subgroup $K\le G\times H$ projects by a covering $K\to G$ which is a diffeomorphism since $G$ is simply connected; $\Phi=\pi_2\pi_1^{-1}$.
+> - Uniqueness: $\Phi(\exp X)=\exp\Phi_*X$. Corollary: simply connected groups with isomorphic algebras are isomorphic.
 
 > [!intuition] In one picture
 > On a simply connected group every Lie algebra homomorphism integrates to a unique group homomorphism.

@@ -55,7 +55,8 @@ Slide 1 repeats the domain of BI2113 (the ladder of EE01, [[Levels of Biological
 > - **Interspecific** (between members of different species): "two populations of different species competing with each other for the same limiting resource. If the species do not affect each other, then there is **no competition**." Two features: it is **non-trophic** (one species does not eat the other) and it **reduces the population growth rate or equilibrium number** of both or at least one of the populations.
 
 > [!intuition] Competing is not fighting
-> Two shops on one street compete if the number of customers is limited, whether or not the owners ever meet. What matters is *the shared, limited resource*. Ecologists distinguish *exploitation* (using up the resource) from *interference* (blocking access), but the models of this lecture are about the first kind: the resource level is lowered by every user.
+> - Two shops on one street compete if the number of customers is limited, whether or not the owners ever meet. What matters is *the shared, limited resource*.
+> - Ecologists distinguish *exploitation* (using up the resource) from *interference* (blocking access), but the models of this lecture are about the first kind: the resource level is lowered by every user.
 
 > [!extra-book]- 🟡 Extra (book): Molles §13.1
 > Molles also treats *intraspecific* competition in crowded plant stands (self-thinning) and experimental studies. This is in the same chapter but is not developed on the slides.
@@ -68,7 +69,9 @@ Slide 1 repeats the domain of BI2113 (the ladder of EE01, [[Levels of Biological
 > [!key] The competitive exclusion principle
 > "**No two species with the same niche can co-exist.**" ([[Competitive Exclusion Principle]]) Equivalent working statement: two species competing for the *same* limiting resource cannot coexist at constant population sizes; the better competitor eliminates the other.
 
-**Tilman et al. (1981).** Slide 8 shows the later, more mechanistic experiments on freshwater diatoms (*Asterionella* and *Synedra*, competing for silicate): each species grown alone (panels a, b), then together (panel c). In pure culture each species draws the silicate down to a low steady level; in mixed cultures one species displaces the other. The conclusion on the slide is the single-resource version of Gause: "**two species cannot coexist on a single limiting resource**." The slide notes that the legend of the original Fig. 6 "should be inverted" (the symbols for the two species are swapped in the figure).
+- **Tilman et al. (1981).** Slide 8 shows the later, more mechanistic experiments on freshwater diatoms (*Asterionella* and *Synedra*, competing for silicate): each species grown alone (panels a, b), then together (panel c).
+- In pure culture each species draws the silicate down to a low steady level; in mixed cultures one species displaces the other.
+- The conclusion on the slide is the single-resource version of Gause: "**two species cannot coexist on a single limiting resource**." The slide notes that the legend of the original Fig. 6 "should be inverted" (the symbols for the two species are swapped in the figure).
 
 > [!verify] Which diatom wins
 > Because the slide says its legend is wrong, I do not state from the figure which of *Asterionella* and *Synedra* excluded the other. The $R^*$ rule (§3) says it is the one that holds silicate at the lower level when alone; the original paper (Tilman et al. 1981) would settle it.
@@ -86,7 +89,10 @@ Slide 9 states the rule for **exploitative competition** (Tilman 1982):
 > $$\frac{dN_i}{dt}=N_i\big[f_i(R)-m_i\big],\qquad \frac{dR}{dt}=S(R)-\sum_iN_if_i(R)/y.$$
 > $N_i$ grows only while $f_i(R)>m_i$, so it can persist only if the resource stays above its break-even level $R^*_i=f_i^{-1}(m_i)$. Alone, species $i$ draws the resource down until $R=R^*_i$ (then $dN_i/dt=0$).
 >
-> **2.** Now put species 1 and 2 together with $R^*_1<R^*_2$. Species 1 pushes $R$ down towards $R^*_1$; but at any $R<R^*_2$, $f_2(R)-m_2<0$, so species 2 *declines* even though it is still eating. Species 2 can therefore never persist with species 1.
+> **2.** Now put species 1 and 2 together with $R^*_1<R^*_2$.
+>
+> - Species 1 pushes $R$ down towards $R^*_1$; but at any $R<R^*_2$, $f_2(R)-m_2<0$, so species 2 *declines* even though it is still eating.
+> - Species 2 can therefore never persist with species 1.
 >
 > **3.** With a Monod response $f(R)=\mu R/(k+R)$ and loss $m$: $R^*=\dfrac{mk}{\mu-m}$.
 
@@ -94,10 +100,35 @@ Slide 9 states the rule for **exploitative competition** (Tilman 1982):
 *Figure EE4.1. A toy chemostat (my construction). Species A grows faster at high resource but has the higher $R^*$ (0.67); species B has the lower $R^*$ (0.50) and drives the resource down to 0.5, below which A cannot grow.*
 
 > [!example] Worked example 1: the faster grower loses
-> $m=0.2$. Species A: $\mu=0.8$, $k=2$ gives $R^*_A=0.2\times2/(0.8-0.2)=0.667$. Species B: $\mu=0.6$, $k=1$ gives $R^*_B=0.2\times1/(0.6-0.2)=0.500$. At a rich resource ($R=10$) A grows faster ($0.667$ against $0.545$). But B reduces $R$ to 0.5, where A's growth is $0.8\times0.5/2.5=0.16<0.20=m$: A declines to extinction, and B settles at $N_B^*=R_{in}-R^*=9.5$. **What matters is not who is fastest when food is plentiful but who can live on the least.**
+> $m=0.2$.
+>
+> Species A: $\mu=0.8$, $k=2$ gives
+>
+> $$
+> \begin{aligned}
+> R^*_A&=0.2\times2/(0.8-0.2)\\
+> &=0.667
+> \end{aligned}.
+> $$
+>
+> Species B: $\mu=0.6$, $k=1$ gives
+>
+> $$
+> \begin{aligned}
+> R^*_B&=0.2\times1/(0.6-0.2)\\
+> &=0.500
+> \end{aligned}.
+> $$
+>
+> At a rich resource ($R=10$) A grows faster ($0.667$ against $0.545$).
+>
+> But B reduces $R$ to 0.5, where A's growth is $0.8\times0.5/2.5=0.16<0.20=m$: A declines to extinction, and B settles at $N_B^*=R_{in}-R^*=9.5$.
+>
+> **What matters is not who is fastest when food is plentiful but who can live on the least.**
 
 > [!intuition] The last one at the table
-> Imagine a buffet that closes as people eat. The ones who can still feel full on the smallest scraps are the ones left when the dishes are nearly empty. Everyone else, however fast they ate at the start, leaves hungry.
+> - Imagine a buffet that closes as people eat. The ones who can still feel full on the smallest scraps are the ones left when the dishes are nearly empty.
+> - Everyone else, however fast they ate at the start, leaves hungry.
 
 > [!connection] Same idea, other places
 > The $R^*$ rule is Gause's principle with a mechanism. It is also why the *carrying capacity* of the environment for each species is tied to its resource requirement ([[Carrying Capacity]]), and why in lakes the species that wins at low phosphorus is not the one that wins at high ([[Nutrient Limitation]], [[EE06 Eutrophication and Alternative Stable States]]).
@@ -109,14 +140,27 @@ Slide 10 extends the logistic equation of EE03 to two species ([[Lotka-Volterra 
 
 $$\frac{dN_1}{dt}=\frac{r_1N_1\,(K_1-N_1-\alpha_{12}N_2)}{K_1},\qquad \frac{dN_2}{dt}=\frac{r_2N_2\,(K_2-N_2-\alpha_{21}N_1)}{K_2}$$
 
-where $\alpha$ "is the **coefficient of competition** and denotes the effect of adding one individual of species 2 on the growth rate of species 1". Molles (§13.3) is more precise: $\alpha_{12}$ is the effect of one individual of species 2 on species 1 *relative to the effect of one individual of species 1*: interspecific effects are measured in **intraspecific equivalents**. If $\alpha_{12}>1$ an individual of species 2 hurts species 1 *more* than a conspecific does; if $\alpha_{12}<1$, less. With $\alpha=0$ the species ignore each other and each follows its own logistic.
+- where $\alpha$ "is the **coefficient of competition** and denotes the effect of adding one individual of species 2 on the growth rate of species 1".
+- Molles (§13.3) is more precise: $\alpha_{12}$ is the effect of one individual of species 2 on species 1 *relative to the effect of one individual of species 1*: interspecific effects are measured in **intraspecific equivalents**.
+- If $\alpha_{12}>1$ an individual of species 2 hurts species 1 *more* than a conspecific does; if $\alpha_{12}<1$, less.
+- With $\alpha=0$ the species ignore each other and each follows its own logistic.
 
 ### 4.1 Isoclines and the four outcomes
 Setting each growth rate to zero gives two straight **zero-growth isoclines** ([[Phase Plane and Isoclines]]):
 
-$$\frac{dN_1}{dt}=0:\ N_1=K_1-\alpha_{12}N_2\qquad\qquad \frac{dN_2}{dt}=0:\ N_2=K_2-\alpha_{21}N_1.$$
+$$
+\begin{aligned}
+\frac{dN_1}{dt}&=0:\ N_1\\
+&=K_1-\alpha_{12}N_2\qquad\qquad \frac{dN_2}{dt}\\
+&=0:\ N_2\\
+&=K_2-\alpha_{21}N_1.
+\end{aligned}
+$$
 
-Above (outside) its isocline a species decreases; below it increases (Molles Fig. 13.14). The reason: species 1 grows when $N_1+\alpha_{12}N_2<K_1$, that is, when the crowding it feels (its own numbers plus the competitor counted in species-1 equivalents) is less than the crowding it can tolerate. Species 1's line meets the $N_1$ axis at $K_1$ and the $N_2$ axis at $K_1/\alpha_{12}$; species 2's line meets the $N_2$ axis at $K_2$ and the $N_1$ axis at $K_2/\alpha_{21}$. Which line lies outside the other decides the outcome (slide 11 shows three of the four pictures: "species $i$ wins", "stable equilibrium", "unstable equilibrium"):
+- Above (outside) its isocline a species decreases; below it increases (Molles Fig. 13.14).
+- The reason: species 1 grows when $N_1+\alpha_{12}N_2<K_1$, that is, when the crowding it feels (its own numbers plus the competitor counted in species-1 equivalents) is less than the crowding it can tolerate.
+- Species 1's line meets the $N_1$ axis at $K_1$ and the $N_2$ axis at $K_1/\alpha_{12}$; species 2's line meets the $N_2$ axis at $K_2$ and the $N_1$ axis at $K_2/\alpha_{21}$.
+- Which line lies outside the other decides the outcome (slide 11 shows three of the four pictures: "species $i$ wins", "stable equilibrium", "unstable equilibrium"):
 
 | outcome | intercept conditions | in words |
 |---|---|---|
@@ -139,7 +183,8 @@ Above (outside) its isocline a species decreases; below it increases (Molles Fig
 > - **Stable coexistence**: each can invade the other. Neither can be driven out, because whichever becomes rare grows back.
 > - **Unstable equilibrium**: neither can invade. Whoever is established first keeps the other out, which is the priority effect of panel D.
 >
-> This is why "each limits itself more than it limits the other" is the right summary of coexistence. A rare invader meets only the resident's crowding, discounted by $\alpha$. It gets in only if the resident has kept *itself* down, at $K$, below the level that would block the invader.
+> - This is why "each limits itself more than it limits the other" is the right summary of coexistence. A rare invader meets only the resident's crowding, discounted by $\alpha$.
+> - It gets in only if the resident has kept *itself* down, at $K$, below the level that would block the invader.
 
 > [!example] Worked example 2: a coexistence equilibrium, and an unstable one
 > **Panel C:** $\alpha_{12}=0.5$, $\alpha_{21}=0.6$. The conditions $\alpha_{12}<K_1/K_2=1.25$ and $\alpha_{21}<K_2/K_1=0.8$ hold. Solve the isocline pair: $N_1^*=\dfrac{K_1-\alpha_{12}K_2}{1-\alpha_{12}\alpha_{21}}=\dfrac{100-40}{0.70}=85.7$, $N_2^*=\dfrac{K_2-\alpha_{21}K_1}{1-\alpha_{12}\alpha_{21}}=\dfrac{80-60}{0.70}=28.6$. Check: $100-0.5(28.6)=85.7$ ✓. Each species is *below* its own carrying capacity (85.7 against 100; 28.6 against 80) because of the other.
@@ -176,12 +221,18 @@ Above (outside) its isocline a species decreases; below it increases (Molles Fig
 Slide 13 turns from the lab to the real world: **invasive species** as "the case of the super-competitors" (a short film on the threat). In the L-V language, an invader that arrives without its natural enemies and with a high resource-use efficiency has a large $\alpha_{\text{invader}\to\text{native}}$ and a small $\alpha_{\text{native}\to\text{invader}}$: the model's species-1-wins region ([[Invasive Species]]).
 
 > [!example] Worked example 3: Kerala after the floods (slide 14)
-> The **2018 and 2019 floods in Kerala** carried aquaculture and aquarium fishes into open waters: the **arapaima** (*Arapaima gigas*, can reach 200 kg) and the **alligator gar** (can reach 137 kg, caught from the Kurumali River). The **2021 update** (Raj et al., *Aquatic Ecosystem Health & Management* 24(2): 64–75): a survey of **44 rivers and 53 reservoirs** found **28 alien fish species and four alien aquatic weeds (macrophytes)**, of which **7 have established natural populations**; the main routes were the **aquarium trade and aquaculture**. Reading in model terms: the many aliens that appear but do not persist correspond to introductions that fall in the "native wins" region; the seven established ones are those for which the invader's effective $\alpha$ is large enough or the native's resistance too low.
+> - The **2018 and 2019 floods in Kerala** carried aquaculture and aquarium fishes into open waters: the **arapaima** (*Arapaima gigas*, can reach 200 kg) and the **alligator gar** (can reach 137 kg, caught from the Kurumali River).
+> - The **2021 update** (Raj et al., *Aquatic Ecosystem Health & Management* 24(2): 64–75): a survey of **44 rivers and 53 reservoirs** found **28 alien fish species and four alien aquatic weeds (macrophytes)**, of which **7 have established natural populations**; the main routes were the **aquarium trade and aquaculture**.
+> - Reading in model terms: the many aliens that appear but do not persist correspond to introductions that fall in the "native wins" region; the seven established ones are those for which the invader's effective $\alpha$ is large enough or the native's resistance too low.
 
-**Control and use (slides 15–17).** Slide 15 raises the human angle, *controlling* invasive species; slide 16 describes **uses of the water hyacinth in India**: Kottapuram Integrated Development Society (KIDS) in Kerala (300 women in Paravur trained to make crafts), the Assam State Rural Livelihoods Mission (mats, baskets, handicrafts) and Shantipur in West Bengal (cotton sarees woven from a 30:70 mix with cotton). Slide 17 lists two self-study cases (**Asian carps**, with a 2017 *Guardian* update on the Great Lakes, and the alga ***Caulerpa taxifolia***). These slides turn a pest into a resource.
+- **Control and use (slides 15–17).** Slide 15 raises the human angle, *controlling* invasive species; slide 16 describes **uses of the water hyacinth in India**: Kottapuram Integrated Development Society (KIDS) in Kerala (300 women in Paravur trained to make crafts), the Assam State Rural Livelihoods Mission (mats, baskets, handicrafts) and Shantipur in West Bengal (cotton sarees woven from a 30:70 mix with cotton).
+- Slide 17 lists two self-study cases (**Asian carps**, with a 2017 *Guardian* update on the Great Lakes, and the alga ***Caulerpa taxifolia***).
+- These slides turn a pest into a resource.
 
 > [!pitfall] A model is not a manual
-> The super-competitor picture is a *qualitative* summary. Whether an introduced species becomes invasive also depends on how many individuals arrive and how often, on whether the new site is disturbed, and on genetic and demographic accidents at low numbers (the paper below). Competition is one of several mechanisms.
+> - The super-competitor picture is a *qualitative* summary.
+> - Whether an introduced species becomes invasive also depends on how many individuals arrive and how often, on whether the new site is disturbed, and on genetic and demographic accidents at low numbers (the paper below).
+> - Competition is one of several mechanisms.
 
 > [!extra-book]+ 🟡 Extra (book): Sakai et al. (2001), "The population biology of invasive species"
 > A review by fifteen population biologists ([[Sakai+_AREES_2001_The Population biology of invasive species.pdf#page=1|Annu. Rev. Ecol. Syst. 32: 305–332]]): contributions from **population biology** can help understand and manage invasiveness; invasive species are also natural experiments in rapid evolution.
@@ -203,7 +254,9 @@ Slide 19: **the ecological niche is an $n$-dimensional hypervolume** ([[Ecologic
 Two meanings (slides 20–21; after Schoener, *Ecological Niche*):
 
 > [!key] Two definitions of "niche"
-> **Population-persistence niche** (Hutchinson): "a quantitative description of the range of environmental conditions that allow a population to persist in some location", where *persist* means **positive growth rate**. **Resource-utilisation niche** (MacArthur, Levins): focuses entirely on "what members of a species population in some locality *actually do*, in particular how they use resources". Typical axes (slide 22): **habitat** (micro- such as height in vegetation; macro- such as vegetation zone), **food type** (size, hardness) and **time** (daily and seasonal activity).
+> - **Population-persistence niche** (Hutchinson): "a quantitative description of the range of environmental conditions that allow a population to persist in some location", where *persist* means **positive growth rate**.
+> - **Resource-utilisation niche** (MacArthur, Levins): focuses entirely on "what members of a species population in some locality *actually do*, in particular how they use resources".
+> - Typical axes (slide 22): **habitat** (micro- such as height in vegetation; macro- such as vegetation zone), **food type** (size, hardness) and **time** (daily and seasonal activity).
 
 Slide 23 quotes Hairston (1995): "Ecology's love-hate relationship with the niche concept has been long and not especially pretty." The concept is useful but slippery (the persistence niche is about *where a species can live*, the utilisation niche about *what it does*, and the two need not coincide).
 
@@ -211,7 +264,9 @@ Slide 23 quotes Hairston (1995): "Ecology's love-hate relationship with the nich
 Slide 24–25: **coexistence is possible if there is a separation (partitioning) of the niche**: resource partitioning that is **spatial, temporal or morphological**, or **conditional niche differentiation**.
 
 > [!intuition] Partitioning in the L-V picture
-> Competition coefficients measure overlap. If two species use a resource axis with bell-shaped utilisation curves of width $\sigma$ whose centres are $d$ apart, the overlap is $\alpha=\exp\!\big(-d^2/4\sigma^2\big)$: 1 for identical species, 0.78 when $d=\sigma$, 0.37 when $d=2\sigma$ (my illustration of the MacArthur-Levins idea). Partitioning lowers $\alpha$ until $\alpha_{12}\alpha_{21}<1$ and the coexistence conditions of §4 hold. Separation turns "3 of 4 exclusion" into coexistence by *changing the parameters*, not by changing the model.
+> - Competition coefficients measure overlap.
+> - If two species use a resource axis with bell-shaped utilisation curves of width $\sigma$ whose centres are $d$ apart, the overlap is $\alpha=\exp\!\big(-d^2/4\sigma^2\big)$: 1 for identical species, 0.78 when $d=\sigma$, 0.37 when $d=2\sigma$ (my illustration of the MacArthur-Levins idea).
+> - Partitioning lowers $\alpha$ until $\alpha_{12}\alpha_{21}<1$ and the coexistence conditions of §4 hold. Separation turns "3 of 4 exclusion" into coexistence by *changing the parameters*, not by changing the model.
 
 | type | example (slide) | what separates the species |
 |---|---|---|
@@ -221,7 +276,10 @@ Slide 24–25: **coexistence is possible if there is a separation (partitioning)
 | **morphological** | Galápagos finches; character displacement (slide 29) | beak size differs where species co-occur |
 | **conditional** | *Tribolium confusum* and *T. castaneum* (Park) | the winner depends on temperature and humidity (slide 30) |
 
-**Connell's barnacles (slide 27).** On a rocky shore *Chthamalus* occupies the **upper** intertidal zone and *Balanus* the **middle** and lower. The slide's explanation by zone: in the upper zone *Balanus* **desiccates**, which allows *Chthamalus* to thrive; in the middle zone, where it can survive, *Balanus* **outcompetes** *Chthamalus* for space; in the lower zone *Balanus* is subject to **predation**. The slide asks "why such a distribution?": the answer is an interplay of the **physical limits** on one species (above) and **competition** with it (below). The niche a species *occupies* (realised) is narrower than the one it *could* occupy (fundamental).
+- **Connell's barnacles (slide 27).** On a rocky shore *Chthamalus* occupies the **upper** intertidal zone and *Balanus* the **middle** and lower.
+- The slide's explanation by zone: in the upper zone *Balanus* **desiccates**, which allows *Chthamalus* to thrive; in the middle zone, where it can survive, *Balanus* **outcompetes** *Chthamalus* for space; in the lower zone *Balanus* is subject to **predation**.
+- The slide asks "why such a distribution?": the answer is an interplay of the **physical limits** on one species (above) and **competition** with it (below).
+- The niche a species *occupies* (realised) is narrower than the one it *could* occupy (fundamental).
 
 **Spiny mice (slide 28).** The two species coexist in the deserts of Israel and overlap in habitat (rocky areas), food (they prefer arthropods) and reproductive season. When the common spiny mouse was **experimentally removed**, the golden spiny mouse **became nocturnal** (Shkolnik 1971; Kronfeld-Schor and Dayan 1999): evidence that the diurnal habit is a *consequence* of competition, i.e. the temporal separation was *induced*.
 
@@ -246,7 +304,8 @@ Slide 30 reproduces the table of **Thomas Park (1954, 1962)**: *Tribolium confus
 > (i) The **same two species** reach opposite outcomes in different physical conditions: *confusum* wins cool-dry (100 %), *castaneum* wins warm-moist (100 %). That is **conditional** niche separation. If conditions switch back and forth faster than exclusion takes (several generations), neither species wins permanently, and each recovers during its own favourable spells. (ii) **A higher equilibrium size does not guarantee victory** (the slide's own point): in *cool, moist* conditions *castaneum* reaches 45.2 against 28.2 when alone yet loses 71 to 29; in *warm, moist* conditions *confusum* is larger (41.2 against 38.3) and loses all 20–30 contests. In L-V terms, $K$ (the single-species equilibrium) is only half of the story: the competition coefficients decide the contest.
 
 > [!pitfall] Do not read "alone" and "together" the same way
-> A species' own carrying capacity $K_i$ tells you how it does with no competitor. Whether it wins also depends on $\alpha$, which here changes with temperature and humidity. Predicting a winner from the biggest $K$ is the commonest wrong answer.
+> - A species' own carrying capacity $K_i$ tells you how it does with no competitor. Whether it wins also depends on $\alpha$, which here changes with temperature and humidity.
+> - Predicting a winner from the biggest $K$ is the commonest wrong answer.
 
 ## 7. Reconciling exclusion and coexistence
 ![[EE04 Exclusion or Coexistence.svg|760]]
@@ -266,7 +325,9 @@ Slide 30 reproduces the table of **Thomas Park (1954, 1962)**: *Tribolium confus
 | Sakai et al. (2001), *Annu. Rev. Ecol. Syst.* 32: 305–332 | paper ("a nice review of the basic biology of invasive species") |
 
 > [!verify] Which sections of Molles Ch. 13 are "relevant"?
-> The deck says only "relevant sections". By the slide content, §13.2 (competitive exclusion and niches) and §13.3 (the L-V model and laboratory models) are clearly relevant; §13.1 (intraspecific competition) and §13.4 (field experiments) are probably background. This chapter treats the first two as syllabus and notes the others; ask the instructor if the exam might draw on them.
+> - The deck says only "relevant sections".
+> - By the slide content, §13.2 (competitive exclusion and niches) and §13.3 (the L-V model and laboratory models) are clearly relevant; §13.1 (intraspecific competition) and §13.4 (field experiments) are probably background.
+> - This chapter treats the first two as syllabus and notes the others; ask the instructor if the exam might draw on them.
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: Two competitors: isoclines decide who wins

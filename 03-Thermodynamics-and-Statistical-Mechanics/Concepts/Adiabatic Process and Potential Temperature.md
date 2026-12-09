@@ -24,7 +24,9 @@ tags: [subject/thermo, type/concept, extra/book, src/book, status/draft]
 **Examples.** $T=280$ K at 800 hPa ⇒ $\theta=298.4$ K. $T=255$ K at 500 hPa ⇒ $\theta=310.9$ K.
 
 > [!intuition] A pressure-corrected temperature
-> $\theta$ removes the cooling that comes merely from rising to lower pressure, as sea-level pressure removes the effect of station height. An adiabatically moving parcel keeps its $\theta$; two parcels with the same $\theta$ have the same "thermal identity". A layer whose $\theta$ rises with height is stable; a thoroughly mixed layer has one $\theta$.
+> - $\theta$ removes the cooling that comes merely from rising to lower pressure, as sea-level pressure removes the effect of station height.
+> - An adiabatically moving parcel keeps its $\theta$; two parcels with the same $\theta$ have the same "thermal identity".
+> - A layer whose $\theta$ rises with height is stable; a thoroughly mixed layer has one $\theta$.
 
 Used for: [[Atmospheric Stability]] ($\partial\theta/\partial z>0$ stable, $N^2=g\,\partial\ln\theta/\partial z$), [[Convective Adjustment]], the tropical moist-neutral state (constant moist potential temperature) in [[CL09 Radiative-Convective Equilibrium]]. See [[Dry Adiabatic Lapse Rate]].
 

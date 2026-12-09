@@ -22,7 +22,8 @@ tags: [subject/gravitation, type/chapter, extra/book, extra/beyond, src/book, st
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
 > [!intuition] Starting point
-> The same exterior mass and radius can surround different interiors. A fluid star needs a relation between pressure and energy density to close its structure equations. A horizon instead concerns the fate of light rays. Keep the star's material boundary, the static limit and the event horizon distinct.
+> - The same exterior mass and radius can surround different interiors. A fluid star needs a relation between pressure and energy density to close its structure equations.
+> - A horizon instead concerns the fate of light rays. Keep the star's material boundary, the static limit and the event horizon distinct.
 
 > [!key] After this chapter you can
 > - Distinguish causal horizons, ergoregions and stellar surfaces.
@@ -38,14 +39,27 @@ tags: [subject/gravitation, type/chapter, extra/book, extra/beyond, src/book, st
 
 <span class="scope-extra-book">extra · book</span> *Schutz chs. 10–11; Carroll §7; Tong on black holes*
 
-An event horizon bounds the region that cannot send signals to future null infinity in an asymptotically flat spacetime. A conformal diagram rescales the metric by a positive factor away from its boundary so that null directions are preserved while infinity is drawn at finite coordinate location. For maximally extended Schwarzschild, the diagram has two exterior regions, a future interior and a past interior. A black hole formed by collapse occupies a different global diagram: draw the matter surface and follow light rays to identify the future horizon. The static chart alone cannot settle that global question.
+- An event horizon bounds the region that cannot send signals to future null infinity in an asymptotically flat spacetime.
+- A conformal diagram rescales the metric by a positive factor away from its boundary so that null directions are preserved while infinity is drawn at finite coordinate location.
+- For maximally extended Schwarzschild, the diagram has two exterior regions, a future interior and a past interior.
+- A black hole formed by collapse occupies a different global diagram: draw the matter surface and follow light rays to identify the future horizon.
+- The static chart alone cannot settle that global question.
 
-In geometrised units the Kerr spin parameter is $a=J/M$. Define $\Delta=r^2-2Mr+a^2$ in Boyer–Lindquist coordinates. For $|a|\le M$ its roots are $r_\pm=M\pm\sqrt{M^2-a^2}$, with $r_+$ the outer horizon. The outer static limit is $r_{\rm st}=M+\sqrt{M^2-a^2\cos^2\theta}$. The ergoregion between these surfaces allows negative energy relative to infinity for some trajectories. Frame dragging makes all future timelike observers co-rotate there. The Penrose process exploits energy and angular-momentum accounting in this region. Charged non-rotating Reissner–Nordström instead has $f=1-2M/r+Q^2/r^2$ with its own outer and inner roots. Neither inner horizon should be assumed stable under perturbations.
+- In geometrised units the Kerr spin parameter is $a=J/M$. Define $\Delta=r^2-2Mr+a^2$ in Boyer–Lindquist coordinates.
+- For $|a|\le M$ its roots are $r_\pm=M\pm\sqrt{M^2-a^2}$, with $r_+$ the outer horizon. The outer static limit is $r_{\rm st}=M+\sqrt{M^2-a^2\cos^2\theta}$.
+- The ergoregion between these surfaces allows negative energy relative to infinity for some trajectories. Frame dragging makes all future timelike observers co-rotate there.
+- The Penrose process exploits energy and angular-momentum accounting in this region. Charged non-rotating Reissner–Nordström instead has $f=1-2M/r+Q^2/r^2$ with its own outer and inner roots.
+- Neither inner horizon should be assumed stable under perturbations.
 
-At extremality the two roots merge and surface gravity vanishes in these stationary families. The electrovacuum uniqueness results relate an isolated, stationary, asymptotically flat black hole to the exterior parameters of mass, angular momentum and charge under regularity assumptions. This is the content of the familiar no-hair statement in that setting. Weak cosmic censorship concerns whether collapse exposes singular behaviour to distant observers. Strong cosmic censorship concerns whether generic initial data allow a unique maximal evolution, particularly near inner Cauchy horizons. Both are conjectural in general across classes of solutions.
+- At extremality the two roots merge and surface gravity vanishes in these stationary families.
+- The electrovacuum uniqueness results relate an isolated, stationary, asymptotically flat black hole to the exterior parameters of mass, angular momentum and charge under regularity assumptions.
+- This is the content of the familiar no-hair statement in that setting. Weak cosmic censorship concerns whether collapse exposes singular behaviour to distant observers.
+- Strong cosmic censorship concerns whether generic initial data allow a unique maximal evolution, particularly near inner Cauchy horizons.
+- Both are conjectural in general across classes of solutions.
 
 > [!example] A Kerr scale comparison · 🔵 Extra beyond
-> At $a=0.8M$, $r_+=1.6M$. At the equator the outer static limit is $2M$, so the region has a coordinate width $0.4M$. At the poles the two surfaces meet. These are areal-radius coordinates only in the nonrotating limit.
+> - At $a=0.8M$, $r_+=1.6M$. At the equator the outer static limit is $2M$, so the region has a coordinate width $0.4M$.
+> - At the poles the two surfaces meet. These are areal-radius coordinates only in the nonrotating limit.
 
 ### Construct finite coordinates that preserve light directions
 
@@ -63,10 +77,13 @@ The factor $r-2M$ cancels before taking the horizon limit. Restoring the angular
 $$
 ds^2=-\frac{32M^3}{r} e^{-r/(2M)}\,dU\,dV+r^2d\Omega^2 .
 $$
-The coefficient is finite and nonzero at $r=2M$, and the analytic chart continues across a horizon at $U=0$ or $V=0$. Null lines are constant $U$ or $V$. Apply increasing bounded functions such as $\arctan U$ and $\arctan V$ to compress infinities without changing null line directions. The curvature singularity is where the implicit relation reaches $r=0$. These steps explain what a conformal diagram has kept and discarded.
+- The coefficient is finite and nonzero at $r=2M$, and the analytic chart continues across a horizon at $U=0$ or $V=0$.
+- Null lines are constant $U$ or $V$. Apply increasing bounded functions such as $\arctan U$ and $\arctan V$ to compress infinities without changing null line directions.
+- The curvature singularity is where the implicit relation reaches $r=0$. These steps explain what a conformal diagram has kept and discarded.
 
 > [!intuition] Keep the directions of light while shrinking the paper
-> A Penrose diagram preserves whether a light ray can reach a region and how different infinities are arranged. The lengths of the drawn lines do not report travel times or areal distances. Read the diagram as causal order.
+> - A Penrose diagram preserves whether a light ray can reach a region and how different infinities are arranged. The lengths of the drawn lines do not report travel times or areal distances.
+> - Read the diagram as causal order.
 
 ## Pressure supports a compact star
 
@@ -76,14 +93,22 @@ For a static spherical perfect fluid use $G=c=1$, mass function $m(r)$, energy d
 $$
 \frac{dp}{dr}=-(\epsilon+p)\frac{m+4\pi r^3p}{r(r-2m)} .
 $$
-This is the Tolman–Oppenheimer–Volkoff equation. Supply an equation of state, choose $m(0)=0$ and central pressure, and integrate until $p=0$ at the stellar surface. Outside that radius, join to the Schwarzschild metric. For $p\ll\epsilon$ and $2m/r\ll1$ the equation reduces to Newtonian pressure balance. [[NP02 Nuclear Binding and Nuclear Models]] explains why nuclear composition matters to the equation of state.
+- This is the Tolman–Oppenheimer–Volkoff equation. Supply an equation of state, choose $m(0)=0$ and central pressure, and integrate until $p=0$ at the stellar surface.
+- Outside that radius, join to the Schwarzschild metric. For $p\ll\epsilon$ and $2m/r\ll1$ the equation reduces to Newtonian pressure balance.
+- [[NP02 Nuclear Binding and Nuclear Models]] explains why nuclear composition matters to the equation of state.
 
 ### Set up the centre of a stellar integration
 
-At a regular centre $\epsilon=\epsilon_c+O(r^2)$, so integrating $m'=4\pi r^2\epsilon$ gives $m=4\pi\epsilon_c r^3/3+O(r^5)$. The TOV right-hand side then has finite leading behaviour $-4\pi(\epsilon_c+p_c)(\epsilon_c/3+p_c)r$, and pressure initially decreases quadratically for positive inputs. This expansion allows initialisation at a small nonzero radius without dividing by coordinate zeros. A realistic calculation supplies $\epsilon(p)$ from an equation of state, then relates the surface radius to enclosed mass, compactness and redshift. Turning points and mode stability require more than finding one static solution.
+- At a regular centre $\epsilon=\epsilon_c+O(r^2)$, so integrating $m'=4\pi r^2\epsilon$ gives $m=4\pi\epsilon_c r^3/3+O(r^5)$.
+- The TOV right-hand side then has finite leading behaviour $-4\pi(\epsilon_c+p_c)(\epsilon_c/3+p_c)r$, and pressure initially decreases quadratically for positive inputs.
+- This expansion allows initialisation at a small nonzero radius without dividing by coordinate zeros.
+- A realistic calculation supplies $\epsilon(p)$ from an equation of state, then relates the surface radius to enclosed mass, compactness and redshift.
+- Turning points and mode stability require more than finding one static solution.
 
 > [!example] Compare surface compactness and redshift · 🔵 Extra beyond
-> For a toy spherical star with $M=1.4M_\odot$ and areal radius $12$ km, $M$ in geometrised units is $2.07$ km and $2M/R\simeq0.345$. A held surface clock has lapse $\sqrt{1-2M/R}\simeq0.809$. Its photon observed at infinity has redshift $z=1/N-1\simeq0.236$. This uses the exterior metric and says nothing by itself about the interior density profile.
+> - For a toy spherical star with $M=1.4M_\odot$ and areal radius $12$ km, $M$ in geometrised units is $2.07$ km and $2M/R\simeq0.345$.
+> - A held surface clock has lapse $\sqrt{1-2M/R}\simeq0.809$. Its photon observed at infinity has redshift $z=1/N-1\simeq0.236$.
+> - This uses the exterior metric and says nothing by itself about the interior density profile.
 
 ### Solve a stellar interior all the way to its central pressure
 
@@ -93,7 +118,8 @@ At a regular centre $\epsilon=\epsilon_c+O(r^2)$, so integrating $m'=4\pi r^2\ep
 > Assume a static spherical perfect fluid, uniform energy density, a regular centre and zero pressure at the surface. These conditions determine its central pressure at fixed compactness.
 
 > [!intuition] A surface redshift alone cannot tell you the interior pressure
-> Surface redshift depends on $M/R$. To find the stress needed at each layer one also needs the interior mass profile. Choosing constant density made the entire integral calculable. A different density profile can have the same surface redshift.
+> - Surface redshift depends on $M/R$. To find the stress needed at each layer one also needs the interior mass profile.
+> - Choosing constant density made the entire integral calculable. A different density profile can have the same surface redshift.
 
 > [!derivation]+ Derivation · Constant-density relativistic star
 >
@@ -106,7 +132,8 @@ At a regular centre $\epsilon=\epsilon_c+O(r^2)$, so integrating $m'=4\pi r^2\ep
 >
 > **2. Integrate and impose the surface pressure.**
 >
-> The left side integrates to $\tfrac12\ln[(1+3w)/(1+w)]$. On the right use $d(1-Kr^2)=-2Kr\,dr$ to get $\tfrac14\ln(1-Kr^2)$ plus a constant. Evaluate between the surface, where $w=0$, and radius $r$. Exponentiating yields $(1+3w)/(1+w)=y(r)/y(R)$.
+> - The left side integrates to $\tfrac12\ln[(1+3w)/(1+w)]$. On the right use $d(1-Kr^2)=-2Kr\,dr$ to get $\tfrac14\ln(1-Kr^2)$ plus a constant.
+> - Evaluate between the surface, where $w=0$, and radius $r$. Exponentiating yields $(1+3w)/(1+w)=y(r)/y(R)$.
 >
 > **3. Recover the pressure profile.**
 >
@@ -119,22 +146,33 @@ At a regular centre $\epsilon=\epsilon_c+O(r^2)$, so integrating $m'=4\pi r^2\ep
 >
 > **4. Test Newtonian and high-compactness limits.**
 >
-> At small compactness $C=2M/R$, expanding the central expression gives $p_c/\epsilon\simeq C/4=M/(2R)$. This is also obtained by integrating Newtonian hydrostatic balance $p'=-\epsilon Mr/R^3$ from the surface. For $C=0.4$ the exact ratio is about $0.170$, compared with $0.100$ at leading Newtonian order. As $C$ approaches $8/9$ from below the central pressure diverges even while the surface lies outside $2M$.
+> - At small compactness $C=2M/R$, expanding the central expression gives $p_c/\epsilon\simeq C/4=M/(2R)$. This is also obtained by integrating Newtonian hydrostatic balance $p'=-\epsilon Mr/R^3$ from the surface.
+> - For $C=0.4$ the exact ratio is about $0.170$, compared with $0.100$ at leading Newtonian order. As $C$ approaches $8/9$ from below the central pressure diverges even while the surface lies outside $2M$.
 
-Strict incompressibility is an idealisation with no realistic sound-speed response. This solution illustrates the compactness limit for this family. A proof of the general Buchdahl inequality and a microphysical neutron-star equation of state are outside this example.
+- Strict incompressibility is an idealisation with no realistic sound-speed response. This solution illustrates the compactness limit for this family.
+- A proof of the general Buchdahl inequality and a microphysical neutron-star equation of state are outside this example.
 
 ### Integrate a compressible star and check the surface numerically
 
 <span class="scope-extra-beyond">extra · beyond</span> *Reproducible dimensionless example for GR II*
 
-A realistic fluid changes density with pressure. As a controlled exercise choose $p=K\rho_0^2$, $\epsilon=\rho_0+p$, with rest-mass density $\rho_0$ and $G=c=1$. The second relation follows by integrating the isentropic first law $d(\epsilon/\rho_0)=-p\,d(1/\rho_0)$, taking $\epsilon/\rho_0\to1$ at low density. Both pressure and energy density have dimensions of inverse length squared, so measure mass and radius in $\sqrt K$. Define $y=K\rho_0$, $x=r/\sqrt K$, $u=m/\sqrt K$. Then $Kp=y^2$ and $K\epsilon=y+y^2$. A convenient unknown is enthalpy per unit inertial density, $h=\int_0^p dp'/(\epsilon+p')=\ln(1+2y)$, obtained by substituting $dp=2y\,dy/K$. Pressure can approach zero with a shallow slope, while $h$ has a finite surface derivative.
+- A realistic fluid changes density with pressure. As a controlled exercise choose $p=K\rho_0^2$, $\epsilon=\rho_0+p$, with rest-mass density $\rho_0$ and $G=c=1$.
+- The second relation follows by integrating the isentropic first law $d(\epsilon/\rho_0)=-p\,d(1/\rho_0)$, taking $\epsilon/\rho_0\to1$ at low density.
+- Both pressure and energy density have dimensions of inverse length squared, so measure mass and radius in $\sqrt K$.
+- Define $y=K\rho_0$, $x=r/\sqrt K$, $u=m/\sqrt K$. Then $Kp=y^2$ and $K\epsilon=y+y^2$.
+- A convenient unknown is enthalpy per unit inertial density, $h=\int_0^p dp'/(\epsilon+p')=\ln(1+2y)$, obtained by substituting $dp=2y\,dy/K$.
+- Pressure can approach zero with a shallow slope, while $h$ has a finite surface derivative.
 
 The two ODEs, ready for integration, are
 $$
 \frac{du}{dx}=4\pi x^2(y+y^2),\qquad
 \frac{dh}{dx}=-\frac{u+4\pi x^3y^2}{x(x-2u)},\qquad y=\tfrac12(e^h-1).
 $$
-For $y_c=0.10$ set $e_c=y_c+y_c^2$, $p_c^*=y_c^2$, $h_c=\ln(1+2y_c)$. Begin at a small positive $x_0$ with $u_0=4\pi e_c x_0^3/3$ and $h_0=h_c-2\pi(e_c+3p_c^*)x_0^2/3$. This follows by inserting the regular centre expansion into the enthalpy ODE. Advance both unknowns together until $h$ first crosses zero. To reproduce the numbers, use a fourth-order Runge–Kutta step of length $d$ with state $Y=(h,u)$ and the right-hand side $F(x,Y)$. The slopes are $k_1=F(x,Y)$, $k_2=F(x+d/2,Y+dk_1/2)$, $k_3=F(x+d/2,Y+dk_2/2)$ and $k_4=F(x+d,Y+dk_3)$. Add $d(k_1+2k_2+2k_3+k_4)/6$ to $Y$. Across the final step interpolate both radius and mass at fraction $h_{\rm old}/(h_{\rm old}-h_{\rm new})$. The interpolation only locates the zero-pressure boundary.
+- For $y_c=0.10$ set $e_c=y_c+y_c^2$, $p_c^*=y_c^2$, $h_c=\ln(1+2y_c)$. Begin at a small positive $x_0$ with $u_0=4\pi e_c x_0^3/3$ and $h_0=h_c-2\pi(e_c+3p_c^*)x_0^2/3$.
+- This follows by inserting the regular centre expansion into the enthalpy ODE. Advance both unknowns together until $h$ first crosses zero.
+- To reproduce the numbers, use a fourth-order Runge–Kutta step of length $d$ with state $Y=(h,u)$ and the right-hand side $F(x,Y)$.
+- The slopes are $k_1=F(x,Y)$, $k_2=F(x+d/2,Y+dk_1/2)$, $k_3=F(x+d/2,Y+dk_2/2)$ and $k_4=F(x+d,Y+dk_3)$. Add $d(k_1+2k_2+2k_3+k_4)/6$ to $Y$.
+- Across the final step interpolate both radius and mass at fraction $h_{\rm old}/(h_{\rm old}-h_{\rm new})$. The interpolation only locates the zero-pressure boundary.
 
 | $d$ with $x_0=d/10$ | Surface $R/\sqrt K$ | Surface $M/\sqrt K$ | $2M/R$ |
 |---:|---:|---:|---:|
@@ -145,16 +183,20 @@ For $y_c=0.10$ set $e_c=y_c+y_c^2$, $p_c^*=y_c^2$, $h_c=\ln(1+2y_c)$. Begin at a
 > [!intuition] Two checks before trusting a mass
 > The mass derivative stays positive inside the fluid, and the lapse redshift at the surface inferred from compactness is $1/\sqrt{1-0.252718}-1\simeq0.157$. A negative enclosed mass or a positive interior enthalpy gradient would reveal a sign error even if successive numerical answers agreed.
 
-Changing $K$ rescales all masses and radii in this family while preserving these dimensionless outputs. The polytrope was chosen for a reproducible calculation. A single equilibrium yields no claim about a maximum stable neutron-star mass.
+- Changing $K$ rescales all masses and radii in this family while preserving these dimensionless outputs. The polytrope was chosen for a reproducible calculation.
+- A single equilibrium yields no claim about a maximum stable neutron-star mass.
 
 ## Horizon thermodynamics
 
 <span class="scope-extra-book">extra · book</span> *Schutz chs. 10–11; Carroll §7; Tong on black holes*
 
-For Schwarzschild restore constants and write $A=16\pi G^2M^2/c^4$ with $M$ now the physical mass. Semiclassically $T_H=\hbar c^3/(8\pi Gk_BM)$ and $S_{\rm BH}=k_Bc^3 A/(4G\hbar)$. Differentiate these expressions to check $d(Mc^2)=T_H\,dS_{\rm BH}$ in the nonrotating, uncharged case. Rotation and charge add work terms to the first law. Astrophysical-mass holes have very low temperatures in this calculation. The quantum-field derivation lies beyond the introductory calculation here.
+- For Schwarzschild restore constants and write $A=16\pi G^2M^2/c^4$ with $M$ now the physical mass. Semiclassically $T_H=\hbar c^3/(8\pi Gk_BM)$ and $S_{\rm BH}=k_Bc^3 A/(4G\hbar)$.
+- Differentiate these expressions to check $d(Mc^2)=T_H\,dS_{\rm BH}$ in the nonrotating, uncharged case. Rotation and charge add work terms to the first law.
+- Astrophysical-mass holes have very low temperatures in this calculation. The quantum-field derivation lies beyond the introductory calculation here.
 
 > [!intuition] Three boundaries answer different questions
-> The stellar surface marks where material pressure reaches zero. The Kerr static limit marks where a fixed spatial position loses its timelike interpretation. The horizon marks what signals can reach the exterior.
+> - The stellar surface marks where material pressure reaches zero. The Kerr static limit marks where a fixed spatial position loses its timelike interpretation.
+> - The horizon marks what signals can reach the exterior.
 
 > [!example] Mass rescaling · 🔵 Extra beyond
 > Doubling the Schwarzschild mass doubles the horizon radius, multiplies its entropy by four, and halves its Hawking temperature. Check the first-law dimensions using energy, temperature and entropy in SI units.
@@ -187,30 +229,48 @@ For Schwarzschild restore constants and write $A=16\pi G^2M^2/c^4$ with $M$ now 
 > **4.** This is a semiclassical result, using quantum fields in a classical geometry. Classical area and horizon mechanics alone give a first-law analogue with no radiation spectrum.
 
 > [!pitfall] “Inside the ergoregion” does not mean “inside the horizon”
-> The static limit refers to the stationary Killing vector changing causal character. A suitably rotating timelike observer may still escape the ergoregion. The event horizon instead removes outgoing causal access to future infinity.
+> - The static limit refers to the stationary Killing vector changing causal character. A suitably rotating timelike observer may still escape the ergoregion.
+> - The event horizon instead removes outgoing causal access to future infinity.
 
 > [!connection] Compare the sources of horizons
 > [[GR09 Rindler Horizons and Constant Curvature Spacetimes]] derives an observer-dependent horizon in flat spacetime and compares it with de Sitter and AdS. [[NP09 Nuclear Reactions Spectroscopy and Astrophysics]] connects other nuclear observables to stellar settings.
 
 ### Understand where the inverse temperature comes from
 
-Near a nonextremal static horizon, [[GR09 Rindler Horizons and Constant Curvature Spacetimes]] reduces the radial-time metric to $-\kappa^2\rho^2dt^2+d\rho^2$ for $c=1$. Continue $t\to-it_E$. The resulting positive metric $d\rho^2+\rho^2d(\kappa t_E)^2$ is a flat polar plane near its origin if $\kappa t_E$ has period $2\pi$. Any other period makes a conical defect at the origin. A thermal Euclidean correlation function has imaginary-time period $\beta=1/T$ in natural units, as in [[QF07 Path Integrals and Semiclassical Physics]]. Matching the smooth period gives $T=\kappa/(2\pi)$ in those units. With $\kappa=1/(4M)$ in Schwarzschild coordinates it recovers the inverse mass result above. This derivation identifies the thermal period of the regular equilibrium construction. The outgoing Hawking flux in a collapse spacetime also requires a quantum-state choice and propagation from the horizon, with transmission probabilities that modify the observed spectrum.
+- Near a nonextremal static horizon, [[GR09 Rindler Horizons and Constant Curvature Spacetimes]] reduces the radial-time metric to $-\kappa^2\rho^2dt^2+d\rho^2$ for $c=1$.
+- Continue $t\to-it_E$. The resulting positive metric $d\rho^2+\rho^2d(\kappa t_E)^2$ is a flat polar plane near its origin if $\kappa t_E$ has period $2\pi$.
+- Any other period makes a conical defect at the origin.
+- A thermal Euclidean correlation function has imaginary-time period $\beta=1/T$ in natural units, as in [[QF07 Path Integrals and Semiclassical Physics]].
+- Matching the smooth period gives $T=\kappa/(2\pi)$ in those units. With $\kappa=1/(4M)$ in Schwarzschild coordinates it recovers the inverse mass result above.
+- This derivation identifies the thermal period of the regular equilibrium construction.
+- The outgoing Hawking flux in a collapse spacetime also requires a quantum-state choice and propagation from the horizon, with transmission probabilities that modify the observed spectrum.
 
 > [!intuition] Local smoothness fixes a global clock period
-> Ordinary polar coordinates can wrap by only one full turn around a smooth origin. Here imaginary time plays the angular role. Requiring regularity fixes its period and connects geometric surface gravity to thermal correlations.
+> - Ordinary polar coordinates can wrap by only one full turn around a smooth origin. Here imaginary time plays the angular role.
+> - Requiring regularity fixes its period and connects geometric surface gravity to thermal correlations.
 
 ### Derive the frequency filter between the horizon and a distant observer
 
 <span class="scope-extra-book">extra · book</span> *GR II · massless minimally coupled scalar outside Schwarzschild. [Boonserm and Visser, Schwarzschild greybody factors](https://arxiv.org/abs/0806.2209)*
 
 > [!definition] Greybody factor
-> $\Gamma_\ell(\omega)$ is the transmitted fraction of flux in one angular mode at angular frequency $\omega$. Here $\Gamma$ denotes a dimensionless probability, distinct from a decay width. Use $G=c=\hbar=k_B=1$.
+> - $\Gamma_\ell(\omega)$ is the transmitted fraction of flux in one angular mode at angular frequency $\omega$. Here $\Gamma$ denotes a dimensionless probability, distinct from a decay width.
+> - Use $G=c=\hbar=k_B=1$.
 
 > [!assumption] State of the quantum field
-> Treat the exterior geometry as fixed during the measurement. Use the late-time outgoing Hawking occupation appropriate to collapse, regular on the future horizon with no incoming thermal bath at infinity. This state choice supplies the thermal factor. The classical radial wave equation determines how much of it reaches infinity.
+> - Treat the exterior geometry as fixed during the measurement.
+> - Use the late-time outgoing Hawking occupation appropriate to collapse, regular on the future horizon with no incoming thermal bath at infinity.
+> - This state choice supplies the thermal factor. The classical radial wave equation determines how much of it reaches infinity.
 
 > [!derivation]+ From the scalar wave equation to the measured spectrum
-> **1. Separate the angles.** Write $f=1-2M/r$ and $\Phi=e^{-i\omega t}Y_{\ell m}u(r)/r$. The scalar equation is $-f^{-1}\partial_t^2\Phi+r^{-2}\partial_r(r^2 f\partial_r\Phi)+r^{-2}\Delta_\Omega\Phi=0$. Since $\Delta_\Omega Y_{\ell m}=-\ell(\ell+1)Y_{\ell m}$, each angular pattern evolves independently. A spherical outgoing wave in flat space decreases as $1/r$, motivating the factor removed from $u$.
+> **1. Separate the angles.** Write $f=1-2M/r$ and $\Phi=e^{-i\omega t}Y_{\ell m}u(r)/r$.
+>
+> - The scalar equation is
+>
+>   $$
+>   -f^{-1}\partial_t^2\Phi+r^{-2}\partial_r(r^2 f\partial_r\Phi)+r^{-2}\Delta_\Omega\Phi=0.
+>   $$
+> - Since $\Delta_\Omega Y_{\ell m}=-\ell(\ell+1)Y_{\ell m}$, each angular pattern evolves independently. A spherical outgoing wave in flat space decreases as $1/r$, motivating the factor removed from $u$.
 >
 > **2. Identify the exterior barrier.** The radial product is $r^2 f\,\partial_r(u/r)=f(ru'-u)$. Differentiate, multiply by $f/r$, and use $d/dr_*=f\,d/dr$ to collect the second derivative. One obtains
 > $$
@@ -219,7 +279,16 @@ Near a nonextremal static horizon, [[GR09 Rindler Horizons and Constant Curvatur
 > $$
 > The first term is the angular barrier. The second arises from the radial geometry and persists even for $\ell=0$. Both ends have $V_\ell\to0$.
 >
-> **3. Define the scattering measurement.** Send a unit incoming mode from large radius. There $u\simeq e^{-i\omega r_*}+\mathcal R e^{i\omega r_*}$. Impose $u\simeq\mathcal T e^{-i\omega r_*}$ at the future horizon, so waves cross it inward in this absorption problem. For real $V_\ell$, subtract the complex-conjugate radial equation times $u$ from the original times $u^*$. The derivative of $u^*u'-u(u')^*$ with primes in $r_*$ vanishes. Equal flux at the two ends gives $\Gamma_\ell=|\mathcal T|^2=1-|\mathcal R|^2$. Reciprocity gives the same transmission probability for the outgoing channel.
+> **3. Define the scattering measurement.** Send a unit incoming mode from large radius.
+>
+> - There $u\simeq e^{-i\omega r_*}+\mathcal R e^{i\omega r_*}$. Impose $u\simeq\mathcal T e^{-i\omega r_*}$ at the future horizon, so waves cross it inward in this absorption problem.
+> - For real $V_\ell$, subtract the complex-conjugate radial equation times $u$ from the original times $u^*$. The derivative of $u^*u'-u(u')^*$ with primes in $r_*$ vanishes.
+> - Equal flux at the two ends gives
+>
+>   $$
+>   \Gamma_\ell=|\mathcal T|^2=1-|\mathcal R|^2.
+>   $$
+> - Reciprocity gives the same transmission probability for the outgoing channel.
 >
 > **4. Predict a flux per frequency.** The bosonic occupation is $(e^{\omega/T_H}-1)^{-1}$ and $T_H=1/(8\pi M)$. Observation over time $\Delta t$ supplies a Fourier-mode spacing $2\pi/\Delta t$. Thus each radial channel contributes $1/(2\pi)$ modes per unit time per unit angular frequency. Summing its $2\ell+1$ angular states and weighting by transmission gives
 > $$
@@ -229,7 +298,9 @@ Near a nonextremal static horizon, [[GR09 Rindler Horizons and Constant Curvatur
 > Multiply by $\omega$ to obtain energy flux in these units. In an illustrative single channel with $|\mathcal R|^2=0.8$, only one-fifth of its thermal number flux is transmitted.
 
 > [!intuition] Which part of the calculation knows about temperature?
-> The same real potential scatters an ordinary classical wave sent from infinity. It supplies the filter even without a quantum state. The population of the outgoing modes comes from the state of the field. A full Bogoliubov-coefficient calculation for a collapsing geometry and numerical transmission curves for each spin are outside this GR II derivation.
+> - The same real potential scatters an ordinary classical wave sent from infinity. It supplies the filter even without a quantum state.
+> - The population of the outgoing modes comes from the state of the field.
+> - A full Bogoliubov-coefficient calculation for a collapsing geometry and numerical transmission curves for each spin are outside this GR II derivation.
 
 ## Map of this chapter
 
@@ -247,7 +318,8 @@ flowchart LR
 <span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
 
 > [!summary]
-> A horizon is a global causal boundary. Rotation creates a separate ergoregion. Static compact stars balance pressure against curvature. Horizon temperature and entropy introduce quantum and thermodynamic scales.
+> - A horizon is a global causal boundary. Rotation creates a separate ergoregion. Static compact stars balance pressure against curvature.
+> - Horizon temperature and entropy introduce quantum and thermodynamic scales.
 
 ## Practice
 
@@ -264,7 +336,8 @@ flowchart LR
 
 <span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
 
-For a stationary spherical star with no exterior matter, suppose spectral modelling gives surface redshift $z=0.25$. Infer its compactness $2M/R$. If an independent measurement gives $M=1.4M_\odot$, estimate $R$. Explain why the result does not supply the central density.
+- For a stationary spherical star with no exterior matter, suppose spectral modelling gives surface redshift $z=0.25$.
+- Infer its compactness $2M/R$. If an independent measurement gives $M=1.4M_\odot$, estimate $R$. Explain why the result does not supply the central density.
 
 > [!solution]- Worked solution
 > 1. The Schwarzschild surface lapse is $N=(1+z)^{-1}$ for a held source observed at infinity. At $z=0.25$, $N=0.8$. So $f(R)=N^2=0.64$ and $2M/R=0.36$.

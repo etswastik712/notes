@@ -46,7 +46,10 @@ flowchart LR
 <span class="scope-taught">taught</span> *QGIS deck slides 1–6*
 
 > [!example] 🖼 Slides 1–2: what GIS is, and the software landscape
-> **Slide 1** is the title (*Introduction to QGIS and Basic Basin Analysis using DEM*). **Slide 2** defines **GIS (Geographic Information System)** as *a computer system used to collect, manage, analyse and visualise geographic data*, and shows the packages side by side: **GRASS GIS**, **QGIS**, **SAGA GIS** (the looping globe/arrow logo), **ERDAS Imagine** and **ArcGIS Desktop** (proprietary), plus a logo of a further package; and an exploded layer-cake picture of a GIS: separate thematic layers (*customers, streets, parcels, elevation, land usage*) stacked above the **real world**. The point: a GIS stores each theme as its own georeferenced layer, so that layers can be combined by position (overlay). QGIS, GRASS and SAGA are free and open source.
+> - **Slide 1** is the title (*Introduction to QGIS and Basic Basin Analysis using DEM*).
+> - **Slide 2** defines **GIS (Geographic Information System)** as *a computer system used to collect, manage, analyse and visualise geographic data*, and shows the packages side by side: **GRASS GIS**, **QGIS**, **SAGA GIS** (the looping globe/arrow logo), **ERDAS Imagine** and **ArcGIS Desktop** (proprietary), plus a logo of a further package; and an exploded layer-cake picture of a GIS: separate thematic layers (*customers, streets, parcels, elevation, land usage*) stacked above the **real world**.
+> - The point: a GIS stores each theme as its own georeferenced layer, so that layers can be combined by position (overlay).
+> - QGIS, GRASS and SAGA are free and open source.
 
 ![[qgis_02_4.jpg|360]] ![[qgis_02_2.jpg|120]] ![[qgis_02_3.jpg|120]] ![[qgis_02_1.jpg|120]]
 
@@ -67,7 +70,9 @@ flowchart LR
 ![[qgis_08_1.jpg|360]] ![[qgis_09_1.jpg|360]]
 
 > [!example] 🖼 Slides 8–9: Raster → Analysis → Slope
-> **Slide 8** shows the menu path **Raster → Analysis** (slope, aspect, hillshade, roughness, terrain ruggedness…) on a Western Ghats satellite basemap. **Slide 9** is the **Raster Analysis – Slope** dialog: *input layer* (the DEM, here `WG.tif` / `WG_rp`, the reprojected copy), *band number* (1), *ratio of vertical units to horizontal* (1.0, correct only when both are in metres: a DEM in degrees needs reprojection first), options *express slope as percent instead of degrees*, *compute edges*, and *use Zevenbergen–Thorne formula instead of Horn's* (the two finite-difference stencils: Horn uses all 8 neighbours with weights 1-2-1, Zevenbergen–Thorne the 4 nearest), then **Run**. The Layers panel shows the results already produced: **Contours, Aspect, Hillshade, Slope, WG_rp, WG.tif**.
+> - **Slide 8** shows the menu path **Raster → Analysis** (slope, aspect, hillshade, roughness, terrain ruggedness…) on a Western Ghats satellite basemap.
+> - **Slide 9** is the **Raster Analysis – Slope** dialog: *input layer* (the DEM, here `WG.tif` / `WG_rp`, the reprojected copy), *band number* (1), *ratio of vertical units to horizontal* (1.0, correct only when both are in metres: a DEM in degrees needs reprojection first), options *express slope as percent instead of degrees*, *compute edges*, and *use Zevenbergen–Thorne formula instead of Horn's* (the two finite-difference stencils: Horn uses all 8 neighbours with weights 1-2-1, Zevenbergen–Thorne the 4 nearest), then **Run**.
+> - The Layers panel shows the results already produced: **Contours, Aspect, Hillshade, Slope, WG_rp, WG.tif**.
 
 > [!derivation] Derivation · Horn's slope (the algorithm behind the dialog)
 > **1.** With a 3×3 window $z_1\ldots z_9$ (rows from the top) and cell size $\Delta$: $\partial z/\partial x=[(z_3+2z_6+z_9)-(z_1+2z_4+z_7)]/(8\Delta)$, $\partial z/\partial y$ likewise; **slope** $=\arctan\sqrt{(\partial_xz)^2+(\partial_yz)^2}$, **aspect** $=\operatorname{atan2}(\partial_yz,-\partial_xz)$ (direction of steepest descent).
@@ -77,7 +82,10 @@ flowchart LR
 ![[qgis_10_1.jpg|320]] ![[qgis_11_1.jpg|320]] ![[qgis_12_1.jpg|320]]
 
 > [!example] 🖼 Slides 10–12: Aspect, Hillshade, Contour
-> **Slide 10** (Raster Analysis – **Aspect**, with the same band/edges options) and the hillshade dialog (illumination azimuth, altitude, vertical exaggeration; the shaded relief you see on slide 7). **Slide 11**: the **Raster → Extraction** menu, which holds *Clipper* and *Contour*. **Slide 12**: **Raster Extraction – Contour**: *interval between contour lines* (here **10 m**), *attribute name* (**ELEV**, so that each line carries its height), *offset from zero*, optional *produce 3D vector*, output *Contours* (saved to a temporary file unless a path is given). Choose the interval to the relief: 10 m for a hilly 30 m DEM, 100 m for a mountain range.
+> - **Slide 10** (Raster Analysis – **Aspect**, with the same band/edges options) and the hillshade dialog (illumination azimuth, altitude, vertical exaggeration; the shaded relief you see on slide 7).
+> - **Slide 11**: the **Raster → Extraction** menu, which holds *Clipper* and *Contour*.
+> - **Slide 12**: **Raster Extraction – Contour**: *interval between contour lines* (here **10 m**), *attribute name* (**ELEV**, so that each line carries its height), *offset from zero*, optional *produce 3D vector*, output *Contours* (saved to a temporary file unless a path is given).
+> - Choose the interval to the relief: 10 m for a hilly 30 m DEM, 100 m for a mountain range.
 
 ## 3. Map projections (slide 13)
 <span class="scope-taught">taught</span> *QGIS deck slide 13; theory in [[LS04 Map Projections and Reference Surfaces]]*
@@ -94,7 +102,12 @@ flowchart LR
 ![[tt_002.jpg|320]] ![[tt_003.jpg|320]] ![[tt_004.jpg|320]] ![[tt_005.jpg|320]]
 
 > [!example] 🖼 Slides 1–5: requirements and getting a DEM
-> **Slide 1** title (Shubhra). **Slide 2**, *everything you need*: a DEM in **`.tif`** (not `.tiff`: the extension matters to the reader), **MATLAB 2023b or newer**, and time. Required toolboxes: **Image Processing** and **Mapping** (very important, in red), **Optimization**, **Parallel Computing**, Statistics and Machine Learning (maybe not necessary). **Slide 3**: the author's DEM source: **Copernicus GLO-30 (OpenTopography)**, a 30 m global DEM from ESA/Airbus (the screenshot is the OpenTopography dataset page). **Slide 4**: alternative: **ASTER DEM V003/V004** from NASA EarthData, with selectable temporal and spatial range. **Slide 5**, *beware of shoddy DEMs*: always check the preview: the example (a false-colour ASTER scene with white cloud blobs on a magenta land surface) should not be used: **no cloud cover, no obvious gaps/voids** (voids and clouds give NaN or false heights and break flow routing).
+> - **Slide 1** title (Shubhra).
+> - **Slide 2**, *everything you need*: a DEM in **`.tif`** (not `.tiff`: the extension matters to the reader), **MATLAB 2023b or newer**, and time.
+> - Required toolboxes: **Image Processing** and **Mapping** (very important, in red), **Optimization**, **Parallel Computing**, Statistics and Machine Learning (maybe not necessary).
+> - **Slide 3**: the author's DEM source: **Copernicus GLO-30 (OpenTopography)**, a 30 m global DEM from ESA/Airbus (the screenshot is the OpenTopography dataset page).
+> - **Slide 4**: alternative: **ASTER DEM V003/V004** from NASA EarthData, with selectable temporal and spatial range.
+> - **Slide 5**, *beware of shoddy DEMs*: always check the preview: the example (a false-colour ASTER scene with white cloud blobs on a magenta land surface) should not be used: **no cloud cover, no obvious gaps/voids** (voids and clouds give NaN or false heights and break flow routing).
 
 ![[tt_006.jpg|240]] ![[tt_007.jpg|320]] ![[tt_008.jpg|240]]
 
@@ -124,7 +137,10 @@ flowchart LR
 > The picture is a DEM (Koyna region, colour = height 200–1400 m, Sahyadri escarpment on the west side) with the white stream line starting at the middle cell. *"How is a channel stored in MATLAB?"* as a list of cell indices ordered downstream plus coordinates and distances, not as a polyline.
 
 > [!derivation] Derivation · 🔵 Extra: how much of the grid is stream? (computed)
-> **1.** From the printouts: stream cells/all cells $=408{,}148/4{,}431{,}886=\mathbf{9.2\,\%}$ for `minarea` = 50 cells. A cell's drainage area is $\approx 30.9\times29.3\approx900$ m²; 50 cells ≈ **0.045 km²**: *any cell draining at least 4.5 ha becomes a stream*, a very dense network. Raising `minarea` to 1000 cells (as in the code of slide 14: **0.9 km²**) removes the small hillslope-scale channels.
+> **1.** From the printouts: stream cells/all cells $=408{,}148/4{,}431{,}886=\mathbf{9.2\,\%}$ for `minarea` = 50 cells.
+>
+> - A cell's drainage area is $\approx 30.9\times29.3\approx900$ m²; 50 cells ≈ **0.045 km²**: *any cell draining at least 4.5 ha becomes a stream*, a very dense network.
+> - Raising `minarea` to 1000 cells (as in the code of slide 14: **0.9 km²**) removes the small hillslope-scale channels.
 >
 > **2.** The threshold is a modelling choice tied to the area at which channels begin (the slope–area break of [[LS16 Fluvial Landscapes]]), not a physical constant.
 
@@ -183,9 +199,15 @@ flowchart LR
 ## Continued in the vault (added 2026-11-12): knickpoints marching upstream, and `getlocation`
 *Source: the teacher's pointer (a message with a link to W. Schwanghart's TopoToolbox blog post "Location, location, location!", 23 Nov 2020, and the animation `visualfun.gif`) as recorded in the other tool's note [[landscape-evolution/2026-11-10-knickpoint-animation-topotoolbox-getlocation]]. **I did not read the blog post or view the GIF myself**; the statements about the post below are the other tool's summary of it. The mathematics and the numbers are mine: `scripts/ls20_knickpoint_numbers.py`.*
 
-**What `getlocation` does** (per the note). `getlocation(S, ...)` returns the locations on a `STREAMobj` at which a quantity **measured along the network** takes given values; by default the quantity is the distance from the outlet (`S.distance`, in map units, so metres for UTM data). Examples in the post: the points 30 km upstream of the outlet; where rivers cross a contour; the location of the maximum $k_{sn}$ (steepness index). It accepts a *vector* of values, a custom `GRIDobj` or node-attribute list, and anonymous functions such as `@max`, and can return a `PPS` object or cell arrays. The workflow is the one of §4: `GRIDobj` $\to$ `FLOWobj` $\to$ `STREAMobj(FD,'minarea',1000)` $\to$ `klargestconncomps`.
+- **What `getlocation` does** (per the note).
+- `getlocation(S, ...)` returns the locations on a `STREAMobj` at which a quantity **measured along the network** takes given values; by default the quantity is the distance from the outlet (`S.distance`, in map units, so metres for UTM data).
+- Examples in the post: the points 30 km upstream of the outlet; where rivers cross a contour; the location of the maximum $k_{sn}$ (steepness index).
+- It accepts a *vector* of values, a custom `GRIDobj` or node-attribute list, and anonymous functions such as `@max`, and can return a `PPS` object or cell arrays.
+- The workflow is the one of §4: `GRIDobj` $\to$ `FLOWobj` $\to$ `STREAMobj(FD,'minarea',1000)` $\to$ `klargestconncomps`.
 
 **The animation, and why it works** (🔵 derivation). Under the **linear stream-power model** ($n=1$) a knickpoint at distance $x$ upstream of the outlet travels at the **celerity** $C=\dfrac{\mathrm dx}{\mathrm dt}=K\,A(x)^m$ ([[LS23 Bedrock Channels and River Incision]]; [[Knickpoint]], [[Stream Power Law]]). In the **$\chi$ coordinate** ([[Chi Transform]]), $\chi(x)=\int_0^x\big(A_0/A\big)^m\mathrm dx'$ with $A_0=1$ m$^2$, $\mathrm d\chi=A^{-m}\mathrm dx$, so
 $$\frac{\mathrm d\chi}{\mathrm dt}=A^{-m}\frac{\mathrm dx}{\mathrm dt}=K:\qquad\chi_k(t)=\chi_k(0)+K\,t.$$
 **Every knickpoint, wherever it is on the network, advances at the same rate in $\chi$**; the real distance it covers in a time $t$ is the one that corresponds to the same step $K\,t$ in $\chi$. The animation therefore calls `getlocation` with a vector of $\chi$ values (the note: 500 values between the minimum and maximum of $\chi$, computed with `chitransform(S,A,'mn',0.4)`, $A=$ `flowacc(FD)`) and, frame by frame, plots the locations where $\chi$ equals each value (updating `XData`, `YData` and calling `drawnow`). In the post time is non-dimensional, so only $m$ matters (natural channels: about $0.3$ to $0.8$, the note); a real celerity needs the erodibility $K$ as well.
-> **Numbers (a Hack-type channel, $L=30$ km, $A=A_{\rm out}(1-x/L)^{1.67}$ with $A_{\rm out}=100$ km$^2$, $m=0.45$, $K=10^{-6}$ m$^{0.1}$ yr$^{-1}$, illustrative):** the celerity is $4.0$ mm yr$^{-1}$ at the outlet and $1.7$ mm yr$^{-1}$ at $20$ km upstream. For knickpoints starting $0,\ 2,\ 6$ km upstream, **integrating $\mathrm dx/\mathrm dt=KA^m$ for 2 Myr** gives positions $7203,\ 8827,\ 12\,056$ m, and solving $\chi(x_t)=\chi(x_0)+Kt$ gives the same positions to $0.00$ m (the knickpoints move $7203,\ 6827,\ 6056$ m: farther where $A$ is bigger), each by $K t=2.0$ in $\chi$. Sweeping $\chi$ uniformly over $[0,24.9]$ with 500 values places the first 100 points over $15.3$ km near the outlet and the last 100 over $0.4$ km near the divide: **equal $\chi$ steps are equal time steps, so the points spread widely where $A$ is large and bunch up upstream.** The celerity ratio between $A=10^8$ and $10^6$ m$^2$ is $3.98,\ 7.94,\ 39.8$ for $m=0.3,\ 0.45,\ 0.8$.
+> - **Numbers (a Hack-type channel, $L=30$ km, $A=A_{\rm out}(1-x/L)^{1.67}$ with $A_{\rm out}=100$ km$^2$, $m=0.45$, $K=10^{-6}$ m$^{0.1}$ yr$^{-1}$, illustrative):** the celerity is $4.0$ mm yr$^{-1}$ at the outlet and $1.7$ mm yr$^{-1}$ at $20$ km upstream.
+> - For knickpoints starting $0,\ 2,\ 6$ km upstream, **integrating $\mathrm dx/\mathrm dt=KA^m$ for 2 Myr** gives positions $7203,\ 8827,\ 12\,056$ m, and solving $\chi(x_t)=\chi(x_0)+Kt$ gives the same positions to $0.00$ m (the knickpoints move $7203,\ 6827,\ 6056$ m: farther where $A$ is bigger), each by $K t=2.0$ in $\chi$.
+> - Sweeping $\chi$ uniformly over $[0,24.9]$ with 500 values places the first 100 points over $15.3$ km near the outlet and the last 100 over $0.4$ km near the divide: **equal $\chi$ steps are equal time steps, so the points spread widely where $A$ is large and bunch up upstream.** The celerity ratio between $A=10^8$ and $10^6$ m$^2$ is $3.98,\ 7.94,\ 39.8$ for $m=0.3,\ 0.45,\ 0.8$.

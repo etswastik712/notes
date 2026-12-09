@@ -15,7 +15,8 @@ tags: [subject/climate, type/concept, taught, extra/book, extra/beyond, src/argh
 > 🟢 **taught:** forcing $F$ as an added energy input at fixed temperature, $\Delta T=\Lambda F$ (Argha L4 sl. 43–44; L2 sl. 27 "drivers or forcing?") · 🟡 **extra book:** the tropopause-after-stratospheric-adjustment definition (Wallace & Hobbs §10.3) · 🔵 **extra:** CO₂ formula, effective forcing
 
 > [!definition] Definition
-> **Radiative forcing** $F$ [W m⁻²] is the **change in net radiative flux** at the top of the atmosphere (or tropopause) caused by an external driver (greenhouse gases, aerosols, solar change, land use), **before the surface temperature has responded**. Convention: positive = more energy in. The steady response is $\Delta T=\Lambda F$ with $\Lambda=\Lambda_P/(1-\sum f_i)$ ([[Planck Sensitivity]], [[Climate Feedback Factor]]).
+> - **Radiative forcing** $F$ [W m⁻²] is the **change in net radiative flux** at the top of the atmosphere (or tropopause) caused by an external driver (greenhouse gases, aerosols, solar change, land use), **before the surface temperature has responded**.
+> - Convention: positive = more energy in. The steady response is $\Delta T=\Lambda F$ with $\Lambda=\Lambda_P/(1-\sum f_i)$ ([[Planck Sensitivity]], [[Climate Feedback Factor]]).
 
 > [!intuition] In one picture
 > Turn the heater setting up a notch (the forcing) and the room warms until the walls lose heat as fast as the heater adds it. The forcing is the *notch*; the final warming is the *response*, and the ratio is the climate sensitivity.

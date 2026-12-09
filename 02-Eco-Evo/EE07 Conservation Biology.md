@@ -58,7 +58,9 @@ Slide 2: "**What is the impact of human beings on nature?** Contemporary rates o
 | **Evolutionary-ecological land ethic** | **Aldo Leopold** (1887–1948) | "A thing is right when it tends to preserve the integrity, stability and beauty of the biotic community. It is wrong when it tends otherwise"; humans change from "conqueror of the land-community to plain member and citizen of it" | **Conserve** (use and manage, with responsibility, recognising the intrinsic value of other species and whole ecosystems) |
 
 > [!intuition] Three different reasons to leave the forest standing
-> A cathedral (Muir): its value is not about us. A farm (Pinchot): its value is what it yields, so don't use it up. A neighbourhood (Leopold): we belong to it, and a neighbour's health is our concern. The different premises give different policies (strict no-go parks, sustained-yield forestry, managing for the health of the whole community).
+> - A cathedral (Muir): its value is not about us. A farm (Pinchot): its value is what it yields, so don't use it up.
+> - A neighbourhood (Leopold): we belong to it, and a neighbour's health is our concern.
+> - The different premises give different policies (strict no-go parks, sustained-yield forestry, managing for the health of the whole community).
 
 Slide 7 then defines the field: "**Conservation biologists study the properties of small and/or declining populations and their environment, and try to suggest measures to protect them in nature.** It is a vast subject that includes input from several disciplines like population ecology, economics, public policy, anthropology etc."
 
@@ -66,7 +68,10 @@ Slide 7 then defines the field: "**Conservation biologists study the properties 
 *Slide 8, "the components of conservation biology": basic biological sciences (biology, zoology, botany, ecology) and applied management sciences (wildlife, forestry, range, fisheries), fed by the physical environment (geography, chemistry, geology, physics), the social environment (political science, anthropology, sociology, economics, philosophy) and the implementational environment (law, planning, education, engineering, public health, communication, veterinary sciences).*
 
 > [!extra-beyond]- 🔵 Extra (beyond): what "100–1000 times" means
-> Palaeontological **background** extinction is often expressed as extinctions per million species-years (E/MSY). For illustration only, assume a background rate of about 1 E/MSY: a group of $10^{6}$ species then loses about **one species a year**, and 100–1000 times that is **100 to 1000 species a year**. The number moves with the assumed baseline and the group, but the factor of 100–1000 over the geological norm is what the slide asserts. The mass extinctions of [[Evolution of Earth and Life - Course Map]] are the comparison class.
+> - Palaeontological **background** extinction is often expressed as extinctions per million species-years (E/MSY).
+> - For illustration only, assume a background rate of about 1 E/MSY: a group of $10^{6}$ species then loses about **one species a year**, and 100–1000 times that is **100 to 1000 species a year**.
+> - The number moves with the assumed baseline and the group, but the factor of 100–1000 over the geological norm is what the slide asserts.
+> - The mass extinctions of [[Evolution of Earth and Life - Course Map]] are the comparison class.
 
 ## 2. Who is vulnerable? Rabinowitz's seven forms of rarity
 <span class="scope-taught">taught</span> *[[07_Conservation Biology.pdf#page=9|slides 9–10]]*
@@ -91,7 +96,9 @@ That makes $2^{3}=8$ combinations: one (extensive, broad, large) is **common**; 
 | restricted | narrow | small | mountain gorilla / *Pritchardia monroe* (rarest) |
 
 > [!intuition] Three different roads to being rare
-> A species may be *everywhere but sparse* (the tiger: extensive range, broad tolerance, but few at any place), *abundant but demanding* (the passenger pigeon: huge flocks, but needing a specific kind of mast forest), or *confined and few* (the mountain gorilla). Each calls for a different remedy (protect prey and corridors; protect the key habitat across the range; protect and monitor the last populations). The more of the three properties are on the "rare" side, the more vulnerable the species.
+> - A species may be *everywhere but sparse* (the tiger: extensive range, broad tolerance, but few at any place), *abundant but demanding* (the passenger pigeon: huge flocks, but needing a specific kind of mast forest), or *confined and few* (the mountain gorilla).
+> - Each calls for a different remedy (protect prey and corridors; protect the key habitat across the range; protect and monitor the last populations).
+> - The more of the three properties are on the "rare" side, the more vulnerable the species.
 
 > [!pitfall] "Rare" and "endangered" are not the same
 > The grid describes a *state*; vulnerability also depends on the threats (hunting, habitat loss). The passenger pigeon sat in a "large local population" cell, which looked safe, yet it vanished; the lecture's next section is about why.
@@ -119,7 +126,9 @@ Slide 13 cites **Murray et al. (2017)**, *Science* 358: 951–954, "Natural sele
 > - The result: **minimum viable population** size was reached "when the bird was still relatively common". Below it, every group would have missed good feeding grounds for longer than it could survive. Habitat alteration "was probably enough to lead the Passenger Pigeon to extinction even without direct persecution from humans". The 1871–1880 decline was "precipitous".
 
 > [!connection] Why a flock species can be most fragile when it is still common
-> A colonial bird's per-capita success *rises* with numbers (finding food, swamping predators; compare [[Predator Satiation]]). Removing individuals therefore does more harm than the arithmetic of the kill suggests: below a threshold density, the per-capita growth rate is negative and the population cannot rebound. This is the **Allee effect** (§4.3).
+> - A colonial bird's per-capita success *rises* with numbers (finding food, swamping predators; compare [[Predator Satiation]]).
+> - Removing individuals therefore does more harm than the arithmetic of the kill suggests: below a threshold density, the per-capita growth rate is negative and the population cannot rebound.
+> - This is the **Allee effect** (§4.3).
 
 ## 4. Why small populations are vulnerable
 <span class="scope-taught">taught</span> *[[07_Conservation Biology.pdf#page=15|slide 15]]*
@@ -131,20 +140,27 @@ Slide 13 cites **Murray et al. (2017)**, *Science* 358: 951–954, "Natural sele
 > [!example] Worked example 1: a population with more births than deaths
 > Individuals reproduce at rate $b$ and die at rate $d$ per capita, independently. If $b>d$ the *average* population grows, but a population of $N_0$ individuals still goes extinct with probability
 > $$P_{\text{ext}}=\Big(\frac db\Big)^{N_0}.$$
-> For $b=1.1,\ d=1.0$ (a 10 % surplus): $N_0=1$: 0.91; $N_0=10$: 0.39; $N_0=50$: 0.0085. For $b=1.5,\ d=1.0$: $N_0=1$: 0.67; $N_0=10$: 0.017. Simulation (40,000 runs per point) agrees with these to about 0.3 percentage points (`scripts/fig_ee07_extinction_time.py`). Intuition: each individual's line of descendants dies out with probability $d/b$, and the whole population fails only if *all* $N_0$ lines do; a single founder with a 10 % growth surplus still fails nine times out of ten.
+> - For $b=1.1,\ d=1.0$ (a 10 % surplus): $N_0=1$: 0.91; $N_0=10$: 0.39; $N_0=50$: 0.0085. For $b=1.5,\ d=1.0$: $N_0=1$: 0.67; $N_0=10$: 0.017.
+> - Simulation (40,000 runs per point) agrees with these to about 0.3 percentage points (`scripts/fig_ee07_extinction_time.py`).
+> - Intuition: each individual's line of descendants dies out with probability $d/b$, and the whole population fails only if *all* $N_0$ lines do; a single founder with a 10 % growth surplus still fails nine times out of ten.
 
 > [!intuition] Chance matters in proportion to the number of dice
-> Relative demographic noise scales as $1/\sqrt N$: 32 % for 10 animals, 10 % for 100, 3 % for 1000. A million-strong population averages the noise away; a hundred cannot. Environmental stochasticity (a bad winter, a drought) acts on every individual together, so it does not average out with $N$: that is why a large population is only *much* safer, not safe.
+> - Relative demographic noise scales as $1/\sqrt N$: 32 % for 10 animals, 10 % for 100, 3 % for 1000. A million-strong population averages the noise away; a hundred cannot.
+> - Environmental stochasticity (a bad winter, a drought) acts on every individual together, so it does not average out with $N$: that is why a large population is only *much* safer, not safe.
 
 ![[fig_ee07_extinction_time.png|860]]
 *Figure EE7.1. Stochastic extinction of a small population (checked simulations). Left: eventual extinction probability against initial size, line $(d/b)^{N_0}$, circles simulation. Right: mean time to extinction against carrying capacity $K$ (birth rate capped at $K$): it grows **exponentially**, approaching $e^{K\ln(b/d)}$ for large $K$ (for $b/d=1.2$ that is a factor 1.2 per extra individual, 6.2 per extra ten; at the sizes shown the factor per ten is about 4 to 5).*
 
 > [!example] Worked example 2: how big must $K$ be?
-> With $b/d=1.2$ and the birth rate capped at $K$, the mean time to extinction is about 17 time units for $K=10$, 72 for $K=20$, 294 for $K=30$, 1,299 for $K=40$ and 6,193 for $K=50$ (exact formula; simulation agrees within about 2 %). Each +10 individuals multiplies the persistence time by 4.1 to 5.0, creeping up towards the large-$K$ limit $1.2^{10}=6.2$. This is the basis of **MVP**: "persist for 1,000 years with 99 % probability" is a statement about the *tail* of these exponentials, and it needs a population several times larger than the "average" survival suggests.
+> - With $b/d=1.2$ and the birth rate capped at $K$, the mean time to extinction is about 17 time units for $K=10$, 72 for $K=20$, 294 for $K=30$, 1,299 for $K=40$ and 6,193 for $K=50$ (exact formula; simulation agrees within about 2 %).
+> - Each +10 individuals multiplies the persistence time by 4.1 to 5.0, creeping up towards the large-$K$ limit $1.2^{10}=6.2$.
+> - This is the basis of **MVP**: "persist for 1,000 years with 99 % probability" is a statement about the *tail* of these exponentials, and it needs a population several times larger than the "average" survival suggests.
 
 ### 4.2 Genetic stochasticity
 > [!example] Worked example 3: drift removes variation
-> In a population of effective size $N_e$ the expected heterozygosity decays as $H_t=H_0\big(1-\tfrac1{2N_e}\big)^t$ per generation ([[Genetic Drift and Inbreeding Depression]]). After 100 generations $H/H_0$ is 0.006 for $N_e=10$, 0.37 for $N_e=50$ and 0.905 for $N_e=500$; the time to lose half is about $1.39N_e$ generations (13.5, 69 and 693). Reduced diversity brings **inbreeding depression** (lower fitness from mating among relatives expressing deleterious recessives) and limits the ability to adapt (compare the founder effects of invasive species in [[EE04 Competition and Invasions]]).
+> - In a population of effective size $N_e$ the expected heterozygosity decays as $H_t=H_0\big(1-\tfrac1{2N_e}\big)^t$ per generation ([[Genetic Drift and Inbreeding Depression]]).
+> - After 100 generations $H/H_0$ is 0.006 for $N_e=10$, 0.37 for $N_e=50$ and 0.905 for $N_e=500$; the time to lose half is about $1.39N_e$ generations (13.5, 69 and 693).
+> - Reduced diversity brings **inbreeding depression** (lower fitness from mating among relatives expressing deleterious recessives) and limits the ability to adapt (compare the founder effects of invasive species in [[EE04 Competition and Invasions]]).
 
 ![[fig_ee07_tigers_drift.png|860]]
 *Figure EE7.2. Right: heterozygosity left against generations for three effective sizes (my computation). Left: the tiger estimates quoted in §6.*
@@ -160,7 +176,11 @@ Below $A$ the per-capita rate is negative and the population goes extinct; betwe
 *Figure EE7.3. Left: per-capita growth with and without an Allee effect; the strong Allee effect has an extinction threshold $A$. Right: a constant harvest $H$ on a strong-Allee population ($r=0.5$, $A=20$, $K=100$; illustrative): the two equilibria approach each other and annihilate at $H=\max f=26.3$ (a fold).*
 
 > [!example] Worked example 4: a "safe" quota that tips a population over
-> With $r=0.5$, $A=20$, $K=100$ the growth rate peaks at $f_{\max}=26.3$ at $N=70.6$ (the logistic with the same $r,K$ peaks at $rK/4=12.5$). A constant harvest $H=20$ a year looks sustainable ($H<f_{\max}$) and the population settles at $N=85.9$. But there is a second, *unstable* equilibrium at $N=52.1$: a bad year that knocks the population below 52, with the quota unchanged, sends it to extinction, although 52 is far above $A=20$. At $H\ge26.3$ the two equilibria merge and vanish: the **fold**. The harvest threshold at which collapse happens is far above the "extinction threshold" without harvesting. This is the same mathematics as the shallow-lake fold of [[EE06 Eutrophication and Alternative Stable States]].
+> - With $r=0.5$, $A=20$, $K=100$ the growth rate peaks at $f_{\max}=26.3$ at $N=70.6$ (the logistic with the same $r,K$ peaks at $rK/4=12.5$).
+> - A constant harvest $H=20$ a year looks sustainable ($H<f_{\max}$) and the population settles at $N=85.9$.
+> - But there is a second, *unstable* equilibrium at $N=52.1$: a bad year that knocks the population below 52, with the quota unchanged, sends it to extinction, although 52 is far above $A=20$.
+> - At $H\ge26.3$ the two equilibria merge and vanish: the **fold**. The harvest threshold at which collapse happens is far above the "extinction threshold" without harvesting.
+> - This is the same mathematics as the shallow-lake fold of [[EE06 Eutrophication and Alternative Stable States]].
 
 > [!intuition] How the three threats compound: the extinction vortex
 > §4.1–4.3 are not three separate risks to be added up. Each one makes the others worse:
@@ -169,7 +189,9 @@ Below $A$ the per-capita rate is negative and the population goes extinct; betwe
 > - a lower $b/d$ at a smaller $N$ raises the extinction probability steeply (§4.1);
 > - in a social species, fewer individuals also mean a lower per-capita rate through the Allee effect (§4.3).
 >
-> Each turn of the loop is a step down. This is why the pigeon puzzle of §3 needs no new cause after 1878. Once a population is pushed below the size at which these feedbacks dominate, removing the original pressure (hunting) does not bring it back. The MVP is, in effect, the size above which this loop stays weak.
+> - Each turn of the loop is a step down. This is why the pigeon puzzle of §3 needs no new cause after 1878.
+> - Once a population is pushed below the size at which these feedbacks dominate, removing the original pressure (hunting) does not bring it back.
+> - The MVP is, in effect, the size above which this loop stays weak.
 
 ## 5. Four things must converge
 <span class="scope-taught">taught</span> *[[07_Conservation Biology.pdf#page=16|slide 16]]*
@@ -193,12 +215,16 @@ Below $A$ the per-capita rate is negative and the population goes extinct; betwe
 *Figure EE7.2 (left panel). The counts on the slides. Compare the early-20th-century 40–45 thousand: the 2018 estimate is about 7 % of that.*
 
 > [!example] Worked example 5: what the numbers say
-> **1972 to the early 1980s:** 1,827 to "over 4,000" is a factor 2.2, an implied growth of $\ln(4000/1827)/11=0.071$ per year (7 % a year, a rate the slide itself calls questionable: counting by pugmarks was later abandoned, §7). **2008 to 2011:** $1411\to1706$ is $\times1.21$, 6.3 % per year; **2011 to 2018:** $1706\to2967$ is $\times1.74$, **7.9 % per year**, with a 95 % interval on 2018 of $-12\%/+13\%$. Part of such a rise is better surveying, so the early figures and the later figures should not be treated as one series. Reserve area grew $\times2.9$ (13,017 to 37,761 km²) between 1973 and 2007. A tiger population of a few thousand is still below 7 % of the century-old number.
+> - **1972 to the early 1980s:** 1,827 to "over 4,000" is a factor 2.2, an implied growth of $\ln(4000/1827)/11=0.071$ per year (7 % a year, a rate the slide itself calls questionable: counting by pugmarks was later abandoned, §7).
+> - **2008 to 2011:** $1411\to1706$ is $\times1.21$, 6.3 % per year; **2011 to 2018:** $1706\to2967$ is $\times1.74$, **7.9 % per year**, with a 95 % interval on 2018 of $-12\%/+13\%$.
+> - Part of such a rise is better surveying, so the early figures and the later figures should not be treated as one series.
+> - Reserve area grew $\times2.9$ (13,017 to 37,761 km²) between 1973 and 2007. A tiger population of a few thousand is still below 7 % of the century-old number.
 
 **Global view and conflict (slides 27–30).** About **70 % of the world's wild tigers are in India** ("but where are the other tigers?", a video); the **Convention on International Trade in Endangered Species of Wild Fauna and Flora (CITES), 1973**, is a global treaty to protect endangered plants and animals. **Human-animal conflict** is the cost side of conservation: elephants (slide 29, with the Indian Railways measures against collisions) and a local solution (slide 30): **lemon trees in Assam** (a video) as a barrier that elephants avoid.
 
 > [!pitfall] "Number of reserves" is not "number of tigers"
-> The slide stresses that the number of reserves has risen and yet problems remain. Counting reserves (an *effort* measure) is not the same as measuring tigers (an *outcome*). The distinction is why §7 matters: an outcome needs a defensible estimator.
+> - The slide stresses that the number of reserves has risen and yet problems remain. Counting reserves (an *effort* measure) is not the same as measuring tigers (an *outcome*).
+> - The distinction is why §7 matters: an outcome needs a defensible estimator.
 
 ## 7. Counting tigers: the survey methods
 <span class="scope-taught">taught</span> *[[07_Conservation Biology.pdf#page=26|slide 26]]* · <span class="scope-extra-book">extra · book</span> *Karanth and Nichols 2010 (paper)*
@@ -244,7 +270,12 @@ The chapter treats reserves as the **coarse-filter** strategy for conserving bio
 > **Why large reserves**: they contain a wider range of environmental conditions and hence more species; they hold species needing large home ranges (large carnivores) or living at low densities; their populations are less likely to go extinct (§4); they have *relatively less edge* (area grows as the square of the linear size, edge only linearly, so doubling a reserve's width halves its edge per unit area) and so are less open to invasion and poaching; and a catastrophe cannot disturb all of one. A reserve should exceed the **minimum dynamic area**: the smallest area holding a mosaic of patches of different disturbance and succession stages (if fires burn 1,000 ha, a reserve should be many thousands of hectares).
 > **SLOSS (Single Large or Several Small)**: Simberloff and Abele (1976) doubted that a single large reserve is *always* better. Box 11.1 shows two extreme scenarios. **Nested** species lists (each larger reserve contains all species of smaller ones): with \$1.2 million at \$5,000 per ha, buying one 240-ha reserve protects **224 species**; three smaller ones of the same total cost protect only 199. **Un-nested** lists (each reserve has its own set): five small reserves costing \$750,000 harbour **709 species**, while the 240-ha reserve costing \$1.2 million holds 224. Real data are significantly nested for many taxa, but nestedness is confounded with environment: the answer depends on how species are distributed.
 
-**3. Landscape context and connectivity.** Reserve boundaries are *permeable*: pollution, invasive species, livestock and poachers come in; clean water and breeding stock go out. Reserves are best buffered by a matrix of seminatural land and are easier to buffer if roughly circular (a circle has the least edge per area). Four kinds of movement have to be maintained: **daily** movements within a home range; **annual migrations** (for example in Tanzania, land is being protected between Lake Manyara and Tarangire so that zebras and wildebeest can reach Lake Manyara in the dry season; compare [[Serengeti Wildebeest Migration]]); **dispersal** of young animals and seeds; and **long-term range shifts** under climate change. Corridors are the tool, with trade-offs. **Zoning** (core, buffer, partial-use zones) keeps the core protected while giving local people legal uses (the chapter's Asinara marine-reserve example).
+**3. Landscape context and connectivity.** Reserve boundaries are *permeable*: pollution, invasive species, livestock and poachers come in; clean water and breeding stock go out.
+
+- Reserves are best buffered by a matrix of seminatural land and are easier to buffer if roughly circular (a circle has the least edge per area).
+- Four kinds of movement have to be maintained: **daily** movements within a home range; **annual migrations** (for example in Tanzania, land is being protected between Lake Manyara and Tarangire so that zebras and wildebeest can reach Lake Manyara in the dry season; compare [[Serengeti Wildebeest Migration]]); **dispersal** of young animals and seeds; and **long-term range shifts** under climate change.
+- Corridors are the tool, with trade-offs.
+- **Zoning** (core, buffer, partial-use zones) keeps the core protected while giving local people legal uses (the chapter's Asinara marine-reserve example).
 
 **4. Managing reserves.** "Reserve management is, first and foremost, **people management**": visitors (roads, sewage, trampling), exploitation (even where hunting is banned, fishing and deadwood collection are often allowed), and local goodwill (Chitwan, Nepal: local people may enter once a year for ten days to cut grass; ecotourism income often does not reach those who bear the costs). It also covers **natural disturbances** (fires and floods are often necessary for ecosystem function: do not suppress them), **water regimes**, and **invasive exotics and overabundant natives**.
 

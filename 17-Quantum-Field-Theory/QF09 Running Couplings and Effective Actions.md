@@ -22,7 +22,8 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
 > [!intuition] Starting point
-> Imagine two observers recording the same amplitude but choosing different subtraction momenta to define their couplings. The beta function gives the change of the *reported coupling* needed for their predictions to agree. Integrating out a heavy species is another operation and requires matching at a common physical momentum.
+> - Imagine two observers recording the same amplitude but choosing different subtraction momenta to define their couplings.
+> - The beta function gives the change of the *reported coupling* needed for their predictions to agree. Integrating out a heavy species is another operation and requires matching at a common physical momentum.
 
 > [!key] After this chapter you can
 > - Solve a one-loop flow and interpret fixed points.
@@ -52,12 +53,19 @@ Near the would-be pole the truncated perturbative expression loses reliability.
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder chs. 11–13, 18; Schwartz on RG and EFT*
 
-In a Wilsonian description integrate out short waves and express the remaining action in fields rescaled to a common cutoff. Near a fixed point, linearising this map gives scaling directions. An operator of dimension $\Delta$ at the fixed point has coupling exponent $y=d-\Delta$. A relevant perturbation grows on moving to larger length; an irrelevant one shrinks. A dimensionless coupling with $y=0$ needs higher-order analysis. An interacting fixed point can change $\Delta$ by an anomalous dimension.
+- In a Wilsonian description integrate out short waves and express the remaining action in fields rescaled to a common cutoff.
+- Near a fixed point, linearising this map gives scaling directions. An operator of dimension $\Delta$ at the fixed point has coupling exponent $y=d-\Delta$.
+- A relevant perturbation grows on moving to larger length; an irrelevant one shrinks. A dimensionless coupling with $y=0$ needs higher-order analysis.
+- An interacting fixed point can change $\Delta$ by an anomalous dimension.
 
-In $d=4-\epsilon$, the scalar one-loop flow adds $-\epsilon\lambda$. Its nontrivial Wilson–Fisher root is $\lambda_*=16\pi^2\epsilon/3$. If a temperature-like scaling field has exponent $y_t$, rescale until $b^{y_t}|t|\sim1$. Since $\xi(t)=b\,\xi(b^{y_t}t)$, the correlation-length exponent is $\nu=1/y_t$. This accounts for universality across microscopic systems with the same long-distance fixed point. The nonlinear sigma model describes constrained angular degrees of freedom when a radial mode is heavy, and its coupling also admits an RG analysis.
+- In $d=4-\epsilon$, the scalar one-loop flow adds $-\epsilon\lambda$. Its nontrivial Wilson–Fisher root is $\lambda_*=16\pi^2\epsilon/3$.
+- If a temperature-like scaling field has exponent $y_t$, rescale until $b^{y_t}|t|\sim1$. Since $\xi(t)=b\,\xi(b^{y_t}t)$, the correlation-length exponent is $\nu=1/y_t$.
+- This accounts for universality across microscopic systems with the same long-distance fixed point.
+- The nonlinear sigma model describes constrained angular degrees of freedom when a radial mode is heavy, and its coupling also admits an RG analysis.
 
 > [!intuition] Lower resolution keeps the parameters you can still measure
-> A microscope with a coarser setting cannot determine every microscopic detail. Some changes in the microscopic model survive coarse-graining and affect large structures. Others only affect small corrections.
+> - A microscope with a coarser setting cannot determine every microscopic detail. Some changes in the microscopic model survive coarse-graining and affect large structures.
+> - Others only affect small corrections.
 
 ### Compute how two perturbations compete
 
@@ -80,21 +88,31 @@ In $d=4-\epsilon$, the scalar one-loop flow adds $-\epsilon\lambda$. Its nontriv
 >
 > **2.** At $\lambda_\star=\epsilon/A$ it is $+\epsilon$. Solve $d(\delta\lambda)/d\ln\mu=\beta'(\lambda_\star)\delta\lambda$ to get $(\mu/\mu_0)^{\beta'}$.
 >
-> **3.** As $\mu$ decreases, positive slope attracts in this coupling direction. Other perturbations, especially the mass direction, may still be relevant and must be tuned. RG stability refers to flow direction and to a particular perturbation.
+> **3.** As $\mu$ decreases, positive slope attracts in this coupling direction.
+>
+> - Other perturbations, especially the mass direction, may still be relevant and must be tuned. RG stability refers to flow direction and to a particular perturbation.
 
 > [!pitfall] Two sign conventions are used in the same discussion
-> $\mu$ increases toward shorter distances, while $b$ increases toward longer distances. If a deviation grows with $b$, it shrinks as $\mu$ increases. Before deciding whether a fixed point attracts, specify the direction along which you integrate.
+> - $\mu$ increases toward shorter distances, while $b$ increases toward longer distances. If a deviation grows with $b$, it shrinks as $\mu$ increases.
+> - Before deciding whether a fixed point attracts, specify the direction along which you integrate.
 
 ## Matching, local operators and the 1PI action
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder chs. 11–13, 18; Schwartz on RG and EFT*
 
-With a heavy scalar $X$ linearly coupled to a slowly varying source $J$, the classical Lagrangian after integration by parts is $-\tfrac12X(\Box+M^2)X+gXJ$. Substitute its field equation $X=g(\Box+M^2)^{-1}J$ to get $g^2J(\Box+M^2)^{-1}J/2$. Expand the inverse in $\Box/M^2$. The first local term is $g^2J^2/(2M^2)$, followed by derivative corrections. Matching fixes coefficients at a scale of order $M$. Running them to the experiment scale resums logs and operators with the same allowed quantum numbers can mix.
+- With a heavy scalar $X$ linearly coupled to a slowly varying source $J$, the classical Lagrangian after integration by parts is $-\tfrac12X(\Box+M^2)X+gXJ$.
+- Substitute its field equation $X=g(\Box+M^2)^{-1}J$ to get $g^2J(\Box+M^2)^{-1}J/2$. Expand the inverse in $\Box/M^2$.
+- The first local term is $g^2J^2/(2M^2)$, followed by derivative corrections. Matching fixes coefficients at a scale of order $M$.
+- Running them to the experiment scale resums logs and operators with the same allowed quantum numbers can mix.
 
 > [!example] How big is the next correction? · 🔵 Extra beyond
 > With $|p^2|=0.01M^2$, a single propagator expansion has a next term one percent of the leading term before any symmetry or coefficient suppression.
 
-The operator product expansion writes a short-distance product as $\mathcal O_A(x)\mathcal O_B(0)\sim\sum_i C_i(x,\mu)\mathcal O_i(0,\mu)$. It separates scale-dependent coefficients from matrix elements, as in moments of deep inelastic scattering. The 1PI effective action is instead the Legendre transform of the connected generator, with mean field $\phi_{\rm cl}=\delta W/\delta J$ in a consistent source convention. Its derivatives generate 1PI vertices. For a constant background it gives an effective potential, and stationary points describe vacua. A Wilsonian action is defined using a momentum cutoff on the fields retained. These objects answer different questions and agree on observables when used consistently.
+- The operator product expansion writes a short-distance product as $\mathcal O_A(x)\mathcal O_B(0)\sim\sum_i C_i(x,\mu)\mathcal O_i(0,\mu)$.
+- It separates scale-dependent coefficients from matrix elements, as in moments of deep inelastic scattering.
+- The 1PI effective action is instead the Legendre transform of the connected generator, with mean field $\phi_{\rm cl}=\delta W/\delta J$ in a consistent source convention.
+- Its derivatives generate 1PI vertices. For a constant background it gives an effective potential, and stationary points describe vacua.
+- A Wilsonian action is defined using a momentum cutoff on the fields retained. These objects answer different questions and agree on observables when used consistently.
 
 
 ![[fig_qf09_flow.png|650]]
@@ -130,15 +148,20 @@ The operator product expansion writes a short-distance product as $\mathcal O_A(
 > $$
 > up to the constant and tree parameters in the same scheme.
 >
-> **6.** The log can generate shape that is absent at tree level. In the Coleman–Weinberg mechanism, one balances tree and loop contributions with consistent coupling counting, so the loop term can help set a symmetry-breaking scale. A full scalar-QED calculation must include the gauge sector and a specified gauge and scheme.
+> **6.** The log can generate shape that is absent at tree level.
+>
+> - In the Coleman–Weinberg mechanism, one balances tree and loop contributions with consistent coupling counting, so the loop term can help set a symmetry-breaking scale.
+> - A full scalar-QED calculation must include the gauge sector and a specified gauge and scheme.
 >
 > **7.** When the logarithm is large, RG improvement is needed before trusting the fixed-order potential.
 
 > [!example] Track a scale choice in a stable scalar background · 🔵 Extra beyond
-> At one background value with $M^2=4\mu^2$, its one-loop bracket is $\ln4-1.5\simeq-0.114$. Choosing $\mu=M$ changes the explicit bracket to $-1.5$, and the running tree parameters change as well. Compare full, consistently run predictions instead of interpreting this isolated one-loop term as a scale-independent energy shift.
+> - At one background value with $M^2=4\mu^2$, its one-loop bracket is $\ln4-1.5\simeq-0.114$. Choosing $\mu=M$ changes the explicit bracket to $-1.5$, and the running tree parameters change as well.
+> - Compare full, consistently run predictions instead of interpreting this isolated one-loop term as a scale-independent energy shift.
 
 > [!connection] What to carry between chapters
-> Use [[QF08 Loop Corrections and Renormalisation]] for the regulated tadpole and bubble logic. [[QF11 QCD and Colour Dynamics]] applies running in a gauge theory. [[NP07 Weak Interactions Mixing and Neutrinos]] uses the heavy-propagator expansion to recover Fermi theory.
+> - Use [[QF08 Loop Corrections and Renormalisation]] for the regulated tadpole and bubble logic. [[QF11 QCD and Colour Dynamics]] applies running in a gauge theory.
+> - [[NP07 Weak Interactions Mixing and Neutrinos]] uses the heavy-propagator expansion to recover Fermi theory.
 
 ### A radiative minimum in massless scalar electrodynamics
 
@@ -148,13 +171,17 @@ The operator product expansion writes a short-distance product as $\mathcal O_A(
 > In weakly coupled massless scalar electrodynamics with the stated loop counting, the leading effective potential can have a stable nonzero radial minimum.
 
 > [!intuition] How a dimensionless theory remembers a length
-> Changing the energy at which you specify the coupling changes its numerical value. The minimum condition ties that running coupling to a physical scale. Writing the potential in terms of $v$ is dimensional transmutation. A generic large tree quartic would swamp the small loop effect.
+> - Changing the energy at which you specify the coupling changes its numerical value. The minimum condition ties that running coupling to a physical scale.
+> - Writing the potential in terms of $v$ is dimensional transmutation. A generic large tree quartic would swamp the small loop effect.
 
 > [!derivation]+ Derivation · A radiatively generated minimum
 >
 > **1. Identify the background-dependent mass and leading terms.**
 >
-> Consider a single complex scalar of electric charge $e$, with no classical mass and tree potential $\lambda\varphi^4/24$ along a real background $\Phi=\varphi/\sqrt2$. The charge and quartic are independent inputs. Can a stationary point occur at a *nonzero* scale? The kinetic term $|D\Phi|^2$ gives the vector mass $m_A^2=e^2\varphi^2$. A background-dependent zero-point energy can therefore change the shape of the potential. Work in Landau gauge in dimensional regularisation and choose the weak-coupling counting $\lambda=O(e^4/(16\pi^2))$. Scalar fluctuation masses squared scale as $\lambda\varphi^2$, so their one-loop determinants are of order $\lambda^2\varphi^4/(16\pi^2)$ and are higher order in this counting.
+> - Consider a single complex scalar of electric charge $e$, with no classical mass and tree potential $\lambda\varphi^4/24$ along a real background $\Phi=\varphi/\sqrt2$.
+> - The charge and quartic are independent inputs. Can a stationary point occur at a *nonzero* scale? The kinetic term $|D\Phi|^2$ gives the vector mass $m_A^2=e^2\varphi^2$.
+> - A background-dependent zero-point energy can therefore change the shape of the potential. Work in Landau gauge in dimensional regularisation and choose the weak-coupling counting $\lambda=O(e^4/(16\pi^2))$.
+> - Scalar fluctuation masses squared scale as $\lambda\varphi^2$, so their one-loop determinants are of order $\lambda^2\varphi^4/(16\pi^2)$ and are higher order in this counting.
 >
 > **2. Count vector modes before removing the regulator.**
 >
@@ -167,20 +194,31 @@ The operator product expansion writes a short-distance product as $\mathcal O_A(
 >
 > **3. Use stationarity to eliminate the quartic.**
 >
-> Choose $\mu$ near $ev$ so that the logarithm is small near the stationary point $v>0$. Differentiate: $V'=\varphi^3[\lambda/6+4A(\ln(e^2\varphi^2/\mu^2)-1/3)]$. Enforcing $V'(v)=0$ trades the value of the dimensionless quartic at this scale for the scale $v$. Using this relation everywhere in $V$ yields $A\varphi^4[\ln(\varphi^2/v^2)-1/2]$.
+> - Choose $\mu$ near $ev$ so that the logarithm is small near the stationary point $v>0$.
+> - Differentiate:
+>
+>   $$
+>   V'=\varphi^3[\lambda/6+4A(\ln(e^2\varphi^2/\mu^2)-1/3)].
+>   $$
+> - Enforcing $V'(v)=0$ trades the value of the dimensionless quartic at this scale for the scale $v$. Using this relation everywhere in $V$ yields $A\varphi^4[\ln(\varphi^2/v^2)-1/2]$.
 >
 > **4. Test stability and extract a scale ratio.**
 >
-> Its second derivative at $v$ is $8Av^2>0$. Its value there is below the limiting value at the origin within this leading expression. The leading scalar-to-vector mass-squared ratio is $8A/e^2=3e^2/(8\pi^2)$. This predicts a parametrically lighter radial excitation.
+> - Its second derivative at $v$ is $8Av^2>0$. Its value there is below the limiting value at the origin within this leading expression.
+> - The leading scalar-to-vector mass-squared ratio is $8A/e^2=3e^2/(8\pi^2)$. This predicts a parametrically lighter radial excitation.
 
-An off-shell effective potential and its field coordinate depend on gauge and scheme. The example uses a specified gauge and leading power counting. A fully gauge-independent higher-order pole-mass extraction, or using the expression arbitrarily far away where large logarithms spoil the expansion, lies outside this calculation.
+- An off-shell effective potential and its field coordinate depend on gauge and scheme. The example uses a specified gauge and leading power counting.
+- A fully gauge-independent higher-order pole-mass extraction, or using the expression arbitrarily far away where large logarithms spoil the expansion, lies outside this calculation.
 
 ### Derive a short-distance operator expansion that can actually be tested
 
 <span class="scope-extra-book">extra · book</span> *Free-field example of an operator product expansion*
 
 > [!derivation] Derivation
-> **1.** The operator product expansion says that two nearby insertions, viewed by distant probes, act like a sum of local insertions. What sets the powers of distance? Work in the four-dimensional Euclidean free massless scalar. Its propagator $D(r)$ solves $-\nabla^2D=\delta^4(x)$. Away from $r=0$ rotational invariance gives $(r^3 D')'=0$.
+> **1.** The operator product expansion says that two nearby insertions, viewed by distant probes, act like a sum of local insertions.
+>
+> - What sets the powers of distance? Work in the four-dimensional Euclidean free massless scalar. Its propagator $D(r)$ solves $-\nabla^2D=\delta^4(x)$.
+> - Away from $r=0$ rotational invariance gives $(r^3 D')'=0$.
 >
 > **2.** Integrate over a small ball around the source.
 >
@@ -195,12 +233,17 @@ $$
 \phi(x)\phi(0)\sim\frac{\mathbf1}{4\pi^2 r^2}
 +:\!\phi^2(0)\!:+x^\mu:\!(\partial_\mu\phi)\phi\!:(0)+\cdots .
 $$
-The left side has mass dimension two. Each derivative on the right gains one dimension and each $x^\mu$ loses one, so every term has the same total dimension. Taking a vacuum expectation value leaves just the first term here. For a more demanding check insert two distant fields at $y,z$. The identity term gives $D(x)D(y-z)$. The quadratic term gives $2D(y)D(z)$ to leading order, because each field at the origin can pair with either distant field. These reproduce the three Wick pairings of the exact four-point function as $x\to0$.
+- The left side has mass dimension two. Each derivative on the right gains one dimension and each $x^\mu$ loses one, so every term has the same total dimension.
+- Taking a vacuum expectation value leaves just the first term here. For a more demanding check insert two distant fields at $y,z$.
+- The identity term gives $D(x)D(y-z)$. The quadratic term gives $2D(y)D(z)$ to leading order, because each field at the origin can pair with either distant field.
+- These reproduce the three Wick pairings of the exact four-point function as $x\to0$.
 
 > [!intuition] A small pair has a recognisable signature from far away
-> The singular identity coefficient is common to every distant probe. The next coefficient multiplies a local operator whose matrix element remembers the state and the probe. This is how the same coefficients can be useful in several measurements.
+> - The singular identity coefficient is common to every distant probe. The next coefficient multiplies a local operator whose matrix element remembers the state and the probe.
+> - This is how the same coefficients can be useful in several measurements.
 
-Interactions can add logarithms and mix operators with matching quantum numbers. The free calculation supplies a derivation of the structure. An all-orders convergence theorem for interacting operator expansions is outside this chapter.
+- Interactions can add logarithms and mix operators with matching quantum numbers. The free calculation supplies a derivation of the structure.
+- An all-orders convergence theorem for interacting operator expansions is outside this chapter.
 
 ### Work through a two-operator mixing example
 
@@ -211,21 +254,32 @@ Interactions can add logarithms and mix operators with matching quantum numbers.
 >
 > **3.** This is why coefficient running uses the transpose of the operator matrix with these column conventions.
 >
-> **4.** If $\gamma$ is constant in the interval, $\mathbf C(\mu)=\exp[\gamma^T\ln(\mu/\mu_0)]\mathbf C(\mu_0)$.
+> **4.** If $\gamma$ is constant in the interval,
+>
+> $$
+> \mathbf C(\mu)=\exp[\gamma^T\ln(\mu/\mu_0)]\mathbf C(\mu_0).
+> $$
 >
 > **5.** For a running coupling replace the simple exponential by an integrated evolution, with scale ordering if the matrices at different scales do not commute.
 
 > [!example] Generate a coefficient through mixing · 🔵 Extra beyond
-> In illustrative scaled units take $\gamma=\left(\begin{smallmatrix}0&0.1\\0&0\end{smallmatrix}\right)$ and $\mathbf C(\mu_0)=(1,0)^T$. Since $(\gamma^T)^2=0$, the exponential stops at its linear term. At $\mu=\mu_0/2$, $C_2=0.1\ln(1/2)\simeq-0.0693$ even though $C_2(\mu_0)=0$. The operator basis and matching inputs determine what this shift contributes to any matrix element. This is an algebra check, not a QCD anomalous-dimension matrix.
+> - In illustrative scaled units take $\gamma=\left(\begin{smallmatrix}0&0.1\\0&0\end{smallmatrix}\right)$ and $\mathbf C(\mu_0)=(1,0)^T$.
+> - Since $(\gamma^T)^2=0$, the exponential stops at its linear term. At $\mu=\mu_0/2$, $C_2=0.1\ln(1/2)\simeq-0.0693$ even though $C_2(\mu_0)=0$.
+> - The operator basis and matching inputs determine what this shift contributes to any matrix element. This is an algebra check, not a QCD anomalous-dimension matrix.
 
 > [!pitfall] Running alone does not generate an observable dependence on an arbitrary scale
-> The operator matrix elements run oppositely to their coefficient combinations. Varying the coefficient without updating the operator is an inconsistent prediction. Compare combinations defined in the same operator basis and subtraction scheme.
+> - The operator matrix elements run oppositely to their coefficient combinations. Varying the coefficient without updating the operator is an inconsistent prediction.
+> - Compare combinations defined in the same operator basis and subtraction scheme.
 
 ### Watch a real weak operator acquire a second colour contraction
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder §18.2 · leading logarithms in the current–current sector*
 
-Below the $W$ mass, tree-level exchange can create a product of two colour-singlet left currents. Call this $Q_s=(\bar d_i\gamma^\mu P_L u_i)(\bar v_j\gamma_\mu P_L s_j)$ where $u,v$ here denote two up-type **quark fields**, and $i,j$ are colours. Choose distinct flavours for the two currents to isolate current–current mixing. Define $Q_x$ by interchanging the colours on the two unbarred fields. Gluons exchanged between the two currents insert $T^a_{ij}T^a_{kl}=(\delta_{il}\delta_{kj}-\delta_{ij}\delta_{kl}/N_c)/2$. Thus even a pure singlet-current initial condition needs both contractions when viewed at another scale. The identity fixes the relative colour weights.
+- Below the $W$ mass, tree-level exchange can create a product of two colour-singlet left currents.
+- Call this $Q_s=(\bar d_i\gamma^\mu P_L u_i)(\bar v_j\gamma_\mu P_L s_j)$ where $u,v$ here denote two up-type **quark fields**, and $i,j$ are colours.
+- Choose distinct flavours for the two currents to isolate current–current mixing. Define $Q_x$ by interchanging the colours on the two unbarred fields.
+- Gluons exchanged between the two currents insert $T^a_{ij}T^a_{kl}=(\delta_{il}\delta_{kj}-\delta_{ij}\delta_{kl}/N_c)/2$.
+- Thus even a pure singlet-current initial condition needs both contractions when viewed at another scale. The identity fixes the relative colour weights.
 
 To isolate the running, take the one-loop spin and graph sum from the weak-current calculation as an input. In the ordered basis $(Q_s,Q_x)$ and convention $\mu\,dC/d\mu=(\alpha_s/4\pi)\gamma_0^T C$, it gives
 $$
@@ -236,10 +290,13 @@ $$
 C_\pm(\mu)=C_\pm(M)
 \left[\frac{\alpha_s(M)}{\alpha_s(\mu)}\right]^{\gamma_\pm/(2\beta_0)} .
 $$
-With $C_s(M)=1$, $C_x(M)=0$, both initial eigen-coefficients are one. For a fixed-flavour illustration let $\beta_0=9$ and $\alpha_s(M)/\alpha_s(\mu)=1/2$. One finds $C_+\simeq0.857$, $C_-\simeq1.361$, hence $C_s\simeq1.109$, $C_x\simeq-0.252$. The generated cross term changes a physical amplitude only in combination with matrix elements evaluated at the same $\mu$.
+- With $C_s(M)=1$, $C_x(M)=0$, both initial eigen-coefficients are one. For a fixed-flavour illustration let $\beta_0=9$ and $\alpha_s(M)/\alpha_s(\mu)=1/2$.
+- One finds $C_+\simeq0.857$, $C_-\simeq1.361$, hence $C_s\simeq1.109$, $C_x\simeq-0.252$. The generated cross term changes a physical amplitude only in combination with matrix elements evaluated at the same $\mu$.
 
 > [!intuition] A colourless mediator can leave a coloured bookkeeping problem
-> The heavy boson is already gone at these energies. Quarks still exchange gluons after the local weak interaction has been matched, and a gluon can connect quarks originally belonging to different currents. That is the physical process represented by the off-diagonal entries.
+> - The heavy boson is already gone at these energies.
+> - Quarks still exchange gluons after the local weak interaction has been matched, and a gluon can connect quarks originally belonging to different currents.
+> - That is the physical process represented by the off-diagonal entries.
 
 Flavour thresholds require matching, and contracting a same-flavour quark pair can bring in additional operators. The full hadronic weak Hamiltonian and next-to-leading matching are outside this two-operator illustration.
 

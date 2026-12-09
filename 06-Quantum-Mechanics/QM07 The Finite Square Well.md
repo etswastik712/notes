@@ -85,9 +85,13 @@ tags: [subject/qm, type/chapter, taught, extra/book, extra/beyond, src/slides, s
 <span class="scope-extra-book">extra · book</span> *Griffiths §2.6 ([[Griffiths - Introduction to quantum mechanics.pdf#page=78|PDF p. 78]]); [[Finite_well.pdf#page=2|Finite Well notes p. 2]]*
 
 > [!intuition] What actually changes from the box
-> Same valley, softer sides. Three things follow without any calculation: (i) the particle can be found *outside* the classical turning points, (ii) there are only finitely many bound states (a thin enough or shallow enough valley is full after a few levels), (iii) above the rim the particle is free, so the discrete ladder gives way to a continuum. Everything in this chapter is a quantitative version of these three sentences.
+> - Same valley, softer sides.
+> - Three things follow without any calculation: (i) the particle can be found *outside* the classical turning points, (ii) there are only finitely many bound states (a thin enough or shallow enough valley is full after a few levels), (iii) above the rim the particle is free, so the discrete ladder gives way to a continuum.
+> - Everything in this chapter is a quantitative version of these three sentences.
 
-In [[QM04 The Particle in a Box]], we considered an idealised potential where the potential energy jumps to infinity at the walls. In any realistic physical system, potential barriers are finite. The simplest model capturing finite confinement while maintaining piecewise constancy is the **symmetric finite square well** of width $2a$ and depth $V_0 > 0$:
+- In [[QM04 The Particle in a Box]], we considered an idealised potential where the potential energy jumps to infinity at the walls.
+- In any realistic physical system, potential barriers are finite.
+- The simplest model capturing finite confinement while maintaining piecewise constancy is the **symmetric finite square well** of width $2a$ and depth $V_0 > 0$:
 
 $$V(x) = \begin{cases} -V_0, & |x| \le a \quad \text{(Region II: interior well)} \\ 0, & |x| > a \quad \text{(Regions I and III: exterior barriers)} \end{cases}$$
 
@@ -133,14 +137,21 @@ The time-independent Schrödinger equation (TISE) dictates three fundamentally d
 <span class="scope-extra-book">extra · book</span> *Griffiths §2.6 ([[Griffiths - Introduction to quantum mechanics.pdf#page=78|PDF p. 78]]); [[Finite_well.pdf#page=2|Finite Well notes pp. 2–4]]*
 
 > [!intuition] Why the wave must curve *away* outside and *towards* the axis inside
-> The Schrödinger equation says $\psi''/\psi=2m(V-E)/\hbar^2$. Where $E>V$ (inside) the right side is negative, so $\psi$ curves back to the axis: sine/cosine. Where $E<V$ (outside) it is positive, so $\psi$ curves away from the axis: if it were not exactly the decaying exponential it would blow up (a growing tail is not normalisable). The only freedom left is the ratio of the amplitudes, which the matching at the wall fixes — and *that* is where the quantisation hides.
+> - The Schrödinger equation says $\psi''/\psi=2m(V-E)/\hbar^2$. Where $E>V$ (inside) the right side is negative, so $\psi$ curves back to the axis: sine/cosine.
+> - Where $E<V$ (outside) it is positive, so $\psi$ curves away from the axis: if it were not exactly the decaying exponential it would blow up (a growing tail is not normalisable).
+> - The only freedom left is the ratio of the amplitudes, which the matching at the wall fixes — and *that* is where the quantisation hides.
 
 We now formulate the bound-state problem ($-V_0 < E < 0$) by solving the 1-D time-independent Schrödinger equation:
 $$-\frac{\hbar^2}{2m}\frac{d^2\psi}{dx^2} + V(x)\psi(x) = E\psi(x).$$
 
 ### Region II: Inside the well ($|x| \le a$, $V = -V_0$)
 Inside the well, the potential is $-V_0$, so:
-$$-\frac{\hbar^2}{2m}\psi''(x) - V_0\psi(x) = E\psi(x) \implies \psi''(x) = -\frac{2m(E+V_0)}{\hbar^2}\psi(x).$$
+$$
+\begin{aligned}
+-\frac{\hbar^2}{2m}\psi''(x) - V_0\psi(x)&=E\psi(x) \implies \psi''(x)\\
+&=-\frac{2m(E+V_0)}{\hbar^2}\psi(x).
+\end{aligned}
+$$
 Since $-V_0 < E < 0$, the quantity $E + V_0$ is strictly positive. We define the real, positive internal wavenumber $l$:
 $$l \equiv \frac{\sqrt{2m(E+V_0)}}{\hbar} > 0.$$
 The TISE becomes the standard harmonic oscillator / free-wave differential equation:
@@ -150,7 +161,12 @@ $$\psi_\mathrm{II}(x) = A\sin(lx) + B\cos(lx), \qquad (|x| \le a).$$
 
 ### Regions I and III: Outside the well ($|x| > a$, $V = 0$)
 Outside the well, the potential is zero, so:
-$$-\frac{\hbar^2}{2m}\psi''(x) = E\psi(x) \implies \psi''(x) = -\frac{2mE}{\hbar^2}\psi(x).$$
+$$
+\begin{aligned}
+-\frac{\hbar^2}{2m}\psi''(x)&=E\psi(x) \implies \psi''(x)\\
+&=-\frac{2mE}{\hbar^2}\psi(x).
+\end{aligned}
+$$
 Because $E < 0$, the coefficient $-2mE/\hbar^2$ is strictly positive. We define the real, positive decay constant (attenuation wavenumber) $\kappa$:
 $$\kappa \equiv \frac{\sqrt{-2mE}}{\hbar} > 0.$$
 The TISE becomes:
@@ -217,7 +233,10 @@ Thanks to symmetry, matching the boundary conditions at $x = +a$ automatically s
 <span class="scope-extra-book">extra · book</span> *Griffiths §2.6 ([[Griffiths - Introduction to quantum mechanics.pdf#page=79|PDF pp. 79–81]]); [[Finite_well.pdf#page=3|Finite Well notes pp. 3–5]]*
 
 > [!intuition] Reading the graph
-> *Left:* the branches of $z\tan z$ (even) and $-z\cot z$ (odd) — each starts at 0 and shoots to $+\infty$ on an interval of width $\pi/2$. *Right:* the quarter-circle $\sqrt{z_0^2-z^2}$ — it starts at $z_0$ and falls to 0 at $z=z_0$. A rising curve and a falling curve **always** meet exactly once on any branch they both cover: one bound state per branch, even and odd alternating, ground state even. The lecture draws exactly the same picture with $\kappa/k_0$ (see §9–§10).
+> - *Left:* the branches of $z\tan z$ (even) and $-z\cot z$ (odd) — each starts at 0 and shoots to $+\infty$ on an interval of width $\pi/2$.
+> - *Right:* the quarter-circle $\sqrt{z_0^2-z^2}$ — it starts at $z_0$ and falls to 0 at $z=z_0$.
+> - A rising curve and a falling curve **always** meet exactly once on any branch they both cover: one bound state per branch, even and odd alternating, ground state even.
+> - The lecture draws exactly the same picture with $\kappa/k_0$ (see §9–§10).
 
 We now match $\psi$ and $\psi'$ across the interface $x = a$ to obtain the quantization condition for the allowed energies.
 
@@ -234,7 +253,12 @@ We now match $\psi$ and $\psi'$ across the interface $x = a$ to obtain the quant
 > $$-l B\sin(la) = -\kappa G e^{-\kappa a} \qquad \text{(Eq. 2: continuity of $\psi'$)}$$
 >
 > Dividing Eq. (2) by Eq. (1) eliminates the unknown amplitudes $B$ and $G$:
-> $$\frac{-l B\sin(la)}{B\cos(la)} = \frac{-\kappa G e^{-\kappa a}}{G e^{-\kappa a}} \implies l\tan(la) = \kappa.$$
+> $$
+> \begin{aligned}
+> \frac{-l B\sin(la)}{B\cos(la)}&=\frac{-\kappa G e^{-\kappa a}}{G e^{-\kappa a}} \implies l\tan(la)\\
+> &=\kappa.
+> \end{aligned}
+> $$
 >
 > Multiplying both sides by the well half-width $a$:
 > $$(la)\tan(la) = \kappa a.$$
@@ -244,9 +268,19 @@ We now match $\psi$ and $\psi'$ across the interface $x = a$ to obtain the quant
 > $$z_0 \equiv \frac{a}{\hbar}\sqrt{2mV_0} > 0.$$
 >
 > From the definitions of $l$ and $\kappa$, notice that:
-> $$l^2 + \kappa^2 = \frac{2m(E+V_0)}{\hbar^2} + \frac{-2mE}{\hbar^2} = \frac{2mV_0}{\hbar^2}.$$
+> $$
+> \begin{aligned}
+> l^2 + \kappa^2&=\frac{2m(E+V_0)}{\hbar^2} + \frac{-2mE}{\hbar^2}\\
+> &=\frac{2mV_0}{\hbar^2}.
+> \end{aligned}
+> $$
 > Multiplying this relation by $a^2$:
-> $$(la)^2 + (\kappa a)^2 = \frac{2mV_0 a^2}{\hbar^2} \implies z^2 + (\kappa a)^2 = z_0^2.$$
+> $$
+> \begin{aligned}
+> (la)^2 + (\kappa a)^2&=\frac{2mV_0 a^2}{\hbar^2} \implies z^2 + (\kappa a)^2\\
+> &=z_0^2.
+> \end{aligned}
+> $$
 >
 > Therefore, $\kappa a$ can be expressed solely in terms of $z$ and $z_0$:
 > $$\kappa a = \sqrt{z_0^2 - z^2}.$$
@@ -267,7 +301,12 @@ We now match $\psi$ and $\psi'$ across the interface $x = a$ to obtain the quant
 > $$l A\cos(la) = -\kappa G e^{-\kappa a} \qquad \text{(Eq. 4)}$$
 >
 > Dividing Eq. (4) by Eq. (3):
-> $$\frac{l A\cos(la)}{A\sin(la)} = \frac{-\kappa G e^{-\kappa a}}{G e^{-\kappa a}} \implies l\cot(la) = -\kappa.$$
+> $$
+> \begin{aligned}
+> \frac{l A\cos(la)}{A\sin(la)}&=\frac{-\kappa G e^{-\kappa a}}{G e^{-\kappa a}} \implies l\cot(la)\\
+> &=-\kappa.
+> \end{aligned}
+> $$
 >
 > Multiplying both sides by $a$ and setting $z = la$, $\kappa a = \sqrt{z_0^2 - z^2}$:
 > $$-z\cot z = \kappa a \implies \boxed{-z\cot z = \sqrt{z_0^2 - z^2}} \qquad \text{(Odd states)}$$
@@ -309,7 +348,9 @@ In the $(z, y)$ plane, we plot:
 <span class="scope-extra-book">extra · book</span> *Griffiths §2.6 ([[Griffiths - Introduction to quantum mechanics.pdf#page=82|PDF pp. 82–84]])*
 
 > [!intuition] Why 1-D can never fail to bind
-> On the first branch the rising curve starts *below* the circle (0 < $z_0$) and ends *above* it (at the pole), so it must cross. In words: a weak 1-D well still binds because the even solution only needs to curve a little to match a long, nearly flat exponential — a *very* shallow bound state has a *very* long tail (depth $\propto V_0^2$, size $\propto1/V_0$). In 3-D the $s$-wave must vanish at the origin ($u(0)=0$), which forces the odd branch and hence a threshold.
+> - On the first branch the rising curve starts *below* the circle (0 < $z_0$) and ends *above* it (at the pole), so it must cross.
+> - In words: a weak 1-D well still binds because the even solution only needs to curve a little to match a long, nearly flat exponential — a *very* shallow bound state has a *very* long tail (depth $\propto V_0^2$, size $\propto1/V_0$).
+> - In 3-D the $s$-wave must vanish at the origin ($u(0)=0$), which forces the odd branch and hence a threshold.
 
 ### Bound state counting formula
 Because each branch of $z\tan z$ and $-z\cot z$ spans an interval of width $\pi/2$, increasing the radius $z_0$ of the quarter-circle sweeps across new branches sequentially.
@@ -321,7 +362,10 @@ In general, the total number of bound states $N$ supported by a well of paramete
 $$\boxed{N = \left\lceil \frac{z_0}{\pi/2} \right\rceil = \left\lceil \frac{2}{\pi}\frac{a\sqrt{2mV_0}}{\hbar} \right\rceil}$$
 
 > [!verify] Correction to the first draft of this chapter (checked in `scripts/qm07_numbers.py`)
-> The first version of this section wrote $N=\lfloor z_0/(\pi/2)\rfloor+1$ and its table listed $N=3$ at $z_0=\pi$ and $N=5$ at $z_0=2\pi$. A state is *born at the threshold* when $z_0$ equals a multiple of $\pi/2$, with zero binding, so **at exactly $z_0=m\pi/2$ it is not yet bound**: the solved counts are $N=2$ at $z_0=\pi$ and $N=4$ at $z_0=2\pi$ (and $N=1$ at $\pi/2$, $N=8$ at $4\pi$). The ceiling formula is right for every $z_0$; the floor-plus-one formula agrees with it except exactly at multiples of $\pi/2$. The intervals in the list above are accordingly $0<z_0\le\pi/2$, $\pi/2<z_0\le\pi$, $\pi<z_0\le3\pi/2$.
+> - The first version of this section wrote $N=\lfloor z_0/(\pi/2)\rfloor+1$ and its table listed $N=3$ at $z_0=\pi$ and $N=5$ at $z_0=2\pi$.
+> - A state is *born at the threshold* when $z_0$ equals a multiple of $\pi/2$, with zero binding, so **at exactly $z_0=m\pi/2$ it is not yet bound**: the solved counts are $N=2$ at $z_0=\pi$ and $N=4$ at $z_0=2\pi$ (and $N=1$ at $\pi/2$, $N=8$ at $4\pi$).
+> - The ceiling formula is right for every $z_0$; the floor-plus-one formula agrees with it except exactly at multiples of $\pi/2$.
+> - The intervals in the list above are accordingly $0<z_0\le\pi/2$, $\pi/2<z_0\le\pi$, $\pi<z_0\le3\pi/2$.
 
 A new bound state is born at threshold $E = 0^-$ whenever $z_0$ crosses an integer multiple of $\pi/2$:
 $$z_{0,\mathrm{crit}} = m \frac{\pi}{2}, \qquad m = 1, 2, 3, \dots$$
@@ -420,13 +464,20 @@ The following table presents exact numerical solutions for the ground state and 
 <span class="scope-extra-book">extra · book</span> *Griffiths §2.6 ([[Griffiths - Introduction to quantum mechanics.pdf#page=84|PDF pp. 84–85]])*
 
 > [!intuition] The leak, in numbers you can remember
-> The tail dies over $d_{\rm pen}=1/\kappa$. For a state bound by $B$ below the rim, $d_{\rm pen}=\hbar/\sqrt{2mB}$: for an electron bound by 1 eV this is 0.195 nm (about a bond length), by 0.01 eV it is 1.95 nm. **Weakly bound means a long tail**, which is why the last bound state of every well in this chapter has the largest $P_{\rm out}$ (23 % to 64 %).
+> - The tail dies over $d_{\rm pen}=1/\kappa$.
+> - For a state bound by $B$ below the rim, $d_{\rm pen}=\hbar/\sqrt{2mB}$: for an electron bound by 1 eV this is 0.195 nm (about a bond length), by 0.01 eV it is 1.95 nm.
+> - **Weakly bound means a long tail**, which is why the last bound state of every well in this chapter has the largest $P_{\rm out}$ (23 % to 64 %).
 
 We now construct the full, normalised wavefunctions and investigate their spatial penetration into the classically forbidden barriers.
 
 ### Wavefunction matching and normalization
 For an even-parity state, boundary matching at $x = a$ gave $B\cos(la) = G e^{-\kappa a}$, which determines the ratio of the exterior decay amplitude to the interior oscillation amplitude:
-$$\frac{G}{B} = e^{\kappa a}\cos(la) \implies G = B\cos(la)e^{\kappa a}.$$
+$$
+\begin{aligned}
+\frac{G}{B}&=e^{\kappa a}\cos(la) \implies G\\
+&=B\cos(la)e^{\kappa a}.
+\end{aligned}
+$$
 
 > [!derivation] Derivation · Full normalisation of even-parity wavefunctions
 > The normalization condition requires $\int_{-\infty}^\infty |\psi(x)|^2 dx = 1$. By symmetry:
@@ -438,7 +489,12 @@ $$\frac{G}{B} = e^{\kappa a}\cos(la) \implies G = B\cos(la)e^{\kappa a}.$$
 >    $$2G^2 \int_a^\infty e^{-2\kappa x}\,dx = 2G^2 \left[ -\frac{e^{-2\kappa x}}{2\kappa} \right]_a^\infty = G^2 \frac{e^{-2\kappa a}}{\kappa}.$$
 >
 > Substituting $G = B\cos(la)e^{\kappa a}$ into the exterior term:
-> $$G^2 \frac{e^{-2\kappa a}}{\kappa} = B^2 \cos^2(la) e^{2\kappa a} \frac{e^{-2\kappa a}}{\kappa} = B^2 \frac{\cos^2(la)}{\kappa}.$$
+> $$
+> \begin{aligned}
+> G^2 \frac{e^{-2\kappa a}}{\kappa}&=B^2 \cos^2(la) e^{2\kappa a} \frac{e^{-2\kappa a}}{\kappa}\\
+> &=B^2 \frac{\cos^2(la)}{\kappa}.
+> \end{aligned}
+> $$
 >
 > Adding both contributions:
 > $$B^2 \left[ a + \frac{\sin(2la)}{2l} + \frac{\cos^2(la)}{\kappa} \right] = 1.$$
@@ -490,7 +546,9 @@ $$\boxed{P_\mathrm{tunnel} = \frac{\frac{\cos^2(la)}{\kappa}}{a + \frac{\sin(2la
 We now apply our formulas to three concrete physical systems, using accurate physical constants (CODATA 2018: $\hbar = 1.05457 \times 10^{-34}\ \mathrm{J\cdot s}$, $m_e = 9.10938 \times 10^{-31}\ \mathrm{kg}$, $e = 1.60218 \times 10^{-19}\ \mathrm{C}$, $\hbar c = 197.327\ \mathrm{MeV\cdot fm}$).
 
 ### 1. Semiconductor Quantum Well ($\mathrm{GaAs}/\mathrm{Al}_{0.3}\mathrm{Ga}_{0.7}\mathrm{As}$)
-In a semiconductor heterostructure, electrons in the $\mathrm{GaAs}$ layer behave as quasiparticles with an effective conduction mass $m^* = 0.067\,m_e = 6.103 \times 10^{-32}$ kg due to the periodic crystal potential. The conduction band offset between $\mathrm{GaAs}$ and $\mathrm{Al}_{0.3}\mathrm{Ga}_{0.7}\mathrm{As}$ forms a finite well of depth $V_0 = 0.30$ eV. Consider a quantum well with width $2a = 10.0$ nm (half-width $a = 5.0$ nm).
+- In a semiconductor heterostructure, electrons in the $\mathrm{GaAs}$ layer behave as quasiparticles with an effective conduction mass $m^* = 0.067\,m_e = 6.103 \times 10^{-32}$ kg due to the periodic crystal potential.
+- The conduction band offset between $\mathrm{GaAs}$ and $\mathrm{Al}_{0.3}\mathrm{Ga}_{0.7}\mathrm{As}$ forms a finite well of depth $V_0 = 0.30$ eV.
+- Consider a quantum well with width $2a = 10.0$ nm (half-width $a = 5.0$ nm).
 
 1. **Well strength $z_0$:**
    $$z_0 = \frac{a}{\hbar}\sqrt{2m^* V_0} = \frac{5.0 \times 10^{-9}}{1.05457 \times 10^{-34}}\sqrt{2 \times (6.103 \times 10^{-32}) \times (0.30 \times 1.60218 \times 10^{-19})} = 3.6317.$$
@@ -573,7 +631,9 @@ Consider a free electron ($m = m_e$) trapped in a 1-D potential well of total wi
 <span class="scope-extra-book">extra · book</span> *Griffiths §2.5–§2.6 ([[Griffiths - Introduction to quantum mechanics.pdf#page=75|PDF pp. 75–78]]); Sakurai §2.5*
 
 > [!intuition] Zooming out: one family, three corners
-> Think of the $(a,V_0)$ plane. Going **up and to the right** (deep, wide, $z_0\to\infty$) you reach the rigid box; going **down and to the left** (shallow, narrow, $z_0\to0$) you reach the delta well, where only the area $\alpha=2V_0a$ matters. The finite well is the bridge: its three figures (levels, $\kappa a$, $|E|/(m\alpha^2/2\hbar^2)$) are in Figure QM7.6.
+> - Think of the $(a,V_0)$ plane.
+> - Going **up and to the right** (deep, wide, $z_0\to\infty$) you reach the rigid box; going **down and to the left** (shallow, narrow, $z_0\to0$) you reach the delta well, where only the area $\alpha=2V_0a$ matters.
+> - The finite well is the bridge: its three figures (levels, $\kappa a$, $|E|/(m\alpha^2/2\hbar^2)$) are in Figure QM7.6.
 
 The finite square well is the master potential that links together the rigid particle in a box, the contact Dirac delta potential, and continuum scattering theory.
 
@@ -622,7 +682,9 @@ $$V(x) \to -\alpha\,\delta(x).$$
 > $$T(E) = \left[ 1 + \frac{V_0^2}{4E(E+V_0)}\sin^2(2la) \right]^{-1}.$$
 > Whenever the well accommodates an integer number of half de Broglie wavelengths:
 > $$2la = n\pi \iff \sin(2la) = 0 \implies T(E) = 1.$$
-> At these specific energies, the quantum wave experiences **perfect, reflectionless transmission** through the well ($T=1$). This destructive interference of reflected waves at the front and back interfaces is the 1-D quantum analogue of an anti-reflective optical coating, and explains the **Ramsauer-Townsend effect** (the anomalous transparency of noble gas atoms to low-energy electrons). This directly previews the scattering and tunnelling phenomena of [[QM08 Quantum Tunnelling]].
+> - At these specific energies, the quantum wave experiences **perfect, reflectionless transmission** through the well ($T=1$).
+> - This destructive interference of reflected waves at the front and back interfaces is the 1-D quantum analogue of an anti-reflective optical coating, and explains the **Ramsauer-Townsend effect** (the anomalous transparency of noble gas atoms to low-energy electrons).
+> - This directly previews the scattering and tunnelling phenomena of [[QM08 Quantum Tunnelling]].
 
 ## 8. 🔵 Sakurai's momentum-space treatment (Sakurai §2.5)
 <span class="scope-extra-beyond">extra · beyond</span> *Sakurai and Napolitano §2.5 ([[modern-quantum-mechanics-3nbsped-9781108473224-1108473229_compress.pdf|Sakurai PDF]])*
@@ -737,7 +799,9 @@ $$f(z)\equiv\frac{\kappa}{k_0}=\sqrt{\frac{z_0^2}{z^2}-1},\qquad 0<z\le z_0.$$
 (Computed for $z_0=5$ in `scripts/qm07_numbers.py` and rescaled: $z_0f'$ and $z_0^2f''$ are functions of $u$ alone, which is why a single curve describes every well.)
 
 > [!connection] What the exact shape tells you about the spectrum
-> Because $f$ is monotonic and falls from $\infty$ to 0 while every branch of $\tan z$ or $-\cot z$ rises from 0 to $\infty$, **each branch contained in $(0,z_0)$ is crossed exactly once**. That proves "one state per $\pi/2$ of $z_0$", the alternation of parity and the formula $N=\lceil2z_0/\pi\rceil$ without drawing anything. The last partially-covered branch is crossed only if the falling curve has not yet reached zero where the branch starts, i.e. only if $z_0$ exceeds the zero of that branch: the zeros are at $0,\pi/2,\pi,\dots$ (even at $m\pi$, odd at $(2m+1)\pi/2$), which is the birth condition $z_0>m\pi/2$.
+> - Because $f$ is monotonic and falls from $\infty$ to 0 while every branch of $\tan z$ or $-\cot z$ rises from 0 to $\infty$, **each branch contained in $(0,z_0)$ is crossed exactly once**.
+> - That proves "one state per $\pi/2$ of $z_0$", the alternation of parity and the formula $N=\lceil2z_0/\pi\rceil$ without drawing anything.
+> - The last partially-covered branch is crossed only if the falling curve has not yet reached zero where the branch starts, i.e. only if $z_0$ exceeds the zero of that branch: the zeros are at $0,\pi/2,\pi,\dots$ (even at $m\pi$, odd at $(2m+1)\pi/2$), which is the birth condition $z_0>m\pi/2$.
 
 ## 11. $E>V_0$: scattering, transmission and resonances
 <span class="scope-taught">taught</span> *[[Finite_well.pdf#page=7|Finite_well.pdf pp.7–13]]* · <span class="scope-extra-book">extra · book</span> *Griffiths §2.6 (scattering), see also the short callout in §7*
@@ -770,7 +834,16 @@ $$\boxed{T=\frac{1}{1+\dfrac{(k^2-k_0^2)^2}{4k^2k_0^2}\sin^2(2k_0a)}=\frac{1}{1+
 (Lecture p.13 writes $(k^2-k_0^2)$ without the square in the first form; the next line, with $V_0^2$, is the correct one — `[verify]`: $k^2-k_0^2=-2mV_0/\hbar^2$ and $k^2k_0^2=(2m/\hbar^2)^2E(E-V_0)$ give $V_0^2/4E(E-V_0)$ only if the numerator is squared.)
 
 > [!derivation] Derivation · $T+R=1$ checked two ways
-> *Analytically:* $R=|B/A|^2=\dfrac{4(k^2-k_0^2)^2\sin^2(2k_0a)}{16k^2k_0^2+4(k^2-k_0^2)^2\sin^2(2k_0a)}$ (same denominator as $|F/A|^2$ above), so $T+R=\dfrac{16k^2k_0^2+4(k^2-k_0^2)^2\sin^2}{16k^2k_0^2+4(k^2-k_0^2)^2\sin^2}=1$. *Numerically:* solving the four matching equations directly (`scripts/qm07_numbers.py`) at $E/V_0=1.2,\,2.0,\,3.7$ gives $T=0.490219,\,0.888891,\,0.996468$ and $T+R=1.000000$ to six decimals, equal to the formula.
+> *Analytically:* $R=|B/A|^2=\dfrac{4(k^2-k_0^2)^2\sin^2(2k_0a)}{16k^2k_0^2+4(k^2-k_0^2)^2\sin^2(2k_0a)}$ (same denominator as $|F/A|^2$ above), so
+>
+> $$
+> \begin{aligned}
+> T+R&=\dfrac{16k^2k_0^2+4(k^2-k_0^2)^2\sin^2}{16k^2k_0^2+4(k^2-k_0^2)^2\sin^2}\\
+> &=1
+> \end{aligned}.
+> $$
+>
+> *Numerically:* solving the four matching equations directly (`scripts/qm07_numbers.py`) at $E/V_0=1.2,\,2.0,\,3.7$ gives $T=0.490219,\,0.888891,\,0.996468$ and $T+R=1.000000$ to six decimals, equal to the formula.
 
 > [!key] Resonances and threshold (lecture p.13)
 > * **$E\gg V_0$:** $V_0^2/4E(E-V_0)\to0$, so $T\to1$ (the well is invisible).
@@ -789,7 +862,14 @@ $$\boxed{T=\frac{1}{1+\dfrac{(k^2-k_0^2)^2}{4k^2k_0^2}\sin^2(2k_0a)}=\frac{1}{1+
 | $T$ for $z_0=5$ | 0.0131 | 0.3655 | 0.9683 | **1** | 0.8889 | 0.9829 | 0.9999 |
 
 > [!intuition] Why is there any reflection above a *lower* region? The optical-coating picture
-> At each edge the wave sees a sudden change of wavenumber ($k\leftrightarrow k_0$), exactly like light going from air into glass: a partial reflection of relative size $\big((k_0-k)/(k_0+k)\big)^2$ at **each** edge. The two reflected waves interfere. The two edge reflections have **opposite signs**. At the entry the wave goes from slow to fast ($k\to k_0$), at the exit from fast to slow ($k_0\to k$), and the reflection amplitude $(k_{\rm before}-k_{\rm after})/(k_{\rm before}+k_{\rm after})$ changes sign between the two. So if the round trip inside, $2\times2a$, is a whole number of wavelengths ($2k_0a=n\pi$), the extra path adds no phase and the two reflections cancel exactly: $T=1$. This is the same interference principle as an anti-reflection coating, but the arithmetic differs. A quarter-wave coating has *same*-sign reflections and needs half a wavelength of round trip; here the signs are opposite, so a whole wavelength is needed. In between they add and $T$ dips. The deeper the step ($V_0$ relative to $E$) the stronger the edge reflections and the deeper the dips. Real systems: electrons through a thin film or a noble-gas atom (the **Ramsauer–Townsend** dip is a 3-D, partial-wave effect, but the interference mechanism is this one), and Fabry–Pérot etalons in optics.
+> - At each edge the wave sees a sudden change of wavenumber ($k\leftrightarrow k_0$), exactly like light going from air into glass: a partial reflection of relative size $\big((k_0-k)/(k_0+k)\big)^2$ at **each** edge.
+> - The two reflected waves interfere. The two edge reflections have **opposite signs**.
+> - At the entry the wave goes from slow to fast ($k\to k_0$), at the exit from fast to slow ($k_0\to k$), and the reflection amplitude $(k_{\rm before}-k_{\rm after})/(k_{\rm before}+k_{\rm after})$ changes sign between the two.
+> - So if the round trip inside, $2\times2a$, is a whole number of wavelengths ($2k_0a=n\pi$), the extra path adds no phase and the two reflections cancel exactly: $T=1$.
+> - This is the same interference principle as an anti-reflection coating, but the arithmetic differs.
+> - A quarter-wave coating has *same*-sign reflections and needs half a wavelength of round trip; here the signs are opposite, so a whole wavelength is needed.
+> - In between they add and $T$ dips. The deeper the step ($V_0$ relative to $E$) the stronger the edge reflections and the deeper the dips.
+> - Real systems: electrons through a thin film or a noble-gas atom (the **Ramsauer–Townsend** dip is a 3-D, partial-wave effect, but the interference mechanism is this one), and Fabry–Pérot etalons in optics.
 
 > [!example] Numbers: an electron through a thin well
 > Take $2a=0.5$ nm (a few atoms) and $V_0=1$ eV. The resonance energies from the floor are $E_n=n^2\pi^2\hbar^2/2m(2a)^2=1.50,\,6.01,\,13.5\ \mathrm{eV}$ for $n=1,2,3$ ($1.50\,n^2$ eV); only those above $V_0=1$ eV count, so all three are resonances; at $E=6.01$ eV the electron crosses the well with 100 % transmission, while at the worst neighbouring energy the formula gives $T\ge1/(1+1/(4\cdot4\cdot3))=0.98$ near 4 eV, i.e. at most about 2 % reflection: with a weak step the resonances are shallow. (For $2a=0.2$ nm the first resonance moves to 9.40 eV.)
@@ -812,7 +892,9 @@ $$\boxed{T=\frac{1}{1+\dfrac{(k^2-k_0^2)^2}{4k^2k_0^2}\sin^2(2k_0a)}=\frac{1}{1+
 | $T+R=1$ | probability current conservation | §11 |
 
 > [!connection] Same mathematics elsewhere
-> *Optics:* Fabry–Pérot etalons and anti-reflection coatings (resonance = whole half-waves). *Semiconductors:* quantum wells (§6), resonant-tunnelling diodes (QM08). *Chemistry:* a particle-in-a-box fit of a conjugated chain overestimates the transition energies because the box ignores the leak ([[Inorganic Chemistry - Course Map]]). *Climate/waves:* trapped waves and leaky modes in waveguides (the same $\tan$/$\kappa$ matching, [[Waves - Course Map]]).
+> - *Optics:* Fabry–Pérot etalons and anti-reflection coatings (resonance = whole half-waves). *Semiconductors:* quantum wells (§6), resonant-tunnelling diodes (QM08).
+> - *Chemistry:* a particle-in-a-box fit of a conjugated chain overestimates the transition energies because the box ignores the leak ([[Inorganic Chemistry - Course Map]]).
+> - *Climate/waves:* trapped waves and leaky modes in waveguides (the same $\tan$/$\kappa$ matching, [[Waves - Course Map]]).
 
 ### Additional practice (lecture style)
 11. **Transmission.** For $z_0=5$ (lecture convention) find $T$ at $E=2V_0$.

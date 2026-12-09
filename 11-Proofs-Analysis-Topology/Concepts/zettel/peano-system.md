@@ -12,7 +12,12 @@ trust_tier: agent_written
 
 $$1 \notin \operatorname{Im}(s)$$
 
-$$s(m) = s(n) \implies m = n$$
+$$
+\begin{aligned}
+s(m)&=s(n) \implies m\\
+&=n
+\end{aligned}
+$$
 
 $$S \subseteq \mathbb{N}, 1 \in S, s(S) \subseteq S \implies S = \mathbb{N}$$
 

@@ -15,7 +15,12 @@ tags: [subject/climate, type/concept, taught, extra/book, extra/beyond, src/suha
 > 🟢 **taught:** PBL ≈ 1–2 km, friction terms $F_x,F_y$, free atmosphere vs near surface (22 Oct p8, 13–15) · 🟡 **extra book:** three-way balance and angle $\psi$ (W&H §7.2.5) · 🔵 **extra:** Ekman layer solution
 
 > [!definition] Definition
-> The **planetary boundary layer** is the lowest 1–2 km, where turbulent surface drag $\mathbf F$ matters. Above it (the **free atmosphere**) friction is negligible and the flow is nearly geostrophic. In the PBL the steady balance is **three-way**: $-\frac1\rho\nabla p+\text{Coriolis}+\mathbf F=0$.
+> - The **planetary boundary layer** is the lowest 1–2 km, where turbulent surface drag $\mathbf F$ matters. Above it (the **free atmosphere**) friction is negligible and the flow is nearly geostrophic.
+> - In the PBL the steady balance is **three-way**:
+>
+>   $$
+>   -\frac1\rho\nabla p+\text{Coriolis}+\mathbf F=0.
+>   $$
 
 > [!intuition] In one picture
 > Slide a rug across a rough floor: the layer touching the floor is dragged to a crawl and each layer above is slowed a little less. The lowest 1–2 km of the atmosphere is that rug: the ground drags the wind, and the wind ends up slower and leaning towards low pressure.

@@ -32,7 +32,9 @@ tags: [subject/eco-evo, type/concept, taught, extra/book, src/slides, src/book, 
 - Different questions live at different levels, which is why the course moves up the ladder: one population ([[EE02 Structured Population Models]], [[EE03 Population Dynamics and Chaos]]), two interacting populations ([[EE04 Competition and Invasions]], [[EE05 Predation]]), ecosystems ([[EE06 Eutrophication and Alternative Stable States]]).
 
 > [!extra-book]+ 🟡 Extra (book): two kinds of hierarchy
-> In an **integrated** hierarchy the lower units combine through interaction into a new higher unit (cells → tissue → organ). In an **aggregational** hierarchy such as the Linnaean ranks (species → genus → family) the higher category is just a classifier's grouping, with no new interacting whole. Only the first kind is a *level of organisation* in the sense of the slide (Mayr 1982).
+> - In an **integrated** hierarchy the lower units combine through interaction into a new higher unit (cells → tissue → organ).
+> - In an **aggregational** hierarchy such as the Linnaean ranks (species → genus → family) the higher category is just a classifier's grouping, with no new interacting whole.
+> - Only the first kind is a *level of organisation* in the sense of the slide (Mayr 1982).
 
 Used in: [[EE01 Introduction to Biology and Ecological Thinking]].
 Connections: the same scale-separation idea organises the atmosphere ([[Scales of Atmospheric Motion]]) and Earth's subsystems ([[Earth System]]).

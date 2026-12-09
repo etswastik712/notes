@@ -35,19 +35,33 @@ tags: [subject/diff-geometry, type/chapter, taught, extra/beyond, src/lecture-no
 ## 1. Subalgebras give subgroups (recap of Thm 19.26)
 <span class="scope-taught">taught</span> *[[DG31.pdf#page=1|DG31 p.1]]*
 
-If $\mathfrak h\subseteq\mathfrak g=\mathrm{Lie}(G)$ is a Lie subalgebra, $D_g=d(L_g)_e(\mathfrak h)$ defines a **left-invariant involutive distribution**; Frobenius gives a left-invariant foliation, and its leaf through $e$ is the unique connected Lie subgroup $H$ with $\mathrm{Lie}(H)=\mathfrak h$. So **{connected Lie subgroups of $G$} ↔ {Lie subalgebras of $\mathfrak g$}**, $H\mapsto\mathrm{Lie}(H)$, is a bijection ([[DM17 Foliations, Weakly Embedded Submanifolds and Lie Subgroups]] §6). Recall too ([[DG34.pdf#page=4|DG34 p.4]]): for a Lie subgroup $H$, $\mathfrak h=\{X\in\mathfrak g:\exp tX\in H\ \forall t\}$.
+- If $\mathfrak h\subseteq\mathfrak g=\mathrm{Lie}(G)$ is a Lie subalgebra, $D_g=d(L_g)_e(\mathfrak h)$ defines a **left-invariant involutive distribution**; Frobenius gives a left-invariant foliation, and its leaf through $e$ is the unique connected Lie subgroup $H$ with $\mathrm{Lie}(H)=\mathfrak h$.
+- So **{connected Lie subgroups of $G$} ↔ {Lie subalgebras of $\mathfrak g$}**, $H\mapsto\mathrm{Lie}(H)$, is a bijection ([[DM17 Foliations, Weakly Embedded Submanifolds and Lie Subgroups]] §6).
+- Recall too ([[DG34.pdf#page=4|DG34 p.4]]): for a Lie subgroup $H$,
+
+  $$
+  \mathfrak h=\{X\in\mathfrak g:\exp tX\in H\ \forall t\}.
+  $$
 
 ## 2. Infinitesimal generators of actions
 <span class="scope-taught">taught</span> *[[DG31.pdf#page=1|DG31 pp.1–4]]*
 
-**Flows as $\mathbb R$-actions.** A complete vector field $V$ on $M$ has a global flow $\theta:\mathbb R\times M\to M$, $\theta(t,p)=\gamma_p(t)$ (the integral curve from $p$): an $\mathbb R$-action whose infinitesimal generator is $V$: $\partial_t|_{t=0}\theta(t,p)=V_p$. Conversely, with $G=\mathbb R$, $\mathfrak g=\mathbb R$ (trivial bracket), a Lie algebra homomorphism $\hat\theta:\mathbb R\to\mathfrak X(M)$ with $\hat\theta(1)=V$ has $\hat\theta(x)=xV$, all complete if $V$ is: so there is an $\mathbb R$-action with infinitesimal generator $V$. For $X\in\mathrm{Lie}(G)$ (left-invariant), the flow is $\theta(t,p)=p\cdot\exp(tX)$ ($L_p$ carries integral curves from $e$ to integral curves from $p$).
+- **Flows as $\mathbb R$-actions.** A complete vector field $V$ on $M$ has a global flow $\theta:\mathbb R\times M\to M$, $\theta(t,p)=\gamma_p(t)$ (the integral curve from $p$): an $\mathbb R$-action whose infinitesimal generator is $V$:
+
+  $$
+  \partial_t|_{t=0}\theta(t,p)=V_p.
+  $$
+- Conversely, with $G=\mathbb R$, $\mathfrak g=\mathbb R$ (trivial bracket), a Lie algebra homomorphism $\hat\theta:\mathbb R\to\mathfrak X(M)$ with $\hat\theta(1)=V$ has $\hat\theta(x)=xV$, all complete if $V$ is: so there is an $\mathbb R$-action with infinitesimal generator $V$.
+- For $X\in\mathrm{Lie}(G)$ (left-invariant), the flow is $\theta(t,p)=p\cdot\exp(tX)$ ($L_p$ carries integral curves from $e$ to integral curves from $p$).
 
 > [!definition] Definition
 > **Definition.** For a smooth **right** action $\theta:M\times G\to M$, $(p,g)\mapsto p\cdot g$, and $X\in\mathrm{Lie}(G)$, the flow $\varphi(t,p)=p\cdot\exp(tX)$ is a flow ($\varphi(0,p)=p$; $\varphi(s+t,p)=(p\exp sX)\exp tX$ because $\theta$ is an action). Its infinitesimal generator
 > $$\hat X_p=\frac{d}{dt}\Big|_{t=0}p\cdot\exp(tX),\qquad\hat\theta(X):=\hat X .$$
 
 > [!theorem] Theorem 20.15 — $\hat\theta:\mathrm{Lie}(G)\to\mathfrak X(M)$ is a Lie algebra homomorphism
-> With the orbit map $\theta^{(p)}(g)=p\cdot g$: $d(\theta^{(p)})_e(X_e)=\frac d{dt}|_0\,p\exp tX=\hat X_p$, and $X$ and $\hat X$ are **$\theta^{(p)}$-related**: $d(\theta^{(p)})_g(X_g)=d(\theta^{(p)}\circ L_g)_e(X_e)=d(\theta^{(p\cdot g)})_e(X_e)=\hat X_{p\cdot g}$ (since $\theta^{(p)}\circ L_g=\theta^{(p\cdot g)}$). **Linear:** $\hat\theta(aX+bY)_p=d(\theta^{(p)})_e(aX_e+bY_e)$. **Brackets:** related fields have related brackets, so $[\hat X,\hat Y]_p=d(\theta^{(p)})_e([X,Y]_e)=\widehat{[X,Y]}_p$ ([[DM10 Vector Fields and Lie Brackets]]). (HW11 Q1 asks for the relatedness; "this is worked out in the notes".)
+> - With the orbit map $\theta^{(p)}(g)=p\cdot g$: $d(\theta^{(p)})_e(X_e)=\frac d{dt}|_0\,p\exp tX=\hat X_p$, and $X$ and $\hat X$ are **$\theta^{(p)}$-related**: $d(\theta^{(p)})_g(X_g)=d(\theta^{(p)}\circ L_g)_e(X_e)=d(\theta^{(p\cdot g)})_e(X_e)=\hat X_{p\cdot g}$ (since $\theta^{(p)}\circ L_g=\theta^{(p\cdot g)}$).
+> - **Linear:** $\hat\theta(aX+bY)_p=d(\theta^{(p)})_e(aX_e+bY_e)$.
+> - **Brackets:** related fields have related brackets, so $[\hat X,\hat Y]_p=d(\theta^{(p)})_e([X,Y]_e)=\widehat{[X,Y]}_p$ ([[DM10 Vector Fields and Lie Brackets]]). (HW11 Q1 asks for the relatedness; "this is worked out in the notes".)
 
 Any Lie algebra homomorphism $\hat\theta:\mathfrak g\to\mathfrak X(M)$ is called a (right) **$\mathfrak g$-action**; it is **complete** if every $\hat\theta(X)$ is a complete vector field.
 
@@ -58,13 +72,17 @@ Any Lie algebra homomorphism $\hat\theta:\mathfrak g\to\mathfrak X(M)$ is called
 ## 3. Simply connected groups and covers
 <span class="scope-taught">taught</span> *[[DG32.pdf#page=1|DG32 p.1]]*
 
-$X$ is **simply connected** if connected and every loop $\alpha:S^1\to X$ is homotopic to a constant ($H:S^1\times I\to X$, $H(\cdot,0)=\alpha$, $H(\cdot,1)$ constant) ([[PA15 Covering Spaces and the Fundamental Group]]). Every connected Lie group $G$ has a **unique simply connected Lie group $\tilde G$** with a surjective Lie group homomorphism $p:\tilde G\to G$ that is a covering map (each $g$ has an open $U\ni g$ with $p^{-1}(U)=\bigsqcup V_\alpha$, $p|_{V_\alpha}$ a diffeomorphism). If $G$ is already simply connected, any such $p$ is a diffeomorphism.
+- $X$ is **simply connected** if connected and every loop $\alpha:S^1\to X$ is homotopic to a constant ($H:S^1\times I\to X$, $H(\cdot,0)=\alpha$, $H(\cdot,1)$ constant) ([[PA15 Covering Spaces and the Fundamental Group]]).
+- Every connected Lie group $G$ has a **unique simply connected Lie group $\tilde G$** with a surjective Lie group homomorphism $p:\tilde G\to G$ that is a covering map (each $g$ has an open $U\ni g$ with $p^{-1}(U)=\bigsqcup V_\alpha$, $p|_{V_\alpha}$ a diffeomorphism).
+- If $G$ is already simply connected, any such $p$ is a diffeomorphism.
 
 ## 4. The Lie correspondence
 <span class="scope-taught">taught</span> *[[DG32.pdf#page=2|DG32 pp.2–4]], [[DG33.pdf#page=1|DG33 pp.1–2]]*
 
 $$\delta:\{\text{simply connected Lie groups}\}/\!\cong\ \longrightarrow\ \{\text{finite-dimensional Lie algebras}\}/\!\cong,\qquad G\mapsto\mathrm{Lie}(G),$$
-is a **bijection**. **Well defined**: $\mathrm{Lie}(G)\cong T_eG$ is finite-dimensional, and $G_1\cong G_2\Rightarrow\mathfrak g_1\cong\mathfrak g_2$ by functoriality ($(\beta\circ\alpha)_*=\beta_*\alpha_*$, $(\mathrm{id})_*=\mathrm{id}$). Simple connectivity is essential: $\mathrm{Lie}(\mathbb R)\cong\mathrm{Lie}(S^1)\cong\mathbb R$ but $\mathbb R\not\cong S^1$.
+- is a **bijection**.
+- **Well defined**: $\mathrm{Lie}(G)\cong T_eG$ is finite-dimensional, and $G_1\cong G_2\Rightarrow\mathfrak g_1\cong\mathfrak g_2$ by functoriality ($(\beta\circ\alpha)_*=\beta_*\alpha_*$, $(\mathrm{id})_*=\mathrm{id}$).
+- Simple connectivity is essential: $\mathrm{Lie}(\mathbb R)\cong\mathrm{Lie}(S^1)\cong\mathbb R$ but $\mathbb R\not\cong S^1$.
 
 > [!theorem] Theorem 20.19 — homomorphisms integrate
 > $G$ simply connected, $H$ any Lie group, $\varphi:\mathfrak g\to\mathfrak h$ a Lie algebra homomorphism. Then there is a **unique** Lie group homomorphism $\Phi:G\to H$ with $\Phi_*=\varphi$.
@@ -89,7 +107,14 @@ is a **bijection**. **Well defined**: $\mathrm{Lie}(G)\cong T_eG$ is finite-dime
 3. $\mathrm{ad}:\mathfrak g\to\mathfrak{gl}(\mathfrak g)$, $\mathrm{ad}(X)Y=[X,Y]$, a Lie algebra homomorphism (the Jacobi identity; HW11 Q2): the **adjoint representation of $\mathfrak g$**.
 
 > [!theorem] Theorem 20.27 — $\mathrm{Ad}_*=\mathrm{ad}$
-> $(\mathrm{Ad}_*X)(Y)_e=\frac d{dt}|_0\big(\mathrm{Ad}(\exp tX)Y\big)_e$. Since $\mathrm{Ad}(g)=(C_g)_*=(R_{g^{-1}}\circ L_g)_*$ and $Y$ is left-invariant, $(\mathrm{Ad}(\exp tX)Y)_e=d(R_{\exp(-tX)})(Y_{\exp tX})$. The flow of $X$ is $\theta_t(g)=g\exp tX=R_{\exp tX}(g)$, so this is $d(\theta_{-t})(Y_{\theta_t(e)})$, whose $t$-derivative at 0 is the **Lie derivative** $(\mathcal L_XY)_e=[X,Y]_e$ ([[DM13 Lie Derivatives and Commuting Vector Fields]]). Hence $\mathrm{Ad}_*X=\mathrm{ad}X$.
+> - $(\mathrm{Ad}_*X)(Y)_e=\frac d{dt}|_0\big(\mathrm{Ad}(\exp tX)Y\big)_e$.
+> - Since $\mathrm{Ad}(g)=(C_g)_*=(R_{g^{-1}}\circ L_g)_*$ and $Y$ is left-invariant,
+>
+>   $$
+>   (\mathrm{Ad}(\exp tX)Y)_e=d(R_{\exp(-tX)})(Y_{\exp tX}).
+>   $$
+> - The flow of $X$ is $\theta_t(g)=g\exp tX=R_{\exp tX}(g)$, so this is $d(\theta_{-t})(Y_{\theta_t(e)})$, whose $t$-derivative at 0 is the **Lie derivative** $(\mathcal L_XY)_e=[X,Y]_e$ ([[DM13 Lie Derivatives and Commuting Vector Fields]]).
+> - Hence $\mathrm{Ad}_*X=\mathrm{ad}X$.
 
 Combined with naturality of $\exp$ for homomorphisms ([[DM14 One-Parameter Subgroups and the Exponential Map]]): $\exp(\mathrm{Ad}(g)Y)=C_g(\exp Y)$ and $\mathrm{Ad}(\exp X)=e^{\mathrm{ad}X}=\sum_k\frac1{k!}(\mathrm{ad}X)^k$.
 

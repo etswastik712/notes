@@ -43,7 +43,9 @@ tags: [subject/qm, type/chapter, taught, extra/book, extra/beyond, src/lecture-n
 > - say where non-relativistic quantum mechanics stops being valid ($\Delta x\sim\hbar/mc$) and find that length by dimensional analysis.
 
 > [!intuition] The one-sentence story
-> A beam of electrons makes discrete flashes but arrives with a wave's statistics, so we stop predicting single arrivals and predict **probabilities from a wave amplitude**. A wave that is narrow in space needs many wavelengths, and wavelength is momentum: so **knowing where means not knowing how fast**. Everything in the course follows from taking that seriously.
+> - A beam of electrons makes discrete flashes but arrives with a wave's statistics, so we stop predicting single arrivals and predict **probabilities from a wave amplitude**.
+> - A wave that is narrow in space needs many wavelengths, and wavelength is momentum: so **knowing where means not knowing how fast**.
+> - Everything in the course follows from taking that seriously.
 
 <!-- intuition-v1 -->
 ```mermaid
@@ -61,9 +63,13 @@ flowchart LR
 <span class="scope-taught">taught</span> *WU §1–2 ([[PH2113_Wavefunction_to_Uncertainty (1).pdf#page=1|p.1]])*
 
 > [!intuition] Single outcomes are random, the pattern is not
-> Each electron lands as one dot at a place you cannot predict; after thousands of dots the stripes of a wave are there. The wave does not tell you *where this electron goes*, it tells you *how likely each place is*. That is the whole meaning of $|\psi|^2$.
+> - Each electron lands as one dot at a place you cannot predict; after thousands of dots the stripes of a wave are there.
+> - The wave does not tell you *where this electron goes*, it tells you *how likely each place is*. That is the whole meaning of $|\psi|^2$.
 
-Send electrons one at a time through two narrow slits. Each electron produces **one localised flash** on the screen; nothing about a single arrival looks like a wave. But as flashes accumulate they build an interference pattern, and there are positions where electrons **never** arrive even though each slit alone would send electrons there (Fig. QM1.1). Suppose each electron really went through slit A or slit B. Then the electrons on the screen would be two groups added together, and the probability of arriving at any point would be $P_A+P_B$. That is at least $P_A$, so it cannot vanish where slit A alone sends electrons. The zeros rule out "A or B" as a description of each electron, and leave two facts that a theory must hold together:
+- Send electrons one at a time through two narrow slits. Each electron produces **one localised flash** on the screen; nothing about a single arrival looks like a wave.
+- But as flashes accumulate they build an interference pattern, and there are positions where electrons **never** arrive even though each slit alone would send electrons there (Fig. QM1.1).
+- Suppose each electron really went through slit A or slit B. Then the electrons on the screen would be two groups added together, and the probability of arriving at any point would be $P_A+P_B$.
+- That is at least $P_A$, so it cannot vanish where slit A alone sends electrons. The zeros rule out "A or B" as a description of each electron, and leave two facts that a theory must hold together:
 
 - arrival is **discrete** (flashes), and
 - the statistics are those of a **wave** (cancellation).
@@ -83,7 +89,9 @@ The last term is the **interference term**. Where $\psi_A+\psi_B=0$ the probabil
 *Figure QM1.1. A: two-slit probability density when amplitudes add (blue) and the wrong answer if probabilities were added (orange); circles mark the exact zeros. B: the same density sampled one electron at a time (my simulation, drawn from $|\psi_A+\psi_B|^2$): single flashes look random, the pattern emerges with numbers.*
 
 > [!example] A number
-> At one screen point the slits give amplitudes of equal size, $|\psi_A|^2=|\psi_B|^2=0.20$, with a phase difference $\delta$. Then $P=0.40\,(1+\cos\delta)$: $0.80$ at $\delta=0$ (bright), $0.40$ at $\delta=\pi/2$ (the no-interference value), and $0$ at $\delta=\pi$ (dark). Adding probabilities would give $0.40$ everywhere.
+> - At one screen point the slits give amplitudes of equal size, $|\psi_A|^2=|\psi_B|^2=0.20$, with a phase difference $\delta$.
+> - Then $P=0.40\,(1+\cos\delta)$: $0.80$ at $\delta=0$ (bright), $0.40$ at $\delta=\pi/2$ (the no-interference value), and $0$ at $\delta=\pi$ (dark).
+> - Adding probabilities would give $0.40$ everywhere.
 
 > [!pitfall] Which-path detectors
 > A detector at one slit destroys the fringes because the two paths become distinguishable (the detector states are orthogonal and the cross term vanishes), **not** because anyone looks. Treat this as background; the lecture notes use the double slit only to motivate $|\psi|^2$.
@@ -92,7 +100,8 @@ The last term is the **interference term**. Where $\psi_A+\psi_B=0$ the probabil
 <span class="scope-taught">taught</span> *WU §3–5 ([[PH2113_Wavefunction_to_Uncertainty (1).pdf#page=1|pp.1–2]])*
 
 > [!intuition] Why a complex number
-> To make fringes the amplitudes from two slits must be able to **cancel**. Adding two real positive numbers can't; adding two complex numbers with opposite phase can. The phase is invisible in one slit and decisive when two paths meet.
+> - To make fringes the amplitudes from two slits must be able to **cancel**. Adding two real positive numbers can't; adding two complex numbers with opposite phase can.
+> - The phase is invisible in one slit and decisive when two paths meet.
 
 Try the simplest wave, $\psi(x)=A\cos kx$ with $k=2\pi/\lambda$. Through de Broglie, $p=h/\lambda=\hbar k$, so one $k$ is one momentum.
 
@@ -100,7 +109,8 @@ Try the simplest wave, $\psi(x)=A\cos kx$ with $k=2\pi/\lambda$. Through de Brog
 - **Not normalisable.** $\int A^2\cos^2kx\,\mathrm dx$ diverges, so $A$ cannot be fixed.
 - **Not one momentum.** $\cos kx=\tfrac12(e^{ikx}+e^{-ikx})$ is an equal mixture of $+\hbar k$ and $-\hbar k$ (a standing wave), not a particle moving one way.
 
-To describe motion in one direction use the **complex** travelling wave $e^{i(kx-\omega t)}$. A complex $\psi$ is therefore not measurable; the measurable quantity is the real, non-negative $P=|\psi|^2=\psi^*\psi$. The **magnitude** gives the probability, the **phase** shows up only when two waves add (it is exactly what produces interference).
+- To describe motion in one direction use the **complex** travelling wave $e^{i(kx-\omega t)}$. A complex $\psi$ is therefore not measurable; the measurable quantity is the real, non-negative $P=|\psi|^2=\psi^*\psi$.
+- The **magnitude** gives the probability, the **phase** shows up only when two waves add (it is exactly what produces interference).
 
 ### The free particle
 For $\psi=Ae^{i(kx-\omega t)}$ with definite momentum $\hbar k$ and energy $\hbar\omega$,
@@ -124,12 +134,15 @@ $$\Delta p\approx p\sin\theta=\frac h\lambda\cdot\frac\lambda a=\frac ha,\qquad 
 (The product comes out as $h$ rather than $\hbar/2$ because $a$ and $p\sin\theta$ are rough full widths, not standard deviations. The estimate fixes the order of magnitude, not the constant.) Narrowing the slit sharpens position and widens the pattern. A plane wave went in, and something with a **peak** came out: a peak cannot be a single plane wave.
 
 > [!example] Numbers ($\hbar$, $h$ from CODATA)
-> Electrons accelerated through 100 V have $\lambda=h/\sqrt{2m_eeV}=0.1226$ nm. Through a slit $a=1\ \mu$m, $\sin\theta=\lambda/a=1.2\times10^{-4}$ rad, and $\Delta p\sim h/a=6.6\times10^{-28}$ kg m s$^{-1}$. Halve the slit and the spread doubles.
+> - Electrons accelerated through 100 V have $\lambda=h/\sqrt{2m_eeV}=0.1226$ nm. Through a slit $a=1\ \mu$m, $\sin\theta=\lambda/a=1.2\times10^{-4}$ rad, and $\Delta p\sim h/a=6.6\times10^{-28}$ kg m s$^{-1}$.
+> - Halve the slit and the spread doubles.
 
 ### 3.2 Superposing waves makes cancellation
 Add two plane waves of equal amplitude and wavenumbers $k_1,k_2$. With $\bar k=(k_1+k_2)/2$ and $\Delta k=k_1-k_2$,
 $$\psi=e^{ik_1x}+e^{ik_2x}=2\cos\!\Big(\frac{\Delta k\,x}{2}\Big)e^{i\bar kx},$$
-a carrier $e^{i\bar kx}$ times an envelope that is exactly zero at $x_n=(2n+1)\pi/\Delta k$. Each wave alone is spread over all space, yet together they have regions of **no probability**. The larger $\Delta k$, the closer the zeros (spacing $2\pi/\Delta k$). Adding more waves kills the surviving humps: **to localise a particle, superpose many $k$ so that they cancel everywhere except in a small region.**
+- a carrier $e^{i\bar kx}$ times an envelope that is exactly zero at $x_n=(2n+1)\pi/\Delta k$. Each wave alone is spread over all space, yet together they have regions of **no probability**.
+- The larger $\Delta k$, the closer the zeros (spacing $2\pi/\Delta k$).
+- Adding more waves kills the surviving humps: **to localise a particle, superpose many $k$ so that they cancel everywhere except in a small region.**
 
 ### 3.3 All $k$ with equal weight: the delta function
 <span class="scope-extra-beyond">extra · beyond</span> *the finite-band step is my arithmetic; the lecture states the limit*
@@ -159,7 +172,13 @@ $$\psi(x)=(2\pi\sigma^2)^{-1/4}\exp\!\Big(-\frac{x^2}{4\sigma^2}\Big).$$
 >
 > **Momentum space.** Using $\int e^{-ax^2+bx}\,\mathrm dx=\sqrt{\pi/a}\;e^{b^2/4a}$ with $a=1/4\sigma^2$ and $b=-ik$,
 > $$\tilde\psi(k)=\frac{(2\pi\sigma^2)^{-1/4}}{\sqrt{2\pi}}\sqrt{4\pi\sigma^2}\;e^{-\sigma^2k^2}=\Big(\frac{2\sigma^2}{\pi}\Big)^{1/4}e^{-\sigma^2k^2}.$$
-> So $|\tilde\psi|^2\propto e^{-2\sigma^2k^2}$, a Gaussian of variance $1/4\sigma^2$: $\Delta k=1/2\sigma$.
+> So $|\tilde\psi|^2\propto e^{-2\sigma^2k^2}$, and the coefficient of $k^2$ fixes the width. Comparing with a probability density $e^{-k^2/(2s^2)}$ gives
+> $$
+> \frac{1}{2s^2}=2\sigma^2
+> \ \Longrightarrow\ 1=4\sigma^2s^2
+> \ \Longrightarrow\ \Delta k=s=\frac{1}{2\sigma}.
+> $$
+> Taking the positive root uses the definition of a standard deviation. Squaring the amplitude before identifying the variance is what produces the factor of two.
 >
 > **Product.** $\sigma$ cancels:
 > $$\Delta x\,\Delta k=\sigma\cdot\frac1{2\sigma}=\frac12 .$$
@@ -176,16 +195,19 @@ and the **Gaussian is the minimum-bandwidth shape**. This is a theorem about Fou
 <span class="scope-taught">taught</span> *L7 §4–5 ([[PH2113_Lecture6-7.pdf#page=2|pp.2–3]]); L8 §1 ([[PH2113_Lecture8_Uncertainty_Wavefunctions_Schrodinger (1).pdf#page=1|p.1]])*
 
 > [!intuition] $\Delta x\,\Delta p\ge\hbar/2$ is a fact about waves, not about clumsy instruments
-> Any wave packet, water or sound included, has $\Delta x\,\Delta k\ge\tfrac12$. Quantum mechanics only adds $p=\hbar k$. The 'uncertainty' is that the particle simply has no sharper pair of values.
+> - Any wave packet, water or sound included, has $\Delta x\,\Delta k\ge\tfrac12$. Quantum mechanics only adds $p=\hbar k$.
+> - The 'uncertainty' is that the particle simply has no sharper pair of values.
 
-Classical physics offers two ideal pictures of matter. A **particle** follows a trajectory, so $x(t)$ and $p(t)$ can be specified together ($\Delta x\,\Delta p$ can be $0$). A **wave** is extended and built from a range of wavenumbers, so it obeys $\Delta x\,\Delta k\gtrsim1$. Quantum matter fits neither column: individual detections are localised, yet the state shows diffraction and interference.
+- Classical physics offers two ideal pictures of matter. A **particle** follows a trajectory, so $x(t)$ and $p(t)$ can be specified together ($\Delta x\,\Delta p$ can be $0$).
+- A **wave** is extended and built from a range of wavenumbers, so it obeys $\Delta x\,\Delta k\gtrsim1$. Quantum matter fits neither column: individual detections are localised, yet the state shows diffraction and interference.
 
 The missing ingredient is not only $p=\hbar k$; it is reading the Fourier coefficients **as quantum amplitudes**. With $p=\hbar k$ we get $\Delta p=\hbar\,\Delta k$ and
 $$\boxed{\ \Delta x\,\Delta p=\hbar\,(\Delta x\,\Delta k)\ \ge\ \frac\hbar2\ }$$
 where $\Delta x,\Delta p$ are the standard deviations of the outcomes of position and momentum measurements on **identically prepared** systems.
 
 > [!key] What the relation means
-> It is **not** about clumsy instruments. The state itself cannot have both an arbitrarily narrow position distribution and an arbitrarily narrow momentum distribution. Two measurements on two copies of one state give two broad distributions; the product of their widths is at least $\hbar/2$.
+> - It is **not** about clumsy instruments. The state itself cannot have both an arbitrarily narrow position distribution and an arbitrarily narrow momentum distribution.
+> - Two measurements on two copies of one state give two broad distributions; the product of their widths is at least $\hbar/2$.
 
 > [!example] Two scales (numbers recomputed)
 > - **A tennis ball** (57 g) localised to 1 mm: $\Delta v\gtrsim\hbar/2m\Delta x=9\times10^{-31}$ m s$^{-1}$: far beyond any practical relevance.
@@ -201,7 +223,8 @@ where $\Delta x,\Delta p$ are the standard deviations of the outcomes of positio
 
 Confine an electron to a region of size $r$ around a proton. Its momentum spread is at least of order $\hbar/r$, so its kinetic energy is of order $\Delta p^2/2m_e$:
 $$E(r)\sim\frac{\hbar^2}{2m_er^2}-\frac{e^2}{4\pi\varepsilon_0r}.$$
-The Coulomb term pulls the electron in; the uncertainty term pushes it out. Classically the electron would fall to $r=0$ and radiate away infinite energy. Quantum mechanically squeezing $r$ raises the kinetic energy as $1/r^2$, **faster** than the potential falls as $1/r$: the atom is **stable** and has a definite size.
+- The Coulomb term pulls the electron in; the uncertainty term pushes it out. Classically the electron would fall to $r=0$ and radiate away infinite energy.
+- Quantum mechanically squeezing $r$ raises the kinetic energy as $1/r^2$, **faster** than the potential falls as $1/r$: the atom is **stable** and has a definite size.
 
 > [!derivation] Derivation · Minimising $E(r)$
 > $$\frac{\mathrm dE}{\mathrm dr}=-\frac{\hbar^2}{m_er^3}+\frac{e^2}{4\pi\varepsilon_0r^2}=0\ \Longrightarrow\ r_{\min}=\frac{4\pi\varepsilon_0\hbar^2}{m_ee^2}\equiv a_0,\qquad E_{\min}=-\frac{\hbar^2}{2m_ea_0^2}=-\frac{m_ee^4}{2(4\pi\varepsilon_0)^2\hbar^2}.$$
@@ -211,15 +234,20 @@ The Coulomb term pulls the electron in; the uncertainty term pushes it out. Clas
 *Figure QM1.3. A: confinement energy against the Coulomb energy for hydrogen. B: the same argument with $\Delta p=\hbar/2r$ instead of $\hbar/r$ gives $r=a_0/4$ and $-54.4$ eV: the scaling survives, the prefactor does not.*
 
 > [!pitfall] Trust the scaling, not the prefactor
-> The estimate used the **characteristic** momentum $p\sim\hbar/r$, not the strict bound $\Delta p\ge\hbar/2r$. With the strict value the minimum moves to $a_0/4$ and $-54.4$ eV (Fig. QM1.3B). The argument robustly gives how $r$ and $E$ scale with $m$, $e$ and $\hbar$ ($a_0\propto\hbar^2/me^2$, $E\propto me^4/\hbar^2$); the exact numerical agreement here is a **happy accident** of the Coulomb problem. The true ground-state energy and wavefunction come from the Schrödinger equation ([[QM02 The Schrodinger Equation and Stationary States]]).
+> - The estimate used the **characteristic** momentum $p\sim\hbar/r$, not the strict bound $\Delta p\ge\hbar/2r$. With the strict value the minimum moves to $a_0/4$ and $-54.4$ eV (Fig. QM1.3B).
+> - The argument robustly gives how $r$ and $E$ scale with $m$, $e$ and $\hbar$ ($a_0\propto\hbar^2/me^2$, $E\propto me^4/\hbar^2$); the exact numerical agreement here is a **happy accident** of the Coulomb problem.
+> - The true ground-state energy and wavefunction come from the Schrödinger equation ([[QM02 The Schrodinger Equation and Stationary States]]).
 
 > [!extra-beyond]- 🔵 Extra (beyond): the general result and the hydrogen-like ions
-> Any energy of the form $E(r)=A/r^2-B/r$ has its minimum at $r=2A/B$ with $E=-B^2/4A$. For the nucleus of charge $Ze$, $B\to Ze^2/4\pi\varepsilon_0$, so $r_{\min}=a_0/Z$ and $E=-Z^2\times13.6$ eV: He$^+$ gives $r=0.265$ Å and $-54.4$ eV, which is the **exact** He$^+$ ground-state energy; Li$^{2+}$ gives $-122.4$ eV. The agreement is again special to Coulomb.
+> - Any energy of the form $E(r)=A/r^2-B/r$ has its minimum at $r=2A/B$ with $E=-B^2/4A$.
+> - For the nucleus of charge $Ze$, $B\to Ze^2/4\pi\varepsilon_0$, so $r_{\min}=a_0/Z$ and $E=-Z^2\times13.6$ eV: He$^+$ gives $r=0.265$ Å and $-54.4$ eV, which is the **exact** He$^+$ ground-state energy; Li$^{2+}$ gives $-122.4$ eV.
+> - The agreement is again special to Coulomb.
 
 ## 7. Where the theory stops: the Compton scale
 <span class="scope-taught">taught</span> *L8 §2 ([[PH2113_Lecture8_Uncertainty_Wavefunctions_Schrodinger (1).pdf#page=2|p.2]])*
 
-Localising a particle to $\Delta x$ needs $\Delta p\sim\hbar/\Delta x$. When $\Delta x\sim\hbar/mc$, $\Delta p\sim mc$ and relativistic effects can no longer be neglected. The course stays in the **non-relativistic regime**, where momenta are $\ll mc$.
+- Localising a particle to $\Delta x$ needs $\Delta p\sim\hbar/\Delta x$. When $\Delta x\sim\hbar/mc$, $\Delta p\sim mc$ and relativistic effects can no longer be neglected.
+- The course stays in the **non-relativistic regime**, where momenta are $\ll mc$.
 
 > [!derivation] Derivation · Dimensional analysis picks the length
 > A length $\ell=\hbar^ac^bm^d$ built from $[\hbar]=\mathrm{kg\,m^2\,s^{-1}}$, $[c]=\mathrm{m\,s^{-1}}$, $[m]=\mathrm{kg}$ needs matching powers of kg, m and s separately:
@@ -237,21 +265,33 @@ Localising a particle to $\Delta x$ needs $\Delta p\sim\hbar/\Delta x$. When $\D
 <span class="scope-taught">taught (inferred)</span> *the earlier lectures are not in the folder; Lecture 8 refers to the Compton wavelength "introduced earlier". Source for the derivations: the AI monograph `gemqphyprems2.pdf` §2–3, which I re-derived and checked.*
 
 > [!verify] Missing lectures
-> Lectures 1–5 (the empirical background) are not in the folder. The following is the standard content the later notes rely on. Check with the instructor which derivations were done in class.
+> - Lectures 1–5 (the empirical background) are not in the folder. The following is the standard content the later notes rely on.
+> - Check with the instructor which derivations were done in class.
 
 **Photon momentum.** Light of wavelength $\lambda$ carries energy $E=h\nu=hc/\lambda$ and momentum $p=h/\lambda=E/c$. The photoelectric effect showed the quantised energy; **Compton scattering (1923)** showed the localised momentum.
 
 > [!derivation] Derivation · Compton shift from four-momentum conservation
 > A photon of wavelength $\lambda$ scatters from an electron at rest through an angle $\theta$, leaving with $\lambda'$. Let $P_\gamma,P_\gamma'$ be the photon four-momenta and $P_e,P_e'$ the electron's, with $P_e=(m_ec,0)$. From $P_\gamma+P_e=P_\gamma'+P_e'$,
-> $$(P_e')^2=(P_\gamma-P_\gamma'+P_e)^2\ \Longrightarrow\ P_e\!\cdot\!(P_\gamma-P_\gamma')=P_\gamma\!\cdot\!P_\gamma'$$
+> $$
+> \begin{aligned}
+> (P_e')^2&=(P_\gamma-P_\gamma'+P_e)^2\ \Longrightarrow\ P_e\!\cdot\!(P_\gamma-P_\gamma')\\
+> &=P_\gamma\!\cdot\!P_\gamma'
+> \end{aligned}
+> $$
 > (using $P_\gamma^2=P_\gamma'^2=0$ and $P_e^2=P_e'^2=m_e^2c^2$). Evaluating: left side $=m_e(E_\gamma-E_\gamma')=m_ehc\,\dfrac{\lambda'-\lambda}{\lambda\lambda'}$; right side $=\dfrac{h^2}{\lambda\lambda'}(1-\cos\theta)$. Hence
 > $$\boxed{\ \lambda'-\lambda=\frac h{m_ec}\,(1-\cos\theta)=\lambda_C(1-\cos\theta)\ },\qquad\lambda_C=\frac h{m_ec}=2.426\ \mathrm{pm}.$$
-> **Numbers:** the shift is $1.213$ pm at $60^\circ$, $2.426$ pm at $90^\circ$ and at most $4.853$ pm (backscatter, $180^\circ$). Mo K$\alpha$ X-rays ($\lambda=71.1$ pm, $17.44$ keV) scattered at $90^\circ$ come out at $73.53$ pm ($16.86$ keV), a $3.4\%$ shift, and the electron recoils with $575$ eV. A classical (Thomson) picture predicts **no** shift.
+> - **Numbers:** the shift is $1.213$ pm at $60^\circ$, $2.426$ pm at $90^\circ$ and at most $4.853$ pm (backscatter, $180^\circ$).
+> - Mo K$\alpha$ X-rays ($\lambda=71.1$ pm, $17.44$ keV) scattered at $90^\circ$ come out at $73.53$ pm ($16.86$ keV), a $3.4\%$ shift, and the electron recoils with $575$ eV.
+> - A classical (Thomson) picture predicts **no** shift.
 
-**Matter waves.** De Broglie (1924) turned the relation round: a particle of momentum $p$ has wavelength $\lambda=h/p$, i.e. $p=\hbar k$. Davisson and Germer (1927) saw electrons diffract from a nickel crystal; at 54 V the formula gives $\lambda=0.167$ nm, within about 1% of the quoted $0.165$ nm. A baseball (0.145 kg, 40 m s$^{-1}$) has $\lambda=1.1\times10^{-34}$ m: wave effects are unobservable.
+- **Matter waves.** De Broglie (1924) turned the relation round: a particle of momentum $p$ has wavelength $\lambda=h/p$, i.e. $p=\hbar k$.
+- Davisson and Germer (1927) saw electrons diffract from a nickel crystal; at 54 V the formula gives $\lambda=0.167$ nm, within about 1% of the quoted $0.165$ nm.
+- A baseball (0.145 kg, 40 m s$^{-1}$) has $\lambda=1.1\times10^{-34}$ m: wave effects are unobservable.
 
 > [!extra-book]- 🟡 Extra (book): phase and group velocity of a matter wave
-> For a free particle $E=p^2/2m$ gives $\omega(k)=\hbar k^2/2m$. The **phase velocity** is $\omega/k=\hbar k/2m=\tfrac12v_{\text{classical}}$, but the **group velocity** (the speed of the envelope, i.e. of the probability) is $\mathrm d\omega/\mathrm dk=\hbar k_0/m=v_{\text{classical}}$. So a packet moves at the classical speed; the phase ripples inside it move at half that. (Source: AI monograph §3.3; derivation re-checked.)
+> - For a free particle $E=p^2/2m$ gives $\omega(k)=\hbar k^2/2m$.
+> - The **phase velocity** is $\omega/k=\hbar k/2m=\tfrac12v_{\text{classical}}$, but the **group velocity** (the speed of the envelope, i.e. of the probability) is $\mathrm d\omega/\mathrm dk=\hbar k_0/m=v_{\text{classical}}$.
+> - So a packet moves at the classical speed; the phase ripples inside it move at half that. (Source: AI monograph §3.3; derivation re-checked.)
 
 > [!extra-book]- 🟡 Extra (book): a free Gaussian packet spreads
 > Under the free-particle equation ([[QM02 The Schrodinger Equation and Stationary States]]) the width of $|\psi|^2$ evolves as
@@ -261,7 +301,9 @@ Localising a particle to $\Delta x$ needs $\Delta p\sim\hbar/\Delta x$. When $\D
 ## 9. The reading tiers
 <span class="scope-extra-book">extra · book</span> *`books/`*
 
-No assigned reading is stated in the folder. The two books present are **Griffiths**, *Introduction to Quantum Mechanics* (1st edition; Ch. 1: §1.2 the statistical interpretation [[Griffiths - Introduction to quantum mechanics.pdf#page=17|PDF p.17]], §1.4 normalisation [[Griffiths - Introduction to quantum mechanics.pdf#page=26|p.26]], §1.6 the uncertainty principle [[Griffiths - Introduction to quantum mechanics.pdf#page=32|p.32]]; the PDF is a scan without a text layer, so I OCR'd chapters 1–2 only to locate sections; book page = PDF page − 15) and **Sakurai and Napolitano**, *Modern Quantum Mechanics*, 3rd ed. (Ch. 1 for the Dirac formalism). Treat them as further reading.
+- No assigned reading is stated in the folder.
+- The two books present are **Griffiths**, *Introduction to Quantum Mechanics* (1st edition; Ch. 1: §1.2 the statistical interpretation [[Griffiths - Introduction to quantum mechanics.pdf#page=17|PDF p.17]], §1.4 normalisation [[Griffiths - Introduction to quantum mechanics.pdf#page=26|p.26]], §1.6 the uncertainty principle [[Griffiths - Introduction to quantum mechanics.pdf#page=32|p.32]]; the PDF is a scan without a text layer, so I OCR'd chapters 1–2 only to locate sections; book page = PDF page − 15) and **Sakurai and Napolitano**, *Modern Quantum Mechanics*, 3rd ed. (Ch. 1 for the Dirac formalism).
+- Treat them as further reading.
 
 > [!connection] Where this goes next
 > - The Fourier idea is the same one used for spectra in [[CL02 Observing Global Temperature]] (FFT of a temperature record), and the "narrow in time, broad in frequency" trade-off governs spectral lines in [[CL07 Optical Properties of the Atmosphere]].

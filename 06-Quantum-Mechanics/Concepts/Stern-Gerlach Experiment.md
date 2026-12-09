@@ -16,7 +16,9 @@ tags: [subject/qm, type/concept, extra/book, extra/beyond, src/book, src/own-not
 > 🟡 **Extra · book:** Sakurai §1.1 ([[modern-quantum-mechanics-3nbsped-9781108473224-1108473229_compress.pdf#page=21|PDF p.21 ff.]]); Griffiths §4.4 ([[Griffiths - Introduction to quantum mechanics.pdf#page=177|p.177 ff.]]). 🔵 **Extra · beyond:** the silver-beam numbers ([[QM09 The Stern-Gerlach Experiment and Spin|QM09]] §2).
 
 > [!definition] Definition and key results
-> $\bar F_z=\mu_z\,\partial_zB_z$ (the transverse force $F_x=-\alpha\mu_x$ is averaged away by [[Larmor Precession]]). A spin-$j$ atom gives $2j+1$ beams, $S_z=m\hbar$. A magnet followed by a block is a **filter** (prepares $|{\pm\mathbf n}\rangle$); a magnet followed by a plate is a **measurement** of $S_{\mathbf n}$.
+> - $\bar F_z=\mu_z\,\partial_zB_z$ (the transverse force $F_x=-\alpha\mu_x$ is averaged away by [[Larmor Precession]]).
+> - A spin-$j$ atom gives $2j+1$ beams, $S_z=m\hbar$.
+> - A magnet followed by a block is a **filter** (prepares $|{\pm\mathbf n}\rangle$); a magnet followed by a plate is a **measurement** of $S_{\mathbf n}$.
 
 > [!intuition] In one picture
 > A magnet whose field changes across the beam sorts atoms by the orientation of their magnetic moment: classically a smear, in fact **two spots**.

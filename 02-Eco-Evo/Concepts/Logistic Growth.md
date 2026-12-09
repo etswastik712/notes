@@ -27,12 +27,16 @@ $$N(t)=\frac K{1+\frac{K-N_0}{N_0}e^{-rt}}.$$
 The growth curve is symmetric about $N=K/2$ (inflection, $\dot N_{\max}=rK/4$), the fixed points are $0$ (slope $r$, unstable) and $K$ (slope $-r$, stable) and the return time to $K$ is $1/r$ ([[Relaxation Time]]).
 
 > [!example] $K=100$, $r=0.6$, $N_0=2$
-> $K/2$ is reached at $t=\ln49/0.6=6.49$; $N(10)=100/(1+49e^{-6})=89.2$; peak growth $rK/4=15$ at $N=50$. **Harvest:** with a constant take $H$, $\dot N=rN(1-N/K)-H$ has equilibria while $H\le rK/4=15$; at $H=15$ they merge at $K/2$ and above that the population collapses. That $rK/4$ is the *maximum sustainable yield*, reached at half the carrying capacity, and a fold ([[Bistability and Tipping Points]]).
+> - $K/2$ is reached at $t=\ln49/0.6=6.49$; $N(10)=100/(1+49e^{-6})=89.2$; peak growth $rK/4=15$ at $N=50$.
+> - **Harvest:** with a constant take $H$, $\dot N=rN(1-N/K)-H$ has equilibria while $H\le rK/4=15$; at $H=15$ they merge at $K/2$ and above that the population collapses.
+> - That $rK/4$ is the *maximum sustainable yield*, reached at half the carrying capacity, and a fold ([[Bistability and Tipping Points]]).
 
 **Evidence (slide 22).** US census (Pearl and Reed 1920; later data lie above the fitted curve) and the rotifer *Brachionus plicatilis* (a plateau of about 1,500 with fluctuations).
 
 > [!pitfall] Not a law
-> $r$ and $K$ are fitted constants, $K$ moves with resources ([[Carrying Capacity]]) and the straight-line $r'(N)$ is an assumption. In discrete time the logistic family cycles and goes chaotic ([[Ricker Model]]); in continuous time it never oscillates unless a delay is added. The related four forms (slide 20): $\dot N=rN(1-N/K)$; $N_{t+1}=N_t[1+r(1-N_t/K)]$ (the logistic map with $a=1+r$); $N_{t+1}=rN_t(1-N_t/K)$; the Ricker form.
+> - $r$ and $K$ are fitted constants, $K$ moves with resources ([[Carrying Capacity]]) and the straight-line $r'(N)$ is an assumption.
+> - In discrete time the logistic family cycles and goes chaotic ([[Ricker Model]]); in continuous time it never oscillates unless a delay is added.
+> - The related four forms (slide 20): $\dot N=rN(1-N/K)$; $N_{t+1}=N_t[1+r(1-N_t/K)]$ (the logistic map with $a=1+r$); $N_{t+1}=rN_t(1-N_t/K)$; the Ricker form.
 
 Used in: [[EE03 Population Dynamics and Chaos]]. Related: [[Density Dependence]] · [[Carrying Capacity]] · [[Ricker Model]] · [[Fixed Points and Linear Stability]].
 

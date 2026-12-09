@@ -22,7 +22,8 @@ tags: [subject/thermo, type/concept, taught, extra/beyond, src/lecture-notes, sr
 > 🔵 **extra · beyond:** inert gas at constant $P$ versus constant $V$, the $\Delta\nu=0,+1$ examples, tables (mine).
 
 > [!definition] Definition
-> $K=\prod_i(x_iP/P^\circ)^{\nu_i}=\big[\prod x_i^{\nu_i}\big](P/P^\circ)^{\sum\nu_i}$. $\Sigma\nu<0$: higher $P$ favours products; $\Sigma\nu>0$: reactants; $\Sigma\nu=0$: no effect. Inert gas at constant total $P$ lowers all partial pressures (acts like lower $P$); at constant $V$ and $T$ it changes nothing.
+> - $K=\prod_i(x_iP/P^\circ)^{\nu_i}=\big[\prod x_i^{\nu_i}\big](P/P^\circ)^{\sum\nu_i}$. $\Sigma\nu<0$: higher $P$ favours products; $\Sigma\nu>0$: reactants; $\Sigma\nu=0$: no effect.
+> - Inert gas at constant total $P$ lowers all partial pressures (acts like lower $P$); at constant $V$ and $T$ it changes nothing.
 
 > [!intuition] In one picture
 > $K$ depends on temperature only, but the **composition** that satisfies it depends on pressure through the number of moles of gas: squeezing favours the side with fewer moles.

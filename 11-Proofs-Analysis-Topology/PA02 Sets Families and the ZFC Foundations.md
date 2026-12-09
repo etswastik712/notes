@@ -61,7 +61,8 @@ A set is determined by its elements. $A\subseteq B$ means $\forall x\,(x\in A\Ri
 > For every $x$, the statement $x\in\varnothing\Rightarrow x\in A$ is true because its hypothesis is false (**vacuous truth**). So the empty set is a subset of every set.
 
 > [!example] Subsets of $\mathbb R[X]$ (Q2)
-> Let $\mathbb R[X]=\{a_nX^n+\dots+a_1X+a_0:a_i\in\mathbb R\}$. Take $S_1=\{X,\,X+1\}$ and $S_2=\{X+1,\,X^2\}$: $S_1\cap S_2=\{X+1\}$ and $S_1\cup S_2=\{X,X+1,X^2\}$. An infinite example: $S_1$ = polynomials with zero constant term, $S_2$ = polynomials containing only even powers of $X$; then $S_1\cap S_2$ = even polynomials with no constant term and $S_1\cup S_2$ is the set of polynomials that either vanish at 0 or are even.
+> - Let $\mathbb R[X]=\{a_nX^n+\dots+a_1X+a_0:a_i\in\mathbb R\}$. Take $S_1=\{X,\,X+1\}$ and $S_2=\{X+1,\,X^2\}$: $S_1\cap S_2=\{X+1\}$ and $S_1\cup S_2=\{X,X+1,X^2\}$.
+> - An infinite example: $S_1$ = polynomials with zero constant term, $S_2$ = polynomials containing only even powers of $X$; then $S_1\cap S_2$ = even polynomials with no constant term and $S_1\cup S_2$ is the set of polynomials that either vanish at 0 or are even.
 
 > [!key] Power set
 > $\mathcal P(A)=\{S:S\subseteq A\}$. If $|A|=n$ then $|\mathcal P(A)|=2^n$ (Assignment 3 Q3).
@@ -88,7 +89,8 @@ $A\cup B$, $A\cap B$, $A\setminus B$ (written $A-B$ in the assignments), $A^c=X\
 > Here $\{P\}$ is short for the **truth set** $\{x\in X:P(x)\}$ of a predicate $P$ (not the singleton). Every identity of PA01 becomes a set identity; every set identity is proved by **chasing an element** through the corresponding logical equivalence.
 
 > [!derivation] Derivation · De Morgan, direct method (Q5)
-> $x\in(A\cap B)^c\iff\neg(x\in A\wedge x\in B)\iff x\notin A\vee x\notin B\iff x\in A^c\cup B^c$. The step in the middle is De Morgan's law for statements. Likewise $x\in(A\cup B)^c\iff x\notin A\wedge x\notin B\iff x\in A^c\cap B^c$.
+> - $x\in(A\cap B)^c\iff\neg(x\in A\wedge x\in B)\iff x\notin A\vee x\notin B\iff x\in A^c\cup B^c$. The step in the middle is De Morgan's law for statements.
+> - Likewise $x\in(A\cup B)^c\iff x\notin A\wedge x\notin B\iff x\in A^c\cap B^c$.
 
 > [!example] Products (Q6)
 > (a) If $T\subseteq A$ then $T\times B\subseteq A\times B$: a point $(t,b)$ with $t\in T\subseteq A$, $b\in B$ lies in $A\times B$.
@@ -111,7 +113,8 @@ For sets $A_n$, $n\in\mathbb N$ (an **indexed family**): $\bigcup_nA_n=\{x:\exis
 
 > [!derivation] Derivation · Q7 and Q9 in detail
 > *Q7.* $x\in\bigcup A_n$ iff $|x|<1/n$ for some $n$; the largest interval is $A_1=(-1,1)$ (they are nested), so $\bigcup=(-1,1)$. $x\in\bigcap A_n$ iff $|x|<1/n$ for all $n$; by the Archimedean property only $x=0$ qualifies.
-> *Q9.* $A_n=[-n,1-\tfrac1n)$ increases with $n$. Given $x<1$, pick $n\ge-x$ and $n>1/(1-x)$; then $x\in A_n$. And $1\notin A_n$ for any $n$. So $\bigcup=(-\infty,1)$ while $\bigcap=A_1=[-1,0)$.
+> - *Q9.* $A_n=[-n,1-\tfrac1n)$ increases with $n$. Given $x<1$, pick $n\ge-x$ and $n>1/(1-x)$; then $x\in A_n$. And $1\notin A_n$ for any $n$.
+> - So $\bigcup=(-\infty,1)$ while $\bigcap=A_1=[-1,0)$.
 
 > [!example] Q11: a basis of an infinite product
 > $\mathbb R$ is a vector space over $\mathbb R$; for finite products $\prod_{n=1}^r\mathbb R=\mathbb R^r$ the vectors $e_1,\dots,e_r$ form a basis. For $\prod_{n=1}^\infty\mathbb R$ the set $\{e_1,e_2,\dots\}$ is **not** a basis: linear combinations are finite, so $(1,1,1,\dots)$ is not in the span. (A basis exists anyway by Zorn's lemma, [[PA03 Relations Equivalence and Order]], but it cannot be written down.)
@@ -145,7 +148,18 @@ An ordered pair must satisfy one property:
 
 > [!proof] Proof of (OP) for Kuratowski (the instructor's proof)
 > **1.** Write $\bigcap\mathcal F=\{x:x\in E\ \forall E\in\mathcal F\}$, $\bigcup\mathcal F=\{x:\exists E\in\mathcal F\ x\in E\}$. For $\mathcal F=\{\{A\},\{A,B\}\}$: $\bigcap\mathcal F=\{A\}\cap\{A,B\}=\{A\}$ and $\bigcup\mathcal F=\{A,B\}$ (also when $A=B$). Equal families have equal $\bigcap$ and $\bigcup$.
-> Assume $\{\{A\},\{A,B\}\}=\{\{C\},\{C,D\}\}$. Intersections: $\{A\}=\{C\}$, so $A=C$. Unions: $\{A,B\}=\{C,D\}=\{A,D\}$.
+> Assume $\{\{A\},\{A,B\}\}=\{\{C\},\{C,D\}\}$.
+>
+> Intersections: $\{A\}=\{C\}$, so $A=C$.
+>
+> Unions:
+>
+> $$
+> \begin{aligned}
+> \{A,B\}&=\{C,D\}\\
+> &=\{A,D\}
+> \end{aligned}.
+> $$
 >
 > **2.** Now $B\in\{A,D\}$ gives $B=A$ or $B=D$. If $B=D$ done.
 >
@@ -178,7 +192,8 @@ An ordered pair must satisfy one property:
 > 'The set of all sets that are not members of themselves' contradicts itself (Russell). ZFC restricts how sets may be built (separation instead of free comprehension) so that such objects never arise.
 
 > [!key] Russell's paradox
-> If every property defined a set, $R=\{x:x\notin x\}$ would be a set; then $R\in R\iff R\notin R$. So **unrestricted comprehension is inconsistent**. ZFC restricts it: a set can be carved out of an existing set by a property (**Separation**) but there is no universal set.
+> - If every property defined a set, $R=\{x:x\notin x\}$ would be a set; then $R\in R\iff R\notin R$. So **unrestricted comprehension is inconsistent**.
+> - ZFC restricts it: a set can be carved out of an existing set by a property (**Separation**) but there is no universal set.
 
 > [!key] The ZFC axioms (one line each)
 > | # | axiom | content |

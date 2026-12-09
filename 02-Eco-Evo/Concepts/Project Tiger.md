@@ -16,7 +16,10 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > 🟢 **taught:** the case study from the 1972 baseline to the 2018 estimate ([[07_Conservation Biology.pdf#page=17|slide 17]])
 
 > [!definition] Definition
-> Tigers in India: about 40-45 thousand early in the 20th century; **1,827** in 1972. **Project Tiger** was launched on 1 April 1973 with 9 reserves covering about 13,017 km² (Bandipur, Corbett, Kanha, Manas, Melghat, Palamau, Ranthambhore, Similipal, Sundarbans). Numbers rose to over 4,000 in 11 years (a questioned figure), then reversals (political will, encroachment, prey loss, poaching, funds). 2006: National Tiger Conservation Authority and Wildlife Crime Control Bureau. Estimates: 1,411 (2008), about 1,706 (2011), **2,967** (2018; 2,603-3,346). About 70 % of the world's wild tigers live in India.
+> - Tigers in India: about 40-45 thousand early in the 20th century; **1,827** in 1972.
+> - **Project Tiger** was launched on 1 April 1973 with 9 reserves covering about 13,017 km² (Bandipur, Corbett, Kanha, Manas, Melghat, Palamau, Ranthambhore, Similipal, Sundarbans).
+> - Numbers rose to over 4,000 in 11 years (a questioned figure), then reversals (political will, encroachment, prey loss, poaching, funds). 2006: National Tiger Conservation Authority and Wildlife Crime Control Bureau.
+> - Estimates: 1,411 (2008), about 1,706 (2011), **2,967** (2018; 2,603-3,346). About 70 % of the world's wild tigers live in India.
 
 > [!intuition] In one picture
 > A national conservation effort that worked, then partly unravelled, then was rebuilt: a test of 'science, common sense, economics and politics' together.
@@ -41,7 +44,8 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 **Global and local.** About 70 % of the world's wild tigers are in India; CITES (1973) regulates trade. Human-wildlife conflict: elephants and railways, and **lemon trees in Assam** as an elephant-repellent barrier.
 
 > [!pitfall] The four-things lesson
-> The slide's "science, common sense, economics, politics" has to converge: design (science) and surveys ([[Tiger Population Surveys]]) are necessary but the reversals were political and economic. Counting reserves measures *effort*; counts of animals measure *outcome*. Related: [[Reserve Design and Management]], [[Conservation Ethics]], [[Rabinowitz Rarity Classification]].
+> - The slide's "science, common sense, economics, politics" has to converge: design (science) and surveys ([[Tiger Population Surveys]]) are necessary but the reversals were political and economic.
+> - Counting reserves measures *effort*; counts of animals measure *outcome*. Related: [[Reserve Design and Management]], [[Conservation Ethics]], [[Rabinowitz Rarity Classification]].
 
 Used in: [[EE07 Conservation Biology]]. Related: [[Reserve Design and Management]] · [[Tiger Population Surveys]] · [[Conservation Ethics]].
 

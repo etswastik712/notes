@@ -25,9 +25,20 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 A sample point in exactly $r\ge1$ events is counted $\binom r1-\binom r2+\dots+(-1)^{r-1}\binom rr=1-(1-1)^r=1$ time on the right; a point in none is counted 0 times. So both sides agree point by point.
 
 > [!example] Three events
-> $P(A)=0.5$, $P(B)=0.4$, $P(C)=0.3$, pairs $0.2,0.1,0.1$, triple $0.05$: $P(A\cup B\cup C)=1.2-0.4+0.05=0.85$.
+> $P(A)=0.5$, $P(B)=0.4$, $P(C)=0.3$, pairs $0.2,0.1,0.1$, triple $0.05$:
+>
+> $$
+> \begin{aligned}
+> P(A\cup B\cup C)&=1.2-0.4+0.05\\
+> &=0.85
+> \end{aligned}.
+> $$
 
-Applications: the [[Matching Problem]] and the tail of the [[Coupon Collector Problem]]: $P[T>n]=\sum_i(-1)^{i+1}\binom Ni(1-\tfrac iN)^n$.
+Applications: the [[Matching Problem]] and the tail of the [[Coupon Collector Problem]]:
+
+$$
+P[T>n]=\sum_i(-1)^{i+1}\binom Ni(1-\tfrac iN)^n.
+$$
 
 Used in: [[PR01 Counting and the Axioms of Probability]]. Related: [[Matching Problem]] · [[Axioms of Probability]] · [[Coupon Collector Problem]].
 

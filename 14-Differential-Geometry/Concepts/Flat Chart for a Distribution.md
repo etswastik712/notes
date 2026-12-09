@@ -17,7 +17,8 @@ tags: [subject/diff-geometry, type/concept, taught, extra/book, src/lecture-note
 > 🟡 **extra · book:** [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=514|Lee p. 496]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=516|Cor 19.13, p. 498]].
 
 > [!definition] Definition
-> A chart $(U,x^i)$ is **flat for $D$** if $D_q=\mathrm{span}(\partial_1,\dots,\partial_k)|_q$ on $U$ (Lee: $\varphi(U)$ a cube). $D$ is **completely integrable** if flat charts exist around every point. Chain: completely integrable ⇒ integrable ⇒ involutive; **Frobenius** closes the loop.
+> - A chart $(U,x^i)$ is **flat for $D$** if $D_q=\mathrm{span}(\partial_1,\dots,\partial_k)|_q$ on $U$ (Lee: $\varphi(U)$ a cube).
+> - $D$ is **completely integrable** if flat charts exist around every point. Chain: completely integrable ⇒ integrable ⇒ involutive; **Frobenius** closes the loop.
 
 > [!intuition] In one picture
 > Coordinates in which the plane field becomes the constant planes spanned by the first $k$ coordinate axes, so the integral manifolds are the slices.

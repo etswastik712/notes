@@ -55,7 +55,8 @@ Landslides are fast, intermittent failures of steep slopes (slide 123: two road-
 
 
 > [!derivation] Derivation · 🟢 In the slides: Slide 124: threshold slope; failure with pore fluid
-> *Block.* On a plane of angle $\theta$ the weight $mg$ resolves into $mg\sin\theta$ along the slope (driving) and $mg\cos\theta$ normal to it, balanced by $N=mg\cos\theta$. The shear stress on the plane is $\tau=mg\sin\theta/A$ and the normal stress $\sigma=N/A$. The material fails when the frictional strength is reached (slide: “material at failure”):
+> - *Block.* On a plane of angle $\theta$ the weight $mg$ resolves into $mg\sin\theta$ along the slope (driving) and $mg\cos\theta$ normal to it, balanced by $N=mg\cos\theta$.
+> - The shear stress on the plane is $\tau=mg\sin\theta/A$ and the normal stress $\sigma=N/A$. The material fails when the frictional strength is reached (slide: “material at failure”):
 >
 >
 > $$
@@ -91,7 +92,10 @@ Landslides are fast, intermittent failures of steep slopes (slide 123: two road-
 >
 > **2.** Let the ground accelerate down-slope with $a_s$; in the frame of the block a pseudo-force $ma_s$ acts up-slope or down-slope depending on sign; the block slips when the net down-slope force exceeds friction: $m(g\sin\theta+a_s)>mg\cos\theta\tan\phi$, i.e. $a_s>a_c=g(\cos\theta\tan\phi-\sin\theta)=g\cos\theta(\tan\phi-\tan\theta)$.
 >
-> **3.** The *critical acceleration* $a_c$ vanishes as $\theta\to\phi$. Example: $\phi=35^\circ$, $\theta=30^\circ$: $a_c=9.8\times0.866\times(0.700-0.577)=1.0$ m s$^{-2}=0.11g$. Strong shaking ($0.2$–$0.5g$) routinely exceeds this on steep slopes; the block moves during the intervals of $a_s>a_c$ (Newmark displacement $=\iint(a_s-a_c) \mathrm{d} t^2$).
+> **3.** The *critical acceleration* $a_c$ vanishes as $\theta\to\phi$.
+>
+> - Example: $\phi=35^\circ$, $\theta=30^\circ$: $a_c=9.8\times0.866\times(0.700-0.577)=1.0$ m s$^{-2}=0.11g$.
+> - Strong shaking ($0.2$–$0.5g$) routinely exceeds this on steep slopes; the block moves during the intervals of $a_s>a_c$ (Newmark displacement $=\iint(a_s-a_c) \mathrm{d} t^2$).
 >
 > **4.** This is why the 2015 Gorkha earthquake triggered $\sim25 000$ landslides (§13.4).
 
@@ -122,7 +126,11 @@ Landslides are fast, intermittent failures of steep slopes (slide 123: two road-
 
 
 > [!example] 🖼 Reading the diagram: Slide 125: Iverson et al. (2000), USGS debris-flow flume (Oregon)
-> Photograph: the $95$-m-long inclined concrete flume with a loaded soil bed and an inlet at the head-gate. Plots (A&A Fig. 10.30) of displacement (top) and pore-pressure head (bottom, at $30$, $50$, $67$ cm depth) against time after water is applied. (a) *Loose* soil (porosity $0.52$): nothing happens for $48$ minutes, then failure is sudden: a displacement of $\sim2$ m in *3 seconds*, with pore pressure rising during the failure. (b) *Dense* soil (porosity $0.41$, only $\sim10 %$ denser by weight): the same displacement takes $\sim15$ minutes, in many small steps, each associated with a drop in pore pressure (vertical lines link events). Explanation: loose granular material *contracts* when sheared, squeezing the pore water and raising $P_w$; by (26) the strength falls, shear continues and $P_w$ rises further: a runaway feedback (liquefaction). Dense material *dilates*, opening pores, which *lowers* $P_w$ and strengthens it: the failure is stabilised and self-limiting. A 10 % change in density therefore changes the failure mode from catastrophic to gradual.
+> - Photograph: the $95$-m-long inclined concrete flume with a loaded soil bed and an inlet at the head-gate.
+> - Plots (A&A Fig. 10.30) of displacement (top) and pore-pressure head (bottom, at $30$, $50$, $67$ cm depth) against time after water is applied. (a) *Loose* soil (porosity $0.52$): nothing happens for $48$ minutes, then failure is sudden: a displacement of $\sim2$ m in *3 seconds*, with pore pressure rising during the failure. (b) *Dense* soil (porosity $0.41$, only $\sim10 %$ denser by weight): the same displacement takes $\sim15$ minutes, in many small steps, each associated with a drop in pore pressure (vertical lines link events).
+> - Explanation: loose granular material *contracts* when sheared, squeezing the pore water and raising $P_w$; by (26) the strength falls, shear continues and $P_w$ rises further: a runaway feedback (liquefaction).
+> - Dense material *dilates*, opening pores, which *lowers* $P_w$ and strengthens it: the failure is stabilised and self-limiting.
+> - A 10 % change in density therefore changes the failure mode from catastrophic to gradual.
 
 
 ## Size distribution and runout (slides 126, 136)
@@ -137,7 +145,9 @@ Landslides are fast, intermittent failures of steep slopes (slide 123: two road-
 
 > [!derivation] Derivation · 🔵 Extra (not derived in the slides): Consequences of a power-law size distribution; Heim's ratio
 > If $p(A)\propto A^{-\beta}$ with $\beta\approx2.5$ and volume scales as $V\propto A^{\gamma}$ with $\gamma\approx1.5$ (thin slab: volume $\sim A\times$ thickness with thickness $\propto A^{1/2}$), then $p(V) \mathrm{d} V=p(A) \mathrm{d} A$ gives $p(V)\propto V^{-\beta_V}$ with $\beta_V=1+(\beta-1)/\gamma=1+1.5/1.5=2$. The mass carried by events of volume in $[V,V+\mathrm{d} V]$ is $V p(V) \mathrm{d} V\propto V^{1-\beta_V}\mathrm{d} V=V^{-1}\mathrm{d} V$: every logarithmic bin of volume contributes equally: the rare huge slides move as much total mass as the many small ones. (If $\beta_V<2$ the biggest events would dominate; if $\beta_V>2$ the small ones.) The measured exponents sit almost exactly on this boundary. With $\beta=2.4$ instead of 2.5 the balance tips slightly toward the largest slides, as in the computed box above. So the honest conclusion is the same in both boxes: no single size class controls the sediment budget, and the whole range has to be counted.
-> *Runout.* A frictional block sliding a horizontal distance $L$ after falling a height $H$ dissipates $mgH=f mgL$, so $H/L=f$ (Heim's ratio: the apparent friction $f_\mathrm{eff}=H/L$). The tangent of the angle from the crest to the toe of the deposit is thus an effective friction coefficient; for very large, long-runout landslides it is $\sim0.1$–$0.2$, far below laboratory values $0.6$: fluidisation, lubrication (pore pressure), trapped air or rock-avalanche granular flow reduce the friction with volume (slide 136(C)). Same argument, again, as $\Delta h/R\sim f$ of Chapter 6.
+> - *Runout.* A frictional block sliding a horizontal distance $L$ after falling a height $H$ dissipates $mgH=f mgL$, so $H/L=f$ (Heim's ratio: the apparent friction $f_\mathrm{eff}=H/L$).
+> - The tangent of the angle from the crest to the toe of the deposit is thus an effective friction coefficient; for very large, long-runout landslides it is $\sim0.1$–$0.2$, far below laboratory values $0.6$: fluidisation, lubrication (pore pressure), trapped air or rock-avalanche granular flow reduce the friction with volume (slide 136(C)).
+> - Same argument, again, as $\Delta h/R\sim f$ of Chapter 6.
 
 
 ## Case studies (slides 4, 127–137)
@@ -173,7 +183,9 @@ Landslides are fast, intermittent failures of steep slopes (slide 123: two road-
 ![[pre_125.jpg|520]]
 
 > [!example] 🖼 Reading the diagram: Slide 125: USGS flume experiment: loose and dense soil
-> *Left:* the 95-m-long steep flume at the USGS in Oregon with a debris-flow experiment on 13 Sept 2001. *Right:* (a) loose soil (porosity 0.52): displacement and pore-water pressure head against time: after about 48 minutes of wetting the pressure builds and, within seconds, the slope fails suddenly and catastrophically (displacement jumps); (b) dense soil (porosity 0.41): nothing moves for 244 minutes of wetting; then it moves in a series of steps over about 15 minutes, and each step coincides with a *drop* in pore-pressure head (the vertical lines on the figure). Loose soil contracts when sheared, raising pore pressure and liquefying; dense soil dilates and drains. (A&A Fig. 10.30)
+> - *Left:* the 95-m-long steep flume at the USGS in Oregon with a debris-flow experiment on 13 Sept 2001.
+> - *Right:* (a) loose soil (porosity 0.52): displacement and pore-water pressure head against time: after about 48 minutes of wetting the pressure builds and, within seconds, the slope fails suddenly and catastrophically (displacement jumps); (b) dense soil (porosity 0.41): nothing moves for 244 minutes of wetting; then it moves in a series of steps over about 15 minutes, and each step coincides with a *drop* in pore-pressure head (the vertical lines on the figure).
+> - Loose soil contracts when sheared, raising pore pressure and liquefying; dense soil dilates and drains. (A&A Fig. 10.30)
 
 ![[pre_127.jpg|520]]
 
@@ -193,7 +205,8 @@ Landslides are fast, intermittent failures of steep slopes (slide 123: two road-
 ![[pre_130.jpg|520]]
 
 > [!example] 🖼 Reading the diagram: Slide 130: Dharali disaster, Uttarakhand, 5 August 2025
-> False-colour Sentinel-2 imagery before and after the event (red = vegetation): pre-event (left) shows the settlement of Dharali beside the stream; post-event shows the debris-flow track, deposit and the inundated settlement. *Right:* two high-resolution images (13 June 2024 and 7 Aug 2025) with Dharali circled. The slide points to the Landslide Blog article for the cause (a flood/debris flow from the tributary catchment).
+> - False-colour Sentinel-2 imagery before and after the event (red = vegetation): pre-event (left) shows the settlement of Dharali beside the stream; post-event shows the debris-flow track, deposit and the inundated settlement.
+> - *Right:* two high-resolution images (13 June 2024 and 7 Aug 2025) with Dharali circled. The slide points to the Landslide Blog article for the cause (a flood/debris flow from the tributary catchment).
 
 ![[pre_131.jpg|520]]
 

@@ -87,7 +87,8 @@ flowchart LR
 > $x\mapsto x^2$ is not surjective on $\mathbb R$ but is on $\mathbb R_{\ge0}$; injectivity and surjectivity belong to the triple $(f,A,B)$, not to the formula.
 
 > [!note] 🔵 Counting functions between finite sets
-> $|A|=5$, $|B|=4$: $4^5=1024$ functions, none injective, $\sum_{i}(-1)^i\binom4i(4-i)^5=240$ surjective. $|A|=4$, $|B|=5$: $5\cdot4\cdot3\cdot2=120$ injective, none surjective. A function between two sets of the same finite size is injective iff surjective iff bijective ($4!=24$ bijections for $n=4$); this **fails** for infinite sets (the maps of Q4).
+> - $|A|=5$, $|B|=4$: $4^5=1024$ functions, none injective, $\sum_{i}(-1)^i\binom4i(4-i)^5=240$ surjective. $|A|=4$, $|B|=5$: $5\cdot4\cdot3\cdot2=120$ injective, none surjective.
+> - A function between two sets of the same finite size is injective iff surjective iff bijective ($4!=24$ bijections for $n=4$); this **fails** for infinite sets (the maps of Q4).
 
 ## 3. Same cardinality
 <span class="scope-taught">taught</span> *Lectures 17–18; Assignment 7, definitions 1–2*
@@ -128,7 +129,9 @@ Black boxes assumed (proved later by induction, [[PA05 Induction and the Number 
 > $\mathbb N\cup\{0\}$ is countably infinite via $n\mapsto n-1$. $\mathbb N\times\{0,1\}$ is countably infinite via $(n,0)\mapsto2n-1$, $(n,1)\mapsto2n$ (odd numbers for the first copy, even for the second).
 
 > [!derivation] Derivation · $\mathbb N\times\mathbb N$ is countable (Q3, Figure PA4.1 A)
-> List the pairs along the **anti-diagonals** $m+n=s$: $(1,1);(1,2),(2,1);(1,3),(2,2),(3,1);\dots$ The diagonal $m+n=s$ contains $s-1$ pairs, so the diagonals before it ($m+n=2,\dots,s-1$) contain $1+2+\dots+(s-2)=\tfrac{(s-2)(s-1)}2$ pairs, and the pair $(m,n)$ with $m+n=s$, being the $m$-th on its own diagonal, sits at position $\tfrac{(s-2)(s-1)}2+m$ in the list: $(1,1)\mapsto1$, $(1,2)\mapsto2$, $(2,1)\mapsto3$, $(1,3)\mapsto4$. Every pair appears exactly once (its diagonal is determined by $m+n$, its place on the diagonal by $m$): a bijection $\mathbb N\to\mathbb N\times\mathbb N$ (checked on all 820 pairs with $m+n\le41$). *Alternative:* $h(m,n)=2^m3^n$ is injective (unique factorisation), so $\mathbb N\times\mathbb N\sim h(\mathbb N\times\mathbb N)\subseteq\mathbb N$, a subset, hence countable.
+> - List the pairs along the **anti-diagonals** $m+n=s$: $(1,1);(1,2),(2,1);(1,3),(2,2),(3,1);\dots$ The diagonal $m+n=s$ contains $s-1$ pairs, so the diagonals before it ($m+n=2,\dots,s-1$) contain $1+2+\dots+(s-2)=\tfrac{(s-2)(s-1)}2$ pairs, and the pair $(m,n)$ with $m+n=s$, being the $m$-th on its own diagonal, sits at position $\tfrac{(s-2)(s-1)}2+m$ in the list: $(1,1)\mapsto1$, $(1,2)\mapsto2$, $(2,1)\mapsto3$, $(1,3)\mapsto4$.
+> - Every pair appears exactly once (its diagonal is determined by $m+n$, its place on the diagonal by $m$): a bijection $\mathbb N\to\mathbb N\times\mathbb N$ (checked on all 820 pairs with $m+n\le41$).
+> - *Alternative:* $h(m,n)=2^m3^n$ is injective (unique factorisation), so $\mathbb N\times\mathbb N\sim h(\mathbb N\times\mathbb N)\subseteq\mathbb N$, a subset, hence countable.
 
 ![[fig_pa04_cardinality.png]]
 *Figure PA4.1. A: the anti-diagonal enumeration of $\mathbb N\times\mathbb N$. B: Cantor's diagonal argument. C: the bijection $(0,1)\to\mathbb R$ of Lecture 20.*
@@ -143,14 +146,19 @@ Black boxes assumed (proved later by induction, [[PA05 Induction and the Number 
 > **4.** So $S$ is countably infinite.
 
 > [!derivation] Derivation · $\mathbb Q$ is countable (Lecture 17)
-> Step 1: list $\mathbb Q_{>0}=\{m/n\}$ along the diagonals $m+n=2,3,4,\dots$ in a zigzag, **skipping repeats**: $1,\tfrac12,2,3,\tfrac13,\tfrac14,\tfrac23,\tfrac32,4,5,\tfrac15,\tfrac16,\dots$ (the order is immaterial). Every $m/n$ is reached on the $(m+n-1)$-th diagonal; the listing without repeats is a bijection $\mathbb N\to\mathbb Q_{>0}$. Step 2: $x\mapsto-x$ is a bijection $\mathbb Q_{>0}\to\mathbb Q_{<0}$. Step 3: $\mathbb Q=\{0,a_1,-a_1,a_2,-a_2,\dots\}$ via $f(1)=0$, $f(n)=a_{n/2}$ ($n$ even), $f(n)=-a_{(n-1)/2}$ ($n>1$ odd). (Checked: the listing is repeat-free and every $m/n$ with $m+n\le11$ appears.)
+> - Step 1: list $\mathbb Q_{>0}=\{m/n\}$ along the diagonals $m+n=2,3,4,\dots$ in a zigzag, **skipping repeats**: $1,\tfrac12,2,3,\tfrac13,\tfrac14,\tfrac23,\tfrac32,4,5,\tfrac15,\tfrac16,\dots$ (the order is immaterial).
+> - Every $m/n$ is reached on the $(m+n-1)$-th diagonal; the listing without repeats is a bijection $\mathbb N\to\mathbb Q_{>0}$.
+> - Step 2: $x\mapsto-x$ is a bijection $\mathbb Q_{>0}\to\mathbb Q_{<0}$.
+> - Step 3: $\mathbb Q=\{0,a_1,-a_1,a_2,-a_2,\dots\}$ via $f(1)=0$, $f(n)=a_{n/2}$ ($n$ even), $f(n)=-a_{(n-1)/2}$ ($n>1$ odd). (Checked: the listing is repeat-free and every $m/n$ with $m+n\le11$ appears.)
 
 > [!key] Closure properties (Assignments 7–8)
 > A **finite product** of countable sets is countable (Q5: $F(m,n)=(f(m),g(n))$ is a bijection $\mathbb N\times\mathbb N\to A\times B$); a **countable union of countable sets** is countable (A8 Q2: for disjoint $A_i$ with bijections $f_i:\mathbb N\to A_i$, $F(i,n)=f_i(n)$ is a bijection $\mathbb N\times\mathbb N\to\bigcup A_i$); $A\cup B$ is countably infinite if $A$ is and $B$ is countable (A8 Q1a: list $A$, then the elements of $B\setminus A$, interleaved).
 > **An infinite product is different:** $\prod_{n\ge1}\{0,1\}=\{0,1\}^{\mathbb N}$ is **uncountable** (§5).
 
 > [!example] 🔵 The algebraic numbers are countable, so transcendental numbers exist
-> A real is **algebraic** if it solves $a_nx^n+\dots+a_0=0$ with integer coefficients, not all 0. For each $n$ there are countably many coefficient vectors $(a_0,\dots,a_n)\in\mathbb Z^{n+1}$ (a finite product of the countable $\mathbb Z$), each polynomial has at most $n$ roots, and $\bigcup_n$ of these is a countable union of countable sets. So the algebraic numbers are countable; since $\mathbb R$ is not, **uncountably many reals are transcendental** (Cantor 1874), although only a few ($\pi$, $e$) are known by name.
+> - A real is **algebraic** if it solves $a_nx^n+\dots+a_0=0$ with integer coefficients, not all 0.
+> - For each $n$ there are countably many coefficient vectors $(a_0,\dots,a_n)\in\mathbb Z^{n+1}$ (a finite product of the countable $\mathbb Z$), each polynomial has at most $n$ roots, and $\bigcup_n$ of these is a countable union of countable sets.
+> - So the algebraic numbers are countable; since $\mathbb R$ is not, **uncountably many reals are transcendental** (Cantor 1874), although only a few ($\pi$, $e$) are known by name.
 
 ## 5. Uncountable sets
 <span class="scope-taught">taught</span> *Lectures 19–20; Assignment 8 problems 1(b), 3–5*
@@ -163,7 +171,8 @@ Black boxes assumed (proved later by induction, [[PA05 Induction and the Number 
 
 > [!theorem.] Theorem. $(0,1)$ is uncountable (Lecture 19; Figure PA4.1 B)
 > *$(0,1)$ is infinite:* $n\mapsto\tfrac1{n+1}$ injects $\mathbb N$ into it. *No $f:\mathbb N\to(0,1)$ is surjective:* write each $f(n)=0.a_{n1}a_{n2}a_{n3}\dots$ in normalised form and define $b=0.b_1b_2b_3\dots$ by $b_k=3$ if $a_{kk}\ne3$, $b_k=7$ if $a_{kk}=3$. Every digit of $b$ is 3 or 7, so $0<0.333\dots\le b\le0.777\dots<1$ and $b$ is normalised (no 9s). For every $n$ the digits $b_n\ne a_{nn}$, so $b\ne f(n)$ (distinct normalised expansions). So $b\notin\mathrm{Im}f$. $\square$
-> **Why 3 and 7 and not "add 1":** if $b$ were allowed the digit 9 it might end in 9s; then $b$ is not normalised and could equal a number on the list written differently (as $0.4999\ldots=0.5$), even though every digit differs from the diagonal. If $b$ were allowed the digit 0 it might be $0.000\ldots=0\notin(0,1)$. Digits 3 and 7 avoid both problems.
+> - **Why 3 and 7 and not "add 1":** if $b$ were allowed the digit 9 it might end in 9s; then $b$ is not normalised and could equal a number on the list written differently (as $0.4999\ldots=0.5$), even though every digit differs from the diagonal.
+> - If $b$ were allowed the digit 0 it might be $0.000\ldots=0\notin(0,1)$. Digits 3 and 7 avoid both problems.
 
 > [!example] Intervals and $\mathbb R$
 > (i) $(a,b)\sim(0,1)$ for $a<b$ via $f(x)=a+(b-a)x$ (injective since $b-a\ne0$; for $y\in(a,b)$, $x=\tfrac{y-a}{b-a}\in(0,1)$). (ii) $(0,1)\sim\mathbb R$ (Lecture 20):
@@ -182,10 +191,15 @@ Black boxes assumed (proved later by induction, [[PA05 Induction and the Number 
 > [!proof] Proof · Cantor's theorem (A8 Q4)
 > **1.** If $B=f(a_0)$: either $a_0\in B$, then by definition $a_0\notin f(a_0)=B$; or $a_0\notin B=f(a_0)$, then $a_0\in B$.
 >
-> **2.** Both contradict. $\square$ (The same self-reference as Russell's paradox, [[PA02 Sets Families and the ZFC Foundations]].) Verified on 2000 random $f:\{1,\dots,6\}\to\mathcal P(\{1,\dots,6\})$: $B$ was never in the image. Consequences: $|\mathbb N|<|\mathcal P(\mathbb N)|<|\mathcal P(\mathcal P(\mathbb N))|<\cdots$, an infinite tower of infinities, and $|\mathcal P(\mathbb N)|=|\mathbb R|=\mathfrak c=2^{\aleph_0}$. (Why the last equality: a subset of $\mathbb N$ is the same as its indicator sequence, so $\mathcal P(\mathbb N)\sim\{0,1\}^{\mathbb N}$; reading a 0–1 sequence as a binary expansion $0.b_1b_2\ldots$ maps it onto $[0,1]$, failing to be one-to-one only on the countably many numbers with two binary expansions, which can be absorbed by the shifting trick of Problem 5.)
+> **2.** Both contradict.
+>
+> - $\square$ (The same self-reference as Russell's paradox, [[PA02 Sets Families and the ZFC Foundations]].) Verified on 2000 random $f:\{1,\dots,6\}\to\mathcal P(\{1,\dots,6\})$: $B$ was never in the image.
+> - Consequences: $|\mathbb N|<|\mathcal P(\mathbb N)|<|\mathcal P(\mathcal P(\mathbb N))|<\cdots$, an infinite tower of infinities, and $|\mathcal P(\mathbb N)|=|\mathbb R|=\mathfrak c=2^{\aleph_0}$. (Why the last equality: a subset of $\mathbb N$ is the same as its indicator sequence, so $\mathcal P(\mathbb N)\sim\{0,1\}^{\mathbb N}$; reading a 0–1 sequence as a binary expansion $0.b_1b_2\ldots$ maps it onto $[0,1]$, failing to be one-to-one only on the countably many numbers with two binary expansions, which can be absorbed by the shifting trick of Problem 5.)
 
 > [!key] The continuum hypothesis (Lecture 20)
-> $|\mathbb N|=\aleph_0<|\mathbb R|=\mathfrak c$. **CH:** there is no set $X$ with $\aleph_0<|X|<\mathfrak c$. Gödel (1940): CH cannot be **disproved** from ZFC; Cohen (1963, Fields medal): it cannot be **proved** either. CH is **independent** of ZFC.
+> - $|\mathbb N|=\aleph_0<|\mathbb R|=\mathfrak c$.
+> - **CH:** there is no set $X$ with $\aleph_0<|X|<\mathfrak c$. Gödel (1940): CH cannot be **disproved** from ZFC; Cohen (1963, Fields medal): it cannot be **proved** either.
+> - CH is **independent** of ZFC.
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: Cantor's diagonal argument: there are more reals than integers
@@ -268,25 +282,50 @@ Black boxes assumed (proved later by induction, [[PA05 Induction and the Number 
 *Source: [[Assignment-8.pdf]] (statements via [[intro-to-proofs/2026-10-22-assignment-8]]); the induction problems 6–7 are solved in [[PA08 Mathematical Induction]]. The explicit bijections were checked in exact rational arithmetic (`scripts/rest_numbers.py`). Conventions: $\mathbb N=\{1,2,\dots\}$; $A\sim B$ means a bijection; **countable** = finite or countably infinite; known: subsets of countable sets are countable, $\mathbb N\times\mathbb N$, $\mathbb Z$, $\mathbb Q$ are countably infinite, $\mathbb R$ is uncountable.*
 
 > [!example] Problem 1(a): $A$ countably infinite, $B$ countable $\Rightarrow$ $A\cup B$ countably infinite
-> Write $A\cup B=A\sqcup(B\setminus A)$ (disjoint). $B\setminus A\subseteq B$ is countable. Let $f:\mathbb N\to A$ be a bijection. **Case 1: $B\setminus A=\{b_1,\dots,b_k\}$ finite** ($k\ge0$). Define $g(n)=b_n$ for $n\le k$ and $g(n)=f(n-k)$ for $n>k$: $g$ is injective (the $b_j$ are distinct and not in $A$; $f$ is injective) and onto $A\cup B$. **Case 2: $B\setminus A$ countably infinite**, $h:\mathbb N\to B\setminus A$ a bijection. Define the interleaving $g(2n-1)=f(n)$, $g(2n)=h(n)$: injective because $A\cap(B\setminus A)=\varnothing$ and $f,h$ are injective; onto because every element of $A\cup B$ is some $f(n)$ or $h(n)$. In both cases $g:\mathbb N\to A\cup B$ is a bijection. $\square$
+> - Write $A\cup B=A\sqcup(B\setminus A)$ (disjoint). $B\setminus A\subseteq B$ is countable. Let $f:\mathbb N\to A$ be a bijection.
+> - **Case 1: $B\setminus A=\{b_1,\dots,b_k\}$ finite** ($k\ge0$).
+> - Define $g(n)=b_n$ for $n\le k$ and $g(n)=f(n-k)$ for $n>k$: $g$ is injective (the $b_j$ are distinct and not in $A$; $f$ is injective) and onto $A\cup B$.
+> - **Case 2: $B\setminus A$ countably infinite**, $h:\mathbb N\to B\setminus A$ a bijection.
+> - Define the interleaving $g(2n-1)=f(n)$, $g(2n)=h(n)$: injective because $A\cap(B\setminus A)=\varnothing$ and $f,h$ are injective; onto because every element of $A\cup B$ is some $f(n)$ or $h(n)$.
+> - In both cases $g:\mathbb N\to A\cup B$ is a bijection. $\square$
 
 > [!example] Problem 1(b): $\mathbb R\setminus\mathbb Q$ is uncountable
-> Suppose it were countable. $\mathbb Q$ is countably infinite, so by (a) $\mathbb R=\mathbb Q\cup(\mathbb R\setminus\mathbb Q)$ would be countably infinite, contradicting the uncountability of $\mathbb R$ (Lecture 19). $\square$
+> - Suppose it were countable.
+> - $\mathbb Q$ is countably infinite, so by (a) $\mathbb R=\mathbb Q\cup(\mathbb R\setminus\mathbb Q)$ would be countably infinite, contradicting the uncountability of $\mathbb R$ (Lecture 19).
+> - $\square$
 
 > [!example] Problem 2: a countable union of pairwise disjoint countably infinite sets
-> $F:\mathbb N\times\mathbb N\to\bigcup_iA_i$, $F(i,n)=f_i(n)$. **Injective:** if $F(i,n)=F(j,m)=x$ then $x\in A_i\cap A_j$, so $i=j$ (the $A_i$ are pairwise disjoint), then $f_i(n)=f_i(m)$ gives $n=m$ ($f_i$ injective). **Surjective:** if $x\in\bigcup A_i$ then $x\in A_i$ for some $i$, and $x=f_i(n)=F(i,n)$ for some $n$ ($f_i$ surjective). So $F$ is a bijection and $\bigcup A_i\sim\mathbb N\times\mathbb N\sim\mathbb N$: countably infinite. $\square$ (Disjointness was used for injectivity only; without it $F$ is still onto, and the union is countable.)
+> - $F:\mathbb N\times\mathbb N\to\bigcup_iA_i$, $F(i,n)=f_i(n)$.
+> - **Injective:** if $F(i,n)=F(j,m)=x$ then $x\in A_i\cap A_j$, so $i=j$ (the $A_i$ are pairwise disjoint), then $f_i(n)=f_i(m)$ gives $n=m$ ($f_i$ injective).
+> - **Surjective:** if $x\in\bigcup A_i$ then $x\in A_i$ for some $i$, and $x=f_i(n)=F(i,n)$ for some $n$ ($f_i$ surjective).
+> - So $F$ is a bijection and $\bigcup A_i\sim\mathbb N\times\mathbb N\sim\mathbb N$: countably infinite. $\square$ (Disjointness was used for injectivity only; without it $F$ is still onto, and the union is countable.)
 
 > [!example] Problem 3: $\{0,1\}^{\mathbb N}$ is uncountable
-> **(a) Infinite:** $k\mapsto e_k$ (the sequence with a $1$ only at place $k$) is an injection $\mathbb N\to\{0,1\}^{\mathbb N}$. **(b) No surjection from $\mathbb N$:** for any $f$ with $f(n)=(a_{n1},a_{n2},\dots)$ put $b_n=1-a_{nn}$. Then $b\in\{0,1\}^{\mathbb N}$ and $b$ differs from $f(n)$ at place $n$ for every $n$, so $b\notin\mathrm{Im}(f)$. No bijection $\mathbb N\to\{0,1\}^{\mathbb N}$ exists; with (a) the set is infinite and not countable: uncountable. $\square$
+> - **(a) Infinite:** $k\mapsto e_k$ (the sequence with a $1$ only at place $k$) is an injection $\mathbb N\to\{0,1\}^{\mathbb N}$.
+> - **(b) No surjection from $\mathbb N$:** for any $f$ with $f(n)=(a_{n1},a_{n2},\dots)$ put $b_n=1-a_{nn}$. Then $b\in\{0,1\}^{\mathbb N}$ and $b$ differs from $f(n)$ at place $n$ for every $n$, so $b\notin\mathrm{Im}(f)$.
+> - No bijection $\mathbb N\to\{0,1\}^{\mathbb N}$ exists; with (a) the set is infinite and not countable: uncountable.
+> - $\square$
 
 > [!example] Problem 4: Cantor's theorem
-> Let $f:A\to\mathcal P(A)$ and $B=\{a\in A:a\notin f(a)\}$. **(a)** Suppose $B=f(a_0)$. If $a_0\in B$ then by definition $a_0\notin f(a_0)=B$; if $a_0\notin B=f(a_0)$ then $a_0$ satisfies the defining condition, so $a_0\in B$. Both cases contradict, so $B\notin\mathrm{Im}(f)$. **(b)** Hence no $f:A\to\mathcal P(A)$ is surjective, so $|A|\ne|\mathcal P(A)|$; $a\mapsto\{a\}$ is an injection $A\to\mathcal P(A)$, so $|A|<|\mathcal P(A)|$. $\square$ (Consequence: there is no largest cardinal; $\mathcal P(\mathbb N)$ is uncountable.)
+> - Let $f:A\to\mathcal P(A)$ and $B=\{a\in A:a\notin f(a)\}$.
+> - **(a)** Suppose $B=f(a_0)$. If $a_0\in B$ then by definition $a_0\notin f(a_0)=B$; if $a_0\notin B=f(a_0)$ then $a_0$ satisfies the defining condition, so $a_0\in B$.
+> - Both cases contradict, so $B\notin\mathrm{Im}(f)$.
+> - **(b)** Hence no $f:A\to\mathcal P(A)$ is surjective, so $|A|\ne|\mathcal P(A)|$; $a\mapsto\{a\}$ is an injection $A\to\mathcal P(A)$, so $|A|<|\mathcal P(A)|$.
+> - $\square$ (Consequence: there is no largest cardinal; $\mathcal P(\mathbb N)$ is uncountable.)
 
 > [!example] Problem 5(a): $[0,1)\sim(0,1)$ ("Hilbert's hotel")
-> Let $C=\{0,\tfrac12,\tfrac13,\tfrac14,\dots\}=\{c_1,c_2,\dots\}$ with $c_1=0$, $c_n=\tfrac1n$ ($n\ge2$), and define $g(c_n)=c_{n+1}$ i.e. $g(0)=\tfrac12$, $g(\tfrac1n)=\tfrac1{n+1}$ ($n\ge2$), and $g(x)=x$ for $x\in[0,1)\setminus C$. **Into $(0,1)$:** $g(0)=\tfrac12$, the shifted values are $\tfrac1{n+1}\in(0,1)$, and the other $x$ are in $(0,1)$ (they are not $0$). **Injective:** on $C$ the shift $c_n\mapsto c_{n+1}$ is injective; on the complement $g$ is the identity; $g(C)=C\setminus\{0\}$ is disjoint from the complement. **Surjective:** $g(C)\cup([0,1)\setminus C)=\{\tfrac12,\tfrac13,\dots\}\cup\big((0,1)\setminus\{\tfrac12,\tfrac13,\dots\}\big)=(0,1)$. So $g$ is a bijection. $\square$ The countable sequence is shifted one place to make room for $0$; the uncountable rest is untouched.
+> - Let $C=\{0,\tfrac12,\tfrac13,\tfrac14,\dots\}=\{c_1,c_2,\dots\}$ with $c_1=0$, $c_n=\tfrac1n$ ($n\ge2$), and define $g(c_n)=c_{n+1}$ i.e. $g(0)=\tfrac12$, $g(\tfrac1n)=\tfrac1{n+1}$ ($n\ge2$), and $g(x)=x$ for $x\in[0,1)\setminus C$.
+> - **Into $(0,1)$:** $g(0)=\tfrac12$, the shifted values are $\tfrac1{n+1}\in(0,1)$, and the other $x$ are in $(0,1)$ (they are not $0$).
+> - **Injective:** on $C$ the shift $c_n\mapsto c_{n+1}$ is injective; on the complement $g$ is the identity; $g(C)=C\setminus\{0\}$ is disjoint from the complement.
+> - **Surjective:** $g(C)\cup([0,1)\setminus C)=\{\tfrac12,\tfrac13,\dots\}\cup\big((0,1)\setminus\{\tfrac12,\tfrac13,\dots\}\big)=(0,1)$.
+> - So $g$ is a bijection. $\square$ The countable sequence is shifted one place to make room for $0$; the uncountable rest is untouched.
 
 > [!example] Problem 5(b): $[0,1]\sim(0,1)\sim\mathbb R$
-> **$[0,1]\sim(0,1)$:** absorb **two** endpoints by shifting two places. Let $D=\{d_1,d_2,\dots\}$ with $d_1=0$, $d_2=1$, $d_n=\tfrac1{n-1}$ ($n\ge3$), and define $h(d_n)=d_{n+2}$, i.e. $h(0)=\tfrac12$, $h(1)=\tfrac13$, $h(\tfrac1m)=\tfrac1{m+2}$ ($m\ge2$), and $h(x)=x$ on $[0,1]\setminus D$. As in (a): $h$ maps into $(0,1)$, is injective, and $h(D)=\{d_3,d_4,\dots\}=\{\tfrac12,\tfrac13,\dots\}$ together with the untouched rest gives all of $(0,1)$. **$(0,1)\sim\mathbb R$:** the explicit bijection of Lecture 20 (above in this chapter's §5: $f(x)=1-\tfrac1{2x}$ on $(0,\tfrac12]$, $\tfrac1{2(1-x)}-1$ on $[\tfrac12,1)$). Since $\sim$ is an equivalence relation (transitive), $[0,1]\sim(0,1)\sim\mathbb R$. $\square$
+> - **$[0,1]\sim(0,1)$:** absorb **two** endpoints by shifting two places.
+> - Let $D=\{d_1,d_2,\dots\}$ with $d_1=0$, $d_2=1$, $d_n=\tfrac1{n-1}$ ($n\ge3$), and define $h(d_n)=d_{n+2}$, i.e. $h(0)=\tfrac12$, $h(1)=\tfrac13$, $h(\tfrac1m)=\tfrac1{m+2}$ ($m\ge2$), and $h(x)=x$ on $[0,1]\setminus D$.
+> - As in (a): $h$ maps into $(0,1)$, is injective, and $h(D)=\{d_3,d_4,\dots\}=\{\tfrac12,\tfrac13,\dots\}$ together with the untouched rest gives all of $(0,1)$.
+> - **$(0,1)\sim\mathbb R$:** the explicit bijection of Lecture 20 (above in this chapter's §5: $f(x)=1-\tfrac1{2x}$ on $(0,\tfrac12]$, $\tfrac1{2(1-x)}-1$ on $[\tfrac12,1)$).
+> - Since $\sim$ is an equivalence relation (transitive), $[0,1]\sim(0,1)\sim\mathbb R$. $\square$
 
 ## Team quiz on Assignments 6–9, Questions 1–3 (added 2026-11-21)
 <span class="scope-taught">taught</span> *the instructor's six-question [[Team_Quiz_Assignments_6-9_with_Solutions.pdf|team quiz]] with solutions, discussed in the last tutorial (Classroom, Batch 1, 18 Nov 2026); end-sem portion items 1–2*
@@ -302,12 +341,20 @@ Black boxes assumed (proved later by induction, [[PA05 Induction and the Number 
 > [!question] Q2 · Pairs. $S=\{(m,n)\in\mathbb N\times\mathbb N:m<n\}$. Find a bijection $F:\mathbb N\times\mathbb N\to S$, prove it, and deduce that $S$ is countably infinite (you may use that $\mathbb N\times\mathbb N$ is).
 
 > [!solution]- Solution (as on the sheet)
-> $F(a,b)=(a,a+b)$. Since $b\ge1$, $a<a+b$: $F$ maps into $S$. *Injective:* $F(a,b)=F(c,d)\Rightarrow a=c$, then $a+b=c+d\Rightarrow b=d$. *Surjective:* for $(m,n)\in S$, $n-m\in\mathbb N$ and $F(m,n-m)=(m,n)$. Compose with a bijection $\mathbb N\to\mathbb N\times\mathbb N$: $S\sim\mathbb N$.
+> - $F(a,b)=(a,a+b)$. Since $b\ge1$, $a<a+b$: $F$ maps into $S$.
+> - *Injective:* $F(a,b)=F(c,d)\Rightarrow a=c$, then
+>
+>   $$
+>   a+b=c+d\Rightarrow b=d.
+>   $$
+> - *Surjective:* for $(m,n)\in S$, $n-m\in\mathbb N$ and $F(m,n-m)=(m,n)$. Compose with a bijection $\mathbb N\to\mathbb N\times\mathbb N$: $S\sim\mathbb N$.
 
 > [!question] Q3 · A sequence missing from a list. $A$ = all infinite 0–1 sequences with first entry 0. Show $A$ is infinite; given any list $a^{(1)},a^{(2)},\dots$ in $A$, construct an element of $A$ not in the list; conclude $A$ is uncountable.
 
 > [!solution]- Solution (as on the sheet)
-> *Infinite:* the sequences with exactly one 1, at position $2,3,4,\dots$, are distinct elements of $A$. *Diagonal:* $b_1=0$, $b_{n+1}=1-a^{(n)}_{n+1}$. Then $b\in A$ and $b$ differs from $a^{(n)}$ at position $n+1$, so $b$ is in no list. Since $A$ is infinite and no list exhausts it, $A$ is uncountable. **The sheet's check:** "changing the first entry would produce a sequence outside $A$. The formula above keeps that entry fixed" — the trap is to flip the diagonal $a^{(n)}_n$, which at $n=1$ would set $b_1=1\notin A$: shift the diagonal by one.
+> - *Infinite:* the sequences with exactly one 1, at position $2,3,4,\dots$, are distinct elements of $A$. *Diagonal:* $b_1=0$, $b_{n+1}=1-a^{(n)}_{n+1}$.
+> - Then $b\in A$ and $b$ differs from $a^{(n)}$ at position $n+1$, so $b$ is in no list. Since $A$ is infinite and no list exhausts it, $A$ is uncountable.
+> - **The sheet's check:** "changing the first entry would produce a sequence outside $A$. The formula above keeps that entry fixed" — the trap is to flip the diagonal $a^{(n)}_n$, which at $n=1$ would set $b_1=1\notin A$: shift the diagonal by one.
 
 Q4–Q6 of the quiz are in [[PA08 Mathematical Induction]] (Practice 4, the product sum), [[PA09 Strong Induction and Recursion]] (the postage problem $4x+5y$) and [[PA10 Well-Ordering and Well-Ordered Pairs]] (the least-denominator proof of $\sqrt2\notin\mathbb Q$).
 

@@ -31,7 +31,8 @@ tags: [subject/qm, type/concept, taught, extra/beyond, src/lecture-notes, src/ow
 | $\langle A\rangle=\int\psi^*\hat A\psi$ | $\langle\psi\vert\hat A\vert\psi\rangle$ |
 
 ## Outer products and projectors
-$|\phi\rangle\langle\psi|$ is an operator ($|\chi\rangle\mapsto|\phi\rangle\langle\psi|\chi\rangle$). $\hat P_n=|n\rangle\langle n|$ projects on rung $n$, $\hat P_n^2=\hat P_n$, and $\sum_n\hat P_n=\hat 1$ ([[Completeness Relation]]). The measurement postulate says: probability $|\langle a|\psi\rangle|^2=\langle\psi|\hat P_a|\psi\rangle$, and the state afterwards is $\hat P_a|\psi\rangle/\|\hat P_a|\psi\rangle\|$.
+- $|\phi\rangle\langle\psi|$ is an operator ($|\chi\rangle\mapsto|\phi\rangle\langle\psi|\chi\rangle$). $\hat P_n=|n\rangle\langle n|$ projects on rung $n$, $\hat P_n^2=\hat P_n$, and $\sum_n\hat P_n=\hat 1$ ([[Completeness Relation]]).
+- The measurement postulate says: probability $|\langle a|\psi\rangle|^2=\langle\psi|\hat P_a|\psi\rangle$, and the state afterwards is $\hat P_a|\psi\rangle/\|\hat P_a|\psi\rangle\|$.
 
 ## Matrix elements
 $A_{mn}=\langle m|\hat A|n\rangle$; for the adjoint, $(A^\dagger)_{mn}=A_{nm}^*$ ([[Hermitian Conjugate]]).

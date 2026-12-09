@@ -15,7 +15,10 @@ tags: [subject/thermo, type/practice, taught, extra/beyond, src/exam-paper, stat
 <span class="scope-taught">taught · past paper of this course</span> <span class="scope-extra-beyond">extra · beyond (solutions mine)</span>
 
 > [!info] The paper
-> *Thermodynamics*, TD2213, end-semester examination of the **2026 January semester** (date of exam **29 April 2026**; 2 hours; 40 marks), instructors **Prof. Arun Venkatnathan** and **Prof. Sunil S. Bhagwat** — the previous run of this course. Source: three phone photos of the paper ([[WhatsApp Image 2026-11-14 at 1.20.19 PM.jpeg|p.1]], [[WhatsApp Image 2026-11-14 at 1.20.19 PM(1).jpeg|p.2]], [[WhatsApp Image 2026-11-14 at 1.20.20 PM.jpeg|p.3, data]]), moved from `~/Downloads` into `physics/thermodynamics-stat-mech/lecture-notes-slides/` on 2026-11-21; read from the images. **No answer key**: every solution below is mine; all numbers are reproduced by `scripts/td2213_endsem2026_numbers.py` with the paper's own data and constants. Section A: Q1, Q2, and **Q3 or Q4**; Section B (Q5–Q11) compulsory.
+> - *Thermodynamics*, TD2213, end-semester examination of the **2026 January semester** (date of exam **29 April 2026**; 2 hours; 40 marks), instructors **Prof. Arun Venkatnathan** and **Prof. Sunil S. Bhagwat** — the previous run of this course.
+> - Source: three phone photos of the paper ([[WhatsApp Image 2026-11-14 at 1.20.19 PM.jpeg|p.1]], [[WhatsApp Image 2026-11-14 at 1.20.19 PM(1).jpeg|p.2]], [[WhatsApp Image 2026-11-14 at 1.20.20 PM.jpeg|p.3, data]]), moved from `~/Downloads` into `physics/thermodynamics-stat-mech/lecture-notes-slides/` on 2026-11-21; read from the images.
+> - **No answer key**: every solution below is mine; all numbers are reproduced by `scripts/td2213_endsem2026_numbers.py` with the paper's own data and constants.
+> - Section A: Q1, Q2, and **Q3 or Q4**; Section B (Q5–Q11) compulsory.
 
 ## The data sheet (paper p.3)
 - **Data 1**: $C_p^0=A+BT+CT^2+DT^3$ in cal mol⁻¹ K⁻¹. **Data 2**: acentric factor $\omega=-1.0-\log_{10}\big(P^{\text{sat}}/P_c\big)\big|_{T=0.7T_c}$. **Data 3**: Redlich–Kwong $P=\dfrac{RT}{V-b}-\dfrac{a}{\sqrt T\,V(V+b)}$ with $a=0.42748\,R^2T_c^{2.5}/P_c$, $b=0.08664\,RT_c/P_c$. **Data 4**: $k_B=1.38\times10^{-23}$ J K⁻¹, $h=6.626\times10^{-34}$ J s, 1 cal = 4.1858 J, 1 atm = 1.01325 × 10⁵ Pa = 1.01325 bar, and a handwritten "1 Hz = 3 × 10¹⁰ cm⁻¹" ([!verify] this should read **1 cm⁻¹ ↔ 3 × 10¹⁰ Hz**).
@@ -27,7 +30,16 @@ tags: [subject/thermo, type/practice, taught, extra/beyond, src/exam-paper, stat
 > Body A at $T_A$ is in contact with body B at $T_B$; heat flows only from A to B at the rate $\dot Q_B\propto(T_A-T_B)$, strictly between A and B. Estimate the rate of entropy change of A and of B.
 
 > [!solution]- Solution ([[TH04 The Second Law Carnot Engines and Entropy]])
-> Write $\dot Q_B=k(T_A-T_B)$, $k>0$. Each body receives its heat reversibly at its own temperature (internal equilibrium): $\dot S_A=-\dot Q_B/T_A=-k(T_A-T_B)/T_A$, $\dot S_B=+\dot Q_B/T_B=k(T_A-T_B)/T_B$. Total (the isolated pair): $\dot S_{\text{gen}}=k(T_A-T_B)\big(\tfrac1{T_B}-\tfrac1{T_A}\big)=\dfrac{k(T_A-T_B)^2}{T_AT_B}\ge0$, zero only when $T_A=T_B$: heat flowing down a temperature difference generates entropy, as the second law requires.
+> - Write $\dot Q_B=k(T_A-T_B)$, $k>0$.
+> - Each body receives its heat reversibly at its own temperature (internal equilibrium): $\dot S_A=-\dot Q_B/T_A=-k(T_A-T_B)/T_A$,
+>
+>   $$
+>   \begin{aligned}
+>   \dot S_B&=+\dot Q_B/T_B\\
+>   &=k(T_A-T_B)/T_B
+>   \end{aligned}.
+>   $$
+> - Total (the isolated pair): $\dot S_{\text{gen}}=k(T_A-T_B)\big(\tfrac1{T_B}-\tfrac1{T_A}\big)=\dfrac{k(T_A-T_B)^2}{T_AT_B}\ge0$, zero only when $T_A=T_B$: heat flowing down a temperature difference generates entropy, as the second law requires.
 
 > [!question] Q2 (5) · LPG cylinder
 > An LPG cylinder containing only propane is designed to operate at 25 °C. Calculate the pressure it must withstand if the temperature reaches 45 °C. (Hint: $T_b$ is the boiling point at atmospheric pressure.)
@@ -48,7 +60,8 @@ tags: [subject/thermo, type/practice, taught, extra/beyond, src/exam-paper, stat
 > (d) Integrate from $V=\infty$ (0 bar, ideal) to $V$: $C_v(V)-C_v^0=-\frac{3a}{4T^{3/2}}\int_\infty^V\frac{dV'}{V'(V'+b)}=\frac{3a}{4bT^{3/2}}\ln\Big(1+\frac bV\Big)$. Methane: $a=31.73$ L² atm K^½ mol⁻², $b=0.02967$ L mol⁻¹ ($R=0.08206$ L atm mol⁻¹ K⁻¹). With $V=0.2111$: $\Delta C_v=0.02049$ L atm mol⁻¹ K⁻¹ $=\mathbf{2.08}$ J mol⁻¹ K⁻¹ (numerical integration agrees), so $C_v(100\ \text{bar})=\mathbf{29.46}$ J mol⁻¹ K⁻¹. Consistency: RK at $V=0.2111$, 25 °C gives 98.7 atm = **100.0 bar**, as the paper states.
 
 > [!question] Q4 (5, alternative to Q3) · Steam expansion
-> Steam at 30 bar and 550 °C expands adiabatically and reversibly to 7 bar. Estimate the final temperature from the ideal-gas equation of state with $C_p=40$ J mol⁻¹ K⁻¹ independent of temperature. Write the steps to calculate the entropy for a real gas for this process.
+> - Steam at 30 bar and 550 °C expands adiabatically and reversibly to 7 bar. Estimate the final temperature from the ideal-gas equation of state with $C_p=40$ J mol⁻¹ K⁻¹ independent of temperature.
+> - Write the steps to calculate the entropy for a real gas for this process.
 
 > [!solution]- Solution ([[TH03 The Ideal Gas and Adiabatic Processes]], [[TH10 Open Systems Mixing and Reacting Gases]])
 > Reversible + adiabatic = isentropic: $C_p\ln(T_2/T_1)-R\ln(P_2/P_1)=0$, so $T_2=T_1(P_2/P_1)^{R/C_p}=823.15\times(7/30)^{0.2079}=\mathbf{608\ K\ (335\ °C)}$.
@@ -72,7 +85,8 @@ tags: [subject/thermo, type/practice, taught, extra/beyond, src/exam-paper, stat
 > $2\mathrm H(g)\to\mathrm H_2$, $\Delta C_p=6.0+2.0\times10^{-3}T$ J K⁻¹, $\Delta H^\circ_{298}=-20.0$ kJ mol⁻¹. At what temperature is $\Delta H^\circ=0$?
 
 > [!solution]- Solution ([[TH07 Enthalpy Thermochemistry and Calorimetry]])
-> $\Delta H(T)=\Delta H_{298}+\int_{298}^T\Delta C_p\,dT=-20000+6.0(T-298)+1.0\times10^{-3}(T^2-298^2)$. Setting it to zero: $10^{-3}T^2+6T-21877=0$ → $T=\mathbf{2557\ K}$. *(The data are clearly illustrative: the real H–H bond enthalpy is ≈ 436 kJ mol⁻¹, so this is an exercise in Kirchhoff's law, not chemistry.)*
+> - $\Delta H(T)=\Delta H_{298}+\int_{298}^T\Delta C_p\,dT=-20000+6.0(T-298)+1.0\times10^{-3}(T^2-298^2)$. Setting it to zero: $10^{-3}T^2+6T-21877=0$ → $T=\mathbf{2557\ K}$.
+> - *(The data are clearly illustrative: the real H–H bond enthalpy is ≈ 436 kJ mol⁻¹, so this is an exercise in Kirchhoff's law, not chemistry.)*
 
 > [!question] Q8 (3) · Vibrational partition function of F₂
 > $q_{\text{vib}}=1/(1-e^{-\Theta_{\text{vib}}/T})$; fundamental frequency $2.676\times10^{13}$ Hz. $\Theta_{\text{vib}}$ and $q_{\text{vib}}$ at 25 °C.
@@ -90,7 +104,10 @@ tags: [subject/thermo, type/practice, taught, extra/beyond, src/exam-paper, stat
 > Internal energy and entropy from the translational partition function of a D₂ molecule confined to a 100 cm³ vessel at 25 °C.
 
 > [!solution]- Solution ([[SM03 The Canonical Ensemble]], [[SM08 Quantum Ensembles and Identical Particles]])
-> $m=4.028$ u $=6.69\times10^{-27}$ kg; thermal wavelength $\Lambda=h/\sqrt{2\pi mk_BT}=0.504$ Å; $q_{\text{trans}}=V/\Lambda^3=10^{-4}/(5.04\times10^{-11})^3=\mathbf{7.8\times10^{26}}$. **Energy**: $U=k_BT^2\,\partial\ln q/\partial T=\tfrac32k_BT=6.17\times10^{-21}$ J per molecule, $\tfrac32RT=\mathbf{3.72}$ **kJ mol⁻¹**. **Entropy** ([!verify] the paper does not say how many molecules): for **one mole** in 100 cm³ (indistinguishable, Sackur–Tetrode) $S=R[\ln(q/N_A)+\tfrac52]=\mathbf{80.4}$ J mol⁻¹ K⁻¹; for a single molecule, $S=k_B(\ln q+\tfrac32)=8.75\times10^{-22}$ J K⁻¹. State which reading you use.
+> - $m=4.028$ u $=6.69\times10^{-27}$ kg; thermal wavelength $\Lambda=h/\sqrt{2\pi mk_BT}=0.504$ Å; $q_{\text{trans}}=V/\Lambda^3=10^{-4}/(5.04\times10^{-11})^3=\mathbf{7.8\times10^{26}}$.
+> - **Energy**: $U=k_BT^2\,\partial\ln q/\partial T=\tfrac32k_BT=6.17\times10^{-21}$ J per molecule, $\tfrac32RT=\mathbf{3.72}$ **kJ mol⁻¹**.
+> - **Entropy** ([!verify] the paper does not say how many molecules): for **one mole** in 100 cm³ (indistinguishable, Sackur–Tetrode) $S=R[\ln(q/N_A)+\tfrac52]=\mathbf{80.4}$ J mol⁻¹ K⁻¹; for a single molecule, $S=k_B(\ln q+\tfrac32)=8.75\times10^{-22}$ J K⁻¹.
+> - State which reading you use.
 
 > [!question] Q11 (2+1+2) · Four distinguishable particles
 > Four distinguishable particles in six levels with energies 0, 1, 2, 3, 4, 5; total energy 5 units. Find all distributions, the number of microstates of each, the most probable distribution, and show that the energy distribution follows Maxwell–Boltzmann.
@@ -107,7 +124,9 @@ tags: [subject/thermo, type/practice, taught, extra/beyond, src/exam-paper, stat
 > | 0,0,0,5 | 3 0 0 0 0 1 | 4 |
 > | 1,1,1,2 | 0 3 1 0 0 0 | 4 |
 >
-> **6 distributions, 56 microstates** (check: the number of ways to give 5 quanta to 4 distinguishable particles is $\binom{8}{3}=56$). **Most probable**: four distributions **tie** at $W=12$ ([!verify] the question expects one; with so few particles there is no unique maximum — say so). **Boltzmann**: averaging the occupation of each level over all 56 equally likely microstates gives $\bar n=1.50,\,1.07,\,0.71,\,0.43,\,0.21,\,0.07$ for $\epsilon=0..5$: falling roughly geometrically (ratios 0.71, 0.67, 0.60, 0.50), i.e. $\bar n_i\propto e^{-\beta\epsilon_i}$ with $\beta\epsilon\approx0.4$ for the lower levels; the deviation at high levels is the finite-size (energy-cap) effect, which vanishes as $N\to\infty$, when the most probable distribution becomes sharply the Boltzmann one.
+> - **6 distributions, 56 microstates** (check: the number of ways to give 5 quanta to 4 distinguishable particles is $\binom{8}{3}=56$).
+> - **Most probable**: four distributions **tie** at $W=12$ ([!verify] the question expects one; with so few particles there is no unique maximum — say so).
+> - **Boltzmann**: averaging the occupation of each level over all 56 equally likely microstates gives $\bar n=1.50,\,1.07,\,0.71,\,0.43,\,0.21,\,0.07$ for $\epsilon=0..5$: falling roughly geometrically (ratios 0.71, 0.67, 0.60, 0.50), i.e. $\bar n_i\propto e^{-\beta\epsilon_i}$ with $\beta\epsilon\approx0.4$ for the lower levels; the deviation at high levels is the finite-size (energy-cap) effect, which vanishes as $N\to\infty$, when the most probable distribution becomes sharply the Boltzmann one.
 
 ## Topic map: where each question is taught
 | question | topic | vault |

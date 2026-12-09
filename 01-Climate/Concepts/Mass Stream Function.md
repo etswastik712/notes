@@ -15,7 +15,8 @@ tags: [subject/climate, type/concept, taught, extra/book, extra/beyond, src/suha
 > [!definition] Definition
 > For a zonal-mean circulation, the **mass stream function** is
 > $$\psi(\varphi,p)=\frac{2\pi a\cos\varphi}{g}\int_0^{p}[v]\,\mathrm dp' \qquad[\mathrm{kg\,s^{-1}}]$$
-> where $[v]$ is the zonal-mean northward wind. It is the **net northward mass flux across a latitude circle above pressure level $p$**. Contours of $\psi$ are the streamlines of the meridional circulation: flow runs *along* them, faster where they are closer together.
+> - where $[v]$ is the zonal-mean northward wind. It is the **net northward mass flux across a latitude circle above pressure level $p$**.
+> - Contours of $\psi$ are the streamlines of the meridional circulation: flow runs *along* them, faster where they are closer together.
 
 - **Boundary values:** $\psi=0$ at the top ($p=0$) and at the ground (no net mass transport across a latitude circle in steady state).
 - **Sign:** $\psi>0$ means northward flux above and southward below: a **clockwise** circle in a latitude–height plot (north to the right): the Northern-Hemisphere Hadley cell. $\psi<0$ is anticlockwise.

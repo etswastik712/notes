@@ -111,7 +111,10 @@ $$
 
 
 > [!example] 🖼 Reading the diagram: Slide 29: the ASTER pictures
-> Left: forward image and backward image of a stereo pair with lines joining “corresponding points” (A, B, C, D, E) to their positions on the terrain and sea level – the geometry of Fig. (stereo). Centre: the ASTER data are 60 km $\times$ 60 km scenes; software combines *all* scenes ever acquired over an area into a seamless DEM. The red coverage map shows where many observations exist (deeper red = more observations = better accuracy). Right of it: pipeline “automated processing $\to$ seamless wide-coverage DEM $\to$ ASTER GDEM applied to all land area, easy to use with selective cropping”.
+> - Left: forward image and backward image of a stereo pair with lines joining “corresponding points” (A, B, C, D, E) to their positions on the terrain and sea level – the geometry of Fig. (stereo).
+> - Centre: the ASTER data are 60 km $\times$ 60 km scenes; software combines *all* scenes ever acquired over an area into a seamless DEM.
+> - The red coverage map shows where many observations exist (deeper red = more observations = better accuracy).
+> - Right of it: pipeline “automated processing $\to$ seamless wide-coverage DEM $\to$ ASTER GDEM applied to all land area, easy to use with selective cropping”.
 
 
 ### Structure from motion (slides 29–30)
@@ -119,7 +122,9 @@ $$
 > [!figure]- 🖼 Slides 29–30: open to see the slides this section explains
 > ![[pre_029.jpg|300]] ![[pre_030.jpg|300]]
 
-Photographs taken from many positions (a phone or drone video around a stream, e.g. the Andharvan stream, slide 30) are treated as many stereo pairs. The unknowns are the 3-D positions of matched features *and* the camera positions; solving them simultaneously by least squares (“bundle adjustment”) reconstructs a point cloud, which is gridded into a DEM (slide 30: 3DF Zephyr result, colour = elevation). The ground geometry is the same as (12), with unknown $B$ and $H$, so absolute scale requires at least one known distance.
+- Photographs taken from many positions (a phone or drone video around a stream, e.g. the Andharvan stream, slide 30) are treated as many stereo pairs.
+- The unknowns are the 3-D positions of matched features *and* the camera positions; solving them simultaneously by least squares (“bundle adjustment”) reconstructs a point cloud, which is gridded into a DEM (slide 30: 3DF Zephyr result, colour = elevation).
+- The ground geometry is the same as (12), with unknown $B$ and $H$, so absolute scale requires at least one known distance.
 
 
 ## Terrain derivatives on a grid
@@ -173,7 +178,10 @@ Photographs taken from many positions (a phone or drone video around a stream, e
 > \sigma_p=\frac{\sigma_z}{\sqrt2 \Delta}.
 > $$
 >
-> **3.** For $\sigma_z=10$ m, $\Delta=30$ m: $\sigma_p\approx0.24$ (about $13^\circ$) – an upper bound because errors of adjacent cells are correlated, but it shows why slopes computed from coarse DEMs of gentle terrain are unreliable. What matters is the error *relative to the true slope*. On the Sahyadri escarpment ($\tan30^\circ=0.58$) an error of $\pm0.24$ blurs the number but keeps the steepness obvious. On the Deccan plateau, with slopes of a few per cent ($\tan s\approx0.02$–0.05), the same error is five to ten times the signal, so its slope map is mostly noise.
+> **3.** For $\sigma_z=10$ m, $\Delta=30$ m: $\sigma_p\approx0.24$ (about $13^\circ$) – an upper bound because errors of adjacent cells are correlated, but it shows why slopes computed from coarse DEMs of gentle terrain are unreliable.
+>
+> - What matters is the error *relative to the true slope*. On the Sahyadri escarpment ($\tan30^\circ=0.58$) an error of $\pm0.24$ blurs the number but keeps the steepness obvious.
+> - On the Deccan plateau, with slopes of a few per cent ($\tan s\approx0.02$–0.05), the same error is five to ten times the signal, so its slope map is mostly noise.
 >
 > **4.** Conversely a horizontal resolution coarser than the landform smooths it: slopes are underestimated and channels vanish (Nyquist: a feature needs $\gtrsim2$ cells to be seen).
 
@@ -182,7 +190,10 @@ Photographs taken from many positions (a phone or drone video around a stream, e
 
 
 > [!example] 🖼 Reading the diagram: Slides 25–27, 34: the Western Ghats DEM, slope map and neighbourhood
-> Slide 26 shows one ASTER GDEM tile of the Konkan–Sahyadri region as a grey-scale raster (left) and as a colour ramp (right, legend 0, 300, 600, 900, 1200 m: blue = sea level, red = high). The Arabian Sea is the flat blue; the Ghat escarpment is the sharp transition from blue to red running north–south; to its east the elevation decreases gently (yellow-orange) toward the plateau, and the rivers of the eastern slope form the pale drainage network. Slide 27 shows the derived *slope map*: steep slopes (red) concentrate along the escarpment and river gorges; the purple circle marks Pune, on a gently sloping (blue) surface. Slide 34 shows the local DEM as a colour ramp (its layer list also carries a global elevation layer with legend $-7000$ to $7000$ m), contour lines (orange), a road map used as base map, and an extracted river network with a lake, illustrating that a GIS can overlay vector data (contours, rivers) on raster data.
+> - Slide 26 shows one ASTER GDEM tile of the Konkan–Sahyadri region as a grey-scale raster (left) and as a colour ramp (right, legend 0, 300, 600, 900, 1200 m: blue = sea level, red = high).
+> - The Arabian Sea is the flat blue; the Ghat escarpment is the sharp transition from blue to red running north–south; to its east the elevation decreases gently (yellow-orange) toward the plateau, and the rivers of the eastern slope form the pale drainage network.
+> - Slide 27 shows the derived *slope map*: steep slopes (red) concentrate along the escarpment and river gorges; the purple circle marks Pune, on a gently sloping (blue) surface.
+> - Slide 34 shows the local DEM as a colour ramp (its layer list also carries a global elevation layer with legend $-7000$ to $7000$ m), contour lines (orange), a road map used as base map, and an extracted river network with a lake, illustrating that a GIS can overlay vector data (contours, rivers) on raster data.
 
 
 <!-- ls-depth:LS03:1 -->
@@ -237,17 +248,25 @@ Drainage area is the variable through which rivers connect to discharge and stre
 > **Contributing area.** If each cell passes all its water to one neighbour (D8), the area draining through cell $c$ is $A(c)=\Delta^2\times(1+\text{number of cells upstream})$, a sum computed in one pass if cells are processed from the highest to the lowest. That order works because water only flows downhill: every cell upstream of $c$ is higher than $c$, so its count is already final when $c$ is reached. A cell belongs to a *channel* where $A\ge A_c$ (the threshold): the number of stream cells in a basin therefore depends on a modelling choice, which is why the same DEM gives a sparser or denser network in different tutorials ([[LS20 GIS and TopoToolbox Practicals]]).
 > **Strahler order and Horton's laws.** Headwater channels have order 1; when two channels of order $u$ meet the result has order $u+1$, otherwise the higher order continues. Natural networks obey (empirically) *geometric* laws: the number of streams falls as $N_u\propto R_b^{-u}$ with the **bifurcation ratio** $R_b\approx3$–5, and the mean stream length grows as $\bar L_u\propto R_l^{u}$ with $R_l\approx1.5$–3.5. Geometric series in $u$ mean the network is *self-similar*: zooming in looks like the whole.
 > **Hack's law.** The length $L$ of the main stream grows with the area as $L=cA^{h}$, $c\approx1.4$ and $h\approx0.6$ ($L$, $A$ in km; e.g. $A=100\ \mathrm{km^2}$: $L=22$ km; $A=10^4$: 352 km). If basins were geometrically similar we would have $h=0.5$ ($A\propto L^2$); $h>0.5$ says large basins are relatively *elongated* (or their channels are wiggly, i.e. fractal). `[verify]` the constants against A&A ch. 11–12 (found: A&A discuss drainage density and "fractal primer" at PDF pp.368–369).
-> **Drainage density and hillslope length.** $D_d=\sum L_i/A$ (total channel length per unit area, A&A PDF p.368). Imagine parallel channels with spacing $s$ in a basin of area $A$: the channel length is $A/s$, so $D_d=1/s$ and a point on the ground is on average $s/4$ from the nearest channel (the distance to the nearest of two bounding channels is uniform on $[0,s/2]$), while the *flow path* from the divide to the channel has mean length $\bar\ell\approx s/2=1/(2D_d)$. **Numbers:** $D_d=0.5\ \mathrm{km^{-1}}$ (arid, permeable) gives $\bar\ell\approx1$ km; $D_d=2\ \mathrm{km^{-1}}$: 250 m; $D_d=10$: 50 m (badlands). This single length sets the hillslope response time $\tau=\ell^2/D$ of [[LS01 Landscapes as Physical Systems]] and [[LS12 Hillslope Transport and the Diffusion Equation]], and the dominance of diffusive versus fluvial erosion ([[LS16 Fluvial Landscapes]]).
+> - **Drainage density and hillslope length.** $D_d=\sum L_i/A$ (total channel length per unit area, A&A PDF p.368).
+> - Imagine parallel channels with spacing $s$ in a basin of area $A$: the channel length is $A/s$, so $D_d=1/s$ and a point on the ground is on average $s/4$ from the nearest channel (the distance to the nearest of two bounding channels is uniform on $[0,s/2]$), while the *flow path* from the divide to the channel has mean length $\bar\ell\approx s/2=1/(2D_d)$.
+> - **Numbers:** $D_d=0.5\ \mathrm{km^{-1}}$ (arid, permeable) gives $\bar\ell\approx1$ km; $D_d=2\ \mathrm{km^{-1}}$: 250 m; $D_d=10$: 50 m (badlands).
+> - This single length sets the hillslope response time $\tau=\ell^2/D$ of [[LS01 Landscapes as Physical Systems]] and [[LS12 Hillslope Transport and the Diffusion Equation]], and the dominance of diffusive versus fluvial erosion ([[LS16 Fluvial Landscapes]]).
 
 > [!example] Why D8 is only a first approximation
-> D8 forces water into one of 8 directions. A hillslope whose true aspect is $20^\circ$ off the grid axis is routed along the axis (or the diagonal), so parallel flow lines are artificially *parallel to the grid* and converge into fake rills; multiple-flow-direction schemes (e.g. D$\infty$, which splits flow between the two neighbours bounding the steepest triangular facet, Tarboton 1997; recalled, `[verify]`) spread it. Even a perfect channel suffers a length bias: a stream running at angle $\theta$ from a grid axis must be digitised with axis and diagonal steps, so its length on the grid is $L_{\rm true}(\cos\theta+(\sqrt2-1)\sin\theta)$, **up to $+8.2\%$ at $\theta=22.5^\circ$** (computed; figure above). Slope along the channel ($\Delta z/L$) is then *underestimated* by up to 8 %, and the stream-power slope in [[LS16 Fluvial Landscapes]] inherits the error.
+> - D8 forces water into one of 8 directions.
+> - A hillslope whose true aspect is $20^\circ$ off the grid axis is routed along the axis (or the diagonal), so parallel flow lines are artificially *parallel to the grid* and converge into fake rills; multiple-flow-direction schemes (e.g. D$\infty$, which splits flow between the two neighbours bounding the steepest triangular facet, Tarboton 1997; recalled, `[verify]`) spread it.
+> - Even a perfect channel suffers a length bias: a stream running at angle $\theta$ from a grid axis must be digitised with axis and diagonal steps, so its length on the grid is $L_{\rm true}(\cos\theta+(\sqrt2-1)\sin\theta)$, **up to $+8.2\%$ at $\theta=22.5^\circ$** (computed; figure above).
+> - Slope along the channel ($\Delta z/L$) is then *underestimated* by up to 8 %, and the stream-power slope in [[LS16 Fluvial Landscapes]] inherits the error.
 
 
 ## Hypsometry: how much area at each elevation (slides 56–57)
 
 
 > [!definition] Definition: Hypsometric curve and hypsometric integral
-> Let $A(>h)$ be the area of the surface above elevation $h$ and $A_\mathrm{tot}$ the total area. The *hypsometric curve* is $a(h)=A(>h)/A_\mathrm{tot}$ (a cumulative distribution); its negative derivative $f(h)=-\mathrm{d} a/\mathrm{d} h$ is the *elevation histogram* (probability density of elevation). The *hypsometric integral* is $(\bar h-h_{\min})/(h_{\max}-h_{\min})$, the fraction of the height range below the mean elevation $\bar h$.
+> - Let $A(>h)$ be the area of the surface above elevation $h$ and $A_\mathrm{tot}$ the total area.
+> - The *hypsometric curve* is $a(h)=A(>h)/A_\mathrm{tot}$ (a cumulative distribution); its negative derivative $f(h)=-\mathrm{d} a/\mathrm{d} h$ is the *elevation histogram* (probability density of elevation).
+> - The *hypsometric integral* is $(\bar h-h_{\min})/(h_{\max}-h_{\min})$, the fraction of the height range below the mean elevation $\bar h$.
 
 
 ![[ls_fig10.png]]
@@ -258,7 +277,9 @@ Drainage area is the variable through which rivers connect to discharge and stre
 
 
 > [!example] 🖼 Reading the diagram: Slides 56–57
-> Slide 56 is a global ETOPO DEM (land in grey, ocean floors in cyan shades). Slide 57 repeats it with the elevation histogram: there are *two* preferred levels, not one. A single population (e.g. Gaussian) of topography would be unimodal; the bimodal shape means the surface falls into two classes of crust at two different levels. Isostasy (Chapter 7) explains it: continental crust is thicker and less dense than oceanic crust plus mantle, so it floats higher; the sparse area between the modes is the continental shelf and slope.
+> - Slide 56 is a global ETOPO DEM (land in grey, ocean floors in cyan shades). Slide 57 repeats it with the elevation histogram: there are *two* preferred levels, not one.
+> - A single population (e.g. Gaussian) of topography would be unimodal; the bimodal shape means the surface falls into two classes of crust at two different levels.
+> - Isostasy (Chapter 7) explains it: continental crust is thicker and less dense than oceanic crust plus mantle, so it floats higher; the sparse area between the modes is the continental shelf and slope.
 
 <!-- ls-depth:LS03:3 -->
 > [!derivation] Derivation · 🟡 Extra · book / 🔵 beyond: the hypsometric curve is a probability distribution (link to [[Probability - Course Map]])
@@ -273,7 +294,9 @@ Drainage area is the variable through which rivers connect to discharge and stre
 ![[pre_034.jpg|520]]
 
 > [!example] 🖼 Reading the diagram: Slide 34: Our neighbourhood in QGIS
-> Four panels from the local-landscape exercise. A QGIS window with a DEM classified in a blue–red elevation ramp (left); a contour map with hillshade (brown contour lines on grey relief, top right); and two map views of the local area (a street map and a drainage-network map with a blue lake) bottom right. The slide shows what the exercise delivers: elevation classes, contours and the stream network from one DEM ([[Landscapes and Geomorphology - Course Map]], practicals).
+> - Four panels from the local-landscape exercise.
+> - A QGIS window with a DEM classified in a blue–red elevation ramp (left); a contour map with hillshade (brown contour lines on grey relief, top right); and two map views of the local area (a street map and a drainage-network map with a blue lake) bottom right.
+> - The slide shows what the exercise delivers: elevation classes, contours and the stream network from one DEM ([[Landscapes and Geomorphology - Course Map]], practicals).
 
 
 <!-- ls-depth:LS03:4 -->

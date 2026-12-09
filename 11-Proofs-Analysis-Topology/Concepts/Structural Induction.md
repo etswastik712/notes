@@ -16,7 +16,8 @@ tags: [subject/analysis, type/concept, extra/book, extra/beyond, src/own-notes, 
 > 🟡 **extra · book:** Sundstrom §4.3. 🔵 the tree counts are mine ([[PA09 Strong Induction and Recursion]] §5).
 
 > [!result] Statement
-> Objects are defined by basic cases and construction rules. If the basic objects have the property and every rule preserves it, all objects have it (strong induction on size). Full binary trees: leaves $=$ internal nodes $+1$; height $h\Rightarrow$ at most $2^h$ leaves; $m$ internal nodes $\Rightarrow$ $C_m$ shapes ([[Catalan Numbers]]).
+> - Objects are defined by basic cases and construction rules. If the basic objects have the property and every rule preserves it, all objects have it (strong induction on size).
+> - Full binary trees: leaves $=$ internal nodes $+1$; height $h\Rightarrow$ at most $2^h$ leaves; $m$ internal nodes $\Rightarrow$ $C_m$ shapes ([[Catalan Numbers]]).
 
 > [!intuition] In one picture
 > Prove a property of everything built by a recursive recipe by proving it for the ingredients and showing each construction rule keeps it.

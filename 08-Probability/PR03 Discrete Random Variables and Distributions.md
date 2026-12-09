@@ -64,7 +64,12 @@ flowchart LR
 > A **random variable** (rv) is a real-valued function of the outcome of a random experiment: when $n$ dice are rolled we may care only about the sum, not the whole outcome. A **discrete** rv takes at most countably many values $x_1,x_2,\dots$. Its **probability mass function**
 > $$p(x)=P[X=x]\quad(x\in\mathbb R),\qquad p(x_i)>0,\quad\sum_ip(x_i)=1 .$$
 > The **cumulative distribution function** (cdf), defined for **every** random variable, is
-> $$F(a)=P[X\le a]=\sum_{x\le a}p(x).$$
+> $$
+> \begin{aligned}
+> F(a)&=P[X\le a]\\
+> &=\sum_{x\le a}p(x).
+> \end{aligned}
+> $$
 > For a discrete rv it is a **step function** with a jump of height $p(x_i)$ at $x_i$.
 
 > [!key] Properties of every cdf
@@ -78,10 +83,13 @@ flowchart LR
 > $E[X]=0\cdot\tfrac12+1\cdot\tfrac1{10}+2\cdot\tfrac15+3\cdot\tfrac1{10}+3.5\cdot\tfrac1{10}=1.15$.
 
 > [!example] Two dice, sum (20 Aug)
-> Let $X_1,X_2$ be the two faces and $S=X_1+X_2$. $X_1$ and $X_2$ have the **same distribution** (uniform on $\{1,\dots,6\}$) but are **not equal** as random variables (they are different functions on the 36-point space). The pmf of $S$ is $p(s)=\tfrac{6-|s-7|}{36}$ for $s=2,\dots,12$ (Figure PR4.1 B in the next chapter), $E[S]=7$.
+> - Let $X_1,X_2$ be the two faces and $S=X_1+X_2$.
+> - $X_1$ and $X_2$ have the **same distribution** (uniform on $\{1,\dots,6\}$) but are **not equal** as random variables (they are different functions on the 36-point space).
+> - The pmf of $S$ is $p(s)=\tfrac{6-|s-7|}{36}$ for $s=2,\dots,12$ (Figure PR4.1 B in the next chapter), $E[S]=7$.
 
 > [!definition] Indicator random variable (2 Sep)
-> For an event $A$, $\mathbf 1_A=1$ if $A$ occurs and $0$ otherwise. It is Bernoulli$(P[A])$, and $E[\mathbf 1_A]=P[A]$. Counting successes is adding indicators: $X=\sum_i\mathbf 1_{A_i}$.
+> - For an event $A$, $\mathbf 1_A=1$ if $A$ occurs and $0$ otherwise. It is Bernoulli$(P[A])$, and $E[\mathbf 1_A]=P[A]$.
+> - Counting successes is adding indicators: $X=\sum_i\mathbf 1_{A_i}$.
 
 ## 2. Expectation
 <span class="scope-taught">taught</span> *20 and 27 Aug ([[ilovepdf_merged-1.pdf#page=19|p.19]], [[ilovepdf_merged-1.pdf#page=21|pp.21–22]])*
@@ -100,7 +108,11 @@ flowchart LR
 > If $Y=g(X)$ then $\displaystyle E[g(X)]=\sum_ig(x_i)\,p(x_i)$; no pmf of $Y$ is needed. In particular (**linearity**) $E[aX+b]=aE[X]+b$.
 
 > [!proof] Proof · Expectation of a function (LOTUS for discrete $X$, 27 Aug)
-> **1.** *Proof outline.* Let $Y$ take values $y_1,y_2,\dots$ and put $S_j=\{x_i:g(x_i)=y_j\}$; the $S_j$ partition the values of $X$ and $\{Y=y_j\}=\{X\in S_j\}$, so $P[Y=y_j]=\sum_{x_i\in S_j}p(x_i)$.
+> **1.** *Proof outline.* Let $Y$ take values $y_1,y_2,\dots$ and put $S_j=\{x_i:g(x_i)=y_j\}$; the $S_j$ partition the values of $X$ and $\{Y=y_j\}=\{X\in S_j\}$, so
+>
+> $$
+> P[Y=y_j]=\sum_{x_i\in S_j}p(x_i).
+> $$
 >
 > **2.** Then $\sum_ig(x_i)p(x_i)=\sum_j\sum_{x_i\in S_j}y_jp(x_i)=\sum_jy_jP[Y=y_j]=E[Y]$. (The class notes say the proof is not examined, but the formula is.)
 
@@ -125,7 +137,8 @@ flowchart LR
 > **(b) By linearity** (2 Sep, no independence needed for the mean): $E[X]=\sum_iE[X_i]=n\,p$, since $E[X_i]=1\cdot p+0\cdot(1-p)=p$.
 
 > [!example] Two coins with different biases (28 Aug sheet, problem 6)
-> Heads probabilities $0.6$ and $0.7$, independent; $X$ = total heads. $P[X=0]=0.4\cdot0.3=0.12$, $P[X=1]=0.6\cdot0.3+0.4\cdot0.7=0.46$, $P[X=2]=0.42$, and $E[X]=0.6+0.7=1.3$. It is **not** binomial (the probabilities differ), yet linearity still gives the mean.
+> - Heads probabilities $0.6$ and $0.7$, independent; $X$ = total heads. $P[X=0]=0.4\cdot0.3=0.12$, $P[X=1]=0.6\cdot0.3+0.4\cdot0.7=0.46$, $P[X=2]=0.42$, and $E[X]=0.6+0.7=1.3$.
+> - It is **not** binomial (the probabilities differ), yet linearity still gives the mean.
 
 > [!key] Discrete uniform
 > On a finite set $\Omega$: $P[X=x]=1/|\Omega|$. For $\{1,\dots,n\}$, $E[X]=\tfrac{n+1}2$. 🔵 A related but *different* law: the **maximum** of 5 slips drawn without replacement from $\{1,\dots,100\}$ is **not** uniform; its mean is $k(N+1)/(k+1)=5\cdot101/6=84.17$ (the 5 slips cut $\{0,\dots,101\}$ into 6 gaps of equal expected length $101/6$, and the maximum sits 5 gaps up).
@@ -136,7 +149,17 @@ flowchart LR
 > **Sampling with replacement** gives Binomial$(n,\tfrac w{w+b})$; without replacement, the draws are no longer independent but are **exchangeable** (PR02 §3), so each draw is white with the same probability $\tfrac w{w+b}$ and linearity gives the same mean.
 
 > [!example] With vs without replacement (28 Aug sheet, problem 1)
-> 100 slips numbered 1–100, five drawn. $X$ = number of slips $\ge80$ (21 of the 100). With replacement $X\sim$ Bin$(5,0.21)$: $P[X=0]=0.79^5=0.3077$. Without replacement: $P[Y=0]=\binom{79}{5}/\binom{100}5=0.2994$; the hypergeometric pmf is a little tighter around its mean. Probability that **100** appears at least once: $1-0.99^5=0.04901$ (with replacement) against exactly $\tfrac5{100}=0.05$ (without).
+> - 100 slips numbered 1–100, five drawn. $X$ = number of slips $\ge80$ (21 of the 100).
+> - With replacement $X\sim$ Bin$(5,0.21)$:
+>
+>   $$
+>   \begin{aligned}
+>   P[X=0]&=0.79^5\\
+>   &=0.3077
+>   \end{aligned}.
+>   $$
+> - Without replacement: $P[Y=0]=\binom{79}{5}/\binom{100}5=0.2994$; the hypergeometric pmf is a little tighter around its mean.
+> - Probability that **100** appears at least once: $1-0.99^5=0.04901$ (with replacement) against exactly $\tfrac5{100}=0.05$ (without).
 
 ![[fig_pr03_distributions.png]]
 *Figure PR3.1. A: the hypergeometric (25 balls, 10 white, 5 drawn) and the binomial with the same mean, $5\cdot\tfrac25=2$; the hypergeometric is the narrower. B: Geometric$(0.25)$ and negative binomial$(3,0.4)$ by number of trials. C: the total-variation distance between Binomial$(n,3.2/n)$ and Poisson$(3.2)$ falls like $1/n$.*
@@ -153,14 +176,28 @@ flowchart LR
 > Check of normalisation: $\sum_{n\ge1}q^{n-1}p=p/(1-q)=1$ (with $q=1-p$).
 
 > [!verify] Trials here, failures in the Week 2–3 lectures
-> The post-midterm handwritten notes ([[Week2_notes.pdf#page=2|Week 2]], [[Week3_notes.pdf#page=5|Week 3]]) define $\mathrm{Geom}(p)$ by $P[X=k]=q^kp$, $k=0,1,2,\dots$ (**failures** before the first success; mean $q/p$, variance $q/p^2$, MGF $\frac p{1-qe^t}$; Homework 3 Q5 asks for exactly $q/p$ and $q/p^2$). The class notes of 2 Sep, followed above, count **trials** (mean $1/p$). The two are related by $X_{\rm trials}=1+X_{\rm fail}$. Check the support in each problem. See [[PR06 Moments Generating Functions and Limit Theorems]] §3.2.
+> - The post-midterm handwritten notes ([[Week2_notes.pdf#page=2|Week 2]], [[Week3_notes.pdf#page=5|Week 3]]) define $\mathrm{Geom}(p)$ by $P[X=k]=q^kp$, $k=0,1,2,\dots$ (**failures** before the first success; mean $q/p$, variance $q/p^2$, MGF $\frac p{1-qe^t}$; Homework 3 Q5 asks for exactly $q/p$ and $q/p^2$).
+> - The class notes of 2 Sep, followed above, count **trials** (mean $1/p$). The two are related by $X_{\rm trials}=1+X_{\rm fail}$.
+> - Check the support in each problem. See [[PR06 Moments Generating Functions and Limit Theorems]] §3.2.
 
 > [!derivation] Derivation · $E[X]=1/p$, two ways
 > *Series:* $E[X]=\sum_{n\ge1}n\,q^{n-1}p=p\,\dfrac{d}{dq}\sum_{n\ge0}q^n=p\,\dfrac1{(1-q)^2}=\dfrac1p$.
-> *First step* 🟡 (conditioning, PR02): with probability $p$ the first trial succeeds ($X=1$); otherwise one trial is spent and the process restarts: $E[X]=p\cdot1+q(1+E[X])\Rightarrow E[X]=1/p$.
+> *First step* 🟡 (conditioning, PR02): with probability $p$ the first trial succeeds ($X=1$); otherwise one trial is spent and the process restarts:
+>
+> $$
+> E[X]=p\cdot1+q(1+E[X])\Rightarrow E[X]=1/p.
+> $$
 
 > [!example] Truncated geometric (27 Aug)
-> A coin ($P[H]=p$) is flipped until a head occurs or $n$ flips are made; $X$ = number of flips. $P[X=k]=q^{k-1}p$ for $k<n$ and $P[X=n]=q^{n-1}$. For $p=0.3$, $n=5$: $0.3,\ 0.21,\ 0.147,\ 0.1029,\ 0.2401$ (sum $=1$), $E[X]=\tfrac{1-q^n}p=2.773$.
+> - A coin ($P[H]=p$) is flipped until a head occurs or $n$ flips are made; $X$ = number of flips. $P[X=k]=q^{k-1}p$ for $k<n$ and $P[X=n]=q^{n-1}$.
+> - For $p=0.3$, $n=5$: $0.3,\ 0.21,\ 0.147,\ 0.1029,\ 0.2401$ (sum $=1$),
+>
+>   $$
+>   \begin{aligned}
+>   E[X]&=\tfrac{1-q^n}p\\
+>   &=2.773
+>   \end{aligned}.
+>   $$
 
 > [!key] Negative binomial$(k,p)$ (class convention)
 > $Y$ = number of trials needed to obtain the **$k$-th success**. Write $Y=X_1+\dots+X_k$ with $X_i$ independent Geometric$(p)$ (the wait for the $i$-th success after the $(i-1)$-th). Then
@@ -171,7 +208,9 @@ flowchart LR
 > $k=3$, $p=0.4$: $P[Y=3]=0.064$, $P[Y=4]=0.1152$, $P[Y=5]=0.1382$; $E[Y]=7.5$. For Geometric$(0.25)$, $E[X]=4$.
 
 > [!note] Where the name comes from (class notes, last pages)
-> Let $f=n-k$ be the number of **failures**. Then $P=\binom{f+k-1}{f}p^k q^f$, and $\binom{f+k-1}f=(-1)^f\binom{-k}f$ is the coefficient of $q^f$ in $(1-q)^{-k}$ (generalised binomial theorem), so $\sum_fP=p^k(1-q)^{-k}=1$. The pmf is "binomial with a negative exponent". The same distribution is often defined by the number of failures $f$ rather than trials $n$; the class notes use trials.
+> - Let $f=n-k$ be the number of **failures**.
+> - Then $P=\binom{f+k-1}{f}p^k q^f$, and $\binom{f+k-1}f=(-1)^f\binom{-k}f$ is the coefficient of $q^f$ in $(1-q)^{-k}$ (generalised binomial theorem), so $\sum_fP=p^k(1-q)^{-k}=1$.
+> - The pmf is "binomial with a negative exponent". The same distribution is often defined by the number of failures $f$ rather than trials $n$; the class notes use trials.
 
 ## 5. The Poisson distribution
 <span class="scope-taught">taught</span> *27 Aug ([[ilovepdf_merged-1.pdf#page=21|p.21]], [[ilovepdf_merged-1.pdf#page=22|p.22]]); 28 Aug sheet, problem 8*
@@ -193,10 +232,18 @@ flowchart LR
 > $P[X\le2]$ for Poisson$(3.2)$ is $0.3799$; for Binomial$(100,0.032)$ it is $0.3758$ and for Binomial$(1000,0.0032)$ it is $0.3795$. The total-variation distance between Binomial$(n,3.2/n)$ and Poisson$(3.2)$ is $0.0080$ at $n=100$, $0.00079$ at $n=1000$ and $0.00008$ at $n=10{,}000$: it shrinks like $1/n$ (Figure PR3.1 C), well inside the known bound $\mathrm{TV}\le c^2/n$ (Le Cam: $0.102$ at $n=100$) and the sharper $\mathrm{TV}\le(1-e^{-c})\,c/n$ (Barbour–Hall: $0.031$); here TV $=\tfrac12\sum_k|p_{\rm bin}(k)-p_{\rm Poi}(k)|$.
 
 > [!pitfall] Poisson mean equals variance
-> This is the signature of a Poisson count. Real count data with variance larger than the mean (**over-dispersion**) are not Poisson; see the negative binomial as a mixture ([[Negative Binomial Distribution]]). The variance is derived in [[PR04 Joint Distributions Expectation and Variance]].
+> - This is the signature of a Poisson count.
+> - Real count data with variance larger than the mean (**over-dispersion**) are not Poisson; see the negative binomial as a mixture ([[Negative Binomial Distribution]]).
+> - The variance is derived in [[PR04 Joint Distributions Expectation and Variance]].
 
 > [!example] A coupon-collector pmf by inclusion-exclusion (🔵, 28 Aug sheet, problem 3)
-> $N$ coupon types, one drawn at random each time; $T$ = number of draws to collect all types. Let $A_i$ = "type $i$ not seen in the first $n$ draws". Then $\{T>n\}=\bigcup_iA_i$ and, by inclusion-exclusion (PR01), $P[T>n]=\sum_{i=1}^N(-1)^{i+1}\binom Ni\big(1-\tfrac iN\big)^n$, $P[T=n]=P[T>n-1]-P[T>n]$. For $N=3$: $P[T>3]=0.7778$, $P[T=3]=\tfrac6{27}=0.2222$, and summing the tail, $E[T]=\sum_{n\ge0}P[T>n]=5.5=3H_3$ (also $14.7=6H_6$ for $N=6$; derived by linearity in PR04).
+> - $N$ coupon types, one drawn at random each time; $T$ = number of draws to collect all types. Let $A_i$ = "type $i$ not seen in the first $n$ draws".
+> - Then $\{T>n\}=\bigcup_iA_i$ and, by inclusion-exclusion (PR01), $P[T>n]=\sum_{i=1}^N(-1)^{i+1}\binom Ni\big(1-\tfrac iN\big)^n$,
+>
+>   $$
+>   P[T=n]=P[T>n-1]-P[T>n].
+>   $$
+> - For $N=3$: $P[T>3]=0.7778$, $P[T=3]=\tfrac6{27}=0.2222$, and summing the tail, $E[T]=\sum_{n\ge0}P[T>n]=5.5=3H_3$ (also $14.7=6H_6$ for $N=6$; derived by linearity in PR04).
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: Binomial → Poisson and binomial → normal

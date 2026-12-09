@@ -18,7 +18,11 @@ tags: [subject/diff-geometry, type/chapter, extra/book, extra/beyond, src/book, 
 <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!warning] What the lecture source says
-> **No MT3184 slide, homework or test covers this chapter.** The lectures prove the global consequences of the rank theorem with the **Baire Category Theorem** ([[DM04 The Tangent Bundle and the Rank Theorem]] §4), not with Sard's theorem. This chapter is in the vault because the course-aligned scope (Lee Ch. 1–9, 20) includes Lee Ch. 6 as *extra*; everything is 🟡/🔵. Whether Sard, Whitney or transversality is examinable is **not** known (see the Gaps in the [[Differential Geometry - Course Map]]). Source: Lee Ch. 6 ([[John M. Lee - Introduction to Smooth Manifolds.pdf#page=143|Lee pp. 125–147]]; printed page = PDF page − 18) with Guillemin–Pollack Ch. 1 and Milnor *Topology from the Differentiable Viewpoint* §§2–3 as companions. Sard's theorem and the strong Whitney theorems are **stated, not proved** here; the easy cases and the weak Whitney theorem are proved.
+> - **No MT3184 slide, homework or test covers this chapter.** The lectures prove the global consequences of the rank theorem with the **Baire Category Theorem** ([[DM04 The Tangent Bundle and the Rank Theorem]] §4), not with Sard's theorem.
+> - This chapter is in the vault because the course-aligned scope (Lee Ch. 1–9, 20) includes Lee Ch. 6 as *extra*; everything is 🟡/🔵.
+> - Whether Sard, Whitney or transversality is examinable is **not** known (see the Gaps in the [[Differential Geometry - Course Map]]).
+> - Source: Lee Ch. 6 ([[John M. Lee - Introduction to Smooth Manifolds.pdf#page=143|Lee pp. 125–147]]; printed page = PDF page − 18) with Guillemin–Pollack Ch. 1 and Milnor *Topology from the Differentiable Viewpoint* §§2–3 as companions.
+> - Sard's theorem and the strong Whitney theorems are **stated, not proved** here; the easy cases and the weak Whitney theorem are proved.
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
 > 🟡 **Extra · book** (Lee Ch. 6; Guillemin–Pollack Ch. 1; Milnor §§2–3; Tu §6)
@@ -33,7 +37,9 @@ tags: [subject/diff-geometry, type/chapter, extra/book, extra/beyond, src/book, 
 > - define **transversality** and state that transverse preimages of submanifolds are submanifolds.
 
 > [!intuition] The one-sentence story
-> A smooth map can only produce "thin" sets in the target when it lowers dimension, and it can only have "rare" critical values: *almost every* level set is a manifold (Sard). Counting dimensions then says that when the ambient space $\mathbb R^N$ is big enough, a *generic* direction misses all the secants and tangents of an $n$-manifold, so one can project down to $\mathbb R^{2n+1}$ without creating self-intersections or singular points: every manifold is a submanifold of Euclidean space. Transversality extends "regular value" to "generic intersection".
+> - A smooth map can only produce "thin" sets in the target when it lowers dimension, and it can only have "rare" critical values: *almost every* level set is a manifold (Sard).
+> - Counting dimensions then says that when the ambient space $\mathbb R^N$ is big enough, a *generic* direction misses all the secants and tangents of an $n$-manifold, so one can project down to $\mathbb R^{2n+1}$ without creating self-intersections or singular points: every manifold is a submanifold of Euclidean space.
+> - Transversality extends "regular value" to "generic intersection".
 
 ```mermaid
 flowchart LR
@@ -54,7 +60,9 @@ flowchart LR
 <span class="scope-extra-book">extra · book</span> *Lee Lemma 6.2, Props. 6.3–6.8, Thms 6.9–6.10, Cor. 6.11*
 
 > [!definition] Definition
-> $A\subseteq\mathbb R^n$ has **measure zero** if for every $\varepsilon>0$ it is covered by countably many cubes of total volume $<\varepsilon$. Countable unions of null sets are null; a proper affine subspace has measure zero (Lee Cor. 6.4), and a null set has empty interior. A subset $A$ of a smooth $n$-manifold has **measure zero** if $\varphi(A\cap U)$ is null for every smooth chart $(U,\varphi)$ (it suffices to check an atlas, by the next lemma).
+> - $A\subseteq\mathbb R^n$ has **measure zero** if for every $\varepsilon>0$ it is covered by countably many cubes of total volume $<\varepsilon$.
+> - Countable unions of null sets are null; a proper affine subspace has measure zero (Lee Cor. 6.4), and a null set has empty interior.
+> - A subset $A$ of a smooth $n$-manifold has **measure zero** if $\varphi(A\cap U)$ is null for every smooth chart $(U,\varphi)$ (it suffices to check an atlas, by the next lemma).
 
 > [!proposition] Smooth maps preserve null sets (Lee Prop. 6.5)
 > If $A\subseteq\mathbb R^n$ has measure zero and $F:A\to\mathbb R^n$ is the restriction of a $C^1$ map on an open set, then $F(A)$ has measure zero. Consequently the notion "measure zero" on manifolds is **chart independent**, and diffeomorphisms preserve it.
@@ -62,7 +70,10 @@ flowchart LR
 > [!proof] Proof · Smooth maps preserve null sets (Lee Prop. 6.5)
 > **1.** Cover the domain by countably many closed cubes $C_j$ on each of which $\|DF\|\le M_j$ ([[PA13 The Derivative and the Inverse Function Theorem]] §2: Lipschitz estimate), so $F|_{C_j}$ is $M_j$-Lipschitz. A cube of side $s$ inside $C_j$ is mapped into a ball of radius $M_j\sqrt n\,s$ around the image of its centre, hence into a cube of side $2M_j\sqrt n\,s$ and volume $(2M_j\sqrt n)^ns^n$.
 >
-> **2.** If cubes $Q_i\subseteq C_j$ of sides $s_i$ cover $A\cap C_j$ with $\sum s_i^n<\varepsilon_j$, the images are covered by cubes of total volume $<(2M_j\sqrt n)^n\varepsilon_j$, as small as we like. Choosing $\varepsilon_j=\varepsilon\,2^{-j}/(2M_j\sqrt n)^n$ and summing over $j$ gives a cover of $F(A)$ of total volume $<\varepsilon$. $\square$
+> **2.** If cubes $Q_i\subseteq C_j$ of sides $s_i$ cover $A\cap C_j$ with $\sum s_i^n<\varepsilon_j$, the images are covered by cubes of total volume $<(2M_j\sqrt n)^n\varepsilon_j$, as small as we like.
+>
+> - Choosing $\varepsilon_j=\varepsilon\,2^{-j}/(2M_j\sqrt n)^n$ and summing over $j$ gives a cover of $F(A)$ of total volume $<\varepsilon$.
+> - $\square$
 
 > [!proposition] The easy half of Sard: lowering dimension (Lee Prop. 6.8 / Cor. 6.11)
 > If $F:M^m\to N^n$ is smooth and $m<n$, then $F(M)$ has measure zero in $N$. In particular **a smooth map from a lower-dimensional manifold is never surjective**, and $F:M\to N$ cannot be onto if $\dim M<\dim N$.
@@ -80,7 +91,9 @@ flowchart LR
 > **Corollary (Lee 6.11):** the **regular values** of $F$ are dense in $N$ (a null set has empty interior). The *Regular Level Set Theorem* therefore applies to *almost every* level $F^{-1}(q)$ ([[DM06 Submanifolds]] §2).
 
 > [!example] Sard for $f(x)=x^3-3x$, and a random check
-> $f'=3x^2-3$ vanishes at $x=\pm1$, with critical values $f(\pm1)=\mp2$: a finite (hence null) set. Of $5000$ random levels $c\in[-6,6]$ **all** were regular values (the cubic $x^3-3x=c$ has no root with $f'=0$), as Sard predicts (figure A). Sard's theorem is *false* for finite smoothness in general ($C^k$ with $k<\max(m-n+1,1)$ fails), which is why *smooth* ($C^\infty$) is assumed, and the preimage of a critical value can be very large: for the constant map every point is critical and the single critical value is a point.
+> - $f'=3x^2-3$ vanishes at $x=\pm1$, with critical values $f(\pm1)=\mp2$: a finite (hence null) set.
+> - Of $5000$ random levels $c\in[-6,6]$ **all** were regular values (the cubic $x^3-3x=c$ has no root with $f'=0$), as Sard predicts (figure A).
+> - Sard's theorem is *false* for finite smoothness in general ($C^k$ with $k<\max(m-n+1,1)$ fails), which is why *smooth* ($C^\infty$) is assumed, and the preimage of a critical value can be very large: for the constant map every point is critical and the single critical value is a point.
 
 > [!pitfall] Critical *points* can be a large set
 > Sard says the *values* are rare, not the points: a smooth $F:\mathbb R\to\mathbb R$ can have a Cantor set of critical points, or be constant on an interval (every point critical), while the set of critical *values* is still null (Whitney's example of a non-constant $C^1$ function constant on a connected set of critical points shows $C^1$ is not enough in dimension $\ge2$).
@@ -89,16 +102,24 @@ flowchart LR
 <span class="scope-extra-book">extra · book</span> *Lee Lemmas 6.13–6.14, Thm 6.15, Cors. 6.16–6.17, Thms 6.18–6.20*
 
 > [!theorem] Whitney Embedding Theorem (weak form; Lee Thm 6.15)
-> Every smooth $n$-manifold $M$ admits a smooth embedding into $\mathbb R^{2n+1}$ (with image closed: a properly embedded submanifold). **Strong form** (Thm 6.19, stated): $\mathbb R^{2n}$ suffices for $n>0$. **Immersions** (Thms 6.18, 6.20): $\mathbb R^{2n}$, resp. $\mathbb R^{2n-1}$ for $n>1$.
+> - Every smooth $n$-manifold $M$ admits a smooth embedding into $\mathbb R^{2n+1}$ (with image closed: a properly embedded submanifold).
+> - **Strong form** (Thm 6.19, stated): $\mathbb R^{2n}$ suffices for $n>0$.
+> - **Immersions** (Thms 6.18, 6.20): $\mathbb R^{2n}$, resp. $\mathbb R^{2n-1}$ for $n>1$.
 
 > [!proof]- Proof for compact $M$ (dimension count with Sard)
 > **Step 1 (embed in some $\mathbb R^N$).** Cover $M$ by finitely many charts $(U_i,\varphi_i)$, $i=1,\dots,k$ (compact), and take a partition of unity $\{\psi_i\}$ subordinate to $\{U_i\}$ ([[DM02 Smooth Maps and Partitions of Unity]] §3) and bump functions $\rho_i\in C^\infty(M)$ with $\rho_i=1$ on a **neighbourhood** of $\operatorname{supp}\psi_i$ and $\operatorname{supp}\rho_i\subseteq U_i$. Define $F:M\to\mathbb R^{k(n+1)}$, $F=(\rho_1\varphi_1,\dots,\rho_k\varphi_k,\ \rho_1,\dots,\rho_k)$ (each $\rho_i\varphi_i$ extended by $0$). $F$ is an **injective immersion**: if $F(p)=F(q)$ then some $\rho_i(p)=\rho_i(q)=1$, so $p,q\in U_i$ and $\varphi_i(p)=\varphi_i(q)$, so $p=q$; and $dF_p$ is injective because $\rho_i\varphi_i=\varphi_i$ near $p$ for a suitable $i$. $M$ compact $\Rightarrow$ $F$ is an embedding ([[DM05 Immersions, Embeddings, Submersions and Coverings]] §1).
 > **Step 2 (project down).** Suppose $M\subseteq\mathbb R^N$ is an embedded $n$-submanifold with $N>2n+1$. Consider the two smooth maps
 > $$\alpha:M\times M\setminus\Delta\to S^{N-1},\ \ (p,q)\mapsto\frac{p-q}{|p-q|},\qquad\beta:\{v\in TM:|v|=1\}\to S^{N-1},\ \ v\mapsto v,$$
-> from manifolds of dimensions $2n$ and $2n-1$. Both are $<N-1$ ($N-1>2n$), so by §1 their images (the **secant** and **tangent** directions) have measure zero in $S^{N-1}$: there is a unit vector $u$ lying in neither. The orthogonal projection $\pi_u:\mathbb R^N\to u^\perp\cong\mathbb R^{N-1}$ restricted to $M$ is **injective** ($u$ is not a secant direction) and an **immersion** ($u$ is not a tangent direction); $M$ compact makes it an embedding. Repeat until $N=2n+1$. $\square$ (The non-compact case replaces compactness by a proper function: exhaustion function, Lee Prop. 2.28, and a countable atlas; Lee Thm 6.15.)
+> - from manifolds of dimensions $2n$ and $2n-1$.
+> - Both are $<N-1$ ($N-1>2n$), so by §1 their images (the **secant** and **tangent** directions) have measure zero in $S^{N-1}$: there is a unit vector $u$ lying in neither.
+> - The orthogonal projection $\pi_u:\mathbb R^N\to u^\perp\cong\mathbb R^{N-1}$ restricted to $M$ is **injective** ($u$ is not a secant direction) and an **immersion** ($u$ is not a tangent direction); $M$ compact makes it an embedding.
+> - Repeat until $N=2n+1$.
+> - $\square$ (The non-compact case replaces compactness by a proper function: exhaustion function, Lee Prop. 2.28, and a countable atlas; Lee Thm 6.15.)
 
 > [!example] Why $2n+1$ and not fewer *by this method*: the trefoil
-> A closed curve is a compact $1$-manifold; Step 2 needs $N-1>2n=2$, i.e. it stops at $\mathbb R^3=\mathbb R^{2n+1}$. The secant directions of the **trefoil knot** $x(t)=(\sin t+2\sin2t,\ \cos t-2\cos2t,\ -\sin3t)$ (computed from $\binom{1500}2$ pairs of points) cover **all $648$ equal-area bins** of $S^2$ (figure B): the set of secant directions is $2$-dimensional and fills the sphere, so no direction in $\mathbb R^3$ avoids it, i.e. **no projection of the trefoil to a plane is injective** (every knot diagram of a nontrivial knot has crossings). The *strong* Whitney theorem gets down to $\mathbb R^{2n}$ by a subtler argument (it fails by this counting for $\mathbb R^{2n}$ because $\dim=2n$ images can fill $S^{2n-1}$); it is sharp: $\mathbb{RP}^2$ embeds in $\mathbb R^4$ but not in $\mathbb R^3$.
+> - A closed curve is a compact $1$-manifold; Step 2 needs $N-1>2n=2$, i.e. it stops at $\mathbb R^3=\mathbb R^{2n+1}$.
+> - The secant directions of the **trefoil knot** $x(t)=(\sin t+2\sin2t,\ \cos t-2\cos2t,\ -\sin3t)$ (computed from $\binom{1500}2$ pairs of points) cover **all $648$ equal-area bins** of $S^2$ (figure B): the set of secant directions is $2$-dimensional and fills the sphere, so no direction in $\mathbb R^3$ avoids it, i.e. **no projection of the trefoil to a plane is injective** (every knot diagram of a nontrivial knot has crossings).
+> - The *strong* Whitney theorem gets down to $\mathbb R^{2n}$ by a subtler argument (it fails by this counting for $\mathbb R^{2n}$ because $\dim=2n$ images can fill $S^{2n-1}$); it is sharp: $\mathbb{RP}^2$ embeds in $\mathbb R^4$ but not in $\mathbb R^3$.
 
 ## 3. Transversality
 <span class="scope-extra-book">extra · book</span> *Lee Thms 6.21, 6.24, 6.26, 6.29–6.30, 6.35–6.36; Guillemin–Pollack Ch. 2*
@@ -109,10 +130,14 @@ flowchart LR
 > Two submanifolds $S_1,S_2$ are transverse if the inclusion of $S_1$ is transverse to $S_2$.
 
 > [!key] Transverse preimages are submanifolds (Lee Thm 6.30)
-> If $f\pitchfork S$ then $f^{-1}(S)$ is an embedded submanifold of $N$ of **codimension $=\operatorname{codim}S$** (possibly empty), with $T_p(f^{-1}S)=df_p^{-1}(T_{f(p)}S)$. *Idea.* Locally $S$ is a regular level set $\{G=0\}$ of a submersion $G$ (slice chart), and transversality says exactly that $G\circ f$ has $0$ as a regular value. The **Regular Level Set Theorem is the case $S=\{q\}$.** $\square$
+> - If $f\pitchfork S$ then $f^{-1}(S)$ is an embedded submanifold of $N$ of **codimension $=\operatorname{codim}S$** (possibly empty), with $T_p(f^{-1}S)=df_p^{-1}(T_{f(p)}S)$.
+> - *Idea.* Locally $S$ is a regular level set $\{G=0\}$ of a submersion $G$ (slice chart), and transversality says exactly that $G\circ f$ has $0$ as a regular value.
+> - The **Regular Level Set Theorem is the case $S=\{q\}$.** $\square$
 
 > [!example] Transverse and not, with numbers
-> $f_c(x)=(x,\,x^2-c)$ parametrises the parabola $y=x^2-c$, and $S$ = the $x$-axis. For $c=0.25$ it meets the axis at $x=\pm0.5$ with slope angles $\pm45^\circ$ (transverse: the tangent line of the parabola plus the axis span $\mathbb R^2$); for $c=0$ it touches at $x=0$ with slope angle $0^\circ$ (**tangent**, not transverse); for $c=-0.25$ it misses the axis. Transversality is **stable and generic**: a small change of $c$ from $0$ makes the intersection transverse or empty (figure C).
+> - $f_c(x)=(x,\,x^2-c)$ parametrises the parabola $y=x^2-c$, and $S$ = the $x$-axis.
+> - For $c=0.25$ it meets the axis at $x=\pm0.5$ with slope angles $\pm45^\circ$ (transverse: the tangent line of the parabola plus the axis span $\mathbb R^2$); for $c=0$ it touches at $x=0$ with slope angle $0^\circ$ (**tangent**, not transverse); for $c=-0.25$ it misses the axis.
+> - Transversality is **stable and generic**: a small change of $c$ from $0$ makes the intersection transverse or empty (figure C).
 
 > [!key] Statements to remember (not proved here)
 > * **Whitney approximation** (Lee Thm 6.21, 6.26): continuous maps (functions) are homotopic (close) to smooth ones; smooth maps homotopic through continuous maps are smoothly homotopic.

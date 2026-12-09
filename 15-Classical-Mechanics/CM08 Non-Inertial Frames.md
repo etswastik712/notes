@@ -20,7 +20,9 @@ tags: [subject/classical-mechanics, type/chapter, taught, extra/book, extra/beyo
 > [!warning] Source status (every citation below was read in this session)
 > Overview: "an extension of the methods to non-inertial systems would also be shown" (objectives) and block 3, "rigid bodies and non-inertial frames". No IISERP lecture notes exist in the folder.
 >
-> **Read directly:** Landau-Lifshitz Vol. 1 §39 (motion in a non-inertial frame of reference), complete with Problems 1-3 (the Earth's rotation: deflection of a falling body, deviation of a projectile, the Foucault pendulum), printed pp. 126-130 (on these pages the running headers give pdf = printed + 29). **Not cited because not read:** §38 and everything after §39. Where the scan is unreadable (two exponents in Problem 2) the result is re-derived from the legible formula (2) and checked by integration (`scripts/cm08_numbers.py`).
+> - **Read directly:** Landau-Lifshitz Vol. 1 §39 (motion in a non-inertial frame of reference), complete with Problems 1-3 (the Earth's rotation: deflection of a falling body, deviation of a projectile, the Foucault pendulum), printed pp. 126-130 (on these pages the running headers give pdf = printed + 29).
+> - **Not cited because not read:** §38 and everything after §39.
+> - Where the scan is unreadable (two exponents in Problem 2) the result is re-derived from the legible formula (2) and checked by integration (`scripts/cm08_numbers.py`).
 
 > [!syllabus] Syllabus map
 > 🟢 **In course overview**: §1 why the Lagrangian changes, §2 a translating frame, §3 a rotating frame (Coriolis, centrifugal and Euler forces), §4 uniform rotation, energy and momentum.
@@ -53,7 +55,9 @@ flowchart LR
 ## 1. Why the Lagrangian changes (LL §39)
 <span class="scope-taught">taught</span>
 
-Up to now every frame was inertial. For a single particle in an external field the Lagrangian $L_0=\tfrac12mv_0^2-U$ (39.1), and $m\,d\mathbf v_0/dt=-\partial U/\partial\mathbf r$, hold **only in an inertial frame** (the suffix 0 marks inertial quantities). The way out, LL stresses, is that Hamilton's principle does not depend on the frame: Lagrange's equations (39.2) hold in any coordinates, but the Lagrangian is no longer of the form (39.1) and has to be obtained by transforming $L_0$.
+- Up to now every frame was inertial.
+- For a single particle in an external field the Lagrangian $L_0=\tfrac12mv_0^2-U$ (39.1), and $m\,d\mathbf v_0/dt=-\partial U/\partial\mathbf r$, hold **only in an inertial frame** (the suffix 0 marks inertial quantities).
+- The way out, LL stresses, is that Hamilton's principle does not depend on the frame: Lagrange's equations (39.2) hold in any coordinates, but the Lagrangian is no longer of the form (39.1) and has to be obtained by transforming $L_0$.
 
 ## 2. A translating frame (LL §39)
 <span class="scope-taught">taught</span>
@@ -67,20 +71,31 @@ Up to now every frame was inertial. For a single particle in an external field t
 >
 > $$L'=\tfrac12m\mathbf v'^2-m\mathbf W(t)\cdot\mathbf r'-U,\qquad\mathbf W=\frac{d\mathbf V}{dt},$$
 >
-> with equation of motion (39.5) $m\,d\mathbf v'/dt=-\partial U/\partial\mathbf r'-m\mathbf W(t)$. An accelerated translation is therefore equivalent to a **uniform field of force** $-m\mathbf W$, the mass times the acceleration with the opposite sign. In a frame falling freely ($\mathbf W=\mathbf g$) the term cancels uniform gravity ($U=-m\mathbf g\cdot\mathbf r$): weightlessness.
+> - with equation of motion (39.5) $m\,d\mathbf v'/dt=-\partial U/\partial\mathbf r'-m\mathbf W(t)$.
+> - An accelerated translation is therefore equivalent to a **uniform field of force** $-m\mathbf W$, the mass times the acceleration with the opposite sign.
+> - In a frame falling freely ($\mathbf W=\mathbf g$) the term cancels uniform gravity ($U=-m\mathbf g\cdot\mathbf r$): weightlessness.
 
 > [!example] Worked example 1: a pendulum on an accelerating cart (🔵 numbers)
-> A pendulum of length $l=1$ m hangs in a cart accelerating at $W=2$ m/s$^2$. In the cart frame it feels gravity plus the uniform field $-m\mathbf W$: an effective gravity of magnitude $g_{\rm eff}=\sqrt{g^2+W^2}=10.0118$ m/s$^2$, tilted backwards by $\arctan(W/g)=11.5232^\circ$ from the vertical. The bob hangs at that angle and oscillates about it with period $2\pi\sqrt{l/g_{\rm eff}}=1.98575$ s, against $2.00607$ s at rest. Integrating the pendulum equation $l\ddot\theta=-g\sin\theta-W\cos\theta$ directly gives the equilibrium $-11.5232^\circ$ and period **$1.98576$ s** (`cm08_numbers.py` §1).
+> - A pendulum of length $l=1$ m hangs in a cart accelerating at $W=2$ m/s$^2$.
+> - In the cart frame it feels gravity plus the uniform field $-m\mathbf W$: an effective gravity of magnitude $g_{\rm eff}=\sqrt{g^2+W^2}=10.0118$ m/s$^2$, tilted backwards by $\arctan(W/g)=11.5232^\circ$ from the vertical.
+> - The bob hangs at that angle and oscillates about it with period $2\pi\sqrt{l/g_{\rm eff}}=1.98575$ s, against $2.00607$ s at rest.
+> - Integrating the pendulum equation $l\ddot\theta=-g\sin\theta-W\cos\theta$ directly gives the equilibrium $-11.5232^\circ$ and period **$1.98576$ s** (`cm08_numbers.py` §1).
 
 ## 3. A rotating frame (LL §39)
 <span class="scope-taught">taught</span>
 
 > [!derivation] Derivation · A rotating frame (LL §39)
-> **1.** Now add a frame $K$ whose origin coincides with that of $K'$ but which rotates relative to $K'$ with angular velocity $\boldsymbol\Omega(t)$. The velocity relative to $K'$ is $\mathbf v'=\mathbf v+\boldsymbol\Omega\times\mathbf r$ ($\mathbf r$ and $\mathbf r'$ coincide). Substituting in (39.4),
+> **1.** Now add a frame $K$ whose origin coincides with that of $K'$ but which rotates relative to $K'$ with angular velocity $\boldsymbol\Omega(t)$.
+>
+> - The velocity relative to $K'$ is $\mathbf v'=\mathbf v+\boldsymbol\Omega\times\mathbf r$ ($\mathbf r$ and $\mathbf r'$ coincide).
+> - Substituting in (39.4),
 >
 > $$L=\tfrac12mv^2+m\mathbf v\cdot\boldsymbol\Omega\times\mathbf r+\tfrac12m(\boldsymbol\Omega\times\mathbf r)^2-m\mathbf W\cdot\mathbf r-U\qquad(39.6),$$
 >
-> **2.** the general Lagrangian of a particle in an arbitrary frame. The rotation brings a term **linear in the velocity**. The derivatives are $\partial L/\partial\mathbf v=m\mathbf v+m\boldsymbol\Omega\times\mathbf r$ and $\partial L/\partial\mathbf r=m\mathbf v\times\boldsymbol\Omega+m(\boldsymbol\Omega\times\mathbf r)\times\boldsymbol\Omega-m\mathbf W-\partial U/\partial\mathbf r$, and Lagrange's equation gives (39.7)
+> **2.** the general Lagrangian of a particle in an arbitrary frame.
+>
+> - The rotation brings a term **linear in the velocity**.
+> - The derivatives are $\partial L/\partial\mathbf v=m\mathbf v+m\boldsymbol\Omega\times\mathbf r$ and $\partial L/\partial\mathbf r=m\mathbf v\times\boldsymbol\Omega+m(\boldsymbol\Omega\times\mathbf r)\times\boldsymbol\Omega-m\mathbf W-\partial U/\partial\mathbf r$, and Lagrange's equation gives (39.7)
 >
 > $$m\frac{d\mathbf v}{dt}=-\frac{\partial U}{\partial\mathbf r}-m\mathbf W+m\,\mathbf r\times\dot{\boldsymbol\Omega}+2m\,\mathbf v\times\boldsymbol\Omega+m\,\boldsymbol\Omega\times(\mathbf r\times\boldsymbol\Omega).$$
 >
@@ -91,7 +106,9 @@ Up to now every frame was inertial. For a single particle in an external field t
 * $m\,\boldsymbol\Omega\times(\mathbf r\times\boldsymbol\Omega)$, the **centrifugal force**: in the plane of $\mathbf r$ and $\boldsymbol\Omega$, perpendicular to the axis, directed away from it, of magnitude $m\rho\Omega^2$ with $\rho$ the distance from the axis.
 
 > [!example] Worked example 2: one free particle, two descriptions (🔵)
-> A particle moves in a straight line at constant velocity in the inertial frame. In a frame rotating at $\Omega=0.7$ about $z$ its coordinates are $\mathbf r'(t)=R_z(\Omega t)(\mathbf r_0+\mathbf v_0t)$, a curve. Differentiating this path numerically twice and comparing with the prediction of (39.9) with $U=0$, $\mathbf a'=-2\boldsymbol\Omega\times\mathbf v'-\boldsymbol\Omega\times(\boldsymbol\Omega\times\mathbf r')$, the largest discrepancy over the path is **$6\times10^{-8}$** (typical $|\mathbf a'|=0.81$): the "forces" are exactly the kinematics of the turning frame (`cm08_numbers.py` §2; Fig. CM8.1 A). **A particle at rest in the inertial frame** appears to circle clockwise at angular velocity $\Omega$ with speed $\Omega\rho$; it needs a centripetal force $m\Omega^2\rho$, and the rotating-frame equation supplies it: the Coriolis force $2m\Omega\cdot\Omega\rho$ points inward, the centrifugal force $m\Omega^2\rho$ outward, net $m\Omega^2\rho$ inward.
+> - A particle moves in a straight line at constant velocity in the inertial frame. In a frame rotating at $\Omega=0.7$ about $z$ its coordinates are $\mathbf r'(t)=R_z(\Omega t)(\mathbf r_0+\mathbf v_0t)$, a curve.
+> - Differentiating this path numerically twice and comparing with the prediction of (39.9) with $U=0$, $\mathbf a'=-2\boldsymbol\Omega\times\mathbf v'-\boldsymbol\Omega\times(\boldsymbol\Omega\times\mathbf r')$, the largest discrepancy over the path is **$6\times10^{-8}$** (typical $|\mathbf a'|=0.81$): the "forces" are exactly the kinematics of the turning frame (`cm08_numbers.py` §2; Fig. CM8.1 A).
+> - **A particle at rest in the inertial frame** appears to circle clockwise at angular velocity $\Omega$ with speed $\Omega\rho$; it needs a centripetal force $m\Omega^2\rho$, and the rotating-frame equation supplies it: the Coriolis force $2m\Omega\cdot\Omega\rho$ points inward, the centrifugal force $m\Omega^2\rho$ outward, net $m\Omega^2\rho$ inward.
 
 > [!example] Worked example · Why the Coriolis force cannot change rotating-frame kinetic energy directly
 > <span class="scope-extra-beyond">extra · beyond</span>
@@ -125,7 +142,9 @@ Up to now every frame was inertial. For a single particle in an external field t
 > **5.** the law of transformation of energy under a change to a uniformly rotating frame; it holds for any system of particles.
 
 > [!example] Worked example 3: $E=E_0-\mathbf M\cdot\boldsymbol\Omega$ checked (🔵)
-> A free particle, $m=1.3$, $\mathbf r_0=(1,0.3,0.2)$, $\mathbf v_0=(-0.2,0.5,0.1)$, frame rotating at $\boldsymbol\Omega=(0,0,0.7)$, evaluated at $t=2$. Transforming position and velocity to the rotating frame, (39.11) gives $E=-0.314600$; the inertial energy is $E_0=\tfrac12mv_0^2=0.195000$ and $\mathbf M\cdot\boldsymbol\Omega=0.509600$, so $E_0-\mathbf M\cdot\boldsymbol\Omega=-0.314600$ ✓ (`cm08_numbers.py` §3). For a particle at rest in the rotating frame at radius $r$ the same law gives $E=-\tfrac12m\Omega^2r^2$ (all centrifugal potential) while $E_0=\tfrac12m\Omega^2r^2$ and $\mathbf M\cdot\boldsymbol\Omega=m\Omega^2r^2$.
+> - A free particle, $m=1.3$, $\mathbf r_0=(1,0.3,0.2)$, $\mathbf v_0=(-0.2,0.5,0.1)$, frame rotating at $\boldsymbol\Omega=(0,0,0.7)$, evaluated at $t=2$.
+> - Transforming position and velocity to the rotating frame, (39.11) gives $E=-0.314600$; the inertial energy is $E_0=\tfrac12mv_0^2=0.195000$ and $\mathbf M\cdot\boldsymbol\Omega=0.509600$, so $E_0-\mathbf M\cdot\boldsymbol\Omega=-0.314600$ ✓ (`cm08_numbers.py` §3).
+> - For a particle at rest in the rotating frame at radius $r$ the same law gives $E=-\tfrac12m\Omega^2r^2$ (all centrifugal potential) while $E_0=\tfrac12m\Omega^2r^2$ and $\mathbf M\cdot\boldsymbol\Omega=m\Omega^2r^2$.
 
 ## 5. The Earth as a rotating frame (LL §39 Problems 1-3)
 <span class="scope-extra-book">extra · book</span>
@@ -137,7 +156,13 @@ $$\dot{\mathbf v}=2\mathbf v\times\boldsymbol\Omega+\mathbf g.$$
 Take $z$ vertically up and $x$ towards the pole, so that $\Omega_x=\Omega\cos\lambda$, $\Omega_y=0$, $\Omega_z=\Omega\sin\lambda$ with $\lambda$ the (northern) latitude. ($y$ then points west.)
 
 ### 5.1 A falling body (Problem 1)
-Solve by successive approximations: $\mathbf v=\mathbf v_1+\mathbf v_2$ with $\dot{\mathbf v}_1=\mathbf g$ (so $\mathbf v_1=\mathbf g t+\mathbf v_0$) and $\dot{\mathbf v}_2=2\mathbf v_1\times\boldsymbol\Omega=2t\,\mathbf g\times\boldsymbol\Omega+2\mathbf v_0\times\boldsymbol\Omega$. Integrating (LL eq. 2), $\mathbf r=\mathbf h+\mathbf v_0t+\tfrac12\mathbf gt^2+\tfrac13t^3\,\mathbf g\times\boldsymbol\Omega+t^2\,\mathbf v_0\times\boldsymbol\Omega$. For $\mathbf v_0=0$: $x=0$ and $y=-\tfrac13t^3g\Omega\cos\lambda$; with the time of fall $t=\sqrt{2h/g}$,
+- Solve by successive approximations: $\mathbf v=\mathbf v_1+\mathbf v_2$ with $\dot{\mathbf v}_1=\mathbf g$ (so $\mathbf v_1=\mathbf g t+\mathbf v_0$) and $\dot{\mathbf v}_2=2\mathbf v_1\times\boldsymbol\Omega=2t\,\mathbf g\times\boldsymbol\Omega+2\mathbf v_0\times\boldsymbol\Omega$.
+- Integrating (LL eq. 2),
+
+  $$
+  \mathbf r=\mathbf h+\mathbf v_0t+\tfrac12\mathbf gt^2+\tfrac13t^3\,\mathbf g\times\boldsymbol\Omega+t^2\,\mathbf v_0\times\boldsymbol\Omega.
+  $$
+- For $\mathbf v_0=0$: $x=0$ and $y=-\tfrac13t^3g\Omega\cos\lambda$; with the time of fall $t=\sqrt{2h/g}$,
 
 $$y=-\frac13\left(\frac{2h}g\right)^{3/2}g\,\Omega\cos\lambda,$$
 

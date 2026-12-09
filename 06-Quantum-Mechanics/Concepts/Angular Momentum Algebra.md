@@ -16,7 +16,13 @@ tags: [subject/qm, type/concept, extra/book, src/book, src/own-notes, status/dra
 > 🟡 **Extra · book:** Sakurai §3.5 ([[modern-quantum-mechanics-3nbsped-9781108473224-1108473229_compress.pdf#page=200|PDF p.200 ff.]]); Griffiths §4.3 ([[Griffiths - Introduction to quantum mechanics.pdf#page=160|p.145 ff.]]). The ladder method is taught for the oscillator ([[Ladder Operators]]).
 
 > [!definition] Definition and key results
-> $[J_i,J_j]=i\hbar\epsilon_{ijk}J_k$, $J_\pm=J_x\pm iJ_y$, $[J_z,J_\pm]=\pm\hbar J_\pm$, $[J_+,J_-]=2\hbar J_z$, $\mathbf J^2=J_-J_++J_z^2+\hbar J_z$. Result: $j=0,\frac12,1,\frac32,\dots$, $m=-j,\dots,j$, $J_\pm|j,m\rangle=\hbar\sqrt{j(j+1)-m(m\pm1)}\,|j,m\pm1\rangle$.
+> $[J_i,J_j]=i\hbar\epsilon_{ijk}J_k$, $J_\pm=J_x\pm iJ_y$, $[J_z,J_\pm]=\pm\hbar J_\pm$, $[J_+,J_-]=2\hbar J_z$, $\mathbf J^2=J_-J_++J_z^2+\hbar J_z$.
+>
+> Result: $j=0,\frac12,1,\frac32,\dots$, $m=-j,\dots,j$,
+>
+> $$
+> J_\pm|j,m\rangle=\hbar\sqrt{j(j+1)-m(m\pm1)}\,|j,m\pm1\rangle.
+> $$
 
 > [!intuition] In one picture
 > The same trick as the oscillator ladder: a commutator and the demand that the ladder ends at both ends produce the whole spectrum.

@@ -16,7 +16,9 @@ tags: [subject/analysis, type/concept, taught, src/lecture-notes, status/draft, 
 > 🟢 **taught:** [[Assignment-8.pdf#page=1|Assignment 8]].
 
 > [!definition] Definition
-> $S\subseteq\mathbb N$ **inductive** if $k\in S\Rightarrow k+1\in S$. PMI: $S$ inductive and $1\in S\Rightarrow S=\mathbb N$. Statement form: $P(1)$ and $[P(k)\Rightarrow P(k+1)]$ for all $k$ give $P(n)$ for all $n$; extended from base $m$. Write: define $P(n)$, base, step, conclude.
+> - $S\subseteq\mathbb N$ **inductive** if $k\in S\Rightarrow k+1\in S$. PMI: $S$ inductive and $1\in S\Rightarrow S=\mathbb N$.
+> - Statement form: $P(1)$ and $[P(k)\Rightarrow P(k+1)]$ for all $k$ give $P(n)$ for all $n$; extended from base $m$.
+> - Write: define $P(n)$, base, step, conclude.
 
 > [!intuition] In one picture
 > If the first domino falls and each knocks the next, all fall.

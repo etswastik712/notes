@@ -55,7 +55,9 @@ tags: [subject/qm, type/chapter, extra/book, extra/beyond, src/book, src/own-not
 ## 1. Scattering, probability current and $R+T=1$
 <span class="scope-extra-book">extra · book</span> *Griffiths §2.5 ([[Griffiths - Introduction to quantum mechanics.pdf#page=80|PDF p.80 ff.]]); QM07 §11*
 
-A *scattering state* has $E$ in the continuum. Send a plane wave $e^{ikx}$ from the left; some is reflected ($re^{-ikx}$) and some is transmitted ($te^{ik'x}$ on the right, $k'$ the wavenumber there). The stationary Schrödinger equation does not know about time, so what conserves probability is the **current**.
+- A *scattering state* has $E$ in the continuum.
+- Send a plane wave $e^{ikx}$ from the left; some is reflected ($re^{-ikx}$) and some is transmitted ($te^{ik'x}$ on the right, $k'$ the wavenumber there).
+- The stationary Schrödinger equation does not know about time, so what conserves probability is the **current**.
 
 > [!derivation] Derivation · The current and why $R+T=1$
 > For $\Psi=\psi(x)e^{-iEt/\hbar}$ the probability density $\rho=|\psi|^2$ is constant, and the continuity equation $\partial_t\rho+\partial_xj=0$ with $j=\frac{\hbar}{2mi}(\psi^*\psi'-\psi\psi'^*)=\frac\hbar m\,\mathrm{Im}(\psi^*\psi')$ gives
@@ -82,7 +84,13 @@ Classically $R=0$; quantum mechanically a wave reflects at *any* change of waven
 
 (Equal to the transfer-matrix solution to six digits.)
 
-**$E<V_0$.** Now $k_2=i\kappa$, $\kappa=\sqrt{2m(V_0-E)}/\hbar$, and the right-hand solution is $te^{-\kappa x}$. Then $|r|^2=\big|\frac{k_1-i\kappa}{k_1+i\kappa}\big|^2=1$: **total reflection**, but with a phase shift, and a non-zero probability density in the forbidden region, $|t|^2e^{-2\kappa x}=\frac{4k_1^2}{k_1^2+\kappa^2}e^{-2\kappa x}=\frac{4E}{V_0}e^{-2\kappa x}$. *No current flows into the step*: $\mathrm{Im}(\psi^*\psi')=0$ for a real exponential. For an electron with $V_0-E=1$ eV the penetration depth is $1/\kappa=0.195$ nm.
+- **$E<V_0$.** Now $k_2=i\kappa$, $\kappa=\sqrt{2m(V_0-E)}/\hbar$, and the right-hand solution is $te^{-\kappa x}$.
+- Then $|r|^2=\big|\frac{k_1-i\kappa}{k_1+i\kappa}\big|^2=1$: **total reflection**, but with a phase shift, and a non-zero probability density in the forbidden region,
+
+  $$
+  |t|^2e^{-2\kappa x}=\frac{4k_1^2}{k_1^2+\kappa^2}e^{-2\kappa x}=\frac{4E}{V_0}e^{-2\kappa x}.
+  $$
+- *No current flows into the step*: $\mathrm{Im}(\psi^*\psi')=0$ for a real exponential. For an electron with $V_0-E=1$ eV the penetration depth is $1/\kappa=0.195$ nm.
 
 ![[fig_qm08_step_barrier.png]]
 *Figure QM8.1. Step and barrier. A: $|\psi|^2$ for $E=2V_0$ (blue: standing-wave ripples on the left from the partial reflection, constant on the right) and $E=0.5V_0$ (orange: total reflection, a decaying tail inside the shaded step). B: $T$ and $R$ for the step against $E/V_0$: $T=0$ at threshold, $R+T=1$ everywhere, and for $E<V_0$ the total reflection ($R=1$). C: the rectangular barrier, $T(E/V_0)$ for widths $L=1,2,4$ (units $\hbar/\sqrt{2mV_0}$): below the top, $T$ is non-zero but exponentially small (tunnelling); above the top, $T$ oscillates with peaks $T=1$ at $k_2L=n\pi$.*
@@ -119,7 +127,10 @@ $$t=\frac{1}{1+i\beta},\quad r=\frac{-i\beta}{1+i\beta},\quad \beta=\frac{m\alph
 This agrees with the thin-barrier limit of §3 and with the transfer-matrix solution (e.g. $T=0.5000$ at $E=\alpha^2/4$ in units $\hbar^2/2m=1$).
 
 > [!connection] The pole of $t$ *is* the bound state of QM07
-> $t(k)=\dfrac{1}{1+im\alpha/\hbar^2k}=\dfrac{k}{k+im\alpha/\hbar^2}$ has a pole at $k=-i\,m\alpha/\hbar^2$. For an **attractive** delta ($\alpha\to-|\alpha|$) the pole moves to $k=+i\,m|\alpha|/\hbar^2\equiv i\kappa$, i.e. a wave $e^{ikx}=e^{-\kappa x}$ that decays on both sides: **exactly the bound state** $\kappa=m|\alpha|/\hbar^2$, $E=-m\alpha^2/2\hbar^2$ of QM07 §7. Bound states are the poles of the scattering amplitude on the positive imaginary $k$-axis; resonances are poles slightly off the real axis (§7). This is the seed of scattering theory.
+> - $t(k)=\dfrac{1}{1+im\alpha/\hbar^2k}=\dfrac{k}{k+im\alpha/\hbar^2}$ has a pole at $k=-i\,m\alpha/\hbar^2$.
+> - For an **attractive** delta ($\alpha\to-|\alpha|$) the pole moves to $k=+i\,m|\alpha|/\hbar^2\equiv i\kappa$, i.e. a wave $e^{ikx}=e^{-\kappa x}$ that decays on both sides: **exactly the bound state** $\kappa=m|\alpha|/\hbar^2$, $E=-m\alpha^2/2\hbar^2$ of QM07 §7.
+> - Bound states are the poles of the scattering amplitude on the positive imaginary $k$-axis; resonances are poles slightly off the real axis (§7).
+> - This is the seed of scattering theory.
 
 ## 5. WKB and the Gamow factor
 <span class="scope-extra-book">extra · book</span> *Sakurai and Napolitano §2.5.4 ([[modern-quantum-mechanics-3nbsped-9781108473224-1108473229_compress.pdf#page=124|PDF pp.124–128]])* · <span class="scope-extra-beyond">extra · beyond</span> *the Gamow numbers*
@@ -158,7 +169,8 @@ $$\boxed{T\simeq\exp\Big(-2\int_{x_1}^{x_2}\kappa(x)\,dx\Big),\qquad\kappa(x)=\f
 | **Flash memory, tunnel diode, Josephson junction** | thin oxide or insulating layer | tunnelling current is the working principle |
 
 > [!extra-beyond]- 🔵 Extra (beyond): why a doubled width squares $T$ but a quadrupled mass only doubles the exponent
-> $T\sim e^{-2\kappa L}$ with $\kappa=\sqrt{2m(V_0-E)}/\hbar\propto\sqrt m$ and the exponent linear in $L$. Width enters linearly in the exponent ($T\to T^2$ when $L\to2L$); mass enters as a square root ($m\to4m$ doubles the exponent). An electron to a proton is a factor $\sqrt{1836}=42.8$ in the exponent: from $\kappa L=2.56$ to $110$, i.e. from $T=0.02$ to $T=10^{-96}$.
+> - $T\sim e^{-2\kappa L}$ with $\kappa=\sqrt{2m(V_0-E)}/\hbar\propto\sqrt m$ and the exponent linear in $L$. Width enters linearly in the exponent ($T\to T^2$ when $L\to2L$); mass enters as a square root ($m\to4m$ doubles the exponent).
+> - An electron to a proton is a factor $\sqrt{1836}=42.8$ in the exponent: from $\kappa L=2.56$ to $110$, i.e. from $T=0.02$ to $T=10^{-96}$.
 
 ## 7. Two barriers: resonant tunnelling
 <span class="scope-extra-beyond">extra · beyond</span> *transfer-matrix calculation, units $\hbar^2/2m=1$*
@@ -192,7 +204,9 @@ If $V(x+a)=V(x)$, the stationary states can be chosen as **Bloch states** $\psi(
 ## 9. Unitarity: $R+T=1$ as a statement about a matrix
 <span class="scope-extra-beyond">extra · beyond</span> *links to [[Dirac Algebra]] §7 and §9*
 
-Collect the amplitudes in the **scattering matrix** $S=\begin{pmatrix}r&t'\\t&r'\end{pmatrix}$ ($r,t$: incidence from the left; $r',t'$ from the right). For a real potential, flux conservation says $S^\dagger S=\mathbf1$: $S$ is **unitary**, the same property that makes time evolution $U=e^{-iHt/\hbar}$ preserve probability. For a *symmetric* potential $t=t'$, $r=r'$, and the off-diagonal part of $S^\dagger S=1$ gives $rt^*+r^*t=0$: **$r/t$ is purely imaginary.** Check: the delta barrier has $r/t=-i\beta$ ✓; the finite well of QM07 §11 has $B/F=-i\frac{k^2-k_0^2}{2kk_0}\sin2k_0a$ ✓ (purely imaginary); the step is not symmetric, so it is exempt.
+- Collect the amplitudes in the **scattering matrix** $S=\begin{pmatrix}r&t'\\t&r'\end{pmatrix}$ ($r,t$: incidence from the left; $r',t'$ from the right).
+- For a real potential, flux conservation says $S^\dagger S=\mathbf1$: $S$ is **unitary**, the same property that makes time evolution $U=e^{-iHt/\hbar}$ preserve probability.
+- For a *symmetric* potential $t=t'$, $r=r'$, and the off-diagonal part of $S^\dagger S=1$ gives $rt^*+r^*t=0$: **$r/t$ is purely imaginary.** Check: the delta barrier has $r/t=-i\beta$ ✓; the finite well of QM07 §11 has $B/F=-i\frac{k^2-k_0^2}{2kk_0}\sin2k_0a$ ✓ (purely imaginary); the step is not symmetric, so it is exempt.
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: Tunnelling through a barrier: transmission and the standing-wave pattern

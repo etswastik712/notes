@@ -26,10 +26,13 @@ If species use a resource axis with centres $d$ apart and widths $\sigma$, $\alp
 
 > [!example] Park's flour beetles (slide 30), and why $K$ is not enough
 > Alone, in cool-moist conditions *T. castaneum* reaches 45.2 against 28.2 for *T. confusum*, yet *T. confusum* wins 71 % of contests; in warm-moist conditions *T. confusum* is larger alone (41.2 against 38.3) and *T. castaneum* wins all (100 %). Cool-dry: 100 % *confusum*; warm-dry: 90 % *confusum*; moderate-moist: 86 % *castaneum*. The **winner depends on the physical conditions**, so in a fluctuating environment neither is permanently excluded.
-> **Spatial:** *P. caudatum* in the upper layers, *P. bursaria* the lower; barnacle zonation. **Temporal:** common spiny mouse nocturnal, golden spiny mouse diurnal; after removal of the common mouse the golden one became nocturnal. **Morphological:** beak size of Galápagos finches ([[Character Displacement]]).
+> - **Spatial:** *P. caudatum* in the upper layers, *P. bursaria* the lower; barnacle zonation.
+> - **Temporal:** common spiny mouse nocturnal, golden spiny mouse diurnal; after removal of the common mouse the golden one became nocturnal.
+> - **Morphological:** beak size of Galápagos finches ([[Character Displacement]]).
 
 > [!pitfall] Is partitioning the cause or the result?
-> Partitioning seen today can be the "ghost of competition past": species that overlapped were excluded and the survivors differ. The spiny-mouse removal shows *induced* niche shifts; the finch pattern suggests *evolved* ones. Distinguishing needs experiments, not only patterns.
+> - Partitioning seen today can be the "ghost of competition past": species that overlapped were excluded and the survivors differ.
+> - The spiny-mouse removal shows *induced* niche shifts; the finch pattern suggests *evolved* ones. Distinguishing needs experiments, not only patterns.
 
 Resources for the logic: [[Ecological Niche]], [[Tilman R-Star Rule]] (two limiting factors permit coexistence).
 

@@ -18,7 +18,9 @@ tags: [subject/analysis, type/chapter, extra/book, extra/beyond, src/book, src/o
 <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!warning] Why this chapter exists, and what it rests on
-> Written 2026-10-30 as a **prerequisite for [[DM01 Smooth Manifolds]] and [[DM02 Smooth Maps and Partitions of Unity]]**: a topological manifold is *locally Euclidean, Hausdorff and second-countable*, and every global construction on manifolds (countable atlases, partitions of unity, exhaustion functions, Riemannian metrics) rests on the consequences proved here. **No lecture of this course covers it**: everything is 🟡/🔵. Proofs follow Lee's *Introduction to Smooth Manifolds* App. A ([[John M. Lee - Introduction to Smooth Manifolds.pdf#page=618|Lee Props. A.12, A.16 (pp. 600–601), A.60 (p. 612)]]) and Munkres §§17, 26, 29–32, 39 (paracompactness); numbers recomputed in `scripts/pa12_numbers.py`.
+> - Written 2026-10-30 as a **prerequisite for [[DM01 Smooth Manifolds]] and [[DM02 Smooth Maps and Partitions of Unity]]**: a topological manifold is *locally Euclidean, Hausdorff and second-countable*, and every global construction on manifolds (countable atlases, partitions of unity, exhaustion functions, Riemannian metrics) rests on the consequences proved here.
+> - **No lecture of this course covers it**: everything is 🟡/🔵. Proofs follow Lee's *Introduction to Smooth Manifolds* App.
+> - A ([[John M. Lee - Introduction to Smooth Manifolds.pdf#page=618|Lee Props. A.12, A.16 (pp. 600–601), A.60 (p. 612)]]) and Munkres §§17, 26, 29–32, 39 (paracompactness); numbers recomputed in `scripts/pa12_numbers.py`.
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
 > 🟡 **Extra · book** (Lee App. A; Munkres Ch. 4, §§26, 29, 30, 39)
@@ -63,7 +65,9 @@ flowchart LR
 > A space $X$ is **$T_1$** if every point is closed. It is **Hausdorff ($T_2$)** if distinct points have disjoint open neighbourhoods. A $T_1$ space is **regular** if a point and a closed set not containing it have disjoint open neighbourhoods, and **normal** if two disjoint closed sets do. Then
 > $$\text{normal}\ \Rightarrow\ \text{regular}\ \Rightarrow\ \text{Hausdorff}\ \Rightarrow\ T_1.$$
 
-Examples. The Sierpiński space $\{0,1\}$ with open sets $\varnothing,\{1\},X$ is not even $T_1$ ($\{1\}$ is not closed). The cofinite topology on an infinite set is $T_1$ but not Hausdorff (two nonempty open sets always meet). The **line with two origins** ([[Line with Two Origins]]) is $T_1$, locally Euclidean, second-countable, and not Hausdorff. **Every metric space is normal**: for disjoint closed $A,B$ the sets $U=\{x:d(x,A)<d(x,B)\}$ and $V=\{x:d(x,B)<d(x,A)\}$ are open (distance to a set is continuous), disjoint, and contain $A$ and $B$ respectively.
+- Examples. The Sierpiński space $\{0,1\}$ with open sets $\varnothing,\{1\},X$ is not even $T_1$ ($\{1\}$ is not closed).
+- The cofinite topology on an infinite set is $T_1$ but not Hausdorff (two nonempty open sets always meet). The **line with two origins** ([[Line with Two Origins]]) is $T_1$, locally Euclidean, second-countable, and not Hausdorff.
+- **Every metric space is normal**: for disjoint closed $A,B$ the sets $U=\{x:d(x,A)<d(x,B)\}$ and $V=\{x:d(x,B)<d(x,A)\}$ are open (distance to a set is continuous), disjoint, and contain $A$ and $B$ respectively.
 
 > [!key] Consequences of Hausdorff
 > (a) Limits of sequences are unique. (b) Compact subsets are closed ([[Compact Space]]). (c) The diagonal is closed in $X\times X$ ([[PA11 Subspaces, Products and Quotients]]). (d) A continuous map into a Hausdorff space has closed graph.
@@ -83,7 +87,8 @@ Examples. The Sierpiński space $\{0,1\}$ with open sets $\varnothing,\{1\},X$ i
 <span class="scope-extra-book">extra · book</span> *Lee Props. A.12, A.16; Munkres §30*
 
 > [!intuition] How many questions does it take to describe the space?
-> Metric spaces are described near each point by the countably many balls $B(x,1/n)$ (first-countable). $\mathbb R^n$ is described *globally* by countably many balls (rational centre and radius): second-countable. A space with uncountably many "isolated directions" cannot be.
+> - Metric spaces are described near each point by the countably many balls $B(x,1/n)$ (first-countable). $\mathbb R^n$ is described *globally* by countably many balls (rational centre and radius): second-countable.
+> - A space with uncountably many "isolated directions" cannot be.
 
 > [!definition] Definitions
 > $X$ is **first-countable** if each point has a countable neighbourhood basis; **second-countable** if the topology has a countable basis; **separable** if it has a countable dense subset; **Lindelöf** if every open cover has a countable subcover. Second-countable implies first-countable, separable and Lindelöf; for **metric** spaces the last three are equivalent.
@@ -95,12 +100,20 @@ Examples. The Sierpiński space $\{0,1\}$ with open sets $\varnothing,\{1\},X$ i
 > Let $X$ be second-countable, $A\subseteq X$ open, and $\mathcal U$ an open cover of $A$. Then countably many members of $\mathcal U$ cover $A$.
 
 > [!proof] Proof · Lindelöf property of second-countable spaces (Lee A.16)
-> Let $\mathcal B$ be a countable basis. Call $B\in\mathcal B$ *good* if $B\subseteq U$ for some $U\in\mathcal U$ and, for each good $B$, pick one such $U_B$. Countably many $U_B$. Any $x\in A$ lies in some $U\in\mathcal U$, hence in a good $B\subseteq U$, hence in $U_B$. $\square$
+> - Let $\mathcal B$ be a countable basis. Call $B\in\mathcal B$ *good* if $B\subseteq U$ for some $U\in\mathcal U$ and, for each good $B$, pick one such $U_B$.
+> - Countably many $U_B$. Any $x\in A$ lies in some $U\in\mathcal U$, hence in a good $B\subseteq U$, hence in $U_B$.
+> - $\square$
 
-Examples. $\mathbb R^n$ is second-countable (balls with rational centre and radius; for any point $x$ in a ball $B(c,r)$ some rational ball contains $x$ and lies in $B(c,r)$). **An uncountable discrete space** is first-countable (each point is open) but not second-countable (every singleton is open, so a basis contains all uncountably many) and not separable. **The lower-limit line $\mathbb R_\ell$** (basis $[a,b)$, PA11 Practice 1) is first-countable, separable ($\mathbb Q$ is dense), Lindelöf, but **not second-countable**: in any basis, for each real $x$ the open set $[x,x+1)$ contains a basis element $B_x\ni x$, and $B_x\subseteq[x,x+1)$ forces $\inf B_x=x$, so $x\mapsto B_x$ is injective, giving uncountably many basis elements.
+- Examples.
+- $\mathbb R^n$ is second-countable (balls with rational centre and radius; for any point $x$ in a ball $B(c,r)$ some rational ball contains $x$ and lies in $B(c,r)$).
+- **An uncountable discrete space** is first-countable (each point is open) but not second-countable (every singleton is open, so a basis contains all uncountably many) and not separable.
+- **The lower-limit line $\mathbb R_\ell$** (basis $[a,b)$, PA11 Practice 1) is first-countable, separable ($\mathbb Q$ is dense), Lindelöf, but **not second-countable**: in any basis, for each real $x$ the open set $[x,x+1)$ contains a basis element $B_x\ni x$, and $B_x\subseteq[x,x+1)$ forces $\inf B_x=x$, so $x\mapsto B_x$ is injective, giving uncountably many basis elements.
 
 > [!example] Countably many components
-> Let $X$ be second-countable and **locally connected** (e.g. a manifold: every point has a connected neighbourhood, a ball). Its connected components are open (a point has a connected neighbourhood contained in its component) and pairwise disjoint. Each component contains a nonempty basis element and the basis is countable, so there are **countably many components**. An uncountable disjoint union of copies of $\mathbb R$ is locally Euclidean and Hausdorff but not second-countable, which is exactly what the axiom excludes.
+> - Let $X$ be second-countable and **locally connected** (e.g. a manifold: every point has a connected neighbourhood, a ball).
+> - Its connected components are open (a point has a connected neighbourhood contained in its component) and pairwise disjoint.
+> - Each component contains a nonempty basis element and the basis is countable, so there are **countably many components**.
+> - An uncountable disjoint union of copies of $\mathbb R$ is locally Euclidean and Hausdorff but not second-countable, which is exactly what the axiom excludes.
 
 > [!pitfall] The long line
 > The **long line** (uncountably many copies of $[0,1)$ glued end to end in order, indexed by the first uncountable ordinal) is Hausdorff and locally Euclidean, connected, but **not second-countable** (not even paracompact, not metrisable). It is the standard example that second-countability is a genuine extra axiom and not a consequence of the others.
@@ -109,7 +122,9 @@ Examples. $\mathbb R^n$ is second-countable (balls with rational centre and radi
 <span class="scope-extra-book">extra · book</span> *Lee App. A; Munkres §29*
 
 > [!definition] Definition
-> $X$ is **locally compact** if every point has a neighbourhood contained in a compact set. For a Hausdorff space this is equivalent to: every point has a neighbourhood basis of open sets with **compact closure** (*precompact* open sets). Open and closed subsets of a locally compact Hausdorff space are locally compact.
+> - $X$ is **locally compact** if every point has a neighbourhood contained in a compact set.
+> - For a Hausdorff space this is equivalent to: every point has a neighbourhood basis of open sets with **compact closure** (*precompact* open sets).
+> - Open and closed subsets of a locally compact Hausdorff space are locally compact.
 
 $\mathbb R^n$ is locally compact (closed balls are compact: Heine–Borel); every manifold is locally compact Hausdorff; $\mathbb Q$ is not (a compact subset of $\mathbb Q$ has empty interior); an infinite-dimensional normed space is not.
 
@@ -120,10 +135,16 @@ $\mathbb R^n$ is locally compact (closed balls are compact: Heine–Borel); ever
 > Let $X$ be locally compact Hausdorff, $X^*=X\cup\{\infty\}$, with open sets: the open sets of $X$, and the sets $X^*\setminus K$ with $K\subseteq X$ compact (hence closed). Then $X^*$ is a compact Hausdorff space containing $X$ as an open subspace.
 
 > [!proof] Proof · Theorem (one-point compactification)
-> *Topology*: finite intersections and unions of these sets are again of the form (check the four cases; $K_1\cup K_2$ is compact). *Compact*: a cover contains a member $X^*\setminus K$ around $\infty$; finitely many other members cover the compact $K$. *Hausdorff*: two points of $X$ have disjoint open neighbourhoods in $X$; for $x\in X$ and $\infty$ choose a precompact open $U\ni x$, then $U$ and $X^*\setminus\overline U$ are disjoint open sets around $x$ and $\infty$. $\square$
+> - *Topology*: finite intersections and unions of these sets are again of the form (check the four cases; $K_1\cup K_2$ is compact).
+> - *Compact*: a cover contains a member $X^*\setminus K$ around $\infty$; finitely many other members cover the compact $K$.
+> - *Hausdorff*: two points of $X$ have disjoint open neighbourhoods in $X$; for $x\in X$ and $\infty$ choose a precompact open $U\ni x$, then $U$ and $X^*\setminus\overline U$ are disjoint open sets around $x$ and $\infty$.
+> - $\square$
 
 > [!example] $(\mathbb R^n)^*\cong S^n$, with numbers
-> Stereographic projection from $N=(0,\dots,0,1)$ identifies $\mathbb R^n$ with $S^n\setminus\{N\}$, $\sigma^{-1}(w)=\dfrac{(2w,|w|^2-1)}{|w|^2+1}$ (check: $|\sigma^{-1}(w)|=1$ for all $w$, verified to 12 digits). The distance to the pole is $|\sigma^{-1}(w)-N|=2/\sqrt{1+|w|^2}$: for $|w|=1,10,100,1000$ it is $1.414,\ 0.199,\ 2.0\times10^{-2},\ 2.0\times10^{-3}$ (`pa12_numbers.py`). So the complement of the closed disc of radius $R$ (a neighbourhood of $\infty$) corresponds to a small spherical cap around $N$ of radius $2/\sqrt{1+R^2}$, and conversely every cap around $N$ arises this way. Hence the identification is a homeomorphism and $(\mathbb R^n)^*=S^n$. Likewise $(0,1)^*\cong S^1$ (the two ends are glued to the single point $\infty$).
+> - Stereographic projection from $N=(0,\dots,0,1)$ identifies $\mathbb R^n$ with $S^n\setminus\{N\}$, $\sigma^{-1}(w)=\dfrac{(2w,|w|^2-1)}{|w|^2+1}$ (check: $|\sigma^{-1}(w)|=1$ for all $w$, verified to 12 digits).
+> - The distance to the pole is $|\sigma^{-1}(w)-N|=2/\sqrt{1+|w|^2}$: for $|w|=1,10,100,1000$ it is $1.414,\ 0.199,\ 2.0\times10^{-2},\ 2.0\times10^{-3}$ (`pa12_numbers.py`).
+> - So the complement of the closed disc of radius $R$ (a neighbourhood of $\infty$) corresponds to a small spherical cap around $N$ of radius $2/\sqrt{1+R^2}$, and conversely every cap around $N$ arises this way.
+> - Hence the identification is a homeomorphism and $(\mathbb R^n)^*=S^n$. Likewise $(0,1)^*\cong S^1$ (the two ends are glued to the single point $\infty$).
 
 ## 4. Exhaustions, locally finite families, paracompactness
 <span class="scope-extra-book">extra · book</span> *Lee Prop. A.60; Munkres §39*
@@ -139,10 +160,14 @@ $\mathbb R^n$ is locally compact (closed balls are compact: Heine–Borel); ever
 > **3.** Since $B_j\subseteq K_j$ the union is $X$. $\square$ For $\mathbb R^n$ take $K_j=\overline{B}(0,j)$.
 
 > [!key] Locally finite families and paracompactness
-> A family $\mathcal A$ of subsets is **locally finite** if every point has a neighbourhood meeting only finitely many members. A **refinement** of a cover $\mathcal U$ is a cover each of whose members lies in some member of $\mathcal U$. $X$ is **paracompact** if it is Hausdorff and every open cover has a locally finite open refinement.
+> - A family $\mathcal A$ of subsets is **locally finite** if every point has a neighbourhood meeting only finitely many members.
+> - A **refinement** of a cover $\mathcal U$ is a cover each of whose members lies in some member of $\mathcal U$.
+> - $X$ is **paracompact** if it is Hausdorff and every open cover has a locally finite open refinement.
 
 > [!example] Local finiteness depends on the ambient space
-> Let $\mathcal F=\{(\tfrac1{n+2},\tfrac1n):n\ge1\}$. In $X=(0,1)$ it is locally finite: the ball $B(0.5,0.01)$ meets 2 members, $B(0.05,0.01)$ meets 10, $B(0.001,0.0005)$ meets 1335 (finite for every $x>0$). In $[0,1)$ it is **not**: every ball $B(0,r)$ meets *every* member with $n\ge1/r$, infinitely many (counted up to $n<10^6$: 999,901 members for $r=0.01$ — only my cutoff is finite; `pa12_numbers.py`).
+> - Let $\mathcal F=\{(\tfrac1{n+2},\tfrac1n):n\ge1\}$.
+> - In $X=(0,1)$ it is locally finite: the ball $B(0.5,0.01)$ meets 2 members, $B(0.05,0.01)$ meets 10, $B(0.001,0.0005)$ meets 1335 (finite for every $x>0$).
+> - In $[0,1)$ it is **not**: every ball $B(0,r)$ meets *every* member with $n\ge1/r$, infinitely many (counted up to $n<10^6$: 999,901 members for $r=0.01$ — only my cutoff is finite; `pa12_numbers.py`).
 
 > [!theorem] Theorem (locally finite refinements)
 > A second-countable, locally compact Hausdorff space is paracompact: every open cover $\mathcal U$ has a locally finite open refinement.
@@ -152,12 +177,19 @@ $\mathbb R^n$ is locally compact (closed balls are compact: Heine–Borel); ever
 >
 > **2.** For $j\ge1$ the compact set $A_j=K_j\setminus\operatorname{int}K_{j-1}$ lies in the open set $W_j=\operatorname{int}K_{j+1}\setminus K_{j-2}$.
 >
-> **3.** For each $x\in A_j$ choose $U_x\in\mathcal U$ with $x\in U_x$; the sets $U_x\cap W_j$ cover $A_j$ and finitely many suffice. Collect these finitely many sets for every $j$. They are open, each lies in a member of $\mathcal U$, and they cover $X$ (a point of $K_j\setminus K_{j-1}$ lies in $A_j$). **Locally finite:** $\operatorname{int}K_m$ meets $W_j$ only if $j\le m+1$ (for $j\ge m+2$, $K_{j-2}\supseteq K_m$ so $W_j\cap K_m=\varnothing$), and only finitely many sets were chosen for each $j$. $\square$
+> **3.** For each $x\in A_j$ choose $U_x\in\mathcal U$ with $x\in U_x$; the sets $U_x\cap W_j$ cover $A_j$ and finitely many suffice.
+>
+> - Collect these finitely many sets for every $j$. They are open, each lies in a member of $\mathcal U$, and they cover $X$ (a point of $K_j\setminus K_{j-1}$ lies in $A_j$).
+> - **Locally finite:** $\operatorname{int}K_m$ meets $W_j$ only if $j\le m+1$ (for $j\ge m+2$, $K_{j-2}\supseteq K_m$ so $W_j\cap K_m=\varnothing$), and only finitely many sets were chosen for each $j$.
+> - $\square$
 
 This is the topological input of **partitions of unity** ([[DM02 Smooth Maps and Partitions of Unity]]): locally finite covers by coordinate balls, one smooth bump function per ball, normalised by their (locally finite) sum.
 
 > [!example] Metrisability
-> **Urysohn's metrisation theorem:** a second-countable regular space is metrisable. A topological manifold is locally compact and Hausdorff, hence regular (to separate a point $x$ from a closed set $C\not\ni x$, take a precompact open $U\ni x$; the compact set $\overline U\cap C$ misses $x$, so §1 gives disjoint open $V'\ni x$, $W'\supseteq\overline U\cap C$; then $V=V'\cap U$ and $W=W'\cup(X\setminus\overline U)$ are disjoint open sets with $x\in V$ and $C\subseteq W$). Locally Euclidean alone is not enough: the line with two origins is locally Euclidean and not even Hausdorff. A manifold is also second-countable by definition, so every manifold is metrisable, and the Riemannian distance function ([[John M. Lee - Introduction to Smooth Manifolds.pdf#page=355|Lee Ch. 13]]) is one such metric.
+> - **Urysohn's metrisation theorem:** a second-countable regular space is metrisable.
+> - A topological manifold is locally compact and Hausdorff, hence regular (to separate a point $x$ from a closed set $C\not\ni x$, take a precompact open $U\ni x$; the compact set $\overline U\cap C$ misses $x$, so §1 gives disjoint open $V'\ni x$, $W'\supseteq\overline U\cap C$; then $V=V'\cap U$ and $W=W'\cup(X\setminus\overline U)$ are disjoint open sets with $x\in V$ and $C\subseteq W$).
+> - Locally Euclidean alone is not enough: the line with two origins is locally Euclidean and not even Hausdorff.
+> - A manifold is also second-countable by definition, so every manifold is metrisable, and the Riemannian distance function ([[John M. Lee - Introduction to Smooth Manifolds.pdf#page=355|Lee Ch. 13]]) is one such metric.
 
 ## 5. Why the manifold axioms are exactly these
 <span class="scope-extra-book">extra · book</span> *Lee Ch. 1 (p. 3–5)*

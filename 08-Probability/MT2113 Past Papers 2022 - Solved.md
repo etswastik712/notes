@@ -33,7 +33,8 @@ tags: [subject/probability, type/practice, taught, extra/beyond, src/exam-paper,
 > [!question] A2 · If $P(B)>0$, is $P(A\mid B)\ge P(A)$ always true? Justify with an example.
 
 > [!solution]- Solution ([[PR02 Conditional Probability Bayes Rule and Independence]])
-> **No.** Conditioning can lower a probability as well as raise it. Roll a fair die, $A=\{1\}$, $B=\{2,4,6\}$: $P(A)=\tfrac16$ but $P(A\mid B)=P(A\cap B)/P(B)=0$. Whenever $A$ and $B$ are disjoint with $P(A)>0$, learning $B$ rules $A$ out.
+> - **No.** Conditioning can lower a probability as well as raise it. Roll a fair die, $A=\{1\}$, $B=\{2,4,6\}$: $P(A)=\tfrac16$ but $P(A\mid B)=P(A\cap B)/P(B)=0$.
+> - Whenever $A$ and $B$ are disjoint with $P(A)>0$, learning $B$ rules $A$ out.
 
 > [!question] A3 · How many arrangements of the word COFFEE?
 
@@ -43,7 +44,8 @@ tags: [subject/probability, type/practice, taught, extra/beyond, src/exam-paper,
 > [!question] A4 · A fair coin is tossed five times. Probability of a head on the last toss?
 
 > [!solution]- Solution
-> $\mathbf{\tfrac12}$. The tosses are independent, so the first four outcomes carry no information about the fifth. Counting confirms it: of the $2^5$ equally likely sequences, the $2^4$ ending in H are exactly half.
+> - $\mathbf{\tfrac12}$. The tosses are independent, so the first four outcomes carry no information about the fifth.
+> - Counting confirms it: of the $2^5$ equally likely sequences, the $2^4$ ending in H are exactly half.
 
 > [!question] A5 · Write the CDF of a Geometric$(\tfrac12)$ random variable.
 
@@ -63,13 +65,28 @@ tags: [subject/probability, type/practice, taught, extra/beyond, src/exam-paper,
 
 > [!solution]- Solution ([[PR02 Conditional Probability Bayes Rule and Independence]])
 > Bayes with the partition {girl, boy}:
-> $$P(G\mid A)=\frac{0.30\times0.6}{0.30\times0.6+0.25\times0.4}=\frac{0.18}{0.28}=\frac9{14}=\mathbf{0.643}.$$
+> $$
+> \begin{aligned}
+> P(G\mid A)&=\frac{0.30\times0.6}{0.30\times0.6+0.25\times0.4}\\
+> &=\frac{0.18}{0.28}\\
+> &=\frac9{14}\\
+> &=\mathbf{0.643}.
+> \end{aligned}
+> $$
 > The posterior (0.643) is above the prior (0.6) because an A is a little likelier among girls.
 
 > [!question] B3 · $P(X=1)=1-P(X=0)\in(0,1)$ and $E[X]=3\operatorname{Var}(X)$. Find $P(X=0)$.
 
 > [!solution]- Solution
-> $X$ is Bernoulli$(p)$ with $p=P(X=1)$: $E[X]=p$, $\operatorname{Var}(X)=p(1-p)$. So $p=3p(1-p)$, and since $p\ne0$, $1=3(1-p)$, $p=\tfrac23$. Hence $P(X=0)=\mathbf{\tfrac13}$.
+> $X$ is Bernoulli$(p)$ with $p=P(X=1)$: $E[X]=p$, $\operatorname{Var}(X)=p(1-p)$.
+>
+> So $p=3p(1-p)$, and since $p\ne0$, $1=3(1-p)$, $p=\tfrac23$.
+>
+> Hence
+>
+> $$
+> P(X=0)=\mathbf{\tfrac13}.
+> $$
 
 > [!question] B4 · $X_1\sim\text{Poisson}(\lambda_1)$, $X_2\sim\text{Poisson}(\lambda_2)$ independent. Show $X_1+X_2\sim\text{Poisson}(\lambda_1+\lambda_2)$.
 
@@ -86,16 +103,25 @@ tags: [subject/probability, type/practice, taught, extra/beyond, src/exam-paper,
 > Write $a=1-\alpha$, $b=1-\beta$ and assume $\alpha\ne\beta$. Condition on $X=k$, which ranges over $1,\dots,n-1$ because $Y\ge1$:
 > $$P(X+Y=n)=\sum_{k=1}^{n-1}\alpha a^{k-1}\,\beta b^{n-k-1}=\alpha\beta\sum_{k=1}^{n-1}a^{k-1}b^{n-1-k}=\alpha\beta\,\frac{b^{n-1}-a^{n-1}}{b-a},$$
 > using $\sum_{j=0}^{m-1}a^jb^{m-1-j}=(b^m-a^m)/(b-a)$ with $m=n-1$. Since $b-a=\alpha-\beta$,
-> $$P(X+Y=n)=\frac{\alpha\beta}{\alpha-\beta}\big[(1-\beta)^{n-1}-(1-\alpha)^{n-1}\big]=\frac{\alpha\beta}{\beta-\alpha}\big[(1-\alpha)^{n-1}-(1-\beta)^{n-1}\big].$$
+> $$
+> \begin{aligned}
+> P(X+Y=n)&=\frac{\alpha\beta}{\alpha-\beta}\big[(1-\beta)^{n-1}-(1-\alpha)^{n-1}\big]\\
+> &=\frac{\alpha\beta}{\beta-\alpha}\big[(1-\alpha)^{n-1}-(1-\beta)^{n-1}\big].
+> \end{aligned}
+> $$
 >
 > [!warning] Sign slip in the printed paper
-> As printed, $\frac{\alpha\beta}{\alpha-\beta}[(1-\alpha)^{n-1}-(1-\beta)^{n-1}]$ is **negative**. Take $\alpha>\beta$: then $1-\alpha<1-\beta$, so the bracket is negative while $\alpha-\beta>0$. The second photograph has the denominator corrected by hand to $\beta-\alpha$, which is the form derived above. Numerically ($\alpha=0.3$, $\beta=0.55$) the direct sum and the corrected formula agree: 0.165000 ($n=2$), 0.189750 ($n=3$), 0.098747 ($n=6$). For $\alpha=\beta$ the formula is $0/0$; the sum is then $(n-1)\alpha^2(1-\alpha)^{n-2}$, the negative binomial.
+> - As printed, $\frac{\alpha\beta}{\alpha-\beta}[(1-\alpha)^{n-1}-(1-\beta)^{n-1}]$ is **negative**. Take $\alpha>\beta$: then $1-\alpha<1-\beta$, so the bracket is negative while $\alpha-\beta>0$.
+> - The second photograph has the denominator corrected by hand to $\beta-\alpha$, which is the form derived above.
+> - Numerically ($\alpha=0.3$, $\beta=0.55$) the direct sum and the corrected formula agree: 0.165000 ($n=2$), 0.189750 ($n=3$), 0.098747 ($n=6$).
+> - For $\alpha=\beta$ the formula is $0/0$; the sum is then $(n-1)\alpha^2(1-\alpha)^{n-2}$, the negative binomial.
 
 > [!question] C2 · $X,Y$ independent on $\mathbb N$; $f,g:\mathbb N\to[0,\infty)$. Show $E[f(X)g(Y)]=E[f(X)]E[g(Y)]$.
 
 > [!solution]- Solution ([[PR04 Joint Distributions Expectation and Variance]])
 > $$E[f(X)g(Y)]=\sum_{i,j}f(i)g(j)P(X=i,Y=j)=\sum_{i,j}f(i)P(X=i)\,g(j)P(Y=j)=\Big(\sum_if(i)P(X=i)\Big)\Big(\sum_jg(j)P(Y=j)\Big).$$
-> The middle step is independence. The last step splits a double sum into a product. That is legitimate because every term is $\ge0$ (that is why $f,g\ge0$ is assumed): a double series of non-negative terms can be summed in any order, even when it diverges. ∎ (The paper's "$E[G(Y)]$" is a typo for $E[g(Y)]$.)
+> - The middle step is independence. The last step splits a double sum into a product.
+> - That is legitimate because every term is $\ge0$ (that is why $f,g\ge0$ is assumed): a double series of non-negative terms can be summed in any order, even when it diverges. ∎ (The paper's "$E[G(Y)]$" is a typo for $E[g(Y)]$.)
 
 ## End-semester examination (28 November 2022; any 5 of 6)
 
@@ -122,7 +148,9 @@ tags: [subject/probability, type/practice, taught, extra/beyond, src/exam-paper,
 > [!question] 2 · $X,Y$ independent Uniform$[0,1]$. Are $X$ and $2X+Y$ independent?
 
 > [!solution]- Solution ([[PR07 Sums of Independent Variables Covariance and Correlation]])
-> **No.** Exhibit two events whose joint probability does not factor. Let $A=\{X>\tfrac12\}$ and $B=\{2X+Y<1\}$. On $A$, $2X>1$, so $2X+Y>1$: $P(A\cap B)=0$. But $P(A)=\tfrac12$ and $P(B)=\int_0^{1/2}(1-2x)\,dx=\tfrac14$, so $P(A)P(B)=\tfrac18\ne0$. (Simulation: $P(A\cap B)=0$ against a product 0.125.) A second route: $\operatorname{Cov}(X,2X+Y)=2\operatorname{Var}X=\tfrac16\ne0$, and independent variables are uncorrelated.
+> - **No.** Exhibit two events whose joint probability does not factor. Let $A=\{X>\tfrac12\}$ and $B=\{2X+Y<1\}$.
+> - On $A$, $2X>1$, so $2X+Y>1$: $P(A\cap B)=0$.
+> - But $P(A)=\tfrac12$ and $P(B)=\int_0^{1/2}(1-2x)\,dx=\tfrac14$, so $P(A)P(B)=\tfrac18\ne0$. (Simulation: $P(A\cap B)=0$ against a product 0.125.) A second route: $\operatorname{Cov}(X,2X+Y)=2\operatorname{Var}X=\tfrac16\ne0$, and independent variables are uncorrelated.
 
 > [!question] 3 · (a) Show $Z=(X-\mu)/\sigma$ is standard normal. (b) State the CLT.
 
@@ -154,4 +182,5 @@ tags: [subject/probability, type/practice, taught, extra/beyond, src/exam-paper,
 > Check: the continuous part integrates to $\tfrac12$, the atom adds $\tfrac12$. Simulation with $M\approx0.6$: $X=M$ in 50.2 % of cases, and the mean of $X$ given $X<M$ is 0.296 (theory 0.3).
 >
 > [!pitfall] The "pdf" in the question
-> The conditional law has an **atom** at $x=m$, so it has no pure density. An answer that gives only $1/m$ on $[0,m]$ (forgetting that $X$ can be the maximum) integrates to 1 but is wrong. One way to write it: $\frac1{2m}\mathbf 1_{[0,m)}(x)+\frac12\delta(x-m)$.
+> - The conditional law has an **atom** at $x=m$, so it has no pure density. An answer that gives only $1/m$ on $[0,m]$ (forgetting that $X$ can be the maximum) integrates to 1 but is wrong.
+> - One way to write it: $\frac1{2m}\mathbf 1_{[0,m)}(x)+\frac12\delta(x-m)$.

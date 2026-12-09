@@ -49,7 +49,9 @@ flowchart LR
 
 
 > [!example] 🖼 Reading the diagram: Slides 76–77: mountain belts and the journey of India
-> Slide 76 (Park, 2012): young mountain ranges (red) follow the ocean trenches and arcs of the Pacific (Aleutian, western Pacific arc–trench system, Western American Cordillera, Andes) and the Alpine–Himalayan collision belt; ocean ridges (grey) and trenches (blue-green) are marked. On the right (Summerfield, 1991), *great escarpments* of *passive margins*: Serra do Mar (Brazil), Drakensberg and the Great Escarpment (southern Africa), the Western Ghats (India), eastern Australia and others; and a cross-section (Gunnell and Fleitout) of the Western Ghats margin with sediment load offshore, denudation onshore and shoulder uplift by flexural rebound. Slide 77 (Chatterjee et al. 2013): a series of Gondwana reconstructions (Late Jurassic $\to$ Cretaceous $\to$ Early Eocene $\to$ today) with India drifting from East Gondwana and colliding with Asia; the flow chart at the right lists the rifting and collision events on a time axis.
+> - Slide 76 (Park, 2012): young mountain ranges (red) follow the ocean trenches and arcs of the Pacific (Aleutian, western Pacific arc–trench system, Western American Cordillera, Andes) and the Alpine–Himalayan collision belt; ocean ridges (grey) and trenches (blue-green) are marked.
+> - On the right (Summerfield, 1991), *great escarpments* of *passive margins*: Serra do Mar (Brazil), Drakensberg and the Great Escarpment (southern Africa), the Western Ghats (India), eastern Australia and others; and a cross-section (Gunnell and Fleitout) of the Western Ghats margin with sediment load offshore, denudation onshore and shoulder uplift by flexural rebound.
+> - Slide 77 (Chatterjee et al. 2013): a series of Gondwana reconstructions (Late Jurassic $\to$ Cretaceous $\to$ Early Eocene $\to$ today) with India drifting from East Gondwana and colliding with Asia; the flow chart at the right lists the rifting and collision events on a time axis.
 
 
 | Approximate time | Event (standard chronology; compare with the flow chart on slide 77) |
@@ -63,7 +65,10 @@ flowchart LR
 *Time line of the Indian plate. India covered $\sim6000$ km in $\sim100$ Myr, i.e. $\sim6$ cm yr$^{-1}$ on average (faster, $\sim15$–$20$ cm yr$^{-1}$, before collision).*
 
 
-**Slide 78, passive-margin escarpments.** Rifting and crustal thinning by stretching (McKenzie and Sclater) produce normal faulting and an escarpment at the edge of the continent. The slide's conclusion (Summerfield 1991): *present-day topography is a manifestation of past tectonics and of continuous sub-aerial processes, primarily driven by rivers and hillslopes*. The right-hand image is the DEM/slope map of the Western Ghats (violet–blue), showing the escarpment as a narrow steep line parallel to the coast. If an escarpment has retreated inland by $\Delta x$ in time $t$ its mean retreat rate is $\Delta x/t$ (e.g. 50 km in 65 Myr, $0.8$ km Myr$^{-1}$, an illustration rather than a measured value).
+- **Slide 78, passive-margin escarpments.** Rifting and crustal thinning by stretching (McKenzie and Sclater) produce normal faulting and an escarpment at the edge of the continent.
+- The slide's conclusion (Summerfield 1991): *present-day topography is a manifestation of past tectonics and of continuous sub-aerial processes, primarily driven by rivers and hillslopes*.
+- The right-hand image is the DEM/slope map of the Western Ghats (violet–blue), showing the escarpment as a narrow steep line parallel to the coast.
+- If an escarpment has retreated inland by $\Delta x$ in time $t$ its mean retreat rate is $\Delta x/t$ (e.g. 50 km in 65 Myr, $0.8$ km Myr$^{-1}$, an illustration rather than a measured value).
 
 
 ## Elastic flexure (slide 79)
@@ -73,7 +78,11 @@ The lithosphere is not a fluid: on time scales of millions of years it behaves e
 
 
 > [!derivation] Derivation · 🔵 Extra (not derived in the slides): Thin elastic plate on a fluid mantle
-> *Bending.* Take a plate of thickness $T_e$ deflected downward by $w(x)$. To first order in the slope the plate is curved with curvature $w”$; a horizontal fibre at height $z$ above the mid-plane is stretched/compressed by the strain $\epsilon=-z w”$ (top fibres shorten when the plate curves downward at the ends). With Hooke's law $\sigma=E'\epsilon$ ($E'=E/(1-\nu^2)$ for plane strain), the bending moment per unit width is $M=\int\sigma z \mathrm{d} z=-E'w”\int_{-T_e/2}^{T_e/2}z^2 \mathrm{d} z=-D w”$ with the *flexural rigidity* $D=E'T_e^3/12=\dfrac{ET_e^3}{12(1-\nu^2)}$ (sign convention aside). *Force balance* on a slice $\mathrm{d} x$: shear force $V=\mathrm{d} M/\mathrm{d} x$ and $\mathrm{d} V/\mathrm{d} x=q-\Delta\rho g w$ ($q$ = applied downward load per area; the restoring buoyancy of displaced mantle is $\Delta\rho g w$ with $\Delta\rho=\rho_m-\rho_\mathrm{fill}$). Hence
+> - *Bending.* Take a plate of thickness $T_e$ deflected downward by $w(x)$.
+> - To first order in the slope the plate is curved with curvature $w”$; a horizontal fibre at height $z$ above the mid-plane is stretched/compressed by the strain $\epsilon=-z w”$ (top fibres shorten when the plate curves downward at the ends).
+> - With Hooke's law $\sigma=E'\epsilon$ ($E'=E/(1-\nu^2)$ for plane strain), the bending moment per unit width is $M=\int\sigma z \mathrm{d} z=-E'w”\int_{-T_e/2}^{T_e/2}z^2 \mathrm{d} z=-D w”$ with the *flexural rigidity* $D=E'T_e^3/12=\dfrac{ET_e^3}{12(1-\nu^2)}$ (sign convention aside).
+> - *Force balance* on a slice $\mathrm{d} x$: shear force $V=\mathrm{d} M/\mathrm{d} x$ and $\mathrm{d} V/\mathrm{d} x=q-\Delta\rho g w$ ($q$ = applied downward load per area; the restoring buoyancy of displaced mantle is $\Delta\rho g w$ with $\Delta\rho=\rho_m-\rho_\mathrm{fill}$).
+> - Hence
 >
 >
 > $$
@@ -81,7 +90,9 @@ The lithosphere is not a fluid: on time scales of millions of years it behaves e
 > $$
 >
 >
-> *Solution for a line load $V_0$ at $x=0$*: for $x\ne0$, $q=0$. Put $u=x/\alpha$ and $f(u)=\mathrm{e}^{-u}(\cos u+\sin u)$: $f'=-2\mathrm{e}^{-u}\sin u$, $f”=2\mathrm{e}^{-u}(\sin u-\cos u)$, $f”'=4\mathrm{e}^{-u}\cos u$, $f””=-4f$. Then $Dw””=-\Delta\rho g w$ requires $4D/\alpha^4=\Delta\rho g$:
+> - *Solution for a line load $V_0$ at $x=0$*: for $x\ne0$, $q=0$.
+> - Put $u=x/\alpha$ and $f(u)=\mathrm{e}^{-u}(\cos u+\sin u)$: $f'=-2\mathrm{e}^{-u}\sin u$, $f”=2\mathrm{e}^{-u}(\sin u-\cos u)$, $f”'=4\mathrm{e}^{-u}\cos u$, $f””=-4f$.
+> - Then $Dw””=-\Delta\rho g w$ requires $4D/\alpha^4=\Delta\rho g$:
 >
 >
 > $$
@@ -91,7 +102,10 @@ The lithosphere is not a fluid: on time scales of millions of years it behaves e
 >
 > ($w'(0)=0$ by symmetry; $w_0$ follows because the total buoyancy support must equal the load, $\Delta\rho g\int w \mathrm{d} x=2w_0\alpha\Delta\rho g=V_0$.) The deflection changes sign at $x=3\pi\alpha/4$ and has a *peripheral bulge* of height $-0.043 w_0$ at $x=\pi\alpha$. Numbers: $T_e=30$ km, $E=70$ GPa, $\nu=0.25$: $D=1.7\times10^{23}$ N m; $\Delta\rho=2300$: $\alpha=74$ km, bulge $\sim230$ km from the load (or $174$ km to the zero crossing). Thick lithosphere ($T_e\to\infty$) spreads a load over a long $\alpha$; $T_e\to0$ gives local (Airy) isostasy.
 >
-> *Why there is a bulge at all.* A stiff plate cannot bend sharply, so the depression under the load has to extend out to a distance of order $\alpha$. To bend down over that distance and then come back to level, the plate must reverse its curvature. A beam does this by overshooting, which is the oscillating $\cos+\sin$ factor. Press a ruler into a mattress and the ruler lifts slightly a little way from your finger. That rise is the forebulge, and it is a consequence of stiffness: a plate with no rigidity ($D\to0$) sinks only under the load and has no bulge.
+> - *Why there is a bulge at all.* A stiff plate cannot bend sharply, so the depression under the load has to extend out to a distance of order $\alpha$.
+> - To bend down over that distance and then come back to level, the plate must reverse its curvature. A beam does this by overshooting, which is the oscillating $\cos+\sin$ factor.
+> - Press a ruler into a mattress and the ruler lifts slightly a little way from your finger.
+> - That rise is the forebulge, and it is a consequence of stiffness: a plate with no rigidity ($D\to0$) sinks only under the load and has no bulge.
 
 
 ![[ls_fig22.png]]
@@ -102,13 +116,18 @@ The lithosphere is not a fluid: on time scales of millions of years it behaves e
 
 
 > [!example] 🖼 Reading the diagram: Slide 79: flexure and the Western Ghats
-> Right: the modelled flexural response to onshore erosion and offshore deposition (Campanile et al., 2008): deflection (km, up positive) against distance from the coast, curves for effective elastic thickness $T_e=10,30,50,70$ km. Offshore ($x<0$) the deposited sediment load pushes the crust *down*; onshore ($x>0$) erosion removes load and the crust flexes *up*, most strongly near the coast: the coastal escarpment is raised as a *shoulder* (probable flexural origin of the uplift, Gunnell and Fleitout 2000). Thicker plates (larger $T_e$) spread the response over a wider zone, so the maximum shoulder uplift is not simply proportional to $T_e$. Simple estimate: the magnitude of the response scales with the load transfer, $\sim\rho g \overline{h_\mathrm{eroded}} \alpha/\Delta\rho g$ (from $w_0$ above).
+> - Right: the modelled flexural response to onshore erosion and offshore deposition (Campanile et al., 2008): deflection (km, up positive) against distance from the coast, curves for effective elastic thickness $T_e=10,30,50,70$ km.
+> - Offshore ($x<0$) the deposited sediment load pushes the crust *down*; onshore ($x>0$) erosion removes load and the crust flexes *up*, most strongly near the coast: the coastal escarpment is raised as a *shoulder* (probable flexural origin of the uplift, Gunnell and Fleitout 2000).
+> - Thicker plates (larger $T_e$) spread the response over a wider zone, so the maximum shoulder uplift is not simply proportional to $T_e$.
+> - Simple estimate: the magnitude of the response scales with the load transfer, $\sim\rho g \overline{h_\mathrm{eroded}} \alpha/\Delta\rho g$ (from $w_0$ above).
 
 
 <!-- ls-depth:LS10:1 -->
 > [!derivation] Derivation · 🔵 Extra (computed): what the flexural rigidity means in kilometres of rock
 > The rigidity $D=ET_e^3/12(1-\nu^2)$ of a plate of elastic thickness $T_e$ ($E=70$ GPa, $\nu=0.25$) is very sensitive to $T_e$: $T_e=10$ km: $D=6.2\times10^{21}$ N m; **25 km: $9.7\times10^{22}$**; 50 km: $7.8\times10^{23}$; 100 km: $6.2\times10^{24}$ (a factor 8 for each doubling). The value $D=10^{23}$ N m used as an illustration in [[Fourier and Laplace Transforms]] is therefore a plate of **$T_e\approx25$ km**. Its flexural parameter $\alpha=(4D/\Delta\rho g)^{1/4}$ depends on what fills the bending space: empty ($\Delta\rho=3300$): $\alpha=59$ km (wavelength $2\pi\alpha=373$ km); water-filled ($2300$): $65$ km; **sediment-filled foreland basin ($900$): $82$ km ($515$ km)**. Infilling with sediment widens the basin because the restoring buoyancy is weaker.
-> **The Fourier view.** The plate acts as a *low-pass filter* on topography: $1/(1+(k/k_c)^4)$ with half-compensation at $\lambda=2\pi(D/\Delta\rho g)^{1/4}=263$ km ([[Fourier and Laplace Transforms]] §6.3). Short loads (a single volcano, a small thrust sheet) are carried by the plate's strength and produce a local, shallow, narrow flexure; broad loads (an orogen) are compensated as if the plate were not there (Airy, [[LS07 Isostasy]]). This is the content of T&S's Figure 3–27 on the degree of compensation as a function of wavelength.
+> - **The Fourier view.** The plate acts as a *low-pass filter* on topography: $1/(1+(k/k_c)^4)$ with half-compensation at $\lambda=2\pi(D/\Delta\rho g)^{1/4}=263$ km ([[Fourier and Laplace Transforms]] §6.3).
+> - Short loads (a single volcano, a small thrust sheet) are carried by the plate's strength and produce a local, shallow, narrow flexure; broad loads (an orogen) are compensated as if the plate were not there (Airy, [[LS07 Isostasy]]).
+> - This is the content of T&S's Figure 3–27 on the degree of compensation as a function of wavelength.
 
 
 ## Folds (slides 80–84)
@@ -118,7 +137,9 @@ The lithosphere is not a fluid: on time scales of millions of years it behaves e
 
 
 > [!example] 🖼 Reading the diagram: Slides 81–84: folds at all scales
-> Slide 81: satellite view of the Aravalli fold belt near Chittorgarh (scale 4.9 km) and A&A/T&S photographs of angular (chevron) folds in limestone/siltstone (Atacama, Chile) and rounded folds in amphibolite (Idaho): thin resistant layers between weak ones. Slide 82: a huge plunging fold nose (with pale layers exposed by erosion) and, at right, parallel ridges of the Tripura–Chittagong fold belt (scale 83 km; Agartala, Comilla, Silchar), each ridge an anticline. Slide 83: folded strata in a mountain face (person for scale). Slide 84: block diagrams (Huggett Fig. 5.13) of fold types and a geologic block with anticline/syncline.
+> - Slide 81: satellite view of the Aravalli fold belt near Chittorgarh (scale 4.9 km) and A&A/T&S photographs of angular (chevron) folds in limestone/siltstone (Atacama, Chile) and rounded folds in amphibolite (Idaho): thin resistant layers between weak ones.
+> - Slide 82: a huge plunging fold nose (with pale layers exposed by erosion) and, at right, parallel ridges of the Tripura–Chittagong fold belt (scale 83 km; Agartala, Comilla, Silchar), each ridge an anticline.
+> - Slide 83: folded strata in a mountain face (person for scale). Slide 84: block diagrams (Huggett Fig. 5.13) of fold types and a geologic block with anticline/syncline.
 
 
 | Fold (slide 84) | Geometry | Rocks exposed after erosion |
@@ -159,7 +180,10 @@ The lithosphere is not a fluid: on time scales of millions of years it behaves e
 > $$
 >
 >
-> The wavelength is set by the *thickness* of the strong layer and only weakly (cube root) by the viscosity contrast — explaining the universal proportionality of slide 80. Reading the slide: $\lambda_d/h=31.4=10\pi$ gives $(\mu_l/6\mu_m)^{1/3}=5$, i.e. $\mu_l/\mu_m=6\times5^3=750$. Sandstone in shale, evaporite in clastics: contrasts of $10^2$–$10^3$. Since the growth rate is maximal at $k_*$, the fastest-growing wavelength dominates once the folds have grown ($\mathrm{e}^{qt}$ with large $qt$ magnifies small differences in $q$).
+> - The wavelength is set by the *thickness* of the strong layer and only weakly (cube root) by the viscosity contrast — explaining the universal proportionality of slide 80.
+> - Reading the slide: $\lambda_d/h=31.4=10\pi$ gives $(\mu_l/6\mu_m)^{1/3}=5$, i.e. $\mu_l/\mu_m=6\times5^3=750$.
+> - Sandstone in shale, evaporite in clastics: contrasts of $10^2$–$10^3$.
+> - Since the growth rate is maximal at $k_*$, the fastest-growing wavelength dominates once the folds have grown ($\mathrm{e}^{qt}$ with large $qt$ magnifies small differences in $q$).
 
 
 ![[ls_fig23.png]]
@@ -177,9 +201,21 @@ The lithosphere is not a fluid: on time scales of millions of years it behaves e
 
 
 > [!derivation] Derivation · 🔵 Extra (not derived in the slides): A depth-integrated force balance for a wedge (scaling)
-> **1.** Let a wedge with surface slope $\alpha$ and base dipping $\beta$ (small angles) have thickness $H=(\alpha+\beta)s$ at distance $s$ from its toe. Consider the slice between $s$ and $s+\mathrm{d} s$. Assume the rock is everywhere on the point of Coulomb failure under horizontal compression, so that the horizontal stress is a constant multiple $K$ of the vertical (lithostatic) one, $\sigma_h=K\rho gz$, with $K=(1+\sin\phi)/(1-\sin\phi)$ from the Mohr-circle result above.
+> **1.** Let a wedge with surface slope $\alpha$ and base dipping $\beta$ (small angles) have thickness $H=(\alpha+\beta)s$ at distance $s$ from its toe.
 >
-> **2.** The horizontal force per width on a vertical section is $\Sigma=\int_0^H\sigma_h\mathrm{d} z=K\rho gH^2/2$. Balance of horizontal forces on the slice: $\mathrm{d}\Sigma/\mathrm{d} s$ equals the horizontal components of the basal traction: friction $f_b\sigma_b$ and the tilt of the normal stress $\sigma_b\beta$, with basal normal stress $\sigma_b\approx\rho gH$:
+> - Consider the slice between $s$ and $s+\mathrm{d} s$.
+> - Assume the rock is everywhere on the point of Coulomb failure under horizontal compression, so that the horizontal stress is a constant multiple $K$ of the vertical (lithostatic) one, $\sigma_h=K\rho gz$, with $K=(1+\sin\phi)/(1-\sin\phi)$ from the Mohr-circle result above.
+>
+> **2.** The horizontal force per width on a vertical section is
+>
+> $$
+> \begin{aligned}
+> \Sigma&=\int_0^H\sigma_h\mathrm{d} z\\
+> &=K\rho gH^2/2
+> \end{aligned}.
+> $$
+>
+> Balance of horizontal forces on the slice: $\mathrm{d}\Sigma/\mathrm{d} s$ equals the horizontal components of the basal traction: friction $f_b\sigma_b$ and the tilt of the normal stress $\sigma_b\beta$, with basal normal stress $\sigma_b\approx\rho gH$:
 >
 >
 > $$
@@ -190,7 +226,10 @@ The lithosphere is not a fluid: on time scales of millions of years it behaves e
 >
 > **4.** It *increases* with basal friction $f_b$ and decreases with internal friction ($K$ grows with $\phi$).
 >
-> **5.** The intuition: the wedge must be pushed forward over its base. A sticky base resists sliding, so the wedge has to thicken, and a steeper slope gives the weight needed to overcome the basal drag. A strong interior can transmit large horizontal stresses without failing, so it can push a long, thin wedge without piling up.
+> **5.** The intuition: the wedge must be pushed forward over its base.
+>
+> - A sticky base resists sliding, so the wedge has to thicken, and a steeper slope gives the weight needed to overcome the basal drag.
+> - A strong interior can transmit large horizontal stresses without failing, so it can push a long, thin wedge without piling up.
 >
 > **6.** The taper is the slope at which the wedge is everywhere just on the point of failing and just able to slide; pore-fluid pressure reduces both $f_b\sigma_b$ and strength. *Sandbox numbers*: $\phi=30^\circ$ ($K=3$), $f_b\approx0.4$, $\beta=0$: $\alpha\approx0.13$ rad $=7.6^\circ$ — the order of the $10^\circ$ measured. (Exact critical-taper theory of Davis, Suppe and Dahlen 1983 replaces $K$ by a function of $\phi,f_b,\alpha,\beta$; the structure is the same, the coefficient changes by $\mathcal{O}\!\left(1\right)$.)
 
@@ -213,7 +252,10 @@ The lithosphere is not a fluid: on time scales of millions of years it behaves e
 
 
 > [!example] 🖼 Reading the diagram: Slide 95
-> Left (Beaumont-type channel-flow model): early *tunnelling* stage (Eocene–Oligocene): hot weak mid-crust (pink, HHCS, channel) flows south beneath the Himalayan front (THS = Tethys, LHS = Lesser Himalaya; STD, MCT = normal and thrust shear zones) while surface erosion is diffuse; later (Miocene) heavy monsoon rain *focuses* erosion on the southern front, which pulls the channel to the surface (localised exhumation). Precipitation shapes the structure. Right (Raymo and Ruddiman 1992, review): benthic $\delta^{18}$O (rising = colder and more ice) and atmospheric CO$_2$ (ppm) for the last 40 Myr: as CO$_2$ falls, ice sheets appear (Antarctica $\sim34$ Ma, Northern Hemisphere $\sim3$ Ma). The proposal: uplift of the Himalaya–Tibet raised chemical weathering rates and lowered CO$_2$. “Tectonics controls climate; climate influences erosion”.
+> - Left (Beaumont-type channel-flow model): early *tunnelling* stage (Eocene–Oligocene): hot weak mid-crust (pink, HHCS, channel) flows south beneath the Himalayan front (THS = Tethys, LHS = Lesser Himalaya; STD, MCT = normal and thrust shear zones) while surface erosion is diffuse; later (Miocene) heavy monsoon rain *focuses* erosion on the southern front, which pulls the channel to the surface (localised exhumation).
+> - Precipitation shapes the structure.
+> - Right (Raymo and Ruddiman 1992, review): benthic $\delta^{18}$O (rising = colder and more ice) and atmospheric CO$_2$ (ppm) for the last 40 Myr: as CO$_2$ falls, ice sheets appear (Antarctica $\sim34$ Ma, Northern Hemisphere $\sim3$ Ma).
+> - The proposal: uplift of the Himalaya–Tibet raised chemical weathering rates and lowered CO$_2$. “Tectonics controls climate; climate influences erosion”.
 
 
 > [!derivation] Derivation · 🔵 Extra (not derived in the slides): Silicate weathering as a thermostat: a two-line model
@@ -229,7 +271,10 @@ The lithosphere is not a fluid: on time scales of millions of years it behaves e
 
 <!-- ls-depth:LS10:2 -->
 > [!intuition] Context: "chicken or egg", the 1990 argument (A&A ch. 3)
-> A&A pose the question as it was posed by Molnar and England (1990): the **late-Cenozoic pulse of sediment** in basins around the Himalaya, the Alps and other ranges can be explained *either* by a pulse of tectonic uplift *or* by a climate change that increased erosion (glaciation, a stronger monsoon). Both produce the same sedimentary signal, so basin sediments alone are ambiguous ([[geomorphology-the-mechanics-and-chemistry-of-landscapes-9780521519786-0521519780_compress.pdf#page=61|A&A PDF p.61]]). A second consequence they discuss is the **aridification of central Asia**: today the monsoon rain is trapped at the Himalayan front, the interior (Gobi, Taklamakan) is dry, and downwind lies the **Loess Plateau** with loess hundreds of metres thick, whose base dates to $\sim8$ Ma, matching the inception of the monsoon deduced from Arabian Sea records. *Perhaps the growth of the Tibetan Plateau triggered the monsoon pattern, which aridified the region downwind.* The slide-95 feedback loop of this chapter (uplift $\to$ orography $\to$ rain and glaciers $\to$ erosion $\to$ isostatic rebound; and uplift $\to$ silicate weathering $\to$ lower CO$_2$ $\to$ cooling, [[LS11 Weathering and Regolith]]) is the formal version of that debate: a *feedback* has no single cause.
+> - A&A pose the question as it was posed by Molnar and England (1990): the **late-Cenozoic pulse of sediment** in basins around the Himalaya, the Alps and other ranges can be explained *either* by a pulse of tectonic uplift *or* by a climate change that increased erosion (glaciation, a stronger monsoon).
+> - Both produce the same sedimentary signal, so basin sediments alone are ambiguous ([[geomorphology-the-mechanics-and-chemistry-of-landscapes-9780521519786-0521519780_compress.pdf#page=61|A&A PDF p.61]]).
+> - A second consequence they discuss is the **aridification of central Asia**: today the monsoon rain is trapped at the Himalayan front, the interior (Gobi, Taklamakan) is dry, and downwind lies the **Loess Plateau** with loess hundreds of metres thick, whose base dates to $\sim8$ Ma, matching the inception of the monsoon deduced from Arabian Sea records.
+> - *Perhaps the growth of the Tibetan Plateau triggered the monsoon pattern, which aridified the region downwind.* The slide-95 feedback loop of this chapter (uplift $\to$ orography $\to$ rain and glaciers $\to$ erosion $\to$ isostatic rebound; and uplift $\to$ silicate weathering $\to$ lower CO$_2$ $\to$ cooling, [[LS11 Weathering and Regolith]]) is the formal version of that debate: a *feedback* has no single cause.
 
 > [!question] Check yourself (answers below)
 > 1. By what factor does the flexural rigidity change if the elastic thickness is halved?
@@ -255,7 +300,9 @@ The lithosphere is not a fluid: on time scales of millions of years it behaves e
 ![[pre_080.jpg|520]]
 
 > [!example] 🖼 Reading the diagram: Slide 80: Compression and folding (Turcotte & Schubert)
-> *Left:* (a) compression of a uniform medium shortens it without folding; (b) a layered medium with a strong (competent) layer in a weak matrix buckles into folds whose wavelength is set by the strong layer. *Right:* log–log plot of fold wavelength $\lambda$ against the thickness $h$ of the dominant member (Currie et al. 1962): data over six orders of magnitude lie on a line of slope 1, $\lambda\propto h$ (the fitted constant is about 30). Folds are sinusoidal at small amplitude and scale with the strong layer's thickness.
+> - *Left:* (a) compression of a uniform medium shortens it without folding; (b) a layered medium with a strong (competent) layer in a weak matrix buckles into folds whose wavelength is set by the strong layer.
+> - *Right:* log–log plot of fold wavelength $\lambda$ against the thickness $h$ of the dominant member (Currie et al. 1962): data over six orders of magnitude lie on a line of slope 1, $\lambda\propto h$ (the fitted constant is about 30).
+> - Folds are sinusoidal at small amplitude and scale with the strong layer's thickness.
 
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->

@@ -16,7 +16,8 @@ tags: [subject/eco-evo, type/concept, taught, extra/beyond, src/slides, status/d
 > 🟢 **taught:** 'a series of anoxic reactions releasing phosphorus' on the slide ([[06_04-Sep-2026_Biotic-Abiotic Interactions.pdf#page=7|slide 7]])  ·  🔵 **extra · beyond:** iron-redox mechanism and the positive feedback
 
 > [!definition] Definition
-> Release of phosphorus from the sediment into the water. Under anoxia, iron(III) compounds that bind phosphate are reduced to soluble iron(II) and release it (Mortimer). Positive feedback: more P, more algae, more sinking organic matter, more oxygen demand, more P release. It keeps a lake eutrophic after the external load has been cut.
+> - Release of phosphorus from the sediment into the water. Under anoxia, iron(III) compounds that bind phosphate are reduced to soluble iron(II) and release it (Mortimer).
+> - Positive feedback: more P, more algae, more sinking organic matter, more oxygen demand, more P release. It keeps a lake eutrophic after the external load has been cut.
 
 > [!intuition] In one picture
 > A lake can keep itself green: when the bottom water runs out of oxygen, phosphorus locked in the mud is let out again, feeding the next bloom.
@@ -33,7 +34,9 @@ After the external load is cut, $P$ relaxes at rate $q+s$ only if $I$ is small.
 **Mechanism.** In oxygenated sediment iron(III) hydroxides bind phosphate; under anoxia Fe(III) is reduced to the soluble Fe(II) and phosphate is released (Mortimer's mechanism, background; the reading says only "anoxic sediments"). Aluminium treatment binds phosphorus permanently, which is why it is a restoration method ([[Lake Restoration Methods]]).
 
 > [!pitfall] External versus internal
-> A lake can be restored in the *loading* sense and still be eutrophic because of its mud. Whether stratification occurs matters ([[Thermal Stratification of Lakes]]); shallow lakes release phosphorus even without stratification through resuspension. Chemistry background: [[Inorganic Chemistry - Course Map]].
+> - A lake can be restored in the *loading* sense and still be eutrophic because of its mud.
+> - Whether stratification occurs matters ([[Thermal Stratification of Lakes]]); shallow lakes release phosphorus even without stratification through resuspension.
+> - Chemistry background: [[Inorganic Chemistry - Course Map]].
 
 Used in: [[EE06 Eutrophication and Alternative Stable States]]. Related: [[Cultural Eutrophication]] · [[Thermal Stratification of Lakes]] · [[Lake Restoration Methods]].
 

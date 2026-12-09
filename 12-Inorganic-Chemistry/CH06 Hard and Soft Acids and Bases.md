@@ -59,7 +59,9 @@ flowchart LR
 ## 1. The empirical definition
 <span class="scope-taught">taught</span> *slides 78–79*
 
-When considering the interaction of Lewis acids and bases drawn **from throughout the periodic table**, it is helpful to divide them into **two main classes**. The classification of substances as "hard" and "soft" was introduced by **Pearson**; it is a generalisation and a more evocative reasoning of the distinction between **Class A and Class B** (Ahrland, Chatt, Davis). **The two classes are identified empirically by the opposite order of strength (as measured by $K_f$, the formation constant of the complexes).** With halide ions as the bases:
+- When considering the interaction of Lewis acids and bases drawn **from throughout the periodic table**, it is helpful to divide them into **two main classes**.
+- The classification of substances as "hard" and "soft" was introduced by **Pearson**; it is a generalisation and a more evocative reasoning of the distinction between **Class A and Class B** (Ahrland, Chatt, Davis).
+- **The two classes are identified empirically by the opposite order of strength (as measured by $K_f$, the formation constant of the complexes).** With halide ions as the bases:
 
 * **hard acids bind in the order $\mathrm I^-<\mathrm{Br}^-<\mathrm{Cl}^-<\mathrm F^-$**,
 * **soft acids bind in the order $\mathrm F^-<\mathrm{Cl}^-<\mathrm{Br}^-<\mathrm I^-$.**
@@ -99,7 +101,8 @@ Within a column, a *hard base* has a **donor atom of small size, high electroneg
 3. **competition with the solvent** in solution.
 
 > [!pitfall] HSAB predicts a *preference*, not an absolute strength
-> HSAB says "hard prefers hard"; it does not say hard–hard complexes are *stronger* than soft–soft ones. $\mathrm{AgI}$ and $\mathrm{AlF_3}$ are both stable; what is excluded is the mismatch ($\mathrm{AgF_2^-}$, $\mathrm{AlI_3}$ in water). And the three extra contributions above can override the preference.
+> - HSAB says "hard prefers hard"; it does not say hard–hard complexes are *stronger* than soft–soft ones. $\mathrm{AgI}$ and $\mathrm{AlF_3}$ are both stable; what is excluded is the mismatch ($\mathrm{AgF_2^-}$, $\mathrm{AlI_3}$ in water).
+> - And the three extra contributions above can override the preference.
 
 ## 4. Chemical consequences
 <span class="scope-taught">taught</span> *slides 82–83, 86–87*
@@ -132,7 +135,9 @@ Within a column, a *hard base* has a **donor atom of small size, high electroneg
 
 **Absolute hardness and electronegativity (Parr and Pearson).**
 $$\boxed{\eta=\frac{I-A}{2},\qquad\chi=\frac{I+A}{2}\ \text{(Mulliken)},\qquad S=\frac1{2\eta}\ \text{(softness)}}$$
-with $I$ the ionisation energy and $A$ the electron affinity of the species *as an acceptor*. For a cation $\mathrm M^{n+}$ the electron affinity is the ionisation energy of $\mathrm M^{(n-1)+}$ and the ionisation energy is that of $\mathrm M^{n+}$: $\eta=(I_{n+1}-I_n)/2$. A large gap between the HOMO-like and LUMO-like levels (slide 84) *is* a large $\eta$.
+- with $I$ the ionisation energy and $A$ the electron affinity of the species *as an acceptor*.
+- For a cation $\mathrm M^{n+}$ the electron affinity is the ionisation energy of $\mathrm M^{(n-1)+}$ and the ionisation energy is that of $\mathrm M^{n+}$: $\eta=(I_{n+1}-I_n)/2$.
+- A large gap between the HOMO-like and LUMO-like levels (slide 84) *is* a large $\eta$.
 
 | Acid | $I_{n+1}$ (eV) | $I_n$ (eV) | $\eta$ (eV) | class |
 |---|---|---|---|---|

@@ -41,7 +41,8 @@ flowchart LR
 
 
 > [!definition] Definition: Modes of aeolian transport
-> *Suspension*: very fine particles (dust, $\lesssim60 \mu$m) kept aloft by turbulence, travel far. *Saltation*: sand grains ($\sim0.1$–$1$ mm) bounce in short hops, the dominant mode for sand. *Creep (surface creep)*: coarser grains rolled and pushed along the surface by saltation impacts, too heavy to hop.
+> - *Suspension*: very fine particles (dust, $\lesssim60 \mu$m) kept aloft by turbulence, travel far. *Saltation*: sand grains ($\sim0.1$–$1$ mm) bounce in short hops, the dominant mode for sand.
+> - *Creep (surface creep)*: coarser grains rolled and pushed along the surface by saltation impacts, too heavy to hop.
 
 
 > [!derivation] Derivation · 🔵 Extra (not derived in the slides): DERIVATION (SYLLABUS): threshold wind shear velocity for saltation (Bagnold)
@@ -93,7 +94,9 @@ flowchart LR
 
 
 > [!example] 🖼 Reading the diagram: Dune types (EXTRA, standard classification)
-> *Barchan*: crescentic, horns pointing downwind, isolated, unidirectional wind, limited sand supply. *Transverse*: long ridges perpendicular to a unidirectional wind, abundant sand (barchans coalescing). *Linear (seif)*: long straight ridges parallel to the resultant of two oblique wind directions. *Star*: pyramidal, multiple slip faces, multidirectional winds. *Parabolic*: U-shaped, arms pointing upwind, partly vegetated/anchored arms (opposite curvature to barchans).
+> - *Barchan*: crescentic, horns pointing downwind, isolated, unidirectional wind, limited sand supply. *Transverse*: long ridges perpendicular to a unidirectional wind, abundant sand (barchans coalescing).
+> - *Linear (seif)*: long straight ridges parallel to the resultant of two oblique wind directions. *Star*: pyramidal, multiple slip faces, multidirectional winds.
+> - *Parabolic*: U-shaped, arms pointing upwind, partly vegetated/anchored arms (opposite curvature to barchans).
 
 
 > [!derivation] Derivation · 🟢 In the slides: DERIVATION (SYLLABUS): dune migration speed from mass conservation
@@ -119,7 +122,9 @@ flowchart LR
 
 <!-- ls-depth:LS17:2 -->
 > [!example] Conservation of sand, Exner's equation, and the migration speed in numbers
-> The sand mass balance $\rho_b\,\partial_tz=-\partial_xq$ (the master equation of [[LS01 Landscapes as Physical Systems]] with flux $q(u_*)$) gives, for a dune of height $H$ whose crest receives flux $q$ and advances by avalanching down the slip face, $c=q/(\rho_bH)$ ([[LS19 Glacial and Aeolian Landforms]] §6). With $\rho_b=1600$ kg/m³ and Bagnold's $q=0.0275\ \mathrm{kg\,m^{-1}s^{-1}}$ at $u_*=0.5$ m/s: $H=5$ m: **109 m/yr**; $10$ m: $54$ m/yr; $20$ m: $27$ m/yr (computed). *Small dunes outrun big ones; dunes of the same type can collide and merge.* The $q\propto u_*^3$ law means the **strongest few percent of winds move most of the sand**, so dune orientation records the *resultant* of strong-wind directions, not the mean wind.
+> - The sand mass balance $\rho_b\,\partial_tz=-\partial_xq$ (the master equation of [[LS01 Landscapes as Physical Systems]] with flux $q(u_*)$) gives, for a dune of height $H$ whose crest receives flux $q$ and advances by avalanching down the slip face, $c=q/(\rho_bH)$ ([[LS19 Glacial and Aeolian Landforms]] §6).
+> - With $\rho_b=1600$ kg/m³ and Bagnold's $q=0.0275\ \mathrm{kg\,m^{-1}s^{-1}}$ at $u_*=0.5$ m/s: $H=5$ m: **109 m/yr**; $10$ m: $54$ m/yr; $20$ m: $27$ m/yr (computed).
+> - *Small dunes outrun big ones; dunes of the same type can collide and merge.* The $q\propto u_*^3$ law means the **strongest few percent of winds move most of the sand**, so dune orientation records the *resultant* of strong-wind directions, not the mean wind.
 
 > [!question] Check yourself (answers below)
 > 1. Estimate the settling velocity of a 20 µm silt grain in air and its Rouse number at $u_*=0.5$ m/s.

@@ -25,7 +25,8 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 With $f=n-k$ failures, $\binom{f+k-1}f=(-1)^f\binom{-k}f$ is the coefficient of $q^f$ in $(1-q)^{-k}$ (generalised binomial theorem).
 
 > [!verify] Convention
-> Class: trials up to the $k$-th success. Software (`scipy.stats.nbinom`, R `dnbinom`): failures before the $k$-th success, mean $k(1-p)/p$. For $k=3$, $p=0.4$: trials mean $7.5$, failures mean $4.5$.
+> - Class: trials up to the $k$-th success. Software (`scipy.stats.nbinom`, R `dnbinom`): failures before the $k$-th success, mean $k(1-p)/p$.
+> - For $k=3$, $p=0.4$: trials mean $7.5$, failures mean $4.5$.
 
 Over-dispersed counts (variance above the mean) are often modelled by a negative binomial instead of a [[Poisson Distribution]].
 

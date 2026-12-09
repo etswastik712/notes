@@ -16,7 +16,8 @@ tags: [subject/diff-geometry, type/concept, extra/book, src/lecture-notes, src/b
 > 🟡 **extra · book:** [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=206|Lee Prop. 8.30, p. 188]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=207|Lee Cor. 8.31, p. 189]].
 
 > [!definition] Definition
-> If $X_i$ is $F$-related to $Y_i$ ($i=1,2$) then $[X_1,X_2]$ is $F$-related to $[Y_1,Y_2]$ (Prop 8.30). For a diffeomorphism: $F_*[X_1,X_2]=[F_*X_1,F_*X_2]$ (Cor 8.31). For an immersed submanifold: brackets of fields tangent to $S$ are tangent to $S$ (Cor 8.32).
+> - If $X_i$ is $F$-related to $Y_i$ ($i=1,2$) then $[X_1,X_2]$ is $F$-related to $[Y_1,Y_2]$ (Prop 8.30). For a diffeomorphism: $F_*[X_1,X_2]=[F_*X_1,F_*X_2]$ (Cor 8.31).
+> - For an immersed submanifold: brackets of fields tangent to $S$ are tangent to $S$ (Cor 8.32).
 
 > [!intuition] In one picture
 > The bracket is defined by derivatives alone, so any smooth change of variables carries brackets to brackets.

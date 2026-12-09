@@ -16,12 +16,14 @@ tags: [subject/analysis, type/concept, taught, src/lecture-notes, status/draft, 
 > 🟢 **taught:** [[Countable-Uncountable-sets.pdf#page=4|Lecture 19]], [[Assignment-8.pdf#page=1|Assignment 8, Q3]].
 
 > [!definition] Definition
-> For $f:\mathbb N\to(0,1)$ with normalised expansions $f(n)=0.a_{n1}a_{n2}\dots$ put $b_k=3$ if $a_{kk}\ne3$, else $7$. Then $b\in(0,1)$ is normalised (no 9s) and $b\ne f(n)$ for every $n$. For $\{0,1\}^{\mathbb N}$: $b_n=1-a_{nn}$.
+> - For $f:\mathbb N\to(0,1)$ with normalised expansions $f(n)=0.a_{n1}a_{n2}\dots$ put $b_k=3$ if $a_{kk}\ne3$, else $7$.
+> - Then $b\in(0,1)$ is normalised (no 9s) and $b\ne f(n)$ for every $n$. For $\{0,1\}^{\mathbb N}$: $b_n=1-a_{nn}$.
 
 > [!intuition] In one picture
 > Build a number that differs from the $n$-th item of the list in its $n$-th place.
 
-Normalised: not ending in 9s, so each real has one expansion ($0.4999\dots=0.5000\dots$). Digits 3 and 7 avoid 0 and 9, so $b$ has a unique expansion. Nested intervals (split into thirds avoiding $x_n$) give a second proof.
+- Normalised: not ending in 9s, so each real has one expansion ($0.4999\dots=0.5000\dots$). Digits 3 and 7 avoid 0 and 9, so $b$ has a unique expansion.
+- Nested intervals (split into thirds avoiding $x_n$) give a second proof.
 
 Used in: [[PA04 Functions and Cardinality]]. Related: [[Uncountable Set]] · [[Cantor's Theorem]] · [[Nested Interval Property]].
 

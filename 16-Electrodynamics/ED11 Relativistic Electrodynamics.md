@@ -20,7 +20,10 @@ tags: [subject/electrodynamics, type/chapter, taught, extra/book, extra/beyond, 
 > [!warning] Source status (every citation below was read in this session)
 > Overview item *"relativistic electrodynamics"* (PH3114 outline; no lecture notes in the folder). **Griffiths and Jackson carry equal weight.**
 >
-> **Read directly:** Griffiths §12.3 in full (§12.3.1 magnetism as a relativistic phenomenon, §12.3.2 how the fields transform with Examples 12.14-12.15, §12.3.3 the field tensor, §12.3.4 electrodynamics in tensor notation, §12.3.5 relativistic potentials, and Problems 12.42-12.58 as stated), printed pp. 550-570 (pdf = printed + 19); and from §12.1-12.2 only the Lorentz transformations (12.10)-(12.19) (§12.1.3), the four-vector definitions (12.21)-(12.33) (§12.1.4(i)), and the lines defining proper time, proper velocity and the 4-velocity (12.37)-(12.44) and the Minkowski force (12.68)-(12.69) (§12.2.1, §12.2.4). Jackson §11.9 (invariance of charge, covariance of electrodynamics) and §11.10 (transformation of fields, the field of a uniformly moving charge) in full, printed pp. 553-561 (pdf = printed + 26), with the problems 11.13-11.14 as stated, and the first page of §11.11. **Units:** Griffiths is SI; **Jackson Ch. 11 is Gaussian** (running header "-G", confirmed; this also settles the open question in the Course Map units note: Ch. 11 and Ch. 12 are Gaussian). Jackson's metric is $(+,-,-,-)$ and Griffiths' is $(-,+,+,+)$; the chapter says which one each formula uses.
+> - **Read directly:** Griffiths §12.3 in full (§12.3.1 magnetism as a relativistic phenomenon, §12.3.2 how the fields transform with Examples 12.14-12.15, §12.3.3 the field tensor, §12.3.4 electrodynamics in tensor notation, §12.3.5 relativistic potentials, and Problems 12.42-12.58 as stated), printed pp. 550-570 (pdf = printed + 19); and from §12.1-12.2 only the Lorentz transformations (12.10)-(12.19) (§12.1.3), the four-vector definitions (12.21)-(12.33) (§12.1.4(i)), and the lines defining proper time, proper velocity and the 4-velocity (12.37)-(12.44) and the Minkowski force (12.68)-(12.69) (§12.2.1, §12.2.4).
+> - Jackson §11.9 (invariance of charge, covariance of electrodynamics) and §11.10 (transformation of fields, the field of a uniformly moving charge) in full, printed pp. 553-561 (pdf = printed + 26), with the problems 11.13-11.14 as stated, and the first page of §11.11.
+> - **Units:** Griffiths is SI; **Jackson Ch. 11 is Gaussian** (running header "-G", confirmed; this also settles the open question in the Course Map units note: Ch. 11 and Ch. 12 are Gaussian).
+> - Jackson's metric is $(+,-,-,-)$ and Griffiths' is $(-,+,+,+)$; the chapter says which one each formula uses.
 >
 > **Not cited because not read:** the rest of Griffiths §12.1-12.2 (simultaneity, contraction, velocity addition, relativistic energy-momentum, kinematics, dynamics), Jackson §11.1-11.8 (the Thomas precession included) and §11.11-11.12, Jackson Ch. 12 (Lagrangian formulation, covariant conservation laws; used in CMX2). The numbers in this chapter's worked examples are checked in `scripts/ed11_numbers.py`; I mark them 🔵.
 
@@ -63,7 +66,11 @@ flowchart LR
 >
 > **3.** the left sides are components of a 4-vector $dp^\alpha/d\tau$, so if the right sides are to be too and if $q$ and $U^\alpha$ are known to transform as an invariant and a 4-vector, then **the fields must be the components of a second-rank tensor**: $\mathbf E\cdot\mathbf U=F^{0\beta}U_\beta$.
 >
-> **4.** **Charge is invariant.** Both books assume it; Jackson quotes the evidence: the magnitudes of the charges of elementary particles are integer multiples of the proton charge, the fractional difference between the electron and proton charges is below $10^{-19}$ (King's unpublished results push it further), King found no net charge per molecule of H$_2$ or He above $10^{-19}e$ (the electrons in He move twice as fast as those in H$_2$), and Fraser, Carlson and Hughes found no deflection of neutral Cs and K beams, limiting the fractional difference to $3.5\times10^{-19}$ (the K-shell electrons of Cs move at about $0.4c$). Hence "the charge of the electron cannot depend significantly on its speed". **Charge density** is not invariant: charge is invariant but volume contracts. Jackson's proof that $(c\rho,\mathbf J)$ is a 4-vector: $\rho'd^3x'=\rho\,d^3x$ for charge at rest in a small volume, and $d^4x=dx^0d^3x$ is invariant, so $c\rho$ transforms like $x^0$ (11.128).
+> **4.** **Charge is invariant.** Both books assume it; Jackson quotes the evidence: the magnitudes of the charges of elementary particles are integer multiples of the proton charge, the fractional difference between the electron and proton charges is below $10^{-19}$ (King's unpublished results push it further), King found no net charge per molecule of H$_2$ or He above $10^{-19}e$ (the electrons in He move twice as fast as those in H$_2$), and Fraser, Carlson and Hughes found no deflection of neutral Cs and K beams, limiting the fractional difference to $3.5\times10^{-19}$ (the K-shell electrons of Cs move at about $0.4c$).
+>
+> - Hence "the charge of the electron cannot depend significantly on its speed".
+> - **Charge density** is not invariant: charge is invariant but volume contracts.
+> - Jackson's proof that $(c\rho,\mathbf J)$ is a 4-vector: $\rho'd^3x'=\rho\,d^3x$ for charge at rest in a small volume, and $d^4x=dx^0d^3x$ is invariant, so $c\rho$ transforms like $x^0$ (11.128).
 
 ## 2. The four-vector toolkit used here (Griffiths §12.1.3-12.1.4, §12.2; Jackson §11.9)
 <span class="scope-taught">taught</span>
@@ -72,7 +79,9 @@ Griffiths' Lorentz transformations for $\bar S$ moving at $v$ along $x$ (12.18),
 
 $$\bar x=\gamma(x-vt),\quad\bar y=y,\quad\bar z=z,\quad\bar t=\gamma\left(t-\frac v{c^2}x\right),$$
 
-and in the notation $x^0=ct$, $\beta=v/c$, $x^1,x^2,x^3=x,y,z$ (12.21)-(12.25) $\bar x^\mu=\Lambda^\mu{}_\nu x^\nu$ with $\Lambda$ the matrix with $\gamma$ on the diagonal of the $(0,1)$ block, $-\gamma\beta$ off the diagonal, and 1 on the other diagonal entries (12.24). A **4-vector** transforms like $x^\mu$ (12.26); the invariant product is $a^\mu b_\mu=-a^0b^0+a^1b^1+a^2b^2+a^3b^3$ (12.28)-(12.33) with the Minkowski metric $g_{\mu\nu}={\rm diag}(-1,1,1,1)$ (12.31) lowering indices. The **proper time** (12.37) $d\tau=\sqrt{1-u^2/c^2}\,dt$ is invariant; the **proper velocity** $\eta=d\mathbf l/d\tau=\mathbf u/\sqrt{1-u^2/c^2}$ (12.40) and the 4-velocity $\eta^\mu=dx^\mu/d\tau$ (12.41), $\eta^0=c/\sqrt{1-u^2/c^2}=\gamma c$ (12.42); the **Minkowski force** $K^\mu\equiv dp^\mu/d\tau$ (12.68) is a 4-vector whose spatial part is $\mathbf K=\mathbf F/\sqrt{1-u^2/c^2}$ (12.69), and Griffiths concludes that the Lorentz force is an "ordinary" force $\mathbf F$ (derived in §6 below).
+- and in the notation $x^0=ct$, $\beta=v/c$, $x^1,x^2,x^3=x,y,z$ (12.21)-(12.25) $\bar x^\mu=\Lambda^\mu{}_\nu x^\nu$ with $\Lambda$ the matrix with $\gamma$ on the diagonal of the $(0,1)$ block, $-\gamma\beta$ off the diagonal, and 1 on the other diagonal entries (12.24).
+- A **4-vector** transforms like $x^\mu$ (12.26); the invariant product is $a^\mu b_\mu=-a^0b^0+a^1b^1+a^2b^2+a^3b^3$ (12.28)-(12.33) with the Minkowski metric $g_{\mu\nu}={\rm diag}(-1,1,1,1)$ (12.31) lowering indices.
+- The **proper time** (12.37) $d\tau=\sqrt{1-u^2/c^2}\,dt$ is invariant; the **proper velocity** $\eta=d\mathbf l/d\tau=\mathbf u/\sqrt{1-u^2/c^2}$ (12.40) and the 4-velocity $\eta^\mu=dx^\mu/d\tau$ (12.41), $\eta^0=c/\sqrt{1-u^2/c^2}=\gamma c$ (12.42); the **Minkowski force** $K^\mu\equiv dp^\mu/d\tau$ (12.68) is a 4-vector whose spatial part is $\mathbf K=\mathbf F/\sqrt{1-u^2/c^2}$ (12.69), and Griffiths concludes that the Lorentz force is an "ordinary" force $\mathbf F$ (derived in §6 below).
 
 Two conventions, one physics (the signs matter when you switch books):
 
@@ -90,29 +99,48 @@ Dictionary SI to Gaussian for these linear transformations: $\mathbf E_{\rm G}\l
 ## 3. Magnetism as a relativistic phenomenon (Griffiths §12.3.1)
 <span class="scope-extra-book">extra · book</span>
 
-Griffiths (after Purcell) shows that **electrostatics plus relativity implies magnetism**. In frame $S$ a positive line charge $+\lambda$ moves right at $v$ and superposed on it a negative line $-\lambda$ moves left at $v$: net current $I=2\lambda v$ (12.76), net charge zero. A charge $q$ moves right at $u<v$ at distance $s$; in $S$ there is no electric force (the lines cancel). In the frame $\bar S$ moving with $q$ (so $q$ is at rest) the velocities of the two lines are (12.77)
+- Griffiths (after Purcell) shows that **electrostatics plus relativity implies magnetism**.
+- In frame $S$ a positive line charge $+\lambda$ moves right at $v$ and superposed on it a negative line $-\lambda$ moves left at $v$: net current $I=2\lambda v$ (12.76), net charge zero.
+- A charge $q$ moves right at $u<v$ at distance $s$; in $S$ there is no electric force (the lines cancel). In the frame $\bar S$ moving with $q$ (so $q$ is at rest) the velocities of the two lines are (12.77)
 
 $$v_\pm=\frac{v\mp u}{1\mp vu/c^2}.$$
 
 Since $v_->v_+$ the negative spacing is contracted **more**, so the wire carries a **net negative charge** in $\bar S$: $\lambda_\pm=\pm\gamma_\pm\lambda_0$ (12.78)-(12.79) with $\lambda_0$ the rest density of the positive line and $\lambda=\gamma\lambda_0$ (12.80). With $\gamma_\pm=\gamma\,\dfrac{1\mp uv/c^2}{\sqrt{1-u^2/c^2}}$ (12.82), the net line charge is (12.83)
 
-$$\lambda_{\rm tot}=\lambda_0(\gamma_+-\gamma_-)=-\frac{2\lambda uv}{c^2\sqrt{1-u^2/c^2}}.$$
+$$
+\begin{aligned}
+\lambda_{\rm tot}&=\lambda_0(\gamma_+-\gamma_-)\\
+&=-\frac{2\lambda uv}{c^2\sqrt{1-u^2/c^2}}.
+\end{aligned}
+$$
 
-A neutral current-carrying wire is **charged** in another inertial system. The field $E=\lambda_{\rm tot}/2\pi\epsilon_0s$ gives the force on $q$ in $\bar S$ (12.84), $\bar F=-\dfrac{\lambda v}{\pi\epsilon_0c^2s}\dfrac{qu}{\sqrt{1-u^2/c^2}}$. Since $\bar F$ is perpendicular to $u$ and $q$ is at rest in $\bar S$, the force in $S$ is $F=\sqrt{1-u^2/c^2}\,\bar F$ (12.85) (Griffiths' force transformation (12.67)), so with $c^2=1/\epsilon_0\mu_0$ and $\lambda v=I/2$ (12.86)
+- A neutral current-carrying wire is **charged** in another inertial system.
+- The field $E=\lambda_{\rm tot}/2\pi\epsilon_0s$ gives the force on $q$ in $\bar S$ (12.84),
+
+  $$
+  \bar F=-\dfrac{\lambda v}{\pi\epsilon_0c^2s}\dfrac{qu}{\sqrt{1-u^2/c^2}}.
+  $$
+- Since $\bar F$ is perpendicular to $u$ and $q$ is at rest in $\bar S$, the force in $S$ is $F=\sqrt{1-u^2/c^2}\,\bar F$ (12.85) (Griffiths' force transformation (12.67)), so with $c^2=1/\epsilon_0\mu_0$ and $\lambda v=I/2$ (12.86)
 
 $$F=-qu\left(\frac{\mu_0I}{2\pi s}\right),$$
 
 "precisely what we would have obtained by using the Lorentz force law in system $S$": a force that is purely electrical in $\bar S$ (charged wire, $q$ at rest) is "distinctly nonelectrical" in $S$ (neutral wire).
 
 > [!example] Worked example 1: the wire argument in numbers (🔵)
-> $\lambda=2\ \mu$C/m (the density of the positive line in $S$), $v=0.6c$, $u=0.3c$, $s=5$ cm, $q=1$ nC. Velocity addition (12.77): $v_+=0.36585\,c$ and $v_-=0.76271\,c$; the script computes $\gamma_\pm$ from these velocities and confirms $\gamma_\pm=\gamma_v\gamma_u(1\mp uv/c^2)=1.0745,\ 1.5462$ to nine digits (`ed11_numbers.py` §1). Then $\lambda_{\rm tot}=-7.547651\times10^{-7}$ C/m both from $\lambda_0(\gamma_+-\gamma_-)$ and from the closed form (12.83); the force $\sqrt{1-u^2/c^2}\,\bar F=-2.588415\times10^{-4}$ N equals $-quI\mu_0/2\pi s$ with $I=2\lambda v$, ratio $1.000000000000$. The sign is attractive (toward the wire): parallel currents attract, and $q$ moving along $I$ is a parallel current.
+> - $\lambda=2\ \mu$C/m (the density of the positive line in $S$), $v=0.6c$, $u=0.3c$, $s=5$ cm, $q=1$ nC.
+> - Velocity addition (12.77): $v_+=0.36585\,c$ and $v_-=0.76271\,c$; the script computes $\gamma_\pm$ from these velocities and confirms $\gamma_\pm=\gamma_v\gamma_u(1\mp uv/c^2)=1.0745,\ 1.5462$ to nine digits (`ed11_numbers.py` §1).
+> - Then $\lambda_{\rm tot}=-7.547651\times10^{-7}$ C/m both from $\lambda_0(\gamma_+-\gamma_-)$ and from the closed form (12.83); the force $\sqrt{1-u^2/c^2}\,\bar F=-2.588415\times10^{-4}$ N equals $-quI\mu_0/2\pi s$ with $I=2\lambda v$, ratio $1.000000000000$.
+> - The sign is attractive (toward the wire): parallel currents attract, and $q$ moving along $I$ is a parallel current.
 
 ## 4. How the fields transform (Griffiths §12.3.2, Jackson §11.10)
 <span class="scope-taught">taught</span>
 
 ### 4.1 Derivation from capacitors and a solenoid (Griffiths)
 > [!derivation] Derivation
-> Griffiths assumes (a) charge is invariant and (b) the transformation rules are the same however the fields were produced. A parallel-plate capacitor at rest in $S_0$ with surface charges $\pm\sigma_0$ has $\mathbf E_0=\dfrac{\sigma_0}{\epsilon_0}\hat{\mathbf y}$ (12.87). In $S$ moving at $v_0$ along $x$ the plates are Lorentz-contracted along $x$ so $\sigma=\gamma_0\sigma_0$ (12.89)-(12.90), hence $E^\perp=\gamma_0E_0^\perp$ (12.91); with the plates in the $yz$ plane the plate separation contracts but $\sigma$ does not, so $E^\parallel=E_0^\parallel$ (12.92). Starting from a frame with both fields (a capacitor in the $xz$ plane: $E_y=\sigma/\epsilon_0$ and, from the surface currents $K_\pm=\mp\sigma v_0\hat{\mathbf x}$, $B_z=-\mu_0\sigma v_0$ (12.94)-(12.96)), a third frame $\bar S$ with $\bar\sigma=\bar\gamma\sigma_0$ gives, after $\bar\gamma/\gamma_0=\gamma(1+vv_0/c^2)$ (12.101), (12.103)
+> - Griffiths assumes (a) charge is invariant and (b) the transformation rules are the same however the fields were produced.
+> - A parallel-plate capacitor at rest in $S_0$ with surface charges $\pm\sigma_0$ has $\mathbf E_0=\dfrac{\sigma_0}{\epsilon_0}\hat{\mathbf y}$ (12.87).
+> - In $S$ moving at $v_0$ along $x$ the plates are Lorentz-contracted along $x$ so $\sigma=\gamma_0\sigma_0$ (12.89)-(12.90), hence $E^\perp=\gamma_0E_0^\perp$ (12.91); with the plates in the $yz$ plane the plate separation contracts but $\sigma$ does not, so $E^\parallel=E_0^\parallel$ (12.92).
+> - Starting from a frame with both fields (a capacitor in the $xz$ plane: $E_y=\sigma/\epsilon_0$ and, from the surface currents $K_\pm=\mp\sigma v_0\hat{\mathbf x}$, $B_z=-\mu_0\sigma v_0$ (12.94)-(12.96)), a third frame $\bar S$ with $\bar\sigma=\bar\gamma\sigma_0$ gives, after $\bar\gamma/\gamma_0=\gamma(1+vv_0/c^2)$ (12.101), (12.103)
 
 $$\bar E_y=\gamma(E_y-vB_z),\qquad\bar B_z=\gamma\left(B_z-\frac v{c^2}E_y\right);$$
 
@@ -153,7 +181,10 @@ Jackson's comment: "$\mathbf E$ and $\mathbf B$ have no independent existence. A
 > **4.** and the discussion draws out three facts. (i) The peak transverse field is $\gamma$ times its nonrelativistic value $q/b^2$, but the time over which it is appreciable is $\Delta t\sim b/\gamma v$ (11.153): "the time integral of the fields times $v$ is independent of velocity". (ii) For $\beta\to1$ the transverse $\mathbf E$ and $\mathbf B$ are nearly equal and perpendicular, "indistinguishable from the fields of a pulse of plane polarized radiation propagating in the $x_1$ direction" (the longitudinal $E_1$ changes sign and has zero time integral; the equivalence is exploited in Jackson's Chapter 15). (iii) In terms of the present position the field is radial with strength (11.154) $E=\dfrac{q\mathbf r}{r^3\gamma^2(1-\beta^2\sin^2\psi)^{3/2}}$: down by $\gamma^{-2}$ along the motion ($\psi=0,\pi$) and larger by $\gamma$ across it ($\psi=\pi/2$), the "whiskbroom" pattern of lines of force (Fig. 11.9b), "a consequence of the FitzGerald-Lorentz contraction".
 
 > [!example] Worked example 3: four ways to the same field (🔵)
-> A charge $q=1$ nC with $\beta=0.8$ ($\gamma=5/3$) and an observer at $(0,b,0)$, $b=0.30$ m at $t=0.17$ ns after the closest approach. (A) Griffiths (12.93) with $\boldsymbol{\mathcal R}$ from the present position; (B) Jackson (11.152) (times $1/4\pi\epsilon_0$ for SI); (C) the tensor-boosted rest-frame Coulomb field; (D) the retarded Liénard-Wiechert velocity field of ED09, (10.72) with $\mathbf a=0$, with the retarded time solved to machine precision. All four give $\mathbf E=(-20.984172,\ 154.402201,\ 0)$ V/m with maximum relative disagreements $3.7\times10^{-16}$, $1.8\times10^{-16}$, $3.7\times10^{-16}$ (`ed11_numbers.py` §4). The magnetic field $B_z=(\mathbf v\times\mathbf E)_z/c^2=4.120242\times10^{-7}$ T equals $\beta E_2/c$. At $\beta=0.8$ the ratios are $E_\parallel/E_{\rm C}=1/\gamma^2=0.36$ and $E_\perp/E_{\rm C}=\gamma=1.6667$. Jackson's invariance claim: $b\,v\int E_2\,dt/q=2.000000000$ for $\beta=0.1,0.5,0.9,0.99,0.999$ ($\gamma$ up to 22.4), while the duration $b/\gamma v$ falls from $9.96\times10^{-9}$ s to $4.5\times10^{-11}$ s (for $b=0.3$ m).
+> - A charge $q=1$ nC with $\beta=0.8$ ($\gamma=5/3$) and an observer at $(0,b,0)$, $b=0.30$ m at $t=0.17$ ns after the closest approach. (A) Griffiths (12.93) with $\boldsymbol{\mathcal R}$ from the present position; (B) Jackson (11.152) (times $1/4\pi\epsilon_0$ for SI); (C) the tensor-boosted rest-frame Coulomb field; (D) the retarded Liénard-Wiechert velocity field of ED09, (10.72) with $\mathbf a=0$, with the retarded time solved to machine precision.
+> - All four give $\mathbf E=(-20.984172,\ 154.402201,\ 0)$ V/m with maximum relative disagreements $3.7\times10^{-16}$, $1.8\times10^{-16}$, $3.7\times10^{-16}$ (`ed11_numbers.py` §4).
+> - The magnetic field $B_z=(\mathbf v\times\mathbf E)_z/c^2=4.120242\times10^{-7}$ T equals $\beta E_2/c$. At $\beta=0.8$ the ratios are $E_\parallel/E_{\rm C}=1/\gamma^2=0.36$ and $E_\perp/E_{\rm C}=\gamma=1.6667$.
+> - Jackson's invariance claim: $b\,v\int E_2\,dt/q=2.000000000$ for $\beta=0.1,0.5,0.9,0.99,0.999$ ($\gamma$ up to 22.4), while the duration $b/\gamma v$ falls from $9.96\times10^{-9}$ s to $4.5\times10^{-11}$ s (for $b=0.3$ m).
 
 ## 6. The field tensor, its dual and the invariants (Griffiths §12.3.3, Jackson §11.9)
 <span class="scope-taught">taught</span>
@@ -179,10 +210,15 @@ Jackson's comment: "$\mathbf E$ and $\mathbf B$ have no independent existence. A
 > For random $\mathbf E,\mathbf B$ of order $10^5$ V/m and $0.3$ T, before and after a boost with $\mathbf v=(0.2,-0.3,0.4)c$ (`ed11_numbers.py` §3): $F^{\mu\nu}F_{\mu\nu}=0.1129192$ in both frames and equals $2(B^2-E^2/c^2)$; $G^{\mu\nu}G_{\mu\nu}=-0.1129192$; $F^{\mu\nu}G_{\mu\nu}=4.277001\times10^{-4}=-4\,\mathbf E\cdot\mathbf B/c$ in both frames, with $\mathbf E\cdot\mathbf B=-3.2055\times10^4$ and $E^2-c^2B^2=-5.0743\times10^{15}$ (V/m)$^2$, again unchanged by the boost.
 
 > [!example] Worked example 5: the $\mathbf E\times\mathbf B$ drift is a boost (🔵 beyond)
-> In a frame with $\mathbf E\perp\mathbf B$ and $E<cB$ there is a frame where **$\mathbf E'=0$**: boost along $\mathbf E\times\mathbf B$ with $\mathbf v=\mathbf E\times\mathbf B/B^2$ (then $\mathbf v\perp\mathbf E,\mathbf B$, the last terms of (11.149) vanish and $\mathbf E'=\gamma(\mathbf E+\mathbf v\times\mathbf B)=0$; this is Griffiths' special case $\bar{\mathbf E}=\mathbf v\times\bar{\mathbf B}$ read backwards). There $\mathbf B'$ has magnitude $\sqrt{B^2-E^2/c^2}$ (invariant), and a charge just gyrates, so in the original frame its guiding centre drifts at $\mathbf E\times\mathbf B/B^2$ whatever its charge or mass. For $E=10^5$ V/m, $B=1$ T: $v=10^5$ m/s ($\beta=3.3\times10^{-4}$), $E'=0$ to machine precision, $|B'|=0.999999944$ T $=\sqrt{B^2-E^2/c^2}$. Integrating the Lorentz force for a proton from rest, the displacement after 50 gyro-periods divided by the time is $(100000.0,0,0)$ m/s, equal to $\mathbf E\times\mathbf B/B^2$ (`ed11_numbers.py` §6).
+> - In a frame with $\mathbf E\perp\mathbf B$ and $E<cB$ there is a frame where **$\mathbf E'=0$**: boost along $\mathbf E\times\mathbf B$ with $\mathbf v=\mathbf E\times\mathbf B/B^2$ (then $\mathbf v\perp\mathbf E,\mathbf B$, the last terms of (11.149) vanish and $\mathbf E'=\gamma(\mathbf E+\mathbf v\times\mathbf B)=0$; this is Griffiths' special case $\bar{\mathbf E}=\mathbf v\times\bar{\mathbf B}$ read backwards).
+> - There $\mathbf B'$ has magnitude $\sqrt{B^2-E^2/c^2}$ (invariant), and a charge just gyrates, so in the original frame its guiding centre drifts at $\mathbf E\times\mathbf B/B^2$ whatever its charge or mass.
+> - For $E=10^5$ V/m, $B=1$ T: $v=10^5$ m/s ($\beta=3.3\times10^{-4}$), $E'=0$ to machine precision, $|B'|=0.999999944$ T $=\sqrt{B^2-E^2/c^2}$.
+> - Integrating the Lorentz force for a proton from rest, the displacement after 50 gyro-periods divided by the time is $(100000.0,0,0)$ m/s, equal to $\mathbf E\times\mathbf B/B^2$ (`ed11_numbers.py` §6).
 
 > [!example] Worked example 6: a plane wave seen from a moving frame (🔵; Griffiths Problem 12.48 asks it, derived here)
-> A wave travelling along $+x$, $E_y=E_0\cos(kx-\omega t)$, $B_z=E_y/c$, observed from a frame moving at $v$ along $x$: $\bar E_y=\gamma(E_y-vB_z)=\gamma(1-\beta)E_y=\sqrt{\dfrac{1-\beta}{1+\beta}}E_y$, and likewise $c\bar B_z=\bar E_y$, so the wave is still a plane wave with $\bar E=c\bar B$; its frequency is $\bar\omega=\omega\sqrt{(1-\beta)/(1+\beta)}$ (the longitudinal Doppler shift), the intensity (amplitude squared) is reduced by the factor $(1-\beta)/(1+\beta)$. Numbers (`ed11_numbers.py` §5): $\beta=0.1,0.5,0.9,0.99$ give amplitude ratio $0.904534,\ 0.577350,\ 0.229416,\ 0.070888$, intensity ratio $0.818182,\ 0.333333,\ 0.052632,\ 0.005025$, and $E/cB=1.000000$ throughout. As $\beta\to1$ the amplitude, frequency and intensity all go to zero: the answer to Einstein's youthful question about running beside a light wave is that you would see no oscillation at all, not a frozen static field, consistent with both invariants vanishing identically.
+> - A wave travelling along $+x$, $E_y=E_0\cos(kx-\omega t)$, $B_z=E_y/c$, observed from a frame moving at $v$ along $x$: $\bar E_y=\gamma(E_y-vB_z)=\gamma(1-\beta)E_y=\sqrt{\dfrac{1-\beta}{1+\beta}}E_y$, and likewise $c\bar B_z=\bar E_y$, so the wave is still a plane wave with $\bar E=c\bar B$; its frequency is $\bar\omega=\omega\sqrt{(1-\beta)/(1+\beta)}$ (the longitudinal Doppler shift), the intensity (amplitude squared) is reduced by the factor $(1-\beta)/(1+\beta)$.
+> - Numbers (`ed11_numbers.py` §5): $\beta=0.1,0.5,0.9,0.99$ give amplitude ratio $0.904534,\ 0.577350,\ 0.229416,\ 0.070888$, intensity ratio $0.818182,\ 0.333333,\ 0.052632,\ 0.005025$, and $E/cB=1.000000$ throughout.
+> - As $\beta\to1$ the amplitude, frequency and intensity all go to zero: the answer to Einstein's youthful question about running beside a light wave is that you would see no oscillation at all, not a frozen static field, consistent with both invariants vanishing identically.
 
 ## 7. Electrodynamics in tensor notation (Griffiths §12.3.4, Jackson §11.9)
 <span class="scope-taught">taught</span>
@@ -200,13 +236,21 @@ Jackson's comment: "$\mathbf E$ and $\mathbf B$ have no independent existence. A
 >
 > $$\boxed{\frac{\partial F^{\mu\nu}}{\partial x^\nu}=\mu_0J^\mu,\qquad\frac{\partial G^{\mu\nu}}{\partial x^\nu}=0}$$
 >
-> **4.** each standing for four equations. The checks are in the book: $\mu=0$ of the first gives $\frac1c\nabla\cdot\mathbf E=\mu_0c\rho$, i.e. Gauss's law $\nabla\cdot\mathbf E=\rho/\epsilon_0$; $\mu=1$ gives $-\frac1{c^2}\partial_tE_x+(\nabla\times\mathbf B)_x=\mu_0J_x$, i.e. Ampère-Maxwell $\nabla\times\mathbf B=\mu_0\mathbf J+\mu_0\epsilon_0\partial_t\mathbf E$; the second with $\mu=0$ gives $\nabla\cdot\mathbf B=0$ and with $\mu=1$ the $x$ component of Faraday's law $\nabla\times\mathbf E=-\partial_t\mathbf B$. "Maxwell's four rather cumbersome equations reduce to two delightfully simple ones". Equivalent forms: $\partial F_{\mu\nu}/\partial x^\lambda+\partial F_{\nu\lambda}/\partial x^\mu+\partial F_{\lambda\mu}/\partial x^\nu=0$ (12.130, Griffiths Problem 12.54; Jackson (11.143) says the same four equations hold in terms of $F^{\alpha\beta}$ with any three indices $\alpha,\beta,\gamma$). In **Jackson's** Gaussian form the inhomogeneous equation is $\partial_\alpha F^{\alpha\beta}=\frac{4\pi}cJ^\beta$ (11.141; the equation itself is garbled in the text layer I read, its macroscopic version (11.145) reads $\partial_\alpha G^{\alpha\beta}=\frac{4\pi}cJ^\beta$ with $G^{\alpha\beta}=(\mathbf D,\mathbf H)$ and $F^{\alpha\beta}=(\mathbf E,\mathbf B)$, and "polarization $\mathbf P$ and negative magnetization $-\mathbf M$ form a similar second-rank tensor", the basis of Minkowski's electrodynamics of moving media) and the homogeneous ones are written with the dual tensor (11.142; garbled in my copy, but it is the statement that the four-divergence of $\mathscr F^{\alpha\beta}$ vanishes). The charge conservation law is automatic: $\partial_\mu\partial_\nu F^{\mu\nu}=0$ because $F$ is antisymmetric and the derivatives commute (Griffiths Problem 12.53, derived here: $\partial_\mu J^\mu=\mu_0^{-1}\partial_\mu\partial_\nu F^{\mu\nu}=0$).
+> **4.** each standing for four equations.
+>
+> - The checks are in the book: $\mu=0$ of the first gives $\frac1c\nabla\cdot\mathbf E=\mu_0c\rho$, i.e. Gauss's law $\nabla\cdot\mathbf E=\rho/\epsilon_0$; $\mu=1$ gives $-\frac1{c^2}\partial_tE_x+(\nabla\times\mathbf B)_x=\mu_0J_x$, i.e. Ampère-Maxwell $\nabla\times\mathbf B=\mu_0\mathbf J+\mu_0\epsilon_0\partial_t\mathbf E$; the second with $\mu=0$ gives $\nabla\cdot\mathbf B=0$ and with $\mu=1$ the $x$ component of Faraday's law $\nabla\times\mathbf E=-\partial_t\mathbf B$. "Maxwell's four rather cumbersome equations reduce to two delightfully simple ones".
+> - Equivalent forms: $\partial F_{\mu\nu}/\partial x^\lambda+\partial F_{\nu\lambda}/\partial x^\mu+\partial F_{\lambda\mu}/\partial x^\nu=0$ (12.130, Griffiths Problem 12.54; Jackson (11.143) says the same four equations hold in terms of $F^{\alpha\beta}$ with any three indices $\alpha,\beta,\gamma$).
+> - In **Jackson's** Gaussian form the inhomogeneous equation is $\partial_\alpha F^{\alpha\beta}=\frac{4\pi}cJ^\beta$ (11.141; the equation itself is garbled in the text layer I read, its macroscopic version (11.145) reads $\partial_\alpha G^{\alpha\beta}=\frac{4\pi}cJ^\beta$ with $G^{\alpha\beta}=(\mathbf D,\mathbf H)$ and $F^{\alpha\beta}=(\mathbf E,\mathbf B)$, and "polarization $\mathbf P$ and negative magnetization $-\mathbf M$ form a similar second-rank tensor", the basis of Minkowski's electrodynamics of moving media) and the homogeneous ones are written with the dual tensor (11.142; garbled in my copy, but it is the statement that the four-divergence of $\mathscr F^{\alpha\beta}$ vanishes).
+> - The charge conservation law is automatic: $\partial_\mu\partial_\nu F^{\mu\nu}=0$ because $F$ is antisymmetric and the derivatives commute (Griffiths Problem 12.53, derived here: $\partial_\mu J^\mu=\mu_0^{-1}\partial_\mu\partial_\nu F^{\mu\nu}=0$).
 >
 > **5.** **The Lorentz force.** With the proper velocity, the Minkowski force on a charge $q$ is (12.128)
 >
 > $$K^\mu=q\,\eta_\nu F^{\mu\nu}\qquad\Longrightarrow\qquad\mathbf K=\frac q{\sqrt{1-u^2/c^2}}[\mathbf E+\mathbf u\times\mathbf B]\ \ (12.129),$$
 >
-> **6.** and comparing with $\mathbf K=\mathbf F/\sqrt{1-u^2/c^2}$ (12.69) gives $\mathbf F=q(\mathbf E+\mathbf u\times\mathbf B)$: the Lorentz force law is an ordinary force, unchanged in form. Griffiths explicitly works $K^1$ and leaves the zeroth component to Problem 12.55; Jackson's version is $dp^\alpha/d\tau=m\,dU^\alpha/d\tau=\frac qc F^{\alpha\beta}U_\beta$ (11.144), which contains both (11.125) and (11.126). The zeroth component, derived here: $K^0=q\eta_\nu F^{0\nu}=q\gamma\,\mathbf E\cdot\mathbf u/c$; with $p^0=E_{\rm kin+rest}/c$ this reads $dE/dt=q\,\mathbf E\cdot\mathbf u$: **the rate of work done on the particle**, the magnetic field doing none.
+> **6.** and comparing with $\mathbf K=\mathbf F/\sqrt{1-u^2/c^2}$ (12.69) gives $\mathbf F=q(\mathbf E+\mathbf u\times\mathbf B)$: the Lorentz force law is an ordinary force, unchanged in form.
+>
+> - Griffiths explicitly works $K^1$ and leaves the zeroth component to Problem 12.55; Jackson's version is $dp^\alpha/d\tau=m\,dU^\alpha/d\tau=\frac qc F^{\alpha\beta}U_\beta$ (11.144), which contains both (11.125) and (11.126).
+> - The zeroth component, derived here: $K^0=q\eta_\nu F^{0\nu}=q\gamma\,\mathbf E\cdot\mathbf u/c$; with $p^0=E_{\rm kin+rest}/c$ this reads $dE/dt=q\,\mathbf E\cdot\mathbf u$: **the rate of work done on the particle**, the magnetic field doing none.
 
 > [!example] Worked example 7: checking $K^\mu=q\eta_\nu F^{\mu\nu}$ numerically (🔵)
 > Random $\mathbf E,\mathbf B$ and a velocity of $0.4c$-scale: building $F^{\mu\nu}$ from (12.119), lowering $\eta^\mu=\gamma(c,\mathbf u)$ with the metric and forming $q\eta_\nu F^{\mu\nu}$ reproduces $\gamma q(\mathbf E\cdot\mathbf u/c,\ \mathbf E+\mathbf u\times\mathbf B)$ to $7\times10^{-17}$ relative; $\eta^\mu\eta_\mu=-c^2$ exactly (`ed11_numbers.py` §7). A symbolic computation (§8, sympy, generic functions of $x^0,\dots,x^3$) confirms the tensor identities of the next section: $F^{01}=E_x/c$, $F^{31}=B_y$, the cyclic identity $\partial_\lambda F_{\mu\nu}+\partial_\mu F_{\nu\lambda}+\partial_\nu F_{\lambda\mu}=0$ **identically** (the homogeneous equations are automatic when $F=\partial A-\partial A$), and $\partial_\nu F^{1\nu}=\partial^1(\partial_\mu A^\mu)-\square A^1$.
@@ -222,7 +266,11 @@ The field tensor is the four-dimensional curl (Griffiths (12.133); Jackson via (
 
 $$F^{\mu\nu}=\frac{\partial A^\nu}{\partial x_\mu}-\frac{\partial A^\mu}{\partial x_\nu}\qquad\Big(\text{Griffiths; remember }x_0=-x^0\Big),$$
 
-e.g. $F^{01}=-\partial_{ct}A_x-\frac1c\partial_xV=E_x/c$ and $F^{12}=\partial_xA_y-\partial_yA_x=B_z$ (Griffiths' two explicit checks). The potential formulation **automatically satisfies the homogeneous equation** $\partial G^{\mu\nu}/\partial x^\nu=0$ (Griffiths Problem 12.57, confirmed symbolically above). The inhomogeneous one becomes (12.134) $\frac\partial{\partial x_\mu}\frac{\partial A^\nu}{\partial x^\nu}-\frac\partial{\partial x_\nu}\frac{\partial A^\mu}{\partial x^\nu}=\mu_0J^\mu$, "intractable as it stands". **Gauge invariance**: $A^\mu\to A^\mu+\partial\lambda/\partial x_\mu$ (12.135) leaves $F^{\mu\nu}$ unchanged. In the **Lorenz gauge**, $\partial A^\mu/\partial x^\mu=0$ (12.136) (the covariant form of $\nabla\cdot\mathbf A=-\frac1{c^2}\partial_tV$), the equation reduces to (12.137)-(12.138)
+- e.g. $F^{01}=-\partial_{ct}A_x-\frac1c\partial_xV=E_x/c$ and $F^{12}=\partial_xA_y-\partial_yA_x=B_z$ (Griffiths' two explicit checks).
+- The potential formulation **automatically satisfies the homogeneous equation** $\partial G^{\mu\nu}/\partial x^\nu=0$ (Griffiths Problem 12.57, confirmed symbolically above).
+- The inhomogeneous one becomes (12.134) $\frac\partial{\partial x_\mu}\frac{\partial A^\nu}{\partial x^\nu}-\frac\partial{\partial x_\nu}\frac{\partial A^\mu}{\partial x^\nu}=\mu_0J^\mu$, "intractable as it stands".
+- **Gauge invariance**: $A^\mu\to A^\mu+\partial\lambda/\partial x_\mu$ (12.135) leaves $F^{\mu\nu}$ unchanged.
+- In the **Lorenz gauge**, $\partial A^\mu/\partial x^\mu=0$ (12.136) (the covariant form of $\nabla\cdot\mathbf A=-\frac1{c^2}\partial_tV$), the equation reduces to (12.137)-(12.138)
 
 $$\boxed{\square A^\mu=-\mu_0J^\mu,\qquad\square\equiv\frac\partial{\partial x_\nu}\frac\partial{\partial x^\nu}=\nabla^2-\frac1{c^2}\frac{\partial^2}{\partial t^2}}$$
 
@@ -283,7 +331,8 @@ flowchart TD
 > [!question]- P2. Is there a frame with no magnetic field?
 > $E_y=5\times10^8$ V/m, $B_z=1$ T. Find a frame in which $B=0$ and the electric field there.
 >
-> **Solution.** $\mathbf E\cdot\mathbf B=0$ and $E=5\times10^8>cB=3\times10^8$, so yes. Boost along $x$ with $\bar B_z=\gamma(B_z-vE_y/c^2)=0$: $v=c^2B/E_y=1.7975\times10^8$ m/s $=0.5996c$. Then $\bar E_y=\gamma(E_y-vB_z)=4.0016\times10^8$ V/m $=\sqrt{E^2-c^2B^2}$ (invariant).
+> - **Solution.** $\mathbf E\cdot\mathbf B=0$ and $E=5\times10^8>cB=3\times10^8$, so yes. Boost along $x$ with $\bar B_z=\gamma(B_z-vE_y/c^2)=0$: $v=c^2B/E_y=1.7975\times10^8$ m/s $=0.5996c$.
+> - Then $\bar E_y=\gamma(E_y-vB_z)=4.0016\times10^8$ V/m $=\sqrt{E^2-c^2B^2}$ (invariant).
 
 > [!question]- P3. The charged wire in numbers
 > A wire carries $I=100$ A; a charge moves along it at $u=10^6$ m/s at $s=1$ cm. (a) Find $\lambda_{\rm tot}$ and $\bar E$ in the charge's frame; (b) compare with $uB$.

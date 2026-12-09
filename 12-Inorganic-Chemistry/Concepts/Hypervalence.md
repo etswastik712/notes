@@ -16,7 +16,9 @@ tags: [subject/chemistry, type/concept, taught, src/slides, status/draft]
 > 🟢 **taught:** [[chem pre-ms .pdf#page=23|slide 23]]; the MO description of $\mathrm{SF_6}$ is in CH03.
 
 > [!definition] Definition
-> **Hypervalence:** a main-group atom with more than 8 electrons in a Lewis structure: P in $\mathrm{PCl_5}$ (10), S in $\mathrm{SF_6}$ (12). Traditional explanation: low-lying $d$ orbitals. The lecture: the absence of a $2d$ shell is **not the only** reason it is rare in period 2 (packing more than four atoms round a small atom is hard), and **MO theory describes hypervalent compounds without $d$ orbitals**.
+> - **Hypervalence:** a main-group atom with more than 8 electrons in a Lewis structure: P in $\mathrm{PCl_5}$ (10), S in $\mathrm{SF_6}$ (12).
+> - Traditional explanation: low-lying $d$ orbitals.
+> - The lecture: the absence of a $2d$ shell is **not the only** reason it is rare in period 2 (packing more than four atoms round a small atom is hard), and **MO theory describes hypervalent compounds without $d$ orbitals**.
 
 > [!intuition] In one picture
 > More bonds than the octet allows: but not necessarily more than eight electrons in the valence shell of an orbital model.

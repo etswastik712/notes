@@ -26,7 +26,8 @@ tags: [subject/thermo, type/concept, extra/book, src/book, status/draft, quiz/th
 - **Enthalpy** $h=c_pT$ per unit mass: the natural energy for a parcel at fixed pressure; with height, the **dry static energy** $c_pT+gz$.
 
 > [!intuition] An energy ledger
-> Heat you add can go to two places: warming the gas (internal energy) or pushing the walls out (work). Squeeze a bicycle pump quickly and the work you do has nowhere to go but the air's internal energy: it heats. Let a gas expand and it spends its own warmth to do the pushing: it cools. A rising air parcel is exactly a gas that expands into lower pressure.
+> - Heat you add can go to two places: warming the gas (internal energy) or pushing the walls out (work). Squeeze a bicycle pump quickly and the work you do has nowhere to go but the air's internal energy: it heats.
+> - Let a gas expand and it spends its own warmth to do the pushing: it cools. A rising air parcel is exactly a gas that expands into lower pressure.
 
 Used in the atmosphere: the dry adiabatic lapse rate ([[Dry Adiabatic Lapse Rate]], derived from this law and hydrostatic balance in [[CL09 Radiative-Convective Equilibrium]]), latent-heat effects on parcels ([[Clausius-Clapeyron Relation]]), moist static energy and the energy budget of the column ([[Poleward Energy Transport]]).
 

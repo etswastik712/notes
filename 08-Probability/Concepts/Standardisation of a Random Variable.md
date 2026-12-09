@@ -21,7 +21,8 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 > [!intuition] In one picture
 > Subtract the mean and divide by the standard deviation to measure in units of spread.
 
-$N(\mu,\sigma^2)$ is defined by $X=\sigma Z+\mu$. The CLT is a statement about the standardised sum $S_n^*=\frac{S_n-n\mu}{\sigma\sqrt n}$. It makes distributions comparable and tables universal.
+- $N(\mu,\sigma^2)$ is defined by $X=\sigma Z+\mu$. The CLT is a statement about the standardised sum $S_n^*=\frac{S_n-n\mu}{\sigma\sqrt n}$.
+- It makes distributions comparable and tables universal.
 
 Used in: [[PR04 Joint Distributions Expectation and Variance]], [[PR05 Continuous Random Variables]]. Related: [[Standard Normal Distribution]] · [[Central Limit Theorem]] · [[08-Probability/Concepts/Variance|Variance]].
 

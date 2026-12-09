@@ -22,7 +22,16 @@ tags: [subject/probability, type/concept, extra/book, src/lecture-notes, status/
 > Probability of a growing (or shrinking) sequence of events is the limit of their probabilities.
 
 ## Proof for increasing sequences
-Put $F_1=E_1$, $F_n=E_n\setminus\bigcup_{i<n}E_i$: pairwise disjoint, $E_n=\bigcup_{i\le n}F_i$. Countable additivity gives $P(\bigcup E_n)=\sum_nP(F_n)=\lim P(E_n)$. For decreasing sequences apply this to complements.
+- Put $F_1=E_1$, $F_n=E_n\setminus\bigcup_{i<n}E_i$: pairwise disjoint, $E_n=\bigcup_{i\le n}F_i$.
+- Countable additivity gives
+
+  $$
+  \begin{aligned}
+  P(\bigcup E_n)&=\sum_nP(F_n)\\
+  &=\lim P(E_n)
+  \end{aligned}.
+  $$
+- For decreasing sequences apply this to complements.
 
 > [!example] Uniform
 > $E_n=(0,\tfrac1n)$ decreases to $\varnothing$ under $U(0,1)$ and $P(E_n)=\tfrac1n\to0$.

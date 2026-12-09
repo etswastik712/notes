@@ -20,7 +20,8 @@ tags: [subject/landscapes, type/practice, taught, extra/beyond, src/exam-paper, 
 > - [[EC2223_ Landscapes and Their Evolution- Quizzes.pdf]] — Quiz 1 (lectures 1–6, 13 marks) and Quiz 2 (lectures 11–15B, 10 marks), no solutions.
 > - **Added 2026-11-22** from the Drive Question Paper Archive (Sem-3 → EC2123): the **EC2123 mid-sem (26 Sep 2022)** and **end-sem (30 Nov 2022)**, [[EC2123_midsem_22.pdf]] and [[EC2123_endsem_22.pdf]] (scans, saved to `…/past-papers/qp-archive/EC2123/`), solved in the last two sections. Other years: [[Landscapes Past Papers 2021 - Solved|2021]] · [[Landscapes Past Papers 2024 - Solved|2024]].
 >
-> Marks and wording below are the papers'. Numbers: `scripts/ls_pastpapers_2022_numbers.py`. Where the rough solutions were readable they are quoted as **[RS]**; everything else is mine. *This year's mid-sem was open-notes (Classroom, 17 Sep 2026); the final-exam format has not been announced.*
+> - Marks and wording below are the papers'. Numbers: `scripts/ls_pastpapers_2022_numbers.py`. Where the rough solutions were readable they are quoted as **[RS]**; everything else is mine.
+> - *This year's mid-sem was open-notes (Classroom, 17 Sep 2026); the final-exam format has not been announced.*
 
 ## Mid-semester exam (2022)
 
@@ -34,7 +35,9 @@ tags: [subject/landscapes, type/practice, taught, extra/beyond, src/exam-paper, 
 > A map of the major faults of High Mountain Asia (three types by symbol, not identified) with GPS convergence/deformation rates (arrows: ~21.5 ± 1.5 mm/yr across the Himalaya, 13 ± 7 and 10 ± 3 in the Tien Shan, 30 ± 20 on the ATF, 20 ± 20, 15 ± 5 and 21 ± 5 in Tibet and to its east). Explain the distribution of the fault types given the pattern of deformation.
 
 > [!solution]- Solution ([[LS09 Faults and Earthquakes]], [[LS10 Folds Flexure and Mountain Building]])
-> India converges on Eurasia roughly N–S. (1) **Thrust (reverse) faults** strike perpendicular to the shortening: the Himalayan front (MFT, MBT, MCT/MHT along the Indo-Gangetic plain), and around the Tarim basin and Tien Shan, Qilian Shan — where crust is shortened and thickened. (2) **Strike-slip faults** (Altyn Tagh, Kunlun, Karakoram, Xianshuihe) let blocks of thickened Tibetan crust **escape eastward** away from the indenter; differences in escape rate between blocks are taken up on these block-bounding faults. (3) **Normal faults** strike roughly **N–S** in southern and central Tibet: the high, thick plateau spreads **E–W** under its own weight (gravitational collapse), extending perpendicular to the convergence. **[RS]**: "thrusting and convergence" at the margins; "N–S trending normal faulting due to extension along E–W"; "escaping blocks of Tibetan crust"; "differential escape rate causing transfer faults at the block borders". *(Fault names are general knowledge; the map labels only abbreviations such as ATF, KF, MBT.)*
+> - India converges on Eurasia roughly N–S. (1) **Thrust (reverse) faults** strike perpendicular to the shortening: the Himalayan front (MFT, MBT, MCT/MHT along the Indo-Gangetic plain), and around the Tarim basin and Tien Shan, Qilian Shan — where crust is shortened and thickened. (2) **Strike-slip faults** (Altyn Tagh, Kunlun, Karakoram, Xianshuihe) let blocks of thickened Tibetan crust **escape eastward** away from the indenter; differences in escape rate between blocks are taken up on these block-bounding faults. (3) **Normal faults** strike roughly **N–S** in southern and central Tibet: the high, thick plateau spreads **E–W** under its own weight (gravitational collapse), extending perpendicular to the convergence.
+> - **[RS]**: "thrusting and convergence" at the margins; "N–S trending normal faulting due to extension along E–W"; "escaping blocks of Tibetan crust"; "differential escape rate causing transfer faults at the block borders".
+> - *(Fault names are general knowledge; the map labels only abbreviations such as ATF, KF, MBT.)*
 
 > [!question] Q3 · Stress on a diagonal (4)
 > A unit cube in equilibrium with normal stress $\sigma_1$ on the top and bottom faces and $\sigma_1+\Delta\sigma_1$ on the left and right faces. Compute the normal and shear stresses on the diagonal plane AC (balance the forces on triangle ABC).
@@ -161,7 +164,8 @@ tags: [subject/landscapes, type/practice, taught, extra/beyond, src/exam-paper, 
 > One tree per 10 m², mean lifespan 30 yr; each throw moves 1 m³ of soil 0.3 m. Regolith flux?
 
 > [!solution]- Solution ([[LS12 Hillslope Transport and the Diffusion Equation]])
-> Throws per unit area per year $=1/(10\ \text{m}^2\times30\ \text{yr})=3.3\times10^{-3}$ m⁻² yr⁻¹. Flux per unit contour width = (rate per area) × volume × distance $=3.3\times10^{-3}\times1\times0.3=\mathbf{10^{-3}\ m^2/yr}$ (10 cm²/yr). This assumes every tree dies by uprooting and the displacement is net downslope; on real slopes only a fraction falls downhill, so the net flux is smaller and grows with slope (giving a diffusivity).
+> - Throws per unit area per year $=1/(10\ \text{m}^2\times30\ \text{yr})=3.3\times10^{-3}$ m⁻² yr⁻¹. Flux per unit contour width = (rate per area) × volume × distance $=3.3\times10^{-3}\times1\times0.3=\mathbf{10^{-3}\ m^2/yr}$ (10 cm²/yr).
+> - This assumes every tree dies by uprooting and the displacement is net downslope; on real slopes only a fraction falls downhill, so the net flux is smaller and grows with slope (giving a diffusivity).
 
 > [!question] Q7 (2) · Filling the oceans
 > With a mean sediment load of 50 t km⁻² yr⁻¹ in global rivers, how long would sediment take to fill the ocean basins? Implications?
@@ -196,7 +200,8 @@ tags: [subject/landscapes, type/practice, taught, extra/beyond, src/exam-paper, 
 > - Earlier: a channel with a steep cut bank on the outer bend and a gentler slip-off slope on the inner side.
 > - Later: deeper, shifted towards the outside of the bend, with the abandoned inner floor left as a sloping bench or **strath terraces**: an *ingrown meander*.
 >
-> Mechanism: at the outer bank the flow is faster and the secondary circulation drives high shear stress and bedload impacts against the wall, which undercuts it. On the inner side the point bar shelters the bed with sediment (the cover effect). Lateral erosion during incision gives the asymmetry; pure vertical incision would give a symmetric **entrenched** meander.
+> - Mechanism: at the outer bank the flow is faster and the secondary circulation drives high shear stress and bedload impacts against the wall, which undercuts it.
+> - On the inner side the point bar shelters the bed with sediment (the cover effect). Lateral erosion during incision gives the asymmetry; pure vertical incision would give a symmetric **entrenched** meander.
 
 > [!question] Q2 (2 + 2 + 2 + 1) · Post-glacial sea-level rise
 > A plot of relative sea level from ~−125 m at the LGM to 0 today, with Meltwater Pulse 1A. (a) Why was sea level so low ~18 kyr ago? (b) Why did raised beaches form on islands near the Arctic Circle even as global sea level rose? (c) Sketch a coral atoll at the LGM, with the LGM and present sea levels. (d) Sea-level rise near Kolkata has been ~75 % faster than near Mumbai. Why?

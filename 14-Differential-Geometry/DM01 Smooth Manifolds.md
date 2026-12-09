@@ -18,7 +18,10 @@ tags: [subject/diff-geometry, type/chapter, taught, extra/book, extra/beyond, sr
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!warning] What the lecture source says and does not say
-> This chapter is MT3184 **week 1** (Aug 3–7, slides DG1–DG3) plus the Chart Lemma of week 3 (DG8). **The slides DG1–DG3 are scans with no readable text** ([[mt3184-differential-geometry-and-lie-groups/2026-08-07-august-3-7|notes of the other tool]]): "taught" below is inferred from the weekly post (*"we defined smooth manifolds and smooth maps, and talked about the partition of unity"*), the syllabus outline and **Homework 1** ([[mt3184-differential-geometry-and-lie-groups/2026-08-07-hw1|HW1]]), which examined: maximal atlases and compatibility (Q1), the graph and stereographic atlases of $S^2$ (Q2), smoothness in charts (Q3, see [[DM02 Smooth Maps and Partitions of Unity]]) and infinitely many smooth structures (Q4). The **Chart Lemma 1.35** is readable (slide DG8). The text follows Lee, *Introduction to Smooth Manifolds* Ch. 1 ([[John M. Lee - Introduction to Smooth Manifolds.pdf#page=19|Lee Ch. 1, pp. 1–29]]; printed page = PDF page − 18).
+> - This chapter is MT3184 **week 1** (Aug 3–7, slides DG1–DG3) plus the Chart Lemma of week 3 (DG8).
+> - **The slides DG1–DG3 are scans with no readable text** ([[mt3184-differential-geometry-and-lie-groups/2026-08-07-august-3-7|notes of the other tool]]): "taught" below is inferred from the weekly post (*"we defined smooth manifolds and smooth maps, and talked about the partition of unity"*), the syllabus outline and **Homework 1** ([[mt3184-differential-geometry-and-lie-groups/2026-08-07-hw1|HW1]]), which examined: maximal atlases and compatibility (Q1), the graph and stereographic atlases of $S^2$ (Q2), smoothness in charts (Q3, see [[DM02 Smooth Maps and Partitions of Unity]]) and infinitely many smooth structures (Q4).
+> - The **Chart Lemma 1.35** is readable (slide DG8).
+> - The text follows Lee, *Introduction to Smooth Manifolds* Ch. 1 ([[John M. Lee - Introduction to Smooth Manifolds.pdf#page=19|Lee Ch. 1, pp. 1–29]]; printed page = PDF page − 18).
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
 > 🟢 **In syllabus (taught, by weekly post, HW1 and DG8)**
@@ -61,11 +64,15 @@ flowchart LR
 > A **topological $n$-manifold** is a topological space $M$ that is (i) **Hausdorff**, (ii) **second-countable**, and (iii) **locally Euclidean of dimension $n$**: every $p\in M$ has an open neighbourhood $U$ homeomorphic to an open subset of $\mathbb R^n$. Such a homeomorphism $\varphi:U\to\widehat U\subseteq\mathbb R^n$ is a **(coordinate) chart**; $U$ is a **coordinate domain** and $\varphi=(x^1,\dots,x^n)$ gives the **local coordinates** of the points of $U$.
 
 > [!intuition] Why each axiom
-> *Locally Euclidean* is the point of the definition. *Hausdorff* excludes spaces where two points cannot be separated (so that limits of sequences are unique and compact sets are closed). *Second-countable* excludes spaces that are too big to be covered by countably many charts (the same condition that gives partitions of unity). Without (i) or (ii) most of the theory below is false ([[PA12 Separation, Countability and Local Compactness]] §5).
+> - *Locally Euclidean* is the point of the definition. *Hausdorff* excludes spaces where two points cannot be separated (so that limits of sequences are unique and compact sets are closed).
+> - *Second-countable* excludes spaces that are too big to be covered by countably many charts (the same condition that gives partitions of unity).
+> - Without (i) or (ii) most of the theory below is false ([[PA12 Separation, Countability and Local Compactness]] §5).
 
 Examples: $\mathbb R^n$ and every open subset of a manifold; the graph of a continuous function $f:U\to\mathbb R^k$ (the single chart $(x,f(x))\mapsto x$, Example 1.3); the **sphere** $S^n$ (graph charts); **real projective space** $\mathbb{RP}^n=S^n/\{\pm1\}$ ([[PA11 Subspaces, Products and Quotients]]); **products** $M_1\times\cdots\times M_k$ and the **torus** $T^n=(S^1)^n$.
 
-Non-examples. The **line with two origins** ([[Line with Two Origins]]) is locally Euclidean and second-countable but **not Hausdorff**; the **long line** and an uncountable disjoint union of copies of $\mathbb R$ are locally Euclidean and Hausdorff but **not second-countable**. The cross $\{xy=0\}\subset\mathbb R^2$ and a closed disc are not locally Euclidean of a single dimension (the second is a manifold *with boundary*, §6).
+- Non-examples.
+- The **line with two origins** ([[Line with Two Origins]]) is locally Euclidean and second-countable but **not Hausdorff**; the **long line** and an uncountable disjoint union of copies of $\mathbb R$ are locally Euclidean and Hausdorff but **not second-countable**.
+- The cross $\{xy=0\}\subset\mathbb R^2$ and a closed disc are not locally Euclidean of a single dimension (the second is a manifold *with boundary*, §6).
 
 **Topological properties (PA12 in action).** Every manifold is *locally compact* with a countable basis of **precompact coordinate balls** (Lee Lemma 1.10, Prop. 1.12), **paracompact** (Thm 1.15), has **countably many components** (each component is open and path-connected), and has a countable fundamental group (Prop. 1.16). **Invariance of dimension** (Thm 1.2): $\mathbb R^n\not\cong\mathbb R^m$ for $n\ne m$, so "dimension" is well defined; this is a hard theorem of algebraic topology and is quoted.
 
@@ -77,7 +84,8 @@ $$\psi\circ\varphi^{-1}:\varphi(U\cap V)\to\psi(U\cap V),\qquad \varphi\circ\psi
 are smooth (i.e. $C^\infty$ maps between open subsets of $\mathbb R^n$); charts with disjoint domains are automatically compatible. A transition map is a homeomorphism between open subsets of $\mathbb R^n$ whose inverse is also a transition map, so *both* directions smooth means each is a **diffeomorphism** and $\det D(\psi\circ\varphi^{-1})\neq0$ everywhere ([[PA13 The Derivative and the Inverse Function Theorem]], chain rule).
 
 > [!key] Atlas, maximal atlas, smooth structure
-> A **smooth atlas** is a family of pairwise compatible charts whose domains cover $M$. It is **maximal** if it contains every chart compatible with all of its charts. A **smooth structure** on a topological manifold $M$ is a maximal smooth atlas; a **smooth manifold** is a topological manifold together with a smooth structure, and the charts of the maximal atlas are the **smooth charts**.
+> - A **smooth atlas** is a family of pairwise compatible charts whose domains cover $M$. It is **maximal** if it contains every chart compatible with all of its charts.
+> - A **smooth structure** on a topological manifold $M$ is a maximal smooth atlas; a **smooth manifold** is a topological manifold together with a smooth structure, and the charts of the maximal atlas are the **smooth charts**.
 
 > [!intuition] Why "maximal"?
 > One does not want a smooth structure to depend on which particular collection of maps you wrote down. If a chart is compatible with every page of the atlas, adding it changes nothing about what is smooth, so we add all of them; the maximal atlas is the *complete* list of admissible coordinate systems, and any smooth atlas is just a convenient set of generators.
@@ -86,7 +94,12 @@ are smooth (i.e. $C^\infty$ maps between open subsets of $\mathbb R^n$); charts 
 > Let $M$ be a topological manifold. (a) Every smooth atlas $\mathcal A$ is contained in a **unique** maximal smooth atlas, namely $\mathcal A_{\max}=\{\text{charts compatible with every chart of }\mathcal A\}$. (b) Two smooth atlases $\mathcal A_1,\mathcal A_2$ determine the **same** smooth structure iff $\mathcal A_1\cup\mathcal A_2$ is a smooth atlas.
 
 > [!proof]- Proof
-> **1.** (a) *$\mathcal A_{\max}$ is an atlas:* given charts $(V,\psi),(W,\chi)\in\mathcal A_{\max}$ and $p\in V\cap W$, pick $(U,\varphi)\in\mathcal A$ with $p\in U$. Near $\varphi(p)$ (on $\varphi(U\cap V\cap W)$) the transition is a composite $\chi\circ\psi^{-1}=(\chi\circ\varphi^{-1})\circ(\varphi\circ\psi^{-1})$ of smooth maps, hence smooth near $\psi(p)$; $p$ was arbitrary, so $\chi\circ\psi^{-1}$ is smooth on $\psi(V\cap W)$. *Maximal:* a chart compatible with every chart of $\mathcal A_{\max}$ is compatible with those of $\mathcal A\subseteq\mathcal A_{\max}$, so it lies in $\mathcal A_{\max}$. *Unique:* any maximal atlas $\mathcal B\supseteq\mathcal A$ consists of charts compatible with $\mathcal A$, so $\mathcal B\subseteq\mathcal A_{\max}$, and maximality of $\mathcal B$ gives equality.
+> **1.** (a) *$\mathcal A_{\max}$ is an atlas:* given charts $(V,\psi),(W,\chi)\in\mathcal A_{\max}$ and $p\in V\cap W$, pick $(U,\varphi)\in\mathcal A$ with $p\in U$. Start in the $\psi$ coordinates, at $y\in\psi(U\cap V\cap W)$ near $\psi(p)$. Put $x=\psi^{-1}(y)$. Follow the point through the reference chart:
+> $$
+> y\ \xmapsto{\ \varphi\circ\psi^{-1}\ }\ \varphi(x)
+> \ \xmapsto{\ \chi\circ\varphi^{-1}\ }\ \chi(x).
+> $$
+> Indeed $\chi(\varphi^{-1}(\varphi(\psi^{-1}(y))))=\chi(\psi^{-1}(y))$. Each arrow is smooth by compatibility with the reference atlas. Their composition is smooth near $\psi(p)$ by the chain rule; $p$ was arbitrary, so $\chi\circ\psi^{-1}$ is smooth on $\psi(V\cap W)$. *Maximal:* a chart compatible with every chart of $\mathcal A_{\max}$ is compatible with those of $\mathcal A\subseteq\mathcal A_{\max}$, so it lies in $\mathcal A_{\max}$. *Unique:* any maximal atlas $\mathcal B\supseteq\mathcal A$ consists of charts compatible with $\mathcal A$, so $\mathcal B\subseteq\mathcal A_{\max}$, and maximality of $\mathcal B$ gives equality.
 > (b) If $\mathcal A_1\cup\mathcal A_2$ is a smooth atlas then $\mathcal A_1,\mathcal A_2$ lie in its maximal atlas, which therefore equals both $(\mathcal A_1)_{\max}$ and $(\mathcal A_2)_{\max}$.
 >
 > **2.** Conversely if $(\mathcal A_1)_{\max}=(\mathcal A_2)_{\max}$ then every chart of $\mathcal A_2$ is compatible with every chart of $\mathcal A_1$, so the union is a smooth atlas. $\square$
@@ -97,7 +110,9 @@ are smooth (i.e. $C^\infty$ maps between open subsets of $\mathbb R^n$); charts 
 ## 3. Examples, with the computations
 <span class="scope-taught">taught</span> *Source: HW1 Q2, HW2 Q2(a)* · <span class="scope-extra-book">extra · book</span> *Lee Examples 1.22–1.34*
 
-**Euclidean spaces, open subsets, vector spaces, matrices.** $\mathbb R^n$ has the single chart $\mathrm{id}$; an open subset $U\subseteq\mathbb R^n$ (or of any manifold) inherits the charts restricted to $U$ (**open submanifold**). A real $n$-dimensional vector space $V$ is a manifold via any linear isomorphism $V\cong\mathbb R^n$ (all are compatible: transition maps are linear). The space $M(m\times n,\mathbb R)\cong\mathbb R^{mn}$ is a manifold, and $GL(n,\mathbb R)=\{\det\neq0\}$ is an **open submanifold** of $M(n,\mathbb R)$ of dimension $n^2$ (the seed of [[DM08 Lie Groups]]).
+- **Euclidean spaces, open subsets, vector spaces, matrices.** $\mathbb R^n$ has the single chart $\mathrm{id}$; an open subset $U\subseteq\mathbb R^n$ (or of any manifold) inherits the charts restricted to $U$ (**open submanifold**).
+- A real $n$-dimensional vector space $V$ is a manifold via any linear isomorphism $V\cong\mathbb R^n$ (all are compatible: transition maps are linear).
+- The space $M(m\times n,\mathbb R)\cong\mathbb R^{mn}$ is a manifold, and $GL(n,\mathbb R)=\{\det\neq0\}$ is an **open submanifold** of $M(n,\mathbb R)$ of dimension $n^2$ (the seed of [[DM08 Lie Groups]]).
 
 **The sphere: two atlases (HW1 Q2).** $S^2=\{x^2+y^2+z^2=1\}$.
 
@@ -114,7 +129,13 @@ Then **$\psi_2\circ\psi_1^{-1}(w)=w/|w|^2$** on $\mathbb R^2\setminus\{0\}$, the
 
 **Products (HW2 Q2a).** If $(U,\varphi)$, $(V,\psi)$ are charts of $M^m,N^n$ then $(U\times V,\varphi\times\psi)$ is a chart of $M\times N$ (product topology, PA11), and the transition maps are products of transition maps, smooth. So $M\times N$ is an $(m+n)$-manifold; the **torus** $T^n=(S^1)^n$ and the **cylinder** $S^1\times\mathbb R$ are examples.
 
-**Real projective space.** $\mathbb{RP}^n$ = lines through $0$ in $\mathbb R^{n+1}$; charts $U_i=\{[x]:x^i\ne0\}$, $\varphi_i[x]=(x^0/x^i,\dots,\widehat{x^i/x^i},\dots,x^n/x^i)$. For $\mathbb{RP}^2$ the transition from $\varphi_0$ to $\varphi_1$ is $(a,b)\mapsto(1/a,\,b/a)$ on $a\ne0$, with $\det=-1/a^3$ (at $(a,b)=(1.7,-0.4)$: $-0.203542$ in both computations). It is Hausdorff and second-countable as a quotient of $S^n$ (PA11), compact, and $n+1$ charts cover it. Grassmannians $G_k(V)$ are built the same way (Lee Ex. 1.36).
+- **Real projective space.** $\mathbb{RP}^n$ = lines through $0$ in $\mathbb R^{n+1}$; charts $U_i=\{[x]:x^i\ne0\}$,
+
+  $$
+  \varphi_i[x]=(x^0/x^i,\dots,\widehat{x^i/x^i},\dots,x^n/x^i).
+  $$
+- For $\mathbb{RP}^2$ the transition from $\varphi_0$ to $\varphi_1$ is $(a,b)\mapsto(1/a,\,b/a)$ on $a\ne0$, with $\det=-1/a^3$ (at $(a,b)=(1.7,-0.4)$: $-0.203542$ in both computations).
+- It is Hausdorff and second-countable as a quotient of $S^n$ (PA11), compact, and $n+1$ charts cover it. Grassmannians $G_k(V)$ are built the same way (Lee Ex. 1.36).
 
 ## 4. The Smooth Manifold Chart Lemma
 <span class="scope-taught">taught</span> *Source: DG8 (Lemma 1.35 stated; used for $TM$ in HW3 Q2)* · <span class="scope-extra-book">extra · book</span> *Lee Lemma 1.35, Example 1.36*
@@ -143,12 +164,16 @@ Further uses: the **tangent bundle** $TM$ is a manifold of dimension $2n$ by thi
 ## 5. Smooth structures are not unique
 <span class="scope-taught">taught</span> *Source: HW1 Q4* · <span class="scope-extra-book">extra · book</span> *Lee Example 1.23* · <span class="scope-extra-beyond">extra · beyond</span> *literature*
 
-The chart $\varphi(x)=x^3$ is a homeomorphism $\mathbb R\to\mathbb R$, so $\{(\mathbb R,\varphi)\}$ is a smooth atlas, but it is **not** compatible with the standard chart $\mathrm{id}$: the transition $\mathrm{id}\circ\varphi^{-1}(y)=y^{1/3}$ is not smooth at $0$ (its derivative $\tfrac13y^{-2/3}$ equals $33.3,\ 3333,\ 3.3\times10^5$ at $y=10^{-3},10^{-6},10^{-9}$; figure C). So $\mathbb R$ carries **two different smooth structures** on the same topological space. They are, however, **diffeomorphic** (the map $F(x)=x^3$ is a diffeomorphism from the structure of the chart $\varphi$ to the standard one, since in the charts it is the identity of $\mathbb R$).
+- The chart $\varphi(x)=x^3$ is a homeomorphism $\mathbb R\to\mathbb R$, so $\{(\mathbb R,\varphi)\}$ is a smooth atlas, but it is **not** compatible with the standard chart $\mathrm{id}$: the transition $\mathrm{id}\circ\varphi^{-1}(y)=y^{1/3}$ is not smooth at $0$ (its derivative $\tfrac13y^{-2/3}$ equals $33.3,\ 3333,\ 3.3\times10^5$ at $y=10^{-3},10^{-6},10^{-9}$; figure C).
+- So $\mathbb R$ carries **two different smooth structures** on the same topological space.
+- They are, however, **diffeomorphic** (the map $F(x)=x^3$ is a diffeomorphism from the structure of the chart $\varphi$ to the standard one, since in the charts it is the identity of $\mathbb R$).
 
 > [!key] Infinitely many distinct structures (HW1 Q4)
 > Let $M$ be a smooth $m$-manifold, $m\ge1$, $p\in M$, $(U,\varphi)$ a smooth chart with $\varphi(p)=0$. For $s>0$ put $F_s(x)=|x|^{s-1}x$ on $\mathbb R^m$ (a homeomorphism with inverse $F_{1/s}$, smooth away from $0$) and consider the atlas
 > $$\mathcal A_s=\{(U,F_s\circ\varphi)\}\cup\{(V,\chi)\ \text{smooth charts with }p\notin V\}.$$
-> It is a smooth atlas (transitions between $F_s\varphi$ and a chart avoiding $p$ are smooth since $F_s$ is smooth off $0$). Two atlases $\mathcal A_s,\mathcal A_t$ define the same structure iff $F_s\circ\varphi\circ(F_t\circ\varphi)^{-1}=F_{s/t}$ is a **diffeomorphism**, which happens iff $s=t$ ($F_r$ is smooth at $0$ only for odd integers $r$, and then $F_{1/r}$ is not, unless $r=1$). So the topological manifold $M$ has **uncountably many distinct** smooth structures.
+> - It is a smooth atlas (transitions between $F_s\varphi$ and a chart avoiding $p$ are smooth since $F_s$ is smooth off $0$).
+> - Two atlases $\mathcal A_s,\mathcal A_t$ define the same structure iff $F_s\circ\varphi\circ(F_t\circ\varphi)^{-1}=F_{s/t}$ is a **diffeomorphism**, which happens iff $s=t$ ($F_r$ is smooth at $0$ only for odd integers $r$, and then $F_{1/r}$ is not, unless $r=1$).
+> - So the topological manifold $M$ has **uncountably many distinct** smooth structures.
 
 > [!extra-beyond]- 🔵 Extra (beyond): diffeomorphism classes of smooth structures (stated, not proved)
 > "Distinct" is cheap; the right question is *diffeomorphism classes*. Every topological manifold of dimension $\le3$ has a unique smooth structure up to diffeomorphism (Moise). The sphere $S^7$ has **28** oriented diffeomorphism classes (Milnor 1956, Kervaire–Milnor 1963: *exotic spheres*). $\mathbb R^n$ has a unique smooth structure up to diffeomorphism for $n\ne4$, while $\mathbb R^4$ has uncountably many (Donaldson, Freedman, Taubes; *exotic $\mathbb R^4$*). Whether $S^4$ has an exotic structure is open. This is why the definition asks for a smooth *structure*, not just a topology.
@@ -157,7 +182,11 @@ The chart $\varphi(x)=x^3$ is a homeomorphism $\mathbb R\to\mathbb R$, so $\{(\m
 <span class="scope-extra-book">extra · book</span> *Lee pp. 24–29, Thm 1.37*
 
 > [!definition] Definition
-> A **manifold with boundary** is a second-countable Hausdorff space locally homeomorphic to open subsets of the **closed upper half-space** $\mathbb H^n=\{x^n\ge0\}$. A point is a **boundary point** if some (hence, by Thm 1.37, every) chart sends it to $\partial\mathbb H^n=\{x^n=0\}$. The closed ball, closed hemisphere and $[0,1]\times M$ are examples; smooth charts need transition maps that extend to smooth maps on open sets of $\mathbb R^n$. The boundary of a smooth $n$-manifold with boundary is a properly embedded $(n-1)$-dimensional submanifold without boundary (Lee Thm 5.11; invariance of the boundary: Thm 1.46). Manifolds with boundary play a role in flows ([[DM12 Integral Curves, Flows and Flowouts]], Lee Ch. 9 §4) and integration; here they are only recorded.
+> - A **manifold with boundary** is a second-countable Hausdorff space locally homeomorphic to open subsets of the **closed upper half-space** $\mathbb H^n=\{x^n\ge0\}$.
+> - A point is a **boundary point** if some (hence, by Thm 1.37, every) chart sends it to $\partial\mathbb H^n=\{x^n=0\}$.
+> - The closed ball, closed hemisphere and $[0,1]\times M$ are examples; smooth charts need transition maps that extend to smooth maps on open sets of $\mathbb R^n$.
+> - The boundary of a smooth $n$-manifold with boundary is a properly embedded $(n-1)$-dimensional submanifold without boundary (Lee Thm 5.11; invariance of the boundary: Thm 1.46).
+> - Manifolds with boundary play a role in flows ([[DM12 Integral Curves, Flows and Flowouts]], Lee Ch. 9 §4) and integration; here they are only recorded.
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: Charts on the sphere: stereographic projection and the transition map

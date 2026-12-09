@@ -51,7 +51,8 @@ flowchart LR
 ```
 
 ## 1. Disintegration of a particle (LL §16)
-Conservation laws alone give striking results "independent of the particular type of interaction". A particle of mass $M$ at rest breaks spontaneously into two particles of masses $m_1,m_2$ and internal energies $E_{1i},E_{2i}$. In the frame where it is at rest the two fragments leave with equal and opposite momenta $p_0$, given by energy conservation: with the **disintegration energy** $\epsilon=E_i-E_{1i}-E_{2i}>0$ (16.1),
+- Conservation laws alone give striking results "independent of the particular type of interaction". A particle of mass $M$ at rest breaks spontaneously into two particles of masses $m_1,m_2$ and internal energies $E_{1i},E_{2i}$.
+- In the frame where it is at rest the two fragments leave with equal and opposite momenta $p_0$, given by energy conservation: with the **disintegration energy** $\epsilon=E_i-E_{1i}-E_{2i}>0$ (16.1),
 
 $$\epsilon=\Bigl(\frac1{2m_1}+\frac1{2m_2}\Bigr)p_0^2=\frac{p_0^2}{2m},\qquad m=\frac{m_1m_2}{m_1+m_2},\quad v_{10}=\frac{p_0}{m_1},\ v_{20}=\frac{p_0}{m_2}.$$
 
@@ -65,7 +66,9 @@ $$\sin\theta_{\max}=\frac{v_0}{V}\qquad(16.4),$$
 
 the tangent from $A$. The angles are related by $\tan\theta=v_0\sin\theta_0/(v_0\cos\theta_0+V)$ (16.5); for $V<v_0$ the relation is one-to-one, for $V>v_0$ each $\theta$ corresponds to two C-angles (16.6).
 
-For many identical parents with random orientations, the C-frame distribution is isotropic: the fraction into $\mathrm d\Omega_0$ is $\mathrm d\Omega_0/4\pi$, i.e. $\tfrac12\sin\theta_0\,\mathrm d\theta_0$ (16.7). Because $v^2=v_0^2+V^2+2v_0V\cos\theta_0$ implies $\mathrm d(\cos\theta_0)=\mathrm d(v^2)/2v_0V$, the L-frame kinetic energy $T=\tfrac12mv^2$ is **uniformly distributed** between $T_{\min}=\tfrac12m(v_0-V)^2$ and $T_{\max}=\tfrac12m(v_0+V)^2$ (16.8): the fraction per unit energy is $\mathrm dT/(2mv_0V)$, which integrates to $1$ over a range of width $2mv_0V$. For a decay into more than two parts the energies in the C frame are not fixed, but there is an upper limit: with $m_1$ singled out and the rest treated as one system of internal energy $E_1'$, $T_{10}=(M-m_1)(E_i-E_{1i}-E_1')/M$ is greatest when $E_1'$ is least, i.e. when all the others move with the same velocity.
+- For many identical parents with random orientations, the C-frame distribution is isotropic: the fraction into $\mathrm d\Omega_0$ is $\mathrm d\Omega_0/4\pi$, i.e. $\tfrac12\sin\theta_0\,\mathrm d\theta_0$ (16.7).
+- Because $v^2=v_0^2+V^2+2v_0V\cos\theta_0$ implies $\mathrm d(\cos\theta_0)=\mathrm d(v^2)/2v_0V$, the L-frame kinetic energy $T=\tfrac12mv^2$ is **uniformly distributed** between $T_{\min}=\tfrac12m(v_0-V)^2$ and $T_{\max}=\tfrac12m(v_0+V)^2$ (16.8): the fraction per unit energy is $\mathrm dT/(2mv_0V)$, which integrates to $1$ over a range of width $2mv_0V$.
+- For a decay into more than two parts the energies in the C frame are not fixed, but there is an upper limit: with $m_1$ singled out and the rest treated as one system of internal energy $E_1'$, $T_{10}=(M-m_1)(E_i-E_{1i}-E_1')/M$ is greatest when $E_1'$ is least, i.e. when all the others move with the same velocity.
 
 > [!example] Worked example 1: a decay with $V>v_0$ (🔵 numerics)
 > $m=1$, $v_0=1$ (C frame), parent speed $V=2$: $\sin\theta_{\max}=0.5$, $\theta_{\max}=30^\circ$, and $T$ is uniform on $[\tfrac12(1-2)^2,\tfrac12(1+2)^2]=[0.5,\,4.5]$. A Monte-Carlo with $2\times10^6$ isotropic C-frame emissions reproduces both the angular limit ($30.000^\circ$) and the energy range exactly, with the histogram flat to $0.2\%$ (relative spread of ten bins).
@@ -82,7 +85,10 @@ For many identical parents with random orientations, the C-frame distribution is
 > **3.** If two impact parameters lead to the same angle, the disjoint incoming annuli both count. Sum the branch contributions for classical incoherent tracks.
 
 ## 2. Elastic collisions (LL §17)
-A collision is **elastic** if the internal states do not change. In the C system the velocities before the collision are $\mathbf v_{10}=m_2\mathbf v/(m_1+m_2)$, $\mathbf v_{20}=-m_1\mathbf v/(m_1+m_2)$ with $\mathbf v=\mathbf v_1-\mathbf v_2$ (13.2). Momentum conservation keeps the two momenta equal and opposite and energy conservation keeps their magnitudes: **the collision simply rotates the velocities**. With $\mathbf n_0$ the unit vector along $\mathbf v_{10}'$,
+- A collision is **elastic** if the internal states do not change.
+- In the C system the velocities before the collision are $\mathbf v_{10}=m_2\mathbf v/(m_1+m_2)$, $\mathbf v_{20}=-m_1\mathbf v/(m_1+m_2)$ with $\mathbf v=\mathbf v_1-\mathbf v_2$ (13.2).
+- Momentum conservation keeps the two momenta equal and opposite and energy conservation keeps their magnitudes: **the collision simply rotates the velocities**.
+- With $\mathbf n_0$ the unit vector along $\mathbf v_{10}'$,
 
 $$\mathbf v_{10}'=\frac{m_2v}{m_1+m_2}\mathbf n_0,\qquad\mathbf v_{20}'=-\frac{m_1v}{m_1+m_2}\mathbf n_0\qquad(17.1),$$
 
@@ -103,7 +109,21 @@ $$\epsilon_{2,\max}=\frac{4m_1m_2}{(m_1+m_2)^2}E_1,\quad E_1=\tfrac12m_1v^2\qqua
 If $m_1<m_2$ the projectile may be deflected in any direction; if $m_1>m_2$ it can only be deflected by at most $\theta_{\max}$, with $\sin\theta_{\max}=m_2/m_1$ (17.8). For **equal masses** $\theta_1=\tfrac12\chi$, $\theta_2=\tfrac12(\pi-\chi)$ (17.9) and $v_1=v\cos\tfrac\chi2$, $v_2=v\sin\tfrac\chi2$ (17.10): after the collision the particles move at **right angles**.
 
 > [!example] Worked example 2: a $\chi=90^\circ$ collision with $m_2=4m_1$
-> $\tan\theta_1=4/(1+0)$ so $\theta_1=75.96^\circ$; $\theta_2=45^\circ$; $v_1/v=\sqrt{1+16}/5=0.8246$, $v_2/v=\tfrac25\sin45^\circ=0.2828$. Energy check: $m_1v_1^2+m_2v_2^2=(0.680+4\times0.080)m_1v^2=1.000\,m_1v^2$ ✓. Fraction of energy transferred: $\tfrac{4\cdot1\cdot4}{25}\sin^245^\circ=0.320$. For the reverse mass ratio ($m_1=4m_2$) the projectile can never be deflected by more than $\arcsin\tfrac14=14.48^\circ$.
+> - $\tan\theta_1=4/(1+0)$ so $\theta_1=75.96^\circ$; $\theta_2=45^\circ$; $v_1/v=\sqrt{1+16}/5=0.8246$,
+>
+>   $$
+>   \begin{aligned}
+>   v_2/v&=\tfrac25\sin45^\circ\\
+>   &=0.2828
+>   \end{aligned}.
+>   $$
+> - Energy check: $m_1v_1^2+m_2v_2^2=(0.680+4\times0.080)m_1v^2=1.000\,m_1v^2$ ✓.
+> - Fraction of energy transferred:
+>
+>   $$
+>   \tfrac{4\cdot1\cdot4}{25}\sin^245^\circ=0.320.
+>   $$
+> - For the reverse mass ratio ($m_1=4m_2$) the projectile can never be deflected by more than $\arcsin\tfrac14=14.48^\circ$.
 
 ## 3. The scattering cross-section (LL §18)
 ### 3.1 The deflection angle
@@ -133,10 +153,24 @@ with $\mathrm d\Omega=2\pi\sin\chi\,\mathrm d\chi$ the solid angle; the modulus 
 
 ### 3.4 LL's problems (🟡)
 > [!example] Worked example 3: a hard sphere
-> $U=\infty$ for $r<a$, $0$ otherwise. The path is two straight lines symmetric about the radius to the impact point: $p=a\sin\phi_0=a\cos\tfrac\chi2$. Then $\mathrm d\sigma=\tfrac12\pi a^2\sin\chi\,\mathrm d\chi=\tfrac14a^2\,\mathrm d\Omega$: the scattering is **isotropic in the C frame**, and the total cross-section is $\pi a^2$, the geometrical area. In the L frame with a sphere initially at rest, $\chi=\pi-2\theta_2$ gives $\mathrm d\sigma_2=a^2|\cos\theta_2|\,\mathrm d\Omega_2$; for equal masses the projectile has $\mathrm d\sigma_1=a^2|\cos\theta_1|\,\mathrm d\Omega_1$, and integrating over the forward hemisphere gives $2\pi a^2\int_0^{\pi/2}\cos\theta\sin\theta\,\mathrm d\theta=\pi a^2$ ✓ (numerical check). The energy lost by the projectile is uniformly distributed in $[0,\epsilon_{\max}]$: $\mathrm d\sigma=\pi a^2\,\mathrm d\epsilon/\epsilon_{\max}$ (LL P2).
+> - $U=\infty$ for $r<a$, $0$ otherwise.
+> - The path is two straight lines symmetric about the radius to the impact point:
+>
+>   $$
+>   \begin{aligned}
+>   p&=a\sin\phi_0\\
+>   &=a\cos\tfrac\chi2
+>   \end{aligned}.
+>   $$
+> - Then $\mathrm d\sigma=\tfrac12\pi a^2\sin\chi\,\mathrm d\chi=\tfrac14a^2\,\mathrm d\Omega$: the scattering is **isotropic in the C frame**, and the total cross-section is $\pi a^2$, the geometrical area.
+> - In the L frame with a sphere initially at rest, $\chi=\pi-2\theta_2$ gives $\mathrm d\sigma_2=a^2|\cos\theta_2|\,\mathrm d\Omega_2$; for equal masses the projectile has $\mathrm d\sigma_1=a^2|\cos\theta_1|\,\mathrm d\Omega_1$, and integrating over the forward hemisphere gives $2\pi a^2\int_0^{\pi/2}\cos\theta\sin\theta\,\mathrm d\theta=\pi a^2$ ✓ (numerical check).
+> - The energy lost by the projectile is uniformly distributed in $[0,\epsilon_{\max}]$: $\mathrm d\sigma=\pi a^2\,\mathrm d\epsilon/\epsilon_{\max}$ (LL P2).
 
 > [!example] Worked example 4: other LL problems (read; numbers in P-section)
-> *Power-law fields.* For $U\propto r^{-n}$, mechanical similarity (CM04 §5) gives $p\propto v_\infty^{-2/n}f(\chi)$ and so $\mathrm d\sigma\propto v_\infty^{-4/n}\,\mathrm d\Omega$ (LL P3). *Fall to the centre in $U=-\alpha/r^2$*: particles with $2\alpha>mp^2v_\infty^2$ fall, so $p_{\max}=\sqrt{2\alpha/mv_\infty^2}$ and $\sigma=2\pi\alpha/mv_\infty^2$ (LL P4, from CM04 (14.11)). *Capture by a sphere of mass $m_2$ and radius $R$ with Newtonian attraction*: the condition $r_{\min}<R$ gives $\sigma=\pi R^2\bigl(1+2\gamma m_2/Rv_\infty^2\bigr)$ (LL P6), **gravitational focusing**: it tends to the geometric $\pi R^2$ as $v_\infty\to\infty$. For the Earth, $v_{\rm esc}^2=2\gamma m_2/R$ with $v_{\rm esc}=11.19$ km/s (standard value, mine): the enhancement $1+v_{\rm esc}^2/v_\infty^2$ is $6.0$ at 5 km/s, $2.0$ at 11.19 km/s, $1.31$ at 20 km/s, $1.08$ at 40 km/s.
+> - *Power-law fields.* For $U\propto r^{-n}$, mechanical similarity (CM04 §5) gives $p\propto v_\infty^{-2/n}f(\chi)$ and so $\mathrm d\sigma\propto v_\infty^{-4/n}\,\mathrm d\Omega$ (LL P3).
+> - *Fall to the centre in $U=-\alpha/r^2$*: particles with $2\alpha>mp^2v_\infty^2$ fall, so $p_{\max}=\sqrt{2\alpha/mv_\infty^2}$ and $\sigma=2\pi\alpha/mv_\infty^2$ (LL P4, from CM04 (14.11)).
+> - *Capture by a sphere of mass $m_2$ and radius $R$ with Newtonian attraction*: the condition $r_{\min}<R$ gives $\sigma=\pi R^2\bigl(1+2\gamma m_2/Rv_\infty^2\bigr)$ (LL P6), **gravitational focusing**: it tends to the geometric $\pi R^2$ as $v_\infty\to\infty$.
+> - For the Earth, $v_{\rm esc}^2=2\gamma m_2/R$ with $v_{\rm esc}=11.19$ km/s (standard value, mine): the enhancement $1+v_{\rm esc}^2/v_\infty^2$ is $6.0$ at 5 km/s, $2.0$ at 11.19 km/s, $1.31$ at 20 km/s, $1.08$ at 40 km/s.
 
 > [!example] Worked example 5: scattering by a spherical potential well (LL P2) and a check
 > $U=-U_0$ inside radius $a$, $0$ outside: the particle is "refracted" on entering and leaving with $\sin\alpha/\sin\beta=n$, $n=\sqrt{1+2U_0/mv_\infty^2}$ (LL's §7 problem, CM03), deflection $\chi=2(\alpha-\beta)$, $p=a\sin\alpha$. Eliminating $\alpha$ and differentiating gives LL's result
@@ -155,7 +189,12 @@ with $\mathrm d\Omega=2\pi\sin\chi\,\mathrm d\chi$ the solid angle; the modulus 
 >
 > $$\mathrm d\sigma=\pi\Bigl(\frac\alpha{mv_\infty^2}\Bigr)^2\frac{\cos\tfrac\chi2}{\sin^3\tfrac\chi2}\mathrm d\chi\ (19.2)\quad\Longleftrightarrow\quad\boxed{\;\mathrm d\sigma=\Bigl(\frac\alpha{2mv_\infty^2}\Bigr)^2\frac{\mathrm d\Omega}{\sin^4\tfrac\chi2}\;}\ (19.3),$$
 >
-> **3.** **Rutherford's formula**. The cross-section "is independent of the sign of $\alpha$", so it applies to both repulsive and attractive Coulomb fields. In the C frame this is (19.3). For a target initially at rest, $\chi=\pi-2\theta_2$ gives the recoil distribution $\mathrm d\sigma_2=(\alpha/mv_\infty^2)^2\,\mathrm d\Omega_2/\cos^3\theta_2$ (19.4). For the scattered projectile the general L-frame expression is "very complex"; LL give two cases. If the target is much heavier ($m_2\gg m_1$): $\chi\simeq\theta_1$ and
+> **3.** **Rutherford's formula**.
+>
+> - The cross-section "is independent of the sign of $\alpha$", so it applies to both repulsive and attractive Coulomb fields.
+> - In the C frame this is (19.3).
+> - For a target initially at rest, $\chi=\pi-2\theta_2$ gives the recoil distribution $\mathrm d\sigma_2=(\alpha/mv_\infty^2)^2\,\mathrm d\Omega_2/\cos^3\theta_2$ (19.4).
+> - For the scattered projectile the general L-frame expression is "very complex"; LL give two cases. If the target is much heavier ($m_2\gg m_1$): $\chi\simeq\theta_1$ and
 >
 > $$\mathrm d\sigma_1=\Bigl(\frac\alpha{4E_1}\Bigr)^2\frac{\mathrm d\Omega_1}{\sin^4\tfrac12\theta_1}\qquad(19.5),\quad E_1=\tfrac12m_1v_\infty^2.$$
 >
@@ -166,7 +205,8 @@ with $\mathrm d\Omega=2\pi\sin\chi\,\mathrm d\chi$ the solid angle; the modulus 
 > with $\epsilon$ between $0$ and $\epsilon_{\max}=(2m^2/m_2)v_\infty^2=4m_1m_2E_1/(m_1+m_2)^2$ (my arithmetic from (17.5), (17.7)).
 
 > [!example] Worked example 6: 5 MeV alpha particles on gold (🔵 numbers, standard constants)
-> $\alpha=Z_1Z_2e^2/4\pi\epsilon_0=2\times79\times1.4400$ MeV fm $=227.5$ MeV fm. Head-on closest approach (heavy target): $d=\alpha/E=45.5$ fm. Rutherford (19.5), $\mathrm d\sigma/\mathrm d\Omega=(\alpha/4E)^2/\sin^4\tfrac\theta2$:
+> - $\alpha=Z_1Z_2e^2/4\pi\epsilon_0=2\times79\times1.4400$ MeV fm $=227.5$ MeV fm. Head-on closest approach (heavy target): $d=\alpha/E=45.5$ fm.
+> - Rutherford (19.5), $\mathrm d\sigma/\mathrm d\Omega=(\alpha/4E)^2/\sin^4\tfrac\theta2$:
 >
 > | $\theta$ | $\mathrm d\sigma/\mathrm d\Omega$ (fm²/sr) | (barn/sr) |
 > |---|---|---|
@@ -176,20 +216,27 @@ with $\mathrm d\Omega=2\pi\sin\chi\,\mathrm d\chi$ the solid angle; the modulus 
 > | 120° | 230 | 2.30 |
 > | 150° | 149 | 1.49 |
 >
-> The ratio between $30^\circ$ and $150^\circ$ is $194$ (steep forward peaking, panel B). Recoil correction: $m_1/m_2=4/197=2.0\%$, so (19.5) is accurate to a few per cent. **Direct check of (19.1):** integrating the trajectory of a repulsive $1/r$ force with $\alpha/mv_\infty^2=0.5$ and $p=1$ from $x=-2000$ to $+2000$ gives $\chi=53.119^\circ$ against the formula $2\arctan(0.5)=53.130^\circ$; the $0.01^\circ$ difference is the truncated tail of the infinite Coulomb range (panel C).
+> - The ratio between $30^\circ$ and $150^\circ$ is $194$ (steep forward peaking, panel B). Recoil correction: $m_1/m_2=4/197=2.0\%$, so (19.5) is accurate to a few per cent.
+> - **Direct check of (19.1):** integrating the trajectory of a repulsive $1/r$ force with $\alpha/mv_\infty^2=0.5$ and $p=1$ from $x=-2000$ to $+2000$ gives $\chi=53.119^\circ$ against the formula $2\arctan(0.5)=53.130^\circ$; the $0.01^\circ$ difference is the truncated tail of the infinite Coulomb range (panel C).
 
 ![[fig_cm05_scattering.png]]
 
 ## 5. Small-angle scattering (LL §20) (🟡)
 > [!derivation] Derivation · Small-angle scattering (LL §20) (🟡)
-> **1.** When the impact parameter is large the field is weak and the deflection small, and one can work in the L frame. With the $x$ axis along the initial momentum $\mathbf p_1$, the deflection is $\theta_1\simeq p_{1y}'/m_1v_\infty$ (20.1), where $p_{1y}'=\int_{-\infty}^\infty F_y\,\mathrm dt$ (20.2). To first order in the small force one may integrate along the *undeflected* straight line $y=p$, $\mathrm dt=\mathrm dx/v_\infty$, with $F_y=-(\mathrm dU/\mathrm dr)p/r$ and $r^2=x^2+p^2$. Changing the integration variable to $r$ ($\mathrm dx=r\,\mathrm dr/\sqrt{r^2-p^2}$, twice the range $p\to\infty$):
+> **1.** When the impact parameter is large the field is weak and the deflection small, and one can work in the L frame.
+>
+> - With the $x$ axis along the initial momentum $\mathbf p_1$, the deflection is $\theta_1\simeq p_{1y}'/m_1v_\infty$ (20.1), where $p_{1y}'=\int_{-\infty}^\infty F_y\,\mathrm dt$ (20.2).
+> - To first order in the small force one may integrate along the *undeflected* straight line $y=p$, $\mathrm dt=\mathrm dx/v_\infty$, with $F_y=-(\mathrm dU/\mathrm dr)p/r$ and $r^2=x^2+p^2$.
+> - Changing the integration variable to $r$ ($\mathrm dx=r\,\mathrm dr/\sqrt{r^2-p^2}$, twice the range $p\to\infty$):
 >
 > $$\theta_1=-\frac{2p}{m_1v_\infty^2}\int_p^\infty\frac{\mathrm dU}{\mathrm dr}\frac{\mathrm dr}{\sqrt{r^2-p^2}}\qquad(20.3)$$
 >
 > **2.** (my sign: $\theta_1>0$ for a repulsive potential, $\mathrm dU/\mathrm dr<0$, fixed by the direction of $F_y$; the scan's text layer does not show LL's sign), and the cross-section is $\mathrm d\sigma=\dfrac p{\theta_1}\Bigl|\dfrac{\mathrm dp}{\mathrm d\theta_1}\Bigr|\mathrm d\Omega_1$ (20.4).
 
 > [!example] Worked example 7: small-angle Coulomb (🔵 consistency check)
-> $U=\alpha/r$: $\mathrm dU/\mathrm dr=-\alpha/r^2$ and $\int_p^\infty r^{-2}(r^2-p^2)^{-1/2}\mathrm dr=1/p^2$, so $\theta_1=2\alpha/(m_1v_\infty^2p)$, i.e. $p=2\alpha/(m_1v_\infty^2\theta_1)$. This is the small-angle limit of the exact $p=(\alpha/mv_\infty^2)\cot\tfrac\chi2$ (19.1) with $m=m_1$ for a heavy target. The ratio of the small-angle to the exact $p$ (with $\alpha/mv^2=1$) is $1.0002$ at $\theta=0.05$ rad, $1.0008$ at $0.1$, $1.021$ at $0.5$, $1.093$ at $1$ rad: the approximation is good to $\lesssim1\%$ for $\theta\lesssim0.15$ rad.
+> - $U=\alpha/r$: $\mathrm dU/\mathrm dr=-\alpha/r^2$ and $\int_p^\infty r^{-2}(r^2-p^2)^{-1/2}\mathrm dr=1/p^2$, so $\theta_1=2\alpha/(m_1v_\infty^2p)$, i.e. $p=2\alpha/(m_1v_\infty^2\theta_1)$.
+> - This is the small-angle limit of the exact $p=(\alpha/mv_\infty^2)\cot\tfrac\chi2$ (19.1) with $m=m_1$ for a heavy target.
+> - The ratio of the small-angle to the exact $p$ (with $\alpha/mv^2=1$) is $1.0002$ at $\theta=0.05$ rad, $1.0008$ at $0.1$, $1.021$ at $0.5$, $1.093$ at $1$ rad: the approximation is good to $\lesssim1\%$ for $\theta\lesssim0.15$ rad.
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: Scattering: from impact parameter to cross-section

@@ -58,7 +58,9 @@ $$\boxed{\partial_t\rho+\partial_xj=0,\qquad j=\frac{\hbar}{2mi}\big(\Psi^*\Psi'
 This is **local** conservation: the probability in a small interval changes only because probability flows across its ends, exactly like charge ([[Probability Current]]). Integrating over the line, $\frac{\mathrm d}{\mathrm dt}\int\rho\,\mathrm dx=-[j]_{-\infty}^{\infty}=0$ for a normalisable state: the norm fixed at $t=0$ stays 1 ([[Born Rule]], [[Normalisation of a Wavefunction]]).
 
 > [!pitfall] Real $V$ is essential
-> For $V=V_R+i\Gamma$ the $V$-terms add instead of cancelling: $\partial_t\rho+\partial_xj=\dfrac{2\Gamma}{\hbar}\rho$. With $\Gamma<0$ probability leaks away at the rate $2|\Gamma|/\hbar$ (a model of absorption or decay); the norm is then $e^{-2|\Gamma|t/\hbar}$ and the state's lifetime is $\hbar/2|\Gamma|$. A closed system has a real $V$ ([[Hermitian Operator]]). (Practice 5.)
+> - For $V=V_R+i\Gamma$ the $V$-terms add instead of cancelling: $\partial_t\rho+\partial_xj=\dfrac{2\Gamma}{\hbar}\rho$.
+> - With $\Gamma<0$ probability leaks away at the rate $2|\Gamma|/\hbar$ (a model of absorption or decay); the norm is then $e^{-2|\Gamma|t/\hbar}$ and the state's lifetime is $\hbar/2|\Gamma|$.
+> - A closed system has a real $V$ ([[Hermitian Operator]]). (Practice 5.)
 
 ## 2. What the current says
 <span class="scope-taught">taught</span> (definition, p.2) · <span class="scope-extra-book">extra · book</span> (3D, polar form)
@@ -80,14 +82,18 @@ This is **local** conservation: the probability in a small interval changes only
 >
 > **2.** The plane wave has $S=\hbar kx$; a real $\psi$ has $S'=0$. Sakurai §2.4 pushes this to the classical limit: substituting into the TDSE, the real part at $O(\hbar^0)$ is the Hamilton–Jacobi equation for $S$, so $S$ becomes the classical action and $\nabla S$ the classical momentum.
 
-**Three dimensions** (🟡). $\partial_t\rho+\nabla\!\cdot\mathbf j=0$ with $\mathbf j=\frac\hbar m\mathrm{Im}(\psi^*\nabla\psi)$; the probability leaving a region is the flux of $\mathbf j$ through its surface (divergence theorem). For a charge $q$ in a vector potential $\mathbf A$ one replaces $\nabla$ by $\nabla-iq\mathbf A/\hbar$ (stated, not derived here).
+- **Three dimensions** (🟡).
+- $\partial_t\rho+\nabla\!\cdot\mathbf j=0$ with $\mathbf j=\frac\hbar m\mathrm{Im}(\psi^*\nabla\psi)$; the probability leaving a region is the flux of $\mathbf j$ through its surface (divergence theorem).
+- For a charge $q$ in a vector potential $\mathbf A$ one replaces $\nabla$ by $\nabla-iq\mathbf A/\hbar$ (stated, not derived here).
 
 ### 2.1 Current conservation in a stationary scattering state
 <span class="scope-extra-beyond">extra · beyond</span>
 
 For a stationary state $\partial_t\rho=0$, so **$\partial_xj=0$: the current is the same everywhere**. At a finite jump in $V$, $\psi$ and $\psi'$ are continuous ([[Admissible Wavefunction]]), hence so is $j$. For a wave incident from the left with $\psi_I=Ae^{ik_1x}+Be^{-ik_1x}$ and $\psi_{III}=Fe^{ik_2x}$:
 $$\frac{\hbar k_1}m\big(|A|^2-|B|^2\big)=\frac{\hbar k_2}m|F|^2\ \Longrightarrow\ \underbrace{\frac{|B|^2}{|A|^2}}_{R}+\underbrace{\frac{k_2}{k_1}\frac{|F|^2}{|A|^2}}_{T}=1 .$$
-$T$ is the ratio of **currents**, not of $|{\rm amplitude}|^2$: the $k_2/k_1$ factor matters whenever the wavenumbers on the two sides differ. For a step with $k_2=k_1/2$: $F/A=2k_1/(k_1+k_2)=4/3$ so $|F/A|^2=16/9>1$, yet $R=\big(\frac{k_1-k_2}{k_1+k_2}\big)^2=\frac19$ and $T=\frac12\cdot\frac{16}9=\frac89$, $R+T=1$ ✓. For a barrier or well with the same medium on both sides ($k_1=k_2=k_0$, as in [[QM07 The Finite Square Well]] and [[QM10 The Finite Barrier and Tutorial V]]) the factor is 1, which is why $T=|F/A|^2$ there. ([[Transmission Coefficient]], [[Reflection Coefficient]].)
+- $T$ is the ratio of **currents**, not of $|{\rm amplitude}|^2$: the $k_2/k_1$ factor matters whenever the wavenumbers on the two sides differ.
+- For a step with $k_2=k_1/2$: $F/A=2k_1/(k_1+k_2)=4/3$ so $|F/A|^2=16/9>1$, yet $R=\big(\frac{k_1-k_2}{k_1+k_2}\big)^2=\frac19$ and $T=\frac12\cdot\frac{16}9=\frac89$, $R+T=1$ ✓.
+- For a barrier or well with the same medium on both sides ($k_1=k_2=k_0$, as in [[QM07 The Finite Square Well]] and [[QM10 The Finite Barrier and Tutorial V]]) the factor is 1, which is why $T=|F/A|^2$ there. ([[Transmission Coefficient]], [[Reflection Coefficient]].)
 
 ### 2.2 A time-dependent example: the box superposition
 <span class="scope-extra-beyond">extra · beyond</span>
@@ -103,7 +109,10 @@ Numerically ($\hbar=m=L=1$, $t=0.37$): $j$ from $\mathrm{Im}(\psi^*\psi')$ agree
 ## 3. Ehrenfest: the question
 <span class="scope-taught">taught</span> *[[Ehrenfest.pdf#page=3|Ehrenfest.pdf p.3]]*
 
-Newton: $\dot x=p/m$, $\dot p=-V'(x)$. In quantum mechanics a particle has no trajectory, but it does have **averages**, $\langle x\rangle=\int x\rho\,\mathrm dx$ and $\langle p\rangle=-i\hbar\int\psi^*\psi'\mathrm dx$, which are functions of time. The theorem says how they move. Both derivations below use only the TDSE and its conjugate (§1) and drop boundary terms $[\ \ ]_{-\infty}^{\infty}$ for a normalisable state.
+- Newton: $\dot x=p/m$, $\dot p=-V'(x)$.
+- In quantum mechanics a particle has no trajectory, but it does have **averages**, $\langle x\rangle=\int x\rho\,\mathrm dx$ and $\langle p\rangle=-i\hbar\int\psi^*\psi'\mathrm dx$, which are functions of time.
+- The theorem says how they move.
+- Both derivations below use only the TDSE and its conjugate (§1) and drop boundary terms $[\ \ ]_{-\infty}^{\infty}$ for a normalisable state.
 
 ## 4. First theorem: $\mathrm d\langle x\rangle/\mathrm dt=\langle p\rangle/m$
 <span class="scope-taught">taught</span> *[[Ehrenfest.pdf#page=3|Ehrenfest.pdf pp.3–5]]*
@@ -117,7 +126,9 @@ Newton: $\dot x=p/m$, $\dot p=-V'(x)$. In quantum mechanics a particle has no tr
 > $$\frac{\mathrm d\langle x\rangle}{\mathrm dt}=\frac{i\hbar}{2m}\int\big[-2\Psi^*\Psi'\big]\mathrm dx=\frac1m\int\Psi^*\Big(-i\hbar\frac{\partial}{\partial x}\Big)\Psi\,\mathrm dx=\frac{\langle p\rangle}m .$$
 
 > [!derivation] Derivation · 🔵 A second route, through the current
-> $\frac{\mathrm d\langle x\rangle}{\mathrm dt}=\int x\,\partial_t\rho\,\mathrm dx=-\int x\,\partial_xj\,\mathrm dx=\int j\,\mathrm dx-[xj]_{-\infty}^{\infty}=\int j\,\mathrm dx$. And $\int j\,\mathrm dx=\frac\hbar m\mathrm{Im}\!\int\Psi^*\Psi'\mathrm dx=\frac{\langle p\rangle}m$ because $\langle p\rangle$ is real (so $-i\hbar\int\Psi^*\Psi'$ is real, and equals $\hbar\,\mathrm{Im}\!\int\Psi^*\Psi'$). **The total current is the velocity of the centre of probability**: this is exactly the box check in §2.2. (Not the lecture's route; agrees with it to $10^{-12}$ in the TDSE run of §8.)
+> - $\frac{\mathrm d\langle x\rangle}{\mathrm dt}=\int x\,\partial_t\rho\,\mathrm dx=-\int x\,\partial_xj\,\mathrm dx=\int j\,\mathrm dx-[xj]_{-\infty}^{\infty}=\int j\,\mathrm dx$.
+> - And $\int j\,\mathrm dx=\frac\hbar m\mathrm{Im}\!\int\Psi^*\Psi'\mathrm dx=\frac{\langle p\rangle}m$ because $\langle p\rangle$ is real (so $-i\hbar\int\Psi^*\Psi'$ is real, and equals $\hbar\,\mathrm{Im}\!\int\Psi^*\Psi'$).
+> - **The total current is the velocity of the centre of probability**: this is exactly the box check in §2.2. (Not the lecture's route; agrees with it to $10^{-12}$ in the TDSE run of §8.)
 
 ## 5. What the first theorem says
 <span class="scope-taught">taught</span>
@@ -137,7 +148,13 @@ The first theorem says "momentum$/m$ is the rate of change of position" for the 
 > (the two lines are the same algebra as the lecture's, with the $V\Psi^*\Psi'$ terms collected into $V\rho'$).
 
 > [!example] Tutorial VI Q1: the oscillator
-> $V=\frac12kx^2$: $V'=kx$, so $\mathrm d\langle p\rangle/\mathrm dt=-k\langle x\rangle$. With §4, $\;m\,\dfrac{\mathrm d^2\langle x\rangle}{\mathrm dt^2}=-k\langle x\rangle$: Newton's equation for the mean, **for every state** ([[QM06 The Oscillator Toolbox]] §6.1 gets the same from commutators). Uniform force $V=-Fx$: $\langle x\rangle=\langle x\rangle_0+\frac{\langle p\rangle_0}mt+\frac F{2m}t^2$ for any packet, though the packet spreads (checked, $F=0.8$, $t\le2$: deviation $6\times10^{-13}$).
+> - $V=\frac12kx^2$: $V'=kx$, so
+>
+>   $$
+>   \mathrm d\langle p\rangle/\mathrm dt=-k\langle x\rangle.
+>   $$
+> - With §4, $\;m\,\dfrac{\mathrm d^2\langle x\rangle}{\mathrm dt^2}=-k\langle x\rangle$: Newton's equation for the mean, **for every state** ([[QM06 The Oscillator Toolbox]] §6.1 gets the same from commutators).
+> - Uniform force $V=-Fx$: $\langle x\rangle=\langle x\rangle_0+\frac{\langle p\rangle_0}mt+\frac F{2m}t^2$ for any packet, though the packet spreads (checked, $F=0.8$, $t\le2$: deviation $6\times10^{-13}$).
 
 ## 7. When is the mean classical? ("special cases", pp.6–8)
 <span class="scope-taught">taught</span> (the statement) · <span class="scope-extra-beyond">extra · beyond</span> (the correction and numbers)
@@ -154,10 +171,15 @@ So the cloud's *width* feeds back into the motion of its centre; the classical f
 > - $V=\cos x$ (force $-\sin x$): $\langle V'\rangle=-\sin x_0\,e^{-\sigma^2/2}=-0.8803$ against $V'(x_0)=-0.9975$: the packet samples the force over its width and feels **12 % less** of it.
 
 > [!pitfall] It is not "quantum mechanics is classical"
-> The means of a linear-force problem are classical; widths, interference, the spectrum and the spreading are not. For a nonlinear force the mean is **not** the classical orbit started at $\bar x_0,\bar p_0$ (the equations for $\bar x$ and $\bar p$ are not closed: $\mathrm d\langle p\rangle/\mathrm dt$ involves $\sigma^2$, whose own equation involves higher moments). The classical limit is recovered when the packet is narrow *and stays narrow* on the scale of $V'$ ([[Correspondence Principle]]).
+> - The means of a linear-force problem are classical; widths, interference, the spectrum and the spreading are not.
+> - For a nonlinear force the mean is **not** the classical orbit started at $\bar x_0,\bar p_0$ (the equations for $\bar x$ and $\bar p$ are not closed: $\mathrm d\langle p\rangle/\mathrm dt$ involves $\sigma^2$, whose own equation involves higher moments).
+> - The classical limit is recovered when the packet is narrow *and stays narrow* on the scale of $V'$ ([[Correspondence Principle]]).
 
 > [!pitfall] Where the boundary terms are used (and a hard-wall surprise)
-> Every "integrate by parts" above discards $[\ \ ]_{-\infty}^{\infty}$. For a plane wave (not normalisable) the equations hold for the *densities*, not the integrated averages. For a **hard wall** the kinetic boundary term $-\frac{\hbar^2}{2m}[|\psi'|^2]_0^L$ in §6 is **not zero** ($\psi'\ne0$ at an infinite wall), and it *is* the force of the walls: $\dfrac{\mathrm d\langle p\rangle}{\mathrm dt}=\dfrac{\hbar^2}{2m}\big(|\psi'(0)|^2-|\psi'(L)|^2\big)$. For $\psi_n$ both walls push equally, each with $\dfrac{n^2\pi^2\hbar^2}{mL^3}=\dfrac{2E_n}L=-\dfrac{\mathrm dE_n}{\mathrm dL}$, so $\langle p\rangle$ is constant. For the superposition of §2.2 at $t=0$: $\psi'(0)\propto3$, $\psi'(L)\propto1$ (in units $\pi/L^{3/2}$), net force $\frac{\hbar^2}{2m}\frac{8\pi^2}{L^3}=\frac{4\pi^2\hbar^2}{mL^3}$, and the second derivative of $\langle x\rangle$ gives $m\cdot\frac{16L}{9\pi^2}\omega_{21}^2=\frac{4\pi^2\hbar^2}{mL^3}$ ✓. (Practice 10.)
+> - Every "integrate by parts" above discards $[\ \ ]_{-\infty}^{\infty}$. For a plane wave (not normalisable) the equations hold for the *densities*, not the integrated averages.
+> - For a **hard wall** the kinetic boundary term $-\frac{\hbar^2}{2m}[|\psi'|^2]_0^L$ in §6 is **not zero** ($\psi'\ne0$ at an infinite wall), and it *is* the force of the walls: $\dfrac{\mathrm d\langle p\rangle}{\mathrm dt}=\dfrac{\hbar^2}{2m}\big(|\psi'(0)|^2-|\psi'(L)|^2\big)$.
+> - For $\psi_n$ both walls push equally, each with $\dfrac{n^2\pi^2\hbar^2}{mL^3}=\dfrac{2E_n}L=-\dfrac{\mathrm dE_n}{\mathrm dL}$, so $\langle p\rangle$ is constant.
+> - For the superposition of §2.2 at $t=0$: $\psi'(0)\propto3$, $\psi'(L)\propto1$ (in units $\pi/L^{3/2}$), net force $\frac{\hbar^2}{2m}\frac{8\pi^2}{L^3}=\frac{4\pi^2\hbar^2}{mL^3}$, and the second derivative of $\langle x\rangle$ gives $m\cdot\frac{16L}{9\pi^2}\omega_{21}^2=\frac{4\pi^2\hbar^2}{mL^3}$ ✓. (Practice 10.)
 
 ## 8. The commutator form and what it buys
 <span class="scope-extra-book">extra · book</span> (Sakurai §2.2; Griffiths §1.5) · <span class="scope-extra-beyond">extra · beyond</span> (the applications)

@@ -16,7 +16,13 @@ tags: [subject/qm, type/concept, extra/book, extra/beyond, src/book, src/own-not
 > 🟡 **Extra · book:** Sakurai §3.5; Griffiths §4.3. 🔵 **Extra · beyond:** the sequential spin-1 table and the binomial rule ([[QM09 The Stern-Gerlach Experiment and Spin|QM09]] §9.2–§9.3).
 
 > [!definition] Definition and key results
-> $J_z=\hbar\,\mathrm{diag}(1,0,-1)$, $J_x=\frac\hbar{\sqrt2}\begin{pmatrix}0&1&0\\1&0&1\\0&1&0\end{pmatrix}$. Rotated analyser (angle $\beta$): $P(0|0)=\cos^2\beta$, $P(\pm1|0)=\frac12\sin^2\beta$; $P(+1|+1)=\big(\frac{1+\cos\beta}2\big)^2$. For $m_z=0$ through $\mathrm{SG}_x$: $(\frac12,0,\frac12)$; for $m_z=+1$: $(\frac14,\frac12,\frac14)$.
+> - $J_z=\hbar\,\mathrm{diag}(1,0,-1)$,
+>
+>   $$
+>   J_x=\frac\hbar{\sqrt2}\begin{pmatrix}0&1&0\\1&0&1\\0&1&0\end{pmatrix}.
+>   $$
+> - Rotated analyser (angle $\beta$): $P(0|0)=\cos^2\beta$, $P(\pm1|0)=\frac12\sin^2\beta$; $P(+1|+1)=\big(\frac{1+\cos\beta}2\big)^2$.
+> - For $m_z=0$ through $\mathrm{SG}_x$: $(\frac12,0,\frac12)$; for $m_z=+1$: $(\frac14,\frac12,\frac14)$.
 
 > [!intuition] In one picture
 > An SG magnet with three beams (metastable helium, $2\,^3S_1$): the same algebra with a $3\times3$ matrix.

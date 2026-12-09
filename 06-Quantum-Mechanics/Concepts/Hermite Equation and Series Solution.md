@@ -22,10 +22,28 @@ tags: [subject/qm, type/concept, extra/book, extra/beyond, src/book, src/own-not
 > The Schrödinger equation has a solution for every energy, but all except a discrete set blow up at infinity; a power series makes this visible.
 
 ## Why it truncates only at $K=2n+1$
-For large $j$, $a_{j+2}/a_j\to2/j$, the ratio of the coefficients of $e^{\xi^2}$; so a non-terminating $h$ grows like $e^{\xi^2}$ and $\psi\sim e^{+\xi^2/2}$ is not normalisable. The series ends iff $2n+1-K=0$, i.e. $E_n=(n+\tfrac12)\hbar\omega$, and the opposite-parity series must be set to zero. Then $h''-2\xi h'+2nh=0$, the **Hermite equation**, and $h\propto H_n$.
+- For large $j$, $a_{j+2}/a_j\to2/j$, the ratio of the coefficients of $e^{\xi^2}$; so a non-terminating $h$ grows like $e^{\xi^2}$ and $\psi\sim e^{+\xi^2/2}$ is not normalisable.
+- The series ends iff $2n+1-K=0$, i.e. $E_n=(n+\tfrac12)\hbar\omega$, and the opposite-parity series must be set to zero.
+- Then $h''-2\xi h'+2nh=0$, the **Hermite equation**, and $h\propto H_n$.
 
 ## Numbers
-$K=5$: $h=1-2\xi^2=-\tfrac12H_2$. $K=9$: $h=1-4\xi^2+\tfrac43\xi^4=\tfrac1{12}H_4$. For the forbidden $K=2$, $a_{j+2}/a_j=0.0844,0.0459,0.0239$ at $j=20,40,80$ against $2/(j+2)=0.0909,0.0476,0.0244$ (→ the $e^{\xi^2}$ ratio).
+- $K=5$:
+
+  $$
+  \begin{aligned}
+  h&=1-2\xi^2\\
+  &=-\tfrac12H_2
+  \end{aligned}.
+  $$
+- $K=9$:
+
+  $$
+  \begin{aligned}
+  h&=1-4\xi^2+\tfrac43\xi^4\\
+  &=\tfrac1{12}H_4
+  \end{aligned}.
+  $$
+- For the forbidden $K=2$, $a_{j+2}/a_j=0.0844,0.0459,0.0239$ at $j=20,40,80$ against $2/(j+2)=0.0909,0.0476,0.0244$ (→ the $e^{\xi^2}$ ratio).
 
 ## Shooting
 Integrate $\psi''=(\xi^2-K)\psi$ from $\xi=0$ with $(1,0)$ (even) or $(0,1)$ (odd): $\psi(6)$ changes sign at $K=1,5,9$ and $K=3,7$, i.e. $E/\hbar\omega=\tfrac12,\tfrac52,\tfrac92$ and $\tfrac32,\tfrac72$ (Figure QM6.2 B).

@@ -22,7 +22,8 @@ tags: [subject/qm, type/concept, taught, src/lecture-notes, status/draft]
 > Everything about the state is frozen except a global phase that spins.
 
 ## Examples
-Ring $\psi_n=e^{ik_nx}/\sqrt L$: definite $p$ and $E$, uniform density $1/L$. The cosine $\sqrt{2/L}\cos k_nx$ is **also stationary** (both components have energy $E_n$) though it is not a momentum eigenstate. Box states are stationary.
+- Ring $\psi_n=e^{ik_nx}/\sqrt L$: definite $p$ and $E$, uniform density $1/L$. The cosine $\sqrt{2/L}\cos k_nx$ is **also stationary** (both components have energy $E_n$) though it is not a momentum eigenstate.
+- Box states are stationary.
 
 > [!pitfall] Stationary does not mean at rest
 > A momentum state moves (its current is $v|\psi|^2$) but its density does not change. And a superposition of **different** energies is not stationary: its density moves at the Bohr frequencies $(E_m-E_n)/\hbar$.

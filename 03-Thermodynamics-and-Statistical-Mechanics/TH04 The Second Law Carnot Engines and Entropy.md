@@ -59,18 +59,31 @@ flowchart LR
 <span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=2|Arijit, Kardar p. 2]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Bhagwat.pdf#page=1|Bhagwat, p. 1]]*
 
 The historical development of thermodynamics follows the industrial revolution: practical considerations of engine efficiency lead to abstract ideas like entropy. An idealised **heat engine** takes heat $Q_H$ from a hot source, converts a part to work $W$, and dumps the rest $Q_C$ into a cold sink. Its **efficiency** is
-$$\eta=\frac W{Q_H}=\frac{Q_H-Q_C}{Q_H}\le1 .$$
+$$
+\begin{aligned}
+\eta&=\frac W{Q_H}\\
+&=\frac{Q_H-Q_C}{Q_H}\le1 .
+\end{aligned}
+$$
 > [!definition] Definition
 > A **refrigerator** is the engine run backwards: it uses work $W$ to extract $Q_C$ from a cold system and dump $Q_H=Q_C+W$ at a higher temperature. Its figure of merit is
-> $$\omega=\frac{Q_C}W=\frac{Q_C}{Q_H-Q_C} .$$
+> $$
+> \begin{aligned}
+> \omega&=\frac{Q_C}W\\
+> &=\frac{Q_C}{Q_H-Q_C} .
+> \end{aligned}
+> $$
 
-The first law rules out **perpetual motion of the first kind** (work from nothing). It does not forbid an engine that makes work by freezing water to ice, extracting heat from a single reservoir: a **perpetual motion machine of the second kind**. That is ruled out by the second law: the natural direction of heat flow is from hotter to colder bodies.
+- The first law rules out **perpetual motion of the first kind** (work from nothing).
+- It does not forbid an engine that makes work by freezing water to ice, extracting heat from a single reservoir: a **perpetual motion machine of the second kind**.
+- That is ruled out by the second law: the natural direction of heat flow is from hotter to colder bodies.
 
 ## 2. The Kelvin and Clausius statements
 <span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=2|Arijit, Kardar p. 2]]*
 
 > [!intuition] Two faces of one law
-> Clausius: heat will not flow from cold to hot by itself. Kelvin: you cannot turn heat from one reservoir entirely into work. If either failed, you could use it to break the other: they are equivalent.
+> - Clausius: heat will not flow from cold to hot by itself. Kelvin: you cannot turn heat from one reservoir entirely into work.
+> - If either failed, you could use it to break the other: they are equivalent.
 
 > [!key] Two statements of the second law
 > - **Kelvin:** no process is possible whose **sole result** is the complete conversion of heat into work. (A "perfect engine" is forbidden.)
@@ -79,7 +92,10 @@ The first law rules out **perpetual motion of the first kind** (work from nothin
 They are **equivalent**: if one is violated so is the other.
 
 > [!derivation] Derivation · Equivalence (L2)
-> **1.** (a) *A Clausius-violating machine gives a Kelvin-violating one.* Suppose a machine moves heat $Q$ from $T_C$ to $T_H$ with no other effect. Run an ordinary engine between the same two temperatures, taking $Q_H$ from $T_H$, doing work $W=Q_H-Q_C$, dumping $Q_C$ at $T_C$. Adjust the engine so that $Q_C=Q$.
+> **1.** (a) *A Clausius-violating machine gives a Kelvin-violating one.* Suppose a machine moves heat $Q$ from $T_C$ to $T_H$ with no other effect.
+>
+> - Run an ordinary engine between the same two temperatures, taking $Q_H$ from $T_H$, doing work $W=Q_H-Q_C$, dumping $Q_C$ at $T_C$.
+> - Adjust the engine so that $Q_C=Q$.
 >
 > **2.** The combination takes $Q_H-Q$ from $T_H$, delivers $W$, and leaves $T_C$ unchanged ($Q_C-Q=0$): all of the net heat taken is turned into work, violating Kelvin.
 > (b) *A Kelvin-violating machine gives a Clausius-violating one.* Let it convert heat $Q$ entirely into work $Q$ and use that work to run a refrigerator, which moves heat from cold to hot: the net result is heat transferred from the colder to the hotter body at no cost.
@@ -93,7 +109,9 @@ They are **equivalent**: if one is violated so is the other.
 > [!intuition] Carnot is the speed limit
 > No engine between two reservoirs beats a reversible one, and all reversible engines have the same efficiency $1-T_c/T_h$, independent of the working substance. A 500 K to 300 K engine can never exceed 40 %.
 
-A **reversible** process can be run backward in time by reversing its inputs and outputs (the thermodynamic analogue of frictionless motion). Reversibility implies equilibrium at each stage, so a reversible process is quasi-static; the converse is false (friction dissipates even in a slow process). An engine that **runs in a cycle** returns to its initial internal state.
+- A **reversible** process can be run backward in time by reversing its inputs and outputs (the thermodynamic analogue of frictionless motion).
+- Reversibility implies equilibrium at each stage, so a reversible process is quasi-static; the converse is false (friction dissipates even in a slow process).
+- An engine that **runs in a cycle** returns to its initial internal state.
 
 > [!key] Carnot engine
 > A **Carnot engine** is any engine that is reversible, runs in a cycle, and exchanges heat only at **two temperatures**, a source $T_H$ and a sink $T_C$.
@@ -137,7 +155,9 @@ Since the maximum efficiency depends only on the two temperatures and **not on t
 All thermodynamic temperatures are **positive**: by $Q_C/Q_H=T_C/T_H$ the heat extracted at $T$ is proportional to $T$. If a **negative** temperature existed, an engine between it and a positive one would extract heat from **both** reservoirs and convert the sum entirely to work, violating Kelvin.
 
 > [!example] Efficiencies and coefficients of performance (🔵)
-> $T_H=500$ K, $T_C=300$ K: $\eta=0.40$; a **Carnot refrigerator** has $\omega=T_C/(T_H-T_C)=1.5$; a **heat pump** delivering heat at $T_H$ has $\mathrm{COP}=T_H/(T_H-T_C)=2.5$ (one joule of work delivers $2.5$ J of heat). A steam power plant at $800$ K and $300$ K has $\eta_{\rm Carnot}=0.625$ (real plants $\approx0.33$–$0.40$). A crude bound for an engine run by the solar-driven temperature difference between Earth's surface ($\approx288$ K) and its emission level ($\approx255$ K): $\eta<1-255/288=0.115$; the real atmospheric heat engine is far less efficient (an upper bound only, not a model).
+> - $T_H=500$ K, $T_C=300$ K: $\eta=0.40$; a **Carnot refrigerator** has $\omega=T_C/(T_H-T_C)=1.5$; a **heat pump** delivering heat at $T_H$ has $\mathrm{COP}=T_H/(T_H-T_C)=2.5$ (one joule of work delivers $2.5$ J of heat).
+> - A steam power plant at $800$ K and $300$ K has $\eta_{\rm Carnot}=0.625$ (real plants $\approx0.33$–$0.40$).
+> - A crude bound for an engine run by the solar-driven temperature difference between Earth's surface ($\approx288$ K) and its emission level ($\approx255$ K): $\eta<1-255/288=0.115$; the real atmospheric heat engine is far less efficient (an upper bound only, not a model).
 
 ## 5. Clausius's theorem and entropy
 <span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=3|Arijit, Kardar p. 3]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Bhagwat.pdf#page=1|Bhagwat, p. 1]]*
@@ -149,7 +169,10 @@ All thermodynamic temperatures are **positive**: by $Q_C/Q_H=T_C/T_H$ the heat e
 > For **any** cyclic transformation (reversible or not), $\displaystyle\oint\frac{\bar\mathrm dQ}T\le0$, where $\bar\mathrm dQ$ is the heat supplied to the system at temperature $T$ (the temperature at the boundary where the heat enters).
 
 > [!proof] Proof sketch (L2)
-> Divide the cycle into infinitesimal steps in which the system receives $\bar\mathrm dQ$ and $\bar\mathrm dW$ (it need not be in equilibrium). Connect each heat exchange to a Carnot engine whose other port is a fixed reservoir at $T_0$. To deliver $\bar\mathrm dQ$ at $T$ the engine takes $\bar\mathrm dQ_R=T_0\,\bar\mathrm dQ/T$ from the reservoir. After one cycle system and engines return to their states; the net effect is heat $Q_R=\oint\bar\mathrm dQ_R$ extracted from one reservoir and converted to work. By Kelvin, $Q_R\le0$, so $T_0\oint\bar\mathrm dQ/T\le0$.
+> - Divide the cycle into infinitesimal steps in which the system receives $\bar\mathrm dQ$ and $\bar\mathrm dW$ (it need not be in equilibrium).
+> - Connect each heat exchange to a Carnot engine whose other port is a fixed reservoir at $T_0$. To deliver $\bar\mathrm dQ$ at $T$ the engine takes $\bar\mathrm dQ_R=T_0\,\bar\mathrm dQ/T$ from the reservoir.
+> - After one cycle system and engines return to their states; the net effect is heat $Q_R=\oint\bar\mathrm dQ_R$ extracted from one reservoir and converted to work.
+> - By Kelvin, $Q_R\le0$, so $T_0\oint\bar\mathrm dQ/T\le0$.
 
 **Consequences.**
 1. For a **reversible** cycle $\oint\bar\mathrm dQ_{\rm rev}/T=0$ (run it backward: both $\ge0$ and $\le0$). Hence $\int_A^B\bar\mathrm dQ_{\rm rev}/T$ is **path-independent**.
@@ -178,7 +201,8 @@ a relation between state functions that holds **generally** (not just for revers
 <span class="scope-extra-beyond">extra · beyond</span> *and the statement at the end of [[1a131e225246d9749a298f49675c5fe5_MIT8_333F13_Lec2.pdf#page=4|L2 §I.F]]; the microscopic definition is in [[97dcd8dee3d3301cd7c27745b17b10b5_MIT8_333F13_Lec4.pdf#page=5|L4 §I.J]]*
 
 > [!intuition] Why time has a direction
-> Entropy counts microstates. The macrostate with overwhelmingly more microstates is the one you will find; the reverse path is not forbidden, just absurdly unlikely. That is the arrow of time.
+> - Entropy counts microstates. The macrostate with overwhelmingly more microstates is the one you will find; the reverse path is not forbidden, just absurdly unlikely.
+> - That is the arrow of time.
 
 **Lost work.** In the heat-flow example the 1000 J flowing from 500 K to 300 K could, through a reversible engine, have delivered $W_{\max}=1000(1-300/500)=400$ J. By letting the heat flow irreversibly that work is **lost**, and $T_C\,\Delta S_{\rm gen}=300\times1.333=400$ J: the lost work equals the sink temperature times the entropy generated (a general result, the Gouy-Stodola theorem). Entropy generation measures irreversibility.
 
@@ -202,10 +226,13 @@ a relation between state functions that holds **generally** (not just for revers
 ## Quality of heat and entropy transferred
 <span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Bhagwat.pdf#page=1|Bhagwat, p. 1]]*
 
-For a heat engine between fixed reservoirs, $\eta=1-Q_c/Q_h\le1-T_c/T_h$ using positive heat magnitudes. Equivalently $Q_c/T_c\ge Q_h/T_h$. For a given $Q_h$ and sink temperature, hotter heat carries less entropy per joule, and the minimum reject heat is lower. See [[Quality of Heat]].
+- For a heat engine between fixed reservoirs, $\eta=1-Q_c/Q_h\le1-T_c/T_h$ using positive heat magnitudes. Equivalently $Q_c/T_c\ge Q_h/T_h$.
+- For a given $Q_h$ and sink temperature, hotter heat carries less entropy per joule, and the minimum reject heat is lower.
+- See [[Quality of Heat]].
 
 > [!verify] Entropy generation in a working engine
-> The notebook wording suggests that work production requires entropy generation. A reversible engine produces $Q_h(1-T_c/T_h)$ of work with zero entropy generation. An irreversible engine rejects additional heat $T_cS_{\rm gen}$ for the same input.
+> - The notebook wording suggests that work production requires entropy generation. A reversible engine produces $Q_h(1-T_c/T_h)$ of work with zero entropy generation.
+> - An irreversible engine rejects additional heat $T_cS_{\rm gen}$ for the same input.
 
 ## Map of this chapter
 > [!connection] How TH04 connects

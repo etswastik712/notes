@@ -19,7 +19,8 @@ tags: [subject/eco-evo, type/practice, taught, extra/beyond, src/exam-paper, sta
 > - [[BI2113_midsem_22.pdf]]: **mid-sem**, 28 Sep 2022, 120 min, 40 marks, 12 questions;
 > - [[BI2113_endsem_22.pdf]]: **end-sem**, 30 Nov 2022, 40 marks, 13 questions. The header still reads "Mid-Semester".
 >
-> The course's instruction: about 2 sentences per mark. No keys: solutions mine. Numbers: `scripts/ee_qp_archive_numbers.py`. The 2022 course had lectures on **ageing** and some evolution topics that this year's slides do not cover; those answers are marked as general knowledge.
+> - The course's instruction: about 2 sentences per mark. No keys: solutions mine. Numbers: `scripts/ee_qp_archive_numbers.py`.
+> - The 2022 course had lectures on **ageing** and some evolution topics that this year's slides do not cover; those answers are marked as general knowledge.
 
 ## Mid-semester (28 Sep 2022)
 
@@ -40,7 +41,9 @@ tags: [subject/eco-evo, type/practice, taught, extra/beyond, src/exam-paper, sta
 > [!question] Q3 (2) · If a prey trait helps individuals avoid detection by predators, can we assume it is a product of coevolution between the two?
 
 > [!solution]- Solution ([[Crypsis]], [[EE05 Predation]])
-> **No.** Coevolution needs *reciprocal* change: the prey trait evolved in response to *this* predator, and the predator evolved in response. The trait may have evolved against other predators, as an exaptation for something else (thermoregulation, mating), or in response to the predator without any counter-adaptation. Showing coevolution needs evidence of reciprocal selection and change in both lineages.
+> - **No.** Coevolution needs *reciprocal* change: the prey trait evolved in response to *this* predator, and the predator evolved in response.
+> - The trait may have evolved against other predators, as an exaptation for something else (thermoregulation, mating), or in response to the predator without any counter-adaptation.
+> - Showing coevolution needs evidence of reciprocal selection and change in both lineages.
 
 > [!question] Q4 (2) · When might many individuals in the young age classes (a broad-based population pyramid) *not* indicate a growing population?
 
@@ -54,7 +57,9 @@ tags: [subject/eco-evo, type/practice, taught, extra/beyond, src/exam-paper, sta
 > [!question] Q5 (2) · Why are the physiological effects of very low temperatures often similar to those of drought and salinity?
 
 > [!solution]- Solution ([[EE02 Structured Population Models]] temperature reading)
-> Freezing turns tissue water into ice, which removes liquid water from cells. The cells are **dehydrated** and their solutes concentrated: exactly what drought (water loss) and salinity (osmotic withdrawal of water) do. So the protective responses overlap: compatible solutes and antifreezes, membrane changes. (Begon et al.'s temperature reading; [!verify] not re-read this session.)
+> - Freezing turns tissue water into ice, which removes liquid water from cells.
+> - The cells are **dehydrated** and their solutes concentrated: exactly what drought (water loss) and salinity (osmotic withdrawal of water) do.
+> - So the protective responses overlap: compatible solutes and antifreezes, membrane changes. (Begon et al.'s temperature reading; [!verify] not re-read this session.)
 
 > [!question] Q6 (2) · Two ways an insect can raise its body temperature.
 
@@ -73,7 +78,8 @@ tags: [subject/eco-evo, type/practice, taught, extra/beyond, src/exam-paper, sta
 > [!question] Q8 (3) · Continuous logistic $dN/dt=rN(1-N/K)$. Scientist A: max $dN/dt$ depends only on $r$. Scientist B: only on $K$. Who is right? (Not $dN/Ndt$.)
 
 > [!solution]- Solution ([[Logistic Growth]])
-> **Neither.** $dN/dt$ is maximal at $N=K/2$, where it equals $rK/4$. It depends on **both** $r$ and $K$ (doubling either doubles it). Only the *per-capita* maximum, $r$ at $N\to0$, depends on $r$ alone.
+> - **Neither.** $dN/dt$ is maximal at $N=K/2$, where it equals $rK/4$. It depends on **both** $r$ and $K$ (doubling either doubles it).
+> - Only the *per-capita* maximum, $r$ at $N\to0$, depends on $r$ alone.
 
 > [!question] Q9 (2 + 1) · Kerala birds: chicks cannot breed in year 1 but all survive to age 1; then they produce 2 offspring a year in that year and the next, 1 in the year after, none after. Annual mortality 60 % in years 2 and 3, 70 % in year 4; none survive beyond year 5. After the 2018 floods: 10 newborns, 5 one-year-olds, 3 two-year-olds. (a) The Leslie matrix. (b) Numbers after one year (no lattice effect).
 
@@ -123,7 +129,8 @@ tags: [subject/eco-evo, type/practice, taught, extra/beyond, src/exam-paper, sta
 > [!question] Q2 (2) · Many birds live longer than mammals of similar size. Evidence against which theory of ageing?
 
 > [!solution]- Solution
-> The **rate-of-living (metabolic) theory**: lifespan is inversely related to metabolic rate, as if each organism had a fixed energy budget. Birds have *higher* metabolic rates and body temperatures than same-sized mammals, yet live 2–3× longer. Evolutionary theory explains it: flight lowers extrinsic mortality, so selection maintains late-life fitness. (General knowledge.)
+> - The **rate-of-living (metabolic) theory**: lifespan is inversely related to metabolic rate, as if each organism had a fixed energy budget.
+> - Birds have *higher* metabolic rates and body temperatures than same-sized mammals, yet live 2–3× longer. Evolutionary theory explains it: flight lowers extrinsic mortality, so selection maintains late-life fitness. (General knowledge.)
 
 > [!question] Q3 (2) · Four assumptions of the Hardy–Weinberg equilibrium.
 
@@ -133,12 +140,14 @@ tags: [subject/eco-evo, type/practice, taught, extra/beyond, src/exam-paper, sta
 > [!question] Q4 (2) · Obesity varies a lot, and obese children often have obese parents. Are these enough to say selection for obesity would succeed?
 
 > [!solution]- Solution ([[Heritability]], [[Natural Selection]])
-> **No.** Selection needs (i) variation, (ii) **heritable** variation and (iii) **differential fitness**. Parent–offspring resemblance can come from a *shared environment* (diet, habits), not genes, so heritability is not shown. And nothing shows that obese people leave **more offspring**. The response to selection is $R=h^2S$; both $h^2$ and $S$ are unknown.
+> - **No.** Selection needs (i) variation, (ii) **heritable** variation and (iii) **differential fitness**. Parent–offspring resemblance can come from a *shared environment* (diet, habits), not genes, so heritability is not shown.
+> - And nothing shows that obese people leave **more offspring**. The response to selection is $R=h^2S$; both $h^2$ and $S$ are unknown.
 
 > [!question] Q5 (2) · Natural selection acts on individuals, yet it is populations that evolve. Justify.
 
 > [!solution]- Solution ([[Population Thinking]], [[Natural Selection]])
-> An individual's genotype is fixed for life: it survives and reproduces more or less, but it does not change. Evolution is a **change in allele or genotype frequencies across generations**, a property of a population. Selection sorts individuals, and the population's composition shifts as a result.
+> - An individual's genotype is fixed for life: it survives and reproduces more or less, but it does not change. Evolution is a **change in allele or genotype frequencies across generations**, a property of a population.
+> - Selection sorts individuals, and the population's composition shifts as a result.
 
 > [!question] Q6 (2) · 1 locus, 2 alleles, HWE: recessive homozygotes are twice as common as heterozygotes. Frequency of the recessive allele?
 
@@ -148,7 +157,9 @@ tags: [subject/eco-evo, type/practice, taught, extra/beyond, src/exam-paper, sta
 > [!question] Q7 (2) · Wild rabbits bred in a zoo for several generations: will captive populations age faster or slower than the wild ancestors?
 
 > [!solution]- Solution ([[Natural Selection]])
-> **Slower**, by evolutionary theory. Captivity removes predators and disease (low extrinsic mortality), so more individuals reach old age and breed then. Selection on late-life survival and fecundity strengthens: late-acting deleterious alleles are purged, and late fitness is favoured over early. This is the logic of the delayed-reproduction experiments in *Drosophila*. Caveat: if the zoo breeds only young animals, the opposite. (General knowledge.)
+> - **Slower**, by evolutionary theory. Captivity removes predators and disease (low extrinsic mortality), so more individuals reach old age and breed then.
+> - Selection on late-life survival and fecundity strengthens: late-acting deleterious alleles are purged, and late fitness is favoured over early.
+> - This is the logic of the delayed-reproduction experiments in *Drosophila*. Caveat: if the zoo breeds only young animals, the opposite. (General knowledge.)
 
 > [!question] Q8 (1 + 1) · Grasses A and B coexist on the lawns in front of LHC. They produce 100 and 50 seeds per reproductive bout, need at least 200 and 100 g m⁻³ nitrogen respectively, and neither is toxic. Planted in equal proportions, no fertiliser after funds run out, no other species invading, both fast growers but slow reproducers. Which wins, and which principle? (Not Lotka–Volterra.)
 
@@ -158,7 +169,8 @@ tags: [subject/eco-evo, type/practice, taught, extra/beyond, src/exam-paper, sta
 > [!question] Q9 (2) · The Serengeti's millions of wildebeest eat enormous amounts of plant material, yet they increase its vegetation cover. How?
 
 > [!solution]- Solution ([[EE01 Introduction to Biology and Ecological Thinking]] §2.4, [[Serengeti Wildebeest Migration]])
-> **Grazing reduces fire.** When rinderpest was eradicated, wildebeest numbers rose. Their grazing removes the dry grass that fuels fires, so **less area burns and tree seedlings survive**: tree cover recovers. Grazing also keeps grass short and nutritious (grazing lawns), and dung and urine return nutrients, stimulating regrowth.
+> - **Grazing reduces fire.** When rinderpest was eradicated, wildebeest numbers rose. Their grazing removes the dry grass that fuels fires, so **less area burns and tree seedlings survive**: tree cover recovers.
+> - Grazing also keeps grass short and nutritious (grazing lawns), and dung and urine return nutrients, stimulating regrowth.
 
 > [!question] Q10 (3) · Alcohol tolerance by a dominant allele (AA and Aa tolerant), HWE, 60 % tolerant. Fraction of homozygotes among the tolerant flies?
 
@@ -168,7 +180,9 @@ tags: [subject/eco-evo, type/practice, taught, extra/beyond, src/exam-paper, sta
 > [!question] Q11 (3) · Plant A's seeds are wind-dispersed; plant B's are dispersed by herbivores that eat them. Predict number, size and form of the seeds.
 
 > [!solution]- Solution
-> **A (wind):** **many, small, light** seeds with **wings, plumes or hairs** (high surface area to volume) to stay aloft; few reserves each. **B (herbivore):** **fewer, larger** seeds with **hard, resistant coats** to survive chewing and digestion (often needing gut passage to germinate), inside a **fleshy, nutritious, attractive fruit** as the reward. The trade-off is seed number against seed size.
+> - **A (wind):** **many, small, light** seeds with **wings, plumes or hairs** (high surface area to volume) to stay aloft; few reserves each.
+> - **B (herbivore):** **fewer, larger** seeds with **hard, resistant coats** to survive chewing and digestion (often needing gut passage to germinate), inside a **fleshy, nutritious, attractive fruit** as the reward.
+> - The trade-off is seed number against seed size.
 
 > [!question] Q12 (3) · Three factors that determine the trophic condition of a lake.
 

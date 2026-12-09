@@ -19,7 +19,8 @@ tags: [subject/thermo, type/concept, src/book, src/own-notes, status/draft]
 > A region of a big gas or a surface in contact with a vapour: it borrows both energy and particles, paying $E-\mu N$.
 
 > [!example] Numbers (recomputed)
-> $\langle N\rangle=3$: $P(0)=0.050$, $\sigma/\langle N\rangle=0.58$. Water at 20 °C: $\mathrm{Var}N/\langle N\rangle=0.062$. Energy variance of the ideal gas: $\tfrac{15}4N(kT)^2$ (canonical $\tfrac32N(kT)^2$).
+> - $\langle N\rangle=3$: $P(0)=0.050$, $\sigma/\langle N\rangle=0.58$. Water at 20 °C: $\mathrm{Var}N/\langle N\rangle=0.062$.
+> - Energy variance of the ideal gas: $\tfrac{15}4N(kT)^2$ (canonical $\tfrac32N(kT)^2$).
 
 Used in: [[SM05 The Grand Canonical Ensemble and Chemical Equilibrium]]. Related: [[Grand Potential]] · [[Chemical Potential]] · [[Fugacity]] · [[Number Fluctuations]] · [[Canonical Ensemble]] · [[Equivalence of Ensembles]].
 

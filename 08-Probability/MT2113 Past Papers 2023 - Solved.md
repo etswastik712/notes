@@ -47,7 +47,14 @@ tags: [subject/probability, type/practice, taught, extra/beyond, src/exam-paper,
 > [!solution]- Solution ([[PR02 Conditional Probability Bayes Rule and Independence]])
 > (a) $P(R_i)=\tfrac12\cdot\tfrac46+\tfrac12\cdot\tfrac26=\tfrac12$ for every throw $i$.
 > (b) The throws are independent **given the die**, but not unconditionally, because two reds are evidence that die $A$ was chosen.
-> $$P(R_3\mid R_1R_2)=\frac{P(R_1R_2R_3)}{P(R_1R_2)}=\frac{\frac12(\frac23)^3+\frac12(\frac13)^3}{\frac12(\frac23)^2+\frac12(\frac13)^2}=\frac{9/27}{5/9}=\mathbf{\tfrac35}.$$
+> $$
+> \begin{aligned}
+> P(R_3\mid R_1R_2)&=\frac{P(R_1R_2R_3)}{P(R_1R_2)}\\
+> &=\frac{\frac12(\frac23)^3+\frac12(\frac13)^3}{\frac12(\frac23)^2+\frac12(\frac13)^2}\\
+> &=\frac{9/27}{5/9}\\
+> &=\mathbf{\tfrac35}.
+> \end{aligned}
+> $$
 > It is above $\tfrac12$ for exactly that reason: after two reds, $P(A\mid R_1R_2)=\tfrac45$.
 
 > [!question] Q4 · (a) 10 balls into 5 boxes independently, box $i$ with probability $p_i$: expected number of empty boxes. (b) $k$ coupon types with probabilities $p_i$: expected number of distinct types among $n$ coupons.
@@ -83,12 +90,19 @@ tags: [subject/probability, type/practice, taught, extra/beyond, src/exam-paper,
 > [!solution]- Solution ([[PR09 Change of Variables the Multivariate Normal and Products of Uniforms]])
 > $Y=-2X$ is decreasing, maps $(-2,1)$ onto $(-2,4)$, and $X=-Y/2$, $|dx/dy|=\tfrac12$:
 > $$f_Y(y)=f_X(-y/2)\cdot\tfrac12=\frac{y^2/4}{3}\cdot\frac12=\frac{y^2}{24},\qquad-2<y<4,$$
-> and 0 otherwise. Check: $\int_{-2}^4y^2/24\,dy=(64+8)/72=1$.
+> and 0 otherwise.
+>
+> Check:
+>
+> $$
+> \int_{-2}^4y^2/24\,dy=(64+8)/72=1.
+> $$
 
 > [!question] 1(d) · $f(x,y)=\tfrac12$ on $[0,2]\times[0,1]$. Marginals; independent?
 
 > [!solution]- Solution
-> $f_X(x)=\int_0^1\tfrac12dy=\tfrac12$ on $[0,2]$; $f_Y(y)=\int_0^2\tfrac12dx=1$ on $[0,1]$. Since $f_Xf_Y=\tfrac12=f$ everywhere, **independent**. A constant density on a rectangle always factors.
+> - $f_X(x)=\int_0^1\tfrac12dy=\tfrac12$ on $[0,2]$; $f_Y(y)=\int_0^2\tfrac12dx=1$ on $[0,1]$. Since $f_Xf_Y=\tfrac12=f$ everywhere, **independent**.
+> - A constant density on a rectangle always factors.
 
 > [!question] 2 · Announcements form a Poisson process of rate $\lambda$ per day. (a) $P(\text{none in 2 days})$; (b) $P(\ge2\text{ in 4 days})$; (c) density of the gap $T_n$; (d) mean time for 20 announcements.
 

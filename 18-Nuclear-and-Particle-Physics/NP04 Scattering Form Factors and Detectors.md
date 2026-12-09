@@ -22,7 +22,8 @@ tags: [subject/nuclear-particle, type/chapter, extra/book, extra/beyond, src/boo
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
 > [!intuition] Starting point
-> Start with a beam of known particles per area per time, one target and a small detector at a known angle. A cross section assigns an effective area to the events seen in that angular bin. Later, luminosity counts the exposure and efficiency describes the fraction a real apparatus accepts.
+> - Start with a beam of known particles per area per time, one target and a small detector at a known angle. A cross section assigns an effective area to the events seen in that angular bin.
+> - Later, luminosity counts the exposure and efficiency describes the fraction a real apparatus accepts.
 
 > [!key] After this chapter you can
 > - Relate an observed count to a cross section.
@@ -64,7 +65,8 @@ Relativistic electron scattering requires spin and recoil corrections. For finit
 > The absolute value matters because the deflection decreases as $b$ increases.
 
 > [!example] Angular sensitivity before adding finite size · 🔵 Extra beyond
-> Compare equal narrow solid-angle bins about $30^\circ$ and $90^\circ$. In the same ideal Rutherford measurement the ratio is $[\sin 45^\circ/\sin15^\circ]^4\simeq55.7$. Near a forward angle, small acceptance or screening changes have a disproportionate effect on the count.
+> - Compare equal narrow solid-angle bins about $30^\circ$ and $90^\circ$. In the same ideal Rutherford measurement the ratio is $[\sin 45^\circ/\sin15^\circ]^4\simeq55.7$.
+> - Near a forward angle, small acceptance or screening changes have a disproportionate effect on the count.
 
 > [!pitfall] Solid angle is an area on a unit sphere
 > Equal intervals of polar angle generally do not have equal solid angle. An angular histogram in $\theta$ has a different Jacobian from one in $\cos\theta$, and neither should be compared directly with $d\sigma/d\Omega$ without stating the bin geometry.
@@ -77,7 +79,8 @@ Relativistic electron scattering requires spin and recoil corrections. For finit
 > For nonrelativistic elastic scattering by a repulsive point Coulomb potential, the cross section per solid angle is proportional to the inverse fourth power of the half-angle sine.
 
 > [!intuition] Which assumption fails first?
-> Far from a real neutral atom its electrons screen the nuclear charge, so extending the unscreened law to arbitrarily small angles overcounts gently deflected particles. Close enough to probe a charge distribution, the point-field assumption fails instead. That latter departure contains information on size.
+> - Far from a real neutral atom its electrons screen the nuclear charge, so extending the unscreened law to arbitrarily small angles overcounts gently deflected particles.
+> - Close enough to probe a charge distribution, the point-field assumption fails instead. That latter departure contains information on size.
 
 > [!derivation]+ Derivation · Rutherford's angular law
 >
@@ -91,15 +94,27 @@ Relativistic electron scattering requires spin and recoil corrections. For finit
 >
 > **2. Fix the orbit using energy and angular momentum.**
 >
-> Primes denote differentiation with respect to polar angle, chosen to vanish at closest approach. There $\dot r=0$. Substitute $u(0)$ in $E=L^2u(0)^2/(2\mu)+Ku(0)$ to obtain $e^2=1+2EL^2/(\mu K^2)=1+(2Eb/K)^2$. Far away $u=0$, hence $\cos\phi_\infty=1/e$.
+> - Primes denote differentiation with respect to polar angle, chosen to vanish at closest approach. There $\dot r=0$.
+> - Substitute $u(0)$ in $E=L^2u(0)^2/(2\mu)+Ku(0)$ to obtain
+>
+>   $$
+>   \begin{aligned}
+>   e^2&=1+2EL^2/(\mu K^2)\\
+>   &=1+(2Eb/K)^2
+>   \end{aligned}.
+>   $$
+> - Far away $u=0$, hence $\cos\phi_\infty=1/e$.
 >
 > **3. Relate the two asymptotes to the deflection.**
 >
-> The incoming velocity points *inward* along the first asymptote and the outgoing velocity points outward along the second. Their deflection is $\theta=\pi-2\phi_\infty$. Consequently $\cot(\theta/2)=\sqrt{e^2-1}=2Eb/K$.
+> - The incoming velocity points *inward* along the first asymptote and the outgoing velocity points outward along the second.
+> - Their deflection is $\theta=\pi-2\phi_\infty$. Consequently $\cot(\theta/2)=\sqrt{e^2-1}=2Eb/K$.
 >
 > **4. Convert beam area into solid angle.**
 >
-> The annulus $2\pi b\,|db|$ maps into the ring $2\pi\sin\theta\,|d\theta|$. Divide the two and insert $b=(K/2E)\cot(\theta/2)$. Its derivative is $-(K/4E)\csc^2(\theta/2)$. Using $\sin\theta=2\sin(\theta/2)\cos(\theta/2)$ yields $d\sigma/d\Omega=(K/4E)^2\csc^4(\theta/2)$. A head-on orbit has $b=0$ and reverses. Very large $b$ gives tiny deflection, explaining why the small-angle rate is so large.
+> - The annulus $2\pi b\,|db|$ maps into the ring $2\pi\sin\theta\,|d\theta|$. Divide the two and insert $b=(K/2E)\cot(\theta/2)$.
+> - Its derivative is $-(K/4E)\csc^2(\theta/2)$. Using $\sin\theta=2\sin(\theta/2)\cos(\theta/2)$ yields $d\sigma/d\Omega=(K/4E)^2\csc^4(\theta/2)$.
+> - A head-on orbit has $b=0$ and reverses. Very large $b$ gives tiny deflection, explaining why the small-angle rate is so large.
 
 > [!derivation] Derivation
 > **1.** Spin-dependent electron scattering and the nuclear magnetic current require quantum amplitudes. Their full relativistic tensor calculation is outside the classical orbit proof.
@@ -110,10 +125,14 @@ Relativistic electron scattering requires spin and recoil corrections. For finit
 
 <span class="scope-extra-book">extra · book</span> *Krane chs. 3, 7, 11; Griffiths ch. 6 and §8.2*
 
-In the single-scattering Born approximation, the amplitude for a normalised charge density factors into a pointlike amplitude and $F(\mathbf q)=\int d^3r\,\rho(\mathbf r)e^{i\mathbf q\cdot\mathbf r}$ in natural units. A central density gives $F(q)=4\pi\int dr\,r^2\rho(r)\sin(qr)/(qr)$. Expanding the sine yields $F(q)=1-q^2\langle r^2\rangle/6+\cdots$. The measured spatial size appears as a slope at small momentum transfer. A uniform sphere of radius $R$ gives $F(q)=3[\sin(qR)-qR\cos(qR)]/(qR)^3$. This is an illustrative static model. A proton at relativistic momentum transfer needs multiple form factors and inelastic channels beyond that model.
+- In the single-scattering Born approximation, the amplitude for a normalised charge density factors into a pointlike amplitude and $F(\mathbf q)=\int d^3r\,\rho(\mathbf r)e^{i\mathbf q\cdot\mathbf r}$ in natural units.
+- A central density gives $F(q)=4\pi\int dr\,r^2\rho(r)\sin(qr)/(qr)$. Expanding the sine yields $F(q)=1-q^2\langle r^2\rangle/6+\cdots$.
+- The measured spatial size appears as a slope at small momentum transfer. A uniform sphere of radius $R$ gives $F(q)=3[\sin(qR)-qR\cos(qR)]/(qR)^3$.
+- This is an illustrative static model. A proton at relativistic momentum transfer needs multiple form factors and inelastic channels beyond that model.
 
 > [!intuition] Different parts of the charge distribution scatter with different phases
-> A very long wavelength adds all contributions in phase and sees the total charge. At shorter wavelength contributions at separated locations cancel in some directions. The minima reveal the spatial scale.
+> - A very long wavelength adds all contributions in phase and sees the total charge. At shorter wavelength contributions at separated locations cancel in some directions.
+> - The minima reveal the spatial scale.
 
 > [!example] Low-momentum size · 🔵 Extra beyond
 > For $r_{\rm rms}=3\,\mathrm{fm}$ and $q=0.10\,\mathrm{fm^{-1}}$, the leading estimate is $F=0.985$ and the cross-section ratio is approximately $|F|^2=0.970$. Recoil and model corrections are separate.
@@ -137,18 +156,23 @@ In the single-scattering Born approximation, the amplitude for a normalised char
 > **2.** The inference is a model comparison. A diffuse interface changes the zeros and slopes.
 
 > [!intuition] A minimum is a cancellation
-> Different regions of the target contribute with different phases. A small amplitude near that angle does not imply that little charge is present. It implies that the phase-weighted contributions approximately cancel.
+> - Different regions of the target contribute with different phases. A small amplitude near that angle does not imply that little charge is present.
+> - It implies that the phase-weighted contributions approximately cancel.
 
 ## Reconstruct a real measurement
 
 <span class="scope-extra-book">extra · book</span> *Krane chs. 3, 7, 11; Griffiths ch. 6 and §8.2*
 
-Tracking in a magnetic field measures curvature, so $p_T[\mathrm{GeV}]\simeq0.300|q/e|B[\mathrm T]r[\mathrm m]$ for uniform perpendicular field. A calorimeter samples deposited energy. Scintillation converts deposited energy to light; semiconductors collect electron–hole pairs. Time-of-flight, energy loss and shower shape help identify particles. A detector uses calibration and acceptance corrections to map those signals to physics observables.
+- Tracking in a magnetic field measures curvature, so $p_T[\mathrm{GeV}]\simeq0.300|q/e|B[\mathrm T]r[\mathrm m]$ for uniform perpendicular field.
+- A calorimeter samples deposited energy. Scintillation converts deposited energy to light; semiconductors collect electron–hole pairs.
+- Time-of-flight, energy loss and shower shape help identify particles. A detector uses calibration and acceptance corrections to map those signals to physics observables.
 
-With integrated luminosity $L_{\rm int}$, efficiency $\varepsilon$, background estimate $B$ and event count $N$, a simple estimate is $\sigma=(N-B)/(L_{\rm int}\varepsilon)$ for the stated fiducial selection. A Poisson count has standard deviation $\sqrt{\mu}$ for expected count $\mu$. Treat background, efficiency and luminosity uncertainties separately when constructing an inference.
+- With integrated luminosity $L_{\rm int}$, efficiency $\varepsilon$, background estimate $B$ and event count $N$, a simple estimate is $\sigma=(N-B)/(L_{\rm int}\varepsilon)$ for the stated fiducial selection.
+- A Poisson count has standard deviation $\sqrt{\mu}$ for expected count $\mu$. Treat background, efficiency and luminosity uncertainties separately when constructing an inference.
 
 > [!example] A narrow bin · 🔵 Extra beyond
-> For $N=100$, known $B=20$, $\varepsilon=0.8$ and $L_{\rm int}=10\,\mathrm{pb^{-1}}$, the estimate is $10\,\mathrm{pb}$. Its approximate counting-only standard error is $\sqrt{100}/8=1.25\,\mathrm{pb}$. A less well known background adds uncertainty.
+> - For $N=100$, known $B=20$, $\varepsilon=0.8$ and $L_{\rm int}=10\,\mathrm{pb^{-1}}$, the estimate is $10\,\mathrm{pb}$.
+> - Its approximate counting-only standard error is $\sqrt{100}/8=1.25\,\mathrm{pb}$. A less well known background adds uncertainty.
 
 
 ![[fig_np04_form.png|650]]
@@ -168,7 +192,11 @@ With integrated luminosity $L_{\rm int}$, efficiency $\varepsilon$, background e
 
 ### Join independent checks of detector response
 
-In a uniform magnetic field, curvature measures charge times field divided by transverse momentum because the transverse Lorentz force bends the momentum direction. The sign of curvature gives the sign of charge when the field and flight direction are known. A calorimeter instead sees how a particle transfers energy to matter. A charged curved track with electromagnetic energy deposition is a different signature from a neutral shower with no charged track upstream. A detector can compare redundant measurements to estimate efficiency, calibrate a scale or diagnose backgrounds. Unfolding a steep distribution also needs a model of event migration between measured and true bins.
+- In a uniform magnetic field, curvature measures charge times field divided by transverse momentum because the transverse Lorentz force bends the momentum direction.
+- The sign of curvature gives the sign of charge when the field and flight direction are known. A calorimeter instead sees how a particle transfers energy to matter.
+- A charged curved track with electromagnetic energy deposition is a different signature from a neutral shower with no charged track upstream.
+- A detector can compare redundant measurements to estimate efficiency, calibrate a scale or diagnose backgrounds.
+- Unfolding a steep distribution also needs a model of event migration between measured and true bins.
 
 > [!connection] Experimental layers carried forward
 > [[NP06 QCD Phenomenology and Partons]] interprets patterns at large momentum transfer, where more final states can contribute than an elastic form factor alone describes. [[NP08 The Standard Model in Measurements]] carries the same acceptance and counting issues to resonance channels.
@@ -189,24 +217,37 @@ In a uniform magnetic field, curvature measures charge times field divided by tr
 > **5.** The line slope measures $G_E^2$ and the intercept measures $\tau G_M^2$. A single bin cannot determine both terms independently.
 
 > [!example] Fit a reduced two-point example · 🔵 Extra beyond
-> An idealised fixed-$Q^2$ scan gives $\sigma_R=0.50$ at $\varepsilon=0.25$ and $0.70$ at $\varepsilon=0.75$. Its slope is $0.40$ and intercept $0.40$. If $\tau=0.20$, then $G_E^2=0.40$ and $G_M^2=2.0$. Squared form factors do not settle the individual signs by themselves. Precision analyses account for radiative effects and the validity of the one-photon approximation.
+> - An idealised fixed-$Q^2$ scan gives $\sigma_R=0.50$ at $\varepsilon=0.25$ and $0.70$ at $\varepsilon=0.75$. Its slope is $0.40$ and intercept $0.40$.
+> - If $\tau=0.20$, then $G_E^2=0.40$ and $G_M^2=2.0$. Squared form factors do not settle the individual signs by themselves.
+> - Precision analyses account for radiative effects and the validity of the one-photon approximation.
 
 > [!intuition] Vary how the probe weights two contributions
-> Holding $Q^2$ fixed makes the form factors constant in the scan. Changing the kinematic coefficient weights electric and magnetic components differently. This is the same logic as finding a line’s slope and intercept from repeated observations, rather than assigning one measurement to one source.
+> - Holding $Q^2$ fixed makes the form factors constant in the scan. Changing the kinematic coefficient weights electric and magnetic components differently.
+> - This is the same logic as finding a line’s slope and intercept from repeated observations, rather than assigning one measurement to one source.
 
 ### How to turn an axial slope into a radius with stated assumptions
 
 <span class="scope-extra-beyond">extra · beyond</span> *Worked inference from illustrative form-factor values*
 
-Electron scattering probes the electromagnetic current. The weak charged current has an additional axial part. For an on-shell nucleon its axial matrix element contains $\bar u'\gamma^\mu\gamma^5 u\,G_A(Q^2)$ and a separate induced-pseudoscalar structure proportional to $q^\mu\gamma^5$. The spinor factors carry the symmetry and kinematics. The scalar function $G_A$ contains information about the target. Use $Q^2=-q^2>0$. A sign convention for the overall axial current cancels in the normalised ratio $F_A=G_A(Q^2)/G_A(0)$.
+- Electron scattering probes the electromagnetic current. The weak charged current has an additional axial part.
+- For an on-shell nucleon its axial matrix element contains $\bar u'\gamma^\mu\gamma^5 u\,G_A(Q^2)$ and a separate induced-pseudoscalar structure proportional to $q^\mu\gamma^5$.
+- The spinor factors carry the symmetry and kinematics. The scalar function $G_A$ contains information about the target.
+- Use $Q^2=-q^2>0$. A sign convention for the overall axial current cancels in the normalised ratio $F_A=G_A(Q^2)/G_A(0)$.
 
 > [!definition] Definition
-> Define the squared axial radius by the small-$Q^2$ slope, $r_A^2=-6\,dF_A/dQ^2|_0$ in natural units. The factor six matches the spherical form-factor expansion earlier in the chapter: angular averaging $(\mathbf q\cdot\mathbf r)^2/2$ gives $q^2r^2/6$. For a relativistic nucleon the slope is the operative definition. Interpreting it as a literal static three-dimensional density requires more assumptions.
+> - Define the squared axial radius by the small-$Q^2$ slope, $r_A^2=-6\,dF_A/dQ^2|_0$ in natural units.
+> - The factor six matches the spherical form-factor expansion earlier in the chapter: angular averaging $(\mathbf q\cdot\mathbf r)^2/2$ gives $q^2r^2/6$.
+> - For a relativistic nucleon the slope is the operative definition. Interpreting it as a literal static three-dimensional density requires more assumptions.
 
-Suppose an analysis has already separated the axial response from the other weak and vector terms and reports $F_A(0.10\,\mathrm{GeV}^2)=0.8264$. As a model impose a dipole shape $F_A=(1+Q^2/M_A^2)^{-2}$. Taking the inverse square root linearises it, giving $M_A^2=Q^2/(F_A^{-1/2}-1)\simeq1.00\,\mathrm{GeV}^2$. Differentiating the model at zero yields $r_A^2=12/M_A^2$. Multiply $r_A$ by $\hbar c=0.19733\,\mathrm{GeV\,fm}$ to obtain $r_A\simeq0.684$ fm. As a check, that model predicts $F_A(0.20\,\mathrm{GeV}^2)\simeq0.6944$.
+- Suppose an analysis has already separated the axial response from the other weak and vector terms and reports $F_A(0.10\,\mathrm{GeV}^2)=0.8264$.
+- As a model impose a dipole shape $F_A=(1+Q^2/M_A^2)^{-2}$. Taking the inverse square root linearises it, giving $M_A^2=Q^2/(F_A^{-1/2}-1)\simeq1.00\,\mathrm{GeV}^2$.
+- Differentiating the model at zero yields $r_A^2=12/M_A^2$. Multiply $r_A$ by $\hbar c=0.19733\,\mathrm{GeV\,fm}$ to obtain $r_A\simeq0.684$ fm.
+- As a check, that model predicts $F_A(0.20\,\mathrm{GeV}^2)\simeq0.6944$.
 
 > [!intuition] A single finite-resolution measurement is not a derivative
-> Use the straight secant from the origin to the same first point. It gives $r_A^2\simeq6(1-0.8264)/0.10=10.42\,\mathrm{GeV}^{-2}$, while the dipole gives $12.0\,\mathrm{GeV}^{-2}$. The difference comes from curvature over the measured interval. Extra points close to zero test the extrapolation. Replacing a measured cross section directly by $F_A^2$ would additionally ignore interference and other current components.
+> - Use the straight secant from the origin to the same first point. It gives $r_A^2\simeq6(1-0.8264)/0.10=10.42\,\mathrm{GeV}^{-2}$, while the dipole gives $12.0\,\mathrm{GeV}^{-2}$.
+> - The difference comes from curvature over the measured interval. Extra points close to zero test the extrapolation.
+> - Replacing a measured cross section directly by $F_A^2$ would additionally ignore interference and other current components.
 
 These are constructed values for testing a fit. Extracting an axial radius from neutrinos on a nuclear target also requires nuclear response, flux and detector models, which are outside this single-nucleon illustration.
 
@@ -226,7 +267,8 @@ flowchart LR
 <span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
 
 > [!summary]
-> Cross section is event rate divided by luminosity after response corrections. Form factors expose finite size. Detector signals must be reconstructed and corrected for efficiency, background and resolution.
+> - Cross section is event rate divided by luminosity after response corrections. Form factors expose finite size.
+> - Detector signals must be reconstructed and corrected for efficiency, background and resolution.
 
 ## Practice
 
@@ -243,7 +285,8 @@ flowchart LR
 
 <span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
 
-Two angular bins have equal luminosity and solid angle. After backgrounds they contain $180$ and $80$ events, with efficiencies $0.90$ and $0.50$ respectively. The point-target model predicts cross sections with ratio $2.00$ for bin 1 to bin 2. Find the efficiency-corrected ratio and infer the relative squared form factor if that is the only available correction to the model.
+- Two angular bins have equal luminosity and solid angle. After backgrounds they contain $180$ and $80$ events, with efficiencies $0.90$ and $0.50$ respectively.
+- The point-target model predicts cross sections with ratio $2.00$ for bin 1 to bin 2. Find the efficiency-corrected ratio and infer the relative squared form factor if that is the only available correction to the model.
 
 > [!solution]- Worked solution
 > 1. Correct each yield separately to get $180/0.90=200$ and $80/0.50=160$. Equal luminosity and solid angle cancel in the ratio, which is $1.25$. The raw ratio would have been $2.25$.

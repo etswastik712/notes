@@ -10,7 +10,8 @@ tags: [subject/foundations, type/concept, src/own-notes, status/draft]
 # Fourier Transform
 
 > [!result] Key facts
-> Vault convention: $\tilde f(k)=\frac1{\sqrt{2\pi}}\int fe^{-ikx}\mathrm dx$, unitary (Plancherel). Rules: shift $\to e^{-ika}$, $f'\to ik\tilde f$, $f*g\to\sqrt{2\pi}\tilde f\tilde g$. Gaussian $\leftrightarrow$ Gaussian.
+> - Vault convention: $\tilde f(k)=\frac1{\sqrt{2\pi}}\int fe^{-ikx}\mathrm dx$, unitary (Plancherel). Rules: shift $\to e^{-ika}$, $f'\to ik\tilde f$, $f*g\to\sqrt{2\pi}\tilde f\tilde g$.
+> - Gaussian $\leftrightarrow$ Gaussian.
 
 > [!intuition] In one picture
 > Rewrites a function of $x$ as a continuum of plane waves $e^{ikx}$; the amplitude per wavenumber is $\tilde f(k)$.

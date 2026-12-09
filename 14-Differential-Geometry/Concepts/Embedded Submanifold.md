@@ -17,12 +17,14 @@ tags: [subject/diff-geometry, type/concept, taught, extra/book, src/lecture-note
 > 🟡 **extra · book:** [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=117|Lee Props. 5.1–5.7, pp. 99–101]].
 
 > [!definition] Definition
-> $S\subseteq M$ with the subspace topology and a smooth structure making $\iota:S\hookrightarrow M$ a smooth embedding. Equivalent: slice charts around every point ([[Slice Chart]]). Examples: open subsets, graphs, slices $M\times\{q\}$, regular level sets, images of embeddings, spheres, $O(n)$, $SL(n)$.
+> - $S\subseteq M$ with the subspace topology and a smooth structure making $\iota:S\hookrightarrow M$ a smooth embedding.
+> - Equivalent: slice charts around every point ([[Slice Chart]]). Examples: open subsets, graphs, slices $M\times\{q\}$, regular level sets, images of embeddings, spheres, $O(n)$, $SL(n)$.
 
 > [!intuition] In one picture
 > A subset that is a manifold in its own right with the inherited topology, sitting inside the big manifold like a flat coordinate plane in suitable coordinates.
 
-Maps into $S$ that are smooth into $M$ are smooth into $S$ (Cor. 5.30); the smooth structure of $S$ is unique (Thm 5.31). Non-examples: figure-eight, cross. Looser notion: [[Immersed Submanifold]].
+- Maps into $S$ that are smooth into $M$ are smooth into $S$ (Cor. 5.30); the smooth structure of $S$ is unique (Thm 5.31).
+- Non-examples: figure-eight, cross. Looser notion: [[Immersed Submanifold]].
 
 Used in: [[DM06 Submanifolds]]. Related: [[Slice Chart]] · [[Regular Level Set Theorem]] · [[Immersed Submanifold]] · [[Smooth Embedding]].
 

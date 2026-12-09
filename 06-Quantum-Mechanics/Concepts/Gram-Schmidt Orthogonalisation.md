@@ -22,7 +22,9 @@ tags: [subject/qm, type/concept, extra/beyond, src/own-notes, status/draft]
 > Take vectors one at a time and subtract the part already covered by the earlier ones.
 
 ## Where it is needed
-Eigenfunctions of different eigenvalues are automatically orthogonal ([[Orthonormality of Eigenfunctions]], Tutorial III Q3), but within a **degenerate** level orthogonality is a choice. Example: on the ring $e^{\pm ik_nx}$ are already orthogonal; $\cos k_nx$ and $\sin k_nx$ are another orthogonal pair in the same eigenspace. In the 3-D oscillator a level of degeneracy $g_N$ needs $g_N$ orthonormal states.
+- Eigenfunctions of different eigenvalues are automatically orthogonal ([[Orthonormality of Eigenfunctions]], Tutorial III Q3), but within a **degenerate** level orthogonality is a choice.
+- Example: on the ring $e^{\pm ik_nx}$ are already orthogonal; $\cos k_nx$ and $\sin k_nx$ are another orthogonal pair in the same eigenspace.
+- In the 3-D oscillator a level of degeneracy $g_N$ needs $g_N$ orthonormal states.
 
 > [!pitfall] Order dependence
 > Different orderings of the $v_k$ give different (equally valid) orthonormal bases.

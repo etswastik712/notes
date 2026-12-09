@@ -21,7 +21,9 @@ tags: [subject/diff-geometry, type/concept, extra/book, src/lecture-notes, src/b
 > [!intuition] In one picture
 > Two vector fields commute when it does not matter in which order you flow along them.
 
-$E=x\partial_x+y\partial_y$ and $R=-y\partial_x+x\partial_y$ commute (dilations and rotations commute); $\partial_x$ and $x\partial_y$ do not. HW9 Q4: $[X,Y]=0\iff\exp tX\exp sY=\exp sY\exp tX$ ([[DM14 One-Parameter Subgroups and the Exponential Map]]). Simultaneous straightening: [[Commuting Frame]].
+- $E=x\partial_x+y\partial_y$ and $R=-y\partial_x+x\partial_y$ commute (dilations and rotations commute); $\partial_x$ and $x\partial_y$ do not.
+- HW9 Q4: $[X,Y]=0\iff\exp tX\exp sY=\exp sY\exp tX$ ([[DM14 One-Parameter Subgroups and the Exponential Map]]).
+- Simultaneous straightening: [[Commuting Frame]].
 
 Used in: [[DM13 Lie Derivatives and Commuting Vector Fields]], [[DM14 One-Parameter Subgroups and the Exponential Map]]. Related: [[Lie Bracket of Vector Fields]] · [[Invariant Vector Field]] · [[Flow of a Vector Field]] · [[Commuting Frame]].
 

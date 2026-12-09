@@ -22,7 +22,15 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 > The host's choice of door carries information because he knows where the prize is.
 
 ## Bayes
-$C_i$ = prize behind door $i$ ($\tfrac13$ each), $H_3$ = host opens door 3. $P[H_3\mid C_1]=\tfrac12$, $P[H_3\mid C_2]=1$, $P[H_3\mid C_3]=0$. So $P[C_2\mid H_3]=\frac{1\cdot\frac13}{\frac12\cdot\frac13+\frac13}=\tfrac23$.
+- $C_i$ = prize behind door $i$ ($\tfrac13$ each), $H_3$ = host opens door 3. $P[H_3\mid C_1]=\tfrac12$, $P[H_3\mid C_2]=1$, $P[H_3\mid C_3]=0$.
+- So
+
+  $$
+  \begin{aligned}
+  P[C_2\mid H_3]&=\frac{1\cdot\frac13}{\frac12\cdot\frac13+\frac13}\\
+  &=\tfrac23
+  \end{aligned}.
+  $$
 
 Simulation of 100,000 plays: switch wins $0.666$. With 100 doors and 98 opened: $0.99$.
 

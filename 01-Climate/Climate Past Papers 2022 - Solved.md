@@ -66,16 +66,25 @@ tags: [subject/climate, type/practice, taught, extra/beyond, src/exam-paper, sta
 > (b) Pressure at the top $=7\times10^7/1000=7.0\times10^4$ Pa; the layer adds $\rho gh=1.2\times9.8\times500=5880$ Pa. **$p_{bottom}=7.59\times10^4$ Pa ≈ 759 hPa.**
 
 > [!solution]- Worked solution · A2 · Two-layer greenhouse ([[CL08 Greenhouse Models]])
-> Top of the atmosphere: $\sigma T_a^4=\frac{(1-\alpha)S}4\equiv\sigma T_e^4$ ⇒ $T_a=T_e$. Top layer: absorbs $\sigma T_b^4$ and emits $2\sigma T_a^4$ ⇒ $T_b=2^{1/4}T_e$. Bottom layer: $\sigma T_s^4+\sigma T_a^4=2\sigma T_b^4$ ⇒ $T_s^4=3T_e^4$ ⇒ **$T_s=3^{1/4}T_e$** (= 335 K for $T_e=255$: an over-estimate; the real atmosphere is not opaque and convection carries heat up).
+> - Top of the atmosphere: $\sigma T_a^4=\frac{(1-\alpha)S}4\equiv\sigma T_e^4$ ⇒ $T_a=T_e$. Top layer: absorbs $\sigma T_b^4$ and emits $2\sigma T_a^4$ ⇒ $T_b=2^{1/4}T_e$.
+> - Bottom layer: $\sigma T_s^4+\sigma T_a^4=2\sigma T_b^4$ ⇒ $T_s^4=3T_e^4$ ⇒ **$T_s=3^{1/4}T_e$** (= 335 K for $T_e=255$: an over-estimate; the real atmosphere is not opaque and convection carries heat up).
 
 > [!solution]- Worked solution · A3 · The NH subpolar gyre and Ekman transport ([[CL19 Wind-Driven Ocean Circulation]])
-> Westerlies on the gyre's southern flank and polar easterlies on its northern flank exert a **cyclonic** (anticlockwise) wind stress curl. **Ekman transport** is 90° to the right of the wind in the NH: southward under the westerlies and northward under the easterlies. Water **diverges** from the gyre centre, which lowers the sea surface (**Ekman suction**, upwelling of cold, nutrient-rich water). Geostrophic flow around the low then runs anticlockwise. Its western boundary current, the Labrador Current, is intensified.
+> - Westerlies on the gyre's southern flank and polar easterlies on its northern flank exert a **cyclonic** (anticlockwise) wind stress curl.
+> - **Ekman transport** is 90° to the right of the wind in the NH: southward under the westerlies and northward under the easterlies.
+> - Water **diverges** from the gyre centre, which lowers the sea surface (**Ekman suction**, upwelling of cold, nutrient-rich water).
+> - Geostrophic flow around the low then runs anticlockwise. Its western boundary current, the Labrador Current, is intensified.
 
 > [!solution]- Worked solution · A4 · An Earth spinning east to west: balance on a stationary SH parcel, and deflection of a westward-moving parcel ([[CL12 Rotating Frames and the Coriolis Force]])
-> At rest the balance is the same whatever the spin direction: the **poleward** horizontal component of gravity (oblate Earth) balances the **equatorward** horizontal centrifugal component. Now the planet spins *westward*, so a **westward-moving** parcel spins *faster* than the ground. It has more centrifugal force, so the equatorward component wins: in the SH it is deflected **north**, i.e. **to the right** of its motion. Reversing Ω reverses the Coriolis deflection (normally to the left in the SH).
+> - At rest the balance is the same whatever the spin direction: the **poleward** horizontal component of gravity (oblate Earth) balances the **equatorward** horizontal centrifugal component.
+> - Now the planet spins *westward*, so a **westward-moving** parcel spins *faster* than the ground. It has more centrifugal force, so the equatorward component wins: in the SH it is deflected **north**, i.e. **to the right** of its motion.
+> - Reversing Ω reverses the Coriolis deflection (normally to the left in the SH).
 
 > [!solution]- Worked solution · A5 · A west wind of 100 km/h at 10 km, 40°N, ρ = 0.37 kg m⁻³ ([[CL13 Horizontal Motion - Geostrophic Balance and Friction]])
-> **Geostrophic approximation** (steady, frictionless aloft, straight flow): $fu=-\frac1\rho\partial p/\partial y$. $f=2\Omega\sin40°=9.37\times10^{-5}$ s⁻¹, $u=27.8$ m/s: pressure-gradient force per mass $=2.6\times10^{-3}$ m s⁻². $|\partial p/\partial y|=\rho fu=$ **9.6 × 10⁻⁴ Pa m⁻¹** (≈ 1 hPa per 100 km). Pressure **decreases northward**: low pressure to the left of a westerly in the NH; the gradient force points north and Coriolis points south.
+> - **Geostrophic approximation** (steady, frictionless aloft, straight flow): $fu=-\frac1\rho\partial p/\partial y$.
+> - $f=2\Omega\sin40°=9.37\times10^{-5}$ s⁻¹, $u=27.8$ m/s: pressure-gradient force per mass $=2.6\times10^{-3}$ m s⁻².
+> - $|\partial p/\partial y|=\rho fu=$ **9.6 × 10⁻⁴ Pa m⁻¹** (≈ 1 hPa per 100 km).
+> - Pressure **decreases northward**: low pressure to the left of a westerly in the NH; the gradient force points north and Coriolis points south.
 
 ### Section B (5 marks each)
 > [!solution]- Worked solution · B1 · Equatorial Pacific mean state and the Bjerknes feedback ([[CL20 ENSO and the Walker Circulation]])

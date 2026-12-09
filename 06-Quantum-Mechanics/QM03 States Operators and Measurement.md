@@ -66,7 +66,9 @@ flowchart LR
 > [!intuition] A state is an arrow, its amplitudes are coordinates
 > The same arrow has different coordinates in different bases (energy, position, spin-up/down). Superposition just means the arrow is not along any one of your chosen axes.
 
-A quantum system is described by a **state**. In the position representation it is a wavefunction $\psi(x)$; the same state can be denoted abstractly by $|\psi\rangle$ (the notation changes, not the physical state). For a normalised state $\int|\psi|^2\mathrm dx=1$ (for the ring, over any interval of length $L$).
+- A quantum system is described by a **state**.
+- In the position representation it is a wavefunction $\psi(x)$; the same state can be denoted abstractly by $|\psi\rangle$ (the notation changes, not the physical state).
+- For a normalised state $\int|\psi|^2\mathrm dx=1$ (for the ring, over any interval of length $L$).
 
 > [!key] Superposition principle
 > If $\psi_1$ and $\psi_2$ are allowed states then so is $\Psi=c_1\psi_1+c_2\psi_2$ (provided it satisfies the same boundary conditions and is normalised). For orthonormal ring states $\int_0^L\psi_m^*\psi_n\,\mathrm dx=\delta_{mn}$, so $\Psi=\sum_nc_n\psi_n$ is normalised iff $\sum|c_n|^2=1$.
@@ -122,11 +124,15 @@ If $\hat A\psi=a\psi$, then $\psi$ is an **eigenstate** of $\hat A$ with **eigen
 Let $\{\phi_a\}$ be normalised eigenstates of $\hat A$, $\hat A\phi_a=a\phi_a$, and expand a normalised state $\Psi=\sum_ac_a\phi_a$, $\sum|c_a|^2=1$. When $A$ is measured:
 
 > [!key] Measurement postulate (Born rule for any observable)
-> The possible results are the **eigenvalues** $a$, and $P(A=a)=|c_a|^2$. After the measurement the state is the corresponding eigenstate ("collapse"). The coefficient is $c_a=\int\phi_a^*\Psi\,\mathrm dx=\langle\phi_a|\Psi\rangle$.
+> - The possible results are the **eigenvalues** $a$, and $P(A=a)=|c_a|^2$. After the measurement the state is the corresponding eigenstate ("collapse").
+> - The coefficient is $c_a=\int\phi_a^*\Psi\,\mathrm dx=\langle\phi_a|\Psi\rangle$.
 
 **Expectation value.** The average over many identically prepared copies:
 $$\langle A\rangle=\sum_a|c_a|^2\,a=\int\Psi^*\hat A\Psi\,\mathrm dx,\qquad \langle x\rangle=\int x|\Psi|^2\mathrm dx,\ \ \langle p\rangle=\int\Psi^*\Big(-i\hbar\frac{\mathrm d}{\mathrm dx}\Big)\Psi\,\mathrm dx,\ \ \langle E\rangle=\int\Psi^*\hat H\Psi\,\mathrm dx .$$
-The two forms agree. Apply $\hat A$ to the expansion: $\hat A\Psi=\sum_ac_a\,a\,\phi_a$, because each eigenstate comes back multiplied by its own eigenvalue. Then $\int\Psi^*\hat A\Psi\,\mathrm dx=\sum_{a,b}c_b^*c_a\,a\int\phi_b^*\phi_a\,\mathrm dx=\sum_a|c_a|^2a$, since orthonormality kills every cross term with $b\ne a$. So the integral is the probability-weighted average of the eigenvalues, without first finding the eigenstates. It is an **ensemble average**; it need not be one of the possible single results. (A state that gives $0$ or $10$ eV with probability $\frac12$ each has $\langle E\rangle=5$ eV, but no single measurement gives 5 eV.)
+- The two forms agree. Apply $\hat A$ to the expansion: $\hat A\Psi=\sum_ac_a\,a\,\phi_a$, because each eigenstate comes back multiplied by its own eigenvalue.
+- Then $\int\Psi^*\hat A\Psi\,\mathrm dx=\sum_{a,b}c_b^*c_a\,a\int\phi_b^*\phi_a\,\mathrm dx=\sum_a|c_a|^2a$, since orthonormality kills every cross term with $b\ne a$.
+- So the integral is the probability-weighted average of the eigenvalues, without first finding the eigenstates.
+- It is an **ensemble average**; it need not be one of the possible single results. (A state that gives $0$ or $10$ eV with probability $\frac12$ each has $\langle E\rangle=5$ eV, but no single measurement gives 5 eV.)
 
 **Uncertainty.** The spread of the possible results:
 $$(\Delta A)^2=\langle(A-\langle A\rangle)^2\rangle=\langle A^2\rangle-\langle A\rangle^2,\qquad \Delta A=\sqrt{\langle A^2\rangle-\langle A\rangle^2}.$$
@@ -163,7 +169,8 @@ $$[\hat A,\hat B]\equiv\hat A\hat B-\hat B\hat A .$$
 > **3.** The order matters because the derivative in $\hat p$ acts on the factor $x$ as well as on $\psi$.
 
 > [!key] Compatible and incompatible observables
-> If $[\hat A,\hat B]=0$ the observables are **compatible**: they have a common set of eigenstates and both can be given definite values. If $[\hat A,\hat B]\ne0$ they are **incompatible**: no state (except special cases) has both sharp. Measurement order then matters: measuring $A$ then $B$ leaves the system in a different state from $B$ then $A$.
+> - If $[\hat A,\hat B]=0$ the observables are **compatible**: they have a common set of eigenstates and both can be given definite values.
+> - If $[\hat A,\hat B]\ne0$ they are **incompatible**: no state (except special cases) has both sharp. Measurement order then matters: measuring $A$ then $B$ leaves the system in a different state from $B$ then $A$.
 
 > [!derivation] Derivation · Why commuting operators share eigenstates
 > **1.** Let $\hat A\phi=a\phi$ and $[\hat A,\hat B]=0$. Then $\hat A(\hat B\phi)=\hat B(\hat A\phi)=a(\hat B\phi)$: the state $\hat B\phi$ is *also* an eigenstate of $\hat A$ with the same eigenvalue $a$.
@@ -223,7 +230,8 @@ The commutators (checked symbolically): $[X,Y]=2iZ$, $[Y,Z]=2iX$, $[Z,X]=2iY$.
 > $$X|{+x}\rangle=\frac{1-i}2\,i|{-y}\rangle+\frac{1+i}2(-i)|{+y}\rangle=\frac{1-i}2|{+y}\rangle+\frac{1+i}2|{-y}\rangle=|{+x}\rangle,$$
 > so the intermediate vectors are mixed but the whole state returns to itself with eigenvalue $+1$. **Basis changes the coordinates, not the physics.**
 
-**Expectation and uncertainty.** $\langle A\rangle=\langle\psi|A|\psi\rangle=|c_1|^2a_1+|c_2|^2a_2$. In $|{+x}\rangle$: $\langle X\rangle=1$, $\Delta X=0$. In $|{+z}\rangle$: $\langle X\rangle=0$, $\Delta X=1$ (each measurement gives $\pm1$). In $\tfrac{\sqrt3}2|{+z}\rangle+\tfrac12|{-z}\rangle$: $\langle Z\rangle=\tfrac12$ and $\Delta Z=\tfrac{\sqrt3}2$.
+- **Expectation and uncertainty.** $\langle A\rangle=\langle\psi|A|\psi\rangle=|c_1|^2a_1+|c_2|^2a_2$. In $|{+x}\rangle$: $\langle X\rangle=1$, $\Delta X=0$.
+- In $|{+z}\rangle$: $\langle X\rangle=0$, $\Delta X=1$ (each measurement gives $\pm1$). In $\tfrac{\sqrt3}2|{+z}\rangle+\tfrac12|{-z}\rangle$: $\langle Z\rangle=\tfrac12$ and $\Delta Z=\tfrac{\sqrt3}2$.
 
 **The uncertainty bound in two dimensions.** In $|{+z}\rangle$: $\langle Z\rangle=1$, $\Delta X=\Delta Y=1$, so $\Delta X\,\Delta Y=1=\frac12|\langle[X,Y]\rangle|=\frac12|2i\langle Z\rangle|$: this state **saturates** the bound. For $\Psi=(\tfrac{\sqrt3}2,\tfrac12)$ one finds $\Delta Z\,\Delta X=\tfrac{\sqrt3}4=0.433$, above the bound $|\langle Y\rangle|=0$: allowed, not saturated.
 
@@ -262,7 +270,9 @@ The TDSE is $i\hbar\,\partial_t\Psi=\hat H\Psi$. In the energy basis:
 > | box $\sqrt{2/L}\sin(n\pi x/L)$ | yes | no | $0$ | $n\pi\hbar/L$ |
 
 ### Why is time not an operator?
-$x,p,H$ are properties the system **has** at a given instant; $t$ is the parameter that labels the instants and sits **outside** the state. One might still look for an operator $\hat T$ conjugate to energy, $[\hat T,\hat H]=i\hbar$, by analogy with $[\hat x,\hat p]=i\hbar$. It cannot exist for a system whose energy is bounded below.
+- $x,p,H$ are properties the system **has** at a given instant; $t$ is the parameter that labels the instants and sits **outside** the state.
+- One might still look for an operator $\hat T$ conjugate to energy, $[\hat T,\hat H]=i\hbar$, by analogy with $[\hat x,\hat p]=i\hbar$.
+- It cannot exist for a system whose energy is bounded below.
 
 > [!derivation] Derivation · No time operator for a bounded-below spectrum
 > **1.** Suppose $[\hat T,\hat H]=i\hbar$ (so $[\hat H,\hat T]=-i\hbar$) and $\hat H|E\rangle=E|E\rangle$. For any real $a$, $[\hat H,e^{ia\hat T/\hbar}]=\tfrac{ia}\hbar[\hat H,\hat T]e^{ia\hat T/\hbar}=a\,e^{ia\hat T/\hbar}$, so
@@ -276,7 +286,10 @@ $x,p,H$ are properties the system **has** at a given instant; $t$ is the paramet
 ## 8. Why we need operators at all
 <span class="scope-taught">taught</span> *SO §11–13 ([[PH2113_states_operators_notes.pdf#page=12|pp.12–14]])*
 
-Classically a state is $(x,p)$ and an observable is a function $A(x,p)$ that returns a number. A quantum state $\psi$ need **not** contain one definite value of an observable: a superposition is not "one value we do not know" but genuinely indefinite until measured. So a state alone does not answer "what will I get if I measure $A$?". The operator answers three questions: **what results are possible** (its eigenvalues, which is exactly why energies come out quantised or continuous depending on the spectrum), **with what probability** (expand the state in its eigenbasis and take $|c_a|^2$), and **what state the system is left in** (the eigenstate).
+- Classically a state is $(x,p)$ and an observable is a function $A(x,p)$ that returns a number.
+- A quantum state $\psi$ need **not** contain one definite value of an observable: a superposition is not "one value we do not know" but genuinely indefinite until measured.
+- So a state alone does not answer "what will I get if I measure $A$?".
+- The operator answers three questions: **what results are possible** (its eigenvalues, which is exactly why energies come out quantised or continuous depending on the spectrum), **with what probability** (expand the state in its eigenbasis and take $|c_a|^2$), and **what state the system is left in** (the eigenstate).
 
 | classical | quantum |
 |---|---|
@@ -288,7 +301,9 @@ Classically a state is $(x,p)$ and an observable is a function $A(x,p)$ that ret
 Operators are the answer to "**which superposition basis is physically meaningful**": position eigenstates for $\hat x$, momentum eigenstates for $\hat p$, energy eigenstates for $\hat H$. And **non-commutativity is the mathematical form of the fact that two quantities cannot both be sharp**; numbers always commute ($ab=ba$), so if observables were numbers the statement $[\hat x,\hat p]\ne0$ could not even be written.
 
 > [!connection] Same linear algebra elsewhere
-> The eigenvalue problem here is the one used for matrix population models ([[Dominant Eigenvalue and Perron-Frobenius Theorem]]: $\mathbf n_{t+1}=\mathbf A\mathbf n_t$, the long-run state is the dominant eigenvector). The difference is that quantum evolution is **unitary** (probability conserved, eigenvalues on the unit circle) while the Leslie matrix is not (growth by $\lambda$). The two-level matrices $X,Y,Z$ are the starting point for [[Group Theory - Course Map]] (rotations of spin).
+> - The eigenvalue problem here is the one used for matrix population models ([[Dominant Eigenvalue and Perron-Frobenius Theorem]]: $\mathbf n_{t+1}=\mathbf A\mathbf n_t$, the long-run state is the dominant eigenvector).
+> - The difference is that quantum evolution is **unitary** (probability conserved, eigenvalues on the unit circle) while the Leslie matrix is not (growth by $\lambda$).
+> - The two-level matrices $X,Y,Z$ are the starting point for [[Group Theory - Course Map]] (rotations of spin).
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: Particle in a box: build a state from energy eigenstates

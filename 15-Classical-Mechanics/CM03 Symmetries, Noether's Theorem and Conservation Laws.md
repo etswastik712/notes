@@ -53,12 +53,18 @@ flowchart LR
 ```
 
 ## 1. Integrals of motion
-LL §6 (p. 13): during the motion the $2s$ quantities $q_i,\dot q_i$ vary, but some functions of them stay constant, depending only on the initial conditions: **integrals of the motion**. For a closed system with $s$ degrees of freedom there are $2s-1$ independent ones. The argument: the general solution contains $2s$ constants; the equations of a closed system do not contain $t$ explicitly, so one constant can always be taken as an additive shift $t_0$ in the time; eliminating $t+t_0$ from the $2s$ functions $q_i(t+t_0,C_1,\dots,C_{2s-1})$, $\dot q_i(\dots)$ expresses the remaining $2s-1$ constants as functions of $(q,\dot q)$.
+- LL §6 (p. 13): during the motion the $2s$ quantities $q_i,\dot q_i$ vary, but some functions of them stay constant, depending only on the initial conditions: **integrals of the motion**.
+- For a closed system with $s$ degrees of freedom there are $2s-1$ independent ones.
+- The argument: the general solution contains $2s$ constants; the equations of a closed system do not contain $t$ explicitly, so one constant can always be taken as an additive shift $t_0$ in the time; eliminating $t+t_0$ from the $2s$ functions $q_i(t+t_0,C_1,\dots,C_{2s-1})$, $\dot q_i(\dots)$ expresses the remaining $2s-1$ constants as functions of $(q,\dot q)$.
 
-Not all integrals are equally important. Some owe their constancy to the homogeneity and isotropy of space and time; these are the **conserved quantities**, and they share the property of being **additive**: their value for a system of weakly interacting parts is the sum of the values for the parts. Additivity is what makes them useful: if two bodies interact, the conservation laws constrain the final state from the initial one without solving the interaction.
+- Not all integrals are equally important.
+- Some owe their constancy to the homogeneity and isotropy of space and time; these are the **conserved quantities**, and they share the property of being **additive**: their value for a system of weakly interacting parts is the sum of the values for the parts.
+- Additivity is what makes them useful: if two bodies interact, the conservation laws constrain the final state from the initial one without solving the interaction.
 
 ## 2. Cyclic coordinates and generalised momenta
-Goldstein §2.6: the **generalised (canonical, conjugate) momentum** is $p_j=\partial L/\partial\dot q_j$ (2.44). If $q_j$ is not Cartesian, $p_j$ need not have the dimensions of linear momentum (for an angle it is an angular momentum); and with a velocity-dependent potential even a Cartesian $p_j$ differs from $m\dot x_j$. For a charge in electromagnetic fields (his (2.45))
+- Goldstein §2.6: the **generalised (canonical, conjugate) momentum** is $p_j=\partial L/\partial\dot q_j$ (2.44).
+- If $q_j$ is not Cartesian, $p_j$ need not have the dimensions of linear momentum (for an angle it is an angular momentum); and with a velocity-dependent potential even a Cartesian $p_j$ differs from $m\dot x_j$.
+- For a charge in electromagnetic fields (his (2.45))
 
 $$p_x=m\dot x+qA_x,$$
 
@@ -74,16 +80,27 @@ $$\boxed{\;\frac{\partial L}{\partial q_j}=0\ \Longrightarrow\ p_j=\text{const}\
 Goldstein also shows the connection to ordinary momentum: if a change $\delta q_j$ translates the whole system along a unit vector $\mathbf n$ then $Q_j=\mathbf n\!\cdot\!\mathbf F$ (the component of total force) and $p_j=\mathbf n\!\cdot\!\sum m_i\mathbf v_i$ (component of total linear momentum); if that coordinate is cyclic, the force component vanishes and the momentum component is conserved.
 
 > [!example] Worked example 1: Landau gauge cyclotron orbit (🔵, using Goldstein (2.45)-(2.47))
-> Uniform $\mathbf B=B\hat{\mathbf z}$, gauge $\mathbf A=(0,Bx,0)$: $L=\tfrac12m(\dot x^2+\dot y^2)+qBx\dot y$. $y$ is cyclic, so $p_y=m\dot y+qBx$ is conserved, while the *mechanical* $m\dot y$ is not. Rewriting, $\dot y=-\tfrac{qB}{m}\bigl(x-p_y/qB\bigr)$: the orbit circles about $x_c=p_y/(qB)$. The conserved canonical momentum labels *where* the orbit is; the cyclotron orbit of CM02 Worked example 5 is the same motion in another gauge.
+> - Uniform $\mathbf B=B\hat{\mathbf z}$, gauge $\mathbf A=(0,Bx,0)$: $L=\tfrac12m(\dot x^2+\dot y^2)+qBx\dot y$. $y$ is cyclic, so $p_y=m\dot y+qBx$ is conserved, while the *mechanical* $m\dot y$ is not.
+> - Rewriting, $\dot y=-\tfrac{qB}{m}\bigl(x-p_y/qB\bigr)$: the orbit circles about $x_c=p_y/(qB)$.
+> - The conserved canonical momentum labels *where* the orbit is; the cyclotron orbit of CM02 Worked example 5 is the same motion in another gauge.
 
 ## 3. Energy
 ### 3.1 Homogeneity of time (LL §6)
 > [!derivation] Derivation · Homogeneity of time (LL §6)
-> **1.** If $L$ has no explicit time dependence, $\mathrm dL/\mathrm dt=\sum_i\bigl(\tfrac{\partial L}{\partial q_i}\dot q_i+\tfrac{\partial L}{\partial\dot q_i}\ddot q_i\bigr)$; replacing $\partial L/\partial q_i$ by $\tfrac{\mathrm d}{\mathrm dt}\partial L/\partial\dot q_i$ gives $\tfrac{\mathrm d}{\mathrm dt}\bigl(\sum_i\dot q_i\tfrac{\partial L}{\partial\dot q_i}-L\bigr)=0$. Hence
+> **1.** If $L$ has no explicit time dependence, $\mathrm dL/\mathrm dt=\sum_i\bigl(\tfrac{\partial L}{\partial q_i}\dot q_i+\tfrac{\partial L}{\partial\dot q_i}\ddot q_i\bigr)$; replacing $\partial L/\partial q_i$ by $\tfrac{\mathrm d}{\mathrm dt}\partial L/\partial\dot q_i$ gives
+>
+> $$
+> \tfrac{\mathrm d}{\mathrm dt}\bigl(\sum_i\dot q_i\tfrac{\partial L}{\partial\dot q_i}-L\bigr)=0.
+> $$
+>
+> Hence
 >
 > $$E=\sum_i\dot q_i\frac{\partial L}{\partial\dot q_i}-L\tag{3.1}$$
 >
-> **2.** is conserved (LL (6.1)); it is additive because $L$ is. The law holds for closed systems and also for systems in a **constant external field**, since only the absence of explicit $t$ was used (such systems are called *conservative*). For $L=T(q,\dot q)-U(q)$ with $T$ quadratic in the velocities, Euler's theorem on homogeneous functions gives $\sum\dot q_i\partial T/\partial\dot q_i=2T$ and so $E=T+U$ (LL (6.2)).
+> **2.** is conserved (LL (6.1)); it is additive because $L$ is.
+>
+> - The law holds for closed systems and also for systems in a **constant external field**, since only the absence of explicit $t$ was used (such systems are called *conservative*).
+> - For $L=T(q,\dot q)-U(q)$ with $T$ quadratic in the velocities, Euler's theorem on homogeneous functions gives $\sum\dot q_i\partial T/\partial\dot q_i=2T$ and so $E=T+U$ (LL (6.2)).
 
 ### 3.2 The energy function (Goldstein §2.7)
 > [!derivation] Derivation · The energy function (Goldstein §2.7)
@@ -91,17 +108,35 @@ Goldstein also shows the connection to ordinary momentum: if a change $\delta q_
 >
 > $$h=\sum_j\dot q_j\frac{\partial L}{\partial\dot q_j}-L,\qquad\frac{\mathrm dh}{\mathrm dt}=-\frac{\partial L}{\partial t}\quad(\text{Goldstein (2.52)-(2.54)}),$$
 >
-> **2.** (this is the Beltrami quantity of CM01 §2.4). $h$ is conserved when $L$ has no explicit time dependence, and is then called **Jacobi's integral**. When is $h$ the energy? Decompose $L=L_0+L_1+L_2$ by degree in the velocities (his (2.55)). Euler's theorem gives
+> **2.** (this is the Beltrami quantity of CM01 §2.4).
+>
+> - $h$ is conserved when $L$ has no explicit time dependence, and is then called **Jacobi's integral**. When is $h$ the energy?
+> - Decompose $L=L_0+L_1+L_2$ by degree in the velocities (his (2.55)). Euler's theorem gives
 >
 > $$h=L_2-L_0\qquad(2.57).$$
 >
-> **3.** If the transformation to generalised coordinates is time-independent, $T=T_2$; if also the potential is velocity-independent, $L_2=T$, $L_0=-V$, so $h=T+V=E$ (2.58). Goldstein's warning: the conditions for $h$ to be *conserved* and for $h$ to *be the energy* are in principle quite distinct; there are systems where $h$ is conserved but is not the energy, and systems where $h=T+V$ but is not conserved. Moreover, while $L$ is fixed uniquely by $L=T-U$, **$h$ depends on the choice of generalised coordinates** (it changes in magnitude and form).
+> **3.** If the transformation to generalised coordinates is time-independent, $T=T_2$; if also the potential is velocity-independent, $L_2=T$, $L_0=-V$, so $h=T+V=E$ (2.58).
+>
+> - Goldstein's warning: the conditions for $h$ to be *conserved* and for $h$ to *be the energy* are in principle quite distinct; there are systems where $h$ is conserved but is not the energy, and systems where $h=T+V$ but is not conserved.
+> - Moreover, while $L$ is fixed uniquely by $L=T-U$, **$h$ depends on the choice of generalised coordinates** (it changes in magnitude and form).
 
 > [!example] Worked example 2: the rotating hoop again (CM02 §7)
-> $L=\tfrac12mR^2\dot\theta^2+\tfrac12mR^2\Omega^2\sin^2\theta+mgR\cos\theta$ has no explicit time dependence, so $h=\tfrac12mR^2\dot\theta^2-\tfrac12mR^2\Omega^2\sin^2\theta-mgR\cos\theta$ is conserved, $h=L_2-L_0$ with $L_0=\tfrac12mR^2\Omega^2\sin^2\theta+mgR\cos\theta$. But $T+U=h+mR^2\Omega^2\sin^2\theta$ is not conserved: the motor does work. Numerically ($R=0.5$ m, $\Omega=6$ rad/s, $\theta(0)=1.0$, $\dot\theta(0)=0$, per unit mass): over 3 s, $h$ varies by $3\times10^{-14}$ while $T+U$ varies by $0.092$ m²/s² (panel C).
+> - $L=\tfrac12mR^2\dot\theta^2+\tfrac12mR^2\Omega^2\sin^2\theta+mgR\cos\theta$ has no explicit time dependence, so $h=\tfrac12mR^2\dot\theta^2-\tfrac12mR^2\Omega^2\sin^2\theta-mgR\cos\theta$ is conserved, $h=L_2-L_0$ with
+>
+>   $$
+>   L_0=\tfrac12mR^2\Omega^2\sin^2\theta+mgR\cos\theta.
+>   $$
+> - But $T+U=h+mR^2\Omega^2\sin^2\theta$ is not conserved: the motor does work.
+> - Numerically ($R=0.5$ m, $\Omega=6$ rad/s, $\theta(0)=1.0$, $\dot\theta(0)=0$, per unit mass): over 3 s, $h$ varies by $3\times10^{-14}$ while $T+U$ varies by $0.092$ m²/s² (panel C).
 
 ## 4. Homogeneity of space: momentum (LL §7)
-A parallel displacement $\mathbf r_a\to\mathbf r_a+\boldsymbol\epsilon$ of the *whole system* (velocities unchanged) changes $L$ by $\delta L=\boldsymbol\epsilon\!\cdot\!\sum_a\partial L/\partial\mathbf r_a$. Homogeneity of space means $\delta L=0$ for arbitrary $\boldsymbol\epsilon$:
+A parallel displacement $\mathbf r_a\to\mathbf r_a+\boldsymbol\epsilon$ of the *whole system* (velocities unchanged) changes $L$ by
+
+$$
+\delta L=\boldsymbol\epsilon\!\cdot\!\sum_a\partial L/\partial\mathbf r_a.
+$$
+
+Homogeneity of space means $\delta L=0$ for arbitrary $\boldsymbol\epsilon$:
 
 $$\sum_a\frac{\partial L}{\partial\mathbf r_a}=0\tag{4.1}$$
 
@@ -109,20 +144,30 @@ $$\sum_a\frac{\partial L}{\partial\mathbf r_a}=0\tag{4.1}$$
 
 $$\mathbf P=\sum_a\frac{\partial L}{\partial\mathbf v_a}=\sum_am_a\mathbf v_a=\text{const}\qquad(7.2)\text{-}(7.3).$$
 
-Since $\partial L/\partial\mathbf r_a=-\partial U/\partial\mathbf r_a=\mathbf F_a$, (4.1) says $\sum_a\mathbf F_a=0$ (LL (7.4)); for two particles $\mathbf F_1+\mathbf F_2=0$: **Newton's third law is a consequence of homogeneity of space**. Unlike energy, momentum is the sum of the particles' momenta whether or not they interact. Only the components along displacements that are symmetries are conserved: in a uniform field along $z$, $p_x$ and $p_y$ are conserved but not $p_z$ (LL p. 15-16). LL also names the generalised momenta $p_i=\partial L/\partial\dot q_i$ (7.5) and generalised forces $F_i=\partial L/\partial q_i$ (7.6), so that Lagrange's equations read $\dot p_i=F_i$ (7.7).
+- Since $\partial L/\partial\mathbf r_a=-\partial U/\partial\mathbf r_a=\mathbf F_a$, (4.1) says $\sum_a\mathbf F_a=0$ (LL (7.4)); for two particles $\mathbf F_1+\mathbf F_2=0$: **Newton's third law is a consequence of homogeneity of space**.
+- Unlike energy, momentum is the sum of the particles' momenta whether or not they interact.
+- Only the components along displacements that are symmetries are conserved: in a uniform field along $z$, $p_x$ and $p_y$ are conserved but not $p_z$ (LL p. 15-16).
+- LL also names the generalised momenta $p_i=\partial L/\partial\dot q_i$ (7.5) and generalised forces $F_i=\partial L/\partial q_i$ (7.6), so that Lagrange's equations read $\dot p_i=F_i$ (7.7).
 
 > [!example] Worked example 3: a particle crossing a potential step (LL §7 Problem)
-> A particle of mass $m$ passes from a region where $U=U_1$ to one where $U=U_2$ across a plane. $U$ depends only on the coordinate normal to the plane, so the momentum component **parallel** to the plane is conserved: $mv_1\sin\theta_1=mv_2\sin\theta_2$, where $\theta_i$ are the angles to the normal, and energy gives $v_2=\sqrt{v_1^2-2(U_2-U_1)/m}$. This is "Snell's law for particles": $\sin\theta_1/\sin\theta_2=v_2/v_1$. For $m=1$, $v_1=10$, $U_2-U_1=20$: $v_2=7.746$; $\theta_1=30^\circ$ gives $\sin\theta_2=0.6455$, $\theta_2=40.20^\circ$; beyond the critical angle $\sin\theta_c=v_2/v_1=0.7746$, $\theta_c=50.77^\circ$, the particle is totally reflected (panel A).
+> - A particle of mass $m$ passes from a region where $U=U_1$ to one where $U=U_2$ across a plane.
+> - $U$ depends only on the coordinate normal to the plane, so the momentum component **parallel** to the plane is conserved: $mv_1\sin\theta_1=mv_2\sin\theta_2$, where $\theta_i$ are the angles to the normal, and energy gives $v_2=\sqrt{v_1^2-2(U_2-U_1)/m}$.
+> - This is "Snell's law for particles": $\sin\theta_1/\sin\theta_2=v_2/v_1$.
+> - For $m=1$, $v_1=10$, $U_2-U_1=20$: $v_2=7.746$; $\theta_1=30^\circ$ gives $\sin\theta_2=0.6455$, $\theta_2=40.20^\circ$; beyond the critical angle $\sin\theta_c=v_2/v_1=0.7746$, $\theta_c=50.77^\circ$, the particle is totally reflected (panel A).
 
 ## 5. Isotropy of space: angular momentum (LL §9)
 A rotation of the whole system by an infinitesimal angle $\delta\boldsymbol\phi$ (magnitude = angle, direction = axis, right-hand screw) changes position vectors by $\delta\mathbf r=\delta\boldsymbol\phi\times\mathbf r$ (9.1) and velocities by $\delta\mathbf v=\delta\boldsymbol\phi\times\mathbf v$ (9.2). Requiring $\delta L=\sum_a\bigl(\tfrac{\partial L}{\partial\mathbf r_a}\!\cdot\!\delta\mathbf r_a+\tfrac{\partial L}{\partial\mathbf v_a}\!\cdot\!\delta\mathbf v_a\bigr)=0$, with $\partial L/\partial\mathbf v_a=\mathbf p_a$ and $\partial L/\partial\mathbf r_a=\dot{\mathbf p}_a$, gives $\delta\boldsymbol\phi\!\cdot\!\sum_a(\mathbf r_a\times\dot{\mathbf p}_a+\mathbf v_a\times\mathbf p_a)=\delta\boldsymbol\phi\!\cdot\!\tfrac{\mathrm d}{\mathrm dt}\sum_a\mathbf r_a\times\mathbf p_a=0$, so
 
 $$\mathbf M=\sum_a\mathbf r_a\times\mathbf p_a=\text{const}\qquad(9.3).$$
 
-It is additive whether or not the particles interact. LL's conclusion: **a closed system has exactly seven additive integrals of motion** (energy, three components of momentum, three of angular momentum); "there are no other additive integrals of the motion". Angular momentum depends on the choice of origin: $\mathbf M=\mathbf M'+\mathbf a\times\mathbf P$ (9.4) for origins a distance $\mathbf a$ apart; this is harmless since $\mathbf P$ is conserved too, and $\mathbf M$ is origin-independent for a system at rest as a whole. For a system in an external field, the component of $\mathbf M$ along an axis about which the field is symmetric is conserved (LL p. 20).
+- It is additive whether or not the particles interact.
+- LL's conclusion: **a closed system has exactly seven additive integrals of motion** (energy, three components of momentum, three of angular momentum); "there are no other additive integrals of the motion".
+- Angular momentum depends on the choice of origin: $\mathbf M=\mathbf M'+\mathbf a\times\mathbf P$ (9.4) for origins a distance $\mathbf a$ apart; this is harmless since $\mathbf P$ is conserved too, and $\mathbf M$ is origin-independent for a system at rest as a whole.
+- For a system in an external field, the component of $\mathbf M$ along an axis about which the field is symmetric is conserved (LL p. 20).
 
 ## 6. Noether's theorem (🟡)
-Arnold (§20) states all of these as one theorem. Let $(M,L)$ be a Lagrangian system, $L:TM\to\mathbb R$. A smooth map $h:M\to M$ is **admitted** if $L(h_*\mathbf v)=L(\mathbf v)$ for every tangent vector $\mathbf v$ (Arnold's example: $L=\tfrac m2(\dot x_1^2+\dot x_2^2+\dot x_3^2)-U$ admits translation $x_1\to x_1+s$ only if $U$ is independent of $x_1$).
+- Arnold (§20) states all of these as one theorem. Let $(M,L)$ be a Lagrangian system, $L:TM\to\mathbb R$.
+- A smooth map $h:M\to M$ is **admitted** if $L(h_*\mathbf v)=L(\mathbf v)$ for every tangent vector $\mathbf v$ (Arnold's example: $L=\tfrac m2(\dot x_1^2+\dot x_2^2+\dot x_3^2)-U$ admits translation $x_1\to x_1+s$ only if $U$ is independent of $x_1$).
 
 > [!theorem] Noether's theorem (Arnold §20)
 > If the system $(M,L)$ admits a one-parameter group of diffeomorphisms $h^s:M\to M$, $s\in\mathbb R$, then the Lagrange equations have a first integral $I:TM\to\mathbb R$. In local coordinates
@@ -131,9 +176,21 @@ Arnold (§20) states all of these as one theorem. Let $(M,L)$ be a Lagrangian sy
 > [!proof] Proof · Noether's theorem (Arnold §20)
 > **1.** *Proof (Arnold's argument, written out).* Let $q=\varphi(t)$ be a solution.
 >
-> **2.** Since $h^s$ preserves $L$, $h^s\circ\varphi$ is also a solution for every $s$. Define $\Phi(s,t)=h^s(\varphi(t))$ and write $'=\partial_s$, $\dot{}=\partial_t$. Preserving $L$ means $0=\dfrac{\partial L(\Phi,\dot\Phi)}{\partial s}=\dfrac{\partial L}{\partial q}\Phi'+\dfrac{\partial L}{\partial\dot q}\dot\Phi'$.
+> **2.** Since $h^s$ preserves $L$, $h^s\circ\varphi$ is also a solution for every $s$.
 >
-> **3.** For each fixed $s$, $\Phi(s,\cdot)$ satisfies Lagrange's equations, $\dfrac{\partial L}{\partial q}=\dfrac{\partial}{\partial t}\dfrac{\partial L}{\partial\dot q}$; substituting, $0=\dfrac{\partial}{\partial t}\Bigl(\dfrac{\partial L}{\partial\dot q}\Bigr)\Phi'+\dfrac{\partial L}{\partial\dot q}\dfrac{\partial\Phi'}{\partial t}=\dfrac{\partial}{\partial t}\Bigl(\dfrac{\partial L}{\partial\dot q}\Phi'\Bigr)$. Evaluating at $s=0$ gives $\tfrac{\mathrm d}{\mathrm dt}I=0$. ∎
+> - Define $\Phi(s,t)=h^s(\varphi(t))$ and write $'=\partial_s$, $\dot{}=\partial_t$.
+> - Preserving $L$ means $0=\dfrac{\partial L(\Phi,\dot\Phi)}{\partial s}=\dfrac{\partial L}{\partial q}\Phi'+\dfrac{\partial L}{\partial\dot q}\dot\Phi'$.
+>
+> **3.** For each fixed $s$, $\Phi(s,\cdot)$ satisfies Lagrange's equations, $\dfrac{\partial L}{\partial q}=\dfrac{\partial}{\partial t}\dfrac{\partial L}{\partial\dot q}$; substituting,
+>
+> $$
+> \begin{aligned}
+> 0&=\dfrac{\partial}{\partial t}\Bigl(\dfrac{\partial L}{\partial\dot q}\Bigr)\Phi'+\dfrac{\partial L}{\partial\dot q}\dfrac{\partial\Phi'}{\partial t}\\
+> &=\dfrac{\partial}{\partial t}\Bigl(\dfrac{\partial L}{\partial\dot q}\Phi'\Bigr)
+> \end{aligned}.
+> $$
+>
+> Evaluating at $s=0$ gives $\tfrac{\mathrm d}{\mathrm dt}I=0$. ∎
 
 Arnold remarks that $I$ does not depend on the choice of coordinates (it is the rate of change of $L(\mathbf v)$ as $\mathbf v$ varies in $T_xM$ with velocity $\tfrac{\mathrm d}{\mathrm ds}h^sx$), so Noether's theorem holds on manifolds. He adds a warning in footnote 38: some textbooks wrongly assert the converse, that *if $h^s$ merely takes solutions to solutions then it preserves $L$* (false: the dilation $x\to e^sx$ takes free-particle solutions to solutions but multiplies $L=\tfrac12m\dot x^2$ by $e^{2s}$).
 
@@ -162,7 +219,16 @@ i.e. the centre of mass moves uniformly: $\mathbf R=\mathbf R_0+\mathbf Vt$ (LL 
 >
 > **1.** The derivative of the shift at zero is $\partial L/\partial q=0$. This statement is about the Lagrangian for every admissible state.
 >
-> **2.** On a physical solution Euler–Lagrange gives $d(\partial L/\partial\dot q)/dt=\partial L/\partial q=0$. Integrate in time to obtain a constant conjugate momentum.
+> **2.** On a physical solution Euler–Lagrange gives
+>
+> $$
+> \begin{aligned}
+> d(\partial L/\partial\dot q)/dt&=\partial L/\partial q\\
+> &=0
+> \end{aligned}.
+> $$
+>
+> Integrate in time to obtain a constant conjugate momentum.
 >
 > **3.** For a polar angle in a central potential the conserved quantity is $mr^2\dot\phi$. The angular speed can vary while the conjugate momentum stays fixed.
 
@@ -175,10 +241,17 @@ Choosing $\mathbf P'=0$ gives the velocity of the frame in which the system is a
 
 $$E=\tfrac12\mu V^2+E_i\qquad(8.4).$$
 
-Angular momentum transforms as $\mathbf M=\mathbf M'+\mathbf R\times\mathbf P$ (9.5)-(9.6): the sum of the "intrinsic" angular momentum and the angular momentum of the motion as a whole. LL's problem on the action: since $L$ transforms like (8.5), $S=S'+\mu\mathbf V\!\cdot\!\mathbf R'+\tfrac12\mu V^2t$.
+Angular momentum transforms as $\mathbf M=\mathbf M'+\mathbf R\times\mathbf P$ (9.5)-(9.6): the sum of the "intrinsic" angular momentum and the angular momentum of the motion as a whole.
+
+LL's problem on the action: since $L$ transforms like (8.5),
+
+$$
+S=S'+\mu\mathbf V\!\cdot\!\mathbf R'+\tfrac12\mu V^2t.
+$$
 
 > [!example] Worked example 5: energy split into centre-of-mass and internal parts (LL (8.4))
-> $m_1=1$, $m_2=3$, $\mathbf v_1=(2,0)$, $\mathbf v_2=(-1,1)$: $\mathbf P=(-1,3)$, $\mathbf V=(-0.25,0.75)$. Total kinetic energy $K=\tfrac12(1)(4)+\tfrac12(3)(2)=5$; $\tfrac12\mu V^2=1.25$; so $E_i=3.75$. Cross-check with the reduced mass $m_{\mathrm{red}}=m_1m_2/(m_1+m_2)=0.75$ and relative velocity $(3,-1)$: $\tfrac12m_{\mathrm{red}}v_{\mathrm{rel}}^2=0.5\times0.75\times10=3.75$ ✓.
+> - $m_1=1$, $m_2=3$, $\mathbf v_1=(2,0)$, $\mathbf v_2=(-1,1)$: $\mathbf P=(-1,3)$, $\mathbf V=(-0.25,0.75)$. Total kinetic energy $K=\tfrac12(1)(4)+\tfrac12(3)(2)=5$; $\tfrac12\mu V^2=1.25$; so $E_i=3.75$.
+> - Cross-check with the reduced mass $m_{\mathrm{red}}=m_1m_2/(m_1+m_2)=0.75$ and relative velocity $(3,-1)$: $\tfrac12m_{\mathrm{red}}v_{\mathrm{rel}}^2=0.5\times0.75\times10=3.75$ ✓.
 
 > [!example] Worked example 6: do the integrals really stay constant? (🔵)
 > Integrating with $10^{-12}$ tolerances: (a) spherical pendulum ($l=1$): $p_\phi=ml^2\sin^2\theta\,\dot\phi$ and $E$ drift by $1.6\times10^{-11}$ and $1.9\times10^{-11}$ over 30 s while $\theta(t)$ oscillates between $0.41$ and $0.83$ (panel B); (b) Kepler orbit $U=-1/r$: $L_z=0.800000$ (drift $1.0\times10^{-11}$), $E=-0.680000$ (drift $1.8\times10^{-11}$). Both are exact symmetries, so the drift is integration error only.

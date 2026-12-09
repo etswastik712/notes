@@ -21,7 +21,8 @@ tags: [subject/analysis, type/concept, extra/book, src/ai-notes, status/draft]
 > [!intuition] In one picture
 > Open: every point has room around it. Closed: contains everything that can be approached.
 
-In $\mathbb R$: $(a,b)$ open; $[a,b]$ closed; $[a,b)$ neither; $\mathbb Z$ closed; $\mathbb Q$ neither; $\mathbb R,\varnothing$ both. $\bigcap(-\frac1n,\frac1n)=\{0\}$ not open; $\bigcup[\frac1n,1-\frac1n]=(0,1)$ not closed. Closed ball $\{d\le r\}$ is closed.
+- In $\mathbb R$: $(a,b)$ open; $[a,b]$ closed; $[a,b)$ neither; $\mathbb Z$ closed; $\mathbb Q$ neither; $\mathbb R,\varnothing$ both.
+- $\bigcap(-\frac1n,\frac1n)=\{0\}$ not open; $\bigcup[\frac1n,1-\frac1n]=(0,1)$ not closed. Closed ball $\{d\le r\}$ is closed.
 
 Used in: [[PA07 Metric and Topological Spaces]]. Related: [[Topological Space]] · [[Closure Interior and Boundary]] · [[Indexed Family of Sets]].
 

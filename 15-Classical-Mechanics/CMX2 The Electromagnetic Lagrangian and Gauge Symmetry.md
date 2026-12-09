@@ -18,7 +18,12 @@ tags: [subject/classical-mechanics, type/chapter, extra/book, extra/beyond, src/
 <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!warning] Source status (every citation below was read in this session)
-> This chapter is an extra (🟡): the PH2213 overview does not list it. **Sources:** Goldstein-Poole-Safko (3rd ed.; printed pp., pdf = printed + 19): §1.5 "Velocity-dependent potentials" pp. 22-23, Exercises 8-9 p. 31 (read from a rendering of the page), the example in §8.1 pp. 341-342, §7.9 pp. 314-315 ((7.140)-(7.142)), §7.10 pp. 322-323 ((7.165)-(7.168)), §8.4 pp. 350-351 ((8.55)-(8.56)); Landau-Lifshitz Vol. 1 §2 p. 4 (the Lagrangian is defined up to a total time derivative); Landau-Lifshitz Vol. 2 (*The Classical Theory of Fields*; printed = djvu page - 10) §16 "Four-potential of a field" pp. 47-49, §17 "Equations of motion of a charge in a field" pp. 49-52, §18 "Gauge invariance" pp. 52-53, the start of §19 p. 53; Jackson §12.1 pp. 579-584 (pdf = printed + 26); and, as a **credited supplement**, §1.5 of the student notes by Mahfooz Alam (IISER Kolkata, 2026), pp. 9-11, which carry the same derivation (not a primary source). **Units:** Goldstein §1.5, §7.9 and §8.1 and this chapter use SI ($L=\tfrac12mv^2-q\phi+q\mathbf A\cdot\mathbf v$); **Landau-Lifshitz Vol. 2 and Jackson Ch. 12 are Gaussian** (running header "-G": $L=\ldots+\tfrac ec\mathbf A\cdot\mathbf v-e\phi$): the dictionary here is $e\mathbf A/c\leftrightarrow q\mathbf A$, $e\phi\leftrightarrow q\phi$. Goldstein's Exercise 9 prints the Gaussian-style gauge pair $\phi\to\phi-\frac1c\partial\psi/\partial t$ although his text of §1.5 is SI ($\phi\to\phi-\partial\psi/\partial t$ in SI). **Not cited because not read:** Jackson §12.2 onwards (drifts, the field Lagrangian of §12.7), Goldstein §13 (field theory), LL2 §19 onwards. All numbers are computed in `scripts/cmx2_numbers.py` and marked 🔵.
+> - This chapter is an extra (🟡): the PH2213 overview does not list it.
+> - **Sources:** Goldstein-Poole-Safko (3rd ed.; printed pp., pdf = printed + 19): §1.5 "Velocity-dependent potentials" pp. 22-23, Exercises 8-9 p. 31 (read from a rendering of the page), the example in §8.1 pp. 341-342, §7.9 pp. 314-315 ((7.140)-(7.142)), §7.10 pp. 322-323 ((7.165)-(7.168)), §8.4 pp. 350-351 ((8.55)-(8.56)); Landau-Lifshitz Vol. 1 §2 p. 4 (the Lagrangian is defined up to a total time derivative); Landau-Lifshitz Vol. 2 (*The Classical Theory of Fields*; printed = djvu page - 10) §16 "Four-potential of a field" pp. 47-49, §17 "Equations of motion of a charge in a field" pp. 49-52, §18 "Gauge invariance" pp. 52-53, the start of §19 p. 53; Jackson §12.1 pp. 579-584 (pdf = printed + 26); and, as a **credited supplement**, §1.5 of the student notes by Mahfooz Alam (IISER Kolkata, 2026), pp. 9-11, which carry the same derivation (not a primary source).
+> - **Units:** Goldstein §1.5, §7.9 and §8.1 and this chapter use SI ($L=\tfrac12mv^2-q\phi+q\mathbf A\cdot\mathbf v$); **Landau-Lifshitz Vol. 2 and Jackson Ch. 12 are Gaussian** (running header "-G": $L=\ldots+\tfrac ec\mathbf A\cdot\mathbf v-e\phi$): the dictionary here is $e\mathbf A/c\leftrightarrow q\mathbf A$, $e\phi\leftrightarrow q\phi$.
+> - Goldstein's Exercise 9 prints the Gaussian-style gauge pair $\phi\to\phi-\frac1c\partial\psi/\partial t$ although his text of §1.5 is SI ($\phi\to\phi-\partial\psi/\partial t$ in SI).
+> - **Not cited because not read:** Jackson §12.2 onwards (drifts, the field Lagrangian of §12.7), Goldstein §13 (field theory), LL2 §19 onwards.
+> - All numbers are computed in `scripts/cmx2_numbers.py` and marked 🔵.
 
 > [!syllabus] Syllabus map
 > 🟡 **Extra · book**: §1 the Lagrangian of a charge, §2 canonical momentum and Hamiltonian, §3 gauge invariance, §6 the relativistic and covariant forms and the Hamilton-Jacobi equation of a charge.
@@ -75,7 +80,10 @@ Landau-Lifshitz Vol. 1 §2: if two Lagrangians differ by a total time derivative
 
 $$L'=\tfrac12mv^2+q(\mathbf A+\nabla\Lambda)\cdot\mathbf v-q\left(\phi-\frac{\partial\Lambda}{\partial t}\right)=L+q\left(\frac{\partial\Lambda}{\partial t}+\mathbf v\cdot\nabla\Lambda\right)=L+q\frac{d\Lambda}{dt},$$
 
-so $S'=S+q\Lambda\big|_{t_1}^{t_2}$, a boundary term, $\delta S'=\delta S$ and the equations of motion are unchanged. Landau-Lifshitz (§18): the field is characterised by its effect on a charge, which involves only $\mathbf E$ and $\mathbf H$, so potentials that give the same $\mathbf E,\mathbf H$ are physically identical; adding $-\partial f/\partial x^k$ to $A_k$ (18.1) adds to the action (16.1) the term $\frac ec\int\frac{\partial f}{\partial x^k}dx^k=\frac ec\,df$ (18.2), "a total differential and has no effect on the equations of motion"; in three-dimensional form $\mathbf A'=\mathbf A+{\rm grad}\,f$, $\phi'=\phi-\frac1c\frac{\partial f}{\partial t}$ (18.3). "Only those quantities have physical meaning which are invariant with respect to the transformation (18.3)... This invariance is called gauge invariance." In a footnote: the gauge invariance of electrodynamics and the **conservation of charge** "are closely related", since (18.2) is a total differential only because $e$ is constant. They also note that one can always choose $\phi=0$ (since one function $f$ is free), but not $\mathbf A=0$ (three conditions). Jackson (p. 583): the equations of motion are invariant, the Lagrangian involving the potentials explicitly is **not**, "in spite of this lack of invariance of $L$ it can be shown (Problem 12.2) that the change is a total time derivative".
+- so $S'=S+q\Lambda\big|_{t_1}^{t_2}$, a boundary term, $\delta S'=\delta S$ and the equations of motion are unchanged.
+- Landau-Lifshitz (§18): the field is characterised by its effect on a charge, which involves only $\mathbf E$ and $\mathbf H$, so potentials that give the same $\mathbf E,\mathbf H$ are physically identical; adding $-\partial f/\partial x^k$ to $A_k$ (18.1) adds to the action (16.1) the term $\frac ec\int\frac{\partial f}{\partial x^k}dx^k=\frac ec\,df$ (18.2), "a total differential and has no effect on the equations of motion"; in three-dimensional form $\mathbf A'=\mathbf A+{\rm grad}\,f$, $\phi'=\phi-\frac1c\frac{\partial f}{\partial t}$ (18.3). "Only those quantities have physical meaning which are invariant with respect to the transformation (18.3)... This invariance is called gauge invariance." In a footnote: the gauge invariance of electrodynamics and the **conservation of charge** "are closely related", since (18.2) is a total differential only because $e$ is constant.
+- They also note that one can always choose $\phi=0$ (since one function $f$ is free), but not $\mathbf A=0$ (three conditions).
+- Jackson (p. 583): the equations of motion are invariant, the Lagrangian involving the potentials explicitly is **not**, "in spite of this lack of invariance of $L$ it can be shown (Problem 12.2) that the change is a total time derivative".
 
 **What changes and what does not** (my derivation, verified symbolically below):
 
@@ -110,14 +118,21 @@ so with a **static** $\Lambda$ the value of $H$ is gauge-independent while $\mat
 >
 > $$P_x=-qB\,y_c,\qquad y_c=-\frac{P_x}{qB}\ \ \text{(the $y$ coordinate of the centre of the circle)}.$$
 >
-> **2.** The Landau-$y$ gauge $\mathbf A=(0,Bx,0)$ conserves $P_y$ and fixes $x_c$ analogously. In the **symmetric gauge** $\mathbf A=\frac B2(-y,x,0)$ it is the canonical angular momentum $L_z=xP_y-yP_x=m(xv_y-yv_x)+\frac{qB}2(x^2+y^2)$ that is conserved (rotational symmetry); the kinetic $m(xv_y-yv_x)$ is **not** conserved. For a circular orbit of gyroradius $\rho=mv_\perp/qB$ whose centre is at distance $R_c$ from the origin,
+> **2.** The Landau-$y$ gauge $\mathbf A=(0,Bx,0)$ conserves $P_y$ and fixes $x_c$ analogously.
+>
+> - In the **symmetric gauge** $\mathbf A=\frac B2(-y,x,0)$ it is the canonical angular momentum $L_z=xP_y-yP_x=m(xv_y-yv_x)+\frac{qB}2(x^2+y^2)$ that is conserved (rotational symmetry); the kinetic $m(xv_y-yv_x)$ is **not** conserved.
+> - For a circular orbit of gyroradius $\rho=mv_\perp/qB$ whose centre is at distance $R_c$ from the origin,
 >
 > $$L_z=\frac{qB}2\left(R_c^2-\rho^2\right)$$
 >
 > **3.** (my result, verified numerically; for $R_c=0$ it gives $-\frac{qB}2\rho^2$, i.e. kinetic $-qB\rho^2$ for clockwise motion plus the field term $\frac{qB}2\rho^2$). So the conserved canonical angular momentum combines the distance of the guiding centre and the gyroradius; the gauge-independent physical content of both conserved momenta is the position of the guiding centre. (In quantum mechanics these become the degeneracy of the Landau levels; see the quantum-mechanics vault.)
 
 > [!example] Worked example 3: what the conserved momenta mean (🔵)
-> Proton, $B=1$ T, $E=0$, 20 periods (`cmx2_numbers.py` §4). Landau-$x$: $P_x$ constant to $0$ (relative variation $0.00$) while $P_y$ oscillates by $1.1\times10^{-22}$ kg m/s; Landau-$y$ the mirror image. Symmetric gauge, start at $(2,1)$ mm with $\mathbf v=(3,1)\times10^4$ m/s: canonical $L_z$ constant to $1.6\times10^{-10}$ (relative), kinetic $m(xv_y-yv_x)$ varying by $1.7\times$ its own size. The orbit centre $\mathbf r+\frac m{qB}(v_y,-v_x)=(2.1044,\,0.68681)$ mm stays at distance $\rho=0.330132$ mm from the particle (to 7 digits), $R_c=2.2136$ mm, and $\frac{qB}2(R_c^2-\rho^2)=3.838179\times10^{-25}$ kg m$^2$/s equals the measured $L_z$. Landau gauge: $y_c=-P_x/qB=-3.131905\times10^{-4}$ m, equal to the centre $(y_{\min}+y_{\max})/2$ of the simulated orbit.
+> - Proton, $B=1$ T, $E=0$, 20 periods (`cmx2_numbers.py` §4).
+> - Landau-$x$: $P_x$ constant to $0$ (relative variation $0.00$) while $P_y$ oscillates by $1.1\times10^{-22}$ kg m/s; Landau-$y$ the mirror image.
+> - Symmetric gauge, start at $(2,1)$ mm with $\mathbf v=(3,1)\times10^4$ m/s: canonical $L_z$ constant to $1.6\times10^{-10}$ (relative), kinetic $m(xv_y-yv_x)$ varying by $1.7\times$ its own size.
+> - The orbit centre $\mathbf r+\frac m{qB}(v_y,-v_x)=(2.1044,\,0.68681)$ mm stays at distance $\rho=0.330132$ mm from the particle (to 7 digits), $R_c=2.2136$ mm, and $\frac{qB}2(R_c^2-\rho^2)=3.838179\times10^{-25}$ kg m$^2$/s equals the measured $L_z$.
+> - Landau gauge: $y_c=-P_x/qB=-3.131905\times10^{-4}$ m, equal to the centre $(y_{\min}+y_{\max})/2$ of the simulated orbit.
 
 ## 5. The $\mathbf E\times\mathbf B$ drift as a one-dimensional problem (🔵 beyond)
 <span class="scope-extra-beyond">extra · beyond</span>
@@ -130,7 +145,13 @@ Add $\mathbf E=E\hat{\mathbf y}$ ($\phi=-Ey$) to the Landau-$x$ gauge: $H=\frac{
 ## 6. The relativistic Lagrangian and the covariant action (Goldstein §7.9-7.10, §8.4, LL2 §16, Jackson §12.1)
 <span class="scope-extra-book">extra · book</span>
 
-**Non-covariant form.** The free-particle Lagrangian is proportional to $\gamma^{-1}$: $L_{\rm free}=-mc^2\sqrt{1-v^2/c^2}$ (Jackson (12.7), from the requirement that $\gamma L$ be Lorentz invariant, since $dt=\gamma d\tau$ makes $A=\int\gamma L\,d\tau$ invariant; Goldstein's (7.141) is the full Lagrangian with the electromagnetic terms). Jackson (12.9)-(12.11) fixes the interaction by demanding that $\gamma L_{\rm int}$ be invariant, linear in the charge and the potentials, translation invariant and without higher than first time derivatives: $L_{\rm int}=-e\Phi+\frac ec\mathbf u\cdot\mathbf A$. Together (Goldstein (7.141), Jackson (12.12), Landau-Lifshitz (16.4)), in SI,
+- **Non-covariant form.** The free-particle Lagrangian is proportional to $\gamma^{-1}$: $L_{\rm free}=-mc^2\sqrt{1-v^2/c^2}$ (Jackson (12.7), from the requirement that $\gamma L$ be Lorentz invariant, since $dt=\gamma d\tau$ makes $A=\int\gamma L\,d\tau$ invariant; Goldstein's (7.141) is the full Lagrangian with the electromagnetic terms).
+- Jackson (12.9)-(12.11) fixes the interaction by demanding that $\gamma L_{\rm int}$ be invariant, linear in the charge and the potentials, translation invariant and without higher than first time derivatives:
+
+  $$
+  L_{\rm int}=-e\Phi+\frac ec\mathbf u\cdot\mathbf A.
+  $$
+- Together (Goldstein (7.141), Jackson (12.12), Landau-Lifshitz (16.4)), in SI,
 
 $$L=-mc^2\sqrt{1-\frac{v^2}{c^2}}-q\phi+q\mathbf A\cdot\mathbf v,\qquad\mathbf P=\gamma m\mathbf v+q\mathbf A,\qquad H=c\sqrt{(\mathbf P-q\mathbf A)^2+m^2c^2}+q\phi,$$
 

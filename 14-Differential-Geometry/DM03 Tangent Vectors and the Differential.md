@@ -18,7 +18,10 @@ tags: [subject/diff-geometry, type/chapter, taught, extra/book, extra/beyond, sr
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!warning] What the lecture source says and does not say
-> This is MT3184 **week 2** (Aug 10–14, slides DG4–DG6). The slides are **unreadable scans**; the weekly post says *"we introduced tangent spaces and differentials of smooth functions, computed both in local coordinates, and saw how these change when the coordinates change"*, and the syllabus outline lists "tangent vectors, the differential of a smooth map, computations in coordinates, the tangent bundle" ([[mt3184-differential-geometry-and-lie-groups/2026-08-14-august-10-14|Aug 10–14 note]]). The content is therefore taken from what was **examined**: [[mt3184-differential-geometry-and-lie-groups/2026-08-14-hw2|HW2]] (locality, product manifolds, change of basis, the antipodal map, curves realising a vector), [[mt3184-differential-geometry-and-lie-groups/2026-08-20-hw3|HW3]] Q1, and [[mt3184-differential-geometry-and-lie-groups/2026-09-03-test-i|Test 1]], and is written on Lee Ch. 3 ([[John M. Lee - Introduction to Smooth Manifolds.pdf#page=69|Lee Ch. 3, pp. 51–70]]; printed page = PDF page − 18). Whether the lecture defined tangent vectors by **derivations** (as here, which matches HW2 Q1 and Test 1 Q1) or by curves is not confirmed (`[!verify]`).
+> - This is MT3184 **week 2** (Aug 10–14, slides DG4–DG6).
+> - The slides are **unreadable scans**; the weekly post says *"we introduced tangent spaces and differentials of smooth functions, computed both in local coordinates, and saw how these change when the coordinates change"*, and the syllabus outline lists "tangent vectors, the differential of a smooth map, computations in coordinates, the tangent bundle" ([[mt3184-differential-geometry-and-lie-groups/2026-08-14-august-10-14|Aug 10–14 note]]).
+> - The content is therefore taken from what was **examined**: [[mt3184-differential-geometry-and-lie-groups/2026-08-14-hw2|HW2]] (locality, product manifolds, change of basis, the antipodal map, curves realising a vector), [[mt3184-differential-geometry-and-lie-groups/2026-08-20-hw3|HW3]] Q1, and [[mt3184-differential-geometry-and-lie-groups/2026-09-03-test-i|Test 1]], and is written on Lee Ch. 3 ([[John M. Lee - Introduction to Smooth Manifolds.pdf#page=69|Lee Ch. 3, pp. 51–70]]; printed page = PDF page − 18).
+> - Whether the lecture defined tangent vectors by **derivations** (as here, which matches HW2 Q1 and Test 1 Q1) or by curves is not confirmed (`[!verify]`).
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
 > 🟢 **In syllabus (taught, by post, HW2, HW3, Test 1)**
@@ -38,7 +41,9 @@ tags: [subject/diff-geometry, type/chapter, taught, extra/book, extra/beyond, sr
 > - identify $T_{(p,q)}(M\times N)\cong T_pM\oplus T_qN$.
 
 > [!intuition] The one-sentence story
-> A tangent vector at $p$ is *a way of differentiating functions at $p$*: it takes a smooth function $f$ and returns "the rate of change of $f$ in some direction". On $\mathbb R^n$ every such rule is a directional derivative, so tangent vectors are arrows; on a manifold there are no ambient arrows, but the *differentiation rules* still make sense, and they form an $n$-dimensional vector space $T_pM$. The **differential** of a smooth map is "how the map stretches directions", the linear map that best approximates $F$ at $p$ (PA13's total derivative, now between tangent spaces).
+> - A tangent vector at $p$ is *a way of differentiating functions at $p$*: it takes a smooth function $f$ and returns "the rate of change of $f$ in some direction".
+> - On $\mathbb R^n$ every such rule is a directional derivative, so tangent vectors are arrows; on a manifold there are no ambient arrows, but the *differentiation rules* still make sense, and they form an $n$-dimensional vector space $T_pM$.
+> - The **differential** of a smooth map is "how the map stretches directions", the linear map that best approximates $F$ at $p$ (PA13's total derivative, now between tangent spaces).
 
 ```mermaid
 flowchart LR
@@ -59,7 +64,9 @@ flowchart LR
 <span class="scope-taught">taught</span> *Source: HW2 Q1, Test 1 Q1* · <span class="scope-extra-book">extra · book</span> *Lee Lemma 3.1, Prop. 3.2, Cor. 3.3*
 
 > [!intuition] Why not "arrows"?
-> On a sphere, an arrow at $p$ pointing "outwards" is not tangent; and an arrow "tangent to the sphere" exists only because the sphere sits in $\mathbb R^3$. A manifold has no ambient space, so we must say what a direction *is* intrinsically. The answer: a direction is a way of **differentiating**: $f\mapsto\frac{d}{dt}f(p+tw)|_{t=0}$ in $\mathbb R^n$. Two properties characterise such rules, linearity and the product rule, and these make sense on any manifold.
+> - On a sphere, an arrow at $p$ pointing "outwards" is not tangent; and an arrow "tangent to the sphere" exists only because the sphere sits in $\mathbb R^3$.
+> - A manifold has no ambient space, so we must say what a direction *is* intrinsically. The answer: a direction is a way of **differentiating**: $f\mapsto\frac{d}{dt}f(p+tw)|_{t=0}$ in $\mathbb R^n$.
+> - Two properties characterise such rules, linearity and the product rule, and these make sense on any manifold.
 
 > [!definition] Definition
 > Let $M$ be a smooth manifold and $p\in M$. A **tangent vector** (a *derivation at $p$*) is a linear map $v:C^\infty(M)\to\mathbb R$ satisfying
@@ -69,7 +76,9 @@ flowchart LR
 **Elementary properties** (Lee Lemma 3.1). $v(c)=0$ for every constant $c$ (apply the rule to $1\cdot1$: $v(1)=2v(1)$); and $v(fg)=0$ if $f(p)=g(p)=0$.
 
 > [!key] Locality (HW2 Q1, Test 1 Q1)
-> If $f=g$ on a neighbourhood of $p$, then $vf=vg$ for every $v\in T_pM$. *Proof.* Put $u=f-g$ and take a bump function $\psi$ with $\psi(p)=1$, $\operatorname{supp}\psi\subseteq\{u=0\}$ ([[DM02 Smooth Maps and Partitions of Unity]] §2). Then $\psi u\equiv0$, so $0=v(\psi u)=\psi(p)vu+u(p)v\psi=vu$. $\square$ Hence $v$ depends only on the germ of $f$ at $p$, and for an open set $U\ni p$ one may regard $T_pU=T_pM$ (Lee Prop. 3.9).
+> - If $f=g$ on a neighbourhood of $p$, then $vf=vg$ for every $v\in T_pM$.
+> - *Proof.* Put $u=f-g$ and take a bump function $\psi$ with $\psi(p)=1$, $\operatorname{supp}\psi\subseteq\{u=0\}$ ([[DM02 Smooth Maps and Partitions of Unity]] §2).
+> - Then $\psi u\equiv0$, so $0=v(\psi u)=\psi(p)vu+u(p)v\psi=vu$. $\square$ Hence $v$ depends only on the germ of $f$ at $p$, and for an open set $U\ni p$ one may regard $T_pU=T_pM$ (Lee Prop. 3.9).
 
 > [!proposition] $T_a\mathbb R^n$ has basis $\partial/\partial x^i|_a$ (Lee Prop. 3.2, Cor. 3.3)
 > The derivations $\dfrac{\partial}{\partial x^i}\Big|_a f=\dfrac{\partial f}{\partial x^i}(a)$, $i=1,\dots,n$, form a basis of $T_a\mathbb R^n$; every $v$ equals $\sum_iv(x^i)\,\partial/\partial x^i|_a$. In particular $\dim T_a\mathbb R^n=n$.
@@ -77,7 +86,11 @@ flowchart LR
 > [!proof] Proof · $T_a\mathbb R^n$ has basis $\partial/\partial x^i|_a$ (Lee Prop. 3.2, Cor. 3.3)
 > **1.** Let $f\in C^\infty(\mathbb R^n)$ (by locality one may work on a convex neighbourhood). **Hadamard's lemma:** $f(x)=f(a)+\sum_i(x^i-a^i)g_i(x)$ with $g_i(x)=\int_0^1\partial_if(a+t(x-a))\,dt$ smooth and $g_i(a)=\partial_if(a)$ (fundamental theorem of calculus along the segment).
 >
-> **2.** Apply the derivation $v$: constants die, and for each product $(x^i-a^i)g_i$ the rule gives $v\big((x^i-a^i)g_i\big)=(a^i-a^i)v(g_i)+g_i(a)\,v(x^i-a^i)=\partial_if(a)\,v(x^i)$.
+> **2.** Apply the derivation $v$: constants die, and for each product $(x^i-a^i)g_i$ the rule gives
+>
+> $$
+> v\big((x^i-a^i)g_i\big)=(a^i-a^i)v(g_i)+g_i(a)\,v(x^i-a^i)=\partial_if(a)\,v(x^i).
+> $$
 >
 > **3.** Hence $vf=\sum_iv(x^i)\,\partial_if(a)$. So the $\partial_i|_a$ span; they are independent since $\partial_i|_a(x^j)=\delta_i^j$. $\square$
 
@@ -127,11 +140,19 @@ flowchart LR
 > Stereographic atlas of $S^2$: $\varphi=\psi_1$ (from the north pole), $\psi=\psi_2$ (from the south pole); $p=(\tfrac{\sqrt3}2,\tfrac12,0)$, so $\varphi(p)=u=(\tfrac{\sqrt3}2,\tfrac12)$ (on the equator $\psi_1=\psi_2$). Let $X=1\cdot\partial/\partial u^1+2\cdot\partial/\partial u^2$ at $p$ and $f$ the function with $f\circ\varphi^{-1}(u^1,u^2)=u^1+2(u^2)^2$.
 > **(a)** $Xf=X^1\frac{\partial\widehat f}{\partial u^1}+X^2\frac{\partial\widehat f}{\partial u^2}=1\cdot1+2\cdot(4u^2)=1+2\cdot2=\mathbf5$. (Independent check: differentiating $f$ along the curve $t\mapsto\varphi^{-1}(u+tX)$ numerically gives $5.000000$.)
 > **(b)** The transition is $w\mapsto w/|w|^2$ with Jacobian $J(u)=\dfrac1{|u|^2}\big(I-2\hat u\hat u^T\big)$; here $|u|=1$, so $J=I-2uu^T=\begin{pmatrix}-\frac12&-\frac{\sqrt3}2\\-\frac{\sqrt3}2&\frac12\end{pmatrix}$ and
-> $$\widetilde X=JX=\Big(-\tfrac12-\sqrt3,\ 1-\tfrac{\sqrt3}2\Big)=(-2.232051,\ 0.133975)$$
+> $$
+> \begin{aligned}
+> \widetilde X&=JX\\
+> &=\Big(-\tfrac12-\sqrt3,\ 1-\tfrac{\sqrt3}2\Big)\\
+> &=(-2.232051,\ 0.133975)
+> \end{aligned}
+> $$
 > in the $\psi$-basis (the finite-difference derivative of $t\mapsto\psi(\varphi^{-1}(u+tX))$ gives the same two numbers). Check by another route: $\widetilde Xf$ must also be $5$ if one rewrites $f$ in the $\psi$ coordinates ($f\circ\psi^{-1}(\tilde u)=\tilde u^1/|\tilde u|^2+2(\tilde u^2)^2/|\tilde u|^4$ since $u=\tilde u/|\tilde u|^2$).
 
 > [!example] Test 1 Q4: stereographic basis $\to$ graph basis at the north pole
-> At $p=N=(0,0,1)$ the stereographic chart containing $N$ is $\psi=\psi_2$, $\psi(N)=(0,0)$; the graph chart is $\varphi_3^+(x,y,z)=(x,y)$. The transition $\varphi_3^+\circ\psi^{-1}(w)=\dfrac{2w}{1+|w|^2}$ has Jacobian $2I$ at $w=0$ (finite difference: $[[2,0],[0,2]]$). So $X=(1,2)$ in the stereographic basis becomes $(2,4)$ in the graph basis.
+> - At $p=N=(0,0,1)$ the stereographic chart containing $N$ is $\psi=\psi_2$, $\psi(N)=(0,0)$; the graph chart is $\varphi_3^+(x,y,z)=(x,y)$.
+> - The transition $\varphi_3^+\circ\psi^{-1}(w)=\dfrac{2w}{1+|w|^2}$ has Jacobian $2I$ at $w=0$ (finite difference: $[[2,0],[0,2]]$).
+> - So $X=(1,2)$ in the stereographic basis becomes $(2,4)$ in the graph basis.
 
 > [!example] The antipodal map (HW2 Q4)
 > In the charts $\psi_2$ at $N$ and $\psi_1$ at $S$ the antipodal map is $u\mapsto-u$ ([[DM02 Smooth Maps and Partitions of Unity]] §1), so $dF_N=-I_2$ in coordinate bases: it reverses every tangent vector at the pole.
@@ -143,7 +164,9 @@ flowchart LR
 > For a smooth curve $\gamma:J\to M$ ($J\subseteq\mathbb R$ an interval) the **velocity** at $t_0$ is $\gamma'(t_0)=d\gamma_{t_0}\big(\tfrac{d}{dt}\big|_{t_0}\big)\in T_{\gamma(t_0)}M$, i.e. $\gamma'(t_0)f=(f\circ\gamma)'(t_0)$. In a chart its components are the derivatives of the coordinate functions: $\gamma'(t_0)=\sum_i(x^i\circ\gamma)'(t_0)\,\partial/\partial x^i|_{\gamma(t_0)}$.
 
 > [!key] Every tangent vector is a velocity vector (HW2 Q5; Lee Prop. 3.23)
-> For $v\in T_pM$ there are $\varepsilon>0$ and a smooth curve $\gamma:(-\varepsilon,\varepsilon)\to M$ with $\gamma(0)=p$, $\gamma'(0)=v$. *Proof.* In a chart centred at $p$ with $v=\sum v^i\partial_i|_p$ take $\gamma(t)=\varphi^{-1}(tv^1,\dots,tv^n)$ for $|t|$ small. $\square$ And **differentials are computed along curves** (Lee Cor. 3.25): $dF_p(v)=(F\circ\gamma)'(0)$ for any $\gamma$ with $\gamma'(0)=v$.
+> - For $v\in T_pM$ there are $\varepsilon>0$ and a smooth curve $\gamma:(-\varepsilon,\varepsilon)\to M$ with $\gamma(0)=p$, $\gamma'(0)=v$.
+> - *Proof.* In a chart centred at $p$ with $v=\sum v^i\partial_i|_p$ take $\gamma(t)=\varphi^{-1}(tv^1,\dots,tv^n)$ for $|t|$ small.
+> - $\square$ And **differentials are computed along curves** (Lee Cor. 3.25): $dF_p(v)=(F\circ\gamma)'(0)$ for any $\gamma$ with $\gamma'(0)=v$.
 
 > [!example] HW3 Q1, completely worked, with numbers
 > $\alpha(t)=(t,2t,\sqrt{1-5t^2})$ lies on $S^2$; $p=\alpha(\tfrac14)=(\tfrac14,\tfrac12,\tfrac{\sqrt{11}}4)=(0.25,\,0.5,\,0.829156)$.
@@ -165,10 +188,14 @@ flowchart LR
 >
 > **3.** Thus $\alpha$ sends the basis $\{\partial_{x^i},\partial_{y^j}\}$ to the basis $\{(\partial_{x^i},0),(0,\partial_{y^j})\}$. $\square$
 
-This identification is used everywhere a **product** appears, for instance for the multiplication $m:G\times G\to G$ of a Lie group, $dm_{(e,e)}(X,Y)=X+Y$ (HW4 Q6, [[DM08 Lie Groups]]). **Open subsets:** $T_pU=T_pM$ for $U\subseteq M$ open. **Vector spaces:** $T_aV\cong V$ canonically ($v\mapsto D_v|_a$, Lee Prop. 3.13), the reason why on $\mathbb R^n$ "tangent vectors are arrows" and why $T_I\,GL(n,\mathbb R)\cong M(n,\mathbb R)$.
+- This identification is used everywhere a **product** appears, for instance for the multiplication $m:G\times G\to G$ of a Lie group, $dm_{(e,e)}(X,Y)=X+Y$ (HW4 Q6, [[DM08 Lie Groups]]).
+- **Open subsets:** $T_pU=T_pM$ for $U\subseteq M$ open.
+- **Vector spaces:** $T_aV\cong V$ canonically ($v\mapsto D_v|_a$, Lee Prop. 3.13), the reason why on $\mathbb R^n$ "tangent vectors are arrows" and why $T_I\,GL(n,\mathbb R)\cong M(n,\mathbb R)$.
 
 > [!extra-book]- 🟡 Extra (book): other definitions of $T_pM$
-> *Equivalence classes of curves:* $\gamma_1\sim\gamma_2$ iff $(\varphi\circ\gamma_1)'(0)=(\varphi\circ\gamma_2)'(0)$ in one (hence every) chart. *Physicists' definition:* a vector is an $n$-tuple $(v^i)$ per chart transforming by the Jacobian (the transformation law above). All three agree (Lee pp. 66–70; Tu §2). The derivation definition needs no choices and gives a vector space for free.
+> - *Equivalence classes of curves:* $\gamma_1\sim\gamma_2$ iff $(\varphi\circ\gamma_1)'(0)=(\varphi\circ\gamma_2)'(0)$ in one (hence every) chart.
+> - *Physicists' definition:* a vector is an $n$-tuple $(v^i)$ per chart transforming by the Jacobian (the transformation law above).
+> - All three agree (Lee pp. 66–70; Tu §2). The derivation definition needs no choices and gives a vector space for free.
 
 > [!pitfall] Pushforward is not defined for functions alone
 > $dF_p(v)(f)=v(f\circ F)$ takes a function on $N$ and returns a number via a vector at $p\in M$: vectors go *forward* with $F$, functions go *backward*. A vector *field* on $M$ does not in general push forward to $N$ (that needs $F$ injective-ish, or a diffeomorphism), [[DM10 Vector Fields and Lie Brackets]].

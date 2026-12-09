@@ -20,7 +20,13 @@ tags: [subject/climate, type/concept, taught, src/suhas-pre, src/suhas-post, sta
 > [!intuition] In one picture
 > Stand in a swimming pool: water presses on you from every side, but it is the *difference* between the push on your front and the push on your back that moves you. Air is the same: a uniform pressure, however large, does nothing; only a pressure **difference** across the parcel pushes it, from high toward low.
 
-**Derivation.** A box $\delta x\,\delta y\,\delta z$: pressure on the two faces normal to $x$ is $p\mp\tfrac12\frac{\partial p}{\partial x}\delta x$, so the net force is $F_x=-\frac{\partial p}{\partial x}\delta x\,\delta y\,\delta z$; dividing by the mass $\rho\,\delta x\,\delta y\,\delta z$ gives $F_x/m=-\frac1\rho\frac{\partial p}{\partial x}$. Same for $y,z$; the vertical component combined with gravity gives hydrostatic balance ([[CL06 Hydrostatic Balance and Vertical Structure]]).
+**Derivation.** A box $\delta x\,\delta y\,\delta z$: pressure on the two faces normal to $x$ is $p\mp\tfrac12\frac{\partial p}{\partial x}\delta x$, so the net force is $F_x=-\frac{\partial p}{\partial x}\delta x\,\delta y\,\delta z$; dividing by the mass $\rho\,\delta x\,\delta y\,\delta z$ gives
+
+$$
+F_x/m=-\frac1\rho\frac{\partial p}{\partial x}.
+$$
+
+Same for $y,z$; the vertical component combined with gravity gives hydrostatic balance ([[CL06 Hydrostatic Balance and Vertical Structure]]).
 
 **Numbers.** Surface charts with 4 hPa isobars 300 km apart: $|\nabla p|=1.33\times10^{-3}$ Pa m⁻¹, so the force is $1.1\times10^{-3}$ m s⁻² ($\approx10^{-4}\,g$): tiny, but it acts for hours over thousands of kilometres.
 

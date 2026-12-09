@@ -46,7 +46,9 @@ tags: [subject/qm, type/practice, taught, extra/beyond, src/exam-paper, status/d
 > [!question] Q5 (10) · Show $\frac d{dt}\int\Psi_1^*\Psi_2\,dx=0$ for any two normalisable solutions with the same $V$.
 
 > [!solution]- Solution ([[QM03 States Operators and Measurement]])
-> $\partial_t\Psi=\frac1{i\hbar}H\Psi$ and $\partial_t\Psi^*=-\frac1{i\hbar}(H\Psi)^*$ ($V$ real). So $\frac d{dt}\int\Psi_1^*\Psi_2=\frac1{i\hbar}\big[\int\Psi_1^*H\Psi_2-\int(H\Psi_1)^*\Psi_2\big]=0$, because $H$ is **Hermitian**. To show the Hermiticity of the kinetic term, integrate by parts twice; the boundary terms vanish for normalisable states. The $V$ terms cancel directly. Inner products, hence probabilities, are preserved: unitary evolution.
+> - $\partial_t\Psi=\frac1{i\hbar}H\Psi$ and $\partial_t\Psi^*=-\frac1{i\hbar}(H\Psi)^*$ ($V$ real). So $\frac d{dt}\int\Psi_1^*\Psi_2=\frac1{i\hbar}\big[\int\Psi_1^*H\Psi_2-\int(H\Psi_1)^*\Psi_2\big]=0$, because $H$ is **Hermitian**.
+> - To show the Hermiticity of the kinetic term, integrate by parts twice; the boundary terms vanish for normalisable states.
+> - The $V$ terms cancel directly. Inner products, hence probabilities, are preserved: unitary evolution.
 
 > [!question] Q6 (28) · Infinite well, $n$-th state: $\langle x\rangle$, $\langle x^2\rangle$, $\langle p\rangle$, $\langle p^2\rangle$, $\sigma_x$, $\sigma_p$. Check the uncertainty principle; which state is closest to the limit?
 
@@ -63,13 +65,21 @@ tags: [subject/qm, type/practice, taught, extra/beyond, src/exam-paper, status/d
 
 > [!solution]- Solution ([[QM04 The Particle in a Box]], [[QM03 States Operators and Measurement]])
 > Centre the boxes at 0. Old state $\psi=\sqrt{2/L}\cos(\pi x/L)$ on $|x|<L/2$; new ground state $\phi_1=\sqrt{1/L}\cos(\pi x/2L)$ on $|x|<L$.
-> $$c_1=\frac{\sqrt2}L\int_{-L/2}^{L/2}\cos\frac{\pi x}L\cos\frac{\pi x}{2L}dx=\frac{\sqrt2}L\cdot\frac{4\sqrt2L}{3\pi}=\frac8{3\pi}.$$
+> $$
+> \begin{aligned}
+> c_1&=\frac{\sqrt2}L\int_{-L/2}^{L/2}\cos\frac{\pi x}L\cos\frac{\pi x}{2L}dx\\
+> &=\frac{\sqrt2}L\cdot\frac{4\sqrt2L}{3\pi}\\
+> &=\frac8{3\pi}.
+> \end{aligned}
+> $$
 > (Product-to-sum: $\tfrac12[\cos\frac{3\pi x}{2L}+\cos\frac{\pi x}{2L}]$, which integrates to $\frac{L}{3\pi}2\sqrt2+\frac L\pi2\sqrt2$, halved.) So $P=(8/3\pi)^2=$ **0.72** ✓ (checked numerically). For a one-sided expansion ($[0,L]\to[0,2L]$) it would be $32/9\pi^2=0.36$, which is why "symmetrically" matters.
 
 > [!question] Q8 (10) · $\psi_p=(2\pi\hbar)^{-3/2}e^{i\mathbf p\cdot\mathbf r/\hbar}$: find $\mathbf j$ and the density, and compare with $\mathbf j=\rho\mathbf v$.
 
 > [!solution]- Solution ([[QM08 Quantum Tunnelling]])
-> $\mathbf j=\frac\hbar{2mi}(\psi^*\nabla\psi-\psi\nabla\psi^*)=|\psi|^2\frac{\mathbf p}m=\dfrac1{(2\pi\hbar)^3}\dfrac{\mathbf p}m$, and $\rho=|\psi|^2=(2\pi\hbar)^{-3}$. So $\mathbf j=\rho\mathbf v$ with $\mathbf v=\mathbf p/m$, exactly the form of a classical (or EM charge) current: a density moving with the classical velocity. The momentum density $\rho\mathbf p=m\mathbf j$.
+> - $\mathbf j=\frac\hbar{2mi}(\psi^*\nabla\psi-\psi\nabla\psi^*)=|\psi|^2\frac{\mathbf p}m=\dfrac1{(2\pi\hbar)^3}\dfrac{\mathbf p}m$, and $\rho=|\psi|^2=(2\pi\hbar)^{-3}$.
+> - So $\mathbf j=\rho\mathbf v$ with $\mathbf v=\mathbf p/m$, exactly the form of a classical (or EM charge) current: a density moving with the classical velocity.
+> - The momentum density $\rho\mathbf p=m\mathbf j$.
 
 ## End-semester (Nov 2025)
 

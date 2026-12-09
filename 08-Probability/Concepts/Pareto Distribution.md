@@ -22,7 +22,9 @@ tags: [subject/probability, type/concept, taught, extra/beyond, src/lecture-note
 > A heavy power-law tail: huge values are rare but not exponentially rare.
 
 ## Facts (checked)
-Median: $1-x^{-a}=\tfrac12\Rightarrow2^{1/a}$ ($1.4142$ for $a=2$, $2$ for $a=1$); mode $1$ (the density is strictly decreasing, maximal at the boundary). Mean $\frac a{a-1}$ for $a>1$ ($2$ for $a=2$), **infinite for $a\le1$**; variance finite only for $a>2$. If $Y\sim\mathrm{Expo}(a)$ then $X=e^Y$ is Pareto$(a)$ because $P[X>x]=P[Y>\ln x]=x^{-a}$: a Pareto is the exponential of an exponential. Scale-free: $P[X>2x\mid X>x]=2^{-a}$ for every $x$ (compare the **memoryless** exponential, $P[Y>t+s\mid Y>s]$ independent of $s$).
+- Median: $1-x^{-a}=\tfrac12\Rightarrow2^{1/a}$ ($1.4142$ for $a=2$, $2$ for $a=1$); mode $1$ (the density is strictly decreasing, maximal at the boundary).
+- Mean $\frac a{a-1}$ for $a>1$ ($2$ for $a=2$), **infinite for $a\le1$**; variance finite only for $a>2$. If $Y\sim\mathrm{Expo}(a)$ then $X=e^Y$ is Pareto$(a)$ because $P[X>x]=P[Y>\ln x]=x^{-a}$: a Pareto is the exponential of an exponential.
+- Scale-free: $P[X>2x\mid X>x]=2^{-a}$ for every $x$ (compare the **memoryless** exponential, $P[Y>t+s\mid Y>s]$ independent of $s$).
 
 > [!pitfall] No mean, no CLT
 > For $a\le2$ the variance is infinite and the CLT fails for sums of Paretos ([[PR06 Moments Generating Functions and Limit Theorems]] §5).

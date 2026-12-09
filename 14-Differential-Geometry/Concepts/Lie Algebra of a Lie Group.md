@@ -21,7 +21,9 @@ tags: [subject/diff-geometry, type/concept, taught, src/lecture-notes, src/book,
 > [!intuition] In one picture
 > The group seen at the identity: $T_eG$ with the bracket of left-invariant fields.
 
-$\mathfrak{sl}(n)=\{\operatorname{tr}=0\}$, $\mathfrak{so}(n)=\{A+A^T=0\}$, $\mathfrak u(n)=\{A+A^*=0\}$, $\mathfrak{su}(n)=\mathfrak u(n)\cap\{\operatorname{tr}=0\}$ ([[Matrix Lie Algebras]]). $\mathfrak{so}(3)\cong\mathfrak{su}(2)\cong(\mathbb R^3,\times)$. Abelian group $\Rightarrow$ abelian algebra (HW6 Q6). The group is recovered from $\mathfrak g$ only for simply connected $G$ ([[DM15 Closed Subgroups and the Lie Correspondence]]).
+- $\mathfrak{sl}(n)=\{\operatorname{tr}=0\}$, $\mathfrak{so}(n)=\{A+A^T=0\}$, $\mathfrak u(n)=\{A+A^*=0\}$, $\mathfrak{su}(n)=\mathfrak u(n)\cap\{\operatorname{tr}=0\}$ ([[Matrix Lie Algebras]]).
+- $\mathfrak{so}(3)\cong\mathfrak{su}(2)\cong(\mathbb R^3,\times)$. Abelian group $\Rightarrow$ abelian algebra (HW6 Q6).
+- The group is recovered from $\mathfrak g$ only for simply connected $G$ ([[DM15 Closed Subgroups and the Lie Correspondence]]).
 
 Used in: [[DM11 The Lie Algebra of a Lie Group]], [[DM14 One-Parameter Subgroups and the Exponential Map]], [[DM15 Closed Subgroups and the Lie Correspondence]]. Related: [[Lie Algebra]] · [[Left-Invariant Vector Field]] · [[Matrix Lie Algebras]] · [[Induced Lie Algebra Homomorphism]] · [[Lie Group]].
 

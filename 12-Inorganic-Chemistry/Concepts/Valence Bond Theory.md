@@ -16,7 +16,8 @@ tags: [subject/chemistry, type/concept, taught, extra/book, src/slides, src/book
 > 🟢 **taught:** [[chem pre-ms .pdf#page=9|slides 8–12]]. · 🟡 **extra · book:** Shriver and Atkins ([[Shriver and Atkins Inorganic Chemistry 5th Ed.pdf#page=66|PDF pp.66–68]]).
 
 > [!definition] Definition
-> A $\sigma$ bond is the spin-paired overlap of two orbitals with cylindrical symmetry about the axis; a $\pi$ bond is side-on overlap. $\mathrm{N_2}$: $1\sigma+2\pi$. The $\mathrm{H_2}$ wavefunction is $\chi_A(1)\chi_B(2)+\chi_A(2)\chi_B(1)$ ([[Heitler-London Wavefunction]]).
+> - A $\sigma$ bond is the spin-paired overlap of two orbitals with cylindrical symmetry about the axis; a $\pi$ bond is side-on overlap.
+> - $\mathrm{N_2}$: $1\sigma+2\pi$. The $\mathrm{H_2}$ wavefunction is $\chi_A(1)\chi_B(2)+\chi_A(2)\chi_B(1)$ ([[Heitler-London Wavefunction]]).
 
 > [!intuition] In one picture
 > Lewis's electron pair, written as a wavefunction: two electrons with opposite spins shared by two atomic orbitals.

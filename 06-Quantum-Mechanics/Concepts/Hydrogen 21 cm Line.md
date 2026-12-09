@@ -16,7 +16,8 @@ tags: [subject/qm, type/concept, extra/book, extra/beyond, src/book, src/own-not
 > 🟡 **Extra · book:** Griffiths hyperfine splitting (`[verify]` section); Sakurai §3.8. 🔵 **Extra · beyond:** the numbers ([[QM09 The Stern-Gerlach Experiment and Spin|QM09]] §10, §13).
 
 > [!definition] Definition and key results
-> $H_{\rm hf}=(A/\hbar^2)\,\mathbf I\cdot\mathbf S$: triplet ($F=1$) above singlet ($F=0$) by $A$. $\nu=1420.405752$ MHz, $\Delta E=5.874\ \mu$eV, $\lambda=21.106$ cm, $h\nu/k_B=68.2$ mK. Contact-interaction estimate $\frac43g_p\frac{m_e}{m_p}\alpha^4m_ec^2=5.877\ \mu$eV ($0.05\,\%$ off).
+> - $H_{\rm hf}=(A/\hbar^2)\,\mathbf I\cdot\mathbf S$: triplet ($F=1$) above singlet ($F=0$) by $A$. $\nu=1420.405752$ MHz, $\Delta E=5.874\ \mu$eV, $\lambda=21.106$ cm, $h\nu/k_B=68.2$ mK.
+> - Contact-interaction estimate $\frac43g_p\frac{m_e}{m_p}\alpha^4m_ec^2=5.877\ \mu$eV ($0.05\,\%$ off).
 
 > [!intuition] In one picture
 > The electron and proton spins of hydrogen flip relative to each other and emit a radio photon: a *spin-flip* seen across the galaxy.

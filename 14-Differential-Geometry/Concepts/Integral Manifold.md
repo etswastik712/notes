@@ -17,7 +17,8 @@ tags: [subject/diff-geometry, type/concept, taught, extra/book, src/lecture-note
 > 🟡 **extra · book:** [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=509|Lee p. 491]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=518|Prop 19.16, p. 500]].
 
 > [!definition] Definition
-> A nonempty **immersed** submanifold $N\subseteq M$ with $T_pN=D_p$ for **every** $p\in N$. $D$ is **integrable** if every point lies in an integral manifold. Integral manifolds of an involutive $D$ meet a flat chart in a **countable union of open subsets of slices** (Prop 19.16) and are **weakly embedded** (Thm 19.17).
+> - A nonempty **immersed** submanifold $N\subseteq M$ with $T_pN=D_p$ for **every** $p\in N$. $D$ is **integrable** if every point lies in an integral manifold.
+> - Integral manifolds of an involutive $D$ meet a flat chart in a **countable union of open subsets of slices** (Prop 19.16) and are **weakly embedded** (Thm 19.17).
 
 > [!intuition] In one picture
 > A surface that is everywhere tangent to the plane field: the plane field is its tangent-plane field.

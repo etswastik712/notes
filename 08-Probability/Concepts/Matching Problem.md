@@ -16,13 +16,26 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 > 🟢 **taught:** [[ilovepdf_merged-1.pdf#page=9|class notes 12 Aug]].
 
 > [!definition] Definition
-> $P[\text{no match}]=\sum_{k=0}^n\dfrac{(-1)^k}{k!}\to e^{-1}=0.3679$; the number of derangements is $D_n=n!\sum_{k=0}^n\frac{(-1)^k}{k!}$.
+> $P[\text{no match}]=\sum_{k=0}^n\dfrac{(-1)^k}{k!}\to e^{-1}=0.3679$; the number of derangements is
+>
+> $$
+> D_n=n!\sum_{k=0}^n\frac{(-1)^k}{k!}.
+> $$
 
 > [!intuition] In one picture
 > Shuffle $n$ coats back at random: the chance nobody gets their own is about $1/e$, almost regardless of $n$.
 
 ## Derivation
-$A_i$ = person $i$ gets their coat. $P[A_{i_1}\cap\dots\cap A_{i_k}]=\frac{(n-k)!}{n!}$ and there are $\binom nk$ intersections, so $P[\cup A_i]=\sum_{k\ge1}(-1)^{k+1}\binom nk\frac{(n-k)!}{n!}=\sum_{k\ge1}\frac{(-1)^{k+1}}{k!}$.
+$A_i$ = person $i$ gets their coat.
+
+$P[A_{i_1}\cap\dots\cap A_{i_k}]=\frac{(n-k)!}{n!}$ and there are $\binom nk$ intersections, so
+
+$$
+\begin{aligned}
+P[\cup A_i]&=\sum_{k\ge1}(-1)^{k+1}\binom nk\frac{(n-k)!}{n!}\\
+&=\sum_{k\ge1}\frac{(-1)^{k+1}}{k!}
+\end{aligned}.
+$$
 
 ## Numbers
 No match: $n=3$: $0.3333$; $n=4$: $0.375$; $n=5$: $0.3667$; $n=10$: $0.367879$. At least one match is $\approx0.632$. Simulation agrees (Figure PR1.1).

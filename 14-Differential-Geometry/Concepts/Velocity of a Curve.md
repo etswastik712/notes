@@ -21,7 +21,8 @@ tags: [subject/diff-geometry, type/concept, taught, src/lecture-notes, src/book,
 > [!intuition] In one picture
 > The instantaneous direction of motion along a path, as a rule for differentiating functions along the path.
 
-HW3 Q1: $\alpha(t)=(t,2t,\sqrt{1-5t^2})$: $\alpha'(\tfrac14)=(1,2)$ in the $\varphi_3^+$ basis and $(1,-5/\sqrt{11})$ in the $\varphi_2^+$ basis. Velocities of curves on $S^2\subset\mathbb R^3$ are orthogonal to the position. Integral curves of vector fields ([[Integral Curve]]) are curves whose velocity is prescribed.
+- HW3 Q1: $\alpha(t)=(t,2t,\sqrt{1-5t^2})$: $\alpha'(\tfrac14)=(1,2)$ in the $\varphi_3^+$ basis and $(1,-5/\sqrt{11})$ in the $\varphi_2^+$ basis.
+- Velocities of curves on $S^2\subset\mathbb R^3$ are orthogonal to the position. Integral curves of vector fields ([[Integral Curve]]) are curves whose velocity is prescribed.
 
 Used in: [[DM03 Tangent Vectors and the Differential]]. Related: [[Tangent Vector]] · [[Differential of a Smooth Map]] · [[Integral Curve]].
 

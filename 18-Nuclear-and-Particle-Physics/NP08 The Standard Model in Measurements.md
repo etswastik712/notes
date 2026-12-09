@@ -22,7 +22,9 @@ tags: [subject/nuclear-particle, type/chapter, extra/book, extra/beyond, src/boo
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
 > [!intuition] Starting point
-> A representation tells you the internal components a gauge transformation mixes. The triplet index labels three colours, the doublet index two weak components, and hypercharge fixes the Abelian coupling once its normalisation is chosen. Their measured coupling constants and the Higgs vacuum scale must be supplied to obtain rates.
+> - A representation tells you the internal components a gauge transformation mixes.
+> - The triplet index labels three colours, the doublet index two weak components, and hypercharge fixes the Abelian coupling once its normalisation is chosen.
+> - Their measured coupling constants and the Higgs vacuum scale must be supplied to obtain rates.
 
 > [!key] After this chapter you can
 > - Read the gauge charges of one generation and infer allowed vertices.
@@ -38,12 +40,17 @@ tags: [subject/nuclear-particle, type/chapter, extra/book, extra/beyond, src/boo
 
 <span class="scope-extra-book">extra · book</span> *Griffiths chs. 9–11; Martin & Shaw; Peskin–Schroeder chs. 20–21*
 
-Use $SU(3)_c\times SU(2)_L\times U(1)_Y$ and $Q=T_3+Y$. For one generation write $Q_L:(3,2,1/6)$, $u_R:(3,1,2/3)$, $d_R:(3,1,-1/3)$, $L_L:(1,2,-1/2)$ and $e_R:(1,1,-1)$. Here the first two entries give representation dimensions and the last gives hypercharge. The Higgs is $(1,2,1/2)$. Gauge interactions act on the indicated charges. Three generations repeat the representations, with different Yukawa parameters. The minimal renormalisable field content has no neutrino mass term giving the observed splittings, so oscillations motivate additional ingredients in the neutrino sector.
+- Use $SU(3)_c\times SU(2)_L\times U(1)_Y$ and $Q=T_3+Y$. For one generation write $Q_L:(3,2,1/6)$, $u_R:(3,1,2/3)$, $d_R:(3,1,-1/3)$, $L_L:(1,2,-1/2)$ and $e_R:(1,1,-1)$.
+- Here the first two entries give representation dimensions and the last gives hypercharge. The Higgs is $(1,2,1/2)$.
+- Gauge interactions act on the indicated charges. Three generations repeat the representations, with different Yukawa parameters.
+- The minimal renormalisable field content has no neutrino mass term giving the observed splittings, so oscillations motivate additional ingredients in the neutrino sector.
 
 > [!example] Infer a selection rule · 🔵 Extra beyond
 > An electron has no colour charge, so it has no direct electron–gluon vertex. An electron–positron collider still produces hadronic jets because $\gamma^*$ or $Z$ couples to quarks, and those quarks radiate gluons.
 
-The gluon, photon, and $W/Z$ interactions play very different roles at low energy. The photon couples to electric charge, charged weak currents change members of weak doublets, and neutral currents see both $T_3$ and $Q$. The Higgs coupling to a Dirac fermion is proportional to its mass at tree level. Gauge boson masses and their Higgs couplings likewise derive from the scalar kinetic term. Gauge anomaly cancellation is a quantum consistency condition, checked in [[QF12 Electroweak Theory Symmetry Breaking and Anomalies]].
+- The gluon, photon, and $W/Z$ interactions play very different roles at low energy. The photon couples to electric charge, charged weak currents change members of weak doublets, and neutral currents see both $T_3$ and $Q$.
+- The Higgs coupling to a Dirac fermion is proportional to its mass at tree level. Gauge boson masses and their Higgs couplings likewise derive from the scalar kinetic term.
+- Gauge anomaly cancellation is a quantum consistency condition, checked in [[QF12 Electroweak Theory Symmetry Breaking and Anomalies]].
 
 ### Read one generation entry by entry
 
@@ -56,27 +63,38 @@ Q(\nu_L)&=\tfrac12-\tfrac12=0,&
 Q(e_L)&=-\tfrac12-\tfrac12=-1 .
 \end{aligned}
 $$
-In each row the two charges differ by one unit, the charge transported by the charged weak boson. In the right singlets $T_3=0$ and $Y$ is the electric charge. That keeps photon couplings to both chiralities of the same charged fermion equal. Weak charged generators $T^\pm$ connect doublet components. They do not connect right-handed singlets in the minimal electroweak interaction. The left lepton doublet gives $Q_\nu=0$ and $Q_e=-1$. The neutrino can still interact through $W$ and $Z$ because its weak isospin is nonzero.
+- In each row the two charges differ by one unit, the charge transported by the charged weak boson. In the right singlets $T_3=0$ and $Y$ is the electric charge.
+- That keeps photon couplings to both chiralities of the same charged fermion equal. Weak charged generators $T^\pm$ connect doublet components.
+- They do not connect right-handed singlets in the minimal electroweak interaction. The left lepton doublet gives $Q_\nu=0$ and $Q_e=-1$.
+- The neutrino can still interact through $W$ and $Z$ because its weak isospin is nonzero.
 
 > [!example] Use the charges to predict an interference difference · 🔵 Extra beyond
-> In $e^+e^-\to\mu^+\mu^-$, photon exchange couples to both left and right muons with the same charge. A $Z$ contribution distinguishes them through $T_3-\sin^2\theta_WQ$. The observable can then depend on angle or beam polarisation. Ignoring the distinction would discard information even if a total cross section looked roughly correct.
+> - In $e^+e^-\to\mu^+\mu^-$, photon exchange couples to both left and right muons with the same charge. A $Z$ contribution distinguishes them through $T_3-\sin^2\theta_WQ$.
+> - The observable can then depend on angle or beam polarisation. Ignoring the distinction would discard information even if a total cross section looked roughly correct.
 
 > [!intuition] A representation table is a compact interaction guide
-> One column says what an object can respond to under colour, another under weak isospin, and the third under hypercharge. Charges measured after electroweak breaking come from a specific combination of the last two. The table makes systematic predictions beyond naming the particles.
+> - One column says what an object can respond to under colour, another under weak isospin, and the third under hypercharge.
+> - Charges measured after electroweak breaking come from a specific combination of the last two. The table makes systematic predictions beyond naming the particles.
 
 ## Connect couplings to reproducible observables
 
 <span class="scope-extra-book">extra · book</span> *Griffiths chs. 9–11; Martin & Shaw; Peskin–Schroeder chs. 20–21*
 
-If a state is narrow and isolated, a production rate times its branching fraction approximates the rate in a particular final channel after accounting for detector acceptance. In a proton collider the short process is convolved with parton densities as in [[NP06 QCD Phenomenology and Partons]]. The Higgs can be produced by gluon fusion through quark loops, vector-boson fusion, or associated production. A pair of photons can reconstruct a Higgs mass peak even though a neutral Higgs has no tree-level photon-pair coupling. The loop-induced channel and cleaner reconstruction make it informative despite its small branching fraction.
+- If a state is narrow and isolated, a production rate times its branching fraction approximates the rate in a particular final channel after accounting for detector acceptance.
+- In a proton collider the short process is convolved with parton densities as in [[NP06 QCD Phenomenology and Partons]].
+- The Higgs can be produced by gluon fusion through quark loops, vector-boson fusion, or associated production. A pair of photons can reconstruct a Higgs mass peak even though a neutral Higgs has no tree-level photon-pair coupling.
+- The loop-induced channel and cleaner reconstruction make it informative despite its small branching fraction.
 
 > [!intuition] Compare several channels for the same parent
-> One reconstructed bump gives a mass scale. Several channels with correlated strengths and angular distributions can test spin, couplings and production mechanisms. Invisible products can contribute to missing transverse momentum or total widths.
+> - One reconstructed bump gives a mass scale. Several channels with correlated strengths and angular distributions can test spin, couplings and production mechanisms.
+> - Invisible products can contribute to missing transverse momentum or total widths.
 
 > [!example] Yield in a narrow-resonance toy model · 🔵 Extra beyond
 > With a cross section $10\,\mathrm{pb}$, branch $0.002$, efficiency $0.40$ and luminosity $100\,\mathrm{fb^{-1}}=10^5\,\mathrm{pb^{-1}}$, expected signal is $10\times0.002\times0.40\times10^5=800$ events before backgrounds.
 
-Tree-level electroweak relations give useful first checks, and precision tests require radiative corrections. Low-energy muon decay fixes a combination related to $v$, the $Z$ line shape constrains its total and partial widths, and weak asymmetries probe chiral couplings. Compare scale and scheme whenever combining fitted parameters. QCD, electroweak loops and detector uncertainties affect different parts of the inference.
+- Tree-level electroweak relations give useful first checks, and precision tests require radiative corrections.
+- Low-energy muon decay fixes a combination related to $v$, the $Z$ line shape constrains its total and partial widths, and weak asymmetries probe chiral couplings.
+- Compare scale and scheme whenever combining fitted parameters. QCD, electroweak loops and detector uncertainties affect different parts of the inference.
 
 
 ![[fig_np08_peak.png|650]]
@@ -84,12 +102,19 @@ Tree-level electroweak relations give useful first checks, and precision tests r
 
 ### Follow one measurement from energy to fitted width
 
-Near an isolated narrow resonance of mass $M$ and total width $\Gamma$, the propagator factor is approximately $1/(s-M^2+i M\Gamma)$. Squaring gives a line shape proportional to $1/[(s-M^2)^2+M^2\Gamma^2]$. Near the peak write $s-M^2\simeq2M(\sqrt s-M)$, so the half-maximum occurs at $|\sqrt s-M|\simeq\Gamma/2$ before beam spread, radiation, interference and detector smearing. The channel normalisation contains partial widths for production and decay. In an idealised fit an unseen decay raises $\Gamma$ and changes a visible peak's height or shape even when that channel's coupling stays fixed.
+- Near an isolated narrow resonance of mass $M$ and total width $\Gamma$, the propagator factor is approximately $1/(s-M^2+i M\Gamma)$.
+- Squaring gives a line shape proportional to $1/[(s-M^2)^2+M^2\Gamma^2]$.
+- Near the peak write $s-M^2\simeq2M(\sqrt s-M)$, so the half-maximum occurs at $|\sqrt s-M|\simeq\Gamma/2$ before beam spread, radiation, interference and detector smearing.
+- The channel normalisation contains partial widths for production and decay.
+- In an idealised fit an unseen decay raises $\Gamma$ and changes a visible peak's height or shape even when that channel's coupling stays fixed.
 
 > [!example] Test whether direct width extraction is plausible · 🔵 Extra beyond
-> A toy intrinsic width of $50$ MeV is much narrower than a detector mass resolution of $1$ GeV. The observed peak would mainly reflect the resolution model. A finer scan or another width-sensitive observable is needed to separate them. By contrast, the total yield can be informative even when the intrinsic width is unresolved.
+> - A toy intrinsic width of $50$ MeV is much narrower than a detector mass resolution of $1$ GeV. The observed peak would mainly reflect the resolution model.
+> - A finer scan or another width-sensitive observable is needed to separate them. By contrast, the total yield can be informative even when the intrinsic width is unresolved.
 
-Counts in a bin constrain a signal only alongside a background model. For expected signal $s$ and background $b$, the model mean is $\mu=s+b$ and the Poisson likelihood for observed $n$ is $\mu^n e^{-\mu}/n!$. Several production and decay channels can be combined if their systematic uncertainties are carried as correlated quantities. Multiplying independent-looking likelihoods that share the same luminosity or modelling error would overstate how many independent checks were made.
+- Counts in a bin constrain a signal only alongside a background model. For expected signal $s$ and background $b$, the model mean is $\mu=s+b$ and the Poisson likelihood for observed $n$ is $\mu^n e^{-\mu}/n!$.
+- Several production and decay channels can be combined if their systematic uncertainties are carried as correlated quantities.
+- Multiplying independent-looking likelihoods that share the same luminosity or modelling error would overstate how many independent checks were made.
 
 > [!pitfall] A measured event yield is not a partial width by itself
 > It mixes production, branching fraction, acceptance, detector efficiency and luminosity. Find independent channels or inputs before treating it as a coupling measurement.
@@ -102,7 +127,8 @@ Counts in a bin constrain a signal only alongside a background model. For expect
 > Infer a coupling magnitude from two independent Poisson counts with known backgrounds, and identify the rate-model assumption needed to interpret it.
 
 > [!intuition] What the experiment actually measured
-> A resonance yield contains production times branching fraction. If the same unknown coupling also changes the total width, the branching fraction can move as well. Write down which couplings are held fixed before interpreting a fitted signal strength as $g^2$.
+> - A resonance yield contains production times branching fraction. If the same unknown coupling also changes the total width, the branching fraction can move as well.
+> - Write down which couplings are held fixed before interpreting a fitted signal strength as $g^2$.
 
 > [!derivation]+ Derivation · Coupling inference from two counting channels
 >
@@ -115,15 +141,19 @@ Counts in a bin constrain a signal only alongside a background model. For expect
 >
 > **2. Maximise the joint log likelihood.**
 >
-> The derivative is $\sum_i s_i[n_i/(\mu s_i+b_i)-1]$. In this example $b_i/s_i=1/2$ in both channels, so the derivative becomes $(34+17)/(\mu+1/2)-(20+10)$. Setting it to zero gives $\hat\mu=1.20$. The second derivative is negative, so this is a maximum. The predicted counts are $34$ and $17$, providing a direct check. The positive inferred coupling magnitude is $\sqrt{1.20}=1.095$. A rate alone cannot distinguish $+g$ from $-g$.
+> - The derivative is $\sum_i s_i[n_i/(\mu s_i+b_i)-1]$. In this example $b_i/s_i=1/2$ in both channels, so the derivative becomes $(34+17)/(\mu+1/2)-(20+10)$.
+> - Setting it to zero gives $\hat\mu=1.20$. The second derivative is negative, so this is a maximum. The predicted counts are $34$ and $17$, providing a direct check.
+> - The positive inferred coupling magnitude is $\sqrt{1.20}=1.095$. A rate alone cannot distinguish $+g$ from $-g$.
 >
 > **3. Estimate the local uncertainty.**
 >
-> What limits this estimate? The curvature $-\ell''(\hat\mu)=51/(1.70)^2\simeq17.65$ gives a local large-sample error $\sigma_\mu\simeq0.238$. Propagating through the square root gives $\sigma_{|g|}\simeq0.109$. For sparse counts or a maximum near the physical boundary $\mu=0$, the curved likelihood itself is more informative than a symmetric error.
+> - What limits this estimate? The curvature $-\ell''(\hat\mu)=51/(1.70)^2\simeq17.65$ gives a local large-sample error $\sigma_\mu\simeq0.238$.
+> - Propagating through the square root gives $\sigma_{|g|}\simeq0.109$. For sparse counts or a maximum near the physical boundary $\mu=0$, the curved likelihood itself is more informative than a symmetric error.
 >
 > **4. Examine which experimental assumptions matter.**
 >
-> If the two channels have different signal-to-background ratios, counting their total loses information: an excess in the cleaner bin favours signal more strongly. If their backgrounds share an uncertain normalisation, it must be one common fit parameter. Counting the same calibration twice would make the result appear too precise.
+> - If the two channels have different signal-to-background ratios, counting their total loses information: an excess in the cleaner bin favours signal more strongly.
+> - If their backgrounds share an uncertain normalisation, it must be one common fit parameter. Counting the same calibration twice would make the result appear too precise.
 
 A full detector likelihood with shape systematics and precision electroweak radiative corrections is outside this example. The background model and the square-law assumption are explicit inputs, so you can change them and repeat the reasoning.
 
@@ -160,7 +190,8 @@ flowchart LR
 
 <span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
 
-A toy scalar has partial widths $\Gamma_A=1$, $\Gamma_B=3$ and no other modes. Its production and efficiencies stay fixed. Now add an invisible width $\Gamma_{\rm inv}=4$ without changing either visible partial width. Find the change in the two visible yields and the ratio $A/B$.
+- A toy scalar has partial widths $\Gamma_A=1$, $\Gamma_B=3$ and no other modes. Its production and efficiencies stay fixed.
+- Now add an invisible width $\Gamma_{\rm inv}=4$ without changing either visible partial width. Find the change in the two visible yields and the ratio $A/B$.
 
 > [!solution]- Worked solution
 > 1. Initially $\Gamma_{\rm total}=4$ and the branches are $1/4$ and $3/4$. With the added channel, $\Gamma_{\rm total}=8$, the visible branches are $1/8$ and $3/8$ and the invisible branch is $1/2$.

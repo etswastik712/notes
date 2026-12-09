@@ -25,7 +25,17 @@ tags: [subject/qm, type/concept, taught, extra/beyond, src/lecture-notes, status
 $\partial_tP=\psi^*\partial_t\psi+\psi\,\partial_t\psi^*$; the $V$ terms cancel, leaving $\frac{i\hbar}{2m}(\psi^*\psi''-\psi\psi^{*\prime\prime})=-\partial_xj$.
 
 > [!example] Currents
-> Plane wave $Ae^{ikx}$: $j=\hbar k|A|^2/m=v|A|^2$. Ring state: $j=v_n/L$. A real $\psi$ (cosine, box state): $j=0$. $Ae^{ikx}+Be^{-ikx}$: $j=\frac{\hbar k}m(|A|^2-|B|^2)$.
+> Plane wave $Ae^{ikx}$:
+>
+> $$
+> j=\hbar k|A|^2/m=v|A|^2.
+> $$
+>
+> Ring state: $j=v_n/L$.
+>
+> A real $\psi$ (cosine, box state): $j=0$.
+>
+> $Ae^{ikx}+Be^{-ikx}$: $j=\frac{\hbar k}m(|A|^2-|B|^2)$.
 
 > [!pitfall] Complex $V$ breaks it
 > For $V=V_R+i\Gamma$: $\partial_tP+\partial_xj=(2\Gamma/\hbar)P$; probability grows or decays. Used as a model of absorption, it is not a closed-system potential.

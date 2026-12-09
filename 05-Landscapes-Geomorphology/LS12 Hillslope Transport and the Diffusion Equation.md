@@ -48,7 +48,9 @@ flowchart LR
 > [!figure]- 🖼 Slide 117: open to see the slides this section explains
 > ![[pre_117.jpg|300]]
 
-Weathered particles move down hillslopes by many processes (slide 117): rain-splash, micrometeorite impacts, tree-throw, burrowing animals, freeze–thaw, creep and, intermittently, landslides. The slide shows the Martian surface (craters with rounded rims), the Moon (Apollo rover on a smooth rolling surface) and Munnar (Kerala): grass-covered convex rounded hills. The common result is a *convex* hilltop.
+- Weathered particles move down hillslopes by many processes (slide 117): rain-splash, micrometeorite impacts, tree-throw, burrowing animals, freeze–thaw, creep and, intermittently, landslides.
+- The slide shows the Martian surface (craters with rounded rims), the Moon (Apollo rover on a smooth rolling surface) and Munnar (Kerala): grass-covered convex rounded hills.
+- The common result is a *convex* hilltop.
 
 
 | Process | Agent / energy source | Slope dependence of flux | Where important |
@@ -64,7 +66,10 @@ Weathered particles move down hillslopes by many processes (slide 117): rain-spl
 
 <!-- ls-depth:LS12:1 -->
 > [!intuition] Context: why the flux is proportional to slope (A&A on frost creep)
-> The linear law $q=-D\,\partial_xz$ looks like an empirical fit, but A&A derive it from a *process* (PDF p.343, Eq. 10.42 and the frost-heave experiments of Font et al. 2006 on a $1$ m slab at $25^\circ$ and $40^\circ$ slopes): each freeze–thaw cycle moves a regolith column downslope by an amount proportional to the slope; summing over the $f$ frost events per year and over the frost-penetration depth distribution gives a flux **linear in slope and proportional to the square of the mean frost depth** ($D\propto f\,\bar z^2$). They contrast this with "the simpler but process-blind formula $Q=-kS$". The lesson: $D$ is not a universal constant but encodes the *climate* (how many frost cycles, how deep) and the *material*; doubling the mean frost depth multiplies $D$ by four. Same structure for rain-splash and bioturbation.
+> - The linear law $q=-D\,\partial_xz$ looks like an empirical fit, but A&A derive it from a *process* (PDF p.343, Eq. 10.42 and the frost-heave experiments of Font et al. 2006 on a $1$ m slab at $25^\circ$ and $40^\circ$ slopes): each freeze–thaw cycle moves a regolith column downslope by an amount proportional to the slope; summing over the $f$ frost events per year and over the frost-penetration depth distribution gives a flux **linear in slope and proportional to the square of the mean frost depth** ($D\propto f\,\bar z^2$).
+> - They contrast this with "the simpler but process-blind formula $Q=-kS$".
+> - The lesson: $D$ is not a universal constant but encodes the *climate* (how many frost cycles, how deep) and the *material*; doubling the mean frost depth multiplies $D$ by four.
+> - Same structure for rain-splash and bioturbation.
 
 
 ## Rain-splash (slide 118)
@@ -74,18 +79,33 @@ Weathered particles move down hillslopes by many processes (slide 117): rain-spl
 
 
 > [!example] 🖼 Reading the diagram: Slide 118: reading the rain-splash figure (A&A Figs. 10.8–10.10)
-> *Left column*: (a,b) detached mass (mg) against the kinetic energy of the impacting drop (mJ) for dry and moist soils: detachment grows with kinetic energy, and is far larger for loamy sand than for clay (cohesion resists splash), and different for dry and wet soils. (c) percent of total rain volume against drop diameter (mm) for rainfall intensities $2$, $12.7$ and $101.8$ mm h$^{-1}$: heavier rain has larger drops. (d) kinetic energy flux of rainfall against rain intensity for several climates (India, USA, Rhodesia, Trinidad, Japan): higher for monsoon thunderstorms. *Middle*: high-speed photographs of a single drop impact (time $0$ to $24$ ms) showing the splash crown; (b,c) probability density of the radial angle of ejected grains for slopes $0$, $0.2$, $0.4$, $0.6$: on a flat surface the distribution is symmetric, on a slope it is skewed downslope; polar plots of splash directions. *Right*: the geometry used for transport: a drop falls (red), grains fly with speed $V_0$ and land at $L_\mathrm{up}$ upslope or $L_\mathrm{down}$ downslope of the impact; the net displacement is $L_\mathrm{net}=(L_\mathrm{down}-L_\mathrm{up})/2$.
+> - *Left column*: (a,b) detached mass (mg) against the kinetic energy of the impacting drop (mJ) for dry and moist soils: detachment grows with kinetic energy, and is far larger for loamy sand than for clay (cohesion resists splash), and different for dry and wet soils. (c) percent of total rain volume against drop diameter (mm) for rainfall intensities $2$, $12.7$ and $101.8$ mm h$^{-1}$: heavier rain has larger drops. (d) kinetic energy flux of rainfall against rain intensity for several climates (India, USA, Rhodesia, Trinidad, Japan): higher for monsoon thunderstorms.
+> - *Middle*: high-speed photographs of a single drop impact (time $0$ to $24$ ms) showing the splash crown; (b,c) probability density of the radial angle of ejected grains for slopes $0$, $0.2$, $0.4$, $0.6$: on a flat surface the distribution is symmetric, on a slope it is skewed downslope; polar plots of splash directions.
+> - *Right*: the geometry used for transport: a drop falls (red), grains fly with speed $V_0$ and land at $L_\mathrm{up}$ upslope or $L_\mathrm{down}$ downslope of the impact; the net displacement is
+>
+>   $$
+>   L_\mathrm{net}=(L_\mathrm{down}-L_\mathrm{up})/2.
+>   $$
 
 
 > [!derivation] Derivation · 🔵 Extra (not derived in the slides): Net rain-splash transport is proportional to slope
-> **1.** Consider a grain ejected with speed $v$ at angle $\beta$ above the horizontal, half the grains going down-slope and half up-slope, from a plane sloping down at angle $\theta$. Horizontal coordinate $x$ measured toward the down-slope side; the trajectory is $y=x\tan\beta-gx^2/(2v^2\cos^2\beta)$ and the ground is $y=-x\tan\theta$. Down-slope launch: landing where $x\tan\beta-gx^2/(2v^2\cos^2\beta)=-x\tan\theta$, i.e.
+> **1.** Consider a grain ejected with speed $v$ at angle $\beta$ above the horizontal, half the grains going down-slope and half up-slope, from a plane sloping down at angle $\theta$.
+>
+> - Horizontal coordinate $x$ measured toward the down-slope side; the trajectory is $y=x\tan\beta-gx^2/(2v^2\cos^2\beta)$ and the ground is $y=-x\tan\theta$.
+> - Down-slope launch: landing where $x\tan\beta-gx^2/(2v^2\cos^2\beta)=-x\tan\theta$, i.e.
 >
 >
 > $$
 > x_\mathrm{down}=\frac{2v^2\cos^2\beta}{g}(\tan\beta+\tan\theta)=\frac{2v^2\cos\beta \sin(\beta+\theta)}{g\cos\theta}.
 > $$
 >
-> **2.** Up-slope launch at the same $\beta$ (ground rising): $x_\mathrm{up}=\dfrac{2v^2\cos\beta \sin(\beta-\theta)}{g\cos\theta}$. Net:
+> **2.** Up-slope launch at the same $\beta$ (ground rising):
+>
+> $$
+> x_\mathrm{up}=\dfrac{2v^2\cos\beta \sin(\beta-\theta)}{g\cos\theta}.
+> $$
+>
+> Net:
 >
 >
 > $$
@@ -103,7 +123,10 @@ Weathered particles move down hillslopes by many processes (slide 117): rain-spl
 
 
 > [!example] 🖼 Reading the diagram: Slides 119–120
-> Slide 119 (left, A&A Fig. 10.22): a tree falls, pulling a root plate (soil clinging to roots) up; as the trunk rots the soil falls back: a pit and a mound, with a net downslope displacement because the root plate rotates about its uphill edge (a,b,c). Right (Figs. 10.20, 10.21): burrowing animals push fresh debris to the surface ($V_i$, $L_i$: volume and travel length) and it slumps downslope; plan view of burrow holes and debris piles between contours. Bottom: measured flux $Q$ ($\mathrm{m^2 kyr^{-1}}$, $0$ to $10$) against slope tangent ($0$ to $1$): nearly linear for small slopes ($\sim3$ m$^2$ kyr$^{-1}$ at $S\sim0.2$, i.e. $\kappa_h\approx0.015$ m$^2$yr$^{-1}$) and rising steeply toward the angle of repose (dashed line at $S\approx0.7$). Slide 120: Mars (Mars Express image of craters of many sizes) and the cumulative number of micrometeorite impacts above diameter $D$ per year per km$^2$ (left axis; $10^8$ for $1 \mu$m down to $10^{-12}$ for $1$ km) and over the whole Earth (right axis): small impacts are common, large ones rare, following a power law; each impact throws material downhill.
+> - Slide 119 (left, A&A Fig. 10.22): a tree falls, pulling a root plate (soil clinging to roots) up; as the trunk rots the soil falls back: a pit and a mound, with a net downslope displacement because the root plate rotates about its uphill edge (a,b,c).
+> - Right (Figs. 10.20, 10.21): burrowing animals push fresh debris to the surface ($V_i$, $L_i$: volume and travel length) and it slumps downslope; plan view of burrow holes and debris piles between contours.
+> - Bottom: measured flux $Q$ ($\mathrm{m^2 kyr^{-1}}$, $0$ to $10$) against slope tangent ($0$ to $1$): nearly linear for small slopes ($\sim3$ m$^2$ kyr$^{-1}$ at $S\sim0.2$, i.e. $\kappa_h\approx0.015$ m$^2$yr$^{-1}$) and rising steeply toward the angle of repose (dashed line at $S\approx0.7$).
+> - Slide 120: Mars (Mars Express image of craters of many sizes) and the cumulative number of micrometeorite impacts above diameter $D$ per year per km$^2$ (left axis; $10^8$ for $1 \mu$m down to $10^{-12}$ for $1$ km) and over the whole Earth (right axis): small impacts are common, large ones rare, following a power law; each impact throws material downhill.
 
 
 > [!derivation] Derivation · 🔵 Extra (not derived in the slides): Nonlinear diffusion near the angle of repose; crater degradation
@@ -119,7 +142,11 @@ Weathered particles move down hillslopes by many processes (slide 117): rain-spl
 
 
 > [!derivation] Derivation · 🟢 In the slides: Slide 121: hillslope diffusion (A&A Eq. 10.8, 10.9)
-> **1.** Take a vertical slice of hillslope of width $\mathrm{d} x$ (unit width in $y$): surface elevation $z(x,t)$, regolith thickness $R$. Regolith has bulk density $\rho_b$; rock has density $\rho_r$. Per unit map area, the regolith mass is $\rho_bR$. Mass enters from below by weathering of bedrock at the rate $\rho_r\dot W$ ($\dot W$: rate of downward migration of the bedrock–regolith interface, slide 121's $W$), and is carried laterally with mass flux $Q_x$ (kg m$^{-1}$yr$^{-1}$, flux through a vertical section over the full depth). Conservation, exactly like (3):
+> **1.** Take a vertical slice of hillslope of width $\mathrm{d} x$ (unit width in $y$): surface elevation $z(x,t)$, regolith thickness $R$.
+>
+> - Regolith has bulk density $\rho_b$; rock has density $\rho_r$. Per unit map area, the regolith mass is $\rho_bR$.
+> - Mass enters from below by weathering of bedrock at the rate $\rho_r\dot W$ ($\dot W$: rate of downward migration of the bedrock–regolith interface, slide 121's $W$), and is carried laterally with mass flux $Q_x$ (kg m$^{-1}$yr$^{-1}$, flux through a vertical section over the full depth).
+> - Conservation, exactly like (3):
 >
 >
 > $$
@@ -136,7 +163,10 @@ Weathered particles move down hillslopes by many processes (slide 117): rain-spl
 > $$
 >
 >
-> which is A&A Eq. 10.9 (for spatially uniform $k$). To go from the regolith thickness $R$ to the surface elevation $z$, write $z=z_b+R$, with $z_b$ the elevation of the bedrock–regolith interface. Rock is carried up at the uplift rate $U$, while the interface eats down into it at $\dot W$, so $\partial_tz_b=U-\dot W$. Adding (23):
+> - which is A&A Eq. 10.9 (for spatially uniform $k$).
+> - To go from the regolith thickness $R$ to the surface elevation $z$, write $z=z_b+R$, with $z_b$ the elevation of the bedrock–regolith interface.
+> - Rock is carried up at the uplift rate $U$, while the interface eats down into it at $\dot W$, so $\partial_tz_b=U-\dot W$.
+> - Adding (23):
 >
 > $$
 > \partial_tz=U-\dot W+\frac{\rho_r}{\rho_b}\dot W+\kappa_h\partial_x^2z=U+\Big(\frac{\rho_r}{\rho_b}-1\Big)\dot W+\kappa_h\partial_x^2z .
@@ -159,7 +189,10 @@ Weathered particles move down hillslopes by many processes (slide 117): rain-spl
 
 
 > [!example] ❓ Question on the slides: Slide 122: what is the steady-state shape?
-> A **parabola, convex-up** ((25)): the slope increases linearly with distance from the crest, and the curvature $z”=-\mathcal{E}/\kappa_h$ is uniform, negative everywhere. Gilbert's argument (slide 121, A&A Fig. 10.1): at distance $x$ from the summit *all* the rock weathered between the summit and $x$ must pass $x$: $q(x)=\mathcal{E}x$; since $q\propto S$, the slope must grow linearly with $x$: point B at twice the distance carries twice the flux, so needs twice the slope, hence the convexity. Slide 122 data (Blue Hills badlands, Utah; Fig. 10.4): two hilltop profiles ($43$ m and $35$ m above the channel, $\sim450$–$600$ m half-widths) are well fitted by parabolas; the curvature gives $\mathcal{E}/\kappa_h$: e.g. $z”=-2h/L^2=-4.2\times10^{-4}$ m$^{-1}$ for $h=43$ m, $L=450$ m; if the erosion rate is $\mathcal{E}=0.1$ mm yr$^{-1}$ (assumed for illustration) then $\kappa_h=\mathcal{E}/|z”|=0.24$ m$^2$yr$^{-1}$, a fast badland value. The photograph shows the sharp convex crest with high curvature.
+> - A **parabola, convex-up** ((25)): the slope increases linearly with distance from the crest, and the curvature $z”=-\mathcal{E}/\kappa_h$ is uniform, negative everywhere.
+> - Gilbert's argument (slide 121, A&A Fig. 10.1): at distance $x$ from the summit *all* the rock weathered between the summit and $x$ must pass $x$: $q(x)=\mathcal{E}x$; since $q\propto S$, the slope must grow linearly with $x$: point B at twice the distance carries twice the flux, so needs twice the slope, hence the convexity.
+> - Slide 122 data (Blue Hills badlands, Utah; Fig. 10.4): two hilltop profiles ($43$ m and $35$ m above the channel, $\sim450$–$600$ m half-widths) are well fitted by parabolas; the curvature gives $\mathcal{E}/\kappa_h$: e.g. $z”=-2h/L^2=-4.2\times10^{-4}$ m$^{-1}$ for $h=43$ m, $L=450$ m; if the erosion rate is $\mathcal{E}=0.1$ mm yr$^{-1}$ (assumed for illustration) then $\kappa_h=\mathcal{E}/|z”|=0.24$ m$^2$yr$^{-1}$, a fast badland value.
+> - The photograph shows the sharp convex crest with high curvature.
 
 
 ![[ls_fig26.png]]
@@ -171,7 +204,13 @@ Weathered particles move down hillslopes by many processes (slide 117): rain-spl
 
 
 > [!derivation] Derivation · 🔵 Extra (not derived in the slides): Time-dependent solution: degradation of a scarp (erf profile)
-> **1.** An initially vertical step of height $h$ (fault scarp, terrace riser or the edge of a lava flow), $z=+h/2$ for $x<0$ and $-h/2$ for $x>0$, obeys $\partial_tz=\kappa_h\partial_x^2z$ ($U=0$). By the similarity solution (5): $z=-\tfrac h2 \mathrm{erf}\!\big(x/2\sqrt{\kappa_ht}\big)$.
+> **1.** An initially vertical step of height $h$ (fault scarp, terrace riser or the edge of a lava flow), $z=+h/2$ for $x<0$ and $-h/2$ for $x>0$, obeys $\partial_tz=\kappa_h\partial_x^2z$ ($U=0$).
+>
+> By the similarity solution (5):
+>
+> $$
+> z=-\tfrac h2 \mathrm{erf}\!\big(x/2\sqrt{\kappa_ht}\big).
+> $$
 >
 > **2.** The steepest slope at $x=0$ is $|S_\mathrm{max}|=h/(2\sqrt{\pi\kappa_ht})$, decaying as $t^{-1/2}$. A measured maximum slope thus gives the scarp's age in units of $\kappa_ht$:
 >

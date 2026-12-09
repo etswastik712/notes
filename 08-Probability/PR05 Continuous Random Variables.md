@@ -77,7 +77,16 @@ $f$ is the **probability density function** (pdf). It must be non-negative, inte
 > $X\sim U(0,\tfrac12)$ has $f=2$ on $(0,\tfrac12)$. Only the integral is bounded by 1.
 
 > [!example] A polynomial density (17 Sep sheet, problem 11)
-> $f(x)=c(1-x^2)$ on $(-1,1)$, 0 elsewhere. Normalise: $c\int_{-1}^1(1-x^2)\mathrm dx=c\cdot\tfrac43=1$, so $c=\tfrac34$. The cdf is $F(x)=0$ for $x\le-1$; $F(x)=\tfrac34\big(x-\tfrac{x^3}3+\tfrac23\big)=\tfrac12+\tfrac34x-\tfrac14x^3$ for $-1<x<1$; $F(x)=1$ for $x\ge1$. Check: $F(0)=\tfrac12$ (symmetry), $F(1)=\tfrac12+\tfrac34-\tfrac14=1$.
+> - $f(x)=c(1-x^2)$ on $(-1,1)$, 0 elsewhere. Normalise: $c\int_{-1}^1(1-x^2)\mathrm dx=c\cdot\tfrac43=1$, so $c=\tfrac34$.
+> - The cdf is $F(x)=0$ for $x\le-1$; $F(x)=\tfrac34\big(x-\tfrac{x^3}3+\tfrac23\big)=\tfrac12+\tfrac34x-\tfrac14x^3$ for $-1<x<1$; $F(x)=1$ for $x\ge1$.
+> - Check: $F(0)=\tfrac12$ (symmetry),
+>
+>   $$
+>   \begin{aligned}
+>   F(1)&=\tfrac12+\tfrac34-\tfrac14\\
+>   &=1
+>   \end{aligned}.
+>   $$
 
 ## 2. The distributions of the course
 <span class="scope-taught">taught</span> *week 1 (post midterm), [[week1_mt2113.pdf#page=3|pp.3–4]] and [[week1_mt2113.pdf#page=8|p.8]]*
@@ -86,7 +95,8 @@ $f$ is the **probability density function** (pdf). It must be non-negative, inte
 > $f(x)=\dfrac1{b-a}$ on $[a,b]$, 0 outside; $F(x)=\dfrac{x-a}{b-a}$ on $[a,b]$. For $B\subset[a,b]$, $P[X\in B]=\dfrac{|B|}{b-a}$: probability is proportional to length.
 
 > [!key] Logistic
-> $f(x)=\dfrac{e^x}{(1+e^x)^2}$, $x\in\mathbb R$. It is non-negative and continuous. Substituting $u=1+e^x$ (so $\mathrm du=e^x\mathrm dx$): $\int\!f=\int_1^\infty\dfrac{\mathrm du}{u^2}=1$. The cdf is $F(x)=\int_{-\infty}^x\dfrac{e^t\,\mathrm dt}{(1+e^t)^2}=1-\dfrac1{1+e^x}=\dfrac{e^x}{1+e^x}$.
+> - $f(x)=\dfrac{e^x}{(1+e^x)^2}$, $x\in\mathbb R$. It is non-negative and continuous. Substituting $u=1+e^x$ (so $\mathrm du=e^x\mathrm dx$): $\int\!f=\int_1^\infty\dfrac{\mathrm du}{u^2}=1$.
+> - The cdf is $F(x)=\int_{-\infty}^x\dfrac{e^t\,\mathrm dt}{(1+e^t)^2}=1-\dfrac1{1+e^x}=\dfrac{e^x}{1+e^x}$.
 
 > [!key] Rayleigh
 > $f(x)=xe^{-x^2/2}$ for $x\ge0$, $0$ for $x<0$; $F(x)=1-e^{-x^2/2}$ for $x\ge0$, $0$ for $x<0$ (and $\lim_{x\to\infty}F=1$, so $f$ is a density).
@@ -97,7 +107,9 @@ $f$ is the **probability density function** (pdf). It must be non-negative, inte
 > **General Gaussian** $N(\mu,\sigma^2)$ (with $\sigma>0$, $\mu\in\mathbb R$): $X\sim N(\mu,\sigma^2)$ if $Z=\dfrac{X-\mu}\sigma\sim N(0,1)$, i.e. $X=\sigma Z+\mu$, so its pdf is $\dfrac1{\sigma}\varphi\big(\tfrac{x-\mu}\sigma\big)$.
 
 > [!example] Normal probabilities (recomputed)
-> $P[|Z|<1]=0.6827$, $P[|Z|<2]=0.9545$, $P[|Z|<3]=0.9973$: the **68–95–99.7 rule**. **Inflection points (week-1 homework Q5).** $\varphi'(z)=-z\varphi(z)$ and $\varphi''(z)=(z^2-1)\varphi(z)$, which changes sign at $z=\pm1$ (the orange dots in Figure PR5.1 B). For $N(\mu,\sigma^2)$ the pdf is $f(x)=\tfrac1\sigma\varphi\big(\tfrac{x-\mu}\sigma\big)$ and $f''(x)=\tfrac1{\sigma^3}\varphi''\big(\tfrac{x-\mu}\sigma\big)$, so the inflection points are $x=\mu\pm\sigma$; $\varphi(1)/\varphi(0)=e^{-1/2}=0.607$.
+> - $P[|Z|<1]=0.6827$, $P[|Z|<2]=0.9545$, $P[|Z|<3]=0.9973$: the **68–95–99.7 rule**.
+> - **Inflection points (week-1 homework Q5).** $\varphi'(z)=-z\varphi(z)$ and $\varphi''(z)=(z^2-1)\varphi(z)$, which changes sign at $z=\pm1$ (the orange dots in Figure PR5.1 B).
+> - For $N(\mu,\sigma^2)$ the pdf is $f(x)=\tfrac1\sigma\varphi\big(\tfrac{x-\mu}\sigma\big)$ and $f''(x)=\tfrac1{\sigma^3}\varphi''\big(\tfrac{x-\mu}\sigma\big)$, so the inflection points are $x=\mu\pm\sigma$; $\varphi(1)/\varphi(0)=e^{-1/2}=0.607$.
 
 > [!pitfall] "$\sqrt{2\pi}$" is not "$\sqrt\pi$"
 > $\int e^{-x^2}\mathrm dx=\sqrt\pi$ but $\int e^{-x^2/2}\mathrm dx=\sqrt{2\pi}$; the $\tfrac12$ in the exponent is what makes the variance 1. The polar trick above is the same trick as the Gaussian integral of [[Gaussian Integral]] in the foundations.
@@ -125,22 +137,51 @@ $f$ is the **probability density function** (pdf). It must be non-negative, inte
 > **2.** The general case ($g$ of either sign) is an optional homework (split $g=g^+-g^-$).
 
 > [!derivation] Derivation · The variance shortcut by LOTUS (week 1, p.7)
-> With $\mu=E[X]$: $\int(x-\mu)^2f=\int x^2f+\mu^2\!\int\!f-2\mu\!\int xf=E[X^2]+\mu^2-2\mu^2=E[X^2]-\mu^2$.
+> With $\mu=E[X]$:
+>
+> $$
+> \begin{aligned}
+> \int(x-\mu)^2f&=\int x^2f+\mu^2\!\int\!f-2\mu\!\int xf\\
+> &=E[X^2]+\mu^2-2\mu^2\\
+> &=E[X^2]-\mu^2
+> \end{aligned}.
+> $$
 
 ## 4. Worked computations
 <span class="scope-taught">taught</span> *week 1 (post midterm), [[week1_mt2113.pdf#page=5|pp.5–9]] and the homework*
 
 > [!example] Uniform
-> $E[X]=\displaystyle\int_a^b\frac{x\,\mathrm dx}{b-a}=\frac{b^2-a^2}{2(b-a)}=\frac{a+b}2$. $E[X^2]=\dfrac{b^3-a^3}{3(b-a)}=\dfrac{a^2+ab+b^2}3$, so $\mathrm{Var}[X]=\dfrac{a^2+ab+b^2}3-\dfrac{(a+b)^2}4=\dfrac{(b-a)^2}{12}$. For $U(0,1)$: mean $\tfrac12$, variance $\tfrac1{12}=0.0833$.
+> - $E[X]=\displaystyle\int_a^b\frac{x\,\mathrm dx}{b-a}=\frac{b^2-a^2}{2(b-a)}=\frac{a+b}2$.
+> - $E[X^2]=\dfrac{b^3-a^3}{3(b-a)}=\dfrac{a^2+ab+b^2}3$, so
+>
+>   $$
+>   \begin{aligned}
+>   \mathrm{Var}[X]&=\dfrac{a^2+ab+b^2}3-\dfrac{(a+b)^2}4\\
+>   &=\dfrac{(b-a)^2}{12}
+>   \end{aligned}.
+>   $$
+> - For $U(0,1)$: mean $\tfrac12$, variance $\tfrac1{12}=0.0833$.
 
 > [!example] Logistic
 > $E[X]=\int_{-\infty}^\infty\dfrac{xe^x\,\mathrm dx}{(1+e^x)^2}=\int\dfrac{x\,\mathrm dx}{(e^{x/2}+e^{-x/2})^2}=0$, because the integrand is **odd** (the density is symmetric about 0). 🔵 The variance is $\pi^2/3=3.290$ (numerical integral and a simulation of $10^6$ draws: $3.292$).
 
 > [!example] Rayleigh mean and variance
-> $E[X]=\displaystyle\int_0^\infty x^2e^{-x^2/2}\mathrm dx$. Integrate by parts with $u=x$, $\mathrm dv=xe^{-x^2/2}\mathrm dx$ ($v=-e^{-x^2/2}$): $=\big[-xe^{-x^2/2}\big]_0^\infty+\int_0^\infty e^{-x^2/2}\mathrm dx=\tfrac12I=\sqrt{\pi/2}=1.2533$ (the even integrand gives half of $I=\sqrt{2\pi}$). $E[X^2]=\int_0^\infty x^3e^{-x^2/2}\mathrm dx=2$ (substitute $t=x^2/2$), so $\mathrm{Var}[X]=2-\tfrac\pi2=0.4292$.
+> - $E[X]=\displaystyle\int_0^\infty x^2e^{-x^2/2}\mathrm dx$.
+> - Integrate by parts with $u=x$, $\mathrm dv=xe^{-x^2/2}\mathrm dx$ ($v=-e^{-x^2/2}$): $=\big[-xe^{-x^2/2}\big]_0^\infty+\int_0^\infty e^{-x^2/2}\mathrm dx=\tfrac12I=\sqrt{\pi/2}=1.2533$ (the even integrand gives half of $I=\sqrt{2\pi}$).
+> - $E[X^2]=\int_0^\infty x^3e^{-x^2/2}\mathrm dx=2$ (substitute $t=x^2/2$), so
+>
+>   $$
+>   \begin{aligned}
+>   \mathrm{Var}[X]&=2-\tfrac\pi2\\
+>   &=0.4292
+>   \end{aligned}.
+>   $$
 
 > [!example] The normal mean and variance
-> $E[Z]=\int z\varphi(z)\mathrm dz=0$ (odd integrand). By LOTUS, $E[Z^2]=\int z^2\varphi=\dfrac2{\sqrt{2\pi}}\int_0^\infty z^2e^{-z^2/2}\mathrm dz=\dfrac2{\sqrt{2\pi}}\cdot\dfrac{\sqrt{2\pi}}2=1$, using the Rayleigh computation above ($\int_0^\infty x^2e^{-x^2/2}=\tfrac12I$). So $\mathrm{Var}[Z]=1$. For $X=\sigma Z+\mu$: $E[X]=\sigma E[Z]+\mu=\mu$ and $\mathrm{Var}[X]=\sigma^2\mathrm{Var}[Z]=\sigma^2$; the standard deviation is $\sigma$.
+> - $E[Z]=\int z\varphi(z)\mathrm dz=0$ (odd integrand).
+> - By LOTUS, $E[Z^2]=\int z^2\varphi=\dfrac2{\sqrt{2\pi}}\int_0^\infty z^2e^{-z^2/2}\mathrm dz=\dfrac2{\sqrt{2\pi}}\cdot\dfrac{\sqrt{2\pi}}2=1$, using the Rayleigh computation above ($\int_0^\infty x^2e^{-x^2/2}=\tfrac12I$).
+> - So $\mathrm{Var}[Z]=1$.
+> - For $X=\sigma Z+\mu$: $E[X]=\sigma E[Z]+\mu=\mu$ and $\mathrm{Var}[X]=\sigma^2\mathrm{Var}[Z]=\sigma^2$; the standard deviation is $\sigma$.
 
 ### Homework, week 1
 
@@ -148,7 +189,18 @@ $f$ is the **probability density function** (pdf). It must be non-negative, inte
 > **(a)** $P[1<X<3]=F(3)-F(1)=e^{-1/2}-e^{-9/2}=0.6065-0.0111=0.5954$. **(b)** $q_i$ solves $F(q_i)=\tfrac i4$: $1-e^{-q^2/2}=\tfrac i4\Rightarrow q_i=\sqrt{-2\ln(1-\tfrac i4)}$, i.e. $q_1=0.7585$, $q_2$ (median) $=\sqrt{2\ln2}=1.1774$, $q_3=1.6651$ (Figure PR5.1 A).
 
 > [!example] Q2 A random circle
-> $R\sim U(0,1)$ is the radius, $A=\pi R^2$ the area. **(a) Without the cdf (LOTUS):** $E[A]=\int_0^1\pi r^2\mathrm dr=\dfrac\pi3=1.0472$, $E[A^2]=\int_0^1\pi^2r^4\mathrm dr=\dfrac{\pi^2}5$, $\mathrm{Var}[A]=\dfrac{\pi^2}5-\dfrac{\pi^2}9=\dfrac{4\pi^2}{45}=0.8773$. **(b) cdf and pdf:** for $0\le a\le\pi$, $F_A(a)=P[\pi R^2\le a]=P\big[R\le\sqrt{a/\pi}\big]=\sqrt{a/\pi}$, so $f_A(a)=\dfrac1{2\sqrt{\pi a}}$ on $(0,\pi)$ (a Monte Carlo of $10^6$ circles gives mean $1.0475$ and variance $0.8776$). Check: $\int_0^\pi a\cdot\frac{\mathrm da}{2\sqrt{\pi a}}=\pi/3$ ✓.
+> - $R\sim U(0,1)$ is the radius, $A=\pi R^2$ the area.
+> - **(a) Without the cdf (LOTUS):** $E[A]=\int_0^1\pi r^2\mathrm dr=\dfrac\pi3=1.0472$, $E[A^2]=\int_0^1\pi^2r^4\mathrm dr=\dfrac{\pi^2}5$,
+>
+>   $$
+>   \begin{aligned}
+>   \mathrm{Var}[A]&=\dfrac{\pi^2}5-\dfrac{\pi^2}9\\
+>   &=\dfrac{4\pi^2}{45}\\
+>   &=0.8773
+>   \end{aligned}.
+>   $$
+> - **(b) cdf and pdf:** for $0\le a\le\pi$, $F_A(a)=P[\pi R^2\le a]=P\big[R\le\sqrt{a/\pi}\big]=\sqrt{a/\pi}$, so $f_A(a)=\dfrac1{2\sqrt{\pi a}}$ on $(0,\pi)$ (a Monte Carlo of $10^6$ circles gives mean $1.0475$ and variance $0.8776$).
+> - Check: $\int_0^\pi a\cdot\frac{\mathrm da}{2\sqrt{\pi a}}=\pi/3$ ✓.
 
 > [!example] Q3 The broken stick
 > A stick of length 1 is split at a uniform point $U$; $p\in[0,1]$ is a fixed point; $X$ = length of the part containing $p$. If $U>p$ the left piece $[0,U]$ contains $p$ and $X=U$; if $U<p$ the right piece $[U,1]$ contains it and $X=1-U$. Hence
@@ -156,7 +208,9 @@ $f$ is the **probability density function** (pdf). It must be non-negative, inte
 > Maximising: $\tfrac{\mathrm d}{\mathrm dp}=1-2p=0\Rightarrow p=\tfrac12$ and $E[X]=\tfrac34$ (simulation $0.7501$). The stick is longest on average when $p$ is the midpoint; for $p=0$ or $1$, $E[X]=\tfrac12$.
 
 > [!example] Q4 Expected excess of a normal over a threshold
-> $Z\sim N(0,1)$, $c\in\mathbb R$: $E[\max\{Z-c,0\}]=\displaystyle\int_c^\infty(z-c)\varphi(z)\,\mathrm dz=\int_c^\infty z\varphi(z)\mathrm dz-c\,[1-\Phi(c)]=\varphi(c)-c\,[1-\Phi(c)]$, because $z\varphi(z)=-\varphi'(z)$. Values: $c=0$: $0.3989$; $c=1$: $0.0833$; $c=2$: $0.0085$; $c=-1$: $1.0833$ (each agrees with a direct numerical integral). This "expected payoff" integral is the building block of option pricing and of expected shortfall.
+> - $Z\sim N(0,1)$, $c\in\mathbb R$: $E[\max\{Z-c,0\}]=\displaystyle\int_c^\infty(z-c)\varphi(z)\,\mathrm dz=\int_c^\infty z\varphi(z)\mathrm dz-c\,[1-\Phi(c)]=\varphi(c)-c\,[1-\Phi(c)]$, because $z\varphi(z)=-\varphi'(z)$.
+> - Values: $c=0$: $0.3989$; $c=1$: $0.0833$; $c=2$: $0.0085$; $c=-1$: $1.0833$ (each agrees with a direct numerical integral).
+> - This "expected payoff" integral is the building block of option pricing and of expected shortfall.
 
 > [!example] Q6 The tail formula for any sign, and LOTUS for any $g$ (the starred problem)
 > **(a)** Write $Y=Y^+-Y^-$ with $Y^\pm\ge0$. For $y>0$, $\{Y^+>y\}=\{Y>y\}$ and $\{Y^->y\}=\{Y<-y\}$, so by the lemma applied to $Y^+$ and $Y^-$,
@@ -167,16 +221,29 @@ $f$ is the **probability density function** (pdf). It must be non-negative, inte
 <span class="scope-taught">taught</span> *[[Week2_notes.pdf#page=5|handwritten p.5, "HW 2 problems"]]; solutions are mine*
 
 > [!example] Q1 A repair time
-> $T\sim\mathrm{Expo}(\lambda)$ hours with $\lambda=\tfrac12$ (mean 2 h). **(a)** $P[T>2]=e^{-\lambda\cdot2}=e^{-1}=0.3679$. **(b)** $P[T\ge10\mid T>9]=\dfrac{e^{-5}}{e^{-4.5}}=e^{-1/2}=0.6065=P[T\ge1]$: by **memorylessness** the nine hours already spent are irrelevant ([[Memoryless Property]]).
+> - $T\sim\mathrm{Expo}(\lambda)$ hours with $\lambda=\tfrac12$ (mean 2 h).
+> - **(a)** $P[T>2]=e^{-\lambda\cdot2}=e^{-1}=0.3679$.
+> - **(b)** $P[T\ge10\mid T>9]=\dfrac{e^{-5}}{e^{-4.5}}=e^{-1/2}=0.6065=P[T\ge1]$: by **memorylessness** the nine hours already spent are irrelevant ([[Memoryless Property]]).
 
 > [!example] Q2 The Gumbel distribution and the maximum of exponentials
 > **(a)** $Y=-\ln X$ with $X\sim\mathrm{Expo}(1)$: $P[Y\le y]=P[X\ge e^{-y}]=e^{-e^{-y}}$ for all real $y$. This is the **Gumbel** cdf; the density is $e^{-y}e^{-e^{-y}}$ ([[Gumbel Distribution]]).
 > **(b)** For i.i.d. $X_i\sim\mathrm{Expo}(1)$, $M_n=\max X_i$: independence gives $P[M_n\le m]=(1-e^{-m})^n$ for $m\ge0$. Put $m=y+\ln n$ (so the event is non-trivial once $n>e^{-y}$):
 > $$P[M_n-\ln n\le y]=\Big(1-\frac{e^{-y}}n\Big)^n\ \longrightarrow\ e^{-e^{-y}}\qquad(n\to\infty),$$
-> by $(1+a_n/n)^n\to e^a$ when $a_n\to a$ (here $a=-e^{-y}$). So $M_n-\ln n$ converges **in distribution** to the Gumbel law. At $y=0.5$ the values are $0.393,\ 0.485,\ 0.524,\ 0.540,\ 0.5447,\ 0.5452$ for $n=1,2,5,20,200,10^4$ against the limit $0.5452$ (Figure PR5.2 B). 🔵 The Gumbel mean is Euler's $\gamma=0.5772$ and its variance $\pi^2/6=1.6449$ (simulation: $0.5783$ and $1.655$; for the maximum of $200$: $0.5791$ and $1.622$).
+> - by $(1+a_n/n)^n\to e^a$ when $a_n\to a$ (here $a=-e^{-y}$). So $M_n-\ln n$ converges **in distribution** to the Gumbel law.
+> - At $y=0.5$ the values are $0.393,\ 0.485,\ 0.524,\ 0.540,\ 0.5447,\ 0.5452$ for $n=1,2,5,20,200,10^4$ against the limit $0.5452$ (Figure PR5.2 B). 🔵 The Gumbel mean is Euler's $\gamma=0.5772$ and its variance $\pi^2/6=1.6449$ (simulation: $0.5783$ and $1.655$; for the maximum of $200$: $0.5791$ and $1.622$).
 
 > [!example] Q3 The expectation of $F(X)$, with and without LOTUS
-> $X$ continuous with cdf $F$. **Without LOTUS:** $U=F(X)$ is uniform on $(0,1)$, because $P[F(X)\le u]=P[X\le F^{-1}(u)]=F(F^{-1}(u))=u$ (the **probability integral transform**); so $E[F(X)]=E[U]=\tfrac12$. **With LOTUS:** $E[F(X)]=\int F(x)f(x)\,\mathrm dx=\int F\,F'\,\mathrm dx=\big[\tfrac12F^2\big]_{-\infty}^{\infty}=\tfrac12$. Checked by simulation for the normal, exponential, Rayleigh and uniform laws ($0.4995$–$0.5000$ with $10^6$ draws); likewise $E[F(X)^2]=\tfrac13$. 🔵 The same transform in reverse, $X=F^{-1}(U)$, generates any distribution from uniform random numbers.
+> - $X$ continuous with cdf $F$.
+> - **Without LOTUS:** $U=F(X)$ is uniform on $(0,1)$, because $P[F(X)\le u]=P[X\le F^{-1}(u)]=F(F^{-1}(u))=u$ (the **probability integral transform**); so
+>
+>   $$
+>   \begin{aligned}
+>   E[F(X)]&=E[U]\\
+>   &=\tfrac12
+>   \end{aligned}.
+>   $$
+> - **With LOTUS:** $E[F(X)]=\int F(x)f(x)\,\mathrm dx=\int F\,F'\,\mathrm dx=\big[\tfrac12F^2\big]_{-\infty}^{\infty}=\tfrac12$.
+> - Checked by simulation for the normal, exponential, Rayleigh and uniform laws ($0.4995$–$0.5000$ with $10^6$ draws); likewise $E[F(X)^2]=\tfrac13$. 🔵 The same transform in reverse, $X=F^{-1}(U)$, generates any distribution from uniform random numbers.
 
 ## 5. Transformations: the cdf method
 <span class="scope-taught">taught</span> *9 Sep ("how to derive the cdf, pmf and expectation of a transformed random variable"); week 1 homework Q2*
@@ -194,7 +261,9 @@ For $Y=g(X)$ with $X$ continuous: **find $F_Y(y)=P[g(X)\le y]$ by rewriting the 
 > [!example] The folded normal $X=|Z|$ (Week 2, [[Week2_notes.pdf#page=1|handwritten p.1]])
 > cdf: $P[X\le c]=0$ for $c<0$ and $P[-c\le Z\le c]=F(c)-F(-c)$ for $c\ge0$ ($F=\Phi$). Differentiating and using the symmetry $f(-c)=f(c)$: $f_X(c)=F'(c)+F'(-c)=2f(c)$, i.e.
 > $$f_X(c)=\begin{cases}0&c\le0\\\dfrac2{\sqrt{2\pi}}e^{-c^2/2}&c\ge0\end{cases}$$
-> $E[X]=\dfrac2{\sqrt{2\pi}}\displaystyle\int_0^\infty xe^{-x^2/2}\mathrm dx=\dfrac2{\sqrt{2\pi}}\int_0^\infty e^{-t}\mathrm dt=\sqrt{\dfrac2\pi}=0.7979$ (substitute $t=x^2/2$). $E[X^2]=E[Z^2]=1$ (LOTUS, $|Z|^2=Z^2$), so $\mathrm{Var}[X]=1-\dfrac2\pi=0.3634$ (simulation of $2\times10^6$: $0.7976$ and $0.3629$). The folded normal **doubles the right half** of the bell (Figure PR5.2 C). Its MGF is in [[PR06 Moments Generating Functions and Limit Theorems]] (homework 3, Q6).
+> - $E[X]=\dfrac2{\sqrt{2\pi}}\displaystyle\int_0^\infty xe^{-x^2/2}\mathrm dx=\dfrac2{\sqrt{2\pi}}\int_0^\infty e^{-t}\mathrm dt=\sqrt{\dfrac2\pi}=0.7979$ (substitute $t=x^2/2$).
+> - $E[X^2]=E[Z^2]=1$ (LOTUS, $|Z|^2=Z^2$), so $\mathrm{Var}[X]=1-\dfrac2\pi=0.3634$ (simulation of $2\times10^6$: $0.7976$ and $0.3629$).
+> - The folded normal **doubles the right half** of the bell (Figure PR5.2 C). Its MGF is in [[PR06 Moments Generating Functions and Limit Theorems]] (homework 3, Q6).
 
 > [!pitfall] Folded versus half-normal
 > "Folded normal" usually means $|X|$ for $X\sim N(\mu,\sigma^2)$; the lecture's $|Z|$ is the special case $\mu=0,\sigma=1$, also called the **half-normal** ([[Folded Normal Distribution]]).
@@ -222,7 +291,13 @@ For $Y=g(X)$ with $X$ continuous: **find $F_Y(y)=P[g(X)\le y]$ by rewriting the 
 > **1.** Let trials occur at times $h,2h,3h,\dots$ with success probability $p$ each, and $G$ the number of failures before the first success: $P[G=k]=q^kp$ ($q=1-p$).
 >
 > **2.** Then
-> $$P[G\ge k]=\sum_{i\ge k}q^ip=\frac{pq^k}{1-q}=q^k .$$
+> $$
+> \begin{aligned}
+> P[G\ge k]&=\sum_{i\ge k}q^ip\\
+> &=\frac{pq^k}{1-q}\\
+> &=q^k .
+> \end{aligned}
+> $$
 > Let $h\to0$ with $k h\to x$ and the **rate** $p/h\to\lambda$ held fixed, i.e. $p=\lambda h$: $P[G\ge k]=(1-\lambda h)^{x/h}\to e^{-\lambda x}$ (with $t=-\lambda h$: $(1+t)^{-\lambda x/t}\to e^{-\lambda x}$).
 >
 > **3.** But $P[X\ge x]=1-(1-e^{-\lambda x})=e^{-\lambda x}$ for $X\sim\mathrm{Expo}(\lambda)$: the **same survival function**, so the exponential is the continuous analogue of the geometric distribution. Numbers ($\lambda=\tfrac12$, $x=2$): $0.3164,\ 0.3585,\ 0.3670,\ 0.3678$ for $h=0.5,\ 0.1,\ 0.01,\ 0.001$, limit $e^{-1}=0.3679$ (Figure PR5.2 A).
@@ -237,20 +312,50 @@ For $Y=g(X)$ with $X$ continuous: **find $F_Y(y)=P[g(X)\le y]$ by rewriting the 
 > [!proof] Proof, discrete case
 > **1.** $\{X\ge m+n\}\subset\{X\ge m\}$, so the definition says $P[X\ge m+n]=P[X\ge m]\,P[X\ge n]$.
 >
-> **2.** With $a_n=P[X\ge n]$: $a_{m+n}=a_ma_n$, hence $a_n=a_{n-1}a_1=\dots=a_1^{\,n}$. For $\mathrm{Geom}(p)$ (failures counted) $P[X\ge k]=q^k$, so $q=a_1$: $X\sim\mathrm{Geom}(1-a_1)$.
+> **2.** With $a_n=P[X\ge n]$: $a_{m+n}=a_ma_n$, hence
+>
+> $$
+> \begin{aligned}
+> a_n&=a_{n-1}a_1\\
+> &=\dots\\
+> &=a_1^{\,n}
+> \end{aligned}.
+> $$
+>
+> For $\mathrm{Geom}(p)$ (failures counted) $P[X\ge k]=q^k$, so $q=a_1$: $X\sim\mathrm{Geom}(1-a_1)$.
 
 > [!proof] Proof, continuous case
 > **1.** Let $G(x)=P[X\ge x]=1-F(x)$; then $G(t+s)=G(t)G(s)$ for $s,t\ge0$. Splitting $\tfrac mn$ into $m$ pieces of size $\tfrac1n$: $G(\tfrac mn)=G(\tfrac1n)^m$.
 >
 > **2.** Taking $m=n$: $G(1)=G(\tfrac1n)^n$, so $G(\tfrac1n)=G(1)^{1/n}$ and
 > $$G\big(\tfrac mn\big)=G(1)^{m/n}\quad\text{i.e. }G(x)=G(1)^x\text{ for every non-negative rational }x.$$
-> For real $x>0$ take rationals $x_n\to x$; since $G$ is continuous (a continuous variable has a continuous cdf) and $a\mapsto a^x$ is continuous, $G(x)=\lim G(x_n)=\lim G(1)^{x_n}=G(1)^x$. Writing $G(1)=e^{-\lambda}$ with $\lambda=-\ln G(1)$ gives $G(x)=e^{-\lambda x}$: $X\sim\mathrm{Expo}(\lambda)$. $\square$
+> - For real $x>0$ take rationals $x_n\to x$; since $G$ is continuous (a continuous variable has a continuous cdf) and $a\mapsto a^x$ is continuous,
+>
+>   $$
+>   \begin{aligned}
+>   G(x)&=\lim G(x_n)\\
+>   &=\lim G(1)^{x_n}\\
+>   &=G(1)^x
+>   \end{aligned}.
+>   $$
+> - Writing $G(1)=e^{-\lambda}$ with $\lambda=-\ln G(1)$ gives $G(x)=e^{-\lambda x}$: $X\sim\mathrm{Expo}(\lambda)$.
+> - $\square$
 
 > [!example] Using it, and a counter-example
-> Repair time (Q1b): $P[T\ge10\mid T>9]=e^{-1/2}=0.6065$. A **geometric** failures count with $q=0.6$: $P[G\ge5]/P[G\ge2]=0.216=P[G\ge3]$ ✓. **Uniform is not memoryless:** for $U(0,1)$, $P[X\ge0.75\mid X\ge0.25]=\tfrac{0.25}{0.75}=\tfrac13\ne P[X\ge0.5]=\tfrac12$ (an aged component of a uniform lifetime is more likely to fail soon).
+> - Repair time (Q1b):
+>
+>   $$
+>   \begin{aligned}
+>   P[T\ge10\mid T>9]&=e^{-1/2}\\
+>   &=0.6065
+>   \end{aligned}.
+>   $$
+> - A **geometric** failures count with $q=0.6$: $P[G\ge5]/P[G\ge2]=0.216=P[G\ge3]$ ✓.
+> - **Uniform is not memoryless:** for $U(0,1)$, $P[X\ge0.75\mid X\ge0.25]=\tfrac{0.25}{0.75}=\tfrac13\ne P[X\ge0.5]=\tfrac12$ (an aged component of a uniform lifetime is more likely to fail soon).
 
 > [!pitfall] The degenerate cases the lecture does not mention
-> $G(1)$ must lie strictly in $(0,1)$. If $G(1)=0$ then $G(x)=0$ for all $x>0$, so $X=0$ with probability 1 (not continuous); if $G(1)=1$ then $G\equiv1$ and $X=\infty$. Neither is a proper continuous random variable, so the theorem is not affected, but the proof silently assumes it.
+> - $G(1)$ must lie strictly in $(0,1)$. If $G(1)=0$ then $G(x)=0$ for all $x>0$, so $X=0$ with probability 1 (not continuous); if $G(1)=1$ then $G\equiv1$ and $X=\infty$.
+> - Neither is a proper continuous random variable, so the theorem is not affected, but the proof silently assumes it.
 
 > [!pitfall] "No memory" is a modelling statement
 > The exponential says an item that has survived $s$ hours is **as good as new**. That is a fair model for the waiting time to a random event (a Poisson process) and a poor one for wear-out failures.

@@ -21,7 +21,13 @@ tags: [subject/thermo, type/concept, taught, src/lecture-notes, status/draft, sr
 > 🟢 **taught:** [[df0c4e121858c0be246b496dd8c39d2c_MIT8_333F13_Lec3.pdf#page=5|MIT L3 eqs. I.52–I.59]].
 
 > [!definition] Definition
-> $-(\partial S/\partial x)_T=(\partial J/\partial T)_x$ (from $F$); $(\partial S/\partial J)_T=(\partial x/\partial T)_J$ (from $G$); $(\partial T/\partial x)_S=(\partial J/\partial S)_x$ (from $E$). Fluid: $(\partial S/\partial V)_T=(\partial P/\partial T)_V$, $(\partial S/\partial P)_T=-(\partial V/\partial T)_P$.
+> $-(\partial S/\partial x)_T=(\partial J/\partial T)_x$ (from $F$); $(\partial S/\partial J)_T=(\partial x/\partial T)_J$ (from $G$); $(\partial T/\partial x)_S=(\partial J/\partial S)_x$ (from $E$).
+>
+> Fluid: $(\partial S/\partial V)_T=(\partial P/\partial T)_V$,
+>
+> $$
+> (\partial S/\partial P)_T=-(\partial V/\partial T)_P.
+> $$
 
 > [!intuition] In one picture
 > Mixed second derivatives of a potential do not depend on order: a relation for free.

@@ -39,7 +39,9 @@ tags: [subject/chemistry, type/chapter, taught, extra/beyond, src/book, src/own-
 > **Not covered, by the announcement:** molecular orbital (ligand-field) theory of complexes, SALCs, $\pi$-bonding, electronic spectra and Tanabe–Sugano diagrams (S&A §20.2 onward).
 
 > [!warning] What is and is not in the sources
-> I have the two books but **not the lecture notes of 2, 4 and 9 Nov or the TA session of 3 Nov**; the quiz will follow those. Everything here is built from the assigned pages. Where the lectures may differ (notation $\Delta_O$ vs $10Dq$, how much of $\S$7 and $\S$10 was shown), the tags are `[verify]`. Two **book slips** found while recomputing: Huheey p.399 prints "338 kJ mol$^{-1}$" for 32,500 cm$^{-1}$ (it is **389**), and Huheey's Table 11.6 gives 7900 cm$^{-1}$ for VCl$_4$ where S&A Table 20.5 gives 9010.
+> - I have the two books but **not the lecture notes of 2, 4 and 9 Nov or the TA session of 3 Nov**; the quiz will follow those.
+> - Everything here is built from the assigned pages. Where the lectures may differ (notation $\Delta_O$ vs $10Dq$, how much of $\S$7 and $\S$10 was shown), the tags are `[verify]`.
+> - Two **book slips** found while recomputing: Huheey p.399 prints "338 kJ mol$^{-1}$" for 32,500 cm$^{-1}$ (it is **389**), and Huheey's Table 11.6 gives 7900 cm$^{-1}$ for VCl$_4$ where S&A Table 20.5 gives 9010.
 
 > [!key] After this chapter you can
 > - draw the $d$-orbital splitting for **octahedral, tetrahedral, square planar and tetragonally distorted** complexes and say which orbitals go up and why (lobes pointing at, or between, the ligands),
@@ -54,7 +56,9 @@ tags: [subject/chemistry, type/chapter, taught, extra/beyond, src/book, src/own-
 > A free ion has five equal $d$ orbitals; put negative charges around it and the orbitals that point **at** the charges are pushed up more than the ones that point **between** them. The resulting small splitting (about 10 % of the bonding energy) decides colour, magnetism, geometry and a surprising amount of thermodynamics.
 
 > [!intuition] Why this is the right level of model
-> The metal–ligand bond is mostly "stability from attraction between opposite charges". The $d$ orbitals are **non-bonding-ish** electrons sitting in that field. CFT ignores overlap entirely and still gets the **pattern** of properties right, because the pattern is dictated by **symmetry**, which the point-charge model and the full MO model share (Huheey p.395). That is why it is both wrong in detail and indispensable.
+> - The metal–ligand bond is mostly "stability from attraction between opposite charges". The $d$ orbitals are **non-bonding-ish** electrons sitting in that field.
+> - CFT ignores overlap entirely and still gets the **pattern** of properties right, because the pattern is dictated by **symmetry**, which the point-charge model and the full MO model share (Huheey p.395).
+> - That is why it is both wrong in detail and indispensable.
 
 ---
 
@@ -81,7 +85,9 @@ In **crystal-field theory** a ligand lone pair is replaced by a **point negative
 
 ## 2. The octahedral field
 
-Put six ligands on $\pm x,\pm y,\pm z$. Group theory ([[Symmetry Labels a b e t]], the $O_h$ character table; Huheey p.398) shows that $d_{z^2},d_{x^2-y^2}$ transform as $E_g$ and $d_{xy},d_{yz},d_{zx}$ as $T_{2g}$: **2 + 3**, which is why the orbitals split into a doubly degenerate **$e_g$** set (up) and a triply degenerate **$t_{2g}$** set (down). Symmetry says *that* they split, not *which way*; the electrostatics says $e_g$ is higher because those lobes point at the charges.
+- Put six ligands on $\pm x,\pm y,\pm z$.
+- Group theory ([[Symmetry Labels a b e t]], the $O_h$ character table; Huheey p.398) shows that $d_{z^2},d_{x^2-y^2}$ transform as $E_g$ and $d_{xy},d_{yz},d_{zx}$ as $T_{2g}$: **2 + 3**, which is why the orbitals split into a doubly degenerate **$e_g$** set (up) and a triply degenerate **$t_{2g}$** set (down).
+- Symmetry says *that* they split, not *which way*; the electrostatics says $e_g$ is higher because those lobes point at the charges.
 
 ![[fig_ch10_splitting.png]]
 *Figure CH10.3. A: the point-charge energies in units of $Dq$ for octahedral, tetrahedral and square-planar fields, **computed** (the square-planar column and the right panel reproduce Huheey Table 11.5 and Fig. 11.12). B: the continuous path from the octahedron to the square-planar limit as the two trans ligands are removed.*
@@ -114,14 +120,17 @@ For one electron the energy of the transition $e_g\leftarrow t_{2g}$ **is** $\De
 *Figure CH10.4 (book crops). The absorption of $[\mathrm{Ti(OH_2)_6}]^{3+}$, S&A Fig. 20.3 (left) and Huheey Fig. 11.8 (right, with the colour scale). The band (with a shoulder, a hint of the Jahn–Teller distortion of the excited state) removes blue–green light, so the ion looks **purple** (the complementary colour).*
 
 > [!example] Unit conversions (computed)
-> $20\,300\ \mathrm{cm^{-1}}=\mathbf{243}\ \mathrm{kJ\,mol^{-1}}=2.52$ eV, $\lambda=10^7/20\,300=493$ nm (rule: $1\ \mathrm{cm^{-1}}=0.011963$ kJ mol$^{-1}$). For $\mathrm{ReF_6}$ (also $d^1$), $32\,500\ \mathrm{cm^{-1}}=\mathbf{389}$ kJ mol$^{-1}$ ($\lambda=308$ nm, ultraviolet) — Huheey prints 338, a transposed digit `[verify]`. Both are "of the same order as a chemical bond".
+> - $20\,300\ \mathrm{cm^{-1}}=\mathbf{243}\ \mathrm{kJ\,mol^{-1}}=2.52$ eV, $\lambda=10^7/20\,300=493$ nm (rule: $1\ \mathrm{cm^{-1}}=0.011963$ kJ mol$^{-1}$).
+> - For $\mathrm{ReF_6}$ (also $d^1$), $32\,500\ \mathrm{cm^{-1}}=\mathbf{389}$ kJ mol$^{-1}$ ($\lambda=308$ nm, ultraviolet) — Huheey prints 338, a transposed digit `[verify]`.
+> - Both are "of the same order as a chemical bond".
 
 ![[sa_fig20_2_octahedral_levels.png]]
 ![[huheey_fig11_7_octahedral_splitting.png]]
 *Figure CH10.5 (book crops). The octahedral level diagram: S&A Fig. 20.2 (left) and Huheey Fig. 11.7 (right; the dashed line is the spherical-field level, the dotted one the barycentre).*
 
 > [!pitfall] $\Delta_O$ for $d^n$, $n>1$ is not simply a transition energy
-> With more than one electron the absorption energies also contain electron–electron repulsion (S&A §20.4, outside the quiz). The values in Table 20.1 come from that fuller analysis. Only $d^1$ (and $d^9$) give $\Delta_O$ directly.
+> - With more than one electron the absorption energies also contain electron–electron repulsion (S&A §20.4, outside the quiz).
+> - The values in Table 20.1 come from that fuller analysis. Only $d^1$ (and $d^9$) give $\Delta_O$ directly.
 
 ---
 
@@ -149,11 +158,15 @@ S&A p.475: $\mathrm{Mn^{2+}<Ni^{2+}<Co^{2+}<Fe^{2+}<V^{2+}<Fe^{3+}<Co^{3+}<Mo^{3
 - **number of ligands:** $\Delta_T\approx\frac49\Delta_O$ (§6).
 
 > [!key] Jørgensen's $\Delta_O=f\,g$ (Huheey eq. 11.5, Tables 11.7)
-> $f$ (ligand, water = 1.00) from 0.72 ($\mathrm{Br^-}$) to 1.70 ($\mathrm{CN^-}$); $g$ (metal ion) from 8.0 ($\mathrm{Mn^{2+}}$) to 36 kK ($\mathrm{Pt^{4+}}$) ($1\ \mathrm{kK}=1000\ \mathrm{cm^{-1}}$). **Computed test (🔵):** over 14 complexes the mean error is **7 %**: $[\mathrm{Cr(OH_2)_6}]^{3+}$ $1.00\times17.4=17\,400$ (obs. 17 400), $[\mathrm{Cr(en)_3}]^{3+}$ $1.28\times17.4=22\,270$ (22 300), $[\mathrm{Co(NH_3)_6}]^{3+}$ $1.25\times18.2=22\,750$ (22 870), $[\mathrm{Rh(NH_3)_6}]^{3+}$ 33 750 (34 100); the failures are **$[\mathrm{Fe(CN)_6}]^{3-}$ (−32 %)** and $[\mathrm{CoF_6}]^{3-}$ (+25 %). `[verify]` the $f$ for $\mathrm{Cl^-}$ and $g$ for $\mathrm{Co^{2+}}$ were garbled in the OCR of the table.
+> - $f$ (ligand, water = 1.00) from 0.72 ($\mathrm{Br^-}$) to 1.70 ($\mathrm{CN^-}$); $g$ (metal ion) from 8.0 ($\mathrm{Mn^{2+}}$) to 36 kK ($\mathrm{Pt^{4+}}$) ($1\ \mathrm{kK}=1000\ \mathrm{cm^{-1}}$).
+> - **Computed test (🔵):** over 14 complexes the mean error is **7 %**: $[\mathrm{Cr(OH_2)_6}]^{3+}$ $1.00\times17.4=17\,400$ (obs. 17 400), $[\mathrm{Cr(en)_3}]^{3+}$ $1.28\times17.4=22\,270$ (22 300), $[\mathrm{Co(NH_3)_6}]^{3+}$ $1.25\times18.2=22\,750$ (22 870), $[\mathrm{Rh(NH_3)_6}]^{3+}$ 33 750 (34 100); the failures are **$[\mathrm{Fe(CN)_6}]^{3-}$ (−32 %)** and $[\mathrm{CoF_6}]^{3-}$ (+25 %).
+> - `[verify]` the $f$ for $\mathrm{Cl^-}$ and $g$ for $\mathrm{Co^{2+}}$ were garbled in the OCR of the table.
 
 ### 3.3 What crystal-field theory cannot explain
 
-If the splitting were purely electrostatic, **anions** should split most. Instead (Huheey p.407): most anionic ligands lie at the **low** end; $\mathrm{OH^-}$ lies **below** neutral $\mathrm{H_2O}$; $\mathrm{NH_3}$ splits more than $\mathrm{H_2O}$ although $\mu(\mathrm{H_2O})=6.17\times10^{-30}$ C m exceeds $\mu(\mathrm{NH_3})=4.90\times10^{-30}$ C m; and for strong-field ligands such as $\mathrm{CN^-}$, $\Delta_O$ barely changes within a group. These facts need **covalency, $\sigma$ donation and $\pi$ donation/acceptance**: ligand-field theory (S&A §20.2, outside this quiz).
+- If the splitting were purely electrostatic, **anions** should split most.
+- Instead (Huheey p.407): most anionic ligands lie at the **low** end; $\mathrm{OH^-}$ lies **below** neutral $\mathrm{H_2O}$; $\mathrm{NH_3}$ splits more than $\mathrm{H_2O}$ although $\mu(\mathrm{H_2O})=6.17\times10^{-30}$ C m exceeds $\mu(\mathrm{NH_3})=4.90\times10^{-30}$ C m; and for strong-field ligands such as $\mathrm{CN^-}$, $\Delta_O$ barely changes within a group.
+- These facts need **covalency, $\sigma$ donation and $\pi$ donation/acceptance**: ligand-field theory (S&A §20.2, outside this quiz).
 
 ---
 
@@ -167,7 +180,9 @@ For $d^1$–$d^3$ the electrons go singly into $t_{2g}$ with parallel spins. For
 $$\text{high spin if }\Delta_O<P\ (\text{weak field}),\qquad \text{low spin if }\Delta_O>P\ (\text{strong field}).$$
 
 > [!key] The pairing energy (Huheey p.401)
-> $P$ has two parts: the **Coulomb repulsion** of two electrons in one orbital (smaller for the larger $4d$/$5d$ orbitals) and the **loss of exchange energy** when parallel spins are forced antiparallel (largest for $d^5$, which has the most parallel pairs). Free-ion values (Huheey Table 11.4, kJ mol$^{-1}$ / cm$^{-1}$, $P=P_c+P_e$): $\mathrm{Cr^{2+}}$ ($d^4$) 244 / 20 400, $\mathrm{Mn^{2+}}$ ($d^5$) 285 / 23 800, $\mathrm{Fe^{3+}}$ ($d^5$) 357 / 29 900, $\mathrm{Fe^{2+}}$ ($d^6$) 174 / 14 600, $\mathrm{Co^{3+}}$ ($d^6$) 229 / 19 200 (sums verified). In complexes $P$ is 15–30 % **smaller** (nephelauxetic effect, §10). That is why **$d^5$ ions ($\mathrm{Mn^{2+}}$, $\mathrm{Fe^{3+}}$) are usually high spin**.
+> - $P$ has two parts: the **Coulomb repulsion** of two electrons in one orbital (smaller for the larger $4d$/$5d$ orbitals) and the **loss of exchange energy** when parallel spins are forced antiparallel (largest for $d^5$, which has the most parallel pairs).
+> - Free-ion values (Huheey Table 11.4, kJ mol$^{-1}$ / cm$^{-1}$, $P=P_c+P_e$): $\mathrm{Cr^{2+}}$ ($d^4$) 244 / 20 400, $\mathrm{Mn^{2+}}$ ($d^5$) 285 / 23 800, $\mathrm{Fe^{3+}}$ ($d^5$) 357 / 29 900, $\mathrm{Fe^{2+}}$ ($d^6$) 174 / 14 600, $\mathrm{Co^{3+}}$ ($d^6$) 229 / 19 200 (sums verified).
+> - In complexes $P$ is 15–30 % **smaller** (nephelauxetic effect, §10). That is why **$d^5$ ions ($\mathrm{Mn^{2+}}$, $\mathrm{Fe^{3+}}$) are usually high spin**.
 
 ### 4.1 Ligand-field stabilisation energy
 
@@ -278,13 +293,17 @@ Four ligands on alternate corners of a cube. There is no inversion centre, so th
 
 ## 7. Square-planar and tetragonally distorted complexes
 
-Remove the two ligands on $z$ from an octahedron (Figure CH10.3B; Huheey Fig. 11.12). Orbitals with a $z$ component ($d_{z^2},d_{xz},d_{yz}$) lose repulsion and fall; $d_{x^2-y^2}$ (pointing at the four remaining ligands) rises most. The labels in $D_{4h}$: $d_{x^2-y^2}=b_{1g}$, $d_{xy}=b_{2g}$, $d_{z^2}=a_{1g}$, $(d_{xz},d_{yz})=e_g$.
+- Remove the two ligands on $z$ from an octahedron (Figure CH10.3B; Huheey Fig. 11.12).
+- Orbitals with a $z$ component ($d_{z^2},d_{xz},d_{yz}$) lose repulsion and fall; $d_{x^2-y^2}$ (pointing at the four remaining ligands) rises most.
+- The labels in $D_{4h}$: $d_{x^2-y^2}=b_{1g}$, $d_{xy}=b_{2g}$, $d_{z^2}=a_{1g}$, $(d_{xz},d_{yz})=e_g$.
 
 ![[huheey_fig11_12_tetragonal_to_square_planar.png]]
 *Figure CH10.11 (book crop). Huheey Fig. 11.12: (a) octahedron, (b) tetragonally elongated, (c) square-planar limit; $\Delta$ is the gap $b_{2g}$–$b_{1g}$. The $a_{1g}$ ($d_{z^2}$) level may fall below $e_g$ in the square-planar limit.*
 
 > [!key] Square-planar energies (Huheey Table 11.5; computed, 🔵)
-> In $Dq$ units (same M–L distance): $d_{x^2-y^2}$ **+12.28**, $d_{xy}$ **+2.28**, $d_{z^2}$ **−4.28**, $d_{xz},d_{yz}$ **−5.14** (sum 0). A non-cubic field needs the $l=2$ term as well (the book's extra parameters $Ds,Dt$); with the **single** ratio fixed by $d_{z^2}=-4.28$, my point-charge calculation reproduces **the other three numbers and the linear-complex row (+10.28, −6.28, −6.28, +1.14, +1.14)**. The total spread $d_{x^2-y^2}\to d_{xz,yz}$ is $1.0\Delta_O$ with the $l=4$ term alone, $1.74\Delta_O$ with Huheey's weights, and S&A quote $\Delta_{SP}\approx1.3\Delta_O$ as a rule of thumb `[verify]`: it is **model dependent**.
+> - In $Dq$ units (same M–L distance): $d_{x^2-y^2}$ **+12.28**, $d_{xy}$ **+2.28**, $d_{z^2}$ **−4.28**, $d_{xz},d_{yz}$ **−5.14** (sum 0).
+> - A non-cubic field needs the $l=2$ term as well (the book's extra parameters $Ds,Dt$); with the **single** ratio fixed by $d_{z^2}=-4.28$, my point-charge calculation reproduces **the other three numbers and the linear-complex row (+10.28, −6.28, −6.28, +1.14, +1.14)**.
+> - The total spread $d_{x^2-y^2}\to d_{xz,yz}$ is $1.0\Delta_O$ with the $l=4$ term alone, $1.74\Delta_O$ with Huheey's weights, and S&A quote $\Delta_{SP}\approx1.3\Delta_O$ as a rule of thumb `[verify]`: it is **model dependent**.
 
 > [!key] Who is square planar? ($d^8$ with strong field)
 > Eight electrons fill $d_{xz},d_{yz},d_{z^2},d_{xy}$ and leave $d_{x^2-y^2}$ **empty**: low-spin, diamagnetic. The stronger the field the higher the empty orbital rises, so the stabilisation grows. S&A p.481:
@@ -310,7 +329,9 @@ For an octahedron elongated along $z$ (and compressed on $x,y$): $d_{z^2}$ falls
 *Figure CH10.12. Left: S&A Fig. 20.12 (book crop). Right: **A** the energy curve $E(Q)=\frac12kQ^2\pm\alpha Q$ for a doubly degenerate state: the occupied branch has two minima at $\pm Q_0=\pm\alpha/k$ with $E_{JT}=-\alpha^2/2k$, so the symmetric point is a maximum on that branch; **B** the $d^9$ level scheme (net gain $\delta_1/2$); **C** which octahedral configurations are active.*
 
 > [!example] $d^9$, $\mathrm{Cu^{2+}}$
-> $t_{2g}^6e_g^3\to$ two electrons in the lowered $d_{z^2}$, one in the raised $d_{x^2-y^2}$: net **$-\delta_1/2$** (the filled $t_{2g}^6$ gives no net change). Hence $[\mathrm{Cu(OH_2)_6}]^{2+}$ has four short and two long bonds. Axial **elongation** is more common than compression (it weakens two bonds, not four). Static below 20 K, **dynamic** above (EPR; S&A p.482).
+> - $t_{2g}^6e_g^3\to$ two electrons in the lowered $d_{z^2}$, one in the raised $d_{x^2-y^2}$: net **$-\delta_1/2$** (the filled $t_{2g}^6$ gives no net change).
+> - Hence $[\mathrm{Cu(OH_2)_6}]^{2+}$ has four short and two long bonds. Axial **elongation** is more common than compression (it weakens two bonds, not four).
+> - Static below 20 K, **dynamic** above (EPR; S&A p.482).
 
 > [!key] Strong versus weak (S&A p.482)
 > - **Strong** (unequal $e_g$ occupation): high-spin $d^4$ ($\mathrm{Mn^{3+}}$, $\mathrm{Cr^{2+}}$), low-spin $d^7$ ($\mathrm{Ni^{3+}}$), **$d^9$**. The $e_g$ orbitals point at the ligands, so splitting is large.
@@ -335,10 +356,15 @@ Across the first transition series the hydration enthalpy of $\mathrm{M^{2+}}$ i
 *Figure CH10.14 (book crop). S&A Fig. 20.7: open circles observed, filled circles after subtracting the LFSE. My recomputed filled circles (2636, 2699, 2743, 2793, 2816, 2864, 2899 kJ/mol for V…Cu) agree with the plotted ones.*
 
 > [!example] Numbers behind it (computed, `§G`)
-> LFSE in kJ mol$^{-1}$ = LFSE$/\Delta_O\times\Delta_O\times0.011963$: $\mathrm{V^{2+}}$ ($d^3$, 12 400 cm$^{-1}$) 178; $\mathrm{Cr^{2+}}$ 100; $\mathrm{Mn^{2+}}$ **0**; $\mathrm{Fe^{2+}}$ 50; $\mathrm{Co^{2+}}$ 88; $\mathrm{Ni^{2+}}$ (8 500) **122**; $\mathrm{Cu^{2+}}$ 90. The corrected curve is monotonic (residual from a smooth quadratic: rms **5.6 kJ/mol**, against **50** for the raw data). So the LFSE is **about 3–6 %** of the hydration enthalpy; S&A (p.474) puts the whole differential-repulsion effect at "little more than about 10 per cent" of the metal–ligand interaction energy.
+> - LFSE in kJ mol$^{-1}$ = LFSE$/\Delta_O\times\Delta_O\times0.011963$: $\mathrm{V^{2+}}$ ($d^3$, 12 400 cm$^{-1}$) 178; $\mathrm{Cr^{2+}}$ 100; $\mathrm{Mn^{2+}}$ **0**; $\mathrm{Fe^{2+}}$ 50; $\mathrm{Co^{2+}}$ 88; $\mathrm{Ni^{2+}}$ (8 500) **122**; $\mathrm{Cu^{2+}}$ 90.
+> - The corrected curve is monotonic (residual from a smooth quadratic: rms **5.6 kJ/mol**, against **50** for the raw data).
+> - So the LFSE is **about 3–6 %** of the hydration enthalpy; S&A (p.474) puts the whole differential-repulsion effect at "little more than about 10 per cent" of the metal–ligand interaction energy.
 
 > [!example] S&A Example 20.3: oxides MO (rock salt), computed
-> Lattice enthalpies: CaO 3460, TiO 3878, VO 3913, MnO 3810 kJ mol$^{-1}$. A linear step $(3810-3460)/5=70$ per electron predicts TiO 3600 and VO 3670; the excess is **278** (TiO, LFSE $0.8\Delta_O$) and **243** (VO, $1.2\Delta_O$). Caution (🔵): the implied $\Delta_O$ are 29 000 and 17 000 cm$^{-1}$: not equal, so the baseline is only a rough guide; the *sign and size order* of the effect is the point. **Self-test 20.3** (fluorides MnF$_2$ 2780 … ZnF$_2$ 2985): the excesses over a Mn–Zn line are +105 (Fe), +114 (Co), +157 (Ni): all positive and largest for $\mathrm{Ni^{2+}}$ ($d^8$, 1.2$\Delta_O$), as predicted; they are not in the ratio 1 : 2 : 3, again because the baseline is approximate.
+> - Lattice enthalpies: CaO 3460, TiO 3878, VO 3913, MnO 3810 kJ mol$^{-1}$.
+> - A linear step $(3810-3460)/5=70$ per electron predicts TiO 3600 and VO 3670; the excess is **278** (TiO, LFSE $0.8\Delta_O$) and **243** (VO, $1.2\Delta_O$).
+> - Caution (🔵): the implied $\Delta_O$ are 29 000 and 17 000 cm$^{-1}$: not equal, so the baseline is only a rough guide; the *sign and size order* of the effect is the point.
+> - **Self-test 20.3** (fluorides MnF$_2$ 2780 … ZnF$_2$ 2985): the excesses over a Mn–Zn line are +105 (Fe), +114 (Co), +157 (Ni): all positive and largest for $\mathrm{Ni^{2+}}$ ($d^8$, 1.2$\Delta_O$), as predicted; they are not in the ratio 1 : 2 : 3, again because the baseline is approximate.
 
 ![[huheey_fig11_14_lattice_energies.png]]
 *Figure CH10.15 (book crop). Huheey Fig. 11.14: lattice energies of the divalent first-row halides: the same double hump, with $\mathrm{Ca^{2+}}$, $\mathrm{Mn^{2+}}$, $\mathrm{Zn^{2+}}$ ($d^0$, $d^5$, $d^{10}$: LFSE 0) on a smooth curve and the maximum deviations at $\mathrm{V^{2+}}$ and $\mathrm{Ni^{2+}}$ (LFSE $1.2\Delta_O$).*
@@ -348,11 +374,17 @@ Across the first transition series the hydration enthalpy of $\mathrm{M^{2+}}$ i
 ![[huheey_fig11_15_ionic_radii.png]]
 *Figure CH10.16 (book crop). Huheey Fig. 11.15: radii of $\mathrm{M^{2+}}$ (above) and $\mathrm{M^{3+}}$ (below) against the number of $d$ electrons; filled circles are low spin.*
 
-Electrons entering $t_{2g}$ (between the ligands) barely shield: the radius **falls** ($d^0\to d^3$). The next electron in a high-spin ion goes into **$e_g$**, directed at the ligands, repels them and the radius **rises** ($d^4,d^5$); then falls again as $t_{2g}$ refills ($d^6\to d^8$), and rises ($d^9,d^{10}$). **Low-spin** ions keep $e_g$ empty until $t_{2g}^6$, so they decrease monotonically to $d^6$ (Huheey p.409).
+- Electrons entering $t_{2g}$ (between the ligands) barely shield: the radius **falls** ($d^0\to d^3$).
+- The next electron in a high-spin ion goes into **$e_g$**, directed at the ligands, repels them and the radius **rises** ($d^4,d^5$); then falls again as $t_{2g}$ refills ($d^6\to d^8$), and rises ($d^9,d^{10}$).
+- **Low-spin** ions keep $e_g$ empty until $t_{2g}^6$, so they decrease monotonically to $d^6$ (Huheey p.409).
 
 ### 9.3 Stability of oxidation states: Co(III)
 
-$\mathrm{Co^{3+}(aq)}$ oxidises water ($E^\circ=+1.83$ V in Huheey, $-1.83$ in his oxidation convention; S&A's table in [[CH09 Redox]] gives 1.92 V), but with strong-field ligands Co(III) is **hard to avoid**. Huheey eqs. 11.6–11.12, written as $E^\circ(\mathrm{Co^{III}/Co^{II}})$ (sign reversed): aqua +1.83, ox +0.57, phen +0.42, edta +0.37, en +0.18, $\mathrm{NH_3}$ +0.11 V, $\mathrm{CN^-}$ −0.83 V. The order follows the **spectrochemical series**. The step $\mathrm{Co^{II}}$ (HS $t_{2g}^5e_g^2$, LFSE $0.8\Delta_O$) → $\mathrm{Co^{III}}$ (LS $t_{2g}^6$, $2.4\Delta_O$) gains about $1.6\Delta_O$ (before pairing), growing with $\Delta_O$. Computed (🔵): en versus aqua shifts the couple by 1.65 V, i.e. $K_{ox}/K_{red}$ changes by $10^{27.9}$. Huheey stresses that CFSE is *one* factor; **chelate entropy** reorders en and the others relative to the series ([[CH09 Redox]] §10, [[Standard Reduction Potential]]).
+- $\mathrm{Co^{3+}(aq)}$ oxidises water ($E^\circ=+1.83$ V in Huheey, $-1.83$ in his oxidation convention; S&A's table in [[CH09 Redox]] gives 1.92 V), but with strong-field ligands Co(III) is **hard to avoid**.
+- Huheey eqs. 11.6–11.12, written as $E^\circ(\mathrm{Co^{III}/Co^{II}})$ (sign reversed): aqua +1.83, ox +0.57, phen +0.42, edta +0.37, en +0.18, $\mathrm{NH_3}$ +0.11 V, $\mathrm{CN^-}$ −0.83 V. The order follows the **spectrochemical series**.
+- The step $\mathrm{Co^{II}}$ (HS $t_{2g}^5e_g^2$, LFSE $0.8\Delta_O$) → $\mathrm{Co^{III}}$ (LS $t_{2g}^6$, $2.4\Delta_O$) gains about $1.6\Delta_O$ (before pairing), growing with $\Delta_O$.
+- Computed (🔵): en versus aqua shifts the couple by 1.65 V, i.e. $K_{ox}/K_{red}$ changes by $10^{27.9}$.
+- Huheey stresses that CFSE is *one* factor; **chelate entropy** reorders en and the others relative to the series ([[CH09 Redox]] §10, [[Standard Reduction Potential]]).
 
 ### 9.4 The Irving–Williams series
 
@@ -366,7 +398,9 @@ $$\mathrm{Ba^{2+}<Sr^{2+}<Ca^{2+}<Mg^{2+}<Mn^{2+}<Fe^{2+}<Co^{2+}<Ni^{2+}<Cu^{2+
 ### 9.5 Octahedral versus tetrahedral: OSPE and spinels
 
 > [!definition] Definition
-> The **octahedral site preference energy** is the LFSE of the octahedral (high-spin) arrangement minus that of the tetrahedral one (same ligand, $\Delta_T=\frac49\Delta_O$). It is zero for $d^0$, high-spin $d^5$ and $d^{10}$ and largest ($0.844\,\Delta_O$) for **$d^3$ and $d^8$** (Cr$^{3+}$, Ni$^{2+}$): they "strongly prefer an octahedral geometry" (S&A p.482). $d^4,d^9$ prefer it moderately (and the Jahn–Teller effect adds to it); $d^1,d^2,d^6,d^7$ are only mildly disfavoured in tetrahedral coordination: tetrahedral $\mathrm{VCl_4}$ (V(IV), $d^1$) and the halides $[\mathrm{CoX_4}]^{2-}$ (Co(II), $d^7$) are common. (Not V(II): that is $d^3$, the configuration with the *largest* octahedral preference.) For strong-field ligands the **low-spin** octahedral LFSE is larger still, so the preference grows.
+> - The **octahedral site preference energy** is the LFSE of the octahedral (high-spin) arrangement minus that of the tetrahedral one (same ligand, $\Delta_T=\frac49\Delta_O$).
+> - It is zero for $d^0$, high-spin $d^5$ and $d^{10}$ and largest ($0.844\,\Delta_O$) for **$d^3$ and $d^8$** (Cr$^{3+}$, Ni$^{2+}$): they "strongly prefer an octahedral geometry" (S&A p.482).
+> - $d^4,d^9$ prefer it moderately (and the Jahn–Teller effect adds to it); $d^1,d^2,d^6,d^7$ are only mildly disfavoured in tetrahedral coordination: tetrahedral $\mathrm{VCl_4}$ (V(IV), $d^1$) and the halides $[\mathrm{CoX_4}]^{2-}$ (Co(II), $d^7$) are common. (Not V(II): that is $d^3$, the configuration with the *largest* octahedral preference.) For strong-field ligands the **low-spin** octahedral LFSE is larger still, so the preference grows.
 
 ![[fig_ch10_lfse.png]]
 *Figure CH10.18. A: LFSE for octahedral high spin, octahedral low spin (before the pairing cost) and tetrahedral. B: the OSPE in units of $\Delta_O$. C: OSPE in kJ mol$^{-1}$ with the aqua $\Delta_O$ (computed, matches Huheey Table 11.9 and the numbers quoted in the text: Ni$^{2+}$ 86, Mn$^{3+}$ 106, Co$^{2+}$ 29.3, Cr$^{3+}$ 176, Fe$^{2+}$ ≈ 15–17).*

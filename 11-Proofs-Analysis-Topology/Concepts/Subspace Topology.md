@@ -21,7 +21,8 @@ tags: [subject/analysis, type/concept, extra/book, src/book, status/draft]
 > [!intuition] In one picture
 > A subset keeps every open set you can see from outside: its open sets are the traces $U\cap A$ of open sets of the ambient space.
 
-$[0,\tfrac12)$ is open in $[0,1]$ but not in $\mathbb R$. Hausdorff and countability axioms are inherited; compactness passes to closed subsets. An **embedding** is a homeomorphism onto the image with this topology ([[Homeomorphism and Embedding]]).
+- $[0,\tfrac12)$ is open in $[0,1]$ but not in $\mathbb R$. Hausdorff and countability axioms are inherited; compactness passes to closed subsets.
+- An **embedding** is a homeomorphism onto the image with this topology ([[Homeomorphism and Embedding]]).
 
 Used in: [[PA11 Subspaces, Products and Quotients]]. Related: [[Topological Space]] · [[Homeomorphism and Embedding]] · [[Gluing Lemma]].
 

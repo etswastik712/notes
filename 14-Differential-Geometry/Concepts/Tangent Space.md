@@ -21,7 +21,8 @@ tags: [subject/diff-geometry, type/concept, taught, src/lecture-notes, src/book,
 > [!intuition] In one picture
 > All the directions in which one can move from $p$, collected in a vector space the same size as the manifold.
 
-For a sphere $T_pS^2\cong p^\perp\subset\mathbb R^3$. All tangent spaces assemble into the tangent bundle ([[DM04 The Tangent Bundle and the Rank Theorem]]). Tangent space of a Lie group at the identity is its Lie algebra ([[DM11 The Lie Algebra of a Lie Group]]).
+- For a sphere $T_pS^2\cong p^\perp\subset\mathbb R^3$. All tangent spaces assemble into the tangent bundle ([[DM04 The Tangent Bundle and the Rank Theorem]]).
+- Tangent space of a Lie group at the identity is its Lie algebra ([[DM11 The Lie Algebra of a Lie Group]]).
 
 Used in: [[DM03 Tangent Vectors and the Differential]]. Related: [[Tangent Vector]] · [[Differential of a Smooth Map]] · [[Tangent Space of a Product]].
 

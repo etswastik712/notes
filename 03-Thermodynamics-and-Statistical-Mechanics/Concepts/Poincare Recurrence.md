@@ -13,7 +13,8 @@ tags: [subject/thermo, type/concept, src/book, src/own-notes, status/draft]
 > [[SM02 Phase Space Liouville and the Microcanonical Ensemble]] §2.3; Poincaré (1890), Kac (1947), recalled.
 
 > [!result] Key facts
-> Theorem: for $\mu(A)>0$, almost every point of $A$ returns to $A$ infinitely often. Kac: mean return time $=\tau\,\mu(\Gamma)/\mu(A)$ (ergodic case). All molecules in the left half: $2^N\tau$.
+> - Theorem: for $\mu(A)>0$, almost every point of $A$ returns to $A$ infinitely often. Kac: mean return time $=\tau\,\mu(\Gamma)/\mu(A)$ (ergodic case).
+> - All molecules in the left half: $2^N\tau$.
 
 > [!intuition] In one picture
 > A bounded, volume-preserving system must come back; how long it takes is the whole point.

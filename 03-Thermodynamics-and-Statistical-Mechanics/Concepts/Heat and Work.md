@@ -21,7 +21,8 @@ tags: [subject/thermo, type/concept, taught, src/lecture-notes, status/draft, sr
 > 🟢 **taught:** [[0d0ec730e8e02ed0399d39ff05054a72_MIT8_333F13_Lec1.pdf#page=4|MIT L1 eq. I.12]]. · 🟡 **extra · book:** sign conventions (Zemansky Ch. 3–4).
 
 > [!definition] Definition
-> Work $\bar\mathrm dW=\sum J_i\mathrm dx_i$; heat $\Delta Q\equiv\Delta E-\Delta W$ is the remainder in a non-adiabatic process. Neither is a state function. MIT: $W$ on the system; Zemansky: $W$ by the system.
+> - Work $\bar\mathrm dW=\sum J_i\mathrm dx_i$; heat $\Delta Q\equiv\Delta E-\Delta W$ is the remainder in a non-adiabatic process.
+> - Neither is a state function. MIT: $W$ on the system; Zemansky: $W$ by the system.
 
 > [!intuition] In one picture
 > Two ways to deposit energy: by organised pushing (work) or by random molecular jostling across a temperature difference (heat).

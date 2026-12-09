@@ -65,15 +65,23 @@ Where is the acidic proton? (slide 66)
 3. **Oxo acid:** on a hydroxyl **with an oxo group on the same atom**: $\mathrm{H_2SO_4}$, $\mathrm{H_3PO_4}$.
 
 > [!intuition] Why the same $\mathrm{O{-}H}$ can be a weak or a strong acid
-> The proton leaves more easily the more the rest of the molecule can accept the left-behind electron pair on oxygen. In an aqua acid the metal pulls the O lone pairs towards itself (high charge, small size). In an oxo acid the negative charge of the anion is **delocalised over the extra O atoms** (resonance), so the anion is stable: $\mathrm{HSO_4^-}$ spreads it over three oxygens.
+> - The proton leaves more easily the more the rest of the molecule can accept the left-behind electron pair on oxygen.
+> - In an aqua acid the metal pulls the O lone pairs towards itself (high charge, small size).
+> - In an oxo acid the negative charge of the anion is **delocalised over the extra O atoms** (resonance), so the anion is stable: $\mathrm{HSO_4^-}$ spreads it over three oxygens.
 
-**Aqua acids (slide 67).** They are found for central atoms in a **low oxidation state ($s$ and $d$ block; less in the $p$ block)**. The strength **increases with increasing positive charge and decreasing ionic radius** of the metal ion: more charge density, more polarisation of the O–H bonds. **Exception:** "with increasing covalency, aqua acids increase in strength", because better overlap of M and L orbitals (increasing left to right and down the periodic table) transmits more polarisation. A later slide fragment sketches the removal of protons from water to give $\mathrm{[HO{-}E{-}OH]^{2-}}$ and $\mathrm{[HO{-}E{-}O]^{3-}}$ for an intermediate such as Ru(IV): each proton loss makes the next harder.
+- **Aqua acids (slide 67).** They are found for central atoms in a **low oxidation state ($s$ and $d$ block; less in the $p$ block)**.
+- The strength **increases with increasing positive charge and decreasing ionic radius** of the metal ion: more charge density, more polarisation of the O–H bonds.
+- **Exception:** "with increasing covalency, aqua acids increase in strength", because better overlap of M and L orbitals (increasing left to right and down the periodic table) transmits more polarisation.
+- A later slide fragment sketches the removal of protons from water to give $\mathrm{[HO{-}E{-}OH]^{2-}}$ and $\mathrm{[HO{-}E{-}O]^{3-}}$ for an intermediate such as Ru(IV): each proton loss makes the next harder.
 
 ![[fig_ch05_acids.png]]
 *Figure CH5.1. Acid strength trends. A: first $\mathrm pK_a$ of ten oxo acids against $n$, the number of non-protonated oxygens: Pauling's line $\mathrm pK_a\approx8-5n$ (orange) captures the 5-unit steps. B: the chloroacetic series: each Cl lowers $\mathrm pK_a$ by about 1.4 (the acid is ×79, ×2951, ×12882 stronger than acetic). C: aqua acids, $\mathrm pK_a$ of $[\mathrm{M(OH_2)_6}]^{n+}$ against $Z^2/r$ (radii in pm, CN 6): the line is $\mathrm pK_a=13.1-0.62\,Z^2/r$ with $r=-0.90$ (without Hg); the covalent $\mathrm{Hg^{2+}}$ lies **7 units below** the electrostatic prediction.*
 
 > [!example] Numbers for aqua acids (🔵, recalled $\mathrm pK_a$ and Shannon radii, `[verify]`)
-> $\mathrm{Na^+}$ ($Z^2/r=0.98$, $\mathrm pK_a$ 14.2), $\mathrm{Mg^{2+}}$ (5.6, 11.4), $\mathrm{Al^{3+}}$ (16.8, 5.0), $\mathrm{Fe^{3+}}$ (14.0, 2.2): acidity tracks charge density over **12 pK units**. $\mathrm{Fe^{3+}}$ is a stronger acid than $\mathrm{Al^{3+}}$ although the same charge and *larger* radius: the extra covalency of the $d^5$ ion. $\mathrm{Cu^{2+}}$ (7.5 against 9.7 predicted) and $\mathrm{Hg^{2+}}$ (3.4 against 10.7) are the clearest cases of the slide's "exception". A $0.01$ M $\mathrm{Fe(NO_3)_3}$ solution: $x^2/(0.01-x)=10^{-2.2}$ gives $[\mathrm{H^+}]=5.4\times10^{-3}$ M, **pH 2.27**: why iron(III) solutions are acidic and why $\mathrm{Fe(OH)_3}$ precipitates unless acid is added.
+> - $\mathrm{Na^+}$ ($Z^2/r=0.98$, $\mathrm pK_a$ 14.2), $\mathrm{Mg^{2+}}$ (5.6, 11.4), $\mathrm{Al^{3+}}$ (16.8, 5.0), $\mathrm{Fe^{3+}}$ (14.0, 2.2): acidity tracks charge density over **12 pK units**.
+> - $\mathrm{Fe^{3+}}$ is a stronger acid than $\mathrm{Al^{3+}}$ although the same charge and *larger* radius: the extra covalency of the $d^5$ ion.
+> - $\mathrm{Cu^{2+}}$ (7.5 against 9.7 predicted) and $\mathrm{Hg^{2+}}$ (3.4 against 10.7) are the clearest cases of the slide's "exception".
+> - A $0.01$ M $\mathrm{Fe(NO_3)_3}$ solution: $x^2/(0.01-x)=10^{-2.2}$ gives $[\mathrm{H^+}]=5.4\times10^{-3}$ M, **pH 2.27**: why iron(III) solutions are acidic and why $\mathrm{Fe(OH)_3}$ precipitates unless acid is added.
 
 ## 2. Oxo acids
 <span class="scope-taught">taught</span> *slides 68–69* · <span class="scope-extra-beyond">extra · beyond</span> *Pauling's rules, the $\mathrm{H_3PO_3}$ answer*
@@ -83,7 +91,9 @@ Oxo acids occur where the central element is in a **high oxidation state**. Thei
 * **(a) inherent electronegativity of the central atom:** $\mathrm{HClO_4}$, $\mathrm{HNO_3}$ strongest; $\mathrm{H_2SO_4}$ slightly weaker; $\mathrm{H_3PO_4}$ and $\mathrm{H_2CO_3}$ weak; $\mathrm{H_3BO_3}$ very weak;
 * **(b) inductive effect of substituents:** $\mathrm{CH_3COOH}$ very weak; $\mathrm{ClCH_2COOH}$ and $\mathrm{Cl_2CHCOOH}$ intermediate; $\mathrm{CCl_3COOH}$ strongest.
 
-**Substituted oxo acids (slide 69).** The OH of sulfuric acid can be replaced: **fluorosulfonic acid $\mathrm{O_2SF(OH)}$** and **aminosulfonic acid $\mathrm{O_2S(NH_2)(OH)}$**; also $\mathrm{CF_3SO_3H}$ ($\mathrm{O_2S(CF_3)(OH)}$). F is highly electronegative and gives S a **higher effective positive charge**, hence a **stronger acid**. In contrast **$\mathrm{NH_2}$ has a lone pair that can donate to S by $\pi$ bonding**, reducing the positive charge on S and weakening the acid. (CF$_3$SO$_3$H, triflic acid, is among the strongest simple acids.)
+- **Substituted oxo acids (slide 69).** The OH of sulfuric acid can be replaced: **fluorosulfonic acid $\mathrm{O_2SF(OH)}$** and **aminosulfonic acid $\mathrm{O_2S(NH_2)(OH)}$**; also $\mathrm{CF_3SO_3H}$ ($\mathrm{O_2S(CF_3)(OH)}$).
+- F is highly electronegative and gives S a **higher effective positive charge**, hence a **stronger acid**.
+- In contrast **$\mathrm{NH_2}$ has a lone pair that can donate to S by $\pi$ bonding**, reducing the positive charge on S and weakening the acid. (CF$_3$SO$_3$H, triflic acid, is among the strongest simple acids.)
 
 > [!derivation] Derivation · Pauling's rules, tested (🔵, 12 acids)
 > Write the acid as $\mathrm{XO}_n\mathrm{(OH)}_m$, with $n$ the number of **non-protonated oxygens** (oxo groups). Then
@@ -96,7 +106,9 @@ Oxo acids occur where the central element is in a **high oxidation state**. Thei
 > | 2 | $\approx-2$ (strong) | $\mathrm{HNO_3}$ −1.4, $\mathrm{HClO_3}$ −1.0, $\mathrm{H_2SO_4}$ −3 |
 > | 3 | $\approx-7$ (very strong) | $\mathrm{HClO_4}$ −8 |
 >
-> Agreement is within ±1.7 for every acid in the table (the largest miss is $\mathrm{H_3PO_3}$, 1.3 against 3); the known outliers, periodic and carbonic acid, are not in the table and are explained at the end of this box. **Successive $\mathrm pK_a$'s of $\mathrm{H_3PO_4}$: 2.15, 7.20, 12.35, steps 5.05 and 5.15**, as the second rule says. *The rule works because each additional oxo group allows the anion's charge to be delocalised over one more oxygen.* (Outliers: $\mathrm{HIO_4}$ 5-coordinate in water; $\mathrm{H_2CO_3}$ is exceptional because most dissolved $\mathrm{CO_2}$ is not $\mathrm{H_2CO_3}$.)
+> - Agreement is within ±1.7 for every acid in the table (the largest miss is $\mathrm{H_3PO_3}$, 1.3 against 3); the known outliers, periodic and carbonic acid, are not in the table and are explained at the end of this box.
+> - **Successive $\mathrm pK_a$'s of $\mathrm{H_3PO_4}$: 2.15, 7.20, 12.35, steps 5.05 and 5.15**, as the second rule says.
+> - *The rule works because each additional oxo group allows the anion's charge to be delocalised over one more oxygen.* (Outliers: $\mathrm{HIO_4}$ 5-coordinate in water; $\mathrm{H_2CO_3}$ is exceptional because most dissolved $\mathrm{CO_2}$ is not $\mathrm{H_2CO_3}$.)
 
 > [!example] The inductive series, quantified (🔵)
 > | acid | $\mathrm pK_a$ | $K_a$ | × acetic |
@@ -109,7 +121,10 @@ Oxo acids occur where the central element is in a **high oxidation state**. Thei
 > Average drop **1.37 $\mathrm pK_a$ units per Cl**: three electronegative atoms at the $\alpha$ carbon make the acid four orders of magnitude stronger. (The effect falls with distance: Cl on the $\beta$ carbon changes $\mathrm pK_a$ by only $\sim0.5$.)
 
 > [!key] The unanswered question of slide 69: why is $\mathrm{H_3PO_3}$ not triprotic? (answer 🔵, `[verify]` with the instructor)
-> The formula $\mathrm{H_3PO_3}$ suggests three acidic protons but the structure is **$\mathrm{HP(=O)(OH)_2}$**, phosphonic acid: **one H is bonded directly to P** (a P–H bond, nearly non-polar), only two are on oxygen. Only O–H protons are acidic: $\mathrm pK_a$ **1.3** and **6.7** (a 5.4 step, Pauling's rule with $n=1$), and the P–H proton is **not** acidic. The same logic gives **hypophosphorous acid** $\mathrm{H_2P(=O)(OH)}$ (monoprotic, $\mathrm pK_a$ 1.2). Phosphoric acid $\mathrm{O{=}P(OH)_3}$ has three O–H and three acidities. *Lesson:* count protons on **oxygen**, not in the formula. (The P–H structure is confirmed by NMR: a doublet of $J_{\mathrm{PH}}\approx700$ Hz.)
+> - The formula $\mathrm{H_3PO_3}$ suggests three acidic protons but the structure is **$\mathrm{HP(=O)(OH)_2}$**, phosphonic acid: **one H is bonded directly to P** (a P–H bond, nearly non-polar), only two are on oxygen.
+> - Only O–H protons are acidic: $\mathrm pK_a$ **1.3** and **6.7** (a 5.4 step, Pauling's rule with $n=1$), and the P–H proton is **not** acidic.
+> - The same logic gives **hypophosphorous acid** $\mathrm{H_2P(=O)(OH)}$ (monoprotic, $\mathrm pK_a$ 1.2). Phosphoric acid $\mathrm{O{=}P(OH)_3}$ has three O–H and three acidities.
+> - *Lesson:* count protons on **oxygen**, not in the formula. (The P–H structure is confirmed by NMR: a doublet of $J_{\mathrm{PH}}\approx700$ Hz.)
 
 > [!pitfall] Boric acid is not a Brønsted acid
 > $\mathrm{B(OH)_3}$ ($n=0$, predicted $\mathrm pK_a\approx8$, observed 9.2) acts as a **Lewis** acid: $\mathrm{B(OH)_3+2H_2O\rightleftharpoons[B(OH)_4]^-+H_3O^+}$ — it accepts $\mathrm{OH^-}$ into the empty B $2p$ orbital; it does not lose a proton from its own O–H. This is why it is titrated after adding a diol (which stabilises the borate).
@@ -130,20 +145,36 @@ In MO language (CH03/CH04), the acid's LUMO is an *empty non-bonding $p$* (type 
 <span class="scope-taught">taught</span> *slides 72–76* · <span class="scope-extra-book">extra · book</span> *S&A [[Shriver and Atkins Inorganic Chemistry 5th Ed.pdf#page=160|PDF pp.160–166]]*
 
 ### 4.1 Boron and carbon groups (slides 72–73)
-**$\mathrm{BX_3}$ and $\mathrm{AlX_3}$** have incomplete octets; the vacant $p$ orbital, perpendicular to the molecular plane, accepts a lone pair. **The acidity order of the boron halides (stability of the $\mathrm{:NMe_3}$ complexes) is $\mathrm{BF_3<BCl_3<BBr_3}$ — opposite to the electronegativity expectation.** The lecture's reason: fluorine, being more electronegative, would withdraw density and make B more deficient, *but* the $2p$–$2p$ overlap (orbital matching) lets F form **$\pi$ bonds** to boron ($\mathrm{F\to B}$ back-donation) that *fill* the empty B $2p$ and **partially saturate** it. Heavier halogens have larger, more diffuse $p$ orbitals that overlap the small B $2p$ poorly ($2p$–$3p$, $2p$–$4p$), so B stays electron-deficient. **Tutorial 3 Q8:** the back-donation order is $2p$–$2p>2p$–$3p>2p$–$4p$.
+- **$\mathrm{BX_3}$ and $\mathrm{AlX_3}$** have incomplete octets; the vacant $p$ orbital, perpendicular to the molecular plane, accepts a lone pair.
+- **The acidity order of the boron halides (stability of the $\mathrm{:NMe_3}$ complexes) is $\mathrm{BF_3<BCl_3<BBr_3}$ — opposite to the electronegativity expectation.** The lecture's reason: fluorine, being more electronegative, would withdraw density and make B more deficient, *but* the $2p$–$2p$ overlap (orbital matching) lets F form **$\pi$ bonds** to boron ($\mathrm{F\to B}$ back-donation) that *fill* the empty B $2p$ and **partially saturate** it.
+- Heavier halogens have larger, more diffuse $p$ orbitals that overlap the small B $2p$ poorly ($2p$–$3p$, $2p$–$4p$), so B stays electron-deficient.
+- **Tutorial 3 Q8:** the back-donation order is $2p$–$2p>2p$–$3p>2p$–$4p$.
 
 > [!key] The frontier-orbital reading (🔵)
-> The acceptor is the B $2p_z$ LUMO. In $\mathrm{BF_3}$ it is **raised** by mixing with the filled $\pi$ lone pairs of the three F's (the $\pi$-donation pushes the empty orbital up in energy and reduces its B character), so it is a poorer acceptor. The bond itself is shortened (B–F ≈ 1.30 Å, about 0.1–0.2 Å less than a single bond, recalled `[verify]`). When $\mathrm{BF_3}$ binds a donor the molecule **pyramidalises**, which switches off the $\pi$ donation: the energy cost of that ("reorganisation", one of the three non-bonding contributions listed on slide 82; see [[CH06 Hard and Soft Acids and Bases]]) is part of $\Delta H$ and is **largest for $\mathrm{BF_3}$**. Both effects reinforce the observed order. $\mathrm{BF_3}$ remains "a good Lewis acid" (a gas, convenient as $\mathrm{BF_3\cdot OEt_2}$; the slide writes "OEt$_3$", a slip for diethyl ether).
+> - The acceptor is the B $2p_z$ LUMO.
+> - In $\mathrm{BF_3}$ it is **raised** by mixing with the filled $\pi$ lone pairs of the three F's (the $\pi$-donation pushes the empty orbital up in energy and reduces its B character), so it is a poorer acceptor.
+> - The bond itself is shortened (B–F ≈ 1.30 Å, about 0.1–0.2 Å less than a single bond, recalled `[verify]`).
+> - When $\mathrm{BF_3}$ binds a donor the molecule **pyramidalises**, which switches off the $\pi$ donation: the energy cost of that ("reorganisation", one of the three non-bonding contributions listed on slide 82; see [[CH06 Hard and Soft Acids and Bases]]) is part of $\Delta H$ and is **largest for $\mathrm{BF_3}$**.
+> - Both effects reinforce the observed order.
+> - $\mathrm{BF_3}$ remains "a good Lewis acid" (a gas, convenient as $\mathrm{BF_3\cdot OEt_2}$; the slide writes "OEt$_3$", a slip for diethyl ether).
 
 **Aluminium halides.** Dimers in the gas phase, $\mathrm{Al_2Cl_6}$: each Al acts as an acid to a **bridging Cl** that originally belonged to the other Al. Al's larger size and $3p$ orbitals permit four-coordination without back-donation, so the halides are very strong Lewis acids and **catalysts for alkylation and acylation** (Friedel–Crafts).
 
-**Silicon and tin (slide 73).** Expansion of the valence shell and **hypervalence**: $\mathrm{SiF_4+2HF\to[SiF_6]^{2-}+2H^+}$ ($\mathrm{Ge}$ similarly); $\mathrm F^-$ from HF can displace $\mathrm{O^{2-}}$ from Si, the chemistry of **glass corrosion**. **The acidity order $\mathrm{SiI_4<SiBr_4<SiCl_4<SiF_4}$** follows the electron-withdrawing power of the halogen — **the opposite of the boron order**, because Si has no vacant $p$ with back-donation to be saturated; its acid orbital is a $\sigma^*$/valence-shell expansion that electronegative F makes more accessible. **$\mathrm{SnCl_2}$ is both a Lewis acid and a base**: it adds $\mathrm{Cl^-}$ to give $\mathrm{SnCl_3^-}$ (acid at the Sn empty orbital), and $\mathrm{SnCl_3^-}$ then donates its Sn lone pair, e.g. in **$\mathrm{(CO)_5Mn{\leftarrow}SnCl_3}$**.
+- **Silicon and tin (slide 73).** Expansion of the valence shell and **hypervalence**: $\mathrm{SiF_4+2HF\to[SiF_6]^{2-}+2H^+}$ ($\mathrm{Ge}$ similarly); $\mathrm F^-$ from HF can displace $\mathrm{O^{2-}}$ from Si, the chemistry of **glass corrosion**.
+- **The acidity order $\mathrm{SiI_4<SiBr_4<SiCl_4<SiF_4}$** follows the electron-withdrawing power of the halogen — **the opposite of the boron order**, because Si has no vacant $p$ with back-donation to be saturated; its acid orbital is a $\sigma^*$/valence-shell expansion that electronegative F makes more accessible.
+- **$\mathrm{SnCl_2}$ is both a Lewis acid and a base**: it adds $\mathrm{Cl^-}$ to give $\mathrm{SnCl_3^-}$ (acid at the Sn empty orbital), and $\mathrm{SnCl_3^-}$ then donates its Sn lone pair, e.g. in **$\mathrm{(CO)_5Mn{\leftarrow}SnCl_3}$**.
 
 ### 4.2 Nitrogen and oxygen groups (slides 74–75)
 > [!definition] Definition
-> **$\mathrm{SbF_5}$** is among the most important Lewis acids: it can make **some of the strongest Brønsted acids**. A **superacid** is a mixture that can protonate almost any organic compound; made by dissolving $\mathrm{SbF_5}$ in $\mathrm{HSO_3F}$ and $\mathrm{SO_3}$. The simplest reaction is $\mathrm{SbF_5+2HF\to[SbF_6]^-+[H_2F]^+}$; in the mixture the **doubly protonated fluorosulfonate** is the powerful Brønsted acid (slide 74 pictures). The Lewis acid ($\mathrm{SbF_5}$) takes up the fluoride, leaving a very weakly basic anion and thus a proton that is almost "naked".
+> - **$\mathrm{SbF_5}$** is among the most important Lewis acids: it can make **some of the strongest Brønsted acids**.
+> - A **superacid** is a mixture that can protonate almost any organic compound; made by dissolving $\mathrm{SbF_5}$ in $\mathrm{HSO_3F}$ and $\mathrm{SO_3}$.
+> - The simplest reaction is $\mathrm{SbF_5+2HF\to[SbF_6]^-+[H_2F]^+}$; in the mixture the **doubly protonated fluorosulfonate** is the powerful Brønsted acid (slide 74 pictures).
+> - The Lewis acid ($\mathrm{SbF_5}$) takes up the fluoride, leaving a very weakly basic anion and thus a proton that is almost "naked".
 
-**$\mathrm{SO_2}$ is both acid and base** (slide 75). As a **base** it can donate **O or S lone pairs**: O-bound to $\mathrm{SbF_5}$ ($\mathrm{F_5Sb{-}OSO}$), S-bound when the acid is a soft metal such as Ru(III) (CH06). As an **acid** it takes a pair into S: $\mathrm{SO_2+OH^-\to HSO_3^-}$, $\mathrm{SO_2+H_2O\to H_2SO_3}$ (Tutorial 3 Q9). **$\mathrm{SO_3}$ is a strong Lewis acid and a weak base**; its acidity gives **oleum**: $\mathrm{SO_3+H_2SO_4\to H_2S_2O_7}$.
+- **$\mathrm{SO_2}$ is both acid and base** (slide 75).
+- As a **base** it can donate **O or S lone pairs**: O-bound to $\mathrm{SbF_5}$ ($\mathrm{F_5Sb{-}OSO}$), S-bound when the acid is a soft metal such as Ru(III) (CH06).
+- As an **acid** it takes a pair into S: $\mathrm{SO_2+OH^-\to HSO_3^-}$, $\mathrm{SO_2+H_2O\to H_2SO_3}$ (Tutorial 3 Q9).
+- **$\mathrm{SO_3}$ is a strong Lewis acid and a weak base**; its acidity gives **oleum**: $\mathrm{SO_3+H_2SO_4\to H_2S_2O_7}$.
 
 ### 4.3 Halogens (slide 76)
 $\mathrm{I_2,Br_2,Cl_2,F_2}$ are Lewis acids. **$\mathrm{I_2}$ is violet** as a solid, as a gas, and in non-donor solvents like chloroform, but **brown in water, propanol, ethanol, or in $\mathrm{CHCl_3}$ with added acetone**: the colour change is because of the **1:1 solvent–solute complex** (a donor lone pair goes into the **low-lying $\sigma^*$** of $\mathrm{I_2}$), seen as a **charge-transfer transition**. $\mathrm{I_2}$ is itself coloured because an electron in its HOMO ($\pi^*$) can be excited into the low-lying $\sigma^*$. **$\mathrm{I_3^-}$** is the complex of the halogen acid $\mathrm{I_2}$ with the halide base $\mathrm{I^-}$ (the basis of **iodometric titration**).
@@ -163,7 +194,9 @@ $\mathrm{I_2,Br_2,Cl_2,F_2}$ are Lewis acids. **$\mathrm{I_2}$ is violet** as a 
 ## 6. Strong acids by Lewis acid + Brønsted acid
 <span class="scope-extra-beyond">extra · beyond</span> *combines CH04 and this chapter*
 
-Magic acid, $\mathrm{HSO_3F+SbF_5}$: the equilibrium $\mathrm{SbF_5+HSO_3F\rightleftharpoons H^+[SbF_5(OSO_2F)]^-}$ takes the conjugate-base-forming fluoride (or fluorosulfate) out of play and leaves an anion so large and weakly basic that the proton is barely solvated. The acidity function is $H_0\approx-23$ (CH04 §7). The same principle makes **$\mathrm{AlCl_3+HCl}$ in benzene** a catalyst system ($\mathrm{H^+AlCl_4^-}$) and explains why **$\mathrm{B(OH)_3}$ solutions are more acidic with a diol**: any process that removes the conjugate base pushes the equilibrium.
+- Magic acid, $\mathrm{HSO_3F+SbF_5}$: the equilibrium $\mathrm{SbF_5+HSO_3F\rightleftharpoons H^+[SbF_5(OSO_2F)]^-}$ takes the conjugate-base-forming fluoride (or fluorosulfate) out of play and leaves an anion so large and weakly basic that the proton is barely solvated.
+- The acidity function is $H_0\approx-23$ (CH04 §7).
+- The same principle makes **$\mathrm{AlCl_3+HCl}$ in benzene** a catalyst system ($\mathrm{H^+AlCl_4^-}$) and explains why **$\mathrm{B(OH)_3}$ solutions are more acidic with a diol**: any process that removes the conjugate base pushes the equilibrium.
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: Acid–base titration curves: buffers, equivalence points and indicators

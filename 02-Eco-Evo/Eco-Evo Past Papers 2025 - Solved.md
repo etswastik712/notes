@@ -47,12 +47,17 @@ tags: [subject/eco-evo, type/practice, taught, extra/beyond, src/exam-paper, sta
 > [!question] Q9 (3) · Sediment dredging is the most common lake-restoration method. What is it, how does it help, and what are its problems?
 
 > [!solution]- Solution ([[Lake Restoration Methods]], [[Internal Phosphorus Loading]])
-> **What:** removing the nutrient-rich upper sediment layer (by suction or excavation). **Why it helps:** after the external load is cut, the P stored in the mud keeps feeding the water (internal loading, especially when the sediment surface goes anoxic or is resuspended). Dredging **removes the stock** permanently and deepens shallow lakes. **Problems:** expensive; needs **disposal sites** for large volumes of (possibly toxic) mud; resuspends nutrients and contaminants during the work; destroys the benthic community temporarily; pointless if the external load continues.
+> - **What:** removing the nutrient-rich upper sediment layer (by suction or excavation).
+> - **Why it helps:** after the external load is cut, the P stored in the mud keeps feeding the water (internal loading, especially when the sediment surface goes anoxic or is resuspended).
+> - Dredging **removes the stock** permanently and deepens shallow lakes.
+> - **Problems:** expensive; needs **disposal sites** for large volumes of (possibly toxic) mud; resuspends nutrients and contaminants during the work; destroys the benthic community temporarily; pointless if the external load continues.
 
 > [!question] Q11 (4) · LV competition: species 1 ($r_1=1.1$, $K_1=250$, $\alpha_{12}=1.4$), species 2 ($r_2=0.76$, $K_2=1500$, $\alpha_{21}=0.9$). Outcome, with isoclines and vectors.
 
 > [!solution]- Solution ([[Lotka-Volterra Competition Model]])
-> Species 1's isocline: $(250,0)$–$(0,250/1.4=178.6)$. Species 2's isocline: $(1500/0.9=1667,0)$–$(0,1500)$. **Species 2's isocline lies entirely outside species 1's** on both axes, so **species 2 wins** from any start, ending at $(0,1500)$. Vectors: between the isoclines $N_1$ decreases and $N_2$ increases; inside both, both increase; outside both, both decrease.
+> - Species 1's isocline: $(250,0)$–$(0,250/1.4=178.6)$. Species 2's isocline: $(1500/0.9=1667,0)$–$(0,1500)$.
+> - **Species 2's isocline lies entirely outside species 1's** on both axes, so **species 2 wins** from any start, ending at $(0,1500)$.
+> - Vectors: between the isoclines $N_1$ decreases and $N_2$ increases; inside both, both increase; outside both, both decrease.
 
 ## End-semester (27 Nov 2025)
 
@@ -66,7 +71,9 @@ tags: [subject/eco-evo, type/practice, taught, extra/beyond, src/exam-paper, sta
 > [!question] Q2 (2) · A technologically advanced country with low birth and death rates has the pyramid shown: a narrow base widening into a bulge of middle-aged adults (urn-shaped). An analyst predicts a boom in 20 years from a large demographic dividend (a high ratio of working-age to non-working population). Agree?
 
 > [!solution]- Solution ([[Age Pyramid]])
-> **Disagree.** The bulge is in the working and middle ages *now*. In 20 years those cohorts will be **old (non-working)**. The narrow base means the cohorts entering working age then will be **smaller**. The ratio of workers to dependants will fall: an ageing population, a demographic *burden*. A dividend comes from a pyramid with a wide young base *after* fertility falls.
+> - **Disagree.** The bulge is in the working and middle ages *now*. In 20 years those cohorts will be **old (non-working)**.
+> - The narrow base means the cohorts entering working age then will be **smaller**. The ratio of workers to dependants will fall: an ageing population, a demographic *burden*.
+> - A dividend comes from a pyramid with a wide young base *after* fertility falls.
 
 > [!question] Q3 (2) · A species with an extensive range and broad habitat tolerance but consistently small local populations survives a localised catastrophe. Two *intrinsic* vulnerabilities that can still drive it extinct?
 
@@ -93,12 +100,18 @@ tags: [subject/eco-evo, type/practice, taught, extra/beyond, src/exam-paper, sta
 > [!question] Q6 (3) · If Kelvin's few-million-year age of the Earth had been right, why would that be a problem for Darwin's theory but not necessarily a falsification of Lamarck's?
 
 > [!solution]- Solution ([[EE08 Evolution - An Introduction]] §5, [[Blending Inheritance]])
-> Darwin's mechanism is **slow, gradual and undirected**: selection accumulating small random variations over very many generations. Producing the diversity of life that way needs **vast time** (Darwin assumed hundreds of millions to billions of years). A few million years would be too short, which is the second objection in the EE08 table, later answered by radiometric dating. Lamarck's mechanism is **directed**: the complexifying force drives lineages up the plan, and the adaptive force works **within each lifetime** through use and disuse, with gains inherited. Change is purposeful and fast, so it does not need deep time; a short history does not contradict it.
+> - Darwin's mechanism is **slow, gradual and undirected**: selection accumulating small random variations over very many generations.
+> - Producing the diversity of life that way needs **vast time** (Darwin assumed hundreds of millions to billions of years).
+> - A few million years would be too short, which is the second objection in the EE08 table, later answered by radiometric dating.
+> - Lamarck's mechanism is **directed**: the complexifying force drives lineages up the plan, and the adaptive force works **within each lifetime** through use and disuse, with gains inherited.
+> - Change is purposeful and fast, so it does not need deep time; a short history does not contradict it.
 
 > [!question] Q7 (3) · A tiger reserve surrounded by semi-urban settlements and farmland: a circle or a five-pointed star of equal area?
 
 > [!solution]- Solution ([[Reserve Design and Management]])
-> **The circle.** For a given area it has the **least perimeter (edge)**: a star of the same area has far more boundary, and long arms that are narrow and almost all edge. Edge is where poaching, livestock grazing, fires, dogs and disease enter and where **human–tiger conflict** occurs (tigers ranging out to kill cattle). A circle also has the largest **interior (core) far from any edge** for breeding tigers, and is cheaper to fence and patrol. (Diamond's principle "as circular as possible".)
+> - **The circle.** For a given area it has the **least perimeter (edge)**: a star of the same area has far more boundary, and long arms that are narrow and almost all edge.
+> - Edge is where poaching, livestock grazing, fires, dogs and disease enter and where **human–tiger conflict** occurs (tigers ranging out to kill cattle).
+> - A circle also has the largest **interior (core) far from any edge** for breeding tigers, and is cheaper to fence and patrol. (Diamond's principle "as circular as possible".)
 
 > [!question] Q8 (3) · One locus, two alleles, HWE, the two homozygotes equally frequent. Probability that two random individuals have exactly the same genotype?
 
@@ -116,7 +129,12 @@ tags: [subject/eco-evo, type/practice, taught, extra/beyond, src/exam-paper, sta
 > [!question] Q10 (3) · The "programmed death" theory says ageing is adaptive, evolved to weed out old individuals for the good of the species. What evolutionary logic does it violate, and what captive-versus-wild observation contradicts it?
 
 > [!solution]- Solution ([[Natural Selection]])
-> **Logic:** it relies on **group selection** ("good of the species"). Selection acts on individuals' genes: an allele that killed its carrier early would be outcompeted by a "cheater" allele that kept its carrier alive and reproducing, so programmed death is not evolutionarily stable. It is also **circular**: it assumes old individuals are already worn out, i.e. that ageing already exists. **Observation:** in the **wild** almost no animals live long enough to age; they die of predation, disease and accidents first. Senescence is seen mainly in **captivity** (zoos, labs, pets). If ageing existed to remove old individuals in nature, it would have to act there, but in the wild there are hardly any old individuals for it to remove, so selection could never have shaped it for that role.
+> - **Logic:** it relies on **group selection** ("good of the species").
+> - Selection acts on individuals' genes: an allele that killed its carrier early would be outcompeted by a "cheater" allele that kept its carrier alive and reproducing, so programmed death is not evolutionarily stable.
+> - It is also **circular**: it assumes old individuals are already worn out, i.e. that ageing already exists.
+> - **Observation:** in the **wild** almost no animals live long enough to age; they die of predation, disease and accidents first.
+> - Senescence is seen mainly in **captivity** (zoos, labs, pets).
+> - If ageing existed to remove old individuals in nature, it would have to act there, but in the wild there are hardly any old individuals for it to remove, so selection could never have shaped it for that role.
 
 > [!question] Q11 (5) · About 6000 wildebeest drown each year crossing the Mara. A foundation builds bridges so none drown; nothing else changes. Effects on the Serengeti's groups of organisms over the next 10–15 years, with qualitative magnitudes.
 

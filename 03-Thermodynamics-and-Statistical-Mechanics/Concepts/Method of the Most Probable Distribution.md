@@ -22,7 +22,22 @@ tags: [subject/thermo, type/concept, extra/book, src/book, src/own-notes, status
 > 🟢 **taught (pointer only):** [[TH09 Microstates Macrostates and Multiplicity]] §6.
 
 > [!result] Key facts
-> Distinguishable: $W=N!\prod g_i^{N_i}/N_i!\Rightarrow N_i=g_ie^{-\alpha-\beta\varepsilon_i}$. Fermions: $W=\prod\binom{g_i}{n_i}\Rightarrow n_i/g_i=1/(e^{\alpha+\beta\varepsilon_i}+1)$. Bosons: $W=\prod\binom{n_i+g_i-1}{n_i}\Rightarrow n_i/g_i=1/(e^{\alpha+\beta\varepsilon_i}-1)$. $\beta=1/k_BT$ from $\delta S=\delta E/T$.
+> - Distinguishable:
+>
+>   $$
+>   W=N!\prod g_i^{N_i}/N_i!\Rightarrow N_i=g_ie^{-\alpha-\beta\varepsilon_i}.
+>   $$
+> - Fermions:
+>
+>   $$
+>   W=\prod\binom{g_i}{n_i}\Rightarrow n_i/g_i=1/(e^{\alpha+\beta\varepsilon_i}+1).
+>   $$
+> - Bosons:
+>
+>   $$
+>   W=\prod\binom{n_i+g_i-1}{n_i}\Rightarrow n_i/g_i=1/(e^{\alpha+\beta\varepsilon_i}-1).
+>   $$
+> - $\beta=1/k_BT$ from $\delta S=\delta E/T$.
 
 > [!intuition] In one picture
 > Count the microstates of each possible set of occupation numbers, maximise the count subject to fixed $N$ and $E$, and read off the Boltzmann, Fermi–Dirac or Bose–Einstein law.

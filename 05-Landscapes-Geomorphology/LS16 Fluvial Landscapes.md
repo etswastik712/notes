@@ -43,7 +43,8 @@ flowchart LR
 
 
 > [!definition] Definition: Drainage basin, discharge, drainage density
-> A *drainage basin* is the area draining to a point (Chapter 3, §3.4). *Discharge* $Q$ (m$^3$s$^{-1}$) is the volume of water crossing a channel cross-section per time. In a basin of area $A$ receiving precipitation $P$ (m yr$^{-1}$) with a fraction $r$ (runoff ratio) reaching the channel (the rest evaporating or infiltrating to deep groundwater), at steady state
+> - A *drainage basin* is the area draining to a point (Chapter 3, §3.4). *Discharge* $Q$ (m$^3$s$^{-1}$) is the volume of water crossing a channel cross-section per time.
+> - In a basin of area $A$ receiving precipitation $P$ (m yr$^{-1}$) with a fraction $r$ (runoff ratio) reaching the channel (the rest evaporating or infiltrating to deep groundwater), at steady state
 >
 >
 > $$
@@ -115,7 +116,9 @@ flowchart LR
 
 <!-- ls-depth:LS16:1 -->
 > [!intuition] Context: why the exponent ratio $m/n$ is the number to know
-> A&A (ch. 13, [[geomorphology-the-mechanics-and-chemistry-of-landscapes-9780521519786-0521519780_compress.pdf#page=455|PDF p.455]]) call $\theta=m/n$ the **concavity index** "as it dictates the rapidity with which the slope changes as area increases". The *absolute* values of $m$ and $n$ matter for transient behaviour, but the steady-state slope–area relation involves only the ratio. Observed values $\theta\approx0.4$–$0.6$ are remarkably uniform across climates and rock types, which is why $\theta\approx0.5$ is the default.
+> - A&A (ch. 13, [[geomorphology-the-mechanics-and-chemistry-of-landscapes-9780521519786-0521519780_compress.pdf#page=455|PDF p.455]]) call $\theta=m/n$ the **concavity index** "as it dictates the rapidity with which the slope changes as area increases".
+> - The *absolute* values of $m$ and $n$ matter for transient behaviour, but the steady-state slope–area relation involves only the ratio.
+> - Observed values $\theta\approx0.4$–$0.6$ are remarkably uniform across climates and rock types, which is why $\theta\approx0.5$ is the default.
 
 > [!derivation] Derivation · 🔵 Extra (computed): numbers for a bedrock river, and its response time
 > Take $m=0.5$, $n=1$ (so $\theta=0.5$), uplift $U=0.5$ mm/yr and erodibility $K=5\times10^{-6}\ \mathrm{yr^{-1}}$ (with $A$ in m²). The steady-state slope $S=(U/K)A^{-\theta}=100\,A^{-0.5}$ gives
@@ -172,7 +175,10 @@ flowchart LR
 
 
 > [!derivation] Derivation · 🔵 Extra (not derived in the slides): DERIVATION (SYLLABUS): threshold of sediment motion (Shields criterion)
-> **1.** A grain of diameter $D$ and density $\rho_s$ resting on the bed is dislodged when the fluid drag exceeds a fraction of its submerged weight. Drag force $\sim C_d \rho_wu_*^2 D^2$ ($u_*=\sqrt{\tau_b/\rho_w}$, the shear velocity, with $\tau_b$ the bed shear stress); submerged weight $\sim(\rho_s-\rho_w)g D^3$. Motion begins when these are comparable:
+> **1.** A grain of diameter $D$ and density $\rho_s$ resting on the bed is dislodged when the fluid drag exceeds a fraction of its submerged weight.
+>
+> - Drag force $\sim C_d \rho_wu_*^2 D^2$ ($u_*=\sqrt{\tau_b/\rho_w}$, the shear velocity, with $\tau_b$ the bed shear stress); submerged weight $\sim(\rho_s-\rho_w)g D^3$.
+> - Motion begins when these are comparable:
 >
 >
 > $$
@@ -196,7 +202,11 @@ flowchart LR
 
 
 > [!intuition] Why meanders migrate outward
-> In a curved channel, every parcel needs an inward (centripetal) force $\rho u^2/r$ to follow the bend. The water surface tilts up toward the outer bank, and that tilt provides an inward pressure gradient which is the *same at all depths*. Near the surface the water is fast, so the pressure push is too weak to turn it and it drifts outward. Near the bed, friction slows the water, so the same push over-turns it and it drifts inward. The result is a helical (secondary) flow: outward at the surface, inward along the bed. This flow carries the fast surface water, and its erosive power, to the outer bank, and drops sediment carried along the bed at the inner bank (point bar). The bend erodes outward and migrates downstream, which is why meander belts widen over time and abandoned meanders (oxbow lakes) are left behind when a bend is cut off.
+> - In a curved channel, every parcel needs an inward (centripetal) force $\rho u^2/r$ to follow the bend. The water surface tilts up toward the outer bank, and that tilt provides an inward pressure gradient which is the *same at all depths*.
+> - Near the surface the water is fast, so the pressure push is too weak to turn it and it drifts outward. Near the bed, friction slows the water, so the same push over-turns it and it drifts inward.
+> - The result is a helical (secondary) flow: outward at the surface, inward along the bed.
+> - This flow carries the fast surface water, and its erosive power, to the outer bank, and drops sediment carried along the bed at the inner bank (point bar).
+> - The bend erodes outward and migrates downstream, which is why meander belts widen over time and abandoned meanders (oxbow lakes) are left behind when a bend is cut off.
 
 
 <!-- ls-depth:LS16:2 -->
@@ -208,7 +218,9 @@ flowchart LR
 > | 20 mm (gravel) | 15 Pa | 15 cm | 1.5 m |
 > | **50 mm** | 36 Pa | **37 cm** | 3.7 m |
 > | 200 mm (cobble) | 146 Pa | 1.5 m | 15 m |
-> The depth follows from $\tau=\rho_wghS=\tau_c$. *Reading it:* a mountain gravel stream (slope $0.01$) moves 50 mm cobbles once the flow is deeper than $\sim0.4$ m, which happens in a flood; a lowland river ($S=0.001$) needs $\sim4$ m, so large grains stay put except in extreme floods. The threshold is what makes the *effective* (formative) flow a moderately rare flood (the effective-discharge argument of [[LS01 Landscapes as Physical Systems]]).
+> - The depth follows from $\tau=\rho_wghS=\tau_c$.
+> - *Reading it:* a mountain gravel stream (slope $0.01$) moves 50 mm cobbles once the flow is deeper than $\sim0.4$ m, which happens in a flood; a lowland river ($S=0.001$) needs $\sim4$ m, so large grains stay put except in extreme floods.
+> - The threshold is what makes the *effective* (formative) flow a moderately rare flood (the effective-discharge argument of [[LS01 Landscapes as Physical Systems]]).
 
 > [!question] Check yourself (answers below)
 > 1. With $m=0.5,n=1$, how does the steady-state slope change when the uplift rate quadruples?

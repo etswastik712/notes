@@ -22,7 +22,8 @@ tags: [subject/nuclear-particle, type/chapter, extra/book, extra/beyond, src/boo
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
 > [!intuition] Starting point
-> Pick one parent nucleus at rest. Its decay probability per unit time sets how many survive, but says nothing on its own about which daughter is produced. Keep the total disappearance rate, a partial rate to one channel, and the energy release in that channel as three separate quantities.
+> - Pick one parent nucleus at rest. Its decay probability per unit time sets how many survive, but says nothing on its own about which daughter is produced.
+> - Keep the total disappearance rate, a partial rate to one channel, and the energy release in that channel as three separate quantities.
 
 > [!key] After this chapter you can
 > - Compute a half-life, branching fraction and reaction $Q$ value.
@@ -38,13 +39,18 @@ tags: [subject/nuclear-particle, type/chapter, extra/book, extra/beyond, src/boo
 
 <span class="scope-extra-book">extra · book</span> *Krane chs. 6, 8–11, 13–14; Griffiths §6.2*
 
-If each nucleus has constant probability $\lambda\,dt$ of decaying over $dt$, $dN/dt=-\lambda N$ integrates to $N=N_0e^{-\lambda t}$. Activity is $\lambda N$ in becquerels. Mean life is $\tau=1/\lambda$ and half-life $t_{1/2}=(\ln2)/\lambda$. With open channels $\lambda=\sum_i\lambda_i$ and branch $b_i=\lambda_i/\lambda$. The QFT width is $\Gamma=\hbar\lambda$. The energy release in the parent rest frame is $Q=(M_{\rm in}-\sum M_{\rm out})c^2$, using nuclear or atomic masses consistently and accounting for captured or emitted electrons. For neutral atomic masses, beta minus uses the parent–daughter difference at ordinary nuclear precision. Beta plus costs an additional $2m_ec^2$.
+- If each nucleus has constant probability $\lambda\,dt$ of decaying over $dt$, $dN/dt=-\lambda N$ integrates to $N=N_0e^{-\lambda t}$.
+- Activity is $\lambda N$ in becquerels. Mean life is $\tau=1/\lambda$ and half-life $t_{1/2}=(\ln2)/\lambda$. With open channels $\lambda=\sum_i\lambda_i$ and branch $b_i=\lambda_i/\lambda$.
+- The QFT width is $\Gamma=\hbar\lambda$.
+- The energy release in the parent rest frame is $Q=(M_{\rm in}-\sum M_{\rm out})c^2$, using nuclear or atomic masses consistently and accounting for captured or emitted electrons.
+- For neutral atomic masses, beta minus uses the parent–daughter difference at ordinary nuclear precision. Beta plus costs an additional $2m_ec^2$.
 
 > [!intuition] A decay clock records probabilities across an ensemble
-> One nucleus has no known future decay time. A large ensemble gives a predictable exponential envelope. A daughter produced at a rate $\lambda_p N_p$ and depleted at $\lambda_dN_d$ can build up even while the parent falls.
+> - One nucleus has no known future decay time. A large ensemble gives a predictable exponential envelope. A daughter produced at a rate $\lambda_p N_p$ and depleted at $\lambda_dN_d$ can build up even while the parent falls.
 
 > [!example] Count after two half-lives · 🔵 Extra beyond
-> Starting with $8.0\times10^4$ nuclei of half-life $4.0\,\mathrm h$, at $8\,\mathrm h$ about $2.0\times10^4$ remain. Activity is $N\ln2/(4\times3600)\simeq0.963\,\mathrm{Bq}$. For a $30\%$ branch, its initial activity at that time is $0.289\,\mathrm{Bq}$.
+> - Starting with $8.0\times10^4$ nuclei of half-life $4.0\,\mathrm h$, at $8\,\mathrm h$ about $2.0\times10^4$ remain.
+> - Activity is $N\ln2/(4\times3600)\simeq0.963\,\mathrm{Bq}$. For a $30\%$ branch, its initial activity at that time is $0.289\,\mathrm{Bq}$.
 
 ### How a finite observation time produces the golden rule
 
@@ -53,19 +59,66 @@ If each nucleus has constant probability $\lambda\,dt$ of decaying over $dt$, $d
 For the Fourier normalisation used in step 3, see [[physics/mathematical-physics/books/avtar-mathematical-methods/fourier-analysis-and-integral-transforms/transforms.pdf#page=25|Avtar, Plancherel’s theorem, PDF p. 25]].
 
 > [!assumption] One weak interaction and many accessible final states
-> Prepare a parent energy eigenstate $i$ at time zero. Write $H=H_0+V$, with $V$ time independent. Use final eigenstates of $H_0$ counted in a large box, then take the continuum limit. Over the observation time the parent must still have survival probability close to one.
+> - Prepare a parent energy eigenstate $i$ at time zero. Write $H=H_0+V$, with $V$ time independent. Use final eigenstates of $H_0$ counted in a large box, then take the continuum limit.
+> - Over the observation time the parent must still have survival probability close to one.
 
-> [!derivation]+ From transition amplitude to rate
-> **1. Let phases accumulate.** Write the state as $\sum_n c_n(t)e^{-iE_nt/\hbar}|n\rangle$. Inserting it in the Schrödinger equation cancels the $H_0$ terms. Initially $c_i=1$. Keeping the first power of $V$ gives $\dot c_f=-(i/\hbar)V_{fi}e^{i(E_f-E_i)t/\hbar}$. Paths that transfer at different times acquire different phases.
+> [!proposition] Golden rule for a smooth continuum
+> For weak coupling and approximately constant $\rho(E)\overline{|V_{fi}|^2}$ near the initial energy, the inclusive transition probability has a time window with slope $\lambda=2\pi\rho(E_i)\overline{|V_{fi}|^2}/\hbar$. Here $\rho(E)$ counts final states per unit energy and the bar averages states at that energy.
+
+> [!derivation]+ Take the energy sum before taking the long-time limit
+> **1. Project the Schrödinger equation.** With $H_0|n\rangle=E_n|n\rangle$, write $|\psi(t)\rangle=\sum_n c_n(t)e^{-iE_nt/\hbar}|n\rangle$. Differentiating the exponential produces the same $E_n$ term as $H_0$:
+> $$
+> \begin{aligned}
+> i\hbar\partial_t|\psi\rangle&=\sum_n(i\hbar\dot c_n+E_nc_n)e^{-iE_nt/\hbar}|n\rangle,\\
+> (H_0+V)|\psi\rangle&=\sum_n c_ne^{-iE_nt/\hbar}(E_n|n\rangle+V|n\rangle),\\
+> i\hbar\dot c_f&=\sum_n V_{fn}c_n e^{i(E_f-E_n)t/\hbar}.
+> \end{aligned}
+> $$
+> The last line cancels the free terms, projects onto $\langle f|$, and multiplies by $e^{iE_ft/\hbar}$. Prepare only $i$. To first order in $V$, take $c_n=\delta_{ni}$ on the right.
 >
-> **2. Integrate before imposing energy conservation.** Set $\Delta E=E_f-E_i$ and $x=\Delta E\,t/(2\hbar)$. Integration from zero to $t$ gives $c_f=-(i/\hbar)V_{fi}\,t\,e^{ix}\sin(x)/x$. Thus $P_f=|V_{fi}|^2 t^2\operatorname{sinc}^2(x)/\hbar^2$, where $\operatorname{sinc}(0)=1$. The central peak height grows as $t^2$, while its first zero is at $|\Delta E|=2\pi\hbar/t$.
+> **2. Integrate the amplitude for one final level.** For $f\ne i$, $c_f(0)=0$. Write $\Delta E=E_f-E_i$ and $x=\Delta Et/(2\hbar)$. The phase difference between early and late transfers creates the oscillatory envelope:
+> $$
+> \begin{aligned}
+> c_f^{(1)}(t)&=-\frac{iV_{fi}}{\hbar}\int_0^t e^{i\Delta Et'/\hbar}\,dt'\\
+> &=-\frac{iV_{fi}}{\hbar}\,t\,\frac{e^{2ix}-1}{2ix}
+> =-\frac{iV_{fi}}{\hbar}\,t\,e^{ix}\frac{e^{ix}-e^{-ix}}{2ix}\\
+> &=-\frac{iV_{fi}}{\hbar}\,t\,e^{ix}\operatorname{sinc}x,\\
+> P_f(t)&=\frac{|V_{fi}|^2t^2}{\hbar^2}\operatorname{sinc}^2x .
+> \end{aligned}
+> $$
+> Here $\operatorname{sinc}x=\sin x/x$ with value one at zero. The peak grows as $t^2$. Its first zero is $|x|=\pi$, or $|\Delta E|=2\pi\hbar/t$.
 >
-> **3. Count the final states under that peak.** If $\rho(E)\,dE$ counts states in an interval, sum $P_f$ by integration. Suppose $\rho(E)\overline{|V_{fi}|^2}$ varies little across the peak, where the bar averages states at that energy. Change variables using $dE=(2\hbar/t)dx$. The area $\int_{-\infty}^{\infty}\operatorname{sinc}^2(x)\,dx=\pi$ follows from Parseval’s identity. The Fourier transform $\int_{-1}^1e^{-ixs}ds=2\sin(x)/x$ has squared integral $2\pi\int_{-1}^1ds=4\pi$. Extending the energy integral this way requires the initial energy to lie well inside the continuum. In a finite box the peak should still contain many levels. If their typical spacing is $d$ and the density changes appreciably on energy scale $W$, the working window is $d\ll 2\pi\hbar/t\ll W$. At very short times the peak samples too wide an energy range. At very long times a finite box resolves individual levels.
+> **3. Count the area under that peak.** For a dense continuum use $\sum_f\to\int\rho(E)dE$. Put $W(E)=\rho(E)\overline{|V_{fi}|^2}$. Since $dE=(2\hbar/t)dx$,
+> $$
+> \begin{aligned}
+> P_{\rm out}(t)&=\frac{t^2}{\hbar^2}\int dE\,W(E)
+> \operatorname{sinc}^2\!\left(\frac{(E-E_i)t}{2\hbar}\right)\\
+> &\simeq\frac{2t}{\hbar}W(E_i)\int_{-\infty}^{\infty}\operatorname{sinc}^2x\,dx .
+> \end{aligned}
+> $$
+> - Take $E_i$ well inside the continuum. If $d$ is the level spacing and $\Delta$ the energy scale over which $W$ varies, the window is $d\ll 2\pi\hbar/t\ll\Delta$.
+> - It contains many levels while sampling almost the same $W$ at each. Parent depletion must still be small.
 >
-> **4. Read the slope.** The inclusive probability becomes $P_{\rm out}(t)\simeq(2\pi/\hbar)\rho(E_i)\overline{|V_{fi}|^2}\,t$. Its slope is the golden-rule rate $\lambda$. Units give $(\mathrm{energy})^2/[(\mathrm{energy})(\mathrm{energy}\cdot\mathrm{time})]=1/\mathrm{time}$. If each surviving parent continues to see this same rate on successive coarse time intervals, its survival probability obeys $\dot P_{\rm surv}=-\lambda P_{\rm surv}$. That extra physical assumption yields the exponential used above.
+> **4. Evaluate the normalisation and read off the rate.** For the unit-height pulse $w(s)=1$ on $[-1,1]$ and zero elsewhere, its Fourier transform is $\widehat w(x)=\int_{-1}^{1}e^{-ixs}ds=2\operatorname{sinc}x$. Plancherel then gives
+> $$
+> 4\int\operatorname{sinc}^2x\,dx
+> =2\pi\int |w(s)|^2ds=4\pi,\qquad
+> P_{\rm out}(t)\simeq\frac{2\pi}{\hbar}W(E_i)t .
+> $$
+> The extra $1/t$ from the width reduces a single state's $t^2$ to the continuum's $t$. The slope has units $[\rho V^2/\hbar]=1/\mathrm{time}$.
+>
+> **5. State the extra assumption behind exponential survival.** If every surviving parent sees this same rate on successive coarse time intervals, its survival probability $S$ obeys
+> $$
+> S(t+dt)=S(t)(1-\lambda dt)
+> \ \Longrightarrow\ \frac{dS}{S}=-\lambda\,dt
+> \ \Longrightarrow\ \ln\frac{S(t)}{S(0)}=-\lambda t .
+> $$
+> With $S(0)=1$, $S(t)=e^{-\lambda t}$. This last argument extends the rate law past the short-depletion calculation by assuming a constant conditional rate.
 
 > [!example] A detector that resolves just one final level · 🔵 Extra beyond
-> Imagine a box with only one level in the peak. At exact resonance the weak-transition answer from step 2 scales as $t^2$. Doubling the time quadruples that level's probability while perturbation theory holds. A continuum instead gives roughly twice the total probability. The difference comes from the shrinking range of energies that add coherently.
+> - Imagine a box with only one level in the peak. At exact resonance the weak-transition answer from step 2 scales as $t^2$.
+> - Doubling the time quadruples that level's probability while perturbation theory holds. A continuum instead gives roughly twice the total probability.
+> - The difference comes from the shrinking range of energies that add coherently.
 
 ### Determine whether a daughter accumulates
 
@@ -84,20 +137,28 @@ For the Fourier normalisation used in step 3, see [[physics/mathematical-physics
 > **4.** The daughter *activity* is $\lambda_dN_d$, which vanishes in that stable limit even though its population rises.
 
 > [!example] Locate the maximum before quoting an activity · 🔵 Extra beyond
-> With parent and daughter half-lives four hours and one hour, $\lambda_d=4\lambda_p$. Differentiating the population shows a maximum at $t=\ln(\lambda_d/\lambda_p)/(\lambda_d-\lambda_p)=8/3$ hours. At that moment production equals loss, not because the parent stopped changing, but because its decreasing feed has just fallen to the daughter's instantaneous demand.
+> - With parent and daughter half-lives four hours and one hour, $\lambda_d=4\lambda_p$. Differentiating the population shows a maximum at $t=\ln(\lambda_d/\lambda_p)/(\lambda_d-\lambda_p)=8/3$ hours.
+> - At that moment production equals loss, not because the parent stopped changing, but because its decreasing feed has just fallen to the daughter's instantaneous demand.
 
 > [!pitfall] Energy units and rates use an $\hbar$ conversion
-> A width in MeV is an energy. A half-life in seconds is a time. Before converting, check whether the definition uses the mean lifetime $\Gamma=\hbar/\tau$ or the half-life $\Gamma=\hbar\ln2/t_{1/2}$.
+> - A width in MeV is an energy. A half-life in seconds is a time. Before converting, check whether the definition uses the mean lifetime $\Gamma=\hbar/\tau$ or the half-life $\Gamma=\hbar\ln2/t_{1/2}$.
 
 ## Three decay mechanisms
 
 <span class="scope-extra-book">extra · book</span> *Krane chs. 6, 8–11, 13–14; Griffiths §6.2*
 
-Alpha decay treats a preformed cluster phenomenologically. Between its turning points WKB gives penetrability $P\sim\exp[-(2/\hbar)\int_{r_1}^{r_2}\sqrt{2\mu(V(r)-Q)}dr]$. A slightly larger $Q$ lowers and shortens the forbidden region. The centrifugal term can suppress higher orbital angular momentum. The prefactor depends on the internal state and cluster formation. The Coulomb tail accounts for strong lifetime sensitivity.
+- Alpha decay treats a preformed cluster phenomenologically. Between its turning points WKB gives penetrability $P\sim\exp[-(2/\hbar)\int_{r_1}^{r_2}\sqrt{2\mu(V(r)-Q)}dr]$.
+- A slightly larger $Q$ lowers and shortens the forbidden region. The centrifugal term can suppress higher orbital angular momentum.
+- The prefactor depends on the internal state and cluster formation. The Coulomb tail accounts for strong lifetime sensitivity.
 
-Beta decay changes nuclear charge through the weak interaction. For beta minus the leptons are an electron and antineutrino, so the available energy is shared continuously. In the allowed approximation the spectrum scales as $F(Z,E)pE(E_0-E)^2$ for negligible neutrino mass and recoil, with $E$ the full electron energy. The factor $(E_0-E)^2$ comes from neutrino phase space after the energy delta fixes its energy. Fermi transitions use the isospin ladder with $\Delta J=0$; Gamow–Teller transitions use spin with $\Delta J=0,\pm1$ except $0\to0$. Allowed transitions keep parity. Actual strengths depend on the nuclear matrix elements. Electron capture instead produces a neutrino and leaves an atomic vacancy.
+- Beta decay changes nuclear charge through the weak interaction. For beta minus the leptons are an electron and antineutrino, so the available energy is shared continuously.
+- In the allowed approximation the spectrum scales as $F(Z,E)pE(E_0-E)^2$ for negligible neutrino mass and recoil, with $E$ the full electron energy.
+- The factor $(E_0-E)^2$ comes from neutrino phase space after the energy delta fixes its energy. Fermi transitions use the isospin ladder with $\Delta J=0$; Gamow–Teller transitions use spin with $\Delta J=0,\pm1$ except $0\to0$.
+- Allowed transitions keep parity. Actual strengths depend on the nuclear matrix elements. Electron capture instead produces a neutrino and leaves an atomic vacancy.
 
-Gamma decay links nuclear levels. A photon multipole of order $L\ge1$ obeys $|J_i-J_f|\le L\le J_i+J_f$ with electric parity factor $(-1)^L$ and magnetic factor $(-1)^{L+1}$. Internal conversion transfers transition energy to an atomic electron. Energies and transition strengths together probe the level structure.
+- Gamma decay links nuclear levels.
+- A photon multipole of order $L\ge1$ obeys $|J_i-J_f|\le L\le J_i+J_f$ with electric parity factor $(-1)^L$ and magnetic factor $(-1)^{L+1}$.
+- Internal conversion transfers transition energy to an atomic electron. Energies and transition strengths together probe the level structure.
 
 > [!example] Check a gamma assignment · 🔵 Extra beyond
 > For $2^+\to0^+$, angular momentum forces $L=2$ and equal parity selects electric quadrupole E2. The $0^+\to0^+$ transition cannot emit a single real photon, since a photon cannot carry the required $L=0$ multipole.
@@ -106,20 +167,32 @@ Gamma decay links nuclear levels. A photon multipole of order $L\ge1$ obeys $|J_
 
 <span class="scope-extra-book">extra · book</span> *Low-momentum weak transitions between nuclear states*
 
-In a beta decay the weak interaction changes a neutron into a proton or the reverse. The outgoing leptons sample the transition at points across the nucleus. Their spatial phase is approximately $e^{i\mathbf q\cdot\mathbf r/\hbar}=1+i\mathbf q\cdot\mathbf r/\hbar+\cdots$. For a few MeV of momentum transfer and a few fm of radius, $qR/\hbar$ is small. Keeping only the constant term defines an *allowed* transition. Changes of spatial parity require an operator odd under $\mathbf r\to-\mathbf r$, so the leading spatial term preserves parity. Higher terms can contribute to so-called forbidden transitions, with a suppression dependent on this expansion.
+- In a beta decay the weak interaction changes a neutron into a proton or the reverse. The outgoing leptons sample the transition at points across the nucleus.
+- Their spatial phase is approximately $e^{i\mathbf q\cdot\mathbf r/\hbar}=1+i\mathbf q\cdot\mathbf r/\hbar+\cdots$.
+- For a few MeV of momentum transfer and a few fm of radius, $qR/\hbar$ is small. Keeping only the constant term defines an *allowed* transition.
+- Changes of spatial parity require an operator odd under $\mathbf r\to-\mathbf r$, so the leading spatial term preserves parity.
+- Higher terms can contribute to so-called forbidden transitions, with a suppression dependent on this expansion.
 
-At leading nonrelativistic order the vector charge acts as a sum of isospin-changing operators $\sum_a\tau_a^\pm$ on nucleons, with no spin index. This is the **Fermi** operator. As a rotational scalar it cannot carry away nuclear angular momentum and therefore connects equal $J$. The spatial axial current acts as $\sum_a\boldsymbol\sigma_a\tau_a^\pm$, the **Gamow–Teller** operator. Spin is an axial vector, unchanged by spatial inversion, but it transforms with rank one under rotations. Coupling a vector to spin $J_i$ produces final spins from $|J_i-1|$ to $J_i+1$ in unit steps, just as in [[QM15 Angular Momentum Addition and Identical Particles]]. In particular a vector acting on $J_i=0$ can produce only $J_f=1$. This is the reason $0\to0$ has no allowed Gamow–Teller part.
+- At leading nonrelativistic order the vector charge acts as a sum of isospin-changing operators $\sum_a\tau_a^\pm$ on nucleons, with no spin index.
+- This is the **Fermi** operator. As a rotational scalar it cannot carry away nuclear angular momentum and therefore connects equal $J$.
+- The spatial axial current acts as $\sum_a\boldsymbol\sigma_a\tau_a^\pm$, the **Gamow–Teller** operator. Spin is an axial vector, unchanged by spatial inversion, but it transforms with rank one under rotations.
+- Coupling a vector to spin $J_i$ produces final spins from $|J_i-1|$ to $J_i+1$ in unit steps, just as in [[QM15 Angular Momentum Addition and Identical Particles]].
+- In particular a vector acting on $J_i=0$ can produce only $J_f=1$. This is the reason $0\to0$ has no allowed Gamow–Teller part.
 
 > [!example] Predict an amplitude that vanishes before doing any integral · 🔵 Extra beyond
-> Compare $0^+\to0^+$, $0^+\to1^+$ and $0^+\to1^-$. The first admits a leading Fermi matrix element if isospin permits it. The second admits a leading Gamow–Teller matrix element. The third changes parity and needs a higher-order operator. Angular momentum and parity identify candidate matrix elements. The nuclear wavefunctions still decide whether an allowed candidate is large, small or zero.
+> - Compare $0^+\to0^+$, $0^+\to1^+$ and $0^+\to1^-$. The first admits a leading Fermi matrix element if isospin permits it.
+> - The second admits a leading Gamow–Teller matrix element. The third changes parity and needs a higher-order operator.
+> - Angular momentum and parity identify candidate matrix elements. The nuclear wavefunctions still decide whether an allowed candidate is large, small or zero.
 
 The relative vector and axial coupling strengths are physical inputs for the nuclear calculation. A microscopic computation of each transition strength is outside this selection-rule argument.
 
 ### Derive the allowed beta spectrum shape in a simple limit
 
 > [!model] Allowed beta decay and its energy budget
-> Use $c=1$, a massless neutrino and a heavy daughter whose recoil energy can be neglected. Write $E_e$ for the electron's *total* energy and $E_0$ for its largest allowed value. In the allowed approximation the nuclear transition strength is independent of lepton momentum over the spectrum. Integrate over directions and absorb angular factors and couplings in a constant $C$.
->
+> - Use $c=1$, a massless neutrino and a heavy daughter whose recoil energy can be neglected. Write $E_e$ for the electron's *total* energy and $E_0$ for its largest allowed value.
+> - In the allowed approximation the nuclear transition strength is independent of lepton momentum over the spectrum.
+> - Integrate over directions and absorb angular factors and couplings in a constant $C$.
+
 > [!derivation]+ Count momentum shells before imposing the energy constraint
 > **1. Write the two radial measures.** In three dimensions $d^3p=p^2dp\,d\Omega$. The count of final states, with the electron Coulomb correction $F$, therefore gives
 > $$
@@ -140,13 +213,16 @@ The relative vector and axial coupling strengths are physical inputs for the nuc
 > $$
 > \frac{d\lambda}{dE_e}=C\,F(Z,E_e)\,p_eE_e(E_0-E_e)^2 .
 > $$
-> Close to the upper endpoint the neutrino shell shrinks to zero. If neutrino mass matters, $dE_\nu/dp_\nu=p_\nu/E_\nu$ turns the neutrino factor into $p_\nu E_\nu$. Recoil changes the energy constraint itself. The reduced nuclear matrix element and spin sums set the overall normalisation.
+> - Close to the upper endpoint the neutrino shell shrinks to zero. If neutrino mass matters, $dE_\nu/dp_\nu=p_\nu/E_\nu$ turns the neutrino factor into $p_\nu E_\nu$.
+> - Recoil changes the energy constraint itself. The reduced nuclear matrix element and spin sums set the overall normalisation.
 
 > [!intuition] Why a three-body decay gives a continuous spectrum
-> The electron and neutrino can share the available kinetic energy in many ways while the daughter carries recoil. Near the endpoint the neutrino has little available momentum and its phase space shrinks. Two-body alpha decay instead fixes a definite kinetic-energy split for each resolved daughter level.
+> - The electron and neutrino can share the available kinetic energy in many ways while the daughter carries recoil.
+> - Near the endpoint the neutrino has little available momentum and its phase space shrinks. Two-body alpha decay instead fixes a definite kinetic-energy split for each resolved daughter level.
 
 > [!example] Separate Q value from alpha kinetic energy · 🔵 Extra beyond
-> If a heavy parent emits an alpha with daughter mass about $220\,\mathrm u$ and $Q=6.0$ MeV, the equal and opposite momenta divide the nonrelativistic kinetic energy inversely to the masses. The alpha receives $Q(220/224)\simeq5.89$ MeV, and the daughter receives roughly $0.11$ MeV. An excited daughter subtracts its excitation energy from the kinetic budget before that split.
+> - If a heavy parent emits an alpha with daughter mass about $220\,\mathrm u$ and $Q=6.0$ MeV, the equal and opposite momenta divide the nonrelativistic kinetic energy inversely to the masses.
+> - The alpha receives $Q(220/224)\simeq5.89$ MeV, and the daughter receives roughly $0.11$ MeV. An excited daughter subtracts its excitation energy from the kinetic budget before that split.
 
 ### Derive the link between a lifetime and a line width
 
@@ -168,14 +244,19 @@ The relative vector and axial coupling strengths are physical inputs for the nuc
 >
 > **2. Locate the half-height points.**
 >
-> The positive real part of the denominator makes the upper-end term vanish. Taking its modulus squared gives a line proportional to $[(E-E_R)^2+(\hbar/2\tau)^2]^{-1}$. At the peak the denominator equals $(\hbar/2\tau)^2$. To halve the peak height, double the denominator, which gives the two energies $E_R\pm\hbar/(2\tau)$. Their separation is the full width $\Gamma=\hbar/\tau$. This argument fixes the factor of two that an uncertainty-principle estimate leaves ambiguous.
+> - The positive real part of the denominator makes the upper-end term vanish. Taking its modulus squared gives a line proportional to $[(E-E_R)^2+(\hbar/2\tau)^2]^{-1}$.
+> - At the peak the denominator equals $(\hbar/2\tau)^2$. To halve the peak height, double the denominator, which gives the two energies $E_R\pm\hbar/(2\tau)$.
+> - Their separation is the full width $\Gamma=\hbar/\tau$. This argument fixes the factor of two that an uncertainty-principle estimate leaves ambiguous.
 >
 > **3. Derive partial widths and branching fractions.**
 >
-> If two independent decay channels have short-time probabilities $\lambda_1dt$ and $\lambda_2dt$, survival over $dt$ is $1-(\lambda_1+\lambda_2)dt$ to first order. Therefore $\tau^{-1}=\lambda_1+\lambda_2$ and $\Gamma=\Gamma_1+\Gamma_2$, with $\Gamma_i=\hbar\lambda_i$. The probability of eventually seeing channel 1 is the integral $\int_0^\infty\lambda_1 e^{-t/\tau}dt=\Gamma_1/\Gamma$. Opening another channel broadens the intrinsic line and changes the first channel's branching fraction, even at fixed $\lambda_1$.
+> - If two independent decay channels have short-time probabilities $\lambda_1dt$ and $\lambda_2dt$, survival over $dt$ is $1-(\lambda_1+\lambda_2)dt$ to first order.
+> - Therefore $\tau^{-1}=\lambda_1+\lambda_2$ and $\Gamma=\Gamma_1+\Gamma_2$, with $\Gamma_i=\hbar\lambda_i$. The probability of eventually seeing channel 1 is the integral $\int_0^\infty\lambda_1 e^{-t/\tau}dt=\Gamma_1/\Gamma$.
+> - Opening another channel broadens the intrinsic line and changes the first channel's branching fraction, even at fixed $\lambda_1$.
 
 > [!example] Does the spectrometer resolve the lifetime? · 🔵 Extra beyond
-> For $\tau=10^{-12}$ s and $\hbar\simeq6.58\times10^{-16}$ eV s the intrinsic width is $6.58\times10^{-4}$ eV. An instrument with a $0.10$ eV response will mostly measure its own response width. Equating that observed width to $\hbar/\tau$ would infer a much shorter lifetime. A timing measurement or a response fit is needed.
+> - For $\tau=10^{-12}$ s and $\hbar\simeq6.58\times10^{-16}$ eV s the intrinsic width is $6.58\times10^{-4}$ eV. An instrument with a $0.10$ eV response will mostly measure its own response width.
+> - Equating that observed width to $\hbar/\tau$ would infer a much shorter lifetime. A timing measurement or a response fit is needed.
 
 > [!derivation] Derivation
 > An exponential over the relevant time interval and a slowly varying coupling to the decay channel are model inputs. Exact short-time and very late-time departures from exponential survival and interference among overlapping resonances are outside this line-shape derivation.
@@ -184,9 +265,14 @@ The relative vector and axial coupling strengths are physical inputs for the nuc
 
 <span class="scope-extra-book">extra · book</span> *Krane chs. 6, 8–11, 13–14; Griffiths §6.2*
 
-A cross section multiplies incident flux and target number to set the event rate. Direct reactions preserve information about particular initial and final orbitals. A compound nucleus can redistribute the incident energy among many degrees of freedom before decaying. Near a single isolated resonance the reaction strength has Breit–Wigner form proportional to $\Gamma_{\rm in}\Gamma_{\rm out}/[(E-E_R)^2+\Gamma^2/4]$ where $\Gamma=\sum_i\Gamma_i$. An optical potential combines elastic scattering with absorption into other channels.
+- A cross section multiplies incident flux and target number to set the event rate. Direct reactions preserve information about particular initial and final orbitals.
+- A compound nucleus can redistribute the incident energy among many degrees of freedom before decaying.
+- Near a single isolated resonance the reaction strength has Breit–Wigner form proportional to $\Gamma_{\rm in}\Gamma_{\rm out}/[(E-E_R)^2+\Gamma^2/4]$ where $\Gamma=\sum_i\Gamma_i$.
+- An optical potential combines elastic scattering with absorption into other channels.
 
-Splitting a heavy nucleus can release energy because medium-mass fragments have greater total binding. Fusion of light nuclei can release energy for the same reason. Charged fusion has a Coulomb tunnelling barrier even when it is energetically favourable. In stars, the product of the thermal tail and the penetrability selects an energy window. Nuclear uncertainties in that window affect astrophysical reaction rates.
+- Splitting a heavy nucleus can release energy because medium-mass fragments have greater total binding. Fusion of light nuclei can release energy for the same reason.
+- Charged fusion has a Coulomb tunnelling barrier even when it is energetically favourable. In stars, the product of the thermal tail and the penetrability selects an energy window.
+- Nuclear uncertainties in that window affect astrophysical reaction rates.
 
 
 ![[fig_np03_decay.png|650]]
@@ -211,7 +297,8 @@ flowchart LR
 <span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
 
 > [!summary]
-> Q values test energetics. Selection rules and matrix elements determine transition strengths. A parent lifetime sums partial rates. Resonances and tunnelling make rates sensitive to more than mass differences.
+> - Q values test energetics. Selection rules and matrix elements determine transition strengths. A parent lifetime sums partial rates.
+> - Resonances and tunnelling make rates sensitive to more than mass differences.
 
 ## Practice
 
@@ -228,7 +315,9 @@ flowchart LR
 
 <span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
 
-A toy excited $2^+$ level decays to a $0^+$ ground state. An internal-conversion electron is emitted in one quarter as many decays as gamma photons of that transition, and the level's half-life is $2.0$ ns. Assume there are no other branches. Find the photon multipole and the two partial rates.
+- A toy excited $2^+$ level decays to a $0^+$ ground state.
+- An internal-conversion electron is emitted in one quarter as many decays as gamma photons of that transition, and the level's half-life is $2.0$ ns.
+- Assume there are no other branches. Find the photon multipole and the two partial rates.
 
 > [!solution]- Worked solution
 > 1. Angular momentum conservation allows only $L=2$ and the even parity change selects electric quadrupole E2. Internal conversion provides a different way to transfer the same nuclear excitation energy.

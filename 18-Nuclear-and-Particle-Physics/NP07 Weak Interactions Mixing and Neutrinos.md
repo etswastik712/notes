@@ -22,7 +22,8 @@ tags: [subject/nuclear-particle, type/chapter, extra/book, extra/beyond, src/boo
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
 > [!intuition] Starting point
-> The weak charged current picks states by flavour. Free propagation picks states by mass. A mixing matrix is the change of basis connecting those two preparations and measurements. The phases of interfering amplitudes matter even when the detector ultimately records separate events.
+> - The weak charged current picks states by flavour. Free propagation picks states by mass. A mixing matrix is the change of basis connecting those two preparations and measurements.
+> - The phases of interfering amplitudes matter even when the detector ultimately records separate events.
 
 > [!key] After this chapter you can
 > - Connect a low-energy four-fermion vertex to $W$ exchange.
@@ -38,10 +39,17 @@ tags: [subject/nuclear-particle, type/chapter, extra/book, extra/beyond, src/boo
 
 <span class="scope-extra-book">extra · book</span> *Griffiths ch. 9; Martin & Shaw on weak interactions and flavour*
 
-Charged currents couple the left-chiral members of weak doublets. A factor $P_L=(1-\gamma^5)/2$ makes the coupling chiral. Exchange of a $W$ at $|q^2|\ll m_W^2$ replaces $1/(q^2-m_W^2)$ by $-1/m_W^2$. With the usual $V-A$ currents written using $1-\gamma^5$, $G_F/\sqrt2=g^2/(8m_W^2)=1/(2v^2)$ at tree level. A neutral $Z$ current has different vector and axial couplings to each field. Nuclear beta decay and muon decay probe the charged current at low energy, while high energies access the mediator directly.
+- Charged currents couple the left-chiral members of weak doublets. A factor $P_L=(1-\gamma^5)/2$ makes the coupling chiral.
+- Exchange of a $W$ at $|q^2|\ll m_W^2$ replaces $1/(q^2-m_W^2)$ by $-1/m_W^2$. With the usual $V-A$ currents written using $1-\gamma^5$, $G_F/\sqrt2=g^2/(8m_W^2)=1/(2v^2)$ at tree level.
+- A neutral $Z$ current has different vector and axial couplings to each field. Nuclear beta decay and muon decay probe the charged current at low energy, while high energies access the mediator directly.
 
 > [!example] Estimate the effective coupling · 🔵 Extra beyond
-> $v=246\,\mathrm{GeV}$ gives $G_F=1/(\sqrt2v^2)\simeq1.17\times10^{-5}\,\mathrm{GeV^{-2}}$. Neglecting electron mass and radiative corrections, the muon rate scales as $G_F^2m_\mu^5/(192\pi^3)$. The fifth power follows from dimensional analysis once this is the only available mass scale.
+> - $v=246\,\mathrm{GeV}$ gives
+>
+>   $$
+>   G_F=1/(\sqrt2v^2)\simeq1.17\times10^{-5}\,\mathrm{GeV^{-2}}.
+>   $$
+> - Neglecting electron mass and radiative corrections, the muon rate scales as $G_F^2m_\mu^5/(192\pi^3)$. The fifth power follows from dimensional analysis once this is the only available mass scale.
 
 ### Work out the weak propagator's regime
 
@@ -63,10 +71,12 @@ Charged currents couple the left-chiral members of weak doublets. A factor $P_L=
 > **3.** This makes the normalisation meaningful instead of just comparing the dimensions of $G_F$.
 
 > [!example] Estimate the leading propagation correction · 🔵 Extra beyond
-> With $m_W=80$ GeV, a process with $|q|$ of order $1$ GeV has $|q^2|/m_W^2\sim1.6\times10^{-4}$. The exact propagator is well approximated by its first local term for this purpose. Other corrections such as QED radiation or nuclear structure can be much larger. As momentum approaches the boson scale, the propagator's momentum dependence and resonance width become essential.
+> - With $m_W=80$ GeV, a process with $|q|$ of order $1$ GeV has $|q^2|/m_W^2\sim1.6\times10^{-4}$. The exact propagator is well approximated by its first local term for this purpose.
+> - Other corrections such as QED radiation or nuclear structure can be much larger. As momentum approaches the boson scale, the propagator's momentum dependence and resonance width become essential.
 
 > [!pitfall] Chirality and direction of travel answer different questions
-> Chirality comes from a projector in the Lagrangian. Helicity describes spin along measured momentum. For ultrarelativistic weak processes they are closely related, with the particle–antiparticle assignments accounted for, but a mass or a frame change matters to the helicity interpretation.
+> - Chirality comes from a projector in the Lagrangian. Helicity describes spin along measured momentum.
+> - For ultrarelativistic weak processes they are closely related, with the particle–antiparticle assignments accounted for, but a mass or a frame change matters to the helicity interpretation.
 
 ### Derive the CKM matrix and count which complex phases can matter
 
@@ -76,7 +86,8 @@ Charged currents couple the left-chiral members of weak doublets. A factor $P_L=
 > For three generations of nondegenerate Dirac quarks the charged current has one irreducible complex phase. With two generations it has none.
 
 > [!intuition] A phase needs two paths to reveal itself
-> A single matrix element changes phase if you rename a state. A quartet $V_{ij}V_{kl}V_{il}^*V_{kj}^*$ is invariant because each row and column phase occurs with both signs. Complex conjugation reverses its imaginary part. Such combinations can enter interference observables. A nonzero phase by itself does not predict a particular branching asymmetry without the competing amplitudes.
+> - A single matrix element changes phase if you rename a state. A quartet $V_{ij}V_{kl}V_{il}^*V_{kj}^*$ is invariant because each row and column phase occurs with both signs.
+> - Complex conjugation reverses its imaginary part. Such combinations can enter interference observables. A nonzero phase by itself does not predict a particular branching asymmetry without the competing amplitudes.
 
 > [!derivation]+ Derivation · Physical phases of quark mixing
 >
@@ -89,15 +100,20 @@ Charged currents couple the left-chiral members of weak doublets. A factor $P_L=
 >
 > **2. Compare charged and neutral currents.**
 >
-> The matrices act on flavour while $\gamma^\mu$ acts on spin. For a neutral current within either sector the same substitution gives $U_u^\dagger U_u$ or $U_d^\dagger U_d$, both the identity, for generation-independent charges. This explains the absence of tree-level flavour-changing neutral gauge currents. It is an experimentally consequential difference between the currents.
+> - The matrices act on flavour while $\gamma^\mu$ acts on spin.
+> - For a neutral current within either sector the same substitution gives $U_u^\dagger U_u$ or $U_d^\dagger U_d$, both the identity, for generation-independent charges.
+> - This explains the absence of tree-level flavour-changing neutral gauge currents. It is an experimentally consequential difference between the currents.
 >
 > **3. Count the unitary degrees of freedom.**
 >
-> An $n\times n$ unitary matrix has $n^2$ real parameters: start with $2n^2$ real entries and subtract the $n^2$ real constraints in $V^\dagger V=1$. An ordinary real rotation uses $n(n-1)/2$ angles. The remaining $n(n+1)/2$ are phases.
+> - An $n\times n$ unitary matrix has $n^2$ real parameters: start with $2n^2$ real entries and subtract the $n^2$ real constraints in $V^\dagger V=1$.
+> - An ordinary real rotation uses $n(n-1)/2$ angles. The remaining $n(n+1)/2$ are phases.
 >
 > **4. Remove unobservable changes of phase.**
 >
-> Arbitrarily rephasing each up or down Dirac mass eigenstate preserves its mass. There are $2n$ candidate rephasings, but a phase common to all quarks cancels out of $V$. Subtract $2n-1$ phases. For generic nondegenerate masses the number of irreducible phases is $(n-1)(n-2)/2$. Two generations can therefore exhibit mixing with one angle and zero CP phases. Three generations allow three angles and one CP phase.
+> - Arbitrarily rephasing each up or down Dirac mass eigenstate preserves its mass. There are $2n$ candidate rephasings, but a phase common to all quarks cancels out of $V$.
+> - Subtract $2n-1$ phases. For generic nondegenerate masses the number of irreducible phases is $(n-1)(n-2)/2$. Two generations can therefore exhibit mixing with one angle and zero CP phases.
+> - Three generations allow three angles and one CP phase.
 
 > [!derivation] Derivation
 > Fermion masses and mixing angles are measured inputs in this theory. Calculating them from a theory of flavour, or fitting all CKM data, is outside the Standard Model treatment here.
@@ -106,16 +122,22 @@ Charged currents couple the left-chiral members of weak doublets. A factor $P_L=
 
 <span class="scope-extra-book">extra · book</span> *Griffiths ch. 9; Martin & Shaw on weak interactions and flavour*
 
-Quark masses are diagonal in one basis per up- and down-type multiplet. Their left-handed unitary basis changes differ, leaving $V_{\rm CKM}$ in the charged current. The two-generation limit is a rotation (Cabibbo mixing). With three generations an irreducible complex phase can generate CP violation. A difference of decay rates generally also needs interference of contributions with differing absorptive or final-state phases. In neutral meson systems mixing itself adds an interferometer between propagation and decay.
+- Quark masses are diagonal in one basis per up- and down-type multiplet. Their left-handed unitary basis changes differ, leaving $V_{\rm CKM}$ in the charged current.
+- The two-generation limit is a rotation (Cabibbo mixing). With three generations an irreducible complex phase can generate CP violation.
+- A difference of decay rates generally also needs interference of contributions with differing absorptive or final-state phases.
+- In neutral meson systems mixing itself adds an interferometer between propagation and decay.
 
 For neutrinos, the charged-current flavour state is $|\nu_\alpha\rangle=\sum_iU_{\alpha i}^*|\nu_i\rangle$. After distance $L$ a relativistic mass state carries relative phase $m_i^2L/(2E)$ in natural units. Interference yields a two-flavour transition probability
 $$
 P(\nu_\alpha\to\nu_\beta)=\sin^2(2\theta)\sin^2\!\left(1.267\frac{\Delta m^2[\mathrm{eV^2}]L[\mathrm{km}]}{E[\mathrm{GeV}]}\right).
 $$
-The phase follows by expanding $E_i\simeq E+m_i^2/(2E)$ for nearly common momentum and setting propagation time approximately $L$. The full result uses three flavours, additional phases, and matter potentials when relevant. Three-flavour oscillation measurements require nonzero mass splittings and mixing. They do not determine the overall mass offset by themselves.
+- The phase follows by expanding $E_i\simeq E+m_i^2/(2E)$ for nearly common momentum and setting propagation time approximately $L$.
+- The full result uses three flavours, additional phases, and matter potentials when relevant. Three-flavour oscillation measurements require nonzero mass splittings and mixing.
+- They do not determine the overall mass offset by themselves.
 
 > [!intuition] The production basis and the propagation basis differ
-> A weak process labels the state by the accompanying charged lepton. While travelling, the state picks up one phase per mass component. A later weak measurement projects their recombined amplitudes back onto a flavour.
+> - A weak process labels the state by the accompanying charged lepton. While travelling, the state picks up one phase per mass component.
+> - A later weak measurement projects their recombined amplitudes back onto a flavour.
 
 > [!example] Find a first maximum · 🔵 Extra beyond
 > For $\Delta m^2=2.5\times10^{-3}\,\mathrm{eV^2}$ and $E=1\,\mathrm{GeV}$, the first maximum of the sine squared occurs near $L=496\,\mathrm{km}$. At that point the probability is $\sin^2(2\theta)$ in the two-flavour vacuum approximation.
@@ -127,19 +149,27 @@ The phase follows by expanding $E_i\simeq E+m_i^2/(2E)$ for nearly common moment
 ### Calculate the oscillation from amplitudes before taking the square
 
 > [!derivation] Derivation
-> **1.** For two flavours and one real mixing angle choose $|\nu_\alpha\rangle=\cos\theta|\nu_1\rangle+\sin\theta|\nu_2\rangle$ and $|\nu_\beta\rangle=-\sin\theta|\nu_1\rangle+\cos\theta|\nu_2\rangle$. After propagation the transition amplitude is $\sin\theta\cos\theta(e^{-i\phi_2}-e^{-i\phi_1})$. Its square is $4\sin^2\theta\cos^2\theta\sin^2[(\phi_2-\phi_1)/2]$. Only after subtracting the two phases do we square.
+> **1.** For two flavours and one real mixing angle choose $|\nu_\alpha\rangle=\cos\theta|\nu_1\rangle+\sin\theta|\nu_2\rangle$ and $|\nu_\beta\rangle=-\sin\theta|\nu_1\rangle+\cos\theta|\nu_2\rangle$.
+>
+> - After propagation the transition amplitude is $\sin\theta\cos\theta(e^{-i\phi_2}-e^{-i\phi_1})$. Its square is $4\sin^2\theta\cos^2\theta\sin^2[(\phi_2-\phi_1)/2]$.
+> - Only after subtracting the two phases do we square.
 >
 > **2.** With $\phi_i=m_i^2L/(2E)$ the sine argument has $\Delta m^2L/(4E)$, which becomes the numerical unit-conversion factor in the formula above.
 >
 > **3.** The survival probability is one minus the transition probability in this closed two-state model. In three flavours there are multiple frequencies and CP-sensitive interference.
 
 > [!intuition] A common phase is like shifting the zero of a clock
-> Interference depends on how far two clocks drift relative to each other. Adding exactly the same phase to both signals leaves the measured contrast unchanged. Oscillations determine mass-squared differences because that drift depends on differences.
+> - Interference depends on how far two clocks drift relative to each other. Adding exactly the same phase to both signals leaves the measured contrast unchanged.
+> - Oscillations determine mass-squared differences because that drift depends on differences.
 
-For electron neutrinos in ordinary matter, coherent forward charged-current scattering adds an effective potential $V=\sqrt2G_F n_e$ to the electron-flavour entry of the flavour-basis Hamiltonian for neutrinos. It reverses sign for antineutrinos. Diagonalising the combined vacuum and matter terms changes the effective mixing angle and eigenvalue gap. Matter effects are energy- and density-dependent, so a vacuum-only fit can miss important structure. Coherent propagation is part of the oscillation approximation. Averaging over an unresolvable range of phases washes out the oscillatory signal.
+- For electron neutrinos in ordinary matter, coherent forward charged-current scattering adds an effective potential $V=\sqrt2G_F n_e$ to the electron-flavour entry of the flavour-basis Hamiltonian for neutrinos.
+- It reverses sign for antineutrinos. Diagonalising the combined vacuum and matter terms changes the effective mixing angle and eigenvalue gap.
+- Matter effects are energy- and density-dependent, so a vacuum-only fit can miss important structure. Coherent propagation is part of the oscillation approximation.
+- Averaging over an unresolvable range of phases washes out the oscillatory signal.
 
 > [!connection] Which chapter handles the next link?
-> Use [[QF12 Electroweak Theory Symmetry Breaking and Anomalies]] for the origin of $m_W$ and the chiral neutral couplings. [[NP03 Nuclear Decay and Reaction Rates]] uses weak phase space in nuclei. [[NP08 The Standard Model in Measurements]] turns these coupling differences into observed channels.
+> - Use [[QF12 Electroweak Theory Symmetry Breaking and Anomalies]] for the origin of $m_W$ and the chiral neutral couplings.
+> - [[NP03 Nuclear Decay and Reaction Rates]] uses weak phase space in nuclei. [[NP08 The Standard Model in Measurements]] turns these coupling differences into observed channels.
 
 ## Follow matter mixing with a two-by-two Hamiltonian
 
@@ -162,7 +192,8 @@ For constant density, use $\theta_m$ and phase $\Delta_m L/2$ in the oscillation
 > **4.** This is the matter resonance. Which sector reaches it depends on the signs of $\Delta m^2$ and $V$, including the sign reversal for antineutrinos.
 
 > [!example] Compare mixing and oscillation frequency · 🔵 Extra beyond
-> For toy $\theta=15^\circ$, vacuum $\sin^22\theta=1/4$. At resonance $V=0.866\Delta$, its effective value rises to one, while the eigenvalue gap falls to $0.5|\Delta|$. Maximum effective mixing changes the oscillation amplitude, and the gap controls the period independently.
+> - For toy $\theta=15^\circ$, vacuum $\sin^22\theta=1/4$. At resonance $V=0.866\Delta$, its effective value rises to one, while the eigenvalue gap falls to $0.5|\Delta|$.
+> - Maximum effective mixing changes the oscillation amplitude, and the gap controls the period independently.
 
 ## Map of this chapter
 
@@ -180,7 +211,8 @@ flowchart LR
 <span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
 
 > [!summary]
-> Weak charged currents connect left chiral particle fields and mix flavours. Their low-energy local interaction is a heavy-propagator approximation. Neutrino oscillations measure differences in propagation phases.
+> - Weak charged currents connect left chiral particle fields and mix flavours. Their low-energy local interaction is a heavy-propagator approximation.
+> - Neutrino oscillations measure differences in propagation phases.
 
 ## Practice
 
@@ -197,7 +229,8 @@ flowchart LR
 
 <span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
 
-In a two-flavour toy model take $\sin^22\theta=0.8$. An experiment samples a broad energy range for which the propagation phase is nearly uniform across many periods. Predict the mean transition probability and contrast it with the first maximum and with genuinely vanishing mixing.
+- In a two-flavour toy model take $\sin^22\theta=0.8$. An experiment samples a broad energy range for which the propagation phase is nearly uniform across many periods.
+- Predict the mean transition probability and contrast it with the first maximum and with genuinely vanishing mixing.
 
 > [!solution]- Worked solution
 > 1. For a nearly uniform phase, average $\sin^2\varphi$ to $1/2$, giving mean conversion $0.4$. At a phase maximum the conversion would instead be $0.8$. Energy averaging removes the visible modulation without in general removing conversion.

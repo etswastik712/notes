@@ -22,7 +22,8 @@ tags: [subject/qm, type/concept, taught, extra/book, src/lecture-notes, status/d
 > A point where the probability is exactly zero; more nodes means shorter wavelengths and higher energy.
 
 ## Use
-More nodes raise $\langle p^2\rangle$ and the energy. A nodeless ground state is unique ([[Ground State Uniqueness]]). A node is where the density vanishes: for $n=2$ the box density at $a/2$ is zero, yet $\langle x\rangle=a/2$.
+- More nodes raise $\langle p^2\rangle$ and the energy. A nodeless ground state is unique ([[Ground State Uniqueness]]).
+- A node is where the density vanishes: for $n=2$ the box density at $a/2$ is zero, yet $\langle x\rangle=a/2$.
 
 > [!pitfall] The wall zeros are not nodes
 > The zeros at $x=0,a$ are boundary conditions, not interior nodes.

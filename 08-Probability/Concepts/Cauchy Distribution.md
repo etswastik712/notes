@@ -16,7 +16,9 @@ tags: [subject/probability, type/concept, extra/beyond, src/book, status/draft]
 > 🔵 **extra · beyond:** Kardar §2.5 (pp.46–47) as the standard counter-example to the central limit theorem; used in [[SM01 Probability Large Numbers and Information]] §4.3. The Cauchy law appears among the problems of the probability course only as a distribution *without* a mean.
 
 > [!definition] Definition
-> $p(x)=\dfrac{a/\pi}{(x-x_0)^2+a^2}$; characteristic function $e^{ix_0k-a|k|}$ (non-analytic at $k=0$, so no moments). The **mean of $N$ independent Cauchy variables is Cauchy with the same $a$** for every $N$ (stable law with $\alpha=1$). $P(|x-x_0|>ta)=1-\tfrac2\pi\arctan t$ ($0.0635$ for $t=10$).
+> - $p(x)=\dfrac{a/\pi}{(x-x_0)^2+a^2}$; characteristic function $e^{ix_0k-a|k|}$ (non-analytic at $k=0$, so no moments).
+> - The **mean of $N$ independent Cauchy variables is Cauchy with the same $a$** for every $N$ (stable law with $\alpha=1$).
+> - $P(|x-x_0|>ta)=1-\tfrac2\pi\arctan t$ ($0.0635$ for $t=10$).
 
 > [!intuition] In one picture
 > A bell with such fat tails that its mean and variance do not exist: averaging does not tame it. It is the distribution of $\tan\theta$ for $\theta$ uniform, the shape of a spectral line (Lorentzian), and the ratio of two independent standard normals.

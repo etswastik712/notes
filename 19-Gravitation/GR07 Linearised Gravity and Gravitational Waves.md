@@ -22,7 +22,8 @@ tags: [subject/gravitation, type/chapter, extra/book, extra/beyond, src/book, st
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
 > [!intuition] Starting point
-> A small dimensionless perturbation $h_{\mu\nu}$ changes the metric from Minkowski space. Coordinate changes also alter its components. Require an observable effect on separated free masses, then determine which components describe polarisation and which just reflect the coordinate choice.
+> - A small dimensionless perturbation $h_{\mu\nu}$ changes the metric from Minkowski space. Coordinate changes also alter its components.
+> - Require an observable effect on separated free masses, then determine which components describe polarisation and which just reflect the coordinate choice.
 
 > [!key] After this chapter you can
 > - Derive the wave equation for a weak metric perturbation.
@@ -39,9 +40,18 @@ tags: [subject/gravitation, type/chapter, extra/book, extra/beyond, src/book, st
 <span class="scope-extra-book">extra · book</span> *Schutz ch. 9; Carroll §6*
 
 > [!derivation] Derivation
-> **1.** Set $g_{\mu\nu}=\eta_{\mu\nu}+h_{\mu\nu}$, $|h|\ll1$, and $\eta=(-+++)$. To first order the connection is made of derivatives of $h$, and its quadratic terms in the Ricci tensor drop. Define $\bar h_{\mu\nu}=h_{\mu\nu}-\eta_{\mu\nu}h/2$. An infinitesimal coordinate change generates $h_{\mu\nu}\mapsto h_{\mu\nu}-\partial_\mu\xi_\nu-\partial_\nu\xi_\mu$.
+> **1.** Set $g_{\mu\nu}=\eta_{\mu\nu}+h_{\mu\nu}$, $|h|\ll1$, and $\eta=(-+++)$.
 >
-> **2.** Choose $\partial_\mu\bar h^{\mu\nu}=0$ by solving a wave equation for $\xi$. Direct insertion into the linearised Ricci tensor then gives $G^{(1)}_{\mu\nu}=-\tfrac12\Box\bar h_{\mu\nu}$.
+> - To first order the connection is made of derivatives of $h$, and its quadratic terms in the Ricci tensor drop.
+> - Define $\bar h_{\mu\nu}=h_{\mu\nu}-\eta_{\mu\nu}h/2$. An infinitesimal coordinate change generates $h_{\mu\nu}\mapsto h_{\mu\nu}-\partial_\mu\xi_\nu-\partial_\nu\xi_\mu$.
+>
+> **2.** Choose $\partial_\mu\bar h^{\mu\nu}=0$ by solving a wave equation for $\xi$.
+>
+> Direct insertion into the linearised Ricci tensor then gives
+>
+> $$
+> G^{(1)}_{\mu\nu}=-\tfrac12\Box\bar h_{\mu\nu}.
+> $$
 >
 > **3.** The field equation is
 > $$
@@ -68,16 +78,23 @@ $$
 \Gamma^{(1)\rho}_{\mu\nu}
 =\tfrac12(\partial_\mu h^\rho{}_\nu+\partial_\nu h^\rho{}_\mu-\partial^\rho h_{\mu\nu}).
 $$
-Use $R^{(1)}_{\mu\nu}=\partial_\rho\Gamma^{(1)\rho}_{\nu\mu}-\partial_\nu\Gamma^{(1)\rho}_{\rho\mu}$. The result is half the sum of $\partial_\rho\partial_\mu h^\rho{}_\nu$, $\partial_\rho\partial_\nu h^\rho{}_\mu$, $-\Box h_{\mu\nu}$ and $-\partial_\mu\partial_\nu h$. In the trace-reversed harmonic condition, $\partial_\rho h^\rho{}_\nu=\partial_\nu h/2$; the three trace-derivative pieces cancel. Subtract half the trace to obtain the wave equation for $\bar h$. Under a coordinate displacement, $\partial^\mu\bar h_{\mu\nu}$ changes by $-\Box\xi_\nu$, so a residual transformation can preserve the condition when $\Box\xi_\nu=0$.
+- Use $R^{(1)}_{\mu\nu}=\partial_\rho\Gamma^{(1)\rho}_{\nu\mu}-\partial_\nu\Gamma^{(1)\rho}_{\rho\mu}$.
+- The result is half the sum of $\partial_\rho\partial_\mu h^\rho{}_\nu$, $\partial_\rho\partial_\nu h^\rho{}_\mu$, $-\Box h_{\mu\nu}$ and $-\partial_\mu\partial_\nu h$.
+- In the trace-reversed harmonic condition, $\partial_\rho h^\rho{}_\nu=\partial_\nu h/2$; the three trace-derivative pieces cancel.
+- Subtract half the trace to obtain the wave equation for $\bar h$.
+- Under a coordinate displacement, $\partial^\mu\bar h_{\mu\nu}$ changes by $-\Box\xi_\nu$, so a residual transformation can preserve the condition when $\Box\xi_\nu=0$.
 
 > [!intuition] Keep the small deformation and change the grid
-> Two descriptions of a flat spacetime can display different small changes in metric components because the grid moved. A physical wave survives the residual coordinate freedom in its tidal effect on separated bodies. TT gauge makes that surviving pattern especially easy to see.
+> - Two descriptions of a flat spacetime can display different small changes in metric components because the grid moved.
+> - A physical wave survives the residual coordinate freedom in its tidal effect on separated bodies. TT gauge makes that surviving pattern especially easy to see.
 
 ## Detect strain through relative motion
 
 <span class="scope-extra-book">extra · book</span> *Schutz ch. 9; Carroll §6*
 
-For a short baseline in direction $\mathbf n$, $L^2\simeq(\delta_{ij}+h_{ij}^{\rm TT})L_0^2n^i n^j$, and $\Delta L/L_0\simeq h_{ij}^{\rm TT}n^i n^j/2$. Geodesic deviation gives the same strain response for free mirrors. In an interferometer the light travel time along two arms changes differently. The simplified expression assumes arm length short compared with the wavelength and a suitable wave orientation.
+- For a short baseline in direction $\mathbf n$, $L^2\simeq(\delta_{ij}+h_{ij}^{\rm TT})L_0^2n^i n^j$, and $\Delta L/L_0\simeq h_{ij}^{\rm TT}n^i n^j/2$.
+- Geodesic deviation gives the same strain response for free mirrors. In an interferometer the light travel time along two arms changes differently.
+- The simplified expression assumes arm length short compared with the wavelength and a suitable wave orientation.
 
 > [!intuition] A ring becomes an ellipse whose axes swap
 > The plus mode stretches one transverse direction while squeezing its perpendicular partner. Half a cycle later those roles reverse. The cross mode rotates this pattern by $45^\circ$.
@@ -106,7 +123,8 @@ $$
 h_{ij}^{\rm TT}\simeq\frac{2G}{c^4r}\ddot I_{ij}^{\rm TT}(t-r/c),\qquad
 P_{\rm GW}\simeq\frac{G}{5c^5}\langle\dddot I_{ij}\dddot I_{ij}\rangle
 $$
-for trace-free $I_{ij}$. The local energy density of the gravitational field is coordinate dependent. The averaged far-zone flux from rapidly varying small waves and the associated radiated power are meaningful under the conditions used to derive them.
+- for trace-free $I_{ij}$. The local energy density of the gravitational field is coordinate dependent.
+- The averaged far-zone flux from rapidly varying small waves and the associated radiated power are meaningful under the conditions used to derive them.
 
 > [!example] A binary frequency check · 🔵 Extra beyond
 > In a circular orbit the quadrupole has the same shape after half a revolution, so $f_{\rm GW}=2f_{\rm orb}$ at leading order. A $20\,\mathrm{ms}$ orbital period gives $f_{\rm orb}=50\,\mathrm{Hz}$ and $f_{\rm GW}=100\,\mathrm{Hz}$.
@@ -117,10 +135,15 @@ for trace-free $I_{ij}$. The local energy density of the gravitational field is 
 
 ### Why the quadrupole starts at two time derivatives
 
-In flat coordinates conservation reads $\partial_t T^{00}+c\,\partial_iT^{i0}=0$ and $\partial_t T^{0i}+c\,\partial_jT^{ji}=0$. Twice differentiate $\int (T^{00}/c^2)x_i x_j\,d^3x$ and integrate by parts assuming a compact source. Each divergence moves a derivative onto the coordinates. The two surviving terms add to $2\int T^{ij}\,d^3x$. The far-field retarded solution therefore contains the quadrupole's second derivative after projection. Mass conservation makes the monopole constant and momentum conservation makes the mass dipole's first derivative constant. This leaves the time-varying quadrupole as the leading signal.
+- In flat coordinates conservation reads $\partial_t T^{00}+c\,\partial_iT^{i0}=0$ and $\partial_t T^{0i}+c\,\partial_jT^{ji}=0$.
+- Twice differentiate $\int (T^{00}/c^2)x_i x_j\,d^3x$ and integrate by parts assuming a compact source. Each divergence moves a derivative onto the coordinates.
+- The two surviving terms add to $2\int T^{ij}\,d^3x$. The far-field retarded solution therefore contains the quadrupole's second derivative after projection.
+- Mass conservation makes the monopole constant and momentum conservation makes the mass dipole's first derivative constant.
+- This leaves the time-varying quadrupole as the leading signal.
 
 > [!pitfall] Radiated power is a far-zone result with a validity regime
-> The lowest quadrupole approximation uses slow source motion and a distance large compared with source size and relevant wavelengths. Close to compact mergers higher orders or numerical relativity can be essential. The simple strain formula still explains what a far-zone interferometer measures in its small-detector limit.
+> - The lowest quadrupole approximation uses slow source motion and a distance large compared with source size and relevant wavelengths.
+> - Close to compact mergers higher orders or numerical relativity can be essential. The simple strain formula still explains what a far-zone interferometer measures in its small-detector limit.
 
 > [!connection] A wave is a changing tidal field
 > [[GR03 Geodesics Curvature and Geodesic Deviation]] relates curvature to separation. [[GR04 Einstein Equation and the Newtonian Limit]] supplies the stress–energy source that is linearised here. [[QF03 Noether Currents and the Electromagnetic Field]] is a useful comparison for constrained wave polarisations.
@@ -129,14 +152,21 @@ In flat coordinates conservation reads $\partial_t T^{00}+c\,\partial_iT^{i0}=0$
 
 <span class="scope-extra-book">extra · book</span> *Schutz §§9.2–9.5; Carroll §6*
 
-For a TT wave on flat spacetime, the spatially transverse perturbation has $h_{0\mu}=0$. In the linearised Riemann tensor the electric tidal entry is $R^i{}_{0j0}=-\ddot h^i{}_j/(2c^2)$ for $x^0=ct$. Inserting into the local geodesic deviation equation gives $\ddot\xi^i\simeq\ddot h^i{}_j\xi_0^j/2$ to leading order in strain. Integrating with matching initial conditions gives the same fractional displacement as the metric-length argument. One approach uses the measured curvature of a local free-fall frame. The other uses the proper separation of fixed-coordinate endpoints in TT gauge.
+- For a TT wave on flat spacetime, the spatially transverse perturbation has $h_{0\mu}=0$. In the linearised Riemann tensor the electric tidal entry is $R^i{}_{0j0}=-\ddot h^i{}_j/(2c^2)$ for $x^0=ct$.
+- Inserting into the local geodesic deviation equation gives $\ddot\xi^i\simeq\ddot h^i{}_j\xi_0^j/2$ to leading order in strain.
+- Integrating with matching initial conditions gives the same fractional displacement as the metric-length argument.
+- One approach uses the measured curvature of a local free-fall frame. The other uses the proper separation of fixed-coordinate endpoints in TT gauge.
 
 ### A circular binary explains the twice-orbital frequency
 
-In its centre-of-mass frame, the trace-free quadrupole is $I_{ij}=\mu(x_ix_j-r^2\delta_{ij}/3)$ for relative orbit vector $\mathbf x=r(\cos\omega t,\sin\omega t,0)$ and reduced mass $\mu$. The constant part of $x_ix_j$ drops under differentiation. In the plane, $I_{xx}-I_{yy}=\mu r^2\cos2\omega t$ and $2I_{xy}=\mu r^2\sin2\omega t$. A face-on distant observer has plus strain $h_+=G(\ddot I_{xx}-\ddot I_{yy})/(c^4D)$ and cross strain $h_\times=2G\ddot I_{xy}/(c^4D)$, up to orientation signs. The scale is $4G\mu r^2\omega^2/(c^4D)$. The factor $\mu r^2\omega^2$ has energy units, so its product with $G/(c^4D)$ is dimensionless as required.
+- In its centre-of-mass frame, the trace-free quadrupole is $I_{ij}=\mu(x_ix_j-r^2\delta_{ij}/3)$ for relative orbit vector $\mathbf x=r(\cos\omega t,\sin\omega t,0)$ and reduced mass $\mu$.
+- The constant part of $x_ix_j$ drops under differentiation. In the plane, $I_{xx}-I_{yy}=\mu r^2\cos2\omega t$ and $2I_{xy}=\mu r^2\sin2\omega t$.
+- A face-on distant observer has plus strain $h_+=G(\ddot I_{xx}-\ddot I_{yy})/(c^4D)$ and cross strain $h_\times=2G\ddot I_{xy}/(c^4D)$, up to orientation signs.
+- The scale is $4G\mu r^2\omega^2/(c^4D)$. The factor $\mu r^2\omega^2$ has energy units, so its product with $G/(c^4D)$ is dimensionless as required.
 
 > [!intuition] The mass picture repeats twice per revolution
-> Rotate a binary by half a turn. Its quadrupole pattern is already the same even though individual masses have moved. The radiation frequency tracks the rotating quadrupole, not which individual star is at a particular angle.
+> - Rotate a binary by half a turn. Its quadrupole pattern is already the same even though individual masses have moved.
+> - The radiation frequency tracks the rotating quadrupole, not which individual star is at a particular angle.
 
 ### Derive the chirp of a circular binary from energy balance
 
@@ -146,21 +176,31 @@ In its centre-of-mass frame, the trace-free quadrupole is $I_{ij}=\mu(x_ix_j-r^2
 > For a slow circular inspiral, orbital energy balance and quadrupole power determine the rate of increase of the gravitational-wave frequency.
 
 > [!intuition] What can a recording determine by timing alone?
-> The leading sweep measures a combination of masses even without knowing the distance or the strain calibration. Different mass pairs can share that chirp mass. Amplitude, higher-order phasing and other observations provide different information.
+> - The leading sweep measures a combination of masses even without knowing the distance or the strain calibration.
+> - Different mass pairs can share that chirp mass. Amplitude, higher-order phasing and other observations provide different information.
 
 > [!derivation]+ Derivation · Leading chirp of a circular binary
 >
 > **1. Determine the circular-orbit energy.**
 >
-> Why should the pitch rise as a system *loses* energy? Let $M=m_1+m_2$, $\mu=m_1m_2/M$, and $r$ be the separation. For a slow circular orbit $\Omega^2=GM/r^3$ and $E=-G\mu M/(2r)$. The kinetic part supplies half the magnitude of the negative potential energy. Removing energy makes the bound orbit smaller, and a smaller circular orbit is faster.
+> - Why should the pitch rise as a system *loses* energy? Let $M=m_1+m_2$, $\mu=m_1m_2/M$, and $r$ be the separation.
+> - For a slow circular orbit $\Omega^2=GM/r^3$ and $E=-G\mu M/(2r)$. The kinetic part supplies half the magnitude of the negative potential energy.
+> - Removing energy makes the bound orbit smaller, and a smaller circular orbit is faster.
 >
 > **2. Compute the varying quadrupole components.**
 >
-> To find the rate, the trace-free quadrupole of the relative motion is $I_{ij}=\mu(x_ix_j-\delta_{ij}r^2/3)$. Put $x=r\cos\Omega t$, $y=r\sin\Omega t$. The varying entries are $I_{xx}=-I_{yy}=(\mu r^2/2)\cos2\Omega t$ up to constants, and $I_{xy}=I_{yx}=(\mu r^2/2)\sin2\Omega t$.
+> - To find the rate, the trace-free quadrupole of the relative motion is $I_{ij}=\mu(x_ix_j-\delta_{ij}r^2/3)$. Put $x=r\cos\Omega t$, $y=r\sin\Omega t$.
+> - The varying entries are $I_{xx}=-I_{yy}=(\mu r^2/2)\cos2\Omega t$ up to constants, and $I_{xy}=I_{yx}=(\mu r^2/2)\sin2\Omega t$.
 >
 > **3. Evaluate the power emitted per orbit.**
 >
-> Take three derivatives. Each multiplies the amplitude by $2\Omega$. Squaring and adding the four entries cancels the phase because $\sin^2+\cos^2=1$. Thus $\dddot I_{ij}\dddot I_{ij}=32\mu^2r^4\Omega^6$. The quadrupole law above gives $P=32G\mu^2r^4\Omega^6/(5c^5)$.
+> - Take three derivatives. Each multiplies the amplitude by $2\Omega$. Squaring and adding the four entries cancels the phase because $\sin^2+\cos^2=1$.
+> - Thus
+>
+>   $$
+>   \dddot I_{ij}\dddot I_{ij}=32\mu^2r^4\Omega^6.
+>   $$
+> - The quadrupole law above gives $P=32G\mu^2r^4\Omega^6/(5c^5)$.
 >
 > **4. Relate energy loss to the frequency sweep.**
 >
@@ -171,7 +211,8 @@ In its centre-of-mass frame, the trace-free quadrupole is $I_{ij}=\mu(x_ix_j-r^2
 > \qquad f=\frac{\Omega}{\pi},\quad
 > \mathcal M=\mu^{3/5}M^{2/5}.
 > $$
-> Here $f$ is the wave frequency in cycles per second: the quadrupole repeats twice per orbit. The combination $G\mathcal M/c^3$ is a time, so the right side has units $\mathrm{s}^{-2}$. A frequency increase by a factor of two at fixed masses raises $\dot f$ by $2^{11/3}\simeq12.7$.
+> - Here $f$ is the wave frequency in cycles per second: the quadrupole repeats twice per orbit. The combination $G\mathcal M/c^3$ is a time, so the right side has units $\mathrm{s}^{-2}$.
+> - A frequency increase by a factor of two at fixed masses raises $\dot f$ by $2^{11/3}\simeq12.7$.
 
 > [!derivation] Derivation
 > **1.** This calculation assumes slow motion, negligible eccentricity and an orbit evolving little over one cycle.
@@ -194,7 +235,8 @@ flowchart LR
 <span class="scope-extra-beyond">extra · beyond</span> *Synthesis and checks for self-study*
 
 > [!summary]
-> Two physical tensor polarisations shear separated test masses. Conserved total mass and momentum remove leading monopole and dipole radiation. The quadrupole provides the leading slow-source signal.
+> - Two physical tensor polarisations shear separated test masses. Conserved total mass and momentum remove leading monopole and dipole radiation.
+> - The quadrupole provides the leading slow-source signal.
 
 ## Practice
 
@@ -211,7 +253,8 @@ flowchart LR
 
 <span class="scope-extra-beyond">extra · beyond</span> *Original study problem*
 
-A wave arrives normal to the plane of two ideal orthogonal short-arm interferometers. The first is aligned with reference axes and sees differential strain $4\times10^{-22}$. The second is rotated by $45^\circ$ and sees $-2\times10^{-22}$ at the same phase. Infer the two polarisation components under this toy model.
+- A wave arrives normal to the plane of two ideal orthogonal short-arm interferometers. The first is aligned with reference axes and sees differential strain $4\times10^{-22}$.
+- The second is rotated by $45^\circ$ and sees $-2\times10^{-22}$ at the same phase. Infer the two polarisation components under this toy model.
 
 > [!solution]- Worked solution
 > 1. The two arms of one detector differ in orientation by $\pi/2$, so their changes have opposite sign at leading order. The differential change divided by the arm length is $h_+\cos2\theta+h_\times\sin2\theta$. At $\theta=0$ this reads $h_+$.

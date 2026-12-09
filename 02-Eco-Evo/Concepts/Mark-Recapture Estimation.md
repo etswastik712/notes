@@ -16,13 +16,15 @@ tags: [subject/eco-evo, type/concept, extra/book, extra/beyond, src/paper, src/o
 > 🟡 **extra · book:** Karanth and Nichols (2010), non-invasive tiger survey chapter (paper tier)  ·  🔵 **extra · beyond:** the estimator and its assumptions
 
 > [!definition] Definition
-> Lincoln-Petersen: mark $M$ animals and release; later catch $n$, of which $m$ are marked; then $\hat N=Mn/m$ (less biased: $\hat N=\frac{(M+1)(n+1)}{m+1}-1$). Assumes a closed population and equal capture probability. With capture probability $p$ and $C$ animals counted, $N=C/p$.
+> - Lincoln-Petersen: mark $M$ animals and release; later catch $n$, of which $m$ are marked; then $\hat N=Mn/m$ (less biased: $\hat N=\frac{(M+1)(n+1)}{m+1}-1$).
+> - Assumes a closed population and equal capture probability. With capture probability $p$ and $C$ animals counted, $N=C/p$.
 
 > [!intuition] In one picture
 > Mark some animals and release them. If a later sample has a large share of marked animals, the population is small; a small share means it is large.
 
 ## Estimators and their precision
-$M$ animals are marked; a later sample of $n$ contains $m$ marked. Equal chances give $m/n\approx M/N$, so $\hat N_{LP}=Mn/m$ (Lincoln-Petersen). The Chapman form $\hat N=\frac{(M+1)(n+1)}{m+1}-1$ has less small-sample bias, with variance $\frac{(M+1)(n+1)(M-m)(n-m)}{(m+1)^2(m+2)}$.
+- $M$ animals are marked; a later sample of $n$ contains $m$ marked. Equal chances give $m/n\approx M/N$, so $\hat N_{LP}=Mn/m$ (Lincoln-Petersen).
+- The Chapman form $\hat N=\frac{(M+1)(n+1)}{m+1}-1$ has less small-sample bias, with variance $\frac{(M+1)(n+1)(M-m)(n-m)}{(m+1)^2(m+2)}$.
 
 > [!example] Precision depends on recaptures
 > $M=50$, $n=40$: $m=20$: $\hat N=99$, SE 11, approximate 95 % interval 76–121. $m=8$: $\hat N=231$, SE 59, interval 116–347. $m=3$: $\hat N=522$, SE 213, interval 104–940. A problem sample $M=40$, $n=50$, $m=10$: $\hat N_{LP}=200$, Chapman 189, SE 42 (108–271). **Fewer recaptures, much less information.**

@@ -49,7 +49,14 @@ $$[\hat x,\hat p_x]=i\hbar,\quad[\hat y,\hat p_y]=i\hbar,\qquad [\hat x,\hat p_y
 The first is non-zero because $x\,\partial_xf$ and $\partial_x(xf)$ differ; $x$ and $\partial_y$ simply do not interact. The TISE in 2D is
 $$\Big[-\frac{\hbar^2}{2m}\frac{\partial^2}{\partial x^2}-\frac{\hbar^2}{2m}\frac{\partial^2}{\partial y^2}+V(x,y)\Big]\psi=E\psi
 \quad\Longleftrightarrow\quad\Big[\frac{\hat p_x^2}{2m}+\frac{\hat p_y^2}{2m}+V\Big]\psi=E\psi .$$
-Now suppose the potential has **circular symmetry**: $V(x,y)=V(\sqrt{x^2+y^2})=V(r)$.
+Now suppose the potential has **circular symmetry**:
+
+$$
+\begin{aligned}
+V(x,y)&=V(\sqrt{x^2+y^2})\\
+&=V(r)
+\end{aligned}.
+$$
 
 ## 2. Polar coordinates (Tutorial VII Q1)
 <span class="scope-taught">taught</span> *[[Angular_momentum.pdf#page=3|pp.3–4]]; [[tutorial7.pdf|Tutorial VII]] Q1*
@@ -71,7 +78,13 @@ $$\frac{\partial r}{\partial x}=\cos\phi,\quad\frac{\partial r}{\partial y}=\sin
 
 > [!derivation] Derivation · Angular momentum in two dimensions
 > **1.** Classically $L=\vec r\times\vec p=m\,\vec r\times\vec v$, whose only component in the plane problem is $L=xp_y-yp_x$. Quantum mechanically
-> $$\hat L=\hat x\hat p_y-\hat y\hat p_x=-i\hbar\Big(x\frac{\partial}{\partial y}-y\frac{\partial}{\partial x}\Big)=-i\hbar\frac{\partial}{\partial\phi}.$$
+> $$
+> \begin{aligned}
+> \hat L&=\hat x\hat p_y-\hat y\hat p_x\\
+> &=-i\hbar\Big(x\frac{\partial}{\partial y}-y\frac{\partial}{\partial x}\Big)\\
+> &=-i\hbar\frac{\partial}{\partial\phi}.
+> \end{aligned}
+> $$
 > (The last step: $x\partial_y-y\partial_x=r\cos\phi(\sin\phi\,\partial_r+\tfrac{\cos\phi}{r}\partial_\phi)-r\sin\phi(\cos\phi\,\partial_r-\tfrac{\sin\phi}{r}\partial_\phi)=\partial_\phi$; also checked symbolically.)
 >
 > **2.** Since $V$ depends only on $r$ and the only $\phi$ in $\hat H$ is $\partial_\phi^2$, which commutes with $\partial_\phi$:
@@ -128,7 +141,10 @@ $$|N_{n,l}|^2=\frac{1}{\pi a^2\,J_{l+1}^2(j_{l,n})}.$$
 ### 5.3 Rings or lobes?
 <span class="scope-taught">taught</span> *the notebook's "note on θ-dependence"*
 
-For an $L_z$ eigenstate $|e^{il\theta}|^2=1$, so the probability density is **circularly symmetric**: **rings**, not lobes (Fig. QM11.1C). Because $+l$ and $-l$ are degenerate, the combinations $\sqrt2\cos l\theta$ and $\sqrt2\sin l\theta$ are equally good **energy** eigenstates (but not $L_z$ eigenstates); they show $2l$ angular lobes (Fig. D, E). Which form is "the" state depends on which other observable you also want sharp: $\hat L_z$ (rings), or a reflection symmetry (lobes). The typed note points to the Wolfram demonstration *Particle in an Infinite Circular Well* for live pictures; the interactive tool below does the same.
+- For an $L_z$ eigenstate $|e^{il\theta}|^2=1$, so the probability density is **circularly symmetric**: **rings**, not lobes (Fig. QM11.1C).
+- Because $+l$ and $-l$ are degenerate, the combinations $\sqrt2\cos l\theta$ and $\sqrt2\sin l\theta$ are equally good **energy** eigenstates (but not $L_z$ eigenstates); they show $2l$ angular lobes (Fig. D, E).
+- Which form is "the" state depends on which other observable you also want sharp: $\hat L_z$ (rings), or a reflection symmetry (lobes).
+- The typed note points to the Wolfram demonstration *Particle in an Infinite Circular Well* for live pictures; the interactive tool below does the same.
 
 ## 6. The 2D harmonic oscillator (Tutorial VII Q2)
 <span class="scope-taught">taught</span> *[[tutorial7.pdf|Tutorial VII]] Q2* · <span class="scope-extra-beyond">extra · beyond</span> *the spectrum*

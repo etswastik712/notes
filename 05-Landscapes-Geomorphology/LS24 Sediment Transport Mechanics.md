@@ -44,14 +44,22 @@ flowchart LR
 ```
 
 ## 1. The pieces of the problem
-A&A (p.454) take the problem apart into compartments: **(i) entrainment**, when does a grain start to move? **(ii) trajectories**, what path does it follow? **(iii) the splash** when a grain lands, **(iv) feedback** on the fluid, and **(v) conservation of sediment** to turn fluxes into bed change (the Exner equation of [[LS22 Floods Planform and River Profiles]] §3). The physics is the same for water and air except for one number, the density contrast $\rho_s/\rho_f$ ($\approx2.65$ in water, $\approx2200$ in air). That one number is why a saltating grain in air hits the bed with a lot of energy and splashes, and one in water lands softly (A&A p.463: water is only about a third as dense as the grain, so a grain approaching the bed must displace near-bed water and loses much of its momentum).
+- A&A (p.454) take the problem apart into compartments: **(i) entrainment**, when does a grain start to move?
+- **(ii) trajectories**, what path does it follow?
+- **(iii) the splash** when a grain lands, **(iv) feedback** on the fluid, and **(v) conservation of sediment** to turn fluxes into bed change (the Exner equation of [[LS22 Floods Planform and River Profiles]] §3).
+- The physics is the same for water and air except for one number, the density contrast $\rho_s/\rho_f$ ($\approx2.65$ in water, $\approx2200$ in air).
+- That one number is why a saltating grain in air hits the bed with a lot of energy and splashes, and one in water lands softly (A&A p.463: water is only about a third as dense as the grain, so a grain approaching the bed must displace near-bed water and loses much of its momentum).
 
 ## 2. Entrainment: the threshold of motion
 ### 2.1 The torque balance
-A grain of diameter $D$ sits in a pocket between grains below. It escapes by **rotating about its downstream contact point**, not by being lifted vertically (A&A p.455; lift is an order of magnitude smaller than drag in the classical treatment). Let the pocket angle be $\alpha$.
+- A grain of diameter $D$ sits in a pocket between grains below.
+- It escapes by **rotating about its downstream contact point**, not by being lifted vertically (A&A p.455; lift is an order of magnitude smaller than drag in the classical treatment).
+- Let the pocket angle be $\alpha$.
 
 > [!derivation] Derivation · 🟡 Extra · book: the critical shear stress
-> *Resisting torque*: the submerged weight $F_g=\frac\pi6D^3(\rho_p-\rho_f)g$ times its lever arm $R_g=\frac D2\cos\alpha$. *Driving torque*: the drag $F_d=\tfrac12\rho_fC_d\,\bar U_b^2\,\big(\beta\tfrac\pi4D^2\big)$ on the exposed fraction $\beta$ of the grain's cross-section, times $R_d=\frac D2\sin\alpha$. Setting them equal at the point of escape,
+> - *Resisting torque*: the submerged weight $F_g=\frac\pi6D^3(\rho_p-\rho_f)g$ times its lever arm $R_g=\frac D2\cos\alpha$.
+> - *Driving torque*: the drag $F_d=\tfrac12\rho_fC_d\,\bar U_b^2\,\big(\beta\tfrac\pi4D^2\big)$ on the exposed fraction $\beta$ of the grain's cross-section, times $R_d=\frac D2\sin\alpha$.
+> - Setting them equal at the point of escape,
 >
 > $$\bar U_b^2=\frac43\cot\alpha\,\frac{(\rho_p-\rho_f)}{\rho_f}\,\frac{gD}{C_d\beta}.$$
 >
@@ -61,15 +69,21 @@ A grain of diameter $D$ sits in a pocket between grains below. It escapes by **r
 >
 > **The critical stress increases linearly with grain size; equivalently the critical shear velocity increases as $\sqrt D$.** The ratio $\theta=\tau_c/[(\rho_p-\rho_f)gD]$ is the dimensionless **Shields number** $\tau_{*c}$, now a *constant* set by geometry, drag and the log law.
 
-*Numbers.* A&A (p.457) take $\kappa=0.4$, $\alpha=60^{\circ}$, $\beta=0.87$ (87 % of the grain exposed), $C_d=0.4$ and find $\theta\approx0.08$. With those values the formula reproduces **0.080 when the mean is taken at $\bar z=0.82D$**, my back-calculation of the unstated averaging height; averaging at $0.5D$ gives $0.14$ and at $D$ gives $0.067$. The result is sensitive to the pocket geometry: at $\bar z=0.83D$, $\alpha=45^{\circ},50^{\circ},60^{\circ},70^{\circ}$ give $\theta=0.139,\,0.116,\,0.080,\,0.050$ (because $\cot\alpha$ falls). Measured values are **$0.03$–$0.06$** (A&A), so the simplest theory overshoots by a factor of $\sim1.3$–$2.7$: real beds contain loose, exposed grains (pockets with small $\alpha$-effect, and varied sizes), and the instantaneous stress exceeds the mean.
+- *Numbers.* A&A (p.457) take $\kappa=0.4$, $\alpha=60^{\circ}$, $\beta=0.87$ (87 % of the grain exposed), $C_d=0.4$ and find $\theta\approx0.08$.
+- With those values the formula reproduces **0.080 when the mean is taken at $\bar z=0.82D$**, my back-calculation of the unstated averaging height; averaging at $0.5D$ gives $0.14$ and at $D$ gives $0.067$.
+- The result is sensitive to the pocket geometry: at $\bar z=0.83D$, $\alpha=45^{\circ},50^{\circ},60^{\circ},70^{\circ}$ give $\theta=0.139,\,0.116,\,0.080,\,0.050$ (because $\cot\alpha$ falls).
+- Measured values are **$0.03$–$0.06$** (A&A), so the simplest theory overshoots by a factor of $\sim1.3$–$2.7$: real beds contain loose, exposed grains (pockets with small $\alpha$-effect, and varied sizes), and the instantaneous stress exceeds the mean.
 
 > [!pitfall] Two roughness lengths, not a contradiction
-> LS21 uses $z_0=D/30$ for the roughness of a bed seen *from above* by the whole depth of flow (Nikuradse). The entrainment problem looks at a single grain *inside* the roughness layer, where A&A use $z_0\approx0.1D$. They describe the same flow at different scales; a threshold calculation uses the second, a discharge calculation the first.
+> - LS21 uses $z_0=D/30$ for the roughness of a bed seen *from above* by the whole depth of flow (Nikuradse). The entrainment problem looks at a single grain *inside* the roughness layer, where A&A use $z_0\approx0.1D$.
+> - They describe the same flow at different scales; a threshold calculation uses the second, a discharge calculation the first.
 
 ### 2.2 The Shields diagram and the trough at 0.1 mm
 Plotting the threshold stress against grain size (A&A figure 14.3a) shows the expected linear rise for large grains but a **rise again for small grains**, so there is a *most easily entrained size*, about **0.1 mm in both air and water** (for quartz). Small grains resist because (A&A pp.457–458): (i) **cohesion**: electrostatic bonds of clays and micas, and surface-tension films of water between grains in damp sand; (ii) they sit **inside the viscous sublayer** of the near-bed flow and so hide from the turbulent sweeps and bursts.
 
-The dimensionless version, $\tau_{*c}$ against the particle Reynolds number $Re_p=\sqrt{(s-1)gD^3}/\nu$, is the **Shields diagram**. The empirical fit of Brownlie (1981), $\tau_{*c}=0.22Re_p^{-0.6}+0.06\exp(-17.77Re_p^{-0.6})$ (recalled, `[verify]`; it contains no cohesion), has its **minimum $\tau_{*c}=0.032$ near $Re_p=57$, i.e. at a boundary Reynolds number $u_*D/\nu\approx10$** (a grain of $\sim0.6$ mm), and tends to **0.057** for large grains (figure LS24.1A). With the log-law shear velocity $u_*=\sqrt{\tau_b/\rho}$ this gives the thresholds below.
+- The dimensionless version, $\tau_{*c}$ against the particle Reynolds number $Re_p=\sqrt{(s-1)gD^3}/\nu$, is the **Shields diagram**.
+- The empirical fit of Brownlie (1981), $\tau_{*c}=0.22Re_p^{-0.6}+0.06\exp(-17.77Re_p^{-0.6})$ (recalled, `[verify]`; it contains no cohesion), has its **minimum $\tau_{*c}=0.032$ near $Re_p=57$, i.e. at a boundary Reynolds number $u_*D/\nu\approx10$** (a grain of $\sim0.6$ mm), and tends to **0.057** for large grains (figure LS24.1A).
+- With the log-law shear velocity $u_*=\sqrt{\tau_b/\rho}$ this gives the thresholds below.
 
 | $D$ | $Re_p$ | $\tau_{*c}$ | $\tau_c$ | $u_{*c}$ |
 |---|---|---|---|---|
@@ -122,16 +136,27 @@ Compare the settling velocity with the turbulent velocity scale $u_*$ that keeps
 
 $$\boxed{P=\frac{w_s}{\kappa u_*}}\quad(\text{the Rouse number}).$$
 
-By the usual convention (Rouse 1937; Julien; not in A&A, `[verify]`): $P>2.5$ **bedload**; $1.2$–$2.5$ about half suspended; $0.8$–$1.2$ fully suspended; $P<0.8$ wash load. For a stream with $H=3$ m, $S=10^{-3}$ ($u_*=0.17$ m/s): sand of 0.25 mm has $P=0.46$ (carried high in the flow), 1 mm sand $P=1.8$ (partly suspended), and 5 mm gravel $P=4.7$ (bedload). **Higher shear velocity at the same grain moves it up the Rouse scale** (figure LS24.2B), which is how a flood converts bedload into suspended load. In the floodplain of [[LS22 Floods Planform and River Profiles]] §2, the drop of $u_*$ *raises* $P$ and deposits the coarser grains first.
+- By the usual convention (Rouse 1937; Julien; not in A&A, `[verify]`): $P>2.5$ **bedload**; $1.2$–$2.5$ about half suspended; $0.8$–$1.2$ fully suspended; $P<0.8$ wash load.
+- For a stream with $H=3$ m, $S=10^{-3}$ ($u_*=0.17$ m/s): sand of 0.25 mm has $P=0.46$ (carried high in the flow), 1 mm sand $P=1.8$ (partly suspended), and 5 mm gravel $P=4.7$ (bedload).
+- **Higher shear velocity at the same grain moves it up the Rouse scale** (figure LS24.2B), which is how a flood converts bedload into suspended load.
+- In the floodplain of [[LS22 Floods Planform and River Profiles]] §2, the drop of $u_*$ *raises* $P$ and deposits the coarser grains first.
 
 ## 4. Saltation (bedload in air, and in water)
 ### 4.1 The ballistic hop and the real, drag-skewed path
-With no forces except weight (the cannon-ball problem, A&A pp.462–463) a grain launched with vertical speed $w_0$ at angle $\alpha$ rises to $h=w_0^2/2g$, flies for $T=2w_0/g$ and lands a distance $L=v_0^2\sin2\alpha/g$ away, longest at $45^{\circ}$; height and length scale with the *square* of the launch speed, the time with the speed itself. Numbers: $v_0=1$ m/s at $40^{\circ}$ gives $h=2.1$ cm and $L=10$ cm, the right order for sand in a moderate wind. On Mars, with $g=3.7$, hops are $\sim2.6$ times longer.
+- With no forces except weight (the cannon-ball problem, A&A pp.462–463) a grain launched with vertical speed $w_0$ at angle $\alpha$ rises to $h=w_0^2/2g$, flies for $T=2w_0/g$ and lands a distance $L=v_0^2\sin2\alpha/g$ away, longest at $45^{\circ}$; height and length scale with the *square* of the launch speed, the time with the speed itself.
+- Numbers: $v_0=1$ m/s at $40^{\circ}$ gives $h=2.1$ cm and $L=10$ cm, the right order for sand in a moderate wind.
+- On Mars, with $g=3.7$, hops are $\sim2.6$ times longer.
 
-**Real saltation is skewed by drag.** Drag on the grain depends on $\mathbf U_{rel}=\mathbf U_{fluid}-\mathbf v_p$, so a grain launched into a moving fluid is *accelerated downwind* for most of its flight. A typical grain is launched at about $45^{\circ}$ but **lands at $10$–$15^{\circ}$** (the opposite asymmetry to a baseball, which is slowed), and it lands with **more speed and kinetic energy than it had at launch**: it has extracted momentum from the wind. The low angle of impact is what later makes ripples (LS17).
+- **Real saltation is skewed by drag.** Drag on the grain depends on $\mathbf U_{rel}=\mathbf U_{fluid}-\mathbf v_p$, so a grain launched into a moving fluid is *accelerated downwind* for most of its flight.
+- A typical grain is launched at about $45^{\circ}$ but **lands at $10$–$15^{\circ}$** (the opposite asymmetry to a baseball, which is slowed), and it lands with **more speed and kinetic energy than it had at launch**: it has extracted momentum from the wind.
+- The low angle of impact is what later makes ripples (LS17).
 
 ### 4.2 The splash and the feedback loop
-In air the impact is violent: the grain **rebounds at about half its impact speed** and **ejects several grains at about a tenth of its impact speed** (the *granular splash*; Haff and Anderson 1993, A&A figure 14.10); most of the energy is lost to frictional rearrangement of grains. A chain reaction results: more grains aloft means more impacts and more grains splashed up. Why doesn't the whole world saltate? Because each grain **takes momentum out of the wind**, lowering the near-bed wind speed (wind-tunnel profiles, A&A figure 14.11), which reduces grain acceleration, impact speed and splash. This **negative feedback balances the positive splash feedback** and sets a steady flux. Full simulations of entrainment, trajectories, splash and wind feedback (Anderson and Haff 1988) reproduce the *threshold*, the *hysteresis*, the *nonlinear* flux law, the profiles of concentration and flux, and the **adjustment time of 1–2 s** (the saltation cloud needs several metres of fetch to reach its carrying capacity).
+- In air the impact is violent: the grain **rebounds at about half its impact speed** and **ejects several grains at about a tenth of its impact speed** (the *granular splash*; Haff and Anderson 1993, A&A figure 14.10); most of the energy is lost to frictional rearrangement of grains.
+- A chain reaction results: more grains aloft means more impacts and more grains splashed up. Why doesn't the whole world saltate?
+- Because each grain **takes momentum out of the wind**, lowering the near-bed wind speed (wind-tunnel profiles, A&A figure 14.11), which reduces grain acceleration, impact speed and splash.
+- This **negative feedback balances the positive splash feedback** and sets a steady flux.
+- Full simulations of entrainment, trajectories, splash and wind feedback (Anderson and Haff 1988) reproduce the *threshold*, the *hysteresis*, the *nonlinear* flux law, the profiles of concentration and flux, and the **adjustment time of 1–2 s** (the saltation cloud needs several metres of fetch to reach its carrying capacity).
 
 ### 4.3 The mass-flux law: $q\propto u_*^{3}$
 > [!derivation] Derivation · 🟡 Extra · book: why the flux is cubic in the shear velocity
@@ -150,7 +175,10 @@ In water the grains do not splash and the saltation layer is thin; the empirical
 
 $$q_{b*}=\frac{q_b}{\sqrt{(s-1)gD^3}}=8\,(\tau_*-\tau_{*c})^{3/2},\qquad\tau_{*c}\approx0.047,$$
 
-a $\tfrac32$ power of the **excess** Shields stress (recalled, `[verify]`). *Numbers:* $H=1$ m, $S=0.005$, $D=10$ mm: $\tau_*=HS/[(s-1)D]=0.30$, so $q_{b*}=8(0.256)^{1.5}=1.04$ and $q_b=4.2$ L m$^{-1}$s$^{-1}$, a mass flux of $\mathbf{11}$ kg m$^{-1}$s$^{-1}$: a river in flood. Doubling $\tau_*$ multiplies the excess by 2.2 and the flux by **3.2** (figure LS24.2C). The cubic eolian law and the $\frac32$-power fluvial law are the same idea in two fluids: *a threshold in series with a high power of the stress*.
+- a $\tfrac32$ power of the **excess** Shields stress (recalled, `[verify]`).
+- *Numbers:* $H=1$ m, $S=0.005$, $D=10$ mm: $\tau_*=HS/[(s-1)D]=0.30$, so $q_{b*}=8(0.256)^{1.5}=1.04$ and $q_b=4.2$ L m$^{-1}$s$^{-1}$, a mass flux of $\mathbf{11}$ kg m$^{-1}$s$^{-1}$: a river in flood.
+- Doubling $\tau_*$ multiplies the excess by 2.2 and the flux by **3.2** (figure LS24.2C).
+- The cubic eolian law and the $\frac32$-power fluvial law are the same idea in two fluids: *a threshold in series with a high power of the stress*.
 
 ## 5. Suspended sediment: the Rouse profile
 ### 5.1 The balance
@@ -165,7 +193,9 @@ $$w_sC+\varepsilon\,\frac{dC}{dz}=0.$$
 >
 > $$\frac{dC}{C}=-\frac{w_s}{\kappa u_*}\frac{dz}{z(1-z/H)}=-P\,\Big(\frac1z+\frac1{H-z}\Big)dz\ \Longrightarrow\ \boxed{\frac{C(z)}{C_a}=\Big[\frac{H-z}{z}\cdot\frac a{H-a}\Big]^{P}},$$
 >
-> with $C_a$ the **reference concentration** at the reference height $a$ (say $a=0.05H$). Small $P$: nearly uniform concentration over the depth; $P\sim1$: concentration drops by an order of magnitude to the mid-depth; $P>2.5$: the grains are confined to the lowest few per cent. I confirmed numerically that this profile satisfies $w_sC+\varepsilon C'=0$ to $<0.5\%$ (script).
+> - with $C_a$ the **reference concentration** at the reference height $a$ (say $a=0.05H$).
+> - Small $P$: nearly uniform concentration over the depth; $P\sim1$: concentration drops by an order of magnitude to the mid-depth; $P>2.5$: the grains are confined to the lowest few per cent.
+> - I confirmed numerically that this profile satisfies $w_sC+\varepsilon C'=0$ to $<0.5\%$ (script).
 
 | $D$ | $w_s$ | $P$ | $C(0.5H)/C_a$ |
 |---|---|---|---|
@@ -178,7 +208,9 @@ $$w_sC+\varepsilon\,\frac{dC}{dz}=0.$$
 ($H=3$ m, $S=10^{-3}$, $u_*=0.172$ m/s, $a=0.05H$.) A stream that is brown with silt (0.05–0.1 mm) is nearly uniformly brown; the same stream carries 1 mm sand only in the lowest few decimetres. For the *flux*, multiply the concentration by the velocity (log law) and integrate: for $P=0.5$ the flux-weighted mean concentration is $24\%$ of the reference value.
 
 ### 5.2 What it says about rivers
-Two results connect back to earlier chapters. **(1) Overbank deposition** ([[LS22 Floods Planform and River Profiles]] §2): water decanted from the *top* of the flow carries only the fine grains (low $C/C_a$ at height), and on the floodplain $u_*$ drops, $P$ rises and what is left falls out coarsest first. **(2) Sediment rating curves**: since $C_a$ itself rises steeply with $\tau_b$ (the near-bed entrainment), the suspended load grows with a high power of discharge ($Q_s\propto Q^{2}$–$Q^{3}$), the $j$ of the effective-discharge calculation.
+- Two results connect back to earlier chapters.
+- **(1) Overbank deposition** ([[LS22 Floods Planform and River Profiles]] §2): water decanted from the *top* of the flow carries only the fine grains (low $C/C_a$ at height), and on the floodplain $u_*$ drops, $P$ rises and what is left falls out coarsest first.
+- **(2) Sediment rating curves**: since $C_a$ itself rises steeply with $\tau_b$ (the near-bed entrainment), the suspended load grows with a high power of discharge ($Q_s\propto Q^{2}$–$Q^{3}$), the $j$ of the effective-discharge calculation.
 
 ![[fig_ls24_suspension.png]]
 *Figure LS24.2. A: Rouse profiles for $P=0.1,\,0.5,\,1,\,2.5,\,5$ ($a=0.05H$). B: the mode map in the ($D$, $u_*$) plane for water: black line = threshold of motion, shaded regions bedload ($P>2.5$), mixed and full suspension ($P<0.8$). C: Meyer-Peter–Müller bedload against $\tau_*/\tau_{*c}$ compared with a linear law with the same start.*
@@ -187,7 +219,9 @@ Two results connect back to earlier chapters. **(1) Overbank deposition** ([[LS2
 A transport law is useless without the *distribution* of flows; this is the magnitude–frequency argument of LS22 §1 in the eolian setting. A&A (pp.466–468) work it for sand dunes: the saltation system adjusts in $\sim2$ s, so ideally one needs wind data at 2 s resolution (about $3\times10^{7}$ time steps a year); more practically, take the *probability distribution of wind speeds* from a nearby station and **sum the transport law over the bins**.
 
 > [!example] 🧮 Worked example: when does the wind move the sand?
-> Let the shear velocity be lognormal with median $0.15$ m/s and $\sigma_{\ln}=0.5$ (a moderately windy site) and the threshold $u_{*t}=0.20$ m/s, with the Kawamura flux. The wind exceeds threshold only **28 %** of the time, but the *load* integrand peaks at $u_*=0.36$ m/s, **1.8 times the threshold**, a speed exceeded only **3.9 %** of the time; and **90 % of the annual transport happens at $u_*<0.67$ m/s**. Both the threshold (it removes the commonest winds) and the cubic law (it magnifies the strongest) push the effective wind to the upper tail: the same lesson as the flood of LS22 §1.1, and the reason the distribution of *gusts* and storms matters more than the mean wind.
+> - Let the shear velocity be lognormal with median $0.15$ m/s and $\sigma_{\ln}=0.5$ (a moderately windy site) and the threshold $u_{*t}=0.20$ m/s, with the Kawamura flux.
+> - The wind exceeds threshold only **28 %** of the time, but the *load* integrand peaks at $u_*=0.36$ m/s, **1.8 times the threshold**, a speed exceeded only **3.9 %** of the time; and **90 % of the annual transport happens at $u_*<0.67$ m/s**.
+> - Both the threshold (it removes the commonest winds) and the cubic law (it magnifies the strongest) push the effective wind to the upper tail: the same lesson as the flood of LS22 §1.1, and the reason the distribution of *gusts* and storms matters more than the mean wind.
 
 ## 7. A first look at bedforms: dune migration
 Sediment continuity ($\partial_th=-\rho_b^{-1}\partial_xq$) with a flux that depends on the local flow makes flat beds unstable to **ripples and dunes** (LS17 and A&A Ch. 15). A dune of height $h$ that translates without changing shape at speed $c$ moves the mass $\rho_bh\,c$ per unit width per unit time past its crest, and this must equal the flux at the crest:
@@ -198,7 +232,9 @@ $$\boxed{c=\frac{q_{crest}}{\rho_b\,h}}.$$
 
 ## 8. Worked examples
 > [!example] 🧮 Example 1: can this flow move the bed?
-> A river with $S=0.003$ and depth $H=1.2$ m has $\tau_b=\rho gHS=35$ Pa. A Shields number $\tau_{*c}=0.045$ gives the largest grain moved: $D=\tau_b/[\tau_{*c}(\rho_s-\rho)g]=35/(0.045\times1650\times9.81)=0.048$ m, **48 mm gravel**. Cobbles of 150 mm stay put, so the bed in this reach, if it is armoured with cobbles, moves only in floods.
+> - A river with $S=0.003$ and depth $H=1.2$ m has $\tau_b=\rho gHS=35$ Pa.
+> - A Shields number $\tau_{*c}=0.045$ gives the largest grain moved: $D=\tau_b/[\tau_{*c}(\rho_s-\rho)g]=35/(0.045\times1650\times9.81)=0.048$ m, **48 mm gravel**.
+> - Cobbles of 150 mm stay put, so the bed in this reach, if it is armoured with cobbles, moves only in floods.
 
 > [!example] 🧮 Example 2: which sand travels in suspension?
 > $H=3$ m, $S=10^{-3}$: $u_*=0.172$ m/s, $\kappa u_*=0.069$ m/s. A grain with $w_s<0.8\times0.069=0.055$ m/s ($D\lesssim0.4$ mm) is fully suspended, one with $w_s>2.5\times0.069=0.17$ m/s ($D\gtrsim1.5$ mm) is bedload. In a flood with $u_*=0.34$ m/s the limits double: sand up to $\sim0.8$ mm is then fully suspended.

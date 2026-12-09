@@ -18,7 +18,10 @@ tags: [subject/probability, type/chapter, taught, extra/book, extra/beyond, src/
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!warning] Scope of this chapter
-> **Added 2026-10-29.** The instructor posted **Homework 4** ([[hw4.pdf]], one page: three handwritten questions and, as Q4, the two-dice MGF question carried over from Homework 3). It is the first source in the folder that treats **two continuous random variables at once**: the convolution formula $f_{X+Y}(z)=\int f_X(x)f_Y(z-x)\,\mathrm dx$ is quoted on the sheet, and the questions use independent normals, the covariance matrix and the bound $|\rho|\le1$. No earlier chapter covers joint densities, convolution or covariance for continuous variables ([[PR04 Joint Distributions Expectation and Variance]] is discrete, [[PR05 Continuous Random Variables]] and [[PR06 Moments Generating Functions and Limit Theorems]] treat one variable at a time), so this chapter supplies that background and then solves the four questions. **There is still no lecture note** for the joint-density part (🟡): *ask the instructor* whether joint densities beyond the formula on the sheet are examinable.
+> - **Added 2026-10-29.** The instructor posted **Homework 4** ([[hw4.pdf]], one page: three handwritten questions and, as Q4, the two-dice MGF question carried over from Homework 3).
+> - It is the first source in the folder that treats **two continuous random variables at once**: the convolution formula $f_{X+Y}(z)=\int f_X(x)f_Y(z-x)\,\mathrm dx$ is quoted on the sheet, and the questions use independent normals, the covariance matrix and the bound $|\rho|\le1$.
+> - No earlier chapter covers joint densities, convolution or covariance for continuous variables ([[PR04 Joint Distributions Expectation and Variance]] is discrete, [[PR05 Continuous Random Variables]] and [[PR06 Moments Generating Functions and Limit Theorems]] treat one variable at a time), so this chapter supplies that background and then solves the four questions.
+> - **There is still no lecture note** for the joint-density part (🟡): *ask the instructor* whether joint densities beyond the formula on the sheet are examinable.
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
 > 🟢 **Taught (Homework 4, [[hw4.pdf#page=1|the sheet]])**
@@ -67,7 +70,9 @@ flowchart LR
 > - **Two-dimensional LOTUS:** $E[g(X,Y)]=\iint g(x,y)f(x,y)\,\mathrm dx\,\mathrm dy$. If $X,Y$ are independent, $E[g(X)h(Y)]=E[g(X)]E[h(Y)]$, so $\mathrm{Cov}(X,Y)=E[XY]-E[X]E[Y]=0$.
 
 > [!example] 🔵 Uncorrelated but not independent: the uniform disc
-> Let $(X,Y)$ be uniform on the unit disc, $f=\frac1\pi$ on $x^2+y^2\le1$. By symmetry $x\mapsto-x$, $E[X]=0$ and $E[XY]=0$, so $\mathrm{Cov}(X,Y)=0$. But $f_X(x)=\frac2\pi\sqrt{1-x^2}$ and the joint density is **not** the product: at $(0.9,0.9)$ it is $0$ while $f_Xf_Y=0.0770$; and $P[|X|>0.8,|Y|>0.8]=0$ (since $0.64+0.64>1$) whereas $P[|X|>0.8]^2=0.1041^2=0.0108$. A support that is not a rectangle already rules out independence, and $\rho(X^2,Y^2)=-\tfrac13$ shows the dependence is real (simulation $-0.333$).
+> - Let $(X,Y)$ be uniform on the unit disc, $f=\frac1\pi$ on $x^2+y^2\le1$. By symmetry $x\mapsto-x$, $E[X]=0$ and $E[XY]=0$, so $\mathrm{Cov}(X,Y)=0$.
+> - But $f_X(x)=\frac2\pi\sqrt{1-x^2}$ and the joint density is **not** the product: at $(0.9,0.9)$ it is $0$ while $f_Xf_Y=0.0770$; and $P[|X|>0.8,|Y|>0.8]=0$ (since $0.64+0.64>1$) whereas $P[|X|>0.8]^2=0.1041^2=0.0108$.
+> - A support that is not a rectangle already rules out independence, and $\rho(X^2,Y^2)=-\tfrac13$ shows the dependence is real (simulation $-0.333$).
 
 ## 2. The convolution formula #quiz/pr-hw4
 <span class="scope-taught">taught</span> *the formula is quoted on [[hw4.pdf#page=1|Homework 4]]* · <span class="scope-extra-book">extra · book</span> *derivation: Ross §6.3*
@@ -111,7 +116,9 @@ flowchart LR
 > That is the $N(\mu_1+\mu_2,\ \sigma_1^2+\sigma_2^2)$ density. **Check:** for $\mu=(1,-0.5)$, $\sigma=(2,1.5)$ the numerical convolution and the formula agree to eight digits at $z=-2,0.3,1.7,4$ (e.g. $0.14221301$ at $z=1.7$); the exponent identity was also verified symbolically.
 
 > [!connection] Same theorem, two proofs
-> PR06 §4 proved this with MGFs: $\exp(\mu_1t+\tfrac12\sigma_1^2t^2)\exp(\mu_2t+\tfrac12\sigma_2^2t^2)$ is the MGF of the claimed normal, and the MGF determines the law. The convolution proof above is self-contained. By induction $\sum_{i=1}^nX_i\sim N(\sum\mu_i,\sum\sigma_i^2)$ for independent normals, and with the scaling rule $aX\sim N(a\mu,a^2\sigma^2)$ the **sample mean** of $n$ iid $N(\mu,\sigma^2)$ variables is exactly $N(\mu,\sigma^2/n)$ (Practice 12).
+> - PR06 §4 proved this with MGFs: $\exp(\mu_1t+\tfrac12\sigma_1^2t^2)\exp(\mu_2t+\tfrac12\sigma_2^2t^2)$ is the MGF of the claimed normal, and the MGF determines the law.
+> - The convolution proof above is self-contained.
+> - By induction $\sum_{i=1}^nX_i\sim N(\sum\mu_i,\sum\sigma_i^2)$ for independent normals, and with the scaling rule $aX\sim N(a\mu,a^2\sigma^2)$ the **sample mean** of $n$ iid $N(\mu,\sigma^2)$ variables is exactly $N(\mu,\sigma^2/n)$ (Practice 12).
 
 > [!example] 🔵 The Cauchy law does not behave this way
 > Two independent standard Cauchy variables have $f_{X+Y}(0)=\int\frac1{\pi^2(1+x^2)^2}\mathrm dx=\frac1{2\pi}=0.1592$, which is the density at $0$ of a **Cauchy with scale $2$**: the sum is $2\times$ a standard Cauchy (the Cauchy family is closed under convolution with scales adding; checked here at $z=0$), so $\tfrac12(X+Y)$ is again standard Cauchy. Averaging does not narrow the law, which is why the law of large numbers fails (PR06 §5).
@@ -125,7 +132,9 @@ flowchart LR
 > [!example] Q2(b) $X,Y\sim N(0,1)$ independent $\Rightarrow E|X-Y|=\dfrac2{\sqrt\pi}$
 > $X$ and $-Y$ are independent (functions of independent variables) and $-Y\sim N(0,1)$ by (a). By Q1, $X-Y=X+(-Y)\sim N(0,1+1)=N(0,2)$, so $X-Y=\sqrt2\,Z$ with $Z\sim N(0,1)$ and
 > $$E|X-Y|=\sqrt2\,E|Z|=\sqrt2\cdot\sqrt{\frac2\pi}=\frac2{\sqrt\pi}=1.1284,$$
-> using the sheet's hint $E[\text{folded Gaussian}]=\sqrt{2/\pi}$ (PR05 §5: $2\int_0^\infty z\varphi(z)\mathrm dz=2\varphi(0)$). Simulation with $10^7$ pairs gives $1.12833$. 🔵 Also $E[(X-Y)^2]=2$, so $\mathrm{Var}|X-Y|=2-\dfrac4\pi=0.7268$ (simulation $0.7265$). In general for independent $N(\mu_1,\sigma_1^2)$, $N(\mu_2,\sigma_2^2)$ with equal means $E|X-Y|=\sqrt{\tfrac2\pi}\sqrt{\sigma_1^2+\sigma_2^2}$.
+> - using the sheet's hint $E[\text{folded Gaussian}]=\sqrt{2/\pi}$ (PR05 §5: $2\int_0^\infty z\varphi(z)\mathrm dz=2\varphi(0)$).
+> - Simulation with $10^7$ pairs gives $1.12833$. 🔵 Also $E[(X-Y)^2]=2$, so $\mathrm{Var}|X-Y|=2-\dfrac4\pi=0.7268$ (simulation $0.7265$).
+> - In general for independent $N(\mu_1,\sigma_1^2)$, $N(\mu_2,\sigma_2^2)$ with equal means $E|X-Y|=\sqrt{\tfrac2\pi}\sqrt{\sigma_1^2+\sigma_2^2}$.
 
 ![[fig_pr07_sums.png]]
 *Figure PR7.1. A: the integrand $f_X(x)f_Y(z-x)$ of the convolution for $X\sim N(1,4)$, $Y\sim N(-0.5,2.25)$ at $z=2$; its area is the density $f_{X+Y}(2)=0.1333$ of $N(0.5,6.25)$. B: the parabola $\mathrm{Var}(X+tY)=1+2\rho t+t^2$ (unit variances) is nonnegative for every $t$ only if $|\rho|\le1$; it touches $0$ at $t=-1$ when $\rho=1$ (§5). C: $|X-Y|$ for iid standard normals follows the folded $N(0,2)$ with mean $2/\sqrt\pi$.*
@@ -152,10 +161,14 @@ flowchart LR
 > Equivalently the minimum over $t$, at $t^*=-\mathrm{Cov}/\mathrm{Var}Y$, equals $\mathrm{Var}X\,(1-\rho^2)\ge0$. **Numbers:** $\mathrm{Var}X=2$, $\mathrm{Var}Y=3$, $\mathrm{Cov}=1.2$ give discriminant$/4=1.44-6=-4.56<0$, $t^*=-0.4$, minimum $1.52=2(1-0.24)$, $\rho=0.490$.
 
 > [!key] 🔵 The equality case
-> $|\rho|=1$ iff the minimum is $0$, i.e. $\mathrm{Var}(X+t^*Y)=0$, i.e. $X+t^*Y$ is **constant with probability 1**: $X$ and $Y$ are exactly **linearly related**, $Y=aX+b$, and $\rho=\mathrm{sign}(a)$ (simulation: $Y=2X+1$ gives $1.0000$, $Y=-3X$ gives $-1.0000$). Under an affine change $X\mapsto aX+b$, $Y\mapsto cY+d$ the correlation is unchanged up to the sign of $ac$: $\rho$ measures **linear** association only. This is the **Cauchy–Schwarz inequality** [[Cauchy-Schwarz Inequality]] for the mean-zero variables $X-\mu_X$ and $Y-\mu_Y$: $(E[UV])^2\le E[U^2]E[V^2]$.
+> - $|\rho|=1$ iff the minimum is $0$, i.e. $\mathrm{Var}(X+t^*Y)=0$, i.e. $X+t^*Y$ is **constant with probability 1**: $X$ and $Y$ are exactly **linearly related**, $Y=aX+b$, and $\rho=\mathrm{sign}(a)$ (simulation: $Y=2X+1$ gives $1.0000$, $Y=-3X$ gives $-1.0000$).
+> - Under an affine change $X\mapsto aX+b$, $Y\mapsto cY+d$ the correlation is unchanged up to the sign of $ac$: $\rho$ measures **linear** association only.
+> - This is the **Cauchy–Schwarz inequality** [[Cauchy-Schwarz Inequality]] for the mean-zero variables $X-\mu_X$ and $Y-\mu_Y$: $(E[UV])^2\le E[U^2]E[V^2]$.
 
 > [!pitfall] Correlation zero is not independence
-> $\rho=0$ only says there is **no linear** dependence. $X\sim N(0,1)$ and $X^2$ have $\mathrm{Cov}=E[X^3]-E[X]E[X^2]=0$ (simulation $\rho=0.006$) yet $X^2$ is a function of $X$; the uniform disc (§1) is another example. The converse holds in one important case: for **jointly normal** variables zero correlation does imply independence (not proved here).
+> - $\rho=0$ only says there is **no linear** dependence.
+> - $X\sim N(0,1)$ and $X^2$ have $\mathrm{Cov}=E[X^3]-E[X]E[X^2]=0$ (simulation $\rho=0.006$) yet $X^2$ is a function of $X$; the uniform disc (§1) is another example.
+> - The converse holds in one important case: for **jointly normal** variables zero correlation does imply independence (not proved here).
 
 ## 6. Homework 4, Q4: the two dice, as a convolution #quiz/pr-hw4
 <span class="scope-taught">taught</span> *[[hw4.pdf#page=1|Homework 4 Q4]] = Homework 3 Q4; solved in [[PR06 Moments Generating Functions and Limit Theorems]] §3.3*

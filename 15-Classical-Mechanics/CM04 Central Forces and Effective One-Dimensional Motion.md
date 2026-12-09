@@ -68,10 +68,14 @@ flowchart LR
 > **4.** formally identical to the Lagrangian of **one** particle of mass $m$ in an external field $U(r)$ symmetric about a fixed origin. Solve for $\mathbf r(t)$, then $\mathbf r_1,\mathbf r_2$ follow from (13.2). (The motion of the centre of mass itself is uniform, CM03 §6.) LL's problem generalises: for one particle of mass $M$ and $n$ particles of equal mass $m$ one eliminates the centre of mass using $\mu=M+nm$ and relative vectors $\mathbf r_a=\mathbf R_a-\mathbf R$.
 
 > [!example] Worked example 1: Earth and Moon
-> $m_1=5.972\times10^{24}$ kg, $m_2=7.348\times10^{22}$ kg, separation $3.844\times10^8$ m (standard constants, mine). The reduced mass is $7.259\times10^{22}$ kg (slightly less than the Moon's mass) and the centre of mass lies $r_1=m_2d/(m_1+m_2)=4.67\times10^6$ m from the Earth's centre, **inside** the Earth (radius $6.37\times10^6$ m). Both bodies orbit that point.
+> - $m_1=5.972\times10^{24}$ kg, $m_2=7.348\times10^{22}$ kg, separation $3.844\times10^8$ m (standard constants, mine).
+> - The reduced mass is $7.259\times10^{22}$ kg (slightly less than the Moon's mass) and the centre of mass lies $r_1=m_2d/(m_1+m_2)=4.67\times10^6$ m from the Earth's centre, **inside** the Earth (radius $6.37\times10^6$ m).
+> - Both bodies orbit that point.
 
 ## 2. Motion in a central field (LL §14)
-Since $U=U(r)$ the force $\mathbf F=-U'(r)\mathbf r/r$ is directed along the radius vector. The angular momentum $\mathbf M=\mathbf r\times\mathbf p$ is conserved (CM03 §5) and is perpendicular to $\mathbf r$, so the radius vector stays in the plane perpendicular to $\mathbf M$: **the orbit is planar**. In polar coordinates $(r,\phi)$ in that plane
+- Since $U=U(r)$ the force $\mathbf F=-U'(r)\mathbf r/r$ is directed along the radius vector.
+- The angular momentum $\mathbf M=\mathbf r\times\mathbf p$ is conserved (CM03 §5) and is perpendicular to $\mathbf r$, so the radius vector stays in the plane perpendicular to $\mathbf M$: **the orbit is planar**.
+- In polar coordinates $(r,\phi)$ in that plane
 
 $$L=\tfrac12m\bigl(\dot r^2+r^2\dot\phi^2\bigr)-U(r)\qquad(14.1),$$
 
@@ -87,7 +91,10 @@ Geometrically $\tfrac12r^2\dot\phi\,\mathrm dt$ is the area swept by the radius 
 >
 > $$E=\tfrac12m\dot r^2+\frac{M^2}{2mr^2}+U(r)=\tfrac12m\dot r^2+U_{\mathrm{eff}}(r),\quad U_{\mathrm{eff}}=U(r)+\frac{M^2}{2mr^2}\qquad(14.4),(14.8).$$
 >
-> **2.** The term $M^2/2mr^2$ is the **centrifugal energy**. The radial motion is one-dimensional motion in $U_{\mathrm{eff}}$ (LL §11: motion is possible only where $U_{\mathrm{eff}}<E$, with turning points where $U_{\mathrm{eff}}=E$; bounded by two turning points it is *finite* and oscillatory, bounded on one side or none it is *infinite*). Integrating:
+> **2.** The term $M^2/2mr^2$ is the **centrifugal energy**.
+>
+> - The radial motion is one-dimensional motion in $U_{\mathrm{eff}}$ (LL §11: motion is possible only where $U_{\mathrm{eff}}<E$, with turning points where $U_{\mathrm{eff}}=E$; bounded by two turning points it is *finite* and oscillatory, bounded on one side or none it is *infinite*).
+> - Integrating:
 >
 > $$t=\int\frac{\mathrm dr}{\sqrt{\tfrac2m\bigl[E-U(r)\bigr]-\tfrac{M^2}{m^2r^2}}}+\text{const}\quad(14.6),\qquad\phi=\int\frac{M\,\mathrm dr/r^2}{\sqrt{2m[E-U(r)]-M^2/r^2}}+\text{const}\quad(14.7).$$
 >
@@ -101,20 +108,33 @@ For a finite motion between $r_{\min}$ and $r_{\max}$ the radius vector turns th
 
 $$\Delta\phi=2\int_{r_{\min}}^{r_{\max}}\frac{M\,\mathrm dr/r^2}{\sqrt{2m(E-U)-M^2/r^2}}\qquad(14.10)$$
 
-in one radial oscillation. The orbit closes if $\Delta\phi=2\pi m'/n'$ with integers ($m'$ revolutions in $n'$ radial periods). LL: this is exceptional; for an arbitrary $U$ the orbit fills the annulus $r_{\min}\le r\le r_{\max}$ in infinite time. **Only two central fields have all finite orbits closed: $U\propto1/r$ and $U\propto r^2$** (the space oscillator).
+- in one radial oscillation. The orbit closes if $\Delta\phi=2\pi m'/n'$ with integers ($m'$ revolutions in $n'$ radial periods).
+- LL: this is exceptional; for an arbitrary $U$ the orbit fills the annulus $r_{\min}\le r\le r_{\max}$ in infinite time.
+- **Only two central fields have all finite orbits closed: $U\propto1/r$ and $U\propto r^2$** (the space oscillator).
 
 ### 2.3 Falling to the centre
 The centrifugal barrier usually prevents reaching $r=0$ even in an attractive field. From $\tfrac12m\dot r^2=E-U-M^2/2mr^2\ge0$, $r\to0$ is possible only if $[r^2U(r)]_{r\to0}<-M^2/2m$ (14.11): $U\to-\infty$ either as $-\alpha/r^2$ with $\alpha>M^2/2m$, or faster than $-1/r^2$.
 
 > [!example] Worked example 2: plunge or bounce (🔵)
-> $U=-\alpha/r^2$, $m=1$, $M=1$: the threshold is $\alpha=M^2/2m=0.5$. Starting at rest in $r$ at $r=1.5$: for $\alpha=0.4$ the centrifugal term wins, $\ddot r>0$ and the particle moves outward (minimum $r=1.5$); for $\alpha=0.6$ it reaches $r=10^{-3}$ at $t=5.03$ and keeps falling.
+> $U=-\alpha/r^2$, $m=1$, $M=1$: the threshold is
+>
+> $$
+> \begin{aligned}
+> \alpha&=M^2/2m\\
+> &=0.5
+> \end{aligned}.
+> $$
+>
+> Starting at rest in $r$ at $r=1.5$: for $\alpha=0.4$ the centrifugal term wins, $\ddot r>0$ and the particle moves outward (minimum $r=1.5$); for $\alpha=0.6$ it reaches $r=10^{-3}$ at $t=5.03$ and keeps falling.
 
 ## 3. Circular orbits and stability (🟡)
 A circular orbit sits at an extremum of $U_{\mathrm{eff}}$. For a central force $f(r)$ (negative = attractive) Goldstein §3.6 gives
 
 $$f(r_0)=-\frac{l^2}{mr_0^3}\ (3.40),\qquad E=V(r_0)+\frac{l^2}{2mr_0^2}\ (3.41)\quad(l=\text{angular momentum}),$$
 
-so a circular orbit at any radius exists for any *attractive* force, with the angular momentum fixed by (3.40). It is **stable** if the extremum is a minimum of $V'$ (here $V'$ means the effective potential), i.e. (3.42)-(3.43) $\dfrac{\mathrm d f}{\mathrm dr}\Big|_{r_0}<-\dfrac{3f(r_0)}{r_0}$, equivalently $\dfrac{\mathrm d\ln f}{\mathrm d\ln r}>-3$. For a power law $f=-kr^n$ ($k>0$) this reads
+- so a circular orbit at any radius exists for any *attractive* force, with the angular momentum fixed by (3.40).
+- It is **stable** if the extremum is a minimum of $V'$ (here $V'$ means the effective potential), i.e. (3.42)-(3.43) $\dfrac{\mathrm d f}{\mathrm dr}\Big|_{r_0}<-\dfrac{3f(r_0)}{r_0}$, equivalently $\dfrac{\mathrm d\ln f}{\mathrm d\ln r}>-3$.
+- For a power law $f=-kr^n$ ($k>0$) this reads
 
 $$\boxed{n>-3}\qquad(3.44):$$
 
@@ -122,10 +142,14 @@ attractive forces falling off more slowly than $1/r^3$ (potentials more slowly t
 
 $$\beta^2=3+\frac{\mathrm d\ln f}{\mathrm d\ln r}\Big|_{r_0}\qquad(3.46).$$
 
-As the radius vector sweeps around the plane, $u$ goes through $\beta$ oscillations, so the radial period corresponds to an angle $2\pi/\beta$ (the apsidal angle is $\pi/\beta$). If $\beta$ is rational the perturbed orbit closes; since $\beta$ can only take discrete rational values, closure at *all* radii requires $\beta$ constant: $\mathrm d\ln f/\mathrm d\ln r=\beta^2-3$, a power law $f\propto r^{\beta^2-3}$. The two cases LL names are $\beta=1$ ($f\propto r^{-2}$, Kepler/Coulomb) and $\beta=2$ ($f\propto r$, the harmonic oscillator).
+- As the radius vector sweeps around the plane, $u$ goes through $\beta$ oscillations, so the radial period corresponds to an angle $2\pi/\beta$ (the apsidal angle is $\pi/\beta$).
+- If $\beta$ is rational the perturbed orbit closes; since $\beta$ can only take discrete rational values, closure at *all* radii requires $\beta$ constant: $\mathrm d\ln f/\mathrm d\ln r=\beta^2-3$, a power law $f\propto r^{\beta^2-3}$.
+- The two cases LL names are $\beta=1$ ($f\propto r^{-2}$, Kepler/Coulomb) and $\beta=2$ ($f\propto r$, the harmonic oscillator).
 
 > [!example] Worked example 3: a nearly Newtonian force law (🔵)
-> $f=-r^{-2.1}$ ($m=k=1$): $n=-2.1>-3$ so circular orbits are stable; $\beta^2=3+n=0.9$, $\beta=0.9487$. A slightly eccentric orbit (start $r=1$, tangential speed $1.02\times$ circular) has successive pericentres separated by $2\pi/\beta=6.6231$ rad (integration gives $6.6231,\ 6.6236,\ 6.6231$), i.e. the perihelion **advances** by $2\pi(1/\beta-1)=0.340$ rad $=19.5^\circ$ per orbit (panel C). A force law *exactly* $1/r^2$ gives $\beta=1$ and no advance; any deviation produces a rosette.
+> - $f=-r^{-2.1}$ ($m=k=1$): $n=-2.1>-3$ so circular orbits are stable; $\beta^2=3+n=0.9$, $\beta=0.9487$.
+> - A slightly eccentric orbit (start $r=1$, tangential speed $1.02\times$ circular) has successive pericentres separated by $2\pi/\beta=6.6231$ rad (integration gives $6.6231,\ 6.6236,\ 6.6231$), i.e. the perihelion **advances** by $2\pi(1/\beta-1)=0.340$ rad $=19.5^\circ$ per orbit (panel C).
+> - A force law *exactly* $1/r^2$ gives $\beta=1$ and no advance; any deviation produces a rosette.
 
 > [!example] Worked example · A second-derivative test for circular-orbit stability
 > <span class="scope-extra-beyond">extra · beyond</span>
@@ -145,7 +169,9 @@ As the radius vector sweeps around the plane, $u$ goes through $\beta$ oscillati
 >
 > $$U_{\mathrm{eff}}=-\frac\alpha r+\frac{M^2}{2mr^2}\qquad(15.2)$$
 >
-> **2.** tends to $+\infty$ as $r\to0$, to $0^-$ as $r\to\infty$, with a minimum $U_{\mathrm{eff,min}}=-m\alpha^2/2M^2$ at $r=M^2/m\alpha$ (15.3). The motion is finite for $E<0$ and infinite for $E>0$ (panel A). Inserting $U=-\alpha/r$ in (14.7) and integrating, with the origin of $\phi$ at the perihelion,
+> **2.** tends to $+\infty$ as $r\to0$, to $0^-$ as $r\to\infty$, with a minimum $U_{\mathrm{eff,min}}=-m\alpha^2/2M^2$ at $r=M^2/m\alpha$ (15.3).
+>
+> - The motion is finite for $E<0$ and infinite for $E>0$ (panel A). Inserting $U=-\alpha/r$ in (14.7) and integrating, with the origin of $\phi$ at the perihelion,
 >
 > $$\frac pr=1+e\cos\phi,\qquad p=\frac{M^2}{m\alpha},\qquad e=\sqrt{1+\frac{2EM^2}{m\alpha^2}}\qquad(15.4)\text{-}(15.5):$$
 >
@@ -173,7 +199,9 @@ As the radius vector sweeps around the plane, $u$ goes through $\beta$ oscillati
 > **3.** also depending only on the energy: $T^2\propto a^3$, **Kepler's third law** (LL notes it was already derived in §10 by similarity).
 
 ### 4.3 Hyperbola, parabola, repulsion
-For $E>0$ the path is a hyperbola with the origin at the internal focus, $r_{\min}=p/(e+1)=a(e-1)$ with $a=p/(e^2-1)=\alpha/2E$ (15.9). A **repulsive** field $U=\alpha/r$ gives $U_{\mathrm{eff}}$ decreasing monotonically from $+\infty$ to $0$, so $E>0$ always and the path is a hyperbola $p/r=-1+e\cos\phi$ with the centre of force at the *external* focus, $r_{\min}=a(e+1)$ (15.13)-(15.15). For the parabola $E=0$ (🔵, my derivation): $p/r=1+\cos\phi$ gives $r=\tfrac12p(1+\eta^2)$ with $\eta=\tan(\phi/2)$, and $\mathrm dt=(mr^2/M)\,\mathrm d\phi$ with $M=\sqrt{m\alpha p}$ integrates to $t=\tfrac12\sqrt{mp^3/\alpha}\,(\eta+\tfrac13\eta^3)$.
+- For $E>0$ the path is a hyperbola with the origin at the internal focus, $r_{\min}=p/(e+1)=a(e-1)$ with $a=p/(e^2-1)=\alpha/2E$ (15.9).
+- A **repulsive** field $U=\alpha/r$ gives $U_{\mathrm{eff}}$ decreasing monotonically from $+\infty$ to $0$, so $E>0$ always and the path is a hyperbola $p/r=-1+e\cos\phi$ with the centre of force at the *external* focus, $r_{\min}=a(e+1)$ (15.13)-(15.15).
+- For the parabola $E=0$ (🔵, my derivation): $p/r=1+\cos\phi$ gives $r=\tfrac12p(1+\eta^2)$ with $\eta=\tan(\phi/2)$, and $\mathrm dt=(mr^2/M)\,\mathrm d\phi$ with $M=\sqrt{m\alpha p}$ integrates to $t=\tfrac12\sqrt{mp^3/\alpha}\,(\eta+\tfrac13\eta^3)$.
 
 ### 4.4 Time dependence
 For the ellipse the substitution $r-a=-ae\cos\xi$ in (14.6) gives (LL (15.10)-(15.11))
@@ -182,7 +210,8 @@ $$r=a(1-e\cos\xi),\qquad t=\sqrt{\frac{ma^3}{\alpha}}\,(\xi-e\sin\xi),$$
 
 $$x=a(\cos\xi-e),\qquad y=a\sqrt{1-e^2}\,\sin\xi,$$
 
-with $x,y$ along the major and minor axes measured from the centre of the ellipse; $\xi:0\to2\pi$ is one revolution. With $2\pi t/T=\xi-e\sin\xi$ this is **Kepler's equation**. For the hyperbola, $r=a(e\cosh\xi-1)$, $t=\sqrt{ma^3/\alpha}(e\sinh\xi-\xi)$ (LL (15.12)).
+- with $x,y$ along the major and minor axes measured from the centre of the ellipse; $\xi:0\to2\pi$ is one revolution.
+- With $2\pi t/T=\xi-e\sin\xi$ this is **Kepler's equation**. For the hyperbola, $r=a(e\cosh\xi-1)$, $t=\sqrt{ma^3/\alpha}(e\sinh\xi-\xi)$ (LL (15.12)).
 
 ### 4.5 The Runge-Lenz vector (🟡)
 > [!derivation] Derivation · The Runge-Lenz vector (🟡)
@@ -190,13 +219,27 @@ with $x,y$ along the major and minor axes measured from the centre of the ellips
 >
 > $$\mathbf A=\mathbf v\times\mathbf M-\alpha\,\frac{\mathbf r}{r},\qquad\mathbf M=m\mathbf r\times\mathbf v\qquad(15.17).$$
 >
-> **2.** (The sign in front of $\alpha\mathbf r/r$ is not legible in the scan's text layer; I fixed it by differentiating, below, and confirmed it numerically in Worked example 4.) *Proof (LL's argument):* $\mathrm d(\mathbf v\times\mathbf M)/\mathrm dt=\dot{\mathbf v}\times\mathbf M$ and with $m\dot{\mathbf v}=-\alpha\mathbf r/r^3$, $\mathbf M=m\mathbf r\times\mathbf v$ this equals $-\tfrac{\alpha}{r^3}\,\mathbf r\times(\mathbf r\times\mathbf v)=\alpha\mathbf v/r-\alpha\mathbf r(\mathbf r\!\cdot\!\mathbf v)/r^3$, which is exactly $\mathrm d(\alpha\mathbf r/r)/\mathrm dt$, so $\dot{\mathbf A}=0$. At perihelion $\mathbf v\perp\mathbf r$, $v_pM=M^2/mr_p=\alpha(1+e)$ and $\mathbf v\times\mathbf M$ points along $\hat{\mathbf r}$, so $\mathbf A=\alpha(1+e)\hat{\mathbf r}-\alpha\hat{\mathbf r}=\alpha e\,\hat{\mathbf r}_{\mathrm{peri}}$: LL's statement that it points along the major axis from the focus to the perihelion with magnitude $\alpha e$. It is a one-valued function of the state like $\mathbf M$ and $E$; LL tie its existence to the **degeneracy** of the motion (their §50, not read here): a further integral beyond the usual ones means the radial and angular periods coincide, so the orbit closes and does not precess.
+> **2.** (The sign in front of $\alpha\mathbf r/r$ is not legible in the scan's text layer; I fixed it by differentiating, below, and confirmed it numerically in Worked example 4.) *Proof (LL's argument):* $\mathrm d(\mathbf v\times\mathbf M)/\mathrm dt=\dot{\mathbf v}\times\mathbf M$ and with $m\dot{\mathbf v}=-\alpha\mathbf r/r^3$, $\mathbf M=m\mathbf r\times\mathbf v$ this equals $-\tfrac{\alpha}{r^3}\,\mathbf r\times(\mathbf r\times\mathbf v)=\alpha\mathbf v/r-\alpha\mathbf r(\mathbf r\!\cdot\!\mathbf v)/r^3$, which is exactly $\mathrm d(\alpha\mathbf r/r)/\mathrm dt$, so $\dot{\mathbf A}=0$.
+>
+> - At perihelion $\mathbf v\perp\mathbf r$, $v_pM=M^2/mr_p=\alpha(1+e)$ and $\mathbf v\times\mathbf M$ points along $\hat{\mathbf r}$, so $\mathbf A=\alpha(1+e)\hat{\mathbf r}-\alpha\hat{\mathbf r}=\alpha e\,\hat{\mathbf r}_{\mathrm{peri}}$: LL's statement that it points along the major axis from the focus to the perihelion with magnitude $\alpha e$.
+> - It is a one-valued function of the state like $\mathbf M$ and $E$; LL tie its existence to the **degeneracy** of the motion (their §50, not read here): a further integral beyond the usual ones means the radial and angular periods coincide, so the orbit closes and does not precess.
 
 > [!example] Worked example 4: an ellipse by integration, with every conserved quantity (🔵)
-> Units $m=\alpha=1$, $p=1$, $e=0.5$: $a=1.3333$, $b=1.1547$, $E=-\alpha/2a=-0.375$, $r_{\min}=0.6667$, $r_{\max}=2$, $T=2\pi a^{3/2}=9.6736$. Integrating from perihelion (speed $\sqrt{2(E+1/r_{\min})}$): after one period the position returns to $(0.66666667,0)$; $L_z=1.000000$, $E=-0.375000$, $|\mathbf v\times\mathbf M-\mathbf r/r|=0.500000=\alpha e$, pointing along $+x$ (the perihelion direction), with variations $\le4\times10^{-12}$. Kepler's equation at $t=T/4$: $\xi-0.5\sin\xi=\pi/2$ gives $\xi=2.0210$ and $r=a(1-e\cos\xi)=1.62342$, which equals the integrated $r(T/4)=1.62342$.
+> - Units $m=\alpha=1$, $p=1$, $e=0.5$: $a=1.3333$, $b=1.1547$, $E=-\alpha/2a=-0.375$, $r_{\min}=0.6667$, $r_{\max}=2$,
+>
+>   $$
+>   \begin{aligned}
+>   T&=2\pi a^{3/2}\\
+>   &=9.6736
+>   \end{aligned}.
+>   $$
+> - Integrating from perihelion (speed $\sqrt{2(E+1/r_{\min})}$): after one period the position returns to $(0.66666667,0)$; $L_z=1.000000$, $E=-0.375000$, $|\mathbf v\times\mathbf M-\mathbf r/r|=0.500000=\alpha e$, pointing along $+x$ (the perihelion direction), with variations $\le4\times10^{-12}$.
+> - Kepler's equation at $t=T/4$: $\xi-0.5\sin\xi=\pi/2$ gives $\xi=2.0210$ and $r=a(1-e\cos\xi)=1.62342$, which equals the integrated $r(T/4)=1.62342$.
 
 > [!example] Worked example 5: the Earth's orbit (🔵)
-> $GM_\odot=1.327\times10^{20}$ m³/s², $a=1.496\times10^{11}$ m, $e=0.0167$ (standard values, mine; per unit mass, $\alpha/m=GM_\odot$). $T=2\pi\sqrt{a^3/GM_\odot}=3.1558\times10^7$ s $=365.26$ d ✓. $r_{\min}=1.471\times10^{11}$ m, $r_{\max}=1.521\times10^{11}$ m, $v_p=30.29$ km/s, $v_a=29.29$ km/s; the area law checks: $r_pv_p=r_av_a=4.455\times10^{15}$ m²/s. For Mars ($a=1.524$ AU) $T=a^{3/2}=1.881$ yr.
+> - $GM_\odot=1.327\times10^{20}$ m³/s², $a=1.496\times10^{11}$ m, $e=0.0167$ (standard values, mine; per unit mass, $\alpha/m=GM_\odot$).
+> - $T=2\pi\sqrt{a^3/GM_\odot}=3.1558\times10^7$ s $=365.26$ d ✓.
+> - $r_{\min}=1.471\times10^{11}$ m, $r_{\max}=1.521\times10^{11}$ m, $v_p=30.29$ km/s, $v_a=29.29$ km/s; the area law checks: $r_pv_p=r_av_a=4.455\times10^{15}$ m²/s. For Mars ($a=1.524$ AU) $T=a^{3/2}=1.881$ yr.
 
 ## 5. Mechanical similarity and the virial theorem (🟡)
 > [!derivation] Derivation · Mechanical similarity and the virial theorem (🟡)
@@ -210,7 +253,10 @@ with $x,y$ along the major and minor axes measured from the centre of the ellips
 >
 > $$2\overline T=k\,\overline U.$$
 >
-> **4.** Goldstein §3.4 reaches the same statement in the form $\overline T=-\tfrac12\overline{\sum\mathbf F_i\!\cdot\!\mathbf r_i}$ (3.26), "the virial of Clausius", valid when the motion is periodic or bounded. For $k=-1$: $2\overline T=-\overline U$, so $E=\overline T+\overline U=-\overline T$; for $k=2$: $\overline T=\overline U$. Check with Kepler: $E=-\alpha/2a$ and for a circle $T=\tfrac12m v^2=\alpha/2r$ so $E=-T$ ✓ (Goldstein derives $E=-\alpha/2r_0$ for circular orbits the same way).
+> **4.** Goldstein §3.4 reaches the same statement in the form $\overline T=-\tfrac12\overline{\sum\mathbf F_i\!\cdot\!\mathbf r_i}$ (3.26), "the virial of Clausius", valid when the motion is periodic or bounded.
+>
+> - For $k=-1$: $2\overline T=-\overline U$, so $E=\overline T+\overline U=-\overline T$; for $k=2$: $\overline T=\overline U$.
+> - Check with Kepler: $E=-\alpha/2a$ and for a circle $T=\tfrac12m v^2=\alpha/2r$ so $E=-T$ ✓ (Goldstein derives $E=-\alpha/2r_0$ for circular orbits the same way).
 
 ![[fig_cm04_central.png]]
 
@@ -311,7 +357,8 @@ flowchart TD
 
 > [!question]- P14. Runge-Lenz at perihelion
 > Show $|\mathbf v\times\mathbf M-\alpha\hat{\mathbf r}|=\alpha e$ at perihelion.
-> **Solution.** At perihelion $\mathbf v\perp\mathbf r$, $v_p=M/mr_p$, so $\mathbf v\times\mathbf M=(M^2/mr_p)\hat{\mathbf r}$ (outward). With $r_p=p/(1+e)$ and $p=M^2/m\alpha$: $M^2/mr_p=\alpha(1+e)$. Then $\mathbf A=[\alpha(1+e)-\alpha]\hat{\mathbf r}=\alpha e\,\hat{\mathbf r}$ ✓.
+> - **Solution.** At perihelion $\mathbf v\perp\mathbf r$, $v_p=M/mr_p$, so $\mathbf v\times\mathbf M=(M^2/mr_p)\hat{\mathbf r}$ (outward).
+> - With $r_p=p/(1+e)$ and $p=M^2/m\alpha$: $M^2/mr_p=\alpha(1+e)$. Then $\mathbf A=[\alpha(1+e)-\alpha]\hat{\mathbf r}=\alpha e\,\hat{\mathbf r}$ ✓.
 
 > [!question]- P15. Closed orbits
 > Which central potentials give closed finite orbits for all initial conditions?

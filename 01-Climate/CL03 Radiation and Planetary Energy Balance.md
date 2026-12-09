@@ -18,7 +18,10 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/argh
 <span class="scope-taught">taught · in syllabus</span> <span class="scope-extra-book">extra · book</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!note] Neena 2025 cross-reference (2026-11-13)
-> The 2025 course (Neena) covered this ground too: Neena 2025 **L2** (planetary energy balance) and **Tutorial 1** (`earth-and-climate/climate/lecture-notes-slides/ec2113_neena`, PDFs listed in [[Climate - Course Map]]). This chapter is built from **this year's** Argha/Suhas material, which stays primary here. In the earlier new-source comparison (PROGRESS, 2026-11-07) those lectures were judged to **repeat** this chapter's content; **no Neena-specific content has been added to this chapter** beyond this pointer, and it has **not been re-read line by line** for differences (L2, Tutorial 1). Where a Neena lecture was found to add material, it is added and labelled in the chapter that needed it (for example CL10 §7).
+> - The 2025 course (Neena) covered this ground too: Neena 2025 **L2** (planetary energy balance) and **Tutorial 1** (`earth-and-climate/climate/lecture-notes-slides/ec2113_neena`, PDFs listed in [[Climate - Course Map]]).
+> - This chapter is built from **this year's** Argha/Suhas material, which stays primary here.
+> - In the earlier new-source comparison (PROGRESS, 2026-11-07) those lectures were judged to **repeat** this chapter's content; **no Neena-specific content has been added to this chapter** beyond this pointer, and it has **not been re-read line by line** for differences (L2, Tutorial 1).
+> - Where a Neena lecture was found to add material, it is added and labelled in the chapter that needed it (for example CL10 §7).
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
 > 🟢 **In syllabus (taught)**
@@ -64,7 +67,10 @@ To get the *simplest* model of the global-mean surface temperature $T_s$ take a 
 $$\underbrace{C^*\frac{\mathrm{d}T_s}{\mathrm{d}t}}_{\approx0}=\text{(absorbed solar)}-\text{(emitted thermal)}\ \Rightarrow\ \text{absorbed solar}=\text{emitted thermal}.$$
 
 > [!intuition] The leaky bucket
-> Think of a bucket with a hole. Water pours in at a fixed rate (absorbed sunlight) and leaks out faster when the water is deeper (emission grows with temperature). The level settles where inflow = outflow, **whatever the starting level**: if it is too high it leaks faster than it fills; if too low, the reverse. Temperature plays the role of the water level, and that self-correction is what "stable steady state" will mean in §6 and [[CL04 Feedback and Multiple Steady States]]. The only difference: the planet's "hole" gets bigger as $T^4$.
+> - Think of a bucket with a hole. Water pours in at a fixed rate (absorbed sunlight) and leaks out faster when the water is deeper (emission grows with temperature).
+> - The level settles where inflow = outflow, **whatever the starting level**: if it is too high it leaks faster than it fills; if too low, the reverse.
+> - Temperature plays the role of the water level, and that self-correction is what "stable steady state" will mean in §6 and [[CL04 Feedback and Multiple Steady States]].
+> - The only difference: the planet's "hole" gets bigger as $T^4$.
 
 This is the [[Zero-Dimensional Energy Balance Model]]. To use it we need the two radiation terms.
 
@@ -88,10 +94,14 @@ Read it as a product of three physical factors (the way the slide does): *(numbe
 > - **Short wavelengths:** lots of modes available, but each photon costs $hc/\lambda\gg k_BT$: like paying with a banknote you almost never have. Occupation dies off exponentially ($e^{-hc/\lambda k_BT}$).
 > - **Long wavelengths:** photons are cheap ($\ll k_BT$) but there are few modes per unit wavelength (the $\lambda^{-4}$ factor).
 >
-> The best compromise is a photon that costs about **five** $k_BT$ (the Wien root $x=4.965$). Numbers: at 288 K, $k_BT=0.0248$ eV, and a 10 µm photon has 0.124 eV $=5.0\,k_BT$ ✓; a 0.5 µm visible photon has 2.48 eV $=100\,k_BT$, so the Earth emits visible light with probability $\sim e^{-100}\approx10^{-44}$. That is why Earth is dark in the visible and the Sun (whose $k_BT\approx0.5$ eV) shines there.
+> - The best compromise is a photon that costs about **five** $k_BT$ (the Wien root $x=4.965$).
+> - Numbers: at 288 K, $k_BT=0.0248$ eV, and a 10 µm photon has 0.124 eV $=5.0\,k_BT$ ✓; a 0.5 µm visible photon has 2.48 eV $=100\,k_BT$, so the Earth emits visible light with probability $\sim e^{-100}\approx10^{-44}$.
+> - That is why Earth is dark in the visible and the Sun (whose $k_BT\approx0.5$ eV) shines there.
 
 > [!intuition] Why $T^4$? (a scaling argument, no integral)
-> Raise the temperature and the whole curve slides to shorter wavelength ($\lambda_m\propto1/T$). The peak value is $B(\lambda_m)\propto\lambda_m^{-5}\propto T^{5}$ (from the $\lambda^{-5}$ prefactor), while the width of the bump is proportional to $\lambda_m\propto T^{-1}$. Area = height × width $\propto T^{5}\cdot T^{-1}=T^{4}$. Doubling the temperature therefore multiplies the emission by 16: this steepness is what makes a planet's thermostat work.
+> - Raise the temperature and the whole curve slides to shorter wavelength ($\lambda_m\propto1/T$).
+> - The peak value is $B(\lambda_m)\propto\lambda_m^{-5}\propto T^{5}$ (from the $\lambda^{-5}$ prefactor), while the width of the bump is proportional to $\lambda_m\propto T^{-1}$.
+> - Area = height × width $\propto T^{5}\cdot T^{-1}=T^{4}$. Doubling the temperature therefore multiplies the emission by 16: this steepness is what makes a planet's thermostat work.
 
 > [!derivation] Derivation · Thermal (blackbody) radiation
 > **1.** Integrating over all wavelengths and over the hemisphere above the surface gives the **total emitted flux**
@@ -107,17 +117,23 @@ Read it as a product of three physical factors (the way the slide does): *(numbe
 The Sun ($T\approx5800$ K) peaks in the visible, Earth ($\sim255$–$288$ K) in the thermal infrared, about **20× apart in wavelength**. The two spectra barely overlap, so radiation divides cleanly into **shortwave** (solar, $\lesssim4\ \mu$m) and **longwave** (terrestrial, $\gtrsim4\ \mu$m), each of which can be treated as its own stream and interacts with atmospheric gases in a different way ([[CL07 Optical Properties of the Atmosphere]]).
 
 > [!pitfall] Which "peak"?
-> The $\lambda_mT=2898\ \mu\mathrm{m\,K}$ above is the peak of the spectrum **per unit wavelength**. If you plot energy per *logarithmic* wavelength interval ($\lambda B_\lambda$) the peak moves to $\lambda T=3670\ \mu\mathrm{m\,K}$, i.e. 14.4 µm for 255 K and 0.64 µm for the Sun. The "~14 µm" quoted in the consolidated pre-midsem notes ([[suhas notes.pdf#page=14|suhas notes, p.14]]) comes from this second convention (or from scaling a 0.6 µm solar peak), not from $b=2898$. Both are fine; just don't mix them.
+> - The $\lambda_mT=2898\ \mu\mathrm{m\,K}$ above is the peak of the spectrum **per unit wavelength**.
+> - If you plot energy per *logarithmic* wavelength interval ($\lambda B_\lambda$) the peak moves to $\lambda T=3670\ \mu\mathrm{m\,K}$, i.e. 14.4 µm for 255 K and 0.64 µm for the Sun.
+> - The "~14 µm" quoted in the consolidated pre-midsem notes ([[suhas notes.pdf#page=14|suhas notes, p.14]]) comes from this second convention (or from scaling a 0.6 µm solar peak), not from $b=2898$.
+> - Both are fine; just don't mix them.
 
 > [!extra-beyond]- 🔵 Extra (beyond): where $\sigma$ comes from
 > The pre-midsem notes say the derivation of $\sigma$ "requires quantum statistical mechanics, out of scope", and the Argha slide only quotes $\sigma\propto k_B^4/h^3c^2$. The steps are short. Energy emitted per unit area into a hemisphere is $\pi\int_0^\infty I\,\mathrm d\lambda$. Substitute $x=hc/\lambda k_BT$, $\lambda=hc/(k_BTx)$, $\mathrm{d}\lambda=-\frac{hc}{k_BT}x^{-2}\mathrm dx$:
 > $$F=\pi\int_0^\infty\frac{2hc^{2}}{\lambda^{5}(e^{x}-1)}\,\mathrm d\lambda=\frac{2\pi k_B^{4}T^{4}}{h^{3}c^{2}}\int_0^\infty\frac{x^{3}}{e^{x}-1}\,\mathrm dx=\frac{2\pi k_B^{4}}{h^{3}c^{2}}\cdot\frac{\pi^{4}}{15}\,T^{4}.$$
-> So $\sigma=\dfrac{2\pi^{5}k_B^{4}}{15\,h^{3}c^{2}}=5.6704\times10^{-8}$ W m⁻² K⁻⁴ (numerically checked). The integral is $\int_0^\infty x^3/(e^x-1)\,\mathrm dx=\Gamma(4)\zeta(4)=6\cdot\pi^4/90$ (expand $1/(e^x-1)=\sum_{n\ge1}e^{-nx}$ and integrate term by term: $\sum_n 3!/n^4$). See also [[Planck Law]] and [[Blackbody Radiation]].
+> - So $\sigma=\dfrac{2\pi^{5}k_B^{4}}{15\,h^{3}c^{2}}=5.6704\times10^{-8}$ W m⁻² K⁻⁴ (numerically checked).
+> - The integral is $\int_0^\infty x^3/(e^x-1)\,\mathrm dx=\Gamma(4)\zeta(4)=6\cdot\pi^4/90$ (expand $1/(e^x-1)=\sum_{n\ge1}e^{-nx}$ and integrate term by term: $\sum_n 3!/n^4$).
+> - See also [[Planck Law]] and [[Blackbody Radiation]].
 
 > [!extra-book]+ 🟡 Extra (book): emissivity and Kirchhoff's law
 > A real surface emits $\varepsilon\sigma T^4$ with emissivity $0<\varepsilon\le1$; **Kirchhoff's law** says emissivity equals absorptivity at each wavelength, $\varepsilon_\lambda=a_\lambda$ (Wallace & Hobbs §4.3.5, [[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=138|p.121]]). The Argha deck only uses it implicitly when the atmosphere is "not an ideal blackbody, $\epsilon<1$" ([[climate_intro_L1_L6.pdf#page=68|slide 68]], [[CL08 Greenhouse Models]]).
 >
-> **Intuition:** whatever is good at absorbing a colour is good at emitting it. A black pot heats and cools quickly; a polished thermos is slow both ways. Without this symmetry thermal equilibrium would be impossible: a black object next to a shiny one would end up at different temperatures, violating the second law ([[Thermodynamics and Statistical Mechanics - Course Map]]).
+> - **Intuition:** whatever is good at absorbing a colour is good at emitting it. A black pot heats and cools quickly; a polished thermos is slow both ways.
+> - Without this symmetry thermal equilibrium would be impossible: a black object next to a shiny one would end up at different temperatures, violating the second law ([[Thermodynamics and Statistical Mechanics - Course Map]]).
 
 ## 3. The solar constant and the geometry factor 4
 <span class="scope-taught">taught</span> *Argha L3, slide 35; Suhas pre-midsem notes p.14*
@@ -131,12 +147,21 @@ $$S=\sigma T_\odot^{4}\,\frac{4\pi R_\odot^{2}}{4\pi d^{2}}=\sigma T_\odot^4\Big
 > [!verify] 1361 vs 1367
 > The Argha slides use $S=1361$ W m⁻². The pre-midsem notes use the older $S_0=1367$ W m⁻². The lower figure is the modern one: space radiometers before 2008 suffered from scattered light, and the SORCE/TIM instrument measured $1360.8\pm0.5$ W m⁻² at the 2008 solar minimum (Kopp & Lean 2011). Effect on the result: $T_e=254.9$ K vs $254.6$ K for $\alpha=0.30$, a 0.3 K difference. **This vault uses 1361.**
 
-Earth intercepts the beam on its **cross-sectional disc**, area $\pi a^2$ ($a$ the Earth radius), so the intercepted power is $S\pi a^{2}$. Rotation spreads it over the whole sphere, $4\pi a^{2}$. A fraction $\alpha$ (the [[Albedo]]) is reflected. The shortwave absorbed per unit area of surface, averaged over the globe, is therefore
+- Earth intercepts the beam on its **cross-sectional disc**, area $\pi a^2$ ($a$ the Earth radius), so the intercepted power is $S\pi a^{2}$.
+- Rotation spreads it over the whole sphere, $4\pi a^{2}$. A fraction $\alpha$ (the [[Albedo]]) is reflected. The shortwave absorbed per unit area of surface, averaged over the globe, is therefore
 
-$$\frac{\pi a^{2}S(1-\alpha)}{4\pi a^{2}}=\frac{S(1-\alpha)}{4}\approx\frac{1361\times0.70}{4}=238\ \mathrm{W\,m^{-2}}.$$
+$$
+\begin{aligned}
+\frac{\pi a^{2}S(1-\alpha)}{4\pi a^{2}}&=\frac{S(1-\alpha)}{4}\approx\frac{1361\times0.70}{4}\\
+&=238\ \mathrm{W\,m^{-2}}.
+\end{aligned}
+$$
 
 > [!intuition] Why 4? Shadows and sphere
-> Hold a ball in a beam of parallel light. The beam it *catches* is the size of the ball's **shadow**: a disc, $\pi a^2$. But the ball has a *whole surface* of area $4\pi a^2$ to share that light and to radiate from, day side and night side alike. The surface is exactly 4 times the shadow (Archimedes: the area of a sphere is four times that of its great circle). So **average sunlight per unit surface = $S/4$**: the tropics at noon get $\sim S$, the night side gets 0, the pole gets a glancing fraction, and the global mean is a quarter.
+> - Hold a ball in a beam of parallel light. The beam it *catches* is the size of the ball's **shadow**: a disc, $\pi a^2$.
+> - But the ball has a *whole surface* of area $4\pi a^2$ to share that light and to radiate from, day side and night side alike.
+> - The surface is exactly 4 times the shadow (Archimedes: the area of a sphere is four times that of its great circle).
+> - So **average sunlight per unit surface = $S/4$**: the tropics at noon get $\sim S$, the night side gets 0, the pole gets a glancing fraction, and the global mean is a quarter.
 
 > [!derivation]- Derivation · The same factor from averaging $\cos\theta$
 > At a point where the Sun is at angle $\theta$ from the zenith the flux is $S\cos\theta$ (only on the lit side), so
@@ -144,7 +169,8 @@ $$\frac{\pi a^{2}S(1-\alpha)}{4\pi a^{2}}=\frac{S(1-\alpha)}{4}\approx\frac{1361
 > ($\int_0^{\pi/2}\cos\theta\sin\theta\,\mathrm d\theta=\tfrac12$, times $2\pi$, over $4\pi$.)
 
 > [!example] Earth's energy budget in watts
-> Intercepted: $S\pi a^2=1361\times1.275\times10^{14}=1.74\times10^{17}$ W (174 PW). Reflected (30 %): 52 PW. **Absorbed: 121 PW** $=1.21\times10^{17}$ W. World primary energy use is ≈ 600 EJ/yr ≈ 19 TW (Energy Institute 2023), so the Earth absorbs sunlight **about 6,400 times faster** than humanity uses all fuels combined, and must radiate the same 121 PW back out.
+> - Intercepted: $S\pi a^2=1361\times1.275\times10^{14}=1.74\times10^{17}$ W (174 PW). Reflected (30 %): 52 PW.
+> - **Absorbed: 121 PW** $=1.21\times10^{17}$ W. World primary energy use is ≈ 600 EJ/yr ≈ 19 TW (Energy Institute 2023), so the Earth absorbs sunlight **about 6,400 times faster** than humanity uses all fuels combined, and must radiate the same 121 PW back out.
 
 ## 4. Equation for $T_s$ and the effective temperature
 <span class="scope-taught">taught</span> *Argha L3, slides 35–36; Suhas pre-midsem notes p.14*
@@ -155,7 +181,12 @@ $$\boxed{\frac{S(1-\alpha)}{4}=\sigma T_e^{4}}\quad\Longrightarrow\quad\boxed{T_
 
 With $S=1361$ W m⁻² and the global-mean (Bond) albedo $\alpha=0.30$:
 
-$$T_e=\Big[\frac{238.2}{5.67\times10^{-8}}\Big]^{1/4}=\mathbf{254.6\ K}\approx255\ \mathrm K .$$
+$$
+\begin{aligned}
+T_e&=\Big[\frac{238.2}{5.67\times10^{-8}}\Big]^{1/4}\\
+&=\mathbf{254.6\ K}\approx255\ \mathrm K .
+\end{aligned}
+$$
 
 Three remarks:
 1. The planet's radius cancelled: $T_e$ depends only on $S$ (i.e. distance) and $\alpha$.
@@ -163,12 +194,15 @@ Three remarks:
 3. Albedo depends strongly on the surface: snow ~0.9, ice ~0.4, bare ground ~0.2, ocean ~0.1 (slide 36); more finely, ocean 2–10 %, forest 6–18 %, soil 10–20 %, desert sand 35–45 %, thick cloud 60–70 %, fresh snow 75–95 % (pre-midsem notes). The global value 0.30 is itself dynamic, depending on $T_s$, on the angle of the Sun and on clouds. This dependence is the subject of [[CL04 Feedback and Multiple Steady States]].
 
 > [!intuition] What an alien telescope sees
-> From far away you cannot see the surface, only the infrared glow that escapes to space. That glow has the same total power as a 255 K blackbody, so to the alien the Earth "is" a 255 K disc. The 288 K you feel at the surface is higher because the glow is released from **higher, colder** air, not from the ground. Going up in the atmosphere cools you, so the level that radiates at 255 K must be above you.
+> - From far away you cannot see the surface, only the infrared glow that escapes to space. That glow has the same total power as a 255 K blackbody, so to the alien the Earth "is" a 255 K disc.
+> - The 288 K you feel at the surface is higher because the glow is released from **higher, colder** air, not from the ground.
+> - Going up in the atmosphere cools you, so the level that radiates at 255 K must be above you.
 
 > [!example] Worked examples
 > **(a) Earth with Venus's albedo.** $\alpha=0.77$: $T_e=[1361\times0.23/(4\sigma)]^{1/4}=193$ K, 62 K colder. Clouds that raise $\alpha$ from 0.30 to 0.77 would freeze the planet (and Venus is hot only because of its 92-bar CO₂ greenhouse).
 >
-> **(b) Height of the emission level.** A tropospheric lapse rate of 6.5 K km⁻¹ and a surface at 288 K reach 255 K at $z\approx(288-255)/6.5\approx5$ km. Radiative-transfer models give 5–6 km. *(🔵 my arithmetic.)*
+> - **(b) Height of the emission level.** A tropospheric lapse rate of 6.5 K km⁻¹ and a surface at 288 K reach 255 K at $z\approx(288-255)/6.5\approx5$ km.
+> - Radiative-transfer models give 5–6 km. *(🔵 my arithmetic.)*
 >
 > **(c) Emissivity form.** For a grey surface, $S(1-\alpha)/4=\varepsilon\sigma T^4$ gives $T=T_e\,\varepsilon^{-1/4}$. With $\varepsilon=0.6$: $T=254.6\times1.136=289$ K, which is nearly the real 288 K. This is the number the Argha slide uses in the steady-state plot of [[CL04 Feedback and Multiple Steady States]].
 
@@ -203,18 +237,27 @@ The pattern is captured, and the misses are informative:
 > The fact sheet lists 440 K (167 °C) as Mercury's mean, which equals $T_e$ by coincidence of definition (it is nearer the sunlit-equator value), while many references quote a global mean of ~340 K. The slide's claim "over-estimate" holds for the latter. Check the definition before comparing.
 
 > [!intuition] Why a lumpy planet looks colder than the formula says
-> Imagine two rooms, one at 250 K and one at 350 K. The *average temperature* is 300 K, but the hot room radiates so much more (a factor $(350/250)^4\approx3.8$) that the pair radiate like a uniform 312 K object. The hot spots "win" in the total because $T^4$ rises ever more steeply. So if you *force* a planet to balance with a uniform $T$ you need a **higher** $T$ than the real mean: the formula over-estimates the temperature (Mercury). Conversely, a planet with efficient heat transport (Venus) is nearly uniform and obeys the formula well.
+> - Imagine two rooms, one at 250 K and one at 350 K. The *average temperature* is 300 K, but the hot room radiates so much more (a factor $(350/250)^4\approx3.8$) that the pair radiate like a uniform 312 K object.
+> - The hot spots "win" in the total because $T^4$ rises ever more steeply.
+> - So if you *force* a planet to balance with a uniform $T$ you need a **higher** $T$ than the real mean: the formula over-estimates the temperature (Mercury).
+> - Conversely, a planet with efficient heat transport (Venus) is nearly uniform and obeys the formula well.
 
 > [!key] $\langle T^4\rangle>\langle T\rangle^4$
-> Emission goes as $T^4$, a **convex** function, so by [[Jensen Inequality]] the area-mean of $T^4$ exceeds the fourth power of the area-mean $T$. Half at 250 K, half at 350 K has $\bar T=300$ K but $\langle T^4\rangle^{1/4}=311.8$ K, i.e. 17 % more emission than a uniform 300 K body. For small contrast $T=T_0(1\pm\epsilon)$, $\langle T^4\rangle^{1/4}\approx T_0(1+\tfrac32\epsilon^2)$ (Practice 4).
+> - Emission goes as $T^4$, a **convex** function, so by [[Jensen Inequality]] the area-mean of $T^4$ exceeds the fourth power of the area-mean $T$.
+> - Half at 250 K, half at 350 K has $\bar T=300$ K but $\langle T^4\rangle^{1/4}=311.8$ K, i.e. 17 % more emission than a uniform 300 K body.
+> - For small contrast $T=T_0(1\pm\epsilon)$, $\langle T^4\rangle^{1/4}\approx T_0(1+\tfrac32\epsilon^2)$ (Practice 4).
 
 > [!extra-beyond]- 🔵 Extra (beyond): the faint young Sun
-> Stellar models say the Sun was ~30 % fainter 4 Gyr ago ($S\approx0.7\times1361$). Keeping $\alpha=0.30$, (CL3.1) gives $T_e\approx233$ K and, adding today's 33 K, a surface at ~266 K: *frozen*. Yet there is evidence for liquid water 3.8 Gyr ago. Resolving this [[Faint Young Sun Paradox]] needs a stronger greenhouse effect, and it is exactly why the ice–albedo feedback of [[CL04 Feedback and Multiple Steady States]] and the long-term carbon-cycle thermostat (see [[Snowball Earth]]) matter. Cross-subject link: [[Evolution of Earth and Life - Course Map]].
+> - Stellar models say the Sun was ~30 % fainter 4 Gyr ago ($S\approx0.7\times1361$). Keeping $\alpha=0.30$, (CL3.1) gives $T_e\approx233$ K and, adding today's 33 K, a surface at ~266 K: *frozen*.
+> - Yet there is evidence for liquid water 3.8 Gyr ago.
+> - Resolving this [[Faint Young Sun Paradox]] needs a stronger greenhouse effect, and it is exactly why the ice–albedo feedback of [[CL04 Feedback and Multiple Steady States]] and the long-term carbon-cycle thermostat (see [[Snowball Earth]]) matter.
+> - Cross-subject link: [[Evolution of Earth and Life - Course Map]].
 
 ## 6. How fast does the planet respond? Relaxation and the diurnal cycle
 <span class="scope-taught">taught</span> *Argha L6, slides 69–71 (the diurnal ODE and its plot)* · <span class="scope-extra-beyond">extra · beyond</span> *linearisation, relaxation times and the analytic check: derived here*
 
-Eq. (CL3.1) is a *steady* state. To see the approach to it, keep the heat capacity per unit area $C=\rho Vc$ [J m⁻² K⁻¹] of the surface layer. Argha returns to this "no-atmosphere case" at the end of L6 [[climate_intro_L1_L6.pdf#page=70|(slides 69–71)]]; it belongs here because the model is identical.
+- Eq. (CL3.1) is a *steady* state. To see the approach to it, keep the heat capacity per unit area $C=\rho Vc$ [J m⁻² K⁻¹] of the surface layer.
+- Argha returns to this "no-atmosphere case" at the end of L6 [[climate_intro_L1_L6.pdf#page=70|(slides 69–71)]]; it belongs here because the model is identical.
 
 $$C\frac{\mathrm dT}{\mathrm dt}=\frac{S(1-\alpha)}{4}-\sigma T^{4}.$$
 
@@ -229,7 +272,9 @@ The steady state is **stable** (a warm perturbation emits more than it gains and
 | whole atmosphere ($c_Pp_0/g$) | $1.0\times10^{7}$ | ~1 month |
 
 > [!intuition] The bucket again: bigger bucket, slower response
-> $\tau$ is the "size of the bucket" ($C$, how much heat it takes to warm the layer by one degree) divided by the "size of the hole" ($4\sigma T^3$, extra emission per degree). A thin dry soil layer is a thimble: it follows the Sun within hours. The ocean is a swimming pool: its temperature barely reacts within a day but integrates changes over years. This is why continents have large daily and seasonal swings and the sea coasts are mild, and why the climate at any moment lags its eventual equilibrium ([[CL04 Feedback and Multiple Steady States]]).
+> - $\tau$ is the "size of the bucket" ($C$, how much heat it takes to warm the layer by one degree) divided by the "size of the hole" ($4\sigma T^3$, extra emission per degree).
+> - A thin dry soil layer is a thimble: it follows the Sun within hours. The ocean is a swimming pool: its temperature barely reacts within a day but integrates changes over years.
+> - This is why continents have large daily and seasonal swings and the sea coasts are mild, and why the climate at any moment lags its eventual equilibrium ([[CL04 Feedback and Multiple Steady States]]).
 
 **The diurnal problem.** At the equator on an equinox the Sun's elevation gives incoming flux $S(1-\alpha)\max(\sin\omega t,0)$ with $\omega=2\pi/86400$ s⁻¹, so (slide 70, $\alpha=0.31$, $\rho Vc=7.5\times10^5$ J m⁻² K⁻¹)
 
@@ -239,7 +284,9 @@ $$\rho Vc\,\frac{\mathrm dT}{\mathrm dt}=(1-\alpha)S\,\Theta(\sin\omega t)\sin\o
 *Figure CL3.3. Numerical solution (script `fig_cl03_diurnal.py`, 12 days of spin-up). See: the temperature (bottom) peaks at 279 K about 10.6 h after sunrise, i.e. 4.6 h **after** local noon (red dotted line), and bottoms out at 260 K just after dawn.*
 
 > [!intuition] Why is the afternoon hotter than noon?
-> A bathtub: the tap (sunlight) is at full flow at noon, but the water level keeps **rising** as long as the tap flow exceeds the drain flow (emission), and that stays true for hours after noon. The level peaks at the moment the two flows cross (when absorbed = emitted), which is in the afternoon, not when the tap is widest. The bigger the tub ($C$), the later and smaller the peak.
+> - A bathtub: the tap (sunlight) is at full flow at noon, but the water level keeps **rising** as long as the tap flow exceeds the drain flow (emission), and that stays true for hours after noon.
+> - The level peaks at the moment the two flows cross (when absorbed = emitted), which is in the afternoon, not when the tap is widest.
+> - The bigger the tub ($C$), the later and smaller the peak.
 
 A quick analytic check explains both numbers:
 
@@ -256,7 +303,9 @@ A quick analytic check explains both numbers:
 > Smaller $C$: bigger swing, earlier peak. Larger $C$: smooth and nearly constant at $\langle T^4\rangle^{1/4}$.
 
 > [!pitfall] "Right pattern, but maybe wrong magnitude" (slide 71)
-> The slide poses this on purpose: which terms are missing? Real land surfaces have an effective heat capacity that depends on frequency (a conduction layer of depth $\sqrt{2\kappa/\omega}$ rather than a fixed slab), exchange **sensible and latent heat** with the air, lose heat by winds (the atmosphere is not a passive lid), have $\varepsilon<1$, clouds that change both $\alpha$ and the downward longwave, and a Sun angle that depends on latitude and season. Each is a topic of the chapters ahead.
+> - The slide poses this on purpose: which terms are missing?
+> - Real land surfaces have an effective heat capacity that depends on frequency (a conduction layer of depth $\sqrt{2\kappa/\omega}$ rather than a fixed slab), exchange **sensible and latent heat** with the air, lose heat by winds (the atmosphere is not a passive lid), have $\varepsilon<1$, clouds that change both $\alpha$ and the downward longwave, and a Sun angle that depends on latitude and season.
+> - Each is a topic of the chapters ahead.
 
 ## 7. Where this leaves us
 <span class="scope-taught">taught</span> *synthesis of Argha L3–L6*

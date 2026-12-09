@@ -21,7 +21,8 @@ tags: [subject/qm, type/concept, extra/book, extra/beyond, src/book, src/own-not
 > [!intuition] In one picture
 > Turn the spin by an angle $\theta$ about an axis and the ket picks up *half* the angle: a full turn gives $-1$.
 
-Neutron interferometer: one arm in a field, spin rotated by $\varphi=|\gamma_n|B\ell/v$; intensity $\propto1+\cos(\varphi/2)$, maxima $\Delta B=4\pi v/|\gamma_n|\ell$ apart: $7.5$ mT for $\lambda=1.8$ Å, $\ell=2$ cm. $2\pi$ would give half that step. The character $\chi_{1/2}(\theta)=2\cos(\theta/2)$ shows the double cover ([[GT10 Symmetry Representations and Characters]]).
+- Neutron interferometer: one arm in a field, spin rotated by $\varphi=|\gamma_n|B\ell/v$; intensity $\propto1+\cos(\varphi/2)$, maxima $\Delta B=4\pi v/|\gamma_n|\ell$ apart: $7.5$ mT for $\lambda=1.8$ Å, $\ell=2$ cm.
+- $2\pi$ would give half that step. The character $\chi_{1/2}(\theta)=2\cos(\theta/2)$ shows the double cover ([[GT10 Symmetry Representations and Characters]]).
 
 > [!pitfall] Pitfall
 > A global sign is unobservable *unless* a rotated beam is compared with an unrotated one, which is what the interferometer does.

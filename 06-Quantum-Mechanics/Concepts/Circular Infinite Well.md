@@ -16,7 +16,8 @@ tags: [subject/qm, type/concept, taught, src/lecture-notes, status/draft]
 > 🟢 **taught:** [[Angular_momentum (2).pdf]] (typed note); `circular_well_density.ipynb`
 
 > [!definition] Definition
-> $\psi=N J_l(k_{n,l}r)e^{il\theta}$, $k_{n,l}a=j_{l,n}$ ($n$-th zero of $J_l$), $E_{n,l}=\hbar^2j_{l,n}^2/2ma^2$: 5.783, 14.682 (×2), 26.375 (×2), 30.471, 40.706 (×2) … in units $\hbar^2/2ma^2$. $|N|^2=1/\pi a^2J_{l+1}^2(j_{l,n})$. $e^{il\theta}$ states have ring densities; $\cos l\theta$ combinations have $2l$ lobes.
+> - $\psi=N J_l(k_{n,l}r)e^{il\theta}$, $k_{n,l}a=j_{l,n}$ ($n$-th zero of $J_l$), $E_{n,l}=\hbar^2j_{l,n}^2/2ma^2$: 5.783, 14.682 (×2), 26.375 (×2), 30.471, 40.706 (×2) … in units $\hbar^2/2ma^2$.
+> - $|N|^2=1/\pi a^2J_{l+1}^2(j_{l,n})$. $e^{il\theta}$ states have ring densities; $\cos l\theta$ combinations have $2l$ lobes.
 
 > [!intuition] In one picture
 > A particle confined to a disc: Bessel-function standing waves whose allowed wavenumbers are the zeros of J_l.

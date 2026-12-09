@@ -40,7 +40,9 @@ $\dfrac{\mathrm d\langle A\rangle}{\mathrm dt}=\dfrac i\hbar\langle[\hat H,\hat 
 - Oscillator $|n\rangle$: $\langle x^2\rangle=(2n+1)\frac\hbar{2m\omega}$, $\langle x^4\rangle=(6n^2+6n+3)(\frac\hbar{2m\omega})^2$ ([[Oscillator Expectation Values]]); coherent state: $\langle x\rangle=\sqrt{2\hbar/m\omega}\,\mathrm{Re}\,\alpha$.
 
 > [!pitfall] Average is not typical, and mean is not mode
-> $\langle p\rangle=0$ for $\cos kx$ does not mean the momentum is 0: each measurement gives $\pm p_n$. For $\psi_1$ of the oscillator $\langle x\rangle=0$ while the **most probable** positions are $\pm\sqrt{\hbar/m\omega}$ and $x=0$ has probability density $0$; the mean, median and mode of $|\psi|^2$ are different summaries (the Week 3 probability lecture defines median and mode, [[Median and Mode]]). Quote $\Delta A$ with $\langle A\rangle$.
+> - $\langle p\rangle=0$ for $\cos kx$ does not mean the momentum is 0: each measurement gives $\pm p_n$.
+> - For $\psi_1$ of the oscillator $\langle x\rangle=0$ while the **most probable** positions are $\pm\sqrt{\hbar/m\omega}$ and $x=0$ has probability density $0$; the mean, median and mode of $|\psi|^2$ are different summaries (the Week 3 probability lecture defines median and mode, [[Median and Mode]]).
+> - Quote $\Delta A$ with $\langle A\rangle$.
 
 Used in: [[QM03 States Operators and Measurement]], [[QM04 The Particle in a Box]], [[QM05 The Harmonic Oscillator]], [[QM06 The Oscillator Toolbox]] §3. Related: [[Uncertainty of an Observable]] · [[Measurement Postulate]] · [[Eigenstate and Eigenvalue]] · [[Time Evolution of a Superposition]] · [[Oscillator Expectation Values]] · [[Ehrenfest Theorem]] · [[Expectation]].
 

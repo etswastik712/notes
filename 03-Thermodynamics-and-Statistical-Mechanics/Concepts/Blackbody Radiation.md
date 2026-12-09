@@ -33,7 +33,9 @@ Connections: [[Quantum Mechanics - Course Map]] · [[Thermodynamics and Statisti
 ## Emission by a layer: Kirchhoff and optical depth
 <span class="scope-extra-beyond">extra · beyond</span> *derived in [[CL07 Optical Properties of the Atmosphere]]*
 
-A gas layer of optical depth $\tau$ at temperature $T$ absorbs the fraction $1-e^{-\tau}$ of the radiation incident on it ([[Beer-Lambert Law and Optical Depth]]) and, by **Kirchhoff's law**, emits $(1-e^{-\tau})B(T)$: its emissivity equals its absorptivity, $\varepsilon=1-e^{-\tau}$. The equation of transfer is Schwarzschild's, $\mathrm dI/\mathrm d\tau=-I+B(T)$. This is the bridge from blackbody radiation to the layer models of [[CL08 Greenhouse Models]] (one layer: $T_s=T_e(1-\varepsilon/2)^{-1/4}$): the absorption bands of [[Greenhouse Gases and Absorption Bands]] decide *where* $\varepsilon$ is large.
+- A gas layer of optical depth $\tau$ at temperature $T$ absorbs the fraction $1-e^{-\tau}$ of the radiation incident on it ([[Beer-Lambert Law and Optical Depth]]) and, by **Kirchhoff's law**, emits $(1-e^{-\tau})B(T)$: its emissivity equals its absorptivity, $\varepsilon=1-e^{-\tau}$.
+- The equation of transfer is Schwarzschild's, $\mathrm dI/\mathrm d\tau=-I+B(T)$.
+- This is the bridge from blackbody radiation to the layer models of [[CL08 Greenhouse Models]] (one layer: $T_s=T_e(1-\varepsilon/2)^{-1/4}$): the absorption bands of [[Greenhouse Gases and Absorption Bands]] decide *where* $\varepsilon$ is large.
 
 ## Linked from
 ```dataview

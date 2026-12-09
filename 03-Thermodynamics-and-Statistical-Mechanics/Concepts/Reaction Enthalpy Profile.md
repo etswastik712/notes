@@ -15,7 +15,13 @@ tags: [subject/thermo, type/concept, taught, src/lecture-notes, status/draft, sr
 > These pages establish the taught coverage. The other scope labels below apply to their corresponding examples and extensions.
 
 > [!definition] Definition
-> On a schematic enthalpy profile, $\Delta_r H=H_{\rm products}-H_{\rm reactants}$. An exothermic reaction ends lower and an endothermic reaction ends higher. For a single transition-state sketch, the forward and reverse activation enthalpies share the same peak, so their difference is $\Delta_r H$.
+> - On a schematic enthalpy profile,
+>
+>   $$
+>   \Delta_r H=H_{\rm products}-H_{\rm reactants}.
+>   $$
+> - An exothermic reaction ends lower and an endothermic reaction ends higher.
+> - For a single transition-state sketch, the forward and reverse activation enthalpies share the same peak, so their difference is $\Delta_r H$.
 
 > [!intuition] In one picture
 > The starting and ending levels give the heat effect. The peak shows the barrier along the sketched path.

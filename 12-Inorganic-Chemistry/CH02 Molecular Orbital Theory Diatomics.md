@@ -102,7 +102,8 @@ $$\boxed{\psi_\pm=\chi_A\pm\chi_B}\quad(\text{slide 32}).$$
 > **3.** This is why two helium atoms ($\sigma^2\sigma^{*2}$) repel, and why filling antibonding MOs costs more than filling bonding MOs gains. $N_+=0.534$, $N_-=1.424$ at this $S$.
 
 > [!example] $\mathrm H_2$, $\mathrm{He_2}$, $\mathrm{He_2^+}$, $\mathrm{H_2^-}$
-> $\mathrm{H_2}$: $\sigma_g^2$, bond order $\tfrac12(2-0)=1$. $\mathrm{He_2^+}$: $\sigma_g^2\sigma_u^{*1}$, bond order $\tfrac12$ (it exists, weakly bound). $\mathrm{He_2}$: $\sigma_g^2\sigma_u^{*2}$, bond order 0: no bond. $\mathrm{H_2^-}$: $\sigma_g^2\sigma_u^{*1}$, bond order $\tfrac12$.
+> - $\mathrm{H_2}$: $\sigma_g^2$, bond order $\tfrac12(2-0)=1$. $\mathrm{He_2^+}$: $\sigma_g^2\sigma_u^{*1}$, bond order $\tfrac12$ (it exists, weakly bound).
+> - $\mathrm{He_2}$: $\sigma_g^2\sigma_u^{*2}$, bond order 0: no bond. $\mathrm{H_2^-}$: $\sigma_g^2\sigma_u^{*1}$, bond order $\tfrac12$.
 
 > [!pitfall] Bonding does not mean 'all density between the nuclei'
 > A bonding MO is one whose occupation *lowers* the energy relative to separated atoms; a *non*bonding MO (e.g. a lone pair on a heteroatom, HF's $1\pi$) has the same energy as an AO; an *anti*bonding MO raises it. Phases and nodes are the diagnostic, not the picture of density alone.
@@ -110,13 +111,17 @@ $$\boxed{\psi_\pm=\chi_A\pm\chi_B}\quad(\text{slide 32}).$$
 ## 4. Homonuclear diatomics: $\mathrm{Li_2}$ to $\mathrm{F_2}$
 <span class="scope-taught">taught</span> *slides 34–35* · <span class="scope-extra-book">extra · book</span> *S&A Ch.2, [[Shriver and Atkins Inorganic Chemistry 5th Ed.pdf#page=72|PDF p.72]]*
 
-**Counting (slide 35).** *Eight MOs are constructed from the four atomic orbitals on each atom*: four $\sigma$-type and four $\pi$-type. The four $\sigma$ orbitals span a range of energies: **one strongly bonding, one strongly antibonding, and two in between**; the four $\pi$ orbitals form **two doubly degenerate pairs** (bonding and antibonding). Slide 34 draws $\mathrm{N_2}$ with the labels $1\sigma_g,\,1\sigma_u,\,1\pi_u,\,2\sigma_g,\,1\pi_g,\,2\sigma_u$ from the bottom up (the lecture counts only valence MOs; this chapter calls the same orbitals $2\sigma_g,\,2\sigma_u^*,\,1\pi_u,\,3\sigma_g,\,1\pi_g^*,\,3\sigma_u^*$ to match the book, which counts the core $1\sigma$ pair too).
+- **Counting (slide 35).** *Eight MOs are constructed from the four atomic orbitals on each atom*: four $\sigma$-type and four $\pi$-type.
+- The four $\sigma$ orbitals span a range of energies: **one strongly bonding, one strongly antibonding, and two in between**; the four $\pi$ orbitals form **two doubly degenerate pairs** (bonding and antibonding).
+- Slide 34 draws $\mathrm{N_2}$ with the labels $1\sigma_g,\,1\sigma_u,\,1\pi_u,\,2\sigma_g,\,1\pi_g,\,2\sigma_u$ from the bottom up (the lecture counts only valence MOs; this chapter calls the same orbitals $2\sigma_g,\,2\sigma_u^*,\,1\pi_u,\,3\sigma_g,\,1\pi_g^*,\,3\sigma_u^*$ to match the book, which counts the core $1\sigma$ pair too).
 
 > [!key] The two orderings (slide 35, left and right)
 > * **Li$_2$ to N$_2$:** $2\sigma_g<2\sigma_u^*<1\pi_u<3\sigma_g<1\pi_g^*<3\sigma_u^*$ (the $1\pi_u$ pair *below* $3\sigma_g$).
 > * **O$_2$ and F$_2$:** $2\sigma_g<2\sigma_u^*<3\sigma_g<1\pi_u<1\pi_g^*<3\sigma_u^*$ (the $3\sigma_g$ *below* the $1\pi_u$ pair).
 >
-> The switch is **$s$–$p$ mixing**. The $2s$ and $2p_z$ orbitals on each atom have the same symmetry ($\sigma$) and mix when they are close in energy; mixing pushes $3\sigma_g$ *up* and $2\sigma_g$ down. The $2s$–$2p$ gap grows across the period (C 8.8 eV, N 12.4, O 16.5, F 21.5 eV, from the AO table below), so mixing is strong up to N$_2$ and negligible at O$_2$ and F$_2$.
+> - The switch is **$s$–$p$ mixing**.
+> - The $2s$ and $2p_z$ orbitals on each atom have the same symmetry ($\sigma$) and mix when they are close in energy; mixing pushes $3\sigma_g$ *up* and $2\sigma_g$ down.
+> - The $2s$–$2p$ gap grows across the period (C 8.8 eV, N 12.4, O 16.5, F 21.5 eV, from the AO table below), so mixing is strong up to N$_2$ and negligible at O$_2$ and F$_2$.
 
 ![[fig_ch02_diatomics.png]]
 *Figure CH2.2. Homonuclear diatomics. A: the $\mathrm{N_2}$ ladder (10 valence electrons) with $s$–$p$ mixing: $1\pi_u$ below $3\sigma_g$; the net bond is $\sigma^2\pi^4$, bond order 3. B: the $\mathrm{O_2}$ ladder (12 electrons) without mixing: the last two electrons occupy the degenerate $1\pi_g^*$ pair singly with parallel spins (**triplet, paramagnetic**), bond order 2. C: bond order against measured dissociation energy (recalled literature values, `[verify]`): the trend is monotonic for a given period; $\mathrm{O_2^+}$ (bond order 2.5) is stronger than $\mathrm{O_2}$, $\mathrm{O_2^-}$ (1.5) weaker.*
@@ -140,7 +145,9 @@ $$\boxed{\psi_\pm=\chi_A\pm\chi_B}\quad(\text{slide 32}).$$
 > **Tests of the ordering.** With the O-type order $\mathrm{B_2}$ would be diamagnetic ($3\sigma_g^2$, 0 unpaired) and $\mathrm{C_2}$ would have 2 unpaired electrons; observation (B$_2$ paramagnetic, C$_2$ diamagnetic) *requires* $s$–$p$ mixing for the light elements. The isoelectronic series $\mathrm{N_2}$, $\mathrm{CO}$, $\mathrm{CN^-}$, $\mathrm{C_2^{2-}}$, NO$^+$ all have 10 valence electrons and bond order 3.
 
 > [!pitfall] Removing an electron does not always weaken the bond
-> $\mathrm{N_2\to N_2^+}$ removes a *bonding* electron ($3\sigma_g$): bond order 3 → 2.5, weaker. $\mathrm{O_2\to O_2^+}$ removes an *antibonding* electron ($\pi_g^*$): bond order 2 → 2.5, **stronger and shorter** (112 pm against 121 pm, recalled). The sign of the change is decided by the character of the orbital, which is only visible in MO theory.
+> - $\mathrm{N_2\to N_2^+}$ removes a *bonding* electron ($3\sigma_g$): bond order 3 → 2.5, weaker.
+> - $\mathrm{O_2\to O_2^+}$ removes an *antibonding* electron ($\pi_g^*$): bond order 2 → 2.5, **stronger and shorter** (112 pm against 121 pm, recalled).
+> - The sign of the change is decided by the character of the orbital, which is only visible in MO theory.
 
 ## 5. Heteronuclear diatomics
 <span class="scope-taught">taught</span> *slides 36–39* · <span class="scope-extra-book">extra · book</span> *S&A [[Shriver and Atkins Inorganic Chemistry 5th Ed.pdf#page=75|PDF p.75]]* · <span class="scope-extra-beyond">extra · beyond</span> *the 2×2 secular problem and the ICl answer*
@@ -153,7 +160,15 @@ The MO has the same form, $\psi=c_A\chi_A+c_B\chi_B+\dots$, but now (slide 36):
 > [!derivation] Derivation · The polarity of a bond from a two-orbital problem (🔵)
 > Two AOs at energies $\alpha_A<\alpha_B$ with coupling $\beta$ (overlap neglected) give
 > $$E_\pm=\frac{\alpha_A+\alpha_B}{2}\pm\sqrt{\Big(\frac{\alpha_A-\alpha_B}{2}\Big)^2+\beta^2},\qquad c_A^2(\text{bonding})=\frac12\Big[1+\frac{\Delta/2}{\sqrt{(\Delta/2)^2+\beta^2}}\Big],\ \ \Delta=|\alpha_A-\alpha_B|.$$
-> **Equal atoms** ($\Delta=0$): 50:50. **Large gap**: $c_A^2\to1$, the bonding electrons sit on the lower atom: an *ionic* bond. For H 1s ($-13.6$ eV) against F 2p ($-18.65$ eV), with an illustrative $|\beta|=3$ eV: $\Delta=5.05$ eV and the bonding MO is **82 % F, 18 % H**, the antibonding MO 82 % H. The *shape* of this result (not the 82 %, which depends on $\beta$) is what the slide states in words. The *energy* gain of the bond is how far the bonding MO drops below the lower AO, $\alpha_A-E_+=\sqrt{(\Delta/2)^2+\beta^2}-\Delta/2$. It equals $|\beta|$ for equal atoms and falls towards $\beta^2/\Delta$ as the mismatch grows ($3$ eV at $\Delta=0$, $1.4$ eV for HF's $\Delta=5.05$ with $|\beta|=3$): a big mismatch makes a polar but not necessarily strong bond. (The total splitting $E_--E_+$ grows with $\Delta$, but that measures the gap, not the bond.)
+> - **Equal atoms** ($\Delta=0$): 50:50.
+> - **Large gap**: $c_A^2\to1$, the bonding electrons sit on the lower atom: an *ionic* bond.
+> - For H 1s ($-13.6$ eV) against F 2p ($-18.65$ eV), with an illustrative $|\beta|=3$ eV: $\Delta=5.05$ eV and the bonding MO is **82 % F, 18 % H**, the antibonding MO 82 % H. The *shape* of this result (not the 82 %, which depends on $\beta$) is what the slide states in words.
+> - The *energy* gain of the bond is how far the bonding MO drops below the lower AO,
+>
+>   $$
+>   \alpha_A-E_+=\sqrt{(\Delta/2)^2+\beta^2}-\Delta/2.
+>   $$
+> - It equals $|\beta|$ for equal atoms and falls towards $\beta^2/\Delta$ as the mismatch grows ($3$ eV at $\Delta=0$, $1.4$ eV for HF's $\Delta=5.05$ with $|\beta|=3$): a big mismatch makes a polar but not necessarily strong bond. (The total splitting $E_--E_+$ grows with $\Delta$, but that measures the gap, not the bond.)
 
 **AO energies** (valence orbital ionisation energies in eV, Miessler and Tarr, recalled `[verify]`):
 
@@ -162,16 +177,22 @@ The MO has the same form, $\psi=c_A\chi_A+c_B\chi_B+\dots$, but now (slide 36):
 | $E$ | $-13.6$ | $-19.4$ | $-10.7$ | $-25.6$ | $-13.2$ | $-32.4$ | $-15.9$ | $-40.2$ | $-18.7$ |
 
 ### 5.1 HF (slide 37)
-Three $\sigma$ orbitals from H 1s, F 2s and F $2p_z$. The $\mathrm F\,2p_x,2p_y$ have **no match on H**, stay as **non-bonding orbitals of $\pi$ symmetry**. There is **no inversion centre** in a heteronuclear diatomic, so $g/u$ labels are not used. Of the 8 valence electrons, **two** occupy the bonding $2\sigma$ and **six** occupy the largely non-bonding $1\sigma$ and $1\pi$, *all on F*, so HF is **polar with a partial negative charge on F**.
+- Three $\sigma$ orbitals from H 1s, F 2s and F $2p_z$. The $\mathrm F\,2p_x,2p_y$ have **no match on H**, stay as **non-bonding orbitals of $\pi$ symmetry**.
+- There is **no inversion centre** in a heteronuclear diatomic, so $g/u$ labels are not used.
+- Of the 8 valence electrons, **two** occupy the bonding $2\sigma$ and **six** occupy the largely non-bonding $1\sigma$ and $1\pi$, *all on F*, so HF is **polar with a partial negative charge on F**.
 
 ### 5.2 CO (slide 38)
-$1\sigma$: essentially O 2s, non-bonding. $2\sigma$: bonding ($\mathrm{C\,2s}+\mathrm{C\,2p_z}+\mathrm{O\,2p_z}$). $1\pi$: bonding, mainly O 2p. $3\sigma$: **largely non-bonding, the HOMO, mainly C 2s**. $2\pi$: the **LUMO**, **C 2p character**.
+- $1\sigma$: essentially O 2s, non-bonding. $2\sigma$: bonding ($\mathrm{C\,2s}+\mathrm{C\,2p_z}+\mathrm{O\,2p_z}$).
+- $1\pi$: bonding, mainly O 2p. $3\sigma$: **largely non-bonding, the HOMO, mainly C 2s**. $2\pi$: the **LUMO**, **C 2p character**.
 
 ![[fig_ch02_hetero.png]]
 *Figure CH2.3. Heteronuclear diatomics. A: HF with the AO energies of the table (H 1s $-13.6$; F 2p $-18.7$; F 2s $-40.2$): the bonding $2\sigma$ lies just below F 2p, the four $\pi$ electrons are non-bonding F lone pairs, the antibonding $3\sigma^*$ is mostly H. B: CO (10 electrons, bond order 3): $3\sigma$ (HOMO) and $2\pi$ (LUMO) are both carbon-centred. C: the coefficient$^2$ on the more electronegative atom as the AO mismatch grows ($\beta=3$ eV, illustrative): 50 % at zero mismatch, 82 % for HF.*
 
 > [!key] Why CO binds metals through carbon (slide 38)
-> The **HOMO and LUMO of CO are both on carbon**. The HOMO ($3\sigma$) is a lone pair that can **donate** into an empty metal orbital ($\sigma$-donation); the LUMO ($2\pi^*$) is empty and can **accept** electron density from filled metal $d$ orbitals ($\pi$-**back-donation**). The two effects reinforce each other (synergy). Oxygen, although more electronegative and therefore holding more of the *bonding* density, carries little of the frontier orbitals. This is the bridge to metal carbonyl chemistry ([[CH06 Hard and Soft Acids and Bases]]: CO as a soft base).
+> - The **HOMO and LUMO of CO are both on carbon**.
+> - The HOMO ($3\sigma$) is a lone pair that can **donate** into an empty metal orbital ($\sigma$-donation); the LUMO ($2\pi^*$) is empty and can **accept** electron density from filled metal $d$ orbitals ($\pi$-**back-donation**).
+> - The two effects reinforce each other (synergy). Oxygen, although more electronegative and therefore holding more of the *bonding* density, carries little of the frontier orbitals.
+> - This is the bridge to metal carbonyl chemistry ([[CH06 Hard and Soft Acids and Bases]]: CO as a soft base).
 
 ### 5.3 ICl: the take-home exercise (slide 39, answer)
 The slide shows the AO energies I 5s/5p (higher, less electronegative) against Cl 3s/3p (lower). By direct analogy with HF but with $p$ orbitals on both atoms:

@@ -13,7 +13,9 @@ tags: [subject/thermo, type/concept, src/book, src/own-notes, status/draft]
 > Reif §12.2 (pp. 468–470); Kardar §3.4; [[SM04 Kinetic Theory and the Boltzmann Equation]] §4.1.
 
 > [!result] Key facts
-> Differential: $\mathrm d\sigma/\mathrm d\Omega$ with $\mathrm d^2b=\frac{\mathrm d\sigma}{\mathrm d\Omega}\mathrm d\Omega$ ($\mathbf b$ the impact parameter). Total, identical hard spheres of diameter $d$: $\sigma=\pi d^2$. Collision rate per molecule $\sqrt2\,n\sigma\bar v$; mean free path $\lambda=1/\sqrt2n\sigma$; the $\sqrt2$ is $\langle|\mathbf v_{12}|\rangle/\bar v$.
+> - Differential: $\mathrm d\sigma/\mathrm d\Omega$ with $\mathrm d^2b=\frac{\mathrm d\sigma}{\mathrm d\Omega}\mathrm d\Omega$ ($\mathbf b$ the impact parameter).
+> - Total, identical hard spheres of diameter $d$: $\sigma=\pi d^2$.
+> - Collision rate per molecule $\sqrt2\,n\sigma\bar v$; mean free path $\lambda=1/\sqrt2n\sigma$; the $\sqrt2$ is $\langle|\mathbf v_{12}|\rangle/\bar v$.
 
 > [!intuition] In one picture
 > The effective target area a molecule presents: the area through which an incoming particle must pass to be deflected.

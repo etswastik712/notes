@@ -25,7 +25,9 @@ tags: [subject/climate, type/concept, taught, extra/beyond, src/suhas-post, stat
 - Tilt, eccentricity and the date of perihelion all vary slowly (**Milankovitch cycles**, ~$10^4$–$10^5$ yr) and are thought to pace the glacial–interglacial cycles.
 
 > [!extra-beyond]- Extra (beyond): the three cycles
-> Obliquity 22.1°–24.5° (period ~41 kyr); precession of the equinoxes (perihelion date; ~19–23 kyr); eccentricity 0–0.058 (~100 and 400 kyr). Computed daily-mean insolation at 65° N on 21 June ranges from 428 to 567 W m⁻² between extreme configurations (present: 478) ([[CL10 Global Energy Balance and Meridional Structure#2.3 The orbit|CL10 §2.3]]). Hays, Imbrie & Shackleton (1976, *Science* 194, 1121).
+> - Obliquity 22.1°–24.5° (period ~41 kyr); precession of the equinoxes (perihelion date; ~19–23 kyr); eccentricity 0–0.058 (~100 and 400 kyr).
+> - Computed daily-mean insolation at 65° N on 21 June ranges from 428 to 567 W m⁻² between extreme configurations (present: 478) ([[CL10 Global Energy Balance and Meridional Structure#2.3 The orbit|CL10 §2.3]]).
+> - Hays, Imbrie & Shackleton (1976, *Science* 194, 1121).
 
 Connections: [[Insolation]], [[Snowball Earth]] (ice-albedo feedback amplifies orbital forcing), [[Evolution of Earth and Life - Course Map]], [[Landscapes and Geomorphology - Course Map]] (glaciation).
 

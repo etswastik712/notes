@@ -39,7 +39,9 @@ tags: [subject/climate, type/practice, taught, extra/beyond, src/exam-paper, sta
 > - Eastern side, equatorward flow: $f$ changes, so conservation of absolute vorticity adds positive relative vorticity, and so does friction with the coast. Together they balance the wind's input.
 > - Western side, poleward flow: the latitude change adds negative relative vorticity. Only **strong frictional shear from a narrow, fast current** supplies enough positive vorticity to balance it.
 >
-> 2 marks for a schematic with the correct signs. [!verify] The key's sign language is copied from the NH case. In the SH, $f<0$ and the subtropical gyre is anticlockwise (anticyclonic for the SH), so "negative" and "positive" must be read relative to the hemisphere. The physics (β-effect plus wind torque balanced by western-boundary friction) is the same as [[Climate Sample Questions (2021) - Solved]] Q4.
+> - 2 marks for a schematic with the correct signs. [!verify] The key's sign language is copied from the NH case.
+> - In the SH, $f<0$ and the subtropical gyre is anticlockwise (anticyclonic for the SH), so "negative" and "positive" must be read relative to the hemisphere.
+> - The physics (β-effect plus wind torque balanced by western-boundary friction) is the same as [[Climate Sample Questions (2021) - Solved]] Q4.
 
 > [!solution]- Worked solution · Q4 (3 + 2) · Eastward NH winds deflect south; a missile at 50°N ([[CL12 Rotating Frames and the Coriolis Force]])
 > **Key:** at rest, the poleward horizontal component of gravity (oblate Earth) balances the equatorward horizontal centrifugal component. An eastward wind spins *faster* than the Earth, so its centrifugal force is larger and the equatorward (southward) component wins.

@@ -22,7 +22,8 @@ tags: [subject/analysis, type/concept, taught, extra/beyond, src/lecture-notes, 
 > [!intuition] In one picture
 > A start (1) and a step ($s$) that never goes back to the start and never merges two numbers, with the rule that *nothing exists except what you reach from the start by steps*. That last rule is induction.
 
-**Each axiom is needed:** $\{1\}$ with $s(1)=1$ breaks (P1); $\{1,2\}$ with $s(1)=s(2)=2$ breaks (P2); $\mathbb N\cup\mathbb N'$ (a disjoint second copy) breaks (P3). No finite set works: an injective $s$ on a finite set is onto, contradicting (P1). Any two Peano systems are isomorphic; ZFC gives $0=\varnothing$, $s(x)=x\cup\{x\}$ as a model.
+- **Each axiom is needed:** $\{1\}$ with $s(1)=1$ breaks (P1); $\{1,2\}$ with $s(1)=s(2)=2$ breaks (P2); $\mathbb N\cup\mathbb N'$ (a disjoint second copy) breaks (P3).
+- No finite set works: an injective $s$ on a finite set is onto, contradicting (P1). Any two Peano systems are isomorphic; ZFC gives $0=\varnothing$, $s(x)=x\cup\{x\}$ as a model.
 
 Used in: [[PA16 Peano's Axioms and the Natural Numbers]], [[PA05 Induction and the Number Systems]]. Related: [[Natural Numbers]] · [[Principle of Mathematical Induction]] · [[Recursion Theorem]] · [[Arithmetic on the Natural Numbers from the Successor]] · [[Well-Ordering Principle]].
 

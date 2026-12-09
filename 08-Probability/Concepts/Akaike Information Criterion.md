@@ -26,7 +26,10 @@ tags: [subject/probability, subject/eco-evo, type/concept, extra/book, extra/bey
 - **Pitfall:** it ranks only the models you entered. The "best" of a bad set is still bad; and it is a comparison of fits, not a test of the mechanism.
 
 > [!example] Worked example: weights from Holdo's Table 1 (my computation)
-> At the 10 km lattice (OLS): $I,T,N$ ($\Delta=0$), $I,T,N,F$ ($0.4$), $I,T,N,R$ ($4.1$) give $e^{0}=1$, $e^{-0.2}=0.819$, $e^{-2.05}=0.129$, others $<10^{-9}$. Sum $=1.948$, so $w=0.513,\ 0.420,\ 0.066$. The total weight of models **containing plant N** is 1.000 at both lattices; the total weight of models driven by green *biomass* $G$ is $2\times10^{-24}$ (10 km) and $2\times10^{-10}$ (25 km). So the data decisively favour *intake and protein* over *biomass*, but cannot say whether water (F) matters.
+> - At the 10 km lattice (OLS): $I,T,N$ ($\Delta=0$), $I,T,N,F$ ($0.4$), $I,T,N,R$ ($4.1$) give $e^{0}=1$, $e^{-0.2}=0.819$, $e^{-2.05}=0.129$, others $<10^{-9}$.
+> - Sum $=1.948$, so $w=0.513,\ 0.420,\ 0.066$.
+> - The total weight of models **containing plant N** is 1.000 at both lattices; the total weight of models driven by green *biomass* $G$ is $2\times10^{-24}$ (10 km) and $2\times10^{-10}$ (25 km).
+> - So the data decisively favour *intake and protein* over *biomass*, but cannot say whether water (F) matters.
 
 ![[fig_ee01_aicc.png|700]]
 

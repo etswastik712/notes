@@ -32,13 +32,16 @@ $\hat H=\frac1{2m}[\hat p^2+(m\omega\hat x)^2]$ is a sum of two squares, and $a^
 $\hat a^\dagger=\hat a_-^{\,\dagger}$ gives $\|\hat a\psi\|^2=\langle\psi|\hat a^\dagger\hat a|\psi\rangle\ge0$, so $\langle\hat H\rangle\ge\tfrac12\hbar\omega$ and the lowest state must obey $\hat a\psi_0=0$ (the zero vector is no state), a first-order equation giving $\psi_0\propto e^{-m\omega x^2/2\hbar}$. From $\langle\hat H\rangle=E_n$: $\|\hat a\psi_n\|^2=n$, $\|\hat a^\dagger\psi_n\|^2=n+1$, hence the constants $\sqrt n$, $\sqrt{n+1}$ and $\psi_n=(\hat a^\dagger)^n\psi_0/\sqrt{n!}$ ([[Normalisation of a Wavefunction]]).
 
 ## Operator identities (derived from $[\hat a,\hat a^\dagger]=1$)
-$\hat N=\hat a^\dagger\hat a$, $\ \hat a\hat a^\dagger=\hat N+1$; $\ [\hat N,\hat a]=-\hat a$, $[\hat N,\hat a^\dagger]=\hat a^\dagger$; $\ [\hat a,(\hat a^\dagger)^k]=k(\hat a^\dagger)^{k-1}$ (used to prove orthogonality in QM05 §10). In terms of position and momentum, $\hat x=\sigma(\hat a+\hat a^\dagger)$, $\hat p=\frac{i\hbar}{2\sigma}(\hat a^\dagger-\hat a)$, $\sigma^2=\hbar/2m\omega$. In $\xi$-space $\hat a_\pm=\frac1{\sqrt2}(\xi\mp\partial_\xi)$, and these act on $H_n e^{-\xi^2/2}$ as $H_n\to H_{n+1}$ (raising) and $H_n\to2nH_{n-1}$ (lowering) ([[Hermite Generating Function and Recurrences]]).
+- $\hat N=\hat a^\dagger\hat a$, $\ \hat a\hat a^\dagger=\hat N+1$; $\ [\hat N,\hat a]=-\hat a$, $[\hat N,\hat a^\dagger]=\hat a^\dagger$; $\ [\hat a,(\hat a^\dagger)^k]=k(\hat a^\dagger)^{k-1}$ (used to prove orthogonality in QM05 §10).
+- In terms of position and momentum, $\hat x=\sigma(\hat a+\hat a^\dagger)$, $\hat p=\frac{i\hbar}{2\sigma}(\hat a^\dagger-\hat a)$, $\sigma^2=\hbar/2m\omega$.
+- In $\xi$-space $\hat a_\pm=\frac1{\sqrt2}(\xi\mp\partial_\xi)$, and these act on $H_n e^{-\xi^2/2}$ as $H_n\to H_{n+1}$ (raising) and $H_n\to2nH_{n-1}$ (lowering) ([[Hermite Generating Function and Recurrences]]).
 
 ## Where they appear again
 In momentum space they are $\pm i\times$ the same operators ([[Fourier Invariance of Hermite Functions]]); in the Heisenberg picture $\hat a(t)=\hat ae^{-i\omega t}$ ([[Heisenberg Picture]]); their eigenstates are the **coherent states** ([[Coherent State]]); the algebra $[\hat a,\hat a^\dagger]=1$ is the **Heisenberg algebra** that reappears for every field mode and, in a different guise, in angular momentum (not in the folder). Matrix elements: [[Matrix Elements of Position and Momentum]]; basis: [[Number Basis]]; ordering rules: [[Normal Ordering]].
 
 > [!pitfall] Not observables, and a sign convention
-> $\hat a_\pm$ are **not** Hermitian ($\hat a_\pm^\dagger=\hat a_\mp$), so they are not measured. The lecture's page 9 writes $\hat a_+$ with the sign of $\hat a_-$ (a slip, flagged in [[QM05 The Harmonic Oscillator]] §5). Books such as Sakurai use $\hat a$ for lowering with the same convention; some texts swap the roles of $\hat x$ and $\hat p$ and get $\hat a$ with a factor $i$.
+> - $\hat a_\pm$ are **not** Hermitian ($\hat a_\pm^\dagger=\hat a_\mp$), so they are not measured. The lecture's page 9 writes $\hat a_+$ with the sign of $\hat a_-$ (a slip, flagged in [[QM05 The Harmonic Oscillator]] §5).
+> - Books such as Sakurai use $\hat a$ for lowering with the same convention; some texts swap the roles of $\hat x$ and $\hat p$ and get $\hat a$ with a factor $i$.
 
 Used in: [[QM05 The Harmonic Oscillator]], [[QM06 The Oscillator Toolbox]]. Related: [[Harmonic Oscillator]] · [[Number Operator]] · [[Number Basis]] · [[Hermite Polynomials]] · [[Hermitian Conjugate]] · [[Canonical Commutation Relation]] · [[Commutator]] · [[Coherent State]] · [[Heisenberg Picture]].
 

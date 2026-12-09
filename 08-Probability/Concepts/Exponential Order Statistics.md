@@ -22,7 +22,13 @@ tags: [subject/probability, type/concept, taught, extra/beyond, src/lecture-note
 > [!intuition] In one picture
 > $n$ independent alarm clocks: the first rings at rate $n\lambda$; after that the survivors are "as good as new" (memoryless), so the next ring comes at rate $(n-1)\lambda$, and so on.
 
-Two parallel components, $\lambda=0.1$/h: first failure at $5$ h, system failure at $15$ h on average, $P(\text{gap}>10\,\text{h})=e^{-1}=0.368$. $n=5$: mean gaps $0.2,0.25,0.333,0.5,1$ and $E\max=2.2833$.
+Two parallel components, $\lambda=0.1$/h: first failure at $5$ h, system failure at $15$ h on average,
+
+$$
+P(\text{gap}>10\,\text{h})=e^{-1}=0.368.
+$$
+
+$n=5$: mean gaps $0.2,0.25,0.333,0.5,1$ and $E\max=2.2833$.
 
 Used in: [[PR08 Order Statistics and the Multinomial Distribution]]. Related: [[Order Statistics]] · [[Memoryless Property]] · [[Exponential Distribution]] · [[Independence of Random Variables]].
 

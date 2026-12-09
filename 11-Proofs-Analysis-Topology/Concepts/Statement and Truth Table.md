@@ -16,7 +16,8 @@ tags: [subject/analysis, type/concept, taught, src/lecture-notes, status/draft]
 > 🟢 **taught:** [[Assignment-prems_merged.pdf#page=7|Assignment 1]].
 
 > [!definition] Definition
-> A **statement** is a sentence that is true or false, not both. Connectives $\neg,\wedge,\vee,\Rightarrow,\Leftrightarrow$ have fixed tables; with $n$ variables a truth table has $2^n$ rows. $\vee$ is inclusive; $P\Rightarrow Q$ is false only for ($P$ true, $Q$ false).
+> - A **statement** is a sentence that is true or false, not both. Connectives $\neg,\wedge,\vee,\Rightarrow,\Leftrightarrow$ have fixed tables; with $n$ variables a truth table has $2^n$ rows.
+> - $\vee$ is inclusive; $P\Rightarrow Q$ is false only for ($P$ true, $Q$ false).
 
 > [!intuition] In one picture
 > A statement is true or false; a truth table lists the truth value of a compound under every assignment.
