@@ -126,6 +126,9 @@ $$\Omega_{\rm dist}=g^N,\qquad\Omega_{\rm bosons}=\binom{N+g-1}{N},\qquad\Omega_
 > [!example] Two particles in a box (recomputed; Fig. SM8.1D)
 > Put two particles in levels 1 and 2 of an infinite well of width $L$: $\varphi_n=\sqrt{2/L}\sin(n\pi x/L)$. Distinguishable: $\langle(x_1-x_2)^2\rangle/L^2=\langle x^2\rangle_1+\langle x^2\rangle_2-2\langle x\rangle_1\langle x\rangle_2=0.2827+0.3207-0.5=0.1033$. For the symmetric/antisymmetric combinations $\langle(x_1-x_2)^2\rangle=0.1033\mp2|\langle1|x|2\rangle|^2$ with $\langle1|x|2\rangle=-16L/(9\pi^2)=-0.1801L$: **bosons $0.0384$, fermions $0.1682$**, a ratio of $4.4$ in the mean square, i.e. $2.1$ in the rms separation. *Pure exchange symmetry, with no interaction, changes the rms separation by a factor of 2*: fermions stay apart (the exchange hole), bosons sit closer. (Why the sign: the exchange term $\mp2|\langle1|x|2\rangle|^2$ comes from the cross terms $\varphi_1(x_1)\varphi_2(x_2)\varphi_2(x_1)\varphi_1(x_2)$ of $|\psi_\pm|^2$, which are large where $x_1\approx x_2$; the $+$ combination piles probability there and the $-$ combination removes it.)
 
+> [!postulate] Exchange symmetry · 🔵 Extra beyond
+> Exchanging the complete labels of two identical bosons preserves their state vector. For identical fermions it reverses its sign. Include spin in the one-particle label when counting the allowed occupations.
+
 > [!example] Worked example · Why two identical quanta change the counting
 > <span class="scope-extra-beyond">extra · beyond</span>
 >

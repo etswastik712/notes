@@ -55,9 +55,17 @@ For $\ell=2$ and $s=1/2$, the product has $(2\ell+1)(2s+1)=10$ dimensions. The h
 
 <span class="scope-extra-book">extra · book</span> *Addition of two angular momenta*
 
-Why can the ladder construction skip neither a spin nor a copy? Suppose $j_1\ge j_2$. Let $n_M$ count product states with $m_1+m_2=M$ for $M\ge0$ in the allowed integer or half-integer sequence. For each such state $m_1=M-m_2$ must lie between $-j_1$ and $j_1$, while $m_2$ lies between $-j_2$ and $j_2$. For $0\le M\le j_1-j_2$ every value of $m_2$ fits, so $n_M=2j_2+1$. From $M=j_1-j_2$ up to $j_1+j_2$, the lower bound on $m_2$ is $M-j_1$, giving $n_M=j_1+j_2-M+1$.
+> [!proposition] Allowed total spins
+> Coupling angular momenta $j_1\ge j_2$ gives one copy of each spin from $j_1-j_2$ through $j_1+j_2$, in unit steps. Use the orthogonal decomposition of a finite unitary rotation representation into irreducible spin multiplets.
 
-Each spin-$J$ irreducible multiplet contributes exactly one state at projection $M$ if $J\ge M$. Consequently $n_M-n_{M+1}$ counts copies of spin *exactly* $M$. For $M<j_1-j_2$ the difference is zero. From $j_1-j_2$ through $j_1+j_2$ it equals one, taking the next count beyond the maximum to be zero. This proves the lower and upper limits and the multiplicity using just the known single-spin ladder and the existence of an orthogonal decomposition for unitary rotations.
+> [!proof]+ Count the states a ladder must contain
+> **1. Choose the count.** Why can the ladder construction skip neither a spin nor a copy? Suppose $j_1\ge j_2$. Let $n_M$ count product states with $m_1+m_2=M$ for $M\ge0$ in the allowed integer or half-integer sequence.
+>
+> **2. Enforce both projection bounds.** For each such state $m_1=M-m_2$ must lie between $-j_1$ and $j_1$, while $m_2$ lies between $-j_2$ and $j_2$. For $0\le M\le j_1-j_2$ every value of $m_2$ fits, so $n_M=2j_2+1$. From $M=j_1-j_2$ up to $j_1+j_2$, the lower bound on $m_2$ is $M-j_1$, giving $n_M=j_1+j_2-M+1$.
+>
+> **3. Count the contribution from one multiplet.** Each spin-$J$ irreducible multiplet contributes exactly one state at projection $M$ if $J\ge M$.
+>
+> **4. Subtract the adjacent counts.** Consequently $n_M-n_{M+1}$ counts copies of spin *exactly* $M$. For $M<j_1-j_2$ the difference is zero. From $j_1-j_2$ through $j_1+j_2$ it equals one, taking the next count beyond the maximum to be zero. This proves the lower and upper limits and the multiplicity using just the known single-spin ladder and the existence of an orthogonal decomposition for unitary rotations.
 
 > [!example] Two spin-one states · 🔵 Extra beyond
 > At $M=2$ the only pair is $(1,1)$. At $M=1$ there are two pairs. At $M=0$ there are three. Subtraction gives one spin-2, one spin-1 and one spin-0 sector, with dimensions $5+3+1=9$. In particular, knowing that three basis pairs have projection zero does not mean that three independent singlets exist.

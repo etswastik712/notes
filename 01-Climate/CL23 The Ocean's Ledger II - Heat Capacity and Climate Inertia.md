@@ -45,6 +45,9 @@ tags: [subject/climate, type/chapter, taught, extra/beyond, src/joy, status/draf
 
 A continental climate has big swings, a coastal one small swings. It is not that water "retains heat" better: anything stores heat. The question is **how much the temperature changes per joule absorbed**, i.e. the heat capacity $C$. But *which* heat capacity? The ocean is 4 km deep and the rock under your feet kilometres thick; if all of it took part in every exchange no temperature would ever change. What matters is the **effective** heat capacity: that of the part the weather's push actually reaches. That depends on **how heat gets below the surface**: by **conduction** on land, by **stirring** in the ocean.
 
+> [!definition] An adjustment time · 🔵 Extra beyond
+> Once forcing stops, a linear slab obeys $C\dot T=-\lambda T$. Separating variables gives $\ln[T(t)/T(0)]=-\lambda t/C$. The time $C/\lambda$ for an anomaly to decay to $1/e$ of its initial value is the timescale the seasonal period competes with.
+
 > [!example] Worked example · Derive the lag of a heated mixed layer
 > <span class="scope-extra-beyond">extra · beyond</span>
 >

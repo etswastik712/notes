@@ -47,6 +47,9 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/joy,
 
 The ledgers come in a chain. To explain the heat budget we needed the momentum budget; momentum is **mass × velocity**, and the mass in a cubic metre of seawater is its **density**, which depends on **temperature, salinity and (slightly) pressure**. We have done heat; now salt. And the hook from the Antarctic Circumpolar Current ([[CL24 The Ocean's Ledger III - Wind and the Momentum Ledger]] §9): under the current with no coast, deep water comes up: why was it down there?
 
+> [!definition] Salt inventory and mass fraction · 🔵 Extra beyond
+> Inventory counts the salt mass in a chosen parcel. Mass fraction divides that inventory by total parcel mass. To predict what evaporation does to the second quantity, follow each mass separately.
+
 > [!example] Worked example · Why evaporating water raises salinity
 > <span class="scope-extra-beyond">extra · beyond</span>
 >

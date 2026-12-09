@@ -50,6 +50,9 @@ tags: [subject/climate, type/chapter, taught, extra/beyond, src/joy, status/draf
 - **Cloud radiative effect (CRE)** = (net flux, all skies) − (net flux, clear skies), separately for SW, LW and their sum; the clear-sky flux is that of the whole box with its clouds removed (the "total region" definition used by climate models). Negative = clouds make the Earth (or surface) lose energy relative to clear sky.
 - **Why it is used:** the benchmark for climate-model TOA budgets; clouds are the largest uncertainty in how much warming a given CO₂ causes; monitoring the imbalance; and the link to the ocean (the ocean is where the imbalance shows up as warming).
 
+> [!definition] Covariance of paired flux measurements · 🔵 Extra beyond
+> Covariance is the expected product of the departures of $S$ and $L$ from their respective means. A shared calibration offset can cancel in $S-L$. Independent offsets generally leave uncertainty even if the mean imbalance is small.
+
 > [!example] Worked example · How a small net flux can be significant
 > <span class="scope-extra-beyond">extra · beyond</span>
 >

@@ -11,7 +11,16 @@ tags: [meta, type/meta]
 > 4. Before ending: update *Last session* and *Next actions*; run the link check (see [[Toolkit]]).
 > 5. Work in the order *read primary sources → compute/verify numbers → write note → figures → handout → update indices*.
 
-## Current handoff · 2026-12-01
+## Current handoff · 2026-12-09
+
+The book-format pass went through QF01–QF14, NP01–NP09 and GR01–GR09 first, then the other populated subjects. To read one complete argument from each track, start with the **Worked reading route** in [[Quantum Field Theory - Course Map]], [[Nuclear and Particle Physics - Course Map]] or [[Gravitation - Course Map]]. Each of the 32 chapters contains a visible proof or derivation, physical intuition, a worked example, a chapter map and a guided problem with a solution.
+
+- QF01 now obtains the field Poisson bracket by taking the limit of ordinary bead momenta and testing it on smooth weights. NP03 derives the golden rule from a finite-time transition and explains when a constant rate gives an exponential. GR02 derives the conserved photon energy from time symmetry, then compares a static receiver with a moving one. [[Natural and Geometrised Units]] supplies the conversion from photon energy to wave number and distinguishes reduced from full wavelength.
+- The 236 chapters across the numbered folders include formal arguments, models and observations according to subject. The 1,109 concepts and 451 filed zettel retain their short-reference role. Waves currently has three concepts. Evolution of Earth and Life and Neuroscience have resource maps and no teaching chapters. The chapter and concept templates implement the conventions for new notes.
+- [[Advanced Physics Coverage and Sources]] records the precise boundaries of the two-loop, weak-operator, nuclear-data and compact-star calculations. Synthetic data and original exercises carry extra-beyond labels. Use the local Avtar PDFs for the mathematics, including the delta distribution in QF01 and Plancherel in NP03.
+- [[Vault Audit#Book-format verification · 2026-12-09]] records the regression checks. For a later depth pass, the first concrete QFT extension is the spin and diagram sum taken as input in QF09. Keep the existing two-operator running calculation in the same section.
+
+## Previous handoff · 2026-12-01
 
 ### QFT, nuclear and particle physics, and gravitation handoff
 
@@ -26,7 +35,7 @@ tags: [meta, type/meta]
 - **Depth revision, 2026-12-01:** revised all 32 main chapters and the four prerequisite chapters using QM05 and QM11 for editorial comparison. The main chapters now total about 58,500 words, approximately double the first pass. Every main chapter has an intuition callout, derivations, worked examples, a figure, a chapter map, a summary and a multi-step guided problem with a worked solution. The openings develop mixed string boundaries and mode projections, threshold recoil and nuclear models, and tidal and clock measurements from first principles.
 - **Extended applications:** QFT now carries explicit spin sums, two-body phase space, finite subtraction, a scalar effective potential, colour completeness, anomaly checks, vortex flux and Compton limits. NPP adds detector acceptance, electric and magnetic form factors, hadron-collider kinematics, matter oscillations and resonant stellar rates. GR adds the variational and curvature algebra, FLRW component histories, wave generation, conformal charts and the Euclidean horizon temperature.
 - **Verification:** 54 archive PDFs match all 360 catalogue units and their indexed physical pages. All 32 main chapters appear in their course maps and canvases. The eight interactive tools have rendered previews, and their defaults and slider edges passed scripted checks. The standard link checker found zero issues, and strict missing and ambiguous counts were unchanged from baseline. Home, course atlases, the glossary and the source crosswalk were refreshed.
-- **Remaining expansion recorded for later study:** the current chapters vary in length and later topics are more compact than mature QM chapters. [[Advanced Physics Coverage and Sources]] identifies longer calculations to develop, including Peskin–Schroeder's complete two-loop worked example, explicit gauge-theory matching and selected one-loop electroweak terms, detailed data fits, and numerical stellar structure. The chapter sources retain postgraduate core scope.
+- **Subsequent coverage.** The December 9 handoff and [[Advanced Physics Coverage and Sources]] supersede the original expansion list.
 
 
 - Same-day recheck. The TD2213 formula sheet now follows the local taught scope and includes Tutorial 4. TH10 distinguishes stream pressure, moving-boundary work and the reaction contribution to total moles. Climate adds the booklet’s mixed-layer salt equation, tutorial app links and more concise exam cards. Verification details are in [[Vault Audit]].
@@ -307,6 +316,9 @@ tags: [meta, type/meta]
 - Did **not** commit anything to git. Did not spawn parallel workers (not asked; they used about half of the usage last time).
 
 ## Next actions
+
+For the current physics work, use the dated handoff at the top. The following list records the earlier subject queue.
+
 1. Review feedback on EE01, EE02 and on the 15 climate chapters.
 1b. **Review of QM09** (2026-10-29): depth (≈12.6k words, above the 4.5–7k guide: say if §11–§13 should become a separate chapter), the 🟡/🔵 labelling (no lecture source for spin), the illustrative silver-beam parameters in §2, and whether a QM09 formula sheet / LaTeX handout is wanted.
 2. **Eco-evo and quantum mechanics are drafted.** Awaiting user review of depth, the 🟡/🔵 split, the instructor questions in Pending 00 and the QM gaps (Lectures 1–5, tunnelling). **Quantum mechanics, thermodynamics, probability and proofs/analysis/topology are drafted.** The user's list is complete; remaining subjects (04 Evolution of Earth and Life, 05 Landscapes, 07 Waves, 10 Group Theory, 12 Inorganic Chemistry, 13 Neuroscience) have stub course maps. **Awaiting user review and instructions.** Questions for the instructors: PR06 and PA06–PA07 scope, Lectures 1–16 of the proofs course, the 27 Aug updated probability notes, the thermo syllabus, QM Lectures 1–5.

@@ -27,6 +27,9 @@ A thermochronometer gives the **time $t$** since the rock cooled through a **clo
 - **Averaging.** A rate is a mean over the interval it spans; short intervals see bursts (glacial valley incision), long intervals smooth them out.
 - **Spatial correlation bias** 🔵 (a toy of mine): take two places with **constant** exhumation, $0.2$ mm/yr and $1.0$ mm/yr, and one closure depth $z_c=4$ km (assumed). The slow place records an age $4\ \text{km}/0.2\ \text{mm yr}^{-1}=20$ Ma, the fast place $4$ Ma. Pool the two data sets **by age**: the young age bin ($<5$ Ma) contains only the fast place ($1.0$ mm/yr) and the old bin ($15$–$25$ Ma) only the slow place ($0.2$ mm/yr): the pooled record shows a **five-fold "acceleration" towards the present**, although **neither place ever changed**. This is the mechanism named in the paper's title, in its simplest possible form.
 
+> [!definition] The weighting implicit in a pooled mean · 🔵 Extra beyond
+> The fraction of samples from each region sets its weight. Two age bins can therefore represent different regional mixtures even when sampled sites show no change through time.
+
 > [!example] Worked example · Why pooled samples can imitate a time trend
 > <span class="scope-extra-beyond">extra · beyond</span>
 >

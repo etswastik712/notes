@@ -82,6 +82,9 @@ Write $\hat H=-\dfrac{\hbar^2}{2m}\dfrac1{r^2}\dfrac{\partial}{\partial r}\Big(r
 $$\boxed{\Big[-\frac{\hbar^2}{2m}\Big(\frac{d^2}{dr^2}+\frac2r\frac{d}{dr}\Big)+\frac{\hbar^2l(l+1)}{2mr^2}-\frac{e^2}{4\pi\epsilon_0r}-E\Big]R(r)=0} .$$
 Compared with 2D (QM11 §4), $\frac1r\to\frac2r$ and $l^2\to l(l+1)$. The **effective potential** $\frac{\hbar^2l(l+1)}{2mr^2}-\frac{e^2}{4\pi\epsilon_0r}$ has a centrifugal wall for $l\ge1$; with $u=rR$ the equation becomes a 1D Schrödinger equation for $u$ in that potential (the substitution Griffiths uses).
 
+> [!assumption] The hydrogen length scale · 🔵 Extra beyond
+> Use the relative electron–nucleus coordinate $r$, reduced mass $\mu$ and point-charge attraction $-k/r$. For an $s$ state the spatial wavefunction depends only on $r$. Normalisability at infinity fixes the sign of a decaying exponential.
+
 > [!example] Worked example · Why the hydrogen ground state has an exponential length scale
 > <span class="scope-extra-beyond">extra · beyond</span>
 >

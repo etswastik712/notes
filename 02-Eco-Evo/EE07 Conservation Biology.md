@@ -217,6 +217,9 @@ Slide 26 says that after the reform "**better surveys [were] undertaken using ca
 > **Detection probability.** If the per-occasion capture probability is $p=0.1$ and there are $K=10$ occasions, an animal is caught at least once with probability $p^*=1-0.9^{10}=0.651$. Counting $C=30$ distinct tigers then gives $\hat N=30/0.651=46$: a raw count of 30 would have missed a third of the animals.
 > **From prey.** With prey density $D_p$ per km², "one tiger per 500 prey" predicts $D_p/5$ tigers per 100 km²: $D_p=50$ gives 10 per 100 km²; reaching the upper observed densities (12–18) needs about 60–90 prey per km².
 
+> [!definition] An individual's detection probability · 🔵 Extra beyond
+> For an animal present in the survey area, $p$ is the probability the protocol records it at least once during the specified window. Weather, effort and survey design can change $p$ between counts.
+
 > [!example] Worked example · A census can rise with constant abundance
 > <span class="scope-extra-beyond">extra · beyond</span>
 >

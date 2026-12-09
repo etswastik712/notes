@@ -50,6 +50,8 @@ If each nucleus has constant probability $\lambda\,dt$ of decaying over $dt$, $d
 
 <span class="scope-extra-book">extra · book</span> *Griffiths §6.2 for phase space and the golden rule. Here $\lambda$ is a probability per unit time and $\Gamma=\hbar\lambda$ is an energy.*
 
+For the Fourier normalisation used in step 3, see [[physics/mathematical-physics/books/avtar-mathematical-methods/fourier-analysis-and-integral-transforms/transforms.pdf#page=25|Avtar, Plancherel’s theorem, PDF p. 25]].
+
 > [!assumption] One weak interaction and many accessible final states
 > Prepare a parent energy eigenstate $i$ at time zero. Write $H=H_0+V$, with $V$ time independent. Use final eigenstates of $H_0$ counted in a large box, then take the continuum limit. Over the observation time the parent must still have survival probability close to one.
 
@@ -58,7 +60,7 @@ If each nucleus has constant probability $\lambda\,dt$ of decaying over $dt$, $d
 >
 > **2. Integrate before imposing energy conservation.** Set $\Delta E=E_f-E_i$ and $x=\Delta E\,t/(2\hbar)$. Integration from zero to $t$ gives $c_f=-(i/\hbar)V_{fi}\,t\,e^{ix}\sin(x)/x$. Thus $P_f=|V_{fi}|^2 t^2\operatorname{sinc}^2(x)/\hbar^2$, where $\operatorname{sinc}(0)=1$. The central peak height grows as $t^2$, while its first zero is at $|\Delta E|=2\pi\hbar/t$.
 >
-> **3. Count the final states under that peak.** If $\rho(E)\,dE$ counts states in an interval, sum $P_f$ by integration. Suppose $\rho(E)\overline{|V_{fi}|^2}$ varies little across the peak, where the bar averages states at that energy. Change variables using $dE=(2\hbar/t)dx$. The area $\int_{-\infty}^{\infty}\operatorname{sinc}^2(x)\,dx=\pi$ follows from Parseval: the Fourier transform $\int_{-1}^1e^{-ixs}ds=2\sin(x)/x$ has squared integral $2\pi\int_{-1}^1ds=4\pi$. Extending the energy integral this way requires the initial energy to lie well inside the continuum.
+> **3. Count the final states under that peak.** If $\rho(E)\,dE$ counts states in an interval, sum $P_f$ by integration. Suppose $\rho(E)\overline{|V_{fi}|^2}$ varies little across the peak, where the bar averages states at that energy. Change variables using $dE=(2\hbar/t)dx$. The area $\int_{-\infty}^{\infty}\operatorname{sinc}^2(x)\,dx=\pi$ follows from Parseval’s identity. The Fourier transform $\int_{-1}^1e^{-ixs}ds=2\sin(x)/x$ has squared integral $2\pi\int_{-1}^1ds=4\pi$. Extending the energy integral this way requires the initial energy to lie well inside the continuum. In a finite box the peak should still contain many levels. If their typical spacing is $d$ and the density changes appreciably on energy scale $W$, the working window is $d\ll 2\pi\hbar/t\ll W$. At very short times the peak samples too wide an energy range. At very long times a finite box resolves individual levels.
 >
 > **4. Read the slope.** The inclusive probability becomes $P_{\rm out}(t)\simeq(2\pi/\hbar)\rho(E_i)\overline{|V_{fi}|^2}\,t$. Its slope is the golden-rule rate $\lambda$. Units give $(\mathrm{energy})^2/[(\mathrm{energy})(\mathrm{energy}\cdot\mathrm{time})]=1/\mathrm{time}$. If each surviving parent continues to see this same rate on successive coarse time intervals, its survival probability obeys $\dot P_{\rm surv}=-\lambda P_{\rm surv}$. That extra physical assumption yields the exponential used above.
 

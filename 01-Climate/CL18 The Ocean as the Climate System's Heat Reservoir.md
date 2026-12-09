@@ -115,6 +115,9 @@ The stored energy is a heat capacity times a temperature, $E=C_eT_e$ (4.3). **At
 
 **The damped slab** 🔵 (the interactive tool): $C\,dT/dt=Q_0\cos\omega t-\lambda T$ with $C=\rho c_wh$ gives the steady response $T=A\cos(\omega t-\phi)$, $A=Q_0/\sqrt{(C\omega)^2+\lambda^2}$, $\tan\phi=C\omega/\lambda$. With $Q_0=100$ W m⁻², $\lambda=20$ W m⁻² K⁻¹: $h=25$ m: $A=3.5$ K ($\phi=46^\circ$); $h=50$ m: $2.16$ K ($64.4^\circ$); $h=100$ m: $1.16$ K ($76.5^\circ$). *Without* damping, $A=Q_0/C\omega$ ($4.8$, $2.4$, $1.2$ K). The relaxation time of a 50 m layer is $C/\lambda=0.33$ yr. The ocean's thick, well-mixed layer is why the **sea-surface temperature lags the sun by a couple of months and varies by only a few kelvin**, and why a continent a thousand km from the sea has the climate it has ([[CL15 Monsoons]], [[CL17 Orbital Forcing and Glacial Cycles]] §4 continentality). *Hartmann Exercise 4.1* (a 100 m layer warming by 5 K in 3 months absorbs $267$ W m⁻²; the atmosphere warming by 20 K, $26$ W m⁻²) fixes the scale.
 
+> [!definition] Heat capacity per unit area · 🔵 Extra beyond
+> For a mixed layer of depth $h$, $C_A$ is the energy per unit area needed for a one-kelvin warming. A surface flux in $\mathrm{W\,m^{-2}}$ can therefore be compared directly with $C_A\,dT/dt$.
+
 > [!example] Worked example · How layer depth changes an observed temperature trend
 > <span class="scope-extra-beyond">extra · beyond</span>
 >

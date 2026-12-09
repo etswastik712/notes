@@ -79,6 +79,9 @@ The guide's **southern leg** (Jambhulwadi, Khandala, Pargaon, Mandhardev Ghat, K
 4. **Fracture or joint?** Cooling joints bound columns; **structural fracture zones** and dykes steer drainage (right-angle tributaries).
 5. **Rejuvenation?** Knick zones, entrenched meanders, natural arch, potholes and cascades: recent incision into a rigid bedrock ([[LS23 Bedrock Channels and River Incision]]).
 
+> [!observation] What to record at a possible flow contact · 🔵 Extra beyond
+> Record a way to relocate the exposure, which layer lies above the other, how far their contact can be traced and whether weathering is visible. These observations allow the proposed flow boundary to be tested on a return visit.
+
 > [!example] Worked example · From a field texture to a testable interpretation
 > <span class="scope-extra-beyond">extra · beyond</span>
 >

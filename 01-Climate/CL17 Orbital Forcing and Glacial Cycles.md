@@ -136,6 +136,9 @@ The southern hemisphere receives **relatively more insolation in its summer** th
 
 <!-- interactive:end -->
 
+> [!assumption] One Kepler orbit · 🔵 Extra beyond
+> Hold the size and shape of the orbit fixed. Equal orbital angles sweep out different elapsed times. At a particular latitude, day length and solar elevation also vary over the year.
+
 > [!example] Worked example · Why a changing season need not mean a changing annual total
 > <span class="scope-extra-beyond">extra · beyond</span>
 >

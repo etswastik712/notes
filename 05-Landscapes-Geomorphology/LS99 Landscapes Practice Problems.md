@@ -154,6 +154,9 @@ Problems are grouped by chapter; each states what is given and asks for a specif
 > A barchan dune $H=3$ m high experiences a sand flux $Q_s=12 \mathrm{m^2yr^{-1}}$. How far does it migrate in a decade, and how does this compare with a neighbouring $H=15$ m dune under the same wind?\\[4pt]
 > **Solution.** $u_d=Q_s/H=12/3=4 \mathrm{m yr^{-1}}$; in $10$ yr, $40$ m. The larger dune: $u_d=12/15=0.8 \mathrm{m yr^{-1}}$, $8$ m in a decade – five times slower, illustrating $u_d\propto1/H$ (§17.3).
 
+> [!definition] Basin-mean lowering rate · 🔵 Extra beyond
+> Divide the solid volume removed per unit time by the basin area. Inferring that volume from exported sediment requires accounting for sediment storage. A porous bulk sample can also require a density correction.
+
 > [!example] Worked example · Check an erosion-rate answer with two independent units
 > <span class="scope-extra-beyond">extra · beyond</span>
 >

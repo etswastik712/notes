@@ -180,6 +180,9 @@ Wildebeest outnumber all other mammal populations of the Serengeti combined; the
 >
 > **Limits.** $K$ is assumed; real predators also *learn to follow* the herd; if $N/w<K$ (small herds) there is no cap at all and, as Hopcraft notes, synchrony can even attract predators. The bound shows the *logic* of the argument, not the size of the effect.
 
+> [!model] A survey with incomplete detection · 🔵 Extra beyond
+> Suppose each present individual has one chance $p$ of being recorded, with correct identification and no double counts. For abundance $N$, the expected count is $pN$. One count therefore leaves two quantities to be inferred.
+
 > [!example] Worked example · From an observation to a discriminating prediction
 > <span class="scope-extra-beyond">extra · beyond</span>
 >

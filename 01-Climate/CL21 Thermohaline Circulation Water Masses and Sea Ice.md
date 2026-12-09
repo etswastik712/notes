@@ -52,6 +52,9 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/neen
 
 As in [[CL19 Wind-Driven Ocean Circulation]] §1: the **wind-driven** circulation (fast, ~50 cm/s–4 m/s, surface 50–200 m, ~10 % of the ocean, days to seasons) is forced by **momentum** exchange; the **thermohaline** circulation is driven by **density variations imposed at the sea surface by exchange of heat and fresh water with the atmosphere (buoyancy)**; it is very slow (<1 cm/s), deep (~1000–4500 m), global, covers **~90 %** of the ocean, and has a **time scale of ~1000 years**. The word *thermohaline* = temperature + salinity; "**overturning circulation**" is the modern synonym used in Hartmann's text.
 
+> [!definition] Two local slopes of the seawater equation of state · 🔵 Extra beyond
+> At fixed pressure, $\alpha=-\rho^{-1}(\partial\rho/\partial T)_{S,p}$ and $\beta=\rho^{-1}(\partial\rho/\partial S)_{T,p}$. State the salinity scale before assigning $\beta$ a numerical value.
+
 > [!example] Worked example · Equal density from two different changes
 > <span class="scope-extra-beyond">extra · beyond</span>
 >

@@ -276,6 +276,8 @@ Use the wave equation to find $\partial_t\mathcal H=\rho u_tu_{tt}+Tu_xu_{xt}=\p
 
 <span class="scope-extra-book">extra · book</span> *Classical canonical fields, Peskin–Schroeder §2.2. Use the finite-dimensional bracket in [[CM09 Hamilton's Equations and Poisson Brackets]].*
 
+The sampling identity used below is worked in [[physics/mathematical-physics/books/avtar-mathematical-methods/vector-calculus/integral-theorems.pdf#page=42|Avtar, The Dirac delta in calculations, PDF p. 42]].
+
 > [!definition] Momentum in a cell
 > Take equal cells of length $a$ on a uniform string. The bead coordinate is $u_j=u(x_j)$ and the cell mass is $\rho a$. Its momentum is $p_j=\rho a\dot u_j=a\pi_j$. Thus $\pi_j$ measures momentum per unit length. Use interior cells with fixed endpoints, or periodic cells.
 

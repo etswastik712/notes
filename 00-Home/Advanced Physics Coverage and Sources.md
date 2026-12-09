@@ -36,7 +36,7 @@ Go to [[Quantum Field Theory - Course Map]], [[Nuclear and Particle Physics - Co
 | Chs. 19–21 | Schwartz gauge breaking and anomaly chapters | [[QF12 Electroweak Theory Symmetry Breaking and Anomalies]], [[QF14 Radiative and Collider Calculations]] |
 | Projects | Jets, symmetry breaking and Higgs applications | QF09 effective potential, QF14 jet and Higgs calculations |
 
-QFT I follows the classical-to-canonical route through spinors, photons and tree-level QED. QFT II follows the functional-integral route through Gaussian fields, semiclassical calculations and running. Yang–Mills, QCD and electroweak applications bridge to IISER Pune's Standard Model course. Peskin–Schroeder's Ch. 22 is frontier reading. The postgraduate core here reaches the earlier chapters' main physics and selected calculations. QF09 derives a one-loop scalar potential and works a two-operator running example. Further calculations include the full two-loop example, the scalar-QED Coleman–Weinberg calculation, physical anomalous-dimension matrices, chiral-loop projections and complete weak one-loop corrections.
+QFT I follows the classical-to-canonical route through tree-level QED. QFT II develops functional integrals, renormalisation, Yang–Mills theory and QCD, then connects to electroweak physics. QF08 subtracts two-loop chains and a diagram with overlapping divergences in Euclidean momentum subtraction. QF09 treats the scalar-QED Coleman–Weinberg potential and runs two weak-current operators with a physical one-loop mixing matrix. The spin and diagram sum supplying that matrix is an explicit input. QF11 derives the one-loop colour coefficient and the leading chiral pion mass relation. QF12 works the four-dimensional Abelian axial anomaly by spectral flow. The full timelike two-loop amplitude in Peskin–Schroeder's threshold scheme, chiral-loop matching and complete one-loop electroweak observables lie beyond these worked examples. Chapter 22 is frontier reading.
 
 ## Nuclear and particle physics coverage
 
@@ -50,19 +50,19 @@ QFT I follows the classical-to-canonical route through spinors, photons and tree
 | Krane chs. 2–5 | Nuclear units, forces, masses and models | NP01, [[NP02 Nuclear Binding and Nuclear Models]] |
 | Krane chs. 6–14 | Decays, radiation, detectors, reactions | [[NP03 Nuclear Decay and Reaction Rates]], NP04, [[NP09 Nuclear Reactions Spectroscopy and Astrophysics]] |
 
-NPP I is aligned with the breadth of IISER Pune's Nuclear and Particle Physics course. Advanced NPP continues into partons, weak and flavour physics, Standard Model inference, reactions, spectroscopy and nuclear astrophysics. NP04 includes a two-parameter elastic electric and magnetic form-factor example. Further calculations include axial fits, multi-channel statistics and quantitative nuclear structure fits.
+NPP I follows the breadth of IISER Pune's Nuclear and Particle Physics course. Advanced NPP continues into partons, weak and flavour physics, Standard Model inference, reactions, spectroscopy and nuclear astrophysics. NP02 fits the inertia of a model rotational band and tests the residuals. NP04 includes both elastic electric and magnetic form factors and an illustrative axial-radius fit. NP08 works a two-channel counting likelihood. These exercises use constructed data to teach inference. A reanalysis of a measured spectrum or a published experiment with its full systematic covariance would require a separate dataset.
 
 ## Gravitation coverage
 
 | Depth | Source | Reading sequence |
 |---|---|---|
-| GR I entry | Schutz chs. 1–2, §8.4, Carroll `1, 4 | [[GR01 Newtonian Gravity Tides and Free Fall]], [[GR02 Spacetime Clocks Light Cones and Redshift]] |
-| GR I geometry | Schutz chs. 6–7, Carroll `2–3 | [[DM19 Metrics Connections and Curvature]], [[GR03 Geodesics Curvature and Geodesic Deviation]] |
+| GR I entry | Schutz chs. 1–2, §8.4, Carroll §§1, 4 | [[GR01 Newtonian Gravity Tides and Free Fall]], [[GR02 Spacetime Clocks Light Cones and Redshift]] |
+| GR I geometry | Schutz chs. 6–7, Carroll §§2–3 | [[DM19 Metrics Connections and Curvature]], [[GR03 Geodesics Curvature and Geodesic Deviation]] |
 | GR I field equation | Schutz ch. 8, Carroll §4 | [[GR04 Einstein Equation and the Newtonian Limit]] |
-| GR I solutions | Schutz chs. 10–12, Carroll `7–8 | [[GR05 Schwarzschild Geometry and Classical Tests]], [[GR06 FLRW Geometry and Cosmological Expansion]] |
-| GR II | Schutz chs. 9–11, Carroll `6–8, Tong `4–6 | [[GR07 Linearised Gravity and Gravitational Waves]], [[GR08 Horizons Kerr Geometry and Compact Stars]], [[GR09 Rindler Horizons and Constant Curvature Spacetimes]] |
+| GR I solutions | Schutz chs. 10–12, Carroll §§7–8 | [[GR05 Schwarzschild Geometry and Classical Tests]], [[GR06 FLRW Geometry and Cosmological Expansion]] |
+| GR II | Schutz chs. 9–11, Carroll §§6–8, Tong §§4–6 | [[GR07 Linearised Gravity and Gravitational Waves]], [[GR08 Horizons Kerr Geometry and Compact Stars]], [[GR09 Rindler Horizons and Constant Curvature Spacetimes]] |
 
-GR I follows the institute's Gravitation and Cosmology outline. GR II covers its advanced waves, horizon and constant-curvature themes at introductory postgraduate depth. GR08 and GR09 derive horizon and conformal coordinates and connect the regular Euclidean period to horizon temperature. Further calculations include stellar integration for a chosen equation of state and the frequency-dependent Hawking spectrum with boundary conditions and scattering.
+GR I follows the institute's Gravitation and Cosmology outline. GR II covers waves, horizons and constant-curvature spacetimes at introductory postgraduate depth. GR08 solves a uniform-density stellar interior analytically, integrates a compressible polytrope to its surface and checks convergence under step refinement. It derives the Schwarzschild scalar scattering barrier, the associated boundary conditions and the frequency-resolved flux in terms of transmission probabilities. This treatment takes the Hawking occupation as input. Numerical transmission curves and the quantum-field derivation of particle creation lie outside the example. GR08 also relates the regular Euclidean period to horizon temperature. GR09 compares the causal boundaries of de Sitter and anti-de Sitter spacetimes and calculates the radial light-travel time in global anti-de Sitter coordinates.
 
 ## Prerequisite ownership and course references
 

@@ -47,6 +47,9 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/joy,
 
 Momentum (O4), salt (O5), and now **mass**: heavy water sinks, but sea level is not falling, so the same amount has to come back up somewhere. Today: where it sinks, where and how it comes up, how long the round trip takes, and whether it can stop. (Opening question carried from O5: along 165°W in the Pacific there is **no salty tongue from the north**. Why not?)
 
+> [!definition] Transport through a section · 🔵 Extra beyond
+> Choose a normal direction. The signed volume transport is $Q=\int_A\mathbf u\cdot\mathbf n\,dA$ in $\mathrm{m^3\,s^{-1}}$. Opposite flows enter with opposite signs. Including the area tells us how much a narrow fast current contributes.
+
 > [!example] Worked example · Why overturning transport across a closed section must balance
 > <span class="scope-extra-beyond">extra · beyond</span>
 >

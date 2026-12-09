@@ -150,6 +150,9 @@ The lecture's warning (sl. 47): this is how Darwin *framed* the argument, "NOT h
 - **similar species living close together**: species arise from neighbouring ancestors and disperse only slowly;
 - **distribution patterns such as the Wallace line**: deep water that land animals could not cross separates two faunas that diverged independently on either side.
 
+> [!definition] Relative fitness over one generation · 🔵 Extra beyond
+> Give each inherited type a weight proportional to its expected contribution to the next generation. Scaling all weights by the same constant leaves the descendant frequencies unchanged. Faithful transmission is a separate biological assumption.
+
 > [!example] Worked example · Separate inheritance from a change in who survives
 > <span class="scope-extra-beyond">extra · beyond</span>
 >

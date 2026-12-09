@@ -75,6 +75,9 @@ with the **index of refraction** $n$ (usually a function of frequency; ED06). In
 > [!pitfall] Wave equation ≠ Maxwell
 > "Whereas every solution to Maxwell's equations (in empty space) must obey the wave equation, the converse is not true; Maxwell's equations impose extra constraints" (Griffiths §9.2.2). A solution of $\nabla^2\mathbf E=\mu_0\epsilon_0\ddot{\mathbf E}$ need not be divergence-free, and the $\mathbf B$ associated with a given $\mathbf E$ is fixed by Faraday's law, not free.
 
+> [!definition] Transverse to a wavevector · 🔵 Extra beyond
+> A transverse field has zero component along the plane wave's wavevector $\mathbf k$. The source-free Maxwell divergence equations decide whether a longitudinal component can survive.
+
 > [!example] Worked example · Why a vacuum plane wave is transverse
 > <span class="scope-extra-beyond">extra · beyond</span>
 >
