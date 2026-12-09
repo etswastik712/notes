@@ -66,7 +66,7 @@ This is derivable from Maxwell's equations (ED03 §4.2), so "conservation of cha
 
 $$\frac{\mathrm dW}{\mathrm dt}=\int_V\mathbf E\!\cdot\!\mathbf J\,\mathrm d\tau\quad(\text{Griffiths (8.6), Jackson (6.103)}).$$
 
-> [!derivation] Derivation · Derivation
+> [!derivation] Derive Poynting's local energy balance
 > **1.** Eliminate $\mathbf J$ with the Ampère-Maxwell law, $\mathbf J=\tfrac1{\mu_0}\nabla\times\mathbf B-\epsilon_0\partial_t\mathbf E$, and use the product rule $\nabla\!\cdot\!(\mathbf E\times\mathbf B)=\mathbf B\!\cdot\!(\nabla\times\mathbf E)-\mathbf E\!\cdot\!(\nabla\times\mathbf B)$ with Faraday's law $\nabla\times\mathbf E=-\partial_t\mathbf B$:
 >
 > $$\mathbf E\!\cdot\!\mathbf J=-\frac1{\mu_0}\nabla\!\cdot\!(\mathbf E\times\mathbf B)-\frac12\frac{\partial}{\partial t}\Bigl(\epsilon_0E^2+\frac1{\mu_0}B^2\Bigr)\quad(\text{Griffiths (8.8)}).$$

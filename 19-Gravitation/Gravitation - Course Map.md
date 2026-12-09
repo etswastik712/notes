@@ -14,6 +14,12 @@ Start with two freely falling masses and ask whether their separation changes. N
 
 **Canvas.** [[Gravitation - Course Map.canvas|Follow the course on the canvas]].
 
+## Worked reading route
+
+1. Begin with the neighbouring freely falling masses in [[GR01 Newtonian Gravity Tides and Free Fall]]. Then follow [[GR02 Spacetime Clocks Light Cones and Redshift#Verify the redshift sign by a second route|one photon between two clocks]]. Identify the conserved quantity along the ray and the energy each clock measures locally.
+2. After geodesics and curvature, use [[GR04 Einstein Equation and the Newtonian Limit#Where does the one-half in the Einstein tensor come from?|the contracted Bianchi identity]] to see why a conserved matter source constrains the form of the field equation.
+3. Use [[GR08 Horizons Kerr Geometry and Compact Stars#Solve a stellar interior all the way to its central pressure|the constant-density star]] as an analytic check before [[GR08 Horizons Kerr Geometry and Compact Stars#Integrate a compressible star and check the surface numerically|integrating a compressible star]]. The surface condition has the same physical meaning in both calculations.
+
 ~~~mermaid
 flowchart LR
   A["Newtonian tides and free fall"] --> B["Clocks and light cones"]

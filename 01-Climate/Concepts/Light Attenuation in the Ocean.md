@@ -23,7 +23,7 @@ tags: [subject/climate, type/concept, taught, src/neena, src/book, status/draft]
 
 Heating is deposited over tens of metres while cooling is at the surface.
 
-Used in: [[CL18 The Ocean as the Climate System's Heat Reservoir]]. Related: [[Mixed Layer]] · [[Radiative Extinction]] · [[Optical Depth]].
+Used in: [[CL18 The Ocean as the Climate System's Heat Reservoir]]. Related: [[Mixed Layer]] · [[radiative-extinction|Radiative Extinction]] · [[optical-depth|Optical Depth]].
 
 ## Linked from
 ```dataview

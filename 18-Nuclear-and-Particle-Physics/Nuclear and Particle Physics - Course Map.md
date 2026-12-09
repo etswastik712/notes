@@ -14,6 +14,12 @@ There are two routes through the same physics. Start from measured nuclear masse
 
 **Canvas.** [[Nuclear and Particle Physics - Course Map.canvas|Follow the course on the canvas]].
 
+## Worked reading route
+
+1. After the kinematics in [[NP01 Scales Relativistic Kinematics and Thresholds]], use [[NP02 Nuclear Binding and Nuclear Models#Infer a rotational moment of inertia from multiple levels|the fit to three nuclear levels]]. Predict the next level from the rotation model, then compare the residuals to the assumed errors.
+2. Follow [[NP03 Nuclear Decay and Reaction Rates#How a finite observation time produces the golden rule|one parent state into a continuum of daughters]]. Compare the height and width of the finite-time peak before using a decay rate in a spectrum calculation.
+3. Connect nuclear beta decay to the charged weak current. In [[NP07 Weak Interactions Mixing and Neutrinos#Derive the CKM matrix and count which complex phases can matter|the CKM phase count]], identify which changes of quark basis can change an observable.
+
 ~~~mermaid
 flowchart LR
   A["Resolution, thresholds and observables"] --> B["Nuclear stability and models"]

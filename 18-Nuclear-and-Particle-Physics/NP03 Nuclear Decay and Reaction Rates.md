@@ -46,6 +46,25 @@ If each nucleus has constant probability $\lambda\,dt$ of decaying over $dt$, $d
 > [!example] Count after two half-lives · 🔵 Extra beyond
 > Starting with $8.0\times10^4$ nuclei of half-life $4.0\,\mathrm h$, at $8\,\mathrm h$ about $2.0\times10^4$ remain. Activity is $N\ln2/(4\times3600)\simeq0.963\,\mathrm{Bq}$. For a $30\%$ branch, its initial activity at that time is $0.289\,\mathrm{Bq}$.
 
+### How a finite observation time produces the golden rule
+
+<span class="scope-extra-book">extra · book</span> *Griffiths §6.2 for phase space and the golden rule. Here $\lambda$ is a probability per unit time and $\Gamma=\hbar\lambda$ is an energy.*
+
+> [!assumption] One weak interaction and many accessible final states
+> Prepare a parent energy eigenstate $i$ at time zero. Write $H=H_0+V$, with $V$ time independent. Use final eigenstates of $H_0$ counted in a large box, then take the continuum limit. Over the observation time the parent must still have survival probability close to one.
+
+> [!derivation]+ From transition amplitude to rate
+> **1. Let phases accumulate.** Write the state as $\sum_n c_n(t)e^{-iE_nt/\hbar}|n\rangle$. Inserting it in the Schrödinger equation cancels the $H_0$ terms. Initially $c_i=1$. Keeping the first power of $V$ gives $\dot c_f=-(i/\hbar)V_{fi}e^{i(E_f-E_i)t/\hbar}$. Paths that transfer at different times acquire different phases.
+>
+> **2. Integrate before imposing energy conservation.** Set $\Delta E=E_f-E_i$ and $x=\Delta E\,t/(2\hbar)$. Integration from zero to $t$ gives $c_f=-(i/\hbar)V_{fi}\,t\,e^{ix}\sin(x)/x$. Thus $P_f=|V_{fi}|^2 t^2\operatorname{sinc}^2(x)/\hbar^2$, where $\operatorname{sinc}(0)=1$. The central peak height grows as $t^2$, while its first zero is at $|\Delta E|=2\pi\hbar/t$.
+>
+> **3. Count the final states under that peak.** If $\rho(E)\,dE$ counts states in an interval, sum $P_f$ by integration. Suppose $\rho(E)\overline{|V_{fi}|^2}$ varies little across the peak, where the bar averages states at that energy. Change variables using $dE=(2\hbar/t)dx$. The area $\int_{-\infty}^{\infty}\operatorname{sinc}^2(x)\,dx=\pi$ follows from Parseval: the Fourier transform $\int_{-1}^1e^{-ixs}ds=2\sin(x)/x$ has squared integral $2\pi\int_{-1}^1ds=4\pi$. Extending the energy integral this way requires the initial energy to lie well inside the continuum.
+>
+> **4. Read the slope.** The inclusive probability becomes $P_{\rm out}(t)\simeq(2\pi/\hbar)\rho(E_i)\overline{|V_{fi}|^2}\,t$. Its slope is the golden-rule rate $\lambda$. Units give $(\mathrm{energy})^2/[(\mathrm{energy})(\mathrm{energy}\cdot\mathrm{time})]=1/\mathrm{time}$. If each surviving parent continues to see this same rate on successive coarse time intervals, its survival probability obeys $\dot P_{\rm surv}=-\lambda P_{\rm surv}$. That extra physical assumption yields the exponential used above.
+
+> [!example] A detector that resolves just one final level · 🔵 Extra beyond
+> Imagine a box with only one level in the peak. At exact resonance the weak-transition answer from step 2 scales as $t^2$. Doubling the time quadruples that level's probability while perturbation theory holds. A continuum instead gives roughly twice the total probability. The difference comes from the shrinking range of energies that add coherently.
+
 ### Determine whether a daughter accumulates
 
 > [!derivation] Derivation

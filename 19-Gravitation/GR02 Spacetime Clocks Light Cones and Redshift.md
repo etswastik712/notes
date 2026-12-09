@@ -176,7 +176,22 @@ A photon emitted lower and received higher is redshifted with respect to the rec
 
 ### Verify the redshift sign by a second route
 
-Static time translation supplies a Killing vector $K=\partial_t$. The conserved photon quantity is $-p\cdot K$. A stationary clock's four-velocity is proportional to $K$ with proportionality $1/N$ when $K$ is normalised at infinity. Therefore the measured energy is $(-p\cdot K)/N$. Take the ratio at emission and reception; the conserved numerator cancels and gives $N_{\rm em}/N_{\rm rec}$. This calculation requires stationary observers and a static time symmetry. Cosmological redshift uses a different pair of worldlines and the metric evolves. See [[GR06 FLRW Geometry and Cosmological Expansion]] for that derivation.
+<span class="scope-extra-book">extra · book</span> *Static clocks and energy measurements. The geodesic action is developed in [[GR03 Geodesics Curvature and Geodesic Deviation]].*
+
+> [!definition] What the clock measures
+> The local photon energy measured by an observer of four-velocity $U$ is $E_{\rm obs}=-p_\mu U^\mu=h\nu_{\rm obs}$. It is a local projection. Comparing two observers requires finding something that stays constant along the ray connecting them.
+
+> [!derivation]+ Track one photon between two static clocks
+> **1. Find the conserved quantity.** Use coordinates $(t,\mathbf x)$ and an affine parameter $s$ along the null ray, scaled so $p^\mu=dx^\mu/ds$ is its four-momentum. The geodesic Lagrangian is $L=\tfrac12g_{\mu\nu}\dot x^\mu\dot x^\nu$, where dots denote $d/ds$. Impose $g_{\mu\nu}\dot x^\mu\dot x^\nu=0$ on the trajectory after variation. Since the metric is independent of $t$, Euler–Lagrange gives $d(\partial L/\partial\dot t)/ds=\partial L/\partial t=0$. Hence $p_t=g_{t\mu}\dot x^\mu$ is constant. The future-directed ray has $\mathcal E=-p_t>0$ in this static patch. This is the energy associated with the time-translation symmetry (the *Killing energy*).
+>
+> **2. Supply an actual observer.** Along a static clock's worldline $d\mathbf x=0$ and $d\tau=Ndt$. Thus $U^t=dt/d\tau=1/N$ and $U^i=0$. The clock measures $E_{\rm obs}=-p_t/N=\mathcal E/N$. Observers at different lapses use different amounts of proper time to count crests during the same coordinate interval.
+>
+> **3. Divide the two readings.** Along the one ray the same $\mathcal E$ enters twice, so $\nu_{\rm rec}/\nu_{\rm em}=N_{\rm em}/N_{\rm rec}$. A common rescaling of the coordinate time changes both lapses by the same factor, leaving the measurement invariant. In flat space with two clocks at rest the ratio returns to one.
+
+> [!example] Receive the same ray while moving · 🔵 Extra beyond
+> Let $N_{\rm em}/N_{\rm rec}=0.8$ and keep the emitter static. At reception, a second detector moves in the local direction of the ray at $v=0.6c$ relative to the static receiver. In the receiver's local inertial frame the projection in [[#Measured energy is a projection]] supplies $\gamma(1-\beta)=0.5$. The moving detector receives $0.8\times0.5=0.4$ times the emitter's frequency. The lapse compares two static clocks, while the extra factor compares two observers at the very same reception event.
+
+An expanding universe generally lacks this static time symmetry. For the changing separation of successive wave crests on comoving worldlines, see [[GR06 FLRW Geometry and Cosmological Expansion]].
 
 > [!example] A stronger field with exact lapse · 🔵 Extra beyond
 > In Schwarzschild coordinates a static source at $r=4M$ has $N=\sqrt{1-2M/r}=1/\sqrt2$. A stationary receiver far away measures $0.707$ times the source frequency. The weak approximation $1-M/r=0.75$ shows a visible error at that compactness. An observer held at $4M$ needs non-gravitational support and is physically different from a falling observer passing the same radius.

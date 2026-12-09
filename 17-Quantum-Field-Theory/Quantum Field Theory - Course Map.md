@@ -14,6 +14,12 @@ Begin with a vibrating string. Learn how an action predicts the motion of a fiel
 
 **Canvas.** [[Quantum Field Theory - Course Map.canvas|Follow the course on the canvas]].
 
+## Worked reading route
+
+1. Start with [[QF01 From Oscillators to Classical Fields#Where the discrete stiffness comes from|the bead spacing and the spring stiffness]]. Keep a fixed length of string as you refine the grid. Then use [[QF01 From Oscillators to Classical Fields#Why a field Poisson bracket contains a delta function|the bracket of two finite-resolution measurements]] to see which variables survive as conjugate fields.
+2. Use [[QF03 Noether Currents and the Electromagnetic Field#An on-shell identity becomes an observable balance|the current associated with a symmetry]] to turn a variation of the action into a measurable flux. This is a stopping point for the classical foundation.
+3. After the loop and Yang–Mills chapters, follow [[QF11 QCD and Colour Dynamics#Calculate the one-loop coefficient in a weak background field|the sign of the QCD beta function]]. Compare how a colour field and a charged matter field respond to the same background.
+
 ~~~mermaid
 flowchart LR
   A["One oscillator"] --> B["Fields and actions"]

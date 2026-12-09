@@ -272,6 +272,25 @@ Use the wave equation to find $\partial_t\mathcal H=\rho u_tu_{tt}+Tu_xu_{xt}=\p
 
 <!-- interactive:end -->
 
+### Why a field Poisson bracket contains a delta function
+
+<span class="scope-extra-book">extra · book</span> *Classical canonical fields, Peskin–Schroeder §2.2. Use the finite-dimensional bracket in [[CM09 Hamilton's Equations and Poisson Brackets]].*
+
+> [!definition] Momentum in a cell
+> Take equal cells of length $a$ on a uniform string. The bead coordinate is $u_j=u(x_j)$ and the cell mass is $\rho a$. Its momentum is $p_j=\rho a\dot u_j=a\pi_j$. Thus $\pi_j$ measures momentum per unit length. Use interior cells with fixed endpoints, or periodic cells.
+
+> [!derivation]+ From a diagonal matrix to a distribution
+> **1. Keep track of what is conjugate to what.** At a fixed time the ordinary canonical brackets are $\{u_j,p_k\}=\delta_{jk}$. Dividing by the cell width gives $\{u_j,\pi_k\}=\delta_{jk}/a$. A narrower cell contains less momentum at the same velocity. Its momentum density therefore needs a larger bracket to generate the same local displacement.
+>
+> **2. Test the limit with quantities of finite resolution.** Let $F_a=\sum_j a f(x_j)u_j$ and $G_a=\sum_k a g(x_k)\pi_k$ for smooth weights $f,g$. Bilinearity gives $\{F_a,G_a\}=\sum_{jk}a^2 f(x_j)g(x_k)\delta_{jk}/a=\sum_j a f(x_j)g(x_j)$. The limit is $\int f(x)g(x)\,dx$. Only overlapping detector profiles contribute.
+>
+> **3. Identify the kernel.** Writing the same bracket as $\int dx\,dy\, f(x)g(y)K(x,y)$ for every such pair defines $K(x,y)=\delta(x-y)$. This is the meaning of $\{u(x),\pi(y)\}=\delta(x-y)$. The delta has dimensions of inverse length, just as $\delta_{jk}/a$ does.
+>
+> **4. Use it to generate motion.** From the kinetic term in $H$, $\{u(x),H\}=\int dy\,\delta(x-y)\pi(y)/\rho=\pi(x)/\rho$. For the elastic term use antisymmetry, $\{\pi(x),u_y(y)\}=-\partial_y\delta(x-y)$. An integration by parts then gives $\{\pi(x),H\}=T u_{xx}(x)$ in the interior. These two brackets reproduce the wave equation and fix its sign.
+
+> [!example] Translate a piece of string · 🔵 Extra beyond
+> Choose a smooth $g$ equal to one over a short interior interval and taper it to zero at the ends. With $G=\int g(y)\pi(y)\,dy$, the infinitesimal canonical transformation gives $\delta u(x)=\varepsilon\{u(x),G\}=\varepsilon g(x)$. The same generator translates each point in the plateau by the same amount, however fine the original grid.
+
 ## Turn the field into a ladder of classical modes
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder §2.3; Avtar Fourier series and Parseval*
