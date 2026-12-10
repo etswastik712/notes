@@ -135,11 +135,35 @@ $$
 
 ### Why the quadrupole starts at two time derivatives
 
-- In flat coordinates conservation reads $\partial_t T^{00}+c\,\partial_iT^{i0}=0$ and $\partial_t T^{0i}+c\,\partial_jT^{ji}=0$.
-- Twice differentiate $\int (T^{00}/c^2)x_i x_j\,d^3x$ and integrate by parts assuming a compact source. Each divergence moves a derivative onto the coordinates.
-- The two surviving terms add to $2\int T^{ij}\,d^3x$. The far-field retarded solution therefore contains the quadrupole's second derivative after projection.
-- Mass conservation makes the monopole constant and momentum conservation makes the mass dipole's first derivative constant.
-- This leaves the time-varying quadrupole as the leading signal.
+> [!proposition] A conserved localised source and its second moment
+> For symmetric, locally conserved stress–energy in flat coordinates with $x^0=ct$, define $I_{ij}=\int (T^{00}/c^2)x_ix_j\,d^3x$. Assume surface flux terms vanish at the integration boundary. The identity to prove is $\ddot I_{ij}=2\int T^{ij}\,d^3x$.
+
+> [!derivation]+ Integrate each divergence once
+> **1. Move the energy divergence onto the coordinates.** From $\partial_\mu T^{\mu0}=0$ we have $\partial_t T^{00}=-c\partial_kT^{k0}$. Integrate by parts. The boundary term contains $x_ix_jT^{k0}$ and vanishes by the source assumption.
+> $$
+> \begin{aligned}
+> \dot I_{ij}&=-\frac1c\int x_ix_j\,\partial_k T^{k0}\,d^3x\\
+> &=\frac1c\int T^{k0}(\delta_{ki}x_j+x_i\delta_{kj})\,d^3x
+> =\frac1c\int (T^{i0}x_j+T^{j0}x_i)\,d^3x .
+> \end{aligned}
+> $$
+> **2. Apply momentum conservation.** Symmetry gives $T^{i0}=T^{0i}$ and the spatial conservation equations give $\partial_tT^{0i}=-c\partial_kT^{ki}$. Repeat the integration by parts:
+> $$
+> \begin{aligned}
+> \ddot I_{ij}&=-\int(x_j\partial_kT^{ki}+x_i\partial_kT^{kj})\,d^3x\\
+> &=\int(\delta_{kj}T^{ki}+\delta_{ki}T^{kj})\,d^3x\\
+> &=\int(T^{ji}+T^{ij})\,d^3x=2\int T^{ij}\,d^3x .
+> \end{aligned}
+> $$
+> **3. See why lower moments drop out.** For $M=\int T^{00}/c^2\,d^3x$ the first integration differentiates a constant, hence $\dot M=0$. For $D_i=\int(T^{00}/c^2)x_i\,d^3x$ it differentiates one power of $x_i$, so
+>
+> $$
+> \dot D_i=\int T^{0i}/c\,d^3x=P_i.
+> $$
+>
+> The second integration then gives $\ddot D_i=\dot P_i=0$.
+>
+> In the slow-source far-zone solution the transverse-traceless projection keeps the radiating part of $\ddot I_{ij}$. This is how a time-varying mass quadrupole enters the leading strain.
 
 > [!pitfall] Radiated power is a far-zone result with a validity regime
 > - The lowest quadrupole approximation uses slow source motion and a distance large compared with source size and relevant wavelengths.

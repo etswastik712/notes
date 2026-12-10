@@ -73,7 +73,13 @@ tags: [subject/group-theory, type/chapter, extra/book, extra/beyond, src/book, s
 > - A complex-linear functional $w$ on colour space assigns the number $wq$. Demanding this pairing retain its value fixes $w\to wU^{-1}$.
 > - In a column basis for the dual the matrix is $(U^{-1})^T=U^*$ for unitary $U$.
 >
-> **2.** Expanding $U=\mathbf1+i\theta^a T^a+\cdots$ gives $U^*=\mathbf1+i\theta^a[-(T^a)^*]+\cdots$. This is the minus sign in the antiquark generators.
+> **2.** Expanding $U=\mathbf1+i\theta^a T^a+\cdots$ gives
+>
+> $$
+> U^*=\mathbf1+i\theta^a[-(T^a)^*]+\cdots.
+> $$
+>
+> This is the minus sign in the antiquark generators.
 >
 > **3.** It expresses invariance of the pairing. Simply changing the signs of all generators while keeping the same complex matrices would generally fail their commutation rules.
 

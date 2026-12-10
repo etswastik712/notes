@@ -27,7 +27,9 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 - Beak depth sets the seed size a bird can handle, so differences reduce overlap in diet and thus the competition coefficient ([[Lotka-Volterra Competition Model]]).
 
 > [!example] How much difference is enough?
-> A rule of thumb (Hutchinson 1959): coexisting related species in a guild often differ by a ratio of about **1.3 in a linear dimension** (about 2.2 in mass, since $1.3^3=2.2$). With resource use of width $\sigma$, a separation $d=\sigma$ gives $\alpha=0.78$ and $d=2\sigma$ gives $0.37$; character displacement shifts $d$ upward in sympatry.
+> A rule of thumb (Hutchinson 1959): coexisting related species in a guild often differ by a ratio of about **1.3 in a linear dimension** (about 2.2 in mass, since $1.3^3=2.2$).
+>
+> With resource use of width $\sigma$, a separation $d=\sigma$ gives $\alpha=0.78$ and $d=2\sigma$ gives $0.37$; character displacement shifts $d$ upward in sympatry.
 
 - **Two readings.** *Evolutionary displacement*: selection against competitors favours extreme phenotypes in sympatry.
 - *Ecological sorting*: only species that already differ are able to coexist, so the "displacement" is a sampling effect.

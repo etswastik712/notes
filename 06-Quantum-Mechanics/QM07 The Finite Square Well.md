@@ -192,7 +192,13 @@ At the well boundaries $x = \pm a$, the potential $V(x)$ experiences a finite st
 > Integrating $\psi'(x)$ once more over $[a-\epsilon, a+\epsilon]$ immediately guarantees that **$\psi(x)$ itself is continuous**:
 > $$\psi(a+\epsilon) - \psi(a-\epsilon) = \int_{a-\epsilon}^{a+\epsilon} \psi'(x)\,dx \to 0 \implies \psi(a^+) = \psi(a^-).$$
 >
-> **What about the second derivative $\psi''(x)$?** From the TISE, $\psi''(x) = \frac{2m}{\hbar^2}[V(x)-E]\psi(x)$. Evaluating just inside and just outside $x=a$:
+> **What about the second derivative $\psi''(x)$?** From the TISE,
+>
+> $$
+> \psi''(x) = \frac{2m}{\hbar^2}[V(x)-E]\psi(x).
+> $$
+>
+> Evaluating just inside and just outside $x=a$:
 > $$\psi''(a^-) = -\frac{2m(E+V_0)}{\hbar^2}\psi(a), \qquad \psi''(a^+) = -\frac{2mE}{\hbar^2}\psi(a).$$
 > The difference across the interface is:
 > $$\Delta \psi'' \equiv \psi''(a^+) - \psi''(a^-) = \frac{2mV_0}{\hbar^2}\psi(a) \ne 0.$$
@@ -204,7 +210,13 @@ $$[\hat{P}, \hat{H}] = 0.$$
 Bound states in a one-dimensional potential are non-degenerate. ([[QM05 The Harmonic Oscillator]] §7 proves this only for a nodeless ground state; the general argument is the following.)
 
 > [!derivation] Derivation · No degeneracy for 1-D bound states (the Wronskian argument)
-> **1.** Let $\psi_1,\psi_2$ be bound states with the same $E$, so $\psi_i''=\frac{2m}{\hbar^2}(V-E)\psi_i$. Their Wronskian $W=\psi_1\psi_2'-\psi_2\psi_1'$ has $W'=\psi_1\psi_2''-\psi_2\psi_1''=\frac{2m}{\hbar^2}(V-E)(\psi_1\psi_2-\psi_2\psi_1)=0$, so $W$ is constant in $x$.
+> **1.** Let $\psi_1,\psi_2$ be bound states with the same $E$, so
+>
+> $$
+> \psi_i''=\frac{2m}{\hbar^2}(V-E)\psi_i.
+> $$
+>
+> Their Wronskian $W=\psi_1\psi_2'-\psi_2\psi_1'$ has $W'=\psi_1\psi_2''-\psi_2\psi_1''=\frac{2m}{\hbar^2}(V-E)(\psi_1\psi_2-\psi_2\psi_1)=0$, so $W$ is constant in $x$.
 >
 > **2.** Both states decay at infinity, so $W\to0$ there, and hence $W=0$ everywhere.
 >
@@ -422,7 +434,11 @@ which is the exact spectrum of a particle in an infinite rigid box of full width
 > [!derivation] Derivation · Leading asymptotic correction for deep wells
 > **1.** Let $z_n = \frac{n\pi}{2} - \delta_n$, where $\delta_n \ll 1$ is a small positive offset.
 >
-> **2.** For even states, $z\tan z = \left(\frac{n\pi}{2} - \delta_n\right)\tan\left(\frac{n\pi}{2} - \delta_n\right) = \left(\frac{n\pi}{2} - \delta_n\right)\cot\delta_n \approx \frac{n\pi}{2\delta_n}$.
+> **2.** For even states,
+>
+> $$
+> z\tan z = \left(\frac{n\pi}{2} - \delta_n\right)\tan\left(\frac{n\pi}{2} - \delta_n\right) = \left(\frac{n\pi}{2} - \delta_n\right)\cot\delta_n \approx \frac{n\pi}{2\delta_n}.
+> $$
 > Setting this equal to $\sqrt{z_0^2 - z_n^2} \approx z_0$:
 > $$\frac{n\pi}{2\delta_n} \approx z_0 \implies \delta_n \approx \frac{n\pi}{2z_0}.$$
 > Thus:
@@ -523,7 +539,11 @@ Therefore, the wave behaves as if it were confined in a wider effective box of w
 $$2a_\mathrm{eff} = 2a + 2d_\mathrm{pen} = 2a + \frac{2}{\kappa} = 2a\left(1 + \frac{1}{\kappa a}\right).$$
 In an infinite box of width $2a_\mathrm{eff}$, the kinetic energy would be:
 $$E_n + V_0 \approx \frac{n^2\pi^2\hbar^2}{2m(2a_\mathrm{eff})^2} = \frac{n^2\pi^2\hbar^2}{8ma^2}\left(1 + \frac{1}{\kappa a}\right)^{-2} \approx E_n^\mathrm{box}\left(1 - \frac{2}{\kappa a}\right).$$
-Because $\kappa a \approx z_0$ for deep wells, this simple physical argument reproduces the asymptotic formula $E_n \approx E_n^\mathrm{box}(1 - 2/z_0)$ derived by expanding the transcendental equation near its poles in §4 (an asymptotic expansion, not perturbation theory). The agreement is not a coincidence. Near the wall the exterior exponential $e^{-\kappa(x-a)}$ has the same height and slope as a straight line that reaches zero at $x=a+1/\kappa$. So to first order, the interior sine "thinks" it is clamped a distance $1/\kappa$ further out.
+Because $\kappa a \approx z_0$ for deep wells, this simple physical argument reproduces the asymptotic formula $E_n \approx E_n^\mathrm{box}(1 - 2/z_0)$ derived by expanding the transcendental equation near its poles in §4 (an asymptotic expansion, not perturbation theory). The agreement is not a coincidence.
+
+Near the wall the exterior exponential $e^{-\kappa(x-a)}$ has the same height and slope as a straight line that reaches zero at $x=a+1/\kappa$.
+
+So to first order, the interior sine "thinks" it is clamped a distance $1/\kappa$ further out.
 **Quantum mechanical penetration into the classically forbidden barrier relaxes spatial confinement, broadens the de Broglie wavelength, and lowers the kinetic energy.**
 
 ### Tunnelling probability into the forbidden region
@@ -671,7 +691,13 @@ $$V(x) \to -\alpha\,\delta(x).$$
 >    $$\boxed{\kappa = \frac{m\alpha}{\hbar^2}}$$
 > 6. The single bound-state energy is:
 >    $$\boxed{E = -\frac{\hbar^2\kappa^2}{2m} = -\frac{\hbar^2}{2m}\left(\frac{m\alpha}{\hbar^2}\right)^2 = -\frac{m\alpha^2}{2\hbar^2}}$$
-> 7. The wavefunction: In the interior $|x| \le a \to 0$, $\psi(x) = B\cos(lx) \approx B = \text{const}$. Outside, $\psi(x) = B e^{-\kappa |x|}$. Normalizing $\int_{-\infty}^\infty B^2 e^{-2\kappa |x|} dx = B^2 / \kappa = 1$ fixes $B = \sqrt{\kappa}$:
+> 7. The wavefunction: In the interior $|x| \le a \to 0$,
+>
+> $$
+> \psi(x) = B\cos(lx) \approx B = \text{const}.
+> $$
+>
+> Outside, $\psi(x) = B e^{-\kappa |x|}$. Normalizing $\int_{-\infty}^\infty B^2 e^{-2\kappa |x|} dx = B^2 / \kappa = 1$ fixes $B = \sqrt{\kappa}$:
 >    $$\boxed{\psi(x) = \sqrt{\frac{m\alpha}{\hbar^2}}\,e^{-m\alpha|x|/\hbar^2}}$$
 >    This matches the delta-function bound state derived in Griffiths §2.5. $\blacksquare$
 
@@ -761,7 +787,9 @@ $$\boxed{\frac{\kappa}{k_0}=\sqrt{\frac{z_0^2}{z^2}-1}=\sqrt{\frac{V_0}{E}-1}}$$
 *Figure QM7.4. The lecture's graph with the exact $\kappa/k_0$. A: $z_0=5$: the black falling curve is $\kappa/k_0$, the blue branches $\tan k_0a$ (even), the orange branches $-\cot k_0a$ (odd); their four crossings are the bound states $k_0a=1.3064$ (even), 2.5957 (odd), 3.8375 (even), 4.9063 (odd); the dashed vertical line at $k_0a=z_0$ is $E=V_0$, where $\kappa/k_0=0$. B: the exact shape is **universal**: in $u=k_0a/z_0=\sqrt{E/V_0}$ it is $\sqrt{1/u^2-1}$ for every well; it has a pole at $u=0$, a vertical tangent at $u=1$ and an inflection at $u=\sqrt{2/3}$. C: its first and second derivatives (Tutorial IV, §10).*
 
 > [!example] Reading the lecture's graph (p.5): which crossings are even, which odd
-> The lecture draws the falling curve in black, the even branches ($\tan k_0a$, zeros at $0,\pi,2\pi,\dots$, poles at $\pi/2,3\pi/2,\dots$) in red-brown and the odd branches ($-\cot k_0a$, zeros at $\pi/2,3\pi/2,\dots$, poles at $\pi,2\pi,\dots$) in green; the vertical dashed lines are the poles at multiples of $\pi/2$; the curve ends on the axis at $k_0a=\sqrt{2mV_0}\,a/\hbar$ ("$V_0=E$"). Counting crossings left to right gives even, odd, even, odd, ... in strict alternation; for $z_0=5$ there are four.
+> The lecture draws the falling curve in black, the even branches ($\tan k_0a$, zeros at $0,\pi,2\pi,\dots$, poles at $\pi/2,3\pi/2,\dots$) in red-brown and the odd branches ($-\cot k_0a$, zeros at $\pi/2,3\pi/2,\dots$, poles at $\pi,2\pi,\dots$) in green; the vertical dashed lines are the poles at multiples of $\pi/2$; the curve ends on the axis at $k_0a=\sqrt{2mV_0}\,a/\hbar$ ("$V_0=E$").
+>
+> Counting crossings left to right gives even, odd, even, odd, ... in strict alternation; for $z_0=5$ there are four.
 
 > [!key] The two limits in the lecture (p.6)
 > **(1) Deep, wide well, $2mV_0a^2/\hbar^2\gg1$.** There are many solutions. For the lowest levels $\kappa_n/k_n\gg1$, so the tangent must be huge: $k_na\approx n\pi/2$, $E_n=n^2\pi^2\hbar^2/8ma^2$. *"Approaches the particle in a box but always slightly lower."* (First-order correction: $E_n\approx E_n^{\rm box}(1-2/z_0)$; §4.)
@@ -820,9 +848,21 @@ For $E>V_0$ the particle is "classically free" (lecture p.7): the solutions osci
 > $$C=\frac{k_0+k}{2k_0}e^{i(k-k_0)a}F,\qquad D=-\frac{k-k_0}{2k_0}e^{i(k+k_0)a}F.$$
 > **At $x=-a$:**
 > $$Ae^{-ika}+Be^{ika}=Ce^{-ik_0a}+De^{ik_0a},\qquad k\big[Ae^{-ika}-Be^{ika}\big]=k_0\big[Ce^{-ik_0a}-De^{ik_0a}\big].$$
-> *Subtracting* (to isolate $B$): $2kBe^{ika}=(k-k_0)Ce^{-ik_0a}+(k+k_0)De^{ik_0a}$. Substituting $C$ and $D$:
+> *Subtracting* (to isolate $B$):
+>
+> $$
+> 2kBe^{ika}=(k-k_0)Ce^{-ik_0a}+(k+k_0)De^{ik_0a}.
+> $$
+>
+> Substituting $C$ and $D$:
 > $$B=F\,\frac{(k^2-k_0^2)}{4kk_0}\Big[e^{-2ik_0a}-e^{2ik_0a}\Big]\ \Rightarrow\ \boxed{B=-i\,\frac{k^2-k_0^2}{2kk_0}\,\sin(2k_0a)\,F}.$$
-> *Adding* (to isolate $A$): $2kAe^{-ika}=(k+k_0)Ce^{-ik_0a}+(k-k_0)De^{ik_0a}$, which with $C,D$ gives
+> *Adding* (to isolate $A$):
+>
+> $$
+> 2kAe^{-ika}=(k+k_0)Ce^{-ik_0a}+(k-k_0)De^{ik_0a},
+> $$
+>
+> which with $C,D$ gives
 > $$\frac FA=\frac{4kk_0\,e^{-2ika}}{(k+k_0)^2e^{-2ik_0a}-(k-k_0)^2e^{2ik_0a}},\qquad \frac BA=\frac{2i\sin(2k_0a)\,e^{-2ika}(k^2-k_0^2)}{(k+k_0)^2e^{-2ik_0a}-(k-k_0)^2e^{2ik_0a}}.$$
 > **Transmission probability** $T=|F/A|^2$ (the lecture's "transmission probability") and **reflection probability** $R=|B/A|^2$. Multiplying $F/A$ by its conjugate (p.12):
 > $$|F/A|^2=\frac{16k^2k_0^2}{(k+k_0)^4+(k-k_0)^4-2(k^2-k_0^2)^2\cos(4k_0a)}
@@ -872,7 +912,9 @@ $$\boxed{T=\frac{1}{1+\dfrac{(k^2-k_0^2)^2}{4k^2k_0^2}\sin^2(2k_0a)}=\frac{1}{1+
 > - Real systems: electrons through a thin film or a noble-gas atom (the **Ramsauer–Townsend** dip is a 3-D, partial-wave effect, but the interference mechanism is this one), and Fabry–Pérot etalons in optics.
 
 > [!example] Numbers: an electron through a thin well
-> Take $2a=0.5$ nm (a few atoms) and $V_0=1$ eV. The resonance energies from the floor are $E_n=n^2\pi^2\hbar^2/2m(2a)^2=1.50,\,6.01,\,13.5\ \mathrm{eV}$ for $n=1,2,3$ ($1.50\,n^2$ eV); only those above $V_0=1$ eV count, so all three are resonances; at $E=6.01$ eV the electron crosses the well with 100 % transmission, while at the worst neighbouring energy the formula gives $T\ge1/(1+1/(4\cdot4\cdot3))=0.98$ near 4 eV, i.e. at most about 2 % reflection: with a weak step the resonances are shallow. (For $2a=0.2$ nm the first resonance moves to 9.40 eV.)
+> Take $2a=0.5$ nm (a few atoms) and $V_0=1$ eV.
+>
+> The resonance energies from the floor are $E_n=n^2\pi^2\hbar^2/2m(2a)^2=1.50,\,6.01,\,13.5\ \mathrm{eV}$ for $n=1,2,3$ ($1.50\,n^2$ eV); only those above $V_0=1$ eV count, so all three are resonances; at $E=6.01$ eV the electron crosses the well with 100 % transmission, while at the worst neighbouring energy the formula gives $T\ge1/(1+1/(4\cdot4\cdot3))=0.98$ near 4 eV, i.e. at most about 2 % reflection: with a weak step the resonances are shallow. (For $2a=0.2$ nm the first resonance moves to 9.40 eV.)
 
 > [!note] Tutorial V
 > Tutorial V (three bound states, double well, $F/A$ for $E>V_0$) and the barrier lecture are solved in [[QM10 The Finite Barrier and Tutorial V]].

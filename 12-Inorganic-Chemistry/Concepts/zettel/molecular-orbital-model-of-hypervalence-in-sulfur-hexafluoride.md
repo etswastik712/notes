@@ -8,7 +8,9 @@ trust_tier: agent_written
 # Molecular Orbital Model of Hypervalence in Sulfur Hexafluoride
 
 > [!result] Source note
-> An explanation of hypervalent bonding in octahedral SF6 using symmetry-adapted ligand group orbitals constructed from fluorine atomic orbitals rather than sulfur d orbitals. Twelve valence electrons occupy one bonding a1g set, three bonding t1u sets, and two non-bonding eg sets, leaving all antibonding orbitals unoccupied and stabilizing the molecule.
+> An explanation of hypervalent bonding in octahedral SF6 using symmetry-adapted ligand group orbitals constructed from fluorine atomic orbitals rather than sulfur d orbitals.
+>
+> Twelve valence electrons occupy one bonding a1g set, three bonding t1u sets, and two non-bonding eg sets, leaving all antibonding orbitals unoccupied and stabilizing the molecule.
 
 ## Links
 - contrasts-with:: [[zettel/valence-shell-expansion-in-group-14-halides]] — Explains expanded octet stability via delocalized multi-center ligand group MOs rather than invoking d-orbital valence shell expansion

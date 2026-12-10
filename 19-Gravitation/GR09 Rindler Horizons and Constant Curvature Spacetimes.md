@@ -123,7 +123,9 @@ tags: [subject/gravitation, type/chapter, extra/book, extra/beyond, src/book, st
 
 <span class="scope-extra-book">extra · book</span> *Tong §4, constant-curvature spacetimes and conformal diagrams*
 
-A global slicing of de Sitter with positive $\Lambda=3/L^2$ uses $ds^2=-dt^2+L^2\cosh^2(t/L)d\Omega_3^2$, where the spatial slices are unit three-spheres times their scale. Define $\eta$ by $d\eta=dt/[L\cosh(t/L)]$. Integrating with $\eta(0)=0$ gives $\eta=\arctan[\sinh(t/L)]$, so $-\pi/2<\eta<\pi/2$ and $\cosh(t/L)=\sec\eta$. The metric becomes
+A global slicing of de Sitter with positive $\Lambda=3/L^2$ uses $ds^2=-dt^2+L^2\cosh^2(t/L)d\Omega_3^2$, where the spatial slices are unit three-spheres times their scale. Define $\eta$ by $d\eta=dt/[L\cosh(t/L)]$.
+
+Integrating with $\eta(0)=0$ gives $\eta=\arctan[\sinh(t/L)]$, so $-\pi/2<\eta<\pi/2$ and $\cosh(t/L)=\sec\eta$. The metric becomes
 $$
 ds^2=L^2\sec^2\eta\,[-d\eta^2+d\chi^2+\sin^2\chi\,d\Omega_2^2],\qquad 0\le\chi\le\pi .
 $$

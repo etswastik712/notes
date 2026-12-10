@@ -98,7 +98,9 @@ $$
 >
 > **2. Turn the shifted momentum integral into a Gaussian.**
 >
-> A shift of loop momentum inside a translation-invariant regulator leaves a radial integral. Write its positive mass-squared term as $\Delta$. Use $\int_0^\infty t e^{-at}dt=1/a^2$. After exchanging the absolutely convergent integrations for $0<d<4$ and $\Delta>0$, each Cartesian momentum integral is Gaussian. Continuing the Gaussian result in $d$ gives
+> A shift of loop momentum inside a translation-invariant regulator leaves a radial integral. Write its positive mass-squared term as $\Delta$. Use $\int_0^\infty t e^{-at}dt=1/a^2$.
+>
+> After exchanging the absolutely convergent integrations for $0<d<4$ and $\Delta>0$, each Cartesian momentum integral is Gaussian. Continuing the Gaussian result in $d$ gives
 > $$
 > I_d=\frac{\mu^{4-d}}{(4\pi)^{d/2}}\int_0^\infty
 > t^{1-d/2}e^{-t\Delta}dt
@@ -109,7 +111,13 @@ $$
 >
 > - The last equality follows by substituting $u=t\Delta$ in the defining gamma integral. Small $t$ allows large loop momenta.
 > - At $d=4$ its measure becomes $dt/t$, the origin of the ultraviolet logarithm.
-> - For $d=4-\epsilon$, $\Gamma(\epsilon/2)=2/\epsilon-\gamma_E+\cdots$, while $\mu^\epsilon\Delta^{-\epsilon/2}=1+(\epsilon/2)\ln(\mu^2/\Delta)+\cdots$.
+> - For $d=4-\epsilon$,
+>
+>   $$
+>   \Gamma(\epsilon/2)=2/\epsilon-\gamma_E+\cdots,
+>   $$
+>
+>   while $\mu^\epsilon\Delta^{-\epsilon/2}=1+(\epsilon/2)\ln(\mu^2/\Delta)+\cdots$.
 > - Their product explains both the pole and the surviving $\ln\Delta$.
 >
 > **4. Identify what a local subtraction removes.**
@@ -131,7 +139,11 @@ $$
 > **4.** The local counterterm adds $+\delta\lambda$.
 >
 > - At a common subtraction point $P_i=0$ define $\Gamma^{(4)}(0)=\lambda_R$. To this order, choose $\delta\lambda=(3/2)\lambda_R^2I(0)$ if the starting renormalised tree term is $\lambda_R$.
-> - Subtract and use $I(P)-I(0)=-(16\pi^2)^{-1}\int_0^1 dx\,\ln[1+x(1-x)P^2/m^2]$.
+> - Subtract and use
+>
+>   $$
+>   I(P)-I(0)=-(16\pi^2)^{-1}\int_0^1 dx\,\ln[1+x(1-x)P^2/m^2].
+>   $$
 >
 > **5.** The regulator cancels in the difference.
 >
@@ -174,7 +186,11 @@ $$
 I(p,q)=\int\frac{d^4k}{(2\pi)^4}D(k)D(k+p)B(k+q),\qquad
 D(k)=\frac1{k^2+m^2}.
 $$
-Here $D(k)$ denotes a propagator, distinct from the constant pole $D$ in the preceding algebra. Rename the finite bubble $b(k)=B(k)-B(0)$. The subgraph insertion replaces $B(k+q)$ with $b(k+q)$. It grows only logarithmically at large $k$. But $d^4k\,D(k)^2\sim dk/k$, so the remaining integral still needs one overall subtraction. Subtract the *whole subtracted integrand* at $p=q=0$. Before doing any integral, rearrange the difference as
+Here $D(k)$ denotes a propagator, distinct from the constant pole $D$ in the preceding algebra. Rename the finite bubble $b(k)=B(k)-B(0)$. The subgraph insertion replaces $B(k+q)$ with $b(k+q)$.
+
+It grows only logarithmically at large $k$. But $d^4k\,D(k)^2\sim dk/k$, so the remaining integral still needs one overall subtraction. Subtract the *whole subtracted integrand* at $p=q=0$.
+
+Before doing any integral, rearrange the difference as
 $$
 D(k)[D(k+p)-D(k)]\,b(k+q)
 +D(k)^2[b(k+q)-b(k)] .

@@ -38,7 +38,9 @@ tags: [subject/climate, type/chapter, taught, extra/beyond, src/joy, status/draf
 > - say why the Earth's **+1 W m⁻²** imbalance shows up mostly as ocean heat and why warming **lags**.
 
 > [!intuition] The one-sentence story
-> Everything responds to the same weather push, but a surface can only lean on the heat it can reach: land reaches **~10 cm in a day, ~2 m in a year** (conduction), while the ocean is **stirred**, so the top **~50 m** act as one slab with **~50 times** the capacity. The slab turns fast random weather into slow wandering without making the slowest swings bigger: *depth sets the timescale, not the size of the slow swings*.
+> Everything responds to the same weather push, but a surface can only lean on the heat it can reach: land reaches **~10 cm in a day, ~2 m in a year** (conduction), while the ocean is **stirred**, so the top **~50 m** act as one slab with **~50 times** the capacity.
+>
+> The slab turns fast random weather into slow wandering without making the slowest swings bigger: *depth sets the timescale, not the size of the slow swings*.
 
 ![[fig_cl23_inertia.png]]
 *A: reach $d=\sqrt{2\kappa/\omega}$ against the period of the swing for soil, still water and eddy diffusion below the mixed layer. B: temperature power of weather-kicked slabs (land, mixed layer, mixed layer + deep ocean) with the app's numbers (C_L = 10⁷, C_m = 4.2×10⁶ × 75 m, C_d = 4.2×10⁹ J m⁻² K⁻¹, b = 2.09, γ = 0.7 W m⁻² K⁻¹); dotted lines mark the bend period 2πτ. C: τ = C/λ with Argha's Planck λ = 3.8. Numbers: `scripts/joy_inertia_numbers.py`; figure: `scripts/fig_cl23.py`.*
@@ -95,7 +97,9 @@ the swing **fades** with depth and **lags** (peaks later deeper). Fast forcing g
 - Turbulent eddies mix heat **10⁴–10⁶ times faster** than molecules (Stewart ch. 8, as Joy cites it), so the top layer is at one temperature all the way down: the **mixed layer** ([[Mixed Layer]]).
 - Conduction only: ≈ 1.2 m; soil: 1.7–3.2 m; stirred: tens to hundreds of metres.
 
-**What sets the depth (stirring against stratification).** Wind drags the top water, the layer below less; the shear is turbulent and eddies carry water up and down. The stirring stops where the warm light water above sits on cold dense water below, because mixing them raises the column's potential energy and the wind must supply that energy.
+**What sets the depth (stirring against stratification).** Wind drags the top water, the layer below less; the shear is turbulent and eddies carry water up and down.
+
+The stirring stops where the warm light water above sits on cold dense water below, because mixing them raises the column's potential energy and the wind must supply that energy.
 
 | Place and time | Mixed-layer depth (ocean reanalysis, as shown on the slides, ✓ by Joy) |
 |---|---|
@@ -103,7 +107,9 @@ the swing **fades** with depth and **lags** (peaks later deeper). Fast forcing g
 | Near Bermuda (64°W, 32°N) | ≈ **91 m** in January, ≈ **6 m** in July: winter cooling and storms; thin warm lid in summer |
 | Global | median ≈ **44 m**; March North Atlantic (45–65°N, 60–10°W) ≈ **304 m**, > 1 km in places; September Southern Ocean (45–60°S) ≈ **171 m** |
 
-Why the deepest northern mixed layers (off Japan, off North America) coincide with the starts of the **storm tracks** (storms stir, and warm water supplies the vapour that fuels them), and why the Southern Ocean's is deep and uniform (strong winds all the way round and **no land** in the way: land is "sandpaper" to the wind, the sea is smooth): O3 handout §2. The monsoon wind itself is the surface inflow replacing air that rose in the rain belt (same handout).
+Why the deepest northern mixed layers (off Japan, off North America) coincide with the starts of the **storm tracks** (storms stir, and warm water supplies the vapour that fuels them), and why the Southern Ocean's is deep and uniform (strong winds all the way round and **no land** in the way: land is "sandpaper" to the wind, the sea is smooth): O3 handout §2.
+
+The monsoon wind itself is the surface inflow replacing air that rose in the rain belt (same handout).
 
 - **Below the mixed layer.** The thermocline resists stirring; the eddy diffusivity there is $K\sim10^{-5}$–$10^{-4}$ m² s⁻¹ (≈ 10⁻⁵ from the tracer-release experiment of Ledwell et al. 1993, a paper not read).
 - With the same $d=\sqrt{2K/\omega}$ the reach **from the base of the mixed layer** is (🔵, matching the slide): 1 yr → **10 / 32 m**, 10 yr → **32 / 100 m**, 100 yr → **100 / 317 m** (for $K=10^{-5}$ / $10^{-4}$).
@@ -144,14 +150,18 @@ Seasonal range (warmest minus coldest month) of surface temperature from CERES u
 
 Joy's caveat: tropical ranges are small anyway, so 2 K there cannot be compared directly with 23 K in Delhi, but Delhi and Mumbai under not very different suns can: land, land and more land against a coast.
 
-**A slab check (🔵).** ±30 % seasonal sunlight on the app's numbers: land (C = 10⁷, albedo 0.32) F′ = 73 W m⁻², range $2F'/\sqrt{b^2+\omega^2C^2}\approx$ **51 K** with a lag of 44° ≈ 1.5 months (slide: 49 K); mixed layer alone (albedo 0.28) range ≈ **2.5 K**, lag **88° ≈ 2.9 months** (slide: 3.3 K, warmest in September, ≈ 3 months after the sun; the extra kelvin comes from coupling to the land). The shrunken and lagged ocean season is the slab at work: a season is a slow push but **not slow enough for a ~5-year slab to catch up**.
+**A slab check (🔵).** ±30 % seasonal sunlight on the app's numbers: land (C = 10⁷, albedo 0.32) F′ = 73 W m⁻², range $2F'/\sqrt{b^2+\omega^2C^2}\approx$ **51 K** with a lag of 44° ≈ 1.5 months (slide: 49 K); mixed layer alone (albedo 0.28) range ≈ **2.5 K**, lag **88° ≈ 2.9 months** (slide: 3.3 K, warmest in September, ≈ 3 months after the sun; the extra kelvin comes from coupling to the land).
+
+The shrunken and lagged ocean season is the slab at work: a season is a slow push but **not slow enough for a ~5-year slab to catch up**.
 
 **Practical consequence (O3 handout §4).** A forecast for 5–10 days can start from today's SST and hold it fixed; a seasonal forecast (the monsoon rainfall over four months) needs an ocean that responds, because a small SST change over a season is a large heat flow.
 
 ## 7. Same weather, three slabs: Hasselmann's point
 <span class="scope-taught">taught</span> *Week 2 deck frames 33–38; O3 handout §4 and "Depth sets the timescale"* · tutorial: *Daisyworld with an Ocean, Part 1, Runs 1–5*
 
-Drive land, a mixed layer and a mixed layer over a deep ocean with the **same** random weather (a push lasting ≈ 3 days; a day's mean spreads **30 W m⁻²**; nothing in it swings slowly). The slide numbers (the tutorial app's own runs): land follows the seasons (**49 K** Feb–Aug) and every spell of weather (month-to-month ±**3.2 K**); the day–night swing is only ≈ 1.2 K because the app's land is one slab sized for the year; the mixed layer has seasons of **3.3 K**, warmest in September, month-to-month departures ±**0.7 K** that **wander** (it adds up the kicks); a deep ocean below changes little at these zooms.
+Drive land, a mixed layer and a mixed layer over a deep ocean with the **same** random weather (a push lasting ≈ 3 days; a day's mean spreads **30 W m⁻²**; nothing in it swings slowly).
+
+The slide numbers (the tutorial app's own runs): land follows the seasons (**49 K** Feb–Aug) and every spell of weather (month-to-month ±**3.2 K**); the day–night swing is only ≈ 1.2 K because the app's land is one slab sized for the year; the mixed layer has seasons of **3.3 K**, warmest in September, month-to-month departures ±**0.7 K** that **wander** (it adds up the kicks); a deep ocean below changes little at these zooms.
 
 Sorted by timescale (power spectrum of departures from the average year):
 - **Fast swings:** on these timescales the kicks have no time to be balanced by heat loss, so $C$ alone sets the response and power falls as $(C_\text{land}/C_\text{ocean})^2$ ≈ **992** for the app (🔵 $31.5^2$). Slide: mixed layer has **190×** less power than land at 6 months–2 years and **490×** at 2–6 months. 🔵 Analytically (white push, $|T|^2\propto1/|iωC+λ|^2$): 1/473 at 1 yr, 1/184 at 2 yr, 1/25 at 6 yr.
@@ -174,7 +184,9 @@ Sorted by timescale (power spectrum of departures from the average year):
 ## 9. Hand-off: the ocean gains heat where it is cold
 <span class="scope-taught">taught</span> *Week 2 deck frames 40–41; O3 handout §6*
 
-A slab that only stores heat nets **zero over a year at every place**. The reanalysis map of annual-mean net heat flux (2011) does not: the ocean **gains** heat along the equator (the cold tongue) and on the Somali and Arabian coasts, where the water is **cold**, and **loses** it over the Gulf Stream and Kuroshio, where warm water has been carried under cold dry winter air. (On the equator the sunlight is the same east and west, so the evaporation must differ: cold water evaporates little, and most of the sunlight stays in the ocean: O3 handout §6.) So the **water must move**; what moves it is the momentum ledger, [[CL22 The Ocean's Ledger I - Accounting for Energy]] §4 → CL24 (planned).
+A slab that only stores heat nets **zero over a year at every place**.
+
+The reanalysis map of annual-mean net heat flux (2011) does not: the ocean **gains** heat along the equator (the cold tongue) and on the Somali and Arabian coasts, where the water is **cold**, and **loses** it over the Gulf Stream and Kuroshio, where warm water has been carried under cold dry winter air. (On the equator the sunlight is the same east and west, so the evaporation must differ: cold water evaporates little, and most of the sunlight stays in the ocean: O3 handout §6.) So the **water must move**; what moves it is the momentum ledger, [[CL22 The Ocean's Ledger I - Accounting for Energy]] §4 → CL24 (planned).
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: How deep does a swing reach? Conduction in soil versus stirring in the ocean
@@ -233,7 +245,11 @@ A slab that only stores heat nets **zero over a year at every place**. The reana
 <span class="scope-extra-beyond">extra · beyond</span> *Revision booklet pp. 2, 8 and 11 · slab transport and penetration depths*
 
 > [!extra-beyond]+ 🔵 Extra (beyond): restore transport to the slab budget
-> For a slab of fixed thickness $h$ with no net horizontal volume divergence, the budget can be written $\rho c_p h\,\partial_t T=Q_{\rm net}-\nabla_h\cdot(\rho c_p h\,\mathbf uT)+Q_{\rm mix}$. Positive flux heats the water. The original one-point slab drops horizontal transport and represents the restoring contributions by a term proportional to $-T'$. Variable-depth layers additionally require a consistent treatment of entrainment and changing heat content.
+> For a slab of fixed thickness $h$ with no net horizontal volume divergence, the budget can be written $\rho c_p h\,\partial_t T=Q_{\rm net}-\nabla_h\cdot(\rho c_p h\,\mathbf uT)+Q_{\rm mix}$. Positive flux heats the water.
+>
+> The original one-point slab drops horizontal transport and represents the restoring contributions by a term proportional to $-T'$.
+>
+> Variable-depth layers additionally require a consistent treatment of entrainment and changing heat content.
 > Clear-water shortwave penetration in the booklet is of order tens of metres. Its infrared skin scales, one millimetre as an interface shorthand and tens of micrometres as an optical scale, are order-of-magnitude descriptions of different processes. Sensible and latent flux are exchanged at the air–sea interface.
 > [[earth-and-climate/climate/lecture-notes-slides/EC2113 Module 3 Revision Booklet - The Ocean's Ledger.pdf#page=2|revision booklet p. 2]] · [[earth-and-climate/climate/lecture-notes-slides/EC2113 Module 3 Revision Booklet - The Ocean's Ledger.pdf#page=8|revision booklet p. 8]] · [[earth-and-climate/climate/lecture-notes-slides/EC2113 Module 3 Revision Booklet - The Ocean's Ledger.pdf#page=11|revision booklet p. 11]]
 

@@ -55,14 +55,18 @@ flowchart LR
 
 **Generalised potentials.** Lagrange's equations survive even when there is no potential energy $V(q)$ in the usual sense, provided the generalised forces come from a function $U(q_j,\dot q_j)$ by $Q_j=-\frac{\partial U}{\partial q_j}+\frac d{dt}\left(\frac{\partial U}{\partial\dot q_j}\right)$ (Goldstein 1.58), with $L=T-U$ (1.59): "a generalized potential, or velocity-dependent potential"; "it applies to one very important type of force field, namely the electromagnetic forces on moving charges".
 
-**The charge.** A charge $q$ of mass $m$ moving at $\mathbf v$ in fields $\mathbf E,\mathbf B$ feels $\mathbf F=q[\mathbf E+\mathbf v\times\mathbf B]$ (1.60), with $\mathbf E=-\nabla\phi-\partial\mathbf A/\partial t$ (1.61a) and $\mathbf B=\nabla\times\mathbf A$ (1.61b). The force derives from the velocity-dependent potential energy $U=q\phi-q\mathbf A\cdot\mathbf v$ (1.62), so (1.63)
+**The charge.** A charge $q$ of mass $m$ moving at $\mathbf v$ in fields $\mathbf E,\mathbf B$ feels $\mathbf F=q[\mathbf E+\mathbf v\times\mathbf B]$ (1.60), with $\mathbf E=-\nabla\phi-\partial\mathbf A/\partial t$ (1.61a) and $\mathbf B=\nabla\times\mathbf A$ (1.61b).
+
+The force derives from the velocity-dependent potential energy $U=q\phi-q\mathbf A\cdot\mathbf v$ (1.62), so (1.63)
 
 $$\boxed{L=\tfrac12mv^2-q\phi+q\mathbf A\cdot\mathbf v}$$
 
 (Goldstein; Alam gives the same with $U=q\phi-q\mathbf v\cdot\mathbf A$; Landau-Lifshitz (16.9) in Gaussian units, $L=\frac{mv^2}2+\frac ecA\cdot v-e\phi$, as the low-velocity limit of (16.4)). **The Lorentz force from Lagrange's equations.** For the $x$ component, $\frac d{dt}\left(m\dot x+qA_x\right)=\frac{\partial L}{\partial x}=-q\frac{\partial\phi}{\partial x}+q\,\mathbf v\cdot\frac{\partial\mathbf A}{\partial x}$ (Goldstein 1.64); with the total derivative $\frac{dA_x}{dt}=\frac{\partial A_x}{\partial t}+\mathbf v\cdot\nabla A_x$ (1.65) and $\mathbf B=\nabla\times\mathbf A$ this becomes $m\ddot x=q[E_x+(\mathbf v\times\mathbf B)_x]$ (1.66), "identical to (1.60)". Landau-Lifshitz do it in vector form: $\frac{\partial L}{\partial\mathbf r}=\frac ec\nabla(\mathbf A\cdot\mathbf v)-e\nabla\phi$, expand $\nabla(\mathbf a\cdot\mathbf b)$ and use $\frac{d\mathbf A}{dt}=\frac{\partial\mathbf A}{\partial t}+(\mathbf v\cdot\nabla)\mathbf A$ to get (17.2) $\frac{d\mathbf p}{dt}=-\frac ec\frac{\partial\mathbf A}{\partial t}-e\nabla\phi+\frac ec\mathbf v\times{\rm curl}\,\mathbf A$, whose velocity-independent part is $e\mathbf E$ (17.3) and the other part $\frac ec\mathbf v\times\mathbf H$ with $\mathbf H={\rm curl}\,\mathbf A$ (17.4)-(17.5), "the Lorentz force". Two consequences: the rate of change of the kinetic energy is $\frac{d\mathcal E_{\rm kin}}{dt}=e\mathbf E\cdot\mathbf v$ (17.7), "work is done on the charge only by the electric field; the magnetic field does no work"; and (17.8)-(17.9) the equation of motion is invariant under $t\to-t$, $\mathbf E\to\mathbf E$, $\mathbf H\to-\mathbf H$ (so $\phi\to\phi$, $\mathbf A\to-\mathbf A$).
 
 > [!example] Worked example 1: the Lorentz force for generic potentials, exactly (🔵)
-> Take **random polynomial** potentials $\phi(x,y,z,t)$ and $A_i(x,y,z,t)$ with mixed terms (e.g. $xy$, $zt$, $x^2y$, $t^2$), build $L=\frac m2\dot{\mathbf r}^2-q\phi+q\mathbf A\cdot\dot{\mathbf r}$, apply the Euler-Lagrange operator $\frac d{dt}\frac{\partial L}{\partial\dot x_i}-\frac{\partial L}{\partial x_i}$ and subtract $m\ddot x_i-q(E_i+(\mathbf v\times\mathbf B)_i)$ with $\mathbf E,\mathbf B$ computed from the potentials: the residual simplifies to exactly $0$ for $x$, $y$ and $z$ (`cmx2_numbers.py` §1, sympy). So no assumption (static, uniform, small velocity) enters the derivation.
+> Take **random polynomial** potentials $\phi(x,y,z,t)$ and $A_i(x,y,z,t)$ with mixed terms (e.g. $xy$, $zt$, $x^2y$, $t^2$), build $L=\frac m2\dot{\mathbf r}^2-q\phi+q\mathbf A\cdot\dot{\mathbf r}$, apply the Euler-Lagrange operator $\frac d{dt}\frac{\partial L}{\partial\dot x_i}-\frac{\partial L}{\partial x_i}$ and subtract $m\ddot x_i-q(E_i+(\mathbf v\times\mathbf B)_i)$ with $\mathbf E,\mathbf B$ computed from the potentials: the residual simplifies to exactly $0$ for $x$, $y$ and $z$ (`cmx2_numbers.py` §1, sympy).
+>
+> So no assumption (static, uniform, small velocity) enters the derivation.
 
 ## 2. Canonical momentum and the Hamiltonian (Goldstein §8.1, LL2 §16, Jackson §12.1)
 <span class="scope-extra-book">extra · book</span>
@@ -76,7 +80,9 @@ $$\mathbf P=\frac{\partial L}{\partial\mathbf v}=m\mathbf v+q\mathbf A,\qquad H=
 ## 3. Gauge invariance (Goldstein Ex. 1.9, LL1 §2, LL2 §18, Jackson §12.1)
 <span class="scope-extra-book">extra · book</span>
 
-Landau-Lifshitz Vol. 1 §2: if two Lagrangians differ by a total time derivative $\frac{df(q,t)}{dt}$, the actions "differ by a quantity which gives zero on variation, so that the conditions $\delta S'=0$ and $\delta S=0$ are equivalent, and the form of the equations of motion is unchanged. Thus the Lagrangian is defined only to within an additive total time derivative of any function of co-ordinates and time" (Goldstein Exercise 8: $L'=L+\frac{dF(q_1,\ldots,q_n,t)}{dt}$ also satisfies Lagrange's equations). **Now the potentials.** Goldstein's Exercise 9 asks: under the gauge transformation $\mathbf A\to\mathbf A+\nabla\psi$, $\phi\to\phi-\partial\psi/\partial t$ (SI form), "what effect does this have on the Lagrangian of a particle moving in the electromagnetic field? Is the motion affected?" The answer (Alam's derivation, here with $\Lambda$ for the gauge function):
+Landau-Lifshitz Vol. 1 §2: if two Lagrangians differ by a total time derivative $\frac{df(q,t)}{dt}$, the actions "differ by a quantity which gives zero on variation, so that the conditions $\delta S'=0$ and $\delta S=0$ are equivalent, and the form of the equations of motion is unchanged. Thus the Lagrangian is defined only to within an additive total time derivative of any function of co-ordinates and time" (Goldstein Exercise 8: $L'=L+\frac{dF(q_1,\ldots,q_n,t)}{dt}$ also satisfies Lagrange's equations).
+
+**Now the potentials.** Goldstein's Exercise 9 asks: under the gauge transformation $\mathbf A\to\mathbf A+\nabla\psi$, $\phi\to\phi-\partial\psi/\partial t$ (SI form), "what effect does this have on the Lagrangian of a particle moving in the electromagnetic field? Is the motion affected?" The answer (Alam's derivation, here with $\Lambda$ for the gauge function):
 
 $$L'=\tfrac12mv^2+q(\mathbf A+\nabla\Lambda)\cdot\mathbf v-q\left(\phi-\frac{\partial\Lambda}{\partial t}\right)=L+q\left(\frac{\partial\Lambda}{\partial t}+\mathbf v\cdot\nabla\Lambda\right)=L+q\frac{d\Lambda}{dt},$$
 
@@ -114,7 +120,9 @@ so with a **static** $\Lambda$ the value of $H$ is gauge-independent while $\mat
 <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!derivation] Derivation · Conserved canonical momenta: Noether in a chosen gauge (CM03 link)
-> **1.** A gauge in which the potentials do not depend on a coordinate gives a conserved canonical momentum (cyclic coordinate, CM03). **Uniform $\mathbf B=B\hat{\mathbf z}$:** in the Landau-$x$ gauge $\mathbf A=(-By,0,0)$ the Hamiltonian $H=\frac{(P_x+qBy)^2+P_y^2}{2m}$ does not contain $x$, so $P_x=m\dot x-qBy$ is conserved; it fixes the **guiding centre**: from $m\ddot x=qB\dot y$ one has $\dot x=\omega(y-y_c)$ with $\omega=qB/m$, hence
+> **1.** A gauge in which the potentials do not depend on a coordinate gives a conserved canonical momentum (cyclic coordinate, CM03).
+>
+> **Uniform $\mathbf B=B\hat{\mathbf z}$:** in the Landau-$x$ gauge $\mathbf A=(-By,0,0)$ the Hamiltonian $H=\frac{(P_x+qBy)^2+P_y^2}{2m}$ does not contain $x$, so $P_x=m\dot x-qBy$ is conserved; it fixes the **guiding centre**: from $m\ddot x=qB\dot y$ one has $\dot x=\omega(y-y_c)$ with $\omega=qB/m$, hence
 >
 > $$P_x=-qB\,y_c,\qquad y_c=-\frac{P_x}{qB}\ \ \text{(the $y$ coordinate of the centre of the circle)}.$$
 >
@@ -125,7 +133,9 @@ so with a **static** $\Lambda$ the value of $H$ is gauge-independent while $\mat
 >
 > $$L_z=\frac{qB}2\left(R_c^2-\rho^2\right)$$
 >
-> **3.** (my result, verified numerically; for $R_c=0$ it gives $-\frac{qB}2\rho^2$, i.e. kinetic $-qB\rho^2$ for clockwise motion plus the field term $\frac{qB}2\rho^2$). So the conserved canonical angular momentum combines the distance of the guiding centre and the gyroradius; the gauge-independent physical content of both conserved momenta is the position of the guiding centre. (In quantum mechanics these become the degeneracy of the Landau levels; see the quantum-mechanics vault.)
+> **3.** (my result, verified numerically; for $R_c=0$ it gives $-\frac{qB}2\rho^2$, i.e. kinetic $-qB\rho^2$ for clockwise motion plus the field term $\frac{qB}2\rho^2$).
+>
+> So the conserved canonical angular momentum combines the distance of the guiding centre and the gyroradius; the gauge-independent physical content of both conserved momenta is the position of the guiding centre. (In quantum mechanics these become the degeneracy of the Landau levels; see the quantum-mechanics vault.)
 
 > [!example] Worked example 3: what the conserved momenta mean (🔵)
 > - Proton, $B=1$ T, $E=0$, 20 periods (`cmx2_numbers.py` §4).
@@ -137,7 +147,9 @@ so with a **static** $\Lambda$ the value of $H$ is gauge-independent while $\mat
 ## 5. The $\mathbf E\times\mathbf B$ drift as a one-dimensional problem (🔵 beyond)
 <span class="scope-extra-beyond">extra · beyond</span>
 
-Add $\mathbf E=E\hat{\mathbf y}$ ($\phi=-Ey$) to the Landau-$x$ gauge: $H=\frac{p_y^2}{2m}+V(y)$ with $V(y)=\frac{(P_x+qBy)^2}{2m}-qEy$, and $P_x$ conserved. The problem has become a one-dimensional oscillator of frequency $\omega=qB/m$ about the minimum $y_0=\dfrac{mE/B-P_x}{qB}$, where the kinetic velocity along $x$ is $\dot x=\frac{P_x+qBy_0}m=\dfrac EB$, **independent of $q$, $m$ and $P_x$**: the drift of Griffiths §5.1 (ED02 worked example 1) and of ED11 worked example 5, now obtained from a conservation law instead of an integration.
+Add $\mathbf E=E\hat{\mathbf y}$ ($\phi=-Ey$) to the Landau-$x$ gauge: $H=\frac{p_y^2}{2m}+V(y)$ with $V(y)=\frac{(P_x+qBy)^2}{2m}-qEy$, and $P_x$ conserved.
+
+The problem has become a one-dimensional oscillator of frequency $\omega=qB/m$ about the minimum $y_0=\dfrac{mE/B-P_x}{qB}$, where the kinetic velocity along $x$ is $\dot x=\frac{P_x+qBy_0}m=\dfrac EB$, **independent of $q$, $m$ and $P_x$**: the drift of Griffiths §5.1 (ED02 worked example 1) and of ED11 worked example 5, now obtained from a conservation law instead of an integration.
 
 > [!example] Worked example 4: the numbers (🔵)
 > Proton, $E=10^5$ V/m, $B=1$ T, $P_x=0$ (`cmx2_numbers.py` §6): $\omega=9.578833\times10^7$ rad/s, $y_0=mE/qB^2=1.043968$ mm, $\dot x(y_0)=1.000000\times10^5$ m/s $=E/B$. A particle released at rest at $y=0$ (energy $V(0)=0$) oscillates between $y=0$ and $y=2y_0=2.09$ mm, the cycloid of Griffiths' §5.1 (Fig. CMX2.1 C).
@@ -157,7 +169,9 @@ $$L=-mc^2\sqrt{1-\frac{v^2}{c^2}}-q\phi+q\mathbf A\cdot\mathbf v,\qquad\mathbf P
 
 (Goldstein (7.142), (8.56); Jackson (12.13)-(12.17); LL (16.5)-(16.8)): "the canonical momentum is no longer $m\mathbf u$ [...] exactly the same additional term was found in the earlier treatment: this phenomenon is not a relativistic one", and "(12.17) is an expression for the total energy $W$: it differs from the free-particle energy by $e\Phi$ and by $\mathbf p\to\mathbf P-\frac ec\mathbf A$". Landau-Lifshitz obtain the **Hamilton-Jacobi equation** by replacing $\mathbf P\to\partial S/\partial\mathbf r$ and $H\to-\partial S/\partial t$ (16.11): $\left(\nabla S-\frac ec\mathbf A\right)^2-\frac1{c^2}\left(\frac{\partial S}{\partial t}+e\phi\right)^2+m^2c^2=0$.
 
-**Covariant form.** Landau-Lifshitz (16.1): the action is $S=\int_a^b\left(-mc\,ds-\frac ecA_i\,dx^i\right)$, the interaction term involving the four-potential $A_i=(\phi,-\mathbf A)$ in their $(+,-,-,-)$ convention. Jackson §12.1B: replace $\mathbf x,\mathbf u$ by four-vectors; because of the constraint $u_\alpha u^\alpha=c^2$ he writes the action as a length in four-space with an arbitrary parameter $s$ (12.25) and the charged-particle action (12.29), $A=-\int\left[mc\sqrt{g_{\alpha\beta}\frac{dx^\alpha}{ds}\frac{dx^\beta}{ds}}+\frac ec\frac{dx^\alpha}{ds}A_\alpha(x)\right]ds$; the Euler-Lagrange equations give
+**Covariant form.** Landau-Lifshitz (16.1): the action is $S=\int_a^b\left(-mc\,ds-\frac ecA_i\,dx^i\right)$, the interaction term involving the four-potential $A_i=(\phi,-\mathbf A)$ in their $(+,-,-,-)$ convention.
+
+Jackson §12.1B: replace $\mathbf x,\mathbf u$ by four-vectors; because of the constraint $u_\alpha u^\alpha=c^2$ he writes the action as a length in four-space with an arbitrary parameter $s$ (12.25) and the charged-particle action (12.29), $A=-\int\left[mc\sqrt{g_{\alpha\beta}\frac{dx^\alpha}{ds}\frac{dx^\beta}{ds}}+\frac ec\frac{dx^\alpha}{ds}A_\alpha(x)\right]ds$; the Euler-Lagrange equations give
 
 $$m\frac{d^2x^\alpha}{d\tau^2}=\frac ec\left(\partial^\alpha A^\beta-\partial^\beta A^\alpha\right)\frac{dx_\beta}{d\tau}=\frac ecF^{\alpha\beta}u_\beta\ \ (12.32),$$
 
@@ -216,7 +230,9 @@ flowchart TD
 > [!question]- P1. The Lorentz force from $L$
 > Derive the $y$ component of the Lorentz force from $L=\frac12mv^2-q\phi+q\mathbf A\cdot\mathbf v$.
 >
-> **Solution.** $\frac d{dt}(m\dot y+qA_y)=-q\partial_y\phi+q(\dot x\partial_yA_x+\dot y\partial_yA_y+\dot z\partial_yA_z)$. Use $\dot A_y=\partial_tA_y+\dot x\partial_xA_y+\dot y\partial_yA_y+\dot z\partial_zA_y$: $m\ddot y=-q\partial_y\phi-q\partial_tA_y+q[\dot x(\partial_yA_x-\partial_xA_y)+\dot z(\partial_yA_z-\partial_zA_y)]=q[E_y+\dot zB_x-\dot xB_z]=q[E_y+(\mathbf v\times\mathbf B)_y]$ (using $B_x=\partial_yA_z-\partial_zA_y$, $B_z=\partial_xA_y-\partial_yA_x$).
+> **Solution.** $\frac d{dt}(m\dot y+qA_y)=-q\partial_y\phi+q(\dot x\partial_yA_x+\dot y\partial_yA_y+\dot z\partial_yA_z)$.
+>
+> Use $\dot A_y=\partial_tA_y+\dot x\partial_xA_y+\dot y\partial_yA_y+\dot z\partial_zA_y$: $m\ddot y=-q\partial_y\phi-q\partial_tA_y+q[\dot x(\partial_yA_x-\partial_xA_y)+\dot z(\partial_yA_z-\partial_zA_y)]=q[E_y+\dot zB_x-\dot xB_z]=q[E_y+(\mathbf v\times\mathbf B)_y]$ (using $B_x=\partial_yA_z-\partial_zA_y$, $B_z=\partial_xA_y-\partial_yA_x$).
 
 > [!question]- P2. Goldstein's Exercise 9
 > What does the gauge transformation do to $L$? Is the motion affected?

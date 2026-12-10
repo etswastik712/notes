@@ -30,7 +30,13 @@ tags: [subject/group-theory, type/chapter, src/book, src/own-notes, status/draft
 > *What the proof is doing:* if something outside $F=F(G)$ centralised $F$, take a minimal normal subgroup of the quotient inside the centraliser; it would be nilpotent, normal and bigger than allowed.
 
 > [!proof] Proof of Theorem 1
-> **1.** Let $F=F(G)$, $C=C_G(F)\trianglelefteq G$. Then $C\cap F=Z(F)$ (elements of $F$ commuting with all of $F$).
+> **1.** Let $F=F(G)$,
+>
+> $$
+> C=C_G(F)\trianglelefteq G.
+> $$
+>
+> Then $C\cap F=Z(F)$ (elements of $F$ commuting with all of $F$).
 >
 > **2.** Suppose $C\not\le F$, i.e. $C\ne Z(F)$. Then $C/Z(F)$ is a non-trivial solvable normal subgroup of $G/Z(F)$ (here $Z(F)\trianglelefteq G$ as characteristic in $F$).
 >
@@ -54,7 +60,9 @@ tags: [subject/group-theory, type/chapter, src/book, src/own-notes, status/draft
 > In the solvable cases $F^*=F$; in $A_5$ and $S_5$ the Fitting subgroup is trivial and the control comes entirely from the component $A_5$.
 
 > [!connection] In other subjects
-> The statement "something is controlled by its simplest normal pieces" is the group-theoretic analogue of **the nilradical and Levi decomposition of Lie algebras** (relevant to the Lie-group notes of MT3184 referenced from [[GT10 Symmetry Representations and Characters]] §6) and of building a molecule's symmetry from its rotation subgroup and reflections. **Concept notes:** [[Generalised Fitting Subgroup]] · [[Quasisimple Group]] · [[Fitting Subgroup]]
+> The statement "something is controlled by its simplest normal pieces" is the group-theoretic analogue of **the nilradical and Levi decomposition of Lie algebras** (relevant to the Lie-group notes of MT3184 referenced from [[GT10 Symmetry Representations and Characters]] §6) and of building a molecule's symmetry from its rotation subgroup and reflections.
+>
+> **Concept notes:** [[Generalised Fitting Subgroup]] · [[Quasisimple Group]] · [[Fitting Subgroup]]
 
 ## Provenance
 > [!provenance]- Source map

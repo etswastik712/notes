@@ -39,7 +39,11 @@ tags: [subject/nuclear-particle, type/chapter, extra/book, extra/beyond, src/boo
 
 <span class="scope-extra-book">extra · book</span> *Krane chs. 3, 7, 11; Griffiths ch. 6 and §8.2*
 
-Differential cross section $d\sigma/d\Omega$ divides the outgoing event rate per solid angle by incoming flux (per target). Rutherford's potential has magnitude $Z_1Z_2e^2/(4\pi\epsilon_0r)$. With repulsive point charges and nonrelativistic centre-of-momentum kinetic energy $E$, the hyperbolic orbit gives $b=K\cot(\theta/2)/(2E)$, $K=Z_1Z_2e^2/(4\pi\epsilon_0)$. Cylindrical symmetry gives $d\sigma/d\Omega=b|\mathrm db/\mathrm d\theta|/\sin\theta$, so
+Differential cross section $d\sigma/d\Omega$ divides the outgoing event rate per solid angle by incoming flux (per target). Rutherford's potential has magnitude $Z_1Z_2e^2/(4\pi\epsilon_0r)$.
+
+With repulsive point charges and nonrelativistic centre-of-momentum kinetic energy $E$, the hyperbolic orbit gives $b=K\cot(\theta/2)/(2E)$, $K=Z_1Z_2e^2/(4\pi\epsilon_0)$.
+
+Cylindrical symmetry gives $d\sigma/d\Omega=b|\mathrm db/\mathrm d\theta|/\sin\theta$, so
 $$
 \frac{d\sigma}{d\Omega}=\left(\frac{K}{4E}\right)^2\csc^4(\theta/2).
 $$
@@ -52,7 +56,9 @@ Relativistic electron scattering requires spin and recoil corrections. For finit
 >
 > **2.** When each trajectory scatters to a unique angle, these particles emerge into solid angle $2\pi\sin\theta\,d\theta$.
 >
-> **3.** The differential area divided by that solid angle gives $b|db/d\theta|/\sin\theta$. Insert the Coulomb deflection function; $db/d\theta=-(K/4E)\csc^2(\theta/2)$ and $\sin\theta=2\sin(\theta/2)\cos(\theta/2)$. Set $u=\theta/2$, $b=(K/2E)\cot u$ and use the magnitude of $db/d\theta$. A wider incoming annulus scatters into a larger solid angle. Their ratio is
+> **3.** The differential area divided by that solid angle gives $b|db/d\theta|/\sin\theta$. Insert the Coulomb deflection function; $db/d\theta=-(K/4E)\csc^2(\theta/2)$ and $\sin\theta=2\sin(\theta/2)\cos(\theta/2)$.
+>
+> Set $u=\theta/2$, $b=(K/2E)\cot u$ and use the magnitude of $db/d\theta$. A wider incoming annulus scatters into a larger solid angle. Their ratio is
 > $$
 > \begin{aligned}
 > \frac{d\sigma}{d\Omega}
@@ -86,7 +92,13 @@ Relativistic electron scattering requires spin and recoil corrections. For finit
 >
 > **1. Express the orbit in a radial inverse coordinate.**
 >
-> Imagine sending particles past a centre along parallel tracks. A detector measures their final directions, and the beam supplies a uniform number per area. The missing link is the orbit sending an incoming track at distance $b$ from the centre into direction $\theta$. Work in the relative coordinate with reduced mass $\mu$, incoming speed $v$, energy $E=\mu v^2/2$ and angular momentum $L=\mu vb$. For $u=1/r$ angular momentum conservation gives $\dot r=-(L/\mu)\,du/d\phi$. Inserting this into $\mu(\ddot r-r\dot\phi^2)=K/r^2$ gives
+> Imagine sending particles past a centre along parallel tracks. A detector measures their final directions, and the beam supplies a uniform number per area.
+>
+> The missing link is the orbit sending an incoming track at distance $b$ from the centre into direction $\theta$.
+>
+> Work in the relative coordinate with reduced mass $\mu$, incoming speed $v$, energy $E=\mu v^2/2$ and angular momentum $L=\mu vb$. For $u=1/r$ angular momentum conservation gives $\dot r=-(L/\mu)\,du/d\phi$.
+>
+> Inserting this into $\mu(\ddot r-r\dot\phi^2)=K/r^2$ gives
 > $$
 > u''+u=-\frac{\mu K}{L^2},\qquad
 > u=\frac{\mu K}{L^2}(e\cos\phi-1).
@@ -108,7 +120,14 @@ Relativistic electron scattering requires spin and recoil corrections. For finit
 > **3. Relate the two asymptotes to the deflection.**
 >
 > - The incoming velocity points *inward* along the first asymptote and the outgoing velocity points outward along the second.
-> - Their deflection is $\theta=\pi-2\phi_\infty$. Consequently $\cot(\theta/2)=\sqrt{e^2-1}=2Eb/K$.
+> - Their deflection is $\theta=\pi-2\phi_\infty$. Consequently
+>
+>   $$
+>   \begin{aligned}
+>   \cot(\theta/2)&=\sqrt{e^2-1}\\
+>   &=2Eb/K
+>   \end{aligned}.
+>   $$
 >
 > **4. Convert beam area into solid angle.**
 >
@@ -305,7 +324,13 @@ flowchart LR
 
 > [!derivation]- Reasoning and checks
 > 1. $b=(K/2E)\cot(\theta/2)$ halves. Both $b$ and $|db/d\theta|$ halve in the area-to-solid-angle conversion, so $d\sigma/d\Omega$ falls by four. This assumes the charges remain nonrelativistic and pointlike.
-> 2. Compare with $1-q^2\langle r^2\rangle/6$. Matching coefficients yields $\langle r^2\rangle=3R^2/5$. A diffraction radius $R$ and the root-mean-square radius refer to different integrals of the same model.
+> 2. Compare with $1-q^2\langle r^2\rangle/6$. Matching coefficients yields
+>
+> $$
+> \langle r^2\rangle=3R^2/5.
+> $$
+>
+> A diffraction radius $R$ and the root-mean-square radius refer to different integrals of the same model.
 > 3. For true counts $(L,R)$ the observed counts are $(L/2,R+L/2)$. Total efficiency is one, so scaling cannot undo the migration. With known response the ideal inversion is $L=2N_L$, $R=N_R-N_L$, with uncertainties from both observed bins.
 
 ## Provenance

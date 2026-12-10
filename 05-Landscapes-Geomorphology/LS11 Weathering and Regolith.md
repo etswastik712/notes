@@ -53,7 +53,9 @@ flowchart LR
 > - The “critical zone” (slide 97) is this reactor, in which water, air, ice, heat and organisms crush and dissolve rock.
 
 
-The rate at which a landscape lowers can be limited in two ways (slide 96): **weathering-limited** (supply of mobile material limits: bare rock slopes; whatever is made is carried away at once) or **transport-limited** (weathering is fast enough, transport is slow, so a regolith cover accumulates). The question “which regime?” is decided by the balance below.
+The rate at which a landscape lowers can be limited in two ways (slide 96): **weathering-limited** (supply of mobile material limits: bare rock slopes; whatever is made is carried away at once) or **transport-limited** (weathering is fast enough, transport is slow, so a regolith cover accumulates).
+
+The question “which regime?” is decided by the balance below.
 
 
 ![[pre_096.jpg|460]] ![[pre_097.jpg|460]]
@@ -242,14 +244,20 @@ The rate at which a landscape lowers can be limited in two ways (slide 96): **we
 > [!derivation] Derivation · 🟡 Extra · book / 🔵 beyond: the weathering thermostat, in numbers (A&A ch. 7, "long-term carbon cycle")
 > A&A (PDF pp.218–219) write the key silicate weathering reaction for a calcium silicate (wollastonite stands in for Ca and Mg silicates):
 > $$\mathrm{CaSiO_3}+2\,\mathrm{H_2CO_3}\longrightarrow\mathrm{Ca^{2+}}+2\,\mathrm{HCO_3^-}+\mathrm{SiO_2}+\mathrm{H_2O},$$
-> where the carbonic acid is dissolved atmospheric CO$_2$. Rivers carry the dissolved ions to the sea, where carbonate precipitates, $\mathrm{Ca^{2+}}+2\mathrm{HCO_3^-}\to\mathrm{CaCO_3}+\mathrm{CO_2}+\mathrm{H_2O}$. **Net: one CO$_2$ is removed per Ca** (two consumed in weathering, one returned when the carbonate forms): $\mathrm{CaSiO_3}+\mathrm{CO_2}\to\mathrm{CaCO_3}+\mathrm{SiO_2}$, i.e. **0.38 t of CO$_2$ per tonne of CaSiO$_3$ weathered** ($44.0/116.2$). Metamorphism and volcanism return it over millions of years (the reverse reaction), so *weathering vs outgassing sets atmospheric CO$_2$ and hence temperature on $10^6$-yr time scales* (A&A's statement).
+> where the carbonic acid is dissolved atmospheric CO$_2$. Rivers carry the dissolved ions to the sea, where carbonate precipitates, $\mathrm{Ca^{2+}}+2\mathrm{HCO_3^-}\to\mathrm{CaCO_3}+\mathrm{CO_2}+\mathrm{H_2O}$.
+>
+> **Net: one CO$_2$ is removed per Ca** (two consumed in weathering, one returned when the carbonate forms): $\mathrm{CaSiO_3}+\mathrm{CO_2}\to\mathrm{CaCO_3}+\mathrm{SiO_2}$, i.e. **0.38 t of CO$_2$ per tonne of CaSiO$_3$ weathered** ($44.0/116.2$).
+>
+> Metamorphism and volcanism return it over millions of years (the reverse reaction), so *weathering vs outgassing sets atmospheric CO$_2$ and hence temperature on $10^6$-yr time scales* (A&A's statement).
 > **The negative feedback.** Weathering kinetics are Arrhenius: rate $\propto\exp(-E_a/RT)$, so a warming of the surface speeds the CO$_2$ sink. The factor for a temperature rise $T_0\to T_1$ is $\exp[(E_a/R)(1/T_0-1/T_1)]$ (`scripts/ls_depth_numbers.py`):
 > | $E_a$ | $288\to293$ K ($+5$ K) | $288\to298$ K ($+10$ K, "$Q_{10}$") |
 > |---|---|---|
 > | 30 kJ/mol | $\times1.24$ | $\times1.52$ |
 > | **60 kJ/mol** | $\times1.53$ | $\times2.32$ |
 > | 90 kJ/mol | $\times1.90$ | $\times3.53$ |
-> A $5$ K warming therefore raises silicate weathering by 25–90 %, drawing CO$_2$ down until the climate cools again: this is a **stabilising feedback**, with relaxation time of order $10^5$–$10^6$ yr (the time for the atmosphere–ocean carbon reservoir to be drained by the weathering flux). Together with the uplift feedback of [[LS10 Folds Flexure and Mountain Building]] (more fresh rock exposed $\Rightarrow$ more weathering $\Rightarrow$ cooling) it is the proposed mechanism by which the Himalayan uplift contributed to Cenozoic cooling.
+> A $5$ K warming therefore raises silicate weathering by 25–90 %, drawing CO$_2$ down until the climate cools again: this is a **stabilising feedback**, with relaxation time of order $10^5$–$10^6$ yr (the time for the atmosphere–ocean carbon reservoir to be drained by the weathering flux).
+>
+> Together with the uplift feedback of [[LS10 Folds Flexure and Mountain Building]] (more fresh rock exposed $\Rightarrow$ more weathering $\Rightarrow$ cooling) it is the proposed mechanism by which the Himalayan uplift contributed to Cenozoic cooling.
 > *Also in A&A (p.218):* dissolution rates **decline with the age of the mineral surface** ($10^2$–$10^6$ yr experiments), partly because surfaces become occluded and partly because solutes from faster-dissolving minerals saturate the pore water; the lab rate overstates the field rate, which is why weathering is often **supply-limited or transport-limited** in the field, the two regimes of the first section of this chapter.
 
 > [!question] Check yourself (answers below)
@@ -271,7 +279,9 @@ The rate at which a landscape lowers can be limited in two ways (slide 96): **we
 ## Physical weathering (slides 108–116)
 
 
-Physical weathering fractures rock: it (i) weakens it mechanically, (ii) makes smaller pieces that are easier to transport, (iii) opens pathways for air and water (and reactants), and (iv) increases the reactive surface area (slide 108, A&A Figs. 7.5, 7.8). Fractures form when stress exceeds the tensile strength, and stress builds up where the material is prevented from changing volume freely (temperature, pressure, chemistry).
+Physical weathering fractures rock: it (i) weakens it mechanically, (ii) makes smaller pieces that are easier to transport, (iii) opens pathways for air and water (and reactants), and (iv) increases the reactive surface area (slide 108, A&A Figs. 7.5, 7.8).
+
+Fractures form when stress exceeds the tensile strength, and stress builds up where the material is prevented from changing volume freely (temperature, pressure, chemistry).
 
 
 ### Thermal stress and the heat wave (slides 108–112)
@@ -287,7 +297,13 @@ Physical weathering fractures rock: it (i) weakens it mechanically, (ii) makes s
 >
 > **3.** For a thin surface layer heated relative to the interior and constrained equally in both horizontal directions, the equibiaxial value is $\sigma=E\alpha_\ell\Delta T/(1-\nu)$.
 >
-> - Numbers: $E=50$ GPa, $\alpha_\ell=8\times10^{-6}$, $\Delta T=30$ K, $\nu=0.25$: $E\alpha_\ell\Delta T=12$ MPa, biaxial $16$ MPa, of the order of the tensile strength of rock ($\sim10$ MPa, slide 100): full constraint is never achieved (the gradient is gradual) but stresses can approach the strength, and cyclic loading fatigues the rock.
+> - Numbers: $E=50$ GPa,
+>
+>   $$
+>   \alpha_\ell=8\times10^{-6},
+>   $$
+>
+>   $\Delta T=30$ K, $\nu=0.25$: $E\alpha_\ell\Delta T=12$ MPa, biaxial $16$ MPa, of the order of the tensile strength of rock ($\sim10$ MPa, slide 100): full constraint is never achieved (the gradient is gradual) but stresses can approach the strength, and cyclic loading fatigues the rock.
 > - Slide 108 (Mojave desert): as the sun moves from morning (east) to afternoon (west), the hot and cold surfaces of a boulder switch, and cracks develop preferentially in one orientation set by the sun's path.
 
 
@@ -295,13 +311,19 @@ Physical weathering fractures rock: it (i) weakens it mechanically, (ii) makes s
 
 
 > [!example] 🖼 Reading the diagram: Slide 110: diurnal temperature waves in rock (A&A Fig. 7.7a)
-> Temperature ($10$–$50 ^\circ$C) against day of year ($220$–$232$, August) for depths $0,1,2,4,8,16,32,42$ cm. At the surface each day is a peak up to $\sim48 ^\circ$C at midday and a minimum near $12 ^\circ$C at night; deeper curves have smaller peaks that occur *later*; at $42$ cm the curve is nearly flat at $\sim20 ^\circ$C. Conduction with a periodic surface temperature: a damped, delayed wave.
+> Temperature ($10$–$50 ^\circ$C) against day of year ($220$–$232$, August) for depths $0,1,2,4,8,16,32,42$ cm.
+>
+> At the surface each day is a peak up to $\sim48 ^\circ$C at midday and a minimum near $12 ^\circ$C at night; deeper curves have smaller peaks that occur *later*; at $42$ cm the curve is nearly flat at $\sim20 ^\circ$C. Conduction with a periodic surface temperature: a damped, delayed wave.
 
 
 > [!derivation] Derivation · 🟢 In the slides: Slide 111: $T=T_0+T_\mathrm{amp} \mathrm{e}^{-z/z^*}\sin\!\big(2\pi t/P-z/z^*\big)$
-> **1.** This is the periodic solution (6) of the diffusion equation with $D=\kappa$, applied to a surface temperature $T_0+T_\mathrm{amp}\sin(2\pi t/P)$: the wave decays by $\mathrm{e}^{-1}$ per $z^*=\sqrt{\kappa P/\pi}$ and lags in phase by $z/z^*$ radians. **Numbers**: $\kappa=1.5\times10^{-6}$ m$^2$s$^{-1}$, $P=1$ day $=86400$ s: $z^*=\sqrt{1.5\times10^{-6}\times86400/\pi}=0.20$ m; the annual wave ($P=365$ d) penetrates $\sqrt{365}=19$ times deeper, $z^*=3.9$ m.
+> **1.** This is the periodic solution (6) of the diffusion equation with $D=\kappa$, applied to a surface temperature $T_0+T_\mathrm{amp}\sin(2\pi t/P)$: the wave decays by $\mathrm{e}^{-1}$ per $z^*=\sqrt{\kappa P/\pi}$ and lags in phase by $z/z^*$ radians.
 >
-> **2.** The lag time at depth $z$ is $t_\mathrm{lag}=(z/z^*)P/2\pi$: $z=16$ cm gives $0.8$ rad, $3$ h. Panel (b) plots the daily temperature range against depth: from $\sim32 ^\circ$C at the surface to $\sim5 ^\circ$C at $42$ cm; since range $\propto\mathrm{e}^{-z/z^*}$, $z^*=42 \mathrm{cm}/\ln(32/5)=22.6$ cm, so $\kappa=\pi z^{*2}/P=1.9\times10^{-6} \mathrm{m^2s^{-1}}$ — a value typical of rock and soil ($10^{-6}$–$2\times10^{-6}$). *Consequence*: thermal cycling only stresses the outer $\sim$ tens of cm of a rock, a shell of $\sim z^*$ thickness, consistent with exfoliation sheets.
+> **Numbers**: $\kappa=1.5\times10^{-6}$ m$^2$s$^{-1}$, $P=1$ day $=86400$ s: $z^*=\sqrt{1.5\times10^{-6}\times86400/\pi}=0.20$ m; the annual wave ($P=365$ d) penetrates $\sqrt{365}=19$ times deeper, $z^*=3.9$ m.
+>
+> **2.** The lag time at depth $z$ is $t_\mathrm{lag}=(z/z^*)P/2\pi$: $z=16$ cm gives $0.8$ rad, $3$ h. Panel (b) plots the daily temperature range against depth: from $\sim32 ^\circ$C at the surface to $\sim5 ^\circ$C at $42$ cm; since range $\propto\mathrm{e}^{-z/z^*}$, $z^*=42 \mathrm{cm}/\ln(32/5)=22.6$ cm, so $\kappa=\pi z^{*2}/P=1.9\times10^{-6} \mathrm{m^2s^{-1}}$ — a value typical of rock and soil ($10^{-6}$–$2\times10^{-6}$).
+>
+> *Consequence*: thermal cycling only stresses the outer $\sim$ tens of cm of a rock, a shell of $\sim z^*$ thickness, consistent with exfoliation sheets.
 
 
 ![[ls_fig25.png]]
@@ -331,7 +353,13 @@ Physical weathering fractures rock: it (i) weakens it mechanically, (ii) makes s
 >
 > **3.** At coexistence the specific Gibbs energies are equal, $g_i=g_w$, along the coexistence curve, so $\mathrm{d} g_i=\mathrm{d} g_w$.
 >
-> **4.** With $\mathrm{d} g=v \mathrm{d} P-s \mathrm{d} T$ ($v$ specific volume, $s$ specific entropy): $v_i\mathrm{d} P-s_i\mathrm{d} T=v_w\mathrm{d} P-s_w\mathrm{d} T$, so
+> **4.** With $\mathrm{d} g=v \mathrm{d} P-s \mathrm{d} T$ ($v$ specific volume, $s$ specific entropy):
+>
+> $$
+> v_i\mathrm{d} P-s_i\mathrm{d} T=v_w\mathrm{d} P-s_w\mathrm{d} T,
+> $$
+>
+> so
 >
 >
 > $$
@@ -365,7 +393,9 @@ Physical weathering fractures rock: it (i) weakens it mechanically, (ii) makes s
 
 
 > [!example] 🖼 Reading the diagram: Slide 115: landscape-scale effect (A&A Fig. 7.16)
-> Photograph: the Spiti monastery on a slope above frost-shattered cliffs. (a) map of the Southern Alps (New Zealand) with a shaded relief and red patches of *active scree* (debris produced by frost cracking); (b) the elevation of the active scree along the Alpine Fault is nearly constant at $\sim1500$ m ($\pm$ a few hundred metres); (c) annual temperature cycles at $762$, $1554$ and $2300$ m: at $762$ m it is rarely cold enough (never in the window), at $2300$ m the temperature falls well below the window and stays there through winter, whereas at $1554$ m the temperature lingers in the window (grey band, $-3$ to $-8^\circ$C) for the longest time. Frost cracking is most effective at an intermediate elevation where the time spent in the window is maximal, which is why the scree is concentrated in a band.
+> Photograph: the Spiti monastery on a slope above frost-shattered cliffs. (a) map of the Southern Alps (New Zealand) with a shaded relief and red patches of *active scree* (debris produced by frost cracking); (b) the elevation of the active scree along the Alpine Fault is nearly constant at $\sim1500$ m ($\pm$ a few hundred metres); (c) annual temperature cycles at $762$, $1554$ and $2300$ m: at $762$ m it is rarely cold enough (never in the window), at $2300$ m the temperature falls well below the window and stays there through winter, whereas at $1554$ m the temperature lingers in the window (grey band, $-3$ to $-8^\circ$C) for the longest time.
+>
+> Frost cracking is most effective at an intermediate elevation where the time spent in the window is maximal, which is why the scree is concentrated in a band.
 
 
 > [!example] 🧮 Worked example: Weathering products carried by rivers (slide 116, A&A Fig. 7.4)

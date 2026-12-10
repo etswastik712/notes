@@ -140,7 +140,17 @@ This is what makes $d\circ d=0$ for differential forms and the Lie bracket of co
 > **Step 0 (normalise).** Replace $F$ by $A^{-1}\circ\big(F(\,\cdot+a)-F(a)\big)$ with $A=DF(a)$; this is $F$ composed with diffeomorphisms (affine maps), and now $a=0$, $F(0)=0$, $DF(0)=I$.
 > **Step 1.** Put $G(x)=x-F(x)$. Then $G(0)=0$, $DG(0)=0$, and by continuity of $DG$ there is $\delta>0$ with $\|DG(x)\|\le\tfrac12$ for $|x|\le\delta$. By the Lipschitz estimate (§2) $G$ is $\tfrac12$-Lipschitz on $\overline B_\delta$, and $|G(x)|\le\tfrac12|x|$.
 > **Step 2 (injective, inverse Lipschitz).** For $x,x'\in\overline B_\delta$: $|F(x)-F(x')|\ge|x-x'|-|G(x)-G(x')|\ge\tfrac12|x-x'|$.
-> **Step 3 (onto $B_{\delta/2}$).** For $|y|<\delta/2$ put $T_y(x)=y+G(x)$; $F(x)=y\iff T_y(x)=x$. For $|x|\le\delta$: $|T_yx|\le|y|+\tfrac12|x|<\delta$, so $T_y$ maps the complete space $\overline B_\delta$ to itself, and it is a $\tfrac12$-contraction. By §3 it has a unique fixed point $x(y)$, and $|x(y)|\le|y|+\tfrac12|x(y)|$ gives $|x(y)|\le2|y|<\delta$. Put $V_0=B_{\delta/2}$, $U_0=B_\delta\cap F^{-1}(V_0)$ (open): $F:U_0\to V_0$ is a bijection with inverse $H(y)=x(y)$, and by Step 2, $H$ is $2$-Lipschitz, hence continuous.
+> **Step 3 (onto $B_{\delta/2}$).** For $|y|<\delta/2$ put $T_y(x)=y+G(x)$;
+>
+> $$
+> F(x)=y\iff T_y(x)=x.
+> $$
+>
+> For $|x|\le\delta$: $|T_yx|\le|y|+\tfrac12|x|<\delta$, so $T_y$ maps the complete space $\overline B_\delta$ to itself, and it is a $\tfrac12$-contraction.
+>
+> By §3 it has a unique fixed point $x(y)$, and $|x(y)|\le|y|+\tfrac12|x(y)|$ gives $|x(y)|\le2|y|<\delta$.
+>
+> Put $V_0=B_{\delta/2}$, $U_0=B_\delta\cap F^{-1}(V_0)$ (open): $F:U_0\to V_0$ is a bijection with inverse $H(y)=x(y)$, and by Step 2, $H$ is $2$-Lipschitz, hence continuous.
 > **Step 4 (differentiable).** For $|x|\le\delta$, $\|I-DF(x)\|=\|DG(x)\|\le\tfrac12$, so $DF(x)$ is invertible (Neumann series) with $\|DF(x)^{-1}\|\le2$. Let $y,y'\in V_0$, $x=H(y)$, $x'=H(y')$. Then
 > $$H(y')-H(y)-DF(x)^{-1}(y'-y)=-DF(x)^{-1}\big[F(x')-F(x)-DF(x)(x'-x)\big],$$
 > of norm $\le2\,\varepsilon(|x'-x|)\,|x'-x|\le4\,\varepsilon(2|y'-y|)\,|y'-y|$, where $\varepsilon(\rho)\to0$ as $\rho\to0$ is the differentiability error of $F$ at $x$. So $H$ is differentiable at $y$ with $DH(y)=DF(H(y))^{-1}$.

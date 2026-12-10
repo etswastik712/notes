@@ -41,7 +41,9 @@ tags: [subject/diff-geometry, type/chapter, taught, extra/book, extra/beyond, sr
 > - explain why **a topological manifold can carry many smooth structures** and why that is rarely a problem.
 
 > [!intuition] The one-sentence story
-> A smooth manifold is a space that *locally looks like $\mathbb R^n$ in a way that lets you do calculus*, and "does calculus" means only this: every point lies in a **chart**, a coordinate system identifying a neighbourhood with an open piece of $\mathbb R^n$, and wherever two charts overlap the **change of coordinates** is a smooth map of $\mathbb R^n$ with smooth inverse. A manifold is therefore a map-book (atlas) whose overlapping pages agree smoothly, exactly as the pages of a world atlas agree on their overlaps, except that no single page may be able to show the whole world (the sphere has no global chart).
+> A smooth manifold is a space that *locally looks like $\mathbb R^n$ in a way that lets you do calculus*, and "does calculus" means only this: every point lies in a **chart**, a coordinate system identifying a neighbourhood with an open piece of $\mathbb R^n$, and wherever two charts overlap the **change of coordinates** is a smooth map of $\mathbb R^n$ with smooth inverse.
+>
+> A manifold is therefore a map-book (atlas) whose overlapping pages agree smoothly, exactly as the pages of a world atlas agree on their overlaps, except that no single page may be able to show the whole world (the sphere has no global chart).
 
 ```mermaid
 flowchart LR
@@ -61,7 +63,9 @@ flowchart LR
 <span class="scope-extra-book">extra · book</span> *Lee Ch. 1, Thm 1.2, Example 1.3–1.9, Lemma 1.10, Props. 1.11–1.16, Thm 1.15*
 
 > [!definition] Definition
-> A **topological $n$-manifold** is a topological space $M$ that is (i) **Hausdorff**, (ii) **second-countable**, and (iii) **locally Euclidean of dimension $n$**: every $p\in M$ has an open neighbourhood $U$ homeomorphic to an open subset of $\mathbb R^n$. Such a homeomorphism $\varphi:U\to\widehat U\subseteq\mathbb R^n$ is a **(coordinate) chart**; $U$ is a **coordinate domain** and $\varphi=(x^1,\dots,x^n)$ gives the **local coordinates** of the points of $U$.
+> A **topological $n$-manifold** is a topological space $M$ that is (i) **Hausdorff**, (ii) **second-countable**, and (iii) **locally Euclidean of dimension $n$**: every $p\in M$ has an open neighbourhood $U$ homeomorphic to an open subset of $\mathbb R^n$.
+>
+> Such a homeomorphism $\varphi:U\to\widehat U\subseteq\mathbb R^n$ is a **(coordinate) chart**; $U$ is a **coordinate domain** and $\varphi=(x^1,\dots,x^n)$ gives the **local coordinates** of the points of $U$.
 
 > [!intuition] Why each axiom
 > - *Locally Euclidean* is the point of the definition. *Hausdorff* excludes spaces where two points cannot be separated (so that limits of sequences are unique and compact sets are closed).
@@ -74,23 +78,29 @@ Examples: $\mathbb R^n$ and every open subset of a manifold; the graph of a cont
 - The **line with two origins** ([[Line with Two Origins]]) is locally Euclidean and second-countable but **not Hausdorff**; the **long line** and an uncountable disjoint union of copies of $\mathbb R$ are locally Euclidean and Hausdorff but **not second-countable**.
 - The cross $\{xy=0\}\subset\mathbb R^2$ and a closed disc are not locally Euclidean of a single dimension (the second is a manifold *with boundary*, §6).
 
-**Topological properties (PA12 in action).** Every manifold is *locally compact* with a countable basis of **precompact coordinate balls** (Lee Lemma 1.10, Prop. 1.12), **paracompact** (Thm 1.15), has **countably many components** (each component is open and path-connected), and has a countable fundamental group (Prop. 1.16). **Invariance of dimension** (Thm 1.2): $\mathbb R^n\not\cong\mathbb R^m$ for $n\ne m$, so "dimension" is well defined; this is a hard theorem of algebraic topology and is quoted.
+**Topological properties (PA12 in action).** Every manifold is *locally compact* with a countable basis of **precompact coordinate balls** (Lee Lemma 1.10, Prop. 1.12), **paracompact** (Thm 1.15), has **countably many components** (each component is open and path-connected), and has a countable fundamental group (Prop. 1.16).
+
+**Invariance of dimension** (Thm 1.2): $\mathbb R^n\not\cong\mathbb R^m$ for $n\ne m$, so "dimension" is well defined; this is a hard theorem of algebraic topology and is quoted.
 
 ## 2. Smooth structures
 <span class="scope-taught">taught</span> *Source: HW1 Q1 (week 1); DG1–DG3 unreadable* · <span class="scope-extra-book">extra · book</span> *Lee Prop. 1.17*
 
 Two charts $(U,\varphi)$ and $(V,\psi)$ of an $n$-manifold with $U\cap V\neq\varnothing$ are **smoothly compatible** if the **transition maps**
 $$\psi\circ\varphi^{-1}:\varphi(U\cap V)\to\psi(U\cap V),\qquad \varphi\circ\psi^{-1}:\psi(U\cap V)\to\varphi(U\cap V)$$
-are smooth (i.e. $C^\infty$ maps between open subsets of $\mathbb R^n$); charts with disjoint domains are automatically compatible. A transition map is a homeomorphism between open subsets of $\mathbb R^n$ whose inverse is also a transition map, so *both* directions smooth means each is a **diffeomorphism** and $\det D(\psi\circ\varphi^{-1})\neq0$ everywhere ([[PA13 The Derivative and the Inverse Function Theorem]], chain rule).
+are smooth (i.e. $C^\infty$ maps between open subsets of $\mathbb R^n$); charts with disjoint domains are automatically compatible.
 
-> [!key] Atlas, maximal atlas, smooth structure
+A transition map is a homeomorphism between open subsets of $\mathbb R^n$ whose inverse is also a transition map, so *both* directions smooth means each is a **diffeomorphism** and $\det D(\psi\circ\varphi^{-1})\neq0$ everywhere ([[PA13 The Derivative and the Inverse Function Theorem]], chain rule).
+
+> [!definition] Atlas, maximal atlas and smooth structure
 > - A **smooth atlas** is a family of pairwise compatible charts whose domains cover $M$. It is **maximal** if it contains every chart compatible with all of its charts.
 > - A **smooth structure** on a topological manifold $M$ is a maximal smooth atlas; a **smooth manifold** is a topological manifold together with a smooth structure, and the charts of the maximal atlas are the **smooth charts**.
 
 > [!intuition] Why "maximal"?
-> One does not want a smooth structure to depend on which particular collection of maps you wrote down. If a chart is compatible with every page of the atlas, adding it changes nothing about what is smooth, so we add all of them; the maximal atlas is the *complete* list of admissible coordinate systems, and any smooth atlas is just a convenient set of generators.
+> One does not want a smooth structure to depend on which particular collection of maps you wrote down.
+>
+> If a chart is compatible with every page of the atlas, adding it changes nothing about what is smooth, so we add all of them; the maximal atlas is the *complete* list of admissible coordinate systems, and any smooth atlas is just a convenient set of generators.
 
-> [!key] Proposition (HW1 Q1; Lee Prop. 1.17)
+> [!proposition] Proposition (HW1 Q1; Lee Prop. 1.17)
 > Let $M$ be a topological manifold. (a) Every smooth atlas $\mathcal A$ is contained in a **unique** maximal smooth atlas, namely $\mathcal A_{\max}=\{\text{charts compatible with every chart of }\mathcal A\}$. (b) Two smooth atlases $\mathcal A_1,\mathcal A_2$ determine the **same** smooth structure iff $\mathcal A_1\cup\mathcal A_2$ is a smooth atlas.
 
 > [!proof]- Proof
@@ -99,7 +109,13 @@ are smooth (i.e. $C^\infty$ maps between open subsets of $\mathbb R^n$); charts 
 > y\ \xmapsto{\ \varphi\circ\psi^{-1}\ }\ \varphi(x)
 > \ \xmapsto{\ \chi\circ\varphi^{-1}\ }\ \chi(x).
 > $$
-> Indeed $\chi(\varphi^{-1}(\varphi(\psi^{-1}(y))))=\chi(\psi^{-1}(y))$. Each arrow is smooth by compatibility with the reference atlas. Their composition is smooth near $\psi(p)$ by the chain rule; $p$ was arbitrary, so $\chi\circ\psi^{-1}$ is smooth on $\psi(V\cap W)$. *Maximal:* a chart compatible with every chart of $\mathcal A_{\max}$ is compatible with those of $\mathcal A\subseteq\mathcal A_{\max}$, so it lies in $\mathcal A_{\max}$. *Unique:* any maximal atlas $\mathcal B\supseteq\mathcal A$ consists of charts compatible with $\mathcal A$, so $\mathcal B\subseteq\mathcal A_{\max}$, and maximality of $\mathcal B$ gives equality.
+> Indeed $\chi(\varphi^{-1}(\varphi(\psi^{-1}(y))))=\chi(\psi^{-1}(y))$. Each arrow is smooth by compatibility with the reference atlas.
+>
+> Their composition is smooth near $\psi(p)$ by the chain rule; $p$ was arbitrary, so $\chi\circ\psi^{-1}$ is smooth on $\psi(V\cap W)$.
+>
+> *Maximal:* a chart compatible with every chart of $\mathcal A_{\max}$ is compatible with those of $\mathcal A\subseteq\mathcal A_{\max}$, so it lies in $\mathcal A_{\max}$.
+>
+> *Unique:* any maximal atlas $\mathcal B\supseteq\mathcal A$ consists of charts compatible with $\mathcal A$, so $\mathcal B\subseteq\mathcal A_{\max}$, and maximality of $\mathcal B$ gives equality.
 > (b) If $\mathcal A_1\cup\mathcal A_2$ is a smooth atlas then $\mathcal A_1,\mathcal A_2$ lie in its maximal atlas, which therefore equals both $(\mathcal A_1)_{\max}$ and $(\mathcal A_2)_{\max}$.
 >
 > **2.** Conversely if $(\mathcal A_1)_{\max}=(\mathcal A_2)_{\max}$ then every chart of $\mathcal A_2$ is compatible with every chart of $\mathcal A_1$, so the union is a smooth atlas. $\square$
@@ -118,16 +134,26 @@ are smooth (i.e. $C^\infty$ maps between open subsets of $\mathbb R^n$); charts 
 
 * **Graph atlas** $\mathcal A_g=\{(U_i^\pm,\varphi_i^\pm)\}_{i=1}^3$, $U_i^\pm=\{\pm x^i>0\}$, $\varphi_i^\pm$ deleting the $i$-th coordinate. For instance $\varphi_1^+(x,y,z)=(y,z)$ on $\{x>0\}$ and $\varphi_3^+(x,y,z)=(x,y)$ on $\{z>0\}$. The overlap $U_1^+\cap U_3^+=\{x>0,z>0\}$ and
 $$\varphi_3^+\circ(\varphi_1^+)^{-1}(y,z)=\Big(\sqrt{1-y^2-z^2},\ y\Big)\qquad\text{on }\{y^2+z^2<1,\ z>0\},$$
-smooth because the radicand is positive on the overlap; the inverse transition $(x,y)\mapsto(y,\sqrt{1-x^2-y^2})$ is likewise smooth. Its Jacobian is $\begin{pmatrix}-y/x&-z/x\\1&0\end{pmatrix}$ with $\det=z/x\ne0$: at $(y,z)=(0.3,0.5)$ the finite-difference determinant is $0.615457$ and $z/x=0.5/0.8124=0.615457$ (`dm_numbers.py`). The other overlapping pairs (12 of the 15 pairs overlap; $U_i^+\cap U_i^-=\varnothing$) are the same computation up to signs and permutations of coordinates, so $\mathcal A_g$ is a smooth atlas.
+smooth because the radicand is positive on the overlap; the inverse transition $(x,y)\mapsto(y,\sqrt{1-x^2-y^2})$ is likewise smooth.
+
+Its Jacobian is $\begin{pmatrix}-y/x&-z/x\\1&0\end{pmatrix}$ with $\det=z/x\ne0$: at $(y,z)=(0.3,0.5)$ the finite-difference determinant is $0.615457$ and $z/x=0.5/0.8124=0.615457$ (`dm_numbers.py`).
+
+The other overlapping pairs (12 of the 15 pairs overlap; $U_i^+\cap U_i^-=\varnothing$) are the same computation up to signs and permutations of coordinates, so $\mathcal A_g$ is a smooth atlas.
 * **Stereographic atlas** $\mathcal A_s=\{(V_1,\psi_1),(V_2,\psi_2)\}$, $V_1=S^2\setminus\{(0,0,1)\}$, $V_2=S^2\setminus\{(0,0,-1)\}$,
 $$\psi_1(x,y,z)=\frac{(x,y)}{1-z},\qquad\psi_2(x,y,z)=\frac{(x,y)}{1+z},\qquad\psi_1^{-1}(w)=\frac{(2w,\ |w|^2-1)}{|w|^2+1}.$$
-Then **$\psi_2\circ\psi_1^{-1}(w)=w/|w|^2$** on $\mathbb R^2\setminus\{0\}$, the inversion in the unit circle: smooth, its own inverse, with $\det D=-1/|w|^4$ (at $w=(0.7,-1.3)$: $-0.210420$ numerically and by the formula; $|\psi_2\psi_1^{-1}(w)-w/|w|^2|<6\times10^{-13}$ over 1000 random $w$). Figure A is the circle case ($w\mapsto1/w$) and B the picture for $S^2$.
+Then **$\psi_2\circ\psi_1^{-1}(w)=w/|w|^2$** on $\mathbb R^2\setminus\{0\}$, the inversion in the unit circle: smooth, its own inverse, with $\det D=-1/|w|^4$ (at $w=(0.7,-1.3)$: $-0.210420$ numerically and by the formula; $|\psi_2\psi_1^{-1}(w)-w/|w|^2|<6\times10^{-13}$ over 1000 random $w$).
+
+Figure A is the circle case ($w\mapsto1/w$) and B the picture for $S^2$.
 * **They define the same smooth structure** (HW1 Q2c): by the Proposition it suffices that $\mathcal A_g\cup\mathcal A_s$ is a smooth atlas, i.e. each stereographic chart is compatible with each graph chart; e.g. $\psi_1\circ(\varphi_3^+)^{-1}(x,y)=\dfrac{(x,y)}{1-\sqrt{1-x^2-y^2}}$ on $\{0<x^2+y^2<1\}$ (the overlap excludes the north pole $(x,y)=0$), smooth because $1-\sqrt{1-x^2-y^2}>0$ there.
 
 > [!intuition] Why two charts and no fewer
-> A single chart would be a homeomorphism $S^2\to$ an open subset of $\mathbb R^2$, impossible: $S^2$ is compact and nonempty open subsets of $\mathbb R^2$ are not. Two charts suffice because the sphere minus a point is a plane; the transition map then records how "the plane seen from the north" relates to "the plane seen from the south", an inversion.
+> A single chart would be a homeomorphism $S^2\to$ an open subset of $\mathbb R^2$, impossible: $S^2$ is compact and nonempty open subsets of $\mathbb R^2$ are not.
+>
+> Two charts suffice because the sphere minus a point is a plane; the transition map then records how "the plane seen from the north" relates to "the plane seen from the south", an inversion.
 
-**Products (HW2 Q2a).** If $(U,\varphi)$, $(V,\psi)$ are charts of $M^m,N^n$ then $(U\times V,\varphi\times\psi)$ is a chart of $M\times N$ (product topology, PA11), and the transition maps are products of transition maps, smooth. So $M\times N$ is an $(m+n)$-manifold; the **torus** $T^n=(S^1)^n$ and the **cylinder** $S^1\times\mathbb R$ are examples.
+**Products (HW2 Q2a).** If $(U,\varphi)$, $(V,\psi)$ are charts of $M^m,N^n$ then $(U\times V,\varphi\times\psi)$ is a chart of $M\times N$ (product topology, PA11), and the transition maps are products of transition maps, smooth.
+
+So $M\times N$ is an $(m+n)$-manifold; the **torus** $T^n=(S^1)^n$ and the **cylinder** $S^1\times\mathbb R$ are examples.
 
 - **Real projective space.** $\mathbb{RP}^n$ = lines through $0$ in $\mathbb R^{n+1}$; charts $U_i=\{[x]:x^i\ne0\}$,
 
@@ -156,8 +182,14 @@ Then **$\psi_2\circ\psi_1^{-1}(w)=w/|w|^2$** on $\mathbb R^2\setminus\{0\}$, the
 > Declare the sets $\varphi_\alpha^{-1}(W)$, $W\subseteq\varphi_\alpha(U_\alpha)$ open, to be a basis (they satisfy the basis conditions because of (i)–(ii)); each $\varphi_\alpha$ is then a homeomorphism onto its image. (iv) gives second-countability (countably many $U_\alpha$, each with a countable basis), (v) gives Hausdorff, (iii) says the $\varphi_\alpha$ form a smooth atlas, and uniqueness holds because a topology and smooth structure making the $\varphi_\alpha$ smooth charts is forced to contain these basis sets. $\square$
 
 > [!example] A worked use of the lemma: $S^n$ from two copies of $\mathbb R^n$, and why the line with two origins fails
-> Let $M=(\mathbb R^n\times\{N,S\})/\!\sim$ with $(w,N)\sim(w/|w|^2,S)$ for $w\neq0$ (glue two copies of $\mathbb R^n$ by the inversion). Take $U_N=\mathbb R^n\times\{N\}$, $U_S=\mathbb R^n\times\{S\}$, $\varphi_N,\varphi_S$ the obvious coordinates, together with the two **unit balls** $B_N=\{|w|<1\}\subset U_N$ and $B_S\subset U_S$ as extra (restricted) charts. (i), (ii): $\varphi_N(U_N\cap U_S)=\mathbb R^n\setminus0$ is open. (iii): the transition is $w\mapsto w/|w|^2$, smooth on $\mathbb R^n\setminus0$. (iv): two sets cover $M$. (v): the copy $U_N$ misses only the origin $0_S$ of the other copy and $U_S$ misses only $0_N$; so any pair of points lies in one chart unless it is $\{0_N,0_S\}$, and $0_N\in B_N$, $0_S\in B_S$ are **disjoint**: a point $[(w,N)]$ in both would need $|w|<1$ and $|w/|w|^2|=1/|w|<1$, impossible (20 000 random samples agree, `dm_numbers.py`). So $M$ is a smooth $n$-manifold: it is $S^n$.
-> Now glue by the **identity** instead, $(w,N)\sim(w,S)$ for $w\ne0$. (i)–(iv) still hold (the transition is $\mathrm{id}$), but (v) fails for $0_N,0_S$: every neighbourhood of one meets every neighbourhood of the other. This is exactly the **line with two origins** ([[PA11 Subspaces, Products and Quotients]] §5); axiom (v) is the Hausdorff condition in disguise.
+> Let $M=(\mathbb R^n\times\{N,S\})/\!\sim$ with $(w,N)\sim(w/|w|^2,S)$ for $w\neq0$ (glue two copies of $\mathbb R^n$ by the inversion).
+>
+> Take $U_N=\mathbb R^n\times\{N\}$, $U_S=\mathbb R^n\times\{S\}$, $\varphi_N,\varphi_S$ the obvious coordinates, together with the two **unit balls** $B_N=\{|w|<1\}\subset U_N$ and $B_S\subset U_S$ as extra (restricted) charts. (i), (ii): $\varphi_N(U_N\cap U_S)=\mathbb R^n\setminus0$ is open. (iii): the transition is $w\mapsto w/|w|^2$, smooth on $\mathbb R^n\setminus0$. (iv): two sets cover $M$. (v): the copy $U_N$ misses only the origin $0_S$ of the other copy and $U_S$ misses only $0_N$; so any pair of points lies in one chart unless it is $\{0_N,0_S\}$, and $0_N\in B_N$, $0_S\in B_S$ are **disjoint**: a point $[(w,N)]$ in both would need $|w|<1$ and $|w/|w|^2|=1/|w|<1$, impossible (20 000 random samples agree, `dm_numbers.py`).
+>
+> So $M$ is a smooth $n$-manifold: it is $S^n$.
+> Now glue by the **identity** instead, $(w,N)\sim(w,S)$ for $w\ne0$. (i)–(iv) still hold (the transition is $\mathrm{id}$), but (v) fails for $0_N,0_S$: every neighbourhood of one meets every neighbourhood of the other.
+>
+> This is exactly the **line with two origins** ([[PA11 Subspaces, Products and Quotients]] §5); axiom (v) is the Hausdorff condition in disguise.
 
 Further uses: the **tangent bundle** $TM$ is a manifold of dimension $2n$ by this lemma (DG8, [[DM04 The Tangent Bundle and the Rank Theorem]]), and so is the **Grassmannian** of $k$-planes.
 

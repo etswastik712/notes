@@ -68,7 +68,9 @@ A set is determined by its elements. $A\subseteq B$ means $\forall x\,(x\in A\Ri
 > $\mathcal P(A)=\{S:S\subseteq A\}$. If $|A|=n$ then $|\mathcal P(A)|=2^n$ (Assignment 3 Q3).
 
 > [!derivation] Derivation · Why $2^n$
-> A subset $S\subseteq A=\{a_1,\dots,a_n\}$ is determined by deciding, for each $a_i$, whether $a_i\in S$: $n$ independent yes/no choices, so $2\cdot2\cdots2=2^n$ subsets (formally: $S\mapsto(\mathbf 1_S(a_1),\dots,\mathbf 1_S(a_n))$ is a bijection to $\{0,1\}^n$). Check: $n=0$: $\mathcal P(\varnothing)=\{\varnothing\}$ has $1=2^0$ element; verified by listing all subsets for $n\le8$.
+> A subset $S\subseteq A=\{a_1,\dots,a_n\}$ is determined by deciding, for each $a_i$, whether $a_i\in S$: $n$ independent yes/no choices, so $2\cdot2\cdots2=2^n$ subsets (formally: $S\mapsto(\mathbf 1_S(a_1),\dots,\mathbf 1_S(a_n))$ is a bijection to $\{0,1\}^n$).
+>
+> Check: $n=0$: $\mathcal P(\varnothing)=\{\varnothing\}$ has $1=2^0$ element; verified by listing all subsets for $n\le8$.
 
 ## 2. The algebra of sets
 <span class="scope-taught">taught</span> *Assignment 3, questions 4–6*
@@ -90,7 +92,11 @@ $A\cup B$, $A\cap B$, $A\setminus B$ (written $A-B$ in the assignments), $A^c=X\
 
 > [!derivation] Derivation · De Morgan, direct method (Q5)
 > - $x\in(A\cap B)^c\iff\neg(x\in A\wedge x\in B)\iff x\notin A\vee x\notin B\iff x\in A^c\cup B^c$. The step in the middle is De Morgan's law for statements.
-> - Likewise $x\in(A\cup B)^c\iff x\notin A\wedge x\notin B\iff x\in A^c\cap B^c$.
+> - Likewise
+>
+>   $$
+>   x\in(A\cup B)^c\iff x\notin A\wedge x\notin B\iff x\in A^c\cap B^c.
+>   $$
 
 > [!example] Products (Q6)
 > (a) If $T\subseteq A$ then $T\times B\subseteq A\times B$: a point $(t,b)$ with $t\in T\subseteq A$, $b\in B$ lies in $A\times B$.
@@ -147,7 +153,13 @@ An ordered pair must satisfy one property:
 > $(A,B):=\{\{A\},\{A,B\}\}$. $A$ occurs in both inner sets; $B$ only in $\{A,B\}$. The roles are asymmetric.
 
 > [!proof] Proof of (OP) for Kuratowski (the instructor's proof)
-> **1.** Write $\bigcap\mathcal F=\{x:x\in E\ \forall E\in\mathcal F\}$, $\bigcup\mathcal F=\{x:\exists E\in\mathcal F\ x\in E\}$. For $\mathcal F=\{\{A\},\{A,B\}\}$: $\bigcap\mathcal F=\{A\}\cap\{A,B\}=\{A\}$ and $\bigcup\mathcal F=\{A,B\}$ (also when $A=B$). Equal families have equal $\bigcap$ and $\bigcup$.
+> **1.** Write $\bigcap\mathcal F=\{x:x\in E\ \forall E\in\mathcal F\}$,
+>
+> $$
+> \bigcup\mathcal F=\{x:\exists E\in\mathcal F\ x\in E\}.
+> $$
+>
+> For $\mathcal F=\{\{A\},\{A,B\}\}$: $\bigcap\mathcal F=\{A\}\cap\{A,B\}=\{A\}$ and $\bigcup\mathcal F=\{A,B\}$ (also when $A=B$). Equal families have equal $\bigcap$ and $\bigcup$.
 > Assume $\{\{A\},\{A,B\}\}=\{\{C\},\{C,D\}\}$.
 >
 > Intersections: $\{A\}=\{C\}$, so $A=C$.

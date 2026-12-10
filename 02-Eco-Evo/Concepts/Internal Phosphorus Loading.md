@@ -31,7 +31,9 @@ After the external load is cut, $P$ relaxes at rate $q+s$ only if $I$ is small.
 > $q=1\ \text{yr}^{-1}$, $s=0.5\ \text{yr}^{-1}$ ($\tau=0.67$ yr). If $L_{ext}/V$ is stopped but release from the sediment stays at $I=15$ µg L⁻¹ yr⁻¹, the lake holds $P^*=15/1.5=10$ µg L⁻¹ (still the oligotrophic–mesotrophic boundary) until the sediment store is depleted, which can take years to decades: Lampert and Sommer's "phosphorus deposited in the sediments during the peak period of pollution may continue to be released for several years", and release may even rise as the water concentration falls (a larger diffusion gradient).
 > **The feedback.** If $I$ increases with algal production ($I=\gamma P$, via anoxia), then $P^*=(L/V)/(q+s-\gamma)$: when $\gamma\to q+s$ the denominator vanishes and the lake pumps itself; a saturating $I(P)$ gives the S-shaped balance of [[Alternative Stable States]] (Box 1 of Scheffer et al. models the recycling term $r f(x)$).
 
-**Mechanism.** In oxygenated sediment iron(III) hydroxides bind phosphate; under anoxia Fe(III) is reduced to the soluble Fe(II) and phosphate is released (Mortimer's mechanism, background; the reading says only "anoxic sediments"). Aluminium treatment binds phosphorus permanently, which is why it is a restoration method ([[Lake Restoration Methods]]).
+**Mechanism.** In oxygenated sediment iron(III) hydroxides bind phosphate; under anoxia Fe(III) is reduced to the soluble Fe(II) and phosphate is released (Mortimer's mechanism, background; the reading says only "anoxic sediments").
+
+Aluminium treatment binds phosphorus permanently, which is why it is a restoration method ([[Lake Restoration Methods]]).
 
 > [!pitfall] External versus internal
 > - A lake can be restored in the *loading* sense and still be eutrophic because of its mud.

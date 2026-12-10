@@ -20,7 +20,9 @@ tags: [subject/diff-geometry, type/chapter, taught, extra/book, extra/beyond, sr
 > [!warning] What the lecture source says
 
 > [!note] Update 2026-11-07: the Frobenius theorem *is* now on the slides
-> After this chapter was written, the lectures of **26 Oct–6 Nov (DG27–DG30)** proved the Closed Subgroup Theorem (the proof of §1 agrees with the lecture's: $\mathfrak h$ a subspace by Trotter, the Claim $\exp(U\cap\mathfrak h)=\exp U\cap H$, slice charts) and **taught distributions, foliations, the Frobenius theorem and Thm 19.26** in full. So §3 below ("statement", labelled extra · book) is superseded as a *scope* label: the material is **taught** and is written out in [[DM16 Distributions, Involutivity and the Frobenius Theorem]] and [[DM17 Foliations, Weakly Embedded Submanifolds and Lie Subgroups]] (weakly embedded submanifolds, Lemma 19.24, Thms 19.25–19.26 with proof, HW10). Nothing in this chapter was removed.
+> After this chapter was written, the lectures of **26 Oct–6 Nov (DG27–DG30)** proved the Closed Subgroup Theorem (the proof of §1 agrees with the lecture's: $\mathfrak h$ a subspace by Trotter, the Claim $\exp(U\cap\mathfrak h)=\exp U\cap H$, slice charts) and **taught distributions, foliations, the Frobenius theorem and Thm 19.26** in full.
+>
+> So §3 below ("statement", labelled extra · book) is superseded as a *scope* label: the material is **taught** and is written out in [[DM16 Distributions, Involutivity and the Frobenius Theorem]] and [[DM17 Foliations, Weakly Embedded Submanifolds and Lie Subgroups]] (weakly embedded submanifolds, Lemma 19.24, Thms 19.25–19.26 with proof, HW10). Nothing in this chapter was removed.
 > - The **Closed Subgroup Theorem** is stated in **week 6** (slide DG14, **Thm 20.12**), with a proof outline that, as far as it can be read, proves only the *easy* direction (an embedded subgroup is closed); the hard direction needs $\exp$ and is Lee's proof (§1, extra · book).
 > - The **Lie correspondence** is **week 7** (slide DG18: $G\mapsto\mathrm{Lie}(G)$, **Homomorphism Theorem** (the OCR numbers it "Thm 20.19; check"), well defined, injective, surjective by **Lie's third theorem**) and **weeks 6 and 10** (DG17, DG19–DG20: Ado's theorem).
 > - Homework: **HW9 Q6** (the closure of a Lie subgroup; every Lie subgroup is embedded or dense in an embedded one).
@@ -84,8 +86,20 @@ flowchart LR
 
 > [!key] (a)$\Rightarrow$(b),(c): a closed subgroup is embedded (Lee's proof; uses [[DM14 One-Parameter Subgroups and the Exponential Map]])
 > Let $H$ be closed and $\mathfrak h=\{X\in\mathfrak g:\exp tX\in H\ \forall t\in\mathbb R\}$.
-> **Step 1: $\mathfrak h$ is a linear subspace.** Closed under scalars by definition. If $X,Y\in\mathfrak h$ then $\exp\tfrac tnX\,\exp\tfrac tnY\in H$ for all $n$, so $\big(\exp\tfrac tnX\exp\tfrac tnY\big)^n\in H$ and by the **Trotter formula** (DM14, Cor. 20.11) its limit $\exp t(X+Y)\in H$ because $H$ is closed: $X+Y\in\mathfrak h$.
-> **Step 2: a neighbourhood $U$ of $0$ with $\exp(U\cap\mathfrak h)=\exp U\cap H$.** Choose a complement $\mathfrak b$, $\mathfrak g=\mathfrak h\oplus\mathfrak b$. By HW9 Q3 (DM14) $\Phi(X,Y)=\exp X\exp Y$ is a diffeomorphism near $(0,0)$. Suppose no such $U$ exists: then there are $h_i\in H$, $h_i\to e$, not in $\exp\mathfrak h$; write $h_i=\exp X_i\exp Y_i$ with $(X_i,Y_i)\to(0,0)$, $X_i\in\mathfrak h$, $Y_i\in\mathfrak b$. Since $\exp X_i\in H$, $\exp Y_i=(\exp X_i)^{-1}h_i\in H$, and $Y_i\ne0$ (else $h_i\in\exp\mathfrak h$). Put $c_i=|Y_i|\to0$ and pass to a subsequence with $Y_i/c_i\to Y\in\mathfrak b$, $|Y|=1$. For $t\in\mathbb R$ let $n_i=\lfloor t/c_i\rfloor$; then $n_ic_i\to t$, $n_iY_i=(n_ic_i)(Y_i/c_i)\to tY$, and $\exp n_iY_i=(\exp Y_i)^{n_i}\in H$, so $\exp tY\in H$ since $H$ is closed. Thus $Y\in\mathfrak h\cap\mathfrak b=\{0\}$, contradicting $|Y|=1$.
+> **Step 1: $\mathfrak h$ is a linear subspace.** Closed under scalars by definition.
+>
+> If $X,Y\in\mathfrak h$ then $\exp\tfrac tnX\,\exp\tfrac tnY\in H$ for all $n$, so $\big(\exp\tfrac tnX\exp\tfrac tnY\big)^n\in H$ and by the **Trotter formula** (DM14, Cor. 20.11) its limit $\exp t(X+Y)\in H$ because $H$ is closed: $X+Y\in\mathfrak h$.
+> **Step 2: a neighbourhood $U$ of $0$ with $\exp(U\cap\mathfrak h)=\exp U\cap H$.** Choose a complement $\mathfrak b$, $\mathfrak g=\mathfrak h\oplus\mathfrak b$.
+>
+> By HW9 Q3 (DM14) $\Phi(X,Y)=\exp X\exp Y$ is a diffeomorphism near $(0,0)$.
+>
+> Suppose no such $U$ exists: then there are $h_i\in H$, $h_i\to e$, not in $\exp\mathfrak h$; write $h_i=\exp X_i\exp Y_i$ with $(X_i,Y_i)\to(0,0)$, $X_i\in\mathfrak h$, $Y_i\in\mathfrak b$.
+>
+> Since $\exp X_i\in H$, $\exp Y_i=(\exp X_i)^{-1}h_i\in H$, and $Y_i\ne0$ (else $h_i\in\exp\mathfrak h$). Put $c_i=|Y_i|\to0$ and pass to a subsequence with $Y_i/c_i\to Y\in\mathfrak b$, $|Y|=1$.
+>
+> For $t\in\mathbb R$ let $n_i=\lfloor t/c_i\rfloor$; then $n_ic_i\to t$, $n_iY_i=(n_ic_i)(Y_i/c_i)\to tY$, and $\exp n_iY_i=(\exp Y_i)^{n_i}\in H$, so $\exp tY\in H$ since $H$ is closed.
+>
+> Thus $Y\in\mathfrak h\cap\mathfrak b=\{0\}$, contradicting $|Y|=1$.
 > - **Step 3: slice charts.** With a linear isomorphism $E:\mathfrak g\to\mathbb R^m$, $E(\mathfrak h)=\mathbb R^k$, the map $E\circ\exp^{-1}:\exp U\to\mathbb R^m$ is a chart carrying $\exp U\cap H=\exp(U\cap\mathfrak h)$ onto a slice.
 > - For $h\in H$, $L_h(H)=H$, so $(E\circ\exp^{-1})\circ L_h^{-1}$ is a slice chart at $h$. Hence $H$ is an embedded submanifold, thus an embedded Lie subgroup (Prop. 7.11).
 > - $\square$ Moreover **$\mathrm{Lie}(H)=\mathfrak h$** (Prop. 20.9).
@@ -103,7 +117,9 @@ flowchart LR
 >
 > **2.** If $H=\overline H$ then $H$ is closed, hence embedded (Thm 20.12 or Thm 7.21).
 >
-> **3.** Otherwise $H$ is dense in the embedded submanifold $\overline H$. $\square$ *Example:* $H=\{(t,\sqrt2t)\}\subset T^2$: for six random targets $(a,b)\in T^2$ the point of $H$ with first coordinate $a$ (take $t=a+m$) comes within $7.2\times10^{-2},\,4.5\times10^{-3},\,5.6\times10^{-4},\,6.2\times10^{-5},\,7.3\times10^{-7}$ of the target for $m\le T=10,10^2,10^3,10^4,10^6$ (worst target; rate $1/T$): $\overline H=T^2$, an embedded subgroup in which $H$ is dense.
+> **3.** Otherwise $H$ is dense in the embedded submanifold $\overline H$.
+>
+> $\square$ *Example:* $H=\{(t,\sqrt2t)\}\subset T^2$: for six random targets $(a,b)\in T^2$ the point of $H$ with first coordinate $a$ (take $t=a+m$) comes within $7.2\times10^{-2},\,4.5\times10^{-3},\,5.6\times10^{-4},\,6.2\times10^{-5},\,7.3\times10^{-7}$ of the target for $m\le T=10,10^2,10^3,10^4,10^6$ (worst target; rate $1/T$): $\overline H=T^2$, an embedded subgroup in which $H$ is dense.
 
 ## 2. The Lie correspondence
 <span class="scope-taught">taught</span> *Source: DG17–DG20* · <span class="scope-extra-book">extra · book</span> *[[John M. Lee - Introduction to Smooth Manifolds.pdf#page=548|Lee Thm 20.19, p. 530]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=549|Lee Cor. 20.20, Thm 20.21, p. 531]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=550|Lee Thm 20.22, p. 532]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=575|Lee Thm 21.32, p. 557]]*
@@ -115,9 +131,13 @@ flowchart LR
 > Let $G$, $H$ be Lie groups with **$G$ simply connected** and $\varphi:\mathfrak g\to\mathfrak h$ a Lie algebra homomorphism. Then there is a **unique** Lie group homomorphism $\Phi:G\to H$ with $\Phi_*=\varphi$.
 
 > [!proof] Proof · The Homomorphism Theorem (DG18; Lee Thm 20.19)
-> **1.** *Proof (by the graph; an alternative to Lee's).* **Existence.** The graph $\mathfrak k=\{(X,\varphi X)\}\subset\mathfrak g\oplus\mathfrak h=\mathrm{Lie}(G\times H)$ is a **subalgebra**: $[(X,\varphi X),(Y,\varphi Y)]=([X,Y],[\varphi X,\varphi Y])=([X,Y],\varphi[X,Y])$ (numerically for $\varphi:\mathfrak{su}(2)\to\mathfrak{so}(3)$, $\tau_k\mapsto E_k$: $2.2\times10^{-16}$ at $500$ random pairs). By the previous box there is a connected Lie subgroup $K\le G\times H$ with $\mathrm{Lie}(K)=\mathfrak k$.
+> **1.** *Proof (by the graph; an alternative to Lee's).* **Existence.** The graph $\mathfrak k=\{(X,\varphi X)\}\subset\mathfrak g\oplus\mathfrak h=\mathrm{Lie}(G\times H)$ is a **subalgebra**: $[(X,\varphi X),(Y,\varphi Y)]=([X,Y],[\varphi X,\varphi Y])=([X,Y],\varphi[X,Y])$ (numerically for $\varphi:\mathfrak{su}(2)\to\mathfrak{so}(3)$, $\tau_k\mapsto E_k$: $2.2\times10^{-16}$ at $500$ random pairs).
 >
-> **2.** The projection $\pi_1:K\to G$ is a homomorphism with $(\pi_1)_*:(X,\varphi X)\mapsto X$ an **isomorphism**, so $d(\pi_1)_e$, hence (constant rank, Thm 7.5) every $d\pi_1$, is invertible: $\pi_1$ is a local diffeomorphism. Its image is an open subgroup of the connected $G$, so $\pi_1$ is **onto**, and a surjective local-diffeomorphism homomorphism is a **covering map** (its kernel is discrete; translate an evenly covered neighbourhood of $e$).
+> By the previous box there is a connected Lie subgroup $K\le G\times H$ with $\mathrm{Lie}(K)=\mathfrak k$.
+>
+> **2.** The projection $\pi_1:K\to G$ is a homomorphism with $(\pi_1)_*:(X,\varphi X)\mapsto X$ an **isomorphism**, so $d(\pi_1)_e$, hence (constant rank, Thm 7.5) every $d\pi_1$, is invertible: $\pi_1$ is a local diffeomorphism.
+>
+> Its image is an open subgroup of the connected $G$, so $\pi_1$ is **onto**, and a surjective local-diffeomorphism homomorphism is a **covering map** (its kernel is discrete; translate an evenly covered neighbourhood of $e$).
 >
 > **3.** Since $K$ is connected and $G$ is **simply connected**, the covering is one-sheeted ([[PA15 Covering Spaces and the Fundamental Group]]): $\pi_1$ is a diffeomorphism.
 >
@@ -152,13 +172,19 @@ flowchart LR
 > **$SU(2)\to SO(3)$ in detail.** $\mathrm{Ad}(U)_{jk}=\tfrac12\operatorname{tr}(\sigma_jU\sigma_kU^*)$ satisfies $\mathrm{Ad}(UV)=\mathrm{Ad}(U)\mathrm{Ad}(V)$ (to $3.9\times10^{-16}$) and $\mathrm{Ad}(-U)=\mathrm{Ad}(U)$ exactly; the kernel $\{\pm I\}$ is the (discrete) centre ($-I$ commutes with every $U$ exactly). By the Homomorphism Theorem $\mathrm{Ad}$ is **the** homomorphism $SU(2)\to SO(3)$ integrating $\tau_k\mapsto E_k$; $SO(3)\not\cong SU(2)$ because $\pi_1(SO(3))=\mathbb Z/2$ ([[PA15 Covering Spaces and the Fundamental Group]] §5). (Heisenberg: $H_3=\left\{\begin{pmatrix}1&a&c\\0&1&b\\0&0&1\end{pmatrix}\right\}$ is diffeomorphic to $\mathbb R^3$ and $[E_{12},E_{23}]=E_{13}$.)
 
 > [!key] Lie's three fundamental theorems (Lee Thm 20.22; statement only)
-> The nineteenth-century *local* versions: (i) the left-invariant fields of a **local Lie group** form a finite-dimensional Lie algebra, and local groups with isomorphic algebras are locally isomorphic; (ii) smooth local actions of local Lie groups on $W\subseteq\mathbb R^n$ correspond to finite-dimensional Lie subalgebras of $\mathfrak X(W)$; (iii) every abstract finite-dimensional Lie algebra is the algebra of a local Lie group. The global statements above are the modern forms of (i) and (iii).
+> The nineteenth-century *local* versions: (i) the left-invariant fields of a **local Lie group** form a finite-dimensional Lie algebra, and local groups with isomorphic algebras are locally isomorphic; (ii) smooth local actions of local Lie groups on $W\subseteq\mathbb R^n$ correspond to finite-dimensional Lie subalgebras of $\mathfrak X(W)$; (iii) every abstract finite-dimensional Lie algebra is the algebra of a local Lie group.
+>
+> The global statements above are the modern forms of (i) and (iii).
 
 ## 3. The Frobenius theorem (statement)
 <span class="scope-extra-book">extra · book</span> *[[John M. Lee - Introduction to Smooth Manifolds.pdf#page=515|Lee Thm 19.12, p. 497]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=524|Lee Lemma 19.24, Thms 19.25–19.26, p. 506]]*
 
 > [!key] Distributions and Frobenius (Lee Ch. 19; not on the legible slides)
-> A **(smooth, rank-$k$) distribution** on $M$ is a smooth rank-$k$ subbundle $D\subseteq TM$, locally spanned by $k$ independent vector fields. It is **involutive** if $[X,Y]\in\Gamma(D)$ whenever $X,Y\in\Gamma(D)$, and **integrable** if through every point there is an **integral manifold** (an immersed submanifold $N$ with $T_qN=D_q$ for $q\in N$). **Theorem 19.12 (Frobenius):** a distribution is integrable iff it is involutive; equivalently, near each point there is a *flat chart* in which $D=\mathrm{span}\{\partial_1,\dots,\partial_k\}$.
+> A **(smooth, rank-$k$) distribution** on $M$ is a smooth rank-$k$ subbundle $D\subseteq TM$, locally spanned by $k$ independent vector fields.
+>
+> It is **involutive** if $[X,Y]\in\Gamma(D)$ whenever $X,Y\in\Gamma(D)$, and **integrable** if through every point there is an **integral manifold** (an immersed submanifold $N$ with $T_qN=D_q$ for $q\in N$).
+>
+> **Theorem 19.12 (Frobenius):** a distribution is integrable iff it is involutive; equivalently, near each point there is a *flat chart* in which $D=\mathrm{span}\{\partial_1,\dots,\partial_k\}$.
 > *Necessity* is Cor. 8.32 ([[DM10 Vector Fields and Lie Brackets]] §4): fields tangent to a submanifold have tangent brackets. *Sufficiency:* an involutive $D$ is locally spanned by independent **commuting** fields, which are coordinate fields by Thm 9.46 ([[DM13 Lie Derivatives and Commuting Vector Fields]] §4).
 
 > [!example] Involutive and non-involutive distributions

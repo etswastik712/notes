@@ -145,7 +145,9 @@ Three observations carry all the weight:
 
 **The moment.** A classical charge $q$ of mass $m$ circulating with angular momentum $\mathbf L$ has $\boldsymbol\mu=\frac{q}{2m}\mathbf L$, so $\gamma=q/2m$: for an electron ($q=-e$) $\gamma_L=-e/2m_e=-8.794\times10^{10}$ s⁻¹T⁻¹. The natural unit is the [[Bohr Magneton|**Bohr magneton**]]
 $$\boxed{\mu_B=\frac{e\hbar}{2m_e}=9.274\times10^{-24}\ \mathrm{J/T}=5.788\times10^{-5}\ \mathrm{eV/T}=13.996\ \mathrm{GHz/T}=0.6717\ \mathrm{K/T}\ (\mu_B/k_B).}$$
-For the electron's [[Spin|spin]] the ratio is twice as large: $\boldsymbol\mu_s=-g_s\mu_B\,\mathbf S/\hbar$ with $g_s=2.0023$ (Dirac's equation gives exactly 2; the first radiative correction, Schwinger's $\alpha/2\pi=1.1614\times10^{-3}$, is within $0.15\,\%$ of the measured $g/2-1=1.15965\times10^{-3}$ `[verify]` CODATA value). So $\gamma_e=-g_s\mu_B/\hbar=-1.7609\times10^{11}$ s⁻¹T⁻¹, i.e. $\gamma_e/2\pi=-28.025$ GHz/T: **a spin precesses 28 GHz per tesla**.
+For the electron's [[Spin|spin]] the ratio is twice as large: $\boldsymbol\mu_s=-g_s\mu_B\,\mathbf S/\hbar$ with $g_s=2.0023$ (Dirac's equation gives exactly 2; the first radiative correction, Schwinger's $\alpha/2\pi=1.1614\times10^{-3}$, is within $0.15\,\%$ of the measured $g/2-1=1.15965\times10^{-3}$ `[verify]` CODATA value).
+
+So $\gamma_e=-g_s\mu_B/\hbar=-1.7609\times10^{11}$ s⁻¹T⁻¹, i.e. $\gamma_e/2\pi=-28.025$ GHz/T: **a spin precesses 28 GHz per tesla**.
 
 **Classical expectation.** For isotropically oriented moments $\cos\theta$ is uniform on $[-1,1]$, so $\mu_z=\mu\cos\theta$ is **uniform** on $[-\mu,\mu]$ (not peaked), with $\langle\mu_z^2\rangle=\mu^2/3$. This is the grey band of Fig. QM9.1 C.
 
@@ -167,7 +169,9 @@ For the electron's [[Spin|spin]] the ratio is twice as large: $\boldsymbol\mu_s=
 <span class="scope-extra-book">extra · book</span> *Sakurai §1.1.2–1.1.3, §1.3.4, §1.4.2 ([[modern-quantum-mechanics-3nbsped-9781108473224-1108473229_compress.pdf#page=28|PDF p.28 ff.]]), §3.2.4; Griffiths §4.4.1 ([[Griffiths - Introduction to quantum mechanics.pdf#page=169|PDF p.169 ff.]])* · <span class="scope-extra-beyond">extra · beyond</span> *the "why complex" argument, the numerical checks*
 
 > [!intuition] Build the theory from three experimental facts
-> We do not postulate the formalism; we read it off three observations about SG magnets $\mathrm{SG}\hat{\mathbf n}$ (field gradient along any axis $\hat{\mathbf n}$): **(E1)** each magnet gives exactly two beams, $S_{\mathbf n}=\pm\hbar/2$, and a second identical magnet sends a filtered beam entirely into one port; **(E2)** a beam filtered along $z$ and sent through $\mathrm{SG}\hat x$ splits 50:50, likewise $z\to y$ and $x\to y$; **(E3)** no axis is special (isotropy). Then (E1) says "$|{+z}\rangle$ and $|{-z}\rangle$ are an orthonormal basis of a 2-dimensional space", (E2) says "the $x$ kets are equal-weight superpositions of the $z$ kets".
+> We do not postulate the formalism; we read it off three observations about SG magnets $\mathrm{SG}\hat{\mathbf n}$ (field gradient along any axis $\hat{\mathbf n}$): **(E1)** each magnet gives exactly two beams, $S_{\mathbf n}=\pm\hbar/2$, and a second identical magnet sends a filtered beam entirely into one port; **(E2)** a beam filtered along $z$ and sent through $\mathrm{SG}\hat x$ splits 50:50, likewise $z\to y$ and $x\to y$; **(E3)** no axis is special (isotropy).
+>
+> Then (E1) says "$|{+z}\rangle$ and $|{-z}\rangle$ are an orthonormal basis of a 2-dimensional space", (E2) says "the $x$ kets are equal-weight superpositions of the $z$ kets".
 
 **Step 1: the kets.** Write $|{\pm}\rangle\equiv|{\pm z}\rangle$ (so $|{+}\rangle=\binom10$, $|{-}\rangle=\binom01$). (E2) gives $|\langle\pm x|\pm z\rangle|^2=\tfrac12$; fix the phase of $|{-}\rangle$ so that
 $$|{\pm x}\rangle=\tfrac1{\sqrt2}\big(|{+}\rangle\pm|{-}\rangle\big).$$
@@ -180,7 +184,13 @@ $$
 Now (E2) for $x\to y$ requires $|\langle{+x}|{+y}\rangle|^2=\tfrac12$.
 
 > [!derivation] Derivation · Why the amplitudes must be complex
-> **1.** $\langle{+x}|{+y}\rangle=\tfrac12(1+e^{i\beta})$, so
+> **1.**
+>
+> $$
+> \langle{+x}|{+y}\rangle=\tfrac12(1+e^{i\beta}),
+> $$
+>
+> so
 >
 > $$
 > |\langle{+x}|{+y}\rangle|^2=\tfrac14|1+e^{i\beta}|^2=\tfrac12(1+\cos\beta).
@@ -226,7 +236,9 @@ The last relation is the **angular-momentum algebra** ([[Angular Momentum Algebr
 | $180^\circ$ | 0 | 1 |
 
 > [!example] Checking against the taught two-level example
-> QM03 §6 took $|\psi\rangle=(\tfrac{\sqrt3}2,\tfrac12)$ and found $P(+z)=\tfrac34$, $P(+x)=0.933$, $P(+y)=\tfrac12$. Here $\cos\frac\theta2=\frac{\sqrt3}2\Rightarrow\theta=60^\circ,\ \varphi=0$, so the Bloch vector is $\mathbf n=(\sin60^\circ,0,\cos60^\circ)=(0.866,0,0.5)$ and the rule gives $P(+z)=\tfrac12(1+0.5)=0.75$, $P(+x)=\tfrac12(1+0.866)=0.933$, $P(+y)=\tfrac12$. ✓ The taught numbers are a point on the sphere.
+> QM03 §6 took $|\psi\rangle=(\tfrac{\sqrt3}2,\tfrac12)$ and found $P(+z)=\tfrac34$, $P(+x)=0.933$, $P(+y)=\tfrac12$.
+>
+> Here $\cos\frac\theta2=\frac{\sqrt3}2\Rightarrow\theta=60^\circ,\ \varphi=0$, so the Bloch vector is $\mathbf n=(\sin60^\circ,0,\cos60^\circ)=(0.866,0,0.5)$ and the rule gives $P(+z)=\tfrac12(1+0.5)=0.75$, $P(+x)=\tfrac12(1+0.866)=0.933$, $P(+y)=\tfrac12$. ✓ The taught numbers are a point on the sphere.
 
 > [!connection] Dictionary to QM03
 > $X,Y,Z\leftrightarrow\sigma_x,\sigma_y,\sigma_z$; "measure $Z$" $\leftrightarrow$ pass through $\mathrm{SG}\hat z$; the $100\%$ "$\Delta X\,\Delta Y=\tfrac12|\langle[X,Y]\rangle|$ for $|{+z}\rangle$" of QM03 is $\Delta S_x\Delta S_y=\tfrac{\hbar^2}4=\tfrac12|\langle[S_x,S_y]\rangle|$ (§5.5). [[Two-Level System]] is the abstract statement; this chapter is the physical system and its dynamics.
@@ -273,7 +285,14 @@ In (c) the $z-$ beam was **blocked** after the first magnet; the second filter (
 >
 > **3.** So
 > $$\boxed{P(z-\ \text{at the end}\,|\,z+\to\mathbf n+)=\cos^2\tfrac\theta2\,\sin^2\tfrac\theta2=\tfrac14\sin^2\theta}$$
-> (Fig. QM9.2 B). It vanishes at $\theta=0,\pi$ — the middle magnet then does not disturb $S_z$ — and is **largest, $\tfrac14$, at $\theta=90^\circ$**. Numbers (script): $\theta=30^\circ$: $0.0625$; $45^\circ$: $0.125$; $60^\circ$: $0.1875$; $90^\circ$: $0.25$; and $120^\circ$, $150^\circ$ mirror $60^\circ$, $30^\circ$. Starting from the oven, multiply by $\tfrac12$ for the first filter: at $60^\circ$ the fraction of the oven beam in the final $z-$ port is $\tfrac12\cdot\tfrac34\cdot\tfrac14=\tfrac3{32}=0.094$.
+> (Fig. QM9.2 B). It vanishes at $\theta=0,\pi$ — the middle magnet then does not disturb $S_z$ — and is **largest, $\tfrac14$, at $\theta=90^\circ$**. Numbers (script): $\theta=30^\circ$: $0.0625$; $45^\circ$: $0.125$; $60^\circ$: $0.1875$; $90^\circ$: $0.25$; and $120^\circ$, $150^\circ$ mirror $60^\circ$, $30^\circ$. Starting from the oven, multiply by $\tfrac12$ for the first filter: at $60^\circ$ the fraction of the oven beam in the final $z-$ port is
+>
+> $$
+> \begin{aligned}
+> \tfrac12\cdot\tfrac34\cdot\tfrac14&=\tfrac3{32}\\
+> &=0.094
+> \end{aligned}.
+> $$
 
 ### 5.3 No hidden list of $S_z$ and $S_x$ values can explain it
 - Suppose each atom carried **both** an $S_z$ value and an $S_x$ value, as a classical top does: four types $(z\pm,x\pm)$.
@@ -294,7 +313,9 @@ $$\boxed{P(z-)=|A|^2=\sin^2\frac\phi2 .}$$
 - For $\phi=\pi$ the spin has been rotated to $|{-z}\rangle$ ($P=1$); a phase of $\pi/2$ gives $\tfrac12$ (script: all four values reproduced).
 - This is the **spin version of two-path interference**; the "particle that was blocked" is not a classical trajectory but an amplitude.
 
-If the two $x$ paths are made **distinguishable** — for instance an environment state $|t_\pm\rangle$ with $\langle t_+|t_-\rangle=0$ is attached to each — the amplitudes no longer add; the probabilities do: $P(z-)=\tfrac14+\tfrac14=\tfrac12$ for every $\phi$, which is what a middle *measurement* gives. The recombination *with* path information is exactly experiment (c). (§8 builds this from the SG magnet itself.)
+If the two $x$ paths are made **distinguishable** — for instance an environment state $|t_\pm\rangle$ with $\langle t_+|t_-\rangle=0$ is attached to each — the amplitudes no longer add; the probabilities do: $P(z-)=\tfrac14+\tfrac14=\tfrac12$ for every $\phi$, which is what a middle *measurement* gives.
+
+The recombination *with* path information is exactly experiment (c). (§8 builds this from the SG magnet itself.)
 
 ### 5.5 Uncertainty relations on the sphere
 The general rule $\Delta A\,\Delta B\ge\tfrac12|\langle[A,B]\rangle|$ ([[Generalised Uncertainty Principle]]) with $[S_x,S_y]=i\hbar S_z$ gives
@@ -343,7 +364,13 @@ the **Bloch ball**: pure states on the surface ($|\mathbf r|=1$), the maximally 
 > [!derivation] Derivation · Different preparations, the same $\rho$; superposition is not mixture
 > - $\tfrac12|{+z}\rangle\langle{+z}|+\tfrac12|{-z}\rangle\langle{-z}|=\tfrac12|{+x}\rangle\langle{+x}|+\tfrac12|{-x}\rangle\langle{-x}|=\tfrac12\mathbf1$ (script: all equal).
 > - No experiment can tell **how** an ensemble was made, only $\rho$.
-> - By contrast the **coherent superposition** $\frac1{\sqrt2}(|{+z}\rangle+|{-z}\rangle)=|{+x}\rangle$ has the same $z$-statistics (50:50) but gives $S_x=+\frac\hbar2$ with certainty, while the mixture gives $\langle\sigma_x\rangle=0$: the off-diagonal elements of $\rho$ (the *coherences*) carry the phase information that interference needs.
+> - By contrast the **coherent superposition** $\frac1{\sqrt2}(|{+z}\rangle+|{-z}\rangle)=|{+x}\rangle$ has the same $z$-statistics (50:50) but gives $S_x=+\frac\hbar2$ with certainty, while the mixture gives
+>
+>   $$
+>   \langle\sigma_x\rangle=0:
+>   $$
+>
+>   the off-diagonal elements of $\rho$ (the *coherences*) carry the phase information that interference needs.
 
 **Thermal ensembles.** For an equilibrium ensemble of moments $\mu$ in a field $B$ (energies $\mp\mu B$) ([[Canonical Ensemble]], [[Partition Function]]) $\rho=e^{-H/k_BT}/Z$, which is diagonal with Bloch vector along the field
 $$\boxed{P=p_\uparrow-p_\downarrow=\tanh\frac{\mu B}{k_BT},\qquad S/k_B=-\sum p\ln p,}$$
@@ -387,7 +414,11 @@ $$U(\mathbf n,2\pi)=-\mathbf 1,\qquad U(\mathbf n,4\pi)=+\mathbf 1 .$$
 After a full turn the expectation values are back, the ket is minus itself; only after $4\pi$ is the ket restored (Sakurai's $\tau_{\rm ket}=4\pi/\omega$ against $\tau_{\rm prec}=2\pi/\omega$). The map $U\mapsto R$ from $SU(2)$ to $SO(3)$ is **two-to-one** (§12.5).
 
 ### 7.3 The neutron interferometer: seeing the minus sign
-A global minus sign is unobservable — *unless the rotated beam is compared with an unrotated one.* Split a neutron beam; let one arm pass through a field region while the other does not. The arm in the field picks up $e^{\mp i\varphi/2}$ with $\varphi=|\gamma_n|B\ell/v$ the rotation angle ($\ell$ the path length in the field). For a spin polarised **perpendicular** to $B$, $\langle\psi|U|\psi\rangle=\cos\frac\varphi2$, so the recombined intensity is
+A global minus sign is unobservable — *unless the rotated beam is compared with an unrotated one.* Split a neutron beam; let one arm pass through a field region while the other does not.
+
+The arm in the field picks up $e^{\mp i\varphi/2}$ with $\varphi=|\gamma_n|B\ell/v$ the rotation angle ($\ell$ the path length in the field).
+
+For a spin polarised **perpendicular** to $B$, $\langle\psi|U|\psi\rangle=\cos\frac\varphi2$, so the recombined intensity is
 $$I\propto1+\cos\frac\varphi2 ,$$
 with period $\Delta\varphi=4\pi$ (if the ket returned after $2\pi$ the period would be $2\pi$; Fig. QM9.3 C). Successive maxima as the field is varied are separated by
 $$\Delta B=\frac{4\pi v}{|\gamma_n|\,\ell}.$$
@@ -403,9 +434,21 @@ For thermal neutrons $\lambda=1.8$ Å ($v=h/m_n\lambda=2198$ m/s) and $\ell=2$ c
 $$H(t)=\omega_0S_z+\Omega\big(S_x\cos\omega t+S_y\sin\omega t\big),\qquad \omega_0\equiv-\gamma B_0,\ \ \Omega\equiv-\gamma B_1 .$$
 
 > [!derivation] Derivation · The rotating frame turns the problem into a static one
-> Let $R(t)=e^{-i\omega tS_z/\hbar}$ (rotation by $\omega t$ about $z$), so $R\,S_x\,R^\dagger=S_x\cos\omega t+S_y\sin\omega t$. Write $|\psi\rangle=R|\psi'\rangle$. Then $i\hbar\partial_t|\psi'\rangle=\big(R^\dagger HR-\omega S_z\big)|\psi'\rangle=H'|\psi'\rangle$ with
+> Let $R(t)=e^{-i\omega tS_z/\hbar}$ (rotation by $\omega t$ about $z$), so
+>
+> $$
+> R\,S_x\,R^\dagger=S_x\cos\omega t+S_y\sin\omega t.
+> $$
+>
+> Write $|\psi\rangle=R|\psi'\rangle$. Then $i\hbar\partial_t|\psi'\rangle=\big(R^\dagger HR-\omega S_z\big)|\psi'\rangle=H'|\psi'\rangle$ with
 > $$H'=(\omega_0-\omega)S_z+\Omega S_x=\frac\hbar2\big(\Delta\sigma_z+\Omega\sigma_x\big),\qquad\Delta=\omega_0-\omega,$$
-> **time independent**. Equivalently the rotating frame removes the fictitious field $\omega/\gamma$ from $B_0$: $B_{\rm eff}=B_0+\omega/\gamma$ — the same bookkeeping as the Coriolis term in [[Rotating Reference Frames]]. Define $W=\sqrt{\Omega^2+\Delta^2}$ and $\hat{\mathbf n}=(\Omega,0,\Delta)/W$: $H'=\frac{\hbar W}2\hat{\mathbf n}\cdot\boldsymbol\sigma$, so by §7.2
+> **time independent**. Equivalently the rotating frame removes the fictitious field $\omega/\gamma$ from $B_0$: $B_{\rm eff}=B_0+\omega/\gamma$ — the same bookkeeping as the Coriolis term in [[Rotating Reference Frames]]. Define $W=\sqrt{\Omega^2+\Delta^2}$ and $\hat{\mathbf n}=(\Omega,0,\Delta)/W$:
+>
+> $$
+> H'=\frac{\hbar W}2\hat{\mathbf n}\cdot\boldsymbol\sigma,
+> $$
+>
+> so by §7.2
 > $$U'(t)=\cos\frac{Wt}2-i\sin\frac{Wt}2\,\hat{\mathbf n}\cdot\boldsymbol\sigma,\qquad P_{\uparrow\to\downarrow}(t)=|\langle{-}|U'|{+}\rangle|^2=\sin^2\frac{Wt}2\,(n_x^2+n_y^2).$$
 
 $$\boxed{P_{\rm flip}(t)=\frac{\Omega^2}{\Omega^2+\Delta^2}\,\sin^2\!\Big(\tfrac12\sqrt{\Omega^2+\Delta^2}\,t\Big)}\qquad(\text{Rabi's formula; script vs. matrix exponential: error }10^{-15}).$$
@@ -439,11 +482,17 @@ $$\boxed{P_{\rm flip}(t)=\frac{\Omega^2}{\Omega^2+\Delta^2}\,\sin^2\!\Big(\tfrac
 > - A superposition of spins therefore becomes a superposition of an "up-moving atom with spin up" and a "down-moving atom with spin down": **spin entangled with position**.
 > - The plate (or any detector that notices where the atom is) completes the measurement.
 
-**The model.** In the beam's rest frame the interaction acts for a time $\tau$: $H_{\rm int}=-\mu B'\,z\,\sigma_z$ (the uniform $B_0$ part only rotates the transverse spin and is dropped). Then $U=\exp\!\big(i\,k\,z\,\sigma_z\big)$ with $k=\mu B'\tau/\hbar$, the translation operator of [[Dirac Algebra]]: it shifts $p_z$ by $\pm\hbar k=\pm\Delta p=\pm F\tau$. Starting from $(a|{+}\rangle+b|{-}\rangle)\otimes\varphi(z)$:
+**The model.** In the beam's rest frame the interaction acts for a time $\tau$: $H_{\rm int}=-\mu B'\,z\,\sigma_z$ (the uniform $B_0$ part only rotates the transverse spin and is dropped).
+
+Then $U=\exp\!\big(i\,k\,z\,\sigma_z\big)$ with $k=\mu B'\tau/\hbar$, the translation operator of [[Dirac Algebra]]: it shifts $p_z$ by $\pm\hbar k=\pm\Delta p=\pm F\tau$.
+
+Starting from $(a|{+}\rangle+b|{-}\rangle)\otimes\varphi(z)$:
 $$|\Psi\rangle=a\,|{+}\rangle\,\varphi(z)e^{+ikz}+b\,|{-}\rangle\,\varphi(z)e^{-ikz}.$$
 This is the **von Neumann measurement model** ([[Von Neumann Measurement Model]]): the "pointer" is the transverse momentum (later position), the "system" the spin. Tracing out the position leaves the spin density matrix
 $$\rho_{\rm spin}=\begin{pmatrix}|a|^2&ab^*\,\mathcal O\\a^*b\,\mathcal O^*&|b|^2\end{pmatrix},\qquad\mathcal O=\int|\varphi|^2e^{2ikz}\,\mathrm dz=e^{-2k^2\sigma_z^2}=e^{-\Delta p^2/2\sigma_p^2}$$
-for a Gaussian of rms width $\sigma_z$ and $\sigma_p=\hbar/2\sigma_z$. The diagonal ($S_z$ statistics) is untouched and the coherences are multiplied by the **packet overlap** $\mathcal O$: when the two packets separate, $\mathcal O\to0$ and the spin is left in the mixture $\mathrm{diag}(|a|^2,|b|^2)$: the superposition has been *measured*, without invoking collapse.
+for a Gaussian of rms width $\sigma_z$ and $\sigma_p=\hbar/2\sigma_z$.
+
+The diagonal ($S_z$ statistics) is untouched and the coherences are multiplied by the **packet overlap** $\mathcal O$: when the two packets separate, $\mathcal O\to0$ and the spin is left in the mixture $\mathrm{diag}(|a|^2,|b|^2)$: the superposition has been *measured*, without invoking collapse.
 
 > [!example] Numbers for silver
 > - Kick $\Delta p=F\tau=9.27\times10^{-21}\ \mathrm N\times63.8\ \mu\mathrm s=5.9\times10^{-25}$ kg m/s ($\Delta v=3.3$ m/s, deflection angle $6$ mrad).
@@ -462,7 +511,9 @@ for a Gaussian of rms width $\sigma_z$ and $\sigma_p=\hbar/2\sigma_z$. The diago
 > &=\frac{4\pi w}{\lambda_{\rm dB}} .
 > \end{aligned}
 > $$
-> For a 100 eV electron ($v=5.9\times10^6$ m/s, $\lambda_{\rm dB}=0.123$ nm) and $w=1\ \mu$m the ratio is $1.0\times10^{5}$ ($10^{8}$ for 1 mm). The spin force wins only for beams narrower than $\sim\lambda/4\pi\approx10$ pm, which the uncertainty principle would then spread over an angle $\gtrsim1$: no collimated beam exists. (A modern proposal separates electron spins with a standing light wave instead of a magnet, Batelaan et al. 1997, `[verify]`.) The heuristic is not a theorem; it is the reason an *atom* (neutral, $2\times10^{5}$ times heavier than an electron) was the right particle.
+> For a 100 eV electron ($v=5.9\times10^6$ m/s, $\lambda_{\rm dB}=0.123$ nm) and $w=1\ \mu$m the ratio is $1.0\times10^{5}$ ($10^{8}$ for 1 mm).
+>
+> The spin force wins only for beams narrower than $\sim\lambda/4\pi\approx10$ pm, which the uncertainty principle would then spread over an angle $\gtrsim1$: no collimated beam exists. (A modern proposal separates electron spins with a standing light wave instead of a magnet, Batelaan et al. 1997, `[verify]`.) The heuristic is not a theorem; it is the reason an *atom* (neutral, $2\times10^{5}$ times heavier than an electron) was the right particle.
 
 > [!connection] Link to the measurement postulate
 > [[Measurement Postulate]] says "the state collapses onto an eigenstate". The SG model shows the *mechanism* that makes that effective description work: unitary evolution entangles spin with position; ignoring the position produces the diagonal $\rho$; a macroscopic plate fixes the outcome. Interpretations differ about the last step; the numbers do not.
@@ -471,16 +522,22 @@ for a Gaussian of rms width $\sigma_z$ and $\sigma_p=\hbar/2\sigma_z$. The diago
 <span class="scope-extra-book">extra · book</span> *Sakurai §3.5 ([[modern-quantum-mechanics-3nbsped-9781108473224-1108473229_compress.pdf#page=200|printed p.180 ff.]]), §3.9 ([[modern-quantum-mechanics-3nbsped-9781108473224-1108473229_compress.pdf#page=238|printed p.218 ff.]]); Griffiths §4.3* · <span class="scope-extra-beyond">extra · beyond</span> *the binomial rule and the numerical checks*
 
 > [!intuition] Same trick as the oscillator
-> In [[QM05 The Harmonic Oscillator]] the commutator $[a_-,a_+]=1$ and the requirement $a_-\psi_0=0$ produced a whole ladder of states. Here $[J_x,J_y]=i\hbar J_z$ and the requirement that the ladder *stops at both ends* produce the possible beam counts $2j+1$, with $j$ an integer or half-integer, without ever writing a wavefunction.
+> In [[QM05 The Harmonic Oscillator]] the commutator $[a_-,a_+]=1$ and the requirement $a_-\psi_0=0$ produced a whole ladder of states.
+>
+> Here $[J_x,J_y]=i\hbar J_z$ and the requirement that the ladder *stops at both ends* produce the possible beam counts $2j+1$, with $j$ an integer or half-integer, without ever writing a wavefunction.
 
 ### 9.1 The spectrum from the algebra alone
 Take Hermitian $J_x,J_y,J_z$ with $[J_i,J_j]=i\hbar\epsilon_{ijk}J_k$ and set $J_\pm=J_x\pm iJ_y$, $\mathbf J^2=J_x^2+J_y^2+J_z^2$. Then (each step is one line of algebra)
 $$[J_z,J_\pm]=\pm\hbar J_\pm,\quad[J_+,J_-]=2\hbar J_z,\quad[\mathbf J^2,J_i]=0,\quad\mathbf J^2=J_-J_++J_z^2+\hbar J_z=J_+J_-+J_z^2-\hbar J_z .$$
 Let $\mathbf J^2|\lambda,m\rangle=\hbar^2\lambda|\lambda,m\rangle$, $J_z|\lambda,m\rangle=\hbar m|\lambda,m\rangle$. Then $J_\pm|\lambda,m\rangle$ is an eigenvector of $J_z$ with eigenvalue $\hbar(m\pm1)$ and the same $\lambda$ (because $J_zJ_\pm=J_\pm(J_z\pm\hbar)$). The norms must be non-negative:
 $$\|J_+|\lambda,m\rangle\|^2=\hbar^2\big[\lambda-m(m+1)\big]\ge0,\qquad\|J_-|\lambda,m\rangle\|^2=\hbar^2\big[\lambda-m(m-1)\big]\ge0 .$$
-So $m$ is bounded for fixed $\lambda$: the ladder must terminate. At the top, $m=j$ with $J_+|\lambda,j\rangle=0$, which forces $\lambda=j(j+1)$. At the bottom, $m=k$ with $J_-|\lambda,k\rangle=0$, so $\lambda=k(k-1)$, hence $k=-j$ (the root $k=j+1$ lies above the top). Climbing from $-j$ to $+j$ in unit steps needs $2j\in\{0,1,2,\dots\}$:
+So $m$ is bounded for fixed $\lambda$: the ladder must terminate. At the top, $m=j$ with $J_+|\lambda,j\rangle=0$, which forces $\lambda=j(j+1)$.
+
+At the bottom, $m=k$ with $J_-|\lambda,k\rangle=0$, so $\lambda=k(k-1)$, hence $k=-j$ (the root $k=j+1$ lies above the top). Climbing from $-j$ to $+j$ in unit steps needs $2j\in\{0,1,2,\dots\}$:
 $$\boxed{j=0,\tfrac12,1,\tfrac32,\dots;\quad m=-j,-j+1,\dots,+j\ (2j+1\ \text{values});\quad J_\pm|j,m\rangle=\hbar\sqrt{j(j+1)-m(m\pm1)}\,|j,m\pm1\rangle.}$$
-Check: $j=\tfrac12$, $J_+|{-\tfrac12}\rangle=\hbar\sqrt{\tfrac34+\tfrac14}|{+\tfrac12}\rangle=\hbar|{+\tfrac12}\rangle$, and $J_x=\tfrac12(J_++J_-)$ reproduces $\frac\hbar2\sigma_x$ (script verifies $[J_i,J_j]=i\hbar\epsilon J_k$ and $\mathbf J^2=j(j+1)\hbar^2$ for $j=\tfrac12,1,\tfrac32,\tfrac52$). The **SG experiment is therefore a direct readout of $j$**: $2j+1$ beams.
+Check: $j=\tfrac12$, $J_+|{-\tfrac12}\rangle=\hbar\sqrt{\tfrac34+\tfrac14}|{+\tfrac12}\rangle=\hbar|{+\tfrac12}\rangle$, and $J_x=\tfrac12(J_++J_-)$ reproduces $\frac\hbar2\sigma_x$ (script verifies $[J_i,J_j]=i\hbar\epsilon J_k$ and $\mathbf J^2=j(j+1)\hbar^2$ for $j=\tfrac12,1,\tfrac32,\tfrac52$).
+
+The **SG experiment is therefore a direct readout of $j$**: $2j+1$ beams.
 
 ### 9.2 Spin 1: three beams
 [[Spin-One Systems]]: in the basis $|{+1}\rangle,|0\rangle,|{-1}\rangle$ ($J_\pm$ has entries $\sqrt2\,\hbar$):
@@ -515,7 +572,9 @@ At $\beta=90^\circ$ ($p=\tfrac12$): $j=1$: $\tfrac14,\tfrac12,\tfrac14$; $j=\tfr
 
 Define
 $$J_+=\hbar\,a^\dagger b,\qquad J_-=\hbar\,b^\dagger a,\qquad J_z=\frac\hbar2\big(a^\dagger a-b^\dagger b\big).$$
-Using $[b,b^\dagger]=1$, $[a^\dagger b,\,b^\dagger a]=a^\dagger a\,(1+b^\dagger b)-b^\dagger b\,(1+a^\dagger a)=n_a-n_b$, so $[J_+,J_-]=\hbar^2(n_a-n_b)=2\hbar J_z$ ✓, and $\mathbf J^2=\hbar^2\frac N2\big(\frac N2+1\big)$ (script, on states with $n_a,n_b\le3$). The two-oscillator Fock state $|n_a,n_b\rangle$ is $|j,m\rangle$ with
+Using $[b,b^\dagger]=1$, $[a^\dagger b,\,b^\dagger a]=a^\dagger a\,(1+b^\dagger b)-b^\dagger b\,(1+a^\dagger a)=n_a-n_b$, so $[J_+,J_-]=\hbar^2(n_a-n_b)=2\hbar J_z$ ✓, and $\mathbf J^2=\hbar^2\frac N2\big(\frac N2+1\big)$ (script, on states with $n_a,n_b\le3$).
+
+The two-oscillator Fock state $|n_a,n_b\rangle$ is $|j,m\rangle$ with
 $$j=\frac{n_a+n_b}2,\qquad m=\frac{n_a-n_b}2,\qquad|j,m\rangle=\frac{(a^\dagger)^{j+m}(b^\dagger)^{j-m}}{\sqrt{(j+m)!\,(j-m)!}}|0\rangle .$$
 - One quantum shared between two modes is **spin-½**: $|1,0\rangle=|{\uparrow}\rangle$, $|0,1\rangle=|{\downarrow}\rangle$.
 - This is exactly how a **photon's polarisation** is a spin-½: the two modes are horizontal and vertical polarisation and $J_x,J_y,J_z$ are the Stokes parameters (§12.1).
@@ -573,14 +632,22 @@ Let $E(\mathbf a,\mathbf b)=\langle\sigma_{\mathbf a}\otimes\sigma_{\mathbf b}\r
 > [!derivation] Derivation · $E(\mathbf a,\mathbf b)=-\mathbf a\cdot\mathbf b$
 > **1.** The singlet satisfies $(\boldsymbol\sigma_1+\boldsymbol\sigma_2)|0,0\rangle=0$, i.e. $\sigma_{1i}|0,0\rangle=-\sigma_{2i}|0,0\rangle$.
 >
-> **2.** Then $(\mathbf a\cdot\boldsymbol\sigma_1)(\mathbf b\cdot\boldsymbol\sigma_2)|0,0\rangle=-(\mathbf a\cdot\boldsymbol\sigma_1)(\mathbf b\cdot\boldsymbol\sigma_1)|0,0\rangle=-\big[\mathbf a\cdot\mathbf b+i(\mathbf a\times\mathbf b)\cdot\boldsymbol\sigma_1\big]|0,0\rangle$ by the identity of §4. The expectation of $\boldsymbol\sigma_1$ in the singlet is $0$ (its reduced state is $\frac12\mathbf1$), so
+> **2.** Then $(\mathbf a\cdot\boldsymbol\sigma_1)(\mathbf b\cdot\boldsymbol\sigma_2)|0,0\rangle=-(\mathbf a\cdot\boldsymbol\sigma_1)(\mathbf b\cdot\boldsymbol\sigma_1)|0,0\rangle=-\big[\mathbf a\cdot\mathbf b+i(\mathbf a\times\mathbf b)\cdot\boldsymbol\sigma_1\big]|0,0\rangle$ by the identity of §4.
+>
+> The expectation of $\boldsymbol\sigma_1$ in the singlet is $0$ (its reduced state is $\frac12\mathbf1$), so
 > $$\boxed{E(\mathbf a,\mathbf b)=-\mathbf a\cdot\mathbf b=-\cos\theta_{ab}}$$
 > (script: the explicit four-component state agrees at six angles). Likewise $P(a{+},b{+})=\frac14(1-\cos\theta)=\tfrac12\sin^2\frac\theta2$ and the marginals are $\tfrac12$ whatever the other side does: **no signalling** ($\rho_B=\frac12\mathbf1$ for every choice of Alice, script).
 
 ### 11.2 The three-axis (Wigner–Bell) inequality
-Assume (local) hidden variables ([[Bell Inequality and CHSH]]): each pair carries a list of definite answers $(\mathbf a\pm,\mathbf b\pm,\mathbf c\pm)$ for three axes, particle 2's list being the opposite of particle 1's so that equal axes always give opposite results (Sakurai Table 3.2: eight populations $N_1\ldots N_8\ge0$). Then $N_3+N_4\le(N_2+N_4)+(N_3+N_7)$, i.e.
+Assume (local) hidden variables ([[Bell Inequality and CHSH]]): each pair carries a list of definite answers $(\mathbf a\pm,\mathbf b\pm,\mathbf c\pm)$ for three axes, particle 2's list being the opposite of particle 1's so that equal axes always give opposite results (Sakurai Table 3.2: eight populations $N_1\ldots N_8\ge0$).
+
+Then $N_3+N_4\le(N_2+N_4)+(N_3+N_7)$, i.e.
 $$\boxed{P(\mathbf a{+};\mathbf b{+})\le P(\mathbf a{+};\mathbf c{+})+P(\mathbf c{+};\mathbf b{+})}$$
-Quantum mechanics: $P(\mathbf a{+};\mathbf b{+})=\tfrac12\sin^2\frac{\theta_{ab}}2$. With $\mathbf c$ in the middle and $\theta_{ac}=\theta_{cb}=\theta$, $\theta_{ab}=2\theta$: the inequality would read $\tfrac12\sin^2\theta\le\sin^2\frac\theta2$, i.e. $\cos\theta\le0$. It is **violated for every $\theta<90^\circ$**; the violation is largest at $\theta=60^\circ$:
+Quantum mechanics: $P(\mathbf a{+};\mathbf b{+})=\tfrac12\sin^2\frac{\theta_{ab}}2$.
+
+With $\mathbf c$ in the middle and $\theta_{ac}=\theta_{cb}=\theta$, $\theta_{ab}=2\theta$: the inequality would read $\tfrac12\sin^2\theta\le\sin^2\frac\theta2$, i.e. $\cos\theta\le0$.
+
+It is **violated for every $\theta<90^\circ$**; the violation is largest at $\theta=60^\circ$:
 $$P(\mathbf a{+};\mathbf b{+})=\tfrac12\sin^260^\circ=0.375\ \ \nleq\ \ \sin^230^\circ=0.250\qquad(\text{script; difference }0.125).$$
 
 ### 11.3 CHSH and the quantum limit
@@ -602,18 +669,28 @@ With axes at $0,\varphi,2\varphi,3\varphi$ the sum is $|S|=|3\cos\varphi-\cos3\v
 > **4.** The singlet reaches it exactly. **Quantum correlations beat the local bound by $41\,\%$ and no more; a fully "no-signalling" theory could reach 4.**
 
 > [!example] What a local model can do: $E=-1+2\theta/\pi$
-> The simplest local model, $A=\mathrm{sgn}(\mathbf a\cdot\boldsymbol\lambda)$, $B=-\mathrm{sgn}(\mathbf b\cdot\boldsymbol\lambda)$ with $\boldsymbol\lambda$ uniform on the sphere, gives $E(\theta)=-1+2\theta/\pi$ (a straight line, script by Monte-Carlo with $2\times10^6$ points: $-0.5005$ at $45^\circ$ against exact $-0.5$). It agrees with $-\cos\theta$ at $0$, $90^\circ$ and $180^\circ$ (so *perfect anticorrelation* is not the issue) but at the CHSH angles it gives four terms of $\pm\frac12$: $|S|=2$, the bound, never more (Fig. QM9.4 A).
+> The simplest local model, $A=\mathrm{sgn}(\mathbf a\cdot\boldsymbol\lambda)$, $B=-\mathrm{sgn}(\mathbf b\cdot\boldsymbol\lambda)$ with $\boldsymbol\lambda$ uniform on the sphere, gives $E(\theta)=-1+2\theta/\pi$ (a straight line, script by Monte-Carlo with $2\times10^6$ points: $-0.5005$ at $45^\circ$ against exact $-0.5$).
+>
+> It agrees with $-\cos\theta$ at $0$, $90^\circ$ and $180^\circ$ (so *perfect anticorrelation* is not the issue) but at the CHSH angles it gives four terms of $\pm\frac12$: $|S|=2$, the bound, never more (Fig. QM9.4 A).
 
 ![[fig_qm09_bell_spinj.png]]
 *Figure QM9.4. A: the singlet correlation $-\cos\theta$ (blue) against the local model $-1+2\theta/\pi$ (orange dashed): the largest gap is at $45^\circ$ and $135^\circ$ (dots). B: the CHSH sum $|3\cos\varphi-\cos3\varphi|$ against the local bound 2 (dashed) and the Tsirelson bound $2\sqrt2$ (dotted); the shaded region is the violation. C: spin 1: the three outcomes of an $\mathrm{SG}_x$ stage for an incoming $m_z=+1$ beam $(\tfrac14,\tfrac12,\tfrac14)$ and for $m_z=0$ $(\tfrac12,0,\tfrac12)$ (§9.2).*
 
-**Experiments** (recalled, `[verify]` dates): Freedman and Clauser (1972), Aspect and colleagues (1982) with settings changed while the photons were in flight, loophole-free tests (2015), and the Nobel Prize 2022 to Aspect, Clauser and Zeilinger. The photon version uses polarisation instead of spin (§12.1); the mathematics is the same.
+**Experiments** (recalled, `[verify]` dates): Freedman and Clauser (1972), Aspect and colleagues (1982) with settings changed while the photons were in flight, loophole-free tests (2015), and the Nobel Prize 2022 to Aspect, Clauser and Zeilinger.
+
+The photon version uses polarisation instead of spin (§12.1); the mathematics is the same.
 
 ### 11.4 No-cloning, and the use of the formalism: BB84
 > [!derivation] Derivation · No-cloning
 > **1.** Suppose a unitary $U$ copies: $U|\psi\rangle|0\rangle=|\psi\rangle|\psi\rangle$ for all $|\psi\rangle$.
 >
-> **2.** For two states, unitarity preserves inner products: $\langle\psi|\phi\rangle=\langle\psi|\phi\rangle^2$, so $\langle\psi|\phi\rangle\in\{0,1\}$.
+> **2.** For two states, unitarity preserves inner products:
+>
+> $$
+> \langle\psi|\phi\rangle=\langle\psi|\phi\rangle^2,
+> $$
+>
+> so $\langle\psi|\phi\rangle\in\{0,1\}$.
 >
 > **3.** But $|{+z}\rangle$ and $|{+x}\rangle$ have overlap $\frac1{\sqrt2}$. **An unknown spin cannot be copied** ([[No-Cloning Theorem]]).
 >
@@ -667,7 +744,9 @@ With axes at $0,\varphi,2\varphi,3\varphi$ the sum is $|S|=|3\cos\varphi-\cos3\v
 > [!example] H$_2^+$ as Rabi flopping
 > For an electron on atoms A and B with $H=\begin{pmatrix}\alpha&\beta\\\beta&\alpha\end{pmatrix}$ the eigen-energies are $\alpha\pm\beta$ and an electron put on A is found on B with $P=\sin^2(\beta t/\hbar)$: §7.4 with $\Delta=0$, $\Omega=2\beta/\hbar$. "Resonance" in valence-bond language is *literally* a Rabi oscillation of the electron between the two atoms.
 
-**Flavour oscillation** ([[Flavour Oscillation]]). For two neutrino flavours with mixing angle $\theta$ and mass-squared difference $\Delta m^2$, in the flavour basis $H=\frac{\Delta m^2}{4E}\begin{pmatrix}-\cos2\theta&\sin2\theta\\\sin2\theta&\cos2\theta\end{pmatrix}$, i.e. $\Delta=-\frac{\Delta m^2}{2E}\cos2\theta$, $\Omega=\frac{\Delta m^2}{2E}\sin2\theta$, $W=\Delta m^2/2E$, so §7.4 gives
+**Flavour oscillation** ([[Flavour Oscillation]]).
+
+For two neutrino flavours with mixing angle $\theta$ and mass-squared difference $\Delta m^2$, in the flavour basis $H=\frac{\Delta m^2}{4E}\begin{pmatrix}-\cos2\theta&\sin2\theta\\\sin2\theta&\cos2\theta\end{pmatrix}$, i.e. $\Delta=-\frac{\Delta m^2}{2E}\cos2\theta$, $\Omega=\frac{\Delta m^2}{2E}\sin2\theta$, $W=\Delta m^2/2E$, so §7.4 gives
 $$P=\sin^22\theta\,\sin^2\!\frac{\Delta m^2L}{4\hbar cE}=\sin^22\theta\,\sin^2\!\Big(1.267\,\frac{\Delta m^2}{\rm eV^2}\frac{L}{\rm km}\frac{\rm GeV}{E}\Big),$$
 - with $1.267=1/(4\hbar c)$ in these units (script: $1.2669$).
 - For $\Delta m^2=2.5\times10^{-3}$ eV$^2$ the first maximum is at $L/E=\pi/(2\times1.267\,\Delta m^2)=496$ km/GeV: a beam of 295 km and $0.6$ GeV sits at $L/E=492$ km/GeV, phase $1.557$ rad, $\sin^2=0.9998$ (long-baseline experiments are designed on this arithmetic; the value of $\Delta m^2$ is recalled `[verify]`).

@@ -21,7 +21,9 @@ tags: [subject/diff-geometry, type/concept, extra/book, extra/beyond, src/book, 
 > [!intuition] In one picture
 > A 1-form that is not closed may become exact after multiplying by a function; in two variables that always works, in three or more it needs $\omega\wedge d\omega=0$.
 
-Thermodynamics (🔵): on the $(U,V)$ plane, $\delta Q=dU+P\,dV$ with $P=2U/3V$ has $d\delta Q\ne0$ but $\delta Q/U=d(\tfrac32\ln U+\ln V)$: the integrating factor is $1/T$, the potential is $S/R$. One mole, $V$ doubling at fixed $T$: $\Delta S=R\ln2=5.763$ J/K. Carathéodory's principle (recalled, not read) is the statement that such a factor exists for all reversible heat forms.
+Thermodynamics (🔵): on the $(U,V)$ plane, $\delta Q=dU+P\,dV$ with $P=2U/3V$ has $d\delta Q\ne0$ but $\delta Q/U=d(\tfrac32\ln U+\ln V)$: the integrating factor is $1/T$, the potential is $S/R$.
+
+One mole, $V$ doubling at fixed $T$: $\Delta S=R\ln2=5.763$ J/K. Carathéodory's principle (recalled, not read) is the statement that such a factor exists for all reversible heat forms.
 
 Used in: [[DM16 Distributions, Involutivity and the Frobenius Theorem]]. Related: [[Defining Forms and Pfaffian Systems]] · [[Entropy]] · [[Involutive Distribution]].
 

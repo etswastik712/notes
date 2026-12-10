@@ -45,7 +45,9 @@ tags: [subject/thermo, type/practice, taught, extra/beyond, src/exam-paper, stat
 > An LPG cylinder containing only propane is designed to operate at 25 °C. Calculate the pressure it must withstand if the temperature reaches 45 °C. (Hint: $T_b$ is the boiling point at atmospheric pressure.)
 
 > [!solution]- Solution ([[TH08 Gibbs Energy Equilibrium Constants and Phase Boundaries]])
-> The cylinder holds liquid and vapour, so the pressure is the **vapour pressure** at 45 °C. Two points on the vapour-pressure curve from the data: (i) the normal boiling point $T_b=231.18$ K at 1 atm; (ii) from the acentric factor, at $T=0.7T_c=259.0$ K, $P^{\text{sat}}=P_c\,10^{-(1+\omega)}=42\times10^{-1.153}=2.95$ atm. The integrated Clausius–Clapeyron form $\ln P=A-B/T$ through both: $B=\ln(2.95)/(1/231.18-1/259.0)=2330$ K. Then
+> The cylinder holds liquid and vapour, so the pressure is the **vapour pressure** at 45 °C. Two points on the vapour-pressure curve from the data: (i) the normal boiling point $T_b=231.18$ K at 1 atm; (ii) from the acentric factor, at $T=0.7T_c=259.0$ K, $P^{\text{sat}}=P_c\,10^{-(1+\omega)}=42\times10^{-1.153}=2.95$ atm.
+>
+> The integrated Clausius–Clapeyron form $\ln P=A-B/T$ through both: $B=\ln(2.95)/(1/231.18-1/259.0)=2330$ K. Then
 > $$P^{\text{sat}}(318.15\ \text{K})=\mathbf{15.7\ atm\ (15.9\ bar)},\qquad P^{\text{sat}}(298.15\ \text{K})=9.6\ \text{atm}.$$
 > The cylinder must withstand **≈ 16 bar** (about 1.6 times its 25 °C pressure). Check with the Lee–Kesler correlation (not on the paper): 15.2 atm at 45 °C, 9.4 atm at 25 °C — within 4 %.
 

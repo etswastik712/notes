@@ -16,7 +16,9 @@ tags: [subject/climate, type/concept, taught, extra/book, extra/beyond, src/suha
 > 🟢 **taught:** eddies as the key agency of mid–high-latitude heat and moisture transport; localized highs and lows (notes pp.2–3) · 🟡 **extra book:** storm tracks and eddy heat-flux maps (Hartmann §6.5, Figs 6.17–6.18) · 🔵 **extra:** link to the eddy-driven jet
 
 > [!definition] Definition
-> **Eddies** are departures from the zonal and time mean (the lows and highs of an instantaneous weather map). **Storm tracks** are the regions where transient eddies (periods shorter than ~1 week) are most active, i.e. where mid-latitude cyclones most frequently pass; their **eddy heat flux** $\overline{v'T'}$ carries heat poleward.
+> **Eddies** are departures from the zonal and time mean (the lows and highs of an instantaneous weather map).
+>
+> **Storm tracks** are the regions where transient eddies (periods shorter than ~1 week) are most active, i.e. where mid-latitude cyclones most frequently pass; their **eddy heat flux** $\overline{v'T'}$ carries heat poleward.
 
 > [!intuition] In one picture
 > The jet is a river; the storms (cyclones and anticyclones) are the whirlpools that form where the river is fast and the temperature contrast across it is sharp. Whirlpools mix water between the banks: eddies mix heat poleward.

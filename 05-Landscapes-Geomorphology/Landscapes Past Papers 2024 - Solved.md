@@ -134,7 +134,11 @@ tags: [subject/landscapes, type/practice, taught, extra/beyond, src/exam-paper, 
 > - tectonic **uplift and growing folds deflecting rivers** (versus antecedent rivers that cut through);
 > - damming by landslides or glaciers, and lake overflow.
 >
-> Effects: the capturing river gains area and its base level drops, so knickpoints and a wave of incision travel upstream: higher local relief and erosion. The beheaded basin loses discharge, aggrades and its relief decays. Capture also redistributes the sediment flux, so mean elevations adjust isostatically. Analysis: χ maps ([[Chi Transform]]) show where divides are moving.
+> Effects: the capturing river gains area and its base level drops, so knickpoints and a wave of incision travel upstream: higher local relief and erosion.
+>
+> The beheaded basin loses discharge, aggrades and its relief decays. Capture also redistributes the sediment flux, so mean elevations adjust isostatically.
+>
+> Analysis: χ maps ([[Chi Transform]]) show where divides are moving.
 > (f) Look for **sinuous, branching linear features** that do not match the present drainage:
 > - optical/IR images: linear vegetation, moisture or tone anomalies along buried channels (e.g. the Ghaggar–Hakra palaeochannels of Rajasthan in Landsat);
 > - **L-band radar**, which penetrates dry sand and reveals buried channels (as with the shuttle radar over the eastern Sahara);

@@ -37,7 +37,9 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 **Evolution.** Bates (1862) described the mimicry of palatable butterflies; Müller (1878) explained the benefit of shared warning signals mathematically; modern work adds imperfect mimicry and the role of predator learning and memory.
 
 > [!pitfall] Resemblance is not the test
-> Two species can look alike by common ancestry or by convergence without any predator-mediated selection; the evidence needed is that predators discriminate by the signal. Also "mimicry" in the slides' sense (resembling another species) differs from crypsis (resembling the background) though the concealment of a masquerader overlaps ([[Crypsis]]).
+> Two species can look alike by common ancestry or by convergence without any predator-mediated selection; the evidence needed is that predators discriminate by the signal.
+>
+> Also "mimicry" in the slides' sense (resembling another species) differs from crypsis (resembling the background) though the concealment of a masquerader overlaps ([[Crypsis]]).
 
 Used in: [[EE05 Predation]]. Related: [[Aposematism]] · [[Crypsis]] · [[Anti-Predator Behaviour and Chemical Defence]].
 

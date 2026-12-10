@@ -27,7 +27,9 @@ tags: [subject/thermo, type/concept, taught, extra/beyond, src/argha, status/dra
 **Limits.** $x\gg1$ (short $\lambda$): $B\propto e^{-x}/\lambda^5$ (Wien). $x\ll1$ (long $\lambda$): $B\to2ck_BT/\lambda^4$ (Rayleigh–Jeans).
 
 > [!extra-beyond]- Extra (beyond): derivation sketch
-> Standing electromagnetic modes in a box have density $g(\nu)\,\mathrm d\nu=\dfrac{8\pi\nu^{2}}{c^{3}}\mathrm d\nu$ per volume (two polarisations). Each mode of frequency $\nu$ holds a Bose–Einstein average occupation $\bar n=1/(e^{h\nu/k_BT}-1)$ (photons have no conserved number, $\mu=0$) and energy $h\nu$ per quantum. The energy density is
+> Standing electromagnetic modes in a box have density $g(\nu)\,\mathrm d\nu=\dfrac{8\pi\nu^{2}}{c^{3}}\mathrm d\nu$ per volume (two polarisations).
+>
+> Each mode of frequency $\nu$ holds a Bose–Einstein average occupation $\bar n=1/(e^{h\nu/k_BT}-1)$ (photons have no conserved number, $\mu=0$) and energy $h\nu$ per quantum. The energy density is
 > $$u_\nu=\frac{8\pi h\nu^{3}}{c^{3}}\frac{1}{e^{h\nu/k_BT}-1},$$
 > and the radiance is $B_\nu=uc/4\pi$.
 

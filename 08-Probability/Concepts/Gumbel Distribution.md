@@ -31,7 +31,11 @@ tags: [subject/probability, type/concept, taught, extra/beyond, src/lecture-note
 Mode $0$, median $-\ln\ln2=0.3665$, mean $\gamma=0.5772$ (Euler), variance $\pi^2/6=1.6449$, skewness $1.1395$. Numbers at $y=0.5$: $0.393,0.485,0.524,0.540,0.5447$ for $n=1,2,5,20,200$, limit $0.5452$ (simulation of $10^6$: mean $0.5783$, variance $1.655$).
 
 ## Return levels (🔵)
-The $T$-period level $y_T$ with $P[Y>y_T]=1/T$ is $y_T=-\ln\big(-\ln(1-1/T)\big)$: $4.600$ for $T=100$ (standard units). The block maximum of $n$ independent exponential-tailed values is $\approx\ln n+Y$: for 365 daily values the annual maximum sits near $\ln365=5.90$ plus a Gumbel fluctuation. The **Fisher–Tippett–Gnedenko** theorem (stated) says this is the limit for the maximum of any law with an exponential-type tail, including the normal; heavier (Pareto) tails give a different limit.
+The $T$-period level $y_T$ with $P[Y>y_T]=1/T$ is $y_T=-\ln\big(-\ln(1-1/T)\big)$: $4.600$ for $T=100$ (standard units).
+
+The block maximum of $n$ independent exponential-tailed values is $\approx\ln n+Y$: for 365 daily values the annual maximum sits near $\ln365=5.90$ plus a Gumbel fluctuation.
+
+The **Fisher–Tippett–Gnedenko** theorem (stated) says this is the limit for the maximum of any law with an exponential-type tail, including the normal; heavier (Pareto) tails give a different limit.
 **Simulation:** $-\ln(-\ln U)$ with $U\sim U(0,1)$ is Gumbel ([[Probability Integral Transform]]).
 
 > [!pitfall] Maximum, not sum

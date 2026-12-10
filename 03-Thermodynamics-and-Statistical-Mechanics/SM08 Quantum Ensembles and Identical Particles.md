@@ -128,7 +128,9 @@ $$Z=Z_{\rm cl}\Big[1-\frac{\beta^3\hbar^2}{24m}\sum_i\big\langle(\nabla_iV)^2\bi
 > Bosonic states are symmetric under exchange. Fermionic states are antisymmetric, so putting two fermions into the same single-particle state gives a zero state.
 
 ### 4.1 Symmetric and antisymmetric states
-The probability density of finding identical particles at $(\mathbf x_1,\mathbf x_2)$ must be unchanged by exchanging the labels, $|\psi(\mathbf x_1,\mathbf x_2)|^2=|\psi(\mathbf x_2,\mathbf x_1)|^2$, so $\psi(\mathbf x_2,\mathbf x_1)=e^{\mathrm i\phi}\psi(\mathbf x_1,\mathbf x_2)$; exchanging twice is the identity, so $e^{2\mathrm i\phi}=1$: **$+$ (bosons) or $-$ (fermions)** (K §7.1; in two dimensions *anyons* with other phases exist; [[Identical Particles]]). For $N$ particles $\hat P\psi=\psi$ (bosons) or $=(-1)^P\psi$ (fermions) for every permutation $P\in S_N$ ([[Symmetric Group]]); the **spin–statistics theorem** (quoted; [[Spin-Statistics Theorem]]) ties bosons to integer spin and fermions to half-integer spin.
+The probability density of finding identical particles at $(\mathbf x_1,\mathbf x_2)$ must be unchanged by exchanging the labels, $|\psi(\mathbf x_1,\mathbf x_2)|^2=|\psi(\mathbf x_2,\mathbf x_1)|^2$, so $\psi(\mathbf x_2,\mathbf x_1)=e^{\mathrm i\phi}\psi(\mathbf x_1,\mathbf x_2)$; exchanging twice is the identity, so $e^{2\mathrm i\phi}=1$: **$+$ (bosons) or $-$ (fermions)** (K §7.1; in two dimensions *anyons* with other phases exist; [[Identical Particles]]).
+
+For $N$ particles $\hat P\psi=\psi$ (bosons) or $=(-1)^P\psi$ (fermions) for every permutation $P\in S_N$ ([[Symmetric Group]]); the **spin–statistics theorem** (quoted; [[Spin-Statistics Theorem]]) ties bosons to integer spin and fermions to half-integer spin.
 
 From a product of single-particle states $|k_1\cdots k_N\rangle_\otimes$:
 $$|k_1\cdots k_N\rangle_\pm=\frac1{\mathcal N_\pm}\sum_{P}(\pm1)^P\,P\,|k_1\cdots k_N\rangle_\otimes,\qquad\mathcal N_-=\sqrt{N!},\quad\mathcal N_+=\sqrt{N!\prod_kn_k!}$$
@@ -180,7 +182,9 @@ $$\Omega_{\rm dist}=g^N,\qquad\Omega_{\rm bosons}=\binom{N+g-1}{N},\qquad\Omega_
 ### 5.1 The canonical ensemble: permutations and the exchange correlation
 For $N$ free identical particles the canonical density matrix is a sum over permutations $Q$ of products of free-particle kernels (K §7.2, eqs. (7.15)–(7.16), p. 185; PB §5.5):
 $$Z_N=\frac1{N!\,\lambda^{3N}}\int\prod_{i=1}^N\mathrm d^3x_i\ \sum_Q\epsilon^{Q}\exp\Big[-\frac\pi{\lambda^2}\sum_i|\mathbf x_i-\mathbf x_{Q(i)}|^2\Big],\qquad\epsilon^Q=\begin{cases}1&\text{bosons}\\(-1)^Q&\text{fermions}\end{cases}$$
-**The identity permutation gives exactly $Z_N=\frac1{N!}(V/\lambda^3)^N$**, justifying the Gibbs factor: *the division by $N!$ is the leading term of a sum over $N!$ permutations*. The next terms are the two-particle exchanges ($N(N-1)/2$ of them), each carrying $\epsilon\,e^{-2\pi r_{12}^2/\lambda^2}$ (K eq. (7.17), p. 185): the two-particle (symmetrised) probability density for particles at $\mathbf r_1,\mathbf r_2$ is $\lambda^{-6}\big[1+\epsilon\,e^{-2\pi r_{12}^2/\lambda^2}\big]$, i.e. the **pair correlation function**
+**The identity permutation gives exactly $Z_N=\frac1{N!}(V/\lambda^3)^N$**, justifying the Gibbs factor: *the division by $N!$ is the leading term of a sum over $N!$ permutations*.
+
+The next terms are the two-particle exchanges ($N(N-1)/2$ of them), each carrying $\epsilon\,e^{-2\pi r_{12}^2/\lambda^2}$ (K eq. (7.17), p. 185): the two-particle (symmetrised) probability density for particles at $\mathbf r_1,\mathbf r_2$ is $\lambda^{-6}\big[1+\epsilon\,e^{-2\pi r_{12}^2/\lambda^2}\big]$, i.e. the **pair correlation function**
 $$\boxed{\ g(r)=1+\epsilon\,e^{-2\pi r^2/\lambda^2}\ }\qquad([[Exchange Correlation of the Ideal Gas]]).$$
 Bosons: $g(0)=2$ (bunching); same-spin fermions: $g(0)=0$ (**the exchange hole**, the Pauli principle expressed as a correlation); $g\to1$ beyond $\sim\lambda$.
 
@@ -202,7 +206,11 @@ $$\mathcal Z=\prod_k\big(1-\epsilon\,ze^{-\beta\varepsilon_k}\big)^{-\epsilon},\
 $PV=k_BT\ln\mathcal Z$, $N=\sum_k\langle n_k\rangle$, $E=\sum_k\varepsilon_k\langle n_k\rangle$ ([[Ideal Quantum Gas]]; K §7.3, p. 187; PB §5.4 and Ch. 6; Huang §8.6, p. 185). The thermodynamics of Fermi and Bose gases (SM12, SM13) is this formula evaluated with the free-particle density of states.
 
 > [!key] $PV=\tfrac23E$ for **any** statistics (non-relativistic)
-> With $\varepsilon_k=\hbar^2k^2/2m$ the density of states is $g(\varepsilon)=C\,V\varepsilon^{1/2}$, so $G(\varepsilon)\equiv\int_0^\varepsilon g=\tfrac23\varepsilon\,g(\varepsilon)$. Integrate $\ln\mathcal Z=-\epsilon\int_0^\infty g(\varepsilon)\ln\big(1-\epsilon ze^{-\beta\varepsilon}\big)\mathrm d\varepsilon$ by parts. The boundary term vanishes, and $\frac{\mathrm d}{\mathrm d\varepsilon}\ln(1-\epsilon ze^{-\beta\varepsilon})=\epsilon\beta\langle n(\varepsilon)\rangle$ (with $\epsilon^2=1$), so
+> With $\varepsilon_k=\hbar^2k^2/2m$ the density of states is $g(\varepsilon)=C\,V\varepsilon^{1/2}$, so $G(\varepsilon)\equiv\int_0^\varepsilon g=\tfrac23\varepsilon\,g(\varepsilon)$.
+>
+> Integrate $\ln\mathcal Z=-\epsilon\int_0^\infty g(\varepsilon)\ln\big(1-\epsilon ze^{-\beta\varepsilon}\big)\mathrm d\varepsilon$ by parts.
+>
+> The boundary term vanishes, and $\frac{\mathrm d}{\mathrm d\varepsilon}\ln(1-\epsilon ze^{-\beta\varepsilon})=\epsilon\beta\langle n(\varepsilon)\rangle$ (with $\epsilon^2=1$), so
 > $$\ln\mathcal Z=\beta\int_0^\infty G(\varepsilon)\langle n(\varepsilon)\rangle\,\mathrm d\varepsilon=\tfrac23\beta\int_0^\infty\varepsilon\,g(\varepsilon)\langle n(\varepsilon)\rangle\,\mathrm d\varepsilon\ \Longrightarrow\ PV=k_BT\ln\mathcal Z=\tfrac23E.$$
 > It holds for FD, BE and MB (the classical limit gives $PV=Nk_BT$, $E=\tfrac32Nk_BT$) and is a consequence of the *form* $\varepsilon\propto p^2$ and $g\propto\varepsilon^{1/2}$ alone: it fixes $P=\tfrac23u$ even deep in the degenerate regime ($P_F=\tfrac25nE_F$, SM12).
 
@@ -236,7 +244,9 @@ SM04's collision integral treated the final states as always available. For ferm
 $$C[f]=\int\mathrm d^3p_2\,\mathrm d\Omega\,\sigma_\Omega|\mathbf v_{12}|\Big[f_1'f_2'(1+\epsilon f_1)(1+\epsilon f_2)-f_1f_2(1+\epsilon f_1')(1+\epsilon f_2')\Big]$$
 ($\epsilon=+1$ bosons, $-1$ fermions). The H-theorem goes through with $H=\int[f\ln f-\epsilon(1+\epsilon f)\ln(1+\epsilon f)]$. **Equilibrium** requires the bracket to vanish for every collision, i.e. $\ln\dfrac f{1+\epsilon f}$ must be a collision invariant ($1,\mathbf p,\varepsilon$):
 $$\ln\frac{f}{1+\epsilon f}=\alpha-\beta\varepsilon\ \ \Longrightarrow\ \ f=\frac1{e^{\beta\varepsilon-\alpha}-\epsilon},$$
-**Bose–Einstein for $\epsilon=+1$ and Fermi–Dirac for $\epsilon=-1$**, with $\alpha=\beta\mu$: the same distributions as the grand canonical ensemble (SM05 §5), now as the unique stationary solution of a *dynamical* equation. The kinetic coefficients of metals (electrical and thermal conductivity, the Wiedemann–Franz law) follow from this equation with Pauli blocking (SM23, planned).
+**Bose–Einstein for $\epsilon=+1$ and Fermi–Dirac for $\epsilon=-1$**, with $\alpha=\beta\mu$: the same distributions as the grand canonical ensemble (SM05 §5), now as the unique stationary solution of a *dynamical* equation.
+
+The kinetic coefficients of metals (electrical and thermal conductivity, the Wiedemann–Franz law) follow from this equation with Pauli blocking (SM23, planned).
 
 > [!pitfall] Six traps
 > 1. **Statistics is not an interaction.** The exchange correlation changes pressures and densities without any force; it appears even in a perfect gas.

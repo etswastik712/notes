@@ -20,7 +20,9 @@ tags: [subject/electrodynamics, type/chapter, taught, extra/book, extra/beyond, 
 > [!warning] Source status (every citation below was read in this session)
 > Overview items *"scalar and vector potentials"* and *"gauge transformations"* (PH3114 outline; no lecture notes in the folder). **Griffiths and Jackson carry equal weight.**
 >
-> **Read directly:** Griffiths §10.1.1-10.1.4 (printed pp. 436-444: scalar and vector potentials, Example 10.1, gauge transformations, Coulomb and Lorenz gauges, the Lorentz force in potential form, with Problems 10.1-10.7 as stated); Jackson §6.2 (pp. 239-240, vector and scalar potentials) and §6.3 (pp. 240-243, gauge transformations, Lorenz and Coulomb gauges, the transverse-current decomposition (6.25)-(6.31)). pdf = printed + 19 (Griffiths), + 26 (Jackson). **Not cited because not read:** Jackson §6.4-6.5 (Green functions and retarded potentials, developed in ED09), Jackson §11.9 (the covariant Lorenz condition, ED11), Griffiths §10.2-10.3, the papers cited in the footnotes.
+> **Read directly:** Griffiths §10.1.1-10.1.4 (printed pp. 436-444: scalar and vector potentials, Example 10.1, gauge transformations, Coulomb and Lorenz gauges, the Lorentz force in potential form, with Problems 10.1-10.7 as stated); Jackson §6.2 (pp. 239-240, vector and scalar potentials) and §6.3 (pp. 240-243, gauge transformations, Lorenz and Coulomb gauges, the transverse-current decomposition (6.25)-(6.31)). pdf = printed + 19 (Griffiths), + 26 (Jackson).
+>
+> **Not cited because not read:** Jackson §6.4-6.5 (Green functions and retarded potentials, developed in ED09), Jackson §11.9 (the covariant Lorenz condition, ED11), Griffiths §10.2-10.3, the papers cited in the footnotes.
 
 > [!syllabus] Syllabus map
 > 🟢 **In course overview**: §1 the potentials, §2 gauge freedom, §3 Lorenz gauge, §4 Coulomb gauge.
@@ -69,7 +71,9 @@ flowchart LR
 >
 > $$\Bigl(\nabla^2\mathbf A-\mu_0\epsilon_0\frac{\partial^2\mathbf A}{\partial t^2}\Bigr)-\nabla\Bigl(\nabla\!\cdot\!\mathbf A+\mu_0\epsilon_0\frac{\partial V}{\partial t}\Bigr)=-\mu_0\mathbf J\qquad(10.5),\ \text{Jackson (6.11)},$$
 >
-> **4.** (the second uses $\nabla\times(\nabla\times\mathbf A)=\nabla(\nabla\!\cdot\!\mathbf A)-\nabla^2\mathbf A$). Griffiths: "Equations 10.4 and 10.5 contain all the information in Maxwell's equations." In the more symmetrical form of his Problem 10.1, with the d'Alembertian $\square^2\equiv\nabla^2-\mu_0\epsilon_0\partial_t^2$ and $L\equiv\nabla\!\cdot\!\mathbf A+\mu_0\epsilon_0\partial_tV$,
+> **4.** (the second uses $\nabla\times(\nabla\times\mathbf A)=\nabla(\nabla\!\cdot\!\mathbf A)-\nabla^2\mathbf A$).
+>
+> Griffiths: "Equations 10.4 and 10.5 contain all the information in Maxwell's equations." In the more symmetrical form of his Problem 10.1, with the d'Alembertian $\square^2\equiv\nabla^2-\mu_0\epsilon_0\partial_t^2$ and $L\equiv\nabla\!\cdot\!\mathbf A+\mu_0\epsilon_0\partial_tV$,
 >
 > $$\square^2V+\frac{\partial L}{\partial t}=-\frac\rho{\epsilon_0},\qquad\square^2\mathbf A-\nabla L=-\mu_0\mathbf J\qquad(10.6),$$
 >
@@ -93,7 +97,9 @@ flowchart LR
 
 $$\boxed{\;\mathbf A'=\mathbf A+\nabla\lambda,\qquad V'=V-\frac{\partial\lambda}{\partial t}\;}\qquad(10.7),\ \text{Jackson (6.12)-(6.13)}.$$
 
-For any scalar $\lambda(\mathbf r,t)$ one may add $\nabla\lambda$ to $\mathbf A$ provided one simultaneously subtracts $\partial_t\lambda$ from $V$: this does not affect the physical $\mathbf E$ and $\mathbf B$ (**gauge invariance**). Griffiths' accounting: we have reduced six problems (the components of $\mathbf E$ and $\mathbf B$) to four ($V$ and the three components of $\mathbf A$), and the gauge freedom lets us impose one extra condition, typically on $\nabla\!\cdot\!\mathbf A$, to simplify (10.4)-(10.5). "In electrodynamics the situation is not so clear cut, and the most convenient gauge depends to some extent on the problem at hand."
+For any scalar $\lambda(\mathbf r,t)$ one may add $\nabla\lambda$ to $\mathbf A$ provided one simultaneously subtracts $\partial_t\lambda$ from $V$: this does not affect the physical $\mathbf E$ and $\mathbf B$ (**gauge invariance**).
+
+Griffiths' accounting: we have reduced six problems (the components of $\mathbf E$ and $\mathbf B$) to four ($V$ and the three components of $\mathbf A$), and the gauge freedom lets us impose one extra condition, typically on $\nabla\!\cdot\!\mathbf A$, to simplify (10.4)-(10.5). "In electrodynamics the situation is not so clear cut, and the most convenient gauge depends to some extent on the problem at hand."
 
 > [!example] Worked example 2 (Griffiths Problem 10.3, solved here): a static charge from $V=0$
 > - $V=0$,
@@ -111,7 +117,9 @@ For any scalar $\lambda(\mathbf r,t)$ one may add $\nabla\lambda$ to $\mathbf A$
 >   $$
 
 > [!example] Worked example 3: the gauge function really does nothing to the fields (🔵 numerical)
-> Take the sheet potentials of Example 1 and a deliberately wild gauge function $\lambda(\mathbf r,t)=\sin(x+2y-3z+0.7t)\,e^{-0.1r^2}(1+t)$. At $(0.3,0.2,0.1)$, $t=1$: the potentials change by $|\mathbf A'-\mathbf A|=3.3$, yet recomputing $\mathbf E',\mathbf B'$ by central differences gives differences of only $1.8\times10^{-7}$ and $1.4\times10^{-7}$ (finite-difference error): the fields are unchanged.
+> Take the sheet potentials of Example 1 and a deliberately wild gauge function $\lambda(\mathbf r,t)=\sin(x+2y-3z+0.7t)\,e^{-0.1r^2}(1+t)$.
+>
+> At $(0.3,0.2,0.1)$, $t=1$: the potentials change by $|\mathbf A'-\mathbf A|=3.3$, yet recomputing $\mathbf E',\mathbf B'$ by central differences gives differences of only $1.8\times10^{-7}$ and $1.4\times10^{-7}$ (finite-difference error): the fields are unchanged.
 
 ## 3. The Lorenz gauge
 ### 3.1 The condition and the wave equations
@@ -132,7 +140,9 @@ Yes. Suppose $(V,\mathbf A)$ satisfy (10.4)-(10.5) but not the Lorenz condition.
 
 $$\nabla^2\lambda-\frac1{c^2}\frac{\partial^2\lambda}{\partial t^2}=-\Bigl(\nabla\!\cdot\!\mathbf A+\frac1{c^2}\frac{\partial V}{\partial t}\Bigr)\qquad(6.18),$$
 
-an inhomogeneous wave equation for $\lambda$, which always has solutions (Griffiths Problem 10.6 asks the same). There is **residual freedom**: the restricted transformations with $\square^2\lambda=0$ (Jackson (6.19)-(6.20)) preserve the Lorenz condition, and "all potentials in this restricted class are said to belong to the Lorenz gauge".
+an inhomogeneous wave equation for $\lambda$, which always has solutions (Griffiths Problem 10.6 asks the same).
+
+There is **residual freedom**: the restricted transformations with $\square^2\lambda=0$ (Jackson (6.19)-(6.20)) preserve the Lorenz condition, and "all potentials in this restricted class are said to belong to the Lorenz gauge".
 
 > [!example] Worked example 4: a restricted transformation and a plane wave (Griffiths Problem 10.4 setting)
 > - $V=0$, $\mathbf A=A_0\sin(kx-\omega t)\hat{\mathbf y}$: $\nabla\!\cdot\!\mathbf A=0$ and $\partial_tV=0$, so this is in the Coulomb **and** the Lorenz gauge ("these gauges are not mutually exclusive", Griffiths).
@@ -164,7 +174,9 @@ $$\nabla^2V=-\frac\rho{\epsilon_0},\qquad V(\mathbf r,t)=\frac1{4\pi\epsilon_0}\
 >
 > $$\nabla^2\mathbf A-\frac1{c^2}\frac{\partial^2\mathbf A}{\partial t^2}=-\mu_0\mathbf J_t\qquad(6.30):$$
 >
-> **3.** the source is entirely the transverse current, hence the name "transverse gauge". "Radiation gauge" because the transverse radiation fields are given by the vector potential alone and the instantaneous Coulomb potential contributes only to the near fields; Jackson notes the gauge is particularly useful in quantum electrodynamics, where photons arise from quantizing only $\mathbf A$. With **no sources** the Coulomb gauge is the simplest: $V=0$, $\mathbf A$ satisfies the homogeneous wave equation, and
+> **3.** the source is entirely the transverse current, hence the name "transverse gauge". "Radiation gauge" because the transverse radiation fields are given by the vector potential alone and the instantaneous Coulomb potential contributes only to the near fields; Jackson notes the gauge is particularly useful in quantum electrodynamics, where photons arise from quantizing only $\mathbf A$.
+>
+> With **no sources** the Coulomb gauge is the simplest: $V=0$, $\mathbf A$ satisfies the homogeneous wave equation, and
 >
 > $$\mathbf E=-\frac{\partial\mathbf A}{\partial t},\qquad\mathbf B=\nabla\times\mathbf A\qquad(6.31),$$
 >
@@ -180,7 +192,9 @@ $$\nabla^2V=-\frac\rho{\epsilon_0},\qquad V(\mathbf r,t)=\frac1{4\pi\epsilon_0}\
 > - Whether such a source can be realised physically is a question about where the charge comes from, not something the potentials decide; the remark about the fields being causal in general is Jackson's (§4.1).
 
 ## 5. The Lorentz force in potential form (🟡, Griffiths §10.1.4)
-The force on a charge is $\mathbf F=\dfrac{\mathrm d\mathbf p}{\mathrm dt}=q(\mathbf E+\mathbf v\times\mathbf B)=q\bigl[-\nabla V-\partial_t\mathbf A+\mathbf v\times(\nabla\times\mathbf A)\bigr]$ (10.17). With $\nabla(\mathbf v\!\cdot\!\mathbf A)=\mathbf v\times(\nabla\times\mathbf A)+(\mathbf v\!\cdot\!\nabla)\mathbf A$ ($\mathbf v$ is a function of time, not of position),
+The force on a charge is $\mathbf F=\dfrac{\mathrm d\mathbf p}{\mathrm dt}=q(\mathbf E+\mathbf v\times\mathbf B)=q\bigl[-\nabla V-\partial_t\mathbf A+\mathbf v\times(\nabla\times\mathbf A)\bigr]$ (10.17).
+
+With $\nabla(\mathbf v\!\cdot\!\mathbf A)=\mathbf v\times(\nabla\times\mathbf A)+(\mathbf v\!\cdot\!\nabla)\mathbf A$ ($\mathbf v$ is a function of time, not of position),
 
 $$\frac{\mathrm d\mathbf p}{\mathrm dt}=-q\Bigl[\frac{\partial\mathbf A}{\partial t}+(\mathbf v\!\cdot\!\nabla)\mathbf A\Bigr]-q\nabla\bigl(V-\mathbf v\!\cdot\!\mathbf A\bigr)\qquad(10.18).$$
 

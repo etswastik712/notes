@@ -38,7 +38,9 @@ tags: [subject/analysis, type/chapter, extra/book, extra/beyond, src/book, src/o
 > - explain why the manifold axioms are exactly Hausdorff + second-countable, and give a counterexample to each.
 
 > [!intuition] The one-sentence story
-> Topology only knows "open"; the **separation axioms** say how well open sets tell points apart, the **countability axioms** say how many open sets you need to describe the whole space, and **local compactness** says small closed balls are compact. Spaces that have all three, like $\mathbb R^n$ and every manifold, behave almost like metric spaces: sequences suffice, covers can be made countable and locally finite, and partitions of unity exist.
+> Topology only knows "open"; the **separation axioms** say how well open sets tell points apart, the **countability axioms** say how many open sets you need to describe the whole space, and **local compactness** says small closed balls are compact.
+>
+> Spaces that have all three, like $\mathbb R^n$ and every manifold, behave almost like metric spaces: sequences suffice, covers can be made countable and locally finite, and partitions of unity exist.
 
 ```mermaid
 flowchart LR
@@ -116,7 +118,9 @@ flowchart LR
 > - An uncountable disjoint union of copies of $\mathbb R$ is locally Euclidean and Hausdorff but not second-countable, which is exactly what the axiom excludes.
 
 > [!pitfall] The long line
-> The **long line** (uncountably many copies of $[0,1)$ glued end to end in order, indexed by the first uncountable ordinal) is Hausdorff and locally Euclidean, connected, but **not second-countable** (not even paracompact, not metrisable). It is the standard example that second-countability is a genuine extra axiom and not a consequence of the others.
+> The **long line** (uncountably many copies of $[0,1)$ glued end to end in order, indexed by the first uncountable ordinal) is Hausdorff and locally Euclidean, connected, but **not second-countable** (not even paracompact, not metrisable).
+>
+> It is the standard example that second-countability is a genuine extra axiom and not a consequence of the others.
 
 ## 3. Local compactness and the one-point compactification
 <span class="scope-extra-book">extra · book</span> *Lee App. A; Munkres §29*

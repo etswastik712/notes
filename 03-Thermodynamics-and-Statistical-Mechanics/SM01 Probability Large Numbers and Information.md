@@ -100,7 +100,9 @@ $$M(t)=\langle e^{tx}\rangle=\sum_{n\ge0}\frac{t^n}{n!}\langle x^n\rangle,\qquad
 The coefficients $\kappa_n=\langle x^n\rangle_c$ are the **cumulants** (or connected moments). Kardar works with the *characteristic function* $\tilde p(k)=\langle e^{-ikx}\rangle$ ([[Characteristic Function]]), which is $M(t)$ at $t=-ik$ and always exists; nothing below changes except the factor $(-i)^n$.
 
 > [!derivation] Derivation · Cumulants in terms of moments (to fourth order)
-> Expand $\ln(1+u)=u-u^2/2+u^3/3-\dots$ with $u=M-1=t\langle x\rangle+\tfrac{t^2}2\langle x^2\rangle+\tfrac{t^3}6\langle x^3\rangle+\tfrac{t^4}{24}\langle x^4\rangle+\dots$. To see which products enter each order, centre $x$ first. Write $y=x-\mu$, $m_j=\langle y^j\rangle$ and $\langle y\rangle=0$. The generating functions satisfy $M_x(t)=e^{\mu t}M_y(t)$, so $\log M_x=\mu t+\log M_y$.
+> Expand $\ln(1+u)=u-u^2/2+u^3/3-\dots$ with $u=M-1=t\langle x\rangle+\tfrac{t^2}2\langle x^2\rangle+\tfrac{t^3}6\langle x^3\rangle+\tfrac{t^4}{24}\langle x^4\rangle+\dots$.
+>
+> To see which products enter each order, centre $x$ first. Write $y=x-\mu$, $m_j=\langle y^j\rangle$ and $\langle y\rangle=0$. The generating functions satisfy $M_x(t)=e^{\mu t}M_y(t)$, so $\log M_x=\mu t+\log M_y$.
 > $$
 > \begin{aligned}
 > v=M_y-1&=\tfrac12m_2t^2+\tfrac16m_3t^3+\tfrac1{24}m_4t^4+O(t^5),\\
@@ -119,7 +121,9 @@ The coefficients $\kappa_n=\langle x^n\rangle_c$ are the **cumulants** (or conne
 > $$\boxed{\ \kappa_n(x+y)=\kappa_n(x)+\kappa_n(y)\ }$$
 > for every $n$. For $N$ independent copies of one variable, $\kappa_n(\textstyle\sum x_i)=N\kappa_n(x)$. Moments do not do this (the variance does, the fourth moment does not).
 
-For *dependent* variables the cross cumulants $\langle x_ix_j\rangle_c=\langle x_ix_j\rangle-\langle x_i\rangle\langle x_j\rangle$ (and higher analogues) measure the correlation that is left over; they vanish when the variables are independent ([[Covariance Matrix]]). This is the form in which correlations enter every later chapter (the virial and cluster expansions of SM14 (planned) are cumulant expansions of the same kind).
+For *dependent* variables the cross cumulants $\langle x_ix_j\rangle_c=\langle x_ix_j\rangle-\langle x_i\rangle\langle x_j\rangle$ (and higher analogues) measure the correlation that is left over; they vanish when the variables are independent ([[Covariance Matrix]]).
+
+This is the form in which correlations enter every later chapter (the virial and cluster expansions of SM14 (planned) are cumulant expansions of the same kind).
 
 ### 2.2 Examples
 > [!example] Poisson and binomial (recomputed; all exact)
@@ -140,7 +144,11 @@ $$\langle x^{2k}\rangle=(2k-1)!!\,\sigma^{2k},\qquad\langle x^4\rangle=3\sigma^4
 ### 2.4 Moments from cumulants: the sum over partitions
 Expanding $M(t)=e^{K(t)}$ with $K=\sum_k\kappa_kt^k/k!$ gives the **moment–cumulant formula**
 $$\langle x^n\rangle=\sum_{\pi\in\Pi_n}\ \prod_{B\in\pi}\kappa_{|B|},$$
-a sum over all **set partitions** $\pi$ of $\{1,\dots,n\}$, one factor $\kappa_{|B|}$ for each block $B$. *Why:* the coefficient of $t^n/n!$ in $\sum_mK^m/m!$ counts the ways to split $n$ labelled objects into unlabelled blocks (the $1/m!$ removes the ordering of the blocks; the $1/k!$ in each $K$ is absorbed by the labelled counting). The fourth moment has $B_4=15$ partitions:
+a sum over all **set partitions** $\pi$ of $\{1,\dots,n\}$, one factor $\kappa_{|B|}$ for each block $B$.
+
+*Why:* the coefficient of $t^n/n!$ in $\sum_mK^m/m!$ counts the ways to split $n$ labelled objects into unlabelled blocks (the $1/m!$ removes the ordering of the blocks; the $1/k!$ in each $K$ is absorbed by the labelled counting).
+
+The fourth moment has $B_4=15$ partitions:
 $$\langle x^4\rangle=\underbrace{\kappa_4}_{\{1234\}}+\underbrace{4\kappa_3\kappa_1}_{\{123\}\{4\}}+\underbrace{3\kappa_2^2}_{\{12\}\{34\}}+\underbrace{6\kappa_2\kappa_1^2}_{\{12\}\{3\}\{4\}}+\underbrace{\kappa_1^4}_{\text{singletons}}\qquad(1+4+3+6+1=15).$$
 - For a zero-mean Gaussian only blocks of size 2 survive and the $3$ pairings of Wick's theorem remain.
 - *Check:* an exponential variable of rate 1 has $\kappa_n=(n-1)!$, so $\langle x^4\rangle=6+4\cdot2\cdot1+3+6+1=24=4!$ ✓; a Poisson variable has $\kappa_n=\lambda$ and $\langle x^4\rangle=\lambda^4+6\lambda^3+7\lambda^2+\lambda$. **Cumulants are the *connected* parts** of the moments: a block is a cluster of variables that cannot be factorised.
@@ -169,7 +177,9 @@ $N$ independent two-state objects (spins, molecules in left/right half, bits) ha
 > For a *thermodynamic* sub-volume the same result reads $\sigma_N^2/\langle N\rangle^2=k_BT\kappa_T/V$ with the isothermal compressibility $\kappa_T=1/P$ of an ideal gas ($=1/(nV)$ again: check $k_BT/(PV)=1/N$). The divergence of $\kappa_T$ at a critical point is why fluctuations become macroscopic there (SM19 (planned)).
 
 > [!connection] Why the sky is blue (and not a coherent mirror)
-> Light scattered by the molecules in a dilute gas adds with *random* phases, so the scattered intensity is $\propto N$ and not $N^2$: that is the Poisson variance again, and it is the statistical-mechanics basis of Rayleigh scattering ([[CL07 Optical Properties of the Atmosphere]]). In a dense medium the scattering that remains after destructive interference is exactly the density fluctuation $\sigma_N^2$ above (Smoluchowski and Einstein; stated here, derived in SM19 (planned)).
+> Light scattered by the molecules in a dilute gas adds with *random* phases, so the scattered intensity is $\propto N$ and not $N^2$: that is the Poisson variance again, and it is the statistical-mechanics basis of Rayleigh scattering ([[CL07 Optical Properties of the Atmosphere]]).
+>
+> In a dense medium the scattering that remains after destructive interference is exactly the density fluctuation $\sigma_N^2$ above (Smoluchowski and Einstein; stated here, derived in SM19 (planned)).
 
 ## 4. Sums of random variables and the central limit theorem
 
@@ -220,7 +230,9 @@ $$\ln\tilde p_X(k)=N\ln\tilde p_1(k)\approx-Na|k|^\alpha\ \Rightarrow\ y=X/N^{1/
 > 1000 replicates for each $N$: the half-width of the middle 50 % of the sample mean is $0.6745/\sqrt N$ for Gaussian variables (from 0.67 at $N=1$ to 0.0067 at $N=10^4$) but stays at $1.0$ for Cauchy variables for **every** $N$ from 1 to 10 000. The fraction with $|\bar x|>10$ is 0.062, 0.069, 0.066, 0.067 for $N=1,10,100,10^4$; theory $1-\tfrac2\pi\arctan10=0.0635$.
 
 > [!connection] Heavy tails in physics (stated, not derived)
-> The gravitational force on a point from stars scattered at random is a Lévy variable with $\alpha=\tfrac32$ (the **Holtsmark distribution**, Chandrasekhar 1943): the force is dominated by the *nearest* star, not by the average over many. The same dominance of rare large events appears in avalanches, earthquake energies and sediment fluxes ([[LS24 Sediment Transport Mechanics]]).
+> The gravitational force on a point from stars scattered at random is a Lévy variable with $\alpha=\tfrac32$ (the **Holtsmark distribution**, Chandrasekhar 1943): the force is dominated by the *nearest* star, not by the average over many.
+>
+> The same dominance of rare large events appears in avalanches, earthquake energies and sediment fluxes ([[LS24 Sediment Transport Mechanics]]).
 
 ### 4.4 How fast, and how wrong: Berry–Esseen and Edgeworth
 The CLT is a limit; how good is it at finite $N$?
@@ -229,7 +241,9 @@ The CLT is a limit; how good is it at finite $N$?
 - The error is **$O(N^{-1/2})$** and is controlled by the *third* cumulant.
 - For fair coins $\rho/\sigma^3=1$: at $N=100$ the bound is $0.048$ and the true supremum is $0.040$ (half the largest atom of the discrete distribution, $\tfrac12P(n=50)$).
 
-**An asymptotic series (Edgeworth).** Now standardise to unit variance, $y=(X-N\kappa_1)/\sqrt{N\kappa_2}$ (§4.1 divided only by $\sqrt N$, so there $y$ had variance $\kappa_2$). Keep the next terms of $K_y(t)=\tfrac12t^2+\frac{\gamma_1t^3}{6\sqrt N}+\frac{\gamma_2t^4}{24N}+\cdots$ (with $\gamma_1=\kappa_3/\kappa_2^{3/2}$ the skewness and $\gamma_2=\kappa_4/\kappa_2^2$ the excess kurtosis of *one* variable) and invert term by term; $t^n\leftrightarrow(-\partial_y)^n$ acting on $\phi(y)$ gives the (probabilists') Hermite polynomials $He_n$ ([[Probabilists' Hermite Polynomials]]):
+**An asymptotic series (Edgeworth).** Now standardise to unit variance, $y=(X-N\kappa_1)/\sqrt{N\kappa_2}$ (§4.1 divided only by $\sqrt N$, so there $y$ had variance $\kappa_2$).
+
+Keep the next terms of $K_y(t)=\tfrac12t^2+\frac{\gamma_1t^3}{6\sqrt N}+\frac{\gamma_2t^4}{24N}+\cdots$ (with $\gamma_1=\kappa_3/\kappa_2^{3/2}$ the skewness and $\gamma_2=\kappa_4/\kappa_2^2$ the excess kurtosis of *one* variable) and invert term by term; $t^n\leftrightarrow(-\partial_y)^n$ acting on $\phi(y)$ gives the (probabilists') Hermite polynomials $He_n$ ([[Probabilists' Hermite Polynomials]]):
 $$p(y)=\phi(y)\Big[1+\frac{\gamma_1}{6\sqrt N}He_3(y)+\frac1N\Big(\frac{\gamma_2}{24}He_4(y)+\frac{\gamma_1^2}{72}He_6(y)\Big)+O(N^{-3/2})\Big],\qquad F(y)\simeq\Phi(y)-\frac{\gamma_1}{6\sqrt N}(y^2-1)\phi(y)+\dots$$
 So the skewness corrects the CLT at order $N^{-1/2}$ and the kurtosis and the squared skewness at order $N^{-1}$ (the pattern $N^{1-n/2}$ of §4.1).
 
@@ -255,7 +269,9 @@ So the skewness corrects the CLT at order $N^{-1/2}$ and the kurtosis and the sq
 ### 5.1 Sums of exponentials are dominated by one term
 Let $\mathcal S=\sum_{i=1}^{\mathcal N}\mathcal E_i$ with positive terms $\mathcal E_i\sim e^{N\varphi_i}$ and a number of terms $\mathcal N$ at most a power of $N$. Then $\mathcal E_{\max}\le\mathcal S\le\mathcal N\mathcal E_{\max}$, so
 $$\frac{\ln\mathcal E_{\max}}N\le\frac{\ln\mathcal S}N\le\frac{\ln\mathcal E_{\max}}N+\frac{\ln\mathcal N}N\ \Longrightarrow\ \lim_{N\to\infty}\frac{\ln\mathcal S}N=\varphi_{\max}$$
-because $\ln\mathcal N/N\to0$ ([[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=60|K §2.6, p.48]]). *The logarithm of the sum per particle equals that of the largest term.* This is the most-used inequality of Part II (it is why $\ln\Omega$ and $\ln\Omega_{\text{shell}}$ agree, SM02, and why the canonical and microcanonical ensembles give the same thermodynamics, SM03).
+because $\ln\mathcal N/N\to0$ ([[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=60|K §2.6, p.48]]).
+
+*The logarithm of the sum per particle equals that of the largest term.* This is the most-used inequality of Part II (it is why $\ln\Omega$ and $\ln\Omega_{\text{shell}}$ agree, SM02, and why the canonical and microcanonical ensembles give the same thermodynamics, SM03).
 
 > [!example] $\sum_k\binom Nk=2^N$ (exact check)
 > The largest term is $\binom N{N/2}\approx2^N\sqrt{2/(\pi N)}$; the sum has $N+1$ terms. $\ln\big(\text{sum}/\text{largest}\big)=\tfrac12\ln(\pi N/2)\sim\tfrac12\ln N$ is **tiny against $N\ln2$**: the middle term carries all of $\ln2^N$ to relative accuracy $\tfrac{\ln N}{2N\ln2}$.
@@ -269,7 +285,13 @@ $$\mathcal I\approx e^{N\varphi(x^*)}\int\mathrm dx\,e^{-\frac N2|\varphi''(x^*)
 
 ### 5.3 Stirling's formula in three lines
 > [!derivation] Derivation · $N!$ from the Gamma function
-> From $\int_0^\infty\mathrm dx\,e^{-\lambda x}=1/\lambda$, differentiating $N$ times in $\lambda$ gives $\int_0^\infty x^Ne^{-\lambda x}\,\mathrm dx=N!/\lambda^{N+1}$; set $\lambda=1$ and treat $N$ as continuous ($N!=\Gamma(N+1)$):
+> From $\int_0^\infty\mathrm dx\,e^{-\lambda x}=1/\lambda$, differentiating $N$ times in $\lambda$ gives
+>
+> $$
+> \int_0^\infty x^Ne^{-\lambda x}\,\mathrm dx=N!/\lambda^{N+1};
+> $$
+>
+> set $\lambda=1$ and treat $N$ as continuous ($N!=\Gamma(N+1)$):
 > $$N!=\int_0^\infty\mathrm dx\,e^{N\varphi(x)},\qquad N\varphi(x)=N\ln x-x\quad(\text{so }\varphi=\ln x-x/N).$$
 > The exponent is stationary at $x^*=N$ with $N\varphi(x^*)=N\ln N-N$ and second derivative $-1/N$, so the Gaussian integral gives $\sqrt{2\pi N}$:
 > $$\boxed{\ N!\approx N^Ne^{-N}\sqrt{2\pi N}\ ,\qquad\ln N!=N\ln N-N+\tfrac12\ln(2\pi N)+\frac1{12N}-\dots\ }$$
@@ -367,7 +389,11 @@ $$P(\hat p\approx q)\asymp e^{-N\,D(q\|p)}\qquad(D\text{ the relative entropy of
 ## 7. Information, entropy and the Boltzmann factor in embryo
 
 ### 7.1 Typical messages and the multinomial
-A source emits $N$ symbols, each one of $M$ values with probabilities $p_i$. A long message contains about $N_i=Np_i$ symbols of type $i$ (the fluctuation of $N_i$ is $\sim\sqrt N$; [[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=62|K §2.7, p.50]]). The number of distinct such messages is the **multinomial coefficient** ([[Multinomial Coefficient]])
+A source emits $N$ symbols, each one of $M$ values with probabilities $p_i$.
+
+A long message contains about $N_i=Np_i$ symbols of type $i$ (the fluctuation of $N_i$ is $\sim\sqrt N$; [[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=62|K §2.7, p.50]]).
+
+The number of distinct such messages is the **multinomial coefficient** ([[Multinomial Coefficient]])
 $$g=\frac{N!}{\prod_iN_i!}\ \Longrightarrow\ \ln g\approx-N\sum_ip_i\ln p_i\qquad(\text{Stirling}),$$
 because $\sum_iN_i=N$ makes the linear terms cancel. Another way to the same result: $1=(\sum p_i)^N=\sum_{\{N_i\}}\frac{N!}{\prod N_i!}\prod p_i^{N_i}\approx g\prod_ip_i^{Np_i}$ by §5.1 (one term dominates), so $\ln g=-N\sum p_i\ln p_i$ again.
 
@@ -411,7 +437,9 @@ $$
 - The second derivative $-1/p_i<0$ shows that the stationary point is a **maximum**.
 
 > [!example] Two levels with a known mean (recomputed)
-> Energies $0$ and $\varepsilon$, with $\langle E\rangle=0.2\,\varepsilon$ known. Then $p_1=0.2$ and $e^{-\beta\varepsilon}=p_1/p_0=0.25$, i.e. $\beta\varepsilon=\ln4=1.386$, $k_BT=0.721\,\varepsilon$ ✓: **temperature is the Lagrange multiplier that enforces the energy constraint** (compare the two-level system in [[TH06 From Kinetic Theory to Statistical Mechanics]] §6).
+> Energies $0$ and $\varepsilon$, with $\langle E\rangle=0.2\,\varepsilon$ known.
+>
+> Then $p_1=0.2$ and $e^{-\beta\varepsilon}=p_1/p_0=0.25$, i.e. $\beta\varepsilon=\ln4=1.386$, $k_BT=0.721\,\varepsilon$ ✓: **temperature is the Lagrange multiplier that enforces the energy constraint** (compare the two-level system in [[TH06 From Kinetic Theory to Statistical Mechanics]] §6).
 
 ### 7.5 Joint entropy, mutual information and subadditivity
 For two variables with joint law $p(x,y)$: $S(X,Y)=-\sum p\ln p(x,y)$ and the **chain rule** $S(X,Y)=S(X)+S(Y|X)$, $S(Y|X)=-\sum p(x,y)\ln p(y|x)$. The **mutual information**

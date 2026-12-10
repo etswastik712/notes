@@ -140,8 +140,21 @@ Raw moments $E[X^k]$ and central moments $\mu_k=E[(X-\mu)^k]=\sum_{j=0}^k\binom 
 > 5. **Continuity (stated):** if $M_{X_n}(t)\to M_X(t)$ for $|t|<h$ then $X_n\to X$ in distribution.
 
 > [!derivation] Derivation · Proofs of 1–3
-> 1. Expand $e^{tX}=\sum_k\tfrac{t^k}{k!}X^k$ and take expectations term by term: $M_X(t)=\sum_k\tfrac{t^k}{k!}E[X^k]$; the coefficient of $t^k/k!$ is $E[X^k]$, so the $k$-th derivative at 0 is $E[X^k]$.
-> 2. $E[e^{t(aX+b)}]=e^{bt}E[e^{(at)X}]=e^{bt}M_X(at)$.
+> 1. Expand $e^{tX}=\sum_k\tfrac{t^k}{k!}X^k$ and take expectations term by term:
+>
+> $$
+> M_X(t)=\sum_k\tfrac{t^k}{k!}E[X^k];
+> $$
+>
+> the coefficient of $t^k/k!$ is $E[X^k]$, so the $k$-th derivative at 0 is $E[X^k]$.
+> 2.
+>
+> $$
+> \begin{aligned}
+> E[e^{t(aX+b)}]&=e^{bt}E[e^{(at)X}]\\
+> &=e^{bt}M_X(at)
+> \end{aligned}.
+> $$
 > 3. $E[e^{t\sum X_i}]=E[\prod e^{tX_i}]=\prod E[e^{tX_i}]$, since for independent variables the expectation of a product is the product of expectations (PR04 §6).
 
 ## 3. First-principles MGFs #quiz/pr-hw4
@@ -150,25 +163,48 @@ Raw moments $E[X^k]$ and central moments $\mu_k=E[(X-\mu)^k]=\sum_{j=0}^k\binom 
 Write $q=1-p$.
 
 > [!derivation] Derivation · Bernoulli, binomial
-> **Bernoulli$(p)$:** $M(t)=e^{t\cdot0}q+e^{t\cdot1}p=q+pe^t$.
+> **Bernoulli$(p)$:**
+>
+> $$
+> \begin{aligned}
+> M(t)&=e^{t\cdot0}q+e^{t\cdot1}p\\
+> &=q+pe^t
+> \end{aligned}.
+> $$
 > **Binomial$(n,p)$:** $M(t)=\sum_{k=0}^ne^{tk}\binom nkp^kq^{n-k}=\sum_k\binom nk(pe^t)^kq^{n-k}=(q+pe^t)^n$ (binomial theorem).
 > *Moments:* $M'(t)=npe^t(q+pe^t)^{n-1}\Rightarrow E[X]=np$; $M''(0)=n(n-1)p^2+np\Rightarrow\mathrm{Var}=np(1-p)$ (agrees with PR04).
 
 > [!derivation] Derivation · Poisson$(\lambda)$
 > $M(t)=\sum_{k\ge0}e^{tk}e^{-\lambda}\dfrac{\lambda^k}{k!}=e^{-\lambda}\sum_k\dfrac{(\lambda e^t)^k}{k!}=e^{-\lambda}e^{\lambda e^t}=\exp\big(\lambda(e^t-1)\big)$ for all $t$.
-> $M'=\lambda e^tM\Rightarrow E[X]=\lambda$; $M''(0)=\lambda^2+\lambda$; $M'''(0)=\lambda^3+3\lambda^2+\lambda$ (matches the recursion of PR04 §4: $E[X^3]=22$ for $\lambda=2$).
+> $$
+> M'=\lambda e^tM\Rightarrow E[X]=\lambda;
+> $$
+>
+> $M''(0)=\lambda^2+\lambda$; $M'''(0)=\lambda^3+3\lambda^2+\lambda$ (matches the recursion of PR04 §4: $E[X^3]=22$ for $\lambda=2$).
 
 > [!derivation] Derivation · Geometric$(p)$ and negative binomial$(r,p)$ (trials)
 > **1.** $M(t)=\sum_{n\ge1}e^{tn}q^{n-1}p=pe^t\sum_{n\ge0}(qe^t)^n=\dfrac{pe^t}{1-qe^t}$ for $qe^t<1$, i.e. $t<-\ln q$. Then $M'(0)=\tfrac1p$ and $M''(0)-M'(0)^2=\tfrac{1-p}{p^2}$.
 >
-> **2.** Since NegBin$(r,p)$ is a sum of $r$ independent geometrics, $M(t)=\Big(\dfrac{pe^t}{1-qe^t}\Big)^r$, mean $r/p$, variance $r(1-p)/p^2$ (PR04).
+> **2.** Since NegBin$(r,p)$ is a sum of $r$ independent geometrics,
+>
+> $$
+> M(t)=\Big(\dfrac{pe^t}{1-qe^t}\Big)^r,
+> $$
+>
+> mean $r/p$, variance $r(1-p)/p^2$ (PR04).
 
 > [!derivation] Derivation · Uniform, exponential
 > **Uniform$(a,b)$:** $M(t)=\int_a^b\dfrac{e^{tx}}{b-a}\mathrm dx=\dfrac{e^{tb}-e^{ta}}{t(b-a)}$ ($t\ne0$, $M(0)=1$); for $U(0,1)$, $M(t)=\tfrac{e^t-1}t=\sum_k\tfrac{t^k}{(k+1)!}$ so $E[X^k]=\tfrac1{k+1}$.
 > **Exponential$(\lambda)$:** $M(t)=\lambda\int_0^\infty e^{-(\lambda-t)x}\mathrm dx=\dfrac\lambda{\lambda-t}$ for $t<\lambda$; expanding, $\sum_k(t/\lambda)^k$, so $E[X^k]=k!/\lambda^k$.
 
 > [!derivation] Derivation · Standard normal and $N(\mu,\sigma^2)$
-> **1.** $M_Z(t)=\dfrac1{\sqrt{2\pi}}\displaystyle\int e^{tx}e^{-x^2/2}\mathrm dx$. Complete the square, $x^2-2tx=(x-t)^2-t^2$:
+> **1.**
+>
+> $$
+> M_Z(t)=\dfrac1{\sqrt{2\pi}}\displaystyle\int e^{tx}e^{-x^2/2}\mathrm dx.
+> $$
+>
+> Complete the square, $x^2-2tx=(x-t)^2-t^2$:
 > $$M_Z(t)=e^{t^2/2}\cdot\frac1{\sqrt{2\pi}}\int e^{-(x-t)^2/2}\mathrm dx=e^{t^2/2},$$
 > since the last integral is the total mass of an $N(t,1)$ density.
 >
@@ -424,20 +460,71 @@ Write $q=1-p$.
 > $|E(XY)|\le\sqrt{E(X^2)E(Y^2)}$.
 
 > [!proof] Proof · Cauchy–Schwarz for random variables (Week 6 p.1)
-> **Proof 1** (discriminant): $E\big((X+tY)^2\big)\ge0$ for all $t$, i.e. $t^2E(Y^2)+2tE(XY)+E(X^2)\ge0$. If $E(Y^2)=0$, the linear function $E(X^2)+2tE(XY)\ge0$ for all $t$ forces $E(XY)=0$. Otherwise complete the square: $\big(t\sqrt{E(Y^2)}+\frac{E(XY)}{\sqrt{E(Y^2)}}\big)^2+E(X^2)-\frac{E(XY)^2}{E(Y^2)}\ge0$, so $E(X^2)-\frac{E(XY)^2}{E(Y^2)}\ge0$.
+> **Proof 1** (discriminant): $E\big((X+tY)^2\big)\ge0$ for all $t$, i.e. $t^2E(Y^2)+2tE(XY)+E(X^2)\ge0$. If $E(Y^2)=0$, the linear function $E(X^2)+2tE(XY)\ge0$ for all $t$ forces $E(XY)=0$.
+>
+> Otherwise complete the square: $\big(t\sqrt{E(Y^2)}+\frac{E(XY)}{\sqrt{E(Y^2)}}\big)^2+E(X^2)-\frac{E(XY)^2}{E(Y^2)}\ge0$, so $E(X^2)-\frac{E(XY)^2}{E(Y^2)}\ge0$.
 > **Proof 2** (via covariance): $|E(XY)|=|\mathrm{Cov}(X,Y)+E(X)E(Y)|\le|E(X)||E(Y)|+\sqrt{\mathrm{Var}X\,\mathrm{Var}Y}$ (using $|\mathrm{Cov}|\le\sqrt{\mathrm{Var}\,\mathrm{Var}}$), which is the dot product of $(|E X|,\sqrt{\mathrm{Var}X})$ and $(|EY|,\sqrt{\mathrm{Var}Y})$, hence $\le\sqrt{(E X)^2+\mathrm{Var}X}\sqrt{(EY)^2+\mathrm{Var}Y}=\sqrt{E(X^2)E(Y^2)}$ by the vector Cauchy–Schwarz inequality.
 > **Application** (pp.1–2): if $X_1,X_2$ have MGFs finite for $|t|<2\varepsilon$, then the joint MGF $M_{\vec X}(t_1,t_2)=E\big(e^{t_1X_1}e^{t_2X_2}\big)\le\sqrt{M_{X_1}(2t_1)M_{X_2}(2t_2)}$ is finite for $|t_1|,|t_2|<\varepsilon$.
 
-> [!key] Jensen (Week 6 p.2)
-> If $g''\ge0$ (convex), $E(g(X))\ge g(E(X))$. **Proof:** the graph lies above its tangent at $\mu=E(X)$: $g(x)\ge g(\mu)+g'(\mu)(x-\mu)$; take expectations (if $Y\ge X$ then $E Y\ge E X$): $E g(X)\ge g(\mu)+g'(\mu)\cdot0$. Example $g(x)=x^2$: $E(X^2)-(EX)^2=\mathrm{Var}X\ge0$.
-> - **Markov's proof in the lecture:** reduce to $a=1$ via $X/a$; $Y=\mathbf 1\{X\ge1\}\le X$, so $P(X\ge1)=E(Y)\le E(X)$.
-> - **Chebyshev** (p.3) in the form $P\big(|\tfrac{X-\mu}\sigma|\ge a\big)\le\tfrac1{a^2}$: Markov on $Y=(X-\mu)^2/\sigma^2$, $E(Y)=1$.
-> - **WLLN** (pp.3–4): $\mathrm{Var}\bar X_n=\sigma^2/n$, so $P(|\bar X_n-\mu|\ge\varepsilon)\le\sigma^2/n\varepsilon^2\to0$ by the sandwich theorem: $\bar X_n\to\mu$ **in probability**.
-> - **Strong law** (p.4, without proof): $\bar X_n\to\mu$ **with probability 1**: $\lim_n\bar X_n(x)=\mu$ for all outcomes $x$ outside a set $B$ with $P(B)=0$.
+> [!theorem] Jensen's inequality (Week 6 p.2)
+> Suppose $X$ is integrable, takes values in an interval, and $\mu=E[X]$ lies in its interior. For a differentiable convex $g$ on the interval with $E[|g(X)|]<\infty$, $E[g(X)]\ge g(E[X])$.
+
+> [!proof]+ Average the tangent line at the mean
+> **1. Place the tangent below the graph.** Convexity makes $g'$ nondecreasing. By the mean value theorem, $g(x)-g(\mu)=g'(c)(x-\mu)$ for some $c$ between $x$ and $\mu$. If $x>\mu$, then $g'(c)\ge g'(\mu)$. If $x<\mu$, the derivative inequality reverses, but multiplication by $x-\mu<0$ reverses it back. Thus in both cases
+> $$
+> g(x)-g(\mu)\ge g'(\mu)(x-\mu).
+> $$
+> **2. Substitute the random outcome and average.** Expectation preserves an almost-sure inequality. Constants come outside and the deviation about the mean has expectation zero:
+> $$
+> \begin{aligned}
+> E[g(X)]&\ge E[g(\mu)+g'(\mu)(X-\mu)]\\
+> &=g(\mu)+g'(\mu)(E[X]-\mu)\\
+> &=g(\mu)=g(E[X]).
+> \end{aligned}
+> $$
+
+> [!example] Squaring a random variable
+> For $g(x)=x^2$ and $E[X^2]<\infty$, the vertical gap has a familiar interpretation:
+> $$
+> E[(X-\mu)^2]=E[X^2]-2\mu E[X]+\mu^2=E[X^2]-\mu^2=\operatorname{Var}(X)\ge0.
+> $$
+> Here equality requires $X=\mu$ almost surely. For an affine $g$, the graph equals its tangent everywhere and Jensen gives equality for every integrable $X$.
+
+> [!derivation]+ From an indicator to the weak law (Week 6 pp. 2–4)
+> **Markov.** For $X\ge0$ and $a>0$, $\mathbf1_{\{X\ge a\}}\le X/a$ pointwise. On the event the right-hand side is at least one, and off it the indicator vanishes. Average both sides to obtain $P(X\ge a)\le E[X]/a$.
+>
+> **Chebyshev.** Assume $0<\sigma^2=\operatorname{Var}(X)<\infty$. For $a>0$ apply Markov to the nonnegative $Y=(X-\mu)^2/\sigma^2$, whose mean is one:
+> $$
+> P\!\left(\left|\frac{X-\mu}{\sigma}\right|\ge a\right)
+> =P(Y\ge a^2)\le\frac{E[Y]}{a^2}=\frac1{a^2}.
+> $$
+> **Weak law.** For independent identically distributed $X_i$ with that mean and variance, set $\bar X_n=n^{-1}\sum_iX_i$. Independence removes the covariance terms:
+> $$
+> \begin{aligned}
+> E[\bar X_n]&=\mu,\quad
+> \operatorname{Var}(\bar X_n)=\frac1{n^2}\sum_{i=1}^n\operatorname{Var}(X_i)
+> =\frac{n\sigma^2}{n^2}=\frac{\sigma^2}{n},\\
+> 0&\le P(|\bar X_n-\mu|\ge\varepsilon)
+> \le\frac{\sigma^2}{n\varepsilon^2}\longrightarrow0\quad(\varepsilon>0).
+> \end{aligned}
+> $$
+> This last limit is the definition of convergence in probability.
+
+> [!theorem] Strong law (Week 6 p. 4, stated in lecture)
+> For i.i.d. integrable variables the sample mean converges almost surely: $P(\{\omega:\lim_n\bar X_n(\omega)=\mu\})=1$. The exceptional set has probability zero. The lecture states this stronger result without proof.
 
 > [!proof] Proof · The lecture's proof of the CLT (Week 7 pp.1–3)
 > **Lemma** (proof skipped): if $M_{Z_n}(t)\to M_Z(t)$ for all $t$, then $F_{Z_n}(x)\to F_Z(x)$ at every continuity point of $F_Z$.
-> WLOG $\mu=0$, $\sigma=1$ (replace $X_i$ by $(X_i-\mu)/\sigma$). Then $\frac{\bar X_n-\mu}{\sigma/\sqrt n}=\frac1{\sqrt n}\sum X_i$ and its MGF is $M(t/\sqrt n)^n$. Let $L(t)=\ln M(t)$: $L(0)=0$, $L'(0)=M'(0)/M(0)=0$, $L''(0)=\frac{M''(0)}{M(0)}-\frac{M'(0)^2}{M(0)^2}=1$. It suffices that $nL(t/\sqrt n)\to t^2/2$. With $y=1/\sqrt n$, two applications of l'Hôpital ($0/0$ each time, since $L(0)=L'(0)=0$):
+> WLOG $\mu=0$, $\sigma=1$ (replace $X_i$ by $(X_i-\mu)/\sigma$). Then $\frac{\bar X_n-\mu}{\sigma/\sqrt n}=\frac1{\sqrt n}\sum X_i$ and its MGF is $M(t/\sqrt n)^n$. Let $L(t)=\ln M(t)$: $L(0)=0$,
+>
+> $$
+> \begin{aligned}
+> L'(0)&=M'(0)/M(0)\\
+> &=0
+> \end{aligned},
+> $$
+>
+> $L''(0)=\frac{M''(0)}{M(0)}-\frac{M'(0)^2}{M(0)^2}=1$. It suffices that $nL(t/\sqrt n)\to t^2/2$. With $y=1/\sqrt n$, two applications of l'Hôpital ($0/0$ each time, since $L(0)=L'(0)=0$):
 > $$
 > \begin{aligned}
 > \lim_{y\to0}\frac{L(ty)}{y^2}&=\lim_{y\to0}\frac{tL'(ty)}{2y}\\
@@ -449,7 +536,11 @@ Write $q=1-p$.
 > **Corollary:** for large $n$, $\bar X_n$ is approximately $N(\mu,\sigma^2/n)$ — "we don't make a precise assertion".
 
 > [!example] The two lecture examples, with the exact answers
-> **Ex 1.** A fair die is rolled 10 times: $P(30\le\text{sum}\le40)$. $E(X_i)=\tfrac72$, $E(X_i^2)=\tfrac{91}6$, $\mathrm{Var}(X_i)=\tfrac{35}{12}$. With the continuity correction, $P(29.5\le X\le40.5)=P\big(2.95\le\tfrac{\sum X_i}{10}\le4.05\big)=2\Phi\Big(\dfrac{0.55}{\sqrt{35/120}}\Big)-1=2\Phi(1.018)-1=\mathbf{0.6915}$. **Exact** (convolution of 10 dice): **0.6870**; without the continuity correction the CLT gives 0.6455.
+> **Ex 1.** A fair die is rolled 10 times: $P(30\le\text{sum}\le40)$. $E(X_i)=\tfrac72$, $E(X_i^2)=\tfrac{91}6$, $\mathrm{Var}(X_i)=\tfrac{35}{12}$.
+>
+> With the continuity correction, $P(29.5\le X\le40.5)=P\big(2.95\le\tfrac{\sum X_i}{10}\le4.05\big)=2\Phi\Big(\dfrac{0.55}{\sqrt{35/120}}\Big)-1=2\Phi(1.018)-1=\mathbf{0.6915}$.
+>
+> **Exact** (convolution of 10 dice): **0.6870**; without the continuity correction the CLT gives 0.6455.
 > **Ex 2.** $X_1,\dots,X_{10}$ iid U(0,1):
 >
 > $$

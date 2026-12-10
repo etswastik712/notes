@@ -131,7 +131,9 @@ Slide 9 states the rule for **exploitative competition** (Tilman 1982):
 > - Everyone else, however fast they ate at the start, leaves hungry.
 
 > [!connection] Same idea, other places
-> The $R^*$ rule is Gause's principle with a mechanism. It is also why the *carrying capacity* of the environment for each species is tied to its resource requirement ([[Carrying Capacity]]), and why in lakes the species that wins at low phosphorus is not the one that wins at high ([[Nutrient Limitation]], [[EE06 Eutrophication and Alternative Stable States]]).
+> The $R^*$ rule is Gause's principle with a mechanism.
+>
+> It is also why the *carrying capacity* of the environment for each species is tied to its resource requirement ([[Carrying Capacity]]), and why in lakes the species that wins at low phosphorus is not the one that wins at high ([[Nutrient Limitation]], [[EE06 Eutrophication and Alternative Stable States]]).
 
 ## 4. The Lotka-Volterra competition model
 <span class="scope-taught">taught</span> *[[04-Competition_25-Aug_2026.pdf#page=10|slides 10–12]] · Molles §13.3*
@@ -187,7 +189,11 @@ $$
 > - It gets in only if the resident has kept *itself* down, at $K$, below the level that would block the invader.
 
 > [!example] Worked example 2: a coexistence equilibrium, and an unstable one
-> **Panel C:** $\alpha_{12}=0.5$, $\alpha_{21}=0.6$. The conditions $\alpha_{12}<K_1/K_2=1.25$ and $\alpha_{21}<K_2/K_1=0.8$ hold. Solve the isocline pair: $N_1^*=\dfrac{K_1-\alpha_{12}K_2}{1-\alpha_{12}\alpha_{21}}=\dfrac{100-40}{0.70}=85.7$, $N_2^*=\dfrac{K_2-\alpha_{21}K_1}{1-\alpha_{12}\alpha_{21}}=\dfrac{80-60}{0.70}=28.6$. Check: $100-0.5(28.6)=85.7$ ✓. Each species is *below* its own carrying capacity (85.7 against 100; 28.6 against 80) because of the other.
+> **Panel C:** $\alpha_{12}=0.5$, $\alpha_{21}=0.6$. The conditions $\alpha_{12}<K_1/K_2=1.25$ and $\alpha_{21}<K_2/K_1=0.8$ hold.
+>
+> Solve the isocline pair: $N_1^*=\dfrac{K_1-\alpha_{12}K_2}{1-\alpha_{12}\alpha_{21}}=\dfrac{100-40}{0.70}=85.7$, $N_2^*=\dfrac{K_2-\alpha_{21}K_1}{1-\alpha_{12}\alpha_{21}}=\dfrac{80-60}{0.70}=28.6$. Check: $100-0.5(28.6)=85.7$ ✓.
+>
+> Each species is *below* its own carrying capacity (85.7 against 100; 28.6 against 80) because of the other.
 > **Panel D:** $\alpha_{12}=\alpha_{21}=1.5$: the interior point $(16,56)$ is a **saddle**; trajectories are drawn toward one axis or the other, depending on which species starts relatively more abundant (a **priority effect**). Both single-species states $(100,0)$ and $(0,80)$ are stable.
 
 > [!derivation] Derivation · Stability of the coexistence point
@@ -218,7 +224,9 @@ $$
 ## 5. Super-competitors: invasive species
 <span class="scope-taught">taught</span> *[[04-Competition_25-Aug_2026.pdf#page=13|slides 13–17]]* · <span class="scope-extra-book">extra · book</span> *Sakai et al. 2001*
 
-Slide 13 turns from the lab to the real world: **invasive species** as "the case of the super-competitors" (a short film on the threat). In the L-V language, an invader that arrives without its natural enemies and with a high resource-use efficiency has a large $\alpha_{\text{invader}\to\text{native}}$ and a small $\alpha_{\text{native}\to\text{invader}}$: the model's species-1-wins region ([[Invasive Species]]).
+Slide 13 turns from the lab to the real world: **invasive species** as "the case of the super-competitors" (a short film on the threat).
+
+In the L-V language, an invader that arrives without its natural enemies and with a high resource-use efficiency has a large $\alpha_{\text{invader}\to\text{native}}$ and a small $\alpha_{\text{native}\to\text{invader}}$: the model's species-1-wins region ([[Invasive Species]]).
 
 > [!example] Worked example 3: Kerala after the floods (slide 14)
 > - The **2018 and 2019 floods in Kerala** carried aquaculture and aquarium fishes into open waters: the **arapaima** (*Arapaima gigas*, can reach 200 kg) and the **alligator gar** (can reach 137 kg, caught from the Kurumali River).
@@ -249,7 +257,9 @@ Slide 13 turns from the lab to the real world: **invasive species** as "the case
 Slide 18 states the puzzle: despite the glaring examples of invaders, "in nature **lots of species with similar niches do seem to coexist**. How is that possible?" Before answering, the slide asks: *what is a niche?*
 
 ### 6.1 The niche
-Slide 19: **the ecological niche is an $n$-dimensional hypervolume** ([[Ecological Niche]]). The three examples (taken from Begon and Townsend, the same chapter as the EE02 temperature self-study) have one, two and three axes: (a) the range of **temperature** at which Alpine plant species achieve net photosynthesis at low light; (b) for the sand shrimp *Crangon septemspinosa*, the fate of egg-bearing females over **temperature and salinity**; (c) a diagrammatic niche for an aquatic organism as a volume defined by **temperature, pH and food availability**.
+Slide 19: **the ecological niche is an $n$-dimensional hypervolume** ([[Ecological Niche]]).
+
+The three examples (taken from Begon and Townsend, the same chapter as the EE02 temperature self-study) have one, two and three axes: (a) the range of **temperature** at which Alpine plant species achieve net photosynthesis at low light; (b) for the sand shrimp *Crangon septemspinosa*, the fate of egg-bearing females over **temperature and salinity**; (c) a diagrammatic niche for an aquatic organism as a volume defined by **temperature, pH and food availability**.
 
 Two meanings (slides 20–21; after Schoener, *Ecological Niche*):
 
@@ -281,9 +291,13 @@ Slide 24–25: **coexistence is possible if there is a separation (partitioning)
 - The slide asks "why such a distribution?": the answer is an interplay of the **physical limits** on one species (above) and **competition** with it (below).
 - The niche a species *occupies* (realised) is narrower than the one it *could* occupy (fundamental).
 
-**Spiny mice (slide 28).** The two species coexist in the deserts of Israel and overlap in habitat (rocky areas), food (they prefer arthropods) and reproductive season. When the common spiny mouse was **experimentally removed**, the golden spiny mouse **became nocturnal** (Shkolnik 1971; Kronfeld-Schor and Dayan 1999): evidence that the diurnal habit is a *consequence* of competition, i.e. the temporal separation was *induced*.
+**Spiny mice (slide 28).** The two species coexist in the deserts of Israel and overlap in habitat (rocky areas), food (they prefer arthropods) and reproductive season.
 
-**Character displacement (slide 29).** "The phenomenon by which character traits of two or more closely related species differ **more when they occur together** than when they occur in different geographical areas" ([[Character Displacement]]). The slide's figure shows beak-depth distributions of Galápagos ground finches (*Geospiza fuliginosa*, *G. fortis*, *G. magnirostris*) on several islands (Pinta and Marchena; Floreana and San Cristóbal; Daphne; Los Hermanos): the distribution on an island depends on which other species are present.
+When the common spiny mouse was **experimentally removed**, the golden spiny mouse **became nocturnal** (Shkolnik 1971; Kronfeld-Schor and Dayan 1999): evidence that the diurnal habit is a *consequence* of competition, i.e. the temporal separation was *induced*.
+
+**Character displacement (slide 29).** "The phenomenon by which character traits of two or more closely related species differ **more when they occur together** than when they occur in different geographical areas" ([[Character Displacement]]).
+
+The slide's figure shows beak-depth distributions of Galápagos ground finches (*Geospiza fuliginosa*, *G. fortis*, *G. magnirostris*) on several islands (Pinta and Marchena; Floreana and San Cristóbal; Daphne; Los Hermanos): the distribution on an island depends on which other species are present.
 
 ![[04-Competition_25-Aug_2026.pdf#page=29&height=360]]
 *Slide 29: beak depth of Galápagos ground finches on different islands.*
@@ -349,7 +363,9 @@ Slide 30 reproduces the table of **Thomas Park (1954, 1962)**: *Tribolium confus
 > **Other subjects:** [[Fixed Points and Linear Stability]] (2-D stability) · [[Jensen Inequality]] (fluctuating environments can favour coexistence) · [[Evolution of Earth and Life - Course Map]] (character displacement and speciation) · [[Bistability and Tipping Points]] (the priority effect of panel D is bistability)
 
 > [!connection] Bistability in disguise
-> Panel D of Fig. EE4.2 has two stable states (species 1 alone, species 2 alone) separated by a saddle: the same structure as the two climates of [[CL04 Feedback and Multiple Steady States]] and the two lake states of EE06. Which state a system ends up in then depends on its **history** (the initial ratio), the signature of a priority effect.
+> Panel D of Fig. EE4.2 has two stable states (species 1 alone, species 2 alone) separated by a saddle: the same structure as the two climates of [[CL04 Feedback and Multiple Steady States]] and the two lake states of EE06.
+>
+> Which state a system ends up in then depends on its **history** (the initial ratio), the signature of a priority effect.
 
 ## Summary
 > [!summary] Cheat-sheet

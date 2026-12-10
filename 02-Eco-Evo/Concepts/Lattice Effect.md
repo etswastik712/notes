@@ -16,7 +16,9 @@ tags: [subject/eco-evo, type/concept, taught, extra/book, src/slides, src/paper,
 > 🟢 **taught:** Henson et al. (2001) and the slide 'Why does integerisation kill chaos?' ([[04_PopDyn_Chaos_18Aug_2026.pdf#page=32|slide 32]])  ·  🟡 **extra · book:** Dey and Joshi, 'Chaos in ecological systems: fact or artifact?' (detailed reading)
 
 > [!definition] Definition
-> If a deterministic map is bounded above and restricted to integer values, its state set is finite, so any trajectory must revisit a state and is then periodic (pigeonhole principle). **Chaos is replaced by limit cycles (possibly of long period) or extinction.** The lattice effect explains the lack of deterministic chaos in real populations; it does *not* exclude long-period cycles (slide).
+> If a deterministic map is bounded above and restricted to integer values, its state set is finite, so any trajectory must revisit a state and is then periodic (pigeonhole principle).
+>
+> **Chaos is replaced by limit cycles (possibly of long period) or extinction.** The lattice effect explains the lack of deterministic chaos in real populations; it does *not* exclude long-period cycles (slide).
 
 > [!intuition] In one picture
 > You cannot have 3.7 wolves. Force a chaotic map onto whole numbers and only finitely many states exist, so the trajectory must eventually repeat itself.

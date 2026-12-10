@@ -100,15 +100,40 @@ flowchart LR
 > [!proposition] Gronwall's inequality and uniqueness
 > If $u\ge0$ is continuous on $[0,T]$ and $u(t)\le C+L\int_0^tu$, then $u(t)\le Ce^{Lt}$.
 
-> [!proof] Proof · Gronwall's inequality and uniqueness
-> Put $w(t)=C+L\int_0^tu$. Then $w'=Lu\le Lw$, so $(e^{-Lt}w)'\le0$ and $w(t)\le w(0)e^{Lt}=Ce^{Lt}$; and $u\le w$. $\square$
+> [!proof]+ Gronwall's inequality by an integrating factor
+> **1. Replace the upper bound by a differentiable function.** Suppose $u(t)\ge0$ is continuous and $u(t)\le C+L\int_0^t u(s)\,ds$ for $t\ge0$, with $C,L\ge0$. Name the right-hand side $w(t)$. The fundamental theorem of calculus and the assumed inequality give
+> $$
+> w(0)=C,\qquad w'(t)=Lu(t)\le Lw(t).
+> $$
+> **2. Find a quantity whose derivative has one sign.** Differentiate $e^{-Lt}w(t)$ by the product rule. The term from differentiating the exponential cancels the upper bound for $w'$:
+> $$
+> (e^{-Lt}w(t))'=e^{-Lt}[w'(t)-Lw(t)]\le0 .
+> $$
+> **3. Integrate between the actual endpoints.** Since the derivative is nonpositive,
+> $$
+> e^{-Lt}w(t)-w(0)=\int_0^t(e^{-Ls}w(s))'\,ds\le0
+> \quad\Longrightarrow\quad
+> 0\le u(t)\le w(t)\le Ce^{Lt}.
+> $$
+
+> [!corollary] Uniqueness of integral curves
+> Let $V$ be locally Lipschitz and let $x,y:J\to U$ solve $\dot x=V(x)$ on the same interval with $x(t_0)=y(t_0)$. Then $x=y$ throughout $J$.
+
+> [!proof]+ Turn a difference of solutions into the hypothesis
+> Choose a short interval on which both curves lie in one Lipschitz neighbourhood, with constant $L$. Integrating each ODE from $t_0$, subtracting, then using the triangle and Lipschitz inequalities gives, for $t\ge t_0$,
+> $$
+> \begin{aligned}
+> x(t)-y(t)&=\underbrace{x(t_0)-y(t_0)}_{0}
+> +\int_{t_0}^t [V(x(s))-V(y(s))]\,ds,\\
+> |x(t)-y(t)|&\le\int_{t_0}^t |V(x(s))-V(y(s))|\,ds
+> \le L\int_{t_0}^t |x(s)-y(s)|\,ds .
+> \end{aligned}
+> $$
+> Gronwall with $C=0$ forces the nonnegative left-hand side to be zero. For $t<t_0$, use reverse time and the vector field $-V$, which has the same Lipschitz constant.
 >
-> - **Corollary (uniqueness).** If $x,y:J\to U$ are two solutions of $x'=V(x)$ with $V$ locally Lipschitz and $x(t_0)=y(t_0)$, then $x=y$ on all of $J$.
-> - *Proof.* On a compact subinterval where both stay in a compact set $K$ on which $V$ is $L$-Lipschitz, $u=|x-y|$ satisfies $u(t)\le L\int_{t_0}^tu$, so $u\equiv0$ near $t_0$ (Gronwall with $C=0$).
-> - The set $\{t:x(t)=y(t)\}$ is therefore closed (continuity) and open (the argument at each of its points), nonempty, hence all of the interval $J$.
-> - $\square$
+> The coincidence set is relatively open in $J$ by this local argument at each of its points, closed by continuity, and contains $t_0$. Connectedness of the interval makes it all of $J$.
 >
-> The same estimate with $C=|p-q|$ gives **continuous dependence**: two solutions with initial points $p,q$ satisfy $|x(t)-y(t)|\le|p-q|e^{L|t|}$ as long as both stay in $K$.
+> For different initial values $p,q$, the uncancelled term gives $C=|p-q|$. The same calculation yields $|x(t)-y(t)|\le |p-q|e^{L|t-t_0|}$ while both trajectories remain in the Lipschitz region. This is continuous dependence on the initial condition.
 
 > [!pitfall] Existence and uniqueness can each fail
 > * **Not unique without a Lipschitz condition:** $x'=\sqrt{|x|}$, $x(0)=0$ has the solutions $x=0$ and $x=t^2/4$ ($t\ge0$), and indeed a whole family $x=(t-c)^2/4$ for $t\ge c$, $x=0$ for $t\le c$ (verified: residual $0$). $\sqrt{|x|}$ is not Lipschitz at $0$ (figure B).
@@ -166,7 +191,9 @@ and a Gronwall-type argument shows that this $Y$ really is the derivative; apply
 > * Rotation field $W=-y\,\partial_x+x\,\partial_y$: $\theta_t$ is rotation by angle $t$; from $(1,0)$ the numerical solution at $t=2\pi$ is $(1.000000000,\,0.000000000)$. Every orbit except the origin is **periodic** of period $2\pi$, the origin is a fixed point (a *singular point*, $W=0$): the trichotomy *constant / injective / periodic* of MT3184 HW7 Q4 ([[DM12 Integral Curves, Flows and Flowouts]]).
 
 > [!connection] From $\mathbb R^n$ to manifolds
-> On a manifold the vector field is written in each chart as a vector field on an open subset of $\mathbb R^n$; the local solutions glue (uniqueness) and the Hausdorff property is needed so that two solutions that agree on a sequence of times agree in the limit ([[Hausdorff Space]]). The flow is again smooth, defined on an open $\mathcal D\subseteq\mathbb R\times M$, and satisfies the group law: [[DM12 Integral Curves, Flows and Flowouts]].
+> On a manifold the vector field is written in each chart as a vector field on an open subset of $\mathbb R^n$; the local solutions glue (uniqueness) and the Hausdorff property is needed so that two solutions that agree on a sequence of times agree in the limit ([[Hausdorff Space]]).
+>
+> The flow is again smooth, defined on an open $\mathcal D\subseteq\mathbb R\times M$, and satisfies the group law: [[DM12 Integral Curves, Flows and Flowouts]].
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: Picard iteration: building the solution of an ODE step by step

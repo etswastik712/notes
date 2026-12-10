@@ -91,7 +91,9 @@ flowchart LR
 > The slide-37/38 "open problem" ("reconcile the two approaches to global mountain height") is exactly this table: strength, climate and tectonic stress are three bounds on the same quantity, and the observed range of $\sim5$–$9$ km on Earth sits where several of them overlap.
 
 > [!derivation] Derivation · 🔵 Extra (computed): where does the slides' "$\sigma_y=2\times10^8$ Pa" come from? Byerlee friction at $\sim5.7$ km depth
-> The Coulomb law with friction $\mu_s=0.6$ and hydrostatic pore pressure gives, at depth $z$ in a *compressional* (thrust) regime, a differential stress at failure $\sigma_1'-\sigma_3'=(R-1)\sigma_v'$ with $R=\sigma_1'/\sigma_3'=3.12$ and $\sigma_v'=(\rho-\rho_w)gz$ (derived in [[LS02 Mechanics and Mathematics Toolkit]]). Numbers from `scripts/ls_depth_numbers.py`:
+> The Coulomb law with friction $\mu_s=0.6$ and hydrostatic pore pressure gives, at depth $z$ in a *compressional* (thrust) regime, a differential stress at failure $\sigma_1'-\sigma_3'=(R-1)\sigma_v'$ with $R=\sigma_1'/\sigma_3'=3.12$ and $\sigma_v'=(\rho-\rho_w)gz$ (derived in [[LS02 Mechanics and Mathematics Toolkit]]).
+>
+> Numbers from `scripts/ls_depth_numbers.py`:
 > | depth | $\sigma_v'$ | compressional strength $(R-1)\sigma_v'$ | extensional strength $(1-1/R)\sigma_v'$ |
 > |---|---|---|---|
 > | 3 km | 50 MPa | 106 MPa | 34 MPa |

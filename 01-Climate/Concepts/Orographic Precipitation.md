@@ -15,7 +15,9 @@ tags: [subject/climate, type/concept, taught, extra/book, extra/beyond, src/suha
 > 🟢 **taught:** regional monsoon rainfall is strongly influenced by orography; W coast of India, Meghalaya, W coast of Burma (22 Oct p27–28) · 🟡 **extra book:** rain-shadow deserts, Hartmann §6.5.2 · 🔵 **extra:** parcel-lifting rain-rate estimate
 
 > [!result] Mechanism
-> Air forced up a slope expands and cools at the dry adiabatic rate $\Gamma_d=g/c_p\approx9.8$ K km⁻¹ until it is saturated (the **lifting condensation level**, ≈ $125\,\mathrm{m\,K^{-1}}\times(T-T_d)$); above that it cools more slowly (the moist adiabat) and the vapour in excess of saturation condenses and, in part, falls as rain. On the lee side the air descends, warms and dries.
+> Air forced up a slope expands and cools at the dry adiabatic rate $\Gamma_d=g/c_p\approx9.8$ K km⁻¹ until it is saturated (the **lifting condensation level**, ≈ $125\,\mathrm{m\,K^{-1}}\times(T-T_d)$); above that it cools more slowly (the moist adiabat) and the vapour in excess of saturation condenses and, in part, falls as rain.
+>
+> On the lee side the air descends, warms and dries.
 
 > [!intuition] In one picture
 > Squeeze a wet sponge: air forced up a mountain is squeezed, expands, cools, and cannot hold its water. The rain falls on the windward slope; the dried air that sinks on the lee side is warm and dry (a rain shadow).

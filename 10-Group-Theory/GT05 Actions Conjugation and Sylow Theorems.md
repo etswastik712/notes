@@ -61,7 +61,9 @@ flowchart LR
 > - The orbits partition $\Omega$ (the relation "$\beta=\alpha^g$ for some $g$" is an equivalence). The kernel of the action is $\bigcap_\omega G_\omega$.
 
 > [!theorem] Theorem (orbit–stabiliser, 3.1.5). $|\omega^G|=|G:G_\omega|$, hence $|G|=|\omega^G|\cdot|G_\omega|$.
-> **1.** *Proof.* Map the right coset $G_\omega g$ to $\omega^g$.
+
+> [!proof]+ Proof
+> **1.** Map the right coset $G_\omega g$ to $\omega^g$.
 >
 > **2.** It is **well defined and injective**:
 >
@@ -86,12 +88,16 @@ flowchart LR
 *K–S 3.1.7–3.1.11*
 
 > [!theorem] Theorem (class equation, 3.1.8). If $K_1,\dots,K_h$ are the conjugacy classes of size $>1$ with representatives $x_i$, then $|G|=|Z(G)|+\sum_{i=1}^h|G:C_G(x_i)|$.
-> **1.** *Proof.* $x$ is central iff its class is $\{x\}$.
+
+> [!proof]+ Proof
+> **1.** $x$ is central iff its class is $\{x\}$.
 >
 > **2.** The remaining classes partition the rest; by orbit–stabiliser a class of $x_i$ has size $|G:C_G(x_i)|$. ∎
 
 > [!corollary] Corollary (3.1.7 and following). A non-trivial $p$-group $P$ has $Z(P)\neq1$. Hence a group of order $p^2$ is Abelian.
-> **1.** *Proof.* Each $|P:C_P(x_i)|>1$ is a power of $p$, hence divisible by $p$; $|P|$ is divisible by $p$; so $p\mid|Z(P)|$ and $|Z(P)|\ge p$.
+
+> [!proof]+ Proof
+> **1.** Each $|P:C_P(x_i)|>1$ is a power of $p$, hence divisible by $p$; $|P|$ is divisible by $p$; so $p\mid|Z(P)|$ and $|Z(P)|\ge p$.
 >
 > **2.** For $|P|=p^2$: if $Z\ne P$ then $|Z|=p$ and $P/Z$ is cyclic of order $p$, so $P$ is Abelian by [[GT02 Homomorphisms Normal Subgroups and Quotients]] (1.3.1), contradiction. ∎ (Also: every normal subgroup $N\ne1$ of a $p$-group meets $Z(P)$ non-trivially, 3.1.11.)
 
@@ -157,7 +163,11 @@ flowchart LR
 *K–S 4.3.1–4.3.5*
 
 > [!proof] Proof · Conjugacy in $S_n$ (4.3.1). Two permutations are conjugate in $S_n$ iff they have the same cycle type.
-> $g^{-1}(i_1\,i_2\dots i_k)g=(i_1^g\,i_2^g\dots i_k^g)$: conjugation **renames the points inside the cycles**, so the cycle lengths are unchanged, and any two permutations with the same type can be renamed into each other. ∎ The number of classes is the number of partitions of $n$ ($S_4$: 5, $S_5$: 7).
+> $$
+> g^{-1}(i_1\,i_2\dots i_k)g=(i_1^g\,i_2^g\dots i_k^g):
+> $$
+>
+> conjugation **renames the points inside the cycles**, so the cycle lengths are unchanged, and any two permutations with the same type can be renamed into each other. ∎ The number of classes is the number of partitions of $n$ ($S_4$: 5, $S_5$: 7).
 
 > [!derivation] Derivation · The class of a permutation can split in $A_n$
 > **1.** A class of $S_n$ contained in $A_n$ splits into two $A_n$-classes iff its cycle type has **distinct odd parts**.

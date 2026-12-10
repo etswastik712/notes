@@ -17,7 +17,9 @@ tags: [subject/diff-geometry, type/concept, taught, extra/book, src/lecture-note
 > 🟡 **extra · book:** [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=523|Lee Prop 19.23, p. 505]].
 
 > [!definition] Definition
-> For a diffeomorphism $\Phi$: $D$ is **$\Phi$-invariant** if $d\Phi_p(D_p)=D_{\Phi(p)}$; a foliation is $\Phi$-invariant if $\Phi(L)$ is a leaf for every leaf $L$. For involutive $D$ with induced $\mathcal F$: **$D$ is $\Phi$-invariant iff $\mathcal F$ is** (⇒ $\Phi(L)$ is an integral manifold, maximal by applying $\Phi^{-1}$; ⇐ compare tangent spaces of $\Phi(L)$).
+> For a diffeomorphism $\Phi$: $D$ is **$\Phi$-invariant** if $d\Phi_p(D_p)=D_{\Phi(p)}$; a foliation is $\Phi$-invariant if $\Phi(L)$ is a leaf for every leaf $L$.
+>
+> For involutive $D$ with induced $\mathcal F$: **$D$ is $\Phi$-invariant iff $\mathcal F$ is** (⇒ $\Phi(L)$ is an integral manifold, maximal by applying $\Phi^{-1}$; ⇐ compare tangent spaces of $\Phi(L)$).
 
 > [!intuition] In one picture
 > A symmetry preserves the plane field exactly when it maps leaves onto leaves.

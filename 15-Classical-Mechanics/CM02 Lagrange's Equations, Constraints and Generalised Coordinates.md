@@ -20,7 +20,9 @@ tags: [subject/classical-mechanics, type/chapter, taught, extra/book, extra/beyo
 > [!warning] Source status (every citation below was read in this session)
 > Overview block 1: Lagrange's equations "for a class of systems observed on inertial frames obtained using generalized coordinates". No IISERP lecture notes exist in the folder.
 >
-> **Read directly:** Landau-Lifshitz Vol. 1 §1 (printed pp. 1-2) and §5 (pp. 8-10, incl. (5.5)); Goldstein-Poole-Safko 3rd ed. §1.3 (pp. 12-15), §1.4 (pp. 16-21), §1.5 (pp. 22-24, incl. the Lorentz-force Lagrangian and the dissipation function) and §2.4 (pp. 45-49, Lagrange multipliers, hemisphere example, semi-holonomic constraints); Alam (IISER Kolkata notes) §1.2 opening (definition of holonomic constraint). **Not cited because not read:** Goldstein §1.6, Thornton Ch. 7, Gregory Ch. 12, Alam §1.2-1.3 beyond the opening.
+> **Read directly:** Landau-Lifshitz Vol. 1 §1 (printed pp. 1-2) and §5 (pp. 8-10, incl. (5.5)); Goldstein-Poole-Safko 3rd ed. §1.3 (pp. 12-15), §1.4 (pp. 16-21), §1.5 (pp. 22-24, incl. the Lorentz-force Lagrangian and the dissipation function) and §2.4 (pp. 45-49, Lagrange multipliers, hemisphere example, semi-holonomic constraints); Alam (IISER Kolkata notes) §1.2 opening (definition of holonomic constraint).
+>
+> **Not cited because not read:** Goldstein §1.6, Thornton Ch. 7, Gregory Ch. 12, Alam §1.2-1.3 beyond the opening.
 
 > [!syllabus] Syllabus map
 > 🟢 **In course overview**: §1 generalised coordinates, §2 constraints, §4 Lagrange's equations from D'Alembert's principle, §6 generalised forces (including the electromagnetic Lagrangian).
@@ -61,7 +63,9 @@ Goldstein (§1.3) gives the transformation equations from Cartesian positions to
 
 $$\mathbf r_i=\mathbf r_i(q_1,\dots,q_s,t),\qquad i=1,\dots,N,\tag{1.1}$$
 
-which contain the constraints implicitly, and assumes they can be inverted (the $q$'s are functions of the $\mathbf r_i$ and $t$). He stresses that generalised coordinates "will not divide into convenient groups of three" and need not be lengths: examples are the latitude and longitude of a particle constrained to a sphere, the two angles $\theta_1,\theta_2$ of a planar double pendulum, or even the amplitudes of a Fourier expansion of $\mathbf r_i$.
+which contain the constraints implicitly, and assumes they can be inverted (the $q$'s are functions of the $\mathbf r_i$ and $t$).
+
+He stresses that generalised coordinates "will not divide into convenient groups of three" and need not be lengths: examples are the latitude and longitude of a particle constrained to a sphere, the two angles $\theta_1,\theta_2$ of a planar double pendulum, or even the amplitudes of a Fourier expansion of $\mathbf r_i$.
 
 > [!example] Worked example 1: counting
 > - A system of $N$ particles with $k$ holonomic constraints has $s=3N-k$ degrees of freedom (Goldstein).
@@ -76,7 +80,9 @@ Goldstein §1.3 classifies constraints.
 * **Nonholonomic**: not expressible that way. Goldstein's examples: the walls of a gas container, and a particle on the surface of a sphere, which obeys the *inequality* $r^2-a^2\ge0$ (so it can leave the surface: it slides down the sphere and "will eventually fall off"). Another, subtler, class is *differential* constraints that cannot be integrated: an object rolling without slipping.
 * **Rheonomic** if the constraint equations contain $t$ explicitly (a bead on a moving wire), **scleronomic** if not. Goldstein notes that if the wire moves as a reaction to the bead's motion, the wire's coordinates become part of the system and the overall constraint is scleronomic.
 
-Constraints cause two difficulties (Goldstein): the coordinates are no longer independent, so the equations of motion (1.19) are not all independent; and the **forces of constraint** are unknowns, "not furnished a priori". For holonomic constraints the first is solved by generalised coordinates; the second by D'Alembert's principle (§4).
+Constraints cause two difficulties (Goldstein): the coordinates are no longer independent, so the equations of motion (1.19) are not all independent; and the **forces of constraint** are unknowns, "not furnished a priori".
+
+For holonomic constraints the first is solved by generalised coordinates; the second by D'Alembert's principle (§4).
 
 > [!example] Worked example 2: a vertical disk rolling on a plane is nonholonomic
 > Goldstein's disk of radius $a$ with coordinates $(x,y)$ of its centre, rotation angle $\phi$ about its axis and heading angle $\theta$ obeys $v=a\dot\phi$ along the heading, i.e.
@@ -123,7 +129,9 @@ Constraints cause two difficulties (Goldstein): the coordinates are no longer in
 > - LL add: the kinetic energy is "still a quadratic function of the velocities, but it may depend on the co-ordinates also".
 > - For a time-dependent transformation the linear and constant parts $T_1,T_0$ appear (see the rotating hoop, §7).
 >
-> **3.** **Systems in a given external field** (LL §5, pp. 9-10): if system $A$ moves in the field of a system $B$ whose motion is prescribed, take the Lagrangian of $A+B$ and substitute the *given* functions of time for $q_B$; the term $T_B[q_B(t),\dot q_B(t)]$ depends on time only, is a total derivative, and drops out. So $L_A=T_A(q_A,\dot q_A)-U[q_A,q_B(t)]$: "a Lagrangian of the usual type, the only difference being that the potential energy may depend explicitly on time".
+> **3.** **Systems in a given external field** (LL §5, pp. 9-10): if system $A$ moves in the field of a system $B$ whose motion is prescribed, take the Lagrangian of $A+B$ and substitute the *given* functions of time for $q_B$; the term $T_B[q_B(t),\dot q_B(t)]$ depends on time only, is a total derivative, and drops out.
+>
+> So $L_A=T_A(q_A,\dot q_A)-U[q_A,q_B(t)]$: "a Lagrangian of the usual type, the only difference being that the potential energy may depend explicitly on time".
 
 ## 4. D'Alembert's principle and Lagrange's equations
 ### 4.1 Virtual work
@@ -144,7 +152,9 @@ in which the forces of constraint no longer appear.
 
 ### 4.3 Translation to generalised coordinates
 > [!derivation] Derivation · Translation to generalised coordinates
-> **1.** Using $\delta\mathbf r_i=\sum_j\dfrac{\partial\mathbf r_i}{\partial q_j}\delta q_j$ (no $\delta t$), the applied-force term is $\sum_jQ_j\delta q_j$ with the **generalised force** $Q_j=\sum_i\mathbf F_i^{(a)}\!\cdot\!\dfrac{\partial\mathbf r_i}{\partial q_j}$; $Q_j\delta q_j$ has the dimension of work, so $Q_j$ may be a torque if $q_j$ is an angle (Goldstein). For the inertial term, two lemmas (Goldstein (1.50)-(1.51)):
+> **1.** Using $\delta\mathbf r_i=\sum_j\dfrac{\partial\mathbf r_i}{\partial q_j}\delta q_j$ (no $\delta t$), the applied-force term is $\sum_jQ_j\delta q_j$ with the **generalised force** $Q_j=\sum_i\mathbf F_i^{(a)}\!\cdot\!\dfrac{\partial\mathbf r_i}{\partial q_j}$; $Q_j\delta q_j$ has the dimension of work, so $Q_j$ may be a torque if $q_j$ is an angle (Goldstein).
+>
+> For the inertial term, two lemmas (Goldstein (1.50)-(1.51)):
 >
 > $$\frac{\partial\dot{\mathbf r}_i}{\partial\dot q_j}=\frac{\partial\mathbf r_i}{\partial q_j},\qquad\frac{\mathrm d}{\mathrm dt}\Bigl(\frac{\partial\mathbf r_i}{\partial q_j}\Bigr)=\frac{\partial\dot{\mathbf r}_i}{\partial q_j}.$$
 >
@@ -179,7 +189,9 @@ $$\frac{\mathrm d}{\mathrm dt}\frac{\partial L}{\partial\dot q_k}-\frac{\partial
 - The terms $\sum\lambda_\alpha\partial f_\alpha/\partial q_k$ are the **generalised forces of constraint**.
 - Goldstein warns that the sign of the multiplier term is arbitrary, so mathematics gives only the *magnitude*: "you need to understand the physics to determine their directions".
 
-**Nonholonomic constraints** generally cannot be handled by a variational principle (Goldstein). The exception is the *semi-holonomic* class $f_\alpha=\sum_ka_{\alpha k}\dot q_k+a_{\alpha0}=0$ with non-integrable coefficients: here too multipliers $\mu_\alpha(t)$ produce equations $\frac{\mathrm d}{\mathrm dt}\partial_{\dot q_k}L-\partial_{q_k}L=-\sum\mu_\alpha a_{\alpha k}$, and the constraints are the other $m$ equations (his (2.26)-(2.27)).
+**Nonholonomic constraints** generally cannot be handled by a variational principle (Goldstein).
+
+The exception is the *semi-holonomic* class $f_\alpha=\sum_ka_{\alpha k}\dot q_k+a_{\alpha0}=0$ with non-integrable coefficients: here too multipliers $\mu_\alpha(t)$ produce equations $\frac{\mathrm d}{\mathrm dt}\partial_{\dot q_k}L-\partial_{q_k}L=-\sum\mu_\alpha a_{\alpha k}$, and the constraints are the other $m$ equations (his (2.26)-(2.27)).
 
 > [!example] Worked example 3: Atwood's machine, with the tension (🔵)
 > - Two masses on a string over a frictionless pulley, $x_1,x_2$ measured downward, constraint $f=x_1+x_2-\ell=0$.
@@ -199,11 +211,15 @@ $$\frac{\mathrm d}{\mathrm dt}\frac{\partial L}{\partial\dot q_k}-\frac{\partial
 > \end{aligned}
 > $$
 >
-> The physical normal force pushing outward is $N=-\lambda=Mg(3\cos\theta-2)$, which agrees with Goldstein's $\lambda=Mg(3\cos\theta-2)$ (his sign convention). $N$ vanishes at $\cos\theta=\tfrac23$, **$\theta=48.19^\circ$**, where the mass **leaves** the sphere (for $N<0$ the constraint would have to pull); there $v^2=a^2\dot\theta^2=\tfrac23ga$. (Panel B of the figure.) This is Goldstein's point that "particle on a sphere" is an *inequality* (nonholonomic), solved here by treating it as an equality until the multiplier changes sign.
+> The physical normal force pushing outward is $N=-\lambda=Mg(3\cos\theta-2)$, which agrees with Goldstein's $\lambda=Mg(3\cos\theta-2)$ (his sign convention).
+>
+> $N$ vanishes at $\cos\theta=\tfrac23$, **$\theta=48.19^\circ$**, where the mass **leaves** the sphere (for $N<0$ the constraint would have to pull); there $v^2=a^2\dot\theta^2=\tfrac23ga$. (Panel B of the figure.) This is Goldstein's point that "particle on a sphere" is an *inequality* (nonholonomic), solved here by treating it as an equality until the multiplier changes sign.
 
 ## 6. Generalised forces beyond a potential (🟡)
 ### 6.1 Velocity-dependent potentials and the Lorentz force
-Goldstein §1.5: Lagrange's equations keep the form (1.57) if the generalised forces come from a function $U(q,\dot q)$ by $Q_j=-\dfrac{\partial U}{\partial q_j}+\dfrac{\mathrm d}{\mathrm dt}\dfrac{\partial U}{\partial\dot q_j}$ with $L=T-U$. The key case is a charge $q$ in electric and magnetic fields $\mathbf E=-\nabla\phi-\partial_t\mathbf A$, $\mathbf B=\nabla\times\mathbf A$ with the Lorentz force $\mathbf F=q(\mathbf E+\mathbf v\times\mathbf B)$:
+Goldstein §1.5: Lagrange's equations keep the form (1.57) if the generalised forces come from a function $U(q,\dot q)$ by $Q_j=-\dfrac{\partial U}{\partial q_j}+\dfrac{\mathrm d}{\mathrm dt}\dfrac{\partial U}{\partial\dot q_j}$ with $L=T-U$.
+
+The key case is a charge $q$ in electric and magnetic fields $\mathbf E=-\nabla\phi-\partial_t\mathbf A$, $\mathbf B=\nabla\times\mathbf A$ with the Lorentz force $\mathbf F=q(\mathbf E+\mathbf v\times\mathbf B)$:
 
 $$U=q\phi-q\,\mathbf A\!\cdot\!\mathbf v,\qquad L=\tfrac12mv^2-q\phi+q\,\mathbf A\!\cdot\!\mathbf v.\tag{6.1}$$
 
@@ -317,7 +333,9 @@ flowchart TD
 
 > [!question]- P2. The two lemmas
 > Prove $\partial\dot{\mathbf r}_i/\partial\dot q_j=\partial\mathbf r_i/\partial q_j$ and $\tfrac{\mathrm d}{\mathrm dt}(\partial\mathbf r_i/\partial q_j)=\partial\dot{\mathbf r}_i/\partial q_j$.
-> **Solution.** From $\dot{\mathbf r}_i=\sum_k\partial_{q_k}\mathbf r_i\,\dot q_k+\partial_t\mathbf r_i$ differentiate with respect to $\dot q_j$: only the $k=j$ term survives. For the second, $\tfrac{\mathrm d}{\mathrm dt}\partial_{q_j}\mathbf r_i=\sum_k\partial_{q_k}\partial_{q_j}\mathbf r_i\,\dot q_k+\partial_t\partial_{q_j}\mathbf r_i=\partial_{q_j}\dot{\mathbf r}_i$ by symmetry of mixed partials. ∎
+> **Solution.** From $\dot{\mathbf r}_i=\sum_k\partial_{q_k}\mathbf r_i\,\dot q_k+\partial_t\mathbf r_i$ differentiate with respect to $\dot q_j$: only the $k=j$ term survives.
+>
+> For the second, $\tfrac{\mathrm d}{\mathrm dt}\partial_{q_j}\mathbf r_i=\sum_k\partial_{q_k}\partial_{q_j}\mathbf r_i\,\dot q_k+\partial_t\partial_{q_j}\mathbf r_i=\partial_{q_j}\dot{\mathbf r}_i$ by symmetry of mixed partials. ∎
 
 > [!question]- P3. Spherical coordinates
 > Find the metric $a_{ik}$ in $T=\tfrac12\sum a_{ik}\dot q_i\dot q_k$ for $(r,\theta,\phi)$.

@@ -38,7 +38,9 @@ tags: [subject/chemistry, type/chapter, taught, extra/book, extra/beyond, src/sl
 > - write the four reaction types: **adduct formation, displacement, metathesis, and (for oxo acids) condensation** and recognise them.
 
 > [!intuition] The one-sentence story
-> An acid is strong when its conjugate base is stable, and a base is stabilised by anything that pulls electron density away from the charge: more oxygens on the central atom, a more electronegative central atom, an electron-withdrawing substituent, a smaller and more highly charged metal. Lewis acidity is the same idea with the empty orbital instead of the proton: it is strongest where the acceptor orbital is low in energy, empty and accessible.
+> An acid is strong when its conjugate base is stable, and a base is stabilised by anything that pulls electron density away from the charge: more oxygens on the central atom, a more electronegative central atom, an electron-withdrawing substituent, a smaller and more highly charged metal.
+>
+> Lewis acidity is the same idea with the empty orbital instead of the proton: it is strongest where the acceptor orbital is low in energy, empty and accessible.
 
 ![[CH05 Acid Strength Lewis Acidity and Reactions.svg]]
 *Diagram CH5.0. The chapter in one page: classes of Brønsted acid, what makes each strong, the five Lewis-acid types, the periodic trends and the reaction types. Editable source: [[CH05 Acid Strength Lewis Acidity and Reactions.excalidraw]].*
@@ -158,7 +160,9 @@ In MO language (CH03/CH04), the acid's LUMO is an *empty non-bonding $p$* (type 
 > - Both effects reinforce the observed order.
 > - $\mathrm{BF_3}$ remains "a good Lewis acid" (a gas, convenient as $\mathrm{BF_3\cdot OEt_2}$; the slide writes "OEt$_3$", a slip for diethyl ether).
 
-**Aluminium halides.** Dimers in the gas phase, $\mathrm{Al_2Cl_6}$: each Al acts as an acid to a **bridging Cl** that originally belonged to the other Al. Al's larger size and $3p$ orbitals permit four-coordination without back-donation, so the halides are very strong Lewis acids and **catalysts for alkylation and acylation** (Friedel–Crafts).
+**Aluminium halides.** Dimers in the gas phase, $\mathrm{Al_2Cl_6}$: each Al acts as an acid to a **bridging Cl** that originally belonged to the other Al.
+
+Al's larger size and $3p$ orbitals permit four-coordination without back-donation, so the halides are very strong Lewis acids and **catalysts for alkylation and acylation** (Friedel–Crafts).
 
 - **Silicon and tin (slide 73).** Expansion of the valence shell and **hypervalence**: $\mathrm{SiF_4+2HF\to[SiF_6]^{2-}+2H^+}$ ($\mathrm{Ge}$ similarly); $\mathrm F^-$ from HF can displace $\mathrm{O^{2-}}$ from Si, the chemistry of **glass corrosion**.
 - **The acidity order $\mathrm{SiI_4<SiBr_4<SiCl_4<SiF_4}$** follows the electron-withdrawing power of the halogen — **the opposite of the boron order**, because Si has no vacant $p$ with back-donation to be saturated; its acid orbital is a $\sigma^*$/valence-shell expansion that electronegative F makes more accessible.

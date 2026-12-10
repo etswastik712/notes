@@ -60,7 +60,11 @@ tags: [subject/nuclear-particle, type/chapter, extra/book, extra/beyond, src/boo
 
 ### Separate the plateau estimate from threshold data
 
-Well below the $Z$ and sufficiently far above masses, divide by the measured or calculated muon-pair process at the same $s$. The common photon propagator and incoming electromagnetic coupling cancel in the leading ratio. For a quark flavour $f$ the photon amplitude picks up one factor $Q_f$ relative to a unit-charge final lepton. Orthogonal final colours are summed as probabilities. With $\sigma_\mu$ the leading massless muon-pair cross section,
+Well below the $Z$ and sufficiently far above masses, divide by the measured or calculated muon-pair process at the same $s$.
+
+The common photon propagator and incoming electromagnetic coupling cancel in the leading ratio. For a quark flavour $f$ the photon amplitude picks up one factor $Q_f$ relative to a unit-charge final lepton.
+
+Orthogonal final colours are summed as probabilities. With $\sigma_\mu$ the leading massless muon-pair cross section,
 $$
 \begin{aligned}
 \sigma_{f,c}&=|Q_f|^2\sigma_\mu\quad\text{for one colour }c,\\
@@ -163,7 +167,9 @@ Squaring a sum of colour amplitudes would count interference between distinguish
 >
 > **1. Transform daughter and parent momentum fractions.**
 >
-> Suppose a parent quark carries fraction $y$ of the proton's longitudinal momentum. After it emits a gluon the daughter quark retains fraction $z$ of the parent's momentum. The fraction seen by the next probe is $x=yz$. If $q(y)dy$ counts parent quarks in a small interval and $P(z)dz$ is the real splitting weight, the gain at $x$ contains
+> Suppose a parent quark carries fraction $y$ of the proton's longitudinal momentum. After it emits a gluon the daughter quark retains fraction $z$ of the parent's momentum. The fraction seen by the next probe is $x=yz$.
+>
+> If $q(y)dy$ counts parent quarks in a small interval and $P(z)dz$ is the real splitting weight, the gain at $x$ contains
 > $$
 > \int_0^1dy\,q(y)\int_0^1dz\,P(z)\delta(x-yz)
 > =\int_x^1\frac{dy}{y}q(y)P(x/y).
@@ -189,7 +195,16 @@ Squaring a sum of colour amplitudes would count interference between distinguish
 >
 > **4. Test the momentum moment separately.**
 >
-> - Repeat with weight $x$. Now $\int zP(z)dz=-C_F\int(1+z^2)dz=-4C_F/3$. The quark can lose momentum as the resolution rises.
+> - Repeat with weight $x$. Now
+>
+>   $$
+>   \begin{aligned}
+>   \int zP(z)dz&=-C_F\int(1+z^2)dz\\
+>   &=-4C_F/3
+>   \end{aligned}.
+>   $$
+>
+>   The quark can lose momentum as the resolution rises.
 > - Gluons carry the complementary momentum in the full coupled system.
 
 > [!derivation] Derivation
@@ -199,7 +214,9 @@ Squaring a sum of colour amplitudes would count interference between distinguish
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder §17.4*
 
-For a leading-order lepton pair produced with negligible transverse momentum in a symmetric hadron collider, approximate incoming parton momenta by fractions $x_1,x_2$ of beam momenta. Their invariant is $\hat s=x_1x_2 s$. A pair of mass $M$ then satisfies $x_1x_2=M^2/s$. Its rapidity $y=\tfrac12\ln[(E+p_z)/(E-p_z)]$ gives $x_1/x_2=e^{2y}$, because the plus and minus light-cone components are proportional to $x_1$ and $x_2$. Solve
+For a leading-order lepton pair produced with negligible transverse momentum in a symmetric hadron collider, approximate incoming parton momenta by fractions $x_1,x_2$ of beam momenta. Their invariant is $\hat s=x_1x_2 s$.
+
+A pair of mass $M$ then satisfies $x_1x_2=M^2/s$. Its rapidity $y=\tfrac12\ln[(E+p_z)/(E-p_z)]$ gives $x_1/x_2=e^{2y}$, because the plus and minus light-cone components are proportional to $x_1$ and $x_2$. Solve
 $$
 x_{1,2}=\frac{M}{\sqrt s}\,e^{\pm y}.
 $$

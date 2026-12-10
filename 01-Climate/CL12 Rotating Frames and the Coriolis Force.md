@@ -100,7 +100,9 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/suha
 ### 2.1 Two coordinate systems
 <span class="scope-taught">taught</span> *14 Oct p9–10*
 
-Take two coordinate systems with **common origin and common $z$-axis** ([[14th Oct.pdf#page=9|p9–10]]): an inertial one $(X,Y,Z)$, subscript $I$, and one rotating about $Z$ with angular velocity $\boldsymbol\Omega=\Omega\hat{\mathbf z}$ (constant), subscript $r$. The parcel $P$ has position vector $\mathbf R$, with components $(x,y,z)$ in the first and $(x_r,y_r,z_r)$ in the second system; the vector itself is the same arrow, only its description differs.
+Take two coordinate systems with **common origin and common $z$-axis** ([[14th Oct.pdf#page=9|p9–10]]): an inertial one $(X,Y,Z)$, subscript $I$, and one rotating about $Z$ with angular velocity $\boldsymbol\Omega=\Omega\hat{\mathbf z}$ (constant), subscript $r$.
+
+The parcel $P$ has position vector $\mathbf R$, with components $(x,y,z)$ in the first and $(x_r,y_r,z_r)$ in the second system; the vector itself is the same arrow, only its description differs.
 
 ![[14th Oct.pdf#page=10&height=330]]
 *14 Oct, p10: the rotating observer sees a parcel that is stationary in the inertial frame moving **opposite** to the rotation with linear velocity $\boldsymbol\Omega\times\mathbf R$.*
@@ -138,7 +140,13 @@ $$\boxed{\Big(\frac{\mathrm d\mathbf A}{\mathrm dt}\Big)_{\!I}=\Big(\frac{\mathr
 > - Equation (CL12.2) is exactly that sentence.
 
 > [!extra-book]- 🟡 Extra (book): the unit-vector proof, and why scalars are unchanged
-> Marshall & Plumb prove (CL12.2) with unit vectors ([[climate-suhas merged.pdf#page=26|M&P pp.93–94, Eqs. 6-25, 6-26]]). In the rotating frame write $\mathbf A=\hat{\mathbf x}A_x+\hat{\mathbf y}A_y+\hat{\mathbf z}A_z$ with unit vectors fixed *in that frame*. The rider sees only the components change: $(\mathrm d\mathbf A/\mathrm dt)_r=\hat{\mathbf x}\dot A_x+\hat{\mathbf y}\dot A_y+\hat{\mathbf z}\dot A_z$. The outsider also sees the unit vectors turn, $(\mathrm d\hat{\mathbf x}/\mathrm dt)_I=\boldsymbol\Omega\times\hat{\mathbf x}$ and similarly for $\hat{\mathbf y},\hat{\mathbf z}$. By the product rule
+> Marshall & Plumb prove (CL12.2) with unit vectors ([[climate-suhas merged.pdf#page=26|M&P pp.93–94, Eqs. 6-25, 6-26]]).
+>
+> In the rotating frame write $\mathbf A=\hat{\mathbf x}A_x+\hat{\mathbf y}A_y+\hat{\mathbf z}A_z$ with unit vectors fixed *in that frame*.
+>
+> The rider sees only the components change: $(\mathrm d\mathbf A/\mathrm dt)_r=\hat{\mathbf x}\dot A_x+\hat{\mathbf y}\dot A_y+\hat{\mathbf z}\dot A_z$.
+>
+> The outsider also sees the unit vectors turn, $(\mathrm d\hat{\mathbf x}/\mathrm dt)_I=\boldsymbol\Omega\times\hat{\mathbf x}$ and similarly for $\hat{\mathbf y},\hat{\mathbf z}$. By the product rule
 > $$\Big(\frac{\mathrm d\mathbf A}{\mathrm dt}\Big)_{\!I}=\Big(\frac{\mathrm d\mathbf A}{\mathrm dt}\Big)_{\!r}+\boldsymbol\Omega\times(\hat{\mathbf x}A_x+\hat{\mathbf y}A_y+\hat{\mathbf z}A_z).$$
 > *Scalars* (temperature, pressure) have $(\mathrm D/\mathrm Dt)_I=(\mathrm D/\mathrm Dt)_r$: both observers follow the same parcel and read the same thermometer, so scalar equations (thermodynamic, continuity) are *unchanged* by rotation; only vector (momentum) equations get extra terms (M&P p.93). This was not discussed on the slides.
 
@@ -197,7 +205,13 @@ $$\boxed{\Big(\frac{\mathrm d\mathbf A}{\mathrm dt}\Big)_{\!I}=\Big(\frac{\mathr
 | lives in | horizontal flow: sets the large-scale balance | absorbed into $\mathbf g_{\rm eff}$ |
 
 > [!derivation]+ Derivation · The Coriolis acceleration does no work
-> **1.** Take the dot product of the Coriolis term with the velocity: $\mathbf u\cdot(-2\boldsymbol\Omega\times\mathbf u)=0$, because $\boldsymbol\Omega\times\mathbf u$ is perpendicular to $\mathbf u$ (a triple product with a repeated vector).
+> **1.** Take the dot product of the Coriolis term with the velocity:
+>
+> $$
+> \mathbf u\cdot(-2\boldsymbol\Omega\times\mathbf u)=0,
+> $$
+>
+> because $\boldsymbol\Omega\times\mathbf u$ is perpendicular to $\mathbf u$ (a triple product with a repeated vector).
 >
 > **2.** So the kinetic-energy equation $\dfrac{\mathrm D}{\mathrm Dt}\tfrac12|\mathbf u|^2=\mathbf u\cdot(\text{other forces})$ has no Coriolis term: it **changes the direction of the velocity, never its magnitude** ("coriolis does no work by definition as $(\boldsymbol\Omega\times\mathbf u_r)\cdot\mathbf u_r=0$", notes p.4; M&P p.96).
 
@@ -248,10 +262,14 @@ $$\mathbf g_{\rm eff}=\mathbf g^*+\Omega^2\mathbf R_\perp .$$
 > - Once that happened, an object at rest feels **no horizontal force at all**.
 > - This is the best thing about the Earth for meteorology: the centrifugal force has been *used up* in shaping the planet, so the only inertial force left to worry about when things move is the Coriolis force. (Marshall & Plumb build a rotating table with a *parabolic* surface in the laboratory for exactly the same reason: §6.)
 
-Mass flows until "the equatorward component of centrifugal force balances the poleward component of effective gravity" ([[15th Oct.pdf#page=10|slide 10]]). After this, the Earth has "acquired the oblate spheroid shape", gravity has a horizontal component along the surface and "the poleward component of gravity is balanced by the equatorial component of centrifugal force" ([[15th Oct.pdf#page=11|slide 11]]).
+Mass flows until "the equatorward component of centrifugal force balances the poleward component of effective gravity" ([[15th Oct.pdf#page=10|slide 10]]).
+
+After this, the Earth has "acquired the oblate spheroid shape", gravity has a horizontal component along the surface and "the poleward component of gravity is balanced by the equatorial component of centrifugal force" ([[15th Oct.pdf#page=11|slide 11]]).
 
 > [!verify] The word "poleward" in slides 9–11 and the notes: two readings, one balance
-> Slide 9 says of the effective gravity "horizontal component acts **poleward**, vertical component acts downward"; slide 10 says mass flows until the equatorward centrifugal part "balances the **poleward component of effective gravity**"; slide 11 labels $\vec g_{\rm hor}$ poleward and $(\Omega^2R)_{\rm hor}$ equatorward on the *bulged* Earth; the handwritten notes write "horizontal: $g_{\rm hor}-\Omega^2R\sin\varphi$ = poleward" and "balances poleward $g$". The statements are reconcilable once you notice **what each is measured against**:
+> Slide 9 says of the effective gravity "horizontal component acts **poleward**, vertical component acts downward"; slide 10 says mass flows until the equatorward centrifugal part "balances the **poleward component of effective gravity**"; slide 11 labels $\vec g_{\rm hor}$ poleward and $(\Omega^2R)_{\rm hor}$ equatorward on the *bulged* Earth; the handwritten notes write "horizontal: $g_{\rm hor}-\Omega^2R\sin\varphi$ = poleward" and "balances poleward $g$".
+>
+> The statements are reconcilable once you notice **what each is measured against**:
 >
 > | Reading | reference surface | horizontal part of … | direction |
 > |---|---|---|---|
@@ -290,7 +308,9 @@ Mass flows until "the equatorward component of centrifugal force balances the po
 The Earth rotates **west to east** (anticlockwise seen from above the North Pole).
 
 > [!intuition] Walking on a carousel
-> Walk with the carousel's rotation and you whirl round faster than the platform, so you feel flung outward harder; walk against it and your whirl is slower, so you feel a weaker outward push. The Earth is the carousel: **moving east you are spinning faster about the axis than the ground, so the centrifugal force on you is larger than at rest; moving west it is smaller.**
+> Walk with the carousel's rotation and you whirl round faster than the platform, so you feel flung outward harder; walk against it and your whirl is slower, so you feel a weaker outward push.
+>
+> The Earth is the carousel: **moving east you are spinning faster about the axis than the ground, so the centrifugal force on you is larger than at rest; moving west it is smaller.**
 
 - **Moving east** ([[15th Oct.pdf#page=13|slides 13–14]]): the parcel's total rotation rate about the axis exceeds $\Omega$, so the **centrifugal force is stronger** than for the object at rest. The balance between gravity's poleward component and centrifugal is disrupted in favour of centrifugal ("centrifugal force > effective gravity; it causes equatorward motion"). Facing east in the Northern Hemisphere, the equator is to your **right**.
 - **Moving west** ([[15th Oct.pdf#page=15|slides 15–16]]): total rotation is slower, centrifugal force is **weaker**, gravity wins and the parcel drifts *poleward*. Facing west, the pole (north) is to your **right**.
@@ -313,7 +333,9 @@ The Earth rotates **west to east** (anticlockwise seen from above the North Pole
 ### 4.3 An object moving north–south
 <span class="scope-taught">taught</span> *15 Oct p18–22 (poleward case) · notes p.4–5 (both cases)*
 
-Force balance between $\mathbf g_{\rm eff}$ and the centrifugal force predicts **no** east–west deflection for north–south motion: neither force has an east or west component. The slide leaves this "as an exercise" ([[15th Oct.pdf#page=18|slide 18]]) and uses **angular momentum conservation** instead ([[15th Oct.pdf#page=19|slides 19–22]]; notes p.4–5):
+Force balance between $\mathbf g_{\rm eff}$ and the centrifugal force predicts **no** east–west deflection for north–south motion: neither force has an east or west component.
+
+The slide leaves this "as an exercise" ([[15th Oct.pdf#page=18|slide 18]]) and uses **angular momentum conservation** instead ([[15th Oct.pdf#page=19|slides 19–22]]; notes p.4–5):
 
 > [!intuition] The ice skater
 > - A skater spinning with arms out spins slowly; pull the arms in and she spins faster, because her angular momentum $m\,r^2\,\omega$ is conserved when $r$ shrinks.
@@ -338,12 +360,16 @@ Force balance between $\mathbf g_{\rm eff}$ and the centrifugal force predicts *
 > [!extra-beyond]- 🔵 Extra (beyond): Coriolis from angular momentum, with the curvature term
 > Conserve $A=\Omega a^2\cos^2\varphi+ua\cos\varphi$ following a parcel and write $v=a\dot\varphi$:
 > $$0=\frac{\mathrm dA}{\mathrm dt}=a\cos\varphi\,\dot u-2\Omega a^2\cos\varphi\sin\varphi\,\dot\varphi-ua\sin\varphi\,\dot\varphi\ \Rightarrow\ \frac{\mathrm Du}{\mathrm Dt}=\underbrace{2\Omega\sin\varphi\,v}_{\text{Coriolis}}+\underbrace{\frac{uv\tan\varphi}{a}}_{\text{curvature}}.$$
-> The first term is the Coriolis term $+fv$ of (CL12.5b) with $f=2\Omega\sin\varphi$; the second is a geometric ("metric") term from the curvature of latitude circles, dropped on the tangent-plane approximation. It ties the vector argument of §2–3, the force-balance argument of §4.2 and the angular-momentum argument of §4.3 together: **they are the same effect.**
+> The first term is the Coriolis term $+fv$ of (CL12.5b) with $f=2\Omega\sin\varphi$; the second is a geometric ("metric") term from the curvature of latitude circles, dropped on the tangent-plane approximation.
+>
+> It ties the vector argument of §2–3, the force-balance argument of §4.2 and the angular-momentum argument of §4.3 together: **they are the same effect.**
 
 ### 4.4 Why right in the Northern Hemisphere and left in the Southern?
 <span class="scope-taught">taught</span> *the rule: 15 Oct p17, notes p.4–5 · explanation: M&P p.96*
 
-The Coriolis force turns a parcel to the right of its motion in the NH ($\Omega$ anticlockwise seen from above the north pole), to the left in the SH. The reason is geometric: horizontal motion is only turned by the component of $\boldsymbol\Omega$ along the **local vertical**, $\Omega\sin\varphi$, and that component changes sign across the equator.
+The Coriolis force turns a parcel to the right of its motion in the NH ($\Omega$ anticlockwise seen from above the north pole), to the left in the SH.
+
+The reason is geometric: horizontal motion is only turned by the component of $\boldsymbol\Omega$ along the **local vertical**, $\Omega\sin\varphi$, and that component changes sign across the equator.
 
 > [!intuition] Stand at a pole, then at the other
 > - At the North Pole the ground under you turns anticlockwise (seen from above) once a day: your local "rotation" is $+\Omega$.
@@ -416,7 +442,11 @@ Everything above is in the lectures; the book surrounds it with two laboratory e
 > - This is the same conclusion as §2.4 reached with a particular geometry, and the same mathematics as the ring of air in [[CL11 Mean Meridional Circulation and Angular Momentum]] ($r=a\cos\varphi$).
 
 > [!extra-book]+ 🟡 Extra (book): the parabolic free surface (GFD Lab IV, §6.6.4, [[climate-suhas merged.pdf#page=28|p.96]])
-> Let a tank of water come into **solid-body rotation**: the fluid is at rest relative to the tank ($\mathbf u=0$, $\mathbf F=0$). Then (CL12.4) with the modified potential reduces to $\rho^{-1}\nabla p+\nabla\phi=0$, a generalisation of hydrostatic balance to the rotating frame, so $p/\rho+\phi=$ const: surfaces of constant $p$ coincide with surfaces of constant $\phi$. At the free surface $p=0$, so $gz-\tfrac12\Omega^2r^2=$ const, and fixing the constant by $z=h(0)$ on the axis:
+> Let a tank of water come into **solid-body rotation**: the fluid is at rest relative to the tank ($\mathbf u=0$, $\mathbf F=0$).
+>
+> Then (CL12.4) with the modified potential reduces to $\rho^{-1}\nabla p+\nabla\phi=0$, a generalisation of hydrostatic balance to the rotating frame, so $p/\rho+\phi=$ const: surfaces of constant $p$ coincide with surfaces of constant $\phi$.
+>
+> At the free surface $p=0$, so $gz-\tfrac12\Omega^2r^2=$ const, and fixing the constant by $z=h(0)$ on the axis:
 > $$\boxed{z(r)=h(0)+\frac{\Omega^2r^2}{2g}}\tag{CL12.6}$$
 > - a **paraboloid**: depressed on the axis, highest at the rim (Fig. 6.11: a tank 1 m square at 20 rpm).
 > - *Example:* $\Omega=20\ \mathrm{rpm}=2.09$ rad s⁻¹; at $r=0.5$ m the rise is $\Omega^2r^2/2g=4.39\times0.25/19.6=\mathbf{5.6}$ cm and the slope is $\Omega^2r/g=0.22$.
@@ -486,7 +516,9 @@ Everything above is in the lectures; the book surrounds it with two laboratory e
 > - See [[Rotating Reference Frames]].
 
 > [!connection] Landscapes and the solid Earth
-> The same potential $\phi=\Phi^*-\tfrac12\Omega^2R^2$ defines the **geoid**, the reference level for sea level and for the topography studied in [[Landscapes and Geomorphology - Course Map]]; the 21 km equatorial bulge is the Earth's rotating-frame equilibrium. On the other hand rotation does *not* measurably deflect rivers: their Rossby number is enormous.
+> The same potential $\phi=\Phi^*-\tfrac12\Omega^2R^2$ defines the **geoid**, the reference level for sea level and for the topography studied in [[Landscapes and Geomorphology - Course Map]]; the 21 km equatorial bulge is the Earth's rotating-frame equilibrium.
+>
+> On the other hand rotation does *not* measurably deflect rivers: their Rossby number is enormous.
 
 ## Summary
 > [!summary] Cheat-sheet: Rotating frames and Coriolis

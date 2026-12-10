@@ -114,7 +114,17 @@ flowchart LR
 > P[Y=y_j]=\sum_{x_i\in S_j}p(x_i).
 > $$
 >
-> **2.** Then $\sum_ig(x_i)p(x_i)=\sum_j\sum_{x_i\in S_j}y_jp(x_i)=\sum_jy_jP[Y=y_j]=E[Y]$. (The class notes say the proof is not examined, but the formula is.)
+> **2.** Then
+>
+> $$
+> \begin{aligned}
+> \sum_ig(x_i)p(x_i)&=\sum_j\sum_{x_i\in S_j}y_jp(x_i)\\
+> &=\sum_jy_jP[Y=y_j]\\
+> &=E[Y]
+> \end{aligned}.
+> $$
+>
+> (The class notes say the proof is not examined, but the formula is.)
 
 > [!pitfall] $E[g(X)]\ne g(E[X])$ in general
 > For $X$ uniform on $\{1,\dots,6\}$: $E[X^2]=\tfrac{91}6=15.17$ while $(E[X])^2=12.25$. The two coincide only for linear $g$.
@@ -133,15 +143,29 @@ flowchart LR
 *Why the pmf is this:* a particular sequence with $k$ heads has probability $p^k(1-p)^{n-k}$ (independence), and there are $\binom nk$ such sequences (PR01).
 
 > [!derivation] Derivation · Two proofs that $E[X]=np$
-> **(a) By the binomial theorem** (class notes, last page). Differentiate $(x+y)^n=\sum_r\binom nrx^ry^{n-r}$ in $x$ and multiply by $x$: $nx(x+y)^{n-1}=\sum_rr\binom nrx^ry^{n-r}$. Set $x=p$, $y=1-p$ so that $x+y=1$: $np=\sum_rr\binom nrp^r(1-p)^{n-r}=E[X]$.
-> **(b) By linearity** (2 Sep, no independence needed for the mean): $E[X]=\sum_iE[X_i]=n\,p$, since $E[X_i]=1\cdot p+0\cdot(1-p)=p$.
+> **(a) By the binomial theorem** (class notes, last page). Differentiate $(x+y)^n=\sum_r\binom nrx^ry^{n-r}$ in $x$ and multiply by $x$:
+>
+> $$
+> nx(x+y)^{n-1}=\sum_rr\binom nrx^ry^{n-r}.
+> $$
+>
+> Set $x=p$, $y=1-p$ so that $x+y=1$: $np=\sum_rr\binom nrp^r(1-p)^{n-r}=E[X]$.
+> **(b) By linearity** (2 Sep, no independence needed for the mean):
+>
+> $$
+> E[X]=\sum_iE[X_i]=n\,p,
+> $$
+>
+> since $E[X_i]=1\cdot p+0\cdot(1-p)=p$.
 
 > [!example] Two coins with different biases (28 Aug sheet, problem 6)
 > - Heads probabilities $0.6$ and $0.7$, independent; $X$ = total heads. $P[X=0]=0.4\cdot0.3=0.12$, $P[X=1]=0.6\cdot0.3+0.4\cdot0.7=0.46$, $P[X=2]=0.42$, and $E[X]=0.6+0.7=1.3$.
 > - It is **not** binomial (the probabilities differ), yet linearity still gives the mean.
 
 > [!key] Discrete uniform
-> On a finite set $\Omega$: $P[X=x]=1/|\Omega|$. For $\{1,\dots,n\}$, $E[X]=\tfrac{n+1}2$. 🔵 A related but *different* law: the **maximum** of 5 slips drawn without replacement from $\{1,\dots,100\}$ is **not** uniform; its mean is $k(N+1)/(k+1)=5\cdot101/6=84.17$ (the 5 slips cut $\{0,\dots,101\}$ into 6 gaps of equal expected length $101/6$, and the maximum sits 5 gaps up).
+> On a finite set $\Omega$: $P[X=x]=1/|\Omega|$.
+>
+> For $\{1,\dots,n\}$, $E[X]=\tfrac{n+1}2$. 🔵 A related but *different* law: the **maximum** of 5 slips drawn without replacement from $\{1,\dots,100\}$ is **not** uniform; its mean is $k(N+1)/(k+1)=5\cdot101/6=84.17$ (the 5 slips cut $\{0,\dots,101\}$ into 6 gaps of equal expected length $101/6$, and the maximum sits 5 gaps up).
 
 > [!key] The hypergeometric
 > An urn has $w$ white and $b$ black balls; draw $n$ without replacement; $X$ = number of white balls:
@@ -181,7 +205,11 @@ flowchart LR
 > - Check the support in each problem. See [[PR06 Moments Generating Functions and Limit Theorems]] §3.2.
 
 > [!derivation] Derivation · $E[X]=1/p$, two ways
-> *Series:* $E[X]=\sum_{n\ge1}n\,q^{n-1}p=p\,\dfrac{d}{dq}\sum_{n\ge0}q^n=p\,\dfrac1{(1-q)^2}=\dfrac1p$.
+> *Series:*
+>
+> $$
+> E[X]=\sum_{n\ge1}n\,q^{n-1}p=p\,\dfrac{d}{dq}\sum_{n\ge0}q^n=p\,\dfrac1{(1-q)^2}=\dfrac1p.
+> $$
 > *First step* 🟡 (conditioning, PR02): with probability $p$ the first trial succeeds ($X=1$); otherwise one trial is spent and the process restarts:
 >
 > $$
@@ -226,7 +254,11 @@ flowchart LR
 > Fix $k$ and let $n\to\infty$:
 > $$\binom nk\Big(\frac cn\Big)^k\Big(1-\frac cn\Big)^{n-k}=\frac{c^k}{k!}\cdot\underbrace{\frac{n(n-1)\cdots(n-k+1)}{n^k}}_{\to1}\cdot\underbrace{\Big(1-\frac cn\Big)^{n}}_{\to e^{-c}}\cdot\underbrace{\Big(1-\frac cn\Big)^{-k}}_{\to1}\ \longrightarrow\ e^{-c}\frac{c^k}{k!}.$$
 > So $\text{Poisson}(c)$ is the law of the number of **rare events** (many chances $n$, each of tiny probability $c/n$).
-> *Mean:* $E[X]=\sum_{n\ge1}n\,e^{-\lambda}\dfrac{\lambda^n}{n!}=\lambda e^{-\lambda}\sum_{n\ge1}\dfrac{\lambda^{n-1}}{(n-1)!}=\lambda$.
+> *Mean:*
+>
+> $$
+> E[X]=\sum_{n\ge1}n\,e^{-\lambda}\dfrac{\lambda^n}{n!}=\lambda e^{-\lambda}\sum_{n\ge1}\dfrac{\lambda^{n-1}}{(n-1)!}=\lambda.
+> $$
 
 > [!example] How good is the approximation? (🔵)
 > $P[X\le2]$ for Poisson$(3.2)$ is $0.3799$; for Binomial$(100,0.032)$ it is $0.3758$ and for Binomial$(1000,0.0032)$ it is $0.3795$. The total-variation distance between Binomial$(n,3.2/n)$ and Poisson$(3.2)$ is $0.0080$ at $n=100$, $0.00079$ at $n=1000$ and $0.00008$ at $n=10{,}000$: it shrinks like $1/n$ (Figure PR3.1 C), well inside the known bound $\mathrm{TV}\le c^2/n$ (Le Cam: $0.102$ at $n=100$) and the sharper $\mathrm{TV}\le(1-e^{-c})\,c/n$ (Barbour–Hall: $0.031$); here TV $=\tfrac12\sum_k|p_{\rm bin}(k)-p_{\rm Poi}(k)|$.

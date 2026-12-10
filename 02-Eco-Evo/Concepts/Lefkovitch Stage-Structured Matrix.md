@@ -40,7 +40,9 @@ $\lambda$ appears in $x$, so the matrix and its eigenvalue are found by iteratin
 > - The rebuilt matrix equals Table 2 to within 0.003.
 
 > [!pitfall] $G$ is not "probability of growing" alone
-> The slide glosses $G$ as "probability of going to the next stage" and $P$ as "of remaining"; Crowder et al. define them with survival included, so $P_i+G_i=\sigma_i$ and mortality $1-\sigma_i$ is the part missing from the column sum. The long stage keeps a *small* $G$ (only the oldest eighth of an 8-year stage leaves each year).
+> The slide glosses $G$ as "probability of going to the next stage" and $P$ as "of remaining"; Crowder et al. define them with survival included, so $P_i+G_i=\sigma_i$ and mortality $1-\sigma_i$ is the part missing from the column sum.
+>
+> The long stage keeps a *small* $G$ (only the oldest eighth of an 8-year stage leaves each year).
 
 - Age or stage? Use age when age fixes fate and is known; stage when size or development fixes fate and ages are uncertain.
 - The analysis ([[Dominant Eigenvalue and Perron-Frobenius Theorem]], [[Sensitivity and Elasticity of Growth Rate]]) is identical.

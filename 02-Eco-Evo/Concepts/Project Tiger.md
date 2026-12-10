@@ -39,7 +39,9 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 
 > [!example] Growth rates and cautions
 > 1,827 to 4,000 over 11 years: $\ln(4000/1827)/11=0.071$ per year; $1411\to1706$ (2008–2011): 6.3 % per year; $1706\to2967$ (2011–2018): 7.9 % per year; the 2018 interval is $-12\,\%/+13\,\%$. These come from different survey methods (pugmarks versus camera traps), so they are not one time series. Reserve area rose $\times2.9$ (1973–2007); the 2018 count is about 7 % of the early-20th-century figure.
-> **Design:** site criteria (undisturbed, high prey and predator numbers, no mining or timber, spread across states), core and buffer areas, corridors, no cattle or forest harvest, patrolling. **Reversals:** political will under farmer pressure, encroachment of buffers, prey loss, poaching, funds; Sariska lost its tigers; Madhya Pradesh lost 65 % in the period cited.
+> **Design:** site criteria (undisturbed, high prey and predator numbers, no mining or timber, spread across states), core and buffer areas, corridors, no cattle or forest harvest, patrolling.
+>
+> **Reversals:** political will under farmer pressure, encroachment of buffers, prey loss, poaching, funds; Sariska lost its tigers; Madhya Pradesh lost 65 % in the period cited.
 
 **Global and local.** About 70 % of the world's wild tigers are in India; CITES (1973) regulates trade. Human-wildlife conflict: elephants and railways, and **lemon trees in Assam** as an elephant-repellent barrier.
 

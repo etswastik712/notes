@@ -20,7 +20,9 @@ tags: [subject/classical-mechanics, type/chapter, taught, extra/book, extra/beyo
 > [!warning] Source status (every citation below was read in this session)
 > Overview block 2: "small oscillations" among the applications of the equations of motion. No IISERP lecture notes exist in the folder.
 >
-> **Read directly:** Landau-Lifshitz Vol. 1 §21 (free oscillations in one dimension, printed pp. 58-60), §22 (forced oscillations, resonance and beats, pp. 61-63, up to (22.9)), §23 (several degrees of freedom, pp. 65-70, including Problem 1); Alam (IISER Kolkata notes) §1.3 (the double pendulum, pp. 4-5). pdf = printed + 28. **Not cited because not read:** LL §24 (vibrations of molecules), §25 and §26 (damped and forced oscillations under friction: the damped case here is my own derivation from the Rayleigh function of CM02), §27-29 (parametric resonance, anharmonic oscillations), Goldstein Ch. 6, Thornton Ch. 12, Gregory Ch. 15, Alam §1.2 beyond its opening.
+> **Read directly:** Landau-Lifshitz Vol. 1 §21 (free oscillations in one dimension, printed pp. 58-60), §22 (forced oscillations, resonance and beats, pp. 61-63, up to (22.9)), §23 (several degrees of freedom, pp. 65-70, including Problem 1); Alam (IISER Kolkata notes) §1.3 (the double pendulum, pp. 4-5). pdf = printed + 28.
+>
+> **Not cited because not read:** LL §24 (vibrations of molecules), §25 and §26 (damped and forced oscillations under friction: the damped case here is my own derivation from the Rayleigh function of CM02), §27-29 (parametric resonance, anharmonic oscillations), Goldstein Ch. 6, Thornton Ch. 12, Gregory Ch. 15, Alam §1.2 beyond its opening.
 
 > [!syllabus] Syllabus map
 > 🟢 **In course overview**: §1 expansion about equilibrium, §2 one-dimensional oscillator, §4 several degrees of freedom and normal coordinates.
@@ -37,7 +39,9 @@ tags: [subject/classical-mechanics, type/chapter, taught, extra/book, extra/beyo
 > - handle the double pendulum and other coupled systems, with numbers.
 
 > [!intuition] The one-sentence story
-> Near a stable equilibrium every system is a set of springs: potential and kinetic energy are both quadratic forms, and a single linear change of variables diagonalises both at once. The resulting normal coordinates oscillate independently, so any small motion is a superposition of $s$ simple harmonic motions at fixed frequencies; that is why the spectrum of a molecule, a bridge or a crystal is a list of numbers.
+> Near a stable equilibrium every system is a set of springs: potential and kinetic energy are both quadratic forms, and a single linear change of variables diagonalises both at once.
+>
+> The resulting normal coordinates oscillate independently, so any small motion is a superposition of $s$ simple harmonic motions at fixed frequencies; that is why the spectrum of a molecule, a bridge or a crystal is a list of numbers.
 
 ```mermaid
 flowchart LR
@@ -98,7 +102,9 @@ $$x=a\cos(\omega t+\alpha)+\frac{f}{2m\omega}\,t\sin(\omega t+\beta)\qquad(22.5)
 > - At $\gamma=2.1$: $x=\dfrac{\cos\gamma t-\cos\omega t}{\omega^2-\gamma^2}$, so the maximum amplitude is $2/|\omega^2-\gamma^2|=4.878$ (integrated: $4.8780$) and the beat envelope has period $2\pi/\epsilon=62.8$.
 
 > [!note] Damping (🔵, not from LL)
-> With the Rayleigh function of CM02 §6.2 ($\mathcal F=\tfrac12b\dot x^2$) the equation is $m\ddot x+b\dot x+kx=F(t)$, and for free motion $x\propto e^{-bt/2m}\cos\omega_dt$ with $\omega_d=\sqrt{\omega^2-(b/2m)^2}$ (CM02 Worked example 6: $\omega_d=1.9975$, decay rate $0.2$). The resonance peak of the forced steady state is then finite, of height $\sim f/(b\omega)$; LL §25-26 treat this, which I have not read.
+> With the Rayleigh function of CM02 §6.2 ($\mathcal F=\tfrac12b\dot x^2$) the equation is $m\ddot x+b\dot x+kx=F(t)$, and for free motion $x\propto e^{-bt/2m}\cos\omega_dt$ with $\omega_d=\sqrt{\omega^2-(b/2m)^2}$ (CM02 Worked example 6: $\omega_d=1.9975$, decay rate $0.2$).
+>
+> The resonance peak of the forced steady state is then finite, of height $\sim f/(b\omega)$; LL §25-26 treat this, which I have not read.
 
 ## 3. Several degrees of freedom (LL §23)
 ### 3.1 The Lagrangian and the equations of motion
@@ -151,7 +157,9 @@ $$
 L=\tfrac12\sum(\dot Q_\alpha^2-\omega_\alpha^2Q_\alpha^2).
 $$
 
-**Degeneracy.** If some roots coincide, the general form (23.9) is unchanged, with the same number $s$ of terms; a multiple frequency corresponds to as many normal coordinates as its multiplicity, but their choice is not unique (any linear transformation preserving $\sum\dot Q^2$ and $\sum Q^2$). LL's example: a particle in a constant external field in three dimensions, $L=\tfrac12m(\dot x^2+\dot y^2+\dot z^2)-\tfrac12(k_1x^2+k_2y^2+k_3z^2)$ after choosing axes that diagonalise $U$ (23.14): normal oscillations along $x,y,z$ with $\omega_i=\sqrt{k_i/m}$, all equal for a central field $U=\tfrac12kr^2$.
+**Degeneracy.** If some roots coincide, the general form (23.9) is unchanged, with the same number $s$ of terms; a multiple frequency corresponds to as many normal coordinates as its multiplicity, but their choice is not unique (any linear transformation preserving $\sum\dot Q^2$ and $\sum Q^2$).
+
+LL's example: a particle in a constant external field in three dimensions, $L=\tfrac12m(\dot x^2+\dot y^2+\dot z^2)-\tfrac12(k_1x^2+k_2y^2+k_3z^2)$ after choosing axes that diagonalise $U$ (23.14): normal oscillations along $x,y,z$ with $\omega_i=\sqrt{k_i/m}$, all equal for a central field $U=\tfrac12kr^2$.
 
 ### 3.4 Forced oscillations by projection (23.15)-(23.17)
 With external forces the Lagrangian is $L=L_0+\sum_kF_k(t)x_k$; in normal coordinates $L=\sum_\alpha\tfrac12(\dot Q_\alpha^2-\omega_\alpha^2Q_\alpha^2)+\sum_\alpha f_\alpha(t)Q_\alpha$ with $f_\alpha=\sum_kF_k\Delta_{k\alpha}/\sqrt{m_\alpha}$ (projection of the force on each mode), and the equations are
@@ -184,7 +192,9 @@ $$\ddot Q_\alpha+\omega_\alpha^2Q_\alpha=f_\alpha(t),$$
 > - This is the principle of the **dynamic vibration absorber**: attach a tuned secondary oscillator, and the primary stops at its own resonance.
 
 ## 4. The double pendulum (🟡, Alam §1.3)
-Two masses on rigid rods ($l_1,l_2$), two degrees of freedom, coordinates $\theta_1,\theta_2$. Alam writes $x_1=l_1\sin\theta_1$, $y_1=-l_1\cos\theta_1$, $x_2=l_1\sin\theta_1+l_2\sin\theta_2$, $y_2=-l_1\cos\theta_1-l_2\cos\theta_2$, with $v_2^2=l_1^2\dot\theta_1^2+l_2^2\dot\theta_2^2+2l_1l_2\dot\theta_1\dot\theta_2\cos(\theta_2-\theta_1)$ ("the cross term arises because both masses contribute to the motion of the second particle") and
+Two masses on rigid rods ($l_1,l_2$), two degrees of freedom, coordinates $\theta_1,\theta_2$.
+
+Alam writes $x_1=l_1\sin\theta_1$, $y_1=-l_1\cos\theta_1$, $x_2=l_1\sin\theta_1+l_2\sin\theta_2$, $y_2=-l_1\cos\theta_1-l_2\cos\theta_2$, with $v_2^2=l_1^2\dot\theta_1^2+l_2^2\dot\theta_2^2+2l_1l_2\dot\theta_1\dot\theta_2\cos(\theta_2-\theta_1)$ ("the cross term arises because both masses contribute to the motion of the second particle") and
 
 $$T=\tfrac12(m_1+m_2)l_1^2\dot\theta_1^2+\tfrac12m_2l_2^2\dot\theta_2^2+m_2l_1l_2\dot\theta_1\dot\theta_2\cos(\theta_2-\theta_1),$$
 
@@ -212,7 +222,9 @@ $$L=\tfrac12(m_1+m_2)l_1^2\dot\theta_1^2+\tfrac12m_2l_2^2\dot\theta_2^2+m_2l_1l_
 > - **Check against the full nonlinear equations** (integrated with energy conserved to $10^{-13}$): starting on a mode at amplitude $0.02$ rad, the measured periods are $2.6211$ s and $1.0865$ s, versus $2.6211$ s and $1.0857$ s predicted: agreement to $3\times10^{-5}$ and $7\times10^{-4}$ (the small difference is the amplitude dependence the quadratic theory omits).
 
 > [!example] Worked example 6: three equal masses on four springs (🔵)
-> Fixed ends, $m_{ik}=m\delta_{ik}$, $k_{ik}=k\begin{pmatrix}2&-1&0\\-1&2&-1\\0&-1&2\end{pmatrix}$: $\omega^2/(k/m)=2-\sqrt2,\ 2,\ 2+\sqrt2$ ($0.5858,\ 2,\ 3.4142$), with mode shapes $(1,\sqrt2,1)$, $(1,0,-1)$, $(1,-\sqrt2,1)$ (the middle mass is at rest in the middle mode). In the limit of many masses this chain becomes the vibrating string and the normal modes become standing waves: the continuous version is the subject of the Waves vault ([[Waves - Course Map]]).
+> Fixed ends, $m_{ik}=m\delta_{ik}$, $k_{ik}=k\begin{pmatrix}2&-1&0\\-1&2&-1\\0&-1&2\end{pmatrix}$: $\omega^2/(k/m)=2-\sqrt2,\ 2,\ 2+\sqrt2$ ($0.5858,\ 2,\ 3.4142$), with mode shapes $(1,\sqrt2,1)$, $(1,0,-1)$, $(1,-\sqrt2,1)$ (the middle mass is at rest in the middle mode).
+>
+> In the limit of many masses this chain becomes the vibrating string and the normal modes become standing waves: the continuous version is the subject of the Waves vault ([[Waves - Course Map]]).
 
 ![[fig_cm06_oscillations.png]]
 

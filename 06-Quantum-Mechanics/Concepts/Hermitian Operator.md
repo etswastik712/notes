@@ -23,7 +23,9 @@ tags: [subject/qm, type/concept, taught, extra/book, extra/beyond, src/lecture-n
 
 ## Why the two properties
 > [!extra-beyond]- 🔵 Extra (beyond): proofs
-> If $\hat A\phi=a\phi$: $\langle\phi|\hat A\phi\rangle=a\langle\phi|\phi\rangle$ and, by Hermiticity, also $=\langle\hat A\phi|\phi\rangle=a^*\langle\phi|\phi\rangle$; so $a=a^*$. If $\hat A\phi_a=a\phi_a$, $\hat A\phi_b=b\phi_b$: $b\langle\phi_a|\phi_b\rangle=\langle\phi_a|\hat A\phi_b\rangle=\langle\hat A\phi_a|\phi_b\rangle=a\langle\phi_a|\phi_b\rangle$, so $(a-b)\langle\phi_a|\phi_b\rangle=0$.
+> If $\hat A\phi=a\phi$: $\langle\phi|\hat A\phi\rangle=a\langle\phi|\phi\rangle$ and, by Hermiticity, also $=\langle\hat A\phi|\phi\rangle=a^*\langle\phi|\phi\rangle$; so $a=a^*$.
+>
+> If $\hat A\phi_a=a\phi_a$, $\hat A\phi_b=b\phi_b$: $b\langle\phi_a|\phi_b\rangle=\langle\phi_a|\hat A\phi_b\rangle=\langle\hat A\phi_a|\phi_b\rangle=a\langle\phi_a|\phi_b\rangle$, so $(a-b)\langle\phi_a|\phi_b\rangle=0$.
 
 $\hat x$ and $\hat p=-i\hbar\,\mathrm d/\mathrm dx$ are Hermitian (integrate by parts, boundary terms vanish for normalisable states); $\hat H$ is Hermitian for real $V$. Complex $V$ breaks it and probability is not conserved ([[Probability Current]]).
 

@@ -43,7 +43,9 @@ tags: [subject/landscapes, type/chapter, extra/book, src/papers, src/ai-notes, s
 > &=\frac{u^2B}{gr}.
 > \end{aligned}
 > $$
-> For the Gomati bend of [[FR03 Flow at a River Bend with CCHE2D (Das and Biswal 2023)]] ($B=42.7$ m, $r=60.2$ m) and $u=0.56$ m/s: $\Delta h=2.3$ cm; for $u=0.77$ m/s: $4.3$ cm (`scripts/fr_numbers.py`). *A few centimetres of tilt is all it takes to drive the helical flow.* The paper's two momentum equations (their Eqs. 1–2, for the downstream and transverse directions in cylindrical coordinates) contain exactly these terms plus the shear stresses; after dropping time derivatives (steady flow) and the small vertical velocity, only the **transverse** component $v$ of the secondary current matters.
+> For the Gomati bend of [[FR03 Flow at a River Bend with CCHE2D (Das and Biswal 2023)]] ($B=42.7$ m, $r=60.2$ m) and $u=0.56$ m/s: $\Delta h=2.3$ cm; for $u=0.77$ m/s: $4.3$ cm (`scripts/fr_numbers.py`).
+>
+> *A few centimetres of tilt is all it takes to drive the helical flow.* The paper's two momentum equations (their Eqs. 1–2, for the downstream and transverse directions in cylindrical coordinates) contain exactly these terms plus the shear stresses; after dropping time derivatives (steady flow) and the small vertical velocity, only the **transverse** component $v$ of the secondary current matters.
 
 ## 2. What a small-perturbation stability analysis does
 > [!key] The method in four steps
@@ -51,8 +53,12 @@ tags: [subject/landscapes, type/chapter, extra/book, src/papers, src/ai-notes, s
 > 2. **Perturb** the channel axis by a small sinuous displacement of wavenumber $k$, and write the perturbation as $e^{i(kx-\omega t)}$ with *complex* $\omega$.
 > 3. **Linearise** the equations (keep terms linear in the small perturbation), obtaining an algebraic relation $\omega(k)$.
 > 4. **Read the answer:** the imaginary part of $\omega$ is a **growth rate** (positive: the perturbation grows, the channel is unstable) and the real part gives a **migration speed** $\operatorname{Re}\omega/k$ (the meander moves downstream).
-> This is the same procedure as for waves and diffusion in [[Fourier and Laplace Transforms]] §6, and the growth/migration split is exactly the **pole** picture of §7.6 ($s=-i\omega$: $\operatorname{Re}s$ is growth or decay, $\operatorname{Im}s$ is oscillation). It is also the method of the AI-written notes on braiding ([[river_braiding-1.pdf]], Ch. 4), where the unstable perturbation is a *bar* instead of a sinuous axis.
-> **The paper's result for the linear equation:** orthogonal components of the solution give **the rates of meander growth and downstream migration**. The key parameter is the **phase shift angle** $\phi$ between the secondary current and the axis displacement: how far (in phase) the bed-sediment-moving spiral lags or leads the sinuous channel.
+> This is the same procedure as for waves and diffusion in [[Fourier and Laplace Transforms]] §6, and the growth/migration split is exactly the **pole** picture of §7.6 ($s=-i\omega$: $\operatorname{Re}s$ is growth or decay, $\operatorname{Im}s$ is oscillation).
+>
+> It is also the method of the AI-written notes on braiding ([[river_braiding-1.pdf]], Ch. 4), where the unstable perturbation is a *bar* instead of a sinuous axis.
+> **The paper's result for the linear equation:** orthogonal components of the solution give **the rates of meander growth and downstream migration**.
+>
+> The key parameter is the **phase shift angle** $\phi$ between the secondary current and the axis displacement: how far (in phase) the bed-sediment-moving spiral lags or leads the sinuous channel.
 
 ## 3. The conclusions of the paper
 > [!example] What Njenga et al. report (abstract, §5)

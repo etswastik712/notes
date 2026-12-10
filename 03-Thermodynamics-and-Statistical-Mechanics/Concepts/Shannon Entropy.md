@@ -19,7 +19,9 @@ tags: [subject/thermo, type/concept, src/book, src/own-notes, status/draft]
 > The average surprise of a random outcome, or $\tfrac1N\ln$(number of typical sequences) of a long message.
 
 > [!example] Numbers (recomputed)
-> Fair coin 1 bit; fair die $\log_26=2.585$ bits; coin with $p=0.1$: $0.469$ bit, so $10^6$ flips need $4.69\times10^5$ bits; $N=1000$ flips: $\ln g\approx325$ nats against $1000\ln2=693$. When all $\Omega$ microstates are equally likely $S=\ln\Omega$ (Boltzmann); in general $-k_B\sum p\ln p$ is Gibbs's entropy ([[Statistical Entropy]]).
+> Fair coin 1 bit; fair die $\log_26=2.585$ bits; coin with $p=0.1$: $0.469$ bit, so $10^6$ flips need $4.69\times10^5$ bits; $N=1000$ flips: $\ln g\approx325$ nats against $1000\ln2=693$.
+>
+> When all $\Omega$ microstates are equally likely $S=\ln\Omega$ (Boltzmann); in general $-k_B\sum p\ln p$ is Gibbs's entropy ([[Statistical Entropy]]).
 
 *Maximum entropy:* with $\langle F\rangle$ fixed, $p_i\propto e^{-\lambda F_i}$ — the Boltzmann factor.
 

@@ -115,7 +115,9 @@ Same latitude (10–20°N), same monsoon, different ledgers (Joy's box means):
 | E − P (mm day⁻¹) | **+2.6** (deck: +2.5) | **−1.1**, *plus the rivers* |
 | surface σ (kg m⁻³) | 23.4 (🔵 23.5) | 20.7 (🔵 20.7) |
 
-The Bay is fresh because the Ganga–Brahmaputra and others (Irrawaddy, Mahanadi) drain into it and monsoon rain falls on it; the Arabian Sea is salty because little river water reaches it, evaporation is high and the subsiding monsoon air suppresses rain there (the subtropical recipe again; slide notes flag the Red Sea/Persian Gulf outflows and the river details as general knowledge, ⚠ not from a course reading). The difference goes down to at least 500 m in salinity, but **below ≈ 200 m the densities are the same** (σ 26.15 and 26.14 at 200 m: temperature makes up the difference); above, the Bay's water is much lighter.
+The Bay is fresh because the Ganga–Brahmaputra and others (Irrawaddy, Mahanadi) drain into it and monsoon rain falls on it; the Arabian Sea is salty because little river water reaches it, evaporation is high and the subsiding monsoon air suppresses rain there (the subtropical recipe again; slide notes flag the Red Sea/Persian Gulf outflows and the river details as general knowledge, ⚠ not from a course reading).
+
+The difference goes down to at least 500 m in salinity, but **below ≈ 200 m the densities are the same** (σ 26.15 and 26.14 at 200 m: temperature makes up the difference); above, the Bay's water is much lighter.
 
 - **A freshwater lid.** Fresh water poured gently on salt water stays separate; the Bay does this all the time.
 - The wind's stirring stops at a strong density step ([[CL23 The Ocean's Ledger II - Heat Capacity and Climate Inertia]] §4), so the Bay's mixed layer stays shallow and the sunlight's heat is spread over a thin layer: the surface stays warm (WOCE annual mean **28.3 °C against 27.5 °C** though both get comparable sunlight).
@@ -174,7 +176,11 @@ The Bay is fresh because the Ganga–Brahmaputra and others (Irrawaddy, Mahanadi
 - T and S are set only at the surface (heating, cooling, rain, evaporation, freezing); below the mixed layer they change only by **mixing** with neighbours, which in the deep ocean is very weak (Stewart p. 223, read: "water properties… are formed only when the water is at the surface or in the mixed layer… once the water sinks below the mixed layer temperature and salinity can change only by mixing with adjacent water masses").
 - So a parcel carries its birth T and S for decades to centuries; such **conservative** properties are why oceanographers plot T against S rather than depth. (Oxygen is only partly conserved: respiration uses it. Stewart's tracer list: salinity, oxygen, silicates, phosphates, ³He, tritium with half-life 12.3 yr, fluorocarbons, SF₆; the absence of tritium south of 30°N after 25 years implies a mean flow of **under a mm s⁻¹**; p. 228, read.)
 
-**What a water mass is.** The concept comes from meteorology (Bjerknes' air masses and fronts). Tomczak's definition quoted by Stewart (p. 223, read): a **body of water with a common formation history, having its origin in a physical region of the ocean**; in its formation region it has exclusive occupation of a part of the ocean, elsewhere it shares the ocean with other water masses with which it mixes. Three rules for reading a T–S diagram (handout, Stewart pp. 224):
+**What a water mass is.** The concept comes from meteorology (Bjerknes' air masses and fronts).
+
+Tomczak's definition quoted by Stewart (p. 223, read): a **body of water with a common formation history, having its origin in a physical region of the ocean**; in its formation region it has exclusive occupation of a part of the ocean, elsewhere it shares the ocean with other water masses with which it mixes.
+
+Three rules for reading a T–S diagram (handout, Stewart pp. 224):
 - mixing two water masses gives a **straight line** between their points (🔵 to first order); a 50–50 mix sits halfway;
 - mixing three gives two lines meeting at a corner, which further mixing rounds off (the kinks of the 30°S profile);
 - **mixing makes water denser** (the σ lines curve): 🔵 a 50–50 mix of AAIW and NADW is only 0.001 kg m⁻³ denser than the mean of the two (the σ lines are almost straight over the short stretch between them, so there is little curvature to exploit), but for a warm–cold pair of equal σ (0 °C/34.0 and 20 °C/38.3, σ = 27.30) the mixture is **0.56 kg m⁻³ denser than either**: mixing alone can make water sink (cabbeling).
@@ -256,7 +262,15 @@ The Bay is fresh because the Ganga–Brahmaputra and others (Irrawaddy, Mahanadi
 > [[earth-and-climate/climate/lecture-notes-slides/EC2113 Module 3 Revision Booklet - The Ocean's Ledger.pdf#page=9|Revision booklet, p. 9]]
 
 > [!extra-beyond]+ 🔵 Extra (beyond): regional examples for reading a temperature–salinity section
-> **Atlantic:** winter mixing and subduction ventilate subtropical mode and central waters above the deep branch. Saline Mediterranean overflow entrains Atlantic water near Gibraltar before spreading at intermediate depth, around 1 km in the booklet's schematic. **North Pacific:** Okhotsk shelf processes and mixing contribute to North Pacific Intermediate Water. It appears as a subsurface salinity minimum, distinct from abyssal formation through the North Pacific’s fresh surface cap. **Indian Ocean:** the Bay of Bengal’s freshwater cap suppresses mixing. Arabian Sea high-salinity water and saline Red Sea and Persian Gulf outflows contribute at different depths.
+> **Atlantic:** winter mixing and subduction ventilate subtropical mode and central waters above the deep branch.
+>
+> Saline Mediterranean overflow entrains Atlantic water near Gibraltar before spreading at intermediate depth, around 1 km in the booklet's schematic.
+>
+> **North Pacific:** Okhotsk shelf processes and mixing contribute to North Pacific Intermediate Water.
+>
+> It appears as a subsurface salinity minimum, distinct from abyssal formation through the North Pacific’s fresh surface cap. **Indian Ocean:** the Bay of Bengal’s freshwater cap suppresses mixing.
+>
+> Arabian Sea high-salinity water and saline Red Sea and Persian Gulf outflows contribute at different depths.
 > The booklet gives indicative ranges for mode and overflow waters. In interpreting a diagram, use relative temperature, salinity, formation pathway and vertical order. Boundaries move by basin and season, so these ranges should not replace Joy’s particular sections.
 > [[earth-and-climate/climate/lecture-notes-slides/EC2113 Module 3 Revision Booklet - The Ocean's Ledger.pdf#page=5|revision booklet pp. 5–8]]
 

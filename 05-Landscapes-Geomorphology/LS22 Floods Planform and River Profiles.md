@@ -90,7 +90,9 @@ Flood frequency analysis fits the *annual maximum* discharge to an asymmetric di
 > - A&A (Box 12.3) state that the average annual flood "will plot at a recurrence interval of 2.3 years" on probability paper; this is *why*, and it holds for any Gumbel-distributed record, independent of $\mu$ and $\beta$.
 > - Bankfull flow, measured from channel cross-sections, indeed corresponds to $T\approx1.5$–2.5 yr in many rivers, close to the mean annual flood.
 
-The upper tail of **daily** flows is well fitted by a power law (A&A p.397, Molnar et al. 2006): the exceedance count $N(Q)\propto Q^{-\alpha+1}$ for a pdf $\propto Q^{-\alpha}$, and the exponent $\alpha$ **decreases with aridity** (heavier tails: dry catchments are flashier). In a dry climate the extreme floods are relatively larger, which moves $Q_e$ to a rarer event.
+The upper tail of **daily** flows is well fitted by a power law (A&A p.397, Molnar et al. 2006): the exceedance count $N(Q)\propto Q^{-\alpha+1}$ for a pdf $\propto Q^{-\alpha}$, and the exponent $\alpha$ **decreases with aridity** (heavier tails: dry catchments are flashier).
+
+In a dry climate the extreme floods are relatively larger, which moves $Q_e$ to a rarer event.
 
 ### 1.3 The sediment rating curve
 - Suspended-sediment load against discharge is a power law $Q_s=aQ^{j}$ with $j$ typically 2–3 (A&A p.399, Leopold and Maddock's Powder River data, $j$ slightly below 2): **doubling the discharge multiplies the sediment load by $2^j=4$–8**.
@@ -107,7 +109,9 @@ The upper tail of **daily** flows is well fitted by a power law (A&A p.397, Moln
 Quantitatively (Amazon, A&A p.413): sediment concentration in the overbank water was $0.33$ of the channel-mean (140–80 mg/L along 2000 km), because only the upper, fine-grained water leaves the channel. The large rivers also exchange water through floodplain channels that reverse flow during a flood (the Amazon section below).
 
 ## 3. Braided rivers
-**When do rivers braid?** A&A (p.400) give three conditions: (1) **non-cohesive banks** (no clay, no vegetation roots); (2) **bedload** transport; (3) **strongly fluctuating flow**, perhaps daily (glacial outwash is the classic case, e.g. the Chitina River, Alaska). The flow occupies several threads separated by mid-channel bars, sometimes the whole valley floor.
+**When do rivers braid?** A&A (p.400) give three conditions: (1) **non-cohesive banks** (no clay, no vegetation roots); (2) **bedload** transport; (3) **strongly fluctuating flow**, perhaps daily (glacial outwash is the classic case, e.g. the Chitina River, Alaska).
+
+The flow occupies several threads separated by mid-channel bars, sometimes the whole valley floor.
 
 > [!derivation] Derivation · 🟡 Extra · book: depth is pinned, so width is free
 > **1.** With cohesionless banks the channel can only deepen until the bed stress reaches the threshold for motion; any more and the banks erode and the channel widens:
@@ -149,7 +153,9 @@ $$(1-\lambda)\,\frac{\partial z}{\partial t}=-\frac{\partial q_s}{\partial x}$$
 - The deposit is a point-bar sequence that fines upward (coarse grains travel at the thalweg; only fines reach high on the bar), capped by overbank silt: the classic fining-upward cycle of the rock record.
 
 ### 4.2 Sinuosity and cutoffs
-Lengthening alone would make sinuosity grow without bound; it does not, because **cutoffs** shorten the river: a **neck cutoff** when migration pinches off a loop, or a **chute cutoff** when a flood carves a shortcut across it. The cut-off loops are **oxbow lakes**, ecologically important and filled slowly by overbank deposition (A&A p.404; Constantine and Dunne 2008 show that oxbow lengths are lognormal with a mean that rises with sinuosity).
+Lengthening alone would make sinuosity grow without bound; it does not, because **cutoffs** shorten the river: a **neck cutoff** when migration pinches off a loop, or a **chute cutoff** when a flood carves a shortcut across it.
+
+The cut-off loops are **oxbow lakes**, ecologically important and filled slowly by overbank deposition (A&A p.404; Constantine and Dunne 2008 show that oxbow lengths are lognormal with a mean that rises with sinuosity).
 
 > [!derivation] Derivation · 🔵 Extra · beyond: the sine-generated curve and $S=1/J_0(\omega)$
 > **1.** A simple model of a meandering centreline lets the direction angle oscillate along the channel's arc length $s$: $\theta(s)=\omega\sin(2\pi s/\lambda_{ch})$, with $\omega$ the maximum deflection from the valley axis.
@@ -220,7 +226,9 @@ The mouth elevation, **base level**, is that of the lake or sea (relative to the
 >
 > $$z(x,t)=-h\,\operatorname{erfc}\Big(\frac{x}{2\sqrt{\kappa t}}\Big).$$
 >
-> **4.** I solved the equation by an explicit finite-difference scheme and compared: the maximum difference to the erfc solution is $10^{-4}$ m for $h=20$ m (script). *Numbers* ($\kappa=10^{5}$ m²/yr, an illustrative value): the drop is felt to 10 % of its size out to $x=2\sqrt{\kappa t}\,\operatorname{erfc}^{-1}(0.1)=2.33\sqrt{\kappa t}$, i.e. **23 km** after 1 kyr, **74 km** after 10 kyr and **230 km** after 100 kyr.
+> **4.** I solved the equation by an explicit finite-difference scheme and compared: the maximum difference to the erfc solution is $10^{-4}$ m for $h=20$ m (script).
+>
+> *Numbers* ($\kappa=10^{5}$ m²/yr, an illustrative value): the drop is felt to 10 % of its size out to $x=2\sqrt{\kappa t}\,\operatorname{erfc}^{-1}(0.1)=2.33\sqrt{\kappa t}$, i.e. **23 km** after 1 kyr, **74 km** after 10 kyr and **230 km** after 100 kyr.
 
 > [!intuition] Diffusion versus a wave
 > - The signal of a base-level fall spreads *diffusively* in an alluvial river, $x\sim\sqrt{\kappa t}$, rounding the corner and slowing as it spreads.
@@ -247,7 +255,9 @@ A&A (pp.411–414) close the chapter with the largest river on Earth, studied fo
 ### 7.1 The Ganga–Brahmaputra and the Bengal Fan (lecture, slide 29)
 <span class="scope-taught">taught</span> *[[l_fluvial.pdf#page=27|l_fluvial slides 27]], [[l_fluvial.pdf#page=29|29]]; arithmetic mine (`scripts/ls_fluvial_lecture_numbers.py`)*
 
-The lecture follows the Amazon budget with the Indian case: the Ganga and Brahmaputra carry **~700 Mt/yr** (slide 27), and the **Bengal Fan** is ~3000 km long, up to 1430 km wide, $3\times10^6$ km² in area with a sediment volume of **12.5 million km³** (slide 29, with a link to the EOS feature *The search for the severed head of the Himalayas*). The slide asks: *how much is stored in the floodplain (Indo-Gangetic Plains), and how much is evacuated or deposited per year?*
+The lecture follows the Amazon budget with the Indian case: the Ganga and Brahmaputra carry **~700 Mt/yr** (slide 27), and the **Bengal Fan** is ~3000 km long, up to 1430 km wide, $3\times10^6$ km² in area with a sediment volume of **12.5 million km³** (slide 29, with a link to the EOS feature *The search for the severed head of the Himalayas*).
+
+The slide asks: *how much is stored in the floodplain (Indo-Gangetic Plains), and how much is evacuated or deposited per year?*
 
 > [!example] 🧮 How many years of Himalayan erosion is the fan?
 > - Mass $=V\rho_b$ with a bulk density for compacted fan sediment of $1800$–$2200$ kg/m³ (an assumption, porosity ~20–35 %): $2.25$–$2.75\times10^{19}$ kg.

@@ -70,7 +70,9 @@ flowchart LR
 > *Warning:* a non-trivial centre is not enough ($D_6$); the series must climb to the *whole* group. A dihedral group of order $2^{k+1}$ has class $k$.
 
 > [!theorem] Theorem 1.1. Every finite $p$-group is nilpotent.
-> **1.** *Proof.* If $Z_i<P$ then $P/Z_i$ is a non-trivial $p$-group, so its centre is non-trivial ([[GT05 Actions Conjugation and Sylow Theorems]]); hence $Z_{i+1}>Z_i$.
+
+> [!proof]+ Proof
+> **1.** If $Z_i<P$ then $P/Z_i$ is a non-trivial $p$-group, so its centre is non-trivial ([[GT05 Actions Conjugation and Sylow Theorems]]); hence $Z_{i+1}>Z_i$.
 >
 > **2.** The orders strictly increase and are bounded by $|P|$, so the series reaches $P$. ∎ (Class bound: a non-Abelian $p$-group of order $p^n$ and class $c\ge2$ has class $\le n-1$.
 >
@@ -86,8 +88,18 @@ flowchart LR
 >
 > - **(b)$\Rightarrow$(c).** A maximal $M$ has $M<N_G(M)\le G$, so $N_G(M)=G$.
 > - **(c)$\Rightarrow$(d).** Let $P$ be a Sylow subgroup, $N=N_G(P)$ and suppose $N<G$; take a maximal subgroup $M\ge N$, normal in $G$ by (c).
-> - $P$ is Sylow in $M$ and $M\trianglelefteq G$, so the **Frattini argument** ([[GT05 Actions Conjugation and Sylow Theorems]]) gives $G=M\,N_G(P)=M$, contradiction; so $N=G$, $P\trianglelefteq G$.
-> - **(d)$\Rightarrow$(e).** Sylow subgroups $P_1,\ldots,P_r$ of different primes are normal with coprime orders, so they intersect trivially and commute elementwise ($[x,y]\in P_i\cap P_j=1$); the product has order $\prod|P_i|=|G|$, so $G=P_1\times\cdots\times P_r$.
+> - $P$ is Sylow in $M$ and $M\trianglelefteq G$, so the **Frattini argument** ([[GT05 Actions Conjugation and Sylow Theorems]]) gives
+>
+>   $$
+>   G=M\,N_G(P)=M,
+>   $$
+>
+>   contradiction; so $N=G$, $P\trianglelefteq G$.
+> - **(d)$\Rightarrow$(e).** Sylow subgroups $P_1,\ldots,P_r$ of different primes are normal with coprime orders, so they intersect trivially and commute elementwise ($[x,y]\in P_i\cap P_j=1$); the product has order $\prod|P_i|=|G|$, so
+>
+>   $$
+>   G=P_1\times\cdots\times P_r.
+>   $$
 > - **(e)$\Rightarrow$(a).** Each $P_i$ is nilpotent (Theorem 1.1) and the upper central series of a direct product is the product of the series ($Z_k(A\times B)=Z_k(A)\times Z_k(B)$), which reaches $G$. ∎ *Checks:* $S_3$ (Sylow 2-subgroups are three conjugates, not normal), $A_4$ (four Sylow 3-subgroups), $D_6$ (three Sylow 2-subgroups $V_4$) all fail (d), hence are not nilpotent, matching the series table.
 
 > [!example] A useful consequence
@@ -101,9 +113,13 @@ flowchart LR
 > If $\langle X\rangle<G$, then $\langle X\rangle$ lies in a maximal subgroup $M$; also $\Phi(G)\le M$, so $\langle X,\Phi(G)\rangle\le M<G$. ∎ So *to generate $G$ one need only generate $G/\Phi(G)$.*
 
 > [!theorem] Theorem 2.2 (Burnside basis theorem). For a $p$-group $P$, $P/\Phi(P)$ is elementary Abelian $C_p^d$, and every minimal generating set of $P$ has exactly $d=\log_p|P/\Phi(P)|$ elements.
-> **1.** *Proof.* Every maximal subgroup $M$ of $P$ is normal (Theorem 1.2(c)) and $P/M$ has no proper non-trivial subgroup, so it is a simple $p$-group, hence $C_p$ ([[GT04 Commutators Simple Groups and Composition Series]]): $M$ has index $p$ and contains $P'$ and all $p$-th powers.
+
+> [!proof]+ Proof
+> **1.** Every maximal subgroup $M$ of $P$ is normal (Theorem 1.2(c)) and $P/M$ has no proper non-trivial subgroup, so it is a simple $p$-group, hence $C_p$ ([[GT04 Commutators Simple Groups and Composition Series]]): $M$ has index $p$ and contains $P'$ and all $p$-th powers.
 >
-> **2.** Thus $\Phi(P)=\bigcap M\supseteq P'P^p$, and the natural map $P/\Phi(P)\to\prod_M P/M$ is injective, so $P/\Phi(P)$ embeds in a product of copies of $C_p$: it is elementary Abelian, a vector space over $\mathbb F_p$ of some dimension $d$. By Theorem 2.1 a set generates $P$ iff its image generates $P/\Phi(P)$, i.e. spans this vector space; a minimal such set is a basis, of size $d$. ∎ *Check:* the three maximal subgroups of $D_4$ (all of order 4) meet in $\langle r^2\rangle$ of order 2, so $D_4/\Phi\cong V_4$ and $D_4$ needs exactly $d=2$ generators ($r$ and a reflection).
+> **2.** Thus $\Phi(P)=\bigcap M\supseteq P'P^p$, and the natural map $P/\Phi(P)\to\prod_M P/M$ is injective, so $P/\Phi(P)$ embeds in a product of copies of $C_p$: it is elementary Abelian, a vector space over $\mathbb F_p$ of some dimension $d$.
+>
+> By Theorem 2.1 a set generates $P$ iff its image generates $P/\Phi(P)$, i.e. spans this vector space; a minimal such set is a basis, of size $d$. ∎ *Check:* the three maximal subgroups of $D_4$ (all of order 4) meet in $\langle r^2\rangle$ of order 2, so $D_4/\Phi\cong V_4$ and $D_4$ needs exactly $d=2$ generators ($r$ and a reflection).
 >
 > **3.** For non-nilpotent groups $\Phi$ can be trivial ($S_4$, $A_4$: computed), so the basis theorem is genuinely about $p$-groups.
 
@@ -114,7 +130,9 @@ flowchart LR
 
 ## 3. Small $p$-groups
 > [!proposition] Proposition 3.1. A group of order $p^n$ has a normal subgroup of every order $p^k$, $0\le k\le n$; the maximal subgroups have index $p$.
-> **1.** *Proof.* Induction on $n$. $Z(P)\ne1$ so by Cauchy contains a subgroup $A$ of order $p$, which is normal (central).
+
+> [!proof]+ Proof
+> **1.** Induction on $n$. $Z(P)\ne1$ so by Cauchy contains a subgroup $A$ of order $p$, which is normal (central).
 >
 > **2.** Apply induction to $P/A$ (order $p^{n-1}$): its normal subgroups of order $p^{k-1}$ pull back to normal subgroups of $P$ of order $p^k$.
 >

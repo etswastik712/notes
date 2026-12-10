@@ -30,7 +30,11 @@ tags: [subject/qm, type/chapter, extra/book, extra/beyond, src/book, status/draf
 
 <span class="scope-extra-book">extra · book</span> *Griffiths particle physics §7.1–7.3; Schwartz chs. 10–11; Avtar group.clifford-algebras*
 
-The relativistic condition is $E^2=\mathbf p^2+m^2$ in natural units. The scalar wave equation becomes second-order in time. Dirac sought a first-order equation $H=\boldsymbol\alpha\cdot\mathbf p+\beta m$. Squaring it forces $\{\alpha_i,\alpha_j\}=2\delta_{ij}$, $\{\alpha_i,\beta\}=0$, $\beta^2=I$. Four-dimensional matrices realise all these conditions. With $\gamma^0=\beta$ and $\gamma^i=\beta\alpha_i$, $\{\gamma^\mu,\gamma^\nu\}=2\eta^{\mu\nu}$ and
+The relativistic condition is $E^2=\mathbf p^2+m^2$ in natural units. The scalar wave equation becomes second-order in time. Dirac sought a first-order equation $H=\boldsymbol\alpha\cdot\mathbf p+\beta m$.
+
+Squaring it forces $\{\alpha_i,\alpha_j\}=2\delta_{ij}$, $\{\alpha_i,\beta\}=0$, $\beta^2=I$. Four-dimensional matrices realise all these conditions.
+
+With $\gamma^0=\beta$ and $\gamma^i=\beta\alpha_i$, $\{\gamma^\mu,\gamma^\nu\}=2\eta^{\mu\nu}$ and
 $$
 (i\gamma^\mu\partial_\mu-m)\psi=0,\qquad \eta=(+---).
 $$
@@ -156,7 +160,13 @@ Multiplying by $i\gamma^\nu\partial_\nu+m$ gives $(\Box+m^2)\psi=0$ componentwis
 >   \end{aligned}.
 >   $$
 >
-> **2.** Use $\sigma_i\sigma_j=\delta_{ij}+i\epsilon_{ijk}\sigma_k$. The antisymmetric part of $\pi_i\pi_j$ contributes half its commutator. Since $\sum_{ij}\epsilon_{ijk}\epsilon_{ij\ell}=2\delta_{k\ell}$, the square becomes $\boldsymbol\pi^2-q\hbar\,\boldsymbol\sigma\cdot\mathbf B$. Therefore
+> **2.** Use
+>
+> $$
+> \sigma_i\sigma_j=\delta_{ij}+i\epsilon_{ijk}\sigma_k.
+> $$
+>
+> The antisymmetric part of $\pi_i\pi_j$ contributes half its commutator. Since $\sum_{ij}\epsilon_{ijk}\epsilon_{ij\ell}=2\delta_{k\ell}$, the square becomes $\boldsymbol\pi^2-q\hbar\,\boldsymbol\sigma\cdot\mathbf B$. Therefore
 > $$
 > H_{\rm slow}=\frac{\boldsymbol\pi^2}{2m}+qV-\frac{q}{m}\mathbf S\cdot\mathbf B,\qquad \mathbf S=\frac{\hbar}{2}\boldsymbol\sigma .
 > $$

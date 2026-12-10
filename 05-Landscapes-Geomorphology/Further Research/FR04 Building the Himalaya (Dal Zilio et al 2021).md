@@ -72,7 +72,9 @@ tags: [subject/landscapes, type/chapter, extra/book, src/papers, src/slides, sta
 > | 3 m | 176 yr | 221 yr | 150 yr | 188 yr |
 > | 6 m | 353 yr | 441 yr | 300 yr | 375 yr |
 > | 10 m | 588 yr | 735 yr | 500 yr | 625 yr |
-> This reproduces the paper's "hundreds of years", and also shows why partial coupling ($\chi<1$) lengthens recurrence. **Sizes:** the $M_w7.8$ Gorkha earthquake has $M_0=10^{1.5\times7.8+9.1}=6.3\times10^{20}$ N m; an $M_w8.5$ event releases $7.1\times10^{21}$ N m, **11 times more** (a factor $10^{1.5\times0.7}$), consistent with a *complete* rupture releasing more accumulated strain than a partial one ([[LS09 Faults and Earthquakes]], Gutenberg–Richter depth layer).
+> This reproduces the paper's "hundreds of years", and also shows why partial coupling ($\chi<1$) lengthens recurrence.
+>
+> **Sizes:** the $M_w7.8$ Gorkha earthquake has $M_0=10^{1.5\times7.8+9.1}=6.3\times10^{20}$ N m; an $M_w8.5$ event releases $7.1\times10^{21}$ N m, **11 times more** (a factor $10^{1.5\times0.7}$), consistent with a *complete* rupture releasing more accumulated strain than a partial one ([[LS09 Faults and Earthquakes]], Gutenberg–Richter depth layer).
 
 ## 4. How to read the review (a reading plan)
 > [!question] Questions to carry while reading the body of the paper

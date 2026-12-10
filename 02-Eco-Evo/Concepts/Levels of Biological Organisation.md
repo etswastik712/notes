@@ -23,7 +23,9 @@ tags: [subject/eco-evo, type/concept, taught, extra/book, src/slides, src/book, 
 > - **Biome:** a large region defined by its climate and vegetation. **Biosphere:** all the ecosystems on Earth.
 
 > [!intuition] A city seen from different heights
-> From the street you meet individuals; from a rooftop, neighbourhoods; from a plane, the whole metropolis and the roads that tie it to others. Each height shows patterns invisible from the one below (traffic jams exist only at the scale of the road network), and each has its own natural clock: a person's day, a neighbourhood's decade, a city's century.
+> From the street you meet individuals; from a rooftop, neighbourhoods; from a plane, the whole metropolis and the roads that tie it to others.
+>
+> Each height shows patterns invisible from the one below (traffic jams exist only at the scale of the road network), and each has its own natural clock: a person's day, a neighbourhood's decade, a city's century.
 
 ![[fig_ee01_levels.png|520]]
 *The domain of BI2113 is the individual and everything above it. Population-and-above levels change on ecological time scales; changed trait values in a population are **microevolution**, and the accumulation of speciation events is **macroevolution** (longer time scales).*

@@ -39,7 +39,9 @@ tags: [subject/classical-mechanics, type/chapter, taught, extra/book, extra/beyo
 > - compute the eastward deflection of a falling body and the rotation of a Foucault pendulum, with numbers.
 
 > [!intuition] The one-sentence story
-> Newton's second law is only valid in an inertial frame, but the **action principle** is not tied to a frame: write the Lagrangian of a free particle in the inertial frame, substitute the coordinates of a moving frame, and Lagrange's equations give the equation of motion there. The extra terms are the "inertial forces": they are not interactions but the shadow of the frame's own acceleration, and they are proportional to the particle's mass, which is why they act like gravity.
+> Newton's second law is only valid in an inertial frame, but the **action principle** is not tied to a frame: write the Lagrangian of a free particle in the inertial frame, substitute the coordinates of a moving frame, and Lagrange's equations give the equation of motion there.
+>
+> The extra terms are the "inertial forces": they are not interactions but the shadow of the frame's own acceleration, and they are proportional to the particle's mass, which is why they act like gravity.
 
 ```mermaid
 flowchart LR
@@ -135,7 +137,16 @@ flowchart LR
 >
 > **3.** **There is no term linear in the velocity**: rotation merely adds to the energy a term depending only on the coordinates and proportional to $\Omega^2$, the **centrifugal potential energy** $-\tfrac12m(\boldsymbol\Omega\times\mathbf r)^2=-\tfrac12m\rho^2\Omega^2$. (The Coriolis force, perpendicular to $\mathbf v$, does no work and so cannot appear in an energy.)
 >
-> **4.** **Comparison with the inertial frame.** The velocities are related by $\mathbf v_0=\mathbf v+\boldsymbol\Omega\times\mathbf r$ (39.12), so the momentum $\mathbf p=m\mathbf v_0=\mathbf p_0$ of (39.10) is **the same** in both frames, and so is the angular momentum $\mathbf M=\mathbf r\times\mathbf p=\mathbf M_0$. The energies differ: substituting (39.12) in (39.11), $E=\tfrac12mv_0^2+U-m\mathbf r\times\mathbf v_0\cdot\boldsymbol\Omega$, i.e. (39.13)
+> **4.** **Comparison with the inertial frame.** The velocities are related by $\mathbf v_0=\mathbf v+\boldsymbol\Omega\times\mathbf r$ (39.12), so the momentum $\mathbf p=m\mathbf v_0=\mathbf p_0$ of (39.10) is **the same** in both frames, and so is the angular momentum
+>
+> $$
+> \begin{aligned}
+> \mathbf M&=\mathbf r\times\mathbf p\\
+> &=\mathbf M_0
+> \end{aligned}.
+> $$
+>
+> The energies differ: substituting (39.12) in (39.11), $E=\tfrac12mv_0^2+U-m\mathbf r\times\mathbf v_0\cdot\boldsymbol\Omega$, i.e. (39.13)
 >
 > $$E=E_0-\mathbf M\cdot\boldsymbol\Omega,$$
 >
@@ -194,7 +205,9 @@ $$y=\frac{4v_{0z}^2}{g^2}\left(\frac{v_{0z}\Omega_x}3-v_{0x}\Omega_z\right)$$
 >
 > $$\ddot\xi+2i\Omega_z\dot\xi+\omega^2\xi=0.$$
 >
-> **2.** For $\Omega_z\ll\omega$ the solution is $\xi=e^{-i\Omega_zt}\left[A_1e^{i\omega t}+A_2e^{-i\omega t}\right]$, that is $x+iy=(x_0+iy_0)e^{-i\Omega_zt}$, where $x_0(t),y_0(t)$ is the path without rotation: **the effect of the Earth's rotation is to turn the path about the vertical with angular velocity $-\Omega_z=-\Omega\sin\lambda$** (LL). One full turn takes $2\pi/(\Omega\sin\lambda)=23.9345\ {\rm h}/\sin\lambda$.
+> **2.** For $\Omega_z\ll\omega$ the solution is $\xi=e^{-i\Omega_zt}\left[A_1e^{i\omega t}+A_2e^{-i\omega t}\right]$, that is $x+iy=(x_0+iy_0)e^{-i\Omega_zt}$, where $x_0(t),y_0(t)$ is the path without rotation: **the effect of the Earth's rotation is to turn the path about the vertical with angular velocity $-\Omega_z=-\Omega\sin\lambda$** (LL).
+>
+> One full turn takes $2\pi/(\Omega\sin\lambda)=23.9345\ {\rm h}/\sin\lambda$.
 
 > [!example] Worked example 5: rotation periods of a Foucault pendulum (🔵 integration)
 > I integrate the equations above for a pendulum of period $10$ s with the true $\Omega_z$ scaled up by a known factor (to keep the run short) and fit the angle of the oscillation plane; the rate scales back exactly (`cm08_numbers.py` §6, Fig. CM8.1 C for a rosette with exaggerated rotation):
@@ -213,7 +226,9 @@ $$y=\frac{4v_{0z}^2}{g^2}\left(\frac{v_{0z}\Omega_x}3-v_{0x}\Omega_z\right)$$
 *Figure CM8.1. A: one free particle described in the inertial frame (straight line) and in a frame rotating at $\Omega=0.8$ (curve); the dots mark equal times. B: eastward deflection of a falling body against height for three latitudes; the black points are full integrations at $45^\circ$ including the centrifugal term. C: the rosette traced by a Foucault pendulum when $\Omega_z/\omega=0.04$ (exaggerated), half a turn shown.*
 
 > [!note] Interactive tool
-> The tool below shows the same motion in the inertial and the rotating frame, with the Coriolis and centrifugal force vectors, and the Foucault pendulum at any latitude. The same Coriolis term is the subject of the geostrophic balance in [[CL12 Rotating Frames and the Coriolis Force]] and [[CL13 Horizontal Motion - Geostrophic Balance and Friction]].
+> The tool below shows the same motion in the inertial and the rotating frame, with the Coriolis and centrifugal force vectors, and the Foucault pendulum at any latitude.
+>
+> The same Coriolis term is the subject of the geostrophic balance in [[CL12 Rotating Frames and the Coriolis Force]] and [[CL13 Horizontal Motion - Geostrophic Balance and Friction]].
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: Rotating frames: Coriolis and centrifugal forces, and the Foucault pendulum
@@ -318,12 +333,16 @@ flowchart TD
 > [!question]- P13. Energy of a particle at rest in the rotating frame
 > Verify (39.13) for a particle at rest in the rotating frame at radius $r$ (with $U=0$).
 >
-> **Solution.** In the rotating frame $v=0$: (39.11) gives $E=-\tfrac12m\Omega^2r^2$. In the inertial frame the particle circles with $v_0=\Omega r$: $E_0=\tfrac12m\Omega^2r^2$ and $\mathbf M=\mathbf r\times m\mathbf v_0$ with magnitude $m\Omega r^2$ along $\boldsymbol\Omega$, so $E_0-\mathbf M\cdot\boldsymbol\Omega=\tfrac12m\Omega^2r^2-m\Omega^2r^2=-\tfrac12m\Omega^2r^2$ ✓.
+> **Solution.** In the rotating frame $v=0$: (39.11) gives $E=-\tfrac12m\Omega^2r^2$.
+>
+> In the inertial frame the particle circles with $v_0=\Omega r$: $E_0=\tfrac12m\Omega^2r^2$ and $\mathbf M=\mathbf r\times m\mathbf v_0$ with magnitude $m\Omega r^2$ along $\boldsymbol\Omega$, so $E_0-\mathbf M\cdot\boldsymbol\Omega=\tfrac12m\Omega^2r^2-m\Omega^2r^2=-\tfrac12m\Omega^2r^2$ ✓.
 
 > [!question]- P14. Derive the Foucault equation
 > Show that the horizontal components of $2\mathbf v\times\boldsymbol\Omega$ for horizontal $\mathbf v=(\dot x,\dot y,0)$ are $(2\Omega_z\dot y,-2\Omega_z\dot x)$.
 >
-> **Solution.** $\mathbf v\times\boldsymbol\Omega=(v_y\Omega_z-v_z\Omega_y,\ v_z\Omega_x-v_x\Omega_z,\ v_x\Omega_y-v_y\Omega_x)$; with $v_z=0$, $\Omega_y=0$: $(\dot y\Omega_z,\ -\dot x\Omega_z,\ -\dot y\Omega_x)$. The vertical component $-2\dot y\Omega_x$ is absorbed by the constraint (the string); the horizontal ones give $\ddot x+\omega^2x=2\Omega_z\dot y$, $\ddot y+\omega^2y=-2\Omega_z\dot x$.
+> **Solution.** $\mathbf v\times\boldsymbol\Omega=(v_y\Omega_z-v_z\Omega_y,\ v_z\Omega_x-v_x\Omega_z,\ v_x\Omega_y-v_y\Omega_x)$; with $v_z=0$, $\Omega_y=0$: $(\dot y\Omega_z,\ -\dot x\Omega_z,\ -\dot y\Omega_x)$.
+>
+> The vertical component $-2\dot y\Omega_x$ is absorbed by the constraint (the string); the horizontal ones give $\ddot x+\omega^2x=2\Omega_z\dot y$, $\ddot y+\omega^2y=-2\Omega_z\dot x$.
 
 > [!question]- P15. Rotation rate that cancels gravity
 > At what angular velocity would the centrifugal force cancel gravity at the Earth's equator? How long would a day be?

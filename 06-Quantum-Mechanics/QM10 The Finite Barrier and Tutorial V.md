@@ -57,12 +57,24 @@ $$\boxed{B=-\tfrac{i\eta}{2}\sinh(2\kappa a)\,F}.$$
 **Transmission.** $|F/A|^{-2}=\cosh^2(2\kappa a)+\tfrac{\epsilon^2}{4}\sinh^2(2\kappa a)=1+\sinh^2(2\kappa a)\big(1+\tfrac{\epsilon^2}{4}\big)$, and $1+\epsilon^2/4=\eta^2/4$ (since $4k^2\kappa^2+(\kappa^2-k^2)^2=(\kappa^2+k^2)^2$). With $\kappa^2+k^2=2mV_0/\hbar^2$ and $k^2\kappa^2=(2m/\hbar^2)^2E(V_0-E)$:
 $$\boxed{T=\Big|\frac FA\Big|^2=\frac1{1+\dfrac{(k^2+\kappa^2)^2\sinh^2(2\kappa a)}{4k^2\kappa^2}}=\frac1{1+\dfrac{V_0^2\sinh^2(2\kappa a)}{4E(V_0-E)}}}$$
 > [!derivation] Derivation · $R=1-T$ (the lecture's "verify", p.7)
-> **1.** $R=|B/A|^2=\tfrac{\eta^2}4\sinh^2(2\kappa a)\,|F/A|^2$. Since $|F/A|^{-2}=1+\tfrac{\eta^2}{4}\sinh^2(2\kappa a)$, we get $R=\dfrac{X}{1+X}$ and $T=\dfrac1{1+X}$ with $X=\tfrac{\eta^2}4\sinh^2(2\kappa a)$: $R+T=1$.
+> **1.**
+>
+> $$
+> R=|B/A|^2=\tfrac{\eta^2}4\sinh^2(2\kappa a)\,|F/A|^2.
+> $$
+>
+> Since $|F/A|^{-2}=1+\tfrac{\eta^2}{4}\sinh^2(2\kappa a)$, we get $R=\dfrac{X}{1+X}$ and $T=\dfrac1{1+X}$ with $X=\tfrac{\eta^2}4\sinh^2(2\kappa a)$: $R+T=1$.
 >
 > **2.** Both coefficients are positive, and neither is 0 or 1 for finite $a$: the reflection is never total.
 
 > [!derivation] Derivation · Phase of the transmitted wave
-> **1.** $\arg(F/A)=-2ka-\arctan\!\big[\tfrac\epsilon2\tanh(2\kappa a)\big]$. Numerically (checked): $E=0.2V_0$, $a=1$: $\arg(F/A)+2ka=-0.6169$ rad.
+> **1.**
+>
+> $$
+> \arg(F/A)=-2ka-\arctan\!\big[\tfrac\epsilon2\tanh(2\kappa a)\big].
+> $$
+>
+> Numerically (checked): $E=0.2V_0$, $a=1$: $\arg(F/A)+2ka=-0.6169$ rad.
 >
 > **2.** For $E=V_0/2$, $\epsilon=0$ and the only phase is the free-propagation $-2ka$.
 
@@ -94,7 +106,9 @@ The middle row reproduces QM08's $0.0235$ for $L=0.5$ nm.
 > [!derivation] Derivation · Tutorial V Question 1: the first three bound states of the finite well
 > **1.** Well $|x|<a$ with $V=0$, $V=V_0$ outside (the convention of QM07 §9). Bound states have $0<E<V_0$; $k_0=\sqrt{2mE}/\hbar$, $\kappa=\sqrt{2m(V_0-E)}/\hbar$, $z=k_0a$, $z_0=a\sqrt{2mV_0}/\hbar$, $z^2+(\kappa a)^2=z_0^2$.
 >
-> **2.** **Sketch.** The ground state is even, no node, one hump; the first excited is odd with a node at the centre; the second excited is even with two nodes at $\pm x_*$. Inside, $\cos k_0x$ (even) or $\sin k_0x$ (odd); outside, decay $e^{-\kappa(|x|-a)}$, with the *slope continuous* at $\pm a$ so the wave bends over the edge; each state penetrates more as its energy approaches $V_0$ (Fig. QM10.2A for $z_0=3.3$: $E=0.132,\ 0.507,\ 0.983\,V_0$).
+> **2.** **Sketch.** The ground state is even, no node, one hump; the first excited is odd with a node at the centre; the second excited is even with two nodes at $\pm x_*$.
+>
+> Inside, $\cos k_0x$ (even) or $\sin k_0x$ (odd); outside, decay $e^{-\kappa(|x|-a)}$, with the *slope continuous* at $\pm a$ so the wave bends over the edge; each state penetrates more as its energy approaches $V_0$ (Fig. QM10.2A for $z_0=3.3$: $E=0.132,\ 0.507,\ 0.983\,V_0$).
 >
 > **3.** **Existence.** Even states satisfy $\tan z=\sqrt{z_0^2/z^2-1}$, odd $-\cot z=\sqrt{z_0^2/z^2-1}$ (QM07 §3). The $n$-th state is born at $z_0=(n-1)\pi/2$ (at the birth $E=V_0$, $\kappa=0$). Three states therefore need
 > $$z_0>\pi\iff\frac{2mV_0a^2}{\hbar^2}>\pi^2\iff\boxed{V_0a^2>\frac{\pi^2\hbar^2}{2m}}.$$
@@ -213,7 +227,9 @@ Two wells of width $w$ ($V=0$) separated by a barrier of width $d$ and height $V
 >
 > **2.** **(a) The four matching conditions** ($\psi$ and $\psi'$ continuous at $x=\mp a$, because $V$ has a finite jump):
 > $$\begin{aligned}x=-a:&\quad Ae^{-ik_0a}+Be^{ik_0a}=Ce^{-ika}+De^{ika},\\&\quad k_0\big(Ae^{-ik_0a}-Be^{ik_0a}\big)=k\big(Ce^{-ika}-De^{ika}\big),\\x=+a:&\quad Ce^{ika}+De^{-ika}=Fe^{ik_0a},\\&\quad k\big(Ce^{ika}-De^{-ika}\big)=k_0Fe^{ik_0a}.\end{aligned}$$
-> The last two give $C=\tfrac12\big(1+\tfrac{k_0}k\big)Fe^{i(k_0-k)a}$ and $D=\tfrac12\big(1-\tfrac{k_0}k\big)Fe^{i(k_0+k)a}$ (checked: $E=2V_0$, $V_0=a=1$, $\hbar^2/2m=1$: $C=1.105026+0.485824\,i$ and $D=0.154692-0.137708\,i$ both from these formulas and from solving the four equations). Substituting into the first two gives $A$ and $B$ in terms of $F$, hence (as in §5 with $k\leftrightarrow k_0$)
+> The last two give $C=\tfrac12\big(1+\tfrac{k_0}k\big)Fe^{i(k_0-k)a}$ and $D=\tfrac12\big(1-\tfrac{k_0}k\big)Fe^{i(k_0+k)a}$ (checked: $E=2V_0$, $V_0=a=1$, $\hbar^2/2m=1$: $C=1.105026+0.485824\,i$ and $D=0.154692-0.137708\,i$ both from these formulas and from solving the four equations).
+>
+> Substituting into the first two gives $A$ and $B$ in terms of $F$, hence (as in §5 with $k\leftrightarrow k_0$)
 > $$\boxed{T=\frac{|F|^2}{|A|^2}=\frac1{1+\dfrac{V_0^2}{4E(E-V_0)}\sin^2(2ka)}},\qquad R=1-T.$$
 > **Numbers** ($V_0=a=1$, $\hbar^2/2m=1$):
 

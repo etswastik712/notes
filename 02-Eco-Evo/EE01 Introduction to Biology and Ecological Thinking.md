@@ -94,7 +94,9 @@ Slide 5 splits the migration into **two major kinds of question, *how* and *why*
 ### 2.2 The "how": muscles, synchronous births, precocious calves
 <span class="scope-taught">taught</span> *[[01-IntroToBiology_-07-Aug-2026.pdf#page=5|slides 5–7]]*
 
-**Muscles.** Slide 5: wildebeest have "the most efficient muscles known among mammals": **62.6 %** efficiency, against **41.8 %** in cows and **34 %** in mice (Curtin et al. 2018, *Nature* 563, 393–396). *Efficiency* here is the fraction of the chemical energy used by the muscle that comes out as mechanical work; the rest leaves as heat.
+**Muscles.** Slide 5: wildebeest have "the most efficient muscles known among mammals": **62.6 %** efficiency, against **41.8 %** in cows and **34 %** in mice (Curtin et al. 2018, *Nature* 563, 393–396).
+
+*Efficiency* here is the fraction of the chemical energy used by the muscle that comes out as mechanical work; the rest leaves as heat.
 
 > [!example] Worked example: what 62.6 % buys
 > For a fixed mechanical work $W$, measure efficiency as work delivered per unit fuel energy. Heat is the energy left over. To reproduce the first row of the table, work per unit $W$:
@@ -160,7 +162,9 @@ Slide 5 splits the migration into **two major kinds of question, *how* and *why*
 *Figure EE1.3. Holdo et al., Table 1, redrawn: ΔAICc for the 14 candidate rules. See: the best models (green) all contain plant N; the two worst rules in both panels, G and G,T, use green biomass alone.*
 
 > [!connection] A threshold in a model, a tipping point in a planet
-> That migration appears only when the tracking radius exceeds about 80 km is a **threshold**: a smooth change in a parameter (how far animals see) produces a qualitative change in outcome (migration or none). The same structure, written with a stability analysis, is [[Bistability and Tipping Points]] and the ice–albedo fold of [[CL04 Feedback and Multiple Steady States]].
+> That migration appears only when the tracking radius exceeds about 80 km is a **threshold**: a smooth change in a parameter (how far animals see) produces a qualitative change in outcome (migration or none).
+>
+> The same structure, written with a stability analysis, is [[Bistability and Tipping Points]] and the ice–albedo fold of [[CL04 Feedback and Multiple Steady States]].
 
 ### 2.4 The ecosystem consequences: death and fire
 <span class="scope-taught">taught</span> *[[01-IntroToBiology_-07-Aug-2026.pdf#page=9|slide 9]] (death), [[01-IntroToBiology_-07-Aug-2026.pdf#page=10|slide 10]] (fire)* · <span class="scope-extra-beyond">extra · beyond</span> *numbers and mechanisms*
@@ -251,7 +255,9 @@ After the story, the slides step back ("Abstraction of the story so far…") and
 > From the street you meet people, from a roof the neighbourhoods, from a plane the road network. Each height shows patterns invisible from the one below (a traffic jam exists only at the scale of the roads) and has its own natural clock.
 
 > [!extra-book]+ 🟡 Extra (book): not every ladder is a level
-> Mayr separates **integrated hierarchies** (cells → tissues → organs: lower units interact to make a new whole) from **aggregational** ones such as Linnaean ranks (species → genus → family), which are the taxonomist's grouping of units that do not combine into anything. Only the first kind describes a *level of organisation* ([[Extract from Growth of Biological Thought_Mayr.pdf#page=44|PDF p.44–45]]).
+> Mayr separates **integrated hierarchies** (cells → tissues → organs: lower units interact to make a new whole) from **aggregational** ones such as Linnaean ranks (species → genus → family), which are the taxonomist's grouping of units that do not combine into anything.
+>
+> Only the first kind describes a *level of organisation* ([[Extract from Growth of Biological Thought_Mayr.pdf#page=44|PDF p.44–45]]).
 
 > [!connection] Scale separation in other subjects
 > The same idea organises the atmosphere ([[Scales of Atmospheric Motion]]) and the planet ([[Earth System]]); in both, the art is to choose the level at which a simple model works.
@@ -273,7 +279,9 @@ Slide 15 lists what a student of biological systems should watch for:
 > - **Emergence:** a migration appears in Holdo's model only when individuals' simple movement rules act on a big enough landscape.
 
 > [!extra-book]+ 🟡 Extra (book): Mayr's list of what is special about life
-> Mayr gives eight characteristics (his own list, "incomplete and somewhat redundant"): **complexity and organisation**; **chemical uniqueness** of the macromolecules; a world of **quality** rather than only quantity (relational properties such as species or ecosystems); **uniqueness and variability** (populations of unique individuals); a **genetic program**; a **historical nature** (classes defined by common descent, not by similarity); **natural selection**; and **indeterminacy** (randomness of a mutation with respect to its significance, uniqueness, the size of stochastic perturbations, complexity, emergence) ([[Extract from Growth of Biological Thought_Mayr.pdf#page=31|PDF p.31–38]]). He adds that *none* conflicts with a strictly mechanistic world: life is not outside physics, only more than physics (see [[Emergence and Reductionism]]).
+> Mayr gives eight characteristics (his own list, "incomplete and somewhat redundant"): **complexity and organisation**; **chemical uniqueness** of the macromolecules; a world of **quality** rather than only quantity (relational properties such as species or ecosystems); **uniqueness and variability** (populations of unique individuals); a **genetic program**; a **historical nature** (classes defined by common descent, not by similarity); **natural selection**; and **indeterminacy** (randomness of a mutation with respect to its significance, uniqueness, the size of stochastic perturbations, complexity, emergence) ([[Extract from Growth of Biological Thought_Mayr.pdf#page=31|PDF p.31–38]]).
+>
+> He adds that *none* conflicts with a strictly mechanistic world: life is not outside physics, only more than physics (see [[Emergence and Reductionism]]).
 
 > [!extra-book]+ 🟡 Extra (book): why "reductionism fails" is a precise statement
 > - Mayr distinguishes three claims.
@@ -336,7 +344,9 @@ The two readings Slide 19 recommends ("a classic", "strongly recommended") are a
 > - Pigliucci also *disagrees* with Mayr: he does not accept that a focus on concepts is the key to evolutionary ecology. The course's choice (item 2 of §5) is therefore a choice, not a consensus.
 
 > [!extra-book]+ 🟡 Extra (book): Mayr on laws, mathematics and narrative
-> Mayr ([[Extract from Growth of Biological Thought_Mayr.pdf#page=17|PDF p.17–24]]) argues that generalisations in biology are almost always **probabilistic**, that the Galilean ideal "only so much science as mathematics" cannot be the test of science (what then of the *Origin of Species*?), that mathematics is "a language relating to all sciences or to none", and that explanations in evolutionary biology are often **historical narratives**, where earlier events make a causal contribution to later ones ([[Extract from Growth of Biological Thought_Mayr.pdf#page=51|PDF p.51–52]]). The course's item 3 ("historical narrative") is this.
+> Mayr ([[Extract from Growth of Biological Thought_Mayr.pdf#page=17|PDF p.17–24]]) argues that generalisations in biology are almost always **probabilistic**, that the Galilean ideal "only so much science as mathematics" cannot be the test of science (what then of the *Origin of Species*?), that mathematics is "a language relating to all sciences or to none", and that explanations in evolutionary biology are often **historical narratives**, where earlier events make a causal contribution to later ones ([[Extract from Growth of Biological Thought_Mayr.pdf#page=51|PDF p.51–52]]).
+>
+> The course's item 3 ("historical narrative") is this.
 
 > [!example] Worked example: Akaike weights from Holdo's Table 1
 > <span class="scope-extra-beyond">extra · beyond</span> Weight of model $i$: $w_i=e^{-\Delta_i/2}/\sum_je^{-\Delta_j/2}$. At the 10 km lattice the top three have $\Delta=0,\ 0.4,\ 4.1$, so $e^{0}=1$, $e^{-0.2}=0.819$, $e^{-2.05}=0.129$; sum $1.948$; **weights 0.513, 0.420, 0.066**. Models with plant nitrogen hold all of the weight at both lattices, and the biomass-only rules hold $\sim10^{-10}$ or less: strong support for "intake and quality, not biomass", yet no verdict on water. This is "weighing hypotheses" in Pigliucci's sense: rivals compete, none wins by default ([[Akaike Information Criterion]]).
@@ -355,7 +365,9 @@ The reading slide sets a rule that holds for the **whole course**:
 | **Detailed / recommended** | more detailed chapters, papers, extracts | nothing to do with the exams |
 | **Papers** | research papers, monograph chapters | no bearing on exams; "get a feel for research" |
 
-For this topic: the **slides are the syllabus**. The Mayr extract, Pigliucci and Hopcraft are *detailed reading*; Holdo et al. is the *paper*, with the instruction "read the intro and the discussion". (Slide 11, "Don't say you love the anime if you haven't read the manga", sets *Planet Earth* beside Molles's *Ecology: Concepts and Applications*: watch, but read the book. No Molles chapter is assigned for this topic.)
+For this topic: the **slides are the syllabus**.
+
+The Mayr extract, Pigliucci and Hopcraft are *detailed reading*; Holdo et al. is the *paper*, with the instruction "read the intro and the discussion". (Slide 11, "Don't say you love the anime if you haven't read the manga", sets *Planet Earth* beside Molles's *Ecology: Concepts and Applications*: watch, but read the book. No Molles chapter is assigned for this topic.)
 
 **Tips (slide 21):** *memorise the experimental examples* (the numbers: 62.6 / 41.8 / 34 %, 1,500 km, the 14 models…); *think and challenge*; *read beyond the class*; enjoy the ungraded tasks and graded assignments; *do the sums after understanding the concepts*.
 

@@ -27,7 +27,9 @@ tags: [subject/eco-evo, type/concept, taught, extra/beyond, src/slides, status/d
 - The five mass extinctions of the Phanerozoic (end-Ordovician, late Devonian, end-Permian, end-Triassic, end-Cretaceous) lost a large fraction of species within geologically short times; the present comparison is with those, not with the background ([[Evolution of Earth and Life - Course Map]]).
 
 > [!example] How habitat loss translates into species loss (🔵)
-> The species-area relation $S=cA^{z}$ with $z\approx0.25$ (typical range 0.15–0.35): destroying 90 % of a habitat leaves $0.1^{0.25}=56\,\%$ of the species *eventually*, i.e. 44 % are lost, and halving the area loses $1-0.5^{0.25}=16\,\%$. The loss is delayed (an **extinction debt**): the species that will go extinct are still present, in populations too small to persist ([[Minimum Viable Population]]).
+> The species-area relation $S=cA^{z}$ with $z\approx0.25$ (typical range 0.15–0.35): destroying 90 % of a habitat leaves $0.1^{0.25}=56\,\%$ of the species *eventually*, i.e. 44 % are lost, and halving the area loses $1-0.5^{0.25}=16\,\%$.
+>
+> The loss is delayed (an **extinction debt**): the species that will go extinct are still present, in populations too small to persist ([[Minimum Viable Population]]).
 
 **Drivers.** Habitat loss and fragmentation, overexploitation, invasive species ([[Invasive Species]]), pollution and climate change; for tigers poaching and prey loss ([[Project Tiger]]).
 

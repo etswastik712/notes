@@ -41,7 +41,9 @@ tags: [subject/diff-geometry, type/chapter, taught, extra/book, extra/beyond, sr
 > - distinguish **embedded** from **immersed** submanifolds and say what changes (topology, restricting maps).
 
 > [!intuition] The one-sentence story
-> A submanifold is a *subset that is itself a manifold in a way compatible with the ambient one*: near each of its points one can choose coordinates on the big manifold in which the subset is a flat coordinate plane (a **slice**), the way a great circle is a straight line in suitable coordinates. Level sets of regular values are the main source: whenever an equation $F=c$ has $dF\neq0$-type regularity, its solution set is a manifold of the expected dimension, and its tangent space is the kernel of $dF$ (the directions in which $F$ does not change).
+> A submanifold is a *subset that is itself a manifold in a way compatible with the ambient one*: near each of its points one can choose coordinates on the big manifold in which the subset is a flat coordinate plane (a **slice**), the way a great circle is a straight line in suitable coordinates.
+>
+> Level sets of regular values are the main source: whenever an equation $F=c$ has $dF\neq0$-type regularity, its solution set is a manifold of the expected dimension, and its tangent space is the kernel of $dF$ (the directions in which $F$ does not change).
 
 ```mermaid
 flowchart LR
@@ -80,7 +82,9 @@ flowchart LR
 > The figure-eight and the dense line of DM05 are images of immersions; the rank theorem still gives a *piece of the image* that is flat, but that piece is **not** $S\cap W$ for an open $W$ of the plane (other branches come back into $W$). That is exactly the failure of the slice condition and of the subspace topology.
 
 > [!example] Examples
-> Open subsets (codimension $0$); the graph $\{(x,f(x))\}$ of a smooth $f:U\to\mathbb R^k$ (slice chart $(x,y)\mapsto(x,y-f(x))$; Lee Prop. 5.4, 5.7: a closed, properly embedded submanifold); slices $M\times\{q\}\subseteq M\times N$ (Prop. 5.3); the circle: near $(0,1)$ the chart $\varphi(x,y)=(x,\,y-\sqrt{1-x^2})$ has $S^1\cap U=\{\text{second coordinate}=0\}$ and $\det D\varphi=1$ (numerically: second coordinate $\le2\times10^{-16}$ on the arc, figure A); the **sphere** $S^n$ (Example 5.9, or §2); every compact embedded submanifold is *properly* embedded (Cor. 5.6). **Non-examples:** the figure-eight and the cross $\{xy=0\}$ at $0$ (four branches meet: no slice chart); the cusp $\{y^2=x^3\}$; a subset like $\{x\ge0\}\subset\mathbb R$ (a manifold *with boundary*).
+> Open subsets (codimension $0$); the graph $\{(x,f(x))\}$ of a smooth $f:U\to\mathbb R^k$ (slice chart $(x,y)\mapsto(x,y-f(x))$; Lee Prop. 5.4, 5.7: a closed, properly embedded submanifold); slices $M\times\{q\}\subseteq M\times N$ (Prop. 5.3); the circle: near $(0,1)$ the chart $\varphi(x,y)=(x,\,y-\sqrt{1-x^2})$ has $S^1\cap U=\{\text{second coordinate}=0\}$ and $\det D\varphi=1$ (numerically: second coordinate $\le2\times10^{-16}$ on the arc, figure A); the **sphere** $S^n$ (Example 5.9, or §2); every compact embedded submanifold is *properly* embedded (Cor. 5.6).
+>
+> **Non-examples:** the figure-eight and the cross $\{xy=0\}$ at $0$ (four branches meet: no slice chart); the cusp $\{y^2=x^3\}$; a subset like $\{x\ge0\}\subset\mathbb R$ (a manifold *with boundary*).
 
 ## 2. Regular level sets
 <span class="scope-taught">taught</span> *Source: HW4 Q1; DG16, DG19–DG20 (examples $O(n)$, $SL(n)$)* · <span class="scope-extra-book">extra · book</span> *Lee Thm 5.12, Cors. 5.13–5.14, Example 5.15*
@@ -90,7 +94,13 @@ flowchart LR
 
 > [!proof] Proof · Regular Level Set Theorem (HW4 Q1; Lee Cor. 5.14)
 > - The set $\{p:dF_p\text{ surjective}\}$ is **open** (surjectivity means some $n\times n$ minor of the Jacobian is nonzero, an open condition), so $F$ restricted to an open $U\supseteq S$ is a submersion, of constant rank $n$.
-> - By the Rank Theorem, around each $p\in S$ there are charts with $F(x^1,\dots,x^m)=(x^1,\dots,x^n)$ and $q=(0,\dots,0)$; hence $S\cap U=\{x^1=\dots=x^n=0\}$, a slice (after reordering coordinates) of dimension $m-n$: a slice chart.
+> - By the Rank Theorem, around each $p\in S$ there are charts with $F(x^1,\dots,x^m)=(x^1,\dots,x^n)$ and $q=(0,\dots,0)$; hence
+>
+>   $$
+>   S\cap U=\{x^1=\dots=x^n=0\},
+>   $$
+>
+>   a slice (after reordering coordinates) of dimension $m-n$: a slice chart.
 > - Tangent space: $F\circ\iota$ is constant, so $dF_p\circ d\iota_p=0$ and $d\iota_p(T_pS)\subseteq\ker dF_p$; both have dimension $m-n$ (Rank–Nullity: $\dim\ker dF_p=m-n$), so equal.
 > - $\square$
 
@@ -146,7 +156,9 @@ For an embedded submanifold $S\subseteq M$ the differential of the inclusion $d\
 <span class="scope-taught">taught</span> *Source: DG12, HW5* · <span class="scope-extra-book">extra · book</span> *Lee Props. 5.18, 5.21–5.23, Thms 5.27, 5.29, Cor. 5.30, Thm 5.31*
 
 > [!definition] Definition and Prop. 5.18 (DG12)
-> An **immersed submanifold** of $M$ is a subset $S\subseteq M$ with a topology (**not necessarily the subspace topology**) and a smooth structure making it a smooth manifold such that the inclusion $S\hookrightarrow M$ is an **immersion**. **Proposition 5.18:** if $F:P\to M$ is an injective immersion, then $S=F(P)$ with the topology "$U$ open iff $F^{-1}(U)$ open" and the smooth structure making $F:P\to S$ a diffeomorphism is an immersed submanifold of $M$.
+> An **immersed submanifold** of $M$ is a subset $S\subseteq M$ with a topology (**not necessarily the subspace topology**) and a smooth structure making it a smooth manifold such that the inclusion $S\hookrightarrow M$ is an **immersion**.
+>
+> **Proposition 5.18:** if $F:P\to M$ is an injective immersion, then $S=F(P)$ with the topology "$U$ open iff $F^{-1}(U)$ open" and the smooth structure making $F:P\to S$ a diffeomorphism is an immersed submanifold of $M$.
 
 > [!proof] Proof · Definition and Prop. 5.18 (DG12)
 > By construction $F:P\to S$ is a homeomorphism for the new topology and, with the transported charts, a diffeomorphism; the inclusion $S\to M$ is $F\circ(F:P\to S)^{-1}$, which is the immersion $F$ read on $S$. $\square$

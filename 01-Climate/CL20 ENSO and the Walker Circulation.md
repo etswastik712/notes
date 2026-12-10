@@ -49,7 +49,9 @@ tags: [subject/climate, type/chapter, taught, extra/beyond, src/neena, status/dr
 ## 1. The mean state and the Walker circulation
 <span class="scope-taught">taught</span> *Neena L23 pp. 2–8, 15–16: [[Lecture23_El Nino Southern Oscillation_251113_133915 (1).pdf#page=2|p. 2]], [[Lecture23_El Nino Southern Oscillation_251113_133915 (1).pdf#page=4|p. 4]], [[Lecture23_El Nino Southern Oscillation_251113_133915 (1).pdf#page=5|p. 5]]* · <span class="scope-extra-beyond">extra · beyond</span> *numbers*
 
-**Ocean:** upwelling along the equator and along the eastern margins; sea level about **half a metre higher over the West Pacific** than the East; **warmer SST in the west, cooler in the east** (the "warm pool" and "cold tongue"); a **deep mixed layer (to ~200 m) in the west and a shallow one in the east**, with the thermocline at a larger depth in the west. **Atmosphere:** the SST contrast sets an **east–west pressure gradient**; air **ascends over the warm west**, **subsides over the cooler east**, and the loop closes with **upper-tropospheric westerlies** and **surface easterlies**: the **Walker circulation** (Bjerknes 1960), which **reinforces the surface easterlies** of the trades ([[CL14 Observed Winds - Jets, Trades and the ITCZ]], [[CL11 Mean Meridional Circulation and Angular Momentum]] for the north–south analogue).
+**Ocean:** upwelling along the equator and along the eastern margins; sea level about **half a metre higher over the West Pacific** than the East; **warmer SST in the west, cooler in the east** (the "warm pool" and "cold tongue"); a **deep mixed layer (to ~200 m) in the west and a shallow one in the east**, with the thermocline at a larger depth in the west.
+
+**Atmosphere:** the SST contrast sets an **east–west pressure gradient**; air **ascends over the warm west**, **subsides over the cooler east**, and the loop closes with **upper-tropospheric westerlies** and **surface easterlies**: the **Walker circulation** (Bjerknes 1960), which **reinforces the surface easterlies** of the trades ([[CL14 Observed Winds - Jets, Trades and the ITCZ]], [[CL11 Mean Meridional Circulation and Angular Momentum]] for the north–south analogue).
 
 > [!key] The Bjerknes feedback (L23 pp. 5, 16)
 > - Surface easterlies drive easterly surface currents and upwelling → warm SST and low pressure in the west, cool SST and high pressure in the east → atmospheric **convection over the West Pacific** → **latent-heat release** heats the atmospheric column → lower surface pressure → **stronger easterlies**: a **positive feedback**.
@@ -93,7 +95,9 @@ tags: [subject/climate, type/chapter, taught, extra/beyond, src/neena, status/dr
 > - **La Niña** (1995–96 is the example): **cooler than normal SST in the eastern Pacific when the trade winds are stronger than normal**.
 > - The **1997–98 El Niño** is shown as an animation (January 1997–December 1998).
 
-**The Southern Oscillation** (Sir Gilbert Walker, 1920): in the climatological mean the sea-level pressure is **higher over Tahiti than over Darwin**; the Southern Oscillation is the **oscillation of surface pressure between the eastern and western Pacific**. In El Niño the western Pacific has cooler SST, higher pressure, subsidence, no cloud or rain; the eastern Pacific warmer SST, **lower pressure**, more convection, cloud and rain (the table of L23 p. 14).
+**The Southern Oscillation** (Sir Gilbert Walker, 1920): in the climatological mean the sea-level pressure is **higher over Tahiti than over Darwin**; the Southern Oscillation is the **oscillation of surface pressure between the eastern and western Pacific**.
+
+In El Niño the western Pacific has cooler SST, higher pressure, subsidence, no cloud or rain; the eastern Pacific warmer SST, **lower pressure**, more convection, cloud and rain (the table of L23 p. 14).
 
 ## 3. Indices, definition and impacts
 <span class="scope-taught">taught</span> *Neena L23 pp. 19–24: [[Lecture23_El Nino Southern Oscillation_251113_133915 (1).pdf#page=19|p. 19]], [[Lecture23_El Nino Southern Oscillation_251113_133915 (1).pdf#page=20|p. 20]], [[Lecture23_El Nino Southern Oscillation_251113_133915 (1).pdf#page=22|p. 22]]*
@@ -105,10 +109,14 @@ tags: [subject/climate, type/chapter, taught, extra/beyond, src/neena, status/dr
 - **Global impacts:** El Niño affects weather far from the Pacific through **teleconnections** (a map on L23 p. 22, not seen); there is a 3-D animation of the tropical Pacific cycling through El Niño and La Niña and a slide on the **ENSO observing system** (buoys, satellites; no text).
 
 > [!verify] What the lecture does not say 🔵
-> The slides describe the two states and the feedback that sustains **each**, not the process that makes the system **switch** (the recharge or delayed-oscillator mechanism) nor the **forecast** skill; nor how the heat flux of [[CL18 The Ocean as the Climate System's Heat Reservoir]] §3 changes (the upwelling regions are where the air *heats* the ocean: Hartmann p. 129), nor the link to the Indian monsoon ([[CL15 Monsoons]]). Those are recalled topics, **not read** and not stated here as course content.
+> The slides describe the two states and the feedback that sustains **each**, not the process that makes the system **switch** (the recharge or delayed-oscillator mechanism) nor the **forecast** skill; nor how the heat flux of [[CL18 The Ocean as the Climate System's Heat Reservoir]] §3 changes (the upwelling regions are where the air *heats* the ocean: Hartmann p. 129), nor the link to the Indian monsoon ([[CL15 Monsoons]]).
+>
+> Those are recalled topics, **not read** and not stated here as course content.
 
 > [!info] Answered later in the course (added 2026-11-21)
-> The question flagged above — what makes the system **switch** back, and how it can be **forecast** — was taught by Joy in O7: the Kelvin and Rossby waves and their reflection (a delayed negative feedback), the 2–7 year irregular period, forecasts from the ocean's memory, and the Indian Ocean Dipole. See [[CL29 The Ocean's Ledger VI - Slow Swings and the Ocean's Memory for Carbon]] §4–§6 and [[Delayed Oscillator]].
+> The question flagged above — what makes the system **switch** back, and how it can be **forecast** — was taught by Joy in O7: the Kelvin and Rossby waves and their reflection (a delayed negative feedback), the 2–7 year irregular period, forecasts from the ocean's memory, and the Indian Ocean Dipole.
+>
+> See [[CL29 The Ocean's Ledger VI - Slow Swings and the Ocean's Memory for Carbon]] §4–§6 and [[Delayed Oscillator]].
 
 ## Map of this chapter
 > [!connection] How CL20 connects

@@ -63,13 +63,21 @@ flowchart LR
 > **3.** Then $h'_i(g)=k_it_igt_{i\sigma}^{-1}k_{i\sigma}^{-1}=k_ih_i(g)k_{i\sigma}^{-1}$, and $\prod_ik_i\cdot\prod_ih_i(g)\cdot\prod_ik_{i\sigma}^{-1}=\prod_ih_i(g)$ in the Abelian group $\bar H$ (the $k$ factors cancel since $i\mapsto i\sigma$ is a bijection). ∎
 
 > [!example] A computed example: $S_3$ with $H=C_2$
-> Take $H=\langle(12)\rangle$ of index 3 in $S_3$. A computer evaluation of $V(g)=\prod_ih_i(g)$ confirms $V$ is a homomorphism $S_3\to H\cong C_2$ with **kernel of order 3**, namely $A_3$: *the transfer to the Sylow 2-subgroup is the sign map.* For $A_4$ with $H=V_4$ the transfer is a homomorphism but its **image is trivial**: so it tells us nothing, consistent with the theorem below ($V_4$ is not central in $N_{A_4}(V_4)=A_4$).
+> Take $H=\langle(12)\rangle$ of index 3 in $S_3$.
+>
+> A computer evaluation of $V(g)=\prod_ih_i(g)$ confirms $V$ is a homomorphism $S_3\to H\cong C_2$ with **kernel of order 3**, namely $A_3$: *the transfer to the Sylow 2-subgroup is the sign map.* For $A_4$ with $H=V_4$ the transfer is a homomorphism but its **image is trivial**: so it tells us nothing, consistent with the theorem below ($V_4$ is not central in $N_{A_4}(V_4)=A_4$).
 
 ## 2. Evaluating the transfer
 > [!proof] Proof of Lemma 2.1
 > **1.** Choose the transversal adapted to $g$: for each orbit $Ht_j,Ht_jg,Ht_jg^2,\ldots,Ht_jg^{f_j-1}$ use the representatives $t_j,t_jg,\ldots,t_jg^{f_j-1}$ (allowed by independence of the transversal).
 >
-> **2.** Then for $i=t_jg^k$ with $k<f_j-1$: $t_ig=t_jg^{k+1}$ is itself the next representative, so $h_i(g)=1$; for the last one $k=f_j-1$: $t_ig=t_jg^{f_j}\in Ht_j$, so $h_i(g)=t_jg^{f_j}t_j^{-1}$.
+> **2.** Then for $i=t_jg^k$ with $k<f_j-1$: $t_ig=t_jg^{k+1}$ is itself the next representative, so $h_i(g)=1$; for the last one $k=f_j-1$:
+>
+> $$
+> t_ig=t_jg^{f_j}\in Ht_j,
+> $$
+>
+> so $h_i(g)=t_jg^{f_j}t_j^{-1}$.
 >
 > - Multiply over all $i$. ∎ *Meaning:* each $g$-cycle on the cosets contributes the $f$-th power $g^f$ (which lies in a conjugate of $H$), conjugated back into $H$.
 > - In particular if $H\le Z(G)$ then every conjugation is trivial and $V(g)=g^n$ (for $g\in H$ the cycles all have length 1).
@@ -79,7 +87,9 @@ flowchart LR
 > A **normal $p$-complement** of $G$ is a normal subgroup $K$ with $|G:K|$ a power of $p$ and $p\nmid|K|$; equivalently $G=K\rtimes P$ with $P\in\mathrm{Syl}_p(G)$ (a complement given by Schur–Zassenhaus, [[GT08 Solvable Groups and Complements]]).
 
 > [!lemma] Lemma 3.1 (Burnside's fusion lemma). Let $P$ be an Abelian Sylow $p$-subgroup of $G$ and $x,y\in P$ with $y=g^{-1}xg$ for some $g\in G$. Then $y=c^{-1}xc$ for some $c\in N_G(P)$.
-> **1.** *Proof.* $P\le C_G(y)$ because $P$ is Abelian and contains $y$; and $P^g=g^{-1}Pg$ is Abelian and contains $g^{-1}xg=y$, so $P^g\le C_G(y)$ as well.
+
+> [!proof]+ Proof
+> **1.** $P\le C_G(y)$ because $P$ is Abelian and contains $y$; and $P^g=g^{-1}Pg$ is Abelian and contains $g^{-1}xg=y$, so $P^g\le C_G(y)$ as well.
 >
 > **2.** So $P$ and $P^g$ are Sylow $p$-subgroups of $C_G(y)$, hence conjugate there: $P^{gc'}=P$ for some $c'\in C_G(y)$.
 >
@@ -112,7 +122,16 @@ flowchart LR
 >
 > **4.** Hence $|K|=|G|/|P|$ is prime to $p$: **$K$ is a normal $p$-complement**. ∎ *Checks (computed):* $S_3$, $p=2$: $N_G(P)=P$ is Abelian, $P\le Z$ ✓, normal 2-complement $A_3$.
 >
-> - $A_4$, $p=3$: $N_G(P)=P=C_3$, central ✓, normal 3-complement $V_4$. $A_4$, $p=2$: $N_G(V_4)=A_4$ with trivial centre ✗ (no normal 2-complement: $A_4$ has no normal subgroup of order 3).
+> - $A_4$, $p=3$:
+>
+>   $$
+>   \begin{aligned}
+>   N_G(P)&=P\\
+>   &=C_3
+>   \end{aligned},
+>   $$
+>
+>   central ✓, normal 3-complement $V_4$. $A_4$, $p=2$: $N_G(V_4)=A_4$ with trivial centre ✗ (no normal 2-complement: $A_4$ has no normal subgroup of order 3).
 > - $S_4$, $p=2$ and $p=3$: $N_G(P)$ of orders $8$ and $6$, not centralising ✗.
 
 ## 4. Consequences
@@ -134,7 +153,9 @@ flowchart LR
 > **5.** It is a normal 2-complement of $G$. ∎ *Check:* the regular representation of $S_3$ sends each of the three elements of order 2 to a product of three transpositions: sign $-1$ ✓ (computed).
 
 > [!corollary] Corollary 4.2 (smallest prime). Let $p$ be the **smallest prime** dividing $|G|$ and suppose a Sylow $p$-subgroup $P$ is **cyclic**. Then $G$ has a normal $p$-complement.
-> **1.** *Proof.* Let $N=N_G(P)$, $C=C_G(P)$. $N$ acts on $P$ by conjugation, so $N/C$ embeds in $\operatorname{Aut}(P)$, which has order $p^{k-1}(p-1)$ if $|P|=p^k$ (GT03: $|\operatorname{Aut}(C_{p^k})|=\varphi(p^k)$).
+
+> [!proof]+ Proof
+> **1.** Let $N=N_G(P)$, $C=C_G(P)$. $N$ acts on $P$ by conjugation, so $N/C$ embeds in $\operatorname{Aut}(P)$, which has order $p^{k-1}(p-1)$ if $|P|=p^k$ (GT03: $|\operatorname{Aut}(C_{p^k})|=\varphi(p^k)$).
 >
 > **2.** Since $P\le C$ ($P$ is Abelian), $|N/C|$ is prime to $p$, so it divides $p-1$.
 >

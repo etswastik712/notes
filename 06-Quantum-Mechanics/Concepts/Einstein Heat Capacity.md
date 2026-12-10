@@ -26,7 +26,9 @@ tags: [subject/qm, type/concept, extra/beyond, src/own-notes, status/draft]
 - Diatomic gases such as N$_2$, O$_2$ keep $C_V=\frac52R$ at room temperature for this reason.
 
 ## Meaning
-High $T$: the two quadratic terms (kinetic and potential, $\tfrac12k_BT$ each) give the **equipartition** value $k_B$ ([[Equipartition of Energy]]). Low $T$: the exponential freeze-out; Einstein's 1907 insight that a solid's heat capacity falls at low $T$ because lattice vibrations are quantised. (The real $T^3$ law needs a spread of frequencies, the Debye model; not in the folder.)
+High $T$: the two quadratic terms (kinetic and potential, $\tfrac12k_BT$ each) give the **equipartition** value $k_B$ ([[Equipartition of Energy]]).
+
+Low $T$: the exponential freeze-out; Einstein's 1907 insight that a solid's heat capacity falls at low $T$ because lattice vibrations are quantised. (The real $T^3$ law needs a spread of frequencies, the Debye model; not in the folder.)
 
 > [!pitfall] Not the Schottky anomaly
 > A two-level system has a *peak* in $C$ ([[Schottky Anomaly]]); the oscillator's $C$ rises monotonically to $k_B$ because its ladder never ends.

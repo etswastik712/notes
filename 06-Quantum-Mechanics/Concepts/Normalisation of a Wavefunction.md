@@ -48,7 +48,9 @@ Momentum space is automatically normalised by Parseval ([[Parseval-Plancherel Th
 > - $\int|A|^2\mathrm dx$ diverges on the line; on a ring of length $L$ the same wave is normalised by $1/\sqrt L$.
 > - Normalisability depends on the domain. When solving, you get $|N|^2$ from the integral, so take a square root.
 
-Used in: [[QM01 From Waves to Probabilities]], [[QM02 The Schrodinger Equation and Stationary States]], [[QM04 The Particle in a Box]], [[QM05 The Harmonic Oscillator]], [[QM06 The Oscillator Toolbox]] §1. Related: [[Born Rule]] · [[Admissible Wavefunction]] · [[Orthonormality of Eigenfunctions]] · [[Gaussian Integral]] · [[Normalisation Constants Table]] · [[Delta-Function Normalisation]] · [[Probability Density Function]].
+Used in: [[QM01 From Waves to Probabilities]], [[QM02 The Schrodinger Equation and Stationary States]], [[QM04 The Particle in a Box]], [[QM05 The Harmonic Oscillator]], [[QM06 The Oscillator Toolbox]] §1.
+
+Related: [[Born Rule]] · [[Admissible Wavefunction]] · [[Orthonormality of Eigenfunctions]] · [[Gaussian Integral]] · [[Normalisation Constants Table]] · [[Delta-Function Normalisation]] · [[Probability Density Function]].
 
 ## Linked from
 ```dataview

@@ -165,11 +165,19 @@ flowchart LR
 > [!derivation]- Derivation: from geostrophic + hydrostatic balance to the thermal wind
 > Use **pressure coordinates** (the slick route; M&P Eq. 7-8 gives the geostrophic wind there, [[Geostrophic_motion_Marshall_and_Plumb.pdf#page=4|p.113]]):
 > $$u_g=-\frac gf\,\frac{\partial Z}{\partial y}\Big|_p,\qquad v_g=\frac gf\,\frac{\partial Z}{\partial x}\Big|_p ,$$
-> where $Z(x,y,p)$ is the height of the pressure surface. The **hypsometric equation** (hydrostatic balance + ideal gas, [[CL06 Hydrostatic Balance and Vertical Structure]]) gives the thickness of a layer: $\dfrac{\partial Z}{\partial\ln p}=-\dfrac{RT}{g}$. Differentiate $u_g$ with respect to $\ln p$ and swap the order of derivatives (the Coriolis parameter does not depend on $p$):
+> where $Z(x,y,p)$ is the height of the pressure surface. The **hypsometric equation** (hydrostatic balance + ideal gas, [[CL06 Hydrostatic Balance and Vertical Structure]]) gives the thickness of a layer:
+>
+> $$
+> \dfrac{\partial Z}{\partial\ln p}=-\dfrac{RT}{g}.
+> $$
+>
+> Differentiate $u_g$ with respect to $\ln p$ and swap the order of derivatives (the Coriolis parameter does not depend on $p$):
 > $$\frac{\partial u_g}{\partial\ln p}=-\frac gf\frac{\partial}{\partial y}\Big(\frac{\partial Z}{\partial\ln p}\Big)=-\frac gf\frac{\partial}{\partial y}\Big(-\frac{RT}{g}\Big)=\frac Rf\,\frac{\partial T}{\partial y}\Big|_p .$$
 > Convert to height with $\mathrm dz=-(RT/g)\,\mathrm d\ln p$, i.e. $\partial/\partial\ln p=-(RT/g)\,\partial/\partial z$:
 > $$\boxed{\frac{\partial u_g}{\partial z}=-\frac{g}{fT}\,\frac{\partial T}{\partial y}},\qquad\frac{\partial v_g}{\partial z}=\frac g{fT}\frac{\partial T}{\partial x}.\tag{CL14.1}$$
-> In vector form $\partial\mathbf V_g/\partial z=\dfrac g{fT}\,\hat{\mathbf k}\times\nabla T=-\dfrac g{fT}\,\nabla T\times\hat{\mathbf k}$ (check: $\hat{\mathbf k}\times\nabla T=(-\partial_yT,\ \partial_xT)$, reproducing both components above). The second form, with the minus sign, is Webster & Fasullo's eq. [11] ([[Dynamical_theory_of_Monsoon_Webster.pdf#page=8|p.8]]: "if the mean temperature of a layer decreases towards the poles, the vertical shear will be positive (lower-level easterlies, upper-level westerlies)").
+> In vector form $\partial\mathbf V_g/\partial z=\dfrac g{fT}\,\hat{\mathbf k}\times\nabla T=-\dfrac g{fT}\,\nabla T\times\hat{\mathbf k}$ (check: $\hat{\mathbf k}\times\nabla T=(-\partial_yT,\ \partial_xT)$, reproducing both components above).
+>
+> The second form, with the minus sign, is Webster & Fasullo's eq. [11] ([[Dynamical_theory_of_Monsoon_Webster.pdf#page=8|p.8]]: "if the mean temperature of a layer decreases towards the poles, the vertical shear will be positive (lower-level easterlies, upper-level westerlies)").
 > **Sign check (NH).** $f>0$ and $\partial T/\partial y<0$ (colder to the north) ⇒ $\partial u_g/\partial z>0$: westerly shear ✓. **SH.** $f<0$ and $\partial T/\partial y>0$ (colder to the south) ⇒ again $\partial u_g/\partial z>0$ ✓: jets are westerly in **both** hemispheres.
 
 > [!example] Worked example 1: how big a jet does a typical gradient give?
@@ -185,7 +193,9 @@ flowchart LR
 > Over the 10 km of the troposphere: $u_g\approx\mathbf{30\ m\,s^{-1}}$, exactly the observed mean subtropical jet. The mean temperature difference across the jet region needed is only ~13 K, a modest fraction of the ≈ 40 K equator–pole contrast, because the contrast is concentrated in a belt.
 
 > [!example] Worked example 2: winter vs summer
-> A 20 m s⁻¹ summer-hemisphere jet at the same latitude needs $\Delta T=8.5$ K over 2000 km; the 30 m s⁻¹ winter jet needs 12.8 K: jet speed is **proportional** to the temperature contrast (Fig. CL14.3a), so the winter jet is stronger because the winter hemisphere has a stronger pole-to-tropics gradient (little sunlight at the pole, full sunlight in the tropics), exactly the link suggested on slide 12. A second effect: the same gradient gives a weaker jet at higher latitude since $u\propto1/f\propto1/\sin\varphi$ (Fig. CL14.3b).
+> A 20 m s⁻¹ summer-hemisphere jet at the same latitude needs $\Delta T=8.5$ K over 2000 km; the 30 m s⁻¹ winter jet needs 12.8 K: jet speed is **proportional** to the temperature contrast (Fig. CL14.3a), so the winter jet is stronger because the winter hemisphere has a stronger pole-to-tropics gradient (little sunlight at the pole, full sunlight in the tropics), exactly the link suggested on slide 12.
+>
+> A second effect: the same gradient gives a weaker jet at higher latitude since $u\propto1/f\propto1/\sin\varphi$ (Fig. CL14.3b).
 >
 > ![[fig_cl14_jet_scaling.png|720]]
 > *Figure CL14.3. (a) Jet speed at 10 km versus the temperature contrast for three jet widths $L$ at 35° (the dotted levels are the observed mean 30 m s⁻¹ and the weaker summer jet 20 m s⁻¹). (b) For a fixed contrast the speed falls as $1/\sin\varphi$ poleward, and the formula (like geostrophy) fails near the equator ($f\to0$). Script `fig_cl14_jet_scaling.py`.*
@@ -226,7 +236,9 @@ flowchart LR
 - In steady state the gains in the tropics and the losses in mid-latitudes must balance (the net frictional torque on the whole atmosphere is zero, else the day length would drift): this is why the atmosphere needs *both* belts.
 
 > [!extra-book]+ 🟡 Extra (book): where "trade" comes from and why it matters for the ocean
-> M&P footnote 7: the term "trade winds" comes from the days of sailing ships, when these winds together with the mid-latitude westerlies let ships complete a circuit of the North Atlantic. They also note that this pattern of surface winds and the stress it exerts is a **primary driver of ocean circulation** (their Chapter 10): the trades and westerlies drive the sub-tropical ocean gyres ([[Landscapes and Geomorphology - Course Map]] for the coastal consequences).
+> M&P footnote 7: the term "trade winds" comes from the days of sailing ships, when these winds together with the mid-latitude westerlies let ships complete a circuit of the North Atlantic.
+>
+> They also note that this pattern of surface winds and the stress it exerts is a **primary driver of ocean circulation** (their Chapter 10): the trades and westerlies drive the sub-tropical ocean gyres ([[Landscapes and Geomorphology - Course Map]] for the coastal consequences).
 
 ## 6. The ITCZ and the three-dimensional picture
 <span class="scope-taught">taught</span> *Suhas 14 Oct p3, 22 Oct p1–7 and CliSci p1–11* · <span class="scope-extra-beyond">extra · beyond</span> *mass-continuity estimate*
@@ -252,7 +264,9 @@ flowchart LR
 > - Deep convective towers do it in an hour by concentrating the ascent in a few percent of the area at ≈ 1–10 m s⁻¹; the mean is slow but the clouds are fast.
 > - The same equation is why $w$ is *inferred* from $u,v$ (§2).
 
-**The three-dimensional structure** (22 Oct p7, [[22nd Oct.pdf#page=7|slide]]). The schematic stacks the pieces of CL11 and this chapter into one picture: the **Hadley cell** with deep convection at the equator and descent near 30°; the **subtropical jet** at the poleward edge of the Hadley cell (near 30°, high up); the **polar front** and **polar jet** near 60° where cold polar air meets warmer air; and the **tropopause** (≈ 16 km in the tropics, ≈ 10 km poleward), above which is the stratosphere. 22 Oct p3 ([[22nd Oct.pdf#page=3|slide]]) adds the jets seen from above: bands wrapped around each hemisphere, subtropical and polar, the latter meandering most.
+**The three-dimensional structure** (22 Oct p7, [[22nd Oct.pdf#page=7|slide]]).
+
+The schematic stacks the pieces of CL11 and this chapter into one picture: the **Hadley cell** with deep convection at the equator and descent near 30°; the **subtropical jet** at the poleward edge of the Hadley cell (near 30°, high up); the **polar front** and **polar jet** near 60° where cold polar air meets warmer air; and the **tropopause** (≈ 16 km in the tropics, ≈ 10 km poleward), above which is the stratosphere. 22 Oct p3 ([[22nd Oct.pdf#page=3|slide]]) adds the jets seen from above: bands wrapped around each hemisphere, subtropical and polar, the latter meandering most.
 
 > [!provenance]- Slide evidence (click to expand)
 > ![[22nd Oct.pdf#page=7&height=320]]
@@ -279,7 +293,17 @@ The zonal mean is a **construction**. 21 Oct p13 asks to "look at the longitude�
 2. **Eddies**: your notes (p.2–3) record that the atmosphere is variable in time and three-dimensional; localized highs and lows in instantaneous maps indicate **eddies**, the "key agency (mid–high latitudes)" of meridional heat and moisture transport (M&P §5.4.1 and Ch. 8, [[CL11 Mean Meridional Circulation and Angular Momentum]]). M&P Fig. 5.22 is a typical *instantaneous* 500 hPa height map (12 GMT, 21 June 2003, 6 dam contours) set against the smooth monthly mean of Fig. 5.12 ([[climate-suhas merged.pdf#page=18|p.78]]).
 
 > [!extra-book]+ 🟡 Extra (book): Hartmann on jets and storm tracks (§6.5, pp.180–182)
-> Hartmann (scanned excerpt, [[Large-scale_patterns_Hartmann.pdf#page=1|pp.180–182]]) describes exactly the longitude dependence seen in the slides, with the mechanism: "the subtropical jet of mid-latitudes is not equally strong at all longitudes, but has local maxima associated with the distribution of land and ocean (Fig. 6.18). During January in the Northern Hemisphere the subtropical jet stream has **two local wind speed maxima downstream of the Tibetan Plateau and Rocky Mountains**, over the Pacific and Atlantic". These maxima in the time-mean wind coincide with maxima of **transient eddy activity** and eddy fluxes of heat and moisture: the **storm tracks** where vigorous mid-latitude cyclones are most frequent ([[Storm Tracks and Eddy Fluxes]]). The seasonal migration of the storm tracks drives the annual cycle of rainfall on the west coast of North America. In July the NH wind maximum is weaker and farther poleward; in the Southern Hemisphere the mid-latitude jet near 50° S exists in all seasons but the *subtropical* jet is strongest in July (winter), centred over the western Pacific and Australia, where strong convection over Indonesia drives a localized Hadley circulation. The seasonal variation of eddy heat fluxes is much larger in the NH. Fig. 6.17 shows the angular-momentum cycle (westerly angular momentum from the Earth to the atmosphere in the easterlies, and eddies carrying it poleward and downward to the westerlies).
+> Hartmann (scanned excerpt, [[Large-scale_patterns_Hartmann.pdf#page=1|pp.180–182]]) describes exactly the longitude dependence seen in the slides, with the mechanism: "the subtropical jet of mid-latitudes is not equally strong at all longitudes, but has local maxima associated with the distribution of land and ocean (Fig. 6.18). During January in the Northern Hemisphere the subtropical jet stream has **two local wind speed maxima downstream of the Tibetan Plateau and Rocky Mountains**, over the Pacific and Atlantic".
+>
+> These maxima in the time-mean wind coincide with maxima of **transient eddy activity** and eddy fluxes of heat and moisture: the **storm tracks** where vigorous mid-latitude cyclones are most frequent ([[Storm Tracks and Eddy Fluxes]]).
+>
+> The seasonal migration of the storm tracks drives the annual cycle of rainfall on the west coast of North America.
+>
+> In July the NH wind maximum is weaker and farther poleward; in the Southern Hemisphere the mid-latitude jet near 50° S exists in all seasons but the *subtropical* jet is strongest in July (winter), centred over the western Pacific and Australia, where strong convection over Indonesia drives a localized Hadley circulation.
+>
+> The seasonal variation of eddy heat fluxes is much larger in the NH.
+>
+> Fig. 6.17 shows the angular-momentum cycle (westerly angular momentum from the Earth to the atmosphere in the easterlies, and eddies carrying it poleward and downward to the westerlies).
 > Hartmann's Figs 6.19–6.20 add the 1000 hPa pressure patterns: the January Aleutian and Icelandic lows over the northern ocean basins and the Siberian high, reversed in July when the dominant low is over Asia (the Asian monsoon low): a preview of [[CL15 Monsoons]].
 
 > [!connection] Waves and eddies
@@ -300,7 +324,9 @@ Putting the chapters together:
 | **polar-front jet** | ~50–60° | variable | westerly | thermal wind + eddies (§4) |
 | **monsoon low-level jets** | W Indian Ocean, summer | 15–30 | cross-equatorial, then westerly | land–sea heating (CL15) |
 
-Two big-picture messages: (1) the observed wind field is the *outcome* of the energy imbalance (CL10), the overturning cells (CL11), rotation (CL12) and friction (CL13) acting together, and the thermal wind is the exact bridge from the temperature field to the wind field; (2) because the atmosphere is **fluid**, "the wind" has structure on every scale: the zonal mean, the stationary waves (land–sea, mountains), the transient eddies. The rest of the course (CL15) asks what happens when the *seasonal* land–sea contrast reverses the wind altogether.
+Two big-picture messages: (1) the observed wind field is the *outcome* of the energy imbalance (CL10), the overturning cells (CL11), rotation (CL12) and friction (CL13) acting together, and the thermal wind is the exact bridge from the temperature field to the wind field; (2) because the atmosphere is **fluid**, "the wind" has structure on every scale: the zonal mean, the stationary waves (land–sea, mountains), the transient eddies.
+
+The rest of the course (CL15) asks what happens when the *seasonal* land–sea contrast reverses the wind altogether.
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: Why the Hadley cell stops: angular momentum and the ring of air
@@ -323,7 +349,9 @@ Two big-picture messages: (1) the observed wind field is the *outcome* of the en
 > **Other subjects:** [[Waves - Course Map]] (Rossby waves, waveguides) · [[Probability - Course Map]] (averages, variance, sampling) · [[Thermodynamics and Statistical Mechanics - Course Map]] (hypsometric equation, ideal gas) · [[Landscapes and Geomorphology - Course Map]] (orography, ocean gyres) · [[Fixed Points and Linear Stability]] (baroclinic instability as an instability of a balanced state)
 
 > [!connection] Statistics: mean, variance, signal and noise
-> The zonal and time mean is an **expectation** over longitude and time; the snapshot's departure from it is a **fluctuation** (an eddy). Mean 11.75 vs standard deviation 11 in the worked example of §2 is the same "signal-to-noise" question that [[Probability - Course Map]] formalises; ensembles and long averages are how climatology separates the robust skeleton from the weather.
+> The zonal and time mean is an **expectation** over longitude and time; the snapshot's departure from it is a **fluctuation** (an eddy).
+>
+> Mean 11.75 vs standard deviation 11 in the worked example of §2 is the same "signal-to-noise" question that [[Probability - Course Map]] formalises; ensembles and long averages are how climatology separates the robust skeleton from the weather.
 
 ## Summary
 > [!summary] Cheat-sheet

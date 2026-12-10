@@ -64,7 +64,9 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 >
 > **1. Differentiate the symmetry identity.**
 >
-> Collect the real scalar components in a column $\varphi$. A continuous symmetry moves them infinitesimally by $\delta\varphi=\epsilon T\varphi$. Symmetry of the potential means its slope along this direction vanishes for *every* configuration: $\partial_i V\, (T\varphi)_i=0$. Differentiate with respect to $\varphi_j$ and evaluate at a stationary vacuum $v$. The product rule gives
+> Collect the real scalar components in a column $\varphi$. A continuous symmetry moves them infinitesimally by $\delta\varphi=\epsilon T\varphi$.
+>
+> Symmetry of the potential means its slope along this direction vanishes for *every* configuration: $\partial_i V\, (T\varphi)_i=0$. Differentiate with respect to $\varphi_j$ and evaluate at a stationary vacuum $v$. The product rule gives
 > $$
 > (\partial_j\partial_iV)_v(Tv)_i+(\partial_iV)_vT_{ij}=0 .
 > $$
@@ -83,7 +85,11 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 >
 > **4. Count physical polarisations.**
 >
-> Under a local transformation $\pi\to\pi+v\alpha$ and $A_\mu\to A_\mu+\partial_\mu\alpha/g$. Define $B_\mu=A_\mu-\partial_\mu\pi/(gv)$. This combination is invariant and $F(B)=F(A)$ because mixed partials commute. The square becomes $g^2v^2B_\mu B^\mu/2$. For a free massive vector its equation is $\partial_\mu F^{\mu\nu}+g^2v^2B^\nu=0$. Take a divergence. Commuting partial derivatives makes their product symmetric, while $F^{\mu\nu}$ is antisymmetric. Relabelling the two dummy indices proves the contraction vanishes:
+> Under a local transformation $\pi\to\pi+v\alpha$ and $A_\mu\to A_\mu+\partial_\mu\alpha/g$. Define $B_\mu=A_\mu-\partial_\mu\pi/(gv)$. This combination is invariant and $F(B)=F(A)$ because mixed partials commute.
+>
+> The square becomes $g^2v^2B_\mu B^\mu/2$. For a free massive vector its equation is $\partial_\mu F^{\mu\nu}+g^2v^2B^\nu=0$. Take a divergence.
+>
+> Commuting partial derivatives makes their product symmetric, while $F^{\mu\nu}$ is antisymmetric. Relabelling the two dummy indices proves the contraction vanishes:
 > $$
 > \begin{aligned}
 > D&=\partial_\nu\partial_\mu F^{\mu\nu}
@@ -132,7 +138,11 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 
 ### Follow the two entries of the doublet
 
-In $D_\mu=\partial_\mu-ig\,(\sigma^a/2)W_\mu^a-ig'B_\mu Y$, the vacuum has $T_3=-1/2$ and $Y=1/2$. The off-diagonal matrices $T^1,T^2$ move the vacuum vector into the other doublet component, which produces $g^2v^2W^+_\mu W^{-\mu}/4$. The diagonal terms act on the filled lower component and produce the neutral combination $gW^3-g'B$. Its mass matrix is proportional to
+In $D_\mu=\partial_\mu-ig\,(\sigma^a/2)W_\mu^a-ig'B_\mu Y$, the vacuum has $T_3=-1/2$ and $Y=1/2$.
+
+The off-diagonal matrices $T^1,T^2$ move the vacuum vector into the other doublet component, which produces $g^2v^2W^+_\mu W^{-\mu}/4$.
+
+The diagonal terms act on the filled lower component and produce the neutral combination $gW^3-g'B$. Its mass matrix is proportional to
 $$
 \begin{pmatrix}g^2&-gg'\\-gg'&g'^2\end{pmatrix}.
 $$
@@ -157,7 +167,11 @@ $$
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder chs. 11, 19–21; Schwartz on electroweak interactions*
 
-An anomaly is a quantum violation of a classical current relation caused by the regularised measure or loop calculation. For a gauged symmetry the fermion content must cancel it. For $SU(2)^2U(1)_Y$, each left-handed doublet contributes its hypercharge times the same quadratic index. For one generation $3(1/6)+(-1/2)=0$, where three counts colour. Include right-handed multiplets as left-handed conjugates for the cubic Abelian test:
+An anomaly is a quantum violation of a classical current relation caused by the regularised measure or loop calculation. For a gauged symmetry the fermion content must cancel it.
+
+For $SU(2)^2U(1)_Y$, each left-handed doublet contributes its hypercharge times the same quadratic index. For one generation $3(1/6)+(-1/2)=0$, where three counts colour.
+
+Include right-handed multiplets as left-handed conjugates for the cubic Abelian test:
 $$
 6(1/6)^3+3(-2/3)^3+3(1/3)^3+2(-1/2)^3+1^3=0.
 $$
@@ -179,7 +193,11 @@ There are also mixed colour, gravitational and global $SU(2)$ consistency checks
 > With right-handed positive-energy modes travelling along $+z$ in the lowest level for $qB>0$, the axial density changes at rate $q^2\mathbf E\cdot\mathbf B/(2\pi^2)$ for this single Dirac fermion. The vector charge stays fixed.
 
 > [!derivation]+ Count levels crossing zero energy
-> **1. Find the unpaired spin channel.** For the right-handed Weyl Hamiltonian $H_R=\boldsymbol\sigma\cdot\boldsymbol\pi$, squaring as in [[QM14 Relativistic Quantum Mechanics and Dirac Spinors]] gives $H_R^2=\boldsymbol\pi^2-q\sigma_z B$.
+> **1. Find the unpaired spin channel.** For the right-handed Weyl Hamiltonian $H_R=\boldsymbol\sigma\cdot\boldsymbol\pi$, squaring as in [[QM14 Relativistic Quantum Mechanics and Dirac Spinors]] gives
+>
+> $$
+> H_R^2=\boldsymbol\pi^2-q\sigma_z B.
+> $$
 >
 > - The transverse oscillator contributes $(2n+1)qB$. At $n=0$ only spin up cancels that transverse energy. On this unpaired mode $H_R=p_z$ and $H_L=-p_z$.
 > - Higher transverse levels have a gap at zero, so they cannot change the count by crossing it.
@@ -303,7 +321,16 @@ flowchart LR
 3. How can a right-handed charged fermion contribute to anomaly sums written entirely in terms of left-handed fields?
 
 > [!derivation]- Reasoning and checks
-> 1. It gives $M^2(Tv)=M^2 0=0$, which is true for *any* mass matrix. Only a nonzero tangent supplies a zero eigenvector. Count the dimension of the vacuum orbit.
+> 1. It gives
+>
+> $$
+> \begin{aligned}
+> M^2(Tv)&=M^2 0\\
+> &=0
+> \end{aligned},
+> $$
+>
+> which is true for *any* mass matrix. Only a nonzero tangent supplies a zero eigenvector. Count the dimension of the vacuum orbit.
 > 2. The neutral matrix is diagonal with entries proportional to $g^2,0$ in the $(W^3,B)$ basis. The $W^3$ is massive and the uncoupled $B$ is free. This checks the mixing algebra without dividing by a vanishing coupling.
 > 3. Use its charge-conjugate left-handed field in the conjugate representation. Its Abelian charge changes sign, so a cubic charge contributes $(-Y)^3=-Y^3$. Summing both chiralities with the same sign of charge would miss this convention.
 

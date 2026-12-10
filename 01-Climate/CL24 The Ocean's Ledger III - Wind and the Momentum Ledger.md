@@ -89,23 +89,33 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/joy,
 - Coriolis for horizontal motion is $f\times$speed with $f=2\Omega\sin\varphi\approx10^{-4}$ s⁻¹ at mid-latitudes, positive in the north, zero at the equator.
 - Gravity is balanced by the vertical pressure gradient, so set it aside for horizontal flow.
 
-**Stress.** A force per unit area (N m⁻²); pressure pushes perpendicular, a **shear stress** drags along a surface; the wind stress is typically **0.1 N m⁻²**. Stack the layers like a deck of cards: each thin layer is dragged forward by the layer above (stress $\tau_{top}$) and held back by the one below ($\tau_{bottom}$); the net force is the *difference*, so the friction per unit mass is
+**Stress.** A force per unit area (N m⁻²); pressure pushes perpendicular, a **shear stress** drags along a surface; the wind stress is typically **0.1 N m⁻²**.
+
+Stack the layers like a deck of cards: each thin layer is dragged forward by the layer above (stress $\tau_{top}$) and held back by the one below ($\tau_{bottom}$); the net force is the *difference*, so the friction per unit mass is
 $$F=\frac1\rho\frac{\partial\tau}{\partial z}\qquad(\text{units: N m}^{-3}/\text{kg m}^{-3}=\text{m s}^{-2}).$$
 - **Molecules or eddies?** Molecular viscosity carries momentum only a few millimetres (Stewart §8.1, as Joy cites it): it cannot explain how the wind reaches 50 m down.
 - **Turbulence** does: the Reynolds number $Re=UL/\nu$ (ν = 10⁻⁶ m² s⁻¹) is ≈ **10¹¹** for U = 0.1 m s⁻¹, L = 1,000 km (🔵 1×10¹¹); eddies carry fast water down and slow water up, acting like a much stronger **turbulent (Reynolds) stress**, still written $\tau$.
 - The Ekman argument never needs to know how.
 
-**Which terms matter depends on the scale.** The acceleration against Coriolis is $U/(fL)$ (**Rossby number**): 0.1/(10⁻⁴ × 10⁶) = **10⁻³** (🔵): for large slow motions the acceleration is negligible. Make three assumptions: **steady**, **large and smooth** (drop advection), **flat sea surface** for now (no pressure gradient). Then each thin layer has only Coriolis and the stress difference:
+**Which terms matter depends on the scale.** The acceleration against Coriolis is $U/(fL)$ (**Rossby number**): 0.1/(10⁻⁴ × 10⁶) = **10⁻³** (🔵): for large slow motions the acceleration is negligible.
+
+Make three assumptions: **steady**, **large and smooth** (drop advection), **flat sea surface** for now (no pressure gradient). Then each thin layer has only Coriolis and the stress difference:
 $$-fv=\frac1\rho\frac{\partial\tau^x}{\partial z},\qquad fu=\frac1\rho\frac{\partial\tau^y}{\partial z}\qquad(x\text{ east},\,y\text{ north},\,z\text{ up}).$$
 
 ## 5. The whole layer moves at right angles to the wind
 <span class="scope-taught">taught</span> *O4 deck frames 8–13; O4 handout §3–4* · <span class="scope-extra-book">extra · book</span> *Stewart (9.24)–(9.27), p. 143; Hartmann pp. 216–218 (words)*
 
-Each layer hands its problem to the one below, like the cards. **Stack all layers into one block**, from the surface to below the stirred layer ([[Mixed Layer]]): the internal drags cancel in pairs (Newton's third law) and $\int\partial\tau/\partial z\,dz$ leaves only the two ends, $\tau(\text{top})-\tau(\text{bottom})$: at the top the **wind stress**, at the bottom of the stirred layer the turbulence has died, $\tau\approx0$. With the **transport** $M_x=\int u\,dz$, $M_y=\int v\,dz$ (m² s⁻¹, i.e. m³ s⁻¹ through a strip one metre wide):
+Each layer hands its problem to the one below, like the cards.
+
+**Stack all layers into one block**, from the surface to below the stirred layer ([[Mixed Layer]]): the internal drags cancel in pairs (Newton's third law) and $\int\partial\tau/\partial z\,dz$ leaves only the two ends, $\tau(\text{top})-\tau(\text{bottom})$: at the top the **wind stress**, at the bottom of the stirred layer the turbulence has died, $\tau\approx0$.
+
+With the **transport** $M_x=\int u\,dz$, $M_y=\int v\,dz$ (m² s⁻¹, i.e. m³ s⁻¹ through a strip one metre wide):
 $$\boxed{M_y=-\frac{\tau^x}{\rho f},\qquad M_x=\frac{\tau^y}{\rho f}}$$
 (Stewart (9.26a,b) with mass transport $\rho M$; Hartmann §7.5.1 says it in words: transport is "90° to the right of [the wind stress] in the Northern Hemisphere and 90° to the left in the Southern".) An eastward wind ($\tau^x>0$, $f>0$) gives $M_y<0$: **south**. The same result as a force balance on the **block**: only the wind stress and Coriolis act, they cancel only if opposite, so Coriolis must point upwind, i.e. the block moves 90° to the right. *For the ice two forces were not enough because the water under it drags on its underside; the block has nothing dragging on its underside (the stress has died out at its base), so wind and Coriolis alone must balance.*
 
-**Robust.** The answer needs only the stress at the top, the fact that it dies out below, and $f$. It does not depend on eddy viscosity, breaking waves or convection: that is why Stewart calls the transport "much more robust" than the velocities in the layer (p. 143, read: fewer assumptions, "does not depend on knowing the distribution of velocity in the Ekman layer or the eddy viscosity").
+**Robust.** The answer needs only the stress at the top, the fact that it dies out below, and $f$.
+
+It does not depend on eddy viscosity, breaking waves or convection: that is why Stewart calls the transport "much more robust" than the velocities in the layer (p. 143, read: fewer assumptions, "does not depend on knowing the distribution of velocity in the Ekman layer or the eddy viscosity").
 
 **Size.** $\tau=0.1$ N m⁻², ρ = 1025, $f=10^{-4}$ (≈ 43°): $M=\tau/\rho f=$ **0.98 m² s⁻¹** (🔵), about 2 cm s⁻¹ over 50 m: small, but across a basin it adds up to millions of m³ s⁻¹.
 
@@ -126,11 +136,17 @@ $$u=V_0e^{az}\cos(\pi/4+az),\quad v=V_0e^{az}\sin(\pi/4+az),\quad a=\sqrt{f/2A_z
 <span class="scope-taught">taught</span> *O4 deck frames 17–24; Week 2 frames 59–64; O3 handout "Upwelling solves the puzzle"; O4 handout §5* · <span class="scope-extra-book">extra · book</span> *Stewart §9.3–9.4 pp. 143–146; Hartmann p. 218*
 
 > [!derivation] Derivation · Ekman pumping and upwelling
-> **1.** If the wind is the same everywhere the transport is the same everywhere: water arrives as fast as it leaves. But the wind changes from place to place; where more leaves than arrives water must come **up from below the mixed layer**, where more arrives it is pushed **down** (mass conservation). Integrating continuity over the layer (Stewart (9.28)): $\nabla_H\!\cdot\mathbf M_E=-\rho w_E(0)$, and with (9.26)
+> **1.** If the wind is the same everywhere the transport is the same everywhere: water arrives as fast as it leaves.
+>
+> But the wind changes from place to place; where more leaves than arrives water must come **up from below the mixed layer**, where more arrives it is pushed **down** (mass conservation).
+>
+> Integrating continuity over the layer (Stewart (9.28)): $\nabla_H\!\cdot\mathbf M_E=-\rho w_E(0)$, and with (9.26)
 > $$w=\mathrm{curl}_z\!\left(\frac{\boldsymbol\tau}{\rho f}\right)\ \text{(upward, at the base of the Ekman layer; Hartmann p. 218, Joy O4)}.$$
 > (Stewart's (9.29) is written at the *top* of the layer and balanced by a geostrophic velocity; following Pedlosky he notes it differs from the traditional bottom-of-layer form and that for the ocean the distinction matters.)
 >
-> **2.** **Size.** The stress changes by 0.1 N m⁻² over 1,500 km (trades to westerlies): $w\approx0.1/(1025\times10^{-4}\times1.5\times10^{6})=6.5\times10^{-7}$ m s⁻¹ ≈ **20 m per year** (🔵 20.5; slide "≈ 21"): tiny as a speed, but all year, every year, across whole basins. **Map** (2011 winds, box means ✓ by Joy; blank within 5° of the equator and next to coasts): subtropical gyres **pushed down** ≈ 35 (N Pacific), 30 (N Atlantic), 25 m yr⁻¹ (S Pacific); subpolar N Pacific **pulled up** ≈ 15; Southern Ocean 50–62°S **pulled up** ≈ 25 m yr⁻¹. 🔵 Idealised check (figure A): trades (−) and westerlies (+) meeting at 30° give convergence and downward pumping there, and upward pumping poleward of ≈ 45°.
+> **2.** **Size.** The stress changes by 0.1 N m⁻² over 1,500 km (trades to westerlies): $w\approx0.1/(1025\times10^{-4}\times1.5\times10^{6})=6.5\times10^{-7}$ m s⁻¹ ≈ **20 m per year** (🔵 20.5; slide "≈ 21"): tiny as a speed, but all year, every year, across whole basins.
+>
+> **Map** (2011 winds, box means ✓ by Joy; blank within 5° of the equator and next to coasts): subtropical gyres **pushed down** ≈ 35 (N Pacific), 30 (N Atlantic), 25 m yr⁻¹ (S Pacific); subpolar N Pacific **pulled up** ≈ 15; Southern Ocean 50–62°S **pulled up** ≈ 25 m yr⁻¹. 🔵 Idealised check (figure A): trades (−) and westerlies (+) meeting at 30° give convergence and downward pumping there, and upward pumping poleward of ≈ 45°.
 >
 > **3.** **Coastal upwelling.** Wind along a coast with the land on its left (NH) gives transport to the right, **offshore**; the water cannot come out of the coast, so it rises from below: **cold and nutrient-rich**.
 >
@@ -220,11 +236,19 @@ $$u=V_0e^{az}\cos(\pi/4+az),\quad v=V_0e^{az}\sin(\pi/4+az),\quad a=\sqrt{f/2A_z
 <span class="scope-extra-beyond">extra · beyond</span> *Revision booklet pp. 9 and 13 · Sverdrup balance and Ekman units*
 
 > [!extra-beyond]+ 🔵 Extra (beyond): the interior vorticity budget
-> In a steady large-scale wind-driven interior with negligible bottom torque and friction, let $V=\int v\,dz$ be volume transport per unit zonal width and $\beta=\partial f/\partial y$. The Sverdrup balance is $\beta V=(\partial_x\tau_y-\partial_y\tau_x)/\rho_0$. In the NH subtropical interior the curl is negative, giving equatorward transport. A narrow western boundary return closes the mass budget. Friction or inertia enters the boundary vorticity budget, which is outside the simple interior relation.
+> In a steady large-scale wind-driven interior with negligible bottom torque and friction, let $V=\int v\,dz$ be volume transport per unit zonal width and $\beta=\partial f/\partial y$.
+>
+> The Sverdrup balance is $\beta V=(\partial_x\tau_y-\partial_y\tau_x)/\rho_0$. In the NH subtropical interior the curl is negative, giving equatorward transport. A narrow western boundary return closes the mass budget.
+>
+> Friction or inertia enters the boundary vorticity budget, which is outside the simple interior relation.
 > [[earth-and-climate/climate/lecture-notes-slides/EC2113 Module 3 Revision Booklet - The Ocean's Ledger.pdf#page=9|revision booklet p. 9]] · [[earth-and-climate/climate/lecture-notes-slides/EC2113 Module 3 Revision Booklet - The Ocean's Ledger.pdf#page=13|revision booklet p. 13]]
 
 > [!pitfall] Ekman signs and transport units
-> With $z$ up and stress vanishing below the layer, the booklet’s $-fv=\rho_0^{-1}\partial_z\tau_x$ and $fu=\rho_0^{-1}\partial_z\tau_y$ integrate to $(M_x,M_y)=(\tau_y/f,-\tau_x/f)$ for **mass** transport. Divide by $\rho_0$ for volume transport per unit width. Take the vertical component of $\nabla_h\times(\boldsymbol\tau/f)/\rho_0$ for pumping, with upward velocity positive. Use the separate boundary and equatorial arguments as $f\to 0$ or near a coast.
+> With $z$ up and stress vanishing below the layer, the booklet’s $-fv=\rho_0^{-1}\partial_z\tau_x$ and $fu=\rho_0^{-1}\partial_z\tau_y$ integrate to $(M_x,M_y)=(\tau_y/f,-\tau_x/f)$ for **mass** transport.
+>
+> Divide by $\rho_0$ for volume transport per unit width. Take the vertical component of $\nabla_h\times(\boldsymbol\tau/f)/\rho_0$ for pumping, with upward velocity positive.
+>
+> Use the separate boundary and equatorial arguments as $f\to 0$ or near a coast.
 > [[earth-and-climate/climate/lecture-notes-slides/EC2113 Module 3 Revision Booklet - The Ocean's Ledger.pdf#page=9|revision booklet p. 9]]
 
 ## Provenance

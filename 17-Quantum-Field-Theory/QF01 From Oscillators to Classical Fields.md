@@ -452,7 +452,9 @@ The sampling identity used below is worked in [[physics/mathematical-physics/boo
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder §2.3; Avtar Fourier series and Parseval*
 
-With fixed ends choose $f_n=\sqrt{2/\ell}\sin(n\pi x/\ell)$ and $u=\sum_nq_n(t)f_n(x)$. Orthogonality gives $\int f_n f_m dx=\delta_{nm}$. To compute the potential term, integrate $\int f_n'f_m'dx$ by parts. The endpoint term vanishes because $f_n$ vanishes there. Since $-f_m''=k_m^2 f_m$, the remaining integral is $k_m^2\delta_{nm}$. Thus
+With fixed ends choose $f_n=\sqrt{2/\ell}\sin(n\pi x/\ell)$ and $u=\sum_nq_n(t)f_n(x)$. Orthogonality gives $\int f_n f_m dx=\delta_{nm}$. To compute the potential term, integrate $\int f_n'f_m'dx$ by parts.
+
+The endpoint term vanishes because $f_n$ vanishes there. Since $-f_m''=k_m^2 f_m$, the remaining integral is $k_m^2\delta_{nm}$. Thus
 $$
 L=\sum_n \frac{\rho}{2}(\dot q_n^2-\omega_n^2q_n^2),\qquad
 H=\sum_n \frac{\rho}{2}(\dot q_n^2+\omega_n^2q_n^2),\qquad
@@ -556,7 +558,13 @@ flowchart LR
 > [!derivation]- Reasoning and checks
 > 1. Double the mass per length as well. Then $c_s^2=T/\rho$ stays fixed and every $c_s k_n$ stays fixed. But $Z=T/c_s$ doubles. The power $Z\omega^2 A^2/2$ doubles because moving the string at the same velocity now requires twice the transverse force.
 > 2. Continuity gives $B/A=-3/5$ and $C/A=2/5$. The reflected pulse flips sign. Its power fraction is $9/25$ and the transmitted fraction is $4(2/5)^2=16/25$. The total equals one.
-> 3. The height remains continuous. Newton's law for the junction gives $m_e u_{tt}=T_2u_{2x}-T_1u_{1x}$. In a harmonic wave the acceleration term scales as $\omega^2$ and each slope as $\omega$. Their relative weights now depend on frequency.
+> 3. The height remains continuous. Newton's law for the junction gives
+>
+> $$
+> m_e u_{tt}=T_2u_{2x}-T_1u_{1x}.
+> $$
+>
+> In a harmonic wave the acceleration term scales as $\omega^2$ and each slope as $\omega$. Their relative weights now depend on frequency.
 
 ## Provenance
 

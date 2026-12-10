@@ -55,7 +55,9 @@ $$\partial_t\Psi=\frac{i\hbar}{2m}\Psi''-\frac i\hbar V\Psi,\qquad \partial_t\Ps
 Then $\partial_t\rho=\Psi^*\partial_t\Psi+\Psi\,\partial_t\Psi^*$. The terms proportional to $V$ **cancel** ($-\frac i\hbar V\rho+\frac i\hbar V\rho=0$), leaving
 $$\partial_t\rho=\frac{i\hbar}{2m}\big(\Psi^*\Psi''-\Psi\Psi^{*\prime\prime}\big)=\frac{i\hbar}{2m}\,\partial_x\big(\Psi^*\Psi'-\Psi\Psi^{*\prime}\big)\equiv-\partial_xj .$$
 $$\boxed{\partial_t\rho+\partial_xj=0,\qquad j=\frac{\hbar}{2mi}\big(\Psi^*\Psi'-\Psi\Psi^{*\prime}\big)=\frac\hbar m\,\mathrm{Im}\big(\Psi^*\Psi'\big)}$$
-This is **local** conservation: the probability in a small interval changes only because probability flows across its ends, exactly like charge ([[Probability Current]]). Integrating over the line, $\frac{\mathrm d}{\mathrm dt}\int\rho\,\mathrm dx=-[j]_{-\infty}^{\infty}=0$ for a normalisable state: the norm fixed at $t=0$ stays 1 ([[Born Rule]], [[Normalisation of a Wavefunction]]).
+This is **local** conservation: the probability in a small interval changes only because probability flows across its ends, exactly like charge ([[Probability Current]]).
+
+Integrating over the line, $\frac{\mathrm d}{\mathrm dt}\int\rho\,\mathrm dx=-[j]_{-\infty}^{\infty}=0$ for a normalisable state: the norm fixed at $t=0$ stays 1 ([[Born Rule]], [[Normalisation of a Wavefunction]]).
 
 > [!pitfall] Real $V$ is essential
 > - For $V=V_R+i\Gamma$ the $V$-terms add instead of cancelling: $\partial_t\rho+\partial_xj=\dfrac{2\Gamma}{\hbar}\rho$.
@@ -104,7 +106,9 @@ Continuity $\partial_xj=-\partial_t\rho$ with $j(0)=0$ gives, using $\int_0^x\fr
 $$\boxed{j(x,t)=\frac{\omega_{21}}{\pi}\,\sin\omega_{21}t\,\Big[\sin\frac{\pi x}L-\frac13\sin\frac{3\pi x}L\Big]}$$
 It vanishes at $x=L$ as well (**no flux through impenetrable walls**, the check that the sum rule closes) and
 $$\int_0^Lj\,\mathrm dx=\frac{16L}{9\pi^2}\,\omega_{21}\sin\omega_{21}t=\frac{\mathrm d}{\mathrm dt}\Big[\frac L2-\frac{16L}{9\pi^2}\cos\omega_{21}t\Big]=\frac{\mathrm d\langle x\rangle}{\mathrm dt}.$$
-Numerically ($\hbar=m=L=1$, $t=0.37$): $j$ from $\mathrm{Im}(\psi^*\psi')$ agrees with the formula to $2\times10^{-10}$; $|\partial_t\rho+\partial_xj|<4\times10^{-8}$; $\langle x\rangle=0.375224$ from $\int x\rho$ and from the formula; $\mathrm d\langle x\rangle/\mathrm dt=\int j\,\mathrm dx=\langle p\rangle/m=-1.923240$ (three routes, one number). The largest drift speed is $\dfrac{16}{9\pi^2}\omega_{21}L=\dfrac{8\hbar}{3mL}$: for an electron in $L=1$ nm, $3.09\times10^5$ m/s. This is the whole story of §4–§6 in one worked case.
+Numerically ($\hbar=m=L=1$, $t=0.37$): $j$ from $\mathrm{Im}(\psi^*\psi')$ agrees with the formula to $2\times10^{-10}$; $|\partial_t\rho+\partial_xj|<4\times10^{-8}$; $\langle x\rangle=0.375224$ from $\int x\rho$ and from the formula; $\mathrm d\langle x\rangle/\mathrm dt=\int j\,\mathrm dx=\langle p\rangle/m=-1.923240$ (three routes, one number).
+
+The largest drift speed is $\dfrac{16}{9\pi^2}\omega_{21}L=\dfrac{8\hbar}{3mL}$: for an electron in $L=1$ nm, $3.09\times10^5$ m/s. This is the whole story of §4–§6 in one worked case.
 
 ## 3. Ehrenfest: the question
 <span class="scope-taught">taught</span> *[[Ehrenfest.pdf#page=3|Ehrenfest.pdf p.3]]*
@@ -118,7 +122,13 @@ Numerically ($\hbar=m=L=1$, $t=0.37$): $j$ from $\mathrm{Im}(\psi^*\psi')$ agree
 <span class="scope-taught">taught</span> *[[Ehrenfest.pdf#page=3|Ehrenfest.pdf pp.3–5]]*
 
 > [!derivation] Derivation · The lecture's route
-> **1.** $\dfrac{\mathrm d\langle x\rangle}{\mathrm dt}=\displaystyle\int\mathrm dx\,\big[\partial_t\Psi^*\,x\Psi+\Psi^*x\,\partial_t\Psi\big]$. Insert the TDSE and its conjugate. **Terms proportional to $V$ cancel** (as in §1), leaving
+> **1.**
+>
+> $$
+> \dfrac{\mathrm d\langle x\rangle}{\mathrm dt}=\displaystyle\int\mathrm dx\,\big[\partial_t\Psi^*\,x\Psi+\Psi^*x\,\partial_t\Psi\big].
+> $$
+>
+> Insert the TDSE and its conjugate. **Terms proportional to $V$ cancel** (as in §1), leaving
 > $$\frac{\mathrm d\langle x\rangle}{\mathrm dt}=\frac{i\hbar}{2m}\int\mathrm dx\,\big[-\Psi^{*\prime\prime}x\Psi+\Psi^*x\Psi''\big].$$
 > Integrate by parts twice to take both derivatives off $\Psi^*$: $\int\Psi^{*\prime\prime}x\Psi=\int\Psi^*(x\Psi)''$ and $(x\Psi)''=2\Psi'+x\Psi''$.
 >
@@ -139,7 +149,11 @@ The first theorem says "momentum$/m$ is the rate of change of position" for the 
 <span class="scope-taught">taught</span> *[[Ehrenfest.pdf#page=6|Ehrenfest.pdf pp.6–8]], [[Tutorial6.pdf|Tutorial VI Problem 1]]*
 
 > [!derivation] Derivation · Direct from the TDSE
-> $\dfrac{\mathrm d\langle p\rangle}{\mathrm dt}=-i\hbar\displaystyle\int\mathrm dx\,\big[\partial_t\Psi^*\,\Psi'+\Psi^*\partial_x\partial_t\Psi\big]$. In the second term integrate by parts (the boundary term "goes to 0"): it becomes $-\Psi^{*\prime}\partial_t\Psi$. Insert the TDSE and its conjugate:
+> $$
+> \dfrac{\mathrm d\langle p\rangle}{\mathrm dt}=-i\hbar\displaystyle\int\mathrm dx\,\big[\partial_t\Psi^*\,\Psi'+\Psi^*\partial_x\partial_t\Psi\big].
+> $$
+>
+> In the second term integrate by parts (the boundary term "goes to 0"): it becomes $-\Psi^{*\prime}\partial_t\Psi$. Insert the TDSE and its conjugate:
 > $$\partial_t\Psi^*\,\Psi'-\Psi^{*\prime}\partial_t\Psi=-\frac{i\hbar}{2m}\big(\Psi^{*\prime\prime}\Psi'+\Psi^{*\prime}\Psi''\big)+\frac i\hbar V\big(\Psi^*\Psi'+\Psi^{*\prime}\Psi\big)=-\frac{i\hbar}{2m}\big(\Psi^{*\prime}\Psi'\big)'+\frac i\hbar V\rho' .$$
 > - the **kinetic part** is a total derivative: $\int(\Psi^{*\prime}\Psi')'\mathrm dx=[|\Psi'|^2]_{-\infty}^{\infty}=0$;
 > - the **potential part**: $-i\hbar\cdot\frac i\hbar\int V\rho'\,\mathrm dx=\int V\rho'\,\mathrm dx=-\int V'\rho\,\mathrm dx$ (by parts).

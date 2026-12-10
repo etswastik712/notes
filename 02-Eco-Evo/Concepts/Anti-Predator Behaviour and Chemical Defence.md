@@ -33,7 +33,9 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > *Catalepsis*: playing dead (opossum *Didelphis virginiana*; Costa Rican katydids); *intimidation display* (a moth startles the predator long enough to escape: eyespots, flashes of colour); *group living* (watchfulness, mobbing, confusion; alarm calls). *Chemical*: skunk and badger spray; the bombardier beetle *Brachinus crepitans*, whose hot spray (hydroquinones and hydrogen peroxide reacting in a reaction chamber) is ejected at about boiling temperature (background knowledge, not on the slide).
 
 > [!pitfall] A poison does not protect the victim
-> The slide: "toxins can poison the predator, but this often does not save the prey. It needs to be associated with aposematic colouration." An individual eaten is not saved; the benefit goes to its relatives and neighbours through predator learning ([[Aposematism]]). Group living and predator satiation can reduce per-capita loss to the point where a predator is overwhelmed: [[Predator Satiation]] (synchronous calving, mass emergence of cicadas).
+> The slide: "toxins can poison the predator, but this often does not save the prey. It needs to be associated with aposematic colouration." An individual eaten is not saved; the benefit goes to its relatives and neighbours through predator learning ([[Aposematism]]).
+>
+> Group living and predator satiation can reduce per-capita loss to the point where a predator is overwhelmed: [[Predator Satiation]] (synchronous calving, mass emergence of cicadas).
 
 The video on camouflage, mimicry and warning coloration is not examinable. See also [[Mimicry]] and [[Crypsis]].
 

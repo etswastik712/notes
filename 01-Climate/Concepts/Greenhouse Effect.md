@@ -15,7 +15,9 @@ tags: [subject/climate, type/concept, taught, extra/beyond, src/argha, src/suhas
 > 🟢 **taught:** the 33 K gap, gases, layer models (Argha L3, L5–L6; Suhas) · 🔵 **extra:** glass-greenhouse analogy
 
 > [!definition] Definition
-> The **greenhouse effect** is the warming of a planet's surface above its effective emission temperature because the atmosphere is transparent to sunlight but absorbs and re-emits longwave radiation: the surface radiates $\sigma T_s^4$, but only a fraction escapes, so the surface must be warmer to restore balance. For Earth $T_s-T_e=288-255=33$ K (it is *not* how a glass greenhouse works, which suppresses convection).
+> The **greenhouse effect** is the warming of a planet's surface above its effective emission temperature because the atmosphere is transparent to sunlight but absorbs and re-emits longwave radiation: the surface radiates $\sigma T_s^4$, but only a fraction escapes, so the surface must be warmer to restore balance.
+>
+> For Earth $T_s-T_e=288-255=33$ K (it is *not* how a glass greenhouse works, which suppresses convection).
 
 > [!intuition] In one picture
 > A blanket does not make heat; it slows its escape so you must run warmer to lose the same amount. The atmosphere is a partial blanket for infrared: the surface has to warm until enough heat leaks out to match the sunlight.

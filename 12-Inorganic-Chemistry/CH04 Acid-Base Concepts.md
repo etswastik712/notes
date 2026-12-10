@@ -63,7 +63,9 @@ flowchart LR
 ## 1. Not fundamental theories
 <span class="scope-taught">taught</span> *slide 54*
 
-The slide's message: the acid–base definitions are **not fundamental theories** and they are **not rigorous theories** like VBT and MOT. *A comparison of these theories is not about which one is right or wrong; they are different theories which are convenient to use from time to time, and all are comparable with each other.* They are **classifications** that group reactions by what is exchanged, not predictions from first principles.
+The slide's message: the acid–base definitions are **not fundamental theories** and they are **not rigorous theories** like VBT and MOT.
+
+*A comparison of these theories is not about which one is right or wrong; they are different theories which are convenient to use from time to time, and all are comparable with each other.* They are **classifications** that group reactions by what is exchanged, not predictions from first principles.
 
 ## 2. Arrhenius
 <span class="scope-taught">taught</span> *slides 55–57* · <span class="scope-extra-beyond">extra · beyond</span> *the $K_w$ numbers and the correction*
@@ -87,7 +89,13 @@ The slide's message: the acid–base definitions are **not fundamental theories*
 *Figure CH4.1. A: $\mathrm pK_w$ (blue) and the neutral pH (orange) from the slide-56 table; $\mathrm pK_w$ falls with temperature, so **hot pure water is neutral at pH 6.13, not 7**. B: conjugate pairs on the $\mathrm pK_a$ axis: acids on the left are strong, their bases weak; the ladder gives the direction of any proton transfer (the stronger acid on the left donates to the stronger base on the right). C: the four definitions as a nesting.*
 
 > [!derivation] Derivation · What the $K_w$ table says about water (🔵)
-> A van't Hoff plot of $\ln K_w$ against $1/T$ gives $\Delta H^\circ=R\cdot\text{slope}=52.7$ kJ/mol (literature ≈ 55.8): autoprotolysis is **endothermic**, so $K_w$ rises with $T$. "Pure water is neutral" means $[\mathrm H_3\mathrm O^+]=[\mathrm{OH}^-]$, i.e. pH $=\mathrm pK_w/2$, not pH 7.
+> A van't Hoff plot of $\ln K_w$ against $1/T$ gives $\Delta H^\circ=R\cdot\text{slope}=52.7$ kJ/mol (literature ≈ 55.8): autoprotolysis is **endothermic**, so $K_w$ rises with $T$. "Pure water is neutral" means
+>
+> $$
+> [\mathrm H_3\mathrm O^+]=[\mathrm{OH}^-],
+> $$
+>
+> i.e. pH $=\mathrm pK_w/2$, not pH 7.
 > - **Correction of the slide:** it says "about 1 in $10^7$ molecules are hydronium".
 > - Since $[\mathrm{H_3O^+}]=10^{-7}$ M and pure water is 55.5 M, the fraction ionised is $10^{-7}/55.5=1.8\times10^{-9}$, i.e. **1 in $5.6\times10^{8}$**; the "$10^7$" is the exponent of the concentration.
 > - `[verify]`
@@ -111,11 +119,22 @@ The slide's message: the acid–base definitions are **not fundamental theories*
 > [!key] Only Brønsted describes acetic acid + ammonia (slide 59)
 > $\mathrm{CH_3COOH+H_2O\rightleftharpoons CH_3COO^-+H_3O^+}$ is described by both definitions. $\mathrm{CH_3COOH+NH_3\rightleftharpoons CH_3COO^-+NH_4^+}$ makes **no hydronium** so it is *not* an Arrhenius acid–base reaction, yet it is proton transfer: a Brønsted one.
 
-**Conjugate pairs (slide 60).** Proton transfer is fast in both directions, so the dynamic equilibrium describes the behaviour better than the forward reaction alone: $\mathrm{Acid_1+Base_2\rightleftharpoons Base_1+Acid_2}$ ($\mathrm{Base_1}$ is the conjugate base of $\mathrm{Acid_1}$; $\mathrm{Acid_2}$ the conjugate acid of $\mathrm{Base_2}$). *The conjugate base is what remains after a proton is lost*; *there is no fundamental distinction between an acid and a conjugate acid*: "a conjugate acid is just another acid".
+**Conjugate pairs (slide 60).** Proton transfer is fast in both directions, so the dynamic equilibrium describes the behaviour better than the forward reaction alone: $\mathrm{Acid_1+Base_2\rightleftharpoons Base_1+Acid_2}$ ($\mathrm{Base_1}$ is the conjugate base of $\mathrm{Acid_1}$; $\mathrm{Acid_2}$ the conjugate acid of $\mathrm{Base_2}$).
+
+*The conjugate base is what remains after a proton is lost*; *there is no fundamental distinction between an acid and a conjugate acid*: "a conjugate acid is just another acid".
 
 > [!derivation] Derivation · Strength, direction and the levelling effect (🟡)
 > - For a pair, $K_a K_b=K_w$, i.e. $\mathbf{p}K_a+\mathbf pK_b=\mathbf pK_w=14$ (25 °C): $\mathrm{NH_4^+/NH_3}$ $\mathrm pK_a$ 9.25 ⇒ $\mathrm{NH_3}$ $\mathrm pK_b$ 4.75; $\mathrm{CH_3COOH}$ 4.76 ⇒ acetate 9.24; $\mathrm{HF}$ 3.17 ⇒ F$^-$ 10.83.
-> - A proton moves from the stronger acid (lower $\mathrm pK_a$) to the stronger base, and the equilibrium constant is $K=10^{\Delta\mathrm pK_a}$: acetic acid + ammonia, $\Delta\mathrm pK_a=9.25-4.76=4.49$, so $K=3\times10^4$: essentially complete.
+> - A proton moves from the stronger acid (lower $\mathrm pK_a$) to the stronger base, and the equilibrium constant is $K=10^{\Delta\mathrm pK_a}$: acetic acid + ammonia,
+>
+>   $$
+>   \begin{aligned}
+>   \Delta\mathrm pK_a&=9.25-4.76\\
+>   &=4.49
+>   \end{aligned},
+>   $$
+>
+>   so $K=3\times10^4$: essentially complete.
 > - **Levelling:** in water no acid stronger than $\mathrm{H_3O^+}$ ($\mathrm pK_a=0$ on this scale) and no base stronger than $\mathrm{OH^-}$ ($\mathrm pK_a=14$) can exist; HClO$_4$, HCl and H$_2$SO$_4$ (first step) all appear equally strong (Figure CH4.1 B), and to rank them one needs a less basic solvent.
 
 > [!example] The two puzzles of slide 57 solved (🔵)
@@ -129,26 +148,38 @@ The slide's message: the acid–base definitions are **not fundamental theories*
 ## 4. Lux–Flood
 <span class="scope-taught">taught</span> *slide 61*
 
-For the acid–base behaviour of **oxide ions** (non-protic systems): a **base is an $\mathrm{O^{2-}}$ donor** (a *basic anhydride*), an **acid is an $\mathrm{O^{2-}}$ acceptor** (an *acid anhydride*). Applies to **molten systems, modern geochemistry and the electrochemistry of molten salts**; limited to such systems and emphasises the anhydride aspect.
+For the acid–base behaviour of **oxide ions** (non-protic systems): a **base is an $\mathrm{O^{2-}}$ donor** (a *basic anhydride*), an **acid is an $\mathrm{O^{2-}}$ acceptor** (an *acid anhydride*).
+
+Applies to **molten systems, modern geochemistry and the electrochemistry of molten salts**; limited to such systems and emphasises the anhydride aspect.
 $$\mathrm{MgO\,(base)+CO_2\,(acid)\rightleftharpoons MgCO_3},\quad \mathrm{CaO+SiO_2\rightleftharpoons CaSiO_3},\quad \mathrm{NO_3^-+S_2O_7^{2-}\rightleftharpoons NO_2^++2\,SO_4^{2-}}\ \ (\text{melts}).$$
-The blast furnace is the industrial example: basic $\mathrm{CaO}$ (from limestone) removes acidic $\mathrm{SiO_2}$ as the slag $\mathrm{CaSiO_3}$ (Tutorial 3 Q6). In water the same distinction is the familiar *acidic oxides* (non-metals: $\mathrm{CO_2,SO_3,P_4O_{10}}$) versus *basic oxides* (metals: $\mathrm{Na_2O,CaO}$) with amphoteric oxides between ($\mathrm{Al_2O_3,ZnO}$): [[CH05 Acid Strength Lewis Acidity and Reactions]].
+The blast furnace is the industrial example: basic $\mathrm{CaO}$ (from limestone) removes acidic $\mathrm{SiO_2}$ as the slag $\mathrm{CaSiO_3}$ (Tutorial 3 Q6).
+
+In water the same distinction is the familiar *acidic oxides* (non-metals: $\mathrm{CO_2,SO_3,P_4O_{10}}$) versus *basic oxides* (metals: $\mathrm{Na_2O,CaO}$) with amphoteric oxides between ($\mathrm{Al_2O_3,ZnO}$): [[CH05 Acid Strength Lewis Acidity and Reactions]].
 
 ## 5. Lewis
 <span class="scope-taught">taught</span> *slides 62–64* · <span class="scope-extra-book">extra · book</span> *S&A [[Shriver and Atkins Inorganic Chemistry 5th Ed.pdf#page=159|PDF pp.159–166]]* · <span class="scope-extra-beyond">extra · beyond</span> *the orbital picture*
 
-The most widely used, "because of its simplicity and broad applicability, especially in organic chemistry" (slide 62): **a Lewis acid is an electron-pair acceptor and a Lewis base an electron-pair donor.** The product is an **adduct** with a coordinate (dative) bond: $\mathrm{BF_3+:NH_3\to F_3B{\leftarrow}NH_3}$. Beyond the earlier definitions it also includes reactions *in which no ions are formed* and in which hydrogen ions or other ions are transferred; it **encompasses all reactions involving hydrogen ions, oxide ions, solvent interactions, the formation of acid–base adducts and all coordination compounds** (slide 64).
+The most widely used, "because of its simplicity and broad applicability, especially in organic chemistry" (slide 62): **a Lewis acid is an electron-pair acceptor and a Lewis base an electron-pair donor.** The product is an **adduct** with a coordinate (dative) bond: $\mathrm{BF_3+:NH_3\to F_3B{\leftarrow}NH_3}$.
+
+Beyond the earlier definitions it also includes reactions *in which no ions are formed* and in which hydrogen ions or other ions are transferred; it **encompasses all reactions involving hydrogen ions, oxide ions, solvent interactions, the formation of acid–base adducts and all coordination compounds** (slide 64).
 
 > [!derivation] Derivation · The orbital picture of a Lewis adduct (🔵)
 > **1.** The base donates from its **HOMO** (a lone pair), the acid accepts into its **LUMO** (an empty orbital or an antibonding $\sigma^*,\pi^*$). Two orbitals give a bonding and an antibonding combination: the 2 electrons from the base fall into the bonding one: **net stabilisation**.
 >
-> **2.** The stabilisation is largest when the two frontier orbitals are **close in energy and overlap well** ([[CH06 Hard and Soft Acids and Bases]] uses exactly this to define hardness). Examples of each acceptor type appear in [[CH05 Acid Strength Lewis Acidity and Reactions]]: empty $p$ ($\mathrm{BF_3}$), cation ($\mathrm{Fe^{3+}}$), expandable shell ($\mathrm{SiF_4}$), antibonding orbital ($\mathrm{I_2}$ $\sigma^*$).
+> **2.** The stabilisation is largest when the two frontier orbitals are **close in energy and overlap well** ([[CH06 Hard and Soft Acids and Bases]] uses exactly this to define hardness).
+>
+> Examples of each acceptor type appear in [[CH05 Acid Strength Lewis Acidity and Reactions]]: empty $p$ ($\mathrm{BF_3}$), cation ($\mathrm{Fe^{3+}}$), expandable shell ($\mathrm{SiF_4}$), antibonding orbital ($\mathrm{I_2}$ $\sigma^*$).
 
-**The solvent-system definition (slide 64).** For neutralisations it is convenient to define an acid as a species that **increases the concentration of the characteristic cation of the solvent** and a base as one that increases the **anion**: in water $\mathrm{H_3O^+/OH^-}$; in liquid ammonia $\mathrm{NH_4^+/NH_2^-}$ ($2\mathrm{NH_3}\rightleftharpoons\mathrm{NH_4^+}+\mathrm{NH_2^-}$); in bromine trifluoride $\mathrm{BrF_2^+/BrF_4^-}$ ($2\mathrm{BrF_3}\rightleftharpoons\mathrm{BrF_2^+}+\mathrm{BrF_4^-}$). It is Arrhenius with the solvent changed.
+**The solvent-system definition (slide 64).** For neutralisations it is convenient to define an acid as a species that **increases the concentration of the characteristic cation of the solvent** and a base as one that increases the **anion**: in water $\mathrm{H_3O^+/OH^-}$; in liquid ammonia $\mathrm{NH_4^+/NH_2^-}$ ($2\mathrm{NH_3}\rightleftharpoons\mathrm{NH_4^+}+\mathrm{NH_2^-}$); in bromine trifluoride $\mathrm{BrF_2^+/BrF_4^-}$ ($2\mathrm{BrF_3}\rightleftharpoons\mathrm{BrF_2^+}+\mathrm{BrF_4^-}$).
+
+It is Arrhenius with the solvent changed.
 
 ## 6. A generalised concept
 <span class="scope-taught">taught</span> *slide 65*
 
-All the definitions describe the acid as **donating a positive species** (hydrogen ion) or **accepting a negative species** (an electron pair or an oxide ion); the base as donating a negative species or accepting a positive one. **Generalise:** *acidity is a positive character of a species, which is decreased by reaction with a base; basicity is a negative character, decreased by reaction with an acid.* Two advantages: it **incorporates the content of all definitions** and **gives a criterion for correlating acid–base strength with electron density and molecular structure** — the idea that is applied in CH05 (oxoacid strength, Lewis acidity trends) and CH06 (hardness).
+All the definitions describe the acid as **donating a positive species** (hydrogen ion) or **accepting a negative species** (an electron pair or an oxide ion); the base as donating a negative species or accepting a positive one.
+
+**Generalise:** *acidity is a positive character of a species, which is decreased by reaction with a base; basicity is a negative character, decreased by reaction with an acid.* Two advantages: it **incorporates the content of all definitions** and **gives a criterion for correlating acid–base strength with electron density and molecular structure** — the idea that is applied in CH05 (oxoacid strength, Lewis acidity trends) and CH06 (hardness).
 
 > [!extra-beyond]- 🔵 Extra (beyond): how strong can an acid be? Acidity functions
 > - In concentrated and non-aqueous media pH is replaced by the Hammett acidity function $H_0$.

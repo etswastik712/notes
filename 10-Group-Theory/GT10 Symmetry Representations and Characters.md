@@ -68,7 +68,11 @@ flowchart LR
 
 ## 2. Representations and characters
 > [!definition] Definitions
-> A **representation** of $G$ on a vector space $V$ is a homomorphism $\rho:G\to GL(V)$; $\dim V$ is its **dimension**. $V$ is **reducible** if it has a proper subspace invariant under all $\rho(g)$, **irreducible** otherwise. The **character** is $\chi_V(g)=\operatorname{tr}\rho(g)$. Facts used throughout (for finite groups over $\mathbb C$):
+> A **representation** of $G$ on a vector space $V$ is a homomorphism $\rho:G\to GL(V)$; $\dim V$ is its **dimension**.
+>
+> $V$ is **reducible** if it has a proper subspace invariant under all $\rho(g)$, **irreducible** otherwise. The **character** is $\chi_V(g)=\operatorname{tr}\rho(g)$.
+>
+> Facts used throughout (for finite groups over $\mathbb C$):
 > 1. **$\chi$ is a class function:** $\chi(hgh^{-1})=\chi(g)$ because $\operatorname{tr}(AB)=\operatorname{tr}(BA)$. So a character table has one column per **conjugacy class**.
 > 2. $\chi(1)=\dim V$.
 > 3. **Maschke:** every representation is a direct sum of irreps.
@@ -101,7 +105,13 @@ flowchart LR
 
 ## 4. Worked example 2: vibrations, IR and Raman
 > [!derivation] Derivation · Recipe
-> 1. $\Gamma_{3N}$: $\chi(R)=(\text{number of atoms unmoved by }R)\times(\text{character of }R\text{ on a vector})$, where a rotation by $\theta$ contributes $1+2\cos\theta$ (proper) or $-1+2\cos\theta$ (improper), the identity $3$, a mirror $1$, inversion $-3$.
+> 1. $\Gamma_{3N}$:
+>
+> $$
+> \chi(R)=(\text{number of atoms unmoved by }R)\times(\text{character of }R\text{ on a vector}),
+> $$
+>
+> where a rotation by $\theta$ contributes $1+2\cos\theta$ (proper) or $-1+2\cos\theta$ (improper), the identity $3$, a mirror $1$, inversion $-3$.
 > 2. $\Gamma_{vib}=\Gamma_{3N}-\Gamma_{trans}-\Gamma_{rot}$; $\Gamma_{trans}$ transforms like $(x,y,z)$, $\Gamma_{rot}$ like $(R_x,R_y,R_z)$ (read from the table).
 > 3. **IR-active** modes transform like $x,y$ or $z$ (a changing dipole); **Raman-active** ones like a quadratic ($x^2,xy,\dots$).
 
@@ -133,7 +143,9 @@ Evaluating at $\theta=0,\tfrac{2\pi}3,\tfrac\pi2,\pi,\pi$ and reducing (computed
 | **d** | 2 | $\mathbf{E+T_2}$ |
 | f | 3 | $A_2+T_1+T_2$ |
 
-So the five d orbitals split into a two-fold ($e_g$: $d_{z^2},d_{x^2-y^2}$) and a three-fold ($t_{2g}$: $d_{xy},d_{xz},d_{yz}$) level in an octahedral complex: **ligand-field splitting follows from symmetry alone**; the *size* of the splitting (10 Dq) does not. The $g$ subscript (even under inversion) comes from $O_h=O\times\{1,i\}$.
+So the five d orbitals split into a two-fold ($e_g$: $d_{z^2},d_{x^2-y^2}$) and a three-fold ($t_{2g}$: $d_{xy},d_{xz},d_{yz}$) level in an octahedral complex: **ligand-field splitting follows from symmetry alone**; the *size* of the splitting (10 Dq) does not.
+
+The $g$ subscript (even under inversion) comes from $O_h=O\times\{1,i\}$.
 
 ## 6. Continuous symmetry: the bridge to Lie groups and quantum mechanics
 *compare [[maps/courses/mt3184-differential-geometry-and-lie-groups|MT3184]], [[one-parameter-subgroup]]*
@@ -175,7 +187,9 @@ So the five d orbitals split into a two-fold ($e_g$: $d_{z^2},d_{x^2-y^2}$) and 
 
 ## Map of this chapter
 > [!connection] How GT10 connects
-> **Builds on:** [[GT05 Actions Conjugation and Sylow Theorems]] (conjugacy classes label character-table columns), [[GT02 Homomorphisms Normal Subgroups and Quotients]] (a representation is a homomorphism). **Used by:** [[CH03 Molecular Orbital Theory Polyatomics]] and [[Ligand Group Orbitals]] (SALCs), [[Symmetry Labels a b e t]], [[Quantum Mechanics - Course Map]] (angular momentum, selection rules).
+> **Builds on:** [[GT05 Actions Conjugation and Sylow Theorems]] (conjugacy classes label character-table columns), [[GT02 Homomorphisms Normal Subgroups and Quotients]] (a representation is a homomorphism).
+>
+> **Used by:** [[CH03 Molecular Orbital Theory Polyatomics]] and [[Ligand Group Orbitals]] (SALCs), [[Symmetry Labels a b e t]], [[Quantum Mechanics - Course Map]] (angular momentum, selection rules).
 > **Other subjects:** [[CL07 Optical Properties of the Atmosphere]] (infrared activity of CO$_2$, H$_2$O).
 > **Concept notes:** [[Point Group]] · [[Representation of a Group]] · [[Character of a Representation]] · [[Irreducible Representation]] · [[Character Table]] · [[Reduction Formula]]
 

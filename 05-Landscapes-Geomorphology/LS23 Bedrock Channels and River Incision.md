@@ -231,7 +231,9 @@ a **kinematic wave equation** (the same equation describes traffic on a highway,
 >
 > **5.** So the knickpoint sits at $\chi_k=vt$ however complicated the network $A(s)$ is.
 >
-> **6.** The elevation–$\chi$ plot of a river at steady state is a straight line, and any departure from a line *is* the transient signal; **$\chi$ is the natural time coordinate of a river network** (travel time $=\chi/v$). I checked this by running an upwind finite-difference simulation of the equation on a Hack's-law channel ($m=\frac12$, $K=5\times10^{-6}$ yr$^{-1}$, 40 km long, $U$: 0.2→0.8 mm/yr): after $10^{6}$ yr the knickpoint is at $\chi=5047$ m against the prediction $vt=5000$ m (1 % error, the numerical diffusion of the scheme), at $s=36.8$ km, while the real-space speed $KA^m$ changes by a factor of 23 along the channel (figure LS23.2A, B).
+> **6.** The elevation–$\chi$ plot of a river at steady state is a straight line, and any departure from a line *is* the transient signal; **$\chi$ is the natural time coordinate of a river network** (travel time $=\chi/v$).
+>
+> I checked this by running an upwind finite-difference simulation of the equation on a Hack's-law channel ($m=\frac12$, $K=5\times10^{-6}$ yr$^{-1}$, 40 km long, $U$: 0.2→0.8 mm/yr): after $10^{6}$ yr the knickpoint is at $\chi=5047$ m against the prediction $vt=5000$ m (1 % error, the numerical diffusion of the scheme), at $s=36.8$ km, while the real-space speed $KA^m$ changes by a factor of 23 along the channel (figure LS23.2A, B).
 
 ### 6.2 Where are the knickpoints in a network?
 - In a tributary of area $A_t$ (roughly constant along it) the knickpoint has travelled $s_k=KA_t^m\,t$ since the trunk dropped.
@@ -254,11 +256,17 @@ a **kinematic wave equation** (the same equation describes traffic on a highway,
 
 ### 6.4 Nonlinear slope dependence: $n\ne1$
 > [!derivation] Derivation · 🔵 Extra · beyond: shocks and rarefactions
-> **1.** Let $u=\partial_sz$ and take (3.1) with general $n$: $\partial_tu=-\partial_s(KA^mu^n)+\dots$.
+> **1.** Let $u=\partial_sz$ and take (3.1) with general $n$:
+>
+> $$
+> \partial_tu=-\partial_s(KA^mu^n)+\dots.
+> $$
 >
 > **2.** The celerity is $c=d(KA^mu^n)/du=nKA^mu^{\,n-1}$, dependent on the slope itself.
 >
-> **3.** For $n>1$ steeper parts move upstream **faster** than gentler ones, so a steep downstream face catches up the gentler slope ahead of it and a knickpoint **stays sharp (a shock)**; for $n<1$ the steeper face is slower and the knickpoint **spreads (a rarefaction)**; $n=1$ translates it unchanged. Whether real knickpoints are crisp or rounded is therefore a probe of $n$.
+> **3.** For $n>1$ steeper parts move upstream **faster** than gentler ones, so a steep downstream face catches up the gentler slope ahead of it and a knickpoint **stays sharp (a shock)**; for $n<1$ the steeper face is slower and the knickpoint **spreads (a rarefaction)**; $n=1$ translates it unchanged.
+>
+> Whether real knickpoints are crisp or rounded is therefore a probe of $n$.
 >
 > **4.** The *steady-state* profile depends only on $m/n$; the *transient* depends on both.
 
@@ -290,11 +298,15 @@ Bedrock beds are usually **mantled** with alluvium, which protects them (the "co
 >
 > **2.** With the floor buried, the river planes the valley sides laterally and **widens a strath**.
 >
-> **3.** When the sediment supply falls, the alluvium thins; the river regains the bedrock and **incises**, abandoning the wide bench as a **strath terrace**. Hancock and Anderson (2002; A&A figures 13.22–13.24) simulate this: terraces form at the transition from widening to narrowing and **lag** the maxima or minima of the forcing; each terrace level corresponds to tens of thousands of years of residence.
+> **3.** When the sediment supply falls, the alluvium thins; the river regains the bedrock and **incises**, abandoning the wide bench as a **strath terrace**.
+>
+> Hancock and Anderson (2002; A&A figures 13.22–13.24) simulate this: terraces form at the transition from widening to narrowing and **lag** the maxima or minima of the forcing; each terrace level corresponds to tens of thousands of years of residence.
 >
 > **4.** The Wind River (Wyoming) carries three terraces dated at **20 kyr, 120 kyr and 600 kyr** (WR-1, WR-3, WR-7; Chadwick et al. 1997). They are especially broad where the river crosses easily eroded rock.
 
-**Landslide dams** (A&A pp.444–445): incising rivers steepen their valley walls until they fail; landslide dams either armour and stall the profile behind the dam (sedimentation covers the bed) or, if they fail catastrophically, enhance erosion downstream. Ouimet et al. (2007) found knickpoints and convex segments associated with large landslide dams along the rivers draining the eastern margin of the Tibetan Plateau (see [[LS13 Landslides]]).
+**Landslide dams** (A&A pp.444–445): incising rivers steepen their valley walls until they fail; landslide dams either armour and stall the profile behind the dam (sedimentation covers the bed) or, if they fail catastrophically, enhance erosion downstream.
+
+Ouimet et al. (2007) found knickpoints and convex segments associated with large landslide dams along the rivers draining the eastern margin of the Tibetan Plateau (see [[LS13 Landslides]]).
 
 ## 9. The channel-width problem
 Every result above takes $W$ as given, but $W$ is free: a wider channel has a shallower flow, lower bed stress, and so slower vertical incision. A&A (p.445) call this one of the present frontiers.
@@ -324,7 +336,9 @@ that is, wider with discharge *and narrower on steeper slopes*; channels narrow 
 
 ## 10. Worked examples
 > [!example] 🧮 Example 1: steepness and uplift
-> A river with $m=\frac12$, $n=1$ and $K=5\times10^{-6}\ \text{yr}^{-1}$ ($A$ in m²) in steady state at $U=0.5$ mm/yr has $S=(U/K)A^{-1/2}=100\,A^{-1/2}$: $S=0.1$ at 1 km², $0.01$ at 100 km² (the same numbers as LS16). If $U$ rises to 2 mm/yr the new steady slope is four times larger ($n=1$) at every $A$; with the width law ($n=19/16$) only $4^{16/19}=3.2$ times.
+> A river with $m=\frac12$, $n=1$ and $K=5\times10^{-6}\ \text{yr}^{-1}$ ($A$ in m²) in steady state at $U=0.5$ mm/yr has $S=(U/K)A^{-1/2}=100\,A^{-1/2}$: $S=0.1$ at 1 km², $0.01$ at 100 km² (the same numbers as LS16).
+>
+> If $U$ rises to 2 mm/yr the new steady slope is four times larger ($n=1$) at every $A$; with the width law ($n=19/16$) only $4^{16/19}=3.2$ times.
 
 > [!example] 🧮 Example 2: a cave age
 > - $N_{26}/N_{10}=2.0$ in cave sediment (production ratio 6.75). $t=\tau\ln(6.75/2.0)=2.07\ \text{Myr}\times1.216=2.5$ Myr.
@@ -374,16 +388,24 @@ that is, wider with discharge *and narrower on steeper slopes*; channels narrow 
 
 > [!example]- Q1: bedrock river, Indian examples, the governing equation
 > **Definition.** A bedrock river flows on (or within a thin, patchy cover over) rock: its bed lowers only as fast as the river can **detach** rock (abrasion by tools, quarrying of jointed blocks, wedging, dissolution: [[l_fluvial.pdf#page=30|slide 30]]), so it is *detachment-limited*; an alluvial river flows on its own sediment and is *transport-limited* ([[LS22 Floods Planform and River Profiles]]).
-> **Where in India.** The lecture's own examples are Western Ghats rivers on Deccan basalt: Dabhosa falls (Nashik) with its plunge pools ([[l_fluvial.pdf#page=1|slide 1]]), a river following a joint in the Deccan Traps ([[l_fluvial.pdf#page=9|slide 9]]), the scarps and waterfalls near Chandanpuri Ghat and Kas Pathar and the potholes within 50–100 km of Pune ([[l_fluvial.pdf#page=36|slides 36]], [[l_fluvial.pdf#page=42|42]]; field context in [[LS18 Deccan Traps Terrain]], [[LS28 Deccan Field Guide Lava Architecture and Sahyadri Stratigraphy]]). Himalayan rivers in their mountain gorges are the other big class; *particular gorges (e.g. the Siang/Tsangpo, the Narmada at Bhedaghat) are named from general knowledge, not from the sources.*
-> **The equation.** Water of mass flux $\rho Q$ dropping height $S$ per unit length releases $\rho gQS$ per unit channel length, i.e. **stream power per unit bed area** $\omega=\rho gQS/W$ (§3.1). Take erosion $\propto\omega$ (the energy closure of §3.2), $E=k'\omega$, absorb the constant width, $k=k'/W$: $E=k\rho gQS$. Conservation of bed elevation with rock uplifted at $U$:
+> **Where in India.** The lecture's own examples are Western Ghats rivers on Deccan basalt: Dabhosa falls (Nashik) with its plunge pools ([[l_fluvial.pdf#page=1|slide 1]]), a river following a joint in the Deccan Traps ([[l_fluvial.pdf#page=9|slide 9]]), the scarps and waterfalls near Chandanpuri Ghat and Kas Pathar and the potholes within 50–100 km of Pune ([[l_fluvial.pdf#page=36|slides 36]], [[l_fluvial.pdf#page=42|42]]; field context in [[LS18 Deccan Traps Terrain]], [[LS28 Deccan Field Guide Lava Architecture and Sahyadri Stratigraphy]]).
+>
+> Himalayan rivers in their mountain gorges are the other big class; *particular gorges (e.g. the Siang/Tsangpo, the Narmada at Bhedaghat) are named from general knowledge, not from the sources.*
+> **The equation.** Water of mass flux $\rho Q$ dropping height $S$ per unit length releases $\rho gQS$ per unit channel length, i.e. **stream power per unit bed area** $\omega=\rho gQS/W$ (§3.1).
+>
+> Take erosion $\propto\omega$ (the energy closure of §3.2), $E=k'\omega$, absorb the constant width, $k=k'/W$: $E=k\rho gQS$. Conservation of bed elevation with rock uplifted at $U$:
 > $$\partial_tz=U-E=U-k\rho gQ\,S.$$
 > With $x$ upstream from the outlet, $S=+\partial_xz$: exactly the slide's $\partial_tz=-k\rho gQ\,\partial_xz+U$.
 
 > [!example]- Q2: the steady profile, and reading uplift from it
 > Steady state: $S=\dfrac{U}{k\rho gQ}$. With $x$ **from the divide** and $Q=cx^n$ (drainage area growing downstream, Hack's rule, $Q\propto A$):
 > $$S(x)=\frac{U}{k\rho g c}\,x^{-n},\qquad z(x)=z_{\text{out}}+\frac{U\,(L^{1-n}-x^{1-n})}{k\rho gc\,(1-n)}\ \ (n\ne1),\qquad z(x)=z_{\text{out}}+\frac{U}{k\rho gc}\ln\frac Lx\ \ (n=1).$$
-> **Shape**: slope falls as a power of distance, so the profile is **concave up** ([[l_fluvial.pdf#page=40|slide 40]], A&A fig 13.1); on log–log axes slope against $Q$ is a line of slope $-1$ (the $m=n=1$ case of §5's $S=k_sA^{-\theta}$). It fails near the divide, where $S\to\infty$: hillslopes take over above the channel head ([[LS25 Water in the Landscape]]).
-> **Uplift from profiles: yes, in principle.** $U=k\rho gQS$: measure $S$ (DEM, [[LS20 GIS and TopoToolbox Practicals]]) and $Q$ (gauge, or $Q\propto A$) — but the profile only gives **$U/k$** (the steepness index of §5, the slope of a $\chi$-plot in §6.1). Numerical check: with an illustrative $k$, $U=1$ mm/yr and $Q=2\times10^{-4}x$ m³/s, the analytic profile and a time-stepped upwind run agree to 1.1 %, and $k\rho gQS$ at 25 km returns $U=0.998$ mm/yr.
+> **Shape**: slope falls as a power of distance, so the profile is **concave up** ([[l_fluvial.pdf#page=40|slide 40]], A&A fig 13.1); on log–log axes slope against $Q$ is a line of slope $-1$ (the $m=n=1$ case of §5's $S=k_sA^{-\theta}$).
+>
+> It fails near the divide, where $S\to\infty$: hillslopes take over above the channel head ([[LS25 Water in the Landscape]]).
+> **Uplift from profiles: yes, in principle.** $U=k\rho gQS$: measure $S$ (DEM, [[LS20 GIS and TopoToolbox Practicals]]) and $Q$ (gauge, or $Q\propto A$) — but the profile only gives **$U/k$** (the steepness index of §5, the slope of a $\chi$-plot in §6.1).
+>
+> Numerical check: with an illustrative $k$, $U=1$ mm/yr and $Q=2\times10^{-4}x$ m³/s, the analytic profile and a time-stepped upwind run agree to 1.1 %, and $k\rho gQS$ at 25 km returns $U=0.998$ mm/yr.
 > **Sources of error**: (i) $k$ unknown and lithology-dependent (a hard band steepens a river with no extra uplift: §5 prediction 2); (ii) the river may **not be in steady state** (knickpoints still travelling, §6; response times of Myr); (iii) the law itself: $n\neq1$, thresholds, sediment cover and tools (§4.1, §8); (iv) $Q$ is not $cA$: orographic rain, groundwater, variable floods (use the effective discharge, [[LS22 Floods Planform and River Profiles]]); (v) width varies (§9); (vi) DEM noise in slopes, captures and drainage reorganisation (Willett et al., named on slide 39).
 
 > [!example]- Q3: the waterfall moves upstream at $C=k\rho gQ$
@@ -394,7 +416,9 @@ that is, wider with discharge *and narrower on steeper slopes*; channels narrow 
 > - Check: an upwind run with $Q=10$ m³/s moves a 50 m step 1960 m in 20 kyr: 98.0 mm/yr against $C=98.1$ mm/yr. Real falls retreat roughly in proportion to $Q$ (Niagara, §7: $R\propto Q^{0.83}$).
 
 > [!info] Further reading named on [[l_fluvial.pdf#page=39|slide 39]] (not yet read)
-> Perron & Royden, *An integral approach to bedrock river profile analysis* (the $\chi$ method of §6.1); Willett, McCoy, Perron, Goren & Chen, *Dynamic reorganization of river basins*; a laboratory experiment (link on the slide). [[l_fluvial.pdf#page=33|Slide 33]] lists two "interesting papers": DOI 10.1029/GM107p0035 and DOI 10.1002/esp.4007.
+> Perron & Royden, *An integral approach to bedrock river profile analysis* (the $\chi$ method of §6.1); Willett, McCoy, Perron, Goren & Chen, *Dynamic reorganization of river basins*; a laboratory experiment (link on the slide).
+>
+> [[l_fluvial.pdf#page=33|Slide 33]] lists two "interesting papers": DOI 10.1029/GM107p0035 and DOI 10.1002/esp.4007.
 
 ## 12. Summary
 - $\omega=\rho gqS=\tau_bU$; $E=k\omega$ with $k=\alpha d/(BE_b)$ (efficiency $\sim10^{-11}$); general law $E=KA^mS^n$.

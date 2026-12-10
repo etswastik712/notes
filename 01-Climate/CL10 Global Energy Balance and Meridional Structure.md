@@ -53,7 +53,9 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/suha
 ## 1. Why the atmosphere has to move
 <span class="scope-taught">taught</span> *Suhas 7 Oct p1–2, p7; 8 Oct p1; handwritten notes p.1 (M&P Ch. 5 intro)*
 
-In [[CL03 Radiation and Planetary Energy Balance]] the whole planet was one number: absorbed sunlight in, emitted infrared out, $T_e=255$ K. That is true **globally and over a year**, but it hides a geographical imbalance. Suhas puts it in one sentence ([[7th Oct.pdf#page=1|7 Oct, p1]]): *atmospheric columns cannot exist in a thermodynamic balance without communicating with their surroundings; such a communication occurs through circulation.* There are regions where the atmosphere has a surplus of energy and regions where it has a deficit ([[7th Oct.pdf#page=2|p2]]).
+In [[CL03 Radiation and Planetary Energy Balance]] the whole planet was one number: absorbed sunlight in, emitted infrared out, $T_e=255$ K. That is true **globally and over a year**, but it hides a geographical imbalance.
+
+Suhas puts it in one sentence ([[7th Oct.pdf#page=1|7 Oct, p1]]): *atmospheric columns cannot exist in a thermodynamic balance without communicating with their surroundings; such a communication occurs through circulation.* There are regions where the atmosphere has a surplus of energy and regions where it has a deficit ([[7th Oct.pdf#page=2|p2]]).
 
 > [!intuition] A city's budget
 > - Think of each latitude belt as a neighbourhood.
@@ -63,7 +65,9 @@ In [[CL03 Radiation and Planetary Energy Balance]] the whole planet was one numb
 > - Without them the tropics would keep warming and the poles keep cooling until the *local* books balanced by temperature alone (§3.5 puts a number on that).
 
 > [!derivation] Derivation · Why the atmosphere has to move
-> **1.** To keep the problem tractable Suhas drops all longitude dependence: *the Earth's surface is very inhomogeneous (mountain ranges, land–ocean contrasts, vegetation…); we neglect such variations and assume that energy distribution is largely in the latitudinal direction* ([[7th Oct.pdf#page=7|p7]]). Everything below is therefore **zonal mean**: an average around a latitude circle,
+> **1.** To keep the problem tractable Suhas drops all longitude dependence: *the Earth's surface is very inhomogeneous (mountain ranges, land–ocean contrasts, vegetation…); we neglect such variations and assume that energy distribution is largely in the latitudinal direction* ([[7th Oct.pdf#page=7|p7]]).
+>
+> Everything below is therefore **zonal mean**: an average around a latitude circle,
 > $$\overline X(\varphi,z)=\frac1{2\pi}\int_0^{2\pi}X(\lambda,\varphi,z)\,\mathrm d\lambda$$
 > ([[climate-suhas merged.pdf#page=6|M&P p.64, footnote 3]]).
 >
@@ -140,10 +144,14 @@ The spin axis is tilted by $\varepsilon=23.4^\circ$ from the normal to the orbit
 The slide ([[7th Oct.pdf#page=8|p8]]) states the two take-aways: *annually, the tropical region receives more insolation than any other region; during the solstice, maximum insolation is observed at the summer pole.* The second looks paradoxical until you compute it:
 
 > [!intuition] Midnight sun beats noon sun, on average
-> At the solstice the pole sits in sunlight for the **whole 24 h**, with the Sun circling at a fixed, low elevation of 23.4°; its flux on a horizontal surface is $S\sin23.4^\circ\approx0.40\,S$, all day long. An equatorial point gets strong overhead light but only for part of the day: its *daily mean* is only $\tfrac{S}{\pi}\cos23.4^\circ\approx0.32\,S$. "Always, but slanted" outweighs "brief, but vertical".
+> At the solstice the pole sits in sunlight for the **whole 24 h**, with the Sun circling at a fixed, low elevation of 23.4°; its flux on a horizontal surface is $S\sin23.4^\circ\approx0.40\,S$, all day long.
+>
+> An equatorial point gets strong overhead light but only for part of the day: its *daily mean* is only $\tfrac{S}{\pi}\cos23.4^\circ\approx0.32\,S$. "Always, but slanted" outweighs "brief, but vertical".
 > The numbers (no distance correction): pole $541$ W m⁻², equator $397$ W m⁻² at the solstice. Including the Earth–Sun distance (§2.3) the summer-pole values are **559** W m⁻² (21 Dec, 90° S) and **524** W m⁻² (21 Jun, 90° N), matching the ≈ 560 and ≈ 520 read from the slide.
 
-Yet "the pole receives the most" does **not** make the pole warm, because ice and snow reflect most of it ([[Albedo]], [[Ice-Albedo Feedback]]): "the absorbed radiation at the summer pole is low because of the high albedo of snow and ice" (M&P p.63; notes p.1). That is the first hint that *absorbed* radiation (§3), not insolation, is what matters.
+Yet "the pole receives the most" does **not** make the pole warm, because ice and snow reflect most of it ([[Albedo]], [[Ice-Albedo Feedback]]): "the absorbed radiation at the summer pole is low because of the high albedo of snow and ice" (M&P p.63; notes p.1).
+
+That is the first hint that *absorbed* radiation (§3), not insolation, is what matters.
 
 Annual mean (computed): **416 W m⁻²** at the equator, **172** at each pole, ratio **2.4**; global mean $S/4=340$. With no tilt the pole would get zero. The curve is very well described by a single Legendre term (§2.4),
 $$\overline Q(\varphi)\simeq\frac{S}{4}\Big[1-0.477\,P_2(\sin\varphi)\Big],\qquad P_2(x)=\tfrac12(3x^2-1),\tag{CL10.2}$$
@@ -173,12 +181,16 @@ the dotted green line in Fig. CL10.1. (Careful: the maximum of the annual mean i
 Tilt and orbit are **not constant**: they change slowly, on $10^4$–$10^5$ yr scales (**Milankovitch cycles**), and are thought to pace glacial–interglacial cycles (M&P p.63; notes p.1; M&P §12.3.5 is out of the excerpt).
 
 > [!extra-beyond]- 🔵 Extra (beyond): how big is the Milankovitch effect?
-> Three quasi-periodic changes: obliquity $22.1^\circ$–$24.5^\circ$ (≈ 41 kyr), precession of the equinoxes, i.e. which season is at perihelion (≈ 19–23 kyr), and eccentricity $0$–$0.058$ (≈ 100 and 400 kyr) (Hays, Imbrie & Shackleton 1976). Using the exact formula of §2.4, the daily-mean insolation at **65° N on 21 June**, the quantity classically linked to ice-sheet growth, is:
+> Three quasi-periodic changes: obliquity $22.1^\circ$–$24.5^\circ$ (≈ 41 kyr), precession of the equinoxes, i.e. which season is at perihelion (≈ 19–23 kyr), and eccentricity $0$–$0.058$ (≈ 100 and 400 kyr) (Hays, Imbrie & Shackleton 1976).
+>
+> Using the exact formula of §2.4, the daily-mean insolation at **65° N on 21 June**, the quantity classically linked to ice-sheet growth, is:
 >
 > ![[fig_cl10_milankovitch.png|560]]
 > *Figure CL10.2. Present 478 W m⁻²; a circular orbit 494; a cool configuration (low tilt, eccentric, aphelion at solstice) 428; a warm configuration (high tilt, eccentric, perihelion at solstice) 567. The spread of ≈ 140 W m⁻² is 29 % of today's value.*
 >
-> Obliquity mainly changes the *annual mean at high latitudes* (pole: 163 W m⁻² at 22.1°, 172 at 23.4°, 180 at 24.5°) and precession mainly the *seasonal contrast*. A tiny change in forcing is then amplified by the ice-albedo and CO₂ feedbacks ([[CL04 Feedback and Multiple Steady States]], [[Snowball Earth]]); see [[Seasons and Earth's Orbit]] and [[Evolution of Earth and Life - Course Map]].
+> Obliquity mainly changes the *annual mean at high latitudes* (pole: 163 W m⁻² at 22.1°, 172 at 23.4°, 180 at 24.5°) and precession mainly the *seasonal contrast*.
+>
+> A tiny change in forcing is then amplified by the ice-albedo and CO₂ feedbacks ([[CL04 Feedback and Multiple Steady States]], [[Snowball Earth]]); see [[Seasons and Earth's Orbit]] and [[Evolution of Earth and Life - Course Map]].
 
 ### 2.4 Daily-mean insolation derived
 <span class="scope-extra-beyond">extra · beyond</span> *derived here; verified numerically with `scripts/cl10lib.py`*
@@ -200,7 +212,11 @@ Tilt and orbit are **not constant**: they change slowly, on $10^4$–$10^5$ yr s
 > $$\langle\overline Q\rangle=\frac{S}{\pi}\frac{1}{\sqrt{1-e^2}}\;\frac1{2\pi}\int_0^{2\pi}\!\Big[h_0\sin\varphi\sin\delta+\cos\varphi\cos\delta\sin h_0\Big]\mathrm d\lambda.$$
 > Hence the annual mean depends on the orbit only through $(1-e^2)^{-1/2}=1.00014$ and is **independent of the date of perihelion and hemispherically symmetric** (this is why the slide's asymmetric annual curve cannot be exact).
 >
-> **Why $-0.477$.** Expand the daily mean in Legendre polynomials of $x=\sin\varphi$: $\overline Q=\tfrac S4[1+a_2(\delta)P_2(x)+\dots]$. For $\delta=0$, $\overline Q=(S/\pi)\sqrt{1-x^2}$ and $c_2=\tfrac52\!\int_{-1}^{1}\!\sqrt{1-x^2}\,P_2\,\mathrm dx=-\tfrac{5\pi}{32}$, so $a_2(0)=\tfrac4\pi c_2=-\tfrac58$. For $\delta=90^\circ$ (Sun over the pole; even part $\tfrac S2|x|$) one finds $a_2=+\tfrac54$. Both limits fit
+> **Why $-0.477$.** Expand the daily mean in Legendre polynomials of $x=\sin\varphi$: $\overline Q=\tfrac S4[1+a_2(\delta)P_2(x)+\dots]$.
+>
+> For $\delta=0$, $\overline Q=(S/\pi)\sqrt{1-x^2}$ and $c_2=\tfrac52\!\int_{-1}^{1}\!\sqrt{1-x^2}\,P_2\,\mathrm dx=-\tfrac{5\pi}{32}$, so $a_2(0)=\tfrac4\pi c_2=-\tfrac58$.
+>
+> For $\delta=90^\circ$ (Sun over the pole; even part $\tfrac S2|x|$) one finds $a_2=+\tfrac54$. Both limits fit
 > $$a_2(\delta)=\tfrac54\,P_2(\sin\delta).$$
 > (I confirmed this formula numerically for intermediate $\delta$ instead of proving the rotation step in general; the script's direct fit of the annual mean agrees to four digits.) Averaging over the year, $\langle\sin^2\delta\rangle=\tfrac12\sin^2\varepsilon$, so
 > $$S_2=\tfrac54\Big\langle P_2(\sin\delta)\Big\rangle=\tfrac54\cdot\tfrac12\Big(\tfrac32\sin^2\varepsilon-1\Big)=-0.4766\quad(\varepsilon=23.44^\circ),$$
@@ -259,7 +275,9 @@ Albedo is **highest in the polar regions** (plentiful cloud and snow cover, and 
 ### 3.4 Net radiation: surplus, deficit, and the desert puzzle
 <span class="scope-taught">taught</span> *notes p.2; Hartmann pp.40, 44* · <span class="scope-extra-book">extra · book</span> *the maps (Hartmann Fig. 2.11); equal-area projection footnote*
 
-The net radiation is **negative near the poles and positive in the tropics**. The highest positive values, about **140 W m⁻²**, are over the **subtropical oceans of the summer hemisphere** (large insolation + low albedo = large $Q_{abs}$); the greatest losses are in the **polar darkness of the winter hemisphere**, where OLR is uncompensated by sunshine.
+The net radiation is **negative near the poles and positive in the tropics**.
+
+The highest positive values, about **140 W m⁻²**, are over the **subtropical oceans of the summer hemisphere** (large insolation + low albedo = large $Q_{abs}$); the greatest losses are in the **polar darkness of the winter hemisphere**, where OLR is uncompensated by sunshine.
 
 - **The desert puzzle.** Dry deserts such as the Sahara are subtropical, yet *lose* energy in the annual mean: a high surface albedo plus a large OLR (a warm surface under a dry, cloudless atmosphere).
 - Land cannot move heat laterally, so the radiative loss is balanced by **horizontal heat transport by the atmosphere into the region**: high-altitude, high-energy air sinks over the desert and warms adiabatically as it is compressed.
@@ -290,7 +308,9 @@ Averaging around latitude circles ([[7th Oct.pdf#page=10|slide 10]], M&P Fig. 5.
 > [!example] Worked example 3: what would the temperature gradient be *without* transport?
 > M&P: "the actual pole-to-equator temperature difference is smaller than it would be if the atmosphere was in thermodynamic balance at each latitude, column by column". Quantify it with the idealised profile. If each latitude balanced alone, its emission temperature would be set by $\sigma T^4=Q_{abs}$:
 > $$T_{eq}=\Big(\tfrac{319}{\sigma}\Big)^{1/4}=274\ \mathrm K,\qquad T_{pole}=\Big(\tfrac{61}{\sigma}\Big)^{1/4}=181\ \mathrm K\quad\Rightarrow\ \Delta T=\mathbf{93\ K}.$$
-> With transport the OLR is 245 W m⁻² at the equator and 177 at the pole, i.e. emission temperatures $256$ K and $236$ K: $\Delta T_e=\mathbf{20\ K}$. **Transport shrinks the contrast from ≈ 93 K to ≈ 20 K.** (Surface contrasts are larger than emission-temperature contrasts, ≈ 40–50 K, but the lesson is the same.) This is the local version of the zero-dimensional model of [[Zero-Dimensional Energy Balance Model]], with and without the flux term that the next section adds.
+> With transport the OLR is 245 W m⁻² at the equator and 177 at the pole, i.e. emission temperatures $256$ K and $236$ K: $\Delta T_e=\mathbf{20\ K}$.
+>
+> **Transport shrinks the contrast from ≈ 93 K to ≈ 20 K.** (Surface contrasts are larger than emission-temperature contrasts, ≈ 40–50 K, but the lesson is the same.) This is the local version of the zero-dimensional model of [[Zero-Dimensional Energy Balance Model]], with and without the flux term that the next section adds.
 
 ## 4. The energy equation and the poleward flux
 <span class="scope-taught">taught</span> *7 Oct p11–19; 8 Oct p1–3; notes p.2; Hartmann §2.9 (pp.45–46)*
@@ -322,7 +342,11 @@ and the observed $R_{TOA}$ lets us *infer* the transport.
 > **Assumption** (slide 13, 8 Oct p1): the energy lost to space poleward of any latitude must be supplied by transport across that latitude. Equivalently: integrate the net radiation over the polar cap.
 
 > [!derivation] Derivation · From the belt budget to $F(\varphi)$
-> **1.** Let $F(\varphi)$ be the total **northward** energy flux (W) across the latitude circle $\varphi$. A thin belt between $\varphi$ and $\varphi+\mathrm d\varphi$ has area $\mathrm dA=2\pi a^2\cos\varphi\,\mathrm d\varphi$ (circumference $2\pi a\cos\varphi$ times width $a\,\mathrm d\varphi$). Its net radiative gain is $R_{TOA}\,\mathrm dA$; in steady state it must leave through the two lateral faces:
+> **1.** Let $F(\varphi)$ be the total **northward** energy flux (W) across the latitude circle $\varphi$.
+>
+> A thin belt between $\varphi$ and $\varphi+\mathrm d\varphi$ has area $\mathrm dA=2\pi a^2\cos\varphi\,\mathrm d\varphi$ (circumference $2\pi a\cos\varphi$ times width $a\,\mathrm d\varphi$).
+>
+> Its net radiative gain is $R_{TOA}\,\mathrm dA$; in steady state it must leave through the two lateral faces:
 > $$F(\varphi+\mathrm d\varphi)-F(\varphi)=R_{TOA}\,2\pi a^2\cos\varphi\,\mathrm d\varphi\quad\Rightarrow\quad\frac{\mathrm dF}{\mathrm d\varphi}=2\pi a^2\,R_{TOA}(\varphi)\cos\varphi.$$
 > The flux through the south pole circle is zero (its length is zero), so
 > $$\boxed{F(\varphi)=\int_{-\pi/2}^{\varphi}\!\!\int_0^{2\pi}R_{TOA}\,a^2\cos\varphi'\,\mathrm d\lambda\,\mathrm d\varphi'=2\pi a^2\int_{-\pi/2}^{\varphi}R_{TOA}(\varphi')\cos\varphi'\,\mathrm d\varphi'}\tag{CL10.7}$$
@@ -355,7 +379,9 @@ Slides 15–16 pose a puzzle: *if you look closely at the latitudinal distributi
 > [!example] Worked example 4: the flux by hand (M&P Problem 5.1)
 > Suppose $R_{TOA}\approx+50$ W m⁻² on $0$–$20^\circ$ and $\approx+20$ W m⁻² on $20^\circ$–$37^\circ$. By hemispheric symmetry $F(0)=0$. Using (CL10.7) with $\int\cos\varphi\,\mathrm d\varphi=\sin\varphi$:
 > $$F(37^\circ)=2\pi a^2\big[50(\sin20^\circ-0)+20(\sin37^\circ-\sin20^\circ)\big]=2.55\times10^{14}\,\mathrm m^2\times(17.1+5.2)\,\mathrm{W\,m^{-2}}=5.7\ \mathrm{PW}.$$
-> In general the area of the cap from the equator to $\varphi_0$ is $2\pi a^2\sin\varphi_0$ ($=1.54\times10^{14}$ m² at 37°), so 5.8 PW requires an area-weighted mean surplus of **≈ 36–38 W m⁻²**; with my profile the exact figure is 36.5. A 40° estimate with a constant $+60$ W m⁻² would give $2\pi a^2\sin40^\circ\times60=9.8$ PW: far too much, because the surplus actually *decays* to zero at the crossing.
+> In general the area of the cap from the equator to $\varphi_0$ is $2\pi a^2\sin\varphi_0$ ($=1.54\times10^{14}$ m² at 37°), so 5.8 PW requires an area-weighted mean surplus of **≈ 36–38 W m⁻²**; with my profile the exact figure is 36.5.
+>
+> A 40° estimate with a constant $+60$ W m⁻² would give $2\pi a^2\sin40^\circ\times60=9.8$ PW: far too much, because the surplus actually *decays* to zero at the crossing.
 
 ### 4.4 The observed transport and who carries it
 <span class="scope-taught">taught</span> *7 Oct p18–19; notes p.2; Hartmann p.46 (Fig. 2.14); M&P p.64 (Fig. 5.6)*
@@ -442,7 +468,9 @@ Constant-$\theta$ surfaces are called **isentropic**: $\mathrm d\theta=0\Rightar
 > - At 45° ($f=1.03\times10^{-4}$ s⁻¹) a 800 m drop over 5000 km corresponds to a Coriolis-balanced wind $u=\frac gf\frac{\Delta z}{L}=9.5\times10^{4}\times1.6\times10^{-4}=\mathbf{15}$ m s⁻¹: the westerlies ([[CL13 Horizontal Motion - Geostrophic Balance and Friction]]).
 
 > [!extra-book]+ 🟡 Extra (book): Fig. 5.1, "rings of air"
-> M&P's Fig. 5.1 sketches the mechanism: the warm equatorial atmosphere is thicker than over the poles; the resulting pressure-gradient force "P" drives rings of air **poleward**; conservation of angular momentum accelerates them **eastward** until the Coriolis force "C" balances "P" ([[climate-suhas merged.pdf#page=4|p.62]]). That is the story of [[CL11 Mean Meridional Circulation and Angular Momentum]] ([[Absolute Angular Momentum of Air]]) and [[CL12 Rotating Frames and the Coriolis Force]]; it was not taken up in class until 8 Oct.
+> M&P's Fig. 5.1 sketches the mechanism: the warm equatorial atmosphere is thicker than over the poles; the resulting pressure-gradient force "P" drives rings of air **poleward**; conservation of angular momentum accelerates them **eastward** until the Coriolis force "C" balances "P" ([[climate-suhas merged.pdf#page=4|p.62]]).
+>
+> That is the story of [[CL11 Mean Meridional Circulation and Angular Momentum]] ([[Absolute Angular Momentum of Air]]) and [[CL12 Rotating Frames and the Coriolis Force]]; it was not taken up in class until 8 Oct.
 
 ## 6. What this chapter hands over
 <span class="scope-taught">taught</span> *7 Oct p20; 8 Oct p1*
@@ -522,7 +550,9 @@ Constant-$\theta$ surfaces are called **isentropic**: $\mathrm d\theta=0\Rightar
 > $x=\sin\varphi$ is **uniformly distributed over the sphere** (Archimedes' hat-box theorem: the area between two latitude circles is $2\pi a^2\Delta\sin\varphi$). Every global mean in this chapter is therefore an *expectation* with respect to the uniform measure on $x\in[-1,1]$, and the Legendre expansion of §2.4 is the expansion of a function of the random variable $x$ in orthogonal polynomials: [[Probability - Course Map]].
 
 > [!connection] Deep time and ice
-> Orbital cycles (§2.3) change high-latitude summer insolation by ~140 W m⁻²; the ice-albedo feedback of [[CL04 Feedback and Multiple Steady States]] turns that into glacial cycles ([[Evolution of Earth and Life - Course Map]]). The growth and decay of the ice sheets that carve landscapes follows it ([[Landscapes and Geomorphology - Course Map]]).
+> Orbital cycles (§2.3) change high-latitude summer insolation by ~140 W m⁻²; the ice-albedo feedback of [[CL04 Feedback and Multiple Steady States]] turns that into glacial cycles ([[Evolution of Earth and Life - Course Map]]).
+>
+> The growth and decay of the ice sheets that carve landscapes follows it ([[Landscapes and Geomorphology - Course Map]]).
 
 > [!connection] Why are there more species in the tropics?
 > The tropics receive the most solar energy (§2) and absorb the most (§3). The *energy–species* hypothesis in ecology links this energy input to productivity and to the latitudinal gradient of species richness (a hypothesis, not an established law): [[Ecology and Evolution - Course Map]].

@@ -16,7 +16,9 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, src/book, status/draft
 > 🟢 **taught:** [[Evolution_06-Oct-2026.pdf#page=56|EE08 slides 53–58]]; Futuyma & Kirkpatrick Ch. 1 pp. 16–18 (mandatory)
 
 > [!definition] Definition
-> The 1930s–50s consensus that **adaptive evolution is caused by natural selection acting on particulate (Mendelian) genetic variation**; mutation is selection's raw material; mutation, gene flow, selection and drift cause microevolution and, over long times, speciation and macroevolution (Futuyma p. 16). Named after Julian Huxley's 1942 book; 'the embryologists were the only people missing' (slide 56).
+> The 1930s–50s consensus that **adaptive evolution is caused by natural selection acting on particulate (Mendelian) genetic variation**; mutation is selection's raw material; mutation, gene flow, selection and drift cause microevolution and, over long times, speciation and macroevolution (Futuyma p. 16).
+>
+> Named after Julian Huxley's 1942 book; 'the embryologists were the only people missing' (slide 56).
 
 > [!intuition] In one picture
 > Darwin's selection plus Mendel's genes, made quantitative by Fisher, Haldane and Wright and tested by naturalists and palaeontologists.

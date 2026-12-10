@@ -53,7 +53,11 @@ flowchart LR
 <span class="scope-taught">taught</span> *Assignment 6, definitions 1–2 and problems 1–3*
 
 > [!definition] Definitions
-> A **function** $f:A\to B$ assigns to **each** $a\in A$ **exactly one** $f(a)\in B$ ($A$ domain, $B$ codomain). The **image** is $\mathrm{Im}(f)=f(A)=\{f(a):a\in A\}\subseteq B$ and, for $S\subseteq A$, $f(S)=\{f(a):a\in S\}$. The **preimage** of $T\subseteq B$ is $f^{-1}(T)=\{a\in A:f(a)\in T\}$ (a set; it exists even when $f$ has no inverse).
+> A **function** $f:A\to B$ assigns to **each** $a\in A$ **exactly one** $f(a)\in B$ ($A$ domain, $B$ codomain).
+>
+> The **image** is $\mathrm{Im}(f)=f(A)=\{f(a):a\in A\}\subseteq B$ and, for $S\subseteq A$, $f(S)=\{f(a):a\in S\}$.
+>
+> The **preimage** of $T\subseteq B$ is $f^{-1}(T)=\{a\in A:f(a)\in T\}$ (a set; it exists even when $f$ has no inverse).
 > As a set, $f\subseteq A\times B$ is a relation in which every $a$ appears in exactly one pair.
 
 > [!example] Assignment 6 Q1: is it a function? ($A=\{1,2,3\}$, $B=\{a,b\}$)
@@ -167,7 +171,11 @@ Black boxes assumed (proved later by induction, [[PA05 Induction and the Number 
 > Given any list of real numbers, build a new one that differs from the $n$th number in its $n$th digit: it is not on the list. So $\mathbb R$ is strictly bigger than $\mathbb N$, and $P(S)$ is always bigger than $S$.
 
 > [!key] Decimal expansions (Lecture 19)
-> Every $x\in(0,1)$ is $0.a_1a_2a_3\dots=\sum a_k10^{-k}$, $a_k\in\{0,\dots,9\}$ (the series converges since $\sum\tfrac9{10^k}$ does: its partial sums are $0.99\dots9=1-10^{-n}\to1$). The representation is **not unique**: $0.4999\dots=\tfrac4{10}+9\sum_{k\ge2}10^{-k}=\tfrac4{10}+\tfrac9{90}=\tfrac12=0.5000\dots$ A representation is **normalised** if it does not end in an infinite string of 9s. **Every real in $(0,1)$ has exactly one normalised expansion, and two normalised expansions are equal iff all their digits agree.**
+> Every $x\in(0,1)$ is $0.a_1a_2a_3\dots=\sum a_k10^{-k}$, $a_k\in\{0,\dots,9\}$ (the series converges since $\sum\tfrac9{10^k}$ does: its partial sums are $0.99\dots9=1-10^{-n}\to1$).
+>
+> The representation is **not unique**: $0.4999\dots=\tfrac4{10}+9\sum_{k\ge2}10^{-k}=\tfrac4{10}+\tfrac9{90}=\tfrac12=0.5000\dots$ A representation is **normalised** if it does not end in an infinite string of 9s.
+>
+> **Every real in $(0,1)$ has exactly one normalised expansion, and two normalised expansions are equal iff all their digits agree.**
 
 > [!theorem.] Theorem. $(0,1)$ is uncountable (Lecture 19; Figure PA4.1 B)
 > *$(0,1)$ is infinite:* $n\mapsto\tfrac1{n+1}$ injects $\mathbb N$ into it. *No $f:\mathbb N\to(0,1)$ is surjective:* write each $f(n)=0.a_{n1}a_{n2}a_{n3}\dots$ in normalised form and define $b=0.b_1b_2b_3\dots$ by $b_k=3$ if $a_{kk}\ne3$, $b_k=7$ if $a_{kk}=3$. Every digit of $b$ is 3 or 7, so $0<0.333\dots\le b\le0.777\dots<1$ and $b$ is normalised (no 9s). For every $n$ the digits $b_n\ne a_{nn}$, so $b\ne f(n)$ (distinct normalised expansions). So $b\notin\mathrm{Im}f$. $\square$

@@ -91,7 +91,13 @@ $$\mathcal H=\sum_i\Big[\frac{\mathbf p_i^2}{2m}+U(\mathbf q_i)\Big]+\tfrac12\su
 > [!derivation] Derivation · The three terms ([[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=75|K pp. 63–64]])
 > 1. $\int\prod_{i>s}\mathrm dV_i\{\mathcal H_s,\rho\}=\{\mathcal H_s,\int\prod\mathrm dV_i\,\rho\}$, because $\mathcal H_s$ does not depend on the integration variables. This gives the streaming of the $s$-particle group.
 > 2. $\int\prod_{i>s}\mathrm dV_i\{\mathcal H_{N-s},\rho\}=0$: integrate by parts; the boundary terms vanish and the integrand is a total derivative.
-> 3. $\{\Delta\mathcal H,\rho\}$: $\Delta\mathcal H$ depends only on positions, so the bracket is $\sum_j(\partial\Delta\mathcal H/\partial\mathbf q_j)\cdot(\partial\rho/\partial\mathbf p_j)$. The terms with $j>s$ integrate to zero (total derivative in $\mathbf p_j$). For $j=n\le s$, $\partial\Delta\mathcal H/\partial\mathbf q_n=\sum_{i>s}\partial V(\mathbf q_n-\mathbf q_i)/\partial\mathbf q_n$; because $\rho$ is symmetric, the $N-s$ terms of this sum give equal integrals, and $\frac{N!}{(N-s)!}\times(N-s)=\frac{N!}{(N-s-1)!}$ is exactly the prefactor that turns $\int\prod_{i>s+1}\rho$ into $f_{s+1}$.
+> 3. $\{\Delta\mathcal H,\rho\}$: $\Delta\mathcal H$ depends only on positions, so the bracket is $\sum_j(\partial\Delta\mathcal H/\partial\mathbf q_j)\cdot(\partial\rho/\partial\mathbf p_j)$. The terms with $j>s$ integrate to zero (total derivative in $\mathbf p_j$). For $j=n\le s$,
+>
+> $$
+> \partial\Delta\mathcal H/\partial\mathbf q_n=\sum_{i>s}\partial V(\mathbf q_n-\mathbf q_i)/\partial\mathbf q_n;
+> $$
+>
+> because $\rho$ is symmetric, the $N-s$ terms of this sum give equal integrals, and $\frac{N!}{(N-s)!}\times(N-s)=\frac{N!}{(N-s-1)!}$ is exactly the prefactor that turns $\int\prod_{i>s+1}\rho$ into $f_{s+1}$.
 >
 > Result: $$\boxed{\ \frac{\partial f_s}{\partial t}-\{\mathcal H_s,f_s\}=\sum_{n=1}^s\int\mathrm d^3p_{s+1}\,\mathrm d^3q_{s+1}\ \frac{\partial V(\mathbf q_n-\mathbf q_{s+1})}{\partial\mathbf q_n}\cdot\frac{\partial f_{s+1}}{\partial\mathbf p_n}\ }$$ The left side is Liouville's equation for $s$ isolated particles (incompressible flow); the right side is the **force exerted on the group by one outside particle**, averaged with the joint density $f_{s+1}$.
 
@@ -123,12 +129,16 @@ the probability of finding a second molecule inside the interaction volume of th
 > - That is a closed, solvable problem.
 
 > [!pitfall] When $nd^3\ll1$ fails
-> For **long-range** forces (Coulomb in a plasma, gravity) a molecule interacts with many others at once, $nd^3$ is not small, and the collision term is replaced by a *mean-field* force (the **Vlasov equation**, which has no collision integral) plus small corrections (Landau, Balescu–Lenard collision integrals). For a **dense** gas or liquid three-body collisions matter (Enskog theory, virial corrections: SM14, planned).
+> For **long-range** forces (Coulomb in a plasma, gravity) a molecule interacts with many others at once, $nd^3$ is not small, and the collision term is replaced by a *mean-field* force (the **Vlasov equation**, which has no collision integral) plus small corrections (Landau, Balescu–Lenard collision integrals).
+>
+> For a **dense** gas or liquid three-body collisions matter (Enskog theory, virial corrections: SM14, planned).
 
 ## 4. The Boltzmann equation
 
 ### 4.1 Solving the two-body problem
-Drop the right side of the $s=2$ equation and look at times $\gg\tau_c$ (but possibly $\ll\tau_U$): $f_2$ then relaxes to a "steady state" in the *relative* coordinates, varying slowly with the centre of mass. Writing $\mathbf q=\mathbf q_2-\mathbf q_1$ for the relative coordinate and neglecting centre-of-mass gradients, the second BBGKY equation says
+Drop the right side of the $s=2$ equation and look at times $\gg\tau_c$ (but possibly $\ll\tau_U$): $f_2$ then relaxes to a "steady state" in the *relative* coordinates, varying slowly with the centre of mass.
+
+Writing $\mathbf q=\mathbf q_2-\mathbf q_1$ for the relative coordinate and neglecting centre-of-mass gradients, the second BBGKY equation says
 $$\frac{\mathbf p_2-\mathbf p_1}m\cdot\frac{\partial f_2}{\partial\mathbf q}=\frac{\partial V(\mathbf q_1-\mathbf q_2)}{\partial\mathbf q_1}\cdot\Big(\frac\partial{\partial\mathbf p_1}-\frac\partial{\partial\mathbf p_2}\Big)f_2 ,$$
 so $f_2$ is **constant along the trajectories of the isolated two-body collision** ([[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=79|K eqs. (3.33)–(3.34), pp. 67–68]]). Substituting into the right side of (BBGKY-1) and using that the added $\partial_{\mathbf p_2}$ term is a total derivative:
 $$\Big(\frac{\mathrm df_1}{\mathrm dt}\Big)_{\rm coll}=\int\mathrm d^3p_2\,\mathrm d^3q\ \frac{\mathbf p_2-\mathbf p_1}m\cdot\frac{\partial f_2(\mathbf p_1,\mathbf q_1;\mathbf p_2,\mathbf q_1+\mathbf q)}{\partial\mathbf q}.$$
@@ -182,15 +192,29 @@ $$\chi=1\ \ (\text{particle number}),\qquad\chi=\mathbf p\ \ (\text{3 momentum c
 > If $f_1$ obeys the Boltzmann equation, then $$H(t)=\int\mathrm d^3q\,\mathrm d^3p\ f_1\ln f_1\quad\text{satisfies}\quad\frac{\mathrm dH}{\mathrm dt}\le0,$$ with equality **iff** $f_1(\mathbf p_1)f_1(\mathbf p_2)=f_1(\mathbf p_1')f_1(\mathbf p_2')$ for all collisions ([[H-Theorem]]; [[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=84|K §3.5, p.72]]; Huang §4.1, p. 73).
 
 > [!proof] Proof
-> **1.** $\dfrac{\mathrm dH}{\mathrm dt}=\int(\ln f_1+1)\,\partial_tf_1$. The streaming terms integrate to zero: $\int f\,\nabla U\cdot\nabla_{\mathbf p}\ln f=\int\nabla U\cdot\nabla_{\mathbf p}f=0$ and $\int(\mathbf p/m)\cdot\nabla_{\mathbf q}(f\ln f-f)=0$ by integration by parts (the constant $+1$ gives $\int\partial_tf=0$ since $N$ is fixed).
+> **1.**
 >
-> **2.** Therefore $\mathrm dH/\mathrm dt=\int\mathrm d^3q\,\mathrm d^3p_1\ln f_1\,C[f]$. Apply the symmetrisation of §5 with $\chi=\ln f$:
+> $$
+> \dfrac{\mathrm dH}{\mathrm dt}=\int(\ln f_1+1)\,\partial_tf_1.
+> $$
+>
+> The streaming terms integrate to zero: $\int f\,\nabla U\cdot\nabla_{\mathbf p}\ln f=\int\nabla U\cdot\nabla_{\mathbf p}f=0$ and $\int(\mathbf p/m)\cdot\nabla_{\mathbf q}(f\ln f-f)=0$ by integration by parts (the constant $+1$ gives $\int\partial_tf=0$ since $N$ is fixed).
+>
+> **2.** Therefore
+>
+> $$
+> \mathrm dH/\mathrm dt=\int\mathrm d^3q\,\mathrm d^3p_1\ln f_1\,C[f].
+> $$
+>
+> Apply the symmetrisation of §5 with $\chi=\ln f$:
 > $$\frac{\mathrm dH}{\mathrm dt}=-\tfrac14\int\mathrm d^3q\,\mathrm d^3p_1\mathrm d^3p_2\,\mathrm d\Omega\,\frac{\mathrm d\sigma}{\mathrm d\Omega}|\mathbf v_1-\mathbf v_2|\ \big(f_1'f_2'-f_1f_2\big)\ln\frac{f_1'f_2'}{f_1f_2}\ \le0,$$
 > since $(x-y)\ln(x/y)\ge0$ for $x,y>0$, with equality only for $x=y$. $\square$ At a stationary point $\ln f$ is a collision invariant: $\ln f=a+\mathbf b\cdot\mathbf p+c\,p^2$ (§5) with $c<0$ for normalisability, i.e. the **Maxwell–Boltzmann** distribution:
 > $$f_{\rm eq}=n(2\pi mk_BT)^{-3/2}\exp\Big[-\frac{m(\mathbf v-\mathbf u)^2}{2k_BT}\Big]\quad\text{(uniform case)}.$$
 
 > [!connection] $-k_BH$ is the entropy: Sackur–Tetrode again
-> Define the **Boltzmann entropy** $S_B=-k_B\int f_1\big(\ln(h^3f_1)-1\big)\,\mathrm d^3q\,\mathrm d^3p$ (the $h^3$ makes the argument of the log dimensionless, the $-1$ is the Stirling remainder of $\ln N!$: SM02 §6–§7). The H-theorem says $\mathrm dS_B/\mathrm dt\ge0$. For the Maxwell distribution $h^3f=n\lambda^3e^{-p^2/2mk_BT}$ with $\lambda=h/\sqrt{2\pi mk_BT}$, so $\langle\ln h^3f\rangle=\ln n\lambda^3-\tfrac32$ and
+> Define the **Boltzmann entropy** $S_B=-k_B\int f_1\big(\ln(h^3f_1)-1\big)\,\mathrm d^3q\,\mathrm d^3p$ (the $h^3$ makes the argument of the log dimensionless, the $-1$ is the Stirling remainder of $\ln N!$: SM02 §6–§7).
+>
+> The H-theorem says $\mathrm dS_B/\mathrm dt\ge0$. For the Maxwell distribution $h^3f=n\lambda^3e^{-p^2/2mk_BT}$ with $\lambda=h/\sqrt{2\pi mk_BT}$, so $\langle\ln h^3f\rangle=\ln n\lambda^3-\tfrac32$ and
 > $$S_B=Nk_B\Big[-\ln(n\lambda^3)+\tfrac52\Big]\ =\ \text{the Sackur–Tetrode entropy}$$
 > (recomputed for He at 298.15 K and 1 bar: $15.173\,Nk_B$ $=126.15$ J mol$^{-1}$K$^{-1}$ ✓). So the **Maxwell distribution is the entropy maximum at fixed $n,\mathbf u,T$**: for any $f$ with the same three moments, $H[f]-H[f_{\rm MB}]=\int f\ln(f/f_{\rm MB})\ge0$ because $\int f\ln f_{\rm MB}$ depends only on the conserved moments (Problem 5; [[Relative Entropy]]). The entropy produced is the relative entropy to equilibrium.
 
@@ -202,7 +226,9 @@ $$\chi=1\ \ (\text{particle number}),\qquad\chi=\mathbf p\ \ (\text{3 momentum c
 
 ## 7. Irreversibility: Loschmidt, Zermelo, and two models you can run
 
-**Loschmidt's objection (1876).** Reverse every velocity at time $t_0$; the equations of motion retrace the history, so the reversed motion has $H$ *increasing*. **Zermelo's objection (1896).** A bounded system returns arbitrarily close to its initial state (Poincaré): so $H$ must eventually go back up ([[Loschmidt and Zermelo Paradoxes]]; [[SM02 Phase Space Liouville and the Microcanonical Ensemble]] §2.1; Huang §4.5, p. 90).
+**Loschmidt's objection (1876).** Reverse every velocity at time $t_0$; the equations of motion retrace the history, so the reversed motion has $H$ *increasing*.
+
+**Zermelo's objection (1896).** A bounded system returns arbitrarily close to its initial state (Poincaré): so $H$ must eventually go back up ([[Loschmidt and Zermelo Paradoxes]]; [[SM02 Phase Space Liouville and the Microcanonical Ensemble]] §2.1; Huang §4.5, p. 90).
 
 > [!key] The resolution (Boltzmann)
 > - The H-theorem is a statement about **typical** (overwhelmingly probable) initial conditions: starting from an uncorrelated state, $H$ decreases for all but a set of initial conditions of exponentially small measure.
@@ -217,7 +243,9 @@ $$\chi=1\ \ (\text{particle number}),\qquad\chi=\mathbf p\ \ (\text{3 momentum c
 > - The dynamics is deterministic, reversible, and **periodic**: after $N$ steps every ball has crossed every edge exactly once, so it has changed colour $k$ times; hence if **$k$ is even** the whole configuration returns at $t=N$ (if $k$ is odd, at $t=2N$).
 > - Simulation: $N=400$, $k=80$: $m_t=0$-ish noise for $15\le t\le300$ (rms $0.088$; the theory value $\sqrt{2.1/N}=0.072$ derived below holds for $t\ll N$; once $t>N/2$ the paths of distant balls also overlap round the ring, which adds correlation and raises the noise) and exactly $m_{400}=m_{800}=1$; $N=101$, $k=21$ (odd): $m_{101}=-1$, $m_{202}=+1$ (Fig. SM4.1B).
 >
-> **Stosszahlansatz:** assume that the colour of the ball arriving at a marker is uncorrelated with whether the marker is there. Then the imbalance $m_t=(N_{\rm white}-N_{\rm black})/N$ changes by the factor $(1-2\mu)$, $\mu=k/N$, at each step: $m_t=(1-2\mu)^t$ (the Boltzmann equation of the ring), and $H=\frac{1+m}2\ln\frac{1+m}2+\frac{1-m}2\ln\frac{1-m}2$ decreases from 0 to $-\ln2$.
+> **Stosszahlansatz:** assume that the colour of the ball arriving at a marker is uncorrelated with whether the marker is there.
+>
+> Then the imbalance $m_t=(N_{\rm white}-N_{\rm black})/N$ changes by the factor $(1-2\mu)$, $\mu=k/N$, at each step: $m_t=(1-2\mu)^t$ (the Boltzmann equation of the ring), and $H=\frac{1+m}2\ln\frac{1+m}2+\frac{1-m}2\ln\frac{1-m}2$ decreases from 0 to $-\ln2$.
 >
 > - **This is exact on average:** place the markers independently with probability $\mu$ per edge.
 > - A ball that has crossed $t\le N$ *distinct* edges has flipped $(-1)^{\#\text{marked}}$, whose expectation is $(1-2\mu)^t$; summing over balls, $\langle m_t\rangle=(1-2\mu)^t$ **exactly**, for $t\le N$.
@@ -225,7 +253,9 @@ $$\chi=1\ \ (\text{particle number}),\qquad\chi=\mathbf p\ \ (\text{3 momentum c
 > - Summing over pairs, $\mathrm{Var}\,m_t\simeq\frac1N\big[1+2\sum_{j\ge1}r^{2j}\big]=\frac1N\,\frac{1+r^2}{1-r^2}$ for $1\ll t\ll N$: $2.1/N$ for $\mu=0.2$ and $4.6/N$ for $\mu=0.1$.
 > - At $N=10^4$, $k=1000$ ($\mu=0.1$, noise $\sqrt{4.6\times10^{-4}}=0.02$) the measured $m_5=0.328$, $m_{10}=0.092$ match $0.8^5=0.328$, $0.8^{10}=0.107$ within that noise (Fig. SM4.1A).
 >
-> **Both paradoxes in 30 lines of code:** Loschmidt: run the dynamics backwards and the imbalance *grows* from noise back to 1 (the ring is invertible). Zermelo: the return time is $N$: for $N=10^4$ it is $10^4$ steps against a relaxation time $\ln(100)/(-\ln0.8)=20.6$ steps, a factor $500$; for $N\sim10^{23}$ the ratio is astronomical.
+> **Both paradoxes in 30 lines of code:** Loschmidt: run the dynamics backwards and the imbalance *grows* from noise back to 1 (the ring is invertible).
+>
+> Zermelo: the return time is $N$: for $N=10^4$ it is $10^4$ steps against a relaxation time $\ln(100)/(-\ln0.8)=20.6$ steps, a factor $500$; for $N\sim10^{23}$ the ratio is astronomical.
 
 ### 7.2 A caricature with a real H-theorem: the Kac collision model
 > [!example] Velocities that relax (recomputed; Fig. SM4.1C–D)
@@ -240,7 +270,9 @@ $$\chi=1\ \ (\text{particle number}),\qquad\chi=\mathbf p\ \ (\text{3 momentum c
 > - **$H$ falls monotonically** from $-1.26$ to $-1.4195$, reaching the Gaussian value $-\tfrac12\ln2\pi e=-1.4189$ (the histogram estimator has a bias of $\sim0.02$) with no step upward larger than the noise.
 
 > [!connection] Boltzmann's H and SM01's rate function
-> The relative entropy of SM01 §7.3 is the *Lyapunov function* of these dynamics: $H[f]-H_{\rm eq}=\int f\ln(f/f_{\rm eq})=D(f\|f_{\rm eq})$ decays to zero. Compare [[SM03 The Canonical Ensemble]] §2.2, where $F[q]-F=k_BT\,D(q\|p)$: the same quantity governs *equilibrium* (minimisation) and *relaxation* (monotone decrease). "Maximum entropy" and "second law" are one statement read in two time directions.
+> The relative entropy of SM01 §7.3 is the *Lyapunov function* of these dynamics: $H[f]-H_{\rm eq}=\int f\ln(f/f_{\rm eq})=D(f\|f_{\rm eq})$ decays to zero.
+>
+> Compare [[SM03 The Canonical Ensemble]] §2.2, where $F[q]-F=k_BT\,D(q\|p)$: the same quantity governs *equilibrium* (minimisation) and *relaxation* (monotone decrease). "Maximum entropy" and "second law" are one statement read in two time directions.
 
 ## 8. Equilibrium solutions
 
@@ -281,7 +313,13 @@ $$C[f_1]\simeq-\frac{f_1-f_0}{\tau},\qquad\tau\sim\tau_\times,\tag{RTA}$$
 ([[Relaxation Time Approximation]]; [[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=97|K eq. (3.112), p.85]]). To the first order in $g$, the streaming operator acts on $f_0$ alone: $g=-\tau\,\mathcal L f_0/f_0$ with $\mathcal L=\partial_t+\mathbf v\cdot\nabla+\mathbf F/m\cdot\nabla_{\mathbf v}$.
 
 > [!derivation] Derivation · The streaming operator on a local Maxwellian ([[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=96|K eqs. (3.107)–(3.110), p.84]])
-> $\ln f_0=\ln n-\tfrac32\ln T-X$, $X=mc^2/2k_BT$. Use $\partial_t+\mathbf v\cdot\nabla=D_t+\mathbf c\cdot\nabla$, $D_tc_\alpha=-D_tu_\alpha$, $\partial_\alpha X=-X\partial_\alpha\ln T-(m/k_BT)c_\beta\partial_\alpha u_\beta$, and the Euler equations of §9 to *eliminate every time derivative*: $D_t\ln n=-\nabla\cdot\mathbf u$, $D_t\ln T=-\tfrac23\nabla\cdot\mathbf u$, $D_t\mathbf u=-(k_BT/m)(\nabla\ln n+\nabla\ln T)+\mathbf F/m$. The terms in $\nabla\ln n$ and $\mathbf F$ cancel (the force term from $\mathbf F\cdot\nabla_{\mathbf v}\ln f_0=-m\mathbf c\cdot\mathbf F/k_BT$ cancels the $\mathbf c\cdot\mathbf F/k_BT$ from $D_t\mathbf u$), and what remains is
+> $\ln f_0=\ln n-\tfrac32\ln T-X$, $X=mc^2/2k_BT$. Use
+>
+> $$
+> \partial_t+\mathbf v\cdot\nabla=D_t+\mathbf c\cdot\nabla,
+> $$
+>
+> $D_tc_\alpha=-D_tu_\alpha$, $\partial_\alpha X=-X\partial_\alpha\ln T-(m/k_BT)c_\beta\partial_\alpha u_\beta$, and the Euler equations of §9 to *eliminate every time derivative*: $D_t\ln n=-\nabla\cdot\mathbf u$, $D_t\ln T=-\tfrac23\nabla\cdot\mathbf u$, $D_t\mathbf u=-(k_BT/m)(\nabla\ln n+\nabla\ln T)+\mathbf F/m$. The terms in $\nabla\ln n$ and $\mathbf F$ cancel (the force term from $\mathbf F\cdot\nabla_{\mathbf v}\ln f_0=-m\mathbf c\cdot\mathbf F/k_BT$ cancels the $\mathbf c\cdot\mathbf F/k_BT$ from $D_t\mathbf u$), and what remains is
 > $$\frac{\mathcal Lf_0}{f_0}=\frac m{k_BT}\Big(c_\alpha c_\beta-\tfrac13c^2\delta_{\alpha\beta}\Big)\partial_\alpha u_\beta+\Big(\frac{mc^2}{2k_BT}-\frac52\Big)\mathbf c\cdot\frac{\nabla T}T .$$
 > **Only two sources of departure from equilibrium survive: the traceless rate of strain and the temperature gradient.** A uniform gas, a uniform expansion ($\nabla\cdot\mathbf u$ only enters through the trace) and a gas in a force field are *not* driven away from $f_0$ at this order.
 
@@ -293,10 +331,21 @@ $$f_1=f_0\Big[1-\tau\frac m{k_BT}\Big(c_\alpha c_\beta-\tfrac13c^2\delta_{\alpha
 Use the Gaussian moments of $f_0$ (Wick's theorem, [[Wick's Theorem]]): $\langle c_\alpha c_\beta\rangle=\frac{k_BT}m\delta_{\alpha\beta}$; $\langle c_\alpha c_\beta c_\gamma c_\delta\rangle=(\frac{k_BT}m)^2(\delta_{\alpha\beta}\delta_{\gamma\delta}+\delta_{\alpha\gamma}\delta_{\beta\delta}+\delta_{\alpha\delta}\delta_{\beta\gamma})$; $\langle c^2c_\alpha c_\beta\rangle=5(\frac{k_BT}m)^2\delta_{\alpha\beta}$; $\langle c^4c_\alpha c_\beta\rangle=35(\frac{k_BT}m)^3\delta_{\alpha\beta}$ (checked numerically to $10^{-3}$).
 
 > [!derivation] Derivation · Viscosity ([[Viscosity of a Gas]]) and conductivity ([[Thermal Conductivity of a Gas]])
-> **Pressure tensor.** $P_{\alpha\beta}=nm\langle c_\alpha c_\beta\rangle_{f_1}=nk_BT\delta_{\alpha\beta}+nm\langle c_\alpha c_\beta g\rangle_0$. The traceless moment $\langle c_\alpha c_\beta(c_\gamma c_\delta-\frac13c^2\delta_{\gamma\delta})\rangle=(\frac{k_BT}m)^2\big[\delta_{\alpha\gamma}\delta_{\beta\delta}+\delta_{\alpha\delta}\delta_{\beta\gamma}-\tfrac23\delta_{\alpha\beta}\delta_{\gamma\delta}\big]$ gives
+> **Pressure tensor.**
+>
+> $$
+> \begin{aligned}
+> P_{\alpha\beta}&=nm\langle c_\alpha c_\beta\rangle_{f_1}\\
+> &=nk_BT\delta_{\alpha\beta}+nm\langle c_\alpha c_\beta g\rangle_0
+> \end{aligned}.
+> $$
+>
+> The traceless moment $\langle c_\alpha c_\beta(c_\gamma c_\delta-\frac13c^2\delta_{\gamma\delta})\rangle=(\frac{k_BT}m)^2\big[\delta_{\alpha\gamma}\delta_{\beta\delta}+\delta_{\alpha\delta}\delta_{\beta\gamma}-\tfrac23\delta_{\alpha\beta}\delta_{\gamma\delta}\big]$ gives
 > $$\boxed{\ P_{\alpha\beta}=nk_BT\delta_{\alpha\beta}-\eta\Big(\partial_\alpha u_\beta+\partial_\beta u_\alpha-\tfrac23\delta_{\alpha\beta}\nabla\cdot\mathbf u\Big),\qquad\eta=nk_BT\,\tau\ }$$
 > **the Newtonian viscous stress** (and a vanishing bulk viscosity, as it should be for a monatomic gas).
-> **Heat flux.** $\mathbf h=n\langle\tfrac12mc^2\,\mathbf c\,g\rangle_0$ and only the temperature-gradient part of $g$ contributes (odd in $\mathbf c$). It needs $\big\langle c^2c_\alpha c_\beta\big(\tfrac{mc^2}{2k_BT}-\tfrac52\big)\big\rangle=\Big[\tfrac m{2k_BT}\cdot35\Big(\tfrac{k_BT}m\Big)^3-\tfrac52\cdot5\Big(\tfrac{k_BT}m\Big)^2\Big]\delta_{\alpha\beta}=\Big(\tfrac{k_BT}m\Big)^2\Big[\tfrac{35}2-\tfrac{25}2\Big]\delta_{\alpha\beta}=5\Big(\tfrac{k_BT}m\Big)^2\delta_{\alpha\beta}$, so $h_\alpha=-\tau_Kn\,\tfrac m2\cdot5\big(\tfrac{k_BT}m\big)^2\partial_\alpha T/T$:
+> **Heat flux.** $\mathbf h=n\langle\tfrac12mc^2\,\mathbf c\,g\rangle_0$ and only the temperature-gradient part of $g$ contributes (odd in $\mathbf c$).
+>
+> It needs $\big\langle c^2c_\alpha c_\beta\big(\tfrac{mc^2}{2k_BT}-\tfrac52\big)\big\rangle=\Big[\tfrac m{2k_BT}\cdot35\Big(\tfrac{k_BT}m\Big)^3-\tfrac52\cdot5\Big(\tfrac{k_BT}m\Big)^2\Big]\delta_{\alpha\beta}=\Big(\tfrac{k_BT}m\Big)^2\Big[\tfrac{35}2-\tfrac{25}2\Big]\delta_{\alpha\beta}=5\Big(\tfrac{k_BT}m\Big)^2\delta_{\alpha\beta}$, so $h_\alpha=-\tau_Kn\,\tfrac m2\cdot5\big(\tfrac{k_BT}m\big)^2\partial_\alpha T/T$:
 > $$\boxed{\ \mathbf h=-\kappa\nabla T,\qquad\kappa=\frac52\,\frac{n\,k_B^2T\,\tau_K}{m}\ }$$
 > **Fourier's law** ([[Fick's and Fourier's Laws]]). In the single-time approximation $\tau=\tau_K$ and $\kappa=\tfrac52\frac{k_B}m\eta$: **Prandtl number** $\mathrm{Pr}=c_p\eta/\kappa=\tfrac52\frac{k_B}m\eta/\kappa=1$ ([[Prandtl Number]]).
 
@@ -306,7 +355,9 @@ Use the Gaussian moments of $f_0$ (Wick's theorem, [[Wick's Theorem]]): $\langle
 > - It fails when $\lambda$ becomes comparable to the container ($\mathrm{Kn}\gtrsim0.1$, §11).
 
 ### 10.3 What the exact first approximation says
-The single-time approximation cannot capture both mechanisms with one $\tau$: the linearised collision operator $\mathcal C_L$ has *different* eigenvalues on the shear mode ($\ell=2$, $\tau$) and the heat-flux mode ($\ell=1$). The **Chapman–Enskog** solution (first approximation, hard spheres; stated, from Chapman and Cowling) gives
+The single-time approximation cannot capture both mechanisms with one $\tau$: the linearised collision operator $\mathcal C_L$ has *different* eigenvalues on the shear mode ($\ell=2$, $\tau$) and the heat-flux mode ($\ell=1$).
+
+The **Chapman–Enskog** solution (first approximation, hard spheres; stated, from Chapman and Cowling) gives
 $$\boxed{\ \eta=\frac5{16}\,\frac{\sqrt{mk_BT/\pi}}{d^2},\qquad\kappa=\frac{15}4\,\frac{k_B}m\,\eta,\qquad\mathrm{Pr}=\frac23,\qquad D_{\rm self}=\frac65\,\frac\eta{\rho}\ }$$
 ([[Chapman-Enskog Expansion]]), corresponding to $\tau_K/\tau=\tfrac32$. The crude **mean-free-path estimate** $\eta\approx\tfrac13nm\bar v\lambda$ (the elementary theory: TH06 §3, Reif §12.3, Huang §5.6) works out, with $\lambda=1/\sqrt2n\pi d^2$ and $\bar v=\sqrt{8k_BT/\pi m}$, to $\frac2{3\pi}\sqrt{mk_BT/\pi}/d^2$: a coefficient $0.2122$ against the exact $0.3125$, i.e. **32 % too low**.
 
@@ -336,7 +387,9 @@ $$\boxed{\ \eta=\frac5{16}\,\frac{\sqrt{mk_BT/\pi}}{d^2},\qquad\kappa=\frac{15}4
 Insert $P_{\alpha\beta}$ and $\mathbf h$ of §10 in the exact balance equations of §5:
 > [!key] Compressible Navier–Stokes and heat conduction ([[Navier-Stokes Equations]])
 > $$\rho\,D_t\mathbf u=-\nabla P+\eta\nabla^2\mathbf u+\tfrac13\eta\nabla(\nabla\cdot\mathbf u)+\rho\mathbf F,\qquad\tfrac32nk_B\,D_tT=-P\nabla\cdot\mathbf u+\nabla\cdot(\kappa\nabla T)+\Phi,$$
-> with $\Phi=\tfrac12\eta(\partial_\alpha u_\beta+\partial_\beta u_\alpha-\tfrac23\delta_{\alpha\beta}\nabla\cdot\mathbf u)^2$ the viscous heating. The equations that govern rivers ([[LS21 River Hydraulics and Hydraulic Geometry]]), the boundary layer and Ekman friction of the atmosphere ([[CL13 Horizontal Motion - Geostrophic Balance and Friction]]) and the angular-momentum transport of [[CL11 Mean Meridional Circulation and Angular Momentum]] are this equation with $\eta$ replaced by an *eddy* viscosity.
+> with $\Phi=\tfrac12\eta(\partial_\alpha u_\beta+\partial_\beta u_\alpha-\tfrac23\delta_{\alpha\beta}\nabla\cdot\mathbf u)^2$ the viscous heating.
+>
+> The equations that govern rivers ([[LS21 River Hydraulics and Hydraulic Geometry]]), the boundary layer and Ekman friction of the atmosphere ([[CL13 Horizontal Motion - Geostrophic Balance and Friction]]) and the angular-momentum transport of [[CL11 Mean Meridional Circulation and Angular Momentum]] are this equation with $\eta$ replaced by an *eddy* viscosity.
 
 **First-order modes** ([[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=98|K eqs. (3.123)–(3.130), pp. 86–87]]): linearising, the zeroth-order undamped modes become
 $$\text{shear: }\ \omega=-i\,\nu k^2,\ \ \nu=\frac\eta{mn};\qquad\text{heat: }\ \omega=-i\,D_Tk^2,\ \ D_T=\frac{2\kappa}{5nk_B}=\frac\kappa{\rho c_p};\qquad\text{sound: }\ \omega=\pm ck-i\Gamma k^2,\ \ \Gamma=\frac{2\eta}{3mn}+\frac{2\kappa}{15nk_B}.$$

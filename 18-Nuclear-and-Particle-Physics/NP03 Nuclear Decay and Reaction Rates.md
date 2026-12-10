@@ -99,7 +99,16 @@ For the Fourier normalisation used in step 3, see [[physics/mathematical-physics
 > - Take $E_i$ well inside the continuum. If $d$ is the level spacing and $\Delta$ the energy scale over which $W$ varies, the window is $d\ll 2\pi\hbar/t\ll\Delta$.
 > - It contains many levels while sampling almost the same $W$ at each. Parent depletion must still be small.
 >
-> **4. Evaluate the normalisation and read off the rate.** For the unit-height pulse $w(s)=1$ on $[-1,1]$ and zero elsewhere, its Fourier transform is $\widehat w(x)=\int_{-1}^{1}e^{-ixs}ds=2\operatorname{sinc}x$. Plancherel then gives
+> **4. Evaluate the normalisation and read off the rate.** For the unit-height pulse $w(s)=1$ on $[-1,1]$ and zero elsewhere, its Fourier transform is
+>
+> $$
+> \begin{aligned}
+> \widehat w(x)&=\int_{-1}^{1}e^{-ixs}ds\\
+> &=2\operatorname{sinc}x
+> \end{aligned}.
+> $$
+>
+> Plancherel then gives
 > $$
 > 4\int\operatorname{sinc}^2x\,dx
 > =2\pi\int |w(s)|^2ds=4\pi,\qquad

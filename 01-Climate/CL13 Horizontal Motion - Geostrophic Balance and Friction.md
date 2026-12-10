@@ -78,7 +78,9 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/suha
 >
 > $$\boxed{\frac{\mathbf F_{\rm pg}}{m}=-\frac1\rho\nabla p}\tag{CL13.1}$$
 >
-> **3.** The force per unit mass points from high to low pressure, its magnitude is the pressure *gradient* divided by density, and the absolute value of $p$ does not appear ([[Pressure Gradient Force]]). Its vertical component, combined with gravity, gives hydrostatic balance ([[CL06 Hydrostatic Balance and Vertical Structure]]).
+> **3.** The force per unit mass points from high to low pressure, its magnitude is the pressure *gradient* divided by density, and the absolute value of $p$ does not appear ([[Pressure Gradient Force]]).
+>
+> Its vertical component, combined with gravity, gives hydrostatic balance ([[CL06 Hydrostatic Balance and Vertical Structure]]).
 
 > [!example] How big is it?
 > - Surface weather charts are drawn with isobars every 4 hPa.
@@ -95,11 +97,15 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/suha
 ### 1.3 The horizontal momentum equations
 <span class="scope-taught">taught</span> *22 Oct p9–12*
 
-Start from (CL12.4) and write $\boldsymbol\Omega=(0,\Omega\cos\varphi,\Omega\sin\varphi)$ in local $(x\ \text{east},y\ \text{north},z\ \text{up})$ coordinates. The slides compute $2\boldsymbol\Omega\times\mathbf V$ as a determinant with $\mathbf V=(u,v,0)$, i.e. they **drop the vertical velocity** ([[22nd Oct.pdf#page=10|22 Oct, p10]]):
+Start from (CL12.4) and write $\boldsymbol\Omega=(0,\Omega\cos\varphi,\Omega\sin\varphi)$ in local $(x\ \text{east},y\ \text{north},z\ \text{up})$ coordinates.
+
+The slides compute $2\boldsymbol\Omega\times\mathbf V$ as a determinant with $\mathbf V=(u,v,0)$, i.e. they **drop the vertical velocity** ([[22nd Oct.pdf#page=10|22 Oct, p10]]):
 
 $$2\boldsymbol\Omega\times\mathbf V=2\Omega\begin{vmatrix}\hat{\mathbf i}&\hat{\mathbf j}&\hat{\mathbf k}\\0&\cos\varphi&\sin\varphi\\u&v&0\end{vmatrix}=2\Omega\big(-v\sin\varphi,\ u\sin\varphi,\ -u\cos\varphi\big).$$
 
-Its horizontal components are $-2\Omega v\sin\varphi$ and $+2\Omega u\sin\varphi$; moving $-2\boldsymbol\Omega\times\mathbf V$ to the right-hand side gives $+fv$ and $-fu$ with the **Coriolis parameter** $f=2\Omega\sin\varphi$ ([[Coriolis Parameter]], and (CL12.5a–b) of chapter 12). Adding the pressure-gradient force and a frictional force $(F_x,F_y)$ ([[22nd Oct.pdf#page=12|22 Oct, p12]]):
+Its horizontal components are $-2\Omega v\sin\varphi$ and $+2\Omega u\sin\varphi$; moving $-2\boldsymbol\Omega\times\mathbf V$ to the right-hand side gives $+fv$ and $-fu$ with the **Coriolis parameter** $f=2\Omega\sin\varphi$ ([[Coriolis Parameter]], and (CL12.5a–b) of chapter 12).
+
+Adding the pressure-gradient force and a frictional force $(F_x,F_y)$ ([[22nd Oct.pdf#page=12|22 Oct, p12]]):
 
 $$\boxed{\frac{\mathrm Du}{\mathrm Dt}=-\frac1\rho\frac{\partial p}{\partial x}+fv+F_x,\qquad\frac{\mathrm Dv}{\mathrm Dt}=-\frac1\rho\frac{\partial p}{\partial y}-fu+F_y}\tag{CL13.2}$$
 
@@ -118,12 +124,20 @@ $$\boxed{\frac{\mathrm Du}{\mathrm Dt}=-\frac1\rho\frac{\partial p}{\partial x}+
 ## 2. Scales of motion and the Rossby number
 <span class="scope-taught">taught</span> *Suhas pre-midsem notes p.14 (table of scales)* · <span class="scope-extra-book">extra · book</span> *M&P §7.1, p.110 (Rossby number)* · <span class="scope-extra-beyond">extra · beyond</span> *chart and numbers*
 
-Which terms of (CL13.2) matter depends on the size of the motion. The pre-midsem notes tabulate the typical **horizontal scales** ([[Scales of Atmospheric Motion]]): molecular mean free path $10^{-7}$ m · minute eddies $10^{-2}$–$10^{-1}$ · dust devils 1–10 · gusts 10–$10^2$ · tornadoes $10^2$ · cumulonimbus $10^3$ · fronts and squall lines $10^4$–$10^5$ · hurricanes $10^5$ · synoptic cyclones $10^6$ · planetary waves $10^7$ m. Rotation becomes important only for the largest of these.
+Which terms of (CL13.2) matter depends on the size of the motion.
+
+The pre-midsem notes tabulate the typical **horizontal scales** ([[Scales of Atmospheric Motion]]): molecular mean free path $10^{-7}$ m · minute eddies $10^{-2}$–$10^{-1}$ · dust devils 1–10 · gusts 10–$10^2$ · tornadoes $10^2$ · cumulonimbus $10^3$ · fronts and squall lines $10^4$–$10^5$ · hurricanes $10^5$ · synoptic cyclones $10^6$ · planetary waves $10^7$ m. Rotation becomes important only for the largest of these.
 
 > [!extra-book]+ 🟡 Extra (book): the Rossby number
-> Marshall & Plumb quantify this by comparing the acceleration term with the Coriolis term ([[Geostrophic_motion_Marshall_and_Plumb.pdf#page=1|M&P §7.1, p.110]]). Let the horizontal velocity scale be $U$, the horizontal length scale $L$ and the time scale $\mathcal T\sim L/U$. Then $\partial\mathbf u/\partial t\sim\mathbf u\!\cdot\!\nabla\mathbf u\sim U^2/L$, while the Coriolis term is $fU$. Their ratio is the **Rossby number**
+> Marshall & Plumb quantify this by comparing the acceleration term with the Coriolis term ([[Geostrophic_motion_Marshall_and_Plumb.pdf#page=1|M&P §7.1, p.110]]).
+>
+> Let the horizontal velocity scale be $U$, the horizontal length scale $L$ and the time scale $\mathcal T\sim L/U$.
+>
+> Then $\partial\mathbf u/\partial t\sim\mathbf u\!\cdot\!\nabla\mathbf u\sim U^2/L$, while the Coriolis term is $fU$. Their ratio is the **Rossby number**
 > $$Ro=\frac{U^2/L}{fU}=\frac{U}{fL}.\tag{CL13.3}$$
-> For synoptic systems in mid-latitudes, $U\sim10$ m s⁻¹, $L\sim10^6$ m, $\mathcal T\sim10^5$ s, $f\simeq1.03\times10^{-4}$ s⁻¹ (45°): the acceleration is $\sim10^{-4}$ m s⁻² against $fU\simeq10^{-3}$ m s⁻², so $Ro\approx0.1$. For the large-scale ocean circulation, $Ro\approx10^{-3}$ (M&P §9.3). When $Ro\ll1$ the acceleration is negligible and the momentum equation reduces to the balance
+> For synoptic systems in mid-latitudes, $U\sim10$ m s⁻¹, $L\sim10^6$ m, $\mathcal T\sim10^5$ s, $f\simeq1.03\times10^{-4}$ s⁻¹ (45°): the acceleration is $\sim10^{-4}$ m s⁻² against $fU\simeq10^{-3}$ m s⁻², so $Ro\approx0.1$.
+>
+> For the large-scale ocean circulation, $Ro\approx10^{-3}$ (M&P §9.3). When $Ro\ll1$ the acceleration is negligible and the momentum equation reduces to the balance
 > $$f\,\hat{\mathbf z}\times\mathbf u+\frac1\rho\nabla p=0\qquad(\text{M\&P Eq. 7-2}).$$
 > The "Rossby number" is named for Carl-Gustaf Rossby (1898–1957), founder of modern dynamical meteorology. The footnote adds that near the equator, where $f\to0$, the assumption of small $Ro$ breaks down.
 
@@ -152,7 +166,9 @@ Which terms of (CL13.2) matter depends on the size of the motion. The pre-midsem
 ### 3.1 Why a boundary layer
 <span class="scope-taught">taught</span> *22 Oct p8 (CliSci p12)*
 
-The slide's statement: **surface roughness and friction (wind drag) is strongest in the planetary boundary layer (PBL), which extends to about 1–2 km; above it the surface's influence declines** ([[22nd Oct.pdf#page=8|22 Oct, p8]]). The wind profile on the slide shows speed increasing with height from near zero at the ground to a steady value at the top of the layer.
+The slide's statement: **surface roughness and friction (wind drag) is strongest in the planetary boundary layer (PBL), which extends to about 1–2 km; above it the surface's influence declines** ([[22nd Oct.pdf#page=8|22 Oct, p8]]).
+
+The wind profile on the slide shows speed increasing with height from near zero at the ground to a steady value at the top of the layer.
 
 > [!intuition] A rug on a rough floor
 > - Slide a thick rug across a rough floor. The bottom fibres cling to the floor, the ones above are dragged along less and less, and the top moves freely.
@@ -173,9 +189,15 @@ $$\frac{\mathrm Du}{\mathrm Dt}=-\frac1\rho\frac{\partial p}{\partial x}+fv+F_x,
 <span class="scope-extra-book">extra · book</span> *Wallace & Hobbs §7.2.5 (book p.281–282, PDF p.298–299); the slide only draws the effect*
 
 > [!extra-book]+ 🟡 Extra (book): the three-way balance, with full algebra
-> The slides draw the surface wind turned toward low pressure but do not derive the angle. Take the Northern Hemisphere with low pressure to the north, so the pressure-gradient force $P=|\nabla p|/\rho$ points north. Friction opposes the wind, $\mathbf F=-\kappa\mathbf V_s$ (a simple linear drag with rate $\kappa$). Let the wind $\mathbf V_s$ make an angle $\psi$ toward the low with the isobars: $\mathbf V_s=V_s(\cos\psi,\sin\psi)$. Coriolis acts to the right: $\mathbf C=fV_s(\sin\psi,-\cos\psi)$. Steady state requires $P\hat{\mathbf y}+\mathbf C+\mathbf F=0$:
+> The slides draw the surface wind turned toward low pressure but do not derive the angle. Take the Northern Hemisphere with low pressure to the north, so the pressure-gradient force $P=|\nabla p|/\rho$ points north.
+>
+> Friction opposes the wind, $\mathbf F=-\kappa\mathbf V_s$ (a simple linear drag with rate $\kappa$). Let the wind $\mathbf V_s$ make an angle $\psi$ toward the low with the isobars: $\mathbf V_s=V_s(\cos\psi,\sin\psi)$.
+>
+> Coriolis acts to the right: $\mathbf C=fV_s(\sin\psi,-\cos\psi)$. Steady state requires $P\hat{\mathbf y}+\mathbf C+\mathbf F=0$:
 > $$x:\ fV_s\sin\psi-\kappa V_s\cos\psi=0\ \Rightarrow\ \tan\psi=\frac\kappa f,\qquad y:\ P-fV_s\cos\psi-\kappa V_s\sin\psi=0\ \Rightarrow\ V_s=\frac{P}{f}\cos\psi=V_g\cos\psi.$$
-> Wallace & Hobbs' words: the angle is set by the requirement that the component of the pressure-gradient force along the wind equals the drag, and the speed by the requirement that Coriolis balance the pressure force normal to the wind: so $V_s<V_g$ (**sub-geostrophic**), and *the stronger the drag, the larger the angle and the slower the wind*. The cross-isobar flow toward low pressure is the **Ekman drift** seen on surface charts, strongest over rough land.
+> Wallace & Hobbs' words: the angle is set by the requirement that the component of the pressure-gradient force along the wind equals the drag, and the speed by the requirement that Coriolis balance the pressure force normal to the wind: so $V_s<V_g$ (**sub-geostrophic**), and *the stronger the drag, the larger the angle and the slower the wind*.
+>
+> The cross-isobar flow toward low pressure is the **Ekman drift** seen on surface charts, strongest over rough land.
 
 ![[fig_cl13_force_triangles.png|700]]
 *Figure CL13.2. Left: free atmosphere, two forces cancel and the wind runs along the isobars (Buys-Ballot: low on the left). Right: in the boundary layer friction opposes the wind; the three forces close a triangle (checked numerically in `fig_cl13_force_triangles.py`), the wind is turned about 30° toward low pressure and is 87 % of the geostrophic speed. See: the three arrows form a closed triangle.*
@@ -319,7 +341,9 @@ For a system with strongly curved flow, the Rossby number is not small and the p
 > $$\text{low (cyclonic):}\quad\frac{V^2}{R}+fV=\frac{|\nabla p|}{\rho}\equiv P,\qquad\text{high (anticyclonic):}\quad\frac{V^2}{R}-fV+P=0 .$$
 > (In a low the net *inward* force $P-fV$ supplies the centripetal acceleration; in a high Coriolis, which points inward, exceeds the outward pressure force.) Solutions:
 > $$V_{\rm low}=-\frac{fR}{2}+\sqrt{\frac{f^2R^2}{4}+RP}\ <\ V_g,\qquad V_{\rm high}=\frac{fR}{2}-\sqrt{\frac{f^2R^2}{4}-RP}\ >\ V_g .$$
-> With $R=500$ km, $P=1.11\times10^{-3}$ m s⁻² (the 4 hPa/300 km case) and $f=1.03\times10^{-4}$: $V_g=10.8$, $V_{\rm low}=9.2$ m s⁻¹ (**sub**-geostrophic), $V_{\rm high}=15.3$ m s⁻¹ (**super**-geostrophic). For a high the square root must be real, so $P\le f^2R/4=1.33\times10^{-3}$ m s⁻² ($\approx1.6$ hPa per 100 km): **the pressure gradient near the centre of a high cannot exceed this limit**, which is why high-pressure centres have flat, widely spaced isobars while lows can have very sharp ones.
+> With $R=500$ km, $P=1.11\times10^{-3}$ m s⁻² (the 4 hPa/300 km case) and $f=1.03\times10^{-4}$: $V_g=10.8$, $V_{\rm low}=9.2$ m s⁻¹ (**sub**-geostrophic), $V_{\rm high}=15.3$ m s⁻¹ (**super**-geostrophic).
+>
+> For a high the square root must be real, so $P\le f^2R/4=1.33\times10^{-3}$ m s⁻² ($\approx1.6$ hPa per 100 km): **the pressure gradient near the centre of a high cannot exceed this limit**, which is why high-pressure centres have flat, widely spaced isobars while lows can have very sharp ones.
 
 > [!extra-beyond]- 🔵 Extra (beyond): the cyclostrophic limit (tornado, dust devil)
 > - When $V^2/R\gg fV$ (large $Ro$), Coriolis drops out: $V^2/R=P$, so $V=\sqrt{RP}$ in either sense of rotation.
@@ -394,7 +418,9 @@ For a system with strongly curved flow, the Rossby number is not small and the p
 > **Other subjects:** [[Waves - Course Map]] (inertial and Rossby waves) · [[Fixed Points and Linear Stability]] (adjustment to balance) · [[Thermodynamics and Statistical Mechanics - Course Map]] (the Rossby number is a dimensionless ratio like the Reynolds and Mach numbers)
 
 > [!connection] Fluid mechanics and oceanography
-> Geostrophic balance is the same equation for the ocean (large-scale currents are geostrophic: $Ro\sim10^{-3}$, M&P §9.3), and the Ekman layer of §7 is the oceanic wind-driven surface current. The same "turn plus drag" balance appears in any rotating fluid, e.g. the tea-leaf paradox and the Taylor–Proudman effect in a rotating tank (M&P labs).
+> Geostrophic balance is the same equation for the ocean (large-scale currents are geostrophic: $Ro\sim10^{-3}$, M&P §9.3), and the Ekman layer of §7 is the oceanic wind-driven surface current.
+>
+> The same "turn plus drag" balance appears in any rotating fluid, e.g. the tea-leaf paradox and the Taylor–Proudman effect in a rotating tank (M&P labs).
 
 > [!connection] Dynamical systems
 > A geostrophic state is a **slow manifold**: any initial imbalance excites fast inertia–gravity waves that radiate away, leaving the flow close to balance (geostrophic adjustment). The "slow" and "fast" separation is the same idea as time-scale separation in [[Relaxation Time]].

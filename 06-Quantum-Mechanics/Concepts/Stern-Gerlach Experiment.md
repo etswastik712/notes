@@ -23,7 +23,9 @@ tags: [subject/qm, type/concept, extra/book, extra/beyond, src/book, src/own-not
 > [!intuition] In one picture
 > A magnet whose field changes across the beam sorts atoms by the orientation of their magnetic moment: classically a smear, in fact **two spots**.
 
-Silver ($m=107.87$ u, $v=548$ m/s), $\partial_zB=10$ T/cm, 3.5 cm of magnet and 1 cm of drift: $F=9.3\times10^{-21}$ N ($5.3\times10^3$ times the weight), deflection $0.166$ mm each way, **0.33 mm between the spots**; $1.8\times10^5$ Larmor turns during the flight. Heavy and neutral atoms are essential; for free electrons the Lorentz force swamps the spin force ([[Von Neumann Measurement Model]]).
+Silver ($m=107.87$ u, $v=548$ m/s), $\partial_zB=10$ T/cm, 3.5 cm of magnet and 1 cm of drift: $F=9.3\times10^{-21}$ N ($5.3\times10^3$ times the weight), deflection $0.166$ mm each way, **0.33 mm between the spots**; $1.8\times10^5$ Larmor turns during the flight.
+
+Heavy and neutral atoms are essential; for free electrons the Lorentz force swamps the spin force ([[Von Neumann Measurement Model]]).
 
 > [!pitfall] Pitfall
 > Two spots do **not** mean "the spin is either up or down in space": the same atoms are 50:50 along a perpendicular axis ([[Sequential Stern-Gerlach Experiments]]). The experiment was made to test orbital "space quantisation"; silver has $l=0$ and the two beams are spin.

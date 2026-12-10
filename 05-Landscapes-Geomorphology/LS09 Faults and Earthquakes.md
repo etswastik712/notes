@@ -53,7 +53,9 @@ flowchart LR
 
 
 > [!example] 🖼 Reading the diagram: Slide 85
-> Top: a block on an inclined plane, the “fight between strength of rock (friction) and tectonic stress”: the weight component along the plane (magenta arrow, downhill) versus friction and applied stress (black arrow); the block slips when the driving shear exceeds the frictional resistance. Bottom: block diagrams of normal, reverse (thrust) and strike-slip faulting (Fig. above).
+> Top: a block on an inclined plane, the “fight between strength of rock (friction) and tectonic stress”: the weight component along the plane (magenta arrow, downhill) versus friction and applied stress (black arrow); the block slips when the driving shear exceeds the frictional resistance.
+>
+> Bottom: block diagrams of normal, reverse (thrust) and strike-slip faulting (Fig. above).
 
 
 > [!derivation] Derivation · 🔵 Extra (not derived in the slides): Coulomb failure and Anderson's fault angles
@@ -69,7 +71,13 @@ flowchart LR
 >
 > **2.** For $f=0.6$ ($\phi=31^\circ$): $\beta\approx30^\circ$.
 >
-> - From the geometry of the circle, $\sin\phi=\dfrac{\tfrac12(\sigma_1-\sigma_3)}{\tfrac12(\sigma_1+\sigma_3)+C\cot\phi}$; for $C=0$: $\sigma_1/\sigma_3=(1+\sin\phi)/(1-\sin\phi)=3.1$ ($f=0.6$) or $4.7$ ($f=0.85$, Byerlee): the maximum stress ratio a fractured crust can sustain.
+> - From the geometry of the circle,
+>
+>   $$
+>   \sin\phi=\dfrac{\tfrac12(\sigma_1-\sigma_3)}{\tfrac12(\sigma_1+\sigma_3)+C\cot\phi};
+>   $$
+>
+>   for $C=0$: $\sigma_1/\sigma_3=(1+\sin\phi)/(1-\sin\phi)=3.1$ ($f=0.6$) or $4.7$ ($f=0.85$, Byerlee): the maximum stress ratio a fractured crust can sustain.
 > - **Anderson's theory**: the earth's surface is free, so it carries no shear traction and the vertical direction is a principal axis.
 > - Three cases: (i) $\sigma_1$ vertical $\Rightarrow$ the fault plane is $30^\circ$ from vertical, dip $60^\circ$: *normal fault*; (ii) $\sigma_3$ vertical $\Rightarrow$ plane $30^\circ$ from horizontal: *thrust* (low angle); (iii) $\sigma_2$ vertical $\Rightarrow$ vertical plane: *strike-slip*.
 > - Thrusts are thus low-angle, normal faults steep — as on slide 85 and the World Stress Map regimes of slide 70.
@@ -137,14 +145,24 @@ flowchart LR
 > [!derivation] Derivation · 🔵 Extra (not derived in the slides): Seismic moment and moment magnitude
 > **1.** The size of an earthquake is the *seismic moment* $M_0=\mu_r A \Delta$ (rigidity $\mu_r\approx3\times10^{10}$ Pa, ruptured area $A$, mean slip $\Delta$; units N m), a torque-like measure of the force couple.
 >
-> **2.** The moment magnitude is (Hanks and Kanamori's definition, quoted) $M_w=\tfrac23(\log_{10}M_0-9.1)$ with $M_0$ in N m: each unit of $M_w$ is a factor $10^{1.5}\approx32$ in $M_0$. Example: 1857 Fort Tejon: rupture $360$ km $\times$ $15$ km, $\Delta=4.9$ m: $M_0=3\times10^{10}\times5.4\times10^{9}\times4.9=7.9\times10^{20}$ N m, $M_w=7.9$ (the accepted value).
+> **2.** The moment magnitude is (Hanks and Kanamori's definition, quoted) $M_w=\tfrac23(\log_{10}M_0-9.1)$ with $M_0$ in N m: each unit of $M_w$ is a factor $10^{1.5}\approx32$ in $M_0$.
+>
+> Example: 1857 Fort Tejon: rupture $360$ km $\times$ $15$ km, $\Delta=4.9$ m: $M_0=3\times10^{10}\times5.4\times10^{9}\times4.9=7.9\times10^{20}$ N m, $M_w=7.9$ (the accepted value).
 
 
 <!-- ls-depth:LS09:1 -->
 > [!derivation] Derivation · 🔵 Extra (computed): why the biggest earthquakes dominate everything (Gutenberg–Richter, moment, and the event-size argument of [[LS01 Landscapes as Physical Systems]])
-> The seismic moment $M_0=\mu_rA\bar D$ and the moment magnitude are related by $M_w=\tfrac23(\log_{10}M_0-9.1)$ ($M_0$ in N m; i.e. $M_0=10^{1.5M_w+9.1}$): **each unit of magnitude is a factor $10^{1.5}=31.6$ in moment**, and a factor $\approx10^{1.5/2}$ in rupture length. The **Gutenberg–Richter law** says the *number* of earthquakes falls by a factor $10^b\approx10$ per unit magnitude ($b\approx1$). Combine:
+> The seismic moment $M_0=\mu_rA\bar D$ and the moment magnitude are related by $M_w=\tfrac23(\log_{10}M_0-9.1)$ ($M_0$ in N m; i.e. $M_0=10^{1.5M_w+9.1}$): **each unit of magnitude is a factor $10^{1.5}=31.6$ in moment**, and a factor $\approx10^{1.5/2}$ in rupture length.
+>
+> The **Gutenberg–Richter law** says the *number* of earthquakes falls by a factor $10^b\approx10$ per unit magnitude ($b\approx1$). Combine:
 > $$P(M_0>m)\propto m^{-2b/3}\qquad(\text{a power law with exponent }\alpha=2b/3\approx0.67<1),$$
-> so the moment released per magnitude bin grows as $10^{(1.5-b)M_w}=10^{0.5M_w}$ for $b=1$: **most of the seismic moment is released by the largest events**, up to the cutoff set by the size of the fault (the finite thickness of the seismogenic layer, $\sim15$–$40$ km). In the language of LS01: the "transport law" $W\propto q^1$ has $b_{LS01}=1>\alpha=0.67$, so the work integral is dominated by the upper end. *Numbers* (`scripts/ls_depth_numbers.py`): an $M_w8$ earthquake ($M_0=1.3\times10^{21}$ N m) releases $1000\times$ the moment of an $M_w6$ one; with $b=1$ there are $100$ times as many $M_w6$ as $M_w8$ events, so the $M_w8$ class still releases about $1000/100=10$ times the *total* moment of the $M_w6$ class. A Gorkha-type event ($M_w7.8$: $M_0=6.3\times10^{20}$ N m) over a $150\times100$ km rupture with $\mu_r=3\times10^{10}$ Pa implies a mean slip of $1.4$ m (the actual average slip was larger because the rupture was smaller; the point is the order of magnitude).
+> so the moment released per magnitude bin grows as $10^{(1.5-b)M_w}=10^{0.5M_w}$ for $b=1$: **most of the seismic moment is released by the largest events**, up to the cutoff set by the size of the fault (the finite thickness of the seismogenic layer, $\sim15$–$40$ km).
+>
+> In the language of LS01: the "transport law" $W\propto q^1$ has $b_{LS01}=1>\alpha=0.67$, so the work integral is dominated by the upper end.
+>
+> *Numbers* (`scripts/ls_depth_numbers.py`): an $M_w8$ earthquake ($M_0=1.3\times10^{21}$ N m) releases $1000\times$ the moment of an $M_w6$ one; with $b=1$ there are $100$ times as many $M_w6$ as $M_w8$ events, so the $M_w8$ class still releases about $1000/100=10$ times the *total* moment of the $M_w6$ class.
+>
+> A Gorkha-type event ($M_w7.8$: $M_0=6.3\times10^{20}$ N m) over a $150\times100$ km rupture with $\mu_r=3\times10^{10}$ Pa implies a mean slip of $1.4$ m (the actual average slip was larger because the rupture was smaller; the point is the order of magnitude).
 > **Consequence for landscapes:** deformation of the surface (uplift of terraces, landslide triggering, [[LS13 Landslides]]) is controlled by rare great earthquakes, exactly the "neo-catastrophist" point of A&A ch. 1.
 
 > [!question] Check yourself (answers below)
@@ -213,7 +231,13 @@ flowchart LR
 > **1.** Slide 92 shows the recent Himalayan uplift ($10^{3}$–$10^{4}$ yr) recorded by river terraces of the Sutlej (labels T1, T2, T3, T4, T6; ages $2.2$, $6.1$, $9.1$ ka on the plot).
 >
 > - A river cuts a strath, is then lifted and incises a new one: the height $H_t$ of a terrace above the modern riverbed divided by its age $t$ is the rock-uplift rate if the river's own incision keeps pace with uplift: $u=H_t/t$.
-> - Example: $H_t=22$ m at $2.2$ ka: $u=10 \mathrm{mm yr^{-1}}$, the peak of the uplift-rate profile (panel b, $\sim10$ mm yr$^{-1}$ at $\sim5$–$10$ km north of the MFT).
+> - Example: $H_t=22$ m at $2.2$ ka:
+>
+>   $$
+>   u=10 \mathrm{mm yr^{-1}},
+>   $$
+>
+>   the peak of the uplift-rate profile (panel b, $\sim10$ mm yr$^{-1}$ at $\sim5$–$10$ km north of the MFT).
 > - Panel (c): a rigid hanging wall moving up a ramp of dip $\theta$ at slip rate $d$ rises at $u=d\sin\theta$ and shifts horizontally at $d\cos\theta$.
 >
 > **2.** With $d=21.5$ mm yr$^{-1}$ (convergence absorbed by the MFT, slide) and $u=10$ mm yr$^{-1}$: $\sin\theta=0.47$, $\theta=28^\circ$, just the dip predicted by Anderson theory for a thrust.
@@ -251,7 +275,9 @@ flowchart LR
 ![[pre_094.jpg|520]]
 
 > [!example] 🖼 Reading the diagram: Slide 94: Himalayan great earthquakes and 'aseismic creep'
-> A map of the Himalayan arc (A&A Fig. 4.21) with the rupture segments of historical great earthquakes drawn as yellow strips with magnitudes (8.0–8.6) and years (1505, 1803, 1833, 1897, 1905, 1934, 1950...), cities as circles scaled by population (Kabul, Islamabad, Delhi, Dhaka, Kolkata, Bhuj). The title question asks whether the gaps between ruptures are 'aseismic creep' or locked segments that will break (a seismic hazard for tens of millions of people).
+> A map of the Himalayan arc (A&A Fig. 4.21) with the rupture segments of historical great earthquakes drawn as yellow strips with magnitudes (8.0–8.6) and years (1505, 1803, 1833, 1897, 1905, 1934, 1950...), cities as circles scaled by population (Kabul, Islamabad, Delhi, Dhaka, Kolkata, Bhuj).
+>
+> The title question asks whether the gaps between ruptures are 'aseismic creep' or locked segments that will break (a seismic hazard for tens of millions of people).
 
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->

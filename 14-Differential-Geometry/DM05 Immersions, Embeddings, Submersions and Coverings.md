@@ -63,7 +63,9 @@ flowchart LR
 <span class="scope-taught">taught</span> *Source: DG12, HW5 Q1* · <span class="scope-extra-book">extra · book</span> *Lee Examples 4.17–4.20, Lemma 4.21, Prop. 4.22, Thm 4.25*
 
 > [!definition] Definitions
-> A smooth map $F:M\to N$ is an **immersion** if $dF_p$ is injective for all $p$ (rank $m$); a **submersion** if $dF_p$ is surjective for all $p$ (rank $n$). A **smooth embedding** is an immersion that is also a **topological embedding**, i.e. a homeomorphism onto its image $F(M)$ with the subspace topology ([[PA11 Subspaces, Products and Quotients]] §2).
+> A smooth map $F:M\to N$ is an **immersion** if $dF_p$ is injective for all $p$ (rank $m$); a **submersion** if $dF_p$ is surjective for all $p$ (rank $n$).
+>
+> A **smooth embedding** is an immersion that is also a **topological embedding**, i.e. a homeomorphism onto its image $F(M)$ with the subspace topology ([[PA11 Subspaces, Products and Quotients]] §2).
 
 > [!intuition] Immersion versus embedding
 > - An immersion has no *corners or cusps* (the velocity never vanishes), but it may cross itself or accumulate on itself.
@@ -107,7 +109,13 @@ flowchart LR
 > A smooth map $\pi:M\to N$ is a submersion iff every point of $M$ lies in the image of a **smooth local section** $\sigma:V\to M$ ($V\subseteq N$ open, $\pi\circ\sigma=\mathrm{id}_V$).
 
 > [!proof] Proof · Local Section Theorem (Lee Thm 4.26)
-> ($\Rightarrow$) In rank-theorem charts $\pi$ is the projection and $\sigma(x^1,\dots,x^n)=(x^1,\dots,x^n,0,\dots,0)$ is a section through the given point. ($\Leftarrow$) $\pi\circ\sigma=\mathrm{id}$ gives $d\pi\circ d\sigma=\mathrm{id}$, so $d\pi$ is onto. $\square$
+> ($\Rightarrow$) In rank-theorem charts $\pi$ is the projection and $\sigma(x^1,\dots,x^n)=(x^1,\dots,x^n,0,\dots,0)$ is a section through the given point. ($\Leftarrow$) $\pi\circ\sigma=\mathrm{id}$ gives
+>
+> $$
+> d\pi\circ d\sigma=\mathrm{id},
+> $$
+>
+> so $d\pi$ is onto. $\square$
 
 > [!proposition] Characteristic property of surjective submersions (Lee Thms. 4.29–4.30)
 > Let $\pi:M\to N$ be a surjective submersion. A map $F:N\to P$ is **smooth iff $F\circ\pi$ is smooth**; and a smooth $G:M\to P$ that is **constant on each fibre** $\pi^{-1}(q)$ descends to a unique smooth $\widehat G:N\to P$ with $\widehat G\circ\pi=G$ ("passing smoothly to the quotient").

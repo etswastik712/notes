@@ -64,7 +64,9 @@ tags: [subject/eco-evo, type/chapter, taught, extra/book, extra/beyond, src/slid
 
 Lampert and Sommer give the original *qualitative* criteria: oligotrophic lakes have an **orthograde** oxygen profile in summer (oxygen stays high with depth) and an oxidised sediment surface, eutrophic lakes a **clinograde** profile (oxygen falls to zero in the hypolimnion) and a reduced sediment surface, with indicator organisms (the chironomid *Tanytarsus* in oligotrophic, *Chironomus*, which can survive anoxia, in eutrophic lakes).
 
-**Modern view** (slide 3): "'Oligotrophic' and 'eutrophic' are regions of a **trophic continuum** that can be separated by established limits, such as the **$P_{tot}$ concentration during the spring circulation**", and, since trophic condition is "clearly a biological phenomenon, several criteria need to be considered". The reading's classes (total phosphorus in µg L⁻¹ at spring circulation):
+**Modern view** (slide 3): "'Oligotrophic' and 'eutrophic' are regions of a **trophic continuum** that can be separated by established limits, such as the **$P_{tot}$ concentration during the spring circulation**", and, since trophic condition is "clearly a biological phenomenon, several criteria need to be considered".
+
+The reading's classes (total phosphorus in µg L⁻¹ at spring circulation):
 
 | class | $P_{tot}$ (µg L⁻¹) |
 |---|---|
@@ -93,7 +95,9 @@ Lampert and Sommer give the original *qualitative* criteria: oligotrophic lakes 
 > [!extra-beyond]- 🔵 Extra (beyond): the retention-time relation in numbers
 > The reading quotes the OECD study (Vollenweider and Kerekes 1982): the lake concentration $P_L$ follows the inflow concentration $P_{in}$ and the theoretical **hydraulic retention time** $\tau_w$ (years) as
 > $$P_L=1.55\left[\frac{P_{in}}{1+\sqrt{\tau_w}}\right]^{0.82}\quad(r^2=0.86,\ n=87).$$
-> For the *same* inflow $P_{in}=50$ µg L⁻¹: $\tau_w=0.5$ yr gives $P_L=24.7$ (mesotrophic); $\tau_w=1$ yr gives 21.7; $\tau_w=10$ yr gives 11.9 (still mesotrophic); $\tau_w=100$ yr gives 5.4 (oligotrophic). A long retention time lets sedimentation remove phosphorus: big, slowly flushed lakes tolerate a given loading better than small ones (`scripts/ee06_numbers.py`).
+> For the *same* inflow $P_{in}=50$ µg L⁻¹: $\tau_w=0.5$ yr gives $P_L=24.7$ (mesotrophic); $\tau_w=1$ yr gives 21.7; $\tau_w=10$ yr gives 11.9 (still mesotrophic); $\tau_w=100$ yr gives 5.4 (oligotrophic).
+>
+> A long retention time lets sedimentation remove phosphorus: big, slowly flushed lakes tolerate a given loading better than small ones (`scripts/ee06_numbers.py`).
 
 ## 3. What sets a lake's trophic status?
 <span class="scope-taught">taught</span> *[[06_04-Sep-2026_Biotic-Abiotic Interactions.pdf#page=4|slides 4–5]]*
@@ -146,7 +150,9 @@ What the reading adds ([[Eutrophication_Limnoecology.pdf#page=3|pp. 253–255]])
 ## 5. Reversing it: Lake Washington (and Lake Erie)
 <span class="scope-taught">taught</span> *[[06_04-Sep-2026_Biotic-Abiotic Interactions.pdf#page=10|slides 10–13]]* · <span class="scope-extra-book">extra · book</span> *Rescue of Lake Stinko*
 
-Slide 10 asks "how can we reverse this process?" and slide 11 tells the story of **Lake Washington, Seattle** ([[Lake Washington Recovery]]). The slide's chronology (1940s oligotrophic; 1950–60s sewage disposal in the lake; studies of causes, sewage implicated by W. T. Edmondson, 1970; sewage diverted to the sea; as phosphorus fell the lake improved; further improvement when *Daphnia* came back after the cyanobacteria disappeared; detergent makers reduced phosphate over time) is filled out by the readings:
+Slide 10 asks "how can we reverse this process?" and slide 11 tells the story of **Lake Washington, Seattle** ([[Lake Washington Recovery]]).
+
+The slide's chronology (1940s oligotrophic; 1950–60s sewage disposal in the lake; studies of causes, sewage implicated by W. T. Edmondson, 1970; sewage diverted to the sea; as phosphorus fell the lake improved; further improvement when *Daphnia* came back after the cyanobacteria disappeared; detergent makers reduced phosphate over time) is filled out by the readings:
 
 | when | event (Lampert and Sommer; *Rescue of Lake Stinko*) |
 |---|---|
@@ -169,13 +175,17 @@ Slide 10 asks "how can we reverse this process?" and slide 11 tells the story of
 > - The lesson of the reading: Lake Washington shows "how the structure of the food web and biotic interactions affect the success of nutrient reduction measures".
 
 > [!extra-book]- 🟡 Extra (book): *Rescue of Lake Stinko* in one paragraph
-> The article (University of Washington, from Lehman) credits "a unique blend of scientific judgment and public action": Edmondson's basic research on how algal mass tracks nutrient addition; his nine-page question-and-answer summary for the policy committee (15 questions such as "Why not poison the algae?"); the Washington legislature's enabling act; the second ballot; and "the most costly pollution control effort in the nation at that time". Its moral is the one the slide quotes in the reading list: basic research and public administration working together.
+> The article (University of Washington, from Lehman) credits "a unique blend of scientific judgment and public action": Edmondson's basic research on how algal mass tracks nutrient addition; his nine-page question-and-answer summary for the policy committee (15 questions such as "Why not poison the algae?"); the Washington legislature's enabling act; the second ballot; and "the most costly pollution control effort in the nation at that time".
+>
+> Its moral is the one the slide quotes in the reading list: basic research and public administration working together.
 
 - **Lake Constance** (the second case in the reading): oligotrophic with $P_{tot}\approx6$ µg L⁻¹ until 1950, 10 µg L⁻¹ by 1957 (the first plankton shifts), rising fast in the early 1970s to **87 µg L⁻¹** (winter overturn) in the early 1980s.
 - Tertiary sewage treatment with phosphorus precipitation was built for the catchment (now about 93 % of its 1.2 million inhabitants are connected), plus low-phosphorus detergents.
 - $P_{tot}$ then fell almost continuously to **8 µg L⁻¹ in 2006**: in the classes of §2 the lake went from oligotrophic to eutrophic and back.
 
-**Lag.** "Even after nutrient loading has been reduced, there is often a lag in the lake's response" (reading, with the Schlachtensee, Berlin, example). Four reasons: (i) it takes **time to exchange the water**; (ii) **phosphorus stored in the sediments** during the polluted years keeps being released, and may even increase as the water concentration falls (a larger diffusion gradient); (iii) at the height of eutrophication algae may have been limited by **nitrogen or light** rather than phosphorus, so phosphorus must fall a long way before it becomes limiting; (iv) **top-down** effects: planktivorous fish that thrived during the eutrophic phase live for years and keep suppressing the grazers.
+**Lag.** "Even after nutrient loading has been reduced, there is often a lag in the lake's response" (reading, with the Schlachtensee, Berlin, example).
+
+Four reasons: (i) it takes **time to exchange the water**; (ii) **phosphorus stored in the sediments** during the polluted years keeps being released, and may even increase as the water concentration falls (a larger diffusion gradient); (iii) at the height of eutrophication algae may have been limited by **nitrogen or light** rather than phosphorus, so phosphorus must fall a long way before it becomes limiting; (iv) **top-down** effects: planktivorous fish that thrived during the eutrophic phase live for years and keep suppressing the grazers.
 
 Slide 13 introduces **Lake Erie** (a video; area 25,800 km²; Lampert and Sommer: eutrophication "has even led to the eutrophication of very large lakes, such as Lake Erie and Lake Ontario") as the more modern case.
 
@@ -193,7 +203,9 @@ Slide 14: "if phosphate seems to be the major problem, then the solution should 
 *Slide 15: Lake Veluwe (Fig. 4 of Scheffer et al. 2001).*
 
 ### 6.2 Why: a reinforcing loop (slide 16)
-Slide 16 shows the shallow-lake network of Scheffer (1998): **turbidity, algae, nutrients, vegetation, waves, resuspended sediment, water depth, fish, zooplankton, allelopathic substances**. Rules given: (1) **multiply the signs** to get the interaction effect of two components along a path; (2) **vegetation and turbidity have negative effects on each other** ([[Causal Loop Diagram]]).
+Slide 16 shows the shallow-lake network of Scheffer (1998): **turbidity, algae, nutrients, vegetation, waves, resuspended sediment, water depth, fish, zooplankton, allelopathic substances**.
+
+Rules given: (1) **multiply the signs** to get the interaction effect of two components along a path; (2) **vegetation and turbidity have negative effects on each other** ([[Causal Loop Diagram]]).
 
 ![[EE06 Shallow Lake Feedback Loop.svg|640]]
 *Figure EE6.1. The loop reduced to four links. Editable: [[EE06 Shallow Lake Feedback Loop.excalidraw]].*
@@ -217,8 +229,16 @@ Slide 16 shows the shallow-lake network of Scheffer (1998): **turbidity, algae, 
 > [!example] Worked example 1: the minimal model of Box 1, solved
 > Scheffer et al. (Box 1) give a minimal model for an unwanted property $x$ (for lakes: nutrients suspended in phytoplankton, causing turbidity):
 > $$\frac{dx}{dt}=a-bx+r\,f(x),\qquad f(x)=\frac{x^p}{x^p+h^p},$$
-> where $a$ is the environmental driver (nutrient loading), $b$ the removal rate, $r$ the internal recycling and $p$ the steepness of the switch at the threshold $h$. For $r=0$ there is a single equilibrium $x=a/b$. Multiple stable states are possible **only if the steepest slope of the recycling term exceeds the removal rate**, $\max r f'(x)>b$: steeper Hill functions (larger $p$) give stronger hysteresis. To see why, write the equilibrium condition as $bx-a=rf(x)$: a straight line of slope $b$ meeting an S-shaped curve. A line can cut an S-curve three times only if the S-curve is somewhere steeper than the line. Otherwise the removal always outpaces the extra recycling, and there is a single crossing.
-> **Numbers** (illustrative: $b=1,\ r=1.4,\ h=1,\ p=8$; `scripts/ee06_numbers.py`). Equilibria satisfy $a=bx-rf(x)$; the folds are where $da/dx=0$, i.e. $rf'(x)=b$, at $x=0.723$ ($a=0.626$) and $x=1.268$ ($a=0.050$). So for loading $0.05<a<0.63$ there are **three** equilibria (e.g. $a=0.4$: $x=0.40$ stable, $0.95$ unstable, $1.79$ stable) and outside it only one ($a=0.02$: $x=0.02$; $a=0.7$: $x=2.10$).
+> where $a$ is the environmental driver (nutrient loading), $b$ the removal rate, $r$ the internal recycling and $p$ the steepness of the switch at the threshold $h$. For $r=0$ there is a single equilibrium $x=a/b$.
+>
+> Multiple stable states are possible **only if the steepest slope of the recycling term exceeds the removal rate**, $\max r f'(x)>b$: steeper Hill functions (larger $p$) give stronger hysteresis.
+>
+> To see why, write the equilibrium condition as $bx-a=rf(x)$: a straight line of slope $b$ meeting an S-shaped curve. A line can cut an S-curve three times only if the S-curve is somewhere steeper than the line.
+>
+> Otherwise the removal always outpaces the extra recycling, and there is a single crossing.
+> **Numbers** (illustrative: $b=1,\ r=1.4,\ h=1,\ p=8$; `scripts/ee06_numbers.py`). Equilibria satisfy $a=bx-rf(x)$; the folds are where $da/dx=0$, i.e. $rf'(x)=b$, at $x=0.723$ ($a=0.626$) and $x=1.268$ ($a=0.050$).
+>
+> So for loading $0.05<a<0.63$ there are **three** equilibria (e.g. $a=0.4$: $x=0.40$ stable, $0.95$ unstable, $1.79$ stable) and outside it only one ($a=0.02$: $x=0.02$; $a=0.7$: $x=2.10$).
 > - **The jumps.** Slowly raise $a$ past 0.626 and the clear state vanishes: $x$ jumps from about 0.72 to about 2.03 (a factor of 2.8).
 > - Then lower $a$ again: the system stays turbid until $a$ falls below 0.050, where $x$ drops from 1.27 to 0.04.
 > - **To restore the clear state the loading has to be cut from 0.63 to below 0.05, i.e. by about 92 % or more**, and returning to the loading at which the collapse happened ($a=0.63$, or even 0.4) does nothing.
@@ -233,12 +253,22 @@ Slide 16 shows the shallow-lake network of Scheffer (1998): **turbidity, algae, 
 > - Scheffer et al.'s striking point is that "such catastrophic shifts occur typically quite unannounced": there is little change in the state before the fall, and "early-warning signals… are difficult to obtain".
 
 > [!connection] The same mathematics as the ice-albedo catastrophe
-> The S-curve of Fig. EE6.2A is the fold of [[Bistability and Tipping Points]]: the same shape as the energy-balance model of [[CL04 Feedback and Multiple Steady States]], with nutrient loading in place of the solar constant and clear/turbid in place of ice-free/snowball. Near a fold the restoring slope $\to0$, so the [[Relaxation Time]] diverges (critical slowing down): the one early-warning signal that theory predicts.
+> The S-curve of Fig. EE6.2A is the fold of [[Bistability and Tipping Points]]: the same shape as the energy-balance model of [[CL04 Feedback and Multiple Steady States]], with nutrient loading in place of the solar constant and clear/turbid in place of ice-free/snowball.
+>
+> Near a fold the restoring slope $\to0$, so the [[Relaxation Time]] diverges (critical slowing down): the one early-warning signal that theory predicts.
 
 Slide 18 adds: "these notions have solid mathematical models backing them up; they belong to the general area of **catastrophe theory** which studies questions like why the Sahara became a desert, why coral reefs collapse, how poverty can be alleviated, how stock-market indices rise and fall; there is lots of research on how to predict such regime shifts."
 
 > [!extra-book]+ 🟡 Extra (book): what the two papers add
-> **Scheffer et al. (2001)**, "Catastrophic shifts in ecosystems": ecosystems under gradual change can switch abruptly to a contrasting state; "a loss of resilience usually paves the way for a switch", so management should aim to **maintain resilience**. Their Fig. 1: a **smooth** response (a), an **inert-then-sharp** response (b), a **folded** response (c) that produces hysteresis; shallow lakes show the pronounced hysteresis of (c), deeper lakes react smoothly (b). The loop of §6.2 explains the difference. In a deep lake light reaches the bed only near the shore, so submerged plants can never cover most of the lake, and the plant-turbidity loop is too weak to create a second state. Other systems covered: coral reefs, oceans, forests, arid lands. They report that a temporary strong reduction of fish biomass as "shock therapy" can bring such lakes back into a permanent clear state "if the nutrient level is not too high".
+> **Scheffer et al. (2001)**, "Catastrophic shifts in ecosystems": ecosystems under gradual change can switch abruptly to a contrasting state; "a loss of resilience usually paves the way for a switch", so management should aim to **maintain resilience**.
+>
+> Their Fig. 1: a **smooth** response (a), an **inert-then-sharp** response (b), a **folded** response (c) that produces hysteresis; shallow lakes show the pronounced hysteresis of (c), deeper lakes react smoothly (b).
+>
+> The loop of §6.2 explains the difference. In a deep lake light reaches the bed only near the shore, so submerged plants can never cover most of the lake, and the plant-turbidity loop is too weak to create a second state.
+>
+> Other systems covered: coral reefs, oceans, forests, arid lands.
+>
+> They report that a temporary strong reduction of fish biomass as "shock therapy" can bring such lakes back into a permanent clear state "if the nutrient level is not too high".
 > **Scheffer and van Nes (2007)**, "Shallow lakes theory revisited": the critical nutrient level for turbidity is **higher for smaller lakes** and seems likely to be affected by climate; the two-state picture is elaborated: different groups of primary producers (**charophytes, submerged angiosperms, free-floating plants, green algae, cyanobacteria**) may dominate and **each may be an alternative stable state**, so that eutrophication is a continuum of species replacements interrupted at critical points by dramatic shifts.
 
 ## 7. Reversing the trophic state: biomanipulation and restoration methods
@@ -318,7 +348,9 @@ Slide 25 ("Summary"): fresh water is one of the most important resources on Eart
 > **Other subjects:** [[Bistability and Tipping Points]] · [[CL04 Feedback and Multiple Steady States]] · [[Ice-Albedo Feedback]] · [[Relaxation Time]] · [[Inorganic Chemistry - Course Map]] (phosphate, redox, iron and aluminium chemistry) · [[Proofs, Analysis and Topology - Course Map]] (fold bifurcations)
 
 > [!connection] Climate and lakes, one template
-> Ice-albedo: **ice** raises albedo, so a cold planet gets colder (reinforcing); shallow lakes: **vegetation** clears the water, so a clear lake stays clear (reinforcing). Both have two stable states, a fold, and hysteresis; both lose resilience *without* visibly changing, and both teach the same management lesson: watch the **margin** to the tipping point, not only the current state.
+> Ice-albedo: **ice** raises albedo, so a cold planet gets colder (reinforcing); shallow lakes: **vegetation** clears the water, so a clear lake stays clear (reinforcing).
+>
+> Both have two stable states, a fold, and hysteresis; both lose resilience *without* visibly changing, and both teach the same management lesson: watch the **margin** to the tipping point, not only the current state.
 
 ## Summary
 > [!summary] Cheat-sheet

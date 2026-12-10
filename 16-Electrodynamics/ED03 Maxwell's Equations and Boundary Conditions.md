@@ -21,7 +21,9 @@ tags: [subject/electrodynamics, type/chapter, taught, extra/book, extra/beyond, 
 > - Overview item *"Maxwell's equations"* (PH3114 outline; no lecture notes in the folder).
 > - **Griffiths and Jackson carry equal weight** (decision of 2026-11-04). Landau-Lifshitz Vol. 8 (named in the overview) is the third voice.
 >
-> **Read directly:** Griffiths §7.2.1 (printed pp. 312-317) and **all of §7.3** (pp. 332-344, i.e. 7.3.1-7.3.6; pdf = printed + 19); Jackson Introduction §I.5 (pp. 16-18), **§6.1** (pp. 237-239), **§6.6** (pp. 248-257), **§6.11** (pp. 273-275) and Problem 6.14 (pdf = printed + 26); Landau-Lifshitz Vol. 8 §75 (pp. 257-259) and the opening of §76 (p. 260-262). **Not cited because not read:** Griffiths §7.1 and §§7.2.2-7.2.4, Jackson §§6.2-6.5, 6.7 onward, Feynman Vol. 2 (not in the folder).
+> **Read directly:** Griffiths §7.2.1 (printed pp. 312-317) and **all of §7.3** (pp. 332-344, i.e. 7.3.1-7.3.6; pdf = printed + 19); Jackson Introduction §I.5 (pp. 16-18), **§6.1** (pp. 237-239), **§6.6** (pp. 248-257), **§6.11** (pp. 273-275) and Problem 6.14 (pdf = printed + 26); Landau-Lifshitz Vol. 8 §75 (pp. 257-259) and the opening of §76 (p. 260-262).
+>
+> **Not cited because not read:** Griffiths §7.1 and §§7.2.2-7.2.4, Jackson §§6.2-6.5, 6.7 onward, Feynman Vol. 2 (not in the folder).
 >
 > **Conventions.** Jackson 3rd ed. §6.1 states that its Maxwell equations are in SI (the chapter running header says "-SI"); Landau-Lifshitz Vol. 8 is Gaussian. Griffiths takes the interface normal from medium 2 to 1, Jackson from 1 to 2 (§6).
 
@@ -41,7 +43,9 @@ tags: [subject/electrodynamics, type/chapter, taught, extra/book, extra/beyond, 
 > - state what magnetic charge would do to the equations and why $\mathbf B=\nabla\times\mathbf A$ rests on its absence.
 
 > [!intuition] The one-sentence story
-> Four laws were found from steady experiments; Faraday supplied one time-dependent term ($\partial_t\mathbf B$ in the curl of $\mathbf E$), but Ampère's law has *no* partner term, and without one the system contradicts conservation of charge. Maxwell's single added term, $\mu_0\epsilon_0\,\partial_t\mathbf E$, closes the system and, as a bonus, makes the fields propagate as waves at $1/\sqrt{\mu_0\epsilon_0}$.
+> Four laws were found from steady experiments; Faraday supplied one time-dependent term ($\partial_t\mathbf B$ in the curl of $\mathbf E$), but Ampère's law has *no* partner term, and without one the system contradicts conservation of charge.
+>
+> Maxwell's single added term, $\mu_0\epsilon_0\,\partial_t\mathbf E$, closes the system and, as a bonus, makes the fields propagate as waves at $1/\sqrt{\mu_0\epsilon_0}$.
 
 ```mermaid
 flowchart LR
@@ -83,7 +87,9 @@ Replacing $\mathbf J$ in Ampère's law by this divergence-free combination gives
 
 $$\boxed{\;\nabla\!\times\!\mathbf B=\mu_0\mathbf J+\mu_0\epsilon_0\frac{\partial\mathbf E}{\partial t}\;},\qquad\mathbf J_d\equiv\epsilon_0\frac{\partial\mathbf E}{\partial t}\ \text{(displacement current)}.\tag{2.1}$$
 
-Both books note that the correction is invisible in the laboratory when $\partial_t\mathbf E$ is small (Griffiths: it "must compete for attention with $\mathbf J$", which is why Faraday never saw it) and decisive for rapidly varying fields: Jackson says that without it "there would be no electromagnetic radiation". Griffiths adds that Maxwell's own motivation was a now-discredited model of the ether, and that the modern consistency argument is the stronger one; the real confirmation was Hertz's 1888 experiments on electromagnetic waves.
+Both books note that the correction is invisible in the laboratory when $\partial_t\mathbf E$ is small (Griffiths: it "must compete for attention with $\mathbf J$", which is why Faraday never saw it) and decisive for rapidly varying fields: Jackson says that without it "there would be no electromagnetic radiation".
+
+Griffiths adds that Maxwell's own motivation was a now-discredited model of the ether, and that the modern consistency argument is the stronger one; the real confirmation was Hertz's 1888 experiments on electromagnetic waves.
 
 - **Argument B (Landau-Lifshitz Vol. 8 §75): no assumption about $\mathbf J$.** Put *extraneous* charges $\rho_{\mathrm{ex}}$ into a dielectric.
 - Then $\nabla\!\cdot\!\mathbf D=4\pi\rho_{\mathrm{ex}}$ (Gaussian), and with $\partial_t\rho_{\mathrm{ex}}+\nabla\!\cdot\!\mathbf j_{\mathrm{ex}}=0$ one gets $\nabla\!\cdot\!\bigl(\partial_t\mathbf D+4\pi\mathbf j_{\mathrm{ex}}\bigr)=0$.
@@ -93,7 +99,9 @@ $$\nabla\times\mathbf H=\frac{4\pi}{c}\mathbf j_{\mathrm{ex}}+\frac1c\frac{\part
 
 Landau-Lifshitz then identify $\mathbf H$ by matching to the static magnetic field and the vacuum equation. The logic is the same: **a field equation whose divergence is not zero cannot be a curl equation.**
 
-**Argument C (symmetry, Griffiths §7.3.2).** "A changing magnetic field induces an electric field" (Faraday) deserves the converse "a changing electric field induces a magnetic field". Griffiths warns (footnote 21) that "induces" is slippery: charges and currents are the ultimate sources, and $\partial_t\mathbf E$ merely delivers their news.
+**Argument C (symmetry, Griffiths §7.3.2).** "A changing magnetic field induces an electric field" (Faraday) deserves the converse "a changing electric field induces a magnetic field".
+
+Griffiths warns (footnote 21) that "induces" is slippery: charges and currents are the ultimate sources, and $\partial_t\mathbf E$ merely delivers their news.
 
 > [!example] Worked example 1: the charging capacitor ($R=5$ cm plates, $d=2$ mm, wire current $I=2$ A)
 > - Between plates close together $E=Q/(\epsilon_0\pi R^2)$ and (Griffiths) $\partial_tE=I/(\epsilon_0\pi R^2)=2.876\times10^{13}$ V m⁻¹ s⁻¹.
@@ -141,7 +149,9 @@ $$\oint\mathbf E\!\cdot\!\mathrm d\mathbf l=-\int\frac{\partial\mathbf B}{\parti
 
 reducing to $\oint\mathbf E\!\cdot\!\mathrm d\mathbf l=0$ in the static case. That the *same* formula (3.1) describes both mechanisms is, in Griffiths's words, a "peculiar accident" of classical electrodynamics, the observation that led Einstein to special relativity (ED11).
 
-**Lenz's law** ("nature abhors a change in flux"): the induced current flows so that its flux opposes the *change* of flux, not the flux itself. Griffiths Example 7.5 (a cylindrical magnet through a ring) gives two emf spikes of opposite sign; Example 7.6 (the jumping ring) explains the ring jumping because the induced current is opposite to the coil's, and opposite currents repel.
+**Lenz's law** ("nature abhors a change in flux"): the induced current flows so that its flux opposes the *change* of flux, not the flux itself.
+
+Griffiths Example 7.5 (a cylindrical magnet through a ring) gives two emf spikes of opposite sign; Example 7.6 (the jumping ring) explains the ring jumping because the induced current is opposite to the coil's, and opposite currents repel.
 
 > [!example] Worked example 4 (Griffiths Problem 7.12 setting): loop inside an AC solenoid
 > - A long solenoid of radius $a$ has $\mathbf B=B_0\cos\omega t\,\hat{\mathbf z}$ inside.
@@ -154,7 +164,9 @@ Griffiths §7.3.3 collects them, first in the traditional form (7.40) and then, 
 
 $$\boxed{\;\nabla\!\cdot\!\mathbf E=\frac{\rho}{\epsilon_0},\quad\nabla\!\times\!\mathbf E+\frac{\partial\mathbf B}{\partial t}=0,\quad\nabla\!\cdot\!\mathbf B=0,\quad\nabla\!\times\!\mathbf B-\mu_0\epsilon_0\frac{\partial\mathbf E}{\partial t}=\mu_0\mathbf J\;}$$
 
-together with the Lorentz force $\mathbf F=q(\mathbf E+\mathbf v\times\mathbf B)$ (Griffiths (7.41)), which "summarize the entire theoretical content of classical electrodynamics" (apart from matter). Griffiths footnote 23 reminds us that, like any differential equations, they need **boundary conditions**, which are so often obvious ($\mathbf E,\mathbf B\to0$ far from a localized source) that one forgets their role.
+together with the Lorentz force $\mathbf F=q(\mathbf E+\mathbf v\times\mathbf B)$ (Griffiths (7.41)), which "summarize the entire theoretical content of classical electrodynamics" (apart from matter).
+
+Griffiths footnote 23 reminds us that, like any differential equations, they need **boundary conditions**, which are so often obvious ($\mathbf E,\mathbf B\to0$ far from a localized source) that one forgets their role.
 
 **Integral form** (Gauss and Stokes, fixed $V$ and $S$): for a closed surface $\partial V$ and a loop $\partial S$,
 
@@ -196,7 +208,16 @@ which defines $\mathbf D=\epsilon_0\mathbf E+\mathbf P-\nabla\!\cdot\!Q'+\cdots$
 >
 > $$\mathbf J_p=\frac{\partial\mathbf P}{\partial t}\quad(7.49).$$
 >
-> **2.** Check: $\nabla\!\cdot\!\mathbf J_p=\partial_t(\nabla\!\cdot\!\mathbf P)=-\partial_t\rho_b$, so $\mathbf J_p$ is *essential* to the conservation of bound charge. (A changing magnetization needs no analogous term.) Hence
+> **2.** Check:
+>
+> $$
+> \begin{aligned}
+> \nabla\!\cdot\!\mathbf J_p&=\partial_t(\nabla\!\cdot\!\mathbf P)\\
+> &=-\partial_t\rho_b
+> \end{aligned},
+> $$
+>
+> so $\mathbf J_p$ is *essential* to the conservation of bound charge. (A changing magnetization needs no analogous term.) Hence
 >
 > $$\rho=\rho_f-\nabla\!\cdot\!\mathbf P,\qquad\mathbf J=\mathbf J_f+\nabla\times\mathbf M+\frac{\partial\mathbf P}{\partial t}.$$
 >
@@ -204,7 +225,9 @@ which defines $\mathbf D=\epsilon_0\mathbf E+\mathbf P-\nabla\!\cdot\!Q'+\cdots$
 >
 > $$\boxed{\;\nabla\!\cdot\!\mathbf D=\rho_f,\quad\nabla\!\times\!\mathbf E=-\partial_t\mathbf B,\quad\nabla\!\cdot\!\mathbf B=0,\quad\nabla\!\times\!\mathbf H=\mathbf J_f+\partial_t\mathbf D\;}\tag{5.1}$$
 >
-> **4.** Griffiths cautions that (5.1) are "in no way more general" than the vacuum form (7.40): they are only a convenient split into free and non-free parts, with the disadvantage of hybrid notation, so they must be supplemented by **constitutive relations**. For linear media, $\mathbf P=\epsilon_0\chi_e\mathbf E$ and $\mathbf M=\chi_m\mathbf H$, so
+> **4.** Griffiths cautions that (5.1) are "in no way more general" than the vacuum form (7.40): they are only a convenient split into free and non-free parts, with the disadvantage of hybrid notation, so they must be supplemented by **constitutive relations**.
+>
+> For linear media, $\mathbf P=\epsilon_0\chi_e\mathbf E$ and $\mathbf M=\chi_m\mathbf H$, so
 >
 > $$\mathbf D=\epsilon\mathbf E,\quad\epsilon=\epsilon_0(1+\chi_e),\qquad\mathbf B=\mu\mathbf H,\quad\mu=\mu_0(1+\chi_m),$$
 >
@@ -270,7 +293,9 @@ $$\boxed{(\mathbf D_2-\mathbf D_1)\!\cdot\!\hat{\mathbf n}=\sigma_f,\quad(\mathb
 >
 > $$\nabla\!\cdot\!\mathbf E=\frac{\rho_e}{\epsilon_0},\quad\nabla\!\cdot\!\mathbf B=\mu_0\rho_m,\quad\nabla\!\times\!\mathbf E=-\mu_0\mathbf J_m-\frac{\partial\mathbf B}{\partial t},\quad\nabla\!\times\!\mathbf B=\mu_0\mathbf J_e+\mu_0\epsilon_0\frac{\partial\mathbf E}{\partial t},$$
 >
-> with both charges conserved: $\nabla\!\cdot\!\mathbf J_m=-\partial_t\rho_m$ (from the divergence of the Faraday equation). No monopole has been found in spite of a diligent search; Griffiths remarks that in quantum electrodynamics it is "a more than merely aesthetic shame" that magnetic charge seems not to exist, because Dirac showed that a single monopole would explain why electric charge is quantized.
+> with both charges conserved: $\nabla\!\cdot\!\mathbf J_m=-\partial_t\rho_m$ (from the divergence of the Faraday equation).
+>
+> No monopole has been found in spite of a diligent search; Griffiths remarks that in quantum electrodynamics it is "a more than merely aesthetic shame" that magnetic charge seems not to exist, because Dirac showed that a single monopole would explain why electric charge is quantized.
 >
 > **2.** Jackson §6.11 sharpens the question.
 >
@@ -382,7 +407,9 @@ flowchart TD
 
 > [!question]- P12. Perfect-conductor boundary
 > Show that at the surface of a perfect conductor $\mathbf B$ is tangential and $\mathbf E$ normal.
-> **Solution.** Inside, $\mathbf E=0$ and the oscillating part of $\mathbf B$ is $0$. Then $\hat{\mathbf n}\times\Delta\mathbf E=0\Rightarrow\hat{\mathbf n}\times\mathbf E_{\mathrm{out}}=0$ and $\Delta B_n=0\Rightarrow B_{n,\mathrm{out}}=0$, with $\sigma_f=\epsilon_0E_n$ and $\mathbf K_f=\hat{\mathbf n}\times\mathbf B_{\mathrm{out}}/\mu_0$.
+> **Solution.** Inside, $\mathbf E=0$ and the oscillating part of $\mathbf B$ is $0$.
+>
+> Then $\hat{\mathbf n}\times\Delta\mathbf E=0\Rightarrow\hat{\mathbf n}\times\mathbf E_{\mathrm{out}}=0$ and $\Delta B_n=0\Rightarrow B_{n,\mathrm{out}}=0$, with $\sigma_f=\epsilon_0E_n$ and $\mathbf K_f=\hat{\mathbf n}\times\mathbf B_{\mathrm{out}}/\mu_0$.
 
 > [!question]- P13. Constraints are preserved
 > Show $\nabla\!\cdot\!\mathbf B=0$ at $t=0$ implies it for all $t$, and Gauss's law is preserved given continuity.
@@ -390,7 +417,9 @@ flowchart TD
 
 > [!question]- P14. Duality of the free-space equations
 > Show that under $\mathbf E\to\mathbf B$, $\mathbf B\to-\mu_0\epsilon_0\mathbf E$ the equation $\nabla\times\mathbf E=-\partial_t\mathbf B$ becomes $\nabla\times\mathbf B=\mu_0\epsilon_0\partial_t\mathbf E$.
-> **Solution.** Substituting: $\nabla\times\mathbf B=-\partial_t(-\mu_0\epsilon_0\mathbf E)=\mu_0\epsilon_0\partial_t\mathbf E$ ✓. Likewise $\nabla\!\cdot\!\mathbf E=0\to\nabla\!\cdot\!\mathbf B=0$, and $\nabla\times\mathbf B=\mu_0\epsilon_0\partial_t\mathbf E\to-\mu_0\epsilon_0\nabla\times\mathbf E=\mu_0\epsilon_0\partial_t\mathbf B$, which is Faraday's law ✓.
+> **Solution.** Substituting: $\nabla\times\mathbf B=-\partial_t(-\mu_0\epsilon_0\mathbf E)=\mu_0\epsilon_0\partial_t\mathbf E$ ✓.
+>
+> Likewise $\nabla\!\cdot\!\mathbf E=0\to\nabla\!\cdot\!\mathbf B=0$, and $\nabla\times\mathbf B=\mu_0\epsilon_0\partial_t\mathbf E\to-\mu_0\epsilon_0\nabla\times\mathbf E=\mu_0\epsilon_0\partial_t\mathbf B$, which is Faraday's law ✓.
 
 > [!question]- P15. Relaxation of free charge
 > In an Ohmic medium ($\mathbf J=\sigma\mathbf E$, permittivity $\epsilon$) show $\rho(t)=\rho_0e^{-t/\tau}$ with $\tau=\epsilon/\sigma$, and evaluate $\tau$ for copper and sea water.

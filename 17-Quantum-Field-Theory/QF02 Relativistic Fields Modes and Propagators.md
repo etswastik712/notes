@@ -42,7 +42,13 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder §2.2–2.4; Schwartz ch. 3; Avtar Fourier transforms and Green functions*
 
-The string singles out its rest frame. Build the simplest relativistic field by taking a scalar field, whose value at the same event is independent of the coordinates: $\phi'(x')=\phi(x)$. For this vault's flat-spacetime QFT use $\eta=\operatorname{diag}(1,-1,-1,-1)$, $x^0=t$ and $\hbar=c=1$. The quantity $\partial_\mu\phi\,\partial^\mu\phi=\dot\phi^2-|\nabla\phi|^2$ is invariant because a Lorentz transformation preserves $\eta$. The integration measure $d^4x$ is invariant under proper Lorentz transformations. A simple action is
+The string singles out its rest frame. Build the simplest relativistic field by taking a scalar field, whose value at the same event is independent of the coordinates: $\phi'(x')=\phi(x)$.
+
+For this vault's flat-spacetime QFT use $\eta=\operatorname{diag}(1,-1,-1,-1)$, $x^0=t$ and $\hbar=c=1$.
+
+The quantity $\partial_\mu\phi\,\partial^\mu\phi=\dot\phi^2-|\nabla\phi|^2$ is invariant because a Lorentz transformation preserves $\eta$.
+
+The integration measure $d^4x$ is invariant under proper Lorentz transformations. A simple action is
 $$
 S=\int d^4x\,\left(\tfrac12\partial_\mu\phi\,\partial^\mu\phi-\tfrac12m^2\phi^2+J\phi\right).
 $$
@@ -248,7 +254,13 @@ $$
 >
 > **1. Resolve a point impulse into modes.**
 >
-> Pick the event where the detector switches on at $t=0$, $\mathbf x=0$. The Green function is the field of a unit impulse there. Integrating its wave equation across $t=0$ gives initial velocity $\delta^3(\mathbf x)$ and initial displacement zero. For each spatial momentum $k=|\mathbf k|$ the massless mode is consequently $\sin(kt)/k$ for $t>0$. All wavevectors occur because a point has no preferred spatial scale. To invert the transform choose the polar axis along $\mathbf x$. The angular integral is $2\pi\int_{-1}^1 e^{ikr u}du=4\pi\sin(kr)/(kr)$, where $r=|\mathbf x|$. Thus
+> Pick the event where the detector switches on at $t=0$, $\mathbf x=0$. The Green function is the field of a unit impulse there.
+>
+> Integrating its wave equation across $t=0$ gives initial velocity $\delta^3(\mathbf x)$ and initial displacement zero. For each spatial momentum $k=|\mathbf k|$ the massless mode is consequently $\sin(kt)/k$ for $t>0$.
+>
+> All wavevectors occur because a point has no preferred spatial scale. To invert the transform choose the polar axis along $\mathbf x$.
+>
+> The angular integral is $2\pi\int_{-1}^1 e^{ikr u}du=4\pi\sin(kr)/(kr)$, where $r=|\mathbf x|$. Thus
 > $$
 > G_R(t,r)=\frac{\theta(t)}{2\pi^2r}\int_0^\infty \sin(kr)\sin(kt)\,dk .
 > $$

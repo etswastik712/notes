@@ -18,7 +18,7 @@ tags: []   # add: subject/<x>, type/<y>, taught | extra/book | extra/beyond, src
 > Explain the idea in a familiar case.
 
 > [!derivation] Reasoning
-> Work the essential steps if this card states a consequence. A pure definition can use an example and a non-example instead.
+> For a consequence, show the starting equation and each change that produces the result. Put the justification next to the equality or implication it licenses. For a definition, give a concrete example and a near miss that distinguishes it from a neighbouring concept.
 
 ## Equation, units, numbers
 

@@ -92,7 +92,9 @@ $$p=\rho R T,\qquad pV=mRT,\qquad p\alpha=RT\quad(\alpha=1/\rho).\tag{CL5.1}$$
 ($n_0$ is the number density, molecules per m³; $M$ in kg mol⁻¹.) The molecular form is the most fundamental; multiply by $N_A$ to get moles, by the mass of a molecule to get mass. The link to Argha's slide: $\rho=n_0m$, so $p=n_0k_BT=\rho k_BT/m$ and the specific constant is $R=k_B/m$.
 
 > [!extra-beyond]- 🔵 Extra (beyond): why $p=n_0k_BT$ (kinetic derivation)
-> The slides and notes take the gas law as an empirical input. Here is the molecular argument. Take molecules of mass $m$, number density $n_0$, velocities $\mathbf v$. In time $\mathrm dt$ the molecules that hit a wall patch of area $A$ with $v_x>0$ are those in a slab of volume $Av_x\mathrm dt$ (half of them have $v_x>0$). Each rebounds with momentum change $2mv_x$:
+> The slides and notes take the gas law as an empirical input. Here is the molecular argument. Take molecules of mass $m$, number density $n_0$, velocities $\mathbf v$.
+>
+> In time $\mathrm dt$ the molecules that hit a wall patch of area $A$ with $v_x>0$ are those in a slab of volume $Av_x\mathrm dt$ (half of them have $v_x>0$). Each rebounds with momentum change $2mv_x$:
 > $$
 > \begin{aligned}
 > p&=\frac{F}{A}\\
@@ -193,7 +195,13 @@ $$\boxed{T_v\equiv\frac{T}{1-\dfrac ep(1-\varepsilon)}}\tag{CL5.5}$$
 > [!derivation]- Derivation · 🔵 The exact form in terms of specific humidity $q$
 > Specific humidity is $q=\rho_v'/\rho$ (mass of vapour per mass of moist air). Using $\rho_v'=e/(R_vT)$ and the density above,
 > $$q=\frac{\varepsilon e}{p-(1-\varepsilon)e}\quad\Longleftrightarrow\quad\frac ep=\frac{q}{\varepsilon+(1-\varepsilon)q}.$$
-> Substituting in (CL5.5): $1-\dfrac ep(1-\varepsilon)=\dfrac{\varepsilon}{\varepsilon+(1-\varepsilon)q}$, hence
+> Substituting in (CL5.5):
+>
+> $$
+> 1-\dfrac ep(1-\varepsilon)=\dfrac{\varepsilon}{\varepsilon+(1-\varepsilon)q},
+> $$
+>
+> hence
 > $$\boxed{T_v=T\Big[1+\frac{1-\varepsilon}{\varepsilon}\,q\Big]=T\,(1+0.608\,q)}\qquad(\text{exact; }(1-\varepsilon)/\varepsilon=0.608).$$
 > The moist gas constant is $R_m=R_d(1+0.608\,q)$, which exceeds $R_d$ because the mixture is lighter. Numerical check at 25 °C, RH 60 %, 1000 hPa: $e=19.0$ hPa ⇒ (CL5.5) gives $T_v=300.31$ K, and $q=11.9$ g kg⁻¹ in the $q$-form gives 300.31 K ✓.
 
@@ -276,7 +284,9 @@ $e_s$ rises about **7 % per kelvin**, a consequence of the Clausius–Clapeyron 
 | $q_s$ at 1000 hPa (g kg⁻¹) | 0.8 | 3.8 | 7.7 | 14.7 | 26.8 |
 
 > [!example] Worked example: dew point
-> Air at 25 °C, 1000 hPa, RH 60 %: $e=0.6\times31.67=19.0$ hPa; $w=0.622\times19.0/(1000-19.0)=12.0$ g kg⁻¹; $q=11.9$ g kg⁻¹. Dew point: invert Bolton: $T_d=243.5\ln(e/6.112)/[17.67-\ln(e/6.112)]=16.7$ °C. Cool the air to 16.7 °C and it is saturated: dew or cloud forms. (Indian monsoon air with dew point ≥ 24 °C holds ≥ 19 g kg⁻¹.)
+> Air at 25 °C, 1000 hPa, RH 60 %: $e=0.6\times31.67=19.0$ hPa; $w=0.622\times19.0/(1000-19.0)=12.0$ g kg⁻¹; $q=11.9$ g kg⁻¹.
+>
+> Dew point: invert Bolton: $T_d=243.5\ln(e/6.112)/[17.67-\ln(e/6.112)]=16.7$ °C. Cool the air to 16.7 °C and it is saturated: dew or cloud forms. (Indian monsoon air with dew point ≥ 24 °C holds ≥ 19 g kg⁻¹.)
 
 > [!intuition] Air as a sponge that gets bigger when warm
 > - A cold sponge holds little water, a warm one much more: $e_s$ roughly doubles every 10 K. RH is "how full the sponge is".
@@ -318,7 +328,9 @@ $e_s$ rises about **7 % per kelvin**, a consequence of the Clausius–Clapeyron 
 > **Other subjects:** [[Thermodynamics and Statistical Mechanics - Course Map]] (kinetic theory, equations of state) · [[Quantum Mechanics - Course Map]] and [[Group Theory - Course Map]] (why triatomics absorb) · [[Probability - Course Map]] (the Maxwell–Boltzmann speed distribution behind the kinetic derivation)
 
 > [!connection] Statistical mechanics
-> The kinetic derivation of $p=n_0k_BT$ is the simplest piece of statistical mechanics: macroscopic $p$ and $T$ as averages over a huge number of molecules. The distribution of molecular speeds (Maxwell–Boltzmann) and the equipartition theorem belong to [[Thermodynamics and Statistical Mechanics - Course Map]] and [[Probability - Course Map]].
+> The kinetic derivation of $p=n_0k_BT$ is the simplest piece of statistical mechanics: macroscopic $p$ and $T$ as averages over a huge number of molecules.
+>
+> The distribution of molecular speeds (Maxwell–Boltzmann) and the equipartition theorem belong to [[Thermodynamics and Statistical Mechanics - Course Map]] and [[Probability - Course Map]].
 
 ## Summary
 > [!summary] Cheat-sheet

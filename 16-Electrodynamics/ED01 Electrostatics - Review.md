@@ -20,7 +20,9 @@ tags: [subject/electrodynamics, type/chapter, taught, extra/book, extra/beyond, 
 > [!warning] Source status (every citation below was read in this session)
 > Overview item *"review of electro- and magnetostatics"* (PH3114 outline; the stated prerequisite is Griffiths Chapters 1-6, so ED01-ED02 are **deliberately short reviews** that fix the statements and the numbers used in ED03-ED11). **Griffiths and Jackson carry equal weight.**
 >
-> **Read directly (Griffiths, printed pp., pdf = printed + 19):** §2.2.2 (divergence of $\mathbf E$) and §2.2.4 (curl) pp. 71, 77-78; §2.3 (potential, Poisson's equation, boundary conditions) pp. 78-90; §2.4 (work and energy, Example 2.9, the comments on self-energy) pp. 91-97; §2.5.3 (surface charge, force on a conductor) pp. 103-104; §3.1.5-3.1.6 (uniqueness theorems) pp. 119-122; §3.2.1-3.2.2 (the classic image problem) pp. 124-126; §3.3.1 (the start of separation of variables) pp. 131-133 and the spherical-coordinate general solution (3.53)-(3.69) pp. 141-146 (equation numbers and the lines around them); §3.4.1-3.4.2 (multipole expansion, dipole term) pp. 151-155; §4.2-4.4 (bound charges, $\mathbf D$, linear dielectrics, boundary conditions, Examples 4.7-4.8, energy) pp. 173-198 (key passages). **Jackson (Ch. 1-4 are SI, running headers "-SI"; printed pp., pdf = printed + 26):** §1.3-1.5 pp. 27-30; §1.8-1.10 (Green's identities, uniqueness, Green functions) pp. 36-40; §1.11 pp. 40-41; §2.1-2.2 pp. 57-59; §4.1 pp. 145-147; §4.3-4.4 pp. 151-159.
+> **Read directly (Griffiths, printed pp., pdf = printed + 19):** §2.2.2 (divergence of $\mathbf E$) and §2.2.4 (curl) pp. 71, 77-78; §2.3 (potential, Poisson's equation, boundary conditions) pp. 78-90; §2.4 (work and energy, Example 2.9, the comments on self-energy) pp. 91-97; §2.5.3 (surface charge, force on a conductor) pp. 103-104; §3.1.5-3.1.6 (uniqueness theorems) pp. 119-122; §3.2.1-3.2.2 (the classic image problem) pp. 124-126; §3.3.1 (the start of separation of variables) pp. 131-133 and the spherical-coordinate general solution (3.53)-(3.69) pp. 141-146 (equation numbers and the lines around them); §3.4.1-3.4.2 (multipole expansion, dipole term) pp. 151-155; §4.2-4.4 (bound charges, $\mathbf D$, linear dielectrics, boundary conditions, Examples 4.7-4.8, energy) pp. 173-198 (key passages).
+>
+> **Jackson (Ch. 1-4 are SI, running headers "-SI"; printed pp., pdf = printed + 26):** §1.3-1.5 pp. 27-30; §1.8-1.10 (Green's identities, uniqueness, Green functions) pp. 36-40; §1.11 pp. 40-41; §2.1-2.2 pp. 57-59; §4.1 pp. 145-147; §4.3-4.4 pp. 151-159.
 >
 > - **Not cited because not read:** Griffiths §2.1, §2.5 apart from §2.5.3, §3.1.1-3.1.4, §3.3 beyond the passages above, §3.4.3-3.4.4, §4.1; Jackson §1.1-1.2, §1.6-1.7, §1.12-1.13, §2.3-2.12, Ch. 3, §4.2, §4.5-4.7.
 > - Jackson's equations that are garbled in my text copy ((4.9), (4.45), (4.54), (4.56)) are described, not quoted.
@@ -63,7 +65,9 @@ flowchart LR
 - Griffiths gets the same result in a second way: from $\mathbf E(\mathbf r)=\frac1{4\pi\epsilon_0}\int\frac{\hat{\boldsymbol{\mathfrak r}}}{\mathfrak r^2}\rho\,d\tau'$ (2.15) and $\nabla\cdot(\hat{\boldsymbol{\mathfrak r}}/\mathfrak r^2)=4\pi\delta^3(\boldsymbol{\mathfrak r})$ (Eq. 1.100) he finds $\nabla\cdot\mathbf E=\rho/\epsilon_0$ (2.16), the differential form (2.14), and reverses the argument for the integral form (2.13).
 - Example 2.3 (charge $q$ in a uniform ball): outside, "the field is exactly the same as it would have been if all the charge had been concentrated at the center"; Gauss's law is always true, but only useful when symmetry lets you pull $|\mathbf E|$ out of the integral.
 
-**Curl.** For a point charge $\int_a^b\mathbf E\cdot d\mathbf l=\frac q{4\pi\epsilon_0}\left(\frac1{r_a}-\frac1{r_b}\right)$ (2.18) depends only on the end points, so $\oint\mathbf E\cdot d\mathbf l=0$ (2.19) and $\nabla\times\mathbf E=0$ (2.20); superposition extends it to any static distribution. Jackson (1.14)-(1.15): $\nabla\times\mathbf E=0$ follows because $(\mathbf x-\mathbf x')/|\mathbf x-\mathbf x'|^3=-\nabla(1/|\mathbf x-\mathbf x'|)$, and it uses only that the force is **central** and depends on relative distances (not the inverse-square law itself).
+**Curl.** For a point charge $\int_a^b\mathbf E\cdot d\mathbf l=\frac q{4\pi\epsilon_0}\left(\frac1{r_a}-\frac1{r_b}\right)$ (2.18) depends only on the end points, so $\oint\mathbf E\cdot d\mathbf l=0$ (2.19) and $\nabla\times\mathbf E=0$ (2.20); superposition extends it to any static distribution.
+
+Jackson (1.14)-(1.15): $\nabla\times\mathbf E=0$ follows because $(\mathbf x-\mathbf x')/|\mathbf x-\mathbf x'|^3=-\nabla(1/|\mathbf x-\mathbf x'|)$, and it uses only that the force is **central** and depends on relative distances (not the inverse-square law itself).
 
 - **Potential.** Because the line integral is path-independent one defines (Griffiths 2.21) $V(\mathbf r)=-\int_O^{\mathbf r}\mathbf E\cdot d\mathbf l$ with a reference point $O$, equivalently $\mathbf E=-\nabla V$ (Jackson 1.16, with $\Phi$ for $V$), $V(\mathbf r)=\frac1{4\pi\epsilon_0}\int\frac{\rho(\mathbf r')}{\mathfrak r}d\tau'$ (Griffiths 2.29, Jackson 1.17), arbitrary up to a constant.
 - The work done by the field on a test charge moved from $A$ to $B$ is $q(\Phi_B-\Phi_A)$ (Jackson 1.18)-(1.19, with the sign convention that the work is done *against* the field).
@@ -102,7 +106,9 @@ $$W=\frac12\sum_i q_iV(\mathbf r_i)\ \ (2.42),\qquad W=\frac12\int\rho V\,d\tau\
 (Jackson (1.51)-(1.53): the $i=j$ "infinite self-energy terms" omitted for point charges). The step from (2.43) to (2.45) uses $\rho=\epsilon_0\nabla\cdot\mathbf E$ and integration by parts, $W=\frac{\epsilon_0}2\left[\int(-\mathbf E\cdot\nabla V)d\tau+\oint V\mathbf E\cdot d\mathbf a\right]$ (2.44), valid for any volume enclosing the charge: enlarging it increases the volume integral and decreases the surface integral by the same amount, and over all space the surface term vanishes. The energy density is $\frac{\epsilon_0}2E^2$ (2.46); for two sources $W=W_1+W_2+\epsilon_0\int\mathbf E_1\cdot\mathbf E_2d\tau$ (2.47), **the cross term shows that energy does not obey superposition**.
 
 > [!definition] Definition
-> **The "inconsistency" (Griffiths §2.4.4).** (2.45) is always positive but (2.42) can be negative: for two opposite charges at distance $r$, $-q^2/4\pi\epsilon_0r$. Both are right but answer different questions: (2.42) leaves out the work needed to make the point charges themselves, since (2.45) shows that the energy of a point charge is infinite ($\propto\int dr/r^2$ from 0). "The infinite energy of a point charge is a recurring source of embarrassment for electromagnetic theory, afflicting the quantum version as well as the classical" (Griffiths defers it to his Chapter 11).
+> **The "inconsistency" (Griffiths §2.4.4).** (2.45) is always positive but (2.42) can be negative: for two opposite charges at distance $r$, $-q^2/4\pi\epsilon_0r$.
+>
+> Both are right but answer different questions: (2.42) leaves out the work needed to make the point charges themselves, since (2.45) shows that the energy of a point charge is infinite ($\propto\int dr/r^2$ from 0). "The infinite energy of a point charge is a recurring source of embarrassment for electromagnetic theory, afflicting the quantum version as well as the classical" (Griffiths defers it to his Chapter 11).
 
 > [!example] Worked example 2: three energies of one ball (🔵)
 > - Uniform ball, $q=1$ nC, $R=10$ cm (`ed01_numbers.py` §2): $V(r)=\frac{q}{8\pi\epsilon_0R}(3-r^2/R^2)$ inside. (i) $\frac12\int\rho V\,d\tau=5.392531\times10^{-8}$ J; (ii) $\frac{\epsilon_0}2\int E^2d\tau$ over all space $=5.392531\times10^{-8}$ J; (iii) assembling the ball layer by layer ("snowball", Griffiths Problem 2.35) $=5.392531\times10^{-8}$ J, all equal to $\frac{3q^2}{20\pi\epsilon_0R}$.
@@ -149,7 +155,13 @@ $G_D$ is symmetric (the physical interchangeability of source and observation po
 > **1.** **Images.** Griffiths' classic problem: a charge $q$ at height $d$ above an infinite grounded plane.
 >
 > - Conditions: $V=0$ at $z=0$, $V\to0$ far away.
-> - The uniqueness corollary says that any function that satisfies them and solves Poisson's equation with the single charge in $z>0$ is *the* answer; the potential of $+q$ at $(0,0,d)$ and $-q$ at $(0,0,-d)$ does (3.9), $V=\frac1{4\pi\epsilon_0}\left[\frac q{\sqrt{x^2+y^2+(z-d)^2}}-\frac q{\sqrt{x^2+y^2+(z+d)^2}}\right]$, "the lower region is completely different, but who cares?" The induced charge $\sigma=-\epsilon_0\partial V/\partial z=-\dfrac{qd}{2\pi(x^2+y^2+d^2)^{3/2}}$ (3.10) integrates to $-q$ (3.11), and the force on $q$ equals the force from the image, $\mathbf F=-\frac1{4\pi\epsilon_0}\frac{q^2}{(2d)^2}\hat{\mathbf z}$ (3.12).
+> - The uniqueness corollary says that any function that satisfies them and solves Poisson's equation with the single charge in $z>0$ is *the* answer; the potential of $+q$ at $(0,0,d)$ and $-q$ at $(0,0,-d)$ does (3.9),
+>
+>   $$
+>   V=\frac1{4\pi\epsilon_0}\left[\frac q{\sqrt{x^2+y^2+(z-d)^2}}-\frac q{\sqrt{x^2+y^2+(z+d)^2}}\right],
+>   $$
+>
+>   "the lower region is completely different, but who cares?" The induced charge $\sigma=-\epsilon_0\partial V/\partial z=-\dfrac{qd}{2\pi(x^2+y^2+d^2)^{3/2}}$ (3.10) integrates to $-q$ (3.11), and the force on $q$ equals the force from the image, $\mathbf F=-\frac1{4\pi\epsilon_0}\frac{q^2}{(2d)^2}\hat{\mathbf z}$ (3.12).
 > - Jackson §2.2: a grounded sphere of radius $a$ and a charge $q$ at distance $y$ from the centre: one image on the same ray, $q'=-\frac ayq$ at $y'=\frac{a^2}y$ (2.4), chosen so that $\Phi(|\mathbf x|=a)=0$ for all $\mathbf n\cdot\mathbf n'$ (2.1)-(2.3); "the image charges must be external to the volume of interest" because their potentials must satisfy Laplace's equation inside it.
 >
 > **2.** **Separation of variables** (Griffiths Example 3.3 and §3.3.2).
@@ -162,7 +174,9 @@ $G_D$ is symmetric (the physical interchangeability of source and observation po
 > with $P_l(1)=1$ (3.63) and Rodrigues' formula (3.62) (the second form of (3.69), "$A_l=\frac{2l+1}{2R^l}\int\dots$", is the standard projection by orthogonality of the $P_l$; Griffiths' printed form (3.69) was partly garbled in my copy and I re-derived it).
 
 > [!example] Worked example 4: images for a plane and a sphere (🔵)
-> Plane, $q=1$ nC, $d=5$ cm (`ed01_numbers.py` §3): $\sigma(0)=-6.366198\times10^{-8}$ C/m²; $\int\sigma\,da=-1.0000\times10^{-9}$ C; force $-8.987552\times10^{-7}$ N (attractive); $V=0$ on $z=0$ exactly; $E_z(0,0,0^+)=-7190.04$ V/m $=\sigma/\epsilon_0$ (the field points into the conductor). Grounded sphere $a=10$ cm with the charge at $y=25$ cm: $q'=-0.4$ nC at $y'=4$ cm; $|V|\le7\times10^{-15}$ V at six random surface points (scale $kq/a=89.9$ V); $\int\epsilon_0E_r\,da=-4.000000\times10^{-10}$ C $=q'$; force $-8.15197\times10^{-8}$ N (attractive); as $y\to\infty$, $q'\to0$ like $a/y$.
+> Plane, $q=1$ nC, $d=5$ cm (`ed01_numbers.py` §3): $\sigma(0)=-6.366198\times10^{-8}$ C/m²; $\int\sigma\,da=-1.0000\times10^{-9}$ C; force $-8.987552\times10^{-7}$ N (attractive); $V=0$ on $z=0$ exactly; $E_z(0,0,0^+)=-7190.04$ V/m $=\sigma/\epsilon_0$ (the field points into the conductor).
+>
+> Grounded sphere $a=10$ cm with the charge at $y=25$ cm: $q'=-0.4$ nC at $y'=4$ cm; $|V|\le7\times10^{-15}$ V at six random surface points (scale $kq/a=89.9$ V); $\int\epsilon_0E_r\,da=-4.000000\times10^{-10}$ C $=q'$; force $-8.15197\times10^{-8}$ N (attractive); as $y\to\infty$, $q'\to0$ like $a/y$.
 
 ## 6. The multipole expansion (Griffiths §3.4, Jackson §4.1)
 <span class="scope-taught">taught</span>
@@ -221,7 +235,13 @@ $G_D$ is symmetric (the physical interchangeability of source and observation po
 > - Interface conditions in terms of $V$: $\epsilon_{\rm above}\frac{\partial V_{\rm above}}{\partial n}-\epsilon_{\rm below}\frac{\partial V_{\rm below}}{\partial n}=-\sigma_f$ (4.41), $V$ continuous (4.42).
 > - **Energy:** $W=\frac12\int\mathbf D\cdot\mathbf E\,d\tau$ (4.58) for linear media (it rederives from $\delta W=\int\delta\mathbf D\cdot\mathbf E\,d\tau$ (4.57)); Griffiths' (4.55) $\frac{\epsilon_0}2\int E^2$ is the vacuum case only.
 >
-> **6.** **Boundary-value problems.** *Sphere in a uniform field* (Griffiths Example 4.7, Jackson (4.48)-(4.58)): $V_{\rm in}=\sum A_lr^lP_l$, $V_{\rm out}=-E_0r\cos\theta+\sum B_lr^{-(l+1)}P_l$, with $V$ continuous and $\epsilon\,\partial_rV$ continuous at $r=R$ (no free surface charge) gives only $l=1$ and the field inside is **uniform**:
+> **6.** **Boundary-value problems.** *Sphere in a uniform field* (Griffiths Example 4.7, Jackson (4.48)-(4.58)): $V_{\rm in}=\sum A_lr^lP_l$,
+>
+> $$
+> V_{\rm out}=-E_0r\cos\theta+\sum B_lr^{-(l+1)}P_l,
+> $$
+>
+> with $V$ continuous and $\epsilon\,\partial_rV$ continuous at $r=R$ (no free surface charge) gives only $l=1$ and the field inside is **uniform**:
 >
 > $$\mathbf E_{\rm in}=\frac3{\epsilon_r+2}\mathbf E_0\ \ (4.49),$$
 >
@@ -300,7 +320,9 @@ flowchart TD
 > [!question]- P5. Charge above a plane
 > $q=1$ nC at $d=5$ cm above a grounded plane: $\sigma(0)$, the induced total charge, the force.
 >
-> **Solution.** $\sigma(0)=-\frac{q}{2\pi d^2}=-6.366\times10^{-8}$ C/m² (3.10); total $-q$ (3.11); force $-\frac{q^2}{16\pi\epsilon_0d^2}=-8.988\times10^{-7}$ N toward the plane (3.12). Check: the work done by the force while bringing $q$ in from infinity is $\int_d^\infty\frac{q^2}{16\pi\epsilon_0z^2}dz=\frac{q^2}{16\pi\epsilon_0d}$, so the energy of the system is $-\frac{q^2}{16\pi\epsilon_0d}$: half the pair energy $-\frac{q^2}{8\pi\epsilon_0d}$ of the real charges $q,-q$ at separation $2d$, because the field exists only in $z>0$.
+> **Solution.** $\sigma(0)=-\frac{q}{2\pi d^2}=-6.366\times10^{-8}$ C/m² (3.10); total $-q$ (3.11); force $-\frac{q^2}{16\pi\epsilon_0d^2}=-8.988\times10^{-7}$ N toward the plane (3.12).
+>
+> Check: the work done by the force while bringing $q$ in from infinity is $\int_d^\infty\frac{q^2}{16\pi\epsilon_0z^2}dz=\frac{q^2}{16\pi\epsilon_0d}$, so the energy of the system is $-\frac{q^2}{16\pi\epsilon_0d}$: half the pair energy $-\frac{q^2}{8\pi\epsilon_0d}$ of the real charges $q,-q$ at separation $2d$, because the field exists only in $z>0$.
 
 > [!question]- P6. Grounded sphere
 > $a=10$ cm, $q=1$ nC at $y=25$ cm. Image, induced charge, force.
@@ -325,7 +347,9 @@ flowchart TD
 > [!question]- P10. Linear quadrupole
 > Charges $+q,-2q,+q$ at $z=a,0,-a$. Show the potential on the $z$ axis is $\frac{2qa^2}{4\pi\epsilon_0z^3}[1+O(a^2/z^2)]$.
 >
-> **Solution.** $V=\frac{q}{4\pi\epsilon_0}\left[\frac1{z-a}+\frac1{z+a}-\frac2z\right]=\frac q{4\pi\epsilon_0z}\left[\frac{2}{1-a^2/z^2}-2\right]=\frac q{4\pi\epsilon_0z}\cdot2\frac{a^2/z^2}{1-a^2/z^2}$; the monopole and dipole vanish; the first correction is relative $a^2/z^2$ ($l=4$). Numbers: $6\times10^{-2}$ at $z/a=4$, $10^{-2}$ at 10.
+> **Solution.** $V=\frac{q}{4\pi\epsilon_0}\left[\frac1{z-a}+\frac1{z+a}-\frac2z\right]=\frac q{4\pi\epsilon_0z}\left[\frac{2}{1-a^2/z^2}-2\right]=\frac q{4\pi\epsilon_0z}\cdot2\frac{a^2/z^2}{1-a^2/z^2}$; the monopole and dipole vanish; the first correction is relative $a^2/z^2$ ($l=4$).
+>
+> Numbers: $6\times10^{-2}$ at $z/a=4$, $10^{-2}$ at 10.
 
 > [!question]- P11. Displacement of a line charge
 > A line charge $\lambda$ along a wire is surrounded by insulator out to radius $a$. Find $\mathbf D$ and $\mathbf E$ outside.
@@ -340,7 +364,9 @@ flowchart TD
 > [!question]- P13. Capacitor energy
 > A parallel-plate capacitor with $\epsilon_r=4$ is charged to $Q=1$ nC. Energy with and without the dielectric; what changes if it is held at fixed $V$?
 >
-> **Solution.** At fixed $Q$: $\frac{Q^2}{2C}$ with $C=\epsilon_rC_0$: $1.4118\times10^{-7}$ J against $5.647\times10^{-7}$ J in vacuum; $\frac12\int\mathbf D\cdot\mathbf E\,d\tau$ gives the same ($D=Q/A$ unchanged, $E=D/\epsilon$ smaller by $\epsilon_r$). At fixed $V$, $W=\frac12CV^2$ rises by $\epsilon_r$ (the battery supplies the extra free charge).
+> **Solution.** At fixed $Q$: $\frac{Q^2}{2C}$ with $C=\epsilon_rC_0$: $1.4118\times10^{-7}$ J against $5.647\times10^{-7}$ J in vacuum; $\frac12\int\mathbf D\cdot\mathbf E\,d\tau$ gives the same ($D=Q/A$ unchanged, $E=D/\epsilon$ smaller by $\epsilon_r$).
+>
+> At fixed $V$, $W=\frac12CV^2$ rises by $\epsilon_r$ (the battery supplies the extra free charge).
 
 > [!question]- P14. Dielectric half-space force
 > A charge above a dielectric slab with $\epsilon_r=4$: compare with a conductor.
@@ -350,7 +376,9 @@ flowchart TD
 > [!question]- P15. The Green function of a half-space
 > Write $G_D$ for $z>0$ with a grounded plane at $z=0$ and recover (3.9).
 >
-> **Solution.** $G_D(\mathbf x,\mathbf x')=\frac1{|\mathbf x-\mathbf x'|}-\frac1{|\mathbf x-\bar{\mathbf x}'|}$ with $\bar{\mathbf x}'$ the mirror image; here $F=-1/|\mathbf x-\bar{\mathbf x}'|$ is the potential of the charge outside the region, and $G_D=0$ for $\mathbf x'$ on $z=0$ (1.43). With $\Phi=0$ on the plane, (1.44) gives $\Phi(\mathbf x)=\frac1{4\pi\epsilon_0}\int\rho(\mathbf x')G_D\,d^3x'$, i.e. for a point charge exactly Griffiths' (3.9).
+> **Solution.** $G_D(\mathbf x,\mathbf x')=\frac1{|\mathbf x-\mathbf x'|}-\frac1{|\mathbf x-\bar{\mathbf x}'|}$ with $\bar{\mathbf x}'$ the mirror image; here $F=-1/|\mathbf x-\bar{\mathbf x}'|$ is the potential of the charge outside the region, and $G_D=0$ for $\mathbf x'$ on $z=0$ (1.43).
+>
+> With $\Phi=0$ on the plane, (1.44) gives $\Phi(\mathbf x)=\frac1{4\pi\epsilon_0}\int\rho(\mathbf x')G_D\,d^3x'$, i.e. for a point charge exactly Griffiths' (3.9).
 
 ## Zettel notes
 <!-- zettel:start -->

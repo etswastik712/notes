@@ -72,7 +72,13 @@ $$
 
 ### Connect the curvature equations to expanding rulers
 
-For the flat model in Cartesian comoving coordinates and $c=1$, $g_{ij}=a^2\delta_{ij}$. The nonzero time-dependent connection coefficients are $\Gamma^0_{ij}=a\dot a\delta_{ij}$ and $\Gamma^i_{0j}=H\delta^i_j$ together with the lower-index interchange. **Compute both contractions before forming the Einstein tensor.** In $R_{00}$, only the derivative of $\Gamma^i_{i0}=3H$ (summed) and the product of the two time–space connections survive. In $R_{ij}$ the spatial derivatives vanish by homogeneity:
+For the flat model in Cartesian comoving coordinates and $c=1$, $g_{ij}=a^2\delta_{ij}$.
+
+The nonzero time-dependent connection coefficients are $\Gamma^0_{ij}=a\dot a\delta_{ij}$ and $\Gamma^i_{0j}=H\delta^i_j$ together with the lower-index interchange.
+
+**Compute both contractions before forming the Einstein tensor.** In $R_{00}$, only the derivative of $\Gamma^i_{i0}=3H$ (summed) and the product of the two time–space connections survive.
+
+In $R_{ij}$ the spatial derivatives vanish by homogeneity:
 $$
 \begin{aligned}
 R_{00}&=-\partial_t(3H)-3H^2=-3(\dot H+H^2)=-3\ddot a/a,\\
@@ -96,7 +102,13 @@ $$
 > [!derivation] Derivation · Derive the redshift law for radiation density two ways
 > **1.** Energy conservation gives $\dot\epsilon+3H(\epsilon+p)=0$ with $c=1$.
 >
-> **2.** With $p=\epsilon/3$ it becomes $\dot\epsilon+4H\epsilon=0$, so $\epsilon\propto a^{-4}$. Independently, expanding volume lowers photon number density like $a^{-3}$, and redshift lowers energy per photon like $a^{-1}$.
+> **2.** With $p=\epsilon/3$ it becomes
+>
+> $$
+> \dot\epsilon+4H\epsilon=0,
+> $$
+>
+> so $\epsilon\propto a^{-4}$. Independently, expanding volume lowers photon number density like $a^{-3}$, and redshift lowers energy per photon like $a^{-1}$.
 >
 > **3.** Both calculations agree when photons remain freely propagating and their number is conserved.
 

@@ -20,7 +20,9 @@ tags: [subject/electrodynamics, type/chapter, taught, extra/book, extra/beyond, 
 > [!warning] Source status (every citation below was read in this session)
 > Overview item *"electromagnetic waves in vacuum and in matter"* (PH3114 outline; no lecture notes in the folder). **Griffiths and Jackson carry equal weight.**
 >
-> **Read directly:** Griffiths §9.3.1-9.3.3 (printed pp. 401-411: linear media, normal and oblique incidence, Fresnel's equations, Brewster's angle), §9.4.1-9.4.3 (pp. 412-423: conductors, reflection at a conducting surface, the Lorentz model, anomalous dispersion), with Problems 9.14, 9.19-9.22 as stated; Jackson §7.3 (pp. 302-306, kinematics and the two Fresnel cases), §7.4 (pp. 306-309, Brewster angle, total internal reflection, Goos-Hänchen), §7.5 (pp. 310-314: the absorption relations (7.54)-(7.55), low-frequency conductivity and the Drude model, the plasma frequency, liquid water). pdf = printed + 19 (Griffiths), + 26 (Jackson). **Not cited because not read:** the opening of Jackson §7.5 (the oscillator model equation (7.51)), Jackson §7.6 onward (Kramers-Kronig is deferred to EDX2), Griffiths Problems 9.17 and 9.26, Landau-Lifshitz Vol. 8 chapters on dispersion.
+> **Read directly:** Griffiths §9.3.1-9.3.3 (printed pp. 401-411: linear media, normal and oblique incidence, Fresnel's equations, Brewster's angle), §9.4.1-9.4.3 (pp. 412-423: conductors, reflection at a conducting surface, the Lorentz model, anomalous dispersion), with Problems 9.14, 9.19-9.22 as stated; Jackson §7.3 (pp. 302-306, kinematics and the two Fresnel cases), §7.4 (pp. 306-309, Brewster angle, total internal reflection, Goos-Hänchen), §7.5 (pp. 310-314: the absorption relations (7.54)-(7.55), low-frequency conductivity and the Drude model, the plasma frequency, liquid water). pdf = printed + 19 (Griffiths), + 26 (Jackson).
+>
+> **Not cited because not read:** the opening of Jackson §7.5 (the oscillator model equation (7.51)), Jackson §7.6 onward (Kramers-Kronig is deferred to EDX2), Griffiths Problems 9.17 and 9.26, Landau-Lifshitz Vol. 8 chapters on dispersion.
 
 > [!syllabus] Syllabus map
 > 🟢 **In course overview**: §1 propagation in linear media, §2 reflection and refraction, §3 waves in conductors, §4 dispersion and absorption.
@@ -61,7 +63,9 @@ flowchart LR
 >
 > $$v=\frac1{\sqrt{\epsilon\mu}}=\frac cn,\qquad n\equiv\sqrt{\frac{\epsilon\mu}{\epsilon_0\mu_0}}\simeq\sqrt{\epsilon_r}\quad(9.68)\text{-}(9.70),$$
 >
-> **2.** the same result as Jackson (7.4)-(7.5) $k=\omega\sqrt{\mu\epsilon}$. "All of our previous results carry over with the simple transcription $\epsilon_0\to\epsilon$, $\mu_0\to\mu$, and hence $c\to v$" (Griffiths): $u=\tfrac12(\epsilon E^2+B^2/\mu)$ (9.71), $\mathbf S=\mathbf E\times\mathbf B/\mu$ (9.72), $B_0=E_0/v$, and the intensity $I=\tfrac12\epsilon vE_0^2$ (9.73). Jackson's complex-amplitude form gives $\bar S=\tfrac12\sqrt{\epsilon/\mu}\,|\mathcal E_0|^2$ and $\bar u=\tfrac\epsilon2|\mathcal E_0|^2$ (7.13)-(7.14), the same.
+> **2.** the same result as Jackson (7.4)-(7.5) $k=\omega\sqrt{\mu\epsilon}$. "All of our previous results carry over with the simple transcription $\epsilon_0\to\epsilon$, $\mu_0\to\mu$, and hence $c\to v$" (Griffiths): $u=\tfrac12(\epsilon E^2+B^2/\mu)$ (9.71), $\mathbf S=\mathbf E\times\mathbf B/\mu$ (9.72), $B_0=E_0/v$, and the intensity $I=\tfrac12\epsilon vE_0^2$ (9.73).
+>
+> Jackson's complex-amplitude form gives $\bar S=\tfrac12\sqrt{\epsilon/\mu}\,|\mathcal E_0|^2$ and $\bar u=\tfrac\epsilon2|\mathcal E_0|^2$ (7.13)-(7.14), the same.
 
 > [!note] Three footnotes worth reading
 > * *Transparency is a conspiracy* (Griffiths footnote 10): as the wave passes, the fields polarize and magnetize the molecules, and the resulting oscillating dipoles radiate fields which combine with the original ones into a single wave of the same frequency but a different speed, "the Ewald-Oseen extinction theorem", "a distinctly nontrivial consequence of linearity".
@@ -83,7 +87,9 @@ flowchart LR
 
 $$k_I\sin\theta_I=k_R\sin\theta_R=k_T\sin\theta_T,\quad\theta_I=\theta_R,\quad\frac{\sin\theta_T}{\sin\theta_I}=\frac{n_1}{n_2}\ \ (\text{Snell}).$$
 
-Griffiths' remark: "It is remarkable how little actual electrodynamics went into them: we have yet to invoke any specific boundary conditions"; any waves (water, sound) obey the same "optical" laws. Jackson puts it as the division into *kinematic* properties (independent of the nature of the waves and of the boundary conditions) and *dynamic* ones (intensities, phases, polarization), which depend entirely on the boundary conditions.
+Griffiths' remark: "It is remarkable how little actual electrodynamics went into them: we have yet to invoke any specific boundary conditions"; any waves (water, sound) obey the same "optical" laws.
+
+Jackson puts it as the division into *kinematic* properties (independent of the nature of the waves and of the boundary conditions) and *dynamic* ones (intensities, phases, polarization), which depend entirely on the boundary conditions.
 
 ### 2.2 Dynamics: normal incidence
 Take $\hat{\mathbf x}$ polarization, incident from the left on the $xy$ plane (Griffiths (9.75)-(9.80)). Tangential $\mathbf E$ continuous: $\tilde E_{0I}+\tilde E_{0R}=\tilde E_{0T}$; tangential $\mathbf H$ continuous: $\tilde E_{0I}-\tilde E_{0R}=\beta\tilde E_{0T}$ with
@@ -106,7 +112,9 @@ The boundary conditions (Griffiths (9.101), Jackson (7.37)): normal $\mathbf D$ 
 
 $$\tilde E_{0R}=\frac{\alpha-\beta}{\alpha+\beta}\tilde E_{0I},\qquad\tilde E_{0T}=\frac2{\alpha+\beta}\tilde E_{0I}\quad(9.109),$$
 
-These are **Fresnel's equations** for in-plane polarization (in Jackson's notation, for $\mu=\mu'$: $E_0''/E_0=\dfrac{n'^2\cos i-n\sqrt{n'^2-n^2\sin^2i}}{n'^2\cos i+n\sqrt{n'^2-n^2\sin^2i}}$). The transmitted wave is always in phase with the incident one; the reflected wave is in phase if $\alpha>\beta$ and $180^\circ$ out of phase if $\alpha<\beta$ (Griffiths; his footnote 15 notes the phase convention is ambiguous, since flipping the sign of the polarization vector equals a $180^\circ$ phase shift).
+These are **Fresnel's equations** for in-plane polarization (in Jackson's notation, for $\mu=\mu'$: $E_0''/E_0=\dfrac{n'^2\cos i-n\sqrt{n'^2-n^2\sin^2i}}{n'^2\cos i+n\sqrt{n'^2-n^2\sin^2i}}$).
+
+The transmitted wave is always in phase with the incident one; the reflected wave is in phase if $\alpha>\beta$ and $180^\circ$ out of phase if $\alpha<\beta$ (Griffiths; his footnote 15 notes the phase convention is ambiguous, since flipping the sign of the polarization vector equals a $180^\circ$ phase shift).
 
 **$\mathbf E$ perpendicular to the plane of incidence** (Jackson (7.38)-(7.39), Griffiths leaves it to Problem 9.17): for $\mu=\mu'$,
 
@@ -129,7 +137,9 @@ $$\frac{E_0'}{E_0}=\frac{2n\cos i}{n\cos i+\sqrt{n'^2-n^2\sin^2i}},\qquad\frac{E
 
 $$\tan\theta_B\simeq\frac{n_2}{n_1}\quad(9.112),\ \text{Jackson (7.43)}.$$
 
-For $n'/n=1.5$, Jackson gives $\theta_B=56^\circ$. Light of mixed polarization incident at $\theta_B$ is reflected as **completely plane-polarized light with polarization perpendicular to the plane of incidence**; even away from $\theta_B$ the reflection is predominantly of that polarization, which is why polarizing sunglasses (selective for the other direction) cut glare (Jackson).
+For $n'/n=1.5$, Jackson gives $\theta_B=56^\circ$.
+
+Light of mixed polarization incident at $\theta_B$ is reflected as **completely plane-polarized light with polarization perpendicular to the plane of incidence**; even away from $\theta_B$ the reflection is predominantly of that polarization, which is why polarizing sunglasses (selective for the other direction) cut glare (Jackson).
 * **Total internal reflection** (Jackson §7.4, for $n>n'$). Snell's law gives $r>i$; at the **critical angle** $i_0=\sin^{-1}(n'/n)$ (7.44) the refracted wave grazes the surface. For $i>i_0$, $\sin r>1$ and $\cos r=i\sqrt{(\sin i/\sin i_0)^2-1}$ is purely imaginary (7.45), so the transmitted wave factor becomes
 
 $$e^{i\mathbf k'\cdot\mathbf x}=e^{-k'[(\sin i/\sin i_0)^2-1]^{1/2}z}\,e^{ik'(\sin i/\sin i_0)x}\quad(7.46),$$
@@ -159,7 +169,9 @@ Writing $\tilde k=k+i\kappa$ (9.125),
 
 $$k=\omega\sqrt{\frac{\epsilon\mu}2}\Bigl[\sqrt{1+\bigl(\tfrac\sigma{\epsilon\omega}\bigr)^2}+1\Bigr]^{1/2},\qquad\kappa=\omega\sqrt{\frac{\epsilon\mu}2}\Bigl[\sqrt{1+\bigl(\tfrac\sigma{\epsilon\omega}\bigr)^2}-1\Bigr]^{1/2}\quad(9.126).$$
 
-The imaginary part attenuates the wave, $e^{-\kappa z}$; the **skin depth** is $d\equiv1/\kappa$ (9.128), and $k$ gives the wavelength $2\pi/k$, speed $\omega/k$ and index $ck/\omega$ (9.129). The fields are transverse (9.130)-(9.131) with $\tilde{\mathbf B}=(\tilde k/\omega)\tilde E_0e^{-\kappa z}e^{i(kz-\omega t)}\hat{\mathbf y}$, so **$\mathbf B$ lags $\mathbf E$ by $\phi=\tan^{-1}(\kappa/k)$** (9.134)-(9.136) and the real amplitudes are related by $B_0/E_0=K/\omega$ with $K=|\tilde k|=\omega\sqrt{\epsilon\mu}\,\bigl[1+(\sigma/\epsilon\omega)^2\bigr]^{1/4}$ (9.133), (9.137) (the scan's text layer loses the root signs; the fourth root follows from $|\tilde k^2|=\mu\epsilon\omega^2\sqrt{1+(\sigma/\epsilon\omega)^2}$ and reduces to $K=\sqrt{\mu\sigma\omega}$ for a good conductor).
+The imaginary part attenuates the wave, $e^{-\kappa z}$; the **skin depth** is $d\equiv1/\kappa$ (9.128), and $k$ gives the wavelength $2\pi/k$, speed $\omega/k$ and index $ck/\omega$ (9.129).
+
+The fields are transverse (9.130)-(9.131) with $\tilde{\mathbf B}=(\tilde k/\omega)\tilde E_0e^{-\kappa z}e^{i(kz-\omega t)}\hat{\mathbf y}$, so **$\mathbf B$ lags $\mathbf E$ by $\phi=\tan^{-1}(\kappa/k)$** (9.134)-(9.136) and the real amplitudes are related by $B_0/E_0=K/\omega$ with $K=|\tilde k|=\omega\sqrt{\epsilon\mu}\,\bigl[1+(\sigma/\epsilon\omega)^2\bigr]^{1/4}$ (9.133), (9.137) (the scan's text layer loses the root signs; the fourth root follows from $|\tilde k^2|=\mu\epsilon\omega^2\sqrt{1+(\sigma/\epsilon\omega)^2}$ and reduces to $K=\sqrt{\mu\sigma\omega}$ for a good conductor).
 
 - **Limits** (the statements are in Griffiths Problem 9.20; the derivations are mine, 🔵).
 - *Poor conductor* $\sigma\ll\epsilon\omega$: $\kappa\simeq\tfrac\sigma2\sqrt{\mu/\epsilon}$ so $d=\tfrac2\sigma\sqrt{\epsilon/\mu}$, independent of frequency.
@@ -195,7 +207,9 @@ For a perfect conductor $\sigma=\infty$, $\tilde\beta=\infty$ and $\tilde E_{0R}
 ## 4. Dispersion and absorption
 ### 4.1 The Lorentz (damped oscillator) model
 > [!derivation] Derivation · The Lorentz (damped oscillator) model
-> **1.** Griffiths §9.4.3 models each electron in a nonconductor as a mass on a spring with natural frequency $\omega_0$ and linear damping $\gamma$: $m\ddot x+m\gamma\dot x+m\omega_0^2x=qE_0\cos\omega t$ (9.154). (He justifies the spring: any binding force is harmonic for small displacements, from a Taylor expansion of the potential about the minimum; the damping includes radiation.) Steady state $\tilde x=\dfrac{q/m}{\omega_0^2-\omega^2-i\gamma\omega}\tilde E_0$ (9.157); the dipole moment lags the field by $\tan^{-1}[\gamma\omega/(\omega_0^2-\omega^2)]$, small for $\omega\ll\omega_0$ and approaching $\pi$ for $\omega\gg\omega_0$. With $N$ molecules per volume and $f_j$ electrons of frequency $\omega_j$, damping $\gamma_j$ per molecule, the complex dielectric constant is
+> **1.** Griffiths §9.4.3 models each electron in a nonconductor as a mass on a spring with natural frequency $\omega_0$ and linear damping $\gamma$: $m\ddot x+m\gamma\dot x+m\omega_0^2x=qE_0\cos\omega t$ (9.154). (He justifies the spring: any binding force is harmonic for small displacements, from a Taylor expansion of the potential about the minimum; the damping includes radiation.) Steady state $\tilde x=\dfrac{q/m}{\omega_0^2-\omega^2-i\gamma\omega}\tilde E_0$ (9.157); the dipole moment lags the field by $\tan^{-1}[\gamma\omega/(\omega_0^2-\omega^2)]$, small for $\omega\ll\omega_0$ and approaching $\pi$ for $\omega\gg\omega_0$.
+>
+> With $N$ molecules per volume and $f_j$ electrons of frequency $\omega_j$, damping $\gamma_j$ per molecule, the complex dielectric constant is
 >
 > $$\tilde\epsilon_r=1+\frac{Nq^2}{m\epsilon_0}\sum_j\frac{f_j}{\omega_j^2-\omega^2-i\gamma_j\omega}\qquad(9.161).$$
 >
@@ -211,7 +225,9 @@ For a perfect conductor $\sigma=\infty$, $\tilde\beta=\infty$ and $\tilde E_{0R}
 >
 > **5.** Away from resonances the damping can be dropped, $n=1+\dfrac{Nq^2}{2m\epsilon_0}\sum_j\dfrac{f_j}{\omega_j^2-\omega^2}$ (9.172); for transparent materials the nearest resonances lie in the ultraviolet, so $\omega<\omega_j$ and $1/(\omega_j^2-\omega^2)\simeq\omega_j^{-2}(1+\omega^2/\omega_j^2)$ (Griffiths): $n$ **rises with frequency** (normal dispersion) and blue light bends more than red (a prism, a raindrop).
 >
-> **6.** Near a resonance $n$ drops sharply: **anomalous dispersion**, which occurs exactly where the absorption is maximal (the material may be nearly opaque). Above the resonance $n<1$, "suggesting that the wave speed exceeds $c$", no cause for alarm since energy does not travel at the phase velocity; other resonances add a background that may keep $n>1$ (Griffiths).
+> **6.** Near a resonance $n$ drops sharply: **anomalous dispersion**, which occurs exactly where the absorption is maximal (the material may be nearly opaque).
+>
+> Above the resonance $n<1$, "suggesting that the wave speed exceeds $c$", no cause for alarm since energy does not travel at the phase velocity; other resonances add a background that may keep $n>1$ (Griffiths).
 
 > [!example] Worked example 6: a dilute gas with one effective resonance (🔵 numbers)
 > - $N=2.5\times10^{25}$ m⁻³ (air-like), $f=1$, $\omega_0=1.5\times10^{16}$ s⁻¹ (ultraviolet), $\gamma=10^{14}$ s⁻¹.
@@ -231,7 +247,9 @@ For a perfect conductor $\sigma=\infty$, $\tilde\beta=\infty$ and $\tilde E_{0R}
 
 $$\sigma(\omega)=\frac{f_0Ne^2}{m(\gamma_0-i\omega)}\qquad(7.58).$$
 
-For copper ($N=8\times10^{28}$ m⁻³, $\sigma=5.9\times10^7$ S/m) Jackson finds $\gamma_0/f_0\simeq4\times10^{13}$ s⁻¹ (my check: $Ne^2/m\sigma=3.8\times10^{13}$ s⁻¹), so up to well beyond microwave frequencies the conductivity is essentially real and frequency-independent; at infrared and higher frequencies it is complex. His conclusion: "the distinction between dielectrics and conductors is an artificial one, at least away from $\omega=0$": a medium with free electrons is a conductor at low frequency, otherwise an insulator; the dispersive properties can equally be described by a complex dielectric constant.
+For copper ($N=8\times10^{28}$ m⁻³, $\sigma=5.9\times10^7$ S/m) Jackson finds $\gamma_0/f_0\simeq4\times10^{13}$ s⁻¹ (my check: $Ne^2/m\sigma=3.8\times10^{13}$ s⁻¹), so up to well beyond microwave frequencies the conductivity is essentially real and frequency-independent; at infrared and higher frequencies it is complex.
+
+His conclusion: "the distinction between dielectrics and conductors is an artificial one, at least away from $\omega=0$": a medium with free electrons is a conductor at low frequency, otherwise an insulator; the dispersive properties can equally be described by a complex dielectric constant.
 
 At frequencies far above the highest resonance, $\epsilon(\omega)/\epsilon_0=1-\omega_p^2/\omega^2$ (7.59) with the **plasma frequency**
 
@@ -248,7 +266,9 @@ $$\omega_p^2=\frac{NZe^2}{\epsilon_0m}\qquad(7.60),\qquad ck=\sqrt{\omega^2-\ome
 > - At $\omega=2\omega_p$: $v_p=\omega/k=1.155c$ and $v_g=\mathrm d\omega/\mathrm dk=c^2k/\omega=0.866c$, with $v_pv_g=c^2$ for every $\omega>\omega_p$ (from $\omega^2=\omega_p^2+c^2k^2$); the phase velocity exceeds $c$ but the group velocity (and energy transport) does not (panel D).
 
 > [!example] Worked example 8: liquid water over twenty decades (Jackson §7.5E)
-> Jackson's survey: $n\simeq9$ at very low frequency, falling smoothly above $10^{10}$ Hz to the infrared structure; $n=1.34$ in the visible. The absorption coefficient rises to $10^4$ m⁻¹ near $10^{11}$ Hz (an attenuation length of $100\ \mu$m, "the well-known microwave absorption by water", which ended the trend to shorter-wavelength radar in World War II), reaches $\sim10^6$ m⁻¹ in the infrared bands, then drops over seven and a half decades to $<0.3$ m⁻¹ between $4\times10^{14}$ and $8\times10^{14}$ Hz: the visible window, rising again by more than eight decades by $2\times10^{15}$ Hz.
+> Jackson's survey: $n\simeq9$ at very low frequency, falling smoothly above $10^{10}$ Hz to the infrared structure; $n=1.34$ in the visible.
+>
+> The absorption coefficient rises to $10^4$ m⁻¹ near $10^{11}$ Hz (an attenuation length of $100\ \mu$m, "the well-known microwave absorption by water", which ended the trend to shorter-wavelength radar in World War II), reaches $\sim10^6$ m⁻¹ in the infrared bands, then drops over seven and a half decades to $<0.3$ m⁻¹ between $4\times10^{14}$ and $8\times10^{14}$ Hz: the visible window, rising again by more than eight decades by $2\times10^{15}$ Hz.
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: Reflection and refraction: Snell, Fresnel, Brewster, total internal reflection

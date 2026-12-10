@@ -51,7 +51,9 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/argh
 ## 1. From a local budget to a global one
 <span class="scope-taught">taught</span> *Argha L3, slides 30–31*
 
-Everything in the atmosphere is a state variable obeying a conservation law: three momentum components $(u,v,w)$, density $\rho$ (mass), humidity $q$ (water), pressure $P$ (ideal gas law, see [[Ideal Gas Law]]) and temperature $T$ (energy) [[climate_intro_L1_L6.pdf#page=30|(slide 30)]]. The temperature equation is a heat budget,
+Everything in the atmosphere is a state variable obeying a conservation law: three momentum components $(u,v,w)$, density $\rho$ (mass), humidity $q$ (water), pressure $P$ (ideal gas law, see [[Ideal Gas Law]]) and temperature $T$ (energy) [[climate_intro_L1_L6.pdf#page=30|(slide 30)]].
+
+The temperature equation is a heat budget,
 
 $$c_P\,\frac{\partial T}{\partial t}=\text{(net heat supplied by winds)}+\text{(condensation, absorption of radiation, …)} .$$
 
@@ -114,7 +116,9 @@ Read it as a product of three physical factors (the way the slide does): *(numbe
 ![[fig_cl03_planck_spectra.png|640]]
 *Figure CL3.1. Planck spectra (each scaled to its own peak; the real Sun is ~$10^{8}$ times brighter per area). Wien peaks: 0.50 µm for the Sun, 10.1 µm at 288 K, 11.4 µm at 255 K. See: almost no overlap between the Sun's curve and Earth's curves.*
 
-The Sun ($T\approx5800$ K) peaks in the visible, Earth ($\sim255$–$288$ K) in the thermal infrared, about **20× apart in wavelength**. The two spectra barely overlap, so radiation divides cleanly into **shortwave** (solar, $\lesssim4\ \mu$m) and **longwave** (terrestrial, $\gtrsim4\ \mu$m), each of which can be treated as its own stream and interacts with atmospheric gases in a different way ([[CL07 Optical Properties of the Atmosphere]]).
+The Sun ($T\approx5800$ K) peaks in the visible, Earth ($\sim255$–$288$ K) in the thermal infrared, about **20× apart in wavelength**.
+
+The two spectra barely overlap, so radiation divides cleanly into **shortwave** (solar, $\lesssim4\ \mu$m) and **longwave** (terrestrial, $\gtrsim4\ \mu$m), each of which can be treated as its own stream and interacts with atmospheric gases in a different way ([[CL07 Optical Properties of the Atmosphere]]).
 
 > [!pitfall] Which "peak"?
 > - The $\lambda_mT=2898\ \mu\mathrm{m\,K}$ above is the peak of the spectrum **per unit wavelength**.
@@ -123,14 +127,18 @@ The Sun ($T\approx5800$ K) peaks in the visible, Earth ($\sim255$–$288$ K) in 
 > - Both are fine; just don't mix them.
 
 > [!extra-beyond]- 🔵 Extra (beyond): where $\sigma$ comes from
-> The pre-midsem notes say the derivation of $\sigma$ "requires quantum statistical mechanics, out of scope", and the Argha slide only quotes $\sigma\propto k_B^4/h^3c^2$. The steps are short. Energy emitted per unit area into a hemisphere is $\pi\int_0^\infty I\,\mathrm d\lambda$. Substitute $x=hc/\lambda k_BT$, $\lambda=hc/(k_BTx)$, $\mathrm{d}\lambda=-\frac{hc}{k_BT}x^{-2}\mathrm dx$:
+> The pre-midsem notes say the derivation of $\sigma$ "requires quantum statistical mechanics, out of scope", and the Argha slide only quotes $\sigma\propto k_B^4/h^3c^2$. The steps are short.
+>
+> Energy emitted per unit area into a hemisphere is $\pi\int_0^\infty I\,\mathrm d\lambda$. Substitute $x=hc/\lambda k_BT$, $\lambda=hc/(k_BTx)$, $\mathrm{d}\lambda=-\frac{hc}{k_BT}x^{-2}\mathrm dx$:
 > $$F=\pi\int_0^\infty\frac{2hc^{2}}{\lambda^{5}(e^{x}-1)}\,\mathrm d\lambda=\frac{2\pi k_B^{4}T^{4}}{h^{3}c^{2}}\int_0^\infty\frac{x^{3}}{e^{x}-1}\,\mathrm dx=\frac{2\pi k_B^{4}}{h^{3}c^{2}}\cdot\frac{\pi^{4}}{15}\,T^{4}.$$
 > - So $\sigma=\dfrac{2\pi^{5}k_B^{4}}{15\,h^{3}c^{2}}=5.6704\times10^{-8}$ W m⁻² K⁻⁴ (numerically checked).
 > - The integral is $\int_0^\infty x^3/(e^x-1)\,\mathrm dx=\Gamma(4)\zeta(4)=6\cdot\pi^4/90$ (expand $1/(e^x-1)=\sum_{n\ge1}e^{-nx}$ and integrate term by term: $\sum_n 3!/n^4$).
 > - See also [[Planck Law]] and [[Blackbody Radiation]].
 
 > [!extra-book]+ 🟡 Extra (book): emissivity and Kirchhoff's law
-> A real surface emits $\varepsilon\sigma T^4$ with emissivity $0<\varepsilon\le1$; **Kirchhoff's law** says emissivity equals absorptivity at each wavelength, $\varepsilon_\lambda=a_\lambda$ (Wallace & Hobbs §4.3.5, [[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=138|p.121]]). The Argha deck only uses it implicitly when the atmosphere is "not an ideal blackbody, $\epsilon<1$" ([[climate_intro_L1_L6.pdf#page=68|slide 68]], [[CL08 Greenhouse Models]]).
+> A real surface emits $\varepsilon\sigma T^4$ with emissivity $0<\varepsilon\le1$; **Kirchhoff's law** says emissivity equals absorptivity at each wavelength, $\varepsilon_\lambda=a_\lambda$ (Wallace & Hobbs §4.3.5, [[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=138|p.121]]).
+>
+> The Argha deck only uses it implicitly when the atmosphere is "not an ideal blackbody, $\epsilon<1$" ([[climate_intro_L1_L6.pdf#page=68|slide 68]], [[CL08 Greenhouse Models]]).
 >
 > - **Intuition:** whatever is good at absorbing a colour is good at emitting it. A black pot heats and cools quickly; a polished thermos is slow both ways.
 > - Without this symmetry thermal equilibrium would be impossible: a black object next to a shiny one would end up at different temperatures, violating the second law ([[Thermodynamics and Statistical Mechanics - Course Map]]).
@@ -145,7 +153,11 @@ $$S=\sigma T_\odot^{4}\,\frac{4\pi R_\odot^{2}}{4\pi d^{2}}=\sigma T_\odot^4\Big
 (Check: $T_\odot=5772$ K, $R_\odot=6.957\times10^8$ m, $d=1.496\times10^{11}$ m give 1361.2 W m⁻².) See [[Solar Constant]].
 
 > [!verify] 1361 vs 1367
-> The Argha slides use $S=1361$ W m⁻². The pre-midsem notes use the older $S_0=1367$ W m⁻². The lower figure is the modern one: space radiometers before 2008 suffered from scattered light, and the SORCE/TIM instrument measured $1360.8\pm0.5$ W m⁻² at the 2008 solar minimum (Kopp & Lean 2011). Effect on the result: $T_e=254.9$ K vs $254.6$ K for $\alpha=0.30$, a 0.3 K difference. **This vault uses 1361.**
+> The Argha slides use $S=1361$ W m⁻². The pre-midsem notes use the older $S_0=1367$ W m⁻².
+>
+> The lower figure is the modern one: space radiometers before 2008 suffered from scattered light, and the SORCE/TIM instrument measured $1360.8\pm0.5$ W m⁻² at the 2008 solar minimum (Kopp & Lean 2011).
+>
+> Effect on the result: $T_e=254.9$ K vs $254.6$ K for $\alpha=0.30$, a 0.3 K difference. **This vault uses 1361.**
 
 - Earth intercepts the beam on its **cross-sectional disc**, area $\pi a^2$ ($a$ the Earth radius), so the intercepted power is $S\pi a^{2}$.
 - Rotation spreads it over the whole sphere, $4\pi a^{2}$. A fraction $\alpha$ (the [[Albedo]]) is reflected. The shortwave absorbed per unit area of surface, averaged over the globe, is therefore
@@ -352,7 +364,9 @@ A quick analytic check explains both numbers:
 > **Other subjects:** [[Thermodynamics and Statistical Mechanics - Course Map]] (blackbody, Kirchhoff) · [[Quantum Mechanics - Course Map]] (quantisation, photon statistics) · [[Fixed Points and Linear Stability]] (stability) · [[Evolution of Earth and Life - Course Map]] (young Sun) · [[Probability - Course Map]] (Jensen)
 
 > [!connection] Thermodynamics and quantum mechanics
-> Planck's law is the founding result of quantum theory and the standard application of Bose–Einstein statistics to photons. The underlying quantisation is the subject of [[Quantum Mechanics - Course Map]]; the thermodynamic side (Kirchhoff, entropy of radiation, $u\propto T^4$) is in [[Thermodynamics and Statistical Mechanics - Course Map]].
+> Planck's law is the founding result of quantum theory and the standard application of Bose–Einstein statistics to photons.
+>
+> The underlying quantisation is the subject of [[Quantum Mechanics - Course Map]]; the thermodynamic side (Kirchhoff, entropy of radiation, $u\propto T^4$) is in [[Thermodynamics and Statistical Mechanics - Course Map]].
 
 > [!connection] Dynamical systems
 > "Is this steady state stable? Perturb and see" is the linear stability analysis of [[Fixed Points and Linear Stability]], the same mathematics that decides whether a population settles at its carrying capacity ([[Ecology and Evolution - Course Map]]). The sensitivity $\partial T/\partial F$ computed in the next chapter is [[Linearisation and Sensitivity]].

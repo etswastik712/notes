@@ -243,7 +243,9 @@ Presets along the top; **What goes in** (*Our emissions*: the carbon that went i
 
 ## Map of this chapter
 > [!connection] How CL30 connects
-> **Builds on:** [[CL29 The Ocean's Ledger VI - Slow Swings and the Ocean's Memory for Carbon]] (§7–§12), [[CL26 The Ocean's Ledger V - Mass, the Overturning and the Switch]] (the 1000-year turnover; box models), [[CL23 The Ocean's Ledger II - Heat Capacity and Climate Inertia]] (relaxation times). Sister tutorials: [[CL27 Tutorials I - Daisyworld with Land and Ocean]], [[CL28 Tutorials II - Earth's Energy Budget from Space (CERES)]].
+> **Builds on:** [[CL29 The Ocean's Ledger VI - Slow Swings and the Ocean's Memory for Carbon]] (§7–§12), [[CL26 The Ocean's Ledger V - Mass, the Overturning and the Switch]] (the 1000-year turnover; box models), [[CL23 The Ocean's Ledger II - Heat Capacity and Climate Inertia]] (relaxation times).
+>
+> Sister tutorials: [[CL27 Tutorials I - Daisyworld with Land and Ocean]], [[CL28 Tutorials II - Earth's Energy Budget from Space (CERES)]].
 > **Concepts:** [[Three-Box Carbon Model]] · [[Revelle Factor]] · [[Ocean Carbon Sink and Airborne Fraction]] · [[Carbon Commitment]] · [[Stommel Two-Box Model]] · [[Carbon Cycle]]
 > **Other subjects:** [[Inorganic Chemistry - Course Map]] (acid–base equilibria, $k_1,k_2$ of carbonic acid) · [[EE02 Structured Population Models]] (compartment models, slowest-eigenvalue bottlenecks)
 
@@ -251,7 +253,11 @@ Presets along the top; **What goes in** (*Our emissions*: the carbon that went i
 *Source check: rounded reservoir scales and BEAM inputs, booklet pp. 10 and 12*
 
 > [!verify] Keep the rounded reservoir scales separate from the fitted model
-> The booklet's illustrative inventory is about 600 PgC in preindustrial air, 900 PgC in the surface ocean and 37,000 PgC at depth. The **BEAM** initial state in §2 uses 595, 714 and 35,680 GtC, respectively (one PgC equals one GtC). Keep the model inputs for its exercises and the rounded booklet values for scale comparison. Likewise, the booklet's long-lived atmospheric share is an approximate discussion value. It is not a fixed fraction for all emission scenarios or all stages of sediment and rock adjustment.
+> The booklet's illustrative inventory is about 600 PgC in preindustrial air, 900 PgC in the surface ocean and 37,000 PgC at depth.
+>
+> The **BEAM** initial state in §2 uses 595, 714 and 35,680 GtC, respectively (one PgC equals one GtC). Keep the model inputs for its exercises and the rounded booklet values for scale comparison.
+>
+> Likewise, the booklet's long-lived atmospheric share is an approximate discussion value. It is not a fixed fraction for all emission scenarios or all stages of sediment and rock adjustment.
 > [[earth-and-climate/climate/lecture-notes-slides/EC2113 Module 3 Revision Booklet - The Ocean's Ledger.pdf#page=10|revision booklet p. 10]] · [[earth-and-climate/climate/lecture-notes-slides/EC2113 Module 3 Revision Booklet - The Ocean's Ledger.pdf#page=12|revision booklet p. 12]]
 
 ## Provenance

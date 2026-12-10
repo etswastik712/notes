@@ -56,9 +56,15 @@ flowchart LR
 
 ## 1. Microstates and phase space
 
-A classical system of $N$ particles in three dimensions is described at one instant by $3N$ coordinates $q_i$ and $3N$ momenta $p_i$. This list is a **point in phase space** $\Gamma=\mathbb R^{6N}$ (for a gas, $\mathbb R^{3N}\times$ the box); the **microstate** $\mu(t)=(\mathbf p_1,\dots,\mathbf p_N,\mathbf q_1,\dots,\mathbf q_N)$ moves according to Hamilton's equations ([[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=69|K §3.1, p.57]])
+A classical system of $N$ particles in three dimensions is described at one instant by $3N$ coordinates $q_i$ and $3N$ momenta $p_i$.
+
+This list is a **point in phase space** $\Gamma=\mathbb R^{6N}$ (for a gas, $\mathbb R^{3N}\times$ the box); the **microstate** $\mu(t)=(\mathbf p_1,\dots,\mathbf p_N,\mathbf q_1,\dots,\mathbf q_N)$ moves according to Hamilton's equations ([[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=69|K §3.1, p.57]])
 $$\dot q_i=\frac{\partial\mathcal H}{\partial p_i},\qquad\dot p_i=-\frac{\partial\mathcal H}{\partial q_i}.$$
-A **macrostate** (a few measured numbers) corresponds to a *region* of $\Gamma$. We do not know which point of the region the system occupies, so we describe our ignorance by a **phase-space density** $\rho(\mu,t)\ge0$, normalised by $\int\mathrm d\Gamma\,\rho=1$ with $\mathrm d\Gamma=\prod_{i}\mathrm d^3p_i\,\mathrm d^3q_i$ (divided later by $N!\,h^{3N}$, §4). An imaginary collection of copies of the system, one for every microstate weighted by $\rho$, is a **Gibbs ensemble** and the expectation of any observable $\mathcal O(\mu)$ is
+A **macrostate** (a few measured numbers) corresponds to a *region* of $\Gamma$.
+
+We do not know which point of the region the system occupies, so we describe our ignorance by a **phase-space density** $\rho(\mu,t)\ge0$, normalised by $\int\mathrm d\Gamma\,\rho=1$ with $\mathrm d\Gamma=\prod_{i}\mathrm d^3p_i\,\mathrm d^3q_i$ (divided later by $N!\,h^{3N}$, §4).
+
+An imaginary collection of copies of the system, one for every microstate weighted by $\rho$, is a **Gibbs ensemble** and the expectation of any observable $\mathcal O(\mu)$ is
 $$\langle\mathcal O\rangle=\int\mathrm d\Gamma\,\rho(\mu,t)\,\mathcal O(\mu).$$
 
 > [!intuition] Phase space as a map of "everything this gas could be doing"
@@ -79,7 +85,16 @@ $$\langle\mathcal O\rangle=\int\mathrm d\Gamma\,\rho(\mu,t)\,\mathcal O(\mu).$$
 > [!proof] Proof: probability is conserved and the flow is incompressible
 > **1.** The number of ensemble members is conserved, so $\rho$ obeys a continuity equation in the $6N$-dimensional space with velocity field $\mathbf v=(\dot q_i,\dot p_i)$:
 > $$\frac{\partial\rho}{\partial t}+\sum_i\Big[\frac{\partial(\rho\dot q_i)}{\partial q_i}+\frac{\partial(\rho\dot p_i)}{\partial p_i}\Big]=0.$$
-> Now use Hamilton's equations: $\sum_i\big(\partial\dot q_i/\partial q_i+\partial\dot p_i/\partial p_i\big)=\sum_i\big(\frac{\partial^2\mathcal H}{\partial q_i\partial p_i}-\frac{\partial^2\mathcal H}{\partial p_i\partial q_i}\big)=0$: **the flow field is divergence-free** (incompressible).
+> Now use Hamilton's equations:
+>
+> $$
+> \begin{aligned}
+> \sum_i\big(\partial\dot q_i/\partial q_i+\partial\dot p_i/\partial p_i\big)&=\sum_i\big(\frac{\partial^2\mathcal H}{\partial q_i\partial p_i}-\frac{\partial^2\mathcal H}{\partial p_i\partial q_i}\big)\\
+> &=0
+> \end{aligned}:
+> $$
+>
+> **the flow field is divergence-free** (incompressible).
 >
 > **2.** Therefore
 > $$\frac{\partial\rho}{\partial t}+\sum_i\Big(\dot q_i\frac{\partial\rho}{\partial q_i}+\dot p_i\frac{\partial\rho}{\partial p_i}\Big)=\frac{\mathrm d\rho}{\mathrm dt}=0,$$
@@ -145,7 +160,11 @@ $$\langle\mathcal O\rangle=\int\mathrm d\Gamma\,\rho(\mu,t)\,\mathcal O(\mu).$$
 > It is justified by consistency (it is stationary by Liouville, §2.1(1), and no other normalisable choice treats all microstates alike) and by results (it gives thermodynamics, §4–§8). The deeper justification is one of the open problems of mathematical physics.
 
 ### 3.1 Ergodic, mixing, and what the cat map shows
-**Birkhoff's theorem** (quoted): for an ergodic flow the time average of an integrable function equals its microcanonical average for almost every initial condition. **Mixing** is stronger: $\mu(A\cap\phi_t^{-1}B)\to\mu(A)\mu(B)$; every region spreads evenly through the shell and correlations decay. Mixing is what makes *relaxation* happen. The simplest mixing system with a closed form is **Arnold's cat map** on the unit torus,
+**Birkhoff's theorem** (quoted): for an ergodic flow the time average of an integrable function equals its microcanonical average for almost every initial condition.
+
+**Mixing** is stronger: $\mu(A\cap\phi_t^{-1}B)\to\mu(A)\mu(B)$; every region spreads evenly through the shell and correlations decay. Mixing is what makes *relaxation* happen.
+
+The simplest mixing system with a closed form is **Arnold's cat map** on the unit torus,
 $$\begin{pmatrix}x\\y\end{pmatrix}\longmapsto\begin{pmatrix}2&1\\1&1\end{pmatrix}\begin{pmatrix}x\\y\end{pmatrix}\bmod1,\qquad\det=1,\qquad\text{eigenvalues }\frac{3\pm\sqrt5}2 .$$
 It is area preserving, stretches along the unstable direction by $e^{\lambda}=2.618$ per step ($\lambda=\ln\frac{3+\sqrt5}2=0.9624$, the **Lyapunov exponent**) and contracts by the inverse in the other; a small square is drawn out into a filament that winds ever more densely round the torus (Fig. SM2.2A).
 
@@ -160,12 +179,20 @@ It is area preserving, stretches along the unstable direction by $e^{\lambda}=2.
 > - For hard spheres this is $\sim1/\tau_\times$ per molecule: the physical origin of the H-theorem ([[SM04 Kinetic Theory and the Boltzmann Equation]] §6).
 
 ### 3.2 Why the postulate is plausible: the Maxwell distribution from the sphere
-Apply the postulate to $N$ free particles: the momenta are uniformly distributed on the sphere $\sum_{i=1}^{3N}p_i^2=2mE$ of radius $R=\sqrt{2mE}$ in $n=3N$ dimensions. Slicing the sphere at a given value of one coordinate: the remaining $n-1$ coordinates lie on a sphere in $n-1$ dimensions of radius $r=\sqrt{R^2-p_x^2}$, whose surface area is $\propto r^{n-2}$; the strip of the big sphere between $p_x$ and $p_x+\mathrm dp_x$ is tilted, so its width along the surface is $\mathrm dp_x\,R/r$. The product $r^{n-2}\cdot R/r\propto r^{n-3}$ gives the marginal density
+Apply the postulate to $N$ free particles: the momenta are uniformly distributed on the sphere $\sum_{i=1}^{3N}p_i^2=2mE$ of radius $R=\sqrt{2mE}$ in $n=3N$ dimensions.
+
+Slicing the sphere at a given value of one coordinate: the remaining $n-1$ coordinates lie on a sphere in $n-1$ dimensions of radius $r=\sqrt{R^2-p_x^2}$, whose surface area is $\propto r^{n-2}$; the strip of the big sphere between $p_x$ and $p_x+\mathrm dp_x$ is tilted, so its width along the surface is $\mathrm dp_x\,R/r$.
+
+The product $r^{n-2}\cdot R/r\propto r^{n-3}$ gives the marginal density
 $$p(p_x)\propto\Big(1-\frac{p_x^2}{R^2}\Big)^{(n-3)/2}\ \xrightarrow{\ n\to\infty\ }\ \exp\Big(-\frac{p_x^2}{2mk_BT}\Big),\qquad k_BT\equiv\frac{2E}{3N}\ \ \big(R^2=n\,mk_BT\big),$$
-because $(1-z^2/n)^{(n-3)/2}\to e^{-z^2/2}$ in the variable $z=p_x/\sqrt{mk_BT}$. **The Maxwell distribution of one molecule follows from the microcanonical postulate for the whole gas**: equivalence of ensembles in the momentum sector ([[SM03 The Canonical Ensemble]] §3; [[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=110|K §4.2]]), an instance of *concentration of measure* (almost all of the sphere looks the same from the point of view of any one coordinate).
+because $(1-z^2/n)^{(n-3)/2}\to e^{-z^2/2}$ in the variable $z=p_x/\sqrt{mk_BT}$.
+
+**The Maxwell distribution of one molecule follows from the microcanonical postulate for the whole gas**: equivalence of ensembles in the momentum sector ([[SM03 The Canonical Ensemble]] §3; [[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=110|K §4.2]]), an instance of *concentration of measure* (almost all of the sphere looks the same from the point of view of any one coordinate).
 
 > [!example] How fast (recomputed; Fig. SM2.2C)
-> Ratio of the exact marginal to the Gaussian at $z=0,1,2,3,5,7$: $N=10$: $0.975,\ 1.017,\ 1.044,\ 0.711,\ 0,\ 0$ (the support ends at $z=\sqrt{30}=5.48$: *one molecule cannot carry more energy than the whole system*); $N=100$: $0.9975,\ 1.0017,\ 1.0042,\ 0.9746,\ 0.655,\ 0.138$; $N=1000$: $0.9997,\ 1.0002,\ 1.0004,\ 0.9975,\ 0.961,\ 0.837$. The Gaussian is excellent to $\sim3\sigma$ already at $N=100$; the far-tail deviation is the finite-energy constraint, the microcanonical analogue of the Gamma law of SM03 §3.2.
+> Ratio of the exact marginal to the Gaussian at $z=0,1,2,3,5,7$: $N=10$: $0.975,\ 1.017,\ 1.044,\ 0.711,\ 0,\ 0$ (the support ends at $z=\sqrt{30}=5.48$: *one molecule cannot carry more energy than the whole system*); $N=100$: $0.9975,\ 1.0017,\ 1.0042,\ 0.9746,\ 0.655,\ 0.138$; $N=1000$: $0.9997,\ 1.0002,\ 1.0004,\ 0.9975,\ 0.961,\ 0.837$.
+>
+> The Gaussian is excellent to $\sim3\sigma$ already at $N=100$; the far-tail deviation is the finite-energy constraint, the microcanonical analogue of the Gamma law of SM03 §3.2.
 
 ## 4. The microcanonical ensemble and the entropy
 
@@ -199,7 +226,13 @@ which is the **fundamental relation** of thermodynamics ([[Fundamental Thermodyn
 >
 > **3.** The maximum satisfies $\partial S_A/\partial E_A=\partial S_B/\partial E_B$, that is $T_A=T_B$.
 >
-> **4.** The curvature at the maximum, $\partial^2(S_A+S_B)/\partial E_A^2=-\big(\tfrac{1}{T_A^2C_A}+\tfrac1{T_B^2C_B}\big)<0$, fixes the Gaussian width $\sigma_{E_A}^2=k_BT^2\,C_AC_B/(C_A+C_B)$ (stability needs positive heat capacities, [[Thermodynamic Stability]]). Similarly, letting a movable partition between $A$ and $B$ settle gives $P_A/T_A=P_B/T_B$ and letting particles pass gives $\mu_A/T_A=\mu_B/T_B$.
+> **4.** The curvature at the maximum,
+>
+> $$
+> \partial^2(S_A+S_B)/\partial E_A^2=-\big(\tfrac{1}{T_A^2C_A}+\tfrac1{T_B^2C_B}\big)<0,
+> $$
+>
+> fixes the Gaussian width $\sigma_{E_A}^2=k_BT^2\,C_AC_B/(C_A+C_B)$ (stability needs positive heat capacities, [[Thermodynamic Stability]]). Similarly, letting a movable partition between $A$ and $B$ settle gives $P_A/T_A=P_B/T_B$ and letting particles pass gives $\mu_A/T_A=\mu_B/T_B$.
 >
 > **5.** With $T_A=T_B$, **equal pressure and equal chemical potential**. $\square$
 
@@ -215,12 +248,22 @@ which is the **fundamental relation** of thermodynamics ([[Fundamental Thermodyn
 > **3.** The reverse is not impossible, only improbable by $2^{-N}$.
 
 ### 4.3 Entropy is extensive and concave
-**Superadditivity.** Bring two identical systems $(V,N)$ with energies $E_1,E_2$ into thermal contact. The combined system has at least the microstates in which the energies are still $(E_1,E_2)$: $\Omega_{12}(E_1+E_2)\ge\Omega(E_1)\Omega(E_2)$, so $S(E_1+E_2;2V,2N)\ge S(E_1;V,N)+S(E_2;V,N)$. With **extensivity** the left side is $2S\big(\tfrac{E_1+E_2}2;V,N\big)$, hence
+**Superadditivity.** Bring two identical systems $(V,N)$ with energies $E_1,E_2$ into thermal contact.
+
+The combined system has at least the microstates in which the energies are still $(E_1,E_2)$: $\Omega_{12}(E_1+E_2)\ge\Omega(E_1)\Omega(E_2)$, so $S(E_1+E_2;2V,2N)\ge S(E_1;V,N)+S(E_2;V,N)$.
+
+With **extensivity** the left side is $2S\big(\tfrac{E_1+E_2}2;V,N\big)$, hence
 $$S\Big(\frac{E_1+E_2}2\Big)\ge\tfrac12\big[S(E_1)+S(E_2)\big]\qquad\Longrightarrow\qquad\frac{\partial^2S}{\partial E^2}\le0\ \ \Longleftrightarrow\ \ C_V=-\frac1{T^2\,\partial^2S/\partial E^2}\ge0 .$$
-**Thermodynamic stability follows from counting** (it needs no assumption beyond additivity and extensivity: [[Thermodynamic Stability]]). It holds even for negative temperatures ($C>0$ for the two-level system: $S''=-\frac{k_B}{N\varepsilon^2x(1-x)}<0$), and fails when additivity fails: long-range forces and first-order transitions (SM03 §3.1).
+**Thermodynamic stability follows from counting** (it needs no assumption beyond additivity and extensivity: [[Thermodynamic Stability]]).
+
+It holds even for negative temperatures ($C>0$ for the two-level system: $S''=-\frac{k_B}{N\varepsilon^2x(1-x)}<0$), and fails when additivity fails: long-range forces and first-order transitions (SM03 §3.1).
 
 ### 4.4 The ground state and residual entropy
-As $T\to0$, $S\to k_B\ln g_0$ with $g_0$ the ground-state degeneracy: the third law $S(0)=0$ holds when $g_0=1$ (or $\ln g_0=o(N)$). **Ice** is the classic exception ($g_0\sim(3/2)^N$, Pauling 1935): each O atom has two near and two far H atoms (the "ice rules"). Of the $2^{2N}$ ways to place the $2N$ H atoms on the $2N$ O–O bonds, the fraction obeying the rule at every O is $\big(\binom42/2^4\big)^N=(6/16)^N$, so $W=4^N(3/8)^N=(3/2)^N$ and
+As $T\to0$, $S\to k_B\ln g_0$ with $g_0$ the ground-state degeneracy: the third law $S(0)=0$ holds when $g_0=1$ (or $\ln g_0=o(N)$).
+
+**Ice** is the classic exception ($g_0\sim(3/2)^N$, Pauling 1935): each O atom has two near and two far H atoms (the "ice rules").
+
+Of the $2^{2N}$ ways to place the $2N$ H atoms on the $2N$ O–O bonds, the fraction obeying the rule at every O is $\big(\binom42/2^4\big)^N=(6/16)^N$, so $W=4^N(3/8)^N=(3/2)^N$ and
 $$S_0=k_B\ln W=Nk_B\ln\tfrac32\ \ \Rightarrow\ \ R\ln\tfrac32=3.371\ \mathrm{J\,mol^{-1}K^{-1}},$$
 against the calorimetric residual of about $3.4$ J mol$^{-1}$K$^{-1}$ (recalled: Giauque and Stout 1936; Pauling's estimate is excellent). A macroscopic residual entropy at $T\to0$ is the signature of a system frozen into one of $e^{S_0/k_B}$ states.
 
@@ -285,7 +328,9 @@ the **Sackur–Tetrode entropy** ([[Sackur-Tetrode Equation]]; the same formula 
 
 Two vessels, each of volume $V$ with $N$ molecules at the same $T$ and $P$, are connected. If the gases are **different** (He and Ar), each expands into the doubled volume and the entropy of mixing is
 $$\Delta S_{\rm mix}=2\,Nk_B\ln2\ \Big(=2R\ln2=11.526\ \mathrm{J\,K^{-1}}\ \text{for 1 mol each}\Big).$$
-If the gases are the **same**, nothing macroscopic happens and thermodynamics says $\Delta S=0$. But the formula $S\propto N\ln V+\dots$ derived *without* the $1/N!$ factor (call it $S_0$) gives for the same gas $S_0(2V,2N)-2S_0(V,N)=2Nk_B\ln2\ne0$: **the entropy is not extensive** and mixing identical gases creates entropy: the **Gibbs paradox** ([[Gibbs Paradox]]; [[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=119|K §4.5, p.107]]; PB §1.5–1.6).
+If the gases are the **same**, nothing macroscopic happens and thermodynamics says $\Delta S=0$.
+
+But the formula $S\propto N\ln V+\dots$ derived *without* the $1/N!$ factor (call it $S_0$) gives for the same gas $S_0(2V,2N)-2S_0(V,N)=2Nk_B\ln2\ne0$: **the entropy is not extensive** and mixing identical gases creates entropy: the **Gibbs paradox** ([[Gibbs Paradox]]; [[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=119|K §4.5, p.107]]; PB §1.5–1.6).
 
 > [!derivation] Derivation · Resolution
 > **1.** Identical particles are *indistinguishable*: swapping two of them is not a new microstate.

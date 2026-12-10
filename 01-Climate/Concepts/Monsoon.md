@@ -15,7 +15,9 @@ tags: [subject/climate, type/concept, taught, extra/book, src/suhas-post, status
 > 🟢 **taught:** seasonal wind reversal, the five monsoon systems, Indian rainfall maps and annual cycle (Suhas 22 Oct p25–31) · 🟡 **extra book:** Webster's list of defining features (trough, active/break periods), Hartmann §6.5.1
 
 > [!definition] Definition
-> A **monsoon** is a regular seasonal reversal of the low-level wind, accompanied by a shift between a very dry and a very rainy regime (Arabic *mausim*, "season"). In summer the lower-tropospheric flow is *towards* the heated continent, the upper flow is reversed, and rain falls in a low-pressure **monsoon trough** over the land and adjacent seas.
+> A **monsoon** is a regular seasonal reversal of the low-level wind, accompanied by a shift between a very dry and a very rainy regime (Arabic *mausim*, "season").
+>
+> In summer the lower-tropospheric flow is *towards* the heated continent, the upper flow is reversed, and rain falls in a low-pressure **monsoon trough** over the land and adjacent seas.
 
 > [!intuition] In one picture
 > A monsoon is a **sea breeze with a seasonal clock**: the same land-warms-faster-than-sea idea, but stretched over a continent and a whole summer, so the air that is drawn in carries enough moisture to feed months of rain.

@@ -68,7 +68,9 @@ flowchart LR
 > If $A\subseteq\mathbb R^n$ has measure zero and $F:A\to\mathbb R^n$ is the restriction of a $C^1$ map on an open set, then $F(A)$ has measure zero. Consequently the notion "measure zero" on manifolds is **chart independent**, and diffeomorphisms preserve it.
 
 > [!proof] Proof · Smooth maps preserve null sets (Lee Prop. 6.5)
-> **1.** Cover the domain by countably many closed cubes $C_j$ on each of which $\|DF\|\le M_j$ ([[PA13 The Derivative and the Inverse Function Theorem]] §2: Lipschitz estimate), so $F|_{C_j}$ is $M_j$-Lipschitz. A cube of side $s$ inside $C_j$ is mapped into a ball of radius $M_j\sqrt n\,s$ around the image of its centre, hence into a cube of side $2M_j\sqrt n\,s$ and volume $(2M_j\sqrt n)^ns^n$.
+> **1.** Cover the domain by countably many closed cubes $C_j$ on each of which $\|DF\|\le M_j$ ([[PA13 The Derivative and the Inverse Function Theorem]] §2: Lipschitz estimate), so $F|_{C_j}$ is $M_j$-Lipschitz.
+>
+> A cube of side $s$ inside $C_j$ is mapped into a ball of radius $M_j\sqrt n\,s$ around the image of its centre, hence into a cube of side $2M_j\sqrt n\,s$ and volume $(2M_j\sqrt n)^ns^n$.
 >
 > **2.** If cubes $Q_i\subseteq C_j$ of sides $s_i$ cover $A\cap C_j$ with $\sum s_i^n<\varepsilon_j$, the images are covered by cubes of total volume $<(2M_j\sqrt n)^n\varepsilon_j$, as small as we like.
 >
@@ -84,7 +86,9 @@ flowchart LR
 > **2.** Put $\widetilde F(x,y)=F(x)$ on $U\times\mathbb R^{n-m}$: a smooth map between open subsets of $\mathbb R^n$, and $F(U)=\widetilde F(U\times\{0\})$ is the image of a null set (a proper affine subspace), hence null by the previous lemma. $\square$
 
 > [!example] A parabola has no area, numerically
-> The arc $\{(t,t^2):|t|\le1\}$ has length $L=\sqrt5+\tfrac12\operatorname{arcsinh}2=2.958$. The area of its $\varepsilon$-neighbourhood (nearest-neighbour search on $20\,001$ points, `dm_numbers.py`, DM07) is $0.605,\ 0.180,\ 0.059$ for $\varepsilon=0.1,\,0.03,\,0.01$, against $2\varepsilon L=0.592,\ 0.178,\ 0.059$: it tends to $0$ linearly, i.e. the arc has measure zero (figure illustrates the same idea for critical values in A).
+> The arc $\{(t,t^2):|t|\le1\}$ has length $L=\sqrt5+\tfrac12\operatorname{arcsinh}2=2.958$.
+>
+> The area of its $\varepsilon$-neighbourhood (nearest-neighbour search on $20\,001$ points, `dm_numbers.py`, DM07) is $0.605,\ 0.180,\ 0.059$ for $\varepsilon=0.1,\,0.03,\,0.01$, against $2\varepsilon L=0.592,\ 0.178,\ 0.059$: it tends to $0$ linearly, i.e. the arc has measure zero (figure illustrates the same idea for critical values in A).
 
 > [!theorem] Sard's Theorem (Lee Thm 6.10; stated)
 > Let $F:M\to N$ be a smooth map between smooth manifolds (second-countable, as always). Then the set of **critical values** of $F$, i.e. $F(\{p:dF_p\text{ not surjective}\})$, has **measure zero** in $N$.
@@ -107,7 +111,13 @@ flowchart LR
 > - **Immersions** (Thms 6.18, 6.20): $\mathbb R^{2n}$, resp. $\mathbb R^{2n-1}$ for $n>1$.
 
 > [!proof]- Proof for compact $M$ (dimension count with Sard)
-> **Step 1 (embed in some $\mathbb R^N$).** Cover $M$ by finitely many charts $(U_i,\varphi_i)$, $i=1,\dots,k$ (compact), and take a partition of unity $\{\psi_i\}$ subordinate to $\{U_i\}$ ([[DM02 Smooth Maps and Partitions of Unity]] §3) and bump functions $\rho_i\in C^\infty(M)$ with $\rho_i=1$ on a **neighbourhood** of $\operatorname{supp}\psi_i$ and $\operatorname{supp}\rho_i\subseteq U_i$. Define $F:M\to\mathbb R^{k(n+1)}$, $F=(\rho_1\varphi_1,\dots,\rho_k\varphi_k,\ \rho_1,\dots,\rho_k)$ (each $\rho_i\varphi_i$ extended by $0$). $F$ is an **injective immersion**: if $F(p)=F(q)$ then some $\rho_i(p)=\rho_i(q)=1$, so $p,q\in U_i$ and $\varphi_i(p)=\varphi_i(q)$, so $p=q$; and $dF_p$ is injective because $\rho_i\varphi_i=\varphi_i$ near $p$ for a suitable $i$. $M$ compact $\Rightarrow$ $F$ is an embedding ([[DM05 Immersions, Embeddings, Submersions and Coverings]] §1).
+> **Step 1 (embed in some $\mathbb R^N$).** Cover $M$ by finitely many charts $(U_i,\varphi_i)$, $i=1,\dots,k$ (compact), and take a partition of unity $\{\psi_i\}$ subordinate to $\{U_i\}$ ([[DM02 Smooth Maps and Partitions of Unity]] §3) and bump functions $\rho_i\in C^\infty(M)$ with $\rho_i=1$ on a **neighbourhood** of $\operatorname{supp}\psi_i$ and $\operatorname{supp}\rho_i\subseteq U_i$.
+>
+> Define $F:M\to\mathbb R^{k(n+1)}$, $F=(\rho_1\varphi_1,\dots,\rho_k\varphi_k,\ \rho_1,\dots,\rho_k)$ (each $\rho_i\varphi_i$ extended by $0$).
+>
+> $F$ is an **injective immersion**: if $F(p)=F(q)$ then some $\rho_i(p)=\rho_i(q)=1$, so $p,q\in U_i$ and $\varphi_i(p)=\varphi_i(q)$, so $p=q$; and $dF_p$ is injective because $\rho_i\varphi_i=\varphi_i$ near $p$ for a suitable $i$.
+>
+> $M$ compact $\Rightarrow$ $F$ is an embedding ([[DM05 Immersions, Embeddings, Submersions and Coverings]] §1).
 > **Step 2 (project down).** Suppose $M\subseteq\mathbb R^N$ is an embedded $n$-submanifold with $N>2n+1$. Consider the two smooth maps
 > $$\alpha:M\times M\setminus\Delta\to S^{N-1},\ \ (p,q)\mapsto\frac{p-q}{|p-q|},\qquad\beta:\{v\in TM:|v|=1\}\to S^{N-1},\ \ v\mapsto v,$$
 > - from manifolds of dimensions $2n$ and $2n-1$.

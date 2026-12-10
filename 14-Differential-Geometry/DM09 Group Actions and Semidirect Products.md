@@ -178,7 +178,11 @@ flowchart LR
 >
 > **2.** The map $\psi:H\to G$, $h\mapsto(e,h)$ is a homomorphism with $\pi\circ\psi=\mathrm{id}_H$ and image $\tilde H$.
 >
-> **3.** Finally $(n,e)(e,h)=(n\,\theta_e(e),h)=(n,h)$ gives (c). $\square$ Conjugation by $\tilde H$ acts on $\tilde N$ as $\theta$: $(e,h)(n,e)(e,h)^{-1}=(\theta_h(n),e)$.
+> **3.** Finally $(n,e)(e,h)=(n\,\theta_e(e),h)=(n,h)$ gives (c). $\square$ Conjugation by $\tilde H$ acts on $\tilde N$ as $\theta$:
+>
+> $$
+> (e,h)(n,e)(e,h)^{-1}=(\theta_h(n),e).
+> $$
 
 > [!theorem] Theorem 7.35, the internal semidirect product (Lee; HW6 Q3)
 > Let $G$ be a Lie group and $N,H\le G$ **closed** Lie subgroups with $N$ normal, $N\cap H=\{e\}$ and $NH=G$. Then $(n,h)\mapsto nh$ is a Lie group **isomorphism** $N\rtimes_\theta H\to G$, where $\theta_h(n)=hnh^{-1}$ is conjugation.
@@ -218,13 +222,17 @@ flowchart LR
 > * **The affine group of the line** $\mathrm{Aff}(1)=\mathbb R\rtimes\mathbb R^\times$: $f_{b,a}(x)=ax+b$ satisfies $f_{b_1,a_1}\circ f_{b_2,a_2}=f_{b_1+a_1b_2,\;a_1a_2}$, the semidirect law. For $f_1=1.9x+0.7$ and $f_2=0.4x-1.3$ at $x_0=0.55$ both sides give $-1.352000$ (figure C).
 
 > [!pitfall] Not every extension splits: $SU(2)\to SO(3)$
-> The double cover $q:SU(2)\to SO(3)$ is a surjective homomorphism with kernel $\{\pm1\}$, but there is **no** homomorphism $\psi:SO(3)\to SU(2)$ with $q\circ\psi=\mathrm{id}$. If there were, Q3(a) would give $SU(2)\cong\{\pm1\}\rtimes SO(3)$, a manifold $\{\pm1\}\times SO(3)$ with **two** components; but $SU(2)\cong S^3$ is connected. (Equivalently, the 2-sheeted cover is non-trivial: $\pi_1(SO(3))=\mathbb Z/2$, [[PA15 Covering Spaces and the Fundamental Group]] §5.) So "kernel + surjection" is not enough; the section $\psi$ is the essential extra datum.
+> The double cover $q:SU(2)\to SO(3)$ is a surjective homomorphism with kernel $\{\pm1\}$, but there is **no** homomorphism $\psi:SO(3)\to SU(2)$ with $q\circ\psi=\mathrm{id}$.
+>
+> If there were, Q3(a) would give $SU(2)\cong\{\pm1\}\rtimes SO(3)$, a manifold $\{\pm1\}\times SO(3)$ with **two** components; but $SU(2)\cong S^3$ is connected. (Equivalently, the 2-sheeted cover is non-trivial: $\pi_1(SO(3))=\mathbb Z/2$, [[PA15 Covering Spaces and the Fundamental Group]] §5.) So "kernel + surjection" is not enough; the section $\psi$ is the essential extra datum.
 
 ## 4. Homogeneous spaces (preview)
 <span class="scope-extra-book">extra · book</span> *[[John M. Lee - Introduction to Smooth Manifolds.pdf#page=569|Lee Thm 21.17, p. 551]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=570|Lee Thm 21.18, p. 552]]* · <span class="scope-extra-beyond">extra · beyond</span> *dimension counts*
 
 > [!key] Transitive actions give quotients
-> If $G$ acts **transitively** on $M$ and $p\in M$, then $\theta^{(p)}:G\to M$ is a **surjective submersion** (constant rank by Thm 7.25, surjective by transitivity, so a submersion by the Global Rank Theorem), with fibre $(\theta^{(p)})^{-1}(g_0\cdot p)=g_0G_p$ a left coset. For a closed subgroup $H\le G$ the coset space $G/H$ is a manifold of dimension $\dim G-\dim H$ with a unique smooth structure making $G\to G/H$ a submersion (Lee Thm 21.17), and (Lee Thm 21.18) the induced bijection $G/G_p\to M$, $gG_p\mapsto g\cdot p$, is a **diffeomorphism**: every manifold with a transitive Lie group action is a **homogeneous space** $G/G_p$.
+> If $G$ acts **transitively** on $M$ and $p\in M$, then $\theta^{(p)}:G\to M$ is a **surjective submersion** (constant rank by Thm 7.25, surjective by transitivity, so a submersion by the Global Rank Theorem), with fibre $(\theta^{(p)})^{-1}(g_0\cdot p)=g_0G_p$ a left coset.
+>
+> For a closed subgroup $H\le G$ the coset space $G/H$ is a manifold of dimension $\dim G-\dim H$ with a unique smooth structure making $G\to G/H$ a submersion (Lee Thm 21.17), and (Lee Thm 21.18) the induced bijection $G/G_p\to M$, $gG_p\mapsto g\cdot p$, is a **diffeomorphism**: every manifold with a transitive Lie group action is a **homogeneous space** $G/G_p$.
 
 > [!example] Homogeneous spaces, with dimension counts
 > * $S^n=O(n+1)/O(n)=SO(n+1)/SO(n)$: $\dim=\tfrac{n(n+1)}2-\tfrac{n(n-1)}2=n$ ✓.

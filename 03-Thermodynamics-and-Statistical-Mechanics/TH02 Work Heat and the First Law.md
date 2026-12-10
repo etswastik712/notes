@@ -62,7 +62,11 @@ flowchart LR
 > [!intuition] Work is organised energy transfer, heat is disorganised
 > Pushing a piston moves *all* molecules in step (work). Warming through a wall nudges molecules at random (heat). Both move energy; only the first can lift a weight.
 
-We now consider transformations between equilibrium states, achieved by applying work or heat. A **quasi-static** transformation is performed slowly enough that the system is always in equilibrium, so its coordinates exist at every stage. For such a transformation the state functions split into **generalised displacements** $\{x_i\}$ (usually extensive) and conjugate **generalised forces** $\{J_i\}$ (intensive), and the work done *on* the system is
+We now consider transformations between equilibrium states, achieved by applying work or heat.
+
+A **quasi-static** transformation is performed slowly enough that the system is always in equilibrium, so its coordinates exist at every stage.
+
+For such a transformation the state functions split into **generalised displacements** $\{x_i\}$ (usually extensive) and conjugate **generalised forces** $\{J_i\}$ (intensive), and the work done *on* the system is
 $$\bar\mathrm dW=\sum_iJ_i\,\mathrm dx_i .$$
 
 | system | force $J$ | displacement $x$ |
@@ -123,7 +127,9 @@ $$\boxed{\ \Delta Q\equiv\Delta E-\Delta W\ ,\qquad\bar\mathrm dQ=\mathrm dE-\ba
 > [!intuition] Why free expansion tells you about $U$
 > The gas expands into a vacuum: it does no work and exchanges no heat, so $\Delta U=0$. If the temperature does not change then $U$ cannot depend on volume: $U=U(T)$ for an ideal gas.
 
-If a gas expands **adiabatically** (no heat, $\Delta Q=0$) into a vacuum from $V_i$ to $V_f$, not necessarily quasi-statically, no external work is done ($\Delta W=0$), so $\Delta E=0$. Observation: for a (dilute) gas the **temperature is unchanged**. Since $P$ and $V$ changed but $T$ did not, the internal energy cannot depend on $V$ at fixed $T$:
+If a gas expands **adiabatically** (no heat, $\Delta Q=0$) into a vacuum from $V_i$ to $V_f$, not necessarily quasi-statically, no external work is done ($\Delta W=0$), so $\Delta E=0$.
+
+Observation: for a (dilute) gas the **temperature is unchanged**. Since $P$ and $V$ changed but $T$ did not, the internal energy cannot depend on $V$ at fixed $T$:
 $$E(V,T)=E(T)\qquad\text{for the ideal gas}.$$
 This is a consequence of the equation of state $PV\propto T$: in [[TH05 Potentials Maxwell Relations Stability and the Third Law]] we prove $(\partial E/\partial V)_T=T(\partial P/\partial T)_V-P$, which vanishes for $P=Nk_BT/V$.
 
@@ -146,7 +152,16 @@ $C_P>C_V$ since some of the heat goes into the work of changing the volume. (Tha
 - **Thermal responses**: the expansivity $\alpha_P=\frac1V(\partial V/\partial T)_P$ (called $\beta$ in [[TH01 Temperature and the Zeroth Law]]); ideal gas $\alpha_P=1/T$.
 
 > [!derivation] Derivation · Mayer's relation for the ideal gas
-> Since $E=E(T)$, $(\partial E/\partial T)_V=(\partial E/\partial T)_P=\mathrm dE/\mathrm dT$. Then
+> Since $E=E(T)$,
+>
+> $$
+> \begin{aligned}
+> (\partial E/\partial T)_V&=(\partial E/\partial T)_P\\
+> &=\mathrm dE/\mathrm dT
+> \end{aligned}.
+> $$
+>
+> Then
 > $$C_P-C_V=P\Big(\frac{\partial V}{\partial T}\Big)_P=PV\alpha_P=\frac{PV}{T}\equiv Nk_B,$$
 > where the last step uses extensivity: $PV/T$ is proportional to the number of particles, and the constant is Boltzmann's constant ($k_B=1.380649\times10^{-23}$ J K$^{-1}$; the lecture rounds to $1.4\times10^{-23}$). Per mole, $c_P-c_V=R=8.314$ J mol$^{-1}$K$^{-1}$.
 

@@ -130,7 +130,9 @@ flowchart LR
 
 
 > [!derivation] Derivation · 🔵 Extra (not derived in the slides): Nonlinear diffusion near the angle of repose; crater degradation
-> **1.** The measured $Q(S)$ curve is fitted by $q=-\dfrac{\kappa_h S}{1-(S/S_c)^2}$ (quoted, after Roering et al. 1999): linear for $S\ll S_c$, divergent as $S\to S_c$ (the flux becomes unlimited: a slope cannot exceed the angle of repose without failing). *Crater rims* and *scarps* degrade by the linear part: an initially sharp topography of relief $h$ and horizontal size $\ell$ relaxes with the diffusion time $t\sim\ell^2/(4\kappa_h)$.
+> **1.** The measured $Q(S)$ curve is fitted by $q=-\dfrac{\kappa_h S}{1-(S/S_c)^2}$ (quoted, after Roering et al. 1999): linear for $S\ll S_c$, divergent as $S\to S_c$ (the flux becomes unlimited: a slope cannot exceed the angle of repose without failing).
+>
+> *Crater rims* and *scarps* degrade by the linear part: an initially sharp topography of relief $h$ and horizontal size $\ell$ relaxes with the diffusion time $t\sim\ell^2/(4\kappa_h)$.
 >
 > **2.** With the lunar value $\kappa_h\sim5\times10^{-6}$ m$^2$yr$^{-1}$ (5 m$^2$Myr$^{-1}$, order of magnitude), a crater of radius $50$ m is smoothed in $\sim10^8$ yr, a $500$ m crater in $10^{10}$ yr — which is why small lunar craters are subdued and big ones are fresh, and why crater degradation can be used as a clock (Mars: slide 117 and 120).
 
@@ -223,7 +225,9 @@ flowchart LR
 
 <!-- ls-depth:LS12:2 -->
 > [!derivation] Derivation · 🔵 Extra (computed): reading the age of a fault scarp from its shape
-> A fault or terrace riser that offsets the ground by a vertical step of height $h$ at $t=0$ is smoothed by $\partial_tz=D\,\partial_x^2z$. By the Fourier solution ([[Fourier and Laplace Transforms]] §6.1) the **slope** of the profile is the step's derivative (a delta function) convolved with the heat kernel, i.e. a **Gaussian of variance $2Dt$ and area $h$**:
+> A fault or terrace riser that offsets the ground by a vertical step of height $h$ at $t=0$ is smoothed by $\partial_tz=D\,\partial_x^2z$.
+>
+> By the Fourier solution ([[Fourier and Laplace Transforms]] §6.1) the **slope** of the profile is the step's derivative (a delta function) convolved with the heat kernel, i.e. a **Gaussian of variance $2Dt$ and area $h$**:
 > $$\frac{\partial z}{\partial x}=-\frac{h}{\sqrt{4\pi Dt}}\,e^{-x^2/4Dt},\qquad S_{max}=\frac{h}{\sqrt{4\pi Dt}},\qquad\text{width}\sim4\sqrt{Dt}.$$
 > *So the maximum slope falls as $t^{-1/2}$ and the scarp widens as $t^{1/2}$.* For $h=10$ m and $D=0.01\ \mathrm{m^2yr^{-1}}$ (`scripts/ls_depth_numbers.py`):
 > | age | $Dt$ | max slope | width |
@@ -232,7 +236,9 @@ flowchart LR
 > | **10 kyr** | 100 m² | **0.28 ($16^\circ$)** | 40 m |
 > | 100 kyr | 1000 m² | 0.089 ($5^\circ$) | 126 m |
 > | 1 Myr | 10⁴ m² | 0.028 ($1.6^\circ$) | 400 m |
-> Inverting: *measure the maximum slope of a scarp of known offset and you know $Dt$*; with $D$ calibrated on scarps of known age (shorelines, dated terraces) this gives a **diffusion-age** (the approach of Hanks and others, recalled, `[verify]`). The same Gaussian argument gives the time for a sinusoidal ridge–valley pattern to decay: $\tau=\lambda^2/4\pi^2D$, $25$ kyr for $\lambda=100$ m.
+> Inverting: *measure the maximum slope of a scarp of known offset and you know $Dt$*; with $D$ calibrated on scarps of known age (shorelines, dated terraces) this gives a **diffusion-age** (the approach of Hanks and others, recalled, `[verify]`).
+>
+> The same Gaussian argument gives the time for a sinusoidal ridge–valley pattern to decay: $\tau=\lambda^2/4\pi^2D$, $25$ kyr for $\lambda=100$ m.
 
 > [!question] Check yourself (answers below)
 > 1. A 5 m scarp has maximum slope 0.10 today. With $D=0.005\ \mathrm{m^2yr^{-1}}$ what is its age?

@@ -62,7 +62,9 @@ flowchart LR
 > [!definition] Definition
 > An **ideal gas** obeys
 > $$PV=Nk_BT\ (=nRT),\qquad E=E(T)\ \text{(independent of $V$)}.$$
-> It is the dilute limit of every real gas ([[TH01 Temperature and the Zeroth Law]] §4); the second property follows from the first (proved in [[TH05 Potentials Maxwell Relations Stability and the Third Law]]) and is checked by **Joule's free expansion** ([[TH02 Work Heat and the First Law]] §4). Then $\kappa_T=1/P$, $\alpha_P=1/T$ and $C_P-C_V=Nk_B$.
+> It is the dilute limit of every real gas ([[TH01 Temperature and the Zeroth Law]] §4); the second property follows from the first (proved in [[TH05 Potentials Maxwell Relations Stability and the Third Law]]) and is checked by **Joule's free expansion** ([[TH02 Work Heat and the First Law]] §4).
+>
+> Then $\kappa_T=1/P$, $\alpha_P=1/T$ and $C_P-C_V=Nk_B$.
 
 For atmospheric work the same law appears per unit mass as $P=\rho R_dT$ with $R_d=R/M=287.0$ J kg$^{-1}$K$^{-1}$ for dry air ($M=28.97$ g mol$^{-1}$) ([[Ideal Gas Law]], [[CL05 Thermodynamic State of the Atmosphere]]).
 
@@ -100,7 +102,9 @@ For a monatomic ideal gas $E=\tfrac32Nk_BT=\tfrac32PV$. Along a quasi-static pat
 $$\bar\mathrm dQ=\mathrm dE-\bar\mathrm dW=\mathrm d\Big(\tfrac32PV\Big)+P\,\mathrm dV=\tfrac32V\,\mathrm dP+\tfrac52P\,\mathrm dV .$$
 The **adiabatic** condition $\bar\mathrm dQ=0$ gives
 $$\frac{\mathrm dP}P+\frac53\frac{\mathrm dV}V=0\ \Longrightarrow\ \boxed{\ PV^\gamma=\text{const},\quad\gamma=\frac53\ }$$
-The adiabats are distinct from the isotherms ($PV=$ const) and steeper; two of each intersect to make a **Carnot cycle** ([[TH04 The Second Law Carnot Engines and Entropy]]). The assumption $E\propto T$ is not necessary: the lecture notes that adiabatics can be constructed for any $E(T)$ (and for any two-parameter system $E(J,x)$).
+The adiabats are distinct from the isotherms ($PV=$ const) and steeper; two of each intersect to make a **Carnot cycle** ([[TH04 The Second Law Carnot Engines and Entropy]]).
+
+The assumption $E\propto T$ is not necessary: the lecture notes that adiabatics can be constructed for any $E(T)$ (and for any two-parameter system $E(J,x)$).
 
 > [!derivation] Derivation · Compare slopes at the same state
 > **1.** The [[physics/thermodynamics-stat-mech/lecture-notes-slides/notes.pdf#page=4|notebook, p. 4]] compares an isotherm and an adiabat through the same $(P,V)$.
@@ -140,7 +144,11 @@ The adiabats are distinct from the isotherms ($PV=$ const) and steeper; two of e
 > $$
 
 > [!example] Compressing air (recomputed)
-> Reversible adiabatic compression of air ($\gamma=1.4$) from 300 K and 1 atm by a **volume ratio 10**: $T_2=300\times10^{0.4}=754$ K, $P_2=10^{1.4}=25.1$ atm. By a ratio **15** (a diesel engine): $T_2=886$ K and $P_2=44.3$ atm, well above the ignition temperature of diesel fuel; the work done **on** the gas per mole is $C_V(T_2-T_1)=20.79\times586=12.2$ kJ. A bicycle pump heats by the same mechanism: compression is fast compared with heat loss, so it is nearly adiabatic.
+> Reversible adiabatic compression of air ($\gamma=1.4$) from 300 K and 1 atm by a **volume ratio 10**: $T_2=300\times10^{0.4}=754$ K, $P_2=10^{1.4}=25.1$ atm.
+>
+> By a ratio **15** (a diesel engine): $T_2=886$ K and $P_2=44.3$ atm, well above the ignition temperature of diesel fuel; the work done **on** the gas per mole is $C_V(T_2-T_1)=20.79\times586=12.2$ kJ.
+>
+> A bicycle pump heats by the same mechanism: compression is fast compared with heat loss, so it is nearly adiabatic.
 > **Expansion:** doubling the volume of 1 L of air at 1 atm adiabatically gives $P_2=0.379$ atm and the work done by the gas $=(P_1V_1-P_2V_2)/(\gamma-1)=61.3$ J, against $70.2$ J for the isothermal case ($P_1V_1\ln2$).
 
 > [!pitfall] Adiabatic is not isothermal
@@ -163,7 +171,11 @@ $$F=A\,\mathrm dP=-\frac{\gamma PA^2}{V}\,x\ \Longrightarrow\ \omega=A\sqrt{\fra
 > [!intuition] Sound is adiabatic
 > Compressions and rarefactions pass too fast for heat to flow between neighbours, so the stiffness is $\gamma P$, not $P$, giving $c=\sqrt{\gamma RT/M}$ (343 m/s at 20 °C).
 
-A sound wave is a longitudinal compression: $c=\sqrt{K/\rho}$ with the bulk modulus $K$ of the medium. Newton took the compressions to be **isothermal**, $K_T=-V(\partial P/\partial V)_T=P$, giving $c=\sqrt{P/\rho}=\sqrt{RT/M}$; this is a factor $\sqrt\gamma=1.18$ too small (about $15\%$ below the measured value). **Laplace** realised the oscillations are too fast for heat to flow between the compressed and rarefied regions: they are **adiabatic**, $K_S=-V(\partial P/\partial V)_S=\gamma P$, so
+A sound wave is a longitudinal compression: $c=\sqrt{K/\rho}$ with the bulk modulus $K$ of the medium.
+
+Newton took the compressions to be **isothermal**, $K_T=-V(\partial P/\partial V)_T=P$, giving $c=\sqrt{P/\rho}=\sqrt{RT/M}$; this is a factor $\sqrt\gamma=1.18$ too small (about $15\%$ below the measured value).
+
+**Laplace** realised the oscillations are too fast for heat to flow between the compressed and rarefied regions: they are **adiabatic**, $K_S=-V(\partial P/\partial V)_S=\gamma P$, so
 $$\boxed{\ c=\sqrt{\frac{\gamma P}\rho}=\sqrt{\frac{\gamma RT}M}\ }$$
 
 | | formula | air at 0 °C | air at 20 °C |
@@ -186,7 +198,9 @@ $$\boxed{\ c=\sqrt{\frac{\gamma P}\rho}=\sqrt{\frac{\gamma RT}M}\ }$$
 
 A parcel of air rising or sinking quickly exchanges negligible heat with its surroundings and stays close to the **adiabat**. In hydrostatic balance $\mathrm dP/\mathrm dz=-\rho g=-Pg/(R_dT)$, and from $T^\gamma P^{1-\gamma}=$ const, $\mathrm dT/T=\frac{\gamma-1}\gamma\,\mathrm dP/P=\frac{R_d}{c_p}\mathrm dP/P$. Combining,
 $$\boxed{\ \frac{\mathrm dT}{\mathrm dz}=-\frac g{c_p}\equiv-\Gamma_d=-9.77\ \text{K km}^{-1}}$$
-the **dry adiabatic lapse rate** (with $g=9.807$ m s$^{-2}$, $c_p=1004$ J kg$^{-1}$K$^{-1}$), derived from the first law and hydrostatic balance in [[CL09 Radiative-Convective Equilibrium]]; the invariant $\theta=T(P_0/P)^{R_d/c_p}$ ([[Adiabatic Process and Potential Temperature]]) is the temperature a parcel would have if brought adiabatically to the reference pressure $P_0$. Rising 3 km, a dry parcel cools by $29$ K; a parcel that rises and condenses cools more slowly because latent heat is released ([[Clausius-Clapeyron Relation]]), which is the origin of the warm foehn and chinook winds.
+the **dry adiabatic lapse rate** (with $g=9.807$ m s$^{-2}$, $c_p=1004$ J kg$^{-1}$K$^{-1}$), derived from the first law and hydrostatic balance in [[CL09 Radiative-Convective Equilibrium]]; the invariant $\theta=T(P_0/P)^{R_d/c_p}$ ([[Adiabatic Process and Potential Temperature]]) is the temperature a parcel would have if brought adiabatically to the reference pressure $P_0$.
+
+Rising 3 km, a dry parcel cools by $29$ K; a parcel that rises and condenses cools more slowly because latent heat is released ([[Clausius-Clapeyron Relation]]), which is the origin of the warm foehn and chinook winds.
 
 > [!connection] Same equation, three uses
 > The relation $PV^\gamma=$ const sets (i) the **temperature change on compression** (engines, pumps), (ii) the **speed of sound** (acoustics) and (iii) the **lapse rate** (meteorology): in each case it is the statement that no heat flows during the change.

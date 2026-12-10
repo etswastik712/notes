@@ -30,7 +30,9 @@ tags: [subject/eco-evo, type/concept, extra/book, extra/beyond, src/paper, src/o
 > $M=50$, $n=40$: $m=20$: $\hat N=99$, SE 11, approximate 95 % interval 76–121. $m=8$: $\hat N=231$, SE 59, interval 116–347. $m=3$: $\hat N=522$, SE 213, interval 104–940. A problem sample $M=40$, $n=50$, $m=10$: $\hat N_{LP}=200$, Chapman 189, SE 42 (108–271). **Fewer recaptures, much less information.**
 > **General form:** $\hat N=C/\hat p$ (count over detection probability). With per-occasion capture probability $p=0.1$ and $K=10$ occasions, the chance of at least one capture is $1-0.9^{10}=0.651$; $C=30$ distinct animals then give $\hat N=46$.
 
-**Assumptions.** A *closed* population (no births, deaths, immigration, emigration during the study), equal capture probability for all individuals (relaxed by models of heterogeneity, $M_h$), marks that are not lost and are always recognised. **Open** models (Cormack-Jolly-Seber) estimate survival and recruitment from several occasions; multi-occasion closed models use the full capture history matrix ([[Tiger Population Surveys]]).
+**Assumptions.** A *closed* population (no births, deaths, immigration, emigration during the study), equal capture probability for all individuals (relaxed by models of heterogeneity, $M_h$), marks that are not lost and are always recognised.
+
+**Open** models (Cormack-Jolly-Seber) estimate survival and recruitment from several occasions; multi-occasion closed models use the full capture history matrix ([[Tiger Population Surveys]]).
 
 > [!pitfall] The estimate hides unmarked animals' behaviour
 > "Trap-happy" or "trap-shy" animals bias $\hat p$; marking itself can change survival; if capture depends on the animal, $\hat N$ is biased low. Sampling theory: [[Probability - Course Map]]. Tool in conservation: [[EE07 Conservation Biology]].

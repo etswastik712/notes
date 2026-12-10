@@ -20,7 +20,9 @@ tags: [subject/electrodynamics, type/chapter, taught, extra/book, extra/beyond, 
 > [!warning] Source status (every citation below was read in this session)
 > Overview item *"electromagnetic waves in vacuum and in matter"* (PH3114 outline; no lecture notes in the folder). **Griffiths and Jackson carry equal weight.**
 >
-> **Read directly:** Griffiths §9.1.4 (polarization, pp. 391-393), §9.2 (pp. 393-400: wave equation, monochromatic plane waves, Example 9.2, energy and momentum, radiation pressure, Table 9.1, Problems 9.9-9.11 as stated); Jackson §7.1 (pp. 295-299, plane waves in a nonconducting medium, equations (7.1)-(7.17)) and §7.2 (pp. 299-302, linear and circular polarization, Stokes parameters (7.18)-(7.28)). pdf = printed + 19 (Griffiths), + 26 (Jackson). **Not cited because not read:** Griffiths §9.1.1-9.1.3, Jackson §7.3 onward, Landau-Lifshitz Vol. 8 chapter on waves (only §75 was read for ED03), Feynman Vol. 2 (not in the folder).
+> **Read directly:** Griffiths §9.1.4 (polarization, pp. 391-393), §9.2 (pp. 393-400: wave equation, monochromatic plane waves, Example 9.2, energy and momentum, radiation pressure, Table 9.1, Problems 9.9-9.11 as stated); Jackson §7.1 (pp. 295-299, plane waves in a nonconducting medium, equations (7.1)-(7.17)) and §7.2 (pp. 299-302, linear and circular polarization, Stokes parameters (7.18)-(7.28)). pdf = printed + 19 (Griffiths), + 26 (Jackson).
+>
+> **Not cited because not read:** Griffiths §9.1.1-9.1.3, Jackson §7.3 onward, Landau-Lifshitz Vol. 8 chapter on waves (only §75 was read for ED03), Feynman Vol. 2 (not in the folder).
 
 > [!syllabus] Syllabus map
 > 🟢 **In course overview**: §1 the wave equation, §2 monochromatic plane waves and their structure, §3 energy, momentum, radiation pressure, §4 polarization.
@@ -37,7 +39,9 @@ tags: [subject/electrodynamics, type/chapter, taught, extra/book, extra/beyond, 
 > - explain what is special about non-sinusoidal and inhomogeneous plane waves.
 
 > [!intuition] The one-sentence story
-> Maxwell's equations in empty space are first-order and coupled; decoupling them costs a derivative and returns an ordinary wave equation for each field component, travelling at $1/\sqrt{\mu_0\epsilon_0}$, a number found from electrostatic and magnetostatic experiments with no reference to light. The first-order equations then pin down the *vector* structure: the wave is transverse, $\mathbf E$ and $\mathbf B$ in phase, perpendicular, with $|\mathbf E|=c|\mathbf B|$.
+> Maxwell's equations in empty space are first-order and coupled; decoupling them costs a derivative and returns an ordinary wave equation for each field component, travelling at $1/\sqrt{\mu_0\epsilon_0}$, a number found from electrostatic and magnetostatic experiments with no reference to light.
+>
+> The first-order equations then pin down the *vector* structure: the wave is transverse, $\mathbf E$ and $\mathbf B$ in phase, perpendicular, with $|\mathbf E|=c|\mathbf B|$.
 
 ```mermaid
 flowchart LR
@@ -64,7 +68,9 @@ Griffiths' comment: "We now have separate equations for $\mathbf E$ and $\mathbf
 $$v=\frac{1}{\sqrt{\mu_0\epsilon_0}}=3.00\times10^8\ \text{m/s}=c\qquad(9.42).$$
 
 > [!note] The history in one paragraph
-> Griffiths stresses how $\epsilon_0$ and $\mu_0$ entered electromagnetism: as constants in Coulomb's law and the Biot-Savart law, measured with pith balls, batteries and wires, "experiments having nothing whatever to do with light", yet their combination is the speed of light. He quotes Maxwell: "We can scarcely avoid the inference that light consists in the transverse undulations of the same medium which is the cause of electric and magnetic phenomena." And he notes that without Maxwell's displacement-current term the wave equation would not emerge, so there would be no electromagnetic theory of light (ED03).
+> Griffiths stresses how $\epsilon_0$ and $\mu_0$ entered electromagnetism: as constants in Coulomb's law and the Biot-Savart law, measured with pith balls, batteries and wires, "experiments having nothing whatever to do with light", yet their combination is the speed of light.
+>
+> He quotes Maxwell: "We can scarcely avoid the inference that light consists in the transverse undulations of the same medium which is the cause of electric and magnetic phenomena." And he notes that without Maxwell's displacement-current term the wave equation would not emerge, so there would be no electromagnetic theory of light (ED03).
 
 Jackson (§7.1) runs the same argument with harmonic time dependence $e^{-i\omega t}$ in a uniform isotropic linear medium ($\mathbf D=\epsilon\mathbf E$, $\mathbf B=\mu\mathbf H$): the equations (7.2), $\nabla\times\mathbf E-i\omega\mathbf B=0$ and $\nabla\times\mathbf B+i\omega\mu\epsilon\mathbf E=0$, combine into the Helmholtz equation (7.3), and a plane wave $e^{ikx-i\omega t}$ requires
 
@@ -131,7 +137,9 @@ $$Z_0=\sqrt{\mu_0/\epsilon_0}=376.7\ \Omega,$$
 "the impedance of free space" (Jackson). For $E_0=100$ V/m: $H_0=E_0/Z_0=0.265$ A/m.
 
 > [!example] Worked example 1 (Griffiths Problem 9.9b): a wave along $(1,1,1)$
-> Take $\lambda=500$ nm, so $k=1.2566\times10^7$ rad/m and $\omega=ck=3.767\times10^{15}$ rad/s; propagation $\hat{\mathbf k}=(1,1,1)/\sqrt3$; polarization parallel to the $xz$ plane means $\hat{\mathbf n}$ in the $xz$ plane and perpendicular to $\hat{\mathbf k}$: $\hat{\mathbf n}=(1,0,-1)/\sqrt2$. Then $\hat{\mathbf k}\times\hat{\mathbf n}=(-1,\,2,\,-1)/\sqrt6$ and, with $E_0=100$ V/m,
+> Take $\lambda=500$ nm, so $k=1.2566\times10^7$ rad/m and $\omega=ck=3.767\times10^{15}$ rad/s; propagation $\hat{\mathbf k}=(1,1,1)/\sqrt3$; polarization parallel to the $xz$ plane means $\hat{\mathbf n}$ in the $xz$ plane and perpendicular to $\hat{\mathbf k}$: $\hat{\mathbf n}=(1,0,-1)/\sqrt2$.
+>
+> Then $\hat{\mathbf k}\times\hat{\mathbf n}=(-1,\,2,\,-1)/\sqrt6$ and, with $E_0=100$ V/m,
 >
 > $$\mathbf E=E_0\cos(\mathbf k\!\cdot\!\mathbf r-\omega t)\tfrac{(1,0,-1)}{\sqrt2},\qquad\mathbf B=\tfrac{E_0}{c}\cos(\mathbf k\!\cdot\!\mathbf r-\omega t)\tfrac{(-1,2,-1)}{\sqrt6}.$$
 >
@@ -154,7 +162,9 @@ For the monochromatic wave, $B^2=E^2/c^2=\mu_0\epsilon_0E^2$ (Griffiths (9.54)),
 
 $$u=\epsilon_0E^2=\epsilon_0E_0^2\cos^2(kz-\omega t+\delta)\quad(9.55).$$
 
-The Poynting vector is $\mathbf S=\tfrac1{\mu_0}\mathbf E\times\mathbf B=c\epsilon_0E_0^2\cos^2(kz-\omega t+\delta)\hat{\mathbf z}=cu\,\hat{\mathbf z}$ (9.57): energy density times the wave velocity, as it must be, since in time $\Delta t$ a length $c\Delta t$ passes through area $A$ carrying energy $uAc\Delta t$ (Griffiths). The momentum density is $\mathbf g=\mathbf S/c^2=\tfrac uc\hat{\mathbf z}$ (9.58)-(9.59).
+The Poynting vector is $\mathbf S=\tfrac1{\mu_0}\mathbf E\times\mathbf B=c\epsilon_0E_0^2\cos^2(kz-\omega t+\delta)\hat{\mathbf z}=cu\,\hat{\mathbf z}$ (9.57): energy density times the wave velocity, as it must be, since in time $\Delta t$ a length $c\Delta t$ passes through area $A$ carrying energy $uAc\Delta t$ (Griffiths).
+
+The momentum density is $\mathbf g=\mathbf S/c^2=\tfrac uc\hat{\mathbf z}$ (9.58)-(9.59).
 
 At optical frequencies only averages matter; the average of $\cos^2$ over a cycle is $\tfrac12$:
 
@@ -203,10 +213,14 @@ with complex amplitudes $E_1,E_2$ (a phase difference is allowed).
 > $E_x=3\cos\omega t$, $E_y=3\cos(\omega t+\delta)$: $\delta=0$ linear at $45^\circ$; $\delta=90^\circ$ circle; $a_1=3,a_2=4,\delta=60^\circ$ a tilted ellipse (panel B). With $r=0,0.2,0.5$ the axis ratios are $1,\ 1.5,\ 3$.
 
 > [!example] Worked example 6: circular light has a steady flux (🔵)
-> A circularly polarized wave with $|\mathbf E|=E_0$ at all times has $S=c\epsilon_0E_0^2$ constant in time, whereas a linearly polarized wave of amplitude $E_0$ has $S=c\epsilon_0E_0^2\cos^2$, average $\tfrac12c\epsilon_0E_0^2$ (panel C). For $E_0=100$ V/m: $26.54$ W/m² versus an average of $13.27$ W/m²: a circular wave of *component* amplitude $E_0/\sqrt2$ would carry the same average as the linear one.
+> A circularly polarized wave with $|\mathbf E|=E_0$ at all times has $S=c\epsilon_0E_0^2$ constant in time, whereas a linearly polarized wave of amplitude $E_0$ has $S=c\epsilon_0E_0^2\cos^2$, average $\tfrac12c\epsilon_0E_0^2$ (panel C).
+>
+> For $E_0=100$ V/m: $26.54$ W/m² versus an average of $13.27$ W/m²: a circular wave of *component* amplitude $E_0/\sqrt2$ would carry the same average as the linear one.
 
 ### 4.3 Stokes parameters (🟡)
-To determine the state of polarization experimentally, Jackson introduces the four **Stokes parameters** (proposed by G. G. Stokes in 1852), quadratic in the fields and measurable from intensities using a linear polarizer and a quarter-wave plate. Writing the coefficients in (7.19) as $E_j=a_je^{i\delta_j}$ (7.26), in the linear basis (7.27):
+To determine the state of polarization experimentally, Jackson introduces the four **Stokes parameters** (proposed by G. G. Stokes in 1852), quadratic in the fields and measurable from intensities using a linear polarizer and a quarter-wave plate.
+
+Writing the coefficients in (7.19) as $E_j=a_je^{i\delta_j}$ (7.26), in the linear basis (7.27):
 
 $$s_0=a_1^2+a_2^2,\quad s_1=a_1^2-a_2^2,\quad s_2=2a_1a_2\cos(\delta_2-\delta_1),\quad s_3=2a_1a_2\sin(\delta_2-\delta_1).$$
 

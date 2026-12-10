@@ -48,7 +48,9 @@ tags: [subject/probability, type/chapter, taught, extra/beyond, src/lecture-note
 *A: the two preimages $(y_1,y_2)$, $(y_2,y_1)$ of a point of the ordered region (§1). B: for exponentials the minimum and the gap are independent (§3; 2500 samples, contours of the product density). C: the joint pmf of two multinomial counts, $n=10$, $p=(0.2,0.3,0.5)$, with the $2\sigma$ ellipse of $n(\mathrm{diag}\,p-pp^{\mathsf T})$ (§4). Numbers: `scripts/pr08_numbers.py`; `scripts/fig_pr08.py`.*
 
 > [!tip] 🔬 Interactive: the $k$-th order statistic
-> Open [▶ pr_order_statistics.html](../Assets/interactive/pr_order_statistics.html) (self-contained, works offline). Choose a distribution (uniform, exponential, normal), $n$ and $k$: the thick curve is $\frac{n!}{(k-1)!(n-k)!}F^{k-1}(1-F)^{n-k}f$, the thin ones are the other order statistics, the histogram is a 4000-sample simulation; on the right the mean gaps between consecutive points, which for the exponential are exactly $1/(n-k+1)$.
+> Open [▶ pr_order_statistics.html](../Assets/interactive/pr_order_statistics.html) (self-contained, works offline).
+>
+> Choose a distribution (uniform, exponential, normal), $n$ and $k$: the thick curve is $\frac{n!}{(k-1)!(n-k)!}F^{k-1}(1-F)^{n-k}f$, the thin ones are the other order statistics, the histogram is a 4000-sample simulation; on the right the mean gaps between consecutive points, which for the exponential are exactly $1/(n-k+1)$.
 
 ## 1. Problem 1: the joint density of the minimum and the maximum #quiz/pr-hw5
 <span class="scope-taught">taught</span> *Source: HW5 Q1 and the instructor's solution*
@@ -88,7 +90,9 @@ Let $X_1,X_2$ be iid with pdf $f$ and cdf $F$, $Y_1=\min\{X_1,X_2\}$, $Y_2=\max\
 ## 2. The $k$-th order statistic 🔵 #quiz/pr-hw5
 <span class="scope-extra-beyond">extra · beyond</span> *my derivation, checked by simulation*
 
-Integrating the joint density gets the marginal of one coordinate, but a direct count is quicker. $Y_{(k)}\in dy$ means: exactly $k-1$ of the $n$ values lie below $y$ (probability $F(y)$ each), one lies in $dy$ (probability $f(y)dy$), and $n-k$ lie above ($1-F(y)$ each); the number of ways to choose the labels is the multinomial coefficient $\frac{n!}{(k-1)!\,1!\,(n-k)!}$:
+Integrating the joint density gets the marginal of one coordinate, but a direct count is quicker.
+
+$Y_{(k)}\in dy$ means: exactly $k-1$ of the $n$ values lie below $y$ (probability $F(y)$ each), one lies in $dy$ (probability $f(y)dy$), and $n-k$ lie above ($1-F(y)$ each); the number of ways to choose the labels is the multinomial coefficient $\frac{n!}{(k-1)!\,1!\,(n-k)!}$:
 $$\boxed{f_{Y_{(k)}}(y)=\frac{n!}{(k-1)!\,(n-k)!}\,F(y)^{k-1}\big(1-F(y)\big)^{n-k}f(y)}$$
 For $k=1$: $nf(1-F)^{n-1}$ (the minimum); for $k=n$: $nF^{n-1}f$ (the maximum). **Uniform$(0,1)$:** $F(y)=y$, so $f_{Y_{(k)}}\propto y^{k-1}(1-y)^{n-k}$, i.e. $Y_{(k)}\sim\mathrm{Beta}(k,n-k+1)$ with mean $\frac k{n+1}$ (the $n$ points cut the unit interval into $n+1$ gaps of mean length $\frac1{n+1}$).
 
@@ -107,7 +111,9 @@ Let $X_1,X_2\sim\mathrm{Expo}(\lambda)$ be independent, $Y_1=\min$, $Y_2=\max$ (
 > $$f_{Y_1,G}(y_1,g)=2\lambda^2e^{-\lambda(2y_1+g)}=\big(2\lambda e^{-2\lambda y_1}\big)\big(\lambda e^{-\lambda g}\big),\qquad y_1>0,\ g>0.$$
 
 > [!example] (c) the marginal of $G$ and (d) independence
-> The density **factorises** into a function of $y_1$ times a function of $g$ on the rectangle $y_1>0,g>0$ (a product region): integrating out $y_1$ leaves $\lambda e^{-\lambda g}$, so **$G=Y_2-Y_1\sim\mathrm{Expo}(\lambda)$** (c); integrating out $g$ leaves $2\lambda e^{-2\lambda y_1}$ (consistent with (a)); and since the joint density is the product of the marginals, **$Y_1$ and $Y_2-Y_1$ are independent** (d). *Numbers:* $E[G]=0.50048$ ($1/\lambda=0.5$), $\mathrm{Var}\,G=0.25011$ ($1/\lambda^2=0.25$); $P(G>0.3)=0.5495$ against $e^{-0.6}=0.5488$; sample correlation of $Y_1,G$: $-0.0008$; $P(Y_1>0.2,G>0.3)=0.24698$ against the product $0.24713$.
+> The density **factorises** into a function of $y_1$ times a function of $g$ on the rectangle $y_1>0,g>0$ (a product region): integrating out $y_1$ leaves $\lambda e^{-\lambda g}$, so **$G=Y_2-Y_1\sim\mathrm{Expo}(\lambda)$** (c); integrating out $g$ leaves $2\lambda e^{-2\lambda y_1}$ (consistent with (a)); and since the joint density is the product of the marginals, **$Y_1$ and $Y_2-Y_1$ are independent** (d).
+>
+> *Numbers:* $E[G]=0.50048$ ($1/\lambda=0.5$), $\mathrm{Var}\,G=0.25011$ ($1/\lambda^2=0.25$); $P(G>0.3)=0.5495$ against $e^{-0.6}=0.5488$; sample correlation of $Y_1,G$: $-0.0008$; $P(Y_1>0.2,G>0.3)=0.24698$ against the product $0.24713$.
 > *Meaning:* after the first clock rings, the survivor's remaining waiting time is again $\mathrm{Expo}(\lambda)$ (the memoryless property, [[Memoryless Property]]) and **does not depend on when** the first one rang.
 
 > [!example] (e) variance and correlation — done in class
@@ -123,7 +129,9 @@ Let $X_1,X_2\sim\mathrm{Expo}(\lambda)$ be independent, $Y_1=\min$, $Y_2=\max$ (
 > > [!verify] A reading problem on the sheet
 > > The sheet reads "Show $\mathrm{Var}(Y_\cdot)=5/(4\lambda^2)$ and that $\mathrm{Corr}(Y_1,Y_2)=1/\sqrt5$". The value $\frac5{4\lambda^2}$ is $\mathrm{Var}(Y_2)$; with $Y_1\sim\mathrm{Expo}(2\lambda)$ one has $\mathrm{Var}(Y_1)=\frac1{4\lambda^2}$ (the OCR of the other tool wrote $Y_1$; the subscript in the handwriting is ambiguous). The correlation $1/\sqrt5$ is consistent only with $\mathrm{Var}(Y_2)=\frac5{4\lambda^2}$.
 
-**Reliability reading** 🔵. Two components in parallel with independent lifetimes $\mathrm{Expo}(\lambda)$, $\lambda=0.1$ per hour: the first failure comes at mean $\frac1{2\lambda}=5$ h, the system fails at $E[Y_2]=\frac3{2\lambda}=15$ h, and $P(\text{second fails more than 10 h after the first})=e^{-\lambda\cdot10}=e^{-1}=0.3679$ **whatever the time of the first failure** (independence).
+**Reliability reading** 🔵.
+
+Two components in parallel with independent lifetimes $\mathrm{Expo}(\lambda)$, $\lambda=0.1$ per hour: the first failure comes at mean $\frac1{2\lambda}=5$ h, the system fails at $E[Y_2]=\frac3{2\lambda}=15$ h, and $P(\text{second fails more than 10 h after the first})=e^{-\lambda\cdot10}=e^{-1}=0.3679$ **whatever the time of the first failure** (independence).
 
 > [!key] The Rényi gaps for $n$ exponentials 🔵
 > - For $n$ iid $\mathrm{Expo}(\lambda)$ variables, the **spacings** $Y_{(1)},\ Y_{(2)}-Y_{(1)},\dots,Y_{(n)}-Y_{(n-1)}$ are **independent** and $Y_{(k)}-Y_{(k-1)}\sim\mathrm{Expo}\big((n-k+1)\lambda\big)$ ($Y_{(0)}=0$).
@@ -164,7 +172,11 @@ $$\Sigma=\begin{pmatrix}1.6&-0.6&-1.0\\-0.6&2.1&-1.5\\-1.0&-1.5&2.5\end{pmatrix}
 A $10^6$-draw simulation gives $\mathrm{Cov}(X_1,X_2)=-0.5994$ against $-np_1p_2=-0.6$.
 
 > [!key] Why the covariance is negative and $\Sigma$ is singular 🔵
-> The counts satisfy $X_1+\dots+X_k=n$ **exactly**, so $\mathrm{Var}(\sum X_i)=\mathbf 1^{\mathsf T}\Sigma\mathbf 1=0$: the vector $(1,\dots,1)$ is in the kernel (eigenvalues for the example: $0,\ 2.318975,\ 3.881025$) and $\Sigma$ has **rank $k-1$**, the largest possible. If one count is large the others must be small: $\mathrm{Corr}(X_i,X_k)=-\sqrt{\dfrac{p_ip_k}{(1-p_i)(1-p_k)}}$ (example: $-0.32733$). For a fair die rolled $12$ times: $\mathrm{Var}(X_i)=1.6667$, $\mathrm{Cov}=-\frac13$, $\mathrm{Corr}=-\frac15$ for every pair; $P(\text{every face exactly twice})=\frac{12!}{(2!)^66^{12}}=0.003438$ (one in $291$) and $P(\text{no face missing})=0.437816$ (inclusion–exclusion).
+> The counts satisfy $X_1+\dots+X_k=n$ **exactly**, so $\mathrm{Var}(\sum X_i)=\mathbf 1^{\mathsf T}\Sigma\mathbf 1=0$: the vector $(1,\dots,1)$ is in the kernel (eigenvalues for the example: $0,\ 2.318975,\ 3.881025$) and $\Sigma$ has **rank $k-1$**, the largest possible.
+>
+> If one count is large the others must be small: $\mathrm{Corr}(X_i,X_k)=-\sqrt{\dfrac{p_ip_k}{(1-p_i)(1-p_k)}}$ (example: $-0.32733$).
+>
+> For a fair die rolled $12$ times: $\mathrm{Var}(X_i)=1.6667$, $\mathrm{Cov}=-\frac13$, $\mathrm{Corr}=-\frac15$ for every pair; $P(\text{every face exactly twice})=\frac{12!}{(2!)^66^{12}}=0.003438$ (one in $291$) and $P(\text{no face missing})=0.437816$ (inclusion–exclusion).
 > **Marginals and conditionals** (extra · beyond): each $X_i\sim\mathrm{Bin}(n,p_i)$ ($P(X_1=2)=0.301990$ from the pmf and from $\mathrm{Bin}(10,0.2)$) and, given $X_2=x_2$, $X_1\sim\mathrm{Bin}\big(n-x_2,\frac{p_1}{1-p_2}\big)$ (checked to $2\times10^{-16}$ for $x_2=3$: $\mathrm{Bin}(7,\frac27)$, $E[X_1\mid X_2=3]=2$).
 > **Poissonisation** (extra · beyond): if $N_i\sim\mathrm{Poisson}(\mu p_i)$ are independent, then *given* $N_1+\dots+N_k=n$ the vector is $\mathrm{Mult}_k(n,p)$ (checked exactly for $n=4$, $\mu=3$: maximum pmf difference $6\times10^{-17}$); a Poisson number of trials turns the counts independent (the negative covariance disappears because $n$ is no longer fixed).
 

@@ -68,9 +68,17 @@ $$V(x)=\tfrac12m\omega^2x^2,\qquad\hat H=\frac{\hat p^2}{2m}+\tfrac12m\omega^2\h
 The lecture opens with a classical question: ***what is the classical probability of finding the mass at $x$, and where is it peaked?***
 
 > [!derivation] Derivation · The classical probability density (🔵, answers the lecture's question)
-> **1.** Take $x(t)=A\cos\omega t$, so the speed is $|v|=\omega A|\sin\omega t|=\omega\sqrt{A^2-x^2}$. The mass spends the time $\mathrm dt=\mathrm dx/|v|$ in $[x,x+\mathrm dx]$ and passes each $x$ twice per period $T=2\pi/\omega$, so
+> **1.** Take $x(t)=A\cos\omega t$, so the speed is
+>
+> $$
+> |v|=\omega A|\sin\omega t|=\omega\sqrt{A^2-x^2}.
+> $$
+>
+> The mass spends the time $\mathrm dt=\mathrm dx/|v|$ in $[x,x+\mathrm dx]$ and passes each $x$ twice per period $T=2\pi/\omega$, so
 > $$P_{\rm cl}(x)\,\mathrm dx=\frac{2\,\mathrm dt}{T}=\frac{2\,\mathrm dx}{T\,\omega\sqrt{A^2-x^2}}\ \Longrightarrow\ \boxed{\ P_{\rm cl}(x)=\frac1{\pi\sqrt{A^2-x^2}},\quad|x|<A\ }$$
-> It is normalised ($\int_{-A}^{A}P_{\rm cl}\,\mathrm dx=1$), **peaked at the turning points** $x=\pm A$ (the mass is slowest there; the density diverges but integrably) and **smallest at the centre**, where it is fastest. Sanity numbers: $P(|x|<A/2)=\tfrac2\pi\arcsin\tfrac12=\tfrac13$ and $P(|x|>0.9A)=0.287$ (a simulation of $2\times10^6$ random times gives $0.3332$ and $0.2875$).
+> It is normalised ($\int_{-A}^{A}P_{\rm cl}\,\mathrm dx=1$), **peaked at the turning points** $x=\pm A$ (the mass is slowest there; the density diverges but integrably) and **smallest at the centre**, where it is fastest.
+>
+> Sanity numbers: $P(|x|<A/2)=\tfrac2\pi\arcsin\tfrac12=\tfrac13$ and $P(|x|>0.9A)=0.287$ (a simulation of $2\times10^6$ random times gives $0.3332$ and $0.2875$).
 >
 > **2.** The amplitude for energy $E$ is $A=\sqrt{2E/m\omega^2}$, i.e. $x_t=\sqrt{(2n+1)\hbar/m\omega}$ for $E_n$.
 >
@@ -120,7 +128,13 @@ $$\boxed{\ \hat H=\hbar\omega\Big(\hat a_+\hat a_-+\tfrac12\Big)=\hbar\omega\Big
 > \hat H=\hbar\omega(\hat a_-\hat a_+-\tfrac12).
 > $$
 >
-> **2.** The same steps in the other order give $\hat H=\hbar\omega(\hat a_+\hat a_-+\tfrac12)$, and subtracting the two,
+> **2.** The same steps in the other order give
+>
+> $$
+> \hat H=\hbar\omega(\hat a_+\hat a_-+\tfrac12),
+> $$
+>
+> and subtracting the two,
 > $$
 > \begin{aligned}
 > [\hat a_-,\hat a_+]&=\hat a_-\hat a_+-\hat a_+\hat a_-\\
@@ -158,7 +172,16 @@ The operator $\hat N=\hat a_+\hat a_-$ is the **number operator**: $\hat H=\hbar
 > [!proof] Proof of Problem 1
 > From $[\hat a_-,\hat a_+]=1$ we have $[\hat a_+,\hat a_-]=-1$, and with $\hat H=\hbar\omega(\hat a_+\hat a_-+\tfrac12)$,
 > $$[\hat H,\hat a_-]=\hbar\omega[\hat a_+\hat a_-,\hat a_-]=\hbar\omega[\hat a_+,\hat a_-]\hat a_-=-\hbar\omega\,\hat a_- .$$
-> Therefore $\hat H\hat a_-\psi=\hat a_-\hat H\psi-\hbar\omega\hat a_-\psi=(E-\hbar\omega)\hat a_-\psi$. In the same way $[\hat H,\hat a_+]=+\hbar\omega\hat a_+$ gives the raising property. (Both verified symbolically on $\psi_2$.) $\square$
+> Therefore
+>
+> $$
+> \begin{aligned}
+> \hat H\hat a_-\psi&=\hat a_-\hat H\psi-\hbar\omega\hat a_-\psi\\
+> &=(E-\hbar\omega)\hat a_-\psi
+> \end{aligned}.
+> $$
+>
+> In the same way $[\hat H,\hat a_+]=+\hbar\omega\hat a_+$ gives the raising property. (Both verified symbolically on $\psi_2$.) $\square$
 
 > [!proof] Proof · The lecture's direct proof, with no commutators of $\hat H$ (pp.4–5)
 > Let $\psi_n$ be *any* eigenstate, $\hat H\psi_n=E_n\psi_n$ (the lecture stresses: "we haven't actually found them" yet). Use $\hat H=\hbar\omega(\hat a_+\hat a_-+\tfrac12)$ on $\hat a_+\psi_n$, move $\hat a_+$ to the left with $\hat a_-\hat a_+=\hat a_+\hat a_-+1$, and recognise $\hat H$ again:
@@ -169,7 +192,9 @@ The operator $\hat N=\hat a_+\hat a_-$ is the **number operator**: $\hat H=\hbar
 > \hat H(\hat a_-\psi_n)=(E_n-\hbar\omega)(\hat a_-\psi_n).
 > $$
 >
-> **Consequences stated in the lecture.** (1) If $\psi_n$ is an eigenstate, so are $\hat a_+\psi_n$, $\hat a_-\psi_n$ and every $(\hat a_\pm)^k\psi_n$. (2) The eigenvalues are separated by $\hbar\omega$, "the energy unit of the system". The argument assumes an eigenstate exists and never says it is normalised or non-zero: both are settled in §5.
+> **Consequences stated in the lecture.** (1) If $\psi_n$ is an eigenstate, so are $\hat a_+\psi_n$, $\hat a_-\psi_n$ and every $(\hat a_\pm)^k\psi_n$. (2) The eigenvalues are separated by $\hbar\omega$, "the energy unit of the system".
+>
+> The argument assumes an eigenstate exists and never says it is normalised or non-zero: both are settled in §5.
 
 > [!example] Worked example · Why repeated lowering must eventually stop
 > <span class="scope-extra-beyond">extra · beyond</span>
@@ -205,7 +230,13 @@ The operator $\hat N=\hat a_+\hat a_-$ is the **number operator**: $\hat H=\hbar
 - Without this step the algebra would allow several ladders offset from each other, say one at $0.3\hbar\omega,\ 1.3\hbar\omega,\dots$.
 
 > [!derivation] Derivation · The ground state
-> **1.** $\hat a_-\psi_0=0$ means $\big(m\omega x+\hbar\,\tfrac{\mathrm d}{\mathrm dx}\big)\psi_0=0$, i.e. $\dfrac{\mathrm d\psi_0}{\psi_0}=-\dfrac{m\omega}\hbar\,x\,\mathrm dx$ (lecture pp.6–7: "we solved a first-order differential equation", not the second-order Schrödinger equation).
+> **1.** $\hat a_-\psi_0=0$ means
+>
+> $$
+> \big(m\omega x+\hbar\,\tfrac{\mathrm d}{\mathrm dx}\big)\psi_0=0,
+> $$
+>
+> i.e. $\dfrac{\mathrm d\psi_0}{\psi_0}=-\dfrac{m\omega}\hbar\,x\,\mathrm dx$ (lecture pp.6–7: "we solved a first-order differential equation", not the second-order Schrödinger equation).
 >
 > **2.** Integrating, $\ln\psi_0=-\dfrac{m\omega x^2}{2\hbar}+c$, so $\psi_0=A\,e^{-m\omega x^2/2\hbar}$, and normalisation $|A|^2\int e^{-m\omega x^2/\hbar}\mathrm dx=|A|^2\sqrt{\pi\hbar/m\omega}=1$ fixes $A$:
 > $$\boxed{\ \psi_0(x)=\Big(\frac{m\omega}{\pi\hbar}\Big)^{1/4}e^{-m\omega x^2/2\hbar},\qquad E_0=\hbar\omega\big(0+\tfrac12\big)=\tfrac12\hbar\omega\ }$$
@@ -218,11 +249,26 @@ The operator $\hat N=\hat a_+\hat a_-$ is the **number operator**: $\hat H=\hbar
 > $$\int f^*\big(\hat a_+g\big)\mathrm dx=\int\big(\hat a_-f\big)^*g\,\mathrm dx,\qquad\int f^*\big(\hat a_-g\big)\mathrm dx=\int\big(\hat a_+f\big)^*g\,\mathrm dx .$$
 > Write $\hat a_+\psi_n=c_n\psi_{n+1}$ and $\hat a_-\psi_n=d_n\psi_{n-1}$ (allowed by §4: the result is again an eigenfunction, one rung up or down, and unit norm is imposed on all $\psi_k$).
 >
-> **2.** Now $\langle\hat H\rangle=E_n=\hbar\omega(n+\tfrac12)$ and $\hat H=\hbar\omega(\hat a_+\hat a_-+\tfrac12)$ give $\int\psi_n^*\hat a_+\hat a_-\psi_n\,\mathrm dx=n$, and the identity turns the left side into a norm:
+> **2.** Now $\langle\hat H\rangle=E_n=\hbar\omega(n+\tfrac12)$ and $\hat H=\hbar\omega(\hat a_+\hat a_-+\tfrac12)$ give
+>
+> $$
+> \int\psi_n^*\hat a_+\hat a_-\psi_n\,\mathrm dx=n,
+> $$
+>
+> and the identity turns the left side into a norm:
 > $$\int(\hat a_-\psi_n)^*(\hat a_-\psi_n)\,\mathrm dx=|d_n|^2\int\psi_{n-1}^*\psi_{n-1}\,\mathrm dx=|d_n|^2=n\ \Rightarrow\ \boxed{d_n=\sqrt n},\qquad|c_n|^2=n+1\ \Rightarrow\ \boxed{c_n=\sqrt{n+1}}$$
 > (phases chosen real).
 >
-> **3.** Hence $\psi_{n+1}=\hat a_+\psi_n/\sqrt{n+1}$, so $\psi_1=\hat a_+\psi_0$, $\psi_2=\frac1{\sqrt2}\hat a_+\psi_1=\frac1{\sqrt2}(\hat a_+)^2\psi_0$, $\psi_3=\frac1{\sqrt{3\cdot2}}(\hat a_+)^3\psi_0$ and, by induction,
+> **3.** Hence $\psi_{n+1}=\hat a_+\psi_n/\sqrt{n+1}$, so $\psi_1=\hat a_+\psi_0$,
+>
+> $$
+> \begin{aligned}
+> \psi_2&=\frac1{\sqrt2}\hat a_+\psi_1\\
+> &=\frac1{\sqrt2}(\hat a_+)^2\psi_0
+> \end{aligned},
+> $$
+>
+> $\psi_3=\frac1{\sqrt{3\cdot2}}(\hat a_+)^3\psi_0$ and, by induction,
 >
 > $$
 > \psi_n=\dfrac1{\sqrt{n!}}(\hat a_+)^n\psi_0.
@@ -248,7 +294,9 @@ $$\psi_1=\Big(\frac{m\omega}{\pi\hbar}\Big)^{1/4}\sqrt2\,\xi\,e^{-\xi^2/2},\qqua
 *Figure QM5.1. A: the parabola, levels $E_n=(n+\frac12)\hbar\omega$ and $\psi_0$ to $\psi_3$ drawn on their levels. B: $|\psi_{10}|^2$ against the classical probability density $1/\pi\sqrt{x_t^2-x^2}$: the quantum density oscillates about the classical one and leaks past the turning points. C: the density of $(\psi_0+\psi_1)/\sqrt2$ at four phases of the oscillation.*
 
 > [!pitfall] The energy is never zero
-> The lowest energy is $E_0=\tfrac12\hbar\omega$: **zero-point energy**, forced by $\Delta x\,\Delta p\ge\hbar/2$ (a particle at rest at the bottom would have $\Delta x=0$ and $\Delta p=0$). The levels are **equally spaced** by $\hbar\omega$, unlike the box ($n^2$) and unlike Coulomb ($1/n^2$): that is why a harmonic mode absorbs light at one frequency.
+> The lowest energy is $E_0=\tfrac12\hbar\omega$: **zero-point energy**, forced by $\Delta x\,\Delta p\ge\hbar/2$ (a particle at rest at the bottom would have $\Delta x=0$ and $\Delta p=0$).
+>
+> The levels are **equally spaced** by $\hbar\omega$, unlike the box ($n^2$) and unlike Coulomb ($1/n^2$): that is why a harmonic mode absorbs light at one frequency.
 
 ## 6. Sketches, $\langle x\rangle$ and a superposition
 <span class="scope-taught">taught</span> *Tutorial II, Problem 3; [[Harmonic_oscillator.pdf#page=12|oscillator lecture pp.12–13]] for the expectation values* · <span class="scope-extra-beyond">extra · beyond</span> *the superposition dynamics (not in the lecture)*
@@ -269,7 +317,13 @@ $$|\Psi|^2=\tfrac12\psi_0^2+\tfrac12\psi_1^2+\psi_0\psi_1\cos\omega t,\qquad\lan
 > oscillating at $2\omega=(E_2-E_0)/\hbar$.
 
 > [!derivation] Derivation · $\langle x^2\rangle$ and $\langle p^2\rangle$ by ladders (lecture pp.12–13)
-> **1.** $\hat x^2=\dfrac\hbar{2m\omega}\big(\hat a_+^2+\hat a_-^2+\hat a_+\hat a_-+\hat a_-\hat a_+\big)$. In $\int\psi_n^*(\cdots)\psi_n\,\mathrm dx$ the terms $\hat a_\pm^2$ shift $n$ by $\pm2$ and give $0$ by orthogonality; $\hat a_+\hat a_-\psi_n=n\psi_n$ and $\hat a_-\hat a_+\psi_n=(n+1)\psi_n$ give $n$ and $n+1$.
+> **1.**
+>
+> $$
+> \hat x^2=\dfrac\hbar{2m\omega}\big(\hat a_+^2+\hat a_-^2+\hat a_+\hat a_-+\hat a_-\hat a_+\big).
+> $$
+>
+> In $\int\psi_n^*(\cdots)\psi_n\,\mathrm dx$ the terms $\hat a_\pm^2$ shift $n$ by $\pm2$ and give $0$ by orthogonality; $\hat a_+\hat a_-\psi_n=n\psi_n$ and $\hat a_-\hat a_+\psi_n=(n+1)\psi_n$ give $n$ and $n+1$.
 >
 > **2.** Hence
 >
@@ -304,7 +358,13 @@ That the ground state has no nodes is a standard property of the lowest state of
 > [!derivation] Derivation · (a) $I=\int_{-\infty}^\infty e^{-ax^2}\mathrm dx$ for $a>0$
 > Square it and go to polar coordinates:
 > $$I^2=\iint e^{-a(x^2+y^2)}\mathrm dx\,\mathrm dy=\int_0^{2\pi}\!\mathrm d\theta\int_0^\infty re^{-ar^2}\mathrm dr=2\pi\cdot\frac1{2a}=\frac\pi a\quad\Rightarrow\quad I=\sqrt{\frac\pi a}.$$
-> **(b) $J=\int e^{-ax^2+bx}\mathrm dx$.** Complete the square: $-ax^2+bx=-a\big(x-\tfrac b{2a}\big)^2+\tfrac{b^2}{4a}$, so
+> **(b) $J=\int e^{-ax^2+bx}\mathrm dx$.** Complete the square:
+>
+> $$
+> -ax^2+bx=-a\big(x-\tfrac b{2a}\big)^2+\tfrac{b^2}{4a},
+> $$
+>
+> so
 > $$J=\sqrt{\frac\pi a}\;e^{b^2/4a}\qquad(\mathrm{Re}\,a>0,\ b\text{ real or complex}).$$
 > **(c) Fourier transform of $f(x)=e^{-x^2/2\sigma^2}$.** With $\tilde f(k)=\frac1{\sqrt{2\pi}}\int f e^{-ikx}\mathrm dx$, use (b) with $a=1/2\sigma^2$, $b=-ik$:
 > $$\tilde f(k)=\frac1{\sqrt{2\pi}}\sqrt{2\pi\sigma^2}\;e^{(-ik)^2\sigma^2/2}=\sigma\,e^{-\sigma^2k^2/2}.$$
@@ -326,11 +386,19 @@ That the ground state has no nodes is a standard property of the lowest state of
 - As $n$ grows the density approaches the classical $1/\pi\sqrt{x_t^2-x^2}$ on average (Fig. QM5.1B): the **correspondence principle**.
 
 > [!example] A real vibration (CO), with numbers
-> The carbon monoxide bond has force constant $k\approx1857$ N m$^{-1}$ and reduced mass $\mu=1.14\times10^{-26}$ kg, so $\omega=\sqrt{k/\mu}=4.04\times10^{14}$ rad s$^{-1}$, $\hbar\omega=0.266$ eV ($2144$ cm$^{-1}$, $4.66$ µm; the measured fundamental is about $2143$ cm$^{-1}$). The zero-point amplitude is $\sqrt{\hbar/2\mu\omega}=0.034$ Å, a few per cent of the bond length. At 300 K the population ratio of $n=1$ to $n=0$ is $e^{-\hbar\omega/k_BT}=3\times10^{-5}$: almost every CO molecule is in its vibrational ground state.
-> **Why this matters for climate.** The CO$_2$ bending mode ($667$ cm$^{-1}$, $15.0$ µm; [[CL07 Optical Properties of the Atmosphere]]) has $\hbar\omega=h c\tilde\nu=0.0827$ eV, comparable to $k_BT=0.0248$ eV at 288 K: the Boltzmann factor for $n=1$ is $0.036$, so a few per cent of molecules are excited and the mode is **active** in absorbing and emitting around the peak of Earth's thermal spectrum. Equal level spacing means a single absorption frequency per mode; the selection rule $\Delta n=\pm1$ is stated here without proof (it is not in the course notes).
+> The carbon monoxide bond has force constant $k\approx1857$ N m$^{-1}$ and reduced mass $\mu=1.14\times10^{-26}$ kg, so $\omega=\sqrt{k/\mu}=4.04\times10^{14}$ rad s$^{-1}$, $\hbar\omega=0.266$ eV ($2144$ cm$^{-1}$, $4.66$ µm; the measured fundamental is about $2143$ cm$^{-1}$).
+>
+> The zero-point amplitude is $\sqrt{\hbar/2\mu\omega}=0.034$ Å, a few per cent of the bond length.
+>
+> At 300 K the population ratio of $n=1$ to $n=0$ is $e^{-\hbar\omega/k_BT}=3\times10^{-5}$: almost every CO molecule is in its vibrational ground state.
+> **Why this matters for climate.** The CO$_2$ bending mode ($667$ cm$^{-1}$, $15.0$ µm; [[CL07 Optical Properties of the Atmosphere]]) has $\hbar\omega=h c\tilde\nu=0.0827$ eV, comparable to $k_BT=0.0248$ eV at 288 K: the Boltzmann factor for $n=1$ is $0.036$, so a few per cent of molecules are excited and the mode is **active** in absorbing and emitting around the peak of Earth's thermal spectrum.
+>
+> Equal level spacing means a single absorption frequency per mode; the selection rule $\Delta n=\pm1$ is stated here without proof (it is not in the course notes).
 
 > [!connection] Same equation, many places
-> The quantised mode of frequency $\omega$ with energies $(n+\tfrac12)\hbar\omega$ is the building block of **photons** (a field mode) and of **phonons** in a crystal; the equally spaced ladder is why heat capacities of solids and the Planck law follow from the same algebra ([[Thermodynamics and Statistical Mechanics - Course Map]], [[Planck Law]]). The damped classical cousin of the oscillator appears in [[Relaxation Time]].
+> The quantised mode of frequency $\omega$ with energies $(n+\tfrac12)\hbar\omega$ is the building block of **photons** (a field mode) and of **phonons** in a crystal; the equally spaced ladder is why heat capacities of solids and the Planck law follow from the same algebra ([[Thermodynamics and Statistical Mechanics - Course Map]], [[Planck Law]]).
+>
+> The damped classical cousin of the oscillator appears in [[Relaxation Time]].
 
 ## 10. Tutorial III: three computations
 <span class="scope-taught">taught</span> *[[Tutorial3.pdf#page=1|Tutorial III]] (a 2-page TeX sheet; it quotes the relations of §2–§3 as eqs. 1–6)*
@@ -374,7 +442,9 @@ That the ground state has no nodes is a standard property of the lowest state of
 >
 > $\square$
 >
-> **For the oscillator the ladders give a second proof.** With $\psi_m\propto(\hat a_+)^m\psi_0$ and $m<n$, move the $m$ lowering operators across with the adjoint identity: $\langle\psi_m|\psi_n\rangle\propto\langle\psi_0|(\hat a_-)^m(\hat a_+)^n\psi_0\rangle$. Each $\hat a_-$ passes through the raising operators by $[\hat a_-,\hat a_+]=1$, i.e. $\hat a_-(\hat a_+)^k\psi_0=k(\hat a_+)^{k-1}\psi_0+(\hat a_+)^k\hat a_-\psi_0=k(\hat a_+)^{k-1}\psi_0$, so the expression is $\propto\langle\psi_0|(\hat a_+)^{n-m}\psi_0\rangle=\langle\hat a_-\psi_0|(\hat a_+)^{n-m-1}\psi_0\rangle=0$ because $\hat a_-\psi_0=0$. (`sympy`: $\langle\psi_m|\psi_n\rangle=0$ for all $0\le m<n\le6$, $\langle\psi_n|\psi_n\rangle=1$.)
+> **For the oscillator the ladders give a second proof.** With $\psi_m\propto(\hat a_+)^m\psi_0$ and $m<n$, move the $m$ lowering operators across with the adjoint identity: $\langle\psi_m|\psi_n\rangle\propto\langle\psi_0|(\hat a_-)^m(\hat a_+)^n\psi_0\rangle$.
+>
+> Each $\hat a_-$ passes through the raising operators by $[\hat a_-,\hat a_+]=1$, i.e. $\hat a_-(\hat a_+)^k\psi_0=k(\hat a_+)^{k-1}\psi_0+(\hat a_+)^k\hat a_-\psi_0=k(\hat a_+)^{k-1}\psi_0$, so the expression is $\propto\langle\psi_0|(\hat a_+)^{n-m}\psi_0\rangle=\langle\hat a_-\psi_0|(\hat a_+)^{n-m-1}\psi_0\rangle=0$ because $\hat a_-\psi_0=0$. (`sympy`: $\langle\psi_m|\psi_n\rangle=0$ for all $0\le m<n\le6$, $\langle\psi_n|\psi_n\rangle=1$.)
 
 > [!pitfall] The proof needs $E_n\ne E_m$
 > - If two independent eigenfunctions share an energy (a **degenerate** level, like $\pm n$ on the ring, [[QM04 The Particle in a Box]]), the argument says nothing; orthogonal combinations can be chosen (Gram–Schmidt) but are not forced.

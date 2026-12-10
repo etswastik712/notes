@@ -78,8 +78,12 @@ A random vector $X=(X_1,\dots,X_n):S\to\mathbb R^n$ has, "naively speaking", $P(
 > - The correct simplification is $\frac2{\pi R}\sqrt{1-(x_1/R)^2}$ (the version with $R=1$ is the sheet's). Check against the file.
 
 > [!example] Week 4's "Example 2": a race of two clocks 🔵 (the label on the sheet is wrong)
-> The sheet states *"If $X_1\sim\mathrm{Pois}(\lambda_1)$, $X_2\sim\mathrm{Pois}(\lambda_2)$ are independent, find $P(X_1<X_2)$"*, and the worked answer integrates $\int_0^\infty\!\int_{x_1}^\infty\lambda_1e^{-\lambda_1x_1}\lambda_2e^{-\lambda_2x_2}\,\mathrm dx_2\,\mathrm dx_1=\frac{\lambda_1}{\lambda_1+\lambda_2}$. Those are **exponential densities**, so the computation solves the problem for $X_i\sim\mathrm{Expo}(\lambda_i)$: condition on $X_1=x$ and use the survival function, $P(X_1<X_2)=\int_0^\infty f_{X_1}(x)\,P(X_2>x)\,\mathrm dx=\int_0^\infty\lambda_1e^{-(\lambda_1+\lambda_2)x}\mathrm dx=\frac{\lambda_1}{\lambda_1+\lambda_2}$ (the probability that the faster-rate clock rings first; compare "$\min\sim\mathrm{Expo}(\lambda_1+\lambda_2)$" in PR08 §3).
-> For genuinely **Poisson** variables the answer is a double sum and is *not* $\frac{\lambda_1}{\lambda_1+\lambda_2}$: for $\lambda=(2,3)$, $P(X_1<X_2)=\sum_kP(X_1=k)P(X_2>k)=0.58529$ (simulation $0.58512$), against $\frac25=0.40000$ for the exponentials (simulation $0.39978$); here $P(X_1=X_2)=0.16772$ is not zero. For equal rates, $P(X_1<X_2)=\frac12\big(1-e^{-2\lambda}I_0(2\lambda)\big)$, $=0.39650$ at $\lambda=2$ ($I_0$ the modified Bessel function).
+> The sheet states *"If $X_1\sim\mathrm{Pois}(\lambda_1)$, $X_2\sim\mathrm{Pois}(\lambda_2)$ are independent, find $P(X_1<X_2)$"*, and the worked answer integrates $\int_0^\infty\!\int_{x_1}^\infty\lambda_1e^{-\lambda_1x_1}\lambda_2e^{-\lambda_2x_2}\,\mathrm dx_2\,\mathrm dx_1=\frac{\lambda_1}{\lambda_1+\lambda_2}$.
+>
+> Those are **exponential densities**, so the computation solves the problem for $X_i\sim\mathrm{Expo}(\lambda_i)$: condition on $X_1=x$ and use the survival function, $P(X_1<X_2)=\int_0^\infty f_{X_1}(x)\,P(X_2>x)\,\mathrm dx=\int_0^\infty\lambda_1e^{-(\lambda_1+\lambda_2)x}\mathrm dx=\frac{\lambda_1}{\lambda_1+\lambda_2}$ (the probability that the faster-rate clock rings first; compare "$\min\sim\mathrm{Expo}(\lambda_1+\lambda_2)$" in PR08 §3).
+> For genuinely **Poisson** variables the answer is a double sum and is *not* $\frac{\lambda_1}{\lambda_1+\lambda_2}$: for $\lambda=(2,3)$, $P(X_1<X_2)=\sum_kP(X_1=k)P(X_2>k)=0.58529$ (simulation $0.58512$), against $\frac25=0.40000$ for the exponentials (simulation $0.39978$); here $P(X_1=X_2)=0.16772$ is not zero.
+>
+> For equal rates, $P(X_1<X_2)=\frac12\big(1-e^{-2\lambda}I_0(2\lambda)\big)$, $=0.39650$ at $\lambda=2$ ($I_0$ the modified Bessel function).
 
 > [!verify] Which problem did the lecture mean?
 > I treat the sheet's worked integral as the intended problem (an exponential race), because the integrand is exponential and the answer $\frac{\lambda_1}{\lambda_1+\lambda_2}$ is the textbook result for it; it is possible the lecture said "exponential" aloud or that the sheet is a typo for $\mathrm{Expo}(\lambda_i)$. Ask the instructor which was intended.
@@ -117,7 +121,9 @@ $$f_{\vec Y}(\vec y)=f_{\vec X}\big(\vec g^{-1}(\vec y)\big)\,\Big|\det\frac{\pa
 
 **The problem.** $X_i\sim N(\mu_i,\sigma_i^2)$ with $\Sigma_{ij}=\operatorname{cov}(X_i,X_j)$ **positive definite** (symmetric, all eigenvalues $>0$). The non-degenerate multivariate normal $\vec X=(X_1,\dots,X_n)$ has pdf
 $$f_X(x)=\frac{\exp\!\big(-\tfrac12(x-\mu)^{\mathsf T}\Sigma^{-1}(x-\mu)\big)}{(\sqrt{2\pi})^n\sqrt{\det\Sigma}}.$$
-Let $Y=OX$ with $O$ an $n\times n$ matrix, $O^{-1}=O^{\mathsf T}$, and $O\Sigma O^{\mathsf T}=\operatorname{diag}(\lambda_1,\dots,\lambda_n)$ (such an $O$ exists by the spectral theorem for real symmetric matrices; the sheet writes the diagonal entries as $\sigma_1^2,\dots,\sigma_n^2$ and I write $\lambda_i$, see the flag below). **Show** $Y_i\sim N(\mu_i',\lambda_i)$ with $\mu'=O\mu$ and $Y_1,\dots,Y_n$ **independent**.
+Let $Y=OX$ with $O$ an $n\times n$ matrix, $O^{-1}=O^{\mathsf T}$, and $O\Sigma O^{\mathsf T}=\operatorname{diag}(\lambda_1,\dots,\lambda_n)$ (such an $O$ exists by the spectral theorem for real symmetric matrices; the sheet writes the diagonal entries as $\sigma_1^2,\dots,\sigma_n^2$ and I write $\lambda_i$, see the flag below).
+
+**Show** $Y_i\sim N(\mu_i',\lambda_i)$ with $\mu'=O\mu$ and $Y_1,\dots,Y_n$ **independent**.
 
 > [!proof] Proof (three facts)
 > 1. **Jacobian.** $x=O^{\mathsf T}y$, so $\partial x/\partial y=O^{\mathsf T}$ and $|\det O^{\mathsf T}|=1$ (an orthogonal matrix has $\det=\pm1$). By §2, $f_Y(y)=f_X(O^{\mathsf T}y)$: no rescaling.
@@ -196,7 +202,13 @@ $n=1$ is the uniform density; $n=2$ is $-\ln u$. The density piles up at $0$ (pa
 > If $g''>0$ (or just $g$ convex on an interval containing the values of $X$) and $E|X|$, $E|g(X)|<\infty$, then $\ E[g(X)]\ge g(E[X])$, with equality iff $X$ is constant (almost surely) when $g''>0$.
 
 > [!proof] Proof · Jensen's inequality 🔵
-> Take $a=\mu=E[X]$ in the lemma and plug in the random variable: $g(X)\ge g(\mu)+g'(\mu)(X-\mu)$. Take expectations: $E[g(X)]\ge g(\mu)+g'(\mu)\,E[X-\mu]=g(\mu)$. Strictness: the inequality is strict wherever $X\ne\mu$. $\square$
+> Take $a=\mu=E[X]$ in the lemma and plug in the random variable: $g(X)\ge g(\mu)+g'(\mu)(X-\mu)$. Take expectations:
+>
+> $$
+> E[g(X)]\ge g(\mu)+g'(\mu)\,E[X-\mu]=g(\mu).
+> $$
+>
+> Strictness: the inequality is strict wherever $X\ne\mu$. $\square$
 > **Quantitative form.** If $g''\ge m>0$ then $E[g(X)]-g(E[X])\ge\frac m2\operatorname{Var}X$ (use $\frac12g''(\xi)\ge\frac m2$ in the Taylor remainder). Example: $g=e^x$, $X\sim U(0,1)$, $m=1$: bound $\frac1{24}=0.04167$, actual gap $(e-1)-e^{1/2}=0.06956$ (simulation $0.06954$).
 
 - *Numbers (`pr09_numbers.py`).* On $[-6,6]$ the gap $g(x)-\text{tangent}(x)$ has minimum exactly $0$ at $x=a$ for $e^x$ ($a=0$), $x^4$ ($a=1$), $x^2$ ($a=-2$).

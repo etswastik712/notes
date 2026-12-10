@@ -195,7 +195,11 @@ flowchart LR
 
 > [!example] The Ackermann function is well defined
 > $A(0,n)=n+1$, $\quad A(m+1,0)=A(m,1)$, $\quad A(m+1,n+1)=A(m,\,A(m+1,n))$.
-> The calls made by $A(m+1,n+1)$ are $A(m+1,n)$ (same first entry, smaller second: **lex smaller**) and $A(m,\ A(m+1,n))$ (smaller first entry, **whatever** the second entry, which can be huge: **lex smaller**); $A(m+1,0)$ calls $A(m,1)$ (**lex smaller**). So every call is on a lexicographically smaller pair, and a chain of calls cannot be infinite because $(\mathbb N\times\mathbb N,\text{lex})$ has no infinite descending chain. **No induction on a single number** gives this: the second argument increases enormously. (A trace of $A(2,3)$ confirms that every one of its $43$ recursive calls lowers the pair lexicographically.)
+> The calls made by $A(m+1,n+1)$ are $A(m+1,n)$ (same first entry, smaller second: **lex smaller**) and $A(m,\ A(m+1,n))$ (smaller first entry, **whatever** the second entry, which can be huge: **lex smaller**); $A(m+1,0)$ calls $A(m,1)$ (**lex smaller**).
+>
+> So every call is on a lexicographically smaller pair, and a chain of calls cannot be infinite because $(\mathbb N\times\mathbb N,\text{lex})$ has no infinite descending chain.
+>
+> **No induction on a single number** gives this: the second argument increases enormously. (A trace of $A(2,3)$ confirms that every one of its $43$ recursive calls lowers the pair lexicographically.)
 > - **Values** by induction on $n$ for fixed $m$ ($m=0$ trivial): $A(1,n)=n+2$ (since $A(1,0)=A(0,1)=2$ and $A(1,n+1)=A(0,A(1,n))=A(1,n)+1$); $A(2,n)=2n+3$ ($A(2,0)=A(1,1)=3$, $A(2,n+1)=A(1,A(2,n))=A(2,n)+2$); $A(3,n)=2^{n+3}-3$ ($A(3,0)=A(2,1)=5$, $A(3,n+1)=A(2,A(3,n))=2A(3,n)+3$).
 > - Hence $A(3,3)=61$, which takes $2432$ recursive calls; $A(3,5)=253$ takes $42438$. The count of calls grows far faster than the value.
 

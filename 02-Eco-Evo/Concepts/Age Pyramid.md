@@ -27,12 +27,16 @@ tags: [subject/eco-evo, type/concept, taught, extra/book, src/slides, status/dra
 - A broad base means $r>0$, near-vertical sides $r\approx0$, a narrow base $r<0$ (slide 29).
 
 > [!example] Three countries (Molles Fig. 11.24; UN 2020)
-> Sweden $b=d=0.010$, $r=0$; Hungary $b=0.010$, $d=0.013$, $r=-0.003$ (halving time $\ln2/0.003=231$ years); Rwanda $b=0.037$, $d=0.010$, $r=+0.027$ (doubling time 25.7 years; $\lambda=e^{r}=1.027$). My model pyramids ($R_0=2.0,\ 1.0,\ 0.6$): $\lambda=1.12,\ 1.00,\ 0.92$ per five years, and 36 %, 20 %, 12 % of the population under 15.
+> Sweden $b=d=0.010$, $r=0$; Hungary $b=0.010$, $d=0.013$, $r=-0.003$ (halving time $\ln2/0.003=231$ years); Rwanda $b=0.037$, $d=0.010$, $r=+0.027$ (doubling time 25.7 years; $\lambda=e^{r}=1.027$).
+>
+> My model pyramids ($R_0=2.0,\ 1.0,\ 0.6$): $\lambda=1.12,\ 1.00,\ 0.92$ per five years, and 36 %, 20 %, 12 % of the population under 15.
 
 **History in the shape.** Molles' white oaks (1–50-year trees dominate: replacing themselves), Rio Grande cottonwoods (40–50-year trees, no seedlings for a decade after dams ended floods), and the large cactus finch (gaps after the 1977 and 1984–85 droughts) show that an age distribution is a record of past reproduction and survival, not only of the present rate.
 
 > [!extra-beyond]- 🔵 Extra (beyond): replacement and momentum
-> Replacement fertility: $R_0=\text{TFR}\times\tfrac{100}{205}\times s=1$ gives TFR $=2.05/s\approx2.1$. **Momentum:** a toy country with $\lambda=1.275$ per 20 years whose fertility is cut to $R_0=1$ immediately still ends 17 % larger, because the large young cohorts have yet to reproduce (WPP 2024: 79 % of growth to 2054 is momentum; world peak about 10.3 billion in the mid-2080s).
+> Replacement fertility: $R_0=\text{TFR}\times\tfrac{100}{205}\times s=1$ gives TFR $=2.05/s\approx2.1$.
+>
+> **Momentum:** a toy country with $\lambda=1.275$ per 20 years whose fertility is cut to $R_0=1$ immediately still ends 17 % larger, because the large young cohorts have yet to reproduce (WPP 2024: 79 % of growth to 2054 is momentum; world peak about 10.3 billion in the mid-2080s).
 
 Pitfall: pyramids show *shares*; a country with a narrow base may still be growing for a generation (momentum). Links: [[Net Reproductive Rate]], [[Leslie Matrix]].
 

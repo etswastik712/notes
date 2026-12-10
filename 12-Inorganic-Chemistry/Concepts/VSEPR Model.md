@@ -16,7 +16,9 @@ tags: [subject/chemistry, type/concept, taught, extra/book, src/slides, src/book
 > 🟢 **taught:** [[chem pre-ms .pdf#page=2|slides 2–7]]. · 🟡 **extra · book:** Shriver and Atkins §2.3 ([[Shriver and Atkins Inorganic Chemistry 5th Ed.pdf#page=63|PDF pp.63–66]]).
 
 > [!definition] Definition
-> **Regions of enhanced electron density** (bonding pairs, lone pairs, multiple bonds counted as one) arrange themselves to minimise repulsion: $2$ linear, $3$ trigonal planar, $4$ tetrahedral, $5$ trigonal bipyramid, $6$ octahedron, $7$ pentagonal bipyramid. Repulsion order: lone pair/lone pair > lone pair/bond pair > bond pair/bond pair.
+> **Regions of enhanced electron density** (bonding pairs, lone pairs, multiple bonds counted as one) arrange themselves to minimise repulsion: $2$ linear, $3$ trigonal planar, $4$ tetrahedral, $5$ trigonal bipyramid, $6$ octahedron, $7$ pentagonal bipyramid.
+>
+> Repulsion order: lone pair/lone pair > lone pair/bond pair > bond pair/bond pair.
 
 > [!intuition] In one picture
 > Pairs of electrons are like balloons tied to one point: they spread out as far as they can.

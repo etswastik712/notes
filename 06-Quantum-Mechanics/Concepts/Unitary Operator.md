@@ -22,7 +22,9 @@ tags: [subject/qm, type/concept, extra/beyond, src/own-notes, status/draft]
 > A rotation of state space: lengths and angles between states are unchanged.
 
 ## Examples
-Time evolution $e^{-i\hat Ht/\hbar}$ (eigenvalues $e^{-iEt/\hbar}$); the Fourier transform; parity ($\hat P^2=\hat1$, eigenvalues $\pm1$); the displacement operator $\hat D(\alpha)$; basis changes in the two-level system. If $\hat G$ is Hermitian then $e^{i\hat G}$ is unitary: that is why Hermitian generators give norm-preserving flows.
+Time evolution $e^{-i\hat Ht/\hbar}$ (eigenvalues $e^{-iEt/\hbar}$); the Fourier transform; parity ($\hat P^2=\hat1$, eigenvalues $\pm1$); the displacement operator $\hat D(\alpha)$; basis changes in the two-level system.
+
+If $\hat G$ is Hermitian then $e^{i\hat G}$ is unitary: that is why Hermitian generators give norm-preserving flows.
 
 > [!pitfall] Unitary ≠ Hermitian
 > A Hermitian operator is an observable (real eigenvalues); a unitary operator is a symmetry/evolution (unit-modulus eigenvalues). Parity is both.

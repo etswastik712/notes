@@ -60,7 +60,9 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/argh
 2. **Opaque (or partly opaque) to longwave**: the atmosphere absorbs the surface's infrared and re-emits it.
 3. **Two uniform temperatures**: the surface $T_s$ and one atmospheric layer $T_a$. Planar geometry with the globally averaged absorbed sunlight $Q=\tfrac14S(1-\alpha)=238$ W m⁻² as the input at the ground.
 
-The slides then add the shortwave fluxes (slide 63) and the longwave fluxes (slide 64): the upward surface emission $\sigma T_s^4$, the atmosphere's own emission up and down, and any part of the surface emission that leaks straight through. All models in this chapter come from writing **zero net flux** at each place ([[Zero-Dimensional Energy Balance Model]] applied several times): the top of the atmosphere, the surface, and each layer.
+The slides then add the shortwave fluxes (slide 63) and the longwave fluxes (slide 64): the upward surface emission $\sigma T_s^4$, the atmosphere's own emission up and down, and any part of the surface emission that leaks straight through.
+
+All models in this chapter come from writing **zero net flux** at each place ([[Zero-Dimensional Energy Balance Model]] applied several times): the top of the atmosphere, the surface, and each layer.
 
 > [!intuition] A heated room with a ceiling
 > - The floor is a heater powered by the Sun at a fixed rate $Q$. With no ceiling the floor must radiate exactly $Q$ to space.
@@ -93,7 +95,9 @@ which is the slide's "$2\sigma T_a^4=\sigma T_s^4$" ([[climate_intro_L1_L6.pdf#p
 > - Because emission goes as $T^4$, the floor's temperature rises by $2^{1/4}=1.19$, not 2: the steep $T^4$ law makes the thermostat stiff ([[CL04 Feedback and Multiple Steady States]]).
 
 > [!extra-book]+ 🟡 Extra (book): Wallace & Hobbs Exercise 4.8
-> The same argument, in flux units $F=\sigma T_e^4$, is Exercise 4.8 of Wallace & Hobbs ([[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=138|PDF p.121–122]], Fig. 4.9): "the downward radiation at the surface is $F$ units of solar radiation plus $F$ of longwave from the atmosphere, a total of $2F$ … the temperature of the surface is **303 K, i.e., 48 K higher** than it would be in the absence of an atmosphere". Their $T_e$ is 255 K. The book then adds the second layer (§4) and notes the lowest layer is at the temperature found here.
+> The same argument, in flux units $F=\sigma T_e^4$, is Exercise 4.8 of Wallace & Hobbs ([[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=138|PDF p.121–122]], Fig. 4.9): "the downward radiation at the surface is $F$ units of solar radiation plus $F$ of longwave from the atmosphere, a total of $2F$ … the temperature of the surface is **303 K, i.e., 48 K higher** than it would be in the absence of an atmosphere".
+>
+> Their $T_e$ is 255 K. The book then adds the second layer (§4) and notes the lowest layer is at the temperature found here.
 
 ## 3. Model 2: the leaky layer
 <span class="scope-taught">taught</span> *Argha L6, slides 65–66 (emissivity ε<1, the three balances); Suhas notes Model 2*
@@ -121,7 +125,9 @@ $$\boxed{T_s=\frac{T_e}{(1-\varepsilon/2)^{1/4}}=\Big(\frac{2}{2-\varepsilon}\Bi
 (Check with the top-of-atmosphere balance: $\varepsilon\sigma T_a^4+(1-\varepsilon)\sigma T_s^4=\sigma T_s^4[\tfrac\varepsilon2+1-\varepsilon]=\sigma T_s^4(1-\tfrac\varepsilon2)$ ✓.) **Limits:** $\varepsilon\to0$ (no greenhouse gas): $T_s\to T_e$; $\varepsilon\to1$: $T_s\to2^{1/4}T_e$, Model 1 ✓; for $0<\varepsilon<1$ the surface is in between ($T_e<T_s<2^{1/4}T_e$).
 
 > [!key] The effective emissivity of the planet
-> Written as OLR $=\varepsilon_{\rm eff}\,\sigma T_s^4$, Eq. (CL8.2) says $\varepsilon_{\rm eff}=1-\varepsilon/2$. With $\varepsilon=0.8$ this is **0.6**: exactly the factor that appears in the steady-state plot of [[CL04 Feedback and Multiple Steady States]] (slide 45's code `.6 σ T^4`), so that "greenhouse factor" of CL04 is *this model* (the Argha AI notes make the same identification).
+> Written as OLR $=\varepsilon_{\rm eff}\,\sigma T_s^4$, Eq. (CL8.2) says $\varepsilon_{\rm eff}=1-\varepsilon/2$.
+>
+> With $\varepsilon=0.8$ this is **0.6**: exactly the factor that appears in the steady-state plot of [[CL04 Feedback and Multiple Steady States]] (slide 45's code `.6 σ T^4`), so that "greenhouse factor" of CL04 is *this model* (the Argha AI notes make the same identification).
 
 ![[fig_cl08_one_layer.png|760]]
 *Figure CL8.2. Left: surface temperature $T_s(\varepsilon)$ of the one-layer model (script `fig_cl08_one_layer.py`). See: it rises from $T_e=255$ K ($\varepsilon=0$) to $2^{1/4}T_e=303$ K ($\varepsilon=1$); $\varepsilon=0.78$ gives the observed 288 K; Mars sits at $\varepsilon\approx0.15$. Right: the greenhouse flux $G=\sigma T_s^4\varepsilon/2$ and the back-radiation $\varepsilon\sigma T_a^4$ at the same $\varepsilon$.*
@@ -155,7 +161,11 @@ $$\boxed{T_s=\frac{T_e}{(1-\varepsilon/2)^{1/4}}=\Big(\frac{2}{2-\varepsilon}\Bi
 > [!derivation] Derivation · Model 3: many layers
 > **1.** Stack $N$ isothermal layers, each opaque in the longwave, each emitting up and down. Number them from the **top**.
 >
-> **2.** In equilibrium nothing is absorbed or created between levels except at the ground, so the **net upward flux through every interface is $F=\sigma T_e^4=Q$**. A fully opaque layer $k$ passes nothing through: it emits $E_k=\sigma T_k^4$ upward and the same downward. Hence at the interface between layer $k$ (above) and layer $k+1$ (below) the upward flux is $E_{k+1}$ and the downward flux is $E_k$, and
+> **2.** In equilibrium nothing is absorbed or created between levels except at the ground, so the **net upward flux through every interface is $F=\sigma T_e^4=Q$**.
+>
+> A fully opaque layer $k$ passes nothing through: it emits $E_k=\sigma T_k^4$ upward and the same downward.
+>
+> Hence at the interface between layer $k$ (above) and layer $k+1$ (below) the upward flux is $E_{k+1}$ and the downward flux is $E_k$, and
 > $$E_{k+1}-E_k=F .$$
 > At the top only the first layer's emission leaves, $E_1-0=F$, so $T_1=T_e$. Stepping down, $E_k=kF$. At the ground the net upward flux is $\sigma T_s^4-E_N=F$:
 >
@@ -217,7 +227,9 @@ Two layers of $\varepsilon=0.5$ give the same surface temperature (289.3 K) as o
 > - Because of the nonlinearity of Clausius–Clapeyron, the feedback strengthens with temperature; if tropical SST rose from 28 °C to above 60 °C the factor would approach 1 and set up a **runaway greenhouse**, possibly the fate of Venus.
 > - These are the factors $f_i$ of [[Climate Feedback Factor]]; [[Water-Vapour Feedback]].
 
-**CO₂ doubling in the layer model.** *(🔵 beyond; derived here.)* A doubling of CO₂ gives a radiative forcing of about **3.7 W m⁻²** at the tropopause (empirical fit $\Delta F=5.35\ln(C/C_0)$, Myhre et al. 1998: $5.35\ln2=3.71$). In the layer model the forcing is **a rise in absorptivity** $\varepsilon$ at fixed temperatures: it reduces OLR by $\Delta\mathrm{OLR}=-\tfrac12\sigma T_s^4\,\Delta\varepsilon$, so
+**CO₂ doubling in the layer model.** *(🔵 beyond; derived here.)* A doubling of CO₂ gives a radiative forcing of about **3.7 W m⁻²** at the tropopause (empirical fit $\Delta F=5.35\ln(C/C_0)$, Myhre et al. 1998: $5.35\ln2=3.71$).
+
+In the layer model the forcing is **a rise in absorptivity** $\varepsilon$ at fixed temperatures: it reduces OLR by $\Delta\mathrm{OLR}=-\tfrac12\sigma T_s^4\,\Delta\varepsilon$, so
 
 $$\Delta\varepsilon=\frac{2F}{\sigma T_s^4}=\frac{2\times3.7}{390}=\mathbf{0.019}\quad(\varepsilon:0.78\to0.80).$$
 
@@ -228,7 +240,9 @@ $$\Delta T_s=\frac{F}{4\sigma T_s^3(1-\varepsilon/2)}=\frac{3.7}{3.3}=\mathbf{1.
 ![[fig_cl08_forcing.png|640]]
 *Figure CL8.4. A CO₂ forcing in the one-layer model (script `fig_cl08_forcing.py`). See: at fixed $T_s=288$ K the higher absorptivity cuts the outgoing flux by 3.7 W m⁻² (vertical gap); the planet must warm by 1.1 K for the OLR to climb back to the absorbed 238 W m⁻². With the water-vapour feedback ($f\approx0.5$) the warming doubles to 2.2 K.*
 
-**Water vapour in the layer model.** *(🔵 beyond; illustrative.)* Suppose a share $s$ of the longwave optical depth $\tau=-\ln(1-\varepsilon)=1.51$ is due to water vapour, which increases 7 % per K at fixed relative humidity. Then $\mathrm d\tau/\mathrm dT=0.07\,s\,\tau$, $\mathrm d\varepsilon/\mathrm dT=(1-\varepsilon)\,\mathrm d\tau/\mathrm dT$ and the feedback factor is $f=(\mathrm dT_s/\mathrm d\varepsilon)(\mathrm d\varepsilon/\mathrm dT)$:
+**Water vapour in the layer model.** *(🔵 beyond; illustrative.)* Suppose a share $s$ of the longwave optical depth $\tau=-\ln(1-\varepsilon)=1.51$ is due to water vapour, which increases 7 % per K at fixed relative humidity.
+
+Then $\mathrm d\tau/\mathrm dT=0.07\,s\,\tau$, $\mathrm d\varepsilon/\mathrm dT=(1-\varepsilon)\,\mathrm d\tau/\mathrm dT$ and the feedback factor is $f=(\mathrm dT_s/\mathrm d\varepsilon)(\mathrm d\varepsilon/\mathrm dT)$:
 
 | $s$ (water vapour's share of $\tau$) | 0.3 | 0.5 |
 |---|---|---|
@@ -282,7 +296,9 @@ $$\Delta T_s=\frac{F}{4\sigma T_s^3(1-\varepsilon/2)}=\frac{3.7}{3.3}=\mathbf{1.
 > **Other subjects:** [[Thermodynamics and Statistical Mechanics - Course Map]] (Kirchhoff, equilibrium) · [[Evolution of Earth and Life - Course Map]] (faint young Sun and the greenhouse, [[Faint Young Sun Paradox]]) · [[Ecology and Evolution - Course Map]] (feedback and regime shifts, [[Bistability and Tipping Points]])
 
 > [!connection] Linear algebra
-> The $N$-layer model is a **linear system** ($3N+1$ equations) in the emitted powers $\sigma T_k^4$; its solution at $\varepsilon=1$ is the simple arithmetic ladder $kF$. Writing the solver (`cl08_layers.py`) is a small exercise in setting up and solving $A\mathbf x=\mathbf b$, and the continuum limit is a boundary-value problem for a differential equation ([[CL09 Radiative-Convective Equilibrium]]).
+> The $N$-layer model is a **linear system** ($3N+1$ equations) in the emitted powers $\sigma T_k^4$; its solution at $\varepsilon=1$ is the simple arithmetic ladder $kF$.
+>
+> Writing the solver (`cl08_layers.py`) is a small exercise in setting up and solving $A\mathbf x=\mathbf b$, and the continuum limit is a boundary-value problem for a differential equation ([[CL09 Radiative-Convective Equilibrium]]).
 
 > [!connection] Deep time
 > A stronger greenhouse (larger $\varepsilon$) is the standard way to keep the early Earth warm under a fainter Sun: $T_s=T_e(\varepsilon)$ with $S\to0.7S$ needs $\varepsilon\approx0.94$ to reach 273 K at $\alpha=0.3$ (derived here from (CL8.2); Practice 8), compared with 0.78 today ([[Faint Young Sun Paradox]]).

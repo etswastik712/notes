@@ -42,7 +42,9 @@ tags: [subject/thermo, type/practice, taught, extra/beyond, src/exam-paper, stat
 > - At equilibrium the total is zero, which gives the Boltzmann ratio $\dfrac{n_2}{n_1}=e^{-(\varepsilon_2-\varepsilon_1)/kT}$.
 
 > [!solution]- Worked solution · Q5 · Two copper blocks ([[TH04 The Second Law Carnot Engines and Entropy]])
-> Using each block's specific heat as given (1 kg at 150 °C with 0.393, 0.5 kg at 0 °C with 0.381 kJ kg⁻¹ K⁻¹): $0.393(423.15-T_f)=0.1905(T_f-273.15)$ ⇒ $T_f=\mathbf{374.2\ K\ (101.0\ °C)}$. $\Delta S_{univ}=0.393\ln\frac{374.18}{423.15}+0.1905\ln\frac{374.18}{273.15}=-48.3+60.0=\mathbf{+11.6\ J\,K^{-1}}$ (blocks isolated, so this is the universe's change; positive: irreversible).
+> Using each block's specific heat as given (1 kg at 150 °C with 0.393, 0.5 kg at 0 °C with 0.381 kJ kg⁻¹ K⁻¹): $0.393(423.15-T_f)=0.1905(T_f-273.15)$ ⇒ $T_f=\mathbf{374.2\ K\ (101.0\ °C)}$.
+>
+> $\Delta S_{univ}=0.393\ln\frac{374.18}{423.15}+0.1905\ln\frac{374.18}{273.15}=-48.3+60.0=\mathbf{+11.6\ J\,K^{-1}}$ (blocks isolated, so this is the universe's change; positive: irreversible).
 
 > [!solution]- Worked solution · Q6 · $C_P-C_V=TV\alpha^2/\kappa_T$ ([[TH05 Potentials Maxwell Relations Stability and the Third Law]])
 > - With $S(T,V)$: $dS=\frac{C_V}TdT+\big(\frac{\partial P}{\partial T}\big)_VdV$ (Maxwell relation from $F$).

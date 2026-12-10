@@ -15,7 +15,9 @@ tags: [subject/climate, type/concept, taught, extra/book, extra/beyond, src/suha
 > 🟢 **taught:** positive feedback that roughly doubles the Planck-only response (Suhas notes p.18–19) · 🟡 **extra book:** Clausius–Clapeyron 7 % K⁻¹, $f\approx0.5$, runaway greenhouse (W&H §10.3.2) · 🔵 **extra:** layer-model estimate $f=0.4$–0.7
 
 > [!result] Statement
-> The saturation vapour pressure rises about **7 % per kelvin** ([[Clausius-Clapeyron Relation]]). At roughly constant relative humidity the water-vapour content rises likewise and the longwave optical depth grows, so $\varepsilon$ increases with $T$: a **positive feedback**, $f_{\rm WV}\approx0.5$ (W&H), i.e. a **gain** $1/(1-f)=2$ on the Planck-only response ([[Climate Feedback Factor]]).
+> The saturation vapour pressure rises about **7 % per kelvin** ([[Clausius-Clapeyron Relation]]).
+>
+> At roughly constant relative humidity the water-vapour content rises likewise and the longwave optical depth grows, so $\varepsilon$ increases with $T$: a **positive feedback**, $f_{\rm WV}\approx0.5$ (W&H), i.e. a **gain** $1/(1-f)=2$ on the Planck-only response ([[Climate Feedback Factor]]).
 
 > [!intuition] In one picture
 > A warmer atmosphere can hold more water vapour, a greenhouse gas, which warms it further: an amplifier wired in parallel with the thermostat. It is a feedback on the temperature fixed by the long-lived gases, not an independent driver.

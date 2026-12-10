@@ -60,7 +60,9 @@ flowchart LR
 
 
 > [!example] 🖼 Reading the diagram: Slides 138–140: what the images show
-> Slide 138: false-colour satellite image of the Baltoro glacier (Karakoram, F. Paul): a long trunk glacier fed by many tributaries; parallel dark stripes are *medial moraines* where the debris of two tributaries meets; snow is cyan, exposed ice grey-blue, debris-covered ice brown; the tongue is lower and debris-covered. Slides 139–140: frames from time-lapse videos of glacier flow, retreat and surging (a valley glacier with crevasses in Alaska; a large outlet glacier from space with blue melt-water lakes and a 4-mile scale), examples of the different responses of a glacier to changing forcing.
+> Slide 138: false-colour satellite image of the Baltoro glacier (Karakoram, F. Paul): a long trunk glacier fed by many tributaries; parallel dark stripes are *medial moraines* where the debris of two tributaries meets; snow is cyan, exposed ice grey-blue, debris-covered ice brown; the tongue is lower and debris-covered.
+>
+> Slides 139–140: frames from time-lapse videos of glacier flow, retreat and surging (a valley glacier with crevasses in Alaska; a large outlet glacier from space with blue melt-water lakes and a 4-mile scale), examples of the different responses of a glacier to changing forcing.
 
 
 ![[pre_141.jpg|460]]
@@ -73,7 +75,7 @@ flowchart LR
 > [!example] 🧮 Worked example: Sea-level equivalent of the ice-age ice
 > - Ocean area $A_o=3.6\times10^{14}$ m$^2$.
 > - The LGM sea level was $\sim120$ m lower, so water volume $V_w=120\times3.6\times10^{14}=4.3\times10^{16}$ m$^3$ was stored on land as ice of volume $V_i=V_w\rho_w/\rho_i=4.7\times10^{16}$ m$^3$ ($\approx47$ million km$^3$).
-> - Conversely, 
+> - Starting from ice volume, divide its water-equivalent volume by ocean area to obtain the sea-level change.
 >
 > $$
 > \Delta h_\mathrm{sea}=\rho_iV_i/(\rho_wA_o).
@@ -120,7 +122,9 @@ flowchart LR
 
 
 > [!example] 🖼 Reading the diagram: Slide 142: left figure (mass fluxes) and A&A Fig. 8.2
-> Left: a glacier plan/section with the pathways of mass: avalanches, snowfall and sublimation on the surface (each with a small seasonal curve of the mass balance against time) and melt at the terminus. Right: (i) elevation profile with the *local mass balance* $b(z)$ curve (blue, from negative at low $z$ to positive above the ELA, increasing with elevation because of both temperature and precipitation), (ii) the surface profile with accumulation and ablation areas separated by the snowline (ELA), (iii) $b(x)$ against distance and (iv) $Q(x)=\int Wb \mathrm{d} x$ increasing to $Q_\mathrm{max}$ at the ELA and falling to zero at the terminus.
+> Left: a glacier plan/section with the pathways of mass: avalanches, snowfall and sublimation on the surface (each with a small seasonal curve of the mass balance against time) and melt at the terminus.
+>
+> Right: (i) elevation profile with the *local mass balance* $b(z)$ curve (blue, from negative at low $z$ to positive above the ELA, increasing with elevation because of both temperature and precipitation), (ii) the surface profile with accumulation and ablation areas separated by the snowline (ELA), (iii) $b(x)$ against distance and (iv) $Q(x)=\int Wb \mathrm{d} x$ increasing to $Q_\mathrm{max}$ at the ELA and falling to zero at the terminus.
 
 
 ## Ice flow: viscous deformation and sliding (slides 143–144)
@@ -133,7 +137,9 @@ Slide 144: ice flows by *viscous deformation plus sliding at the bed*. It differ
 
 
 > [!example] 🖼 Reading the diagram: Slide 143: the control element (A&A Fig. 8.7)
-> A block of ice of width $w$, thickness $H$, length $\mathrm{d} x$, with a surface layer $b$ (mass balance), volume flux $Q_x$ entering and $Q_{x+\mathrm{d} x}$ leaving. On the right, the velocity profile $u(z)$ has two parts: the deformation velocity (increasing from zero at the bed to $U_\mathrm{def}$ at the surface) and the sliding velocity $U_s$ at the bed (uniform over depth); $u=U_s+U_\mathrm{def}(z)$.
+> A block of ice of width $w$, thickness $H$, length $\mathrm{d} x$, with a surface layer $b$ (mass balance), volume flux $Q_x$ entering and $Q_{x+\mathrm{d} x}$ leaving.
+>
+> On the right, the velocity profile $u(z)$ has two parts: the deformation velocity (increasing from zero at the bed to $U_\mathrm{def}$ at the surface) and the sliding velocity $U_s$ at the bed (uniform over depth); $u=U_s+U_\mathrm{def}(z)$.
 
 
 > [!derivation] Derivation · 🟢 In the slides: Slide 144 (upper): Newtonian flow of ice on an inclined plane
@@ -193,7 +199,15 @@ Slide 144: ice flows by *viscous deformation plus sliding at the bed*. It differ
 
 <!-- ls-depth:LS14:1 -->
 > [!derivation] Derivation · 🔵 Extra (computed): how steeply the speed depends on thickness, and the plastic limit $n\to\infty$ of slide 7 (LS19)
-> **Glen speeds.** A warning about conventions first. The slide writes Glen's law as $\mathrm dU/\mathrm dz=A\tau^n$, which gives $U_s=\tfrac A4(\rho_ig\sin\alpha)^3H^4$ (box above). Glaciologists write it as $\dot\varepsilon_{xz}=\tfrac12\,\mathrm dU/\mathrm dz=A\tau^n$, which doubles every speed for the same $A$. The table below uses the glaciological convention, so its numbers are twice what the slide's form would give. For $n=3$ and $A=2.4\times10^{-24}\ \mathrm{Pa^{-3}s^{-1}}$ the *surface* speed from deformation alone is then $U_s=\tfrac A2(\rho_ig\sin\alpha)^3H^4$ (from $u(z)=\tfrac{2A}{n+1}(\rho g\sin\alpha)^n[H^{n+1}-(H-z)^{n+1}]$ at $z=H$). At a $5^\circ$ surface slope (`scripts/ls_depth_numbers.py`):
+> **Glen speeds.** A warning about conventions first. The slide writes Glen's law as $\mathrm dU/\mathrm dz=A\tau^n$, which gives $U_s=\tfrac A4(\rho_ig\sin\alpha)^3H^4$ (box above).
+>
+> Glaciologists write it as $\dot\varepsilon_{xz}=\tfrac12\,\mathrm dU/\mathrm dz=A\tau^n$, which doubles every speed for the same $A$.
+>
+> The table below uses the glaciological convention, so its numbers are twice what the slide's form would give.
+>
+> For $n=3$ and $A=2.4\times10^{-24}\ \mathrm{Pa^{-3}s^{-1}}$ the *surface* speed from deformation alone is then $U_s=\tfrac A2(\rho_ig\sin\alpha)^3H^4$ (from $u(z)=\tfrac{2A}{n+1}(\rho g\sin\alpha)^n[H^{n+1}-(H-z)^{n+1}]$ at $z=H$).
+>
+> At a $5^\circ$ surface slope (`scripts/ls_depth_numbers.py`):
 > | $H$ | basal shear stress $\rho gH\sin\alpha$ | $U_s$ |
 > |---|---|---|
 > | 50 m | 39 kPa | 0.11 m/yr |
@@ -201,9 +215,15 @@ Slide 144: ice flows by *viscous deformation plus sliding at the bed*. It differ
 > | 200 m | 157 kPa | 29 m/yr |
 > | 400 m | 314 kPa | 467 m/yr (unphysical: such stresses are never reached; see below) |
 > **Doubling the thickness multiplies the deformation speed by $2^4=16$** at fixed slope: *thick ice flows very much faster than thin ice*, which is why the speed of a retreating glacier collapses (thinning feeds back on speed) and why basal shear stress is self-limiting: for $\tau_b\gtrsim100$ kPa ice flows so fast that the glacier thins until the stress falls back.
-> **The perfectly plastic limit (the question of slide 7 in the deck of [[LS19 Glacial and Aeolian Landforms]]).** As $n\to\infty$, $\dot\epsilon=A\tau^n$ becomes a switch: no deformation below the yield stress $\tau_0$ and unlimited flow above it, so the basal shear stress is *pinned* at $\tau_0$ everywhere along the ice sheet. The force balance $\tau_0=\rho_igH\,\mathrm dH/\mathrm dx$ then integrates to **Nye's parabola**
+> **The perfectly plastic limit (the question of slide 7 in the deck of [[LS19 Glacial and Aeolian Landforms]]).** As $n\to\infty$, $\dot\epsilon=A\tau^n$ becomes a switch: no deformation below the yield stress $\tau_0$ and unlimited flow above it, so the basal shear stress is *pinned* at $\tau_0$ everywhere along the ice sheet.
+>
+> The force balance $\tau_0=\rho_igH\,\mathrm dH/\mathrm dx$ then integrates to **Nye's parabola**
 > $$H^2=\frac{2\tau_0}{\rho_ig}\,x\quad\Longrightarrow\quad H=\sqrt{\frac{2\tau_0x}{\rho_ig}}.$$
-> With $\tau_0=50$ kPa: $x=100$ km $\to H=1.05$ km; $500$ km $\to2.4$ km; $800$ km $\to3.0$ km. With $\tau_0=100$ kPa: $400$ km $\to3.0$ km and $500$ km $\to3.3$ km. Greenland (half-width $\sim400$–500 km, central thickness $\sim3$ km) therefore needs $\tau_0\approx80$–100 kPa, the value used in the rigour layer below. The $\sqrt x$ profile (steep margin, flat top) is observed for real ice sheets, and the nearly constant $\tau_0\sim50$–$100$ kPa is the reason ice sheets of different size have roughly the same *aspect ratio*.
+> With $\tau_0=50$ kPa: $x=100$ km $\to H=1.05$ km; $500$ km $\to2.4$ km; $800$ km $\to3.0$ km. With $\tau_0=100$ kPa: $400$ km $\to3.0$ km and $500$ km $\to3.3$ km.
+>
+> Greenland (half-width $\sim400$–500 km, central thickness $\sim3$ km) therefore needs $\tau_0\approx80$–100 kPa, the value used in the rigour layer below.
+>
+> The $\sqrt x$ profile (steep margin, flat top) is observed for real ice sheets, and the nearly constant $\tau_0\sim50$–$100$ kPa is the reason ice sheets of different size have roughly the same *aspect ratio*.
 > **A volume time scale.** The response time of a glacier to a mass-balance change is of order $H/\lvert b_t\rvert$ (thickness over the balance at the terminus): $100\ \mathrm m/3\ \mathrm{m\,yr^{-1}}\approx33$ yr, so a glacier "forgets" a climate change on a $10$–$10^2$ yr time scale; an ice sheet ($H=3$ km, $b\sim0.3$ m/yr) on $10^4$ yr (the low-pass filter of [[LS01 Landscapes as Physical Systems]]: glaciers follow decadal climate, ice sheets only millennial).
 
 > [!question] Check yourself (answers below)
@@ -245,7 +265,9 @@ Slide 144: ice flows by *viscous deformation plus sliding at the bed*. It differ
 >
 > **3.** With $\rho_i=917$ kg/m³: $2C/\rho_ig=22.2$ m, so $H=\sqrt{22.2\ \text{m}\times x}$: **1.5 km at 100 km, 3.0 km at 400 km (Greenland's half-width and thickness), 4.1 km at 750 km**.
 >
-> **4.** The surface slope $dH/dx=C/\rho_igH$ is $0.11$ ($6.3^\circ$) where the ice is 100 m thick, $0.011$ ($0.6^\circ$) at 1 km and $0.004$ at 3 km: **steep margins, nearly flat centres**. Fitting the profile to a measured ice sheet gives the yield strength; with it, the *thickness of a vanished ice sheet* follows from the outline of its terminal moraines (reconstruction).
+> **4.** The surface slope $dH/dx=C/\rho_igH$ is $0.11$ ($6.3^\circ$) where the ice is 100 m thick, $0.011$ ($0.6^\circ$) at 1 km and $0.004$ at 3 km: **steep margins, nearly flat centres**.
+>
+> Fitting the profile to a measured ice sheet gives the yield strength; with it, the *thickness of a vanished ice sheet* follows from the outline of its terminal moraines (reconstruction).
 >
 > **5.** The simple model overestimates large ice sheets (it gives 5.8 km at 1500 km; modelled Laurentide thicknesses are lower, `[verify]`) because it ignores accumulation, temperature and sliding over a deformable bed (A&A p.235).
 

@@ -61,7 +61,11 @@ flowchart LR
 > provided $x_i\,e^{-\beta\mathcal H}\to0$ at the limits of the range of $x_j$.
 
 > [!proof] Proof
-> $\langle x_i\partial_j\mathcal H\rangle=\dfrac1Z\int\mathrm d\Gamma\;x_i\,\partial_j\mathcal H\,e^{-\beta\mathcal H}$. Since $\partial_j\mathcal H\,e^{-\beta\mathcal H}=-\beta^{-1}\partial_je^{-\beta\mathcal H}$, integrate by parts in $x_j$:
+> $$
+> \langle x_i\partial_j\mathcal H\rangle=\dfrac1Z\int\mathrm d\Gamma\;x_i\,\partial_j\mathcal H\,e^{-\beta\mathcal H}.
+> $$
+>
+> Since $\partial_j\mathcal H\,e^{-\beta\mathcal H}=-\beta^{-1}\partial_je^{-\beta\mathcal H}$, integrate by parts in $x_j$:
 > $$\int\mathrm d\Gamma\,x_i\,\partial_j\mathcal H\,e^{-\beta\mathcal H}=-\frac1\beta\Big[x_ie^{-\beta\mathcal H}\Big]_{\rm ends}+\frac1\beta\int\mathrm d\Gamma\,\frac{\partial x_i}{\partial x_j}\,e^{-\beta\mathcal H}=0+\frac{\delta_{ij}}{\beta}Z .$$
 > The integrated term vanishes if $\mathcal H\to\infty$ at the extremes: for a momentum $p\to\pm\infty$ the kinetic energy diverges; for a position at a wall the potential diverges. $\square$ (The boundary term can also vanish because $x_i=0$ at the end of the range: see the atmosphere, below.)
 
@@ -105,7 +109,9 @@ By corollary 3, a molecule with $f$ quadratic degrees of freedom has $C_V=\tfrac
 > (J mol$^{-1}$K$^{-1}$.) With *no adjustable parameter* (the frequency is spectroscopic) the model of free rotation plus a harmonic oscillator reproduces $C_p$ to better than 1 %; the growing discrepancy at high $T$ is anharmonicity and rotation–vibration coupling. The heat-capacity ratio $\gamma$ falls from $1.400$ (300 K) to $1.304$ (2000 K): the speed of sound in hot air is *not* $\sqrt{1.4RT/M}$ ([[Speed of Sound]]). The CO$_2$ bend at 288 K ($x=3.33$): $C=0.427k_B$ per mode, i.e. about 40 % of the classical $k_B$, although the mean occupation is only $\langle n\rangle=0.037$ (TH06 §6). The heat capacity measures how fast the occupation *changes* with $T$, which is large on the steep part of the curve. With a few per cent of molecules in the first excited bending level, CO$_2$ both absorbs (from the ground state) and emits (from the excited state) at 15 µm at atmospheric temperatures.
 
 > [!example] The rotor overshoots (recomputed; Fig. SM7.1B)
-> A heteronuclear rigid rotor has levels $\epsilon_J=k_B\theta_rJ(J+1)$, degeneracy $2J+1$. Its heat capacity $C_{\rm rot}/k_B=\mathrm{Var}(\epsilon)/(k_BT)^2$ is $0.014$ at $T=0.2\theta_r$, $0.168$ at $0.3\theta_r$, $0.794$ at $0.5\theta_r$, then **exceeds the equipartition value**, reaching $1.098\,k_B$ at $T=0.81\,\theta_r$, and returns to $1$ from above ($1.073$ at $\theta_r$, $1.021$ at $1.5\theta_r$, $1.009$ at $2\theta_r$, $1.0010$ at $5\theta_r$). (Homonuclear molecules such as H$_2$ are further modified by the ortho/para spin statistics, SM09, planned.) The overshoot is the same sign as the high-temperature (Euler–Maclaurin) expansion $C_{\rm rot}/k_B=1+\frac1{45}(\theta_r/T)^2+\frac{16}{945}(\theta_r/T)^3+\dots$ (checked: $1.00105$ exact against $1.00102$ at $T=5\theta_r$).
+> A heteronuclear rigid rotor has levels $\epsilon_J=k_B\theta_rJ(J+1)$, degeneracy $2J+1$.
+>
+> Its heat capacity $C_{\rm rot}/k_B=\mathrm{Var}(\epsilon)/(k_BT)^2$ is $0.014$ at $T=0.2\theta_r$, $0.168$ at $0.3\theta_r$, $0.794$ at $0.5\theta_r$, then **exceeds the equipartition value**, reaching $1.098\,k_B$ at $T=0.81\,\theta_r$, and returns to $1$ from above ($1.073$ at $\theta_r$, $1.021$ at $1.5\theta_r$, $1.009$ at $2\theta_r$, $1.0010$ at $5\theta_r$). (Homonuclear molecules such as H$_2$ are further modified by the ortho/para spin statistics, SM09, planned.) The overshoot is the same sign as the high-temperature (Euler–Maclaurin) expansion $C_{\rm rot}/k_B=1+\frac1{45}(\theta_r/T)^2+\frac{16}{945}(\theta_r/T)^3+\dots$ (checked: $1.00105$ exact against $1.00102$ at $T=5\theta_r$).
 
 ## 3. The virial theorem
 
@@ -120,7 +126,9 @@ For a potential energy that is homogeneous of degree $s$ in the coordinates, $\s
 - $s=-1$ (Coulomb, gravity): $2\langle K\rangle=-\langle V\rangle$, hence $E=K+V=-K=\tfrac12V<0$. **Hydrogen:** $\langle K\rangle=13.606$ eV, $\langle V\rangle=-27.21$ eV, $E=-13.606$ eV ✓. Binary stars, planets and galaxy clusters satisfy the same relation.
 
 ### 3.2 The thermal virial theorem and the gas law
-In the canonical ensemble the generalised equipartition theorem (§1) gives $\big\langle\sum_i\mathbf q_i\cdot\partial\mathcal H/\partial\mathbf q_i\big\rangle=3Nk_BT$, i.e. $\langle\sum_i\mathbf q_i\cdot\mathbf F_i\rangle=-3Nk_BT$ (PB eq. (6), (10)). Split the force into the wall force and the interparticle forces. The wall force on a surface element is $-P\,\mathrm d\mathbf S$ (inward), so the wall virial is
+In the canonical ensemble the generalised equipartition theorem (§1) gives $\big\langle\sum_i\mathbf q_i\cdot\partial\mathcal H/\partial\mathbf q_i\big\rangle=3Nk_BT$, i.e. $\langle\sum_i\mathbf q_i\cdot\mathbf F_i\rangle=-3Nk_BT$ (PB eq. (6), (10)).
+
+Split the force into the wall force and the interparticle forces. The wall force on a surface element is $-P\,\mathrm d\mathbf S$ (inward), so the wall virial is
 $$-P\oint\mathbf r\cdot\mathrm d\mathbf S=-P\int\nabla\cdot\mathbf r\,\mathrm dV=-3PV$$
 by the divergence theorem (only the surface contributes: no force in the interior of an ideal gas). Hence
 $$3PV-\Big\langle\sum_{i<j}\mathbf r_{ij}\cdot\mathbf F_{ij}\Big\rangle=3Nk_BT\ \Longrightarrow\ \boxed{\ PV=Nk_BT-\frac13\Big\langle\sum_{i<j}r_{ij}\,u'(r_{ij})\Big\rangle\ }\ \ (u'=\partial u/\partial r)$$
@@ -164,7 +172,9 @@ For the ideal paramagnet $M=N\mu_B\tanh x$ with $x=\mu_BB/k_BT$ (SM03 §5): $(\p
 
 Since $S=S(B/T)$ for non-interacting moments, an **adiabatic (isentropic) change keeps $B/T$ fixed**:
 $$\Big(\frac{\partial T}{\partial B}\Big)_S=-\frac T{C_B}\Big(\frac{\partial M}{\partial T}\Big)_B=\frac TB,\qquad T_f=T_i\frac{B_f}{B_i}.$$
-From 1 K and 1 T to 0.01 T: $T_f=0.01$ K; from 2 K and 5 T to 0.05 T: $0.02$ K. Magnetise isothermally (heat out), insulate, demagnetise (the spins cool). The limit is the **internal field** of the moments' own interactions ($\sim$ mT–0.1 T for electronic paramagnetic salts, reaching mK; much less for nuclear spins, reaching µK; recalled), where the independence assumption fails and the entropy is no longer a function of $B/T$ ([[Adiabatic Demagnetisation]], the third law).
+From 1 K and 1 T to 0.01 T: $T_f=0.01$ K; from 2 K and 5 T to 0.05 T: $0.02$ K. Magnetise isothermally (heat out), insulate, demagnetise (the spins cool).
+
+The limit is the **internal field** of the moments' own interactions ($\sim$ mT–0.1 T for electronic paramagnetic salts, reaching mK; much less for nuclear spins, reaching µK; recalled), where the independence assumption fails and the entropy is no longer a function of $B/T$ ([[Adiabatic Demagnetisation]], the third law).
 
 ### 5.3 The Bohr–van Leeuwen theorem
 > [!key] Classical statistical mechanics predicts no magnetism of charged particles (Bohr 1911, van Leeuwen 1919; [[Bohr-van Leeuwen Theorem]]; PB Problem 3.43; Huang §11.5)
@@ -195,7 +205,11 @@ $$\chi_{\rm mol}=-\frac{N_Ae^2}{6mc^2}\Big\langle\sum_ir_i^2\Big\rangle=-\frac{N
 > [!example] Helium (recomputed; Fig. SM7.1D)
 > With $\langle r^2\rangle=1.1935\,a_0^2$ per electron (recalled) the two electrons give $\langle\sum r^2\rangle=6.68\times10^{-17}$ cm$^2$ and
 > $$\chi_{\rm mol}(\mathrm{He})=-6.022\times10^{23}\times2.818\times10^{-13}\times6.68\times10^{-17}/6=-1.89\times10^{-6}\ \mathrm{cm^3\,mol^{-1}},$$
-> against the measured $-1.9\times10^{-6}$ (Schwabl, Table 6.1: Ne $-7.2$, Ar $-15.4$, Kr $-28.0$, Xe $-43.0$, in $10^{-6}$ cm$^3$mol$^{-1}$; the sizes grow with $\langle r^2\rangle$ and the number of electrons). **Agreement to 0.5 %.** Compare spin paramagnetism: a $g=2$, $S=\tfrac12$ system has $\chi_{\rm mol}=0.3751/T=+1.25\times10^{-3}$ cm$^3$mol$^{-1}$ at 300 K (SM03 §5): $\sim660$ times larger than helium's diamagnetism. The cyclotron energy is small, $\hbar\omega_c/k_BT=4.5\times10^{-3}$ at 1 T and 300 K, which is why the classical estimate zero is *almost* right, but zero it is.
+> against the measured $-1.9\times10^{-6}$ (Schwabl, Table 6.1: Ne $-7.2$, Ar $-15.4$, Kr $-28.0$, Xe $-43.0$, in $10^{-6}$ cm$^3$mol$^{-1}$; the sizes grow with $\langle r^2\rangle$ and the number of electrons).
+>
+> **Agreement to 0.5 %.** Compare spin paramagnetism: a $g=2$, $S=\tfrac12$ system has $\chi_{\rm mol}=0.3751/T=+1.25\times10^{-3}$ cm$^3$mol$^{-1}$ at 300 K (SM03 §5): $\sim660$ times larger than helium's diamagnetism.
+>
+> The cyclotron energy is small, $\hbar\omega_c/k_BT=4.5\times10^{-3}$ at 1 T and 300 K, which is why the classical estimate zero is *almost* right, but zero it is.
 > The metallic cases are SM12 (planned): **Pauli paramagnetism** of the electron spins and **Landau diamagnetism** of their orbital motion, with $\chi_{\rm Landau}=-\tfrac13\chi_{\rm Pauli}$ for free electrons (quoted).
 
 ### 5.5 Negative temperatures in a field-reversed spin system

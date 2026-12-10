@@ -122,7 +122,9 @@ Each factor is the **equation of state** of one system, taken in its familiar fo
 | rubber | $F=(K+DT)(L-L_0)$ | Hooke's law with a $T$-dependent constant |
 
 > [!example] An isotherm and the critical point of CO$_2$ (🔵 numbers)
-> Van der Waals with $a=0.364$ Pa m$^6$ mol$^{-2}$ and $b=4.267\times10^{-5}$ m$^3$ mol$^{-1}$ (CO$_2$): setting $\partial P/\partial V=\partial^2P/\partial V^2=0$ gives $T_c=8a/27Rb=304.0$ K, $P_c=a/27b^2=7.40$ MPa and $V_c=3b=128$ cm$^3$ mol$^{-1}$ (real CO$_2$: $304.1$ K, $7.38$ MPa). Above $T_c$ the isotherms are monotonic; below it they have a loop ([[TH05 Potentials Maxwell Relations Stability and the Third Law]], Fig. TH5.1).
+> Van der Waals with $a=0.364$ Pa m$^6$ mol$^{-2}$ and $b=4.267\times10^{-5}$ m$^3$ mol$^{-1}$ (CO$_2$): setting $\partial P/\partial V=\partial^2P/\partial V^2=0$ gives $T_c=8a/27Rb=304.0$ K, $P_c=a/27b^2=7.40$ MPa and $V_c=3b=128$ cm$^3$ mol$^{-1}$ (real CO$_2$: $304.1$ K, $7.38$ MPa).
+>
+> Above $T_c$ the isotherms are monotonic; below it they have a loop ([[TH05 Potentials Maxwell Relations Stability and the Third Law]], Fig. TH5.1).
 
 ## 4. The ideal-gas temperature scale
 <span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=1|Arijit, Kardar p. 1]]*
@@ -130,7 +132,11 @@ Each factor is the **equation of state** of one system, taken in its familiar fo
 > [!intuition] Why gases make the best thermometers
 > Real gases differ at high density but all obey $PV=nRT$ as $P\to0$. So the *limit* $\lim PV/nR$ is the same whichever gas you use: a scale that does not depend on the substance.
 
-The zeroth law merely states the existence of isotherms. For a **practical scale** one needs a reference system, and the dilute gas occupies an important place. Observations show that the product $PV$ is constant along the isotherms of any sufficiently dilute gas; the **ideal gas** is the dilute limit of real gases, and the ideal-gas temperature is proportional to $PV$. The constant of proportionality is fixed by the triple point of the ice-water-vapour system, assigned $273.16$ K:
+The zeroth law merely states the existence of isotherms. For a **practical scale** one needs a reference system, and the dilute gas occupies an important place.
+
+Observations show that the product $PV$ is constant along the isotherms of any sufficiently dilute gas; the **ideal gas** is the dilute limit of real gases, and the ideal-gas temperature is proportional to $PV$.
+
+The constant of proportionality is fixed by the triple point of the ice-water-vapour system, assigned $273.16$ K:
 $$\boxed{\ T(\mathrm K)\equiv273.16\times\frac{\lim_{P\to0}(PV)_{\rm system}}{\lim_{P\to0}(PV)_{\text{ice-water-gas}}}\ }$$
 
 > [!example] A constant-volume gas thermometer (🔵 numbers)

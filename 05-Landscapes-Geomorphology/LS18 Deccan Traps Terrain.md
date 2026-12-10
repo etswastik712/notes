@@ -157,7 +157,9 @@ flowchart LR
 > Low rates → inflated hummocky *pāhoehoe* with tumuli, lava lobes and knobby micro-relief; high rates → extensive flat **sheet flows** that form broad high plateaus and steep cliffs.
 
 > [!derivation] Derivation · 🔵 Extra: how long does a flow stay molten? (order of magnitude, computed in `ls_numbers.py`)
-> A lava flow of thickness $h$ loses its heat by conduction through the crust with diffusivity $\kappa\approx10^{-6}$ m²/s (the diffusion toolkit of [[LS02 Mechanics and Mathematics Toolkit]]): the time to cool through the thickness is $t\sim h^2/\kappa$: $h=1$ m: $10^6$ s ≈ 12 days; $h=10$ m: $10^8$ s ≈ **3 yr**; $h=50$ m: $2.5\times10^9$ s ≈ **80 yr**; $h=100$ m: ≈ **300 yr** (latent heat and insulation by the crust lengthen these by a factor of a few). A thin compound pāhoehoe lobe (a few m to 10s of m long, <10 m thick) freezes in days to years, so it stays small; a 50–100 m thick *simple* flow stays hot, and mobile, for decades and can run hundreds of kilometres: the Deccan sheet flows are traced over **>1000 km** (the Rajahmundry flows), requiring **rates of $10^3$–$10^5$ m³/s** as in the slide.
+> A lava flow of thickness $h$ loses its heat by conduction through the crust with diffusivity $\kappa\approx10^{-6}$ m²/s (the diffusion toolkit of [[LS02 Mechanics and Mathematics Toolkit]]): the time to cool through the thickness is $t\sim h^2/\kappa$: $h=1$ m: $10^6$ s ≈ 12 days; $h=10$ m: $10^8$ s ≈ **3 yr**; $h=50$ m: $2.5\times10^9$ s ≈ **80 yr**; $h=100$ m: ≈ **300 yr** (latent heat and insulation by the crust lengthen these by a factor of a few).
+>
+> A thin compound pāhoehoe lobe (a few m to 10s of m long, <10 m thick) freezes in days to years, so it stays small; a 50–100 m thick *simple* flow stays hot, and mobile, for decades and can run hundreds of kilometres: the Deccan sheet flows are traced over **>1000 km** (the Rajahmundry flows), requiring **rates of $10^3$–$10^5$ m³/s** as in the slide.
 
 ![[dec_013.jpg|420]] ![[dec_014.jpg|420]]
 
@@ -280,7 +282,9 @@ flowchart LR
 ![[dec_036.jpg|520]]
 
 > [!example] 🖼 Slide 36: laterite cappings (Ollier and Sheth 2008, Fig. 7)
-> Two field photographs: (E) a flat-topped hill where a dark **duricrust** (laterite capping, hard iron-rich crust) lies on top of orange-red weathered **saprolite** and a person for scale; (F) a road-cut through laterite: the lumpy, vesicular, iron-oxide cemented crust over mottled red saprolite. Laterite is the residue of intense tropical weathering: silica and bases are leached from basalt and Fe/Al oxides stay behind (the chemical-weathering mechanisms of [[LS11 Weathering and Regolith]]); once hardened it armours the plateau against erosion, so *the flat top of a mesa is often a laterite cap on a planation surface*.
+> Two field photographs: (E) a flat-topped hill where a dark **duricrust** (laterite capping, hard iron-rich crust) lies on top of orange-red weathered **saprolite** and a person for scale; (F) a road-cut through laterite: the lumpy, vesicular, iron-oxide cemented crust over mottled red saprolite.
+>
+> Laterite is the residue of intense tropical weathering: silica and bases are leached from basalt and Fe/Al oxides stay behind (the chemical-weathering mechanisms of [[LS11 Weathering and Regolith]]); once hardened it armours the plateau against erosion, so *the flat top of a mesa is often a laterite cap on a planation surface*.
 
 > [!derivation] Derivation · 🔵 Extra: how fast does the escarpment retreat? (order of magnitude, `ls_numbers.py`)
 > **1.** If the Western Ghats escarpment started at the rift margin and now lies ≈50–100 km inland, the mean retreat rate over 66 Myr is $50\text{–}100\ \mathrm{km}/66\ \mathrm{Myr}=\mathbf{0.8\text{–}1.5\ mm/yr}$, i.e. 0.8–1.5 m per thousand years.

@@ -56,20 +56,28 @@ flowchart LR
 *Concept map: every box is a section of this chapter.*
 
 > [!intuition] Why a second model after valence bond theory?
-> Valence bond theory draws electrons as pairs *between* two atoms; it needs resonance to describe $\mathrm{O_2}$ and cannot say why $\mathrm{O_2}$ is magnetic, why $\mathrm{N_2^+}$ has a *weaker* bond than $\mathrm{N_2}$, or what colours and photoelectron spectra mean. MO theory describes the molecule as one object with its own set of orbitals and fills them exactly as the Aufbau principle fills an atom ([[Valence Bond Theory]], [[Molecular Orbital Theory]]).
+> Valence bond theory draws electrons as pairs *between* two atoms; it needs resonance to describe $\mathrm{O_2}$ and cannot say why $\mathrm{O_2}$ is magnetic, why $\mathrm{N_2^+}$ has a *weaker* bond than $\mathrm{N_2}$, or what colours and photoelectron spectra mean.
+>
+> MO theory describes the molecule as one object with its own set of orbitals and fills them exactly as the Aufbau principle fills an atom ([[Valence Bond Theory]], [[Molecular Orbital Theory]]).
 
 ## 1. The scope of MO theory
 <span class="scope-taught">taught</span> *slides 27–29 ([[chem pre-ms .pdf#page=28|slide 28]], handwritten comparison)*
 
-The lecture's own summary (slide 28, red annotations): **VB theory** gives *a reasonable description of bonding but cannot handle polyatomic molecules elegantly*; **MO theory** is *the more sophisticated model, can handle small and complex molecules, generalises the atomic-orbital description in a natural way: electrons are spread all over the molecule*. Slide 29: the discussion begins with **homonuclear diatomic molecules and ions**, extends to **heteronuclear** diatomics, then to **polyatomic** molecules (and, as an idealisation, to very large arrays: solids, the band picture of [[QM08 Quantum Tunnelling]] §8), and can be applied to **fragments of molecules**.
+The lecture's own summary (slide 28, red annotations): **VB theory** gives *a reasonable description of bonding but cannot handle polyatomic molecules elegantly*; **MO theory** is *the more sophisticated model, can handle small and complex molecules, generalises the atomic-orbital description in a natural way: electrons are spread all over the molecule*.
+
+Slide 29: the discussion begins with **homonuclear diatomic molecules and ions**, extends to **heteronuclear** diatomics, then to **polyatomic** molecules (and, as an idealisation, to very large arrays: solids, the band picture of [[QM08 Quantum Tunnelling]] §8), and can be applied to **fragments of molecules**.
 
 > [!connection] The quantum-mechanics link
-> MO theory is the variational idea of [[QM06 The Oscillator Toolbox]] and [[QM04 The Particle in a Box]] applied to a molecular potential: the exact eigenfunctions are unknown, so a trial function is built from a basis (the AOs) and its coefficients are optimised. The orthonormality and Hermiticity facts of [[Dirac Algebra]] §4 are what guarantee the MOs are orthogonal and have real energies.
+> MO theory is the variational idea of [[QM06 The Oscillator Toolbox]] and [[QM04 The Particle in a Box]] applied to a molecular potential: the exact eigenfunctions are unknown, so a trial function is built from a basis (the AOs) and its coefficients are optimised.
+>
+> The orthonormality and Hermiticity facts of [[Dirac Algebra]] §4 are what guarantee the MOs are orthogonal and have real energies.
 
 ## 2. The two approximations
 <span class="scope-taught">taught</span> *slide 30*
 
-**Orbital approximation.** $\psi=\psi(1)\psi(2)\cdots\psi(N_e)$: electron 1 is described by $\psi(1)$, and so on; these one-electron functions are the **molecular orbitals**. $|\psi|^2$ is the probability distribution of that electron: large where the amplitude is large, zero at nodes. (Strictly the product must be antisymmetrised, [[Heitler-London Wavefunction]]; the orbital picture keeps the spirit.)
+**Orbital approximation.** $\psi=\psi(1)\psi(2)\cdots\psi(N_e)$: electron 1 is described by $\psi(1)$, and so on; these one-electron functions are the **molecular orbitals**.
+
+$|\psi|^2$ is the probability distribution of that electron: large where the amplitude is large, zero at nodes. (Strictly the product must be antisymmetrised, [[Heitler-London Wavefunction]]; the orbital picture keeps the spirit.)
 
 **LCAO.** Near one nucleus the electron's wave function looks like that atom's orbital, so a first approximation to the MO is a **linear combination of atomic orbitals**, a sum with weighted coefficients: combining the AOs of the contributing atoms gives MOs that **extend over the whole molecule**. With $N$ AOs one builds $N$ MOs.
 
@@ -85,7 +93,9 @@ $$\boxed{\psi_\pm=\chi_A\pm\chi_B}\quad(\text{slide 32}).$$
 "The relative signs of the coefficients play a very important role in determining the energies of the orbitals."
 
 > [!key] Bonding and antibonding (slide 33)
-> A **bonding** orbital arises from *constructive* interference of neighbouring AOs (enhanced density in the internuclear region); an **antibonding** orbital arises from *destructive* interference, shown by a **node between the atoms**. Data on the slide: the spectroscopic **bonding → antibonding gap of $\mathrm H_2$ is 11.4 eV**, the **dissociation energy is 4.5 eV (434 kJ/mol)** ($4.5\times96.485=434.2$ ✓), locating the bonding orbital relative to the separated atoms.
+> A **bonding** orbital arises from *constructive* interference of neighbouring AOs (enhanced density in the internuclear region); an **antibonding** orbital arises from *destructive* interference, shown by a **node between the atoms**.
+>
+> Data on the slide: the spectroscopic **bonding → antibonding gap of $\mathrm H_2$ is 11.4 eV**, the **dissociation energy is 4.5 eV (434 kJ/mol)** ($4.5\times96.485=434.2$ ✓), locating the bonding orbital relative to the separated atoms.
 
 ![[fig_ch02_lcao.png]]
 *Figure CH2.1. $\mathrm{H_2}$ as an LCAO. A: $\psi_+$ (blue) and $\psi_-$ (orange) along the bond axis for $R=1.4\,a_0$ with the two $1s$ orbitals dotted: the in-phase combination piles up density between the nuclei, the out-of-phase one has a node at the midpoint. B: the overlap $S(R)=e^{-R}(1+R+R^2/3)$ (blue) and the factor $(1+S)/(1-S)$ by which the antibonding level rises more than the bonding level falls (orange, scaled by 1/8); at the experimental bond length $S=0.753$. C: the level diagram with overlap included.*
@@ -142,7 +152,9 @@ $$\boxed{\psi_\pm=\chi_A\pm\chi_B}\quad(\text{slide 32}).$$
 > | N$_2^+$ / O$_2^+$ | 9 / 11 | | 2.5 / 2.5 | 1 / 1 | |
 > | O$_2^-$ / O$_2^{2-}$ | 13 / 14 | O-type | 1.5 / 1 | 1 / 0 | superoxide / peroxide |
 >
-> **Tests of the ordering.** With the O-type order $\mathrm{B_2}$ would be diamagnetic ($3\sigma_g^2$, 0 unpaired) and $\mathrm{C_2}$ would have 2 unpaired electrons; observation (B$_2$ paramagnetic, C$_2$ diamagnetic) *requires* $s$–$p$ mixing for the light elements. The isoelectronic series $\mathrm{N_2}$, $\mathrm{CO}$, $\mathrm{CN^-}$, $\mathrm{C_2^{2-}}$, NO$^+$ all have 10 valence electrons and bond order 3.
+> **Tests of the ordering.** With the O-type order $\mathrm{B_2}$ would be diamagnetic ($3\sigma_g^2$, 0 unpaired) and $\mathrm{C_2}$ would have 2 unpaired electrons; observation (B$_2$ paramagnetic, C$_2$ diamagnetic) *requires* $s$–$p$ mixing for the light elements.
+>
+> The isoelectronic series $\mathrm{N_2}$, $\mathrm{CO}$, $\mathrm{CN^-}$, $\mathrm{C_2^{2-}}$, NO$^+$ all have 10 valence electrons and bond order 3.
 
 > [!pitfall] Removing an electron does not always weaken the bond
 > - $\mathrm{N_2\to N_2^+}$ removes a *bonding* electron ($3\sigma_g$): bond order 3 → 2.5, weaker.

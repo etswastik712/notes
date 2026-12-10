@@ -19,7 +19,9 @@ tags: [subject/thermo, type/concept, src/book, src/own-notes, status/draft]
 > Newton's second law for a fluid parcel: acceleration $=$ pressure force $+$ viscous force $+$ body force.
 
 > [!example] Use in the vault
-> Rivers ([[LS21 River Hydraulics and Hydraulic Geometry]]), Ekman friction and the Hadley cell ([[CL13 Horizontal Motion - Geostrophic Balance and Friction]], [[CL11 Mean Meridional Circulation and Angular Momentum]]) all use this equation with a turbulent (eddy) viscosity. Air past a 1 m body at 10 m s$^{-1}$: $\mathrm{Re}=6.4\times10^5$, $\mathrm{Ma}=0.029$.
+> Rivers ([[LS21 River Hydraulics and Hydraulic Geometry]]), Ekman friction and the Hadley cell ([[CL13 Horizontal Motion - Geostrophic Balance and Friction]], [[CL11 Mean Meridional Circulation and Angular Momentum]]) all use this equation with a turbulent (eddy) viscosity.
+>
+> Air past a 1 m body at 10 m s$^{-1}$: $\mathrm{Re}=6.4\times10^5$, $\mathrm{Ma}=0.029$.
 
 Used in: [[SM04 Kinetic Theory and the Boltzmann Equation]]. Related: [[Euler Equations]] · [[Viscosity of a Gas]] · [[Hydrodynamic Modes]] · [[Knudsen Number]] · [[Prandtl Number]].
 

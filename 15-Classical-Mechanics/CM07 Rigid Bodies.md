@@ -40,7 +40,9 @@ tags: [subject/classical-mechanics, type/chapter, taught, extra/book, extra/beyo
 > - reduce the **heavy symmetric top** to an effective one-dimensional problem and state its stability and fast-top limits.
 
 > [!intuition] The one-sentence story
-> A rigid body is a point (its centre of mass) plus an orientation, so it has six degrees of freedom; its kinetic energy splits cleanly into translation and rotation, but the rotational part is a *tensor*: the angular momentum $\mathbf M=I\boldsymbol\Omega$ points along the angular velocity only when the body spins about a principal axis. Everything strange about tops, wobbling plates and tumbling tennis rackets is that mismatch between $\mathbf M$ and $\boldsymbol\Omega$ at work: $\mathbf M$ is fixed in space, the body turns beneath it, and Euler's equations say how.
+> A rigid body is a point (its centre of mass) plus an orientation, so it has six degrees of freedom; its kinetic energy splits cleanly into translation and rotation, but the rotational part is a *tensor*: the angular momentum $\mathbf M=I\boldsymbol\Omega$ points along the angular velocity only when the body spins about a principal axis.
+>
+> Everything strange about tops, wobbling plates and tumbling tennis rackets is that mismatch between $\mathbf M$ and $\boldsymbol\Omega$ at work: $\mathbf M$ is fixed in space, the body turns beneath it, and Euler's equations say how.
 
 ```mermaid
 flowchart LR
@@ -63,7 +65,9 @@ flowchart LR
 > - The position of the body is fixed by the three components of $\mathbf R$ (the origin $O$) and three angles that orient the moving axes: **six degrees of freedom**.
 
 > [!derivation] Derivation · Configuration and angular velocity (LL §31)
-> **1.** An infinitesimal displacement is a translation $d\mathbf R$ of the centre of mass plus a rotation $d\boldsymbol\phi$ about it, so the displacement of a point with position $\mathbf r$ in the moving system is $d\mathbf R+d\boldsymbol\phi\times\mathbf r$. Dividing by $dt$, with $\mathbf V=d\mathbf R/dt$ and $\boldsymbol\Omega=d\boldsymbol\phi/dt$ (31.1),
+> **1.** An infinitesimal displacement is a translation $d\mathbf R$ of the centre of mass plus a rotation $d\boldsymbol\phi$ about it, so the displacement of a point with position $\mathbf r$ in the moving system is $d\mathbf R+d\boldsymbol\phi\times\mathbf r$.
+>
+> Dividing by $dt$, with $\mathbf V=d\mathbf R/dt$ and $\boldsymbol\Omega=d\boldsymbol\phi/dt$ (31.1),
 >
 > $$\mathbf v=\mathbf V+\boldsymbol\Omega\times\mathbf r.$$
 >
@@ -73,7 +77,9 @@ flowchart LR
 >
 > $$\mathbf V'=\mathbf V+\boldsymbol\Omega\times\mathbf a,\qquad \boldsymbol\Omega'=\boldsymbol\Omega.$$
 >
-> **4.** The angular velocity is the same for every body-fixed system: it is an "absolute" property of the body, whereas the translational velocity is not. If $\mathbf V\perp\boldsymbol\Omega$ for one origin it is so for all, and then an origin with $\mathbf V=0$ exists: the motion at that instant is a pure rotation about the **instantaneous axis** (which may lie outside the body).
+> **4.** The angular velocity is the same for every body-fixed system: it is an "absolute" property of the body, whereas the translational velocity is not.
+>
+> If $\mathbf V\perp\boldsymbol\Omega$ for one origin it is so for all, and then an origin with $\mathbf V=0$ exists: the motion at that instant is a pure rotation about the **instantaneous axis** (which may lie outside the body).
 
 > [!example] Worked example 1: the rolling wheel
 > - A wheel of radius $R$ rolls without slipping along a straight line; its centre moves with speed $V$.
@@ -148,7 +154,9 @@ $$T_{\rm rot}=\tfrac12\left(I_1\Omega_1^2+I_2\Omega_2^2+I_3\Omega_3^2\right).$$
 >   $$
 
 > [!example] Worked example 3: the compound pendulum (LL §32 Problem 3)
-> A body swings about a fixed horizontal axis; $l$ is the distance of the centre of mass from the axis and $\alpha,\beta,\gamma$ the angles between the principal axes and the rotation axis. With the angle $\varphi$ between the vertical and the perpendicular dropped from the centre of mass to the axis, $V=l\dot\varphi$ and the angular-velocity components along the principal axes are $\dot\varphi\cos\alpha,\dot\varphi\cos\beta,\dot\varphi\cos\gamma$, so
+> A body swings about a fixed horizontal axis; $l$ is the distance of the centre of mass from the axis and $\alpha,\beta,\gamma$ the angles between the principal axes and the rotation axis.
+>
+> With the angle $\varphi$ between the vertical and the perpendicular dropped from the centre of mass to the axis, $V=l\dot\varphi$ and the angular-velocity components along the principal axes are $\dot\varphi\cos\alpha,\dot\varphi\cos\beta,\dot\varphi\cos\gamma$, so
 > $$L=\tfrac12\left(\mu l^2+I_1\cos^2\alpha+I_2\cos^2\beta+I_3\cos^2\gamma\right)\dot\varphi^2-\tfrac12\mu gl\varphi^2,\qquad\omega^2=\frac{\mu gl}{\mu l^2+I_1\cos^2\alpha+I_2\cos^2\beta+I_3\cos^2\gamma}.$$
 > A uniform rod of length $L$ pivoted at one end: the axis is a principal axis ($\cos\alpha=1$), $l=L/2$, $I_1=\mu L^2/12$, so $\omega^2=\dfrac{(L/2)g}{L^2/4+L^2/12}=\dfrac{3g}{2L}$, the frequency of a simple pendulum of length $2L/3$ (numerically $14.715\ {\rm s^{-2}}$ for $L=1$ m, both ways).
 
@@ -209,7 +217,9 @@ the **torque** about the centre of mass; by Galileo's principle it holds in ever
 <span class="scope-taught">taught</span> (the heavy top, §5.2: <span class="scope-extra-book">extra · book</span>)
 
 ### 5.1 The angles and the free top again
-The orientation of $x_1x_2x_3$ relative to $XYZ$ (common origin) is given by three **Euler angles**: the **line of nodes** $ON$ is the intersection of the $x_1x_2$-plane with the $XY$-plane; $\theta$ is the angle between $Z$ and $x_3$ ($0\le\theta\le\pi$), $\phi$ the angle between $X$ and $ON$, $\psi$ the angle between $x_1$ and $ON$ (corkscrew sense). Resolving the three angular velocities $\dot\theta$ (along $ON$), $\dot\phi$ (along $Z$) and $\dot\psi$ (along $x_3$) on the body axes gives (35.1)
+The orientation of $x_1x_2x_3$ relative to $XYZ$ (common origin) is given by three **Euler angles**: the **line of nodes** $ON$ is the intersection of the $x_1x_2$-plane with the $XY$-plane; $\theta$ is the angle between $Z$ and $x_3$ ($0\le\theta\le\pi$), $\phi$ the angle between $X$ and $ON$, $\psi$ the angle between $x_1$ and $ON$ (corkscrew sense).
+
+Resolving the three angular velocities $\dot\theta$ (along $ON$), $\dot\phi$ (along $Z$) and $\dot\psi$ (along $x_3$) on the body axes gives (35.1)
 
 $$\Omega_1=\dot\phi\sin\theta\sin\psi+\dot\theta\cos\psi,\quad\Omega_2=\dot\phi\sin\theta\cos\psi-\dot\theta\sin\psi,\quad\Omega_3=\dot\phi\cos\theta+\dot\psi.$$
 
@@ -245,7 +255,9 @@ $$E'=\tfrac12I'_1\dot\theta^2+U_{\rm eff}(\theta),\qquad U_{\rm eff}(\theta)=\fr
 - The azimuth of the axis advances at $\dot\phi=(M_z-M_3\cos\theta)/I'_1\sin^2\theta$ and there are three kinds of path of the tip on a sphere around $O$ (LL Fig. 49): if $M_z-M_3\cos\theta$ keeps one sign over $[\theta_1,\theta_2]$ the axis **precesses monotonically** while nodding; if it changes sign the precession reverses between the limiting circles and the tip draws **loops**; if one of $\theta_{1,2}$ is a zero of $M_z-M_3\cos\theta$ then $\dot\theta$ and $\dot\phi$ vanish together there and the path has **cusps** (this is the case of a top released from rest).
 - The three types are the panels of Fig. CM7.1 B and the first tool below.
 
-**Problem 2 (vertical top).** For $\theta=0$ the axes coincide, $M_z=M_3$, $E'=0$; rotation about the vertical is stable if $\theta=0$ is a minimum of $U_{\rm eff}$. For small $\theta$, $(M_3(1-\cos\theta))^2/(2I'_1\sin^2\theta)\to M_3^2\theta^2/8I'_1$ and $-\mu gl(1-\cos\theta)\to-\tfrac12\mu gl\,\theta^2$, so $U_{\rm eff}\simeq\left(\dfrac{M_3^2}{8I'_1}-\dfrac{\mu gl}2\right)\theta^2$: stable iff
+**Problem 2 (vertical top).** For $\theta=0$ the axes coincide, $M_z=M_3$, $E'=0$; rotation about the vertical is stable if $\theta=0$ is a minimum of $U_{\rm eff}$.
+
+For small $\theta$, $(M_3(1-\cos\theta))^2/(2I'_1\sin^2\theta)\to M_3^2\theta^2/8I'_1$ and $-\mu gl(1-\cos\theta)\to-\tfrac12\mu gl\,\theta^2$, so $U_{\rm eff}\simeq\left(\dfrac{M_3^2}{8I'_1}-\dfrac{\mu gl}2\right)\theta^2$: stable iff
 
 $$M_3^2>4I'_1\mu gl\quad\text{i.e.}\quad I_3^2\Omega_3^2>4I'_1\mu gl.$$
 
@@ -267,7 +279,9 @@ $$M_3^2>4I'_1\mu gl\quad\text{i.e.}\quad I_3^2\Omega_3^2>4I'_1\mu gl.$$
 >
 > **Fast top.** $M_3=20$, tilt $40^\circ$: mean precession rate $0.0501$ against $\mu gl/M=0.0500$ (2), and nutation period $0.3154$ against $2\pi I'_1/M=0.3142$ (1).
 >
-> **Reduced problem.** $M_3=3.2$, $\theta_0=60^\circ$ released with $\dot\theta=0$ and $\dot\phi_0=2.5$: $M_z=I'_1\sin^2\theta_0\dot\phi_0+M_3\cos\theta_0=3.475$, $E'=U_{\rm eff}(60^\circ)=1.84375$, and the other turning angle is $\theta_1=9.53^\circ$; since $M_z-M_3\cos\theta>0$ on the whole range ($M_z>M_3$) the precession is monotone (Fig. CM7.1 B, panel a). With $\dot\phi_0=-0.9$ the sign changes (loops); with $\dot\phi_0=0$ the tip starts with a cusp.
+> **Reduced problem.** $M_3=3.2$, $\theta_0=60^\circ$ released with $\dot\theta=0$ and $\dot\phi_0=2.5$: $M_z=I'_1\sin^2\theta_0\dot\phi_0+M_3\cos\theta_0=3.475$, $E'=U_{\rm eff}(60^\circ)=1.84375$, and the other turning angle is $\theta_1=9.53^\circ$; since $M_z-M_3\cos\theta>0$ on the whole range ($M_z>M_3$) the precession is monotone (Fig. CM7.1 B, panel a).
+>
+> With $\dot\phi_0=-0.9$ the sign changes (loops); with $\dot\phi_0=0$ the tip starts with a cusp.
 
 ## 6. Euler's equations (LL §36)
 <span class="scope-taught">taught</span>
@@ -281,7 +295,13 @@ $$M_3^2>4I'_1\mu gl\quad\text{i.e.}\quad I_3^2\Omega_3^2>4I'_1\mu gl.$$
 >
 > $$I_1\dot\Omega_1+(I_3-I_2)\Omega_2\Omega_3=K_1,\quad I_2\dot\Omega_2+(I_1-I_3)\Omega_3\Omega_1=K_2,\quad I_3\dot\Omega_3+(I_2-I_1)\Omega_1\Omega_2=K_3,$$
 >
-> **3.** and for free rotation $\mathbf K=0$ (36.5): $\dot\Omega_1+\dfrac{I_3-I_2}{I_1}\Omega_2\Omega_3=0$, etc. They conserve $E=\tfrac12\sum I_i\Omega_i^2$ and $M^2=\sum I_i^2\Omega_i^2$ (check by multiplying by $I_i\Omega_i$ and by $I_i^2\Omega_i$ and adding).
+> **3.** and for free rotation $\mathbf K=0$ (36.5):
+>
+> $$
+> \dot\Omega_1+\dfrac{I_3-I_2}{I_1}\Omega_2\Omega_3=0,
+> $$
+>
+> etc. They conserve $E=\tfrac12\sum I_i\Omega_i^2$ and $M^2=\sum I_i^2\Omega_i^2$ (check by multiplying by $I_i\Omega_i$ and by $I_i^2\Omega_i$ and adding).
 >
 > **4.** **The free symmetric top, in the body frame.** With $I_1=I_2$ the third equation gives $\Omega_3=$ const, and the first two become $\dot\Omega_1=-\omega\Omega_2$, $\dot\Omega_2=\omega\Omega_1$ with (36.6)
 >
@@ -330,7 +350,9 @@ $$\frac{M_1^2}{2I_1E}+\frac{M_2^2}{2I_2E}+\frac{M_3^2}{2I_3E}=1\ \ (\text{ellips
 > - For the other branch ($M^2<2EI_2$, $\boldsymbol\Omega_0=(1,0.3,0.2)$, suffixes $1\leftrightarrow3$ interchanged in $k^2$ and $T$) the formula gives $10.98886$ and the integration $10.98883$.
 > - The period of $\Omega_3\propto\mathrm{dn}$ is $T/2$, which is why the check above times $\Omega_1,\Omega_2$.
 >
-> **Stability (perturbation $10^{-4}$, $I=(1,2,3)$, spin $1$):** about $x_1$ the transverse part stays $10^{-4}$; about $x_3$ it stays $10^{-4}$; about $x_2$ it grows to $1.155$. **Rates** (🔵, small-amplitude analysis of Euler's equations, LL §37 Problem 1 gives the stable cases): about $x_3$ the transverse motion is an ellipse in $(M_1,M_2)$ with $\omega=\Omega_3\sqrt{(I_3/I_2-1)(I_3/I_1-1)}=1.00000$, measured $1.00001$; about $x_1$, $\omega=\Omega_1\sqrt{(I_1-I_2)(I_1-I_3)/(I_2I_3)}=0.57735$, measured $0.57735$; about $x_2$ the square root becomes imaginary, so the deviation grows as $e^{\lambda t}$ with $\lambda=\Omega_2\sqrt{(I_2-I_1)(I_3-I_2)/(I_1I_3)}=0.57735$, measured $0.57727$ over $t=6..13$.
+> **Stability (perturbation $10^{-4}$, $I=(1,2,3)$, spin $1$):** about $x_1$ the transverse part stays $10^{-4}$; about $x_3$ it stays $10^{-4}$; about $x_2$ it grows to $1.155$.
+>
+> **Rates** (🔵, small-amplitude analysis of Euler's equations, LL §37 Problem 1 gives the stable cases): about $x_3$ the transverse motion is an ellipse in $(M_1,M_2)$ with $\omega=\Omega_3\sqrt{(I_3/I_2-1)(I_3/I_1-1)}=1.00000$, measured $1.00001$; about $x_1$, $\omega=\Omega_1\sqrt{(I_1-I_2)(I_1-I_3)/(I_2I_3)}=0.57735$, measured $0.57735$; about $x_2$ the square root becomes imaginary, so the deviation grows as $e^{\lambda t}$ with $\lambda=\Omega_2\sqrt{(I_2-I_1)(I_3-I_2)/(I_1I_3)}=0.57735$, measured $0.57727$ over $t=6..13$.
 
 > [!note] Interactive tools
 > Two tools accompany this chapter, embedded below: the **polhode and intermediate-axis explorer** (free rotation, §6-§7) and the **heavy-top explorer** ($U_{\rm eff}$, tip paths, fast-top and vertical-top limits, §5.2).
@@ -425,12 +447,16 @@ flowchart TD
 > [!question]- P8. Steady rotation
 > Show that rotation about a principal axis at constant $\Omega$ satisfies Euler's equations with $\mathbf K=0$, and find the torque needed to hold it if $\Omega$ lies slightly off the axis.
 >
-> **Solution.** If $\boldsymbol\Omega=(0,0,\Omega_3)$ then $\Omega_1=\Omega_2=0$ and every term of (36.5) vanishes: $\dot\Omega_i=0$. Slightly off axis the first equation has $(I_3-I_2)\Omega_2\Omega_3\ne0$, so $\dot\Omega_1\ne0$ and the axis wobbles: a torque $K_1=(I_3-I_2)\Omega_2\Omega_3$ (fixed in the body, i.e. rotating) would be needed to keep $\boldsymbol\Omega$ constant: the origin of the vibration of unbalanced rotors.
+> **Solution.** If $\boldsymbol\Omega=(0,0,\Omega_3)$ then $\Omega_1=\Omega_2=0$ and every term of (36.5) vanishes: $\dot\Omega_i=0$.
+>
+> Slightly off axis the first equation has $(I_3-I_2)\Omega_2\Omega_3\ne0$, so $\dot\Omega_1\ne0$ and the axis wobbles: a torque $K_1=(I_3-I_2)\Omega_2\Omega_3$ (fixed in the body, i.e. rotating) would be needed to keep $\boldsymbol\Omega$ constant: the origin of the vibration of unbalanced rotors.
 
 > [!question]- P9. Two integrals of Euler's equations
 > For $\mathbf K=0$ show that $E$ and $M^2$ are conserved.
 >
-> **Solution.** Multiply the three equations (36.4) with $\mathbf K=0$ by $\Omega_1,\Omega_2,\Omega_3$ and add: $\sum I_i\Omega_i\dot\Omega_i+\Omega_1\Omega_2\Omega_3\left[(I_3-I_2)+(I_1-I_3)+(I_2-I_1)\right]=\dot E=0$, because the bracket is zero. Multiply instead by $I_1\Omega_1,I_2\Omega_2,I_3\Omega_3$ and add: $\tfrac12\,\dfrac d{dt}\sum I_i^2\Omega_i^2+\Omega_1\Omega_2\Omega_3\left[I_1(I_3-I_2)+I_2(I_1-I_3)+I_3(I_2-I_1)\right]=0$, and again the bracket vanishes, so $M^2=\sum I_i^2\Omega_i^2$ is conserved.
+> **Solution.** Multiply the three equations (36.4) with $\mathbf K=0$ by $\Omega_1,\Omega_2,\Omega_3$ and add: $\sum I_i\Omega_i\dot\Omega_i+\Omega_1\Omega_2\Omega_3\left[(I_3-I_2)+(I_1-I_3)+(I_2-I_1)\right]=\dot E=0$, because the bracket is zero.
+>
+> Multiply instead by $I_1\Omega_1,I_2\Omega_2,I_3\Omega_3$ and add: $\tfrac12\,\dfrac d{dt}\sum I_i^2\Omega_i^2+\Omega_1\Omega_2\Omega_3\left[I_1(I_3-I_2)+I_2(I_1-I_3)+I_3(I_2-I_1)\right]=0$, and again the bracket vanishes, so $M^2=\sum I_i^2\Omega_i^2$ is conserved.
 
 > [!question]- P10. Growth rate of the tennis-racket flip
 > $I=(1,2,3)$ spin about $x_2$ at $\Omega_2=1$ rad/s. Find the $e$-folding time of a small perturbation.

@@ -57,8 +57,12 @@ tags: [subject/eco-evo, type/chapter, taught, extra/book, extra/beyond, src/slid
 Slide 5 gives an *anthropocentric* reason to study populations (a short film on UN demographic projections; the slide notes that the 2019 data leave the predictions largely unchanged) and slide 6 notes that **human demography** is conceptually a subset of **population ecology**. Slide 7 supplies the definition and the agenda:
 
 > [!key] Population, and what population ecologists study
-> A **population** is a group of similar individuals inhabiting a defined space at a given time. For non-human populations the reasons to study them are **conservation** of endangered species, **management** of economically important species (agriculture, fisheries), management of harmful species (pests, invaders), and the fact that the population is the **fundamental unit of evolution**.
-> Population ecologists study **distribution** (how individuals are spread over space), **demography** (age structure, survivorship, birth rate) and **dynamics** (how numbers change in time and space). *Population dynamics* is the study of **how and why** numbers change ([[02_StageStructuredDynamics_11-Aug-2026.pdf#page=8|slide 8]]).
+> A **population** is a group of similar individuals inhabiting a defined space at a given time.
+>
+> For non-human populations the reasons to study them are **conservation** of endangered species, **management** of economically important species (agriculture, fisheries), management of harmful species (pests, invaders), and the fact that the population is the **fundamental unit of evolution**.
+> Population ecologists study **distribution** (how individuals are spread over space), **demography** (age structure, survivorship, birth rate) and **dynamics** (how numbers change in time and space).
+>
+> *Population dynamics* is the study of **how and why** numbers change ([[02_StageStructuredDynamics_11-Aug-2026.pdf#page=8|slide 8]]).
 
 > [!intuition] A population is a ledger
 > - Every individual that is alive now was born, immigrated, or both; every one that vanishes died or emigrated. A population is the running balance of those entries.
@@ -80,12 +84,16 @@ $$N_{t+1}=N_t+B-D+I-E,$$
 > [!extra-book]- 🟡 Extra (self-study, slide 3): temperature and biogeochemical cycles
 > Slide 3 lists two **self-study** topics. They are not developed in the lecture, so they are kept short here.
 > **Effects of temperature** (Begon and Townsend, §2.3.1–2.3.4, [[Reading on Temperature_From Begon_Harper_Townsend.pdf|reading]]): 'extreme' is relative to the organism (a desert is not extreme to a cactus); biological rates respond roughly exponentially to temperature, a rise of 10 °C often about doubling enzymatic rates ($Q_{10}\approx2$); in an effectively linear range development is summarised by **day-degrees** (e.g. the predatory mite *Amblyseius californicus* needs about 123.5 day-degrees above a 9.9 °C threshold: $24.22\ \text{d}\times5.1=8.18\ \text{d}\times15.1$); the **temperature-size rule** (final size falls with rearing temperature; about 2.5 % in cell volume per °C in protists); ectotherms versus endotherms (low cost, low benefit versus high cost, high benefit); and life at low temperatures (chilling injury, freezing, freeze avoidance and tolerance, acclimatisation).
-> **Biogeochemical cycles** (Spellman 2008, Ch. 2, [[Ch2_Ecology for Non-ecologists.pdf|reading]]): energy flows through ecosystems but **matter cycles**; each cycle has **reservoirs** (pools) and **fluxes**; cycles are *gaseous* (carbon, nitrogen; main pool atmosphere and ocean) or *sedimentary* (phosphorus, sulfur; main pool soil and rock); the chapter treats water, carbon, nitrogen, phosphorus and sulfur. Chemistry side: [[Inorganic Chemistry - Course Map]]; the phosphorus cycle returns in [[EE06 Eutrophication and Alternative Stable States]].
+> **Biogeochemical cycles** (Spellman 2008, Ch. 2, [[Ch2_Ecology for Non-ecologists.pdf|reading]]): energy flows through ecosystems but **matter cycles**; each cycle has **reservoirs** (pools) and **fluxes**; cycles are *gaseous* (carbon, nitrogen; main pool atmosphere and ocean) or *sedimentary* (phosphorus, sulfur; main pool soil and rock); the chapter treats water, carbon, nitrogen, phosphorus and sulfur.
+>
+> Chemistry side: [[Inorganic Chemistry - Course Map]]; the phosphorus cycle returns in [[EE06 Eutrophication and Alternative Stable States]].
 
 ## 2. Documenting change: the cohort life table
 <span class="scope-taught">taught</span> *[[02_StageStructuredDynamics_11-Aug-2026.pdf#page=9|slides 9–10]] · Molles §10.3*
 
-Slide 9 shows *Phlox drummondii* (an annual plant) and asks: *if you wish to document how the numbers changed over time, how would you go about it?* The answer is to follow a **cohort**, a group born in the same period, from birth to death and record who survives and how many offspring they make. Molles ([[Section 10.3-10.4_Manuel Molles_9Ed.pdf#page=1|p. 224, "Estimating patterns of survival"]]) lists three ways to obtain survival data:
+Slide 9 shows *Phlox drummondii* (an annual plant) and asks: *if you wish to document how the numbers changed over time, how would you go about it?* The answer is to follow a **cohort**, a group born in the same period, from birth to death and record who survives and how many offspring they make.
+
+Molles ([[Section 10.3-10.4_Manuel Molles_9Ed.pdf#page=1|p. 224, "Estimating patterns of survival"]]) lists three ways to obtain survival data:
 
 1. **Cohort life table**: follow a cohort to the last death. Most reliable, but impractical for long-lived or mobile species.
 2. **Static life table**: record the *age at death* of many individuals born at different times (Murie's Dall sheep, from 608 skulls aged by horn rings and tooth wear). It assumes the age distribution of deaths represents survival.
@@ -116,7 +124,9 @@ The first class lumps the first 299 days (dormant seed, germination, vegetative 
 > - **$R_0\approx2.4$.** An average seed leaves 2.4 seeds behind, so the population multiplies by about 2.4 per year.
 
 > [!pitfall] $R_0$ is a per-generation factor, not (in general) the growth rate per year
-> For an **annual plant** with non-overlapping generations, each generation is one year and the growth factor per year is $\lambda=R_0=2.4177$, which is what Molles uses ([[Ch 11_Ecology _ concepts & applications_9Ed_2022_Molles.pdf#page=2|p. 238]]). When generations overlap, $R_0$ and the yearly growth factor differ and the right one is $\lambda$ from §4 (they still agree on the *threshold*: $\lambda>1$ exactly when $R_0>1$).
+> For an **annual plant** with non-overlapping generations, each generation is one year and the growth factor per year is $\lambda=R_0=2.4177$, which is what Molles uses ([[Ch 11_Ecology _ concepts & applications_9Ed_2022_Molles.pdf#page=2|p. 238]]).
+>
+> When generations overlap, $R_0$ and the yearly growth factor differ and the right one is $\lambda$ from §4 (they still agree on the *threshold*: $\lambda>1$ exactly when $R_0>1$).
 
 > [!extra-beyond]- 🔵 Extra (beyond): generation time and the growth rate per day
 > - The mean age at reproduction is the **generation time** $T=\sum_x x\,l_xm_x/R_0$. With class mid-points in days, $T\approx331$ d, so $r\approx\ln R_0/T=\ln2.4177/331=0.0027\ \text{d}^{-1}$.
@@ -233,15 +243,36 @@ Slide 21 states the general result ("true for any biologically realistic Leslie 
 > $$\boxed{\;1=\sum_x F_x\,l_x\,\lambda^{-x}\;}$$
 > the discrete **Euler-Lotka equation**.
 >
-> **4.** For the slide-16 numbers, $l=(1,\ 0.5,\ 0.1,\ 0.01)$, so $1=\dfrac{1}{\lambda^2}+\dfrac{0.1}{\lambda^3}+\dfrac{0.01}{\lambda^4}$, or $\lambda^4=\lambda^2+0.1\lambda+0.01$.
+> **4.** For the slide-16 numbers, $l=(1,\ 0.5,\ 0.1,\ 0.01)$, so
 >
-> **5.** Substituting $\lambda=1.05082$: $1.2193=1.1042+0.1051+0.0100=1.2193$. ✓ And the age proportions satisfy $w_{x+1}/w_x=P_x/\lambda$: $0.5/1.0508=0.4758$, which is the ratio of the slide's first two proportions, $0.302108/0.634921$.
+> $$
+> 1=\dfrac{1}{\lambda^2}+\dfrac{0.1}{\lambda^3}+\dfrac{0.01}{\lambda^4},
+> $$
+>
+> or $\lambda^4=\lambda^2+0.1\lambda+0.01$.
+>
+> **5.** Substituting $\lambda=1.05082$:
+>
+> $$
+> \begin{aligned}
+> 1.2193&=1.1042+0.1051+0.0100\\
+> &=1.2193
+> \end{aligned}.
+> $$
+>
+> ✓ And the age proportions satisfy $w_{x+1}/w_x=P_x/\lambda$: $0.5/1.0508=0.4758$, which is the ratio of the slide's first two proportions, $0.302108/0.634921$.
 >
 > **6.** The right-hand side of the Euler-Lotka equation falls steadily as $\lambda$ grows, so there is exactly **one positive root**.
 >
 > **7.** At $\lambda=1$ the right-hand side equals $\sum F_xl_x=R_0$ (here $0+1+0.1+0.01=1.11$).
 >
-> **8.** Therefore $\lambda>1\iff R_0>1$, which links §2 to §4.
+> **8.** Therefore
+>
+> $$
+> \lambda>1\iff R_0>1,
+> $$
+>
+> which links §2 to §4.
 
 > [!example] What the other eigenvalues do
 > - The eigenvalues of the slide-16 matrix are $+1.0508$, $-0.9518$ and a complex pair of modulus $0.100$. Any starting state is a sum of eigen-contributions $c_i\lambda_i^t\mathbf w_i$.
@@ -265,7 +296,9 @@ Slide 21 says that because a Leslie matrix has no negative entries, "the Perron-
 A Leslie matrix with fertility in two *adjacent* classes (as on the slide: $F_2,F_3,F_4>0$) has loops of lengths 2, 3, 4 and gcd 1, so it is primitive.
 
 > [!extra-book]+ 🟡 Extra (book): Caswell (1997) on the same points
-> Caswell ([[Caswell_Matrix Methods for Population Analysis.pdf#page=12|pp. 30–31]]) states the theorem exactly as above, adds that "most population-projection matrices encountered in practice are both irreducible and primitive", and names three results of **demographic ergodicity**: the population eventually grows geometrically at $\lambda_1$; its structure becomes proportional to $\mathbf w$; and the constant of proportionality is a weighted sum of the starting numbers, $\mathbf v^{T}\mathbf n(0)$, with the weights the **reproductive values** ([[Caswell_Matrix Methods for Population Analysis.pdf#page=13|p. 31]]). He stresses that $\lambda_1,\mathbf w,\mathbf v$ are "properties of the vital rates, not of the initial conditions" and are *projections of what would happen if the vital rates stayed constant*, not predictions.
+> Caswell ([[Caswell_Matrix Methods for Population Analysis.pdf#page=12|pp. 30–31]]) states the theorem exactly as above, adds that "most population-projection matrices encountered in practice are both irreducible and primitive", and names three results of **demographic ergodicity**: the population eventually grows geometrically at $\lambda_1$; its structure becomes proportional to $\mathbf w$; and the constant of proportionality is a weighted sum of the starting numbers, $\mathbf v^{T}\mathbf n(0)$, with the weights the **reproductive values** ([[Caswell_Matrix Methods for Population Analysis.pdf#page=13|p. 31]]).
+>
+> He stresses that $\lambda_1,\mathbf w,\mathbf v$ are "properties of the vital rates, not of the initial conditions" and are *projections of what would happen if the vital rates stayed constant*, not predictions.
 
 > [!pitfall] A matrix that does *not* settle
 > - If only **one** age class reproduces, the life cycle has a single loop and the matrix is imprimitive (the example is a **semelparous** species, one that breeds once and dies).
@@ -310,7 +343,11 @@ Crowder et al. *reduced* the seven-stage model of Crouse et al. (1987) to five s
 
 ### 5.2 From duration and survival to $P$ and $G$
 > [!derivation] Derivation · Why a stage of $T$ years graduates only a few percent per year
-> **1.** Within a stage, individuals have a *within-stage age* $a=1,\dots,T$. A fraction $\sigma$ of each age survives a year, and at the stable distribution every class also grows by $\lambda$ per year, so the share at within-stage age $a$ is proportional to $x^{a-1}$ with $x=\sigma/\lambda$. Only the oldest ($a=T$) leave, so the fraction of the stage that graduates in a year is
+> **1.** Within a stage, individuals have a *within-stage age* $a=1,\dots,T$.
+>
+> A fraction $\sigma$ of each age survives a year, and at the stable distribution every class also grows by $\lambda$ per year, so the share at within-stage age $a$ is proportional to $x^{a-1}$ with $x=\sigma/\lambda$.
+>
+> Only the oldest ($a=T$) leave, so the fraction of the stage that graduates in a year is
 > $$\gamma=\frac{x^{T-1}(1-x)}{1-x^{T}},\qquad G=\sigma\gamma,\quad P=\sigma(1-\gamma).$$
 > This is the Caswell (1989) calculation used in Crowder's Appendix 1 ([[Crowder+_EcolAppl_1994_Predicting the Impact of Turtle Excluder Devices on Loggerhead Sea Turtle Populations.pdf#page=9|p. 444]]).
 >
@@ -360,7 +397,11 @@ The checks against the slide-26 bars (my values, rounded; slide values read from
 > - Saving one extra large juvenile is therefore worth many saved eggs.
 
 > [!derivation] Derivation · Sensitivity of $\lambda$ to a matrix entry
-> **1.** Let $\mathbf A\mathbf w=\lambda\mathbf w$ and $\mathbf v^{T}\mathbf A=\lambda\mathbf v^{T}$. Perturb $\mathbf A\to\mathbf A+d\mathbf A$; to first order $\mathbf A\,d\mathbf w+d\mathbf A\,\mathbf w=\lambda\,d\mathbf w+d\lambda\,\mathbf w$. Multiply on the left by $\mathbf v^{T}$: the $d\mathbf w$ terms cancel because $\mathbf v^{T}\mathbf A=\lambda\mathbf v^{T}$, leaving
+> **1.** Let $\mathbf A\mathbf w=\lambda\mathbf w$ and $\mathbf v^{T}\mathbf A=\lambda\mathbf v^{T}$.
+>
+> Perturb $\mathbf A\to\mathbf A+d\mathbf A$; to first order $\mathbf A\,d\mathbf w+d\mathbf A\,\mathbf w=\lambda\,d\mathbf w+d\lambda\,\mathbf w$.
+>
+> Multiply on the left by $\mathbf v^{T}$: the $d\mathbf w$ terms cancel because $\mathbf v^{T}\mathbf A=\lambda\mathbf v^{T}$, leaving
 > $$d\lambda=\frac{\mathbf v^{T}d\mathbf A\,\mathbf w}{\mathbf v^{T}\mathbf w}\quad\Longrightarrow\quad s_{ij}=\frac{\partial\lambda}{\partial a_{ij}}=\frac{v_iw_j}{\mathbf v\!\cdot\!\mathbf w},\qquad e_{ij}=\frac{a_{ij}}{\lambda}\,s_{ij}.$$
 > The **elasticity** $e_{ij}$ is the *proportional* change of $\lambda$ per proportional change of $a_{ij}$, and $\sum_{ij}e_{ij}=1$ (it is the share of $\lambda$ "contributed" by each entry).
 >
@@ -379,7 +420,11 @@ The checks against the slide-26 bars (my values, rounded; slide values read from
 > | $G_4$ | 0.061 | 0.768 | 0.049 |
 > | $F_4,\ F_5$ | 4.665, 61.9 | 0.002, 0.0008 | 0.009, 0.049 |
 >
-> By type: **$P$ 0.72, $G$ 0.22, $F$ 0.06**, matching Crowder's remark that "changes in $P$ values will have a greater effect on the population than changes in reproductive output or growth". Note the *sensitivity* of $G_3$ (2.9) is the largest of all, because $G_3$ is tiny; its *elasticity* is small. That is why elasticity is the better yardstick for comparing entries of very different size. Also curious: $e_{G_1}=e_{G_2}=e_{G_3}=e_F$ total (0.058), because every reproductive loop in the graph passes through those arrows exactly once.
+> By type: **$P$ 0.72, $G$ 0.22, $F$ 0.06**, matching Crowder's remark that "changes in $P$ values will have a greater effect on the population than changes in reproductive output or growth".
+>
+> Note the *sensitivity* of $G_3$ (2.9) is the largest of all, because $G_3$ is tiny; its *elasticity* is small. That is why elasticity is the better yardstick for comparing entries of very different size.
+>
+> Also curious: $e_{G_1}=e_{G_2}=e_{G_3}=e_F$ total (0.058), because every reproductive loop in the graph passes through those arrows exactly once.
 > - Elasticity to *survival* $\sigma_i$ combines the effect on $P_i$ and $G_i$. Crowder's Fig. 2 puts large juveniles first, then small juveniles.
 > - Their bars (≈0.06, 0.41, 0.46, 0.32, 0.28) add up to about **1.6**, because they hold $\lambda$ fixed inside the duration formula; my recomputation, in which $\lambda$ also moves inside the formula, gives $0.04,\ 0.25,\ 0.29,\ 0.22,\ 0.21$ summing to 1.
 > - Caswell notes (his eq. 33) that elasticities with respect to lower-level parameters "do not in general sum to one".
@@ -411,7 +456,13 @@ How the paper gets its numbers ([[Crowder+_EcolAppl_1994_Predicting the Impact o
 3. A second, independent estimate from **South Carolina strandings**: a 37 % fall in strandings during TED years agrees with the first (they call the agreement "remarkable").
 
 > [!example] Worked example 5: the TED numbers recomputed
-> With the 0.67 rule the survivals become 0.779, 0.838 and 0.877 for large juveniles, subadults and adults; the matrix is rebuilt and gives $\lambda=1.0348$ (**+3.5 % per year**; the paper says 3.6 %), so a ten-fold increase takes $\ln10/\ln1.0348=67$ years (paper: about 70). With the 0.99 rule, $\lambda=1.073$ and ten-fold in **33 years**, about half. A uniform cut of $x$ in mortality across the three stages makes $\lambda=1$ at $x=19.7\,\%$ (the paper: "20 % or more"), and a 40 % cut gives ten-fold in about 48 years (paper: "50 yr or less"). Halving large-juvenile mortality *alone* gives $\lambda=1.015$.
+> With the 0.67 rule the survivals become 0.779, 0.838 and 0.877 for large juveniles, subadults and adults; the matrix is rebuilt and gives $\lambda=1.0348$ (**+3.5 % per year**; the paper says 3.6 %), so a ten-fold increase takes $\ln10/\ln1.0348=67$ years (paper: about 70).
+>
+> With the 0.99 rule, $\lambda=1.073$ and ten-fold in **33 years**, about half.
+>
+> A uniform cut of $x$ in mortality across the three stages makes $\lambda=1$ at $x=19.7\,\%$ (the paper: "20 % or more"), and a 40 % cut gives ten-fold in about 48 years (paper: "50 yr or less").
+>
+> Halving large-juvenile mortality *alone* gives $\lambda=1.015$.
 > **Reading:** a loggerhead population cannot recover quickly because a turtle takes more than 20 years to mature, so the effect of today's saved juvenile shows up as breeding adults only decades later.
 
 > [!extra-book]+ 🟡 Extra (book): the transient "waves" in nesting females
@@ -519,7 +570,9 @@ Reading tiers (slide 31, using the rule of [[EE01 Introduction to Biology and Ec
 *Figure EE2.6. The chapter in one picture. Editable: [[EE02 From Life Table to Management.excalidraw]].*
 
 > [!connection] Eigenvalues again
-> The condition "$\lambda>1$" is the matrix version of "a fixed point is unstable when the multiplier $|g'(x^*)|>1$" ([[Fixed Points and Linear Stability]]): the zero-population state of a linear projection model is unstable exactly when the dominant eigenvalue exceeds 1. Structure only changes *which* number plays the role of the single growth factor.
+> The condition "$\lambda>1$" is the matrix version of "a fixed point is unstable when the multiplier $|g'(x^*)|>1$" ([[Fixed Points and Linear Stability]]): the zero-population state of a linear projection model is unstable exactly when the dominant eigenvalue exceeds 1.
+>
+> Structure only changes *which* number plays the role of the single growth factor.
 
 ## Summary
 > [!summary] Cheat-sheet

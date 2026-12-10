@@ -77,21 +77,36 @@ flowchart LR
 - **Slide 113 adds** $3\,\mathrm{H_3N{\cdot}BH_3}\to\mathrm{B_3N_3H_6}+6\,\mathrm{H_2}$ and $3(\mathrm{NH_4})_2\mathrm{SO_4}+6\,\mathrm{NaBH_4}\to2\,\mathrm{B_3N_3H_6}+3\,\mathrm{Na_2SO_4}+18\,\mathrm{H_2}$.
 - The first route uses the unsymmetrical cleavage of diborane by ammonia ([[CH07 Main Group Cages and Clusters]] §2: $\mathrm{3B_2H_6+6NH_3\to3[BH_2(NH_3)_2][BH_4]}$, then heat) [Tutorial 4 Q3, Q5].
 
-**Structure.** Borazine is **isostructural with benzene**: a planar hexagon. The six B–N bonds are **1.436 Å**; the slide quotes **1.42 Å for the C–C bond of benzene**, and notes that the B–N length lies **between the B–N single (1.51 Å) and B=N double (1.31 Å)**: *partial delocalisation of the nitrogen lone pair.* `[verify]`: the benzene C–C bond length is 1.397 Å; 1.42 Å is the graphite value.
+**Structure.** Borazine is **isostructural with benzene**: a planar hexagon.
+
+The six B–N bonds are **1.436 Å**; the slide quotes **1.42 Å for the C–C bond of benzene**, and notes that the B–N length lies **between the B–N single (1.51 Å) and B=N double (1.31 Å)**: *partial delocalisation of the nitrogen lone pair.* `[verify]`: the benzene C–C bond length is 1.397 Å; 1.42 Å is the graphite value.
 
 ![[fig_ch08_rings.png]]
 *Figure CH8.1. Borazine and its relatives. A: Hückel π levels for six π electrons: benzene (left) has the pattern $2,1,1,-1,-1,-2$ (units $|\beta|$) with a HOMO–LUMO gap of $2.00|\beta|$; borazine (right; parameters $h_{\mathrm B}=-1$, $h_{\mathrm N}=1.5$, $k=0.8$, illustrative) has the same degeneracy pattern but a **larger gap, $2.97|\beta|$**, the reason borazine is colourless. B: the π charge distribution of borazine: 0.23 on each B and 1.77 on each N (benzene: 1.00 on every C), and a π bond order of 0.44 against 0.67: the density is concentrated on the nitrogens. C: the route from the $\mathrm{(NPCl_2)_3}$ ring to polyphosphazenes (§5).*
 
 > [!derivation] Derivation · How delocalised is borazine? Two estimates (🔵)
-> **Bond order from length.** Pauling's relation $d(n)=d(1)-c\log_{10}n$ with the slide's $d(1)=1.51$ Å, $d(2)=1.31$ Å gives $c=(1.51-1.31)/\log_{10}2=0.664$ Å and for the observed $1.436$ Å: $n=10^{(1.51-1.436)/0.664}=\mathbf{1.29}$; with Pauling's usual $c=0.60$ the order is 1.33, the linear interpolation gives 1.37. **The B–N bond order is about 1.3: one σ bond plus roughly a third of a π bond.** (If the six π electrons were shared equally over six bonds each would carry $\tfrac13$ of a π bond, i.e. exactly 1.33.)
+> **Bond order from length.** Pauling's relation $d(n)=d(1)-c\log_{10}n$ with the slide's $d(1)=1.51$ Å, $d(2)=1.31$ Å gives $c=(1.51-1.31)/\log_{10}2=0.664$ Å and for the observed $1.436$ Å:
+>
+> $$
+> \begin{aligned}
+> n&=10^{(1.51-1.436)/0.664}\\
+> &=\mathbf{1.29}
+> \end{aligned};
+> $$
+>
+> with Pauling's usual $c=0.60$ the order is 1.33, the linear interpolation gives 1.37. **The B–N bond order is about 1.3: one σ bond plus roughly a third of a π bond.** (If the six π electrons were shared equally over six bonds each would carry $\tfrac13$ of a π bond, i.e. exactly 1.33.)
 > - **Hückel.** The ring has $\mathrm{B}$ with a lower electron-attracting parameter than $\mathrm{N}$ (the higher-energy B $2p_z$ orbital is empty-like, the N $2p_z$ filled): the six π electrons occupy the three lowest MOs, which are **mostly nitrogen in character**: $q_{\mathrm B}=0.23$, $q_{\mathrm N}=1.77$ electrons; each B–N π bond order is only 0.44 (benzene 0.67).
 > - *Same electron count, same shape, but the electrons sit on N*: a polar, **partially localised** π system with a large HOMO–LUMO gap.
 > - Hence **borazine "has the same colligative properties as benzene"** (similar b.p., m.p., density) **yet is chemically very different** (slide 112): *"the electron density along the B–N bond is not distributed evenly, due to the difference in electronegativities... the molecular orbitals are lumpy"*, which **makes borazine prone to addition reactions**.
 
-**Reactions (slide 114, Tutorial 4 Q6).** Borazine **adds** reagents across the B–N bonds, unlike benzene which substitutes: $\mathrm{B_3N_3H_6}+3\,\mathrm{Br_2}$ (0 °C) gives the **addition product** (a B-tribromo-N-tribromo cyclohexane-like $\mathrm{B_3N_3H_6Br_6}$) which on **heating loses $3\,\mathrm{HBr}$** to give the B-tribromoborazine; **$\mathrm{HCl}$ adds** to give $\mathrm{B_3N_3H_9Cl_3}$ (Cl on B, H on N: the polar $\mathrm{H^{\delta+}{-}Cl^{\delta-}}$ adds in the sense $\mathrm{B^{\delta+}{-}Cl}$, $\mathrm{N^{\delta-}{-}H}$), and loses $3\,\mathrm H_2$ on heating to **B-trichloroborazine**. **Benzene under the same conditions does *not* react with HCl** (the slide's boxed "no reaction") and needs a Lewis acid for substitution ($\mathrm{Br_2/AlCl_3}\to\mathrm{C_6H_5Br}$): the contrast between the *polar, addition-prone* and the *non-polar, substitution-prone* ring. Like benzene, borazine can be a **$\pi$ ligand**: $\mathrm{Cr(CO)_6}$ with benzene gives $\mathrm{Cr(C_6H_6)(CO)_3}$, and the analogous borazine tricarbonyl forms (with a puckered ring; Tutorial 4 Q6).
+**Reactions (slide 114, Tutorial 4 Q6).** Borazine **adds** reagents across the B–N bonds, unlike benzene which substitutes: $\mathrm{B_3N_3H_6}+3\,\mathrm{Br_2}$ (0 °C) gives the **addition product** (a B-tribromo-N-tribromo cyclohexane-like $\mathrm{B_3N_3H_6Br_6}$) which on **heating loses $3\,\mathrm{HBr}$** to give the B-tribromoborazine; **$\mathrm{HCl}$ adds** to give $\mathrm{B_3N_3H_9Cl_3}$ (Cl on B, H on N: the polar $\mathrm{H^{\delta+}{-}Cl^{\delta-}}$ adds in the sense $\mathrm{B^{\delta+}{-}Cl}$, $\mathrm{N^{\delta-}{-}H}$), and loses $3\,\mathrm H_2$ on heating to **B-trichloroborazine**. **Benzene under the same conditions does *not* react with HCl** (the slide's boxed "no reaction") and needs a Lewis acid for substitution ($\mathrm{Br_2/AlCl_3}\to\mathrm{C_6H_5Br}$): the contrast between the *polar, addition-prone* and the *non-polar, substitution-prone* ring.
+
+Like benzene, borazine can be a **$\pi$ ligand**: $\mathrm{Cr(CO)_6}$ with benzene gives $\mathrm{Cr(C_6H_6)(CO)_3}$, and the analogous borazine tricarbonyl forms (with a puckered ring; Tutorial 4 Q6).
 
 > [!pitfall] "Isoelectronic" is not "identical"
-> Replacing C–C by B–N preserves the electron count but not the electronegativity. The same logic makes **hexagonal BN** ("white graphite", with graphite's layered structure but an *insulator* with a 5–6 eV gap) differ from graphite (a semimetal), and makes $\mathrm{H_3N{-}BH_3}$ (ammonia–borane) a solid melting near 110 °C (the dative N→B bond is strongly polar, dipole ≈ 5 D, recalled) while its isoelectronic partner ethane is a gas.
+> Replacing C–C by B–N preserves the electron count but not the electronegativity.
+>
+> The same logic makes **hexagonal BN** ("white graphite", with graphite's layered structure but an *insulator* with a 5–6 eV gap) differ from graphite (a semimetal), and makes $\mathrm{H_3N{-}BH_3}$ (ammonia–borane) a solid melting near 110 °C (the dative N→B bond is strongly polar, dipole ≈ 5 D, recalled) while its isoelectronic partner ethane is a gas.
 
 ## 3. Boron–nitrogen rings and polymers
 <span class="scope-taught">taught</span> *slides 113, 115, Tutorial 4 Q7* · <span class="scope-extra-beyond">extra · beyond</span> *balanced equation, ceramic yield*

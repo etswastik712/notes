@@ -27,7 +27,9 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/neen
 > - Figures in the readings were not read as images.
 
 > [!note] Joy-primary update (2026-11-13)
-> For **Joy's part** the primary treatment is now Part VI: **[[CL22 The Ocean's Ledger I - Accounting for Energy]]** (the energy ledger, the CERES map, the 5.8 PW transport, the humidity argument, mass × contrast) and **[[CL23 The Ocean's Ledger II - Heat Capacity and Climate Inertia]]** (conduction versus stirring, the slab equation and τ = C/λ, the seasonal test, Hasselmann), built from Joy's slides, then readings, then handouts. This chapter keeps Neena's 2025 account (L20) and the Joy O1–O3 readings as first read; where the two differ in emphasis, CL22–CL23 follow Joy.
+> For **Joy's part** the primary treatment is now Part VI: **[[CL22 The Ocean's Ledger I - Accounting for Energy]]** (the energy ledger, the CERES map, the 5.8 PW transport, the humidity argument, mass × contrast) and **[[CL23 The Ocean's Ledger II - Heat Capacity and Climate Inertia]]** (conduction versus stirring, the slab equation and τ = C/λ, the seasonal test, Hasselmann), built from Joy's slides, then readings, then handouts.
+>
+> This chapter keeps Neena's 2025 account (L20) and the Joy O1–O3 readings as first read; where the two differ in emphasis, CL22–CL23 follow Joy.
 
 > [!syllabus] Syllabus map: what is in the syllabus and what is extra in this chapter
 > 🟢 **Taught (Neena L20; Joy core readings)**
@@ -48,7 +50,9 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/neen
 > - quote the **meridional heat transport** and the ocean's share.
 
 > [!intuition] The one-sentence story
-> The atmosphere is heated mostly from below and has the heat capacity of 2.5 m of water; the ocean is **heated from above** by light that penetrates tens of metres, **cools at its surface** by evaporation, and its top 70 m already store as much heat per degree as **30 atmospheres**. Between sunlight and the sea floor sits a **stirred layer** (the mixed layer) that talks to the atmosphere, and below it a stable **thermocline** that keeps the deep ocean out of that conversation for centuries.
+> The atmosphere is heated mostly from below and has the heat capacity of 2.5 m of water; the ocean is **heated from above** by light that penetrates tens of metres, **cools at its surface** by evaporation, and its top 70 m already store as much heat per degree as **30 atmospheres**.
+>
+> Between sunlight and the sea floor sits a **stirred layer** (the mixed layer) that talks to the atmosphere, and below it a stable **thermocline** that keeps the deep ocean out of that conversation for centuries.
 
 ![[fig_cl18_ocean_heat.png]]
 *A: Beer–Lambert transmittance for water of different clarity (§2). B: heat capacity per m² of surface: rock layer, atmosphere, mixed layer, whole ocean (§5). C: the global-mean surface budget of Stewart Fig. 5.6: $168+324=390+78+24=492$ W m⁻² (§3). Numbers: `scripts/cl_neena_numbers.py` (cl18), `scripts/fig_cl16_21.py`.*
@@ -120,7 +124,9 @@ $$\tau=\rho_aC_DU_{10}^2,\qquad Q_S=\rho_ac_pC_SU_{10}(t_s-t_a),\qquad Q_L=\rho_
 > | Gulf Stream under cool continental air (winter) | 10 m/s | 20, 10 °C, 70 % | 0.0145, 0.0053 | **133.9** | **357.9** W m⁻² |
 > | calm, neutral | 5 m/s | 15, 15 °C, 80 % | 0.0105, 0.0084 | 0.0 | 41.1 W m⁻² |
 >
-> The trade-wind latent flux ($\sim200$ W m⁻²) is above Stewart's annual-mean range ($\le130$) because it is an instantaneous value at a fairly windy, dryish moment; Hartmann's statement that evaporative loss "may exceed 200 W m⁻²" in the western boundary currents and over the subtropical oceans is consistent. The wind stress for $U_{10}=6$, $10$, $15$ m/s is $0.043$, $0.157$, $0.458$ N m⁻².
+> The trade-wind latent flux ($\sim200$ W m⁻²) is above Stewart's annual-mean range ($\le130$) because it is an instantaneous value at a fairly windy, dryish moment; Hartmann's statement that evaporative loss "may exceed 200 W m⁻²" in the western boundary currents and over the subtropical oceans is consistent.
+>
+> The wind stress for $U_{10}=6$, $10$, $15$ m/s is $0.043$, $0.157$, $0.458$ N m⁻².
 
 ## 5. Heat storage: why oceans moderate climate
 <span class="scope-taught">taught</span> *Hartmann §4.3: [[02_Core_Hartmann2016_Surface-Energy-Budget-and-Heat-Storage_pp96-101.pdf#page=2|pp. 97–98]], [[02_Core_Hartmann2016_Surface-Energy-Budget-and-Heat-Storage_pp96-101.pdf#page=5|p. 100]]; §7.3 p. 202* · <span class="scope-extra-beyond">extra · beyond</span> *model and checks*
@@ -130,7 +136,9 @@ $$\tau=\rho_aC_DU_{10}^2,\qquad Q_S=\rho_ac_pC_SU_{10}(t_s-t_a),\qquad Q_L=\rho_
 - So the **whole atmosphere equals a little over $2$ m of water** ($2.46$ m); the top $\sim70$ m of ocean that exchange heat with the air in a year hold about **$30$ times** the atmosphere's capacity ($28.5$), and the whole ocean ($3730$ m) $\sim1500$ times.
 - **Land** has a much smaller effective capacity (heat reaches only the top 1–2 m by conduction, not by fluid motion; air in soil pores has almost no heat capacity, water in them a lot).
 
-**Stewart's seasonal comparison:** ocean $100$ m, $\Delta t=10$ K: $4.0\times10^9$ J m⁻²; land $1$ m of rock ($3000$ kg m⁻³, $800$ J kg⁻¹ K⁻¹), $\Delta t=20$ K: $4.8\times10^7$ J m⁻²: ratio $\mathbf{83}$ (Stewart writes "$=100$": a rounding of the order of magnitude, `[!verify]`). Hence the seasonal air-temperature range on land grows with distance from the sea (over $40\,^\circ$C inland, $60$ in Siberia) and is under $10\,^\circ$C over oceans and coasts.
+**Stewart's seasonal comparison:** ocean $100$ m, $\Delta t=10$ K: $4.0\times10^9$ J m⁻²; land $1$ m of rock ($3000$ kg m⁻³, $800$ J kg⁻¹ K⁻¹), $\Delta t=20$ K: $4.8\times10^7$ J m⁻²: ratio $\mathbf{83}$ (Stewart writes "$=100$": a rounding of the order of magnitude, `[!verify]`).
+
+Hence the seasonal air-temperature range on land grows with distance from the sea (over $40\,^\circ$C inland, $60$ in Siberia) and is under $10\,^\circ$C over oceans and coasts.
 
 - **Penetration depth into soil** (Hartmann 4.7–4.10): conduction $C_s\partial_tT=\partial_z(K_T\partial_zT)$, so with diffusivity $D_T=K_T/C_s$ the depth reached by a periodic signal of period $\tau$ scales as $\sqrt{D_T\tau}$.
 - Hartmann quotes, for $D_T=5\times10^{-7}$ m² s⁻¹, **$\sim10$ cm (daily), $\sim1.5$ m (annual), $\sim150$ m for $10^4$ yr**.

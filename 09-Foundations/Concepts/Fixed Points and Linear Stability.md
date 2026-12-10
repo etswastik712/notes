@@ -28,7 +28,9 @@ Graphical rule: a stable fixed point is where $f$ crosses zero *downwards* (posi
 **Examples.** Climate: $f(T)=[\text{ASR}-\text{OLR}]/C$ ([[CL04 Feedback and Multiple Steady States]]). Ecology: logistic growth $f=rN(1-N/K)$: $f'(0)=r>0$ unstable, $f'(K)=-r<0$ stable ([[Ecology and Evolution - Course Map]]).
 
 > [!extra-beyond]- Extra (beyond): higher dimensions and maps
-> For $\dot{\mathbf x}=\mathbf f(\mathbf x)$ use the Jacobian $J_{ij}=\partial f_i/\partial x_j$: stable iff all eigenvalues have negative real part (in 2D: $\mathrm{tr}J<0$ and $\det J>0$). For a discrete map $x_{t+1}=g(x_t)$ the criterion is $|g'(x^*)|<1$; the logistic map loses stability at $g'=-1$ (period doubling, route to chaos; May 1976).
+> For $\dot{\mathbf x}=\mathbf f(\mathbf x)$ use the Jacobian $J_{ij}=\partial f_i/\partial x_j$: stable iff all eigenvalues have negative real part (in 2D: $\mathrm{tr}J<0$ and $\det J>0$).
+>
+> For a discrete map $x_{t+1}=g(x_t)$ the criterion is $|g'(x^*)|<1$; the logistic map loses stability at $g'=-1$ (period doubling, route to chaos; May 1976).
 
 Applications of the same ideas: [[Bistability and Tipping Points]]; see also [[Linearisation and Sensitivity]].
 

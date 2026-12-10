@@ -56,7 +56,9 @@ flowchart LR
 > Positive (distinct points are apart), symmetric, and the triangle inequality (a detour is never shorter). Anything that satisfies them, from city blocks to functions to words, supports limits and continuity.
 
 > [!definition] Definition
-> A **metric** on $X$ is $d:X\times X\to\mathbb R$ with (M1) $d(x,y)\ge0$, $=0$ iff $x=y$; (M2) $d(x,y)=d(y,x)$; (M3) $d(x,z)\le d(x,y)+d(y,z)$ (**triangle inequality**). Examples: $|x-y|$ on $\mathbb R$; the Euclidean metric on $\mathbb R^n$; the **taxicab** $\ell^1$ and **max** $\ell^\infty$ metrics; the **discrete metric** ($1$ if $x\ne y$); the **sup metric** $\sup_a|f(a)-g(a)|$ on bounded functions; any subset with the restricted metric.
+> A **metric** on $X$ is $d:X\times X\to\mathbb R$ with (M1) $d(x,y)\ge0$, $=0$ iff $x=y$; (M2) $d(x,y)=d(y,x)$; (M3) $d(x,z)\le d(x,y)+d(y,z)$ (**triangle inequality**).
+>
+> Examples: $|x-y|$ on $\mathbb R$; the Euclidean metric on $\mathbb R^n$; the **taxicab** $\ell^1$ and **max** $\ell^\infty$ metrics; the **discrete metric** ($1$ if $x\ne y$); the **sup metric** $\sup_a|f(a)-g(a)|$ on bounded functions; any subset with the restricted metric.
 
 > [!example] 🔵 Which "distances" are metrics?
 > $\ell^1,\ell^2,\ell^\infty$ and the discrete metric pass 5000 random triples without a violation (they are metrics). The **squared** Euclidean "distance" $d(x,y)=\|x-y\|^2$ fails (M3): on $\mathbb R$, $d(0,2)=4>d(0,1)+d(1,2)=2$; in 5000 random triples in the plane, 1256 violated it.
@@ -102,7 +104,9 @@ flowchart LR
 
 > [!example] Examples
 > **Discrete** $\tau=\mathcal P(X)$ (metrisable); **indiscrete** $\{\varnothing,X\}$ (not metrisable if $|X|\ge2$: a metric separates points by open balls); **cofinite** (complements finite, plus $\varnothing$) on an infinite $X$; the **subspace topology** on $S\subseteq X$: $\{U\cap S:U\in\tau\}$; a **basis** $\mathcal B$ generates the topology of all unions of its members (open balls form a basis in a metric space).
-> A concrete one on $X=\{1,2,3\}$: $\tau=\{\varnothing,\{1\},\{3\},\{1,2\},\{1,3\},X\}$ (checked: closed under all pairwise unions and intersections). Its closed sets are $X,\{2,3\},\{1,2\},\{3\},\{2\},\varnothing$; $\mathrm{cl}\{1\}=\{1,2\}$ (the smallest closed set containing 1), $\mathrm{int}\{2\}=\varnothing$ although $\{2\}$ is closed.
+> A concrete one on $X=\{1,2,3\}$: $\tau=\{\varnothing,\{1\},\{3\},\{1,2\},\{1,3\},X\}$ (checked: closed under all pairwise unions and intersections).
+>
+> Its closed sets are $X,\{2,3\},\{1,2\},\{3\},\{2\},\varnothing$; $\mathrm{cl}\{1\}=\{1,2\}$ (the smallest closed set containing 1), $\mathrm{int}\{2\}=\varnothing$ although $\{2\}$ is closed.
 
 > [!key] Closure, interior, boundary
 > - $\mathrm{int}(A)=\bigcup\{U\text{ open}:U\subseteq A\}$ (the largest open subset), $\mathrm{cl}(A)=\bigcap\{F\text{ closed}:A\subseteq F\}$ (the smallest closed superset), $\mathrm{bd}(A)=\mathrm{cl}(A)\setminus\mathrm{int}(A)$.
@@ -115,7 +119,9 @@ flowchart LR
 > |---|---|---|---|---|
 > | topologies on $\{1,\dots,n\}$ | 1 | 4 | 29 | 355 |
 > | up to homeomorphism | 1 | 3 | 9 | 33 |
-> The labelled counts $1,4,29,355$ are exactly the numbers of **preorders** on $n$ points ([[PA03 Relations Equivalence and Order]]): a finite topology is the same thing as a reflexive transitive relation ($x\le y$ iff every open set containing $x$ contains $y$; open sets = up-sets). Topologies on 2 points: discrete, indiscrete, and two copies of the Sierpiński space $\{\varnothing,\{a\},X\}$, $\{\varnothing,\{b\},X\}$ (homeomorphic to each other): 3 up to homeomorphism.
+> The labelled counts $1,4,29,355$ are exactly the numbers of **preorders** on $n$ points ([[PA03 Relations Equivalence and Order]]): a finite topology is the same thing as a reflexive transitive relation ($x\le y$ iff every open set containing $x$ contains $y$; open sets = up-sets).
+>
+> Topologies on 2 points: discrete, indiscrete, and two copies of the Sierpiński space $\{\varnothing,\{a\},X\}$, $\{\varnothing,\{b\},X\}$ (homeomorphic to each other): 3 up to homeomorphism.
 
 ## 4. Compactness
 <span class="scope-extra-book">extra · book</span> *AI notes ch. 18.4*

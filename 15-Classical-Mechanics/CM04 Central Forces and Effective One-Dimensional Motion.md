@@ -20,7 +20,9 @@ tags: [subject/classical-mechanics, type/chapter, taught, extra/book, extra/beyo
 > [!warning] Source status (every citation below was read in this session)
 > Overview block 2: "applications of the equations of motion to effective one dimensional problems of motion under central force". No IISERP lecture notes exist in the folder.
 >
-> **Read directly:** Landau-Lifshitz Vol. 1 §10 (mechanical similarity and the virial theorem, printed pp. 22-24, read as far as (10.5)), §11 (motion in one dimension, pp. 25-26, (11.1)-(11.4)), §13 (reduced mass, pp. 29-30), §14 (motion in a central field, pp. 30-34), §15 (Kepler's problem, pp. 35-39); Goldstein-Poole-Safko 3rd ed. §3.4 (virial theorem, pp. 83-85) and §3.6 (circular orbits, stability, the exponent $\beta$, pp. 89-91), and the orbit classification by eccentricity in §3.7 (pp. 93-94). **Not cited because not read:** the end of LL §10 and §11 (period formula (11.5)), LL §12, the end of Goldstein §3.6 (the statement of Bertrand's theorem; I use LL §14's statement instead), Goldstein §3.8-3.9, Gregory Ch. 11, Thornton Ch. 8.
+> **Read directly:** Landau-Lifshitz Vol. 1 §10 (mechanical similarity and the virial theorem, printed pp. 22-24, read as far as (10.5)), §11 (motion in one dimension, pp. 25-26, (11.1)-(11.4)), §13 (reduced mass, pp. 29-30), §14 (motion in a central field, pp. 30-34), §15 (Kepler's problem, pp. 35-39); Goldstein-Poole-Safko 3rd ed. §3.4 (virial theorem, pp. 83-85) and §3.6 (circular orbits, stability, the exponent $\beta$, pp. 89-91), and the orbit classification by eccentricity in §3.7 (pp. 93-94).
+>
+> **Not cited because not read:** the end of LL §10 and §11 (period formula (11.5)), LL §12, the end of Goldstein §3.6 (the statement of Bertrand's theorem; I use LL §14's statement instead), Goldstein §3.8-3.9, Gregory Ch. 11, Thornton Ch. 8.
 
 > [!syllabus] Syllabus map
 > 🟢 **In course overview**: §1 reduction to the one-body problem, §2 conserved angular momentum, §3 effective potential and turning points, §5 the Kepler problem.
@@ -38,7 +40,9 @@ tags: [subject/classical-mechanics, type/chapter, taught, extra/book, extra/beyo
 > - use **mechanical similarity** and the **virial theorem**.
 
 > [!intuition] The one-sentence story
-> Two bodies attracting each other along the line joining them are really one body of reduced mass moving in a fixed central field; that body's angular momentum cannot change, so its orbit stays in a plane and its radial motion is a one-dimensional problem in which angular momentum appears as a repulsive "centrifugal" barrier. For the special law $U\propto-1/r$ the radial and angular motions lock together into closed ellipses, which is why Kepler's laws are so tidy.
+> Two bodies attracting each other along the line joining them are really one body of reduced mass moving in a fixed central field; that body's angular momentum cannot change, so its orbit stays in a plane and its radial motion is a one-dimensional problem in which angular momentum appears as a repulsive "centrifugal" barrier.
+>
+> For the special law $U\propto-1/r$ the radial and angular motions lock together into closed ellipses, which is why Kepler's laws are so tidy.
 
 ```mermaid
 flowchart LR
@@ -65,7 +69,9 @@ flowchart LR
 >
 > $$L=\tfrac12m\dot{\mathbf r}^2-U(r),\qquad m=\frac{m_1m_2}{m_1+m_2}\quad\text{(the reduced mass)}\qquad(13.3)\text{-}(13.4),$$
 >
-> **4.** formally identical to the Lagrangian of **one** particle of mass $m$ in an external field $U(r)$ symmetric about a fixed origin. Solve for $\mathbf r(t)$, then $\mathbf r_1,\mathbf r_2$ follow from (13.2). (The motion of the centre of mass itself is uniform, CM03 §6.) LL's problem generalises: for one particle of mass $M$ and $n$ particles of equal mass $m$ one eliminates the centre of mass using $\mu=M+nm$ and relative vectors $\mathbf r_a=\mathbf R_a-\mathbf R$.
+> **4.** formally identical to the Lagrangian of **one** particle of mass $m$ in an external field $U(r)$ symmetric about a fixed origin.
+>
+> Solve for $\mathbf r(t)$, then $\mathbf r_1,\mathbf r_2$ follow from (13.2). (The motion of the centre of mass itself is uniform, CM03 §6.) LL's problem generalises: for one particle of mass $M$ and $n$ particles of equal mass $m$ one eliminates the centre of mass using $\mu=M+nm$ and relative vectors $\mathbf r_a=\mathbf R_a-\mathbf R$.
 
 > [!example] Worked example 1: Earth and Moon
 > - $m_1=5.972\times10^{24}$ kg, $m_2=7.348\times10^{22}$ kg, separation $3.844\times10^8$ m (standard constants, mine).
@@ -221,7 +227,13 @@ $$x=a(\cos\xi-e),\qquad y=a\sqrt{1-e^2}\,\sin\xi,$$
 >
 > **2.** (The sign in front of $\alpha\mathbf r/r$ is not legible in the scan's text layer; I fixed it by differentiating, below, and confirmed it numerically in Worked example 4.) *Proof (LL's argument):* $\mathrm d(\mathbf v\times\mathbf M)/\mathrm dt=\dot{\mathbf v}\times\mathbf M$ and with $m\dot{\mathbf v}=-\alpha\mathbf r/r^3$, $\mathbf M=m\mathbf r\times\mathbf v$ this equals $-\tfrac{\alpha}{r^3}\,\mathbf r\times(\mathbf r\times\mathbf v)=\alpha\mathbf v/r-\alpha\mathbf r(\mathbf r\!\cdot\!\mathbf v)/r^3$, which is exactly $\mathrm d(\alpha\mathbf r/r)/\mathrm dt$, so $\dot{\mathbf A}=0$.
 >
-> - At perihelion $\mathbf v\perp\mathbf r$, $v_pM=M^2/mr_p=\alpha(1+e)$ and $\mathbf v\times\mathbf M$ points along $\hat{\mathbf r}$, so $\mathbf A=\alpha(1+e)\hat{\mathbf r}-\alpha\hat{\mathbf r}=\alpha e\,\hat{\mathbf r}_{\mathrm{peri}}$: LL's statement that it points along the major axis from the focus to the perihelion with magnitude $\alpha e$.
+> - At perihelion $\mathbf v\perp\mathbf r$, $v_pM=M^2/mr_p=\alpha(1+e)$ and $\mathbf v\times\mathbf M$ points along $\hat{\mathbf r}$, so
+>
+>   $$
+>   \mathbf A=\alpha(1+e)\hat{\mathbf r}-\alpha\hat{\mathbf r}=\alpha e\,\hat{\mathbf r}_{\mathrm{peri}}:
+>   $$
+>
+>   LL's statement that it points along the major axis from the focus to the perihelion with magnitude $\alpha e$.
 > - It is a one-valued function of the state like $\mathbf M$ and $E$; LL tie its existence to the **degeneracy** of the motion (their §50, not read here): a further integral beyond the usual ones means the radial and angular periods coincide, so the orbit closes and does not precess.
 
 > [!example] Worked example 4: an ellipse by integration, with every conserved quantity (🔵)
@@ -243,19 +255,42 @@ $$x=a(\cos\xi-e),\qquad y=a\sqrt{1-e^2}\,\sin\xi,$$
 
 ## 5. Mechanical similarity and the virial theorem (🟡)
 > [!derivation] Derivation · Mechanical similarity and the virial theorem (🟡)
-> **1.** LL §10: multiplying $L$ by a constant does not change the equations of motion. If $U$ is homogeneous of degree $k$, $U(\alpha\mathbf r_a)=\alpha^kU(\mathbf r_a)$, then changing $\mathbf r_a\to\lambda\mathbf r_a$ and $t\to\mu t$ with $\mu=\lambda^{1-k/2}$ multiplies the Lagrangian by $\lambda^k$ and leaves the equations unchanged: geometrically similar paths exist, with
+> **1.** LL §10: multiplying $L$ by a constant does not change the equations of motion. If $U$ is homogeneous of degree $k$,
+>
+> $$
+> U(\alpha\mathbf r_a)=\alpha^kU(\mathbf r_a),
+> $$
+>
+> then changing $\mathbf r_a\to\lambda\mathbf r_a$ and $t\to\mu t$ with $\mu=\lambda^{1-k/2}$ multiplies the Lagrangian by $\lambda^k$ and leaves the equations unchanged: geometrically similar paths exist, with
 >
 > $$\frac{t'}{t}=\Bigl(\frac{l'}{l}\Bigr)^{1-k/2},\qquad\frac{v'}{v}=\Bigl(\frac{l'}{l}\Bigr)^{k/2},\quad\frac{E'}{E}=\Bigl(\frac{l'}{l}\Bigr)^k,\quad\frac{M'}{M}=\Bigl(\frac{l'}{l}\Bigr)^{1+k/2}\qquad(10.1)\text{-}(10.3).$$
 >
 > **2.** Examples (LL): small oscillations ($k=2$): the period is independent of amplitude; uniform field ($k=1$): the time of fall goes as the square root of the height; Newton/Coulomb ($k=-1$): $t'/t=(l'/l)^{3/2}$, **$T^2\propto a^3$**.
 >
-> **3.** **Virial theorem.** For motion in a finite region with finite velocities, average $2T=\sum\mathbf p_a\!\cdot\!\mathbf v_a=\tfrac{\mathrm d}{\mathrm dt}\sum\mathbf p_a\!\cdot\!\mathbf r_a-\sum\mathbf r_a\!\cdot\!\dot{\mathbf p}_a$ over a long time; the time derivative of a bounded function averages to zero (LL §10). With $\dot{\mathbf p}_a=\mathbf F_a=-\partial U/\partial\mathbf r_a$ this gives LL's (10.5), $2\overline T=\sum\overline{\mathbf r_a\!\cdot\!\partial U/\partial\mathbf r_a}$, and for homogeneous $U$ (Euler's theorem)
+> **3.** **Virial theorem.** For motion in a finite region with finite velocities, average $2T=\sum\mathbf p_a\!\cdot\!\mathbf v_a=\tfrac{\mathrm d}{\mathrm dt}\sum\mathbf p_a\!\cdot\!\mathbf r_a-\sum\mathbf r_a\!\cdot\!\dot{\mathbf p}_a$ over a long time; the time derivative of a bounded function averages to zero (LL §10).
+>
+> With $\dot{\mathbf p}_a=\mathbf F_a=-\partial U/\partial\mathbf r_a$ this gives LL's (10.5),
+>
+> $$
+> 2\overline T=\sum\overline{\mathbf r_a\!\cdot\!\partial U/\partial\mathbf r_a},
+> $$
+>
+> and for homogeneous $U$ (Euler's theorem)
 >
 > $$2\overline T=k\,\overline U.$$
 >
 > **4.** Goldstein §3.4 reaches the same statement in the form $\overline T=-\tfrac12\overline{\sum\mathbf F_i\!\cdot\!\mathbf r_i}$ (3.26), "the virial of Clausius", valid when the motion is periodic or bounded.
 >
-> - For $k=-1$: $2\overline T=-\overline U$, so $E=\overline T+\overline U=-\overline T$; for $k=2$: $\overline T=\overline U$.
+> - For $k=-1$: $2\overline T=-\overline U$, so
+>
+>   $$
+>   \begin{aligned}
+>   E&=\overline T+\overline U\\
+>   &=-\overline T
+>   \end{aligned};
+>   $$
+>
+>   for $k=2$: $\overline T=\overline U$.
 > - Check with Kepler: $E=-\alpha/2a$ and for a circle $T=\tfrac12m v^2=\alpha/2r$ so $E=-T$ ✓ (Goldstein derives $E=-\alpha/2r_0$ for circular orbits the same way).
 
 ![[fig_cm04_central.png]]

@@ -94,12 +94,16 @@ flowchart LR
 ![[gla_016.jpg|420]] ![[gla_017.jpg|420]]
 
 > [!example] 🖼 Slides 16–17: measuring flow, and the two mechanisms of subglacial erosion
-> **Slide 16:** *deformation and slip observed at boreholes* (A&A Fig. 8.12): the horizontal velocity profile of the Athabasca Glacier against depth (0–200 m): most of the velocity (≈30 m/yr at the surface) is *internal deformation*, with a small step at the base (*basal motion*); and *surface velocity from feature tracking using satellite images*: a velocity map (km/yr colour scale) with a fast central flow. **Slide 17:** *mechanisms of subglacial erosion: abrasion and quarrying/plucking* (A&A Figs 8.41–42): a polished, grooved bedrock surface (abrasion) next to a broken, stepped surface (plucking); the diagrams show ice flowing over a bedrock step with a water-filled cavity and the entrainment of blocks.
+> **Slide 16:** *deformation and slip observed at boreholes* (A&A Fig. 8.12): the horizontal velocity profile of the Athabasca Glacier against depth (0–200 m): most of the velocity (≈30 m/yr at the surface) is *internal deformation*, with a small step at the base (*basal motion*); and *surface velocity from feature tracking using satellite images*: a velocity map (km/yr colour scale) with a fast central flow.
+>
+> **Slide 17:** *mechanisms of subglacial erosion: abrasion and quarrying/plucking* (A&A Figs 8.41–42): a polished, grooved bedrock surface (abrasion) next to a broken, stepped surface (plucking); the diagrams show ice flowing over a bedrock step with a water-filled cavity and the entrainment of blocks.
 
 ![[gla_018.jpg|420]] ![[gla_019.jpg|420]] ![[gla_020.jpg|420]]
 
 > [!example] 🖼 Slides 18–20: Machoi glacier field photographs
-> **Slide 18** (surface of Machoi glacier, Himalaya): students walking across the debris-strewn, rough ice surface; **slide 19** (striations and chattermarks on Machoi valley bedrock): polished rock slabs scored by parallel scratches (**striations**, cut by debris-armed ice dragged over bedrock) and crescentic fractures (**chattermarks**, from boulders skipping under pressure); **slide 20:** close-ups: a ruler laid along striations (parallel grooves, tens of cm long) and a line of chattermarks on a glacier-polished rock. Striation direction gives the ice-flow direction.
+> **Slide 18** (surface of Machoi glacier, Himalaya): students walking across the debris-strewn, rough ice surface; **slide 19** (striations and chattermarks on Machoi valley bedrock): polished rock slabs scored by parallel scratches (**striations**, cut by debris-armed ice dragged over bedrock) and crescentic fractures (**chattermarks**, from boulders skipping under pressure); **slide 20:** close-ups: a ruler laid along striations (parallel grooves, tens of cm long) and a line of chattermarks on a glacier-polished rock.
+>
+> Striation direction gives the ice-flow direction.
 
 ![[gla_021.jpg|420]] ![[gla_022.jpg|420]] ![[gla_023.jpg|420]] ![[gla_024.jpg|420]]
 
@@ -115,7 +119,9 @@ flowchart LR
 ![[gla_025.jpg|520]]
 
 > [!example] 🖼 Slide 25: erosional landforms in a deglaciated landscape
-> A block diagram of a glaciated mountain: **cirques** (armchair hollows at the glacier heads) with **tarns** (lakes in them), **arêtes** (sharp ridges between cirques), **horns** (pyramid peaks where several cirques meet), **hanging valleys** (tributary valleys left above the trunk valley), the **U-shaped glacial trough** (versus V-shaped river valleys) with **paternoster lakes** (a string of lakes in rock basins). All are products of erosion by ice where it is thickest and fastest.
+> A block diagram of a glaciated mountain: **cirques** (armchair hollows at the glacier heads) with **tarns** (lakes in them), **arêtes** (sharp ridges between cirques), **horns** (pyramid peaks where several cirques meet), **hanging valleys** (tributary valleys left above the trunk valley), the **U-shaped glacial trough** (versus V-shaped river valleys) with **paternoster lakes** (a string of lakes in rock basins).
+>
+> All are products of erosion by ice where it is thickest and fastest.
 
 ![[gla_026.jpg|420]] ![[gla_027.jpg|420]] ![[gla_028.jpg|420]]
 
@@ -162,7 +168,9 @@ flowchart LR
 > - The Himalaya–Karakoram exception on the next slides is exactly a failure of the second hinge.
 
 > [!example] 🖼 Slides 32–33: why the Himalaya escape, and Gaussian hypsometry
-> **Slide 32** (Banerjee and Wani 2018, EPSL): a map of High Mountain Asia glaciers and a schematic of **debris input from headwalls, supraglacial debris transport** and the resulting bedrock profile; bottom: erosion rate against the temperature at the glacier's headwall ($T_{ELA}$?), showing that **headwall temperature is too low for frost cracking** (the correlation 0.81, p = 0.015), and *the decline in erosion rate at the high crest of the Himalaya*; the photograph is the typical debris-covered Satopanth glacier: debris insulates and the headwalls are too cold and too dry: no buzzsaw. **Slide 33** (Banerjee and Scherler, GRL 2025): *Gaussian glacier hypsometry is ubiquitous in the present-day world*: a map of glacier basins with hypsometric histograms, a histogram of glacier area against elevation with a bell shape (blue) over the fluvial area (red), a log-log scatter collapsing the data on one curve ($R^2=0.95$) and a plot of normalised distance against hypsometry: all glaciers show the same *Gaussian* area–elevation distribution.
+> **Slide 32** (Banerjee and Wani 2018, EPSL): a map of High Mountain Asia glaciers and a schematic of **debris input from headwalls, supraglacial debris transport** and the resulting bedrock profile; bottom: erosion rate against the temperature at the glacier's headwall ($T_{ELA}$?), showing that **headwall temperature is too low for frost cracking** (the correlation 0.81, p = 0.015), and *the decline in erosion rate at the high crest of the Himalaya*; the photograph is the typical debris-covered Satopanth glacier: debris insulates and the headwalls are too cold and too dry: no buzzsaw.
+>
+> **Slide 33** (Banerjee and Scherler, GRL 2025): *Gaussian glacier hypsometry is ubiquitous in the present-day world*: a map of glacier basins with hypsometric histograms, a histogram of glacier area against elevation with a bell shape (blue) over the fluvial area (red), a log-log scatter collapsing the data on one curve ($R^2=0.95$) and a plot of normalised distance against hypsometry: all glaciers show the same *Gaussian* area–elevation distribution.
 
 ## 5. Steady glaciers, hypsometry and mountain height (slides 34–38)
 <span class="scope-taught">taught</span> *slides 34–38; Banerjee and Scherler GRL 2025, JoG 2026; Dielforder et al. 2020*
@@ -179,7 +187,9 @@ flowchart LR
 ![[gla_035.jpg|420]] ![[gla_036.jpg|420]]
 
 > [!example] 🖼 Slides 35–36: model profiles and implications
-> **Slide 35:** left, a family of modelled glacier profiles (elevation 2–8 km against distance 0–12 km, coloured by time, blue line = ELA) relaxing to a steady, flat-bottomed profile; right, the matching hypsometry curves (Banerjee and Scherler, GRL 2025; JoG 2026): data points and the half-normal fit with surface and bed profiles. **Slide 36:** *implications*: **explain the variability of mountain height and relief above the snowline**, and **obtain uplift patterns** (elevation range $\sim\sqrt U$): a map of Tibetan-plateau-edge glaciers (unpublished) and a scatter plot of the glacier hypsometric variance $\sigma^2$ (m²) against exhumation rate (mm/yr), roughly linear (the fit printed on the plot reads $y=145x$, `[verify]`): $\sigma^2\propto u$ as predicted.
+> **Slide 35:** left, a family of modelled glacier profiles (elevation 2–8 km against distance 0–12 km, coloured by time, blue line = ELA) relaxing to a steady, flat-bottomed profile; right, the matching hypsometry curves (Banerjee and Scherler, GRL 2025; JoG 2026): data points and the half-normal fit with surface and bed profiles.
+>
+> **Slide 36:** *implications*: **explain the variability of mountain height and relief above the snowline**, and **obtain uplift patterns** (elevation range $\sim\sqrt U$): a map of Tibetan-plateau-edge glaciers (unpublished) and a scatter plot of the glacier hypsometric variance $\sigma^2$ (m²) against exhumation rate (mm/yr), roughly linear (the fit printed on the plot reads $y=145x$, `[verify]`): $\sigma^2\propto u$ as predicted.
 
 ![[gla_037.jpg|420]] ![[gla_038.jpg|420]]
 
@@ -207,7 +217,9 @@ flowchart LR
 > - **Slide 42** (A&A Figs 14.15, 14.22): left, the **sediment transport rate $Q$ (kg m⁻¹ s⁻¹) against shear velocity $u_*$** for two grain sizes: *thresholded* (no flux below $u_{*t}$) and then rising nonlinearly ($\propto u_*^3$); right, the vertical profiles of mean wind $U(z)$, concentration $c(z)$ and their product (flux density): the wind is *slowed as it entrains* grains (the profile is retarded in the saltation layer), the concentration falls rapidly with height and most of the flux is within a few cm of the bed.
 
 > [!derivation] Derivation · 🔵 Extra: Bagnold's flux and how fast a dune moves (computed)
-> Bagnold's relation $q=C(\rho/g)\sqrt{d/D}\,u_*^3$ with $C\approx1.8$, $D=0.25$ mm and $d=D$: $u_*=0.3$ m/s: $q=0.006$ kg m⁻¹ s⁻¹ (≈ 500 kg m⁻¹ day⁻¹); $u_*=0.5$: $\mathbf{0.028}$ (≈ 2,400 kg m⁻¹ day⁻¹); $u_*=0.7$: 0.076. **A dune of height $H$ migrates at $c=q/(\rho_bH)$** (sand arrives at the crest and avalanches down the slip face): with $q=0.0275$ and $\rho_b=1600$ kg/m³, $H=5$ m: **109 m/yr**; $H=10$ m: 54 m/yr; $H=20$ m: 27 m/yr: *small dunes move faster, as the slide's "movement ~100 m/yr" says.* The $u_*^3$ dependence means most sand moves in the strongest few percent of winds.
+> Bagnold's relation $q=C(\rho/g)\sqrt{d/D}\,u_*^3$ with $C\approx1.8$, $D=0.25$ mm and $d=D$: $u_*=0.3$ m/s: $q=0.006$ kg m⁻¹ s⁻¹ (≈ 500 kg m⁻¹ day⁻¹); $u_*=0.5$: $\mathbf{0.028}$ (≈ 2,400 kg m⁻¹ day⁻¹); $u_*=0.7$: 0.076.
+>
+> **A dune of height $H$ migrates at $c=q/(\rho_bH)$** (sand arrives at the crest and avalanches down the slip face): with $q=0.0275$ and $\rho_b=1600$ kg/m³, $H=5$ m: **109 m/yr**; $H=10$ m: 54 m/yr; $H=20$ m: 27 m/yr: *small dunes move faster, as the slide's "movement ~100 m/yr" says.* The $u_*^3$ dependence means most sand moves in the strongest few percent of winds.
 
 ## 7. Dune morphology, the pattern of erosion and deposition, ripples (slides 43–48)
 <span class="scope-taught">taught</span> *slides 43–48; McKee 1979; Warner's model; A&A figs 15.1, 15.2, 15.7, 15.10*
@@ -215,17 +227,23 @@ flowchart LR
 ![[gla_043.jpg|420]] ![[gla_044.jpg|420]]
 
 > [!example] 🖼 Slides 43–44: sand dune morphology and classification (McKee 1979)
-> **Slide 43:** examples from Earth and Mars: a field of isolated crescentic dunes seen from space (top left), a field of barchans in a desert (top middle), a glowing sunset dune with a sharp crest and ripples (top right), lunar-like dune forms and linear streaks in radar/satellite images (bottom); caption: *movement ~100 m/yr*. **Slide 44:** the six basic types (scale bars 0.5–2 km): **Barchan (B)**: crescent in plan, one slip face, horns pointing downwind; **Barchanoid (Bd)**: row of connected crescents, one slip face; **Transverse (T)**: asymmetric ridge perpendicular to the wind, one slip face; **Linear (L)**: symmetric ridge, two slip faces, parallel to the resultant wind (≈2 km spacing); **Star (S)**: central peak with 3 or more arms, 3 or more slip faces; **Dome (D)**: circular/elliptical mound without a slip face.
+> **Slide 43:** examples from Earth and Mars: a field of isolated crescentic dunes seen from space (top left), a field of barchans in a desert (top middle), a glowing sunset dune with a sharp crest and ripples (top right), lunar-like dune forms and linear streaks in radar/satellite images (bottom); caption: *movement ~100 m/yr*.
+>
+> **Slide 44:** the six basic types (scale bars 0.5–2 km): **Barchan (B)**: crescent in plan, one slip face, horns pointing downwind; **Barchanoid (Bd)**: row of connected crescents, one slip face; **Transverse (T)**: asymmetric ridge perpendicular to the wind, one slip face; **Linear (L)**: symmetric ridge, two slip faces, parallel to the resultant wind (≈2 km spacing); **Star (S)**: central peak with 3 or more arms, 3 or more slip faces; **Dome (D)**: circular/elliptical mound without a slip face.
 
 ![[gla_045.jpg|420]] ![[gla_046.jpg|420]]
 
 > [!example] 🖼 Slides 45–46: what controls the type, and how a dune moves
-> **Slide 45:** a Martian dune field inside Molesworth crater, with A&A Fig. 15.7: *dune morphology can be different for the same unidirectional wind, based on sand supply and vegetation*: with **limited sand** barchans (horns, slip face); with **abundant sand** transverse ridges; with **vegetation** parabolic dunes whose arms point *upwind* and the nose downwind; linear dunes and star dunes from multidirectional winds. **Slide 46** (A&A Figs 15.1, 15.2): the **pattern of erosion/deposition**: wind blows over the *stoss* side (saltation, erosion), the **brink**, the **lee** (the sheltered side), the **slip face** at the angle of repose (31–34°: $\tan34^\circ=0.67$) where **grainfall** (grains drop from the crest) and **grainflow** (avalanches) deposit; a *depositional bump* nucleates grainflow; the profiles show the wind speed $U(z)$, the *converging flow* that accelerates over the crest (and a *separated flow/wake* behind it), the boundary shear stress $\tau_b$ (maximum near the crest), the sediment transport rate $Q$ and the rate of change of bed elevation $dz/dt\propto-\partial Q/\partial x$: **erosion upwind of the crest, deposition downwind**: the dune's shape drifts downwind while keeping its form.
+> **Slide 45:** a Martian dune field inside Molesworth crater, with A&A Fig. 15.7: *dune morphology can be different for the same unidirectional wind, based on sand supply and vegetation*: with **limited sand** barchans (horns, slip face); with **abundant sand** transverse ridges; with **vegetation** parabolic dunes whose arms point *upwind* and the nose downwind; linear dunes and star dunes from multidirectional winds.
+>
+> **Slide 46** (A&A Figs 15.1, 15.2): the **pattern of erosion/deposition**: wind blows over the *stoss* side (saltation, erosion), the **brink**, the **lee** (the sheltered side), the **slip face** at the angle of repose (31–34°: $\tan34^\circ=0.67$) where **grainfall** (grains drop from the crest) and **grainflow** (avalanches) deposit; a *depositional bump* nucleates grainflow; the profiles show the wind speed $U(z)$, the *converging flow* that accelerates over the crest (and a *separated flow/wake* behind it), the boundary shear stress $\tau_b$ (maximum near the crest), the sediment transport rate $Q$ and the rate of change of bed elevation $dz/dt\propto-\partial Q/\partial x$: **erosion upwind of the crest, deposition downwind**: the dune's shape drifts downwind while keeping its form.
 
 ![[gla_047.jpg|420]] ![[gla_048.jpg|420]]
 
 > [!example] 🖼 Slides 47–48: Warner's model and ripples
-> **Slide 47:** *Warner's model* (A&A Fig. 15.10; Fig. 7.4 shows the schematic): a cellular model of dune fields. (1) choose a random site and pick up a grain there; (2) move it $l$ steps downwind; (3) put it down with probability $P_{s/ns}$ (depending on whether the site is sand or non-sand); (4) otherwise move it further with probability $1-P_{s/ns}$; (5) if the site is in the *shadow zone* (cast at 15° behind a dune) put it down with probability 1. Results on the right: **barchans** when sand is little (top left), **transverse** ridges, **longitudinal** dunes (with a change of wind direction), and **star-like/reticulate** forms in other conditions: *little sand at top left, abundant sand in the others.* **Slide 48:** *ripples ~10 cm*: an aerial photograph of ripples in sand (regular parallel ridges, wavelength ≈ 10 cm) and (c) a diagram of **hierarchical bedforms**: wavelengths $\lambda_1,\lambda_2$ and amplitude $a$ of ripples superimposed on larger dunes; ripples are set by the saltation length (≈ 10 cm), dunes by the boundary-layer depth and the sand supply.
+> **Slide 47:** *Warner's model* (A&A Fig. 15.10; Fig. 7.4 shows the schematic): a cellular model of dune fields. (1) choose a random site and pick up a grain there; (2) move it $l$ steps downwind; (3) put it down with probability $P_{s/ns}$ (depending on whether the site is sand or non-sand); (4) otherwise move it further with probability $1-P_{s/ns}$; (5) if the site is in the *shadow zone* (cast at 15° behind a dune) put it down with probability 1.
+>
+> Results on the right: **barchans** when sand is little (top left), **transverse** ridges, **longitudinal** dunes (with a change of wind direction), and **star-like/reticulate** forms in other conditions: *little sand at top left, abundant sand in the others.* **Slide 48:** *ripples ~10 cm*: an aerial photograph of ripples in sand (regular parallel ridges, wavelength ≈ 10 cm) and (c) a diagram of **hierarchical bedforms**: wavelengths $\lambda_1,\lambda_2$ and amplitude $a$ of ripples superimposed on larger dunes; ripples are set by the saltation length (≈ 10 cm), dunes by the boundary-layer depth and the sand supply.
 
 ## Map of this chapter
 > [!connection] How LS19 connects

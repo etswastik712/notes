@@ -22,7 +22,9 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 > The probability of a sequence of draws does not depend on the order in which the colours appear.
 
 ## Consequences
-Each draw is black with the same marginal probability $\frac b{b+w}$ even though the draws are dependent; $P[B_1W_2]=P[W_1B_2]$ ($\tfrac{15}{56}$ for $b=5,w=3$); and, given $k$ blacks in $n$ draws, $P[\text{first is black}\mid k]=k/n$ (21 Aug sheet, problem 1). This is why the mean of the [[Hypergeometric Distribution]] is $\frac{nw}{w+b}$ by [[Linearity of Expectation]].
+Each draw is black with the same marginal probability $\frac b{b+w}$ even though the draws are dependent; $P[B_1W_2]=P[W_1B_2]$ ($\tfrac{15}{56}$ for $b=5,w=3$); and, given $k$ blacks in $n$ draws, $P[\text{first is black}\mid k]=k/n$ (21 Aug sheet, problem 1).
+
+This is why the mean of the [[Hypergeometric Distribution]] is $\frac{nw}{w+b}$ by [[Linearity of Expectation]].
 
 Used in: [[PR02 Conditional Probability Bayes Rule and Independence]]. Related: [[Multiplication Rule]] · [[Hypergeometric Distribution]] · [[Linearity of Expectation]].
 

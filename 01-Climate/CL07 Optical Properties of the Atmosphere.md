@@ -69,13 +69,17 @@ Scattering and absorption together are called **extinction**. The slide poses th
 *Figure CL7.1. The four things that can happen to a beam in a layer. See: absorption and scattering both remove light from the beam, but only absorption heats the air. Editable version: [[CL07 Photon Fates.excalidraw]].*
 
 > [!connection] Where this goes
-> Extinction in the shortwave decides how much sunlight reaches the ground (the idealisation "transparent to shortwave" of [[CL08 Greenhouse Models]]); extinction in the longwave decides how much of the ground's glow escapes to space (the idealisation "opaque to longwave"). Both idealisations are *rough*, and the rest of this chapter says how rough.
+> Extinction in the shortwave decides how much sunlight reaches the ground (the idealisation "transparent to shortwave" of [[CL08 Greenhouse Models]]); extinction in the longwave decides how much of the ground's glow escapes to space (the idealisation "opaque to longwave").
+>
+> Both idealisations are *rough*, and the rest of this chapter says how rough.
 
 ## 2. Extinction of a beam: the Beer–Lambert law
 <span class="scope-taught">taught</span> *Argha L5, slide 56 (the derivation is on the slide); Wallace & Hobbs §4.4–4.5.1, Eq. 4.16*
 
 > [!derivation] Derivation · Extinction of a beam: the Beer–Lambert law
-> **1.** Consider a beam of monochromatic intensity $I_\lambda$ travelling a path element $\mathrm ds$ through air containing $N$ absorbers/scatterers per unit volume, each presenting an area (cross-section) $\sigma$ with an efficiency $K_\lambda$. The fraction removed is proportional to how many targets it meets, so ([[climate_intro_L1_L6.pdf#page=56|slide 56]]; W&H Eq. 4.16)
+> **1.** Consider a beam of monochromatic intensity $I_\lambda$ travelling a path element $\mathrm ds$ through air containing $N$ absorbers/scatterers per unit volume, each presenting an area (cross-section) $\sigma$ with an efficiency $K_\lambda$.
+>
+> The fraction removed is proportional to how many targets it meets, so ([[climate_intro_L1_L6.pdf#page=56|slide 56]]; W&H Eq. 4.16)
 >
 > $$\mathrm dI_\lambda=-I_\lambda\,K_\lambda N\sigma\,\mathrm ds .$$
 >
@@ -91,7 +95,13 @@ Scattering and absorption together are called **extinction**. The slide poses th
 >   \tau=\int(\text{extinction coefficient})\,\mathrm ds.
 >   $$
 > - Wallace & Hobbs also write the extinction coefficient in terms of the **mass absorption coefficient** $k$ (m² kg⁻¹) and the absorber mass mixing ratio $r$: $\mathrm dI=-I\,\rho\,r\,k\,\mathrm ds$ (Eq. 4.17), which is more convenient for a gas whose abundance is quoted as a mixing ratio ([[CL05 Thermodynamic State of the Atmosphere]]).
-> - Different species add: $\tau=\tau_{\rm molecules}+\tau_{\rm aerosol}+\tau_{\rm cloud}+\dots$, and so do scattering and absorption (Eq. 4.18).
+> - Different species add:
+>
+>   $$
+>   \tau=\tau_{\rm molecules}+\tau_{\rm aerosol}+\tau_{\rm cloud}+\dots,
+>   $$
+>
+>   and so do scattering and absorption (Eq. 4.18).
 
 > [!intuition] A corridor with a constant crowd: every metre removes the same *fraction*
 > - Imagine walking a beam of "tennis balls" down a corridor full of people, each of whom grabs any ball that comes near.
@@ -120,7 +130,9 @@ Scattering and absorption together are called **extinction**. The slide poses th
 > $e^{-\tau}$ is the **survival probability** of a photon that interacts at a constant rate: the same exponential law as the lifetime of a radioactive nucleus or the waiting time of a Poisson process ($\tau$ = number of expected events; mean free path $=1/N\sigma$); see [[Probability - Course Map]]. The same law governs **light in lakes and canopies**: algae shade the water column below them with $I(z)=I_0e^{-k_dz}$, a key feedback in [[Ecology and Evolution - Course Map]] (turbid vs clear lakes: [[Bistability and Tipping Points]]).
 
 > [!extra-book]+ 🟡 Extra (book): where Beer's law is developed further
-> Wallace & Hobbs §4.5.1 ([[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=147|PDF p.147, book p.130]]) defines the optical depth between two heights, the transmissivity $T=e^{-\tau}$ and the absorptivity of a layer, and §4.5.3 uses these in the equation of radiative transfer. The slides stop at Eq. (CL7.1); the emission term appears in the extra-beyond box of §6.
+> Wallace & Hobbs §4.5.1 ([[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=147|PDF p.147, book p.130]]) defines the optical depth between two heights, the transmissivity $T=e^{-\tau}$ and the absorptivity of a layer, and §4.5.3 uses these in the equation of radiative transfer.
+>
+> The slides stop at Eq. (CL7.1); the emission term appears in the extra-beyond box of §6.
 
 ## 3. Scattering: why the sky is blue, sunsets are red and clouds are white
 <span class="scope-taught">taught</span> *Argha L5, slide 56 (Fig. 4.11; the question "blue, red or grey?")* · <span class="scope-extra-book">extra · book</span> *W&H §4.4.1, Eqs. 4.19–4.20* · <span class="scope-extra-beyond">extra · beyond</span> *dipole argument, sunset numbers*
@@ -171,7 +183,9 @@ Rayleigh scattering is divided equally into forward and backward hemispheres (W&
 > - Electromagnetism: see [[Waves - Course Map]].
 
 > [!extra-book]+ 🟡 Extra (book): Mie theory and the extinction efficiency
-> Wallace & Hobbs §4.4.1 ([[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=140|PDF pp.140–142]]) give the scattering efficiency $K$ for a spherical particle as a function of $x$ and a complex refractive index $m=m_r+im_i$ (Fig. 4.13 for $m_r=1.5$), explain that $K$ oscillates around 2 for $x\gg1$, and show the angular patterns of Fig. 4.12. §4.4.2 treats absorption by particles (soot, mineral dust, droplets). None of this was shown beyond the size-parameter figure; the Rayleigh statement above is the examinable content.
+> Wallace & Hobbs §4.4.1 ([[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=140|PDF pp.140–142]]) give the scattering efficiency $K$ for a spherical particle as a function of $x$ and a complex refractive index $m=m_r+im_i$ (Fig. 4.13 for $m_r=1.5$), explain that $K$ oscillates around 2 for $x\gg1$, and show the angular patterns of Fig. 4.12. §4.4.2 treats absorption by particles (soot, mineral dust, droplets).
+>
+> None of this was shown beyond the size-parameter figure; the Rayleigh statement above is the examinable content.
 
 > [!pitfall] Scattering is not absorption
 > - A clean, cloud-free atmosphere **scatters** about 5 % of the sun's visible light but **absorbs** very little of it.
@@ -199,7 +213,9 @@ A photon of frequency $\nu$ is absorbed only if $h\nu$ equals the energy gap bet
 > | **vibrational** | 0.05–0.5 eV | near and thermal infrared (1.5–25 µm) |
 > | **rotational** | 10⁻³–10⁻² eV | far infrared and microwave (> 17 µm) |
 >
-> Photons in the UV continuum (< 0.31 µm) are absorbed by the ionosphere and the ozone layer; photons at longer wavelengths cannot ionise or dissociate, so absorption there is by lines only. "Most of the solar radiation with wavelengths longer than 0.31 µm penetrates to the Earth's surface" ([[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=144|W&H p.127]]). The 15 µm photon energy is only 0.083 eV, a *vibrational* quantum; hence the infrared is the home of the greenhouse effect.
+> Photons in the UV continuum (< 0.31 µm) are absorbed by the ionosphere and the ozone layer; photons at longer wavelengths cannot ionise or dissociate, so absorption there is by lines only. "Most of the solar radiation with wavelengths longer than 0.31 µm penetrates to the Earth's surface" ([[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=144|W&H p.127]]).
+>
+> The 15 µm photon energy is only 0.083 eV, a *vibrational* quantum; hence the infrared is the home of the greenhouse effect.
 
 > [!intuition] Absorption as resonance: the molecule needs a "handle" for the wave
 > - A guitar string only picks up a sound if the sound contains its own notes (resonance): same for molecules, whose "notes" are the quantised vibration and rotation frequencies.
@@ -212,7 +228,15 @@ A photon of frequency $\nu$ is absorbed only if $h\nu$ equals the energy gap bet
 *Figure CL7.4. The vibration modes of CO₂ (linear) and H₂O (bent). Arrows show how the atoms move; a "+" or "−" on the oxygen and a dipole arrow indicate whether the motion makes the dipole moment oscillate. See: the CO₂ symmetric stretch is IR-inactive (no dipole change); the bend (15 µm) and asymmetric stretch (4.26 µm) are active; all three modes of the bent H₂O molecule are active. Approximate band centres: CO₂ 15.0, 7.2 (inactive), 4.26 µm; H₂O 2.7, 2.66, 6.27 µm.*
 
 > [!extra-beyond]- 🔵 Extra (beyond): modes, selection rule and symmetry
-> A molecule of $N$ atoms has $3N-6$ vibrational modes ($3N-5$ if linear). CO₂ (linear, $N=3$): 4 modes: symmetric stretch $\nu_1$ (1388 cm⁻¹, 7.2 µm), **doubly degenerate bend** $\nu_2$ (667 cm⁻¹, 15.0 µm), asymmetric stretch $\nu_3$ (2349 cm⁻¹, 4.26 µm). H₂O (bent): 3 modes: $\nu_1$ (3657 cm⁻¹, 2.73 µm), $\nu_2$ bend (1595 cm⁻¹, 6.27 µm), $\nu_3$ (3756 cm⁻¹, 2.66 µm). O₃: $\nu_3$ at 1042 cm⁻¹ (9.6 µm); CH₄: 7.66 and 3.3 µm; N₂O: 17, 7.8 and 4.5 µm (band centres from standard tables, rounded). A photon energy: $E=1.2398\ \mathrm{eV}/\lambda[\mu\mathrm m]$: 15 µm = 0.083 eV, 4.26 µm = 0.29 eV.
+> A molecule of $N$ atoms has $3N-6$ vibrational modes ($3N-5$ if linear).
+>
+> CO₂ (linear, $N=3$): 4 modes: symmetric stretch $\nu_1$ (1388 cm⁻¹, 7.2 µm), **doubly degenerate bend** $\nu_2$ (667 cm⁻¹, 15.0 µm), asymmetric stretch $\nu_3$ (2349 cm⁻¹, 4.26 µm).
+>
+> H₂O (bent): 3 modes: $\nu_1$ (3657 cm⁻¹, 2.73 µm), $\nu_2$ bend (1595 cm⁻¹, 6.27 µm), $\nu_3$ (3756 cm⁻¹, 2.66 µm).
+>
+> O₃: $\nu_3$ at 1042 cm⁻¹ (9.6 µm); CH₄: 7.66 and 3.3 µm; N₂O: 17, 7.8 and 4.5 µm (band centres from standard tables, rounded).
+>
+> A photon energy: $E=1.2398\ \mathrm{eV}/\lambda[\mu\mathrm m]$: 15 µm = 0.083 eV, 4.26 µm = 0.29 eV.
 > - **Selection rule (electric dipole):** a vibrational transition is infrared-active only if the mode changes the molecule's dipole moment, $\partial\mu/\partial Q\neq0$.
 > - In group-theory language the mode must transform like one of the coordinates $x,y,z$ in the molecule's symmetry group.
 > - For CO₂ ($D_{\infty h}$) the bend $\Pi_u$ and the asymmetric stretch $\Sigma_u^+$ transform like $(x,y)$ and $z$ (active), while the symmetric stretch $\Sigma_g^+$ transforms like $x^2+y^2,z^2$ only (inactive in the IR, active in Raman).
@@ -250,7 +274,9 @@ Slide 58 compares sunlight at the top of the atmosphere (yellow) with the spectr
 ## 6. The longwave spectrum: Earth's glow, windows and bands
 <span class="scope-taught">taught</span> *Argha L5, slide 59 (Wikipedia "Atmospheric window"); Suhas pre-midsem notes p.15* · <span class="scope-extra-beyond">extra · beyond</span> *band fractions, Schwarzschild/Kirchhoff*
 
-Slide 59 shows the same idea for the infrared: the emitted spectra of Sun (5525 K curve) and Earth (210–310 K curves), the total atmospheric absorption plus scattering, and below it the contribution of each gas (water vapour, carbon dioxide, oxygen and ozone, methane, nitrogen oxides, Rayleigh scattering). Reading it, as the Suhas notes also do ([[suhas notes.pdf#page=15|suhas notes p.15]]):
+Slide 59 shows the same idea for the infrared: the emitted spectra of Sun (5525 K curve) and Earth (210–310 K curves), the total atmospheric absorption plus scattering, and below it the contribution of each gas (water vapour, carbon dioxide, oxygen and ozone, methane, nitrogen oxides, Rayleigh scattering).
+
+Reading it, as the Suhas notes also do ([[suhas notes.pdf#page=15|suhas notes p.15]]):
 
 - **Near-total transparency in the visible**, where the solar flux peaks.
 - **Strong opacity in the UV**, due to ozone.
@@ -274,7 +300,9 @@ Slide 59 shows the same idea for the infrared: the emitted spectra of Sun (5525 
 > The window carries only a quarter of the surface emission; the other three-quarters faces absorption by CO₂ and H₂O. (The rotational band beyond 17 µm is almost fully saturated by water vapour near the surface, so adding CO₂ there changes little.) The fractions add to ≈ 93 %; the rest is at 3–5 µm and 12–13 µm, plus tails.
 
 > [!extra-beyond]- 🔵 Extra (beyond): emission, Kirchhoff and $\varepsilon=1-e^{-\tau}$
-> The reverse of absorption is emission. For a ray of intensity $I$ crossing a thin layer at temperature $T$ with optical thickness $\mathrm d\tau$, the Beer loss $-I\,\mathrm d\tau$ is joined by the layer's own emission $+B(T)\,\mathrm d\tau$, where $B$ is the Planck function ([[Planck Law]]); the factor is the same $\mathrm d\tau$ because of **Kirchhoff's law** (emissivity = absorptivity). This is **Schwarzschild's equation**
+> The reverse of absorption is emission.
+>
+> For a ray of intensity $I$ crossing a thin layer at temperature $T$ with optical thickness $\mathrm d\tau$, the Beer loss $-I\,\mathrm d\tau$ is joined by the layer's own emission $+B(T)\,\mathrm d\tau$, where $B$ is the Planck function ([[Planck Law]]); the factor is the same $\mathrm d\tau$ because of **Kirchhoff's law** (emissivity = absorptivity). This is **Schwarzschild's equation**
 > $$\frac{\mathrm dI}{\mathrm d\tau}=-I+B(T).$$
 > - For an *isothermal* layer of total optical depth $\tau$ and incoming intensity $I_0$ the solution is $I=I_0e^{-\tau}+B\,(1-e^{-\tau})$.
 > - So the layer absorbs the fraction $1-e^{-\tau}$ of what is incident, **and** emits $(1-e^{-\tau})B$: its **absorptivity = emissivity $=\varepsilon=1-e^{-\tau}$**.
@@ -317,7 +345,9 @@ Slide 59 shows the same idea for the infrared: the emitted spectra of Sun (5525 
 > **Other subjects:** [[Quantum Mechanics - Course Map]] (quantised levels) · [[Group Theory - Course Map]] (selection rules) · [[Inorganic Chemistry - Course Map]] (molecular vibrations) · [[Probability - Course Map]] (exponential survival) · [[Ecology and Evolution - Course Map]] (light in water) · [[Waves - Course Map]] (scattering of waves)
 
 > [!connection] Quantum mechanics, group theory, chemistry
-> The statement "absorption needs a transition between levels" *is* quantum mechanics: the vibration of a molecule is a harmonic oscillator with levels $E_n=(n+\tfrac12)h\nu$, the rotation a rigid rotor with $E_J=BJ(J+1)$, and the photon couples to them through the **dipole matrix element**. Whether that element vanishes is a **symmetry** question answered by character tables, the central tool of molecular orbital theory in [[Inorganic Chemistry - Course Map]].
+> The statement "absorption needs a transition between levels" *is* quantum mechanics: the vibration of a molecule is a harmonic oscillator with levels $E_n=(n+\tfrac12)h\nu$, the rotation a rigid rotor with $E_J=BJ(J+1)$, and the photon couples to them through the **dipole matrix element**.
+>
+> Whether that element vanishes is a **symmetry** question answered by character tables, the central tool of molecular orbital theory in [[Inorganic Chemistry - Course Map]].
 
 ## Summary
 > [!summary] Cheat-sheet

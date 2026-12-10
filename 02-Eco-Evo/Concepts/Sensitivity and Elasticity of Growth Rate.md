@@ -16,7 +16,9 @@ tags: [subject/eco-evo, type/concept, taught, extra/book, src/slides, src/paper,
 > 🟢 **taught:** the slide's version: raise one stage's survival by 10, 50 or 90 % and see how $\lambda$ changes (Crowder et al. 1994) ([[02_StageStructuredDynamics_11-Aug-2026.pdf#page=26|slide 26]])  ·  🟡 **extra · book:** the formulas of Caswell (1997): eigenvector expressions for sensitivity and elasticity
 
 > [!definition] Definition
-> **Sensitivity** of $\lambda$ to a matrix entry: $s_{ij}=\partial\lambda/\partial a_{ij}=v_iw_j/(\mathbf v\!\cdot\!\mathbf w)$, with $\mathbf w,\mathbf v$ the right and left eigenvectors. **Elasticity** $e_{ij}=(a_{ij}/\lambda)\,s_{ij}$ is the proportional change of $\lambda$ per proportional change of $a_{ij}$; all elasticities sum to 1.
+> **Sensitivity** of $\lambda$ to a matrix entry: $s_{ij}=\partial\lambda/\partial a_{ij}=v_iw_j/(\mathbf v\!\cdot\!\mathbf w)$, with $\mathbf w,\mathbf v$ the right and left eigenvectors.
+>
+> **Elasticity** $e_{ij}=(a_{ij}/\lambda)\,s_{ij}$ is the proportional change of $\lambda$ per proportional change of $a_{ij}$; all elasticities sum to 1.
 
 > [!intuition] In one picture
 > - Which knob matters most? Turn each survival or fecundity up a little, one at a time, and see how much the population growth rate responds.

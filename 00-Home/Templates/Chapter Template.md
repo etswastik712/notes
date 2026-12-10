@@ -49,7 +49,15 @@ tags: []   # add: subject/<x>, type/chapter, taught | extra/book | extra/beyond,
 > [!proof]+ Proof
 > **1. Set up the comparison.** Identify the definition or earlier result that permits the first move.
 >
-> **2. Work the intermediate step.** Show the calculation or implication and explain why it is valid.
+> **2. Work the intermediate step.** Put the actual substitution, expansion and cancellation in a displayed calculation. Replace this miniature product-rule example with the chapter's mathematics:
+> $$
+> \begin{aligned}
+> \frac{d(uv)}{dx}&=u'v+uv',\\
+> uv'&=\frac{d(uv)}{dx}-u'v,\\
+> \int_a^b uv'\,dx&=[uv]_a^b-\int_a^b u'v\,dx .
+> \end{aligned}
+> $$
+> The second line isolates the term being integrated. The third evaluates the total derivative at both limits. State the boundary condition before dropping either endpoint.
 >
 > **3. Recover the claim.** Check a limiting case or identify precisely which hypothesis the proof used.
 

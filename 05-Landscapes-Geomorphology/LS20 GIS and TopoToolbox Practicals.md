@@ -54,7 +54,11 @@ flowchart LR
 ![[qgis_02_4.jpg|360]] ![[qgis_02_2.jpg|120]] ![[qgis_02_3.jpg|120]] ![[qgis_02_1.jpg|120]]
 
 > [!example] 🖼 Slides 3–5: download, window layout, plugins
-> **Slide 3**: download from qgis.org (the page offers a *Long Term Release* and an *Early Adopter Release*; choose the long-term one for stability). **Slide 4** labels the interface: **Browser Panel** (files and databases), **Layer Panel** (the stack of loaded layers, order = drawing order), **Menu Bar**, **Map View** (here a satellite basemap), **Tool Bar** and the **Processing Toolbox** (searchable list of algorithms: Raster analysis, Raster terrain analysis, Raster tools, Vector tools…). **Slide 5**: the *Plugins* manager (Manage and Install Plugins) with the **Processing** core plugin highlighted (*Spatial data processing framework for QGIS*).
+> **Slide 3**: download from qgis.org (the page offers a *Long Term Release* and an *Early Adopter Release*; choose the long-term one for stability).
+>
+> **Slide 4** labels the interface: **Browser Panel** (files and databases), **Layer Panel** (the stack of loaded layers, order = drawing order), **Menu Bar**, **Map View** (here a satellite basemap), **Tool Bar** and the **Processing Toolbox** (searchable list of algorithms: Raster analysis, Raster terrain analysis, Raster tools, Vector tools…).
+>
+> **Slide 5**: the *Plugins* manager (Manage and Install Plugins) with the **Processing** core plugin highlighted (*Spatial data processing framework for QGIS*).
 > **Slide 6** ("We need SAGA") gives the GitHub address of the *qgis-processing-saga-nextgen* plugin: SAGA algorithms (e.g. channel network, watershed basins) are not bundled with current QGIS and must be added as a processing provider.
 
 ![[qgis_03_1.jpg|320]] ![[qgis_04_1.jpg|320]] ![[qgis_05_1.jpg|320]]
@@ -65,7 +69,9 @@ flowchart LR
 ![[qgis_07_1.jpg|420]]
 
 > [!example] 🖼 Slide 7: what a DEM looks like
-> A colour-ramped DEM of a rugged mountain area (Wikimedia Commons): elevation in metres (WGS 84 datum) from **≈4000 m (purple)** through blue, green, yellow to **≈7200 m (red)** at the high peak, with hillshading and a 4.0 km scale bar. Valleys appear as continuous blue-green branching corridors; the colour ramp is the simplest *visual* terrain product.
+> A colour-ramped DEM of a rugged mountain area (Wikimedia Commons): elevation in metres (WGS 84 datum) from **≈4000 m (purple)** through blue, green, yellow to **≈7200 m (red)** at the high peak, with hillshading and a 4.0 km scale bar.
+>
+> Valleys appear as continuous blue-green branching corridors; the colour ramp is the simplest *visual* terrain product.
 
 ![[qgis_08_1.jpg|360]] ![[qgis_09_1.jpg|360]]
 
@@ -75,7 +81,13 @@ flowchart LR
 > - The Layers panel shows the results already produced: **Contours, Aspect, Hillshade, Slope, WG_rp, WG.tif**.
 
 > [!derivation] Derivation · Horn's slope (the algorithm behind the dialog)
-> **1.** With a 3×3 window $z_1\ldots z_9$ (rows from the top) and cell size $\Delta$: $\partial z/\partial x=[(z_3+2z_6+z_9)-(z_1+2z_4+z_7)]/(8\Delta)$, $\partial z/\partial y$ likewise; **slope** $=\arctan\sqrt{(\partial_xz)^2+(\partial_yz)^2}$, **aspect** $=\operatorname{atan2}(\partial_yz,-\partial_xz)$ (direction of steepest descent).
+> **1.** With a 3×3 window $z_1\ldots z_9$ (rows from the top) and cell size $\Delta$:
+>
+> $$
+> \partial z/\partial x=[(z_3+2z_6+z_9)-(z_1+2z_4+z_7)]/(8\Delta),
+> $$
+>
+> $\partial z/\partial y$ likewise; **slope** $=\arctan\sqrt{(\partial_xz)^2+(\partial_yz)^2}$, **aspect** $=\operatorname{atan2}(\partial_yz,-\partial_xz)$ (direction of steepest descent).
 >
 > **2.** This is the discrete version of the gradient in [[LS02 Mechanics and Mathematics Toolkit]]. (Aspect formulas differ between programs only in where the angle is measured from and in which sense, mathematical or compass; [[LS03 Digital Elevation Models and Terrain Analysis]] uses the compass convention, clockwise from north. Check the convention before comparing numbers.)
 
@@ -93,7 +105,11 @@ flowchart LR
 ![[qgis_13_1.jpg|320]] ![[qgis_13_2.jpg|320]] ![[qgis_13_3.jpg|320]]
 
 > [!example] 🖼 Slide 13: why projection matters
-> Four properties that a flat map can preserve: **distance, shape, area, direction**: *no projection preserves all four*. Pictures: a globe next to a **football** (a sphere cannot be flattened without tearing: the football's flat panels, then the *flattened strip of pentagons and hexagons* show the distortions unavoidable in the strip) and the **map-projection gallery**: *Mercator* (conformal: preserves shape and direction locally, hugely inflates area at high latitude), *Gall–Peters* (equal-area), *Goode–Homolosine* (interrupted, equal-area), *Waterman butterfly*, *Albers* (equal-area conic) and *Robinson* (compromise). **Rule for the practical:** measure slope, areas and distances in a **projected CRS in metres (e.g. UTM)**, not in degrees (see §5).
+> Four properties that a flat map can preserve: **distance, shape, area, direction**: *no projection preserves all four*.
+>
+> Pictures: a globe next to a **football** (a sphere cannot be flattened without tearing: the football's flat panels, then the *flattened strip of pentagons and hexagons* show the distortions unavoidable in the strip) and the **map-projection gallery**: *Mercator* (conformal: preserves shape and direction locally, hugely inflates area at high latitude), *Gall–Peters* (equal-area), *Goode–Homolosine* (interrupted, equal-area), *Waterman butterfly*, *Albers* (equal-area conic) and *Robinson* (compromise).
+>
+> **Rule for the practical:** measure slope, areas and distances in a **projected CRS in metres (e.g. UTM)**, not in degrees (see §5).
 > **Slide 14** (last) carries no text or image content (blank).
 
 ## 4. TopoToolbox in MATLAB (slides 1–11)
@@ -117,17 +133,33 @@ flowchart LR
 > DEM = GRIDobj("region 2 f.tif");   % Step 1: rasterise (read) the DEM into a GRIDobj
 > DEM = inpaintnans(DEM);            % Step 2: fill missing values from surrounding cells
 > ```
-> **Slide 8**: what the variable is: a **GRIDobj** with properties `Z` (matrix of elevations, here **3038×1459 single**), `cellsize` **2.7778×10⁻⁴** (degrees, i.e. 1 arc-second), `wf` (world file), `size`, `name`, `zunit`, `xyunit`, `georef` (a *GeographicCellsReference*: lat/lon). **`DEM.Z` stores the value of each grid cell (elevation)**; the picture is a hillshade of the region (axes in degrees, 73–74° E, 18–19° N).
+> **Slide 8**: what the variable is: a **GRIDobj** with properties `Z` (matrix of elevations, here **3038×1459 single**), `cellsize` **2.7778×10⁻⁴** (degrees, i.e. 1 arc-second), `wf` (world file), `size`, `name`, `zunit`, `xyunit`, `georef` (a *GeographicCellsReference*: lat/lon).
+>
+> **`DEM.Z` stores the value of each grid cell (elevation)**; the picture is a hillshade of the region (axes in degrees, 73–74° E, 18–19° N).
 
 > [!derivation] Derivation · 🔵 Extra: what is that grid in metres? (computed)
-> **1.** $2.7778\times10^{-4\circ}=1''$. One degree of latitude is 111.2 km, so $\Delta y=\mathbf{30.9}$ m; one degree of longitude is $111.3\cos\phi$ km, so at $\phi=18.5^\circ$ N, $\Delta x=\mathbf{29.3}$ m: **the cells are not square on the ground** in a lat/lon grid.
+> **1.**
+>
+> $$
+> 2.7778\times10^{-4\circ}=1''.
+> $$
+>
+> One degree of latitude is 111.2 km, so $\Delta y=\mathbf{30.9}$ m; one degree of longitude is $111.3\cos\phi$ km, so at $\phi=18.5^\circ$ N, $\Delta x=\mathbf{29.3}$ m: **the cells are not square on the ground** in a lat/lon grid.
 >
 > **2.** The grid 3038 rows × 1459 columns spans $0.844^\circ\times0.405^\circ\approx\mathbf{94\times43}$ km. TopoToolbox handles this by computing distances from the georeference, but area and slope are cleaner in UTM (§5).
 
 ![[tt_009.jpg|320]] ![[tt_010.jpg|320]] ![[tt_011.jpg|320]]
 
 > [!example] 🖼 Slides 9–11: FLOWobj and STREAMobj
-> **Slide 9**: **FLOWobj** *derives and stores the flow direction of each cell*. For stream networks only a **single-direction** (D8) routing is needed. The call is `FD = FLOWobj(DEM,'preprocess','carve');` (`'carve'` cuts through pits/sinks rather than filling them, preserving the topography. Filling raises each pit to its spill level and leaves a perfectly flat patch, on which steepest descent has no direction and flow has to be routed by an arbitrary rule. Carving lowers a narrow path out of the pit instead, so every cell keeps a real downhill neighbour). The printout shows `ix` and `ixc` of **4,431,886** entries each: *for every cell, the linear index of the donor (`ix`) and of its receiver (`ixc`)*; values are stored as **indices**, accessible as `FD.ix`. **Slide 10**: **STREAMobj** *connects flow directions to form and store stream networks*: `S = STREAMobj(FD,'minarea',50);` the printout shows **408,148** stream cells with coordinates `x`, `y` and the along-stream `distance`. **Slide 11**: **`minarea`** *defines the upslope threshold area (in cells) that initiates a stream: smaller `minarea` ⇒ more, smaller streams, and vice versa.* The code shown:
+> **Slide 9**: **FLOWobj** *derives and stores the flow direction of each cell*. For stream networks only a **single-direction** (D8) routing is needed.
+>
+> The call is `FD = FLOWobj(DEM,'preprocess','carve');` (`'carve'` cuts through pits/sinks rather than filling them, preserving the topography. Filling raises each pit to its spill level and leaves a perfectly flat patch, on which steepest descent has no direction and flow has to be routed by an arbitrary rule. Carving lowers a narrow path out of the pit instead, so every cell keeps a real downhill neighbour).
+>
+> The printout shows `ix` and `ixc` of **4,431,886** entries each: *for every cell, the linear index of the donor (`ix`) and of its receiver (`ixc`)*; values are stored as **indices**, accessible as `FD.ix`.
+>
+> **Slide 10**: **STREAMobj** *connects flow directions to form and store stream networks*: `S = STREAMobj(FD,'minarea',50);` the printout shows **408,148** stream cells with coordinates `x`, `y` and the along-stream `distance`.
+>
+> **Slide 11**: **`minarea`** *defines the upslope threshold area (in cells) that initiates a stream: smaller `minarea` ⇒ more, smaller streams, and vice versa.* The code shown:
 > ```matlab
 > FD = FLOWobj(DEM);
 > ix = ceil(prod(DEM.size)/2);                 % a single cell in the middle
@@ -150,7 +182,9 @@ flowchart LR
 ![[tt_012.jpg|320]] ![[tt_013.jpg|320]] ![[tt_014.jpg|320]]
 
 > [!example] 🖼 Slides 12–14: lat/lon versus UTM, and example code
-> **Slide 12**, *cell referencing*: depending on the source, a DEM is in **lat/lon** (the 3038×1459 grid above: `cellsize` 2.7778×10⁻⁴, `GeographicCellsReference`) or **UTM** (the Koyna DEM: **2376×2496 single, `cellsize` 30**, `MapCellsReference`), the latter in metres: a **71 × 75 km** area at 30 m. **Slide 13**: the same region plotted in both: *lat/lon projection*: a straight rectangle with latitude 18.2–18.9° N, longitude 73.3–73.6° E; *UTM projection*: the same DEM as a **tilted square** in a metric frame (easting ×10⁵ m, northing ×10⁶ m), with no-data (blue) corners, because the UTM grid axes are not aligned to meridians (grid convergence) and the reprojected raster is padded. **Slide 14** gives the worked example (Koyna, landslide overlay):
+> **Slide 12**, *cell referencing*: depending on the source, a DEM is in **lat/lon** (the 3038×1459 grid above: `cellsize` 2.7778×10⁻⁴, `GeographicCellsReference`) or **UTM** (the Koyna DEM: **2376×2496 single, `cellsize` 30**, `MapCellsReference`), the latter in metres: a **71 × 75 km** area at 30 m. **Slide 13**: the same region plotted in both: *lat/lon projection*: a straight rectangle with latitude 18.2–18.9° N, longitude 73.3–73.6° E; *UTM projection*: the same DEM as a **tilted square** in a metric frame (easting ×10⁵ m, northing ×10⁶ m), with no-data (blue) corners, because the UTM grid axes are not aligned to meridians (grid convergence) and the reprojected raster is padded.
+>
+> **Slide 14** gives the worked example (Koyna, landslide overlay):
 > ```matlab
 > DEM_koyna = GRIDobj("Koyna19_DEM.tif");
 > DEM_koyna = inpaintnans(DEM_koyna);
@@ -177,7 +211,9 @@ flowchart LR
 
 ## Map of this chapter
 > [!connection] How LS20 connects
-> **Builds on:** [[LS03 Digital Elevation Models and Terrain Analysis]] (D8 routing, slope, drainage area), [[LS04 Map Projections and Reference Surfaces]] (UTM, conformal/equal-area). **Used by:** [[LS16 Fluvial Landscapes]] (channel profiles, slope–area), [[LS13 Landslides]] (the Koyna landslide overlay), [[LS18 Deccan Traps Terrain]] (the Koyna/Western Ghats DEMs are on the Deccan basalt).
+> **Builds on:** [[LS03 Digital Elevation Models and Terrain Analysis]] (D8 routing, slope, drainage area), [[LS04 Map Projections and Reference Surfaces]] (UTM, conformal/equal-area).
+>
+> **Used by:** [[LS16 Fluvial Landscapes]] (channel profiles, slope–area), [[LS13 Landslides]] (the Koyna landslide overlay), [[LS18 Deccan Traps Terrain]] (the Koyna/Western Ghats DEMs are on the Deccan basalt).
 
 <!-- zettel:start (generated by scripts/sort_zettel.py; do not edit between the markers) -->
 ## Zettel notes
@@ -205,9 +241,17 @@ flowchart LR
 - It accepts a *vector* of values, a custom `GRIDobj` or node-attribute list, and anonymous functions such as `@max`, and can return a `PPS` object or cell arrays.
 - The workflow is the one of §4: `GRIDobj` $\to$ `FLOWobj` $\to$ `STREAMobj(FD,'minarea',1000)` $\to$ `klargestconncomps`.
 
-**The animation, and why it works** (🔵 derivation). Under the **linear stream-power model** ($n=1$) a knickpoint at distance $x$ upstream of the outlet travels at the **celerity** $C=\dfrac{\mathrm dx}{\mathrm dt}=K\,A(x)^m$ ([[LS23 Bedrock Channels and River Incision]]; [[Knickpoint]], [[Stream Power Law]]). In the **$\chi$ coordinate** ([[Chi Transform]]), $\chi(x)=\int_0^x\big(A_0/A\big)^m\mathrm dx'$ with $A_0=1$ m$^2$, $\mathrm d\chi=A^{-m}\mathrm dx$, so
+**The animation, and why it works** (🔵 derivation).
+
+Under the **linear stream-power model** ($n=1$) a knickpoint at distance $x$ upstream of the outlet travels at the **celerity** $C=\dfrac{\mathrm dx}{\mathrm dt}=K\,A(x)^m$ ([[LS23 Bedrock Channels and River Incision]]; [[Knickpoint]], [[Stream Power Law]]).
+
+In the **$\chi$ coordinate** ([[Chi Transform]]), $\chi(x)=\int_0^x\big(A_0/A\big)^m\mathrm dx'$ with $A_0=1$ m$^2$, $\mathrm d\chi=A^{-m}\mathrm dx$, so
 $$\frac{\mathrm d\chi}{\mathrm dt}=A^{-m}\frac{\mathrm dx}{\mathrm dt}=K:\qquad\chi_k(t)=\chi_k(0)+K\,t.$$
-**Every knickpoint, wherever it is on the network, advances at the same rate in $\chi$**; the real distance it covers in a time $t$ is the one that corresponds to the same step $K\,t$ in $\chi$. The animation therefore calls `getlocation` with a vector of $\chi$ values (the note: 500 values between the minimum and maximum of $\chi$, computed with `chitransform(S,A,'mn',0.4)`, $A=$ `flowacc(FD)`) and, frame by frame, plots the locations where $\chi$ equals each value (updating `XData`, `YData` and calling `drawnow`). In the post time is non-dimensional, so only $m$ matters (natural channels: about $0.3$ to $0.8$, the note); a real celerity needs the erodibility $K$ as well.
+**Every knickpoint, wherever it is on the network, advances at the same rate in $\chi$**; the real distance it covers in a time $t$ is the one that corresponds to the same step $K\,t$ in $\chi$.
+
+The animation therefore calls `getlocation` with a vector of $\chi$ values (the note: 500 values between the minimum and maximum of $\chi$, computed with `chitransform(S,A,'mn',0.4)`, $A=$ `flowacc(FD)`) and, frame by frame, plots the locations where $\chi$ equals each value (updating `XData`, `YData` and calling `drawnow`).
+
+In the post time is non-dimensional, so only $m$ matters (natural channels: about $0.3$ to $0.8$, the note); a real celerity needs the erodibility $K$ as well.
 > - **Numbers (a Hack-type channel, $L=30$ km, $A=A_{\rm out}(1-x/L)^{1.67}$ with $A_{\rm out}=100$ km$^2$, $m=0.45$, $K=10^{-6}$ m$^{0.1}$ yr$^{-1}$, illustrative):** the celerity is $4.0$ mm yr$^{-1}$ at the outlet and $1.7$ mm yr$^{-1}$ at $20$ km upstream.
 > - For knickpoints starting $0,\ 2,\ 6$ km upstream, **integrating $\mathrm dx/\mathrm dt=KA^m$ for 2 Myr** gives positions $7203,\ 8827,\ 12\,056$ m, and solving $\chi(x_t)=\chi(x_0)+Kt$ gives the same positions to $0.00$ m (the knickpoints move $7203,\ 6827,\ 6056$ m: farther where $A$ is bigger), each by $K t=2.0$ in $\chi$.
 > - Sweeping $\chi$ uniformly over $[0,24.9]$ with 500 values places the first 100 points over $15.3$ km near the outlet and the last 100 over $0.4$ km near the divide: **equal $\chi$ steps are equal time steps, so the points spread widely where $A$ is large and bunch up upstream.** The celerity ratio between $A=10^8$ and $10^6$ m$^2$ is $3.98,\ 7.94,\ 39.8$ for $m=0.3,\ 0.45,\ 0.8$.

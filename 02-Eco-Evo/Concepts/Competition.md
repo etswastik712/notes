@@ -25,7 +25,9 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > Two users of the same limited thing: whatever one takes, the other cannot have.
 
 ## How competition enters a growth equation
-Intraspecific competition is already in the logistic: growth of species 1 is $\dot N_1=r_1N_1(1-N_1/K_1)$, and each conspecific subtracts $1/K_1$ from the per-capita factor. Interspecific competition adds a second term, $-\alpha_{12}N_2/K_1$: individuals of species 2 count as $\alpha_{12}$ conspecifics ([[Lotka-Volterra Competition Model]]).
+Intraspecific competition is already in the logistic: growth of species 1 is $\dot N_1=r_1N_1(1-N_1/K_1)$, and each conspecific subtracts $1/K_1$ from the per-capita factor.
+
+Interspecific competition adds a second term, $-\alpha_{12}N_2/K_1$: individuals of species 2 count as $\alpha_{12}$ conspecifics ([[Lotka-Volterra Competition Model]]).
 
 > [!example] How much does a competitor cost?
 > - $K_1=100$, $N_1=50$. Without species 2 the per-capita growth factor is $(100-50)/100=0.50$.

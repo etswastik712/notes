@@ -57,7 +57,9 @@ flowchart LR
 
 ## 1. From the canonical to the grand canonical ensemble
 
-Let a system $S$ with microstates $i$ (energy $E_i$, particle number $N_i$) be in contact with a **reservoir** $R$ that can exchange both energy and particles; the combined system is isolated, with total energy $E$ and total number $N$. By the postulate of SM02 the probability that $S$ is in microstate $i$ is proportional to the number of reservoir microstates left over:
+Let a system $S$ with microstates $i$ (energy $E_i$, particle number $N_i$) be in contact with a **reservoir** $R$ that can exchange both energy and particles; the combined system is isolated, with total energy $E$ and total number $N$.
+
+By the postulate of SM02 the probability that $S$ is in microstate $i$ is proportional to the number of reservoir microstates left over:
 $$p_i\propto\Omega_R(E-E_i,\,N-N_i)=\exp\Big[\frac{S_R(E-E_i,N-N_i)}{k_B}\Big].$$
 Expand about $(E,N)$ using the thermodynamic definitions $\big(\partial S/\partial E\big)=1/T$ and $\big(\partial S/\partial N\big)=-\mu/T$ ([[SM02 Phase Space Liouville and the Microcanonical Ensemble]] §4.2):
 $$S_R(E-E_i,N-N_i)=S_R(E,N)-\frac{E_i-\mu N_i}T+\dots$$
@@ -85,11 +87,15 @@ $$\boxed{\ p_i=\frac{e^{-\beta(E_i-\mu N_i)}}{\mathcal Z},\qquad\mathcal Z(T,V,\
 > &=E-TS-\mu N\qquad([[Grand Potential]]).
 > \end{aligned}
 > $$
-> It is the Legendre transform of $F$: for large $N$ the sum $\sum_Nz^NZ_N=\sum_N e^{\beta(\mu N-F(N))}$ is dominated by its largest term (SM01 §5.1), at the $N^*$ where $\mu=\partial F/\partial N$, giving $\ln\mathcal Z=\beta(\mu N^*-F(N^*))$, i.e. $\Phi=F-\mu N$ ([[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=130|K eqs. (4.105)–(4.106)]]). Its differential is $\mathrm d\Phi=-S\,\mathrm dT-P\,\mathrm dV-N\,\mathrm d\mu$, so
+> It is the Legendre transform of $F$: for large $N$ the sum $\sum_Nz^NZ_N=\sum_N e^{\beta(\mu N-F(N))}$ is dominated by its largest term (SM01 §5.1), at the $N^*$ where $\mu=\partial F/\partial N$, giving $\ln\mathcal Z=\beta(\mu N^*-F(N^*))$, i.e. $\Phi=F-\mu N$ ([[Mehran Kardar - Statistical Physics of Particles (2007).pdf#page=130|K eqs. (4.105)–(4.106)]]).
+>
+> Its differential is $\mathrm d\Phi=-S\,\mathrm dT-P\,\mathrm dV-N\,\mathrm d\mu$, so
 > $$\langle N\rangle=-\frac{\partial\Phi}{\partial\mu}=k_BT\frac{\partial\ln\mathcal Z}{\partial\mu}=z\frac{\partial\ln\mathcal Z}{\partial z},\qquad S=-\frac{\partial\Phi}{\partial T},\qquad P=-\frac{\partial\Phi}{\partial V}.$$
 
 > [!key] $\Phi=-PV$
-> For a *uniform, extensive* system $\Phi(T,\lambda V,\mu)=\lambda\Phi(T,V,\mu)$ (only $V$ is extensive among the arguments), so $\Phi=V\,\partial_V\Phi=-PV$. Therefore **$\ln\mathcal Z=PV/k_BT$**: the logarithm of the grand partition function *is* the equation of state. (This fails when surface terms matter: for a system with a surface of area $A$ and surface tension $\gamma$, $\Phi=-PV+\gamma A$.)
+> For a *uniform, extensive* system $\Phi(T,\lambda V,\mu)=\lambda\Phi(T,V,\mu)$ (only $V$ is extensive among the arguments), so $\Phi=V\,\partial_V\Phi=-PV$.
+>
+> Therefore **$\ln\mathcal Z=PV/k_BT$**: the logarithm of the grand partition function *is* the equation of state. (This fails when surface terms matter: for a system with a surface of area $A$ and surface tension $\gamma$, $\Phi=-PV+\gamma A$.)
 
 **Cumulants of $N$.** $\ln\mathcal Z$ is a cumulant generating function in the variable $\beta\mu$ (SM01 §2): $\ \kappa_n(N)=(k_BT\,\partial_\mu)^n\ln\mathcal Z$, so $\kappa_1=\langle N\rangle$ and
 $$\mathrm{Var}\,N=k_BT\,\frac{\partial\langle N\rangle}{\partial\mu}\bigg|_{T,V}\ \ge0,\tag{GC-1}$$
@@ -177,7 +183,11 @@ $$
 > [!intuition] Think about one empty surface site
 > A surface site toggles between empty and occupied. Pressure raises the free-gas chemical potential and favours occupancy, but a site has a finite capacity.
 
-A surface has $M$ identical, independent sites, each of which can bind **at most one** gas molecule with binding energy $-\epsilon$ ($\epsilon>0$). In equilibrium with a gas at pressure $P$ the sites are in the grand ensemble with the gas's chemical potential $\mu=k_BT\ln(P\lambda^3/k_BT)$ (§4). One site has $\mathcal Z_1=1+e^{\beta(\mu+\epsilon)}$ (empty or occupied), so the coverage $\theta=\langle n\rangle$ is
+A surface has $M$ identical, independent sites, each of which can bind **at most one** gas molecule with binding energy $-\epsilon$ ($\epsilon>0$).
+
+In equilibrium with a gas at pressure $P$ the sites are in the grand ensemble with the gas's chemical potential $\mu=k_BT\ln(P\lambda^3/k_BT)$ (§4).
+
+One site has $\mathcal Z_1=1+e^{\beta(\mu+\epsilon)}$ (empty or occupied), so the coverage $\theta=\langle n\rangle$ is
 $$\boxed{\ \theta=\frac{e^{\beta(\mu+\epsilon)}}{1+e^{\beta(\mu+\epsilon)}}=\frac P{P+P_0(T)},\qquad P_0(T)=\frac{k_BT}{\lambda^3}\,e^{-\epsilon/k_BT}\ }$$
 ([[Langmuir Isotherm]]; Schroeder §7.1 treats the same two-state site for O$_2$ on haemoglobin). This is the *Fermi–Dirac occupation of a single site* (the site holds 0 or 1). $P_0$ is the pressure at half coverage: the **adsorption equilibrium is a competition between the binding energy and the entropy of the free gas**, $P_0\propto e^{-\epsilon/k_BT}$.
 
@@ -190,7 +200,9 @@ $$\boxed{\ \theta=\frac{e^{\beta(\mu+\epsilon)}}{1+e^{\beta(\mu+\epsilon)}}=\fra
 ## 7. Chemical equilibrium
 
 ### 7.1 The condition $\sum\nu_i\mu_i=0$
-Consider a reaction $\sum_i\nu_iA_i=0$ ($\nu_i<0$ for reactants, $>0$ for products) in a gas at fixed $T,V$. A change of the **extent of reaction** $\xi$ changes the numbers by $\mathrm dN_i=\nu_i\,\mathrm d\xi$, so $\mathrm dF=\sum_i\mu_i\mathrm dN_i=\big(\sum_i\nu_i\mu_i\big)\mathrm d\xi$, and the equilibrium (minimum of $F$; at fixed $T,P$ minimum of $G$) is
+Consider a reaction $\sum_i\nu_iA_i=0$ ($\nu_i<0$ for reactants, $>0$ for products) in a gas at fixed $T,V$.
+
+A change of the **extent of reaction** $\xi$ changes the numbers by $\mathrm dN_i=\nu_i\,\mathrm d\xi$, so $\mathrm dF=\sum_i\mu_i\mathrm dN_i=\big(\sum_i\nu_i\mu_i\big)\mathrm d\xi$, and the equilibrium (minimum of $F$; at fixed $T,P$ minimum of $G$) is
 $$\boxed{\ \sum_i\nu_i\mu_i=0\ }$$
 (Pathria §6.6, Huang §7.5). The same condition holds in the grand ensemble: the reservoir's chemical potentials must be consistent with the reaction ($\mu_{\rm A}+\mu_{\rm B}=\mu_{\rm AB}$ for $\mathrm A+\mathrm B\to\mathrm{AB}$).
 
@@ -215,10 +227,14 @@ $$\boxed{\ \prod_in_i^{\nu_i}=K_c(T)\equiv\prod_i\Big(\frac{z_i^{\rm int}}{\lamb
 > |---|---|---|---|---|---|
 > | $\alpha$ | 0.061 | 0.189 | 0.263 | 0.520 | 0.887 |
 >
-> Le Châtelier from counting: lowering $P$ favours the side with more molecules (more translational entropy $\propto\ln(V/N\lambda^3)$ each). With $\Delta H^\circ=57.2$ kJ mol$^{-1}$ (recalled) the van 't Hoff equation gives $K_p(350\ \mathrm K)=4.5$, so at 350 K and 1 bar $\alpha=\sqrt{4.5/8.5}=0.73$: about three-quarters of the dimer is dissociated (against $0.19$ at 298 K).
+> Le Châtelier from counting: lowering $P$ favours the side with more molecules (more translational entropy $\propto\ln(V/N\lambda^3)$ each).
+>
+> With $\Delta H^\circ=57.2$ kJ mol$^{-1}$ (recalled) the van 't Hoff equation gives $K_p(350\ \mathrm K)=4.5$, so at 350 K and 1 bar $\alpha=\sqrt{4.5/8.5}=0.73$: about three-quarters of the dimer is dissociated (against $0.19$ at 298 K).
 
 ### 7.3 The Saha equation
-The reaction H $\rightleftharpoons$ p + e is a chemical equilibrium of three ideal gases, with the ionisation energy $I=13.606$ eV as the energy difference between the ground states. The internal partition functions are the spin degeneracies, $g_e=2$, $g_p=2$ (proton spin), $g_{\rm H}=4$ (the electron and proton spins in the ground state, hyperfine splitting ignored), so $g_eg_p/g_{\rm H}=1$, and with $m_{\rm H}\approx m_p$ (the $\lambda$'s of H and p cancel):
+The reaction H $\rightleftharpoons$ p + e is a chemical equilibrium of three ideal gases, with the ionisation energy $I=13.606$ eV as the energy difference between the ground states.
+
+The internal partition functions are the spin degeneracies, $g_e=2$, $g_p=2$ (proton spin), $g_{\rm H}=4$ (the electron and proton spins in the ground state, hyperfine splitting ignored), so $g_eg_p/g_{\rm H}=1$, and with $m_{\rm H}\approx m_p$ (the $\lambda$'s of H and p cancel):
 $$\boxed{\ \frac{n_en_p}{n_{\rm H}}=\Big(\frac{2\pi m_ek_BT}{h^2}\Big)^{3/2}e^{-I/k_BT}\ }$$
 ([[Saha Equation]]; Schroeder §5.6 pp. 218–219, derived there from the same $\mu$'s; Pathria §6.6). The right-hand side is $1/\lambda_e^3$ times a Boltzmann factor. For pure hydrogen of total density $n$ with ionised fraction $x$, $n_e=n_p=xn$ and $n_{\rm H}=(1-x)n$, so (writing $K$ for the right-hand side) $\;x^2/(1-x)=K/n$, $\;x=2/(1+\sqrt{1+4n/K})$.
 
@@ -231,7 +247,11 @@ $$\boxed{\ \frac{n_en_p}{n_{\rm H}}=\Big(\frac{2\pi m_ek_BT}{h^2}\Big)^{3/2}e^{-
 > | $n=10^{23}$ m$^{-3}$ | 0.0001 | 0.0068 | 0.056 | 0.22 | 0.65 |
 > | $n=10^{20}$ | 0.0040 | 0.19 | 0.81 | 0.98 | 0.999 |
 >
-> **Half ionisation** at $T=14\,000$ K ($n=10^{23}$), $9000$ K ($n=10^{20}$), $4000$ K ($n=10^{10}$ m$^{-3}$): i.e. at $k_BT=0.089,\ 0.057,\ 0.025\ I$, **far below $I/k_B=158\,000$ K**. The reason is entropy: ionising frees an electron into a volume per particle $1/n\gg\lambda^3$, and the gain $k_B\ln(1/n\lambda^3)\approx k_B\cdot17$ per atom (for $n=10^{20}$) pays for $I$ when $k_BT\approx I/17$. Less dense gases ionise at lower $T$ (HII regions are fully ionised at 10 000 K).
+> **Half ionisation** at $T=14\,000$ K ($n=10^{23}$), $9000$ K ($n=10^{20}$), $4000$ K ($n=10^{10}$ m$^{-3}$): i.e. at $k_BT=0.089,\ 0.057,\ 0.025\ I$, **far below $I/k_B=158\,000$ K**.
+>
+> The reason is entropy: ionising frees an electron into a volume per particle $1/n\gg\lambda^3$, and the gain $k_B\ln(1/n\lambda^3)\approx k_B\cdot17$ per atom (for $n=10^{20}$) pays for $I$ when $k_BT\approx I/17$.
+>
+> Less dense gases ionise at lower $T$ (HII regions are fully ionised at 10 000 K).
 > - *Recombination of the Universe.* Hydrogen plus photons with $n_B=\eta\,n_\gamma(T)$, $\eta=6.1\times10^{-10}$ (recalled), $n_\gamma=\frac{2\zeta(3)}{\pi^2}(k_BT/\hbar c)^3$: Saha gives half-recombination at $T=3760$ K, $z=1380$ (today $n_B=0.25$ m$^{-3}$, $n_\gamma=4.1\times10^8$ m$^{-3}$).
 > - The *observed* last scattering is at $z\approx1090$ ($T\approx2970$ K; recalled): the equilibrium estimate is too early because recombination to the ground state is blocked by the Lyman photons it emits and proceeds through slow two-photon decays, so it lags equilibrium (Peebles).
 > - A reminder that Saha is an *equilibrium* result.
@@ -251,7 +271,9 @@ $$\boxed{\ \frac{n_en_p}{n_{\rm H}}=\Big(\frac{2\pi m_ek_BT}{h^2}\Big)^{3/2}e^{-
 | $(T,P)$ (Gibbs) | $T,P,N$ | $e^{-\beta(E+PV)}$ | $G=-k_BT\ln\mathcal Z_G$ | $V$ | $k_BTV\kappa_T$ |
 | grand canonical | $T,V,\mu$ | $e^{-\beta(E-\mu N)}/\mathcal Z$ | $\Phi=-k_BT\ln\mathcal Z=-PV$ | $N$ (and $E$) | $N^2k_BT\kappa_T/V$ |
 
-Each potential is the **Legendre transform** of the one above in the variable that is released (SM03 §3.1; [[Legendre Transform]]): $F=E-TS$, $G=F+PV$, $\Phi=F-\mu N$. The potentials $S$, $F$, $G$, $\Phi$ give the *same* thermodynamics for large $N$ because each sum is dominated by its largest term. (The combination $(T,P,\mu)$ is not an independent set: by Gibbs–Duhem $\mu=\mu(T,P)$, so the "isobaric grand ensemble" has no equilibrium.)
+Each potential is the **Legendre transform** of the one above in the variable that is released (SM03 §3.1; [[Legendre Transform]]): $F=E-TS$, $G=F+PV$, $\Phi=F-\mu N$.
+
+The potentials $S$, $F$, $G$, $\Phi$ give the *same* thermodynamics for large $N$ because each sum is dominated by its largest term. (The combination $(T,P,\mu)$ is not an independent set: by Gibbs–Duhem $\mu=\mu(T,P)$, so the "isobaric grand ensemble" has no equilibrium.)
 
 > [!pitfall] When the ensembles are *not* equivalent
 > - At a **first-order transition** the distribution $P(N)$ of the grand ensemble is **bimodal** at coexistence: one peak at the gas density and one at the liquid density, with weights depending on $\mu$ (the volume is fixed).
@@ -264,7 +286,16 @@ Each potential is the **Legendre transform** of the one above in the variable th
 **As an escape tendency.** In equilibrium between two phases or two regions $\mu$ is equal; the **difference** $\Delta\mu$ drives net transport. For an ideal gas $\mu(P_2)-\mu(P_1)=k_BT\ln(P_2/P_1)$: N$_2$ at 300 K compressed from 1 to 10 atm gains $k_BT\ln10=0.0595$ eV per molecule, $=5.74$ kJ mol$^{-1}$ (recomputed).
 
 > [!derivation] Derivation · Widom's insertion formula ([[Widom Insertion Method]])
-> **1.** $\mu=F_{N+1}-F_N=-k_BT\ln(Z_{N+1}/Z_N)$. Write $Z_N=\dfrac1{N!\lambda^{3N}}\int\mathrm d^{3N}q\,e^{-\beta U_N}$ and let $\Delta U(\mathbf q';\mathbf q)$ be the interaction energy of an added particle at $\mathbf q'$ with the other $N$, so $U_{N+1}=U_N+\Delta U$.
+> **1.**
+>
+> $$
+> \begin{aligned}
+> \mu&=F_{N+1}-F_N\\
+> &=-k_BT\ln(Z_{N+1}/Z_N)
+> \end{aligned}.
+> $$
+>
+> Write $Z_N=\dfrac1{N!\lambda^{3N}}\int\mathrm d^{3N}q\,e^{-\beta U_N}$ and let $\Delta U(\mathbf q';\mathbf q)$ be the interaction energy of an added particle at $\mathbf q'$ with the other $N$, so $U_{N+1}=U_N+\Delta U$.
 >
 > **2.** Then
 > $$\frac{Z_{N+1}}{Z_N}=\frac1{(N+1)\lambda^3}\int\mathrm d^3q'\,\Big\langle e^{-\beta\Delta U(\mathbf q';\mathbf q)}\Big\rangle_N=\frac V{(N+1)\lambda^3}\big\langle e^{-\beta\Delta U}\big\rangle,$$

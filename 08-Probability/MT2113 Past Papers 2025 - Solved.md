@@ -54,7 +54,7 @@ tags: [subject/probability, type/practice, taught, extra/beyond, src/exam-paper,
 > \begin{aligned}
 > P(B_1\mid R_2)&=\frac{P(R_2\mid B_1)P(B_1)}{P(R_2)}\\
 > &=\frac{\frac r{b+r+c}\cdot\frac b{b+r}}{\frac r{b+r}}\\
-> &=\frac b{b+r+c}.\ ∎
+> &=\frac b{b+r+c}.\quad\blacksquare
 > \end{aligned}
 > $$
 > The reading: a red second ball is mild evidence that the first was red, which would have added $c$ reds, so the posterior for black falls from $\frac b{b+r}$ to $\frac b{b+r+c}$.

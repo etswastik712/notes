@@ -149,7 +149,9 @@ $$\boxed{\ -\frac{\hbar^2}{2m}\frac{\mathrm d^2\psi}{\mathrm dx^2}+V(x)\psi=E\ps
 
 For $V=0$ the TISE is $-\frac{\hbar^2}{2m}\psi''=E\psi$. With $k^2=2mE/\hbar^2$,
 $$\psi''+k^2\psi=0,\qquad \psi(x)=Ae^{ikx}+Be^{-ikx}.$$
-Including the time factor, $\Psi_+=Ae^{i(kx-\omega t)}$ moves toward $+x$ (constant phase $kx-\omega t$ means $x=(\omega/k)t+\text{const}$) and $\Psi_-=Be^{-i(kx+\omega t)}$ toward $-x$; $e^{\pm ikx}$ has $p=\pm\hbar k$. To prepare a particle moving right choose $B=0$: the other solution is not forbidden, we are choosing a state.
+Including the time factor, $\Psi_+=Ae^{i(kx-\omega t)}$ moves toward $+x$ (constant phase $kx-\omega t$ means $x=(\omega/k)t+\text{const}$) and $\Psi_-=Be^{-i(kx+\omega t)}$ toward $-x$; $e^{\pm ikx}$ has $p=\pm\hbar k$.
+
+To prepare a particle moving right choose $B=0$: the other solution is not forbidden, we are choosing a state.
 
 Why is the energy continuous? On the infinite line **nothing restricts $k$**, so $E=\hbar^2k^2/2m$ takes any value $\ge0$.
 
@@ -192,8 +194,12 @@ $$\boxed{\ \psi_n(\theta)=Ae^{in\theta},\qquad E_n=\frac{\hbar^2n^2}{2mR^2},\qqu
 | spectrum | continuous | discrete |
 
 > [!example] How big is the quantum effect? (numbers recomputed)
-> **Benzene-sized ring:** $L=0.83$ nm for an electron: $p_1=h/L=7.98\times10^{-25}$ kg m s$^{-1}$, $v_1=8.8\times10^5$ m s$^{-1}$, $E_1=2.18$ eV, $E_2=4E_1=8.73$ eV. The $n=1\to2$ gap is $3E_1=6.55$ eV: discrete, eV-scale, optically resolvable (benzene's UV absorption is near 4.9 eV, so the right order of magnitude for this crude model).
-> **A 1 cm ring:** $E\propto1/L^2$ gives $E_1=1.5\times10^{-14}$ eV, about $10^{12}$ times **smaller** than $k_BT\approx0.026$ eV at room temperature: no measurement resolves the levels and the spectrum looks continuous. This is the **correspondence principle**: quantisation does not vanish, it becomes imperceptibly fine. A bead on a hoop never visibly jumps between levels.
+> **Benzene-sized ring:** $L=0.83$ nm for an electron: $p_1=h/L=7.98\times10^{-25}$ kg m s$^{-1}$, $v_1=8.8\times10^5$ m s$^{-1}$, $E_1=2.18$ eV, $E_2=4E_1=8.73$ eV.
+>
+> The $n=1\to2$ gap is $3E_1=6.55$ eV: discrete, eV-scale, optically resolvable (benzene's UV absorption is near 4.9 eV, so the right order of magnitude for this crude model).
+> **A 1 cm ring:** $E\propto1/L^2$ gives $E_1=1.5\times10^{-14}$ eV, about $10^{12}$ times **smaller** than $k_BT\approx0.026$ eV at room temperature: no measurement resolves the levels and the spectrum looks continuous.
+>
+> This is the **correspondence principle**: quantisation does not vanish, it becomes imperceptibly fine. A bead on a hoop never visibly jumps between levels.
 > Quantisation matters only when $L$ is comparable to the de Broglie wavelength (Å to nm for an electron).
 
 ### 7.3 More dimensions
@@ -249,7 +255,9 @@ In 3-D the TDSE has $\nabla^2$ in place of $\partial_x^2$ and the free solution 
 ## 10. Which potentials are allowed? Matching conditions
 <span class="scope-taught">taught</span> *L9 §11 ([[PH2113_Lecture9_FreeParticle_Ring_GeneralProperties.pdf#page=8|p.8]]); Tutorial §2–3 and Problems 2–4 ([[PH2113_wavefunctions_potentials_schrodinger_Tutorial.pdf#page=1|pp.1–3]])*
 
-In ordinary closed-system quantum mechanics $V$ is **real**, so that $\hat H$ is Hermitian and probability is conserved. **Finite jumps** in $V$ are perfectly acceptable; **idealisations** such as $\delta(x)$ and infinite walls are useful but come with special matching or boundary conditions; a singular potential is not automatically forbidden: what matters is whether a consistent Hamiltonian can be defined.
+In ordinary closed-system quantum mechanics $V$ is **real**, so that $\hat H$ is Hermitian and probability is conserved.
+
+**Finite jumps** in $V$ are perfectly acceptable; **idealisations** such as $\delta(x)$ and infinite walls are useful but come with special matching or boundary conditions; a singular potential is not automatically forbidden: what matters is whether a consistent Hamiltonian can be defined.
 
 > [!example] Potential detective (Tutorial Problem 2)
 > (i) $V_0\Theta(x)$ a finite step: **ordinary**. (ii) $\tfrac12m\omega^2x^2$: ordinary and standard (the oscillator, [[QM05 The Harmonic Oscillator]]). (iii) $\lambda\delta(x)$: **idealised but standard**, $\psi'$ jumps. (iv) $i\Gamma$ with real $\Gamma$: **not a closed-system potential** (§4: probability is not conserved). (v) $-g/x^2$: **requires extra care**; for a strong enough attraction the energy is unbounded below ("fall to the centre"; standard result, critical coupling $g_c=\hbar^2/8m$) 🔵. (vi) $V=\infty$ outside $0<x<L$: **idealised but standard**, the box ([[QM04 The Particle in a Box]]).
@@ -283,7 +291,9 @@ In ordinary closed-system quantum mechanics $V$ is **real**, so that $\hat H$ is
 > **3.** It differs from $\psi$ by a **global phase**: $|\psi'|^2=|\psi|^2$, position probabilities and the expectation values of observables that do not depend explicitly on this phase are unchanged. All energies shift by $V_0$; only **differences** of energy (frequencies, transition energies) are observable.
 
 > [!connection] Same idea elsewhere
-> A uniform shift of potential energy having no physical effect is the quantum version of "the zero of gravitational potential energy is arbitrary" ([[Geopotential]] in the climate chapters). The delta-function cusp and the finite-step continuity are the matching rules that reappear for **tunnelling** and **scattering**, the topic Lecture 9 announces next (not in the folder).
+> A uniform shift of potential energy having no physical effect is the quantum version of "the zero of gravitational potential energy is arbitrary" ([[Geopotential]] in the climate chapters).
+>
+> The delta-function cusp and the finite-step continuity are the matching rules that reappear for **tunnelling** and **scattering**, the topic Lecture 9 announces next (not in the folder).
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: A free Gaussian wave packet: spreading and the uncertainty principle

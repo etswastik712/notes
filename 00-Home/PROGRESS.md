@@ -11,7 +11,16 @@ tags: [meta, type/meta]
 > 4. Before ending: update *Last session* and *Next actions*; run the link check (see [[Toolkit]]).
 > 5. Work in the order *read primary sources → compute/verify numbers → write note → figures → handout → update indices*.
 
-## Current handoff · 2026-12-09
+## Current handoff · 2026-12-10
+
+The reader wants to see each mathematical move and its justification. The 9 December inventory counted structured callouts. Use a reader test as well: can someone starting from the displayed premises reproduce the next equation, including signs, powers, boundary terms and normalisation?
+
+- **Start with three worked arguments.** [[QF02 Relativistic Fields Modes and Propagators#Build the invariant one algebraic step at a time]] expands both squared derivatives. [[NP03 Nuclear Decay and Reaction Rates#How a finite observation time produces the golden rule]] projects the Schrödinger equation, integrates a single final-state amplitude and changes variables in the continuum sum. [[GR07 Linearised Gravity and Gravitational Waves#Why the quadrupole starts at two time derivatives]] moves both divergences onto the source coordinates.
+- **Wider subject work.** All 236 teaching chapters received a readability edit. The 32 priority chapters each received a subject-specific mathematical expansion. Other examples include the second and third isomorphism theorems in GT02, the expectation and bounding arguments in PR06, uniqueness of integral curves in PA14, and molecular overlap normalisation in CH01. The templates and [[Conventions#Mathematics-book structure for subject notes]] now demonstrate the expected level of working.
+- **Where to resume.** Keep the exact input boundary in QF09: the colour algebra, eigen-coefficients and running are worked out, and the ultraviolet spin and graph sum giving the mixing matrix is imported. GR08 similarly teaches a scattering barrier while taking the thermal occupation as input. The book and scope crosswalk is [[Advanced Physics Coverage and Sources]]. Short reference definitions, cited measurements and original source captures serve different purposes from a chapter proof.
+- The December 9–10 revision reached 904 numbered-subject notes, including every existing teaching chapter. New or changed display formulas passed the TeX rendering check. The seven independent symbolic checks and the strict link totals are recorded in [[Vault Audit#Equation-by-equation review · 2026-12-10]].
+
+## Previous handoff · 2026-12-09
 
 The book-format pass went through QF01–QF14, NP01–NP09 and GR01–GR09 first, then the other populated subjects. To read one complete argument from each track, start with the **Worked reading route** in [[Quantum Field Theory - Course Map]], [[Nuclear and Particle Physics - Course Map]] or [[Gravitation - Course Map]]. Each of the 32 chapters contains a visible proof or derivation, physical intuition, a worked example, a chapter map and a guided problem with a solution.
 

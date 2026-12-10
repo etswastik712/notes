@@ -179,7 +179,11 @@ and $\frac1T=\frac{\partial S}{\partial U}=\frac1{\varepsilon}\frac{\partial S}{
 > $C\to Nk_B$ (Dulong–Petit per mode) when $kT\gg\varepsilon$ and $S$ grows only logarithmically in $U$: $S\to Nk_B\ln(eq/N)$ ($2.61$ against the exact $2.70$ at $q/N=5$). At low $T$ the heat capacity falls: *the heat capacity is a statement about how fast $\ln\Omega$ grows with energy.*
 
 ### 3.3 The ideal gas
-Each of the $N$ molecules can be anywhere in $V$: dividing $V$ into cells of volume $v_0$ gives $(V/v_0)^N$ positional microstates, so $\Omega\propto V^N$. The momenta must satisfy $\sum p_i^2/2m=U$, a sphere of radius $\sqrt{2mU}$ in $3N$-dimensional momentum space whose surface scales as $U^{(3N-1)/2}$, so $\Omega\propto U^{3N/2}$. With cells $h^{3N}$ and the factor $1/N!$ for identical particles (Gibbs, SM02 §7; SM08 §5.1):
+Each of the $N$ molecules can be anywhere in $V$: dividing $V$ into cells of volume $v_0$ gives $(V/v_0)^N$ positional microstates, so $\Omega\propto V^N$.
+
+The momenta must satisfy $\sum p_i^2/2m=U$, a sphere of radius $\sqrt{2mU}$ in $3N$-dimensional momentum space whose surface scales as $U^{(3N-1)/2}$, so $\Omega\propto U^{3N/2}$.
+
+With cells $h^{3N}$ and the factor $1/N!$ for identical particles (Gibbs, SM02 §7; SM08 §5.1):
 $$\Omega(U,V,N)=f(N)\,V^N\,U^{3N/2}\quad\Longrightarrow\quad\Delta S=Nk_B\ln\frac{V_2}{V_1}+\tfrac32Nk_B\ln\frac{U_2}{U_1}.$$
 (Koks §2.3–2.5, Schroeder §2.5, p. 68; the full Sackur–Tetrode entropy, with all constants, is SM02 §6.) For one mole, doubling $V$ gives $\Delta S=R\ln2=5.763$ J K$^{-1}$ and doubling $T$ at constant $V$ gives $\tfrac32R\ln2=8.645$ J K$^{-1}$.
 
@@ -228,7 +232,11 @@ $$\frac{\partial S_A}{\partial U_A}=\frac{\partial S_B}{\partial U_B}\qquad\Long
 > [!example] Entropy generated when A at $T_A$ loses heat to B at $T_B$ (microscopic version)
 > Move $\delta U$ from A to B. Then $\delta\ln\Omega_{\rm tot}=\delta\ln\Omega_A+\delta\ln\Omega_B=-\frac{\delta U}{k_BT_A}+\frac{\delta U}{k_BT_B}$, hence
 > $$\delta S_{\rm gen}=k_B\,\delta\ln\Omega_{\rm tot}=\delta U\Big(\frac1{T_B}-\frac1{T_A}\Big)>0\quad\text{if }T_A>T_B,$$
-> exactly the expression of TH08 §2. **What the counting adds:** the heat flows from A to B *because the pair has more microstates afterwards* (more positive $\delta\ln\Omega$), which is also why $T_A>T_B$ means "A has the smaller $\partial S/\partial U$". Heat flowing from B to A would **decrease** $\ln\Omega_{\rm tot}$: it is not forbidden by any force or law of motion; it is merely improbable by a factor $e^{\Delta S/k}$.
+> exactly the expression of TH08 §2.
+>
+> **What the counting adds:** the heat flows from A to B *because the pair has more microstates afterwards* (more positive $\delta\ln\Omega$), which is also why $T_A>T_B$ means "A has the smaller $\partial S/\partial U$".
+>
+> Heat flowing from B to A would **decrease** $\ln\Omega_{\rm tot}$: it is not forbidden by any force or law of motion; it is merely improbable by a factor $e^{\Delta S/k}$.
 > - *Numbers (Fig. TH9.1B, with the solids of §4.1).* At $q_A=80$ (A holds 80 of the 100 quanta): $k_BT_A/\varepsilon=1/\ln(1+300/80)=0.642$ and $k_BT_B/\varepsilon=1/\ln(1+200/20)=0.417$, so A is hotter.
 > - Passing one quantum from A to B raises $S/k_B$ by $1/(k_BT_B/\varepsilon)-1/(k_BT_A/\varepsilon)=2.398-1.558=0.840$ (continuum slopes) against the exact finite-difference $\ln\Omega(79)-\ln\Omega(80)=0.794$ (the slopes are evaluated at the end point, not the mid-point).
 > - At the peak $q_A=60$ the two temperatures coincide: $k_BT_A=k_BT_B=0.558\,\varepsilon$ and the entropy is stationary.
@@ -242,7 +250,11 @@ $$\frac{\partial S_A}{\partial U_A}=\frac{\partial S_B}{\partial U_B}\qquad\Long
 
 ## 5. The postulate in motion: a simulation
 
-The solids A (300 oscillators) and B (200 oscillators) share $q=100$ quanta, all initially in A. *Rule:* at each step pick two oscillators $i,j$ uniformly at random from the 500; if $i$ holds a quantum, move one to $j$. The proposal $i\to j$ and its reverse $j\to i$ have the same probability $1/N^2$, so the chain obeys **detailed balance with equal weights**: its stationary distribution is uniform over all $\binom{599}{100}$ microstates, which is the postulate (the rule is chosen to realise it; the rule does *not* mimic physical dynamics). Result (seed 20261104; 600 000 steps; Fig. TH9.2):
+The solids A (300 oscillators) and B (200 oscillators) share $q=100$ quanta, all initially in A. *Rule:* at each step pick two oscillators $i,j$ uniformly at random from the 500; if $i$ holds a quantum, move one to $j$.
+
+The proposal $i\to j$ and its reverse $j\to i$ have the same probability $1/N^2$, so the chain obeys **detailed balance with equal weights**: its stationary distribution is uniform over all $\binom{599}{100}$ microstates, which is the postulate (the rule is chosen to realise it; the rule does *not* mimic physical dynamics).
+
+Result (seed 20261104; 600 000 steps; Fig. TH9.2):
 - $q_A(t)$ falls from 100 to $94$ after 100 steps and to $67$ after 1000 steps (then wanders about 60: $68$ at $10^4$, $53$ at $10^5$ steps); $S_{\rm tot}/k_B$ rises from $221.6$ to $263.6$ by step 1000 and fluctuates about $263.98$ thereafter. **No force drives it; there are simply far more microstates on the far side** (Fig. TH9.2A).
 - After 40 000 steps, $\langle q_A\rangle=59.87$ (exact 60) and $\sigma=5.10$ (exact $5.36$; the $5\%$ shortfall is the finite run with strongly correlated successive samples, not a bias of the rule). The histogram of 28 000 samples matches the exact multiplicity to within $0.0053$ in probability, with exact peak value $0.0741$ (Fig. TH9.2B).
 - **One oscillator:** $P(n=0,1,2,3)=0.8331,\ 0.1392,\ 0.0232,\ 0.0038$ in the simulation, $0.8331,\ 0.1393,\ 0.0231,\ 0.0038$ from the exact counting $\binom{q-n+N-2}{q-n}/\binom{q+N-1}{q}$, and $(1-r)r^n$ with $r=\tfrac16$ (the Boltzmann form) $=0.8333,\ 0.1389,\ 0.0231,\ 0.0039$ (Fig. TH9.2C): *counting alone produces an exponential law*; §6 explains why.
@@ -421,7 +433,9 @@ For $N=9$ and $q=7$, the total is $\binom{15}{7}=6435$. The canonical exponentia
 > - See the [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=6|OneNote enumeration]] and the [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=26|parallel notebook, p. 26]].
 
 > [!example] Three labels, three boxes and the meaning of a distribution
-> Arun and Arijit group the $3^3=27$ assignments into shapes. All three in one box gives $3$ assignments. A $2+1$ split gives $3\times2\times3=18$ across all placements of the double and single occupancies. One in each box gives $3!=6$. For a **specified** occupation vector such as $(2,1,0)$ there are only $3$ assignments. The two counts answer different questions.
+> Arun and Arijit group the $3^3=27$ assignments into shapes. All three in one box gives $3$ assignments. A $2+1$ split gives $3\times2\times3=18$ across all placements of the double and single occupancies. One in each box gives $3!=6$.
+>
+> For a **specified** occupation vector such as $(2,1,0)$ there are only $3$ assignments. The two counts answer different questions.
 > [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=6|Arun, p. 6]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/post midsem thermo.pdf#page=26|Arijit, p. 26]]
 
 > [!example] Sum of two fair dice

@@ -144,7 +144,11 @@ It is equivalent to PMI.
 >
 > **4.** This is the **pigeonhole principle**.
 >
-> **5.** It is what makes "the number of elements of a finite set" well defined and shows $\mathbb N_j\sim\mathbb N_k\Rightarrow j=k$.
+> **5.** It is what makes "the number of elements of a finite set" well defined and shows
+>
+> $$
+> \mathbb N_j\sim\mathbb N_k\Rightarrow j=k.
+> $$
 
 ## 5. Where the numbers come from
 <span class="scope-extra-book">extra · book</span> *AI notes ch. 12–15*
@@ -156,7 +160,9 @@ It is equivalent to PMI.
 > $0=\varnothing$, and $n+1=n\cup\{n\}$: $1=\{\varnothing\}$, $2=\{\varnothing,\{\varnothing\}\}$, $3=\{0,1,2\}$, … The **Axiom of Infinity** (PA02) gives a set containing $\varnothing$ and closed under $x\mapsto x\cup\{x\}$; $\mathbb N$ is the intersection of all such sets, so induction **holds by construction**: a subset containing $0$ and closed under successor is all of $\mathbb N$. The $n$-th natural number has exactly $n$ elements, $m<n\iff m\in n\iff m\subsetneq n$ (checked for $m,n\le6$).
 
 > [!definition] Definition by recursion
-> The **recursion theorem** says that for a set $X$, $x_0\in X$ and $g:X\to X$ there is a unique sequence $(x_n)$ with $x_0$ given and $x_{n+1}=g(x_n)$ (and its two-step version for the Fibonacci numbers $F_{n+2}=F_{n+1}+F_n$). Factorial, powers, sums $\sum_{k\le n}$ and the sequences of [[PA06 The Real Numbers and Sequences]] are defined this way.
+> The **recursion theorem** says that for a set $X$, $x_0\in X$ and $g:X\to X$ there is a unique sequence $(x_n)$ with $x_0$ given and $x_{n+1}=g(x_n)$ (and its two-step version for the Fibonacci numbers $F_{n+2}=F_{n+1}+F_n$).
+>
+> Factorial, powers, sums $\sum_{k\le n}$ and the sequences of [[PA06 The Real Numbers and Sequences]] are defined this way.
 
 > [!key] $\mathbb Z$ and $\mathbb Q$ by equivalence classes ([[PA03 Relations Equivalence and Order]])
 > - $\mathbb Z=(\mathbb N\times\mathbb N)/{\sim}$ with $(a,b)\sim(c,d)\iff a+d=c+b$; the class of $(a,b)$ plays the role of $a-b$. Among $a,b\in\{0,\dots,5\}$ there are exactly $11=2\cdot5+1$ classes (the values $-5,\dots,5$; Figure PA5.1 B).

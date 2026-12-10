@@ -107,7 +107,13 @@ $$
 >
 > **1. Sum potentials over rings of equal polar angle.**
 >
-> Stand inside a thin shell. Material on the near side pulls more strongly per kilogram, so why is the net force zero? Add *potentials* first. For a shell of radius $R$, total mass $M$ and uniform surface density $\sigma=M/(4\pi R^2)$, put the observation point on the polar axis at distance $r$ from the centre. A surface element at polar angle $\theta$ lies at distance $s=\sqrt{r^2+R^2-2rR\cos\theta}$. Its contribution to potential per unit test mass is $-G\,dm/s$. A ring of that polar angle has mass $2\pi R^2\sigma\sin\theta\,d\theta$. Substitution gives
+> Stand inside a thin shell. Material on the near side pulls more strongly per kilogram, so why is the net force zero? Add *potentials* first.
+>
+> For a shell of radius $R$, total mass $M$ and uniform surface density $\sigma=M/(4\pi R^2)$, put the observation point on the polar axis at distance $r$ from the centre.
+>
+> A surface element at polar angle $\theta$ lies at distance $s=\sqrt{r^2+R^2-2rR\cos\theta}$. Its contribution to potential per unit test mass is $-G\,dm/s$.
+>
+> A ring of that polar angle has mass $2\pi R^2\sigma\sin\theta\,d\theta$. Substitution gives
 > $$
 > \Phi(r)=-2\pi G R^2\sigma
 > \int_0^\pi\frac{\sin\theta\,d\theta}{s}
@@ -370,7 +376,13 @@ flowchart LR
 3. What local measurement distinguishes a sealed cavity at the centre of a thin spherical shell from one in otherwise empty Newtonian space?
 
 > [!derivation]- Reasoning and checks
-> 1. $\mathrm{tr}\,\mathcal T=-\nabla^2\Phi=-4\pi G\rho$. Isotropy then gives each eigenvalue $-4\pi G\rho/3$. Neighbouring freely falling particles converge along each axis in this example.
+> 1.
+>
+> $$
+> \mathrm{tr}\,\mathcal T=-\nabla^2\Phi=-4\pi G\rho.
+> $$
+>
+> Isotropy then gives each eigenvalue $-4\pi G\rho/3$. Neighbouring freely falling particles converge along each axis in this example.
 > 2. Equal uniform acceleration implies $M_2=4M_1$. The tidal ratio is $4/2^3=1/2$. The nearer mass produces the larger tide despite their identical leading accelerations.
 > 3. Every point in the cavity has the same potential and zero field due to the shell. Purely local Newtonian force and tidal measurements cannot distinguish them. Work measured while transporting a mass to an external reference can reveal the potential difference.
 

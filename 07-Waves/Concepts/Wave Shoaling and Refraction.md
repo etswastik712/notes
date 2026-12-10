@@ -35,7 +35,11 @@ Used in: [[LS26 Sea Level and Ocean Waves]]. Related: [[Water Wave Dispersion]] 
 > - With steady forcing and negligible dissipation, the energy crossing one strip end must leave through the other.
 > - Hence $bEC_g=b_0E_0C_{g0}$.
 >
-> **2. Solve for height.** Linear wave energy is proportional to $H^2$, so $H/H_0=\sqrt{b_0/b}\sqrt{C_{g0}/C_g}$.
+> **2. Solve for height.** Linear wave energy is proportional to $H^2$, so
+>
+> $$
+> H/H_0=\sqrt{b_0/b}\sqrt{C_{g0}/C_g}.
+> $$
 >
 > - Ray convergence changes the first factor. A decreasing group speed changes the second because energy stays longer in the same strip.
 >

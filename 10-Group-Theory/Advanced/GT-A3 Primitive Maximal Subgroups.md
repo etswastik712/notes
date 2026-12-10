@@ -26,7 +26,9 @@ tags: [subject/group-theory, type/chapter, src/book, src/own-notes, status/draft
 > The **core** of $M\le G$ is $M_G=\bigcap_{g\in G}g^{-1}Mg$, the largest normal subgroup of $G$ contained in $M$. A maximal subgroup $M$ is **primitive** (in K–S's sense) if $M_G=1$; then $G$ acts faithfully on the cosets of $M$.
 
 > [!theorem] Theorem 1. If $M$ is a maximal subgroup of $G$, then $G$ acts primitively on the cosets $G/M$ with kernel $M_G$; so $G/M_G$ is a primitive permutation group on $|G:M|$ points with point stabiliser $M/M_G$.
-> **1.** *Proof.* The stabiliser of the coset $M$ is $M$, which is maximal; by GT06 Theorem 2.1 the (transitive) action is primitive.
+
+> [!proof]+ Proof
+> **1.** The stabiliser of the coset $M$ is $M$, which is maximal; by GT06 Theorem 2.1 the (transitive) action is primitive.
 >
 > **2.** The kernel of any action on cosets is the intersection of the stabilisers $g^{-1}Mg$, i.e. the core. ∎
 

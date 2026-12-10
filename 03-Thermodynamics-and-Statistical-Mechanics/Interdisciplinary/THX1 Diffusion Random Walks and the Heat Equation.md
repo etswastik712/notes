@@ -54,7 +54,9 @@ $$\langle x\rangle=0,\qquad\langle x^2\rangle=\sum_i\langle\xi_i^2\rangle+\sum_{
 (The cross terms vanish because steps are independent with zero mean.) **The spread grows as $\sqrt t$, not as $t$**: that is the signature of unbiased randomness and the reason diffusion is slow over long distances and fast over short ones. By the **central limit theorem** ([[Central Limit Theorem]]) the distribution of $x$ tends to a Gaussian of variance $2Dt$; the cumulant check in the simulation shows it: $2\times10^{5}$ walkers of 400 unit steps have $\langle x^2\rangle=400.8$ (theory 400) and kurtosis $2.989$ (Gaussian: 3), and at 25 steps $\langle x^2\rangle=25.0$ and kurtosis $2.92$. In $d$ dimensions the walkers' displacements add in each coordinate, $\langle r^2\rangle=2dDt$ (checked in $d=1,2,3$).
 
 > [!example] 🧮 Pólya's theorem
-> A random walker on a line or a plane returns to its starting point **with probability 1**; in **three dimensions with probability only 0.3405** (Pólya). A simulation of 4000 three-dimensional walks of 3000 steps found that 33.3 % returned (the finite walk length keeps it just below the limit). "A drunk man will find his way home, but a drunk bird may get lost forever." Dimension matters because the volume available to a diffusing walker grows as $t^{d/2}$ while the time it spends near the origin falls.
+> A random walker on a line or a plane returns to its starting point **with probability 1**; in **three dimensions with probability only 0.3405** (Pólya).
+>
+> A simulation of 4000 three-dimensional walks of 3000 steps found that 33.3 % returned (the finite walk length keeps it just below the limit). "A drunk man will find his way home, but a drunk bird may get lost forever." Dimension matters because the volume available to a diffusing walker grows as $t^{d/2}$ while the time it spends near the origin falls.
 
 ## 2. The diffusion equation, two ways
 
@@ -66,7 +68,13 @@ $$\langle x\rangle=0,\qquad\langle x^2\rangle=\sum_i\langle\xi_i^2\rangle+\sum_{
 >
 > $$P(x,t+\tau)=\tfrac12P(x-\ell,t)+\tfrac12P(x+\ell,t).$$
 >
-> **2.** Taylor expand both sides, $P(x,t+\tau)=P+\tau\,\partial_tP+\dots$ and $P(x\pm\ell,t)=P\pm\ell\,\partial_xP+\tfrac12\ell^2\partial_x^2P+\dots$; the odd terms cancel, so $\tau\,\partial_tP=\tfrac12\ell^2\partial_x^2P$, i.e.
+> **2.** Taylor expand both sides, $P(x,t+\tau)=P+\tau\,\partial_tP+\dots$ and $P(x\pm\ell,t)=P\pm\ell\,\partial_xP+\tfrac12\ell^2\partial_x^2P+\dots$; the odd terms cancel, so
+>
+> $$
+> \tau\,\partial_tP=\tfrac12\ell^2\partial_x^2P,
+> $$
+>
+> i.e.
 >
 > $$\boxed{\frac{\partial P}{\partial t}=D\,\frac{\partial^2P}{\partial x^2}},\qquad D=\frac{\ell^2}{2\tau}\ \ \text{held fixed as }\ell,\tau\to0.$$
 >
@@ -74,14 +82,32 @@ $$\langle x\rangle=0,\qquad\langle x^2\rangle=\sum_i\langle\xi_i^2\rangle+\sum_{
 
 ### 2.2 From conservation and a flux–gradient law
 > [!derivation] Derivation · 🟡 Extra · book (the Landscapes version is LS12 §"Hillslope diffusion"): conservation + linear flux
-> *Conservation* of a quantity of density $u$ (heat, mass, soil, probability) with flux $J$: $\partial_tu=-\nabla\cdot J$. *Constitutive laws*: the flux runs **down the gradient** at a rate proportional to it:
+> *Conservation* of a quantity of density $u$ (heat, mass, soil, probability) with flux $J$:
+>
+> $$
+> \partial_tu=-\nabla\cdot J.
+> $$
+>
+> *Constitutive laws*: the flux runs **down the gradient** at a rate proportional to it:
 >
 > - **Fick's law**: $J=-D\nabla c$ (molecules; $D$ in m²/s, salt in water $1.6\times10^{-9}$, gases in air $\sim2\times10^{-5}$);
 > - **Fourier's law**: $\mathbf q=-k\nabla T$ with $\rho c_p\,\partial_tT=-\nabla\!\cdot\mathbf q$, so $\partial_tT=\kappa_T\nabla^2T$ with $\kappa_T=k/\rho c_p\approx10^{-6}$ m²/s for rock;
 > - **Hillslope soil flux**: $q=-\kappa_h\nabla z$ (soil creep, bioturbation), so $\partial_tz=\kappa_h\nabla^2z+U$ ([[LS12 Hillslope Transport and the Diffusion Equation]]; $\kappa_h\sim1$–$10$ m²/kyr);
-> - **Alluvial river**: $Q_s=-\alpha Q\,\partial_xz$, $\kappa=\alpha Q/\rho_b$ ([[LS22 Floods Planform and River Profiles]] §6).
+> - **Alluvial river**:
 >
-> **Same equation, same units (length²/time), different physics under $D$.** For the random walk the *microscopic* flux is the imbalance of left- and right-steppers, $J=-\frac{\ell^2}{2\tau}\partial_xP$: Fick's law is the random walk's statement about averages.
+>   $$
+>   Q_s=-\alpha Q\,\partial_xz,
+>   $$
+>
+>   $\kappa=\alpha Q/\rho_b$ ([[LS22 Floods Planform and River Profiles]] §6).
+>
+> **Same equation, same units (length²/time), different physics under $D$.** For the random walk the *microscopic* flux is the imbalance of left- and right-steppers,
+>
+> $$
+> J=-\frac{\ell^2}{2\tau}\partial_xP:
+> $$
+>
+> Fick's law is the random walk's statement about averages.
 
 ## 3. Solutions that carry over everywhere
 ### 3.1 The heat kernel
@@ -89,10 +115,14 @@ A unit amount released at $x=0$ at $t=0$ spreads as
 
 $$\boxed{u(x,t)=\frac1{\sqrt{4\pi Dt}}\,e^{-x^2/4Dt}},\qquad\operatorname{Var}=2Dt.$$
 
-This is the **Green's function** of the diffusion equation ([[Impulse Response and Green's Function]]), the Gaussian of the random walk's CLT; any initial profile spreads as the convolution of itself with this kernel ([[Convolution]]). I confirmed it by an explicit finite-difference run ($D=5$, $t=40$): maximum difference $7\times10^{-8}$ from the formula (peak 0.0199), variance 399.99 vs $2Dt=400$.
+This is the **Green's function** of the diffusion equation ([[Impulse Response and Green's Function]]), the Gaussian of the random walk's CLT; any initial profile spreads as the convolution of itself with this kernel ([[Convolution]]).
+
+I confirmed it by an explicit finite-difference run ($D=5$, $t=40$): maximum difference $7\times10^{-8}$ from the formula (peak 0.0199), variance 399.99 vs $2Dt=400$.
 
 ### 3.2 The error-function step
-A step (boundary held at a new value at $t=0$) gives $u=u_0\,\operatorname{erfc}(x/2\sqrt{Dt})$: the base-level fall of LS22, the cooling of a half-space (the age–depth law of the ocean floor, [[LS07 Isostasy]] / [[LS08 Plate Tectonics Strain Stress and Convection]]), the diffusion front of salt into fresh water. **Any such front has a width $\propto\sqrt{Dt}$.**
+A step (boundary held at a new value at $t=0$) gives $u=u_0\,\operatorname{erfc}(x/2\sqrt{Dt})$: the base-level fall of LS22, the cooling of a half-space (the age–depth law of the ocean floor, [[LS07 Isostasy]] / [[LS08 Plate Tectonics Strain Stress and Convection]]), the diffusion front of salt into fresh water.
+
+**Any such front has a width $\propto\sqrt{Dt}$.**
 
 ### 3.3 A sinusoid decays as $e^{-Dk^2t}$
 - Try $u=e^{ikx}f(t)$: $\dot f=-Dk^2f$.
@@ -110,7 +140,9 @@ A step (boundary held at a new value at $t=0$) gives $u=u_0\,\operatorname{erfc}
 >
 > **2.** For rock with $\kappa=10^{-6}$ m²/s $=31.6$ m²/yr: **diurnal 0.17 m, annual 3.2 m, 41-kyr glacial cycle 640 m, 100-kyr cycle 1.0 km**.
 >
-> **3.** At twice $\delta$ the amplitude is $e^{-2}=0.135$ of the surface; at 5 m depth, 20.7 % of the annual amplitude (finite-difference run agrees to four digits). *Consequences:* the temperature at 10 m depth is *constant through the year* (the cellar, the cave); ice-age surface temperature changes reach to $\sim1$–2 km and are measurable in boreholes (the basis of borehole palaeothermometry, [[Climate - Course Map]]); and the *higher the frequency, the shallower the penetration*, $\delta\propto\omega^{-1/2}$.
+> **3.** At twice $\delta$ the amplitude is $e^{-2}=0.135$ of the surface; at 5 m depth, 20.7 % of the annual amplitude (finite-difference run agrees to four digits).
+>
+> *Consequences:* the temperature at 10 m depth is *constant through the year* (the cellar, the cave); ice-age surface temperature changes reach to $\sim1$–2 km and are measurable in boreholes (the basis of borehole palaeothermometry, [[Climate - Course Map]]); and the *higher the frequency, the shallower the penetration*, $\delta\propto\omega^{-1/2}$.
 
 ## 4. How big is diffusion? A table of times
 $t=L^2/2D$ for the 1-D walk:
@@ -190,9 +222,17 @@ $$\frac{\partial\phi}{\partial t}=\frac12\frac{\partial^2}{\partial p^2}\Big[\fr
 
 ## 8. Diffusion raises entropy; the quantum cousin
 > [!derivation] Derivation · 🔵 Extra · beyond: entropy of the spreading kernel
-> **1.** The Shannon (differential) entropy of a Gaussian of variance $\sigma^2$ is $S=\tfrac12\ln(2\pi e\sigma^2)$; with $\sigma^2=2Dt$, $S(t)=\tfrac12\ln(4\pi eDt)$, so $dS/dt=1/2t>0$. **A diffusing distribution always gains entropy, by $\ln2$ nats every time $t$ quadruples** (1.7655, 2.4587, 3.1518 nats at $t=1,4,16$ for $D=1$).
+> **1.** The Shannon (differential) entropy of a Gaussian of variance $\sigma^2$ is $S=\tfrac12\ln(2\pi e\sigma^2)$; with $\sigma^2=2Dt$,
 >
-> **2.** The microscopic dynamics are reversible, yet the *coarse* description is not: this is the statistical meaning of the second law ([[Entropy]], [[Statistical Entropy]], [[TH04 The Second Law Carnot Engines and Entropy]]). Diffusion is the standard example of an irreversible process, and its arrow is the spreading of a probability distribution.
+> $$
+> S(t)=\tfrac12\ln(4\pi eDt),
+> $$
+>
+> so $dS/dt=1/2t>0$. **A diffusing distribution always gains entropy, by $\ln2$ nats every time $t$ quadruples** (1.7655, 2.4587, 3.1518 nats at $t=1,4,16$ for $D=1$).
+>
+> **2.** The microscopic dynamics are reversible, yet the *coarse* description is not: this is the statistical meaning of the second law ([[Entropy]], [[Statistical Entropy]], [[TH04 The Second Law Carnot Engines and Entropy]]).
+>
+> Diffusion is the standard example of an irreversible process, and its arrow is the spreading of a probability distribution.
 
 > [!connection] The same kernel in quantum mechanics
 > - The free-particle Schrödinger equation $i\hbar\partial_t\psi=-\frac{\hbar^2}{2m}\partial_x^2\psi$ is the diffusion equation with an **imaginary** diffusion constant, $D\to i\hbar/2m$.
@@ -254,7 +294,15 @@ $$\frac{\partial\phi}{\partial t}=\frac12\frac{\partial^2}{\partial p^2}\Big[\fr
 
 ## Map of this chapter
 > [!connection] How THX1 connects
-> **Thermodynamics:** [[TH06 From Kinetic Theory to Statistical Mechanics]], [[TH04 The Second Law Carnot Engines and Entropy]], [[Kinetic Theory of Gases]]. **Probability:** [[Central Limit Theorem]], [[Normal Distribution]], [[Binomial Distribution]], [[Random Walk]]. **Landscapes:** [[LS12 Hillslope Transport and the Diffusion Equation]], [[LS22 Floods Planform and River Profiles]], [[LS21 River Hydraulics and Hydraulic Geometry]], [[LS24 Sediment Transport Mechanics]], [[LSX1 Clocks in Rocks]]. **Eco-evo:** [[Genetic Drift and Inbreeding Depression]], [[Wright-Fisher Drift as Diffusion]]. **QM:** [[Free Particle]], [[Gaussian Wave Packet]]. **Foundations:** [[Impulse Response and Green's Function]], [[Fourier Transform]], [[Convolution]], [[Péclet Number]].
+> **Thermodynamics:** [[TH06 From Kinetic Theory to Statistical Mechanics]], [[TH04 The Second Law Carnot Engines and Entropy]], [[Kinetic Theory of Gases]].
+>
+> **Probability:** [[Central Limit Theorem]], [[Normal Distribution]], [[Binomial Distribution]], [[Random Walk]].
+>
+> **Landscapes:** [[LS12 Hillslope Transport and the Diffusion Equation]], [[LS22 Floods Planform and River Profiles]], [[LS21 River Hydraulics and Hydraulic Geometry]], [[LS24 Sediment Transport Mechanics]], [[LSX1 Clocks in Rocks]].
+>
+> **Eco-evo:** [[Genetic Drift and Inbreeding Depression]], [[Wright-Fisher Drift as Diffusion]]. **QM:** [[Free Particle]], [[Gaussian Wave Packet]].
+>
+> **Foundations:** [[Impulse Response and Green's Function]], [[Fourier Transform]], [[Convolution]], [[Péclet Number]].
 > **Concept notes:** [[Random Walk]] · [[Diffusion Equation]] · [[Fick's and Fourier's Laws]] · [[Brownian Motion and the Einstein Relation]] · [[Wright-Fisher Drift as Diffusion]] · [[Péclet Number]].
 
 ## Provenance
@@ -276,21 +324,37 @@ $$\frac{\partial\phi}{\partial t}=\frac12\frac{\partial^2}{\partial p^2}\Big[\fr
 > Particles live on the links of a **triangular lattice**, move with unit speed along the six directions $\mathbf c_i=(\cos\frac{\pi i}3,\sin\frac{\pi i}3)$, $i=1,\dots,6$, and carry **Boolean** occupation numbers $n_i\in\{0,1\}$ (at most one particle per site and direction: an *exclusion* rule). The whole dynamics is
 > $$n_i(\mathbf x+\mathbf c_i,t+1)=n_i(\mathbf x,t)+\Delta_i[\mathbf n(\mathbf x,t)],$$
 > **streaming** (the left side) plus a **collision operator** $\Delta_i\in\{-1,0,+1\}$. The figure of the notes shows the three cases: (a) the **three-body** collision, three particles at $120^\circ$ turn into the other three ($\{i,i+2,i+4\}\to\{i+1,i+3,i+5\}$); (b) the **two-body** head-on collision, two opposite particles turn through $60^\circ$; (c) two particles at $60^\circ$ do **not** collide. The three-body operator is written $\Delta_i^{(3)}=n_{i+1}n_{i+3}n_{i+5}\bar n_i\bar n_{i+2}\bar n_{i+4}-n_in_{i+2}n_{i+4}\bar n_{i+1}\bar n_{i+3}\bar n_{i+5}$ with $\bar n=1-n$ and indices mod $6$, and $\Delta_i=\Delta^{(2)}_i+\Delta^{(3)}_i$ (the notes give only $\Delta^{(3)}$; the sense of rotation in the two-body collision is, in the usual FHP rule, chosen at random, which is what the check below uses).
-> **Conservation.** $\sum_i\Delta_i=0$ (mass) and $\sum_i\mathbf c_i\Delta_i=0$ (momentum). *Check:* of the $2^6=64$ states exactly $5$ are changed by a collision ($2$ three-body, $3$ head-on pairs), and for all $64$ states both sums vanish; on a $64\times64$ periodic lattice with occupation $0.25$ (mass $6044$) the total mass and momentum $(59.0000,-36.3731)$ are exactly the same after $300$ steps.
+> **Conservation.** $\sum_i\Delta_i=0$ (mass) and $\sum_i\mathbf c_i\Delta_i=0$ (momentum).
+>
+> *Check:* of the $2^6=64$ states exactly $5$ are changed by a collision ($2$ three-body, $3$ head-on pairs), and for all $64$ states both sums vanish; on a $64\times64$ periodic lattice with occupation $0.25$ (mass $6044$) the total mass and momentum $(59.0000,-36.3731)$ are exactly the same after $300$ steps.
 
-**From microdynamics to hydrodynamics (the notes' averaging argument).** Sum the microdynamic equation over $i$ and over a region $A$ with boundary $S$: the change of mass inside equals minus the mass flux through $S$, and likewise for each momentum component. Averaging $\langle n_i\rangle$ over scales that vary slowly in space and time, define the mass density $\rho=\sum_i\langle n_i\rangle$ and the momentum density $\rho u_\alpha=\sum_i\langle n_i\rangle c_{i\alpha}$; then
+**From microdynamics to hydrodynamics (the notes' averaging argument).** Sum the microdynamic equation over $i$ and over a region $A$ with boundary $S$: the change of mass inside equals minus the mass flux through $S$, and likewise for each momentum component.
+
+Averaging $\langle n_i\rangle$ over scales that vary slowly in space and time, define the mass density $\rho=\sum_i\langle n_i\rangle$ and the momentum density $\rho u_\alpha=\sum_i\langle n_i\rangle c_{i\alpha}$; then
 $$\partial_t\rho=-\partial_\alpha(\rho u_\alpha),\qquad\partial_t(\rho u_\alpha)=-\partial_\beta\Pi^{(0)}_{\alpha\beta},\qquad\Pi^{(0)}_{\alpha\beta}=\sum_i\langle n_i\rangle c_{i\alpha}c_{i\beta},$$
-the **continuity equation** and the **inviscid momentum balance** with the momentum-flux density tensor $\Pi^{(0)}$ ($\sum_i\langle n_i\rangle c_{i\alpha}$ is the mass flux, $\sum_i\langle n_i\rangle c_{i\alpha}c_{i\beta}$ is the $\alpha$-momentum carried in direction $\beta$). The same steps as for the diffusion equation: a conservation law plus a *closure* (here the momentum flux; there Fick's law). 🔵 *At rest* $\langle n_i\rangle=\rho/6$ and $\sum_ic_{i\alpha}c_{i\beta}=3\delta_{\alpha\beta}$, so $\Pi^{(0)}_{\alpha\beta}=\frac\rho2\delta_{\alpha\beta}$: pressure $p_0=\rho/2$ and sound speed$^2$ $\frac12$ in lattice units ($\rho=0.7$: $p_0=0.350$).
+the **continuity equation** and the **inviscid momentum balance** with the momentum-flux density tensor $\Pi^{(0)}$ ($\sum_i\langle n_i\rangle c_{i\alpha}$ is the mass flux, $\sum_i\langle n_i\rangle c_{i\alpha}c_{i\beta}$ is the $\alpha$-momentum carried in direction $\beta$).
+
+The same steps as for the diffusion equation: a conservation law plus a *closure* (here the momentum flux; there Fick's law). 🔵 *At rest* $\langle n_i\rangle=\rho/6$ and $\sum_ic_{i\alpha}c_{i\beta}=3\delta_{\alpha\beta}$, so $\Pi^{(0)}_{\alpha\beta}=\frac\rho2\delta_{\alpha\beta}$: pressure $p_0=\rho/2$ and sound speed$^2$ $\frac12$ in lattice units ($\rho=0.7$: $p_0=0.350$).
 
 > [!key] Symmetry: why six velocities are enough for a fluid, and four for a random walk
-> A real fluid has $\Pi^{(0)}_{\alpha\beta}=p\,\delta_{\alpha\beta}+\rho u_\alpha u_\beta$. For the lattice gas at small $\mathbf u$ the symmetry expansion gives $\Pi^{(0)}_{\alpha\beta}=p_0(\rho)\delta_{\alpha\beta}+\lambda_{\alpha\beta\gamma\delta}(\rho)u_\gamma u_\delta+O(u^4)$, and the fluid behaves like a real one only if the **fourth-rank tensor** $\sum_ic_{i\alpha}c_{i\beta}c_{i\gamma}c_{i\delta}$ is **isotropic** (invariant under rotations, $=A(\delta_{\alpha\beta}\delta_{\gamma\delta}+\delta_{\alpha\gamma}\delta_{\beta\delta}+\delta_{\alpha\delta}\delta_{\beta\gamma})$). "Surprisingly, six velocities suffice" (the notes compare elasticity: a hexagonally symmetric solid has isotropic elastic constants). For the **random walk** the relevant object is only the **second-rank** tensor $\sum_ic_{i\alpha}c_{i\beta}$ (it relates the flux vector to the concentration gradient), for which a **square** lattice already suffices.
+> A real fluid has $\Pi^{(0)}_{\alpha\beta}=p\,\delta_{\alpha\beta}+\rho u_\alpha u_\beta$.
+>
+> For the lattice gas at small $\mathbf u$ the symmetry expansion gives $\Pi^{(0)}_{\alpha\beta}=p_0(\rho)\delta_{\alpha\beta}+\lambda_{\alpha\beta\gamma\delta}(\rho)u_\gamma u_\delta+O(u^4)$, and the fluid behaves like a real one only if the **fourth-rank tensor** $\sum_ic_{i\alpha}c_{i\beta}c_{i\gamma}c_{i\delta}$ is **isotropic** (invariant under rotations, $=A(\delta_{\alpha\beta}\delta_{\gamma\delta}+\delta_{\alpha\gamma}\delta_{\beta\delta}+\delta_{\alpha\delta}\delta_{\beta\gamma})$). "Surprisingly, six velocities suffice" (the notes compare elasticity: a hexagonally symmetric solid has isotropic elastic constants).
+>
+> For the **random walk** the relevant object is only the **second-rank** tensor $\sum_ic_{i\alpha}c_{i\beta}$ (it relates the flux vector to the concentration gradient), for which a **square** lattice already suffices.
 > - *Check* ($N$ equally spaced unit vectors; the harmonics of $\cos^p(\theta-\varphi_j)$ with $m\le p$ survive the sum only if $N\mid m$): the hexagon has $\sum c_xc_x=3$, $T_{xxxx}=\tfrac94$, $T_{xxyy}=\tfrac34$ and $T=A(\delta\delta+\delta\delta+\delta\delta)$ with $A=\tfrac34$ to $10^{-15}$.
 > - The **square** ($N=4$) has $\sum c_{\alpha}c_{\beta}=2\delta_{\alpha\beta}$ (isotropic at second rank) but $T_{xxxx}=2$, $T_{xxyy}=0$ (isotropy would need $T_{xxxx}=3T_{xxyy}$): **not** isotropic at fourth rank, deviation $0.67$, i.e. the $\cos4\theta$ term of $\sum_i(\mathbf c_i\cdot\mathbf n)^4$ gives a $\pm33\%$ directional modulation.
 > - $N=3,5,6,8$ are isotropic at both ranks, $N=1,2$ at neither; $N=6$ is the smallest set that also contains $\pm\mathbf c$ (needed for head-on collisions).
 > - Tool: [[Interactive Tools]] entry *Is a lattice isotropic?* (`th_lattice_isotropy`).
 
 > [!key] Separation of scales: when is a fluid a continuum?
-> Let $L_{\rm hydro}$ be the smallest length scale of the macroscopic motion and $R_{\rm mfp}$ the **mean free path**. A continuum description (PDEs) needs $L_{\rm hydro}\gg R_{\rm mfp}$. Measure the density over a box of side $R$: if $R\sim R_{\rm mfp}$ the signal is dominated by **statistical fluctuations**; these fall as $1/\sqrt N$ with $N\propto R^d$ molecules in the box; if $R\sim L_{\rm hydro}$ the variation is genuine macroscopic motion (a rising plume). A continuum exists because there is an **intermediate scale** $\ell$ with $R_{\rm mfp}\ll\ell\ll L_{\rm hydro}$ over which fluctuations are small: a **scale gap**. Both the lattice gas and real fluids have one; in many "complex" systems (flow through fractal fractures, ecological interactions) it is not obvious that a gap exists, and the notes suggest concentrating directly on **connectivity and how it varies with scale** (the next topic of that course: river networks, [[LS16 Fluvial Landscapes]]).
+> Let $L_{\rm hydro}$ be the smallest length scale of the macroscopic motion and $R_{\rm mfp}$ the **mean free path**. A continuum description (PDEs) needs $L_{\rm hydro}\gg R_{\rm mfp}$.
+>
+> Measure the density over a box of side $R$: if $R\sim R_{\rm mfp}$ the signal is dominated by **statistical fluctuations**; these fall as $1/\sqrt N$ with $N\propto R^d$ molecules in the box; if $R\sim L_{\rm hydro}$ the variation is genuine macroscopic motion (a rising plume).
+>
+> A continuum exists because there is an **intermediate scale** $\ell$ with $R_{\rm mfp}\ll\ell\ll L_{\rm hydro}$ over which fluctuations are small: a **scale gap**.
+>
+> Both the lattice gas and real fluids have one; in many "complex" systems (flow through fractal fractures, ecological interactions) it is not obvious that a gap exists, and the notes suggest concentrating directly on **connectivity and how it varies with scale** (the next topic of that course: river networks, [[LS16 Fluvial Landscapes]]).
 > - *Numbers:* in the lattice gas (occupation $p=0.25$, $6R^2$ links in an $R\times R$ box) the relative standard deviation of the box mass is $0.707,\ 0.354,\ 0.175,\ 0.087,\ 0.042,\ 0.022$ for $R=1,2,4,8,16,32$, against the theory $\sqrt{(1-p)/(Np)}=0.707,\ 0.354,\ 0.177,\ 0.088,\ 0.044,\ 0.022$.
 > - For **air** at 1 atm and 300 K, $n=P/k_BT=2.45\times10^{25}$ m$^{-3}$, so a cube of side $10$ nm holds $N=24$ molecules (fluctuation $20\%$), $100$ nm: $2.5\times10^4$ ($0.64\%$), $1$ µm: $2.5\times10^7$ ($0.02\%$); with $d=0.37$ nm (recalled) $R_{\rm mfp}=1/(\sqrt2\pi d^2n)=6.7\times10^{-8}$ m, so a $1$ mm flow has $L_{\rm hydro}/R_{\rm mfp}\approx1.5\times10^4$.
 > - Compare the derivation of transport coefficients from the mean free path in [[SM04 Kinetic Theory and the Boltzmann Equation]] and the occupation statistics of [[SM01 Probability Large Numbers and Information]] (law of large numbers: $1/\sqrt N$).

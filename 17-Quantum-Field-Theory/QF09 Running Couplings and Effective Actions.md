@@ -40,7 +40,13 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder chs. 11–13, 18; Schwartz on RG and EFT*
 
-A physical quantity cannot depend on an arbitrary renormalisation scale $\mu$ once its parameters are converted consistently. For renormalised $n$-point functions this produces a Callan–Symanzik equation of the form $(\mu\partial_\mu+\beta_i\partial_{g_i}+n\gamma_\phi)G^{(n)}=0$, with additional mass-running terms if present and $\gamma_\phi$ defined by the field normalisation. The one-loop single-real-scalar result for $\lambda\phi^4/4!$ is $\beta_\lambda=3\lambda^2/(16\pi^2)$ in four dimensions, from the three bubble channels in [[QF08 Loop Corrections and Renormalisation]]. Integrating $d\lambda/\lambda^2=3d\ln\mu/(16\pi^2)$ gives
+A physical quantity cannot depend on an arbitrary renormalisation scale $\mu$ once its parameters are converted consistently.
+
+For renormalised $n$-point functions this produces a Callan–Symanzik equation of the form $(\mu\partial_\mu+\beta_i\partial_{g_i}+n\gamma_\phi)G^{(n)}=0$, with additional mass-running terms if present and $\gamma_\phi$ defined by the field normalisation.
+
+The one-loop single-real-scalar result for $\lambda\phi^4/4!$ is $\beta_\lambda=3\lambda^2/(16\pi^2)$ in four dimensions, from the three bubble channels in [[QF08 Loop Corrections and Renormalisation]].
+
+Integrating $d\lambda/\lambda^2=3d\ln\mu/(16\pi^2)$ gives
 $$
 \lambda(\mu)=\frac{\lambda(\mu_0)}{1-[3\lambda(\mu_0)/(16\pi^2)]\ln(\mu/\mu_0)} .
 $$
@@ -70,7 +76,11 @@ Near the would-be pole the truncated perturbative expression loses reliability.
 ### Compute how two perturbations compete
 
 > [!derivation]+ Read a scaling exponent from the action
-> **1.** For a Gaussian scalar in four dimensions $[\phi]=1$. A mass-squared term has $y=4-2=2$, a quartic is marginal at the classical level, and $\phi^6$ has $y=-2$. To compare descriptions at the same cutoff after coarse graining, write the old coordinate as $x=b x'$ with $b>1$. Preserving the free kinetic term requires $\phi(x)=b^{-1}\phi'(x')$ in four dimensions. For a perturbation $g_n\phi^n$ this gives
+> **1.** For a Gaussian scalar in four dimensions $[\phi]=1$. A mass-squared term has $y=4-2=2$, a quartic is marginal at the classical level, and $\phi^6$ has $y=-2$.
+>
+> To compare descriptions at the same cutoff after coarse graining, write the old coordinate as $x=b x'$ with $b>1$. Preserving the free kinetic term requires $\phi(x)=b^{-1}\phi'(x')$ in four dimensions.
+>
+> For a perturbation $g_n\phi^n$ this gives
 > $$
 > \begin{aligned}
 > d^4x&=b^4 d^4x',\qquad \partial_x\phi=b^{-2}\partial_{x'}\phi',\\
@@ -185,7 +195,11 @@ Near the would-be pole the truncated perturbative expression loses reliability.
 >
 > **2. Count vector modes before removing the regulator.**
 >
-> In $d=4-2\varepsilon$ there are $d-1$ transverse vector eigenmodes contributing the field-dependent Gaussian. A single bosonic log-determinant contributes $m_A^4[-1/\bar\varepsilon+\ln(m_A^2/\mu^2)-3/2]/(64\pi^2)$ before modified minimal subtraction, with $1/\bar\varepsilon=1/\varepsilon-\gamma_E+\ln4\pi$. Multiplying the pole by $3-2\varepsilon$ leaves a finite $+2$ in addition to $3(-3/2)$. This explains the vector constant $-5/6$ after factoring out three. Consequently
+> In $d=4-2\varepsilon$ there are $d-1$ transverse vector eigenmodes contributing the field-dependent Gaussian.
+>
+> A single bosonic log-determinant contributes $m_A^4[-1/\bar\varepsilon+\ln(m_A^2/\mu^2)-3/2]/(64\pi^2)$ before modified minimal subtraction, with $1/\bar\varepsilon=1/\varepsilon-\gamma_E+\ln4\pi$.
+>
+> Multiplying the pole by $3-2\varepsilon$ leaves a finite $+2$ in addition to $3(-3/2)$. This explains the vector constant $-5/6$ after factoring out three. Consequently
 > $$
 > V(\varphi)=\frac{\lambda}{24}\varphi^4+
 > A\varphi^4\!\left[\ln\frac{e^2\varphi^2}{\mu^2}-\frac56\right],
@@ -285,13 +299,50 @@ To isolate the running, take the one-loop spin and graph sum from the weak-curre
 $$
 \gamma_0=\begin{pmatrix}-6/N_c&6\\6&-6/N_c\end{pmatrix}.
 $$
-The common factor six requires the loop integral and its Dirac numerators. Colour alone fixes the ratio $-1/N_c$ within each column. For $N_c=3$, adding and subtracting the coefficient equations gives eigenvalues $4$ and $-8$ for $C_\pm=C_s\pm C_x$. Use $d\alpha_s/d\ln\mu=-\beta_0\alpha_s^2/(2\pi)$ to eliminate $\ln\mu$. Integrating $d\ln C_\pm/d\ln\alpha_s=-\gamma_\pm/(2\beta_0)$ yields
-$$
-C_\pm(\mu)=C_\pm(M)
-\left[\frac{\alpha_s(M)}{\alpha_s(\mu)}\right]^{\gamma_\pm/(2\beta_0)} .
-$$
-- With $C_s(M)=1$, $C_x(M)=0$, both initial eigen-coefficients are one. For a fixed-flavour illustration let $\beta_0=9$ and $\alpha_s(M)/\alpha_s(\mu)=1/2$.
-- One finds $C_+\simeq0.857$, $C_-\simeq1.361$, hence $C_s\simeq1.109$, $C_x\simeq-0.252$. The generated cross term changes a physical amplitude only in combination with matrix elements evaluated at the same $\mu$.
+> [!assumption] Inputs to the scale evolution
+> The common factor six in the displayed matrix comes from the one-loop graphs and their Dirac numerators. The colour identity accounts for the relative coefficient $-1/N_c$. Use $N_c=3$ and stay in an interval of scales with fixed active flavour content. The following steps derive the leading-log solution given that matrix.
+
+> [!derivation]+ Find the combinations that evolve independently
+> **1. Write out the coupled equations.** Put $t=\ln\mu$, $a_s=\alpha_s/(4\pi)$ and use the symmetry of $\gamma_0$. Multiplying the matrix by the coefficient vector gives
+> $$
+> \dot C_s=a_s(-2C_s+6C_x),\qquad
+> \dot C_x=a_s(6C_s-2C_x).
+> $$
+> Each coefficient feeds the other. The columns differ only by interchange of $s$ and $x$, which suggests taking their sum and difference.
+>
+> **2. Change basis.** Set $C_+=C_s+C_x$ and $C_-=C_s-C_x$. Add and subtract the two derivatives *before* factorising:
+> $$
+> \begin{aligned}
+> \dot C_+&=a_s[(-2+6)C_s+(6-2)C_x]=4a_s C_+,\\
+> \dot C_-&=a_s[(-2-6)C_s+(6+2)C_x]=-8a_s C_- .
+> \end{aligned}
+> $$
+> Thus $\gamma_+=4$ and $\gamma_-=-8$. The opposite signs allow one combination to shrink while the other grows.
+>
+> **3. Use the coupling to measure the change of scale.** The same $t$ governs $\dot\alpha_s=-\beta_0\alpha_s^2/(2\pi)$. Divide the logarithmic derivatives while $C_\pm$ is nonzero:
+> $$
+> \begin{aligned}
+> \frac{d\ln|C_\pm|}{dt}&=\gamma_\pm\frac{\alpha_s}{4\pi},&
+> \frac{d\ln\alpha_s}{dt}&=-\frac{\beta_0\alpha_s}{2\pi},\\
+> \frac{d\ln|C_\pm|}{d\ln\alpha_s}
+> &=\frac{\gamma_\pm\alpha_s/(4\pi)}{-\beta_0\alpha_s/(2\pi)}
+> =-\frac{\gamma_\pm}{2\beta_0},\\
+> \ln\left|\frac{C_\pm(\mu)}{C_\pm(M)}\right|
+> &=-\frac{\gamma_\pm}{2\beta_0}\ln\frac{\alpha_s(\mu)}{\alpha_s(M)} .
+> \end{aligned}
+> $$
+> The sign of a nonzero coefficient is preserved by this homogeneous equation. Exponentiating gives $C_\pm(\mu)=C_\pm(M)[\alpha_s(M)/\alpha_s(\mu)]^{\gamma_\pm/(2\beta_0)}$. A zero initial coefficient in this diagonal basis stays zero.
+
+> [!example] Return to the original currents · 🔵 Extra beyond
+> Take $C_s(M)=1$, $C_x(M)=0$, $\beta_0=9$ and an illustrative coupling ratio $1/2$. Then both initial $C_\pm$ equal one. Substitution and inversion of the change of basis give
+> $$
+> \begin{aligned}
+> C_+(\mu)&=2^{-4/18}\simeq0.857,& C_-(\mu)&=2^{8/18}\simeq1.361,\\
+> C_s(\mu)&=\tfrac12(C_++C_-)\simeq1.109,&
+> C_x(\mu)&=\tfrac12(C_+-C_-)\simeq-0.252 .
+> \end{aligned}
+> $$
+> At equal scales the coupling ratio is one, so $C_x$ returns to zero. At different scales this induced coefficient enters a physical amplitude with matrix elements evaluated at the same $\mu$.
 
 > [!intuition] A colourless mediator can leave a coloured bookkeeping problem
 > - The heavy boson is already gone at these energies.
@@ -352,7 +403,13 @@ Integrate out a scalar mediator $X$ of mass $M$ coupled to $J$ as in the chapter
 
 > [!derivation]- Reasoning and checks
 > 1. The two fields each have mass dimension one and the identity has dimension zero. Its coefficient must carry dimension two. Integrating the Green equation over a four-ball fixes the full coefficient to $1/(4\pi^2r^2)$.
-> 2. The derivative of the logarithm contributes $2/\varphi$ and cancels the derivative of the constant term. Thus $V'=4A\varphi^3\ln(\varphi^2/v^2)$. Differentiation again gives $12A\varphi^2\ln(\varphi^2/v^2)+8A\varphi^2$. At $v$ these give zero and $8Av^2$.
+> 2. The derivative of the logarithm contributes $2/\varphi$ and cancels the derivative of the constant term. Thus
+>
+> $$
+> V'=4A\varphi^3\ln(\varphi^2/v^2).
+> $$
+>
+> Differentiation again gives $12A\varphi^2\ln(\varphi^2/v^2)+8A\varphi^2$. At $v$ these give zero and $8Av^2$.
 > 3. The coupling ratio becomes one, so both powers in $C_\pm$ become one for singlet matching. Then $C_s=(1+1)/2=1$ and $C_x=(1-1)/2=0$. Mixing accumulated only across the interval in scale.
 
 ## Provenance

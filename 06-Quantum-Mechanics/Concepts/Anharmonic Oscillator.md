@@ -30,7 +30,9 @@ tags: [subject/qm, type/concept, extra/beyond, src/own-notes, status/draft]
 - $E_1-\tfrac32=0.0037296$ vs $15\lambda/4=0.00375$. $\lambda=0.002$: $0.0014897$ vs $0.0015$.
 
 ## Physics
-A $+\lambda x^4$ **stiffens** the well (spacing grows with $n$); real bonds **soften** (a cubic or Morse term, spacing shrinks) and overtones lie slightly below integer multiples of the fundamental; $\hat x$ then mixes rungs, so $\Delta n=\pm2,\pm3$ appear ([[Selection Rules]]). The virial theorem still holds: $2\langle T\rangle=4\langle V\rangle$ for $V=x^4$ ([[Virial Theorem]]).
+A $+\lambda x^4$ **stiffens** the well (spacing grows with $n$); real bonds **soften** (a cubic or Morse term, spacing shrinks) and overtones lie slightly below integer multiples of the fundamental; $\hat x$ then mixes rungs, so $\Delta n=\pm2,\pm3$ appear ([[Selection Rules]]).
+
+The virial theorem still holds: $2\langle T\rangle=4\langle V\rangle$ for $V=x^4$ ([[Virial Theorem]]).
 
 > [!pitfall] Perturbation theory is asymptotic
 > The series in $\lambda$ does not converge (the $x^4$ coefficients grow factorially); it is useful only for small $\lambda$.

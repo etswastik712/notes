@@ -49,7 +49,11 @@ $$
 
 ### Where spherical symmetry simplifies the field equations
 
-Write a static spherical metric with $ds^2=-e^{2\psi(r)}dt^2+dr^2/(1-2m(r)/r)+r^2d\Omega^2$. The coordinate $r$ measures sphere area, so it cannot be redefined arbitrarily without changing that part of the ansatz. The Einstein equations reduce to $m'(r)=4\pi r^2\epsilon$ and $\psi'=(m+4\pi r^3p)/[r(r-2m)]$ for a static spherical perfect-fluid source. Outside the source both $\epsilon$ and $p$ vanish. Thus $m=M$ and $\psi'=M/[r(r-2M)]=\tfrac12 f'/f$. On the static exterior $f(r)=1-2M/r>0$. Integrate from infinity, where the coordinate clock is chosen to tick at the proper rate:
+Write a static spherical metric with $ds^2=-e^{2\psi(r)}dt^2+dr^2/(1-2m(r)/r)+r^2d\Omega^2$. The coordinate $r$ measures sphere area, so it cannot be redefined arbitrarily without changing that part of the ansatz.
+
+The Einstein equations reduce to $m'(r)=4\pi r^2\epsilon$ and $\psi'=(m+4\pi r^3p)/[r(r-2m)]$ for a static spherical perfect-fluid source. Outside the source both $\epsilon$ and $p$ vanish.
+
+Thus $m=M$ and $\psi'=M/[r(r-2M)]=\tfrac12 f'/f$. On the static exterior $f(r)=1-2M/r>0$. Integrate from infinity, where the coordinate clock is chosen to tick at the proper rate:
 $$
 \begin{aligned}
 f'&=2M/r^2,\qquad \frac{f'}{2f}=\frac{M}{r(r-2M)},\\
@@ -97,7 +101,11 @@ $$
 >
 > **2. Form the independent Ricci components.**
 >
-> Insert the connections in $R_{\mu\nu}=\partial_\rho\Gamma^\rho_{\mu\nu}-\partial_\nu\Gamma^\rho_{\mu\rho}+\Gamma^\rho_{\rho\sigma}\Gamma^\sigma_{\mu\nu}-\Gamma^\rho_{\nu\sigma}\Gamma^\sigma_{\mu\rho}$. For example the $tt$ component starts with $(e^{2(\psi-\lambda)}\psi')'$ and gains $e^{2(\psi-\lambda)}\psi'(\psi'+\lambda'+2/r)-2e^{2(\psi-\lambda)}\psi'^2$ from the products. Collecting terms, set $A=\psi''+\psi'^2-\psi'\lambda'$. The three independent curvatures reduce to
+> Insert the connections in $R_{\mu\nu}=\partial_\rho\Gamma^\rho_{\mu\nu}-\partial_\nu\Gamma^\rho_{\mu\rho}+\Gamma^\rho_{\rho\sigma}\Gamma^\sigma_{\mu\nu}-\Gamma^\rho_{\nu\sigma}\Gamma^\sigma_{\mu\rho}$.
+>
+> For example the $tt$ component starts with $(e^{2(\psi-\lambda)}\psi')'$ and gains $e^{2(\psi-\lambda)}\psi'(\psi'+\lambda'+2/r)-2e^{2(\psi-\lambda)}\psi'^2$ from the products.
+>
+> Collecting terms, set $A=\psi''+\psi'^2-\psi'\lambda'$. The three independent curvatures reduce to
 > $$
 > R_{tt}=e^{2(\psi-\lambda)}(A+2\psi'/r),\quad
 > R_{rr}=-A+2\lambda'/r,\quad
@@ -175,7 +183,9 @@ $$
 
 <span class="scope-extra-book">extra · book</span> *First-order orbital perturbation theory, $G=c=1$*
 
-For a photon write $u=1/r$ and $b=\ell/E$. The radial first integral is $(du/d\phi)^2=b^{-2}-u^2+2Mu^3$. Differentiating and continuing by smoothness through a turning point gives $u''+u=3Mu^2$. At $M=0$ choose $u_0=\sin\phi/b$, the straight line passing the origin at distance $b$. At order $M$, write $u=u_0+\delta u$. The source in the correction equation is $3M(1-\cos2\phi)/(2b^2)$. A particular solution is
+For a photon write $u=1/r$ and $b=\ell/E$. The radial first integral is $(du/d\phi)^2=b^{-2}-u^2+2Mu^3$. Differentiating and continuing by smoothness through a turning point gives $u''+u=3Mu^2$.
+
+At $M=0$ choose $u_0=\sin\phi/b$, the straight line passing the origin at distance $b$. At order $M$, write $u=u_0+\delta u$. The source in the correction equation is $3M(1-\cos2\phi)/(2b^2)$. A particular solution is
 $$
 \delta u=\frac{M}{2b^2}(3+\cos2\phi),
 $$
@@ -295,7 +305,16 @@ flowchart LR
 3. Why can a falling traveller cross $r=2M$ even though Schwarzschild coordinate time diverges?
 
 > [!derivation]- Reasoning and checks
-> 1. The angular momentum formula gives $\ell^2=Mr^2/(r-3M)=16M^2$, positive. The sign of $V''$ follows $r-6M<0$. An exactly circular timelike solution exists there but a small radial perturbation grows.
+> 1. The angular momentum formula gives
+>
+> $$
+> \begin{aligned}
+> \ell^2&=Mr^2/(r-3M)\\
+> &=16M^2
+> \end{aligned},
+> $$
+>
+> positive. The sign of $V''$ follows $r-6M<0$. An exactly circular timelike solution exists there but a small radial perturbation grows.
 > 2. Both asymptotic shifts are proportional to $M/b$. The total $4M/b$ therefore halves. This scaling stops being accurate near the photon orbit.
 > 3. In ingoing coordinates the radial metric is $-f\,dv^2+2\,dv\,dr$ and its two-dimensional determinant is $-1$ even at $f=0$. An ingoing null line has $v$ constant there and timelike paths can pass inward locally. The singular static time describes a clock network that cannot be held static on the horizon.
 

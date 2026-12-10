@@ -98,7 +98,9 @@ flowchart LR
 >
 > **2.** Let $p\in N$, $q=F(p)$, take flat coordinates $(y^i)$ for $D$ on a neighbourhood $U$ of $q$ and a connected coordinate neighbourhood $B$ of $p$ with $F(B)\subseteq U$.
 >
-> **3.** The last $n-k$ components $F^{k+1},\dots,F^n$ take only **countably many** values on $B$, because $F(B)\subseteq H\cap U$ is contained in countably many slices (Prop 19.16, DM16 §4). A continuous function on a connected set with countably many values is constant (intermediate value theorem), so $F(B)$ lies in a **single slice** $S$.
+> **3.** The last $n-k$ components $F^{k+1},\dots,F^n$ take only **countably many** values on $B$, because $F(B)\subseteq H\cap U$ is contained in countably many slices (Prop 19.16, DM16 §4).
+>
+> A continuous function on a connected set with countably many values is constant (intermediate value theorem), so $F(B)$ lies in a **single slice** $S$.
 >
 > **4.** Now $S\cap H$ is open in $H$ and **embedded** in $M$, so by the embedded case $F|_B:B\to S\cap H$ is smooth, hence smooth into $H$. $\square$
 
@@ -127,9 +129,11 @@ flowchart LR
 > | $10^4$ | $1.487\times10^{-4}$ | $1.487$ | 3 |
 > | $10^5$ | $1.494\times10^{-5}$ | $1.494$ | 3 |
 >
-> The crossings never repeat, the gaps shrink like $1/N$ (density) and take **only three values** at each $N$ (an instance of the three-gap theorem, named from memory, observed here). For six random targets on the leaf's circle the worst distance to the leaf (first coordinate fixed) falls from $1.8\times10^{-2}$ ($T=10$) to $4.8\times10^{-6}$ ($T=10^5$).
+> The crossings never repeat, the gaps shrink like $1/N$ (density) and take **only three values** at each $N$ (an instance of the three-gap theorem, named from memory, observed here).
+>
+> For six random targets on the leaf's circle the worst distance to the leaf (first coordinate fixed) falls from $1.8\times10^{-2}$ ($T=10$) to $4.8\times10^{-6}$ ($T=10^5$).
 
-> [!key] Proposition 19.19 (the easy direction; HW10 Q2)
+> [!proposition] Proposition 19.19 (the easy direction; HW10 Q2)
 > - *The tangent spaces to the leaves of a foliation $\mathcal F$ form an involutive distribution.* **Proof.** Around any point take a chart flat for $\mathcal F$.
 > - In it, each leaf meets $U$ in open subsets of slices, so $T_pL=\mathrm{span}(\partial_1,\dots,\partial_k)|_p$ for the leaf $L$ through $p$.
 > - Hence the field of tangent spaces $D_p=T_pL_p$ is locally $\mathrm{span}\{\partial_1,\dots,\partial_k\}$, a smooth distribution with a flat chart around every point.
@@ -163,7 +167,9 @@ So **foliations $\to$ involutive distributions** is easy. The converse needs Fro
 <span class="scope-taught">taught</span> *Source: DG30 (Prop 19.23; left as HW10 Q3)* · <span class="scope-extra-book">extra · book</span> *[[John M. Lee - Introduction to Smooth Manifolds.pdf#page=523|Prop 19.23, p. 505]]*
 
 > [!definition] Definition and Proposition 19.23 (DG30)
-> For a diffeomorphism $\Phi:M\to M$, a distribution $D$ is **$\Phi$-invariant** if $d\Phi_p(D_p)=D_{\Phi(p)}$ for all $p$; a foliation $\mathcal F$ is **$\Phi$-invariant** if $\Phi(L)$ is a leaf for every leaf $L$. **For an involutive $D$ with induced foliation $\mathcal F$: $D$ is $\Phi$-invariant $\iff$ $\mathcal F$ is $\Phi$-invariant.**
+> For a diffeomorphism $\Phi:M\to M$, a distribution $D$ is **$\Phi$-invariant** if $d\Phi_p(D_p)=D_{\Phi(p)}$ for all $p$; a foliation $\mathcal F$ is **$\Phi$-invariant** if $\Phi(L)$ is a leaf for every leaf $L$.
+>
+> **For an involutive $D$ with induced foliation $\mathcal F$: $D$ is $\Phi$-invariant $\iff$ $\mathcal F$ is $\Phi$-invariant.**
 
 > [!proof] Proof · Definition and Proposition 19.23 (DG30)
 > **1.** *Proof (my solution of HW10 Q3).* ($\Rightarrow$) Let $L$ be a leaf. $\Phi(L)$ is a connected immersed submanifold and $T_{\Phi(p)}\Phi(L)=d\Phi_p(T_pL)=d\Phi_p(D_p)=D_{\Phi(p)}$: an **integral manifold**.
@@ -192,7 +198,9 @@ So **foliations $\to$ involutive distributions** is easy. The converse needs Fro
 > *Let $F:M\to N$ be a smooth submersion. The connected components of the nonempty fibres $F^{-1}(q)$ form a foliation of $M$ (of dimension $\dim M-\dim N$).*
 
 > [!proof] Proof · Level sets of a submersion (HW10 Q5)
-> **1.** Each fibre is an embedded submanifold (regular level set theorem), its components are connected embedded submanifolds, they are disjoint and cover $M$. **Flat charts:** by the **rank theorem** ([[DM04 The Tangent Bundle and the Rank Theorem]]) around $p$ there are charts $(U,\varphi)$, $(V,\psi)$ with $\psi\circ F\circ\varphi^{-1}(x^1,\dots,x^n)=(x^1,\dots,x^m)$ ($m=\dim N$); shrink $U$ so $\varphi(U)$ is a cube.
+> **1.** Each fibre is an embedded submanifold (regular level set theorem), its components are connected embedded submanifolds, they are disjoint and cover $M$.
+>
+> **Flat charts:** by the **rank theorem** ([[DM04 The Tangent Bundle and the Rank Theorem]]) around $p$ there are charts $(U,\varphi)$, $(V,\psi)$ with $\psi\circ F\circ\varphi^{-1}(x^1,\dots,x^n)=(x^1,\dots,x^m)$ ($m=\dim N$); shrink $U$ so $\varphi(U)$ is a cube.
 >
 > **2.** Then $F^{-1}(q)\cap U$ is the single slice $\{x^1,\dots,x^m=\psi(q)\}$ (or empty), which is connected and so lies in one component of the fibre: that component meets $U$ in this whole slice and no other component meets $U$.
 >
@@ -220,7 +228,16 @@ So **foliations $\to$ involutive distributions** is easy. The converse needs Fro
 > [!proof] Proof of Theorem 19.25
 > **1.** $\mathrm{Lie}(H)\cong\mathfrak h:=d\iota_e(\mathrm{Lie}(H))\subseteq\mathfrak g$ is a subalgebra; let $D$ be its left-invariant distribution (Lemma 19.24).
 >
-> **2.** For $h\in H$, $T_hH=dL_h(T_eH)=D_h$, so $H$ is an integral manifold of $D$. $\square$
+> **2.** For $h\in H$,
+>
+> $$
+> \begin{aligned}
+> T_hH&=dL_h(T_eH)\\
+> &=D_h
+> \end{aligned},
+> $$
+>
+> so $H$ is an integral manifold of $D$. $\square$
 
 > [!theorem] Theorem 19.26 (DG30; HW10 Q4): the Lie subgroup of a Lie subalgebra
 > *If $\mathfrak h$ is a Lie subalgebra of $\mathfrak g=\mathrm{Lie}(G)$, there is a **unique connected Lie subgroup** $H\le G$ with $\mathrm{Lie}(H)=\mathfrak h$.*
@@ -239,11 +256,22 @@ So **foliations $\to$ involutive distributions** is easy. The converse needs Fro
 ## 7. Properties of $\exp$ used here, and the Closed Subgroup Theorem again
 <span class="scope-taught">taught</span> *Source: DG27, DG28*
 
-The lectures of 26–30 Oct are **consistent with, and add no new content to**, DM14–DM15: Prop 20.10 and Cor 20.11 (**Trotter**, DM14 §3), naturality $\Phi\circ\exp_G=\exp_H\circ\Phi_*$ (DM14, Prop 20.8(g)), and the proof of the **Closed Subgroup Theorem** (DM15 §1: $\mathfrak h=\{X:\exp tX\in H\ \forall t\}$ is a subspace by Trotter; the *Claim* $\exp(U\cap\mathfrak h)=\exp U\cap H$ by the sequence argument with $\Phi(x,y)=\exp x\exp y$ on $\mathfrak h\oplus\mathfrak b$; slice charts by left translation; and the converse via $V^{-1}V\subseteq W$). What DG28 adds is the following use of weak embeddedness.
+The lectures of 26–30 Oct are **consistent with, and add no new content to**, DM14–DM15: Prop 20.10 and Cor 20.11 (**Trotter**, DM14 §3), naturality $\Phi\circ\exp_G=\exp_H\circ\Phi_*$ (DM14, Prop 20.8(g)), and the proof of the **Closed Subgroup Theorem** (DM15 §1: $\mathfrak h=\{X:\exp tX\in H\ \forall t\}$ is a subspace by Trotter; the *Claim* $\exp(U\cap\mathfrak h)=\exp U\cap H$ by the sequence argument with $\Phi(x,y)=\exp x\exp y$ on $\mathfrak h\oplus\mathfrak b$; slice charts by left translation; and the converse via $V^{-1}V\subseteq W$).
+
+What DG28 adds is the following use of weak embeddedness.
 
 > [!proof] Proof · Proposition (DG28): $\mathrm{Lie}(H)=\{X\in\mathfrak g:\exp tX\in H\ \forall t\}$ for a Lie subgroup $H$
 > ($\subseteq$) For $X\in\mathfrak h=\mathrm{Lie}(H)$, $t\mapsto\exp_H(tX)$ is the one-parameter subgroup of $H$ generated by $X$, and its image under the inclusion is $\exp_G(tX)$ (naturality). ($\supseteq$) If $\exp(tX)\in H$ for all $t$, then $\gamma(t)=\exp(tX)$ is a smooth map $\mathbb R\to G$ with image in $H$. **Because $H$ is weakly embedded** (Thm 19.25), $\gamma:\mathbb R\to H$ is smooth; it is a homomorphism, so a one-parameter subgroup of $H$ with $\gamma'(0)=X\in T_eH$. $\square$ (DM15 quoted the same statement as Prop 20.9.)
-> *Example, the dense line:* $H=\{(s,\sqrt2s)\}\subseteq T^2$, $X=(a,b)$. $H+\mathbb Z^2=\{(u,v):v-\sqrt2u\in\mathbb Z+\sqrt2\mathbb Z\}$; $\exp tX\in H$ for all $t$ means $(b-\sqrt2a)t\in\mathbb Z+\sqrt2\mathbb Z$ for all $t$; the set is **countable**, a continuous function of $t$ into it is constant, so $b=\sqrt2a$: $\{X:\exp tX\in H\}=\mathrm{span}(1,\sqrt2)=\mathfrak h$. (Without weak embeddedness this last step of the proof would fail.)
+> *Example, the dense line:* $H=\{(s,\sqrt2s)\}\subseteq T^2$, $X=(a,b)$. $H+\mathbb Z^2=\{(u,v):v-\sqrt2u\in\mathbb Z+\sqrt2\mathbb Z\}$; $\exp tX\in H$ for all $t$ means $(b-\sqrt2a)t\in\mathbb Z+\sqrt2\mathbb Z$ for all $t$; the set is **countable**, a continuous function of $t$ into it is constant, so $b=\sqrt2a$:
+>
+> $$
+> \begin{aligned}
+> \{X:\exp tX\in H\}&=\mathrm{span}(1,\sqrt2)\\
+> &=\mathfrak h
+> \end{aligned}.
+> $$
+>
+> (Without weak embeddedness this last step of the proof would fail.)
 
 ## 8. HW10, solved
 <span class="scope-taught">taught</span> *Source: [[mt3184-differential-geometry-and-lie-groups/2026-11-06-hw10|HW10]]; the solutions are mine (the note records only the problem statements)*

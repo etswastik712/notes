@@ -22,7 +22,9 @@ tags: [subject/eco-evo, type/concept, taught, extra/beyond, src/slides, status/d
 > Fewer small fish means more water fleas, which eat more algae; the water clears.
 
 ## The chain, with a clearance estimate
-Fewer zooplankton-eating (and bottom-feeding) fish $\xrightarrow{-}$ more large zooplankton (*Daphnia*) $\xrightarrow{-}$ less phytoplankton $\xrightarrow{+}$ lower turbidity: sign of the whole chain $(-)(-)(+)=+$ for "fish removal improves transparency". Clearer water then favours plants, which reinforce clarity ([[Shallow Lake Regime Shift]]).
+Fewer zooplankton-eating (and bottom-feeding) fish $\xrightarrow{-}$ more large zooplankton (*Daphnia*) $\xrightarrow{-}$ less phytoplankton $\xrightarrow{+}$ lower turbidity: sign of the whole chain $(-)(-)(+)=+$ for "fish removal improves transparency".
+
+Clearer water then favours plants, which reinforce clarity ([[Shallow Lake Regime Shift]]).
 
 > [!example] How much can grazers clear? (illustrative)
 > - If *Daphnia* occur at 10 per litre and each clears 2 mL of water per hour, the water cleared per day is $10\times2\times24=480$ mL per litre: the grazers filter **about half the lake volume per day**.

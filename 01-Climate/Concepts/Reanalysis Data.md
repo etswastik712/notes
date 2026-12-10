@@ -16,7 +16,9 @@ tags: [subject/climate, type/concept, extra/beyond, src/web, status/draft]
 > 🔵 **extra · beyond:** entire note (the course uses ERA5 maps from Climate Reanalyzer without explaining reanalysis, 21 Oct p4–19).
 
 > [!definition] Definition
-> A **reanalysis** is a long, consistent record of the atmosphere produced by running a *fixed* numerical weather-prediction model and **assimilating** all available observations (surface stations, radiosondes, aircraft, satellites) at each analysis time. It gives gridded $u,v,w,T,q,p,\dots$ everywhere and everywhen, including unobserved places.
+> A **reanalysis** is a long, consistent record of the atmosphere produced by running a *fixed* numerical weather-prediction model and **assimilating** all available observations (surface stations, radiosondes, aircraft, satellites) at each analysis time.
+>
+> It gives gridded $u,v,w,T,q,p,\dots$ everywhere and everywhen, including unobserved places.
 
 > [!intuition] In one picture
 > Observations are GPS fixes along a journey; a weather model is the road map. A reanalysis uses the map to fill in everything between the fixes, so you get a continuous, physically consistent picture of the atmosphere at every place and time.

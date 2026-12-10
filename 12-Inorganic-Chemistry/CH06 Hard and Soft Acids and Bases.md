@@ -93,7 +93,9 @@ Within a column, a *hard base* has a **donor atom of small size, high electroneg
 ## 3. Characteristics and interpretation
 <span class="scope-taught">taught</span> *slides 81–82*
 
-**Hard acids (slide 81):** cations of **small size**; where different oxidation states are possible, the hard acids are cations of the **higher oxidation state**; they possess **fewer valence electrons**. **Soft acids:** cations of **large size**, **zero or low oxidation states**, a **large number of valence electrons**. (Tutorial 3 Q2 adds: hard acids have **high charge and high polarising power**; soft acids are less charged, large and less polarising; hard bases are small, little polarisable, strongly electronegative; soft bases large, highly polarisable, less electronegative.)
+**Hard acids (slide 81):** cations of **small size**; where different oxidation states are possible, the hard acids are cations of the **higher oxidation state**; they possess **fewer valence electrons**.
+
+**Soft acids:** cations of **large size**, **zero or low oxidation states**, a **large number of valence electrons**. (Tutorial 3 Q2 adds: hard acids have **high charge and high polarising power**; soft acids are less charged, large and less polarising; hard bases are small, little polarisable, strongly electronegative; soft bases large, highly polarisable, less electronegative.)
 
 **Interpretation (slide 82).** The bonding in hard acids and bases is **ionic or dipole–dipole**. Soft acids and bases are **more polarisable** and hence more **covalent**. *But* the type of bond formation is only one reason; other contributions to the Gibbs energy of the complex are:
 1. the **rearrangement of the substituents** of the acid and base needed to permit formation of the complex (reorganisation, e.g. the pyramidalisation of $\mathrm{BF_3}$ in [[CH05 Acid Strength Lewis Acidity and Reactions]]);
@@ -120,7 +122,9 @@ Within a column, a *hard base* has a **donor atom of small size, high electroneg
 
 **Frontier orbitals (slide 84).** *Hard acids and bases have comparatively low-energy HOMO levels and high-energy LUMO levels, so a high HOMO–LUMO gap.* In contrast, *soft acids and bases have comparatively high-energy HOMO and low-energy LUMO levels, giving a comparatively small HOMO–LUMO gap.*
 
-**Hard–hard and soft–soft interactions (slide 85).** *Hard–hard interactions are mainly electrostatic*: there is **little covalent stabilisation**, but **much electrostatic stabilisation of the base lone pair by the highly charged acid centre**, drawn as a large gap between the acid LUMO and the base HOMO with *weak* orbital stabilisation but a strong dipolar attraction. *Soft–soft interactions are mainly covalent*: **significant covalent stabilisation** (the HOMO of the base and the LUMO of the acid are close, so mix strongly: a large energy lowering) and **little electrostatic stabilisation of the diffuse base lone pair**.
+**Hard–hard and soft–soft interactions (slide 85).** *Hard–hard interactions are mainly electrostatic*: there is **little covalent stabilisation**, but **much electrostatic stabilisation of the base lone pair by the highly charged acid centre**, drawn as a large gap between the acid LUMO and the base HOMO with *weak* orbital stabilisation but a strong dipolar attraction.
+
+*Soft–soft interactions are mainly covalent*: **significant covalent stabilisation** (the HOMO of the base and the LUMO of the acid are close, so mix strongly: a large energy lowering) and **little electrostatic stabilisation of the diffuse base lone pair**.
 
 **Three theoretical bases (slides 88–89).**
 1. **Electrostatic interactions (Madelung).** Ionic bonds between hard acids and hard bases ($\mathrm{Li^+,K^+,Na^+}$ with $\mathrm{F^-,OH^-}$): the Coulomb attraction, **inversely proportional to the internuclear distance**, quantified by the **Madelung energy**; **smaller ions give a shorter distance and a higher Madelung energy** (hard–hard). Tutorial 3 Q12: *hard–hard interactions are governed by Madelung (electrostatic) energy; soft–soft are stabilised by London dispersion.*
@@ -128,7 +132,9 @@ Within a column, a *hard base* has a **donor atom of small size, high electroneg
 3. **Electronegativity and hardness** — *species with high electronegativity are hard, with low electronegativity soft*: this explains why **$\mathrm{CF_3}$ is considerably harder than $\mathrm{CH_3}$** and **$\mathrm{BF_3}$ harder than $\mathrm{BH_3}$**. And **Pitzer's theory**: London dispersion energies stabilise a bond between **large, more polarisable atoms** and grow with size and polarisability, *which is why soft–soft interactions are more stable than soft–hard.*
 
 > [!connection] The one thread through all three
-> Hard acids and bases are **small and hold their electrons tightly** (high $I$, high $A$-gap, low polarisability): their natural interaction is a Coulomb one. Soft acids and bases are **large and let their electrons go** (low $I$, polarisable): their natural interaction is orbital overlap and dispersion. §6 turns this into numbers.
+> Hard acids and bases are **small and hold their electrons tightly** (high $I$, high $A$-gap, low polarisability): their natural interaction is a Coulomb one.
+>
+> Soft acids and bases are **large and let their electrons go** (low $I$, polarisable): their natural interaction is orbital overlap and dispersion. §6 turns this into numbers.
 
 ## 6. Quantifying hardness
 <span class="scope-extra-beyond">extra · beyond</span> *Pearson 1988; numbers from ionisation energies in `scripts/ch0209_numbers.py`*
@@ -171,7 +177,9 @@ so $\mathrm F^-$ is the hardest and $\mathrm I^-$ the softest halide, the empiri
 > [!derivation] Derivation · Charge transfer and the energy lowering (🔵)
 > **1.** When an acid A and a base B come together electrons flow until their electronegativities (chemical potentials) are equal; to second order
 > $$\Delta N=\frac{\chi_A-\chi_B}{2(\eta_A+\eta_B)},\qquad\Delta E=-\frac{(\chi_A-\chi_B)^2}{4(\eta_A+\eta_B)}.$$
-> For $\mathrm{Ag^+}$ ($\chi=14.5$, $\eta=7.0$ eV): with $\mathrm F$ ($\chi=10.4$, $\eta=7.0$): $\Delta N=0.15$, $\Delta E=-0.30$ eV; with $\mathrm I$ ($\chi=6.8$, $\eta=3.7$): $\Delta N=0.37$, $\Delta E=-1.42$ eV: **the soft–soft pair exchanges more than twice the charge and gains almost five times the stabilisation.** For the hard $\mathrm{Al^{3+}}$ the formula breaks down: a bare 3+ ion has an enormous $\chi$ (74 eV), so it returns a large nominal $\Delta N$ (0.60) and $\Delta E$ (−19 eV, Practice 7). Those numbers are artefacts: the real $\mathrm{Al^{3+}}$–base interaction is dominated by the Coulomb attraction of a small, highly charged ion, which this second-order charge-transfer formula leaves out entirely.
+> For $\mathrm{Ag^+}$ ($\chi=14.5$, $\eta=7.0$ eV): with $\mathrm F$ ($\chi=10.4$, $\eta=7.0$): $\Delta N=0.15$, $\Delta E=-0.30$ eV; with $\mathrm I$ ($\chi=6.8$, $\eta=3.7$): $\Delta N=0.37$, $\Delta E=-1.42$ eV: **the soft–soft pair exchanges more than twice the charge and gains almost five times the stabilisation.** For the hard $\mathrm{Al^{3+}}$ the formula breaks down: a bare 3+ ion has an enormous $\chi$ (74 eV), so it returns a large nominal $\Delta N$ (0.60) and $\Delta E$ (−19 eV, Practice 7).
+>
+> Those numbers are artefacts: the real $\mathrm{Al^{3+}}$–base interaction is dominated by the Coulomb attraction of a small, highly charged ion, which this second-order charge-transfer formula leaves out entirely.
 >
 > **2.** The formula is only meaningful for **comparing partners of one acid** (Ag⁺ with F against Ag⁺ with I, as above). (Even there it is crude: the ions are treated as atoms and solvation is absent.)
 
@@ -184,7 +192,9 @@ so $\mathrm F^-$ is the hardest and $\mathrm I^-$ the softest halide, the empiri
 > | $\mathrm{Ag^+I^-}$ | 3.35 | −415 |
 > | $\mathrm{Mg^{2+}O^{2-}}$ | 2.12 | **−2621** |
 >
-> For hard–hard pairs (LiF, MgO) the Coulomb term alone is 1.5–6 times larger than for the large pairs: **small and highly charged means a big electrostatic stabilisation**. The same Coulomb term for $\mathrm{AgI}$ is *smaller* than for $\mathrm{AgF}$, yet $\mathrm{AgI}$ is by far the less soluble salt: the extra stabilisation of AgI is **covalent/dispersion**, exactly Pitzer's point.
+> For hard–hard pairs (LiF, MgO) the Coulomb term alone is 1.5–6 times larger than for the large pairs: **small and highly charged means a big electrostatic stabilisation**.
+>
+> The same Coulomb term for $\mathrm{AgI}$ is *smaller* than for $\mathrm{AgF}$, yet $\mathrm{AgI}$ is by far the less soluble salt: the extra stabilisation of AgI is **covalent/dispersion**, exactly Pitzer's point.
 
 > [!example] The $\log K_1$ data behind slide 79 (🔵, recalled from standard tables, `[verify]`)
 > $\mathrm{Hg^{2+}}$: F⁻ 1.0, Cl⁻ 6.7, Br⁻ 8.9, I⁻ 12.9 (**up** by 12 log units); $\mathrm{Ag^+}$: −0.4, 3.0, 4.3, 6.6 (up); $\mathrm{Fe^{3+}}$: 6.0, 1.5, 0.6 (**down**). The **soft** acid prefers I⁻ over F⁻ by a factor $10^{12}$; the **hard** acid prefers F⁻ over Br⁻ by $10^{5.4}$.

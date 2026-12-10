@@ -160,7 +160,15 @@ $$P[X_1=a_i]=\sum_jp(a_i,b_j),\qquad P[X_2=b_j]=\sum_ip(a_i,b_j).$$
 The trick: compute $E[X(X-1)]$ (the second **factorial moment**) because $x(x-1)$ cancels against $x!$; then $E[X^2]=E[X(X-1)]+E[X]$.
 
 > [!derivation] Derivation · Binomial$(n,p)$, $q=1-p$
-> $E[X(X-1)]=\sum_{k\ge2}k(k-1)\binom nkp^kq^{n-k}=n(n-1)p^2\sum_{k\ge2}\binom{n-2}{k-2}p^{k-2}q^{n-k}=n(n-1)p^2$, using $k(k-1)\binom nk=n(n-1)\binom{n-2}{k-2}$. Hence $E[X^2]=n(n-1)p^2+np$ and
+> $$
+> \begin{aligned}
+> E[X(X-1)]&=\sum_{k\ge2}k(k-1)\binom nkp^kq^{n-k}\\
+> &=n(n-1)p^2\sum_{k\ge2}\binom{n-2}{k-2}p^{k-2}q^{n-k}\\
+> &=n(n-1)p^2
+> \end{aligned},
+> $$
+>
+> using $k(k-1)\binom nk=n(n-1)\binom{n-2}{k-2}$. Hence $E[X^2]=n(n-1)p^2+np$ and
 > $$
 > \begin{aligned}
 > \mathrm{Var}[X]&=n(n-1)p^2+np-n^2p^2\\
@@ -169,8 +177,26 @@ The trick: compute $E[X(X-1)]$ (the second **factorial moment**) because $x(x-1)
 > $$
 
 > [!derivation] Derivation · Poisson$(\lambda)$
-> $E[X(X-1)]=\sum_{k\ge2}k(k-1)e^{-\lambda}\dfrac{\lambda^k}{k!}=\lambda^2e^{-\lambda}\sum_{k\ge2}\dfrac{\lambda^{k-2}}{(k-2)!}=\lambda^2$. So $E[X^2]=\lambda^2+\lambda$ and $\mathrm{Var}[X]=\lambda$: **mean = variance**.
-> **Recursion** (sheet problem 6): $E[X^n]=\sum_{k\ge1}k^ne^{-\lambda}\tfrac{\lambda^k}{k!}=\lambda\sum_{k\ge1}k^{n-1}e^{-\lambda}\tfrac{\lambda^{k-1}}{(k-1)!}=\lambda E[(X+1)^{n-1}]$. Hence $E[X^2]=\lambda(E[X]+1)=\lambda^2+\lambda$ and
+> $$
+> \begin{aligned}
+> E[X(X-1)]&=\sum_{k\ge2}k(k-1)e^{-\lambda}\dfrac{\lambda^k}{k!}\\
+> &=\lambda^2e^{-\lambda}\sum_{k\ge2}\dfrac{\lambda^{k-2}}{(k-2)!}\\
+> &=\lambda^2
+> \end{aligned}.
+> $$
+>
+> So $E[X^2]=\lambda^2+\lambda$ and $\mathrm{Var}[X]=\lambda$: **mean = variance**.
+> **Recursion** (sheet problem 6):
+>
+> $$
+> \begin{aligned}
+> E[X^n]&=\sum_{k\ge1}k^ne^{-\lambda}\tfrac{\lambda^k}{k!}\\
+> &=\lambda\sum_{k\ge1}k^{n-1}e^{-\lambda}\tfrac{\lambda^{k-1}}{(k-1)!}\\
+> &=\lambda E[(X+1)^{n-1}]
+> \end{aligned}.
+> $$
+>
+> Hence $E[X^2]=\lambda(E[X]+1)=\lambda^2+\lambda$ and
 > $$
 > \begin{aligned}
 > E[X^3]&=\lambda E[(X+1)^2]\\
@@ -181,7 +207,16 @@ The trick: compute $E[X(X-1)]$ (the second **factorial moment**) because $x(x-1)
 > For $\lambda=2$: $E[X^3]=22$ (series check: $22.000$).
 
 > [!derivation] Derivation · Geometric$(p)$
-> $E[X(X-1)]=\sum_{n\ge2}n(n-1)q^{n-1}p=pq\dfrac{d^2}{dq^2}\sum_{n\ge0}q^n=pq\cdot\dfrac2{(1-q)^3}=\dfrac{2q}{p^2}$, so $E[X^2]=\dfrac{2q}{p^2}+\dfrac1p$ and
+> $$
+> \begin{aligned}
+> E[X(X-1)]&=\sum_{n\ge2}n(n-1)q^{n-1}p\\
+> &=pq\dfrac{d^2}{dq^2}\sum_{n\ge0}q^n\\
+> &=pq\cdot\dfrac2{(1-q)^3}\\
+> &=\dfrac{2q}{p^2}
+> \end{aligned},
+> $$
+>
+> so $E[X^2]=\dfrac{2q}{p^2}+\dfrac1p$ and
 > $$
 > \begin{aligned}
 > \mathrm{Var}[X]&=\frac{2q}{p^2}+\frac1p-\frac1{p^2}\\
@@ -238,7 +273,12 @@ Unless $g$ is one-to-one, several $x_i$ map to the same $y$ and their masses add
 > If $X,Y$ are **independent**, then $E[XY]=E[X]E[Y]$, so $\mathrm{Cov}=0$ and the variance of a sum is the sum of the variances. Zero covariance does **not** imply independence (the $X$, $X^2$ example above).
 
 > [!proof] Proof of the formula for two variables
-> $\mathrm{Var}[X+Y]=E[(X+Y)^2]-(E[X]+E[Y])^2=E[X^2]-E[X]^2+E[Y^2]-E[Y]^2+2\big(E[XY]-E[X]E[Y]\big)$.
+> $$
+> \begin{aligned}
+> \mathrm{Var}[X+Y]&=E[(X+Y)^2]-(E[X]+E[Y])^2\\
+> &=E[X^2]-E[X]^2+E[Y^2]-E[Y]^2+2\big(E[XY]-E[X]E[Y]\big)
+> \end{aligned}.
+> $$
 >
 > For independent discrete $X,Y$:
 >

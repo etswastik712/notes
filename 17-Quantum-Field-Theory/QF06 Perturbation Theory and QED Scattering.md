@@ -56,7 +56,13 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 
 ### See a Wick contraction on a small example
 
-For a free scalar Gaussian vacuum, the time-ordered product of four fields has six single contractions and three complete pairings. Its vacuum expectation is exactly $D_{12}D_{34}+D_{13}D_{24}+D_{14}D_{23}$ when $\langle\phi\rangle=0$, where $D_{ij}=\langle0|T\phi(x_i)\phi(x_j)|0\rangle$. At first order in $\lambda\phi^4$, the connected correction to a four-point correlator has every external field paired with one at a common integration point $z$. For the first external field there are four choices at the vertex, then three, then two, then one. With interaction density $-\lambda\phi^4/4!$, their common coefficient is
+For a free scalar Gaussian vacuum, the time-ordered product of four fields has six single contractions and three complete pairings.
+
+Its vacuum expectation is exactly $D_{12}D_{34}+D_{13}D_{24}+D_{14}D_{23}$ when $\langle\phi\rangle=0$, where $D_{ij}=\langle0|T\phi(x_i)\phi(x_j)|0\rangle$.
+
+At first order in $\lambda\phi^4$, the connected correction to a four-point correlator has every external field paired with one at a common integration point $z$.
+
+For the first external field there are four choices at the vertex, then three, then two, then one. With interaction density $-\lambda\phi^4/4!$, their common coefficient is
 $$
 \frac{-i\lambda}{4!}\;(4\cdot3\cdot2\cdot1)=-i\lambda .
 $$
@@ -128,7 +134,7 @@ $$
 > [!derivation] Derivation
 > **1.** For $e^-e^+\to\mu^-\mu^+$ the $s$-channel tree is proportional to $(e^2/s)\bar v_e\gamma^\mu u_e\,\bar u_\mu\gamma_\mu v_\mu$. Summing spins turns each product into a trace.
 >
-> **2.** Use $\operatorname{tr}[\slashed a\gamma^\mu\slashed b\gamma^\nu]=4(a^\mu b^\nu+a^\nu b^\mu-\eta^{\mu\nu}a\cdot b)$ with neglect of both masses at high energy.
+> **2.** Use $\operatorname{tr}[\not{a}\gamma^\mu\not{b}\gamma^\nu]=4(a^\mu b^\nu+a^\nu b^\mu-\eta^{\mu\nu}a\cdot b)$ with neglect of both masses at high energy.
 >
 > Contraction and averaging over four initial spin configurations gives
 >
@@ -209,8 +215,8 @@ $$
 
 ### Audit the spin trace
 
-- Spin sums in [[QF05 Quantising Spinors and Photons]] replace each external pair by $\slashed p$ in the massless limit.
-- The decomposition $\slashed p=p_\alpha\gamma^\alpha$ makes the four-matrix trace reduce to products of dot products.
+- Spin sums in [[QF05 Quantising Spinors and Photons]] replace each external pair by $\not{p}$ in the massless limit.
+- The decomposition $\not{p}=p_\alpha\gamma^\alpha$ makes the four-matrix trace reduce to products of dot products.
 - With $t=-2p_{e^-}\cdot p_{\mu^-}$ and $u=-2p_{e^-}\cdot p_{\mu^+}$, opposite contractions occur twice, giving the combination $t^2+u^2$.
 - Averaging is only over *initial* unknown spins. Final spins that a detector does not distinguish are summed. Integration over azimuth contributes $2\pi$ and $\int_{-1}^1(1+x^2)dx=8/3$.
 - The $1/s$ scaling survives after spin sums and integration as expected when $s$ is the only dimensionful parameter.

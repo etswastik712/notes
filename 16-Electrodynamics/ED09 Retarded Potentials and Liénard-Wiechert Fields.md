@@ -65,7 +65,9 @@ $$\nabla^2\Psi-\frac1{c^2}\frac{\partial^2\Psi}{\partial t^2}=-4\pi f(\mathbf x,
 
 $$G_k^{(\pm)}(R)=\frac{e^{\pm ikR}}{R}\qquad(A+B=1\text{ in general}).$$
 
-With the $e^{-i\omega t}$ convention the first term is a **diverging** spherical wave leaving the origin, the second a **converging** one. Transforming back to time (6.42), for a non-dispersive medium the frequency integral is a delta function and the time-dependent Green functions satisfying $(\nabla^2-c^{-2}\partial_t^2)G=-4\pi\delta(\mathbf x-\mathbf x')\delta(t-t')$ (6.41) are (6.44)
+With the $e^{-i\omega t}$ convention the first term is a **diverging** spherical wave leaving the origin, the second a **converging** one.
+
+Transforming back to time (6.42), for a non-dispersive medium the frequency integral is a delta function and the time-dependent Green functions satisfying $(\nabla^2-c^{-2}\partial_t^2)G=-4\pi\delta(\mathbf x-\mathbf x')\delta(t-t')$ (6.41) are (6.44)
 
 $$G^{(\pm)}(\mathbf x,t;\mathbf x',t')=\frac{\delta\!\left(t'-\left[t\mp\frac{|\mathbf x-\mathbf x'|}{c}\right]\right)}{|\mathbf x-\mathbf x'|}.$$
 
@@ -80,7 +82,9 @@ $$\Psi(\mathbf x,t)=\int\frac{[f(\mathbf x',t')]_{\rm ret}}{|\mathbf x-\mathbf x
 <span class="scope-taught">taught</span>
 
 ### 2.1 The potentials
-The static potentials are $V=\frac1{4\pi\epsilon_0}\int\frac{\rho(\mathbf r')}{\mathfrak r}d\tau'$ and $\mathbf A=\frac{\mu_0}{4\pi}\int\frac{\mathbf J(\mathbf r')}{\mathfrak r}d\tau'$ (Griffiths (10.24), with $\mathfrak r=|\mathbf r-\mathbf r'|$). In the non-static case "electromagnetic news travels at the speed of light", so what matters is the source at the **retarded time** (Griffiths (10.25))
+The static potentials are $V=\frac1{4\pi\epsilon_0}\int\frac{\rho(\mathbf r')}{\mathfrak r}d\tau'$ and $\mathbf A=\frac{\mu_0}{4\pi}\int\frac{\mathbf J(\mathbf r')}{\mathfrak r}d\tau'$ (Griffiths (10.24), with $\mathfrak r=|\mathbf r-\mathbf r'|$).
+
+In the non-static case "electromagnetic news travels at the speed of light", so what matters is the source at the **retarded time** (Griffiths (10.25))
 
 $$t_r\equiv t-\frac{\mathfrak r}c,$$
 
@@ -98,7 +102,13 @@ $$V(\mathbf r,t)=\frac1{4\pi\epsilon_0}\int\frac{\rho(\mathbf r',t_r)}{\mathfrak
 >
 > $$\nabla V=\frac1{4\pi\epsilon_0}\int\left[-\frac{\dot\rho}{c}\frac{\hat{\mathfrak r}}{\mathfrak r}-\rho\frac{\hat{\mathfrak r}}{\mathfrak r^2}\right]d\tau'.$$
 >
-> **2.** Taking the divergence and using $\nabla\cdot(\hat{\mathfrak r}/\mathfrak r)=1/\mathfrak r^2$ and $\nabla\cdot(\hat{\mathfrak r}/\mathfrak r^2)=4\pi\delta^3(\boldsymbol{\mathfrak r})$ gives $\nabla^2V=\frac1{4\pi\epsilon_0}\int\left[\frac1{c^2}\frac{\ddot\rho}{\mathfrak r}-4\pi\rho\,\delta^3(\boldsymbol{\mathfrak r})\right]d\tau'=\frac1{c^2}\frac{\partial^2V}{\partial t^2}-\frac1{\epsilon_0}\rho(\mathbf r,t)$: **the wave equation with its source**. The vector potential works the same way; that they obey the Lorenz condition is Griffiths Problem 10.10.
+> **2.** Taking the divergence and using $\nabla\cdot(\hat{\mathfrak r}/\mathfrak r)=1/\mathfrak r^2$ and $\nabla\cdot(\hat{\mathfrak r}/\mathfrak r^2)=4\pi\delta^3(\boldsymbol{\mathfrak r})$ gives
+>
+> $$
+> \nabla^2V=\frac1{4\pi\epsilon_0}\int\left[\frac1{c^2}\frac{\ddot\rho}{\mathfrak r}-4\pi\rho\,\delta^3(\boldsymbol{\mathfrak r})\right]d\tau'=\frac1{c^2}\frac{\partial^2V}{\partial t^2}-\frac1{\epsilon_0}\rho(\mathbf r,t):
+> $$
+>
+> **the wave equation with its source**. The vector potential works the same way; that they obey the Lorenz condition is Griffiths Problem 10.10.
 
 ### 2.3 Advanced potentials and causality
 - The same proof works for the **advanced potentials** (10.30), with $\rho,\mathbf J$ evaluated at $t_a=t+\mathfrak r/c$ (10.31).
@@ -106,7 +116,9 @@ $$V(\mathbf r,t)=\frac1{4\pi\epsilon_0}\int\frac{\rho(\mathbf r',t_r)}{\mathfrak
 - Because the d'Alembertian involves $\partial_t^2$, the theory itself is time-reversal invariant; **time asymmetry enters when we choose retarded over advanced** (Griffiths footnote 9), reflecting the belief that influences propagate forward.
 
 > [!example] Worked example 1: a current switched on in a long wire (Griffiths Example 10.2; 🔵 checked)
-> A neutral infinite wire along $z$ carries $I(t)=0$ for $t\le0$ and $I_0$ for $t>0$. The scalar potential vanishes and $\mathbf A=\frac{\mu_0}{4\pi}\hat{\mathbf z}\int\frac{I(t_r)}{\mathfrak r}dz$. For $t<s/c$ the news has not reached the point at distance $s$ and $\mathbf A=0$; for $t>s/c$ only the segment $|z|\le\sqrt{(ct)^2-s^2}$ contributes (10.32) and
+> A neutral infinite wire along $z$ carries $I(t)=0$ for $t\le0$ and $I_0$ for $t>0$. The scalar potential vanishes and $\mathbf A=\frac{\mu_0}{4\pi}\hat{\mathbf z}\int\frac{I(t_r)}{\mathfrak r}dz$.
+>
+> For $t<s/c$ the news has not reached the point at distance $s$ and $\mathbf A=0$; for $t>s/c$ only the segment $|z|\le\sqrt{(ct)^2-s^2}$ contributes (10.32) and
 > $$\mathbf A=\frac{\mu_0I_0}{2\pi}\ln\!\left[\frac{ct+\sqrt{(ct)^2-s^2}}{s}\right]\hat{\mathbf z},\quad\mathbf E=-\frac{\partial\mathbf A}{\partial t}=-\frac{\mu_0I_0c}{2\pi\sqrt{(ct)^2-s^2}}\hat{\mathbf z},\quad\mathbf B=\frac{\mu_0I_0}{2\pi s}\frac{ct}{\sqrt{(ct)^2-s^2}}\hat{\boldsymbol\phi}.$$
 > - As $t\to\infty$, $\mathbf E\to0$ and $\mathbf B\to\mu_0I_0/2\pi s$, the static result.
 > - Numerically ($\mu_0=c=I_0=1$, $s=1$, $t=2$, `ed09_numbers.py` §1): the retarded integral by quadrature gives $A=0.20960036$, the closed form $0.20960036$; $E_z=-\partial_tA=-0.09188815$ by finite difference and by the formula; $B=0.18377630$ by both, against the static $0.15915494$, i.e. $B/B_{\rm static}=ct/\sqrt{(ct)^2-s^2}=1.1547$.
@@ -116,7 +128,9 @@ $$V(\mathbf r,t)=\frac1{4\pi\epsilon_0}\int\frac{\rho(\mathbf r',t_r)}{\mathfrak
 <span class="scope-extra-book">extra · book</span>
 
 > [!derivation] Derivation · Jefimenko's equations (Griffiths §10.2.2, Jackson §6.5)
-> **1.** From $\mathbf E=-\nabla V-\partial_t\mathbf A$ and $\mathbf B=\nabla\times\mathbf A$ with (10.26): the integrands depend on $\mathbf r$ through $\mathfrak r$ and through $t_r$, so the derivatives produce **new terms** with time derivatives of the sources. Using $\nabla V$ from (10.29), $\partial\mathbf A/\partial t=\frac{\mu_0}{4\pi}\int\dot{\mathbf J}/\mathfrak r\,d\tau'$ (10.35) and $c^2=1/\mu_0\epsilon_0$ (Griffiths (10.36)),
+> **1.** From $\mathbf E=-\nabla V-\partial_t\mathbf A$ and $\mathbf B=\nabla\times\mathbf A$ with (10.26): the integrands depend on $\mathbf r$ through $\mathfrak r$ and through $t_r$, so the derivatives produce **new terms** with time derivatives of the sources.
+>
+> Using $\nabla V$ from (10.29), $\partial\mathbf A/\partial t=\frac{\mu_0}{4\pi}\int\dot{\mathbf J}/\mathfrak r\,d\tau'$ (10.35) and $c^2=1/\mu_0\epsilon_0$ (Griffiths (10.36)),
 >
 > $$\mathbf E(\mathbf r,t)=\frac1{4\pi\epsilon_0}\int\left[\frac{\rho(\mathbf r',t_r)}{\mathfrak r^2}\hat{\mathfrak r}+\frac{\dot\rho(\mathbf r',t_r)}{c\,\mathfrak r}\hat{\mathfrak r}-\frac{\dot{\mathbf J}(\mathbf r',t_r)}{c^2\mathfrak r}\right]d\tau',$$
 >
@@ -131,12 +145,18 @@ $$V(\mathbf r,t)=\frac1{4\pi\epsilon_0}\int\frac{\rho(\mathbf r',t_r)}{\mathfrak
 > - Jackson also gives the identity $[\partial f/\partial t']_{\rm ret}=\partial_t[f]_{\rm ret}$ (6.57) and specialises to a point charge (6.58)-(6.61), the Heaviside-Feynman expressions.
 > - Griffiths comments that Jefimenko's equations (first stated explicitly by Jefimenko in 1966) are of limited practical use, since it is easier to differentiate the retarded potentials, but they close the theory: the fields are **not** the static formulas with $t\to t_r$; "completely new terms (involving derivatives of $\rho$ and $\mathbf J$) appear".
 >
-> **4.** **The quasi-static approximation (Griffiths Problems 10.13-10.14, stated results).** If $\mathbf J$ is constant in time (so $\rho=\rho(\mathbf r,0)+\dot\rho(\mathbf r,0)t$), Coulomb's law holds with $\rho$ evaluated at the **present** time $t$. If $\mathbf J$ varies slowly enough that $\mathbf J(t_r)\approx\mathbf J(t)+(t_r-t)\dot{\mathbf J}$, a cancellation in (10.38) gives the Biot-Savart law with $\mathbf J$ at the non-retarded time: "the two errors (neglecting retardation and dropping the second term) cancel one another, to first order".
+> **4.** **The quasi-static approximation (Griffiths Problems 10.13-10.14, stated results).** If $\mathbf J$ is constant in time (so $\rho=\rho(\mathbf r,0)+\dot\rho(\mathbf r,0)t$), Coulomb's law holds with $\rho$ evaluated at the **present** time $t$.
+>
+> If $\mathbf J$ varies slowly enough that $\mathbf J(t_r)\approx\mathbf J(t)+(t_r-t)\dot{\mathbf J}$, a cancellation in (10.38) gives the Biot-Savart law with $\mathbf J$ at the non-retarded time: "the two errors (neglecting retardation and dropping the second term) cancel one another, to first order".
 
 > [!example] Worked example 2: how good is quasi-statics? A wire with $I=kt$ (🔵)
-> For $I(t)=kt$ ($t>0$) the retarded integral is $\mathbf A=\frac{\mu_0k}{2\pi}\left[t\ln\frac{ct+\sqrt{(ct)^2-s^2}}{s}-\frac1c\sqrt{(ct)^2-s^2}\right]\hat{\mathbf z}$, and $B=-\partial_sA_z$ simplifies to $B=\dfrac{\mu_0k}{2\pi}\dfrac{\sqrt{(ct)^2-s^2}}{cs}$. The quasi-static Biot-Savart value is $\mu_0I(t)/2\pi s=\mu_0kt/2\pi s$, so
+> For $I(t)=kt$ ($t>0$) the retarded integral is $\mathbf A=\frac{\mu_0k}{2\pi}\left[t\ln\frac{ct+\sqrt{(ct)^2-s^2}}{s}-\frac1c\sqrt{(ct)^2-s^2}\right]\hat{\mathbf z}$, and $B=-\partial_sA_z$ simplifies to $B=\dfrac{\mu_0k}{2\pi}\dfrac{\sqrt{(ct)^2-s^2}}{cs}$.
+>
+> The quasi-static Biot-Savart value is $\mu_0I(t)/2\pi s=\mu_0kt/2\pi s$, so
 > $$\frac{B_{\rm exact}}{B_{\rm quasi-static}}=\sqrt{1-\left(\frac s{ct}\right)^2}.$$
-> Numerically ($s=1$, numerical quadrature and differentiation, `ed09_numbers.py` §6): $ct/s=1.2,\ 2,\ 5,\ 20$ give ratios $0.5527708,\ 0.8660254,\ 0.9797959,\ 0.9987492$, equal to the formula to 7 digits. The error is of **second** order in $s/ct$ ($\approx\tfrac12(s/ct)^2$), consistent with the first-order cancellation quoted above.
+> Numerically ($s=1$, numerical quadrature and differentiation, `ed09_numbers.py` §6): $ct/s=1.2,\ 2,\ 5,\ 20$ give ratios $0.5527708,\ 0.8660254,\ 0.9797959,\ 0.9987492$, equal to the formula to 7 digits.
+>
+> The error is of **second** order in $s/ct$ ($\approx\tfrac12(s/ct)^2$), consistent with the first-order cancellation quoted above.
 
 ## 4. Point charges: the Liénard-Wiechert potentials (Griffiths §10.3.1, Jackson §14.1)
 <span class="scope-taught">taught</span>
@@ -160,7 +180,9 @@ The factor does not depend on the size of the particle, so it applies equally to
 
 $$|\mathbf r-\mathbf w(t_r)|=c\,(t-t_r),\qquad\boldsymbol{\mathfrak r}=\mathbf r-\mathbf w(t_r),$$
 
-and **at most one point of the trajectory is in communication with $\mathbf r$ at any time**: two retarded times $t_1,t_2$ would require $|\mathbf r-\mathbf w(t_i)|=c(t-t_i)$, so $\mathfrak r_1-\mathfrak r_2=c(t_2-t_1)$ and the average speed of the particle toward $\mathbf r$ would be $c$, impossible (Griffiths; his bear who growls twice at the speed of sound is heard in two places, but the observer sees the charge in one). Jackson makes the same point with the light cone: the covariant Green function is non-zero only on the backward light cone of the observation point, and the world line cuts it at two points, one earlier and one later than $x^0$; **only the earlier (retarded) point contributes** (Jackson Fig. 14.1).
+and **at most one point of the trajectory is in communication with $\mathbf r$ at any time**: two retarded times $t_1,t_2$ would require $|\mathbf r-\mathbf w(t_i)|=c(t-t_i)$, so $\mathfrak r_1-\mathfrak r_2=c(t_2-t_1)$ and the average speed of the particle toward $\mathbf r$ would be $c$, impossible (Griffiths; his bear who growls twice at the speed of sound is heard in two places, but the observer sees the charge in one).
+
+Jackson makes the same point with the light cone: the covariant Green function is non-zero only on the backward light cone of the observation point, and the world line cuts it at two points, one earlier and one later than $x^0$; **only the earlier (retarded) point contributes** (Jackson Fig. 14.1).
 
 The result is the **Liénard-Wiechert potentials** (10.46)-(10.47)
 
@@ -177,7 +199,9 @@ identical to the SI result with $e\to q/4\pi\epsilon_0$ and $\mathfrak r\to R$, 
 > [!example] Worked example 3: a charge in uniform motion (Griffiths Example 10.3; 🔵 checked)
 > For $\mathbf w(t)=\mathbf vt$ the retardation condition $|\mathbf r-\mathbf vt_r|=c(t-t_r)$ is a quadratic in $t_r$ with the root (10.48) $t_r=\dfrac{(c^2t-\mathbf r\cdot\mathbf v)-\sqrt{(c^2t-\mathbf r\cdot\mathbf v)^2+(c^2-v^2)(r^2-c^2t^2)}}{c^2-v^2}$ (the minus sign fixed by the limit $v\to0$, $t_r=t-r/c$), and
 > $$V=\frac1{4\pi\epsilon_0}\frac{qc}{\sqrt{(c^2t-\mathbf r\cdot\mathbf v)^2+(c^2-v^2)(r^2-c^2t^2)}},\qquad\mathbf A=\frac{\mathbf v}{c^2}V\quad(10.49,10.50).$$
-> Griffiths' Problem 10.16 states that this equals $V=\frac1{4\pi\epsilon_0}\frac{q}{R\sqrt{1-v^2\sin^2\theta/c^2}}$ (10.51), where $\mathbf R=\mathbf r-\mathbf vt$ is the vector from the **present** position and $\theta$ its angle to $\mathbf v$. Check ($c=1$, $q/4\pi\epsilon_0=1$, $v=0.6$, observer at $(0.7,1.1,0.4)$, $t=2$; `ed09_numbers.py` §2): solving the retardation condition numerically gives $t_r=0.81014319$ and $V=0.94205570$ from (10.46), $0.94205570$ from (10.49) and $0.94205570$ from (10.51).
+> Griffiths' Problem 10.16 states that this equals $V=\frac1{4\pi\epsilon_0}\frac{q}{R\sqrt{1-v^2\sin^2\theta/c^2}}$ (10.51), where $\mathbf R=\mathbf r-\mathbf vt$ is the vector from the **present** position and $\theta$ its angle to $\mathbf v$.
+>
+> Check ($c=1$, $q/4\pi\epsilon_0=1$, $v=0.6$, observer at $(0.7,1.1,0.4)$, $t=2$; `ed09_numbers.py` §2): solving the retardation condition numerically gives $t_r=0.81014319$ and $V=0.94205570$ from (10.46), $0.94205570$ from (10.49) and $0.94205570$ from (10.51).
 
 ## 5. The fields of a moving point charge (Griffiths §10.3.2, Jackson §14.1)
 <span class="scope-taught">taught</span>
@@ -215,7 +239,9 @@ identical to the SI result with $e\to q/4\pi\epsilon_0$ and $\mathfrak r\to R$, 
 > - Jackson notes that for uniform motion the second term of (14.14) is absent and the first must coincide with the Lorentz-transformed Coulomb field of his §11.10; the transformation from present to retarded position is carried out geometrically with Fig. 14.2 ($[(1-\boldsymbol\beta\cdot\hat{\mathbf n})R]^2=r^2-\beta^2R^2\sin^2\theta$ with $b=R\sin\theta$ the impact parameter).
 
 > [!example] Worked example 4: uniform motion, checked two ways (🔵)
-> Using the same numbers as example 3: $\mathbf E$ from the general formula (10.72) with $\mathbf a=0$ at the retarded point equals $(-0.267534,\ 0.588576,\ 0.214028)$, and (10.75) from the present position gives the same vector (difference $3\times10^{-16}$); $\mathbf E\times\mathbf R=0$ to $10^{-16}$. The pancake factors: $v/c=0.5$: $E(0^\circ)/E_{\rm static}=0.7500$, $E(90^\circ)/E_{\rm static}=1.1547$; $v/c=0.9$: $0.1900$ and $2.2942$; $v/c=0.99$: $0.0199$ and $7.0888$ (`ed09_numbers.py` §3; the second equals $\gamma$).
+> Using the same numbers as example 3: $\mathbf E$ from the general formula (10.72) with $\mathbf a=0$ at the retarded point equals $(-0.267534,\ 0.588576,\ 0.214028)$, and (10.75) from the present position gives the same vector (difference $3\times10^{-16}$); $\mathbf E\times\mathbf R=0$ to $10^{-16}$.
+>
+> The pancake factors: $v/c=0.5$: $E(0^\circ)/E_{\rm static}=0.7500$, $E(90^\circ)/E_{\rm static}=1.1547$; $v/c=0.9$: $0.1900$ and $2.2942$; $v/c=0.99$: $0.0199$ and $7.0888$ (`ed09_numbers.py` §3; the second equals $\gamma$).
 
 > [!example] Worked example 5: an accelerated charge: the formulas against the potentials (🔵)
 > - A charge circles with radius $a=1$ and speed $v=0.4c$ ($\omega=0.4$, $c=1$, $q/4\pi\epsilon_0=1$).
@@ -241,7 +267,9 @@ identical to the SI result with $e\to q/4\pi\epsilon_0$ and $\mathfrak r\to R$, 
 *Figure ED9.1. A: the fields at distance $s$ from a long wire in which a current is switched on at $t=0$ (Griffiths Example 10.2): $B$ approaches its static value $\mu_0I_0/2\pi s$ from above and $E$ decays; both are singular at the wavefront $ct=s$. B: $E R^2$ of a uniformly moving charge against the angle $\theta$ from the velocity for $v/c=0,0.5,0.9,0.99$ (units $q/4\pi\epsilon_0$): the field is squeezed into the plane perpendicular to the motion. C: velocity field ($\propto\mathfrak r^{-2}$) and acceleration field ($\propto\mathfrak r^{-1}$) of a charge in circular motion at $v=0.4c$, crossing at $\mathfrak r^*\approx7.8$ orbit radii.*
 
 > [!note] Interactive tool
-> The tool below lets you choose a trajectory, click an observer into the plane, and see the retarded and present positions, the retardation condition solved numerically, and the velocity and acceleration parts of $\mathbf E$ as functions of distance. Arrows over the plane show the whole field; for uniform motion they all point away from the present position.
+> The tool below lets you choose a trajectory, click an observer into the plane, and see the retarded and present positions, the retardation condition solved numerically, and the velocity and acceleration parts of $\mathbf E$ as functions of distance.
+>
+> Arrows over the plane show the whole field; for uniform motion they all point away from the present position.
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: Fields of a moving point charge: the retarded position and the Liénard–Wiechert field

@@ -42,7 +42,9 @@ tags: [subject/classical-mechanics, type/chapter, taught, extra/book, extra/beyo
 > - say why symplectic integrators keep the phase-space flow honest.
 
 > [!intuition] The one-sentence story
-> The Lagrangian says the state is a point $(q,\dot q)$; the Hamiltonian trades velocities for momenta and the dynamics becomes a **flow on phase space** along the level curves of one function $H$: the vector field $(\partial H/\partial p,-\partial H/\partial q)$ is a rotated gradient of $H$, so $H$ is constant along the flow, and every other quantity changes at the rate its **Poisson bracket** with $H$ allows. All the conservation laws are brackets that vanish.
+> The Lagrangian says the state is a point $(q,\dot q)$; the Hamiltonian trades velocities for momenta and the dynamics becomes a **flow on phase space** along the level curves of one function $H$: the vector field $(\partial H/\partial p,-\partial H/\partial q)$ is a rotated gradient of $H$, so $H$ is constant along the flow, and every other quantity changes at the rate its **Poisson bracket** with $H$ allows.
+>
+> All the conservation laws are brackets that vanish.
 
 ```mermaid
 flowchart LR
@@ -76,19 +78,27 @@ whence **Hamilton's equations** (40.4)
 
 $$\dot q_i=\frac{\partial H}{\partial p_i},\qquad\dot p_i=-\frac{\partial H}{\partial q_i}.$$
 
-They are $2s$ first-order equations replacing $s$ second-order ones, and are called **canonical** for their symmetry. The total derivative of $H$ along a solution is (40.5) $dH/dt=\partial H/\partial t$, since the terms $\sum\left(\frac{\partial H}{\partial q}\dot q+\frac{\partial H}{\partial p}\dot p\right)$ cancel by (40.4): if $H$ has no explicit time dependence it is conserved (energy).
+They are $2s$ first-order equations replacing $s$ second-order ones, and are called **canonical** for their symmetry.
+
+The total derivative of $H$ along a solution is (40.5) $dH/dt=\partial H/\partial t$, since the terms $\sum\left(\frac{\partial H}{\partial q}\dot q+\frac{\partial H}{\partial p}\dot p\right)$ cancel by (40.4): if $H$ has no explicit time dependence it is conserved (energy).
 
 **Parameters.** If $L$ and $H$ depend on a parameter $\lambda$, then (40.6) $(\partial H/\partial\lambda)_{p,q}=-(\partial L/\partial\lambda)_{q,\dot q}$ (the suffixes name the variables held fixed); for a small correction $L=L_0+L'$ the addition to $H$ is $H'=-L'$ to first order (40.7); and for time, which is also just a parameter in the transformation, (40.8) $(\partial H/\partial t)_{p,q}=-(\partial L/\partial t)_{q,\dot q}$.
 
 > [!example] Worked example 1: Hamiltonians of a free-standing particle (LL §40 Problem 1)
-> In Cartesian coordinates $H=\dfrac1{2m}(p_x^2+p_y^2+p_z^2)+U(x,y,z)$. In cylindrical coordinates $(r,\varphi,z)$ the momenta are $p_r=m\dot r$, $p_\varphi=mr^2\dot\varphi$, $p_z=m\dot z$ and $H=\dfrac1{2m}\left(p_r^2+\dfrac{p_\varphi^2}{r^2}+p_z^2\right)+U$. In spherical coordinates $(r,\theta,\varphi)$ with $p_r=m\dot r$, $p_\theta=mr^2\dot\theta$, $p_\varphi=mr^2\sin^2\theta\,\dot\varphi$,
+> In Cartesian coordinates $H=\dfrac1{2m}(p_x^2+p_y^2+p_z^2)+U(x,y,z)$.
+>
+> In cylindrical coordinates $(r,\varphi,z)$ the momenta are $p_r=m\dot r$, $p_\varphi=mr^2\dot\varphi$, $p_z=m\dot z$ and $H=\dfrac1{2m}\left(p_r^2+\dfrac{p_\varphi^2}{r^2}+p_z^2\right)+U$.
+>
+> In spherical coordinates $(r,\theta,\varphi)$ with $p_r=m\dot r$, $p_\theta=mr^2\dot\theta$, $p_\varphi=mr^2\sin^2\theta\,\dot\varphi$,
 > $$H=\frac1{2m}\left(p_r^2+\frac{p_\theta^2}{r^2}+\frac{p_\varphi^2}{r^2\sin^2\theta}\right)+U(r,\theta,\varphi).$$
 > (The scan garbles the printed forms of the last two; they are re-derived here from $L=T-U$.) If $U$ is independent of $\varphi$, $p_\varphi$ is conserved because $\partial H/\partial\varphi=0$: **a cyclic coordinate has a constant conjugate momentum** (CM03 in Hamiltonian language).
 
 > [!example] Worked example 2: the Hamiltonian in a rotating frame (LL §40 Problem 2; 🔵 numbers from CM08)
 > From (39.11) $E=\tfrac12mv^2-\tfrac12m(\boldsymbol\Omega\times\mathbf r)^2+U$ and $\mathbf p=m\mathbf v+m\boldsymbol\Omega\times\mathbf r$ (39.10), expressing $\mathbf v$ through $\mathbf p$ gives
 > $$H=\frac{p^2}{2m}-\boldsymbol\Omega\cdot\mathbf r\times\mathbf p+U.$$
-> Check with the numbers of [[CM08 Non-Inertial Frames]] (free particle, $m=1.3$, $\boldsymbol\Omega=(0,0,0.7)$, evaluated at $t=2$ with $\mathbf p=m\mathbf v_0$ expressed in the rotating components): $H=-0.314600$, the value of $E=E_0-\mathbf M\cdot\boldsymbol\Omega$ found there (`cm09_numbers.py` §4). The term $-\boldsymbol\Omega\cdot\mathbf M$ is the "rotation of the frame" in the Hamiltonian.
+> Check with the numbers of [[CM08 Non-Inertial Frames]] (free particle, $m=1.3$, $\boldsymbol\Omega=(0,0,0.7)$, evaluated at $t=2$ with $\mathbf p=m\mathbf v_0$ expressed in the rotating components): $H=-0.314600$, the value of $E=E_0-\mathbf M\cdot\boldsymbol\Omega$ found there (`cm09_numbers.py` §4).
+>
+> The term $-\boldsymbol\Omega\cdot\mathbf M$ is the "rotation of the frame" in the Hamiltonian.
 
 > [!example] Worked example 3: phase portraits (🔵)
 > - $H=p^2/2m+m\omega^2q^2/2$: the level curves are ellipses and the area enclosed by $H=E$ is $2\pi E/\omega$, so the period is
@@ -103,9 +113,13 @@ They are $2s$ first-order equations replacing $s$ second-order ones, and are cal
 > - A libration with amplitude $\theta_0=90^\circ$ has period $4K(\sin45^\circ)=7.4163$ in units of $\sqrt{l/g}$, i.e. $1.1803$ times the small-amplitude value $2\pi$.
 
 > [!example] Worked example 4: the heavy top in canonical variables (🔵 check of CM07)
-> Take the symmetric-top Lagrangian of [[CM07 Rigid Bodies]] §5.2, $L=\tfrac12I'_1(\dot\theta^2+\dot\phi^2\sin^2\theta)+\tfrac12I_3(\dot\psi+\dot\phi\cos\theta)^2-\mu gl\cos\theta$. The momenta are $p_\theta=I'_1\dot\theta$, $p_\psi=I_3(\dot\psi+\dot\phi\cos\theta)$, $p_\phi=(I'_1\sin^2\theta+I_3\cos^2\theta)\dot\phi+I_3\dot\psi\cos\theta$, and the Legendre transform is
+> Take the symmetric-top Lagrangian of [[CM07 Rigid Bodies]] §5.2, $L=\tfrac12I'_1(\dot\theta^2+\dot\phi^2\sin^2\theta)+\tfrac12I_3(\dot\psi+\dot\phi\cos\theta)^2-\mu gl\cos\theta$.
+>
+> The momenta are $p_\theta=I'_1\dot\theta$, $p_\psi=I_3(\dot\psi+\dot\phi\cos\theta)$, $p_\phi=(I'_1\sin^2\theta+I_3\cos^2\theta)\dot\phi+I_3\dot\psi\cos\theta$, and the Legendre transform is
 > $$H=\frac{p_\theta^2}{2I'_1}+\frac{(p_\phi-p_\psi\cos\theta)^2}{2I'_1\sin^2\theta}+\frac{p_\psi^2}{2I_3}+\mu gl\cos\theta.$$
-> With the CM07 numbers ($I'_1=1$, $I_3=0.4$, $\mu gl=1$, $p_\psi=M_3=3.2$, $p_\phi=M_z=3.475$, start at $\theta_0=60^\circ$, $p_\theta=0$) I integrate Hamilton's equations for $\theta,p_\theta$ only (the other two coordinates are cyclic): $\theta$ oscillates between **$9.5319^\circ$ and $60.0000^\circ$**, exactly the turning angles found from $U_{\rm eff}$ in CM07, and $H$ drifts by only $2.4\times10^{-10}$ (`cm09_numbers.py` §3). The reduced "effective" energy is $E'=H-p_\psi^2/2I_3-\mu gl=1.84375$, again CM07's value.
+> With the CM07 numbers ($I'_1=1$, $I_3=0.4$, $\mu gl=1$, $p_\psi=M_3=3.2$, $p_\phi=M_z=3.475$, start at $\theta_0=60^\circ$, $p_\theta=0$) I integrate Hamilton's equations for $\theta,p_\theta$ only (the other two coordinates are cyclic): $\theta$ oscillates between **$9.5319^\circ$ and $60.0000^\circ$**, exactly the turning angles found from $U_{\rm eff}$ in CM07, and $H$ drifts by only $2.4\times10^{-10}$ (`cm09_numbers.py` §3).
+>
+> The reduced "effective" energy is $E'=H-p_\psi^2/2I_3-\mu gl=1.84375$, again CM07's value.
 
 > [!example] Worked example · Why the Legendre transform trades a velocity for a momentum
 > <span class="scope-extra-beyond">extra · beyond</span>
@@ -131,7 +145,9 @@ $$R(q,p,\xi,\dot\xi,t)=p\dot q-L,$$
 - Its differential gives (41.3)-(41.4) $\dot q=\partial R/\partial p$, $\dot p=-\partial R/\partial q$, $\partial L/\partial\xi=-\partial R/\partial\xi$, $\partial L/\partial\dot\xi=-\partial R/\partial\dot\xi$, and the equation for $\xi$ becomes (41.5) $\dfrac d{dt}\dfrac{\partial R}{\partial\dot\xi}=\dfrac{\partial R}{\partial\xi}$.
 - **The Routhian is a Hamiltonian with respect to $q$ and a Lagrangian with respect to $\xi$**; the energy is $E=R-\dot\xi\,\partial R/\partial\dot\xi$ (41.6).
 
-**Use.** If $q$ is cyclic, $R$ does not depend on it, so $p$ is a constant and $\dot p=-\partial R/\partial q$ says nothing new. Replacing $p$ by its constant value in (41.5) gives equations for $\xi$ alone: **the cyclic coordinates are eliminated.** After solving for $\xi(t)$, $q(t)$ follows by direct integration of $\dot q=\partial R(p,\xi,\dot\xi)/\partial p$.
+**Use.** If $q$ is cyclic, $R$ does not depend on it, so $p$ is a constant and $\dot p=-\partial R/\partial q$ says nothing new.
+
+Replacing $p$ by its constant value in (41.5) gives equations for $\xi$ alone: **the cyclic coordinates are eliminated.** After solving for $\xi(t)$, $q(t)$ follows by direct integration of $\dot q=\partial R(p,\xi,\dot\xi)/\partial p$.
 
 **The symmetric top (LL's problem).** For $L=\tfrac12I'_1(\dot\theta^2+\dot\phi^2\sin^2\theta)+\tfrac12I_3(\dot\psi+\dot\phi\cos\theta)^2-U(\phi,\theta)$ eliminate the cyclic $\psi$ with $p_\psi=I_3(\dot\psi+\dot\phi\cos\theta)$, i.e. $\dot\psi=p_\psi/I_3-\dot\phi\cos\theta$:
 
@@ -159,11 +175,15 @@ The first term is constant and may be dropped (LL's remark). With $\phi$ cyclic 
 >
 > **2.** (LL's convention; see the warning at the top: most books have the opposite sign.) A function is an **integral of the motion** if $\partial f/\partial t+[H,f]=0$ (42.3); if it has no explicit time dependence, $[H,f]=0$ (42.4). In particular $\dot q_k=[H,q_k]$ and $\dot p_k=[H,p_k]$.
 >
-> **3.** **Properties** (LL, directly from the definition): $[f,g]=-[g,f]$ (42.6); $[f,c]=0$ for a constant $c$ (42.7); bilinearity (42.8); Leibniz rule $[f_1f_2,g]=f_1[f_2,g]+f_2[f_1,g]$ (42.9); $\partial[f,g]/\partial t=[\partial f/\partial t,g]+[f,\partial g/\partial t]$ (42.10). If one function is a coordinate or momentum the bracket is a derivative: $[f,q_k]=\partial f/\partial p_k$ (42.11) and $[f,p_k]=-\partial f/\partial q_k$ (42.12); in particular the **fundamental brackets** (42.13)
+> **3.** **Properties** (LL, directly from the definition): $[f,g]=-[g,f]$ (42.6); $[f,c]=0$ for a constant $c$ (42.7); bilinearity (42.8); Leibniz rule $[f_1f_2,g]=f_1[f_2,g]+f_2[f_1,g]$ (42.9); $\partial[f,g]/\partial t=[\partial f/\partial t,g]+[f,\partial g/\partial t]$ (42.10).
+>
+> If one function is a coordinate or momentum the bracket is a derivative: $[f,q_k]=\partial f/\partial p_k$ (42.11) and $[f,p_k]=-\partial f/\partial q_k$ (42.12); in particular the **fundamental brackets** (42.13)
 >
 > $$[q_i,q_k]=0,\qquad[p_i,p_k]=0,\qquad[p_i,q_k]=\delta_{ik}.$$
 >
-> **4.** **Jacobi's identity** (42.14): $[f,[g,h]]+[g,[h,f]]+[h,[f,g]]=0$. LL's proof: the left side is a linear homogeneous function of the second derivatives of $f,g,h$; collecting those of $f$, the first bracket has none, and the other two give $D_1D_2-D_2D_1$ with $D_1=[g,\cdot]$ and $D_2=[h,\cdot]$, a first-order differential operator with no second derivatives, so they cancel; the same holds for $g$ and $h$.
+> **4.** **Jacobi's identity** (42.14): $[f,[g,h]]+[g,[h,f]]+[h,[f,g]]=0$.
+>
+> LL's proof: the left side is a linear homogeneous function of the second derivatives of $f,g,h$; collecting those of $f$, the first bracket has none, and the other two give $D_1D_2-D_2D_1$ with $D_1=[g,\cdot]$ and $D_2=[h,\cdot]$, a first-order differential operator with no second derivatives, so they cancel; the same holds for $g$ and $h$.
 >
 > **5.** **Poisson's theorem** (42.15): *if $f$ and $g$ are integrals of the motion, so is $[f,g]$.* For $f,g$ without explicit time dependence, put $h=H$ in Jacobi: $[H,[f,g]]=-[f,[g,H]]-[g,[H,f]]=0$ if $[H,f]=[H,g]=0$.
 >
@@ -178,7 +198,9 @@ The first term is constant and may be dropped (LL's remark). With $\phi$ cyclic 
 > - For a central force, $[H,M_z]=0$ with $H=p^2/2m+U(r)$ ($M_z$ conserved), and Poisson's theorem applied to the integrals $M_x,M_y$ returns $[M_x,M_y]=-M_z$, an integral we already knew (LL's "trivial" case).
 
 > [!example] Worked example 7: Poisson's theorem generates the Runge-Lenz components (🔵)
-> For the Kepler problem ($m=k=1$, $H=p^2/2-1/r$) the vector $\mathbf A=\mathbf p\times\mathbf M-\hat{\mathbf r}$ is an integral (CM04). Taking the integrals $M_z$ and $A_x$ and forming their bracket in LL's convention, symbolic algebra gives $[M_z,A_x]=-A_y$ exactly (`cm09_numbers.py` §6): Poisson's theorem produces the **next component** of the Runge-Lenz vector from the first, the mechanism by which the hidden symmetry of the Kepler problem closes the algebra of angular momentum and $\mathbf A$.
+> For the Kepler problem ($m=k=1$, $H=p^2/2-1/r$) the vector $\mathbf A=\mathbf p\times\mathbf M-\hat{\mathbf r}$ is an integral (CM04).
+>
+> Taking the integrals $M_z$ and $A_x$ and forming their bracket in LL's convention, symbolic algebra gives $[M_z,A_x]=-A_y$ exactly (`cm09_numbers.py` §6): Poisson's theorem produces the **next component** of the Runge-Lenz vector from the first, the mechanism by which the hidden symmetry of the Kepler problem closes the algebra of angular momentum and $\mathbf A$.
 
 ### 3.1 Numerical consequences: why the structure matters (🔵)
 - Hamilton's equations generate a map of phase space with **unit Jacobian**: $\partial\dot q/\partial q+\partial\dot p/\partial p=\partial^2H/\partial q\partial p-\partial^2H/\partial p\partial q=0$, so areas are preserved (Liouville's theorem, CM10).
@@ -282,7 +304,9 @@ flowchart TD
 > [!question]- P8. Routhian of the symmetric top
 > Obtain $R$ after eliminating $\psi$ (LL §41 Problem) and find which terms survive when $\phi$ is also cyclic.
 >
-> **Solution.** $R=\dfrac{p_\psi^2}{2I_3}-p_\psi\dot\phi\cos\theta-\tfrac12I'_1(\dot\theta^2+\dot\phi^2\sin^2\theta)+U$. With $\phi$ cyclic $p_\phi=\partial L/\partial\dot\phi$ is constant; replacing $\dot\phi$ through it leaves a function of $\theta,\dot\theta$ only, $\tfrac12I'_1\dot\theta^2-U_{\rm eff}(\theta)$ up to sign convention and constants (CM07 §5.2).
+> **Solution.** $R=\dfrac{p_\psi^2}{2I_3}-p_\psi\dot\phi\cos\theta-\tfrac12I'_1(\dot\theta^2+\dot\phi^2\sin^2\theta)+U$.
+>
+> With $\phi$ cyclic $p_\phi=\partial L/\partial\dot\phi$ is constant; replacing $\dot\phi$ through it leaves a function of $\theta,\dot\theta$ only, $\tfrac12I'_1\dot\theta^2-U_{\rm eff}(\theta)$ up to sign convention and constants (CM07 §5.2).
 
 > [!question]- P9. A bracket by hand
 > Compute $[x,p^2]$ and $[q^2,p^2]$ in LL's convention for one degree of freedom.

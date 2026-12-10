@@ -72,7 +72,9 @@ flowchart LR
 >
 > **6.** Hence no rational is the least upper bound: **the set has a "hole" at $\sqrt2$.**
 
-The rationals $1,\tfrac32,\tfrac{17}{12},\tfrac{577}{408},\tfrac{665857}{470832},\dots$ ($x\mapsto\frac12(x+\frac2x)$) get arbitrarily close to each other (they are **Cauchy**) but have no limit in $\mathbb Q$ (Figure PA6.1 A): their errors $|x_n-\sqrt2|$ are $4.1\times10^{-1},\,8.6\times10^{-2},\,2.5\times10^{-3},\,2.1\times10^{-6},\,1.6\times10^{-12}$, the error roughly **squaring** each step. The slower rational map $u\mapsto\frac{2u+2}{u+2}$ ($1,\frac43,\frac75,\frac{24}{17},\frac{41}{29},\dots$) gains only a constant factor ($\approx0.17$) per step.
+The rationals $1,\tfrac32,\tfrac{17}{12},\tfrac{577}{408},\tfrac{665857}{470832},\dots$ ($x\mapsto\frac12(x+\frac2x)$) get arbitrarily close to each other (they are **Cauchy**) but have no limit in $\mathbb Q$ (Figure PA6.1 A): their errors $|x_n-\sqrt2|$ are $4.1\times10^{-1},\,8.6\times10^{-2},\,2.5\times10^{-3},\,2.1\times10^{-6},\,1.6\times10^{-12}$, the error roughly **squaring** each step.
+
+The slower rational map $u\mapsto\frac{2u+2}{u+2}$ ($1,\frac43,\frac75,\frac{24}{17},\frac{41}{29},\dots$) gains only a constant factor ($\approx0.17$) per step.
 
 ## 2. Completeness and the construction of $\mathbb R$
 <span class="scope-extra-book">extra · book</span> *AI notes ch. 15.2*
@@ -86,8 +88,14 @@ The rationals $1,\tfrac32,\tfrac{17}{12},\tfrac{577}{408},\tfrac{665857}{470832}
 > - Similarly every non-empty set bounded below has an infimum.
 
 > [!key] Dedekind cuts (the construction)
-> A **cut** is a set $\alpha\subseteq\mathbb Q$ with (i) $\varnothing\ne\alpha\ne\mathbb Q$; (ii) $p\in\alpha,\ q<p\Rightarrow q\in\alpha$; (iii) $\alpha$ has no greatest element. Let $\mathbb R$ be the set of cuts ordered by $\alpha<\beta\iff\alpha\subsetneq\beta$. The rational $q$ is the cut $q^*=\{p:p<q\}$; $\sqrt2$ is the cut $\{p\in\mathbb Q:p\le0\ \text{or}\ p^2<2\}$, which is not of the form $q^*$: it fills the hole of §1.
-> **Completeness of cuts:** if $S$ is a non-empty set of cuts bounded above by a cut $\gamma$, then $\sigma=\bigcup S$ is a cut (it contains each member, is $\subseteq\gamma\ne\mathbb Q$, is closed downward and has no greatest element) and is the least upper bound: any upper bound contains every member of $S$, hence contains $\sigma$. Addition is $\alpha+\beta=\{r+s\}$, zero is $0^*$; multiplication and the field axioms are routine but long (Rudin, Appendix to Ch. 1).
+> A **cut** is a set $\alpha\subseteq\mathbb Q$ with (i) $\varnothing\ne\alpha\ne\mathbb Q$; (ii) $p\in\alpha,\ q<p\Rightarrow q\in\alpha$; (iii) $\alpha$ has no greatest element.
+>
+> Let $\mathbb R$ be the set of cuts ordered by $\alpha<\beta\iff\alpha\subsetneq\beta$.
+>
+> The rational $q$ is the cut $q^*=\{p:p<q\}$; $\sqrt2$ is the cut $\{p\in\mathbb Q:p\le0\ \text{or}\ p^2<2\}$, which is not of the form $q^*$: it fills the hole of §1.
+> **Completeness of cuts:** if $S$ is a non-empty set of cuts bounded above by a cut $\gamma$, then $\sigma=\bigcup S$ is a cut (it contains each member, is $\subseteq\gamma\ne\mathbb Q$, is closed downward and has no greatest element) and is the least upper bound: any upper bound contains every member of $S$, hence contains $\sigma$.
+>
+> Addition is $\alpha+\beta=\{r+s\}$, zero is $0^*$; multiplication and the field axioms are routine but long (Rudin, Appendix to Ch. 1).
 
 ## 3. First consequences of completeness
 <span class="scope-extra-book">extra · book</span> *AI notes ch. 15.3*

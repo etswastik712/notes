@@ -74,7 +74,9 @@ flowchart LR
 1. *Microcanonical:* $\rho=1/\Omega$ on the shell: $S_G=k_B\ln\Omega=S_B(\text{eq})$. *Canonical:* $S_G=k_B\ln Z+\langle E\rangle/T=-\partial F/\partial T=S_{\rm Clausius}$ (SM03 §2.1).
 2. *Coarse-graining.* Partition $\Gamma$ into macro-cells $M$ with probabilities $p_M=\int_M\rho$ and replace $\rho$ by its average in each cell. Then
 $$S_{\rm cg}[\rho]=-k_B\sum_Mp_M\ln\frac{p_M}{|\Gamma_M|}=\underbrace{\sum_Mp_M\,S_B(M)}_{\text{average Boltzmann entropy}}\ +\ \underbrace{\Big(-k_B\sum_Mp_M\ln p_M\Big)}_{\text{uncertainty about which macrostate}},\qquad S_G\le S_{\rm cg},$$
-the inequality because coarse-graining can only lose information (SM01 §7.5; the cat map of SM02 §3.1 shows $S_{\rm cg}$ rising at the Lyapunov rate while $S_G$ is constant). For a system known to be in macrostate $M$, $S_{\rm cg}=S_B(M)$. For large $N$ the second term is $O(\ln N)$ (the distribution of macro-variables is sharp) so **$S_{\rm cg}\approx S_B$ of the typical macrostate**.
+the inequality because coarse-graining can only lose information (SM01 §7.5; the cat map of SM02 §3.1 shows $S_{\rm cg}$ rising at the Lyapunov rate while $S_G$ is constant).
+
+For a system known to be in macrostate $M$, $S_{\rm cg}=S_B(M)$. For large $N$ the second term is $O(\ln N)$ (the distribution of macro-variables is sharp) so **$S_{\rm cg}\approx S_B$ of the typical macrostate**.
 3. *Shannon.* With $k_B=1$ all of the above are Shannon entropies of the corresponding distribution; $S_G$ is the Shannon entropy of the microstate, $S_{\rm cg}$ of the macro-resolved description.
 
 > [!example] Two boxes, $N=100$ molecules (recomputed)
@@ -103,7 +105,9 @@ the inequality because coarse-graining can only lose information (SM01 §7.5; th
 SM02 §7 found $\Delta S_{\rm mix}=-Nk_B\sum x_i\ln x_i$ for different gases, $0$ for identical ones: a *step* function of "different or not". The operational meaning ([[Concepts in Thermal Physics by Stephen J. Blundell, Katherine M. Blundell.pdf#page=166|Blundell §14.6, p. 147]]; Kardar §4.5; Jaynes):
 
 > [!key] Mixing entropy as available work
-> If you possess **semipermeable membranes** (one transparent to A only, one to B only) you can run the mixing *reversibly* and isothermally and extract the work $W_{\rm max}=-\Delta F_{\rm mix}=T\Delta S_{\rm mix}=-Nk_BT\sum_ix_i\ln x_i$. If you cannot tell A from B (no such membrane) there is no way to extract anything, and *for you* the gases are the same gas and $\Delta S=0$.
+> If you possess **semipermeable membranes** (one transparent to A only, one to B only) you can run the mixing *reversibly* and isothermally and extract the work $W_{\rm max}=-\Delta F_{\rm mix}=T\Delta S_{\rm mix}=-Nk_BT\sum_ix_i\ln x_i$.
+>
+> If you cannot tell A from B (no such membrane) there is no way to extract anything, and *for you* the gases are the same gas and $\Delta S=0$.
 
 > [!example] Numbers (recomputed)
 > 1 mol He + 1 mol Ar at 298.15 K: $W_{\rm max}=2RT\ln2=3.44$ kJ. Air ($0.21$ O$_2$, $0.79$ N$_2$), per mole of mixture: $-RT(0.21\ln0.21+0.79\ln0.79)=1.27$ kJ (the minimum energy cost of separating air by an ideal isothermal process; real plants need several times this).
@@ -192,7 +196,9 @@ $$\mathrm dS=4aT^2V\,\mathrm dT+\tfrac43aT^3\,\mathrm dV\ \Longrightarrow\ \boxe
 ### 6.1 The entropy produced in a relaxation
 A system with distribution $p$ over states of energy $E_i$, in contact with a bath at $T$, relaxes to $p_{\rm eq}\propto e^{-\beta E_i}$. The total entropy change (system plus bath) is $\Delta S_{\rm tot}=\Delta S_{\rm sys}-\Delta E_{\rm sys}/T=-\big(F_{\rm eq}-F[p]\big)/T$, and by SM03 §2.2
 $$\boxed{\ \Delta S_{\rm tot}=\frac{F[p]-F_{\rm eq}}{T}=k_B\,D(p\,\|\,p_{\rm eq})\ \ge0\ }\qquad W_{\rm avail}=F[p]-F_{\rm eq}=k_BT\,D(p\|p_{\rm eq}).$$
-**The entropy produced in the approach to equilibrium is the relative entropy to equilibrium; the maximum work that can be extracted from the non-equilibrium state is $k_BT$ times the same quantity** ([[Exergy and Availability]]). This is the thermodynamic meaning of the H-theorem of SM04: $H-H_{\rm eq}=D$ is the *availability* that has not yet been wasted.
+**The entropy produced in the approach to equilibrium is the relative entropy to equilibrium; the maximum work that can be extracted from the non-equilibrium state is $k_BT$ times the same quantity** ([[Exergy and Availability]]).
+
+This is the thermodynamic meaning of the H-theorem of SM04: $H-H_{\rm eq}=D$ is the *availability* that has not yet been wasted.
 
 > [!example] Examples (recomputed)
 > *Szilard:* $p=(1,0)$ against $p_{\rm eq}=(\tfrac12,\tfrac12)$: $D=\ln2$, $W=k_BT\ln2$ ✓. *Gas confined to half the volume* ($N_A$ molecules, 298 K): $D=N_A\ln2$ and $W=RT\ln2=1.72$ kJ: the work of an isothermal expansion. *Heat flow* $Q$ from $T_h$ to $T_c$: $\dot S=\dot Q(1/T_c-1/T_h)$; **Gouy–Stodola:** the work lost is $T_0\dot S$ with $T_0$ the temperature of the coldest reservoir. For $100$ W from $500$ K to $300$ K: $\dot S=0.133$ W K$^{-1}$, lost work $T_0\dot S=40$ W $=$ exactly the Carnot work $100(1-300/500)=40$ W that a reversible engine would have produced.
@@ -208,7 +214,9 @@ $$\boxed{\ \Delta S_{\rm tot}=\frac{F[p]-F_{\rm eq}}{T}=k_B\,D(p\,\|\,p_{\rm eq}
 - *All* the entropy increase we observe is the relaxation of that initial atypicality; "the arrow of time" is the arrow of increasing distance from the Big Bang.
 
 > [!example] Scales (recomputed; the physics is quoted)
-> The observable Universe's photons (CMB at $2.7255$ K, $n_\gamma=4.11\times10^8$ m$^{-3}$, comoving radius $4.4\times10^{26}$ m) carry $S\approx5.3\times10^{89}k_B$. The Bekenstein–Hawking entropy of a black hole, $S=4\pi GM^2k_B/\hbar c$, is $1.05\times10^{77}k_B$ for one solar mass and $1.9\times10^{90}k_B$ for Sgr A* ($4.3\times10^6M_\odot$): **a single supermassive black hole holds several times the entropy of all the photons in the observable Universe** (the supermassive black holes of the Universe reach $\sim10^{104}k_B$, Egan and Lineweaver, recalled). Gravitationally clumped matter has far more entropy than a smooth gas: the early Universe was nearly smooth, i.e. of *low* entropy in the gravitational sector though in thermal equilibrium otherwise, which is the form of the Past Hypothesis (Penrose). Hawking's temperature of a solar-mass black hole is $6.2\times10^{-8}$ K: its heat capacity is negative, as for any self-gravitating system ([[SM07 Equipartition the Virial Theorem and Magnetic Systems]] §4).
+> The observable Universe's photons (CMB at $2.7255$ K, $n_\gamma=4.11\times10^8$ m$^{-3}$, comoving radius $4.4\times10^{26}$ m) carry $S\approx5.3\times10^{89}k_B$.
+>
+> The Bekenstein–Hawking entropy of a black hole, $S=4\pi GM^2k_B/\hbar c$, is $1.05\times10^{77}k_B$ for one solar mass and $1.9\times10^{90}k_B$ for Sgr A* ($4.3\times10^6M_\odot$): **a single supermassive black hole holds several times the entropy of all the photons in the observable Universe** (the supermassive black holes of the Universe reach $\sim10^{104}k_B$, Egan and Lineweaver, recalled). Gravitationally clumped matter has far more entropy than a smooth gas: the early Universe was nearly smooth, i.e. of *low* entropy in the gravitational sector though in thermal equilibrium otherwise, which is the form of the Past Hypothesis (Penrose). Hawking's temperature of a solar-mass black hole is $6.2\times10^{-8}$ K: its heat capacity is negative, as for any self-gravitating system ([[SM07 Equipartition the Virial Theorem and Magnetic Systems]] §4).
 
 > [!pitfall] Six traps
 > 1. **Gibbs entropy is constant** under Hamiltonian flow; it is the *coarse-grained* entropy that grows.

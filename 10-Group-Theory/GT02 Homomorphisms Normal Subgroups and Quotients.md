@@ -54,7 +54,13 @@ flowchart LR
 > - The **kernel** is $\operatorname{Ker}\varphi=\{x:\varphi(x)=1\}$, the **image** $\operatorname{Im}\varphi=\varphi(G)\le H$.
 
 > [!derivation] Derivation · First consequences
-> $\varphi(1)=1$ (from $\varphi(1)=\varphi(1)\varphi(1)$ and cancellation), $\varphi(x^{-1})=\varphi(x)^{-1}$, $\operatorname{Im}\varphi$ and $\operatorname{Ker}\varphi$ are subgroups, and $\varphi$ is injective iff $\operatorname{Ker}\varphi=1$ (if $\varphi(x)=\varphi(y)$ then $\varphi(x^{-1}y)=1$). Moreover $\varphi(x)=\varphi(y)\iff x\operatorname{Ker}\varphi=y\operatorname{Ker}\varphi$: **the fibres of $\varphi$ are the cosets of the kernel** (K–S 1.2.2).
+> $\varphi(1)=1$ (from $\varphi(1)=\varphi(1)\varphi(1)$ and cancellation),
+>
+> $$
+> \varphi(x^{-1})=\varphi(x)^{-1},
+> $$
+>
+> $\operatorname{Im}\varphi$ and $\operatorname{Ker}\varphi$ are subgroups, and $\varphi$ is injective iff $\operatorname{Ker}\varphi=1$ (if $\varphi(x)=\varphi(y)$ then $\varphi(x^{-1}y)=1$). Moreover $\varphi(x)=\varphi(y)\iff x\operatorname{Ker}\varphi=y\operatorname{Ker}\varphi$: **the fibres of $\varphi$ are the cosets of the kernel** (K–S 1.2.2).
 
 **Examples.** $\det:GL_n(F)\to F^\times$ (kernel $SL_n$); the **sign** $S_n\to\{\pm1\}$ (kernel $A_n$, the even permutations); $\exp:(\mathbb R,+)\to(\mathbb R_{>0},\times)$ (an isomorphism); reduction $\mathbb Z\to\mathbb Z/n$ (kernel $n\mathbb Z$); $x\mapsto x^k$ on an Abelian group; $\mathbb Z_6\to\mathbb Z_3$, $x\mapsto x\bmod3$ (kernel $\{0,3\}$).
 
@@ -85,10 +91,49 @@ flowchart LR
 >
 > **2.** This is the fact used in [[GT01 Groups Subgroups and Cosets]] to show $A_4$ has no subgroup of order 6. Example: $A_n\trianglelefteq S_n$.
 
-> [!derivation] Derivation · The isomorphism theorems
-> **Second (1.2.6).** If $U\le G$ and $N\trianglelefteq G$ then $UN\le G$, $U\cap N\trianglelefteq U$, and $UN/N\cong U/(U\cap N)$. *Proof.* Apply the homomorphism theorem to $U\to G/N$, $u\mapsto uN$: image $UN/N$, kernel $U\cap N$. ∎ (Compare the product formula: $|UN|=|U||N|/|U\cap N|$.)
-> **Third (1.2.7).** If $N\le M$ are both normal in $G$ then $M/N\trianglelefteq G/N$ and $(G/N)/(M/N)\cong G/M$. *Proof.* Apply the theorem to $G/N\to G/M$, $xN\mapsto xM$ (well defined as $N\le M$), kernel $M/N$. ∎
-> **Correspondence.** Subgroups of $G/N$ correspond one-to-one to subgroups of $G$ containing $N$, normal ones to normal ones: this is how one reads off the lattice of a quotient.
+> [!theorem] Second isomorphism theorem (1.2.6)
+> Let $U\le G$ and $N\trianglelefteq G$. Then $UN\le G$, $U\cap N\trianglelefteq U$ and $U/(U\cap N)\cong UN/N$.
+
+> [!proof]+ Map the subgroup into the quotient
+> **1. Identify the group on the right.** The quotient map $\pi:G\to G/N$ sends $g$ to $gN$. Its image of $U$ is a subgroup. A point lies over this subgroup exactly when its coset has a representative in $U$:
+> $$
+> g\in\pi^{-1}(\pi(U))\iff gN=uN\ \text{for some }u\in U
+> \iff u^{-1}g\in N\iff g=un\ \text{for some }u\in U,\ n\in N.
+> $$
+> Thus $UN=\pi^{-1}(\pi(U))$ is a subgroup. It contains $N$, which stays normal on restriction from $G$.
+>
+> **2. Restrict the map to $U$.** Set $\phi(u)=uN$. The quotient multiplication gives $\phi(uv)=(uv)N=(uN)(vN)$. For $n\in N$, $(un)N=uN$, so every coset in $UN/N$ occurs as $\phi(u)$. The kernel is
+> $$
+> \ker\phi=\{u\in U:uN=N\}=\{u\in U:u\in N\}=U\cap N .
+> $$
+> A kernel is normal in its domain. Here that domain is $U$.
+>
+> **3. Identify the fibres.** Two elements of $U$ have the same image exactly when they differ by a kernel element:
+> $$
+> \phi(u)=\phi(v)\iff v^{-1}u\in N
+> \iff v^{-1}u\in U\cap N
+> \iff u(U\cap N)=v(U\cap N).
+> $$
+> Consequently $u(U\cap N)\mapsto uN$ is well-defined, injective and onto. It preserves multiplication by step 2. For finite groups its order check gives $|UN|/|N|=|U|/|U\cap N|$, the product formula.
+
+> [!theorem] Third isomorphism theorem (1.2.7)
+> If $N\le M$ and both are normal in $G$, then $M/N$ is normal in $G/N$ and $(G/N)/(M/N)\cong G/M$.
+
+> [!proof]+ Take a second quotient
+> **1. Define the proposed map.** Put $\psi:G/N\to G/M$, $\psi(xN)=xM$. Check independence of the representative before using this as a function:
+> $$
+> xN=yN\Longrightarrow y^{-1}x\in N\subseteq M\Longrightarrow xM=yM .
+> $$
+> **2. Find what survives.** Multiplication gives $\psi((xN)(yN))=xyM=(xM)(yM)$, and every $xM$ has preimage $xN$. The identity of $G/M$ is $M$, hence
+> $$
+> \ker\psi=\{xN:xM=M\}=\{xN:x\in M\}=M/N .
+> $$
+> **3. Apply the first isomorphism theorem.** Dividing the domain by this kernel gives precisely $(G/N)/(M/N)\cong G/M$. In particular $M/N$ is normal since it is a kernel.
+
+> [!corollary] Subgroup correspondence
+> Under $\pi:G\to G/N$, a subgroup $H$ containing $N$ gives the subgroup $\pi(H)=H/N$. Conversely a subgroup $K$ of $G/N$ gives $\pi^{-1}(K)$ containing $N$.
+>
+> Surjectivity gives $\pi(\pi^{-1}(K))=K$, and $N\subseteq H$ ensures $\pi^{-1}(\pi(H))=H$. Conjugation passes through $\pi$, so normal subgroups correspond. This explains how to read the lattice of a quotient.
 
 ## 3. Automorphisms, the centre and inner automorphisms
 *K–S §1.3*
@@ -101,7 +146,9 @@ flowchart LR
 $$\operatorname{Inn}G\;\cong\;G/Z(G).$$
 
 > [!theorem] Theorem (1.3.1). If $G/Z(G)$ is cyclic, then $G$ is Abelian.
-> **1.** *Proof.* Let $G/Z$ be generated by $gZ$. Every element is $g^kz$ ($z\in Z$).
+
+> [!proof]+ Proof
+> **1.** Let $G/Z$ be generated by $gZ$. Every element is $g^kz$ ($z\in Z$).
 >
 > **2.** Then $(g^kz)(g^lz')=g^{k+l}zz'=(g^lz')(g^kz)$ because $z,z'$ are central. ∎ **Consequence:** a non-Abelian group cannot have $G/Z(G)$ of prime order, so $|G/Z|\ge4$; e.g. $|Z(D_4)|=2$ and $D_4/Z\cong V_4$ is the smallest case.
 
@@ -118,7 +165,9 @@ $$\operatorname{Inn}G\;\cong\;G/Z(G).$$
 > - **The cyclic groups of prime order are the only Abelian simple groups** (1.4.6): every subgroup of an Abelian group is normal, so a simple Abelian group has no proper non-trivial subgroups, hence is generated by any non-identity element, and has prime order by the divisor count.
 
 > [!theorem] Theorem (structure of finite Abelian groups, 2.1.3). Every finite Abelian group is a direct product of cyclic groups of prime-power order, uniquely up to order.
-> **1.** *Statement and use.* $\mathbb Z_{12}\cong\mathbb Z_4\times\mathbb Z_3$ and $\mathbb Z_6\cong\mathbb Z_2\times\mathbb Z_3$ (Chinese remainder theorem: $C_m\times C_n\cong C_{mn}$ iff $\gcd(m,n)=1$), but $\mathbb Z_2\times\mathbb Z_2\not\cong\mathbb Z_4$. Abelian groups of order 36: $\mathbb Z_4\times\mathbb Z_9$, $\mathbb Z_2^2\times\mathbb Z_9$, $\mathbb Z_4\times\mathbb Z_3^2$, $\mathbb Z_2^2\times\mathbb Z_3^2$: **4** (partitions of the exponents $2=2$ or $1+1$ for each prime).
+> **1.** *Statement and use.* $\mathbb Z_{12}\cong\mathbb Z_4\times\mathbb Z_3$ and $\mathbb Z_6\cong\mathbb Z_2\times\mathbb Z_3$ (Chinese remainder theorem: $C_m\times C_n\cong C_{mn}$ iff $\gcd(m,n)=1$), but $\mathbb Z_2\times\mathbb Z_2\not\cong\mathbb Z_4$.
+>
+> Abelian groups of order 36: $\mathbb Z_4\times\mathbb Z_9$, $\mathbb Z_2^2\times\mathbb Z_9$, $\mathbb Z_4\times\mathbb Z_3^2$, $\mathbb Z_2^2\times\mathbb Z_3^2$: **4** (partitions of the exponents $2=2$ or $1+1$ for each prime).
 >
 > **2.** The proof in K–S 2.1.1–2.1.3 splits off a cyclic subgroup of maximal order as a direct factor.
 
@@ -181,7 +230,9 @@ $$\operatorname{Inn}G\;\cong\;G/Z(G).$$
 
 ## Map of this chapter
 > [!connection] How GT02 connects
-> **Builds on:** [[GT01 Groups Subgroups and Cosets]] (cosets, Lagrange). **Next:** [[GT05 Actions Conjugation and Sylow Theorems]] (conjugation as an action; the class equation) and [[GT10 Symmetry Representations and Characters]] (a representation is a homomorphism $G\to GL(V)$; characters are functions constant on conjugacy classes).
+> **Builds on:** [[GT01 Groups Subgroups and Cosets]] (cosets, Lagrange).
+>
+> **Next:** [[GT05 Actions Conjugation and Sylow Theorems]] (conjugation as an action; the class equation) and [[GT10 Symmetry Representations and Characters]] (a representation is a homomorphism $G\to GL(V)$; characters are functions constant on conjugacy classes).
 > **Other subjects:** [[Proofs, Analysis and Topology - Course Map]] (well-definedness, equivalence classes), [[Quantum Mechanics - Course Map]] (parity: the quotient and sign homomorphisms).
 > **Concept notes:** [[Homomorphism]] · [[Kernel and Image]] · [[Normal Subgroup]] · [[Quotient Group]] · [[Isomorphism Theorems]] · [[Commutator Subgroup]] · [[Simple Group]] · [[Direct Product of Groups]]
 

@@ -66,7 +66,13 @@ flowchart LR
 > **3.** Then $G^{(i+1)}=(G')^{(i)}\le M^{(i)}$, so $G^{(k+1)}=1$. ∎
 
 > [!proof] Proof of Theorem 1.2
-> - $H\le G\Rightarrow H^{(i)}\le G^{(i)}$. For $N\trianglelefteq G$: $(G/N)^{(i)}=G^{(i)}N/N$. For the extension: if $(G/N)^{(a)}=1$ then $G^{(a)}\le N$, and then $G^{(a+b)}\le N^{(b)}=1$ for $b$ the derived length of $N$. ∎
+> - $H\le G\Rightarrow H^{(i)}\le G^{(i)}$. For $N\trianglelefteq G$:
+>
+>   $$
+>   (G/N)^{(i)}=G^{(i)}N/N.
+>   $$
+>
+>   For the extension: if $(G/N)^{(a)}=1$ then $G^{(a)}\le N$, and then $G^{(a+b)}\le N^{(b)}=1$ for $b$ the derived length of $N$. ∎
 
 > [!example] Which groups are solvable?
 > | Group | derived series (orders) | solvable? |
@@ -81,16 +87,22 @@ flowchart LR
 > - *Deeper theorems (stated):* **Burnside's $p^aq^b$ theorem**: every group of order $p^aq^b$ ($p,q$ primes) is solvable; **Feit–Thompson**: every group of **odd order** is solvable (a proof of about 250 pages).
 
 > [!intuition] Galois and the quintic
-> An equation is solvable by radicals iff its Galois group is solvable. The Galois group of a general polynomial of degree $n$ is $S_n$; $S_n$ is solvable for $n\le4$ (the quadratic, cubic and quartic formulas) and **not** for $n\ge5$ (because $A_n$ is simple non-Abelian; [[GT06 Permutation Groups]]): hence no general formula for the quintic. (Galois theory itself is not in the vault; this is the origin of the word "solvable".)
+> An equation is solvable by radicals iff its Galois group is solvable.
+>
+> The Galois group of a general polynomial of degree $n$ is $S_n$; $S_n$ is solvable for $n\le4$ (the quadratic, cubic and quartic formulas) and **not** for $n\ge5$ (because $A_n$ is simple non-Abelian; [[GT06 Permutation Groups]]): hence no general formula for the quintic. (Galois theory itself is not in the vault; this is the origin of the word "solvable".)
 
 ## 2. Semidirect products
 > [!definition] Definition and recognition
 > Let $N,H$ be groups and $\varphi:H\to\operatorname{Aut}(N)$ a homomorphism. The **semidirect product** $N\rtimes_\varphi H$ is the set $N\times H$ with
 > $$(n_1,h_1)(n_2,h_2)=\big(n_1\,\varphi(h_1)(n_2),\ h_1h_2\big).$$
-> It is a group: the identity is $(1,1)$, the inverse of $(n,h)$ is $(\varphi(h^{-1})(n^{-1}),h^{-1})$, and associativity holds because $\varphi$ is a homomorphism: both bracketings of three elements give $\big(n_1\varphi(h_1)(n_2)\varphi(h_1h_2)(n_3),\,h_1h_2h_3\big)$. $N=\{(n,1)\}$ is a normal subgroup, $H=\{(1,h)\}$ a subgroup with $N\cap H=1$ and $NH=G$, and $(1,h)(n,1)(1,h)^{-1}=(\varphi(h)(n),1)$: **$H$ acts on $N$ by conjugation through $\varphi$.** For $\varphi$ trivial this is the direct product ([[GT03 Cyclic and Abelian Groups and Direct Products]]).
+> It is a group: the identity is $(1,1)$, the inverse of $(n,h)$ is $(\varphi(h^{-1})(n^{-1}),h^{-1})$, and associativity holds because $\varphi$ is a homomorphism: both bracketings of three elements give $\big(n_1\varphi(h_1)(n_2)\varphi(h_1h_2)(n_3),\,h_1h_2h_3\big)$.
+>
+> $N=\{(n,1)\}$ is a normal subgroup, $H=\{(1,h)\}$ a subgroup with $N\cap H=1$ and $NH=G$, and $(1,h)(n,1)(1,h)^{-1}=(\varphi(h)(n),1)$: **$H$ acts on $N$ by conjugation through $\varphi$.** For $\varphi$ trivial this is the direct product ([[GT03 Cyclic and Abelian Groups and Direct Products]]).
 
 > [!theorem] Theorem 2.1 (recognition). If $N\trianglelefteq G$ and $H\le G$ with $NH=G$ and $N\cap H=1$ (a **complement** of $N$), then $G\cong N\rtimes_\varphi H$ with $\varphi(h)(n)=hnh^{-1}$.
-> **1.** *Proof.* Every $g\in G$ is $nh$ in a unique way ($nh=n'h'\Rightarrow n'^{-1}n=h'h^{-1}\in N\cap H=1$).
+
+> [!proof]+ Proof
+> **1.** Every $g\in G$ is $nh$ in a unique way ($nh=n'h'\Rightarrow n'^{-1}n=h'h^{-1}\in N\cap H=1$).
 >
 > **2.** The map $(n,h)\mapsto nh$ is a bijection $N\rtimes_\varphi H\to G$ and $(n_1h_1)(n_2h_2)=n_1(h_1n_2h_1^{-1})h_1h_2=n_1\varphi(h_1)(n_2)\,h_1h_2$, which is the product rule. ∎
 
@@ -136,7 +148,13 @@ flowchart LR
 > - *Therefore $N$ acts regularly on the set $\mathcal C=\mathcal T/{\sim}$ of classes:* given classes $[T],[T']$ there is a unique $n$ with $n^m=d(T',T)$, and then $d(nT,T')=n^md(T,T')=1$, i.e. $[nT]=[T']$ (uniqueness of $n$ from bijectivity of $n\mapsto n^m$), so $|\mathcal C|=|N|$.
 > - Hence $G$ acts transitively on $\mathcal C$ ($N\le G$ already does).
 > - By orbit–stabiliser the stabiliser $H$ of a class has order $|G|/|N|=m$, and $H\cap N=1$ because $N$ acts regularly (a non-trivial $n$ fixes no class).
-> - So $|HN|=|H||N|=|G|$: **$H$ is a complement of $N$**. ∎ *Check (computed, $G=A_4$, $N=V_4$, $m=3$):* the cocycle identity $d(T_1,T_2)d(T_2,T_3)=d(T_1,T_3)$ and $d(T,T)=1$ hold for random transversals; $n\mapsto n^3$ is a bijection of $V_4$; and $A_4$ has $4$ complements to $V_4$ (its four Sylow 3-subgroups), all conjugate.
+> - So
+>
+>   $$
+>   |HN|=|H||N|=|G|:
+>   $$
+>
+>   **$H$ is a complement of $N$**. ∎ *Check (computed, $G=A_4$, $N=V_4$, $m=3$):* the cocycle identity $d(T_1,T_2)d(T_2,T_3)=d(T_1,T_3)$ and $d(T,T)=1$ hold for random transversals; $n\mapsto n^3$ is a bijection of $V_4$; and $A_4$ has $4$ complements to $V_4$ (its four Sylow 3-subgroups), all conjugate.
 
 > [!example] Using Schur–Zassenhaus
 > - $A_4\supseteq V_4$ (indices coprime: $4$ and $3$): complement $C_3$. $S_3\supseteq A_3$ (3 and 2): complement $C_2$.
@@ -149,7 +167,11 @@ flowchart LR
 > - In a nilpotent group **every** subgroup is subnormal (Theorem 1.2(b) of [[GT07 p-Groups and Nilpotent Groups]]: the chain $H<N_G(H)<N_G(N_G(H))<\cdots$ ends at $G$).
 
 > [!theorem] Theorem 4.1 (K–S 1.2.8). If $A,B$ are subnormal in $G$, so is $A\cap B$.
-> **1.** *Proof.* Let $A=A_0\trianglelefteq\cdots\trianglelefteq A_r=G$. Intersecting with $B$ gives $A_i\cap B\trianglelefteq A_{i+1}\cap B$ (a normal subgroup intersected with a subgroup is normal in the intersection), so $A\cap B=A_0\cap B\trianglelefteq A_1\cap B\trianglelefteq\cdots\trianglelefteq A_r\cap B=B$: $A\cap B$ is subnormal in $B$.
+
+> [!proof]+ Proof
+> **1.** Let $A=A_0\trianglelefteq\cdots\trianglelefteq A_r=G$.
+>
+> Intersecting with $B$ gives $A_i\cap B\trianglelefteq A_{i+1}\cap B$ (a normal subgroup intersected with a subgroup is normal in the intersection), so $A\cap B=A_0\cap B\trianglelefteq A_1\cap B\trianglelefteq\cdots\trianglelefteq A_r\cap B=B$: $A\cap B$ is subnormal in $B$.
 >
 > **2.** Since $B$ is subnormal in $G$, concatenating the two chains shows $A\cap B$ is subnormal in $G$. ∎ **Wielandt's theorem** (stated, K–S §6.7): the subgroup generated by two subnormal subgroups is again subnormal.
 

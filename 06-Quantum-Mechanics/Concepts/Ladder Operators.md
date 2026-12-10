@@ -37,7 +37,9 @@ $\hat a^\dagger=\hat a_-^{\,\dagger}$ gives $\|\hat a\psi\|^2=\langle\psi|\hat a
 - In $\xi$-space $\hat a_\pm=\frac1{\sqrt2}(\xi\mp\partial_\xi)$, and these act on $H_n e^{-\xi^2/2}$ as $H_n\to H_{n+1}$ (raising) and $H_n\to2nH_{n-1}$ (lowering) ([[Hermite Generating Function and Recurrences]]).
 
 ## Where they appear again
-In momentum space they are $\pm i\times$ the same operators ([[Fourier Invariance of Hermite Functions]]); in the Heisenberg picture $\hat a(t)=\hat ae^{-i\omega t}$ ([[Heisenberg Picture]]); their eigenstates are the **coherent states** ([[Coherent State]]); the algebra $[\hat a,\hat a^\dagger]=1$ is the **Heisenberg algebra** that reappears for every field mode and, in a different guise, in angular momentum (not in the folder). Matrix elements: [[Matrix Elements of Position and Momentum]]; basis: [[Number Basis]]; ordering rules: [[Normal Ordering]].
+In momentum space they are $\pm i\times$ the same operators ([[Fourier Invariance of Hermite Functions]]); in the Heisenberg picture $\hat a(t)=\hat ae^{-i\omega t}$ ([[Heisenberg Picture]]); their eigenstates are the **coherent states** ([[Coherent State]]); the algebra $[\hat a,\hat a^\dagger]=1$ is the **Heisenberg algebra** that reappears for every field mode and, in a different guise, in angular momentum (not in the folder).
+
+Matrix elements: [[Matrix Elements of Position and Momentum]]; basis: [[Number Basis]]; ordering rules: [[Normal Ordering]].
 
 > [!pitfall] Not observables, and a sign convention
 > - $\hat a_\pm$ are **not** Hermitian ($\hat a_\pm^\dagger=\hat a_\mp$), so they are not measured. The lecture's page 9 writes $\hat a_+$ with the sign of $\hat a_-$ (a slip, flagged in [[QM05 The Harmonic Oscillator]] §5).

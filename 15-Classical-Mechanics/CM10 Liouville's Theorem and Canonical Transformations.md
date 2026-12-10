@@ -40,7 +40,9 @@ tags: [subject/classical-mechanics, type/chapter, taught, extra/book, extra/beyo
 > - recognise that in Hamiltonian mechanics the distinction between "coordinates" and "momenta" is largely a matter of naming.
 
 > [!intuition] The one-sentence story
-> In the Lagrangian picture you may relabel the coordinates $q\to Q(q,t)$ freely; in the Hamiltonian picture you may mix **coordinates and momenta together**, as long as the new variables still obey Hamilton's equations for some $H'$. Those maps are exactly the ones that preserve areas in phase space (they are the "rotations" of the symplectic plane), and since time evolution is itself such a map, a cloud of states flows through phase space like an incompressible fluid: this is Liouville's theorem, the starting point of statistical mechanics.
+> In the Lagrangian picture you may relabel the coordinates $q\to Q(q,t)$ freely; in the Hamiltonian picture you may mix **coordinates and momenta together**, as long as the new variables still obey Hamilton's equations for some $H'$.
+>
+> Those maps are exactly the ones that preserve areas in phase space (they are the "rotations" of the symplectic plane), and since time evolution is itself such a map, a cloud of states flows through phase space like an incompressible fluid: this is Liouville's theorem, the starting point of statistical mechanics.
 
 ```mermaid
 flowchart LR
@@ -128,7 +130,9 @@ $$[Q_i,Q_k]_{p,q}=0,\qquad[P_i,P_k]_{p,q}=0,\qquad[P_i,Q_k]_{p,q}=\delta_{ik}.$$
 ## 3. Time evolution is a canonical transformation (LL §45)
 <span class="scope-extra-book">extra · book</span>
 
-Let $q_t,p_t$ be the canonical variables at time $t$ and $q_{t+\tau},p_{t+\tau}$ their values a time $\tau$ later: the latter are functions of the former and of $\tau$. **Regarded as a transformation from $(q_t,p_t)$ to $(q_{t+\tau},p_{t+\tau})$ it is canonical**, and LL show that **$-S$ is its generating function**, where $S(q_{t+\tau},q_t,t,\tau)$ is the action along the true path through the two points (from the differential $dS=\sum(p_{t+\tau}dq_{t+\tau}-p_t\,dq_t)-(H_{t+\tau}-H_t)\,dt$, eq. (43.7), compared with (45.6)).
+Let $q_t,p_t$ be the canonical variables at time $t$ and $q_{t+\tau},p_{t+\tau}$ their values a time $\tau$ later: the latter are functions of the former and of $\tau$.
+
+**Regarded as a transformation from $(q_t,p_t)$ to $(q_{t+\tau},p_{t+\tau})$ it is canonical**, and LL show that **$-S$ is its generating function**, where $S(q_{t+\tau},q_t,t,\tau)$ is the action along the true path through the two points (from the differential $dS=\sum(p_{t+\tau}dq_{t+\tau}-p_t\,dq_t)-(H_{t+\tau}-H_t)\,dt$, eq. (43.7), compared with (45.6)).
 
 > [!example] Worked example 4: the generating function of the oscillator's flow (🔵 check)
 > - For $m=\omega=1$ the action along the true path from $q_0$ to $q_t$ in time $T$ is
@@ -154,13 +158,17 @@ $$\int\!\!\cdots\!\!\int dq_1\dots dq_s\,dp_1\dots dp_s=\int\!\!\cdots\!\!\int d
 >
 > $$D=\frac{\partial(Q,P)}{\partial(q,P)}\Big/\frac{\partial(q,p)}{\partial(q,P)}=\left.\frac{\partial(Q_1\dots Q_s)}{\partial(q_1\dots q_s)}\right|_{P}\Big/\left.\frac{\partial(p_1\dots p_s)}{\partial(P_1\dots P_s)}\right|_{q}\qquad(46.4),$$
 >
-> **2.** since Jacobians with repeated variables held fixed reduce to smaller ones. With the generating function $\Phi(q,P)$ of (45.8), the $(i,k)$ element of the numerator determinant is $\partial Q_i/\partial q_k=\partial^2\Phi/\partial q_k\partial P_i$ and of the denominator $\partial p_i/\partial P_k=\partial^2\Phi/\partial q_i\partial P_k$: the two determinants differ only by the interchange of rows and columns, so they are equal and $D=1$.
+> **2.** since Jacobians with repeated variables held fixed reduce to smaller ones.
+>
+> With the generating function $\Phi(q,P)$ of (45.8), the $(i,k)$ element of the numerator determinant is $\partial Q_i/\partial q_k=\partial^2\Phi/\partial q_k\partial P_i$ and of the denominator $\partial p_i/\partial P_k=\partial^2\Phi/\partial q_i\partial P_k$: the two determinants differ only by the interchange of rows and columns, so they are equal and $D=1$.
 >
 > **3.** **Liouville's theorem.** Let every point of a region of phase space move according to the equations of motion; the region moves and deforms, **but its volume is constant** (46.5):
 >
 > $$\int d\Gamma=\text{const}.$$
 >
-> **4.** It follows at once from the invariance of volume and the fact (end of §45, my §3) that the change of $p,q$ in time is a canonical transformation. In the same way the integrals $\iint\sum_i dq_i\,dp_i$ over two-dimensional manifolds, $\iiiint\sum_{i\ne k}dq_i\,dp_i\,dq_k\,dp_k$ over four-dimensional ones, etc. are invariant.
+> **4.** It follows at once from the invariance of volume and the fact (end of §45, my §3) that the change of $p,q$ in time is a canonical transformation.
+>
+> In the same way the integrals $\iint\sum_i dq_i\,dp_i$ over two-dimensional manifolds, $\iiiint\sum_{i\ne k}dq_i\,dp_i\,dq_k\,dp_k$ over four-dimensional ones, etc. are invariant.
 >
 > **5.** **Direct check** (my remark, consistent with the above). The flow field is $(\dot q,\dot p)=(\partial H/\partial p,-\partial H/\partial q)$ and $\nabla\cdot(\dot q,\dot p)=\partial^2H/\partial q\partial p-\partial^2H/\partial p\partial q=0$: a divergence-free flow, an incompressible fluid.
 

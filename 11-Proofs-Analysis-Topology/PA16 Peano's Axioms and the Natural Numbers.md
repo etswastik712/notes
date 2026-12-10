@@ -39,7 +39,9 @@ tags: [subject/analysis, type/chapter, taught, extra/beyond, src/lecture-notes, 
 > - explain why **PMI, strong induction and WOP** now rest only on (P1)–(P3) ([[PA10 Well-Ordering and Well-Ordered Pairs]]), and what "the" natural numbers means (uniqueness up to isomorphism).
 
 > [!intuition] The one-sentence story
-> Induction is not a *theorem* about $\mathbb N$: it is **half of what $\mathbb N$ is**. Give a set a start (1) and a step ($s$) which never returns to the start (P1) and never merges two numbers (P2), insist that **nothing is in the set except what the start and the step produce** (P3), and everything else, $+$, $\times$, $<$, the WOP, is *defined* and *proved* by induction.
+> Induction is not a *theorem* about $\mathbb N$: it is **half of what $\mathbb N$ is**.
+>
+> Give a set a start (1) and a step ($s$) which never returns to the start (P1) and never merges two numbers (P2), insist that **nothing is in the set except what the start and the step produce** (P3), and everything else, $+$, $\times$, $<$, the WOP, is *defined* and *proved* by induction.
 
 ```mermaid
 flowchart LR

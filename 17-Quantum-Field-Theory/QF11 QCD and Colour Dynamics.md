@@ -61,7 +61,13 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 > M_{ij}&=2\sum_{A,k,l}(T^A)_{ij}(T^A)_{kl}M_{lk}.
 > \end{aligned}
 > $$
-> Choose $M$ with just its $lk$ entry equal to one. Its $ij$ entry is $\delta_{il}\delta_{jk}$, so comparing the two expressions gives $\sum_A(T^A)_{ij}(T^A)_{kl}=\delta_{il}\delta_{jk}/2$. Subtract the identity term to get
+> Choose $M$ with just its $lk$ entry equal to one. Its $ij$ entry is $\delta_{il}\delta_{jk}$, so comparing the two expressions gives
+>
+> $$
+> \sum_A(T^A)_{ij}(T^A)_{kl}=\delta_{il}\delta_{jk}/2.
+> $$
+>
+> Subtract the identity term to get
 > $$
 > \sum_a(T^a)_{ij}(T^a)_{kl}
 > =\tfrac12(\delta_{il}\delta_{jk}-\delta_{ij}\delta_{kl}/N).
@@ -71,7 +77,13 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 > **2.** The Casimir or a sum over physical colour factors is invariant.
 
 > [!derivation] Derivation · Compute the diquark channel as another check
-> **1.** Acting on a tensor of two fundamental indices, the identity gives $T_1\cdot T_2=(\mathsf P-I/N)/2$, with $\mathsf P$ the interchange of the indices. In SU(3), the antisymmetric $\bar3$ has $\mathsf P=-1$ and eigenvalue $-2/3$.
+> **1.** Acting on a tensor of two fundamental indices, the identity gives
+>
+> $$
+> T_1\cdot T_2=(\mathsf P-I/N)/2,
+> $$
+>
+> with $\mathsf P$ the interchange of the indices. In SU(3), the antisymmetric $\bar3$ has $\mathsf P=-1$ and eigenvalue $-2/3$.
 >
 > **2.** The symmetric $6$ has $\mathsf P=+1$ and eigenvalue $+1/3$.
 >
@@ -137,7 +149,11 @@ $$
 > - Multiply by the orbital factor. In the gauge sector the quadratic coefficient is $2-1/6=11/6$. Per Dirac fermion it is $-2(1/2-1/6)=-2/3$.
 > - Sum $q^2$ over the modes: by definition $\mathrm{tr}_{\rm adj}H^2=C_A$ and $\mathrm{tr}_F H^2=T_F$. Set $b=11C_A/6-2T_Fn_f/3$.
 > - Using $\log K=-\int ds\,e^{-sK}/s$ up to a field-independent constant, the short-distance contribution to the effective Lagrangian is $-b B^2\ln(\Lambda_{\rm UV}^2/\mu^2)/(16\pi^2)$.
-> - Here the trace prefactor $s^{-2}$ cancelled $s^2$ from $x^2$, leaving the logarithmic integral $ds/s$. Compare with $B^2/(2g^2)$ and differentiate at fixed bare coupling: $d(1/g^2)/d\ln\mu=4b/(16\pi^2)$.
+> - Here the trace prefactor $s^{-2}$ cancelled $s^2$ from $x^2$, leaving the logarithmic integral $ds/s$. Compare with $B^2/(2g^2)$ and differentiate at fixed bare coupling:
+>
+>   $$
+>   d(1/g^2)/d\ln\mu=4b/(16\pi^2).
+>   $$
 > - Since the left side equals $-2g^{-3}dg/d\ln\mu$, the usual coefficient is $\beta_0=2b$.
 
 - Only the ultraviolet, small-$s$ coefficient was used. Long-time behaviour of a constant chromomagnetic background, including its instability, is outside this running-coupling measurement.
@@ -204,10 +220,39 @@ $$
 - A slowly varying rotation along the three broken directions costs gradient energy and no uniform potential energy in the massless limit.
 - These excitations have the quantum numbers of the three pions.
 
-One can see what a small explicit mass does without computing the condensate from gluons. Put the orientations into $U=\exp(i\tau^a\pi^a/f)$, with Pauli matrices obeying $\mathrm{tr}(\tau^a\tau^b)=2\delta^{ab}$. $U$ transforms as $LU R^\dagger$. To leading order the kinetic term is $(f^2/4)\mathrm{tr}(\partial_\mu U\,\partial^\mu U^\dagger)$. Expanding each derivative to first order in $\pi$ gives $(1/2)\partial_\mu\pi^a\partial^\mu\pi^a$, fixing the field normalisation. The leading explicit breaking term is $(f^2 B/2)\mathrm{tr}[M(U+U^\dagger)]$ for a real diagonal mass matrix $M=\mathrm{diag}(m_u,m_d)$. Think of $M$ as keeping track of the amount of broken symmetry. The even combination expands as $2\mathbf1-(\pi^a\pi^a/f^2)\mathbf1+\cdots$. The quadratic term in the Lagrangian is therefore $-B(m_u+m_d)\pi^a\pi^a/2$. Comparing with a free mass term yields
-$$m_\pi^2=B(m_u+m_d)+\cdots .$$
-- Doubling *both* tiny quark masses raises the leading pion mass by $\sqrt2$. A hadron mass unrelated to a broken generator need not follow that law.
-- $B$ and $f$ require measurements or a QCD calculation. Symmetry has determined the dependence while leaving these constants free.
+> [!definition] Pion field and mass input
+> Write $X=\tau^a\pi^a/f$, $U=e^{iX}$, so $U\to LUR^\dagger$. The $\tau^a$ are Pauli matrices, $f$ sets the field scale and $M=\operatorname{diag}(m_u,m_d)$ records explicit symmetry breaking. Work only to quadratic order in the pion fields and leading order in quark masses. The coefficient $B$ is a low-energy input.
+
+> [!derivation]+ Read the mass only after normalising the field
+> **1. Expand the kinetic term.** At this order each factor with a derivative needs only its linear term. Use $\operatorname{tr}(\tau^a\tau^b)=2\delta^{ab}$:
+> $$
+> \begin{aligned}
+> \partial_\mu U&=i\partial_\mu X+\cdots,\qquad \partial_\mu U^\dagger=-i\partial_\mu X+\cdots,\\
+> \mathcal L_{\rm kin}^{(2)}
+> &=\tfrac{f^2}{4}\operatorname{tr}(\partial_\mu X\,\partial^\mu X)
+> =\tfrac{f^2}{4f^2}\operatorname{tr}(\tau^a\tau^b)\partial_\mu\pi^a\partial^\mu\pi^b\\
+> &=\tfrac12\partial_\mu\pi^a\partial^\mu\pi^a .
+> \end{aligned}
+> $$
+> The coefficient is the canonical one. A mass read from the following potential can therefore be used directly in the dispersion relation.
+>
+> **2. Find the even part of the exponential.** The linear terms in $U+U^\dagger$ cancel. In $X^2$, the product $\pi^a\pi^b$ is symmetric in $a,b$, hence its contraction with $\epsilon^{abc}$ vanishes:
+> $$
+> \begin{aligned}
+> U+U^\dagger&=(1+iX-\tfrac12X^2+\cdots)+(1-iX-\tfrac12X^2+\cdots)=2\mathbf1-X^2+O(X^4),\\
+> X^2&=\frac{\pi^a\pi^b}{f^2}
+> (\delta^{ab}\mathbf1+i\epsilon^{abc}\tau^c)
+> =\frac{\pi^a\pi^a}{f^2}\mathbf1 .
+> \end{aligned}
+> $$
+> **3. Match the quadratic coefficient.** In $\mathcal L_M=(f^2B/2)\operatorname{tr}[M(U+U^\dagger)]$, the trace of the constant shifts the energy origin. The field-dependent part is
+> $$
+> \mathcal L_M^{(2)}
+> =-\frac{f^2B}{2}\frac{\pi^a\pi^a}{f^2}\operatorname{tr}M
+> =-\tfrac12 B(m_u+m_d)\pi^a\pi^a
+> =-\tfrac12 m_\pi^2\pi^a\pi^a .
+> $$
+> Thus $m_\pi^2=B(m_u+m_d)$ at this order. Doubling both small quark masses multiplies the pion mass by $\sqrt2$. The result uses the assumed vacuum symmetry breaking. The constants $B,f$ require measurements or nonperturbative QCD, and other hadrons need not obey the same scaling.
 
 > [!intuition] Turn the whole orientation versus twist it locally
 > - In the chiral limit every uniform vacuum orientation has the same energy. Rotating one region relative to its neighbours costs gradient energy.
@@ -280,8 +325,20 @@ flowchart LR
 
 > [!derivation]- Reasoning and checks
 > 1. $\beta_0=11-34/3=-1/3$. With the text's minus sign for $dg/d\ln\mu$, weak coupling grows toward larger $\mu$. This is a hypothetical field content and is different from physical QCD.
-> 2. $m_\pi^2=B(m_u+m_d)$ falls by a factor two, so $m'_\pi/m_\pi=1/\sqrt2$. Electromagnetic effects and higher-order quark mass terms were omitted.
-> 3. $(T_1+T_2)^2$ annihilates a singlet. Both constituent quadratic Casimirs are $C_F$, including on the conjugate representation. Expanding the square gives $0=2C_F+2T_1\cdot T_2$. The negative factor gives attraction in the short-distance Coulomb potential.
+> 2. $m_\pi^2=B(m_u+m_d)$ falls by a factor two, so
+>
+> $$
+> m'_\pi/m_\pi=1/\sqrt2.
+> $$
+>
+> Electromagnetic effects and higher-order quark mass terms were omitted.
+> 3. $(T_1+T_2)^2$ annihilates a singlet. Both constituent quadratic Casimirs are $C_F$, including on the conjugate representation. Expanding the square gives
+>
+> $$
+> 0=2C_F+2T_1\cdot T_2.
+> $$
+>
+> The negative factor gives attraction in the short-distance Coulomb potential.
 
 ## Provenance
 

@@ -27,7 +27,11 @@ Used in: [[LS26 Sea Level and Ocean Waves]], [[LS27 Coasts Beaches Deltas and Ro
 <span class="scope-extra-beyond">extra · beyond</span> *Worked derivation for the wave model in [[LS26 Sea Level and Ocean Waves]].*
 
 > [!derivation]+ Why doubling wave height quadruples transported energy
-> **1. Lift a column.** Raising the surface from zero to $\eta$ changes gravitational potential energy per horizontal area by $\int_0^\eta\rho g z\,dz=\rho g\eta^2/2$. Averaging $\eta=a\cos(kx-\omega t)$ over a period gives $\langle E_{\rm pot}\rangle=\rho g a^2/4$.
+> **1. Lift a column.** Raising the surface from zero to $\eta$ changes gravitational potential energy per horizontal area by $\int_0^\eta\rho g z\,dz=\rho g\eta^2/2$. Averaging $\eta=a\cos(kx-\omega t)$ over a period gives
+>
+> $$
+> \langle E_{\rm pot}\rangle=\rho g a^2/4.
+> $$
 >
 > **2. Account for moving water.** Each normal mode of the linear wave is a harmonic oscillator.
 >

@@ -26,7 +26,9 @@ tags: [subject/qm, type/concept, extra/beyond, src/own-notes, status/draft]
 > Plane waves are not states but a basis for states; their "norm" is a spike, not a number.
 
 ## Use
-Physical states are packets $\psi(x)=\int c(k)\phi_k\,\mathrm dk$ with $\int|c|^2\mathrm dk=1$ and $|c(k)|^2\mathrm dk$ the probability of a wavenumber in $\mathrm dk$ ([[Fourier Transform and Wave Packets]]). On a ring of length $L$ the same wave is **box-normalised** to $1/\sqrt L$ and $\delta(k-k')\to\delta_{kk'}$ with $\Delta k=2\pi/L$; $L\to\infty$ gives the continuum.
+Physical states are packets $\psi(x)=\int c(k)\phi_k\,\mathrm dk$ with $\int|c|^2\mathrm dk=1$ and $|c(k)|^2\mathrm dk$ the probability of a wavenumber in $\mathrm dk$ ([[Fourier Transform and Wave Packets]]).
+
+On a ring of length $L$ the same wave is **box-normalised** to $1/\sqrt L$ and $\delta(k-k')\to\delta_{kk'}$ with $\Delta k=2\pi/L$; $L\to\infty$ gives the continuum.
 
 > [!pitfall] $\delta(0)$ is infinite
 > $\langle\phi_k|\phi_k\rangle=\delta(0)=L/2\pi$; never normalise a plane wave to 1 on the whole line ([[Dirac Delta Function]]).

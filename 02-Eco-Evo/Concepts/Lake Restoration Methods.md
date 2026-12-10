@@ -28,7 +28,11 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 Methods target one of three things: the **external load** (sewage diversion, treatment; Lake Washington, Lake Constance: the reading's "best method is prevention of nutrient addition"), the **internal load** (dredging, hypolimnetic oxygenation or withdrawal, phosphorus inactivation) and the **food web** (fish removal, predator stocking, mussels).
 
 > [!example] Choosing a method (scenario)
-> Shallow, unstratified lake; sewage already diverted; high P in the mud; turbid; many bream. *Do not choose* hypolimnetic oxygenation or withdrawal (no hypolimnion). *Do choose:* sediment dredging (expensive; needs disposal sites) or aluminium (check pH: toxic in soft-water or high-pH lakes) for the stock; **fish removal** to flip the state; a **lower water level** to help plants; **flushing** if nutrient-poor water is plentiful. Combine: cut the stock and push the state. A deep stratified lake with an anoxic hypolimnion: oxygenation (more than 10 years, permanence uncertain) or withdrawal (the downstream water is nutrient-rich, perhaps anoxic).
+> Shallow, unstratified lake; sewage already diverted; high P in the mud; turbid; many bream. *Do not choose* hypolimnetic oxygenation or withdrawal (no hypolimnion).
+>
+> *Do choose:* sediment dredging (expensive; needs disposal sites) or aluminium (check pH: toxic in soft-water or high-pH lakes) for the stock; **fish removal** to flip the state; a **lower water level** to help plants; **flushing** if nutrient-poor water is plentiful.
+>
+> Combine: cut the stock and push the state. A deep stratified lake with an anoxic hypolimnion: oxygenation (more than 10 years, permanence uncertain) or withdrawal (the downstream water is nutrient-rich, perhaps anoxic).
 > **Drawbacks as listed:** dredging expensive; flushing needs clean water; water-level change may not be allowed; withdrawal harms downstream; oxygenation long-term; aluminium pH toxicity; fish removal and stocking effects temporary or timing-dependent; zebra mussels are invasive and can reach very high densities.
 
 **Scale.** About 1.5 Tg P a year reaches fresh water; in many places there is not enough water to assimilate the load. "Tackling this problem requires inputs from scientists, politicians and above all the local people" (slide 25).

@@ -8,7 +8,9 @@ trust_tier: agent_written
 # Independence of Random Variables
 
 > [!result] Source note
-> Two real-valued random variables are independent if the joint probability of their lower contour sets factors into the product of their individual probabilities for all real thresholds. For discrete variables, this is equivalent to the joint probability mass function factorising into the product of the marginal mass functions for all outcome pairs.
+> Two real-valued random variables are independent if the joint probability of their lower contour sets factors into the product of their individual probabilities for all real thresholds.
+>
+> For discrete variables, this is equivalent to the joint probability mass function factorising into the product of the marginal mass functions for all outcome pairs.
 
 $$P[X_1 \leqslant x_1, X_2 \leqslant x_2] = P[X_1 \leqslant x_1] P[X_2 \leqslant x_2] \quad \text{for all } x_1, x_2 \in \mathbb{R}$$
 

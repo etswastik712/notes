@@ -104,7 +104,9 @@ $$\Delta_O\;(=10\,Dq)\;=\;E(e_g)-E(t_{2g}).$$
 > In $Dq$: $e_g=+6\,Dq$, $t_{2g}=-4\,Dq$.
 
 > [!derivation] Derivation · Where the numbers come from, from first principles (🔵)
-> Expand the potential of point charges at $\mathbf R_i$ in spherical harmonics. The $l=0$ term shifts all five orbitals together; $l=2$ and $l=4$ do the splitting. For a **cubic** arrangement ($O_h$, $T_d$, cube) the $l=2$ term vanishes and the splitting is proportional to $\sum_i X_4(\hat R_i)$ with $X_4=x^4+y^4+z^4-\tfrac35$ on the unit sphere.
+> Expand the potential of point charges at $\mathbf R_i$ in spherical harmonics. The $l=0$ term shifts all five orbitals together; $l=2$ and $l=4$ do the splitting.
+>
+> For a **cubic** arrangement ($O_h$, $T_d$, cube) the $l=2$ term vanishes and the splitting is proportional to $\sum_i X_4(\hat R_i)$ with $X_4=x^4+y^4+z^4-\tfrac35$ on the unit sphere.
 > - octahedron (6 vertices $(\pm1,0,0)$…): $X_4=1-\tfrac35=+\tfrac25$ each, sum $=+\tfrac{12}{5}$
 > - cube (8 corners $(\pm1,\pm1,\pm1)/\sqrt3$): $X_4=\tfrac13-\tfrac35=-\tfrac4{15}$ each, sum $=-\tfrac{32}{15}$, ratio to the octahedron $=-\tfrac89$
 > - tetrahedron (4 of the 8 corners): sum $=-\tfrac{16}{15}$, ratio $=-\tfrac49$.
@@ -250,7 +252,9 @@ $$\mu_{\rm so}=2\sqrt{S(S+1)}\,\mu_B=\sqrt{N(N+2)}\,\mu_B,\qquad \mu_B=e\hbar/2m
 > - $[\mathrm{Mn(NCS)_6}]^{4-}$, $\mu=6.06\,\mu_B$: Mn(II) is $d^5$, closest to HS $N=5$ (5.92): **$t_{2g}^3e_g^2$**; the 0.14 excess is a small orbital contribution.
 
 > [!pitfall] Orbital contribution
-> Orbital angular momentum is **quenched** in most complexes, but survives when the applied field can rotate an electron into a **degenerate orbital of the right symmetry** (S&A Fig. 20.6): **low-spin $d^5$** ($\mathrm{K_3[Fe(CN)_6]}$: $\mu=2.3\,\mu_B$, between $N=1$ and $N=2$) and **high-spin $d^6$, $d^7$** deviate strongly; spin-only values are then lower bounds on reality. A change of spin state with temperature is **spin crossover** (S&A §20.9, not required).
+> Orbital angular momentum is **quenched** in most complexes, but survives when the applied field can rotate an electron into a **degenerate orbital of the right symmetry** (S&A Fig. 20.6): **low-spin $d^5$** ($\mathrm{K_3[Fe(CN)_6]}$: $\mu=2.3\,\mu_B$, between $N=1$ and $N=2$) and **high-spin $d^6$, $d^7$** deviate strongly; spin-only values are then lower bounds on reality.
+>
+> A change of spin state with temperature is **spin crossover** (S&A §20.9, not required).
 
 ![[sa_fig20_6_orbital_angular_momentum.png]]
 *Figure CH10.8 (book crop). S&A Fig. 20.6: circulation of an electron between $d_{x^2-y^2}$ and $d_{xy}$ about the field direction: the origin of the orbital contribution.*
@@ -406,7 +410,13 @@ $$\mathrm{Ba^{2+}<Sr^{2+}<Ca^{2+}<Mg^{2+}<Mn^{2+}<Fe^{2+}<Co^{2+}<Ni^{2+}<Cu^{2+
 *Figure CH10.18. A: LFSE for octahedral high spin, octahedral low spin (before the pairing cost) and tetrahedral. B: the OSPE in units of $\Delta_O$. C: OSPE in kJ mol$^{-1}$ with the aqua $\Delta_O$ (computed, matches Huheey Table 11.9 and the numbers quoted in the text: Ni$^{2+}$ 86, Mn$^{3+}$ 106, Co$^{2+}$ 29.3, Cr$^{3+}$ 176, Fe$^{2+}$ ≈ 15–17).*
 
 > [!key] Spinels $\mathrm{AB_2O_4}$ (S&A p.483; Huheey pp.411–413)
-> The oxide ions form a cubic close-packed lattice; per formula unit there are 8 tetrahedral and 4 octahedral holes, of which A and B fill one-eighth and one-half. **Normal:** $\mathrm A^{2+}$ tetrahedral, $\mathrm B^{3+}$ octahedral, $\mathrm{(A)_t[B_2]_oO_4}$. **Inverse:** $\mathrm A^{2+}$ and half the $\mathrm B^{3+}$ swap, $\mathrm{(B)_t[AB]_oO_4}$. Huheey's parameter $\lambda$ = fraction of B in tetrahedral holes (0 normal, 0.5 inverse). The site chosen is the one that gives **the larger total LFSE**, so compare the OSPE of the two cations (oxide is a weak field, $\Delta_O$ as for water):
+> The oxide ions form a cubic close-packed lattice; per formula unit there are 8 tetrahedral and 4 octahedral holes, of which A and B fill one-eighth and one-half.
+>
+> **Normal:** $\mathrm A^{2+}$ tetrahedral, $\mathrm B^{3+}$ octahedral, $\mathrm{(A)_t[B_2]_oO_4}$. **Inverse:** $\mathrm A^{2+}$ and half the $\mathrm B^{3+}$ swap, $\mathrm{(B)_t[AB]_oO_4}$.
+>
+> Huheey's parameter $\lambda$ = fraction of B in tetrahedral holes (0 normal, 0.5 inverse).
+>
+> The site chosen is the one that gives **the larger total LFSE**, so compare the OSPE of the two cations (oxide is a weak field, $\Delta_O$ as for water):
 > | spinel | $\mathrm A^{2+}$ OSPE | $\mathrm B^{3+}$ OSPE | result |
 > |---|---|---|---|
 > | $\mathrm{MgAl_2O_4}$ | 0 | 0 | normal |

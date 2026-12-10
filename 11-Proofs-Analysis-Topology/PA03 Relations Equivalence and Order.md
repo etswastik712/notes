@@ -144,13 +144,17 @@ An **equivalence relation** $\sim$ is reflexive, symmetric and transitive. The *
 > | 4 | subspaces of $\mathbb R^3$, $\{U,V\}$ with $U=\mathrm{span}(e_1,e_2)$, $V=\mathrm{span}(e_2,e_3)$ | $U,V$ | $U,V$ | none | subspaces of $U\cap V=\mathrm{span}(e_2)$ | subspaces containing $U+V=\mathbb R^3$, i.e. only $\mathbb R^3$ | $U\cap V=\mathrm{span}(e_2)$ | $U+V=\mathbb R^3$ |
 
 > [!example] 🔵 Divisibility is a lattice: glb = gcd, lub = lcm
-> In Q1, $\gcd(2,3,4,6)=1$ and $\operatorname{lcm}(2,3,4,6)=12$, which are exactly the glb and lub. A poset in which every pair has a glb and a lub is a **lattice** 🟡: $(\mathbb N,\mid)$ with $\gcd,\operatorname{lcm}$, $(\mathcal P(X),\subseteq)$ with $\cap,\cup$, and $\mathbb Z^2$ with componentwise $\min,\max$ are the three examples of this section.
+> In Q1, $\gcd(2,3,4,6)=1$ and $\operatorname{lcm}(2,3,4,6)=12$, which are exactly the glb and lub.
+>
+> A poset in which every pair has a glb and a lub is a **lattice** 🟡: $(\mathbb N,\mid)$ with $\gcd,\operatorname{lcm}$, $(\mathcal P(X),\subseteq)$ with $\cap,\cup$, and $\mathbb Z^2$ with componentwise $\min,\max$ are the three examples of this section.
 
 > [!derivation] Derivation · Assignment 4 Q8(a),(b)
 > **1.** (a) **Uniqueness of the minimum.** If $m,m'$ are both minima, $m\le m'$ and $m'\le m$, so $m=m'$ by antisymmetry.
 > (b) **A finite non-empty poset has a maximal element.** Pick $x_1$.
 >
-> **2.** If it is not maximal, some $x_2>x_1$; if $x_2$ is not maximal, some $x_3>x_2$; … The sequence is strictly increasing so all $x_i$ are distinct (transitivity + antisymmetry: $x_i=x_j$ for $i<j$ would give $x_i<x_j=x_i$), impossible in a finite set, so the process stops at a maximal element. Dually for minimal elements. (Checked on all 219 partial orders on 4 points.) This is the finite case of Zorn's lemma.
+> **2.** If it is not maximal, some $x_2>x_1$; if $x_2$ is not maximal, some $x_3>x_2$; … The sequence is strictly increasing so all $x_i$ are distinct (transitivity + antisymmetry: $x_i=x_j$ for $i<j$ would give $x_i<x_j=x_i$), impossible in a finite set, so the process stops at a maximal element.
+>
+> Dually for minimal elements. (Checked on all 219 partial orders on 4 points.) This is the finite case of Zorn's lemma.
 
 ## 4. Zorn's lemma and the existence of a basis
 <span class="scope-taught">taught</span> *the instructor's note [[Zorn's_lemma.pdf|Zorn's Lemma and Existence of a Basis]]*
@@ -185,7 +189,9 @@ An **equivalence relation** $\sim$ is reflexive, symmetric and transitive. The *
 > 4. A maximal element exists; show maximality forces the desired property (else you could extend it).
 
 > [!note] Non-constructive
-> The proof does not produce $B$. For $\mathbb R$ as a vector space over $\mathbb Q$ such a **Hamel basis** exists but is uncountable and cannot be written down; for $\prod_{n\ge1}\mathbb R$ over $\mathbb R$ the vectors $e_1,e_2,\dots$ do **not** form a basis ([[PA02 Sets Families and the ZFC Foundations]] §3), yet a basis exists.
+> The proof does not produce $B$.
+>
+> For $\mathbb R$ as a vector space over $\mathbb Q$ such a **Hamel basis** exists but is uncountable and cannot be written down; for $\prod_{n\ge1}\mathbb R$ over $\mathbb R$ the vectors $e_1,e_2,\dots$ do **not** form a basis ([[PA02 Sets Families and the ZFC Foundations]] §3), yet a basis exists.
 
 ## Map of this chapter
 > [!connection] How PA03 connects
@@ -255,6 +261,8 @@ An **equivalence relation** $\sim$ is reflexive, symmetric and transitive. The *
 > | exhaustive counts, glb = gcd | `scripts/pa_numbers.py`, `fig_pa03_posets.py` | extra/beyond |
 | mid-semester 2026 solutions (questions as listed in the example box) | [[Mid-Sem-Exam-MT2133-solutions-students.pdf]] | taught |
 >
-> **Notes.** The AI note `Assignments_5-7_Notes_and_Solutions.pdf` (a compiled solution set) was compared with the answers for Assignment 5. Solutions are mine. In the Assignment 4 text the poset in Q4 is the set of vector subspaces of $\mathbb R^3$ ordered by inclusion; the meet is the intersection and the join the sum of subspaces.
+> **Notes.** The AI note `Assignments_5-7_Notes_and_Solutions.pdf` (a compiled solution set) was compared with the answers for Assignment 5. Solutions are mine.
+>
+> In the Assignment 4 text the poset in Q4 is the set of vector subspaces of $\mathbb R^3$ ordered by inclusion; the meet is the intersection and the join the sum of subspaces.
 
 **References.** Sundstrom, T. *Mathematical Reasoning*, Ch. 7–8 · Kumaresan et al., *A Foundation Course in Mathematics* · Munkres, J. *Topology*, §§3, 10 · Hatcher, A. *Notes on Introductory Point-Set Topology*, §1.

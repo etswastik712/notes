@@ -134,21 +134,50 @@ $$
 >
 > **1. Translate the rate model into predicted bin counts.**
 >
-> Suppose a narrow state can be produced by a vertex whose amplitude is $g$ times a reference value. With all branching fractions fixed independently, its event yield scales as $\mu=g^2$ for a real coupling ratio. In two disjoint selections let the expected signal counts at $g=1$ be $s_1=20,s_2=10$, including luminosity and efficiencies. Take known backgrounds $b_1=10,b_2=5$ and observed counts $n_1=34,n_2=17$. The two Poisson means are $\lambda_i=\mu s_i+b_i$. Since the selections are independent, probabilities multiply, so log probabilities add:
+> Suppose a narrow state can be produced by a vertex whose amplitude is $g$ times a reference value. With all branching fractions fixed independently, its event yield scales as $\mu=g^2$ for a real coupling ratio.
+>
+> In two disjoint selections let the expected signal counts at $g=1$ be $s_1=20,s_2=10$, including luminosity and efficiencies. Take known backgrounds $b_1=10,b_2=5$ and observed counts $n_1=34,n_2=17$.
+>
+> The two Poisson means are $\lambda_i=\mu s_i+b_i$. Since the selections are independent, probabilities multiply, so log probabilities add:
 > $$
 > \ell(\mu)=\sum_i[n_i\ln(\mu s_i+b_i)-(\mu s_i+b_i)-\ln(n_i!)] .
 > $$
 >
 > **2. Maximise the joint log likelihood.**
 >
-> - The derivative is $\sum_i s_i[n_i/(\mu s_i+b_i)-1]$. In this example $b_i/s_i=1/2$ in both channels, so the derivative becomes $(34+17)/(\mu+1/2)-(20+10)$.
-> - Setting it to zero gives $\hat\mu=1.20$. The second derivative is negative, so this is a maximum. The predicted counts are $34$ and $17$, providing a direct check.
-> - The positive inferred coupling magnitude is $\sqrt{1.20}=1.095$. A rate alone cannot distinguish $+g$ from $-g$.
+> For an observed count $n_i$, the Poisson probability is $e^{-\lambda_i}\lambda_i^{n_i}/n_i!$. In the log likelihood above only $\lambda_i$ depends on $\mu$. Differentiate it using $\lambda_i' = s_i$:
+> $$
+> \begin{aligned}
+> \ell'(\mu)&=\sum_i \left(n_i\frac{\lambda_i'}{\lambda_i}-\lambda_i'\right)
+> =\sum_i \left(\frac{n_i s_i}{s_i\mu+b_i}-s_i\right),\\
+> &=\frac{34}{\mu+10/20}+\frac{17}{\mu+5/10}-(20+10)
+> =\frac{51}{\mu+1/2}-30 .
+> \end{aligned}
+> $$
+> Both channels have the same background-to-signal ratio. That is why their denominators agree. Set the score to zero and check the curvature:
+> $$
+> \begin{aligned}
+> 0&=\frac{51}{\hat\mu+1/2}-30
+> \quad\Longrightarrow\quad \hat\mu=51/30-1/2=1.20,\\
+> \ell''(\mu)&=-\frac{51}{(\mu+1/2)^2}<0,\qquad
+> (\hat\lambda_1,\hat\lambda_2)=(20\cdot1.20+10,10\cdot1.20+5)=(34,17).
+> \end{aligned}
+> $$
+> This is an interior maximum in the physical range $\mu\ge0$.
 >
-> **3. Estimate the local uncertainty.**
->
-> - What limits this estimate? The curvature $-\ell''(\hat\mu)=51/(1.70)^2\simeq17.65$ gives a local large-sample error $\sigma_\mu\simeq0.238$.
-> - Propagating through the square root gives $\sigma_{|g|}\simeq0.109$. For sparse counts or a maximum near the physical boundary $\mu=0$, the curved likelihood itself is more informative than a symmetric error.
+> **3. Estimate the local uncertainty.** Expand the log likelihood around its maximum. The linear term vanishes by the score equation. Matching the quadratic term to a Gaussian log likelihood gives the variance:
+> $$
+> \begin{aligned}
+> \ell(\mu)-\ell(\hat\mu)&\simeq\tfrac12\ell''(\hat\mu)(\mu-\hat\mu)^2
+> =-\frac{(\mu-\hat\mu)^2}{2\sigma_\mu^2},\\
+> \sigma_\mu&=[-\ell''(\hat\mu)]^{-1/2}
+> =\frac{1.70}{\sqrt{51}}\simeq0.238,\\
+> |\hat g|&=\sqrt{1.20}\simeq1.095,\qquad
+> \sigma_{|g|}\simeq\left|\frac{d\sqrt\mu}{d\mu}\right|_{\hat\mu}\sigma_\mu
+> =\frac{0.238}{2\sqrt{1.20}}\simeq0.109 .
+> \end{aligned}
+> $$
+> A rate measures the magnitude only. Sparse counts or a maximum near $\mu=0$ call for the likelihood itself because a symmetric quadratic approximation can extend outside the physical range.
 >
 > **4. Examine which experimental assumptions matter.**
 >

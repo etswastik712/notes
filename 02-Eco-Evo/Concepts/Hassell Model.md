@@ -27,7 +27,9 @@ tags: [subject/eco-evo, type/concept, taught, extra/book, src/slides, src/paper,
 - So $\beta$ is a knob for *how abruptly* density dependence bites ("scramble" for large $\beta$, "contest" for small).
 
 > [!example] Stability map (computed)
-> Monotone damping needs $\beta(1-\lambda^{-1/\beta})\le1$; instability needs $\ge2$. $\lambda=10,\ \beta=3$: $f'=1-3(1-10^{-1/3})=-0.61$: oscillatory damping. Instability sets in at $\lambda=27$ for $\beta=3$, at $\lambda=11.4$ for $\beta=6$ and at 9.3 for $\beta=10$; for $\beta\le2$ never. For $\beta=6$ the monotone-to-oscillatory boundary is at $\lambda=2.99$.
+> Monotone damping needs $\beta(1-\lambda^{-1/\beta})\le1$; instability needs $\ge2$. $\lambda=10,\ \beta=3$: $f'=1-3(1-10^{-1/3})=-0.61$: oscillatory damping.
+>
+> Instability sets in at $\lambda=27$ for $\beta=3$, at $\lambda=11.4$ for $\beta=6$ and at 9.3 for $\beta=10$; for $\beta\le2$ never. For $\beta=6$ the monotone-to-oscillatory boundary is at $\lambda=2.99$.
 > **Data.** Hassell, Lawton and May (1976) placed 24 insect populations on this plane: 22 showed monotonic damping, one damped oscillation, one a limit cycle, none chaos (slide 29).
 
 > [!pitfall] Reading the puzzle correctly

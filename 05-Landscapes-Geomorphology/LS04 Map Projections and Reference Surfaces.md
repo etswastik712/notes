@@ -52,9 +52,23 @@ flowchart LR
 
 <!-- ls-depth:LS04:1 -->
 > [!derivation] Derivation · 🟡 Extra · book / 🔵 beyond: *why* no flat map can be perfect (Gauss's Theorema Egregium) and how distortion is measured
-> **The obstruction.** The **Gaussian curvature** $K=\kappa_1\kappa_2$ of a surface (product of the two principal curvatures) can be computed from distances measured *within* the surface; a map that preserves all distances (an *isometry*) must therefore preserve $K$. A sphere of radius $R$ has $K=1/R^2>0$ everywhere, a plane has $K=0$, so **no isometry exists, however clever the projection**. (You can flatten a cylinder or a cone, $K=0$, without tearing; you cannot flatten an orange peel or a football, as the slide 13 picture of the QGIS deck shows ([[LS20 GIS and TopoToolbox Practicals]]).)
-> **Measuring distortion (Tissot).** At a point, a projection maps an infinitesimal circle to an ellipse. Let $h$ be the scale along the meridian and $k$ the scale along the parallel (for a cylindrical-type projection the axes of the ellipse). Then: **conformal** (angles and shapes locally preserved) $\iff h=k$; **equal-area** $\iff hk=1$ (with orthogonal axes); **isometric** would need $h=k=1$, impossible. *Local shape and local area cannot both be preserved* (conformal and equal-area together force $h=k=1$).
-> **Mercator, computed.** Conformality gives $h=k=\sec\phi$ (derived in the section below). Thus the linear scale at latitude $\phi$ is $\sec\phi$ and the **area scale is $\sec^2\phi$**: $30^\circ$: $1.33$; $45^\circ$: $2.0$; $60^\circ$: **4.0**; $70^\circ$: **8.5**; $80^\circ$: **33** (`scripts/ls_depth_numbers.py`). This is why Greenland ($2.2\times10^{6}\ \mathrm{km^2}$) looks as big as Africa ($30\times10^6\ \mathrm{km^2}$) on a Mercator map, and why the slide 32 pictures of distorted circles grow towards the poles. Equal-area maps (Gall–Peters, Albers, Goode) fix $hk=1$ at the price of shearing shapes.
+> **The obstruction.** The **Gaussian curvature** $K=\kappa_1\kappa_2$ of a surface (product of the two principal curvatures) can be computed from distances measured *within* the surface; a map that preserves all distances (an *isometry*) must therefore preserve $K$.
+>
+> A sphere of radius $R$ has $K=1/R^2>0$ everywhere, a plane has $K=0$, so **no isometry exists, however clever the projection**. (You can flatten a cylinder or a cone, $K=0$, without tearing; you cannot flatten an orange peel or a football, as the slide 13 picture of the QGIS deck shows ([[LS20 GIS and TopoToolbox Practicals]]).)
+> **Measuring distortion (Tissot).** At a point, a projection maps an infinitesimal circle to an ellipse.
+>
+> Let $h$ be the scale along the meridian and $k$ the scale along the parallel (for a cylindrical-type projection the axes of the ellipse).
+>
+> Then: **conformal** (angles and shapes locally preserved) $\iff h=k$; **equal-area** $\iff hk=1$ (with orthogonal axes); **isometric** would need $h=k=1$, impossible.
+>
+> *Local shape and local area cannot both be preserved* (conformal and equal-area together force $h=k=1$).
+> **Mercator, computed.** Conformality gives $h=k=\sec\phi$ (derived in the section below).
+>
+> Thus the linear scale at latitude $\phi$ is $\sec\phi$ and the **area scale is $\sec^2\phi$**: $30^\circ$: $1.33$; $45^\circ$: $2.0$; $60^\circ$: **4.0**; $70^\circ$: **8.5**; $80^\circ$: **33** (`scripts/ls_depth_numbers.py`).
+>
+> This is why Greenland ($2.2\times10^{6}\ \mathrm{km^2}$) looks as big as Africa ($30\times10^6\ \mathrm{km^2}$) on a Mercator map, and why the slide 32 pictures of distorted circles grow towards the poles.
+>
+> Equal-area maps (Gall–Peters, Albers, Goode) fix $hk=1$ at the price of shearing shapes.
 > **Intuition.** Peeling a sphere and pressing it flat: you must *stretch* (area up, e.g. near the poles in Mercator) or *tear* (interrupted maps such as the Goode–Homolosine) or *shear* (equal-area cylindrical): the Gaussian curvature has to go somewhere.
 
 
@@ -112,11 +126,19 @@ flowchart LR
 ## Transverse Mercator and UTM (slide 31)
 
 
-**Transverse Mercator**: the same construction with the cylinder turned by $90^\circ$, so it touches the sphere along a chosen *central meridian* instead of the equator (slide 31, lower diagram: “central meridian selected by mapmaker touches cylinder if the cylinder is tangent”). Conformal, so shapes are locally right; scale is true along the central meridian.
+**Transverse Mercator**: the same construction with the cylinder turned by $90^\circ$, so it touches the sphere along a chosen *central meridian* instead of the equator (slide 31, lower diagram: “central meridian selected by mapmaker touches cylinder if the cylinder is tangent”).
+
+Conformal, so shapes are locally right; scale is true along the central meridian.
 
 
 > [!derivation] Derivation · 🔵 Extra (not derived in the slides): Scale away from the central meridian
-> **1.** The transverse case on the sphere is the Mercator with the pole moved to the equator, so in the equator-plane the scale is $k=\sec(\text{angular distance from the central meridian})$: with $x$ the distance from the central meridian, $k=k_0\sec(x/R)\approx k_0\bigl(1+x^2/2R^2\bigr)$, where $k_0$ is the scale on the central meridian.
+> **1.** The transverse case on the sphere is the Mercator with the pole moved to the equator, so in the equator-plane the scale is $k=\sec(\text{angular distance from the central meridian})$: with $x$ the distance from the central meridian,
+>
+> $$
+> k=k_0\sec(x/R)\approx k_0\bigl(1+x^2/2R^2\bigr),
+> $$
+>
+> where $k_0$ is the scale on the central meridian.
 >
 > **2.** At $15^\circ$ from the meridian $k=\sec15^\circ=1.035$: a $3.5 %$ error – this is the meaning of the slide's statement that directions, distances and areas are “reasonably accurate only within 15$^\circ$ of the central meridian”.
 >
@@ -161,7 +183,13 @@ $$
 
 <!-- ls-depth:LS04:2 -->
 > [!derivation] Derivation · 🔵 Extra (computed): what the WGS84 numbers mean for a field site, and why Pune uses UTM zone 43 N
-> With $a=6\,378\,137$ m and $1/f=298.257\,223\,563$: $b=a(1-f)=6\,356\,752.3$ m and $a-b=21\,385$ m (the polar flattening is 21.4 km, as in [[LS05 Shape of Planets]]); $e^2=f(2-f)=0.006\,694\,38$. The two principal radii of curvature at latitude $\phi$ are $N=a/\sqrt{1-e^2\sin^2\phi}$ (prime vertical) and $M=a(1-e^2)/(1-e^2\sin^2\phi)^{3/2}$ (meridian), so
+> With $a=6\,378\,137$ m and $1/f=298.257\,223\,563$: $b=a(1-f)=6\,356\,752.3$ m and $a-b=21\,385$ m (the polar flattening is 21.4 km, as in [[LS05 Shape of Planets]]);
+>
+> $$
+> e^2=f(2-f)=0.006\,694\,38.
+> $$
+>
+> The two principal radii of curvature at latitude $\phi$ are $N=a/\sqrt{1-e^2\sin^2\phi}$ (prime vertical) and $M=a(1-e^2)/(1-e^2\sin^2\phi)^{3/2}$ (meridian), so
 > $$1^\circ\ \text{of latitude}=\frac{\pi}{180}M,\qquad1^\circ\ \text{of longitude}=\frac{\pi}{180}N\cos\phi.$$
 > | $\phi$ | $N$ (km) | $M$ (km) | 1° lat (km) | 1° lon (km) |
 > |---|---|---|---|---|
@@ -169,8 +197,16 @@ $$
 > | **18.5° (Pune)** | 6380.29 | 6341.85 | **110.69** | **105.60** |
 > | 45° | 6388.84 | 6367.38 | 111.13 | 78.85 |
 > | 90° | 6399.59 | 6399.59 | 111.69 | 0 |
-> So a degree of latitude *grows* by 1 % from equator to pole (the Earth is flatter at the poles, so the radius of curvature is larger there), and a degree of longitude shrinks as $\cos\phi$. **Practical consequence:** "10 m" in a lat/lon DEM is $\Delta\phi=9.0\times10^{-5}$ degrees but $\Delta\lambda=9.5\times10^{-5}$ degrees at Pune: the cells of a geographic grid are not square ([[LS20 GIS and TopoToolbox Practicals]] computed $30.9\times29.3$ m for the 1″ grid).
-> **Why UTM 43 N for Pune.** UTM divides the world into $6^\circ$ zones, each a transverse Mercator with central meridian at its centre and a scale factor $k_0=0.9996$ on it. Pune ($73.9^\circ$ E) lies in zone 43 ($72$–$78^\circ$ E, central meridian $75^\circ$ E, EPSG:32643 on slide 31). The scale at offset $\Delta\lambda$ from the central meridian is $k\simeq k_0\big[1+\tfrac12(\Delta\lambda\cos\phi)^2\big]$ ($\Delta\lambda$ in radians): at Pune $\Delta\lambda=-1.1^\circ$, $k=0.99978$; at the zone edge on the equator ($3^\circ$) $k=1.00097$. **Over a whole zone the scale error stays within $+0.10\,\%/-0.04\,\%$** (computed table in `scripts/ls_depth_numbers.py`): a 10 km distance is wrong by at most 10 m, a good bargain for a flat metric grid.
+> So a degree of latitude *grows* by 1 % from equator to pole (the Earth is flatter at the poles, so the radius of curvature is larger there), and a degree of longitude shrinks as $\cos\phi$.
+>
+> **Practical consequence:** "10 m" in a lat/lon DEM is $\Delta\phi=9.0\times10^{-5}$ degrees but $\Delta\lambda=9.5\times10^{-5}$ degrees at Pune: the cells of a geographic grid are not square ([[LS20 GIS and TopoToolbox Practicals]] computed $30.9\times29.3$ m for the 1″ grid).
+> **Why UTM 43 N for Pune.** UTM divides the world into $6^\circ$ zones, each a transverse Mercator with central meridian at its centre and a scale factor $k_0=0.9996$ on it.
+>
+> Pune ($73.9^\circ$ E) lies in zone 43 ($72$–$78^\circ$ E, central meridian $75^\circ$ E, EPSG:32643 on slide 31).
+>
+> The scale at offset $\Delta\lambda$ from the central meridian is $k\simeq k_0\big[1+\tfrac12(\Delta\lambda\cos\phi)^2\big]$ ($\Delta\lambda$ in radians): at Pune $\Delta\lambda=-1.1^\circ$, $k=0.99978$; at the zone edge on the equator ($3^\circ$) $k=1.00097$.
+>
+> **Over a whole zone the scale error stays within $+0.10\,\%/-0.04\,\%$** (computed table in `scripts/ls_depth_numbers.py`): a 10 km distance is wrong by at most 10 m, a good bargain for a flat metric grid.
 > **Datum caveat.** Old Indian maps used the Everest ellipsoid and local datums (the Survey of India), offset from WGS84 by of order $10^2$ m horizontally; mixing datums puts a point tens to hundreds of metres from its true place. (Recalled, `[verify]` the Everest parameters before use.)
 
 

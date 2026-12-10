@@ -16,7 +16,9 @@ tags: [subject/eco-evo, type/concept, taught, extra/book, src/slides, src/book, 
 > 🟢 **taught:** "Emergence: reductionism often fails" as the fourth feature of biological systems ([[01-IntroToBiology_-07-Aug-2026.pdf#page=15|slide 15]]) · 🟡 **extra · book:** Mayr's three kinds of reductionism and his account of emergence ([[Extract from Growth of Biological Thought_Mayr.pdf#page=39|Mayr, PDF p.39–44]]).
 
 > [!definition] Definitions
-> **Emergence:** characteristics of a whole that cannot be deduced, "not even in theory" in Mayr's words, from the most complete knowledge of its components taken separately or in partial combinations (Mayr 1982, after Lloyd Morgan). Two things follow: a whole can become a part of a still higher whole, and a whole can affect its own components ("downward causation").
+> **Emergence:** characteristics of a whole that cannot be deduced, "not even in theory" in Mayr's words, from the most complete knowledge of its components taken separately or in partial combinations (Mayr 1982, after Lloyd Morgan).
+>
+> Two things follow: a whole can become a part of a still higher whole, and a whole can affect its own components ("downward causation").
 > **Reductionism** (three meanings): **constitutive**, organisms are made of the same matter and obey the same physical laws (accepted by all biologists); **explanatory**, understand a whole by dissecting it into parts (useful but limited); **theory**, biology's laws are special cases of physics (Mayr: never achieved).
 
 > [!intuition] A traffic jam has no cause in any single car
@@ -27,7 +29,9 @@ tags: [subject/eco-evo, type/concept, taught, extra/book, src/slides, src/book, 
 - Emergence is **not** vitalism: modern emergentists accept constitutive reduction without reservation. It is also not inherently biological: Huxley's "aquosity" of water cannot be deduced from hydrogen and oxygen alone.
 
 > [!pitfall] "Emergent" is a description, not an explanation
-> Saying a property is "due to complexity" does not explain it (Mayr). The useful question is: *at which level must this be studied?* For the wildebeest, a migration emerges from individual movement rules plus a landscape ([[Serengeti Wildebeest Migration]]), and the model of Holdo et al. shows it vanishes when the tracking neighbourhood is too small.
+> Saying a property is "due to complexity" does not explain it (Mayr).
+>
+> The useful question is: *at which level must this be studied?* For the wildebeest, a migration emerges from individual movement rules plus a landscape ([[Serengeti Wildebeest Migration]]), and the model of Holdo et al. shows it vanishes when the tracking neighbourhood is too small.
 
 Used in: [[EE01 Introduction to Biology and Ecological Thinking]] · [[CL01 Earth as a System]] (Earth's climate as a collective, emergent state).
 Connections: P. W. Anderson, "More is different" (*Science* 177, 393, 1972), is the physicist's version.

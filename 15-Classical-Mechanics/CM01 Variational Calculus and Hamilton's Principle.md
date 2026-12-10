@@ -20,7 +20,9 @@ tags: [subject/classical-mechanics, type/chapter, taught, extra/book, extra/beyo
 > [!warning] Source status (every citation below was read in this session)
 > Overview block 1: *"We would start by understanding Hamilton's least action principle and derive Lagrange's equations from that."* No IISERP lecture notes exist in the folder, so the order is mine.
 >
-> **Read directly (text layer or djvu text):** Landau-Lifshitz Vol. 1 §§2-5 (printed pp. 3-9; pdf = printed + 28); Goldstein-Poole-Safko 3rd ed. §§2.1-2.3 (printed pp. 34-45, headings and §2.2 examples); Thornton-Marion Ch. 6 (6.1-6.3 and Examples 6.1-6.3); Gregory Ch. 13 (13.2 and Example 13.3, printed pp. 378-379); Arnold §12 (printed pp. 55-56) and the conjugate-point passage in **Appendix 11** (printed pp. 441-442); Alam (IISER Kolkata student notes) §1.1, pp. 1-3. **Not cited because not read:** Arnold's treatment of the second variation inside §12, Gregory §13.3-13.4, Thornton §6.4-6.7.
+> **Read directly (text layer or djvu text):** Landau-Lifshitz Vol. 1 §§2-5 (printed pp. 3-9; pdf = printed + 28); Goldstein-Poole-Safko 3rd ed. §§2.1-2.3 (printed pp. 34-45, headings and §2.2 examples); Thornton-Marion Ch. 6 (6.1-6.3 and Examples 6.1-6.3); Gregory Ch. 13 (13.2 and Example 13.3, printed pp. 378-379); Arnold §12 (printed pp. 55-56) and the conjugate-point passage in **Appendix 11** (printed pp. 441-442); Alam (IISER Kolkata student notes) §1.1, pp. 1-3.
+>
+> **Not cited because not read:** Arnold's treatment of the second variation inside §12, Gregory §13.3-13.4, Thornton §6.4-6.7.
 
 > [!syllabus] Syllabus map
 > 🟢 **In course overview**: §2 first variation and the Euler-Lagrange equation, §4 Hamilton's principle and Lagrange's equations, §5 non-uniqueness of $L$, §7 why $L=\tfrac12mv^2-U$ (inertial frames, Galilean relativity).
@@ -38,7 +40,9 @@ tags: [subject/classical-mechanics, type/chapter, taught, extra/book, extra/beyo
 > - decide when a stationary path is really a **minimum** (second variation, conjugate points).
 
 > [!intuition] The one-sentence story
-> Newton asks *what force acts now*, a local rule applied instant by instant. Hamilton asks *which whole path between two events is special*: nature chooses the path along which one number, the action $S=\int L\,\mathrm dt$, is unchanged to first order by small wiggles of the path, and that single global statement packs in $m\ddot{\mathbf r}=\mathbf F$.
+> Newton asks *what force acts now*, a local rule applied instant by instant.
+>
+> Hamilton asks *which whole path between two events is special*: nature chooses the path along which one number, the action $S=\int L\,\mathrm dt$, is unchanged to first order by small wiggles of the path, and that single global statement packs in $m\ddot{\mathbf r}=\mathbf F$.
 
 ```mermaid
 flowchart LR
@@ -67,7 +71,9 @@ $$S[q]=\int_{t_1}^{t_2}L\bigl(q(t),\dot q(t),t\bigr)\,\mathrm dt,\qquad q(t_1)=q
 
 Arnold's definition: $S$ is *differentiable* if $S[q+h]-S[q]=F(h)+R$ with $F$ linear in $h$ and $R=O(h^2)$; $F$ is the *differential*, also called the **variation**, and $h$ a variation of the curve. Goldstein (and Thornton) use an equivalent parametric family
 $$q(t,\alpha)=q(t,0)+\alpha\,\eta(t),\qquad \eta(t_1)=\eta(t_2)=0,\tag{2.1}$$
-and write $\delta q=\bigl(\partial q/\partial\alpha\bigr)_0\,\mathrm d\alpha=\eta\,\mathrm d\alpha$, $\delta S=\bigl(\partial S/\partial\alpha\bigr)_0\,\mathrm d\alpha$ (Goldstein (2.12)-(2.13)). The curve $q(t,0)$ is stationary when $(\partial S/\partial\alpha)_0=0$ for **every** admissible $\eta$ (Thornton (6.4): "a necessary condition; it is not sufficient").
+and write $\delta q=\bigl(\partial q/\partial\alpha\bigr)_0\,\mathrm d\alpha=\eta\,\mathrm d\alpha$, $\delta S=\bigl(\partial S/\partial\alpha\bigr)_0\,\mathrm d\alpha$ (Goldstein (2.12)-(2.13)).
+
+The curve $q(t,0)$ is stationary when $(\partial S/\partial\alpha)_0=0$ for **every** admissible $\eta$ (Thornton (6.4): "a necessary condition; it is not sufficient").
 
 > [!example] Worked example 1 (Thornton Ex. 6.1): what "stationary" looks like
 > Take $f=(\mathrm dy/\mathrm dx)^2$ and the trial family $y(\alpha,x)=x+\alpha\sin x$ on $[0,2\pi]$ (endpoints fixed since $\sin0=\sin2\pi=0$). Then
@@ -307,7 +313,9 @@ $$\boxed{\;S[q+\epsilon\eta_n]-S[q]=\tfrac12\epsilon^2\delta^2S=\frac{mT}{4}\,\e
 >
 > The sign flips between $\omega T=2.8$ and $4.0$, bracketing $\pi$ (panel B).
 
-**Conjugate points, in general.** Arnold (Appendix 11) puts it this way: the *second differential* of the action is a quadratic form on the space of variations with fixed ends, whose index of inertia equals the **Morse index**, the number of points conjugate to the initial point; "Thus the geodesic, up to the first conjugate point, is a minimum of the action, which justifies the name 'principle of least action' for various variational principles of mechanics". His example: the south pole of a sphere is conjugate to the north pole along any meridian.
+**Conjugate points, in general.** Arnold (Appendix 11) puts it this way: the *second differential* of the action is a quadratic form on the space of variations with fixed ends, whose index of inertia equals the **Morse index**, the number of points conjugate to the initial point; "Thus the geodesic, up to the first conjugate point, is a minimum of the action, which justifies the name 'principle of least action' for various variational principles of mechanics".
+
+His example: the south pole of a sphere is conjugate to the north pole along any meridian.
 
 > [!example] Worked example 7: two routes on the sphere
 > - Two points on a great circle separated by $170^\circ$. Both arcs of that circle are geodesics (stationary length): the short arc ($170^\circ$) and the long arc ($190^\circ$).
@@ -324,7 +332,9 @@ $$\boxed{\;S[q+\epsilon\eta_n]-S[q]=\tfrac12\epsilon^2\delta^2S=\frac{mT}{4}\,\e
 > - For a free particle $L$ then cannot depend on $\mathbf r$ or $t$ (homogeneity) nor on the direction of $\mathbf v$ (isotropy): $L=L(v^2)$ (LL (3.1)).
 > - Since $\partial L/\partial\mathbf r=0$, (2.3) reads $\tfrac{\mathrm d}{\mathrm dt}\,\partial L/\partial\mathbf v=0$, so $\partial L/\partial\mathbf v$ is constant; being a function of $\mathbf v$ only, this means $\mathbf v$ is constant: the **law of inertia**.
 >
-> **2.** Now impose **Galileo's relativity principle**: the laws of mechanics are the same in all inertial frames related by $\mathbf r=\mathbf r'+\mathbf Vt$, $t=t'$ (LL (3.3)-(3.4)). For an infinitesimal boost $\mathbf v'=\mathbf v+\boldsymbol\epsilon$ the Lagrangian may change only by a total time derivative of a function of coordinates and time (LL §4):
+> **2.** Now impose **Galileo's relativity principle**: the laws of mechanics are the same in all inertial frames related by $\mathbf r=\mathbf r'+\mathbf Vt$, $t=t'$ (LL (3.3)-(3.4)).
+>
+> For an infinitesimal boost $\mathbf v'=\mathbf v+\boldsymbol\epsilon$ the Lagrangian may change only by a total time derivative of a function of coordinates and time (LL §4):
 >
 > $$L(v'^2)=L(v^2+2\mathbf v\cdot\boldsymbol\epsilon+\epsilon^2)\simeq L(v^2)+\frac{\partial L}{\partial v^2}\,2\mathbf v\cdot\boldsymbol\epsilon .$$
 >

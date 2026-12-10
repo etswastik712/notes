@@ -23,7 +23,9 @@ tags: [subject/eco-evo, type/concept, taught, extra/book, src/slides, src/paper,
 > - **Calves:** stand in about 6 minutes, walk in 30; outrun hyena within a day.
 
 > [!intuition] Following the best grass, not the most grass
-> Rain makes grass grow everywhere, but the rain-rich north and west grow tall, lean grass on poor soil, while the rain-poor south-east plains grow short, protein-rich grass on volcanic ash, though only for a few months. The herd moves onto the plains when the rains make that rich grass available, and back north and west when the plains dry out and green grass survives only there.
+> Rain makes grass grow everywhere, but the rain-rich north and west grow tall, lean grass on poor soil, while the rain-poor south-east plains grow short, protein-rich grass on volcanic ash, though only for a few months.
+>
+> The herd moves onto the plains when the rains make that rich grass available, and back north and west when the plains dry out and green grass survives only there.
 
 Used in: [[EE01 Introduction to Biology and Ecological Thinking]].
 Concepts: [[Proximate and Ultimate Causation]] · [[Predator Satiation]] · [[Emergence and Reductionism]] · [[Akaike Information Criterion]] · [[Strong Inference]].

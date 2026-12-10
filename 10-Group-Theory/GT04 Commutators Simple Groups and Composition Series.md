@@ -74,7 +74,9 @@ flowchart LR
 > A group $G\ne1$ is **simple** if its only normal subgroups are $1$ and $G$: no proper non-trivial quotient exists.
 
 > [!theorem] Theorem 2.1. An Abelian group is simple iff it is cyclic of prime order.
-> **1.** *Proof.* In an Abelian group every subgroup is normal.
+
+> [!proof]+ Proof
+> **1.** In an Abelian group every subgroup is normal.
 >
 > **2.** If $G$ is simple Abelian and $g\ne1$, then $\langle g\rangle$ is a non-trivial normal subgroup, so $\langle g\rangle=G$: $G$ is cyclic, and by Theorem 1.1 of [[GT03 Cyclic and Abelian Groups and Direct Products]] a cyclic group of order $n$ has a subgroup of each order $d\mid n$, so $n$ has no divisors besides $1,n$: $n$ is prime.
 >
@@ -97,7 +99,11 @@ flowchart LR
 > *What the proof is doing:* the elements of order dividing $p$ form a subgroup that every automorphism preserves, so it is normal in $G$, and minimality leaves only one possibility.
 
 > [!proof] Proof of Theorem 3.1
-> Let $p$ divide $|N|$ and $\Omega=\{x\in N:x^p=1\}$. As $N$ is Abelian, $\Omega$ is a subgroup; $\Omega\ne1$ by Cauchy. It is **characteristic** in $N$ (automorphisms preserve $x^p=1$), and $N\trianglelefteq G$, so $\Omega\trianglelefteq G$ (conjugation by $g$ induces an automorphism of $N$). By minimality $\Omega=N$: every element has order $1$ or $p$, so $N\cong C_p^k$ by [[GT03 Cyclic and Abelian Groups and Direct Products]] (all elements of order $\le p$ forces all cyclic factors to be $C_p$). ∎
+> Let $p$ divide $|N|$ and $\Omega=\{x\in N:x^p=1\}$. As $N$ is Abelian, $\Omega$ is a subgroup; $\Omega\ne1$ by Cauchy.
+>
+> It is **characteristic** in $N$ (automorphisms preserve $x^p=1$), and $N\trianglelefteq G$, so $\Omega\trianglelefteq G$ (conjugation by $g$ induces an automorphism of $N$).
+>
+> By minimality $\Omega=N$: every element has order $1$ or $p$, so $N\cong C_p^k$ by [[GT03 Cyclic and Abelian Groups and Direct Products]] (all elements of order $\le p$ forces all cyclic factors to be $C_p$). ∎
 > *Non-Abelian case (K–S 1.7, stated):* a minimal normal subgroup is a direct product of isomorphic simple groups $S\times\cdots\times S$. Together: a minimal normal subgroup is a direct power of one simple group.
 
 ## 4. Composition series and the Jordan–Hölder theorem

@@ -22,7 +22,9 @@ tags: [subject/diff-geometry, type/concept, extra/book, src/lecture-notes, src/b
 > [!intuition] In one picture
 > The bracket is defined by derivatives alone, so any smooth change of variables carries brackets to brackets.
 
-Checked for $F(x,y)=(xy,y/x)$, $X_1=x\partial_x+y\partial_y$, $X_2=y\partial_x+x^2\partial_y$ ($[X_1,X_2]=x^2\partial_y$ pushes to $((u/v)^{3/2},(u/v)^{1/2})$ on both sides). It is the reason left-invariant fields are closed under brackets and why $F_*:\mathrm{Lie}(G)\to\mathrm{Lie}(H)$ is a Lie algebra homomorphism ([[DM11 The Lie Algebra of a Lie Group]]); the Frobenius-necessity half is in [[DM15 Closed Subgroups and the Lie Correspondence]].
+Checked for $F(x,y)=(xy,y/x)$, $X_1=x\partial_x+y\partial_y$, $X_2=y\partial_x+x^2\partial_y$ ($[X_1,X_2]=x^2\partial_y$ pushes to $((u/v)^{3/2},(u/v)^{1/2})$ on both sides).
+
+It is the reason left-invariant fields are closed under brackets and why $F_*:\mathrm{Lie}(G)\to\mathrm{Lie}(H)$ is a Lie algebra homomorphism ([[DM11 The Lie Algebra of a Lie Group]]); the Frobenius-necessity half is in [[DM15 Closed Subgroups and the Lie Correspondence]].
 
 Used in: [[DM10 Vector Fields and Lie Brackets]], [[DM11 The Lie Algebra of a Lie Group]]. Related: [[F-Related Vector Fields]] · [[Lie Bracket of Vector Fields]] · [[Lie Group Homomorphism]].
 

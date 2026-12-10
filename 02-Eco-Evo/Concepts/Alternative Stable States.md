@@ -29,9 +29,13 @@ tags: [subject/eco-evo, type/concept, taught, extra/book, src/slides, src/paper,
 - With $b=1,\ r=1.4,\ h=1,\ p=8$ the folds are at $a=0.626$ (clear state vanishes) and $a=0.050$ (turbid state vanishes): bistable between, e.g. $a=0.4$ has $x=0.40$ (stable), $0.95$ (unstable), $1.79$ (stable).
 
 > [!example] Hysteresis in one sentence
-> Raising $a$ past 0.626 throws $x$ from about 0.72 up to 2.03 (×2.8); coming back, the system stays high until $a<0.050$, so recovery needs a cut of $1-0.050/0.626=92\,\%$ from the collapse value , not a return to $a=0.626$. **Resilience** is the size of the basin or the distance to the nearest fold; a slow loss of resilience is invisible in the state.
+> Raising $a$ past 0.626 throws $x$ from about 0.72 up to 2.03 (×2.8); coming back, the system stays high until $a<0.050$, so recovery needs a cut of $1-0.050/0.626=92\,\%$ from the collapse value , not a return to $a=0.626$.
+>
+> **Resilience** is the size of the basin or the distance to the nearest fold; a slow loss of resilience is invisible in the state.
 
-**Evidence and scope.** Shallow lakes (Lake Veluwe: vegetation collapsed in the late 1960s–70s but returned in the 1990s at far lower P), coral reefs, arid lands, oceans; catastrophe theory asks why the Sahara became desert, why reefs collapse. Early warning is difficult; near a fold the restoring slope tends to zero so the relaxation time diverges ([[Relaxation Time]]), the theoretical warning ([[Bistability and Tipping Points]]).
+**Evidence and scope.** Shallow lakes (Lake Veluwe: vegetation collapsed in the late 1960s–70s but returned in the 1990s at far lower P), coral reefs, arid lands, oceans; catastrophe theory asks why the Sahara became desert, why reefs collapse.
+
+Early warning is difficult; near a fold the restoring slope tends to zero so the relaxation time diverges ([[Relaxation Time]]), the theoretical warning ([[Bistability and Tipping Points]]).
 
 > [!pitfall] Smooth, folded, or just fast?
 > - Not every abrupt change is a fold: a response to a steep but single-valued curve (Scheffer et al.'s Fig. 1b) is reversible at the same condition.

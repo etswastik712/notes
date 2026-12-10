@@ -109,7 +109,13 @@ flowchart LR
 > [!proof] Proof · Backward induction and the AM–GM inequality (Cauchy's proof, 🔵)
 > **1.** **Backward induction** (Tao Exercise 2.2.6): if $P(n_0)$ holds and $P(k+1)\Rightarrow P(k)$ for all $k$, then $P(m)$ holds for all $m\le n_0$.
 >
-> **2.** For $\frac{a_1+\dots+a_n}n\ge\sqrt[n]{a_1\cdots a_n}$ ($a_i\ge0$): (i) $n=2$ is $(\sqrt a-\sqrt b)^2\ge0$. (ii) **Forward** by doubling, $P(n)\Rightarrow P(2n)$: apply $P(n)$ to each half and $P(2)$ to the two means, so $P(2^j)$ for all $j$. (iii) **Backward** $P(n)\Rightarrow P(n-1)$: apply $P(n)$ to $a_1,\dots,a_{n-1},g$ where $g=\sqrt[n-1]{a_1\cdots a_{n-1}}$; the right side is $(g^{n-1}g)^{1/n}=g$, so $\frac{a_1+\dots+a_{n-1}+g}n\ge g$, i.e. $a_1+\dots+a_{n-1}\ge(n-1)g$.
+> **2.** For $\frac{a_1+\dots+a_n}n\ge\sqrt[n]{a_1\cdots a_n}$ ($a_i\ge0$): (i) $n=2$ is $(\sqrt a-\sqrt b)^2\ge0$. (ii) **Forward** by doubling,
+>
+> $$
+> P(n)\Rightarrow P(2n):
+> $$
+>
+> apply $P(n)$ to each half and $P(2)$ to the two means, so $P(2^j)$ for all $j$. (iii) **Backward** $P(n)\Rightarrow P(n-1)$: apply $P(n)$ to $a_1,\dots,a_{n-1},g$ where $g=\sqrt[n-1]{a_1\cdots a_{n-1}}$; the right side is $(g^{n-1}g)^{1/n}=g$, so $\frac{a_1+\dots+a_{n-1}+g}n\ge g$, i.e. $a_1+\dots+a_{n-1}\ge(n-1)g$.
 >
 > **3.** Since $2^j$ is arbitrarily large, every $n$ lies below some $2^j$, so $P(n)$ holds for all $n\ge2$. (Random test: 18,000 draws for $n=2,\dots,9$, no violation.)
 

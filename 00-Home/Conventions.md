@@ -69,6 +69,13 @@ Keep the argument where the result is first needed. In a proof or derivation, gi
 
 Use a visible proof for the main reading route. Collapsed solutions suit independent exercises. State an imported advanced result and its assumptions, link to the in-vault proof when there is one, and mark the precise boundary when a proof is out of scope. Retain instructor and source chips locally so an original explanation never becomes evidence that an instructor taught it.
 
+**What counts as a shown step.** A first-time reader should be able to reconstruct the calculation with the text and a pencil. If a line says “expand”, show the expanded expression. If terms cancel, write them with their signs on the same line. If an integral is evaluated, show the change of variable or antiderivative, its limits, and the condition that removes a boundary term. For a proof with no algebra, give the implication, construction or counterexample that licenses the next claim.
+
+- Introduce symbols and conditions before the result. Give the result its own statement and keep the proof directly beneath it. A short list works well for independent assumptions, experimental consequences or separate cases.
+- Use a display equation at the operation it explains. An aligned calculation can track several equalities. Put the reason for a change beside it or immediately before it. Reserve a new numbered step for a change of idea, such as moving from one state to a sum over states.
+- Keep explanations, diagrams and worked checks. Let one bullet carry a connected thought, and keep quantities with their units. In observational subjects use a recorded measurement, the inference it supports and an alternative explanation where the evidence admits one.
+- Worked models for this style include the bead-to-string limit in [[QF01 From Oscillators to Classical Fields#Where the discrete stiffness comes from]], the two phase-space integrals in [[NP03 Nuclear Decay and Reaction Rates#Derive the allowed beta spectrum shape in a simple limit]], and the two integrations by parts in [[GR07 Linearised Gravity and Gravitational Waves#Why the quadrupole starts at two time derivatives]].
+
 ### Chapter (`type/chapter`)
 Numbered `CLnn Title` (`EEnn`, `QMnn`, `THnn`, `PRnn` probability, `PAnn` proofs/analysis/topology for other subjects). Sequential, self-contained, redundancy between lectures removed. Full anatomy in §7; copy [[Chapter Template]].
 ```

@@ -42,7 +42,9 @@ tags: [subject/thermo, type/chapter, taught, extra/book, extra/beyond, src/lectu
 > - state the **third law** and its four consequences, and explain its microscopic meaning ($g=1$).
 
 > [!intuition] The one-sentence story
-> The right "energy" to minimise depends on what you hold fixed: keep the system isolated and entropy is maximal; keep $T$ fixed and $F$ is minimal; keep $T$ and $P$ fixed and $G$ is minimal. Each potential is the energy with the **conjugate pair** swapped, and the equality of mixed second derivatives then gives relations between measurable quantities for free.
+> The right "energy" to minimise depends on what you hold fixed: keep the system isolated and entropy is maximal; keep $T$ fixed and $F$ is minimal; keep $T$ and $P$ fixed and $G$ is minimal.
+>
+> Each potential is the energy with the **conjugate pair** swapped, and the equality of mixed second derivatives then gives relations between measurable quantities for free.
 
 <!-- intuition-v1 -->
 ```mermaid
@@ -91,7 +93,9 @@ $$\delta G\le0,\qquad\mathrm dG=-S\,\mathrm dT-x\cdot\mathrm dJ .$$
 ## 2. Chemical work, the grand potential, and phase equilibrium
 <span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=4|Arijit, Kardar p. 4]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar - bhagwat.pdf#page=1|Bhagwat, Kardar p. 1]] · [[physics/thermodynamics-stat-mech/lecture-notes-slides/Bhagwat.pdf#page=2|Bhagwat, p. 2]]*
 
-When the number of particles changes (chemical reactions, phase equilibrium) there is **chemical work** $\bar\mathrm dW=\mu\cdot\mathrm dN$, with $\mu_\alpha$ the work needed to add a particle of species $\alpha$. Traditionally this is treated separately from mechanical work and not subtracted in $G$. For chemical equilibrium without mechanical work the right function is the **grand potential**
+When the number of particles changes (chemical reactions, phase equilibrium) there is **chemical work** $\bar\mathrm dW=\mu\cdot\mathrm dN$, with $\mu_\alpha$ the work needed to add a particle of species $\alpha$.
+
+Traditionally this is treated separately from mechanical work and not subtracted in $G$. For chemical equilibrium without mechanical work the right function is the **grand potential**
 $$\tilde G=E-TS-\mu\cdot N,\qquad\mathrm d\tilde G=-S\,\mathrm dT-J\cdot\mathrm dx-N\cdot\mathrm d\mu,$$
 minimised at equilibrium at fixed $(T,\mu,x)$.
 
@@ -183,11 +187,21 @@ Mixed second derivatives of a state function do not depend on the order of diffe
 > [!intuition] A ball in a bowl, not on a hill
 > Stable equilibrium needs the potential to be convex: $C_V>0$ and $\kappa_T>0$. If $\kappa_T$ were negative squeezing the gas would *lower* its pressure and it would collapse.
 
-A particle in a potential settles at a **minimum**, with the loss of energy to friction guaranteeing it. In thermodynamics the requirement that spontaneous changes always increase entropy constrains the **response functions**. Divide a homogeneous system at equilibrium (intensive $T,J,\mu$; extensive $E,x,N$) into two halves A and B, and let A transfer $\delta E,\delta x,\delta N$ to B at fixed totals; to first order the intensive variables of A change by $\delta T,\delta J,\delta\mu$ and those of B by the opposite amounts. Expanding $S=S_A+S_B=\sum(E/T-J\cdot x/T-\mu N/T)$ about equilibrium (the first-order terms vanish) gives the second-order change
+A particle in a potential settles at a **minimum**, with the loss of energy to friction guaranteeing it.
+
+In thermodynamics the requirement that spontaneous changes always increase entropy constrains the **response functions**.
+
+Divide a homogeneous system at equilibrium (intensive $T,J,\mu$; extensive $E,x,N$) into two halves A and B, and let A transfer $\delta E,\delta x,\delta N$ to B at fixed totals; to first order the intensive variables of A change by $\delta T,\delta J,\delta\mu$ and those of B by the opposite amounts.
+
+Expanding $S=S_A+S_B=\sum(E/T-J\cdot x/T-\mu N/T)$ about equilibrium (the first-order terms vanish) gives the second-order change
 $$\delta S=-\frac{2}{T_A}\big[\delta T\,\delta S_A+\delta J\cdot\delta x+\delta\mu\,\delta N\big].$$
 **Stable equilibrium** requires $\delta S\le0$, i.e.
 $$\boxed{\ \delta T\,\delta S+\delta J\cdot\delta x+\delta\mu\cdot\delta N\ \ge\ 0\ }$$
-which applies to any part of the system and for any constraints (all coordinates enter symmetrically). Taking variations in $(T,x)$ at $\delta N=0$, write $\delta S=(\partial S/\partial T)_x\delta T+(\partial S/\partial x_i)_T\delta x_i$ and $\delta J_i=(\partial J_i/\partial T)_x\delta T+(\partial J_i/\partial x_j)_T\delta x_j$. The cross terms $\delta T\,\delta x_i$ carry the coefficient $(\partial S/\partial x_i)_T+(\partial J_i/\partial T)_x$, which is zero by the Maxwell relation from $F$ (I.55), and
+which applies to any part of the system and for any constraints (all coordinates enter symmetrically).
+
+Taking variations in $(T,x)$ at $\delta N=0$, write $\delta S=(\partial S/\partial T)_x\delta T+(\partial S/\partial x_i)_T\delta x_i$ and $\delta J_i=(\partial J_i/\partial T)_x\delta T+(\partial J_i/\partial x_j)_T\delta x_j$.
+
+The cross terms $\delta T\,\delta x_i$ carry the coefficient $(\partial S/\partial x_i)_T+(\partial J_i/\partial T)_x$, which is zero by the Maxwell relation from $F$ (I.55), and
 $$\Big(\frac{\partial S}{\partial T}\Big)_x(\delta T)^2+\Big(\frac{\partial J_i}{\partial x_j}\Big)_T\delta x_i\delta x_j\ge0 .$$
 This is a quadratic form that must be positive for all $\delta T,\delta x$. Consequences:
 
@@ -197,13 +211,17 @@ This is a quadratic form that must be positive for all $\delta T,\delta x$. Cons
 - **The critical point.** At $T_c$ where $(\partial P/\partial V)_{T_c}=0$, expand $\delta P=\partial_VP\,\delta V+\tfrac12\partial^2_VP\,\delta V^2+\tfrac16\partial_V^3P\,\delta V^3$. The stability condition $-\delta P\,\delta V\ge0$ forces $\partial_V^2P=0$ and $\partial_V^3P<0$: the critical isotherm has an inflexion with negative slope. This is how the critical point of **van der Waals** isotherms is located (TH01).
 
 > [!example] Van der Waals CO$_2$ (🔵, recomputed)
-> Isotherms with $a=0.364$, $b=4.267\times10^{-5}$: at 280 K the region $(\partial P/\partial V)_T>0$ spans $95$–$185$ cm$^3$ mol$^{-1}$; at 300 K it shrinks to $113$–$147$ cm$^3$ mol$^{-1}$; at $T_c=304$ K it has closed to a point (the critical point, $V_c=128$ cm$^3$ mol$^{-1}$); above $T_c$ the system is stable at every volume. States in the red region are **unstable** and cannot exist in equilibrium: the gas separates into two phases (liquid and vapour) instead (Fig. TH5.1).
+> Isotherms with $a=0.364$, $b=4.267\times10^{-5}$: at 280 K the region $(\partial P/\partial V)_T>0$ spans $95$–$185$ cm$^3$ mol$^{-1}$; at 300 K it shrinks to $113$–$147$ cm$^3$ mol$^{-1}$; at $T_c=304$ K it has closed to a point (the critical point, $V_c=128$ cm$^3$ mol$^{-1}$); above $T_c$ the system is stable at every volume.
+>
+> States in the red region are **unstable** and cannot exist in equilibrium: the gas separates into two phases (liquid and vapour) instead (Fig. TH5.1).
 
 ![[fig_th05_vdw.png]]
 *Figure TH5.1. A: van der Waals isotherms of CO$_2$; red marks $(\partial P/\partial V)_T>0$. B: this unstable (spinodal) region closes at the critical temperature.*
 
 > [!extra-beyond]- 🔵 Extra (beyond): signs that follow
-> From §4, $C_P-C_V=TV\alpha_P^2/\kappa_T\ge0$ and $C_V\ge0$ give $C_P\ge C_V\ge0$; and $\gamma=C_P/C_V=\kappa_T/\kappa_S\ge1$ (TH03). Stability is why a normal substance **cannot** have negative heat capacity or negative compressibility; "negative" values occur only in the spinodal of phase transitions or in self-gravitating systems.
+> From §4, $C_P-C_V=TV\alpha_P^2/\kappa_T\ge0$ and $C_V\ge0$ give $C_P\ge C_V\ge0$; and $\gamma=C_P/C_V=\kappa_T/\kappa_S\ge1$ (TH03).
+>
+> Stability is why a normal substance **cannot** have negative heat capacity or negative compressibility; "negative" values occur only in the spinodal of phase transitions or in self-gravitating systems.
 
 ## 6. The third law
 <span class="scope-taught">taught</span> *[[physics/thermodynamics-stat-mech/lecture-notes-slides/Kardar.pdf#page=4|Arijit, Kardar p. 4]]* · <span class="scope-extra-book">extra · book</span> *MIT 8.333 L4 for further consequences*

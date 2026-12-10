@@ -27,7 +27,9 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 - The geometry is tied to the **universality** of the period-doubling cascade: the ratio of successive gaps is $\delta=4.669$ and the ratio of branch widths is $\alpha=2.503$ (both properties of the *class* of single-hump maps).
 
 > [!example] Box-counting in one line
-> Cover a set with squares of side $\epsilon$; if $N(\epsilon)\propto\epsilon^{-D}$ then $D$ is its box-counting dimension: a line has $D=1$, a plane $D=2$, the middle-thirds Cantor set $D=\ln2/\ln3=0.63$. The attractor of a chaotic map is a Cantor-like set in the state space: infinitely many layers, zero length in the one-dimensional case.
+> Cover a set with squares of side $\epsilon$; if $N(\epsilon)\propto\epsilon^{-D}$ then $D$ is its box-counting dimension: a line has $D=1$, a plane $D=2$, the middle-thirds Cantor set $D=\ln2/\ln3=0.63$.
+>
+> The attractor of a chaotic map is a Cantor-like set in the state space: infinitely many layers, zero length in the one-dimensional case.
 
 The slide says "the principle remains the same" for the Ricker diagram: the self-similarity is the same although the pictures differ.
 

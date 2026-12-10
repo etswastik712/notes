@@ -123,10 +123,14 @@ The mean free path also sets the **transport coefficients** (viscosity, thermal 
 
 A **microstate** specifies the state of every particle; a **macrostate** specifies only $E,V,N$. Postulate: in equilibrium of an isolated system all accessible microstates are equally likely. If $\Omega(E,V,N)$ is their number,
 $$\boxed{\ S=k_B\ln\Omega\ }$$
-which matches the thermodynamic $S$: $1/T=\partial S/\partial E$ ([[TH04 The Second Law Carnot Engines and Entropy]]). The second law becomes: **the macrostate with the most microstates is overwhelmingly the most probable**; the third law ([[TH05 Potentials Maxwell Relations Stability and the Third Law]]) is $\Omega=1$ at $T=0$ (unique ground state).
+which matches the thermodynamic $S$: $1/T=\partial S/\partial E$ ([[TH04 The Second Law Carnot Engines and Entropy]]).
+
+The second law becomes: **the macrostate with the most microstates is overwhelmingly the most probable**; the third law ([[TH05 Potentials Maxwell Relations Stability and the Third Law]]) is $\Omega=1$ at $T=0$ (unique ground state).
 
 > [!example] Free expansion by counting (recomputed)
-> Doubling the volume doubles the positions available to each of $N$ molecules, so $\Omega\to2^N\Omega$ and $\Delta S=k_B\ln2^N=Nk_B\ln2$; for $N=N_A$: $5.763$ J K$^{-1}$, identical to $R\ln2$ from the reversible calculation. The probability that all molecules are found back in one half is $2^{-N}$: not forbidden, merely never seen.
+> Doubling the volume doubles the positions available to each of $N$ molecules, so $\Omega\to2^N\Omega$ and $\Delta S=k_B\ln2^N=Nk_B\ln2$; for $N=N_A$: $5.763$ J K$^{-1}$, identical to $R\ln2$ from the reversible calculation.
+>
+> The probability that all molecules are found back in one half is $2^{-N}$: not forbidden, merely never seen.
 
 For $N$ identical, non-interacting point particles in volume $V$, counting phase space (dividing by $N!$ and by $h^{3N}$ so the count is dimensionless and extensive) gives the **Sackur-Tetrode entropy**:
 $$\boxed{\ S=Nk_B\Big[\ln\Big(\frac VN\Big(\frac{2\pi mk_BT}{h^2}\Big)^{3/2}\Big)+\frac52\Big]\ }$$

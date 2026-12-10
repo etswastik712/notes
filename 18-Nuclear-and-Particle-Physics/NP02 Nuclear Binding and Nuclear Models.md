@@ -79,14 +79,26 @@ $$
 
 ### Infer saturation from a radius model
 
-For a uniform spherical density normalise $4\pi\rho_0 R^3/3=A$. If $R=r_0A^{1/3}$ then $\rho_0=3/(4\pi r_0^3)$. With $r_0=1.2$ fm this crude density is $0.138$ nucleons per $\mathrm{fm^3}$. The radial mean square is
-$$
-\langle r^2\rangle
-=\frac{\int_0^R4\pi r^4\rho_0\,dr}{\int_0^R4\pi r^2\rho_0\,dr}
-=\frac35R^2.
-$$
-- A measured rms charge radius and a sharp support radius describe different things. Real nuclei need a density that varies near the surface and may be deformed.
-- Electrons respond to charge, and hadronic measurements can help constrain neutron distributions.
+> [!model] Uniform sphere with a sharp radius
+> Let $A$ count nucleons, $\rho_0$ be their constant number density, and $R=r_0 A^{1/3}$. A thin spherical shell has volume $4\pi r^2dr$. Normalising the distribution shows how its radius can grow while its density stays fixed:
+> $$
+> A=\int_0^R4\pi r^2\rho_0\,dr=\frac{4\pi\rho_0 R^3}{3}
+> \quad\Longrightarrow\quad
+> \rho_0=\frac{3A}{4\pi r_0^3 A}=\frac{3}{4\pi r_0^3}.
+> $$
+> At $r_0=1.2\,\mathrm{fm}$ this gives about $0.138$ nucleons per $\mathrm{fm}^3$.
+
+> [!derivation]+ Convert the edge radius to an rms radius
+> **1. Weight a shell by its probability.** A randomly chosen nucleon lies in the shell with probability $dP=4\pi r^2\rho_0\,dr/A$. Thus weighting by the *squared* distance introduces a second factor of $r^2$.
+> $$
+> \begin{aligned}
+> \langle r^2\rangle&=\int_0^R r^2\,dP
+> =\frac{4\pi\rho_0\int_0^R r^4dr}{4\pi\rho_0\int_0^R r^2dr}\\
+> &=\frac{[r^5/5]_0^R}{[r^3/3]_0^R}
+> =\frac{R^5}{5}\frac3{R^3}=\tfrac35 R^2 .
+> \end{aligned}
+> $$
+> **2. Interpret the measurement.** $r_{\rm rms}=\sqrt{3/5}\,R<R$, as required for a nontrivial distribution supported inside the sphere. Electrons probe the charge distribution. Its rms radius converts to a sharp radius by this factor only within the uniform model. Real nuclei can have diffuse edges or deformation, and hadronic measurements help constrain the neutron distribution.
 
 > [!intuition] A diffuse edge changes one radius more than another
 > A little charge far from the centre matters strongly to an average weighted by $r^2$. Two distributions can enclose nearly the same charge inside one nominal radius while having different rms radii.
@@ -124,7 +136,11 @@ $$
 - A layer of thickness $\ell$ at the surface misses some of these neighbours. Its population scales as $4\pi R^2\ell\,\rho_0\propto A^{2/3}$.
 - These counts explain the powers and the opposite signs of the bulk and surface terms. They do not determine the empirical coefficients.
 
-Where could a finite length come from in a field description? In natural units consider the static response of a free scalar to a point source, $(-\nabla^2+m^2)G=\delta^3(\mathbf r)$. Away from the source spherical symmetry gives $\nabla^2 G=(rG)''/r$. Thus $rG$ solves $u''=m^2u$. Keep the decaying exponential at infinity for $m>0$. The coefficient follows by integrating over a tiny sphere: the volume integral of $m^2G$ tends to zero, leaving $-4\pi r^2G'\to1$. Consequently
+Where could a finite length come from in a field description? In natural units consider the static response of a free scalar to a point source, $(-\nabla^2+m^2)G=\delta^3(\mathbf r)$.
+
+Away from the source spherical symmetry gives $\nabla^2 G=(rG)''/r$. Thus $rG$ solves $u''=m^2u$. Keep the decaying exponential at infinity for $m>0$.
+
+The coefficient follows by integrating over a tiny sphere: the volume integral of $m^2G$ tends to zero, leaving $-4\pi r^2G'\to1$. Consequently
 $$
 G(r)=\frac{e^{-mr}}{4\pi r}.
 $$
@@ -145,7 +161,13 @@ $$
 >
 > **2.** At intermediate radius $r$, the enclosed charge is $Q(r)=Ze(r/R)^3$ and the differential charge is $dQ=3Ze\,r^2\,dr/R^3$. Bringing the next shell to $r$ contributes $Q(r)dQ/(4\pi\epsilon_0 r)$.
 >
-> **3.** Integrate $r^4$ to obtain $U_C=3(Ze)^2/(20\pi\epsilon_0 R)$. Dividing by charge pairs suggests using $Z(Z-1)$ in a fit to exclude self-energy.
+> **3.** Integrate $r^4$ to obtain
+>
+> $$
+> U_C=3(Ze)^2/(20\pi\epsilon_0 R).
+> $$
+>
+> Dividing by charge pairs suggests using $Z(Z-1)$ in a fit to exclude self-energy.
 >
 > **4.** Inserting $R\propto A^{1/3}$ gives the Coulomb scaling.
 >

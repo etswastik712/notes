@@ -58,7 +58,11 @@ flowchart LR
 
 ## 1. From the microcanonical to the canonical ensemble
 
-Let a system $S$ with microstates $\mu$ and energies $E_\mu$ be in thermal contact with a **reservoir** $R$ much larger than $S$, with total energy $E$ shared and everything else fixed. The combined system is isolated, so by the postulate of SM02 all microstates of $S\cup R$ with $E_S+E_R=E$ are equally likely. The probability that $S$ is in the *particular* microstate $\mu$ is therefore proportional to the number of states of the reservoir compatible with it,
+Let a system $S$ with microstates $\mu$ and energies $E_\mu$ be in thermal contact with a **reservoir** $R$ much larger than $S$, with total energy $E$ shared and everything else fixed.
+
+The combined system is isolated, so by the postulate of SM02 all microstates of $S\cup R$ with $E_S+E_R=E$ are equally likely.
+
+The probability that $S$ is in the *particular* microstate $\mu$ is therefore proportional to the number of states of the reservoir compatible with it,
 $$p(\mu)\propto\Omega_R(E-E_\mu)=\exp\Big[\frac{S_R(E-E_\mu)}{k_B}\Big].$$
 Expand about $E_\mu=0$ (small compared with the total energy):
 $$
@@ -77,7 +81,9 @@ $$\boxed{\ p(\mu)=\frac{e^{-\beta E_\mu}}{Z},\qquad Z(T,\{\text{parameters}\})=\
 > - The temperature is the exchange rate between energy and logarithm-of-ways.
 
 > [!pitfall] The sum is over **states**, not levels
-> If a level $\epsilon_n$ has degeneracy $g_n$ then $Z=\sum_ng_ne^{-\beta\epsilon_n}$, and the probability that the system is *in the level* is $g_ne^{-\beta\epsilon_n}/Z$. A level with a larger energy but many more states can be more probable than the ground state: $F=E-TS$ is exactly this competition (§2.3, and again in the hydrogen atom of §6).
+> If a level $\epsilon_n$ has degeneracy $g_n$ then $Z=\sum_ng_ne^{-\beta\epsilon_n}$, and the probability that the system is *in the level* is $g_ne^{-\beta\epsilon_n}/Z$.
+>
+> A level with a larger energy but many more states can be more probable than the ground state: $F=E-TS$ is exactly this competition (§2.3, and again in the hydrogen atom of §6).
 
 ### 1.1 Three routes to the same distribution, and when it fails
 The Boltzmann distribution can be reached by three independent arguments, which is why it is so robust:
@@ -185,7 +191,9 @@ $$\ln Z=\frac{S(E^*)}{k_B}-\beta E^*+O(\ln N)\quad\Longleftrightarrow\quad F=E^*
 - The width of the peak is $\delta E=\sqrt{k_BT^2C_V}\propto\sqrt N$, i.e. $\delta E/E\sim1/\sqrt N$: a canonical system has an energy as sharp as an isolated one.
 
 > [!pitfall] When ensembles are *not* equivalent
-> Equivalence needs $S(E)$ concave (positive $C_V$) and short-range interactions. **(i)** At a **first-order transition** the integrand has two peaks and the canonical $E$ distribution is bimodal: the microcanonical $S(E)$ has a convex dip (the latent heat is the width of the gap); **(ii)** for **long-range** (gravitational) interactions the microcanonical $C_V$ can be negative, which a system in a bath cannot have (stability); stars and globular clusters are the known examples ([[SM07 Equipartition the Virial Theorem and Magnetic Systems]] §4).
+> Equivalence needs $S(E)$ concave (positive $C_V$) and short-range interactions.
+>
+> **(i)** At a **first-order transition** the integrand has two peaks and the canonical $E$ distribution is bimodal: the microcanonical $S(E)$ has a convex dip (the latent heat is the width of the gap); **(ii)** for **long-range** (gravitational) interactions the microcanonical $C_V$ can be negative, which a system in a bath cannot have (stability); stars and globular clusters are the known examples ([[SM07 Equipartition the Virial Theorem and Magnetic Systems]] §4).
 
 ### 3.2 Energy of an ideal gas: an exact Gamma law
 For $N$ ideal-gas atoms in a bath, $\Omega(E)\propto E^{3N/2-1}$ (SM02 §6), so the energy density in the canonical ensemble is
@@ -207,7 +215,9 @@ $$\langle E\rangle=\tfrac{3N}2k_BT,\quad\mathrm{Var}E=\tfrac{3N}2(k_BT)^2,\quad\
 > - For $N=10^{23}$ the distribution is Gaussian to $10^{-12}$ and "the energy is $\tfrac32Nk_BT$" is an exact statement for all practical purposes.
 
 ### 3.3 The thermodynamic limit and small systems
-The free energy is extensive in a precise sense (**van Hove**, quoted): for stable, tempered interactions the limit $f(T,v)=\lim_{N\to\infty}F/N$ at fixed $v=V/N$ exists, is independent of the shape of the container, and is convex in $v$; this is what makes the thermodynamics of SM02–SM03 well defined. For *finite* $N$ the ensembles differ at order $1/N$ (cumulants of $E$: the Gamma law of §3.2, skewness $\sqrt{8/3N}$), and for tiny systems the energy distribution of the canonical ensemble has real width: the **fluctuation theorems** and the thermodynamics of small systems (SM31, planned) live in that regime.
+The free energy is extensive in a precise sense (**van Hove**, quoted): for stable, tempered interactions the limit $f(T,v)=\lim_{N\to\infty}F/N$ at fixed $v=V/N$ exists, is independent of the shape of the container, and is convex in $v$; this is what makes the thermodynamics of SM02–SM03 well defined.
+
+For *finite* $N$ the ensembles differ at order $1/N$ (cumulants of $E$: the Gamma law of §3.2, skewness $\sqrt{8/3N}$), and for tiny systems the energy distribution of the canonical ensemble has real width: the **fluctuation theorems** and the thermodynamics of small systems (SM31, planned) live in that regime.
 
 ## 4. Classical systems: ideal gas, velocities, atmosphere
 
@@ -414,7 +424,9 @@ $$\mathcal Z_G(T,P,N)=\frac1{V_0}\int_0^\infty\mathrm dV\,e^{-\beta PV}Z(T,V,N),
 
 ## Provenance
 
-The [[TH09 Microstates Macrostates and Multiplicity#TD2213 Tutorial 4: counting with and without an energy constraint|TH09 notebook extension]] computes an exact marginal for a finite oscillator bath. The [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=13|Arun notebook, p. 13]] uses this route to motivate the exponential weight and partition function.
+The [[TH09 Microstates Macrostates and Multiplicity#TD2213 Tutorial 4: counting with and without an energy constraint|TH09 notebook extension]] computes an exact marginal for a finite oscillator bath.
+
+The [[physics/thermodynamics-stat-mech/lecture-notes-slides/arun.pdf#page=13|Arun notebook, p. 13]] uses this route to motivate the exponential weight and partition function.
 > [!provenance]- Source map for this chapter
 > | Topic | Source | Origin |
 > |---|---|---|

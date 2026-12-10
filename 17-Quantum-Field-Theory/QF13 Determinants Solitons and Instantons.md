@@ -107,7 +107,13 @@ $$
 >
 > **2. Obtain a recurrence for its determinant.**
 >
-> Expanding along the last row at a general $j$ gives $D_j=b_jD_{j-1}-D_{j-2}$. The second term comes from selecting both off-diagonal neighbours in the determinant.
+> Expanding along the last row at a general $j$ gives
+>
+> $$
+> D_j=b_jD_{j-1}-D_{j-2}.
+> $$
+>
+> The second term comes from selecting both off-diagonal neighbours in the determinant.
 >
 > **3. Match the recurrence to an initial-value solution.**
 >
@@ -166,7 +172,11 @@ $$
 >
 > **5.** For an Abelian Higgs vortex in two spatial dimensions, write $\phi(r,\theta)\to(v/\sqrt2)e^{in\theta}$ at large $r$.
 >
-> - To have finite energy, angular covariant gradients must vanish asymptotically, hence $\oint q\,\mathbf A\cdot d\mathbf l=2\pi n$.
+> - To have finite energy, angular covariant gradients must vanish asymptotically, hence
+>
+>   $$
+>   \oint q\,\mathbf A\cdot d\mathbf l=2\pi n.
+>   $$
 > - Stokes's theorem gives flux $2\pi n/q$ in the present sign convention. Continuity forces the order parameter to vanish at a nonzero-winding core in a regular gauge.
 > - Far from the core the magnetic field is screened on the vector mass scale.
 >

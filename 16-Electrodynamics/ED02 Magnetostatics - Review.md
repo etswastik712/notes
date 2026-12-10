@@ -20,7 +20,9 @@ tags: [subject/electrodynamics, type/chapter, taught, extra/book, extra/beyond, 
 > [!warning] Source status (every citation below was read in this session)
 > Overview item *"review of electro- and magnetostatics"* (PH3114 outline; stated prerequisite Griffiths Ch. 1-6, so this is a **short review** that fixes the statements and numbers used in ED03-ED11). **Griffiths and Jackson carry equal weight.**
 >
-> **Read directly (Griffiths, printed pp., pdf = printed + 19):** §5.1 (Lorentz force, currents; equation-numbered passages and the cycloid) pp. 212-222; §5.2 (Biot-Savart, wire, force between wires, loop on the axis) pp. 223-228; §5.3 (divergence and curl of $\mathbf B$, Ampère's law, examples) pp. 229-238; §5.4 (vector potential, gauge, boundary conditions, multipole expansion, dipole) pp. 243-256, 263-264; §6.1-6.4 (magnetization, bound currents, $\mathbf H$, boundary conditions, linear media) pp. 267-287 and the equations (6.34)-(6.35) as stated in problems. **Jackson (Ch. 5 is SI, running header "-SI"; printed pp., pdf = printed + 26):** §5.1-5.4 pp. 174-181; §5.5 (the circular loop, partly) pp. 181-184; §5.6 (localized current distribution, magnetic moment) pp. 184-186; §5.8 (macroscopic equations, boundary conditions on $\mathbf B$ and $\mathbf H$) pp. 191-194; §5.10 (uniformly magnetized sphere) pp. 198-200.
+> **Read directly (Griffiths, printed pp., pdf = printed + 19):** §5.1 (Lorentz force, currents; equation-numbered passages and the cycloid) pp. 212-222; §5.2 (Biot-Savart, wire, force between wires, loop on the axis) pp. 223-228; §5.3 (divergence and curl of $\mathbf B$, Ampère's law, examples) pp. 229-238; §5.4 (vector potential, gauge, boundary conditions, multipole expansion, dipole) pp. 243-256, 263-264; §6.1-6.4 (magnetization, bound currents, $\mathbf H$, boundary conditions, linear media) pp. 267-287 and the equations (6.34)-(6.35) as stated in problems.
+>
+> **Jackson (Ch. 5 is SI, running header "-SI"; printed pp., pdf = printed + 26):** §5.1-5.4 pp. 174-181; §5.5 (the circular loop, partly) pp. 181-184; §5.6 (localized current distribution, magnetic moment) pp. 184-186; §5.8 (macroscopic equations, boundary conditions on $\mathbf B$ and $\mathbf H$) pp. 191-194; §5.10 (uniformly magnetized sphere) pp. 198-200.
 >
 > - **Not cited because not read:** Griffiths §5.3.4 (comparison of magnetostatics and electrostatics), §6.1.1-6.1.3 (atomic origin of dia-/paramagnetism), §6.4.2 beyond a mention (ferromagnetism); Jackson §5.7 (force, torque and energy of a localized distribution; only its last page, p. 191, was read), §5.9, §5.11-5.14 and Faraday's law §5.15 onwards.
 > - Jackson's equations garbled in my copy ((5.82), (5.88)-(5.89), (5.105)) are described, not quoted. All numbers in the worked examples are computed in `scripts/ed02_numbers.py` and marked 🔵.
@@ -95,7 +97,9 @@ $$\mathbf B=\frac{\mu_0I}{2\pi s}\hat{\boldsymbol\phi},\qquad\text{force per uni
 <span class="scope-taught">taught</span>
 
 > [!derivation] Derivation · Divergence, curl and Ampère's law (Griffiths §5.3, Jackson §5.3)
-> **1.** From (5.47) $\mathbf B=\frac{\mu_0}{4\pi}\int\frac{\mathbf J\times\hat{\boldsymbol{\mathfrak r}}}{\mathfrak r^2}d\tau'$, Griffiths computes the divergence using $\nabla\cdot(\mathbf J\times\hat{\boldsymbol{\mathfrak r}}/\mathfrak r^2)=\ldots$ and $\nabla\times(\hat{\boldsymbol{\mathfrak r}}/\mathfrak r^2)=0$ (5.48)-(5.50): $\nabla\cdot\mathbf B=0$. For the curl he uses $\nabla\cdot(\hat{\boldsymbol{\mathfrak r}}/\mathfrak r^2)=4\pi\delta^3$ (5.53) and $\nabla\cdot\mathbf J=0$, obtaining
+> **1.** From (5.47) $\mathbf B=\frac{\mu_0}{4\pi}\int\frac{\mathbf J\times\hat{\boldsymbol{\mathfrak r}}}{\mathfrak r^2}d\tau'$, Griffiths computes the divergence using $\nabla\cdot(\mathbf J\times\hat{\boldsymbol{\mathfrak r}}/\mathfrak r^2)=\ldots$ and $\nabla\times(\hat{\boldsymbol{\mathfrak r}}/\mathfrak r^2)=0$ (5.48)-(5.50): $\nabla\cdot\mathbf B=0$.
+>
+> For the curl he uses $\nabla\cdot(\hat{\boldsymbol{\mathfrak r}}/\mathfrak r^2)=4\pi\delta^3$ (5.53) and $\nabla\cdot\mathbf J=0$, obtaining
 >
 > $$\boxed{\nabla\cdot\mathbf B=0,\qquad\nabla\times\mathbf B=\mu_0\mathbf J}\ \ (5.50),(5.56),\qquad\oint\mathbf B\cdot d\mathbf l=\mu_0I_{\rm enc}\ \ (5.44),(5.57).$$
 >
@@ -122,11 +126,15 @@ $$\mathbf B=\frac{\mu_0I}{2\pi s}\hat{\boldsymbol\phi},\qquad\text{force per uni
 
 $$\nabla\cdot\mathbf A=0\ (5.63),\qquad\nabla^2\mathbf A=-\mu_0\mathbf J\ (5.64),\qquad\mathbf A(\mathbf r)=\frac{\mu_0}{4\pi}\int\frac{\mathbf J(\mathbf r')}{\mathfrak r}d\tau'\ (5.65),$$
 
-three Poisson equations, one per **Cartesian** component (Griffiths footnote 19: in curvilinear coordinates the unit vectors vary, so $\nabla^2A_r\ne-\mu_0J_r$); line and surface versions (5.66); Jackson (5.28)-(5.32): the general solution is $\mathbf A=\frac{\mu_0}{4\pi}\int\frac{\mathbf J(\mathbf x')}{|\mathbf x-\mathbf x'|}d^3x'+\nabla\psi$ (5.28), and in the Coulomb gauge $\psi$ is a constant (5.32) (his reason: $\nabla\cdot\mathbf A=0$ reduces to $\nabla^2\psi=0$ since $\nabla'\cdot\mathbf J=0$). Griffiths' examples: a spinning charged shell (Example 5.11) has $\mathbf A\propto\boldsymbol\omega\times\mathbf r$ inside, $\mathbf A=\frac{\mu_0R\sigma}{3}(\boldsymbol\omega\times\mathbf r)$ (5.68)-(5.69), and a uniform interior field $\mathbf B=\frac23\mu_0\sigma R\boldsymbol\omega$ (5.70); an **infinite solenoid** has
+three Poisson equations, one per **Cartesian** component (Griffiths footnote 19: in curvilinear coordinates the unit vectors vary, so $\nabla^2A_r\ne-\mu_0J_r$); line and surface versions (5.66); Jackson (5.28)-(5.32): the general solution is $\mathbf A=\frac{\mu_0}{4\pi}\int\frac{\mathbf J(\mathbf x')}{|\mathbf x-\mathbf x'|}d^3x'+\nabla\psi$ (5.28), and in the Coulomb gauge $\psi$ is a constant (5.32) (his reason: $\nabla\cdot\mathbf A=0$ reduces to $\nabla^2\psi=0$ since $\nabla'\cdot\mathbf J=0$).
+
+Griffiths' examples: a spinning charged shell (Example 5.11) has $\mathbf A\propto\boldsymbol\omega\times\mathbf r$ inside, $\mathbf A=\frac{\mu_0R\sigma}{3}(\boldsymbol\omega\times\mathbf r)$ (5.68)-(5.69), and a uniform interior field $\mathbf B=\frac23\mu_0\sigma R\boldsymbol\omega$ (5.70); an **infinite solenoid** has
 
 $$\mathbf A=\frac{\mu_0nI}2s\hat{\boldsymbol\phi}\ (s\le R),\qquad\mathbf A=\frac{\mu_0nIR^2}{2s}\hat{\boldsymbol\phi}\ (s\ge R)\ \ (5.72),(5.73),$$
 
-with $\oint\mathbf A\cdot d\mathbf l=\int\mathbf B\cdot d\mathbf a=\Phi$ (5.71). **Boundary conditions across a surface current $\mathbf K$:** $B^\perp$ continuous (5.74), $B^\parallel$ jumps by $\mu_0K$ (5.75), combined $\mathbf B_{\rm above}-\mathbf B_{\rm below}=\mu_0(\mathbf K\times\hat{\mathbf n})$ (5.76); the vector potential is continuous (5.77) with $\partial\mathbf A_{\rm above}/\partial n-\partial\mathbf A_{\rm below}/\partial n=-\mu_0\mathbf K$ (5.78).
+with $\oint\mathbf A\cdot d\mathbf l=\int\mathbf B\cdot d\mathbf a=\Phi$ (5.71).
+
+**Boundary conditions across a surface current $\mathbf K$:** $B^\perp$ continuous (5.74), $B^\parallel$ jumps by $\mu_0K$ (5.75), combined $\mathbf B_{\rm above}-\mathbf B_{\rm below}=\mu_0(\mathbf K\times\hat{\mathbf n})$ (5.76); the vector potential is continuous (5.77) with $\partial\mathbf A_{\rm above}/\partial n-\partial\mathbf A_{\rm below}/\partial n=-\mu_0\mathbf K$ (5.78).
 
 > [!example] Worked example 4: the solenoid potential in numbers (🔵)
 > $n=2000$ m$^{-1}$, $I=1$ A, $R=3$ cm (`ed02_numbers.py` §4): $\nabla\times\mathbf A$ from finite differences gives $(0,0,2.513\times10^{-3})$ T inside $=\mu_0nI$ and exactly $0$ outside, while $\mathbf A\ne0$ outside; the circulation of $\mathbf A$ around $s=5$ cm is $7.106115\times10^{-6}$ T m$^2$ and equals $B\pi R^2=7.106115\times10^{-6}$ T m$^2$. The field vanishes outside but the potential does not: only its curl is physical here, which is the first hint of why ED08 treats $\mathbf A$ and $V$ as the fundamental objects of electrodynamics.
@@ -148,7 +156,9 @@ $$\mathbf A_{\rm dip}=\frac{\mu_0}{4\pi}\frac{\mathbf m\times\hat{\mathbf r}}{r^
 - For a plane loop $m=IA$.
 
 > [!example] Worked example 5: how good is the dipole field of a loop? (🔵)
-> A loop with $a=1$ cm, $I=1$ A ($m=\pi a^2I=3.14\times10^{-4}$ A m$^2$) at $\theta=60^\circ$ (`ed02_numbers.py` §5): the relative difference between the numerical Biot-Savart field and the dipole formula is $1.094\times10^{-1}$, $1.007\times10^{-2}$, $1.121\times10^{-3}$ at $r/a=3,10,30$: it follows $(a/r)^2=1.11\times10^{-1},\,1.00\times10^{-2},\,1.11\times10^{-3}$, the relative size of the next multipole (Fig. ED02.1 B). On the axis at $z=10$ cm the dipole field is $\mu_0m/2\pi z^3=6.283\times10^{-8}$ T and the exact loop field is smaller by $(1+a^2/z^2)^{-3/2}\approx1-\frac32\times10^{-2}$.
+> A loop with $a=1$ cm, $I=1$ A ($m=\pi a^2I=3.14\times10^{-4}$ A m$^2$) at $\theta=60^\circ$ (`ed02_numbers.py` §5): the relative difference between the numerical Biot-Savart field and the dipole formula is $1.094\times10^{-1}$, $1.007\times10^{-2}$, $1.121\times10^{-3}$ at $r/a=3,10,30$: it follows $(a/r)^2=1.11\times10^{-1},\,1.00\times10^{-2},\,1.11\times10^{-3}$, the relative size of the next multipole (Fig. ED02.1 B).
+>
+> On the axis at $z=10$ cm the dipole field is $\mu_0m/2\pi z^3=6.283\times10^{-8}$ T and the exact loop field is smaller by $(1+a^2/z^2)^{-3/2}\approx1-\frac32\times10^{-2}$.
 
 ## 6. Magnetic fields in matter (Griffiths Ch. 6, Jackson §5.8, §5.10)
 <span class="scope-taught">taught</span>
@@ -156,7 +166,9 @@ $$\mathbf A_{\rm dip}=\frac{\mu_0}{4\pi}\frac{\mathbf m\times\hat{\mathbf r}}{r^
 > [!derivation] Derivation · Magnetic fields in matter (Griffiths Ch. 6, Jackson §5.8, §5.10)
 > **1.** **Torque and force on a dipole.** $\mathbf N=\mathbf m\times\mathbf B$ (6.1) and, for an infinitesimal loop, $\mathbf F=\nabla(\mathbf m\cdot\mathbf B)$ (6.3); the energy of a dipole in a field is $U=-\mathbf m\cdot\mathbf B$ (6.34, derived in Griffiths' Problem as stated) and the interaction of two dipoles $U=\frac{\mu_0}{4\pi r^3}[\mathbf m_1\cdot\mathbf m_2-3(\mathbf m_1\cdot\hat{\mathbf r})(\mathbf m_2\cdot\hat{\mathbf r})]$ (6.35, as stated).
 >
-> **2.** **Bound currents.** Magnetization $\mathbf M$ is the dipole moment per unit volume (6.9) (Jackson (5.76), $\mathbf M=\sum N_i\langle\mathbf m_i\rangle$). The potential of a magnetized object, $\mathbf A=\frac{\mu_0}{4\pi}\int\frac{\mathbf M(\mathbf r')\times\hat{\boldsymbol{\mathfrak r}}}{\mathfrak r^2}d\tau'$ (6.11), rewrites after integration by parts as that of a volume and a surface current (6.12)-(6.15):
+> **2.** **Bound currents.** Magnetization $\mathbf M$ is the dipole moment per unit volume (6.9) (Jackson (5.76), $\mathbf M=\sum N_i\langle\mathbf m_i\rangle$).
+>
+> The potential of a magnetized object, $\mathbf A=\frac{\mu_0}{4\pi}\int\frac{\mathbf M(\mathbf r')\times\hat{\boldsymbol{\mathfrak r}}}{\mathfrak r^2}d\tau'$ (6.11), rewrites after integration by parts as that of a volume and a surface current (6.12)-(6.15):
 >
 > $$\boxed{\mathbf J_b=\nabla\times\mathbf M,\qquad\mathbf K_b=\mathbf M\times\hat{\mathbf n}}$$
 >
@@ -178,7 +190,9 @@ $$\mathbf A_{\rm dip}=\frac{\mu_0}{4\pi}\frac{\mathbf m\times\hat{\mathbf r}}{r^
 > - Jackson (5.84): $\mathbf B=\mu\mathbf H$ for isotropic dia- and paramagnetic substances, $\mu/\mu_0$ differing from unity by a few parts in $10^5$ ($\mu>\mu_0$ paramagnetic, $\mu<\mu_0$ diamagnetic); for ferromagnets $\mathbf B=F(\mathbf H)$ (5.85), hysteresis, not single valued, with incremental permeability up to $10^6\mu_0$.
 > - At the surface of a medium of very high permeability $\mathbf H$ is normal to the surface "the same as for the electric field at the surface of a conductor", so electrostatic potential theory can be used (Jackson p. 194).
 >
-> **6.** **The uniformly magnetized sphere.** Griffiths (§6.2.1): the field of a uniformly magnetized sphere equals that of a spinning charged shell with $\sigma R\omega\to M$, hence **inside $\mathbf B=\frac23\mu_0\mathbf M$** (6.16) (uniform), outside a perfect dipole; "curiously different $\frac23$ in place of $-\frac13$" from the electric case (4.14). Jackson (§5.10, three methods: magnetic scalar potential with $\sigma_M=\hat{\mathbf n}\cdot\mathbf M=M_0\cos\theta$, direct integration, and the vector potential from the surface current): $\mathbf H_{\rm in}=-\frac13\mathbf M$ (5.105) and $\mathbf B_{\rm in}$ parallel to $\mathbf M$ while $\mathbf H_{\rm in}$ is antiparallel; outside, a dipole of moment $\mathbf m=\frac{4\pi a^3}3\mathbf M$ (5.107); "for this special geometry (and this only) there are no higher multipoles"; the lines of $\mathbf B$ are closed, those of $\mathbf H$ end on the surface where the effective surface magnetic charge $\sigma_M$ resides (Fig. 5.11).
+> **6.** **The uniformly magnetized sphere.** Griffiths (§6.2.1): the field of a uniformly magnetized sphere equals that of a spinning charged shell with $\sigma R\omega\to M$, hence **inside $\mathbf B=\frac23\mu_0\mathbf M$** (6.16) (uniform), outside a perfect dipole; "curiously different $\frac23$ in place of $-\frac13$" from the electric case (4.14).
+>
+> Jackson (§5.10, three methods: magnetic scalar potential with $\sigma_M=\hat{\mathbf n}\cdot\mathbf M=M_0\cos\theta$, direct integration, and the vector potential from the surface current): $\mathbf H_{\rm in}=-\frac13\mathbf M$ (5.105) and $\mathbf B_{\rm in}$ parallel to $\mathbf M$ while $\mathbf H_{\rm in}$ is antiparallel; outside, a dipole of moment $\mathbf m=\frac{4\pi a^3}3\mathbf M$ (5.107); "for this special geometry (and this only) there are no higher multipoles"; the lines of $\mathbf B$ are closed, those of $\mathbf H$ end on the surface where the effective surface magnetic charge $\sigma_M$ resides (Fig. 5.11).
 
 > [!example] Worked example 6: the magnetized sphere and a filled solenoid (🔵)
 > - $M=10^5$ A/m, $R=5$ cm (`ed02_numbers.py` §6-§7).
@@ -267,7 +281,9 @@ flowchart TD
 > [!question]- P7. Origin independence
 > Why is $\mathbf m$ independent of the origin but $\mathbf p$ is not (in general)?
 >
-> **Solution.** Shifting the origin by $\mathbf d$ changes $\mathbf p\to\mathbf p-Q\mathbf d$, which vanishes only if the total charge $Q=0$. For $\mathbf m=I\mathbf a$ the vector area of a closed loop is unchanged by a shift (the monopole term $\oint d\mathbf l=0$, (5.82)): "since the magnetic monopole moment is always zero, it is not really surprising that the magnetic dipole moment is always independent of origin".
+> **Solution.** Shifting the origin by $\mathbf d$ changes $\mathbf p\to\mathbf p-Q\mathbf d$, which vanishes only if the total charge $Q=0$.
+>
+> For $\mathbf m=I\mathbf a$ the vector area of a closed loop is unchanged by a shift (the monopole term $\oint d\mathbf l=0$, (5.82)): "since the magnetic monopole moment is always zero, it is not really surprising that the magnetic dipole moment is always independent of origin".
 
 > [!question]- P8. Magnetized cylinder
 > A long cylinder with uniform axial magnetization $\mathbf M$. Find $\mathbf J_b$, $\mathbf K_b$ and $\mathbf B$ inside.

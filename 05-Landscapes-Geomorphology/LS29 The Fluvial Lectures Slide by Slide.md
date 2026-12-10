@@ -220,7 +220,9 @@ $$R_B=\frac{N_\omega}{N_{\omega+1}}\approx4.1,\qquad R_L=\frac{\bar L_{\omega+1}
 
 To measure this, rainfall and water level are recorded together. The photograph (A&A fig. 11.12) shows a gauge in a desert channel: the "sonic look-down sensor" of slide 13, panel (a), mounted over the channel, measures the water surface from above.
 
-**Slide 13: rainfall and hydrographs.** The central schematic shows rainfall intensity $R$ as a block in time, with the **infiltration capacity** $I$ falling during the storm. Infiltration capacity falls during a storm because the soil fills up: the first rain soaks in fast, and as the pores fill the soil accepts water ever more slowly.
+**Slide 13: rainfall and hydrographs.** The central schematic shows rainfall intensity $R$ as a block in time, with the **infiltration capacity** $I$ falling during the storm.
+
+Infiltration capacity falls during a storm because the soil fills up: the first rain soaks in fast, and as the pores fill the soil accepts water ever more slowly.
 
 - Surface runoff is produced only while $R>I$ (the shaded part of the block). This is **infiltration-excess (Hortonian) overland flow**.
 - Discharge $Q$ then rises to $Q_{\text{peak}}$ after a **lag to peak** and recedes slowly.
@@ -318,7 +320,9 @@ The slide's field example: the effective discharge is $Q=113$ m³/s, while the m
 - Part of that scatter is because the same discharge carries more sediment while a flood is rising (fresh sediment is available) than while it is falling.
 - The dashed segments labelled $j=1,2,3$ appear to show individual events of that kind. (That reading of the dashed lines is mine; the slide does not label them.)
 
-**Floodplains: "decanting the floodwaters" (slide 18, A&A fig. 12.19).** When a flood overtops the banks, the water spreads out of the deep, fast channel onto the wide, shallow floodplain. There it suddenly slows, because it is shallow and the vegetation is rough. Slow water cannot carry what fast water carried, so the sediment drops in order of size:
+**Floodplains: "decanting the floodwaters" (slide 18, A&A fig. 12.19).** When a flood overtops the banks, the water spreads out of the deep, fast channel onto the wide, shallow floodplain.
+
+There it suddenly slows, because it is shallow and the vegetation is rough. Slow water cannot carry what fast water carried, so the sediment drops in order of size:
 - the **coarsest** settles immediately at the bank, building raised **levees** along the channel;
 - **finer** silt and clay settle farther out, in the floodplain's backswamps.
 

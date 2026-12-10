@@ -20,7 +20,9 @@ tags: [subject/classical-mechanics, type/chapter, taught, extra/book, extra/beyo
 > [!warning] Source status (every citation below was read in this session)
 > Overview block 2: "scattering" among the applications of the equations of motion. No IISERP lecture notes exist in the folder.
 >
-> **Read directly:** Landau-Lifshitz Vol. 1 §16 (disintegration of particles, printed pp. 41-44), §17 (elastic collisions, pp. 44-47), §18 (scattering and its Problems 1-7, pp. 48-53), §19 (Rutherford's formula and Problems 1-2, pp. 53-55), §20 (small-angle scattering, pp. 55-56, up to (20.4)). pdf = printed + 28. **Not cited because not read:** the end of LL §16 (multi-particle breakup limit is used only as quoted), LL §20 Problem 1 onward, Goldstein §3.10-3.11 (scattering in a central force field, transformation to laboratory coordinates), Thornton Ch. 9, Gregory, José-Saletan.
+> **Read directly:** Landau-Lifshitz Vol. 1 §16 (disintegration of particles, printed pp. 41-44), §17 (elastic collisions, pp. 44-47), §18 (scattering and its Problems 1-7, pp. 48-53), §19 (Rutherford's formula and Problems 1-2, pp. 53-55), §20 (small-angle scattering, pp. 55-56, up to (20.4)). pdf = printed + 28.
+>
+> **Not cited because not read:** the end of LL §16 (multi-particle breakup limit is used only as quoted), LL §20 Problem 1 onward, Goldstein §3.10-3.11 (scattering in a central force field, transformation to laboratory coordinates), Thornton Ch. 9, Gregory, José-Saletan.
 
 > [!syllabus] Syllabus map
 > 🟢 **In course overview**: §1 decay kinematics, §2 elastic collisions, §3 the scattering cross-section, §4 Rutherford.
@@ -37,7 +39,9 @@ tags: [subject/classical-mechanics, type/chapter, taught, extra/book, extra/beyo
 > - treat **small-angle** scattering perturbatively and handle capture (fall to the centre, gravitational focusing).
 
 > [!intuition] The one-sentence story
-> A collision is a "rotation of the relative velocity": conservation of momentum and energy fix the *sizes* of the final momenta in the centre-of-mass frame and leave only one free quantity, the angle by which the relative velocity turns. That angle is a property of the force law and the impact parameter, and a beam of particles with a uniform spread of impact parameters turns it into a measurable angular distribution, the cross-section.
+> A collision is a "rotation of the relative velocity": conservation of momentum and energy fix the *sizes* of the final momenta in the centre-of-mass frame and leave only one free quantity, the angle by which the relative velocity turns.
+>
+> That angle is a property of the force law and the impact parameter, and a beam of particles with a uniform spread of impact parameters turns it into a measurable angular distribution, the cross-section.
 
 ```mermaid
 flowchart LR
@@ -92,7 +96,9 @@ the tangent from $A$. The angles are related by $\tan\theta=v_0\sin\theta_0/(v_0
 
 $$\mathbf v_{10}'=\frac{m_2v}{m_1+m_2}\mathbf n_0,\qquad\mathbf v_{20}'=-\frac{m_1v}{m_1+m_2}\mathbf n_0\qquad(17.1),$$
 
-and adding the centre-of-mass velocity returns to the L system (17.2). "No further information about the collision can be obtained from the laws of conservation": the direction $\mathbf n_0$, i.e. the C-frame **scattering angle $\chi$**, depends on the interaction (§3). Geometrically, in momentum space the final momenta $\mathbf p_1',\mathbf p_2'$ are chords from the fixed points $A,B$ to a point $C$ on a circle of radius $mv$ ($m$ the reduced mass).
+and adding the centre-of-mass velocity returns to the L system (17.2). "No further information about the collision can be obtained from the laws of conservation": the direction $\mathbf n_0$, i.e. the C-frame **scattering angle $\chi$**, depends on the interaction (§3).
+
+Geometrically, in momentum space the final momenta $\mathbf p_1',\mathbf p_2'$ are chords from the fixed points $A,B$ to a point $C$ on a circle of radius $mv$ ($m$ the reduced mass).
 
 **Target at rest** ($\mathbf p_2=0$): then $B$ lies on the circle; $A$ is inside it if $m_1<m_2$, outside if $m_1>m_2$. The angles $\theta_1,\theta_2$ of the two particles after the collision relative to the incident direction are
 
@@ -106,7 +112,9 @@ Head-on ($\chi=\pi$): $v_1'=\dfrac{m_1-m_2}{m_1+m_2}v$, $v_2'=\dfrac{2m_1}{m_1+m
 
 $$\epsilon_{2,\max}=\frac{4m_1m_2}{(m_1+m_2)^2}E_1,\quad E_1=\tfrac12m_1v^2\qquad(17.7).$$
 
-If $m_1<m_2$ the projectile may be deflected in any direction; if $m_1>m_2$ it can only be deflected by at most $\theta_{\max}$, with $\sin\theta_{\max}=m_2/m_1$ (17.8). For **equal masses** $\theta_1=\tfrac12\chi$, $\theta_2=\tfrac12(\pi-\chi)$ (17.9) and $v_1=v\cos\tfrac\chi2$, $v_2=v\sin\tfrac\chi2$ (17.10): after the collision the particles move at **right angles**.
+If $m_1<m_2$ the projectile may be deflected in any direction; if $m_1>m_2$ it can only be deflected by at most $\theta_{\max}$, with $\sin\theta_{\max}=m_2/m_1$ (17.8).
+
+For **equal masses** $\theta_1=\tfrac12\chi$, $\theta_2=\tfrac12(\pi-\chi)$ (17.9) and $v_1=v\cos\tfrac\chi2$, $v_2=v\sin\tfrac\chi2$ (17.10): after the collision the particles move at **right angles**.
 
 > [!example] Worked example 2: a $\chi=90^\circ$ collision with $m_2=4m_1$
 > - $\tan\theta_1=4/(1+0)$ so $\theta_1=75.96^\circ$; $\theta_2=45^\circ$; $v_1/v=\sqrt{1+16}/5=0.8246$,
@@ -198,7 +206,9 @@ with $\mathrm d\Omega=2\pi\sin\chi\,\mathrm d\chi$ the solid angle; the modulus 
 >
 > $$\mathrm d\sigma_1=\Bigl(\frac\alpha{4E_1}\Bigr)^2\frac{\mathrm d\Omega_1}{\sin^4\tfrac12\theta_1}\qquad(19.5),\quad E_1=\tfrac12m_1v_\infty^2.$$
 >
-> **4.** For equal masses $\chi=2\theta_1$ and $\mathrm d\sigma_1=(\alpha/E_1)^2\cos\theta_1\,\mathrm d\Omega_1/\sin^4\theta_1$ (19.6); for identical particles the two outcomes are indistinguishable and the cross-sections add (19.7). Expressed through the **energy lost** $\epsilon$ by the projectile (gained by the target), $\epsilon=(2m^2/m_2)v_\infty^2\sin^2\tfrac\chi2$ (17.5), the cross-section is
+> **4.** For equal masses $\chi=2\theta_1$ and $\mathrm d\sigma_1=(\alpha/E_1)^2\cos\theta_1\,\mathrm d\Omega_1/\sin^4\theta_1$ (19.6); for identical particles the two outcomes are indistinguishable and the cross-sections add (19.7).
+>
+> Expressed through the **energy lost** $\epsilon$ by the projectile (gained by the target), $\epsilon=(2m^2/m_2)v_\infty^2\sin^2\tfrac\chi2$ (17.5), the cross-section is
 >
 > $$\mathrm d\sigma=2\pi\frac{\alpha^2}{m_2v_\infty^2}\frac{\mathrm d\epsilon}{\epsilon^2}\qquad(19.8),$$
 >

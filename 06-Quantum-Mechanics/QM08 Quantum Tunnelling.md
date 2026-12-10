@@ -135,7 +135,9 @@ This agrees with the thin-barrier limit of §3 and with the transfer-matrix solu
 ## 5. WKB and the Gamow factor
 <span class="scope-extra-book">extra · book</span> *Sakurai and Napolitano §2.5.4 ([[modern-quantum-mechanics-3nbsped-9781108473224-1108473229_compress.pdf#page=124|PDF pp.124–128]])* · <span class="scope-extra-beyond">extra · beyond</span> *the Gamow numbers*
 
-**WKB in one line.** For a slowly varying potential write $\psi=\exp(iS/\hbar)$; to lowest order $S'=\pm p(x)$ with $p=\sqrt{2m(E-V)}$. In a forbidden region $p=i\hbar\kappa(x)$, so the amplitude grows or decays as $\exp(\pm\int\kappa\,dx)$. Slicing the barrier between the classical turning points $x_1$ and $x_2$ and multiplying the slice factors:
+**WKB in one line.** For a slowly varying potential write $\psi=\exp(iS/\hbar)$; to lowest order $S'=\pm p(x)$ with $p=\sqrt{2m(E-V)}$.
+
+In a forbidden region $p=i\hbar\kappa(x)$, so the amplitude grows or decays as $\exp(\pm\int\kappa\,dx)$. Slicing the barrier between the classical turning points $x_1$ and $x_2$ and multiplying the slice factors:
 $$\boxed{T\simeq\exp\Big(-2\int_{x_1}^{x_2}\kappa(x)\,dx\Big),\qquad\kappa(x)=\frac{\sqrt{2m[V(x)-E]}}{\hbar}}$$
 *Validity:* $|d\lambda/dx|\ll1$ (the local wavelength changes little over one wavelength), which fails at the turning points themselves (Sakurai's connection formulas supply the missing factors) and for thin barriers: for a rectangle the exact prefactor is $16\frac E{V_0}(1-\frac E{V_0})$, not 1.
 
@@ -192,7 +194,13 @@ The same picture explains the **resonant-tunnelling diode**: a bias shifts $E_r$
 If $V(x+a)=V(x)$, the stationary states can be chosen as **Bloch states** $\psi(x+a)=e^{iqa}\psi(x)$ (the translation operator of [[Dirac Algebra]] §7 commutes with $H$, so its eigenvalue $e^{iqa}$ labels the state; $q$ is the **crystal momentum**, defined modulo $2\pi/a$).
 
 > [!derivation] Derivation · Kronig–Penney with delta barriers
-> Take $V=\alpha\sum_n\delta(x-na)$. In $0<x<a$: $\psi=A\sin kx+B\cos kx$, $k=\sqrt{2mE}/\hbar$. Bloch's condition fixes $\psi$ in $-a<x<0$: $\psi(x)=e^{-iqa}[A\sin k(x+a)+B\cos k(x+a)]$. Continuity at $x=0$ and the delta jump $\psi'(0^+)-\psi'(0^-)=\frac{2m\alpha}{\hbar^2}\psi(0)$ give two linear equations in $A,B$, with the condition
+> Take $V=\alpha\sum_n\delta(x-na)$. In $0<x<a$: $\psi=A\sin kx+B\cos kx$, $k=\sqrt{2mE}/\hbar$. Bloch's condition fixes $\psi$ in $-a<x<0$:
+>
+> $$
+> \psi(x)=e^{-iqa}[A\sin k(x+a)+B\cos k(x+a)].
+> $$
+>
+> Continuity at $x=0$ and the delta jump $\psi'(0^+)-\psi'(0^-)=\frac{2m\alpha}{\hbar^2}\psi(0)$ give two linear equations in $A,B$, with the condition
 > $$\boxed{\cos(qa)=\cos(ka)+\frac{m\alpha}{\hbar^2k}\sin(ka)=\cos y+P\,\frac{\sin y}{y},\qquad y=ka,\ \ P=\frac{m\alpha a}{\hbar^2}.}$$
 > Real $q$ requires $|\cos y+P\sin y/y|\le1$: **allowed bands**; elsewhere $q$ is complex (a wave growing in one direction): **forbidden gaps**.
 

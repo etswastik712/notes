@@ -23,7 +23,11 @@ tags: [subject/climate, type/practice, taught, extra/beyond, src/exam-paper, sta
 
 ## 2020 end-sem: the official key, checked
 > [!solution]- Worked solution · Q1 (3.5 + 1.5) · NADW formation and properties ([[CL21 Thermohaline Circulation Water Masses and Sea Ice]], [[CL25 The Ocean's Ledger IV - Salt, Density and Water Masses]])
-> **Key:** the Gulf Stream carries warm water north. It cools by losing heat to cold air, and evaporation makes it saltier. The North Atlantic and Norwegian currents carry the warm, salty water further north; upwelling in the subpolar gyre brings cool water up; brine rejection by sea-ice formation adds salt. Polar oceans have **no permanent thermocline**, so surface and deep water have about the same density. Cold, salty surface water therefore becomes denser than the water below and sinks.
+> **Key:** the Gulf Stream carries warm water north. It cools by losing heat to cold air, and evaporation makes it saltier.
+>
+> The North Atlantic and Norwegian currents carry the warm, salty water further north; upwelling in the subpolar gyre brings cool water up; brine rejection by sea-ice formation adds salt.
+>
+> Polar oceans have **no permanent thermocline**, so surface and deep water have about the same density. Cold, salty surface water therefore becomes denser than the water below and sinks.
 > (b) NADW is cold, very saline and CO₂-rich (higher solubility when cold). T and S are quasi-conservative below the surface (no sources). CO₂ is not conservative: it converts to bicarbonate and carbonate and is changed by biology. ✓
 
 > [!solution]- Worked solution · Q2 (3.5 + 1.5) · Precession and synchronous glaciations ([[CL17 Orbital Forcing and Glacial Cycles]])

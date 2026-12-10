@@ -63,7 +63,9 @@ flowchart LR
 <span class="scope-taught">taught</span> *Source: DG8, HW3 Q2, Q3, HW4 Q4* · <span class="scope-extra-book">extra · book</span> *Lee Props. 3.18, 3.20, 3.21*
 
 > [!definition] Definition and Proposition 3.18 (DG8, HW3 Q2)
-> The **tangent bundle** of a smooth $n$-manifold $M$ is the disjoint union $TM=\bigsqcup_{p\in M}T_pM$ with the projection $\pi:TM\to M$, $\pi(v)=p$ for $v\in T_pM$. Then $TM$ has a natural topology and smooth structure making it a smooth **$2n$-manifold** and $\pi$ a smooth map. For a smooth chart $(U,\varphi=(x^i))$ the **natural chart** is
+> The **tangent bundle** of a smooth $n$-manifold $M$ is the disjoint union $TM=\bigsqcup_{p\in M}T_pM$ with the projection $\pi:TM\to M$, $\pi(v)=p$ for $v\in T_pM$.
+>
+> Then $TM$ has a natural topology and smooth structure making it a smooth **$2n$-manifold** and $\pi$ a smooth map. For a smooth chart $(U,\varphi=(x^i))$ the **natural chart** is
 > $$\tilde\varphi:\pi^{-1}(U)\to\varphi(U)\times\mathbb R^n,\qquad\tilde\varphi\Big(\sum_iv^i\frac{\partial}{\partial x^i}\Big|_p\Big)=(\varphi(p);\,v^1,\dots,v^n).$$
 
 > [!proof]- Proof with the Chart Lemma (HW3 Q2)
@@ -159,14 +161,18 @@ flowchart LR
 > Let $F:M\to N$ be a smooth map of **constant rank**. (a) If $F$ is **surjective**, it is a **submersion**. (b) If $F$ is **injective**, it is an **immersion**. (c) If $F$ is **bijective**, it is a **diffeomorphism**.
 
 > [!theorem] Baire Category Theorem (DG11; Lee Thm A.58)
-> In a **locally compact Hausdorff space** or a **complete metric space** $X$, a countable union of closed sets with empty interior (**nowhere dense** sets) has empty interior. In particular a nonempty such $X$ is not a countable union of nowhere dense sets. (Examples from DG11: $\mathbb Q\subset\mathbb R$ is not nowhere dense; the Cantor set is; $\mathbb R^k\times\{0\}\subset\mathbb R^n$ is for $k<n$.)
+> In a **locally compact Hausdorff space** or a **complete metric space** $X$, a countable union of closed sets with empty interior (**nowhere dense** sets) has empty interior.
+>
+> In particular a nonempty such $X$ is not a countable union of nowhere dense sets. (Examples from DG11: $\mathbb Q\subset\mathbb R$ is not nowhere dense; the Cantor set is; $\mathbb R^k\times\{0\}\subset\mathbb R^n$ is for $k<n$.)
 
 > [!proof]- Proof of Baire for a complete metric space (🟡)
 > **1.** Let $A_1,A_2,\dots$ be closed with empty interior and $B_0=B(x_0,r_0)$ any ball; we find a point of $B_0$ outside every $A_n$.
 >
 > **2.** Since $A_1$ has empty interior, $B_0\not\subseteq A_1$; pick $x_1\in B_0\setminus A_1$ and (as $A_1$ is closed) a closed ball $\overline B(x_1,r_1)\subseteq B_0\setminus A_1$ with $r_1<1$. Inductively choose $\overline B(x_n,r_n)\subseteq B(x_{n-1},r_{n-1})\setminus A_n$ with $r_n<1/n$.
 >
-> **3.** The centres form a Cauchy sequence (nested balls of radii $\to0$), which converges (completeness) to a point $x$ lying in every $\overline B(x_n,r_n)$, hence in $B_0$ and outside every $A_n$. $\square$ For locally compact Hausdorff $X$ run the same argument with nested compact neighbourhoods (intersection of a nested sequence of nonempty compact sets is nonempty).
+> **3.** The centres form a Cauchy sequence (nested balls of radii $\to0$), which converges (completeness) to a point $x$ lying in every $\overline B(x_n,r_n)$, hence in $B_0$ and outside every $A_n$.
+>
+> $\square$ For locally compact Hausdorff $X$ run the same argument with nested compact neighbourhoods (intersection of a nested sequence of nonempty compact sets is nonempty).
 
 > [!proof]- Proof of the Global Rank Theorem
 > *(a) Surjective $\Rightarrow$ submersion.* Suppose $F$ has constant rank $r<n$. By the Rank Theorem every $p\in M$ has a chart pair in which $F=(x^1,\dots,x^r,0,\dots,0)$; shrink $U$ to a coordinate ball $B_p$ whose closure $K_p=\overline{B_p}\subseteq U$ is **compact**. Then $F(K_p)$ is compact, hence **closed** in the Hausdorff space $N$, and $\psi(F(K_p))\subseteq\mathbb R^r\times\{0\}$, a proper subspace of $\mathbb R^n$ with empty interior; so $F(K_p)$ has empty interior in $N$ (a diffeomorphic image). Since $M$ is second-countable (Lindelöf, [[PA12 Separation, Countability and Local Compactness]] §2) **countably many** $B_{p_i}$ cover $M$, so $N=F(M)=\bigcup_iF(K_{p_i})$ is a countable union of nowhere dense sets, contradicting Baire for the locally compact Hausdorff space $N$. Hence $r=n$.

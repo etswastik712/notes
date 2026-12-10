@@ -76,7 +76,7 @@ flowchart LR
 
 The resolution is to give up predicting individual arrivals and predict the **probability of arrival** from a wave amplitude.
 
-> [!key] Born rule (postulate)
+> [!postulate] Born rule
 > The state of a particle is a **wavefunction** $\psi(x,t)$. The probability of finding it between $x$ and $x+\mathrm dx$ is
 > $$P(x,t)\,\mathrm dx=|\psi(x,t)|^2\,\mathrm dx .$$
 > Since the particle is found somewhere, $\displaystyle\int_{-\infty}^{\infty}|\psi(x,t)|^2\,\mathrm dx=1$ (**normalisation**).
@@ -256,7 +256,9 @@ $$E(r)\sim\frac{\hbar^2}{2m_er^2}-\frac{e^2}{4\pi\varepsilon_0r}.$$
 > **Number:** for the electron $\hbar/m_ec=3.86\times10^{-13}$ m (the reduced Compton wavelength; the usual $\lambda_C=h/m_ec=2.426$ pm is $2\pi$ times larger).
 
 > [!pitfall] A validity threshold, not a size
-> The lecture stresses that $\hbar/mc$ is **not** the electron's size: electron-scattering experiments reportedly probe down to about $10^{-18}$ m with no sign of structure (claim as stated in the lecture, not checked here). It is the scale at which the simple one-particle non-relativistic description stops being adequate; below it you need a relativistic quantum theory, which is beyond the course.
+> The lecture stresses that $\hbar/mc$ is **not** the electron's size: electron-scattering experiments reportedly probe down to about $10^{-18}$ m with no sign of structure (claim as stated in the lecture, not checked here).
+>
+> It is the scale at which the simple one-particle non-relativistic description stops being adequate; below it you need a relativistic quantum theory, which is beyond the course.
 
 > [!extra-beyond]- 🔵 Extra (beyond): the matching time scale
 > $\hbar/(m_ec^2)=1.29\times10^{-21}$ s, i.e. $(\hbar/mc)/c$, is the light-crossing time of the Compton length; $m_ec^2=511$ keV is the matching energy. Any process much slower and lower-energy than these can be treated non-relativistically.
@@ -296,7 +298,9 @@ $$E(r)\sim\frac{\hbar^2}{2m_er^2}-\frac{e^2}{4\pi\varepsilon_0r}.$$
 > [!extra-book]- 🟡 Extra (book): a free Gaussian packet spreads
 > Under the free-particle equation ([[QM02 The Schrodinger Equation and Stationary States]]) the width of $|\psi|^2$ evolves as
 > $$\sigma(t)=\sigma_0\sqrt{1+\Big(\frac{\hbar t}{2m\sigma_0^2}\Big)^2}.$$
-> I verified this by evolving a Gaussian numerically (widths $1,\ 1.118,\ 1.414,\ 2.693,\ 5.099$ at $t=0,1,2,5,10$ in units $\hbar=m=\sigma_0=1$, matching the formula to five digits). The spreading time is $2m\sigma_0^2/\hbar$: $1.7\times10^{-16}$ s for an electron with $\sigma_0=1$ Å (the packet is 6 million times wider after 1 ns), and $10^{27}$ s for a 57 g ball with $\sigma_0=1$ mm.
+> I verified this by evolving a Gaussian numerically (widths $1,\ 1.118,\ 1.414,\ 2.693,\ 5.099$ at $t=0,1,2,5,10$ in units $\hbar=m=\sigma_0=1$, matching the formula to five digits).
+>
+> The spreading time is $2m\sigma_0^2/\hbar$: $1.7\times10^{-16}$ s for an electron with $\sigma_0=1$ Å (the packet is 6 million times wider after 1 ns), and $10^{27}$ s for a 57 g ball with $\sigma_0=1$ mm.
 
 ## 9. The reading tiers
 <span class="scope-extra-book">extra · book</span> *`books/`*

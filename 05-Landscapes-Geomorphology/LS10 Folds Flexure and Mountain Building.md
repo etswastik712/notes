@@ -124,7 +124,13 @@ The lithosphere is not a fluid: on time scales of millions of years it behaves e
 
 <!-- ls-depth:LS10:1 -->
 > [!derivation] Derivation · 🔵 Extra (computed): what the flexural rigidity means in kilometres of rock
-> The rigidity $D=ET_e^3/12(1-\nu^2)$ of a plate of elastic thickness $T_e$ ($E=70$ GPa, $\nu=0.25$) is very sensitive to $T_e$: $T_e=10$ km: $D=6.2\times10^{21}$ N m; **25 km: $9.7\times10^{22}$**; 50 km: $7.8\times10^{23}$; 100 km: $6.2\times10^{24}$ (a factor 8 for each doubling). The value $D=10^{23}$ N m used as an illustration in [[Fourier and Laplace Transforms]] is therefore a plate of **$T_e\approx25$ km**. Its flexural parameter $\alpha=(4D/\Delta\rho g)^{1/4}$ depends on what fills the bending space: empty ($\Delta\rho=3300$): $\alpha=59$ km (wavelength $2\pi\alpha=373$ km); water-filled ($2300$): $65$ km; **sediment-filled foreland basin ($900$): $82$ km ($515$ km)**. Infilling with sediment widens the basin because the restoring buoyancy is weaker.
+> The rigidity $D=ET_e^3/12(1-\nu^2)$ of a plate of elastic thickness $T_e$ ($E=70$ GPa, $\nu=0.25$) is very sensitive to $T_e$: $T_e=10$ km: $D=6.2\times10^{21}$ N m; **25 km: $9.7\times10^{22}$**; 50 km: $7.8\times10^{23}$; 100 km: $6.2\times10^{24}$ (a factor 8 for each doubling).
+>
+> The value $D=10^{23}$ N m used as an illustration in [[Fourier and Laplace Transforms]] is therefore a plate of **$T_e\approx25$ km**.
+>
+> Its flexural parameter $\alpha=(4D/\Delta\rho g)^{1/4}$ depends on what fills the bending space: empty ($\Delta\rho=3300$): $\alpha=59$ km (wavelength $2\pi\alpha=373$ km); water-filled ($2300$): $65$ km; **sediment-filled foreland basin ($900$): $82$ km ($515$ km)**.
+>
+> Infilling with sediment widens the basin because the restoring buoyancy is weaker.
 > - **The Fourier view.** The plate acts as a *low-pass filter* on topography: $1/(1+(k/k_c)^4)$ with half-compensation at $\lambda=2\pi(D/\Delta\rho g)^{1/4}=263$ km ([[Fourier and Laplace Transforms]] §6.3).
 > - Short loads (a single volcano, a small thrust sheet) are carried by the plate's strength and produce a local, shallow, narrow flexure; broad loads (an orogen) are compensated as if the plate were not there (Airy, [[LS07 Isostasy]]).
 > - This is the content of T&S's Figure 3–27 on the degree of compensation as a function of wavelength.
@@ -172,7 +178,13 @@ The lithosphere is not a fluid: on time scales of millions of years it behaves e
 > $$
 >
 >
-> For small $k$ (long wavelengths) the medium resists ($q\propto k$); for large $k$ the plate's bending stiffness resists ($q\propto k^{-3}$): a maximum in between (figure). $\mathrm{d} q/\mathrm{d} k=0$: $\tfrac13\mu_lh^3k^3+4\mu_m=k\cdot\mu_lh^3k^2$, i.e. $k_*^3=6\mu_m/(\mu_lh^3)$ and
+> For small $k$ (long wavelengths) the medium resists ($q\propto k$); for large $k$ the plate's bending stiffness resists ($q\propto k^{-3}$): a maximum in between (figure). $\mathrm{d} q/\mathrm{d} k=0$:
+>
+> $$
+> \tfrac13\mu_lh^3k^3+4\mu_m=k\cdot\mu_lh^3k^2,
+> $$
+>
+> i.e. $k_*^3=6\mu_m/(\mu_lh^3)$ and
 >
 >
 > $$
@@ -231,7 +243,9 @@ The lithosphere is not a fluid: on time scales of millions of years it behaves e
 > - A sticky base resists sliding, so the wedge has to thicken, and a steeper slope gives the weight needed to overcome the basal drag.
 > - A strong interior can transmit large horizontal stresses without failing, so it can push a long, thin wedge without piling up.
 >
-> **6.** The taper is the slope at which the wedge is everywhere just on the point of failing and just able to slide; pore-fluid pressure reduces both $f_b\sigma_b$ and strength. *Sandbox numbers*: $\phi=30^\circ$ ($K=3$), $f_b\approx0.4$, $\beta=0$: $\alpha\approx0.13$ rad $=7.6^\circ$ — the order of the $10^\circ$ measured. (Exact critical-taper theory of Davis, Suppe and Dahlen 1983 replaces $K$ by a function of $\phi,f_b,\alpha,\beta$; the structure is the same, the coefficient changes by $\mathcal{O}\!\left(1\right)$.)
+> **6.** The taper is the slope at which the wedge is everywhere just on the point of failing and just able to slide; pore-fluid pressure reduces both $f_b\sigma_b$ and strength.
+>
+> *Sandbox numbers*: $\phi=30^\circ$ ($K=3$), $f_b\approx0.4$, $\beta=0$: $\alpha\approx0.13$ rad $=7.6^\circ$ — the order of the $10^\circ$ measured. (Exact critical-taper theory of Davis, Suppe and Dahlen 1983 replaces $K$ by a function of $\phi,f_b,\alpha,\beta$; the structure is the same, the coefficient changes by $\mathcal{O}\!\left(1\right)$.)
 
 
 > [!example] ❓ Question on the slides: Slide 90: similarities and differences between the experiment and the real Himalaya
@@ -263,7 +277,11 @@ The lithosphere is not a fluid: on time scales of millions of years it behaves e
 >
 > **2.** The reverse, in metamorphism at subduction zones and volcanoes, returns CO$_2$ at a rate $V$.
 >
-> **3.** Let $C$ be atmosphere–ocean CO$_2$ and suppose the weathering flux is $W=\epsilon C^{\beta}$, where $\epsilon$ rises with the supply of fresh rock (uplift and erosion) and with temperature ($T$ rises with $C$ through the greenhouse effect, a negative feedback that stabilises the system). Steady state: $V=\epsilon C^\beta$, so $C=(V/\epsilon)^{1/\beta}$.
+> **3.** Let $C$ be atmosphere–ocean CO$_2$ and suppose the weathering flux is $W=\epsilon C^{\beta}$, where $\epsilon$ rises with the supply of fresh rock (uplift and erosion) and with temperature ($T$ rises with $C$ through the greenhouse effect, a negative feedback that stabilises the system). Steady state: $V=\epsilon C^\beta$, so
+>
+> $$
+> C=(V/\epsilon)^{1/\beta}.
+> $$
 >
 > **4.** If uplift raises $\epsilon$ by a factor $2$, the new steady CO$_2$ is lower by the factor $2^{-1/\beta}$ ($1/2$ for $\beta=1$, $1/4$ for $\beta=\tfrac12$): a geologically slow ($\sim10^5$–$10^6$ yr) cooling forced by tectonics.
 >

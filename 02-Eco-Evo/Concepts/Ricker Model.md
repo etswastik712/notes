@@ -27,7 +27,9 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > - The slide's own bifurcation diagram puts the second split above 2.5. Likely a plotting value slip; check with the instructor.
 
 ## Origin, stability, and cycles in numbers
-Ricker (1954) introduced $n_{t+1}=n_t\exp[r(1-n_t/K)]$ for fish stock and recruitment; it follows from *log-linear* density dependence, $\ln(n_{t+1}/n_t)=r(1-n_t/K)$, and is positive for all $n>0$ (unlike the discrete logistic). The slope at $K$ is $1-r$: monotone return for $0<r<1$, damped oscillation for $1<r<2$, then instability.
+Ricker (1954) introduced $n_{t+1}=n_t\exp[r(1-n_t/K)]$ for fish stock and recruitment; it follows from *log-linear* density dependence, $\ln(n_{t+1}/n_t)=r(1-n_t/K)$, and is positive for all $n>0$ (unlike the discrete logistic).
+
+The slope at $K$ is $1-r$: monotone return for $0<r<1$, damped oscillation for $1<r<2$, then instability.
 
 > [!example] Attractors at $K=100$ (computed)
 > - $r=1.3$: $n_1=56.6,\ n_2=99.5,\ 100.1,\ 100.0$ (damped, multiplier $-0.3$). $r=2.3$: 2-cycle $159.22\leftrightarrow40.78$.

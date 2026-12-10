@@ -61,7 +61,15 @@ flowchart LR
 
 <!-- ls-depth:LS07:1 -->
 > [!intuition] Context: Gilbert's lake and the idea that the Earth flows
-> The best natural experiment for isostasy was recognised in 1890. G. K. Gilbert noticed that the **Lake Bonneville** shoreline (Utah, formed in a geologically instant 14.5 kyr ago) is not level today: it has been raised by **more than 50 m** in the middle of the former lake, tracing a bull's-eye. The lake's weight depressed the crust; when the water went away the crust rebounded, but not instantly, because the mantle below has to *flow* back (A&A ch. 3, [[geomorphology-the-mechanics-and-chemistry-of-landscapes-9780521519786-0521519780_compress.pdf#page=62|PDF pp.61–62]]). The lesson in A&A's words: *"the timescale is determined by the viscosity of the fluid and hence serves as a probe of the mantle viscosity... for mantle materials, of the order of several thousand years"*, and **larger loads probe deeper mantle**. T&S credit Haskell (1935) with the first quantitative treatment (T&S, Bookos copy, PDF p.21: Fennoscandian beach terraces).
+> The best natural experiment for isostasy was recognised in 1890.
+>
+> G. K. Gilbert noticed that the **Lake Bonneville** shoreline (Utah, formed in a geologically instant 14.5 kyr ago) is not level today: it has been raised by **more than 50 m** in the middle of the former lake, tracing a bull's-eye.
+>
+> The lake's weight depressed the crust; when the water went away the crust rebounded, but not instantly, because the mantle below has to *flow* back (A&A ch. 3, [[geomorphology-the-mechanics-and-chemistry-of-landscapes-9780521519786-0521519780_compress.pdf#page=62|PDF pp.61–62]]).
+>
+> The lesson in A&A's words: *"the timescale is determined by the viscosity of the fluid and hence serves as a probe of the mantle viscosity... for mantle materials, of the order of several thousand years"*, and **larger loads probe deeper mantle**.
+>
+> T&S credit Haskell (1935) with the first quantitative treatment (T&S, Bookos copy, PDF p.21: Fennoscandian beach terraces).
 > - *Sanity check.* Full Airy compensation of a lake $\sim300$ m deep (its maximum depth, recalled) would depress the crust by $(\rho_w/\rho_m)h=\tfrac{1000}{3300}\times300\approx91$ m, and the rebound would undo that.
 > - The observed uplift is >50 m. Do not read the shortfall as "rebound still in progress". A relaxation time of a few kyr (derived below) means that 14.5 kyr is several relaxation times, so the rebound is essentially complete.
 > - The shortfall has two other causes. (i) 300 m is the *maximum* depth; averaged over the basin the water was much shallower. (ii) The lake was only ~$10^2$ km across, a load narrow enough that the elastic lithosphere carried part of its weight instead of letting it sink fully into the mantle (flexure, [[LS10 Folds Flexure and Mountain Building]]).
@@ -110,7 +118,13 @@ flowchart LR
 >
 > A $5$ km high plateau needs a $28$ km root: crust of $35+5+28\approx68$ km, the value seen under Tibet on slide 58.
 >
-> *Marine basin.* Water $h_2$, crust of thickness $c-h_2-b_2$, mantle from depth $c-b_2$: $\rho_wh_2+\rho_c(c-h_2-b_2)+\rho_m(Z-c+b_2)=\rho_cc+\rho_m(Z-c)$, so $(\rho_w-\rho_c)h_2+(\rho_m-\rho_c)b_2=0$:
+> *Marine basin.* Water $h_2$, crust of thickness $c-h_2-b_2$, mantle from depth $c-b_2$:
+>
+> $$
+> \rho_wh_2+\rho_c(c-h_2-b_2)+\rho_m(Z-c+b_2)=\rho_cc+\rho_m(Z-c),
+> $$
+>
+> so $(\rho_w-\rho_c)h_2+(\rho_m-\rho_c)b_2=0$:
 >
 >
 > $$
@@ -147,11 +161,15 @@ flowchart LR
 
 
 > [!example] ❓ Question on the slides: Slide 59: why should isostasy work? pitch drop experiment; viscosity of pitch? what about the mantle?
-> Rock is a solid on human time scales but a viscous fluid on geological ones, just as pitch is: the “pitch drop experiment” (Univ. of Queensland, running since 1927; slide 59 shows the funnel and the black brittle solid pitch shattering under a hammer) shows a substance that shatters when struck yet flows in a funnel at $\sim0.1$ drops per year. A viscosity estimate follows from the flow rate through the stem.
+> Rock is a solid on human time scales but a viscous fluid on geological ones, just as pitch is: the “pitch drop experiment” (Univ. of Queensland, running since 1927; slide 59 shows the funnel and the black brittle solid pitch shattering under a hammer) shows a substance that shatters when struck yet flows in a funnel at $\sim0.1$ drops per year.
+>
+> A viscosity estimate follows from the flow rate through the stem.
 
 
 > [!derivation] Derivation · 🔵 Extra (not derived in the slides): Viscosity of pitch (Hagen–Poiseuille) and the time scale of viscous relaxation
-> **Flow in a tube.** In a steady flow along a tube of radius $a$ and length $L$ with pressure drop $\Delta P$, a cylinder of fluid of radius $r$ has pressure force $\pi r^2\Delta P$ balanced by the shear on its surface, $2\pi rL\tau$; so $\tau=\Delta Pr/2L$. With $\tau=-\mu \mathrm{d} v/\mathrm{d} r$: $v=\Delta P(a^2-r^2)/4\mu L$ (no slip at $r=a$), and the volume flow
+> **Flow in a tube.** In a steady flow along a tube of radius $a$ and length $L$ with pressure drop $\Delta P$, a cylinder of fluid of radius $r$ has pressure force $\pi r^2\Delta P$ balanced by the shear on its surface, $2\pi rL\tau$; so $\tau=\Delta Pr/2L$.
+>
+> With $\tau=-\mu \mathrm{d} v/\mathrm{d} r$: $v=\Delta P(a^2-r^2)/4\mu L$ (no slip at $r=a$), and the volume flow
 >
 >
 > $$
@@ -174,7 +192,11 @@ flowchart LR
 > - Let the fluid occupy $z>0$ and let its boundary move with vertical velocity $V\cos kx$ ($V>0$ into the fluid) with no shear stress on the boundary.
 > - Use a stream function $\psi$ with $u=\partial_z\psi$, $w=-\partial_x\psi$ (this automatically satisfies $\partial_xu+\partial_zw=0$).
 > - The Stokes equations reduce to $\nabla^4\psi=0$. The solution decaying at depth is $\psi=(A+Bz)\mathrm{e}^{-kz}\sin kx$.
-> - Boundary conditions at $z=0$: (i) $w=V\cos kx\Rightarrow-kA=V$; (ii) zero shear traction $\partial_z u+\partial_xw=\partial_z^2\psi-\partial_x^2\psi=0\Rightarrow(k^2A-2kB)+k^2A=0\Rightarrow B=kA$.
+> - Boundary conditions at $z=0$: (i) $w=V\cos kx\Rightarrow-kA=V$; (ii) zero shear traction
+>
+>   $$
+>   \partial_z u+\partial_xw=\partial_z^2\psi-\partial_x^2\psi=0\Rightarrow(k^2A-2kB)+k^2A=0\Rightarrow B=kA.
+>   $$
 > - So
 >
 >   $$
@@ -328,7 +350,13 @@ flowchart LR
 >
 > - *Non-uniform erosion (valley incision).* The isostatic response averages the load over the flexural wavelength (tens of km), so it responds to the *mean* removal.
 > - Suppose a fraction $f$ of the area is incised by depth $d$, peaks are untouched. Mean removal $=fd$, uniform isostatic uplift $=0.85 fd$.
-> - Peaks: $\Delta h_\mathrm{peak}=+0.85 fd$ (they rise!). Valley floors: $\Delta h_\mathrm{valley}=-d+0.85 fd$. Mean surface: $-fd+0.85fd=-0.15 fd$.
+> - Peaks: $\Delta h_\mathrm{peak}=+0.85 fd$ (they rise!). Valley floors:
+>
+>   $$
+>   \Delta h_\mathrm{valley}=-d+0.85 fd.
+>   $$
+>
+>   Mean surface: $-fd+0.85fd=-0.15 fd$.
 > - For $f=0.5$, $d=1$ km: peaks $+425$ m, valley floors $-575$ m, mean $-75$ m: relief increases although the average elevation decreases (A&A Fig. 3.13: “greater erosion in valleys \dots may result in the uplift of peaks”; cf. Molnar & England 1990).
 
 
@@ -340,7 +368,9 @@ flowchart LR
 
 
 > [!example] 🖼 Reading the diagram: Slide 64: Glacial isostatic adjustment map
-> The globe at top right (NASA Blue Marble style) and the world map of vertical crustal motion in mm yr$^{-1}$ (colour scale about $-4$ to $+16$): high uplift rates (red–magenta) over Hudson Bay and the Baltic (former ice-sheet centres), and a ring of subsidence (blue) around them – the collapsing forebulge. This is isostatic uplift due to the removal of ice loads, treated in Chapter 15 with the viscous relaxation time $\tau_r$ derived above.
+> The globe at top right (NASA Blue Marble style) and the world map of vertical crustal motion in mm yr$^{-1}$ (colour scale about $-4$ to $+16$): high uplift rates (red–magenta) over Hudson Bay and the Baltic (former ice-sheet centres), and a ring of subsidence (blue) around them – the collapsing forebulge.
+>
+> This is isostatic uplift due to the removal of ice loads, treated in Chapter 15 with the viscous relaxation time $\tau_r$ derived above.
 
 <!-- interactive:start (generated by scripts/embed_interactive.py; edit the tool in scripts/interactive/tools/, not this block) -->
 > [!interactive]+ Interactive: Elastic plates: flexure under a load, and the plate as a low-pass filter

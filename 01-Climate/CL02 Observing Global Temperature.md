@@ -56,7 +56,9 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/argh
 - The slide suggests reading Wikipedia on the resistance thermometer and on thermobarometry.
 
 > [!intuition] A thermometer reads *itself*
-> A thermometer does not measure "the air's temperature": it measures **its own** temperature, which equals the air's only after enough time and only if nothing else (sunshine, the ground, rain) is heating or cooling it. Everything about good practice (shielding, ventilation, siting, §2) is about making the thermometer's own temperature a faithful stand-in for the air's.
+> A thermometer does not measure "the air's temperature": it measures **its own** temperature, which equals the air's only after enough time and only if nothing else (sunshine, the ground, rain) is heating or cooling it.
+>
+> Everything about good practice (shielding, ventilation, siting, §2) is about making the thermometer's own temperature a faithful stand-in for the air's.
 
 > [!derivation]+ Derivation · Response time of a thermometer (a leaky bucket again)
 > **1.** Let the sensor have heat capacity $C_s$ [J K⁻¹], surface area $A$, and exchange heat with the air through a coefficient $h$ [W m⁻² K⁻¹].
@@ -112,7 +114,9 @@ To find a cycle of period $P$ in noisy data, **fold** the record: cut it into pi
 > - Folding is stacking: the signal is the same on every sheet, the noise is not.
 
 ### 3.2 Fourier analysis
-Write the series as a sum of sinusoids, $T(t)=\bar T+\sum_k A_k\cos(2\pi f_kt-\varphi_k)$; the **amplitude spectrum** $A(f)$ shows how much variability sits at each frequency, and cycles appear as **peaks**. For a record of $n$ samples the amplitude of a pure sinusoid is recovered by $A_k=2|X_k|/n$ with $X_k$ the discrete Fourier transform.
+Write the series as a sum of sinusoids, $T(t)=\bar T+\sum_k A_k\cos(2\pi f_kt-\varphi_k)$; the **amplitude spectrum** $A(f)$ shows how much variability sits at each frequency, and cycles appear as **peaks**.
+
+For a record of $n$ samples the amplitude of a pure sinusoid is recovered by $A_k=2|X_k|/n$ with $X_k$ the discrete Fourier transform.
 
 > [!intuition] A prism for a time series
 > - A prism splits white light into colours and shows how much of each there is. The Fourier transform does the same to a time series, splitting it into "tones" (1 year, 1 day, 12 hours …).
@@ -147,7 +151,9 @@ $$\delta^{18}\mathrm O=\left(\frac{(^{18}\mathrm O/^{16}\mathrm O)_{\rm sample}}
 Reconstruct temperature by **calibrating** $\delta^{18}\mathrm O$ against temperature with empirical relations, and use **time markers** to convert depth to time (slide 23). See [[Isotopic Thermometers]].
 
 > [!example] Worked example: the δ-notation
-> The standard (VSMOW seawater) has $^{18}$O/$^{16}$O $=2005.2\times10^{-6}$. A polar ice sample measuring $1.905\times10^{-3}$ has $\delta=(1.905/2.0052-1)\times1000=-50.0$ ‰: its heavy-isotope fraction is 5 % *lower* than the standard's. A change of 1 ‰ is a change of 0.1 % in the ratio: a tiny signal, which is why mass spectrometers and careful standards are needed.
+> The standard (VSMOW seawater) has $^{18}$O/$^{16}$O $=2005.2\times10^{-6}$.
+>
+> A polar ice sample measuring $1.905\times10^{-3}$ has $\delta=(1.905/2.0052-1)\times1000=-50.0$ ‰: its heavy-isotope fraction is 5 % *lower* than the standard's. A change of 1 ‰ is a change of 0.1 % in the ratio: a tiny signal, which is why mass spectrometers and careful standards are needed.
 
 **Why does it work? The slide-22 logic.**
 1. **Evaporation prefers $^{16}$O** (the lighter water molecule evaporates slightly more readily), so vapour is isotopically *light* and the ocean slightly heavy.
@@ -163,10 +169,20 @@ Reconstruct temperature by **calibrating** $\delta^{18}\mathrm O$ against temper
 *Figure CL2.2. Left: $\delta^{18}\mathrm O$ of precipitation from a simple Rayleigh-distillation model against condensation temperature (blue), and the empirical spatial relation of Dansgaard (1964) (orange dashed). See: both fall as it gets colder; the idealised model (no mixing, no kinetic effects) is steeper (1.6 ‰ per °C against 0.7). Right: the fractionation factor $(\alpha-1)\times1000$ grows as it gets colder, and is larger for ice–vapour than for liquid–vapour. Script `fig_cl02_d18o.py`.*
 
 > [!extra-beyond]+ 🔵 Extra (beyond): Rayleigh distillation, derived
-> Let $N$ be the amount of water vapour in an air parcel and $R=N_{18}/N_{16}$ its isotope ratio. Equilibrium condensation removes a small amount $\mathrm dN$ of condensate whose ratio is $\alpha R$, where $\alpha>1$ is the **fractionation factor** (heavy isotope favoured in the condensate). Conservation of the heavy isotope gives
+> Let $N$ be the amount of water vapour in an air parcel and $R=N_{18}/N_{16}$ its isotope ratio.
+>
+> Equilibrium condensation removes a small amount $\mathrm dN$ of condensate whose ratio is $\alpha R$, where $\alpha>1$ is the **fractionation factor** (heavy isotope favoured in the condensate). Conservation of the heavy isotope gives
 > $$\mathrm d(RN)=\alpha R\,\mathrm dN\ \Rightarrow\ N\,\mathrm dR=(\alpha-1)R\,\mathrm dN\ \Rightarrow\ \frac{\mathrm dR}{R}=(\alpha-1)\frac{\mathrm dN}{N}.$$
-> With constant $\alpha$ and $F=N/N_0$ the fraction of vapour left, $R=R_0F^{\alpha-1}$, i.e. $\delta_v=(1+\delta_{v0})F^{\alpha-1}-1$, and the precipitation has $R_p=\alpha R$. Since $\alpha-1\approx0.01$–0.02 and $F$ falls to 0.01–0.1 over a trajectory from the tropics to the poles, $F^{\alpha-1}\approx e^{-(\alpha-1)\ln(1/F)}$ shifts $\delta$ by tens of per mil. The fractionation factor itself depends on temperature (Majoube 1970, 1971): $\ln\alpha_{\rm liq-vap}=1137/T^2-0.4156/T-0.0020667$ and $\ln\alpha_{\rm ice-vap}=11.839/T-0.028244$. At 20 °C, $\alpha=1.0098$, so the first vapour has $\delta=(1/1.0098-1)\times1000=-9.7$ ‰ over a 0 ‰ ocean; at −20 °C the ice–vapour value is 18.7 ‰.
-> The remaining fraction $F$ is set by cooling: with relative humidity constant the vapour that remains is proportional to the saturation vapour pressure $e_s(T)$ (Clausius–Clapeyron, [[Clausius-Clapeyron Relation]]), $F=e_s(T)/e_s(T_0)$. Integrating the equations numerically from 20 °C gives precipitation $\delta^{18}\mathrm O=-9$ ‰ at 0 °C, −35 ‰ at −20 °C and −72 ‰ at −40 °C (Fig. CL2.2).
+> With constant $\alpha$ and $F=N/N_0$ the fraction of vapour left, $R=R_0F^{\alpha-1}$, i.e. $\delta_v=(1+\delta_{v0})F^{\alpha-1}-1$, and the precipitation has $R_p=\alpha R$.
+>
+> Since $\alpha-1\approx0.01$–0.02 and $F$ falls to 0.01–0.1 over a trajectory from the tropics to the poles, $F^{\alpha-1}\approx e^{-(\alpha-1)\ln(1/F)}$ shifts $\delta$ by tens of per mil.
+>
+> The fractionation factor itself depends on temperature (Majoube 1970, 1971): $\ln\alpha_{\rm liq-vap}=1137/T^2-0.4156/T-0.0020667$ and $\ln\alpha_{\rm ice-vap}=11.839/T-0.028244$.
+>
+> At 20 °C, $\alpha=1.0098$, so the first vapour has $\delta=(1/1.0098-1)\times1000=-9.7$ ‰ over a 0 ‰ ocean; at −20 °C the ice–vapour value is 18.7 ‰.
+> The remaining fraction $F$ is set by cooling: with relative humidity constant the vapour that remains is proportional to the saturation vapour pressure $e_s(T)$ (Clausius–Clapeyron, [[Clausius-Clapeyron Relation]]), $F=e_s(T)/e_s(T_0)$.
+>
+> Integrating the equations numerically from 20 °C gives precipitation $\delta^{18}\mathrm O=-9$ ‰ at 0 °C, −35 ‰ at −20 °C and −72 ‰ at −40 °C (Fig. CL2.2).
 
 > [!verify] Model versus observed slope
 > - The simple Rayleigh model's slope (1.6 ‰ per °C between −5 and −40 °C) is about twice the empirical spatial slope of Dansgaard (0.695 ‰ per °C, $\delta^{18}\mathrm O=0.695\,T_{\rm ann}-13.6$).
@@ -213,7 +229,9 @@ where $A_i$ is the area of grid cell $i$. Why this and not the plain mean? A 5°
 *Figure CL2.3. Left: the relative area of a 5° × 5° cell falls like $\cos\varphi$ (4 % at the poles' cell, 100 % at the equator). Right: for a toy field $T=255+45\cos^2\varphi$ K (300 K at the equator, 255 K at the poles) the area-weighted mean is 285.0 K, the plain average over latitude bands is 277.5 K: a **7.5 K cold bias** from giving the poles too much weight. Script `fig_cl02_area_weight.py`.*
 
 > [!example] Worked example: three bands
-> Take the northern hemisphere in three latitude bands, 0–30°, 30–60°, 60–90°, with mean temperatures 297, 277.5 and 258 K. Their areas (as a fraction of the hemisphere) are $\sin\varphi_2-\sin\varphi_1$: $0.500,\ 0.366,\ 0.134$. The arithmetic mean is $(297+277.5+258)/3=277.5$ K; the area-weighted mean is $(297\times0.500+277.5\times0.366+258\times0.134)=284.6$ K. The exact value for the smooth field is 285.0 K, so even this coarse three-band estimate is within 0.4 K, whereas the plain mean is 7.5 K off. In Python:
+> Take the northern hemisphere in three latitude bands, 0–30°, 30–60°, 60–90°, with mean temperatures 297, 277.5 and 258 K. Their areas (as a fraction of the hemisphere) are $\sin\varphi_2-\sin\varphi_1$: $0.500,\ 0.366,\ 0.134$.
+>
+> The arithmetic mean is $(297+277.5+258)/3=277.5$ K; the area-weighted mean is $(297\times0.500+277.5\times0.366+258\times0.134)=284.6$ K. The exact value for the smooth field is 285.0 K, so even this coarse three-band estimate is within 0.4 K, whereas the plain mean is 7.5 K off. In Python:
 > ```python
 > import numpy as np
 > lat = np.arange(-87.5, 90, 5); lon = np.arange(2.5, 360, 5)
@@ -228,9 +246,13 @@ where $A_i$ is the area of grid cell $i$. Why this and not the plain mean? A 5°
 - So analyses such as GISTEMP convert each station to an **anomaly** $T'=T-\bar T_{\rm ref}$ relative to its own reference period (1951–1980 in GISTEMP), and average the *anomalies*.
 
 > [!intuition] Ask the street, not the whole city
-> If it is 2 K warmer than usual on your street, it is almost certainly about 2 K warmer than usual on the next street, but the *absolute* temperatures of the two streets (one on a hill, one in a valley) may differ by 5 K. Anomalies are shared over distance; absolute values are not. That shared pattern is the **spatial correlation**, and it is what lets **sparse** stations stand for a large area.
+> If it is 2 K warmer than usual on your street, it is almost certainly about 2 K warmer than usual on the next street, but the *absolute* temperatures of the two streets (one on a hill, one in a valley) may differ by 5 K. Anomalies are shared over distance; absolute values are not.
+>
+> That shared pattern is the **spatial correlation**, and it is what lets **sparse** stations stand for a large area.
 
-Hansen & Lebedeff (1987) (slide 25–26) quantified this: the correlation between temperature *anomalies* at two stations falls with their separation, and is useful out to about 1000–1200 km at mid and high latitudes (`[verify]` the exact radius for the tropics), so each station can speak for a disc around it and the global mean can be built from several hundred stations in the early record. The NASA page linked on slides 25–27 ("Measuring global temperature") describes the modern version.
+Hansen & Lebedeff (1987) (slide 25–26) quantified this: the correlation between temperature *anomalies* at two stations falls with their separation, and is useful out to about 1000–1200 km at mid and high latitudes (`[verify]` the exact radius for the tropics), so each station can speak for a disc around it and the global mean can be built from several hundred stations in the early record.
+
+The NASA page linked on slides 25–27 ("Measuring global temperature") describes the modern version.
 
 > [!extra-beyond]- 🔵 Extra (beyond): sampling error of a correlated field
 > If the $N$ samples each have variance $\sigma^{2}$ and every pair has correlation $\rho$, the variance of their mean is
@@ -266,7 +288,16 @@ Hansen & Lebedeff (1987) (slide 25–26) quantified this: the correlation betwee
 > $$\mathrm{SE}(b)=\frac{s}{\sqrt{\sum(y_i-\bar y)^2}},\qquad s^{2}=\frac{\sum\epsilon_i^{2}}{n-2}.$$
 > - This assumes independent errors.
 > - Climate residuals are **autocorrelated** (a warm year tends to be followed by another warm year); with lag-1 correlation $r$ the effective number of independent points is $n_{\rm eff}=n(1-r)/(1+r)$ and the standard error is inflated by $\sqrt{n/n_{\rm eff}}$.
-> - *Numbers:* for 1975–2025, $n=51$, $s=0.106$ K, $r=0.32$: $\sum(y-\bar y)^2=51(51^2-1)/12=11{,}050$, so naive SE $=0.106/105=0.0010$ K yr⁻¹ $=0.010$ K per decade; $n_{\rm eff}=26$, inflation $1.4$, SE $=0.014$ K per decade.
+> - *Numbers:* for 1975–2025, $n=51$, $s=0.106$ K, $r=0.32$:
+>
+>   $$
+>   \begin{aligned}
+>   \sum(y-\bar y)^2&=51(51^2-1)/12\\
+>   &=11{,}050
+>   \end{aligned},
+>   $$
+>
+>   so naive SE $=0.106/105=0.0010$ K yr⁻¹ $=0.010$ K per decade; $n_{\rm eff}=26$, inflation $1.4$, SE $=0.014$ K per decade.
 >
 > **3.** The trend $0.207$ K per decade is about **15 standard errors** from zero: *detection* is not in doubt.
 
@@ -276,7 +307,9 @@ Hansen & Lebedeff (1987) (slide 25–26) quantified this: the correlation betwee
 > - Short trends are dominated by variability (a strong El Niño at the end, or the 1998 spike at the start of a window, changes them a lot).
 > - Hence "climate" trends are quoted over 30 years or more.
 
-**Natural variability is real:** the record shows spikes such as 1998 (+0.61 K against +0.47 in 1997 and +0.38 in 1999, a strong El Niño) and dips after large volcanic eruptions (1982–83 after El Chichón; **1992 after Pinatubo: +0.22 K against +0.41 in 1991**, ≈ −0.2 K as sulfate aerosols reflected sunlight). These are of the order 0.1–0.3 K: **comparable to the whole warming of the 1900s but small against the 1.2 K of today.** The *detection* of change (is it unusual compared with natural variability?) is thus easy for the global mean over decades; *attribution* (what *caused* it?) needs physics: the energy balance of [[CL03 Radiation and Planetary Energy Balance]] and [[CL04 Feedback and Multiple Steady States]].
+**Natural variability is real:** the record shows spikes such as 1998 (+0.61 K against +0.47 in 1997 and +0.38 in 1999, a strong El Niño) and dips after large volcanic eruptions (1982–83 after El Chichón; **1992 after Pinatubo: +0.22 K against +0.41 in 1991**, ≈ −0.2 K as sulfate aerosols reflected sunlight).
+
+These are of the order 0.1–0.3 K: **comparable to the whole warming of the 1900s but small against the 1.2 K of today.** The *detection* of change (is it unusual compared with natural variability?) is thus easy for the global mean over decades; *attribution* (what *caused* it?) needs physics: the energy balance of [[CL03 Radiation and Planetary Energy Balance]] and [[CL04 Feedback and Multiple Steady States]].
 
 - **Drivers or forcing? (slide 27)** A **radiative forcing** $F$ is a change in the net energy input at fixed temperature ([[Radiative Forcing]]).
 - The main anthropogenic drivers are the **long-lived greenhouse gases** (CO₂, CH₄, N₂O), **aerosols** (cooling), land-use change (albedo); natural ones are **solar** variations and **volcanoes**.
@@ -315,7 +348,9 @@ Hansen & Lebedeff (1987) (slide 25–26) quantified this: the correlation betwee
 > **Other subjects:** [[Probability - Course Map]] (sampling, autocorrelation, standard error, confidence intervals) · [[Waves - Course Map]] (Fourier analysis) · [[Thermodynamics and Statistical Mechanics - Course Map]] (blackbody emission used by satellites; Clausius–Clapeyron) · [[Evolution of Earth and Life - Course Map]] (paleoclimate proxies) · [[Landscapes and Geomorphology - Course Map]] (glaciers as thermometers)
 
 > [!connection] Statistics, signal processing
-> Folding is *averaging over an ensemble of cycles*, the Fourier transform is a change of basis, and the trend uncertainty is a regression with correlated noise: all ordinary probability and statistics ([[Probability - Course Map]], [[Waves - Course Map]] for Fourier). The central message, **error ∝ $1/\sqrt{N_{\rm eff}}$ and $N_{\rm eff}<N$**, applies equally to stations in space and years in time.
+> Folding is *averaging over an ensemble of cycles*, the Fourier transform is a change of basis, and the trend uncertainty is a regression with correlated noise: all ordinary probability and statistics ([[Probability - Course Map]], [[Waves - Course Map]] for Fourier).
+>
+> The central message, **error ∝ $1/\sqrt{N_{\rm eff}}$ and $N_{\rm eff}<N$**, applies equally to stations in space and years in time.
 
 > [!connection] Isotopes and thermodynamics
 > The temperature dependence of the fractionation factor is a statistical-mechanics result about the vibrational energies of heavy and light water molecules (quantum mechanics, [[Quantum Mechanics - Course Map]]), and the amount of vapour left depends on [[Clausius-Clapeyron Relation]].

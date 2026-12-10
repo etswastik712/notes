@@ -31,7 +31,9 @@ tags: [subject/probability, type/concept, taught, extra/beyond, src/lecture-note
 - Proof: $|\det O|=1$; the exponent becomes $\sum(y_i-\mu_i')^2/\lambda_i$; $\det\Sigma=\prod\lambda_i$. $\Sigma=\begin{pmatrix}2&1\\1&2\end{pmatrix}$: $\lambda=3,1$, $Y_1=\frac{X_1+X_2}{\sqrt2}$, $Y_2=\frac{X_1-X_2}{\sqrt2}$.
 - Only the trace is preserved ($\operatorname{Var}X_i=2,2$ against $\operatorname{Var}Y_i=3,1$). For *jointly* normal variables uncorrelated $\Rightarrow$ independent.
 
-Used in: [[PR09 Change of Variables the Multivariate Normal and Products of Uniforms]], [[PR07 Sums of Independent Variables Covariance and Correlation]], [[QM03 States Operators and Measurement]]. Related: [[Covariance Matrix]] · [[Normal Distribution]] · [[Standard Normal Distribution]] · [[Change of Variables for Densities]] · [[Independence of Random Variables]] · [[Covariance and Correlation]].
+Used in: [[PR09 Change of Variables the Multivariate Normal and Products of Uniforms]], [[PR07 Sums of Independent Variables Covariance and Correlation]], [[QM03 States Operators and Measurement]].
+
+Related: [[Covariance Matrix]] · [[Normal Distribution]] · [[Standard Normal Distribution]] · [[Change of Variables for Densities]] · [[Independence of Random Variables]] · [[Covariance and Correlation]].
 
 ## Linked from
 ```dataview

@@ -56,7 +56,19 @@ flowchart LR
 >
 > with $A_B\approx0.1$–$0.12$ an empirical coefficient (Bagnold, quoted).
 >
-> **2.** For quartz sand ($\rho_s=2650$, $D=250 \mu$m) in air ($\rho_a=1.2$): $u_{*t}=0.1\sqrt{2649\times9.8\times2.5\times10^{-4}/1.2}=0.1\sqrt{5.4}=0.23 \mathrm{m s^{-1}}$, corresponding (via the logarithmic wind profile) to a $10$-m wind speed of order $5$–$6$ m s$^{-1}$: a stiff breeze. $u_{*t}\propto\sqrt D$: coarser sand needs a stronger wind, exactly as for water, but the density ratio $(\rho_s-\rho_a)/\rho_a\approx2200$ is far larger than $(\rho_s-\rho_w)/\rho_w\approx1.65$ for water, so wind needs much higher shear velocities than water to move the same grain.
+> **2.** For quartz sand ($\rho_s=2650$, $D=250 \mu$m) in air ($\rho_a=1.2$):
+>
+> $$
+> \begin{aligned}
+> u_{*t}&=0.1\sqrt{2649\times9.8\times2.5\times10^{-4}/1.2}\\
+> &=0.1\sqrt{5.4}\\
+> &=0.23 \mathrm{m s^{-1}}
+> \end{aligned},
+> $$
+>
+> corresponding (via the logarithmic wind profile) to a $10$-m wind speed of order $5$–$6$ m s$^{-1}$: a stiff breeze.
+>
+> $u_{*t}\propto\sqrt D$: coarser sand needs a stronger wind, exactly as for water, but the density ratio $(\rho_s-\rho_a)/\rho_a\approx2200$ is far larger than $(\rho_s-\rho_w)/\rho_w\approx1.65$ for water, so wind needs much higher shear velocities than water to move the same grain.
 
 
 > [!derivation] Derivation · 🔵 Extra (not derived in the slides): The saltation trajectory and the “splash” feedback (EXTRA)
@@ -80,13 +92,23 @@ flowchart LR
 > [!derivation] Derivation · 🔵 Extra (computed): why sand saltates and dust floats, in one number (Stokes settling and the Rouse number)
 > A grain falls through air at its **settling velocity** $w$; A&A give two limits (PDF pp.332–333): for low Reynolds number the drag coefficient is $24/Re$, giving Stokes' law
 > $$w=\frac{(\rho_s-\rho)gD^2}{18\mu},\qquad Re=\frac{\rho wD}{\mu}\ll1.$$
-> For quartz in air ($\mu=1.8\times10^{-5}$ Pa s): $D=5\ \mu$m: $w=2$ mm/s; **$20\ \mu$m: $3.2$ cm/s** ($Re=0.04$, Stokes valid); $63\ \mu$m: $0.32$ m/s ($Re=1.3$, Stokes beginning to fail); $100\ \mu$m: Stokes would give $0.80$ m/s ($Re=5$, so it overestimates; the true value is lower, recalled $\sim0.5$ m/s). Compare $w$ with the turbulent velocity scale, the **shear velocity** $u_*\sim0.3$ m/s in a strong wind: the **Rouse number** $P=w/(\kappa u_*)$ with $\kappa=0.41$ is $0.02$ for $5\ \mu$m, $0.26$ for $20\ \mu$m, $2.6$ for $63\ \mu$m and $6.5$ for $100\ \mu$m. **$P\ll1$: turbulence keeps the grain aloft (suspension, dust, travels thousands of km: the loess of A&A's introduction); $P\gg1$: gravity wins, the grain falls back after a hop (saltation, sand, dunes).** The size at which $P\sim1$ ($\sim50$ $\mu$m) is the observed boundary between loess/dust and sand deposits.
+> For quartz in air ($\mu=1.8\times10^{-5}$ Pa s): $D=5\ \mu$m: $w=2$ mm/s; **$20\ \mu$m: $3.2$ cm/s** ($Re=0.04$, Stokes valid); $63\ \mu$m: $0.32$ m/s ($Re=1.3$, Stokes beginning to fail); $100\ \mu$m: Stokes would give $0.80$ m/s ($Re=5$, so it overestimates; the true value is lower, recalled $\sim0.5$ m/s).
+>
+> Compare $w$ with the turbulent velocity scale, the **shear velocity** $u_*\sim0.3$ m/s in a strong wind: the **Rouse number** $P=w/(\kappa u_*)$ with $\kappa=0.41$ is $0.02$ for $5\ \mu$m, $0.26$ for $20\ \mu$m, $2.6$ for $63\ \mu$m and $6.5$ for $100\ \mu$m. **$P\ll1$: turbulence keeps the grain aloft (suspension, dust, travels thousands of km: the loess of A&A's introduction); $P\gg1$: gravity wins, the grain falls back after a hop (saltation, sand, dunes).** The size at which $P\sim1$ ($\sim50$ $\mu$m) is the observed boundary between loess/dust and sand deposits.
 > *Link to LS19:* the entrainment threshold for $D\approx0.1$ mm is the minimum (the easiest grain to move) while $P>1$ already holds for it: the most mobile grains are the ones that saltate.
 
 
 <!-- ls-depth:LS17:4 -->
 > [!pitfall] ⚠ Cross-check against A&A: the transport-law constant (needs checking)
-> A&A (ch. 14, [[geomorphology-the-mechanics-and-chemistry-of-landscapes-9780521519786-0521519780_compress.pdf#page=502|PDF p.484]], Eq. 14.18) write the eolian transport capacity as a **cubic law with a threshold**: $Q=C\,\dfrac{\rho_a}{g}\sqrt{\dfrac{D}{D_0}}\,(u_*-u_{*c})^3$, with $D_0=0.25$ mm and "a dimensional constant equal to **0.18** if all dimensions are in SI units" (the formula was read from a garbled text extraction: `[verify]` on the printed page). This vault (LS17 and [[LS19 Glacial and Aeolian Landforms]]) used **Bagnold's form** $q=C(\rho/g)\sqrt{d/D}\,u_*^3$ with the recalled constant $C=1.8$ and **no threshold subtracted**. For $u_*=0.5$ m/s and $u_{*c}\approx0.23$ m/s the A&A form gives $\approx4\times10^{-4}$ kg m⁻¹ s⁻¹, about **60 times smaller** than the $0.0275$ kg m⁻¹ s⁻¹ used for the dune speeds ($54$ m/yr for a 10 m dune would become $\sim1$ m/yr). **Both forms agree on the physics** (cubic, thresholded: "both effects enhance the importance of rare high fluid speeds", A&A) but they differ in the *prefactor*, and the dune speeds quoted in LS17/LS19 should be read as order-of-magnitude with the prefactor uncertain by $10$–$100\times$. Resolve by reading A&A p.466–468 (printed) and Bagnold (1941).
+> A&A (ch. 14, [[geomorphology-the-mechanics-and-chemistry-of-landscapes-9780521519786-0521519780_compress.pdf#page=502|PDF p.484]], Eq. 14.18) write the eolian transport capacity as a **cubic law with a threshold**: $Q=C\,\dfrac{\rho_a}{g}\sqrt{\dfrac{D}{D_0}}\,(u_*-u_{*c})^3$, with $D_0=0.25$ mm and "a dimensional constant equal to **0.18** if all dimensions are in SI units" (the formula was read from a garbled text extraction: `[verify]` on the printed page).
+>
+> This vault (LS17 and [[LS19 Glacial and Aeolian Landforms]]) used **Bagnold's form** $q=C(\rho/g)\sqrt{d/D}\,u_*^3$ with the recalled constant $C=1.8$ and **no threshold subtracted**.
+>
+> For $u_*=0.5$ m/s and $u_{*c}\approx0.23$ m/s the A&A form gives $\approx4\times10^{-4}$ kg m⁻¹ s⁻¹, about **60 times smaller** than the $0.0275$ kg m⁻¹ s⁻¹ used for the dune speeds ($54$ m/yr for a 10 m dune would become $\sim1$ m/yr).
+>
+> **Both forms agree on the physics** (cubic, thresholded: "both effects enhance the importance of rare high fluid speeds", A&A) but they differ in the *prefactor*, and the dune speeds quoted in LS17/LS19 should be read as order-of-magnitude with the prefactor uncertain by $10$–$100\times$.
+>
+> Resolve by reading A&A p.466–468 (printed) and Bagnold (1941).
 > **Other points from A&A worth knowing:** (i) **hysteresis** (PDF p.477): the shear velocity needed to *start* saltation is higher, by several tens of percent, than the one that *sustains* it (Bagnold's lower **impact threshold**); (ii) the saltation system takes **1–2 s** to reach steady transport after the wind rises and a *saltation cloud* needs **several metres** of fetch to reach full capacity (PDF p.484), so gusts of seconds matter; (iii) wind-tunnel laser measurements show **small grains (0.19 mm) are entrained at lower shear velocity than large (0.77 mm)** (Nickling 1988; PDF p.477), consistent with the $\sqrt{d}$ threshold of LS19.
 
 
@@ -100,7 +122,9 @@ flowchart LR
 
 
 > [!derivation] Derivation · 🟢 In the slides: DERIVATION (SYLLABUS): dune migration speed from mass conservation
-> Treat a 2-D dune of height $H$ and cross-sectional area $\Sigma\sim cH^2$ ($c\sim\mathcal{O}\!\left(1\right)$ shape factor: the dune's along-wind cross-section scales with $H^2$ because its length is proportional to its height for a given angle of repose). Sand is carried up the gentle windward face at the saturated flux $Q_s$ and avalanches down the steep (angle-of-repose) lee face; conservation of sand within the dune profile (identical structure to (3) applied to the whole dune, or directly: in time $\mathrm{d} t$ the dune advances by $\mathrm{d} x_d$ and this must accommodate the flux crossing the crest):
+> Treat a 2-D dune of height $H$ and cross-sectional area $\Sigma\sim cH^2$ ($c\sim\mathcal{O}\!\left(1\right)$ shape factor: the dune's along-wind cross-section scales with $H^2$ because its length is proportional to its height for a given angle of repose).
+>
+> Sand is carried up the gentle windward face at the saturated flux $Q_s$ and avalanches down the steep (angle-of-repose) lee face; conservation of sand within the dune profile (identical structure to (3) applied to the whole dune, or directly: in time $\mathrm{d} t$ the dune advances by $\mathrm{d} x_d$ and this must accommodate the flux crossing the crest):
 >
 >
 > $$

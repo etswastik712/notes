@@ -61,7 +61,9 @@ The opening slides give three reasons [[climate_intro_L1_L6.pdf#page=2|(slides 2
 > - We study it because small shifts in the pattern (a warmer average, a more erratic monsoon) change what is a sensible way to live.
 
 > [!extra-beyond]+ 🔵 Extra (beyond): "Anthropocene" and the nine planetary boundaries
-> **Anthropocene** is the proposed name for a period in which human activity is a dominant influence on Earth's state (Crutzen & Stoermer 2000; Crutzen 2002). It is a widely used scientific term, but in March 2024 the International Union of Geological Sciences declined to formalise it as an epoch of the geological time scale (the vote by the Subcommission on Quaternary Stratigraphy was rejected; objectors cited the long history of human impact and the very short span) `[verify]` details of the vote.
+> **Anthropocene** is the proposed name for a period in which human activity is a dominant influence on Earth's state (Crutzen & Stoermer 2000; Crutzen 2002).
+>
+> It is a widely used scientific term, but in March 2024 the International Union of Geological Sciences declined to formalise it as an epoch of the geological time scale (the vote by the Subcommission on Quaternary Stratigraphy was rejected; objectors cited the long history of human impact and the very short span) `[verify]` details of the vote.
 > - **Planetary boundaries** (Rockström et al. 2009; updated by Richardson et al. 2023): nine Earth-system processes with proposed safe limits: climate change, biosphere integrity, land-system change, freshwater change, biogeochemical flows (N, P), ocean acidification, atmospheric aerosol loading, stratospheric ozone depletion, novel entities.
 > - The 2023 assessment finds **six of nine transgressed** (climate change, biosphere integrity, land-system change, freshwater change, biogeochemical flows, novel entities), ocean acidification near its limit, ozone slightly recovered, aerosol loading exceeded regionally.
 > - Only the first, climate change, is the subject of this course, but all nine interact: the idea of a *safe operating space* is a systems idea.
@@ -102,7 +104,9 @@ flowchart LR
 > - Likewise you can study ice, ocean or forest alone, but "why did the monsoon fail this year?" involves all of them.
 > - A system is more than the sum of its parts because the **links** carry the interesting behaviour: delays, amplifications and thresholds.
 
-**Two framing documents.** Slide 6 names two: the **Amsterdam Declaration (2001)** on global change, whose core statement is that the Earth system behaves as a single, self-regulating system comprising physical, chemical, biological *and human* components; and the **planetary boundaries** framework. It also cites **tipping points** (Lenton et al. 2019, "Climate tipping points — too risky to bet against"), a thread picked up in [[CL04 Feedback and Multiple Steady States]] and [[Bistability and Tipping Points]].
+**Two framing documents.** Slide 6 names two: the **Amsterdam Declaration (2001)** on global change, whose core statement is that the Earth system behaves as a single, self-regulating system comprising physical, chemical, biological *and human* components; and the **planetary boundaries** framework.
+
+It also cites **tipping points** (Lenton et al. 2019, "Climate tipping points — too risky to bet against"), a thread picked up in [[CL04 Feedback and Multiple Steady States]] and [[Bistability and Tipping Points]].
 
 - **Course layout** [[climate_intro_L1_L6.pdf#page=8|(slide 8)]]: *Part 1 (Argha)*: the atmosphere's **mean state** (this chapter through [[CL08 Greenhouse Models]]); *Part 2 (Suhas)*: **forces and circulation** (the energy balance on the sphere, circulation, winds, monsoons: CL09–CL15); *Part 3 (Joy)*: **ocean processes**.
 - The slide suggests reading about the **Stommel diagram** (below).
@@ -149,7 +153,11 @@ flowchart LR
 > - A model of the atmosphere is the same idea with more numbers: instead of one ball, billions of tiny air parcels, each obeying the same laws.
 
 > [!example] Worked example: the ball, exactly
-> Launch at $v_0=30$ m s⁻¹ at 45° above the horizontal, no air drag. The force is constant ($-mg$ vertically), so the third and higher derivatives vanish and the *second-order* Taylor polynomial is **exact**: $z(t)=v_0\sin45^\circ\,t-\tfrac12gt^2$. **Solve for the second ground crossing.** Put $z(T)=0$ and factor out $T$. The root $T=0$ describes launch. The other root is the landing time:
+> Launch at $v_0=30$ m s⁻¹ at 45° above the horizontal, no air drag.
+>
+> The force is constant ($-mg$ vertically), so the third and higher derivatives vanish and the *second-order* Taylor polynomial is **exact**: $z(t)=v_0\sin45^\circ\,t-\tfrac12gt^2$.
+>
+> **Solve for the second ground crossing.** Put $z(T)=0$ and factor out $T$. The root $T=0$ describes launch. The other root is the landing time:
 > $$
 > \begin{aligned}
 > 0&=T(v_0\sin45^\circ-gT/2),\\
@@ -203,7 +211,9 @@ The last four slides are a **tour of observable signs**, each tagged with the pr
 | 15 · **ocean: surface currents** | animation of surface currents | **currents, eddies, gyres**; **wind forcing**; **effect of coastlines** | ocean processes (Part 3); wind forcing in CL13–CL14 |
 
 > [!intuition] Read the map before the course
-> Look at the animations and ask three questions of every pattern: *where does the energy come from* (the Sun, hence latitude and season), *what moves it* (winds and currents), and *what changes the answer* (ice, land, clouds, life)? Those three questions organise the whole course: energy balance (CL03–CL04), circulation (CL10–CL15), feedbacks (CL04).
+> Look at the animations and ask three questions of every pattern: *where does the energy come from* (the Sun, hence latitude and season), *what moves it* (winds and currents), and *what changes the answer* (ice, land, clouds, life)?
+>
+> Those three questions organise the whole course: energy balance (CL03–CL04), circulation (CL10–CL15), feedbacks (CL04).
 
 Two points of detail:
 - **The ~100 kyr cycle** (slide 14) is the dominant period of glacial–interglacial cycles in the late Pleistocene, paced by variations in Earth's orbit and amplified by ice–albedo and carbon-cycle feedbacks ([[Seasons and Earth's Orbit]], [[CL10 Global Energy Balance and Meridional Structure]]). The record is read from isotopes in ice and sediments ([[CL02 Observing Global Temperature]], [[Isotopic Thermometers]]).

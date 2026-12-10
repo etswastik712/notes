@@ -88,12 +88,20 @@ flowchart LR
 > **(a) Ladder** ([[Harmonic_oscillator.pdf#page=10|lecture pp.10–11]]). Only $\psi_0$ is normalised by an integral. Then $\|\hat a_+\psi_n\|^2=\langle\hat a_-\hat a_+\rangle=n+1$ forces $\psi_{n+1}=\hat a_+\psi_n/\sqrt{n+1}$ and so $\psi_n=(\hat a_+)^n\psi_0/\sqrt{n!}$.
 > **(b) Integral.** With $\mathrm dx=\sqrt{\hbar/m\omega}\,\mathrm d\xi$ and $\int H_n^2e^{-\xi^2}\mathrm d\xi=\sqrt\pi\,2^nn!$ (proved in §4),
 > $$\int\psi_n^2\mathrm dx=N_n^2\sqrt{\frac\hbar{m\omega}}\ \sqrt\pi\,2^nn!=1\ \Rightarrow\ N_n^2=\sqrt{\frac{m\omega}{\pi\hbar}}\frac1{2^nn!}.$$
-> **(c) Recursion.** In $\xi$-space $\hat a_+=\frac1{\sqrt2}(\xi-\partial_\xi)$ and $(2\xi-\partial_\xi)H_n=H_{n+1}$ (§4.3) give $\hat a_+\psi_n=\frac{N_n}{\sqrt2}H_{n+1}e^{-\xi^2/2}$, which must equal $\sqrt{n+1}\,N_{n+1}H_{n+1}e^{-\xi^2/2}$, hence $N_{n+1}=N_n/\sqrt{2(n+1)}$, which iterates to the same $N_n$.
+> **(c) Recursion.** In $\xi$-space $\hat a_+=\frac1{\sqrt2}(\xi-\partial_\xi)$ and $(2\xi-\partial_\xi)H_n=H_{n+1}$ (§4.3) give
+>
+> $$
+> \hat a_+\psi_n=\frac{N_n}{\sqrt2}H_{n+1}e^{-\xi^2/2},
+> $$
+>
+> which must equal $\sqrt{n+1}\,N_{n+1}H_{n+1}e^{-\xi^2/2}$, hence $N_{n+1}=N_n/\sqrt{2(n+1)}$, which iterates to the same $N_n$.
 > Check: $\int\psi_n^2\mathrm dx=1$ numerically for $n=0,\dots,10$; $\int H_5^2e^{-\xi^2}=6806.2$ and $\int H_{10}^2e^{-\xi^2}=6.586\times10^9$, both equal to $\sqrt\pi\,2^nn!$.
 
 **Momentum space.** With $\tilde\psi(p)=(2\pi\hbar)^{-1/2}\int\psi(x)e^{-ipx/\hbar}\mathrm dx$, **Parseval–Plancherel** gives $\int|\tilde\psi|^2\mathrm dp=\int|\psi|^2\mathrm dx$: a state normalised in $x$ is automatically normalised in $p$ ([[Fourier Transform and Wave Packets]]).
 
-**Continuum states.** A plane wave $\phi_k=e^{ikx}/\sqrt{2\pi}$ on the whole line has $\int|\phi_k|^2\mathrm dx=\infty$, so it cannot be normalised to 1. It is instead **delta-normalised**, $\langle\phi_k|\phi_{k'}\rangle=\delta(k-k')$, and physical states are wave packets $\int c(k)\phi_k\,\mathrm dk$ with $\int|c|^2\mathrm dk=1$ ([[Delta-Function Normalisation]], [[Free Particle]]).
+**Continuum states.** A plane wave $\phi_k=e^{ikx}/\sqrt{2\pi}$ on the whole line has $\int|\phi_k|^2\mathrm dx=\infty$, so it cannot be normalised to 1.
+
+It is instead **delta-normalised**, $\langle\phi_k|\phi_{k'}\rangle=\delta(k-k')$, and physical states are wave packets $\int c(k)\phi_k\,\mathrm dk$ with $\int|c|^2\mathrm dk=1$ ([[Delta-Function Normalisation]], [[Free Particle]]).
 
 > [!pitfall] Normalisable is not the same as normalised
 > $\psi_B=Ne^{+x^2/a^2}$ and $e^{ikx}$ on a line are not normalisable (no $N$ works); $\psi=e^{-x^2/a^2}$ is normalisable but is only a *state* after you multiply by $N=(2/\pi a^2)^{1/4}$. Normalisability is a property of the **function and its domain**, normalisation a choice of constant ([[Admissible Wavefunction]], [[Normalisation Constants Table]]).
@@ -104,7 +112,13 @@ flowchart LR
 > [!intuition] Label the state by how many quanta it holds
 > $|n\rangle$ is 'the oscillator with $n$ units of energy'. The ladders are then *counting* operators: $\hat a_-$ removes a unit (and tells you $\sqrt n$ ways to do it), $\hat a_+$ adds one.
 
-**Dirac notation** ([[Dirac Notation]]). A state is a ket $|\psi\rangle$; the inner product is $\langle\phi|\psi\rangle=\int\phi^*\psi\,\mathrm dx$, with $\langle\phi|\psi\rangle^*=\langle\psi|\phi\rangle$ and $\langle\psi|\psi\rangle=1$. The **adjoint** (Hermitian conjugate) of an operator is defined by $\langle\phi|\hat A\psi\rangle=\langle\hat A^\dagger\phi|\psi\rangle$; $\hat A$ is Hermitian if $\hat A^\dagger=\hat A$ ([[Hermitian Conjugate]], [[Hermitian Operator]]). The lecture's identity $\int f^*(\hat a_+g)=\int(\hat a_-f)^*g$ says exactly $\hat a_+=\hat a_-^{\,\dagger}$, so from now on
+**Dirac notation** ([[Dirac Notation]]).
+
+A state is a ket $|\psi\rangle$; the inner product is $\langle\phi|\psi\rangle=\int\phi^*\psi\,\mathrm dx$, with $\langle\phi|\psi\rangle^*=\langle\psi|\phi\rangle$ and $\langle\psi|\psi\rangle=1$.
+
+The **adjoint** (Hermitian conjugate) of an operator is defined by $\langle\phi|\hat A\psi\rangle=\langle\hat A^\dagger\phi|\psi\rangle$; $\hat A$ is Hermitian if $\hat A^\dagger=\hat A$ ([[Hermitian Conjugate]], [[Hermitian Operator]]).
+
+The lecture's identity $\int f^*(\hat a_+g)=\int(\hat a_-f)^*g$ says exactly $\hat a_+=\hat a_-^{\,\dagger}$, so from now on
 $$\hat a\equiv\hat a_-,\qquad\hat a^\dagger\equiv\hat a_+,\qquad\hat N=\hat a^\dagger\hat a,\qquad\hat H=\hbar\omega\big(\hat N+\tfrac12\big).$$
 
 **The number basis** ([[Number Basis]]). Write $|n\rangle$ for $\psi_n$. The algebra of QM05 becomes
@@ -208,14 +222,30 @@ $$\boxed{\ e^{2\xi t-t^2}=\sum_{n=0}^\infty H_n(\xi)\frac{t^n}{n!}\ }$$
 Everything else follows from it ([[Hermite Generating Function and Recurrences]], [[Hermite Polynomials]]). Write $e^{2\xi t-t^2}=e^{\xi^2}e^{-(\xi-t)^2}$.
 
 > [!derivation] Derivation · Rodrigues, recurrences, ODE, parity, special values, orthogonality
-> - **Rodrigues.** $\partial_t^n\,e^{-(\xi-t)^2}\big|_{t=0}=(-1)^n\partial_\xi^n e^{-\xi^2}$ (each $\partial_t$ acts as $-\partial_\xi$), so $\ H_n(\xi)=(-1)^ne^{\xi^2}\dfrac{\mathrm d^n}{\mathrm d\xi^n}e^{-\xi^2}$.
+> - **Rodrigues.** $\partial_t^n\,e^{-(\xi-t)^2}\big|_{t=0}=(-1)^n\partial_\xi^n e^{-\xi^2}$ (each $\partial_t$ acts as $-\partial_\xi$), so
+>
+>   $$
+>   \ H_n(\xi)=(-1)^ne^{\xi^2}\dfrac{\mathrm d^n}{\mathrm d\xi^n}e^{-\xi^2}.
+>   $$
 > - **Derivative.** $\partial_\xi g=2t\,g$ gives $H_n'=2nH_{n-1}$.
 > - **Recurrence.** $\partial_tg=(2\xi-2t)g$ gives $H_{n+1}=2\xi H_n-2nH_{n-1}$.
 > - **Ladder identity.** Combining the last two, $H_{n+1}=2\xi H_n-H_n'$.
 > - **ODE.** Differentiate the ladder identity and use $H_{n+1}'=2(n+1)H_n$: $\ H_n''-2\xi H_n'+2nH_n=0$, the equation of §4.1.
-> - **Parity.** $g(-\xi,-t)=g(\xi,t)\Rightarrow H_n(-\xi)=(-1)^nH_n(\xi)$. **Leading term** $2^n\xi^n$.
+> - **Parity.**
+>
+>   $$
+>   g(-\xi,-t)=g(\xi,t)\Rightarrow H_n(-\xi)=(-1)^nH_n(\xi).
+>   $$
+>
+>   **Leading term** $2^n\xi^n$.
 > - **Special values.** $g(0,t)=e^{-t^2}=\sum(-1)^kt^{2k}/k!$ gives $H_{2k}(0)=(-1)^k\dfrac{(2k)!}{k!}$ ($1,-2,12,-120,1680$) and $H_{2k+1}(0)=0$.
-> - **Orthogonality and norm.** $\int g(\xi,s)g(\xi,t)e^{-\xi^2}\mathrm d\xi=\int e^{-(\xi-s-t)^2}e^{2st}\mathrm d\xi=\sqrt\pi\,e^{2st}=\sqrt\pi\sum\frac{(2st)^n}{n!}$. Comparing coefficients of $s^mt^n/(m!\,n!)$:
+> - **Orthogonality and norm.**
+>
+>   $$
+>   \int g(\xi,s)g(\xi,t)e^{-\xi^2}\mathrm d\xi=\int e^{-(\xi-s-t)^2}e^{2st}\mathrm d\xi=\sqrt\pi\,e^{2st}=\sqrt\pi\sum\frac{(2st)^n}{n!}.
+>   $$
+>
+>   Comparing coefficients of $s^mt^n/(m!\,n!)$:
 > $$\boxed{\ \int_{-\infty}^\infty H_m(\xi)H_n(\xi)e^{-\xi^2}\mathrm d\xi=\sqrt\pi\,2^nn!\ \delta_{mn}\ }$$
 > All of these were checked symbolically for $n\le8$ (Rodrigues $n\le7$; orthogonality for $m,n\le4$: $\sqrt\pi,2\sqrt\pi,8\sqrt\pi,48\sqrt\pi,384\sqrt\pi$).
 
@@ -228,7 +258,11 @@ $$H_2:\ 0.7071\quad H_3:\ 1.2247\quad H_4:\ 0.5246,\ 1.6507\quad H_5:\ 0.9586,\ 
 ### 4.3 The ladder relations *are* the Hermite recurrences
 In $\xi$-space $\hat a_\pm=\frac1{\sqrt2}\big(\xi\mp\partial_\xi\big)$. Acting on $he^{-\xi^2/2}$:
 $$\big(\xi-\partial_\xi\big)\big(he^{-\xi^2/2}\big)=(2\xi h-h')e^{-\xi^2/2},\qquad\big(\xi+\partial_\xi\big)\big(he^{-\xi^2/2}\big)=h'e^{-\xi^2/2}.$$
-With $h=H_n$ the first is $H_{n+1}$ (ladder identity) and the second is $2nH_{n-1}$ ($H_n'=2nH_{n-1}$). So **raising the oscillator state is $H_n\to H_{n+1}$, lowering it is differentiation**, and the constants $\sqrt{n+1},\sqrt n$ are exactly the ratios of the normalisations $N_n$ of §1. The three-term recurrence rewrites as the tridiagonal matrix of §2:
+With $h=H_n$ the first is $H_{n+1}$ (ladder identity) and the second is $2nH_{n-1}$ ($H_n'=2nH_{n-1}$).
+
+So **raising the oscillator state is $H_n\to H_{n+1}$, lowering it is differentiation**, and the constants $\sqrt{n+1},\sqrt n$ are exactly the ratios of the normalisations $N_n$ of §1.
+
+The three-term recurrence rewrites as the tridiagonal matrix of §2:
 $$\xi\,\psi_n=\sqrt{\tfrac{n+1}2}\,\psi_{n+1}+\sqrt{\tfrac n2}\,\psi_{n-1}\quad\Longleftrightarrow\quad\hat x=\sqrt{\tfrac\hbar{2m\omega}}(\hat a+\hat a^\dagger).$$
 
 ![[fig_qm06_hermite.png]]
@@ -239,7 +273,9 @@ $$\xi\,\psi_n=\sqrt{\tfrac{n+1}2}\,\psi_{n+1}+\sqrt{\tfrac n2}\,\psi_{n-1}\quad\
 
 The **probabilists'** polynomials are $\mathrm{He}_n(x)=2^{-n/2}H_n(x/\sqrt2)$: $\mathrm{He}_0=1$, $\mathrm{He}_1=x$, $\mathrm{He}_2=x^2-1$, $\mathrm{He}_3=x^3-3x$, $\mathrm{He}_4=x^4-6x^2+3$, with generating function $e^{xt-t^2/2}$ and orthogonality **with respect to the standard normal density**:
 $$E\big[\mathrm{He}_m(Z)\mathrm{He}_n(Z)\big]=\int\mathrm{He}_m\mathrm{He}_n\,\frac{e^{-x^2/2}}{\sqrt{2\pi}}\mathrm dx=n!\,\delta_{mn}\qquad(\text{checked, }m,n\le4).$$
-Three connections ([[Probabilists' Hermite Polynomials]]): **(i)** $e^{xt-t^2/2}=e^{xt}/M_Z(t)$ with $M_Z(t)=e^{t^2/2}$ the MGF of $N(0,1)$ ([[PR06 Moments Generating Functions and Limit Theorems]]); **(ii)** $x^4=\mathrm{He}_4+6\mathrm{He}_2+3$ so $E[Z^4]=3$, and in general $E[Z^{2k}]=(2k-1)!!$ = $\langle x^{2k}\rangle_0/\sigma^{2k}$ of §3; **(iii)** the Edgeworth/Gram–Charlier corrections to the CLT are series in $\mathrm{He}_n$: the leading one is $\frac{\gamma_1}{6\sqrt n}\mathrm{He}_3(x)\varphi(x)$ in the density, which integrates to the cdf term $-\frac{\gamma_1}{6\sqrt n}\mathrm{He}_2(x)\varphi(x)$ whose maximum modulus at $x=0$ is $\gamma_1/(6\sqrt{2\pi n})$, the number PR06 compared with the exact Gamma cdf. The oscillator wavefunction in $\mathrm{He}$ form is $\psi_n\propto\mathrm{He}_n(\sqrt2\,\xi)e^{-\xi^2/2}$.
+Three connections ([[Probabilists' Hermite Polynomials]]): **(i)** $e^{xt-t^2/2}=e^{xt}/M_Z(t)$ with $M_Z(t)=e^{t^2/2}$ the MGF of $N(0,1)$ ([[PR06 Moments Generating Functions and Limit Theorems]]); **(ii)** $x^4=\mathrm{He}_4+6\mathrm{He}_2+3$ so $E[Z^4]=3$, and in general $E[Z^{2k}]=(2k-1)!!$ = $\langle x^{2k}\rangle_0/\sigma^{2k}$ of §3; **(iii)** the Edgeworth/Gram–Charlier corrections to the CLT are series in $\mathrm{He}_n$: the leading one is $\frac{\gamma_1}{6\sqrt n}\mathrm{He}_3(x)\varphi(x)$ in the density, which integrates to the cdf term $-\frac{\gamma_1}{6\sqrt n}\mathrm{He}_2(x)\varphi(x)$ whose maximum modulus at $x=0$ is $\gamma_1/(6\sqrt{2\pi n})$, the number PR06 compared with the exact Gamma cdf.
+
+The oscillator wavefunction in $\mathrm{He}$ form is $\psi_n\propto\mathrm{He}_n(\sqrt2\,\xi)e^{-\xi^2/2}$.
 
 ## 5. The oscillator in momentum space
 <span class="scope-extra-beyond">extra · beyond</span> *the proof by ladders is mine; the Fourier transform of a Gaussian is taught ([[PH2113_wavefunctions_potentials_schrodinger_Tutorial.pdf#page=3|Tutorial Note P5–P6]])*
@@ -302,7 +338,9 @@ the **operator** form of the classical solution, true for any state (checked wit
 ### 6.3 The virial theorem
 Take $\hat A=\hat x\hat p$: $[\hat H,\hat x\hat p]=-i\hbar\hat p^2/m+i\hbar\hat xV'$, so $\frac{\mathrm d}{\mathrm dt}\langle\hat x\hat p\rangle=\frac{\langle p^2\rangle}m-\langle xV'\rangle=2\langle T\rangle-\langle xV'\rangle$. In a stationary state the left side is $0$:
 $$\boxed{\ 2\langle T\rangle=\Big\langle x\frac{\mathrm dV}{\mathrm dx}\Big\rangle\ }\qquad V=c\,x^s\ \Rightarrow\ 2\langle T\rangle=s\langle V\rangle .$$
-For $s=2$: $\langle T\rangle=\langle V\rangle=\frac12E$ ✓ (the oscillator values of §3). It holds for **any** potential of power-law form; finite-difference ground states ($\hbar=m=1$): $V=x^2/2$: $E_0=0.50000$, $2\langle T\rangle/\langle V\rangle=2.0000$; $V=x^4$: $E_0=0.66799$, ratio $4.0000$; $V=|x|$: $E_0=0.80862$, ratio $1.0000$. (The 3-D Coulomb case $s=-1$ gives $E=\frac12\langle V\rangle$, i.e. $\langle T\rangle=13.6$ eV and $\langle V\rangle=-27.2$ eV for hydrogen's ground state, the Bohr values.) ([[Virial Theorem]])
+For $s=2$: $\langle T\rangle=\langle V\rangle=\frac12E$ ✓ (the oscillator values of §3).
+
+It holds for **any** potential of power-law form; finite-difference ground states ($\hbar=m=1$): $V=x^2/2$: $E_0=0.50000$, $2\langle T\rangle/\langle V\rangle=2.0000$; $V=x^4$: $E_0=0.66799$, ratio $4.0000$; $V=|x|$: $E_0=0.80862$, ratio $1.0000$. (The 3-D Coulomb case $s=-1$ gives $E=\frac12\langle V\rangle$, i.e. $\langle T\rangle=13.6$ eV and $\langle V\rangle=-27.2$ eV for hydrogen's ground state, the Bohr values.) ([[Virial Theorem]])
 
 ### 6.4 The uncertainty principle gives $E_0$ exactly
 > [!example] A one-line derivation of the zero-point energy
@@ -324,7 +362,13 @@ For $s=2$: $\langle T\rangle=\langle V\rangle=\frac12E$ ✓ (the oscillator valu
 > - **Mean position and momentum.** $\langle x\rangle=\sqrt{\hbar/2m\omega}\,(\alpha+\alpha^*)=\sqrt{2\hbar/m\omega}\,\mathrm{Re}\,\alpha$ and $\langle p\rangle=\sqrt{2m\hbar\omega}\,\mathrm{Im}\,\alpha$ (with $\hbar=m=\omega=1$: $2.82843$ and $0$ for $\alpha=2$; $1.69706$ and $1.27279$ for the complex one).
 > - **Minimum uncertainty.** $\langle x^2\rangle=\frac\hbar{2m\omega}\langle(\hat a+\hat a^\dagger)^2\rangle=\frac\hbar{2m\omega}\big((\alpha+\alpha^*)^2+1\big)$ (use $\hat a\hat a^\dagger=\hat a^\dagger\hat a+1$), so $\Delta x^2=\hbar/2m\omega$, and likewise $\Delta p^2=m\hbar\omega/2$: $\ \Delta x\,\Delta p=\hbar/2$, **for every $\alpha$** (numerically $0.70711,\ 0.70711,\ 0.50000$).
 > - **Time evolution.** $c_n\to c_ne^{-i(n+\frac12)\omega t}$ is $\alpha\to\alpha e^{-i\omega t}$ times an overall phase: a coherent state **stays** coherent and its centre follows the classical orbit, $\langle x\rangle=\sqrt{2\hbar/m\omega}\,\mathrm{Re}(\alpha e^{-i\omega t})$ (at $t=0.7$: $2.11794$ both ways) and **does not spread** (Fig. QM6.1 B).
-> - **Position space.** $\psi_\alpha(x)=\big(\tfrac{m\omega}{\pi\hbar}\big)^{1/4}\exp\!\Big[-\tfrac{m\omega}{2\hbar}(x-x_0)^2+\tfrac{i}\hbar p_0x-\tfrac{i}{2\hbar}x_0p_0\Big]$ with $x_0=\langle x\rangle$, $p_0=\langle p\rangle$: **the ground-state Gaussian, displaced in position and momentum** (the ratio to the Fock sum is $1$ to six digits at four points).
+> - **Position space.** $\psi_\alpha(x)=\big(\tfrac{m\omega}{\pi\hbar}\big)^{1/4}\exp\!\Big[-\tfrac{m\omega}{2\hbar}(x-x_0)^2+\tfrac{i}\hbar p_0x-\tfrac{i}{2\hbar}x_0p_0\Big]$ with $x_0=\langle x\rangle$,
+>
+>   $$
+>   p_0=\langle p\rangle:
+>   $$
+>
+>   **the ground-state Gaussian, displaced in position and momentum** (the ratio to the Fock sum is $1$ to six digits at four points).
 > - **Displacement operator.** $\hat D(\alpha)=e^{\alpha\hat a^\dagger-\alpha^*\hat a}$ and $|\alpha\rangle=\hat D(\alpha)|0\rangle$ (difference $3\times10^{-16}$).
 > - **Overlap.** $|\langle\alpha|\beta\rangle|=e^{-|\alpha-\beta|^2/2}$ (numerically $0.250324$ for $\alpha=1.2+0.9i$, $\beta=0.3-0.5i$): coherent states are **not orthogonal**, and are **overcomplete**, $\frac1\pi\int|\alpha\rangle\langle\alpha|\,\mathrm d^2\alpha=\hat 1$ (stated).
 
@@ -353,11 +397,19 @@ $$\langle n\rangle=\frac qp=\frac1{e^x-1},\qquad\mathrm{Var}(n)=\frac q{p^2}=\la
 (checked at $x=1.7$: sum $=1$, mean $0.223516$, variance $0.27348$). The first is the **Bose–Einstein** occupation ([[Thermal Harmonic Oscillator]]).
 
 > [!derivation] Derivation · Mean energy and heat capacity
-> **1.** $\langle E\rangle=\hbar\omega\big(\tfrac12+\langle n\rangle\big)$. Dropping the zero-point $\tfrac12\hbar\omega$ gives **Planck's mean energy** $\dfrac{\hbar\omega}{e^{\hbar\omega/k_BT}-1}$ per mode, the factor that multiplies the density of modes in the Planck law ([[Planck Law]]).
+> **1.**
+>
+> $$
+> \langle E\rangle=\hbar\omega\big(\tfrac12+\langle n\rangle\big).
+> $$
+>
+> Dropping the zero-point $\tfrac12\hbar\omega$ gives **Planck's mean energy** $\dfrac{\hbar\omega}{e^{\hbar\omega/k_BT}-1}$ per mode, the factor that multiplies the density of modes in the Planck law ([[Planck Law]]).
 >
 > **2.** With $\mathrm dx/\mathrm dT=-x/T$:
 > $$C=\frac{\mathrm d\langle E\rangle}{\mathrm dT}=k_B\,\frac{x^2e^x}{(e^x-1)^2}\ \ (\text{Einstein}),\qquad C\to k_B\Big(1-\frac{x^2}{12}\Big)\ (x\ll1),\qquad C\approx k_Bx^2e^{-x}\ (x\gg1).$$
-> At high $T$ this is the equipartition value $k_B$ (two quadratic terms, $\frac12k_BT$ each); at low $T$ the oscillator is **frozen**, because the first excited level costs $\hbar\omega\gg k_BT$ ([[Einstein Heat Capacity]], [[Equipartition of Energy]]). Values: $x=0.1$: $C/k_B=0.99917$; $x=1$: $0.92067$; $x=3$: $0.49627$; $x=10$: $0.00454$.
+> At high $T$ this is the equipartition value $k_B$ (two quadratic terms, $\frac12k_BT$ each); at low $T$ the oscillator is **frozen**, because the first excited level costs $\hbar\omega\gg k_BT$ ([[Einstein Heat Capacity]], [[Equipartition of Energy]]).
+>
+> Values: $x=0.1$: $C/k_B=0.99917$; $x=1$: $0.92067$; $x=3$: $0.49627$; $x=10$: $0.00454$.
 
 > [!example] Two molecular vibrations at atmospheric temperature (🔵, numbers computed)
 > Using $\theta_v=\hbar\omega/k_B=1.4388\ \mathrm{K\,cm}\times\tilde\nu$ ($\tilde\nu$ in cm$^{-1}$):
@@ -365,14 +417,18 @@ $$\langle n\rangle=\frac qp=\frac1{e^x-1},\qquad\mathrm{Var}(n)=\frac q{p^2}=\la
 > - **CO$_2$ bend**, $\tilde\nu=667$ cm$^{-1}$, $\theta_v=960$ K. At 288 K, $x=3.33$, $\langle n\rangle=0.0370$, $P(n\ge1)=3.6\%$, $C/k_B=0.426$: **partly active**, which is why the 15 µm bend absorbs and emits at terrestrial temperatures ([[Greenhouse Gases and Absorption Bands]]). At 300 K: $P(n\ge1)=4.1\%$, $C/k_B=0.454$.
 
 > [!pitfall] Photon statistics differ at the same mean
-> For a light mode with $\langle n\rangle=4$: coherent light is **Poisson** ($\mathrm{Var}=\langle n\rangle$, Mandel $Q=\mathrm{Var}/\langle n\rangle-1=0$), thermal light is **geometric** ($\mathrm{Var}=\langle n\rangle(1+\langle n\rangle)=20$, $Q=\langle n\rangle=4$, "bunched"), a Fock state is **sharp** ($\mathrm{Var}=0$, $Q=-1$). Figure QM6.1 C shows the three; the mean alone does not identify the state ([[Photon Statistics]], [[Poisson Distribution]]).
+> For a light mode with $\langle n\rangle=4$: coherent light is **Poisson** ($\mathrm{Var}=\langle n\rangle$, Mandel $Q=\mathrm{Var}/\langle n\rangle-1=0$), thermal light is **geometric** ($\mathrm{Var}=\langle n\rangle(1+\langle n\rangle)=20$, $Q=\langle n\rangle=4$, "bunched"), a Fock state is **sharp** ($\mathrm{Var}=0$, $Q=-1$).
+>
+> Figure QM6.1 C shows the three; the mean alone does not identify the state ([[Photon Statistics]], [[Poisson Distribution]]).
 
 ## 9. More oscillators: isotropic and anharmonic
 <span class="scope-extra-beyond">extra · beyond</span>
 
 **Higher dimensions** ([[Isotropic Oscillator and Degeneracy]]). For $V=\frac12m\omega^2(x^2+y^2+z^2)$, $\hat H=\hat H_x+\hat H_y+\hat H_z$ separates, with
 $$\psi_{n_xn_yn_z}=\psi_{n_x}(x)\psi_{n_y}(y)\psi_{n_z}(z),\qquad E=\big(N+\tfrac32\big)\hbar\omega,\quad N=n_x+n_y+n_z,\quad\text{parity }(-1)^N .$$
-The number of triples with sum $N$ is a **stars-and-bars count** ([[Counting Principles]]): $g_N=\binom{N+2}{2}=\frac{(N+1)(N+2)}2=1,3,6,10,15,21,28$ in 3D and $N+1$ in 2D (brute-force enumeration for $N\le6$ agrees). Levels are degenerate because of the rotational symmetry (and an extra hidden symmetry); the 1-D oscillator has no degeneracy ([[Ground State Uniqueness]]).
+The number of triples with sum $N$ is a **stars-and-bars count** ([[Counting Principles]]): $g_N=\binom{N+2}{2}=\frac{(N+1)(N+2)}2=1,3,6,10,15,21,28$ in 3D and $N+1$ in 2D (brute-force enumeration for $N\le6$ agrees).
+
+Levels are degenerate because of the rotational symmetry (and an extra hidden symmetry); the 1-D oscillator has no degeneracy ([[Ground State Uniqueness]]).
 
 **Anharmonic corrections** ([[Anharmonic Oscillator]]). For $\hat H=\hat H_{\rm osc}+\lambda\hat x^4$ the first-order shift of level $n$ is the expectation value of §3,
 $$\Delta E_n^{(1)}=\lambda\langle n|\hat x^4|n\rangle=\lambda\Big(\frac\hbar{2m\omega}\Big)^2(6n^2+6n+3).$$
@@ -467,16 +523,26 @@ $$\Delta E_n^{(1)}=\lambda\langle n|\hat x^4|n\rangle=\lambda\Big(\frac\hbar{2m\
 
 *Source: [[Ehrenfest.pdf]] (the instructor's handwritten notes, 8 pp.; read in full from the page images this session: pp. 1–2 the probability current, pp. 3–8 Ehrenfest's theorem) and [[Tutorial6.pdf]] Problem 1. §6.1 above derives both equations from the commutator $\frac{\mathrm d}{\mathrm dt}\langle A\rangle=\frac i\hbar\langle[H,A]\rangle$; the lecture does it **directly from the TDSE**, which needs only integration by parts and is worth knowing for the tutorial and the quiz. Numbers: `scripts/qm_tutorial6_numbers.py`. The other tool's note [[ph2113/2026-11-10-probability-current-ehrenfest-notes]] (reconstructed from a garbled text extraction) agrees with the scan in structure; its alternative route to the first equation (through $\int j\,\mathrm dx$) is *not* the lecture's (below, checked separately).*
 
-**Set-up (pp. 1, 3).** $\partial_t\psi=-\frac i\hbar\big[-\frac{\hbar^2}{2m}\psi''+V\psi\big]$ and its conjugate $\partial_t\psi^*=+\frac i\hbar\big[-\frac{\hbar^2}{2m}\psi^{*\prime\prime}+V\psi^*\big]$, $V$ real. The probability current $j=\frac\hbar{2mi}(\psi^*\psi'-\psi\psi^{*\prime})$ and $\partial_t\rho+\partial_xj=0$ come out as in [[QM02 The Schrodinger Equation and Stationary States]] §4 (the scan: "terms proportional to $V$ cancel").
+**Set-up (pp. 1, 3).** $\partial_t\psi=-\frac i\hbar\big[-\frac{\hbar^2}{2m}\psi''+V\psi\big]$ and its conjugate $\partial_t\psi^*=+\frac i\hbar\big[-\frac{\hbar^2}{2m}\psi^{*\prime\prime}+V\psi^*\big]$, $V$ real.
+
+The probability current $j=\frac\hbar{2mi}(\psi^*\psi'-\psi\psi^{*\prime})$ and $\partial_t\rho+\partial_xj=0$ come out as in [[QM02 The Schrodinger Equation and Stationary States]] §4 (the scan: "terms proportional to $V$ cancel").
 
 > [!derivation] Derivation · First theorem: $\mathrm d\langle x\rangle/\mathrm dt=\langle p\rangle/m$ (the scan's route, pp. 3–5)
-> $\dfrac{\mathrm d\langle x\rangle}{\mathrm dt}=\displaystyle\int\mathrm dx\,\big[\partial_t\psi^*\,x\psi+\psi^*x\,\partial_t\psi\big]$. Insert the TDSE and its conjugate. **The terms proportional to $V$ cancel** ($\frac i\hbar V\psi^*x\psi+\psi^*x(-\frac i\hbar V\psi)=0$), leaving
+> $$
+> \dfrac{\mathrm d\langle x\rangle}{\mathrm dt}=\displaystyle\int\mathrm dx\,\big[\partial_t\psi^*\,x\psi+\psi^*x\,\partial_t\psi\big].
+> $$
+>
+> Insert the TDSE and its conjugate. **The terms proportional to $V$ cancel** ($\frac i\hbar V\psi^*x\psi+\psi^*x(-\frac i\hbar V\psi)=0$), leaving
 > $$\frac{\mathrm d\langle x\rangle}{\mathrm dt}=\frac{i\hbar}{2m}\int\mathrm dx\,\big[-\psi^{*\prime\prime}x\psi+\psi^*x\psi''\big].$$
 > Integrate by parts twice (boundary terms vanish for a normalisable state) to move both derivatives off $\psi^*$: $\int\psi^{*\prime\prime}x\psi=\int\psi^*(x\psi)''$, and $(x\psi)''=2\psi'+x\psi''$, so the $x\psi''$ terms cancel and
 > $$\frac{\mathrm d\langle x\rangle}{\mathrm dt}=\frac{i\hbar}{2m}\int\mathrm dx\,\big[-2\psi^*\psi'\big]=-\frac{i\hbar}m\int\psi^*\psi'\,\mathrm dx=\frac{\langle p\rangle}m,\qquad\langle p\rangle=-i\hbar\int\psi^*\psi'\,\mathrm dx.$$
 
 > [!derivation] Derivation · Second theorem: $\mathrm d\langle p\rangle/\mathrm dt=-\langle\mathrm dV/\mathrm dx\rangle$ (pp. 6–8; Tutorial VI Q1)
-> $\dfrac{\mathrm d\langle p\rangle}{\mathrm dt}=-i\hbar\displaystyle\int\mathrm dx\,\big[\partial_t\psi^*\,\psi'+\psi^*\,\partial_x(\partial_t\psi)\big]$. Integrate the second term by parts ("this term goes to 0": $\partial_x[\psi^*\partial_t\psi]$ is a boundary term): it becomes $-\psi^{*\prime}\partial_t\psi$. Insert the TDSE:
+> $$
+> \dfrac{\mathrm d\langle p\rangle}{\mathrm dt}=-i\hbar\displaystyle\int\mathrm dx\,\big[\partial_t\psi^*\,\psi'+\psi^*\,\partial_x(\partial_t\psi)\big].
+> $$
+>
+> Integrate the second term by parts ("this term goes to 0": $\partial_x[\psi^*\partial_t\psi]$ is a boundary term): it becomes $-\psi^{*\prime}\partial_t\psi$. Insert the TDSE:
 > - the **kinetic parts** give $-\frac{\hbar^2}{2m}\int\big[\psi^{*\prime\prime}\psi'+\psi^{*\prime}\psi''\big]\mathrm dx=-\frac{\hbar^2}{2m}\big[\psi^{*\prime}\psi'\big]_{-\infty}^{\infty}=0$ (a total derivative);
 > - the **potential parts** give $\int\mathrm dx\,\big[V\psi^*\psi'+\psi^{*\prime}V\psi\big]=\int\big[V\psi^*\psi'-\psi^*(V\psi)'\big]\mathrm dx=-\int\psi^*V'\psi\,\mathrm dx$ (the $V\psi^*\psi'$ terms cancel).
 > Hence

@@ -20,7 +20,9 @@ tags: [subject/electrodynamics, type/chapter, taught, extra/book, extra/beyond, 
 > [!warning] Source status (every citation below was read in this session)
 > Overview item *"conservation laws"* (PH3114 outline; no lecture notes in the folder). **Griffiths and Jackson carry equal weight.**
 >
-> **Read directly:** Griffiths §8.1 (printed pp. 356-360, continuity equation and Poynting's theorem, Example 8.1, Problem 8.2), §8.2 (pp. 360-372: Newton's third law, the stress tensor, Example 8.2, conservation of momentum, Example 8.3, angular momentum, Example 8.4); Jackson §6.7 (pp. 258-262, up to and including (6.123)) and the opening of §6.8 (p. 262). pdf = printed + 19 (Griffiths), + 26 (Jackson). **Not cited because not read:** Griffiths §8.3, Jackson §§6.8-6.9 beyond the opening, Jackson Problem 6.10, Landau-Lifshitz Vol. 8 on the stress tensor, Feynman Vol. 2 (not in the folder).
+> **Read directly:** Griffiths §8.1 (printed pp. 356-360, continuity equation and Poynting's theorem, Example 8.1, Problem 8.2), §8.2 (pp. 360-372: Newton's third law, the stress tensor, Example 8.2, conservation of momentum, Example 8.3, angular momentum, Example 8.4); Jackson §6.7 (pp. 258-262, up to and including (6.123)) and the opening of §6.8 (p. 262). pdf = printed + 19 (Griffiths), + 26 (Jackson).
+>
+> **Not cited because not read:** Griffiths §8.3, Jackson §§6.8-6.9 beyond the opening, Jackson Problem 6.10, Landau-Lifshitz Vol. 8 on the stress tensor, Feynman Vol. 2 (not in the folder).
 
 > [!syllabus] Syllabus map
 > 🟢 **In course overview**: §1 local conservation laws, §2 energy (Poynting), §3 momentum and the stress tensor, §4 angular momentum.
@@ -38,7 +40,9 @@ tags: [subject/electrodynamics, type/chapter, taught, extra/book, extra/beyond, 
 > - do each of these with numbers.
 
 > [!intuition] The one-sentence story
-> Charge conservation is the paradigm: a density $\rho$, a current $\mathbf J$, and $\partial_t\rho+\nabla\!\cdot\!\mathbf J=0$. Energy, momentum and angular momentum obey the same kind of *local* law once the fields are given their own density and flux, so that whatever the charges lose the fields gain, and the bookkeeping is done point by point, not just for the universe.
+> Charge conservation is the paradigm: a density $\rho$, a current $\mathbf J$, and $\partial_t\rho+\nabla\!\cdot\!\mathbf J=0$.
+>
+> Energy, momentum and angular momentum obey the same kind of *local* law once the fields are given their own density and flux, so that whatever the charges lose the fields gain, and the bookkeeping is done point by point, not just for the universe.
 
 ```mermaid
 flowchart LR
@@ -51,11 +55,15 @@ flowchart LR
 ```
 
 ## 1. Local conservation: the paradigm
-Griffiths (§8.1.1) begins with charge: global conservation (the total charge is constant) is weak; **local conservation** is the strong statement that if the charge in a region changes, exactly that amount flowed across its boundary ("the tiger can't simply rematerialize outside the cage"). With $Q=\int_V\rho\,\mathrm d\tau$ and $\mathrm dQ/\mathrm dt=-\oint_S\mathbf J\!\cdot\!\mathrm d\mathbf a$ the divergence theorem gives
+Griffiths (§8.1.1) begins with charge: global conservation (the total charge is constant) is weak; **local conservation** is the strong statement that if the charge in a region changes, exactly that amount flowed across its boundary ("the tiger can't simply rematerialize outside the cage").
+
+With $Q=\int_V\rho\,\mathrm d\tau$ and $\mathrm dQ/\mathrm dt=-\oint_S\mathbf J\!\cdot\!\mathrm d\mathbf a$ the divergence theorem gives
 
 $$\frac{\partial\rho}{\partial t}=-\nabla\!\cdot\!\mathbf J .\tag{1.1}$$
 
-This is derivable from Maxwell's equations (ED03 §4.2), so "conservation of charge is not an independent assumption"; it is a **constraint on the sources**, and Griffiths notes (footnote 1) that it is the only such constraint: any $\rho(\mathbf r,t)$, $\mathbf J(\mathbf r,t)$ consistent with it admit solutions. The chapter then builds the analogs: energy density $u$ with energy current $\mathbf S$, momentum density $\mathbf g$ with momentum current $-\overleftrightarrow T$.
+This is derivable from Maxwell's equations (ED03 §4.2), so "conservation of charge is not an independent assumption"; it is a **constraint on the sources**, and Griffiths notes (footnote 1) that it is the only such constraint: any $\rho(\mathbf r,t)$, $\mathbf J(\mathbf r,t)$ consistent with it admit solutions.
+
+The chapter then builds the analogs: energy density $u$ with energy current $\mathbf S$, momentum density $\mathbf g$ with momentum current $-\overleftrightarrow T$.
 
 ## 2. Energy: Poynting's theorem
 ### 2.1 Derivation
@@ -67,7 +75,13 @@ This is derivable from Maxwell's equations (ED03 §4.2), so "conservation of cha
 $$\frac{\mathrm dW}{\mathrm dt}=\int_V\mathbf E\!\cdot\!\mathbf J\,\mathrm d\tau\quad(\text{Griffiths (8.6), Jackson (6.103)}).$$
 
 > [!derivation] Derive Poynting's local energy balance
-> **1.** Eliminate $\mathbf J$ with the Ampère-Maxwell law, $\mathbf J=\tfrac1{\mu_0}\nabla\times\mathbf B-\epsilon_0\partial_t\mathbf E$, and use the product rule $\nabla\!\cdot\!(\mathbf E\times\mathbf B)=\mathbf B\!\cdot\!(\nabla\times\mathbf E)-\mathbf E\!\cdot\!(\nabla\times\mathbf B)$ with Faraday's law $\nabla\times\mathbf E=-\partial_t\mathbf B$:
+> **1.** Eliminate $\mathbf J$ with the Ampère-Maxwell law,
+>
+> $$
+> \mathbf J=\tfrac1{\mu_0}\nabla\times\mathbf B-\epsilon_0\partial_t\mathbf E,
+> $$
+>
+> and use the product rule $\nabla\!\cdot\!(\mathbf E\times\mathbf B)=\mathbf B\!\cdot\!(\nabla\times\mathbf E)-\mathbf E\!\cdot\!(\nabla\times\mathbf B)$ with Faraday's law $\nabla\times\mathbf E=-\partial_t\mathbf B$:
 >
 > $$\mathbf E\!\cdot\!\mathbf J=-\frac1{\mu_0}\nabla\!\cdot\!(\mathbf E\times\mathbf B)-\frac12\frac{\partial}{\partial t}\Bigl(\epsilon_0E^2+\frac1{\mu_0}B^2\Bigr)\quad(\text{Griffiths (8.8)}).$$
 >
@@ -89,7 +103,9 @@ $$\frac{\mathrm dW}{\mathrm dt}=\int_V\mathbf E\!\cdot\!\mathbf J\,\mathrm d\tau
 $$\frac{\mathrm d}{\mathrm dt}\bigl(E_{\mathrm{mech}}+E_{\mathrm{field}}\bigr)=-\oint_S\mathbf S\!\cdot\!\mathbf n\,\mathrm da,\qquad E_{\mathrm{field}}=\frac{\epsilon_0}{2}\int_V\bigl(E^2+c^2B^2\bigr)\mathrm d^3x .$$
 
 ### 2.3 What is $\mathbf S$, exactly?
-Only $\nabla\!\cdot\!\mathbf S$ appears, so one could add the curl of any vector field to $\mathbf S$: Jackson says such a term "can, however, have no physical consequences" and that relativistic considerations (his §12.10) show (6.109) is unique. Griffiths (footnote 3) makes the matching point: Poynting's theorem proves only that $\oint\mathbf S\!\cdot\!\mathrm d\mathbf a$ is the power through a *closed* surface; that $\mathbf S\!\cdot\!\mathrm d\mathbf a$ is the power through an *open* one is the "obvious and natural" interpretation, but "the precise location of energy is not really determined in electrodynamics" (his reference to Sect. 2.4.4).
+Only $\nabla\!\cdot\!\mathbf S$ appears, so one could add the curl of any vector field to $\mathbf S$: Jackson says such a term "can, however, have no physical consequences" and that relativistic considerations (his §12.10) show (6.109) is unique.
+
+Griffiths (footnote 3) makes the matching point: Poynting's theorem proves only that $\oint\mathbf S\!\cdot\!\mathrm d\mathbf a$ is the power through a *closed* surface; that $\mathbf S\!\cdot\!\mathrm d\mathbf a$ is the power through an *open* one is the "obvious and natural" interpretation, but "the precise location of energy is not really determined in electrodynamics" (his reference to Sect. 2.4.4).
 
 > [!example] Worked example 1 (Griffiths Example 8.1): Joule heating, seen as a Poynting flux
 > - A wire of radius $a$, length $L$, carrying a uniform current $I$ with potential drop $V$: $E=V/L$ along it, $B=\mu_0I/2\pi a$ circumferential at the surface.
@@ -130,7 +146,9 @@ Only $\nabla\!\cdot\!\mathbf S$ appears, so one could add the curl of any vector
 
 ### 3.2 The stress tensor
 > [!derivation] Derivation · The stress tensor
-> **1.** The force on the charges in $V$ is $\mathbf F=\int(\rho\mathbf E+\mathbf J\times\mathbf B)\,\mathrm d\tau$, i.e. a force density $\mathbf f=\rho\mathbf E+\mathbf J\times\mathbf B$ (Griffiths (8.13)-(8.14); Jackson (6.114)). Eliminating $\rho$ and $\mathbf J$ with Maxwell's equations (Jackson (6.115)-(6.116)) and using $\partial_t(\mathbf E\times\mathbf B)=\partial_t\mathbf E\times\mathbf B-\mathbf E\times(\nabla\times\mathbf E)$ gives
+> **1.** The force on the charges in $V$ is $\mathbf F=\int(\rho\mathbf E+\mathbf J\times\mathbf B)\,\mathrm d\tau$, i.e. a force density $\mathbf f=\rho\mathbf E+\mathbf J\times\mathbf B$ (Griffiths (8.13)-(8.14); Jackson (6.114)).
+>
+> Eliminating $\rho$ and $\mathbf J$ with Maxwell's equations (Jackson (6.115)-(6.116)) and using $\partial_t(\mathbf E\times\mathbf B)=\partial_t\mathbf E\times\mathbf B-\mathbf E\times(\nabla\times\mathbf E)$ gives
 >
 > $$\mathbf f+\epsilon_0\frac{\partial}{\partial t}(\mathbf E\times\mathbf B)=\epsilon_0\bigl[\mathbf E(\nabla\!\cdot\!\mathbf E)-\mathbf E\times(\nabla\times\mathbf E)+c^2\mathbf B(\nabla\!\cdot\!\mathbf B)-c^2\mathbf B\times(\nabla\times\mathbf B)\bigr].$$
 >
@@ -193,13 +211,19 @@ $$\boxed{\;\mathbf g=\epsilon_0\mu_0\mathbf S=\epsilon_0\,\mathbf E\times\mathbf
 >
 > $$F=\frac{1}{4\pi\epsilon_0}\frac{3Q^2}{16R^2}.$$
 >
-> Numerically for $Q=1$ nC and $R=1$ cm: bowl $11.23\ \mu$N, disk $5.62\ \mu$N, total $16.85\ \mu$N (checked by direct quadrature). Griffiths notes any surface enclosing all the charge in question (and no other) works, e.g. the whole $z=0$ plane: the exterior plane ($r>R$) alone gives the same $Q^2/(4\pi\epsilon_0\,8R^2)$ as the bowl (panel B). "The stress tensor sniffs out what is going on inside": a surface integral replaces a volume integral.
+> Numerically for $Q=1$ nC and $R=1$ cm: bowl $11.23\ \mu$N, disk $5.62\ \mu$N, total $16.85\ \mu$N (checked by direct quadrature).
+>
+> Griffiths notes any surface enclosing all the charge in question (and no other) works, e.g. the whole $z=0$ plane: the exterior plane ($r>R$) alone gives the same $Q^2/(4\pi\epsilon_0\,8R^2)$ as the bowl (panel B). "The stress tensor sniffs out what is going on inside": a surface integral replaces a volume integral.
 
 > [!example] Worked example 5 (Griffiths Example 8.3, second half): momentum in a coaxial cable
-> With $\mathbf S=\dfrac{\lambda I}{4\pi^2\epsilon_0s^2}\hat{\mathbf z}$ the stored field momentum is $\mathbf p=\mu_0\epsilon_0\!\int\mathbf S\,\mathrm d\tau=\dfrac{\mu_0\lambda Il}{2\pi}\ln\dfrac ba\,\hat{\mathbf z}=\dfrac{IVl}{c^2}\hat{\mathbf z}$ (my arithmetic from his set-up and (8.28)). For $V=100$ V, $I=10$ A, $l=1$ m: $p=1.11\times10^{-14}$ kg m s⁻¹, tiny, because it is simply (power × length)$/c^2$.
+> With $\mathbf S=\dfrac{\lambda I}{4\pi^2\epsilon_0s^2}\hat{\mathbf z}$ the stored field momentum is $\mathbf p=\mu_0\epsilon_0\!\int\mathbf S\,\mathrm d\tau=\dfrac{\mu_0\lambda Il}{2\pi}\ln\dfrac ba\,\hat{\mathbf z}=\dfrac{IVl}{c^2}\hat{\mathbf z}$ (my arithmetic from his set-up and (8.28)).
+>
+> For $V=100$ V, $I=10$ A, $l=1$ m: $p=1.11\times10^{-14}$ kg m s⁻¹, tiny, because it is simply (power × length)$/c^2$.
 
 ## 4. Angular momentum
-The field's angular momentum density is $\boldsymbol\ell=\mathbf r\times\mathbf g=\epsilon_0\,\mathbf r\times(\mathbf E\times\mathbf B)$ (Griffiths (8.33)). Griffiths states the striking consequence: *"even perfectly static fields can harbor momentum and angular momentum, as long as $\mathbf E\times\mathbf B$ is non-zero"*, and the conservation laws hold only when the field contributions are included. (Jackson does not derive angular-momentum conservation in the text: he leaves it as Problem 6.10, which I have not read.)
+The field's angular momentum density is $\boldsymbol\ell=\mathbf r\times\mathbf g=\epsilon_0\,\mathbf r\times(\mathbf E\times\mathbf B)$ (Griffiths (8.33)).
+
+Griffiths states the striking consequence: *"even perfectly static fields can harbor momentum and angular momentum, as long as $\mathbf E\times\mathbf B$ is non-zero"*, and the conservation laws hold only when the field contributions are included. (Jackson does not derive angular-momentum conservation in the text: he leaves it as Problem 6.10, which I have not read.)
 
 > [!example] Worked example 6 (Griffiths Example 8.4, a version of Feynman's disk paradox): where does the angular momentum come from?
 > - A long solenoid (radius $R$, $n$ turns/length, current $I$).

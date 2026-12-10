@@ -122,7 +122,9 @@ tags: [subject/qm, type/practice, taught, extra/beyond, src/exam-paper, status/d
 > - Off resonance, the two barriers act in series: $T\sim T_1T_2$, small, *smaller* than for the single barrier A.
 > - When a level crosses the incident energy ($E_n(d)=E$), waves bouncing in the well interfere constructively. Transmission is strongly enhanced, up to **T = 1 for identical barriers** (resonant tunnelling).
 >
-> Plot of $T$ against $d$: at $d=0$ the single-barrier value $T_A$; then a low baseline punctuated by **sharp peaks** (each reaching ~1) whenever $E_n(d)=E$. The peaks become more frequent at large $d$ (roughly when the well holds a whole number of half-wavelengths, $kd\approx n\pi$) and narrower as the barriers confine the levels better.
+> Plot of $T$ against $d$: at $d=0$ the single-barrier value $T_A$; then a low baseline punctuated by **sharp peaks** (each reaching ~1) whenever $E_n(d)=E$.
+>
+> The peaks become more frequent at large $d$ (roughly when the well holds a whole number of half-wavelengths, $kd\approx n\pi$) and narrower as the barriers confine the levels better.
 
 > [!question] B4 (3 + 6 + 2 + 7) · $\psi(x,0)=(\pi\sigma^2)^{-1/4}e^{-x^2/2\sigma^2}$. (a) Sketch $|\psi|^2$. (b) $\tilde\psi(p,0)$. (c) $\tilde\psi(p,t)$ for a free particle. (d) $\psi(x,t)$ by inverse transform; interpret.
 

@@ -66,7 +66,9 @@ flowchart LR
 > **Form 2 (no separate base case).** If for **every** $n\in\mathbb N$ $\ \big[\forall j<n\ P(j)\big]\Rightarrow P(n)$, then $P(n)$ holds for all $n$ (Tao Proposition 2.2.14 with $m_0=1$).
 
 > [!intuition] Where did the base case go?
-> In Form 2 the hypothesis $\forall j<n\,P(j)$ is **vacuous** for the smallest $n$ ($n=1$: there is no $j<1$), so the step *by itself* must prove $P(1)$. Tao, Remark 8.5.11: "such a base case is automatically included in the strong induction hypothesis." In practice you treat the small cases that your argument cannot handle (those with no smaller case to lean on) **separately**: they are your base cases.
+> In Form 2 the hypothesis $\forall j<n\,P(j)$ is **vacuous** for the smallest $n$ ($n=1$: there is no $j<1$), so the step *by itself* must prove $P(1)$.
+>
+> Tao, Remark 8.5.11: "such a base case is automatically included in the strong induction hypothesis." In practice you treat the small cases that your argument cannot handle (those with no smaller case to lean on) **separately**: they are your base cases.
 
 > [!key] The write-up (five parts)
 > 1. State $P(n)$. 2. **Base cases**: every $n$ for which the argument below cannot reach a smaller case. 3. **Step:** let $n$ be larger than the base cases, assume $P(j)$ for **all** $j$ with $m\le j<n$. 4. Prove $P(n)$ and **name the smaller cases you use**, checking that each is in range (at least the first base case, less than $n$). 5. Conclude by strong induction.
@@ -85,7 +87,9 @@ flowchart LR
 > [!derivation] Derivation · Strong induction $\Rightarrow$ PMI
 > If $P(1)$ and $P(k)\Rightarrow P(k+1)$ for all $k$, then also $[P(1)\wedge\dots\wedge P(k)]\Rightarrow P(k+1)$ (the weaker premise $P(k)$ is part of the stronger one), so strong induction applies and gives $P(n)$ for all $n$. $\square$
 
-So the two principles prove exactly the same statements; strong induction is a **convenience**, "weak induction on the statement $Q$". The third equivalent form, the well-ordering principle, is in [[PA10 Well-Ordering and Well-Ordered Pairs]], which closes the cycle PMI $\Rightarrow$ WOP $\Rightarrow$ strong induction $\Rightarrow$ PMI.
+So the two principles prove exactly the same statements; strong induction is a **convenience**, "weak induction on the statement $Q$".
+
+The third equivalent form, the well-ordering principle, is in [[PA10 Well-Ordering and Well-Ordered Pairs]], which closes the cycle PMI $\Rightarrow$ WOP $\Rightarrow$ strong induction $\Rightarrow$ PMI.
 
 > [!example] Strong induction as weak induction on blocks (🔵)
 > The postage claim of §3 is "weak induction on $Q(n)=P(n)\wedge P(n+1)\wedge P(n+2)\wedge P(n+3)$": the four-in-a-row base case $Q(12)$ and the step $Q(k)\Rightarrow Q(k+1)$ (which needs only $P(k)$, to get $P(k+4)$) do the same work with a visible bookkeeping.
@@ -133,12 +137,24 @@ So the two principles prove exactly the same statements; strong induction is a *
 > **Closed form.** If $n=2^m+\ell$ with $0\le\ell<2^m$ then $\boxed{J(n)=2\ell+1}$ ($J(41)=J(2^5+9)=19$, $J(100)=J(2^6+36)=73$; both match simulation, as does every $n\le2000$).
 
 > [!proof] Proof · 🔵 The Josephus problem
-> **1.** *Proof by strong induction on $n$.* $n=1$: $m=0,\ell=0$, $J=1$.
+> **1.** *Proof by strong induction on $n$.* $n=1$:
+>
+> $$
+> m=0,\ell=0,
+> $$
+>
+> $J=1$.
 >
 > **2.** For $n\ge2$ the recursion refers to $\lfloor n/2\rfloor<n$.
 >
 > - **$n$ even:** $\frac n2=2^{m-1}+\frac\ell2$, so $J(\frac n2)=\ell+1$ and $J(n)=2(\ell+1)-1=2\ell+1$.
-> - **$n$ odd,** $n=2k+1$: $k=2^{m-1}+\frac{\ell-1}2$, so $J(k)=\ell$ and $J(n)=2\ell+1$. $\square$ (So $J(n)=1$ exactly when $n$ is a power of $2$.)
+> - **$n$ odd,** $n=2k+1$:
+>
+>   $$
+>   k=2^{m-1}+\frac{\ell-1}2,
+>   $$
+>
+>   so $J(k)=\ell$ and $J(n)=2\ell+1$. $\square$ (So $J(n)=1$ exactly when $n$ is a power of $2$.)
 
 > [!example] Catalan numbers by a strong recursion (🔵)
 > - $C_0=1$ and $C_{n+1}=\sum_{k=0}^nC_kC_{n-k}$, every earlier value being used: $1,1,2,5,14,42,132,429,1430,4862,16796$.
@@ -170,7 +186,11 @@ So the two principles prove exactly the same statements; strong induction is a *
 > - It is strong induction on the **size** (number of symbols or construction steps), because the parts of an object are strictly smaller.
 
 > [!example] Full binary trees
-> A **full binary tree** is either a single leaf, or a root with two full binary subtrees. **Claim:** a full binary tree with $i$ internal nodes has $i+1$ leaves. *Leaf:* $i=0$, one leaf. *Join of $T_1,T_2$* with $i_1,i_2$ internal nodes and $\ell_1=i_1+1$, $\ell_2=i_2+1$ leaves (hypothesis for the two **smaller** trees): the new tree has $i=i_1+i_2+1$ internal nodes and $\ell_1+\ell_2=i_1+i_2+2=i+1$ leaves. $\square$ Also: a full binary tree of **height** $h$ has at most $2^h$ leaves (Practice 7). Enumerating all trees with $m\le7$ internal nodes gives $C_m$ trees each time, each with $m+1$ leaves.
+> A **full binary tree** is either a single leaf, or a root with two full binary subtrees. **Claim:** a full binary tree with $i$ internal nodes has $i+1$ leaves. *Leaf:* $i=0$, one leaf.
+>
+> *Join of $T_1,T_2$* with $i_1,i_2$ internal nodes and $\ell_1=i_1+1$, $\ell_2=i_2+1$ leaves (hypothesis for the two **smaller** trees): the new tree has $i=i_1+i_2+1$ internal nodes and $\ell_1+\ell_2=i_1+i_2+2=i+1$ leaves.
+>
+> $\square$ Also: a full binary tree of **height** $h$ has at most $2^h$ leaves (Practice 7). Enumerating all trees with $m\le7$ internal nodes gives $C_m$ trees each time, each with $m+1$ leaves.
 > The same pattern proves facts about **well-formed formulas** ([[PA01 Logic and Methods of Proof]]): a formula built from letters by $\neg$ and $(\cdot\wedge\cdot)$ has as many left as right brackets, because letters have none and each rule adds equally many of each ($\neg$ adds none, $(\cdot\wedge\cdot)$ adds one left and one right).
 
 ## 6. Pitfalls
@@ -253,7 +273,9 @@ So the two principles prove exactly the same statements; strong induction is a *
 > &=\Big(\tfrac74\Big)^n.
 > \end{aligned}
 > $$
-> **Why two base cases:** the step for $n$ uses **two** earlier terms, $a_{n-1}$ and $a_{n-2}$; the first $n$ for which both exist is $n=3$, so $P(1)$ and $P(2)$ must be proved separately (one base case cannot start the induction: $P(1)$ alone says nothing about $a_2$, which is *given*, not computed). The bound is not sharp: $a_3,\dots,a_8=4,7,11,18,29,47$ (the Lucas numbers; checked $a_n<(7/4)^n$ for $n\le59$).
+> **Why two base cases:** the step for $n$ uses **two** earlier terms, $a_{n-1}$ and $a_{n-2}$; the first $n$ for which both exist is $n=3$, so $P(1)$ and $P(2)$ must be proved separately (one base case cannot start the induction: $P(1)$ alone says nothing about $a_2$, which is *given*, not computed).
+>
+> The bound is not sharp: $a_3,\dots,a_8=4,7,11,18,29,47$ (the Lucas numbers; checked $a_n<(7/4)^n$ for $n\le59$).
 
 > [!example] Problem 1(b): $b_1=2$, $b_2=4$, $b_n=4b_{n-1}-4b_{n-2}$: compute $b_3,b_4,b_5$, guess, prove
 > - $b_3=4\cdot4-4\cdot2=\mathbf8$, $b_4=4\cdot8-4\cdot4=\mathbf{16}$, $b_5=4\cdot16-4\cdot8=\mathbf{32}$: guess $\boxed{b_n=2^n}$.

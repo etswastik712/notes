@@ -79,14 +79,16 @@ tags: [subject/foundations, type/chapter, extra/book, extra/beyond, src/book, sr
 
 - In wave mechanics (Schrödinger), a physical state is described by a complex spatial wave function $\psi(x)$.
 - In matrix mechanics (Heisenberg), the same state is described by an infinite column vector of energy or number-basis amplitudes $(c_0, c_1, c_2, \dots)^{\mathsf T}$.
-- In momentum space, it is represented by a Fourier profile $\tilde\psi(p)$. 
+- In momentum space, it is represented by a Fourier profile $\tilde\psi(p)$.
 
 These three descriptions appear mathematically distinct:
 1. **Position space:** continuous functions $\psi(x) \in L^2(\mathbb{R})$, with differential operators $\hat p = -i\hbar\frac{\partial}{\partial x}$.
 2. **Momentum space:** continuous functions $\tilde\psi(p) \in L^2(\mathbb{R})$, with multiplication operators $\hat p = p$ and differential position $\hat x = i\hbar\frac{\partial}{\partial p}$.
 3. **Energy/Number space:** discrete square-summable sequences $(c_0, c_1, \dots) \in \ell^2(\mathbb{C})$, with infinite matrices for $\hat x$ and $\hat p$.
 
-Yet every physical prediction — energy levels, transition probabilities, measurement expectations — is identical across all three formulations. Paul Dirac realised that $\psi(x)$, $\tilde\psi(p)$, and $c_n$ are merely **coordinate representations** of a single underlying geometric entity, in precisely the same sense that the triplets $(v_x, v_y, v_z)$ and $(v_r, v_\theta, v_\phi)$ are coordinate representations of an intrinsic geometric arrow $\mathbf{v}$ in Euclidean 3-space. 
+Yet every physical prediction — energy levels, transition probabilities, measurement expectations — is identical across all three formulations.
+
+Paul Dirac realised that $\psi(x)$, $\tilde\psi(p)$, and $c_n$ are merely **coordinate representations** of a single underlying geometric entity, in precisely the same sense that the triplets $(v_x, v_y, v_z)$ and $(v_r, v_\theta, v_\phi)$ are coordinate representations of an intrinsic geometric arrow $\mathbf{v}$ in Euclidean 3-space.
 
 Dirac introduced the **ket vector**, denoted $|\alpha\rangle$, to represent the physical state itself, independent of any choice of coordinates or basis. The state space is a complex vector space $\mathcal{V}$, known when equipped with an inner product and completeness as a [[Hilbert Space]] $\mathcal{H}$.
 
@@ -171,7 +173,9 @@ This expansion is the foundation of quantum measurement: the complex coefficient
 > - The expectation value is $\langle\hat A\rangle = P(a_1)a_1 + P(a_2)a_2 = \frac{1}{3}(2.0) + \frac{2}{3}(-1.0) = 0.000$.
 
 > [!extra-beyond]- Rigged Hilbert Spaces (Gel'fand Triplet)
-> Strict Hilbert space $\mathcal{H} = L^2(\mathbb{R})$ contains only square-integrable functions: $\int |\psi|^2 dx < \infty$. Continuous eigenkets like position $|x'\rangle$ and momentum $|p'\rangle$ are normalised to Dirac delta functions ($\langle x'|x''\rangle = \delta(x'-x'')$), which have infinite $L^2$-norm and therefore do not strictly belong to $\mathcal{H}$. 
+> Strict Hilbert space $\mathcal{H} = L^2(\mathbb{R})$ contains only square-integrable functions: $\int |\psi|^2 dx < \infty$.
+>
+> Continuous eigenkets like position $|x'\rangle$ and momentum $|p'\rangle$ are normalised to Dirac delta functions ($\langle x'|x''\rangle = \delta(x'-x'')$), which have infinite $L^2$-norm and therefore do not strictly belong to $\mathcal{H}$.
 > Rigorous mathematical physics resolves this using a **Gel'fand triplet** (Rigged Hilbert Space):
 > $$\Phi \subset \mathcal{H} \subset \Phi^*$$
 > - where $\Phi$ is the space of smooth, rapidly decreasing test functions (Schwartz space), $\mathcal{H}$ is the physical Hilbert space $L^2$, and $\Phi^*$ is the dual space of tempered distributions.
@@ -300,7 +304,9 @@ Let $|\beta\rangle$ and $|\alpha\rangle$ be two arbitrary kets. The juxtapositio
 $$\hat O \equiv |\beta\rangle\langle\alpha|$$
 is an **outer product** (or dyad). It acts on any test ket $|\gamma\rangle$ via associativity of the inner product:
 $$\hat O |\gamma\rangle = \big(|\beta\rangle\langle\alpha|\big)|\gamma\rangle = |\beta\rangle\big(\langle\alpha|\gamma\rangle\big) = \big(\langle\alpha|\gamma\rangle\big)|\beta\rangle.$$
-Because $\langle\alpha|\gamma\rangle$ is a complex scalar, the outer product takes in a ket $|\gamma\rangle$, calculates its scalar projection onto $|\alpha\rangle$, and outputs a ket pointing along the direction of $|\beta\rangle$. In matrix notation, if $|\beta\rangle$ is an $N\times 1$ column and $\langle\alpha|$ is a $1\times N$ row, $|\beta\rangle\langle\alpha|$ is an $N\times N$ matrix of **rank 1**.
+Because $\langle\alpha|\gamma\rangle$ is a complex scalar, the outer product takes in a ket $|\gamma\rangle$, calculates its scalar projection onto $|\alpha\rangle$, and outputs a ket pointing along the direction of $|\beta\rangle$.
+
+In matrix notation, if $|\beta\rangle$ is an $N\times 1$ column and $\langle\alpha|$ is a $1\times N$ row, $|\beta\rangle\langle\alpha|$ is an $N\times N$ matrix of **rank 1**.
 
 ### The resolution of the identity
 
@@ -686,8 +692,16 @@ $$\boxed{\ \mathcal{T}(\ell) = \exp\!\left(-\frac{i\hat p\ell}{\hbar}\right)\ }$
 
 > [!proof] Proof of CCR $[\hat x,\hat p]=i\hbar$ from translation
 > Consider the action of $\hat x$ and $\mathcal{T}(dx')$ on a position eigenket $|x'\rangle$:
-> 1. $\hat x \mathcal{T}(dx')|x'\rangle = \hat x|x'+dx'\rangle = (x'+dx')|x'+dx'\rangle = (x'+dx')\mathcal{T}(dx')|x'\rangle$.
-> 2. $\mathcal{T}(dx')\hat x|x'\rangle = \mathcal{T}(dx')(x'|x'\rangle) = x'\mathcal{T}(dx')|x'\rangle$.
+> 1.
+>
+> $$
+> \hat x \mathcal{T}(dx')|x'\rangle = \hat x|x'+dx'\rangle = (x'+dx')|x'+dx'\rangle = (x'+dx')\mathcal{T}(dx')|x'\rangle.
+> $$
+> 2.
+>
+> $$
+> \mathcal{T}(dx')\hat x|x'\rangle = \mathcal{T}(dx')(x'|x'\rangle) = x'\mathcal{T}(dx')|x'\rangle.
+> $$
 > Subtracting:
 > $$[\hat x, \mathcal{T}(dx')] |x'\rangle = dx'\,\mathcal{T}(dx')|x'\rangle = dx'|x'\rangle + \mathcal{O}(dx'^2).$$
 > Since this holds for all basis kets $|x'\rangle$, the operator identity is:
@@ -786,12 +800,36 @@ Examples:
 > We decompose the operator product $\Delta\hat A\Delta\hat B$ into its Hermitian and anti-Hermitian parts:
 > $$\Delta\hat A\Delta\hat B = \frac{1}{2}\{\Delta\hat A, \Delta\hat B\} + \frac{1}{2}[\Delta\hat A, \Delta\hat B],$$
 > where $\{\hat X, \hat Y\} \equiv \hat X\hat Y + \hat Y\hat X$ is the **anticommutator**.
-> - The anticommutator $\{\Delta\hat A, \Delta\hat B\}$ is Hermitian: $\{\Delta\hat A, \Delta\hat B\}^\dagger = \Delta\hat B\Delta\hat A + \Delta\hat A\Delta\hat B = \{\Delta\hat A, \Delta\hat B\}$. Therefore, its expectation value is **purely real**.
-> - The commutator $[\Delta\hat A, \Delta\hat B] = [\hat A, \hat B]$ is anti-Hermitian: $[\hat A, \hat B]^\dagger = \hat B\hat A - \hat A\hat B = -[\hat A, \hat B]$. Therefore, its expectation value is **purely imaginary**.
+> - The anticommutator $\{\Delta\hat A, \Delta\hat B\}$ is Hermitian:
+>
+>   $$
+>   \begin{aligned}
+>   \{\Delta\hat A, \Delta\hat B\}^\dagger&=\Delta\hat B\Delta\hat A + \Delta\hat A\Delta\hat B\\
+>   &=\{\Delta\hat A, \Delta\hat B\}
+>   \end{aligned}.
+>   $$
+>
+>   Therefore, its expectation value is **purely real**.
+> - The commutator $[\Delta\hat A, \Delta\hat B] = [\hat A, \hat B]$ is anti-Hermitian:
+>
+>   $$
+>   \begin{aligned}
+>   [\hat A, \hat B]^\dagger&=\hat B\hat A - \hat A\hat B\\
+>   &=-[\hat A, \hat B]
+>   \end{aligned}.
+>   $$
+>
+>   Therefore, its expectation value is **purely imaginary**.
 >
 > Taking the expectation value:
 > $$\langle f|g\rangle = \frac{1}{2}\langle\{\Delta\hat A, \Delta\hat B\}\rangle + \frac{1}{2}\langle[\hat A, \hat B]\rangle.$$
-> For any complex number $z = x + iy$ with $x, y \in \mathbb{R}$, $|z|^2 = x^2 + y^2 \ge y^2 = (\text{Im}\,z)^2$. Here:
+> For any complex number $z = x + iy$ with $x, y \in \mathbb{R}$,
+>
+> $$
+> |z|^2 = x^2 + y^2 \ge y^2 = (\text{Im}\,z)^2.
+> $$
+>
+> Here:
 > $$|\langle f|g\rangle|^2 = \frac{1}{4}\big|\langle\{\Delta\hat A, \Delta\hat B\}\rangle\big|^2 + \frac{1}{4}\big|\langle[\hat A, \hat B]\rangle\big|^2 \ge \frac{1}{4}\big|\langle[\hat A, \hat B]\rangle\big|^2. \tag{2}$$
 > Combining inequalities (1) and (2):
 > $$(\Delta A)^2(\Delta B)^2 \ge \frac{1}{4}\big|\langle[\hat A, \hat B]\rangle\big|^2.$$

@@ -25,7 +25,9 @@ tags: [subject/probability, type/concept, taught, extra/beyond, src/lecture-note
 
 Uniform on the disc of radius $R$: $f_{X_1}(x)=\frac{2\sqrt{R^2-x^2}}{\pi R^2}$ and $X_2\mid X_1=x$ is uniform on the chord $|y|\le\sqrt{R^2-x^2}$, density $\frac1{2\sqrt{R^2-x^2}}$ ($R=2$, $x=1$: $0.2887$). The chord length depends on $x$, so $X_1,X_2$ are dependent although uncorrelated.
 
-Used in: [[PR09 Change of Variables the Multivariate Normal and Products of Uniforms]], [[PR07 Sums of Independent Variables Covariance and Correlation]]. Related: [[Joint Density Function]] · [[Marginal Distribution]] · [[Conditional Probability]] · [[Bayes' Theorem]] · [[Independence of Random Variables]] · [[Probability Density Function]].
+Used in: [[PR09 Change of Variables the Multivariate Normal and Products of Uniforms]], [[PR07 Sums of Independent Variables Covariance and Correlation]].
+
+Related: [[Joint Density Function]] · [[Marginal Distribution]] · [[Conditional Probability]] · [[Bayes' Theorem]] · [[Independence of Random Variables]] · [[Probability Density Function]].
 
 ## Linked from
 ```dataview

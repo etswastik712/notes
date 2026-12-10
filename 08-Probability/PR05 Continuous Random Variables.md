@@ -127,7 +127,11 @@ $f$ is the **probability density function** (pdf). It must be non-negative, inte
 > LOTUS = **Law of the Unconscious Statistician**: you can compute $E[g(X)]$ from the pdf of $X$ **without finding** the pdf of $g(X)$.
 
 > [!derivation] Derivation · The lemma $E[Y]=\int_0^\infty P[Y>y]\,\mathrm dy$ for $Y\ge0$ (week 1, p.6)
-> $\displaystyle\int_0^\infty P[Y>y]\,\mathrm dy=\int_0^\infty\!\!\int_y^\infty f_Y(t)\,\mathrm dt\,\mathrm dy=\int_0^\infty\!\!\int_0^tf_Y(t)\,\mathrm dy\,\mathrm dt=\int_0^\infty t\,f_Y(t)\,\mathrm dt=E[Y]$, interchanging the order of integration over the region $0<y<t$ (the triangle in the handwritten sketch). (Figure PR5.1 C: for $Y=X^2$, $X\sim U(0,1)$, the area under $1-\sqrt y$ is $\tfrac13=E[X^2]$.)
+> $$
+> \displaystyle\int_0^\infty P[Y>y]\,\mathrm dy=\int_0^\infty\!\!\int_y^\infty f_Y(t)\,\mathrm dt\,\mathrm dy=\int_0^\infty\!\!\int_0^tf_Y(t)\,\mathrm dy\,\mathrm dt=\int_0^\infty t\,f_Y(t)\,\mathrm dt=E[Y],
+> $$
+>
+> interchanging the order of integration over the region $0<y<t$ (the triangle in the handwritten sketch). (Figure PR5.1 C: for $Y=X^2$, $X\sim U(0,1)$, the area under $1-\sqrt y$ is $\tfrac13=E[X^2]$.)
 
 > [!proof] Proof of LOTUS for $g\ge0$ (week 1, p.7)
 > **1.** Let $Y=g(X)\ge0$. By the lemma and since $\{Y>y\}=\{X\in\{x:g(x)>y\}\}$,
@@ -300,14 +304,18 @@ For $Y=g(X)$ with $X$ continuous: **find $F_Y(y)=P[g(X)\le y]$ by rewriting the 
 > $$
 > Let $h\to0$ with $k h\to x$ and the **rate** $p/h\to\lambda$ held fixed, i.e. $p=\lambda h$: $P[G\ge k]=(1-\lambda h)^{x/h}\to e^{-\lambda x}$ (with $t=-\lambda h$: $(1+t)^{-\lambda x/t}\to e^{-\lambda x}$).
 >
-> **3.** But $P[X\ge x]=1-(1-e^{-\lambda x})=e^{-\lambda x}$ for $X\sim\mathrm{Expo}(\lambda)$: the **same survival function**, so the exponential is the continuous analogue of the geometric distribution. Numbers ($\lambda=\tfrac12$, $x=2$): $0.3164,\ 0.3585,\ 0.3670,\ 0.3678$ for $h=0.5,\ 0.1,\ 0.01,\ 0.001$, limit $e^{-1}=0.3679$ (Figure PR5.2 A).
+> **3.** But $P[X\ge x]=1-(1-e^{-\lambda x})=e^{-\lambda x}$ for $X\sim\mathrm{Expo}(\lambda)$: the **same survival function**, so the exponential is the continuous analogue of the geometric distribution.
+>
+> Numbers ($\lambda=\tfrac12$, $x=2$): $0.3164,\ 0.3585,\ 0.3670,\ 0.3678$ for $h=0.5,\ 0.1,\ 0.01,\ 0.001$, limit $e^{-1}=0.3679$ (Figure PR5.2 A).
 
 ![[fig_pr05_exp_gumbel.png]]
 *Figure PR5.2. A: the geometric survival function $q^k$ at time $x=kh$ for $\lambda=1$ and shrinking $h$ approaches $e^{-\lambda x}$. B: $P[M_n-\ln n\le y]$ for the maximum of $n$ exponentials against the Gumbel cdf. C: $|Z|$ doubles the right half of the normal density, $E|Z|=\sqrt{2/\pi}$.*
 
 ### The memoryless property
 > [!definition] Definition and theorem (lecture pp.3–5)
-> A random variable $X$ has the **memoryless property** if $P[X\ge t+s\mid X\ge s]=P[X\ge t]$ for all $s,t\ge0$ (for a discrete $X$, take $s,t$ non-negative integers). **Theorem.** If $X\ge0$ has the memoryless property then $X\sim\mathrm{Geom}(p)$ for some $p$ if $X$ is discrete, and $X\sim\mathrm{Expo}(\lambda)$ for some $\lambda$ if $X$ is continuous.
+> A random variable $X$ has the **memoryless property** if $P[X\ge t+s\mid X\ge s]=P[X\ge t]$ for all $s,t\ge0$ (for a discrete $X$, take $s,t$ non-negative integers).
+>
+> **Theorem.** If $X\ge0$ has the memoryless property then $X\sim\mathrm{Geom}(p)$ for some $p$ if $X$ is discrete, and $X\sim\mathrm{Expo}(\lambda)$ for some $\lambda$ if $X$ is continuous.
 
 > [!proof] Proof, discrete case
 > **1.** $\{X\ge m+n\}\subset\{X\ge m\}$, so the definition says $P[X\ge m+n]=P[X\ge m]\,P[X\ge n]$.
@@ -451,7 +459,9 @@ For $Y=g(X)$ with $X$ continuous: **find $F_Y(y)=P[g(X)\le y]$ by rewriting the 
 > **Notes.** The handwritten pages are images (no text layer); I read them page by page. The page numbers above are the PDF page indices: p.1–2 homework, pp.3–4 definitions and examples, p.5 expectations, p.6 LOTUS lemma, p.7 LOTUS proof and variance, p.8 uniform variance and SND, p.9 normal moments. LOTUS for $g$ of either sign is left as homework Q6 (p.2); my solution is in §4.
 
 > [!verify] Week 2 settles the exponential; the $\chi^2$ is still unconfirmed
-> The Week 2 notes (added 2026-10-25) teach the exponential distribution, so §6 is now 🟢. The $\chi^2_1$ density of $Z^2$ (§5, a 🔵 extra) still appears in no lecture note. **Week 2 page 5** shows the problem statements typed in a monospaced font and the lecture summary handwritten (Xournal++); authorship of the lecture is not stated and is treated as the instructor's.
+> The Week 2 notes (added 2026-10-25) teach the exponential distribution, so §6 is now 🟢. The $\chi^2_1$ density of $Z^2$ (§5, a 🔵 extra) still appears in no lecture note.
+>
+> **Week 2 page 5** shows the problem statements typed in a monospaced font and the lecture summary handwritten (Xournal++); authorship of the lecture is not stated and is treated as the instructor's.
 
 **References.** Blitzstein, J. K. and Hwang, J. *Introduction to Probability*, Ch. 5 · Ross, S. *A First Course in Probability* (8th ed.), Ch. 5 · Gauss, C. F. (1809) *Theoria motus corporum coelestium*.
 

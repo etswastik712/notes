@@ -104,7 +104,11 @@ $$
 >
 > **1. Use both light rays to constrain the linear map.**
 >
-> Suppose two inertial observers choose parallel $x$ axes and set their origins and clocks to zero at their meeting. Use clocks synchronised with light in each frame. Homogeneity of space and time makes the transformation between inertial displacement coordinates linear. The moving origin follows $x=vt$, so $x'=A(v)(x-vt)$. Write the unknown time coordinate as $t'=B(v)t+D(v)x$. The physical input is that each observer measures the same vacuum light speed in both directions. Apply that statement first to $x=ct$, then to $x=-ct$:
+> Suppose two inertial observers choose parallel $x$ axes and set their origins and clocks to zero at their meeting. Use clocks synchronised with light in each frame.
+>
+> Homogeneity of space and time makes the transformation between inertial displacement coordinates linear. The moving origin follows $x=vt$, so $x'=A(v)(x-vt)$. Write the unknown time coordinate as $t'=B(v)t+D(v)x$.
+>
+> The physical input is that each observer measures the same vacuum light speed in both directions. Apply that statement first to $x=ct$, then to $x=-ct$:
 > $$
 > A(c-v)=c(B+Dc),\qquad A(-c-v)=-c(B-Dc).
 > $$
@@ -174,7 +178,13 @@ $$
 > [!derivation] Derivation · Show the inertial path maximises elapsed proper time in this setting
 > **1.** In flat spacetime at fixed endpoints, $\int_0^T\mathbf v(t)\,dt$ is fixed.
 >
-> **2.** The function $f(\mathbf v)=\sqrt{1-|\mathbf v|^2/c^2}$ is strictly concave on $|\mathbf v|<c$. Averaging gives $\tau/T=\langle f(\mathbf v)\rangle\le f(\langle\mathbf v\rangle)$, with equality for constant $\mathbf v$.
+> **2.** The function $f(\mathbf v)=\sqrt{1-|\mathbf v|^2/c^2}$ is strictly concave on $|\mathbf v|<c$. Averaging gives
+>
+> $$
+> \tau/T=\langle f(\mathbf v)\rangle\le f(\langle\mathbf v\rangle),
+> $$
+>
+> with equality for constant $\mathbf v$.
 >
 > **3.** Thus the result compares any timelike paths with those endpoints in flat spacetime. Curved spacetimes require the geodesic analysis and can have several timelike geodesics between events.
 

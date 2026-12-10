@@ -115,20 +115,48 @@ $$
 
 ### Differentiate the Gaussian four times
 
-> [!derivation] Derivation
-> **1.** For a finite set of source components, $Z[J]/Z[0]=\exp(J_iG_{ij}J_j/2)$.
+> [!proposition] The fourth moment of a centred Gaussian is the sum of three pairings
+> Use a normalised Euclidean generating function $z(J)=Z[J]/Z[0]=\exp(J_aG_{ab}J_b/2)$ with a symmetric covariance $G$. A derivative with respect to $J_i$ inserts the field component $\phi_i$. Repeated source indices in products are summed.
+
+> [!derivation]+ Follow which factor the next derivative hits
+> **1. Differentiate the exponent.** Set $S=J_aG_{ab}J_b/2$ and $v_i=G_{ib}J_b$. Symmetry of $G$ makes the derivatives of its two source factors equal:
+> $$
+> \begin{aligned}
+> \partial_i S&=\tfrac12(\delta_{ai}G_{ab}J_b+J_aG_{ab}\delta_{bi})
+> =\tfrac12(G_{ib}J_b+G_{ia}J_a)=v_i,\\
+> \partial_i z&=v_i z,\qquad \partial_j v_i=G_{ij}.
+> \end{aligned}
+> $$
+> **2. Take the second derivative.** The product rule allows a derivative to hit either the linear source or the exponential.
+> $$
+> \partial_j\partial_i z=(\partial_jv_i)z+v_i(\partial_jz)
+> =(G_{ij}+v_iv_j)z .
+> $$
+> At $J=0$, $v=0$ and $z=1$, so the first moment vanishes and the second is $G_{ij}$.
 >
-> **2.** At $J=0$ the first derivative is zero because the Gaussian is centred.
->
-> **3.** The second is $G_{ij}$. The fourth is $G_{ij}G_{kl}+G_{ik}G_{jl}+G_{il}G_{jk}$ because every derivative must land on one of two source pairs in the expansion; the $2!$ from the exponential and the pair factors remove redundant orderings.
->
-> **4.** This is Wick's theorem in source form. $\log Z$ is quadratic for a free theory, so its connected fourth derivative vanishes even when the full fourth moment is substantial.
+> **3. Keep the source until the fourth derivative.** Differentiating the previous line once more gives
+> $$
+> \partial_k\partial_j\partial_i z
+> =(G_{ik}v_j+G_{jk}v_i+G_{ij}v_k+v_iv_jv_k)z .
+> $$
+> Apply $\partial_l$ and only then set $J=0$. Differentiating $z$ would leave at least one $v$, as would differentiating the cubic term. Only derivatives of the three linear terms survive:
+> $$
+> \langle\phi_i\phi_j\phi_k\phi_l\rangle
+> =G_{ik}G_{jl}+G_{jk}G_{il}+G_{ij}G_{kl}.
+> $$
+> **4. Check connectedness.** $\log z=S$ is quadratic, so its third and fourth derivatives vanish. Taking $i=j=k=l$ gives $3G_{ii}^2$ for the full fourth moment at a fixed component. It is entirely accounted for by pairs.
 
 > [!intuition] Correlations can come from separate pairs
 > Observing $A$ correlated with $B$ and $C$ with $D$ can yield a nonzero four-point average. A connected four-point function asks what remains after those two-pair explanations are removed.
 
 > [!derivation] Derivation · Test the distinction on one mode
-> **1.** For Euclidean $Z(J)/Z(0)=\exp(J^2/(2\omega^2))$ in a one-variable Gaussian, $Z^{(4)}(0)/Z(0)=3/\omega^4$, but $(\log Z)^{(4)}(0)=0$.
+> **1.** For Euclidean $Z(J)/Z(0)=\exp(J^2/(2\omega^2))$ in a one-variable Gaussian,
+>
+> $$
+> Z^{(4)}(0)/Z(0)=3/\omega^4,
+> $$
+>
+> but $(\log Z)^{(4)}(0)=0$.
 >
 > **2.** With a quartic interaction, expanding $e^{-\lambda\phi^4/4!}$ introduces a source differential operator that changes $\log Z$ at fourth order.
 >
@@ -154,7 +182,9 @@ $$
 >
 > **1. Define integration for one pair.**
 >
-> A Grassmann variable $\eta$ is a formal integration variable with $\eta^2=0$. Two different ones anticommute. Every function of one such variable is just $a+b\eta$. Define $\int d\eta\,1=0$ and $\int d\eta\,\eta=1$. This is coefficient extraction. Translation by another Grassmann variable changes only the constant term, so the integral is translation invariant. Fix the order for one complex pair so that $\int d\bar\eta\,d\eta\,(-\bar\eta\eta)=1$. The exponential terminates:
+> A Grassmann variable $\eta$ is a formal integration variable with $\eta^2=0$. Two different ones anticommute. Every function of one such variable is just $a+b\eta$. Define $\int d\eta\,1=0$ and $\int d\eta\,\eta=1$. This is coefficient extraction.
+>
+> Translation by another Grassmann variable changes only the constant term, so the integral is translation invariant. Fix the order for one complex pair so that $\int d\bar\eta\,d\eta\,(-\bar\eta\eta)=1$. The exponential terminates:
 > $$
 > \int d\bar\eta\,d\eta\,e^{-\bar\eta k\eta}
 > =\int d\bar\eta\,d\eta\,(1-k\bar\eta\eta)=k.

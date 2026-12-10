@@ -25,7 +25,9 @@ tags: [subject/electrodynamics, type/chapter, taught, extra/book, extra/beyond, 
 > - **Units:** Griffiths is SI; **Jackson Ch. 11 is Gaussian** (running header "-G", confirmed; this also settles the open question in the Course Map units note: Ch. 11 and Ch. 12 are Gaussian).
 > - Jackson's metric is $(+,-,-,-)$ and Griffiths' is $(-,+,+,+)$; the chapter says which one each formula uses.
 >
-> **Not cited because not read:** the rest of Griffiths §12.1-12.2 (simultaneity, contraction, velocity addition, relativistic energy-momentum, kinematics, dynamics), Jackson §11.1-11.8 (the Thomas precession included) and §11.11-11.12, Jackson Ch. 12 (Lagrangian formulation, covariant conservation laws; used in CMX2). The numbers in this chapter's worked examples are checked in `scripts/ed11_numbers.py`; I mark them 🔵.
+> **Not cited because not read:** the rest of Griffiths §12.1-12.2 (simultaneity, contraction, velocity addition, relativistic energy-momentum, kinematics, dynamics), Jackson §11.1-11.8 (the Thomas precession included) and §11.11-11.12, Jackson Ch. 12 (Lagrangian formulation, covariant conservation laws; used in CMX2).
+>
+> The numbers in this chapter's worked examples are checked in `scripts/ed11_numbers.py`; I mark them 🔵.
 
 > [!syllabus] Syllabus map
 > 🟢 **In course overview**: §2 the four-vector toolkit as used here, §4 transformation of $\mathbf E$ and $\mathbf B$, §5 the field tensor, §6 Maxwell's equations and the Lorentz force in tensor form, §7 the four-potential and gauge.
@@ -58,9 +60,13 @@ flowchart LR
 <span class="scope-taught">taught</span>
 
 > [!derivation] Derivation · Electrodynamics was already relativistic (Griffiths §12.3.1, Jackson §11.9)
-> **1.** Griffiths opens §12.3 with the point that **classical electrodynamics is already consistent with special relativity**: Maxwell's equations and the Lorentz force law apply legitimately in any inertial frame, "what one observer interprets as an electrical process another may regard as magnetic, but the actual particle motions they predict will be identical"; the failure of Lorentz and others in the late nineteenth century "lay with the nonrelativistic mechanics they used, not with the electrodynamics". We do **not** change the rules, only the notation, so that their relativistic character is exposed.
+> **1.** Griffiths opens §12.3 with the point that **classical electrodynamics is already consistent with special relativity**: Maxwell's equations and the Lorentz force law apply legitimately in any inertial frame, "what one observer interprets as an electrical process another may regard as magnetic, but the actual particle motions they predict will be identical"; the failure of Lorentz and others in the late nineteenth century "lay with the nonrelativistic mechanics they used, not with the electrodynamics".
 >
-> **2.** Jackson (§11.9) states the same as **covariance**: the invariance in form of the Maxwell and Lorentz force equations under Lorentz transformations "was shown by Lorentz and Poincaré before the formulation of the special theory" and implies that $\rho,\mathbf J,\mathbf E,\mathbf B$ transform in well-defined ways. His argument runs backwards from the Lorentz force: written with the proper time $\tau$, the force law and the energy-change law are (11.125)-(11.126)
+> We do **not** change the rules, only the notation, so that their relativistic character is exposed.
+>
+> **2.** Jackson (§11.9) states the same as **covariance**: the invariance in form of the Maxwell and Lorentz force equations under Lorentz transformations "was shown by Lorentz and Poincaré before the formulation of the special theory" and implies that $\rho,\mathbf J,\mathbf E,\mathbf B$ transform in well-defined ways.
+>
+> His argument runs backwards from the Lorentz force: written with the proper time $\tau$, the force law and the energy-change law are (11.125)-(11.126)
 >
 > $$\frac{d\mathbf p}{d\tau}=\frac qc(U^0\mathbf E+\mathbf U\times\mathbf B),\qquad\frac{dp^0}{d\tau}=\frac qc\,\mathbf U\cdot\mathbf E,$$
 >
@@ -105,7 +111,9 @@ Dictionary SI to Gaussian for these linear transformations: $\mathbf E_{\rm G}\l
 
 $$v_\pm=\frac{v\mp u}{1\mp vu/c^2}.$$
 
-Since $v_->v_+$ the negative spacing is contracted **more**, so the wire carries a **net negative charge** in $\bar S$: $\lambda_\pm=\pm\gamma_\pm\lambda_0$ (12.78)-(12.79) with $\lambda_0$ the rest density of the positive line and $\lambda=\gamma\lambda_0$ (12.80). With $\gamma_\pm=\gamma\,\dfrac{1\mp uv/c^2}{\sqrt{1-u^2/c^2}}$ (12.82), the net line charge is (12.83)
+Since $v_->v_+$ the negative spacing is contracted **more**, so the wire carries a **net negative charge** in $\bar S$: $\lambda_\pm=\pm\gamma_\pm\lambda_0$ (12.78)-(12.79) with $\lambda_0$ the rest density of the positive line and $\lambda=\gamma\lambda_0$ (12.80).
+
+With $\gamma_\pm=\gamma\,\dfrac{1\mp uv/c^2}{\sqrt{1-u^2/c^2}}$ (12.82), the net line charge is (12.83)
 
 $$
 \begin{aligned}
@@ -144,7 +152,9 @@ $$F=-qu\left(\frac{\mu_0I}{2\pi s}\right),$$
 
 $$\bar E_y=\gamma(E_y-vB_z),\qquad\bar B_z=\gamma\left(B_z-\frac v{c^2}E_y\right);$$
 
-a capacitor in the $xy$ plane gives (12.104) $\bar E_z=\gamma(E_z+vB_y)$, $\bar B_y=\gamma(B_y+\frac v{c^2}E_z)$; $\bar E_x=E_x$ (12.105); and a **solenoid** along $x$ ($B_x=\mu_0nI$, $\bar n=\gamma n$, $\bar I=I/\gamma$ because of time dilation) gives $\bar B_x=B_x$ (12.106)-(12.108). The complete set (12.109), in Griffiths' SI form for a frame $\bar S$ moving at $v\hat{\mathbf x}$:
+a capacitor in the $xy$ plane gives (12.104) $\bar E_z=\gamma(E_z+vB_y)$, $\bar B_y=\gamma(B_y+\frac v{c^2}E_z)$; $\bar E_x=E_x$ (12.105); and a **solenoid** along $x$ ($B_x=\mu_0nI$, $\bar n=\gamma n$, $\bar I=I/\gamma$ because of time dilation) gives $\bar B_x=B_x$ (12.106)-(12.108).
+
+The complete set (12.109), in Griffiths' SI form for a frame $\bar S$ moving at $v\hat{\mathbf x}$:
 
 $$\boxed{\begin{aligned}\bar E_x&=E_x,&\bar E_y&=\gamma(E_y-vB_z),&\bar E_z&=\gamma(E_z+vB_y),\\\bar B_x&=B_x,&\bar B_y&=\gamma\left(B_y+\tfrac v{c^2}E_z\right),&\bar B_z&=\gamma\left(B_z-\tfrac v{c^2}E_y\right).\end{aligned}}$$
 
@@ -159,10 +169,14 @@ and for a boost with arbitrary velocity $\mathbf v=c\boldsymbol\beta$ (11.149)
 
 $$\mathbf E'=\gamma(\mathbf E+\boldsymbol\beta\times\mathbf B)-\frac{\gamma^2}{\gamma+1}\boldsymbol\beta(\boldsymbol\beta\cdot\mathbf E),\qquad\mathbf B'=\gamma(\mathbf B-\boldsymbol\beta\times\mathbf E)-\frac{\gamma^2}{\gamma+1}\boldsymbol\beta(\boldsymbol\beta\cdot\mathbf B).$$
 
-Jackson's comment: "$\mathbf E$ and $\mathbf B$ have no independent existence. A purely electric or magnetic field in one coordinate system will appear as a mixture … one should properly speak of the electromagnetic field $F^{\alpha\beta}$ rather than $\mathbf E$ or $\mathbf B$ separately", with restrictions (his Problem 11.14) such that, for example, an electrostatic field cannot be transformed into a purely magnetostatic one. If $\mathbf B'=0$ in $K'$, the inverse of (11.149) gives (11.150) $\mathbf B=\boldsymbol\beta\times\mathbf E$ in $K$ (compare Griffiths (12.110), where the roles of the two frames are interchanged, which accounts for the sign).
+Jackson's comment: "$\mathbf E$ and $\mathbf B$ have no independent existence. A purely electric or magnetic field in one coordinate system will appear as a mixture … one should properly speak of the electromagnetic field $F^{\alpha\beta}$ rather than $\mathbf E$ or $\mathbf B$ separately", with restrictions (his Problem 11.14) such that, for example, an electrostatic field cannot be transformed into a purely magnetostatic one.
+
+If $\mathbf B'=0$ in $K'$, the inverse of (11.149) gives (11.150) $\mathbf B=\boldsymbol\beta\times\mathbf E$ in $K$ (compare Griffiths (12.110), where the roles of the two frames are interchanged, which accounts for the sign).
 
 > [!example] Worked example 2: tensor law against both books' formulas (🔵)
-> Random $\mathbf E,\mathbf B$ (of order $10^5$ V/m and $0.3$ T). (i) Transforming the matrix $F^{\mu\nu}$ of (12.119) with $\Lambda$ along $x$ at $0.55c$ reproduces (12.109) to $3\times10^{-14}$ (relative) in $\mathbf E$ and exactly in $\mathbf B$. (ii) For an arbitrary boost $\mathbf v=(0.2,-0.3,0.4)c$, $F'=\Lambda F\Lambda^{T}$ reproduces Jackson's (11.149) (in its SI form, $\boldsymbol\beta\times\mathbf B\to\mathbf v\times\mathbf B$ and $\boldsymbol\beta\times\mathbf E\to\mathbf v\times\mathbf E/c^2$) to $5\times10^{-14}$ and $4\times10^{-16}$ (`ed11_numbers.py` §2). Griffiths' four-line table and Jackson's closed vector formula are the same law.
+> Random $\mathbf E,\mathbf B$ (of order $10^5$ V/m and $0.3$ T). (i) Transforming the matrix $F^{\mu\nu}$ of (12.119) with $\Lambda$ along $x$ at $0.55c$ reproduces (12.109) to $3\times10^{-14}$ (relative) in $\mathbf E$ and exactly in $\mathbf B$. (ii) For an arbitrary boost $\mathbf v=(0.2,-0.3,0.4)c$, $F'=\Lambda F\Lambda^{T}$ reproduces Jackson's (11.149) (in its SI form, $\boldsymbol\beta\times\mathbf B\to\mathbf v\times\mathbf B$ and $\boldsymbol\beta\times\mathbf E\to\mathbf v\times\mathbf E/c^2$) to $5\times10^{-14}$ and $4\times10^{-16}$ (`ed11_numbers.py` §2).
+>
+> Griffiths' four-line table and Jackson's closed vector formula are the same law.
 
 ## 5. The field of a uniformly moving charge (Griffiths Examples 12.14-12.15, Jackson §11.10)
 <span class="scope-extra-book">extra · book</span>
@@ -172,7 +186,9 @@ Jackson's comment: "$\mathbf E$ and $\mathbf B$ have no independent existence. A
 >
 > $$\mathbf E=\frac1{4\pi\epsilon_0}\frac{q(1-v_0^2/c^2)}{[1-(v_0^2/c^2)\sin^2\theta]^{3/2}}\frac{\hat{\boldsymbol{\mathcal R}}}{\mathcal R^2},$$
 >
-> **2.** the Chapter 10 result (10.75) derived "far more efficiently"; the balancing of the two $\gamma_0$'s (from the coordinate transformation of $E_x$ and the field transformation of $E_y,E_z$) leaves $\mathbf E$ **parallel to $\boldsymbol{\mathcal R}$**, which explains why it points from the instantaneous, not the retarded, position. In the particle's rest frame $\mathbf B=0$, so in the frame where it moves with velocity $\mathbf v$ (Example 12.15) $\mathbf B=\dfrac1{c^2}\mathbf v\times\mathbf E$ (12.112 is the explicit form), which for $v\ll c$ reduces to the Biot-Savart law for a point charge.
+> **2.** the Chapter 10 result (10.75) derived "far more efficiently"; the balancing of the two $\gamma_0$'s (from the coordinate transformation of $E_x$ and the field transformation of $E_y,E_z$) leaves $\mathbf E$ **parallel to $\boldsymbol{\mathcal R}$**, which explains why it points from the instantaneous, not the retarded, position.
+>
+> In the particle's rest frame $\mathbf B=0$, so in the frame where it moves with velocity $\mathbf v$ (Example 12.15) $\mathbf B=\dfrac1{c^2}\mathbf v\times\mathbf E$ (12.112 is the explicit form), which for $v\ll c$ reduces to the Biot-Savart law for a point charge.
 >
 > **3.** **Jackson.** An observer at $P$ at impact parameter $b$ sees the charge pass with $K'$ the charge's rest frame; the fields in $K$ are (11.152)
 >
@@ -190,7 +206,9 @@ Jackson's comment: "$\mathbf E$ and $\mathbf B$ have no independent existence. A
 <span class="scope-taught">taught</span>
 
 > [!derivation] Derivation · The field tensor, its dual and the invariants (Griffiths §12.3.3, Jackson §11.9)
-> **1.** $\mathbf E$ and $\mathbf B$ "do not transform like the spatial parts of two 4-vectors": the components are stirred together. Griffiths: an object with six components that transforms by (12.109) is an **antisymmetric second-rank tensor**, transforming as $\bar t^{\mu\nu}=\Lambda^\mu{}_\lambda\Lambda^\nu{}_\sigma t^{\lambda\sigma}$ (12.115); an antisymmetric tensor has 6 independent components (diagonal zero, $t^{\mu\nu}=-t^{\nu\mu}$, (12.117)) and working out the six transformation rules (12.118) for a boost along $x$, $\bar t^{01}=t^{01}$, $\bar t^{23}=t^{23}$, $\bar t^{02}=\gamma(t^{02}-\beta t^{12})$, $\bar t^{03}=\gamma(t^{03}+\beta t^{31})$, $\bar t^{31}=\gamma(t^{31}+\beta t^{03})$, $\bar t^{12}=\gamma(t^{12}-\beta t^{02})$, and comparing with (12.109) one **constructs the field tensor** (12.119)
+> **1.** $\mathbf E$ and $\mathbf B$ "do not transform like the spatial parts of two 4-vectors": the components are stirred together.
+>
+> Griffiths: an object with six components that transforms by (12.109) is an **antisymmetric second-rank tensor**, transforming as $\bar t^{\mu\nu}=\Lambda^\mu{}_\lambda\Lambda^\nu{}_\sigma t^{\lambda\sigma}$ (12.115); an antisymmetric tensor has 6 independent components (diagonal zero, $t^{\mu\nu}=-t^{\nu\mu}$, (12.117)) and working out the six transformation rules (12.118) for a boost along $x$, $\bar t^{01}=t^{01}$, $\bar t^{23}=t^{23}$, $\bar t^{02}=\gamma(t^{02}-\beta t^{12})$, $\bar t^{03}=\gamma(t^{03}+\beta t^{31})$, $\bar t^{31}=\gamma(t^{31}+\beta t^{03})$, $\bar t^{12}=\gamma(t^{12}-\beta t^{02})$, and comparing with (12.109) one **constructs the field tensor** (12.119)
 >
 > $$F^{\mu\nu}=\begin{pmatrix}0&E_x/c&E_y/c&E_z/c\\-E_x/c&0&B_z&-B_y\\-E_y/c&-B_z&0&B_x\\-E_z/c&B_y&-B_x&0\end{pmatrix},\quad F^{01}=\frac{E_x}c,\ F^{12}=B_z,\ F^{31}=B_y,\ F^{23}=B_x.$$
 >
@@ -198,13 +216,19 @@ Jackson's comment: "$\mathbf E$ and $\mathbf B$ have no independent existence. A
 >
 > $$G^{\mu\nu}=\begin{pmatrix}0&B_x&B_y&B_z\\-B_x&0&-E_z/c&E_y/c\\-B_y&E_z/c&0&-E_x/c\\-B_z&-E_y/c&E_x/c&0\end{pmatrix}.$$
 >
-> **3.** Griffiths adds that other authors use $F^{01}=E_x$, $F^{12}=cB_z$ or opposite signs ("most of the equations from here on will look a little different, depending on the text"). **Jackson** builds the tensor from the potentials, $F^{\alpha\beta}=\partial^\alpha A^\beta-\partial^\beta A^\alpha$ (the explicit components via (11.135): $E_x=-(\partial^0A^1-\partial^1A^0)$, $B_x=-(\partial^2A^3-\partial^3A^2)$), defines the totally antisymmetric $\epsilon^{\alpha\beta\gamma\delta}$ (11.139), a **pseudotensor** under space inversion (he shows it by contracting with four 4-vectors), and the dual field-strength tensor $\mathscr F^{\alpha\beta}$ (11.140; the defining formula is garbled in my copy of the text, but the text states that it is obtained from $F^{\alpha\beta}$ by $\mathbf E\to\mathbf B$, $\mathbf B\to-\mathbf E$ in (11.137), "a special case of the duality transformation (6.151)").
+> **3.** Griffiths adds that other authors use $F^{01}=E_x$, $F^{12}=cB_z$ or opposite signs ("most of the equations from here on will look a little different, depending on the text").
 >
-> **4.** **Invariants.** Griffiths asks for $\mathbf E\cdot\mathbf B$ and $E^2-c^2B^2$ (Problem 12.47) and the contractions $F^{\mu\nu}F_{\mu\nu}$, $G^{\mu\nu}G_{\mu\nu}$, $F^{\mu\nu}G_{\mu\nu}$ (Problem 12.51); Jackson Problem 11.14 asks the same with "are there any other invariants quadratic in the field strengths?". Lowering indices flips the sign of each $F^{0i}$ (one zero index) and keeps $F^{ij}$ (§2), so, summing the 16 terms (derived here)
+> **Jackson** builds the tensor from the potentials, $F^{\alpha\beta}=\partial^\alpha A^\beta-\partial^\beta A^\alpha$ (the explicit components via (11.135): $E_x=-(\partial^0A^1-\partial^1A^0)$, $B_x=-(\partial^2A^3-\partial^3A^2)$), defines the totally antisymmetric $\epsilon^{\alpha\beta\gamma\delta}$ (11.139), a **pseudotensor** under space inversion (he shows it by contracting with four 4-vectors), and the dual field-strength tensor $\mathscr F^{\alpha\beta}$ (11.140; the defining formula is garbled in my copy of the text, but the text states that it is obtained from $F^{\alpha\beta}$ by $\mathbf E\to\mathbf B$, $\mathbf B\to-\mathbf E$ in (11.137), "a special case of the duality transformation (6.151)").
+>
+> **4.** **Invariants.** Griffiths asks for $\mathbf E\cdot\mathbf B$ and $E^2-c^2B^2$ (Problem 12.47) and the contractions $F^{\mu\nu}F_{\mu\nu}$, $G^{\mu\nu}G_{\mu\nu}$, $F^{\mu\nu}G_{\mu\nu}$ (Problem 12.51); Jackson Problem 11.14 asks the same with "are there any other invariants quadratic in the field strengths?".
+>
+> Lowering indices flips the sign of each $F^{0i}$ (one zero index) and keeps $F^{ij}$ (§2), so, summing the 16 terms (derived here)
 >
 > $$\boxed{F^{\mu\nu}F_{\mu\nu}=2\left(B^2-\frac{E^2}{c^2}\right),\qquad G^{\mu\nu}G_{\mu\nu}=-2\left(B^2-\frac{E^2}{c^2}\right),\qquad F^{\mu\nu}G_{\mu\nu}=-\frac4c\,\mathbf E\cdot\mathbf B}.$$
 >
-> **5.** There are **exactly two independent invariants**, $E^2-c^2B^2$ and $\mathbf E\cdot\mathbf B$ (the third contraction is minus the first; any quadratic scalar is a combination). Consequences: (a) if $\mathbf E\perp\mathbf B$ in one frame it is so in all; (b) if $E>cB$ with $\mathbf E\cdot\mathbf B=0$ there is a frame where the field is **purely electric**; if $E<cB$ with $\mathbf E\cdot\mathbf B=0$ a frame where it is **purely magnetic**; (c) a purely electric field in one frame can never be purely magnetic in another, since the sign of $E^2-c^2B^2$ would change (Jackson Problem 11.14(b)); (d) a plane wave has both invariants zero in every frame.
+> **5.** There are **exactly two independent invariants**, $E^2-c^2B^2$ and $\mathbf E\cdot\mathbf B$ (the third contraction is minus the first; any quadratic scalar is a combination).
+>
+> Consequences: (a) if $\mathbf E\perp\mathbf B$ in one frame it is so in all; (b) if $E>cB$ with $\mathbf E\cdot\mathbf B=0$ there is a frame where the field is **purely electric**; if $E<cB$ with $\mathbf E\cdot\mathbf B=0$ a frame where it is **purely magnetic**; (c) a purely electric field in one frame can never be purely magnetic in another, since the sign of $E^2-c^2B^2$ would change (Jackson Problem 11.14(b)); (d) a plane wave has both invariants zero in every frame.
 
 > [!example] Worked example 4: both invariants as numbers (🔵)
 > For random $\mathbf E,\mathbf B$ of order $10^5$ V/m and $0.3$ T, before and after a boost with $\mathbf v=(0.2,-0.3,0.4)c$ (`ed11_numbers.py` §3): $F^{\mu\nu}F_{\mu\nu}=0.1129192$ in both frames and equals $2(B^2-E^2/c^2)$; $G^{\mu\nu}G_{\mu\nu}=-0.1129192$; $F^{\mu\nu}G_{\mu\nu}=4.277001\times10^{-4}=-4\,\mathbf E\cdot\mathbf B/c$ in both frames, with $\mathbf E\cdot\mathbf B=-3.2055\times10^4$ and $E^2-c^2B^2=-5.0743\times10^{15}$ (V/m)$^2$, again unchanged by the boost.
@@ -238,7 +262,13 @@ Jackson's comment: "$\mathbf E$ and $\mathbf B$ have no independent existence. A
 >
 > **4.** each standing for four equations.
 >
-> - The checks are in the book: $\mu=0$ of the first gives $\frac1c\nabla\cdot\mathbf E=\mu_0c\rho$, i.e. Gauss's law $\nabla\cdot\mathbf E=\rho/\epsilon_0$; $\mu=1$ gives $-\frac1{c^2}\partial_tE_x+(\nabla\times\mathbf B)_x=\mu_0J_x$, i.e. Ampère-Maxwell $\nabla\times\mathbf B=\mu_0\mathbf J+\mu_0\epsilon_0\partial_t\mathbf E$; the second with $\mu=0$ gives $\nabla\cdot\mathbf B=0$ and with $\mu=1$ the $x$ component of Faraday's law $\nabla\times\mathbf E=-\partial_t\mathbf B$. "Maxwell's four rather cumbersome equations reduce to two delightfully simple ones".
+> - The checks are in the book: $\mu=0$ of the first gives $\frac1c\nabla\cdot\mathbf E=\mu_0c\rho$, i.e. Gauss's law $\nabla\cdot\mathbf E=\rho/\epsilon_0$; $\mu=1$ gives
+>
+>   $$
+>   -\frac1{c^2}\partial_tE_x+(\nabla\times\mathbf B)_x=\mu_0J_x,
+>   $$
+>
+>   i.e. Ampère-Maxwell $\nabla\times\mathbf B=\mu_0\mathbf J+\mu_0\epsilon_0\partial_t\mathbf E$; the second with $\mu=0$ gives $\nabla\cdot\mathbf B=0$ and with $\mu=1$ the $x$ component of Faraday's law $\nabla\times\mathbf E=-\partial_t\mathbf B$. "Maxwell's four rather cumbersome equations reduce to two delightfully simple ones".
 > - Equivalent forms: $\partial F_{\mu\nu}/\partial x^\lambda+\partial F_{\nu\lambda}/\partial x^\mu+\partial F_{\lambda\mu}/\partial x^\nu=0$ (12.130, Griffiths Problem 12.54; Jackson (11.143) says the same four equations hold in terms of $F^{\alpha\beta}$ with any three indices $\alpha,\beta,\gamma$).
 > - In **Jackson's** Gaussian form the inhomogeneous equation is $\partial_\alpha F^{\alpha\beta}=\frac{4\pi}cJ^\beta$ (11.141; the equation itself is garbled in the text layer I read, its macroscopic version (11.145) reads $\partial_\alpha G^{\alpha\beta}=\frac{4\pi}cJ^\beta$ with $G^{\alpha\beta}=(\mathbf D,\mathbf H)$ and $F^{\alpha\beta}=(\mathbf E,\mathbf B)$, and "polarization $\mathbf P$ and negative magnetization $-\mathbf M$ form a similar second-rank tensor", the basis of Minkowski's electrodynamics of moving media) and the homogeneous ones are written with the dual tensor (11.142; garbled in my copy, but it is the statement that the four-divergence of $\mathscr F^{\alpha\beta}$ vanishes).
 > - The charge conservation law is automatic: $\partial_\mu\partial_\nu F^{\mu\nu}=0$ because $F$ is antisymmetric and the derivatives commute (Griffiths Problem 12.53, derived here: $\partial_\mu J^\mu=\mu_0^{-1}\partial_\mu\partial_\nu F^{\mu\nu}=0$).
@@ -247,13 +277,27 @@ Jackson's comment: "$\mathbf E$ and $\mathbf B$ have no independent existence. A
 >
 > $$K^\mu=q\,\eta_\nu F^{\mu\nu}\qquad\Longrightarrow\qquad\mathbf K=\frac q{\sqrt{1-u^2/c^2}}[\mathbf E+\mathbf u\times\mathbf B]\ \ (12.129),$$
 >
-> **6.** and comparing with $\mathbf K=\mathbf F/\sqrt{1-u^2/c^2}$ (12.69) gives $\mathbf F=q(\mathbf E+\mathbf u\times\mathbf B)$: the Lorentz force law is an ordinary force, unchanged in form.
+> **6.** and comparing with $\mathbf K=\mathbf F/\sqrt{1-u^2/c^2}$ (12.69) gives
+>
+> $$
+> \mathbf F=q(\mathbf E+\mathbf u\times\mathbf B):
+> $$
+>
+> the Lorentz force law is an ordinary force, unchanged in form.
 >
 > - Griffiths explicitly works $K^1$ and leaves the zeroth component to Problem 12.55; Jackson's version is $dp^\alpha/d\tau=m\,dU^\alpha/d\tau=\frac qc F^{\alpha\beta}U_\beta$ (11.144), which contains both (11.125) and (11.126).
-> - The zeroth component, derived here: $K^0=q\eta_\nu F^{0\nu}=q\gamma\,\mathbf E\cdot\mathbf u/c$; with $p^0=E_{\rm kin+rest}/c$ this reads $dE/dt=q\,\mathbf E\cdot\mathbf u$: **the rate of work done on the particle**, the magnetic field doing none.
+> - The zeroth component, derived here:
+>
+>   $$
+>   K^0=q\eta_\nu F^{0\nu}=q\gamma\,\mathbf E\cdot\mathbf u/c;
+>   $$
+>
+>   with $p^0=E_{\rm kin+rest}/c$ this reads $dE/dt=q\,\mathbf E\cdot\mathbf u$: **the rate of work done on the particle**, the magnetic field doing none.
 
 > [!example] Worked example 7: checking $K^\mu=q\eta_\nu F^{\mu\nu}$ numerically (🔵)
-> Random $\mathbf E,\mathbf B$ and a velocity of $0.4c$-scale: building $F^{\mu\nu}$ from (12.119), lowering $\eta^\mu=\gamma(c,\mathbf u)$ with the metric and forming $q\eta_\nu F^{\mu\nu}$ reproduces $\gamma q(\mathbf E\cdot\mathbf u/c,\ \mathbf E+\mathbf u\times\mathbf B)$ to $7\times10^{-17}$ relative; $\eta^\mu\eta_\mu=-c^2$ exactly (`ed11_numbers.py` §7). A symbolic computation (§8, sympy, generic functions of $x^0,\dots,x^3$) confirms the tensor identities of the next section: $F^{01}=E_x/c$, $F^{31}=B_y$, the cyclic identity $\partial_\lambda F_{\mu\nu}+\partial_\mu F_{\nu\lambda}+\partial_\nu F_{\lambda\mu}=0$ **identically** (the homogeneous equations are automatic when $F=\partial A-\partial A$), and $\partial_\nu F^{1\nu}=\partial^1(\partial_\mu A^\mu)-\square A^1$.
+> Random $\mathbf E,\mathbf B$ and a velocity of $0.4c$-scale: building $F^{\mu\nu}$ from (12.119), lowering $\eta^\mu=\gamma(c,\mathbf u)$ with the metric and forming $q\eta_\nu F^{\mu\nu}$ reproduces $\gamma q(\mathbf E\cdot\mathbf u/c,\ \mathbf E+\mathbf u\times\mathbf B)$ to $7\times10^{-17}$ relative; $\eta^\mu\eta_\mu=-c^2$ exactly (`ed11_numbers.py` §7).
+>
+> A symbolic computation (§8, sympy, generic functions of $x^0,\dots,x^3$) confirms the tensor identities of the next section: $F^{01}=E_x/c$, $F^{31}=B_y$, the cyclic identity $\partial_\lambda F_{\mu\nu}+\partial_\mu F_{\nu\lambda}+\partial_\nu F_{\lambda\mu}=0$ **identically** (the homogeneous equations are automatic when $F=\partial A-\partial A$), and $\partial_\nu F^{1\nu}=\partial^1(\partial_\mu A^\mu)-\square A^1$.
 
 ## 8. Relativistic potentials (Griffiths §12.3.5, Jackson §11.9)
 <span class="scope-taught">taught</span>
@@ -347,7 +391,9 @@ flowchart TD
 > [!question]- P5. Field points away from the present position
 > Show from the transformation rules that $\mathbf E$ of a uniformly moving charge is parallel to $\boldsymbol{\mathcal R}$ (present position).
 >
-> **Solution.** In the rest frame $\mathbf E_0\parallel\mathbf r_0$ with components $(x_0,y_0,z_0)$. Then $E_x=E_{x0}\propto x_0=\gamma\mathcal R_x$, $E_y=\gamma E_{y0}\propto\gamma y_0=\gamma\mathcal R_y$, $E_z\propto\gamma\mathcal R_z$: the same factor $\gamma$ multiplies each component of $\boldsymbol{\mathcal R}$, so $\mathbf E\parallel\boldsymbol{\mathcal R}$ (the "balancing of the two $\gamma$'s").
+> **Solution.** In the rest frame $\mathbf E_0\parallel\mathbf r_0$ with components $(x_0,y_0,z_0)$.
+>
+> Then $E_x=E_{x0}\propto x_0=\gamma\mathcal R_x$, $E_y=\gamma E_{y0}\propto\gamma y_0=\gamma\mathcal R_y$, $E_z\propto\gamma\mathcal R_z$: the same factor $\gamma$ multiplies each component of $\boldsymbol{\mathcal R}$, so $\mathbf E\parallel\boldsymbol{\mathcal R}$ (the "balancing of the two $\gamma$'s").
 
 > [!question]- P6. Running beside a light wave
 > A plane wave of amplitude $E_0$ is observed from a frame moving at $0.5c$ along the propagation direction. Find the amplitude, frequency and intensity ratios; what happens as $\beta\to1$?

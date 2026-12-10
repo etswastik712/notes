@@ -28,9 +28,13 @@ tags: [subject/eco-evo, type/concept, extra/book, extra/beyond, src/own, status/
 - A rule of thumb: N:P (mass) above about 7 suggests phosphorus limitation, below it nitrogen limitation, with the usual caveats about the *available* fractions.
 
 > [!example] Which nutrient limits?
-> A lake has 200 µg N L⁻¹ and 10 µg P L⁻¹: N:P $=20$ by mass ($20\times30.97/14.01=44$ by atoms), far above the Redfield value: **phosphorus-limited**, so cutting P is the lever. Domestic sewage (N:P $\approx4:1$, basis not stated in the reading) lowers the water's ratio; if the ratio falls below 16 nitrogen can limit, and **nitrogen-fixing cyanobacteria** (*Anabaena*, *Aphanizomenon*) can supply their own N: a reason why controlling P rather than N is the standard strategy in freshwater (the reading's emphasis).
+> A lake has 200 µg N L⁻¹ and 10 µg P L⁻¹: N:P $=20$ by mass ($20\times30.97/14.01=44$ by atoms), far above the Redfield value: **phosphorus-limited**, so cutting P is the lever.
+>
+> Domestic sewage (N:P $\approx4:1$, basis not stated in the reading) lowers the water's ratio; if the ratio falls below 16 nitrogen can limit, and **nitrogen-fixing cyanobacteria** (*Anabaena*, *Aphanizomenon*) can supply their own N: a reason why controlling P rather than N is the standard strategy in freshwater (the reading's emphasis).
 
-**Competition angle.** With one limiting resource the species with the lowest $R^*$ wins ([[Tilman R-Star Rule]]); with two, species limited by different resources can coexist: the phytoplankton community changes along the nutrient gradient (Scheffer and van Nes: a continuum of species replacements interrupted by dramatic shifts). In terms of [[Carrying Capacity]], $K$ for algae is set by the *limiting* nutrient supply.
+**Competition angle.** With one limiting resource the species with the lowest $R^*$ wins ([[Tilman R-Star Rule]]); with two, species limited by different resources can coexist: the phytoplankton community changes along the nutrient gradient (Scheffer and van Nes: a continuum of species replacements interrupted by dramatic shifts).
+
+In terms of [[Carrying Capacity]], $K$ for algae is set by the *limiting* nutrient supply.
 
 > [!pitfall] Limitation can switch with time and place
 > Seasonal and spatial switching (P in spring, N or light in late summer, Fe or Si for some groups); at the peak of eutrophication light or nitrogen can be limiting, which delays the response to P control ([[Cultural Eutrophication]]). Chemistry of the cycles: [[Inorganic Chemistry - Course Map]].

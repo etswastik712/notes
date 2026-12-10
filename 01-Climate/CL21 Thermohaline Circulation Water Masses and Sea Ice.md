@@ -59,7 +59,9 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/neen
 ## 1. Two circulations, again
 <span class="scope-taught">taught</span> *Neena L24 pp. 2–3: [[Lecture24_Ocean_Thermohaline circulation_251123_105138 (1).pdf#page=2|p. 2]]*
 
-As in [[CL19 Wind-Driven Ocean Circulation]] §1: the **wind-driven** circulation (fast, ~50 cm/s–4 m/s, surface 50–200 m, ~10 % of the ocean, days to seasons) is forced by **momentum** exchange; the **thermohaline** circulation is driven by **density variations imposed at the sea surface by exchange of heat and fresh water with the atmosphere (buoyancy)**; it is very slow (<1 cm/s), deep (~1000–4500 m), global, covers **~90 %** of the ocean, and has a **time scale of ~1000 years**. The word *thermohaline* = temperature + salinity; "**overturning circulation**" is the modern synonym used in Hartmann's text.
+As in [[CL19 Wind-Driven Ocean Circulation]] §1: the **wind-driven** circulation (fast, ~50 cm/s–4 m/s, surface 50–200 m, ~10 % of the ocean, days to seasons) is forced by **momentum** exchange; the **thermohaline** circulation is driven by **density variations imposed at the sea surface by exchange of heat and fresh water with the atmosphere (buoyancy)**; it is very slow (<1 cm/s), deep (~1000–4500 m), global, covers **~90 %** of the ocean, and has a **time scale of ~1000 years**.
+
+The word *thermohaline* = temperature + salinity; "**overturning circulation**" is the modern synonym used in Hartmann's text.
 
 > [!definition] Two local slopes of the seawater equation of state · 🔵 Extra beyond
 > At fixed pressure, $\alpha=-\rho^{-1}(\partial\rho/\partial T)_{S,p}$ and $\beta=\rho^{-1}(\partial\rho/\partial S)_{T,p}$. State the salinity scale before assigning $\beta$ a numerical value.
@@ -96,15 +98,23 @@ As in [[CL19 Wind-Driven Ocean Circulation]] §1: the **wind-driven** circulatio
 ## 3. Sea ice, brine and the formation of deep water
 <span class="scope-taught">taught</span> *Neena L24 pp. 10–20: [[Lecture24_Ocean_Thermohaline circulation_251123_105138 (1).pdf#page=11|p. 11]], [[Lecture24_Ocean_Thermohaline circulation_251123_105138 (1).pdf#page=12|p. 12]], [[Lecture24_Ocean_Thermohaline circulation_251123_105138 (1).pdf#page=15|p. 15]], [[Lecture24_Ocean_Thermohaline circulation_251123_105138 (1).pdf#page=17|p. 17]], [[Lecture24_Ocean_Thermohaline circulation_251123_105138 (1).pdf#page=19|p. 19]]*
 
-**The subpolar ocean** (L24 pp. 9–11): low surface temperatures (much cooler SST in the upwelling regions of the cyclonic subpolar gyres); the subpolar front; high precipitation, riverine flux and glacier melt give **low surface salinity**, which keeps the polar ocean **stable**. The **wind-driven** circulation matters here: the northward **Gulf Stream continues as the North Atlantic Drift and the Norwegian Current**, bringing **cold-but-salty** water to the polar ocean (warm subtropical water has lost heat to the air, and in the warm subtropics evaporation exceeds precipitation, so it is salty): in winter the polar cooling then makes it dense enough to sink. (See [[CL19 Wind-Driven Ocean Circulation]] §3 and [[CL18 The Ocean as the Climate System's Heat Reservoir]] §6.)
+**The subpolar ocean** (L24 pp. 9–11): low surface temperatures (much cooler SST in the upwelling regions of the cyclonic subpolar gyres); the subpolar front; high precipitation, riverine flux and glacier melt give **low surface salinity**, which keeps the polar ocean **stable**.
+
+The **wind-driven** circulation matters here: the northward **Gulf Stream continues as the North Atlantic Drift and the Norwegian Current**, bringing **cold-but-salty** water to the polar ocean (warm subtropical water has lost heat to the air, and in the warm subtropics evaporation exceeds precipitation, so it is salty): in winter the polar cooling then makes it dense enough to sink. (See [[CL19 Wind-Driven Ocean Circulation]] §3 and [[CL18 The Ocean as the Climate System's Heat Reservoir]] §6.)
 
 - **Fresh water vs sea water** (L24 pp. 12–14): pure water has its **maximum density ($1000$ kg m⁻³) at $4\,^\circ$C**; cooling from 4 to $0\,^\circ$C is an **anomalous expansion**, which is why lakes freeze from the surface and fish survive below.
 - **Sea water** freezes too, at lower temperature: salinity depresses the freezing point to about **$-1.8\,^\circ$C** (for 35 psu; $0.05$ K per unit of salinity 🔵); at least **15 %** of the ocean is covered by sea ice for part of the year.
 - The density **maximum of sea water lies below the freezing point**: the anomalous expansion is **offset by the salinity** increase when freezing starts.
 
 > [!key] Brine rejection (L24 pp. 14–16)
-> In the polar ocean density increases with **salinity** with depth; the stable (fresh) upper layer **restricts convective mixing to a shallow layer**. Once convection has cooled it to a uniform temperature, **freezing commences at the surface**; ice excludes salt: the **dissolved salts are rejected** into the water below ("**brine rejection**"), **raising its salinity and density**. Where sea ice forms, surface density increases and **plumes of dense water sink** to form the deep and bottom water masses.
-> **Mass balance** 🔵: freezing a fraction $f$ of seawater of salinity $35$ into ice of salinity $S_i$ leaves water of salinity $S=(35-fS_i)/(1-f)$: $f=0.05$: $36.6$–$36.8$; $f=0.10$: $38.3$ ($S_i=5$) or $38.9$ ($S_i=0$) (**+3.3 to +3.9**); $f=0.20$: $42.5$–$43.8$ (figure B). Only a few per cent frozen already makes the residual water several salinity units saltier than its neighbours, which is why the *rate* of ice formation, not the ice, matters.
+> In the polar ocean density increases with **salinity** with depth; the stable (fresh) upper layer **restricts convective mixing to a shallow layer**.
+>
+> Once convection has cooled it to a uniform temperature, **freezing commences at the surface**; ice excludes salt: the **dissolved salts are rejected** into the water below ("**brine rejection**"), **raising its salinity and density**.
+>
+> Where sea ice forms, surface density increases and **plumes of dense water sink** to form the deep and bottom water masses.
+> **Mass balance** 🔵: freezing a fraction $f$ of seawater of salinity $35$ into ice of salinity $S_i$ leaves water of salinity $S=(35-fS_i)/(1-f)$: $f=0.05$: $36.6$–$36.8$; $f=0.10$: $38.3$ ($S_i=5$) or $38.9$ ($S_i=0$) (**+3.3 to +3.9**); $f=0.20$: $42.5$–$43.8$ (figure B).
+>
+> Only a few per cent frozen already makes the residual water several salinity units saltier than its neighbours, which is why the *rate* of ice formation, not the ice, matters.
 
 **Sites of deep-water formation** (L24 pp. 8, 17–19):
 - **North Atlantic Deep Water (NADW)** forms **off the coast of Greenland**; it flows **southward** along the Atlantic basin (at depths of ~2–4 km in the cartoon, 🔵) and joins the AABW.

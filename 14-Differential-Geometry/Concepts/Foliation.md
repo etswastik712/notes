@@ -17,7 +17,9 @@ tags: [subject/diff-geometry, type/concept, taught, extra/book, src/lecture-note
 > 🟡 **extra · book:** [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=519|Lee p. 501, Ex. 19.18]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=520|Prop 19.19, p. 502]].
 
 > [!definition] Definition
-> A **$k$-dimensional foliation** is a collection $\mathcal F$ of disjoint connected nonempty immersed $k$-submanifolds (**leaves**) with union $M$ such that around each point there is a chart **flat for $\mathcal F$**: each leaf meets it in a countable union of $k$-slices. The tangent spaces of the leaves form an involutive distribution (Prop 19.19); conversely an involutive $D$ induces a foliation (**global Frobenius**).
+> A **$k$-dimensional foliation** is a collection $\mathcal F$ of disjoint connected nonempty immersed $k$-submanifolds (**leaves**) with union $M$ such that around each point there is a chart **flat for $\mathcal F$**: each leaf meets it in a countable union of $k$-slices.
+>
+> The tangent spaces of the leaves form an involutive distribution (Prop 19.19); conversely an involutive $D$ induces a foliation (**global Frobenius**).
 
 > [!intuition] In one picture
 > A partition of the manifold into immersed layers that look like parallel slices in suitable charts (but each layer may wind back through a chart infinitely often).

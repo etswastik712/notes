@@ -14,7 +14,9 @@ tags: [subject/group-theory, type/chapter, src/book, src/own-notes, status/draft
 ◀ [[Advanced Group Theory]] · [[GT08 Solvable Groups and Complements]] · [[Group Theory - Course Map|Course Map]]
 
 > [!info] Source and approach
-> Corresponds to K–S §6.3 (radical and residue, [[Kurzweil-Stellmacher_Theory of finite groups.pdf#page=141|PDF p.141]]) and §6.4 ($\pi$-separable groups, PDF p.146); PDF page = printed page + 13. **Guide chapter**: the section text was not read; definitions and statements are the standard ones; the proofs given (radical = intersection of Sylow subgroups; existence of Hall subgroups in solvable groups) are written out in full.
+> Corresponds to K–S §6.3 (radical and residue, [[Kurzweil-Stellmacher_Theory of finite groups.pdf#page=141|PDF p.141]]) and §6.4 ($\pi$-separable groups, PDF p.146); PDF page = printed page + 13.
+>
+> **Guide chapter**: the section text was not read; definitions and statements are the standard ones; the proofs given (radical = intersection of Sylow subgroups; existence of Hall subgroups in solvable groups) are written out in full.
 
 > [!tip] Start here
 > - **The picture.** For a set of primes $\pi$, a **Hall $\pi$-subgroup** is a subgroup whose order is exactly the $\pi$-part of $|G|$ (a Sylow subgroup is the case $\pi=\{p\}$). In *solvable* groups Hall subgroups always exist; in non-solvable groups they can fail, and this failure characterises solvability.
@@ -33,7 +35,9 @@ tags: [subject/group-theory, type/chapter, src/book, src/own-notes, status/draft
 > - $O^\pi(G)$ is the **smallest normal subgroup $N$ with $G/N$ a $\pi$-group**. For one prime: $O_p(G)$, $O_{p'}(G)$, $O^p(G)$.
 
 > [!proposition] Proposition 1.1. $O_p(G)$ equals the intersection of all Sylow $p$-subgroups of $G$.
-> **1.** *Proof.* A normal $p$-subgroup $N$ lies in some Sylow $p$-subgroup $P$ (Sylow (a)); since $N$ is normal it is contained in all conjugates of $P$, i.e. in every Sylow $p$-subgroup.
+
+> [!proof]+ Proof
+> **1.** A normal $p$-subgroup $N$ lies in some Sylow $p$-subgroup $P$ (Sylow (a)); since $N$ is normal it is contained in all conjugates of $P$, i.e. in every Sylow $p$-subgroup.
 >
 > **2.** Hence $O_p(G)\le\bigcap_PP$. Conversely $\bigcap_PP$ is a $p$-group, and normal because conjugation permutes the Sylow $p$-subgroups (they are all conjugate).
 >

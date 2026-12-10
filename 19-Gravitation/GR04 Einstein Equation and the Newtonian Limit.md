@@ -86,7 +86,11 @@ The trace gives $R=4\Lambda-(8\pi G/c^4)T$. A trace-free stress tensor can still
 > **3. Take the second trace and collect the factor of two.**
 >
 > - Contract with $g^{\sigma\nu}$. The first becomes $\nabla_\lambda R$ by metric compatibility. The second becomes $-\nabla_\rho R^\rho{}_\lambda$ by antisymmetry of the first lowered curvature pair.
-> - The third is another $-\nabla_\nu R^\nu{}_\lambda$. Therefore $2\nabla_\rho R^\rho{}_\lambda=\nabla_\lambda R$.
+> - The third is another $-\nabla_\nu R^\nu{}_\lambda$. Therefore
+>
+>   $$
+>   2\nabla_\rho R^\rho{}_\lambda=\nabla_\lambda R.
+>   $$
 > - Subtracting $\tfrac12g_{\mu\nu}R$ from the Ricci tensor cancels exactly that gradient. A constant multiple of the metric can also be added because $\nabla g=0$, which allows $\Lambda g_{\mu\nu}$.
 
 - The identity holds for every smooth metric.
@@ -168,9 +172,17 @@ The trace gives $R=4\Lambda-(8\pi G/c^4)T$. A trace-free stress tensor can still
 >
 > **2.** Then $\Gamma^i_{00}\simeq\partial_i\Phi/c^2$ and the geodesic equation gives $\ddot x^i\simeq-\partial_i\Phi$.
 >
-> - Also $R_{00}\simeq\partial_i\Gamma^i_{00}=\nabla^2\Phi/c^2$. Trace reversal gives $R_{00}=(8\pi G/c^4)(T_{00}-g_{00}T/2)$.
+> - Also $R_{00}\simeq\partial_i\Gamma^i_{00}=\nabla^2\Phi/c^2$. Trace reversal gives
 >
-> **3.** With $T_{00}\simeq\rho c^2$ and $T\simeq-\rho c^2$, $R_{00}\simeq4\pi G\rho/c^2$. Equating these fixes the normalisation and gives $\nabla^2\Phi=4\pi G\rho$.
+>   $$
+>   R_{00}=(8\pi G/c^4)(T_{00}-g_{00}T/2).
+>   $$
+>
+> **3.** With $T_{00}\simeq\rho c^2$ and $T\simeq-\rho c^2$, $R_{00}\simeq4\pi G\rho/c^2$. Equating these fixes the normalisation and gives
+>
+> $$
+> \nabla^2\Phi=4\pi G\rho.
+> $$
 
 > [!example] A laboratory weak-field check · 🔵 Extra beyond
 > The change in $g_{00}$ for height $10\,\mathrm m$ near Earth is approximately $-2gh/c^2=-2.18\times10^{-15}$. The Newtonian acceleration is still measurable because the geodesic equation multiplies its gradient by $c^2$.
@@ -266,7 +278,13 @@ flowchart LR
 
 > [!derivation]- Reasoning and checks
 > 1. Tracing $G_{\mu\nu}=\kappa T_{\mu\nu}$ gives $R=0$. It does not set each Ricci component to zero when $T_{\mu\nu}$ is nonzero, and even zero Ricci leaves possible Weyl curvature. A scalar trace is insufficient to test flatness.
-> 2. Metric compatibility gives $\nabla^\mu[\Lambda(x)g_{\mu\nu}]=\partial_\nu\Lambda$. The Einstein tensor divergence and matter divergence both vanish, forcing $\partial_\nu\Lambda=0$. A varying source needs additional stress–energy and equations.
+> 2. Metric compatibility gives
+>
+> $$
+> \nabla^\mu[\Lambda(x)g_{\mu\nu}]=\partial_\nu\Lambda.
+> $$
+>
+> The Einstein tensor divergence and matter divergence both vanish, forcing $\partial_\nu\Lambda=0$. A varying source needs additional stress–energy and equations.
 > 3. Trace reversal gives $T_{00}-g_{00}T/2\simeq\rho c^2/2$. To match $R_{00}=\nabla^2\Phi/c^2=4\pi G\rho/c^2$ requires $\kappa=8\pi G/c^4$ rather than $4\pi G/c^4$. The trace term halves the effective $00$ source for a fixed $\kappa$.
 
 ## Provenance

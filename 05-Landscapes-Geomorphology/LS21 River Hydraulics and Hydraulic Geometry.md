@@ -23,7 +23,9 @@ tags: [subject/landscapes, type/chapter, extra/book, extra/beyond, src/book, src
 > 🔵 **Extra · beyond** (my additions; all numbers in `scripts/ls_rivers_numbers.py`, section LS21, each checked by a second route): the numerical check of the six-tenths rule, the log-law reproduction of Manning's $H^{1/6}$ (§5.3), the Strickler comparison, the momentum derivation of the hydraulic jump and the numbers of §6, the salt-dilution derivation, the threshold-depth width–discharge argument for braided rivers (§7.3), and the three worked examples and ten problems.
 
 > [!taught] 🟢 Lecture source arrived (fluvial lectures, Classroom 2026-11-18; added 2026-11-21)
-> The "no lecture source" note above is superseded by [[l_fluvial.pdf]]: §7 **measuring discharge** (cross-section and streamflow measurement, both dynamic; USGS section method, A&A fig 12.14): [[l_fluvial.pdf#page=14|slide 14]]; satellite water-level time series (fig 12.12): [[l_fluvial.pdf#page=15|slide 15]]; §8 **hydraulic geometry** ("streamflow depends on width, depth and velocity", $w,d,v\propto Q^{b,f,m}$, fig 12.13): slide 15. Streamflow generation and hydrographs (slides 12–13) are in [[LS25 Water in the Landscape]]. §2–§6 (flow mechanics, Manning, Froude) remain 🟡 *book*: the lecture does not derive them.
+> The "no lecture source" note above is superseded by [[l_fluvial.pdf]]: §7 **measuring discharge** (cross-section and streamflow measurement, both dynamic; USGS section method, A&A fig 12.14): [[l_fluvial.pdf#page=14|slide 14]]; satellite water-level time series (fig 12.12): [[l_fluvial.pdf#page=15|slide 15]]; §8 **hydraulic geometry** ("streamflow depends on width, depth and velocity", $w,d,v\propto Q^{b,f,m}$, fig 12.13): slide 15.
+>
+> Streamflow generation and hydrographs (slides 12–13) are in [[LS25 Water in the Landscape]]. §2–§6 (flow mechanics, Manning, Froude) remain 🟡 *book*: the lecture does not derive them.
 
 > [!key] After this chapter you can
 > - say why river flow is turbulent ($Re\sim10^{6}$) and derive the **laminar** parabola and the **turbulent log profile** from the same stress balance,
@@ -49,7 +51,9 @@ flowchart LR
 *Concept map: each box is a section.*
 
 ## 1. Why the physics of a river is worth deriving
-Hillslopes deliver water and sediment to channels, and the channels, the "gutters of the continents" (Leopold et al. 1964), carry it to the sea. A&A (printed p.381) stress that the thin threads of the rivers *set the base level of the hillslopes*, so a landscape model needs the river's physics: how fast the water moves, how much stress it exerts on the bed (the input to every incision and transport law of [[LS23 Bedrock Channels and River Incision]] and [[LS24 Sediment Transport Mechanics]]), and how the channel's shape responds to discharge.
+Hillslopes deliver water and sediment to channels, and the channels, the "gutters of the continents" (Leopold et al. 1964), carry it to the sea.
+
+A&A (printed p.381) stress that the thin threads of the rivers *set the base level of the hillslopes*, so a landscape model needs the river's physics: how fast the water moves, how much stress it exerts on the bed (the input to every incision and transport law of [[LS23 Bedrock Channels and River Incision]] and [[LS24 Sediment Transport Mechanics]]), and how the channel's shape responds to discharge.
 
 - Two kinds of channel exist (A&A p.382).
 - **Alluvial** channels are cut in sediment that the river itself deposited and so are *self-formed*: the river sets its own width, depth, slope and floodplain.
@@ -58,7 +62,9 @@ Hillslopes deliver water and sediment to channels, and the channels, the "gutter
 The strategy is the one A&A use throughout the book (printed p.383): **start from the stress profile, relate stress to strain rate through a rheology, integrate the strain rate to get velocity.** For water the rheology is the only difficult step, because in a river the effective viscosity is made by the flow itself.
 
 > [!definition] Definition: open-channel flow, steady and uniform
-> Flow in a channel with a free surface, **steady** ($\partial_t=0$) and **uniform** ($\partial_x=\partial_y=0$), driven only by the downslope component of gravity $g_x=g\sin\theta\approx gS$ with no pressure-gradient term (the depth $H$ is constant along the reach), and with no flow through the bed. These are A&A's assumptions (Box 12.1, printed p.383); the $x$-momentum equation then reduces to a balance between gravity and the vertical divergence of shear stress.
+> Flow in a channel with a free surface, **steady** ($\partial_t=0$) and **uniform** ($\partial_x=\partial_y=0$), driven only by the downslope component of gravity $g_x=g\sin\theta\approx gS$ with no pressure-gradient term (the depth $H$ is constant along the reach), and with no flow through the bed.
+>
+> These are A&A's assumptions (Box 12.1, printed p.383); the $x$-momentum equation then reduces to a balance between gravity and the vertical divergence of shear stress.
 
 ## 2. Laminar flow: the parabola
 With the assumptions above, the $x$-component of the Navier–Stokes equation (§6.1) becomes $0=g\sin\theta+\nu\,\partial_z^2U$.
@@ -79,7 +85,9 @@ With the assumptions above, the $x$-component of the Navier–Stokes equation (�
 > **The stress profile does not depend on the rheology**: it is a statement of force balance (the weight of the water above height $z$, resolved down the slope, is carried by the stress at $z$). Only the relation between $\tau$ and $\partial_zU$ differs between laminar and turbulent flow.
 
 > [!example] 🧮 Worked example: when is a sheet of water laminar?
-> A sheet $H=1$ mm deep on a slope $S=0.01$ with $\nu=10^{-6}$ m²/s: $\langle U\rangle=gSH^2/3\nu=3.3$ cm/s and $Re=H\langle U\rangle/\nu=33$: laminar (the critical value for open channels is $Re\approx2000$, A&A p.382). Apply the same formula to a river, $H=2$ m, $S=10^{-3}$: it predicts $\langle U\rangle=1.3\times10^{4}$ m/s. That is absurd, and it is the point: the *real* flow is $\sim2$ m/s because turbulence mixes momentum $\sim10^{4}$ times faster than molecular viscosity (§3).
+> A sheet $H=1$ mm deep on a slope $S=0.01$ with $\nu=10^{-6}$ m²/s: $\langle U\rangle=gSH^2/3\nu=3.3$ cm/s and $Re=H\langle U\rangle/\nu=33$: laminar (the critical value for open channels is $Re\approx2000$, A&A p.382).
+>
+> Apply the same formula to a river, $H=2$ m, $S=10^{-3}$: it predicts $\langle U\rangle=1.3\times10^{4}$ m/s. That is absurd, and it is the point: the *real* flow is $\sim2$ m/s because turbulence mixes momentum $\sim10^{4}$ times faster than molecular viscosity (§3).
 
 ## 3. Turbulent flow: eddy viscosity and the law of the wall
 At $Re\gtrsim2000$ momentum is carried by macroscopic eddies, not molecular collisions (A&A p.382). Time-averaging the equations leaves the same form, with the molecular stress $\rho\nu\,\partial_zU$ replaced by a **Reynolds stress** that is modelled as an **eddy viscosity** $\nu_t$ times the mean strain rate:
@@ -88,7 +96,14 @@ $$\tau=\rho\,\nu_t\,\frac{dU}{dz}.$$
 
 > [!derivation] Derivation · 🟡 Extra · book: the law of the wall
 > - **Near the bed** the stress is close to its bed value $\tau_b$ (the stress falls linearly with height, but over the lowest few per cent of the depth it has barely changed).
-> - Define the **shear velocity** $u_*=\sqrt{\tau_b/\rho}=\sqrt{gHS}$.
+> - Define the **shear velocity**
+>
+>   $$
+>   \begin{aligned}
+>   u_*&=\sqrt{\tau_b/\rho}\\
+>   &=\sqrt{gHS}
+>   \end{aligned}.
+>   $$
 > - Eddies near a wall cannot be larger than their distance from it, so the eddy viscosity must grow linearly with height (Prandtl's mixing-length argument):
 >
 > $$\nu_t=\kappa u_*z,\qquad \kappa\approx0.4\ \ (\text{von Kármán's constant}).$$
@@ -149,9 +164,17 @@ $$\tau=\rho\,\nu_t\,\frac{dU}{dz}.$$
 >
 > **2.** Suppose instead $\nu_t=\kappa u_*z(1-z/H)$, vanishing at the bed *and* the surface (the standard open-channel closure).
 >
-> **3.** The stress is $\tau=\tau_b(1-z/H)$, so $\tau_b(1-z/H)=\rho\kappa u_*z(1-z/H)\,dU/dz$: the factor $(1-z/H)$ **cancels** and $dU/dz=u_*/(\kappa z)$ again.
+> **3.** The stress is $\tau=\tau_b(1-z/H)$, so
 >
-> **4.** The log law is therefore exact for this closure at *all* heights, which is why extending it to the surface (as A&A do for the integral above) is a good approximation. A&A's Box 12.2 (printed p.388) instead patches a constant interior eddy viscosity $\nu_t=(\kappa/6.27)u_*H$ (which gives a parabolic *velocity-defect* profile) onto the near-bed log law; the two differ only slightly in the mean and the discharge.
+> $$
+> \tau_b(1-z/H)=\rho\kappa u_*z(1-z/H)\,dU/dz:
+> $$
+>
+> the factor $(1-z/H)$ **cancels** and $dU/dz=u_*/(\kappa z)$ again.
+>
+> **4.** The log law is therefore exact for this closure at *all* heights, which is why extending it to the surface (as A&A do for the integral above) is a good approximation.
+>
+> A&A's Box 12.2 (printed p.388) instead patches a constant interior eddy viscosity $\nu_t=(\kappa/6.27)u_*H$ (which gives a parabolic *velocity-defect* profile) onto the near-bed log law; the two differ only slightly in the mean and the discharge.
 
 ## 5. Mean-velocity formulas: Chézy, Manning, Darcy–Weisbach
 - Hydrologists want $\langle U\rangle$ over the whole cross-section from quantities that can be surveyed. Three formulas dominate (A&A pp.389–391).
@@ -248,7 +271,9 @@ $Re$ = inertia/viscosity: rivers are almost always turbulent ($Re>2000$; typical
 Discharge $Q=\int u\,dA$ is hard and sometimes dangerous to measure; **stage** (water-surface elevation) is easy. The routine is to measure $Q$ directly at a range of stages and build a **rating curve** $Q(H)$ (A&A pp.391–394).
 
 ### 7.1 Velocity–area method (USGS)
-Divide the cross-section into $\geq20$ verticals so that no strip carries more than $\sim5\%$ of $Q$; at each, measure depth $H_i$ and a current-meter speed at $0.4H_i$ above the bed (the six-tenths rule makes that the mean) averaged over $\geq40$ s to smooth the eddies; then $Q=\sum_iW_iH_i\langle U_i\rangle$. Instruments: propeller meters, laser or acoustic Doppler.
+Divide the cross-section into $\geq20$ verticals so that no strip carries more than $\sim5\%$ of $Q$; at each, measure depth $H_i$ and a current-meter speed at $0.4H_i$ above the bed (the six-tenths rule makes that the mean) averaged over $\geq40$ s to smooth the eddies; then $Q=\sum_iW_iH_i\langle U_i\rangle$.
+
+Instruments: propeller meters, laser or acoustic Doppler.
 
 ### 7.2 Salt dilution
 > [!derivation] Derivation · 🟡 Extra · book: conservation of tracer in a reach
@@ -259,13 +284,25 @@ Divide the cross-section into $\geq20$ verticals so that no strip carries more t
 > $$\boxed{Q=\frac{M}{\int_0^T[C_1(t)-C_0]\,dt}}.$$ One usually records *conductivity*, converted to concentration by a calibration factor $a$ ($C=a\,\sigma$). A&A print $a=2140$ (their units are lost in the text layer, `[!verify]`); a rule of thumb is $\sim0.5$ g/L of NaCl per mS/cm (recalled, calibrate on site).
 
 > [!example] 🧮 Worked example: a salt gauging
-> Inject $M=1$ kg into a stream with $Q=1.5$ m³/s; the pulse is roughly Gaussian with $\sigma_t=60$ s. The peak concentration rise is $M/(Q\sigma_t\sqrt{2\pi})=4.4$ mg/L, about $9\ \mu$S/cm at 0.5 g/L per mS/cm; integrating the whole record returns $Q=1.500$ m³/s (`ls_rivers_numbers.py`). The method suits small, turbulent streams where wading is unsafe, but a large river would need a huge mass of salt.
+> Inject $M=1$ kg into a stream with $Q=1.5$ m³/s; the pulse is roughly Gaussian with $\sigma_t=60$ s. The peak concentration rise is $M/(Q\sigma_t\sqrt{2\pi})=4.4$ mg/L, about $9\ \mu$S/cm at 0.5 g/L per mS/cm; integrating the whole record returns $Q=1.500$ m³/s (`ls_rivers_numbers.py`).
+>
+> The method suits small, turbulent streams where wading is unsafe, but a large river would need a huge mass of salt.
 
 ### 7.3 Satellite width for braided rivers
 > [!derivation] Derivation · 🔵 Extra · beyond: why width alone gives discharge in a braided river
 > **1.** Smith et al. (1995, 1996; A&A p.394) measured braided Alaskan rivers from space. A braided river has non-cohesive banks and carries its load as bedload, so any depth in excess of the **threshold depth** erodes the banks and widens the channel (LS22 §3).
 >
-> **2.** The flow therefore sits at the threshold, $\tau_b=\rho gHS=\tau_c=\tau_{*c}(\rho_s-\rho)gD$, which fixes the depth from the *slope and grain size alone*:
+> **2.** The flow therefore sits at the threshold,
+>
+> $$
+> \begin{aligned}
+> \tau_b&=\rho gHS\\
+> &=\tau_c\\
+> &=\tau_{*c}(\rho_s-\rho)gD
+> \end{aligned},
+> $$
+>
+> which fixes the depth from the *slope and grain size alone*:
 >
 > $$H=\tau_{*c}\,(s-1)\,D/S,\qquad s=\rho_s/\rho,$$
 >

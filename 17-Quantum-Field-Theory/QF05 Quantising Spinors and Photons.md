@@ -22,7 +22,7 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 > - 🔵 **Extra · beyond:** worked numerical scenarios, practice and visualisation developed for this vault.
 
 > [!intuition] Starting point
-> - A spinor carries components mixed by rotations and boosts. The bar means $\bar u=u^\dagger\gamma^0$, and a slash means $\slashed p=\gamma^\mu p_\mu$.
+> - A spinor carries components mixed by rotations and boosts. The bar means $\bar u=u^\dagger\gamma^0$, and a slash means $\not{p}=\gamma^\mu p_\mu$.
 > - The field has both frequency signs even when prepared particles have positive measured energy. Track the operator on each frequency branch to see why.
 
 > [!key] After this chapter you can
@@ -41,8 +41,8 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 <span class="scope-extra-book">extra · book</span> *Peskin–Schroeder ch. 3; Schwartz chs. 8, 10–12*
 
 - Use [[QM14 Relativistic Quantum Mechanics and Dirac Spinors]].
-- For each momentum there are two independent positive-energy spinors $u_s$ and two independent negative-frequency spinors $v_s$, satisfying $(\slashed p-m)u_s=0$ and $(\slashed p+m)v_s=0$ for $p^0=E_{\mathbf p}>0$.
-- Their complete spin sums are $\sum_s u_s\bar u_s=\slashed p+m$ and $\sum_s v_s\bar v_s=\slashed p-m$ in the usual relativistic normalisation.
+- For each momentum there are two independent positive-energy spinors $u_s$ and two independent negative-frequency spinors $v_s$, satisfying $(\not{p}-m)u_s=0$ and $(\not{p}+m)v_s=0$ for $p^0=E_{\mathbf p}>0$.
+- Their complete spin sums are $\sum_s u_s\bar u_s=\not{p}+m$ and $\sum_s v_s\bar v_s=\not{p}-m$ in the usual relativistic normalisation.
 - Write the quantum field with $b_s u_s e^{-ipx}$ and $d_s^\dagger v_s e^{ipx}$. $b$ annihilates a particle and $d^\dagger$ creates an antiparticle.
 - The Hermitian adjoint appears in the charge density.
 
@@ -82,7 +82,7 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 >
 > **4.** The upper block then gives $(E-m)(E+m)=p^2$. In the spin sum use $\sum_s\xi_s\xi_s^\dagger=I$ and $(\boldsymbol\sigma\cdot\mathbf p)^2=p^2I$.
 >
-> **5.** Multiplying by $\gamma^0$ for the barred spinor gives upper diagonal block $(E+m)I$, lower diagonal block $-(E-m)I$, and off-diagonal blocks $-\boldsymbol\sigma\cdot\mathbf p,+\boldsymbol\sigma\cdot\mathbf p$. These are exactly $\slashed p+m$.
+> **5.** Multiplying by $\gamma^0$ for the barred spinor gives upper diagonal block $(E+m)I$, lower diagonal block $-(E-m)I$, and off-diagonal blocks $-\boldsymbol\sigma\cdot\mathbf p,+\boldsymbol\sigma\cdot\mathbf p$. These are exactly $\not{p}+m$.
 >
 > **6.** The $v$ spinors follow from the opposite sign of the mass in the equation, with their upper and lower solutions interchanged.
 
@@ -99,7 +99,7 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 - For several states anticommutation means reordering two creators changes a sign. A convention for ordering the one-particle labels fixes a basis, while probabilities are independent of this ordering.
 - The exchange sign is the operator version of the antisymmetric states in [[QM15 Angular Momentum Addition and Identical Particles]].
 
-- For the causal test at a spacelike separation, the anticommutator of the free spinor field with its barred field is obtained by applying $i\slashed\partial+m$ to the scalar commutator function, up to a convention for its overall factor.
+- For the causal test at a spacelike separation, the anticommutator of the free spinor field with its barred field is obtained by applying $i\not{\partial}+m$ to the scalar commutator function, up to a convention for its overall factor.
 - This follows from the two spin sums. It vanishes spacelike because the scalar commutator vanishes throughout that region.
 - Even local fermionic observables, such as conserved currents, are built from bilinears and commute at spacelike separation.
 - Positive energy and a local observable algebra are both needed for the physical interpretation.
@@ -119,14 +119,24 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 >
 > **1. Separate positive and negative frequencies in the Hamiltonian.**
 >
-> Put the field in a box so one label $s$ stands for one discrete momentum and spin. Normalise the one-particle spinors to one for this box calculation. The first-quantised Dirac Hamiltonian $h=-i\boldsymbol\alpha\cdot\nabla+\beta m$ has eigenvalues $+E_s$ and $-E_s$. The field expansion places an annihilator $b_s$ on the positive branch and a creator $d_s^\dagger$ on the negative branch. In $H=\int\psi^\dagger h\psi\,d^3x$, orthogonality removes cross terms between different eigenmodes. A single pair of modes contributes
+> Put the field in a box so one label $s$ stands for one discrete momentum and spin. Normalise the one-particle spinors to one for this box calculation.
+>
+> The first-quantised Dirac Hamiltonian $h=-i\boldsymbol\alpha\cdot\nabla+\beta m$ has eigenvalues $+E_s$ and $-E_s$.
+>
+> The field expansion places an annihilator $b_s$ on the positive branch and a creator $d_s^\dagger$ on the negative branch.
+>
+> In $H=\int\psi^\dagger h\psi\,d^3x$, orthogonality removes cross terms between different eigenmodes. A single pair of modes contributes
 > $$
 > H_s=E_s b_s^\dagger b_s-E_s d_s d_s^\dagger .
 > $$
 >
 > **2. Reorder one mode and measure its energy.**
 >
-> - Apply the fermion algebra $d_sd_s^\dagger=1-d_s^\dagger d_s$. Subtracting the constant vacuum energy leaves $H_s^{\rm exc}=E_s(b_s^\dagger b_s+d_s^\dagger d_s)$.
+> - Apply the fermion algebra $d_sd_s^\dagger=1-d_s^\dagger d_s$. Subtracting the constant vacuum energy leaves
+>
+>   $$
+>   H_s^{\rm exc}=E_s(b_s^\dagger b_s+d_s^\dagger d_s).
+>   $$
 > - In particular $H_s^{\rm exc}d_s^\dagger|0\rangle=E_s d_s^\dagger|0\rangle$.
 > - If one tries the bosonic rule $dd^\dagger=1+d^\dagger d$ at this step, the excitation energy of the second branch has the wrong sign and repeatedly adding quanta would lower the energy without bound.
 >
@@ -165,9 +175,11 @@ tags: [subject/qft, type/chapter, extra/book, extra/beyond, src/book, status/dra
 
   $$
   \begin{aligned}
-  \bar u(p')\slashed k u(p)&=\bar u(p')(\slashed p'-\slashed p)u(p)\\
-  &=0
-  \end{aligned}.
+  \bar u(p')\not{k} u(p)
+  &=\bar u(p')(\not{p}'-\not{p})u(p)\\
+  &=(\bar u(p')\not{p}')u(p)-\bar u(p')(\not{p}\,u(p))\\
+  &=m\bar u(p')u(p)-\bar u(p')m u(p)=0 .
+  \end{aligned}
   $$
 - The two Dirac equations are needed because the matrices act on different spinors. For a full amplitude with more vertices, cancellations can require adding several diagrams.
 
@@ -215,9 +227,9 @@ flowchart LR
 - Then explain why a single ordering of Compton scattering does not give the same check.
 
 > [!solution]- Worked solution
-> 1. Current conservation follows from $k_\mu J^\mu=\bar u(p')(\slashed p'-\slashed p)u(p)=0$. The $\slashed p'$ matrix acts on the outgoing barred spinor and $\slashed p$ on the incoming spinor. Each yields the same mass times the same scalar bilinear, so the difference vanishes.
+> 1. Current conservation follows from $k_\mu J^\mu=\bar u(p')(\not{p}'-\not{p})u(p)=0$. The $\not{p}'$ matrix acts on the outgoing barred spinor and $\not{p}$ on the incoming spinor. Each yields the same mass times the same scalar bilinear, so the difference vanishes.
 > 2. If the propagator changes by a function times $k_\mu k_\nu$, contraction with the two currents produces the product $(k\cdot J)(k\cdot J')$. Thus the exchange amplitude is insensitive to that gauge-dependent term when the current legs meet the stated conditions.
-> 3. In Compton scattering, an external photon's $\slashed k$ next to an internal fermion propagator can be written as the difference of two inverse fermion propagators. The external inverse kills its on-shell spinor. The internal inverse cancels the adjacent internal propagator, leaving a residual term. The two possible photon orderings produce opposite residual terms, so the full amplitude obeys the Ward replacement while either ordering alone generally does not.
+> 3. In Compton scattering, an external photon's $\not{k}$ next to an internal fermion propagator can be written as the difference of two inverse fermion propagators. The external inverse kills its on-shell spinor. The internal inverse cancels the adjacent internal propagator, leaving a residual term. The two possible photon orderings produce opposite residual terms, so the full amplitude obeys the Ward replacement while either ordering alone generally does not.
 >
 > **Final check.** Always specify the full perturbative order included when using a Ward identity as an amplitude check.
 

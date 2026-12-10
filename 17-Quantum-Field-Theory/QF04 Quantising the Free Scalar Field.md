@@ -137,7 +137,9 @@ $$
 >
 > **2. Expand the commutator in particle modes.**
 >
-> Now test locality instead of inferring it from a picture of a particle. Insert the mode expansions in the field commutator. Terms with two creators or two annihilators vanish. The two cross terms have opposite signs because $[a^\dagger,a]=-[a,a^\dagger]$. The momentum delta function removes one integral, giving the ordinary scalar multiple of the identity
+> Now test locality instead of inferring it from a picture of a particle. Insert the mode expansions in the field commutator. Terms with two creators or two annihilators vanish.
+>
+> The two cross terms have opposite signs because $[a^\dagger,a]=-[a,a^\dagger]$. The momentum delta function removes one integral, giving the ordinary scalar multiple of the identity
 > $$
 > [\phi(x),\phi(y)]=\int\frac{d^3p}{(2\pi)^3\,2E_{\mathbf p}}
 > \big(e^{-ip\cdot(x-y)}-e^{ip\cdot(x-y)}\big).

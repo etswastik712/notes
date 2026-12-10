@@ -74,16 +74,22 @@ MOT is useful for triatomic molecules, for finite groups of atoms and for almost
 > - The intended meaning is probably the contrast *between the nodeless, fully symmetric, bonding combination and the alternating, antibonding one*.
 > - Flagged for the instructor.
 
-**Labels (slide 42).** $a,b$ denote a **non-degenerate** orbital (singly), $e$ a **doubly degenerate** pair, $t$ a **triply degenerate** set; subscripts and superscripts ($a_1,b_2,e_g,t_{1u},\dots$) record how the orbital behaves under the other symmetry operations. It is "**always not appropriate** to use $\sigma$ and $\pi$ in polyatomic systems as in linear molecules", but they are convenient to describe the *local* shape of an orbital: **the language of VBT survives in MOT.**
+**Labels (slide 42).** $a,b$ denote a **non-degenerate** orbital (singly), $e$ a **doubly degenerate** pair, $t$ a **triply degenerate** set; subscripts and superscripts ($a_1,b_2,e_g,t_{1u},\dots$) record how the orbital behaves under the other symmetry operations.
+
+It is "**always not appropriate** to use $\sigma$ and $\pi$ in polyatomic systems as in linear molecules", but they are convenient to describe the *local* shape of an orbital: **the language of VBT survives in MOT.**
 
 ## 2. $\mathrm H_3$: the shape decides the levels
 <span class="scope-taught">taught</span> *slide 41* · <span class="scope-extra-beyond">extra · beyond</span> *Hückel numbers and electron counts*
 
 Three H 1s orbitals $\chi_A,\chi_B,\chi_C$. **Linear** (slide 41, left): the three combinations, bottom to top,
 $$1\sigma=\tfrac12\chi_A+\tfrac{1}{\sqrt{2}}\chi_B+\tfrac12\chi_C,\quad 2\sigma=\tfrac1{\sqrt2}(\chi_A-\chi_C),\quad 3\sigma=\tfrac12\chi_A-\tfrac1{\sqrt2}\chi_B+\tfrac12\chi_C,$$
-with $E=\alpha+\sqrt2\beta,\ \alpha,\ \alpha-\sqrt2\beta$ (bottom to top; $\beta<0$, the same convention as the triangle's bonding level $\alpha+2\beta$ below) (the slide writes $\chi_A+\sqrt2\chi_B+\chi_C$ un-normalised). $1\sigma$ is **bonding between A–B and B–C**; $2\sigma$ has a node through B, so the central atom is not involved ("negligible interaction"): it is **non-bonding**; $3\sigma$ is antibonding between A–B and B–C.
+with $E=\alpha+\sqrt2\beta,\ \alpha,\ \alpha-\sqrt2\beta$ (bottom to top; $\beta<0$, the same convention as the triangle's bonding level $\alpha+2\beta$ below) (the slide writes $\chi_A+\sqrt2\chi_B+\chi_C$ un-normalised).
 
-**Triangular** (slide 41, right): $1\sigma$ becomes the totally symmetric $a$, bonding between **all three pairs**: $E=\alpha+2\beta$ (coefficients $\tfrac1{\sqrt3}(1,1,1)$). $2\sigma$ and $3\sigma$ **become degenerate** ($e$, $E=\alpha-\beta$): "$2\sigma$ = antibonding for A–C: **rise in E**; $3\sigma$ = antibonding between A–B and B–C but *bonding* for A–C: **decrease in E**".
+$1\sigma$ is **bonding between A–B and B–C**; $2\sigma$ has a node through B, so the central atom is not involved ("negligible interaction"): it is **non-bonding**; $3\sigma$ is antibonding between A–B and B–C.
+
+**Triangular** (slide 41, right): $1\sigma$ becomes the totally symmetric $a$, bonding between **all three pairs**: $E=\alpha+2\beta$ (coefficients $\tfrac1{\sqrt3}(1,1,1)$).
+
+$2\sigma$ and $3\sigma$ **become degenerate** ($e$, $E=\alpha-\beta$): "$2\sigma$ = antibonding for A–C: **rise in E**; $3\sigma$ = antibonding between A–B and B–C but *bonding* for A–C: **decrease in E**".
 
 ![[fig_ch03_h3.png]]
 *Figure CH3.1. $\mathrm H_3$. A: the linear MOs with the sign (blue +, orange −) and size of each coefficient: ½, √½, ½ for $1\sigma$, a node through the middle for $2\sigma$, the alternating pattern for $3\sigma$. B: the triangle: $a$ (all in phase, $E=\alpha+2\beta$) and the degenerate pair $e$ at $\alpha-\beta$. C: the electronic stabilisation (in units of $|\beta|$) for 2, 3 and 4 electrons: the triangle wins for $\mathrm{H_3^+}$ (4.0 against 2.83) and for $\mathrm H_3$ (3.0 against 2.83), but with 4 electrons the linear shape is better (2.83 against 2.0).*
@@ -101,7 +107,9 @@ This is the first example of the rule you will use all chapter: **the shape that
 <span class="scope-taught">taught</span> *slides 42–52 (used implicitly)* · <span class="scope-extra-beyond">extra · beyond</span> *the reduction formula*
 
 > [!definition] Definition
-> A **ligand-group orbital** is a combination of ligand orbitals that transforms as one irreducible representation of the molecule's point group. To find which LGOs a set of $n$ ligands provides: (1) count how many ligand orbitals are **unmoved** by each symmetry operation: that is the **character** $\chi_\Gamma(R)$ of the reducible representation $\Gamma$; (2) reduce it with
+> A **ligand-group orbital** is a combination of ligand orbitals that transforms as one irreducible representation of the molecule's point group.
+>
+> To find which LGOs a set of $n$ ligands provides: (1) count how many ligand orbitals are **unmoved** by each symmetry operation: that is the **character** $\chi_\Gamma(R)$ of the reducible representation $\Gamma$; (2) reduce it with
 > $$n_i=\frac1h\sum_R\chi_\Gamma(R)\,\chi_i(R),$$
 > $h$ = order of the group. (3) Each $n_i$ is the number of LGOs of symmetry $i$.
 
@@ -157,7 +165,9 @@ This is the first example of the rule you will use all chapter: **the shape that
 ## 6. $\mathrm{H_2O}$
 <span class="scope-taught">taught</span> *slides 46–52* (all image-only; the text below reads the pictures) · <span class="scope-extra-beyond">extra · beyond</span> *the PES assignment and the lone-pair story*
 
-**The set-up (slides 46–48).** Split the molecule into **oxygen** (one $2s$, three $2p$) and the **two hydrogens**; classify everything in $C_{2v}$ (slide 47's character table: rows $A_1$ (1,1,1,1), $A_2$ (1,1,−1,−1), $B_1$ (1,−1,1,−1), $B_2$ (1,−1,−1,1) over $E,C_2,\sigma_v(xz),\sigma_v'(yz)$). The O $2p_y$ is **$B_2$**, $2p_x$ **$B_1$**, $2p_z$ and $2s$ **$A_1$** (slide 47's coloured $p$-orbital rows); the two-hydrogen combinations are **$H_a+H_b$: $A_1$** and **$H_a-H_b$: $B_1$** (slide 48), the *LGOs*.
+**The set-up (slides 46–48).** Split the molecule into **oxygen** (one $2s$, three $2p$) and the **two hydrogens**; classify everything in $C_{2v}$ (slide 47's character table: rows $A_1$ (1,1,1,1), $A_2$ (1,1,−1,−1), $B_1$ (1,−1,1,−1), $B_2$ (1,−1,−1,1) over $E,C_2,\sigma_v(xz),\sigma_v'(yz)$).
+
+The O $2p_y$ is **$B_2$**, $2p_x$ **$B_1$**, $2p_z$ and $2s$ **$A_1$** (slide 47's coloured $p$-orbital rows); the two-hydrogen combinations are **$H_a+H_b$: $A_1$** and **$H_a-H_b$: $B_1$** (slide 48), the *LGOs*.
 
 - **The diagram (slides 49–52, built up step by step).** Slide 49 places the O orbitals (left: three $p$ levels and the $2s$ below, $A_1$) and the LGOs (right: $B_1$ above $A_1$).
 - Slide 50 mixes the three $A_1$ orbitals (O 2s, O $2p_z$, $H_a+H_b$): three MOs **$2A_1$ (lowest), $3A_1$, $4A_1$ (highest)**; slide 51 mixes the two $B_1$ orbitals (O $2p_x$ and $H_a-H_b$): **$1B_1$ (bonding), $2B_1$ (antibonding)**; the O $2p_y$ ($B_2$) has no partner and stays as the **non-bonding $1B_2$**.
@@ -238,7 +248,9 @@ This is the first example of the rule you will use all chapter: **the shape that
 > 10. 5 electrons: the extra electron beyond the 4 of $\mathrm{BeH_2}$ sits in the orbital that drops on bending; Walsh predicts bent, ≈131° for $\mathrm{BH_2}$ (observed ≈131°, recalled). Eight electrons: bent, 104.5°.
 
 > [!connection] Group theory used here
-> Point groups, characters, the reduction formula and symmetry labels are developed in [[GT10 Symmetry Representations and Characters]]; the groups themselves ($C_{2v}$, $C_{3v}\cong S_3$, $T_d\cong S_4$) in [[GT03 Cyclic and Abelian Groups and Direct Products]], [[GT05 Actions Conjugation and Sylow Theorems]], [[GT06 Permutation Groups]]. Full list: [[Where Groups Appear in the Vault]].
+> Point groups, characters, the reduction formula and symmetry labels are developed in [[GT10 Symmetry Representations and Characters]]; the groups themselves ($C_{2v}$, $C_{3v}\cong S_3$, $T_d\cong S_4$) in [[GT03 Cyclic and Abelian Groups and Direct Products]], [[GT05 Actions Conjugation and Sylow Theorems]], [[GT06 Permutation Groups]].
+>
+> Full list: [[Where Groups Appear in the Vault]].
 
 <!-- zettel:start (generated by scripts/sort_zettel.py; do not edit between the markers) -->
 ## Zettel notes

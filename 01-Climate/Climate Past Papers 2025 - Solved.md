@@ -58,7 +58,9 @@ tags: [subject/climate, type/practice, taught, extra/beyond, src/exam-paper, sta
 > (d) Region C (> 20 µm): **pure rotational transitions**. H₂O has a **permanent dipole**, so rotation alone couples to the field, and the many closely spaced rotational lines merge into a strong, continuous band.
 
 > [!solution]- Worked solution · Q3 (7) · Derive $\dfrac{d\mathbf V_I}{dt}=\dfrac{d\mathbf V_R}{dt}+2\boldsymbol\Omega\times\mathbf V_R-\Omega^2\mathbf r_\perp$ ([[CL12 Rotating Frames and the Coriolis Force]])
-> **Frames:** an inertial frame I fixed relative to the stars, and a frame R rotating with constant angular velocity $\boldsymbol\Omega$ (the Earth), sharing the origin at Earth's centre. For any vector $\mathbf A$, $\Big(\dfrac{d\mathbf A}{dt}\Big)_I=\Big(\dfrac{d\mathbf A}{dt}\Big)_R+\boldsymbol\Omega\times\mathbf A$: the rotating unit vectors change at $\boldsymbol\Omega\times\hat e$.
+> **Frames:** an inertial frame I fixed relative to the stars, and a frame R rotating with constant angular velocity $\boldsymbol\Omega$ (the Earth), sharing the origin at Earth's centre.
+>
+> For any vector $\mathbf A$, $\Big(\dfrac{d\mathbf A}{dt}\Big)_I=\Big(\dfrac{d\mathbf A}{dt}\Big)_R+\boldsymbol\Omega\times\mathbf A$: the rotating unit vectors change at $\boldsymbol\Omega\times\hat e$.
 > - Apply it to the position $\mathbf r$: $\mathbf V_I=\mathbf V_R+\boldsymbol\Omega\times\mathbf r$.
 > - Apply it to $\mathbf V_I$: $\dfrac{d\mathbf V_I}{dt}\Big|_I=\dfrac{d}{dt}\Big|_R(\mathbf V_R+\boldsymbol\Omega\times\mathbf r)+\boldsymbol\Omega\times(\mathbf V_R+\boldsymbol\Omega\times\mathbf r)=\dfrac{d\mathbf V_R}{dt}+2\boldsymbol\Omega\times\mathbf V_R+\boldsymbol\Omega\times(\boldsymbol\Omega\times\mathbf r)$ (Ω constant).
 > - Since $\boldsymbol\Omega\times(\boldsymbol\Omega\times\mathbf r)=-\Omega^2\mathbf r_\perp$ ($\mathbf r_\perp$ the component of $\mathbf r$ perpendicular to the axis), the result follows.

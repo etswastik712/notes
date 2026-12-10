@@ -77,7 +77,9 @@ Take six ligands each with one σ orbital pointing at the metal (NH₃, F⁻). T
 
 **The ligand SALCs.** Treat the six σ bonds as vectors; under the $O_h$ operations they give the reducible representation $\Gamma_\sigma=(6,0,0,2,2,0,0,0,4,2)$, which reduces to
 $$\Gamma_\sigma=a_{1g}+e_g+t_{1u}\qquad(\text{Huheey Fig. 11.18; reduction checked in } \texttt{ch11\_numbers.py}).$$
-Unnormalised (S&A, with $\sigma_1\dots\sigma_6$ on $+x,-x,+y,-y,+z,-z$ in Huheey's labelling): $a_{1g}\propto\sigma_1+\dots+\sigma_6$ (normalised $1/\sqrt6$); $t_{1u}\propto\sigma_1-\sigma_2$ (and the $y$, $z$ analogues, $1/\sqrt2$); $e_g\propto\sigma_1+\sigma_2-\sigma_3-\sigma_4$ ($d_{x^2-y^2}$, factor ½) and $2\sigma_5+2\sigma_6-\sigma_1-\sigma_2-\sigma_3-\sigma_4$ ($d_{z^2}$, $1/\sqrt{12}$). **There is no SALC of $t_{2g}$ symmetry**, so the $t_{2g}$ orbitals stay **nonbonding** and wholly on the metal (Huheey Fig. 11.17b: no single sign choice gives net overlap with $d_{xy}$).
+Unnormalised (S&A, with $\sigma_1\dots\sigma_6$ on $+x,-x,+y,-y,+z,-z$ in Huheey's labelling): $a_{1g}\propto\sigma_1+\dots+\sigma_6$ (normalised $1/\sqrt6$); $t_{1u}\propto\sigma_1-\sigma_2$ (and the $y$, $z$ analogues, $1/\sqrt2$); $e_g\propto\sigma_1+\sigma_2-\sigma_3-\sigma_4$ ($d_{x^2-y^2}$, factor ½) and $2\sigma_5+2\sigma_6-\sigma_1-\sigma_2-\sigma_3-\sigma_4$ ($d_{z^2}$, $1/\sqrt{12}$).
+
+**There is no SALC of $t_{2g}$ symmetry**, so the $t_{2g}$ orbitals stay **nonbonding** and wholly on the metal (Huheey Fig. 11.17b: no single sign choice gives net overlap with $d_{xy}$).
 
 - **The MO diagram** (Fig. CH11.1A): six bonding MOs ($a_{1g}$, $t_{1u}$, $e_g$), six antibonding ($a_{1g}^*$, $t_{1u}^*$, $e_g^*$), three nonbonding $t_{2g}$.
 - The ligand orbitals lie well below the metal d (NH₃, F⁻ are electronegative), so the **bonding MOs are mostly ligand** ($c_L^2>c_M^2$): the 12 ligand electrons stay mostly on the ligands, "just as the crystal-field theory presumes", but are **partly delocalised** onto the metal.
@@ -148,7 +150,9 @@ $$\text{π donor}\ <\ \text{weak π donor}\ <\ \text{no π effects}\ <\ \text{π
 - And a caution (S&A): "weak-field / strong-field" says nothing about the overall *strength* of the M–L bond.
 
 > [!example] 🔵 A two-level picture (extra · beyond)
-> Mix a metal $t_{2g}$ level at $E_d=-10$ eV with a ligand π level 4 eV below it (donor) or above it (acceptor), coupling 1 eV: the $t_{2g}$-based level moves **up by 0.24 eV** (donor) or **down by 0.24 eV** (acceptor); with $e_g^*$ untouched by π, $\Delta_O$ changes by $\mp0.24$ eV (second-order perturbation, $\beta^2/\Delta E$; `scripts/ch11_numbers.py`). The sign is set only by **which side** of the d level the ligand orbital lies.
+> Mix a metal $t_{2g}$ level at $E_d=-10$ eV with a ligand π level 4 eV below it (donor) or above it (acceptor), coupling 1 eV: the $t_{2g}$-based level moves **up by 0.24 eV** (donor) or **down by 0.24 eV** (acceptor); with $e_g^*$ untouched by π, $\Delta_O$ changes by $\mp0.24$ eV (second-order perturbation, $\beta^2/\Delta E$; `scripts/ch11_numbers.py`).
+>
+> The sign is set only by **which side** of the d level the ligand orbital lies.
 
 ## Map of this chapter
 > [!connection] How CH11 connects

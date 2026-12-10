@@ -51,7 +51,9 @@ flowchart LR
 ## 0. Conventions (read once)
 > [!key] The vault's convention for the Fourier transform
 > $$\tilde f(k)=\frac1{\sqrt{2\pi}}\int_{-\infty}^{\infty}f(x)\,e^{-ikx}\,\mathrm dx,\qquad f(x)=\frac1{\sqrt{2\pi}}\int_{-\infty}^{\infty}\tilde f(k)\,e^{ikx}\,\mathrm dk.$$
-> This is the **unitary** (symmetric) convention of the quantum notes ([[Fourier Transform and Wave Packets]]): the two directions look alike, and $\int\lvert f\rvert^2\mathrm dx=\int\lvert\tilde f\rvert^2\mathrm dk$ with no factors. For time signals write $t$ and $\omega$ in place of $x$ and $k$. **Books differ; here is the dictionary** (the single most common source of "off by $2\pi$" errors):
+> This is the **unitary** (symmetric) convention of the quantum notes ([[Fourier Transform and Wave Packets]]): the two directions look alike, and $\int\lvert f\rvert^2\mathrm dx=\int\lvert\tilde f\rvert^2\mathrm dk$ with no factors.
+>
+> For time signals write $t$ and $\omega$ in place of $x$ and $k$. **Books differ; here is the dictionary** (the single most common source of "off by $2\pi$" errors):
 > | Source of the convention | Forward transform | Inverse | Gaussian $e^{-\pi x^2}$ maps to |
 > |---|---|---|---|
 > | **vault / quantum (unitary, $k$)** | $\frac1{\sqrt{2\pi}}\int f e^{-ikx}\mathrm dx$ | $\frac1{\sqrt{2\pi}}\int\tilde fe^{ikx}\mathrm dk$ | $(2\pi)^{-1/2}e^{-k^2/4\pi}$ |
@@ -73,9 +75,15 @@ flowchart LR
 > - The reason it is useful and not just pretty is the next calculation.
 
 > [!derivation] Derivation · Exponentials are eigenfunctions of every linear time-invariant (LTI) operation
-> **Derivative.** $\dfrac{\mathrm d}{\mathrm dt}e^{st}=s\,e^{st}$: the function comes back multiplied by a number. **Shift.** $e^{s(t-a)}=e^{-sa}e^{st}$. **Any LTI system** (one whose output for a time-shifted input is the same output shifted, e.g. a spring–damper, a river reach, an electric filter): let $L$ commute with shifts $T_a[f](t)=f(t-a)$ and suppose $L[e^{st}]=g(t)$. Then
+> **Derivative.** $\dfrac{\mathrm d}{\mathrm dt}e^{st}=s\,e^{st}$: the function comes back multiplied by a number. **Shift.** $e^{s(t-a)}=e^{-sa}e^{st}$.
+>
+> **Any LTI system** (one whose output for a time-shifted input is the same output shifted, e.g. a spring–damper, a river reach, an electric filter): let $L$ commute with shifts $T_a[f](t)=f(t-a)$ and suppose $L[e^{st}]=g(t)$. Then
 > $$L[e^{s(t-a)}]=e^{-sa}L[e^{st}]\ \text{and also}\ =T_aL[e^{st}]=g(t-a)\ \Longrightarrow\ g(t-a)=e^{-sa}g(t)\ \text{for all }a.$$
-> Setting $t=0$: $g(-a)=e^{-sa}g(0)$, so $g(t)=g(0)\,e^{st}$. Hence $L[e^{st}]=H(s)\,e^{st}$ with $H(s)=g(0)$: **an exponential in gives the same exponential out, times a complex number $H(s)$** (the *transfer function*). If the input is a sum of exponentials, the output is the same sum with each term multiplied by its own $H$: the problem has been **diagonalised**, exactly as one diagonalises a symmetric matrix by its eigenvectors. The transforms are the machinery that (a) writes any reasonable input as such a sum or integral and (b) sums the output back.
+> Setting $t=0$: $g(-a)=e^{-sa}g(0)$, so $g(t)=g(0)\,e^{st}$. Hence $L[e^{st}]=H(s)\,e^{st}$ with $H(s)=g(0)$: **an exponential in gives the same exponential out, times a complex number $H(s)$** (the *transfer function*).
+>
+> If the input is a sum of exponentials, the output is the same sum with each term multiplied by its own $H$: the problem has been **diagonalised**, exactly as one diagonalises a symmetric matrix by its eigenvectors.
+>
+> The transforms are the machinery that (a) writes any reasonable input as such a sum or integral and (b) sums the output back.
 > *Fourier:* $s=ik$ or $s=i\omega$ (pure oscillations); *Laplace:* general complex $s$ (oscillation **and** growth/decay).
 
 > [!example] What "diagonalise" buys you
@@ -106,7 +114,9 @@ flowchart LR
 > **Symmetry shortcuts:** even $f$ has only cosines ($b_n=0$), odd $f$ only sines ($a_n=0$).
 
 > [!intuition] Vectors in a very long list
-> A periodic function is a vector with one component per point; the exponentials $e^{inx}$ are an **orthonormal basis** (with the inner product $\langle f,g\rangle=\frac1{2\pi}\int\bar fg$), and $c_n=\langle e^{inx},f\rangle$ is the component along the $n$-th basis vector, exactly as $v_i=\mathbf e_i\cdot\mathbf v$ in $\mathbb R^3$. All the formulae of Dirac notation ([[Dirac Algebra]]) apply: $c_n=\langle n|f\rangle$, completeness $\sum_n|n\rangle\langle n|=1$.
+> A periodic function is a vector with one component per point; the exponentials $e^{inx}$ are an **orthonormal basis** (with the inner product $\langle f,g\rangle=\frac1{2\pi}\int\bar fg$), and $c_n=\langle e^{inx},f\rangle$ is the component along the $n$-th basis vector, exactly as $v_i=\mathbf e_i\cdot\mathbf v$ in $\mathbb R^3$.
+>
+> All the formulae of Dirac notation ([[Dirac Algebra]]) apply: $c_n=\langle n|f\rangle$, completeness $\sum_n|n\rangle\langle n|=1$.
 
 ### 2.2 Three examples (all coefficients checked numerically)
 > [!example] Square wave $f=\operatorname{sgn}(\sin x)$ on $(-\pi,\pi)$
@@ -130,7 +140,13 @@ flowchart LR
 > &=\frac{a_0^2}4+\frac12\sum_{n\ge1}(a_n^2+b_n^2).
 > \end{aligned}
 > $$
-> **Check (square wave):** left side $=1$; right side $\tfrac12\sum_{\text{odd }n}16/\pi^2n^2=\tfrac8{\pi^2}\cdot\tfrac{\pi^2}8=1$ ✓ (numerically $0.9999980$ with $10^5$ terms), which *proves* $\sum_{\text{odd}}1/n^2=\pi^2/8$. **Basel problem:** for the sawtooth, $\frac1{2\pi}\int x^2\,\mathrm dx=\pi^2/3=\tfrac12\sum b_n^2=2\sum1/n^2$, so $\displaystyle\sum_{n=1}^\infty\frac1{n^2}=\frac{\pi^2}6$ (computed: $1.644932$ with $4\times10^5$ terms; $\zeta(2)=1.644934$).
+> **Check (square wave):** left side $=1$; right side $\tfrac12\sum_{\text{odd }n}16/\pi^2n^2=\tfrac8{\pi^2}\cdot\tfrac{\pi^2}8=1$ ✓ (numerically $0.9999980$ with $10^5$ terms), which *proves* $\sum_{\text{odd}}1/n^2=\pi^2/8$. **Basel problem:** for the sawtooth,
+>
+> $$
+> \frac1{2\pi}\int x^2\,\mathrm dx=\pi^2/3=\tfrac12\sum b_n^2=2\sum1/n^2,
+> $$
+>
+> so $\displaystyle\sum_{n=1}^\infty\frac1{n^2}=\frac{\pi^2}6$ (computed: $1.644932$ with $4\times10^5$ terms; $\zeta(2)=1.644934$).
 
 ### 2.4 Convergence: what the series actually does
 > [!key] Three levels of convergence (stated; Dirichlet, Fejér, Carleson)
@@ -241,7 +257,9 @@ flowchart LR
 
 > [!derivation] Derivation · Convolution theorem
 > $$\widetilde{(f*g)}(k)=\frac1{\sqrt{2\pi}}\iint f(y)g(x-y)e^{-ikx}\,\mathrm dy\,\mathrm dx=\frac1{\sqrt{2\pi}}\int f(y)e^{-iky}\Big[\int g(u)e^{-iku}\mathrm du\Big]\mathrm dy=\sqrt{2\pi}\,\tilde f(k)\tilde g(k)\ \ (u=x-y).$$
-> **Why it matters:** a *response to a distributed input* $y=h*u$ (superposition of shifted impulse responses) becomes, in frequency space, a plain **product** $\tilde y=\sqrt{2\pi}\,\tilde h\tilde u$: the transfer function of §1. And *averaging, smoothing and blurring are convolutions*, so each acts on the spectrum as a multiplication.
+> **Why it matters:** a *response to a distributed input* $y=h*u$ (superposition of shifted impulse responses) becomes, in frequency space, a plain **product** $\tilde y=\sqrt{2\pi}\,\tilde h\tilde u$: the transfer function of §1.
+>
+> And *averaging, smoothing and blurring are convolutions*, so each acts on the spectrum as a multiplication.
 
 > [!example] A triangle is a rectangle convolved with itself
 > - The density of $X_1+X_2$ for independent uniforms on $(0,1)$ is the convolution of two rectangles: a triangle with peak $1$ (checked numerically, `max = 1.000`).
@@ -251,7 +269,16 @@ flowchart LR
 
 ### 3.5 The uncertainty principle, proved
 > [!derivation] Derivation · $\Delta x\,\Delta k\ge\tfrac12$ for any function
-> **1.** Let $f$ be normalised, $\int\lvert f\rvert^2=1$, centred so that $\langle x\rangle=\langle k\rangle=0$. Define $\Delta x^2=\int x^2\lvert f\rvert^2\mathrm dx$ and $\Delta k^2=\int k^2\lvert\tilde f\rvert^2\mathrm dk=\int\lvert f'\rvert^2\mathrm dx$ (the last equality is Plancherel applied to the derivative rule $\widetilde{f'}=ik\tilde f$). Cauchy–Schwarz gives
+> **1.** Let $f$ be normalised, $\int\lvert f\rvert^2=1$, centred so that
+>
+> $$
+> \begin{aligned}
+> \langle x\rangle&=\langle k\rangle\\
+> &=0
+> \end{aligned}.
+> $$
+>
+> Define $\Delta x^2=\int x^2\lvert f\rvert^2\mathrm dx$ and $\Delta k^2=\int k^2\lvert\tilde f\rvert^2\mathrm dk=\int\lvert f'\rvert^2\mathrm dx$ (the last equality is Plancherel applied to the derivative rule $\widetilde{f'}=ik\tilde f$). Cauchy–Schwarz gives
 > $$\Big|\int xf\,\bar f'\,\mathrm dx\Big|^2\le\int x^2\lvert f\rvert^2\int\lvert f'\rvert^2=\Delta x^2\,\Delta k^2.$$
 > Now $\operatorname{Re}\int xf\bar f'\mathrm dx=\tfrac12\int x\,(\lvert f\rvert^2)'\,\mathrm dx=-\tfrac12\int\lvert f\rvert^2\mathrm dx=-\tfrac12$ (integrate by parts; boundary terms vanish).
 >
@@ -270,7 +297,11 @@ flowchart LR
 
 ## 4. Distributions: $\delta$, the comb, and Poisson summation
 > [!key] Why we need them
-> Plane waves and delta spikes are not square-integrable, yet they are the most useful objects of all. A **tempered distribution** is a linear functional on smooth rapidly-decaying test functions $\varphi$; $\delta$ is $\varphi\mapsto\varphi(0)$ (sifting property), and derivatives, transforms and products with smooth functions are defined by moving the operation onto $\varphi$. The Fourier transform extends to all of them, which is what gives
+> Plane waves and delta spikes are not square-integrable, yet they are the most useful objects of all.
+>
+> A **tempered distribution** is a linear functional on smooth rapidly-decaying test functions $\varphi$; $\delta$ is $\varphi\mapsto\varphi(0)$ (sifting property), and derivatives, transforms and products with smooth functions are defined by moving the operation onto $\varphi$.
+>
+> The Fourier transform extends to all of them, which is what gives
 > $$\int_{-\infty}^{\infty}e^{ikx}\,\mathrm dk=2\pi\,\delta(x)\qquad(\text{completeness of plane waves}).$$
 > See [[Delta-Function Normalisation]] for how this is used in quantum mechanics.
 
@@ -312,7 +343,9 @@ flowchart LR
 > - The numerical FFT of the samples has its peak at **1.0 Hz** (checked). *Wagon wheels look like they turn backwards in films for the same reason.*
 
 > [!example] A DEM is a sampled landscape
-> A grid of spacing $\Delta=30$ m has a Nyquist wavelength of $2\Delta=60$ m. A real ridge–valley pattern of wavelength $40$ m is aliased: $1/\lambda_a=1/30-1/40=1/120$, i.e. it appears as a spurious **$120$ m** undulation (computed). This is the Fourier explanation of why slope and curvature from a coarse DEM are wrong ([[LS03 Digital Elevation Models and Terrain Analysis]]: the $\operatorname{sinc}(k\Delta)$ attenuation of finite differences is the transfer function of the stencil) and why a DEM should be low-pass filtered *before* subsampling, never after.
+> A grid of spacing $\Delta=30$ m has a Nyquist wavelength of $2\Delta=60$ m. A real ridge–valley pattern of wavelength $40$ m is aliased: $1/\lambda_a=1/30-1/40=1/120$, i.e. it appears as a spurious **$120$ m** undulation (computed).
+>
+> This is the Fourier explanation of why slope and curvature from a coarse DEM are wrong ([[LS03 Digital Elevation Models and Terrain Analysis]]: the $\operatorname{sinc}(k\Delta)$ attenuation of finite differences is the transfer function of the stencil) and why a DEM should be low-pass filtered *before* subsampling, never after.
 
 ![[fig_ft04_aliasing.png]]
 *Figure F4. Left: the 9 Hz wave (grey), its samples at 10 Hz (blue) and the 1 Hz alias through them (orange). Right: the folding map from true to apparent frequency.*
@@ -347,9 +380,13 @@ flowchart LR
 
 ### 5.5 The DFT as the character table of $\mathbb Z_N$: a bridge to group theory
 > [!derivation] Derivation · Why exponentials are *the* basis for translation-invariant problems
-> **1.** The cyclic group $\mathbb Z_N$ (translations of $N$ points on a ring) has $N$ **one-dimensional irreducible representations** $\chi_m(n)=\omega^{mn}$ (as many irreps as conjugacy classes: all $N$ elements are their own classes, [[GT10 Symmetry Representations and Characters]]). Their characters form the **character table of $\mathbb Z_N$, which is exactly the DFT matrix $F$**; the orthogonality relations of that chapter are $FF^\dagger=N\mathbf 1$ (rows) and $F^\dagger F=N\mathbf 1$ (columns).
+> **1.** The cyclic group $\mathbb Z_N$ (translations of $N$ points on a ring) has $N$ **one-dimensional irreducible representations** $\chi_m(n)=\omega^{mn}$ (as many irreps as conjugacy classes: all $N$ elements are their own classes, [[GT10 Symmetry Representations and Characters]]).
 >
-> **2.** The same pattern holds for the other translation groups: $\mathbb R\leftrightarrow$ Fourier transform (characters $e^{ikx}$), the circle $S^1=\mathbb R/2\pi\mathbb Z\leftrightarrow$ Fourier series (characters $e^{inx}$), $\mathbb Z\leftrightarrow$ discrete-time transform. **Convolution theorem = the group algebra:** convolving functions on the group is multiplying them in the character basis, which is why any *translation-invariant* (LTI) operation is diagonal in this basis (§1).
+> Their characters form the **character table of $\mathbb Z_N$, which is exactly the DFT matrix $F$**; the orthogonality relations of that chapter are $FF^\dagger=N\mathbf 1$ (rows) and $F^\dagger F=N\mathbf 1$ (columns).
+>
+> **2.** The same pattern holds for the other translation groups: $\mathbb R\leftrightarrow$ Fourier transform (characters $e^{ikx}$), the circle $S^1=\mathbb R/2\pi\mathbb Z\leftrightarrow$ Fourier series (characters $e^{inx}$), $\mathbb Z\leftrightarrow$ discrete-time transform.
+>
+> **Convolution theorem = the group algebra:** convolving functions on the group is multiplying them in the character basis, which is why any *translation-invariant* (LTI) operation is diagonal in this basis (§1).
 >
 > **3.** For **non-Abelian** groups the characters no longer suffice and one uses matrix representations (non-commutative harmonic analysis; spherical harmonics $Y_\ell^m$ are the Fourier basis of the sphere and each degree $\ell$ is one irrep of $SO(3)$, [[LS05 Shape of Planets]]).
 
@@ -373,7 +410,11 @@ flowchart LR
 
 ### 6.2 Waves and dispersion
 > [!derivation] Derivation · Phase and group velocity
-> For $\partial_t^2u=c^2\partial_x^2u$: $\omega^2=c^2k^2$, so every mode $e^{i(kx\mp\omega t)}$ moves at $c$ with no change of shape (**non-dispersive**: sound, light in vacuum). When $\omega(k)$ is not linear the modes drift apart: a packet $\int A(k)e^{i(kx-\omega(k)t)}\mathrm dk$ concentrated near $k_0$ has, by expanding $\omega\approx\omega_0+v_g(k-k_0)$ (stationary-phase argument), an envelope moving at the **group velocity** $v_g=\mathrm d\omega/\mathrm dk$ while the crests move at the **phase velocity** $v_p=\omega/k$. The quadratic term $\tfrac12\omega''(k-k_0)^2$ makes the envelope **spread**.
+> For $\partial_t^2u=c^2\partial_x^2u$: $\omega^2=c^2k^2$, so every mode $e^{i(kx\mp\omega t)}$ moves at $c$ with no change of shape (**non-dispersive**: sound, light in vacuum).
+>
+> When $\omega(k)$ is not linear the modes drift apart: a packet $\int A(k)e^{i(kx-\omega(k)t)}\mathrm dk$ concentrated near $k_0$ has, by expanding $\omega\approx\omega_0+v_g(k-k_0)$ (stationary-phase argument), an envelope moving at the **group velocity** $v_g=\mathrm d\omega/\mathrm dk$ while the crests move at the **phase velocity** $v_p=\omega/k$.
+>
+> The quadratic term $\tfrac12\omega''(k-k_0)^2$ makes the envelope **spread**.
 > | System | $\omega(k)$ | $v_p$ | $v_g$ | Consequence |
 > |---|---|---|---|---|
 > | sound, light in vacuum | $ck$ | $c$ | $c$ | shape preserved |
@@ -389,8 +430,12 @@ flowchart LR
 > [!example] Lithospheric flexure is a low-pass filter ([[LS10 Folds Flexure and Mountain Building]], [[LS07 Isostasy]])
 > A thin elastic plate of flexural rigidity $D_f$ over a fluid mantle obeys $D_f\,w''''+\Delta\rho\,g\,w=q(x)$. Transform: $(D_fk^4+\Delta\rho g)\tilde w=\tilde q$, so the deflection per unit load is the **filter**
 > $$\frac{\tilde w}{\tilde q}=\frac1{\Delta\rho g}\cdot\frac1{1+D_fk^4/\Delta\rho g}.$$
-> The factor $1/(1+(k/k_c)^4)$ is the **degree of compensation** (the fraction of the Airy-isostasy response): loads of wavelength $\gg2\pi/k_c$ are fully compensated (floating), loads much shorter are **carried by the plate's strength** (response $\propto k^{-4}$). With $D_f=10^{23}$ N m and $\Delta\rho g=3.24\times10^4\ \mathrm{N\,m^{-3}}$: $k_c=(\Delta\rho g/D_f)^{1/4}=2.39\times10^{-5}\ \mathrm{m^{-1}}$, half-compensation at $\lambda=2\pi/k_c=\mathbf{263}$ km; responses: $50$ km: $0.001$; $100$ km: $0.02$; $200$ km: $0.25$; $470$ km: $0.91$; $1000$ km: $0.995$ (computed). (T&S's Figure 3–27, "degree of compensation versus nondimensional wavelength", is this curve.)
-> **Potential-field continuation.** Laplace's equation $\nabla^2\phi=0$ in the half-space $z>0$ gives modes $e^{ikx}e^{-\lvert k\rvert z}$: a gravity anomaly of wavelength $\lambda$ measured at height $z$ above its source is multiplied by $e^{-2\pi z/\lambda}$ (**upward continuation**). A $10$ km-wavelength anomaly from a source $2$ km below survives at $0.28$ of its amplitude, from $5$ km at $0.04$; a $1$ km anomaly from $2$ km depth is $\approx0$: *short-wavelength gravity comes from shallow sources*, the Fourier basis of the geoid and gravity interpretation in [[LS05 Shape of Planets]].
+> The factor $1/(1+(k/k_c)^4)$ is the **degree of compensation** (the fraction of the Airy-isostasy response): loads of wavelength $\gg2\pi/k_c$ are fully compensated (floating), loads much shorter are **carried by the plate's strength** (response $\propto k^{-4}$).
+>
+> With $D_f=10^{23}$ N m and $\Delta\rho g=3.24\times10^4\ \mathrm{N\,m^{-3}}$: $k_c=(\Delta\rho g/D_f)^{1/4}=2.39\times10^{-5}\ \mathrm{m^{-1}}$, half-compensation at $\lambda=2\pi/k_c=\mathbf{263}$ km; responses: $50$ km: $0.001$; $100$ km: $0.02$; $200$ km: $0.25$; $470$ km: $0.91$; $1000$ km: $0.995$ (computed). (T&S's Figure 3–27, "degree of compensation versus nondimensional wavelength", is this curve.)
+> **Potential-field continuation.** Laplace's equation $\nabla^2\phi=0$ in the half-space $z>0$ gives modes $e^{ikx}e^{-\lvert k\rvert z}$: a gravity anomaly of wavelength $\lambda$ measured at height $z$ above its source is multiplied by $e^{-2\pi z/\lambda}$ (**upward continuation**).
+>
+> A $10$ km-wavelength anomaly from a source $2$ km below survives at $0.28$ of its amplitude, from $5$ km at $0.04$; a $1$ km anomaly from $2$ km depth is $\approx0$: *short-wavelength gravity comes from shallow sources*, the Fourier basis of the geoid and gravity interpretation in [[LS05 Shape of Planets]].
 
 ## 7. The Laplace transform
 ### 7.1 Definition and why it is needed
@@ -407,7 +452,14 @@ flowchart LR
 
 ### 7.2 Table of pairs (all verified by symbolic computation)
 > [!derivation] Derivation · Derivations of the basics
-> $\mathcal L\{1\}=\int_0^\infty e^{-st}\mathrm dt=\frac1s$. $\ \mathcal L\{e^{-at}\}=\frac1{s+a}$ ($\operatorname{Re}s>-a$). $\ \mathcal L\{t^n\}=\frac{n!}{s^{n+1}}$ (substitute $u=st$, Gamma function). $\ \mathcal L\{\sin\omega t\}$, $\mathcal L\{\cos\omega t\}$ follow from Euler's formula and $e^{-at}$ with $a=\mp i\omega$.
+> $$
+> \begin{aligned}
+> \mathcal L\{1\}&=\int_0^\infty e^{-st}\mathrm dt\\
+> &=\frac1s
+> \end{aligned}.
+> $$
+>
+> $\ \mathcal L\{e^{-at}\}=\frac1{s+a}$ ($\operatorname{Re}s>-a$). $\ \mathcal L\{t^n\}=\frac{n!}{s^{n+1}}$ (substitute $u=st$, Gamma function). $\ \mathcal L\{\sin\omega t\}$, $\mathcal L\{\cos\omega t\}$ follow from Euler's formula and $e^{-at}$ with $a=\mp i\omega$.
 > | $f(t)$ ($t\ge0$) | $F(s)$ | Region |
 > |---|---|---|
 > | $1$ (step $\theta(t)$) | $1/s$ | $\operatorname{Re}s>0$ |
@@ -440,8 +492,16 @@ flowchart LR
 
 ### 7.4 Inversion
 > [!derivation] Derivation · Partial fractions, and the Bromwich integral
-> **In practice**: $F(s)$ is a ratio of polynomials; factor the denominator and write $F=\sum\frac{A_j}{s-s_j}$ (poles $s_j$; for a double pole add $B/(s-s_j)^2$ and so on), then each term is a table entry: $A_je^{s_jt}$. *Heaviside cover-up:* $A_j=\lim_{s\to s_j}(s-s_j)F(s)$. **Complex-conjugate poles** $s=-a\pm i\omega$ combine into $e^{-at}\times(\text{sinusoid})$.
-> **In general** (when partial fractions are unavailable): the **Bromwich integral** $f(t)=\frac1{2\pi i}\int_{c-i\infty}^{c+i\infty}F(s)e^{st}\mathrm ds$ along a vertical line to the right of all singularities, evaluated by closing the contour and summing **residues**: $f(t)=\sum_j\operatorname{Res}_{s_j}[F(s)e^{st}]$. **Check:** for $F=1/(s^2+s+1)$ (poles $-\tfrac12\pm i\tfrac{\sqrt3}2$) the residue sum is $\tfrac2{\sqrt3}e^{-t/2}\sin\tfrac{\sqrt3}2t$; numerical Talbot inversion at $t=2$ gives $0.419\,279\,63$ and the closed form $0.419\,279\,63$ ✓.
+> **In practice**: $F(s)$ is a ratio of polynomials; factor the denominator and write $F=\sum\frac{A_j}{s-s_j}$ (poles $s_j$; for a double pole add $B/(s-s_j)^2$ and so on), then each term is a table entry: $A_je^{s_jt}$.
+>
+> *Heaviside cover-up:* $A_j=\lim_{s\to s_j}(s-s_j)F(s)$. **Complex-conjugate poles** $s=-a\pm i\omega$ combine into $e^{-at}\times(\text{sinusoid})$.
+> **In general** (when partial fractions are unavailable): the **Bromwich integral** $f(t)=\frac1{2\pi i}\int_{c-i\infty}^{c+i\infty}F(s)e^{st}\mathrm ds$ along a vertical line to the right of all singularities, evaluated by closing the contour and summing **residues**:
+>
+> $$
+> f(t)=\sum_j\operatorname{Res}_{s_j}[F(s)e^{st}].
+> $$
+>
+> **Check:** for $F=1/(s^2+s+1)$ (poles $-\tfrac12\pm i\tfrac{\sqrt3}2$) the residue sum is $\tfrac2{\sqrt3}e^{-t/2}\sin\tfrac{\sqrt3}2t$; numerical Talbot inversion at $t=2$ gives $0.419\,279\,63$ and the closed form $0.419\,279\,63$ ✓.
 > *Uniqueness:* if two functions have the same transform they are equal (except on a set of measure zero).
 
 ### 7.5 Solving ODEs: three worked examples from this vault
@@ -465,11 +525,21 @@ flowchart LR
 
 ### 7.6 Transfer functions, poles and stability
 > [!derivation] Derivation · Everything about a linear system is in its poles
-> For a linear time-invariant system with input $u$ and output $y$ (zero initial state), $Y(s)=H(s)U(s)$ where $H(s)=\mathcal L\{h\}$ and $h$ is the **impulse response** (the output for $u=\delta$). In the time domain $y=h*u$: *the output is the superposition of impulse responses* (Duhamel/Green; §7.7). If $H=\dfrac{N(s)}{D(s)}$, the **poles** are the roots of $D(s)$, and the impulse response is a sum of modes $e^{s_jt}$: 
+> For a linear time-invariant system with input $u$ and output $y$ (zero initial state), $Y(s)=H(s)U(s)$ where $H(s)=\mathcal L\{h\}$ and $h$ is the **impulse response** (the output for $u=\delta$).
+>
+> In the time domain $y=h*u$: *the output is the superposition of impulse responses* (Duhamel/Green; §7.7).
+>
+> If $H=\dfrac{N(s)}{D(s)}$, the **poles** are the roots of $D(s)$, and the impulse response is a sum of modes $e^{s_jt}$:
 > - $\operatorname{Re}s_j<0$ for all $j$: **stable** (all modes decay), with relaxation time $1/\lvert\operatorname{Re}s_j\rvert$ and oscillation frequency $\operatorname{Im}s_j$;
 > - any $\operatorname{Re}s_j>0$: **unstable** (a mode grows);
 > - $\operatorname{Re}s_j=0$: marginal (oscillation without decay; a pole at 0 is a conserved quantity or a free integrator).
-> **Link to linear stability of nonlinear systems** ([[Fixed Points and Linear Stability]], [[Linearisation and Sensitivity]], [[Phase Plane and Isoclines]]): linearise $\dot{\mathbf x}=\mathbf f(\mathbf x)$ about a fixed point to get $\dot{\boldsymbol\xi}=J\boldsymbol\xi$; the Laplace transform gives $(s-J)\tilde{\boldsymbol\xi}=\boldsymbol\xi_0$, so **the poles are the eigenvalues of the Jacobian $J$**. A node, spiral or saddle in the phase plane is a pole pair in the $s$-plane (spiral = complex pair; saddle = poles of opposite sign).
+> **Link to linear stability of nonlinear systems** ([[Fixed Points and Linear Stability]], [[Linearisation and Sensitivity]], [[Phase Plane and Isoclines]]): linearise $\dot{\mathbf x}=\mathbf f(\mathbf x)$ about a fixed point to get $\dot{\boldsymbol\xi}=J\boldsymbol\xi$; the Laplace transform gives
+>
+> $$
+> (s-J)\tilde{\boldsymbol\xi}=\boldsymbol\xi_0,
+> $$
+>
+> so **the poles are the eigenvalues of the Jacobian $J$**. A node, spiral or saddle in the phase plane is a pole pair in the $s$-plane (spiral = complex pair; saddle = poles of opposite sign).
 
 ![[fig_ft07_laplace.png]]
 *Figure F8. Left: poles of $1/(s^2+2\zeta s+1)$ for three damping ratios (all in the left half-plane = stable). Middle: the corresponding step responses with the predicted overshoot. Right: frequency responses $\lvert H(i\omega)\rvert$: the first-order relaxation filter of LS01 and the second-order oscillator with a resonant peak for small $\zeta$.*
@@ -500,8 +570,24 @@ flowchart LR
 
 ## 9. Link to probability: characteristic functions and the CLT
 > [!derivation] Derivation · The characteristic function is a Fourier transform; the MGF is a Laplace transform
-> For a random variable $X$ with density $f$: the **characteristic function** $\varphi_X(t)=E[e^{itX}]=\int f(x)e^{itx}\mathrm dx$ is (up to $\sqrt{2\pi}$ and the sign convention) the Fourier transform of the density, and it **always exists**; the **moment-generating function** $M_X(t)=E[e^{tX}]$ is the (two-sided) Laplace transform at $s=-t$ and may not exist ([[Moment Generating Function]]). *Check:* for the exponential density $\lambda e^{-\lambda x}$, $\mathcal L(s)=\lambda/(\lambda+s)$ and $M(t)=\lambda/(\lambda-t)$ ✓ (numerical integral $0.60606=2/3.3$). Properties inherited from §3.4: $\varphi_{X+Y}=\varphi_X\varphi_Y$ **for independent $X,Y$ (convolution theorem)**; $\varphi_{aX+b}(t)=e^{ibt}\varphi_X(at)$; moments are derivatives at $0$ ($E[X^n]=i^{-n}\varphi^{(n)}(0)$); a density is recovered by the inversion formula; the Gaussian is its own transform up to scale, so **a sum of independent normals is normal** ([[Normal Distribution]]).
-> - **The central limit theorem in three lines.** Let $X_i$ be i.i.d. with mean 0 and variance 1; then $\varphi_{S_n/\sqrt n}(t)=\big[\varphi(t/\sqrt n)\big]^n$ and, by Taylor, $\varphi(u)=1-\tfrac12u^2+o(u^2)$, so $\big[1-\tfrac{t^2}{2n}+o(1/n)\big]^n\to e^{-t^2/2}$, which is the characteristic function of the standard normal ([[Central Limit Theorem]]).
+> For a random variable $X$ with density $f$: the **characteristic function** $\varphi_X(t)=E[e^{itX}]=\int f(x)e^{itx}\mathrm dx$ is (up to $\sqrt{2\pi}$ and the sign convention) the Fourier transform of the density, and it **always exists**; the **moment-generating function** $M_X(t)=E[e^{tX}]$ is the (two-sided) Laplace transform at $s=-t$ and may not exist ([[Moment Generating Function]]).
+>
+> *Check:* for the exponential density $\lambda e^{-\lambda x}$, $\mathcal L(s)=\lambda/(\lambda+s)$ and $M(t)=\lambda/(\lambda-t)$ ✓ (numerical integral $0.60606=2/3.3$).
+>
+> Properties inherited from §3.4: $\varphi_{X+Y}=\varphi_X\varphi_Y$ **for independent $X,Y$ (convolution theorem)**;
+>
+> $$
+> \varphi_{aX+b}(t)=e^{ibt}\varphi_X(at);
+> $$
+>
+> moments are derivatives at $0$ ($E[X^n]=i^{-n}\varphi^{(n)}(0)$); a density is recovered by the inversion formula; the Gaussian is its own transform up to scale, so **a sum of independent normals is normal** ([[Normal Distribution]]).
+> - **The central limit theorem in three lines.** Let $X_i$ be i.i.d. with mean 0 and variance 1; then $\varphi_{S_n/\sqrt n}(t)=\big[\varphi(t/\sqrt n)\big]^n$ and, by Taylor,
+>
+>   $$
+>   \varphi(u)=1-\tfrac12u^2+o(u^2),
+>   $$
+>
+>   so $\big[1-\tfrac{t^2}{2n}+o(1/n)\big]^n\to e^{-t^2/2}$, which is the characteristic function of the standard normal ([[Central Limit Theorem]]).
 > - **Numerical check:** $X$ uniform with variance 1 has $\varphi(u)=\mathrm{sinc}(\sqrt3u)$; for $n=10$, $t=1$: $\varphi(t/\sqrt{10})^{10}=0.60345$ against $e^{-1/2}=0.60653$ (0.5 % apart after only ten terms).
 > - *Why Cauchy variables do not obey it:* $\varphi(t)=e^{-\lvert t\rvert}$ is not smooth at 0, so there is no second-moment Taylor term; the sum of $n$ Cauchys scaled by $1/n$ is again Cauchy.
 
@@ -591,7 +677,9 @@ flowchart LR
 
 ## Map of this chapter
 > [!connection] How this chapter connects
-> **Builds on:** [[Dirac Delta Function]], [[Gaussian Integral]], [[Dirac Algebra]] (orthonormal bases, completeness), [[Relaxation Time]]. **Used by:** every subject in the table of §10. **Next in the vault:** the group-theory chapters ([[GT10 Symmetry Representations and Characters]]) generalise the "characters diagonalise translations" idea to non-Abelian groups; [[Fixed Points and Linear Stability]] and [[Bistability and Tipping Points]] use the pole picture of §7.6.
+> **Builds on:** [[Dirac Delta Function]], [[Gaussian Integral]], [[Dirac Algebra]] (orthonormal bases, completeness), [[Relaxation Time]]. **Used by:** every subject in the table of §10.
+>
+> **Next in the vault:** the group-theory chapters ([[GT10 Symmetry Representations and Characters]]) generalise the "characters diagonalise translations" idea to non-Abelian groups; [[Fixed Points and Linear Stability]] and [[Bistability and Tipping Points]] use the pole picture of §7.6.
 > **Concept notes:** [[Fourier Series]] · [[Fourier Transform]] · [[Gibbs Phenomenon]] · [[Convolution]] · [[Convolution Theorem]] · [[Uncertainty Principle (Fourier)]] · [[Dirac Comb and Poisson Summation]] · [[Sampling Theorem]] · [[Aliasing]] · [[Discrete Fourier Transform]] · [[Fast Fourier Transform]] · [[Spectral Leakage and Windows]] · [[Dispersion Relation]] · [[Phase and Group Velocity]] · [[Laplace Transform]] · [[Transfer Function]] · [[Poles and Stability]] · [[Impulse Response and Green's Function]] · [[Final and Initial Value Theorems]] · [[Characteristic Function]] · [[Critical Slowing Down]]
 
 ## Provenance

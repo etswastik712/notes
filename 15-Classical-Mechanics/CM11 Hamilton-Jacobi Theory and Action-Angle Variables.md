@@ -226,7 +226,9 @@ $$\dot I=0,\qquad\dot w=\frac{dE(I)}{dI}=\omega(I)\ \Longrightarrow\ w=\omega(I)
 - If $\lambda$ depends on time, the same formulae (50.2)-(50.3) define the transformation with $S_0$ evaluated as if $\lambda$ were fixed and then replaced by $\lambda(t)$; $S_0$ now depends explicitly on $t$, and (50.8) $H'=E(I;\lambda)+\partial S_0/\partial t=E(I;\lambda)+\dfrac{\partial S_0}{\partial\lambda}\dot\lambda$.
 
 > [!example] Worked example 4: the oscillator in action-angle form (🔵) and the pendulum (🔵 numerics)
-> **Oscillator.** $S_0(q,I)=\int\sqrt{2m\omega I-m^2\omega^2q^2}\,dq$ and $w=\partial S_0/\partial I=\int\dfrac{m\omega\,dq}{\sqrt{2m\omega I-m^2\omega^2q^2}}=\arcsin\!\Big(q\sqrt{m\omega/2I}\Big)$: $q=\sqrt{2I/m\omega}\,\sin w$, $p=\sqrt{2m\omega I}\cos w$, $E=\omega I$, $\dot w=\omega$: the transformation of [[CM10 Liouville's Theorem and Canonical Transformations]] §1 (there $P=I$, $Q=w$). For $m=1$, $\omega=2$, $E=3$: $I=1.5$ and the orbit area is $2\pi I=9.4248$.
+> **Oscillator.** $S_0(q,I)=\int\sqrt{2m\omega I-m^2\omega^2q^2}\,dq$ and $w=\partial S_0/\partial I=\int\dfrac{m\omega\,dq}{\sqrt{2m\omega I-m^2\omega^2q^2}}=\arcsin\!\Big(q\sqrt{m\omega/2I}\Big)$: $q=\sqrt{2I/m\omega}\,\sin w$, $p=\sqrt{2m\omega I}\cos w$, $E=\omega I$, $\dot w=\omega$: the transformation of [[CM10 Liouville's Theorem and Canonical Transformations]] §1 (there $P=I$, $Q=w$).
+>
+> For $m=1$, $\omega=2$, $E=3$: $I=1.5$ and the orbit area is $2\pi I=9.4248$.
 >
 > **Pendulum**, $H=p^2/2-\cos q$ ($ml^2=1$, $g/l=1$): $I(E)=\frac1{2\pi}\oint p\,dq=\frac1\pi\int_{-q_0}^{q_0}\sqrt{2(E+\cos q)}\,dq$ by quadrature; the frequency $\omega=dE/dI$ computed by differencing equals $\pi/2K(k)$ with $k=\sin(\theta_0/2)$ to six digits (`cm11_numbers.py` §3, Fig. CM11.1 B):
 >

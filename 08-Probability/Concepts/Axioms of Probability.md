@@ -28,7 +28,9 @@ tags: [subject/probability, type/concept, taught, src/lecture-notes, status/draf
 - $P(E\cup F)=P(E)+P(F)-P(E\cap F)$ ([[Inclusion-Exclusion Principle]]).
 
 ## Why axioms
-The frequentist definition $P(E)=\lim n(E)/n$ leaves open whether the limit exists and is the same for every sequence of trials; the **naive** definition needs equally likely outcomes. The axioms (Kolmogorov, 1933) say only what any consistent assignment must satisfy; $P(\cdot\mid F)$ satisfies them too ([[Conditional Probability]]).
+The frequentist definition $P(E)=\lim n(E)/n$ leaves open whether the limit exists and is the same for every sequence of trials; the **naive** definition needs equally likely outcomes.
+
+The axioms (Kolmogorov, 1933) say only what any consistent assignment must satisfy; $P(\cdot\mid F)$ satisfies them too ([[Conditional Probability]]).
 
 > [!example] Complement
 > Ten slots, three courses placed at random:

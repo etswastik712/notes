@@ -52,7 +52,9 @@ tags: [subject/eco-evo, type/chapter, taught, extra/book, extra/beyond, src/slid
 
 Slide 1: *predicting changes in population numbers has been a BIG question for humans for a very long time.* The earliest known written record of **locusts** is on an ox bone in Oracle Script (Jiaguwen) about 3,500 years ago and asks: "Will locusts appear in the field; will it not rain?" The slide plots a reconstructed **1,910-year** locust index (A.D. 2 to 1911; Tian et al., *PNAS* 2011, log-transformed index, not numbers): it rises and falls irregularly, with outbreaks.
 
-Slide 2 asks the question that drives the lecture: *but nature is complex… so what do we do?* The answer, slide 3: study **simple models**, in this order: exponential growth → logistic growth → limit cycles and chaos → *amelioration of chaos*. Slide 4 places the topic on the "domain of BI2113" ladder: this lecture is about **populations**, treating one population's total size $N$ and ignoring its structure (which EE02 added back).
+Slide 2 asks the question that drives the lecture: *but nature is complex… so what do we do?* The answer, slide 3: study **simple models**, in this order: exponential growth → logistic growth → limit cycles and chaos → *amelioration of chaos*.
+
+Slide 4 places the topic on the "domain of BI2113" ladder: this lecture is about **populations**, treating one population's total size $N$ and ignoring its structure (which EE02 added back).
 
 > [!intuition] Why simple models, if nature is complex?
 > - A road map leaves out the trees and the potholes and is still the right tool for deciding which way to drive. A simple model keeps a handful of the *causes* of change and sees what they imply on their own.
@@ -79,7 +81,9 @@ Slides 5–7 use **Robert Rosen's modelling relation** (Fig. 1 of Simeonov 2010)
 > - EE02's *Phlox* projection (Worked example 2 there) is exactly such a failed check.
 
 > [!connection] Where this idea has come up before
-> The loop is the vault's recurring picture of science: a nomothetic formal system on one side, an idiographic world on the other ([[Nomothetic versus Idiographic Science]]); the zero-dimensional energy balance of [[CL01 Earth as a System]] is an $\varepsilon$ that deliberately drops almost everything. The lattice effect (§7) is a case where an *encoding* (real-valued $N$) hides a property of the world (whole animals).
+> The loop is the vault's recurring picture of science: a nomothetic formal system on one side, an idiographic world on the other ([[Nomothetic versus Idiographic Science]]); the zero-dimensional energy balance of [[CL01 Earth as a System]] is an $\varepsilon$ that deliberately drops almost everything.
+>
+> The lattice effect (§7) is a case where an *encoding* (real-valued $N$) hides a property of the world (whole animals).
 
 ## 3. Exponential growth: "the first law of population dynamics"
 <span class="scope-taught">taught</span> *[[04_PopDyn_Chaos_18Aug_2026.pdf#page=8|slides 8–16]]* · *[[Pop Dyn_Practise sums.docx|practice sums]]*
@@ -137,7 +141,9 @@ Slide 14 writes this "for a sufficiently small value of $t$".
 - No other behaviour is possible: the model has no stable non-zero state. The disagreement with observations is the reason for §4.
 
 > [!extra-beyond]- 🔵 Extra (beyond): Fibonacci's rabbits are a Leslie matrix
-> Fibonacci's 1202 puzzle (each pair breeds from its second month and produces a new pair every month) is the age-structured model with matrix $\begin{pmatrix}1&1\\1&0\end{pmatrix}$ (young and mature pairs). Its dominant eigenvalue is $\lambda=(1+\sqrt5)/2=1.618$, the golden ratio, which is why Fibonacci numbers have ratio 1.618: the first population projection is also the first stable-age-distribution example of [[Leslie Matrix|EE02]].
+> Fibonacci's 1202 puzzle (each pair breeds from its second month and produces a new pair every month) is the age-structured model with matrix $\begin{pmatrix}1&1\\1&0\end{pmatrix}$ (young and mature pairs).
+>
+> Its dominant eigenvalue is $\lambda=(1+\sqrt5)/2=1.618$, the golden ratio, which is why Fibonacci numbers have ratio 1.618: the first population projection is also the first stable-age-distribution example of [[Leslie Matrix|EE02]].
 
 ## 4. Density dependence and the logistic model
 <span class="scope-taught">taught</span> *[[04_PopDyn_Chaos_18Aug_2026.pdf#page=17|slides 17–23]]*
@@ -184,13 +190,17 @@ $r$ means a slightly different thing in each row (a rate per time in the first, 
 > - So all the famous results about $a$ translate with $r=a-1$.
 
 ### 4.2 Empirical checks and the problem with the straight line
-Slide 22 tests the logistic against two data sets: the **US census** (Pearl and Reed 1920; the data follow the fitted S-curve from the early 1800s, but the later points lie above it) and the **rotifer** *Brachionus plicatilis* in laboratory culture (Yoshinaga et al. 2001), which climbs to a plateau of about 1,500 and then fluctuates around it. Slide 23 then warns: *the realised growth rate is often not a linearly decreasing function of $N$.* Its hypothetical curve falls steeply from about 8 at low $N$ and flattens to nearly 0 by $N\approx600$: the first few individuals matter most. "*How to take care?*" is left open: choose a form of $r'(N)$ that matches the data (the Ricker form of the last row, or others such as the Hassell model of §6, are such choices).
+Slide 22 tests the logistic against two data sets: the **US census** (Pearl and Reed 1920; the data follow the fitted S-curve from the early 1800s, but the later points lie above it) and the **rotifer** *Brachionus plicatilis* in laboratory culture (Yoshinaga et al. 2001), which climbs to a plateau of about 1,500 and then fluctuates around it.
+
+Slide 23 then warns: *the realised growth rate is often not a linearly decreasing function of $N$.* Its hypothetical curve falls steeply from about 8 at low $N$ and flattens to nearly 0 by $N\approx600$: the first few individuals matter most. "*How to take care?*" is left open: choose a form of $r'(N)$ that matches the data (the Ricker form of the last row, or others such as the Hassell model of §6, are such choices).
 
 ![[04_PopDyn_Chaos_18Aug_2026.pdf#page=22&height=300]]
 *Slide 22: the US population and the rotifer culture.*
 
 > [!extra-beyond]- 🔵 Extra (beyond): a delay turns the logistic into a cycle
-> The logistic ODE is one-dimensional, so it can never oscillate. Put in a **delay** $\tau$ (for example gestation or maturation), $\dfrac{dN}{dt}=rN(t)\Big(1-\dfrac{N(t-\tau)}{K}\Big)$ (Hutchinson), and the equilibrium becomes unstable once $r\tau>\pi/2\approx1.571$: below it the overshoot is damped, above it there are sustained cycles.
+> The logistic ODE is one-dimensional, so it can never oscillate.
+>
+> Put in a **delay** $\tau$ (for example gestation or maturation), $\dfrac{dN}{dt}=rN(t)\Big(1-\dfrac{N(t-\tau)}{K}\Big)$ (Hutchinson), and the equilibrium becomes unstable once $r\tau>\pi/2\approx1.571$: below it the overshoot is damped, above it there are sustained cycles.
 >
 > ![[fig_ee03_delay.png|760]]
 > *Figure EE3.3. Hutchinson's delayed logistic: $r\tau=1.0$ (damped), $1.5$ (barely damped), $2.0$ (sustained cycle). Numerical solution (`scripts/fig_ee03_delay.py`).*
@@ -236,7 +246,9 @@ Slide 25 shows the **bifurcation diagram**: for each $r$, the values the system 
 *Figure EE3.5. The Ricker bifurcation diagram ($K=100$) with the Lyapunov exponent underneath. Marked: the first doubling at $r=2$, then 2.5265 (2→4), 2.6564 (4→8), and the onset of chaos at $r\approx2.6924$.*
 
 > [!key] The route
-> As $r$ increases: **stable point** ($r<2$) → **2-cycle** ($2<r<2.5265$) → **4-cycle** ($2.5265<r<2.6564$) → **8-cycle** (to 2.6846) → … a cascade of doublings accumulating at $r_\infty=2.6924$, beyond which the dynamics can be **chaotic**, with **periodic windows** (the white bands) inside the chaos ([[Period Doubling and Route to Chaos]]). Each cycle is born when the multiplier of the previous one passes through $-1$.
+> As $r$ increases: **stable point** ($r<2$) → **2-cycle** ($2<r<2.5265$) → **4-cycle** ($2.5265<r<2.6564$) → **8-cycle** (to 2.6846) → … a cascade of doublings accumulating at $r_\infty=2.6924$, beyond which the dynamics can be **chaotic**, with **periodic windows** (the white bands) inside the chaos ([[Period Doubling and Route to Chaos]]).
+>
+> Each cycle is born when the multiplier of the previous one passes through $-1$.
 
 Compare the logistic map $X_{t+1}=aX_t(1-X_t)$ of May (1976), whose thresholds are
 
@@ -311,9 +323,17 @@ $$N_{t+1}=\lambda N_t\,(1+aN_t)^{-\beta}\qquad[[Hassell Model]]$$
 $\lambda$ is the growth-rate parameter; $a$ and $\beta$ regulate the density-dependent feedback. Its own bifurcation diagram against $\lambda$ (slide 28, $\lambda$ from 5 to 35) goes through the same stable-cycle-chaos sequence as the Ricker's.
 
 > [!derivation] Derivation · Equilibrium and stability of the Hassell model
-> Fixed point: $\lambda(1+aN^*)^{-\beta}=1\Rightarrow 1+aN^*=\lambda^{1/\beta}$, so $N^*=(\lambda^{1/\beta}-1)/a$. Slope: with $f(N)=\lambda N(1+aN)^{-\beta}$,
+> Fixed point:
+>
+> $$
+> \lambda(1+aN^*)^{-\beta}=1\Rightarrow 1+aN^*=\lambda^{1/\beta},
+> $$
+>
+> so $N^*=(\lambda^{1/\beta}-1)/a$. Slope: with $f(N)=\lambda N(1+aN)^{-\beta}$,
 > $$f'(N^*)=1-\beta\,\frac{aN^*}{1+aN^*}=1-\beta\big(1-\lambda^{-1/\beta}\big).$$
-> **Monotone damping** needs $0\le f'<1$, i.e. $\beta(1-\lambda^{-1/\beta})\le1$; **damped oscillation** needs $-1<f'<0$; the equilibrium is **unstable** for $f'\le-1$, i.e. $\beta(1-\lambda^{-1/\beta})\ge2$. Consequences: if $\beta\le1$ ($\beta=1$ is the Beverton-Holt form) the approach is *always* monotone, whatever $\lambda$; instability needs $\beta>2$ and large $\lambda$ (for $\beta=3$, $\lambda>27$; for $\beta=6$, $\lambda>11.4$; for $\beta=10$, $\lambda>9.3$).
+> **Monotone damping** needs $0\le f'<1$, i.e. $\beta(1-\lambda^{-1/\beta})\le1$; **damped oscillation** needs $-1<f'<0$; the equilibrium is **unstable** for $f'\le-1$, i.e. $\beta(1-\lambda^{-1/\beta})\ge2$.
+>
+> Consequences: if $\beta\le1$ ($\beta=1$ is the Beverton-Holt form) the approach is *always* monotone, whatever $\lambda$; instability needs $\beta>2$ and large $\lambda$ (for $\beta=3$, $\lambda>27$; for $\beta=6$, $\lambda>11.4$; for $\beta=10$, $\lambda>9.3$).
 >
 > **What $\beta$ means.** At large $N$, $f(N)\approx\lambda a^{-\beta}N^{1-\beta}$.
 > - For $\beta\le1$, the next generation never *falls* as this one grows. More parents always mean at least as many offspring: the crowded parents share out the resource (**contest** competition). With no hump in $f$ there is nothing to overshoot with, so the approach to $N^*$ is monotone.
@@ -324,7 +344,9 @@ $\lambda$ is the growth-rate parameter; $a$ and $\beta$ regulate the density-dep
 ![[fig_ee03_hassell_map.png|640]]
 *Figure EE3.10. Stability map of the Hassell model in the $(\lambda,\beta)$ plane (my computation). Green: monotone damping; yellow: oscillatory damping; red: unstable (cycles, chaos).*
 
-Slide 29 shows Fig. 2 of **Hassell, Lawton and May (1976)**, the same plane with the regions *monotonic damping, damped oscillations, stable limit cycles, chaos* and **24 insect populations** placed by fitting $\lambda$ and $\beta$ to their life-table data. The slide's reading: "**22/24 exhibited monotonic damping. Conclusion: most natural populations exhibit relatively simple dynamics.**" (Turchin and Taylor summarise the same paper as 22 monotone damping, 1 damped oscillation, 1 limit cycle and no chaos.)
+Slide 29 shows Fig. 2 of **Hassell, Lawton and May (1976)**, the same plane with the regions *monotonic damping, damped oscillations, stable limit cycles, chaos* and **24 insect populations** placed by fitting $\lambda$ and $\beta$ to their life-table data.
+
+The slide's reading: "**22/24 exhibited monotonic damping. Conclusion: most natural populations exhibit relatively simple dynamics.**" (Turchin and Taylor summarise the same paper as 22 monotone damping, 1 damped oscillation, 1 limit cycle and no chaos.)
 
 ![[04_PopDyn_Chaos_18Aug_2026.pdf#page=29&height=340]]
 *Slide 29: Hassell et al. (1976), Fig. 2.*
@@ -359,7 +381,9 @@ Slide 32 (Henson et al., *Science*, 19 Oct 2001): "although real organisms come 
 > - **The cycle length grows with $K$** (the number of allowed states grows), so for very large populations the periodic orbit becomes so long that it is indistinguishable from chaos in any real data set.
 
 > [!pitfall] What the lattice effect does and does not show
-> The slide itself adds: "the lattice effect can only explain why *deterministic chaos* cannot be observed in biological systems. It does **not** exclude the possibility of **limit cycles with long periodicities**." It is a statement about the *model*: the real-valued equation is a poor *encoding* ([[Modelling Relation]]) of the world at small $N$. Also, integerising sometimes sends the population to 0: when a chaotic orbit dips below 0.5 (Ricker with $K=100$, $r=3.3$ reaches 0.75) rounding to the integer lattice can be fatal, hence the slide's "or extinctions".
+> The slide itself adds: "the lattice effect can only explain why *deterministic chaos* cannot be observed in biological systems. It does **not** exclude the possibility of **limit cycles with long periodicities**." It is a statement about the *model*: the real-valued equation is a poor *encoding* ([[Modelling Relation]]) of the world at small $N$.
+>
+> Also, integerising sometimes sends the population to 0: when a chaotic orbit dips below 0.5 (Ricker with $K=100$, $r=3.3$ reaches 0.75) rounding to the integer lattice can be fatal, hence the slide's "or extinctions".
 
 ### 7.2 Answer two: the models were too simple (model complexity)
 - Slide 34 (Turchin and Taylor 1992): Hassell et al. "used a model that incorporated only **one time lag** and a **simple functional form**".
@@ -422,7 +446,9 @@ Both answers lead to the same moral for the course ([[Population Thinking]], [[M
 > **Other subjects:** [[Fixed Points and Linear Stability]] (the slope condition $|g'|<1$ for maps) · [[Relaxation Time]] · [[Bistability and Tipping Points]] · [[CL01 Earth as a System]] (Lorenz chaos) · [[Proofs, Analysis and Topology - Course Map]] (bifurcations, fractals)
 
 > [!connection] Stability in climate and in ecology
-> The logistic model's fixed points and relaxation time $1/r$ are the same mathematics as the energy-balance model of [[CL04 Feedback and Multiple Steady States]]: a restoring slope $f'(x^*)<0$. What is new here is the **discrete-time map**, where the stability criterion becomes $|g'|<1$ and the loss of stability at $g'=-1$ gives a period doubling instead of a tipping point.
+> The logistic model's fixed points and relaxation time $1/r$ are the same mathematics as the energy-balance model of [[CL04 Feedback and Multiple Steady States]]: a restoring slope $f'(x^*)<0$.
+>
+> What is new here is the **discrete-time map**, where the stability criterion becomes $|g'|<1$ and the loss of stability at $g'=-1$ gives a period doubling instead of a tipping point.
 
 ## Summary
 > [!summary] Cheat-sheet

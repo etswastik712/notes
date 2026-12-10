@@ -89,7 +89,18 @@ $$\delta:\{\text{simply connected Lie groups}\}/\!\cong\ \longrightarrow\ \{\tex
 
 > [!proof] Proof of Theorem 20.19
 > *Proof (the lecture's, via 20.16).* Elements of $\mathfrak h$ are left-invariant, hence complete, so $\varphi:\mathfrak g\to\mathfrak h\subset\mathfrak X(H)$ is a complete $\mathfrak g$-action; $G$ simply connected gives a right action $\theta:H\times G\to H$, $(h,g)\mapsto h\cdot g$, with $\hat\theta=\varphi$. Define $\Phi(g)=e\cdot g$.
-> **Homomorphism:** for $h\in H$, $X\in\mathfrak g$, $X$ and $\hat X=\varphi(X)$ are $\theta^{(h)}$-related, so $\theta^{(h)}$ maps integral curves of $X$ to those of $\hat X$: $h\cdot\exp tX$ is the integral curve of $\hat X$ from $h$. But $\hat X$ is left-invariant, so that curve is also $L_h(e\cdot\exp tX)$. With $h=\Phi(g)=e\cdot g$: $(e\cdot g)(e\cdot\exp tX)=(e\cdot g)\cdot\exp tX=e\cdot(g\exp tX)$, i.e. $\Phi(g)\Phi(\exp tX)=\Phi(g\exp tX)$. Since $\exp$ is a diffeomorphism near 0 and a neighbourhood of $e$ generates the connected $G$, every $g'=\exp X_1\cdots\exp X_n$ and induction gives $\Phi(g)\Phi(g')=\Phi(gg')$.
+> **Homomorphism:** for $h\in H$, $X\in\mathfrak g$, $X$ and $\hat X=\varphi(X)$ are $\theta^{(h)}$-related, so $\theta^{(h)}$ maps integral curves of $X$ to those of $\hat X$: $h\cdot\exp tX$ is the integral curve of $\hat X$ from $h$.
+>
+> But $\hat X$ is left-invariant, so that curve is also $L_h(e\cdot\exp tX)$. With $h=\Phi(g)=e\cdot g$:
+>
+> $$
+> \begin{aligned}
+> (e\cdot g)(e\cdot\exp tX)&=(e\cdot g)\cdot\exp tX\\
+> &=e\cdot(g\exp tX)
+> \end{aligned},
+> $$
+>
+> i.e. $\Phi(g)\Phi(\exp tX)=\Phi(g\exp tX)$. Since $\exp$ is a diffeomorphism near 0 and a neighbourhood of $e$ generates the connected $G$, every $g'=\exp X_1\cdots\exp X_n$ and induction gives $\Phi(g)\Phi(g')=\Phi(gg')$.
 > **$\Phi_*=\varphi$:** $\varphi(X)_e=\hat X_e=\frac d{dt}|_0\,e\cdot\exp tX=\frac d{dt}|_0\Phi(\exp tX)=d\Phi_e(X_e)$. **Uniqueness** (HW): $\Phi(\exp X)=\exp(\Phi_*X)$ and $\exp$ of a neighbourhood generates $G$. (An alternative proof by the graph of $\varphi$ is in [[DM15 Closed Subgroups and the Lie Correspondence]] §2.)
 
 - **Corollary 20.20 ($\delta$ injective):** if $G$, $H$ are simply connected and $\mathfrak g\cong\mathfrak h$ via $\varphi$, integrate $\varphi$ and $\varphi^{-1}$ to $\Phi$, $\Psi$; $(\Psi\circ\Phi)_*=\mathrm{id}_{\mathfrak g}=(I_G)_*$, so by uniqueness $\Psi\circ\Phi=I_G$, likewise $\Phi\circ\Psi=I_H$.

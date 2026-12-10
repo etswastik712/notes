@@ -62,7 +62,11 @@ $$
 
 ### Carry the commutator through an infinitesimal loop
 
-For a constant matrix connection along each segment, small transport lengths $\delta x,\delta y$ give exponentials of $X=ig A_x\delta x$ and $Y=ig A_y\delta y$. One orientation of the completed loop is $e^X e^Y e^{-X}e^{-Y}$. **Multiply in the order travelled.** Let $O(3)$ collect products of total degree at least three in the side lengths. In each product keep $XY$ distinct from $YX$:
+For a constant matrix connection along each segment, small transport lengths $\delta x,\delta y$ give exponentials of $X=ig A_x\delta x$ and $Y=ig A_y\delta y$.
+
+One orientation of the completed loop is $e^X e^Y e^{-X}e^{-Y}$. **Multiply in the order travelled.** Let $O(3)$ collect products of total degree at least three in the side lengths.
+
+In each product keep $XY$ distinct from $YX$:
 $$
 \begin{aligned}
 e^Xe^Y&=1+X+Y+\tfrac12X^2+XY+\tfrac12Y^2+O(3),\\
@@ -85,7 +89,13 @@ $$
 > [!derivation] Derivation
 > **1.** Start from $A_\mu=0$ and transform to $A'_\mu=-(i/g)(\partial_\mu U)U^{-1}$.
 >
-> - Acting on $\psi'=U\psi$, the transformed derivative gives $D'_\mu(U\psi)=U\partial_\mu\psi$. Commuting two such derivatives gives zero because partials commute.
+> - Acting on $\psi'=U\psi$, the transformed derivative gives
+>
+>   $$
+>   D'_\mu(U\psi)=U\partial_\mu\psi.
+>   $$
+>
+>   Commuting two such derivatives gives zero because partials commute.
 >
 > **2.** Thus $F'=0$ despite a generally nonzero potential.
 >
@@ -146,7 +156,9 @@ $$
 >
 > **1. Use the graded product rule on the matter field.**
 >
-> An infinitesimal gauge change on matter is $\delta\psi=ig\theta\psi$. Replace its commuting parameter by an anticommuting matrix $c=c^aT^a$ and denote the resulting odd operation by $s$, so $s\psi=igc\psi$. “Odd” means $s(c\psi)=(sc)\psi-c(s\psi)$ because moving the operation past one ghost gives a minus sign. Demanding that two successive operations give zero now determines the ghost's own change:
+> An infinitesimal gauge change on matter is $\delta\psi=ig\theta\psi$. Replace its commuting parameter by an anticommuting matrix $c=c^aT^a$ and denote the resulting odd operation by $s$, so $s\psi=igc\psi$.
+>
+> “Odd” means $s(c\psi)=(sc)\psi-c(s\psi)$ because moving the operation past one ghost gives a minus sign. Demanding that two successive operations give zero now determines the ghost's own change:
 > $$
 > s^2\psi=ig(sc)\psi+g^2cc\psi=0
 > \quad\Longrightarrow\quad sc=ig\,cc .
@@ -257,7 +269,13 @@ flowchart LR
 > [!derivation]- Reasoning and checks
 > 1. The derivative terms vanish. If both are proportional to the same generator their commutator vanishes too. Potentials along two noncommuting generators can yield a nonzero field even though they are constant.
 > 2. Under interchange $a,b$, $c^ac^b$ changes sign. Contracting it with the symmetric anticommutator gives zero term by term in the summed pair. The antisymmetric generator bracket survives.
-> 3. When the line closes, $U_f=U_i$ at the common endpoint. Cyclicity then gives $\mathrm{tr}(U_iWU_i^{-1})=\mathrm{tr}W$. For an open line one can instead attach matter factors with compensating endpoint transformations.
+> 3. When the line closes, $U_f=U_i$ at the common endpoint. Cyclicity then gives
+>
+> $$
+> \mathrm{tr}(U_iWU_i^{-1})=\mathrm{tr}W.
+> $$
+>
+> For an open line one can instead attach matter factors with compensating endpoint transformations.
 
 ## Provenance
 

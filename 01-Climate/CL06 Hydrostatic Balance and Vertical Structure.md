@@ -195,7 +195,9 @@ $$\mathrm d\Phi=g\,\mathrm dz\quad\Rightarrow\quad\Phi(z)=\int_0^zg(z')\,\mathrm
 > **(c) Height of the 500 hPa surface** above a place where $Z_{1000}=100$ m and $\overline{T_v}=270$ K: $Z_{500}=100+20.29\times270=5578$ m.
 
 > [!connection] Warm-core and cold-core lows
-> Equation (CL6.6) explains why the pressure deficit of a **warm-core** system (a hurricane) is deepest at the ground and weakens with height (the thick warm layer partially fills in the depression aloft), whereas an **elevated low** that does not reach the ground must be cold below its level of maximum intensity and warm above it (Suhas notes p.12). Vertical structure of storms follows from temperature: [[CL13 Horizontal Motion - Geostrophic Balance and Friction]].
+> Equation (CL6.6) explains why the pressure deficit of a **warm-core** system (a hurricane) is deepest at the ground and weakens with height (the thick warm layer partially fills in the depression aloft), whereas an **elevated low** that does not reach the ground must be cold below its level of maximum intensity and warm above it (Suhas notes p.12).
+>
+> Vertical structure of storms follows from temperature: [[CL13 Horizontal Motion - Geostrophic Balance and Friction]].
 
 > [!example] Worked example · Why the pressure scale is a length
 > <span class="scope-extra-beyond">extra · beyond</span>
@@ -227,7 +229,11 @@ $$\mathrm d\Phi=g\,\mathrm dz\quad\Rightarrow\quad\Phi(z)=\int_0^zg(z')\,\mathrm
 - Warm regions bulge the surfaces upward, cold regions let them sag: a map of $Z_{500}$ is a map of the mean temperature below plus the surface pressure pattern.
 
 > [!extra-book]+ 🟡 Extra (book): the pressure-gradient force on a pressure surface is $-\nabla_p\Phi$
-> Marshall & Plumb §7.1 (Eqs. 7-6 to 7-8, [[Geostrophic_motion_Marshall_and_Plumb.pdf#page=4|p.113]]) derive what makes pressure coordinates so convenient. Take two points at the same height $z_0$; the pressure surface through $A$ rises to a different height at $B$. By hydrostatic balance, $(\partial p/\partial x)_z=-(\partial p/\partial z)(\partial z/\partial x)_p=\rho g\,(\partial z/\partial x)_p$, hence
+> Marshall & Plumb §7.1 (Eqs. 7-6 to 7-8, [[Geostrophic_motion_Marshall_and_Plumb.pdf#page=4|p.113]]) derive what makes pressure coordinates so convenient.
+>
+> Take two points at the same height $z_0$; the pressure surface through $A$ rises to a different height at $B$.
+>
+> By hydrostatic balance, $(\partial p/\partial x)_z=-(\partial p/\partial z)(\partial z/\partial x)_p=\rho g\,(\partial z/\partial x)_p$, hence
 > $$
 > \begin{aligned}
 > -\frac1\rho\Big(\frac{\partial p}{\partial x}\Big)_{\!z}&=-g\Big(\frac{\partial z}{\partial x}\Big)_{\!p}\\
@@ -241,7 +247,9 @@ $$\mathrm d\Phi=g\,\mathrm dz\quad\Rightarrow\quad\Phi(z)=\int_0^zg(z')\,\mathrm
 ## 7. Layers of the atmosphere: the standard atmosphere
 <span class="scope-extra-book">extra · book</span> *W&H Ch. 1 (Fig. 1.8–1.9; §1.3.4)* · <span class="scope-extra-beyond">extra · beyond</span> *computed here*
 
-Because the vertical variation dominates, it is useful to define a **standard atmosphere**, a horizontally and temporally averaged profile as a function of height only ([[Standard Atmosphere]]). The US Standard Atmosphere 1976 prescribes the temperature in layers of constant lapse rate; the pressure then follows from (CL6.4), integrated layer by layer with $g_0$ and $R_d=287.053$ (computed in `cl06lib.py`):
+Because the vertical variation dominates, it is useful to define a **standard atmosphere**, a horizontally and temporally averaged profile as a function of height only ([[Standard Atmosphere]]).
+
+The US Standard Atmosphere 1976 prescribes the temperature in layers of constant lapse rate; the pressure then follows from (CL6.4), integrated layer by layer with $g_0$ and $R_d=287.053$ (computed in `cl06lib.py`):
 
 | layer | base (km) | $T$ at base (K) | lapse rate (K km⁻¹) | $p$ at base (hPa) |
 |---|---|---|---|---|

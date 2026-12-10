@@ -169,7 +169,9 @@ See [[Hadley Cell]] and [[Ferrel Cell and Polar Cell]]. "Thermally direct" means
 > - The motor is the **mid-latitude eddies** (§7). So the Ferrel cell is not "driven by the tropics' heat" the way the Hadley cell is.
 
 ### 3.2 It follows the Sun
-In **DJF** air rises just *south* of the equator and sinks at ~30° N; in **JJA** it rises just north and sinks at ~30° S. The ascent is on the **summer side**, where the warm surface triggers convection; the descent is strong on the winter side. The annual mean therefore shows two weaker, roughly symmetric cells, with ascent a little north of the equator (caption of M&P Fig. 5.21).
+In **DJF** air rises just *south* of the equator and sinks at ~30° N; in **JJA** it rises just north and sinks at ~30° S. The ascent is on the **summer side**, where the warm surface triggers convection; the descent is strong on the winter side.
+
+The annual mean therefore shows two weaker, roughly symmetric cells, with ascent a little north of the equator (caption of M&P Fig. 5.21).
 
 > [!intuition] A see-saw that tilts with the Sun
 > The Hadley circulation is not two fixed cells but one big overturning that **leans toward the summer hemisphere**: in winter the winter-hemisphere cell grows, crosses the equator, and dominates, with the strongest jet at its edge. The two cells you see in the annual mean are the *average* of this see-saw.
@@ -183,10 +185,14 @@ In **DJF** air rises just *south* of the equator and sinks at ~30° N; in **JJA*
 - Vertical motion is much smaller than horizontal ($w\ll u,v$, a consequence of the thinness of the atmosphere), so it is *inferred* rather than measured, which is exactly why $\psi$ is computed from $[v]$.
 
 > [!extra-book]+ 🟡 Extra (book): magnitudes and units
-> In M&P Fig. 5.21 the overturning is drawn in units of $10^9$ kg s⁻¹ (Sverdrups); the solstice Hadley cells reach about 100–200 on that scale. The first part of the excerpt (p.74) describes Hadley's picture of *rings* of air that sink and "expand outward" at low levels, producing the near-equatorial easterlies: "as attractive as this simple circulation may seem, ... it is not in accord with observations."
+> In M&P Fig. 5.21 the overturning is drawn in units of $10^9$ kg s⁻¹ (Sverdrups); the solstice Hadley cells reach about 100–200 on that scale.
+>
+> The first part of the excerpt (p.74) describes Hadley's picture of *rings* of air that sink and "expand outward" at low levels, producing the near-equatorial easterlies: "as attractive as this simple circulation may seem, ... it is not in accord with observations."
 
 ### 3.4 Where it rains and where it does not
-Mean **ascent** coincides with the wet tropics (cold cloud tops in the outgoing longwave radiation); **descent** is dry and cloud-free: the **desert belt** and the **trade inversion** ([[CL09 Radiative-Convective Equilibrium]] gives the cloud-top picture). The slide "Impact of Hadley circulation on the climate" ([[14th Oct.pdf#page=2|14 Oct, p2]]) maps hot arid and semi-arid climates (Sonoran, Sahara, Rub' al Khali, Namib, Kalahari, Great Australian...) on the ~30° belts, with rising warm moist air at the equator and descending cold dry air near the poles.
+Mean **ascent** coincides with the wet tropics (cold cloud tops in the outgoing longwave radiation); **descent** is dry and cloud-free: the **desert belt** and the **trade inversion** ([[CL09 Radiative-Convective Equilibrium]] gives the cloud-top picture).
+
+The slide "Impact of Hadley circulation on the climate" ([[14th Oct.pdf#page=2|14 Oct, p2]]) maps hot arid and semi-arid climates (Sonoran, Sahara, Rub' al Khali, Namib, Kalahari, Great Australian...) on the ~30° belts, with rising warm moist air at the equator and descending cold dry air near the poles.
 
 ![[14th Oct.pdf#page=2&height=330]]
 *14 Oct, p2. The ITCZ is introduced on p3 as the signature of "tropics defined by the dynamics of air".*
@@ -206,10 +212,14 @@ Mean **ascent** coincides with the wet tropics (cold cloud tops in the outgoing 
 ### 3.5 The ITCZ
 <span class="scope-taught">taught</span> *Suhas 14 Oct p3*
 
-Where the trade winds of the two hemispheres meet, the air has nowhere to go but up: this is the **Inter-Tropical Convergence Zone** ([[14th Oct.pdf#page=3|14 Oct, p3]]), the bright band of cloud across the tropical oceans and the ascending branch of the Hadley cells. It migrates with the Sun and, over Asia, becomes the monsoon trough ([[CL15 Monsoons]]).
+Where the trade winds of the two hemispheres meet, the air has nowhere to go but up: this is the **Inter-Tropical Convergence Zone** ([[14th Oct.pdf#page=3|14 Oct, p3]]), the bright band of cloud across the tropical oceans and the ascending branch of the Hadley cells.
+
+It migrates with the Sun and, over Asia, becomes the monsoon trough ([[CL15 Monsoons]]).
 
 > [!extra-beyond]- 🔵 Extra (beyond): why the Ferrel cell is "reverse"
-> The Ferrel cell exists in the **Eulerian zonal mean** (average at fixed height or pressure) but is largely driven by eddy fluxes of heat and momentum. In the transformed Eulerian mean, or averaged on surfaces of constant potential temperature, the mid-latitude overturning is a single **thermally direct** cell; the "indirect" Ferrel cell is partly a bookkeeping artefact of where you average (Vallis, *Atmospheric and Oceanic Fluid Dynamics*, Ch. 11 treats "Hadley and Ferrel cells").
+> The Ferrel cell exists in the **Eulerian zonal mean** (average at fixed height or pressure) but is largely driven by eddy fluxes of heat and momentum.
+>
+> In the transformed Eulerian mean, or averaged on surfaces of constant potential temperature, the mid-latitude overturning is a single **thermally direct** cell; the "indirect" Ferrel cell is partly a bookkeeping artefact of where you average (Vallis, *Atmospheric and Oceanic Fluid Dynamics*, Ch. 11 treats "Hadley and Ferrel cells").
 
 ## 4. Why one cell cannot reach the pole: angular momentum
 <span class="scope-taught">taught</span> *Suhas 8 Oct p15–18, 14 Oct p1, 21 Oct p2; handwritten notes p.3 (M&P §8.2.1)*
@@ -222,7 +232,16 @@ The angular momentum **per unit mass** about the Earth's axis of a parcel at lat
 $$\boxed{A=\Omega a^2\cos^2\varphi+u\,a\cos\varphi}\tag{CL11.2}$$
 
 > [!derivation]- Derivation
-> **1.** $A=L_z/m=(\mathbf r\times\mathbf v)_z$. A parcel at distance $r=a\cos\varphi$ from the axis, seen from the **inertial** frame, moves eastward at the sum of the ground's speed $\Omega r$ and its own wind $u$: $v_{\rm in}=\Omega r+u$.
+> **1.**
+>
+> $$
+> \begin{aligned}
+> A&=L_z/m\\
+> &=(\mathbf r\times\mathbf v)_z
+> \end{aligned}.
+> $$
+>
+> A parcel at distance $r=a\cos\varphi$ from the axis, seen from the **inertial** frame, moves eastward at the sum of the ground's speed $\Omega r$ and its own wind $u$: $v_{\rm in}=\Omega r+u$.
 >
 > **2.** The lever arm is $r$, so
 >
@@ -280,7 +299,9 @@ $$\Omega a^2\cos^2\varphi+ua\cos\varphi=\Omega a^2\ \Longrightarrow\ \boxed{u(\v
 - Two descriptions of the same fact: [[Coriolis Force|Coriolis]] force turning the flow, or angular-momentum conservation (CL12 §4.3 shows they are equivalent: $\mathrm Du/\mathrm Dt=2\Omega\sin\varphi\,v+uv\tan\varphi/a$).
 
 > [!definition] Definition
-> **The observed jet** is ~30 m s⁻¹ in the zonal mean (~50 m s⁻¹ instantaneous) at ~200 hPa near 30° in the winter hemisphere, much weaker than the 134 m s⁻¹ of Eq. (CL11.3). The ring-of-air number is an *upper bound*: the real cell terminates earlier, and eddies, friction and horizontal mixing remove westerly momentum (§5, §7, and the Held–Hou estimate of 59 m s⁻¹ in §8).
+> **The observed jet** is ~30 m s⁻¹ in the zonal mean (~50 m s⁻¹ instantaneous) at ~200 hPa near 30° in the winter hemisphere, much weaker than the 134 m s⁻¹ of Eq. (CL11.3).
+>
+> The ring-of-air number is an *upper bound*: the real cell terminates earlier, and eddies, friction and horizontal mixing remove westerly momentum (§5, §7, and the Held–Hou estimate of 59 m s⁻¹ in §8).
 
 ### 4.4 The trade winds
 - Near the surface the equatorward return flow is also turned right in the NH: equatorward + westward = **north-easterly** (south-easterly in the SH): the **[[Trade Winds and Westerlies|trade winds]]**.
@@ -288,7 +309,9 @@ $$\Omega a^2\cos^2\varphi+ua\cos\varphi=\Omega a^2\ \Longrightarrow\ \boxed{u(\v
 - In angular-momentum language: air that comes from higher latitudes, where the ground moves slowly, arrives at the equator where the ground moves fast, so it **lags** the ground (easterly) — and the ground drags it forward, giving the air angular momentum (§5).
 
 ### 4.5 Where the Hadley cell stops
-M&P: "such an axisymmetric circulation cannot extend all the way to the pole in the way envisaged by Hadley; it must terminate somewhere before it reaches the pole. Just how far ... depends on many factors." The handwritten notes record the same. How far it goes *can* be estimated: §8 derives the Held–Hou result $\varphi_H=(5R/3)^{1/2}\approx20^\circ$.
+M&P: "such an axisymmetric circulation cannot extend all the way to the pole in the way envisaged by Hadley; it must terminate somewhere before it reaches the pole. Just how far ... depends on many factors." The handwritten notes record the same.
+
+How far it goes *can* be estimated: §8 derives the Held–Hou result $\varphi_H=(5R/3)^{1/2}\approx20^\circ$.
 
 > [!extra-beyond]- 🔵 Extra (beyond): absolute vorticity and the Rossby number of the ring
 > - The absolute vorticity of a zonal flow is $\zeta_a=f+\zeta=2\Omega\sin\varphi-\dfrac{1}{a\cos\varphi}\dfrac{\partial(u\cos\varphi)}{\partial\varphi}$.
@@ -320,7 +343,9 @@ At the surface the zonal-mean wind is **easterly in the tropics and westerly in 
 > - If the hand-in at one end were not equal to the hand-out at the other, the flywheel (the whole planet) would speed up or slow down, and the day would lengthen or shorten.
 
 > [!extra-book]+ 🟡 Extra (book): the length of the day
-> M&P footnote 3 (p.143): the length of the day does vary through exchange of angular momentum between the atmosphere and the solid Earth: by about **1 ms** on seasonal timescales and by about **0.1 ms from day to day**. Hartmann's Fig. 6.17 ([[Large-scale_patterns_Hartmann.pdf#page=1|p.180]]) draws the same cycle for January: "westerly angular momentum to atmosphere in easterlies" and "to Earth in westerlies", with wavy arrows for the poleward *and downward* transport by eddies.
+> M&P footnote 3 (p.143): the length of the day does vary through exchange of angular momentum between the atmosphere and the solid Earth: by about **1 ms** on seasonal timescales and by about **0.1 ms from day to day**.
+>
+> Hartmann's Fig. 6.17 ([[Large-scale_patterns_Hartmann.pdf#page=1|p.180]]) draws the same cycle for January: "westerly angular momentum to atmosphere in easterlies" and "to Earth in westerlies", with wavy arrows for the poleward *and downward* transport by eddies.
 
 > [!extra-beyond]- 🔵 Extra (beyond): how big is the atmosphere's angular momentum?
 > - Let the atmosphere (mass $5.3\times10^{18}$ kg) rotate rigidly with the Earth: $L_{\rm atm}\approx\tfrac23Ma^2\Omega\approx1.0\times10^{28}$ kg m² s⁻¹.
@@ -348,7 +373,11 @@ Following one parcel round the loop (Figs. CL11.2 and 8.4):
 - **In the axisymmetric model** the surface winds are westerly at the poleward edge of the cell and easterly near the equator, similar to observations but not identical: **observed surface westerlies maximise near 50° N/S, well poleward of the subtropical jet** (handwritten notes; M&P p.144), a hint that something other than the Hadley cell is at work (§7).
 
 > [!extra-book]+ 🟡 Extra (book): GFD Lab VIII, the rotating annulus
-> A cylindrical tank with a metal can of ice at the centre produces a temperature gradient decreasing "poleward". At slow rotation (about 1 rpm) a strong eastward ("super-rotating") flow develops in the upper fluid, maintained by **angular-momentum advection by the meridional circulation**: water rises at the outer wall, moves inward aloft conserving angular momentum (strong "westerly" flow), meets the cold inner wall, cools and sinks; dye and potassium-permanganate crystals show the flow outward along the bottom. A laboratory analogue of the Hadley cell and subtropical jet.
+> A cylindrical tank with a metal can of ice at the centre produces a temperature gradient decreasing "poleward".
+>
+> At slow rotation (about 1 rpm) a strong eastward ("super-rotating") flow develops in the upper fluid, maintained by **angular-momentum advection by the meridional circulation**: water rises at the outer wall, moves inward aloft conserving angular momentum (strong "westerly" flow), meets the cold inner wall, cools and sinks; dye and potassium-permanganate crystals show the flow outward along the bottom.
+>
+> A laboratory analogue of the Hadley cell and subtropical jet.
 > Footnote 2 (p.143): for a faster (slower) rotating Earth, other things equal, the cell would extend less (more) far poleward. §8 makes this quantitative.
 
 ## 7. Beyond the tropics: eddies and the mid-latitudes
@@ -379,8 +408,14 @@ Following one parcel round the loop (Figs. CL11.2 and 8.4):
 > **3. The radiative-equilibrium profile.** $\theta_E(y)=\theta_{E0}-\Delta\theta\,(y/a)^2$.
 > **4. Two conditions fix the unknowns** ($\theta(0)$ and the edge $Y_H=a\varphi_H$). (i) **Continuity** of temperature at the edge, $\bar\theta_M(Y_H)=\theta_E(Y_H)$ (otherwise the thermal wind would be infinite). (ii) **No net heating inside the cell**: the circulation only redistributes heat, so $\int_0^{Y_H}\bar\theta_M\,\mathrm dy=\int_0^{Y_H}\theta_E\,\mathrm dy$ (the "equal-area construction").
 > **5. Algebra.** Write $\kappa=\Omega^2a^2\theta_0/(2gH)$ so that $\bar\theta_M=\theta(0)-\kappa\varphi^4$. Condition (i): $\theta(0)=\theta_{E0}-\Delta\theta\varphi_H^2+\kappa\varphi_H^4$. Condition (ii): $\int_0^{\varphi_H}[\theta(0)-\kappa\varphi^4-\theta_{E0}+\Delta\theta\varphi^2]\mathrm d\varphi=0$, i.e. $(\kappa\varphi_H^4-\Delta\theta\varphi_H^2)\varphi_H-\kappa\varphi_H^5/5+\Delta\theta\varphi_H^3/3=0$. Divide by $\varphi_H^3$: $\tfrac45\kappa\varphi_H^2=\tfrac23\Delta\theta$, so $$\boxed{\varphi_H=\Big(\frac{5}{3}R\Big)^{1/2},\qquad R=\frac{gH\,\Delta\theta}{\theta_0\,\Omega^2a^2}}$$ and $\theta(0)=\theta_{E0}-\tfrac{5}{18}R\,\Delta\theta$. $R$ is the **thermal Rossby number**: (speed of shallow-water waves / rotation speed)$^2$ times the fractional equator–pole temperature contrast.
-> **6. Numbers.** Vallis's example ($\theta_0=300$ K, $\Delta\theta=50$ K, $H=10$ km, $\Omega=7.272\times10^{-5}$ s⁻¹) gives $R=0.076$ and $\varphi_H=0.356$ rad $=\mathbf{20.4^\circ}$ (reproduced by solving the two conditions numerically: 20.41°). The wind at the edge is $u_M(\varphi_H)=\Omega a\varphi_H^2=59$ m s⁻¹, closer to the observed ~50 m s⁻¹ jet maxima than 134 m s⁻¹. With $H=15$ km the edge is 25.0°.
-> **7. Scaling and its checks.** $\varphi_H\propto\Omega^{-1}H^{1/2}\Delta\theta^{1/2}$, i.e. by logarithmic differentiation ([[Linearisation and Sensitivity]]) $\Delta\varphi_H/\varphi_H=\tfrac12\Delta H/H+\tfrac12\Delta(\Delta\theta)/\Delta\theta-\Delta\Omega/\Omega$. Doubling $\Omega$ halves the cell (10°); halving it gives 41°; a very slowly rotating planet such as Venus gets $\varphi_H>90^\circ$, i.e. a cell that spans the globe. Real Earth: observed edges are 25–30°, wider than 20° (moisture, eddies, seasonality neglected here).
+> **6. Numbers.** Vallis's example ($\theta_0=300$ K, $\Delta\theta=50$ K, $H=10$ km, $\Omega=7.272\times10^{-5}$ s⁻¹) gives $R=0.076$ and $\varphi_H=0.356$ rad $=\mathbf{20.4^\circ}$ (reproduced by solving the two conditions numerically: 20.41°).
+>
+> The wind at the edge is $u_M(\varphi_H)=\Omega a\varphi_H^2=59$ m s⁻¹, closer to the observed ~50 m s⁻¹ jet maxima than 134 m s⁻¹. With $H=15$ km the edge is 25.0°.
+> **7. Scaling and its checks.** $\varphi_H\propto\Omega^{-1}H^{1/2}\Delta\theta^{1/2}$, i.e. by logarithmic differentiation ([[Linearisation and Sensitivity]]) $\Delta\varphi_H/\varphi_H=\tfrac12\Delta H/H+\tfrac12\Delta(\Delta\theta)/\Delta\theta-\Delta\Omega/\Omega$.
+>
+> Doubling $\Omega$ halves the cell (10°); halving it gives 41°; a very slowly rotating planet such as Venus gets $\varphi_H>90^\circ$, i.e. a cell that spans the globe.
+>
+> Real Earth: observed edges are 25–30°, wider than 20° (moisture, eddies, seasonality neglected here).
 > **8. Caveats.** Dry Boussinesq model, Newtonian cooling, symmetric heating, no eddies: the model gives a *finite* cell for a perfectly symmetric atmosphere, which is the point, but not a quantitative forecast.
 
 ![[fig_cl11_held_hou.png|860]]

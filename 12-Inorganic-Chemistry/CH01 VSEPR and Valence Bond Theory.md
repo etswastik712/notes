@@ -78,11 +78,22 @@ flowchart LR
 | 3 | trigonal planar | 6 | octahedron |
 | 4 | tetrahedron | 7 | pentagonal bipyramid |
 
-**Steps** (slide 4): (1) count the valence electrons of the central and peripheral atoms that take part in bonding; (2) divide by two to get the electron pairs and read off the basic shape; (3) place the $\sigma$ bonds, lone pairs and multiple bonds; (4) a multiple bond is **one** region, along its $\sigma$ bond. The lecture's examples: $\mathrm{POCl_3}$ ($5+2+3=10$ electrons, minus one pair for the $\mathrm{P=O}$ double bond's second pair: **4 regions, tetrahedral**) and $\mathrm{SO_3^{2-}}$ ($6+6+2=14$ electrons, 7 pairs, minus 3 pairs for the three oxide ligands: 4 regions, basic tetrahedron, **trigonal pyramidal** shape).
+**Steps** (slide 4): (1) count the valence electrons of the central and peripheral atoms that take part in bonding; (2) divide by two to get the electron pairs and read off the basic shape; (3) place the $\sigma$ bonds, lone pairs and multiple bonds; (4) a multiple bond is **one** region, along its $\sigma$ bond.
+
+The lecture's examples: $\mathrm{POCl_3}$ ($5+2+3=10$ electrons, minus one pair for the $\mathrm{P=O}$ double bond's second pair: **4 regions, tetrahedral**) and $\mathrm{SO_3^{2-}}$ ($6+6+2=14$ electrons, 7 pairs, minus 3 pairs for the three oxide ligands: 4 regions, basic tetrahedron, **trigonal pyramidal** shape).
 
 > [!derivation] Derivation · A counting formula for the steric number (consistent with slide 17)
 > - The number of regions $Z$ around the central atom is $Z=\tfrac12\,(V+M+A-C)$, where $V$ = valence electrons of the central atom, $M$ = number of monovalent atoms (H, F, Cl, ...), $A$ = anion charge, $C$ = cation charge; divalent atoms such as O count as 0.
-> - Slide 17 writes it in exactly this form: $\mathrm{SO_4^{2-}}$: $Z=\frac{6+0+2-0}2=4$; $\mathrm{CO_3^{2-}}$: $\frac{4+0+2-0}2=3$; $\mathrm{H_2O}$: bonding pairs 2 and lone pairs $\frac{6-1\times2}2=2$.
+> - Slide 17 writes it in exactly this form: $\mathrm{SO_4^{2-}}$:
+>
+>   $$
+>   \begin{aligned}
+>   Z&=\frac{6+0+2-0}2\\
+>   &=4
+>   \end{aligned};
+>   $$
+>
+>   $\mathrm{CO_3^{2-}}$: $\frac{4+0+2-0}2=3$; $\mathrm{H_2O}$: bonding pairs 2 and lone pairs $\frac{6-1\times2}2=2$.
 > - The number of lone pairs is $Z$ minus the number of atoms attached. Applied to 29 species it reproduces 28 observed shapes (the exception is deliberate, see the end of this section):
 >
 > | Species | $Z$ | Lone pairs | Shape |
@@ -101,14 +112,18 @@ flowchart LR
 > | $\mathrm{XeF_5^-}$ | 7 | 2 | pentagonal planar |
 
 ### 2.1 Modifications to the basic shape (slides 5–6)
-The basic shape is then adjusted for the **unequal repulsions**: lone pair/lone pair $>$ lone pair/bond pair $>$ bond pair/bond pair. The lecture's reason: a lone pair is on average **closer to the nucleus** than a bond pair, so it repels the others more strongly; lone pairs therefore take the **larger sites** (the equatorial sites of a trigonal bipyramid), and when all sites are equal (octahedron) two lone pairs go **trans** to each other.
+The basic shape is then adjusted for the **unequal repulsions**: lone pair/lone pair $>$ lone pair/bond pair $>$ bond pair/bond pair.
+
+The lecture's reason: a lone pair is on average **closer to the nucleus** than a bond pair, so it repels the others more strongly; lone pairs therefore take the **larger sites** (the equatorial sites of a trigonal bipyramid), and when all sites are equal (octahedron) two lone pairs go **trans** to each other.
 
 - **Tetrahedral family** (slide 6): $\mathrm{CH_4}$ no lone pair, 109.5°; $\mathrm{NH_3}$ one, 107°; $\mathrm{H_2O}$ two, 104.5° (Fig. CH1.1 C).
 - **Trigonal family:** in $\mathrm{COF_2}$ the $\mathrm{C{=}O}$ double bond is shorter and "needs more angular volume", so the $\mathrm{O{=}C{-}F}$ angle opens.
 - **Trigonal bipyramid:** $\mathrm{SF_4}$ puts its lone pair equatorially, with "two 90° interactions" instead of "three" (slide 5).
 
 > [!derivation] Derivation · Why equatorial? Counting the 90° contacts (🔵)
-> In a trigonal bipyramid an axial site has **three** neighbours at 90° (the equatorial sites) and an equatorial site has **two** (the axial sites); 120° contacts are weaker. I counted the 90° lone pair/lone pair (ll) and lone pair/bond pair (lb) contacts for every placement, and the rule "fewest ll contacts at 90°, then fewest lb" gives every observed shape:
+> In a trigonal bipyramid an axial site has **three** neighbours at 90° (the equatorial sites) and an equatorial site has **two** (the axial sites); 120° contacts are weaker.
+>
+> I counted the 90° lone pair/lone pair (ll) and lone pair/bond pair (lb) contacts for every placement, and the rule "fewest ll contacts at 90°, then fewest lb" gives every observed shape:
 > - **1 lone pair:** axial $(0,3)$ against equatorial $(0,2)$ $\Rightarrow$ **equatorial** $\to$ see-saw ($\mathrm{SF_4}$);
 > - **2 lone pairs:** both equatorial $(0,4)$, axial + equatorial $(1,3)$, both axial $(0,6)$ $\Rightarrow$ **both equatorial** $\to$ T-shaped ($\mathrm{ClF_3}$);
 > - **3 lone pairs:** all equatorial $(0,6)$ against $(2,3)$, $(2,4)$ $\Rightarrow$ **all equatorial** $\to$ linear ($\mathrm{XeF_2}$, $\mathrm{I_3^-}$);
@@ -121,7 +136,9 @@ The basic shape is then adjusted for the **unequal repulsions**: lone pair/lone 
 > - `[verify]` against the original slide.
 
 ### 2.2 Summary of the lecture's rules (slide 7)
-Pairs minimise repulsion; ll $>$ lb $>$ bb; lone pairs make angles smaller than predicted and choose the **larger sites**; **double bonds occupy more space**; **electronegative substituents occupy less space** than electropositive ones (Bent's rule, §7); and **lone pairs are stereochemically less influential in heavy elements**: octahedral $[\mathrm{SeF_6}]^{2-}$ and $[\mathrm{TeCl_6}]^{2-}$ have a lone pair that sits in a spherical, non-directional $s$ orbital, whereas $[\mathrm{XeF_5}]^-$ is **pentagonal planar** with two axial lone pairs (steric number 7, $Z=\frac{8+5+1}2$). The counting formula gives $Z=7$ and one lone pair for $[\mathrm{SeF_6}]^{2-}$, so a purely "VSEPR" prediction would be a distorted octahedron; the observed regular octahedron is the one exception in the table ([[Lone Pair Stereochemical Activity]]).
+Pairs minimise repulsion; ll $>$ lb $>$ bb; lone pairs make angles smaller than predicted and choose the **larger sites**; **double bonds occupy more space**; **electronegative substituents occupy less space** than electropositive ones (Bent's rule, §7); and **lone pairs are stereochemically less influential in heavy elements**: octahedral $[\mathrm{SeF_6}]^{2-}$ and $[\mathrm{TeCl_6}]^{2-}$ have a lone pair that sits in a spherical, non-directional $s$ orbital, whereas $[\mathrm{XeF_5}]^-$ is **pentagonal planar** with two axial lone pairs (steric number 7, $Z=\frac{8+5+1}2$).
+
+The counting formula gives $Z=7$ and one lone pair for $[\mathrm{SeF_6}]^{2-}$, so a purely "VSEPR" prediction would be a distorted octahedron; the observed regular octahedron is the one exception in the table ([[Lone Pair Stereochemical Activity]]).
 
 > [!pitfall] VSEPR gives geometry, not energies, and not for every metal
 > VSEPR says nothing about bond strengths and fails for many transition-metal compounds (ligand-field effects). Its power is for main-group $\mathrm{AX_nE_m}$ species ([[VSEPR Model]], [[Steric Number]]).
@@ -157,7 +174,9 @@ VB theory is "the first quantum-mechanical theory of bonding", a way of writing 
 >
 > **4.** The overlap is large, which is why the "extra" $S^2$ matters in the normalisation.
 
-**The energy curve** (slide 10, [[Shriver and Atkins Inorganic Chemistry 5th Ed.pdf#page=67|S&A p.40]]): the energy falls when the atoms are close enough for each electron to wander onto the other atom, and rises steeply at short range because of nuclear repulsion; "the deeper the minimum, the stronger the bond". The lecture quotes a dissociation energy of **4.5 eV (434 kJ/mol)** for $\mathrm H_2$ ($4.5\times96.485=434.2$ ✓).
+**The energy curve** (slide 10, [[Shriver and Atkins Inorganic Chemistry 5th Ed.pdf#page=67|S&A p.40]]): the energy falls when the atoms are close enough for each electron to wander onto the other atom, and rises steeply at short range because of nuclear repulsion; "the deeper the minimum, the stronger the bond".
+
+The lecture quotes a dissociation energy of **4.5 eV (434 kJ/mol)** for $\mathrm H_2$ ($4.5\times96.485=434.2$ ✓).
 
 - **$\mathrm N_2$ (slide 11).** Each N has $2s^22p_x^12p_y^12p_z^1$; take $z$ as the axis. Spin-pairing of the two opposed $2p_z$ electrons gives the $\sigma$ bond.
 - The $2p_x$ and $2p_y$ orbitals are perpendicular to the axis, **cannot** give cylindrical $\sigma$ overlap, and overlap side-by-side to give **two $\pi$ bonds**: $\mathrm{N{\equiv}N}$ = one $\sigma$ + two $\pi$.
@@ -177,7 +196,9 @@ VB theory is "the first quantum-mechanical theory of bonding", a way of writing 
 - For carbon the cost is small and is repaid by forming four bonds and by relieving the $2s$ electron–electron repulsion ([[Promotion Energy]]).
 
 > [!key] Hybridisation (slide 14, the "ripples" picture)
-> For $\mathrm{AB_4}$ one would expect three equal bonds from $A\,2p$ and one different bond from $A\,2s$. All the evidence (bond length, strength, shape) says the four are **equivalent**. The electron density of the promoted atom is the same as that from each electron occupying a **hybrid** formed by interference of $A\,2s$ and $A\,2p$ (constructive and destructive interference of "ripples" gives four new shapes) ([[Hybridisation]]):
+> For $\mathrm{AB_4}$ one would expect three equal bonds from $A\,2p$ and one different bond from $A\,2s$. All the evidence (bond length, strength, shape) says the four are **equivalent**.
+>
+> The electron density of the promoted atom is the same as that from each electron occupying a **hybrid** formed by interference of $A\,2s$ and $A\,2p$ (constructive and destructive interference of "ripples" gives four new shapes) ([[Hybridisation]]):
 > $$h_1=s+p_x+p_y+p_z,\quad h_2=s-p_x-p_y+p_z,\quad h_3=s-p_x+p_y-p_z,\quad h_4=s+p_x-p_y-p_z$$
 > - each with a normalisation factor $\tfrac12$ (the slide omits it). Each is a large lobe along one corner of a tetrahedron plus a small lobe on the other side.
 > - The axes of the lobes make $\theta=\cos^{-1}(-\tfrac13)=109.47^\circ$.
@@ -214,7 +235,9 @@ Why hybridisation raises bond strength (slide 15): a hybrid has **pronounced dir
 > [!intuition] More $s$ means a wider angle
 > Orthogonality of two equivalent hybrids forces $\cos\theta=S/(S-1)$: $s$-richer hybrids spread out ($sp$ 180°, $sp^2$ 120°, $sp^3$ 109.5°); $p$-richer ones close up towards 90°.
 
-Most hybridisations give **equivalent** orbitals (identical $s$/$p$ composition and orientation): tetrahedral and octahedral molecules. In $dsp^3$ **trigonal bipyramids** the hybrids are not equivalent: **three strong equatorial bonds** ($sp^2$, trigonal) and **two weaker axial bonds** ($dp$, linear); the square pyramid is a square-planar $dsp^2$ set plus a $p_z$ (slide 19).
+Most hybridisations give **equivalent** orbitals (identical $s$/$p$ composition and orientation): tetrahedral and octahedral molecules.
+
+In $dsp^3$ **trigonal bipyramids** the hybrids are not equivalent: **three strong equatorial bonds** ($sp^2$, trigonal) and **two weaker axial bonds** ($dp$, linear); the square pyramid is a square-planar $dsp^2$ set plus a $p_z$ (slide 19).
 
 > [!key] Coulson's relation (slide 19)
 > For two or more **equivalent** $s$–$p$ hybrid orbitals with fractional $s$ character $S$ and $p$ character $P=1-S$, the angle $\theta$ between them satisfies
@@ -223,7 +246,13 @@ Most hybridisations give **equivalent** orbitals (identical $s$/$p$ composition 
 
 > [!derivation] Derivation · Where it comes from (🔵)
 > - Write two hybrids pointing along unit vectors $\hat a,\hat b$ at angle $\theta$: $h_a=\sqrt S\,s+\sqrt P\,p_{\hat a}$ and $h_b=\sqrt S\,s+\sqrt P\,p_{\hat b}$, where $p_{\hat a}$ is the $p$ orbital along $\hat a$.
-> - They must be **orthogonal** (different orbitals of the same atom): $\langle h_a|h_b\rangle=S+P\,(\hat a\cdot\hat b)=S+(1-S)\cos\theta=0$, i.e. $\cos\theta=-S/(1-S)$.
+> - They must be **orthogonal** (different orbitals of the same atom):
+>
+>   $$
+>   \langle h_a|h_b\rangle=S+P\,(\hat a\cdot\hat b)=S+(1-S)\cos\theta=0,
+>   $$
+>
+>   i.e. $\cos\theta=-S/(1-S)$.
 > - Limits: $S=\tfrac12$ gives $180^\circ$ ($sp$), $S=\tfrac13$ gives $120^\circ$ ($sp^2$), $S=\tfrac14$ gives $109.47^\circ$ ($sp^3$), $S=0$ gives $90^\circ$ (pure $p$) (Fig. CH1.1 A).
 > - Hybridisation index: $sp^n$ with $n=(1-S)/S$, so $n=1,2,3,\infty$.
 
@@ -281,7 +310,9 @@ Most hybridisations give **equivalent** orbitals (identical $s$/$p$ composition 
 - The $sp^3d$ set can be viewed as $p_zd_{z^2}$ **axial** hybrids (two linear, weaker bonds) plus $sp_xp_y$ **equatorial** ($sp^2$, three trigonal, stronger bonds).
 
 > [!example] $\mathrm{PCl_xF_{5-x}}$: the electronegative substituent sits axial (slide 26)
-> The more electronegative F occupies the **axial** ($dp$, 0 % $s$) positions, the less electronegative Cl the **equatorial** ($sp^2$, 33 % $s$) positions: $\mathrm{PCl_2F_3}$ has **two axial F**, one equatorial F and two equatorial Cl (the structure observed for this molecule). That is Bent's rule: F takes the orbitals with least $s$ character.
+> The more electronegative F occupies the **axial** ($dp$, 0 % $s$) positions, the less electronegative Cl the **equatorial** ($sp^2$, 33 % $s$) positions: $\mathrm{PCl_2F_3}$ has **two axial F**, one equatorial F and two equatorial Cl (the structure observed for this molecule).
+>
+> That is Bent's rule: F takes the orbitals with least $s$ character.
 
 > [!example] Heavy hydrides: nearly pure $p$ (🔵, computed)
 > - With Coulson's relation and literature angles (recalled, `[verify]`): $\mathrm{NH_3}$ 107.8°: bonds $23.4\%$ $s$, lone pair $29.8\%$ $s$.

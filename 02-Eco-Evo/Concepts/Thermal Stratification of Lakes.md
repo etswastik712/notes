@@ -28,7 +28,9 @@ tags: [subject/eco-evo, type/concept, taught, extra/beyond, src/slides, status/d
 - Spring (and autumn) **circulation** mixes the column when temperatures equalise. Lampert and Sommer use $P_{tot}$ at spring circulation as the standard measure for exactly this reason.
 
 > [!example] Stability and oxygen (illustrative numbers)
-> Temperatures 20 °C above, 8 °C below across 5 m: $\Delta\rho\approx1.6$ kg m⁻³, so the buoyancy frequency squared is $N^2=g\Delta\rho/(\rho\Delta z)\approx3\times10^{-3}\ \text{s}^{-2}$ (period about 2 minutes): wind cannot mix across it. A hypolimnion that starts the summer with $10$ mg O₂ L⁻¹ and loses $0.1$ mg L⁻¹ day⁻¹ to decomposing algae is anoxic after 100 days; a deep lake with a large hypolimnion has far more oxygen to spend (Lake Constance), a small one runs out (Schöhsee).
+> Temperatures 20 °C above, 8 °C below across 5 m: $\Delta\rho\approx1.6$ kg m⁻³, so the buoyancy frequency squared is $N^2=g\Delta\rho/(\rho\Delta z)\approx3\times10^{-3}\ \text{s}^{-2}$ (period about 2 minutes): wind cannot mix across it.
+>
+> A hypolimnion that starts the summer with $10$ mg O₂ L⁻¹ and loses $0.1$ mg L⁻¹ day⁻¹ to decomposing algae is anoxic after 100 days; a deep lake with a large hypolimnion has far more oxygen to spend (Lake Constance), a small one runs out (Schöhsee).
 
 **Lake types by mixing.** Dimictic (mix in spring and autumn), monomictic (warm lakes), polymictic (shallow lakes that mix often). Mixing is also what returns hypolimnetic phosphorus to the surface, so stratification and internal loading go together ([[Internal Phosphorus Loading]]).
 

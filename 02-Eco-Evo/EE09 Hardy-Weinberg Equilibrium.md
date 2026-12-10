@@ -129,7 +129,9 @@ The **random union of gametes** gives the genotypes directly: the chance that tw
 4. It extends easily to many alleles and many loci.
 5. It gives the frequency of a **recessive allele** and of **carriers** (§9).
 
-Hartl (p. 79) adds why such a restrictive model is fundamental: it is a **reference model**, like a frictionless plane in mechanics; and it splits the life cycle into **gametes → zygotes** (random union gives HW) and **zygotes → adults** (where selection, migration, etc. are added). Later models keep the first half and modify the second — exactly how [[EE10 Natural Selection]] builds its model.
+Hartl (p. 79) adds why such a restrictive model is fundamental: it is a **reference model**, like a frictionless plane in mechanics; and it splits the life cycle into **gametes → zygotes** (random union gives HW) and **zygotes → adults** (where selection, migration, etc. are added).
+
+Later models keep the first half and modify the second — exactly how [[EE10 Natural Selection]] builds its model.
 
 ## 7. Testing a population: the χ² test
 <span class="scope-taught">taught</span> *[[09_Hardy-Weinberg.pdf#page=12|slide 12]]* · <span class="scope-extra-book">extra · book</span> *Templeton Box 2.1, Hartl pp. 80–81*
@@ -143,7 +145,9 @@ $$\chi^2=\sum_{\text{genotypes}}\frac{(\text{obs}-\text{exp})^2}{\text{exp}},\qq
 > **British MN** (Hartl p. 81, Race & Sanger): 298 MM, 489 MN, 213 NN of 1000; $p=0.5425$; expected 294.3, 496.4, 209.3; $\chi^2=0.222$, $P=0.64$.
 
 > [!pitfall] What a non-significant χ² does *not* show
-> Statistical tests never prove a null hypothesis: a sample that fits HW proportions only fails to reject them (Templeton p. 33). χ² tests are **not very sensitive** to departures from HWE, so a fit "cannot be taken as evidence that all of the assumptions underlying the model are valid" (Hartl p. 80). Strong selection, for instance, can leave adult genotype frequencies close to HW.
+> Statistical tests never prove a null hypothesis: a sample that fits HW proportions only fails to reject them (Templeton p. 33). χ² tests are **not very sensitive** to departures from HWE, so a fit "cannot be taken as evidence that all of the assumptions underlying the model are valid" (Hartl p. 80).
+>
+> Strong selection, for instance, can leave adult genotype frequencies close to HW.
 
 ## 8. More than two alleles
 <span class="scope-taught">taught</span> *[[09_Hardy-Weinberg.pdf#page=13|slide 13]]*

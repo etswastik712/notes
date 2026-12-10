@@ -30,7 +30,9 @@ Used in: [[LS26 Sea Level and Ocean Waves]]. Related: [[Wave Energy and Power]] 
 <span class="scope-extra-beyond">extra · beyond</span> *Worked derivation for the wave model in [[LS26 Sea Level and Ocean Waves]].*
 
 > [!derivation]+ Why a hyperbolic tangent knows the depth
-> **1. Solve for motion below the surface.** Let $z=0$ be the mean surface, $z=-h$ the bed and $\mathbf v=\nabla\phi$. Incompressibility gives $\nabla^2\phi=0$. A travelling pattern $\phi=F(z)e^{i(kx-\omega t)}$ therefore satisfies $F''=k^2F$. No flow through the bottom sets $F'(-h)=0$. Solve the vertical equation in a basis centred at the bed. The two independent solutions are exponential combinations:
+> **1. Solve for motion below the surface.** Let $z=0$ be the mean surface, $z=-h$ the bed and $\mathbf v=\nabla\phi$. Incompressibility gives $\nabla^2\phi=0$. A travelling pattern $\phi=F(z)e^{i(kx-\omega t)}$ therefore satisfies $F''=k^2F$.
+>
+> No flow through the bottom sets $F'(-h)=0$. Solve the vertical equation in a basis centred at the bed. The two independent solutions are exponential combinations:
 > $$
 > \begin{aligned}
 > F(z)&=A\cosh[k(z+h)]+B\sinh[k(z+h)],\\

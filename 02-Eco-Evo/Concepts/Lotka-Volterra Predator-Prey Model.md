@@ -27,9 +27,13 @@ tags: [subject/eco-evo, type/concept, taught, extra/beyond, src/slides, status/d
 
 > [!example] Numbers ($r=1,\ p=0.02,\ a=0.5,\ m=0.5$)
 > $H^*=P^*=50$; small-cycle period $8.9$; the orbit started at $(30,30)$ ranges over $H\in[19.5,102.5]$ and $P\in[26.4,84.6]$ with period 9.25 (large cycles are slower) and the predator peak 1.7 after the prey peak (a quarter period for small cycles). Doubling $r$ gives $P^*=100$ but leaves $H^*=50$.
-> **Volterra's principle.** Killing both species at an extra rate $\delta=0.1$ ($r\to0.9,\ m\to0.6$) moves the equilibrium from $(50,50)$ to $(60,45)$: prey up, predators down; indiscriminate control helps the prey. With logistic prey, $P^*=(r/p)(1-H^*/K)$ needs $K>m/ap$; the eigenvalues become $-0.125\pm0.60i$ (damped, period 10.5).
+> **Volterra's principle.** Killing both species at an extra rate $\delta=0.1$ ($r\to0.9,\ m\to0.6$) moves the equilibrium from $(50,50)$ to $(60,45)$: prey up, predators down; indiscriminate control helps the prey.
+>
+> With logistic prey, $P^*=(r/p)(1-H^*/K)$ needs $K>m/ap$; the eigenvalues become $-0.125\pm0.60i$ (damped, period 10.5).
 
-**Assumptions** (slide 7): prey limited only by predation; a specialist predator; no environmental change; random encounters in a homogeneous environment. Each is relaxed in the later parts of the lecture: density dependence, refuges ([[Gause Predator-Prey Experiments]]), space ([[Huffaker Mite Experiment]]), saturation ([[Functional and Numerical Responses]]).
+**Assumptions** (slide 7): prey limited only by predation; a specialist predator; no environmental change; random encounters in a homogeneous environment.
+
+Each is relaxed in the later parts of the lecture: density dependence, refuges ([[Gause Predator-Prey Experiments]]), space ([[Huffaker Mite Experiment]]), saturation ([[Functional and Numerical Responses]]).
 
 > [!pitfall] Neutral means no memory of amplitude
 > Any shock puts the system on another orbit, and any extra term in the equations turns closed orbits into spirals: the cycle is structurally unstable, so it cannot be the explanation of persistent real cycles. Tools: [[Phase Plane and Isoclines]], [[Fixed Points and Linear Stability]].

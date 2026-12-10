@@ -39,7 +39,9 @@ tags: [subject/climate, type/chapter, taught, extra/beyond, src/joy, status/draf
 > - state what the models leave out.
 
 > [!intuition] The one-sentence story
-> The ocean does two things to a planet: it makes it **darker** and **slower**. Daisies can only recolour land, so more ocean means less control; heat capacity changes how long the planet takes to respond but not where it ends up; and a slow ocean in a loop of balancing feedbacks makes the whole system overshoot into a boom–bust cycle with nothing outside cycling.
+> The ocean does two things to a planet: it makes it **darker** and **slower**.
+>
+> Daisies can only recolour land, so more ocean means less control; heat capacity changes how long the planet takes to respond but not where it ends up; and a slow ocean in a loop of balancing feedbacks makes the whole system overshoot into a boom–bust cycle with nothing outside cycling.
 
 ![[fig_cl27_daisyworld.png]]
 *My simulations of Joy's models. A: tutorial 1, slow brightening (L 0.4 → 1.8 over 600 years), daisy planet (solid) against its bare twin (dashed) for all land, 30 % and 70 % ocean; the band is the daisies' 22.5 ± 5 °C comfort zone. B: tutorial 1, sudden change L 0.78 → 0.86, daisy planet (solid) and bare planet (dashed) as a change from before, log time axis. C: tutorial 2, Part 2 ("grazers, no weather"): grazers (log) and land and mixed-layer temperature over 40 years: an 8-year cycle with no outside forcing. Scripts: `scripts/fig_cl27.py`, `daisy_land_ocean.py`, `daisy_ocean.py`.*
@@ -49,7 +51,9 @@ tags: [subject/climate, type/chapter, taught, extra/beyond, src/joy, status/draf
 
 **The model** (one temperature for the whole planet; no places, no seasons): sunlight $S=917$ W m⁻² at $L=1$; albedos white daisies 0.75, bare ground 0.50, black daisies 0.25, ocean 0.10 (adjustable).
 $$A=f\,(a_wA_w+a_bA_b+xA_g)+(1-f)A_o,\quad C\frac{dT}{dt}=SL(1-A)-\sigma T^4,\quad C=fC_\text{land}+(1-f)\rho c\,h,$$
-patches $T_w=T+q'(A-A_w)$, $T_b=T+q'(A-A_b)$ with $q'=20$ K, growth $\beta(T)=1-0.003265(22.5-T)^2$ (zero outside 5–40 °C), $da_i/dt=a_i[x\beta(T_i)-\gamma]$ with $x=1-a_w-a_b$, $\gamma=0.3$ yr⁻¹, a 1 % seed floor; $C_\text{land}=10^7$ J m⁻² K⁻¹ (land plus air, ≈ 2.5 m of water), $\rho c=4.1\times10^6$ J m⁻³ K⁻¹, $h=50$ m (so 50 m of ocean stores ≈ 20× land per m²). The bare twin has the same land, ocean and sun with no daisies.
+patches $T_w=T+q'(A-A_w)$, $T_b=T+q'(A-A_b)$ with $q'=20$ K, growth $\beta(T)=1-0.003265(22.5-T)^2$ (zero outside 5–40 °C), $da_i/dt=a_i[x\beta(T_i)-\gamma]$ with $x=1-a_w-a_b$, $\gamma=0.3$ yr⁻¹, a 1 % seed floor; $C_\text{land}=10^7$ J m⁻² K⁻¹ (land plus air, ≈ 2.5 m of water), $\rho c=4.1\times10^6$ J m⁻³ K⁻¹, $h=50$ m (so 50 m of ocean stores ≈ 20× land per m²).
+
+The bare twin has the same land, ocean and sun with no daisies.
 
 **The ten runs** (handout number | 🔵 my model):
 
@@ -74,7 +78,9 @@ patches $T_w=T+q'(A-A_w)$, $T_b=T+q'(A-A_b)$ with $q'=20$ K, growth $\beta(T)=1-
 - **A slow feedback sets the pace** (Run 9). With 70 % ocean the heat from the sun arrives within a year, but the white daisies die back over 10–20 years as the brighter sun pushes their patches past 40 °C, darkening and warming the planet further, until it *is* the bare planet. In the narrow comfortable window (0.58 → 0.62) the daisies make no difference and all that is left is the ocean's delay (≈ 10 months at 50 m, ≈ 3 years at 200 m).
 - **Too fast** (Run 10). With all land the temperature keeps up (lag ≤ 1.3 K) but the daisies do not (they start at L = 0.95, not 0.76: they need years to spread); with a 300 m ocean the temperature itself falls 21 K behind its balance: the transient version of hysteresis.
 
-**Three clocks** (handout): land and air respond in **weeks** (small heat capacity); the ocean mixed layer in **months to years** (each metre of water stores 0.4 × what land and air do, so 50 m stores 20×); the daisies in **years to decades** (growth and death rates). When temperature is much faster than the daisies you get a spike (Run 6); as they get closer the spike shrinks (Run 8); when the daisy clock runs the show the planet responds as slowly as the biology (Run 9).
+**Three clocks** (handout): land and air respond in **weeks** (small heat capacity); the ocean mixed layer in **months to years** (each metre of water stores 0.4 × what land and air do, so 50 m stores 20×); the daisies in **years to decades** (growth and death rates).
+
+When temperature is much faster than the daisies you get a spike (Run 6); as they get closer the spike shrinks (Run 8); when the daisy clock runs the show the planet responds as slowly as the biology (Run 9).
 
 ## 2. Tutorial 2, Part 1: Daisyworld with an Ocean (bare planet)
 <span class="scope-taught">taught</span> *handout `daisyworld_ocean_handout.pdf` (12 pp, read in full); app "How it works" (read in full)*
@@ -135,7 +141,9 @@ Also reproduced: without the deep ocean the cycle is ≈ 7.4 yr, with it ≈ 7.9
 - The cycle needs the **climate in the loop**: grazers that do not care about temperature cycle fast with their food alone; grazers held back too hard die out (Run 6).
 - *Take-it-further exercise* (spreadsheet): download the stacked busts, work with anomalies, average bust, big against small, regress bust depth on the mixed-layer anomaly in years −3 to −1.
 
-**What the models leave out** (handouts): places (no daisy can move somewhere cooler), evolution, geography, any real greenhouse, clouds, sea ice (the real ocean's albedo jumps from ≈ 0.06 to ≈ 0.6 on freezing), a deep ocean in tutorial 1 (one slab), and in tutorial 1 **one temperature for land and ocean** (the biggest simplification: on Earth the annual range is tens of K inside continents and a few K over the open ocean; here ocean slows the land down too). Earth's living things do change its climate (forests darken snowy land, plants move water into the air) but much more weakly than Daisyworld, which is built to make the link strong.
+**What the models leave out** (handouts): places (no daisy can move somewhere cooler), evolution, geography, any real greenhouse, clouds, sea ice (the real ocean's albedo jumps from ≈ 0.06 to ≈ 0.6 on freezing), a deep ocean in tutorial 1 (one slab), and in tutorial 1 **one temperature for land and ocean** (the biggest simplification: on Earth the annual range is tens of K inside continents and a few K over the open ocean; here ocean slows the land down too).
+
+Earth's living things do change its climate (forests darken snowy land, plants move water into the air) but much more weakly than Daisyworld, which is built to make the link strong.
 
 ## 4. Practice
 1. **Leverage.** Show that with land fraction $f$ the albedo swing available to the daisies is $0.5f$, and compute the temperature of the all-black and all-white all-land planet at $L=1$ (no ocean, $S=917$).

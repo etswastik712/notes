@@ -69,7 +69,9 @@ flowchart LR
 - Down a family: size increases, ionisation energy, electron affinity and electronegativity decrease; across a period the reverse; effective nuclear charge changes smoothly but periods have different lengths (8, 18, 32).
 - **Pronounced differences between similar elements**, e.g. between H–Ne and Na–Ar: perhaps because the lighter elements only use $1s,2s,2p$.
 
-**Group 13 (slide 91): B, Al, Ga, In, Tl.** Boron is the only non-metal; aluminium is the most abundant of the group; metallic character rises from B to Tl; **alternation** in electronegativity (Ga more electronegative than Al); B differs from the rest but shows a **diagonal relationship with Si**: both give **acidic oxides** ($\mathrm{B_2O_3}$, $\mathrm{SiO_2}$; Al gives the amphoteric $\mathrm{Al_2O_3}$), both form many polymeric oxide structures and **glasses** (hence **borosilicate glass**), and both give **flammable, gaseous hydrides** (aluminium hydride is a solid). Most Group 13 elements adopt +3; **Tl prefers +1** because of the **inert-pair effect**.
+**Group 13 (slide 91): B, Al, Ga, In, Tl.** Boron is the only non-metal; aluminium is the most abundant of the group; metallic character rises from B to Tl; **alternation** in electronegativity (Ga more electronegative than Al); B differs from the rest but shows a **diagonal relationship with Si**: both give **acidic oxides** ($\mathrm{B_2O_3}$, $\mathrm{SiO_2}$; Al gives the amphoteric $\mathrm{Al_2O_3}$), both form many polymeric oxide structures and **glasses** (hence **borosilicate glass**), and both give **flammable, gaseous hydrides** (aluminium hydride is a solid).
+
+Most Group 13 elements adopt +3; **Tl prefers +1** because of the **inert-pair effect**.
 
 **Topics of interest (slide 92).** The ability of main-group compounds to form **cages, clusters, rings, chains, frameworks and polymers**: *cages and clusters* (boron hydrides, Zintl compounds, phosphorus oxides and sulfides: this chapter); *rings, macrocycles and polymers* (B–N, P–N, S–N: [[CH08 Main Group Rings and Polymers]]); *chains and frameworks* (silicon compounds and silicates); low-valent and organometallic main-group compounds (not covered).
 
@@ -88,17 +90,25 @@ flowchart LR
 - Draw $\mathrm{B_2H_6}$ with **four terminal B–H bonds** (each a 2-centre-2-electron bond, 8 electrons) and **two bridging B–H–B units**: the four bridging B–H *contacts* would need 8 electrons but **only 4 remain**.
 - *Hence the molecule is electron deficient.* (The slide writes "4 B–H terminal bonds = 6 electrons"; four terminal 2c-2e bonds use **8** electrons, and $12-8=4$ leaves exactly the 4 of the next line. `[verify]`: a slip of 6 for 8.)
 
-**Earlier ideas (slide 95).** A first rationalisation assumed $[\mathrm B_2\mathrm H_4]^{2-}$ is **isoelectronic with $\mathrm{C_2H_4}$** (planar, B=B) with **two $\mathrm H^+$ ions above and below the plane of the B–B bond** (a protonated double bond, the picture drawn with the ethylene and the open sandwich on the slide). It was later refined by the **3-centre-2-electron ($\mathrm{3c{-}2e^-}$) bond** model.
+**Earlier ideas (slide 95).** A first rationalisation assumed $[\mathrm B_2\mathrm H_4]^{2-}$ is **isoelectronic with $\mathrm{C_2H_4}$** (planar, B=B) with **two $\mathrm H^+$ ions above and below the plane of the B–B bond** (a protonated double bond, the picture drawn with the ethylene and the open sandwich on the slide).
+
+It was later refined by the **3-centre-2-electron ($\mathrm{3c{-}2e^-}$) bond** model.
 
 ![[fig_ch07_diborane_zintl.png]]
 *Figure CH7.1. Diborane and Zintl counts. A: the structure of $\mathrm{B_2H_6}$: a planar $\mathrm{B_2H_2}$ rhombus with the two bridging H (orange, dashed) above and below the BB axis in the plane, and the four terminal H (open) in the perpendicular plane; bond lengths B–H$_t$ 1.19 Å, B–H$_b$ 1.31 Å, B–H–B 83°. B: one bridge as a three-centre MO problem: the two B $sp^3$ hybrids and the H 1s give a bonding $\psi_1$ ($\alpha+\sqrt2\beta$), a non-bonding $\psi_2$ ($\alpha$) and an antibonding $\psi_3$ ($\alpha-\sqrt2\beta$); the two bridge electrons fill $\psi_1$. C: the skeletal pairs $(g-2n)/2$ of four Zintl ions against $n$ (hatched): the excess over $n$ is 1 (closo), 2 (nido), 3 (arachno).*
 
 ### 2.2 The three-centre-two-electron bond (slide 96)
-Each B–H–B bridge is a **delocalised 3c-2e bond**: the AOs of **two B atoms and one H** (two B $sp^3$ hybrids and the H 1s) combine to give **three orbitals: one bonding, one non-bonding, one antibonding** for each B–H–B unit; each bridge accepts **two electrons in the bonding orbital**, forming the 3c-2e bond that rationalises the dimer with **four terminal B–H bonds and two bridging B–H–B bonds**. **Two other bond types matter for higher boranes: 2c-2e B–B bonds and 3c-2e B–B–B bonds** (open and closed; the slide draws the three-centre B–B–B as a triangle with a central lobe).
+Each B–H–B bridge is a **delocalised 3c-2e bond**: the AOs of **two B atoms and one H** (two B $sp^3$ hybrids and the H 1s) combine to give **three orbitals: one bonding, one non-bonding, one antibonding** for each B–H–B unit; each bridge accepts **two electrons in the bonding orbital**, forming the 3c-2e bond that rationalises the dimer with **four terminal B–H bonds and two bridging B–H–B bonds**.
+
+**Two other bond types matter for higher boranes: 2c-2e B–B bonds and 3c-2e B–B–B bonds** (open and closed; the slide draws the three-centre B–B–B as a triangle with a central lobe).
 
 > [!derivation] Derivation · The numbers behind the picture (🔵)
-> **Hückel levels.** For the chain $\mathrm{B{-}H{-}B}$ with $\alpha_{\mathrm B}=\alpha_{\mathrm H}$ and equal coupling $\beta$: the secular matrix $\begin{pmatrix}0&1&0\\1&0&1\\0&1&0\end{pmatrix}$ has eigenvalues $-\sqrt2,0,+\sqrt2$ (in units of $\beta$), i.e. levels $\alpha+\sqrt2\beta$ (bonding, since $\beta<0$), $\alpha$ (non-bonding) and $\alpha-\sqrt2\beta$ (antibonding). The pair of electrons in the bonding MO is stabilised by $2\sqrt2|\beta|=2.83|\beta|$, **more than the $2|\beta|$ of an ordinary 2c-2e pair**: the three-centre bond is *efficient per electron*; it *holds three atoms with two electrons*, giving each B–H bridge bond a **bond order of ½**.
-> **Geometry.** With B–H$_b$ = 1.31 Å and B–H–B = 83°: B···B $=2\times1.31\sin41.5^\circ=1.736$ Å (experiment 1.77 Å); the other angle of the $\mathrm B_2\mathrm H_{2}$ rhombus is H$_b$–B–H$_b$ = 97°, and the four angles of a planar rhombus add up: $2(97+83)=360^\circ$ ✓ (the slide's drawing gives exactly these two angles). The bridging B–H is **longer** (1.31 Å) than the terminal (1.19 Å): bond order ½ against 1.
+> **Hückel levels.** For the chain $\mathrm{B{-}H{-}B}$ with $\alpha_{\mathrm B}=\alpha_{\mathrm H}$ and equal coupling $\beta$: the secular matrix $\begin{pmatrix}0&1&0\\1&0&1\\0&1&0\end{pmatrix}$ has eigenvalues $-\sqrt2,0,+\sqrt2$ (in units of $\beta$), i.e. levels $\alpha+\sqrt2\beta$ (bonding, since $\beta<0$), $\alpha$ (non-bonding) and $\alpha-\sqrt2\beta$ (antibonding).
+>
+> The pair of electrons in the bonding MO is stabilised by $2\sqrt2|\beta|=2.83|\beta|$, **more than the $2|\beta|$ of an ordinary 2c-2e pair**: the three-centre bond is *efficient per electron*; it *holds three atoms with two electrons*, giving each B–H bridge bond a **bond order of ½**.
+> **Geometry.** With B–H$_b$ = 1.31 Å and B–H–B = 83°: B···B $=2\times1.31\sin41.5^\circ=1.736$ Å (experiment 1.77 Å); the other angle of the $\mathrm B_2\mathrm H_{2}$ rhombus is H$_b$–B–H$_b$ = 97°, and the four angles of a planar rhombus add up: $2(97+83)=360^\circ$ ✓ (the slide's drawing gives exactly these two angles).
+>
+> The bridging B–H is **longer** (1.31 Å) than the terminal (1.19 Å): bond order ½ against 1.
 
 > [!key] Lipscomb's styx number (🔵)
 > - Describe a borane $\mathrm{B}_p\mathrm{H}_{p+q}$ by $s$ = number of B–H–B bridges, $t$ = number of 3c B–B–B bonds, $y$ = number of 2c B–B bonds, $x$ = number of $\mathrm{BH_2}$ groups.
@@ -144,7 +154,9 @@ Each B–H–B bridge is a **delocalised 3c-2e bond**: the AOs of **two B atoms 
 ![[fig_ch07_wade.png]]
 *Figure CH7.2. Deltahedral families. From the left: the octahedron of closo $[\mathrm{B_6H_6}]^{2-}$ (7 pairs); nido $\mathrm{B_5H_9}$ is the octahedron with one vertex removed, a square pyramid, with the four extra H bridging the basal edges (orange dashed); arachno $\mathrm{B_4H_{10}}$ removes two adjacent vertices to leave a butterfly of four boron atoms; closo $[\mathrm{B_{12}H_{12}}]^{2-}$ is the icosahedron (12 vertices, 20 faces, 30 edges). The triangulated sphere always has $E=3n-6$ edges and $F=2n-4$ faces.*
 
-**Polyhedral relationships (slide 100).** The nido and arachno structures are found by **removing vertices** from a closo deltahedron (a nido cluster with $n$ boron atoms comes from the closo polyhedron with $n+1$ vertices: $\mathrm B_5\mathrm H_9$ from the 6-vertex octahedron, $\mathrm B_{10}\mathrm H_{14}$ from the 11-vertex octadecahedron), and an arachno cluster from the closo polyhedron with $n+2$ vertices. The slide's page (a diagram from the literature, with a table) gives **electron counts for closed deltahedral clusters**: for the closo series $n=5$–12 the **p-block valence electron count is $4n+2$** (22, 26, 30, 34, 38, 42, 46, 50), the **d-block count is $14n+2$** (72, 86, 100, ..., 170) and the number of skeletal electron pairs is $n+1$.
+**Polyhedral relationships (slide 100).** The nido and arachno structures are found by **removing vertices** from a closo deltahedron (a nido cluster with $n$ boron atoms comes from the closo polyhedron with $n+1$ vertices: $\mathrm B_5\mathrm H_9$ from the 6-vertex octahedron, $\mathrm B_{10}\mathrm H_{14}$ from the 11-vertex octadecahedron), and an arachno cluster from the closo polyhedron with $n+2$ vertices.
+
+The slide's page (a diagram from the literature, with a table) gives **electron counts for closed deltahedral clusters**: for the closo series $n=5$–12 the **p-block valence electron count is $4n+2$** (22, 26, 30, 34, 38, 42, 46, 50), the **d-block count is $14n+2$** (72, 86, 100, ..., 170) and the number of skeletal electron pairs is $n+1$.
 
 | $n$ | closo polyhedron | edges $E=3n-6$ | faces $F=2n-4$ | p-block VEC $4n+2$ |
 |---|---|---|---|---|
@@ -168,7 +180,9 @@ Each B–H–B bridge is a **delocalised 3c-2e bond**: the AOs of **two B atoms 
 - **The first evidence (Joannis, 1891):** reaction of sodium in liquid ammonia with a variety of metals; a **blue solution** of sodium (dissolved electrons in $\mathrm{NH_3}$) that went **green** with excess lead giving new solids of composition $\mathrm{NaPb_4}$ or $\mathrm{NaPb_2}$ depending on conditions: $(4+2x)\mathrm{Na}+x\mathrm{PbI_2}\to\mathrm{Na_4Pb_x}+2x\mathrm{NaI}$.
 - The isolation of any *solid* derivative of the Zintl anions has been accomplished only in the last 40 years: **intact cage-like anions can be extracted from the solids by a complexing ligand for the cations**: the $\mathrm{Na^+}$ of $\mathrm{Na_2Sn_5}$ captured by **cryptand** $[\mathrm{N(C_2H_4OC_2H_4OC_2H_4)_3N}]$ gives $[\mathrm{Na(crypt)}]_2\mathrm{Sn_5}$.
 
-**Wade's rules for ligand-free clusters (slide 102).** If one postulates **one lone electron pair pointing outward on each of the $n$ atoms**, then **$g-2n$ electrons remain for the polyhedron skeleton** ($g$ = total number of valence electrons, including the charge). The count works also if some atoms bear ligands (instead of lone pairs) and others none.
+**Wade's rules for ligand-free clusters (slide 102).** If one postulates **one lone electron pair pointing outward on each of the $n$ atoms**, then **$g-2n$ electrons remain for the polyhedron skeleton** ($g$ = total number of valence electrons, including the charge).
+
+The count works also if some atoms bear ligands (instead of lone pairs) and others none.
 
 | Ion | $n$ | $g$ | $g-2n$ | $\frac{g-2n}2-n$ | class |
 |---|---|---|---|---|---|
@@ -178,7 +192,9 @@ Each B–H–B bridge is a **delocalised 3c-2e bond**: the AOs of **two B atoms 
 | $\mathrm{Bi_8^{2+}}$ | 8 | 38 | 22 | 3 | **arachno** |
 | $\mathrm{As_2B_4Cl_4}$ | 6 | 26 | 14 | 1 | closo (B carry Cl, As lone pair) |
 
-Examples from the slide: $\mathrm{Sn_5^{2-}}$ ($g=5\times4+2=22$, $g-2n=12=2n+2$: closo); $\mathrm{Sn_9^{4-}}$ ($g=40$, $g-2n=22=2n+4$: **nido**; Tutorial 4 Q4: $\mathrm{Na_4Sn_9}$ as $[\mathrm{Sn_9}]^{4-}$); $\mathrm{Bi_8^{2+}}$ ($g=38$, $22=2n+6$: arachno). The **isoelectronic cations** $\mathrm{Bi_5^{3+}}$, $\mathrm{Bi_9^{5+}}$ ($\mathrm{Bi}$ is isoelectronic with Sn$^-$) have the same shapes as the anions: Zintl ions are the main-group relatives of the boranes, with $\mathrm{Sn}^-\leftrightarrow\mathrm{BH}$. (The tutorial also lists super-hypercloso, $n-1$ pairs, and hypercloso, $n$ pairs, for clusters with *fewer* electrons than closo.)
+Examples from the slide: $\mathrm{Sn_5^{2-}}$ ($g=5\times4+2=22$, $g-2n=12=2n+2$: closo); $\mathrm{Sn_9^{4-}}$ ($g=40$, $g-2n=22=2n+4$: **nido**; Tutorial 4 Q4: $\mathrm{Na_4Sn_9}$ as $[\mathrm{Sn_9}]^{4-}$); $\mathrm{Bi_8^{2+}}$ ($g=38$, $22=2n+6$: arachno).
+
+The **isoelectronic cations** $\mathrm{Bi_5^{3+}}$, $\mathrm{Bi_9^{5+}}$ ($\mathrm{Bi}$ is isoelectronic with Sn$^-$) have the same shapes as the anions: Zintl ions are the main-group relatives of the boranes, with $\mathrm{Sn}^-\leftrightarrow\mathrm{BH}$. (The tutorial also lists super-hypercloso, $n-1$ pairs, and hypercloso, $n$ pairs, for clusters with *fewer* electrons than closo.)
 
 > [!connection] Why Zintl ions look like boranes: Sn is isolobal with BH
 > - A bare Sn atom has 4 valence electrons; two go to the outward-pointing lone pair, leaving **2 skeletal electrons**, exactly what a BH unit contributes (4 valence electrons, 2 to the exo B–H bond).
@@ -216,7 +232,9 @@ Examples from the slide: $\mathrm{Sn_5^{2-}}$ ($g=5\times4+2=22$, $g-2n=12=2n+2$
 * **$\mathrm{P_4S_{10}}$** (slide 107): with **anisole** gives **Lawesson's reagent** ($\mathrm{[MeOC_6H_4PS_2]_2}$, a mild thionation reagent converting $\mathrm{C{=}O}$ into $\mathrm{C{=}S}$: ketones to thioketones, amides to thioamides), with **alcohols** ($\mathrm{ROH}$, rt, $-\mathrm{H_2S}$) the **dithiophosphoric acids** $\mathrm{(RO)_2P(S)SH}$, with amides thioamides, and with organometallic iron fragments (pictured, not read in detail).
 
 > [!example] Stoichiometry of the furnace (🔵)
-> To make 1 tonne of $\mathrm P_4$ (8.07 kmol): $\mathrm{Ca_3(PO_4)_2}$ needed $=2\times8.07=16.1$ kmol ($5.0$ t, $M=310.2$); $\mathrm{SiO_2}$ $=6\times8.07=48.4$ kmol (2.9 t); C $=10\times8.07=80.7$ kmol (0.97 t); and **CO $=80.7$ kmol (2.26 t)** is released: the real process uses the CO as fuel. The tonnage of slag $\mathrm{CaSiO_3}$ ($M=116.2$) is $48.4\times116.2=5.6$ t per tonne of $\mathrm P_4$: more slag than product by 5.6 times.
+> To make 1 tonne of $\mathrm P_4$ (8.07 kmol): $\mathrm{Ca_3(PO_4)_2}$ needed $=2\times8.07=16.1$ kmol ($5.0$ t, $M=310.2$); $\mathrm{SiO_2}$ $=6\times8.07=48.4$ kmol (2.9 t); C $=10\times8.07=80.7$ kmol (0.97 t); and **CO $=80.7$ kmol (2.26 t)** is released: the real process uses the CO as fuel.
+>
+> The tonnage of slag $\mathrm{CaSiO_3}$ ($M=116.2$) is $48.4\times116.2=5.6$ t per tonne of $\mathrm P_4$: more slag than product by 5.6 times.
 
 ## Map of this chapter
 > [!connection] How CH07 connects

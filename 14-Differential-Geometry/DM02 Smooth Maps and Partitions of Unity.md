@@ -40,7 +40,9 @@ tags: [subject/diff-geometry, type/chapter, taught, extra/book, extra/beyond, sr
 > - use them to **extend** locally defined smooth functions and to separate closed sets by smooth functions.
 
 > [!intuition] The one-sentence story
-> Smoothness on a manifold is *defined by coordinates but does not depend on them*: a map is smooth when it is smooth after composing with charts. Local smooth objects (a function near a point, a vector at a point) are then glued into global ones using **partitions of unity**, smooth functions that add up to $1$ and each live in one chart, the manifold analogue of cutting a quilt into patches and blending them smoothly across their seams.
+> Smoothness on a manifold is *defined by coordinates but does not depend on them*: a map is smooth when it is smooth after composing with charts.
+>
+> Local smooth objects (a function near a point, a vector at a point) are then glued into global ones using **partitions of unity**, smooth functions that add up to $1$ and each live in one chart, the manifold analogue of cutting a quilt into patches and blending them smoothly across their seams.
 
 ```mermaid
 flowchart LR
@@ -110,7 +112,9 @@ flowchart LR
 
 Numbers (`dm_numbers.py`): $f(0.01)=3.7\times10^{-44}$ and $f(t)/t^k$ at $t=0.01$ is $3.7\times10^{-34},\ 3.7\times10^{-24},\ 3.7\times10^{-4}$ for $k=5,10,20$ (flat: smaller than every power); $h(0.25)=0.0650$, $h(0.5)=0.5$, $h(0.75)=0.9350$; $b(0.5)=b(1)=1$, $b(1.5)=0.5$, $b(1.9)=1.4\times10^{-4}$, $b(2)=b(3)=0$ (figure A).
 
-**On a manifold.** A *regular coordinate ball* $B=\varphi^{-1}(B_r(x_0))$ has $\overline{B_r}$ inside a larger coordinate ball $B_{r'}(x_0)\subseteq\varphi(U)$ ($r'>r$). The function $b_{x_0,r}(x)=b((x-x_0)/r)$ pulled back by $\varphi$ and **extended by zero** to $M$ is a smooth function with compact support in $U$ (smooth because the support is a compact subset of the chart domain, closed in $M$ by the Hausdorff property, [[PA12 Separation, Countability and Local Compactness]]).
+**On a manifold.** A *regular coordinate ball* $B=\varphi^{-1}(B_r(x_0))$ has $\overline{B_r}$ inside a larger coordinate ball $B_{r'}(x_0)\subseteq\varphi(U)$ ($r'>r$).
+
+The function $b_{x_0,r}(x)=b((x-x_0)/r)$ pulled back by $\varphi$ and **extended by zero** to $M$ is a smooth function with compact support in $U$ (smooth because the support is a compact subset of the chart domain, closed in $M$ by the Hausdorff property, [[PA12 Separation, Countability and Local Compactness]]).
 
 > [!key] Locality of tangent vectors (HW2 Q1, Test 1 Q1: preview of [[DM03 Tangent Vectors and the Differential]])
 > - If $f,g$ agree on a neighbourhood $U$ of $p$ and $X$ is a derivation at $p$ ($X(fg)=f(p)Xg+g(p)Xf$), then $Xf=Xg$.
@@ -121,17 +125,35 @@ Numbers (`dm_numbers.py`): $f(0.01)=3.7\times10^{-44}$ and $f(t)/t^k$ at $t=0.01
 <span class="scope-taught">taught (discussed)</span> *Source: Aug 3–7 post* · <span class="scope-extra-book">extra · book</span> *Lee Thm 2.23, Prop. 1.19*
 
 > [!definition] Definition
-> A **partition of unity** on $M$ is a family of smooth functions $\{\psi_\alpha\}_{\alpha\in A}$, $\psi_\alpha:M\to[0,1]$, such that (i) the supports $\{\operatorname{supp}\psi_\alpha\}$ are a **locally finite** family; (ii) $\sum_\alpha\psi_\alpha\equiv1$. It is **subordinate to** an open cover $\{U_\alpha\}_{\alpha\in A}$ if $\operatorname{supp}\psi_\alpha\subseteq U_\alpha$ for every $\alpha$. (Local finiteness makes the sum finite near each point, hence smooth.)
+> A **partition of unity** on $M$ is a family of smooth functions $\{\psi_\alpha\}_{\alpha\in A}$, $\psi_\alpha:M\to[0,1]$, such that (i) the supports $\{\operatorname{supp}\psi_\alpha\}$ are a **locally finite** family; (ii) $\sum_\alpha\psi_\alpha\equiv1$.
+>
+> It is **subordinate to** an open cover $\{U_\alpha\}_{\alpha\in A}$ if $\operatorname{supp}\psi_\alpha\subseteq U_\alpha$ for every $\alpha$. (Local finiteness makes the sum finite near each point, hence smooth.)
 
 > [!theorem] Theorem (Lee Thm 2.23)
 > For every smooth manifold $M$ and every open cover $\mathcal U=\{U_\alpha\}_{\alpha\in A}$ there is a partition of unity $\{\psi_\alpha\}_{\alpha\in A}$ subordinate to $\mathcal U$.
 
 > [!proof]- Proof (compact exhaustion + bump functions)
-> Let $K_1\subseteq K_2\subseteq\cdots$ be a compact exhaustion of $M$ ([[PA12 Separation, Countability and Local Compactness]] §4; exists because $M$ is second-countable, locally compact, Hausdorff), $K_0=K_{-1}=\varnothing$.
+> Let $K_1\subseteq K_2\subseteq\cdots$ be a compact exhaustion of $M$ ([[PA12 Separation, Countability and Local Compactness]] §4; exists because $M$ is second-countable, locally compact, Hausdorff),
+>
+> $$
+> \begin{aligned}
+> K_0&=K_{-1}\\
+> &=\varnothing
+> \end{aligned}.
+> $$
 > *Step 1 (many small bumps).* For $j\ge1$ the set $A_j=K_j\setminus\operatorname{int}K_{j-1}$ is compact and lies in the open set $W_j=\operatorname{int}K_{j+1}\setminus K_{j-2}$. For each $p\in A_j$ pick $\alpha(p)$ with $p\in U_{\alpha(p)}$, and a regular coordinate ball $B_p$ around $p$ with $\overline{B_p}\subseteq U_{\alpha(p)}\cap W_j$. Let $f_p\ge0$ be a smooth bump function with $f_p>0$ exactly on $B_p$ and $\operatorname{supp}f_p=\overline{B_p}$ (§2). The open sets $B_p$ cover the compact $A_j$; choose finitely many, $f_{j,1},\dots,f_{j,N_j}$, with supports in $W_j\cap U_{\alpha(j,k)}$.
 > *Step 2 (locally finite sum).* The collection $\{f_{j,k}\}_{j,k}$ has locally finite supports: $\operatorname{int}K_m$ meets $W_j$ only for $j\le m+1$ (because $K_{j-2}\supseteq K_m$ for $j\ge m+2$), and each $j$ contributes finitely many. So $f=\sum_{j,k}f_{j,k}$ is a smooth function, and $f>0$ everywhere since each $x\in A_j$ lies in some $B_p$ with $f_{j,k}>0$ there.
 > - *Step 3 (normalise and group).* Put $\psi_{j,k}=f_{j,k}/f$ and, for $\alpha\in A$, $\psi_\alpha=\sum_{(j,k):\,\alpha(j,k)=\alpha}\psi_{j,k}$ (a locally finite sum; $=0$ if the index set is empty).
-> - Then $0\le\psi_\alpha\le1$, $\sum_\alpha\psi_\alpha=\sum\psi_{j,k}=1$, the family of supports is locally finite, and $\operatorname{supp}\psi_\alpha=\bigcup\operatorname{supp}\psi_{j,k}\subseteq U_\alpha$ (a locally finite union of closed sets is closed).
+> - Then $0\le\psi_\alpha\le1$,
+>
+>   $$
+>   \begin{aligned}
+>   \sum_\alpha\psi_\alpha&=\sum\psi_{j,k}\\
+>   &=1
+>   \end{aligned},
+>   $$
+>
+>   the family of supports is locally finite, and $\operatorname{supp}\psi_\alpha=\bigcup\operatorname{supp}\psi_{j,k}\subseteq U_\alpha$ (a locally finite union of closed sets is closed).
 > - $\square$
 
 > [!example] A partition of unity on $\mathbb R$, with numbers
@@ -161,7 +183,9 @@ Numbers (`dm_numbers.py`): $f(0.01)=3.7\times10^{-44}$ and $f(t)/t^k$ at $t=0.01
 > **2.** Then $\psi_B=0$ on $A$ (its support lies in $M\setminus A$), so $\psi=\psi_U=1-\psi_B=1$ on $A$ and $\operatorname{supp}\psi_U\subseteq U$. $\square$
 
 > [!theorem] Extension lemma for smooth functions (Lee Lemma 2.26)
-> Let $A\subseteq M$ be closed and $f:A\to\mathbb R^k$ a function that extends smoothly *near each point of $A$* (i.e. $f$ is smooth in the sense that each $p\in A$ has a neighbourhood $W_p$ and a smooth $\tilde f_p:W_p\to\mathbb R^k$ with $\tilde f_p|_{W_p\cap A}=f|_{W_p\cap A}$). For every open $U\supseteq A$ there is a smooth $\tilde f:M\to\mathbb R^k$ with $\tilde f|_A=f$ and $\operatorname{supp}\tilde f\subseteq U$.
+> Let $A\subseteq M$ be closed and $f:A\to\mathbb R^k$ a function that extends smoothly *near each point of $A$* (i.e. $f$ is smooth in the sense that each $p\in A$ has a neighbourhood $W_p$ and a smooth $\tilde f_p:W_p\to\mathbb R^k$ with $\tilde f_p|_{W_p\cap A}=f|_{W_p\cap A}$).
+>
+> For every open $U\supseteq A$ there is a smooth $\tilde f:M\to\mathbb R^k$ with $\tilde f|_A=f$ and $\operatorname{supp}\tilde f\subseteq U$.
 
 > [!proof] Proof · Extension lemma for smooth functions (Lee Lemma 2.26)
 > - Cover $A$ by the $W_p\cap U$ and $M$ by adding $M\setminus A$ (where define $\tilde f_0=0$).

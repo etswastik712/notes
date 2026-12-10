@@ -47,7 +47,9 @@ tags: [subject/eco-evo, type/chapter, taught, extra/book, extra/beyond, src/slid
 > [!definition] Definition (Zimmer and Emlen 2013, slide 1)
 > **Natural selection is the differential survival and reproduction of individuals due to differences in phenotype.**
 
-The lecture adds that the distinction between natural and artificial selection "is rather… artificial and persists in the literature primarily due to historical reasons"; modern books often drop it. Freeman & Herron open Chapter 3 the same way: Darwin "realized that a process much like artificial selection happens automatically in nature" (p. 77).
+The lecture adds that the distinction between natural and artificial selection "is rather… artificial and persists in the literature primarily due to historical reasons"; modern books often drop it.
+
+Freeman & Herron open Chapter 3 the same way: Darwin "realized that a process much like artificial selection happens automatically in nature" (p. 77).
 
 > [!key] Darwin's four postulates and the consequence (Freeman & Herron p. 77)
 > 1. Individuals within a population **differ** from one another.
@@ -113,7 +115,9 @@ F&H add: small changes over short spans **accumulate** into larger changes over 
 - **"The mess that is natural selection"** (sl. 10): the cycle genes → genotype → (with the **biotic and abiotic environment**) phenotype → selection → meiosis → fertilisation → genes, with **chance** tempering every step. The wrap-up lecture's caption: "**Selection acts on phenotypes; genotypes get selected; genes get differentially transmitted to the offspring**" ([[Putting it all together_13-11-2026.pdf#page=13|wrap-up slide 13]]).
 
 > [!pitfall] Natural selection is not evolution
-> Selection is one cause of evolution (with drift, mutation, migration, non-random mating: the broken HW assumptions of [[EE09 Hardy-Weinberg Equilibrium]]); and selection without heritable variation produces no evolution. The wrap-up lecture lists "natural selection is not evolution" among its chief messages ([[Putting it all together_13-11-2026.pdf#page=13|slide 13]]).
+> Selection is one cause of evolution (with drift, mutation, migration, non-random mating: the broken HW assumptions of [[EE09 Hardy-Weinberg Equilibrium]]); and selection without heritable variation produces no evolution.
+>
+> The wrap-up lecture lists "natural selection is not evolution" among its chief messages ([[Putting it all together_13-11-2026.pdf#page=13|slide 13]]).
 
 ## 6. What selection is not
 <span class="scope-taught">taught</span> *[[Selection_Class Lecture.pdf#page=11|slides 11–15]]* · <span class="scope-extra-book">extra · book</span> *F&H pp. 91–92*
@@ -183,7 +187,9 @@ $\Delta p$ carries the factor $pq$: selection is slow when either allele is rare
 
 ## Map of this chapter
 > [!connection] How EE10 connects
-> **Builds on:** [[EE09 Hardy-Weinberg Equilibrium]] (the null model selection departs from), [[EE08 Evolution - An Introduction]] (Darwin's logic). **Ecology chapters seen again:** [[EE05 Predation]] (predators as agents of selection: the *Gambusia* gonopodium), [[EE04 Competition and Invasions]] (*G. magnirostris* changing selection on *G. fortis* in 2004: competition as a selective force), [[EE07 Conservation Biology]] (environment changing faster than selection can follow → extinction).
+> **Builds on:** [[EE09 Hardy-Weinberg Equilibrium]] (the null model selection departs from), [[EE08 Evolution - An Introduction]] (Darwin's logic).
+>
+> **Ecology chapters seen again:** [[EE05 Predation]] (predators as agents of selection: the *Gambusia* gonopodium), [[EE04 Competition and Invasions]] (*G. magnirostris* changing selection on *G. fortis* in 2004: competition as a selective force), [[EE07 Conservation Biology]] (environment changing faster than selection can follow → extinction).
 > **Concepts:** [[Natural Selection]] · [[Modes of Selection]] · [[Heritability]] · [[Darwin's Finches on Daphne Major]] · [[Fitness and Relative Fitness]] · [[Hardy-Weinberg Equilibrium]] · [[Population Thinking]]
 > **Other subjects:** [[CL20 ENSO and the Walker Circulation]] (the 1983 El Niño that reversed selection) · [[Probability - Course Map]] (regression of offspring on parents; replicate stochastic trajectories)
 

@@ -106,7 +106,9 @@ For solids and liquids $P\Delta V$ is tiny ($1\ \mathrm{cm^3}$ at 1 bar is $0.1$
 - Rewriting the equation with twice the coefficients doubles $\Delta_rH$.
 - The **standard** values $\Delta_rH^\circ$ refer to every substance in its **standard state**: pure, at the standard pressure $P^\circ=1$ bar (the older convention is 1 atm; the difference is negligible for the numbers here), and at the stated temperature, usually 298.15 K. Exothermic: $\Delta_rH<0$; endothermic: $\Delta_rH>0$ (heat measured from the *system's* point of view, the chemistry sign).
 
-The **standard enthalpy of formation** $\Delta_fH^\circ$ of a compound is $\Delta_rH^\circ$ of the reaction that forms one mole of it from its elements in their most stable forms (graphite, O$_2$(g), H$_2$(g), …), and is **zero for the elements** by definition. For example (Schroeder's table, 298 K, kJ mol$^{-1}$): CO$_2$(g) $-393.51$; H$_2$O(l) $-285.83$; H$_2$O(g) $-241.82$; CO(g) $-110.53$; CH$_4$(g) $-74.81$; NH$_3$(g) $-46.11$; C(diamond) $+1.895$.
+The **standard enthalpy of formation** $\Delta_fH^\circ$ of a compound is $\Delta_rH^\circ$ of the reaction that forms one mole of it from its elements in their most stable forms (graphite, O$_2$(g), H$_2$(g), …), and is **zero for the elements** by definition.
+
+For example (Schroeder's table, 298 K, kJ mol$^{-1}$): CO$_2$(g) $-393.51$; H$_2$O(l) $-285.83$; H$_2$O(g) $-241.82$; CO(g) $-110.53$; CH$_4$(g) $-74.81$; NH$_3$(g) $-46.11$; C(diamond) $+1.895$.
 
 ### 2.2 $\Delta_rH$ versus $\Delta_rU$ #quiz/th-tut1 #quiz/th-tut2
 With $H=U+PV$ at constant $T$ and $P$, $\Delta_rH=\Delta_rU+\Delta_r(PV)$. Solids and liquids contribute negligibly; the gases, treated as ideal, contribute $PV=n_gRT$:
@@ -125,7 +127,11 @@ At 298.15 K, $RT=2.479$ kJ mol$^{-1}$.
 > - Reversing a reaction reverses its enthalpy change, like walking down a flight of stairs. Adding reaction steps cancels intermediate landings.
 > - Only the starting and ending levels survive.
 
-**Hess's law:** because $H$ is a state function, the enthalpy change of a reaction depends only on its initial and final states, not on the route. Hence if reaction (3) is the sum of reactions (1) and (2), $\Delta H_3=\Delta H_1+\Delta H_2$; reversing a reaction changes the sign; multiplying it by $k$ multiplies $\Delta H$ by $k$. For a reaction with tabulated formation enthalpies,
+**Hess's law:** because $H$ is a state function, the enthalpy change of a reaction depends only on its initial and final states, not on the route.
+
+Hence if reaction (3) is the sum of reactions (1) and (2), $\Delta H_3=\Delta H_1+\Delta H_2$; reversing a reaction changes the sign; multiplying it by $k$ multiplies $\Delta H$ by $k$.
+
+For a reaction with tabulated formation enthalpies,
 $$\Delta_rH^\circ=\sum_{\rm products}\nu\,\Delta_fH^\circ-\sum_{\rm reactants}|\nu|\,\Delta_fH^\circ\qquad(\text{route: reactants}\to\text{elements}\to\text{products}).$$
 
 > [!example] Combustion of methane (recomputed)
@@ -139,7 +145,9 @@ $$\Delta_rH^\circ=\sum_{\rm products}\nu\,\Delta_fH^\circ-\sum_{\rm reactants}|\
 > *Sanity check:* the hydration of the doubly charged, small Mg$^{2+}$ ion is about five times that of Cl$^-$: charge and size set the strength of the ion–water interaction, and nearly all the $2526$ kJ needed to pull the lattice apart is paid back by the hydration of the ions, leaving a small net $-155$.
 
 > [!pitfall] Signs in a cycle
-> Every step must be written in the direction you traverse it. "Enthalpy of hydration" is negative (exothermic) while "lattice dissociation enthalpy" is positive; if the textbook quotes the *lattice formation* enthalpy ($-2526$), the sign of that step flips. The check is that the sum around the closed loop is zero: $+2526-1919-762+155=0$.
+> Every step must be written in the direction you traverse it. "Enthalpy of hydration" is negative (exothermic) while "lattice dissociation enthalpy" is positive; if the textbook quotes the *lattice formation* enthalpy ($-2526$), the sign of that step flips.
+>
+> The check is that the sum around the closed loop is zero: $+2526-1919-762+155=0$.
 
 ## 4. Kirchhoff's law: reaction enthalpy at another temperature #quiz/th-tut2
 
@@ -187,7 +195,9 @@ $$\boxed{\ \frac{\mathrm d\,\Delta_rH}{\mathrm dT}=\Delta_rC_p,\qquad\Delta_rH(T
 > In an insulated calorimeter the water warms because the reaction loses energy. Keep the two signs separate before calculating a molar enthalpy.
 
 > [!definition] Definition
-> A **calorimeter** is a vessel that isolates (as well as possible) a reaction from its surroundings and measures the temperature change of the vessel and its contents. If the heat released by the reaction, $q_{\rm released}$, goes entirely into a body of **heat capacity** $C$ (the calorimeter plus its contents) that rises by $\Delta T$, then
+> A **calorimeter** is a vessel that isolates (as well as possible) a reaction from its surroundings and measures the temperature change of the vessel and its contents.
+>
+> If the heat released by the reaction, $q_{\rm released}$, goes entirely into a body of **heat capacity** $C$ (the calorimeter plus its contents) that rises by $\Delta T$, then
 > $$q_{\rm released}=C\,\Delta T,\qquad\Delta_{\rm rxn}=-\frac{q_{\rm released}}{n}\ \ (\text{per mole of the reactant that sets the extent}).$$
 > $C$ is found by **calibration**: burn a standard (benzoic acid) or dissipate a known electrical energy $IVt$.
 
@@ -340,7 +350,9 @@ In an insulated cup open to the atmosphere $P$ is constant and $q_P=\Delta H$.
 > $\Delta_rH^\circ(T_2)=\Delta_rH^\circ(T_1)+\int_{T_1}^{T_2}\Delta_rC_p^\circ\,\mathrm dT$ holds **at constant $P$ and within one phase** (no phase change of any species between $T_1$ and $T_2$), with $\Delta_rC_p^\circ=\sum_{\rm products}\nu C_{p,m}-\sum_{\rm reactants}\nu C_{p,m}$ ("weighted by stoichiometric coefficients"); the notebook's **second assumption** is that $C_p$ does not change over the temperature range, which turns the integral into $\Delta_rC_p\,\Delta T$ (used in Tutorial 2 Q1 and Q4). "To measure enthalpy at different $T$ we need fixed $P$ and no phase change."
 
 > [!example] Calorimetry with a hot metal block (p. 23)
-> A copper block ($120$ g, specific heat $0.39$ J g$^{-1}$K$^{-1}$, initial temperature $T_2$) is dropped into $150$ g of water at $25$ °C in a sealed styrofoam cup; the final temperature is $30$ °C. Heat gained by the water: $q=mc\Delta T=150\times4.18\times5=\mathbf{3135}$ J. The copper loses the same (insulated cup): $-3135=120\times0.39\times(30-T_2)$, so $T_2=30+\dfrac{3135}{46.8}=\mathbf{96.99}$ °C (the page: $96.98$, rounding). Same method as Tutorial 2 Q6 (§5.2), with the unknown being the initial temperature of the hot body.
+> A copper block ($120$ g, specific heat $0.39$ J g$^{-1}$K$^{-1}$, initial temperature $T_2$) is dropped into $150$ g of water at $25$ °C in a sealed styrofoam cup; the final temperature is $30$ °C. Heat gained by the water: $q=mc\Delta T=150\times4.18\times5=\mathbf{3135}$ J. The copper loses the same (insulated cup): $-3135=120\times0.39\times(30-T_2)$, so $T_2=30+\dfrac{3135}{46.8}=\mathbf{96.99}$ °C (the page: $96.98$, rounding).
+>
+> Same method as Tutorial 2 Q6 (§5.2), with the unknown being the initial temperature of the hot body.
 
 > [!key] Constant-$V$ calorimetry in one line (p. 24)
 > The bomb calorimeter measures $\Delta U$: heat released $\propto\Delta T$ of the water bath, $q_{\rm released}=-C_{\rm cal}\Delta T$; $C_{\rm cal}$ is found by burning a **reference material (benzoic acid)** and calibrating; the sketch labels the steel box, sample, ignition wire, thermometer and water. (The same page begins the microstates topic: phase space of $N$ particles has $6N$ coordinates, "every other motion other than vibration can be frozen", and Boltzmann's $S=k_B\ln\Omega$, with entropy increase as maximising the probability of the event: [[TH09 Microstates Macrostates and Multiplicity]].)

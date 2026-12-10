@@ -60,7 +60,11 @@ Slide 8 adds the *language* of the model: mass conservation, force balance, stea
 
 <!-- ls-depth:LS01:1 -->
 > [!intuition] Why a *physics* course about landscapes? (context)
-> Geomorphology began as description: **G. K. Gilbert** (1870s–90s, the Henry Mountains) already thought in terms of *rates, forces and equilibrium*, **W. M. Davis** (1899) replaced that by a *cycle* (youth, maturity, old age), and **J. T. Hack** (1960) returned to the idea that a landscape in *steady state* has all its slopes adjusted to each other. What changed after about 1985 is that we can finally **date** things (cosmogenic nuclides, thermochronology, OSL), so models must now get not only the *shape* but also the *rate* right (A&A §1.4). This course is the physics-first version: conservation laws, transport laws (rheology) and the size/frequency of events.
+> Geomorphology began as description: **G. K. Gilbert** (1870s–90s, the Henry Mountains) already thought in terms of *rates, forces and equilibrium*, **W. M. Davis** (1899) replaced that by a *cycle* (youth, maturity, old age), and **J. T. Hack** (1960) returned to the idea that a landscape in *steady state* has all its slopes adjusted to each other.
+>
+> What changed after about 1985 is that we can finally **date** things (cosmogenic nuclides, thermochronology, OSL), so models must now get not only the *shape* but also the *rate* right (A&A §1.4).
+>
+> This course is the physics-first version: conservation laws, transport laws (rheology) and the size/frequency of events.
 > *Where to read more:* Anderson and Anderson (A&A) ch. 1 ([[geomorphology-the-mechanics-and-chemistry-of-landscapes-9780521519786-0521519780_compress.pdf#page=23|PDF pp.23–26]]); Huggett, *Fundamentals of Geomorphology*, ch. 1 on system dynamics and equilibrium ([[Fundamentals of Geomorphology (Fundamentals of Physical Geography) - Second Edition (Richar Huggett) (z-library.sk, 1lib.sk, z-lib.sk).pdf#page=36|PDF p.36]]).
 
 > [!key] 🟡 Extra · book: the three guiding principles of A&A (ch. 1)
@@ -69,7 +73,13 @@ Slide 8 adds the *language* of the model: mass conservation, force balance, stea
 > 3. **Event size and frequency.** A landscape feels many small events and a few huge ones; the question is which do the *work* (§ "Which events build the landscape?" below).
 
 > [!derivation] Derivation · 🔵 Extra (my derivation): the master equation behind principle 1
-> Take a control volume with cross-section $A$ and length $\mathrm dx$ along $x$, containing a quantity of density $c$ (per unit volume). Let $q(x,t)$ be the flux (quantity per unit area per unit time) in $+x$ and $P$ the net production per unit volume per time (negative for decay). During $\mathrm dt$, the left face admits $Aq(x)\,\mathrm dt$ and the right face loses $Aq(x+\mathrm dx)\,\mathrm dt$. Internal production supplies $PA\,\mathrm dx\,\mathrm dt$. Divide by $\mathrm dt$ and by the fixed cell volume before taking its length to zero:
+> Take a control volume with cross-section $A$ and length $\mathrm dx$ along $x$, containing a quantity of density $c$ (per unit volume).
+>
+> Let $q(x,t)$ be the flux (quantity per unit area per unit time) in $+x$ and $P$ the net production per unit volume per time (negative for decay).
+>
+> During $\mathrm dt$, the left face admits $Aq(x)\,\mathrm dt$ and the right face loses $Aq(x+\mathrm dx)\,\mathrm dt$. Internal production supplies $PA\,\mathrm dx\,\mathrm dt$.
+>
+> Divide by $\mathrm dt$ and by the fixed cell volume before taking its length to zero:
 > $$
 > \begin{aligned}
 > A\,\mathrm dx\,\partial_t c&=Aq(x)-Aq(x+\mathrm dx)+PA\,\mathrm dx,\\
@@ -108,7 +118,9 @@ Slide 8 adds the *language* of the model: mass conservation, force balance, stea
 
 ## Landscapes are dynamic: the kinematic bookkeeping
 
-Slide 8 lists what changes a landscape: *uplift, exhumation and subsidence* (vertical mass flux caused by force imbalance), *weathering* (physical and chemical), and *erosion and deposition* (“horizontal” mass transport by viscous flow of mantle/ice/water/air, by deformation and fracture of solids in earthquakes, and by gravity-driven flow of solids in landslides). To use these words rigorously we need precise definitions.
+Slide 8 lists what changes a landscape: *uplift, exhumation and subsidence* (vertical mass flux caused by force imbalance), *weathering* (physical and chemical), and *erosion and deposition* (“horizontal” mass transport by viscous flow of mantle/ice/water/air, by deformation and fracture of solids in earthquakes, and by gravity-driven flow of solids in landslides).
+
+To use these words rigorously we need precise definitions.
 
 
 > [!definition] Definition: Uplift, exhumation, denudation
@@ -145,9 +157,13 @@ Slide 8 lists what changes a landscape: *uplift, exhumation and subsidence* (ver
 > [!derivation] Derivation · 🔵 Extra (my derivation): how fast does a landscape forget? Response time and the low-pass filter
 > A landscape that is pushed away from its equilibrium form $z_{eq}$ relaxes back at a rate proportional to the distance (this is exactly what diffusion, stream-power incision or ice flow do to a small perturbation; see the response times in LS12, LS14, LS16):
 > $$\frac{\mathrm dz}{\mathrm dt}=-\frac{z-z_{eq}(t)}{\tau}.$$
-> **Step forcing.** If $z_{eq}$ jumps by $\Delta$ at $t=0$ then $z-z_{eq}$ decays as $e^{-t/\tau}$: after $\tau$ the adjustment is $63\,\%$ complete, after $3\tau$ it is $95\,\%$. **Periodic forcing** $z_{eq}=A\sin\omega t$: the steady response is $z=\dfrac{A}{\sqrt{1+\omega^2\tau^2}}\sin(\omega t-\phi)$ with $\phi=\arctan\omega\tau$. (*Proof:* try $z=B\sin(\omega t-\phi)$; $\omega\tau B\cos(\omega t-\phi)+B\sin(\omega t-\phi)=A\sin\omega t$; write $\sin\omega t=\sin\big((\omega t-\phi)+\phi\big)$ and match the $\sin(\omega t-\phi)$ and $\cos(\omega t-\phi)$ parts: $B=A\cos\phi$ and $\omega\tau B=A\sin\phi$, so $\tan\phi=\omega\tau$ and $B=A\cos\phi=A/\sqrt{1+\omega^2\tau^2}$.)
+> **Step forcing.** If $z_{eq}$ jumps by $\Delta$ at $t=0$ then $z-z_{eq}$ decays as $e^{-t/\tau}$: after $\tau$ the adjustment is $63\,\%$ complete, after $3\tau$ it is $95\,\%$.
+>
+> **Periodic forcing** $z_{eq}=A\sin\omega t$: the steady response is $z=\dfrac{A}{\sqrt{1+\omega^2\tau^2}}\sin(\omega t-\phi)$ with $\phi=\arctan\omega\tau$. (*Proof:* try $z=B\sin(\omega t-\phi)$; $\omega\tau B\cos(\omega t-\phi)+B\sin(\omega t-\phi)=A\sin\omega t$; write $\sin\omega t=\sin\big((\omega t-\phi)+\phi\big)$ and match the $\sin(\omega t-\phi)$ and $\cos(\omega t-\phi)$ parts: $B=A\cos\phi$ and $\omega\tau B=A\sin\phi$, so $\tan\phi=\omega\tau$ and $B=A\cos\phi=A/\sqrt{1+\omega^2\tau^2}$.)
 > *Meaning:* if the forcing is **slow** compared with the response ($\omega\tau\ll1$) the landscape tracks it (amplitude 1, no lag: *quasi-equilibrium*); if it is **fast** ($\omega\tau\gg1$) the landscape **averages it out**, amplitude falls as $1/\omega\tau$, and it lags by a quarter period.
-> **Numbers** (`scripts/ls_depth_numbers.py`): a 100 m hillslope with $D=0.01\ \mathrm{m^2\,yr^{-1}}$ has $\tau=L^2/D=10^6$ yr, so the 41 kyr obliquity cycle is attenuated to **0.65 %** of its amplitude (phase lag 90°, i.e. about 10 kyr): the *form* of such a hillslope records the long-term uplift, not the ice-age climate cycles. A fast system ($\tau=10$ kyr) follows a 100 kyr cycle with **85 %** of the amplitude and a 9 kyr lag; an *alluvial* channel that adjusts its slope and width by moving sediment ($\tau\sim10^2$–$10^3$ yr) follows it essentially perfectly, whereas a *bedrock* river must cut down through rock and has $\tau\sim10^5$–$10^6$ yr (a knickpoint needs $\sim0.6$ Myr to travel 30 km up a 100 km² basin; computed in [[LS16 Fluvial Landscapes]]).
+> **Numbers** (`scripts/ls_depth_numbers.py`): a 100 m hillslope with $D=0.01\ \mathrm{m^2\,yr^{-1}}$ has $\tau=L^2/D=10^6$ yr, so the 41 kyr obliquity cycle is attenuated to **0.65 %** of its amplitude (phase lag 90°, i.e. about 10 kyr): the *form* of such a hillslope records the long-term uplift, not the ice-age climate cycles.
+>
+> A fast system ($\tau=10$ kyr) follows a 100 kyr cycle with **85 %** of the amplitude and a 9 kyr lag; an *alluvial* channel that adjusts its slope and width by moving sediment ($\tau\sim10^2$–$10^3$ yr) follows it essentially perfectly, whereas a *bedrock* river must cut down through rock and has $\tau\sim10^5$–$10^6$ yr (a knickpoint needs $\sim0.6$ Myr to travel 30 km up a 100 km² basin; computed in [[LS16 Fluvial Landscapes]]).
 
 ![[fig_ls01_magfreq_filter.png]]
 *Figure LS01.2. Right: the low-pass-filter response above; the two dots are the worked cases (slow hillslope versus 41-kyr forcing; fast system versus 100-kyr forcing). Left: see the next section.*
@@ -212,7 +228,13 @@ Every chapter below quotes a length and a time; their orders of magnitude organi
 
 <!-- ls-depth:LS01:3 -->
 > [!derivation] Derivation · 🔵 Extra (my illustration): which events build a landscape? Magnitude, frequency and work
-> Let events of size $q$ (a flood discharge, a rainstorm, an earthquake) occur with probability density $f(q)$, and let one event of size $q$ do work $W(q)$. The **total work** done by events of size near $q$ is $W(q)f(q)\,\mathrm dq$; the **effective** (formative) event is where this product peaks. Take a log-normal $f$ (median 1, $\sigma_{\ln q}=1$, a reasonable model for river peaks) and a transport law $W\propto q^b$ (for sediment transport $b\sim2$–3; with a threshold $W\propto(q-q_c)^b$). Then $q^bf(q)\,q$ (per unit $\ln q$) is again a Gaussian in $\ln q$ centred at $\ln q^*=b\sigma^2$, so
+> Let events of size $q$ (a flood discharge, a rainstorm, an earthquake) occur with probability density $f(q)$, and let one event of size $q$ do work $W(q)$.
+>
+> The **total work** done by events of size near $q$ is $W(q)f(q)\,\mathrm dq$; the **effective** (formative) event is where this product peaks.
+>
+> Take a log-normal $f$ (median 1, $\sigma_{\ln q}=1$, a reasonable model for river peaks) and a transport law $W\propto q^b$ (for sediment transport $b\sim2$–3; with a threshold $W\propto(q-q_c)^b$).
+>
+> Then $q^bf(q)\,q$ (per unit $\ln q$) is again a Gaussian in $\ln q$ centred at $\ln q^*=b\sigma^2$, so
 > $$q^*=e^{b\sigma^2}\times\text{median}:\qquad b=1:\ 2.7;\quad b=2:\ 7.4;\quad b=3:\ 20\ \text{times the median}$$
 > (computed numerically: `scripts/ls_depth_numbers.py` reproduces $2.72$, $7.39$, $20.1$). **The steeper the transport law, the larger and rarer the formative event:** with $b=3$ about **74 %** of the total work comes from events more than ten times the median, with $b=1$ only **10 %**. If instead event sizes follow a power law (heavy tail) $P(Q>q)\propto q^{-\alpha}$, the integral $\int q^bf\,\mathrm dq$ converges at large $q$ only if $b<\alpha$: for $b\ge\alpha$ the **largest events dominate without limit**, which is the mathematical content of A&A's "neo-catastrophist" remark that single huge floods, tsunamis or impacts can write a signature that thousands to millions of years cannot erase. (The classic study is Wolman and Miller 1960, quoted from memory; A&A discuss the idea on p. 7 = PDF p. 25.)
 > *Link:* heavy-tailed laws are the Pareto distribution of [[Pareto Distribution|Pareto]] and the extreme-value (Gumbel) distribution of [[Gumbel Distribution|Gumbel]] in the probability notes ([[Probability - Course Map]]); landslide sizes ([[LS13 Landslides]]) and earthquakes ([[LS09 Faults and Earthquakes]]) are the clearest geomorphic power laws.
@@ -297,7 +319,9 @@ Slides 21–24 show the landscape around the campus: the Deccan Traps of the Sah
 ![[pre_015.jpg|520]]
 
 > [!example] 🖼 Reading the diagram: Slide 15: Google-Earth tour: a braided river leaving the mountains
-> A braided gravel-bed river (light bars separated by channels) leaves forested foothills (lat 26.69° N, lon 86.94° E, scale bar 8 km) and spreads on its fan; an abandoned meander loop (circular scar at the centre) shows channel migration. It illustrates fluxes of water and sediment and the lateral mobility of alluvial rivers ([[LS16 Fluvial Landscapes]]).
+> A braided gravel-bed river (light bars separated by channels) leaves forested foothills (lat 26.69° N, lon 86.94° E, scale bar 8 km) and spreads on its fan; an abandoned meander loop (circular scar at the centre) shows channel migration.
+>
+> It illustrates fluxes of water and sediment and the lateral mobility of alluvial rivers ([[LS16 Fluvial Landscapes]]).
 
 ![[pre_016.jpg|520]]
 
@@ -317,7 +341,9 @@ Slides 21–24 show the landscape around the campus: the Deccan Traps of the Sah
 ![[pre_019.jpg|520]]
 
 > [!example] 🖼 Reading the diagram: Slide 19: Google-Earth exercise 2: write a story about a dynamic landscape
-> Text slide. Exercise: use Google Earth to tell the story of a *dynamic* landscape in the Indian subcontinent using its tools (distance and area, elevation profile, historical imagery); discuss vertical and horizontal scales, formation and history, whether it is evolving, going up or down or shifting horizontally, the fluxes of wind, water, ice, sediment, rock, human imprint, Earth-system feedbacks and analogues on Mars or the Moon; check recent papers; Sentinel Hub is an alternative tool.
+> Text slide.
+>
+> Exercise: use Google Earth to tell the story of a *dynamic* landscape in the Indian subcontinent using its tools (distance and area, elevation profile, historical imagery); discuss vertical and horizontal scales, formation and history, whether it is evolving, going up or down or shifting horizontally, the fluxes of wind, water, ice, sediment, rock, human imprint, Earth-system feedbacks and analogues on Mars or the Moon; check recent papers; Sentinel Hub is an alternative tool.
 
 
 <!-- ls-depth:LS01:4 -->

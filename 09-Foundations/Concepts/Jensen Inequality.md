@@ -22,7 +22,9 @@ tags: [subject/foundations, type/concept, taught, extra/beyond, src/argha, statu
 
 *Proof.* A convex $\phi$ lies above its tangent at $\mu=\mathbb E[X]$: $\phi(x)\ge\phi(\mu)+\phi'(\mu)(x-\mu)$. Take the expectation; the linear term vanishes. ∎
 
-**Climate.** Emission $\sigma T^4$ is convex, so $\langle T^4\rangle\ge\langle T\rangle^4$: a non-uniform planet radiates more than a uniform one of the same mean $T$, and treating the planet as uniform *over*-estimates the temperature needed for balance (Argha L3 slide 39, Mercury). Half at 250 K, half at 350 K: $\bar T=300$ K but $\langle T^4\rangle^{1/4}=311.8$ K. For small fluctuations $\langle T^4\rangle^{1/4}\approx\bar T\,(1+\tfrac32\,\mathrm{Var}(T)/\bar T^2)$.
+**Climate.** Emission $\sigma T^4$ is convex, so $\langle T^4\rangle\ge\langle T\rangle^4$: a non-uniform planet radiates more than a uniform one of the same mean $T$, and treating the planet as uniform *over*-estimates the temperature needed for balance (Argha L3 slide 39, Mercury).
+
+Half at 250 K, half at 350 K: $\bar T=300$ K but $\langle T^4\rangle^{1/4}=311.8$ K. For small fluctuations $\langle T^4\rangle^{1/4}\approx\bar T\,(1+\tfrac32\,\mathrm{Var}(T)/\bar T^2)$.
 
 **Ecology.** Growth rates are nonlinear in the environment: with a convex rate, a fluctuating environment raises mean growth; with a concave rate (typical near saturation) it lowers it.
 

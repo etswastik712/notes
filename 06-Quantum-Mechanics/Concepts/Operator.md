@@ -24,7 +24,9 @@ tags: [subject/qm, type/concept, taught, src/lecture-notes, status/draft]
 ## Actions
 $\hat pe^{ikx}=\hbar k\,e^{ikx}$ (same function times a number); $\hat p\cos kx=i\hbar k\sin kx$ (different function); $\hat H\cos kx=\frac{\hbar^2k^2}{2m}\cos kx$ ($V=0$); $\hat P\cos kx=+\cos kx$, $\hat P\sin kx=-\sin kx$.
 
-**Why operators at all?** Classically an observable is a number $A(x,p)$; a quantum state need not contain a definite value, so the observable must be something that returns **possible results, their probabilities and the post-measurement state**. Non-commuting operators encode that two quantities cannot both be sharp (numbers always commute).
+**Why operators at all?** Classically an observable is a number $A(x,p)$; a quantum state need not contain a definite value, so the observable must be something that returns **possible results, their probabilities and the post-measurement state**.
+
+Non-commuting operators encode that two quantities cannot both be sharp (numbers always commute).
 
 > [!pitfall] Order matters
 > $\hat A\hat B\ne\hat B\hat A$ in general ([[Commutator]]). Operators act on whatever stands to their right, including the factor $x$ in $\hat p(x\psi)$.

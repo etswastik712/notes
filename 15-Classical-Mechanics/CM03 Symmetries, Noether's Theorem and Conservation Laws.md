@@ -20,7 +20,9 @@ tags: [subject/classical-mechanics, type/chapter, taught, extra/book, extra/beyo
 > [!warning] Source status (every citation below was read in this session)
 > Overview block 2: "the symmetries and additive conserved quantities for closed systems". No IISERP lecture notes exist in the folder.
 >
-> **Read directly:** Landau-Lifshitz Vol. 1 §6 (energy, printed pp. 13-15), §7 (momentum, pp. 15-16, with the potential-step problem), §8 (centre of mass, pp. 16-18, with the action-transformation problem), §9 (angular momentum, pp. 18-20); Goldstein-Poole-Safko 3rd ed. §2.6 (pp. 54-59) and §2.7 (pp. 60-63); Arnold §20 *Noether's theorem* (printed pp. 88-90, statement, proof, examples 1-2 and footnote 38). **Not cited because not read:** LL §10 (mechanical similarity), Goldstein §13.7 (Noether's theorem for fields), Gregory Ch. 12, Thornton §7.9, the remainder of Arnold §20.
+> **Read directly:** Landau-Lifshitz Vol. 1 §6 (energy, printed pp. 13-15), §7 (momentum, pp. 15-16, with the potential-step problem), §8 (centre of mass, pp. 16-18, with the action-transformation problem), §9 (angular momentum, pp. 18-20); Goldstein-Poole-Safko 3rd ed. §2.6 (pp. 54-59) and §2.7 (pp. 60-63); Arnold §20 *Noether's theorem* (printed pp. 88-90, statement, proof, examples 1-2 and footnote 38).
+>
+> **Not cited because not read:** LL §10 (mechanical similarity), Goldstein §13.7 (Noether's theorem for fields), Gregory Ch. 12, Thornton §7.9, the remainder of Arnold §20.
 
 > [!syllabus] Syllabus map
 > 🟢 **In course overview**: §1 integrals of motion, §2 cyclic coordinates and generalised momenta, §3 energy, §4 momentum, §5 angular momentum, §7 centre of mass and frame dependence.
@@ -37,7 +39,9 @@ tags: [subject/classical-mechanics, type/chapter, taught, extra/book, extra/beyo
 > - transform energy, momentum and angular momentum between inertial frames and use the **centre-of-mass** frame.
 
 > [!intuition] The one-sentence story
-> A symmetry of the Lagrangian is a way of changing the motion that does not change the physics; the conserved quantity is the *rate at which $L$ would change* if the symmetry were broken, and it is conserved because the symmetry is exact. Space being the same everywhere gives momentum, space having no preferred direction gives angular momentum, and time being uniform gives energy.
+> A symmetry of the Lagrangian is a way of changing the motion that does not change the physics; the conserved quantity is the *rate at which $L$ would change* if the symmetry were broken, and it is conserved because the symmetry is exact.
+>
+> Space being the same everywhere gives momentum, space having no preferred direction gives angular momentum, and time being uniform gives energy.
 
 ```mermaid
 flowchart LR
@@ -87,7 +91,13 @@ Goldstein also shows the connection to ordinary momentum: if a change $\delta q_
 ## 3. Energy
 ### 3.1 Homogeneity of time (LL §6)
 > [!derivation] Derivation · Homogeneity of time (LL §6)
-> **1.** If $L$ has no explicit time dependence, $\mathrm dL/\mathrm dt=\sum_i\bigl(\tfrac{\partial L}{\partial q_i}\dot q_i+\tfrac{\partial L}{\partial\dot q_i}\ddot q_i\bigr)$; replacing $\partial L/\partial q_i$ by $\tfrac{\mathrm d}{\mathrm dt}\partial L/\partial\dot q_i$ gives
+> **1.** If $L$ has no explicit time dependence,
+>
+> $$
+> \mathrm dL/\mathrm dt=\sum_i\bigl(\tfrac{\partial L}{\partial q_i}\dot q_i+\tfrac{\partial L}{\partial\dot q_i}\ddot q_i\bigr);
+> $$
+>
+> replacing $\partial L/\partial q_i$ by $\tfrac{\mathrm d}{\mathrm dt}\partial L/\partial\dot q_i$ gives
 >
 > $$
 > \tfrac{\mathrm d}{\mathrm dt}\bigl(\sum_i\dot q_i\tfrac{\partial L}{\partial\dot q_i}-L\bigr)=0.
@@ -156,7 +166,9 @@ $$\mathbf P=\sum_a\frac{\partial L}{\partial\mathbf v_a}=\sum_am_a\mathbf v_a=\t
 > - For $m=1$, $v_1=10$, $U_2-U_1=20$: $v_2=7.746$; $\theta_1=30^\circ$ gives $\sin\theta_2=0.6455$, $\theta_2=40.20^\circ$; beyond the critical angle $\sin\theta_c=v_2/v_1=0.7746$, $\theta_c=50.77^\circ$, the particle is totally reflected (panel A).
 
 ## 5. Isotropy of space: angular momentum (LL §9)
-A rotation of the whole system by an infinitesimal angle $\delta\boldsymbol\phi$ (magnitude = angle, direction = axis, right-hand screw) changes position vectors by $\delta\mathbf r=\delta\boldsymbol\phi\times\mathbf r$ (9.1) and velocities by $\delta\mathbf v=\delta\boldsymbol\phi\times\mathbf v$ (9.2). Requiring $\delta L=\sum_a\bigl(\tfrac{\partial L}{\partial\mathbf r_a}\!\cdot\!\delta\mathbf r_a+\tfrac{\partial L}{\partial\mathbf v_a}\!\cdot\!\delta\mathbf v_a\bigr)=0$, with $\partial L/\partial\mathbf v_a=\mathbf p_a$ and $\partial L/\partial\mathbf r_a=\dot{\mathbf p}_a$, gives $\delta\boldsymbol\phi\!\cdot\!\sum_a(\mathbf r_a\times\dot{\mathbf p}_a+\mathbf v_a\times\mathbf p_a)=\delta\boldsymbol\phi\!\cdot\!\tfrac{\mathrm d}{\mathrm dt}\sum_a\mathbf r_a\times\mathbf p_a=0$, so
+A rotation of the whole system by an infinitesimal angle $\delta\boldsymbol\phi$ (magnitude = angle, direction = axis, right-hand screw) changes position vectors by $\delta\mathbf r=\delta\boldsymbol\phi\times\mathbf r$ (9.1) and velocities by $\delta\mathbf v=\delta\boldsymbol\phi\times\mathbf v$ (9.2).
+
+Requiring $\delta L=\sum_a\bigl(\tfrac{\partial L}{\partial\mathbf r_a}\!\cdot\!\delta\mathbf r_a+\tfrac{\partial L}{\partial\mathbf v_a}\!\cdot\!\delta\mathbf v_a\bigr)=0$, with $\partial L/\partial\mathbf v_a=\mathbf p_a$ and $\partial L/\partial\mathbf r_a=\dot{\mathbf p}_a$, gives $\delta\boldsymbol\phi\!\cdot\!\sum_a(\mathbf r_a\times\dot{\mathbf p}_a+\mathbf v_a\times\mathbf p_a)=\delta\boldsymbol\phi\!\cdot\!\tfrac{\mathrm d}{\mathrm dt}\sum_a\mathbf r_a\times\mathbf p_a=0$, so
 
 $$\mathbf M=\sum_a\mathbf r_a\times\mathbf p_a=\text{const}\qquad(9.3).$$
 
@@ -179,9 +191,22 @@ $$\mathbf M=\sum_a\mathbf r_a\times\mathbf p_a=\text{const}\qquad(9.3).$$
 > **2.** Since $h^s$ preserves $L$, $h^s\circ\varphi$ is also a solution for every $s$.
 >
 > - Define $\Phi(s,t)=h^s(\varphi(t))$ and write $'=\partial_s$, $\dot{}=\partial_t$.
-> - Preserving $L$ means $0=\dfrac{\partial L(\Phi,\dot\Phi)}{\partial s}=\dfrac{\partial L}{\partial q}\Phi'+\dfrac{\partial L}{\partial\dot q}\dot\Phi'$.
+> - Preserving $L$ means
 >
-> **3.** For each fixed $s$, $\Phi(s,\cdot)$ satisfies Lagrange's equations, $\dfrac{\partial L}{\partial q}=\dfrac{\partial}{\partial t}\dfrac{\partial L}{\partial\dot q}$; substituting,
+>   $$
+>   \begin{aligned}
+>   0&=\dfrac{\partial L(\Phi,\dot\Phi)}{\partial s}\\
+>   &=\dfrac{\partial L}{\partial q}\Phi'+\dfrac{\partial L}{\partial\dot q}\dot\Phi'
+>   \end{aligned}.
+>   $$
+>
+> **3.** For each fixed $s$, $\Phi(s,\cdot)$ satisfies Lagrange's equations,
+>
+> $$
+> \dfrac{\partial L}{\partial q}=\dfrac{\partial}{\partial t}\dfrac{\partial L}{\partial\dot q};
+> $$
+>
+> substituting,
 >
 > $$
 > \begin{aligned}
@@ -192,7 +217,9 @@ $$\mathbf M=\sum_a\mathbf r_a\times\mathbf p_a=\text{const}\qquad(9.3).$$
 >
 > Evaluating at $s=0$ gives $\tfrac{\mathrm d}{\mathrm dt}I=0$. ∎
 
-Arnold remarks that $I$ does not depend on the choice of coordinates (it is the rate of change of $L(\mathbf v)$ as $\mathbf v$ varies in $T_xM$ with velocity $\tfrac{\mathrm d}{\mathrm ds}h^sx$), so Noether's theorem holds on manifolds. He adds a warning in footnote 38: some textbooks wrongly assert the converse, that *if $h^s$ merely takes solutions to solutions then it preserves $L$* (false: the dilation $x\to e^sx$ takes free-particle solutions to solutions but multiplies $L=\tfrac12m\dot x^2$ by $e^{2s}$).
+Arnold remarks that $I$ does not depend on the choice of coordinates (it is the rate of change of $L(\mathbf v)$ as $\mathbf v$ varies in $T_xM$ with velocity $\tfrac{\mathrm d}{\mathrm ds}h^sx$), so Noether's theorem holds on manifolds.
+
+He adds a warning in footnote 38: some textbooks wrongly assert the converse, that *if $h^s$ merely takes solutions to solutions then it preserves $L$* (false: the dilation $x\to e^sx$ takes free-particle solutions to solutions but multiplies $L=\tfrac12m\dot x^2$ by $e^{2s}$).
 
 **Examples (Arnold).** *Translations* along $e_1$ for a system whose potential and constraints admit it: $I=P_1$, the first component of the momentum, so the projection of the centre of mass on that axis moves uniformly. *Rotations* about $e_1$: $I=M_1$, the angular momentum about that axis.
 
@@ -237,7 +264,9 @@ Momentum is frame-dependent: with $\mathbf v_a=\mathbf v_a'+\mathbf V$,
 
 $$\mathbf P=\mathbf P'+\mu\mathbf V\ (8.1),\qquad\mu=\sum_am_a.$$
 
-Choosing $\mathbf P'=0$ gives the velocity of the frame in which the system is at rest as a whole, $\mathbf V=\mathbf P/\mu$ (8.2), the velocity of the **centre of mass** $\mathbf R=\sum m_a\mathbf r_a/\sum m_a$ (8.3). The energy in two frames is related by $E=E'+\mathbf V\!\cdot\!\mathbf P'+\tfrac12\mu V^2$ (8.5); in the centre-of-mass frame $E'=E_i$ (the **internal energy**) and
+Choosing $\mathbf P'=0$ gives the velocity of the frame in which the system is at rest as a whole, $\mathbf V=\mathbf P/\mu$ (8.2), the velocity of the **centre of mass** $\mathbf R=\sum m_a\mathbf r_a/\sum m_a$ (8.3).
+
+The energy in two frames is related by $E=E'+\mathbf V\!\cdot\!\mathbf P'+\tfrac12\mu V^2$ (8.5); in the centre-of-mass frame $E'=E_i$ (the **internal energy**) and
 
 $$E=\tfrac12\mu V^2+E_i\qquad(8.4).$$
 
@@ -254,7 +283,9 @@ $$
 > - Cross-check with the reduced mass $m_{\mathrm{red}}=m_1m_2/(m_1+m_2)=0.75$ and relative velocity $(3,-1)$: $\tfrac12m_{\mathrm{red}}v_{\mathrm{rel}}^2=0.5\times0.75\times10=3.75$ ✓.
 
 > [!example] Worked example 6: do the integrals really stay constant? (🔵)
-> Integrating with $10^{-12}$ tolerances: (a) spherical pendulum ($l=1$): $p_\phi=ml^2\sin^2\theta\,\dot\phi$ and $E$ drift by $1.6\times10^{-11}$ and $1.9\times10^{-11}$ over 30 s while $\theta(t)$ oscillates between $0.41$ and $0.83$ (panel B); (b) Kepler orbit $U=-1/r$: $L_z=0.800000$ (drift $1.0\times10^{-11}$), $E=-0.680000$ (drift $1.8\times10^{-11}$). Both are exact symmetries, so the drift is integration error only.
+> Integrating with $10^{-12}$ tolerances: (a) spherical pendulum ($l=1$): $p_\phi=ml^2\sin^2\theta\,\dot\phi$ and $E$ drift by $1.6\times10^{-11}$ and $1.9\times10^{-11}$ over 30 s while $\theta(t)$ oscillates between $0.41$ and $0.83$ (panel B); (b) Kepler orbit $U=-1/r$: $L_z=0.800000$ (drift $1.0\times10^{-11}$), $E=-0.680000$ (drift $1.8\times10^{-11}$).
+>
+> Both are exact symmetries, so the drift is integration error only.
 
 ![[fig_cm03_symmetry.png]]
 

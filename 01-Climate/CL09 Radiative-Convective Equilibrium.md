@@ -47,7 +47,9 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/suha
 > - **§9.5** Manabe–Strickler history and limits of 1-D models
 
 > [!verify] Evidence level for "taught"
-> None of the dated photo slides (7–22 Oct) contains convection or RCE theory (checked all six sets; the ITCZ slide [[22nd Oct.pdf#page=6|22 Oct p6]] only shows a convective tower with low-level convergence). §1–§6 are labelled *taught* because they are in Suhas's pre-midsem notes ([[suhas notes.pdf#page=20|suhas notes pp.20–21]], consolidated by AI: secondary source) **and** in the assigned excerpt of Marshall & Plumb §4.7 ([[climate-suhas merged.pdf#page=1|pp.56–57]]), which say the same thing, and which are in the quiz scope ([[climate_book_notes.pdf#page=3|quiz notes]]). Figures cited by the book (Fig. 3.4, Fig. 4.9, Eq. 4-22) are **not** in your pages; I rebuild the content they carry.
+> None of the dated photo slides (7–22 Oct) contains convection or RCE theory (checked all six sets; the ITCZ slide [[22nd Oct.pdf#page=6|22 Oct p6]] only shows a convective tower with low-level convergence). §1–§6 are labelled *taught* because they are in Suhas's pre-midsem notes ([[suhas notes.pdf#page=20|suhas notes pp.20–21]], consolidated by AI: secondary source) **and** in the assigned excerpt of Marshall & Plumb §4.7 ([[climate-suhas merged.pdf#page=1|pp.56–57]]), which say the same thing, and which are in the quiz scope ([[climate_book_notes.pdf#page=3|quiz notes]]).
+>
+> Figures cited by the book (Fig. 3.4, Fig. 4.9, Eq. 4-22) are **not** in your pages; I rebuild the content they carry.
 
 > [!key] After this chapter you can
 > - explain **why** a purely radiative atmosphere is unstable at the ground, and put numbers on it (jump, lapse rate),
@@ -74,17 +76,31 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/suha
 > - The atmosphere's answer is convection.
 
 > [!extra-beyond]+ 🔵 Extra (beyond): radiative equilibrium of a grey atmosphere, derived
-> **Set-up.** Shortwave all absorbed at the ground, flux $F=\sigma T_e^4=S(1-\alpha)/4=238$ W m⁻² ($T_e=254.6$ K). Longwave: a **grey** absorber with vertical optical depth $\tau$ measured *downward from the top of the atmosphere*, and the two-stream equations with diffusivity factor $D\approx1.66$ (a slanted beam sees optical depth $D\tau$):
+> **Set-up.** Shortwave all absorbed at the ground, flux $F=\sigma T_e^4=S(1-\alpha)/4=238$ W m⁻² ($T_e=254.6$ K).
+>
+> Longwave: a **grey** absorber with vertical optical depth $\tau$ measured *downward from the top of the atmosphere*, and the two-stream equations with diffusivity factor $D\approx1.66$ (a slanted beam sees optical depth $D\tau$):
 > $$\frac{\mathrm dF_\uparrow}{\mathrm d\tau}=D\,(F_\uparrow-\sigma T^4),\qquad\frac{\mathrm dF_\downarrow}{\mathrm d\tau}=D\,(\sigma T^4-F_\downarrow).$$
-> **Radiative equilibrium** means no net heating of any layer, so the net upward flux is constant, $F_\uparrow-F_\downarrow=F$. Subtracting the two equations gives $0=D(F_\uparrow+F_\downarrow-2\sigma T^4)$, i.e. $\sigma T^4=\tfrac12(F_\uparrow+F_\downarrow)$. Adding them gives $\mathrm d(F_\uparrow+F_\downarrow)/\mathrm d\tau=DF$. With $F_\downarrow(0)=0$ at the top, $F_\uparrow+F_\downarrow=F(1+D\tau)$, hence
+> **Radiative equilibrium** means no net heating of any layer, so the net upward flux is constant, $F_\uparrow-F_\downarrow=F$.
+>
+> Subtracting the two equations gives $0=D(F_\uparrow+F_\downarrow-2\sigma T^4)$, i.e. $\sigma T^4=\tfrac12(F_\uparrow+F_\downarrow)$. Adding them gives $\mathrm d(F_\uparrow+F_\downarrow)/\mathrm d\tau=DF$.
+>
+> With $F_\downarrow(0)=0$ at the top, $F_\uparrow+F_\downarrow=F(1+D\tau)$, hence
 > $$\boxed{T^4(\tau)=\tfrac12\,T_e^4\,(1+D\tau)}\tag{CL9.1}$$
 > - **Top** ($\tau\to0$): $T=2^{-1/4}T_e=214$ K, the **skin temperature** (there $F_\downarrow=0$ and $F_\uparrow=F$, so $\sigma T^4=F/2$).
 > - **Just above the ground** ($\tau=\tau_s$): $T_a^4=\tfrac12T_e^4(1+D\tau_s)$.
 > - **The ground** absorbs $F$ of sunlight plus the downward flux and emits $\sigma T_g^4=F_\uparrow(\tau_s)=\sigma T_a^4+F/2$ (since $F_\uparrow=\sigma T^4+F/2$). Therefore
 > $$\sigma\,(T_g^4-T_a^4)=\tfrac12\sigma T_e^4\ \ \text{whatever }\tau_s,\qquad T_g^4=T_e^4\,(1+\tfrac12D\tau_s).\tag{CL9.2}$$
-> **Why there is a jump at all.** The lowest air is heated only by infrared, from the ground below and the air above. The ground is heated by the same downward infrared **plus all the sunlight** $F$. In equilibrium the ground must get rid of that extra $F$ as net upward radiation, and radiation carries a net flux only across a temperature difference. So the ground has to be warmer than the air touching it, by an amount fixed by $F$ alone: $\sigma(T_g^4-T_a^4)=F/2$, whatever the optical depth. Conduction and convection, which would erase the jump in reality, are switched off in pure RE.
+> **Why there is a jump at all.** The lowest air is heated only by infrared, from the ground below and the air above. The ground is heated by the same downward infrared **plus all the sunlight** $F$.
+>
+> In equilibrium the ground must get rid of that extra $F$ as net upward radiation, and radiation carries a net flux only across a temperature difference.
+>
+> So the ground has to be warmer than the air touching it, by an amount fixed by $F$ alone: $\sigma(T_g^4-T_a^4)=F/2$, whatever the optical depth.
+>
+> Conduction and convection, which would erase the jump in reality, are switched off in pure RE.
 > **Numbers** for $\tau_s=2.5$: $T_g=254.6\,(1+2.075)^{1/4}=337.1$ K, $T_a=322.5$ K: a **jump of 14.6 K** at the ground, even though the air has no discontinuity of its own. (For $\tau_s=1$: $T_g=296.1$ K.)
-> **Lapse rate near the ground.** From (CL9.1), $\mathrm dT/\mathrm d\tau=DT_e^4/(8T^3)$ and $\mathrm d\tau/\mathrm dz=-\rho g\,\mathrm d\tau/\mathrm dp$. For an absorber that is partly well mixed and partly water-vapour-like, $\tau(p)=\tau_s[0.2p_*+0.8p_*^4]$ with $p_*=p/p_s$, so $|\mathrm d\tau/\mathrm dz|=3.4\,\tau_s/H$ at the ground ($H=RT/g\approx9.4$ km):
+> **Lapse rate near the ground.** From (CL9.1), $\mathrm dT/\mathrm d\tau=DT_e^4/(8T^3)$ and $\mathrm d\tau/\mathrm dz=-\rho g\,\mathrm d\tau/\mathrm dp$.
+>
+> For an absorber that is partly well mixed and partly water-vapour-like, $\tau(p)=\tau_s[0.2p_*+0.8p_*^4]$ with $p_*=p/p_s$, so $|\mathrm d\tau/\mathrm dz|=3.4\,\tau_s/H$ at the ground ($H=RT/g\approx9.4$ km):
 > $$\Gamma_{RE}\approx\frac{1.66\,(254.6)^4}{8\,(322)^3}\cdot\frac{3.4\times2.5}{9.4\ \mathrm{km}}\approx24\ \mathrm{K\,km^{-1}}\ \ \Big(\gg\Gamma_d=9.8\Big).$$
 > I checked this with a numerical column (see §3): it reproduces $T_g=337.1$ K exactly and gives a ground lapse rate of **23.0 K km⁻¹**. Wallace & Hobbs' radiative-equilibrium curve (Fig. 10.4) has its ground at roughly 330–340 K (read off the figure), in line with this.
 
@@ -125,7 +141,11 @@ The radiative-equilibrium profile of §1 has $\Gamma\approx23\gg9.8$ at the grou
 <span class="scope-extra-book">extra · book</span> *W&H §3.4.2, [[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=94|p.77]]*
 
 > [!extra-book]+ 🟡 Extra (book): derivation from the first law
-> Apply the [[First Law of Thermodynamics]] to a unit mass of air: $\mathrm dq=c_p\,\mathrm dT-\alpha\,\mathrm dp$ ($\alpha=1/\rho$). A parcel that exchanges no heat with its surroundings is **adiabatic**, $\mathrm dq=0$ ([[Adiabatic Process and Potential Temperature]]). Its pressure always equals that of the environment, which is in hydrostatic balance, $\mathrm dp=-\rho g\,\mathrm dz$ ([[CL06 Hydrostatic Balance and Vertical Structure]]). Then
+> Apply the [[First Law of Thermodynamics]] to a unit mass of air: $\mathrm dq=c_p\,\mathrm dT-\alpha\,\mathrm dp$ ($\alpha=1/\rho$).
+>
+> A parcel that exchanges no heat with its surroundings is **adiabatic**, $\mathrm dq=0$ ([[Adiabatic Process and Potential Temperature]]).
+>
+> Its pressure always equals that of the environment, which is in hydrostatic balance, $\mathrm dp=-\rho g\,\mathrm dz$ ([[CL06 Hydrostatic Balance and Vertical Structure]]). Then
 > $$c_p\,\mathrm dT=\alpha\,\mathrm dp=-g\,\mathrm dz\ \Rightarrow\ \Big(\frac{\mathrm dT}{\mathrm dz}\Big)_{\rm parcel}=-\frac{g}{c_p}=-\Gamma_d .\tag{CL9.3}$$
 > - Equivalently $\mathrm d(c_pT+gz)=0$: the **dry static energy** $c_pT+gz$ is conserved. With $c_p=1004$ J kg⁻¹ K⁻¹, $\Gamma_d=9.77$ K km⁻¹.
 > - The *observed* mean lapse rate of the troposphere is 6–7 K km⁻¹ (W&H p.77); the parcel value is a property of the parcel, the observed one a property of the environment.
@@ -140,10 +160,14 @@ The radiative-equilibrium profile of §1 has $\Gamma\approx23\gg9.8$ at the grou
 <span class="scope-extra-book">extra · book</span> *W&H §3.4.3, p.77–78*
 
 > [!extra-book]+ 🟡 Extra (book): potential temperature $\theta$
-> The **potential temperature** is the temperature a parcel would have if brought adiabatically to the reference pressure $p_0=1000$ hPa. Along an adiabat, from (CL9.3) and the ideal gas law ($\alpha\,\mathrm dp=RT\,\mathrm dp/p$): $c_p\,\mathrm dT=RT\,\mathrm dp/p\Rightarrow\mathrm d\ln T=\kappa\,\mathrm d\ln p$ with $\kappa=R/c_p=0.286$. Integrating,
+> The **potential temperature** is the temperature a parcel would have if brought adiabatically to the reference pressure $p_0=1000$ hPa.
+>
+> Along an adiabat, from (CL9.3) and the ideal gas law ($\alpha\,\mathrm dp=RT\,\mathrm dp/p$): $c_p\,\mathrm dT=RT\,\mathrm dp/p\Rightarrow\mathrm d\ln T=\kappa\,\mathrm d\ln p$ with $\kappa=R/c_p=0.286$. Integrating,
 > $$\theta=T\Big(\frac{p_0}{p}\Big)^{\kappa},\qquad\theta\ \text{conserved in adiabatic motion}.\tag{CL9.4}$$
 > *Example.* $T=280$ K at 800 hPa: $\theta=280\,(1000/800)^{0.286}=298.4$ K. A parcel with $T=255$ K at 500 hPa has $\theta=310.9$ K.
-> **Stability in terms of $\theta$.** Taking $\ln$ and differentiating, $\dfrac{\partial\ln\theta}{\partial z}=\dfrac1T\dfrac{\partial T}{\partial z}-\kappa\,\dfrac{\partial\ln p}{\partial z}$. Hydrostatic balance with the ideal gas law gives $\partial\ln p/\partial z=-g/RT$, so $-\kappa\,\partial\ln p/\partial z=g/(c_pT)=\Gamma_d/T$:
+> **Stability in terms of $\theta$.** Taking $\ln$ and differentiating, $\dfrac{\partial\ln\theta}{\partial z}=\dfrac1T\dfrac{\partial T}{\partial z}-\kappa\,\dfrac{\partial\ln p}{\partial z}$.
+>
+> Hydrostatic balance with the ideal gas law gives $\partial\ln p/\partial z=-g/RT$, so $-\kappa\,\partial\ln p/\partial z=g/(c_pT)=\Gamma_d/T$:
 > $$\boxed{\frac{\partial\ln\theta}{\partial z}=\frac1T\Big(\frac{\partial T}{\partial z}+\Gamma_d\Big)=\frac{\Gamma_d-\Gamma}{T}}\tag{CL9.5}$$
 > So the layer is stable ⇔ $\Gamma<\Gamma_d$ ⇔ $\theta$ **increases with height**; a neutral (well-mixed, convective) layer has constant $\theta$.
 
@@ -156,7 +180,11 @@ The radiative-equilibrium profile of §1 has $\Gamma\approx23\gg9.8$ at the grou
 <span class="scope-extra-book">extra · book</span> *M&P Problem 1 ([[climate-suhas merged.pdf#page=2|p.57]]); W&H §3.6.1, [[Atmospheric Science - An Introductory Surv - John M. Wallace.pdf#page=106|p.89]], Eqs. 3.73–3.75*
 
 > [!extra-book]+ 🟡 Extra (book): displace a parcel and watch
-> Push a parcel up by $\delta z$ from its equilibrium level. It keeps its own $\theta_p$ (the displacement is adiabatic), while the environment there has $\theta_E+(\mathrm d\theta_E/\mathrm dz)\,\delta z$. A parcel hotter than its surroundings by $\delta\theta$ has relative density deficit $\delta\theta/\theta_E$ and feels the buoyancy acceleration $g\,\delta\theta/\theta_E$. Here $\delta\theta=\theta_p-\theta_E(z+\delta z)=-(\mathrm d\theta_E/\mathrm dz)\,\delta z$, so
+> Push a parcel up by $\delta z$ from its equilibrium level. It keeps its own $\theta_p$ (the displacement is adiabatic), while the environment there has $\theta_E+(\mathrm d\theta_E/\mathrm dz)\,\delta z$.
+>
+> A parcel hotter than its surroundings by $\delta\theta$ has relative density deficit $\delta\theta/\theta_E$ and feels the buoyancy acceleration $g\,\delta\theta/\theta_E$.
+>
+> Here $\delta\theta=\theta_p-\theta_E(z+\delta z)=-(\mathrm d\theta_E/\mathrm dz)\,\delta z$, so
 > $$\frac{\mathrm d^2\,\delta z}{\mathrm dt^2}=-N^2\,\delta z,\qquad N^2=\frac g{\theta_E}\frac{\mathrm d\theta_E}{\mathrm dz}=g\frac{\mathrm d\ln\theta_E}{\mathrm dz}=\boxed{\frac{g}{T_E}\Big(\frac{\mathrm dT_E}{\mathrm dz}+\Gamma_d\Big)}\tag{CL9.6}$$
 > using (CL9.5). With $\Gamma=-\mathrm dT_E/\mathrm dz$: $N^2=(g/T_E)(\Gamma_d-\Gamma)$ (W&H Eq. 3.75).
 > For a parcel displaced by $\delta z_0$ and released from rest:
@@ -273,7 +301,9 @@ How the tropical structure reaches **mid-latitudes** is "less certain": local co
 > - The warmer and more humid the air, the more vapour there is to condense (the [[Clausius-Clapeyron Relation]]: saturation vapour pressure rises ~7 % per kelvin), so the heater is stronger in the warm tropics than in cold air near the tropopause.
 
 > [!extra-book]+ 🟡 Extra (book): the saturated adiabatic lapse rate
-> With condensation the first law reads $c_p\,\mathrm dT+g\,\mathrm dz=-L\,\mathrm dr_s$ ($r_s$ the saturation mixing ratio, $L$ the latent heat of vaporisation, $2.5\times10^6$ J kg⁻¹). Take $r_s\simeq\varepsilon e_s/p$ with $\varepsilon=0.622$ and use Clausius–Clapeyron, $\mathrm d\ln e_s/\mathrm dT=L/(R_vT^2)$, and hydrostatics, $\mathrm d\ln p=-g\,\mathrm dz/(R_dT)$:
+> With condensation the first law reads $c_p\,\mathrm dT+g\,\mathrm dz=-L\,\mathrm dr_s$ ($r_s$ the saturation mixing ratio, $L$ the latent heat of vaporisation, $2.5\times10^6$ J kg⁻¹).
+>
+> Take $r_s\simeq\varepsilon e_s/p$ with $\varepsilon=0.622$ and use Clausius–Clapeyron, $\mathrm d\ln e_s/\mathrm dT=L/(R_vT^2)$, and hydrostatics, $\mathrm d\ln p=-g\,\mathrm dz/(R_dT)$:
 > $$\mathrm dr_s=r_s\Big[\frac{L}{R_vT^2}\mathrm dT+\frac{g\,\mathrm dz}{R_dT}\Big].$$
 > Substituting and collecting $\mathrm dT$ and $\mathrm dz$ terms:
 > $$\boxed{\Gamma_s=\frac{g\,\big(1+\dfrac{L\,r_s}{R_dT}\big)}{c_p+\dfrac{L^2r_s\,\varepsilon}{R_dT^2}}}\qquad(\Gamma_s<\Gamma_d).\tag{CL9.7}$$
@@ -287,7 +317,9 @@ How the tropical structure reaches **mid-latitudes** is "less certain": local co
 The undiluted moist adiabat from a saturated 300 K surface is **warmer aloft** than the observed tropical mean (251.7 K vs the 6.5 K/km line's 235 K at 10 km): real parcels mix with drier environmental air (*entrainment*) and the surface air is not saturated, so real profiles lie between this curve and the dry adiabat; the *shape* (neutral to moist ascent, set by the warmest, most humid boundary-layer air) is what the book means.
 
 > [!example] Worked example: latent heat is a big deal
-> Lifting a 300 K parcel dry to 10 km would leave it at $300-9.8\times10=202$ K; the saturated parcel arrives at 252 K: **50 K warmer** because condensation returned latent heat. Convert it: the temperature difference times $c_p$ is $\approx50\,\text{K}\times1004=5\times10^4$ J kg⁻¹, about 20 g of condensed water per kg of air at $L=2.5\times10^6$ J kg⁻¹, close to the 23 g kg⁻¹ that a saturated 300 K, 1000 hPa parcel holds.
+> Lifting a 300 K parcel dry to 10 km would leave it at $300-9.8\times10=202$ K; the saturated parcel arrives at 252 K: **50 K warmer** because condensation returned latent heat.
+>
+> Convert it: the temperature difference times $c_p$ is $\approx50\,\text{K}\times1004=5\times10^4$ J kg⁻¹, about 20 g of condensed water per kg of air at $L=2.5\times10^6$ J kg⁻¹, close to the 23 g kg⁻¹ that a saturated 300 K, 1000 hPa parcel holds.
 
 ---
 
@@ -362,7 +394,11 @@ Full worked solutions are in *Practice*.
 <span class="scope-extra-book">extra · book</span> *M&P §4.2.4 (GFD Lab II), Fig. 4.28, Eq. 4-31, Problem 3 ([[climate-suhas merged.pdf#page=2|p.57]])*
 
 > [!extra-book]+ 🟡 Extra (book): the laboratory analogue of convective adjustment
-> A tank of water, linearly stratified, $T_{\rm init}=T_0+T_z\,z$ ($T_z>0$: warmer above, stable), is heated from below by a pad delivering a flux $H$. Convection starts at the bottom and mixes a layer of depth $h$ to a **uniform** temperature that "joins on" to the stratification above (Fig. 4.28): the convective layer *burrows* upward, exactly as the radiative profile of §1 is "returned to the neutral state" by convection. The horizontally averaged heat equation is $\rho c_p\,\mathrm dT/\mathrm dt=H/h$ (Eq. 4-31).
+> A tank of water, linearly stratified, $T_{\rm init}=T_0+T_z\,z$ ($T_z>0$: warmer above, stable), is heated from below by a pad delivering a flux $H$.
+>
+> Convection starts at the bottom and mixes a layer of depth $h$ to a **uniform** temperature that "joins on" to the stratification above (Fig. 4.28): the convective layer *burrows* upward, exactly as the radiative profile of §1 is "returned to the neutral state" by convection.
+>
+> The horizontally averaged heat equation is $\rho c_p\,\mathrm dT/\mathrm dt=H/h$ (Eq. 4-31).
 > *Joins on* means the mixed layer has the initial temperature at its top: $T(t)=T_0+T_zh(t)$, so $\mathrm dT/\mathrm dt=T_z\,\mathrm dh/\mathrm dt$. Then
 > $$\rho c_p\,T_z\,h\,\frac{\mathrm dh}{\mathrm dt}=H\ \Longleftrightarrow\ \boxed{\frac{\rho c_pT_z}{2}\frac{\mathrm d(h^2)}{\mathrm dt}=H}\ \Rightarrow\ h=\Big(\frac{2Ht}{\rho c_pT_z}\Big)^{1/2},\quad T-T_0=\Big(\frac{2HT_z\,t}{\rho c_p}\Big)^{1/2}.\tag{CL9.9}$$
 > Both depth and temperature grow like $\sqrt t$: fast at first, then slower. **Energy check:** heat added per area is $Ht=\rho c_p\int_0^h[T-T_{\rm init}(z)]\,\mathrm dz=\rho c_pT_z\int_0^h(h-z)\,\mathrm dz=\tfrac12\rho c_pT_zh^2$, the same result.
@@ -376,7 +412,9 @@ Full worked solutions are in *Practice*.
 > - Equivalent: the energy needed to mix to depth $h$ grows as $h^2$.
 
 > [!extra-beyond]- 🔵 Extra (beyond): the same law runs the daytime boundary layer
-> In the atmosphere, daytime heating of the ground by a sensible heat flux $H$ makes a convective boundary layer that burrows up into the stable *residual layer* left over from the previous night: $h\approx(2Ht/\rho c_pT_z)^{1/2}$ (the "encroachment" model). With $H=200$ W m⁻², $\rho=1.2$ kg m⁻³, $T_z=3$ K km⁻¹ (stable residual layer): $h=630$ m after 1 h, 1.1 km after 3 h, 1.5 km after 6 h: the observed order of magnitude of mid-day boundary-layer depths. (This idealisation ignores entrainment at the top, which adds ~20 % to the heat budget.)
+> In the atmosphere, daytime heating of the ground by a sensible heat flux $H$ makes a convective boundary layer that burrows up into the stable *residual layer* left over from the previous night: $h\approx(2Ht/\rho c_pT_z)^{1/2}$ (the "encroachment" model).
+>
+> With $H=200$ W m⁻², $\rho=1.2$ kg m⁻³, $T_z=3$ K km⁻¹ (stable residual layer): $h=630$ m after 1 h, 1.1 km after 3 h, 1.5 km after 6 h: the observed order of magnitude of mid-day boundary-layer depths. (This idealisation ignores entrainment at the top, which adds ~20 % to the heat budget.)
 
 ---
 
@@ -404,7 +442,9 @@ Full worked solutions are in *Practice*.
 > - They also note that the **stratosphere** is close to radiative equilibrium: raising CO₂ *cools* it.
 
 ### 9.4 Back to CL08 and forward to CL10–11
-In [[CL08 Greenhouse Models]] a layer model gave $T_s$ without any vertical transport; RCE shows that **a greenhouse atmosphere is a convecting one**. Forward: the tropics are in near-RCE, so the *vertical* structure here is the vertical branch of the tropical circulation: air rises in convective towers (low OLR), spreads poleward aloft and sinks in the subtropics ([[Hadley Cell]], [[CL11 Mean Meridional Circulation and Angular Momentum]]); the cold-cloud-top picture of §5 is the same picture as the ITCZ of [[Intertropical Convergence Zone]].
+In [[CL08 Greenhouse Models]] a layer model gave $T_s$ without any vertical transport; RCE shows that **a greenhouse atmosphere is a convecting one**.
+
+Forward: the tropics are in near-RCE, so the *vertical* structure here is the vertical branch of the tropical circulation: air rises in convective towers (low OLR), spreads poleward aloft and sinks in the subtropics ([[Hadley Cell]], [[CL11 Mean Meridional Circulation and Angular Momentum]]); the cold-cloud-top picture of §5 is the same picture as the ITCZ of [[Intertropical Convergence Zone]].
 
 ### 9.5 Limits and history of the idea
 <span class="scope-extra-beyond">extra · beyond</span>
@@ -450,7 +490,9 @@ In [[CL08 Greenhouse Models]] a layer model gave $T_s$ without any vertical tran
 > Every step of §2 is a statement of the first law applied to a moving air parcel; §4.2 is the Clausius–Clapeyron relation made meteorological. These two notes are the climate-side halves of the [[Thermodynamics and Statistical Mechanics - Course Map]]: [[First Law of Thermodynamics]], [[Clausius-Clapeyron Relation]].
 
 > [!connection] Dynamical systems
-> The buoyancy equation $\ddot{\delta z}=-N^2\delta z$ *is* the linear stability analysis of [[Fixed Points and Linear Stability]]: $N^2>0$ gives oscillation (a centre), $N^2<0$ exponential escape (a saddle). The bistability of [[Bistability and Tipping Points]] arises when a *nonlinear* feedback makes the sign change with the state; the convective threshold $\Gamma=\Gamma_d$ is a bifurcation of the same kind (the onset of overturning).
+> The buoyancy equation $\ddot{\delta z}=-N^2\delta z$ *is* the linear stability analysis of [[Fixed Points and Linear Stability]]: $N^2>0$ gives oscillation (a centre), $N^2<0$ exponential escape (a saddle).
+>
+> The bistability of [[Bistability and Tipping Points]] arises when a *nonlinear* feedback makes the sign change with the state; the convective threshold $\Gamma=\Gamma_d$ is a bifurcation of the same kind (the onset of overturning).
 
 ---
 
@@ -494,15 +536,27 @@ In [[CL08 Greenhouse Models]] a layer model gave $T_s$ without any vertical tran
 10. **Conceptual.** (a) Why does adding convection *cool* the surface and *warm* the free troposphere at unchanged OLR? (b) Why is the observed lapse rate stable to saturated displacement even though the tropics are convecting? (c) Why can $\Gamma_s<\Gamma<\Gamma_d$ still produce storms?
 
 > [!solution]- Solutions
-> **1.** $\theta=T(p_0/p)^\kappa\Rightarrow\ln\theta=\ln T+\kappa\ln p_0-\kappa\ln p$. Differentiate in $z$: $\partial_z\ln\theta=\partial_z\ln T-\kappa\,\partial_z\ln p$. Hydrostatic + ideal gas: $\partial_zp=-\rho g=-pg/(RT)$ so $\partial_z\ln p=-g/(RT)$. Then $-\kappa\,\partial_z\ln p=(R/c_p)\,g/(RT)=g/(c_pT)=\Gamma_d/T$ and $\partial_z\ln\theta=(\partial_zT+\Gamma_d)/T$. The parcel keeps $\theta_p$, the environment's $\theta_E$ changes by $(\mathrm d\theta_E/\mathrm dz)\delta z$; the relative density deficit is $\delta\theta/\theta_E$ and the restoring acceleration $-g\,(\mathrm d\theta_E/\mathrm dz)\,\delta z/\theta_E=-N^2\delta z$ with $N^2=g\,\mathrm d\ln\theta_E/\mathrm dz=\frac g{T_E}\big(\frac{\mathrm dT_E}{\mathrm dz}+\Gamma_d\big)$. ∎
+> **1.** $\theta=T(p_0/p)^\kappa\Rightarrow\ln\theta=\ln T+\kappa\ln p_0-\kappa\ln p$. Differentiate in $z$: $\partial_z\ln\theta=\partial_z\ln T-\kappa\,\partial_z\ln p$.
+>
+> Hydrostatic + ideal gas: $\partial_zp=-\rho g=-pg/(RT)$ so $\partial_z\ln p=-g/(RT)$. Then $-\kappa\,\partial_z\ln p=(R/c_p)\,g/(RT)=g/(c_pT)=\Gamma_d/T$ and $\partial_z\ln\theta=(\partial_zT+\Gamma_d)/T$.
+>
+> The parcel keeps $\theta_p$, the environment's $\theta_E$ changes by $(\mathrm d\theta_E/\mathrm dz)\delta z$; the relative density deficit is $\delta\theta/\theta_E$ and the restoring acceleration $-g\,(\mathrm d\theta_E/\mathrm dz)\,\delta z/\theta_E=-N^2\delta z$ with $N^2=g\,\mathrm d\ln\theta_E/\mathrm dz=\frac g{T_E}\big(\frac{\mathrm dT_E}{\mathrm dz}+\Gamma_d\big)$. ∎
 > **2.** (a) $\Gamma=(288-215)/11=6.6$ K km⁻¹ vs $\Gamma_d=9.8$: the troposphere is stable to dry displacements (smaller because of latent heating and large-scale subsidence, §9.1). (b) With $T_0\approx255$ K: $H=287\times255/9.81=7.46$ km. (c) $N^2=\frac{9.81}{260}\,(9.8-6.6)\times10^{-3}=1.2\times10^{-4}$ s⁻², $N=0.011$ s⁻¹, period $2\pi/N\approx570$ s $\approx9.5$ min. (The book's Fig. 4.9 would give slightly different numbers; the method is the point.)
-> **3.** $T(t)=T_0+T_zh(t)$ since the mixed layer joins the stratification at its top; so $\mathrm dT/\mathrm dt=T_z\dot h$ and $\rho c_pT_zh\dot h=H$, i.e. $\frac{\rho c_pT_z}{2}\frac{\mathrm d}{\mathrm dt}h^2=H$. (a) $h(0)=0$: $h^2=2Ht/(\rho c_pT_z)$, so $h=(2Ht/\rho c_pT_z)^{1/2}$ and $T-T_0=T_zh=(2HT_zt/\rho c_p)^{1/2}$: both $\propto\sqrt t$ (a parabola on its side; steep at first, then flattening). (b) The expected observation is a straight line when plotted against $\sqrt t$; the observed-data plot is not in your pages. Energy check: $Ht=\rho c_p\int_0^h(T-T_{\rm init})\,\mathrm dz=\frac12\rho c_pT_zh^2$ ✓.
-> **4.** $\theta_1=300\,(1000/900)^{0.286}=309.2$ K; $\theta_2=260\,(1000/600)^{0.286}=300.9$ K. $\theta$ *decreases* with height from 900 to 600 hPa, so the layer is **unstable**: the lower parcel, brought to 1000 hPa, would be warmer. Cross-check with lapse rates: the thickness is $\Delta z\approx(R\bar T/g)\ln(900/600)=8.2\ \mathrm{km}\times0.405=3.3$ km, so $\Gamma\approx40/3.3=12$ K km⁻¹ $>\Gamma_d$ ✓.
+> **3.** $T(t)=T_0+T_zh(t)$ since the mixed layer joins the stratification at its top; so $\mathrm dT/\mathrm dt=T_z\dot h$ and $\rho c_pT_zh\dot h=H$, i.e. $\frac{\rho c_pT_z}{2}\frac{\mathrm d}{\mathrm dt}h^2=H$. (a) $h(0)=0$: $h^2=2Ht/(\rho c_pT_z)$, so $h=(2Ht/\rho c_pT_z)^{1/2}$ and $T-T_0=T_zh=(2HT_zt/\rho c_p)^{1/2}$: both $\propto\sqrt t$ (a parabola on its side; steep at first, then flattening). (b) The expected observation is a straight line when plotted against $\sqrt t$; the observed-data plot is not in your pages.
+>
+> Energy check: $Ht=\rho c_p\int_0^h(T-T_{\rm init})\,\mathrm dz=\frac12\rho c_pT_zh^2$ ✓.
+> **4.** $\theta_1=300\,(1000/900)^{0.286}=309.2$ K; $\theta_2=260\,(1000/600)^{0.286}=300.9$ K. $\theta$ *decreases* with height from 900 to 600 hPa, so the layer is **unstable**: the lower parcel, brought to 1000 hPa, would be warmer.
+>
+> Cross-check with lapse rates: the thickness is $\Delta z\approx(R\bar T/g)\ln(900/600)=8.2\ \mathrm{km}\times0.405=3.3$ km, so $\Gamma\approx40/3.3=12$ K km⁻¹ $>\Gamma_d$ ✓.
 > **5.** Derivation in the §1 box. $\tau_s=1$: $T_g=254.6\,(1+0.83)^{1/4}=296.1$ K; $T_a=254.6\,(\tfrac12(1+1.66))^{1/4}=254.6\times1.0740=273.4$ K; jump $=296.1-273.4=22.7$ K (numerical column: 23.6 K at 60 m, lapse rate included). Note that $\sigma(T_g^4-T_a^4)=\tfrac12\sigma T_e^4$ in both cases.
 > **6.** $r=(900/700)^{0.286}=1.0745$. Neutral: $T_{\rm low}=rT_{\rm up}$; $\sum T=575$ ⇒ $T_{\rm up}=575/(1+1.0745)=277.2$ K, $T_{\rm low}=297.8$ K. (Before: $300>1.0745\times275=295.5$, unstable.) The lower layer cools by 2.2 K, the upper warms by 2.2 K: convection moved heat upward.
 > **7.** $z_e=(288-255)/6.5=5.1$ km. $\Delta T_s=6.5\times0.15=0.98$ K. $3.7/(4\sigma\,255^3)=0.99$ K: the two views agree: the no-feedback CO₂-doubling forcing is the same as raising the emission level by ~150 m.
 > **8.** $T=(150/\sigma)^{1/4}=226.8$ K; $(280/\sigma)^{1/4}=265.1$ K. Fraction $280/459=0.61$ of the surface emission (the rest is absorbed and re-emitted by the atmosphere).
-> **9.** $T=288.15$ K, $p=900$ hPa: $e_s=611.2\exp\!\big[17.67\times15/(288.15-29.65)\big]=1704$ Pa, $r_s=\varepsilon e_s/(p-e_s)=0.622\times1704/88296=0.0120$, $L=2.4655\times10^6$ J kg⁻¹. Numerator $g\,(1+Lr_s/R_dT)=9.81\,(1+0.358)=13.32$; denominator $c_p+L^2r_s\varepsilon/(R_dT^2)=1004+1904=2908$. So $\Gamma_s=13.32/2908=4.58\times10^{-3}$ K m⁻¹ $=\mathbf{4.6}$ K km⁻¹, less than half of $\Gamma_d$ (script check: 4.58).
+> **9.** $T=288.15$ K, $p=900$ hPa: $e_s=611.2\exp\!\big[17.67\times15/(288.15-29.65)\big]=1704$ Pa, $r_s=\varepsilon e_s/(p-e_s)=0.622\times1704/88296=0.0120$, $L=2.4655\times10^6$ J kg⁻¹.
+>
+> Numerator $g\,(1+Lr_s/R_dT)=9.81\,(1+0.358)=13.32$; denominator $c_p+L^2r_s\varepsilon/(R_dT^2)=1004+1904=2908$.
+>
+> So $\Gamma_s=13.32/2908=4.58\times10^{-3}$ K m⁻¹ $=\mathbf{4.6}$ K km⁻¹, less than half of $\Gamma_d$ (script check: 4.58).
 > **10.** (a) Convection moves heat from the ground into the troposphere without changing the net flux: the ground loses energy by sensible and latent heat flux (so it cools), the air gains it (so it warms); the OLR is set by the energy balance, not by where the heat sits. (b) Because most of the troposphere is slowly subsiding, radiatively cooled clear air; only a small area of moist updrafts reaches saturation-adiabatic neutrality; the *mean* profile is then stabler than the moist adiabat (W&H p.421). (c) Conditional instability (§2.4 pitfall): unstable only for *saturated* parcels that are first lifted to the level of free convection.
 
 ---

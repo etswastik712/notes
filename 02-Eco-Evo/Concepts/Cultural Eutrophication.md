@@ -24,12 +24,18 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > Feed a lake and it turns green: more algae, then more dead algae, then less oxygen, then dead fish.
 
 ## Loading, ratios and consequences
-Human-driven enrichment comes from sewage (domestic sewage has an N:P ratio of about 4:1, so phosphorus-rich relative to need), phosphorus detergents (dominant in Lake Constance's loading before treatment), fertiliser and erosion; nitrogen also arrives from the atmosphere. Phosphorus, "unlike nitrogen, is relatively immobile once it is in the soil", but floods can carry fertiliser phosphorus to lakes.
+Human-driven enrichment comes from sewage (domestic sewage has an N:P ratio of about 4:1, so phosphorus-rich relative to need), phosphorus detergents (dominant in Lake Constance's loading before treatment), fertiliser and erosion; nitrogen also arrives from the atmosphere.
+
+Phosphorus, "unlike nitrogen, is relatively immobile once it is in the soil", but floods can carry fertiliser phosphorus to lakes.
 
 > [!example] A global budget (slide 21)
-> About 1.5 Tg P a year (1 Tg = $10^9$ kg) enter fresh waters: China 30 % = 0.45 Tg, India 8 % = 0.12 Tg, USA 7 % = 0.105 Tg, Spain and Brazil 6 % each = 0.09 Tg (Mekonnen and Hoekstra 2018). **Ratio check:** the Redfield N:P is 16 by atoms ($\approx7.2$ by mass); sewage at about 4:1 (the reading does not say by mass or by atoms) is phosphorus-rich relative to need, so enriched lakes can shift from P to N limitation, and nitrogen-fixing cyanobacteria (*Anabaena*, *Aphanizomenon*) are then favoured ([[Nutrient Limitation]]).
+> About 1.5 Tg P a year (1 Tg = $10^9$ kg) enter fresh waters: China 30 % = 0.45 Tg, India 8 % = 0.12 Tg, USA 7 % = 0.105 Tg, Spain and Brazil 6 % each = 0.09 Tg (Mekonnen and Hoekstra 2018).
+>
+> **Ratio check:** the Redfield N:P is 16 by atoms ($\approx7.2$ by mass); sewage at about 4:1 (the reading does not say by mass or by atoms) is phosphorus-rich relative to need, so enriched lakes can shift from P to N limitation, and nitrogen-fixing cyanobacteria (*Anabaena*, *Aphanizomenon*) are then favoured ([[Nutrient Limitation]]).
 
-**Consequences** (slides 6–8, Lampert and Sommer): blooms of cyanobacteria (also *Microcystis*, *Planktothrix*; some strains toxic), less light, periphyton overgrowing macrophytes, hypolimnetic oxygen consumption, anoxic release of phosphorus (internal loading, [[Internal Phosphorus Loading]]), pH rise and fish kills (summer: pH-driven ammonia toxicity; winter: oxygen use under ice). The Caspian Sea (2003) shows it is not only a small-lake problem.
+**Consequences** (slides 6–8, Lampert and Sommer): blooms of cyanobacteria (also *Microcystis*, *Planktothrix*; some strains toxic), less light, periphyton overgrowing macrophytes, hypolimnetic oxygen consumption, anoxic release of phosphorus (internal loading, [[Internal Phosphorus Loading]]), pH rise and fish kills (summer: pH-driven ammonia toxicity; winter: oxygen use under ice).
+
+The Caspian Sea (2003) shows it is not only a small-lake problem.
 
 > [!pitfall] Cutting loading is necessary, not sufficient
 > After external loading falls, lakes lag for years (water renewal, sediment P, N or light limitation at the peak, planktivorous fish) and shallow lakes may stay turbid because of hysteresis ([[Alternative Stable States]]). Restoration: [[Lake Restoration Methods]].

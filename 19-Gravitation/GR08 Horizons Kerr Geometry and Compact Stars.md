@@ -89,7 +89,9 @@ $$
 
 <span class="scope-extra-book">extra · book</span> *Schutz chs. 10–11; Carroll §7; Tong on black holes*
 
-For a static spherical perfect fluid use $G=c=1$, mass function $m(r)$, energy density $\epsilon$, and pressure $p$. The time equation gives $m'=4\pi r^2\epsilon$. The radial equation gives the derivative of the logarithmic lapse as $(m+4\pi r^3p)/[r(r-2m)]$. Conservation $\nabla_\mu T^{\mu r}=0$ gives $p'=-(\epsilon+p)$ times that derivative. Together,
+For a static spherical perfect fluid use $G=c=1$, mass function $m(r)$, energy density $\epsilon$, and pressure $p$. The time equation gives $m'=4\pi r^2\epsilon$.
+
+The radial equation gives the derivative of the logarithmic lapse as $(m+4\pi r^3p)/[r(r-2m)]$. Conservation $\nabla_\mu T^{\mu r}=0$ gives $p'=-(\epsilon+p)$ times that derivative. Together,
 $$
 \frac{dp}{dr}=-(\epsilon+p)\frac{m+4\pi r^3p}{r(r-2m)} .
 $$
@@ -99,11 +101,26 @@ $$
 
 ### Set up the centre of a stellar integration
 
-- At a regular centre $\epsilon=\epsilon_c+O(r^2)$, so integrating $m'=4\pi r^2\epsilon$ gives $m=4\pi\epsilon_c r^3/3+O(r^5)$.
-- The TOV right-hand side then has finite leading behaviour $-4\pi(\epsilon_c+p_c)(\epsilon_c/3+p_c)r$, and pressure initially decreases quadratically for positive inputs.
-- This expansion allows initialisation at a small nonzero radius without dividing by coordinate zeros.
-- A realistic calculation supplies $\epsilon(p)$ from an equation of state, then relates the surface radius to enclosed mass, compactness and redshift.
-- Turning points and mode stability require more than finding one static solution.
+> [!derivation]+ Start the stellar equations at a regular centre
+> **1. Integrate the mass first.** Take $G=c=1$, a smooth spherical fluid with $\epsilon(r)=\epsilon_c+O(r^2)$, $p(r)=p_c+O(r^2)$, and $m(0)=0$. Integrate over concentric shells of areal radius $s$:
+> $$
+> m(r)=4\pi\int_0^r s^2[\epsilon_c+O(s^2)]\,ds
+> =\tfrac{4\pi}{3}\epsilon_c r^3+O(r^5).
+> $$
+> **2. Count the powers before dividing.** Insert the expansion into the pressure equation. The numerator is cubic in $r$, while the apparent singular denominator is quadratic:
+> $$
+> \begin{aligned}
+> m+4\pi r^3p&=4\pi(\epsilon_c/3+p_c)r^3+O(r^5),\\
+> r(r-2m)&=r^2[1-\tfrac{8\pi}{3}\epsilon_c r^2+O(r^4)],\\
+> p'&=-\frac{(\epsilon+p)(m+4\pi r^3p)}{r(r-2m)}
+> =-4\pi(\epsilon_c+p_c)(\epsilon_c/3+p_c)r+O(r^3).
+> \end{aligned}
+> $$
+> **3. Integrate the slope.** Since $\int_0^r s\,ds=r^2/2$, the first decrease in pressure is quadratic:
+> $$
+> p(r)=p_c-2\pi(\epsilon_c+p_c)(\epsilon_c/3+p_c)r^2+O(r^4).
+> $$
+> A positive central pressure and density give $p'(0)=0$ and negative curvature. These formulas initialise the integration at a small positive radius. A chosen equation of state then links $p$ to $\epsilon$. The surface mass and radius of one static solution alone do not establish its mode stability.
 
 > [!example] Compare surface compactness and redshift · 🔵 Extra beyond
 > - For a toy spherical star with $M=1.4M_\odot$ and areal radius $12$ km, $M$ in geometrised units is $2.07$ km and $2M/R\simeq0.345$.
@@ -125,7 +142,9 @@ $$
 >
 > **1. Reduce the mass and pressure equations.**
 >
-> The TOV equations couple mass and pressure. To see the effect of curvature independently of an uncertain equation of state, take constant energy density $\epsilon>0$, radius $R$ and surface pressure zero. Mass integrates to $m(r)=Mr^3/R^3$ with $M=4\pi\epsilon R^3/3$. Write $w=p/\epsilon$, $K=2M/R^3$ and $y(r)=\sqrt{1-Kr^2}$. Substitution in the pressure equation gives
+> The TOV equations couple mass and pressure. To see the effect of curvature independently of an uncertain equation of state, take constant energy density $\epsilon>0$, radius $R$ and surface pressure zero.
+>
+> Mass integrates to $m(r)=Mr^3/R^3$ with $M=4\pi\epsilon R^3/3$. Write $w=p/\epsilon$, $K=2M/R^3$ and $y(r)=\sqrt{1-Kr^2}$. Substitution in the pressure equation gives
 > $$
 > \frac{dw}{(1+w)(1+3w)}=-\frac{Kr\,dr}{2(1-Kr^2)} .
 > $$
@@ -220,7 +239,13 @@ $$
 ### Check the first law and the role of surface gravity
 
 > [!derivation] Derivation
-> **1.** Restoring constants, $S_{\rm BH}=4\pi k_BGM^2/(\hbar c)$, so $dS_{\rm BH}/dM=8\pi k_BGM/(\hbar c)$.
+> **1.** Restoring constants,
+>
+> $$
+> S_{\rm BH}=4\pi k_BGM^2/(\hbar c),
+> $$
+>
+> so $dS_{\rm BH}/dM=8\pi k_BGM/(\hbar c)$.
 >
 > **2.** Multiplying by $T_H=\hbar c^3/(8\pi Gk_BM)$ gives $c^2$, the derivative of mass energy.
 >
@@ -290,7 +315,9 @@ $$
 >   $$
 > - Reciprocity gives the same transmission probability for the outgoing channel.
 >
-> **4. Predict a flux per frequency.** The bosonic occupation is $(e^{\omega/T_H}-1)^{-1}$ and $T_H=1/(8\pi M)$. Observation over time $\Delta t$ supplies a Fourier-mode spacing $2\pi/\Delta t$. Thus each radial channel contributes $1/(2\pi)$ modes per unit time per unit angular frequency. Summing its $2\ell+1$ angular states and weighting by transmission gives
+> **4. Predict a flux per frequency.** The bosonic occupation is $(e^{\omega/T_H}-1)^{-1}$ and $T_H=1/(8\pi M)$. Observation over time $\Delta t$ supplies a Fourier-mode spacing $2\pi/\Delta t$.
+>
+> Thus each radial channel contributes $1/(2\pi)$ modes per unit time per unit angular frequency. Summing its $2\ell+1$ angular states and weighting by transmission gives
 > $$
 > \frac{d^2N}{dt\,d\omega}=\frac1{2\pi}\sum_{\ell=0}^{\infty}
 > \frac{(2\ell+1)\Gamma_\ell(\omega)}{e^{8\pi M\omega}-1}.

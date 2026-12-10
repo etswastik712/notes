@@ -70,7 +70,11 @@ $$
 
 ### An on-shell identity becomes an observable balance
 
-“On shell” here means the classical field obeys its Euler–Lagrange equation. The variation formula can be tested on any candidate field before putting it on shell. With $E_a=\partial\mathcal L/\partial\phi_a-\partial_\mu\Pi^\mu_a$, it reads $E_a X_a+\partial_\mu j^\mu=0$. To see which part supplies the divergence, take a fixed-coordinate internal variation $\delta\phi_a=\epsilon X_a$ and write its symmetry variation as $\delta\mathcal L=\epsilon\partial_\mu K^\mu$. The product rule gives
+“On shell” here means the classical field obeys its Euler–Lagrange equation. The variation formula can be tested on any candidate field before putting it on shell.
+
+With $E_a=\partial\mathcal L/\partial\phi_a-\partial_\mu\Pi^\mu_a$, it reads $E_a X_a+\partial_\mu j^\mu=0$.
+
+To see which part supplies the divergence, take a fixed-coordinate internal variation $\delta\phi_a=\epsilon X_a$ and write its symmetry variation as $\delta\mathcal L=\epsilon\partial_\mu K^\mu$. The product rule gives
 $$
 \begin{aligned}
 \epsilon^{-1}\delta\mathcal L
@@ -90,7 +94,11 @@ $$
 >
 > **3.** The new term is $\Pi_a^\mu X_a\partial_\mu\epsilon$.
 >
-> - With compact support integrate by parts to obtain $-\int\epsilon\,\partial_\mu j^\mu$. On an equation-of-motion solution the action is stationary for this admissible variation, so $\partial_\mu j^\mu=0$.
+> - With compact support integrate by parts to obtain $-\int\epsilon\,\partial_\mu j^\mu$. On an equation-of-motion solution the action is stationary for this admissible variation, so
+>
+>   $$
+>   \partial_\mu j^\mu=0.
+>   $$
 > - Using a variable test parameter helps *identify* the current.
 >
 > **4.** It does not turn the global transformation into a gauge invariance of the original Lagrangian.
@@ -319,7 +327,13 @@ flowchart LR
 3. What if the external charge in a closed box increases at a rate $I$ while every component of current is set to zero?
 
 > [!derivation]- Reasoning and checks
-> 1. Substituting $\partial_t\phi=iE\phi$ gives $j^0=i(2iE)|A|^2=-2E|A|^2$. Reversing the frequency sign reverses the charge. $j^0$ measures signed phase charge, so it need not be a positive probability density.
+> 1. Substituting $\partial_t\phi=iE\phi$ gives
+>
+> $$
+> j^0=i(2iE)|A|^2=-2E|A|^2.
+> $$
+>
+> Reversing the frequency sign reverses the charge. $j^0$ measures signed phase charge, so it need not be a positive probability density.
 > 2. The curl of a gradient vanishes and the two contributions to $\mathbf E$ cancel by commutation of derivatives. Both fields vanish, hence so does the Lorentz force. A large potential in one gauge can describe the same local measurement as the zero potential.
 > 3. Integrate the proposed continuity law over the box. Its left side is $I$ and its outward current integral is zero. The time derivative of Gauss's law contradicts Ampère–Maxwell evolution. The external-source specification must supply an inward current or conserve total charge.
 

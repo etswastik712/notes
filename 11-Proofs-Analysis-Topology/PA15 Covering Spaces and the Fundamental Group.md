@@ -154,7 +154,9 @@ A covering map is a local homeomorphism, hence an **open map**, and a quotient m
 > - The map $z\mapsto z^k$ sends the generator to the class $k$ ($k=2,3,5$ checked): **it induces multiplication by $k$ on $\pi_1(S^1)=\mathbb Z$**.
 
 > [!connection] Why this matters later
-> The **Lie correspondence** says a homomorphism of Lie algebras $\mathfrak g\to\mathfrak h$ integrates to a homomorphism of Lie groups only if $G$ is **simply connected** ([[DM15 Closed Subgroups and the Lie Correspondence]]): the Lie algebras of $S^1$ and $\mathbb R$ are both $\mathbb R$, and $p:\mathbb R\to S^1$ is a homomorphism, but there is no homomorphism $S^1\to\mathbb R$ inducing the identity on Lie algebras (compact image would be trivial). The loop that goes once around $S^1$ is the obstruction.
+> The **Lie correspondence** says a homomorphism of Lie algebras $\mathfrak g\to\mathfrak h$ integrates to a homomorphism of Lie groups only if $G$ is **simply connected** ([[DM15 Closed Subgroups and the Lie Correspondence]]): the Lie algebras of $S^1$ and $\mathbb R$ are both $\mathbb R$, and $p:\mathbb R\to S^1$ is a homomorphism, but there is no homomorphism $S^1\to\mathbb R$ inducing the identity on Lie algebras (compact image would be trivial).
+>
+> The loop that goes once around $S^1$ is the obstruction.
 
 ## 5. Universal covers and deck transformations
 <span class="scope-extra-book">extra · book</span> *Lee Props. A.79, A.80; Hatcher §1.3*

@@ -32,7 +32,9 @@ tags: [subject/landscapes, type/practice, taught, extra/beyond, src/exam-paper, 
 > (a) Integrate over elevation: a distribution **peaked at small slopes** (a few degrees), falling steadily to a long tail at 30–40° and beyond (sketch: area/freq decreasing with slope; mode below 10°). (b) Integrate over slope: **bimodal** hypsometry — a tall peak near 100–200 m and a smaller one near ~900 m, with a low plateau of frequency in between. (c) A **two-level landscape**: a low, gently sloping plain and an elevated, gently sloping upland, joined by a belt of steep (~20°+) slopes — an **escarpment** such as the Western Ghats (Konkan coastal plain, Ghat scarp, Deccan plateau). **[RS]**: "a bi-planar topography (similar to Western Ghats escarpment?), with gently sloping/flat (< 10°) areas at ~100 m and ~900 m elevation and intervening steep (~20°) slopes"; his sketches show the decreasing slope histogram and the two-peaked hypsometry.
 
 > [!question] Q2 · Faults of High Mountain Asia (4)
-> A map of the major faults of High Mountain Asia (three types by symbol, not identified) with GPS convergence/deformation rates (arrows: ~21.5 ± 1.5 mm/yr across the Himalaya, 13 ± 7 and 10 ± 3 in the Tien Shan, 30 ± 20 on the ATF, 20 ± 20, 15 ± 5 and 21 ± 5 in Tibet and to its east). Explain the distribution of the fault types given the pattern of deformation.
+> A map of the major faults of High Mountain Asia (three types by symbol, not identified) with GPS convergence/deformation rates (arrows: ~21.5 ± 1.5 mm/yr across the Himalaya, 13 ± 7 and 10 ± 3 in the Tien Shan, 30 ± 20 on the ATF, 20 ± 20, 15 ± 5 and 21 ± 5 in Tibet and to its east).
+>
+> Explain the distribution of the fault types given the pattern of deformation.
 
 > [!solution]- Solution ([[LS09 Faults and Earthquakes]], [[LS10 Folds Flexure and Mountain Building]])
 > - India converges on Eurasia roughly N–S. (1) **Thrust (reverse) faults** strike perpendicular to the shortening: the Himalayan front (MFT, MBT, MCT/MHT along the Indo-Gangetic plain), and around the Tarim basin and Tien Shan, Qilian Shan — where crust is shortened and thickened. (2) **Strike-slip faults** (Altyn Tagh, Kunlun, Karakoram, Xianshuihe) let blocks of thickened Tibetan crust **escape eastward** away from the indenter; differences in escape rate between blocks are taken up on these block-bounding faults. (3) **Normal faults** strike roughly **N–S** in southern and central Tibet: the high, thick plateau spreads **E–W** under its own weight (gravitational collapse), extending perpendicular to the convergence.
@@ -115,7 +117,9 @@ tags: [subject/landscapes, type/practice, taught, extra/beyond, src/exam-paper, 
 > (d) The long-term average is ~10⁷ km³ × 2.7 t/m³ over ~50 Myr ≈ **0.5 Gt/yr**. Measured modern loads are ~1 Gt/yr for the Ganga–Brahmaputra plus ~0.25 Gt/yr for the pre-dam Indus: **~2× the long-term mean**, the same order. Plausible reasons for the excess: Quaternary glaciation and monsoon intensification, land-use change, and a few large floods and landslides dominating short records. Dams now trap much of the Indus load, so the present-day value is lower. [!verify] The fan volumes and modern loads are general knowledge (not from the course).
 
 > [!question] Q2 (1 + 2 + 2 + 1) · An idealised weathering profile near Pune
-> A 1 m regolith. At its base bedrock fractures into ~1 m cubes; each cube splits into 8 equal cubes every 10 cm of exhumation towards the surface. (a) Particle size at the top? (b) Plot free surface area per unit volume against depth. (c) Plot chemical weathering rate per unit volume against depth; assumptions and departures? (d) Expected deviations in real profiles around campus?
+> A 1 m regolith.
+>
+> At its base bedrock fractures into ~1 m cubes; each cube splits into 8 equal cubes every 10 cm of exhumation towards the surface. (a) Particle size at the top? (b) Plot free surface area per unit volume against depth. (c) Plot chemical weathering rate per unit volume against depth; assumptions and departures? (d) Expected deviations in real profiles around campus?
 
 > [!solution]- Solution ([[LS11 Weathering and Regolith]], [[LS28 Deccan Field Guide Lava Architecture and Sahyadri Stratigraphy]], [[laterite-cappings]])
 > (a) Ten halvings of the side: $1\ \text{m}/2^{10}\approx\mathbf{1\ mm}$ (coarse sand).
@@ -158,7 +162,9 @@ tags: [subject/landscapes, type/practice, taught, extra/beyond, src/exam-paper, 
 > A regolith-covered hill with circular contours; regolith production $w$ mm/yr, downhill flux per unit contour length $Q(r)=-K\,\partial_rz$. For a steady landscape, find and plot the radial profile.
 
 > [!solution]- Solution ([[LS12 Hillslope Transport and the Diffusion Equation]])
-> At steady state, everything produced inside radius $r$ (the surface lowers at $w$ everywhere and is balanced by uplift, i.e. regolith produced at $w$) must leave through the circle: $2\pi rQ=\pi r^2w$ ⇒ $Q=wr/2$ ⇒ $\partial_rz=-wr/(2K)$ ⇒ $\boxed{z=z_0-\dfrac{w}{4K}r^2}$. A **paraboloid**, convex-up, with curvature $-w/2K$ in each direction. (The 1-D ridge gives $w/2K$ for its single curvature; here $\nabla^2z=-w/K$ is shared between two directions.)
+> At steady state, everything produced inside radius $r$ (the surface lowers at $w$ everywhere and is balanced by uplift, i.e. regolith produced at $w$) must leave through the circle: $2\pi rQ=\pi r^2w$ ⇒ $Q=wr/2$ ⇒ $\partial_rz=-wr/(2K)$ ⇒ $\boxed{z=z_0-\dfrac{w}{4K}r^2}$.
+>
+> A **paraboloid**, convex-up, with curvature $-w/2K$ in each direction. (The 1-D ridge gives $w/2K$ for its single curvature; here $\nabla^2z=-w/K$ is shared between two directions.)
 
 > [!question] Q6 (2) · Tree throw
 > One tree per 10 m², mean lifespan 30 yr; each throw moves 1 m³ of soil 0.3 m. Regolith flux?

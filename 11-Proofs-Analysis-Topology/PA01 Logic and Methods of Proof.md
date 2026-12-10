@@ -123,7 +123,9 @@ Forms $\Phi,\Psi$ are **logically equivalent** ($\Phi\sim\Psi$) if they have the
 > Equality of all four entries proves equivalence for every truth assignment.
 
 > [!example] 🔵 How many forms are there?
-> A form in $n$ variables has a truth table with $2^n$ rows and each row can carry T or F, so there are $2^{2^n}$ distinct truth functions: $4,16,256,65536$ for $n=1,\dots,4$. In two variables, starting from $P,Q$ and closing under $\neg,\wedge$ one reaches **all 16** truth functions (checked by closure), so $\{\neg,\wedge\}$ is **adequate**; closing under $\wedge,\vee$ alone gives only 4 (no negation, so only monotone functions).
+> A form in $n$ variables has a truth table with $2^n$ rows and each row can carry T or F, so there are $2^{2^n}$ distinct truth functions: $4,16,256,65536$ for $n=1,\dots,4$.
+>
+> In two variables, starting from $P,Q$ and closing under $\neg,\wedge$ one reaches **all 16** truth functions (checked by closure), so $\{\neg,\wedge\}$ is **adequate**; closing under $\wedge,\vee$ alone gives only 4 (no negation, so only monotone functions).
 
 ## 3. Tautologies, contradictions, contingencies
 <span class="scope-taught">taught</span> *Assignment 1, question 4; the Tautology note*
@@ -312,7 +314,11 @@ An integer $p\ge2$ is **prime** if its only divisors are 1 and $p$. (a) "Wheneve
 > | counting truth functions, numerical checks | `scripts/pa_numbers.py` | extra/beyond |
 | mid-semester 2026 solutions (questions as listed in the example box) | [[Mid-Sem-Exam-MT2133-solutions-students.pdf]] | taught |
 >
-> **Notes.** Solutions are mine, checked against the AI notes' solutions to Assignments 1–2 where they exist. The assignments write $\varphi$ for the empty set and $\subset$ for $\subseteq$ (see [[PA02 Sets Families and the ZFC Foundations]]). The lecture notes for Lectures 1–16 (logic, sets, relations, functions) are **not** in the folder; the AI notes say they were built from the "class notes and Assignments 1–4".
+> **Notes.** Solutions are mine, checked against the AI notes' solutions to Assignments 1–2 where they exist.
+>
+> The assignments write $\varphi$ for the empty set and $\subset$ for $\subseteq$ (see [[PA02 Sets Families and the ZFC Foundations]]).
+>
+> The lecture notes for Lectures 1–16 (logic, sets, relations, functions) are **not** in the folder; the AI notes say they were built from the "class notes and Assignments 1–4".
 
 > [!verify] Assignment 2 Q5(c) and Q8(b)
 > The assignment does not state the domain of $x,y$ in Q5(c) (taken as $\mathbb R$ as in the preamble of Q5); and in Q8(b), "$b<a\Rightarrow b^2<a^2$" with $b\in\mathbb Z$ fails for every real $a$, so the original statement is false and its negation true. Check against your own solution.

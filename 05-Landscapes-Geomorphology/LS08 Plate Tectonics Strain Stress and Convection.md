@@ -84,7 +84,9 @@ Isostasy describes a mantle-supported *equilibrium*. Plate tectonics is the smal
 
 
 > [!example] 🧮 Worked example: Plate interiors versus boundaries
-> Two plates converging at $V=5$ cm yr$^{-1}$ across a boundary zone of width $\ell=100$ km deform at $\dot\epsilon\sim V/\ell=5\times10^{-2}/10^{5} \mathrm{yr^{-1}}=5\times10^{-7} \mathrm{yr^{-1}} (1.6\times10^{-14} \mathrm{s^{-1}})$. In a plate interior $\dot\epsilon\lesssim10^{-9} \mathrm{yr^{-1}}$ or much less: plates are rigid to good approximation; earthquakes, volcanoes and mountains are boundary phenomena (slide 70: “concentrated action near the plate boundaries”).
+> Two plates converging at $V=5$ cm yr$^{-1}$ across a boundary zone of width $\ell=100$ km deform at $\dot\epsilon\sim V/\ell=5\times10^{-2}/10^{5} \mathrm{yr^{-1}}=5\times10^{-7} \mathrm{yr^{-1}} (1.6\times10^{-14} \mathrm{s^{-1}})$.
+>
+> In a plate interior $\dot\epsilon\lesssim10^{-9} \mathrm{yr^{-1}}$ or much less: plates are rigid to good approximation; earthquakes, volcanoes and mountains are boundary phenomena (slide 70: “concentrated action near the plate boundaries”).
 
 
 ![[pre_069.jpg|460]]
@@ -146,7 +148,16 @@ Isostasy describes a mantle-supported *equilibrium*. Plate tectonics is the smal
 >
 > **5.** A cleaner reading of the same number: a hot blob rises at the buoyancy-driven speed $u_b=\Delta\rho gb^2/\mu$, so it crosses the layer in a time $b/u_b$. Meanwhile diffusion erases its temperature excess in a time $b^2/\kappa$.
 >
-> **6.** So $\mathrm{Ra}=u_bb/\kappa=\dfrac{b^2/\kappa}{b/u_b}$, the ratio of the time to *forget* the heat to the time to *carry* it across.
+> **6.** So
+>
+> $$
+> \begin{aligned}
+> \mathrm{Ra}&=u_bb/\kappa\\
+> &=\dfrac{b^2/\kappa}{b/u_b}
+> \end{aligned},
+> $$
+>
+> the ratio of the time to *forget* the heat to the time to *carry* it across.
 >
 > - Large $\mathrm{Ra}$ means blobs arrive still hot and still buoyant, so convection sustains itself. Small $\mathrm{Ra}$ means blobs lose their buoyancy before they get anywhere, and the layer simply conducts.
 > - **Slide 72's estimate**: $\rho_0=10^3$, $g=10$, $\alpha_v=10^{-5}$, $\Delta T=10^3$, $b=10^6$ m, $\mu=10^{20}$, $\kappa=10^{-6}$:
@@ -182,7 +193,13 @@ Isostasy describes a mantle-supported *equilibrium*. Plate tectonics is the smal
 > $$
 >
 >
-> For each wavelength there is a threshold Ra; convection starts at the smallest one. Put $s=a^2$: $\mathrm{d}/\mathrm{d} s[(\pi^2+s)^3/s]=0\Rightarrow3s=\pi^2+s\Rightarrow s=\pi^2/2$, so
+> For each wavelength there is a threshold Ra; convection starts at the smallest one. Put $s=a^2$:
+>
+> $$
+> \mathrm{d}/\mathrm{d} s[(\pi^2+s)^3/s]=0\Rightarrow3s=\pi^2+s\Rightarrow s=\pi^2/2,
+> $$
+>
+> so
 >
 >
 > $$
@@ -199,12 +216,16 @@ Isostasy describes a mantle-supported *equilibrium*. Plate tectonics is the smal
 
 <!-- ls-depth:LS08:1 -->
 > [!intuition] Context: Arthur Holmes and the Rayleigh number of the mantle
-> Convection as the engine of continental drift was proposed by Arthur Holmes in **1931**, on the strength of exactly this estimate: a mantle with $\mu\sim10^{21}$ Pa s (from postglacial rebound, [[LS07 Isostasy]]) still has a Rayleigh number thousands of times the critical value. T&S's version of the calculation (T&S §6.19, Bookos copy, PDF pp.511–514) uses **internal heat generation** ($H=9\times10^{-12}$ W/kg) and finds $\mathrm{Ra}_H=2\times10^6$ for the upper mantle ($b=700$ km) and $2\times10^9$ for the whole mantle ($b=2880$ km), against minimum critical values of **867.8** (free-slip) and **2772** (no-slip) for an *internally heated* layer.
+> Convection as the engine of continental drift was proposed by Arthur Holmes in **1931**, on the strength of exactly this estimate: a mantle with $\mu\sim10^{21}$ Pa s (from postglacial rebound, [[LS07 Isostasy]]) still has a Rayleigh number thousands of times the critical value.
+>
+> T&S's version of the calculation (T&S §6.19, Bookos copy, PDF pp.511–514) uses **internal heat generation** ($H=9\times10^{-12}$ W/kg) and finds $\mathrm{Ra}_H=2\times10^6$ for the upper mantle ($b=700$ km) and $2\times10^9$ for the whole mantle ($b=2880$ km), against minimum critical values of **867.8** (free-slip) and **2772** (no-slip) for an *internally heated* layer.
 > - **A cross-check of the numbers.** The critical values in this chapter's derivation ($\mathrm{Ra}_c=657.5$ for free-slip, and 1708 for two no-slip boundaries) are for a layer heated **from below** with fixed temperature at the base; T&S's 867.8 and 2772 are for **internal heating** (a different definition, $\mathrm{Ra}_H=\alpha_v\rho_0^2gHb^5/k\mu\kappa$).
 > - They are not in conflict: the two Rayleigh numbers answer slightly different physical set-ups. In both, the mantle is supercritical by factors of $10^3$–$10^6$.
 
 > [!derivation] Derivation · 🔵 Extra (computed): what a supercritical Rayleigh number implies: lithosphere thickness and plate speed
-> For $\mathrm{Ra}\gg\mathrm{Ra}_c$ convection is confined to thin **thermal boundary layers** of thickness $\delta\sim b\,(\mathrm{Ra}_c/\mathrm{Ra})^{1/3}$ (the layer just stays marginally stable), with an overturn velocity scale $u\sim(\kappa/b)(\mathrm{Ra}/\mathrm{Ra}_c)^{2/3}$ (all coefficients are $O(1)$ in scaling arguments; see [[LS02 Mechanics and Mathematics Toolkit]]). With the slide's mantle values ($\rho_0=3300$, $\alpha_v=3\times10^{-5}$, $\Delta T=3000$ K, $b=2900$ km, $\mu=10^{21}$, $\kappa=10^{-6}$): $\mathrm{Ra}=7.1\times10^7$ and, for $\mathrm{Ra}_c=657$–$1708$,
+> For $\mathrm{Ra}\gg\mathrm{Ra}_c$ convection is confined to thin **thermal boundary layers** of thickness $\delta\sim b\,(\mathrm{Ra}_c/\mathrm{Ra})^{1/3}$ (the layer just stays marginally stable), with an overturn velocity scale $u\sim(\kappa/b)(\mathrm{Ra}/\mathrm{Ra}_c)^{2/3}$ (all coefficients are $O(1)$ in scaling arguments; see [[LS02 Mechanics and Mathematics Toolkit]]).
+>
+> With the slide's mantle values ($\rho_0=3300$, $\alpha_v=3\times10^{-5}$, $\Delta T=3000$ K, $b=2900$ km, $\mu=10^{21}$, $\kappa=10^{-6}$): $\mathrm{Ra}=7.1\times10^7$ and, for $\mathrm{Ra}_c=657$–$1708$,
 > $$\delta\approx61\text{–}84\ \mathrm{km},\qquad u\approx1.3\text{–}2.5\ \mathrm{cm\,yr^{-1}}.$$
 > *Both land on the right scales:* the thickness of the oceanic **lithosphere** (the cold upper boundary layer) is $\sim100$ km ([[LS07 Isostasy]], half-space cooling) and plate speeds are $\sim$ a few cm/yr. The Péclet number $uL/\kappa\approx4600$ (for $5$ cm/yr over $2900$ km) says advection beats diffusion everywhere except inside the boundary layers: the plate is a **cold lid that moves with the flow and loses heat by conduction across it**. (This is a scaling consistency check; real plate speeds also depend on slab pull and ridge push, see the force balance of slides 73–75.)
 
@@ -228,7 +249,9 @@ Isostasy describes a mantle-supported *equilibrium*. Plate tectonics is the smal
 
 
 > [!example] 🖼 Reading the diagram: Slides 73–75
-> Slide 73 (left): global heat flow (mW m$^{-2}$, $4$ to $919$): highest (red, $>130$) along mid-ocean ridges where new hot lithosphere forms, lowest ($<60$) over old continents and old ocean; (bottom) a cartoon section from a ridge to a trench: hot rock rises at the ridge, cold lithosphere sinks at the trench and mantle flows in a convection cell, cold outside, hot inside, above the core. Slide 75: the PB2002 plate-boundary model (Bird) on a colour elevation map: all plates and the diffuse boundary zones.
+> Slide 73 (left): global heat flow (mW m$^{-2}$, $4$ to $919$): highest (red, $>130$) along mid-ocean ridges where new hot lithosphere forms, lowest ($<60$) over old continents and old ocean; (bottom) a cartoon section from a ridge to a trench: hot rock rises at the ridge, cold lithosphere sinks at the trench and mantle flows in a convection cell, cold outside, hot inside, above the core.
+>
+> Slide 75: the PB2002 plate-boundary model (Bird) on a colour elevation map: all plates and the diffuse boundary zones.
 
 
 > [!derivation] Derivation · 🟢 In the slides: Slide 74: plate speed from buoyancy against viscous resistance

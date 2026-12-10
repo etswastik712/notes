@@ -90,14 +90,18 @@ $$\boxed{\ \Delta S_{\rm universe}=\Delta S_{\rm sys}-\frac{\Delta H}{T}=-\frac{
 > - Two reservoirs at $500$ K and $300$ K passing $1000$ J: $S_{\rm gen}=1000(1/300-1/500)=1.333$ J K$^{-1}$, and the work lost is $T_CS_{\rm gen}=400$ J (the Carnot work of TH04 §7).
 
 > [!example] The instructor's version of Q4: Newton's law of heat transfer (added 2026-11-12) #quiz/th-tut1
-> The answer file writes the heat flow as proportional to the temperature difference, $\dot Q=h(T_A-T_B)$ from A to B ($h$ the heat-transfer coefficient), and balances entropy for each body *without internal generation* ($\mathrm dS_A/\mathrm dt=-h(T_A-T_B)/T_A$, $\mathrm dS_B/\mathrm dt=+h(T_A-T_B)/T_B$). For the isolated pair $\mathrm dS^{\rm t}/\mathrm dt=\dot S_{\rm gen}$ and
+> The answer file writes the heat flow as proportional to the temperature difference, $\dot Q=h(T_A-T_B)$ from A to B ($h$ the heat-transfer coefficient), and balances entropy for each body *without internal generation* ($\mathrm dS_A/\mathrm dt=-h(T_A-T_B)/T_A$, $\mathrm dS_B/\mathrm dt=+h(T_A-T_B)/T_B$).
+>
+> For the isolated pair $\mathrm dS^{\rm t}/\mathrm dt=\dot S_{\rm gen}$ and
 > $$
 > \begin{aligned}
 > \dot S_{\rm gen}&=h(T_A-T_B)\Big(\frac1{T_B}-\frac1{T_A}\Big)\\
 > &=\frac{h\,(T_A-T_B)^2}{T_AT_B}\ \ge0 .
 > \end{aligned}
 > $$
-> This is the **same** $\delta S_{\rm gen}=\delta Q(1/T_B-1/T_A)$ as Step 1 above with $\delta Q=h(T_A-T_B)\,\mathrm dt$; the gain of the rate form is that **positivity is algebraic**: the square is $\ge0$ whichever body is hotter, because the *direction* of the flow is already built into the sign of $h(T_A-T_B)$ (Step 2's appeal to the Clausius statement is not needed). *Numbers (recomputed):* $h=10$ W K$^{-1}$, $T_A=500$ K, $T_B=300$ K: $\dot Q=2000$ W, $\dot S_{\rm gen}=10\cdot200^2/(500\cdot300)=2.667$ W K$^{-1}$ $=2000(1/300-1/500)$.
+> This is the **same** $\delta S_{\rm gen}=\delta Q(1/T_B-1/T_A)$ as Step 1 above with $\delta Q=h(T_A-T_B)\,\mathrm dt$; the gain of the rate form is that **positivity is algebraic**: the square is $\ge0$ whichever body is hotter, because the *direction* of the flow is already built into the sign of $h(T_A-T_B)$ (Step 2's appeal to the Clausius statement is not needed).
+>
+> *Numbers (recomputed):* $h=10$ W K$^{-1}$, $T_A=500$ K, $T_B=300$ K: $\dot Q=2000$ W, $\dot S_{\rm gen}=10\cdot200^2/(500\cdot300)=2.667$ W K$^{-1}$ $=2000(1/300-1/500)$.
 
 > [!pitfall] What is being proved, logically
 > - The second law (heat does not flow from cold to hot by itself) is what fixes the **direction** $T_A>T_B$; the entropy statement follows by algebra.
@@ -111,7 +115,9 @@ $$\boxed{\ \Delta S_{\rm universe}=\Delta S_{\rm sys}-\frac{\Delta H}{T}=-\frac{
 > Q is a snapshot of the present mixture. K is the value at which the chemical driving force vanishes. Comparing them tells you which way an incremental reaction proceeds.
 
 ### 3.1 From chemical potentials to $K$ #quiz/th-tut2
-For a reaction $\sum_i\nu_iA_i=0$ at constant $T$, $P$, the Gibbs energy changes with the extent of reaction $\xi$ as $\left(\partial G/\partial\xi\right)_{T,P}=\sum_i\nu_i\mu_i\equiv\Delta_rG$ (TH05 §2: $\mathrm dG=\sum_i\mu_i\mathrm dN_i$). For an ideal gas $\mu_i=\mu_i^\circ+RT\ln(P_i/P^\circ)$ (TH05 §3; SM05 §7), and similarly with activities for solutions, so
+For a reaction $\sum_i\nu_iA_i=0$ at constant $T$, $P$, the Gibbs energy changes with the extent of reaction $\xi$ as $\left(\partial G/\partial\xi\right)_{T,P}=\sum_i\nu_i\mu_i\equiv\Delta_rG$ (TH05 §2: $\mathrm dG=\sum_i\mu_i\mathrm dN_i$).
+
+For an ideal gas $\mu_i=\mu_i^\circ+RT\ln(P_i/P^\circ)$ (TH05 §3; SM05 §7), and similarly with activities for solutions, so
 $$\Delta_rG=\Delta_rG^\circ+RT\ln Q,\qquad Q=\prod_i a_i^{\nu_i}\ (\text{reaction quotient}),\qquad\Delta_rG^\circ=\sum_i\nu_i\mu_i^\circ.$$
 $\Delta_rG<0$: the reaction runs forward ($\xi$ increases); $>0$: backwards. At equilibrium $\Delta_rG=0$, $Q=K$:
 $$\boxed{\ \Delta_rG^\circ=-RT\ln K,\qquad K=e^{-\Delta_rG^\circ/RT}\ },\qquad\Delta_rG=RT\ln\frac QK.$$
@@ -181,7 +187,9 @@ A plot of $\ln K$ against $1/T$ is a line of slope $-\Delta_rH^\circ/R$ and inte
 > - On the coexistence curve a mole can move from liquid to vapour at no Gibbs-energy cost. Changing temperature breaks that tie unless pressure changes too.
 > - The ratio of the entropy and volume jumps gives the slope.
 
-On the coexistence curve of a liquid and its vapour $\mu_l(T,P)=\mu_g(T,P)$ (TH05 §2), which gives the **Clapeyron equation** $\mathrm dP/\mathrm dT=\Delta_{\rm vap}H/(T\,\Delta_{\rm vap}V)$ (TH05, extra-beyond box, with $L=T\Delta s$ per unit mass). Neglect the liquid volume and treat the vapour as an ideal gas, $\Delta V\simeq RT/P$ per mole:
+On the coexistence curve of a liquid and its vapour $\mu_l(T,P)=\mu_g(T,P)$ (TH05 §2), which gives the **Clapeyron equation** $\mathrm dP/\mathrm dT=\Delta_{\rm vap}H/(T\,\Delta_{\rm vap}V)$ (TH05, extra-beyond box, with $L=T\Delta s$ per unit mass).
+
+Neglect the liquid volume and treat the vapour as an ideal gas, $\Delta V\simeq RT/P$ per mole:
 $$\frac{\mathrm d\ln P}{\mathrm dT}=\frac{\Delta_{\rm vap}H}{RT^2},\qquad\ln\frac{P_2}{P_1}=-\frac{\Delta_{\rm vap}H}{R}\Big(\frac1{T_2}-\frac1{T_1}\Big)\ \ (\text{constant }\Delta_{\rm vap}H).$$
 This is **exactly the van 't Hoff equation** for the "reaction" $\mathrm{A(l)}\rightleftharpoons\mathrm{A(g)}$ with $K=P/P^\circ$ (the liquid has unit activity): boiling is a chemical equilibrium, and the boiling point at pressure $P$ is the temperature at which $K=P/P^\circ$, i.e. $\Delta G^\circ=-RT\ln(P/P^\circ)$.
 

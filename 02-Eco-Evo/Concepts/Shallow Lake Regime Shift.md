@@ -29,7 +29,9 @@ tags: [subject/eco-evo, type/concept, taught, extra/book, src/slides, src/paper,
 - Fish keep the turbid state by controlling *Daphnia* and stirring sediment.
 
 > [!example] Lake Veluwe and the effect of size
-> Charophyte cover collapsed as phosphorus rose (late 1960s–early 1970s) and came back only after loading had been reduced for two decades, at much lower P: forward and backward switches at different nutrient levels. Scheffer and van Nes (2007): the critical nutrient level for turbidity is **higher in smaller lakes**; climate and depth shift it; different plant groups (charophytes, submerged angiosperms, free-floating plants, green algae, cyanobacteria) can each be a stable state.
+> Charophyte cover collapsed as phosphorus rose (late 1960s–early 1970s) and came back only after loading had been reduced for two decades, at much lower P: forward and backward switches at different nutrient levels.
+>
+> Scheffer and van Nes (2007): the critical nutrient level for turbidity is **higher in smaller lakes**; climate and depth shift it; different plant groups (charophytes, submerged angiosperms, free-floating plants, green algae, cyanobacteria) can each be a stable state.
 > **Shock therapy.** A temporary strong fish reduction can tip a lake to the clear state "if the nutrient level is not too high" ([[Biomanipulation]]).
 
 > [!pitfall] Cure and cause differ

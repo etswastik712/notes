@@ -93,7 +93,9 @@ tags: [subject/nuclear-particle, type/chapter, extra/book, extra/beyond, src/boo
 >
 > **1. Rotate the two quark sectors into mass eigenstates.**
 >
-> Write the weak-basis quark columns as $u'_L=U_u u_L$, $d'_L=U_d d_L$, where the columns on the right have definite masses. Why two different rotations? The up and down Yukawa matrices are independent parameters. Each can be diagonalised by its own left and right unitary rotations, just as a general matrix has left and right singular vectors. The weak charged current in the original basis pairs the components of each doublet. Substitution gives
+> Write the weak-basis quark columns as $u'_L=U_u u_L$, $d'_L=U_d d_L$, where the columns on the right have definite masses. Why two different rotations? The up and down Yukawa matrices are independent parameters.
+>
+> Each can be diagonalised by its own left and right unitary rotations, just as a general matrix has left and right singular vectors. The weak charged current in the original basis pairs the components of each doublet. Substitution gives
 > $$
 > \bar u'_L\gamma^\mu d'_L=\bar u_L\gamma^\mu (U_u^\dagger U_d)d_L,\qquad V=U_u^\dagger U_d .
 > $$
@@ -175,7 +177,9 @@ $$
 
 <span class="scope-extra-book">extra · book</span> *Martin & Shaw on neutrino mixing in matter*
 
-Subtract a multiple of the identity because it generates only a common propagation phase. Put $\Delta=\Delta m^2/(2E)$ and let $\nu_\alpha$ be the electron flavour. The vacuum part is $\tfrac{\Delta}{2}(-\cos2\theta\,\sigma_z+\sin2\theta\,\sigma_x)$ in the chosen flavour order. Add $\operatorname{diag}(V,0)$ and subtract its trace part. Its two eigenvalues then split by
+Subtract a multiple of the identity because it generates only a common propagation phase. Put $\Delta=\Delta m^2/(2E)$ and let $\nu_\alpha$ be the electron flavour.
+
+The vacuum part is $\tfrac{\Delta}{2}(-\cos2\theta\,\sigma_z+\sin2\theta\,\sigma_x)$ in the chosen flavour order. Add $\operatorname{diag}(V,0)$ and subtract its trace part. Its two eigenvalues then split by
 $$
 \Delta_m=\sqrt{(\Delta\cos2\theta-V)^2+\Delta^2\sin^22\theta},
 \qquad \sin^22\theta_m=\frac{\Delta^2\sin^22\theta}{\Delta_m^2}.

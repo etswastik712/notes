@@ -34,7 +34,9 @@ tags: [subject/eco-evo, type/concept, taught, extra/book, src/slides, src/paper,
 > - The one-lag shadow of a hidden-dimension system looks stable (slide 35's cube).
 
 > [!pitfall] More lags is not free
-> Higher-dimensional fits use more parameters from short, noisy series, so model choice must penalise complexity ([[Akaike Information Criterion]]); Turchin and Taylor's own caution is that the method is new and chaos is hardest to detect. The conclusion on the slide is about *bias*: overly simple models favour stability ([[Hassell Model]]).
+> Higher-dimensional fits use more parameters from short, noisy series, so model choice must penalise complexity ([[Akaike Information Criterion]]); Turchin and Taylor's own caution is that the method is new and chaos is hardest to detect.
+>
+> The conclusion on the slide is about *bias*: overly simple models favour stability ([[Hassell Model]]).
 
 Used in: [[EE03 Population Dynamics and Chaos]]. Related: [[Hassell Model]] · [[Akaike Information Criterion]] · [[Lattice Effect]].
 

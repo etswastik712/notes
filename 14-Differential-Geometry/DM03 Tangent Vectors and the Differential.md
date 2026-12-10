@@ -137,7 +137,9 @@ flowchart LR
 > The component vector is multiplied by the **Jacobian of the transition map** (the differential of $\tilde\varphi\circ\varphi^{-1}$).
 
 > [!example] HW2 Q3, completely worked, with numbers
-> Stereographic atlas of $S^2$: $\varphi=\psi_1$ (from the north pole), $\psi=\psi_2$ (from the south pole); $p=(\tfrac{\sqrt3}2,\tfrac12,0)$, so $\varphi(p)=u=(\tfrac{\sqrt3}2,\tfrac12)$ (on the equator $\psi_1=\psi_2$). Let $X=1\cdot\partial/\partial u^1+2\cdot\partial/\partial u^2$ at $p$ and $f$ the function with $f\circ\varphi^{-1}(u^1,u^2)=u^1+2(u^2)^2$.
+> Stereographic atlas of $S^2$: $\varphi=\psi_1$ (from the north pole), $\psi=\psi_2$ (from the south pole); $p=(\tfrac{\sqrt3}2,\tfrac12,0)$, so $\varphi(p)=u=(\tfrac{\sqrt3}2,\tfrac12)$ (on the equator $\psi_1=\psi_2$).
+>
+> Let $X=1\cdot\partial/\partial u^1+2\cdot\partial/\partial u^2$ at $p$ and $f$ the function with $f\circ\varphi^{-1}(u^1,u^2)=u^1+2(u^2)^2$.
 > **(a)** $Xf=X^1\frac{\partial\widehat f}{\partial u^1}+X^2\frac{\partial\widehat f}{\partial u^2}=1\cdot1+2\cdot(4u^2)=1+2\cdot2=\mathbf5$. (Independent check: differentiating $f$ along the curve $t\mapsto\varphi^{-1}(u+tX)$ numerically gives $5.000000$.)
 > **(b)** The transition is $w\mapsto w/|w|^2$ with Jacobian $J(u)=\dfrac1{|u|^2}\big(I-2\hat u\hat u^T\big)$; here $|u|=1$, so $J=I-2uu^T=\begin{pmatrix}-\frac12&-\frac{\sqrt3}2\\-\frac{\sqrt3}2&\frac12\end{pmatrix}$ and
 > $$
@@ -147,7 +149,9 @@ flowchart LR
 > &=(-2.232051,\ 0.133975)
 > \end{aligned}
 > $$
-> in the $\psi$-basis (the finite-difference derivative of $t\mapsto\psi(\varphi^{-1}(u+tX))$ gives the same two numbers). Check by another route: $\widetilde Xf$ must also be $5$ if one rewrites $f$ in the $\psi$ coordinates ($f\circ\psi^{-1}(\tilde u)=\tilde u^1/|\tilde u|^2+2(\tilde u^2)^2/|\tilde u|^4$ since $u=\tilde u/|\tilde u|^2$).
+> in the $\psi$-basis (the finite-difference derivative of $t\mapsto\psi(\varphi^{-1}(u+tX))$ gives the same two numbers).
+>
+> Check by another route: $\widetilde Xf$ must also be $5$ if one rewrites $f$ in the $\psi$ coordinates ($f\circ\psi^{-1}(\tilde u)=\tilde u^1/|\tilde u|^2+2(\tilde u^2)^2/|\tilde u|^4$ since $u=\tilde u/|\tilde u|^2$).
 
 > [!example] Test 1 Q4: stereographic basis $\to$ graph basis at the north pole
 > - At $p=N=(0,0,1)$ the stereographic chart containing $N$ is $\psi=\psi_2$, $\psi(N)=(0,0)$; the graph chart is $\varphi_3^+(x,y,z)=(x,y)$.
@@ -161,7 +165,9 @@ flowchart LR
 <span class="scope-taught">taught</span> *Source: HW2 Q5, HW3 Q1* · <span class="scope-extra-book">extra · book</span> *Lee Props. 3.23–3.24, Cor. 3.25*
 
 > [!key] Velocity
-> For a smooth curve $\gamma:J\to M$ ($J\subseteq\mathbb R$ an interval) the **velocity** at $t_0$ is $\gamma'(t_0)=d\gamma_{t_0}\big(\tfrac{d}{dt}\big|_{t_0}\big)\in T_{\gamma(t_0)}M$, i.e. $\gamma'(t_0)f=(f\circ\gamma)'(t_0)$. In a chart its components are the derivatives of the coordinate functions: $\gamma'(t_0)=\sum_i(x^i\circ\gamma)'(t_0)\,\partial/\partial x^i|_{\gamma(t_0)}$.
+> For a smooth curve $\gamma:J\to M$ ($J\subseteq\mathbb R$ an interval) the **velocity** at $t_0$ is $\gamma'(t_0)=d\gamma_{t_0}\big(\tfrac{d}{dt}\big|_{t_0}\big)\in T_{\gamma(t_0)}M$, i.e. $\gamma'(t_0)f=(f\circ\gamma)'(t_0)$.
+>
+> In a chart its components are the derivatives of the coordinate functions: $\gamma'(t_0)=\sum_i(x^i\circ\gamma)'(t_0)\,\partial/\partial x^i|_{\gamma(t_0)}$.
 
 > [!key] Every tangent vector is a velocity vector (HW2 Q5; Lee Prop. 3.23)
 > - For $v\in T_pM$ there are $\varepsilon>0$ and a smooth curve $\gamma:(-\varepsilon,\varepsilon)\to M$ with $\gamma(0)=p$, $\gamma'(0)=v$.

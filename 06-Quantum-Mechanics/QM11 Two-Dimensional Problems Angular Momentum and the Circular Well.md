@@ -129,7 +129,9 @@ where $j_{l,n}$ is the $n$-th zero of $J_l$; $n-1$ is the number of radial nodes
 | 8 | (2,2) | 8.4172 | 70.850 | 2 |
 | 9 | (3,0) | 8.6537 | 74.887 | 1 |
 
-Unlike the 1D box, the levels are **not** in simple ratios: $E_{1,1}/E_{1,0}=2.539$, $E_{2,0}/E_{1,0}=5.27$. A comparison: a square box of the same **area** ($\pi a^2$, side $\sqrt\pi a$) has ground energy $2\pi^2/\pi=6.283$ in the same units, slightly above the disc's 5.783 — for a given area the disc confines least (it has no corners).
+Unlike the 1D box, the levels are **not** in simple ratios: $E_{1,1}/E_{1,0}=2.539$, $E_{2,0}/E_{1,0}=5.27$.
+
+A comparison: a square box of the same **area** ($\pi a^2$, side $\sqrt\pi a$) has ground energy $2\pi^2/\pi=6.283$ in the same units, slightly above the disc's 5.783 — for a given area the disc confines least (it has no corners).
 
 ### 5.2 Normalisation
 <span class="scope-taught">taught</span> *the notebook*
@@ -154,8 +156,14 @@ $$\frac{d^2R}{dr^2}+\frac1r\frac{dR}{dr}+\Big[\frac{2m}{\hbar^2}\Big(E-\tfrac12m
 The solutions are (associated) Laguerre polynomials times a Gaussian; the tutorial does not ask for them.
 
 > [!example]- 🔵 The spectrum, two ways (extra · beyond)
-> **Cartesian.** $\hat H=\hat H_x+\hat H_y$, two independent 1D oscillators ([[QM05 The Harmonic Oscillator]]): $E=\hbar\omega(n_x+n_y+1)=\hbar\omega(N+1)$. The number of pairs with $n_x+n_y=N$ is **$N+1$**: the degeneracy grows linearly (1, 2, 3, 4, 5 counted). This is the tutorial's footnote, two sets of ladder operators $\hat a^x_\pm,\hat a^y_\pm$ ([[Isotropic Oscillator and Degeneracy]], [[Schwinger Oscillator Model]]).
-> **Polar.** The radial equation gives $E=\hbar\omega(2n_r+|l|+1)$, $n_r=0,1,2,\dots$ radial nodes. For $N=2n_r+|l|$ the allowed $l$ are $N,N-2,\dots,-N$: again $N+1$ states. Numerically (flux-conservative finite differences, $\hbar=m=\omega=1$): $l=0$: 1.0000, 3.0000, 4.9999; $l=\pm1$: 2.0000, 4.0000, 5.9999; $l=\pm2$: 3.0000, 5.0000, 6.9999.
+> **Cartesian.** $\hat H=\hat H_x+\hat H_y$, two independent 1D oscillators ([[QM05 The Harmonic Oscillator]]): $E=\hbar\omega(n_x+n_y+1)=\hbar\omega(N+1)$.
+>
+> The number of pairs with $n_x+n_y=N$ is **$N+1$**: the degeneracy grows linearly (1, 2, 3, 4, 5 counted).
+>
+> This is the tutorial's footnote, two sets of ladder operators $\hat a^x_\pm,\hat a^y_\pm$ ([[Isotropic Oscillator and Degeneracy]], [[Schwinger Oscillator Model]]).
+> **Polar.** The radial equation gives $E=\hbar\omega(2n_r+|l|+1)$, $n_r=0,1,2,\dots$ radial nodes. For $N=2n_r+|l|$ the allowed $l$ are $N,N-2,\dots,-N$: again $N+1$ states.
+>
+> Numerically (flux-conservative finite differences, $\hbar=m=\omega=1$): $l=0$: 1.0000, 3.0000, 4.9999; $l=\pm1$: 2.0000, 4.0000, 5.9999; $l=\pm2$: 3.0000, 5.0000, 6.9999.
 > **Why both counts agree:** $N=1$ has $l=\pm1$ (the circular combinations $x\pm iy$ of the Cartesian $(1,0)$ and $(0,1)$); $N=2$ has $l=0,\pm2$.
 
 ## 7. Radial probability density (Tutorial VII Q3)

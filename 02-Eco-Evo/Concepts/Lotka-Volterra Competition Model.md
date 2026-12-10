@@ -24,7 +24,9 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 ## From the logistic to four outcomes
 With $\alpha_{ij}$ the effect of an individual of species $j$ on species $i$, in units of species-$i$ individuals:
 $$\dot N_1=\frac{r_1N_1(K_1-N_1-\alpha_{12}N_2)}{K_1},\qquad \dot N_2=\frac{r_2N_2(K_2-N_2-\alpha_{21}N_1)}{K_2}.$$
-Isoclines: $N_1=K_1-\alpha_{12}N_2$ (intercepts $K_1$, $K_1/\alpha_{12}$) and $N_2=K_2-\alpha_{21}N_1$ (intercepts $K_2$, $K_2/\alpha_{21}$). The line that lies outside the other on both axes wins; if each lies outside on one axis there is an interior equilibrium: stable if $\alpha_{12}\alpha_{21}<1$ (coexistence), a saddle if $>1$ (priority effect).
+Isoclines: $N_1=K_1-\alpha_{12}N_2$ (intercepts $K_1$, $K_1/\alpha_{12}$) and $N_2=K_2-\alpha_{21}N_1$ (intercepts $K_2$, $K_2/\alpha_{21}$).
+
+The line that lies outside the other on both axes wins; if each lies outside on one axis there is an interior equilibrium: stable if $\alpha_{12}\alpha_{21}<1$ (coexistence), a saddle if $>1$ (priority effect).
 
 > [!example] $K_1=100$, $K_2=80$, $r_1=r_2=0.5$
 > - $\alpha_{12}=0.5,\ \alpha_{21}=1.5$: species 1 wins; $\alpha_{12}=1.5,\ \alpha_{21}=0.5$: species 2 wins.

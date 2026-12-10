@@ -184,7 +184,9 @@ Steady states are the crossings of **absorbed solar** $S(1-\alpha(T))/4$ and **e
 ![[fig_cl04_potential.png|760]]
 *Figure CL4.4. The potential $U(T)=-\int N\,\mathrm dT$ at three values of the solar constant (script `fig_cl04_potential.py`). See: with today's Sun there are two valleys separated by a hill; at 94 % the warm valley is a shallow dimple; at 90 % it has been filled in and the ball can only roll into the snowball valley.*
 
-In feedback language $N'=\,\mathrm{d(ASR)}/\mathrm dT-\mathrm{d(OLR)}/\mathrm dT$, so with $f=\mathrm{d(ASR)}/\mathrm dT\big/\mathrm{d(OLR)}/\mathrm dT$ the condition $N'<0$ is exactly $f<1$ of (CL4.2). At 274 K: $\mathrm d(\mathrm{ASR})/\mathrm dT=\tfrac S4\cdot0.0125=4.25$ W m⁻² K⁻¹ and $\mathrm d(\mathrm{OLR})/\mathrm dT=4\cdot0.6\,\sigma T^3=2.81$, so $f_\alpha=1.51>1$: **the ice-albedo feedback wins in the transition zone**, the middle state is a watershed between two basins of attraction.
+In feedback language $N'=\,\mathrm{d(ASR)}/\mathrm dT-\mathrm{d(OLR)}/\mathrm dT$, so with $f=\mathrm{d(ASR)}/\mathrm dT\big/\mathrm{d(OLR)}/\mathrm dT$ the condition $N'<0$ is exactly $f<1$ of (CL4.2).
+
+At 274 K: $\mathrm d(\mathrm{ASR})/\mathrm dT=\tfrac S4\cdot0.0125=4.25$ W m⁻² K⁻¹ and $\mathrm d(\mathrm{OLR})/\mathrm dT=4\cdot0.6\,\sigma T^3=2.81$, so $f_\alpha=1.51>1$: **the ice-albedo feedback wins in the transition zone**, the middle state is a watershed between two basins of attraction.
 
 > [!example] Worked example: locating the unstable state by Newton's method
 > On the ramp, $N(T)=\tfrac S4\,[0.3+0.0125(T-253)]-0.6\sigma T^4$ and $N'(T)=4.253-2.4\sigma T^3$. Start from $T=270$ K:
@@ -208,10 +210,16 @@ Now let the Sun vary. For each $S$ solve for the steady states: the stable and u
 > [!intuition] Hysteresis: the way back is not the way there
 > Tip a canoe: it takes a small lean to go over the edge, but a *huge* effort to right it again, because the stable positions are on either side of a barrier and the barrier is not symmetric. The system "remembers" which side it is on: the same sunlight (the same lean) corresponds to *either* state depending on history.
 
-Implications (the slide's "Implication?"): (i) the same external conditions can support two different climates; (ii) a gradual change can trigger an **abrupt** and **hard-to-reverse** transition; (iii) once frozen, restoring the old climate needs much more than reversing the cause. The same S-shaped structure appears in [[Bistability and Tipping Points]], connecting this chapter to lake eutrophication and other regime shifts in [[Ecology and Evolution - Course Map]].
+Implications (the slide's "Implication?"): (i) the same external conditions can support two different climates; (ii) a gradual change can trigger an **abrupt** and **hard-to-reverse** transition; (iii) once frozen, restoring the old climate needs much more than reversing the cause.
+
+The same S-shaped structure appears in [[Bistability and Tipping Points]], connecting this chapter to lake eutrophication and other regime shifts in [[Ecology and Evolution - Course Map]].
 
 > [!extra-beyond]- 🔵 Extra (beyond): early warning: critical slowing down
-> At a smooth fold the slope $N'$ of the disappearing state tends to 0, so the relaxation time $C/|N'|\to\infty$: the system recovers from small kicks ever more slowly just before it tips, a measurable early-warning signal (rising variance and autocorrelation). In the piecewise-linear toy this *does not happen* (the state vanishes at a kink with $N'$ still $-3.4$, so $\tau$ stays ~1.8 yr). With a smooth albedo $\alpha(T)=0.45-0.25\tanh[(T-273)/12]$ and $\varepsilon=0.6$ (three steady states at $S_0$: 234, 273, 298 K) the warm-state relaxation time rises as the Sun dims:
+> At a smooth fold the slope $N'$ of the disappearing state tends to 0, so the relaxation time $C/|N'|\to\infty$: the system recovers from small kicks ever more slowly just before it tips, a measurable early-warning signal (rising variance and autocorrelation).
+>
+> In the piecewise-linear toy this *does not happen* (the state vanishes at a kink with $N'$ still $-3.4$, so $\tau$ stays ~1.8 yr).
+>
+> With a smooth albedo $\alpha(T)=0.45-0.25\tanh[(T-273)/12]$ and $\varepsilon=0.6$ (three steady states at $S_0$: 234, 273, 298 K) the warm-state relaxation time rises as the Sun dims:
 > | $S/S_0$ | 1.00 | 0.95 | 0.92 | 0.90 | 0.89 |
 > |---|---|---|---|---|---|
 > | $\tau_{\rm warm}$ (yr, $C=2\times10^8$) | 2.0 | 2.4 | 3.1 | 4.8 | 25.8 |
@@ -245,7 +253,9 @@ The slide links the review by Hoffman et al. (2017, *Science Advances* 3, e16009
 > - The CO₂ builds up for millions of years, like water filling behind a dam, until the greenhouse effect is strong enough to melt the ice at the equator; then the albedo feedback runs in reverse, *fast*, and the planet snaps to the hot state (the cap carbonates are the aftermath of an extremely hot, CO₂-rich, acid-rain world).
 
 > [!extra-beyond]- 🔵 Extra (beyond): order-of-magnitude of the escape greenhouse
-> Because $\alpha\approx0.6$–0.7 when frozen, absorbed sunlight is only $\sim100$ W m⁻², and the surface must warm to $\sim273$ K before ice melts; the CO₂ needed is of order **0.1 bar**, i.e. hundreds of times the present level (Pierrehumbert 2004; Hoffman & Schrag 2002) `[verify]` exact value. Accumulation at a volcanic outgassing rate of order $10^{12}$–$10^{13}$ mol yr⁻¹ takes millions of years (0.1 bar ≈ $1.2\times10^{19}$ mol; at $6\times10^{12}$ mol yr⁻¹ that is ~2 Myr), which fits the ~5–58 Myr durations of the Cryogenian glaciations quoted by Hoffman et al. 2017.
+> Because $\alpha\approx0.6$–0.7 when frozen, absorbed sunlight is only $\sim100$ W m⁻², and the surface must warm to $\sim273$ K before ice melts; the CO₂ needed is of order **0.1 bar**, i.e. hundreds of times the present level (Pierrehumbert 2004; Hoffman & Schrag 2002) `[verify]` exact value.
+>
+> Accumulation at a volcanic outgassing rate of order $10^{12}$–$10^{13}$ mol yr⁻¹ takes millions of years (0.1 bar ≈ $1.2\times10^{19}$ mol; at $6\times10^{12}$ mol yr⁻¹ that is ~2 Myr), which fits the ~5–58 Myr durations of the Cryogenian glaciations quoted by Hoffman et al. 2017.
 > The terminal "cap carbonates" are the signature of the post-glacial supergreenhouse: the huge CO₂ amount makes rain acidic, weathering is intense, and carbonate precipitates rapidly. (Link: [[Evolution of Earth and Life - Course Map]], where the carbonate–silicate cycle is the long-term thermostat.)
 
 > [!extra-book]- 🟡 Extra (book): Earth System, Chapter 12

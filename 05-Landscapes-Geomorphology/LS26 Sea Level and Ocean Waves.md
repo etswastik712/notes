@@ -69,12 +69,16 @@ and the ocean attacks rock only where $RSL<0$ (uplift beats sea-level rise). *Nu
 >
 > $$\frac{dV}{dt}=A_{oc}\,\frac{dh}{dt}=3.82\times10^{14}\times0.05=1.9\times10^{13}\ \text{m}^3/\text{yr}=19\,000\ \text{km}^3/\text{yr}=6.1\times10^{5}\ \text{m}^3/\text{s}.$$
 >
-> **2.** That is 0.6 Sverdrup (1 Sv $=10^6$ m³/s) maintained for 500 years, **three Amazons** ($2.0\times10^{5}$ m³/s) turned on for five centuries and then off, "oceanic in scale" (A&A p.506) and attributable only to the rapid demise of one or more ice sheets. By contrast the present rise of 2.9 mm/yr is $1100$ km³/yr, or 29 cm per century.
+> **2.** That is 0.6 Sverdrup (1 Sv $=10^6$ m³/s) maintained for 500 years, **three Amazons** ($2.0\times10^{5}$ m³/s) turned on for five centuries and then off, "oceanic in scale" (A&A p.506) and attributable only to the rapid demise of one or more ice sheets.
+>
+> By contrast the present rise of 2.9 mm/yr is $1100$ km³/yr, or 29 cm per century.
 >
 > **3.** The LGM lowering of 120 m removed $4.6\times10^{7}$ km³ of water (about $5\times10^{7}$ km³ of ice): roughly the Antarctic ice sheet (64 m of sea-level equivalent) plus Greenland (7 m) plus another $\sim50$ m of now-vanished northern ice (the volumes of today's sheets are recalled, `[verify]`).
 
 ### 1.2 The last century and its causes
-Tide gauges measure *relative* sea level (the gauge sits on rock that may move). New York City shows 2.9 mm/yr over a century, of which about **1 mm/yr (30 %) is glacial isostatic adjustment** of the collapsing forebulge (A&A Fig. 16.3); the global rate is about 2.9 mm/yr, which adds up to 30 cm in a century. Contributions (A&A pp.506–507):
+Tide gauges measure *relative* sea level (the gauge sits on rock that may move).
+
+New York City shows 2.9 mm/yr over a century, of which about **1 mm/yr (30 %) is glacial isostatic adjustment** of the collapsing forebulge (A&A Fig. 16.3); the global rate is about 2.9 mm/yr, which adds up to 30 cm in a century. Contributions (A&A pp.506–507):
 - **thermal expansion (the steric effect):** $\Delta h=\alpha H\Delta T$ for a warmed layer of thickness $H$. For $\alpha=(1$–$2)\times10^{-4}\,\mathrm K^{-1}$, $H=3000$ m and $\Delta T=1$ K the whole column rises $0.3$–$0.6$ m; but the ocean warms first in a thin surface layer: $\alpha=1.5\times10^{-4}$, $H=700$ m, $\Delta T=0.5$ K gives only 5 cm, and the deep ocean needs millennia to equilibrate, so the steric rise continues for centuries after warming stops. The present steric rate is $\sim1.5$ mm/yr, about half of the total;
 - **added water**, the other half, mostly from glaciers (Meier et al. 2007: shrinkage of small glaciers is about 60 % of the non-steric rise; Alaskan glaciers lose volume especially fast).
 
@@ -132,7 +136,9 @@ $$\omega^2=gk\tanh(kh),\qquad C=\frac\omega k=\sqrt{\frac gk\tanh kh}.$$
 Swell from a distant storm therefore has a **clean, narrow spectrum**, with long period, that surfers prize; locally generated *sea* is a broad, short-period mixture.
 
 ### 2.3 Wave energy and power
-A wave carries kinetic energy in the orbital motion of its water and potential energy in the raised and lowered surface. For a sinusoidal surface $\eta=\tfrac H2\sin(2\pi x/\lambda-\omega t)$ the potential energy per unit area relative to still water, found by averaging the column's mass times the height of its centre of mass over a wavelength, is
+A wave carries kinetic energy in the orbital motion of its water and potential energy in the raised and lowered surface.
+
+For a sinusoidal surface $\eta=\tfrac H2\sin(2\pi x/\lambda-\omega t)$ the potential energy per unit area relative to still water, found by averaging the column's mass times the height of its centre of mass over a wavelength, is
 
 $$\overline{E_p}=\frac{\rho g}{\lambda}\int_0^\lambda\frac{(h+\eta)^2-h^2}2\,dx=\rho g\,\overline{\Big(h\eta+\frac{\eta^2}2\Big)}=\frac{\rho g}2\overline{\eta^2}=\frac{\rho g}2\cdot\frac{H^2}8=\frac{\rho gH^2}{16}$$
 
@@ -182,7 +188,9 @@ In very shallow water $C_g=\sqrt{gh}$, so $K_s\propto h^{-1/4}$ (**Green's law**
 > | 5 | 6.8 | 6.5 | $10.5^\circ$ | 1.198 | 0.939 | 2.25 | 0.45 |
 > | 3 | 5.4 | 5.2 | $8.2^\circ$ | 1.340 | 0.935 | 2.51 | 0.84 |
 >
-> **The height first *decreases* slightly** (at 50 m depth $C_g$ rises above its deep value, since $n$ goes from $\tfrac12$ toward 1 faster than $C$ falls) and then grows, reaching $K_s=1.34$ by 3 m; between 2 m and 3 m the ratio $K_s(2)/K_s(3)=1.089$ against Green's $(3/2)^{1/4}=1.107$ (within 2 %). The wave angle falls from $30^\circ$ to $8^\circ$.
+> **The height first *decreases* slightly** (at 50 m depth $C_g$ rises above its deep value, since $n$ goes from $\tfrac12$ toward 1 faster than $C$ falls) and then grows, reaching $K_s=1.34$ by 3 m; between 2 m and 3 m the ratio $K_s(2)/K_s(3)=1.089$ against Green's $(3/2)^{1/4}=1.107$ (within 2 %).
+>
+> The wave angle falls from $30^\circ$ to $8^\circ$.
 
 ### 3.3 Breaking
 - When the wave is steep enough it topples. A common criterion is $H_b\approx\gamma h_b$ with $\gamma\approx0.78$ (a solitary-wave result, `[verify]`).
@@ -200,7 +208,9 @@ In very shallow water $C_g=\sqrt{gh}$, so $K_s\propto h^{-1/4}$ (**Green's law**
 
 ## 4. Water level: tide, surge and which waves do the work
 ### 4.1 Tide and surge move the interface
-Waves deposit their energy along the line where sea meets land, and that line is moved on short time scales by **tides** and **storm surges**. At high tide the wave breaks closer to the cliff base and less energy is dissipated crossing the shelf: a cliff base in 3 m of water at low tide can be hit by unbroken waves of height $0.78\times3=2.3$ m, and in 5 m (high tide) by waves of $3.9$ m, with an energy ratio $(5/3)^2=2.8$.
+Waves deposit their energy along the line where sea meets land, and that line is moved on short time scales by **tides** and **storm surges**.
+
+At high tide the wave breaks closer to the cliff base and less energy is dissipated crossing the shelf: a cliff base in 3 m of water at low tide can be hit by unbroken waves of height $0.78\times3=2.3$ m, and in 5 m (high tide) by waves of $3.9$ m, with an energy ratio $(5/3)^2=2.8$.
 
 ### 4.2 Storm surge
 > [!derivation] Derivation · 🟡 Extra · book and 🔵 numbers: two contributions to a hurricane surge
@@ -230,7 +240,9 @@ A swell of 10–20 s period means 4000–8000 waves a day and $\sim2$–$3$ mill
 >
 > $$\boxed{\text{energy share}=q\,(1+\ln\tfrac1q)},$$
 >
-> so the **largest 10 % of waves carry 33 % of the energy**, the largest 1 % carry 5.6 % and the largest quarter more than half (figure C); simulation gives 33.0 %. Add the nonlinear dependence of sediment transport and rock erosion on wave height ([[LS27 Coasts Beaches Deltas and Rocky Shores]]: $Q\propto H_b^{5/2}$) and the work is concentrated in storms: the same magnitude–frequency argument as for floods ([[LS22 Floods Planform and River Profiles]]) and winds ([[LS24 Sediment Transport Mechanics]]).
+> so the **largest 10 % of waves carry 33 % of the energy**, the largest 1 % carry 5.6 % and the largest quarter more than half (figure C); simulation gives 33.0 %.
+>
+> Add the nonlinear dependence of sediment transport and rock erosion on wave height ([[LS27 Coasts Beaches Deltas and Rocky Shores]]: $Q\propto H_b^{5/2}$) and the work is concentrated in storms: the same magnitude–frequency argument as for floods ([[LS22 Floods Planform and River Profiles]]) and winds ([[LS24 Sediment Transport Mechanics]]).
 
 ## 5. Worked examples
 > [!example] 🧮 Example 1: a drowning or an emerging coast?
@@ -304,7 +316,9 @@ A swell of 10–20 s period means 4000–8000 waves a day and $\sim2$–$3$ mill
 
 ## Map of this chapter
 > [!connection] How LS26 connects
-> **Earlier:** [[LS15 Glacial Deposits Rebound and Sea Level]] and [[LS07 Isostasy]] (the land's response to ice and water loads), [[LS14 Glaciers Mass Balance and Ice Flow]] (the ice that made the sea-level record), [[LS22 Floods Planform and River Profiles]] (base level), [[LS23 Bedrock Channels and River Incision]] (stream power; the same square-of-the-driver logic), [[LS24 Sediment Transport Mechanics]], [[LSX1 Clocks in Rocks]] (U/Th and cosmogenic dating of terraces). **Next:** [[LS27 Coasts Beaches Deltas and Rocky Shores]].
+> **Earlier:** [[LS15 Glacial Deposits Rebound and Sea Level]] and [[LS07 Isostasy]] (the land's response to ice and water loads), [[LS14 Glaciers Mass Balance and Ice Flow]] (the ice that made the sea-level record), [[LS22 Floods Planform and River Profiles]] (base level), [[LS23 Bedrock Channels and River Incision]] (stream power; the same square-of-the-driver logic), [[LS24 Sediment Transport Mechanics]], [[LSX1 Clocks in Rocks]] (U/Th and cosmogenic dating of terraces).
+>
+> **Next:** [[LS27 Coasts Beaches Deltas and Rocky Shores]].
 > **Across subjects:** [[Waves - Course Map]] (the water-wave dispersion relation, group velocity, energy flux, Snell's law and shoaling are standard wave physics: [[Water Wave Dispersion]], [[Wave Energy and Power]], [[Wave Shoaling and Refraction]]); [[Dispersion Relation]] and [[Phase and Group Velocity]] (Foundations); [[Climate - Course Map]] (thermal expansion, glaciers and sea level, hurricanes, [[CL12 Rotating Frames and the Coriolis Force]]); [[Normal Distribution]], [[Gumbel Distribution]] and [[Exponential Distribution]] (wave-height statistics: a Rayleigh sea is the amplitude of a Gaussian narrow-band process); [[Thermodynamics and Statistical Mechanics - Course Map]] (thermal expansion, [[Heat Capacity]]); [[Fourier Transform]] (the wave spectrum).
 > **Concept notes:** [[Relative Sea Level]] · [[Marine Terrace]] · [[Storm Surge]] · [[Water Wave Dispersion]] · [[Wave Energy and Power]] · [[Wave Shoaling and Refraction]].
 

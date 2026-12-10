@@ -105,7 +105,13 @@ $$\Delta_rG^\circ=-RT\ln K\quad(5.1),\qquad\Delta_rG^\circ=-\nu FE^\circ\quad(5.
 The factors in $E^\circ(\mathrm{M^+,M})$ follow from a thermodynamic cycle for $\mathrm M^+(\mathrm{aq})+\tfrac12\mathrm H_2\to\mathrm H^+(\mathrm{aq})+\mathrm M(\mathrm s)$ (Fig. 5.2): **sublimation** of M, **ionisation** of M(g) to $\mathrm M^+(\mathrm g)$, **hydration** of $\mathrm M^+$, with the entropy term $T\Delta S^\circ$ (20–40 kJ/mol) small and nearly independent of M. In the cycle the absolute enthalpy of formation of $\mathrm H^+(\mathrm{aq})$ is $\tfrac12D(\mathrm{H{-}H})$ (218) $+I(\mathrm H)$ (1312) $+\Delta_{\rm hyd}H(\mathrm H^+)$ ($-1085$) $=+445$ kJ/mol.
 
 > [!derivation] Derivation · Reproducing Table 5.1 (🔵, reproduced and checked)
-> For $\mathrm M(\mathrm s)+\mathrm H^+(\mathrm{aq})\to\mathrm M^+(\mathrm{aq})+\tfrac12\mathrm H_2$: $\Delta_rH^\circ=\Delta_{\rm sub}H+I+\Delta_{\rm hyd}H(\mathrm M^+)-445$, $\Delta_rG^\circ=\Delta_rH^\circ-T\Delta S^\circ$ and $E^\circ(\mathrm{M^+,M})=\Delta_rG^\circ/F$ (the *oxidation* free energy over $F$):
+> For $\mathrm M(\mathrm s)+\mathrm H^+(\mathrm{aq})\to\mathrm M^+(\mathrm{aq})+\tfrac12\mathrm H_2$:
+>
+> $$
+> \Delta_rH^\circ=\Delta_{\rm sub}H+I+\Delta_{\rm hyd}H(\mathrm M^+)-445,
+> $$
+>
+> $\Delta_rG^\circ=\Delta_rH^\circ-T\Delta S^\circ$ and $E^\circ(\mathrm{M^+,M})=\Delta_rG^\circ/F$ (the *oxidation* free energy over $F$):
 >
 > | | $\Delta_{\rm sub}H$ | $I_1$ | $\Delta_{\rm hyd}H$ | sum | $\Delta_rH^\circ$ | $T\Delta S^\circ$ | $\Delta_rG^\circ$ | $E^\circ$ (computed) | table |
 > |---|---|---|---|---|---|---|---|---|---|
@@ -176,7 +182,13 @@ $$\boxed{E=E^\circ-\frac{RT}{\nu F}\ln Q}\quad(5.4),\qquad\text{and at equilibri
 ## 6. The influence of pH
 <span class="scope-taught">taught</span> *S&A §5.6, [[Shriver and Atkins Inorganic Chemistry 5th Ed-174-188.pdf#page=10|pp.156–157]]*
 
-Reduced species are usually much stronger Brønsted bases than oxidised ones. The reason is charge: reduction lowers the central atom's oxidation state, so it pulls less on the electrons of its oxo or hydroxo ligands, and they hold protons more tightly. This is the oxidation-state trend of the aqua and oxo acids in reverse ([[CH05 Acid Strength Lewis Acidity and Reactions]] §1–2). So $\mathrm H^+$ is a reactant of the half-reaction $\mathrm{Ox}+\nu_ee^-+\nu_{\mathrm H}\mathrm H^+\to\mathrm{RedH}_{\nu_{\mathrm H}}$ and the potential depends on pH:
+Reduced species are usually much stronger Brønsted bases than oxidised ones.
+
+The reason is charge: reduction lowers the central atom's oxidation state, so it pulls less on the electrons of its oxo or hydroxo ligands, and they hold protons more tightly.
+
+This is the oxidation-state trend of the aqua and oxo acids in reverse ([[CH05 Acid Strength Lewis Acidity and Reactions]] §1–2).
+
+So $\mathrm H^+$ is a reactant of the half-reaction $\mathrm{Ox}+\nu_ee^-+\nu_{\mathrm H}\mathrm H^+\to\mathrm{RedH}_{\nu_{\mathrm H}}$ and the potential depends on pH:
 $$E=E'-\frac{\nu_{\mathrm H}}{\nu_e}\frac{RT\ln10}{F}\,\mathrm{pH}\ \ (5.8a),\qquad E=E'-\frac{(0.059\ \mathrm V)\,\nu_{\mathrm H}}{\nu_e}\,\mathrm{pH}\ \ (5.8b).$$
 - **The potential falls as the pH rises** (in proportion to the ratio of protons to electrons).
 - **Illustrations:** $\mathrm{ClO_4^-+2H^++2e^-\to ClO_3^-+H_2O}$: $E^\circ=1.201$ V at pH 0 becomes $1.201-(2/2)(7\times0.059)=\mathbf{0.788}$ V at pH 7: perchlorate is a *stronger* oxidant in acid.
@@ -209,7 +221,9 @@ $$E=E'-\frac{\nu_{\mathrm H}}{\nu_e}\frac{RT\ln10}{F}\,\mathrm{pH}\ \ (5.8a),\qq
 ## 8. Oxidation by atmospheric oxygen
 <span class="scope-taught">taught</span> *S&A §5.8, [[Shriver and Atkins Inorganic Chemistry 5th Ed-174-188.pdf#page=13|p.159]]*
 
-A solution exposed to air contains $\mathrm O_2$ as well, so the solute must be tested against $\mathrm{O_2}$. $\mathrm{Fe^{2+}}$ survives under $\mathrm N_2$ ($E^\circ(\mathrm{Fe^{3+},Fe^{2+}})=0.77$ V lies inside the field and iron metal stops at Fe(II) in acid), but in air $\mathrm{4Fe^{2+}+O_2+4H^+\to4Fe^{3+}+2H_2O}$ has $E_{\rm cell}^\circ=1.23-0.77=\mathbf{0.46}$ V at pH 0 and is **spontaneous at higher pH too**: why **Fe(III) is the commonest form of iron in the Earth's crust** and why $\mathrm{Fe^{2+}}$ solutions go brown and deposit rust.
+A solution exposed to air contains $\mathrm O_2$ as well, so the solute must be tested against $\mathrm{O_2}$.
+
+$\mathrm{Fe^{2+}}$ survives under $\mathrm N_2$ ($E^\circ(\mathrm{Fe^{3+},Fe^{2+}})=0.77$ V lies inside the field and iron metal stops at Fe(II) in acid), but in air $\mathrm{4Fe^{2+}+O_2+4H^+\to4Fe^{3+}+2H_2O}$ has $E_{\rm cell}^\circ=1.23-0.77=\mathbf{0.46}$ V at pH 0 and is **spontaneous at higher pH too**: why **Fe(III) is the commonest form of iron in the Earth's crust** and why $\mathrm{Fe^{2+}}$ solutions go brown and deposit rust.
 
 > [!example] Example 5.5 and its self-test
 > - **Copper roofs:** $E_{\rm cell}=[1.23-0.059\,\mathrm{pH}]-0.34=\mathbf{0.89-0.059\,pH}$: $+0.89$ V at pH 0, **+0.48 V at pH 7**, so $2\mathrm{Cu}+\mathrm O_2+4\mathrm H^+\to2\mathrm{Cu^{2+}}+2\mathrm{H_2O}$ has $K\gg1$ in both.
@@ -235,12 +249,18 @@ $$
 | $\mathrm{Fe^{2+}}$ (self-test 5.6) | $3\mathrm{Fe^{2+}}\to\mathrm{Fe}+2\mathrm{Fe^{3+}}$ ($-0.41-0.77$) | **−1.18 V**, $\nu=2$ | $10^{-39.9}$: **does not** disproportionate |
 
 > [!definition] Definition
-> **Comproportionation** is the reverse: $\mathrm{Ag^{2+}+Ag\to2Ag^+}$, $E^\circ_{\rm cell}=+1.18$ V, $K=10^{19.9}\approx1\times10^{20}$ ($\nu=1$): Ag(II) and Ag(0) are completely converted to Ag(I). Consequence: **high concentrations of Mn(VI) cannot be had in acid**, but can in base (where $\mathrm{MnO_4^{2-}}$ is stable); $\mathrm{Cu^+}$ is stable only when insoluble ($\mathrm{CuCl}$) or complexed.
+> **Comproportionation** is the reverse: $\mathrm{Ag^{2+}+Ag\to2Ag^+}$, $E^\circ_{\rm cell}=+1.18$ V, $K=10^{19.9}\approx1\times10^{20}$ ($\nu=1$): Ag(II) and Ag(0) are completely converted to Ag(I).
+>
+> Consequence: **high concentrations of Mn(VI) cannot be had in acid**, but can in base (where $\mathrm{MnO_4^{2-}}$ is stable); $\mathrm{Cu^+}$ is stable only when insoluble ($\mathrm{CuCl}$) or complexed.
 
 ## 10. The influence of complexation
 <span class="scope-taught">taught</span> *S&A §5.10, [[Shriver and Atkins Inorganic Chemistry 5th Ed-174-188.pdf#page=15|p.161]], eqs 5.11–5.12*
 
-A ligand that binds the **oxidised** form more strongly makes the potential **more negative** (oxidation easier); one that binds the **reduced** form more strongly makes it **more positive**. The reason: binding lowers the free energy of whichever form it binds. Stabilising Ox makes it less eager to take electrons, so the reduction becomes less favourable and $E$ falls. Stabilising Red does the opposite. The size of the shift is set by the ratio of the two binding constants:
+A ligand that binds the **oxidised** form more strongly makes the potential **more negative** (oxidation easier); one that binds the **reduced** form more strongly makes it **more positive**.
+
+The reason: binding lowers the free energy of whichever form it binds. Stabilising Ox makes it less eager to take electrons, so the reduction becomes less favourable and $E$ falls. Stabilising Red does the opposite.
+
+The size of the shift is set by the ratio of the two binding constants:
 $$E^\circ(\mathrm{ML})=E^\circ(\mathrm M)-\frac{RT}{F}\ln\frac{K_{\rm ox}}{K_{\rm red}}=E^\circ(\mathrm M)-(0.059\ \mathrm V)\log\frac{K_{\rm ox}}{K_{\rm red}}\quad(5.12b),$$
 so **every ten-fold greater binding to the oxidised form lowers $E^\circ$ by 59 mV** (where the book's eq. 5.11 is corrected in §5).
 

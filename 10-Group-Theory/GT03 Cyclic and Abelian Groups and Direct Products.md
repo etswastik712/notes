@@ -66,7 +66,9 @@ flowchart LR
 > **4.** Conversely for each $d\mid n$ the element $g^{n/d}$ has order $d$, and uniqueness follows because any subgroup of order $d$ is $\langle g^m\rangle$ with $n/m=d$. ∎
 
 > [!theorem] Theorem 1.2 (orders of elements and generators). If $o(g)=n$ then $o(g^k)=n/\gcd(n,k)$. Hence $C_n$ has exactly $\varphi(n)$ generators ($\varphi$ = Euler's function: the number of $1\le k\le n$ with $\gcd(k,n)=1$), and $\sum_{d\mid n}\varphi(d)=n$.
-> **1.** *Proof.* $(g^k)^j=1\iff n\mid kj\iff\frac n{\gcd(n,k)}\mid j$ (divide by $\gcd$), so $o(g^k)=n/\gcd(n,k)$; it equals $n$ iff $\gcd(n,k)=1$.
+
+> [!proof]+ Proof
+> **1.** $(g^k)^j=1\iff n\mid kj\iff\frac n{\gcd(n,k)}\mid j$ (divide by $\gcd$), so $o(g^k)=n/\gcd(n,k)$; it equals $n$ iff $\gcd(n,k)=1$.
 >
 > **2.** For the identity, sort the $n$ elements of $C_n$ by their order: each divisor $d$ is the order of exactly the $\varphi(d)$ generators of the unique subgroup of order $d$ (Theorem 1.1), so the counts add to $n$. ∎ *Check ($n=12$):* orders $1,2,3,4,6,12$ occur $1,1,2,2,2,4$ times (sum 12), and $\sum_{d\mid36}\varphi(d)=36$ (computed).
 
@@ -75,7 +77,9 @@ flowchart LR
 
 ## 2. Direct products
 > [!key] External and internal direct products
-> The **(external) direct product** $A\times B$ is the set of pairs $(a,b)$ with $(a,b)(a',b')=(aa',bb')$; $|A\times B|=|A||B|$; the maps $a\mapsto(a,1)$, $b\mapsto(1,b)$ embed $A,B$ as **normal subgroups that commute elementwise**. **Recognition (internal direct product).** If $G$ has subgroups $A,B$ with (i) $A,B\trianglelefteq G$, (ii) $A\cap B=1$, (iii) $AB=G$, then $G\cong A\times B$.
+> The **(external) direct product** $A\times B$ is the set of pairs $(a,b)$ with $(a,b)(a',b')=(aa',bb')$; $|A\times B|=|A||B|$; the maps $a\mapsto(a,1)$, $b\mapsto(1,b)$ embed $A,B$ as **normal subgroups that commute elementwise**.
+>
+> **Recognition (internal direct product).** If $G$ has subgroups $A,B$ with (i) $A,B\trianglelefteq G$, (ii) $A\cap B=1$, (iii) $AB=G$, then $G\cong A\times B$.
 
 > [!proof] Proof of the recognition theorem
 > *What the proof is doing:* two normal subgroups that meet only in the identity must commute, and then the product map is a bijective homomorphism.
@@ -85,7 +89,9 @@ flowchart LR
 > - It is onto since $AB=G$, and injective since $ab=1\Rightarrow a=b^{-1}\in A\cap B=1$. ∎
 
 > [!theorem] Theorem 2.1 (Chinese remainder theorem for groups). $C_m\times C_n\cong C_{mn}$ **if and only if $\gcd(m,n)=1$.**
-> **1.** *Proof.* The element $(1,1)\in C_m\times C_n$ has order $\operatorname{lcm}(m,n)$ (its $k$-th multiple is $(k,k)$, zero iff $m\mid k$ and $n\mid k$).
+
+> [!proof]+ Proof
+> **1.** The element $(1,1)\in C_m\times C_n$ has order $\operatorname{lcm}(m,n)$ (its $k$-th multiple is $(k,k)$, zero iff $m\mid k$ and $n\mid k$).
 >
 > **2.** The product has order $mn$, so it is cyclic iff some element has order $mn$ iff $\operatorname{lcm}(m,n)=mn$ (every element's order divides the lcm of the factors' orders) iff $\gcd(m,n)=1$. ∎ *Examples:* $C_6\cong C_2\times C_3$, $C_{12}\cong C_4\times C_3$, but $C_2\times C_2\not\cong C_4$ (every element of $C_2\times C_2$ has order $\le2$).
 
@@ -114,7 +120,16 @@ flowchart LR
 >
 > **3.** Then $g^p\in\langle a\rangle H$ (the element $g^p$ has smaller order than $g$, and if it were outside $\langle a\rangle H$ it would contradict minimality; if $g^p=1$ then trivially inside).
 >
-> **4.** Write $g^p=a^ih$ with $h\in H$. Since $a$ has maximal order, $g^{p^m}=1$, so $1=(a^ih)^{p^{m-1}}=a^{ip^{m-1}}h^{p^{m-1}}$, hence $a^{ip^{m-1}}=h^{-p^{m-1}}\in\langle a\rangle\cap H=1$, so $a^{ip^{m-1}}=1$, i.e. $p^m\mid ip^{m-1}$, i.e. **$p\mid i$**: $i=pj$.
+> **4.** Write $g^p=a^ih$ with $h\in H$. Since $a$ has maximal order, $g^{p^m}=1$, so
+>
+> $$
+> \begin{aligned}
+> 1&=(a^ih)^{p^{m-1}}\\
+> &=a^{ip^{m-1}}h^{p^{m-1}}
+> \end{aligned},
+> $$
+>
+> hence $a^{ip^{m-1}}=h^{-p^{m-1}}\in\langle a\rangle\cap H=1$, so $a^{ip^{m-1}}=1$, i.e. $p^m\mid ip^{m-1}$, i.e. **$p\mid i$**: $i=pj$.
 >
 > **5.** Put $g'=ga^{-j}$. Then $g'\notin\langle a\rangle H$ (else $g\in\langle a\rangle H$), and $g'^p=g^pa^{-pj}=a^{pj}ha^{-pj}=h\in H$.
 >
@@ -124,22 +139,38 @@ flowchart LR
 >
 > **8.** So $H'\supsetneq H$ meets $\langle a\rangle$ trivially, contradicting the maximality of $H$.
 >
-> **9.** Hence $G=\langle a\rangle H$; with $H\cap\langle a\rangle=1$ and everything normal, $G=\langle a\rangle\times H$. ∎
+> **9.** Hence
+>
+> $$
+> G=\langle a\rangle H;
+> $$
+>
+> with $H\cap\langle a\rangle=1$ and everything normal, $G=\langle a\rangle\times H$. ∎
 
 > [!derivation] Derivation · Step 3: existence and uniqueness
 > **Existence.** Induction on $|G|$ for a $p$-group $G$: write $G=\langle a\rangle\times H$ (Step 2) with $|H|<|G|$ and apply the induction hypothesis to $H$.
 > **Uniqueness.** *What this step is doing:* count solutions of $x^{p^k}=1$; these counts "see" the exponents.
 > - Let $G\cong\prod_iC_{p^{e_i}}$.
 > - The number of elements with $x^{p^k}=1$ is $N_k=\prod_ip^{\min(k,e_i)}$ (in each factor $C_{p^e}$ the solutions of $x^{p^k}=1$ form the subgroup of order $p^{\min(k,e)}$, by Theorem 1.1).
-> - So $\log_pN_k-\log_pN_{k-1}=\#\{i:e_i\ge k\}$, and these numbers (for $k=1,2,\dots$) determine the multiset $\{e_i\}$ completely.
-> - Since $N_k$ is an invariant of $G$, so is $\{e_i\}$. ∎ *Check:* the three groups of order 8 that are Abelian have $N_1=(2,4,8)$ for $C_8,C_4\times C_2,C_2^3$ resp.: distinct (computed). 
+> - So
+>
+>   $$
+>   \log_pN_k-\log_pN_{k-1}=\#\{i:e_i\ge k\},
+>   $$
+>
+>   and these numbers (for $k=1,2,\dots$) determine the multiset $\{e_i\}$ completely.
+> - Since $N_k$ is an invariant of $G$, so is $\{e_i\}$. ∎ *Check:* the three groups of order 8 that are Abelian have $N_1=(2,4,8)$ for $C_8,C_4\times C_2,C_2^3$ resp.: distinct (computed).
 
 > [!example] Counting Abelian groups
-> The number of Abelian groups of order $n=\prod p_i^{a_i}$ is $\prod_ip(a_i)$, where $p(a)$ is the number of **partitions** of $a$ (the exponents $e_i$ with $\sum e_i=a$). Order $72=2^3\cdot3^2$: $p(3)p(2)=3\cdot2=\mathbf6$ groups ($C_8,C_4C_2,C_2^3$ times $C_9,C_3^2$); order $36$: $p(2)p(2)=4$; order $16$: $p(4)=5$; order $1000$: $p(3)^2=9$ (all computed).
+> The number of Abelian groups of order $n=\prod p_i^{a_i}$ is $\prod_ip(a_i)$, where $p(a)$ is the number of **partitions** of $a$ (the exponents $e_i$ with $\sum e_i=a$).
+>
+> Order $72=2^3\cdot3^2$: $p(3)p(2)=3\cdot2=\mathbf6$ groups ($C_8,C_4C_2,C_2^3$ times $C_9,C_3^2$); order $36$: $p(2)p(2)=4$; order $16$: $p(4)=5$; order $1000$: $p(3)^2=9$ (all computed).
 
 ## 4. Automorphisms of cyclic groups
 > [!theorem] Theorem 4.1. $\operatorname{Aut}(C_n)\cong(\mathbb Z/n)^\times$, the group of units mod $n$ under multiplication; in particular $|\operatorname{Aut}(C_n)|=\varphi(n)$.
-> **1.** *Proof.* An automorphism is determined by the image $g^k$ of the generator $g$, which must again generate: $\gcd(k,n)=1$. Define $\alpha_k(g^j)=g^{kj}$.
+
+> [!proof]+ Proof
+> **1.** An automorphism is determined by the image $g^k$ of the generator $g$, which must again generate: $\gcd(k,n)=1$. Define $\alpha_k(g^j)=g^{kj}$.
 >
 > **2.** Then $\alpha_k\alpha_l=\alpha_{kl}$ (apply to $g$: $g\mapsto g^l\mapsto g^{lk}$), so $k\mapsto\alpha_k$ is an isomorphism $(\mathbb Z/n)^\times\to\operatorname{Aut}(C_n)$. ∎ *Examples:* $\operatorname{Aut}(C_6)\cong C_2$, $\operatorname{Aut}(C_8)\cong C_2\times C_2$ (not cyclic!), $\operatorname{Aut}(C_{10})\cong C_4$ (all computed); $\operatorname{Aut}(C_2\times C_2)\cong S_3$ (any permutation of the three non-identity elements works: $|{\rm Aut}|=6$).
 

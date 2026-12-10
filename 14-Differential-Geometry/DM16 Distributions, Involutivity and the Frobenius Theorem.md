@@ -68,7 +68,9 @@ flowchart LR
 <span class="scope-taught">taught</span> *Source: DG29* · <span class="scope-extra-book">extra · book</span> *[[John M. Lee - Introduction to Smooth Manifolds.pdf#page=509|Lee p. 491]], Example 19.1*
 
 > [!definition] Definition (DG29; Lee p. 491)
-> A **distribution of rank $k$** on a smooth $n$-manifold $M$ is a subset $D\subseteq TM$, $D=\coprod_{p}D_p$, where every $D_p\subseteq T_pM$ is a $k$-dimensional linear subspace, that is **smooth**: each point has a neighbourhood $U$ and smooth vector fields $V_1,\dots,V_k$ on $U$ such that $V_1|_q,\dots,V_k|_q$ is a basis of $D_q$ for every $q\in U$ ("$D$ is locally spanned by $V_1,\dots,V_k$"; a rank-$k$ subbundle of $TM$, [[DM04 The Tangent Bundle and the Rank Theorem]]). Other names: tangent distribution, $k$-plane field, tangent subbundle.
+> A **distribution of rank $k$** on a smooth $n$-manifold $M$ is a subset $D\subseteq TM$, $D=\coprod_{p}D_p$, where every $D_p\subseteq T_pM$ is a $k$-dimensional linear subspace, that is **smooth**: each point has a neighbourhood $U$ and smooth vector fields $V_1,\dots,V_k$ on $U$ such that $V_1|_q,\dots,V_k|_q$ is a basis of $D_q$ for every $q\in U$ ("$D$ is locally spanned by $V_1,\dots,V_k$"; a rank-$k$ subbundle of $TM$, [[DM04 The Tangent Bundle and the Rank Theorem]]).
+>
+> Other names: tangent distribution, $k$-plane field, tangent subbundle.
 
 - The word has nothing to do with generalised functions; it is a **choice of $k$-plane at every point, varying smoothly**.
 - A rank-1 distribution is a line field: a nowhere-vanishing vector field gives one, and conversely (locally) a line field is spanned by a field, so ODE theory ([[DM12 Integral Curves, Flows and Flowouts]]) says every point lies on an **integral curve**.
@@ -123,7 +125,11 @@ So **to test involutivity, take a frame and look at the brackets of the frame fi
 >
 > **Local Frobenius Theorem (DG29; Lee Thm 19.12).** *Every involutive distribution is completely integrable.* So all three notions are equivalent.
 
-**The holonomy picture** 🔵. Write a rank-2 distribution on $\mathbb R^3$ transverse to $\partial_z$ as $D=\ker\omega$, $\omega=dz-A$ with $A=A_1dx+A_2dy$ (a 1-form on the plane). **Horizontal lifts:** given a curve $\gamma$ in the $(x,y)$-plane there is, for each starting height, a unique curve in $\mathbb R^3$ tangent to $D$ over it, with $dz=A$ along $\gamma$. For a *closed* loop the lift ends at height
+**The holonomy picture** 🔵. Write a rank-2 distribution on $\mathbb R^3$ transverse to $\partial_z$ as $D=\ker\omega$, $\omega=dz-A$ with $A=A_1dx+A_2dy$ (a 1-form on the plane).
+
+**Horizontal lifts:** given a curve $\gamma$ in the $(x,y)$-plane there is, for each starting height, a unique curve in $\mathbb R^3$ tangent to $D$ over it, with $dz=A$ along $\gamma$.
+
+For a *closed* loop the lift ends at height
 $$\Delta z=\oint_\gamma A=\iint_{\text{inside}}dA\qquad(\text{Stokes}).$$
 - If $D$ had an integral surface $z=f(x,y)$ through the starting point, the lift would stay on it, so $\Delta z=0$ for every small loop, i.e. $dA=0$.
 - Conversely $dA=0$ means $A=df$ locally and $z=f+c$ are integral surfaces.
@@ -149,10 +155,16 @@ The gap scales as the **area, i.e. quadratically in the loop size**: this is the
 ## 4. The Frobenius theorem: proof and a worked flat chart
 <span class="scope-taught">taught</span> *Source: DG29 (statement only)* · <span class="scope-extra-book">extra · book</span> *[[John M. Lee - Introduction to Smooth Manifolds.pdf#page=515|Lee Thm 19.12, p. 497]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=516|Cor. 19.13 and Ex. 19.14, p. 498]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=518|Prop 19.16, p. 500]]*
 
-> [!key] Proof of the Local Frobenius Theorem (Lee p. 497)
-> **Reduction.** By [[DM13 Lie Derivatives and Commuting Vector Fields]] (Thm 9.46) a distribution locally spanned by $k$ independent **commuting** fields is completely integrable: the chart $(s^1,\dots,s^n)$ with $V_i=\partial_{s^i}$ is flat. So it suffices to show that an involutive $D$ is locally spanned by independent commuting fields.
+> [!proof]+ Proof of the Local Frobenius Theorem (Lee p. 497)
+> **Reduction.** By [[DM13 Lie Derivatives and Commuting Vector Fields]] (Thm 9.46) a distribution locally spanned by $k$ independent **commuting** fields is completely integrable: the chart $(s^1,\dots,s^n)$ with $V_i=\partial_{s^i}$ is flat.
 >
-> **Construction.** Work in a chart, $U\subseteq\mathbb R^n$, with a local frame $X_1,\dots,X_k$ for $D$; reorder coordinates so that $D_p$ is **complementary** to $\mathrm{span}(\partial_{k+1}|_p,\dots,\partial_n|_p)$. Let $\pi:\mathbb R^n\to\mathbb R^k$ be the projection onto the first $k$ coordinates. The differential $d\pi|_{D_p}:D_p\to T_{\pi(p)}\mathbb R^k$ is bijective, hence (continuity) bijective on $D_q$ for $q$ near $p$, with smooth inverse. Define
+> So it suffices to show that an involutive $D$ is locally spanned by independent commuting fields.
+>
+> **Construction.** Work in a chart, $U\subseteq\mathbb R^n$, with a local frame $X_1,\dots,X_k$ for $D$; reorder coordinates so that $D_p$ is **complementary** to $\mathrm{span}(\partial_{k+1}|_p,\dots,\partial_n|_p)$.
+>
+> Let $\pi:\mathbb R^n\to\mathbb R^k$ be the projection onto the first $k$ coordinates.
+>
+> The differential $d\pi|_{D_p}:D_p\to T_{\pi(p)}\mathbb R^k$ is bijective, hence (continuity) bijective on $D_q$ for $q$ near $p$, with smooth inverse. Define
 > $$V_i|_q=\big(d\pi|_{D_q}\big)^{-1}\Big(\frac{\partial}{\partial x^i}\Big|_{\pi(q)}\Big),\qquad i=1,\dots,k.$$
 > These fields are a smooth frame for $D$ and $V_i$ is **$\pi$-related** to $\partial/\partial x^i$.
 >
@@ -162,7 +174,9 @@ The gap scales as the **area, i.e. quadratically in the loop size**: this is the
 > [!corollary] Corollary 19.13 (Lee p. 498)
 > If $D$ is involutive of rank $k$ and $S$ is an embedded submanifold of codimension $k$ with $T_pS$ **complementary** to $D_p$, then there is a flat chart $(s^i)$ for $D$ centred at $p$ with $S\cap U=\{s^1=\dots=s^k=0\}$.
 
-**How to find a flat chart in practice (Lee Ex. 19.14).** The proof is a recipe: *project, lift to commuting fields, flow out of a transversal.* $D=\mathrm{span}\{X,Y\}$ with $X=x\partial_x+\partial_y+x(y+1)\partial_z$, $Y=\partial_x+y\partial_z$ is involutive ($[X,Y]=-Y$, §2). It is complementary to $\partial_z$, so use $\pi(x,y,z)=(x,y)$. Fields in $D$ that are $\pi$-related to $\partial_x,\partial_y$ must be of the form $V=\partial_x+u\partial_z$, $W=\partial_y+v\partial_z$; solving gives
+**How to find a flat chart in practice (Lee Ex. 19.14).** The proof is a recipe: *project, lift to commuting fields, flow out of a transversal.* $D=\mathrm{span}\{X,Y\}$ with $X=x\partial_x+\partial_y+x(y+1)\partial_z$, $Y=\partial_x+y\partial_z$ is involutive ($[X,Y]=-Y$, §2).
+
+It is complementary to $\partial_z$, so use $\pi(x,y,z)=(x,y)$. Fields in $D$ that are $\pi$-related to $\partial_x,\partial_y$ must be of the form $V=\partial_x+u\partial_z$, $W=\partial_y+v\partial_z$; solving gives
 $$V=Y=\partial_x+y\partial_z,\qquad W=X-xY=\partial_y+x\partial_z,\qquad [V,W]=0\ \ (\text{checked}).$$
 Their flows are explicit, $\alpha_t(x,y,z)=(x+t,\,y,\,z+ty)$ and $\beta_t(x,y,z)=(x,\,y+t,\,z+tx)$ (both verified against $\dot{}=V$, $W$). Flow out of the $z$-axis ($S=\{x=y=0\}$):
 $$\Phi(u,v,w)=\alpha_u\circ\beta_v(0,0,w)=(u,\ v,\ w+uv),\qquad \Phi^{-1}(x,y,z)=(x,\ y,\ z-xy).$$
@@ -180,13 +194,17 @@ $$\Phi(u,v,w)=\alpha_u\circ\beta_v(0,0,w)=(u,\ v,\ w+uv),\qquad \Phi^{-1}(x,y,z)
 ## 5. Differential forms: defining forms and the Pfaffian criterion
 <span class="scope-extra-book">extra · book</span> *[[John M. Lee - Introduction to Smooth Manifolds.pdf#page=511|Lemma 19.5, p. 493]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=512|Thm 19.7, p. 494]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=513|Prop 19.8, p. 495]]* · <span class="scope-extra-beyond">extra · beyond</span> *thermodynamic example*
 
-A distribution of rank $k$ on an $n$-manifold can be given **dually**: locally $D=\ker\omega^1\cap\dots\cap\ker\omega^{n-k}$ for independent 1-forms $\omega^i$, the **local defining forms** (Lee Lemma 19.5: $D$ is smooth iff such forms exist locally). A form $\eta$ **annihilates** $D$ if $\eta(X_1,\dots,X_p)=0$ for sections $X_j$ of $D$.
+A distribution of rank $k$ on an $n$-manifold can be given **dually**: locally $D=\ker\omega^1\cap\dots\cap\ker\omega^{n-k}$ for independent 1-forms $\omega^i$, the **local defining forms** (Lee Lemma 19.5: $D$ is smooth iff such forms exist locally).
+
+A form $\eta$ **annihilates** $D$ if $\eta(X_1,\dots,X_p)=0$ for sections $X_j$ of $D$.
 
 > [!theorem] Theorem 19.7 (1-form criterion) and Prop 19.8 (Lee pp. 494–495)
 > **$D$ is involutive $\iff$ whenever a 1-form $\eta$ annihilates $D$ on $U$, so does $d\eta$.** *Proof.* From $d\eta(X,Y)=X\eta(Y)-Y\eta(X)-\eta([X,Y])$: if $\eta$ annihilates $D$ then the first two terms vanish, so $d\eta(X,Y)=-\eta([X,Y])$, which is $0$ for all $\eta$ annihilating $D$ iff $[X,Y]\in D$.
 > **Local coframe criterion (Prop 19.8).** For defining forms $\omega^1,\dots,\omega^{n-k}$, the following are equivalent: **(a)** $D$ involutive; **(b)** each $d\omega^i$ annihilates $D$; **(c)** there are 1-forms $\alpha^i_j$ with $d\omega^i=\sum_j\omega^j\wedge\alpha^i_j$ (so $d\omega^i\wedge\omega^1\wedge\dots\wedge\omega^{n-k}=0$, which is Lee Problem 19-2).
 
-For a **single** form ($n-k=1$) this reads: $D=\ker\omega$ is involutive $\iff\ \omega\wedge d\omega=0$. The set of forms annihilating $D$ is an **ideal** in the algebra of forms (a *Pfaffian system*), and (Lee Prop 19.11) involutivity says it is a **differential ideal** ($d$ maps it into itself); this is the form in which Frobenius is used for PDE systems (Lee §"Overdetermined systems", Thm 19.27, not read in detail).
+For a **single** form ($n-k=1$) this reads: $D=\ker\omega$ is involutive $\iff\ \omega\wedge d\omega=0$.
+
+The set of forms annihilating $D$ is an **ideal** in the algebra of forms (a *Pfaffian system*), and (Lee Prop 19.11) involutivity says it is a **differential ideal** ($d$ maps it into itself); this is the form in which Frobenius is used for PDE systems (Lee §"Overdetermined systems", Thm 19.27, not read in detail).
 
 **Examples (checked symbolically).**
 - Lee 19.1(d): $\omega=dz-y\,dx$; $d\omega=dx\wedge dy$; $\omega\wedge d\omega=dz\wedge dx\wedge dy=+1\,dx\wedge dy\wedge dz\ne0$: not integrable.

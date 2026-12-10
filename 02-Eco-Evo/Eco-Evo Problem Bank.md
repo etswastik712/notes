@@ -33,7 +33,9 @@ tags: [subject/eco-evo, type/problems, taught, extra/beyond, src/slides, src/own
 > [!solution]- Solution A2
 > (a) $\lambda^3=0.9\lambda+0.3$, giving $\lambda=1.0847$. (b) SAD $=(0.553,\ 0.306,\ 0.141)$; $\mathbf v=(1,\ 1.81,\ 0.92)$: the middle class is worth most, because it is about to breed with high fecundity and the oldest class has little time left. (c) Totals $60,\ 120,\ 84,\ 126,\ 111.6,\ 138.6$: strongly oscillating transients (the age classes at $t=1$: $(0,60,0)$; $t=2$: $(90,0,30)$ …) that damp towards growth at 1.0847. (d) $R_0=1.5\times0.6+1.0\times0.6\times0.5=1.2>1$ and $\lambda>1$: consistent. (e) $\lambda=0.926<1$: the cull turns a growing population into a declining one, even though $R_0$ only falls from 1.2 to $1.5\times0.42+0.21=0.84$.
 
-**A3. Where to act? (EE02 §5).** A threatened species has three stages with $\mathbf A=\begin{pmatrix}0.30&0&2.0\\0.20&0.50&0\\0&0.20&0.70\end{pmatrix}$ (juvenile, subadult, adult; fecundity $F_3=2.0$ into the juvenile class). (a) Find $\lambda$ and how long it takes to lose half and 90 % of the population. (b) Find the elasticity of every non-zero entry. Which *stage* (the sum over what it does) matters most? (c) By how much must each single entry rise for $\lambda=1$? (d) Compare: fecundity $+25$ %; both growth entries $G_1,G_2$ each $+0.1$; adult stay $+0.05$.
+**A3. Where to act? (EE02 §5).** A threatened species has three stages with $\mathbf A=\begin{pmatrix}0.30&0&2.0\\0.20&0.50&0\\0&0.20&0.70\end{pmatrix}$ (juvenile, subadult, adult; fecundity $F_3=2.0$ into the juvenile class). (a) Find $\lambda$ and how long it takes to lose half and 90 % of the population. (b) Find the elasticity of every non-zero entry.
+
+Which *stage* (the sum over what it does) matters most? (c) By how much must each single entry rise for $\lambda=1$? (d) Compare: fecundity $+25$ %; both growth entries $G_1,G_2$ each $+0.1$; adult stay $+0.05$.
 
 > [!solution]- Solution A3
 > (a) $\lambda=0.9618$ ($-3.8$ %/yr): half after $\ln0.5/\ln0.9618=17.8$ yr, 90 % lost after 59.1 yr. (b) Elasticities: $P_1=0.063$, $G_1=0.139$, $P_2=0.150$, $G_2=0.139$, $P_3=0.371$, $F_3=0.139$ (sum 1.00). By stage: juvenile $0.20$, subadult $0.29$, adult $0.51$. **Adults** matter most (proportionally), so survival of the long-lived stage is the lever, as for the loggerhead's large juveniles. (c) Rises needed for $\lambda=1$: $P_3$ $+0.071$ (to 0.771); $G_1$ or $G_2$ $+0.062$; $P_2$ $+0.119$; $P_1$ $+0.167$; $F_3$ $+0.625$ (to 2.625, **+31 %**). (d) Fecundity $+25$ %: $\lambda=0.993$ (not enough); fecundity doubled: 1.067; $G_1$ and $G_2$ each $+0.1$: 1.088; $P_3+0.05$: 0.988. **Lesson:** protecting births alone is the weakest action; a small gain in survival or growth through the middle stages beats a large gain in fecundity. Elasticity ranks *proportional* effects; what can actually be changed (c) decides the action. 🔵 numbers, method 🟢/🟡.
@@ -86,7 +88,9 @@ $$
 For each case (i) $\alpha_{12}=0.6,\ \alpha_{21}=0.9$; (ii) $0.6,\ 0.5$; (iii) $1.6,\ 0.9$: give the outcome, the interior point, and (if it exists) its stability.
 
 > [!solution]- Solution C1
-> Thresholds: $\alpha_{12}<K_1/K_2=1.333$ and $\alpha_{21}<K_2/K_1=0.75$ for coexistence. (i) $\alpha_{21}=0.9>0.75$ but $\alpha_{12}=0.6<1.333$: **species 1 wins**. Note $\alpha_{12}\alpha_{21}=0.54<1$, so the product test alone would wrongly predict coexistence; the interior point $(239,\,-65)$ has $N_2<0$ and is not feasible. (ii) both below: coexistence at $(157.1,\ 71.4)$, eigenvalues $-0.50,\ -0.131$: stable node. (iii) $\alpha_{12}=1.6>1.333$ and $\alpha_{21}=0.9>0.75$ (product 1.44): **priority effect**; interior point $(90.9,\ 68.2)$ is a saddle (eigenvalues $+0.046,\ -0.50$) and the winner depends on the start. (EE04 §4; [[Lotka-Volterra Competition Model]].)
+> Thresholds: $\alpha_{12}<K_1/K_2=1.333$ and $\alpha_{21}<K_2/K_1=0.75$ for coexistence. (i) $\alpha_{21}=0.9>0.75$ but $\alpha_{12}=0.6<1.333$: **species 1 wins**.
+>
+> Note $\alpha_{12}\alpha_{21}=0.54<1$, so the product test alone would wrongly predict coexistence; the interior point $(239,\,-65)$ has $N_2<0$ and is not feasible. (ii) both below: coexistence at $(157.1,\ 71.4)$, eigenvalues $-0.50,\ -0.131$: stable node. (iii) $\alpha_{12}=1.6>1.333$ and $\alpha_{21}=0.9>0.75$ (product 1.44): **priority effect**; interior point $(90.9,\ 68.2)$ is a saddle (eigenvalues $+0.046,\ -0.50$) and the winner depends on the start. (EE04 §4; [[Lotka-Volterra Competition Model]].)
 
 **C2. The fast grower loses (EE04 §3).** $m=0.1$ day$^{-1}$. Species A: $\mu=1.5$, $k=8$; species B: $\mu=0.9$, $k=1$. (a) $R^*$ of each. (b) Growth rates at $R=20$ and $R=1$. (c) At what $R$ do the growth curves cross? (d) In a chemostat with inflow 20 who wins, and what is B's equilibrium (yield 1)?
 
@@ -146,7 +150,9 @@ For each case (i) $\alpha_{12}=0.6,\ \alpha_{21}=0.9$; (ii) $0.6,\ 0.5$; (iii) $
 >   $$
 > - A slowly flushed lake is *less* productive per unit load: retention time acts through settling.
 
-**E2. Hysteresis in the Box 1 model (EE06 §6, 🟡/🔵).** $\dot x=a-bx+rx^8/(x^8+1)$ with $b=1$, $r=1.4$ ($x$ = turbidity, $a$ = loading). (a) Where are the folds and the bistable window? (b) Equilibria for $a=0.2,\ 0.5,\ 0.7$. (c) A clear lake at $a=0.5$ is pushed to $a=0.7$ and then relaxed. Trace $x$ when $a$ returns to 0.5, 0.2 and 0.03. (d) How large a relative cut in loading restores clarity?
+**E2. Hysteresis in the Box 1 model (EE06 §6, 🟡/🔵).** $\dot x=a-bx+rx^8/(x^8+1)$ with $b=1$, $r=1.4$ ($x$ = turbidity, $a$ = loading). (a) Where are the folds and the bistable window? (b) Equilibria for $a=0.2,\ 0.5,\ 0.7$. (c) A clear lake at $a=0.5$ is pushed to $a=0.7$ and then relaxed.
+
+Trace $x$ when $a$ returns to 0.5, 0.2 and 0.03. (d) How large a relative cut in loading restores clarity?
 
 > [!solution]- Solution E2
 > (a) Folds at $x=0.723$ and $1.268$; bistable for $0.050<a<0.626$. (b) $a=0.2$: $0.2,\ 1.06,\ 1.561$ (clear, unstable, turbid); $a=0.5$: $0.506,\ 0.886,\ 1.892$; $a=0.7$: only $2.096$ (turbid). (c) At $0.7$ the lake is at $x=2.096$; at $a=0.5$ it stays at $1.892$; at $0.2$ at $1.561$ (still turbid); only at $a=0.03$ does it fall to $0.03$. (d) The forward switch is at $a=0.626$ and the return at $0.050$: a cut of $1-0.050/0.626=92$ % of the loading that caused the collapse.
@@ -190,7 +196,9 @@ For each case (i) $\alpha_{12}=0.6,\ \alpha_{21}=0.9$; (ii) $0.6,\ 0.5$; (iii) $
 - What does each do, and how large must (iv) be?
 
 > [!solution]- Solution G1
-> At $a=0.35$ the equilibria are $0.35$ (clear), $0.973$ (unstable) and $1.733$ (turbid). (i) stays turbid. (ii) at $a=0.2$ the turbid branch is still at $1.561$: no recovery. (iii) at $a=0.03$ clear branch only: recovery after a 91 % cut. (iv) the push must carry $x$ below the unstable point $0.973$, a 44 % reduction of turbidity: from $0.923$ the lake relaxes to $0.35$, from $1.023$ back to $1.733$. **Biomanipulation is a threshold-crossing push, and it persists only if the loading is within the bistable window.**
+> At $a=0.35$ the equilibria are $0.35$ (clear), $0.973$ (unstable) and $1.733$ (turbid). (i) stays turbid. (ii) at $a=0.2$ the turbid branch is still at $1.561$: no recovery. (iii) at $a=0.03$ clear branch only: recovery after a 91 % cut. (iv) the push must carry $x$ below the unstable point $0.973$, a 44 % reduction of turbidity: from $0.923$ the lake relaxes to $0.35$, from $1.023$ back to $1.733$.
+>
+> **Biomanipulation is a threshold-crossing push, and it persists only if the loading is within the bistable window.**
 
 **G2. Harvesting a chaotic population (EE03 §7, EE07; 🔵).** $N_{t+1}=(1-h)N_te^{r(1-N_t/K)}$ with $r=2.8$, $K=100$ (chaotic if $h=0$). Show that the equilibrium is $N^*=K(1+\ln(1-h)/r)$, find the harvest fraction $h$ above which it is stable, and test $h=0.3,\ 0.55,\ 0.6,\ 0.7$.
 

@@ -20,7 +20,9 @@ tags: [subject/electrodynamics, type/chapter, taught, extra/book, extra/beyond, 
 > [!warning] Source status (every citation below was read in this session)
 > Overview item *"guided waves"* (PH3114 outline; no lecture notes in the folder). **Griffiths and Jackson carry equal weight.**
 >
-> **Read directly:** Griffiths §9.5.1-9.5.3 (printed pp. 425-432: waveguides, TE waves in a rectangular guide, the coaxial line, with Problems 9.27-9.32 as stated); Jackson §8.2 (pp. 356-359, cylindrical guides, the TEM mode, boundary conditions), §8.3 (pp. 359-361, TM and TE waves, cutoff), §8.4 (pp. 361-362, rectangular guide, the TE$_{10}$ mode and the table of cutoff ratios), §8.5 (pp. 363-365 up to (8.62), energy flow, group velocity, attenuation). pdf = printed + 19 (Griffiths), + 26 (Jackson). **Not cited because not read:** Jackson §8.1 (fields at a conductor surface, apart from the formulas quoted inside §8.5), §8.6 onward (cavities, perturbations, Q), Jackson Problems 8.1-8.2, Griffiths Problem 9.26.
+> **Read directly:** Griffiths §9.5.1-9.5.3 (printed pp. 425-432: waveguides, TE waves in a rectangular guide, the coaxial line, with Problems 9.27-9.32 as stated); Jackson §8.2 (pp. 356-359, cylindrical guides, the TEM mode, boundary conditions), §8.3 (pp. 359-361, TM and TE waves, cutoff), §8.4 (pp. 361-362, rectangular guide, the TE$_{10}$ mode and the table of cutoff ratios), §8.5 (pp. 363-365 up to (8.62), energy flow, group velocity, attenuation). pdf = printed + 19 (Griffiths), + 26 (Jackson).
+>
+> **Not cited because not read:** Jackson §8.1 (fields at a conductor surface, apart from the formulas quoted inside §8.5), §8.6 onward (cavities, perturbations, Q), Jackson Problems 8.1-8.2, Griffiths Problem 9.26.
 >
 > **Notation.** Griffiths writes the rectangular guide with height $a$ (along $x$) and width $b$ (along $y$); Jackson uses $a,b$ with $a>b$. Here: $a$ along $x$, $b$ along $y$, as in Griffiths, and $a>b$ for the dominant mode as in Jackson.
 
@@ -140,7 +142,13 @@ which becomes infinite exactly at cutoff (Jackson).
 >
 > **5.** The wave velocity exceeds $c$, but the energy travels at the group velocity $<c$ (§5); $v\,v_g=c^2$.
 >
-> - Jackson writes the TE$_{10}$ fields explicitly (8.46): $H_z=H_0\cos(\pi x/a)e^{ikz-i\omega t}$, $H_x=-(ika/\pi)H_0\sin(\pi x/a)e^{ikz-i\omega t}$, $E_y=\ldots\sin(\pi x/a)$; the factor $i$ means a $90^\circ$ phase difference between $H_x$ (and $E_y$) and $H_z$ along the guide.
+> - Jackson writes the TE$_{10}$ fields explicitly (8.46): $H_z=H_0\cos(\pi x/a)e^{ikz-i\omega t}$,
+>
+>   $$
+>   H_x=-(ika/\pi)H_0\sin(\pi x/a)e^{ikz-i\omega t},
+>   $$
+>
+>   $E_y=\ldots\sin(\pi x/a)$; the factor $i$ means a $90^\circ$ phase difference between $H_x$ (and $E_y$) and $H_z$ along the guide.
 > - He notes that TE$_{10}$ has the lowest cutoff of all TE *and* TM modes and so is the one used in practice. For $a=2b$ the cutoffs relative to $\omega_{10}$ are (Jackson's table):
 
 | $m\backslash n$ | 0 | 1 | 2 | 3 |
@@ -175,7 +183,9 @@ For TM, $\psi=E_z$ with $E_z|_S=0$: $E_z=E_0\sin\tfrac{m\pi x}a\sin\tfrac{n\pi y
 > | TE$_{30}$ | 19.723 | 1.520 |
 > | TE$_{21}$ | 19.828 | 1.512 |
 >
-> At $1.70\times10^{10}$ Hz the propagating TE modes are **TE$_{10}$, TE$_{20}$, TE$_{01}$, TE$_{11}$**. To excite only one mode (TE$_{10}$) use $6.574<f<13.149$ GHz, i.e. free-space wavelengths between $2.28$ and $4.56$ cm. (The TE$_{00}$ "mode" cannot exist: Griffiths Problem 9.28, P1.) TM$_{11}$ has the same cutoff as TE$_{11}$, $16.232$ GHz; the lowest-TM/lowest-TE ratio is $\sqrt{1+(2.28/1.01)^2}=2.47$.
+> At $1.70\times10^{10}$ Hz the propagating TE modes are **TE$_{10}$, TE$_{20}$, TE$_{01}$, TE$_{11}$**.
+>
+> To excite only one mode (TE$_{10}$) use $6.574<f<13.149$ GHz, i.e. free-space wavelengths between $2.28$ and $4.56$ cm. (The TE$_{00}$ "mode" cannot exist: Griffiths Problem 9.28, P1.) TM$_{11}$ has the same cutoff as TE$_{11}$, $16.232$ GHz; the lowest-TM/lowest-TE ratio is $\sqrt{1+(2.28/1.01)^2}=2.47$.
 
 > [!example] Worked example 2: TE$_{10}$ at 10 GHz in the same guide
 > - $f_c=6.574$ GHz, $\omega_c/\omega=0.6574$, $\sqrt{1-0.4322}=0.7535$.
@@ -304,7 +314,9 @@ flowchart TD
 ## Practice
 > [!question]- P1. TE$_{00}$ cannot occur (Griffiths Problem 9.28)
 > Show there is no TE$_{00}$ mode in a rectangular guide.
-> **Solution.** $m=n=0$ means $B_z$ constant, $\omega=ck$ (so (9.180) is indeterminate and one must use (9.179)). Faraday's law in integral form over the cross-section: $\oint\mathbf E\!\cdot\!\mathrm d\mathbf l=i\omega B_0A$; the left side vanishes because $\mathbf E_\parallel=0$ on the wall, so $B_0=0$: it would be a TEM mode, impossible in a hollow guide.
+> **Solution.** $m=n=0$ means $B_z$ constant, $\omega=ck$ (so (9.180) is indeterminate and one must use (9.179)).
+>
+> Faraday's law in integral form over the cross-section: $\oint\mathbf E\!\cdot\!\mathrm d\mathbf l=i\omega B_0A$; the left side vanishes because $\mathbf E_\parallel=0$ on the wall, so $B_0=0$: it would be a TEM mode, impossible in a hollow guide.
 
 > [!question]- P2. Propagating modes (Griffiths Problem 9.29)
 > Which TE modes propagate at $1.70\times10^{10}$ Hz in the $2.28\times1.01$ cm guide, and what frequency range gives a single mode?

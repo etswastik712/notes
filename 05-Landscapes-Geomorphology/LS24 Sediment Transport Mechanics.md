@@ -79,7 +79,9 @@ flowchart LR
 > - They describe the same flow at different scales; a threshold calculation uses the second, a discharge calculation the first.
 
 ### 2.2 The Shields diagram and the trough at 0.1 mm
-Plotting the threshold stress against grain size (A&A figure 14.3a) shows the expected linear rise for large grains but a **rise again for small grains**, so there is a *most easily entrained size*, about **0.1 mm in both air and water** (for quartz). Small grains resist because (A&A pp.457–458): (i) **cohesion**: electrostatic bonds of clays and micas, and surface-tension films of water between grains in damp sand; (ii) they sit **inside the viscous sublayer** of the near-bed flow and so hide from the turbulent sweeps and bursts.
+Plotting the threshold stress against grain size (A&A figure 14.3a) shows the expected linear rise for large grains but a **rise again for small grains**, so there is a *most easily entrained size*, about **0.1 mm in both air and water** (for quartz).
+
+Small grains resist because (A&A pp.457–458): (i) **cohesion**: electrostatic bonds of clays and micas, and surface-tension films of water between grains in damp sand; (ii) they sit **inside the viscous sublayer** of the near-bed flow and so hide from the turbulent sweeps and bursts.
 
 - The dimensionless version, $\tau_{*c}$ against the particle Reynolds number $Re_p=\sqrt{(s-1)gD^3}/\nu$, is the **Shields diagram**.
 - The empirical fit of Brownlie (1981), $\tau_{*c}=0.22Re_p^{-0.6}+0.06\exp(-17.77Re_p^{-0.6})$ (recalled, `[verify]`; it contains no cohesion), has its **minimum $\tau_{*c}=0.032$ near $Re_p=57$, i.e. at a boundary Reynolds number $u_*D/\nu\approx10$** (a grain of $\sim0.6$ mm), and tends to **0.057** for large grains (figure LS24.1A).
@@ -97,7 +99,9 @@ Plotting the threshold stress against grain size (A&A figure 14.3a) shows the ex
 (Brownlie curve, quartz in water at 20 °C; the vault's earlier value $\tau_{*c}=0.045$ in LS16 sits mid-range.) *Reading it:* a stress of a few pascals moves sand; tens of pascals gravel; a couple of hundred pascals cobbles. **In air** the same grain needs a much higher shear *velocity*: with Bagnold's $u_{*t}=A\sqrt{[(\rho_p-\rho_f)/\rho_f]gD}$, $A\approx0.1$, a 0.2 mm sand grain on Earth needs $u_{*t}=0.21$ m/s (about 16 times the water value, 1.3 cm/s) and on Mars, where the air is $\sim60$ times thinner and $g=3.7$ m/s², **0.99 m/s** (with the same $A$; real values are larger because interparticle forces rise, `[verify]`). This is why wind-blown sand on Mars needs storm-force winds.
 
 ### 2.3 Thresholds are fuzzy, and have hysteresis
-Entrainment of even well-sorted sand occurs over a *range* of flow speeds, because pockets differ; early measurements were by eye ("a significant number of grains moving"), and Nickling (1988) made it objective by counting interruptions of a laser beam bounced across a wind tunnel (A&A figure 14.5). Bagnold also noted **hysteresis in air**: the speed needed to *start* saltation (the *fluid threshold*) is tens of per cent higher than that needed to *stop* it (the lower **impact threshold**), because once grains are bouncing, their impacts keep entraining more.
+Entrainment of even well-sorted sand occurs over a *range* of flow speeds, because pockets differ; early measurements were by eye ("a significant number of grains moving"), and Nickling (1988) made it objective by counting interruptions of a laser beam bounced across a wind tunnel (A&A figure 14.5).
+
+Bagnold also noted **hysteresis in air**: the speed needed to *start* saltation (the *fluid threshold*) is tens of per cent higher than that needed to *stop* it (the lower **impact threshold**), because once grains are bouncing, their impacts keep entraining more.
 
 ### 2.4 Recent progress in the fluvial case
 In water the fluid alone tells the whole story (no splash). High-speed filming (250 frames/s) and laser velocimetry (A&A pp.459–460) show:
@@ -111,7 +115,9 @@ In water the fluid alone tells the whole story (no splash). High-speed filming (
 *Figure LS24.1. A: Shields curve (Brownlie fit) with markers at 0.1, 1, 20 and 200 mm; minimum 0.03 near $u_*D/\nu\approx10$. B: threshold shear velocity: water, and wind on Earth and Mars with $A=0.1$; the same grain needs 15–20 times the shear velocity in air. C: settling velocity: Stokes ($\propto D^2$) for small grains, $\propto D^{1/2}$ for large, the Ferguson–Church interpolation between.*
 
 ## 3. Modes of transport
-Once a grain is up, its path depends on how fast it responds to the turbulent fluctuations compared with its flight time: **massive grains** average over the fluctuations and follow smooth ballistic arcs (**saltation**, deterministic); **light grains** follow them and wander (**suspension**, stochastic); the very finest (**wash load**) go wherever the water goes. Saltation plus rolling is **bedload**; suspension plus wash load is **suspended load** (A&A p.462).
+Once a grain is up, its path depends on how fast it responds to the turbulent fluctuations compared with its flight time: **massive grains** average over the fluctuations and follow smooth ballistic arcs (**saltation**, deterministic); **light grains** follow them and wander (**suspension**, stochastic); the very finest (**wash load**) go wherever the water goes.
+
+Saltation plus rolling is **bedload**; suspension plus wash load is **suspended load** (A&A p.462).
 
 ### 3.1 Settling velocity
 The terminal velocity balances weight against drag. At low particle Reynolds number the drag is viscous (Stokes) and at high Re it is quadratic:
@@ -168,7 +174,9 @@ $$\boxed{P=\frac{w_s}{\kappa u_*}}\quad(\text{the Rouse number}).$$
 >
 > $$q\propto u_*\cdot u_*^{2}=u_*^{3}.$$ Doubling the shear velocity multiplies the flux by 8.
 >
-> **4.** With the threshold, the standard laws are **Bagnold's** $q=C_B\sqrt{D/D_0}\,(\rho_a/g)\,u_*^{3}$ ($D_0=0.25$ mm; $C_B\approx1.8$ for naturally graded dune sand, recalled `[verify]`; A&A's printed constant is "0.18 in SI units" for their form, which is lost in the text layer) and the thresholded **Kawamura (Owen)** form $q\propto\frac{\rho_a}g(u_*-u_{*t})(u_*+u_{*t})^2$. *Numbers:* $u_*=0.4$ m/s and $D=0.25$ mm give $q=14$ g m$^{-1}$s$^{-1}$; with $u_{*t}=0.2$ m/s, doubling $u_*$ from 0.4 to 0.8 m/s multiplies the Kawamura flux by **8.3**.
+> **4.** With the threshold, the standard laws are **Bagnold's** $q=C_B\sqrt{D/D_0}\,(\rho_a/g)\,u_*^{3}$ ($D_0=0.25$ mm; $C_B\approx1.8$ for naturally graded dune sand, recalled `[verify]`; A&A's printed constant is "0.18 in SI units" for their form, which is lost in the text layer) and the thresholded **Kawamura (Owen)** form $q\propto\frac{\rho_a}g(u_*-u_{*t})(u_*+u_{*t})^2$.
+>
+> *Numbers:* $u_*=0.4$ m/s and $D=0.25$ mm give $q=14$ g m$^{-1}$s$^{-1}$; with $u_{*t}=0.2$ m/s, doubling $u_*$ from 0.4 to 0.8 m/s multiplies the Kawamura flux by **8.3**.
 
 ### 4.4 Bedload in rivers
 In water the grains do not splash and the saltation layer is thin; the empirical law that has lasted longest is **Meyer-Peter and Müller's**,
@@ -216,7 +224,9 @@ $$w_sC+\varepsilon\,\frac{dC}{dz}=0.$$
 *Figure LS24.2. A: Rouse profiles for $P=0.1,\,0.5,\,1,\,2.5,\,5$ ($a=0.05H$). B: the mode map in the ($D$, $u_*$) plane for water: black line = threshold of motion, shaded regions bedload ($P>2.5$), mixed and full suspension ($P<0.8$). C: Meyer-Peter–Müller bedload against $\tau_*/\tau_{*c}$ compared with a linear law with the same start.*
 
 ## 6. From a transport law to a long-term rate
-A transport law is useless without the *distribution* of flows; this is the magnitude–frequency argument of LS22 §1 in the eolian setting. A&A (pp.466–468) work it for sand dunes: the saltation system adjusts in $\sim2$ s, so ideally one needs wind data at 2 s resolution (about $3\times10^{7}$ time steps a year); more practically, take the *probability distribution of wind speeds* from a nearby station and **sum the transport law over the bins**.
+A transport law is useless without the *distribution* of flows; this is the magnitude–frequency argument of LS22 §1 in the eolian setting.
+
+A&A (pp.466–468) work it for sand dunes: the saltation system adjusts in $\sim2$ s, so ideally one needs wind data at 2 s resolution (about $3\times10^{7}$ time steps a year); more practically, take the *probability distribution of wind speeds* from a nearby station and **sum the transport law over the bins**.
 
 > [!example] 🧮 Worked example: when does the wind move the sand?
 > - Let the shear velocity be lognormal with median $0.15$ m/s and $\sigma_{\ln}=0.5$ (a moderately windy site) and the threshold $u_{*t}=0.20$ m/s, with the Kawamura flux.
@@ -224,7 +234,9 @@ A transport law is useless without the *distribution* of flows; this is the magn
 > - Both the threshold (it removes the commonest winds) and the cubic law (it magnifies the strongest) push the effective wind to the upper tail: the same lesson as the flood of LS22 §1.1, and the reason the distribution of *gusts* and storms matters more than the mean wind.
 
 ## 7. A first look at bedforms: dune migration
-Sediment continuity ($\partial_th=-\rho_b^{-1}\partial_xq$) with a flux that depends on the local flow makes flat beds unstable to **ripples and dunes** (LS17 and A&A Ch. 15). A dune of height $h$ that translates without changing shape at speed $c$ moves the mass $\rho_bh\,c$ per unit width per unit time past its crest, and this must equal the flux at the crest:
+Sediment continuity ($\partial_th=-\rho_b^{-1}\partial_xq$) with a flux that depends on the local flow makes flat beds unstable to **ripples and dunes** (LS17 and A&A Ch. 15).
+
+A dune of height $h$ that translates without changing shape at speed $c$ moves the mass $\rho_bh\,c$ per unit width per unit time past its crest, and this must equal the flux at the crest:
 
 $$\boxed{c=\frac{q_{crest}}{\rho_b\,h}}.$$
 
@@ -240,7 +252,9 @@ $$\boxed{c=\frac{q_{crest}}{\rho_b\,h}}.$$
 > $H=3$ m, $S=10^{-3}$: $u_*=0.172$ m/s, $\kappa u_*=0.069$ m/s. A grain with $w_s<0.8\times0.069=0.055$ m/s ($D\lesssim0.4$ mm) is fully suspended, one with $w_s>2.5\times0.069=0.17$ m/s ($D\gtrsim1.5$ mm) is bedload. In a flood with $u_*=0.34$ m/s the limits double: sand up to $\sim0.8$ mm is then fully suspended.
 
 > [!example] 🧮 Example 3: a martian dune
-> On Mars $g=3.7$ m/s² and $\rho_{air}=0.02$ kg/m³: a 0.2 mm grain needs $u_{*t}\approx1$ m/s (§2.2), about five times the terrestrial value; the same $u_*^3$ flux law in Bagnold form has $\rho_a/g=0.02/3.7=0.0054$ against $1.2/9.81=0.122$ on Earth, so at equal $u_*$ the flux is 23 times smaller. Only strong winds move sand on Mars, and when they do the hops are 2.6 times longer.
+> On Mars $g=3.7$ m/s² and $\rho_{air}=0.02$ kg/m³: a 0.2 mm grain needs $u_{*t}\approx1$ m/s (§2.2), about five times the terrestrial value; the same $u_*^3$ flux law in Bagnold form has $\rho_a/g=0.02/3.7=0.0054$ against $1.2/9.81=0.122$ on Earth, so at equal $u_*$ the flux is 23 times smaller.
+>
+> Only strong winds move sand on Mars, and when they do the hops are 2.6 times longer.
 
 ## 9. Check yourself
 > [!question] Problems (answers folded)

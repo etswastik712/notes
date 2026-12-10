@@ -42,7 +42,9 @@ tags: [subject/diff-geometry, type/chapter, taught, extra/book, extra/beyond, sr
 > - build submanifolds by **flowout** from a hypersurface or a submanifold.
 
 > [!intuition] The one-sentence story
-> A vector field is a velocity prescription; an integral curve is a particle obeying it; the **flow** collects all particles at once into a one-parameter family of diffeomorphisms $\theta_t$, a smooth action of the group $(\mathbb R,+)$ ([[DM09 Group Actions and Semidirect Products]]) that may only be *partially* defined because particles can escape to infinity in finite time. Near any point where the field is non-zero the flow lines look like parallel straight lines: one can choose coordinates in which $V=\partial/\partial s^1$.
+> A vector field is a velocity prescription; an integral curve is a particle obeying it; the **flow** collects all particles at once into a one-parameter family of diffeomorphisms $\theta_t$, a smooth action of the group $(\mathbb R,+)$ ([[DM09 Group Actions and Semidirect Products]]) that may only be *partially* defined because particles can escape to infinity in finite time.
+>
+> Near any point where the field is non-zero the flow lines look like parallel straight lines: one can choose coordinates in which $V=\partial/\partial s^1$.
 
 ```mermaid
 flowchart LR
@@ -68,7 +70,9 @@ flowchart LR
 > - An **integral curve** of $V$ is a smooth curve $\gamma:J\to M$ ($J\subseteq\mathbb R$ an interval) with $\gamma'(t)=V_{\gamma(t)}$ for all $t\in J$.
 > - In a chart this is the first-order ODE system $\dot x^i=V^i(x)$.
 >
-> **Existence and uniqueness (Prop 9.2).** For every $p\in M$ and $t_0\in\mathbb R$ there is an integral curve starting at $p$ at time $t_0$; two integral curves starting at the same point agree on their common domain. This is the Picard–Lindelöf theorem plus smoothness ([[PA14 ODE Existence Uniqueness and Smooth Dependence]]) transported to manifolds by charts.
+> **Existence and uniqueness (Prop 9.2).** For every $p\in M$ and $t_0\in\mathbb R$ there is an integral curve starting at $p$ at time $t_0$; two integral curves starting at the same point agree on their common domain.
+>
+> This is the Picard–Lindelöf theorem plus smoothness ([[PA14 ODE Existence Uniqueness and Smooth Dependence]]) transported to manifolds by charts.
 
 > [!key] Rescaling and translation (Lee Lemmas 9.3–9.4; HW8 Q1)
 > - If $\gamma:J\to M$ is an integral curve of $V$ then (a) $\tilde\gamma(t)=\gamma(at)$ is an integral curve of $aV$ on $\{t:at\in J\}$; (b) $\hat\gamma(t)=\gamma(t+b)$ is an integral curve of $V$ on $J-b$.
@@ -113,7 +117,9 @@ A general (possibly partial) **flow** is a smooth $\theta:\mathcal D\to M$ on a 
 > - This is the mechanism by which flows of left-invariant fields commute with left translations ([[DM14 One-Parameter Subgroups and the Exponential Map]]).
 
 > [!example] The time-$t$ maps (HW7 Q5 continued)
-> For $V=y\partial_x+\partial_y$, $\theta_1(x,y)=(x+y+\tfrac12,y+1)$ and $\theta_2(x,y)=(x+2y+2,y+2)$ map the unit square to parallelograms of the same area (figure A: $\det d\theta_t=1$); $\theta_s\circ\theta_t=\theta_{s+t}$ holds to $8.9\times10^{-16}$ at random $(s,t,p)$. The **free $\mathbb R$-action** on $T^2$ of [[DM09 Group Actions and Semidirect Products]] §1, $t\cdot(x,y)=(x+t,y+\sqrt2t)$, is the flow of the constant field $\partial_x+\sqrt2\partial_y$.
+> For $V=y\partial_x+\partial_y$, $\theta_1(x,y)=(x+y+\tfrac12,y+1)$ and $\theta_2(x,y)=(x+2y+2,y+2)$ map the unit square to parallelograms of the same area (figure A: $\det d\theta_t=1$); $\theta_s\circ\theta_t=\theta_{s+t}$ holds to $8.9\times10^{-16}$ at random $(s,t,p)$.
+>
+> The **free $\mathbb R$-action** on $T^2$ of [[DM09 Group Actions and Semidirect Products]] §1, $t\cdot(x,y)=(x+t,y+\sqrt2t)$, is the flow of the constant field $\partial_x+\sqrt2\partial_y$.
 
 ## 3. Complete vector fields
 <span class="scope-taught">taught</span> *Source: DG22–DG23, HW8 Q2–Q3* · <span class="scope-extra-book">extra · book</span> *[[John M. Lee - Introduction to Smooth Manifolds.pdf#page=234|Lee Lemma 9.15, Thm 9.16, Cor. 9.17, Thm 9.18, p. 216]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=235|Lee Lemma 9.19, p. 217]]*
@@ -134,7 +140,9 @@ A general (possibly partial) **flow** is a smooth $\theta:\mathcal D\to M$ on a 
 > * **Escape Lemma (Lee Lemma 9.19; HW8 Q3).** If $\gamma:J\to M$ is a maximal integral curve with $b=\sup J<\infty$, then for any $t_0\in J$ the set $\gamma([t_0,b))$ is **not contained in any compact set**. *Proof sketch.* If it lay in a compact $K$, the flow exists for $|t|<\varepsilon$ uniformly on $K$ (compactness, as in Thm 9.16); starting at $\gamma(t_0)$ with $b-t_0<\varepsilon$ extends $\gamma$ past $b$. $\square$
 
 > [!pitfall] Incompleteness is detected by escaping to infinity
-> For $W=x^2\partial_x$ the curve $x_0/(1-x_0t)$, $x_0=2$, tends to $\infty$ as $t\to\tfrac12$: it leaves every compact set, as the Escape Lemma demands. Conversely, **boundedness does not imply completeness** on a non-compact manifold with a hole: on $\mathbb R^2\setminus\{0\}$ the field $\partial_x$ has a bounded curve that runs into the missing point.
+> For $W=x^2\partial_x$ the curve $x_0/(1-x_0t)$, $x_0=2$, tends to $\infty$ as $t\to\tfrac12$: it leaves every compact set, as the Escape Lemma demands.
+>
+> Conversely, **boundedness does not imply completeness** on a non-compact manifold with a hole: on $\mathbb R^2\setminus\{0\}$ the field $\partial_x$ has a bounded curve that runs into the missing point.
 
 ## 4. Regular and singular points, canonical form
 <span class="scope-taught">taught</span> *Source: DG24, HW7 Q4, Q6* · <span class="scope-extra-book">extra · book</span> *[[John M. Lee - Introduction to Smooth Manifolds.pdf#page=237|Lee Prop. 9.21, p. 219]], [[John M. Lee - Introduction to Smooth Manifolds.pdf#page=238|Lee Thm 9.22, p. 220]]*
@@ -156,7 +164,9 @@ A general (possibly partial) **flow** is a smooth $\theta:\mathcal D\to M$ on a 
 >
 > **2.** Then $s\mapsto\gamma(s+T)$ and $\gamma$ are integral curves agreeing at $s=t_1$, hence equal on the common domain; so $\mathcal D^{(p)}=\mathbb R$ and $\gamma$ is $T$-periodic.
 >
-> **3.** The set of periods of a non-constant curve is a closed subgroup of $\mathbb R$ not equal to $\mathbb R$ (else $\gamma'=0$), hence $T_0\mathbb Z$ with $T_0>0$ the minimal period. $\square$ *Examples:* rotation field: every non-zero point is periodic of minimal period $2\pi$ (numerically $|\gamma(2\pi)-\gamma(0)|=3\times10^{-16}$, $|\gamma(\pi)-\gamma(0)|=2.6$ at $(0.7,-1.3)$); $\partial_x$ on $\mathbb R$: injective; $x\partial_x$ at $0$: constant.
+> **3.** The set of periods of a non-constant curve is a closed subgroup of $\mathbb R$ not equal to $\mathbb R$ (else $\gamma'=0$), hence $T_0\mathbb Z$ with $T_0>0$ the minimal period.
+>
+> $\square$ *Examples:* rotation field: every non-zero point is periodic of minimal period $2\pi$ (numerically $|\gamma(2\pi)-\gamma(0)|=3\times10^{-16}$, $|\gamma(\pi)-\gamma(0)|=2.6$ at $(0.7,-1.3)$); $\partial_x$ on $\mathbb R$: injective; $x\partial_x$ at $0$: constant.
 
 > [!proposition] Canonical form near a regular point (DG24; Lee Thm 9.22)
 > If $p$ is a regular point of $V$ there are coordinates $(s^1,\dots,s^n)$ near $p$ in which $V=\partial/\partial s^1$.

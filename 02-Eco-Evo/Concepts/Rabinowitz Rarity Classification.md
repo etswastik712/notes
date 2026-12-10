@@ -34,7 +34,9 @@ Count the "rare" properties (restricted range, narrow habitat tolerance, small l
 | mountain gorilla | restricted / narrow / small | 3 (rarest) |
 
 > [!example] What follows for action
-> A score-1 species is not safe: the pigeon (narrow tolerance for mast forest, huge numbers) and the tiger (broad tolerance, few per area) show opposite *reasons* for risk. **Large-but-narrow** species need the key habitat protected across the range (the pigeon's mast forests); **small-but-widespread** species need low human pressure and prey over large areas (tiger: density at best 12–18 per 100 km², one tiger per 500 prey); **restricted and small** species need protected sites and monitoring (gorilla).
+> A score-1 species is not safe: the pigeon (narrow tolerance for mast forest, huge numbers) and the tiger (broad tolerance, few per area) show opposite *reasons* for risk.
+>
+> **Large-but-narrow** species need the key habitat protected across the range (the pigeon's mast forests); **small-but-widespread** species need low human pressure and prey over large areas (tiger: density at best 12–18 per 100 km², one tiger per 500 prey); **restricted and small** species need protected sites and monitoring (gorilla).
 
 > [!pitfall] Scale, time and threats
 > "Large local population" and "extensive range" depend on the scale of the survey and the time (a species can move cells as it declines: the pigeon went from a huge population to none within decades). The grid is a *state description*, not a threat assessment; the dynamics are in [[Demographic Genetic and Environmental Stochasticity]] and [[Allee Effect]]. Related note: [[Passenger Pigeon Extinction]].

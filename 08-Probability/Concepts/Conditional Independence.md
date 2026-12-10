@@ -22,7 +22,9 @@ tags: [subject/probability, type/concept, extra/book, src/lecture-notes, status/
 > Two events can be unrelated once you know a third thing, even if they are related before.
 
 ## Neither implies the other
-Two tosses of a coin with unknown bias are conditionally independent given the bias, but not independent: the first toss is evidence about the bias and hence about the second. Conversely, independent events can become dependent after conditioning (**explaining away**): two independent fair coins become dependent given that at least one landed heads.
+Two tosses of a coin with unknown bias are conditionally independent given the bias, but not independent: the first toss is evidence about the bias and hence about the second.
+
+Conversely, independent events can become dependent after conditioning (**explaining away**): two independent fair coins become dependent given that at least one landed heads.
 
 > [!example] Marble (21 Aug sheet, problem 10)
 > One marble, blue or green with equal probability; a green one is added and a marble drawn at random is green. $P[\text{the other is green}]=\tfrac23$, not $\tfrac12$: the observation favours the bag with two greens.

@@ -62,7 +62,16 @@ tags: [subject/chemistry, type/moc, taught, src/book, src/own-notes, status/draf
 > Octahedron: $2x-3y=0$, $x+y=\Delta_O$ ⇒ $x=\frac35\Delta_O$, $y=\frac25\Delta_O$. Tetrahedron: same algebra with $e$ below, $t_2$ above. Size: sum over ligands of $X_4=x^4+y^4+z^4-\frac35$: octahedron $6\times\frac25=\frac{12}5$; tetrahedron $4\times(-\frac4{15})=-\frac{16}{15}$; ratio $-\frac49$ (S&A: "$\Delta_T\approx\frac49\Delta_O$").
 > (b) **Crossover:** $E_{LS}-E_{HS}=-n\Delta_O+nP$ with $n=1$ ($d^4,d^7$) or $2$ ($d^5,d^6$): zero at $\Delta_O=P$.
 > (c) **$d^9$ Jahn–Teller:** $2(-\delta_1/2)+(+\delta_1/2)=-\delta_1/2$.
-> (d) **Why OSPE peaks at $d^3,d^8$:** $\mathrm{LFSE}_{oct}=1.2\Delta_O$, $\mathrm{LFSE}_{tet}=0.8\Delta_T=0.356\Delta_O$, difference $0.844\Delta_O$.
+> (d) **Why OSPE peaks at $d^3,d^8$:** $\mathrm{LFSE}_{oct}=1.2\Delta_O$,
+>
+> $$
+> \begin{aligned}
+> \mathrm{LFSE}_{tet}&=0.8\Delta_T\\
+> &=0.356\Delta_O
+> \end{aligned},
+> $$
+>
+> difference $0.844\Delta_O$.
 > (e) **Hydration enthalpy:** subtract $\mathrm{LFSE}\times\Delta_O$ (in kJ) from the observed $-\Delta_{hyd}H$ and the double hump becomes smooth.
 
 ## 4. Self-test (35 minutes)

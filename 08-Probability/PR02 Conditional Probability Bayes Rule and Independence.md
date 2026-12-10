@@ -134,7 +134,9 @@ More generally, if $E_1,\dots,E_n$ are pairwise disjoint with $\bigcup E_i=\Omeg
 > **Inspector (21 Aug).** Prior of guilt $0.6$; the trait is certain for the guilty and held by $20\%$ of the population: $\dfrac{0.6}{0.6+0.4\cdot0.2}=0.882$.
 
 > [!extra-beyond]- 🔵 Extra (beyond): odds form
-> Dividing Bayes' rule for $E$ by that for $E^c$ gives $\dfrac{P[E\mid F]}{P[E^c\mid F]}=\dfrac{P[F\mid E]}{P[F\mid E^c]}\cdot\dfrac{P[E]}{P[E^c]}$: posterior odds = **likelihood ratio** × prior odds. For the disease test the likelihood ratio is $0.95/0.01=95$ and the prior odds are $0.005/0.995$; $95\times0.005025=0.477$, odds $0.477:1$, i.e. probability $0.477/1.477=0.323$ (agrees).
+> Dividing Bayes' rule for $E$ by that for $E^c$ gives $\dfrac{P[E\mid F]}{P[E^c\mid F]}=\dfrac{P[F\mid E]}{P[F\mid E^c]}\cdot\dfrac{P[E]}{P[E^c]}$: posterior odds = **likelihood ratio** × prior odds.
+>
+> For the disease test the likelihood ratio is $0.95/0.01=95$ and the prior odds are $0.005/0.995$; $95\times0.005025=0.477$, odds $0.477:1$, i.e. probability $0.477/1.477=0.323$ (agrees).
 
 ## 3. Urns and exchangeability
 <span class="scope-taught">taught</span> *13 Aug ([[ilovepdf_merged-1.pdf#page=13|pp.13–14]]); sheet 21 Aug, problems 1, 5*
@@ -216,7 +218,9 @@ $$
 For fixed $F$ with $P[F]>0$, the function $A\mapsto P[A\mid F]$ satisfies the three axioms; therefore every result of PR01 holds with $P[\cdot\mid F]$ in place of $P$ (for instance $P[A^c\mid F]=1-P[A\mid F]$, and inclusion-exclusion holds conditionally). This is the reason one can condition in stages.
 
 > [!example] "5 before 7" (21 Aug, problem 11)
-> Two fair dice are rolled repeatedly; the outcome is the sum. $P[5]=\tfrac4{36}$, $P[7]=\tfrac6{36}$. Let $E_n$ be "no 5 or 7 in the first $n-1$ trials and a 5 at trial $n$". By independence of trials, $P[E_n]=(1-\tfrac{10}{36})^{n-1}\tfrac4{36}$. The $E_n$ are disjoint and their union is "a 5 appears before a 7", so by the third axiom
+> Two fair dice are rolled repeatedly; the outcome is the sum. $P[5]=\tfrac4{36}$, $P[7]=\tfrac6{36}$. Let $E_n$ be "no 5 or 7 in the first $n-1$ trials and a 5 at trial $n$".
+>
+> By independence of trials, $P[E_n]=(1-\tfrac{10}{36})^{n-1}\tfrac4{36}$. The $E_n$ are disjoint and their union is "a 5 appears before a 7", so by the third axiom
 > $$
 > \begin{aligned}
 > P&=\sum_{n\ge1}\Big(\frac{26}{36}\Big)^{n-1}\frac{4}{36}\\
@@ -227,7 +231,9 @@ For fixed $F$ with $P[F]>0$, the function $A\mapsto P[A\mid F]$ satisfies the th
 > This says: ignore every trial that is neither, and condition on the first trial that is: $P[5\mid5\text{ or }7]=\tfrac4{4+6}$.
 
 > [!example] Gambler's ruin (21 Aug, problem 9; 🟡 not formally in the syllabus)
-> A gambler with $i$ units plays against a casino with $n-i$ units; each round he wins one unit with probability $p$, else loses one. Let $p_i$ = P(bankrupt before reaching $n$), with $p_0=1$, $p_n=0$. **Condition on the first round**: $p_i=p\,p_{i+1}+(1-p)\,p_{i-1}$, i.e. $p_{i+1}-p_i=\tfrac{1-p}{p}(p_i-p_{i-1})$. Telescoping, with $\rho=(1-p)/p$:
+> A gambler with $i$ units plays against a casino with $n-i$ units; each round he wins one unit with probability $p$, else loses one. Let $p_i$ = P(bankrupt before reaching $n$), with $p_0=1$, $p_n=0$.
+>
+> **Condition on the first round**: $p_i=p\,p_{i+1}+(1-p)\,p_{i-1}$, i.e. $p_{i+1}-p_i=\tfrac{1-p}{p}(p_i-p_{i-1})$. Telescoping, with $\rho=(1-p)/p$:
 > $$p_i=\frac{\rho^i-\rho^n}{1-\rho^n}\quad(p\ne\tfrac12),\qquad p_i=1-\frac in\quad(p=\tfrac12).$$
 > Numbers ($i=3$, $n=10$): $p=\tfrac12$: bankrupt $0.70$, success $0.30$; $p=0.6$: bankrupt $0.284$; $p=0.4$: bankrupt $0.958$ (all recomputed).
 
@@ -241,7 +247,9 @@ For fixed $F$ with $P[F]>0$, the function $A\mapsto P[A\mid F]$ satisfies the th
 > [!intuition] The host's choice carries information
 > In Monty Hall the host never opens your door and never the car, so his choice is not random relative to the prize: switching wins with probability 2/3 because the 2/3 that was on the other doors collapses onto the remaining one.
 
-A prize is behind one of 3 doors. You pick door 1; the host, who **knows** where the prize is, always opens a different door with a goat and offers a switch. Let $C_i$ = "prize behind door $i$" and $H_3$ = "host opens door 3". Then $P[H_3\mid C_1]=\tfrac12$ (he may open 2 or 3), $P[H_3\mid C_2]=1$ (forced), $P[H_3\mid C_3]=0$. By Bayes,
+A prize is behind one of 3 doors. You pick door 1; the host, who **knows** where the prize is, always opens a different door with a goat and offers a switch.
+
+Let $C_i$ = "prize behind door $i$" and $H_3$ = "host opens door 3". Then $P[H_3\mid C_1]=\tfrac12$ (he may open 2 or 3), $P[H_3\mid C_2]=1$ (forced), $P[H_3\mid C_3]=0$. By Bayes,
 $$P[C_2\mid H_3]=\frac{1\cdot\frac13}{\frac12\cdot\frac13+1\cdot\frac13+0}=\frac23,\qquad P[C_1\mid H_3]=\frac13 .$$
 **Switching wins with probability $2/3$** (simulated: $0.666$ over 100,000 plays). The point is that the host's action is **not independent of the prize**; with 100 doors and 98 opened, switching wins with probability $0.99$.
 

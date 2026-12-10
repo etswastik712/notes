@@ -21,7 +21,9 @@ tags: [subject/climate, type/concept, taught, extra/book, extra/beyond, src/suha
 > 3. Upper-level flow warm → cold; mass continuity makes surface air flow cold → warm (towards the thermal low), and the loop closes with ascent over land and descent over sea.
 
 > [!intuition] In one picture
-> Two columns of air with the same weight at the bottom: warm air is *fluffier*, so its column is taller, and at any fixed height above the ground the warm column has more air above it, hence higher pressure. Air aloft slides from the tall column to the short one; the loss at the bottom of the warm column leaves a surface low that draws air in.
+> Two columns of air with the same weight at the bottom: warm air is *fluffier*, so its column is taller, and at any fixed height above the ground the warm column has more air above it, hence higher pressure.
+>
+> Air aloft slides from the tall column to the short one; the loss at the bottom of the warm column leaves a surface low that draws air in.
 
 **Numbers.** $T_c=265$ K, $T_w=275$ K: at 10 km $p_w-p_c=13$ hPa. A surface low of 10 hPa under the warm column only reverses the gradient aloft above $z^*=-R\Delta\ln p(0)/[g(1/T_c-1/T_w)]=2.1$ km.
 

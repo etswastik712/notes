@@ -82,7 +82,11 @@ $$
 
 <span class="scope-extra-book">extra · book</span> *Griffiths §§3.1–3.5; Krane ch. 2; Avtar group.lorentz-group*
 
-Use $p^\mu=(E,\mathbf p)$ and $\eta=(+---)$, so $p^2=m^2$ for one on-shell particle. The observer's three-momentum and energy change under boosts in [[ED11 Relativistic Electrodynamics]]. The [[Invariant Mass]] of a collection is $M_{\rm inv}^2=(\sum_i p_i)^2$. It is the squared total energy in the centre-of-momentum frame when that frame exists. For two photons, $p_i^2=0$ and $\mathbf p_1\cdot\mathbf p_2=E_1E_2\cos\theta$, giving
+Use $p^\mu=(E,\mathbf p)$ and $\eta=(+---)$, so $p^2=m^2$ for one on-shell particle. The observer's three-momentum and energy change under boosts in [[ED11 Relativistic Electrodynamics]].
+
+The [[Invariant Mass]] of a collection is $M_{\rm inv}^2=(\sum_i p_i)^2$. It is the squared total energy in the centre-of-momentum frame when that frame exists.
+
+For two photons, $p_i^2=0$ and $\mathbf p_1\cdot\mathbf p_2=E_1E_2\cos\theta$, giving
 $$
 M_{\gamma\gamma}^2=2E_1E_2(1-\cos\theta).
 $$
@@ -176,7 +180,11 @@ $$
 
 <span class="scope-extra-book">extra · book</span> *Griffiths §§3.1–3.5; Krane ch. 2; Avtar group.lorentz-group*
 
-For projectile $a$ and target $b$ at rest, $s=(p_a+p_b)^2=m_a^2+m_b^2+2m_bE_a$. At threshold the outgoing particles have no relative motion in their own centre-of-momentum frame, so $s_{\rm th}=(\sum_f m_f)^2$ for the stated final state. Any conserved charge can force additional products into that sum. Solving for the lab kinetic energy gives
+For projectile $a$ and target $b$ at rest, $s=(p_a+p_b)^2=m_a^2+m_b^2+2m_bE_a$.
+
+At threshold the outgoing particles have no relative motion in their own centre-of-momentum frame, so $s_{\rm th}=(\sum_f m_f)^2$ for the stated final state.
+
+Any conserved charge can force additional products into that sum. Solving for the lab kinetic energy gives
 $$
 K_{a,\rm th}=\frac{(\sum_f m_f)^2-(m_a+m_b)^2}{2m_b}.
 $$

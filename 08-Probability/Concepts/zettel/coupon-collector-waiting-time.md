@@ -8,7 +8,9 @@ trust_tier: agent_written
 # Coupon Collector Waiting Time
 
 > [!result] Source note
-> The discrete random variable T representing the total number of independent draws required to collect at least one coupon of each of N equally likely types from an infinite supply. Its tail distribution P[T > n] is evaluated using the principle of inclusion and exclusion over the events that individual coupon types are omitted in the first n draws.
+> The discrete random variable T representing the total number of independent draws required to collect at least one coupon of each of N equally likely types from an infinite supply.
+>
+> Its tail distribution P[T > n] is evaluated using the principle of inclusion and exclusion over the events that individual coupon types are omitted in the first n draws.
 
 ## Links
 - needs:: [[zettel/principle-of-inclusion-and-exclusion-for-cardinalities]] — Evaluating P[T > n] requires the principle of inclusion and exclusion applied across the union of omission events A_i

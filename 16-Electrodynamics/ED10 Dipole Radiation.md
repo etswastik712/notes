@@ -40,7 +40,9 @@ tags: [subject/electrodynamics, type/chapter, taught, extra/book, extra/beyond, 
 > - write the radiation from an arbitrary small source, $\mathbf E=\dfrac{\mu_0}{4\pi r}\hat{\mathbf r}\times(\hat{\mathbf r}\times\ddot{\mathbf p})$, and recover **Larmor's formula** $P=\mu_0q^2a^2/6\pi c$.
 
 > [!intuition] The one-sentence story
-> A static source has fields falling at least as fast as $1/r^2$, so its Poynting flux falls as $r^{-4}$ and nothing escapes; a **changing** dipole adds fields $\propto\ddot{\mathbf p}/r$ (the terms with $\dot\rho,\dot{\mathbf J}$ in Jefimenko's equations), whose Poynting flux $\propto r^{-2}$ is just enough to carry a finite power through every sphere. The lowest-order radiator allowed by charge conservation is the electric dipole, whose power grows as the fourth power of frequency and which is silent along its own axis.
+> A static source has fields falling at least as fast as $1/r^2$, so its Poynting flux falls as $r^{-4}$ and nothing escapes; a **changing** dipole adds fields $\propto\ddot{\mathbf p}/r$ (the terms with $\dot\rho,\dot{\mathbf J}$ in Jefimenko's equations), whose Poynting flux $\propto r^{-2}$ is just enough to carry a finite power through every sphere.
+>
+> The lowest-order radiator allowed by charge conservation is the electric dipole, whose power grows as the fourth power of frequency and which is silent along its own axis.
 
 ```mermaid
 flowchart LR
@@ -70,7 +72,9 @@ flowchart LR
 > - Jefimenko's equations (ED09 §3) show that time-dependent fields include terms containing $\dot\rho$ and $\dot{\mathbf J}$ that fall as $1/r$; these are the radiation terms.
 > - The study of radiation is picking out the parts of $\mathbf E$ and $\mathbf B$ that go as $1/r$, building the $1/r^2$ part of $S$, integrating over a large sphere and letting $r\to\infty$.
 >
-> **3.** **The three zones (Jackson §9.1).** A source oscillating as $e^{-i\omega t}$ has (Lorenz gauge) $\mathbf A(\mathbf x)=\frac{\mu_0}{4\pi}\int\mathbf J(\mathbf x')\frac{e^{ik|\mathbf x-\mathbf x'|}}{|\mathbf x-\mathbf x'|}d^3x'$ (9.3), $\mathbf H=\frac1{\mu_0}\nabla\times\mathbf A$ (9.4) and, outside the source, $\mathbf E=\frac{iZ_0}k\nabla\times\mathbf H$ (9.5), where $k=\omega/c$ and $Z_0=\sqrt{\mu_0/\epsilon_0}$ is the impedance of free space. If the source has size $d\ll\lambda=2\pi c/\omega$ there are three regions:
+> **3.** **The three zones (Jackson §9.1).** A source oscillating as $e^{-i\omega t}$ has (Lorenz gauge) $\mathbf A(\mathbf x)=\frac{\mu_0}{4\pi}\int\mathbf J(\mathbf x')\frac{e^{ik|\mathbf x-\mathbf x'|}}{|\mathbf x-\mathbf x'|}d^3x'$ (9.3), $\mathbf H=\frac1{\mu_0}\nabla\times\mathbf A$ (9.4) and, outside the source, $\mathbf E=\frac{iZ_0}k\nabla\times\mathbf H$ (9.5), where $k=\omega/c$ and $Z_0=\sqrt{\mu_0/\epsilon_0}$ is the impedance of free space.
+>
+> If the source has size $d\ll\lambda=2\pi c/\omega$ there are three regions:
 
 | zone | condition | character |
 |---|---|---|
@@ -78,7 +82,9 @@ flowchart LR
 | **intermediate (induction)** | $d\ll r\sim\lambda$ | all powers of $kr$ matter |
 | **far (radiation)** | $d\ll\lambda\ll r$ | $\lvert\mathbf x-\mathbf x'\rvert\approx r-\hat{\mathbf n}\cdot\mathbf x'$; transverse fields falling as $1/r$ |
 
-In the far zone (9.8) $\mathbf A\to\frac{\mu_0}{4\pi}\frac{e^{ikr}}r\int\mathbf J(\mathbf x')e^{-ik\hat{\mathbf n}\cdot\mathbf x'}d^3x'$, an outgoing spherical wave with an angle-dependent coefficient; expanding the exponential (9.9) gives terms of order $(kd)^n$, so **the radiation comes mainly from the first non-vanishing term**. For the scalar potential, charge conservation makes the total charge $q$ of a localised source time-independent: **an electric monopole does not radiate** (Jackson); Griffiths adds that a charged sphere whose radius oscillates does not radiate either, since Gauss's law gives exactly $Q/4\pi\epsilon_0r^2$ outside.
+In the far zone (9.8) $\mathbf A\to\frac{\mu_0}{4\pi}\frac{e^{ikr}}r\int\mathbf J(\mathbf x')e^{-ik\hat{\mathbf n}\cdot\mathbf x'}d^3x'$, an outgoing spherical wave with an angle-dependent coefficient; expanding the exponential (9.9) gives terms of order $(kd)^n$, so **the radiation comes mainly from the first non-vanishing term**.
+
+For the scalar potential, charge conservation makes the total charge $q$ of a localised source time-independent: **an electric monopole does not radiate** (Jackson); Griffiths adds that a charged sphere whose radius oscillates does not radiate either, since Gauss's law gives exactly $Q/4\pi\epsilon_0r^2$ outside.
 
 ## 2. Electric dipole radiation (Griffiths §11.1.2, Jackson §9.2)
 <span class="scope-taught">taught</span>
@@ -121,7 +127,13 @@ $$\langle\mathbf S\rangle=\frac{\mu_0p_0^2\omega^4}{32\pi^2c}\frac{\sin^2\theta}
 >
 > **3.** $\mathbf H$ is transverse to $\hat{\mathbf n}$ at all distances; $\mathbf E$ has components parallel and perpendicular to $\hat{\mathbf n}$.
 >
-> - In the **radiation zone** (9.19), $\mathbf H=\frac{ck^2}{4\pi}(\hat{\mathbf n}\times\mathbf p)\frac{e^{ikr}}r$, $\mathbf E=Z_0\mathbf H\times\hat{\mathbf n}$; in the **near zone** (9.20), $\mathbf H=\frac{i\omega}{4\pi}(\hat{\mathbf n}\times\mathbf p)\frac1{r^2}$ and $\mathbf E=\frac1{4\pi\epsilon_0}[3\hat{\mathbf n}(\hat{\mathbf n}\cdot\mathbf p)-\mathbf p]\frac1{r^3}$: apart from its oscillation, the static dipole field, with $Z_0H$ smaller than $E$ by a factor $kr$, so near fields are essentially electric.
+> - In the **radiation zone** (9.19),
+>
+>   $$
+>   \mathbf H=\frac{ck^2}{4\pi}(\hat{\mathbf n}\times\mathbf p)\frac{e^{ikr}}r,
+>   $$
+>
+>   $\mathbf E=Z_0\mathbf H\times\hat{\mathbf n}$; in the **near zone** (9.20), $\mathbf H=\frac{i\omega}{4\pi}(\hat{\mathbf n}\times\mathbf p)\frac1{r^2}$ and $\mathbf E=\frac1{4\pi\epsilon_0}[3\hat{\mathbf n}(\hat{\mathbf n}\cdot\mathbf p)-\mathbf p]\frac1{r^3}$: apart from its oscillation, the static dipole field, with $Z_0H$ smaller than $E$ by a factor $kr$, so near fields are essentially electric.
 > - The time-averaged power per solid angle is $\frac{dP}{d\Omega}=\frac12{\rm Re}[r^2\hat{\mathbf n}\cdot\mathbf E\times\mathbf H^*]$ (9.21):
 >
 > $$\frac{dP}{d\Omega}=\frac{c^2Z_0}{32\pi^2}k^4\left|(\hat{\mathbf n}\times\mathbf p)\times\hat{\mathbf n}\right|^2\ \ (9.22)\ \to\ \frac{c^2Z_0}{32\pi^2}k^4|\mathbf p|^2\sin^2\theta\ \ (9.23),\qquad P=\frac{c^2Z_0k^4}{12\pi}|\mathbf p|^2\ \ (9.24),$$
@@ -140,10 +152,14 @@ $$\langle\mathbf S\rangle=\frac{\mu_0p_0^2\omega^4}{32\pi^2c}\frac{\sin^2\theta}
 > | $30\lambda$ | $5.30\times10^{-3}$ | $5.31\times10^{-3}$ |
 > | $100\lambda$ | $1.59\times10^{-3}$ | $1.59\times10^{-3}$ |
 >
-> The error is exactly the dropped $1/kr$ relative correction (approximation 3), so (11.18) is accurate to $\sim1/kr$ and the finite size $d=0.02\lambda$ contributes negligibly (Fig. ED10.1 B). The transition from near to far zone is visible in Jackson's exact (9.18): for $\theta=45^\circ$ the transverse field $|E_\theta|$ follows the static $1/(kr)^3$ law for $kr\ll1$ and the $1/kr$ radiation law for $kr\gg1$, with the crossover at $kr\approx1$, i.e. $r\approx\lambda/2\pi$; the longitudinal $|E_r|$, absent from (11.18), decays as $1/(kr)^3$ and is lost already at $kr\sim$ few (Fig. ED10.1 C).
+> The error is exactly the dropped $1/kr$ relative correction (approximation 3), so (11.18) is accurate to $\sim1/kr$ and the finite size $d=0.02\lambda$ contributes negligibly (Fig. ED10.1 B).
+>
+> The transition from near to far zone is visible in Jackson's exact (9.18): for $\theta=45^\circ$ the transverse field $|E_\theta|$ follows the static $1/(kr)^3$ law for $kr\ll1$ and the $1/kr$ radiation law for $kr\gg1$, with the crossover at $kr\approx1$, i.e. $r\approx\lambda/2\pi$; the longitudinal $|E_r|$, absent from (11.18), decays as $1/(kr)^3$ and is lost already at $kr\sim$ few (Fig. ED10.1 C).
 
 > [!example] Worked example 2: Griffiths and Jackson give the same power (🔵 SI numbers)
-> A dipole with amplitude $p_0=10^{-12}$ C m oscillating at $1$ MHz ($\omega=6.283\times10^6$ s$^{-1}$, $\lambda=300$ m): Griffiths' (11.22) gives $P=1.732916\times10^{-13}$ W; Jackson's (9.24) $c^2Z_0k^4p_0^2/12\pi=1.732916\times10^{-13}$ W; and integrating $\langle S\rangle$ of (11.21) over a sphere of radius $10$ m numerically gives $1.732916\times10^{-13}$ W. At $\theta=90^\circ$ both give $dP/d\Omega=2.068516\times10^{-14}$ W/sr (`ed10_numbers.py` §2). Doubling the frequency multiplies the power by $2^4=16$.
+> A dipole with amplitude $p_0=10^{-12}$ C m oscillating at $1$ MHz ($\omega=6.283\times10^6$ s$^{-1}$, $\lambda=300$ m): Griffiths' (11.22) gives $P=1.732916\times10^{-13}$ W; Jackson's (9.24) $c^2Z_0k^4p_0^2/12\pi=1.732916\times10^{-13}$ W; and integrating $\langle S\rangle$ of (11.21) over a sphere of radius $10$ m numerically gives $1.732916\times10^{-13}$ W. At $\theta=90^\circ$ both give $dP/d\Omega=2.068516\times10^{-14}$ W/sr (`ed10_numbers.py` §2).
+>
+> Doubling the frequency multiplies the power by $2^4=16$.
 
 > [!example] Worked example 3: the blue sky (Griffiths Example 11.1; 🔵 numbers)
 > - Sunlight stimulates atmospheric atoms to oscillate as tiny dipoles; the re-radiated power goes as $\omega^4$ (11.22), so blue is scattered more strongly than red, which is why the sky is blue: for 450 nm against 650 nm the ratio is $(650/450)^4=4.35$, and for 400 nm against 700 nm it is $9.38$.
@@ -170,7 +186,9 @@ so $R_{\rm rad}=Z_0(kd)^2/24\pi=5(kd)^2\ \Omega$ (Jackson states $R_{\rm rad}=5(
 ## 3. Magnetic dipole radiation (Griffiths §11.1.3, Jackson §9.3)
 <span class="scope-taught">taught</span>
 
-A wire loop of radius $b$ carries $I=I_0\cos\omega t$ (11.23): an oscillating magnetic dipole $\mathbf m(t)=\pi b^2I(t)\hat{\mathbf z}=m_0\cos(\omega t)\hat{\mathbf z}$, $m_0=\pi b^2I_0$ (11.24)-(11.25). The loop is neutral so $V=0$ and $\mathbf A=\frac{\mu_0}{4\pi}\oint\frac{I_0\cos\omega(t-\mathfrak r/c)}{\mathfrak r}d\mathbf l'$ (11.26); with $b\ll\mathfrak r$ and $b\ll c/\omega$ (approximations 1-2, (11.29)-(11.31)) and $\mathfrak r\approx r(1-\frac br\sin\theta\cos\phi')$, the $\phi'$ integral over $\cos^2\phi'$ gives (11.33)
+A wire loop of radius $b$ carries $I=I_0\cos\omega t$ (11.23): an oscillating magnetic dipole $\mathbf m(t)=\pi b^2I(t)\hat{\mathbf z}=m_0\cos(\omega t)\hat{\mathbf z}$, $m_0=\pi b^2I_0$ (11.24)-(11.25).
+
+The loop is neutral so $V=0$ and $\mathbf A=\frac{\mu_0}{4\pi}\oint\frac{I_0\cos\omega(t-\mathfrak r/c)}{\mathfrak r}d\mathbf l'$ (11.26); with $b\ll\mathfrak r$ and $b\ll c/\omega$ (approximations 1-2, (11.29)-(11.31)) and $\mathfrak r\approx r(1-\frac br\sin\theta\cos\phi')$, the $\phi'$ integral over $\cos^2\phi'$ gives (11.33)
 
 $$\mathbf A=\frac{\mu_0m_0\sin\theta}{4\pi r}\left\{\frac1r\cos[\omega(t-r/c)]-\frac\omega c\sin[\omega(t-r/c)]\right\}\hat{\boldsymbol\phi},$$
 
@@ -178,11 +196,15 @@ the static magnetic dipole potential for $\omega\to0$; in the radiation zone onl
 
 $$\mathbf E=\frac{\mu_0m_0\omega^2}{4\pi c}\frac{\sin\theta}r\cos[\omega(t-r/c)]\hat{\boldsymbol\phi},\qquad\mathbf B=-\frac{\mu_0m_0\omega^2}{4\pi c^2}\frac{\sin\theta}r\cos[\omega(t-r/c)]\hat{\boldsymbol\theta}$$
 
-are in phase, perpendicular, transverse, $E_0/B_0=c$: structurally the electric-dipole fields **with the roles exchanged** ($\mathbf B$ along $\hat{\boldsymbol\theta}$, $\mathbf E$ along $\hat{\boldsymbol\phi}$). The intensity $\langle\mathbf S\rangle=\frac{\mu_0m_0^2\omega^4}{32\pi^2c^3}\frac{\sin^2\theta}{r^2}\hat{\mathbf r}$ (11.39) is the same donut, and the power is (11.40)
+are in phase, perpendicular, transverse, $E_0/B_0=c$: structurally the electric-dipole fields **with the roles exchanged** ($\mathbf B$ along $\hat{\boldsymbol\theta}$, $\mathbf E$ along $\hat{\boldsymbol\phi}$).
+
+The intensity $\langle\mathbf S\rangle=\frac{\mu_0m_0^2\omega^4}{32\pi^2c^3}\frac{\sin^2\theta}{r^2}\hat{\mathbf r}$ (11.39) is the same donut, and the power is (11.40)
 
 $$P=\frac{\mu_0m_0^2\omega^4}{12\pi c^3}.$$
 
-**Jackson's route (duality).** The next term of (9.9) gives $\mathbf A=\frac{\mu_0}{4\pi}\frac{e^{ikr}}r\left(1-\frac1{ikr}\right)ik\int\mathbf J(\hat{\mathbf n}\cdot\mathbf x')d^3x'$ (9.30); splitting the integrand into a symmetric and an antisymmetric part, $(\hat{\mathbf n}\cdot\mathbf x')\mathbf J=\frac12[(\hat{\mathbf n}\cdot\mathbf x')\mathbf J+(\hat{\mathbf n}\cdot\mathbf J)\mathbf x']+\frac12(\mathbf x'\times\mathbf J)\times\hat{\mathbf n}$ (9.31), the antisymmetric part is the magnetisation $\mathbf M=\frac12\mathbf x\times\mathbf J$ (9.32) and gives $\mathbf A=\frac{ik\mu_0}{4\pi}(\hat{\mathbf n}\times\mathbf m)\frac{e^{ikr}}r\left(1-\frac1{ikr}\right)$ (9.33) with $\mathbf m=\frac12\int\mathbf x'\times\mathbf J\,d^3x'$ (9.34); the symmetric part is an **electric quadrupole** (9.37)-(9.45), not used here. Since (9.33) is proportional to $\mathbf H$ of the electric dipole (9.18), the magnetic-dipole fields follow by **duality**: $\mathbf H_{\rm mag}$ is $1/Z_0$ times $\mathbf E_{\rm el}$ with $\mathbf p\to\mathbf m/c$ (9.35), and $\mathbf E_{\rm mag}=-Z_0\mathbf H_{\rm el}(\mathbf p\to\mathbf m/c)$, i.e. (9.36) $\mathbf E=-\frac{Z_0}{4\pi}k^2(\hat{\mathbf n}\times\mathbf m)\frac{e^{ikr}}r\left(1-\frac1{ikr}\right)$. "The radiation pattern and total power are the same for the two kinds of dipole"; the only difference is the polarisation: for an electric dipole $\mathbf E$ lies in the plane of $\hat{\mathbf n}$ and $\mathbf p$, for a magnetic dipole $\mathbf E$ is perpendicular to the plane of $\hat{\mathbf n}$ and $\mathbf m$. (The two forms agree: Jackson's far-zone $|\mathbf E|=\frac{Z_0}{4\pi}k^2m_0\frac{\sin\theta}r=\frac{\mu_0m_0\omega^2\sin\theta}{4\pi c\,r}$ is Griffiths' amplitude in (11.36).)
+**Jackson's route (duality).** The next term of (9.9) gives $\mathbf A=\frac{\mu_0}{4\pi}\frac{e^{ikr}}r\left(1-\frac1{ikr}\right)ik\int\mathbf J(\hat{\mathbf n}\cdot\mathbf x')d^3x'$ (9.30); splitting the integrand into a symmetric and an antisymmetric part, $(\hat{\mathbf n}\cdot\mathbf x')\mathbf J=\frac12[(\hat{\mathbf n}\cdot\mathbf x')\mathbf J+(\hat{\mathbf n}\cdot\mathbf J)\mathbf x']+\frac12(\mathbf x'\times\mathbf J)\times\hat{\mathbf n}$ (9.31), the antisymmetric part is the magnetisation $\mathbf M=\frac12\mathbf x\times\mathbf J$ (9.32) and gives $\mathbf A=\frac{ik\mu_0}{4\pi}(\hat{\mathbf n}\times\mathbf m)\frac{e^{ikr}}r\left(1-\frac1{ikr}\right)$ (9.33) with $\mathbf m=\frac12\int\mathbf x'\times\mathbf J\,d^3x'$ (9.34); the symmetric part is an **electric quadrupole** (9.37)-(9.45), not used here.
+
+Since (9.33) is proportional to $\mathbf H$ of the electric dipole (9.18), the magnetic-dipole fields follow by **duality**: $\mathbf H_{\rm mag}$ is $1/Z_0$ times $\mathbf E_{\rm el}$ with $\mathbf p\to\mathbf m/c$ (9.35), and $\mathbf E_{\rm mag}=-Z_0\mathbf H_{\rm el}(\mathbf p\to\mathbf m/c)$, i.e. (9.36) $\mathbf E=-\frac{Z_0}{4\pi}k^2(\hat{\mathbf n}\times\mathbf m)\frac{e^{ikr}}r\left(1-\frac1{ikr}\right)$. "The radiation pattern and total power are the same for the two kinds of dipole"; the only difference is the polarisation: for an electric dipole $\mathbf E$ lies in the plane of $\hat{\mathbf n}$ and $\mathbf p$, for a magnetic dipole $\mathbf E$ is perpendicular to the plane of $\hat{\mathbf n}$ and $\mathbf m$. (The two forms agree: Jackson's far-zone $|\mathbf E|=\frac{Z_0}{4\pi}k^2m_0\frac{\sin\theta}r=\frac{\mu_0m_0\omega^2\sin\theta}{4\pi c\,r}$ is Griffiths' amplitude in (11.36).)
 
 **Electric versus magnetic.** Comparing (11.22) and (11.40), $P_{\rm mag}/P_{\rm el}=(m_0/p_0c)^2$ (11.41); with $I_0=q_0\omega$ and $d=\pi b$ for the sake of comparison, (11.42)
 
@@ -211,11 +233,15 @@ The first two terms are the monopole and dipole of the static multipole expansio
 
 $$\mathbf A\approx\frac{\mu_0}{4\pi r}\dot{\mathbf p}(t_0).$$
 
-Now keep only terms going as $1/r$ (approximation 3, (11.55)): the radiation comes entirely from terms where the argument $t_0$ is differentiated, $\nabla t_0=-\hat{\mathbf r}/c$. Then $\nabla V\approx-\frac1{4\pi\epsilon_0c^2}\frac{\hat{\mathbf r}\cdot\ddot{\mathbf p}}{r}\hat{\mathbf r}$, $\nabla\times\mathbf A\approx-\frac{\mu_0}{4\pi rc}\hat{\mathbf r}\times\ddot{\mathbf p}$ and $\partial_t\mathbf A\approx\frac{\mu_0}{4\pi r}\ddot{\mathbf p}$, so with $\ddot{\mathbf p}$ at $t_0$ (11.56)-(11.57)
+Now keep only terms going as $1/r$ (approximation 3, (11.55)): the radiation comes entirely from terms where the argument $t_0$ is differentiated, $\nabla t_0=-\hat{\mathbf r}/c$.
+
+Then $\nabla V\approx-\frac1{4\pi\epsilon_0c^2}\frac{\hat{\mathbf r}\cdot\ddot{\mathbf p}}{r}\hat{\mathbf r}$, $\nabla\times\mathbf A\approx-\frac{\mu_0}{4\pi rc}\hat{\mathbf r}\times\ddot{\mathbf p}$ and $\partial_t\mathbf A\approx\frac{\mu_0}{4\pi r}\ddot{\mathbf p}$, so with $\ddot{\mathbf p}$ at $t_0$ (11.56)-(11.57)
 
 $$\boxed{\mathbf E=\frac{\mu_0}{4\pi r}\left[(\hat{\mathbf r}\cdot\ddot{\mathbf p})\hat{\mathbf r}-\ddot{\mathbf p}\right]=\frac{\mu_0}{4\pi r}\,\hat{\mathbf r}\times(\hat{\mathbf r}\times\ddot{\mathbf p}),\qquad\mathbf B=-\frac{\mu_0}{4\pi rc}\,\hat{\mathbf r}\times\ddot{\mathbf p}}.$$
 
-With $z$ along $\ddot{\mathbf p}$, (11.58) $\mathbf E=\frac{\mu_0\ddot p\sin\theta}{4\pi r}\hat{\boldsymbol\theta}$, $\mathbf B=\frac{\mu_0\ddot p\sin\theta}{4\pi cr}\hat{\boldsymbol\phi}$ with the sign of $\hat{\mathbf z}\cdot\ddot{\mathbf p}$ understood; **perpendicular, transverse, $E/B=c$**. The Poynting vector is (11.59) $\mathbf S=\frac{\mu_0}{16\pi^2c}[\ddot p(t_0)]^2\frac{\sin^2\theta}{r^2}\hat{\mathbf r}$, and the power through a large sphere, the total radiated power, is (11.60)
+With $z$ along $\ddot{\mathbf p}$, (11.58) $\mathbf E=\frac{\mu_0\ddot p\sin\theta}{4\pi r}\hat{\boldsymbol\theta}$, $\mathbf B=\frac{\mu_0\ddot p\sin\theta}{4\pi cr}\hat{\boldsymbol\phi}$ with the sign of $\hat{\mathbf z}\cdot\ddot{\mathbf p}$ understood; **perpendicular, transverse, $E/B=c$**.
+
+The Poynting vector is (11.59) $\mathbf S=\frac{\mu_0}{16\pi^2c}[\ddot p(t_0)]^2\frac{\sin^2\theta}{r^2}\hat{\mathbf r}$, and the power through a large sphere, the total radiated power, is (11.60)
 
 $$P_{\rm rad}(t_0)=\frac{\mu_0}{6\pi c}\left[\ddot{\mathbf p}(t_0)\right]^2.$$
 
@@ -229,7 +255,9 @@ $$P_{\rm rad}(t_0)=\frac{\mu_0}{6\pi c}\left[\ddot{\mathbf p}(t_0)\right]^2.$$
 ## 5. Larmor's formula: SI and Gaussian (Griffiths §11.2.1 opening, Jackson §14.2)
 <span class="scope-taught">taught</span>
 
-Griffiths starts §11.2.1 from the exact fields of a point charge (ED09 (10.72)-(10.73), here (11.62)-(11.63)): $\mathbf E=\frac q{4\pi\epsilon_0}\frac{\mathfrak r}{(\boldsymbol{\mathfrak r}\cdot\mathbf u)^3}[(c^2-v^2)\mathbf u+\boldsymbol{\mathfrak r}\times(\mathbf u\times\mathbf a)]$, $\mathbf B=\frac1c\hat{\boldsymbol{\mathfrak r}}\times\mathbf E$, the first term the velocity field, the second the acceleration field, and the Poynting vector (11.64) $\mathbf S=\frac1{\mu_0c}[E^2\hat{\boldsymbol{\mathfrak r}}-(\hat{\boldsymbol{\mathfrak r}}\cdot\mathbf E)\mathbf E]$. Jackson's §14.2 (Gaussian) restricts to a charge observed with $v\ll c$, where the acceleration field of (14.14) is (14.18) $\mathbf E_a=\frac ec\left[\frac{\hat{\mathbf n}\times(\hat{\mathbf n}\times\dot{\boldsymbol\beta})}R\right]_{\rm ret}$, the energy flux $\mathbf S=\frac c{4\pi}E_a^2\hat{\mathbf n}$ (14.19), and the power per unit solid angle (14.20)-(14.21)
+Griffiths starts §11.2.1 from the exact fields of a point charge (ED09 (10.72)-(10.73), here (11.62)-(11.63)): $\mathbf E=\frac q{4\pi\epsilon_0}\frac{\mathfrak r}{(\boldsymbol{\mathfrak r}\cdot\mathbf u)^3}[(c^2-v^2)\mathbf u+\boldsymbol{\mathfrak r}\times(\mathbf u\times\mathbf a)]$, $\mathbf B=\frac1c\hat{\boldsymbol{\mathfrak r}}\times\mathbf E$, the first term the velocity field, the second the acceleration field, and the Poynting vector (11.64) $\mathbf S=\frac1{\mu_0c}[E^2\hat{\boldsymbol{\mathfrak r}}-(\hat{\boldsymbol{\mathfrak r}}\cdot\mathbf E)\mathbf E]$.
+
+Jackson's §14.2 (Gaussian) restricts to a charge observed with $v\ll c$, where the acceleration field of (14.14) is (14.18) $\mathbf E_a=\frac ec\left[\frac{\hat{\mathbf n}\times(\hat{\mathbf n}\times\dot{\boldsymbol\beta})}R\right]_{\rm ret}$, the energy flux $\mathbf S=\frac c{4\pi}E_a^2\hat{\mathbf n}$ (14.19), and the power per unit solid angle (14.20)-(14.21)
 
 $$\frac{dP}{d\Omega}=\frac{e^2}{4\pi c^3}|\dot{\mathbf v}|^2\sin^2\Theta,\qquad P=\frac{2e^2}{3c^3}|\dot{\mathbf v}|^2\ \ (14.22),$$
 
@@ -241,7 +269,9 @@ $$\frac{dP}{d\Omega}=\frac{e^2}{4\pi c^3}|\dot{\mathbf v}|^2\sin^2\Theta,\qquad 
 *Figure ED10.1. A: the radiation pattern $\langle S\rangle\propto\sin^2\theta$ of an oscillating electric dipole (and, with $\mathbf E\leftrightarrow c\mathbf B$, of a magnetic dipole), seen in a plane containing the axis. B: the relative error of Griffiths' far-field formula (11.18) against the exact retarded fields of a finite dipole falls as $1/kr$ (points: $r=3,10,30,100\,\lambda$). C: near zone to far zone from Jackson's exact (9.18) at $\theta=45^\circ$: $|E_r|$ and $|E_\theta|$ follow the static $(kr)^{-3}$ law for $kr\ll1$; $|E_\theta|$ takes over as $1/kr$ for $kr\gg1$.*
 
 > [!example] Worked example 7: does a discharging capacitor radiate? (Griffiths Problem 11.8; 🔵 numbers)
-> A parallel-plate capacitor $C$ with plate separation $d$ and initial charge $\pm Q_0$ discharges through a resistor $R$, $Q=Q_0e^{-t/RC}$. It is a dipole $p=Qd$, so (11.60) gives $P=\frac{\mu_0}{6\pi c}\left(\frac{Q_0d}{(RC)^2}\right)^2e^{-2t/RC}$ and the total radiated energy is $\frac{\mu_0Q_0^2d^2}{12\pi c(RC)^3}$, i.e. a fraction
+> A parallel-plate capacitor $C$ with plate separation $d$ and initial charge $\pm Q_0$ discharges through a resistor $R$, $Q=Q_0e^{-t/RC}$.
+>
+> It is a dipole $p=Qd$, so (11.60) gives $P=\frac{\mu_0}{6\pi c}\left(\frac{Q_0d}{(RC)^2}\right)^2e^{-2t/RC}$ and the total radiated energy is $\frac{\mu_0Q_0^2d^2}{12\pi c(RC)^3}$, i.e. a fraction
 > $$\frac{E_{\rm rad}}{Q_0^2/2C}=\frac{\mu_0d^2}{6\pi c\,R^3C^2}$$
 > - of the initial energy.
 > - For $C=1$ pF, $R=1000\ \Omega$, $d=0.1$ mm ($RC=1$ ns) numerical integration gives $E_{\rm rad}=1.1119\times10^{-15}$ J against $E_0=5.0\times10^{-7}$ J for $Q_0=1$ nC: a fraction $2.2238\times10^{-9}$, equal to the formula (`ed10_numbers.py` §7).
@@ -347,7 +377,9 @@ flowchart TD
 > [!question]- P12. Rotating dipole
 > A dipole of constant magnitude $p_0$ rotates at $\omega$ in a plane. Power (by (11.60))?
 >
-> **Solution.** $\mathbf p=p_0(\cos\omega t,\sin\omega t,0)$, $\ddot{\mathbf p}=-\omega^2\mathbf p$, $|\ddot{\mathbf p}|^2=\omega^4p_0^2$ (constant): $P=\frac{\mu_0\omega^4p_0^2}{6\pi c}$, exactly twice the linear-oscillator average. The two perpendicular linear dipoles (90° out of phase) radiate $\frac{\mu_0p_0^2\omega^4}{12\pi c}$ each, and their cross terms average to zero, so powers add here although power does not satisfy superposition in general.
+> **Solution.** $\mathbf p=p_0(\cos\omega t,\sin\omega t,0)$, $\ddot{\mathbf p}=-\omega^2\mathbf p$, $|\ddot{\mathbf p}|^2=\omega^4p_0^2$ (constant): $P=\frac{\mu_0\omega^4p_0^2}{6\pi c}$, exactly twice the linear-oscillator average.
+>
+> The two perpendicular linear dipoles (90° out of phase) radiate $\frac{\mu_0p_0^2\omega^4}{12\pi c}$ each, and their cross terms average to zero, so powers add here although power does not satisfy superposition in general.
 
 > [!question]- P13. Larmor from the dipole formula
 > Derive (11.61) from (11.60).

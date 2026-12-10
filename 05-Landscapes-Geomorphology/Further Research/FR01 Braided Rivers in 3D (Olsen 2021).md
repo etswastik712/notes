@@ -46,7 +46,11 @@ tags: [subject/landscapes, type/chapter, extra/book, src/papers, src/ai-notes, s
 > | modelling a river with a code you can run | the SSIIM–Landlab vault (`~/Documents/Landlab-SSIIM-Vault`): SSIIM is the model of this paper |
 
 ## 2. The experiment being reproduced
-The physical model (Egozi and Ashmore 2009) is a sand-filled flume 18 m long and 3 m wide, slope $1.5\,\%$, with a $0.5$ m wide, $1.5$ cm deep channel dug along the middle. The sand has mean diameter $d_{50}=1.2$ mm ($d_{90}=3.6$ mm) and is recirculated. The water discharge is raised in three stages: $1.4$ L/s for the first $70$ h, $2.1$ L/s up to $140$ h, then $2.8$ L/s to $210$ h. The pattern is measured every hour through two braiding indices:
+The physical model (Egozi and Ashmore 2009) is a sand-filled flume 18 m long and 3 m wide, slope $1.5\,\%$, with a $0.5$ m wide, $1.5$ cm deep channel dug along the middle.
+
+The sand has mean diameter $d_{50}=1.2$ mm ($d_{90}=3.6$ mm) and is recirculated.
+
+The water discharge is raised in three stages: $1.4$ L/s for the first $70$ h, $2.1$ L/s up to $140$ h, then $2.8$ L/s to $210$ h. The pattern is measured every hour through two braiding indices:
 - **BIT, the total braiding intensity**: the average number of channels with a finite water depth per cross section (13 cross sections); it rose from 1 to about 4.
 - **BIA, the active braiding intensity**: the average number of channels *with visible sediment transport*; it rose from 1 to about 1.84 in the third stage.
 > [!intuition] Why two indices?

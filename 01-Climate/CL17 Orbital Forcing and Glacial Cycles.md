@@ -39,7 +39,9 @@ tags: [subject/climate, type/chapter, taught, extra/beyond, src/neena, status/dr
 > - say what the lecture says about the **next glaciation**.
 
 > [!intuition] The one-sentence story
-> The orbit changes slowly in shape, tilt and orientation; none of it changes the energy the Earth gets in a year by more than a fraction of a percent, but it **moves energy between seasons and latitudes** by tens of W m⁻². An ice sheet is a **ratchet**: it grows if the summer sun fails to melt the winter's snow, so a cool summer at 65°N is enough, repeated for thousands of years, to start a glaciation.
+> The orbit changes slowly in shape, tilt and orientation; none of it changes the energy the Earth gets in a year by more than a fraction of a percent, but it **moves energy between seasons and latitudes** by tens of W m⁻².
+>
+> An ice sheet is a **ratchet**: it grows if the summer sun fails to melt the winter's snow, so a cool summer at 65°N is enough, repeated for thousands of years, to start a glaciation.
 
 ![[fig_cl17_orbit.png]]
 *A: perihelion flux above aphelion flux against eccentricity; the lecture's two numbers are marked (§2). B: daily insolation at 65°N on 21 June against the longitude of perihelion for three eccentricities (exact formula, obliquity 23.44°): precession matters only when $e$ is large. C: effect of tilting from 22.1° to 24.5°: a change at high latitudes, almost none (even a small fall) in the tropics. Numbers: `scripts/cl_neena_numbers.py` (cl17), `scripts/cl10lib.py`.*
@@ -63,7 +65,9 @@ tags: [subject/climate, type/chapter, taught, extra/beyond, src/neena, status/dr
 <span class="scope-taught">taught</span> *Neena L9 pp. 6–18: [[Lecture9_Orbital_cycles - Copypptx_250918_132736 (1).pdf#page=6|p. 6]], [[Lecture9_Orbital_cycles - Copypptx_250918_132736 (1).pdf#page=9|p. 9]], [[Lecture9_Orbital_cycles - Copypptx_250918_132736 (1).pdf#page=10|p. 10]], [[Lecture9_Orbital_cycles - Copypptx_250918_132736 (1).pdf#page=11|p. 11]], [[Lecture9_Orbital_cycles - Copypptx_250918_132736 (1).pdf#page=13|p. 13]]* · <span class="scope-extra-beyond">extra · beyond</span> *checks*
 
 > [!key] Milankovitch theory (L9 p. 6)
-> Cyclic variations in three elements of the Earth–Sun geometry combine to change the amount of solar energy that reaches the Earth: **(1)** the **eccentricity** of the orbit, **(2)** the **obliquity** (tilt of the axis to the orbital plane), **(3)** the **precession** (the direction of the axis traces a circle, like a spinning top winding down). Periods: $\sim100{,}000$, $\sim41{,}000$ and $\sim26{,}000$ yr.
+> Cyclic variations in three elements of the Earth–Sun geometry combine to change the amount of solar energy that reaches the Earth: **(1)** the **eccentricity** of the orbit, **(2)** the **obliquity** (tilt of the axis to the orbital plane), **(3)** the **precession** (the direction of the axis traces a circle, like a spinning top winding down).
+>
+> Periods: $\sim100{,}000$, $\sim41{,}000$ and $\sim26{,}000$ yr.
 
 | cycle | what changes | range and period (slides) | effect |
 |---|---|---|---|
@@ -97,9 +101,13 @@ tags: [subject/climate, type/chapter, taught, extra/beyond, src/neena, status/dr
 ## 4. From orbits to ice sheets
 <span class="scope-taught">taught</span> *Neena L10 pp. 2–26: [[Lecture10_Glaciations_250918_132625 (1).pdf#page=7|continentality, p. 7]], [[Lecture10_Glaciations_250918_132625 (1).pdf#page=15|mass balance, p. 15]], [[Lecture10_Glaciations_250918_132625 (1).pdf#page=16|p. 16]], [[Lecture10_Glaciations_250918_132625 (1).pdf#page=23|p. 23]], [[Lecture10_Glaciations_250918_132625 (1).pdf#page=26|p. 26]]*
 
-**Seasonal insolation drives the seasonal geography of temperature and circulation** (L10 p. 2); the annual range of insolation is larger at high latitudes. **Continentality** (L10 pp. 7–9): coasts have a *maritime* climate (small annual range), the interiors a *continental* one (large extremes), because **oceans have lower albedo**, the **heat capacity of water is 3–4 times that of dry soil**, ocean heat is carried down by **turbulent mixing** while **land conducts poorly**; so oceans absorb more of the available solar energy, **land is warmer than ocean in summer and colder in winter**, and seasonal temperature variability is **much larger over continents** ([[CL18 The Ocean as the Climate System's Heat Reservoir]] §5 quantifies the heat capacity; [[CL15 Monsoons]] uses the land–sea contrast).
+**Seasonal insolation drives the seasonal geography of temperature and circulation** (L10 p. 2); the annual range of insolation is larger at high latitudes.
 
-**Snow and ice.** Snowfall needs winter temperature below freezing; at high latitudes and altitudes precipitation is snow, at low latitudes rain. Snow that falls in winter **melts in summer** if the summer temperature exceeds $0\,^\circ$C. Glaciers are compressed snow that moves slowly like a river; an **ice sheet** exceeds **50,000 km²**.
+**Continentality** (L10 pp. 7–9): coasts have a *maritime* climate (small annual range), the interiors a *continental* one (large extremes), because **oceans have lower albedo**, the **heat capacity of water is 3–4 times that of dry soil**, ocean heat is carried down by **turbulent mixing** while **land conducts poorly**; so oceans absorb more of the available solar energy, **land is warmer than ocean in summer and colder in winter**, and seasonal temperature variability is **much larger over continents** ([[CL18 The Ocean as the Climate System's Heat Reservoir]] §5 quantifies the heat capacity; [[CL15 Monsoons]] uses the land–sea contrast).
+
+**Snow and ice.** Snowfall needs winter temperature below freezing; at high latitudes and altitudes precipitation is snow, at low latitudes rain.
+
+Snow that falls in winter **melts in summer** if the summer temperature exceeds $0\,^\circ$C. Glaciers are compressed snow that moves slowly like a river; an **ice sheet** exceeds **50,000 km²**.
 
 > [!key] Glacier mass balance (L10 p. 15)
 > - **Accumulation in winter, ablation in summer.** If winter accumulation is balanced by summer ablation, the annual mass change is zero and the glacier does not grow.
@@ -114,17 +122,29 @@ tags: [subject/climate, type/chapter, taught, extra/beyond, src/neena, status/dr
 > * **Glaciation of the north is favoured when the eccentricity is large, northern summer falls at aphelion and the tilt is small.**
 
 > [!example] Why the north? 🔵 (the slide poses the question; this answer is mine)
-> The northern hemisphere has **land** at 60–70°N where snow can lie all year and ice sheets can sit; the southern hemisphere at the same latitudes is ocean (whose heat capacity keeps summers cool and melts snow from below), and Antarctica is already glaciated. The lecture also asks: "If the northern and southern hemispheres can alternately have summers at aphelion, why have the glaciations been **globally synchronous**?" Its slide on *glacial–climate feedbacks* names no answer in the text layer; the usual candidates (ice-albedo, CO₂ in the ocean and atmosphere, deep-ocean circulation) are the feedbacks of [[CL04 Feedback and Multiple Steady States]], [[CL16 Atmospheric Evolution Greenhouse Gases and the Carbon Cycle]] and [[CL21 Thermohaline Circulation Water Masses and Sea Ice]], **recalled and not read**.
+> The northern hemisphere has **land** at 60–70°N where snow can lie all year and ice sheets can sit; the southern hemisphere at the same latitudes is ocean (whose heat capacity keeps summers cool and melts snow from below), and Antarctica is already glaciated.
+>
+> The lecture also asks: "If the northern and southern hemispheres can alternately have summers at aphelion, why have the glaciations been **globally synchronous**?" Its slide on *glacial–climate feedbacks* names no answer in the text layer; the usual candidates (ice-albedo, CO₂ in the ocean and atmosphere, deep-ocean circulation) are the feedbacks of [[CL04 Feedback and Multiple Steady States]], [[CL16 Atmospheric Evolution Greenhouse Gases and the Carbon Cycle]] and [[CL21 Thermohaline Circulation Water Masses and Sea Ice]], **recalled and not read**.
 
 > [!intuition] Why *summer* insolation at 65°N is the key number (the Milankovitch argument)
-> An ice sheet grows if some of each winter's snow **survives the summer**. Winter is cold enough for snow almost everywhere at high latitude, so winters are not the bottleneck: the **summer** decides whether the snow melts. Most of the land where an ice sheet could start (Canada, Scandinavia, Siberia) lies near 60–70°N, while the Southern Hemisphere at that latitude is mostly ocean or already-glaciated Antarctica. So the climatically sensitive number is the **summer insolation at about 65°N**.
+> An ice sheet grows if some of each winter's snow **survives the summer**.
+>
+> Winter is cold enough for snow almost everywhere at high latitude, so winters are not the bottleneck: the **summer** decides whether the snow melts.
+>
+> Most of the land where an ice sheet could start (Canada, Scandinavia, Siberia) lies near 60–70°N, while the Southern Hemisphere at that latitude is mostly ocean or already-glaciated Antarctica.
+>
+> So the climatically sensitive number is the **summer insolation at about 65°N**.
 > - Low obliquity and aphelion in the northern summer → cool summers → snow survives → ice sheets grow.
 > - High obliquity and perihelion in the northern summer → warm summers → the ice melts back.
 >
 > This is why §2 tracks 21 June at 65°N rather than the annual mean, which barely changes (0.18 %).
 
 > [!pitfall] The 100-kyr puzzle
-> The glacial cycles of the last ~1 Myr have a dominant period of ~100 kyr (§3), the period of eccentricity. Yet eccentricity alone changes the *annual* insolation by only 0.2 %, and its main effect is to modulate the ~21 kyr precession signal (§2). So the orbit is the **pacemaker, not the engine**. The large response needs amplifying feedbacks:
+> The glacial cycles of the last ~1 Myr have a dominant period of ~100 kyr (§3), the period of eccentricity.
+>
+> Yet eccentricity alone changes the *annual* insolation by only 0.2 %, and its main effect is to modulate the ~21 kyr precession signal (§2). So the orbit is the **pacemaker, not the engine**.
+>
+> The large response needs amplifying feedbacks:
 > - ice-albedo ([[CL04 Feedback and Multiple Steady States]]);
 > - CO₂, which falls by ~90 ppm in glacials ([[CL29 The Ocean's Ledger VI - Slow Swings and the Ocean's Memory for Carbon]]);
 > - the slow dynamics of big ice sheets, which grow slowly and collapse fast.

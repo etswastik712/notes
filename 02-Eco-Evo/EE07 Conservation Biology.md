@@ -120,7 +120,9 @@ Slide 11 is the **emotional story** (a film). Slide 12 is the **complicated** on
 Slide 13 cites **Murray et al. (2017)**, *Science* 358: 951–954, "Natural selection shaped the rise and fall of passenger pigeon genomic diversity" (genomes of the extinct species); slide 14 asks "*how exactly did this reduced genetic diversity play a role in extinction in this particular case?*" and answers "**We have no idea.**"
 
 > [!extra-book]+ 🟡 Extra (book): Bucher (1992), the paper in brief
-> Bucher ([[Bucher_1992_The causes of extinction of the Passenger Pigeon.pdf#page=1|*Current Ornithology*, ch. 1, pp. 1–36]]) argues that the critical question is "not so much the initial population decline as the inability of the species to survive at low numbers", since feeding and nesting habitat was apparently still abundant and hunting pressure would have fallen for scarce birds. Predation alone is not a sufficient explanation. His analysis:
+> Bucher ([[Bucher_1992_The causes of extinction of the Passenger Pigeon.pdf#page=1|*Current Ornithology*, ch. 1, pp. 1–36]]) argues that the critical question is "not so much the initial population decline as the inability of the species to survive at low numbers", since feeding and nesting habitat was apparently still abundant and hunting pressure would have fallen for scarce birds.
+>
+> Predation alone is not a sufficient explanation. His analysis:
 > - The pigeon was a **nomadic specialist** (in the sense of Andersson and Erlinge 1977): it fed on **mast** (beechnuts and acorns), produced irregularly between years and regions, in patches that were large but unpredictable, so the birds had to find them over a huge area. **Social facilitation** (following flock-mates to food, an "information centre") was essential for finding patches.
 > - The **perturbations**: deforestation, introduction of domestic pigs (which eat mast) and intensive hunting reduced the size and density of mast patches; the initial decline made food finding less efficient; the chances of missing a good breeding place rose; **the decline accelerated** (a **positive feedback**).
 > - The result: **minimum viable population** size was reached "when the bird was still relatively common". Below it, every group would have missed good feeding grounds for longer than it could survive. Habitat alteration "was probably enough to lead the Passenger Pigeon to extinction even without direct persecution from humans". The 1871–1880 decline was "precipitous".
@@ -220,7 +222,9 @@ Below $A$ the per-capita rate is negative and the population goes extinct; betwe
 > - Part of such a rise is better surveying, so the early figures and the later figures should not be treated as one series.
 > - Reserve area grew $\times2.9$ (13,017 to 37,761 km²) between 1973 and 2007. A tiger population of a few thousand is still below 7 % of the century-old number.
 
-**Global view and conflict (slides 27–30).** About **70 % of the world's wild tigers are in India** ("but where are the other tigers?", a video); the **Convention on International Trade in Endangered Species of Wild Fauna and Flora (CITES), 1973**, is a global treaty to protect endangered plants and animals. **Human-animal conflict** is the cost side of conservation: elephants (slide 29, with the Indian Railways measures against collisions) and a local solution (slide 30): **lemon trees in Assam** (a video) as a barrier that elephants avoid.
+**Global view and conflict (slides 27–30).** About **70 % of the world's wild tigers are in India** ("but where are the other tigers?", a video); the **Convention on International Trade in Endangered Species of Wild Fauna and Flora (CITES), 1973**, is a global treaty to protect endangered plants and animals.
+
+**Human-animal conflict** is the cost side of conservation: elephants (slide 29, with the Indian Railways measures against collisions) and a local solution (slide 30): **lemon trees in Assam** (a video) as a barrier that elephants avoid.
 
 > [!pitfall] "Number of reserves" is not "number of tigers"
 > - The slide stresses that the number of reserves has risen and yet problems remain. Counting reserves (an *effort* measure) is not the same as measuring tigers (an *outcome*).
@@ -232,14 +236,38 @@ Below $A$ the per-capita rate is negative and the population goes extinct; betwe
 Slide 26 says that after the reform "**better surveys [were] undertaken using camera traps**". The instructor adds Karanth and Nichols's chapter as a paper ("somewhat technical, but try to get a gist").
 
 > [!extra-book]+ 🟡 Extra (book): Karanth and Nichols (2010), "Non-invasive survey methods for assessing tiger populations"
-> **Why it is hard.** Tigers are secretive, nocturnal, wide-ranging (daily movements of about 5–30 km; home ranges 15 to over 1,000 km²) and occur at low density (even in prime habitat about 12–18 tigers per 100 km²), in 76–159 scattered populations across a range of about 1.1 million km² in 13 countries. Visual counting methods (distance sampling) cannot be used; radio-telemetry is too costly for abundance.
+> **Why it is hard.** Tigers are secretive, nocturnal, wide-ranging (daily movements of about 5–30 km; home ranges 15 to over 1,000 km²) and occur at low density (even in prime habitat about 12–18 tigers per 100 km²), in 76–159 scattered populations across a range of about 1.1 million km² in 13 countries.
+>
+> Visual counting methods (distance sampling) cannot be used; radio-telemetry is too costly for abundance.
 > **The pugmark census.** A national "census" that claimed to identify individuals from paw prints: Karanth describes the same animal's tracks varying with substrate, moisture and pace; tests on captive tigers showed it did not work, and the **"Pugmark Census" was abandoned as a failure after about 25 years** (a Tiger Taskforce ordered its end).
-> **General estimator.** $\hat N=C/\hat p$: the count $C$ divided by the **detection probability** $\hat p$. Indices (track or scat encounter rates) ignore $p$: in seven Indian reserves the scat index corresponded poorly to the camera-trap density estimate. **Capture-recapture** (mark-recapture) is the flexible framework for estimating $p$ from the frequencies with which individually identified animals are caught, for tigers (individuals), for tracks, or for habitat patches (occupancy).
-> **Camera traps.** Tigers are individually identified by their **stripe patterns**; a **closed-population** survey of about **30–60 days** (to avoid births, deaths, movements) sweeps the area several times (each sweep a sampling occasion); traps must be spaced so that no tiger has zero chance of being photographed (female home ranges, 15–500 km², set the spacing). Data form a capture-history matrix; models are fitted in the software CAPTURE and MARK, and because individuals differ in capture probability the **heterogeneity model $M_h$** is often best. **Density** is $\hat N$ divided by an *effective sampled area*: the trap polygon plus a **buffer strip of half the mean maximum distance moved (MMDM)**, an ad hoc rule that the authors call "a weak link" (spatial capture-recapture is stronger). A sample result, Nagarahole: about 12 tigers per 100 km² against 11.6 predicted from prey. **Open models** over several years estimate survival and recruitment (annual survival about 0.77 in their Nagarahole series). **Occupancy** surveys (presence/absence of sign on patches, with the probability of detecting sign if present) assess distribution over big landscapes.
+> **General estimator.** $\hat N=C/\hat p$: the count $C$ divided by the **detection probability** $\hat p$.
+>
+> Indices (track or scat encounter rates) ignore $p$: in seven Indian reserves the scat index corresponded poorly to the camera-trap density estimate.
+>
+> **Capture-recapture** (mark-recapture) is the flexible framework for estimating $p$ from the frequencies with which individually identified animals are caught, for tigers (individuals), for tracks, or for habitat patches (occupancy).
+> **Camera traps.** Tigers are individually identified by their **stripe patterns**; a **closed-population** survey of about **30–60 days** (to avoid births, deaths, movements) sweeps the area several times (each sweep a sampling occasion); traps must be spaced so that no tiger has zero chance of being photographed (female home ranges, 15–500 km², set the spacing).
+>
+> Data form a capture-history matrix; models are fitted in the software CAPTURE and MARK, and because individuals differ in capture probability the **heterogeneity model $M_h$** is often best.
+>
+> **Density** is $\hat N$ divided by an *effective sampled area*: the trap polygon plus a **buffer strip of half the mean maximum distance moved (MMDM)**, an ad hoc rule that the authors call "a weak link" (spatial capture-recapture is stronger).
+>
+> A sample result, Nagarahole: about 12 tigers per 100 km² against 11.6 predicted from prey. **Open models** over several years estimate survival and recruitment (annual survival about 0.77 in their Nagarahole series).
+>
+> **Occupancy** surveys (presence/absence of sign on patches, with the probability of detecting sign if present) assess distribution over big landscapes.
 > **A rule of thumb for potential numbers:** tigers need about 50 ungulates a year and crop about 10 % of the prey, so about **one tiger per 500 prey animals**, which holds reasonably well where tigers are not poached (11 Indian reserves).
 
 > [!example] Worked example 6: capture-recapture arithmetic
-> **Lincoln-Petersen.** Mark $M=50$ animals and release them. Later catch $n=40$, of which $m=8$ carry marks. If the marked fraction in the sample equals the marked fraction in the population, $m/n=M/N$, so $\hat N=Mn/m=250$. The nearly unbiased **Chapman** form $\hat N=\frac{(M+1)(n+1)}{m+1}-1=231$ has standard error $\approx59$, an approximate 95 % interval of **116–347**: with only 8 recaptures the estimate is very uncertain. With $m=20$: $\hat N=99$ (SE 11, 76–121). With $m=3$: 522 (SE 213, 104–940). *The fewer the recaptures, the wider the interval.* The assumptions: a closed population, equal capture probability, marks neither lost nor overlooked. In the tiger setting the $M_h$ model handles unequal capture probabilities.
+> **Lincoln-Petersen.** Mark $M=50$ animals and release them. Later catch $n=40$, of which $m=8$ carry marks.
+>
+> If the marked fraction in the sample equals the marked fraction in the population, $m/n=M/N$, so $\hat N=Mn/m=250$.
+>
+> The nearly unbiased **Chapman** form $\hat N=\frac{(M+1)(n+1)}{m+1}-1=231$ has standard error $\approx59$, an approximate 95 % interval of **116–347**: with only 8 recaptures the estimate is very uncertain.
+>
+> With $m=20$: $\hat N=99$ (SE 11, 76–121). With $m=3$: 522 (SE 213, 104–940).
+>
+> *The fewer the recaptures, the wider the interval.* The assumptions: a closed population, equal capture probability, marks neither lost nor overlooked.
+>
+> In the tiger setting the $M_h$ model handles unequal capture probabilities.
 > **Detection probability.** If the per-occasion capture probability is $p=0.1$ and there are $K=10$ occasions, an animal is caught at least once with probability $p^*=1-0.9^{10}=0.651$. Counting $C=30$ distinct tigers then gives $\hat N=30/0.651=46$: a raw count of 30 would have missed a third of the animals.
 > **From prey.** With prey density $D_p$ per km², "one tiger per 500 prey" predicts $D_p/5$ tigers per 100 km²: $D_p=50$ gives 10 per 100 km²; reaching the upper observed densities (12–18) needs about 60–90 prey per km².
 
@@ -267,7 +295,9 @@ The chapter treats reserves as the **coarse-filter** strategy for conserving bio
 **2. Designing reserves.** Many ideas trace to Jared Diamond (1975), who likened reserves to islands (island biogeography, species-area relationships) and proposed six principles: (1) a large reserve holds more species than a small one; (2) **a single large reserve is preferable to several small ones of equal total area** (same ecosystem type); (3) multiple small reserves should be close together; (4) clustered rather than linear arrangement; (5) corridors help dispersal; (6) reserves as circular as possible, to enhance internal dispersal and minimise edge effects.
 
 > [!key] Large versus small, and the SLOSS debate
-> **Why large reserves**: they contain a wider range of environmental conditions and hence more species; they hold species needing large home ranges (large carnivores) or living at low densities; their populations are less likely to go extinct (§4); they have *relatively less edge* (area grows as the square of the linear size, edge only linearly, so doubling a reserve's width halves its edge per unit area) and so are less open to invasion and poaching; and a catastrophe cannot disturb all of one. A reserve should exceed the **minimum dynamic area**: the smallest area holding a mosaic of patches of different disturbance and succession stages (if fires burn 1,000 ha, a reserve should be many thousands of hectares).
+> **Why large reserves**: they contain a wider range of environmental conditions and hence more species; they hold species needing large home ranges (large carnivores) or living at low densities; their populations are less likely to go extinct (§4); they have *relatively less edge* (area grows as the square of the linear size, edge only linearly, so doubling a reserve's width halves its edge per unit area) and so are less open to invasion and poaching; and a catastrophe cannot disturb all of one.
+>
+> A reserve should exceed the **minimum dynamic area**: the smallest area holding a mosaic of patches of different disturbance and succession stages (if fires burn 1,000 ha, a reserve should be many thousands of hectares).
 > **SLOSS (Single Large or Several Small)**: Simberloff and Abele (1976) doubted that a single large reserve is *always* better. Box 11.1 shows two extreme scenarios. **Nested** species lists (each larger reserve contains all species of smaller ones): with \$1.2 million at \$5,000 per ha, buying one 240-ha reserve protects **224 species**; three smaller ones of the same total cost protect only 199. **Un-nested** lists (each reserve has its own set): five small reserves costing \$750,000 harbour **709 species**, while the 240-ha reserve costing \$1.2 million holds 224. Real data are significantly nested for many taxa, but nestedness is confounded with environment: the answer depends on how species are distributed.
 
 **3. Landscape context and connectivity.** Reserve boundaries are *permeable*: pollution, invasive species, livestock and poachers come in; clean water and breeding stock go out.
@@ -277,7 +307,9 @@ The chapter treats reserves as the **coarse-filter** strategy for conserving bio
 - Corridors are the tool, with trade-offs.
 - **Zoning** (core, buffer, partial-use zones) keeps the core protected while giving local people legal uses (the chapter's Asinara marine-reserve example).
 
-**4. Managing reserves.** "Reserve management is, first and foremost, **people management**": visitors (roads, sewage, trampling), exploitation (even where hunting is banned, fishing and deadwood collection are often allowed), and local goodwill (Chitwan, Nepal: local people may enter once a year for ten days to cut grass; ecotourism income often does not reach those who bear the costs). It also covers **natural disturbances** (fires and floods are often necessary for ecosystem function: do not suppress them), **water regimes**, and **invasive exotics and overabundant natives**.
+**4. Managing reserves.** "Reserve management is, first and foremost, **people management**": visitors (roads, sewage, trampling), exploitation (even where hunting is banned, fishing and deadwood collection are often allowed), and local goodwill (Chitwan, Nepal: local people may enter once a year for ten days to cut grass; ecotourism income often does not reach those who bear the costs).
+
+It also covers **natural disturbances** (fires and floods are often necessary for ecosystem function: do not suppress them), **water regimes**, and **invasive exotics and overabundant natives**.
 
 > [!connection] Project Tiger as a reserve-design case
 > The Project Tiger practices (core and buffer areas, corridors, halting cattle and forest harvesting, patrolling) are exactly the design principles of Hunter and Gibbs; the **reversals** (encroachment on buffers, prey loss to local hunters, pressure from farmers, lack of funds) are exactly their management problems: permeable boundaries and people management.
@@ -314,7 +346,9 @@ The chapter treats reserves as the **coarse-filter** strategy for conserving bio
 *Figure EE7.4. The chapter as a chain. Editable: [[EE07 From Why to What To Do.excalidraw]].*
 
 > [!connection] Thresholds everywhere
-> The Allee threshold, the harvest fold, the shallow-lake fold and the ice-albedo fold are one mathematical picture ([[Bistability and Tipping Points]]): positive feedback at one end of the state, a threshold, and a point past which recovery needs far more than the original change. Conservation lessons recur: act before the threshold, because afterwards the cost is much higher.
+> The Allee threshold, the harvest fold, the shallow-lake fold and the ice-albedo fold are one mathematical picture ([[Bistability and Tipping Points]]): positive feedback at one end of the state, a threshold, and a point past which recovery needs far more than the original change.
+>
+> Conservation lessons recur: act before the threshold, because afterwards the cost is much higher.
 
 ## Summary
 > [!summary] Cheat-sheet

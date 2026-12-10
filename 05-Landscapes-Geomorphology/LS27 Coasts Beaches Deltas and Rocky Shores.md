@@ -46,7 +46,9 @@ flowchart LR
 
 ## 1. Sand moves along the beach
 ### 1.1 The longshore energy flux
-Waves that break at an angle $\alpha_b$ to the shoreline rush up the beach face as swash along their direction of travel and run back down the fall line as backwash, so each grain follows a zig-zag and the sand is passed along the beach "one little hop at a time", with the breaking-wave-driven longshore current moving sediment suspended by the turbulence ([[LS26 Sea Level and Ocean Waves]] §3). Its rate, the **longshore (littoral) drift**, is the most studied sediment flux on coasts.
+Waves that break at an angle $\alpha_b$ to the shoreline rush up the beach face as swash along their direction of travel and run back down the fall line as backwash, so each grain follows a zig-zag and the sand is passed along the beach "one little hop at a time", with the breaking-wave-driven longshore current moving sediment suspended by the turbulence ([[LS26 Sea Level and Ocean Waves]] §3).
+
+Its rate, the **longshore (littoral) drift**, is the most studied sediment flux on coasts.
 
 > [!derivation] Derivation · 🔵 Extra · beyond (checked): rederiving the CERC formula
 > The component of wave power directed *along* the shore at the breaker line, the **longshore energy flux**, is
@@ -57,7 +59,9 @@ Waves that break at an angle $\alpha_b$ to the shoreline rush up the beach face 
 >
 > $$P_\ell=\frac{\rho g^{3/2}}{8\sqrt\gamma}\,H_b^{5/2}\sin\alpha_b\cos\alpha_b=0.0707\,\rho g^{3/2}H_b^{5/2}\sin2\alpha_b\quad(\gamma=0.78).$$
 >
-> The empirical **CERC law** takes the volume flux of sand (as bulk volume) proportional to $P_\ell$: $Q=K\,P_\ell/[(\rho_s-\rho)g(1-p)]$, with $K\approx0.39$ (immersed-weight coefficient for the significant wave height; recalled, `[verify]`) and bed porosity $p=0.4$. A&A (p.512) quote Komar's equation $Q=\text{const}\times\rho g^{3/2}H_{br}^{5/2}\sin2\alpha_{br}$ with a numerical constant that is lost in the text layer (`[!verify]`); the structure, $H_b^{5/2}\sin2\alpha_b$, is the same as derived here.
+> The empirical **CERC law** takes the volume flux of sand (as bulk volume) proportional to $P_\ell$: $Q=K\,P_\ell/[(\rho_s-\rho)g(1-p)]$, with $K\approx0.39$ (immersed-weight coefficient for the significant wave height; recalled, `[verify]`) and bed porosity $p=0.4$.
+>
+> A&A (p.512) quote Komar's equation $Q=\text{const}\times\rho g^{3/2}H_{br}^{5/2}\sin2\alpha_{br}$ with a numerical constant that is lost in the text layer (`[!verify]`); the structure, $H_b^{5/2}\sin2\alpha_b$, is the same as derived here.
 >
 > *Numbers* ($\rho=1025$, $\rho_s=2650$): $H_b=1$ m, $\alpha_b=10^\circ$ gives $P_\ell=762$ W/m and $Q=0.031$ m³/s $=\mathbf{0.98}$ million m³/yr; $H_b=2$ m, $10^\circ$: 4312 W/m and 5.5 million m³/yr; $H_b=2$ m at $45^\circ$: 16 million m³/yr. Typical coasts carry $10^5$–$10^6$ m³/yr, so this $K$ is at the upper end.
 
@@ -79,7 +83,9 @@ Three properties follow from $Q\propto H_b^{5/2}\sin2\alpha_b$ (figure A):
 
 ## 2. The littoral cell budget
 > [!definition] Definition
-> A **littoral cell** is a self-contained length of coast within which the sources and sinks of sand are included: its upcoast end is a line across which no sand is transported (a headland), its downcoast end commonly a **submarine canyon** that intercepts the drift and carries sand to the deep sea. Balance the volume of *sand* (grains larger than a cutoff of $\sim0.2$ mm, below which grains are lost to the shelf in suspension); conservation of sand in a coastal segment $dx$ with beach cross-section $A$ gives
+> A **littoral cell** is a self-contained length of coast within which the sources and sinks of sand are included: its upcoast end is a line across which no sand is transported (a headland), its downcoast end commonly a **submarine canyon** that intercepts the drift and carries sand to the deep sea.
+>
+> Balance the volume of *sand* (grains larger than a cutoff of $\sim0.2$ mm, below which grains are lost to the shelf in suspension); conservation of sand in a coastal segment $dx$ with beach cross-section $A$ gives
 
 $$\frac{\partial A}{\partial t}=-\frac{\partial Q_{litt}}{\partial x}+\underbrace{\dot e_{cliff}f_{cliff}H_{cliff}}_{\text{cliff retreat supplies sand}}+\underbrace{\frac{Q_{river}}{\rho_{litt}}\,\delta(x-x_r)}_{\text{river mouth}}-q_{shelf}-q_{dunes},$$
 
@@ -131,7 +137,13 @@ $$r=r_0\,e^{\theta\cot\alpha},$$
 where the ray from the bay's centre (near the headland where the waves diffract) makes a **constant angle $\alpha$** with the shoreline (A&A p.523, Fig. 16.24; fitting $r_0$ and $\alpha$ with a rotation gives "remarkably good fits"). 
 
 > [!derivation] Derivation · 🔵 Extra · beyond (checked): why a spiral is the equilibrium shape
-> - At steady state the cross-sectional area of the beach is constant, $\partial A/\partial t=0$, and with no sources $dQ_{litt}/dx=0$: the **drift is the same at every point**.
+> - At steady state the cross-sectional area of the beach is constant,
+>
+>   $$
+>   \partial A/\partial t=0,
+>   $$
+>
+>   and with no sources $dQ_{litt}/dx=0$: the **drift is the same at every point**.
 > - From $Q\propto H_b^{5/2}\sin2\alpha_b$, that requires the breaker height and the breaker-to-shore angle to be constant (or to compensate each other) along the bay.
 > - Waves diffracted around the headland have crests that are arcs about it, so the *rays* are radial; if the shoreline meets every radial ray at the same angle $\alpha$, the breaker angle is the same everywhere ($90^\circ-\alpha$).
 > - A curve that cuts all rays from a point at a constant angle satisfies $dr/(r\,d\theta)=\cot\alpha$, i.e. $r=r_0e^{\theta\cot\alpha}$, the logarithmic spiral.
@@ -142,7 +154,9 @@ where the ray from the bay's centre (near the headland where the waves diffract)
 *Figure LS27.1. A: longshore transport against breaker angle for $H_b=1$ and 2 m (maximum at 45°). B: shoreline diffusivity $2Q_0\cos2\alpha_0/D$ against deep-water wave angle: positive (smoothing) below 45°, negative (capes and spits grow) above. C: the net drift is a small difference between large opposing fluxes (the example of §1.1).*
 
 ## 5. Deltas
-Where a river enters a body of still water it drops its sediment: a **delta** (the Greek letter's shape was Herodotus' description of the Nile, now the home of five million people). Deltas are important for three reasons (A&A p.515): their slopes are **very low** ($10^{-4}$ or less), by definition they are **at sea level**, and they are **heavily populated**: roughly one in ten people lives on one, at a density about ten times the global mean.
+Where a river enters a body of still water it drops its sediment: a **delta** (the Greek letter's shape was Herodotus' description of the Nile, now the home of five million people).
+
+Deltas are important for three reasons (A&A p.515): their slopes are **very low** ($10^{-4}$ or less), by definition they are **at sea level**, and they are **heavily populated**: roughly one in ten people lives on one, at a density about ten times the global mean.
 
 ### 5.1 The river as a turbulent jet
 - G. K. Gilbert (1890) described the basic architecture in the Bonneville basin: a flat **topset**, a steep **foreset** and a gentle **bottomset** (figure A of LS27.2).
@@ -186,7 +200,9 @@ $$\boxed{M=A_d\,\dot{RSL}\,\rho_b}.$$
 > - The footprint of a delta is $1/100$ to $1/1000$ of its drainage basin (Ericson et al.): a very small area under a very large catchment, vulnerable to change in either.
 
 ## 6. Rocky coasts
-Rocky coasts bound **rising** land (tectonic uplift as in California and Japan, or glacio-isostatic rebound as in Maine): a highly crenulated line of cliffs, with pocket beaches, and **marine terraces** from the interplay of uplift and glacial sea-level cycles ([[LS26 Sea Level and Ocean Waves]] §1.3). The **littoral "superhighway" of a sandy coast does not exist** here: the sand is discontinuous.
+Rocky coasts bound **rising** land (tectonic uplift as in California and Japan, or glacio-isostatic rebound as in Maine): a highly crenulated line of cliffs, with pocket beaches, and **marine terraces** from the interplay of uplift and glacial sea-level cycles ([[LS26 Sea Level and Ocean Waves]] §1.3).
+
+The **littoral "superhighway" of a sandy coast does not exist** here: the sand is discontinuous.
 
 ### 6.1 Processes and the wave-power view
 - As in rivers and under glaciers, rock is eroded by **abrasion**, **quarrying** (plucking) and **dissolution**; the last is weak in seawater (already high in ions) apart from **salt weathering** above the waves (growth of salt crystals when the rock wets and dries, [[LS11 Weathering and Regolith]]).

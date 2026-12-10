@@ -68,7 +68,11 @@ A **scaling argument** finds how a quantity depends on the parameters by balanci
 
 > [!proof] Proof · 🟡 Extra · book / 🔵 beyond: the Buckingham Π theorem, with a proof idea and the Stokes drag example
 > **Statement.** If a physical law relates $n$ variables $q_1,\dots,q_n$ that involve $k$ independent base dimensions (M, L, T, ...), it can be rewritten as a relation among $n-k$ **dimensionless** combinations $\Pi_1,\dots,\Pi_{n-k}$.
-> **Why.** A dimension of the variable $q_j$ is a vector $\mathbf d_j\in\mathbb Z^k$ (exponents of M, L, T). A product $\prod q_j^{a_j}$ is dimensionless iff $\sum_ja_j\mathbf d_j=0$: the exponent vectors $\mathbf a$ form the null space of the $k\times n$ matrix $[\mathbf d_1\cdots\mathbf d_n]$, whose dimension is $n-\operatorname{rank}\ge n-k$. Changing the units rescales each variable independently; a law must be invariant, so it can depend on the variables only through these invariants.
+> **Why.** A dimension of the variable $q_j$ is a vector $\mathbf d_j\in\mathbb Z^k$ (exponents of M, L, T).
+>
+> A product $\prod q_j^{a_j}$ is dimensionless iff $\sum_ja_j\mathbf d_j=0$: the exponent vectors $\mathbf a$ form the null space of the $k\times n$ matrix $[\mathbf d_1\cdots\mathbf d_n]$, whose dimension is $n-\operatorname{rank}\ge n-k$.
+>
+> Changing the units rescales each variable independently; a law must be invariant, so it can depend on the variables only through these invariants.
 > - **Example (Stokes drag).** A sphere of radius $a$ moves slowly at speed $U$ through a fluid of viscosity $\mu$; at very low Reynolds number inertia (density $\rho$) drops out.
 > - Variables: $F\,[\mathrm{M\,L\,T^{-2}}]$, $\mu\,[\mathrm{M\,L^{-1}T^{-1}}]$, $a\,[\mathrm L]$, $U\,[\mathrm{L\,T^{-1}}]$: $n=4$, $k=3$, so exactly **one** $\Pi=F/(\mu aU)$ must be a constant: $F=C\mu aU$.
 > - The full solution of the Stokes equations gives $C=6\pi$ ($18.8$); dimensions alone cannot give the number, only the *scaling*: double the radius and the drag doubles; double the viscosity and it doubles.
@@ -151,7 +155,9 @@ A **scaling argument** finds how a quantity depends on the parameters by balanci
 
 
 > [!intuition] Why unstable equilibria matter to geology
-> An unstable equilibrium is a perfectly balanced state that any noise destroys. A pile of loose sand at a slope above the angle of repose, a heavy fluid resting on a light one (Rayleigh–Taylor, §2.5) and a mountain whose rock is loaded to its strength (Chapter 6) are all close to such edges; landslides, overturn and failure are the way the system leaves them.
+> An unstable equilibrium is a perfectly balanced state that any noise destroys.
+>
+> A pile of loose sand at a slope above the angle of repose, a heavy fluid resting on a light one (Rayleigh–Taylor, §2.5) and a mountain whose rock is loaded to its strength (Chapter 6) are all close to such edges; landslides, overturn and failure are the way the system leaves them.
 
 
 ## Mass conservation, flux and diffusion (slide 50)
@@ -274,7 +280,16 @@ A **scaling argument** finds how a quantity depends on the parameters by balanci
 >
 > **3.** Solve with the boundary condition $P(z=0)=0$ at the top surface $z=0$ ($z$ upward here means depth $d=-z$ increases downward, so $P(d)=\int_0^d\rho g \mathrm{d} d'$).
 >
-> **4.** For uniform $\rho$: $P=\rho g d$. Examples: $4$ km of ocean: $P=1000\cdot9.8\cdot4000=39 \mathrm{MPa}$; $35$ km of crust ($\rho=2800$): $P\approx0.96 \mathrm{GPa}$; the $100$ MPa at $3$ km depth quoted on slide 53 is $2800\cdot9.8\cdot3000\approx82 \mathrm{MPa}\approx10^8$ Pa.
+> **4.** For uniform $\rho$: $P=\rho g d$. Examples: $4$ km of ocean:
+>
+> $$
+> \begin{aligned}
+> P&=1000\cdot9.8\cdot4000\\
+> &=39 \mathrm{MPa}
+> \end{aligned};
+> $$
+>
+> $35$ km of crust ($\rho=2800$): $P\approx0.96 \mathrm{GPa}$; the $100$ MPa at $3$ km depth quoted on slide 53 is $2800\cdot9.8\cdot3000\approx82 \mathrm{MPa}\approx10^8$ Pa.
 
 
 > [!example] ❓ Question on the slides: Slide 38: show that this gives a buoyant force equal to the weight of the displaced liquid
@@ -307,9 +322,18 @@ A **scaling argument** finds how a quantity depends on the parameters by balanci
 > $$
 >
 >
-> If the heavier fluid is below ($\rho_1>\rho_2$) then $\Delta E>0$: any overturn raises the energy, so hydrostatic equilibrium is **stable**. If the heavier fluid is on top, $\Delta E<0$: overturn releases energy and the equilibrium is **unstable** (slide 39: unstable density stratification is “in equilibrium, but unstable to perturbation”).
+> If the heavier fluid is below ($\rho_1>\rho_2$) then $\Delta E>0$: any overturn raises the energy, so hydrostatic equilibrium is **stable**.
 >
-> - **Growth rate (inviscid, small amplitude).** Let fluid 1 (density $\rho_1$) occupy $z>0$ above fluid 2 ($\rho_2$) at $z<0$; interface $z=\eta=\eta_0\mathrm{e}^{\sigma t}\cos kx$.
+> If the heavier fluid is on top, $\Delta E<0$: overturn releases energy and the equilibrium is **unstable** (slide 39: unstable density stratification is “in equilibrium, but unstable to perturbation”).
+>
+> - **Growth rate (inviscid, small amplitude).** Let fluid 1 (density $\rho_1$) occupy $z>0$ above fluid 2 ($\rho_2$) at $z<0$; interface
+>
+>   $$
+>   \begin{aligned}
+>   z&=\eta\\
+>   &=\eta_0\mathrm{e}^{\sigma t}\cos kx
+>   \end{aligned}.
+>   $$
 > - Describe each fluid by a velocity potential $\varphi$ ($\vect v=\nabla\varphi$, $\nabla^2\varphi=0$, decaying away from the interface): $\varphi_1=B_1\mathrm{e}^{-kz}\cos kx \mathrm{e}^{\sigma t}$,
 >
 >   $$
@@ -393,7 +417,16 @@ A **scaling argument** finds how a quantity depends on the parameters by balanci
 > $$
 >
 >
-> These are the slide's two equations. Check: for a fluid at rest, $\sigma_{xx}=\sigma_{yy}=P$, $\sigma_{xy}=0$, and (9) becomes (7) (with $y$ vertical) — hydrostatics is the special case.
+> These are the slide's two equations. Check: for a fluid at rest,
+>
+> $$
+> \begin{aligned}
+> \sigma_{xx}&=\sigma_{yy}\\
+> &=P
+> \end{aligned},
+> $$
+>
+> $\sigma_{xy}=0$, and (9) becomes (7) (with $y$ vertical) — hydrostatics is the special case.
 
 
 > [!example] ❓ Question on the slides: Slide 46: solid at rest with zero net *torque*?
@@ -408,7 +441,13 @@ A **scaling argument** finds how a quantity depends on the parameters by balanci
 >
 > - Count: three unknown fields $\sigma_{xx},\sigma_{xy},\sigma_{yy}$ but only two equations ((8)–(9)). Force balance alone cannot determine stress: many stress fields balance the same loads.
 > - Extra information about *how the material deforms* must be added.
-> - A neat way to see the structure: define a scalar $\Phi(x,y)$ (Airy stress function) with $\sigma_{xx}=\partial_y^2\Phi$, $\sigma_{xy}=-\partial_x\partial_y\Phi$, $\sigma_{yy}=\partial_x^2\Phi-\rho gy$.
+> - A neat way to see the structure: define a scalar $\Phi(x,y)$ (Airy stress function) with $\sigma_{xx}=\partial_y^2\Phi$,
+>
+>   $$
+>   \sigma_{xy}=-\partial_x\partial_y\Phi,
+>   $$
+>
+>   $\sigma_{yy}=\partial_x^2\Phi-\rho gy$.
 > - Direct substitution shows both (8) and (9) are satisfied identically ($\partial_x\partial_y^2\Phi-\partial_x\partial_y^2\Phi=0$ and $\rho g-\rho g=0$).
 > - Equilibrium therefore fixes nothing about $\Phi$.
 >
@@ -419,12 +458,28 @@ A **scaling argument** finds how a quantity depends on the parameters by balanci
 
 <!-- ls-depth:LS02:2 -->
 > [!derivation] Derivation · 🟡 Extra · book: Mohr's circle and Coulomb failure in full (used in [[LS06 Maximum Topography]], [[LS09 Faults and Earthquakes]], [[LS13 Landslides]])
-> **Normal and shear stress on an inclined plane.** Let $\sigma_1\ge\sigma_3$ be the principal stresses (compression positive) in a plane and consider a plane whose *normal* makes angle $\theta$ with the $\sigma_1$ axis. Balance forces on a small wedge (area of the plane $A$; the faces perpendicular to the axes have areas $A\cos\theta$ and $A\sin\theta$):
+> **Normal and shear stress on an inclined plane.** Let $\sigma_1\ge\sigma_3$ be the principal stresses (compression positive) in a plane and consider a plane whose *normal* makes angle $\theta$ with the $\sigma_1$ axis.
+>
+> Balance forces on a small wedge (area of the plane $A$; the faces perpendicular to the axes have areas $A\cos\theta$ and $A\sin\theta$):
 > $$\sigma_n=\sigma_1\cos^2\theta+\sigma_3\sin^2\theta=\tfrac12(\sigma_1+\sigma_3)+\tfrac12(\sigma_1-\sigma_3)\cos2\theta,\qquad\tau=\tfrac12(\sigma_1-\sigma_3)\sin2\theta.$$
-> Eliminating $\theta$: $(\sigma_n-\tfrac12(\sigma_1+\sigma_3))^2+\tau^2=\big(\tfrac12(\sigma_1-\sigma_3)\big)^2$: all possible $(\sigma_n,\tau)$ lie on a **circle** (Mohr) of centre $\tfrac12(\sigma_1+\sigma_3)$ and radius $\tfrac12(\sigma_1-\sigma_3)$, with the plane at angle $\theta$ represented by the point at angle $2\theta$.
-> **Coulomb criterion.** A plane slips when $\tau=c+\mu_s\sigma_n'$ with $\sigma_n'=\sigma_n-p$ the **effective** normal stress (pore-fluid pressure $p$ carries part of the load), cohesion $c$ and friction coefficient $\mu_s=\tan\varphi$. As $\sigma_1-\sigma_3$ grows the circle expands until it touches this straight line. The radius to the contact point is perpendicular to the line, so $2\theta=90^\circ+\varphi$: **the failure plane makes angle $45^\circ-\varphi/2$ with $\sigma_1$** (for $\mu_s=0.6$: $\varphi=31.0^\circ$, plane at $29.5^\circ\approx30^\circ$ to $\sigma_1$, the observed dip of thrust and normal faults). With $c=0$ the tangency condition gives
+> Eliminating $\theta$:
+>
+> $$
+> (\sigma_n-\tfrac12(\sigma_1+\sigma_3))^2+\tau^2=\big(\tfrac12(\sigma_1-\sigma_3)\big)^2:
+> $$
+>
+> all possible $(\sigma_n,\tau)$ lie on a **circle** (Mohr) of centre $\tfrac12(\sigma_1+\sigma_3)$ and radius $\tfrac12(\sigma_1-\sigma_3)$, with the plane at angle $\theta$ represented by the point at angle $2\theta$.
+> **Coulomb criterion.** A plane slips when $\tau=c+\mu_s\sigma_n'$ with $\sigma_n'=\sigma_n-p$ the **effective** normal stress (pore-fluid pressure $p$ carries part of the load), cohesion $c$ and friction coefficient $\mu_s=\tan\varphi$.
+>
+> As $\sigma_1-\sigma_3$ grows the circle expands until it touches this straight line.
+>
+> The radius to the contact point is perpendicular to the line, so $2\theta=90^\circ+\varphi$: **the failure plane makes angle $45^\circ-\varphi/2$ with $\sigma_1$** (for $\mu_s=0.6$: $\varphi=31.0^\circ$, plane at $29.5^\circ\approx30^\circ$ to $\sigma_1$, the observed dip of thrust and normal faults). With $c=0$ the tangency condition gives
 > $$\frac{\sigma_1'}{\sigma_3'}=\frac{1+\sin\varphi}{1-\sin\varphi}=\big(\sqrt{1+\mu_s^2}+\mu_s\big)^2=3.12\quad(\mu_s=0.6).$$
-> **Numbers at 5 km depth** (`scripts/ls_depth_numbers.py`): $\sigma_v=\rho gz=132$ MPa; hydrostatic pore pressure $p=49$ MPa, so $\sigma_v'=83$ MPa. *Thrust* faulting needs the horizontal effective stress $3.12\times83=260$ MPa, i.e. $\sigma_H-\sigma_v=177$ MPa of horizontal squeezing; *normal* faulting needs only $\sigma_h'=83/3.12=27$ MPa, i.e. $\sigma_v-\sigma_h=57$ MPa of horizontal pulling. **Squeezing the crust needs about three times the force of pulling it apart**, which is why compressional mountain belts need strong boundary forces and why rifts open "easily" ([[LS06 Maximum Topography]] uses this for the upper bound on relief; [[LS09 Faults and Earthquakes]] for Anderson's three fault types).
+> **Numbers at 5 km depth** (`scripts/ls_depth_numbers.py`): $\sigma_v=\rho gz=132$ MPa; hydrostatic pore pressure $p=49$ MPa, so $\sigma_v'=83$ MPa.
+>
+> *Thrust* faulting needs the horizontal effective stress $3.12\times83=260$ MPa, i.e. $\sigma_H-\sigma_v=177$ MPa of horizontal squeezing; *normal* faulting needs only $\sigma_h'=83/3.12=27$ MPa, i.e. $\sigma_v-\sigma_h=57$ MPa of horizontal pulling.
+>
+> **Squeezing the crust needs about three times the force of pulling it apart**, which is why compressional mountain belts need strong boundary forces and why rifts open "easily" ([[LS06 Maximum Topography]] uses this for the upper bound on relief; [[LS09 Faults and Earthquakes]] for Anderson's three fault types).
 > *Intuition:* friction grows with the clamping stress; in thrust faulting gravity *adds* to the clamp (the vertical stress is the smallest, $\sigma_3$), in normal faulting gravity does the pushing ($\sigma_v=\sigma_1$) and the horizontal clamp is the small one.
 
 
@@ -475,7 +530,13 @@ A **scaling argument** finds how a quantity depends on the parameters by balanci
 > $$
 >
 >
-> *Boundary conditions*: no slip at the bed, $v_x(0)=0\Rightarrow c_0=0$; at the free surface the shear traction of the air is zero,
+> *Boundary conditions*: no slip at the bed,
+>
+> $$
+> v_x(0)=0\Rightarrow c_0=0;
+> $$
+>
+> at the free surface the shear traction of the air is zero,
 >
 > $$
 > \sigma_{xy}(H)=0\Rightarrow\partial_yv_x(H)=0\Rightarrow c_1=\rho g\sin\theta H/\mu.
@@ -489,14 +550,18 @@ A **scaling argument** finds how a quantity depends on the parameters by balanci
 > $$
 >
 >
-> The shear stress $-\sigma_{xy}=\rho g\sin\theta (H-y)$ increases linearly to the bed value $\tau_b=\rho g H\sin\theta$ — simply the down-slope weight of the overlying column per unit area, as it must be. The normal stress from (10) with $\sigma_{yy}(H)=0$ is $\sigma_{yy}=\rho g\cos\theta (H-y)$ (the lithostatic pressure with $g\to g\cos\theta$).
+> The shear stress $-\sigma_{xy}=\rho g\sin\theta (H-y)$ increases linearly to the bed value $\tau_b=\rho g H\sin\theta$ — simply the down-slope weight of the overlying column per unit area, as it must be.
+>
+> The normal stress from (10) with $\sigma_{yy}(H)=0$ is $\sigma_{yy}=\rho g\cos\theta (H-y)$ (the lithostatic pressure with $g\to g\cos\theta$).
 >
 >
 > *Slide 48's scaling argument.* The viscous shear stress is $\sim\mu v/H$ and its gradient (force per volume) $\sim(\mu v/H)/H$; setting this equal to the gravitational driving $\rho g\sin\theta$ gives $v\sim\rho g\sin\theta H^2/\mu$, agreeing with (11) up to the factor $\tfrac12$. *Sign remark*: the slide prints $-\mu\partial_y^2v_x+g\sin\theta=0$ and $v_x\propto(y^2/2-Hy)$, which describes flow *up* the slope for the axes drawn; the sign in front of $\mu\partial_y^2v_x$ must be $+$ once $\sigma_{xy}=-\mu\partial_yv_x$, as above; slide 144 gives the correct positive form.
 
 
 > [!example] 🧮 Worked example: A Newtonian “glacier”
-> Ice with $\mu=10^{13}$ Pa s, $H=100$ m, $\theta=3^\circ$ ($\sin\theta=0.0523$), $\rho=917$: $U_s=917\cdot9.8\cdot0.0523\cdot10^4/(2\cdot10^{13})=2.3\times10^{-7} \mathrm{m s^{-1}}\approx7 \mathrm{m yr^{-1}}$: the right order of magnitude for a temperate glacier. Chapter 14 shows the real, nonlinear rheology changes the $H$-dependence.
+> Ice with $\mu=10^{13}$ Pa s, $H=100$ m, $\theta=3^\circ$ ($\sin\theta=0.0523$), $\rho=917$: $U_s=917\cdot9.8\cdot0.0523\cdot10^4/(2\cdot10^{13})=2.3\times10^{-7} \mathrm{m s^{-1}}\approx7 \mathrm{m yr^{-1}}$: the right order of magnitude for a temperate glacier.
+>
+> Chapter 14 shows the real, nonlinear rheology changes the $H$-dependence.
 
 
 > [!intuition] Why inertia can be dropped
@@ -505,8 +570,16 @@ A **scaling argument** finds how a quantity depends on the parameters by balanci
 
 <!-- ls-depth:LS02:3 -->
 > [!derivation] Derivation · 🟡 Extra · book: the same rock is elastic fast and viscous slow (Maxwell model, Deborah number)
-> **Model.** Put a spring (shear modulus $G$) in series with a dashpot (viscosity $\eta$). Strains add, stress is the same: $\dot\varepsilon=\dot\sigma/G+\sigma/\eta$ (shear). T&S introduce this "Maxwell viscoelastic" rheology in their rheology chapter (T&S, Bookos copy, PDF p.624: the response to a suddenly imposed strain $\varepsilon_0$).
-> **Relaxation.** At fixed strain ($\dot\varepsilon=0$): $\dot\sigma=-(G/\eta)\sigma$, so $\sigma=\sigma_0e^{-t/\tau_M}$ with the **Maxwell time** $\tau_M=\eta/G$. **Loading at time scale $T$:** if $T\ll\tau_M$ the spring responds and the material is *elastic*; if $T\gg\tau_M$ the dashpot flows and it is *viscous*. The ratio $De=\tau_M/T$ is the Deborah number ("the mountains flowed before the Lord").
+> **Model.** Put a spring (shear modulus $G$) in series with a dashpot (viscosity $\eta$). Strains add, stress is the same: $\dot\varepsilon=\dot\sigma/G+\sigma/\eta$ (shear).
+>
+> T&S introduce this "Maxwell viscoelastic" rheology in their rheology chapter (T&S, Bookos copy, PDF p.624: the response to a suddenly imposed strain $\varepsilon_0$).
+> **Relaxation.** At fixed strain ($\dot\varepsilon=0$):
+>
+> $$
+> \dot\sigma=-(G/\eta)\sigma,
+> $$
+>
+> so $\sigma=\sigma_0e^{-t/\tau_M}$ with the **Maxwell time** $\tau_M=\eta/G$. **Loading at time scale $T$:** if $T\ll\tau_M$ the spring responds and the material is *elastic*; if $T\gg\tau_M$ the dashpot flows and it is *viscous*. The ratio $De=\tau_M/T$ is the Deborah number ("the mountains flowed before the Lord").
 > | Material | $\eta$ (Pa s), $G$ (Pa) | $\tau_M$ | Consequence |
 > |---|---|---|---|
 > | mantle | $10^{21}$, $7\times10^{10}$ | **453 yr** | elastic for seismic waves ($De\sim7\times10^{9}$), viscous for ice-age rebound ($De=0.04$) and orogeny ($4\times10^{-5}$): [[LS07 Isostasy]], [[LS15 Glacial Deposits Rebound and Sea Level]] |
@@ -525,7 +598,9 @@ A **scaling argument** finds how a quantity depends on the parameters by balanci
 ![[pre_037.jpg|520]]
 
 > [!example] 🖼 Reading the diagram: Slide 37: Hydrostatic force balance (steady case)
-> A small rectangular element of fluid (orange) between heights $z$ and $z+dz$ with the pressure $P(z)$ pushing up on its bottom face, $P(z+dz)$ pushing down on its top face and gravity $g$ acting down. With zero net force (fluid at rest) $P(z)-P(z+dz)-\rho g\,dz=0$, i.e. $dP/dz=-\rho g$, the hydrostatic equation derived in this chapter and used throughout (isostasy, lithostatic pressure).
+> A small rectangular element of fluid (orange) between heights $z$ and $z+dz$ with the pressure $P(z)$ pushing up on its bottom face, $P(z+dz)$ pushing down on its top face and gravity $g$ acting down.
+>
+> With zero net force (fluid at rest) $P(z)-P(z+dz)-\rho g\,dz=0$, i.e. $dP/dz=-\rho g$, the hydrostatic equation derived in this chapter and used throughout (isostasy, lithostatic pressure).
 
 
 <!-- ls-depth:LS02:4 -->

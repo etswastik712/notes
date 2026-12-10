@@ -86,9 +86,21 @@ flowchart LR
 > Only the **region where both densities are positive** contributes: write the limits accordingly.
 
 > [!derivation] Derivation · Where it comes from
-> **1.** $F_{X+Y}(z)=P[X+Y\le z]=\iint_{x+y\le z}f_X(x)f_Y(y)\,\mathrm dx\,\mathrm dy=\int f_Y(y)\,F_X(z-y)\,\mathrm dy$, since for fixed $y$ the inner integral over $x\le z-y$ is $F_X(z-y)$.
+> **1.**
 >
-> **2.** Differentiating in $z$ (and using $F_X'=f_X$) gives $f_{X+Y}(z)=\int f_Y(y)f_X(z-y)\,\mathrm dy$, which is the formula with the roles of $x$ and $y$ exchanged (the convolution is commutative).
+> $$
+> F_{X+Y}(z)=P[X+Y\le z]=\iint_{x+y\le z}f_X(x)f_Y(y)\,\mathrm dx\,\mathrm dy=\int f_Y(y)\,F_X(z-y)\,\mathrm dy,
+> $$
+>
+> since for fixed $y$ the inner integral over $x\le z-y$ is $F_X(z-y)$.
+>
+> **2.** Differentiating in $z$ (and using $F_X'=f_X$) gives
+>
+> $$
+> f_{X+Y}(z)=\int f_Y(y)f_X(z-y)\,\mathrm dy,
+> $$
+>
+> which is the formula with the roles of $x$ and $y$ exchanged (the convolution is commutative).
 
 > [!example] Three standard cases (all checked)
 > - **Dice (discrete).** $p_{X+Y}(s)=\sum_kp_X(k)p_Y(s-k)=\frac{c_s}{36}$ with $c_s=1,2,3,4,5,6,5,4,3,2,1$ for $s=2,\dots,12$ (the number of ways to split $s$).
@@ -121,7 +133,9 @@ flowchart LR
 > - By induction $\sum_{i=1}^nX_i\sim N(\sum\mu_i,\sum\sigma_i^2)$ for independent normals, and with the scaling rule $aX\sim N(a\mu,a^2\sigma^2)$ the **sample mean** of $n$ iid $N(\mu,\sigma^2)$ variables is exactly $N(\mu,\sigma^2/n)$ (Practice 12).
 
 > [!example] 🔵 The Cauchy law does not behave this way
-> Two independent standard Cauchy variables have $f_{X+Y}(0)=\int\frac1{\pi^2(1+x^2)^2}\mathrm dx=\frac1{2\pi}=0.1592$, which is the density at $0$ of a **Cauchy with scale $2$**: the sum is $2\times$ a standard Cauchy (the Cauchy family is closed under convolution with scales adding; checked here at $z=0$), so $\tfrac12(X+Y)$ is again standard Cauchy. Averaging does not narrow the law, which is why the law of large numbers fails (PR06 §5).
+> Two independent standard Cauchy variables have $f_{X+Y}(0)=\int\frac1{\pi^2(1+x^2)^2}\mathrm dx=\frac1{2\pi}=0.1592$, which is the density at $0$ of a **Cauchy with scale $2$**: the sum is $2\times$ a standard Cauchy (the Cauchy family is closed under convolution with scales adding; checked here at $z=0$), so $\tfrac12(X+Y)$ is again standard Cauchy.
+>
+> Averaging does not narrow the law, which is why the law of large numbers fails (PR06 §5).
 
 ## 4. Homework 4, Q2: reflection and $E|X-Y|$ #quiz/pr-hw4
 <span class="scope-taught">taught</span> *[[hw4.pdf#page=1|Homework 4]]; solutions are mine*
@@ -150,8 +164,18 @@ flowchart LR
 > $$\mathrm{Var}\Big(\sum_{i=1}^nc_iX_i\Big)=\sum_{i,j}c_ic_jA_{ij}=(c_1\cdots c_n)\,A\begin{pmatrix}c_1\\\vdots\\c_n\end{pmatrix}=c^{\mathsf T}Ac.$$
 
 > [!derivation] Derivation · Q3 first part
-> Let $S=\sum c_iX_i$ and $\mu_i=E[X_i]$. By linearity $E[S]=\sum c_i\mu_i$, so $S-E[S]=\sum_ic_i(X_i-\mu_i)$. Squaring turns the sum into a double sum: $(S-E[S])^2=\sum_{i,j}c_ic_j(X_i-\mu_i)(X_j-\mu_j)$. Taking expectations term by term, $\mathrm{Var}(S)=\sum_{i,j}c_ic_j\mathrm{Cov}(X_i,X_j)=c^{\mathsf T}Ac$. Separating $i=j$ from $i\neq j$ (each pair appears twice) gives back the formula of PR04 §6, $\sum c_i^2\mathrm{Var}X_i+2\sum_{i<j}c_ic_j\mathrm{Cov}(X_i,X_j)$.
-> **Consequence.** Since a variance is never negative, $c^{\mathsf T}Ac\ge0$ for **every** $c$: the covariance matrix is **positive semi-definite**. **Check:** for the $4\times4$ matrix in the script and $c=(2,-1,0.5,3)$, $c^{\mathsf T}Ac=23.45$ both by the formula and by the double sum; simulation with $10^6$ draws gives $23.456$; all four eigenvalues ($0.77,1.32,2.30,3.12$) are positive.
+> Let $S=\sum c_iX_i$ and $\mu_i=E[X_i]$. By linearity $E[S]=\sum c_i\mu_i$, so
+>
+> $$
+> S-E[S]=\sum_ic_i(X_i-\mu_i).
+> $$
+>
+> Squaring turns the sum into a double sum: $(S-E[S])^2=\sum_{i,j}c_ic_j(X_i-\mu_i)(X_j-\mu_j)$. Taking expectations term by term, $\mathrm{Var}(S)=\sum_{i,j}c_ic_j\mathrm{Cov}(X_i,X_j)=c^{\mathsf T}Ac$.
+>
+> Separating $i=j$ from $i\neq j$ (each pair appears twice) gives back the formula of PR04 §6, $\sum c_i^2\mathrm{Var}X_i+2\sum_{i<j}c_ic_j\mathrm{Cov}(X_i,X_j)$.
+> **Consequence.** Since a variance is never negative, $c^{\mathsf T}Ac\ge0$ for **every** $c$: the covariance matrix is **positive semi-definite**.
+>
+> **Check:** for the $4\times4$ matrix in the script and $c=(2,-1,0.5,3)$, $c^{\mathsf T}Ac=23.45$ both by the formula and by the double sum; simulation with $10^6$ draws gives $23.456$; all four eigenvalues ($0.77,1.32,2.30,3.12$) are positive.
 
 > [!example] Q3 second part: $-1\le\mathrm{Cor}(X,Y)\le1$
 > Assume $\mathrm{Var}Y>0$ (if $Y$ is constant, $\mathrm{Cov}=0$ and $\rho$ is undefined). For **every real** $t$,

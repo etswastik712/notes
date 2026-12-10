@@ -37,6 +37,21 @@ The repository root is the Obsidian vault. `00-Home/` is its metadata and naviga
 
 Counts use the `type: chapter` frontmatter and include interdisciplinary chapters. Source libraries also contain topics without numbered counterparts.
 
+## Equation-by-equation review · 2026-12-10
+
+The first pass left some derivations with explanations such as “expand and cancel” between two formulas. The revision replaces concrete instances with the actual expansion. In QF01 this includes both link forces on one bead and the signs of the two neighbouring Taylor series. In NP03 the beta-decay spectrum now has separate electron and neutrino radial integrals, with the Jacobian for each. In GR06 the flat FLRW calculation writes out the two curvature contractions before combining them to obtain the time component of the Einstein tensor.
+
+| Check | Result |
+|---|---|
+| Priority tracks | Each of the 14 QFT, 9 nuclear and particle physics, and 9 gravitation chapters received a locally written mathematical expansion. |
+| Other subjects | Every existing teaching chapter was included in the layout pass. Definitions, examples, empirical observations, premises and proofs retain their distinct roles. The formal statement and its proof now occupy separate callouts wherever the former shared a theorem heading and a numbered “Proof” opening. |
+| Preservation | Layout-only passes compared the text and equations before and after reflow. The vault regression check compared headings, fenced blocks and generated sections. Explicit mathematical rewrites were checked separately. |
+| Interpretation | A freshly displayed equation can present an existing calculation. Counting displays verifies layout coverage. It does not measure how many arguments received an independent mathematical review. |
+
+For examples outside the three tracks, see [[Cauchy-Schwarz Inequality]] for equality in a norm bound, [[GT02 Homomorphisms Normal Subgroups and Quotients]] for quotients and kernels, and [[Water Wave Dispersion]] for how the bed boundary condition selects a vertical wave profile. The stricter link check still reports ambiguous titles in the curated folders and legacy unresolved links in source captures. The strict audit found zero missing targets and 113 ambiguous occurrences in curated notes. Source captures have 197 missing and 55 ambiguous occurrences. Across 1,887 files the standard checker reported zero distinct problems.
+
+Relative to the start of the revision, 932 new or changed display equations were typeset successfully with KaTeX. Seven independent symbolic checks covered the Lorentz cancellation, Gaussian fourth moments, weak mixing eigenvectors, two-channel likelihood maximum, exterior lapse integral, central stellar pressure slope and uniform-sphere rms radius. File checks covered six subject canvases, heading targets, frontmatter, fenced blocks and generated sections. Full visual inspection in the Obsidian desktop app and a line-by-line mathematical certification of every older proof remain outside these verification results.
+
 ## Book-format verification · 2026-12-09
 
 The three advanced physics tracks were restructured first. Across their 32 chapters, the principal argument now sets up the objects, identifies the physical or mathematical inputs and works through named steps. The three course maps link directly to examples a third-year reader can follow in order. The other populated subjects use the same conventions at the level appropriate to their material. A field observation, survey assumption or measurement model can lead a worked example. For instance, the Deccan field guide distinguishes a recorded contact from the interpretation that it bounds a lava flow.

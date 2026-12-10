@@ -107,7 +107,9 @@ $$\lambda\approx f\,e^{-2G},\qquad G=\frac1\hbar\int_R^b\sqrt{2\mu\Big(\frac{2Z_
 > - U–Pb dating of zircons ($^{238}$U, $^{235}$U) rests on this.
 
 ## 4. Cosmogenic nuclides: clocks that start when rock meets sky
-High-energy cosmic rays (mostly protons) strike the atmosphere and the top metre or so of rock; their secondary neutrons break nuclei apart (*spallation*) and make rare isotopes inside minerals. In **quartz** (SiO$_2$) the products $^{10}$Be (half-life 1.387 Myr) and $^{26}$Al (0.705 Myr) are not otherwise present, so a measured concentration is a clock for how long the rock has been near the surface (A&A pp.136–145; see also [[LS23 Bedrock Channels and River Incision]] §2).
+High-energy cosmic rays (mostly protons) strike the atmosphere and the top metre or so of rock; their secondary neutrons break nuclei apart (*spallation*) and make rare isotopes inside minerals.
+
+In **quartz** (SiO$_2$) the products $^{10}$Be (half-life 1.387 Myr) and $^{26}$Al (0.705 Myr) are not otherwise present, so a measured concentration is a clock for how long the rock has been near the surface (A&A pp.136–145; see also [[LS23 Bedrock Channels and River Incision]] §2).
 
 ### 4.1 Production profile
 Each reaction uses up energy, so the production rate falls off exponentially with the mass overburden $\rho z$ (A&A: the sum of three exponentials for neutrons and two classes of muons; the neutron term dominates in the top few metres):
@@ -141,7 +143,9 @@ $$P(z)=P_0\,e^{-\rho z/\Lambda},\qquad\Lambda\approx160\ \text{g cm}^{-2}\ \Righ
 
 ($P_0=5$, $\lambda=5.0\times10^{-7}$ yr$^{-1}$.) For $N=10^{5}$: the **exposure age with no erosion** would be $N/P_0=20$ kyr, whereas the same concentration under steady erosion means a surface lowered by **29 m per Myr**: *the same measurement means an age or a rate depending on the assumption*. I verified the closed form against numerical integration of the ODE to $10^{-6}$ (script).
 
-The geomorphic point (A&A pp.139–142): the **concentration in river sand** is the *catchment-average* of the concentrations on its hillslopes (sediment is a mixture), so a stream-sediment sample gives a basin-wide erosion rate averaged over $z_*/\varepsilon$, an extraordinarily useful number that no field measurement gave before ($10$–$10^{3}$ m/Myr is the usual range). Problems: *inheritance* (a surface exposed before the event being dated carries extra nuclides; A&A discuss LGM surfaces in the San Juan Mountains with twice the expected $^{10}$Be, interpreted as having lost less than 3 m in 30 kyr, $<0.1$ mm/yr: glaciers erode slowly in cold-based, hard-rock settings), shielding, and the uncertainty of the production rate.
+The geomorphic point (A&A pp.139–142): the **concentration in river sand** is the *catchment-average* of the concentrations on its hillslopes (sediment is a mixture), so a stream-sediment sample gives a basin-wide erosion rate averaged over $z_*/\varepsilon$, an extraordinarily useful number that no field measurement gave before ($10$–$10^{3}$ m/Myr is the usual range).
+
+Problems: *inheritance* (a surface exposed before the event being dated carries extra nuclides; A&A discuss LGM surfaces in the San Juan Mountains with twice the expected $^{10}$Be, interpreted as having lost less than 3 m in 30 kyr, $<0.1$ mm/yr: glaciers erode slowly in cold-based, hard-rock settings), shielding, and the uncertainty of the production rate.
 
 ### 4.3 Burial dating
 - Quartz buried deeply enough to be shielded from cosmic rays stops producing nuclides, and both decay, but $^{26}$Al faster.
@@ -158,7 +162,9 @@ The geomorphic point (A&A pp.139–142): the **concentration in river sand** is 
 > [!derivation] Derivation · 🔵 Extra · beyond (iterated numerically): why a mineral "closes" at a temperature
 > **1.** A spherical grain of radius $a$ loses its daughter product by diffusion, with $D=D_0e^{-E/RT}$ (an **Arrhenius** law, the same form as racemisation, A&A Fig. 6.4) and a characteristic loss time $\sim a^2/D$.
 >
-> **2.** When the rock cools at a rate $\dot T=dT/dt<0$, the temperature falls and $D$ falls *exponentially*, so there is a fairly sharp temperature at which the diffusion time exceeds the time over which the temperature changes appreciably. Dodson (1973) made this exact: the apparent age is the time since the temperature was $T_c$, where
+> **2.** When the rock cools at a rate $\dot T=dT/dt<0$, the temperature falls and $D$ falls *exponentially*, so there is a fairly sharp temperature at which the diffusion time exceeds the time over which the temperature changes appreciably.
+>
+> Dodson (1973) made this exact: the apparent age is the time since the temperature was $T_c$, where
 >
 > $$\boxed{T_c=\frac{E/R}{\ln\!\big(A\,\tau_c\,D_0/a^2\big)},\qquad\tau_c=\frac{RT_c^2}{E\,|\dot T|}}$$
 >
@@ -200,7 +206,9 @@ so a factor of 10 in cooling rate shifts $T_c$ by $\sim16$ K. The agreement of t
 
 ## 7. Worked examples
 > [!example] 🧮 Example 1: an erosion rate from river sand
-> A catchment's sand has $N=3\times10^{5}$ atoms $^{10}$Be/g quartz. With $P_0=5$, $\lambda=5.0\times10^{-7}$: $\varepsilon=59.3\ \text{cm}\times(5/3\times10^{5}-5\times10^{-7})=59.3\times1.617\times10^{-5}=9.6\times10^{-4}$ cm/yr $=\mathbf{9.6}$ m/Myr; the averaging time is $z_*/\varepsilon=62$ kyr, long enough to integrate over several glacial cycles but short compared with the lifetime of a mountain range.
+> A catchment's sand has $N=3\times10^{5}$ atoms $^{10}$Be/g quartz.
+>
+> With $P_0=5$, $\lambda=5.0\times10^{-7}$: $\varepsilon=59.3\ \text{cm}\times(5/3\times10^{5}-5\times10^{-7})=59.3\times1.617\times10^{-5}=9.6\times10^{-4}$ cm/yr $=\mathbf{9.6}$ m/Myr; the averaging time is $z_*/\varepsilon=62$ kyr, long enough to integrate over several glacial cycles but short compared with the lifetime of a mountain range.
 
 > [!example] 🧮 Example 2: closure and a cooling rate
 > An apatite He age of 12 Ma and a zircon (higher-temperature) age of 20 Ma give the cooling between the two closure temperatures (say 180 °C and 70 °C): $110\ \text{K}/8\ \text{Myr}=13.8$ K/Myr; at $G=25$ K/km that is an exhumation rate of $0.55$ mm/yr between the two ages. (Dodson's $T_c$ itself depends weakly on this rate: at 13.8 K/Myr the apatite-He closure is 72 °C, not the nominal 70 °C.)

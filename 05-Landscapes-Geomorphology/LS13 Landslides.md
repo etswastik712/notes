@@ -102,7 +102,16 @@ Landslides are fast, intermittent failures of steep slopes (slide 123: two road-
 
 <!-- ls-depth:LS13:1 -->
 > [!derivation] Derivation · 🔵 Extra (computed): three numbers every slope should be checked against
-> **(1) Water halves the stable angle.** For a cohesionless slope with the water table at the surface and seepage parallel to the slope, the factor of safety is $\mathrm{FS}=(1-\rho_w/\rho)\tan\phi/\tan\theta$ (derived above), so the critical angle is $\tan\theta_c=(1-\rho_w/\rho)\tan\phi$. For a saturated density $\rho=2000$ kg/m³ the factor is $\tfrac12$: $\phi=20^\circ\to\theta_c=10.3^\circ$; $\mathbf{30^\circ\to16.1^\circ}$; $35^\circ\to19.3^\circ$; $40^\circ\to22.8^\circ$ (dry: $\theta_c=\phi$). *A slope that is perfectly stable in the dry season at $30^\circ$ is **unstable** once saturated above $16^\circ$.* This is the quantitative reason landslides cluster in the monsoon.
+> **(1) Water halves the stable angle.** For a cohesionless slope with the water table at the surface and seepage parallel to the slope, the factor of safety is $\mathrm{FS}=(1-\rho_w/\rho)\tan\phi/\tan\theta$ (derived above), so the critical angle is $\tan\theta_c=(1-\rho_w/\rho)\tan\phi$. For a saturated density $\rho=2000$ kg/m³ the factor is $\tfrac12$:
+>
+> $$
+> \begin{aligned}
+> \phi&=20^\circ\to\theta_c\\
+> &=10.3^\circ
+> \end{aligned};
+> $$
+>
+> $\mathbf{30^\circ\to16.1^\circ}$; $35^\circ\to19.3^\circ$; $40^\circ\to22.8^\circ$ (dry: $\theta_c=\phi$). *A slope that is perfectly stable in the dry season at $30^\circ$ is **unstable** once saturated above $16^\circ$.* This is the quantitative reason landslides cluster in the monsoon.
 > **(2) Cohesion sets a maximum soil depth.** With cohesion $c$ the slope $\theta>\phi$ is stable only to a depth $z_c=\dfrac{c}{\rho g\cos^2\theta\,(\tan\theta-\tan\phi)}$ (set FS $=1$ in $\mathrm{FS}=\dfrac{c+\rho gz\cos^2\theta\tan\phi}{\rho gz\sin\theta\cos\theta}$). For $\rho=1800$, $\phi=30^\circ$: with $c=5$ kPa, $\theta=35^\circ$: **$z_c=3.4$ m**; $\theta=40^\circ$: $1.8$ m; $\theta=45^\circ$: $1.3$ m; for $c=2$ kPa: $1.4$, $0.7$, $0.5$ m. So **steep soil-mantled slopes can carry only a thin regolith**, and the typical landslide is 1–3 m deep, a scale set by the competition of cohesion and weight, not by the slope length.
 > **(3) Size distribution.** Inventories give a power-law *density* of landslide area, $p(A)\propto A^{-2.4}$ (exponent recalled from Malamud et al. 2004, `[verify]`; the cumulative exponent is $\beta=1.4$). By the event-size argument of [[LS01 Landscapes as Physical Systems]], a quantity $\propto A^q$ has a total $\int A^{q}A^{-2.4}\,\mathrm dA\propto A^{q-1.4}$: the **total area** ($q=1$) is dominated by the *many small* slides (contribution falls as $A^{-0.4}$); the **volume** ($V\propto A^{1.5}$, so $q=1.5$) has exponent $+0.1$, i.e. it is *marginally* dominated by the largest events (a factor $\sim2.5$ across four decades of $A$): *neither the smallest nor the largest slides alone control erosion; the whole range matters.*
 
@@ -140,11 +149,19 @@ Landslides are fast, intermittent failures of steep slopes (slide 123: two road-
 
 
 > [!example] 🖼 Reading the diagram: Slide 126 (right) and slide 136
-> Slide 126: (left) a sand-pile analogue in a plexiglass slot ($38\times51$ cm): grains added, a slider moved downward, avalanches weighed; (a,b) profile shapes after successive events (scarps and steep toes); (c,d) avalanche mass ($\mathrm{g}$) per event against boundary drop ($\mathrm{cm}$): sizes vary widely; (right) A&A Fig. 10.37: probability distribution of landslide areas $A$ in New Zealand's Southern Alps: a straight line on log–log above the dashed line ($A\sim10^{-2}$ km$^2$) — a power law; below it the curve rolls over because small slides are not detected or mapped. Slide 136: the 2015 Gorkha inventory: (A) probability density $p(A)$ (m$^{-2}$) against area $A$ (m$^2$): $\log_{10}p=(-2.47\pm0.11)\log_{10}A+(4.68\pm0.54)$ (this study) and $(-2.49\pm0.13)\log_{10}A+(5.54\pm0.69)$ (Martha et al. 2016); (B) histograms of slope: landslide slopes $39.5^\circ\pm9.1^\circ$ (blue) versus general hillslopes $27.5^\circ\pm13.7^\circ$ (red): slides occur on steeper-than-average slopes; (C) runout length (m) against volume ($\mathrm{km^3}$, $10^{-6}$–$10^{1}$): large landslides (red, Legros 2002), debris flows (open circles) and Gorkha slides (small black); runout increases with volume roughly as $V^{1/3}$, and the largest events travel unusually far.
+> Slide 126: (left) a sand-pile analogue in a plexiglass slot ($38\times51$ cm): grains added, a slider moved downward, avalanches weighed; (a,b) profile shapes after successive events (scarps and steep toes); (c,d) avalanche mass ($\mathrm{g}$) per event against boundary drop ($\mathrm{cm}$): sizes vary widely; (right) A&A Fig. 10.37: probability distribution of landslide areas $A$ in New Zealand's Southern Alps: a straight line on log–log above the dashed line ($A\sim10^{-2}$ km$^2$) — a power law; below it the curve rolls over because small slides are not detected or mapped.
+>
+> Slide 136: the 2015 Gorkha inventory: (A) probability density $p(A)$ (m$^{-2}$) against area $A$ (m$^2$): $\log_{10}p=(-2.47\pm0.11)\log_{10}A+(4.68\pm0.54)$ (this study) and $(-2.49\pm0.13)\log_{10}A+(5.54\pm0.69)$ (Martha et al. 2016); (B) histograms of slope: landslide slopes $39.5^\circ\pm9.1^\circ$ (blue) versus general hillslopes $27.5^\circ\pm13.7^\circ$ (red): slides occur on steeper-than-average slopes; (C) runout length (m) against volume ($\mathrm{km^3}$, $10^{-6}$–$10^{1}$): large landslides (red, Legros 2002), debris flows (open circles) and Gorkha slides (small black); runout increases with volume roughly as $V^{1/3}$, and the largest events travel unusually far.
 
 
 > [!derivation] Derivation · 🔵 Extra (not derived in the slides): Consequences of a power-law size distribution; Heim's ratio
-> If $p(A)\propto A^{-\beta}$ with $\beta\approx2.5$ and volume scales as $V\propto A^{\gamma}$ with $\gamma\approx1.5$ (thin slab: volume $\sim A\times$ thickness with thickness $\propto A^{1/2}$), then $p(V) \mathrm{d} V=p(A) \mathrm{d} A$ gives $p(V)\propto V^{-\beta_V}$ with $\beta_V=1+(\beta-1)/\gamma=1+1.5/1.5=2$. The mass carried by events of volume in $[V,V+\mathrm{d} V]$ is $V p(V) \mathrm{d} V\propto V^{1-\beta_V}\mathrm{d} V=V^{-1}\mathrm{d} V$: every logarithmic bin of volume contributes equally: the rare huge slides move as much total mass as the many small ones. (If $\beta_V<2$ the biggest events would dominate; if $\beta_V>2$ the small ones.) The measured exponents sit almost exactly on this boundary. With $\beta=2.4$ instead of 2.5 the balance tips slightly toward the largest slides, as in the computed box above. So the honest conclusion is the same in both boxes: no single size class controls the sediment budget, and the whole range has to be counted.
+> If $p(A)\propto A^{-\beta}$ with $\beta\approx2.5$ and volume scales as $V\propto A^{\gamma}$ with $\gamma\approx1.5$ (thin slab: volume $\sim A\times$ thickness with thickness $\propto A^{1/2}$), then $p(V) \mathrm{d} V=p(A) \mathrm{d} A$ gives $p(V)\propto V^{-\beta_V}$ with $\beta_V=1+(\beta-1)/\gamma=1+1.5/1.5=2$.
+>
+> The mass carried by events of volume in $[V,V+\mathrm{d} V]$ is $V p(V) \mathrm{d} V\propto V^{1-\beta_V}\mathrm{d} V=V^{-1}\mathrm{d} V$: every logarithmic bin of volume contributes equally: the rare huge slides move as much total mass as the many small ones. (If $\beta_V<2$ the biggest events would dominate; if $\beta_V>2$ the small ones.) The measured exponents sit almost exactly on this boundary.
+>
+> With $\beta=2.4$ instead of 2.5 the balance tips slightly toward the largest slides, as in the computed box above.
+>
+> So the honest conclusion is the same in both boxes: no single size class controls the sediment budget, and the whole range has to be counted.
 > - *Runout.* A frictional block sliding a horizontal distance $L$ after falling a height $H$ dissipates $mgH=f mgL$, so $H/L=f$ (Heim's ratio: the apparent friction $f_\mathrm{eff}=H/L$).
 > - The tangent of the angle from the crest to the toe of the deposit is thus an effective friction coefficient; for very large, long-runout landslides it is $\sim0.1$–$0.2$, far below laboratory values $0.6$: fluidisation, lubrication (pore pressure), trapped air or rock-avalanche granular flow reduce the friction with volume (slide 136(C)).
 > - Same argument, again, as $\Delta h/R\sim f$ of Chapter 6.
@@ -175,7 +192,9 @@ Landslides are fast, intermittent failures of steep slopes (slide 123: two road-
 
 
 > [!intuition] Rain, shaking, and human location
-> Two triggers: (1) heavy rain raises $P_w$ ((26): strength falls); (2) shaking supplies $a_s>a_c$ (Newmark). The Western Ghats events (Irshalwadi, Taliye, Malin) are rain-triggered failures of weathered basalt regolith on steep slopes ($30^\circ$–$40^\circ$) above the friction angle of saturated soil ($\theta_c\approx16^\circ$–$19^\circ$ for cohesionless soil, so cohesion of roots and rock structure carries the slope until rain erodes it); the Himalayan ones add high relief, glaciers and earthquakes.
+> Two triggers: (1) heavy rain raises $P_w$ ((26): strength falls); (2) shaking supplies $a_s>a_c$ (Newmark).
+>
+> The Western Ghats events (Irshalwadi, Taliye, Malin) are rain-triggered failures of weathered basalt regolith on steep slopes ($30^\circ$–$40^\circ$) above the friction angle of saturated soil ($\theta_c\approx16^\circ$–$19^\circ$ for cohesionless soil, so cohesion of roots and rock structure carries the slope until rain erodes it); the Himalayan ones add high relief, glaciers and earthquakes.
 
 ## Further slides explained one by one
 <span class="scope-taught">taught</span> *the slides of this chapter's range that carry no derivation of their own; each image is followed by what it shows*
@@ -211,7 +230,9 @@ Landslides are fast, intermittent failures of steep slopes (slide 123: two road-
 ![[pre_131.jpg|520]]
 
 > [!example] 🖼 Reading the diagram: Slide 131: Chamoli flash flood, Feb 2021 (Ronti Gad, Tapovan)
-> Ten video frames (A–J) with times in IST (≈10:30 on 7 Feb 2021) from $t_0+14$ s to $t_0+57$ s: a dust and debris cloud rushes down the Ronti Gad valley and across the Tapovan dam: the rock–ice avalanche from the slope above transformed into a flash flood. The slide cites Shugar et al., *Science* 2021 for the detailed reconstruction.
+> Ten video frames (A–J) with times in IST (≈10:30 on 7 Feb 2021) from $t_0+14$ s to $t_0+57$ s: a dust and debris cloud rushes down the Ronti Gad valley and across the Tapovan dam: the rock–ice avalanche from the slope above transformed into a flash flood.
+>
+> The slide cites Shugar et al., *Science* 2021 for the detailed reconstruction.
 
 ![[pre_132.jpg|520]]
 
@@ -221,12 +242,16 @@ Landslides are fast, intermittent failures of steep slopes (slide 123: two road-
 ![[pre_133.jpg|520]]
 
 > [!example] 🖼 Reading the diagram: Slide 133: Massive debris flows and rock avalanches (A&A Figs 10.34, 10.36)
-> Examples of very large mass movements: an oblique aerial photo of a lobate rock-avalanche deposit spreading across a desert valley floor (bottom left), a grey-scale view of another long-runout deposit (top left), and Google-Earth views of glacier-covered terrain with debris sheets (right). They show how the runout of large landslides greatly exceeds the fall height.
+> Examples of very large mass movements: an oblique aerial photo of a lobate rock-avalanche deposit spreading across a desert valley floor (bottom left), a grey-scale view of another long-runout deposit (top left), and Google-Earth views of glacier-covered terrain with debris sheets (right).
+>
+> They show how the runout of large landslides greatly exceeds the fall height.
 
 ![[pre_134.jpg|520]]
 
 > [!example] 🖼 Reading the diagram: Slide 134: A giant prehistoric rock avalanche near Pokhara, Nepal
-> A map from a *Nature* paper on dated deposits of a huge prehistoric rock avalanche in the Pokhara valley (carbonate-rich Tethyan Himalaya above, High Himalayan gneisses and Lesser Himalayan metasediments below; symbols mark exposure-age, luminescence and radiocarbon samples; the deposits are mapped in yellow and green: breccia, conglomerate, terrace deposits). The orange note dates the event to about 1200 AD and speculates its size might have removed a summit from the list of 8000-m peaks (`[verify]` against the paper).
+> A map from a *Nature* paper on dated deposits of a huge prehistoric rock avalanche in the Pokhara valley (carbonate-rich Tethyan Himalaya above, High Himalayan gneisses and Lesser Himalayan metasediments below; symbols mark exposure-age, luminescence and radiocarbon samples; the deposits are mapped in yellow and green: breccia, conglomerate, terrace deposits).
+>
+> The orange note dates the event to about 1200 AD and speculates its size might have removed a summit from the list of 8000-m peaks (`[verify]` against the paper).
 
 ![[pre_135.jpg|520]]
 

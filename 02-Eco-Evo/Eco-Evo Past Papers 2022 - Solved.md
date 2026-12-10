@@ -36,7 +36,9 @@ tags: [subject/eco-evo, type/practice, taught, extra/beyond, src/exam-paper, sta
 > [!question] Q2 (1) · In a Leslie matrix, what do the zeros on the main diagonal mean (ignore [1,1])?
 
 > [!solution]- Solution ([[Leslie Matrix]])
-> No individual stays in the same age class from one step to the next: everyone either ages into the next class (sub-diagonal) or dies. In an **age**-classified model one time step = one age class. (A non-zero diagonal is possible only in a **stage** model, where individuals can remain in a stage: [[Lefkovitch Stage-Structured Matrix]].)
+> No individual stays in the same age class from one step to the next: everyone either ages into the next class (sub-diagonal) or dies.
+>
+> In an **age**-classified model one time step = one age class. (A non-zero diagonal is possible only in a **stage** model, where individuals can remain in a stage: [[Lefkovitch Stage-Structured Matrix]].)
 
 > [!question] Q3 (2) · If a prey trait helps individuals avoid detection by predators, can we assume it is a product of coevolution between the two?
 

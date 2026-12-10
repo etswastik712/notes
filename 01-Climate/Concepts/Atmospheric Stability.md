@@ -33,7 +33,9 @@ tags: [subject/climate, type/concept, taught, extra/book, src/suhas-pre, src/boo
 > [!intuition] Ball in a bowl, on a table, on a hill
 > Stable = bowl, neutral = table, unstable = hill. Mathematically the displacement obeys $\ddot z=-N^2z$: oscillation for $N^2>0$, exponential escape for $N^2<0$, the same as the linear stability of a fixed point ([[Fixed Points and Linear Stability]]).
 
-Stable layers carry internal gravity waves ([[Waves - Course Map]]); neutral layers are the convecting ones ([[Convection]], [[Convective Adjustment]]). Derivations and the numerical example in [[CL09 Radiative-Convective Equilibrium]]; ingredients: [[Adiabatic Process and Potential Temperature]], [[Dry Adiabatic Lapse Rate]], [[Lapse Rate]].
+Stable layers carry internal gravity waves ([[Waves - Course Map]]); neutral layers are the convecting ones ([[Convection]], [[Convective Adjustment]]).
+
+Derivations and the numerical example in [[CL09 Radiative-Convective Equilibrium]]; ingredients: [[Adiabatic Process and Potential Temperature]], [[Dry Adiabatic Lapse Rate]], [[Lapse Rate]].
 
 ## Linked from
 ```dataview

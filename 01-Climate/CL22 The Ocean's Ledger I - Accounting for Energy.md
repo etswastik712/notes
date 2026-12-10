@@ -38,7 +38,9 @@ tags: [subject/climate, type/chapter, taught, extra/beyond, src/joy, status/draf
 > - do the **Gulf Stream sum** and state the "mass × contrast" rule for heat transport.
 
 > [!intuition] The one-sentence story
-> Climate science is **bookkeeping**: every place gains or loses energy (and momentum, mass, salt, carbon) and the winds and currents are how the books are kept balanced. The tropics gain about **+72 W m⁻²** and the poles lose about **−126 W m⁻²**; without transport the tropics would warm by ~1,100 K in 20 years, so ~**5.8 PW** must be carried poleward, by the air mostly, by the ocean near the equator.
+> Climate science is **bookkeeping**: every place gains or loses energy (and momentum, mass, salt, carbon) and the winds and currents are how the books are kept balanced.
+>
+> The tropics gain about **+72 W m⁻²** and the poles lose about **−126 W m⁻²**; without transport the tropics would warm by ~1,100 K in 20 years, so ~**5.8 PW** must be carried poleward, by the air mostly, by the ocean near the equator.
 
 ![[fig_cl22_energy_ledger.png]]
 *A: zonal-mean absorbed sunlight (ASR), outgoing longwave (OLR) and net radiation, CERES EBAF Ed4.2.1, 2010–2024 annual mean. B: northward transport implied by the net curve, with and without the +1.26 W m⁻² global imbalance. Numbers: `scripts/joy_ceres_numbers.py`; figure: `scripts/fig_cl22.py`.*
@@ -55,7 +57,9 @@ Argha's module was energy balance, Suhas's was air in motion; Joy's thesis is th
 | Mass and salt | 3 |
 | Carbon (and N, P, Fe, Ca, which life in the ocean needs) | 4 |
 
-For each ledger three **hats**: **accountant** (which budget, what goes in and out?), **data scientist** (what does it look like in the data?), **physicist or biologist** (why does it look like that?). Later chapters label sections with the hat being worn: CL23 (planned) for the heat capacity, CL24 momentum, CL25 salt, CL26 mass.
+For each ledger three **hats**: **accountant** (which budget, what goes in and out?), **data scientist** (what does it look like in the data?), **physicist or biologist** (why does it look like that?).
+
+Later chapters label sections with the hat being worn: CL23 (planned) for the heat capacity, CL24 momentum, CL25 salt, CL26 mass.
 
 ## 2. A planet as one dot, and why one dot is not enough
 <span class="scope-taught">taught</span> *O1 handout §2–3*
@@ -81,7 +85,9 @@ CERES (EBAF Ed4.2.1, 2° grid, **2010–2024 annual mean**; recomputed from the 
 | West-Pacific warm pool (1°N, 151°E) | net **+85** (ASR 315, OLR 230, albedo 0.24): dark ocean, cold cloud tops |
 
 > [!derivation] Derivation · Earth's map: no place is in balance
-> **1.** **Why the curves cross.** Sunlight arrives almost head-on in the tropics and glances off the poles, so ASR varies a lot with latitude; OLR depends on the temperature of whatever emits it (σT⁴), and emitting temperatures vary much less: partly because the transport this chapter is about already warms the poles and cools the tropics, and partly because the humid tropics radiate from high, cold cloud tops and vapour layers. The Sahara loses energy *despite* being hot and sunny: its bright sand reflects a third of the sunlight, and its dry, cloudless air lets the hot surface radiate straight to space (Practice 5).
+> **1.** **Why the curves cross.** Sunlight arrives almost head-on in the tropics and glances off the poles, so ASR varies a lot with latitude; OLR depends on the temperature of whatever emits it (σT⁴), and emitting temperatures vary much less: partly because the transport this chapter is about already warms the poles and cools the tropics, and partly because the humid tropics radiate from high, cold cloud tops and vapour layers.
+>
+> The Sahara loses energy *despite* being hot and sunny: its bright sand reflects a third of the sunlight, and its dry, cloudless air lets the hot surface radiate straight to space (Practice 5).
 >
 > **2.** **The accounting thought experiment (Joy O1).** Put the tropical gain (+72 W m⁻²) into the top 10 m of ocean and carry nothing away: in 20 years ΔT = 72 × 20 × 3.156×10⁷ / (4.2×10⁶ × 10) ≈ **1,080 K** (🔵 recomputed; Joy: "about 1,100 K").
 >
@@ -119,12 +125,16 @@ CERES (EBAF Ed4.2.1, 2° grid, **2010–2024 annual mean**; recomputed from the 
 ## 6. Who absorbs the sunlight
 <span class="scope-taught">taught</span> *O1 handout §8; Week 2 deck, frame 1*
 
-Of ≈ **242 W m⁻²** absorbed, ≈ **78** (a third) is absorbed **in the atmosphere** and ≈ **164** at the surface. The ocean covers 72 % of the surface but takes ≈ **77 %** of the surface's share: ≈ **126 W m⁻²** global-mean equivalent (🔵 0.77 × 164 = 126; 126/242 = 52 %), "about half of all the sunlight Earth absorbs" (slide: ✓ CERES EBAF).
+Of ≈ **242 W m⁻²** absorbed, ≈ **78** (a third) is absorbed **in the atmosphere** and ≈ **164** at the surface.
+
+The ocean covers 72 % of the surface but takes ≈ **77 %** of the surface's share: ≈ **126 W m⁻²** global-mean equivalent (🔵 0.77 × 164 = 126; 126/242 = 52 %), "about half of all the sunlight Earth absorbs" (slide: ✓ CERES EBAF).
 
 ## 7. The ocean's surface budget, and why the air stays humid
 <span class="scope-taught">taught</span> *O2 handout §3; Week 2 deck frames 5–10*
 
-Sunlight comes in; the sea loses energy as **infrared**, **conduction** (sensible heat, small) and **evaporation** (latent heat, the biggest). For the tropical ocean the handout quotes Hartmann §10.6 (p. 315): ≈ 200 W m⁻² in, 120 evaporation, 50 net infrared, 10 conduction, ≈ 20 carried off by currents. (The Hartmann pages are on the O2 list but **not read here**; the numbers are as given in Joy's handout.) The slides' latitude strips (tropical-ocean zonal means: ≈ 222 W m⁻² sunlight, ≈ 48 net infrared, ≈ 145 evaporation + conduction as the residual, net ≈ +29) add that the terms go roughly as **wind × difference**, so every gust, dry spell or cloud is a **kick F′(t)** to the surface budget: *weather is a fluctuating push* (used in CL23).
+Sunlight comes in; the sea loses energy as **infrared**, **conduction** (sensible heat, small) and **evaporation** (latent heat, the biggest).
+
+For the tropical ocean the handout quotes Hartmann §10.6 (p. 315): ≈ 200 W m⁻² in, 120 evaporation, 50 net infrared, 10 conduction, ≈ 20 carried off by currents. (The Hartmann pages are on the O2 list but **not read here**; the numbers are as given in Joy's handout.) The slides' latitude strips (tropical-ocean zonal means: ≈ 222 W m⁻² sunlight, ≈ 48 net infrared, ≈ 145 evaporation + conduction as the residual, net ≈ +29) add that the terms go roughly as **wind × difference**, so every gust, dry spell or cloud is a **kick F′(t)** to the surface budget: *weather is a fluctuating push* (used in CL23).
 
 > [!example] Why relative humidity over the ocean is ≈ 80 % (Joy's "promised" argument, O2 handout §3)
 > Bulk formula: $LE\approx\rho\,L\,C\,U\,q^*(T_s)\,(1-\mathrm{RH})$. With ρ = 1.2 kg m⁻³, L = 2.5×10⁶ J kg⁻¹, C = 1.2×10⁻³, U = 7 m s⁻¹, q* = 0.022 kg kg⁻¹ (27 °C): the prefactor is **554 W m⁻²** (🔵 recomputed), so $LE\approx 550\,(1-\mathrm{RH})$ W m⁻².
@@ -139,7 +149,9 @@ Sunlight comes in; the sea loses energy as **infrared**, **conduction** (sensibl
 ## 8. Who carries the heat: mass × contrast
 <span class="scope-taught">taught</span> *Week 2 deck frames 46–50; O3 handout §7*
 
-Across 35°N the total of ≈ **5.8 PW** is shared: the **atmosphere** dominates poleward of ≈ 30°, the **ocean** matters most in the deep tropics, where the total is small and the ocean carries as much as or more than the air. Observational estimates put the ocean's share near **2 PW** around 20°N (Joy cites Stewart Fig. 5.11 and Trenberth and Caron 2001; the slide notes the reanalysis's own surface fluxes imply only ≈ **1.2 PW** at 14°N: the lines of evidence disagree, and Joy says so).
+Across 35°N the total of ≈ **5.8 PW** is shared: the **atmosphere** dominates poleward of ≈ 30°, the **ocean** matters most in the deep tropics, where the total is small and the ocean carries as much as or more than the air.
+
+Observational estimates put the ocean's share near **2 PW** around 20°N (Joy cites Stewart Fig. 5.11 and Trenberth and Caron 2001; the slide notes the reanalysis's own surface fluxes imply only ≈ **1.2 PW** at 14°N: the lines of evidence disagree, and Joy says so).
 
 **The accountant's rule: transport = mass moved × energy contrast** (Czaja and Marshall 2006; the paper was not read). Air moves far more mass; water carries far more heat per kilogram per degree.
 
@@ -183,7 +195,13 @@ Across 35°N the total of ≈ **5.8 PW** is shared: the **atmosphere** dominates
 <span class="scope-extra-beyond">extra · beyond</span> *Revision booklet pp. 4–6 · regional heat and carbon comparison*
 
 > [!extra-beyond]+ 🔵 Extra (beyond): connect the regional heat and carbon ledgers
-> The radiative contrast creates temperature and pressure gradients that can drive fluid motion. The relevant local energy tendency depends on the convergence of transport as well as the local radiation. A cold eastern boundary can gain surface heat while nearby waters export it in the circulation. Cold upwelled water can also bring dissolved inorganic carbon and nutrients to the surface, so a site gaining heat can release natural CO₂ while supporting biological carbon export. The strength of each depends on local mixing and biology.
+> The radiative contrast creates temperature and pressure gradients that can drive fluid motion. The relevant local energy tendency depends on the convergence of transport as well as the local radiation.
+>
+> A cold eastern boundary can gain surface heat while nearby waters export it in the circulation.
+>
+> Cold upwelled water can also bring dissolved inorganic carbon and nutrients to the surface, so a site gaining heat can release natural CO₂ while supporting biological carbon export.
+>
+> The strength of each depends on local mixing and biology.
 > [[earth-and-climate/climate/lecture-notes-slides/EC2113 Module 3 Revision Booklet - The Ocean's Ledger.pdf#page=4|revision booklet pp. 4–6]]
 
 ## Provenance

@@ -75,7 +75,9 @@ a straight line of $\log N_j$ against $j$; $R_b$ is "commonly about 3 or 4" (A&A
 > |---|---|---|---|---|---|---|---|
 > | $N_j$ | 4096 | 1026 | 257 | 63 | 15.8 | 4.1 | 1.2 |
 >
-> The ratios are $3.99,\ 4.00,\ 4.07,\ 4.00,\ 3.84$ and the least-squares slope of $\log_{10}N_j$ against $j$ is $-0.601$, i.e. $R_b=3.99$ (figure A). **Horton's "law" is what randomness gives**: real networks have $R_b$ between 3 and 5 because their branching is close to random. (The same accident of counting underlies many scaling laws; compare Hack's law, [[LS16 Fluvial Landscapes]]. See [[Random Walk]] and [[Counting Principles]] for the combinatorics.)
+> The ratios are $3.99,\ 4.00,\ 4.07,\ 4.00,\ 3.84$ and the least-squares slope of $\log_{10}N_j$ against $j$ is $-0.601$, i.e. $R_b=3.99$ (figure A).
+>
+> **Horton's "law" is what randomness gives**: real networks have $R_b$ between 3 and 5 because their branching is close to random. (The same accident of counting underlies many scaling laws; compare Hack's law, [[LS16 Fluvial Landscapes]]. See [[Random Walk]] and [[Counting Principles]] for the combinatorics.)
 
 The regular branching has led some to call networks *fractal*, because they look the same at every magnification (A&A Fig. 11.2); but A&A stress that the self-similarity **stops at the channel heads**: above each first-order stream there is only a slightly concave bowl, a *zero-order basin* (§8, §9).
 
@@ -140,10 +142,14 @@ $$h=\frac{2\gamma\cos\vartheta}{\rho gr}\ \ (\gamma=0.072\ \text{N/m},\ \varthet
 - The fringe height is the suction head of the *largest* pores that stay filled, so $h\approx2\gamma/\rho g\,r_{max}$: 0.3 m in coarse sand ($r=50$ µm), 3 m in silt (5 µm), 30 m in clay (0.5 µm).
 
 ### 3.4 Darcy's law and permeability
-**Darcy's law** (A&A Box 11.1): the discharge through porous medium of area $A$ along a head gradient $dh/dl$ is $Q=-KA\,dh/dl$, with $K$ the **hydraulic conductivity** (m/s), $K=k\rho g/\mu$, and $k$ (m²) the *intrinsic permeability*, a property of the medium alone. $K$ spans **13 orders of magnitude**: up to $\sim1$ m/s in gravel to $10^{-13}$ m/s in unfractured shale and granite (A&A Table 11.1).
+**Darcy's law** (A&A Box 11.1): the discharge through porous medium of area $A$ along a head gradient $dh/dl$ is $Q=-KA\,dh/dl$, with $K$ the **hydraulic conductivity** (m/s), $K=k\rho g/\mu$, and $k$ (m²) the *intrinsic permeability*, a property of the medium alone.
+
+$K$ spans **13 orders of magnitude**: up to $\sim1$ m/s in gravel to $10^{-13}$ m/s in unfractured shale and granite (A&A Table 11.1).
 
 > [!derivation] Derivation · 🟡 Extra · book + 🔵 verified: $k=\phi d^2/96$ for a lattice of pipes (A&A Box 11.3)
-> **1.** Model the medium as three orthogonal sets of straight tubes of diameter $d$ on a cubic lattice of spacing $D$ (the grain or block size). *One tube* in laminar flow (Poiseuille, radius $R=d/2$) carries $Q_1=\pi R^4\,\Delta p/(8\mu\ell)=\pi d^4\,\Delta p/(128\mu\ell)$ for a pressure gradient $\Delta p/\ell$: the **fourth-power law** (doubling $d$ gives 16 times the flow).
+> **1.** Model the medium as three orthogonal sets of straight tubes of diameter $d$ on a cubic lattice of spacing $D$ (the grain or block size).
+>
+> *One tube* in laminar flow (Poiseuille, radius $R=d/2$) carries $Q_1=\pi R^4\,\Delta p/(8\mu\ell)=\pi d^4\,\Delta p/(128\mu\ell)$ for a pressure gradient $\Delta p/\ell$: the **fourth-power law** (doubling $d$ gives 16 times the flow).
 >
 > **2.** The flow-aligned tube serves a cross-section $D^2$, so the Darcy velocity is $q=Q_1/D^2$ and by definition $q=(k/\mu)\Delta p/\ell$:
 >
@@ -152,7 +158,9 @@ $$h=\frac{2\gamma\cos\vartheta}{\rho gr}\ \ (\gamma=0.072\ \text{N/m},\ \varthet
 > (The 1/96 is for this geometry; real media add a tortuosity factor, hence A&A's $k=C\phi d^2$.) I checked it numerically (Poiseuille flow in a 100 µm tube on a 300 µm grid: $k=2.727\times10^{-11}$ m² from both routes). **Hydraulic conductivity therefore combines the fluid ($\rho g/\mu$) and the medium ($\phi d^2$).** Taking $d=0.41D$ (so that $\phi=0.4$): coarse sand ($D=1$ mm) $K=6\times10^{-3}$ m/s, medium sand (0.3 mm) $6\times10^{-4}$ m/s, silt (20 µm) $3.5\times10^{-6}$ m/s, within the measured ranges (the silt at the upper end).
 
 ### 3.5 The Richards equation (stated)
-Continuity of moisture, $\partial_t\theta=-\partial_zq_z$, with the unsaturated Darcy flux $q_z=-K(\theta)\,\partial_z[\psi(\theta)-z]$ (depth $z$ downward) gives **Richards' equation** (1931; A&A Box 11.2), a strongly nonlinear diffusion-type equation because $K$ and $\psi$ both depend on $\theta$. It is too costly for most landscape work and is replaced by the **Green–Ampt** model of the next section, which keeps the one essential feature: a sharp wetting front moving down.
+Continuity of moisture, $\partial_t\theta=-\partial_zq_z$, with the unsaturated Darcy flux $q_z=-K(\theta)\,\partial_z[\psi(\theta)-z]$ (depth $z$ downward) gives **Richards' equation** (1931; A&A Box 11.2), a strongly nonlinear diffusion-type equation because $K$ and $\psi$ both depend on $\theta$.
+
+It is too costly for most landscape work and is replaced by the **Green–Ampt** model of the next section, which keeps the one essential feature: a sharp wetting front moving down.
 
 ## 4. Infiltration
 > [!definition] Definition
@@ -161,7 +169,9 @@ Continuity of moisture, $\partial_t\theta=-\partial_zq_z$, with the unsaturated 
 > - Infiltration capacity **declines during a storm** (fine grains plug macropores, clays swell and close cracks, the soil saturates), reaching the saturated conductivity $K_s$ (A&A Fig. 11.7).
 
 > [!derivation] Derivation · 🟡 Extra · book + 🔵 solved: the Green–Ampt model
-> **1.** Assume a sharp **wetting front** at depth $F/\Delta\theta$ ($F$ the cumulative infiltration per unit area, $\Delta\theta$ the moisture deficit it fills), with soil saturated above and dry below, and a suction head $\psi_f$ at the front. Darcy's law across the wetted layer, with a head drop $\psi_f+F/\Delta\theta$ over the thickness $F/\Delta\theta$, gives the infiltration rate
+> **1.** Assume a sharp **wetting front** at depth $F/\Delta\theta$ ($F$ the cumulative infiltration per unit area, $\Delta\theta$ the moisture deficit it fills), with soil saturated above and dry below, and a suction head $\psi_f$ at the front.
+>
+> Darcy's law across the wetted layer, with a head drop $\psi_f+F/\Delta\theta$ over the thickness $F/\Delta\theta$, gives the infiltration rate
 >
 > $$
 > \begin{aligned}
@@ -191,7 +201,9 @@ Continuity of moisture, $\partial_t\theta=-\partial_zq_z$, with the unsaturated 
 - At Wilder Creek (California, winter 1997–98) early storms produced a runoff coefficient of about 7 % and later storms of the same size far more (A&A Fig. 11.8): the same rain gives a different river depending on what fell before it.
 
 ## 5. Groundwater
-Subsurface flow is slow, so groundwater **delays and smooths** inputs (it supports the *baseflow* of rivers long after rain) and has a long memory; it also triggers landslides by raising pore pressure (the lag between rain and slide, [[LS13 Landslides]]). Terms: the **vadose** (unsaturated) zone, the **phreatic** (saturated) zone, and the **water table** between them.
+Subsurface flow is slow, so groundwater **delays and smooths** inputs (it supports the *baseflow* of rivers long after rain) and has a long memory; it also triggers landslides by raising pore pressure (the lag between rain and slide, [[LS13 Landslides]]).
+
+Terms: the **vadose** (unsaturated) zone, the **phreatic** (saturated) zone, and the **water table** between them.
 
 ### 5.1 The evolution equation of the water table
 Take a vertical column of cross-section $dx\,dy$ with the water table at height $H$ above an impermeable base. Conservation of water (A&A eq. 11.12; the term for reactions that make or consume water is dropped):
@@ -203,7 +215,9 @@ $$S_y\frac{\partial H}{\partial t}=-\frac{\partial q_x}{\partial x}-\frac{\parti
 - Steady, one-dimensional, uniform recharge $I_0$: $dq_x/dx=I_0$, so **the groundwater discharge grows linearly with distance from the divide**, $q_x=I_0x$, exactly like regolith on a hillslope and overland flow in §6.
 
 ### 5.2 The Dupuit solution
-Close the equation with Darcy's law: for an unconfined aquifer the head gradient equals the table slope and the flux is $q_x=-KH\,dH/dx$ (the product $KH$ is the **transmissivity**). **Dupuit's approximation** (flow nearly horizontal because the interfluve is much longer than the water table is high) then gives, with $d(H^2)/dx=2H\,dH/dx$,
+Close the equation with Darcy's law: for an unconfined aquifer the head gradient equals the table slope and the flux is $q_x=-KH\,dH/dx$ (the product $KH$ is the **transmissivity**).
+
+**Dupuit's approximation** (flow nearly horizontal because the interfluve is much longer than the water table is high) then gives, with $d(H^2)/dx=2H\,dH/dx$,
 
 $$
 \begin{aligned}
@@ -246,10 +260,14 @@ How does rain reach the channel? Freeze (1974) and Dunne's field work distinguis
 | **Subsurface storm flow** (SSSF): flow through conductive soil layers, perched on a less conductive one | forests, permeable soils | $\sim10^{-4}$ m/s | sluggish: low peak, long lag |
 | groundwater baseflow | always | $\sim10^{-7}$ m/s | the slow tail |
 
-Dunne and Black (1970), on forested Vermont hillslopes where rain never exceeds infiltration capacity, found SOF, and with Hewlett and Hibbert the **variable source area**: the saturated, runoff-producing fraction of the basin *expands* as a storm proceeds and a season advances, hugging the channel network (A&A Fig. 11.13), so the **lag to peak** shortens as the basin wets up. This is the mechanism behind the "memory" of §4.
+Dunne and Black (1970), on forested Vermont hillslopes where rain never exceeds infiltration capacity, found SOF, and with Hewlett and Hibbert the **variable source area**: the saturated, runoff-producing fraction of the basin *expands* as a storm proceeds and a season advances, hugging the channel network (A&A Fig. 11.13), so the **lag to peak** shortens as the basin wets up.
+
+This is the mechanism behind the "memory" of §4.
 
 > [!example] 🧮 Why the mechanism sets the lag (numbers)
-> Over a 100 m hillslope, travel time at **0.05 m/s** (overland flow) is $2000$ s $=0.6$ h; through a soil with $K=10^{-4}$ m/s, gradient 0.3 and $n=0.4$ (SSSF, speed $7.5\times10^{-5}$ m/s) it is $1.3\times10^{6}$ s $=15$ d; through groundwater ($K=10^{-5}$ m/s, gradient 0.05, $n=0.3$, $1.7\times10^{-6}$ m/s) $6\times10^{7}$ s $=694$ d, nearly two years. **The speed ratio overland : subsurface is $\sim700:1$.** A landscape that promotes overland flow (pavement, bare soil, short hillslopes) therefore has a hydrograph that is both higher and earlier (figure LS25.1C).
+> Over a 100 m hillslope, travel time at **0.05 m/s** (overland flow) is $2000$ s $=0.6$ h; through a soil with $K=10^{-4}$ m/s, gradient 0.3 and $n=0.4$ (SSSF, speed $7.5\times10^{-5}$ m/s) it is $1.3\times10^{6}$ s $=15$ d; through groundwater ($K=10^{-5}$ m/s, gradient 0.05, $n=0.3$, $1.7\times10^{-6}$ m/s) $6\times10^{7}$ s $=694$ d, nearly two years.
+>
+> **The speed ratio overland : subsurface is $\sim700:1$.** A landscape that promotes overland flow (pavement, bare soil, short hillslopes) therefore has a hydrograph that is both higher and earlier (figure LS25.1C).
 
 **What controls each term.** Rainfall intensity (climate); infiltration capacity (soil *texture*: pore size and connectedness, not total porosity; soil *structure*: aggregation promoted by organics, cation bridges, thin water films, which opens cracks; and vegetation); evapotranspiration (temperature, humidity, wind, plant architecture, leaf albedo, rooting depth); storage (§3).
 
@@ -271,7 +289,16 @@ $$h(x)=\Big[(R-I)\,x\sqrt{\frac f{8gS}}\Big]^{2/3}\propto x^{2/3},\qquad\tau_b=\
 Horton (1945) argued that on bare arid slopes sediment moves only where $\tau_b$ exceeds the threshold $\tau_c$ (LS24); the stress rises with $x$, so there is a **belt of no erosion** of width $X_c$ below each divide, and rills begin below it.
 
 > [!derivation] Derivation · 🔵 Extra · beyond (verified): a closed form for $X_c$
-> **1.** Set $\tau_b=\tau_c$: $h_c=\tau_c/(\rho gS)$ and, from Darcy–Weisbach, $U_c=\sqrt{8gh_cS/f}=\sqrt{8\tau_c/(\rho f)}$, **independent of the slope**.
+> **1.** Set $\tau_b=\tau_c$: $h_c=\tau_c/(\rho gS)$ and, from Darcy–Weisbach,
+>
+> $$
+> \begin{aligned}
+> U_c&=\sqrt{8gh_cS/f}\\
+> &=\sqrt{8\tau_c/(\rho f)}
+> \end{aligned},
+> $$
+>
+> **independent of the slope**.
 >
 > **2.** Then $q_c=h_cU_c=(R-I)X_c$ gives
 >
@@ -282,7 +309,9 @@ Horton (1945) argued that on bare arid slopes sediment moves only where $\tau_b$
 > - **Drainage density follows**: $D_d\sim1/2X_c$ is large for wet or steep or bare terrain (figure B).
 
 ### 7.3 Why the theory is now thought incomplete
-The runaway argument (a perturbation in thickness focuses flow and cuts a rill; Smith and Bretherton 1972) is formal, but A&A list (pp.371–372) objections that "now have so many holes in it": (i) as a rill forms, the nose between rills loses its sheetflow cover, is hit by raindrops and **diffuses sideways into the rill**, delaying rill heads *downslope* of $X_c$; (ii) arid vegetation grows on **mounds of high conductivity** that suck up the sheetflow; (iii) Dunne (1991) on 1 km smooth convex Kenyan hillslopes could not find Horton overland flow in the field, and rainsplash (millimetre scale) cannot smooth a slope hundreds of metres long unless it acts over millions of years. Sheetwash survives as the end-member for bare badlands (and parking lots).
+The runaway argument (a perturbation in thickness focuses flow and cuts a rill; Smith and Bretherton 1972) is formal, but A&A list (pp.371–372) objections that "now have so many holes in it": (i) as a rill forms, the nose between rills loses its sheetflow cover, is hit by raindrops and **diffuses sideways into the rill**, delaying rill heads *downslope* of $X_c$; (ii) arid vegetation grows on **mounds of high conductivity** that suck up the sheetflow; (iii) Dunne (1991) on 1 km smooth convex Kenyan hillslopes could not find Horton overland flow in the field, and rainsplash (millimetre scale) cannot smooth a slope hundreds of metres long unless it acts over millions of years.
+
+Sheetwash survives as the end-member for bare badlands (and parking lots).
 
 ## 8. Where channels begin
 ### 8.1 Saturation and the topographic index
@@ -359,7 +388,9 @@ The CB-1 experiment (Anderson et al. 1997; Montgomery et al. 1997; Torres et al.
 
 ## Map of this chapter
 > [!connection] How LS25 connects
-> **Earlier:** [[LS12 Hillslope Transport and the Diffusion Equation]] (rainsplash, regolith flux $\propto x$), [[LS13 Landslides]] (pore pressure), [[LS11 Weathering and Regolith]] (solutes), [[LS03 Digital Elevation Models and Terrain Analysis]] (contributing area, $a/S$), [[LS16 Fluvial Landscapes]], [[LS21 River Hydraulics and Hydraulic Geometry]] (Darcy–Weisbach, $\tau_b$), [[LS22 Floods Planform and River Profiles]] (hydrographs, flood frequency), [[LS23 Bedrock Channels and River Incision]] (channel heads and knickpoints), [[LS24 Sediment Transport Mechanics]] (the threshold $\tau_c$). **Next:** [[LS26 Sea Level and Ocean Waves]].
+> **Earlier:** [[LS12 Hillslope Transport and the Diffusion Equation]] (rainsplash, regolith flux $\propto x$), [[LS13 Landslides]] (pore pressure), [[LS11 Weathering and Regolith]] (solutes), [[LS03 Digital Elevation Models and Terrain Analysis]] (contributing area, $a/S$), [[LS16 Fluvial Landscapes]], [[LS21 River Hydraulics and Hydraulic Geometry]] (Darcy–Weisbach, $\tau_b$), [[LS22 Floods Planform and River Profiles]] (hydrographs, flood frequency), [[LS23 Bedrock Channels and River Incision]] (channel heads and knickpoints), [[LS24 Sediment Transport Mechanics]] (the threshold $\tau_c$).
+>
+> **Next:** [[LS26 Sea Level and Ocean Waves]].
 > **Across subjects:** [[THX1 Diffusion Random Walks and the Heat Equation]] and [[Diffusion Equation]] (the water table diffuses), [[Random Walk]], [[Counting Principles]] and [[Binomial Distribution]] (random branching trees), [[Fick's and Fourier's Laws]] (Darcy's law is the same flux–gradient law), [[Dimensional Analysis]], [[Climate - Course Map]] (precipitation, evaporation, [[Orographic Precipitation]]), [[Ecology and Evolution - Course Map]] (soil moisture, plant water).
 > **Concept notes:** [[Drainage Density and Horton's Laws]] · [[Water Balance]] · [[Soil Water Retention]] · [[Darcy's Law and Hydraulic Conductivity]] · [[Green-Ampt Infiltration]] · [[Dupuit Water Table]] · [[Overland Flow and Runoff Mechanisms]] · [[Channel Head]].
 

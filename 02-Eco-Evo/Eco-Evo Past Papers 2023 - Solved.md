@@ -61,7 +61,9 @@ tags: [subject/eco-evo, type/practice, taught, extra/beyond, src/exam-paper, sta
 > [!question] Q6 (2) · Two beetle populations of one species, one from Central African rainforest, one from Canadian fields, which show the *reverse* temperature-size rule. How do you tell them apart?
 
 > [!solution]- Solution ([[EE02 Structured Population Models]] temperature reading)
-> The **temperature-size rule**: ectotherms reared colder reach a larger final size. In the **reverse** rule, size *increases* with temperature, so **the larger beetles are the African (warm) population and the smaller ones the Canadian**. (Rear both at a common temperature to confirm the difference is genetic; tolerance of freezing or chilling would also separate them.)
+> The **temperature-size rule**: ectotherms reared colder reach a larger final size.
+>
+> In the **reverse** rule, size *increases* with temperature, so **the larger beetles are the African (warm) population and the smaller ones the Canadian**. (Rear both at a common temperature to confirm the difference is genetic; tolerance of freezing or chilling would also separate them.)
 
 > [!question] Q7 (2) · *E. coli*: 377 million/ml at 10:00, 415 million/ml at 10:08, density-independent growth. When does it reach 1660 million/ml?
 
@@ -92,7 +94,9 @@ tags: [subject/eco-evo, type/practice, taught, extra/beyond, src/exam-paper, sta
 > [!question] Q10 (3) · Species X (model) and Y (Batesian mimic) share no resources. A virus makes X decline drastically. Effect on Y?
 
 > [!solution]- Solution ([[Mimicry]])
-> **Y declines.** Batesian protection is **negatively frequency-dependent**: it works because predators that sample the pattern usually get the distasteful model. With few models, predators meet mostly palatable mimics, learn (or never learn to avoid) the pattern, and eat Y. Y loses its protection even though it does not compete with X.
+> **Y declines.** Batesian protection is **negatively frequency-dependent**: it works because predators that sample the pattern usually get the distasteful model.
+>
+> With few models, predators meet mostly palatable mimics, learn (or never learn to avoid) the pattern, and eat Y. Y loses its protection even though it does not compete with X.
 
 > [!question] Q11 (3) · How does integerisation kill deterministic chaos in simple models, and why does it not rule out complex dynamics?
 

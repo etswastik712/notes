@@ -27,7 +27,11 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 - Doubling time $t_d=\ln2/r=\ln2/\ln\lambda$. For small rates $r\approx\lambda-1$.
 
 > [!example] The practice sums (answers)
-> Humans: doubling in 50 years gives $r=\ln2/50=0.0139$ and $5.4\times10^9e^{0.0139\times7}=5.95\times10^{9}$ after 7 years. A plant growing 12 % a year: $r=\ln1.12=0.113$, $t_d=6.1$ years. Beetles with 400 births and 150 deaths in 3,000 a month: $r=0.0833$, $N_6=3000e^{0.5}=4{,}946$ (discrete: $3000\times1.0833^6=4{,}849$; $\ln1.0833=0.0800$). Algae 100,000 to 500,000 in 10 days: $r=\ln5/10=0.161$ per day and 2.5 million ten days later.
+> Humans: doubling in 50 years gives $r=\ln2/50=0.0139$ and $5.4\times10^9e^{0.0139\times7}=5.95\times10^{9}$ after 7 years. A plant growing 12 % a year: $r=\ln1.12=0.113$, $t_d=6.1$ years.
+>
+> Beetles with 400 births and 150 deaths in 3,000 a month: $r=0.0833$, $N_6=3000e^{0.5}=4{,}946$ (discrete: $3000\times1.0833^6=4{,}849$; $\ln1.0833=0.0800$).
+>
+> Algae 100,000 to 500,000 in 10 days: $r=\ln5/10=0.161$ per day and 2.5 million ten days later.
 > **Molles' infection example.** One case infecting 3 a day: day $k$ has $3^k$ new cases and the total after day 7 is $\sum_{k=0}^{6}3^k=(3^7-1)/2=1{,}093$ (729 new cases on the last day): the same arithmetic as growth at $\lambda=3$.
 
 > [!pitfall] "No limit" cannot last

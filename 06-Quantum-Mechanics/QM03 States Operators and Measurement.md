@@ -220,7 +220,9 @@ $$X=\begin{pmatrix}0&1\\1&0\end{pmatrix},\quad Y=\begin{pmatrix}0&-i\\i&0\end{pm
 
 The commutators (checked symbolically): $[X,Y]=2iZ$, $[Y,Z]=2iX$, $[Z,X]=2iY$.
 
-**The same state in different bases.** $|{+z}\rangle=\frac1{\sqrt2}(|{+x}\rangle+|{-x}\rangle)=\frac1{\sqrt2}(|{+y}\rangle+|{-y}\rangle)$: an eigenstate of $Z$ is an equal superposition of eigenstates of $X$ and $Y$. For $|\psi\rangle=\tfrac{\sqrt3}2|{+z}\rangle+\tfrac12|{-z}\rangle$, $Z$ gives $+1$ with probability $\tfrac34$ and $-1$ with $\tfrac14$.
+**The same state in different bases.** $|{+z}\rangle=\frac1{\sqrt2}(|{+x}\rangle+|{-x}\rangle)=\frac1{\sqrt2}(|{+y}\rangle+|{-y}\rangle)$: an eigenstate of $Z$ is an equal superposition of eigenstates of $X$ and $Y$.
+
+For $|\psi\rangle=\tfrac{\sqrt3}2|{+z}\rangle+\tfrac12|{-z}\rangle$, $Z$ gives $+1$ with probability $\tfrac34$ and $-1$ with $\tfrac14$.
 
 ![[fig_qm03_measurement.png]]
 *Figure QM3.2. A: spread and mean of $p$ for $a\psi_n+b\psi_{-n}$ on the ring. B: the state $(\sqrt3/2,\,1/2)$ measured in the $Z$, $X$, $Y$ bases: the same state gives different statistics. C: for $\cos\frac\theta2|{+z}\rangle+\sin\frac\theta2|{-z}\rangle$ the product $\Delta X\,\Delta Y$ equals its lower bound $|\langle Z\rangle|$ at every $\theta$, while $\Delta Z\,\Delta X$ has bound $|\langle Y\rangle|=0$.*
@@ -233,7 +235,9 @@ The commutators (checked symbolically): $[X,Y]=2iZ$, $[Y,Z]=2iX$, $[Z,X]=2iY$.
 - **Expectation and uncertainty.** $\langle A\rangle=\langle\psi|A|\psi\rangle=|c_1|^2a_1+|c_2|^2a_2$. In $|{+x}\rangle$: $\langle X\rangle=1$, $\Delta X=0$.
 - In $|{+z}\rangle$: $\langle X\rangle=0$, $\Delta X=1$ (each measurement gives $\pm1$). In $\tfrac{\sqrt3}2|{+z}\rangle+\tfrac12|{-z}\rangle$: $\langle Z\rangle=\tfrac12$ and $\Delta Z=\tfrac{\sqrt3}2$.
 
-**The uncertainty bound in two dimensions.** In $|{+z}\rangle$: $\langle Z\rangle=1$, $\Delta X=\Delta Y=1$, so $\Delta X\,\Delta Y=1=\frac12|\langle[X,Y]\rangle|=\frac12|2i\langle Z\rangle|$: this state **saturates** the bound. For $\Psi=(\tfrac{\sqrt3}2,\tfrac12)$ one finds $\Delta Z\,\Delta X=\tfrac{\sqrt3}4=0.433$, above the bound $|\langle Y\rangle|=0$: allowed, not saturated.
+**The uncertainty bound in two dimensions.** In $|{+z}\rangle$: $\langle Z\rangle=1$, $\Delta X=\Delta Y=1$, so $\Delta X\,\Delta Y=1=\frac12|\langle[X,Y]\rangle|=\frac12|2i\langle Z\rangle|$: this state **saturates** the bound.
+
+For $\Psi=(\tfrac{\sqrt3}2,\tfrac12)$ one finds $\Delta Z\,\Delta X=\tfrac{\sqrt3}4=0.433$, above the bound $|\langle Y\rangle|=0$: allowed, not saturated.
 
 > [!key] A dictionary between two dimensions and wave mechanics
 > | idea | 2-D system | wave mechanics |
@@ -275,7 +279,13 @@ The TDSE is $i\hbar\,\partial_t\Psi=\hat H\Psi$. In the energy basis:
 - It cannot exist for a system whose energy is bounded below.
 
 > [!derivation] Derivation · No time operator for a bounded-below spectrum
-> **1.** Suppose $[\hat T,\hat H]=i\hbar$ (so $[\hat H,\hat T]=-i\hbar$) and $\hat H|E\rangle=E|E\rangle$. For any real $a$, $[\hat H,e^{ia\hat T/\hbar}]=\tfrac{ia}\hbar[\hat H,\hat T]e^{ia\hat T/\hbar}=a\,e^{ia\hat T/\hbar}$, so
+> **1.** Suppose $[\hat T,\hat H]=i\hbar$ (so $[\hat H,\hat T]=-i\hbar$) and $\hat H|E\rangle=E|E\rangle$. For any real $a$,
+>
+> $$
+> [\hat H,e^{ia\hat T/\hbar}]=\tfrac{ia}\hbar[\hat H,\hat T]e^{ia\hat T/\hbar}=a\,e^{ia\hat T/\hbar},
+> $$
+>
+> so
 > $$\hat H\big(e^{ia\hat T/\hbar}|E\rangle\big)=(E+a)\big(e^{ia\hat T/\hbar}|E\rangle\big).$$
 > Every eigenvalue $E$ would need a partner at $E+a$ for **all** real $a$: the spectrum would have to be continuous and unbounded **below**.
 >
@@ -298,7 +308,9 @@ The TDSE is $i\hbar\,\partial_t\Psi=\hat H\Psi$. In the energy basis:
 | known state $\Rightarrow$ definite value | $\hat A\psi=a\psi\Rightarrow$ definite value $a$; otherwise a **distribution** |
 | statistical average $\sum_iP_iA_i$ | $\langle A\rangle=\langle\psi|\hat A|\psi\rangle$ |
 
-Operators are the answer to "**which superposition basis is physically meaningful**": position eigenstates for $\hat x$, momentum eigenstates for $\hat p$, energy eigenstates for $\hat H$. And **non-commutativity is the mathematical form of the fact that two quantities cannot both be sharp**; numbers always commute ($ab=ba$), so if observables were numbers the statement $[\hat x,\hat p]\ne0$ could not even be written.
+Operators are the answer to "**which superposition basis is physically meaningful**": position eigenstates for $\hat x$, momentum eigenstates for $\hat p$, energy eigenstates for $\hat H$.
+
+And **non-commutativity is the mathematical form of the fact that two quantities cannot both be sharp**; numbers always commute ($ab=ba$), so if observables were numbers the statement $[\hat x,\hat p]\ne0$ could not even be written.
 
 > [!connection] Same linear algebra elsewhere
 > - The eigenvalue problem here is the one used for matrix population models ([[Dominant Eigenvalue and Perron-Frobenius Theorem]]: $\mathbf n_{t+1}=\mathbf A\mathbf n_t$, the long-run state is the dominant eigenvector).

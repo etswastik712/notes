@@ -57,7 +57,9 @@ flowchart LR
 > P(r)=\tfrac23\pi G\rho^2(R^2-r^2),\qquad P_c=\tfrac23\pi G\rho^2R^2 .
 > $$
 >
-> **3.** A body deforms plastically (and so relaxes toward a sphere, the shape of minimum potential energy at rest) when the deviatoric stress produced by non-spherical relief is comparable to rock strength $\sigma_y$. Why the *central pressure* is the right yardstick, although pressure itself is isotropic and breaks nothing: suppose the body were lumpy, with relief comparable to its own radius.
+> **3.** A body deforms plastically (and so relaxes toward a sphere, the shape of minimum potential energy at rest) when the deviatoric stress produced by non-spherical relief is comparable to rock strength $\sigma_y$.
+>
+> Why the *central pressure* is the right yardstick, although pressure itself is isotropic and breaks nothing: suppose the body were lumpy, with relief comparable to its own radius.
 >
 > **4.** The weight of a lump, per unit area of its base, is then of order $\rho gR\sim P_c$.
 >
@@ -136,7 +138,13 @@ A rotating planet is nearly in hydrostatic equilibrium. The argument of slide 42
 > [!derivation] Derivation · 🔵 Extra (not derived in the slides): An independent check with the effective potential; where the factor $\bar\rho/\rho_s$ comes from
 > **1.** Define $q=\omega^2R/g$ (ratio of centrifugal to gravitational acceleration at the equator; Earth: $q=3.45\times10^{-3}$). On a fluid surface, the *potential energy per unit mass* $\Phi=-GM/r-\tfrac12\omega^2r^2\cos^2\varphi$ (gravity of a spherical body + centrifugal potential, $\varphi$ latitude) is constant.
 >
-> **2.** Put $r=R+\delta(\varphi)$ and expand to first order: $GM \delta/R^2-\tfrac12\omega^2R^2\cos^2\varphi=\text{const}$, so
+> **2.** Put $r=R+\delta(\varphi)$ and expand to first order:
+>
+> $$
+> GM \delta/R^2-\tfrac12\omega^2R^2\cos^2\varphi=\text{const},
+> $$
+>
+> so
 >
 > $$
 > \delta=\frac{\omega^2R^4}{2GM}\cos^2\varphi+\text{const}=\frac{\omega^2R^2}{2g}\cos^2\varphi+\text{const}.
@@ -175,8 +183,16 @@ A rotating planet is nearly in hydrostatic equilibrium. The argument of slide 42
 
 <!-- ls-depth:LS05:1 -->
 > [!derivation] Derivation · 🟡 Extra · book / 🔵 beyond: the bulge reveals the interior (Darwin–Radau, central condensation)
-> **The puzzle.** The exact hydrostatic theory for a *uniform-density* fluid Earth (the Maclaurin spheroid; the slides' pressure-balance argument is a cruder version of it) gives a flattening $f_h=\tfrac54q$ with $q=\omega^2a^3/GM=3.4616\times10^{-3}$ (the ratio of centrifugal to gravitational acceleration at the equator), i.e. $f_h=4.33\times10^{-3}=1/231$ and an equatorial bulge $f_ha=27.6$ km. The observed flattening is $f=1/298.257=3.353\times10^{-3}$ (bulge $21.4$ km, computed from the WGS84 axes in [[LS04 Map Projections and Reference Surfaces]]): **the real bulge is 22 % smaller.**
-> **Resolution.** The Earth is *not* uniform: its dense core makes it **centrally condensed**, so there is less mass at large radius to be pushed outwards by rotation. The measure is the **moment-of-inertia factor** $C/MR^2$ ($C$ = moment about the spin axis): $0.4$ for a uniform sphere, smaller if the mass is concentrated towards the centre. T&S tabulate it (PDF p.389): **Earth $0.3307$** (Moon $\approx0.393$, Mars $\approx0.366$, Venus $\approx0.33$ as extracted). The **Darwin–Radau relation** links the flattening of a slowly rotating *fluid* planet in hydrostatic equilibrium to this factor:
+> **The puzzle.** The exact hydrostatic theory for a *uniform-density* fluid Earth (the Maclaurin spheroid; the slides' pressure-balance argument is a cruder version of it) gives a flattening $f_h=\tfrac54q$ with $q=\omega^2a^3/GM=3.4616\times10^{-3}$ (the ratio of centrifugal to gravitational acceleration at the equator), i.e. $f_h=4.33\times10^{-3}=1/231$ and an equatorial bulge $f_ha=27.6$ km.
+>
+> The observed flattening is $f=1/298.257=3.353\times10^{-3}$ (bulge $21.4$ km, computed from the WGS84 axes in [[LS04 Map Projections and Reference Surfaces]]): **the real bulge is 22 % smaller.**
+> **Resolution.** The Earth is *not* uniform: its dense core makes it **centrally condensed**, so there is less mass at large radius to be pushed outwards by rotation.
+>
+> The measure is the **moment-of-inertia factor** $C/MR^2$ ($C$ = moment about the spin axis): $0.4$ for a uniform sphere, smaller if the mass is concentrated towards the centre.
+>
+> T&S tabulate it (PDF p.389): **Earth $0.3307$** (Moon $\approx0.393$, Mars $\approx0.366$, Venus $\approx0.33$ as extracted).
+>
+> The **Darwin–Radau relation** links the flattening of a slowly rotating *fluid* planet in hydrostatic equilibrium to this factor:
 > $$\frac{C}{MR^2}=\frac23\Big[1-\frac25\sqrt{\frac{5q}{2f}-1}\Big]\quad\Longleftrightarrow\quad f=\frac{\tfrac52q}{1+\tfrac{25}{4}\big(1-\tfrac32\tfrac{C}{MR^2}\big)^2}.$$
 > - *Checks:* uniform sphere $C/MR^2=0.4$: $1-0.6=0.4$, $\tfrac{25}4\cdot0.16=1$, $f=\tfrac52q/2=\tfrac54q$ ✓.
 > - Earth, $C/MR^2=0.3307$: $f=3.345\times10^{-3}=1/299.0$ (observed $1/298.26$), i.e. **within 0.25 %**; inverting the observed $f$ gives $C/MR^2=0.3313$ (computed; `scripts/ls_depth_numbers.py`).
@@ -198,7 +214,9 @@ A rotating planet is nearly in hydrostatic equilibrium. The argument of slide 42
 > - The *geoid height* $N=h-H$ is the height of the geoid above the reference ellipsoid ($h$: ellipsoidal height, what GPS gives; $H$: orthometric height, height above the geoid, what maps and DEMs give).
 
 
-The ellipsoid follows from §5.2 for a body in hydrostatic equilibrium. The real Earth contains density anomalies (subducting slabs, mantle plumes, continents, ice-age loads), so the geoid departs from the ellipsoid by $-106$ m (south of India) to $+85$ m (New Guinea) — $\sim10^{-2}$ of the ellipsoid–sphere difference of $21$ km.
+The ellipsoid follows from §5.2 for a body in hydrostatic equilibrium.
+
+The real Earth contains density anomalies (subducting slabs, mantle plumes, continents, ice-age loads), so the geoid departs from the ellipsoid by $-106$ m (south of India) to $+85$ m (New Guinea) — $\sim10^{-2}$ of the ellipsoid–sphere difference of $21$ km.
 
 
 ![[pre_051.jpg|460]]
@@ -220,10 +238,16 @@ The ellipsoid follows from §5.2 for a body in hydrostatic equilibrium. The real
 
 <!-- ls-depth:LS05:2 -->
 > [!derivation] Derivation · 🔵 Extra (my derivation): how small is the geoid compared with the bulge? Bruns' formula
-> The geoid is the equipotential $W=W_0$ of gravity plus rotation. Write the real potential as the ellipsoid's "normal" potential $U$ plus a small *disturbing potential* $T=W-U$. At a point where the geoid is a height $N$ above the ellipsoid, $W_0=U(\text{ellipsoid})+\gamma N+T$, and the ellipsoid is itself the surface $U=W_0$, so
+> The geoid is the equipotential $W=W_0$ of gravity plus rotation. Write the real potential as the ellipsoid's "normal" potential $U$ plus a small *disturbing potential* $T=W-U$.
+>
+> At a point where the geoid is a height $N$ above the ellipsoid, $W_0=U(\text{ellipsoid})+\gamma N+T$, and the ellipsoid is itself the surface $U=W_0$, so
 > $$N=\frac{T}{\gamma}\qquad(\text{Bruns' formula}),\quad\gamma\approx9.8\ \mathrm{m\,s^{-2}}.$$
-> A geoid high of $N=100$ m (the scale of the EGM96 range, $\approx\pm100$ m on slide 51) therefore needs $T=\gamma N\approx980\ \mathrm{m^2s^{-2}}$ (about 1 kJ per kg), and its relation to the 21 km bulge is $100\ \mathrm m/21\,385\ \mathrm m=0.47\,\%$: *the ellipsoid already captures 99.5 % of the departure from a sphere*. **Meaning of a geoid high:** excess mass beneath (or the density structure of the deep mantle); the sea surface bulges up to follow it (an ocean sitting on a geoid high is a few tens of metres higher) without any currents.
-> **Spherical harmonics.** The disturbing potential is expanded in spherical harmonics $Y_\ell^m(\theta,\varphi)$; degree $\ell$ has $2\ell+1$ functions, so a model complete to degree $\ell_{max}$ has $\sum_{\ell=0}^{\ell_{max}}(2\ell+1)=(\ell_{max}+1)^2$ coefficients (slide 51's question: EGM96 has $\ell_{max}=360$, so $361^2=130\,321$ coefficients; the ellipsoid is only $\ell=0$ and $\ell=2,m=0$). The same harmonics label the angular part of hydrogen orbitals in [[Quantum Mechanics - Course Map]] (angular momentum), and each degree $\ell$ is one irreducible representation of the rotation group of dimension $2\ell+1$ ([[GT10 Symmetry Representations and Characters]], §6).
+> A geoid high of $N=100$ m (the scale of the EGM96 range, $\approx\pm100$ m on slide 51) therefore needs $T=\gamma N\approx980\ \mathrm{m^2s^{-2}}$ (about 1 kJ per kg), and its relation to the 21 km bulge is $100\ \mathrm m/21\,385\ \mathrm m=0.47\,\%$: *the ellipsoid already captures 99.5 % of the departure from a sphere*.
+>
+> **Meaning of a geoid high:** excess mass beneath (or the density structure of the deep mantle); the sea surface bulges up to follow it (an ocean sitting on a geoid high is a few tens of metres higher) without any currents.
+> **Spherical harmonics.** The disturbing potential is expanded in spherical harmonics $Y_\ell^m(\theta,\varphi)$; degree $\ell$ has $2\ell+1$ functions, so a model complete to degree $\ell_{max}$ has $\sum_{\ell=0}^{\ell_{max}}(2\ell+1)=(\ell_{max}+1)^2$ coefficients (slide 51's question: EGM96 has $\ell_{max}=360$, so $361^2=130\,321$ coefficients; the ellipsoid is only $\ell=0$ and $\ell=2,m=0$).
+>
+> The same harmonics label the angular part of hydrogen orbitals in [[Quantum Mechanics - Course Map]] (angular momentum), and each degree $\ell$ is one irreducible representation of the rotation group of dimension $2\ell+1$ ([[GT10 Symmetry Representations and Characters]], §6).
 
 
 ## Further slides explained one by one

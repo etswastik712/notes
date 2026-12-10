@@ -130,7 +130,9 @@ Heat is not a function of state, so in general we do not know how to join two is
 > **Theorem.** No engine operating between two reservoirs ($T_H,T_C$) is more efficient than a Carnot engine operating between them.
 
 > [!proof] Proof · Carnot's theorem and corollary
-> Let the Carnot engine run **backward** as a refrigerator, driven by the work of the other engine. Call the heats of the other engine $Q_H,Q_C$ and of the Carnot engine $Q_H',Q_C'$, with the same work $W$ involved. The net effect is to transfer $Q_H-Q_H'=Q_C-Q_C'$ from $T_H$ to $T_C$. By Clausius's statement this cannot be negative, so $Q_H\ge Q_H'$. With the same $W$,
+> Let the Carnot engine run **backward** as a refrigerator, driven by the work of the other engine. Call the heats of the other engine $Q_H,Q_C$ and of the Carnot engine $Q_H',Q_C'$, with the same work $W$ involved.
+>
+> The net effect is to transfer $Q_H-Q_H'=Q_C-Q_C'$ from $T_H$ to $T_C$. By Clausius's statement this cannot be negative, so $Q_H\ge Q_H'$. With the same $W$,
 > $$\frac W{Q_H}\le\frac W{Q_H'}\ \Longrightarrow\ \eta_{\rm Carnot}\ge\eta_{\rm any}.\ \square$$
 > **Corollary.** All reversible (Carnot) engines between the same two temperatures have the **same** universal efficiency $\eta(T_H,T_C)$, since each can run the other backward.
 
@@ -204,9 +206,13 @@ a relation between state functions that holds **generally** (not just for revers
 > - Entropy counts microstates. The macrostate with overwhelmingly more microstates is the one you will find; the reverse path is not forbidden, just absurdly unlikely.
 > - That is the arrow of time.
 
-**Lost work.** In the heat-flow example the 1000 J flowing from 500 K to 300 K could, through a reversible engine, have delivered $W_{\max}=1000(1-300/500)=400$ J. By letting the heat flow irreversibly that work is **lost**, and $T_C\,\Delta S_{\rm gen}=300\times1.333=400$ J: the lost work equals the sink temperature times the entropy generated (a general result, the Gouy-Stodola theorem). Entropy generation measures irreversibility.
+**Lost work.** In the heat-flow example the 1000 J flowing from 500 K to 300 K could, through a reversible engine, have delivered $W_{\max}=1000(1-300/500)=400$ J. By letting the heat flow irreversibly that work is **lost**, and $T_C\,\Delta S_{\rm gen}=300\times1.333=400$ J: the lost work equals the sink temperature times the entropy generated (a general result, the Gouy-Stodola theorem).
 
-**Arrow of time.** Mechanics is time-reversal symmetric; entropy increase is not. Lecture 4 closes the chapter by relating the two: in statistical mechanics $S=k_B\ln g$ with $g$ the number of microstates of the same energy, so the second law becomes "the macrostate with the most microstates is overwhelmingly the most probable" ([[TH06 From Kinetic Theory to Statistical Mechanics]]).
+Entropy generation measures irreversibility.
+
+**Arrow of time.** Mechanics is time-reversal symmetric; entropy increase is not.
+
+Lecture 4 closes the chapter by relating the two: in statistical mechanics $S=k_B\ln g$ with $g$ the number of microstates of the same energy, so the second law becomes "the macrostate with the most microstates is overwhelmingly the most probable" ([[TH06 From Kinetic Theory to Statistical Mechanics]]).
 
 > [!pitfall] The second law is statistical in character
 > It does not say entropy can never decrease in a small system for a short time; it says that for a macroscopic system the probability is astronomically small. For $N\sim10^{23}$ molecules, a fluctuation in which the gas spontaneously occupies half the box has probability $2^{-N}$.

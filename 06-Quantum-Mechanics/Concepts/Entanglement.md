@@ -21,7 +21,9 @@ tags: [subject/qm, type/concept, extra/book, extra/beyond, src/book, src/own-not
 > [!intuition] In one picture
 > A pure state of two systems that cannot be written as a product: each part is a coin toss, together they are perfectly correlated.
 
-Proof: $(\boldsymbol\sigma_1+\boldsymbol\sigma_2)|0,0\rangle=0$, so $(\mathbf a\cdot\boldsymbol\sigma_1)(\mathbf b\cdot\boldsymbol\sigma_2)|0,0\rangle=-[\mathbf a\cdot\mathbf b+i(\mathbf a\times\mathbf b)\cdot\boldsymbol\sigma_1]|0,0\rangle$ and $\langle\boldsymbol\sigma_1\rangle=0$. The correlations are strong enough to violate Bell/CHSH ([[Bell Inequality and CHSH]]).
+Proof: $(\boldsymbol\sigma_1+\boldsymbol\sigma_2)|0,0\rangle=0$, so $(\mathbf a\cdot\boldsymbol\sigma_1)(\mathbf b\cdot\boldsymbol\sigma_2)|0,0\rangle=-[\mathbf a\cdot\mathbf b+i(\mathbf a\times\mathbf b)\cdot\boldsymbol\sigma_1]|0,0\rangle$ and $\langle\boldsymbol\sigma_1\rangle=0$.
+
+The correlations are strong enough to violate Bell/CHSH ([[Bell Inequality and CHSH]]).
 
 > [!pitfall] Pitfall
 > Entanglement does not send signals: Bob's statistics do not change whatever Alice measures; correlations appear only when results are compared.

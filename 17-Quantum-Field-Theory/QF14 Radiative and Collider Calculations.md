@@ -93,10 +93,10 @@ This explains why the finite Pauli contribution persists when the regulator is r
 >
 > **1. Apply the external Dirac equations.**
 >
-> Let $q=p'-p$ be momentum given to a fermion of mass $m$. Set $\sigma^{\mu\nu}=i[\gamma^\mu,\gamma^\nu]/2$. Both external spinors obey the free Dirac equation. Acting with $\slashed p'$ to the left or $\slashed p$ to the right multiplies a spinor by $m$, so
+> Let $q=p'-p$ be momentum given to a fermion of mass $m$. Set $\sigma^{\mu\nu}=i[\gamma^\mu,\gamma^\nu]/2$. Both external spinors obey the free Dirac equation. Acting with $\not{p}'$ to the left or $\not{p}$ to the right multiplies a spinor by $m$, so
 > $$
 > 2m\,\bar u'\gamma^\mu u
-> =\bar u'(\slashed p'\gamma^\mu+\gamma^\mu\slashed p)u
+> =\bar u'(\not{p}'\gamma^\mu+\gamma^\mu\not{p})u
 > =\bar u'[(p'+p)^\mu+i\sigma^{\mu\nu}q_\nu]u .
 > $$
 >
@@ -146,7 +146,7 @@ $$
 
 ### Distinguish a mass effect from a flux or phase-space effect
 
-- For the Higgs amplitude $y\bar u v$, sum final spins via $y^2\operatorname{tr}[(\slashed p_1+m)(\slashed p_2-m)]$.
+- For the Higgs amplitude $y\bar u v$, sum final spins via $y^2\operatorname{tr}[(\not{p}_1+m)(\not{p}_2-m)]$.
 - The odd traces vanish and the remainder is $4y^2(p_1\cdot p_2-m^2)$. With $m_h^2=2m^2+2p_1\cdot p_2$ it is $2y^2(m_h^2-4m^2)$.
 - The factor $m_h^2-4m^2$ is already part of the matrix element and the two-body phase space adds another square root.
 - A pseudoscalar vertex changes the trace and therefore the threshold dependence. This is why spin and parity can affect the shape of an opening channel.
@@ -254,7 +254,16 @@ flowchart LR
 3. For a scalar decaying to a fermion pair just above threshold, why can the width scale as the cube of the final speed?
 
 > [!derivation]- Reasoning and checks
-> 1. The Gordon decomposition gives $g=2(1+0.002)=2.004$. The electric charge stays fixed through $F_1(0)$, while the coefficient of the spin–magnetic-field term increases.
+> 1. The Gordon decomposition gives
+>
+> $$
+> \begin{aligned}
+> g&=2(1+0.002)\\
+> &=2.004
+> \end{aligned}.
+> $$
+>
+> The electric charge stays fixed through $F_1(0)$, while the coefficient of the spin–magnetic-field term increases.
 > 2. $p\cdot k$ is linear in the soft energy and $p\cdot\varepsilon$ stays finite, so the leading amplitude factor grows tenfold. The one-photon measure supplies $\omega d\omega$, giving a logarithmic $d\omega/\omega$ after squaring away from a collinear singularity.
 > 3. Two-body phase space supplies one power of $\beta$. The scalar spin trace contains $p_1\cdot p_2-m_f^2=(m_h^2-4m_f^2)/2$, proportional to $\beta^2$. Their product yields $\beta^3$, so a heavy fermion's larger Yukawa coupling need not overcome threshold suppression.
 

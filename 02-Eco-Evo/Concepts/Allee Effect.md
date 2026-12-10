@@ -33,7 +33,9 @@ tags: [subject/eco-evo, type/concept, taught, extra/beyond, src/slides, src/own,
 > - Harvest quotas set from the *average* yield ignore this ([[Bistability and Tipping Points]]).
 
 > [!pitfall] Component versus demographic Allee effects
-> A component Allee effect (e.g. mate finding) lowers one fitness component; it gives a *demographic* Allee effect (negative per-capita growth at low $N$) only if it outweighs the density-dependent gains. Not all small populations are Allee-limited; stochastic loss ($P_{ext}=(d/b)^{N_0}$) acts without it ([[Demographic Genetic and Environmental Stochasticity]]).
+> A component Allee effect (e.g. mate finding) lowers one fitness component; it gives a *demographic* Allee effect (negative per-capita growth at low $N$) only if it outweighs the density-dependent gains.
+>
+> Not all small populations are Allee-limited; stochastic loss ($P_{ext}=(d/b)^{N_0}$) acts without it ([[Demographic Genetic and Environmental Stochasticity]]).
 
 Related: [[Density Dependence]], [[Minimum Viable Population]], [[Passenger Pigeon Extinction]]; the shallow-lake fold has the same mathematics ([[Alternative Stable States]]).
 

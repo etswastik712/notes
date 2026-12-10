@@ -21,7 +21,9 @@ tags: [subject/climate, type/concept, taught, extra/book, extra/beyond, src/suha
 - Mid-latitude flow is dominated by **eddies**, which carry most of the poleward heat and angular momentum there.
 
 > [!extra-beyond]- Extra (beyond): why a *reverse* cell?
-> The Ferrel cell is a feature of the Eulerian (zonal) mean; it is driven by the eddies' momentum and heat fluxes rather than by heating. In the transformed Eulerian mean (or isentropic) description the mid-latitude overturning is a single thermally direct cell, so the Ferrel cell is partly an artefact of averaging at fixed height/pressure (see Vallis, *Atmospheric and Oceanic Fluid Dynamics*, Ch. 11).
+> The Ferrel cell is a feature of the Eulerian (zonal) mean; it is driven by the eddies' momentum and heat fluxes rather than by heating.
+>
+> In the transformed Eulerian mean (or isentropic) description the mid-latitude overturning is a single thermally direct cell, so the Ferrel cell is partly an artefact of averaging at fixed height/pressure (see Vallis, *Atmospheric and Oceanic Fluid Dynamics*, Ch. 11).
 
 Chapter: [[CL11 Mean Meridional Circulation and Angular Momentum]]. See [[Hadley Cell]], [[Mass Stream Function]], [[Trade Winds and Westerlies]], [[Absolute Angular Momentum of Air]].
 

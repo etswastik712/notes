@@ -17,7 +17,9 @@ tags: [subject/eco-evo, type/concept, taught, extra/book, src/slides, src/book, 
 > 🟡 **extra · book:** Weaver et al. 2004 (abstract)
 
 > [!definition] Definition
-> **Within a lifetime**: rat mothers' licking and grooming demethylates the hippocampal glucocorticoid-receptor promoter in week 1, raising GR and calming the adult; reversed by cross-fostering and by a histone-deacetylase inhibitor (Weaver et al. 2004); abused humans show more GR-promoter methylation. **Across generations**: vinclozolin in a pregnant rat → disease in male offspring for ≥ 4 generations; toadflax peloric form = heritable *Lcyc* methylation with no DNA difference (Cubas et al. 1999).
+> **Within a lifetime**: rat mothers' licking and grooming demethylates the hippocampal glucocorticoid-receptor promoter in week 1, raising GR and calming the adult; reversed by cross-fostering and by a histone-deacetylase inhibitor (Weaver et al. 2004); abused humans show more GR-promoter methylation.
+>
+> **Across generations**: vinclozolin in a pregnant rat → disease in male offspring for ≥ 4 generations; toadflax peloric form = heritable *Lcyc* methylation with no DNA difference (Cubas et al. 1999).
 
 > [!intuition] In one picture
 > Marks on DNA (such as methylation) change which genes are read, can be set by the environment, and are sometimes passed on.

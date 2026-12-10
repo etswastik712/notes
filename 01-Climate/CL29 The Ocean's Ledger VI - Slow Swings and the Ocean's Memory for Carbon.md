@@ -18,7 +18,13 @@ tags: [subject/climate, type/chapter, taught, extra/beyond, src/joy, status/draf
 <span class="scope-taught">taught · in syllabus (2026 Joy, O7, 18 Nov 2026: the last lecture of the ocean module)</span> <span class="scope-extra-beyond">extra · beyond</span>
 
 > [!warning] Where this chapter comes from (added 2026-11-21)
-> **Primary:** Joy's lecture notes *O7 · Slow swings, and the ocean's memory for carbon* (`lectures/notes/o7/index.md` on the course site, read in full; mirrored by `classroom_sync.py sites` from the site's repository, commit 3d86cd8, 19 Nov 2026). The O7 slide deck (`lectures/ocean-ledger-o7/`) was mirrored but **not** read frame by frame; the notes "follow the lecture as it was taught". **Readings read:** Hartmann (2016) §8.3 pp. 246–249 (core) and Stewart (2008) §14.2 pp. 244–247 (core), from `books/joy_lecture_readings/O7_readings/`. Every other page number is **as Joy cites it**. The model numbers of §8–§9 were recomputed with an independent coding of the model (`scripts/cl_carbon_boxes.py`; see [[CL30 Tutorials III - Three Boxes of Carbon]]).
+> **Primary:** Joy's lecture notes *O7 · Slow swings, and the ocean's memory for carbon* (`lectures/notes/o7/index.md` on the course site, read in full; mirrored by `classroom_sync.py sites` from the site's repository, commit 3d86cd8, 19 Nov 2026).
+>
+> The O7 slide deck (`lectures/ocean-ledger-o7/`) was mirrored but **not** read frame by frame; the notes "follow the lecture as it was taught".
+>
+> **Readings read:** Hartmann (2016) §8.3 pp. 246–249 (core) and Stewart (2008) §14.2 pp. 244–247 (core), from `books/joy_lecture_readings/O7_readings/`. Every other page number is **as Joy cites it**.
+>
+> The model numbers of §8–§9 were recomputed with an independent coding of the model (`scripts/cl_carbon_boxes.py`; see [[CL30 Tutorials III - Three Boxes of Carbon]]).
 > **Exam weight (Classroom, 19 Nov):** "the syllabus will be everything. However, the exam will likely test your grasp of the post mid-sem material in greater depth." Joy: understanding the three-box model "is part of the course, and it may come up in the exam".
 
 > [!syllabus] Syllabus map
@@ -137,7 +143,9 @@ El Niño uses only the upper ocean. The **deep ocean** hears from the surface on
 > [!definition] Definition
 > **The carbon in the sea** is almost all **bicarbonate and carbonate ions**, not dissolved CO₂ gas:
 > $$\mathrm{CO_2+H_2O\ \rightleftharpoons\ HCO_3^-+H^+\ \rightleftharpoons\ CO_3^{2-}+2H^+}.$$
-> That is why the ocean holds about **50 times** as much carbon as the air (Stewart p. 212, as Joy cites). The chemistry is a **buffer** (it resists pH change), but a limited one: the reactions release H⁺, so the more CO₂ the ocean takes, the more acidic it gets, the more the reactions are pushed back, and **the less CO₂ it can take** — the **Revelle factor** ([[CL30 Tutorials III - Three Boxes of Carbon]] §2; [[Inorganic Chemistry - Course Map|acid–base equilibria]]).
+> That is why the ocean holds about **50 times** as much carbon as the air (Stewart p. 212, as Joy cites).
+>
+> The chemistry is a **buffer** (it resists pH change), but a limited one: the reactions release H⁺, so the more CO₂ the ocean takes, the more acidic it gets, the more the reactions are pushed back, and **the less CO₂ it can take** — the **Revelle factor** ([[CL30 Tutorials III - Three Boxes of Carbon]] §2; [[Inorganic Chemistry - Course Map|acid–base equilibria]]).
 
 > [!example] Worked example · How a slow ocean box remembers a pulse
 > <span class="scope-extra-beyond">extra · beyond</span>
@@ -155,9 +163,13 @@ El Niño uses only the upper ocean. The **deep ocean** hears from the surface on
 
 **BEAM** (Glotter et al. 2014, after Bolin & Eriksson 1959): the **air** (595 GtC before we started, 280 ppm), the **upper ocean** (top ~75 m, 714 GtC), exchanging with the air on ~5 years, and the **deep ocean** (50× the volume, 35 680 GtC), exchanging only with the upper ocean; its water is replaced about every **1000 years**.
 
-**Where does the deep ocean meet the surface?** The deep water is denser, so surface water must become **cold and salty** to reach it — which happens only in a few places, mainly the North Atlantic and around Antarctica ([[CL25 The Ocean's Ledger IV - Salt, Density and Water Masses]], CL26). That is part of why the second arrow is so slow.
+**Where does the deep ocean meet the surface?** The deep water is denser, so surface water must become **cold and salty** to reach it — which happens only in a few places, mainly the North Atlantic and around Antarctica ([[CL25 The Ocean's Ledger IV - Salt, Density and Water Masses]], CL26).
 
-**Test on the past.** Driven by the carbon that actually entered air and sea each year, the model with a **1000-year** turnover takes up **too little** and overshoots: **480 ppm in 2024** against **425** measured. With **200 years** it follows Mauna Loa: **313, 359, 422 ppm** in 1959, 1994, 2024 against **316, 359, 425**. (Both reproduced exactly by `scripts/cl_carbon_boxes.py`.) The lesson: "**understanding the system deeply lets you make the right simplifications**" — but see §12 for the catch in the 200.
+That is part of why the second arrow is so slow.
+
+**Test on the past.** Driven by the carbon that actually entered air and sea each year, the model with a **1000-year** turnover takes up **too little** and overshoots: **480 ppm in 2024** against **425** measured.
+
+With **200 years** it follows Mauna Loa: **313, 359, 422 ppm** in 1959, 1994, 2024 against **316, 359, 425**. (Both reproduced exactly by `scripts/cl_carbon_boxes.py`.) The lesson: "**understanding the system deeply lets you make the right simplifications**" — but see §12 for the catch in the 200.
 
 ## 9. If we stopped today
 <span class="scope-taught">taught</span> *O7 notes §9, Fig. 7*
@@ -182,7 +194,9 @@ For timescales up to about a thousand years, **the ocean sets the carbon cycle's
 ## 11. The ledgers, closed
 <span class="scope-taught">taught</span> *O7 notes §11*
 
-Five quantities tracked through the module: **energy, momentum, mass, salt** (which drive the ocean's own circulation) and **carbon** (which matters for climate). None is separate: carbon changes the energy budget, the energy budget changes the circulation, the circulation moves the carbon. ([[CL22 The Ocean's Ledger I - Accounting for Energy]] began with "climate is accounting".)
+Five quantities tracked through the module: **energy, momentum, mass, salt** (which drive the ocean's own circulation) and **carbon** (which matters for climate).
+
+None is separate: carbon changes the energy budget, the energy budget changes the circulation, the circulation moves the carbon. ([[CL22 The Ocean's Ledger I - Accounting for Energy]] began with "climate is accounting".)
 
 ## 12. Read this part: what wasn't covered in class
 <span class="scope-taught">taught (assigned reading)</span> *O7 notes, "Read this part"*
@@ -224,7 +238,9 @@ Five quantities tracked through the module: **energy, momentum, mass, salt** (wh
 
 ## Map of this chapter
 > [!connection] How CL29 connects
-> **Builds on:** [[CL20 ENSO and the Walker Circulation]] (Neena's ENSO: mean state, Bjerknes, indices; CL20's open question "what makes it switch" is answered in §6), [[CL24 The Ocean's Ledger III - Wind and the Momentum Ledger]] (Ekman), [[CL23 The Ocean's Ledger II - Heat Capacity and Climate Inertia]] (memory), [[CL26 The Ocean's Ledger V - Mass, the Overturning and the Switch]] (deep turnover, positive feedback), [[CL16 Atmospheric Evolution Greenhouse Gases and the Carbon Cycle]] (carbon cycle, weathering), [[CL28 Tutorials II - Earth's Energy Budget from Space (CERES)]] (El Niño in the energy budget). **Next:** [[CL30 Tutorials III - Three Boxes of Carbon]].
+> **Builds on:** [[CL20 ENSO and the Walker Circulation]] (Neena's ENSO: mean state, Bjerknes, indices; CL20's open question "what makes it switch" is answered in §6), [[CL24 The Ocean's Ledger III - Wind and the Momentum Ledger]] (Ekman), [[CL23 The Ocean's Ledger II - Heat Capacity and Climate Inertia]] (memory), [[CL26 The Ocean's Ledger V - Mass, the Overturning and the Switch]] (deep turnover, positive feedback), [[CL16 Atmospheric Evolution Greenhouse Gases and the Carbon Cycle]] (carbon cycle, weathering), [[CL28 Tutorials II - Earth's Energy Budget from Space (CERES)]] (El Niño in the energy budget).
+>
+> **Next:** [[CL30 Tutorials III - Three Boxes of Carbon]].
 > **Concepts:** [[Bjerknes Feedback]] · [[Delayed Oscillator]] · [[Climate Anomaly]] · [[Low-Pass Filter]] · [[Ocean Carbon Sink and Airborne Fraction]] · [[Revelle Factor]] · [[Carbon Commitment]] · [[Thermocline and Pycnocline]]
 > **Other subjects:** [[Inorganic Chemistry - Course Map]] (carbonate equilibria, buffers) · [[Probability - Course Map]] (variance of a mean) · [[EE06 Eutrophication and Alternative Stable States]] (positive feedbacks and switches)
 
@@ -232,12 +248,24 @@ Five quantities tracked through the module: **energy, momentum, mass, salt** (wh
 <span class="scope-extra-beyond">extra · beyond</span> *Revision booklet pp. 3–4, 10 and 12–13 · ENSO wave signs and carbon pumps*
 
 > [!extra-beyond]+ 🔵 Extra (beyond): read the two ENSO wave signs separately
-> In the delayed-oscillator schematic, an eastward downwelling Kelvin signal can deepen the eastern thermocline during growth. A westward Rossby signal and its reflected eastward upwelling Kelvin signal can later shoal it. The travel-time delay supplies a reversal mechanism in the model. Actual events vary in timing and cause, so these arrows do not set an ENSO calendar.
+> In the delayed-oscillator schematic, an eastward downwelling Kelvin signal can deepen the eastern thermocline during growth. A westward Rossby signal and its reflected eastward upwelling Kelvin signal can later shoal it.
+>
+> The travel-time delay supplies a reversal mechanism in the model. Actual events vary in timing and cause, so these arrows do not set an ENSO calendar.
 > [[earth-and-climate/climate/lecture-notes-slides/EC2113 Module 3 Revision Booklet - The Ocean's Ledger.pdf#page=3|revision booklet pp. 3–4]] · [[earth-and-climate/climate/lecture-notes-slides/EC2113 Module 3 Revision Booklet - The Ocean's Ledger.pdf#page=12|revision booklet p. 12]]
 
 > [!extra-beyond]+ 🔵 Extra (beyond): exchange, dissolved carbon and the three pumps
-> Define flux into the ocean positive. Then $F_{\rm CO_2}=k_wK_0(p_{\rm CO_2,air}-p_{\rm CO_2,water})$, with gas transfer velocity $k_w$ and solubility $K_0$. Dissolved inorganic carbon is the sum of dissolved CO₂ (often including carbonic acid in the convention), bicarbonate and carbonate. A useful net buffering reaction is $\mathrm{CO_2(aq)+H_2O+CO_3^{2-}\rightleftharpoons 2HCO_3^-}$. A Revelle factor of 10 gives about a 1% DIC increase for a 10% equilibrium pCO₂ increase in a small-perturbation calculation at fixed temperature, salinity and alkalinity.
-> **Solubility pump:** cold water dissolves more CO₂ and circulation carries it to depth. **Soft-tissue pump:** organisms take up carbon near the surface and sinking organic material releases dissolved carbon at depth. **Carbonate counter-pump:** forming calcium carbonate removes one mole of DIC and two equivalents of alkalinity per mole and can raise surface pCO₂, partially offsetting the soft-tissue effect. The resulting air–sea flux also depends on circulation and biological conditions.
+> Define flux into the ocean positive. Then $F_{\rm CO_2}=k_wK_0(p_{\rm CO_2,air}-p_{\rm CO_2,water})$, with gas transfer velocity $k_w$ and solubility $K_0$.
+>
+> Dissolved inorganic carbon is the sum of dissolved CO₂ (often including carbonic acid in the convention), bicarbonate and carbonate.
+>
+> A useful net buffering reaction is $\mathrm{CO_2(aq)+H_2O+CO_3^{2-}\rightleftharpoons 2HCO_3^-}$.
+>
+> A Revelle factor of 10 gives about a 1% DIC increase for a 10% equilibrium pCO₂ increase in a small-perturbation calculation at fixed temperature, salinity and alkalinity.
+> **Solubility pump:** cold water dissolves more CO₂ and circulation carries it to depth. **Soft-tissue pump:** organisms take up carbon near the surface and sinking organic material releases dissolved carbon at depth.
+>
+> **Carbonate counter-pump:** forming calcium carbonate removes one mole of DIC and two equivalents of alkalinity per mole and can raise surface pCO₂, partially offsetting the soft-tissue effect.
+>
+> The resulting air–sea flux also depends on circulation and biological conditions.
 > [[earth-and-climate/climate/lecture-notes-slides/EC2113 Module 3 Revision Booklet - The Ocean's Ledger.pdf#page=10|revision booklet p. 10]] · [[earth-and-climate/climate/lecture-notes-slides/EC2113 Module 3 Revision Booklet - The Ocean's Ledger.pdf#page=13|revision booklet p. 13]]
 
 ## Provenance

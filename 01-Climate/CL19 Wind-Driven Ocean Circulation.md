@@ -45,13 +45,17 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/neen
 > - explain why **Europe is warmer than eastern Canada** and why eastern boundary currents are cold.
 
 > [!intuition] The one-sentence story
-> Wind pushes the sea surface, but the Earth's rotation turns the water so that the **net** motion of the surface layer is **sideways** to the wind. Sideways transport piles water up in the middle of an ocean basin and drains it from the equator and the coasts; the pile is a hill, the hill drives a **geostrophic** flow (the same balance as the atmosphere's pressure highs), and the whole thing closes into a **gyre** with a narrow fast current on the western edge.
+> Wind pushes the sea surface, but the Earth's rotation turns the water so that the **net** motion of the surface layer is **sideways** to the wind.
+>
+> Sideways transport piles water up in the middle of an ocean basin and drains it from the equator and the coasts; the pile is a hill, the hill drives a **geostrophic** flow (the same balance as the atmosphere's pressure highs), and the whole thing closes into a **gyre** with a narrow fast current on the western edge.
 
 ![[fig_cl19_ekman.png]]
 *A: the Ekman spiral for $A_z=0.1$ m² s⁻¹, $f=10^{-4}$ s⁻¹ ($D_E=44.7$ m): current vectors from the surface (45° to the right of the stress) to $z=-\pi D_E$ where it is reversed (§2). B: Ekman volume transport $\tau/(\rho f)$ against latitude (Stewart 9.26). C: coastal upwelling, schematic (Stewart Fig. 9.8). Numbers: `scripts/cl_neena_numbers.py` (cl19).*
 
 > [!tip] 🔬 Interactive: the Ekman spiral
-> Open [▶ cl_ekman_spiral.html](../Assets/interactive/cl_ekman_spiral.html) (self-contained, works offline). Choose hemisphere, latitude, wind stress and eddy viscosity: the hodograph shows the current at each depth, the right panel its speed and rotation, and the violet arrow the **transport**, which stays exactly perpendicular to the stress and equal to $\tau/f$ **whatever $A_z$ is**.
+> Open [▶ cl_ekman_spiral.html](../Assets/interactive/cl_ekman_spiral.html) (self-contained, works offline).
+>
+> Choose hemisphere, latitude, wind stress and eddy viscosity: the hodograph shows the current at each depth, the right panel its speed and rotation, and the violet arrow the **transport**, which stays exactly perpendicular to the stress and equal to $\tau/f$ **whatever $A_z$ is**.
 
 ## 1. Two circulations
 <span class="scope-taught">taught</span> *Neena L21 pp. 2–7: [[Lecture21 Ocean_wind driven circulation-1_251119_141638 (1).pdf#page=3|p. 3]], [[Lecture21 Ocean_wind driven circulation-1_251119_141638 (1).pdf#page=6|p. 6]]*
@@ -79,9 +83,13 @@ Lateral temperature and density differences are **too small to drive the surface
 - **Transport:** the net transport in the spiral is **90° to the right (left) of the wind in the northern (southern) hemisphere**.
 
 > [!derivation] Derivation
-> **Derivation** 🔵 (constant eddy viscosity $A_z$; steady; no pressure gradient; northern hemisphere, $f>0$): $-fv=A_zu_{zz}$, $fu=A_zv_{zz}$. With $w=u+iv$: $w_{zz}=(if/A_z)w$, so $w=W\exp[(1+i)z/D_E]$ with $D_E=\sqrt{2A_z/f}$; the stress boundary condition $\rho A_zw_z(0)=\tau$ (stress along $+x$) fixes $W=\tau/[\rho A_z(1+i)/D_E]$. Hence
+> **Derivation** 🔵 (constant eddy viscosity $A_z$; steady; no pressure gradient; northern hemisphere, $f>0$): $-fv=A_zu_{zz}$, $fu=A_zv_{zz}$.
+>
+> With $w=u+iv$: $w_{zz}=(if/A_z)w$, so $w=W\exp[(1+i)z/D_E]$ with $D_E=\sqrt{2A_z/f}$; the stress boundary condition $\rho A_zw_z(0)=\tau$ (stress along $+x$) fixes $W=\tau/[\rho A_z(1+i)/D_E]$. Hence
 > $$u+iv=\frac{\sqrt2\,\tau}{\rho fD_E}\,e^{z/D_E}\,e^{i(z/D_E-\pi/4)}.$$
-> Checked numerically ($A_z=0.1$, $f=10^{-4}$, $\tau=0.1$): $D_E=44.7$ m; the surface current is $3.09$ cm/s at $-45^\circ$ (**45° to the right** of the stress); the speed is $1/e$ of the surface value at $z=-D_E$ (the current has rotated $57.3^\circ$); at $z=-\pi D_E$ the current is **exactly opposite** to the surface current with $e^{-\pi}=4.3\,\%$ of its speed. **Integrated transport:** $M=\rho\!\int u\,dz=(0,-1000.1\,\mathrm i)$ kg m⁻¹ s⁻¹, i.e. $\tau/f$ (1000.0) **at $-90^\circ$ from the stress**, independent of $A_z$.
+> Checked numerically ($A_z=0.1$, $f=10^{-4}$, $\tau=0.1$): $D_E=44.7$ m; the surface current is $3.09$ cm/s at $-45^\circ$ (**45° to the right** of the stress); the speed is $1/e$ of the surface value at $z=-D_E$ (the current has rotated $57.3^\circ$); at $z=-\pi D_E$ the current is **exactly opposite** to the surface current with $e^{-\pi}=4.3\,\%$ of its speed.
+>
+> **Integrated transport:** $M=\rho\!\int u\,dz=(0,-1000.1\,\mathrm i)$ kg m⁻¹ s⁻¹, i.e. $\tau/f$ (1000.0) **at $-90^\circ$ from the stress**, independent of $A_z$.
 
 > [!verify] The lecture's "Ekman depth"
 > - L21 pp. 10–11 says that at "some depth the flow becomes opposite to the surface flow with the speed reducing to $1/e$ of the surface speed. This depth is called the Ekman depth", and gives about $100$ m in the open ocean for the depth where the current is opposite.

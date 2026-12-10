@@ -41,7 +41,9 @@ tags: [subject/climate, type/chapter, taught, extra/beyond, src/neena, status/dr
 > - explain why Earth's CO₂ is in rocks and Venus's in the air.
 
 > [!intuition] The one-sentence story
-> An atmosphere is a **balance of sources and sinks** that has been shifting for 4.6 billion years: volcanoes pour gas in, the sea and the rocks take it out, life turns it over, and the planet's gravity and temperature decide what leaks to space. The greenhouse gases are the ones that have a **dipole to shake** in the infrared; their abundance is set by cycles (water: days, methane: a decade, CO₂: a decade to millions of years), and the slowest cycle, **weathering against volcanism**, is the planet's thermostat.
+> An atmosphere is a **balance of sources and sinks** that has been shifting for 4.6 billion years: volcanoes pour gas in, the sea and the rocks take it out, life turns it over, and the planet's gravity and temperature decide what leaks to space.
+>
+> The greenhouse gases are the ones that have a **dipole to shake** in the infrared; their abundance is set by cycles (water: days, methane: a decade, CO₂: a decade to millions of years), and the slowest cycle, **weathering against volcanism**, is the planet's thermostat.
 
 ![[fig_cl16_atmosphere.png]]
 *A: mean thermal speeds against one sixth of the escape speed (§2, assumed temperature 1000 K). B: lifetimes as exponential decay (§5). C: the one-layer model for Mars, Earth and Venus: it reproduces Earth within 15 K and misses Venus by 460 K (§3). Numbers: `scripts/cl_neena_numbers.py` (cl16), `scripts/fig_cl16_21.py`.*

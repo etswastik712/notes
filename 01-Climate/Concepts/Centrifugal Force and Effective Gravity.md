@@ -20,7 +20,9 @@ tags: [subject/climate, type/concept, taught, extra/book, extra/beyond, src/suha
 > | 🔵 **Extra · beyond** | Maclaurin flattening, WGS84 gravity at pole and equator |
 
 > [!definition] Definition
-> The **centrifugal acceleration** $+\Omega^2\mathbf R_\perp$ points outward from the rotation axis with magnitude $\Omega^2a\cos\varphi$ and depends on **position only**. Added to true gravity it gives the **effective gravity** $\mathbf g_{\rm eff}=\mathbf g^*+\Omega^2\mathbf R_\perp$, which is what a plumb line or a spirit level measures as "down".
+> The **centrifugal acceleration** $+\Omega^2\mathbf R_\perp$ points outward from the rotation axis with magnitude $\Omega^2a\cos\varphi$ and depends on **position only**.
+>
+> Added to true gravity it gives the **effective gravity** $\mathbf g_{\rm eff}=\mathbf g^*+\Omega^2\mathbf R_\perp$, which is what a plumb line or a spirit level measures as "down".
 
 > [!intuition] Pizza dough
 > Spin a ball of dough: it flows outward until its surface is perpendicular to the net force. The plastic Earth did the same and became an oblate spheroid; once it had, a resting object feels **no net horizontal force**, so the centrifugal force is used up and only the Coriolis force remains for moving things.

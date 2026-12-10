@@ -60,10 +60,14 @@ $$
 
 
 > [!example] 🖼 Reading the diagram: Slide 28: the table of numbers and the 3-D surface
-> The slide shows a $15\times10$ block of numbers (rows $0$–$14$, columns $0$–$9$, values $\approx25$–$100$) next to the surface they describe: each number *is* the elevation of one cell, and drawing a mesh through them gives the 3-D relief. Below it, a 2-D satellite image is combined with the 3-D DEM (“draping”) to give a bird's-eye view: colour comes from the image, geometry from the DEM.
+> The slide shows a $15\times10$ block of numbers (rows $0$–$14$, columns $0$–$9$, values $\approx25$–$100$) next to the surface they describe: each number *is* the elevation of one cell, and drawing a mesh through them gives the 3-D relief.
+>
+> Below it, a 2-D satellite image is combined with the 3-D DEM (“draping”) to give a bird's-eye view: colour comes from the image, geometry from the DEM.
 
 
-**Raster versus vector** (slide 28): a raster stores one value per cell of a regular grid (DEMs, imagery, slope maps); a vector stores geometric objects (points, lines, polygons) with coordinates and attributes (river lines, contours, faults). A GIS such as QGIS or Google Earth handles both; operations on rasters are matrix operations on $z_{ij}$, which is why all terrain analysis below is finite-difference calculus.
+**Raster versus vector** (slide 28): a raster stores one value per cell of a regular grid (DEMs, imagery, slope maps); a vector stores geometric objects (points, lines, polygons) with coordinates and attributes (river lines, contours, faults).
+
+A GIS such as QGIS or Google Earth handles both; operations on rasters are matrix operations on $z_{ij}$, which is why all terrain analysis below is finite-difference calculus.
 
 
 | Product | Method | Posting | Remark (approximate) |
@@ -102,7 +106,9 @@ $$
 > p=x_1^{\,\prime}-x_2^{\,\prime}=\frac{Bh}{H-h}\quad\Longleftrightarrow\quad h=\frac{H\,p}{B+p}\ \approx\ H\frac{p}{B}\ \ (h\ll H). \tag{12}
 > $$
 >
-> **4.** A point on the datum ($h=0$) has $p=0$; a taller point has a larger parallax. **Matching** the same feature in the two images (the “corresponding points” of slide 29) gives $p$, hence $h$ for every pixel; ASTER's forward- and backward-looking telescopes supply the two views ($B/H\approx0.6$), and the DEM is the resulting field $h(x,y)$.
+> **4.** A point on the datum ($h=0$) has $p=0$; a taller point has a larger parallax.
+>
+> **Matching** the same feature in the two images (the “corresponding points” of slide 29) gives $p$, hence $h$ for every pixel; ASTER's forward- and backward-looking telescopes supply the two views ($B/H\approx0.6$), and the DEM is the resulting field $h(x,y)$.
 >
 > **5.** The accuracy of $h$ is $\sigma_h\approx(H/B)\sigma_p$: a larger baseline-to-height ratio gives better vertical accuracy.
 
@@ -209,7 +215,9 @@ $$
 > | 10 | 94 % | 97 % |
 > | 20 | 98.4 % | 99.2 % |
 > | **26** | **99.0 %** | 99.5 % |
-> So **a 1 % slope error needs about 26 cells per wavelength** (18 for curvature): with a 30 m DEM, ridges and valleys with spacing below $\sim800$ m have slopes underestimated by more than 1 %, and those near $120$ m (4 cells) by a third. **Consequence:** slopes and curvature measured on a coarse DEM are *systematically too low*, and the bias grows with relief at short wavelengths; this is the quantitative reason for the warning on slide 25 about horizontal resolution and why LiDAR (1 m) is needed to see hillslope-scale curvature ([[LS12 Hillslope Transport and the Diffusion Equation]]).
+> So **a 1 % slope error needs about 26 cells per wavelength** (18 for curvature): with a 30 m DEM, ridges and valleys with spacing below $\sim800$ m have slopes underestimated by more than 1 %, and those near $120$ m (4 cells) by a third.
+>
+> **Consequence:** slopes and curvature measured on a coarse DEM are *systematically too low*, and the bias grows with relief at short wavelengths; this is the quantitative reason for the warning on slide 25 about horizontal resolution and why LiDAR (1 m) is needed to see hillslope-scale curvature ([[LS12 Hillslope Transport and the Diffusion Equation]]).
 
 ![[fig_ls03_grid_errors.png]]
 *Figure LS03.4. Left: recovered fraction of the true slope and curvature for a sine wave of wavelength $n$ cells. Right: lengthening of a path digitised on an 8-neighbour grid (next section).*
@@ -245,12 +253,30 @@ Drainage area is the variable through which rivers connect to discharge and stre
 
 <!-- ls-depth:LS03:2 -->
 > [!derivation] Derivation · 🔵 Extra · beyond / 🟡 book: from the flow-direction grid to the laws of drainage basins
-> **Contributing area.** If each cell passes all its water to one neighbour (D8), the area draining through cell $c$ is $A(c)=\Delta^2\times(1+\text{number of cells upstream})$, a sum computed in one pass if cells are processed from the highest to the lowest. That order works because water only flows downhill: every cell upstream of $c$ is higher than $c$, so its count is already final when $c$ is reached. A cell belongs to a *channel* where $A\ge A_c$ (the threshold): the number of stream cells in a basin therefore depends on a modelling choice, which is why the same DEM gives a sparser or denser network in different tutorials ([[LS20 GIS and TopoToolbox Practicals]]).
-> **Strahler order and Horton's laws.** Headwater channels have order 1; when two channels of order $u$ meet the result has order $u+1$, otherwise the higher order continues. Natural networks obey (empirically) *geometric* laws: the number of streams falls as $N_u\propto R_b^{-u}$ with the **bifurcation ratio** $R_b\approx3$–5, and the mean stream length grows as $\bar L_u\propto R_l^{u}$ with $R_l\approx1.5$–3.5. Geometric series in $u$ mean the network is *self-similar*: zooming in looks like the whole.
-> **Hack's law.** The length $L$ of the main stream grows with the area as $L=cA^{h}$, $c\approx1.4$ and $h\approx0.6$ ($L$, $A$ in km; e.g. $A=100\ \mathrm{km^2}$: $L=22$ km; $A=10^4$: 352 km). If basins were geometrically similar we would have $h=0.5$ ($A\propto L^2$); $h>0.5$ says large basins are relatively *elongated* (or their channels are wiggly, i.e. fractal). `[verify]` the constants against A&A ch. 11–12 (found: A&A discuss drainage density and "fractal primer" at PDF pp.368–369).
+> **Contributing area.** If each cell passes all its water to one neighbour (D8), the area draining through cell $c$ is $A(c)=\Delta^2\times(1+\text{number of cells upstream})$, a sum computed in one pass if cells are processed from the highest to the lowest.
+>
+> That order works because water only flows downhill: every cell upstream of $c$ is higher than $c$, so its count is already final when $c$ is reached.
+>
+> A cell belongs to a *channel* where $A\ge A_c$ (the threshold): the number of stream cells in a basin therefore depends on a modelling choice, which is why the same DEM gives a sparser or denser network in different tutorials ([[LS20 GIS and TopoToolbox Practicals]]).
+> **Strahler order and Horton's laws.** Headwater channels have order 1; when two channels of order $u$ meet the result has order $u+1$, otherwise the higher order continues.
+>
+> Natural networks obey (empirically) *geometric* laws: the number of streams falls as $N_u\propto R_b^{-u}$ with the **bifurcation ratio** $R_b\approx3$–5, and the mean stream length grows as $\bar L_u\propto R_l^{u}$ with $R_l\approx1.5$–3.5.
+>
+> Geometric series in $u$ mean the network is *self-similar*: zooming in looks like the whole.
+> **Hack's law.** The length $L$ of the main stream grows with the area as $L=cA^{h}$, $c\approx1.4$ and $h\approx0.6$ ($L$, $A$ in km; e.g. $A=100\ \mathrm{km^2}$: $L=22$ km; $A=10^4$: 352 km).
+>
+> If basins were geometrically similar we would have $h=0.5$ ($A\propto L^2$); $h>0.5$ says large basins are relatively *elongated* (or their channels are wiggly, i.e. fractal).
+>
+> `[verify]` the constants against A&A ch. 11–12 (found: A&A discuss drainage density and "fractal primer" at PDF pp.368–369).
 > - **Drainage density and hillslope length.** $D_d=\sum L_i/A$ (total channel length per unit area, A&A PDF p.368).
 > - Imagine parallel channels with spacing $s$ in a basin of area $A$: the channel length is $A/s$, so $D_d=1/s$ and a point on the ground is on average $s/4$ from the nearest channel (the distance to the nearest of two bounding channels is uniform on $[0,s/2]$), while the *flow path* from the divide to the channel has mean length $\bar\ell\approx s/2=1/(2D_d)$.
-> - **Numbers:** $D_d=0.5\ \mathrm{km^{-1}}$ (arid, permeable) gives $\bar\ell\approx1$ km; $D_d=2\ \mathrm{km^{-1}}$: 250 m; $D_d=10$: 50 m (badlands).
+> - **Numbers:** $D_d=0.5\ \mathrm{km^{-1}}$ (arid, permeable) gives $\bar\ell\approx1$ km;
+>
+>   $$
+>   D_d=2\ \mathrm{km^{-1}}:
+>   $$
+>
+>   250 m; $D_d=10$: 50 m (badlands).
 > - This single length sets the hillslope response time $\tau=\ell^2/D$ of [[LS01 Landscapes as Physical Systems]] and [[LS12 Hillslope Transport and the Diffusion Equation]], and the dominance of diffusive versus fluvial erosion ([[LS16 Fluvial Landscapes]]).
 
 > [!example] Why D8 is only a first approximation
@@ -283,9 +309,19 @@ Drainage area is the variable through which rivers connect to discharge and stre
 
 <!-- ls-depth:LS03:3 -->
 > [!derivation] Derivation · 🟡 Extra · book / 🔵 beyond: the hypsometric curve is a probability distribution (link to [[Probability - Course Map]])
-> Choose a point on the surface *uniformly by area*. Its elevation $h$ is a random variable with cumulative distribution $F(h)=P(\text{elevation}\le h)=1-a(h)$, where $a(h)=A(>h)/A_{tot}$ is the hypsometric curve of the slide. So: the **histogram** of elevations is the probability density $f(h)=-\mathrm da/\mathrm dh$; the **mean elevation** is $\langle h\rangle=\int_{h_{min}}^{h_{max}}a(h)\,\mathrm dh+h_{min}$ (area under the curve, the usual "$E[X]=\int P(X>x)\,dx$"); the **hypsometric integral** $(\langle h\rangle-h_{min})/(h_{max}-h_{min})$ is the *normalised mean*, between 0 and 1. A&A (ch. 2, [[geomorphology-the-mechanics-and-chemistry-of-landscapes-9780521519786-0521519780_compress.pdf#page=39|PDF pp.39–41]]) read the *whole Earth's* distribution: **bimodal**, with a continental hump (mean continental elevation $0.84$ km) and an oceanic hump (mean ocean depth $3.8$ km); about **29 %** of the surface is above sea level today and **36 %** at the Last Glacial Maximum when sea level was 120 m lower, because the shallow continental shelf is exposed.
-> **A two-box model** (29 % at $+0.84$ km, 71 % at $-3.8$ km) gives a mean elevation of $-2.45$ km relative to sea level (computed). A&A quote a mean elevation of "2.1 km" in the same section (the sign and reference are lost in the text extraction of the PDF: `[verify]` on the printed page), so the two-box model is within ~0.35 km of the full histogram: the **bimodality is the main structure**, the rest is detail.
-> **Why two humps?** Not a coincidence of tectonics but of *isostasy*: continental crust is thicker and lighter than oceanic crust, so it floats higher; pressure balance at depth fixes the *difference* in elevation (the "continental freeboard"). The calculation is in [[LS07 Isostasy]] ($\approx$ A&A Fig. 2.6) and the oceanic hump's depth from cooling in the same chapter.
+> Choose a point on the surface *uniformly by area*.
+>
+> Its elevation $h$ is a random variable with cumulative distribution $F(h)=P(\text{elevation}\le h)=1-a(h)$, where $a(h)=A(>h)/A_{tot}$ is the hypsometric curve of the slide.
+>
+> So: the **histogram** of elevations is the probability density $f(h)=-\mathrm da/\mathrm dh$; the **mean elevation** is $\langle h\rangle=\int_{h_{min}}^{h_{max}}a(h)\,\mathrm dh+h_{min}$ (area under the curve, the usual "$E[X]=\int P(X>x)\,dx$"); the **hypsometric integral** $(\langle h\rangle-h_{min})/(h_{max}-h_{min})$ is the *normalised mean*, between 0 and 1.
+>
+> A&A (ch. 2, [[geomorphology-the-mechanics-and-chemistry-of-landscapes-9780521519786-0521519780_compress.pdf#page=39|PDF pp.39–41]]) read the *whole Earth's* distribution: **bimodal**, with a continental hump (mean continental elevation $0.84$ km) and an oceanic hump (mean ocean depth $3.8$ km); about **29 %** of the surface is above sea level today and **36 %** at the Last Glacial Maximum when sea level was 120 m lower, because the shallow continental shelf is exposed.
+> **A two-box model** (29 % at $+0.84$ km, 71 % at $-3.8$ km) gives a mean elevation of $-2.45$ km relative to sea level (computed).
+>
+> A&A quote a mean elevation of "2.1 km" in the same section (the sign and reference are lost in the text extraction of the PDF: `[verify]` on the printed page), so the two-box model is within ~0.35 km of the full histogram: the **bimodality is the main structure**, the rest is detail.
+> **Why two humps?** Not a coincidence of tectonics but of *isostasy*: continental crust is thicker and lighter than oceanic crust, so it floats higher; pressure balance at depth fixes the *difference* in elevation (the "continental freeboard").
+>
+> The calculation is in [[LS07 Isostasy]] ($\approx$ A&A Fig. 2.6) and the oceanic hump's depth from cooling in the same chapter.
 
 
 ## Further slides explained one by one

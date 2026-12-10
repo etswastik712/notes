@@ -16,7 +16,9 @@ tags: [subject/chemistry, type/concept, taught, src/slides, status/draft]
 > 🟢 **taught:** [[chem pre-ms .pdf#page=18|slides 18–22]].
 
 > [!definition] Definition
-> **Equivalent:** identical $s$/$p$ composition and orientation (tetrahedral and octahedral molecules). **Non-equivalent:** a molecule such as $\mathrm{H_2O}$ divides its four $sp^3$-derived orbitals into a bonding subset (80 % $p$) and a non-bonding subset (70 % $p$); a trigonal bipyramid has three strong equatorial ($sp^2$) and two weaker axial ($dp$) hybrids.
+> **Equivalent:** identical $s$/$p$ composition and orientation (tetrahedral and octahedral molecules).
+>
+> **Non-equivalent:** a molecule such as $\mathrm{H_2O}$ divides its four $sp^3$-derived orbitals into a bonding subset (80 % $p$) and a non-bonding subset (70 % $p$); a trigonal bipyramid has three strong equatorial ($sp^2$) and two weaker axial ($dp$) hybrids.
 
 > [!intuition] In one picture
 > Equivalent hybrids are identical twins; non-equivalent hybrids are one family with two different jobs (bonding and lone pair, or axial and equatorial).

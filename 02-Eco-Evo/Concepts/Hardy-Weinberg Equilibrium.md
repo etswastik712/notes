@@ -16,7 +16,9 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, src/book, status/draft
 > 🟢 **taught:** [[09_Hardy-Weinberg.pdf#page=7|EE09 slides 6–11]]; Templeton Ch. 2, Hartl & Clark pp. 74–80
 
 > [!definition] Definition
-> In a large randomly mating population without selection, mutation or migration, allele and genotype frequencies are constant and $A_1A_1:A_1A_2:A_2A_2=p^2:2pq:q^2$. Reached in **one** generation (two if the sexes differ), **neutrally stable**, depends only on allele frequencies; $2pq\le\tfrac12$; rare alleles sit mostly in heterozygotes.
+> In a large randomly mating population without selection, mutation or migration, allele and genotype frequencies are constant and $A_1A_1:A_1A_2:A_2A_2=p^2:2pq:q^2$.
+>
+> Reached in **one** generation (two if the sexes differ), **neutrally stable**, depends only on allele frequencies; $2pq\le\tfrac12$; rare alleles sit mostly in heterozygotes.
 
 > [!intuition] In one picture
 > Random pairing of gametes from a gene pool gives genotypes p² : 2pq : q², and Mendelian inheritance alone never changes the pool.

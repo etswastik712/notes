@@ -24,7 +24,9 @@ tags: [subject/eco-evo, type/concept, taught, src/slides, status/draft]
 > Crowds slow people down. When a population is crowded each individual has less food, space or safety, so the average birth rate falls and the death rate rises.
 
 ## Forms and consequences
-A rate is density dependent if it varies with $N$. Writing the realised per-capita rate as $r'(N)$, the common forms are: **linear** ($r(1-N/K)$, logistic); **log-linear** ($\ln(N_{t+1}/N_t)=r(1-N/K)$, Ricker); **power** ($\lambda(1+aN)^{-\beta}$, Hassell); **theta-logistic** $r[1-(N/K)^\theta]$; and, at *low* density, **Allee** forms in which $r'$ rises with $N$ ([[Allee Effect]]).
+A rate is density dependent if it varies with $N$.
+
+Writing the realised per-capita rate as $r'(N)$, the common forms are: **linear** ($r(1-N/K)$, logistic); **log-linear** ($\ln(N_{t+1}/N_t)=r(1-N/K)$, Ricker); **power** ($\lambda(1+aN)^{-\beta}$, Hassell); **theta-logistic** $r[1-(N/K)^\theta]$; and, at *low* density, **Allee** forms in which $r'$ rises with $N$ ([[Allee Effect]]).
 
 > [!example] Compensation classes
 > - Look at the next-generation map $g(N)$ around $K$.

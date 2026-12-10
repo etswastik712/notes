@@ -101,7 +101,11 @@ tags: [subject/gravitation, type/chapter, extra/book, extra/beyond, src/book, st
 >
 > **1. Vary elapsed time at fixed endpoints.**
 >
-> A massive clock measures $\tau=\int s\,d\lambda$ with $s=\sqrt{-g_{\mu\nu}x'^\mu x'^\nu}$ and primes denoting any monotonic parameter. This integral has the same value after relabelling points on the path because $s\,d\lambda$ is unchanged. Vary the path with endpoints fixed. The derivative of $s$ with respect to $x'^\rho$ is $-g_{\rho\nu}x'^\nu/s$ and its derivative with respect to $x^\rho$ is $-(\partial_\rho g_{\mu\nu})x'^\mu x'^\nu/(2s)$. The Euler–Lagrange equation becomes
+> A massive clock measures $\tau=\int s\,d\lambda$ with $s=\sqrt{-g_{\mu\nu}x'^\mu x'^\nu}$ and primes denoting any monotonic parameter.
+>
+> This integral has the same value after relabelling points on the path because $s\,d\lambda$ is unchanged. Vary the path with endpoints fixed.
+>
+> The derivative of $s$ with respect to $x'^\rho$ is $-g_{\rho\nu}x'^\nu/s$ and its derivative with respect to $x^\rho$ is $-(\partial_\rho g_{\mu\nu})x'^\mu x'^\nu/(2s)$. The Euler–Lagrange equation becomes
 > $$
 > \frac{d}{d\lambda}\!\left(\frac{g_{\rho\nu}x'^\nu}{s}\right)
 > -\frac{\partial_\rho g_{\mu\nu}}{2s}x'^\mu x'^\nu=0 .
@@ -145,7 +149,9 @@ tags: [subject/gravitation, type/chapter, extra/book, extra/beyond, src/book, st
 
 <span class="scope-extra-book">extra · book</span> *Schutz chs. 6–7; Carroll §3, 5; Avtar geom.geodesics and geom.riemann-curvature*
 
-Consider a family of geodesics and a separation vector $\xi$ connecting equal affine parameters. Its Lie bracket with the tangent is $[\xi,u]=0$ by construction. Torsion freedom gives $\nabla_u\xi=\nabla_\xi u$. Differentiate once more and commute the two covariant derivatives, using $\nabla_u u=0$. With the convention of [[DM19 Metrics Connections and Curvature]],
+Consider a family of geodesics and a separation vector $\xi$ connecting equal affine parameters. Its Lie bracket with the tangent is $[\xi,u]=0$ by construction. Torsion freedom gives $\nabla_u\xi=\nabla_\xi u$.
+
+Differentiate once more and commute the two covariant derivatives, using $\nabla_u u=0$. With the convention of [[DM19 Metrics Connections and Curvature]],
 $$
 \frac{D^2\xi^\mu}{D\tau^2}=-R^\mu{}_{\alpha\nu\beta}u^\alpha\xi^\nu u^\beta.
 $$
@@ -258,7 +264,13 @@ flowchart LR
 
 > [!derivation]- Reasoning and checks
 > 1. Each derivative introduces $1/a$, so both the second derivative and the quadratic connection term acquire $1/a^2$. A nonlinear relabelling introduces an extra tangential acceleration.
-> 2. Euler–Lagrange gives $d(\partial L/\partial\dot\phi)/d\lambda=0$. Thus $p_\phi=g_{\phi\mu}\dot x^\mu$ is constant. When the cross term is present this includes $g_{\phi t}\dot t$, so $g_{\phi\phi}\dot\phi$ alone need not be constant.
+> 2. Euler–Lagrange gives
+>
+> $$
+> d(\partial L/\partial\dot\phi)/d\lambda=0.
+> $$
+>
+> Thus $p_\phi=g_{\phi\mu}\dot x^\mu$ is constant. When the cross term is present this includes $g_{\phi t}\dot t$, so $g_{\phi\phi}\dot\phi$ alone need not be constant.
 > 3. In the parallel-transported orthonormal frame the deviation equation reads $a_{\rm rel}=-c^2R^{\hat i}{}_{\hat0\hat i\hat0}\xi$ without summing that principal direction. Divide by $-c^2\xi$. The result has dimensions of inverse length squared.
 
 ## Provenance

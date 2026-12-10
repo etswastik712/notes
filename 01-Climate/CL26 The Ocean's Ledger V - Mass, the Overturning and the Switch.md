@@ -48,7 +48,9 @@ tags: [subject/climate, type/chapter, taught, extra/book, extra/beyond, src/joy,
 ## 1. The mass ledger
 <span class="scope-taught">taught</span> *O6 deck frames 1–2*
 
-Momentum (O4), salt (O5), and now **mass**: heavy water sinks, but sea level is not falling, so the same amount has to come back up somewhere. Today: where it sinks, where and how it comes up, how long the round trip takes, and whether it can stop. (Opening question carried from O5: along 165°W in the Pacific there is **no salty tongue from the north**. Why not?)
+Momentum (O4), salt (O5), and now **mass**: heavy water sinks, but sea level is not falling, so the same amount has to come back up somewhere.
+
+Today: where it sinks, where and how it comes up, how long the round trip takes, and whether it can stop. (Opening question carried from O5: along 165°W in the Pacific there is **no salty tongue from the north**. Why not?)
 
 > [!definition] Transport through a section · 🔵 Extra beyond
 > - Choose a normal direction. The signed volume transport is $Q=\int_A\mathbf u\cdot\mathbf n\,dA$ in $\mathrm{m^3\,s^{-1}}$.
@@ -80,7 +82,9 @@ Tracers (oxygen, CFCs, radiocarbon) show that deep water forms today **only at h
 ## 3. Why not the North Pacific?
 <span class="scope-taught">taught</span> *O6 deck frames 5–8*
 
-Both oceans get cold enough to freeze at high latitude (Stewart p. 215 as cited: every ocean makes ≈ −2 °C surface water and only the saltiest sinks; the North Pacific "is not salty enough to sink to the bottom"), so **temperature cannot be the difference**. The surfaces (WOCE annual means, Joy's boxes): **North Atlantic** 50–65°N, 40–10°W: S **35.1**, 10.3 °C; **North Pacific** 45–55°N, 160°E–140°W: S **32.8**, 8.4 °C: the Pacific is **2.3 g/kg fresher**.
+Both oceans get cold enough to freeze at high latitude (Stewart p. 215 as cited: every ocean makes ≈ −2 °C surface water and only the saltiest sinks; the North Pacific "is not salty enough to sink to the bottom"), so **temperature cannot be the difference**.
+
+The surfaces (WOCE annual means, Joy's boxes): **North Atlantic** 50–65°N, 40–10°W: S **35.1**, 10.3 °C; **North Pacific** 45–55°N, 160°E–140°W: S **32.8**, 8.4 °C: the Pacific is **2.3 g/kg fresher**.
 
 - Cool each to freezing at its own salinity (🔵 EOS-80, figure B): the North Pacific reaches **σ = 26.4 at −1.8 °C** (Joy: 26.4), still far lighter than the water at 2,000 m beneath it (σ 27.7): it **cannot sink far, however cold it gets**.
 - The salinity it would need at −1.8 °C to match 27.7 is **34.41**, i.e. **1.6 g/kg more** than it has (🔵).
@@ -259,11 +263,17 @@ $$y\,|1-y|=E,\qquad E=\frac{\beta S_0F}{k\alpha^2\Delta T^2}\ \text{(dimensionle
 <span class="scope-extra-beyond">extra · beyond</span> *Revision booklet pp. 12–13 · thermal wind and turnover check*
 
 > [!extra-beyond]+ 🔵 Extra (beyond): read the Southern Ocean return in thermal-wind terms
-> The tilted density field and the vertical shear of the Antarctic Circumpolar Current are related. With $z$ up, $y$ north and signed $f$, the zonal thermal-wind relation is $\partial_z u_g=(g/\rho_0 f)\partial_y\rho$. The sloping isopycnals connect deep water with the surface near Antarctica. Wind-driven upwelling, eddy compensation and interior mixing all contribute to the return; a steady geostrophic current does not itself climb a density surface.
+> The tilted density field and the vertical shear of the Antarctic Circumpolar Current are related. With $z$ up, $y$ north and signed $f$, the zonal thermal-wind relation is $\partial_z u_g=(g/\rho_0 f)\partial_y\rho$.
+>
+> The sloping isopycnals connect deep water with the surface near Antarctica.
+>
+> Wind-driven upwelling, eddy compensation and interior mixing all contribute to the return; a steady geostrophic current does not itself climb a density surface.
 > [[earth-and-climate/climate/lecture-notes-slides/EC2113 Module 3 Revision Booklet - The Ocean's Ledger.pdf#page=13|revision booklet p. 13]]
 
 > [!verify] Check the turnover ruler before quoting a number
-> The booklet gives $1.3\times10^{18}$ m³ and $15$–$20$ Sv for a whole-ocean estimate. Their ratio is about **2,100–2,750 years**, rather than the booklet's $1,000$–$2,000$ years. Using a smaller participating volume or a larger exchange transport gives a shorter time. Use Joy’s order-of-magnitude framing and distinguish it from the Atlantic transport measured by RAPID.
+> The booklet gives $1.3\times10^{18}$ m³ and $15$–$20$ Sv for a whole-ocean estimate. Their ratio is about **2,100–2,750 years**, rather than the booklet's $1,000$–$2,000$ years.
+>
+> Using a smaller participating volume or a larger exchange transport gives a shorter time. Use Joy’s order-of-magnitude framing and distinguish it from the Atlantic transport measured by RAPID.
 > [[earth-and-climate/climate/lecture-notes-slides/EC2113 Module 3 Revision Booklet - The Ocean's Ledger.pdf#page=12|revision booklet p. 12]]
 
 ## Provenance

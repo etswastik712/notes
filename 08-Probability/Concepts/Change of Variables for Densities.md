@@ -35,7 +35,9 @@ tags: [subject/probability, type/concept, taught, extra/beyond, src/lecture-note
 - $Y=e^X$ ($X\sim N(0,1)$): $f_Y=\varphi(\ln y)/y$. $Y=X^2$: $\frac{e^{-y/2}}{\sqrt{2\pi y}}$ (two roots). $Y=AX$: divide by $|\det A|$.
 - Polar coordinates (Jacobian $r$): iid $N(0,1)$ pairs give $R\sim$ Rayleigh and $\Theta\sim U[0,2\pi)$ independent.
 
-Used in: [[PR09 Change of Variables the Multivariate Normal and Products of Uniforms]], [[PR05 Continuous Random Variables]], [[PR08 Order Statistics and the Multinomial Distribution]]. Related: [[Cdf Method for Transformations]] · [[Probability Integral Transform]] · [[Box-Muller Transform]] · [[Rayleigh Distribution]] · [[Multivariate Normal Distribution]] · [[Joint Density Function]].
+Used in: [[PR09 Change of Variables the Multivariate Normal and Products of Uniforms]], [[PR05 Continuous Random Variables]], [[PR08 Order Statistics and the Multinomial Distribution]].
+
+Related: [[Cdf Method for Transformations]] · [[Probability Integral Transform]] · [[Box-Muller Transform]] · [[Rayleigh Distribution]] · [[Multivariate Normal Distribution]] · [[Joint Density Function]].
 
 ## Linked from
 ```dataview
