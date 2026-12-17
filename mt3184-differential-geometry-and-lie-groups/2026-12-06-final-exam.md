@@ -89,3 +89,8 @@ Final exam and its solutions.
 - [[mt3184-differential-geometry-and-lie-groups/2026-10-16-october-12-16]]: flows, completeness, and Lie derivative $\mathcal L_V W = [V, W]$ (Q6, Q7)
 - [[mt3184-differential-geometry-and-lie-groups/2026-11-18-november-16-20]]: $\mathrm{Ad}$, $\mathrm{ad}$, and abelian group $\iff$ abelian Lie algebra (Q2, Q7)
 - [[mt3184-differential-geometry-and-lie-groups/2026-11-16-hw11]]: homework on $\mathrm{Ad}$, $\mathrm{ad}$, and flows of left-invariant fields (Q7)
+
+<!-- kurooto:materialf5e4398f -->
+## Concepts in DG Final solutions
+[[zettel/involutive-distribution-from-a-lie-subgroup]]
+<!-- /kurooto:materialf5e4398f -->
