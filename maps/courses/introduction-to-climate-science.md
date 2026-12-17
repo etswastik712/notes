@@ -90,6 +90,7 @@ Notes folder: introduction-to-climate-science/. Exam prep: [[introduction-to-cli
 - 2026-11-06: Tutorial that day held in NLH; bring laptops. (Classroom)
 - 2026-11-10: This week (week of 2026-11-09) there are no tutorials; all three class days are lectures at NLH. No extra lecture is planned during the week or weekend. [Classroom](https://classroom.google.com/c/ODY5MDg2NTA1Mzg0/p/ODkxMDQ1NDk2OTgx)
 - 2026-11-19: Course website fully updated, including the three-box ocean model covered that day. [Classroom](https://classroom.google.com/c/ODY5MDg2NTA1Mzg0/p/OTAwMzc2MjM5Njc4)
+- 2026-12-13: Class statistics and grade boundaries posted (grade figures omitted under the no-grades rule). [Classroom](https://classroom.google.com/c/ODY5MDg2NTA1Mzg0/p/ODk0MjgwMzgyNjk3)
 
 ## Concepts
 - [[zettel/surface-temperature-field-survey]] Surface Temperature Field Survey
