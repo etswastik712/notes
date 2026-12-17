@@ -59,6 +59,7 @@ Notes folder: intro-to-proofs/. Exam prep: [[intro-to-proofs/exam-prep]]. Their 
 - 2026-11-18: Batch 1: team quiz (Assignments 6-9) questions and solutions posted ([[intro-to-proofs/2026-11-18-team-quiz-assignments-6-9-with-solutions]]); quiz papers can be collected from office A-459 on 2026-11-18 6:00-6:30 PM or 2026-11-19 4:00-5:00 PM ([Classroom](https://classroom.google.com/c/ODcxNTUyOTc2ODA3/p/ODkxMzgyNzY5NTMy)). On 2026-11-19 the instructor added she is in the office till 6 PM for collection.
 - 2026-11-28: corrected papers viewing announced for 2026-11-29 at 2:00 PM on third floor, main building ([Classroom](https://classroom.google.com/c/ODcxNTUyOTc2ODA3/p/ODkzODM5NzA5MTAz)) (rescheduled, see 2026-11-29).
 - 2026-11-29: answer sheet viewing session rescheduled to Tuesday 2026-12-01 at 5:30 PM (venue to be confirmed on Tuesday) ([Classroom](https://classroom.google.com/c/ODcxNTUyOTc2ODA3/p/ODkzODQ2MDMwNjQy)).
+- 2026-12-01: corrected answer sheet viewing postponed from 2026-12-01 to 2026-12-02, 11:00 AM–12:00 noon, initially in Madhava Hall ([Classroom](https://classroom.google.com/c/ODcxNTUyOTc2ODA3/p/OTAxNjcyOTUzODgx)) and then moved to Room 41 near CCD ([Classroom](https://classroom.google.com/c/ODcxNTUyOTc2ODA3/p/ODkzOTMwNzUzMTgy)).
 
 ## Concepts
 - [[zettel/well-ordering-principle]] Well-Ordering Principle

@@ -9,9 +9,9 @@ trust_tier: agent_written
 
 <!-- kurooto:exam-prep (kept current by Kurooto from your courses; write your own notes outside these markers) -->
 ## Next assessment
-Nothing further is announced yet (no end-semester date in the notes). Most recent: Quiz 3, set for Tuesday 2026-11-17, 12:00–1:00 pm, during the TA session (postponed from 2026-11-10; confirmed by the announcement of 2026-11-14). Its syllabus was Crystal Field Theory and related topics, explicitly NOT molecular orbital theory (MOT) and NOT π-bonding. Reading for it: Shriver & Atkins, Inorganic Chemistry, 5th ed., pp. 473–483; Huheey, Keiter & Keiter, 4th ed., international online edition pp. 394–413 (library hard copy, Pearson 4th ed., pp. 424–444). Past: Quiz 1 (2026-09-08, Structure and Bonding up to and including MOT), the midsem (date not in the notes), Quiz 2 (2026-10-21, redox chemistry, Shriver & Atkins Ch. 5, pp. 147–161). The Quiz 2 paper was to be distributed at NLH in class on 2026-11-10.
+No upcoming assessments; the end-semester exam has already taken place (paper showing was on Monday 2026-12-07, already past; exact exam date is not in the notes). Earlier: Quiz 3, set for Tuesday 2026-11-17, 12:00–1:00 pm, during the TA session (postponed from 2026-11-10; confirmed by the announcement of 2026-11-14). Its syllabus was Crystal Field Theory and related topics, explicitly NOT molecular orbital theory (MOT) and NOT π-bonding. Reading for it: Shriver & Atkins, Inorganic Chemistry, 5th ed., pp. 473–483; Huheey, Keiter & Keiter, 4th ed., international online edition pp. 394–413 (library hard copy, Pearson 4th ed., pp. 424–444). Past: Quiz 1 (2026-09-08, Structure and Bonding up to and including MOT), the midsem (date not in the notes), Quiz 2 (2026-10-21, redox chemistry, Shriver & Atkins Ch. 5, pp. 147–161). The Quiz 2 paper was to be distributed at NLH in class on 2026-11-10.
 
-New reading (announcement 2026-11-18, "Lecture Notes for MOT/LFT"): Shriver & Atkins 5th ed. pp. 483–487 and Huheey, Keiter & Keiter 4th ed. pp. 413–424, covering MOT/ligand field theory (Classroom: announcement 2026-11-18). This is probably material for later assessments; the post names no quiz or date.
+New reading (announcement 2026-11-18, "Lecture Notes for MOT/LFT"): Shriver & Atkins 5th ed. pp. 483–487 and Huheey, Keiter & Keiter 4th ed. pp. 413–424, covering MOT/ligand field theory (Classroom: announcement 2026-11-18).
 
 ## Covered so far
 - [[ch2113-principles-of-inorganic-chemistry-august-20/2026-08-10-lecture-notes-1-and-2]]: Lewis structures (resonance, formal charge, oxidation number) and VSEPR
@@ -83,5 +83,5 @@ New reading (announcement 2026-11-18, "Lecture Notes for MOT/LFT"): Shriver & At
 - Phosphorus oxides/sulfides (P4O6, P4S10 reactions), silicates and low-valent/organometallic main group topics have no notes yet.
 - Slide statements to verify against the textbook: "more nodes, higher symmetry" (MOT rule 1) and the SF6 orbital labels.
 - The RMgX product in Tutorial 4 Q9 is drawn unclearly on the answer sheet.
-- Midsem and end-semester dates are not in the notes.
+- Exact midsem and end-semester exam dates are not in the notes (end-sem paper showing took place on 2026-12-07).
 <!-- /kurooto:exam-prep -->
