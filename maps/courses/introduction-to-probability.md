@@ -135,3 +135,4 @@ Own notes: [[08-Probability/Probability - Course Map]]: their probability course
 - 2026-11-19: Quiz 6 papers shown to Batch 5 on 2026-11-19, 4:30-5:30 PM; others may email for marks or view papers on 2026-11-20 (time to be announced). (Classroom)
 - 2026-11-28: Video review lecture posted. See [[introduction-to-probability/2026-11-28-video-review-lecture]]. (Classroom)
 - 2026-11-29: Final exam scripts will be shown to students on Wednesday 2 December 2026 around 5:30 PM in NLH. (Classroom)
+- 2026-12-11: Final grade boundaries and distribution posted (F/D 25.9 = half of median, D/C 35.77, C/C+ 45.64, C+/B 55.51, B/B+ 65.38, B+/A 75.25, A/A+ 85.12; highest score 99.00; counts: 60 F, 34 D, 31 C, 36 C+, 42 B, 32 B+, 34 A, 23 A+). (Classroom)
