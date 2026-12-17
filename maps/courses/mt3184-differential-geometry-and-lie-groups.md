@@ -68,3 +68,4 @@ Exam prep: [[mt3184-differential-geometry-and-lie-groups/exam-prep]]
 - 2026-11-18: the 2026-11-19 tutorial has only one small question, so the rest of the lecture is a quick revision of the theory. Test 2 is returned on Tuesday 2026-11-24; graded answer sheets can be collected from the instructor's office between 11:30 and 12:00 that day.
 - 2026-11-23: reminder to check uploaded Test 2 solutions before collecting graded answer sheets on Tuesday 2026-11-24 between 11:30 and 12:00.
 - 2026-12-05: final exam graded answer sheets could be viewed in the instructor's office on Monday 2026-12-07 between 11:30 and 12:00 (end-of-semester wrap-up).
+- 2026-12-12: course grading statistics posted (median 58.75; cutoffs: A+ >=90, A >=80, B+ >=65, B >=55, C+ >=45, C >=35, D >=29.375 [median/2], F <29.375) ([Classroom](https://classroom.google.com/c/ODcxNDQxOTU2MDk4/p/ODk0MjcyMzQ4MDA5)).
