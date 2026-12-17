@@ -9,7 +9,7 @@ trust_tier: agent_written
 
 <!-- kurooto:exam-prep (kept current by Kurooto from your courses; write your own notes outside these markers) -->
 ## Next assessment
-Not announced yet. Quiz 2 was held 2026-10-29 (Thursday tutorial slot; calculators allowed; Classroom, posted 2026-10-21); its answer scripts were shown on 2026-11-17 in LHC 101 (16:00-17:30, two roll-number slots). The midsem is past (solutions 2026-09-24); its rule was no formula sheet, so memorise the formulas below. The newest material is Tutorial VII and the notes of 2026-11-16 (2-d Schrödinger equation in polar coordinates, angular momentum, circular well, hydrogen atom), together with Tutorial V-VI and the barrier and Ehrenfest notes, so these are likely topics for whatever comes next (inferred, not announced).
+Not announced yet (endsem already held; answer sheets were shown on 2026-12-03, 17:00-18:30, in LHC 304, 305 and 306 after moving from Seminar Room 31; Classroom). Earlier assessments: Quiz 2 was held 2026-10-29 (answer scripts shown 2026-11-17 in LHC 101) and the midsem is past (solutions 2026-09-24; rule was no formula sheet).
 
 ## Covered so far
 - [[ph2113/2026-08-04-lectures-1-2-double-slit-and-compton]]: double-slit, amplitudes vs probabilities, which-path, photoelectric effect, Compton observations and momentum balance
@@ -146,7 +146,7 @@ Not announced yet. Quiz 2 was held 2026-10-29 (Thursday tutorial slot; calculato
 - Hydrogen quantum numbers, degeneracy $n^2$, and the dimensional-analysis energy and length scales: [[ph2113/2026-11-16-hydrogen-atom-3d-notes]].
 
 ## Gaps
-- No assessment announced after Quiz 2 (2026-10-29); its marks and syllabus were never stated. Formula sheets were not allowed at the midsem, so formulas above need to be memorised.
+- Endsem already held (date not in Classroom posts seen; answer sheets shown 2026-12-03), and no later assessment is announced. Quiz 2 (2026-10-29) marks and syllabus were never stated in Classroom posts. Formula sheets were not allowed at the midsem, so formulas above need to be memorised.
 - Tutorials V, VI and VII have no posted solutions; the minimum-$V_0a^2$ value, the sketches, the Ehrenfest derivation, the $C,D$ expressions and the Tutorial VII derivations are derived or described in the notes, not posted. The double-well figure was not extracted from the PDF, so the layout comes from the problem text. Tutorial VI's explicit $T$ for the barrier with $E>V_0$ is not worked in the note (only the matching conditions and the $k<k_0$ discussion).
 - Tutorial VII's radial equation as extracted has $l^2/r^2$ possibly outside the $2m/\hbar^2$ bracket; the dimensionally consistent form is used above. Check the PDF.
 - Hydrogen_atom.pdf prints $R_{2,0}=\frac1{\sqrt2}a^{-3/2}(2-r/a)e^{-r/2a}$, which integrates to 4 rather than 1 (the normalised function has $1-r/2a$, or a prefactor $1/2\sqrt2$); likely a sheet or extraction slip. The hydrogen sheet leaves the radial algebra to Griffiths, the normalisation of $Y_{l,m}$ unworked, and asks (unanswered) for the peak of the 1s radial density and the patterns in the radial functions; the Bessel zeros in the circular well come only from the notebook's code (outputs and figures not extracted).
