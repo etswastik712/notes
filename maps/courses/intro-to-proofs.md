@@ -60,6 +60,7 @@ Notes folder: intro-to-proofs/. Exam prep: [[intro-to-proofs/exam-prep]]. Their 
 - 2026-11-28: corrected papers viewing announced for 2026-11-29 at 2:00 PM on third floor, main building ([Classroom](https://classroom.google.com/c/ODcxNTUyOTc2ODA3/p/ODkzODM5NzA5MTAz)) (rescheduled, see 2026-11-29).
 - 2026-11-29: answer sheet viewing session rescheduled to Tuesday 2026-12-01 at 5:30 PM (venue to be confirmed on Tuesday) ([Classroom](https://classroom.google.com/c/ODcxNTUyOTc2ODA3/p/ODkzODQ2MDMwNjQy)).
 - 2026-12-01: corrected answer sheet viewing postponed from 2026-12-01 to 2026-12-02, 11:00 AM–12:00 noon, initially in Madhava Hall ([Classroom](https://classroom.google.com/c/ODcxNTUyOTc2ODA3/p/OTAxNjcyOTUzODgx)) and then moved to Room 41 near CCD ([Classroom](https://classroom.google.com/c/ODcxNTUyOTc2ODA3/p/ODkzOTMwNzUzMTgy)).
+- 2026-12-14: final grade cut-off boundaries posted: F/D 38.00 (half of median), D/C 47, C/C+ 55, C+/B 61, B/B+ 75, B+/A 83, A/A+ 92; highest score 99.50; class distribution 5 F, 1 D, 8 C, 3 C+, 22 B, 19 B+, 21 A, 9 A+ ([Classroom](https://classroom.google.com/c/ODcxNTUyOTc2ODA3/p/OTAzMzMzMzgzNTMz)).
 
 ## Concepts
 - [[zettel/well-ordering-principle]] Well-Ordering Principle
