@@ -29,6 +29,7 @@ Exam prep: [[mt3184-differential-geometry-and-lie-groups/exam-prep]]
 - [[mt3184-differential-geometry-and-lie-groups/2026-11-16-midsem-exam]] Midsem Exam and solutions (2026-11-16)
 - [[mt3184-differential-geometry-and-lie-groups/2026-11-18-november-16-20]] November 16-20 (2026-11-18)
 - [[mt3184-differential-geometry-and-lie-groups/2026-11-23-test-ii]] Test II (2026-11-23)
+- [[mt3184-differential-geometry-and-lie-groups/2026-12-06-final-exam]] Final exam (2026-12-06)
 
 ## Tasks
 - [ ] HW4 (due date not given) [Classroom](https://classroom.google.com/c/ODcxNDQxOTU2MDk4/a/ODc2MTEzMjkzNTYz/details) — [[mt3184-differential-geometry-and-lie-groups/2026-08-27-hw4]]
@@ -51,6 +52,7 @@ Exam prep: [[mt3184-differential-geometry-and-lie-groups/exam-prep]]
 - 2026-11-02: second class test, on all material related to HW6-HW9 (announced 2026-10-26; time not given, the usual Monday class slot is 15:00).
 - 2026-11-16: the proof of Theorem 20.16 (complete g-actions are infinitesimal generators of G-actions, G simply connected), taught on 2026-11-17, will not be in the final exam. Midsem paper and solutions are filed in [[mt3184-differential-geometry-and-lie-groups/2026-11-16-midsem-exam]].
 - 2026-11-26 10:00-12:00: final exam, on the material of HW5-HW11 (announced 2026-11-18).
+- 2026-12-06: final exam paper (dated 2026-11-26) and solutions posted, filed in [[mt3184-differential-geometry-and-lie-groups/2026-12-06-final-exam]].
 
 ## Announcements
 - 2026-09-10: the lecture on 17 September is cancelled; a replacement class on Saturday 12 September at 12pm. Questions from the homework or topics to revise were to be emailed by Monday 14 September, 10am.
