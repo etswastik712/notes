@@ -9,7 +9,9 @@ trust_tier: agent_written
 
 <!-- kurooto:exam-prep (kept current by Kurooto from your courses; write your own notes outside these markers) -->
 ## Next assessment
-All scheduled evaluations (6 tutorial quizzes, mid-semester, and final examination) are completed, and final grade boundaries and distribution were posted on 2026-12-11 (Classroom). Final exam scripts were scheduled to be shown to students on Wednesday 2 December 2026 around 5:30 PM in NLH (Classroom, post of 2026-11-29). The video review lecture promised after the cancellation of the 19 November in-person lecture was posted on 2026-11-28 (Classroom: [[introduction-to-probability/2026-11-28-video-review-lecture]]). Evaluation scheme: best 4 of 6 quizzes count (40 points), mid-semester 30 points, final examination 30 points (Classroom, 2026-08-05). All quizzes (1 to 6) and the mid-semester examination have concluded and were shown/checked across batches.
+Re-exam for eligible students: Tuesday 29 December 2026, 3:00-5:00 PM (Classroom, post of 2026-12-14). Syllabus: whole semester material. Passing requirement: score above 25.9%. Pattern: focus on HW assignments, quizzes, and both mid-term and final exams.
+
+Earlier evaluations (6 tutorial quizzes, mid-semester, and final examination) concluded earlier, and final grade boundaries and distribution were posted on 2026-12-11 (Classroom). Final exam scripts were scheduled to be shown to students on Wednesday 2 December 2026 around 5:30 PM in NLH (Classroom, post of 2026-11-29). The video review lecture promised after the cancellation of the 19 November in-person lecture was posted on 2026-11-28 (Classroom: [[introduction-to-probability/2026-11-28-video-review-lecture]]). Evaluation scheme: best 4 of 6 quizzes count (40 points), mid-semester 30 points, final examination 30 points (Classroom, 2026-08-05).
 
 ## Covered so far
 - [[introduction-to-probability/2026-08-05-why-study-probability]]: applications of probability and why statistics needs it (motivation only)
@@ -173,6 +175,7 @@ All scheduled evaluations (6 tutorial quizzes, mid-semester, and final examinati
 - Outline the proof of the CLT via mgfs ($L=\ln M$, $L(0)=L'(0)=0$, $L''(0)=1$, L'Hôpital twice). Practise: [[introduction-to-probability/2026-11-18-week-7-lectures-summary]].
 
 ## Gaps
+- Re-exam (2026-12-29, 3:00-5:00 PM): venue and eligibility criteria/list are not stated in the 2026-12-14 post; the post advises focusing on HW assignments, quizzes, and both mid-term and final exams, though the final exam question paper/solutions are not in the filed notes.
 - The 5, 6 and 19 August class notes and the Quiz 1 solutions were filed late (in October) from the Classroom posts. The 12, 13 and 20 August class notes and the 14 and 21 August sheets are filed; the 17-18 August lectures have no class notes in the Classroom posts seen so far.
 - The 19 August notes leave the dice example (are $A,B,C$ independent?) and the plane-search and medical-test examples as questions, without written answers; the 19 August posts list the first die's "head" although the events are about dice, so the exact events are inferred.
 - The first version of the 21 August sheet (post of 2026-08-19, file ending 19igWD) was incomplete (problem 6 blank) and was not filed separately; the 11-problem version of 2026-08-20 is the one covered.

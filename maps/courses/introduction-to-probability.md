@@ -69,6 +69,7 @@ Own notes: [[08-Probability/Probability - Course Map]]: their probability course
 - 2026-11-20: Last remedial class before the exams, 9:00 PM, Madhava Hall (Classroom, post of 2026-11-18).
 - 2026-11-20: Quiz 6 copies for Batch 7 (LHC 107) could be viewed in Room 461 after 4:30 PM that day, shown by Dr. Anuj; marks can also be asked of the instructor by email. Already past. Other batches had their own slots (Batch 8 and Batch 2 in Office 433 on 2026-11-20; Batch 5 in Office 433, 2-3 PM; LHC 101 and LHC 103 in front of Madhava Hall, Saturday 2026-11-21, 2 PM). (Classroom)
 - 2026-12-02: Final exam scripts will be shown to students on Wednesday 2 December 2026 around 5:30 PM in NLH. (Classroom, post of 2026-11-29)
+- 2026-12-29: Re-exam for eligible students, 3:00-5:00 PM. Syllabus: whole semester material. Passing requirement: score above 25.9%. Pattern: focus on HW assignments, quizzes, and both mid-term and final exams. [Classroom](https://classroom.google.com/c/ODU1NzM1NTQwMTI1/p/ODk0MzAxNDIzNjY3) (post of 2026-12-14).
 
 ## Announcements
 - 2026-08-28: Strict rule for quizzes and exams: no electronic gadget of any kind on your person. Anyone caught with a phone gets 0 for that quiz, with no exceptions. (Classroom)
