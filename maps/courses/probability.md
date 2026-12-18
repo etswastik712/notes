@@ -14,6 +14,7 @@ Kept up to date by jarvis each night; the rest of the page is yours.
 
 ### Timeline
 - **2026-11-13** | exam — Introduction to Probability: quiz 6 at 12:00
+- **2026-12-29** | exam — Introduction to Probability: re-exam at 15:00
 <!-- /kurooto:course-overview -->
 
 <!-- kurooto:hubs -->
