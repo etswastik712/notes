@@ -123,6 +123,7 @@ SORT chapter ASC
 
 ## Revision
 - A printable formula sheet: [[pa-formula-sheet.pdf]] (2 pages).
+- **End-sem (added 2026-12-22), ≈ 2 hours:** [[MT2133 End-Sem Part A - Taught Material]] (everything taught from induction onward: PMI, strong induction, WOP and their equivalence, the 3 black boxes, Peano (excluded), construction of $\mathbb Z$, groups/subgroups/cyclic, with A8–A10 and team-quiz problems worked) and [[MT2133 End-Sem Part B - Parallel Advanced]] (harder parallel results and a mixed exam set).
 - **Quiz 2026-11-13 (induction and WOP assignments: Assignment 8 Q6–Q7, Assignment 9 Q1–Q4): [[Proofs Quiz Prep]]**: every problem mapped to its full solution (added 2026-11-12 to PA08, PA09, PA10), the principles, writing rules, patterns, traps and a 12-question self-test; everything related is tagged `#quiz/pa-induction`, `#quiz/pa-strong`, `#quiz/pa-wop` (search `tag:#quiz/proofs`).
 - Practice with solutions lives at the end of each chapter (10–15 problems per chapter, PA01–PA10); the assignments themselves are worked in the chapters.
 
