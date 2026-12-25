@@ -15,11 +15,11 @@ Kept up to date by jarvis each night; the rest of the page is yours.
 ### Key concepts
 - [[zettel/streamflow|Streamflow]]
 - [[zettel/bedrock-river|Bedrock River]]
+- [[zettel/planck-function|Planck Function]]
 - [[zettel/flow-accumulation-map|Flow Accumulation Map]]
 - [[zettel/ice-albedo-feedback|Ice-Albedo Feedback]]
 - [[zettel/infrared-flux-temperature-feedback|Infrared Flux-Temperature Feedback]]
 - [[zettel/lie-algebra-ideal-and-normal-subgroup-correspondence|Lie Algebra Ideal and Normal Subgroup Correspondence]]
-- [[zettel/planck-function|Planck Function]]
 - [[zettel/stefan-boltzmann-law|Stefan-Boltzmann Law]]
 - [[zettel/hack-s-rule|Hack's Rule]]
 - [[zettel/knickpoint-migration|Knickpoint Migration]]
