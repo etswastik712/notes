@@ -1,0 +1,9 @@
+tags:: timetable
+- Monday
+	- 09:00-10:00 
+- Tuesday
+- Wednesday
+- Thursday
+- Friday
+- Saturday
+- Sunday
