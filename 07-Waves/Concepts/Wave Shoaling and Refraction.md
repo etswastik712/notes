@@ -55,3 +55,4 @@ LIST FROM [[]] AND -#type/moc SORT file.name ASC
 ## Across subjects
 - [[CL07 Optical Properties of the Atmosphere]] (Climate): the same Snell law for light
 - [[Longshore Drift]] (Landscapes): the breaker angle $\alpha_b$ is the input to the drift
+- [[Rossby Wave Source]] (Climate): stationary Rossby rays bend towards larger $K_s$ just as water waves bend towards slower phase speed: both follow Snell's law with a conserved wavenumber.

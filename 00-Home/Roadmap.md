@@ -26,6 +26,8 @@ Order of work, with the reasons from [[Subject Map]]. Status of each item is tra
 
 All 15 climate chapters now follow the v2 standard.
 
+**Sub-vault (2026-12-26):** [[Global Circulation - Course Map|Global Circulation and Air–Sea Interaction]], GC01–GC32, self-study beyond the course; first drafts written and deepened from the textbooks (about 128,600 words); further deepening possible.
+
 ## Phase 1b: Ecology and Evolution
 | Step | Work | Status |
 |---|---|---|

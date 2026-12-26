@@ -41,3 +41,4 @@ LIST FROM [[]] AND -#type/moc SORT file.name ASC
 - [[Diffusion Equation]] (Thermodynamics): the continuum limit; [[Wright-Fisher Drift as Diffusion]] (Eco-Evo): a random walk in gene frequency
 - [[Gaussian Integral]] (Foundations): the normalisation of the kernel
 - [[TH06 From Kinetic Theory to Statistical Mechanics]] (Thermodynamics): molecular collisions are a random walk of the velocity and position of a molecule; the mean free path and collision time give $D=\ell^2/2\tau$.
+- [[Red-Noise Null Hypothesis]] (Climate): the ocean mixed layer adds up random weather like a random walk, with a damping term that finally limits the spread.

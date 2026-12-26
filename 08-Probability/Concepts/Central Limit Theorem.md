@@ -52,3 +52,6 @@ LIST FROM [[]] AND -#type/moc SORT file.name ASC
 
 ## Continued in Part II (added 2026-10-30)
 - A proof by cumulant scaling ($\kappa_n(y)\propto N^{1-n/2}$), the Lévy/Cauchy failure case, and the energy of $N$ ideal-gas atoms as an exact Gamma law (skewness $\sqrt{8/3N}$): [[SM01 Probability Large Numbers and Information]] §4, [[SM03 The Canonical Ensemble]] §3.2 ([[Cumulant]], [[Cauchy Distribution]]).
+
+## Across subjects
+- [[Signal-to-Noise of Teleconnections]] (Climate): averaging many model runs reduces chance as $1/\sqrt n$, which is what separates a forced teleconnection from noise.

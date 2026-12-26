@@ -27,3 +27,6 @@ Used in: [[SM04 Kinetic Theory and the Boltzmann Equation]]. Related: [[Boltzman
 ```dataview
 LIST FROM [[]] AND -#type/moc SORT file.name ASC
 ```
+
+## Across subjects
+- [[Parameterisation]] (Climate): both close a hierarchy by assuming what the unresolved motion looks like statistically; the closure, not the exact equations, brings in irreversibility.

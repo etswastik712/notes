@@ -44,3 +44,6 @@ Related zettel: [[zettel/harmonic-oscillator-excited-states-generation|Harmonic 
 ```dataview
 LIST FROM [[]] AND -#type/moc SORT file.name ASC
 ```
+
+## Across subjects
+- [[Equatorial Rossby Wave]] (Climate): with $f=\beta y$ the equation for the meridional wind is the Schrödinger equation of the oscillator; the same Hermite functions and ladder operators give the trapped equatorial modes.

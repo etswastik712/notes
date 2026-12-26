@@ -288,7 +288,7 @@ $$\frac{\partial\phi}{\partial t}=\frac12\frac{\partial^2}{\partial p^2}\Big[\fr
 >
 > **Try:** N = 4 (square lattice): the second-rank curve is a circle, the fourth-rank curve is a four-lobed 'square' with 33% anisotropy: random walks on a square lattice diffuse isotropically but a square lattice gas would not give isotropic fluid flow. N = 6: both curves are circles. N = 3: also isotropic at both ranks, but three directions have no opposites (no head-on collisions). Tilt the phase to see that the anisotropy is intrinsic, not an artefact of the axes.
 >
-> [▶ Open the tool in your browser](../Assets/interactive/th_lattice_isotropy.html) · [absolute link](file:///home/swastik/Documents/notes/Assets/interactive/th_lattice_isotropy.html) · all tools and coverage: [[Interactive Tools]]
+> [▶ Open the tool in your browser](../../Assets/interactive/th_lattice_isotropy.html) · [absolute link](file:///home/swastik/Documents/notes/Assets/interactive/th_lattice_isotropy.html) · all tools and coverage: [[Interactive Tools]]
 
 <!-- interactive:end -->
 

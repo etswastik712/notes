@@ -11,7 +11,20 @@ tags: [meta, type/meta]
 > 4. Before ending: update *Last session* and *Next actions*; run the link check (see [[Toolkit]]).
 > 5. Work in the order *read primary sources → compute/verify numbers → write note → figures → handout → update indices*.
 
-## Current handoff · 2026-12-10
+## Current handoff · 2026-12-26 · Global circulation sub-vault
+
+**Request (user, 2026-12-26):** collect papers, reviews, wiki and books on global circulation, climate and air–sea interaction, and build a sub-vault *inside* `01-Climate/`, as extensive and detailed as the climate vault itself.
+
+- **Written:** all 32 chapters GC01–GC32 as first drafts (about 128,600 words; the climate course has about 177,000 in 30 chapters), 114 concept notes, [[Global Circulation - Course Map]], [[Global Circulation - Library]], 36 figures (`scripts/fig_gc01.py`–`fig_gc32.py`, `fig_gc_books.py`), 24 interactive tools. The user has not reviewed structure or style yet.
+- **Each chapter has:** main text, *Going deeper* sections, *Reading the papers* (19 chapters), practice, *Longer problems* with solutions, Provenance. Numbers of the deeper sections: `scripts/gc_deeper_numbers.py`, and `scripts/gc_book_numbers.py` for the sections written from the textbooks.
+- **Book pass (2026-12-26):** the user's downloaded books are in the library; every chapter got new *Going deeper* sections from them, plus *Problems on the book sections* with solutions. Insert more with `scripts/gc_add_sections.py` (format in its docstring; safe to re-run). Not used or only partly read: see [[Sources]].
+- **Next:** longer chapters (thinnest first: GC28, GC10, GC22, GC29, GC15); new chapters on marine low clouds, sea ice and the air above it, the tropical Atlantic, past circulations; check statements marked "general knowledge" against sources; add missing papers by hand.
+- **Library:** `earth-and-climate/climate/books/circulation-air-sea/` (gitignored). Lists of papers that must be fetched by hand (open copies that refuse scripts; papers with no free copy) are in the library note. Re-run `scripts/gc_fetch_papers.py`, `scripts/gc_extract_text.sh`, `scripts/gc_library_note.py` after adding files. Scans without a text layer: `sh scripts/gc_ocr.sh <basename>`.
+- **Rules used here:** self-study, so no scope chips; concepts come from `scripts/spec_gc_concepts.py`; cite only what was opened (Provenance table in each chapter).
+- **Source slips found:** Schneider 2006 p. 663 "factor of 15" is the winter-cell ratio, the annual mean is ~7 (GC03); MIT 12.812 s8 "1–2 % available" should be ~0.2 % (GC05); `Held2019_…course-copy.pdf` is the 2000 lectures, not the 2019 review. Randall 2004: a time unit of "4 hours" in the Lorenz-84 model does not fit its waves (5 days does), and $r=24.74$ is the *critical* value of the Lorenz-63 model (GC25). Lindzen's $C/B=2.45$ does not give today's ice line at his $Q$; 1.99 does (GC01).
+- **Machine:** Firefox's program file is damaged (all zeros), so `build_interactive.py` cannot make preview images; the tools' code was run in Node with `scripts/interactive/run_tool.js`, but their look has not been checked in a browser. After Firefox is repaired: rebuild all `gc_*` tools, then `embed_interactive.py`.
+
+## Previous handoff · 2026-12-10
 
 The reader wants to see each mathematical move and its justification. The 9 December inventory counted structured callouts. Use a reader test as well: can someone starting from the displayed premises reproduce the next equation, including signs, powers, boundary terms and normalisation?
 

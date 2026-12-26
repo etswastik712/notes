@@ -1,0 +1,12 @@
+//META {"title": "Move the rain belt with an energy budget", "desc": "The rain belt sits where the atmosphere's northward energy flux changes sign. Change the flux across the equator, the energy entering at the equator and the uptake by the ocean, and see where the zero goes.", "vault": "GC", "chapters": ["GC12 The Energetics of the ITCZ"], "tryit": "Defaults are today's values: the belt is a little above 3° N. Set the cross-equatorial flux to +0.2 PW (a cooled north): it jumps to the Southern Hemisphere. Reset, then lower the ocean uptake by 15 W/m² as in El Niño: the belt moves toward the equator although the flux is unchanged. Raise the uptake to 90 W/m²: two rain belts appear."}
+ui.gridOf(2);
+const P1=ui.canvas(330,{xmin:-20,xmax:20,ymin:-2,ymax:2,xlabel:'latitude (°)',ylabel:'northward energy flux (PW)',title:'atmospheric energy flux'}),P2=ui.canvas(330,{xmin:-20,xmax:20,ymin:-60,ymax:80,xlabel:'latitude (°)',ylabel:'net energy input (W m⁻²)',title:'energy entering the atmosphere'});
+const sF=ui.slider('flux across the equator F₀ (PW)',-1,1,0.05,-0.3,draw),sO=ui.slider('ocean uptake at the equator (W/m²)',30,90,1,54,draw),sW=ui.slider('curvature: extra input at 10° (W/m²)',0,40,1,24,draw);
+const out=ui.readout(),a=6.371e6,PW=2*Math.PI*a/1e15,R=Math.PI/180;
+function draw(){const n0=323-251-sO.value,cu=sW.value/Math.pow(10*R*a,2),f=d=>{const y=d*R*a;return(sF.value/PW+n0*y+cu*y*y*y/3)*PW},g=d=>{const y=d*R*a;return n0+cu*y*y};
+ const L=M.linspace(-20,20,2001),z=[];for(let i=1;i<L.length;i++){const p=f(L[i-1]),q=f(L[i]);if(p*q<0||p===0)z.push([L[i-1]+(L[i]-L[i-1])*(p/(p-q||1)),q>p])}
+ P1.clear();P1.hline(0);P1.vline(0);P1.line(L,L.map(f),C.blue,2.8);for(const[x,up]of z)P1.dot(x,0,up?C.red:C.muted,up?7:4);P2.clear();P2.hline(0);P2.line(L,L.map(g),C.orange,2.6);for(const[x,up]of z)if(up)P2.vline(x,C.red);
+ const N=x=>M.fmt(Math.abs(x),2)+'° '+(x>=0?'N':'S'),div=z.filter(q=>q[1]).map(q=>q[0]),lin=n0>0?-sF.value/PW/(a*n0)/R:NaN;
+ out.textContent=`net input at the equator: 323 − 251 − ${sO.value} = ${n0} W/m²\nrain belt${div.length>1?'s':''} (flux diverges) at ${div.map(N).join(' and ')||'none within 20°'}\nsimple formula −F₀/(a·input): ${n0>0?N(lin)+(Math.abs(lin)>12?' (too far: formula no longer valid)':''):'not valid, input is negative'}`}
+draw();
+ui.note('Energy flux equator, GC12 (eq. 12.2) with the cubic term kept. 323, 251 and 54 W/m² and −0.3 PW are from Schneider et al. 2014; the curvature is illustrative. The real rain belt moves less per PW than this budget suggests (GC12, §5).');

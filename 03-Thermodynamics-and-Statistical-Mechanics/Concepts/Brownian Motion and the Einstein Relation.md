@@ -33,6 +33,7 @@ LIST FROM [[]] AND -#type/moc SORT file.name ASC
 
 ## Across subjects
 - [[Normal Distribution]] (Probability): the displacement is Gaussian with variance $2Dt$
+- [[Reduced Thermal Damping]] (Climate): sea-surface temperature under random heating obeys the Langevin equation of a Brownian particle: random kicks, linear damping, memory equal to inertia over damping.
 
 ## Continued in Part II (added 2026-10-30)
 - The diffusive and hydrodynamic limit of the Boltzmann equation (heavy particle in a gas of light ones) leads to the Fokker–Planck equation (SM24, planned); background: [[SM04 Kinetic Theory and the Boltzmann Equation]].

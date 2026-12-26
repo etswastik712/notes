@@ -38,3 +38,6 @@ Used in: [[TH04 The Second Law Carnot Engines and Entropy]]. Related: [[Kelvin a
 ```dataview
 LIST FROM [[]] AND -#type/moc SORT file.name ASC
 ```
+
+## Across subjects
+- [[Potential Intensity]] (Climate): the upper limit on hurricane wind is the Carnot efficiency between sea surface and outflow temperature applied to the heat taken from the sea.

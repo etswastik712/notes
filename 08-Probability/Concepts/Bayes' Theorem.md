@@ -68,3 +68,6 @@ Connections: [[Probability - Course Map]].
 ```dataview
 LIST FROM [[]] AND -#type/moc SORT file.name ASC
 ```
+
+## Across subjects
+- [[Argo Programme]] (Climate): data assimilation combines a model forecast with a float's measurement by Bayes' rule; for Gaussian errors this is the Kalman weight.

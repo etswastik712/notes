@@ -1,0 +1,23 @@
+//META {"title": "Stir the atmosphere, get a jet", "desc": "A wave is stirred in the shaded band and travels away. It carries westward momentum with it, so the band itself is pushed eastward, although the spoon applies no net push. Solved live from the linear barotropic vorticity equation.", "vault": "GC", "chapters": ["GC07 Eddy Momentum Fluxes, Rossby Waves and Jets"], "tryit": "Defaults: troughs lean SW-NE south of the band and NW-SE north of it; the push is eastward in the band and westward near the critical latitudes, about 2500 km away. Raise the phase speed to 10 m/s: the wave dies closer to its source, about 1800 km. Move the spoon south: the pattern follows it. Raise the zonal number to 9: short waves fade quickly away from the band, and less momentum comes from far away."}
+ui.gridOf(2);
+const P1=ui.canvas(340,{xmin:0,xmax:1,ymin:-4,ymax:4,xlabel:'distance east (wavelengths)',ylabel:'distance north (1000 km)',title:'streamfunction of the wave'}),P2=ui.canvas(340,{xmin:-1.1,xmax:1.1,ymin:-4,ymax:4,xlabel:'scaled to the largest value',ylabel:'distance north (1000 km)',title:'momentum flux and push'});
+const sU=ui.slider('jet strength (m/s)',5,50,1,25,draw),sc=ui.slider('phase speed c (m/s)',0,20,0.5,4,draw),sn=ui.slider('zonal number at 45°',2,10,1,5,draw),sy=ui.slider('spoon position (1000 km)',-2,2,0.1,0,draw),sk=ui.slider('damping time (days)',2,30,1,8,draw);
+const out=ui.readout();
+// complex helpers
+const mul=(a,b)=>[a[0]*b[0]-a[1]*b[1],a[0]*b[1]+a[1]*b[0]],div=(a,b)=>{const d=b[0]*b[0]+b[1]*b[1];return[(a[0]*b[0]+a[1]*b[1])/d,(a[1]*b[0]-a[0]*b[1])/d]},sub=(a,b)=>[a[0]-b[0],a[1]-b[1]];
+function solve(U0,c,k,y0,kap){const n=1201,L=6e6,d=2*L/(n-1),be=1.6e-11,W=2.2e6,ys=[],U=[],g=[],rhs=[];for(let i=0;i<n;i++){const y=-L+i*d,G=Math.exp(-((y/W)**2));ys.push(y);U.push(U0*G-3);g.push(be-U0*G*(4*y*y/W**4-2/W**2));rhs.push([1e-10*Math.exp(-(((y-y0)/4e5)**2)),0])}
+ const cp=[],dp=[];for(let i=0;i<n;i++){const a=[kap,k*(U[i]-c)],o=[a[0]/d/d,a[1]/d/d];let m=mul(a,[-2/d/d-k*k,0]);m=[m[0],m[1]+k*g[i]];if(i){m=sub(m,mul(o,cp[i-1]))}cp.push(div(o,m));dp.push(div(i?sub(rhs[i],mul(o,dp[i-1])):rhs[i],m))}
+ const ps=Array(n);ps[n-1]=dp[n-1];for(let i=n-2;i>=0;i--)ps[i]=sub(dp[i],mul(cp[i],ps[i+1]));
+ const uv=Array(n).fill(0);for(let i=1;i<n-1;i++){const u=[-(ps[i+1][0]-ps[i-1][0])/2/d,-(ps[i+1][1]-ps[i-1][1])/2/d],v=[-k*ps[i][1],k*ps[i][0]];uv[i]=0.5*(u[0]*v[0]+u[1]*v[1])}
+ const push=Array(n).fill(0);for(let i=1;i<n-1;i++)push[i]=-(uv[i+1]-uv[i-1])/2/d;return{ys,U,ps,uv,push}}
+function draw(){const k=sn.value/(6.371e6*Math.cos(Math.PI/4)),R=solve(sU.value,sc.value,k,sy.value*1e6,1/(sk.value*86400)),n=R.ys.length;
+ let m=0,mu=0,mp=0;for(let i=0;i<n;i++){m=Math.max(m,Math.hypot(...R.ps[i]));mu=Math.max(mu,Math.abs(R.uv[i]));mp=Math.max(mp,Math.abs(R.push[i]))}
+ P1.clear();const nx=48,st=10;for(let i=200;i<1000;i+=st){const p=R.ps[i+st/2],a=R.ys[i]/1e6,b=R.ys[i+st]/1e6;for(let j=0;j<nx;j++){const x=2*Math.PI*(j+0.5)/nx,t=(p[0]*Math.cos(x)-p[1]*Math.sin(x))/m,al=Math.min(0.9,Math.abs(t)*1.1);if(al<0.03)continue;P1.poly([[j/nx,a],[(j+1)/nx,a],[(j+1)/nx,b],[j/nx,b]],t>0?`rgba(230,100,50,${al})`:`rgba(57,135,229,${al})`)}}
+ const y0=sy.value;P1.line([0,1],[y0-0.4,y0-0.4],C.muted,1.2);P1.line([0,1],[y0+0.4,y0+0.4],C.muted,1.2);
+ P2.clear();P2.poly([[-1.1,y0-0.4],[1.1,y0-0.4],[1.1,y0+0.4],[-1.1,y0+0.4]],'rgba(230,140,60,0.15)');P2.vline(0);const Y=R.ys.map(y=>y/1e6);const cut=a=>a.filter((_,i)=>Math.abs(Y[i])<=4);P2.line(cut(R.uv.map(v=>v/mu)),cut(Y),C.blue,2.6);P2.line(cut(R.push.map(v=>v/mp)),cut(Y),C.orange,2.2);
+ const U0=sU.value,c=sc.value,yc=U0>c+3?2.2*Math.sqrt(Math.log(U0/(c+3))):null;if(yc)for(const s of[-1,1])P2.line([-1.1,1.1],[s*yc,s*yc],C.red,1.2);
+ P2.legend([['northward flux of eastward momentum',C.blue],['push on the mean wind',C.orange],['critical latitude',C.red]],P2.o.ml+10,P2.o.mt+8);
+ let ip=0,is=-1,iN=-1;for(let i=0;i<n;i++){if(R.push[i]>R.push[ip])ip=i;if(Y[i]<y0-0.6&&(is<0||R.push[i]<R.push[is]))is=i;if(Y[i]>y0+0.6&&(iN<0||R.push[i]<R.push[iN]))iN=i}let sum=0,abs=0;for(const v of R.push){sum+=v;abs+=Math.abs(v)}
+ out.textContent=`strongest eastward push at y = ${M.fmt(Y[ip],3)} thousand km (spoon at ${M.fmt(y0,2)})\nstrongest westward push at ${M.fmt(Y[is],3)} and ${M.fmt(Y[iN],3)} thousand km; critical latitudes `+(yc?`±${M.fmt(yc,3)}`:'none: the wind is slower than the wave everywhere')+`\nsum of all pushes / sum of their sizes = ${(sum/abs).toExponential(1)} (momentum is only moved, not made)`}
+draw();
+ui.note('Linear, two-dimensional, β-plane, one wave at a time. The mean wind is a jet of the chosen strength on a −3 m/s background. The spoon forces vorticity only (GC07, §§2–3).');

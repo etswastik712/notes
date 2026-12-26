@@ -1,0 +1,20 @@
+//META {"title": "Held–Hou: how wide is a Hadley cell?", "desc": "An atmosphere without weather. The Sun asks for the orange temperature curve; angular-momentum conservation only allows the flat blue one. The cell must end where the curves meet with equal areas between them. Rotation, heating contrast and depth set the width; static stability and the relaxation time set only the strength.", "vault": "GC", "chapters": ["GC02 The Hadley Cell - Held and Hou's Theory"], "tryit": "Defaults: edge at 28.8° and a jet of about 123 m/s, as in GC02. Halve the rotation and the edge moves to 47.2°; double it and it shrinks to 15.5°. Now change the stability: the width does not move, only the mass flux."}
+ui.gridOf(2);
+const P1=ui.canvas(320,{xmin:0,xmax:90,ymin:-85,ymax:6,xlabel:'latitude (deg)',ylabel:'K',title:'vertical-mean temperature'}),P2=ui.canvas(320,{xmin:0,xmax:90,ymin:0,ymax:260,xlabel:'latitude (deg)',ylabel:'m/s',title:'zonal wind at the top of the cell'});
+const P3=ui.canvas(260,{xmin:0,xmax:90,ymin:-1.1,ymax:1.9,xlabel:'latitude (deg)',ylabel:'scaled',title:'surface wind (small-angle shape)'}),P4=ui.canvas(260,{xmin:0,xmax:90,ymin:0,ymax:60,xlabel:'latitude (deg)',ylabel:'10⁹ kg/s',title:'poleward mass flux aloft (small-angle)'});
+const sO=ui.slider('rotation Ω/Ω(Earth)',0.25,4,0.05,1,draw),sD=ui.slider('contrast Δh (K, of 295)',20,120,1,80,draw),sH=ui.slider('depth H (km)',8,20,0.5,15,draw),sV=ui.slider('stability Δv (K, of 295)',15,100,1,70,draw),sT=ui.slider('relaxation τ (days)',5,60,1,30,draw);
+const out=ui.readout(),a=6.371e6,Om=7.2921e-5,g=9.81,T0=295,deg=180/Math.PI;
+function draw(){const O=sO.value*Om,DH=sD.value/T0,H=sH.value*1e3,A=(O*a)*(O*a)/(2*g*H),R=g*H*DH/(O*a*O*a);
+ const Mm=p=>A*Math.pow(Math.sin(p),4)/Math.pow(Math.cos(p),2),E=p=>DH*Math.pow(Math.sin(p),2);
+ const F=p=>{let s=0;const n=300;for(let i=0;i<n;i++){const q=(i+0.5)*p/n;s+=((Mm(p)-Mm(q))-(E(p)-E(q)))*Math.cos(q)*p/n}return s};
+ let lo=0.02,hi=1.55;for(let i=0;i<50;i++){const m=(lo+hi)/2;if(F(m)*F(hi)>0)hi=m;else lo=m}const pH=(lo+hi)/2;
+ const L=M.linspace(0,89,300),rad=L.map(x=>x/deg);const TE=rad.map(p=>-E(p)*T0),TC=rad.map(p=>p<pH?(-E(pH)+Mm(pH)-Mm(p))*T0:-E(p)*T0);
+ P1.clear();const ins=L.map((x,i)=>i).filter(i=>rad[i]<=pH);const poly=ins.map(i=>[L[i],TE[i]]).concat(ins.slice().reverse().map(i=>[L[i],TC[i]]));P1.poly(poly,'rgba(57,135,229,0.25)');
+ P1.line(L,TE,C.orange,2.5);P1.line(L,TC,C.blue,2.5);P1.vline(pH*deg,C.violet,[4,3]);P1.legend([['radiative equilibrium',C.orange],['with the cell',C.blue]],P1.o.ml+10,P1.o.mt+150);
+ const uM=p=>O*a*Math.pow(Math.sin(p),2)/Math.cos(p),uE=p=>O*a*Math.cos(p)*(Math.sqrt(1+2*R)-1);
+ P2.clear();P2.line(L,rad.map(uE),C.orange,1.2);const k=L.filter((x,i)=>uM(rad[i])<260);P2.line(k,k.map(x=>uM(x/deg)),C.muted||'#888',1.2);P2.line(L,rad.map(p=>p<pH?Math.min(uM(p),259):uE(p)),C.blue,3);P2.vline(pH*deg,C.violet,[4,3]);
+ const y=L.map(x=>x/deg/pH),us=y.map(t=>t<1?-t*t*(1-t*t)*(3-7*t*t)/0.3338:0);P3.clear();P3.hline(0,C.muted||'#888',[3,3]);P3.line(L,us,C.blue,2.5);P3.text('trades',pH*deg*0.3,-0.35,C.blue);
+ const DV=sV.value/T0,tau=sT.value*86400,sph=Math.sqrt(5*R/3),V=y.map(t=>t<1?H*a/(6*tau)*DH*Math.pow(sph,3)/DV*t*Math.pow(1-t*t,2)*2*Math.PI*a/1e9:0);P4.clear();P4.line(L,V,C.green||C.blue,2.5);
+ out.textContent=`thermal Rossby number R = ${M.fmt(R,3)}   motion unavoidable to √R = ${M.fmt(Math.sqrt(R)*deg,3)}°\ncell edge: ${M.fmt(pH*deg,3)}° (sphere), ${M.fmt(sph*deg,3)}° (small-angle √(5R/3))   jet at the edge ${M.fmt(uM(pH),3)} m/s\nequator cooler than equilibrium by ${M.fmt((E(pH)-Mm(pH))*T0,3)} K   peak mass flux ${M.fmt(Math.max(...V),3)} ×10⁹ kg/s`}
+draw();
+ui.note('Width and winds aloft: the two Held–Hou conditions (continuity and equal areas) solved on the sphere with the gradient-wind relation. Surface wind and mass flux use the small-angle formulas GC2.6 and GC2.7 stretched to the spherical edge, so they are qualitative when the cell is wide. ρ₀ = 1 kg/m³. No eddies, no seasons, no moisture: GC03 explains what these change.');

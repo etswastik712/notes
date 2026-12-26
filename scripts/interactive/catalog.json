@@ -681,6 +681,252 @@
   "id": "ee_stochastic_extinction"
  },
  {
+  "title": "How much does the sea give the air?",
+  "desc": "Set wind, temperatures and humidity and read stress, evaporation and heat loss. The calculation includes stability and the roughness that the wind itself makes.",
+  "vault": "GC",
+  "chapters": [
+   "GC16 Bulk Fluxes of Momentum, Heat and Water",
+   "GC15 The Surface Layer - Log Law and Monin-Obukhov Theory"
+  ],
+  "tryit": "Defaults are the trade winds: about 130 W/m\u00b2 of evaporation. Try a winter storm over the Gulf Stream (wind 15, sea 20, air 3 \u00b0C, humidity 60 %): more than 1100 W/m\u00b2. Then fog (wind 7, sea 12, air 15 \u00b0C, 95 %): the flux turns round and vapour condenses on the sea.",
+  "id": "gc_bulk_flux"
+ },
+ {
+  "title": "What makes the sea sink?",
+  "desc": "Heat loss and net evaporation both make surface water heavier. Set them, choose the temperature, and see which one decides and how deep convection digs in one winter month.",
+  "vault": "GC",
+  "chapters": [
+   "GC18 Freshwater, Salinity and Buoyancy"
+  ],
+  "tryit": "Take a heat loss of 100 W/m\u00b2 and a net rain of 2 m a year. At 20 \u00b0C the cooling wins easily. Now lower the water temperature to 0 \u00b0C: the same rain beats the same cooling and a fresh lid forms.",
+  "id": "gc_buoyancy"
+ },
+ {
+  "title": "What limits the ocean's appetite for carbon?",
+  "desc": "CO\u2082 in the air rises from 280 to 420 ppm. Make the surface or the deep mixing faster and see which one changes the uptake.",
+  "vault": "GC",
+  "chapters": [
+   "GC19 Gas Exchange and the Ocean Carbon Sink"
+  ],
+  "tryit": "Double the gas exchange: the uptake in 2022 rises by only 3 %. Put it back and double the deep mixing: it rises by about a third. Then raise the water temperature and watch the Revelle factor fall.",
+  "id": "gc_carbon_sink"
+ },
+ {
+  "title": "Feed a hurricane",
+  "desc": "The storm draws heat from the sea and loses it to friction, while its wind stirs cold water up. Change the ocean and see where the balance lies.",
+  "vault": "GC",
+  "chapters": [
+   "GC20 Tropical Cyclones"
+  ],
+  "tryit": "Start with a 50 m warm layer. Reduce it to 20 m: the storm stirs up cold water and stops at a lower wind. Then set the humidity to 95 %: the sea is as warm as before, but the storm loses a third of its wind, because the air has little room for more vapour.",
+  "id": "gc_cyclone"
+ },
+ {
+  "title": "Cycle or chance?",
+  "desc": "Makes 120-year 'climate records' from pure chance with a chosen memory, smooths them, and counts how often a multidecadal cycle seems to be there.",
+  "vault": "GC",
+  "chapters": [
+   "GC28 Decadal Variability - NAO, PDO, AMV"
+  ],
+  "tryit": "Press 'new record' ten times and note how often you would have announced a regime shift. Then set the memory to 0: the smoothed line still makes waves. With memory 0.8 the strongest period is 40 years or longer in about seven of ten records.",
+  "id": "gc_dice"
+ },
+ {
+  "title": "Eady: how big is a storm?",
+  "desc": "Mid-latitude weather from four numbers. Two waves, one at the ground and one at the tropopause, lock together and grow on the equator-pole temperature contrast. The rotation, stability and depth choose the wavelength; the shear chooses only how fast.",
+  "vault": "GC",
+  "chapters": [
+   "GC06 Baroclinic Instability"
+  ],
+  "tryit": "Defaults: wavelength 4.7 thousand km, e-folding time about 1.5 days, as in GC06. Double the shear: the peak rises but does not move. Double the stability: storms become twice as large and half as fast. Then tick 'fastest wave' off and choose a short wave: the two halves no longer reach each other.",
+  "id": "gc_eady"
+ },
+ {
+  "title": "Waves trapped at the equator",
+  "desc": "The four families of Matsuno's waves, moving. Choose a wave, its length and the layer (air or sea) and read its speed, its period and its width in degrees of latitude.",
+  "vault": "GC",
+  "chapters": [
+   "GC10 Equatorial Waves"
+  ],
+  "tryit": "Start with the ocean and the Kelvin wave: 2.7 m/s eastward, 64 days across the Pacific. Switch to the Rossby wave n = 1 with a long wavelength: westward at just under a third of that speed. Then choose the mixed wave and shorten it: it slowly turns from a gravity wave into a Rossby wave.",
+  "id": "gc_equatorial_waves"
+ },
+ {
+  "title": "Heat the tropics: the Gill response",
+  "desc": "A patch of steady heating draws in air: easterlies far to the east, a pair of cyclones to the west. Move the heating off the equator and it becomes a monsoon.",
+  "vault": "GC",
+  "chapters": [
+   "GC11 The Gill Response and the Walker Circulation"
+  ],
+  "tryit": "Defaults: heating on the equator with two cyclones on its western flank and easterlies reaching far east. Raise the hemispheric asymmetry to 1: one cyclone remains, and wind crosses the equator toward the heated side. Double the damping: the whole pattern shrinks, but the ratio of eastward to westward reach stays 3.",
+  "id": "gc_gill"
+ },
+ {
+  "title": "Why is the Gulf Stream in the west?",
+  "desc": "One wind, one rectangular ocean. Change how strongly the Coriolis effect varies with latitude, the friction and the wind, and watch the gyre lean to one side.",
+  "vault": "GC",
+  "chapters": [
+   "GC21 Wind-Driven Gyres - Sverdrup, Stommel, Munk"
+  ],
+  "tryit": "Set the variation of the Coriolis effect to 0: the gyre becomes symmetric. Raise it to 1 (Earth): the return flow squeezes against the western coast. Set it to \u22121: the strong current moves to the east. Then double the friction: the current becomes twice as broad and half as fast, but the transport falls by only a sixth.",
+  "id": "gc_gyre"
+ },
+ {
+  "title": "Held\u2013Hou: how wide is a Hadley cell?",
+  "desc": "An atmosphere without weather. The Sun asks for the orange temperature curve; angular-momentum conservation only allows the flat blue one. The cell must end where the curves meet with equal areas between them. Rotation, heating contrast and depth set the width; static stability and the relaxation time set only the strength.",
+  "vault": "GC",
+  "chapters": [
+   "GC02 The Hadley Cell - Held and Hou's Theory"
+  ],
+  "tryit": "Defaults: edge at 28.8\u00b0 and a jet of about 123 m/s, as in GC02. Halve the rotation and the edge moves to 47.2\u00b0; double it and it shrinks to 15.5\u00b0. Now change the stability: the width does not move, only the mass flux.",
+  "id": "gc_held_hou"
+ },
+ {
+  "title": "How close is the white Earth?",
+  "desc": "A planet that shares its heat. Change the Sun, the strength of heat transport and the brightness of ice, and see which ice lines are stable and where the climate would fall over.",
+  "vault": "GC",
+  "chapters": [
+   "GC01 Energy In, Energy Moved, Energy Out"
+  ],
+  "tryit": "Defaults are today's values: ice at 72\u00b0. Lower the Sun slowly: the ice creeps to 43\u00b0, and at 333 W/m\u00b2 the last stable point is gone. Now set the transport to 0: the ice comes to 32\u00b0 at today's Sun, but no cliff exists any more. Reset and make the ice darker (0.6): at today's Sun there is no ice at all, and the cliff moves to 288 W/m\u00b2, a Sun weaker by 16 %. The brightness of the ice is the feedback.",
+  "id": "gc_ice_line"
+ },
+ {
+  "title": "Move the rain belt with an energy budget",
+  "desc": "The rain belt sits where the atmosphere's northward energy flux changes sign. Change the flux across the equator, the energy entering at the equator and the uptake by the ocean, and see where the zero goes.",
+  "vault": "GC",
+  "chapters": [
+   "GC12 The Energetics of the ITCZ"
+  ],
+  "tryit": "Defaults are today's values: the belt is a little above 3\u00b0 N. Set the cross-equatorial flux to +0.2 PW (a cooled north): it jumps to the Southern Hemisphere. Reset, then lower the ocean uptake by 15 W/m\u00b2 as in El Ni\u00f1o: the belt moves toward the equator although the flux is unchanged. Raise the uptake to 90 W/m\u00b2: two rain belts appear.",
+  "id": "gc_itcz"
+ },
+ {
+  "title": "The smallest general circulation",
+  "desc": "Lorenz's three equations of 1984: a westerly wind and a chain of storms that live on it. Two summers are possible under the same Sun, and chance in winter decides which one comes.",
+  "vault": "GC",
+  "chapters": [
+   "GC25 Stochastic Climate and Local Air-Sea Coupling",
+   "GC06 Baroclinic Instability"
+  ],
+  "tryit": "Constant forcing 6 (summer): press 'other start' several times. Mostly great swings, but about one start in eight (the 6th, for example) ends in small ripples, for ever. Raise the forcing to 8 (winter): always the same irregular weather. Then tick 'seasons': summers with quiet and with vigorous weather follow each other without any cause. Set the forcing to 0.9: no storms at all.",
+  "id": "gc_lorenz84"
+ },
+ {
+  "title": "Stir the upper ocean",
+  "desc": "Sunshine puts a warm lid on the sea; wind and night cooling stir it down. Run a few days and see how deep the mixed layer reaches and how warm the surface becomes.",
+  "vault": "GC",
+  "chapters": [
+   "GC17 The Ocean Mixed Layer"
+  ],
+  "tryit": "Set the wind to 2 m/s: the surface swings by more than a degree each day in a layer that is only half a metre thick around noon. Set 8 m/s: the daily swing almost disappears. Then 16 m/s: the layer digs into the cold water and the surface cools day after day, although the sun shines.",
+  "id": "gc_mixed_layer"
+ },
+ {
+  "title": "A slow wave made of moisture",
+  "desc": "Rain follows moisture, wind follows rain, and wind moves moisture: these three rules make rain areas that creep eastward around the world in weeks. Change the rules and watch the longitude\u2013time diagram.",
+  "vault": "GC",
+  "chapters": [
+   "GC14 The Madden-Julian Oscillation"
+  ],
+  "tryit": "Look at the slope of the bands and compare with the red 5 m/s line. Set the moistening to zero: the rain areas stay where they are. Set the cloud radiation feedback to zero: large areas no longer survive longer than small ones and everything dies quickly.",
+  "id": "gc_mjo"
+ },
+ {
+  "title": "A mountain and the wind: resonance of the standing wave",
+  "desc": "Air crossing a ridge bends north or south to keep its potential vorticity. Depending on the wind, the high-pressure ridge stands over the mountain, upstream of it, or is replaced by a trough. One wind speed makes the wave huge.",
+  "vault": "GC",
+  "chapters": [
+   "GC08 Stationary Waves, Storm Tracks and Annular Modes"
+  ],
+  "tryit": "Defaults (zonal number 3, 15 m/s): near resonance, 277 m, the high a quarter wavelength upstream. Go to 40 m/s: smaller, and the high sits over the mountain. Go to 6 m/s: a low sits there instead. Then lengthen the damping time to 30 days and see how narrow the resonance becomes.",
+  "id": "gc_mountain_wave"
+ },
+ {
+  "title": "What pulls the overturning?",
+  "desc": "Warm water sinks in the north. It is replaced from the south by wind, minus eddies, and from below by mixing. The depth of the warm layer adjusts until the books balance.",
+  "vault": "GC",
+  "chapters": [
+   "GC24 The Overturning - Energetics and Stability",
+   "GC23 The Southern Ocean"
+  ],
+  "tryit": "Raise the wind over the Southern Ocean to 0.15: the sinking in the far north increases by more than half. Now raise the eddies by the same factor (1500): most of the increase disappears. Then switch the wind off and the eddies to 0, and find the mixing that keeps the same overturning going.",
+  "id": "gc_pycnocline"
+ },
+ {
+  "title": "QBO: a clock made of two waves",
+  "desc": "Two steady waves rise from below, one carrying eastward and one westward momentum. Each is absorbed where the wind approaches its own speed. The result is a wind that reverses every year or so and works its way down.",
+  "vault": "GC",
+  "chapters": [
+   "GC09 The Stratosphere - Brewer-Dobson, QBO and Sudden Warmings"
+  ],
+  "tryit": "Defaults: a regular oscillation of about 28 months. Double the wave flux: the period halves. Raise the viscosity to 0.3: the clock stops and the air stays calm. Then make the eastward wave 1.5 times stronger: you might expect a lasting eastward wind, but the clock only runs faster (about 25 months) and the mean wind at 23 km stays near zero.",
+  "id": "gc_qbo"
+ },
+ {
+  "title": "Paths of Rossby waves",
+  "desc": "Rays of stationary Rossby waves from a tropical source through a jet you can shape: which waves reach the pole, which are turned back.",
+  "vault": "GC",
+  "chapters": [
+   "GC29 Teleconnections",
+   "GC08 Stationary Waves, Storm Tracks and Annular Modes"
+  ],
+  "tryit": "With the default wind only the longest waves (1 and 2) pass 60\u00b0N. Lower the subtropical jet to 15 m/s: the refractive number rises and wave 3 also gets much further north. Move the source down to 5\u00b0N: the easterlies there let no stationary wave out.",
+  "id": "gc_rays"
+ },
+ {
+  "title": "The recharge oscillator of El Ni\u00f1o",
+  "desc": "Two equations: temperature in the east, and the store of warm water along the equator. Add seasons and wind bursts, and an irregular El Ni\u00f1o appears.",
+  "vault": "GC",
+  "chapters": [
+   "GC26 ENSO Dynamics"
+  ],
+  "tryit": "Set wind bursts and seasonal gate to 0: every swing dies out and the plot on the right becomes a spiral with a period of 3.8 years. Raise the growth to 0.05: the swings grow without limit, a real ocean would need a brake. Return to \u22120.06 and give wind bursts of 0.2: irregular events, most of them peaking around the turn of the year when the seasonal gate is on.",
+  "id": "gc_recharge"
+ },
+ {
+  "title": "Stir the atmosphere, get a jet",
+  "desc": "A wave is stirred in the shaded band and travels away. It carries westward momentum with it, so the band itself is pushed eastward, although the spoon applies no net push. Solved live from the linear barotropic vorticity equation.",
+  "vault": "GC",
+  "chapters": [
+   "GC07 Eddy Momentum Fluxes, Rossby Waves and Jets"
+  ],
+  "tryit": "Defaults: troughs lean SW-NE south of the band and NW-SE north of it; the push is eastward in the band and westward near the critical latitudes, about 2500 km away. Raise the phase speed to 10 m/s: the wave dies closer to its source, about 1800 km. Move the spoon south: the pattern follows it. Raise the zonal number to 9: short waves fade quickly away from the band, and less momentum comes from far away.",
+  "id": "gc_stirred_jet"
+ },
+ {
+  "title": "Weather plus memory makes climate",
+  "desc": "Random weather heats and cools a layer of sea. Change the depth of the layer and whether the air adjusts, and watch slow swings appear with nothing slow driving them.",
+  "vault": "GC",
+  "chapters": [
+   "GC25 Stochastic Climate and Local Air-Sea Coupling"
+  ],
+  "tryit": "Untick 'air adjusts to the sea': the memory falls from 17 to 3 months and the swings become small and quick. Tick it again and raise the depth to 200 m: slower, and smaller. Press 'new weather' a few times: every run seems to have its own story of warm and cold periods, and none has a cause.",
+  "id": "gc_stochastic"
+ },
+ {
+  "title": "The ocean's thermostat",
+  "desc": "Three boxes of the tropical Pacific: warm west, cool east and cold water below. The wind blows because of the contrast and brings up the cold water that makes the contrast.",
+  "vault": "GC",
+  "chapters": [
+   "GC11 The Gill Response and the Walker Circulation",
+   "GC31 The Circulation under Warming"
+  ],
+  "tryit": "Set the coupling to 0.05: the contrast dies out. At 0.10 a contrast of 1 K keeps itself alive, at 0.25 one of 3 K. Now choose a warming of 4 K with a deep-water delay of 15 years: during the warming the contrast increases, and after it stops it falls back. Set the delay to 60 years: the effect lasts for most of a century. With delay 1 there is no thermostat at all.",
+  "id": "gc_thermostat"
+ },
+ {
+  "title": "A slower machine that carries more",
+  "desc": "Choose the warming, the growth of vapour and of rain, and see what overturning, residence time and the pattern of evaporation minus rain must do. A shift of the rain belt can be added.",
+  "vault": "GC",
+  "chapters": [
+   "GC31 The Circulation under Warming",
+   "GC12 The Energetics of the ITCZ"
+  ],
+  "tryit": "At +3 K the mass overturned falls by 14 %. Set rain growth to 7 % per K: almost no slowing, but the air could not radiate the heat away. Now shift the rain belt by 2\u00b0 north and look at 8\u00b0S to 5\u00b0N: the change by circulation is larger there than the thermodynamic one.",
+  "id": "gc_warming"
+ },
+ {
   "title": "Light cones and two elapsed times",
   "desc": "Draw an outbound and inbound worldline and compare the elapsed proper time with the inertial observer's clock.",
   "vault": "GR",

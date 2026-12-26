@@ -1,0 +1,20 @@
+//META {"title": "Waves trapped at the equator", "desc": "The four families of Matsuno's waves, moving. Choose a wave, its length and the layer (air or sea) and read its speed, its period and its width in degrees of latitude.", "vault": "GC", "chapters": ["GC10 Equatorial Waves"], "tryit": "Start with the ocean and the Kelvin wave: 2.7 m/s eastward, 64 days across the Pacific. Switch to the Rossby wave n = 1 with a long wavelength: westward at just under a third of that speed. Then choose the mixed wave and shorten it: it slowly turns from a gravity wave into a Rossby wave."}
+ui.gridOf(2);
+const P1=ui.canvas(330,{xmin:-4,xmax:4,ymin:0,ymax:3.5,xlabel:'zonal wavenumber × Lₑ (left: westward)',ylabel:'frequency × Tₑ',title:'dispersion relation'}),P2=ui.canvas(330,{xmin:0,xmax:1,ymin:-3.2,ymax:3.2,xlabel:'distance east (wavelengths)',ylabel:'north (units Lₑ)',title:'pressure (red high) and wind'});
+const sk=ui.select('wave',[['kelvin','Kelvin'],['r1','Rossby n = 1'],['r2','Rossby n = 2'],['mrgw','mixed, westward'],['mrge','mixed, eastward'],['ige','gravity n = 1, eastward'],['igw','gravity n = 1, westward']],draw,'kelvin'),sl=ui.slider('wavelength (units Lₑ)',2,60,0.5,14,draw),sc=ui.slider('wave speed c (m/s)',0.5,60,0.1,2.7,draw);
+const out=ui.readout(),be=2.2892e-5/1e6;
+function cubic(n,k){const p=-(k*k+2*n+1),q=-k,r=2*Math.sqrt(-p/3),a=Math.acos(Math.max(-1,Math.min(1,3*q/(p*r))))/3;return[0,1,2].map(j=>r*Math.cos(a-2*Math.PI*j/3)).sort((x,y)=>x-y)}
+const H=(n,y)=>n<0?0:n===0?1:n===1?2*y:n===2?4*y*y-2:8*y*y*y-12*y,D=(n,y)=>H(n,y)*Math.exp(-y*y/2);
+function wave(){const t=sk.value,K=2*Math.PI/sl.value;let k=K,n=1,w;if(t==='kelvin')return{k,w:k,n:-1};if(t==='mrgw'||t==='mrge'){k=t==='mrgw'?-K:K;return{k,n:0,w:k/2+Math.sqrt(k*k/4+1)}}if(t==='ige')return{k,n:1,w:cubic(1,k)[2]};k=-K;if(t==='igw')return{k,n:1,w:cubic(1,k)[2]};n=t==='r1'?1:2;return{k,n,w:cubic(n,k)[1]}}
+let phase=0;
+function fields(o,y){if(o.n<0)return[D(0,y),0,D(0,y)];const a=D(o.n+1,y)/(o.w-o.k)/2,b=o.n*D(o.n-1,y)/(o.w+o.k);return[-a-b,D(o.n,y),-a+b]}// u, v/i, phi
+function paint(){const o=wave();P2.clear();const ny=44,nx=44;let m=1e-9,mv=1e-9;const Y=[],F=[];for(let j=0;j<ny;j++){const y=-3.2+6.4*(j+.5)/ny,f=fields(o,y);Y.push(y);F.push(f);m=Math.max(m,Math.abs(f[2]));mv=Math.max(mv,Math.abs(f[0]),Math.abs(f[1]))}
+ for(let j=0;j<ny;j++)for(let i=0;i<nx;i++){const th=2*Math.PI*Math.sign(o.k)*(i+.5)/nx-phase,p=F[j][2]*Math.cos(th)/m,al=.8*Math.abs(p);if(al>.03)P2.poly([[i/nx,Y[j]-3.2/ny],[(i+1)/nx,Y[j]-3.2/ny],[(i+1)/nx,Y[j]+3.2/ny],[i/nx,Y[j]+3.2/ny]],p>0?`rgba(214,60,50,${al})`:`rgba(45,110,215,${al})`)}
+ for(let j=2;j<ny;j+=4)for(let i=0;i<14;i++){const x=(i+.5)/14,th=2*Math.PI*Math.sign(o.k)*x-phase,u=F[j][0]*Math.cos(th)/mv,v=-F[j][1]*Math.sin(th)/mv;if(Math.hypot(u,v)<.05)continue;const x1=x+.06*u,y1=Y[j]+.42*v;P2.line([x,x1],[Y[j],y1],C.ink||'#222',1.5);P2.dot(x1,y1,C.ink||'#222',2.2)}P2.hline(0)}
+function draw(){P1.clear();const kk=M.linspace(-4,4,241),neg=kk.filter(k=>k<-.02);for(const n of[1,2]){P1.line(kk,kk.map(k=>cubic(n,k)[2]),C.muted,1.4);P1.line(neg,neg.map(k=>cubic(n,k)[1]),C.blue,2)}P1.line([0,4],[0,4],C.orange,2.4);P1.line(kk,kk.map(k=>k/2+Math.sqrt(k*k/4+1)),C.violet,2.4);
+ const o=wave();P1.dot(Math.max(-4,Math.min(4,o.k)),Math.min(3.5,o.w),C.red,6);P1.legend([['Kelvin',C.orange],['mixed',C.violet],['Rossby',C.blue],['gravity',C.muted]],P1.o.ml+10,P1.o.mt+8);
+ const c=sc.value,L=Math.sqrt(c/be),T=1/Math.sqrt(be*c),sp=o.w/o.k*c,day=86400;
+ out.textContent=`Lₑ = ${M.fmt(L/1e3,3)} km = ${M.fmt(L/1.112e5,2)}° of latitude, Tₑ = ${M.fmt(T/day,3)} days\nwavelength ${M.fmt(sl.value*L/1e3,3)} km, period ${M.fmt(2*Math.PI/o.w*T/day,3)} days, moving ${sp>0?'east':'west'} at ${M.fmt(Math.abs(sp),3)} m/s\n15,000 km (the Pacific) in ${M.fmt(1.5e7/Math.abs(sp)/day,3)} days`;paint()}
+draw();
+loop(dt=>{phase+=1.5*dt;paint()});
+ui.note('Linear shallow layer on the equatorial β-plane (Matsuno 1966; GC10, eq. 10.5). Typical c: 2.7 m/s for the upper ocean, 15 m/s for cloudy waves, 50 m/s for the dry troposphere.');

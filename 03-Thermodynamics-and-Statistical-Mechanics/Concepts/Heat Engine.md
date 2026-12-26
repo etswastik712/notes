@@ -38,3 +38,6 @@ Used in: [[TH04 The Second Law Carnot Engines and Entropy]]. Related: [[Carnot E
 ```dataview
 LIST FROM [[]] AND -#type/moc SORT file.name ASC
 ```
+
+## Across subjects
+- [[Available Potential Energy]] (Climate): the atmosphere is a heat engine whose work is the conversion of available potential energy into wind, at an efficiency far below the Carnot limit.
