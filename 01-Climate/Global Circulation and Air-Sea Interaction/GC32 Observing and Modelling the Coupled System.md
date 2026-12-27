@@ -13,7 +13,7 @@ tags: [subject/climate, subvault/global-circulation, type/chapter, src/paper, sr
 ---
 # GC32 · Observing and Modelling the Coupled System
 
-◀ [[GC31 The Circulation under Warming]] · [[Global Circulation - Course Map|Course Map]]
+◀ [[GC31 The Circulation under Warming]] · [[Global Circulation - Course Map|Course Map]] · [[GC33 Low Clouds over Cool Water]] ▶
 
 > [!key] After this chapter you can
 > - say which instrument measures which quantity, and with what error,

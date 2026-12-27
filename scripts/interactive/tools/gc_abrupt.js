@@ -1,0 +1,8 @@
+//META {"title": "Jumps in the north, hills in the south", "desc": "A fast ocean circulation with two states and a slow store that undermines each of them. Sudden climate changes without any external cause, and Antarctica's slow answer.", "vault": "GC", "chapters": ["GC36 The Circulation in Past Climates"], "tryit": "Defaults: saw teeth in the north, hills in the south; the south rises as long as the north is cold. Move the background to 0.6: the clock stops in the warm state, at −0.6 in the cold one. Oscillation exists only between. Set the slow time to 400 years and the seesaw to 3000: the south hardly notices anything."}
+ui.gridOf(1);
+const P=ui.canvas(380,{xmin:0,xmax:15,ymin:-3,ymax:2,xlabel:'thousand years',ylabel:'relative temperature',title:'Greenland above, Antarctica below'});
+const sF=ui.slider('background state F',-0.8,0.8,0.02,0.12,draw),sT=ui.slider('time scale of the slow store (years)',300,4000,100,1500,draw),sS=ui.slider('memory of the Southern Ocean (years)',200,4000,100,1100,draw),out=ui.readout();
+function draw(){let q=1,s=0,a=-1;const t=[],n=[],o=[],j=[];for(let i=0;i<5000;i++){const p=q;q+=5/60*(q-q*q*q-s+sF.value);s+=5/sT.value*(.9*Math.sign(q)-s);a+=5/sS.value*(-q-a);if(i>=2000){if(p*q<0)j.push(i*5);if(i%3==0){t.push((i-2000)*5/1e3);n.push(q);o.push(a-1.6)}}}
+ P.clear();P.line(t,n,C.blue,2.5);P.line(t,o,C.orange,2.5);P.legend([['north',C.blue],['south',C.orange]],P.o.ml+10,P.o.mt+8);out.textContent=j.length>2?`${j.length} jumps in 15,000 years; full cycle ${j[2]-j[0]} years`:`no oscillation: the ${q>0?'strong (warm)':'weak (cold)'} state is permanent`}
+draw();
+ui.note('Toy model of GC36, §9 with the seesaw of §7. The slow store can be ice sheets, salt or hidden heat: the curve cannot tell which.');

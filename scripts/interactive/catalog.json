@@ -681,6 +681,16 @@
   "id": "ee_stochastic_extinction"
  },
  {
+  "title": "Jumps in the north, hills in the south",
+  "desc": "A fast ocean circulation with two states and a slow store that undermines each of them. Sudden climate changes without any external cause, and Antarctica's slow answer.",
+  "vault": "GC",
+  "chapters": [
+   "GC36 The Circulation in Past Climates"
+  ],
+  "tryit": "Defaults: saw teeth in the north, hills in the south; the south rises as long as the north is cold. Move the background to 0.6: the clock stops in the warm state, at \u22120.6 in the cold one. Oscillation exists only between. Set the slow time to 400 years and the seesaw to 3000: the south hardly notices anything.",
+  "id": "gc_abrupt"
+ },
+ {
   "title": "How much does the sea give the air?",
   "desc": "Set wind, temperatures and humidity and read stress, evaporation and heat loss. The calculation includes stability and the roughness that the wind itself makes.",
   "vault": "GC",
@@ -710,6 +720,16 @@
   ],
   "tryit": "Double the gas exchange: the uptake in 2022 rises by only 3 %. Put it back and double the deep mixing: it rises by about a third. Then raise the water temperature and watch the Revelle factor fall.",
   "id": "gc_carbon_sink"
+ },
+ {
+  "title": "The grey ceiling",
+  "desc": "A low cloud deck over cool water, held down by sinking warm air and stirred by the cooling of its own top. Change sea, sky and wind and see how high, how thick and how close to breaking it is.",
+  "vault": "GC",
+  "chapters": [
+   "GC33 Low Clouds over Cool Water"
+  ],
+  "tryit": "Warm only the sea by 2 K: the layer grows and evaporation takes over, toward break-up. Reset and warm only the sky: a lower, moister, safer deck. Now both, 1 K for the sea and 1.2 K for the sky: the two effects largely cancel, and what is left is the low-cloud feedback. Last, set 'stirring by moisture' to 0 and repeat the last step: the deck now gets slightly lower instead of higher.",
+  "id": "gc_cloud_deck"
  },
  {
   "title": "Feed a hurricane",
@@ -883,6 +903,16 @@
   ],
   "tryit": "Set wind bursts and seasonal gate to 0: every swing dies out and the plot on the right becomes a spiral with a period of 3.8 years. Raise the growth to 0.05: the swings grow without limit, a real ocean would need a brake. Return to \u22120.06 and give wind bursts of 0.2: irregular events, most of them peaking around the turn of the year when the seasonal gate is on.",
   "id": "gc_recharge"
+ },
+ {
+  "title": "One year of sea ice",
+  "desc": "The Arctic Ocean as a single number: thickness of ice or warmth of water. Heat it and watch summer ice fade away and winter ice vanish at a stroke.",
+  "vault": "GC",
+  "chapters": [
+   "GC34 Sea Ice and the Air Above It"
+  ],
+  "tryit": "Raise the heating step by step from 0, starting from ice: at 22 W/m\u00b2 September is ice-free but winter ice returns; at 24 it is gone for good. Now tick 'start from open water' and go back: the ice does not return before 15.5. Finally switch off 'thin ice grows faster': there is no longer any heating at which ice disappears only in summer.",
+  "id": "gc_sea_ice_year"
  },
  {
   "title": "Stir the atmosphere, get a jet",

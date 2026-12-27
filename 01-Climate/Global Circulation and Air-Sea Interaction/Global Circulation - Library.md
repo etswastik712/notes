@@ -82,7 +82,7 @@ In `earth-and-climate/climate/books/`:
 - [[earth-and-climate/climate/books/Large-scale_patterns_Hartmann.pdf|Hartmann, Large-scale patterns]]
 - [[earth-and-climate/climate/books/Dynamical_theory_of_Monsoon_Webster.pdf|Webster, Dynamical theory of the monsoon]]
 
-## Papers saved (45)
+## Papers saved (54)
 - [[earth-and-climate/climate/books/circulation-air-sea/papers/Friedlingstein2023_Global-Carbon-Budget-2023.pdf|Friedlingstein 2023]], Global Carbon Budget 2023 · [DOI](https://doi.org/10.3334/cdiac/gcp_2016)
 - [[earth-and-climate/climate/books/circulation-air-sea/papers/Shepherd2014_Atmospheric-circulation-as-a-source-of-uncertainty-in-climat.pdf|Shepherd 2014]], Atmospheric circulation as a source of uncertainty in climate change projections · [DOI](https://doi.org/10.1038/ngeo2253)
 - [[earth-and-climate/climate/books/circulation-air-sea/papers/Collins2018_Challenges-and-opportunities-for-improved-understanding-of-r.pdf|Collins 2018]], Challenges and opportunities for improved understanding of regional climate dynamics · [DOI](https://doi.org/10.1038/s41558-017-0059-8)
@@ -106,6 +106,7 @@ In `earth-and-climate/climate/books/`:
 - [[earth-and-climate/climate/books/circulation-air-sea/papers/Held2006_Robust-Responses-of-the-Hydrological-Cycle-to-Global-Warming.pdf|Held 2006]], Robust Responses of the Hydrological Cycle to Global Warming · [DOI](https://doi.org/10.1175/jcli3990.1)
 - [[earth-and-climate/climate/books/circulation-air-sea/papers/Schneider2014_Migrations-and-dynamics-of-the-intertropical-convergence-zon.pdf|Schneider 2014]], Migrations and dynamics of the intertropical convergence zone · [DOI](https://doi.org/10.1038/nature13636)
 - [[earth-and-climate/climate/books/circulation-air-sea/papers/Byrne2018_Response-of-the-Intertropical-Convergence-Zone-to-Climate-Ch.pdf|Byrne 2018]], Response of the Intertropical Convergence Zone to Climate Change: Location, Width, and Strength · [DOI](https://doi.org/10.1007/s40641-018-0110-5)
+- [[earth-and-climate/climate/books/circulation-air-sea/papers/Klein2017_Low-Cloud-Feedbacks-from-Cloud-Controlling-Factors-A-Review.pdf|Klein 2017]], Low-Cloud Feedbacks from Cloud-Controlling Factors: A Review · [DOI](https://doi.org/10.1007/s10712-017-9433-3)
 - [[earth-and-climate/climate/books/circulation-air-sea/papers/Belcher2012_A-global-perspective-on-Langmuir-turbulence-in-the-ocean-sur.pdf|Belcher 2012]], A global perspective on Langmuir turbulence in the ocean surface boundary layer · [DOI](https://doi.org/10.1029/2012gl052932)
 - [[earth-and-climate/climate/books/circulation-air-sea/papers/Toggweiler1995_Effect-of-drake-passage-on-the-global-thermohaline-circulati.pdf|Toggweiler 1995]], Effect of drake passage on the global thermohaline circulation · [DOI](https://doi.org/10.1016/0967-0637%2895%2900012-u)
 - [[earth-and-climate/climate/books/circulation-air-sea/papers/Kuhlbrodt2007_On-the-driving-processes-of-the-Atlantic-meridional-overturn.pdf|Kuhlbrodt 2007]], On the driving processes of the Atlantic meridional overturning circulation · [DOI](https://doi.org/10.1029/2004rg000166)
@@ -120,16 +121,24 @@ In `earth-and-climate/climate/books/`:
 - [[earth-and-climate/climate/books/circulation-air-sea/papers/Wong2020_Argo-Data-1999-2019-Two-Million-Temperature-Salinity-Profile.pdf|Wong 2020]], Argo Data 1999-2019: Two Million Temperature-Salinity Profiles and Subsurface Velocity Observations From a Global Array of Profiling Floats
 - [[earth-and-climate/climate/books/circulation-air-sea/papers/Cai2019_Pantropical-climate-interactions.pdf|Cai 2019]], Pantropical climate interactions
 - [[earth-and-climate/climate/books/circulation-air-sea/papers/Geen2020_Monsoons-ITCZs-and-the-Concept-of-the-Global-Monsoon.pdf|Geen 2020]], Monsoons, ITCZs, and the Concept of the Global Monsoon · [DOI](https://doi.org/10.1029/2020rg000700)
+- [[earth-and-climate/climate/books/circulation-air-sea/papers/McGee2018_Hemispherically-asymmetric-trade-wind-changes-as-signatures-o.pdf|McGee 2018]], Hemispherically asymmetric trade wind changes as signatures of past ITCZ shifts
+- [[earth-and-climate/climate/books/circulation-air-sea/papers/Menviel2020_An-ice-climate-oscillatory-framework-for-Dansgaard-Oeschger.pdf|Menviel 2020]], An ice-climate oscillatory framework for Dansgaard-Oeschger cycles · [DOI](https://doi.org/10.1038/s43017-020-00106-y)
+- [[earth-and-climate/climate/books/circulation-air-sea/papers/Eisenman2009_Nonlinear-threshold-behavior-during-the-loss-of-Arctic-sea-i.pdf|Eisenman 2009]], Nonlinear threshold behavior during the loss of Arctic sea ice · [DOI](https://doi.org/10.1073/pnas.0806887106)
+- [[earth-and-climate/climate/books/circulation-air-sea/papers/Notz2016_Observed-Arctic-sea-ice-loss-directly-follows-anthropogenic.pdf|Notz 2016]], Observed Arctic sea-ice loss directly follows anthropogenic CO2 emission · [DOI](https://doi.org/10.1126/science.aag2345)
+- [[earth-and-climate/climate/books/circulation-air-sea/papers/Taylor2022_Process-Drivers-Inter-Model-Spread-and-the-Path-Forward-A-Re.pdf|Taylor 2022]], Process Drivers, Inter-Model Spread, and the Path Forward: A Review of Amplified Arctic Warming · [DOI](https://doi.org/10.3389/feart.2021.758361)
+- [[earth-and-climate/climate/books/circulation-air-sea/papers/Rantanen2022_The-Arctic-has-warmed-nearly-four-times-faster-than-the-glob.pdf|Rantanen 2022]], The Arctic has warmed nearly four times faster than the globe since 1979 · [DOI](https://doi.org/10.1038/s43247-022-00498-3)
 - [[earth-and-climate/climate/books/circulation-air-sea/papers/Haynes1991_On-the-Downward-Control-of-Extratropical-Diabatic-Circulatio.pdf|Haynes 1991]], On the "Downward Control" of Extratropical Diabatic Circulations by Eddy-Induced Mean Zonal Forces · [DOI](https://doi.org/10.1175/1520-0469%281991%29048%3C0651:otcoed%3E2.0.co;2)
 - [[earth-and-climate/climate/books/circulation-air-sea/papers/Held2002_Northern-Winter-Stationary-Waves-Theory-and-Modeling.pdf|Held 2002]], Northern Winter Stationary Waves: Theory and Modeling · [DOI](https://doi.org/10.1175/1520-0442%282002%29015%3C2125:nwswta%3E2.0.co;2)
 - [[earth-and-climate/climate/books/circulation-air-sea/papers/Cohen2020_Divergent-consensuses-on-Arctic-amplification-influence-on-m.pdf|Cohen 2020]], Divergent consensuses on Arctic amplification influence on midlatitude severe winter weather · [DOI](https://doi.org/10.5194/egusphere-egu2020-2748)
+- [[earth-and-climate/climate/books/circulation-air-sea/papers/Foltz2019_The-Tropical-Atlantic-Observing-System.pdf|Foltz 2019]], The Tropical Atlantic Observing System · [DOI](https://doi.org/10.36071/clivar.rp.1.2021)
 - [[earth-and-climate/climate/books/circulation-air-sea/papers/Matsuno1966_Quasi-Geostrophic-Motions-in-the-Equatorial-Area.pdf|Matsuno 1966]], Quasi-Geostrophic Motions in the Equatorial Area · [DOI](https://doi.org/10.2151/jmsj1965.44.1_25)
 - [[earth-and-climate/climate/books/circulation-air-sea/papers/Zhang2020_Four-Theories-of-the-Madden-Julian-Oscillation.pdf|Zhang 2020]], Four Theories of the Madden-Julian Oscillation · [DOI](https://doi.org/10.1029/2019rg000685)
+- [[earth-and-climate/climate/books/circulation-air-sea/papers/SeagerBattisti2007_Challenges-to-our-understanding-of-the-general-circulation-ab.pdf|SeagerBattisti2007, Challenges to our understanding of the general circulation ab]]
 - [[earth-and-climate/climate/books/circulation-air-sea/papers/VecchiHarrison2007_Observing-System-Simulation-Experiment-Indian-Ocean.pdf|VecchiHarrison2007, Observing System Simulation Experiment Indian Ocean]]
 - [[earth-and-climate/climate/books/circulation-air-sea/papers/VecchiSoden2007_Increased-tropical-Atlantic-wind-shear-GRL.pdf|VecchiSoden2007, Increased tropical Atlantic wind shear GRL]]
 - [[earth-and-climate/climate/books/circulation-air-sea/papers/WangXieCarton2004_Ocean-Atmosphere-Interaction-and-Climate-Variability.pdf|WangXieCarton2004, Ocean Atmosphere Interaction and Climate Variability]]
 
-## Open copy listed, but the site refuses automatic downloads (60)
+## Open copy listed, but the site refuses automatic downloads (71)
 Open the link in a browser and save the PDF into `papers/`.
 - Lindzen 1988, Hadley Circulations for Zonally Averaged Heating Centered off the Equator · [open copy](https://doi.org/10.1175/1520-0469%281988%29045%3C2416:hcfzah%3E2.0.co;2)
 - Walker 2006, Eddy Influences on Hadley Circulations: Simulations with an Idealized GCM · [open copy](https://doi.org/10.1175/jas3821.1)
@@ -191,8 +200,19 @@ Open the link in a browser and save the PDF into `papers/`.
 - Takahashi 2009, Climatological mean and decadal change in surface ocean pCO2, and net sea-air CO2 flux over the global oceans · [open copy](http://oceanrep.geomar.de/2294/1/683_Takahashi_2009_ClimatologicalMeanAndDecadalChange_Artzeit_pubid12055.pdf)
 - Bony 2013, Robust direct effect of carbon dioxide on tropical circulation and regional precipitation · [open copy](http://hdl.handle.net/1959.4/unsworks_13773)
 - Jeevanjee 2017, A perspective on climate model hierarchies · [open copy](https://hdl.handle.net/1911/97815)
+- Kamae 2016, Recent progress toward reducing the uncertainty in tropical low cloud feedback and climate sensitivity: a review · [open copy](https://doi.org/10.1186/s40562-016-0053-4)
+- Wood 2006, On the Relationship between Stratiform Low Cloud Cover and Lower-Tropospheric Stability · [open copy](https://doi.org/10.1175/jcli3988.1)
+- Previdi 2021, Arctic amplification of climate change: a review of underlying mechanisms · [open copy](https://doi.org/10.1088/1748-9326/ac1c29)
+- Timmermans 2020, Understanding Arctic Ocean Circulation: A Review of Ocean Dynamics in a Changing Climate · [open copy](https://doi.org/10.1029/2018jc014378)
+- Stroeve 2018, Changing state of Arctic sea ice across all seasons · [open copy](https://repository.library.noaa.gov/view/noaa/27022)
+- Cabos 2019, Tropical Atlantic Variability: Observations and Modeling · [open copy](https://nva.sikt.no/registration/0198cc82d17c-2e41524a-ce95-49d8-83d2-182f1ff61486)
+- Lübbecke 2018, Equatorial Atlantic variability-Modes, mechanisms, and global teleconnections · [open copy](http://oceanrep.geomar.de/43115/1/Luebbecke_et_al_Atlantic_Nino_Review_WIREs_final_draft.pdf)
+- Richter 2013, Multiple causes of interannual sea surface temperature variability in the equatorial Atlantic Ocean · [open copy](https://jir.repo.nii.ac.jp/records/2007)
+- McGee 2014, Changes in ITCZ location and cross-equatorial heat transport at the Last Glacial Maximum, Heinrich Stadial 1, and the mid-Holocene · [open copy](https://core.ac.uk/download/357551671.pdf)
+- Pausata 2020, The Greening of the Sahara: Past Changes and Future Implications · [open copy](http://urn.kb.se/resolve?urn=urn:nbn:se:uu:diva-454749)
+- Tierney 2017, Rainfall regimes of the Green Sahara · [open copy](https://doi.org/10.7916/d8ng4r62)
 
-## No free copy found (59)
+## No free copy found (71)
 Try the institute library.
 - Hill 2019, Theories for Past and Future Monsoon Rainfall Changes · [DOI](https://doi.org/10.1007/s40641-019-00137-8)
 - Seidel 2008, Widening of the tropical belt in a changing climate · [DOI](https://doi.org/10.1038/ngeo.2007.38)
@@ -253,6 +273,18 @@ Try the institute library.
 - Collins 2010, The impact of global warming on the tropical Pacific Ocean and El Niño · [DOI](https://doi.org/10.1038/ngeo868)
 - Xie 2010, Global Warming Pattern Formation: Sea Surface Temperature and Rainfall · [DOI](https://doi.org/10.1175/2009jcli3329.1)
 - Hersbach 2020, The ERA5 global reanalysis · *DOI not found*
+- Wood 2012, Stratocumulus Clouds · [DOI](https://doi.org/10.1175/mwr-d-11-00121.1)
+- Bretherton 2015, Insights into low-latitude cloud feedbacks from high-resolution models · [DOI](https://doi.org/10.1098/rsta.2014.0415)
+- Klein 1993, The Seasonal Cycle of Low Stratiform Clouds · [DOI](https://doi.org/10.1175/1520-0442%281993%29006%3C1587:tscols%3E2.0.co;2)
+- Schneider 2019, Possible climate transitions from breakup of stratocumulus decks under greenhouse warming · *DOI not found*
+- Myers 2021, Observational constraints on low cloud feedback reduce uncertainty of climate sensitivity · *DOI not found*
+- Screen 2010, The central role of diminishing sea ice in recent Arctic temperature amplification · [DOI](https://doi.org/10.1038/nature09051)
+- Chang 1997, A decadal climate variation in the tropical Atlantic Ocean from thermodynamic air-sea interactions · [DOI](https://doi.org/10.1038/385516a0)
+- Tierney 2020, Past climates inform our future · *DOI not found*
+- Burls 2017, Wetter subtropics in a warmer world: Contrasting past and future hydrological cycles · [DOI](https://doi.org/10.1130/abs/2017am-301946)
+- Chiang 2012, Extratropical Cooling, Interhemispheric Thermal Gradients, and Tropical Climate Change · [DOI](https://doi.org/10.1146/annurev-earth-042711-105545)
+- Broccoli 2006, Response of the ITCZ to Northern Hemisphere cooling · [DOI](https://doi.org/10.1029/2005gl024546)
+- Lynch-Stieglitz 2017, The Atlantic Meridional Overturning Circulation and Abrupt Climate Change · [DOI](https://doi.org/10.1146/annurev-marine-010816-060415)
 
 ## Wikipedia articles saved (116)
 Text only, CC BY-SA; for orientation, not cited as evidence in chapters.

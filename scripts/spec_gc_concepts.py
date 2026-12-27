@@ -880,6 +880,135 @@ c("Data Assimilation", ["Variational assimilation", "Analysis (weather)", "Obser
   r"""**Linear case.** Weights in inverse proportion to the error variances; the result is better than either source.
 
 **Pitfall.** Where nothing is measured the analysis is the old forecast. Trends may come from changes of the observing system.""", [gc(32)], ["Climate Predictability", "Argo Programme", "Bayes' Theorem"], "book")
+# ---- GC33-GC36
+c("Stratocumulus", ["Marine stratocumulus", "Low cloud deck"],
+  "A grey ceiling a few hundred metres thick over cool water, stirred from the top.",
+  r"Closed deck of low cloud below a strong temperature inversion in the subsidence regions west of the continents. Its top radiates away about 60 W m⁻² and the cold sinking air stirs the layer.",
+  r"""**Why it cools the Earth.** White against dark sea, but almost as warm as the sea: more reflection, little greenhouse effect.
+
+**Height.** $h=w_e/\mathcal D$, typically 1 km, with a memory of three days.
+
+**Where it ends.** Over warmer water evaporation outweighs cooling at the top, the layer splits, and trade cumulus remains.""", [gc(33)], ["Cloud Radiative Effect", "Cloud-Top Entrainment", "Estimated Inversion Strength"], "book")
+c("Estimated Inversion Strength", ["EIS", "Lower-tropospheric stability", "Trade inversion"],
+  "The weight of the lid, measured without lifting it.",
+  r"$\mathrm{EIS}=(\theta_{700}-\theta_0)-\Gamma_m(z_{700}-z_{LCL})$: stability of the lower troposphere minus the part that any moist adiabat would have.",
+  r"""**Use.** The best single predictor of marine low cloud; inversion strength explains over 80 % of the seasonal variance (Klein et al. 2017).
+
+**Under warming.** Grows by about 0.2 K per K of local sea warming, since the upper air follows the warmest seas.
+
+**Pitfall.** The simple stability $\theta_{700}-\theta_0$ grows even without a stronger lid.""", [gc(33)], ["Stratocumulus", "Weak Temperature Gradient", "Pattern Effect"], "paper")
+c("Cloud-Top Entrainment", ["Entrainment (atmosphere)", "Entrainment velocity"],
+  "The deck eats its way up into dry air, and the dry air comes in with every bite.",
+  r"Flow of air from above through the inversion into the mixed layer, $E=\rho w_e$. The jump condition: $-E\,\Delta A=F_B+\int S\,dz$ for each property $A$.",
+  r"""**Size.** 2 to 6 mm s⁻¹, in balance with subsidence.
+
+**Price.** Moistening the incoming air by 6 g kg⁻¹ takes 66 W m⁻² of evaporation at 4 mm s⁻¹.
+
+**Counterpart in the sea.** [[Entrainment (Ocean Mixed Layer)]]: same equation, upside down.""", [gc(33)], ["Stratocumulus", "Entrainment (Ocean Mixed Layer)"], "book")
+c("Cloud-Controlling Factors", ["Cloud controlling factor analysis"],
+  "Do not ask the model what the clouds will do. Ask the clouds what they did, and the model only for the weather.",
+  r"$\dfrac{dC}{dT_g}=\sum_i\dfrac{\partial C}{\partial x_i}\dfrac{dx_i}{dT_g}$: sensitivities from observations, changes of the large-scale factors from climate models.",
+  r"""**Factors.** Sea temperature, inversion strength, subsidence, humidity above, downward longwave radiation, wind, cold advection.
+
+**Result.** Tropical low clouds: $1.0\pm0.7$ W m⁻² K⁻¹ locally, $0.25\pm0.18$ in the global mean.
+
+**Assumption.** Sensitivities are the same for weather and for climate.""", [gc(33)], ["Estimated Inversion Strength", "Stratocumulus", "Pattern Effect"], "paper")
+c("Pattern Effect", ["SST pattern effect"],
+  "It matters who in the family has the fever.",
+  r"Dependence of the radiative feedback on *where* the sea warms. Warming in regions of deep convection strengthens the inversion over cool seas and increases low cloud; warming of the cool seas themselves removes it.",
+  r"""**Consequence.** The Earth can look less sensitive while the eastern Pacific lags, and more sensitive later.
+
+**Limit.** A negative low-cloud feedback needs about 1 K of EIS per K of sea warming, five times the usual ratio.""", [gc(33), gc(31)], ["Ocean Thermostat", "Cloud-Controlling Factors", "Estimated Inversion Strength"], "paper")
+c("Sea Ice Insulation Feedback", ["Ice insulation feedback", "Thin ice growth feedback"],
+  "The thinner the coat, the faster the body freezes, and what freezes becomes coat.",
+  r"Less or thinner ice lets more heat out of the sea in winter. For the *ice* this is stabilising (thin ice grows quickly, below $h=k/F_T\approx0.7$ m). For the *air* it is a source of warming.",
+  r"""**Why it matters.** It outweighs the albedo feedback as long as there is ice in winter, so summer ice has no tipping point.
+
+**Pitfall.** One process, two signs: negative feedback on ice volume, positive on Arctic air temperature.""", [gc(34)], ["Sea Ice Growth (Stefan's Law)", "Ice-Albedo Feedback", "Polar Amplification"], "paper")
+c("Seasonally Ice-Free State", ["Ice-free September", "Blue ocean event"],
+  "A lake that is open in summer and frozen in winter, the size of a continent.",
+  r"Climate in which the Arctic Ocean loses its ice in late summer and regains it in winter. 'Practically ice-free': less than 1 million km².",
+  r"""**How it comes.** Gradually, about 3 m² of September ice per tonne of CO₂.
+
+**What follows it.** In a one-column model a sudden loss of the winter ice at stronger warming, with hysteresis; in comprehensive models a fast but reversible decline.""", [gc(34)], ["Sea Ice Insulation Feedback", "Ice Line Instability", "Sea Ice"], "paper")
+c("Arctic Air-Mass Transformation", ["Moist intrusion", "Radiatively clear and cloudy states"],
+  "A warm guest who loses vapour, then warmth, and leaves as a stranger.",
+  r"Cooling of moist mid-latitude air over ice: first a liquid cloud with a surface net loss near zero, after some days glaciation, a clear sky and a loss of about 40 W m⁻² with a surface inversion of 10–15 K.",
+  r"""**Two states.** Arctic winter weather is either clear or cloudy, seldom between.
+
+**Consequence.** Frequency of intrusions, not only their warmth, sets the winter mean.""", [gc(34)], ["Polar Amplification", "Atmospheric Moisture Transport", "Atmospheric Blocking"], "paper")
+c("Atlantic Niño", ["Atlantic zonal mode", "Atlantic equatorial mode", "ATL3"],
+  "El Niño's small sister: comes more often, stays shorter, and prefers the summer.",
+  r"Warming of the eastern equatorial Atlantic (index: 3°S–3°N, 20°W–0°) through the [[Bjerknes Feedback]], with a maximum in June–August.",
+  r"""**Why weak and short.** Narrow basin: adjustment in 120 days, short path for the wind, growth possible only in early summer.
+
+**Effects.** Rain on the Guinea coast, late Sahel monsoon, weaker Indian monsoon, La Niña favoured half a year later.""", [gc(35)], ["Bjerknes Feedback", "Recharge Oscillator", "Benguela Niño", "Pantropical Interaction"], "paper")
+c("Atlantic Meridional Mode", ["AMM", "Atlantic dipole", "Interhemispheric gradient mode"],
+  "A seesaw across the equator, moved by evaporation.",
+  r"Opposite temperature anomalies of the northern and southern tropical Atlantic with winds toward the warmer side, maintained by the [[Wind-Evaporation-SST Feedback]]; peak in March–May.",
+  r"""**Threshold.** About 0.9 m s⁻¹ of wind per kelvin balances damping: close to neutral.
+
+**Origin.** Often a winter of strong or weak North Atlantic trades whose signal reaches the equator in spring.
+
+**Effects.** Rain or drought in north-east Brazil, hurricane seasons.""", [gc(35)], ["Wind-Evaporation-SST Feedback", "North Atlantic Oscillation", "Intertropical Convergence Zone"], "paper")
+c("Benguela Niño", ["Benguela warm event"],
+  "Tropical water where penguins live.",
+  r"Southward advance of warm water along Angola and Namibia, usually started by weak trades in the western equatorial Atlantic: Kelvin wave along the equator, then along the coast.",
+  r"""**Time.** Five to seven weeks from cause to effect.
+
+**Effects.** Collapse of the fishery, rain in the desert.""", [gc(35)], ["Atlantic Niño", "Equatorial Kelvin Wave", "Coastal Upwelling Balance"], "paper")
+c("Pantropical Interaction", ["Interbasin interaction", "Tropical basin interaction"],
+  "Three rooms with thin walls.",
+  r"Mutual influence of the tropical Pacific, Atlantic and Indian Oceans through the Walker circulation and equatorial atmospheric waves.",
+  r"""**Examples.** El Niño warms the northern tropical Atlantic in the following spring; an Atlantic Niño favours La Niña; a warm Indian Ocean ends El Niño early.
+
+**Tool.** Pacemaker experiments: one ocean follows observations, the rest is free. The Atlantic explains about a quarter of Indo-Pacific temperature variance.""", [gc(35), gc(26)], ["Atlantic Niño", "Indian Ocean Basin Mode", "Walker Circulation"], "paper")
+c("Coupled Model Bias", ["Tropical Atlantic warm bias", "Coupled bias"],
+  "A feedback amplifies what it is given, signal or mistake.",
+  r"Systematic error of the mean state in coupled climate models that is maintained by the same loops which produce natural variability.",
+  r"""**Example.** South-east tropical Atlantic too warm: too little low cloud, weak coastal upwelling, a front 10° too far south.
+
+**Diagnosis.** Compare with runs with prescribed sea temperature: an error that remains belongs to the atmosphere.""", [gc(35), gc(33)], ["Double ITCZ", "Parameterisation", "Bjerknes Feedback"], "paper")
+c("Dansgaard-Oeschger Events", ["Dansgaard–Oeschger events", "D-O events", "Stadial and interstadial"],
+  "A saw drawn by the ice: up in decades, down in a thousand years.",
+  r"Abrupt warmings of Greenland by 5–16 °C during the last ice age, followed by slow cooling and a sudden return to the cold state (stadial). 25 are counted in the last glacial cycle.",
+  r"""**Reach.** Rain belt, monsoons and methane changed at the same time; Antarctica answered slowly and with the opposite sign.
+
+**Condition.** Mostly with ice sheets of middle size.
+
+**Cause.** Changes of the overturning with sea ice as amplifier; the trigger is open.""", [gc(36)], ["Thermal Bipolar Seesaw", "Heinrich Stadial", "Relaxation Oscillation"], "paper")
+c("Heinrich Stadial", ["Heinrich event", "Ice-rafted debris"],
+  "Stones on the floor of the Atlantic that only icebergs can have carried.",
+  r"Long, very cold phase of the ice age with massive discharge of icebergs, mainly from Hudson Strait. Six are known in the last glacial period and its end.",
+  r"""**Circulation.** Overturning very weak or stopped, rain belt south by 1–2° in the zonal mean, northern trades stronger, southern weaker, Antarctica warmer by 2–3 °C.
+
+**Order.** Some evidence puts the cooling *before* the icebergs.""", [gc(36)], ["Dansgaard-Oeschger Events", "Drake Passage Effect", "Intertropical Convergence Zone"], "paper")
+c("Thermal Bipolar Seesaw", ["Bipolar seesaw", "Thermal seesaw"],
+  "One side jumps, the other side leans.",
+  r"$\tau\,\dot S=-N(t)-S$ with $\tau\sim1000$ years: southern temperature $S$ integrates the state $N$ of the northern Atlantic, with the opposite sign.",
+  r"""**Consequence.** The slope in Antarctica mirrors the state in Greenland. The longer the northern cold, the larger the southern warming.
+
+**Limit.** Models with a stopped overturning give only 0.5 °C in Antarctica; the Southern Ocean must take an active part.""", [gc(36)], ["Dansgaard-Oeschger Events", "Red-Noise Null Hypothesis", "Residual Overturning"], "paper")
+c("Green Sahara", ["African Humid Period"],
+  "Hippos where today there is sand, and all by a shift of the seasons.",
+  r"Humid phase of northern Africa, about 11,000 to 5,000 years ago, caused by stronger northern summer insolation and amplified by vegetation, soil moisture and less dust.",
+  r"""**Test for models.** With the right orbit alone they bring too little rain, in all generations so far.
+
+**Transitions.** Faster than the forcing; the north dried thousands of years before the south.""", [gc(36)], ["Precession of the Equinoxes", "Monsoon Onset", "Relaxation Oscillation"], "paper")
+c("Relaxation Oscillation", ["Slow-fast oscillation", "Self-sustained oscillation"],
+  "A bucket that fills slowly and tips quickly.",
+  r"Oscillation of a fast variable with two stable states that drives a slow store, which in turn ends each state: $\tau_f\dot q=q-q^3-S+F$, $\tau_s\dot S=\mathrm{sign}(q)\,S_0-S$ with $\tau_s\gg\tau_f$.",
+  r"""**Marks.** Sudden jumps, slow drifts, a period set by the slow part, no external beat needed.
+
+**Window.** Exists only for intermediate $F$; outside, the system stays in one state.
+
+**Elsewhere.** Heartbeat, geysers, stick–slip of glaciers and faults.""", [gc(36)], ["Salt-Advection Feedback", "Dansgaard-Oeschger Events", "Recharge Oscillator"], "own-notes")
+c("Climate Proxy", ["Palaeoclimate proxy", "Proxy record"],
+  "A witness who does not know what they saw.",
+  r"Measurable property of ice, mud, stalagmites or wood that depends on a past climate variable, and always on something else too.",
+  r"""**Rule.** One record suggests, agreement of records with *different* weaknesses convinces.
+
+**Trap.** Seasonality: a record that forms in summer knows nothing of winter.""", [gc(36)], ["Dansgaard-Oeschger Events", "Heinrich Stadial"], "paper")
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True); have = {os.path.basename(p)[:-3].lower(): p for p in glob.glob(ROOT + "/[01]*/**/*.md", recursive=True)}
     made = 0
