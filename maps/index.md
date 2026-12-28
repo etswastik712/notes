@@ -12,6 +12,7 @@ anywhere, it's never changed.
 
 ## Hubs
 - [[maps/research|Research]]
+- [[maps/field-guides|Field guides]]
 
 ## Courses
 - [[maps/courses/probability|probability]]
