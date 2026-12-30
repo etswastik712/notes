@@ -13,9 +13,9 @@ trust_tier: agent_written
 Kept up to date by jarvis each night; the rest of the page is yours.
 
 ### Key concepts
+- [[zettel/lie-algebra-ideal-and-normal-subgroup-correspondence|Lie Algebra Ideal and Normal Subgroup Correspondence]]
 - [[zettel/streamflow|Streamflow]]
 - [[zettel/bedrock-river|Bedrock River]]
-- [[zettel/lie-algebra-ideal-and-normal-subgroup-correspondence|Lie Algebra Ideal and Normal Subgroup Correspondence]]
 - [[zettel/planck-function|Planck Function]]
 - [[zettel/flow-accumulation-map|Flow Accumulation Map]]
 - [[zettel/ice-albedo-feedback|Ice-Albedo Feedback]]
